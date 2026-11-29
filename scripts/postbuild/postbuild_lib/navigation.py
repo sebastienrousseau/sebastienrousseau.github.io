@@ -134,14 +134,22 @@ def inject_anchor_links_and_toc(html: str) -> str:
     # collision. Non-ASCII scripts (Arabic, Cyrillic, CJK) often
     # slugify to the same Latin fragment (e.g. "FHE", "2026") for
     # multiple headings — without dedup, pa11y fails on duplicate ids.
+    # Every emitted id is recorded, suffixed ones included, so a suffix
+    # never repeats a slug another heading produced on its own (a
+    # Korean title slugifying to "ai-3" next to a third "ai").
     seen: dict[str, int] = {}
 
     def _unique(slug: str, idx: int) -> str:
         if not slug:
             slug = f"section-{idx}"
         n = seen.get(slug, 0) + 1
+        candidate = slug if n == 1 else f"{slug}-{n}"
+        while candidate in seen:
+            n += 1
+            candidate = f"{slug}-{n}"
         seen[slug] = n
-        return slug if n == 1 else f"{slug}-{n}"
+        seen.setdefault(candidate, 1)
+        return candidate
 
     heading_idx = 0
 

@@ -144,6 +144,32 @@ def test_inject_anchor_dedupes_colliding_slugs():
     assert ids[1] == "fhe-2"
 
 
+def test_inject_anchor_suffix_never_reuses_a_natural_slug():
+    """A suffixed id must not repeat a slug a heading produced on its own.
+
+    The Korean 21 November page carried two id="ai-3": one title
+    slugifies to "ai-3" (AI ... 제3자), and the third title that
+    slugifies to "ai" was suffixed to "ai-3" as well.
+    """
+    from postbuild_lib.navigation import inject_anchor_links_and_toc
+
+    html = (
+        '<script type="application/ld+json">{"@type":"BlogPosting"}</script>'
+        '<main><div class="wrap">'
+        "<h3>영국 금융회사는 가장 중요한 AI를 사고</h3>"
+        "<h3>영국 금융권 AI: 신중한 에이전트, 제3자 의존</h3>"
+        "<h3>영국 금융권 AI 노출 관리</h3>"
+        "<h3>노출 관리 AI</h3>"
+        "</div></main>"
+    )
+    out = inject_anchor_links_and_toc(html)
+    import re as _re
+
+    ids = _re.findall(r'<h3 id="([^"]+)"', out)
+    assert len(ids) == 4
+    assert len(set(ids)) == 4, ids
+
+
 def test_inject_anchor_empty_slug_gets_section_fallback():
     """A heading that slugifies to '' (pure Arabic, no Latin) gets
     a 'section-N' fallback so the id attribute is non-empty + unique."""

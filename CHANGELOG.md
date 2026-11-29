@@ -16,6 +16,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Added
 
+- **The 29 November article**: *From Vulnerability Lists to Exposure Management: UK Regulators on AI*, on what the PRA, FCA and Bank of England say AI changes about cyber resilience and why firms should move from vulnerability to exposure management, with 34 translations. It joins the AI Governance & Regulation and Operational Resilience & DORA topic clusters.
 - **The 28 November article**: *Proving Signal Correct at the Machine-Code Level with AlphaProof Code*, on Google DeepMind's AlphaProof Code and its machine-checked Lean proofs for libsignal's compiled binary, with 34 translations. It joins the Post-Quantum Cryptography and Generative AI & LLMs topic clusters.
 - **The 27 November article**: *Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators*, on the PRA, FCA and Bank of England effective practices for quantum-related cyber risk (19 November 2026), with 34 translations.
 - **The 28 November article on Medium**: published in Banking On AI as *Proving Signal Correct at the Machine-Code Level with AlphaProof Code* (story `bc31ca5d7bbf`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
@@ -47,6 +48,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Fixed
 
+- **Heading ids stay unique when a suffix meets a natural slug**: on the Korean 21 November page one card title slugified to `ai-3` and a third `ai` title was suffixed to `ai-3` as well, so pa11y failed on a duplicate id. The anchor pass now records every id it emits and steps past any already on the page.
 - **One github.com 503 no longer turns deploy-drift red**: the hourly check asks github.com for `docs/sigstore.md`, and four runs (25, 26 and twice on 27 November) failed on a single 503 to that request with nothing wrong on the site. Both `curl` calls in the step now retry up to three times.
 - **Version references agree again, and CI checks them**: `pyproject.toml` said 0.0.40, `CITATION.cff` 0.0.33, and `docs/releases/v0.0.44.md` did not exist, so `make verify` stopped at its first step. All three now name 0.0.44, the notes match the published release (with its checksums), and the daily release-drift workflow runs `verify-release-versions.sh`.
 - **The hourly deploy-drift check expects the homepage it is built to show**: from 26 November 2026 it failed every hour because the newest RSS item, the off-pillar celestial holography article, was not on the homepage. The homepage lists only the three newest pillar articles (`regen_homepage.py`), so `check_live_content.py` now expects exactly those three, picked by the same code, and still requires the newest feed item on `/articles/`.
