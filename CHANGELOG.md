@@ -48,6 +48,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Fixed
 
+- **Heading ids stay unique when a suffix meets a natural slug**: on the Korean 21 November page one card title slugified to `ai-3` and a third `ai` title was suffixed to `ai-3` as well, so pa11y failed on a duplicate id. The anchor pass now records every id it emits and steps past any already on the page.
 - **One github.com 503 no longer turns deploy-drift red**: the hourly check asks github.com for `docs/sigstore.md`, and four runs (25, 26 and twice on 27 November) failed on a single 503 to that request with nothing wrong on the site. Both `curl` calls in the step now retry up to three times.
 - **Version references agree again, and CI checks them**: `pyproject.toml` said 0.0.40, `CITATION.cff` 0.0.33, and `docs/releases/v0.0.44.md` did not exist, so `make verify` stopped at its first step. All three now name 0.0.44, the notes match the published release (with its checksums), and the daily release-drift workflow runs `verify-release-versions.sh`.
 - **The hourly deploy-drift check expects the homepage it is built to show**: from 26 November 2026 it failed every hour because the newest RSS item, the off-pillar celestial holography article, was not on the homepage. The homepage lists only the three newest pillar articles (`regen_homepage.py`), so `check_live_content.py` now expects exactly those three, picked by the same code, and still requires the newest feed item on `/articles/`.
