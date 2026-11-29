@@ -16,6 +16,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Added
 
+- **The 29 November article**: *From Vulnerability Lists to Exposure Management: UK Regulators on AI*, on what the PRA, FCA and Bank of England say AI changes about cyber resilience and why firms should move from vulnerability to exposure management, with 34 translations. It joins the AI Governance & Regulation and Operational Resilience & DORA topic clusters.
 - **The 28 November article**: *Proving Signal Correct at the Machine-Code Level with AlphaProof Code*, on Google DeepMind's AlphaProof Code and its machine-checked Lean proofs for libsignal's compiled binary, with 34 translations. It joins the Post-Quantum Cryptography and Generative AI & LLMs topic clusters.
 - **The 27 November article**: *Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators*, on the PRA, FCA and Bank of England effective practices for quantum-related cyber risk (19 November 2026), with 34 translations.
 - **The 28 November article on Medium**: published in Banking On AI as *Proving Signal Correct at the Machine-Code Level with AlphaProof Code* (story `bc31ca5d7bbf`, canonical link to the article here) and recorded in `_data/medium/publications.json`.

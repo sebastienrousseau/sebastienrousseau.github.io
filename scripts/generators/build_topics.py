@@ -242,6 +242,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "into a supervisor-ready scoreboard."
         ),
         "slugs": [
+            "2026-11-29-uk-regulators-ai-cyber-exposure-management",
             "2026-09-20-cloudflare-wants-to-issue-its-own-certificates-free-ca-concentration",
             "2026-08-04-data-act-cloud-switching-dora-exit-strategies-2026",
             "2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026",
@@ -318,6 +319,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "AI inside Tier-1 banks."
         ),
         "slugs": [
+            "2026-11-29-uk-regulators-ai-cyber-exposure-management",
             "2026-11-22-firms-buy-ai-govern-through-vendor",
             "2026-11-21-third-party-ai-governance-uk-firms",
             "2026-11-20-ai-adoption-uk-financial-services-2026",
