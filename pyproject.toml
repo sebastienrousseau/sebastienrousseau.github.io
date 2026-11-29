@@ -64,6 +64,9 @@ max-complexity = 12
 testpaths = ["tests/unit"]
 addopts = "-ra --tb=short"
 pythonpath = ["scripts"]
+# The session sandbox copies the working tree (about 1.4 GB) into the
+# basetemp; keep it only when a test fails, so passing runs leave nothing.
+tmp_path_retention_policy = "failed"
 
 [tool.mypy]
 # Real type-checking: see improvement-plan-2026.md Phase 1.2. The strict

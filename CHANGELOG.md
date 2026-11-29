@@ -51,6 +51,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Fixed
 
+- **A passing unit-test run no longer leaves 1.4 GB behind**: the session fixture copies the working tree into pytest's temp directory, and pytest kept the last three runs, so each run left a 1.4 GB copy and parallel or repeated runs piled up 60 GB on one laptop. `tmp_path_retention_policy = "failed"` in `pyproject.toml` now removes the copy when every test passes and keeps it when one fails.
 - **The progression-free sets banner has a true description**: its alt text described abstract geometric light structures, but the photo shows a white Pepper robot holding a tablet. The English article and its 34 translations now say so.
 - **Heading ids stay unique when a suffix meets a natural slug**: on the Korean 21 November page one card title slugified to `ai-3` and a third `ai` title was suffixed to `ai-3` as well, so pa11y failed on a duplicate id. The anchor pass now records every id it emits and steps past any already on the page.
 - **One github.com 503 no longer turns deploy-drift red**: the hourly check asks github.com for `docs/sigstore.md`, and four runs (25, 26 and twice on 27 November) failed on a single 503 to that request with nothing wrong on the site. Both `curl` calls in the step now retry up to three times.
