@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "கணிதத் தொடர்வரிசை-அற்ற கணங்கள், ஃபூரியர் பகுப்பாய்வு மற்றும் AI-உதவியுடனான நிறுவல் கண்டறிதலைக் குறிக்கும் சுருக்க வடிவியல் ஒளி கட்டமைப்புகள்."
+banner_alt: "பெரிய கருமையான கண்கள் கொண்ட வெள்ளை நிற Pepper மனித உருவ ரோபோ, ஒரு டேப்லெட்டைப் பிடித்தபடி"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

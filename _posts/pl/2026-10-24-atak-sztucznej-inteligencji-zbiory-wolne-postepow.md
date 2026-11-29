@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakcyjne geometryczne struktury świetlne reprezentujące matematyczne zbiory wolne od postępów, analizę Fouriera oraz odkrywanie dowodów wspomagane przez AI."
+banner_alt: "Biały humanoidalny robot Pepper z dużymi ciemnymi oczami, trzymający tablet"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

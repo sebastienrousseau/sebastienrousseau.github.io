@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "מבני אור גיאומטריים מופשטים המייצגים קבוצות מתמטיות חופשיות מסדרות חשבוניות, אנליזת פורייה וגילוי הוכחות בסיוע בינה מלאכותית."
+banner_alt: "רובוט דמוי אדם לבן מדגם Pepper עם עיניים כהות גדולות, אוחז בטאבלט"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

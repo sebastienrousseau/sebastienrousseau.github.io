@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "代表數學無等差數列集合、傅立葉分析與 AI 輔助證明探索的抽象幾何光影結構。"
+banner_alt: "一個白色的 Pepper 人形機器人，有一雙大而深色的眼睛，手裡拿著平板電腦"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

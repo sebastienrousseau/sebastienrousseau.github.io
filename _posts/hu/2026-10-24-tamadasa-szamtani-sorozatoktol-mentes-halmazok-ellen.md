@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Absztrakt geometriai fénystruktúrák, amelyek a matematikai sorozatmentes halmazokat, a Fourier-analízist és az MI által támogatott bizonyításfelfedezést ábrázolják."
+banner_alt: "Fehér, nagy sötét szemű Pepper humanoid robot, kezében táblagéppel"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

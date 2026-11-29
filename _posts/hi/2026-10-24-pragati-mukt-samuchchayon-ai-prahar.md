@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "गणितीय प्रगति-मुक्त समुच्चयों, फूरियर विश्लेषण और AI-सहायता प्राप्त प्रमाण खोज का प्रतिनिधित्व करने वाली अमूर्त ज्यामितीय प्रकाश संरचनाएं।"
+banner_alt: "बड़ी गहरी आँखों वाला एक सफ़ेद Pepper ह्यूमनॉइड रोबोट, जिसके हाथ में टैबलेट है"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

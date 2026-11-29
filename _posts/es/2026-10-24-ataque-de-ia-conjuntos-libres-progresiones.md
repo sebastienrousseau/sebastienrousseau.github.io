@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Estructuras geométricas de luz abstractas que representan conjuntos matemáticos libres de progresiones, análisis de Fourier y descubrimiento de demostraciones asistido por IA."
+banner_alt: "Un robot humanoide Pepper blanco con grandes ojos oscuros que sostiene una tableta"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

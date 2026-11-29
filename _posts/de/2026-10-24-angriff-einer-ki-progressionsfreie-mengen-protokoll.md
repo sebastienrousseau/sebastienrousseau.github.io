@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakte geometrische Lichtstrukturen als Darstellung mathematischer progressionsfreier Mengen, Fourier-Analyse und KI-gestützter Beweisfindung."
+banner_alt: "Ein weißer humanoider Roboter Pepper mit großen dunklen Augen, der ein Tablet hält"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

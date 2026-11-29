@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "ساختارهای نوری هندسی انتزاعی که مجموعه‌های ریاضی عاری از تصاعد حسابی، تحلیل فوریه و کشف اثبات به کمک هوش مصنوعی را بازنمایی می‌کنند."
+banner_alt: "یک ربات انسان‌نمای سفید Pepper با چشمان درشت و تیره که یک تبلت در دست دارد"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

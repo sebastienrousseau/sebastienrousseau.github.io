@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Các cấu trúc ánh sáng hình học trừu tượng đại diện cho các tập hợp toán học không chứa cấp số cộng, giải tích Fourier và khám phá chứng minh có sự hỗ trợ của AI."
+banner_alt: "Robot hình người Pepper màu trắng với đôi mắt to sẫm màu, đang cầm máy tính bảng"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

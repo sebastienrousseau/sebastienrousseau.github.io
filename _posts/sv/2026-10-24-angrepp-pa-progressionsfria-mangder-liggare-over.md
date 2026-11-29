@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakta geometriska ljusstrukturer som representerar matematiska progressionsfria mängder, Fourieranalys och AI-assisterad bevisupptäckt."
+banner_alt: "En vit humanoid Pepper-robot med stora mörka ögon som håller en surfplatta"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

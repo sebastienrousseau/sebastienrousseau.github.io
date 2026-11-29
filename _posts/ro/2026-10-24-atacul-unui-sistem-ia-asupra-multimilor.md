@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Structuri geometrice abstracte de lumină reprezentând mulțimi matematice fără progresii, analiză Fourier și descoperire de demonstrații asistată de IA."
+banner_alt: "Un robot umanoid Pepper alb, cu ochi mari și întunecați, care ține o tabletă"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Mga abstraktong heometrikong istruktura ng liwanag na kumakatawan sa mga set na walang progresyon sa matematika, pagsusuring Fourier at pagtuklas ng patunay sa tulong ng AI."
+banner_alt: "Isang puting humanoid robot na Pepper na may malalaking madilim na mata, may hawak na tablet"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

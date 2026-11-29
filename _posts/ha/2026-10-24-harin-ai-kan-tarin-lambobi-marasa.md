@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tsarin haske na lissafin geometric mai wakiltar tarin lambobi marasa jerin ci gaba, binciken Fourier da gano hujjoji tare da taimakon AI."
+banner_alt: "Farin mutum-mutumin Pepper mai siffar ɗan adam, mai manyan idanu masu duhu, yana riƙe da kwamfutar hannu"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

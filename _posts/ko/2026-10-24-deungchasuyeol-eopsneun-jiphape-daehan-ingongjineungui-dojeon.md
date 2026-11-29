@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "수학의 등차수열 없는 집합, 푸리에 해석 및 인공지능 보조 증명 탐색을 나타내는 추상적인 기하학적 빛 구조."
+banner_alt: "크고 검은 눈을 가진 흰색 휴머노이드 로봇 Pepper가 태블릿을 들고 있다"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"
