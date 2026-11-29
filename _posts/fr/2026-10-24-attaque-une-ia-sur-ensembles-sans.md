@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Structures lumineuses géométriques abstraites représentant des ensembles mathématiques sans progression, l'analyse de Fourier et la découverte de preuves assistée par l'IA."
+banner_alt: "Un robot humanoïde Pepper blanc aux grands yeux sombres, tenant une tablette"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

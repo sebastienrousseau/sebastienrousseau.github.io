@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract geometric light structures representing mathematical progression-free sets, Fourier analysis and AI-assisted proof discovery."
+banner_alt: "A white Pepper humanoid robot with large dark eyes, holding a tablet"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

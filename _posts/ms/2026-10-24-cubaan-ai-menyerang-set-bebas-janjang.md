@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Struktur cahaya geometri abstrak yang mewakili set bebas janjang matematik, analisis Fourier dan penemuan pembuktian berbantukan AI."
+banner_alt: "Robot humanoid Pepper berwarna putih dengan mata besar yang gelap, memegang tablet"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

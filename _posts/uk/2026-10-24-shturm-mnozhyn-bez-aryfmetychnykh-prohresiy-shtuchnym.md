@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Абстрактні геометричні світлові структури, що представляють математичні множини без прогресій, аналіз Фур'є та пошук доведень за допомогою ШІ."
+banner_alt: "Білий людиноподібний робот Pepper із великими темними очима тримає планшет"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

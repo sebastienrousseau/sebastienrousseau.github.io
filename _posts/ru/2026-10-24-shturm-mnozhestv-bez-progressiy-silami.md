@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Абстрактные геометрические световые структуры, представляющие математические множества без прогрессий, анализ Фурье и поиск доказательств с помощью ИИ."
+banner_alt: "Белый человекоподобный робот Pepper с большими тёмными глазами держит планшет"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

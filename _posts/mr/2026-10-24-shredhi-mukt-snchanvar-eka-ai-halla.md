@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "गणितीय श्रेढी-मुक्त संच, फूरियर विश्लेषण आणि AI-सहाय्यित सिद्धता शोधाचे प्रतिनिधित्व करणाऱ्या अमूर्त भौमितिक प्रकाश रचना."
+banner_alt: "मोठे गडद डोळे असलेला पांढरा Pepper ह्यूमनॉइड रोबोट, हातात टॅबलेट घेतलेला"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Strutture geometriche astratte di luce che rappresentano insiemi matematici privi di progressioni, analisi di Fourier e scoperta di dimostrazioni assistita dall'IA."
+banner_alt: "Un robot umanoide Pepper bianco con grandi occhi scuri che regge un tablet"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

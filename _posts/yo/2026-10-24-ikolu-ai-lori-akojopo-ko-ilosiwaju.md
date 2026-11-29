@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Awọn ẹya imọlẹ jiometirika ti o duro fun awọn akójọpọ ti ko ni ilọsiwaju ti mathematiki, itupalẹ Fourier ati iṣawari ẹri pẹlu iranlọwọ AI."
+banner_alt: "Rọ́bọ́ọ̀tì Pepper funfun tó dà bí ènìyàn, tó ní ojú dúdú ńlá, tó ń mú tábìlẹ́ẹ̀tì dání"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

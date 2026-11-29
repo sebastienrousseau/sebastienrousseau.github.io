@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "数学的な等差数列を含まない集合、フーリエ解析、およびAI支援による証明探索を表す抽象的な幾何学的光構造。"
+banner_alt: "大きな黒い目をした白いヒューマノイドロボット Pepper がタブレットを持っている"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

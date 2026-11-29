@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -59,6 +60,33 @@ def test_profile_story_names_no_publication() -> None:
     assert "Also published on <a" in out
 
 
+def test_scheduled_story_waits_for_its_live_from_date(monkeypatch) -> None:
+    """A story scheduled on Medium is not linked before it goes live.
+
+    Its /p/<id> URL does not resolve until Medium publishes it, so an
+    entry with a future ``live_from`` must stay out of the byline line and
+    the publication listings until the build date reaches it.
+    """
+    payload = {
+        "publications": _medium._payload()["publications"],
+        "stories": {
+            "2099-01-01-scheduled": {
+                "publication": "ai",
+                "id": "aaaaaaaaaaaa",
+                "live_from": "2099-01-02",
+            },
+            "2099-01-01-live": {"publication": "ai", "id": "bbbbbbbbbbbb"},
+        },
+    }
+    monkeypatch.setattr(_medium, "_payload", lambda: payload)
+    monkeypatch.setenv("SOURCE_DATE_EPOCH", "4070995199")  # 2099-01-01T23:59:59Z
+    assert _medium.story("2099-01-01-scheduled") is None
+    assert _medium.slugs_by_publication()["ai"] == ["2099-01-01-live"]
+    monkeypatch.setenv("SOURCE_DATE_EPOCH", "4070995200")  # 2099-01-02T00:00:00Z
+    assert _medium.story("2099-01-01-scheduled")["url"] == "https://medium.com/p/aaaaaaaaaaaa"
+    assert _medium.slugs_by_publication()["ai"] == ["2099-01-01-scheduled", "2099-01-01-live"]
+
+
 def test_data_is_consistent() -> None:
     pubs = _medium.publications()
     assert list(pubs) == ["ai", "quantum", "cloud-native"]
@@ -70,6 +98,9 @@ def test_data_is_consistent() -> None:
     ids = [e["id"] for e in stories.values()]
     assert len(ids) == len(set(ids))
     assert all(len(i) == 12 and int(i, 16) >= 0 for i in ids)
+    for e in stories.values():
+        if "live_from" in e:
+            date.fromisoformat(e["live_from"])
     by_pub = _medium.slugs_by_publication()
     assert by_pub["cloud-native"][0] == "2026-06-28-open-source-finos-cloud-native-cib-stack-2026"
     assert _medium.story("nope") is None

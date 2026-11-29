@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "গাণিতিক প্রগ্রেশন-মুক্ত সেট, ফুরিয়ার বিশ্লেষণ এবং AI-সহায়তায় প্রমাণ আবিষ্কারের প্রতিনিধিত্বকারী বিমূর্ত জ্যামিতিক আলোক কাঠামো।"
+banner_alt: "বড় কালো চোখের একটি সাদা Pepper হিউম্যানয়েড রোবট, হাতে একটি ট্যাবলেট"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

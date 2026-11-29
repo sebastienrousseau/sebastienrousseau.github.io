@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Matematiksel aritmetik dizisiz kümeleri, Fourier analizini ve yapay zeka destekli ispat keşfini temsil eden soyut geometrik ışık yapıları."
+banner_alt: "Elinde tablet tutan, iri koyu gözlü beyaz bir Pepper insansı robot"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

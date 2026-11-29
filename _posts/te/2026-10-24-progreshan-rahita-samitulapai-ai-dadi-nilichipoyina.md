@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "గణిత ప్రోగ్రెషన్-రహిత సమితులు, ఫోరియర్ విశ్లేషణ మరియు AI-సహాయక నిరూపణ ఆవిష్కరణను సూచించే అమూర్త జ్యామితీయ కాంతి నిర్మాణాలు."
+banner_alt: "పెద్ద నల్లని కళ్లతో ఉన్న తెల్లని Pepper హ్యూమనాయిడ్ రోబో, చేతిలో టాబ్లెట్ పట్టుకుని"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

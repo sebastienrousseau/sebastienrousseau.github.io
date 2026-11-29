@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstracte geometrische lichtstructuren die wiskundige progressievrije verzamelingen, Fourier-analyse en door AI ondersteunde bewijsontdekking voorstellen."
+banner_alt: "Een witte humanoïde Pepper-robot met grote donkere ogen die een tablet vasthoudt"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

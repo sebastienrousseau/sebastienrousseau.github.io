@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Αφηρημένες γεωμετρικές φωτεινές δομές που αναπαριστούν μαθηματικά σύνολα χωρίς αριθμητικές προόδους, ανάλυση Fourier και ανακάλυψη αποδείξεων με τη βοήθεια ΤΝ."
+banner_alt: "Ένα λευκό ανθρωποειδές ρομπότ Pepper με μεγάλα σκούρα μάτια, που κρατά ένα tablet"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

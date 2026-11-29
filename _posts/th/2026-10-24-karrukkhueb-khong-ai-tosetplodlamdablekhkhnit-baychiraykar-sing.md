@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "โครงสร้างแสงเรขาคณิตนามธรรมที่สื่อถึงเซตปลอดลำดับเลขคณิตทางคณิตศาสตร์ การวิเคราะห์ฟูเรียร์ และการค้นพบบทพิสูจน์โดยใช้ AI ช่วย"
+banner_alt: "หุ่นยนต์ฮิวแมนนอยด์ Pepper สีขาว ดวงตาสีเข้มขนาดใหญ่ ถือแท็บเล็ต"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"

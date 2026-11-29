@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "هياكل ضوئية هندسية مجردة تمثل المجموعات الرياضية الخالية من المتتاليات الحسابية، وتحليل فورييه، واكتشاف البراهين بمساعدة الذكاء الاصطناعي."
+banner_alt: "روبوت بشري أبيض من طراز Pepper بعينين داكنتين كبيرتين يحمل جهازًا لوحيًا"
 banner_height: "1280"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"
