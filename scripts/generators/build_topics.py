@@ -225,6 +225,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "intelligence for corporate treasury teams."
         ),
         "slugs": [
+            "2026-11-30-treasury-corridor-by-corridor",
             "2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026",
             "2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026",
             "2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026",
@@ -342,6 +343,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "and the BIS Project Agorá cross-border atomicity model."
         ),
         "slugs": [
+            "2026-11-30-treasury-corridor-by-corridor",
             "2026-07-24-global-payments-outlook-operating-model-risk-revenue",
             "2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026",
             "2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026",
