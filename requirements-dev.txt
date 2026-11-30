@@ -5,7 +5,7 @@
 # latest compatible release at lock-generation time.
 ruff==0.17.6                       # ADR-0002
 mypy==2.4.1                        # ADR-0002
-types-PyYAML==6.0.12.20261113      # ADR-0002
+types-PyYAML==6.0.12.20261122      # ADR-0002
 cyclonedx-bom==9.0.0               # ADR-0002 (SBOM, ADR-0004)
 radon>=6.0.1
 pytest>=9.2.0
@@ -14,5 +14,5 @@ pip-audit>=2.10.1
 # Weekly Search Console report (scripts/seo_and_audit/search_weekly.py):
 # Google's service-account auth signs the searchAnalytics.query calls;
 # requests is its transport. Used only by .github/workflows/search-weekly.yml.
-google-auth==2.63.0
+google-auth==2.63.1
 requests>=2.34.2
