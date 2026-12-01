@@ -16,6 +16,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Added
 
+- **The 2 December article**: *Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees*, on a sampling-based protocol that commits to a model's inference trace and spot-checks a few random paths, trading some soundness for proving times in milliseconds to catch a provider serving a different model from the one it advertised, with 34 translations. It joins the Generative AI & LLMs and AI Governance & Regulation topic clusters, and its tags gain "AI" so it reaches the homepage.
 - **The 1 December article on Medium**: published in Banking On AI as *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost* (story `6ed052711bba`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
 - **The 1 December article**: *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost*, on how OpenAI's pipeline turned 2,308 Linux kernel findings into 948 privilege escalation exploits for $1.2 million and why triage, not discovery, was the bottleneck, with 34 translations. It joins the Generative AI & LLMs and Operational Resilience & DORA topic clusters, and its tags gain "cybersecurity" so it reaches the homepage.
 - **The 30 November article on Medium**: published in Banking On AI as *Treasury Is Going Corridor by Corridor, Not One Global Model* (story `5f2bd06300c8`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
