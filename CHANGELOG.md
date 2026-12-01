@@ -36,6 +36,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Changed
 
+- **Dependencies**: types-PyYAML 6.0.12.20261122 and google-auth 2.63.1 (Dependabot #567); github/codeql-action 4.39.5 and sigstore/cosign-installer 4.1.4, each pin checked against its release tag (Dependabot #568).
 - **Re-dated draft**: *Supervising the Chain: Risk-Adjusted Autonomy for Agentic Banking* moved from 28 November to 8 December, the first free day in the queue, since the 28 November slot went to the AlphaProof Code article.
 - **ssg 0.0.77**: crates.io publishes ssg 0.0.77, and the pin in every workflow, `mise.toml` and the README setup line moves to it from 0.0.76 in one change, as the last bump did. The full build passes with 0.0.77.
 - **The homepage clock is the GitHub profile's clock**: the hero showed its own lattice clock, drawn by the theme and `main.js`, while the profile showed the profile repository's, with a variation for each of 58 holidays. The hero now shows the profile's clock-only panel from `/api/clock/clock-<light|dark>.svg`, served by the lang-router Worker from the same calendar and London time as the profile's hero, so the two match on every day of the year. The theme's inline clock, its 167 lines of JavaScript and its styles are gone. Off the edge, and when the Worker cannot reach the profile, the origin serves a stopped copy of the everyday panel (`assets/clock/`, `make clock-sync`).
