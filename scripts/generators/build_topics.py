@@ -243,6 +243,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "into a supervisor-ready scoreboard."
         ),
         "slugs": [
+            "2026-12-01-ai-linux-privilege-escalation-pipeline-cost",
             "2026-11-29-uk-regulators-ai-cyber-exposure-management",
             "2026-09-20-cloudflare-wants-to-issue-its-own-certificates-free-ca-concentration",
             "2026-08-04-data-act-cloud-switching-dora-exit-strategies-2026",
@@ -281,6 +282,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "banks can build inside their own data perimeter."
         ),
         "slugs": [
+            "2026-12-01-ai-linux-privilege-escalation-pipeline-cost",
             "2026-11-28-alphaproof-code-signal-machine-code-verification",
             "2026-10-26-mystery-seeds-behind-nist-curves-were-never-hashes-claude",
             "2026-10-24-an-ai-s-attack-on-progression-free-sets-a-ledger-of-what-stalled",
