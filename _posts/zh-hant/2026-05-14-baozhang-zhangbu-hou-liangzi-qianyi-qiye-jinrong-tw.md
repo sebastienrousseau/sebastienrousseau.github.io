@@ -73,7 +73,7 @@ keywords: "後量子密碼學, PQC, ML-KEM, ML-DSA, FIPS 203, FIPS 204, G7, BIS 
 
 ### 歐盟
 
-歐盟在三層運作。[歐洲委員會的協調實施路線圖 ⧉](https://pqshield.com/pqc-transition-roadmaps-and-guidance/) 由 NIS 合作組在 2025 年 6 月詳述，設定階段性里程碑：2026 年（國家戰略）、2030 年（高風險系統已遷移）和 2035 年（完全過渡）。德國 BSI 強制混合金鑰交換並批准 ML-KEM、FrodoKEM 和 Classic McEliece 的保守組合。法國 ANSSI 要求金鑰封裝和簽名均混合。
+歐盟在三層運作。[歐洲委員會的協調實施路線圖 ⧉](https://web.archive.org/web/20261020010642/https://pqshield.com/pqc-transition-roadmaps-and-guidance/) 由 NIS 合作組在 2025 年 6 月詳述，設定階段性里程碑：2026 年（國家戰略）、2030 年（高風險系統已遷移）和 2035 年（完全過渡）。德國 BSI 強制混合金鑰交換並批准 ML-KEM、FrodoKEM 和 Classic McEliece 的保守組合。法國 ANSSI 要求金鑰封裝和簽名均混合。
 
 ### 英國
 
@@ -210,5 +210,5 @@ Mastercard 的分析在 [2026 年初報告 ⧉](https://www.qnulabs.com/blog/ban
 - UK NCSC, (2025). [向後量子密碼學遷移的時間表 ⧉](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)。UK NCSC.
 - CMORG, (2025). [後量子密碼學指南 ⧉](https://www.cmorg.org.uk/sites/default/files/2025-06/CMORG%20-%20Guidance%20for%20Post-Quantum%20Cryptography%20-%20April%202025%20-%20TLP%20CLEAR%20(1).pdf)。CMORG.
 - PQCC, (2025). [國際 PQC 要求 ⧉](https://pqcc.org/international-pqc-requirements/)。PQCC.
-- PQShield, (2025). [PQC 路線圖與過渡指南 ⧉](https://pqshield.com/pqc-transition-roadmaps-and-guidance/)。PQShield.
+- PQShield, (2025). [PQC 路線圖與過渡指南 ⧉](https://web.archive.org/web/20261020010642/https://pqshield.com/pqc-transition-roadmaps-and-guidance/)。PQShield.
 - Forrester, (2025). [2026 年亞太預測 ⧉](https://www.forrester.com/press-newsroom/forrester-apac-2026-predictions/)。Forrester.

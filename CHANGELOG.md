@@ -16,6 +16,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Added
 
+- **The 1 December article**: *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost*, on how OpenAI's pipeline turned 2,308 Linux kernel findings into 948 privilege escalation exploits for $1.2 million and why triage, not discovery, was the bottleneck, with 34 translations. It joins the Generative AI & LLMs and Operational Resilience & DORA topic clusters, and its tags gain "cybersecurity" so it reaches the homepage.
 - **The 30 November article on Medium**: published in Banking On AI as *Treasury Is Going Corridor by Corridor, Not One Global Model* (story `5f2bd06300c8`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
 - **The 30 November article**: *Treasury Is Going Corridor by Corridor, Not One Global Model*, on the DBS and EY survey of 422 finance leaders in 11 markets and why treasury teams now judge liquidity, FX and banking needs corridor by corridor, with 34 translations. It joins the Treasury Automation and Wholesale Payments Rails topic clusters.
 - **Twelve October and November articles on Medium**: the 19 November NIST IR 8547 article is in Banking On Quantum (story `2386f44cb717`) and the 18 November JevAct article in Banking On AI (`295b1a02b925`). Ten more are scheduled in Banking On AI, one a day at 09:00 GMT from 30 November to 9 December: treasury automation (`2f2f7d906991`), the FCA and AI (`b34d36000c5a`), agentic AI and task exposure (`2857e358eaae`), modernisation (`40071e9f3893`), progression-free sets (`84366eece501`), physical AI and workforce governance (`a49b4a59031e`), LeRobot (`d92d2cb968af`), in-memory compute (`aa7fd800f1a1`), humanoid robotics (`9f97163d0db4`) and the machine learning textbook (`f4357ee78f58`). Each canonical link points to the article here, and all twelve are recorded in `_data/medium/publications.json`.
@@ -36,6 +37,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Changed
 
+- **Dependencies**: types-PyYAML 6.0.12.20261122 and google-auth 2.63.1 (Dependabot #567); github/codeql-action 4.39.5 and sigstore/cosign-installer 4.1.4, each pin checked against its release tag (Dependabot #568).
 - **Re-dated draft**: *Supervising the Chain: Risk-Adjusted Autonomy for Agentic Banking* moved from 28 November to 8 December, the first free day in the queue, since the 28 November slot went to the AlphaProof Code article.
 - **ssg 0.0.77**: crates.io publishes ssg 0.0.77, and the pin in every workflow, `mise.toml` and the README setup line moves to it from 0.0.76 in one change, as the last bump did. The full build passes with 0.0.77.
 - **The homepage clock is the GitHub profile's clock**: the hero showed its own lattice clock, drawn by the theme and `main.js`, while the profile showed the profile repository's, with a variation for each of 58 holidays. The hero now shows the profile's clock-only panel from `/api/clock/clock-<light|dark>.svg`, served by the lang-router Worker from the same calendar and London time as the profile's hero, so the two match on every day of the year. The theme's inline clock, its 167 lines of JavaScript and its styles are gone. Off the edge, and when the Worker cannot reach the profile, the origin serves a stopped copy of the everyday panel (`assets/clock/`, `make clock-sync`).
@@ -53,6 +55,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Fixed
 
+- **A dead PQShield source link**: `pqshield.com/pqc-transition-roadmaps-and-guidance/` returns 404, so the 14 May post-quantum migration article and its 29 translations now cite the Wayback Machine snapshot of 20 October 2026 (link audit issue #569).
 - **A passing unit-test run no longer leaves 1.4 GB behind**: the session fixture copies the working tree into pytest's temp directory, and pytest kept the last three runs, so each run left a 1.4 GB copy and parallel or repeated runs piled up 60 GB on one laptop. `tmp_path_retention_policy = "failed"` in `pyproject.toml` now removes the copy when every test passes and keeps it when one fails.
 - **The progression-free sets banner has a true description**: its alt text described abstract geometric light structures, but the photo shows a white Pepper robot holding a tablet. The English article and its 34 translations now say so.
 - **Heading ids stay unique when a suffix meets a natural slug**: on the Korean 21 November page one card title slugified to `ai-3` and a third `ai` title was suffixed to `ai-3` as well, so pa11y failed on a duplicate id. The anchor pass now records every id it emits and steps past any already on the page.
