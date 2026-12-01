@@ -16,6 +16,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Added
 
+- **The 1 December article on Medium**: published in Banking On AI as *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost* (story `6ed052711bba`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
 - **The 1 December article**: *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost*, on how OpenAI's pipeline turned 2,308 Linux kernel findings into 948 privilege escalation exploits for $1.2 million and why triage, not discovery, was the bottleneck, with 34 translations. It joins the Generative AI & LLMs and Operational Resilience & DORA topic clusters, and its tags gain "cybersecurity" so it reaches the homepage.
 - **The 30 November article on Medium**: published in Banking On AI as *Treasury Is Going Corridor by Corridor, Not One Global Model* (story `5f2bd06300c8`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
 - **The 30 November article**: *Treasury Is Going Corridor by Corridor, Not One Global Model*, on the DBS and EY survey of 422 finance leaders in 11 markets and why treasury teams now judge liquidity, FX and banking needs corridor by corridor, with 34 translations. It joins the Treasury Automation and Wholesale Payments Rails topic clusters.

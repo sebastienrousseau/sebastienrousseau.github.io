@@ -380,6 +380,10 @@
     "2026-11-30-treasury-corridor-by-corridor": {
       "publication": "ai",
       "id": "5f2bd06300c8"
+    },
+    "2026-12-01-ai-linux-privilege-escalation-pipeline-cost": {
+      "publication": "ai",
+      "id": "6ed052711bba"
     }
   }
 }
