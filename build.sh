@@ -601,6 +601,7 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-include='workers/live-kpi.js' \
     --test-coverage-include='workers/clock.js' \
     workers/test_lang_router.mjs workers/test_edge_routes.mjs \
+    workers/test_edge_redirects.mjs \
     workers/test_crawl_redirects.mjs workers/test_live_kpi.mjs \
     workers/test_clock.mjs
   # ActivityPub sibling — same 100% line/branch/function coverage gate,

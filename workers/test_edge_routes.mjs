@@ -13,7 +13,8 @@
  *        --test-coverage-include='workers/edge-routes.js' \
  *        --test-coverage-functions=100 --test-coverage-lines=100 \
  *        --test-coverage-branches=100 \
- *        workers/test_lang_router.mjs workers/test_edge_routes.mjs
+ *        workers/test_lang_router.mjs workers/test_edge_routes.mjs \
+ *        workers/test_edge_redirects.mjs
  */
 import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
@@ -118,7 +119,7 @@ test('handler: EN page pass-through asks the edge to cache it', async () => {
     const res = await callHandler(makeRequest('https://sebastienrousseau.com/about/'));
     assert.equal(res.status, 200);
     assert.equal(calls.length, 1);
-    assert.deepEqual(calls[0].init, { cf: EDGE_HTML_CACHE });
+    assert.deepEqual(calls[0].init, { cf: EDGE_HTML_CACHE, redirect: 'manual' });
     // Browsers still revalidate every time; the edge holds the copy.
     assert.equal(res.headers.get('cache-control'), 'public, max-age=0, must-revalidate');
     for (const name of Object.keys(SECURITY_HEADERS)) assert.ok(res.headers.get(name), name);
@@ -131,7 +132,7 @@ test('handler: locale page and HEAD are edge-cached, keyed by their own path', a
     await callHandler(makeRequest('https://sebastienrousseau.com/de/', { method: 'HEAD' }));
     await callHandler(makeRequest('https://sebastienrousseau.com/', { headers: { Cookie: 'pref-lang=en' } }));
     assert.equal(calls.length, 3);
-    for (const c of calls) assert.deepEqual(c.init, { cf: EDGE_HTML_CACHE });
+    for (const c of calls) assert.deepEqual(c.init, { cf: EDGE_HTML_CACHE, redirect: 'manual' });
     assert.deepEqual(calls.map(c => new URL(c.url).pathname), ['/fr/a-propos/', '/de/', '/']);
   });
 });
@@ -413,7 +414,7 @@ test('SWR: a miss fetches origin and stores the 200 for EDGE_HTML_STALE', async 
     assert.equal(await res.text(), 'v1');
     await ctx.settle();
     assert.equal(calls.length, 1);
-    assert.deepEqual(calls[0].init, { cf: EDGE_HTML_CACHE });
+    assert.deepEqual(calls[0].init, { cf: EDGE_HTML_CACHE, redirect: 'manual' });
     const stored = cache.store.get(COPY);
     assert.equal(stored.headers.get('cache-control'), `public, max-age=${EDGE_HTML_STALE}`);
     assert.ok(Number(stored.headers.get(EDGE_STORED_AT)) > 0);
@@ -521,7 +522,7 @@ test('SWR: off without a cache or ctx, and never for assets', async () => {
     await fetchOrigin(new Request(PAGE), new URL(PAGE));
     await fetchOrigin(new Request(PAGE), new URL(PAGE), { waitUntil: 'no' }, fakeCache());
     await fetchOrigin(new Request('https://sebastienrousseau.com/main.css'), new URL('https://sebastienrousseau.com/main.css'), fakeCtx(), fakeCache());
-    assert.deepEqual(calls.map((c) => c.init), [{ cf: EDGE_HTML_CACHE }, { cf: EDGE_HTML_CACHE }, undefined]);
+    assert.deepEqual(calls.map((c) => c.init), [{ cf: EDGE_HTML_CACHE, redirect: 'manual' }, { cf: EDGE_HTML_CACHE, redirect: 'manual' }, undefined]);
   });
 });
 
@@ -588,7 +589,7 @@ test('deploy: a fresh copy from the previous build is not served after a deploy'
     await ctx.settle();
     const page = calls.filter((c) => !c.build).at(-1);
     assert.equal(page.url, `${PAGE}?__build=${BUILD_B}`);
-    assert.deepEqual(page.init, { cf: EDGE_HTML_CACHE });
+    assert.deepEqual(page.init, { cf: EDGE_HTML_CACHE, redirect: 'manual' });
     assert.equal(cache.store.get(COPY).headers.get(EDGE_BUILD), BUILD_B);
     const again = await fetchOrigin(new Request(PAGE), new URL(PAGE), ctx, cache);
     assert.equal(await again.text(), 'new');

@@ -285,6 +285,17 @@ export async function currentBuildId(origin) {
   return _buildCache.id;
 }
 
+// Origin fetches never follow redirects. GitHub Pages answers a page that
+// moved (a project site on its own domain, a slashless path) with a 301;
+// followed, the target page came back as a 200 and was stored and served
+// under the old path, so the old URL never redirected.
+const ORIGIN_INIT = { cf: EDGE_HTML_CACHE, redirect: 'manual' };
+
+/** Origin answers that end a page at this URL: it moved, or it is gone. */
+function endsPage(status) {
+  return (status >= 300 && status < 400) || status === 404 || status === 410;
+}
+
 function pageKey(url) {
   return new Request(`${url.origin}${EDGE_COPY_PREFIX}${url.pathname}`, { method: 'GET' });
 }
@@ -304,8 +315,9 @@ async function storePage(cache, key, res, build) {
 }
 
 async function revalidate(cache, key, url, build) {
-  const res = await fetch(new Request(originUrl(url, build), { method: 'GET' }), { cf: EDGE_HTML_CACHE });
+  const res = await fetch(new Request(originUrl(url, build), { method: 'GET' }), ORIGIN_INIT);
   if (res.status === 200) await storePage(cache, key, res, build);
+  else if (endsPage(res.status)) await cache.delete(key);
 }
 
 function servedCopy(hit, method) {
@@ -341,12 +353,15 @@ function withoutBuildParam(res, url) {
   return new Response(res.body, { status: res.status, headers });
 }
 
-/** Origin fetch for a miss; a copy from an older build is the fallback. */
+/**
+ * Origin fetch for a miss; a copy from an older build is the fallback,
+ * unless the origin says the page moved or is gone.
+ */
 async function fetchFresh(request, url, build, fallback) {
   const target = build ? new Request(originUrl(url, build), request) : request;
   try {
-    const res = withoutBuildParam(await fetch(target, { cf: EDGE_HTML_CACHE }), url);
-    return res.status === 200 || !fallback ? res : null;
+    const res = withoutBuildParam(await fetch(target, ORIGIN_INIT), url);
+    return res.status === 200 || !fallback || endsPage(res.status) ? res : null;
   } catch (err) {
     if (!fallback) throw err;
     return null;
@@ -361,6 +376,8 @@ async function fetchPageSwr(request, url, ctx, cache) {
   if (!res) return servedCopy(hit, request.method);
   if (res.status === 200 && request.method === 'GET') {
     ctx.waitUntil(storePage(cache, key, res.clone(), build));
+  } else if (hit && endsPage(res.status)) {
+    ctx.waitUntil(cache.delete(key));
   }
   return res;
 }
@@ -385,7 +402,7 @@ function asNotFound(res, method) {
 
 function fetchPage(request, url, ctx, cache) {
   if (cache && typeof ctx?.waitUntil === 'function') return fetchPageSwr(request, url, ctx, cache);
-  return fetch(request, { cf: EDGE_HTML_CACHE });
+  return fetch(request, ORIGIN_INIT);
 }
 
 /** The not-found page for `url`'s locale, else English, as a 404; null when neither loads. */
