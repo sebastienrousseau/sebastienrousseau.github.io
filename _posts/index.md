@@ -22,7 +22,7 @@ image_alt: "Black and White Portrait of Sebastien Rousseau"
 image_height: "162"
 image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "banking, financial services, artificial intelligence, post-quantum cryptography, blockchain technology, transformation, innovation, technology, future, Sebastien Rousseau"
+keywords: "banking, financial services, artificial intelligence, post-quantum cryptography, payments, ISO 20022, transformation, innovation, technology, future, Sebastien Rousseau"
 last_reviewed: "2026-10-15"
 language: "en-GB"
 layout: "index"
@@ -46,7 +46,7 @@ revisit-after: "7 days"
 robots: "index, follow"
 short_name: "sebastienrousseau"
 subtitle: "AI, Banking & Financial Services Expert · Senior Product Manager – Wholesale Payments & API at HSBC Commercial & Investment Bank · Applied AI · ISO 20022 · Post-Quantum Cryptography"
-tags: "banking, financial services, artificial intelligence, post-quantum cryptography, blockchain technology, transformation, innovation, technology, future, Sebastien Rousseau"
+tags: "banking, financial services, artificial intelligence, post-quantum cryptography, payments, ISO 20022, transformation, innovation, technology, future, Sebastien Rousseau"
 theme-color: "0, 67, 165"
 title: "Sebastien Rousseau · Post-Quantum & ISO 20022 for Banking"
 url: "https://sebastienrousseau.com"
@@ -366,12 +366,12 @@ site_software: "Static Site Generator, Rust"
 <p class="feat-eyebrow">Newsletter · Banking On Quantum</p>
 <h2 id="newsletter-h" class="feat-headline center">Monthly briefings for senior banking architects.</h2>
 <p class="feat-sub center">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails. No spam, unsubscribe in one click.</p>
-<form class="ap-newsletter" action="/contact/" method="get" aria-label="Newsletter signup">
+<form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="post" aria-label="Newsletter signup">
 <label for="home-newsletter-email" class="visually-hidden">Work email address</label>
 <div class="ap-newsletter-row">
 <input id="home-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />
-<input type="hidden" name="subject" value="newsletter" />
-<input type="hidden" name="message" value="Please subscribe me to the Banking On Quantum newsletter." />
+<input type="hidden" name="_subject" value="New newsletter subscriber" />
+<input type="hidden" name="_resource" value="newsletter" />
 <button type="submit">Subscribe</button>
 </div>
 </form>

@@ -1,0 +1,35 @@
+# Fails when the certificate readers are served expires within 21 days.
+#
+# On 2026-12-02 the apex records were switched to DNS-only and readers
+# reached GitHub Pages directly, whose certificate had expired on
+# 2026-11-07: its renewal failed while Cloudflare terminated TLS, and
+# nothing looked at the certificate the public actually receives. This
+# job connects as a reader does (full chain and hostname verification),
+# so it covers the Cloudflare edge certificate today and the GitHub Pages
+# one whenever the records are DNS-only.
+name: cert-expiry
+
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cert-expiry
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Served certificates valid for 21 days or more
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Check the apex and www
+        run: python3 scripts/seo_and_audit/check_cert_expiry.py

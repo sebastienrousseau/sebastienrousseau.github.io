@@ -4,7 +4,7 @@
 **Author:** Sebastien Rousseau
 **Status:** Accepted
 **Date:** 2026-06-26
-**Related:** [Improvement Plan 2026](../improvement-plan-2026.md) Phase 2.1 / 2.2; [ADR-0002](0002-pin-build-toolchains.md)
+**Related:** [Improvement Plan 2026](../audits/improvement-plan-2026.md) Phase 2.1 / 2.2; [ADR-0002](0002-pin-build-toolchains.md)
 
 ---
 

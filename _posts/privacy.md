@@ -24,7 +24,7 @@ image_height: "162"
 image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "privacy notice, UK GDPR, PECR, contact form, Formspree, reCAPTCHA, anonymous counts, cookies, local storage, data rights, Information Commissioner's Office"
-last_reviewed: "2026-11-09"
+last_reviewed: "2026-12-02"
 language: "en-GB"
 layout: "link"
 locale: "en_GB"
@@ -131,6 +131,8 @@ You can read every page without giving any personal data. The site sets no cooki
 **E-mail.** If you write to me directly, I use your message only to reply and keep it for up to 24 months.
 
 ### Newsletter
+
+**Sign-up form.** When you use the newsletter form on this site, your e-mail address goes to Formspree, which forwards it to me by e-mail so I can subscribe you. Lawful basis: consent (you ask to be subscribed).
 
 The Banking On Quantum newsletter is run on its own platform at [news.bankingonquantum.com](https://news.bankingonquantum.com), under that platform's privacy notice. This site does not keep subscriber lists.
 

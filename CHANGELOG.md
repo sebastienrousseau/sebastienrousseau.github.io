@@ -12,44 +12,282 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-Search recovery, second attempt. Search Console shows a site-wide demotion from 11 September 2026 (daily impressions from about 1,000 to about 20, English included) that followed the late-August surge of machine-translated pages and URL renames, and v0.0.30 did not reverse it. See [ADR-0015](docs/adr/0015-url-freeze-and-english-only-index.md).
+## [0.0.75] - 2026-12-02
+
+### Added
+
+- **A daily check on the certificate readers are served** (`cert-expiry.yml`, `scripts/seo_and_audit/check_cert_expiry.py`): it connects to the apex and `www` as a browser does and fails when the certificate expires within 21 days. On 2 December the apex served GitHub Pages' certificate, expired since 7 November, for part of the afternoon while the records were DNS-only, and no check looked at it.
+- **One plan in the repository**: `docs/IMPLEMENTATION-PLAN.md` is the plan in force, linked from the README and ROADMAP; the three plans of 15 October move to `docs/audits/` with a superseded banner, and a test keeps any other plan out of `docs/`.
+- **A dated CHANGELOG section for every merged version**: the Unreleased entries since 0.0.44 are split into 0.0.45 to 0.0.74, one section per pull request, so each version can be tagged and released.
+
+### Changed
+
+- **The home page keywords and tags drop "blockchain technology"** and name payments and ISO 20022, which the site covers.
+
+### Fixed
+
+- **A page that moved at the origin redirects again**: the Worker's edge copy of a page was refreshed with a fetch that followed redirects, so when GitHub Pages started answering `/euxis/` with a 301 to `https://docs.euxis.co/`, the refresh stored the docs page under `/euxis/` and kept serving it; any other non-200 answer left the old copy in place too. Origin fetches now pass redirects through (`redirect: 'manual'`), and a redirect, 404 or 410 from the origin removes the copy, including one from an older build. A 5xx or network error still serves the copy (`workers/test_edge_redirects.mjs`)
+- **The newsletter form no longer puts the e-mail address in a URL**: the form on the home page and in the footer of every page sent the address by GET to `/contact/`, so it landed in the URL, browser history and request logs, and nobody was subscribed until a second form was sent. It now posts to the Formspree form the ISO 20022 MCP hub already uses for newsletter sign-ups, and the privacy notice says so. A test fails on any form with an e-mail field that does not POST.
+
+## [0.0.74] - 2026-12-02
 
 ### Added
 
 - **The 2 December article on Medium**: published in Banking On AI as *Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees* (story `3e6edcffefc5`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.73] - 2026-12-02
+
+### Added
+
 - **The 2 December article**: *Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees*, on a sampling-based protocol that commits to a model's inference trace and spot-checks a few random paths, trading some soundness for proving times in milliseconds to catch a provider serving a different model from the one it advertised, with 34 translations. It joins the Generative AI & LLMs and AI Governance & Regulation topic clusters, and its tags gain "AI" so it reaches the homepage.
+
+### Fixed
+
+- **ws advisory in the CI tools (GHSA-37g9-w4hg-h9qr, high)**: ws before 7.5.14 and 8.23.0 can exhaust memory answering unbounded pings, and the npm audit gate failed on main. Overrides in the visual, pa11y and Lighthouse tool manifests now require ws 8.23.0 or later (and 7.5.14 or later where Lighthouse still uses ws 7), and the three lockfiles are regenerated with npm 10.
+
+## [0.0.72] - 2026-12-01
+
+### Added
+
 - **The 1 December article on Medium**: published in Banking On AI as *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost* (story `6ed052711bba`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.71] - 2026-12-01
+
+### Added
+
 - **The 1 December article**: *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost*, on how OpenAI's pipeline turned 2,308 Linux kernel findings into 948 privilege escalation exploits for $1.2 million and why triage, not discovery, was the bottleneck, with 34 translations. It joins the Generative AI & LLMs and Operational Resilience & DORA topic clusters, and its tags gain "cybersecurity" so it reaches the homepage.
+
+### Changed
+
+- **Dependencies**: types-PyYAML 6.0.12.20261122 and google-auth 2.63.1 (Dependabot #567); github/codeql-action 4.39.5 and sigstore/cosign-installer 4.1.4, each pin checked against its release tag (Dependabot #568).
+
+### Fixed
+
+- **A dead PQShield source link**: `pqshield.com/pqc-transition-roadmaps-and-guidance/` returns 404, so the 14 May post-quantum migration article and its 29 translations now cite the Wayback Machine snapshot of 20 October 2026 (link audit issue #569).
+
+## [0.0.70] - 2026-11-30
+
+### Added
+
 - **The 30 November article on Medium**: published in Banking On AI as *Treasury Is Going Corridor by Corridor, Not One Global Model* (story `5f2bd06300c8`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.69] - 2026-11-30
+
+### Added
+
 - **The 30 November article**: *Treasury Is Going Corridor by Corridor, Not One Global Model*, on the DBS and EY survey of 422 finance leaders in 11 markets and why treasury teams now judge liquidity, FX and banking needs corridor by corridor, with 34 translations. It joins the Treasury Automation and Wholesale Payments Rails topic clusters.
+
+### Fixed
+
+- **A passing unit-test run no longer leaves 1.4 GB behind**: the session fixture copies the working tree into pytest's temp directory, and pytest kept the last three runs, so each run left a 1.4 GB copy and parallel or repeated runs piled up 60 GB on one laptop. `tmp_path_retention_policy = "failed"` in `pyproject.toml` now removes the copy when every test passes and keeps it when one fails.
+
+## [0.0.68] - 2026-11-29
+
+### Added
+
 - **Twelve October and November articles on Medium**: the 19 November NIST IR 8547 article is in Banking On Quantum (story `2386f44cb717`) and the 18 November JevAct article in Banking On AI (`295b1a02b925`). Ten more are scheduled in Banking On AI, one a day at 09:00 GMT from 30 November to 9 December: treasury automation (`2f2f7d906991`), the FCA and AI (`b34d36000c5a`), agentic AI and task exposure (`2857e358eaae`), modernisation (`40071e9f3893`), progression-free sets (`84366eece501`), physical AI and workforce governance (`a49b4a59031e`), LeRobot (`d92d2cb968af`), in-memory compute (`aa7fd800f1a1`), humanoid robotics (`9f97163d0db4`) and the machine learning textbook (`f4357ee78f58`). Each canonical link points to the article here, and all twelve are recorded in `_data/medium/publications.json`.
 - **Scheduled Medium stories wait for their publish day**: a `publications.json` entry may carry `live_from` (YYYY-MM-DD), and `_medium.py` leaves it out of the "Also published in" line and the publication listings until the build date reaches it, because a scheduled story's URL does not resolve before Medium publishes it. The build date follows `SOURCE_DATE_EPOCH`, so reproducible builds still agree.
-- **The 29 November article**: *From Vulnerability Lists to Exposure Management: UK Regulators on AI*, on what the PRA, FCA and Bank of England say AI changes about cyber resilience and why firms should move from vulnerability to exposure management, with 34 translations. It joins the AI Governance & Regulation and Operational Resilience & DORA topic clusters.
-- **The 28 November article**: *Proving Signal Correct at the Machine-Code Level with AlphaProof Code*, on Google DeepMind's AlphaProof Code and its machine-checked Lean proofs for libsignal's compiled binary, with 34 translations. It joins the Post-Quantum Cryptography and Generative AI & LLMs topic clusters.
-- **The 27 November article**: *Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators*, on the PRA, FCA and Bank of England effective practices for quantum-related cyber risk (19 November 2026), with 34 translations.
+
+### Fixed
+
+- **The progression-free sets banner has a true description**: its alt text described abstract geometric light structures, but the photo shows a white Pepper robot holding a tablet. The English article and its 34 translations now say so.
+
+## [0.0.67] - 2026-11-29
+
+### Added
+
 - **The 29 November article on Medium**: published in Banking On AI as *From Vulnerability Lists to Exposure Management: UK Regulators on AI* (story `454788447f5d`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.66] - 2026-11-29
+
+### Added
+
+- **The 29 November article**: *From Vulnerability Lists to Exposure Management: UK Regulators on AI*, on what the PRA, FCA and Bank of England say AI changes about cyber resilience and why firms should move from vulnerability to exposure management, with 34 translations. It joins the AI Governance & Regulation and Operational Resilience & DORA topic clusters.
+
+### Fixed
+
+- **Heading ids stay unique when a suffix meets a natural slug**: on the Korean 21 November page one card title slugified to `ai-3` and a third `ai` title was suffixed to `ai-3` as well, so pa11y failed on a duplicate id. The anchor pass now records every id it emits and steps past any already on the page.
+
+## [0.0.65] - 2026-11-29
+
+### Changed
+
+- **Re-dated draft**: *Supervising the Chain: Risk-Adjusted Autonomy for Agentic Banking* moved from 28 November to 8 December, the first free day in the queue, since the 28 November slot went to the AlphaProof Code article.
+
+## [0.0.64] - 2026-11-28
+
+### Added
+
 - **The 28 November article on Medium**: published in Banking On AI as *Proving Signal Correct at the Machine-Code Level with AlphaProof Code* (story `bc31ca5d7bbf`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.63] - 2026-11-28
+
+### Added
+
+- **The 28 November article**: *Proving Signal Correct at the Machine-Code Level with AlphaProof Code*, on Google DeepMind's AlphaProof Code and its machine-checked Lean proofs for libsignal's compiled binary, with 34 translations. It joins the Post-Quantum Cryptography and Generative AI & LLMs topic clusters.
+
+## [0.0.62] - 2026-11-28
+
+### Added
+
 - **The 27 November article on Medium**: published in Banking On Quantum as *Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators* (story `930fcdfd4837`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.61] - 2026-11-27
+
+### Added
+
+- **The 27 November article**: *Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators*, on the PRA, FCA and Bank of England effective practices for quantum-related cyber risk (19 November 2026), with 34 translations.
+
+### Fixed
+
+- **One github.com 503 no longer turns deploy-drift red**: the hourly check asks github.com for `docs/sigstore.md`, and four runs (25, 26 and twice on 27 November) failed on a single 503 to that request with nothing wrong on the site. Both `curl` calls in the step now retry up to three times.
+- **Version references agree again, and CI checks them**: `pyproject.toml` said 0.0.40, `CITATION.cff` 0.0.33, and `docs/releases/v0.0.44.md` did not exist, so `make verify` stopped at its first step. All three now name 0.0.44, the notes match the published release (with its checksums), and the daily release-drift workflow runs `verify-release-versions.sh`.
+
+## [0.0.60] - 2026-11-27
+
+### Fixed
+
+- **The hourly deploy-drift check expects the homepage it is built to show**: from 26 November 2026 it failed every hour because the newest RSS item, the off-pillar celestial holography article, was not on the homepage. The homepage lists only the three newest pillar articles (`regen_homepage.py`), so `check_live_content.py` now expects exactly those three, picked by the same code, and still requires the newest feed item on `/articles/`.
+
+## [0.0.59] - 2026-11-27
+
+### Added
+
 - **The 26 November article on Medium**: published in Banking On Quantum as *Celestial Holography: Can Flat-Space Gravity Be a 2D Theory?* (story `9657ee0de9d9`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+### Changed
+
+- **ssg 0.0.77**: crates.io publishes ssg 0.0.77, and the pin in every workflow, `mise.toml` and the README setup line moves to it from 0.0.76 in one change, as the last bump did. The full build passes with 0.0.77.
+
+## [0.0.58] - 2026-11-26
+
+### Added
+
 - **The 26 November article**: *Celestial Holography: Symmetry Turns Soft Physics into a Dual Theory*, with 34 translations. 24 romanisation-lexicon entries (eight each for ja, zh-hans and zh-hant) let the Japanese and Chinese titles derive their slugs; four more (一个, 一個, 把, 变成/變成) were left out because they would change the derived slugs of three published Chinese pages.
+
+### Changed
+
+- **The homepage clock is the GitHub profile's clock**: the hero showed its own lattice clock, drawn by the theme and `main.js`, while the profile showed the profile repository's, with a variation for each of 58 holidays. The hero now shows the profile's clock-only panel from `/api/clock/clock-<light|dark>.svg`, served by the lang-router Worker from the same calendar and London time as the profile's hero, so the two match on every day of the year. The theme's inline clock, its 167 lines of JavaScript and its styles are gone. Off the edge, and when the Worker cannot reach the profile, the origin serves a stopped copy of the everyday panel (`assets/clock/`, `make clock-sync`).
+- **The headline figures are the profile's, live**: the four figures the homepage shares with the GitHub profile (all-time downloads, downloads in the last 30 days, GitHub stars, packages published) came from `profile.json` only when the site deployed, while the profile refreshes them every three hours, so the two drifted apart between deploys. The Worker now rewrites them on every page from the strings the profile's numbers panel prints (`numbers.display`, edge-cached for five minutes, `workers/live-kpi.js`), and the build prints the same strings. The English home description no longer quotes figures ("199 audited packages, 54M+ downloads" had gone stale), as a meta description cannot follow them live.
+
+### Fixed
+
+- **The 26 November article has its tags, pillar link and article navigation**: none of its tags matched a canonical tag, so its 35 pages had no tag badges, no pillar hub link and no related-reading strip. Without the strip, the cluster links landed between the article body and `</main>`, where the prev/next, cite and reuse panels anchor, so those were left out too, and CI failed `test_every_article_links_its_pillar_hub_in_its_locale` and `validate_jsonld`. The article is now tagged `research`; it is the site's first physics article, and no tag covers quantum gravity.
+- **Compact figures print like the profile's**: the build printed 2,000,000 as "2.0M" and 10,000 as "10.0K" where the profile prints "2M" and "10K".
+- **`/publish-today` no longer rewrites `_layouts/`**: its listings step ran `gen_layouts.py`, which ADR-0014 replaced with `make theme-sync`, and on 26 November it reverted three theme-synced layouts (the playlist hero contrast fixes among them). The routine, `publish-daily.sh` and `make regenerate` drop the generator, and the routine's hand rotation of the homepage grid, which `regen_homepage.py` now does at build time, becomes a note.
+
+## [0.0.57] - 2026-11-26
+
+### Fixed
+
+- **Redirects no longer hand crawlers a new URL**: GitHub Pages copies the query string into its own redirects, so the `?__build=<id>` the Worker adds to a page fetch came back in `Location` (`/static-site-generator/` answered with `...?__build=55a58dbd40...`). The Worker drops the parameter from `Location`, and a request that still carries it gets a 301 to the same URL without it.
+- **Search Console's remaining 404s and duplicates have a redirect**: the 26 November 2026 report listed 248 404s, all but 22 of which already redirected. The Worker now sends `/<page>/index.html` to `/<page>/` (Google kept choosing between the two), a Markdown link or a quoted attribute left inside a URL to its page, a URL pattern read as a link (`/*`, `/contact/*`) home, and `/mcp/` to the ISO 20022 MCP Suite page. `_data/redirects/articles.json` gains eight English URLs: four mangled by a translation pass, the Spanish slug of the 27 May article used at the root, and three links to articles that were never published, each sent to the closest published one. Old slugs with non-ASCII letters now match their redirect entry.
+- **No more URLs read out of the speculation rules**: Googlebot took the inline rules' `href_matches` patterns (`/*`, `/*.pdf`, `/_csp/*`, `/contact/*`) for links. The rules now exclude the same targets with CSS selectors, so nothing in them looks like a path. `robots.txt` also keeps every crawler out of `/cdn-cgi/`, where Cloudflare's email-obfuscation link was reported as a 404.
+
+## [0.0.56] - 2026-11-26
+
+### Added
+
+- **The 25 November article on Medium**: linked to its copy in Banking On Quantum and recorded in `_data/medium/publications.json`.
+
+## [0.0.55] - 2026-11-25
+
+### Added
+
+- **Twelve pages in the indexed locales**: the glossary, editorial standards, search, the four ISO 20022 MCP Suite pages, three project pages and two checklists, which had no translation, are published in each of the twelve indexed locales with their hreflang clusters and sitemap entries.
+
+## [0.0.54] - 2026-11-25
+
+### Changed
+
+- **Deploy-aware edge copies, the 25 November article and the clicked locales**: the Worker's cached pages follow each deploy and its 404s are real, the 25 November article is published with its 34 translations, the twelve locales that earned clicks before the September drop are indexed again, and the "BA" favicon is replaced by an SR monogram.
+
+## [0.0.53] - 2026-11-24
+
+### Added
+
+- **Six articles queued for 2 to 7 December**: each fact-checked against its source, one a day.
+
+## [0.0.52] - 2026-11-24
+
+### Changed
+
+- **The homepage package count is live**: "Creator of 179 open-source packages" in the home credentials line was plain text in the theme. It is now a `packages_published` KPI span, filled from `metrics.json` like the numbers rail (theme commit on `site-pin/kpi-packages`, THEME_SHA moved to it). A new test fails on the old layout.
+- **The homepage description quotes today's figures**: the meta and social descriptions said "179 audited packages, 51M+ downloads", now "199 audited packages, 54M+ downloads", the figures `profile.json` gives on 24 November 2026. The KPI rail's source fallbacks move to the same numbers; the build still fills the rail from `metrics.json`.
+
+## [0.0.51] - 2026-11-24
+
+### Fixed
+
+- **A late artifact listing no longer fails the deploy**: `actions/deploy-pages` asks for the run's artifacts once, seconds after `github-pages` is uploaded in the same job, and twice on 24 November 2026 the listing still left it out ("Found 8 artifact(s)", then "No artifacts named github-pages"): main's run for #545 and both attempts of the run for #546. When that first attempt fails, `ci.yml` now waits 60 seconds and deploys again. The failure comes before a deployment is created, so the second attempt starts clean; `verify_deploy.py` checks whichever attempt deployed.
+- **The homepage numbers match the GitHub profile**: `fetch_metrics.py` counted its own downloads (PyPI last-month figures for three pinned packages added to crates.io all-time totals for the first 100 crates, no npm) and kept the higher of each figure and the committed snapshot, so the 30-day downloads stayed at 3.7M and the package count at 179 while the profile, which counts all three registries, read 2.5M and 199. Downloads, stars and packages now come from the profile's `profile.json`, so both pages show the same four numbers; the committed snapshot is kept only when that file cannot be read.
+
+## [0.0.50] - 2026-11-24
+
+### Fixed
+
+- **Scorecard back on 2.5.0**: Dependabot #544 moved `ossf/scorecard-action` to 2.6.0, whose image cannot be pulled (its ghcr.io index names deleted manifests, ossf/scorecard-action#1752), so the Scorecard workflow failed on main after #545. It is pinned to 2.5.0 again, and Dependabot skips exactly 2.6.0.
+
+## [0.0.49] - 2026-11-24
+
+### Added
+
 - **Three articles, 22 to 24 November 2026**: *Firms Buy Their Most Material AI and Govern It Through the Vendor*, *Composite ML-DSA: A Post-Quantum Hybrid as One Atomic Algorithm* and *Super-agents: why one session per task stops scaling*, each with 34 translations. The 24 November article's reference now links the DeepSeek Harness post it cites.
 - **A Medium filter on `/articles/`**: a third dropdown, next to Category and Year, opens Banking On AI, Banking On Quantum or Banking On Cloud Native; "All publications" opens a new hub at `/articles/medium/` listing every article the three carry. It replaces the "On Medium:" links row and sits on every English listing page, year archive and publication archive (with that publication selected). The publication archives also gain the Category and Year filters.
+
+### Changed
+
+- **Dependencies (Dependabot #543 and #544)**: CodeQL 4.39.3 to 4.39.4 in the workflows; PyYAML 6.0.4, ruff 0.17.6, google-auth 2.63.0 and cyclonedx-bom 9.0.0 (with cyclonedx-python-lib 11.12.0, the minimum 9.0 needs). #543 bumped the requirement pins but not the hash-pinned locks CI installs, so `test_requirements_locks_agree.py` failed; the locks are regenerated with `scripts/security/lock-deps.sh`. `gen-sbom.sh` still writes a CycloneDX 1.6 SBOM with cyclonedx-bom 9.
+
+### Fixed
+
+- **A dropped connection no longer fails the deploy gate**: `verify_deploy.py` caught `URLError` and timeouts only, so when the origin closed a connection without answering (`http.client.RemoteDisconnected`) the script died with a traceback instead of retrying, and `main`'s build-audit run for #542 went red after a good deploy. Network errors of every kind now become a retryable problem; a new test fails without the change.
+
+## [0.0.48] - 2026-11-23
+
+### Changed
+
+- **Banking On Cloud Native on its own domain**: Medium linked news.bankingoncloudnative.com on 23 November 2026, so the publication's link on the homepage and `/articles/` points there, like the other two.
+
+### Fixed
+
+- **The homepage froze on an old build**: the Worker's stale-while-revalidate copy was stored under the page URL, the same zone-cache key its refresh fetch reads, so every refresh got the old copy back and stored it again. Busy pages never fell out of the cache: the homepage served the 21 November build through two deploys (`deploy-drift` failed on it). The copy now lives under `/__edge-copy/<path>`, and a test that models the shared cache reproduces the loop and passes with the fix.
+- **AI governance articles were kept off the homepage**: `regen_homepage.py` matched pillar tags exactly, so `AI governance` missed the `ai-governance` pillar and the 20 and 21 November articles never made the three-card row (the `deploy-drift` live check failed on it). Tags now match regardless of case and of spaces, hyphens or underscores.
+- **The Jev article's banner described another detector**: its `banner_alt` (English and Thai) named Binoculars token cross-perplexity, a method the article never mentions. It now describes the image and Jev's calibrated probabilities, matching the Medium copy.
+- **The Banking On AI band undercounted its stories**: the five stories recorded on 23 November were not rendered into the homepage and `/articles/` band, which still read 21 articles and showed an older lead image. `gen_articles.py` brings it to 26, led by the 21 November article.
+
+## [0.0.47] - 2026-11-23
+
+### Added
+
 - **The three Medium publications on the site**: `_data/medium/publications.json` maps 60 English articles to their Medium copies in Banking On AI, Banking On Quantum and Banking On Cloud Native (each copy's canonical link points here). Each syndicated article gets an "Also published in <publication> on Medium" line under the byline; `/articles/` links to a new English archive per publication at `/articles/medium/<publication>/`; the homepage and the `articles.md` source gain a three-card publications band generated by `gen_articles.py`. `/publish-today` gains a Medium submission step, so every new article is also submitted to its publication.
+
+### Changed
+
+- **French is indexed again**: `_data/seo/locale-indexing.json` lists `en` and `fr`, on the author's decision (ADR-0015 amendment of 22 November 2026). French pages drop `noindex`, return to the sitemap and join English in every hreflang cluster; the other 33 locales stay `noindex, follow`.
+
+### Fixed
+
+- **Old PDF links of translated articles 301 to a 404**: the first `/api/pdf/<slug>.pdf` form carried no locale, so a translated slug such as `2025-09-01-pagos-resistentes-al-cuantico-epaa` was sent to the root, where it does not exist. `build_worker_assets.py` now emits `worker-assets/article-locales.json` (every dated article slug, built or a redirect stub, mapped to its locale), and the Worker sends the URL to `/<lang>/<slug>/`; a slug that was never an article answers 410 Gone. Search Console listed these among its 679 `/api/pdf/` URLs.
+- **Earlier slugs of the localised credit page are 404**: each locale's `made-with-static-site-generator` page was renamed twice (from the `made-with-shokunin` key, then to the `static-site-generator` wording), and only two locales kept a redirect. `_data/redirects/articles.json` now maps all 36 earlier slugs to the current page.
+
+## [0.0.46] - 2026-11-22
+
+### Added
+
+- **The 20 and 21 November articles**: the two articles on the Bank of England and FCA 2026 AI survey, queued in `_drafts` but never promoted, are published in English and 34 languages.
+
+## [0.0.45] - 2026-11-21
+
+Search recovery, second attempt. Search Console shows a site-wide demotion from 11 September 2026 (daily impressions from about 1,000 to about 20, English included) that followed the late-August surge of machine-translated pages and URL renames, and v0.0.30 did not reverse it. See [ADR-0015](docs/adr/0015-url-freeze-and-english-only-index.md).
+
+### Added
+
 - **URL freeze**: `check_url_freeze.py` runs on every pull request and fails when a published `_posts` page is deleted or renamed or a `slugs.json` value changes. Replayed against 26 August to 3 September it reports 5,180 such changes. `translate_post.py --rederive-slugs` now refuses to rename a published locale post.
 - **Quantum-safe readiness checklist (free PDF)**: a 20-step first-assessment checklist built on EPAA's November 2026 paper *From Awareness to Action*, at `/resources/quantum-safe-readiness-checklist.pdf`, with a landing page at `/resources-quantum-safe-readiness-checklist/` (direct download, or the same Formspree form as the pacs.008 checklist, tagged with its own `_resource`). The 16 November article links to it. It is my own reading of the paper, checked claim by claim against the paper's text, not a copy: the EPAA papers carry no reuse grant, so they stay links to EPAA's site.
 
 ### Changed
 
-- **Dependencies**: types-PyYAML 6.0.12.20261122 and google-auth 2.63.1 (Dependabot #567); github/codeql-action 4.39.5 and sigstore/cosign-installer 4.1.4, each pin checked against its release tag (Dependabot #568).
-- **Re-dated draft**: *Supervising the Chain: Risk-Adjusted Autonomy for Agentic Banking* moved from 28 November to 8 December, the first free day in the queue, since the 28 November slot went to the AlphaProof Code article.
-- **ssg 0.0.77**: crates.io publishes ssg 0.0.77, and the pin in every workflow, `mise.toml` and the README setup line moves to it from 0.0.76 in one change, as the last bump did. The full build passes with 0.0.77.
-- **The homepage clock is the GitHub profile's clock**: the hero showed its own lattice clock, drawn by the theme and `main.js`, while the profile showed the profile repository's, with a variation for each of 58 holidays. The hero now shows the profile's clock-only panel from `/api/clock/clock-<light|dark>.svg`, served by the lang-router Worker from the same calendar and London time as the profile's hero, so the two match on every day of the year. The theme's inline clock, its 167 lines of JavaScript and its styles are gone. Off the edge, and when the Worker cannot reach the profile, the origin serves a stopped copy of the everyday panel (`assets/clock/`, `make clock-sync`).
-- **The headline figures are the profile's, live**: the four figures the homepage shares with the GitHub profile (all-time downloads, downloads in the last 30 days, GitHub stars, packages published) came from `profile.json` only when the site deployed, while the profile refreshes them every three hours, so the two drifted apart between deploys. The Worker now rewrites them on every page from the strings the profile's numbers panel prints (`numbers.display`, edge-cached for five minutes, `workers/live-kpi.js`), and the build prints the same strings. The English home description no longer quotes figures ("199 audited packages, 54M+ downloads" had gone stale), as a meta description cannot follow them live.
-- **The homepage package count is live**: "Creator of 179 open-source packages" in the home credentials line was plain text in the theme. It is now a `packages_published` KPI span, filled from `metrics.json` like the numbers rail (theme commit on `site-pin/kpi-packages`, THEME_SHA moved to it). A new test fails on the old layout.
-- **The homepage description quotes today's figures**: the meta and social descriptions said "179 audited packages, 51M+ downloads", now "199 audited packages, 54M+ downloads", the figures `profile.json` gives on 24 November 2026. The KPI rail's source fallbacks move to the same numbers; the build still fills the rail from `metrics.json`.
-- **Dependencies (Dependabot #543 and #544)**: CodeQL 4.39.3 to 4.39.4 in the workflows; PyYAML 6.0.4, ruff 0.17.6, google-auth 2.63.0 and cyclonedx-bom 9.0.0 (with cyclonedx-python-lib 11.12.0, the minimum 9.0 needs). #543 bumped the requirement pins but not the hash-pinned locks CI installs, so `test_requirements_locks_agree.py` failed; the locks are regenerated with `scripts/security/lock-deps.sh`. `gen-sbom.sh` still writes a CycloneDX 1.6 SBOM with cyclonedx-bom 9.
-- **Banking On Cloud Native on its own domain**: Medium linked news.bankingoncloudnative.com on 23 November 2026, so the publication's link on the homepage and `/articles/` points there, like the other two.
-- **French is indexed again**: `_data/seo/locale-indexing.json` lists `en` and `fr`, on the author's decision (ADR-0015 amendment of 22 November 2026). French pages drop `noindex`, return to the sitemap and join English in every hreflang cluster; the other 33 locales stay `noindex, follow`.
 - **English is the only indexed locale**: `_data/seo/locale-indexing.json` lists `en` only. All 34 locales stay published and in the language switcher with `noindex, follow`, out of the sitemaps and out of hreflang clusters. A locale returns once its translations are reviewed by a person.
 - **Thin listings are noindex**: tag and category term pages and page 2+ of every listing carry `noindex, follow` (`postbuild_lib/thin_listings.py`), which covers most of the 939 "Crawled - currently not indexed" URLs. Hubs, first pages and topics stay indexable.
 - **Unique titles run before the indexing policy**: `finalize_seo.py` disambiguates titles before marking locales noindex, so a noindexed locale keeps its own-language title (French `Articles` keeps its locale suffix instead of matching the English page).
@@ -58,30 +296,6 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Fixed
 
-- **ws advisory in the CI tools (GHSA-37g9-w4hg-h9qr, high)**: ws before 7.5.14 and 8.23.0 can exhaust memory answering unbounded pings, and the npm audit gate failed on main. Overrides in the visual, pa11y and Lighthouse tool manifests now require ws 8.23.0 or later (and 7.5.14 or later where Lighthouse still uses ws 7), and the three lockfiles are regenerated with npm 10.
-- **A dead PQShield source link**: `pqshield.com/pqc-transition-roadmaps-and-guidance/` returns 404, so the 14 May post-quantum migration article and its 29 translations now cite the Wayback Machine snapshot of 20 October 2026 (link audit issue #569).
-- **A passing unit-test run no longer leaves 1.4 GB behind**: the session fixture copies the working tree into pytest's temp directory, and pytest kept the last three runs, so each run left a 1.4 GB copy and parallel or repeated runs piled up 60 GB on one laptop. `tmp_path_retention_policy = "failed"` in `pyproject.toml` now removes the copy when every test passes and keeps it when one fails.
-- **The progression-free sets banner has a true description**: its alt text described abstract geometric light structures, but the photo shows a white Pepper robot holding a tablet. The English article and its 34 translations now say so.
-- **Heading ids stay unique when a suffix meets a natural slug**: on the Korean 21 November page one card title slugified to `ai-3` and a third `ai` title was suffixed to `ai-3` as well, so pa11y failed on a duplicate id. The anchor pass now records every id it emits and steps past any already on the page.
-- **One github.com 503 no longer turns deploy-drift red**: the hourly check asks github.com for `docs/sigstore.md`, and four runs (25, 26 and twice on 27 November) failed on a single 503 to that request with nothing wrong on the site. Both `curl` calls in the step now retry up to three times.
-- **Version references agree again, and CI checks them**: `pyproject.toml` said 0.0.40, `CITATION.cff` 0.0.33, and `docs/releases/v0.0.44.md` did not exist, so `make verify` stopped at its first step. All three now name 0.0.44, the notes match the published release (with its checksums), and the daily release-drift workflow runs `verify-release-versions.sh`.
-- **The hourly deploy-drift check expects the homepage it is built to show**: from 26 November 2026 it failed every hour because the newest RSS item, the off-pillar celestial holography article, was not on the homepage. The homepage lists only the three newest pillar articles (`regen_homepage.py`), so `check_live_content.py` now expects exactly those three, picked by the same code, and still requires the newest feed item on `/articles/`.
-- **The 26 November article has its tags, pillar link and article navigation**: none of its tags matched a canonical tag, so its 35 pages had no tag badges, no pillar hub link and no related-reading strip. Without the strip, the cluster links landed between the article body and `</main>`, where the prev/next, cite and reuse panels anchor, so those were left out too, and CI failed `test_every_article_links_its_pillar_hub_in_its_locale` and `validate_jsonld`. The article is now tagged `research`; it is the site's first physics article, and no tag covers quantum gravity.
-- **Compact figures print like the profile's**: the build printed 2,000,000 as "2.0M" and 10,000 as "10.0K" where the profile prints "2M" and "10K".
-- **`/publish-today` no longer rewrites `_layouts/`**: its listings step ran `gen_layouts.py`, which ADR-0014 replaced with `make theme-sync`, and on 26 November it reverted three theme-synced layouts (the playlist hero contrast fixes among them). The routine, `publish-daily.sh` and `make regenerate` drop the generator, and the routine's hand rotation of the homepage grid, which `regen_homepage.py` now does at build time, becomes a note.
-- **Redirects no longer hand crawlers a new URL**: GitHub Pages copies the query string into its own redirects, so the `?__build=<id>` the Worker adds to a page fetch came back in `Location` (`/static-site-generator/` answered with `...?__build=55a58dbd40...`). The Worker drops the parameter from `Location`, and a request that still carries it gets a 301 to the same URL without it.
-- **Search Console's remaining 404s and duplicates have a redirect**: the 26 November 2026 report listed 248 404s, all but 22 of which already redirected. The Worker now sends `/<page>/index.html` to `/<page>/` (Google kept choosing between the two), a Markdown link or a quoted attribute left inside a URL to its page, a URL pattern read as a link (`/*`, `/contact/*`) home, and `/mcp/` to the ISO 20022 MCP Suite page. `_data/redirects/articles.json` gains eight English URLs: four mangled by a translation pass, the Spanish slug of the 27 May article used at the root, and three links to articles that were never published, each sent to the closest published one. Old slugs with non-ASCII letters now match their redirect entry.
-- **No more URLs read out of the speculation rules**: Googlebot took the inline rules' `href_matches` patterns (`/*`, `/*.pdf`, `/_csp/*`, `/contact/*`) for links. The rules now exclude the same targets with CSS selectors, so nothing in them looks like a path. `robots.txt` also keeps every crawler out of `/cdn-cgi/`, where Cloudflare's email-obfuscation link was reported as a 404.
-- **A late artifact listing no longer fails the deploy**: `actions/deploy-pages` asks for the run's artifacts once, seconds after `github-pages` is uploaded in the same job, and twice on 24 November 2026 the listing still left it out ("Found 8 artifact(s)", then "No artifacts named github-pages"): main's run for #545 and both attempts of the run for #546. When that first attempt fails, `ci.yml` now waits 60 seconds and deploys again. The failure comes before a deployment is created, so the second attempt starts clean; `verify_deploy.py` checks whichever attempt deployed.
-- **The homepage numbers match the GitHub profile**: `fetch_metrics.py` counted its own downloads (PyPI last-month figures for three pinned packages added to crates.io all-time totals for the first 100 crates, no npm) and kept the higher of each figure and the committed snapshot, so the 30-day downloads stayed at 3.7M and the package count at 179 while the profile, which counts all three registries, read 2.5M and 199. Downloads, stars and packages now come from the profile's `profile.json`, so both pages show the same four numbers; the committed snapshot is kept only when that file cannot be read.
-- **Scorecard back on 2.5.0**: Dependabot #544 moved `ossf/scorecard-action` to 2.6.0, whose image cannot be pulled (its ghcr.io index names deleted manifests, ossf/scorecard-action#1752), so the Scorecard workflow failed on main after #545. It is pinned to 2.5.0 again, and Dependabot skips exactly 2.6.0.
-- **A dropped connection no longer fails the deploy gate**: `verify_deploy.py` caught `URLError` and timeouts only, so when the origin closed a connection without answering (`http.client.RemoteDisconnected`) the script died with a traceback instead of retrying, and `main`'s build-audit run for #542 went red after a good deploy. Network errors of every kind now become a retryable problem; a new test fails without the change.
-- **The homepage froze on an old build**: the Worker's stale-while-revalidate copy was stored under the page URL, the same zone-cache key its refresh fetch reads, so every refresh got the old copy back and stored it again. Busy pages never fell out of the cache: the homepage served the 21 November build through two deploys (`deploy-drift` failed on it). The copy now lives under `/__edge-copy/<path>`, and a test that models the shared cache reproduces the loop and passes with the fix.
-- **AI governance articles were kept off the homepage**: `regen_homepage.py` matched pillar tags exactly, so `AI governance` missed the `ai-governance` pillar and the 20 and 21 November articles never made the three-card row (the `deploy-drift` live check failed on it). Tags now match regardless of case and of spaces, hyphens or underscores.
-- **The Jev article's banner described another detector**: its `banner_alt` (English and Thai) named Binoculars token cross-perplexity, a method the article never mentions. It now describes the image and Jev's calibrated probabilities, matching the Medium copy.
-- **The Banking On AI band undercounted its stories**: the five stories recorded on 23 November were not rendered into the homepage and `/articles/` band, which still read 21 articles and showed an older lead image. `gen_articles.py` brings it to 26, led by the 21 November article.
-- **Old PDF links of translated articles 301 to a 404**: the first `/api/pdf/<slug>.pdf` form carried no locale, so a translated slug such as `2025-09-01-pagos-resistentes-al-cuantico-epaa` was sent to the root, where it does not exist. `build_worker_assets.py` now emits `worker-assets/article-locales.json` (every dated article slug, built or a redirect stub, mapped to its locale), and the Worker sends the URL to `/<lang>/<slug>/`; a slug that was never an article answers 410 Gone. Search Console listed these among its 679 `/api/pdf/` URLs.
-- **Earlier slugs of the localised credit page are 404**: each locale's `made-with-static-site-generator` page was renamed twice (from the `made-with-shokunin` key, then to the `static-site-generator` wording), and only two locales kept a redirect. `_data/redirects/articles.json` now maps all 36 earlier slugs to the current page.
 - **Content links point at final URLs**: 4,651 links in 1,480 source files (mostly translations, plus front-matter `id` and `permalink` values) named retired URLs. `scripts/seo_and_audit/check_stale_links.py --fix` rewrote them to their final targets, and a unit test fails if one is committed again.
 
 ---

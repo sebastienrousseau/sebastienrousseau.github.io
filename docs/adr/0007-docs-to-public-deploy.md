@@ -4,7 +4,7 @@
 **Author:** Sebastien Rousseau
 **Status:** Accepted
 **Date:** 2026-06-26
-**Related:** [Improvement Plan 2026](../improvement-plan-2026.md) Phase 5; [ADR-0003](0003-build-copy-pipeline.md)
+**Related:** [Improvement Plan 2026](../audits/improvement-plan-2026.md) Phase 5; [ADR-0003](0003-build-copy-pipeline.md)
 
 ---
 

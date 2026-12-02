@@ -50,9 +50,34 @@ ASSETS = (
 KNOWN_WITHOUT_ARTEFACTS: frozenset[str] = frozenset(f"0.0.{i}" for i in range(1, 20))
 
 
+# Every merged pull request titled "... (vX.Y.Z)" is a version (decision
+# D25 of docs/IMPLEMENTATION-PLAN.md). From 0.0.45 on, each label must have
+# a dated CHANGELOG section, and so a tag and a release; by 2026-12-02,
+# 30 labels (0.0.45 to 0.0.74) had merged with none, and this check stayed
+# green because it only read the CHANGELOG. Older labels predate the rule.
+FIRST_LABEL_RELEASED = (0, 0, 45)
+_LABEL_RE = re.compile(r"\(v(\d+\.\d+\.\d+)\)\s*$")
+
+
 def released_versions(changelog: str) -> list[str]:
     """Versions with a dated CHANGELOG section, newest first."""
     return _DATED_RE.findall(changelog)
+
+
+def _key(version: str) -> tuple[int, ...]:
+    return tuple(int(p) for p in version.split("."))
+
+
+def label_problems(pr_titles: list[str], released: list[str]) -> list[str]:
+    """Merged version labels from 0.0.45 on with no dated CHANGELOG section."""
+    have = set(released)
+    labels = {m.group(1) for t in pr_titles if (m := _LABEL_RE.search(t))}
+    missing = sorted(
+        (v for v in labels if _key(v) >= FIRST_LABEL_RELEASED and v not in have), key=_key
+    )
+    return [
+        f"v{v}: merged as a pull request label but has no dated CHANGELOG section" for v in missing
+    ]
 
 
 def _title_problems(version: str, release: dict) -> list[str]:
@@ -106,12 +131,34 @@ def _gh_release(version: str) -> dict | None:
     return json.loads(out) if out else None
 
 
+def _merged_pr_titles() -> list[str]:
+    out = _run(
+        "gh",
+        "pr",
+        "list",
+        "-R",
+        REPO,
+        "--state",
+        "merged",
+        "--base",
+        "main",
+        "-L",
+        "500",
+        "--json",
+        "title",
+        "--jq",
+        ".[].title",
+    )
+    return out.splitlines()
+
+
 def check(
     changelog: str,
     gh_release: Callable[[str], dict | None] = _gh_release,
     run: Callable[..., str] = _run,
+    pr_titles: Callable[[], list[str]] = list,
 ) -> list[str]:
-    problems: list[str] = []
+    problems = label_problems(pr_titles(), released_versions(changelog))
     for v in released_versions(changelog):
         tag_type = run("git", "cat-file", "-t", f"v{v}").strip()
         tag_body = run("git", "cat-file", "tag", f"v{v}") if tag_type == "tag" else ""
@@ -122,7 +169,7 @@ def check(
 
 def main() -> int:
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    problems = check(changelog)
+    problems = check(changelog, pr_titles=_merged_pr_titles)
     n = len(released_versions(changelog))
     if problems:
         print(f"release drift: {len(problems)} problem(s) across {n} released versions")
