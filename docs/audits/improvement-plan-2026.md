@@ -1,5 +1,7 @@
 # Repository Improvement Plan — Road to 10/10 (2026)
 
+> **Superseded** on 2026-12-02 by [`docs/IMPLEMENTATION-PLAN.md`](../IMPLEMENTATION-PLAN.md), the one plan for this repository. Kept as a record; do not plan from it.
+
 **Site:** sebastienrousseau.com
 **Author:** Sebastien Rousseau
 **Status:** Active — phased delivery

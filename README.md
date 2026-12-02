@@ -328,6 +328,7 @@ The pipeline works for a single-language site by disabling the active locales in
 
 **Technical**
 
+- [Implementation Plan](docs/IMPLEMENTATION-PLAN.md)
 - [Architecture](docs/architecture.md)
 - [CI Gates](docs/ci.md)
 - [Internationalisation](docs/i18n.md)

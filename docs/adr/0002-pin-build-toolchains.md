@@ -5,7 +5,7 @@
 **Status:** Accepted
 **Date:** 2026-06-26
 **Supersedes:** —
-**Related:** [Improvement Plan 2026](../improvement-plan-2026.md) Phase 0.3
+**Related:** [Improvement Plan 2026](../audits/improvement-plan-2026.md) Phase 0.3
 
 ---
 

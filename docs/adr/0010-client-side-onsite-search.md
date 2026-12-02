@@ -5,7 +5,7 @@
 **Status:** Accepted
 **Date:** 2026-07-03
 **Supersedes:** —
-**Related:** [Developer-Experience Plan 2026](../developer-experience-plan-2026.md) Phase 2; [ADR-0002](0002-pin-build-toolchains.md) (toolchain pinning); [ADR-0003](0003-build-copy-pipeline.md) (build/copy pipeline)
+**Related:** [Developer-Experience Plan 2026](../audits/developer-experience-plan-2026.md) Phase 2; [ADR-0002](0002-pin-build-toolchains.md) (toolchain pinning); [ADR-0003](0003-build-copy-pipeline.md) (build/copy pipeline)
 
 ---
 

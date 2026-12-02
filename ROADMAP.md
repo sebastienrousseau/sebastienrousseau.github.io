@@ -6,10 +6,9 @@ What this project intends to do, and deliberately not do, over the next year
 (to 2027-08). It is reviewed when a phase completes; the date above each
 section is when it was last revised.
 
-The detailed plans behind these headings live in
-[`docs/improvement-plan-2026.md`](docs/improvement-plan-2026.md)
-and
-[`docs/developer-experience-plan-2026.md`](docs/developer-experience-plan-2026.md).
+The detailed plan behind these headings is
+[`docs/IMPLEMENTATION-PLAN.md`](docs/IMPLEMENTATION-PLAN.md). The earlier
+plans it replaced are kept in [`docs/audits/`](docs/audits/).
 
 *Last revised: 2026-08-30.*
 
