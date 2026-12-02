@@ -18,8 +18,15 @@ CHANGELOG = """## [0.0.36] - Unreleased
 GOOD_BODY = "## Highlights ⭐️\n* x\n\n## What's Changed\n* y\n\n**Full Changelog**: z\n"
 
 
-def _release(version: str, body: str = GOOD_BODY, assets: list[str] | None = None) -> dict:
+def _sums(names: list[str]) -> str:
+    lines = "\n".join(f"{'a' * 64}  {n}" for n in names)
+    return f"## Checksums\n\nSHA-256 of every asset attached to this release:\n\n```text\n{lines}\n```\n\n"
+
+
+def _release(version: str, body: str | None = None, assets: list[str] | None = None) -> dict:
     names = assets if assets is not None else [a.format(n=cr.NAME, v=version) for a in cr.ASSETS]
+    if body is None:
+        body = GOOD_BODY.replace("**Full", _sums(names) + "**Full") if names else GOOD_BODY
     return {"name": f"{cr.NAME} {version}", "body": body, "assets": [{"name": n} for n in names]}
 
 
@@ -33,13 +40,23 @@ def test_a_complete_release_passes() -> None:
 
 def test_missing_release_wrong_title_sections_and_assets_are_reported() -> None:
     assert cr.release_problems("0.0.35", None) == ["v0.0.35: no release"]
-    bad = _release("0.0.35", body="## Highlights ⭐️\n## Checksums\n", assets=[])
+    bad = _release("0.0.35", body="## Highlights ⭐️\n", assets=[])
     bad["name"] = "v0.0.35"
     problems = cr.release_problems("0.0.35", bad)
     assert any("title 'v0.0.35'" in p for p in problems)
     assert any("What's Changed" in p for p in problems)
-    assert any("Checksums" in p for p in problems)
     assert sum("asset" in p for p in problems) == len(cr.ASSETS)
+
+
+def test_a_release_with_assets_lists_each_in_its_checksums() -> None:
+    assert cr.release_problems("0.0.35", _release("0.0.35", body=GOOD_BODY)) == [
+        "v0.0.35: notes lack '## Checksums'"
+    ]
+    names = [a.format(n=cr.NAME, v="0.0.35") for a in cr.ASSETS]
+    short = GOOD_BODY.replace("**Full", _sums(names[1:]) + "**Full")
+    assert cr.release_problems("0.0.35", _release("0.0.35", body=short)) == [
+        f"v0.0.35: Checksums lack {names[0]}"
+    ]
 
 
 def test_tags_must_be_annotated_and_signed() -> None:

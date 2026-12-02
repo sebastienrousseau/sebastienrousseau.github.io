@@ -2,12 +2,14 @@ name: Release / Site artefacts
 run-name: release artefacts ${{ github.event.release.tag_name || inputs.release_tag }}
 
 # Every release of this site follows the dotfiles format
-# (https://github.com/sebastienrousseau/dotfiles/releases):
+# (https://github.com/sebastienrousseau/dotfiles/releases), plus the
+# Checksums section ~/Code/AGENTS.md section 3 asks for:
 #
 #   tag    vX.Y.Z, annotated and SSH-signed by the maintainer
 #   title  sebastienrousseau.github.io X.Y.Z
 #   notes  scripts/release/release_notes.py (Highlights, What's Changed,
-#          Full Changelog)
+#          Full Changelog); the checksums job then adds the Checksums
+#          section from the attached assets (release_checksums.py)
 #   assets sebastienrousseau.github.io-X.Y.Z.tar.gz and .zip (the built
 #          site), each with a keyless sigstore bundle, a CycloneDX SBOM,
 #          a SHA256SUMS manifest and SLSA build provenance
@@ -229,3 +231,31 @@ jobs:
             ${{ env.NAME }}-${{ steps.ver.outputs.version }}.zip.sigstore.json
             ${{ env.NAME }}-${{ steps.ver.outputs.version }}.cyclonedx.json
             SHA256SUMS
+
+  # The notes' Checksums section (~/Code/AGENTS.md section 3) is written
+  # from the attached assets, so it runs after they are uploaded, or at
+  # once when the release already carries them. The script comes from the
+  # default branch: an old tag's source predates it.
+  checksums:
+    name: Write the Checksums section
+    needs: [plan, artefacts]
+    if: >-
+      ${{ always()
+        && (github.event_name == 'release' || inputs.dry_run != true)
+        && (needs.artefacts.result == 'success' || needs.plan.outputs.build == 'false') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write      # edit the release notes
+    steps:
+      - name: Check out the release scripts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts/release
+          persist-credentials: false
+
+      - name: Write the Checksums section
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/release/release_checksums.py "$RELEASE_TAG"

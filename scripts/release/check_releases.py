@@ -2,16 +2,17 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Every version merged to main is a release in the dotfiles format.
+"""Every version merged to main is a release in the release format.
 
 For each dated ``## [X.Y.Z] - YYYY-MM-DD`` section of CHANGELOG.md (a
 version that reached main), check that:
 
 * tag ``vX.Y.Z`` exists, annotated and signed;
 * a release exists for it, titled ``sebastienrousseau.github.io X.Y.Z``;
-* its notes have the dotfiles sections (Highlights, What's Changed, Full
-  Changelog) and nothing the dotfiles notes lack (no Checksums section:
-  checksums ship as the SHA256SUMS asset);
+* its notes have Highlights, What's Changed and Full Changelog, and,
+  when assets are attached, a Checksums section giving the SHA-256 of
+  every one of them (~/Code/AGENTS.md section 3; written by
+  release_checksums.py);
 * the deployment artefacts are attached: the site as tar.gz and zip, a
   sigstore bundle for each, the CycloneDX SBOM and SHA256SUMS.
 
@@ -36,7 +37,7 @@ NAME = "sebastienrousseau.github.io"
 ROOT = Path(__file__).resolve().parents[2]
 _DATED_RE = re.compile(r"^## \[(\d+\.\d+\.\d+)\] - \d{4}-\d{2}-\d{2}\s*$", re.M)
 SECTIONS = ("## Highlights ⭐️", "## What's Changed", "**Full Changelog**:")
-FORBIDDEN = ("## Checksums",)
+_SUM_RE = re.compile(r"^[0-9a-f]{64}  (\S+)$", re.M)
 ASSETS = (
     "{n}-{v}.tar.gz",
     "{n}-{v}.zip",
@@ -87,8 +88,17 @@ def _title_problems(version: str, release: dict) -> list[str]:
 
 
 def _notes_problems(version: str, body: str) -> list[str]:
-    missing = [f"v{version}: notes lack {s!r}" for s in SECTIONS if s not in body]
-    return missing + [f"v{version}: notes carry {s!r}" for s in FORBIDDEN if s in body]
+    return [f"v{version}: notes lack {s!r}" for s in SECTIONS if s not in body]
+
+
+def _checksum_problems(version: str, body: str, release: dict) -> list[str]:
+    names = sorted(a["name"] for a in release.get("assets", []))
+    if not names:
+        return []
+    if "## Checksums" not in body:
+        return [f"v{version}: notes lack '## Checksums'"]
+    listed = set(_SUM_RE.findall(body.split("## Checksums", 1)[1]))
+    return [f"v{version}: Checksums lack {n}" for n in names if n not in listed]
 
 
 def _asset_problems(version: str, release: dict) -> list[str]:
@@ -106,6 +116,7 @@ def release_problems(version: str, release: dict | None) -> list[str]:
     return (
         _title_problems(version, release)
         + _notes_problems(version, release.get("body") or "")
+        + _checksum_problems(version, release.get("body") or "", release)
         + _asset_problems(version, release)
     )
 
