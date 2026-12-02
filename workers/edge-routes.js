@@ -77,7 +77,7 @@ const _redirectCache = { map: null, articles: null };
 
 export function _resetRedirectMapCache() {
   _redirectCache.map = null;
-  _redirectCache.articles = null;
+  for (const slot of Object.keys(_redirectCache)) _redirectCache[slot] = null;
 }
 
 /**
@@ -114,6 +114,11 @@ export function getRedirectMap(env) {
  */
 export function getArticleLocales(env) {
   return loadAssetMap(env, 'article-locales.json', 'articles', 'articles');
+}
+
+/** en_segment -> localised_segment Map for one locale (slugs/<lang>.json). */
+export function getStaticSlugs(env, lang) {
+  return loadAssetMap(env, `slugs/${lang}.json`, 'slugs', `slugs:${lang}`);
 }
 
 /** 301 Response when `url` is a renamed path in `map`, else null. */

@@ -340,8 +340,10 @@ import {
   trySlugRedirects,
   resolveRenamed,
   tryRetiredPdf,
+  getStaticSlugs,
 } from './edge-routes.js';
 import { tryCrawlRedirect } from './crawl-redirects.js';
+import { sanitiseLang, localisedPath, logEvent, eventFor, eventLang } from './locale.js';
 import { withLiveFigures } from './live-kpi.js';
 export {
   isHtmlPagePath,
@@ -425,72 +427,74 @@ async function tryPermanentRedirects(request, env, url) {
 }
 
 // Locale choice for an English page navigation: the pref-lang cookie,
-// then a one-off ?lang=xx, else the canonical EN page.
+// then a one-off ?lang=xx (which also sets the cookie), else the canonical
+// EN page. Every value passes sanitiseLang before it reaches a header, and
+// the target is the locale's own slug for the page (slugs/<lang>.json);
+// a page the locale does not have stays English rather than a 404.
 async function routeByLocale(request, env, ctx, url) {
-  // Active-language set — hydrated once per isolate from the ASSETS
-  // binding when present, baked-in otherwise.
   const activeLangs = await getActiveLangs(env);
-  // Visitor has chosen — respect that choice forever (until cookie expires).
-  const cookieHeader = request.headers.get('Cookie');
-  const prefLang = getCookie(cookieHeader, COOKIE);
-  if (prefLang === 'en') {
-    return passThrough(request, url, ctx);
-  }
-  if (prefLang && activeLangs.has(prefLang)) {
-    const redirected = new URL(url);
-    redirected.pathname = `/${prefLang}${url.pathname === '/' ? '/' : url.pathname}`;
-    recordRedirect(request, env, ctx, 'en', prefLang);
-    return withSecurityHeaders(Response.redirect(redirected.toString(), 302), request);
-  }
-  // Honour `?lang=xx` as a one-off override (no cookie set — the user
-  // is just deep-linking) — and respect ?lang=en as an opt-out signal.
-  const overrideLang = url.searchParams.get('lang');
-  if (overrideLang === 'en') {
-    return passThrough(request, url, ctx);
-  }
-  if (overrideLang && activeLangs.has(overrideLang.toLowerCase())) {
-    const redirected = new URL(url);
-    redirected.pathname = `/${overrideLang.toLowerCase()}${url.pathname === '/' ? '/' : url.pathname}`;
+  const fromCookie = sanitiseLang(getCookie(request.headers.get('Cookie'), COOKIE), activeLangs);
+  const lang = fromCookie || sanitiseLang(url.searchParams.get('lang'), activeLangs);
+  const path = lang && lang !== 'en'
+    ? localisedPath(lang, url.pathname, await getStaticSlugs(env, lang))
+    : null;
+  if (!path) return passThrough(request, url, ctx);
+  const redirected = new URL(url);
+  redirected.pathname = path;
+  let extra;
+  if (!fromCookie) {
+    // ?lang=xx deep link: remember the choice, drop the parameter.
     redirected.searchParams.delete('lang');
-    const cookieValue = `${COOKIE}=${overrideLang.toLowerCase()}; Path=/; Max-Age=${COOKIE_MAX_AGE}; SameSite=Lax; Secure`;
-    recordRedirect(request, env, ctx, 'en', overrideLang.toLowerCase());
-    return withSecurityHeaders(
-      Response.redirect(redirected.toString(), 302),
-      request,
-      { 'Set-Cookie': cookieValue },
-    );
+    extra = { 'Set-Cookie': `${COOKIE}=${lang}; Path=/; Max-Age=${COOKIE_MAX_AGE}; SameSite=Lax; Secure` };
   }
-  // No cookie, no override — serve the canonical EN site. Visitors
-  // can still pick a locale via the in-page switcher (which sets
-  // `pref-lang`) or by deep-linking with `?lang=xx`. Auto-redirect on
-  // Accept-Language alone surprises too many bilingual readers who
-  // expect the English version by default; keeping discovery opt-in.
-  return passThrough(request, url, ctx);
+  recordRedirect(request, env, ctx, 'en', lang);
+  return withSecurityHeaders(Response.redirect(redirected.toString(), 302), request, extra);
+}
+
+async function route(request, env, ctx) {
+  const url = new URL(request.url);
+  const apiResponse = await tryApiRoutes(request, env, ctx);
+  if (apiResponse) return apiResponse;
+  const permanent = await tryPermanentRedirects(request, env, url);
+  if (permanent) return permanent;
+
+  // Only act on GET / HEAD page navigation; everything else still gets
+  // security headers via the pass-through wrapper.
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return withSecurityHeaders(await fetch(request), request);
+  }
+  // Renamed URLs (old meta-refresh stubs) -> one 301 to the final URL.
+  if (isHtmlPagePath(url.pathname)) {
+    const renamed = tryRenamedUrlRedirect(url, await getRedirectMap(env));
+    if (renamed) return withSecurityHeaders(renamed, request);
+  }
+  const crawl = tryCrawlRedirect(url);
+  if (crawl) return withSecurityHeaders(crawl, request);
+  if (!isPageNavigation(url.pathname)) {
+    return passThrough(request, url, ctx);
+  }
+  return routeByLocale(request, env, ctx, url);
 }
 
 export default {
+  // One structured log line per redirect, 4xx and 5xx (locale.js), and an
+  // exception becomes a logged 500 with the security headers instead of a
+  // Cloudflare 1101 page.
   async fetch(request, env, ctx) {
-    const url = new URL(request.url);
-    const apiResponse = await tryApiRoutes(request, env, ctx);
-    if (apiResponse) return apiResponse;
-    const permanent = await tryPermanentRedirects(request, env, url);
-    if (permanent) return permanent;
-
-    // Only act on GET / HEAD page navigation; everything else still gets
-    // security headers via the pass-through wrapper.
-    if (request.method !== 'GET' && request.method !== 'HEAD') {
-      return withSecurityHeaders(await fetch(request), request);
+    const started = Date.now();
+    const path = new URL(request.url).pathname;
+    let res;
+    try {
+      res = await route(request, env, ctx);
+    } catch (err) {
+      logEvent(request, { event: 'error', path, lang: null, status: 500, ms: Date.now() - started, error: err.name });
+      return withSecurityHeaders(new Response('Internal error', { status: 500 }), request);
     }
-    // Renamed URLs (old meta-refresh stubs) -> one 301 to the final URL.
-    if (isHtmlPagePath(url.pathname)) {
-      const renamed = tryRenamedUrlRedirect(url, await getRedirectMap(env));
-      if (renamed) return withSecurityHeaders(renamed, request);
+    const event = eventFor(res.status);
+    if (event) {
+      const lang = eventLang(res.headers.get('Location'), ACTIVE_LANGS);
+      logEvent(request, { event, path, lang, status: res.status, ms: Date.now() - started });
     }
-    const crawl = tryCrawlRedirect(url);
-    if (crawl) return withSecurityHeaders(crawl, request);
-    if (!isPageNavigation(url.pathname)) {
-      return passThrough(request, url, ctx);
-    }
-    return routeByLocale(request, env, ctx, url);
+    return res;
   },
 };
