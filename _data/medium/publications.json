@@ -384,6 +384,10 @@
     "2026-12-01-ai-linux-privilege-escalation-pipeline-cost": {
       "publication": "ai",
       "id": "6ed052711bba"
+    },
+    "2026-12-02-spot-checking-cloud-ai-inference": {
+      "publication": "ai",
+      "id": "3e6edcffefc5"
     }
   }
 }
