@@ -3365,12 +3365,12 @@ summary.cs-dropdown-summary {
             </ul>
           </div>
         </div>
-        <form class="ap-newsletter" action="/contact/" method="get" aria-label="Newsletter signup">
+        <form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="post" aria-label="Newsletter signup">
           <label for="ap-newsletter-email" class="ap-newsletter-label">Monthly briefings on AI, ISO 20022, and quantum-safe payments, written for senior banking architects. No spam, unsubscribe in one click.</label>
           <div class="ap-newsletter-row">
             <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />
-            <input type="hidden" name="subject" value="newsletter" />
-            <input type="hidden" name="message" value="Please subscribe me to the Banking On Quantum newsletter." />
+            <input type="hidden" name="_subject" value="New newsletter subscriber" />
+            <input type="hidden" name="_resource" value="newsletter" />
             <button type="submit">Subscribe</button>
           </div>
         </form>

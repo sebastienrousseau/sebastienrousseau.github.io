@@ -366,12 +366,12 @@ site_software: "Static Site Generator, Rust"
 <p class="feat-eyebrow">Newsletter · Banking On Quantum</p>
 <h2 id="newsletter-h" class="feat-headline center">Monthly briefings for senior banking architects.</h2>
 <p class="feat-sub center">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails. No spam, unsubscribe in one click.</p>
-<form class="ap-newsletter" action="/contact/" method="get" aria-label="Newsletter signup">
+<form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="post" aria-label="Newsletter signup">
 <label for="home-newsletter-email" class="visually-hidden">Work email address</label>
 <div class="ap-newsletter-row">
 <input id="home-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />
-<input type="hidden" name="subject" value="newsletter" />
-<input type="hidden" name="message" value="Please subscribe me to the Banking On Quantum newsletter." />
+<input type="hidden" name="_subject" value="New newsletter subscriber" />
+<input type="hidden" name="_resource" value="newsletter" />
 <button type="submit">Subscribe</button>
 </div>
 </form>
