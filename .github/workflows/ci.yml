@@ -100,34 +100,22 @@ jobs:
       - name: Cloudflare KV write audit (Free-tier policy)
         run: bash scripts/dev/check-kv-writes.sh
 
-      - name: Vulnerability scan — CI tooling (npm audit)
-        # The Python side has had pip-audit on runtime deps for a while. The
-        # npm side had nothing: the three .github/ci-tools/ lockfiles are
-        # hash-pinned via `npm ci`, which guarantees reproducibility and says
-        # nothing about whether the pinned versions are vulnerable. Dependabot
-        # found extract-zip (GHSA-jmr9-qjv8-65gv, high) sitting transitively in
-        # all three, and no gate here would have caught it.
+      - name: Vulnerability scan (every lock)
+        # scripts/security/audit-locks.sh: pip-audit on the three hash-pinned
+        # Python locks (runtime, dev, fuzz), npm audit at high on the three
+        # CI-tool locks, and cargo-audit on labs/hsh-demo when installed
+        # (otherwise Dependabot's cargo entry covers it). Until plan WP-S3.5
+        # only requirements.txt and the npm locks were audited; before that the
+        # npm locks had nothing either, and Dependabot, not a gate, found
+        # extract-zip (GHSA-jmr9-qjv8-65gv, high) in all three.
         #
-        # Gated at high: npm's transitive trees surface low/moderate advisories
-        # constantly, and a gate that cries wolf gets ignored. High and critical
-        # are the ones that should stop a merge.
-        #
-        # To resolve one: prefer an `overrides` entry in the relevant
-        # package.json, which patches the transitive dependency without moving
-        # the top-level tool version (those are pinned under ADR-0002 and must
-        # not drift). Regenerate the lockfile with `npm install
-        # --package-lock-only` and commit both files.
-        run: |
-          fail=0
-          for tool in visual pa11y lighthouse; do
-            echo "::group::npm audit — $tool"
-            npm audit --audit-level=high --prefix ".github/ci-tools/$tool" || fail=1
-            echo "::endgroup::"
-          done
-          if [ "$fail" -ne 0 ]; then
-            echo "::error::high or critical advisory in the CI tooling — see the groups above"
-            exit 1
-          fi
+        # npm is gated at high: transitive trees surface low and moderate
+        # advisories constantly, and a gate that cries wolf gets ignored. To
+        # resolve one, prefer an `overrides` entry in the tool's package.json
+        # (the top-level versions are pinned under ADR-0002), regenerate the
+        # lock with `npm install --package-lock-only` and commit both files.
+        # pip-audit comes from the hash-pinned dev lock (Install tooling).
+        run: scripts/security/audit-locks.sh
 
       - name: Cyclomatic complexity (radon, ratcheted over all of scripts/)
         # Covers ALL of scripts/, not the four directories it used to. The
@@ -251,15 +239,6 @@ jobs:
         # from the single dev lock (OpenSSF Scorecard Pinned-Dependencies).
         # Regenerate with scripts/security/lock-deps.sh.
         run: pip install --quiet --require-hashes -r requirements-dev.lock
-
-      - name: Vulnerability scan (pip-audit)
-        # Audit the runtime deps in requirements.txt against the OSV / PyPI
-        # advisory database. Fails the build on any non-deferred advisory;
-        # use `pip-audit --ignore-vuln <id>` in this step's body to defer
-        # with a comment justifying the deferral.
-        # pip-audit itself is installed via the hash-pinned dev lock in the
-        # step above; here we only run it against the runtime deps.
-        run: pip-audit --strict -r requirements.txt
 
       - name: Unit tests + coverage gate (postbuild_lib 100 %)
         # Single pre-build pytest run with the postbuild_lib coverage gate.
