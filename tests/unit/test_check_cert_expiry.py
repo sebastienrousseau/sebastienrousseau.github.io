@@ -67,3 +67,12 @@ def test_main_exit_codes(monkeypatch, capsys) -> None:
     assert cce.main(["a.example", "b.example"]) == 1
     out = capsys.readouterr().out
     assert out.count("::error::") == 2
+
+
+def test_tls_context_refuses_tls_1_0_and_1_1() -> None:
+    # CodeQL py/insecure-protocol: the default context still allowed TLS 1.0
+    # and 1.1. The check must see the certificate a modern browser gets.
+    ctx = cce.tls_context()
+    assert ctx.minimum_version >= ssl.TLSVersion.TLSv1_2
+    assert ctx.verify_mode == ssl.CERT_REQUIRED
+    assert ctx.check_hostname

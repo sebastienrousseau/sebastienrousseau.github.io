@@ -84,7 +84,7 @@ def test_labels_before_the_rule_are_ignored() -> None:
 def test_check_reports_missing_labels() -> None:
     problems = cr.check(
         CHANGELOG,
-        gh_release=lambda v: _release(v),
+        gh_release=_release,
         run=lambda *a: "tag" if a[2] == "-t" else "-----BEGIN SSH SIGNATURE-----",
         pr_titles=lambda: ["feat: x (v0.0.45)"],
     )

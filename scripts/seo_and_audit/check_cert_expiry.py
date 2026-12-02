@@ -36,9 +36,16 @@ def not_after(cert: dict) -> dt.datetime:
     return dt.datetime.strptime(cert["notAfter"], _FORMAT).replace(tzinfo=dt.UTC)
 
 
+def tls_context() -> ssl.SSLContext:
+    """Browser-equivalent verification: full chain, hostname, TLS 1.2 or later."""
+    ctx = ssl.create_default_context()
+    ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+    return ctx
+
+
 def fetch_cert(host: str, port: int = 443, timeout: float = 10.0) -> dict:
     """The verified peer certificate ``host`` serves; raises on any TLS error."""
-    ctx = ssl.create_default_context()
+    ctx = tls_context()
     with (
         socket.create_connection((host, port), timeout=timeout) as sock,
         ctx.wrap_socket(sock, server_hostname=host) as tls,
