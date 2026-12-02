@@ -282,6 +282,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "banks can build inside their own data perimeter."
         ),
         "slugs": [
+            "2026-12-02-spot-checking-cloud-ai-inference",
             "2026-12-01-ai-linux-privilege-escalation-pipeline-cost",
             "2026-11-28-alphaproof-code-signal-machine-code-verification",
             "2026-10-26-mystery-seeds-behind-nist-curves-were-never-hashes-claude",
@@ -322,6 +323,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "AI inside Tier-1 banks."
         ),
         "slugs": [
+            "2026-12-02-spot-checking-cloud-ai-inference",
             "2026-11-29-uk-regulators-ai-cyber-exposure-management",
             "2026-11-22-firms-buy-ai-govern-through-vendor",
             "2026-11-21-third-party-ai-governance-uk-firms",

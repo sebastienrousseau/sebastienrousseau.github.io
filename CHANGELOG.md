@@ -16,6 +16,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Added
 
+- **The 2 December article**: *Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees*, on a sampling-based protocol that commits to a model's inference trace and spot-checks a few random paths, trading some soundness for proving times in milliseconds to catch a provider serving a different model from the one it advertised, with 34 translations. It joins the Generative AI & LLMs and AI Governance & Regulation topic clusters, and its tags gain "AI" so it reaches the homepage.
 - **The 1 December article on Medium**: published in Banking On AI as *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost* (story `6ed052711bba`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
 - **The 1 December article**: *948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost*, on how OpenAI's pipeline turned 2,308 Linux kernel findings into 948 privilege escalation exploits for $1.2 million and why triage, not discovery, was the bottleneck, with 34 translations. It joins the Generative AI & LLMs and Operational Resilience & DORA topic clusters, and its tags gain "cybersecurity" so it reaches the homepage.
 - **The 30 November article on Medium**: published in Banking On AI as *Treasury Is Going Corridor by Corridor, Not One Global Model* (story `5f2bd06300c8`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
@@ -56,6 +57,7 @@ Search recovery, second attempt. Search Console shows a site-wide demotion from 
 
 ### Fixed
 
+- **ws advisory in the CI tools (GHSA-37g9-w4hg-h9qr, high)**: ws before 7.5.14 and 8.23.0 can exhaust memory answering unbounded pings, and the npm audit gate failed on main. Overrides in the visual, pa11y and Lighthouse tool manifests now require ws 8.23.0 or later (and 7.5.14 or later where Lighthouse still uses ws 7), and the three lockfiles are regenerated with npm 10.
 - **A dead PQShield source link**: `pqshield.com/pqc-transition-roadmaps-and-guidance/` returns 404, so the 14 May post-quantum migration article and its 29 translations now cite the Wayback Machine snapshot of 20 October 2026 (link audit issue #569).
 - **A passing unit-test run no longer leaves 1.4 GB behind**: the session fixture copies the working tree into pytest's temp directory, and pytest kept the last three runs, so each run left a 1.4 GB copy and parallel or repeated runs piled up 60 GB on one laptop. `tmp_path_retention_policy = "failed"` in `pyproject.toml` now removes the copy when every test passes and keeps it when one fails.
 - **The progression-free sets banner has a true description**: its alt text described abstract geometric light structures, but the photo shows a white Pepper robot holding a tablet. The English article and its 34 translations now say so.
