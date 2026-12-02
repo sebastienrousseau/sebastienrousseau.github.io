@@ -12,6 +12,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.76] - 2026-12-02
+
+### Added
+
+- **Workers Logs for the edge Worker** (`workers/wrangler.toml` `[observability]`, `workers/locale.js`): one JSON line per redirect, 4xx, 5xx and exception (`{event, path, lang, status, ms, ray}`), never the IP address or user agent; a 200 page writes nothing. The line format is in `docs/operations/cloudflare-queries.md`. The error-rate alert is not set up yet: it needs a webhook secret.
+- **Every lock is audited** (`scripts/security/audit-locks.sh`, in Static analysis): pip-audit on the runtime, dev and fuzz locks, npm audit at high on the three CI-tool locks, and cargo-audit on `labs/hsh-demo` where it is installed. CI used to audit `requirements.txt` and the npm locks only. A fixture lock pinning jinja2 2.10 makes the script fail (`tests/unit/test_audit_locks.py`, network test).
+- **Dependabot for every manifest**: the three CI-tool npm folders, `fuzz/`, `labs/hsh-demo` and the devcontainer join GitHub Actions and the root pip requirements; `tests/unit/test_dependabot_coverage.py` fails on a tracked manifest with no entry.
+
+### Fixed
+
+- **Locale redirects reach the translated page**: a reader with `pref-lang=fr` on `/about/` was sent to `/fr/about/`, a 404, because the Worker kept the English path. `scripts/build_worker_assets.py` now writes `worker-assets/slugs/<lang>.json` from each locale's `slugs.json`, the router redirects to `/fr/a-propos/`, and a page the locale does not have stays English instead of redirecting to a 404. Built-site tests check that every target exists and that every locale page of a live English page is mapped.
+- **An exception in the Worker answers a logged 500** with the security headers, instead of Cloudflare's 1101 error page.
+- **`pin-project-lite` 0.2.17 in `labs/hsh-demo` was yanked**: the lock moves to 0.2.19, found by the new lock audit.
+
+### Changed
+
+- **One check for request-derived locale values**: the `pref-lang` cookie and `?lang` both pass `sanitiseLang()` (a locale-code pattern and the active-locale registry) before reaching a `Location` or `Set-Cookie` header. The two earlier checks already rejected the hostile inputs tested; this puts them in one place.
+
 ## [0.0.75] - 2026-12-02
 
 ### Added
