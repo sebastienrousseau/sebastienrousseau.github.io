@@ -62,3 +62,32 @@ def test_releases_older_than_the_pipeline_need_no_artefacts_but_the_rest_do() ->
     assert cr.release_problems("0.0.19", _release("0.0.19", assets=[])) == []
     assert cr.release_problems("0.0.20", _release("0.0.20", assets=[]))
     assert max(cr.KNOWN_WITHOUT_ARTEFACTS, key=lambda v: tuple(map(int, v.split(".")))) == "0.0.19"
+
+
+def test_merged_labels_without_a_section_fail() -> None:
+    titles = [
+        "feat: 2 Dec article on spot-checking cloud AI (v0.0.73)",
+        "feat: link the 2 Dec article to Medium (v0.0.74)",
+        "feat: older work (v0.0.41)",
+        "chore: no label here",
+    ]
+    problems = cr.label_problems(titles, ["0.0.73", "0.0.44"])
+    assert problems == [
+        "v0.0.74: merged as a pull request label but has no dated CHANGELOG section"
+    ]
+
+
+def test_labels_before_the_rule_are_ignored() -> None:
+    assert cr.label_problems(["feat: x (v0.0.41)", "feat: y (v0.0.42)"], []) == []
+
+
+def test_check_reports_missing_labels() -> None:
+    problems = cr.check(
+        CHANGELOG,
+        gh_release=lambda v: _release(v),
+        run=lambda *a: "tag" if a[2] == "-t" else "-----BEGIN SSH SIGNATURE-----",
+        pr_titles=lambda: ["feat: x (v0.0.45)"],
+    )
+    assert problems == [
+        "v0.0.45: merged as a pull request label but has no dated CHANGELOG section"
+    ]
