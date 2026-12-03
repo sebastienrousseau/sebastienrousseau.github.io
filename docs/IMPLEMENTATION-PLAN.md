@@ -82,6 +82,7 @@ This file is the one plan for this repository (WP-D1). Its rendered copy with th
 | D24 | D1: keep publishing one article a day (option A) | 2026-12-02 | WP-A2 keeps the daily cadence and adds the consolidation rule only; F24 stays open as a risk (section 12) |
 | D25 | D8: every merged PR keeps its version label, and every label gets its own signed tag and release (option A) | 2026-12-02 | WP-R1 backfills v0.0.45 to v0.0.74 one release each and makes `check_releases.py` fail on a merged label without a release; milestones are no longer tied to a version number, they ship in whichever release carries them |
 | D26 | D22: stay proxied through Cloudflare; the Worker stays (option A) | 2026-12-02 | M2 proceeds as planned; WP-E0 keeps a served-certificate check and still needs a working origin certificate as a fallback |
+| D27 | `cloudflare/wrangler-action` (pinned by commit, v4.1.3) is approved as a CI dependency, for the `site-worker` deploy job only (owner approval in session, per ~/Code/AGENTS.md section 11) | 2026-12-03 | The job stays skipped until the `CLOUDFLARE_API_TOKEN` secret is set; any other use needs its own approval |
 
 ## 3. Summary
 
