@@ -334,7 +334,7 @@ export function tryDoubledLocaleRedirect(url) {
 // this file to hold it under the 500-line ceiling); see edge-routes.js.
 import {
   isHtmlPagePath,
-  fetchOrigin,
+  fetchOrigin, useOrigin, fetchFromOrigin,
   getRedirectMap,
   tryRenamedUrlRedirect,
   trySlugRedirects,
@@ -452,16 +452,16 @@ async function routeByLocale(request, env, ctx, url) {
 }
 
 async function route(request, env, ctx) {
+  useOrigin(env); // the site Worker when bound, else the Pages origin
   const url = new URL(request.url);
   const apiResponse = await tryApiRoutes(request, env, ctx);
   if (apiResponse) return apiResponse;
   const permanent = await tryPermanentRedirects(request, env, url);
   if (permanent) return permanent;
 
-  // Only act on GET / HEAD page navigation; everything else still gets
-  // security headers via the pass-through wrapper.
+  // Only GET / HEAD navigations are routed; the rest pass through, with headers.
   if (request.method !== 'GET' && request.method !== 'HEAD') {
-    return withSecurityHeaders(await fetch(request), request);
+    return withSecurityHeaders(await fetchFromOrigin(request), request);
   }
   // Renamed URLs (old meta-refresh stubs) -> one 301 to the final URL.
   if (isHtmlPagePath(url.pathname)) {
