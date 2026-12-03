@@ -133,7 +133,7 @@ def test_write_security_txt_copies_source_into_public(tmp_path):
     source_root.mkdir()
     public = tmp_path / "public"
     public.mkdir()
-    body = "Contact: mailto:sebastian.rousseau@gmail.com\nExpires: 2027-06-04T00:00:00.000Z\n"
+    body = "Contact: https://github.com/sebastienrousseau/sebastienrousseau.github.io/security/advisories/new\nExpires: 2027-06-04T00:00:00.000Z\n"
     (source_root / "security.txt").write_text(body, encoding="utf-8")
     (public / "security.txt").write_text("", encoding="utf-8")
 
