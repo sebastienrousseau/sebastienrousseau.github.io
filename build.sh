@@ -604,7 +604,8 @@ if command -v node >/dev/null 2>&1; then
     workers/test_lang_router.mjs workers/test_edge_routes.mjs \
     workers/test_edge_redirects.mjs \
     workers/test_crawl_redirects.mjs workers/test_live_kpi.mjs \
-    workers/test_clock.mjs workers/test_locale_routing.mjs
+    workers/test_clock.mjs workers/test_locale_routing.mjs \
+    workers/test_site_origin.mjs
   # ActivityPub sibling — same 100% line/branch/function coverage gate,
   # tested in isolation so the webfinger / actor / inbox / outbox decision
   # tree stays exhaustively covered as it grows past starter scope.
