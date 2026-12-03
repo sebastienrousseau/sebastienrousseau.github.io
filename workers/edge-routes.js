@@ -77,7 +77,7 @@ const _redirectCache = { map: null, articles: null };
 
 export function _resetRedirectMapCache() {
   _redirectCache.map = null;
-  _redirectCache.articles = null;
+  for (const slot of Object.keys(_redirectCache)) _redirectCache[slot] = null;
 }
 
 /**
@@ -114,6 +114,11 @@ export function getRedirectMap(env) {
  */
 export function getArticleLocales(env) {
   return loadAssetMap(env, 'article-locales.json', 'articles', 'articles');
+}
+
+/** en_segment -> localised_segment Map for one locale (slugs/<lang>.json). */
+export function getStaticSlugs(env, lang) {
+  return loadAssetMap(env, `slugs/${lang}.json`, 'slugs', `slugs:${lang}`);
 }
 
 /** 301 Response when `url` is a renamed path in `map`, else null. */
@@ -266,7 +271,7 @@ export function _resetBuildIdCache() {
 
 async function readBuildId(origin) {
   try {
-    const res = await fetch(`${origin}${BUILD_ID_PATH}`, {
+    const res = await originFetch(`${origin}${BUILD_ID_PATH}`, {
       cf: { cacheEverything: true, cacheTtl: BUILD_ID_TTL },
     });
     if (res.status !== 200) return '';
@@ -290,6 +295,24 @@ export async function currentBuildId(origin) {
 // followed, the target page came back as a 200 and was stored and served
 // under the old path, so the old URL never redirected.
 const ORIGIN_INIT = { cf: EDGE_HTML_CACHE, redirect: 'manual' };
+
+// Where pages come from. With the SITE service binding (the
+// sebastienrousseau-site Worker, whose static assets are the built site)
+// every origin read goes to it; without it, to the GitHub Pages origin
+// behind this route, as before. lang-router calls useOrigin(env) once per
+// request, so removing the binding is the rollback.
+let originFetch = (input, init) => fetch(input, init);
+
+export function useOrigin(env) {
+  const site = env?.SITE;
+  originFetch = typeof site?.fetch === 'function'
+    ? (input, init) => site.fetch(input, init)
+    : (input, init) => fetch(input, init);
+}
+
+export function fetchFromOrigin(input, init) {
+  return originFetch(input, init);
+}
 
 /** Origin answers that end a page at this URL: it moved, or it is gone. */
 function endsPage(status) {
@@ -315,7 +338,7 @@ async function storePage(cache, key, res, build) {
 }
 
 async function revalidate(cache, key, url, build) {
-  const res = await fetch(new Request(originUrl(url, build), { method: 'GET' }), ORIGIN_INIT);
+  const res = await originFetch(new Request(originUrl(url, build), { method: 'GET' }), ORIGIN_INIT);
   if (res.status === 200) await storePage(cache, key, res, build);
   else if (endsPage(res.status)) await cache.delete(key);
 }
@@ -360,7 +383,7 @@ function withoutBuildParam(res, url) {
 async function fetchFresh(request, url, build, fallback) {
   const target = build ? new Request(originUrl(url, build), request) : request;
   try {
-    const res = withoutBuildParam(await fetch(target, ORIGIN_INIT), url);
+    const res = withoutBuildParam(await originFetch(target, ORIGIN_INIT), url);
     return res.status === 200 || !fallback || endsPage(res.status) ? res : null;
   } catch (err) {
     if (!fallback) throw err;
@@ -402,7 +425,7 @@ function asNotFound(res, method) {
 
 function fetchPage(request, url, ctx, cache) {
   if (cache && typeof ctx?.waitUntil === 'function') return fetchPageSwr(request, url, ctx, cache);
-  return fetch(request, ORIGIN_INIT);
+  return originFetch(request, ORIGIN_INIT);
 }
 
 /** The not-found page for `url`'s locale, else English, as a 404; null when neither loads. */
@@ -419,7 +442,7 @@ async function notFoundPage(request, url, ctx, cache) {
 
 /** Fetch from origin, serving pages from the edge copy where one exists. */
 export async function fetchOrigin(request, url, ctx, cache = globalThis.caches?.default) {
-  if (!isEdgeCacheable(request, url.pathname)) return fetch(request);
+  if (!isEdgeCacheable(request, url.pathname)) return originFetch(request);
   const res = await fetchPage(request, url, ctx, cache);
   if (isNotFoundPage(url.pathname)) return res.status === 200 ? asNotFound(res, request.method) : res;
   if (res.status !== 404) return res;

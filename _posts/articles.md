@@ -104,15 +104,15 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">FEATURED</p><h2>Latest story</h2></header>
 
 <article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/2026-11-27-uk-regulators-quantum-risk-programme/index.html" title="Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators">
-<img alt="Rows of numbered brass safe deposit box doors, each with its own lock" src="https://cloudcdn.pro/stocks/images/tim-evans-Uf-c4u1usFQ-unsplash.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
+<a class="newsroom-featured-media" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">
+<img alt="Front of a server rack, rows of drive bays lit by green and amber status lights" src="https://cloudcdn.pro/stocks/images/domaintechnik-VHmBX7FnXw0-unsplash.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
 </a>
 <div class="newsroom-featured-body">
-<span class="newsroom-eyebrow">Post-Quantum Cryptography · Pra · Fca</span>
-<h3><a href="/2026-11-27-uk-regulators-quantum-risk-programme/index.html" title="Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators">Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators</a></h3>
-<p class="newsroom-meta"><time datetime="2026-11-27">November 27, 2026</time> · Sebastien Rousseau</p>
-<p>UK regulators have set out effective practices for quantum-related cyber risk, and their central message is that managing it involves more than adopting new cryptographic algorithms: it takes an inventory, a plan, accountable owners and a multi-year view.</p>
-<p><a class="pill ghost" href="/2026-11-27-uk-regulators-quantum-risk-programme/index.html" title="Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators">Read the full story</a></p>
+<span class="newsroom-eyebrow">Mcp · Tool Poisoning · Agentic Ai</span>
+<h3><a href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-03">December 3, 2026</time> · Sebastien Rousseau</p>
+<p>The Model Context Protocol hands attacker-controlled text straight to the model, and a cross-framework measurement of 12 frameworks and 18 models shows that the model, not the framework, is the only thing standing in the way.</p>
+<p><a class="pill ghost" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">Read the full story</a></p>
 </div>
 </article>
 
@@ -122,24 +122,24 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonai.co/" title="Banking On AI on Medium" aria-label="Banking On AI on Medium" rel="noopener">
-<img alt="Blue light lines crossing in a network over a dark reflective floor" src="https://cloudcdn.pro/stocks/images/johann-juraver-qyFaXDPecSQ.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Bars of white light cutting diagonally through darkness" src="https://cloudcdn.pro/stocks/images/maximalfocus-76McKuOlI5U.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonai.co/" rel="noopener">Banking On AI</a></h3>
-<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 28 articles on Medium</p>
+<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 38 articles on Medium</p>
 <p class="newsroom-excerpt">Agentic AI, model risk and AI governance for banks and payments. Every story there links back to its original here.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingonquantum.com/" title="Banking On Quantum on Medium" aria-label="Banking On Quantum on Medium" rel="noopener">
-<img alt="The Milky Way above a dark horizon with an orange glow" src="https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Rows of numbered brass safe deposit box doors, each with its own lock" src="https://cloudcdn.pro/stocks/images/tim-evans-Uf-c4u1usFQ-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonquantum.com/" rel="noopener">Banking On Quantum</a></h3>
-<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 29 articles on Medium</p>
+<p class="newsroom-meta">Secure the Bank of Tomorrow. Quantum-Safe. · 31 articles on Medium</p>
 <p class="newsroom-excerpt">Post-quantum cryptography, crypto-agility and quantum-safe payments. Every story there links back to its original here.</p>
 </div>
 </article>
@@ -161,6 +161,78 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">ARCHIVE</p><h2>All news stories and articles</h2></header>
 
 <div class="newsroom-grid">
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-02-spot-checking-cloud-ai-inference/index.html" title="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees" aria-label="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees">
+<img alt="Bars of white light cutting diagonally through darkness" src="https://cloudcdn.pro/stocks/images/maximalfocus-76McKuOlI5U.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Ai · Verifiable Inference · Verifiable Ai</span>
+<h3><a href="/2026-12-02-spot-checking-cloud-ai-inference/index.html" title="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees">Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-02">December 2, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">Cryptographic proofs of inference give exact guarantees but carry heavy prover overhead. A sampling-based protocol trades some soundness for proving times in milliseconds, aimed at catching a provider that serves a different model from the one it advertised.</p>
+</div>
+</article>
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-01-ai-linux-privilege-escalation-pipeline-cost/index.html" title="948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost" aria-label="948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost">
+<img alt="A single glowing cube among rows of blue and white cubes" src="https://cloudcdn.pro/stocks/images/majed-swan-RBEv0VyNi2U.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Cybersecurity · Linux-Kernel · Privilege-Escalation</span>
+<h3><a href="/2026-12-01-ai-linux-privilege-escalation-pipeline-cost/index.html" title="948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost">948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-01">December 1, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">An automated pipeline powered by an upcoming cyber model validated and generated patches for 948 local privilege escalation vulnerabilities in Linux in a single run, at an API cost of $1.2 million. The striking number isn't the discovery count. It's that discovery stopped being the hard part.</p>
+</div>
+</article>
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-11-30-treasury-corridor-by-corridor/index.html" title="Treasury Is Going Corridor by Corridor, Not One Global Model" aria-label="Treasury Is Going Corridor by Corridor, Not One Global Model">
+<img alt="The Golden Gate Bridge spanning the strait under a blue sky" src="https://cloudcdn.pro/stocks/images/joseph-barrientos-Ji_G7Bu1MoM.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Treasury · Payments · Fx</span>
+<h3><a href="/2026-11-30-treasury-corridor-by-corridor/index.html" title="Treasury Is Going Corridor by Corridor, Not One Global Model">Treasury Is Going Corridor by Corridor, Not One Global Model</a></h3>
+<p class="newsroom-meta"><time datetime="2026-11-30">November 30, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">The DBS and EY study of 422 finance leaders points to a treasury function that can't be run from a single banking model, currency or payment rail any more. The strongest evidence is how leaders now split liquidity, FX and banking decisions by corridor, and how many already hold more than one currency.</p>
+</div>
+</article>
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-11-29-uk-regulators-ai-cyber-exposure-management/index.html" title="From Vulnerability Lists to Exposure Management: UK Regulators on AI" aria-label="From Vulnerability Lists to Exposure Management: UK Regulators on AI">
+<img alt="A long white corridor watched by a single ceiling security camera" src="https://cloudcdn.pro/stocks/images/steven-wei-Z7NMhw8hcfg.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Ai Governance · Ai Cyber Risk · Exposure Management</span>
+<h3><a href="/2026-11-29-uk-regulators-ai-cyber-exposure-management/index.html" title="From Vulnerability Lists to Exposure Management: UK Regulators on AI">From Vulnerability Lists to Exposure Management: UK Regulators on AI</a></h3>
+<p class="newsroom-meta"><time datetime="2026-11-29">November 29, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">The joint PRA, FCA and Bank of England publication of 19 November 2026 argues that AI is cutting the cost, skills and time threat actors need to discover and exploit vulnerabilities, so firms need to evolve from traditional vulnerability management towards continuous exposure management and learn to act at machine spee</p>
+</div>
+</article>
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-11-28-alphaproof-code-signal-machine-code-verification/index.html" title="Proving Signal Correct at the Machine-Code Level with AlphaProof Code" aria-label="Proving Signal Correct at the Machine-Code Level with AlphaProof Code">
+<img alt="Rows of glowing cyan rectangular outlines receding across a black background" src="https://cloudcdn.pro/stocks/images/pawel-czerwinski-7LoWpCOAn6k.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Formal Verification · Alphaproof Code · Lean</span>
+<h3><a href="/2026-11-28-alphaproof-code-signal-machine-code-verification/index.html" title="Proving Signal Correct at the Machine-Code Level with AlphaProof Code">Proving Signal Correct at the Machine-Code Level with AlphaProof Code</a></h3>
+<p class="newsroom-meta"><time datetime="2026-11-28">November 28, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">AlphaProof Code used teams of AI agents to write about 6.3 million lines of machine-checked Lean proof for libsignal, and the unmodified compiled binary is what those proofs speak about.</p>
+</div>
+</article>
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-11-27-uk-regulators-quantum-risk-programme/index.html" title="Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators" aria-label="Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators">
+<img alt="Rows of numbered brass safe deposit box doors, each with its own lock" src="https://cloudcdn.pro/stocks/images/tim-evans-Uf-c4u1usFQ-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Post-Quantum Cryptography · Pra · Fca</span>
+<h3><a href="/2026-11-27-uk-regulators-quantum-risk-programme/index.html" title="Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators">Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators</a></h3>
+<p class="newsroom-meta"><time datetime="2026-11-27">November 27, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">UK regulators have set out effective practices for quantum-related cyber risk, and their central message is that managing it involves more than adopting new cryptographic algorithms: it takes an inventory, a plan, accountable owners and a multi-year view.</p>
+</div>
+</article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-11-26-celestial-holography-soft-physics/index.html" title="Celestial Holography: Symmetry Turns Soft Physics into a Dual Theory" aria-label="Celestial Holography: Symmetry Turns Soft Physics into a Dual Theory">
@@ -344,7 +416,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-10-24-an-ai-s-attack-on-progression-free-sets-a-ledger-of-what-stalled/index.html" title="An AI's attack on progression-free sets: a ledger of what stalled" aria-label="An AI's attack on progression-free sets: a ledger of what stalled">
-<img alt="Abstract geometric light structures representing mathematical progression-free sets, Fourier analysis and AI-assisted proof discovery." src="https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="A white Pepper humanoid robot with large dark eyes, holding a tablet" src="https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Ai · Generative-Ai · Llm</span>

@@ -229,3 +229,28 @@ Targets:
 | DO SQLite storage | 5 GB | 3.5 GB | 0 |
 
 "Today" rows update via the kv-burndown workflow.
+
+## 7. Workers Logs: the Worker's own events
+
+`workers/wrangler.toml` turns on `[observability]`, and `lang-router.js`
+writes one JSON line per redirect, 4xx, 5xx and exception (plan WP-S7.1).
+A 200 page writes nothing, so the volume follows redirects and errors, not
+traffic. No IP address or user agent is logged.
+
+```json
+{"event":"redirect","path":"/about/","lang":"fr","status":302,"ms":3,"ray":"8f1c2d3e4a5b6c7d-LHR"}
+```
+
+| Field | Meaning |
+|---|---|
+| `event` | `redirect` (301, 302, 307, 308), `client_error` (4xx), `server_error` (5xx), `error` (an exception, answered with a 500) |
+| `path` | the requested path, without the query string |
+| `lang` | the active locale a redirect sends to, else `null` |
+| `status` | the response status |
+| `ms` | time in the Worker, milliseconds |
+| `ray` | the `cf-ray` request id, to find the request in the dashboard |
+| `error` | `error` lines only: the exception's name (`TypeError`), never its message |
+
+Dashboard: Workers & Pages → `lang-router` → Logs. Filter on
+`event = "error"` first when the site answers 500s. The error-rate alert
+that opens an issue is not set up yet (it needs a webhook secret).

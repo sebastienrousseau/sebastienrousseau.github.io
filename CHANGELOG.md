@@ -12,6 +12,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.76] - 2026-12-02
+
+### Added
+
+- **The 3 December article**: *Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement*, on a Dynatrace measurement (AISec '26) that ran 9,720 MCP tool-poisoning test cells across 12 agent frameworks and 18 models: 22.9% succeeded, no framework had a deliberate defence, and the model, not the framework, set the rate. It ships with 34 translations and joins the Agentic AI in Banking topic cluster. The VP ≠ VNP draft queued for 3 December moves to 14 December, the next free day.
+- **Workers Logs for the edge Worker** (`workers/wrangler.toml` `[observability]`, `workers/locale.js`): one JSON line per redirect, 4xx, 5xx and exception (`{event, path, lang, status, ms, ray}`), never the IP address or user agent; a 200 page writes nothing. The line format is in `docs/operations/cloudflare-queries.md`. The error-rate alert is not set up yet: it needs a webhook secret.
+- **Every lock is audited** (`scripts/security/audit-locks.sh`, in Static analysis): pip-audit on the runtime, dev and fuzz locks, npm audit at high on the three CI-tool locks, and cargo-audit on `labs/hsh-demo` where it is installed. CI used to audit `requirements.txt` and the npm locks only. A fixture lock pinning jinja2 2.10 makes the script fail (`tests/unit/test_audit_locks.py`, network test).
+- **A site Worker can serve the pages** (`workers/site/`, `useOrigin()` in `workers/edge-routes.js`): `sebastienrousseau-site` is a Worker whose static assets are the built site, and lang-router reads every page from it through a `SITE` service binding when one exists, else from the GitHub Pages origin as before; removing the binding is the rollback. A `site-worker` job in `ci.yml` deploys the github-pages artifact after checking the Workers file limits, and is skipped until `CLOUDFLARE_API_TOKEN` is set. The cut-over steps are in `workers/site/README.md`.
+- **Release notes carry a Checksums section** (`scripts/release/release_checksums.py`, a new `checksums` job in `release.yml`): the SHA-256 of every attached asset, between What's Changed and Full Changelog, as the release standard asks. The job downloads the assets, checks them against `SHA256SUMS` and replaces any earlier section, so a rerun leaves one. `check_releases.py` used to forbid the section; it now requires one, listing every asset, on each release that has assets.
+- **Dependabot for every manifest**: the three CI-tool npm folders, `fuzz/`, `labs/hsh-demo` and the devcontainer join GitHub Actions and the root pip requirements; `tests/unit/test_dependabot_coverage.py` fails on a tracked manifest with no entry.
+
+### Fixed
+
+- **Locale redirects reach the translated page**: a reader with `pref-lang=fr` on `/about/` was sent to `/fr/about/`, a 404, because the Worker kept the English path. `scripts/build_worker_assets.py` now writes `worker-assets/slugs/<lang>.json` from each locale's `slugs.json`, the router redirects to `/fr/a-propos/`, and a page the locale does not have stays English instead of redirecting to a 404. Built-site tests check that every target exists and that every locale page of a live English page is mapped.
+- **An exception in the Worker answers a logged 500** with the security headers, instead of Cloudflare's 1101 error page.
+- **`pin-project-lite` 0.2.17 in `labs/hsh-demo` was yanked**: the lock moves to 0.2.19, found by the new lock audit.
+
+### Changed
+
+- **One check for request-derived locale values**: the `pref-lang` cookie and `?lang` both pass `sanitiseLang()` (a locale-code pattern and the active-locale registry) before reaching a `Location` or `Set-Cookie` header. The two earlier checks already rejected the hostile inputs tested; this puts them in one place.
+
 ## [0.0.75] - 2026-12-02
 
 ### Added

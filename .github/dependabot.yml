@@ -21,3 +21,53 @@ updates:
     groups:
       python-deps:
         patterns: ["*"]
+
+  # Plan F10: every manifest in the tree gets updates and security PRs.
+  # tests/unit/test_dependabot_coverage.py fails on a manifest left out.
+  - package-ecosystem: "pip"
+    directory: "/fuzz"
+    schedule:
+      interval: "weekly"
+    groups:
+      fuzz-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: "npm"
+    directory: "/.github/ci-tools/lighthouse"
+    schedule:
+      interval: "weekly"
+    groups:
+      lighthouse-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: "npm"
+    directory: "/.github/ci-tools/pa11y"
+    schedule:
+      interval: "weekly"
+    groups:
+      pa11y-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: "npm"
+    directory: "/.github/ci-tools/visual"
+    schedule:
+      interval: "weekly"
+    groups:
+      visual-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: "cargo"
+    directory: "/labs/hsh-demo"
+    schedule:
+      interval: "weekly"
+    groups:
+      hsh-demo-deps:
+        patterns: ["*"]
+
+  - package-ecosystem: "devcontainers"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      devcontainer:
+        patterns: ["*"]

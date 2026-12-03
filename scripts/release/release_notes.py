@@ -16,6 +16,10 @@ https://github.com/sebastienrousseau/dotfiles/releases:
     * `PR title` by @author in <PR url>    (first-parent merges since the
                                             previous tag)
 
+    ## Checksums                           (added by release_checksums.py
+    SHA-256 of every asset ...              once release.yml attaches the
+                                            assets)
+
     **Full Changelog**: <compare url>
 
 Usage:

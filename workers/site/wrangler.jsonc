@@ -1,0 +1,22 @@
+// SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+//
+// sebastienrousseau-site: the built site (public/) as Workers static
+// assets, with no route of its own. lang-router reaches it through the SITE
+// service binding and reads every page from it instead of the GitHub Pages
+// origin; until that binding exists nothing reads it but the workers.dev
+// preview. Deployed by the finalise job in ci.yml on every push to main.
+{
+  "name": "sebastienrousseau-site",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "../../public",
+    // /about -> /about/, as GitHub Pages answers. A missing path is a plain
+    // 404: lang-router then serves the locale's 404 page (edge-routes.js).
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "send_metrics": false,
+  "workers_dev": true,
+  "preview_urls": false
+}

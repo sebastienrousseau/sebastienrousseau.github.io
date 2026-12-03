@@ -1,6 +1,12 @@
 name = "lang-router"
 main = "lang-router.js"
 compatibility_date = "2026-05-16"
+
+# Workers Logs: lang-router.js writes one JSON line per redirect, 4xx,
+# 5xx and exception ({event, path, lang, status, ms, ray}); no IP address
+# or user agent. Plan WP-S7.1.
+[observability]
+enabled = true
 # This Worker is published manually via the Cloudflare dashboard, but the
 # config lives in-repo so the deployment is reproducible.
 #

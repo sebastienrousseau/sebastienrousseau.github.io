@@ -25,6 +25,11 @@ Currently emitted:
     locale; the Worker uses this to send a translated article's old PDF
     URL to its locale, and to answer 410 for a slug that was never an
     article. Skipped like redirects.json when ``public/`` is unbuilt.
+  - slugs/<lang>.json: for each active locale, English first path segment
+    -> the locale's segment (the ``static`` and ``articles`` maps of
+    ``_data/i18n/<lang>/slugs.json``). The router sends ``pref-lang=fr`` on
+    ``/about/`` to ``/fr/a-propos/``, and serves English when the locale
+    has no page for the segment (plan WP-S1.4).
 
 Adding a new asset:
   1. Add a builder function below.
@@ -174,9 +179,45 @@ def emit_article_locales(public: Path = PUBLIC) -> Path | None:
     return out
 
 
+I18N = ROOT / "_data" / "i18n"
+
+
+def static_slugs(i18n: Path = I18N) -> dict[str, dict[str, str]]:
+    """``{lang: {en_segment: localised_segment}}`` for every active locale."""
+    out: dict[str, dict[str, str]] = {}
+    for lang in registry.active():
+        if lang.code == "en":
+            continue
+        path = i18n / lang.code / "slugs.json"
+        data = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        merged = {**data.get("static", {}), **data.get("articles", {})}
+        out[lang.code] = dict(sorted(merged.items()))
+    return dict(sorted(out.items()))
+
+
+def emit_static_slugs(i18n: Path = I18N) -> list[Path]:
+    """Write ``slugs/<lang>.json`` from the committed slug maps.
+
+    One file per locale (about 18 KB) rather than one for all: the Worker
+    parses only the map of the locale it redirects to, inside its CPU budget.
+    """
+    out_dir = OUT_DIR / "slugs"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    written = []
+    for lang, slugs in static_slugs(i18n).items():
+        out = out_dir / f"{lang}.json"
+        payload = {"version": 1, "slugs": slugs}
+        out.write_text(
+            json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        written.append(out)
+    return written
+
+
 def main() -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    written = [emit_lang_registry()]
+    written = [emit_lang_registry(), *emit_static_slugs()]
     redirects = emit_redirects()
     if redirects is None:
         print("skip worker-assets/redirects.json: public/ not built, committed map kept")
