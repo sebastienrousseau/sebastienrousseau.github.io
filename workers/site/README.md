@@ -6,8 +6,9 @@ are the built site in `public/`. It has no route: `lang-router` (routed on
 binding, and falls back to the GitHub Pages origin when the binding is
 absent (`useOrigin` in `../edge-routes.js`).
 
-- Deploy: the `finalise` job in `.github/workflows/ci.yml`, on every push
-  to `main`, once the `CLOUDFLARE_API_TOKEN` secret exists.
+- Deploy: the `site-worker` job in `.github/workflows/ci.yml`, after
+  `finalise` on every push to `main`, once the `CLOUDFLARE_API_TOKEN`
+  secret exists.
 - Preview: `https://sebastienrousseau-site.team-rousseau-account.workers.dev/`.
 - Cut over: add the `SITE` service binding to `lang-router`
   (`[[services]]` in `../wrangler.toml`) and deploy it.
