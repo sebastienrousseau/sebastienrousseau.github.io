@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **lang-router reads the site from the site Worker** (`workers/wrangler.toml` `[[services]]`): the `SITE` service binding to `sebastienrousseau-site` is declared, so the next `wrangler deploy` of lang-router reads every page and asset from the Worker instead of the GitHub Pages origin. The same deploy restores the `ASSETS` binding that dashboard pastes drop, which turns the renamed-URL 301 map back on. Cut-over and rollback steps are in `workers/site/README.md`.
+
 ### Fixed
 
 - **A missing asset answers the site's not-found page** (`fetchAsset` in `workers/edge-routes.js`): a missing image, script or feed got GitHub Pages' generic 404 document, and through the site Worker would get an empty body. It now gets the not-found page in its locale, else English, with status 404, as a missing page does. A write to a missing path keeps the origin's 404.

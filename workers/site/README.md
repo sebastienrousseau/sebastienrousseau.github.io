@@ -10,6 +10,14 @@ absent (`useOrigin` in `../edge-routes.js`).
   `finalise` on every push to `main`, once the `CLOUDFLARE_API_TOKEN`
   secret exists.
 - Preview: `https://sebastienrousseau-site.team-rousseau-account.workers.dev/`.
-- Cut over: add the `SITE` service binding to `lang-router`
-  (`[[services]]` in `../wrangler.toml`) and deploy it.
-- Roll back: remove the binding and deploy `lang-router` again.
+- Cut over: `../wrangler.toml` declares the `SITE` service binding;
+  deploy `lang-router` with `wrangler deploy` from `workers/` (a dashboard
+  paste drops it, and `ASSETS`). Check it with
+  `curl -sI https://sebastienrousseau.com/`: GitHub Pages' `via: 1.1
+  varnish` header is gone once pages come from this Worker.
+- Not found: this Worker answers a missing path with an empty 404
+  (`not_found_handling: "none"`). lang-router replaces it with the
+  not-found page in the path's locale, else English, for pages and assets
+  alike (`fetchOrigin` in `../edge-routes.js`), as GitHub Pages answered.
+- Roll back: delete the `[[services]]` block and deploy `lang-router`
+  again, or `wrangler rollback` to the previous version.
