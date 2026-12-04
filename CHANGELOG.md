@@ -14,7 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- **lang-router reads the site from the site Worker** (`workers/wrangler.toml` `[[services]]`): the `SITE` service binding to `sebastienrousseau-site` is declared, so the next `wrangler deploy` of lang-router reads every page and asset from the Worker instead of the GitHub Pages origin. The same deploy restores the `ASSETS` binding that dashboard pastes drop, which turns the renamed-URL 301 map back on. Cut-over and rollback steps are in `workers/site/README.md`.
+- **lang-router reads the site from the site Worker** (`workers/wrangler.toml` `[[services]]`): lang-router has a `SITE` service binding to `sebastienrousseau-site` and reads every page and asset from it instead of the GitHub Pages origin. Deployed with `wrangler deploy` on 4 December (version `5754f4ed`), replacing the dashboard paste of 26 November; pages, the locale not-found pages and the renamed-URL 301s answer as before. Cut-over and rollback steps are in `workers/site/README.md`.
 
 ### Fixed
 
