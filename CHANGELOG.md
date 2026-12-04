@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- **A missing asset answers the site's not-found page** (`fetchAsset` in `workers/edge-routes.js`): a missing image, script or feed got GitHub Pages' generic 404 document, and through the site Worker would get an empty body. It now gets the not-found page in its locale, else English, with status 404, as a missing page does. A write to a missing path keeps the origin's 404.
+
 ## [0.0.76] - 2026-12-02
 
 ### Added

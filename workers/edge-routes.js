@@ -440,9 +440,20 @@ async function notFoundPage(request, url, ctx, cache) {
   return null;
 }
 
+// A missing asset (an image, a script, a feed) gets the not-found page too.
+// GitHub Pages answers one with its own 404 document; the site Worker
+// answers with an empty body, so without this a reader who follows a dead
+// image link through the SITE binding would see a blank page.
+async function fetchAsset(request, url, ctx, cache) {
+  const res = await originFetch(request);
+  const read = request.method === 'GET' || request.method === 'HEAD';
+  if (res.status !== 404 || !read) return res;
+  return (await notFoundPage(request, url, ctx, cache)) || res;
+}
+
 /** Fetch from origin, serving pages from the edge copy where one exists. */
 export async function fetchOrigin(request, url, ctx, cache = globalThis.caches?.default) {
-  if (!isEdgeCacheable(request, url.pathname)) return originFetch(request);
+  if (!isEdgeCacheable(request, url.pathname)) return fetchAsset(request, url, ctx, cache);
   const res = await fetchPage(request, url, ctx, cache);
   if (isNotFoundPage(url.pathname)) return res.status === 200 ? asNotFound(res, request.method) : res;
   if (res.status !== 404) return res;
