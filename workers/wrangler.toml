@@ -40,6 +40,15 @@ enabled = true
 directory = "../worker-assets"
 binding = "ASSETS"
 
+# The built site: sebastienrousseau-site (workers/site/), deployed by the
+# site-worker job in ci.yml on every push to main. With this binding every
+# page and asset is read from it instead of the GitHub Pages origin
+# (useOrigin() in edge-routes.js). Rollback: delete this block and deploy.
+# A dashboard paste drops [assets] and this binding: deploy with wrangler.
+[[services]]
+binding = "SITE"
+service = "sebastienrousseau-site"
+
 # Workers Analytics Engine: append-only telemetry, 100,000 data points/day
 # free, 3-month retention, queryable with SQL. Replaces "counter" KV writes.
 [[analytics_engine_datasets]]

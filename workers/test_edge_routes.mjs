@@ -770,6 +770,40 @@ test('not found: with the edge cache, the not-found page is served from its copy
   });
 });
 
+test('not found: a missing asset gets the not-found page in its locale, as a 404', async () => {
+  await withPages({ '/404/': 'EN 404', '/de/404/': 'DE 404', '/logo.png': 'PNG' }, async (calls) => {
+    const img = await go('/missing.png');
+    assert.equal(img.status, 404);
+    assert.equal(await img.text(), 'EN 404');
+    const de = await go('/de/missing.css');
+    assert.equal(await de.text(), 'DE 404');
+    const head = await go('/missing.js', 'HEAD');
+    assert.equal(head.status, 404);
+    assert.equal(await head.text(), '');
+    const found = await go('/logo.png');
+    assert.equal(found.status, 200);
+    assert.equal(await found.text(), 'PNG');
+    assert.equal(calls.filter((p) => p === '/logo.png').length, 1);
+  });
+});
+
+test('not found: a write to a missing path keeps the origin 404', async () => {
+  await withPages({ '/404/': 'EN 404' }, async (calls) => {
+    const res = await go('/api/missing', 'POST');
+    assert.equal(res.status, 404);
+    assert.match(await res.text(), /GitHub Pages/);
+    assert.deepEqual(calls, ['/api/missing']);
+  });
+});
+
+test('not found: a missing asset with no not-found page anywhere keeps the origin 404', async () => {
+  await withPages({}, async () => {
+    const res = await go('/missing.png');
+    assert.equal(res.status, 404);
+    assert.match(await res.text(), /GitHub Pages/);
+  });
+});
+
 test('not found: with no not-found page anywhere, the origin 404 passes through', async () => {
   await withPages({}, async () => {
     const res = await go('/missing/');
