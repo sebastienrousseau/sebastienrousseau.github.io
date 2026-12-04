@@ -471,6 +471,10 @@ python3 scripts/generators/build_translations/__main__.py
 for _wp in public/*/2026-banking-architecture-whitepaper; do
   [ -d "$_wp" ] && [ "$_wp" != "public/2026-banking-architecture-whitepaper" ] && rm -rf "$_wp"
 done
+# ssg's root search-index.json indexes the locale pages too (41 MiB, every
+# locale twice under "Search all languages"); keep English only. Each
+# locale's own shard was just written by build_translations.
+python3 scripts/postbuild/scope_root_search_index.py
 # Per-locale search UI microcopy (search-ui.json) for the client-side search
 # runtime — projected from _data/i18n/<lang>/strings.json (ADR-0010). Runs after
 # build_translations so every public/<lang>/ directory exists.
