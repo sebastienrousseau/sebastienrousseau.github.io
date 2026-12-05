@@ -20,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **Project sites under this domain answer again** (`useOrigin` in `workers/edge-routes.js`): since lang-router read the site from the `SITE` binding (4faf19ff), every path the site Worker does not hold answered 404, including the project sites GitHub Pages serves under this domain (`/pain001-lsp/`, `/pain001-loader-xlsx/api.html`, `/pain001/`, which redirects to pain001.com). A 404 from the site Worker for a GET or HEAD is now read again from GitHub Pages, redirects unfollowed, and the locale not-found page follows only a 404 from both. Writes keep the site Worker's answer (`workers/test_site_origin.mjs`).
 - **A missing asset answers the site's not-found page** (`fetchAsset` in `workers/edge-routes.js`): a missing image, script or feed got GitHub Pages' generic 404 document, and through the site Worker would get an empty body. It now gets the not-found page in its locale, else English, with status 404, as a missing page does. A write to a missing path keeps the origin's 404.
 
 ## [0.0.76] - 2026-12-02

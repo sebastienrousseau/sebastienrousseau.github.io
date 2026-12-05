@@ -16,8 +16,14 @@ absent (`useOrigin` in `../edge-routes.js`).
   `curl -sI https://sebastienrousseau.com/`: GitHub Pages' `via: 1.1
   varnish` header is gone once pages come from this Worker.
 - Not found: this Worker answers a missing path with an empty 404
-  (`not_found_handling: "none"`). lang-router replaces it with the
+  (`not_found_handling: "none"`). For a GET or HEAD, lang-router then asks
+  the GitHub Pages origin for the same path (`useOrigin` in
+  `../edge-routes.js`), because Pages also serves the owner's project
+  sites under this domain (`/pain001-lsp/`, `/pain001/`, ...), which are
+  not in this Worker; Pages' 200 or redirect is passed through, redirects
+  unfollowed. Only when Pages answers 404 too does lang-router serve the
   not-found page in the path's locale, else English, for pages and assets
-  alike (`fetchOrigin` in `../edge-routes.js`), as GitHub Pages answered.
+  alike (`fetchOrigin`), as GitHub Pages answered. Other methods keep this
+  Worker's 404.
 - Roll back: delete the `[[services]]` block and deploy `lang-router`
   again, or `wrangler rollback` to the previous version.

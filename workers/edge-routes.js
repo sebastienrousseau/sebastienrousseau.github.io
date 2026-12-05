@@ -301,13 +301,32 @@ const ORIGIN_INIT = { cf: EDGE_HTML_CACHE, redirect: 'manual' };
 // every origin read goes to it; without it, to the GitHub Pages origin
 // behind this route, as before. lang-router calls useOrigin(env) once per
 // request, so removing the binding is the rollback.
-let originFetch = (input, init) => fetch(input, init);
+//
+// GitHub Pages also serves the owner's project sites under this domain
+// (/pain001-lsp/, /pain001/ -> 301 to pain001.com), which are not in the
+// site Worker. A SITE 404 for a GET or HEAD is read again from Pages, with
+// the same init (redirect: 'manual'), and Pages' answer is used, so a
+// project page or redirect passes through and the not-found page follows
+// only a 404 from both. Other methods keep the SITE answer: a request
+// body is spent by the first fetch, and a static site accepts no writes.
+const pagesFetch = (input, init) => fetch(input, init);
+let originFetch = pagesFetch;
+
+function isRead(input) {
+  const method = typeof input === 'string' ? 'GET' : input.method;
+  return method === 'GET' || method === 'HEAD';
+}
+
+async function siteThenPages(site, input, init) {
+  const res = await site.fetch(input, init);
+  return res.status === 404 && isRead(input) ? pagesFetch(input, init) : res;
+}
 
 export function useOrigin(env) {
   const site = env?.SITE;
   originFetch = typeof site?.fetch === 'function'
-    ? (input, init) => site.fetch(input, init)
-    : (input, init) => fetch(input, init);
+    ? (input, init) => siteThenPages(site, input, init)
+    : pagesFetch;
 }
 
 export function fetchFromOrigin(input, init) {

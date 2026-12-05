@@ -43,7 +43,9 @@ binding = "ASSETS"
 # The built site: sebastienrousseau-site (workers/site/), deployed by the
 # site-worker job in ci.yml on every push to main. With this binding every
 # page and asset is read from it instead of the GitHub Pages origin
-# (useOrigin() in edge-routes.js). Rollback: delete this block and deploy.
+# (useOrigin() in edge-routes.js); a GET or HEAD it answers 404 is read
+# again from Pages, which serves the project sites under this domain.
+# Rollback: delete this block and deploy.
 # A dashboard paste drops [assets] and this binding: deploy with wrangler.
 [[services]]
 binding = "SITE"
