@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "HSBC ডকস থেকে দৃশ্য"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/hsbc-from-the-docks.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

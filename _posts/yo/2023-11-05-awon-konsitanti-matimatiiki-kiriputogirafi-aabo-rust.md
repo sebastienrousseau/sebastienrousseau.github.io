@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Iṣiro Mathimatiki"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

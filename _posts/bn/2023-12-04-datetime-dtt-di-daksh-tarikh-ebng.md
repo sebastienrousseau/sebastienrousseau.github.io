@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "DateTime (DTT), তারিখ ও সময় অপারেশনের জন্য আপনার অপরিহার্য টুলকিট।"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "4096"
+banner_width: "4096"
 banner: "https://cloudcdn.pro/clients/dtt/v1/logos/dtt.svg"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

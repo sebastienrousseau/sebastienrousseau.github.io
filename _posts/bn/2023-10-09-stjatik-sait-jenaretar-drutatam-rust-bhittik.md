@@ -3,8 +3,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "একটি সাদা টেবিলের উপর বন্ধ ল্যাপটপ কম্পিউটার, বাম দিকে এক গ্লাস জল এবং ডান দিকে একটি কলম, নোটপ্যাড ও গাছ"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

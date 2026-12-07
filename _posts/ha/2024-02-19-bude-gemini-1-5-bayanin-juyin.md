@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zane-zane na ban mamaki na hanyoyin sadarwar AI, wakiltar iyawar Gemini 1.5"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/abstract-visualization-of-gemini.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

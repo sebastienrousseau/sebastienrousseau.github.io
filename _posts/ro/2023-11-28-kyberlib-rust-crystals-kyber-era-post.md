@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Consolidarea comunicațiilor securizate în era cuantică cu KyberLib"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "2048"
+banner_width: "2048"
 banner: "https://cloudcdn.pro/clients/kyberlib/v1/logos/kyberlib.svg"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

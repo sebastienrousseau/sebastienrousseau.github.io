@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kọ̀mpútà alàgbèéká tí a ti pa ní orí tábìlì funfun pẹ̀lú gilasi omi ní ọwọ́ òsì àti pẹ̀n, àkọ̀sílẹ̀ àti ọ̀gbìn ní ọwọ́ ọ̀tún"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

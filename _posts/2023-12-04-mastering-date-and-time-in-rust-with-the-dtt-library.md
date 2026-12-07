@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "DateTime (DTT), Your Essential Toolkit for Date and Time Operations."
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "4096"
+banner_width: "4096"
 banner: "https://cloudcdn.pro/clients/dtt/v1/logos/dtt.svg"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"
