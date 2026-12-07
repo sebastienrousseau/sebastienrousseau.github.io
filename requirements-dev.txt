@@ -16,3 +16,6 @@ pip-audit>=2.10.1
 # requests is its transport. Used only by .github/workflows/search-weekly.yml.
 google-auth==2.63.1
 requests>=2.34.2
+# Advisory floor: filelock (via pip-audit's cachecontrol) below 4.3.0 has
+# 30 published advisories (CVE-2026-144333 and others, December 2026).
+filelock>=4.3.0
