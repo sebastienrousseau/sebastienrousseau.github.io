@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "现代银行中庭上方的交易厅光影——象征智能体司库副驾在 SR 11-7 与 EU AI Act 控制框架下，于政策带内实时再平衡日间流动性"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

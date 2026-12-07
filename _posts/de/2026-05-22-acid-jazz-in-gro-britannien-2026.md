@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Collage zur Acid-Jazz-Erneuerung in Großbritannien 2026 mit Hammond-Orgel, Vinyl, Ronnie Scott's, Acid Jazz Records, Jazz-Funk-Festivalbühnen und Londoner Groove-Kultur"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

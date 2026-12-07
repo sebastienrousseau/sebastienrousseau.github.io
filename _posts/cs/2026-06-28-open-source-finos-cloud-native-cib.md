@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Skleněné a ocelové átrium obchodního parketu korporátně-investičního bankovnictví — symbolizuje open-source, cloud-native CIB stack nyní ukotvený kolem FINOS, Linux Foundation a Rust knihoven"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "บล็อกเรืองแสงที่เชื่อมโยงกันเป็นสายโซ่พาดผ่านพื้นหลังสีเข้ม — บัญชีแยกประเภทและโหนดเครือข่ายที่เชื่อมต่อกัน สื่อถึงพื้นผิว API ที่อ่านได้ด้วยเครื่องและใช้ร่วมกันซึ่งระบบธนาคารองค์กรยังคงขาดหายไปในยุค agentic"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

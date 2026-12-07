@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blocos luminosos interligados formando uma cadeia sobre um fundo escuro — mensagens ISO 20022 harmonizadas convergindo em uma rede conectada, evocando o mapa global ausente que transforma dados de pagamento estruturados em um padrão corporativo utilizável"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

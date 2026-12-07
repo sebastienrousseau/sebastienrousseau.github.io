@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Developer workstation sa malabong ilaw — sumisimbolo sa AI-aware, reproducible, at ligtas na dotfiles para sa MCP servers, SLSA signing, mga sikretong age/SOPS, at multi-shell parity"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

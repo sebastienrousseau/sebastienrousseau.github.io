@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram indeksu Quantum-Safe Banking Index 2026 dla banków i instytucji finansowych w 2026 r."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

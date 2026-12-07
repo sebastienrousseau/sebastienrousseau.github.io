@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "مخطط معماري سحابي من ست ركائز لعام 2026 — بنية تحتية أصيلة للذكاء الاصطناعي، متعددة السحب، بدون خوادم، طرفية، DevSecOps، وتصميم مستدام، مع غطاء بحث CloudCDN للحافة"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

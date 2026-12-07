@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Вид с воздуха на глобальный финансовый район на рассвете — символ постквантового рассвета для корпоративного и инвестиционного банкинга и перехода от KyberLib к корпоративному квантово-устойчивому платёжному стеку"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

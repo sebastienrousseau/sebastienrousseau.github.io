@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "浮點機率數值矩陣：在44個基準測試上以詞元機率為基礎的大型語言模型對齊失敗偵測。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mika-baumeister-Wpnoqo2plFA.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

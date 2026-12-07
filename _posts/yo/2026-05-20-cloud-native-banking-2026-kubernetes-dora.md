@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọn ogiri cloud native banking fún 2026 tí ó ṣàfihàn Kubernetes, àpapọ̀ VM, ìrójú DORA, àwòsánmà ọládì, ìwòwòran àti ẹrọ ìpele bánkì"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

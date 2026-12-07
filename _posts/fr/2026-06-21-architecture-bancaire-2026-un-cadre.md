@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bannière du livre blanc Architecture bancaire 2026 — convergence des couches cryptographique, ISO 20022 et orchestration multi-rails en une pile résiliente"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

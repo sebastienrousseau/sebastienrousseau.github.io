@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Magkakaugnay na nagliliwanag na mga bloke na bumubuo ng kadena sa isang madilim na patlang — mga naisaayos na mensaheng ISO 20022 na nagiging isang konektadong network, na naglalarawan ng nawawalang pandaigdigang mapa na nagpapalit ng structured na datos ng pagbabayad tungo sa magagamit na pamantayang pangkorporasyon"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "पांढरी कमानदार स्थापत्य मार्गिका: संस्थात्मक प्रशासन आणि उच्च शिक्षणातील जनरेटिव AI वरील MIT च्या AI समितीचे निष्कर्ष."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "DORA レジリエンス、EU AI Act の透明性、データ主権、クラウド集中リスク、監査ログ、モデルガバナンス、サードパーティ・プロバイダーを示すコンプライアンス・スタック図"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

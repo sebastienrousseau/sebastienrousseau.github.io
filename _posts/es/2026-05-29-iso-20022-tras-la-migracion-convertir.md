@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagrama de productos de datos de pagos ISO 20022 con direcciones estructuradas, códigos de propósito, conciliación, detección de fraude, previsión de liquidez, cribado de sanciones y productos analíticos"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/humphrey-muleba-1660004-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

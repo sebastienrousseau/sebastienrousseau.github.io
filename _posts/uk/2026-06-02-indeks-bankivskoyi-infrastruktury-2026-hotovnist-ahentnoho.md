@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Редакторська повітряна композиція Алессіо Соджетті, що натякає на переплетені системи — візуальний регістр, обраний для дашборду правління, який зводить індекс банківської інфраструктури 2026 року в одне поле зору"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

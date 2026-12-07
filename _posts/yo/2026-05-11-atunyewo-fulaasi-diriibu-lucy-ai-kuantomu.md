@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán àfọwọ́ya ti àwọn nẹ́tiwọ̀ọ̀kì neuron àti àwọn àrègún atọ́mù kuantọ́mù. Kọ̀ǹpútà dúdú tí ń dára sí i láti inú àwọn pàǹtírí tí a tún ṣètò"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "4809"
+banner_width: "4809"
 banner: "https://cloudcdn.pro/stocks/images/harald-krichel-scarlett-johansson-8531.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

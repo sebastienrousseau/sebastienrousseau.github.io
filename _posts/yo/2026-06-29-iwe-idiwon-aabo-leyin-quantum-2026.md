@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Tábìlì ìgbìmọ̀ olórí oníṣirò àfojúrí tó ń yo padà sí àwọn ọ̀nà-lattice quantum — àpẹẹrẹ ìṣàkóso ìpele-ìlànà tí ó nílò láti ṣíkiri àjọṣe báńkì pàtàkì sí FIPS 203 àti 204"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

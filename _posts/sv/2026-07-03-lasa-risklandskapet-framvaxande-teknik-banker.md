@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstrakt horisont av konvergerande signallinjer — AI, syntetiska medier och programmerbara pengaspår som löses upp över en banksiluett, vilket frammanar en tillsynsskanning av framväxande teknikrisk för finansiella tjänster 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

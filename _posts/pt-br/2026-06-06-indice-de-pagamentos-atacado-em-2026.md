@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Registro visual da virada dos pagamentos de atacado em 2026 — migração de mensageria cedendo lugar à liquidação programável em ISO 20022, depósitos tokenizados, trilhos em tempo real e atomicidade transfronteiriça."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

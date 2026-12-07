@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Eine redaktionelle Luftaufnahme von Miguel Sousa, die ineinandergreifende Systeme andeutet — das Bildregister einer Vorstands-Dashboard-Ansicht für den Banking Infrastructure Index 2026"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

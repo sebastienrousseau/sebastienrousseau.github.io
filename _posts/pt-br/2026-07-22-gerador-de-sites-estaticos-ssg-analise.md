@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Um fundo técnico abstrato, representando o roadmap arquitetural de um gerador de sites estáticos de nível corporativo."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "白色拱頂建築長廊：機構治理與MIT人工智慧委員會關於高等教育中生成式AI的調查結論。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

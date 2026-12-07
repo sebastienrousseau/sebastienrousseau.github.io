@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Geometrie arhitecturală sub lumină structurată — simbolizând rolul HTML Generator ca pipeline compilat Markdown-to-HTML pentru infrastructură de publicare accesibilă, optimizată SEO și izolată în sandbox"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

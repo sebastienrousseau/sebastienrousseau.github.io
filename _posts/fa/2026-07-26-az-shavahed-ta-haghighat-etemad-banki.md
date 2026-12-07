@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "منظومه‌ای از نقاط نورانی به‌هم‌پیوسته، که بلاک‌چین‌های گواهی‌شده را به‌مثابه بستر اعتماد بانکی قابل‌راستی‌آزمایی بازنمایی می‌کند."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ sequenceDiagram
 * ISO/IEC JTC 1/SC 42، 2023. *ISO/IEC 42001:2023، فناوری اطلاعات، هوش مصنوعی، سامانه مدیریت*. Geneva: سازمان بین‌المللی استانداردسازی. در دسترس در: [ISO/IEC JTC 1/SC 42، 2023.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42، 2023.").  
 * کمیته فنی ISO/IEC 307، 2020. *ISO/IEC 22739:2020، بلاک‌چین و فناوری‌های دفتر کل توزیع‌شده، واژگان*. Geneva: سازمان بین‌المللی استانداردسازی. در دسترس در: [کمیته فنی ISO/IEC 307، 2020.](https://www.iso.org/standard/73771.html "کمیته فنی ISO/IEC 307، 2020.").  
 * مؤسسه ملی استانداردها و فناوری (NIST)، 2026. *سه استاندارد نخست نهایی‌شده رمزنگاری پساکوانتومی (FIPS 203، 204 و 205)*. Gaithersburg: وزارت بازرگانی ایالات متحده. در دسترس در: [مؤسسه ملی استانداردها و فناوری (NIST)، 2026.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "مؤسسه ملی استانداردها و فناوری (NIST)، 2026.").
-

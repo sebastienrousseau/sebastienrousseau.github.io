@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "NIST ECDSA దీర్ఘవృత్తాకార వక్రరేఖ సీడ్స్, lrand48 PRNG స్థితులు మరియు AI క్రిప్టనాలసిస్‌ను వివరించే క్రిప్టోగ్రాఫిక్ హార్డ్‌వేర్ మరియు బైనరీ నమూనాలు."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

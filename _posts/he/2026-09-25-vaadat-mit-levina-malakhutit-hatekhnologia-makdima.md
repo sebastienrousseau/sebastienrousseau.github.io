@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "מסדרון אדריכלי לבן עם תקרה מקומרת: ממשל מוסדי וממצאי ועדת MIT לבינה מלאכותית על בינה מלאכותית יוצרת בהשכלה הגבוהה."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

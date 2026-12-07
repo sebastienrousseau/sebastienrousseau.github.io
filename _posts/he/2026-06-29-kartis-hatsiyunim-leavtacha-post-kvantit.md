@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "שולחן דירקטוריון דיגיטלי מופשט נמס לסריגים קוונטיים — המחשת הממשל האסטרטגי הנדרש להעברת תשתית בנקאות הליבה לתקני FIPS 203 ו-204"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Liwanag ng trading floor sa atrium ng modernong bangko — sumisimbolo sa agentic treasury co-pilot na nagre-rebalance ng intraday liquidity sa loob ng policy band, sa ilalim ng SR 11-7 at EU AI Act control"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "สถาปัตยกรรมธนาคารเงินฝากโทเคไนซ์ปี 2026 แสดงเงินธนาคารพาณิชย์ กระเป๋าเงินดิจิทัล สเตเบิลคอยน์ CBDC tokenised gilts และเส้นทางการชำระของ Project Agorá"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

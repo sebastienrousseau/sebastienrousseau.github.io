@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "একটি অন্ধকার ক্ষেত্র জুড়ে শৃঙ্খল তৈরি করা পরস্পর সংযুক্ত উজ্জ্বল ব্লক — সংযুক্ত লেজার ও নেটওয়ার্ক নোড, এজেন্টিক যুগে কর্পোরেট ব্যাংকিং রেলের এখনও যে অভিন্ন, মেশিন-পাঠযোগ্য API পৃষ্ঠতলের অভাব রয়েছে তা তুলে ধরছে"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Spazio di lavoro collaborativo moderno che illustra l'automazione dei flussi di lavoro tramite IA agentica, l'esposizione delle mansioni e i cambiamenti nel mercato del lavoro aziendale."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Átrio de vidro e aço de uma mesa de operações de banco corporativo e de investimento — simbolizando o stack CIB cloud-native open-source agora ancorado em FINOS, Linux Foundation e bibliotecas em Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

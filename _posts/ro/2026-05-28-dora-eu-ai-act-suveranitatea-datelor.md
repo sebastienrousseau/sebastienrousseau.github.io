@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramă a stivei de conformitate care arată reziliența DORA, transparența EU AI Act, suveranitatea datelor, riscul de concentrare cloud, jurnalele de audit, guvernanța modelelor și furnizorii terți"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

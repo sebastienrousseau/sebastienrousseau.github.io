@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ఫ్లోటింగ్-పాయింట్ సంఖ్యా సంభావ్యతల మ్యాట్రిక్స్: 44 బెంచ్‌మార్క్‌లలో Binoculars టోకెన్ క్రాస్-పర్‌ప్లెక్సిటీతో LLM వచన గుర్తింపు."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mika-baumeister-Wpnoqo2plFA.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

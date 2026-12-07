@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kenneth Cukier dan Sebastian Jonas memperdebatkan robotika humanoid versus fungsional di panggung Economist Enterprise Physical AI and Robotics Summit di London"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

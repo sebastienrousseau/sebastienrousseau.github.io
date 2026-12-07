@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Luftaufnahme eines bedeutenden Finanzzentrums im Morgengrauen am Übergang zwischen Land und Meer — Sinnbild für die Konvergenz von agentischem Handel, eingebetteten Zahlungen und Echtzeit-Treasury-Infrastruktur im globalen Zahlungsverkehrszyklus 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

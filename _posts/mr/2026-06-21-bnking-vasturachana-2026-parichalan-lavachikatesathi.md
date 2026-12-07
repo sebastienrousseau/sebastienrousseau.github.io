@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "बँकिंग वास्तुरचना २०२६ शोधनिबंधाचा फलक, ज्यात क्रिप्टोग्राफिक, ISO 20022 आणि बहु-मार्गिका संयोजन स्तर एका लवचिक संचात अभिसरित होताना दाखवले आहेत"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

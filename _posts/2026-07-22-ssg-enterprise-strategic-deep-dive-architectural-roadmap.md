@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "An abstract technical background, representing the architectural roadmap of an enterprise-grade static site generator."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -288,4 +288,3 @@ Populating the `DepGraph` and wiring the `--incremental` flag. Incremental rebui
 - [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [The accessibility obligation the build-time WCAG gate is designed to satisfy.]
 
 *Last reviewed July 2026. Original analysis based on inspection of the `static-site-generator` codebase at v0.0.41; sources are cited, not reproduced. Version numbers and feature status move quickly, verify against the repository before republication. Licensed under CC-BY-4.0.*
-

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "도시 스카이라인으로 이어지는 회로 기판 패턴 — 클라우드 네이티브 뱅킹의 시각적 등록부: 은행의 운영 패브릭에 짜여 들어간 플랫폼 엔지니어링 프리미티브."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

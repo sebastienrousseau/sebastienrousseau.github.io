@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Созвездие взаимосвязанных точек света, представляющее сертифицированные блокчейны как основу проверяемого банковского доверия."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ sequenceDiagram
 * ISO/IEC JTC 1/SC 42, 2023\. *ISO/IEC 42001:2023, Информационные технологии, Искусственный интеллект, Система менеджмента*. Женева: Международная организация по стандартизации. Доступно по адресу: [ISO/IEC JTC 1/SC 42, 2023\.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42, 2023\.").  
 * Технический комитет ISO/IEC 307, 2020\. *ISO/IEC 22739:2020, Блокчейн и технологии распределённого реестра, Словарь*. Женева: Международная организация по стандартизации. Доступно по адресу: [Технический комитет ISO/IEC 307, 2020\.](https://www.iso.org/standard/73771.html "Технический комитет ISO/IEC 307, 2020\.").  
 * Национальный институт стандартов и технологий (NIST), 2026\. *Первые три финализированных стандарта постквантового шифрования (FIPS 203, 204 и 205\)*. Гейтерсберг: Министерство торговли США. Доступно по адресу: [Национальный институт стандартов и технологий (NIST), 2026\.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Национальный институт стандартов и технологий (NIST), 2026\.").
-

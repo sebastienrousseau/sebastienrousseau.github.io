@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "מרשם חזותי לשינוי בתשלומי הסיטונאות ב-2026 — הגירת מסרים מפנה מקום לסליקה ניתנת-לתכנות על פני ISO 20022, פיקדונות מתואדים, מסילות בזמן-אמת ואטומיות חוצת-גבולות."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ọ̀dẹ̀dẹ̀ funfun onírule àbọ̀bọ̀: ìṣàkóso ilé-ẹ̀kọ́ àti àwọn àbájáde ìgbìmọ̀ MIT lórí AI nípa AI onípilẹ̀ṣẹ̀dá nínú ẹ̀kọ́ gíga."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

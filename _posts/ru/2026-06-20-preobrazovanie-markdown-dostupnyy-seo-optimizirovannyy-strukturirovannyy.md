@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Архитектурная геометрия в структурированном свете — символизирует роль HTML Generator как конвейера преобразования Markdown в HTML с контролем на этапе компиляции для доступных, SEO-готовых и изолированных инфраструктурных публикаций"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

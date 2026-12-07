@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "스테이블코인, 토큰화 예금, 오픈뱅킹, AI 에이전트, FCA 규제, PSR 통합, 도매 디지털 시장을 보여주는 영국 결제 현대화 다이어그램"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/andrea-de-santis-gYINUebkIDg.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "अक्टूबर 2026 में लंदन के Oracle Financial Services Summit में Oracle की पृष्ठभूमि के सामने मंच पर डॉ. लेडा ग्लिप्टिस"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "675"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/leda-glyptis-oracle-financial-services-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram indeks Agentic AI Index for Banks 2026 untuk bank dan lembaga keuangan pada tahun 2026"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

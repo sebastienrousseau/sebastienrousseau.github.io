@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "نمط لوحة دوائر يتحوّل إلى أفق مدينة — سجل بصري للخدمات المصرفية السحابية الأصل: أساسيات هندسة المنصة منسوجة في النسيج التشغيلي للبنك."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

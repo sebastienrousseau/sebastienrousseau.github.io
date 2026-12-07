@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "फ्लोटिंग-पॉइंट संख्यात्मक संभाव्यतांचा मॅट्रिक्स: ४४ बेंचमार्कवर Binoculars टोकन क्रॉस-पर्प्लेक्सिटीद्वारे LLM मजकुराचा शोध."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mika-baumeister-Wpnoqo2plFA.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

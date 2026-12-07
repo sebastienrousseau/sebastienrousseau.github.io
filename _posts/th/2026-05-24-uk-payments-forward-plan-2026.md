@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ไดอะแกรมการปรับปรุงระบบการชำระเงินของสหราชอาณาจักร แสดง stablecoins, tokenised deposits, open banking, AI agents, กฎระเบียบ FCA, การรวม PSR และตลาดดิจิทัลขายส่ง"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/andrea-de-santis-gYINUebkIDg.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

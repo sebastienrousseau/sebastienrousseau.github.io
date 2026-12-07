@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Луиза Финли, операционный директор Kier Group, и другие участники панели обсуждают физический ИИ и управление персоналом на саммите Economist Enterprise Physical AI and Robotics Summit в Лондоне"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/louisa-finlay-kier-group-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

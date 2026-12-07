@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "暗い空間に鎖状につながって輝くブロック群 — 調和された ISO 20022 メッセージが連結されたネットワークへと収束し、構造化された決済データを実用的な企業標準に変える、欠けていたグローバルな地図を想起させる"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

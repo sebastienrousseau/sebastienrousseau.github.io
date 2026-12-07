@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zbliżenie terminala dewelopera przewijającego dane wyjściowe kompilatora Rust — widoczna dyscyplina bezpiecznego dla pamięci i audytowalnego substratu kryptograficznego pod korporacyjną bazą uwierzytelniania bankowego"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

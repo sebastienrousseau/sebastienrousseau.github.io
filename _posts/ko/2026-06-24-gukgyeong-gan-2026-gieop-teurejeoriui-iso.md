@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "새벽녘 심해항의 컨테이너선 — 2026년 ISO 20022, 오픈 파이낸스, 토큰화 예금 결제 네트워크를 가로지르는 기업 가치의 멀티 레일 국경 간 이동을 상징"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

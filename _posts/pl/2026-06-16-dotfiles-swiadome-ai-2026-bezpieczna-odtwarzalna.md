@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Stacja robocza programisty w przyciemnionym świetle — symbolizująca świadome AI, odtwarzalne i bezpieczne dotfiles dla serwerów MCP, podpisów SLSA, sekretów age/SOPS oraz parytetu wielu powłok"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

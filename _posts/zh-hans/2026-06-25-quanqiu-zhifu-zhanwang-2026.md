@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "金融中心海岸破晓鸟瞰图——象征 2026 年全球支付周期中智能体商务、隐形支付与实时财资基础设施的融合"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

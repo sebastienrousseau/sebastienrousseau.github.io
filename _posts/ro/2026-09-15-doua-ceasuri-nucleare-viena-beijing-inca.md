@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Prismă optică din sticlă care refractă lumina laser: spectroscopie de ceas nuclear cu toriu-229 în cristal de fluorură de calciu la Viena și Beijing."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

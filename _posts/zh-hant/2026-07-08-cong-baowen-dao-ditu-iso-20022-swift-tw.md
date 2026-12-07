@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "深色場景中相互串接、發光的區塊構成一條鏈——經協調的 ISO 20022 訊息匯聚成一張互聯網絡，象徵著那張仍付之闕如的全球地圖，能把結構化的支付資料轉化為可用的企業標準"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

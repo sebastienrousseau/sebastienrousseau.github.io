@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán ìgbékalẹ̀ owó tó ń ṣàn nípasẹ̀ ètò tó ń fi àwọn ètò owó, àsọtẹ́lẹ̀ AI, àwọn ìfowópamọ́ tókènì, àwọn ọ̀nà àkókò gangan, stablecoins, àkáǹtì ojú-ìwòye, FX, àti ìṣíkiri owó-ìdánilójú hàn"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

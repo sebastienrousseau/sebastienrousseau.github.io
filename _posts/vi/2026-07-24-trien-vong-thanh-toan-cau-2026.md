@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cảnh nhìn từ trên cao khu tài chính London, tượng trưng cho mô hình vận hành thanh toán toàn cầu 2026 với các luồng tác nhân, vô hình, thời gian thực."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Dù mỗi tổ chức tiếp cận hệ sinh thái thanh toán từ một góc n
 | **HSBC Insights** | Các tập đoàn đa quốc gia | Tích hợp ERP (SAP/Oracle), Tiền mặt thời gian thực | Treasury-as-a-Service, Khả năng nhìn thấy tiền mặt | Kiếm tiền từ các bộ API giao dịch và nhúng báo cáo sổ cái tiền mặt thời gian thực ngay tại nguồn. |
 | **The Payments Association** | Các fintech, Định chế thanh toán | Stablecoin, Token hóa, Quy định toàn cầu | Tài sản số được quản lý, Tuân thủ chính sách | Chuẩn bị bảng cân đối kế toán cho tiền gửi token hóa và điều hướng các cấu trúc trách nhiệm pháp lý PSD3/PSR. |
 
-Những góc nhìn này cũng nằm trong một chương trình nghị sự rộng lớn hơn của khu vực công. Theo Lộ trình G20 về Tăng cường Thanh toán Xuyên biên giới, Hội đồng Ổn định Tài chính đã khởi động một giai đoạn triển khai mới, phụ thuộc rõ ràng vào sự hợp tác công-tư chặt chẽ hơn để mang lại các luồng xuyên biên giới nhanh hơn, rẻ hơn và minh bạch hơn. Bốn triển vọng từ J.P. Morgan, Global Payments, HSBC và The Payments Association thực chất xác định ngăn xếp vận hành của khu vực tư nhân sẽ chạy trên nền hạ tầng chính sách này, chuyển hóa các mục tiêu của G20 thành những quyết định cụ thể về thanh khoản, token hóa, dữ liệu và kiểm soát gian lận bên trong các ngân hàng. 
+Những góc nhìn này cũng nằm trong một chương trình nghị sự rộng lớn hơn của khu vực công. Theo Lộ trình G20 về Tăng cường Thanh toán Xuyên biên giới, Hội đồng Ổn định Tài chính đã khởi động một giai đoạn triển khai mới, phụ thuộc rõ ràng vào sự hợp tác công-tư chặt chẽ hơn để mang lại các luồng xuyên biên giới nhanh hơn, rẻ hơn và minh bạch hơn. Bốn triển vọng từ J.P. Morgan, Global Payments, HSBC và The Payments Association thực chất xác định ngăn xếp vận hành của khu vực tư nhân sẽ chạy trên nền hạ tầng chính sách này, chuyển hóa các mục tiêu của G20 thành những quyết định cụ thể về thanh khoản, token hóa, dữ liệu và kiểm soát gian lận bên trong các ngân hàng.
 
 Các cơ quan này cùng cho thấy rằng việc thực thi thành công của ngân hàng trong chu kỳ 2026–2028 đòi hỏi một cách tiếp cận tích hợp, đa ngành. Mỗi trong bốn trụ cột được thảo luận dưới đây đại diện cho một sự phân bổ vốn, ngân sách công nghệ và trọng tâm quản lý rủi ro sẽ quyết định bối cảnh cạnh tranh của ngân hàng giao dịch trong thập kỷ tới.
 
 ## Trụ cột 1: Thương mại tác nhân và Thanh toán vô hình
 
-Thương mại tác nhân đại diện cho sự chuyển đổi từ các cấu trúc thanh toán số kiểu bấm-để-mua do con người điều khiển sang việc khởi tạo giao dịch tự động, do mô hình điều khiển. Các dự báo ngành cho thấy các tác nhân AI tự động có thể trung gian cho khoảng $3–$5 nghìn tỷ đô la thương mại hằng năm vào năm 2030, ngụ ý một tỷ trọng ở mức một chữ số thấp trong tổng khối lượng thanh toán toàn cầu được giao dịch mà không có con người bấm nút 'mua' một cách tường minh. 
+Thương mại tác nhân đại diện cho sự chuyển đổi từ các cấu trúc thanh toán số kiểu bấm-để-mua do con người điều khiển sang việc khởi tạo giao dịch tự động, do mô hình điều khiển. Các dự báo ngành cho thấy các tác nhân AI tự động có thể trung gian cho khoảng $3–$5 nghìn tỷ đô la thương mại hằng năm vào năm 2030, ngụ ý một tỷ trọng ở mức một chữ số thấp trong tổng khối lượng thanh toán toàn cầu được giao dịch mà không có con người bấm nút 'mua' một cách tường minh.
 
 Sự dịch chuyển này tạo ra một khoảng trống sâu sắc trong hệ sinh thái bán lẻ và thương mại. Trong khi phần lớn người tiêu dùng nay kỳ vọng các khoản thanh toán gần như không ma sát, chưa đến một nửa số người bán đã ưu tiên đầy đủ cho thanh toán một cú bấm hoặc danh mục sản phẩm truy cập được qua API trong lộ trình của họ. Các tác nhân AI không thể điều hướng các màn hình thanh toán phức tạp, kiểu cũ, nhiều trang được thiết kế cho mắt người; chúng đòi hỏi các bắt tay API sạch, có cấu trúc, máy-với-máy.
 
@@ -203,7 +203,7 @@ Tốc độ của ngân hàng giao dịch năm 2026 được thúc đẩy bởi 
 
 ### Luận cứ kinh tế cho thanh khoản thời gian thực
 
-Cả J.P. Morgan và HSBC đều nhấn mạnh rằng các doanh nghiệp có năng lực tiền mặt và dữ liệu tiên tiến, thời gian thực có khả năng cao hơn đáng kể vượt trội hơn các đối thủ về tăng trưởng doanh thu và hiệu quả sử dụng vốn, phần lớn nhờ giảm thanh khoản bị mắc kẹt và tối ưu hóa các chu kỳ vốn lưu động. 
+Cả J.P. Morgan và HSBC đều nhấn mạnh rằng các doanh nghiệp có năng lực tiền mặt và dữ liệu tiên tiến, thời gian thực có khả năng cao hơn đáng kể vượt trội hơn các đối thủ về tăng trưởng doanh thu và hiệu quả sử dụng vốn, phần lớn nhờ giảm thanh khoản bị mắc kẹt và tối ưu hóa các chu kỳ vốn lưu động.
 
 Để nắm bắt giá trị này, các ngân hàng đang cung cấp **các sản phẩm API Treasury-as-a-Service (TaaS)**, cho phép các hệ thống Hoạch định Nguồn lực Doanh nghiệp (ERP) của doanh nghiệp (chẳng hạn như SAP và Oracle) kết nối trực tiếp với sổ cái của ngân hàng:
 
@@ -226,7 +226,7 @@ Ngân quỹ thời gian thực không thể vận hành trong ranh giới của 
 
 Token hóa đã tiến từ các dự án thử nghiệm blockchain riêng lẻ, chứng minh khái niệm lên hạ tầng tiền tệ đẳng cấp ngân hàng, có quy mô. Trọng tâm đã dịch chuyển từ các stablecoin tư nhân và các tài sản mã hóa đầu cơ sang **các khoản tiền gửi ngân hàng thương mại token hóa** và **Tiền Kỹ thuật số của Ngân hàng Trung ương dạng bán buôn (wCBDC)** vận hành trên các sổ cái hợp nhất, có thể lập trình.
 
-Khuôn khổ tham chiếu cho hệ thống tiền tệ thế hệ tiếp theo này là **Project Agorá**, một hợp tác công-tư lớn do **Ngân hàng Thanh toán Quốc tế (BIS)** và Viện Tài chính Quốc tế (IIF) triệu tập, với sự tham gia của bảy ngân hàng trung ương và hơn 40 định chế tài chính tư nhân. **Project Agorá**: Một dự án quốc tế nghiên cứu cách các khoản tiền gửi ngân hàng thương mại token hóa có thể được tích hợp liền mạch với các Tiền Kỹ thuật số của Ngân hàng Trung ương dạng bán buôn token hóa (wCBDC) trên một sổ cái hợp nhất, có thể lập trình, dùng chung để loại bỏ ma sát thanh toán xuyên biên giới, phối hợp các kiểm tra tuân thủ và cho phép tính chung quyết giao dịch nguyên tử 24/7 cho các khoản thanh toán xuyên biên giới. 
+Khuôn khổ tham chiếu cho hệ thống tiền tệ thế hệ tiếp theo này là **Project Agorá**, một hợp tác công-tư lớn do **Ngân hàng Thanh toán Quốc tế (BIS)** và Viện Tài chính Quốc tế (IIF) triệu tập, với sự tham gia của bảy ngân hàng trung ương và hơn 40 định chế tài chính tư nhân. **Project Agorá**: Một dự án quốc tế nghiên cứu cách các khoản tiền gửi ngân hàng thương mại token hóa có thể được tích hợp liền mạch với các Tiền Kỹ thuật số của Ngân hàng Trung ương dạng bán buôn token hóa (wCBDC) trên một sổ cái hợp nhất, có thể lập trình, dùng chung để loại bỏ ma sát thanh toán xuyên biên giới, phối hợp các kiểm tra tuân thủ và cho phép tính chung quyết giao dịch nguyên tử 24/7 cho các khoản thanh toán xuyên biên giới.
 
 ### Hành trình token hóa năm bước
 
@@ -257,7 +257,7 @@ Thay vì cạnh tranh trực tiếp trên các hệ thống bán lẻ, các ngâ
 
 ## Trụ cột 4: Dữ liệu có cấu trúc và Phòng chống gian lận
 
-Việc tuân thủ hạ tầng năm 2026 bị chi phối bởi **mốc chuyển đổi địa chỉ có cấu trúc ngày 14 tháng 11 năm 2026** được thiết lập theo **Bản phát hành Tiêu chuẩn SWIFT (SR) 2026**. **Mốc chuyển đổi địa chỉ có cấu trúc SWIFT SR 2026**: Từ ngày 14 tháng 11 năm 2026, các mạng thanh toán SWIFT CBPR+ và SEPA sẽ chính thức ngừng chấp nhận các khối địa chỉ bưu chính dạng văn bản tự do, phi cấu trúc hoàn toàn (\<AdrLine\>) trong các bản tin thanh toán. Bất kỳ bản tin thanh toán xuyên biên giới hoặc nội địa nào mang một địa chỉ phi cấu trúc ở nơi mà các phần tử có cấu trúc được kỳ vọng sẽ bị mạng lưới trì hoãn hoặc từ chối ngay lập tức. 
+Việc tuân thủ hạ tầng năm 2026 bị chi phối bởi **mốc chuyển đổi địa chỉ có cấu trúc ngày 14 tháng 11 năm 2026** được thiết lập theo **Bản phát hành Tiêu chuẩn SWIFT (SR) 2026**. **Mốc chuyển đổi địa chỉ có cấu trúc SWIFT SR 2026**: Từ ngày 14 tháng 11 năm 2026, các mạng thanh toán SWIFT CBPR+ và SEPA sẽ chính thức ngừng chấp nhận các khối địa chỉ bưu chính dạng văn bản tự do, phi cấu trúc hoàn toàn (\<AdrLine\>) trong các bản tin thanh toán. Bất kỳ bản tin thanh toán xuyên biên giới hoặc nội địa nào mang một địa chỉ phi cấu trúc ở nơi mà các phần tử có cấu trúc được kỳ vọng sẽ bị mạng lưới trì hoãn hoặc từ chối ngay lập tức.
 
 Hầu hết các định chế tài chính nhận biết mốc thời gian này, nhưng nhiều tổ chức chỉ coi đó như một bài tập ánh xạ hời hợt ở cấp giao diện. Trên thực tế, yêu cầu địa chỉ có cấu trúc là một thách thức sâu sắc về chất lượng dữ liệu và quản trị dữ liệu. Để tránh các tỷ lệ từ chối thảm khốc, các hoạt động thanh toán phải được tổ chức lại theo một khuôn khổ quản trị dữ liệu rõ ràng, liên chức năng:
 
@@ -275,7 +275,7 @@ Dù thường được đóng khung như một chi phí tuân thủ, dữ liệu
 
 ### Một mô hình phòng chống gian lận AI phân lớp
 
-Khi tốc độ giao dịch tăng lên thời gian thực, các kỹ thuật gian lận đã gia tăng về mức độ phức tạp. Nghiên cứu gần đây chỉ ra rằng **deepfake nay chiếm khoảng 40% các nỗ lực gian lận sinh trắc học, với phương tiện tổng hợp ngày càng được sử dụng để đánh bại các kiểm soát nhận diện giọng nói và khuôn mặt trong các luồng tiếp nhận và thanh toán**. 
+Khi tốc độ giao dịch tăng lên thời gian thực, các kỹ thuật gian lận đã gia tăng về mức độ phức tạp. Nghiên cứu gần đây chỉ ra rằng **deepfake nay chiếm khoảng 40% các nỗ lực gian lận sinh trắc học, với phương tiện tổng hợp ngày càng được sử dụng để đánh bại các kiểm soát nhận diện giọng nói và khuôn mặt trong các luồng tiếp nhận và thanh toán**.
 
 Để phòng thủ trước các vectơ gian lận luôn hoạt động, tốc độ cao, các ngân hàng giao dịch phải triển khai một **Mô hình phòng chống gian lận AI ba lớp**:
 
@@ -283,7 +283,7 @@ Khi tốc độ giao dịch tăng lên thời gian thực, các kỹ thuật gia
 2. **Lớp hành vi**: Giám sát sinh trắc học hành vi liên tục, chẳng hạn như nhịp điều hướng phiên, nhịp gõ phím và hướng thiết bị, để phát hiện việc thực thi bot tự động hoặc các nỗ lực chiếm quyền phiên.  
 3. **Lớp giao dịch**: Tận dụng các trường có cấu trúc cao của các bản tin ISO 20022 để cung cấp dữ liệu cho các bộ máy rủi ro học máy thời gian thực, đối chiếu siêu dữ liệu giao dịch với tình báo liên minh cấp mạng lưới dùng chung để nhận diện các giao dịch đáng ngờ trong vòng vài mili giây kể từ khi khởi tạo.
 
-Để đáp ứng các kỳ vọng của cơ quan giám sát, các mô hình AI lớp giao dịch này phải tích hợp các **tham số khả năng giải thích** nghiêm ngặt và vận hành theo một chương trình **Quản lý Rủi ro Mô hình (MRM)** chuyên biệt. Các cơ quan quản lý kỳ vọng các ngân hàng có thể giải thích các điểm dữ liệu cụ thể và logic thuật toán đã kích hoạt một lệnh chặn thanh toán tự động hoặc một cảnh báo liên quan đến gian lận, phù hợp với các kỳ vọng giám sát như **SR 11-7 của Cục Dự trữ Liên bang Hoa Kỳ** và các nguyên tắc Quản lý Rủi ro Mô hình **PRA SS1/23** của Ngân hàng Anh dành cho các ngân hàng. 
+Để đáp ứng các kỳ vọng của cơ quan giám sát, các mô hình AI lớp giao dịch này phải tích hợp các **tham số khả năng giải thích** nghiêm ngặt và vận hành theo một chương trình **Quản lý Rủi ro Mô hình (MRM)** chuyên biệt. Các cơ quan quản lý kỳ vọng các ngân hàng có thể giải thích các điểm dữ liệu cụ thể và logic thuật toán đã kích hoạt một lệnh chặn thanh toán tự động hoặc một cảnh báo liên quan đến gian lận, phù hợp với các kỳ vọng giám sát như **SR 11-7 của Cục Dự trữ Liên bang Hoa Kỳ** và các nguyên tắc Quản lý Rủi ro Mô hình **PRA SS1/23** của Ngân hàng Anh dành cho các ngân hàng.
 
 ## Chương trình nghị sự hội đồng quản trị 2026–2028 cho thanh toán toàn cầu
 

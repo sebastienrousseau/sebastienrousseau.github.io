@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "抽象的分散式帳本晶格結晶為一條認證的稽核脊柱——視覺化批發銀行業務從基於實體的追溯式稽核向持續、可加密驗證的區塊鏈保證的過渡"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

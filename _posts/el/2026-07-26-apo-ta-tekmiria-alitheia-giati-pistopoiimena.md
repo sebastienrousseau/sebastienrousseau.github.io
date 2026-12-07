@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ένας αστερισμός από διασυνδεδεμένα σημεία φωτός, που αναπαριστά τα πιστοποιημένα blockchain ως το υπόστρωμα της επαληθεύσιμης τραπεζικής εμπιστοσύνης."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

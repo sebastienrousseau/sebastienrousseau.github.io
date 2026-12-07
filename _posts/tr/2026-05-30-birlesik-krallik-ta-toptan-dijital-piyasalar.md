@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Tokenleştirilmiş gilts, mutabakat, dijital varlıklar, tokenleştirilmiş mevduatlar, düzenleyici koordinasyon ve sermaye piyasaları altyapısını gösteren Birleşik Krallık toptan dijital piyasalar diyagramı"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "स्टेबलकॉइन, टोकनीकृत जमा, वाणिज्यिक बैंक मुद्रा, रिज़र्व परिसंपत्तियाँ, वॉलेट, निपटान, तरलता और बैंक बैलेंस शीट दिखाने वाला तुलनात्मक आरेख"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/pixabay-210547-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

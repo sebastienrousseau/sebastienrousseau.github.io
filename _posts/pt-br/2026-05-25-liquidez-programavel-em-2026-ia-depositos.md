@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagrama de arquitetura de liquidez programável mostrando sistemas de tesouraria, previsão por IA, depósitos tokenizados, trilhos em tempo real, stablecoins, contas virtuais, câmbio e mobilidade de colateral"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

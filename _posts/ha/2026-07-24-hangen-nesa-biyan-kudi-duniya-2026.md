@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Hoton sararin samaniya na yankin kuɗi na London, wanda ke wakiltar tsarin aiki na biyan kuɗi na duniya na 2026 na kwararar agentic, marar ganuwa, da ta lokaci-lokaci."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Yayin da kowace ƙungiya ke fuskantar tsarin biyan kuɗi daga wani mahangar kasu
 | **HSBC Insights** | Kamfanoni na Ƙasa da Ƙasa | Haɗin ERP (SAP/Oracle), Kuɗi na Lokaci-lokaci | Treasury-as-a-Service, Ganin Kuɗi | Samun kuɗi daga tarin API na ma'amala da saka rahoton ledger na kuɗi na lokaci-lokaci a tushe. |
 | **The Payments Association** | Fintechs, Cibiyoyin Biyan Kuɗi | Stablecoins, Tokenisation, Tsara Doka ta Duniya | Kadarorin Dijital da Aka Tsara, Bin Manufa | Shirya ma'auni don ajiyar tokenised da bi ta tsarin alhakin PSD3/PSR. |
 
-Waɗannan mahanga kuma suna zaune a cikin ajandar sashen jama'a mafi girma. A ƙarƙashin Taswirar Hanya ta G20 don Haɓaka Biyan Kuɗi na Ƙasa-da-Ƙasa, Hukumar Kula da Kwanciyar Kuɗi ta ƙaddamar da wani sabon sarari na aiwatarwa da ke dogara a fili kan haɗin gwiwa mai kusanci tsakanin jama'a da kamfanoni don isar da kwararar ƙasa-da-ƙasa mai sauri, mafi arha da mafi bayyanuwa. Hangen nesa huɗu daga J.P. Morgan, Global Payments, HSBC da The Payments Association a zahiri suna bayyana tsarin aiki na sashen kamfani da zai gudana a saman wannan tsarin manufa, suna fassara manufofin G20 zuwa shawarwari na zahiri kan ruwan kuɗi, tokenisation, bayanai da sarrafa zamba a cikin bankuna. 
+Waɗannan mahanga kuma suna zaune a cikin ajandar sashen jama'a mafi girma. A ƙarƙashin Taswirar Hanya ta G20 don Haɓaka Biyan Kuɗi na Ƙasa-da-Ƙasa, Hukumar Kula da Kwanciyar Kuɗi ta ƙaddamar da wani sabon sarari na aiwatarwa da ke dogara a fili kan haɗin gwiwa mai kusanci tsakanin jama'a da kamfanoni don isar da kwararar ƙasa-da-ƙasa mai sauri, mafi arha da mafi bayyanuwa. Hangen nesa huɗu daga J.P. Morgan, Global Payments, HSBC da The Payments Association a zahiri suna bayyana tsarin aiki na sashen kamfani da zai gudana a saman wannan tsarin manufa, suna fassara manufofin G20 zuwa shawarwari na zahiri kan ruwan kuɗi, tokenisation, bayanai da sarrafa zamba a cikin bankuna.
 
 Waɗannan hukumomi tare suna nuna cewa nasarar aiwatar da banki a zagayen 2026–2028 na buƙatar hanyar da aka haɗa, mai fanni da yawa. Kowanne daga cikin ginshiƙai huɗu da aka tattauna a ƙasa yana wakiltar rabon jari, kasafin fasaha, da mayar da hankali kan sarrafa haɗari da zai ƙayyade yanayin gasa na bankin ma'amala na shekaru goma masu zuwa.
 
 ## Ginshiƙi na 1: Kasuwancin Agentic da Biyan Kuɗi Marar Ganuwa
 
-Kasuwancin agentic yana wakiltar sauyi daga tsarin biyan kuɗi na dijital wanda mutum ke jagoranta, wanda ake danna don siyayya, zuwa fara ma'amala mai cin gashin kai, wanda model ke jagoranta. Hasashen masana'antu na nuna cewa wakilan AI masu cin gashin kansu za su iya sasanta kimanin $3–$5 tiriliyan na kasuwanci na shekara nan da 2030, wanda ke nuni da ƙaramin adadin ƙashi ɗaya na juzu'in biyan kuɗi na duniya da ake yi ba tare da mutum ya danna maɓallin 'siya' a fili ba. 
+Kasuwancin agentic yana wakiltar sauyi daga tsarin biyan kuɗi na dijital wanda mutum ke jagoranta, wanda ake danna don siyayya, zuwa fara ma'amala mai cin gashin kai, wanda model ke jagoranta. Hasashen masana'antu na nuna cewa wakilan AI masu cin gashin kansu za su iya sasanta kimanin $3–$5 tiriliyan na kasuwanci na shekara nan da 2030, wanda ke nuni da ƙaramin adadin ƙashi ɗaya na juzu'in biyan kuɗi na duniya da ake yi ba tare da mutum ya danna maɓallin 'siya' a fili ba.
 
 Wannan sauyi yana haifar da babban rata a cikin tsarin sayarwa da kasuwanci. Yayin da rinjaye a fili na masu amfani yanzu ke tsammanin biyan kuɗi kusan mara rikici, ƙasa da rabin 'yan kasuwa sun ba da fifiko sosai ga biyan kuɗi da danna sau ɗaya ko kundin samfur da API ke iya samun dama a cikin taswirar hanyoyinsu. Wakilan AI ba za su iya kewaya rikitattun allon biyan kuɗi na tsofaffi masu shafuka da yawa da aka tsara don idon mutum ba; suna buƙatar musanya API tsafta, masu tsari, na na'ura-zuwa-na'ura.
 
@@ -203,7 +203,7 @@ Saurin bankin ma'amala a 2026 ana motsa shi ta sauyi daga sarrafa ƙungiya na ƙ
 
 ### Hujjar Tattalin Arziki na Ruwan Kuɗi na Lokaci-lokaci
 
-J.P. Morgan da HSBC duk sun nuna cewa kamfanoni masu ci gaba, masu iyawar kuɗi da bayanai na lokaci-lokaci suna da yiwuwar wuce takwarorinsu sosai kan haɓakar kuɗin shiga da ƙwarewar jari, galibi ta hanyar rage ruwan kuɗi da ya makale da inganta zagayen jari-aiki. 
+J.P. Morgan da HSBC duk sun nuna cewa kamfanoni masu ci gaba, masu iyawar kuɗi da bayanai na lokaci-lokaci suna da yiwuwar wuce takwarorinsu sosai kan haɓakar kuɗin shiga da ƙwarewar jari, galibi ta hanyar rage ruwan kuɗi da ya makale da inganta zagayen jari-aiki.
 
 Don kama wannan daraja, bankuna suna isar da **samfuran API na Treasury-as-a-Service (TaaS)**, suna bar tsarin Tsara Albarkatun Kamfani (ERP) na kamfani (kamar SAP da Oracle) su haɗa kai tsaye zuwa ledger na banki:
 
@@ -226,7 +226,7 @@ Baitulmali na lokaci-lokaci ba zai iya aiki a cikin iyakar kuɗi ɗaya ba. Don t
 
 Tokenisation ya haɓaka daga gwaje-gwajen blockchain na keɓe, na tabbatar-da-manufa zuwa tsarin kuɗi mai girma, na matakin banki. An canja mayar da hankali daga stablecoins na sirri da kadarorin crypto na hasashe zuwa **ajiyar bankin kasuwanci na tokenised** da **Kuɗin Dijital na Babban Banki na manyan kasuwanci (wCBDCs)** da ke aiki a kan ledger haɗaɗɗe masu iya shirye-shirye.
 
-Tsarin tunani na wannan tsarin kuɗi na tsara na gaba shine **Project Agorá**, babbar haɗin gwiwar jama'a-da-kamfani da **Bankin Biya na Ƙasa-da-Ƙasa (BIS)** da Cibiyar Kuɗi ta Ƙasa-da-Ƙasa (IIF) suka kira, wanda ya haɗa da manyan bankuna bakwai da fiye da cibiyoyin kuɗi na sirri 40. **Project Agorá**: Wani aikin ƙasa-da-ƙasa da ke bincika yadda za a iya haɗa ajiyar bankin kasuwanci na tokenised cikin santsi da Kuɗin Dijital na Babban Banki na manyan kasuwanci na tokenised (wCBDCs) a kan ledger haɗaɗɗe da aka raba, mai iya shiryawa don kawar da rikicin biyan kuɗi na ƙasa-da-ƙasa, daidaita binciken bin ka'ida, da ba da damar kammala ma'amala na atomic na 24/7 don biyan kuɗi na ƙasa-da-ƙasa. 
+Tsarin tunani na wannan tsarin kuɗi na tsara na gaba shine **Project Agorá**, babbar haɗin gwiwar jama'a-da-kamfani da **Bankin Biya na Ƙasa-da-Ƙasa (BIS)** da Cibiyar Kuɗi ta Ƙasa-da-Ƙasa (IIF) suka kira, wanda ya haɗa da manyan bankuna bakwai da fiye da cibiyoyin kuɗi na sirri 40. **Project Agorá**: Wani aikin ƙasa-da-ƙasa da ke bincika yadda za a iya haɗa ajiyar bankin kasuwanci na tokenised cikin santsi da Kuɗin Dijital na Babban Banki na manyan kasuwanci na tokenised (wCBDCs) a kan ledger haɗaɗɗe da aka raba, mai iya shiryawa don kawar da rikicin biyan kuɗi na ƙasa-da-ƙasa, daidaita binciken bin ka'ida, da ba da damar kammala ma'amala na atomic na 24/7 don biyan kuɗi na ƙasa-da-ƙasa.
 
 ### Tafiyar Tokenisation Mai Matakai Biyar
 
@@ -257,7 +257,7 @@ A maimakon yin gasa kai tsaye a kan layukan sayarwa, bankunan ma'amala suna kafa
 
 ## Ginshiƙi na 4: Bayanai Masu Tsari da Kariyar Zamba
 
-Bin ka'idar tsari a 2026 ana mamaye shi da **ƙarshen adireshi mai tsari na 14 Nuwamba, 2026** da aka kafa a ƙarƙashin **SWIFT Standards Release (SR) 2026**. **Ƙarshen adireshi mai tsari na SWIFT SR 2026**: Daga 14 Nuwamba, 2026, hanyoyin biyan kuɗi na SWIFT CBPR+ da SEPA za su daina karɓar ƙungiyoyin adireshin gidan waya na rubutu-kyauta, marasa tsari gaba ɗaya (\<AdrLine\>) a cikin saƙonnin biyan kuɗi a hukumance. Duk saƙon biyan kuɗi na ƙasa-da-ƙasa ko na cikin gida da ke ɗauke da adireshi mara tsari inda ake tsammanin abubuwan tsari za a jinkirta ko ƙi shi nan take ta hanyar sadarwa. 
+Bin ka'idar tsari a 2026 ana mamaye shi da **ƙarshen adireshi mai tsari na 14 Nuwamba, 2026** da aka kafa a ƙarƙashin **SWIFT Standards Release (SR) 2026**. **Ƙarshen adireshi mai tsari na SWIFT SR 2026**: Daga 14 Nuwamba, 2026, hanyoyin biyan kuɗi na SWIFT CBPR+ da SEPA za su daina karɓar ƙungiyoyin adireshin gidan waya na rubutu-kyauta, marasa tsari gaba ɗaya (\<AdrLine\>) a cikin saƙonnin biyan kuɗi a hukumance. Duk saƙon biyan kuɗi na ƙasa-da-ƙasa ko na cikin gida da ke ɗauke da adireshi mara tsari inda ake tsammanin abubuwan tsari za a jinkirta ko ƙi shi nan take ta hanyar sadarwa.
 
 Yawancin cibiyoyin kuɗi sun gane kwanan wata, amma da yawa sun ɗauke shi a matsayin motsa jiki na taswira na sama-sama a matakin haɗin kai. A gaskiya, umarnin adireshi mai tsari babban ƙalubale ne na ingancin bayanai da kula da bayanai. Don gujewa adadin ƙi masu bala'i, dole a sake tsara ayyukan biyan kuɗi a ƙarƙashin tsarin kula da bayanai mai bayyanuwa, mai fannoni da yawa:
 
@@ -275,7 +275,7 @@ Yayin da ake tsara shi galibi a matsayin farashin bin ka'ida, bayanan biyan kuɗ
 
 ### Model na Kariyar Zamba na AI Mai Matakai
 
-Yayin da saurin ma'amala ke gaggauta zuwa lokaci-lokaci, dabarun zamba sun haɓaka cikin rikitarwa. Bincike na baya-bayan nan ya nuna cewa **deepfakes yanzu suna lissafin kimanin kashi 40% na ƙoƙarin zamba na biometric, tare da amfani da kafofin watsa labarai na roba da yawa don kayar da sarrafa gane murya da fuska a cikin shiga da kwararar biyan kuɗi**. 
+Yayin da saurin ma'amala ke gaggauta zuwa lokaci-lokaci, dabarun zamba sun haɓaka cikin rikitarwa. Bincike na baya-bayan nan ya nuna cewa **deepfakes yanzu suna lissafin kimanin kashi 40% na ƙoƙarin zamba na biometric, tare da amfani da kafofin watsa labarai na roba da yawa don kayar da sarrafa gane murya da fuska a cikin shiga da kwararar biyan kuɗi**.
 
 Don kare kai daga hanyoyin zamba masu aiki koyaushe, masu sauri mai girma, bankunan ma'amala dole su tura **Model na Kariyar Zamba na AI Mai Matakai Uku**:
 
@@ -283,7 +283,7 @@ Don kare kai daga hanyoyin zamba masu aiki koyaushe, masu sauri mai girma, banku
 2. **Matakin Ɗabi'a**: Sa ido kan biometrics na ɗabi'a mai ci gaba, kamar saurin kewaya zama, saurin buga rubutu, da fuskantar na'ura, don gano aiwatar da bot na atomatik ko ƙoƙarin satar zama.  
 3. **Matakin Ma'amala**: Amfani da filayen saƙonnin ISO 20022 masu tsari sosai don ciyar da injunan haɗari na koyon na'ura na lokaci-lokaci, suna gicciye bayanan ma'amala da hankalin ƙungiya na matakin hanyar sadarwa da aka raba don gano ma'amaloli masu shakku a cikin milliseconds na farawa.
 
-Don biyan tsammanin kula, waɗannan model na AI na matakin ma'amala dole su haɗa da **sigogin bayyanawa** masu tsauri kuma su yi aiki a ƙarƙashin shiri na **Sarrafa Haɗarin Model (MRM)** na musamman. Masu tsara doka suna tsammanin bankuna su iya bayyana takamaiman abubuwan bayanai da hankalin algorithm da suka haifar da toshe biyan kuɗi na atomatik ko faɗakarwar da ta danganta da zamba, daidai da tsammanin kula kamar **US Federal Reserve SR 11-7** da ka'idodin Sarrafa Haɗarin Model na **PRA SS1/23** na Bankin Ingila don bankuna. 
+Don biyan tsammanin kula, waɗannan model na AI na matakin ma'amala dole su haɗa da **sigogin bayyanawa** masu tsauri kuma su yi aiki a ƙarƙashin shiri na **Sarrafa Haɗarin Model (MRM)** na musamman. Masu tsara doka suna tsammanin bankuna su iya bayyana takamaiman abubuwan bayanai da hankalin algorithm da suka haifar da toshe biyan kuɗi na atomatik ko faɗakarwar da ta danganta da zamba, daidai da tsammanin kula kamar **US Federal Reserve SR 11-7** da ka'idodin Sarrafa Haɗarin Model na **PRA SS1/23** na Bankin Ingila don bankuna.
 
 ## Ajandar Hukumar Gudanarwa ta 2026–2028 don Biyan Kuɗi na Duniya
 

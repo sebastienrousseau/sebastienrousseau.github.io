@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ìwò ààrọ̀ láti òkè lórí ibùdó ìṣúná pàtàkì kan ní ààlà ilẹ̀ àti òkun — tí ó ń ṣàpẹẹrẹ ìpàdé agentic commerce, ìsanwó tí kò hàn, àti ètò ìṣúná real-time nínú àyíká ìsanwó àgbáyé ọdún 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

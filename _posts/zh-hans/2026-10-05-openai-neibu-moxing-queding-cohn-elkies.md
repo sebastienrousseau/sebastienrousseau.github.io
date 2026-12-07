@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "同心发光的三维光球：Cohn-Elkies球堆积线性规划界的精确渐近衰减率。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

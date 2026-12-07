@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstract digital boardroom table na natutunaw papuntang quantum lattice — pagpapakita ng strategic governance na kailangan upang ilipat ang core banking infrastructure tungo sa FIPS 203 at 204"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

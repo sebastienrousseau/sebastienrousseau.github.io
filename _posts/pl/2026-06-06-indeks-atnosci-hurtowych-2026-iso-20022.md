@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Wizualny rejestr przesunięcia w płatnościach hurtowych w 2026 — migracja komunikatów ustępuje miejsca programowalnemu rozrachunkowi w ISO 20022, depozytach tokenizowanych, szynach czasu rzeczywistego oraz transgranicznej atomowości."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

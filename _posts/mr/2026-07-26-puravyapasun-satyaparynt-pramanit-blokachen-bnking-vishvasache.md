@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "परस्परांशी जोडलेल्या प्रकाशबिंदूंचा एक तारकासमूह, जो प्रमाणित ब्लॉकचेनला पडताळणीयोग्य बँकिंग विश्वासाचा आधारस्तर म्हणून दर्शवतो."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

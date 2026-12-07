@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bloques luminosos interconectados que forman una cadena sobre un fondo oscuro — libro mayor y nodos de red conectados, que evocan la superficie de API común y legible por máquina que los raíles de la banca corporativa aún no tienen en la era agéntica"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

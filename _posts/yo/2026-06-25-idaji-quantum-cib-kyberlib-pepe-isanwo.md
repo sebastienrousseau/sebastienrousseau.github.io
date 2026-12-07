@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán òfúrufú agbègbè ìnáwó àgbáyé ní ìdàjí — àmì ìdàjí post-quantum fún corporate and investment banking àti ìṣíkiri láti KyberLib sí pẹpẹ ìsanwó tó dúró níwájú quantum kọjá gbogbo ilé-iṣẹ́"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Η κάτω όψη ενός δικτυωτού θόλου, εκατοντάδες δομικά κελιά που συγκλίνουν σε ένα φωτεινό άνοιγμα στο κέντρο."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

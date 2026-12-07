@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ontwikkelaarswerkstation in gedempt licht — symbool voor AI-bewuste, reproduceerbare, veilige dotfiles voor MCP-servers, SLSA-ondertekening, age/SOPS-secrets en multi-shell-pariteit"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

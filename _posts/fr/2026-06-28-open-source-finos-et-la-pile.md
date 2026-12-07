@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Atrium en verre et acier d'une salle des marchés de banque de financement et d'investissement — symbolisant la pile CIB cloud-native, open source, désormais ancrée autour de FINOS, de la Linux Foundation et des bibliothèques Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

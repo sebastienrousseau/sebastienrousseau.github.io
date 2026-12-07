@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ภาพมุมสูงของย่านการเงินระดับโลกในยามรุ่งอรุณ — สื่อถึงรุ่งอรุณยุคหลังควอนตัมของธนาคารองค์กรและธนาคารเพื่อการลงทุน และการเปลี่ยนผ่านจาก KyberLib ไปสู่สแตกการชำระเงินที่ทนทานต่อควอนตัมทั่วทั้งองค์กร"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ìmọ́lẹ̀ ilẹ̀-iṣòwò lórí àtríùmù báńkì òde-òní — àmì àwọn co-pilot iléèrè agentic tí ń tún owó-omi ọjọ́-kan ṣe nínú àwọn ẹgbẹ́ ìlànà, lábẹ́ àwọn ìṣàkóso SR 11-7 àti EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

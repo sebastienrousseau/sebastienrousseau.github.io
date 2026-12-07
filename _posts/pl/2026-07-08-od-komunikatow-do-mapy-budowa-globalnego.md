@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Połączone, świecące bloki tworzące łańcuch na ciemnym tle — zharmonizowane komunikaty ISO 20022 układające się w spójną sieć, obrazujące brakującą globalną mapę, która przekształca ustrukturyzowane dane płatnicze w użyteczny standard korporacyjny"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

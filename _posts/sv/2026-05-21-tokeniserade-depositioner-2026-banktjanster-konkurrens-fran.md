@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bankarkitektur för tokeniserade insättningar 2026 med kommersiella bankpengar, digitala plånböcker, stablecoins, CBDC, tokeniserade statsobligationer och avvecklingsvägar för Project Agorá"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

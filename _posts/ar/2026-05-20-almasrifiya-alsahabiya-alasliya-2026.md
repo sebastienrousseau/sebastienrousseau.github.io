@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "بنية البنوك السحابية الأصيلة لعام 2026 تُظهر Kubernetes والتعايش مع الأجهزة الافتراضية ومرونة DORA والسحابة السيادية والمراقبة وهندسة المنصات المصرفية"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

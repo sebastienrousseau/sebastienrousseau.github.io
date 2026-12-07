@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Clean architectural lines in soft light, representing dependable developer foundations."
-banner_height: "1000"
-banner_width: "1600"
+banner_height: "1280"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash-1920.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "monthly"

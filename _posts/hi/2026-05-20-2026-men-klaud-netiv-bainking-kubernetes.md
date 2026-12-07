@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 के लिए क्लाउड-नेटिव बैंकिंग आर्किटेक्चर जिसमें Kubernetes, VM सहअस्तित्व, DORA लचीलापन, संप्रभु क्लाउड, ऑब्जर्वेबिलिटी और बैंक प्लेटफ़ॉर्म इंजीनियरिंग दिखाई गई है"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

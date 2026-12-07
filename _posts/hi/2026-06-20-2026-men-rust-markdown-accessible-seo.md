@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "संरचित प्रकाश में स्थापत्य ज्यामिति — HTML Generator की भूमिका को प्रतीकात्मक रूप से दर्शाती है: एक compile-gated Markdown-to-HTML pipeline, जो सुलभ, SEO-तैयार, sandboxed publishing infrastructure के लिए बनाया गया है"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

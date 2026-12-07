@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kusa-kusa na tasha na mai haɓakawa wanda ke nuna fitar da mai tarawa na Rust — horon da ake gani na tushen cryptography mai aminci na ƙwaƙwalwa, mai-iya-bita a ƙarƙashin gidan tabbatar da gaskiya na banki na kamfanoni"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A Macro shot of black pendant lamps"
-banner_height: "398"
-banner_width: "1440"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/robert-haverly-_kmr5wKVW7E.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

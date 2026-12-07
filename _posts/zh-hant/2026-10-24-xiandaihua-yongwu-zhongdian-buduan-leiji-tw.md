@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 年 10 月，Leda Glyptis 博士在倫敦 Oracle Financial Services Summit 上，站在 Oracle 背板前的舞台上"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "675"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/leda-glyptis-oracle-financial-services-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

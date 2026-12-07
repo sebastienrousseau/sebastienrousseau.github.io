@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "عمارة الحي المالي في مدينة لندن تمثل تنظيم الذكاء الاصطناعي القائم على النتائج لدى هيئة السلوك المالي (FCA) وحوكمة الخدمات المالية في المملكة المتحدة."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

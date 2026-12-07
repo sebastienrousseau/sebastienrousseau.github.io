@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Lumière de salle des marchés sur l'atrium d'une banque moderne — symbolisant les copilotes agentiques de trésorerie qui rééquilibrent la liquidité intrajournalière à l'intérieur des bandes de politique, sous les contrôles SR 11-7 et EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

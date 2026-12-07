@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "אדריכלות רובע הפיננסים של הסיטי בלונדון המייצגת רגולציית בינה מלאכותית מבוססת תוצאות של ה-FCA וממשל שירותים פיננסיים בבריטניה."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

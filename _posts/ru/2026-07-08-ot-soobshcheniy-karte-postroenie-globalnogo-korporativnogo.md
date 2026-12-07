@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Взаимосвязанные светящиеся блоки, образующие цепочку на тёмном фоне — гармонизированные сообщения ISO 20022, складывающиеся в единую сеть, символизируют недостающую глобальную карту, превращающую структурированные платёжные данные в применимый корпоративный стандарт"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

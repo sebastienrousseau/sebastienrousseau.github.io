@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramă a arhitecturii cloud cu șase piloni pentru 2026 — AI-nativ, multi-cloud, serverless, edge, DevSecOps și design durabil, cu suprapunere de cercetare edge CloudCDN"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

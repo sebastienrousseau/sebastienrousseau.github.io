@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "भोर में एक वैश्विक वित्तीय जिले का हवाई दृश्य — कॉर्पोरेट एवं निवेश बैंकिंग के लिए पोस्ट-क्वांटम भोर तथा KyberLib से एंटरप्राइज़-व्यापी क्वांटम-प्रतिरोधी भुगतान स्टैक की ओर संक्रमण का प्रतीक"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

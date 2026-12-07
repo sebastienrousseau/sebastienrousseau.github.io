@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "תרשים ערימת ציות המציג חוסן DORA, שקיפות חוק הבינה המלאכותית של האיחוד האירופי, ריבונות נתונים, סיכון ריכוז ענן, יומני ביקורת, ממשל מודלים וספקי צד שלישי"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

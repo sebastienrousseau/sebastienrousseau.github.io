@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Gros plan d'un terminal développeur faisant défiler la sortie du compilateur Rust — la discipline visible d'un substrat cryptographique sûr en mémoire et auditable sous un parc d'authentification bancaire d'entreprise"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

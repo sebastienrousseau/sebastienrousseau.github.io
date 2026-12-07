@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstraktní horizont konvergujících signálních linií — AI, syntetická média a koleje programovatelných peněz rozplývající se nad bankovní siluetou, evokující dohledový sken rizika vznikajících technologií pro finanční služby v roce 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

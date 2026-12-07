@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Stålartärerna i en modern clearingcentral i gryningen — symboliserar ISO 20022 pain.001 och pacs.008 som det autonoma nervsystem som bär programmerbar likviditet över global treasury, SWIFT MX och CBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

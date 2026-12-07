@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "격자 돔의 아랫면, 수백 개의 구조 셀이 중앙의 밝은 개구부 하나로 수렴하는 모습."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

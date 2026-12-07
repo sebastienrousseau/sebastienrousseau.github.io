@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Una constelación de puntos de luz interconectados, que representa las cadenas de bloques certificadas como el sustrato de una confianza bancaria verificable."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ En la mayoría de las jurisdicciones, las cadenas de bloques públicas sin permi
 * ISO/IEC JTC 1/SC 42, 2023\. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Ginebra: Organización Internacional de Normalización. Disponible en: [ISO/IEC JTC 1/SC 42, 2023\.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42, 2023\.").  
 * Comité Técnico 307 de ISO/IEC, 2020\. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Ginebra: Organización Internacional de Normalización. Disponible en: [Comité Técnico 307 de ISO/IEC, 2020\.](https://www.iso.org/standard/73771.html "Comité Técnico 307 de ISO/IEC, 2020\.").  
 * Instituto Nacional de Normas y Tecnología (NIST), 2026\. *First Three Finalised Post-Quantum Encryption Standards (FIPS 203, 204, and 205\)*. Gaithersburg: Departamento de Comercio de EE. UU. Disponible en: [Instituto Nacional de Normas y Tecnología (NIST), 2026\.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Instituto Nacional de Normas y Tecnología (NIST), 2026\.").
-

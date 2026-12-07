@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Wani gidan sadarwa na littafi mai rarrabuwa na zahiri wanda ke daskarewa zuwa ƙashin bayan bincike mai takardar shaida — yana nuna sauyi daga bincike-bincike na baya-baya da suka danganci hukuma zuwa tabbaci na sarƙar bulokci mai ci gaba da ake iya tabbatarwa ta sirri don bankin jomla"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

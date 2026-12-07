@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọn okùn fibre-optic aláwọ̀ búlúù tí ń tàn nínú nẹ́tíwọ́ọ̀kì: Cloudflare Bootstrap CA, Let's Encrypt àti ìkójọpọ̀ àwọn aláṣẹ ìwé-ẹ̀rí nínú WebPKI."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

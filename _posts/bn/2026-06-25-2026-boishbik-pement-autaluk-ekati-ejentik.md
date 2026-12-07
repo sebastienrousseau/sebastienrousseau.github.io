@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ভোরের আকাশ থেকে দেখা একটি বড় আর্থিক কেন্দ্রের দৃশ্য, ভূমি ও সমুদ্রের সংযোগস্থলে — ২০২৬ সালের বৈশ্বিক পেমেন্ট চক্রে এজেন্টিক বাণিজ্য, অদৃশ্য পেমেন্ট ও রিয়েল-টাইম ট্রেজারি অবকাঠামোর অভিসরণের প্রতীক"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

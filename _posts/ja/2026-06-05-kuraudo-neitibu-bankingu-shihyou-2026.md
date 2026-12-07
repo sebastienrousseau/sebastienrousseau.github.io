@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "都市のスカイラインへと解像していく回路基板パターン — クラウドネイティブバンキングの視覚的レジスター。プラットフォームエンジニアリングのプリミティブが銀行の運用ファブリックに織り込まれていく様子。"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

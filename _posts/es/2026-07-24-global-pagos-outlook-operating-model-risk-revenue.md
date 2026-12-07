@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vista aérea del distrito financiero de Londres, que representa el modelo operativo de pagos globales de 2026 de flujos agénticos, invisibles y en tiempo real."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Aunque cada organización aborda el ecosistema de pagos desde una perspectiva de
 | **HSBC Insights** | Empresas multinacionales | Integraciones ERP (SAP/Oracle), efectivo en tiempo real | Treasury-as-a-Service, visibilidad del efectivo | Monetizar las suites de API transaccionales e incrustar la información del libro mayor de efectivo en tiempo real en el origen. |
 | **The Payments Association** | Fintechs, entidades de pago | Stablecoins, tokenización, regulación global | Activos digitales regulados, cumplimiento normativo | Preparar los balances para los depósitos tokenizados y navegar por las estructuras de responsabilidad de PSD3/PSR. |
 
-Estas perspectivas se enmarcan además en una agenda más amplia del sector público. En el marco de la Hoja de Ruta del G20 para la Mejora de los Pagos Transfronterizos, el Consejo de Estabilidad Financiera ha puesto en marcha una nueva fase de implementación que depende explícitamente de una colaboración público-privada más estrecha para lograr flujos transfronterizos más rápidos, baratos y transparentes. Las cuatro perspectivas de J.P. Morgan, Global Payments, HSBC y The Payments Association definen, en la práctica, la pila operativa del sector privado que funcionará sobre esta infraestructura de políticas, traduciendo los objetivos del G20 en decisiones concretas sobre liquidez, tokenización, datos y controles de fraude dentro de los bancos. 
+Estas perspectivas se enmarcan además en una agenda más amplia del sector público. En el marco de la Hoja de Ruta del G20 para la Mejora de los Pagos Transfronterizos, el Consejo de Estabilidad Financiera ha puesto en marcha una nueva fase de implementación que depende explícitamente de una colaboración público-privada más estrecha para lograr flujos transfronterizos más rápidos, baratos y transparentes. Las cuatro perspectivas de J.P. Morgan, Global Payments, HSBC y The Payments Association definen, en la práctica, la pila operativa del sector privado que funcionará sobre esta infraestructura de políticas, traduciendo los objetivos del G20 en decisiones concretas sobre liquidez, tokenización, datos y controles de fraude dentro de los bancos.
 
 En conjunto, estas autoridades muestran que una ejecución bancaria exitosa en el ciclo 2026-2028 requiere un enfoque integrado y multidisciplinar. Cada uno de los cuatro pilares que se analizan a continuación representa una asignación de capital, presupuesto tecnológico y foco de gestión del riesgo que determinará el panorama competitivo de la banca transaccional durante la próxima década.
 
 ## Pilar 1: Comercio agéntico y pagos invisibles
 
-El comercio agéntico representa la transición desde estructuras de pago digital de clicar para comprar, impulsadas por personas, hacia una iniciación de transacciones autónoma e impulsada por modelos. Las previsiones del sector apuntan a que los agentes de IA autónomos podrían intermediar del orden de 3 a 5 billones de dólares en comercio anual para 2030, lo que implica una cuota de un dígito bajo de los volúmenes de pago globales transaccionados sin que una persona pulse explícitamente el botón de «comprar». 
+El comercio agéntico representa la transición desde estructuras de pago digital de clicar para comprar, impulsadas por personas, hacia una iniciación de transacciones autónoma e impulsada por modelos. Las previsiones del sector apuntan a que los agentes de IA autónomos podrían intermediar del orden de 3 a 5 billones de dólares en comercio anual para 2030, lo que implica una cuota de un dígito bajo de los volúmenes de pago globales transaccionados sin que una persona pulse explícitamente el botón de «comprar».
 
 Este cambio abre una brecha profunda en el ecosistema minorista y comercial. Mientras que una clara mayoría de consumidores espera ya pagos casi sin fricción, menos de la mitad de los comercios ha priorizado plenamente en sus hojas de ruta el pago con un clic o los catálogos de productos accesibles por API. Los agentes de IA no pueden navegar por pantallas de pago complejas, heredadas y de varias páginas diseñadas para ojos humanos; requieren enlaces de API máquina a máquina limpios y estructurados.
 
@@ -203,7 +203,7 @@ La velocidad de la banca transaccional en 2026 está impulsada por el paso del p
 
 ### La justificación económica de la liquidez en tiempo real
 
-Tanto J.P. Morgan como HSBC subrayan que las empresas con capacidades avanzadas de efectivo y datos en tiempo real tienen bastantes más probabilidades de superar a sus pares en crecimiento de ingresos y eficiencia del capital, en gran medida al reducir la liquidez atrapada y optimizar los ciclos de capital circulante. 
+Tanto J.P. Morgan como HSBC subrayan que las empresas con capacidades avanzadas de efectivo y datos en tiempo real tienen bastantes más probabilidades de superar a sus pares en crecimiento de ingresos y eficiencia del capital, en gran medida al reducir la liquidez atrapada y optimizar los ciclos de capital circulante.
 
 Para captar este valor, los bancos están ofreciendo **productos de API de Treasury-as-a-Service (TaaS)**, que permiten a los sistemas corporativos de planificación de recursos empresariales (ERP), como SAP y Oracle, conectarse directamente al libro mayor del banco:
 
@@ -226,7 +226,7 @@ La tesorería en tiempo real no puede operar dentro de los límites de una únic
 
 La tokenización ha pasado de pilotos aislados de prueba de concepto en cadena de bloques a una infraestructura monetaria escalada y de nivel bancario. El foco se ha desplazado de las stablecoins privadas y los criptoactivos especulativos hacia los **depósitos tokenizados de bancos comerciales** y las **monedas digitales de banco central mayoristas (wCBDC)** que operan sobre libros mayores unificados y programables.
 
-El marco de referencia de este sistema monetario de nueva generación es **Project Agorá**, una importante colaboración público-privada convocada por el **Banco de Pagos Internacionales (BIS)** y el Instituto de Finanzas Internacionales (IIF), en la que participan siete bancos centrales y más de 40 entidades financieras privadas. **Project Agorá**: Un proyecto internacional que investiga cómo los depósitos tokenizados de bancos comerciales pueden integrarse sin fricciones con las monedas digitales de banco central mayoristas tokenizadas (wCBDC) sobre un libro mayor compartido, programable y unificado para eliminar la fricción de la liquidación transfronteriza, coordinar las comprobaciones de cumplimiento y habilitar la firmeza atómica de las transacciones 24/7 para los pagos transfronterizos. 
+El marco de referencia de este sistema monetario de nueva generación es **Project Agorá**, una importante colaboración público-privada convocada por el **Banco de Pagos Internacionales (BIS)** y el Instituto de Finanzas Internacionales (IIF), en la que participan siete bancos centrales y más de 40 entidades financieras privadas. **Project Agorá**: Un proyecto internacional que investiga cómo los depósitos tokenizados de bancos comerciales pueden integrarse sin fricciones con las monedas digitales de banco central mayoristas tokenizadas (wCBDC) sobre un libro mayor compartido, programable y unificado para eliminar la fricción de la liquidación transfronteriza, coordinar las comprobaciones de cumplimiento y habilitar la firmeza atómica de las transacciones 24/7 para los pagos transfronterizos.
 
 ### El recorrido de tokenización en cinco pasos
 
@@ -257,7 +257,7 @@ En lugar de competir directamente en las vías minoristas, los bancos transaccio
 
 ## Pilar 4: Datos estructurados y defensa contra el fraude
 
-El cumplimiento de la infraestructura en 2026 está dominado por el **cambio a direcciones estructuradas del 14 de noviembre de 2026** establecido bajo la **SWIFT Standards Release (SR) 2026**. **Cambio a direcciones estructuradas de SWIFT SR 2026**: A partir del 14 de noviembre de 2026, las redes de pago CBPR+ y SEPA de SWIFT dejarán oficialmente de aceptar bloques de dirección postal de texto libre y totalmente no estructurados (\<AdrLine\>) en los mensajes de pago. Cualquier mensaje de pago transfronterizo o nacional que contenga una dirección no estructurada donde se esperan elementos estructurados sufrirá un retraso o un rechazo inmediato por parte de la red. 
+El cumplimiento de la infraestructura en 2026 está dominado por el **cambio a direcciones estructuradas del 14 de noviembre de 2026** establecido bajo la **SWIFT Standards Release (SR) 2026**. **Cambio a direcciones estructuradas de SWIFT SR 2026**: A partir del 14 de noviembre de 2026, las redes de pago CBPR+ y SEPA de SWIFT dejarán oficialmente de aceptar bloques de dirección postal de texto libre y totalmente no estructurados (\<AdrLine\>) en los mensajes de pago. Cualquier mensaje de pago transfronterizo o nacional que contenga una dirección no estructurada donde se esperan elementos estructurados sufrirá un retraso o un rechazo inmediato por parte de la red.
 
 La mayoría de las entidades financieras reconoce la fecha, pero muchas la han tratado como un mero ejercicio superficial de mapeo a nivel de interfaz. En realidad, el mandato de direcciones estructuradas es un profundo desafío de calidad y gobernanza de datos. Para evitar tasas de rechazo catastróficas, las operaciones de pago deben reorganizarse bajo un marco de gobernanza de datos claro y multifuncional:
 
@@ -275,7 +275,7 @@ Aunque a menudo se plantean como un coste de cumplimiento, los datos de pago ISO
 
 ### Un modelo de defensa contra el fraude con IA por capas
 
-A medida que las velocidades de las transacciones se aceleran hasta el tiempo real, las técnicas de fraude han escalado en complejidad. Investigaciones recientes indican que **los deepfakes representan ya en torno al 40 % de los intentos de fraude biométrico, con un uso creciente de los medios sintéticos para vencer los controles de reconocimiento de voz y facial en los flujos de alta y de pago**. 
+A medida que las velocidades de las transacciones se aceleran hasta el tiempo real, las técnicas de fraude han escalado en complejidad. Investigaciones recientes indican que **los deepfakes representan ya en torno al 40 % de los intentos de fraude biométrico, con un uso creciente de los medios sintéticos para vencer los controles de reconocimiento de voz y facial en los flujos de alta y de pago**.
 
 Para defenderse de los vectores de fraude siempre activos y de alta velocidad, los bancos transaccionales deben desplegar un **modelo de defensa contra el fraude con IA de tres capas**:
 
@@ -283,7 +283,7 @@ Para defenderse de los vectores de fraude siempre activos y de alta velocidad, l
 2. **Capa de comportamiento**: Monitorizar biometría de comportamiento continua, como el ritmo de navegación de la sesión, las cadencias de tecleo y la orientación del dispositivo, para detectar la ejecución automatizada por bots o los intentos de secuestro de sesión.  
 3. **Capa de transacción**: Aprovechar los campos altamente estructurados de los mensajes ISO 20022 para alimentar motores de riesgo de aprendizaje automático en tiempo real, cruzando los metadatos de la transacción con inteligencia compartida de consorcio a nivel de red para identificar transacciones sospechosas en milisegundos desde su iniciación.
 
-Para satisfacer las expectativas supervisoras, estos modelos de IA de la capa de transacción deben incorporar estrictos **parámetros de explicabilidad** y operar bajo un programa dedicado de **gestión del riesgo de modelos (MRM)**. Los reguladores esperan que los bancos puedan explicar los puntos de datos concretos y la lógica algorítmica que desencadenaron el bloqueo automatizado de un pago o una alerta de fraude, en línea con expectativas supervisoras como la **SR 11-7 de la Reserva Federal de EE. UU.** y los principios de gestión del riesgo de modelos para bancos del **PRA SS1/23** del Banco de Inglaterra. 
+Para satisfacer las expectativas supervisoras, estos modelos de IA de la capa de transacción deben incorporar estrictos **parámetros de explicabilidad** y operar bajo un programa dedicado de **gestión del riesgo de modelos (MRM)**. Los reguladores esperan que los bancos puedan explicar los puntos de datos concretos y la lógica algorítmica que desencadenaron el bloqueo automatizado de un pago o una alerta de fraude, en línea con expectativas supervisoras como la **SR 11-7 de la Reserva Federal de EE. UU.** y los principios de gestión del riesgo de modelos para bancos del **PRA SS1/23** del Banco de Inglaterra.
 
 ## Agenda de consejo 2026-2028 para los pagos globales
 
@@ -343,4 +343,3 @@ Bajo SWIFT SR 2026, los mensajes CBPR+ y SEPA que contengan bloques de direcció
 * Junta de la Reserva Federal, (2011). *Guía supervisora sobre la gestión del riesgo de modelos (SR 11-7)* \[en línea\]. Washington, D. C.: Junta de Gobernadores del Sistema de la Reserva Federal. Disponible en: [Supervisory Guidance on Model Risk Management](https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm "Junta de la Reserva Federal, (2011).") \[Consultado el 25 de junio de 2026\].  
 * McKinsey & Company, (2025). *Previsión de McKinsey: 5 billones de dólares en ventas de comercio agéntico para 2030* \[en línea\]. Chicago: Digital Commerce 360\. Disponible en: [McKinsey Agentic Commerce Forecast](https://www.digitalcommerce360.com/2025/10/20/mckinsey-forecast-5-trillion-agentic-commerce-sales-2030/ "McKinsey & Company, (2025).") \[Consultado el 25 de junio de 2026\].  
 * J.P. Morgan FX & Cross-Border, (2026). *Wire 365: la compensación global reinventada* \[en línea\]. Nueva York: J.P. Morgan Payments. Disponible en: [J.P. Morgan FX Wire 365](https://www.jpmorgan.com/insights/payments/fx-cross-border/wire-365-global-clearing "J.P. Morgan FX & Cross-Border, (2026).") \[Consultado el 25 de junio de 2026\].
-

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstraktong abot-tanaw ng nagtatagpong mga linya ng senyas — AI, sintetikong midya, at mga riles ng nauupraprogramang pera na nalulusaw sa ibabaw ng isang silweta ng pagbabangko, nagpapagunita ng isang pag-scan-superbisyon ng panganib ng umuusbong na teknolohiya para sa mga serbisyong pampinansyal sa 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

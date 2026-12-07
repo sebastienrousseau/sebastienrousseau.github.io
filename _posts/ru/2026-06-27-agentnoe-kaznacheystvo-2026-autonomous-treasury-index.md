@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Свет торгового зала над атриумом современного банка — символ агентных казначейских ко-пилотов, ребалансирующих внутридневную ликвидность внутри политических диапазонов под контролем SR 11-7 и EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

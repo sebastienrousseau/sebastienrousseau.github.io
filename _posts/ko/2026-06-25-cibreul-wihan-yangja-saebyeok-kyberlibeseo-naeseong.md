@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "새벽의 글로벌 금융 지구 항공 전경 — 기업·투자은행(CIB)을 위한 포스트 양자 시대의 여명과 KyberLib에서 전사 규모의 양자 내성 결제 스택으로의 이행을 상징"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

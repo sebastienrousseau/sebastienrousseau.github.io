@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "إضاءة قاعة تداول فوق صالة بنك حديثة — ترمز إلى مساعدي خزينة وكلاء يُعيدون موازنة السيولة خلال اليوم داخل نطاقات السياسة، تحت ضوابط SR 11-7 وEU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

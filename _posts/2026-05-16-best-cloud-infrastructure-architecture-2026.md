@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Six-pillar cloud architecture diagram for 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

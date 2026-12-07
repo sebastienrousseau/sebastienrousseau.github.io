@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram arsitektur cloud enam pilar untuk 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, dan desain berkelanjutan, dengan overlay riset edge CloudCDN"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

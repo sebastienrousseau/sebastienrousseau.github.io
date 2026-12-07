@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Quantum-safe cryptography migration map for 2026 showing NIST PQC standards, hybrid protocol work, QKD assurance, crypto-agility, and bank data-risk tiers"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1600"
+banner_width: "2400"
 banner: "https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

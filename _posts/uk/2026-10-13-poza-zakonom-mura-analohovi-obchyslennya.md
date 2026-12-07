@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Taner Ozcelik, генеральний директор Mythic AI, обговорює з Kenneth Cukier архітектуру обчислень у пам'яті та впровадження чиплетів на саміті Economist Enterprise Physical AI and Robotics Summit у Лондоні"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

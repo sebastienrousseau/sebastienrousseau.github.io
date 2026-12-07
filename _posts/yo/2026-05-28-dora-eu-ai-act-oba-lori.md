@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán akopọ ìbámu tó fihan ìfaradà DORA, sísọfúnni EU AI Act, ọba lori dátà, ewu ìṣàkójọ cloud, àkọsílẹ̀ àyẹ̀wò, ìṣàkóso àwòkọ́ṣe, àti àwọn olùpèsè ẹlẹgbẹ́ẹ kẹta"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọn bọ́ọ̀lù ìmọ́lẹ̀ oníwọ̀n mẹ́ta tí ó ní àárín kan náà tí ń tàn: ìwọ̀n ìdínkù asymptotic gangan ti ààlà linear programming Cohn-Elkies fún sphere packing."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cahaya ruang perdagangan di atas atrium bank modern — melambangkan ko-pilot tresuri agentik yang menyeimbangkan kembali likuiditas intraday dalam koridor kebijakan, di bawah kendali SR 11-7 dan EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

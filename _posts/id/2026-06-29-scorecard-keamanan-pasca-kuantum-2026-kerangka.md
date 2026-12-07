@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Meja ruang dewan digital abstrak yang larut menjadi kisi-kisi kuantum — memvisualisasikan tata kelola strategis yang dibutuhkan untuk memigrasikan infrastruktur perbankan inti ke FIPS 203 dan 204"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

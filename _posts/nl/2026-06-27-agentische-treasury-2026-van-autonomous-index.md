@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Trading-floor licht boven een modern bank-atrium — symbool voor agentische treasury co-pilots die intraday-liquiditeit binnen beleidsbanden herbalanceren, onder controles van SR 11-7 en de EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "लंदन में Economist Impact के 5वें वार्षिक Commercialising Quantum Global 2026 शिखर सम्मेलन का मंच दृश्य — क्वांटम प्रौद्योगिकी का भौतिकी अनुसंधान से उद्यम-तैयार कार्यप्रवाहों तक संक्रमण का प्रतीक"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

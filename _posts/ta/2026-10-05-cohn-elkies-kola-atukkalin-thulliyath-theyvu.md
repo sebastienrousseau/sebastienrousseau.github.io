@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ஒளிரும் பொதுமைய முப்பரிமாண ஒளிக் கோளங்கள்: Cohn-Elkies கோள அடுக்கல் நேரியல் நிரலாக்க வரம்பின் துல்லியமான அணுகுநிலைத் தேய்வு வீதம்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "어두운 배경 위로 사슬을 이루며 연결된 빛나는 블록들 — 연결된 원장과 네트워크 노드가, 에이전트 시대에도 기업 뱅킹 레일에 여전히 없는 공통의 기계 판독 가능한 API 표면을 환기한다"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

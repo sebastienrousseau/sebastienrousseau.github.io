@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Кеннет Кук'єр і Себастьян Йонас сперечаються про гуманоїдну та функціональну робототехніку на сцені саміту Economist Enterprise Physical AI and Robotics Summit у Лондоні"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

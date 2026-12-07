@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Взаимосвязанные светящиеся блоки, образующие цепочку на тёмном поле, — соединённые узлы реестра и сети, символизирующие тот общий машиночитаемый интерфейс API, которого корпоративным банковским каналам всё ещё недостаёт в эпоху агентов"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

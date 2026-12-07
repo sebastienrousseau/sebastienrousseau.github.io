@@ -3,8 +3,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán ìlànà ṣíkiri sí ìsọfúnni lẹ́yìn-kúántọ̀mù — àkóso ilé-ifowopamọ́ tó ń yí padà láti RSA sí ML-KEM àti ML-DSA"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

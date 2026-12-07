@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstrakcyjna krata rozproszonego rejestru krystalizująca się w certyfikowany kręgosłup audytowy — obrazująca przejście od retrospektywnych audytów opartych na podmiocie do ciągłej, kryptograficznie weryfikowalnej atestacji blockchaina dla bankowości hurtowej"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

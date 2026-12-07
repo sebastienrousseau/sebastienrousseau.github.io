@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Rust 컴파일러 출력을 스크롤하는 개발자 터미널 클로즈업 — 기업 뱅킹 인증 자산 아래에 자리한 메모리 안전하고 감사 가능한 암호 기반의 가시적 규율"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

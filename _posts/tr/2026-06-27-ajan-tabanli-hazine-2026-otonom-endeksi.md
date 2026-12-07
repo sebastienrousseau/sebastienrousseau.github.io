@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Modern bir banka atriyumunun üzerindeki işlem salonu ışığı — SR 11-7 ve EU AI Act kontrolleri altında, politika bantları içinde gün içi likiditeyi yeniden dengeleyen ajan tabanlı hazine yardımcı pilotlarını simgeliyor"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

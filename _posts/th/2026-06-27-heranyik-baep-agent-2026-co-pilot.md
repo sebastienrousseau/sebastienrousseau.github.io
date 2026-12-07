@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "แสงไฟพื้นเทรดดิ้งเหนือเอเทรียมธนาคารสมัยใหม่ — สื่อถึงโคไพลอตเหรัญญิกแบบเอเจนต์ที่ปรับสมดุลสภาพคล่องระหว่างวันภายในกรอบนโยบาย ภายใต้การควบคุม SR 11-7 และ EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

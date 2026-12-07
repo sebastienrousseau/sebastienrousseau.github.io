@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "లండన్‌లో Economist Enterprise Physical AI and Robotics Summit వేదికపై హ్యూమనాయిడ్ వర్సెస్ ఫంక్షనల్ రోబోటిక్స్‌పై చర్చిస్తున్న Kenneth Cukier, Sebastian Jonas"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

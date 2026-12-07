@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àkójọ ojú-ìran fún ìyípadà ìsanwó ńlá ní 2026 — ìṣípò ìfọwọ́sí ń fún ààyè ìpinnu ìṣèlú-ètò kọjá ISO 20022, tokenised deposits, ọ̀nà àkókò-gangan, àti àtòpọ̀ kọjá-ààlà."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

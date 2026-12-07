@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Onderling verbonden oplichtende blokken die een keten vormen over een donker veld — verbonden grootboek- en netwerkknooppunten, die het gemeenschappelijke, machineleesbare API-oppervlak verbeelden dat de rails van het zakelijk bankieren in het agentische tijdperk nog altijd missen"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

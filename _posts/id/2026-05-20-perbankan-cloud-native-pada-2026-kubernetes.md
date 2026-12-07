@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Arsitektur perbankan cloud-native untuk 2026 yang menampilkan Kubernetes, koeksistensi VM, ketahanan DORA, cloud berdaulat, observabilitas, dan platform engineering perbankan"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

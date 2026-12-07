@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "شرايين فولاذية لمركز مقاصة حديث عند الفجر — ترمز إلى ISO 20022 وpain.001 وpacs.008 بوصفها الجهاز العصبي اللاإرادي الذي يحمل السيولة القابلة للبرمجة عبر الخزينة العالمية وقضبان SWIFT MX وCBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ljus över en handlargolv i en modern bankatrium — symboliserar agentbaserade treasury-medpiloter som balanserar om intradagslikviditet inom policyband, under SR 11-7- och EU AI Act-kontroller"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "బ్యాంకింగ్ నిర్మాణం 2026 పత్రం బ్యానర్, గూఢలిపి, ISO 20022, మరియు బహుళ-పట్టా సమన్వయ పొరలు ఒకే స్థితిస్థాపక పేర్పుగా కలుస్తున్నట్లు చూపిస్తుంది"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

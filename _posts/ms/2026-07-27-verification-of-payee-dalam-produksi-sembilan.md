@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bahagian bawah sebuah kubah kekisi, ratusan sel struktur menumpu pada satu bukaan cerah di tengah."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

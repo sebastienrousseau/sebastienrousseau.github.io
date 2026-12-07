@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "夜明けの深水港に停泊するコンテナ船 — 2026 年における ISO 20022、オープンファイナンス、トークン化預金決済ネットワーク全体での企業価値のマルチレール、クロスボーダー移動を象徴"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

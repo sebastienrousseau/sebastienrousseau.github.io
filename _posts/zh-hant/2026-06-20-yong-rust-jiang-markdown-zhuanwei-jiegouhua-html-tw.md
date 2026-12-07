@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "結構化光線下的建築幾何圖形——象徵 HTML Generator 作為編譯閘控式 Markdown 轉 HTML 管線，為無障礙、SEO 就緒的沙盒化發布基礎設施所扮演的角色"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

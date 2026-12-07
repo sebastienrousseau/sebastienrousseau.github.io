@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "भूमि और समुद्र के किनारे एक प्रमुख वित्तीय केंद्र का हवाई भोर दृश्य — 2026 के वैश्विक भुगतान चक्र में एजेंटिक वाणिज्य, अदृश्य भुगतान और रीयल-टाइम ट्रेज़री बुनियादी ढाँचे के अभिसरण का प्रतीक"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

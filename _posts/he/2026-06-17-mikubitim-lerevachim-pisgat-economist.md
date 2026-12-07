@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "מבט מעל הבמה בפסגת Economist Impact Commercialising Quantum Global 2026 החמישית בלונדון — מסמל את המעבר של הטכנולוגיה הקוונטית ממחקר פיזיקה לזרימות עבודה ארגוניות מוכנות לשימוש"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

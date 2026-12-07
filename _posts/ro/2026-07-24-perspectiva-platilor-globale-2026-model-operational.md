@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "O vedere aeriană a districtului financiar al Londrei, reprezentând modelul operațional al plăților globale din 2026, bazat pe fluxuri agentice, invizibile și în timp real."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Deși fiecare organizație abordează ecosistemul plăților dintr-o perspectiv�
 | **HSBC Insights** | Corporații multinaționale | Integrări ERP (SAP/Oracle), numerar în timp real | Treasury-as-a-Service, vizibilitatea numerarului | Monetizarea suitelor de API tranzacționale și încorporarea raportării registrului de numerar în timp real, la sursă. |
 | **The Payments Association** | Fintech-uri, instituții de plată | Stablecoins, tokenizare, reglementare globală | Active digitale reglementate, conformitate cu politicile | Pregătirea bilanțurilor pentru depozite tokenizate și navigarea structurilor de răspundere PSD3/PSR. |
 
-Aceste perspective se înscriu, de asemenea, într-o agendă mai amplă a sectorului public. În cadrul Foii de parcurs a G20 pentru îmbunătățirea plăților transfrontaliere, Consiliul pentru Stabilitate Financiară a lansat o nouă fază de implementare care depinde în mod explicit de o colaborare public-privată mai strânsă pentru a livra fluxuri transfrontaliere mai rapide, mai ieftine și mai transparente. Cele patru perspective ale J.P. Morgan, Global Payments, HSBC și The Payments Association definesc în esență stiva operațională a sectorului privat care va rula peste această infrastructură de politici, traducând obiectivele G20 în decizii concrete privind lichiditatea, tokenizarea, datele și controalele antifraudă din interiorul băncilor. 
+Aceste perspective se înscriu, de asemenea, într-o agendă mai amplă a sectorului public. În cadrul Foii de parcurs a G20 pentru îmbunătățirea plăților transfrontaliere, Consiliul pentru Stabilitate Financiară a lansat o nouă fază de implementare care depinde în mod explicit de o colaborare public-privată mai strânsă pentru a livra fluxuri transfrontaliere mai rapide, mai ieftine și mai transparente. Cele patru perspective ale J.P. Morgan, Global Payments, HSBC și The Payments Association definesc în esență stiva operațională a sectorului privat care va rula peste această infrastructură de politici, traducând obiectivele G20 în decizii concrete privind lichiditatea, tokenizarea, datele și controalele antifraudă din interiorul băncilor.
 
 Aceste autorități demonstrează, în ansamblu, că o execuție bancară de succes în ciclul 2026–2028 necesită o abordare integrată, multidisciplinară. Fiecare dintre cei patru piloni discutați mai jos reprezintă o alocare de capital, de buget tehnologic și de atenție în gestionarea riscului care va determina peisajul competitiv al serviciilor bancare tranzacționale pentru următorul deceniu.
 
 ## Pilonul 1: Comerțul agentic și plățile invizibile
 
-Comerțul agentic reprezintă tranziția de la structurile digitale de finalizare a comenzii bazate pe acțiunea umană, de tip clic pentru cumpărare, la inițierea autonomă a tranzacțiilor, condusă de modele. Previziunile industriei sugerează că agenții IA autonomi ar putea intermedia de ordinul a 3–5 trilioane USD în comerț anual până în 2030, ceea ce implică o cotă de câteva procente din volumele globale de plăți tranzacționate fără ca un om să apese explicit butonul „cumpără”. 
+Comerțul agentic reprezintă tranziția de la structurile digitale de finalizare a comenzii bazate pe acțiunea umană, de tip clic pentru cumpărare, la inițierea autonomă a tranzacțiilor, condusă de modele. Previziunile industriei sugerează că agenții IA autonomi ar putea intermedia de ordinul a 3–5 trilioane USD în comerț anual până în 2030, ceea ce implică o cotă de câteva procente din volumele globale de plăți tranzacționate fără ca un om să apese explicit butonul „cumpără”.
 
 Această schimbare creează o discrepanță profundă în ecosistemul de retail și comercial. Deși o majoritate clară a consumatorilor așteaptă acum plăți aproape lipsite de fricțiuni, mai puțin de jumătate dintre comercianți au prioritizat pe deplin finalizarea comenzii dintr-un singur clic sau cataloagele de produse accesibile prin API în foile lor de parcurs. Agenții IA nu pot naviga ecrane de finalizare complexe, moștenite, cu mai multe pagini, concepute pentru ochiul uman; ei au nevoie de schimburi API curate, structurate, de tip mașină la mașină.
 
@@ -203,7 +203,7 @@ Viteza serviciilor bancare tranzacționale în 2026 este determinată de trecere
 
 ### Justificarea economică a lichidității în timp real
 
-Atât J.P. Morgan, cât și HSBC subliniază că firmele cu capacități avansate de numerar și date în timp real au șanse semnificativ mai mari să depășească concurenții în ceea ce privește creșterea veniturilor și eficiența capitalului, în mare parte prin reducerea lichidității blocate și optimizarea ciclurilor de capital de lucru. 
+Atât J.P. Morgan, cât și HSBC subliniază că firmele cu capacități avansate de numerar și date în timp real au șanse semnificativ mai mari să depășească concurenții în ceea ce privește creșterea veniturilor și eficiența capitalului, în mare parte prin reducerea lichidității blocate și optimizarea ciclurilor de capital de lucru.
 
 Pentru a capta această valoare, băncile oferă **produse API Treasury-as-a-Service (TaaS)**, care permit sistemelor corporative de planificare a resurselor întreprinderii (ERP), precum SAP și Oracle, să se conecteze direct la registrul băncii:
 
@@ -226,7 +226,7 @@ Trezoreria în timp real nu poate opera în limitele unei singure monede. Pentru
 
 Tokenizarea a avansat de la pilotările blockchain izolate, de tip proof-of-concept, la o infrastructură monetară de amploare, de nivel bancar. Accentul s-a mutat de la stablecoins private și criptoactive speculative către **depozitele tokenizate ale băncilor comerciale** și **monedele digitale angro ale băncilor centrale (wCBDC)** care operează pe registre programabile, unificate.
 
-Cadrul de referință pentru acest sistem monetar de nouă generație este **Project Agorá**, o colaborare public-privată majoră convocată de **Banca Reglementelor Internaționale (BIS)** și de Institutul de Finanțe Internaționale (IIF), care implică șapte bănci centrale și peste 40 de instituții financiare private. **Project Agorá**: Un proiect internațional care investighează modul în care depozitele tokenizate ale băncilor comerciale pot fi integrate fără cusur cu monedele digitale angro tokenizate ale băncilor centrale (wCBDC) pe un registru comun, programabil, unificat, pentru a elimina fricțiunile de decontare transfrontalieră, a coordona verificările de conformitate și a permite finalitatea atomică a tranzacțiilor 24/7 pentru plățile transfrontaliere. 
+Cadrul de referință pentru acest sistem monetar de nouă generație este **Project Agorá**, o colaborare public-privată majoră convocată de **Banca Reglementelor Internaționale (BIS)** și de Institutul de Finanțe Internaționale (IIF), care implică șapte bănci centrale și peste 40 de instituții financiare private. **Project Agorá**: Un proiect internațional care investighează modul în care depozitele tokenizate ale băncilor comerciale pot fi integrate fără cusur cu monedele digitale angro tokenizate ale băncilor centrale (wCBDC) pe un registru comun, programabil, unificat, pentru a elimina fricțiunile de decontare transfrontalieră, a coordona verificările de conformitate și a permite finalitatea atomică a tranzacțiilor 24/7 pentru plățile transfrontaliere.
 
 ### Parcursul tokenizării în cinci etape
 
@@ -257,7 +257,7 @@ Deși stablecoins private, integral acoperite cu rezerve (precum USDC), continu�
 
 ## Pilonul 4: Datele structurate și apărarea împotriva fraudei
 
-Conformitatea infrastructurii în 2026 este dominată de **trecerea la adrese structurate din 14 noiembrie 2026**, stabilită sub **SWIFT Standards Release (SR) 2026**. **Trecerea la adrese structurate SWIFT SR 2026**: Începând cu 14 noiembrie 2026, rețelele de plăți SWIFT CBPR+ și SEPA vor înceta oficial să accepte blocuri de adrese poștale complet nestructurate, de tip text liber (\<AdrLine\>), în mesajele de plată. Orice mesaj de plată transfrontalier sau intern care poartă o adresă nestructurată acolo unde se așteaptă elemente structurate va fi întârziat sau respins imediat de rețea. 
+Conformitatea infrastructurii în 2026 este dominată de **trecerea la adrese structurate din 14 noiembrie 2026**, stabilită sub **SWIFT Standards Release (SR) 2026**. **Trecerea la adrese structurate SWIFT SR 2026**: Începând cu 14 noiembrie 2026, rețelele de plăți SWIFT CBPR+ și SEPA vor înceta oficial să accepte blocuri de adrese poștale complet nestructurate, de tip text liber (\<AdrLine\>), în mesajele de plată. Orice mesaj de plată transfrontalier sau intern care poartă o adresă nestructurată acolo unde se așteaptă elemente structurate va fi întârziat sau respins imediat de rețea.
 
 Majoritatea instituțiilor financiare recunosc data, dar multe au tratat-o doar ca pe un exercițiu superficial de cartografiere la nivelul interfeței. În realitate, mandatul privind adresele structurate este o provocare profundă de calitate a datelor și de guvernanță a datelor. Pentru a evita rate catastrofale de respingere, operațiunile de plată trebuie reorganizate sub un cadru clar, interfuncțional, de guvernanță a datelor:
 
@@ -275,7 +275,7 @@ Deși sunt adesea prezentate ca un cost de conformitate, datele de plată ISO 20
 
 ### Un model stratificat de apărare împotriva fraudei bazat pe IA
 
-Pe măsură ce vitezele tranzacțiilor se accelerează până la timp real, tehnicile de fraudă au crescut în complexitate. Cercetări recente indică faptul că **deepfake-urile reprezintă acum aproximativ 40% din tentativele de fraudă biometrică, materialele sintetice fiind folosite tot mai mult pentru a înfrânge controalele de recunoaștere vocală și facială în fluxurile de integrare și de plată**. 
+Pe măsură ce vitezele tranzacțiilor se accelerează până la timp real, tehnicile de fraudă au crescut în complexitate. Cercetări recente indică faptul că **deepfake-urile reprezintă acum aproximativ 40% din tentativele de fraudă biometrică, materialele sintetice fiind folosite tot mai mult pentru a înfrânge controalele de recunoaștere vocală și facială în fluxurile de integrare și de plată**.
 
 Pentru a se apăra împotriva vectorilor de fraudă permanent activi și de mare viteză, băncile tranzacționale trebuie să implementeze un **model de apărare antifraudă bazat pe IA, pe trei niveluri**:
 
@@ -283,7 +283,7 @@ Pentru a se apăra împotriva vectorilor de fraudă permanent activi și de mare
 2. **Nivelul comportamental**: Monitorizarea continuă a biometriei comportamentale, precum ritmul de navigare în sesiune, cadența de tastare și orientarea dispozitivului, pentru a detecta execuția automată de tip bot sau tentativele de deturnare a sesiunii.  
 3. **Nivelul tranzacției**: Utilizarea câmpurilor puternic structurate ale mesajelor ISO 20022 pentru a alimenta motoare de risc de învățare automată în timp real, corelând metadatele tranzacțiilor cu informații de consorțiu partajate la nivel de rețea pentru a identifica tranzacțiile suspecte în câteva milisecunde de la inițiere.
 
-Pentru a îndeplini așteptările autorităților de supraveghere, aceste modele IA la nivelul tranzacției trebuie să încorporeze **parametri de explicabilitate** stricți și să opereze în cadrul unui program dedicat de **gestionare a riscului de model (MRM)**. Autoritățile de reglementare se așteaptă ca băncile să poată explica punctele de date specifice și logica algoritmică ce au declanșat un blocaj automat al unei plăți sau o alertă legată de fraudă, în conformitate cu așteptările de supraveghere precum **SR 11-7** al Rezervei Federale a SUA și principiile de gestionare a riscului de model **PRA SS1/23** ale Băncii Angliei pentru bănci. 
+Pentru a îndeplini așteptările autorităților de supraveghere, aceste modele IA la nivelul tranzacției trebuie să încorporeze **parametri de explicabilitate** stricți și să opereze în cadrul unui program dedicat de **gestionare a riscului de model (MRM)**. Autoritățile de reglementare se așteaptă ca băncile să poată explica punctele de date specifice și logica algoritmică ce au declanșat un blocaj automat al unei plăți sau o alertă legată de fraudă, în conformitate cu așteptările de supraveghere precum **SR 11-7** al Rezervei Federale a SUA și principiile de gestionare a riscului de model **PRA SS1/23** ale Băncii Angliei pentru bănci.
 
 ## Agenda de consiliu 2026–2028 pentru plățile globale
 

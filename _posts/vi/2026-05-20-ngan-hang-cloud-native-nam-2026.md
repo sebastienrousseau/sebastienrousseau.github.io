@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kiến trúc cloud native ngân hàng 2026 hiển thị Kubernetes, cùng tồn tại VM, khả năng phục hồi DORA, đám mây chủ quyền, khả năng quan sát và kỹ thuật nền tảng ngân hàng"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cabluri ale unui pod suspendat din oțel sub lumină de furtună — simbolizând rails de rezervă redundante, recuperarea cibernetică și trezoreria rezistentă cuantic care mențin o bancă corporativă și de investiții (CIB) mereu activă sub DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "راهروی معماری سفید با سقف قوسی: حکمرانی نهادی و یافته‌های کمیتهٔ MIT دربارهٔ هوش مصنوعی مولد در آموزش عالی."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

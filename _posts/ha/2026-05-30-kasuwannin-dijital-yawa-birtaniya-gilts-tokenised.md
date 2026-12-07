@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zane na kasuwannin dijital na yawa na Birtaniya da ke nuna gilts da aka mai da su zuwa tokens, sasantawa, kadarorin dijital, ajiyar tokenised, daidaitawar tsari, da ababen more rayuwa na kasuwannin jari"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

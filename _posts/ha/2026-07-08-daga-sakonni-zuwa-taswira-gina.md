@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bulokoki masu haske da suka haɗu suka zama sarƙa a kan faɗin duhu — saƙonnin ISO 20022 da aka daidaita suna juyawa zuwa hanyar sadarwa mai haɗin kai, suna nuna taswirar duniya da take ɓace wadda take mai da bayanan biyan kuɗi masu tsari zuwa ma'auni na kamfanoni mai amfani"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

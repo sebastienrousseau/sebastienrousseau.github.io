@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Mythic AI CEO'su Taner Ozcelik, Londra'daki Economist Enterprise Physical AI and Robotics Summit'te Kenneth Cukier ile bellek içi hesaplama mimarisini ve çiplet dağıtımını tartışıyor"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

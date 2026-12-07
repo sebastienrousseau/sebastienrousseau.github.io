@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 年のホールセール決済シフトを示す可視化レジスター — メッセージング移行からプログラマブル決済へ。ISO 20022、トークン化預金、リアルタイムレール、国境を越えたアトミック性を横断。"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

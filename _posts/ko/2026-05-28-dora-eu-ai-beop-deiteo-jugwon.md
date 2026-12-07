@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "DORA 회복력, EU AI 법 투명성, 데이터 주권, 클라우드 집중 위험, 감사 로그, 모델 거버넌스, 제3자 공급자를 보여주는 컴플라이언스 스택 다이어그램"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

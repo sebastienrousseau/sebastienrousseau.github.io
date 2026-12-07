@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sammanlänkade lysande block som bildar en kedja över ett mörkt fält — harmoniserade ISO 20022-meddelanden som löser upp sig i ett sammankopplat nätverk och frammanar den saknade globala kartan som förvandlar strukturerad betalningsdata till en användbar företagsstandard"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

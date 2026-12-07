@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Glass at steel atrium ng isang corporate-investment-banking trading floor — sumisimbolo sa open-source, cloud-native CIB stack na naka-angkla na ngayon sa FINOS, Linux Foundation at Rust libraries"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

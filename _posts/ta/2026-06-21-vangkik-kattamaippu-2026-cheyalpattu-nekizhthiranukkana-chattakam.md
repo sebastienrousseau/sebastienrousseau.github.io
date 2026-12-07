@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "வங்கிக் கட்டமைப்பு 2026 ஆய்வேட்டின் சுவரொட்டி, மறையியல், ISO 20022, மற்றும் பல-தண்டவாள ஒருங்கிணைப்பு அடுக்குகள் ஒரே நெகிழ்திறன் மிக்க அடுக்காக ஒன்றிணைவதைக் காட்டுகிறது"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Landscape photo of mountain during nighttime"
-banner_height: "398"
-banner_width: "1440"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

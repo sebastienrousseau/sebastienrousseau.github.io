@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ẹ̀yìn-ẹ̀rọ imọ̀-ẹ̀rọ aláìní-àpèjúwe, tí ó ń ṣàpẹẹrẹ àwòrán-ọ̀nà iṣẹ́-ẹ̀rọ ti ẹ̀rọ-agbéjáde ojú-òpó aláìdúró (SSG) tó dé ipò ilé-iṣẹ́."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

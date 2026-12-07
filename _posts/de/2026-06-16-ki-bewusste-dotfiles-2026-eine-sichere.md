@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Entwickler-Workstation in gedämpftem Licht — Sinnbild für KI-bewusste, reproduzierbare, sichere dotfiles mit MCP-Servern, SLSA-Signierung, age/SOPS-Secrets und Multi-Shell-Parität"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

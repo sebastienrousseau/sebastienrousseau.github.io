@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vue aérienne d'un quartier financier mondial à l'aube — symbolisant l'aube post-quantique pour la banque de financement et d'investissement et le passage de KyberLib à une pile de paiements quantum-résiliente à l'échelle de l'entreprise"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

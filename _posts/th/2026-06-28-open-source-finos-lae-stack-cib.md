@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "เอเทรียมกระจกและเหล็กของชั้นซื้อขายในธนาคารองค์กรและวาณิชธนกิจ — สื่อถึงสแตก CIB แบบ cloud-native และโอเพนซอร์สที่ตอนนี้ยึดโยงกับ FINOS, Linux Foundation และไลบรารี Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Абстрактна візуалізація нейронних мереж та квантових масивів атомів. Чорний комп'ютер, що формується з переставлених частинок"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "4809"
+banner_width: "4809"
 banner: "https://cloudcdn.pro/stocks/images/harald-krichel-scarlett-johansson-8531.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

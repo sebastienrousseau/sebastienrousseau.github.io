@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Một trung tâm vận hành ngân hàng về đêm với các chuyên viên phân tích theo dõi các bảng điều khiển ra quyết định tự chủ, đại diện cho quản trị AI tác nhân đo lường được."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

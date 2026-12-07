@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sararin sama na zahiri na layukan sigina masu haɗuwa — AI, kafofin watsa labarai na roba, da hanyoyin kuɗi mai iya shirya-shiri suna warwarewa a sama da inuwar banki, suna kawo leƙan kulawa na haɗarin sabbin fasahohi ga ayyukan kuɗi a 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

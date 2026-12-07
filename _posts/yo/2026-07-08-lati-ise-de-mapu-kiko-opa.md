@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọn bulọ́ọ̀kì tí ń tàn tí wọ́n so pọ̀ dá ẹ̀wọ̀n kan já àyè dúdú kan — àwọn iṣẹ́ ISO 20022 tí a ṣàjọpọ̀ tí ń yí padà sí nẹ́tíwọ́ọ̀kì tí a so pọ̀, tí ó ń ṣàpẹẹrẹ mápù àgbáyé tí ó dànù tí ó ń sọ dátà ìsanwó tí a ṣètò di ọ̀pá ìdiwọ̀n aṣojú tí a lè lò"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

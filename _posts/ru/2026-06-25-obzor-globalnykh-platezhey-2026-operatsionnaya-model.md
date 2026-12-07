@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Аэрофотосъёмка крупного финансового центра на рассвете на стыке суши и моря — символ конвергенции агентской коммерции, невидимых платежей и инфраструктуры казначейства в реальном времени в глобальном платёжном цикле 2026 года"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

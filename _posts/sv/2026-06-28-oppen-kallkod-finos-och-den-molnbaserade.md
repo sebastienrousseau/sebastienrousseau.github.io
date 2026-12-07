@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Atrium i glas och stål på en handlargolvsmiljö för företags- och investmentbank — symboliserar den öppna källkodens molnbaserade CIB-stack som nu förankras kring FINOS, Linux Foundation och Rust-bibliotek"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

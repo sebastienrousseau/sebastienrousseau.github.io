@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Miteinander verbundene leuchtende Blöcke, die über einem dunklen Feld eine Kette bilden — harmonisierte ISO-20022-Nachrichten, die sich zu einem vernetzten System zusammenfügen und die fehlende globale Landkarte andeuten, die strukturierte Zahlungsdaten in einen nutzbaren Corporate-Standard verwandelt"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

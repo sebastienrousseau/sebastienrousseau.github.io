@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "בלוקים זוהרים המחוברים זה לזה ויוצרים שרשרת על פני שדה כהה — פנקס מקושר וצמתי רשת, המגלמים את משטח ה-API האחיד והקריא-למכונה שמסילות הבנקאות העסקית עדיין חסרות בעידן הסוכני"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

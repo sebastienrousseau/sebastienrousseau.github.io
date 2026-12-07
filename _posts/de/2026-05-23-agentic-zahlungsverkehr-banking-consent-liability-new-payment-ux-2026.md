@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Architekturdiagramm zu agentenbasierten Zahlungen mit AI-Agenten, Einwilligungs-Mandaten, tokenisierten Credentials, Kartennetzwerken, Banken, Händlern und Audit-Trails"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/ai-robot-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

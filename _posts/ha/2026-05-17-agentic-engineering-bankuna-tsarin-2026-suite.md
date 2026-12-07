@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zane na gine-ginen injiniyan agentic ga bankunan — wakilan AI na spec-driven, farantin kula da mulki, substrate mai amincin quantum, da kwararan modernisation na mainframe na gado"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

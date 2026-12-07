@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "AI 에이전트, 동의 위임, 토큰화 자격증명, 카드 네트워크, 은행, 가맹점, 감사 추적을 표시한 에이전트 결제 아키텍처 다이어그램"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/ai-robot-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

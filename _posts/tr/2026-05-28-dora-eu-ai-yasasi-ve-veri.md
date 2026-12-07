@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "DORA dayanıklılığı, EU AI Yasası şeffaflığı, veri egemenliği, bulut yoğunlaşma riski, denetim günlükleri, model yönetişimi ve üçüncü taraf sağlayıcıları gösteren uyum yığını diyagramı"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Isang abstraktong sala-sala ng distributed ledger na nagkikristal tungo sa isang sertipikadong gulugod ng awdit — binibisualisa ang paglipat mula sa retrospektibong mga awdit na batay sa entidad tungo sa tuloy-tuloy at kriptograpikong masusuring katiyakan ng blockchain para sa wholesale banking"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Αρχιτεκτονική της οικονομικής συνοικίας του Σίτι του Λονδίνου που αντιπροσωπεύει τη βασισμένη στα αποτελέσματα ρύθμιση της ΤΝ από την FCA και τη διακυβέρνηση χρηματοπιστωτικών υπηρεσιών στο Ηνωμένο Βασίλειο."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

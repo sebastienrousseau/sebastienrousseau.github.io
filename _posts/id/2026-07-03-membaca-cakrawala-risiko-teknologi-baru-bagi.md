@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cakrawala abstrak garis-garis sinyal yang berkonvergensi — AI, media sintetis, dan rel uang yang dapat diprogram yang terurai di atas siluet perbankan, membangkitkan pemindaian pengawasan risiko teknologi baru bagi layanan finansial pada 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

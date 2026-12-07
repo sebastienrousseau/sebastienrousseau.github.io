@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Абстрактный горизонт сходящихся сигнальных линий — ИИ, синтетические медиа и рельсы программируемых денег, растворяющиеся над банковским силуэтом, вызывающие надзорное сканирование риска новых технологий для финансовых услуг в 2026 году"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

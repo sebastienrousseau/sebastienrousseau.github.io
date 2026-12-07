@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "জ্বলজ্বলে এককেন্দ্রিক ত্রিমাত্রিক আলোর গোলক: Cohn-Elkies স্ফিয়ার-প্যাকিং লিনিয়ার প্রোগ্রামিং সীমার নিখুঁত অসীমতটীয় ক্ষয়হার।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

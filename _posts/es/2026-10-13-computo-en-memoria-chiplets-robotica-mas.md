@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Taner Ozcelik, consejero delegado de Mythic AI, habla de la arquitectura de cómputo en memoria y del despliegue de chiplets con Kenneth Cukier en la cumbre Physical AI and Robotics de Economist Enterprise en Londres"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

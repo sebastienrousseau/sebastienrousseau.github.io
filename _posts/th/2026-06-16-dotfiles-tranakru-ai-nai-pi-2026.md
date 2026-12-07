@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "เวิร์กสเตชันนักพัฒนาในแสงสลัว — สื่อถึง dotfiles ที่ตระหนักรู้ AI ทำซ้ำได้ และปลอดภัย สำหรับเซิร์ฟเวอร์ MCP, การลงนาม SLSA, ความลับ age/SOPS และความเข้ากันได้หลายเชลล์"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

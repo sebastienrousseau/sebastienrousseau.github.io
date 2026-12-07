@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vedere aeriană a unui cartier financiar global în zori — simbolizând zorii post-cuantici pentru banking-ul corporativ și de investiții și tranziția de la KyberLib la o stivă de plăți rezilientă cuantic la nivel de întreprindere"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

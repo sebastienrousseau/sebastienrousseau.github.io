@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "நிறுவன தரத்திலான ஸ்டேட்டிக் தள ஜெனரேட்டரின் கட்டமைப்பு வழித்தடத்தைக் குறிக்கும் ஒரு சுருக்கமான தொழில்நுட்பப் பின்னணி."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

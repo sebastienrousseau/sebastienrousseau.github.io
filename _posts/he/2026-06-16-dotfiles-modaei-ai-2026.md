@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "תחנת עבודה למפתח באור עמום — מסמלת dotfiles מודעי AI, ניתנים לשחזור ומאובטחים עבור שרתי MCP, חתימת SLSA, סודות age/SOPS ותאימות רב-shell"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

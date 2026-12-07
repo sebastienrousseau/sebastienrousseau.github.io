@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "முப்பரிமாணப் புள்ளியியல் லேர்னிங் பன்மடிப்பும் லட்டிஸும்: Foundations of Machine Learning, PAC லேர்னிங், Rademacher சிக்கல், VC-பரிமாணம்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-9.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

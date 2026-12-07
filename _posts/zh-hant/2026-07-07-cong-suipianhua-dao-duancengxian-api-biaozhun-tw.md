@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "深色場景中相互串連、發著光的區塊構成一條鏈——連結的帳本與網路節點，象徵企業銀行支付網路在智能體時代仍欠缺的那層共通、可供機器解讀的 API 介面"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

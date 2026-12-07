@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "暗号、ISO 20022、マルチレール・オーケストレーション層が一つのレジリエンスを備えたスタックに収束する様子を示す『2026年の銀行アーキテクチャ』ホワイトペーパーのバナー"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

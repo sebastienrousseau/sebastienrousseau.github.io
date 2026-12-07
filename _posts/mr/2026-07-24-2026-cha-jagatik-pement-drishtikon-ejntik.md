@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "लंडनच्या वित्तीय जिल्ह्याचे विहंगम दृश्य, जे एजंटिक, अदृश्य आणि रिअल-टाइम प्रवाहांच्या 2026 च्या जागतिक पेमेंट संचालन प्रारूपाचे प्रतिनिधित्व करते."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

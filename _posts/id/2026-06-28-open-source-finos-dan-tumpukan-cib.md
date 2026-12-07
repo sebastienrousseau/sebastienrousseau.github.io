@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Atrium kaca dan baja di lantai perdagangan corporate-investment banking — melambangkan tumpukan CIB cloud-native dan open-source yang kini berlabuh di sekitar FINOS, Linux Foundation, dan pustaka Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

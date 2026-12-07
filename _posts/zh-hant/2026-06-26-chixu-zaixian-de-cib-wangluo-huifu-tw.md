@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "暴風光線下的鋼鐵懸索橋纜——象徵冗餘備援軌道、網路復原與量子安全財務管理,於 DORA 下讓企業與投資銀行(CIB)持續不停機"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Horizonte abstrato de linhas de sinal convergentes — IA, mídia sintética e trilhos de dinheiro programável se resolvendo sobre uma silhueta bancária, evocando uma varredura supervisória do risco tecnológico emergente para os serviços financeiros em 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

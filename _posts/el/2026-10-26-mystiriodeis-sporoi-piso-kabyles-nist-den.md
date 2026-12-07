@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Κρυπτογραφικό υλικό και δυαδικά μοτίβα που απεικονίζουν σπόρους ελλειπτικών καμπυλών NIST ECDSA, καταστάσεις PRNG lrand48 και κρυπτανάλυση με ΤΝ."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

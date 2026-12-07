@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "מערך כוכבים של נקודות אור מקושרות זו לזו, המייצג בלוקצ'יין מוסמך כתשתית של אמון בנקאי בר-אימות."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ sequenceDiagram
 * ISO/IEC JTC 1/SC 42, 2023\. *ISO/IEC 42001:2023, טכנולוגיית מידע, בינה מלאכותית, מערכת ניהול*. ז'נבה: הארגון הבינלאומי לתקינה. זמין בכתובת: [ISO/IEC JTC 1/SC 42, 2023\.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42, 2023\.").  
 * הוועדה הטכנית ISO/IEC Technical Committee 307, 2020\. *ISO/IEC 22739:2020, בלוקצ'יין וטכנולוגיות פנקס מבוזר, אוצר מילים*. ז'נבה: הארגון הבינלאומי לתקינה. זמין בכתובת: [הוועדה הטכנית ISO/IEC Technical Committee 307, 2020\.](https://www.iso.org/standard/73771.html "הוועדה הטכנית ISO/IEC Technical Committee 307, 2020\.").  
 * המכון הלאומי לתקנים וטכנולוגיה (NIST), 2026\. *שלושת תקני ההצפנה הפוסט-קוונטיים הראשונים שהושלמו (FIPS 203, 204, and 205\)*. גייתרסבורג: משרד המסחר של ארה"ב. זמין בכתובת: [המכון הלאומי לתקנים וטכנולוגיה (NIST), 2026\.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "המכון הלאומי לתקנים וטכנולוגיה (NIST), 2026\.").
-

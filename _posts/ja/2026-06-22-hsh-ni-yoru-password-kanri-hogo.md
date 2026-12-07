@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Rust コンパイラ出力をスクロールする開発者ターミナルのクローズアップ — エンタープライズ銀行業の認証基盤の下層にある、メモリ安全で監査可能な暗号サブストレートの可視化された規律"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

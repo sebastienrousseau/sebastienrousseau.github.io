@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "NIST ECDSA நீள்வட்ட வளைகோடு விதைகள், lrand48 PRNG நிலைகள் மற்றும் AI மறைகுறியீட்டுப் பகுப்பாய்வை விளக்கும் மறைகுறியீட்டு வன்பொருள் மற்றும் இரும வடிவங்கள்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Taner Ozcelik, מנכ״ל Mythic AI, משוחח על ארכיטקטורת מחשוב בתוך הזיכרון ועל פריסת שבבונים עם Kenneth Cukier בכנס Economist Enterprise לבינה מלאכותית פיזית ולרובוטיקה בלונדון"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

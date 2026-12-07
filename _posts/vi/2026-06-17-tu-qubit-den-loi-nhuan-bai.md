@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Toàn cảnh sân khấu của Hội nghị thượng đỉnh thường niên lần thứ 5 Commercialising Quantum Global 2026 của Economist Impact tại London — biểu trưng cho bước chuyển của công nghệ lượng tử từ nghiên cứu vật lý sang quy trình doanh nghiệp sẵn sàng vận hành"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

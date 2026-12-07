@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "コーポレート・インベストメントバンキングのトレーディングフロアにあるガラスと鉄骨のアトリウム — FINOS、Linux Foundation、Rust ライブラリを軸に再構成されたオープンソース・クラウドネイティブな CIB スタックを象徴"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

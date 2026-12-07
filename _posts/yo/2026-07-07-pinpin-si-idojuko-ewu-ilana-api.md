@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọn bulọ́ọ̀kì tí ń tàn tí wọ́n so mọ́ ara wọn láti ṣe ẹ̀wọ̀n kọjá pápá dúdú kan — ledger tí a so pọ̀ àti àwọn nodu nẹ́tíwọ́kì, tí ń fi hàn ojú-ọ̀nà API tí ẹ̀rọ lè kà tí àwọn ọ̀nà báńkì ilé-iṣẹ́ ṣì fẹ́ láti ní ní àkókò agẹ́ntì"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

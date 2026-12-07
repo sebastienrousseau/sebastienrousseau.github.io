@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cabos de ponte suspensa de aço sob luz de tempestade — simbolizando trilhos de contingência redundantes, recuperação cibernética e tesouraria quantum-safe que mantêm um banco corporativo e de investimento sempre ativo sob DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

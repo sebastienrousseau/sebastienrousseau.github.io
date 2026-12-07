@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ত্রিমাত্রিক পরিসংখ্যানগত লার্নিং ম্যানিফোল্ড ও জালক: Foundations of Machine Learning, PAC লার্নিং, Rademacher জটিলতা ও VC-মাত্রা।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-9.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

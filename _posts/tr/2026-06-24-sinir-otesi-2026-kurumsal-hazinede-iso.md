@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Şafak vaktinde derin sulu bir limanda konteyner gemisi — 2026'da ISO 20022, açık finans ve tokenleştirilmiş mevduat takas ağları arasında kurumsal değerin çok raylı, sınır ötesi hareketini simgeliyor"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

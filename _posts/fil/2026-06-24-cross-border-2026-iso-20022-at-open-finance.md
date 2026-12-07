@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Container ship sa isang deepwater port sa madaling-araw — sumisimbolo sa multi-rail, cross-border na paggalaw ng corporate value sa ISO 20022, open finance, at tokenised-deposit settlement networks sa 2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

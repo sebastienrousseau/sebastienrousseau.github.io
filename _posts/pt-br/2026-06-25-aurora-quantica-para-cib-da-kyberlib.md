@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vista aérea de um distrito financeiro global ao amanhecer — simbolizando a aurora pós-quântica para banca corporativa e de investimento e a transição da KyberLib para um stack de pagamentos resiliente a quântica em toda a corporação"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

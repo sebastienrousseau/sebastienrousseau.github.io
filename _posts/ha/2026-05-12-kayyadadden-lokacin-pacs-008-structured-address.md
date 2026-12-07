@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zanen adireshi mai tsari na ISO 20022 pacs.008 — filayen saƙon biyan kuɗi na ƙasa da ƙasa tare da TwnNm da Ctry da aka haskaka"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

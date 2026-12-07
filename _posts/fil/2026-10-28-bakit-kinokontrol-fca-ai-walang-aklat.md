@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Arkitektura ng distritong pinansyal ng City of London na kumakatawan sa nakabatay sa resultang regulasyon ng AI ng FCA at pamamahala ng mga serbisyong pinansyal sa UK."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

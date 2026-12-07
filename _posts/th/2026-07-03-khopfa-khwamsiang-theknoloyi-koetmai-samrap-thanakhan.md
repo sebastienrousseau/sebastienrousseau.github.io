@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ขอบฟ้านามธรรมของเส้นสัญญาณที่บรรจบกัน — AI สื่อสังเคราะห์ และรางเงินที่ตั้งโปรแกรมได้ที่คลี่คลายเหนือเงาธนาคาร ชวนให้นึกถึงการสแกนเชิงกำกับดูแลของความเสี่ยงเทคโนโลยีเกิดใหม่สำหรับบริการทางการเงินในปี 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

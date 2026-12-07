@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "企業投資銀行交易大廳的玻璃帷幕與鋼骨中庭——象徵當前以 FINOS、Linux Foundation 與 Rust 函式庫為核心的開源、雲端原生 CIB 堆疊"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

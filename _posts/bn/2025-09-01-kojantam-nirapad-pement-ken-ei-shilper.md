@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "নীল আলোয় কোয়ান্টাম কম্পিউটিং সার্কিট বোর্ড"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-nodes.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

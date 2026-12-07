@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি মাইগ্রেশন রোডম্যাপ ডায়াগ্রাম — কর্পোরেট ব্যাংকিং অবকাঠামো RSA থেকে ML-KEM এবং ML-DSA-তে রূপান্তরিত হচ্ছে"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bannar takardar fata ta Gine-ginen Banki na 2026 wadda ke nuna yadudduka na cryptography, ISO 20022, da orchestration layer mai amfani da hanyoyi da yawa suka haɗu zuwa tari mai ƙarfin juriya"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

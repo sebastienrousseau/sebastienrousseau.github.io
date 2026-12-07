@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ìlànà ilé-ifowopamọ́ ìfipamọ́ àmì fún 2026 tí ń ṣàfihàn owó ilé-ifowopamọ́ iṣòwò, àwọn àpamọwọ́ fónnifónni, stablecoins, CBDCs, tokenised gilts, àti àwọn ọ̀nà ìtúpalẹ̀ Project Agorá"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

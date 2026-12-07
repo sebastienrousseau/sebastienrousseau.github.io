@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Workstation pengembang dalam pencahayaan redup — melambangkan dotfiles yang sadar AI, reproduktif, dan aman untuk server MCP, penandatanganan SLSA, rahasia age/SOPS, dan paritas multi-shell"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

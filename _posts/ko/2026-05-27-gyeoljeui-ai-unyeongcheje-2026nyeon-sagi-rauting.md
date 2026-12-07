@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "사기 점수화, 멀티 레일 라우팅, 유동성 예측, ISO 20022 데이터, 컴플라이언스 검사, 예외 복구를 보여주는 AI 결제 운영체제 다이어그램"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

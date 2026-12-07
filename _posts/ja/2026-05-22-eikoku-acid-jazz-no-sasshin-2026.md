@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026年英国アシッド・ジャズ復興のコラージュ — ハモンド・オルガン、ヴァイナル、ロニー・スコッツ、Acid Jazz Records、ジャズ・ファンク・フェスティバルのステージ、ロンドンのグルーヴ・カルチャー"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

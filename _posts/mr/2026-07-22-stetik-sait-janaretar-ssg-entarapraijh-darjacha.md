@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "एका एंटरप्राइझ-दर्जाच्या स्टॅटिक साइट जनरेटरचा आर्किटेक्चरल रोडमॅप दर्शवणारी एक अमूर्त तांत्रिक पार्श्वभूमी."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

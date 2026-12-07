@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blocs lumineux entrelacés formant une chaîne sur un fond sombre — des messages ISO 20022 harmonisés se résolvant en un réseau connecté, évoquant la carte mondiale manquante qui transforme des données de paiement structurées en un standard d'entreprise exploitable"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

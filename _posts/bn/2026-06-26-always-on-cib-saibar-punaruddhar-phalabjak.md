@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ঝড়ের আলোয় ইস্পাত সাসপেনশন সেতুর তার — DORA-এর অধীনে একটি কর্পোরেট ও বিনিয়োগ ব্যাংককে সর্বদা চালু রাখার জন্য অপ্রয়োজনীয় ফলব্যাক রেল, সাইবার পুনরুদ্ধার ও কোয়ান্টাম-নিরাপদ ট্রেজারির প্রতীক"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

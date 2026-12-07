@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Close-up van een ontwikkelaarsterminal die door Rust-compileroutput scrollt — de zichtbare discipline van een geheugenveilig, auditeerbaar cryptografisch fundament onder een enterprise banking-authenticatielandschap"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Великий план термінала розробника, що прокручує вивід компілятора Rust — видима дисципліна безпечного для пам'яті, аудитоспроможного криптографічного субстрату під корпоративним банківським естейтом автентифікації"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

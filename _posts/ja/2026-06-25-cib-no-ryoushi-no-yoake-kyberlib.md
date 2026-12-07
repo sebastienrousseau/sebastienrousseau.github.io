@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "夜明けのグローバル金融街の俯瞰 — コーポレート・投資銀行業 (CIB) におけるポスト量子の夜明けと、KyberLib から全社規模の量子耐性ペイメントスタックへの移行を象徴"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

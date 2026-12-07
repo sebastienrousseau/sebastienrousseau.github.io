@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "வெள்ளை வளைவுக் கட்டடத் தாழ்வாரம்: நிறுவன ஆளுகையும் உயர்கல்வியில் உருவாக்க AI குறித்த MIT-இன் AI குழுவின் கண்டறிதல்களும்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

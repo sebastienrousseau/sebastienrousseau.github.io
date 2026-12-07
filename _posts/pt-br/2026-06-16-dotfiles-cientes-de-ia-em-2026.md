@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Estação de trabalho do desenvolvedor em luz baixa — simbolizando dotfiles cientes de IA, reprodutíveis e seguros para servidores MCP, assinatura SLSA, segredos age/SOPS e paridade multi-shell"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

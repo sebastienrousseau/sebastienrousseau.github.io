@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Fırtına ışığı altında çelik asma köprü kabloları — DORA kapsamında bir CIB'i her zaman açık tutan yedekli fallback rayları, siber kurtarma ve kuantum güvenli hazineyi simgeliyor"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

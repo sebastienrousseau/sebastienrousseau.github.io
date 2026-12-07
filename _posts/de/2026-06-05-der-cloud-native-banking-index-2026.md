@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Leiterplattenmuster, das sich zu einer Stadtsilhouette auflöst — das visuelle Register für Cloud-natives Banking: Plattform-Engineering-Primitive, eingewebt in das operative Gefüge der Bank."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

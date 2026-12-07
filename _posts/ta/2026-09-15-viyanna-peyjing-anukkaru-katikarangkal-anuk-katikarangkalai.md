@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "லேசர் ஒளியை விலகச் செய்யும் ஒளியியல் கண்ணாடிப் பட்டகம்: வியன்னாவிலும் பெய்ஜிங்கிலும் கால்சியம் ஃபுளூரைடு படிகத்தில் தோரியம்-229 அணுக்கரு கடிகார நிறமாலையியல்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

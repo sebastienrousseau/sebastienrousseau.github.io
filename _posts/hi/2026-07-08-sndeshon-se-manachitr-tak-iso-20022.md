@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "एक गहरे मैदान में एक श्रृंखला बनाते हुए आपस में जुड़े चमकते ब्लॉक — सामंजस्यपूर्ण ISO 20022 संदेश एक जुड़े हुए नेटवर्क में परिवर्तित होते हुए, उस लुप्त वैश्विक मानचित्र को दर्शाते हुए जो संरचित भुगतान डेटा को एक उपयोगी कॉर्पोरेट मानक में बदल देता है"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A bank operations centre at night with analysts monitoring autonomous decisioning dashboards, representing measurable agentic AI governance."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -297,7 +297,7 @@ Makin sassa shida suna haɗuwa zuwa ma'auni haɗaɗɗe ta amfani da auna nauyin-
 | Rufin Matakin Cin Gashin Kai | 15% | An rage kaɗan don nuna cewa rarrabuwar matakin, ko da yake na tushe, yanzu tsammanin iyaka ne maimakon mai bambantawa |
 | Lissafin Tattalin Arziki | 15% | Mai mahimmanci ga daidaiton CFO/ROI a kan yanayin tafkin-riba da gibin-ROTE na McKinsey |
 | Shirin Ƙungiya | 10% | An sauƙaƙe: shugabanci na tsari ya zama dole amma yana ƙara zama tushe a cibiyoyin Tier 1 |
-| Daidaiton Tsarin Duniya | 15% | An ƙara: dole ya yi la'akari da haɗarin tarin ICT na huɗu na DORA, aiwatar da agent fadin iyaka, da auna haɗarin tafiya tare mai tsari | 
+| Daidaiton Tsarin Duniya | 15% | An ƙara: dole ya yi la'akari da haɗarin tarin ICT na huɗu na DORA, aiwatar da agent fadin iyaka, da auna haɗarin tafiya tare mai tsari |
 
 Makin haɗaɗɗe ƙasa da 50 yana nufin cibiyar ba za ta iya kare matsayinta na agentic AI na yanzu ga mai binciken SR 11-7, dubawar PRA na wuri, ko tantancewar kulawa na EU AI Act ba. Maki na 50–74 yana nufin kayan sarrafawa suna nan amma ba su zama masu ci gaba ko a shirye da hujja ba tukuna. Maki na 75–100 yana nufin shugabanci kadara ce ta gasa, ba kuɗin bin doka ba.
 

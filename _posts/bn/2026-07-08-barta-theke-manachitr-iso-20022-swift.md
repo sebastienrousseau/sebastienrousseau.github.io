@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "একটি অন্ধকার ক্ষেত্র জুড়ে একে অপরের সঙ্গে সংযুক্ত উজ্জ্বল ব্লক একটি শৃঙ্খল গঠন করছে — সুসংগত ISO 20022 বার্তাগুলি একটি সংযুক্ত নেটওয়ার্কে রূপ নিচ্ছে, যা কাঠামোবদ্ধ পেমেন্ট ডেটাকে একটি ব্যবহারযোগ্য কর্পোরেট মানদণ্ডে পরিণত করার সেই অনুপস্থিত বৈশ্বিক মানচিত্রের ইঙ্গিত দেয়"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

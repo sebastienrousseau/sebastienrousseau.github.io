@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Widok z lotu ptaka na londyńską dzielnicę finansową, obrazujący model operacyjny globalnych płatności 2026: przepływy agentowe, niewidoczne i realizowane w czasie rzeczywistym."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Choć każda z tych organizacji podchodzi do ekosystemu płatności z odrębnej 
 | **HSBC Insights** | Korporacje wielonarodowe | Integracje ERP (SAP/Oracle), gotówka w czasie rzeczywistym | Treasury-as-a-Service, widoczność gotówki | Monetyzacja pakietów API transakcyjnych i osadzenie raportowania księgi gotówkowej w czasie rzeczywistym u źródła. |
 | **The Payments Association** | Fintechy, instytucje płatnicze | Stablecoiny, tokenizacja, regulacje globalne | Regulowane aktywa cyfrowe, zgodność z polityką | Przygotowanie bilansów pod depozyty tokenizowane i poruszanie się w strukturach odpowiedzialności PSD3/PSR. |
 
-Perspektywy te wpisują się także w szerszą agendę sektora publicznego. W ramach mapy drogowej G20 na rzecz usprawnienia płatności transgranicznych Rada Stabilności Finansowej uruchomiła nową fazę wdrożeniową, która wprost opiera się na ściślejszej współpracy publiczno-prywatnej w celu zapewnienia szybszych, tańszych i bardziej przejrzystych przepływów transgranicznych. Cztery prognozy — J.P. Morgan, Global Payments, HSBC i The Payments Association — w praktyce definiują sektorowo-prywatny stos operacyjny, który będzie działał na tej infrastrukturze polityki, przekładając cele G20 na konkretne decyzje dotyczące płynności, tokenizacji, danych i kontroli oszustw wewnątrz banków. 
+Perspektywy te wpisują się także w szerszą agendę sektora publicznego. W ramach mapy drogowej G20 na rzecz usprawnienia płatności transgranicznych Rada Stabilności Finansowej uruchomiła nową fazę wdrożeniową, która wprost opiera się na ściślejszej współpracy publiczno-prywatnej w celu zapewnienia szybszych, tańszych i bardziej przejrzystych przepływów transgranicznych. Cztery prognozy — J.P. Morgan, Global Payments, HSBC i The Payments Association — w praktyce definiują sektorowo-prywatny stos operacyjny, który będzie działał na tej infrastrukturze polityki, przekładając cele G20 na konkretne decyzje dotyczące płynności, tokenizacji, danych i kontroli oszustw wewnątrz banków.
 
 Autorytety te wspólnie pokazują, że skuteczna realizacja przez bank w cyklu 2026–2028 wymaga zintegrowanego, wielodyscyplinarnego podejścia. Każdy z czterech omówionych poniżej filarów stanowi alokację kapitału, budżetu technologicznego i uwagi w zarządzaniu ryzykiem, która przesądzi o krajobrazie konkurencyjnym bankowości transakcyjnej na najbliższą dekadę.
 
 ## Filar 1: Handel agentowy i płatności niewidoczne
 
-Handel agentowy oznacza przejście od struktur cyfrowej kasy typu „kliknij, aby kupić", sterowanych przez człowieka, do autonomicznej inicjacji transakcji sterowanej przez modele. Prognozy branżowe wskazują, że autonomiczne agenty AI mogłyby pośredniczyć rocznie w handlu rzędu 3–5 bilionów dolarów do 2030 roku, co oznacza niski, jednocyfrowy udział globalnych wolumenów płatności realizowanych bez wyraźnego kliknięcia przez człowieka przycisku „kup". 
+Handel agentowy oznacza przejście od struktur cyfrowej kasy typu „kliknij, aby kupić", sterowanych przez człowieka, do autonomicznej inicjacji transakcji sterowanej przez modele. Prognozy branżowe wskazują, że autonomiczne agenty AI mogłyby pośredniczyć rocznie w handlu rzędu 3–5 bilionów dolarów do 2030 roku, co oznacza niski, jednocyfrowy udział globalnych wolumenów płatności realizowanych bez wyraźnego kliknięcia przez człowieka przycisku „kup".
 
 Zmiana ta tworzy głęboką lukę w ekosystemie detalicznym i komercyjnym. Podczas gdy wyraźna większość konsumentów oczekuje dziś płatności niemal pozbawionych tarć, mniej niż połowa akceptantów w pełni uwzględniła w swoich planach kasę jednym kliknięciem lub katalogi produktów dostępne przez API. Agenty AI nie potrafią poruszać się po złożonych, przestarzałych, wielostronicowych ekranach kasy zaprojektowanych dla ludzkiego oka; wymagają czystych, ustrukturyzowanych uzgodnień API w komunikacji maszyna–maszyna.
 
@@ -203,7 +203,7 @@ Prędkość bankowości transakcyjnej w 2026 roku napędza przejście od przesta
 
 ### Ekonomiczne uzasadnienie płynności w czasie rzeczywistym
 
-J.P. Morgan i HSBC podkreślają, że korporacje z zaawansowanymi zdolnościami w zakresie gotówki i danych w czasie rzeczywistym są znacznie bardziej skłonne wyprzedzać konkurencję pod względem wzrostu przychodów i efektywności kapitału, głównie dzięki ograniczaniu uwięzionej płynności i optymalizacji cykli kapitału obrotowego. 
+J.P. Morgan i HSBC podkreślają, że korporacje z zaawansowanymi zdolnościami w zakresie gotówki i danych w czasie rzeczywistym są znacznie bardziej skłonne wyprzedzać konkurencję pod względem wzrostu przychodów i efektywności kapitału, głównie dzięki ograniczaniu uwięzionej płynności i optymalizacji cykli kapitału obrotowego.
 
 Aby uchwycić tę wartość, banki dostarczają **produkty API Treasury-as-a-Service (TaaS)**, pozwalając korporacyjnym systemom planowania zasobów przedsiębiorstwa (ERP), takim jak SAP i Oracle, łączyć się bezpośrednio z księgą banku:
 
@@ -226,7 +226,7 @@ Skarbowość w czasie rzeczywistym nie może działać w granicach jednej waluty
 
 Tokenizacja przeszła z odizolowanych pilotaży blockchain typu proof-of-concept do skalowalnej infrastruktury monetarnej klasy bankowej. Punkt ciężkości przesunął się z prywatnych stablecoinów i spekulacyjnych kryptoaktywów na **tokenizowane depozyty banków komercyjnych** oraz **hurtowe waluty cyfrowe banków centralnych (wCBDC)** działające na programowalnych, ujednoliconych księgach.
 
-Ramami odniesienia dla tego monetarnego systemu nowej generacji jest **Project Agorá** — duże przedsięwzięcie publiczno-prywatne zwołane przez **Bank Rozrachunków Międzynarodowych (BIS)** oraz Instytut Finansów Międzynarodowych (IIF), z udziałem siedmiu banków centralnych i ponad 40 prywatnych instytucji finansowych. **Project Agorá**: międzynarodowy projekt badający, jak tokenizowane depozyty banków komercyjnych mogą być bezproblemowo zintegrowane z tokenizowanymi hurtowymi walutami cyfrowymi banków centralnych (wCBDC) na wspólnej, programowalnej, ujednoliconej księdze, aby wyeliminować tarcia w rozliczeniach transgranicznych, skoordynować kontrole zgodności i umożliwić atomową ostateczność transakcji 24/7 dla płatności transgranicznych. 
+Ramami odniesienia dla tego monetarnego systemu nowej generacji jest **Project Agorá** — duże przedsięwzięcie publiczno-prywatne zwołane przez **Bank Rozrachunków Międzynarodowych (BIS)** oraz Instytut Finansów Międzynarodowych (IIF), z udziałem siedmiu banków centralnych i ponad 40 prywatnych instytucji finansowych. **Project Agorá**: międzynarodowy projekt badający, jak tokenizowane depozyty banków komercyjnych mogą być bezproblemowo zintegrowane z tokenizowanymi hurtowymi walutami cyfrowymi banków centralnych (wCBDC) na wspólnej, programowalnej, ujednoliconej księdze, aby wyeliminować tarcia w rozliczeniach transgranicznych, skoordynować kontrole zgodności i umożliwić atomową ostateczność transakcji 24/7 dla płatności transgranicznych.
 
 ### Pięcioetapowa droga tokenizacji
 
@@ -257,7 +257,7 @@ Zamiast konkurować bezpośrednio na szynach detalicznych, banki transakcyjne us
 
 ## Filar 4: Dane ustrukturyzowane i ochrona przed oszustwami
 
-Zgodność infrastrukturalna w 2026 roku jest zdominowana przez **przełączenie na adresy ustrukturyzowane 14 listopada 2026 roku** ustanowione w ramach **SWIFT Standards Release (SR) 2026**. **Przełączenie na adresy ustrukturyzowane SWIFT SR 2026**: od 14 listopada 2026 roku sieci płatnicze SWIFT CBPR+ i SEPA oficjalnie przestaną akceptować w komunikatach płatniczych w pełni nieustrukturyzowane, tekstowe bloki adresów pocztowych (\<AdrLine\>). Każdy transgraniczny lub krajowy komunikat płatniczy zawierający adres nieustrukturyzowany tam, gdzie oczekiwane są elementy ustrukturyzowane, zostanie natychmiast opóźniony lub odrzucony przez sieć. 
+Zgodność infrastrukturalna w 2026 roku jest zdominowana przez **przełączenie na adresy ustrukturyzowane 14 listopada 2026 roku** ustanowione w ramach **SWIFT Standards Release (SR) 2026**. **Przełączenie na adresy ustrukturyzowane SWIFT SR 2026**: od 14 listopada 2026 roku sieci płatnicze SWIFT CBPR+ i SEPA oficjalnie przestaną akceptować w komunikatach płatniczych w pełni nieustrukturyzowane, tekstowe bloki adresów pocztowych (\<AdrLine\>). Każdy transgraniczny lub krajowy komunikat płatniczy zawierający adres nieustrukturyzowany tam, gdzie oczekiwane są elementy ustrukturyzowane, zostanie natychmiast opóźniony lub odrzucony przez sieć.
 
 Większość instytucji finansowych zna tę datę, lecz wiele potraktowało ją jedynie jako powierzchowne ćwiczenie mapowania na poziomie interfejsu. W rzeczywistości mandat adresów ustrukturyzowanych to dogłębne wyzwanie dotyczące jakości danych i zarządzania danymi. Aby uniknąć katastrofalnych wskaźników odrzuceń, operacje płatnicze muszą zostać zreorganizowane w ramach jasnych, międzyfunkcyjnych ram zarządzania danymi:
 
@@ -275,7 +275,7 @@ Choć często przedstawiane jako koszt zgodności, wysokiej jakości dane płatn
 
 ### Warstwowy model obrony przed oszustwami oparty na AI
 
-W miarę jak prędkości transakcji przyspieszają do czasu rzeczywistego, techniki oszustw wzrosły pod względem złożoności. Najnowsze badania wskazują, że **deepfake'i odpowiadają obecnie za około 40% prób oszustw biometrycznych, a media syntetyczne są coraz częściej wykorzystywane do pokonywania kontroli rozpoznawania głosu i twarzy w procesach onboardingu i przepływach płatności**. 
+W miarę jak prędkości transakcji przyspieszają do czasu rzeczywistego, techniki oszustw wzrosły pod względem złożoności. Najnowsze badania wskazują, że **deepfake'i odpowiadają obecnie za około 40% prób oszustw biometrycznych, a media syntetyczne są coraz częściej wykorzystywane do pokonywania kontroli rozpoznawania głosu i twarzy w procesach onboardingu i przepływach płatności**.
 
 Aby bronić się przed stale obecnymi, szybkimi wektorami oszustw, banki transakcyjne muszą wdrożyć **trójwarstwowy model obrony przed oszustwami oparty na AI**:
 
@@ -283,7 +283,7 @@ Aby bronić się przed stale obecnymi, szybkimi wektorami oszustw, banki transak
 2. **Warstwa behawioralna**: monitorowanie ciągłej biometrii behawioralnej, takiej jak tempo nawigacji w sesji, rytm pisania i orientacja urządzenia, w celu wykrycia zautomatyzowanego działania botów lub prób przejęcia sesji.  
 3. **Warstwa transakcyjna**: wykorzystanie silnie ustrukturyzowanych pól komunikatów ISO 20022 do zasilania silników ryzyka opartych na uczeniu maszynowym w czasie rzeczywistym, zestawiając metadane transakcji ze wspólną wywiadowczą wiedzą konsorcjum na poziomie sieci, aby zidentyfikować podejrzane transakcje w ciągu milisekund od inicjacji.
 
-Aby spełnić oczekiwania nadzorcze, te modele AI warstwy transakcyjnej muszą zawierać ścisłe **parametry wyjaśnialności** i działać w ramach dedykowanego programu **zarządzania ryzykiem modeli (MRM)**. Regulatorzy oczekują, że banki będą w stanie wyjaśnić konkretne punkty danych i logikę algorytmiczną, które wywołały zautomatyzowaną blokadę płatności lub alert o oszustwie, zgodnie z oczekiwaniami nadzorczymi takimi jak **US Federal Reserve SR 11-7** oraz zasadami zarządzania ryzykiem modeli dla banków **PRA SS1/23** Banku Anglii. 
+Aby spełnić oczekiwania nadzorcze, te modele AI warstwy transakcyjnej muszą zawierać ścisłe **parametry wyjaśnialności** i działać w ramach dedykowanego programu **zarządzania ryzykiem modeli (MRM)**. Regulatorzy oczekują, że banki będą w stanie wyjaśnić konkretne punkty danych i logikę algorytmiczną, które wywołały zautomatyzowaną blokadę płatności lub alert o oszustwie, zgodnie z oczekiwaniami nadzorczymi takimi jak **US Federal Reserve SR 11-7** oraz zasadami zarządzania ryzykiem modeli dla banków **PRA SS1/23** Banku Anglii.
 
 ## Agenda zarządu 2026–2028 dla globalnych płatności
 
@@ -343,4 +343,3 @@ W reżimie SWIFT SR 2026 komunikaty CBPR+ i SEPA zawierające nieustrukturyzowan
 * Federal Reserve Board, (2011). *Supervisory Guidance on Model Risk Management (SR 11-7)* \[online\]. Washington, D.C.: Board of Governors of the Federal Reserve System. Dostępne pod adresem: [Supervisory Guidance on Model Risk Management](https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm "Federal Reserve Board, (2011).") \[Dostęp: 25 czerwca 2026\].  
 * McKinsey & Company, (2025). *McKinsey Forecast: $5 Trillion in Agentic Commerce Sales by 2030* \[online\]. Chicago: Digital Commerce 360\. Dostępne pod adresem: [McKinsey Agentic Commerce Forecast](https://www.digitalcommerce360.com/2025/10/20/mckinsey-forecast-5-trillion-agentic-commerce-sales-2030/ "McKinsey & Company, (2025).") \[Dostęp: 25 czerwca 2026\].  
 * J.P. Morgan FX & Cross-Border, (2026). *Wire 365: Global Clearing Reinvented* \[online\]. New York: J.P. Morgan Payments. Dostępne pod adresem: [J.P. Morgan FX Wire 365](https://www.jpmorgan.com/insights/payments/fx-cross-border/wire-365-global-clearing "J.P. Morgan FX & Cross-Border, (2026).") \[Dostęp: 25 czerwca 2026\].
-

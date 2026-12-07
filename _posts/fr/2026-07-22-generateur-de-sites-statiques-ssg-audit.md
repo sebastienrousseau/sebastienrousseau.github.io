@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Un arrière-plan technique abstrait représentant la feuille de route architecturale d'un générateur de sites statiques de niveau entreprise."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ Renseigner le `DepGraph` et relier l'option `--incremental`. Les constructions i
 - [Union européenne, *Directive (UE) 2019/882 (loi européenne sur l'accessibilité)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Loi européenne sur l'accessibilité") ⧉. [L'obligation d'accessibilité que la barrière WCAG à la compilation est conçue pour satisfaire.]
 
 *Dernière relecture en juillet 2026. Analyse d'origine fondée sur l'inspection du code de `static-site-generator` en v0.0.41 ; les sources sont citées, non reproduites. Les numéros de version et l'état des fonctionnalités évoluent rapidement : vérifiez dans le dépôt avant toute republication. Sous licence CC-BY-4.0.*
-

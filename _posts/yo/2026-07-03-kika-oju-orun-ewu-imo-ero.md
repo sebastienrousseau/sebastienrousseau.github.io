@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ojú-ọ̀run alátumọ̀ ti àwọn ìlà àmì tí ń pàdé — AI, àwọn ìròyìn roba, àti àwọn ọ̀nà owó tí a lè ṣètò tí ń yanjú lókè òjìji báńkì, tí ń mú wíwo ìbójútó ti ewu ìmọ̀-ẹ̀rọ tí ń yọjáde fún àwọn iṣẹ́ ìnáwó ní 2026 wá sí ọkàn"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Stalen aderen van een modern clearingcentrum bij dageraad — symbool voor ISO 20022 pain.001 en pacs.008 als het autonome zenuwstelsel dat programmeerbare liquiditeit transporteert over wereldwijde treasury, SWIFT MX en CBPR+-rails"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "แบนเนอร์เอกสารเชิงนโยบายสถาปัตยกรรมธนาคาร 2026 แสดงชั้นการเข้ารหัส ISO 20022 และการประสานแบบหลายรางที่หลอมรวมเป็นสแต็กที่ยืดหยุ่นเดียว"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

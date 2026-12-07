@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Các khối phát sáng liên kết với nhau tạo thành một chuỗi trên nền tối — các nút sổ cái và mạng lưới được kết nối, gợi lên bề mặt API chung, có thể đọc được bằng máy mà hạ tầng ngân hàng doanh nghiệp vẫn còn thiếu trong kỷ nguyên tác tử"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

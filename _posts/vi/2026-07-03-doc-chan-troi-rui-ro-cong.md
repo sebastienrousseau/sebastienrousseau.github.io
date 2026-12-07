@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Chân trời trừu tượng của các đường tín hiệu hội tụ — AI, phương tiện tổng hợp và các đường ray tiền lập trình được hòa tan phía trên một hình bóng ngân hàng, gợi lên một cuộc quét giám sát về rủi ro công nghệ mới nổi cho dịch vụ tài chính năm 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

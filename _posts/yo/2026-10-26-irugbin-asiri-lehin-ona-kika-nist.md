@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ohun elo cryptographic ati awọn ilana alakomeji ti n ṣe afihan awọn irugbin ọna-kika elliptic NIST ECDSA, awọn ipo lrand48 PRNG ati itupalẹ cryptographic AI."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

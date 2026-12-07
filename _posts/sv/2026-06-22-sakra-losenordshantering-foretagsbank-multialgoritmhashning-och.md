@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Närbild på en utvecklarterminal som rullar Rust-kompilatorns utdata — den synliga disciplinen i ett minnessäkert, granskningsbart kryptografiskt substrat under ett företagsbankens autentiseringsbestånd"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

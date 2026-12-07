@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Các động mạch thép của một trung tâm bù trừ hiện đại lúc bình minh — biểu trưng cho ISO 20022 pain.001 và pacs.008 như hệ thần kinh tự chủ vận chuyển thanh khoản lập trình được trên toàn bộ kho bạc toàn cầu, SWIFT MX và CBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

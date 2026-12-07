@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstrakter digitaler Sitzungssaal-Tisch, der sich in Quantengitter auflöst — visualisiert die strategische Governance, die für die Migration der Kernbankeninfrastruktur auf FIPS 203 und 204 erforderlich ist"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "২০২৬ সালের ক্লাউড নেটিভ ব্যাংকিং আর্কিটেকচার যেখানে Kubernetes, VM সহাবস্থান, DORA রেজিলিয়েন্স, সার্বভৌম ক্লাউড, অবজার্ভেবিলিটি এবং ব্যাংক প্ল্যাটফর্ম ইঞ্জিনিয়ারিং দেখানো হয়েছে"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

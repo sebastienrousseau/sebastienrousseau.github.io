@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstraktes Distributed-Ledger-Gitter, das sich zu einem zertifizierten Prüfrückgrat verdichtet — visualisiert den Übergang von rückblickenden entitätsbasierten Audits zu kontinuierlicher, kryptografisch überprüfbarer Blockchain-Assurance im Wholesale-Banking"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

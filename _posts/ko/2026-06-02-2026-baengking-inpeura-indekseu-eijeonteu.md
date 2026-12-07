@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "상호 연결된 시스템을 암시하는 Miguel Sousa의 에디토리얼 항공 구성 — 2026 뱅킹 인프라 인덱스의 이사회 대시보드 뷰를 위해 선택된 시각적 표현"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "चमकणारे एककेंद्री त्रिमितीय प्रकाशगोल: Cohn-Elkies स्फीअर-पॅकिंग लिनियर प्रोग्रामिंग सीमेचा अचूक अनंतस्पर्शी क्षय दर."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

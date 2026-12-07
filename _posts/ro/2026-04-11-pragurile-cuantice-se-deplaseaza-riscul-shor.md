@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagrama pragului de qubiți pentru algoritmul lui Shor. Placă de circuit pentru calcul cuantic cu modele de lumină albastră"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1598"
+banner_width: "2400"
 banner: "https://cloudcdn.pro/stocks/images/leo_visions-Q_y8ZzhQ2_s-unsplash.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

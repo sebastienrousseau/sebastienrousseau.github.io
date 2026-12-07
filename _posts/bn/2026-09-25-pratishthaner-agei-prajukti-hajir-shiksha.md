@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "সাদা খিলানযুক্ত স্থাপত্যের করিডর: প্রাতিষ্ঠানিক শাসন এবং উচ্চশিক্ষায় জেনারেটিভ AI নিয়ে MIT-র AI কমিটির সিদ্ধান্ত।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

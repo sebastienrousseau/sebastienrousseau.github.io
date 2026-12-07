@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Máy trạm nhà phát triển trong ánh sáng dịu — biểu trưng cho dotfiles có nhận thức AI, có khả năng tái tạo và bảo mật cho máy chủ MCP, ký SLSA, bí mật age/SOPS và tương đương đa shell"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

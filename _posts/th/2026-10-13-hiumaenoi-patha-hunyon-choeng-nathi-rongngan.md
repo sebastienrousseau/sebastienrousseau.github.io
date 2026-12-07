@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kenneth Cukier และ Sebastian Jonas ถกเถียงเรื่องหุ่นยนต์ฮิวแมนนอยด์กับหุ่นยนต์เชิงหน้าที่บนเวที Economist Enterprise Physical AI and Robotics Summit ในลอนดอน"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

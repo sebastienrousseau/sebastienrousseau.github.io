@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Şafak vaktinde modern bir takas merkezinin çelik damarları — ISO 20022 pain.001 ve pacs.008'i programlanabilir likiditeyi küresel hazine, SWIFT MX ve CBPR+ rayları boyunca taşıyan otonom sinir sistemi olarak simgeliyor"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

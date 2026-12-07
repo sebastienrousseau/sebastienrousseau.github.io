@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Dây cáp cầu treo thép dưới ánh sáng bão — biểu trưng cho các đường ray dự phòng dư thừa, phục hồi sau tấn công mạng và kho bạc an toàn lượng tử giúp một ngân hàng đầu tư và doanh nghiệp luôn vận hành theo DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

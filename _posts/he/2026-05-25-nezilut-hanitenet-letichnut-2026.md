@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "תרשים ארכיטקטורת נזילות הניתנת לתכנות המציג מערכות גזברות, חיזוי AI, פיקדונות מתורמזים, ערוצים בזמן אמת, סטייבלקוינס, חשבונות וירטואליים, FX וניידות בטחונות"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

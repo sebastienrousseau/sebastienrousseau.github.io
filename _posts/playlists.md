@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A record player sitting on top of a table"
-banner_height: "870"
-banner_width: "652"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

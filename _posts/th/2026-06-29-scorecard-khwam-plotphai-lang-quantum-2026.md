@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "โต๊ะห้องประชุมบอร์ดดิจิทัลเชิงนามธรรมที่สลายตัวเป็นโครงข่ายควอนตัม — สื่อถึงธรรมาภิบาลเชิงกลยุทธ์ที่จำเป็นในการย้ายโครงสร้างพื้นฐานธนาคารหลักไปสู่ FIPS 203 และ 204"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

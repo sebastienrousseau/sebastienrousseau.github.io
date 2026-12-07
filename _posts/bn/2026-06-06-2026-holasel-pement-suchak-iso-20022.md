@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "২০২৬-এ হোলসেল পেমেন্ট পরিবর্তনের একটি দৃশ্যমান নথি — ISO 20022, টোকেনাইজড আমানত, রিয়েল-টাইম রেল ও সীমান্ত-পার অ্যাটমিসিটি জুড়ে মেসেজিং মাইগ্রেশন প্রোগ্রামেবল সেটেলমেন্টের পথ ছেড়ে দিচ্ছে।"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

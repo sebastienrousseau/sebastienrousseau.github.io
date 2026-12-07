@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vizualizare abstractă a rețelelor neuronale și matricelor cuantice de atomi. Un computer negru format din particule rearanjate"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "4809"
+banner_width: "4809"
 banner: "https://cloudcdn.pro/stocks/images/harald-krichel-scarlett-johansson-8531.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

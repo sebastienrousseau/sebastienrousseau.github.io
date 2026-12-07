@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Câbles d'acier d'un pont suspendu sous une lumière d'orage — symbolisant les rails de repli redondants, la reprise cyber et la trésorerie quantum-safe qui maintiennent une banque de financement et d'investissement always-on sous DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

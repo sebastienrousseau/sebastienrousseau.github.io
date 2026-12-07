@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "חומרה קריפטוגרפית ודפוסים בינאריים הממחישים גרעיני עקומים אליפטיים של NIST ECDSA, מצבי מחולל פסאודו-אקראי lrand48 וקריפטואנליזה מבוססת בינה מלאכותית."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

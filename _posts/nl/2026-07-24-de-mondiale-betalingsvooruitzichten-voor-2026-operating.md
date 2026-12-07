@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Een luchtfoto van het financiële district van Londen, als weergave van het mondiale betalings-operating model van 2026 met agentische, onzichtbare, realtime stromen."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Hoewel elke organisatie het betaalecosysteem vanuit een eigen marktperspectief b
 | **HSBC Insights** | Multinationale ondernemingen | ERP-integraties (SAP/Oracle), realtime kaspositie | Treasury-as-a-Service, kaszichtbaarheid | Verzilver transactionele API-suites en bed realtime kasgrootboekrapportage aan de bron in. |
 | **The Payments Association** | Fintechs, betaalinstellingen | Stablecoins, tokenisatie, mondiale regelgeving | Gereguleerde digitale activa, beleidsnaleving | Bereid balansen voor op getokeniseerde deposito's en navigeer aansprakelijkheidsstructuren onder PSD3/PSR. |
 
-Deze perspectieven passen ook binnen een bredere publieke agenda. Onder de G20-routekaart voor het verbeteren van grensoverschrijdende betalingen heeft de Financial Stability Board een nieuwe uitvoeringsfase gestart die expliciet afhangt van nauwere publiek-private samenwerking om snellere, goedkopere en transparantere grensoverschrijdende stromen te leveren. De vier vooruitzichten van J.P. Morgan, Global Payments, HSBC en The Payments Association bakenen in feite de private operationele stack af die bovenop deze beleidsinfrastructuur zal draaien, en vertalen de G20-doelstellingen naar concrete beslissingen over liquiditeit, tokenisatie, data en fraudecontroles binnen banken. 
+Deze perspectieven passen ook binnen een bredere publieke agenda. Onder de G20-routekaart voor het verbeteren van grensoverschrijdende betalingen heeft de Financial Stability Board een nieuwe uitvoeringsfase gestart die expliciet afhangt van nauwere publiek-private samenwerking om snellere, goedkopere en transparantere grensoverschrijdende stromen te leveren. De vier vooruitzichten van J.P. Morgan, Global Payments, HSBC en The Payments Association bakenen in feite de private operationele stack af die bovenop deze beleidsinfrastructuur zal draaien, en vertalen de G20-doelstellingen naar concrete beslissingen over liquiditeit, tokenisatie, data en fraudecontroles binnen banken.
 
 Deze autoriteiten laten gezamenlijk zien dat succesvolle uitvoering door banken in de cyclus van 2026–2028 een geïntegreerde, multidisciplinaire aanpak vereist. Elk van de vier hieronder besproken pijlers vertegenwoordigt een allocatie van kapitaal, technologiebudget en risicobeheerfocus die de concurrentieverhoudingen in transactiebankieren voor het komende decennium zal bepalen.
 
 ## Pijler 1: Agentische handel en onzichtbare betalingen
 
-Agentische handel staat voor de overgang van door mensen aangestuurde, click-to-buy-checkoutstructuren naar autonome, modelgestuurde transactie-initiatie. Sectorprognoses suggereren dat autonome AI-agenten tegen 2030 in de orde van 3 tot 5 biljoen dollar aan jaarlijkse handel kunnen bemiddelen, wat neerkomt op een laag enkelcijferig aandeel van de mondiale betaalvolumes dat wordt afgewikkeld zonder dat een mens expliciet op de knop 'kopen' klikt. 
+Agentische handel staat voor de overgang van door mensen aangestuurde, click-to-buy-checkoutstructuren naar autonome, modelgestuurde transactie-initiatie. Sectorprognoses suggereren dat autonome AI-agenten tegen 2030 in de orde van 3 tot 5 biljoen dollar aan jaarlijkse handel kunnen bemiddelen, wat neerkomt op een laag enkelcijferig aandeel van de mondiale betaalvolumes dat wordt afgewikkeld zonder dat een mens expliciet op de knop 'kopen' klikt.
 
 Deze verschuiving creëert een diepe kloof in het retail- en commerciële ecosysteem. Terwijl een duidelijke meerderheid van de consumenten inmiddels vrijwel wrijvingsloze betalingen verwacht, heeft minder dan de helft van de handelaren one-click-checkout of via API toegankelijke productcatalogi volledig geprioriteerd in hun routekaarten. AI-agenten kunnen geen complexe, verouderde checkoutschermen met meerdere pagina's navigeren die voor menselijke ogen zijn ontworpen; zij vereisen schone, gestructureerde machine-to-machine-API-handshakes.
 
@@ -203,7 +203,7 @@ De snelheid van transactiebankieren in 2026 wordt aangedreven door de verschuivi
 
 ### De economische onderbouwing van realtime liquiditeit
 
-J.P. Morgan en HSBC benadrukken beide dat bedrijven met geavanceerde, realtime kas- en datamogelijkheden aanzienlijk vaker beter presteren dan hun sectorgenoten op het gebied van omzetgroei en kapitaalefficiëntie, grotendeels door vastgezette liquiditeit te verminderen en werkkapitaalcycli te optimaliseren. 
+J.P. Morgan en HSBC benadrukken beide dat bedrijven met geavanceerde, realtime kas- en datamogelijkheden aanzienlijk vaker beter presteren dan hun sectorgenoten op het gebied van omzetgroei en kapitaalefficiëntie, grotendeels door vastgezette liquiditeit te verminderen en werkkapitaalcycli te optimaliseren.
 
 Om deze waarde te vangen leveren banken **Treasury-as-a-Service-API-producten (TaaS)**, waarmee ERP-systemen (Enterprise Resource Planning) van bedrijven (zoals SAP en Oracle) rechtstreeks verbinding kunnen maken met het grootboek van de bank:
 
@@ -226,7 +226,7 @@ De realtime treasury kan niet binnen de grenzen van één valuta opereren. Om mo
 
 Tokenisatie is doorgegroeid van geïsoleerde blockchainpilots in proof-of-conceptfase naar opgeschaalde monetaire infrastructuur op bankniveau. De focus is verschoven van private stablecoins en speculatieve cryptoactiva naar **getokeniseerde commerciële bankdeposito's** en **wholesale digitale centralebankmunten (wCBDC's)** die draaien op programmeerbare, uniforme grootboeken.
 
-Het referentieraamwerk voor dit monetaire systeem van de volgende generatie is **Project Agorá**, een grote publiek-private samenwerking bijeengebracht door de **Bank for International Settlements (BIS)** en het Institute of International Finance (IIF), met zeven centrale banken en meer dan 40 private financiële instellingen. **Project Agorá**: Een internationaal project dat onderzoekt hoe getokeniseerde commerciële bankdeposito's naadloos kunnen worden geïntegreerd met getokeniseerde wholesale digitale centralebankmunten (wCBDC's) op een gedeeld, programmeerbaar, uniform grootboek om grensoverschrijdende afwikkelingswrijving weg te nemen, nalevingscontroles te coördineren en 24/7 atomaire transactiefinaliteit voor grensoverschrijdende betalingen mogelijk te maken. 
+Het referentieraamwerk voor dit monetaire systeem van de volgende generatie is **Project Agorá**, een grote publiek-private samenwerking bijeengebracht door de **Bank for International Settlements (BIS)** en het Institute of International Finance (IIF), met zeven centrale banken en meer dan 40 private financiële instellingen. **Project Agorá**: Een internationaal project dat onderzoekt hoe getokeniseerde commerciële bankdeposito's naadloos kunnen worden geïntegreerd met getokeniseerde wholesale digitale centralebankmunten (wCBDC's) op een gedeeld, programmeerbaar, uniform grootboek om grensoverschrijdende afwikkelingswrijving weg te nemen, nalevingscontroles te coördineren en 24/7 atomaire transactiefinaliteit voor grensoverschrijdende betalingen mogelijk te maken.
 
 ### Het tokenisatietraject in vijf stappen
 
@@ -257,7 +257,7 @@ In plaats van rechtstreeks te concurreren op retailrails zetten transactiebanken
 
 ## Pijler 4: Gestructureerde data en fraudebestrijding
 
-Infrastructuurnaleving in 2026 wordt gedomineerd door de **overgang naar gestructureerde adressen op 14 november 2026** die is vastgelegd onder **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 overgang naar gestructureerde adressen**: Vanaf 14 november 2026 stoppen de SWIFT-betaalnetwerken CBPR+ en SEPA officieel met het accepteren van volledig ongestructureerde, vrije-tekst-postadresblokken (\<AdrLine\>) in betaalberichten. Elk grensoverschrijdend of binnenlands betaalbericht met een ongestructureerd adres waar gestructureerde elementen worden verwacht, wordt onmiddellijk vertraagd of afgewezen door het netwerk. 
+Infrastructuurnaleving in 2026 wordt gedomineerd door de **overgang naar gestructureerde adressen op 14 november 2026** die is vastgelegd onder **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 overgang naar gestructureerde adressen**: Vanaf 14 november 2026 stoppen de SWIFT-betaalnetwerken CBPR+ en SEPA officieel met het accepteren van volledig ongestructureerde, vrije-tekst-postadresblokken (\<AdrLine\>) in betaalberichten. Elk grensoverschrijdend of binnenlands betaalbericht met een ongestructureerd adres waar gestructureerde elementen worden verwacht, wordt onmiddellijk vertraagd of afgewezen door het netwerk.
 
 De meeste financiële instellingen kennen de datum, maar velen hebben deze slechts behandeld als een oppervlakkige mappingexercitie op interfaceniveau. In werkelijkheid is het mandaat voor gestructureerde adressen een diepgaande uitdaging op het gebied van datakwaliteit en datagovernance. Om catastrofale afwijzingspercentages te vermijden, moeten betaaloperaties worden gereorganiseerd onder een duidelijk, cross-functioneel datagovernanceraamwerk:
 
@@ -275,7 +275,7 @@ Hoewel vaak neergezet als een nalevingskost, zijn hoogwaardige ISO 20022-betaalg
 
 ### Een gelaagd AI-fraudebestrijdingsmodel
 
-Naarmate transactiesnelheden versnellen naar realtime, zijn fraudetechnieken in complexiteit toegenomen. Recent onderzoek geeft aan dat **deepfakes inmiddels goed zijn voor ongeveer 40% van de biometrische fraudepogingen, waarbij synthetische media steeds vaker worden ingezet om spraak- en gezichtsherkenningscontroles bij onboarding en betaalstromen te omzeilen**. 
+Naarmate transactiesnelheden versnellen naar realtime, zijn fraudetechnieken in complexiteit toegenomen. Recent onderzoek geeft aan dat **deepfakes inmiddels goed zijn voor ongeveer 40% van de biometrische fraudepogingen, waarbij synthetische media steeds vaker worden ingezet om spraak- en gezichtsherkenningscontroles bij onboarding en betaalstromen te omzeilen**.
 
 Om zich te verdedigen tegen altijd actieve fraudevectoren met hoge snelheid moeten transactiebanken een **drielaags AI-fraudebestrijdingsmodel** inzetten:
 
@@ -283,7 +283,7 @@ Om zich te verdedigen tegen altijd actieve fraudevectoren met hoge snelheid moet
 2. **Gedragslaag**: Het monitoren van continue gedragsbiometrie, zoals het tempo van sessienavigatie, typeritmes en apparaatoriëntatie, om geautomatiseerde botuitvoering of pogingen tot sessiekaping te detecteren.  
 3. **Transactielaag**: Het benutten van de sterk gestructureerde velden van ISO 20022-berichten om realtime machine-learning-risico-engines te voeden, waarbij transactiemetadata worden gekruist met gedeelde, netwerkbrede consortium-intelligence om verdachte transacties binnen milliseconden na initiatie te identificeren.
 
-Om aan de verwachtingen van toezichthouders te voldoen, moeten deze AI-modellen op transactielaag strikte **verklaarbaarheidsparameters** bevatten en opereren onder een specifiek **Model Risk Management-programma (MRM)**. Toezichthouders verwachten dat banken de specifieke datapunten en algoritmische logica kunnen uitleggen die een geautomatiseerde betaalblokkade of een fraudegerelateerde melding hebben uitgelokt, in lijn met toezichthoudende verwachtingen zoals **US Federal Reserve SR 11-7** en de **PRA SS1/23**-principes voor modelrisicobeheer voor banken van de Bank of England. 
+Om aan de verwachtingen van toezichthouders te voldoen, moeten deze AI-modellen op transactielaag strikte **verklaarbaarheidsparameters** bevatten en opereren onder een specifiek **Model Risk Management-programma (MRM)**. Toezichthouders verwachten dat banken de specifieke datapunten en algoritmische logica kunnen uitleggen die een geautomatiseerde betaalblokkade of een fraudegerelateerde melding hebben uitgelokt, in lijn met toezichthoudende verwachtingen zoals **US Federal Reserve SR 11-7** en de **PRA SS1/23**-principes voor modelrisicobeheer voor banken van de Bank of England.
 
 ## Bestuursagenda 2026–2028 voor mondiale betalingen
 

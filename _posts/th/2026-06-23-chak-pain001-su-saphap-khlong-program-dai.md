@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "หลอดเลือดเหล็กกล้าของศูนย์เคลียริงสมัยใหม่ในยามรุ่งสาง — สื่อถึง ISO 20022 pain.001 และ pacs.008 ในฐานะระบบประสาทอัตโนมัติที่นำพาสภาพคล่องโปรแกรมได้ ข้ามคลังเงินทั่วโลก SWIFT MX และราง CBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

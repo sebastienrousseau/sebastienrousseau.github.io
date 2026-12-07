@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ocelové tepny moderního zúčtovacího centra za úsvitu — symbolizují ISO 20022 pain.001 a pacs.008 jako autonomní nervovou soustavu nesoucí programovatelnou likviditu napříč globálním treasury, SWIFT MX a CBPR+ trasami"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

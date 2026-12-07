@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Isang aerial view ng financial district ng London, na kumakatawan sa 2026 global payments operating model ng agentic, invisible, real-time na mga daloy."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Bagama't nilalapitan ng bawat organisasyon ang payments ecosystem mula sa natata
 | **HSBC Insights** | Mga multinational na korporasyon | ERP Integrations (SAP/Oracle), Real-Time Cash | Treasury-as-a-Service, Cash Visibility | Pagkakitaan ang mga transactional API suite at i-embed ang real-time cash ledger reporting sa pinagmulan. |
 | **The Payments Association** | Mga fintech, Payment Institution | Stablecoins, Tokenisation, Global Regulation | Regulated Digital Assets, Policy Compliance | Ihanda ang mga balance sheet para sa tokenised deposits at i-navigate ang mga liability structure ng PSD3/PSR. |
 
-Ang mga pananaw na ito ay nakalugar din sa loob ng isang mas malawak na public-sector na agenda. Sa ilalim ng G20 Roadmap for Enhancing Cross-Border Payments, naglunsad ang Financial Stability Board ng isang bagong yugto ng implementasyon na tahasang umaasa sa mas malapit na public-private na kolaborasyon upang maghatid ng mas mabilis, mas mura at mas transparent na cross-border na mga daloy. Ang apat na outlook mula sa J.P. Morgan, Global Payments, HSBC at The Payments Association ay epektibong tumutukoy sa private-sector operating stack na tatakbo sa ibabaw ng policy infrastructure na ito, na isinasalin ang mga layunin ng G20 tungo sa mga konkretong desisyon sa liquidity, tokenisation, data at mga kontrol sa pandaraya sa loob ng mga bangko. 
+Ang mga pananaw na ito ay nakalugar din sa loob ng isang mas malawak na public-sector na agenda. Sa ilalim ng G20 Roadmap for Enhancing Cross-Border Payments, naglunsad ang Financial Stability Board ng isang bagong yugto ng implementasyon na tahasang umaasa sa mas malapit na public-private na kolaborasyon upang maghatid ng mas mabilis, mas mura at mas transparent na cross-border na mga daloy. Ang apat na outlook mula sa J.P. Morgan, Global Payments, HSBC at The Payments Association ay epektibong tumutukoy sa private-sector operating stack na tatakbo sa ibabaw ng policy infrastructure na ito, na isinasalin ang mga layunin ng G20 tungo sa mga konkretong desisyon sa liquidity, tokenisation, data at mga kontrol sa pandaraya sa loob ng mga bangko.
 
 Magkakasamang ipinapakita ng mga awtoridad na ito na ang matagumpay na execution ng bangko sa siklo ng 2026–2028 ay nangangailangan ng isang integrated, multi-disciplinary na pamamaraan. Ang bawat isa sa apat na haligi na tinatalakay sa ibaba ay kumakatawan sa isang alokasyon ng kapital, badyet sa teknolohiya, at pokus ng risk-management na tutukoy sa competitive landscape ng transaction banking para sa susunod na dekada.
 
 ## Haligi 1: Agentic Commerce at Invisible Payments
 
-Ang agentic commerce ay kumakatawan sa transisyon mula sa human-driven, click-to-buy na mga digital checkout structure patungo sa autonomous, model-driven na pagsisimula ng transaksyon. Iminumungkahi ng mga forecast ng industriya na maaaring mamagitan ang mga autonomous AI agent sa humigit-kumulang $3–$5 trilyon sa taunang commerce pagsapit ng 2030, na nagpapahiwatig ng low-single-digit na bahagi ng global payment volumes na naisagawa nang walang taong tahasang pumipindot sa 'buy' na button. 
+Ang agentic commerce ay kumakatawan sa transisyon mula sa human-driven, click-to-buy na mga digital checkout structure patungo sa autonomous, model-driven na pagsisimula ng transaksyon. Iminumungkahi ng mga forecast ng industriya na maaaring mamagitan ang mga autonomous AI agent sa humigit-kumulang $3–$5 trilyon sa taunang commerce pagsapit ng 2030, na nagpapahiwatig ng low-single-digit na bahagi ng global payment volumes na naisagawa nang walang taong tahasang pumipindot sa 'buy' na button.
 
 Ang paglipat na ito ay lumilikha ng isang malalim na puwang sa retail at commercial na ekosistema. Bagama't inaasahan na ng malinaw na mayorya ng mga consumer ang halos frictionless na pagbabayad, wala pang kalahati ng mga merchant ang ganap na inuna ang one-click checkout o API-accessible na product catalogue sa kanilang mga roadmap. Hindi kayang i-navigate ng mga AI agent ang kumplikado, legacy, multi-page na mga checkout screen na idinisenyo para sa mata ng tao; nangangailangan sila ng malinis, structured, machine-to-machine na API handshake.
 
@@ -203,7 +203,7 @@ Ang velocity ng transaction banking sa 2026 ay pinapagana ng paglipat mula sa le
 
 ### Ang Pang-ekonomiyang Katwiran para sa Real-Time na Liquidity
 
-Parehong binibigyang-diin ng J.P. Morgan at HSBC na ang mga korporasyong may advanced, real-time na cash at data capability ay malaki ang posibilidad na mahigitan ang mga kapantay sa paglago ng kita at capital efficiency, higit sa lahat sa pamamagitan ng pagbabawas ng trapped liquidity at pag-optimize ng mga working-capital cycle. 
+Parehong binibigyang-diin ng J.P. Morgan at HSBC na ang mga korporasyong may advanced, real-time na cash at data capability ay malaki ang posibilidad na mahigitan ang mga kapantay sa paglago ng kita at capital efficiency, higit sa lahat sa pamamagitan ng pagbabawas ng trapped liquidity at pag-optimize ng mga working-capital cycle.
 
 Upang makuha ang halagang ito, naghahatid ang mga bangko ng **Treasury-as-a-Service (TaaS) API products**, na nagbibigay-daan sa mga corporate Enterprise Resource Planning (ERP) system (tulad ng SAP at Oracle) na kumonekta nang direkta sa ledger ng bangko:
 
@@ -226,7 +226,7 @@ Hindi maaaring gumana ang real-time treasury sa loob ng iisang currency boundary
 
 Umabot na ang tokenisation mula sa nakahiwalay, proof-of-concept na mga blockchain pilot patungo sa scaled, bank-grade na monetary infrastructure. Lumipat ang pokus mula sa mga pribadong stablecoin at speculative na cryptoasset patungo sa **tokenised commercial bank deposits** at **wholesale Central Bank Digital Currencies (wCBDCs)** na gumagana sa programmable, unified ledgers.
 
-Ang reference framework para sa next-generation monetary system na ito ay ang **Project Agorá**, isang malaking public-private na kolaborasyong pinangunahan ng **Bank for International Settlements (BIS)** at ng Institute of International Finance (IIF), na kinabibilangan ng pitong central bank at mahigit 40 pribadong institusyong pampinansyal. **Project Agorá**: Isang internasyonal na proyektong nag-iimbestiga kung paano maaaring walang-butas na maisama ang tokenised commercial bank deposits sa tokenised wholesale Central Bank Digital Currencies (wCBDCs) sa isang shared, programmable, unified ledger upang alisin ang friction sa cross-border settlement, i-coordinate ang mga compliance check, at paganahin ang 24/7 atomic transaction finality para sa mga cross-border na pagbabayad. 
+Ang reference framework para sa next-generation monetary system na ito ay ang **Project Agorá**, isang malaking public-private na kolaborasyong pinangunahan ng **Bank for International Settlements (BIS)** at ng Institute of International Finance (IIF), na kinabibilangan ng pitong central bank at mahigit 40 pribadong institusyong pampinansyal. **Project Agorá**: Isang internasyonal na proyektong nag-iimbestiga kung paano maaaring walang-butas na maisama ang tokenised commercial bank deposits sa tokenised wholesale Central Bank Digital Currencies (wCBDCs) sa isang shared, programmable, unified ledger upang alisin ang friction sa cross-border settlement, i-coordinate ang mga compliance check, at paganahin ang 24/7 atomic transaction finality para sa mga cross-border na pagbabayad.
 
 ### Ang Limang-Hakbang na Paglalakbay sa Tokenisation
 
@@ -257,7 +257,7 @@ Sa halip na direktang makipagkompetensya sa retail rails, nagtatatag ang mga tra
 
 ## Haligi 4: Structured Data at Fraud Defense
 
-Ang infrastructure compliance sa 2026 ay pinangingibabawan ng **Nobyembre 14, 2026 structured address cut-over** na itinatag sa ilalim ng **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 structured address cut-over**: Mula Nobyembre 14, 2026, opisyal nang ititigil ng mga SWIFT CBPR+ at SEPA payment network ang pagtanggap ng ganap na unstructured, free-text na postal address block (\<AdrLine\>) sa mga payment message. Anumang cross-border o domestic na payment message na may dalang unstructured address kung saan inaasahan ang mga structured element ay agad na maaantala o tatanggihan ng network. 
+Ang infrastructure compliance sa 2026 ay pinangingibabawan ng **Nobyembre 14, 2026 structured address cut-over** na itinatag sa ilalim ng **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 structured address cut-over**: Mula Nobyembre 14, 2026, opisyal nang ititigil ng mga SWIFT CBPR+ at SEPA payment network ang pagtanggap ng ganap na unstructured, free-text na postal address block (\<AdrLine\>) sa mga payment message. Anumang cross-border o domestic na payment message na may dalang unstructured address kung saan inaasahan ang mga structured element ay agad na maaantala o tatanggihan ng network.
 
 Kinikilala ng karamihan sa mga institusyong pampinansyal ang petsa, ngunit itinuring ito ng marami bilang isang mababaw na mapping exercise lamang sa antas ng interface. Sa katunayan, ang structured address mandate ay isang malalim na hamon sa data-quality at data-governance. Upang maiwasan ang mapaminsalang reject rate, dapat muling ayusin ang mga payment operation sa ilalim ng isang malinaw, cross-functional na data-governance framework:
 
@@ -275,7 +275,7 @@ Bagama't madalas na inilalarawan bilang isang gastos sa compliance, ang mataas n
 
 ### Isang Layered na AI Fraud Defense Model
 
-Habang bumibilis ang bilis ng transaksyon tungo sa real-time, lumaki ang pagiging kumplikado ng mga teknik sa pandaraya. Ipinapahiwatig ng kamakailang pananaliksik na **ang mga deepfake ngayon ay bumubuo ng humigit-kumulang 40% ng mga biometric fraud attempt, kung saan ang synthetic media ay lalong ginagamit upang talunin ang mga voice at facial-recognition control sa onboarding at payment flow**. 
+Habang bumibilis ang bilis ng transaksyon tungo sa real-time, lumaki ang pagiging kumplikado ng mga teknik sa pandaraya. Ipinapahiwatig ng kamakailang pananaliksik na **ang mga deepfake ngayon ay bumubuo ng humigit-kumulang 40% ng mga biometric fraud attempt, kung saan ang synthetic media ay lalong ginagamit upang talunin ang mga voice at facial-recognition control sa onboarding at payment flow**.
 
 Upang ipagtanggol laban sa always-on, high-velocity na fraud vector, dapat mag-deploy ang mga transaction bank ng isang **Three-Layer AI Fraud Defense Model**:
 
@@ -283,7 +283,7 @@ Upang ipagtanggol laban sa always-on, high-velocity na fraud vector, dapat mag-d
 2. **Behavioral Layer**: Ang pagsubaybay sa tuloy-tuloy na behavioural biometrics, tulad ng session navigation pacing, typing cadence, at device orientation, upang matukoy ang automated bot execution o mga session-hijack attempt.  
 3. **Transaction Layer**: Ang paggamit ng lubos na structured na mga field ng ISO 20022 na mensahe upang pakainin ang real-time, machine-learning na risk engine, na nag-cross-reference ng transaction metadata sa shared, network-level na consortium intelligence upang matukoy ang mga kahina-hinalang transaksyon sa loob ng ilang millisecond mula sa pagsisimula.
 
-Upang matugunan ang mga supervisoryong inaasahan, dapat isama ng mga transaction-layer na AI model na ito ang mahigpit na **explainability parameters** at gumana sa ilalim ng isang nakalaang **Model Risk Management (MRM)** program. Inaasahan ng mga regulator na kayang ipaliwanag ng mga bangko ang mga tiyak na data point at algorithmic logic na nagpasimula ng isang automated payment block o isang fraud-related na alerto, alinsunod sa mga supervisoryong inaasahan tulad ng **US Federal Reserve SR 11-7** at ng Model Risk Management principles for banks ng **PRA SS1/23** ng Bank of England. 
+Upang matugunan ang mga supervisoryong inaasahan, dapat isama ng mga transaction-layer na AI model na ito ang mahigpit na **explainability parameters** at gumana sa ilalim ng isang nakalaang **Model Risk Management (MRM)** program. Inaasahan ng mga regulator na kayang ipaliwanag ng mga bangko ang mga tiyak na data point at algorithmic logic na nagpasimula ng isang automated payment block o isang fraud-related na alerto, alinsunod sa mga supervisoryong inaasahan tulad ng **US Federal Reserve SR 11-7** at ng Model Risk Management principles for banks ng **PRA SS1/23** ng Bank of England.
 
 ## 2026–2028 Boardroom Agenda para sa Global Payments
 

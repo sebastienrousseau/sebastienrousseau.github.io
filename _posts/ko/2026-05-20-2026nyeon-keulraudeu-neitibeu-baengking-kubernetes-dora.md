@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kubernetes, VM 공존, DORA 복원력, 소버린 클라우드, 관찰 가능성, 은행 플랫폼 엔지니어링을 보여주는 2026년 클라우드 네이티브 뱅킹 아키텍처"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

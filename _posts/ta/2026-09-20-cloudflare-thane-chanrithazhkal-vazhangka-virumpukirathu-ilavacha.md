@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "நீல ஒளியில் ஒளிரும் ஒளியிழை வலையமைப்பு இழைகள்: Cloudflare Bootstrap CA, Let's Encrypt, WebPKI ஆகியவற்றில் சான்றிதழ் அதிகார அமைப்புகளின் குவிப்பு."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

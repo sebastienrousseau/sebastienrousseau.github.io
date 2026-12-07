@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kenneth Cukier àti Sebastian Jonas ń jiyàn lórí róbọ́ọ̀tì bí ènìyàn àti róbọ́ọ̀tì ti iṣẹ́ lórí pèpéle níbi Economist Enterprise Physical AI and Robotics Summit ní London"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

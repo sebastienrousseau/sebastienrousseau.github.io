@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "収束するシグナル線の抽象的な地平——AI、合成メディア、プログラマブル・マネーのレールが銀行のシルエットの上で解像し、2026年の金融サービスにおける新興技術リスクの監督的スキャンを喚起する"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

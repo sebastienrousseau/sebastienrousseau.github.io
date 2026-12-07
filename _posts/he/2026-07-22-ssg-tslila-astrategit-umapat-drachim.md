@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "רקע טכני מופשט המייצג את מפת הדרכים הארכיטקטונית של מחולל אתרים סטטיים ברמת ארגון."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 - [האיחוד האירופי, *הנחיה (EU) 2019/882 (חוק הנגישות האירופי)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — חוק הנגישות האירופי") ⧉. [חובת הנגישות ששער ה־WCAG בזמן בנייה נועד לספק.]
 
 *נבדק לאחרונה ביולי 2026. הניתוח המקורי מבוסס על בדיקת בסיס הקוד של `static-site-generator` בגרסה 0.0.41; המקורות מצוטטים, לא משוכפלים. מספרי גרסה וסטטוס תכונות משתנים במהירות, יש לאמת מול המאגר לפני פרסום חוזר. מורשה תחת CC-BY-4.0.*
-
