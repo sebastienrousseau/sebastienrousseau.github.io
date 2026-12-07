@@ -156,7 +156,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "feec851cbf60c4d35faf07b4c75f228ecb44897c"
+      THEME_SHA: "cee0f05e08769b78c86980288eb82d49be1546ed"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -1040,4 +1040,3 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: "4.168.0"
           command: deploy -c workers/site/wrangler.jsonc
-
