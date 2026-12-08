@@ -14,6 +14,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **Signing key for the CachyOS workstation** (`KEYS.asc`): commits and tags signed there (`SHA256:6ikFVl77+EMgfPWWJIlHX5RFh3JMONgPABu/dT6nir8`, rousseau-cachyos-geekom-a9) now verify against `KEYS.asc`; the file lists its fingerprint beside the original key's.
+
 - **Dependencies (Dependabot #576 and #577)**: the devcontainer's Node feature moves to major version 2 (still Node 22). In `labs/hsh-demo`, sha2 0.11 and argon2 0.6; argon2 0.6 removed `SaltString` and the two-argument `hash_password`, so `argon2id_phc` now lets argon2 make the salt from `getrandom` 0.4, which reaches the browser's `crypto.getRandomValues` through its `wasm_js` feature. `rand_core` and getrandom 0.2 are gone. New tests check the SHA-256 and BLAKE3 vectors and that each Argon2id hash is salted and verifies.
 
 - **lang-router reads the site from the site Worker** (`workers/wrangler.toml` `[[services]]`): lang-router has a `SITE` service binding to `sebastienrousseau-site` and reads every page and asset from it instead of the GitHub Pages origin. Deployed with `wrangler deploy` on 4 December (version `5754f4ed`), replacing the dashboard paste of 26 November; pages, the locale not-found pages and the renamed-URL 301s answer as before. Cut-over and rollback steps are in `workers/site/README.md`.
