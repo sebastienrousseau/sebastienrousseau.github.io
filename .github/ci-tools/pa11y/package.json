@@ -11,6 +11,9 @@
     "brace-expansion": "^5.0.12",
     "ip-address": "^10.7.2",
     "js-yaml": "^4.3.2",
+    "pa11y-ci": {
+      "globby": "11.1.0"
+    },
     "undici": "^6.29.1",
     "ws": "^8.23.0",
     "zod": "^4.6.6"
