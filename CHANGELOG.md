@@ -22,6 +22,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **Theme pinned at ssg-themes cee0f05** (`THEME_SHA` in `ci.yml`, `_layouts/` from `make theme-sync`): the home hero clock is hidden on phones, where it held Largest Contentful Paint at 2.7 s and is now never fetched, and the story hero image carries `width`/`height` from `banner_width`/`banner_height`, so those must be pixels (see Fixed).
 
+- **Dependencies (Dependabot #584, #585 and #586)**: cyclonedx-bom 9.0.2 and google-auth 2.63.3 in `requirements-dev.txt` and `requirements-dev.lock`; actions/setup-node 7.2.0 in every workflow; sha2 0.11.3 and blake3 1.8.9 in `labs/hsh-demo`.
+
+- **No glob 7 in the CI tools** (`.github/ci-tools/lighthouse`, `.github/ci-tools/pa11y`): npm audit flagged GHSA-c6wh-w8c3-cv3g (glob 7 through `@lhci/cli`'s chrome-launcher 0.13 and rimraf 3, and through pa11y-ci's globby 6). Overrides move `@lhci/cli` to chrome-launcher 1.2.3 and pa11y-ci to globby 11.1.0, and both trees audit clean.
+
 ### Fixed
 
 - **Banner and image sizes are the images' own pixels**: 259 pages set `banner_width`/`banner_height` (and 49 of them `image_width`/`image_height`) to `100vw`/`100vh` or left them empty, which reached `og:image:width` as `100vw`. Another 1,731 carried pixel sizes of a different image, mostly `1425x571` or `1920x1280` on banners of about `2584x1597`, so social cards and the hero's reserved box had the wrong aspect ratio. Each now holds the size read from the banner file's own header.
