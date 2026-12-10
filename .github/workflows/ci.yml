@@ -240,15 +240,6 @@ jobs:
         # Regenerate with scripts/security/lock-deps.sh.
         run: pip install --quiet --require-hashes -r requirements-dev.lock
 
-      - name: Unit tests + coverage gate (postbuild_lib 100 %)
-        # Single pre-build pytest run with the postbuild_lib coverage gate.
-        # build_translations is gated post-build below: its smoke suites are
-        # SKIP_IF_NO_BUILD-guarded, so a pre-build run can only reach ~92 %.
-        run: |
-          pytest tests/unit/ -ra \
-            --cov=scripts/postbuild/postbuild_lib \
-            --cov-fail-under=100
-
       - name: Build site
         run: ./build.sh
 
@@ -260,23 +251,27 @@ jobs:
         # coverage. On failure, commit the map ./build.sh wrote.
         run: python3 scripts/seo_and_audit/check_redirect_map.py
 
-      - name: Post-build smoke tests + combined coverage gate (100 %)
-        # The smoke suites are guarded by SKIP_IF_NO_BUILD and silently skip
-        # in the pre-build pytest run. Re-run all of tests/unit/ now that
-        # public/ exists so the build-dependent assertions execute, and gate
-        # postbuild_lib + build_translations at 100 % combined coverage —
-        # build_translations only reaches 100 % with the smoke suites live.
+      - name: Unit tests + post-build smoke tests (one run, coverage of scripts/)
+        # The only pytest run in this job. It runs after the build so the
+        # SKIP_IF_NO_BUILD smoke suites execute; a pre-build run skipped them
+        # and was a strict subset of this one. Coverage of all of scripts/ is
+        # recorded once and both gates below read it, where three full runs
+        # (pre-build, post-build, whole tree) took about 20 minutes each.
         # Runs before the link / JSON-LD audits because the translations
         # smoke re-renders locale pages and re-stamps CSP hashes (idempotent
         # on a clean tree).
+        run: pytest tests/unit/ -ra --cov=scripts --cov-report=
+
+      - name: Coverage gate (postbuild_lib + build_translations 100 %)
+        # Holds the two packages perfect. build_translations only reaches
+        # 100 % with the smoke suites live, which is why the run is post-build.
         run: |
-          pytest tests/unit/ -ra \
-            --cov=scripts/postbuild/postbuild_lib \
-            --cov=scripts/generators/build_translations \
-            --cov-fail-under=100
+          coverage report \
+            --include='scripts/postbuild/postbuild_lib/*,scripts/generators/build_translations/*' \
+            --fail-under=100
 
       - name: Whole-tree coverage ratchet (scripts/ >= 94 %)
-        # Deliberately AFTER the build. A pre-build run skips every
+        # Measured on the post-build run above. A pre-build run skips every
         # SKIP_IF_NO_BUILD smoke test — 70 of them — so it measured 74 % while
         # the real figure with the build present is 88 %. Gating the pre-build
         # number would have ratcheted the weaker signal and let post-build
@@ -293,10 +288,7 @@ jobs:
         # statements are mostly network and subprocess orchestration, and the
         # last few points would cost more in fixture machinery than they
         # return in caught defects.
-        run: |
-          pytest tests/unit/ -q \
-            --cov=scripts \
-            --cov-fail-under=94
+        run: coverage report --fail-under=94
 
       - name: Internal-link audit
         run: python3 scripts/seo_and_audit/audit_links.py --base-dir public --strict-internal
