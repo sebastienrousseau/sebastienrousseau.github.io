@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramă comparativă care prezintă stablecoinuri, depozite tokenizate, banii de bancă comercială, activele de rezervă, portofelele, decontarea, lichiditatea și bilanțurile bancare"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/pixabay-210547-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

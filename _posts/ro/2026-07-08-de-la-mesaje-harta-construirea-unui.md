@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blocuri luminoase interconectate formând un lanț peste un câmp întunecat — mesaje ISO 20022 armonizate care se transformă într-o rețea conectată, evocând harta globală lipsă care transformă datele structurate de plată într-un standard corporativ utilizabil"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

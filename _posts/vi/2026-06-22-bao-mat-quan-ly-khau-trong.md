@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cận cảnh terminal của lập trình viên cuộn đầu ra trình biên dịch Rust — kỷ luật hữu hình của một nền tảng mật mã an toàn bộ nhớ, có thể kiểm toán, bên dưới một điền sản xác thực ngân hàng doanh nghiệp"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

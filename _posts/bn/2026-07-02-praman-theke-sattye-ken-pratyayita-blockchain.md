@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "একটি বিমূর্ত বিতরণকৃত খতিয়ান জালি যা একটি প্রত্যয়িত নিরীক্ষা মেরুদণ্ডে স্ফটিকীভূত হচ্ছে — পাইকারি ব্যাংকিংয়ের জন্য সত্তা-ভিত্তিক পশ্চাদমুখী নিরীক্ষা থেকে অবিচ্ছিন্ন, ক্রিপ্টোগ্রাফিকভাবে যাচাইযোগ্য ব্লকচেইন নিশ্চয়তায় উত্তরণ দৃশ্যায়িত করছে"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

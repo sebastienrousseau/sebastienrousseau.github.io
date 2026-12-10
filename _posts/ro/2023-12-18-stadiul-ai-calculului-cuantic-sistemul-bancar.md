@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Starea AI și a Quantum Computing în Banking: O Revizuire din 2023"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

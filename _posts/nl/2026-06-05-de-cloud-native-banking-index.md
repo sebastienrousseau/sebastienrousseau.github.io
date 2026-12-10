@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Printplaatpatroon dat overgaat in een stedelijke skyline — het visuele register voor cloud-native banking: platform engineering-primitieven verweven in het operationele weefsel van de bank."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

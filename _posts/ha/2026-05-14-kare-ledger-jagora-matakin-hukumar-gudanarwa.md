@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram na hanyar ƙaura ta post-quantum cryptography — kayan aikin bankin kamfanoni na canza daga RSA zuwa ML-KEM da ML-DSA"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

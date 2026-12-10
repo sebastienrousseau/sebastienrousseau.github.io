@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Red abstracta de registro distribuido que se cristaliza en una columna vertebral de auditoría certificada — ilustrando el paso de las auditorías retrospectivas por entidad a un aseguramiento de cadena de bloques continuo y verificable criptográficamente para la banca mayorista"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Prisma de vidrio óptico que refracta luz láser: espectroscopia de reloj nuclear de torio-229 en cristal de fluoruro de calcio en Viena y Pekín."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Toàn cảnh trên cao khu tài chính toàn cầu lúc bình minh — biểu trưng cho bình minh hậu lượng tử của ngân hàng doanh nghiệp và đầu tư và quá trình chuyển dịch từ KyberLib sang stack thanh toán chống lượng tử quy mô toàn doanh nghiệp"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

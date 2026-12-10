@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Artere de oțel ale unui centru modern de compensare în zori — simbolizând ISO 20022 pain.001 și pacs.008 ca sistem nervos autonom care transportă lichiditatea programabilă în trezoreria globală, SWIFT MX și CBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

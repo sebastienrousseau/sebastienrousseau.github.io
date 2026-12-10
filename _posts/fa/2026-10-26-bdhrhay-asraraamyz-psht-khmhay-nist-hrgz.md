@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "سخت‌افزار رمزنگاری و الگوهای دودویی که بذرهای خم بیضوی NIST ECDSA، وضعیت‌های مولد شبه‌تصادفی lrand48 و رمزگشایی به کمک هوش مصنوعی را نشان می‌دهند."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

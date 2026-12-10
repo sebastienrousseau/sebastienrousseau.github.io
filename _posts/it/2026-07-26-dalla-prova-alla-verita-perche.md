@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Una costellazione di punti di luce interconnessi, che rappresenta le blockchain certificate come substrato della fiducia bancaria verificabile."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

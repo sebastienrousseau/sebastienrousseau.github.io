@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026'daki toptan ödeme kayması için görsel kütük: mesajlaşma göçü; ISO 20022, tokenleştirilmiş mevduat, gerçek zamanlı raylar ve sınır ötesi atomiklik genelinde yerini programlanabilir mutabakata bırakıyor."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

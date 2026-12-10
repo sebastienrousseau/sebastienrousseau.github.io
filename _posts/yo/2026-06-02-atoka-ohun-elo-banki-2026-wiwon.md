@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àpèjúwe òkè-òfurufú ìtumọ̀-ìròyìn látọwọ́ Miguel Sousa tó ń fi àwọn ètò onírúurú tó ń tipa ara wọn hàn — ìfojúsùn fún òye ojú-pẹpẹ tó ga jùlọ ti Atọ́ka Ohun Èlò Báńkì 2026"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

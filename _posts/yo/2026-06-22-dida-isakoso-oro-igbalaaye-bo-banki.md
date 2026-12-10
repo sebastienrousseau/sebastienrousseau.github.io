@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ìfojúsùn-súnmọ́ terminal olùdàgbà tó ń yí àbájáde compiler Rust — ìbáwí àfojúrí ti ìpilẹ̀ cryptographic aláìléwu ní ìrántí, tó ṣeé yẹ̀wò, lábẹ́ ohun-ìní ìmúdájú báńkì ilé-iṣẹ́"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

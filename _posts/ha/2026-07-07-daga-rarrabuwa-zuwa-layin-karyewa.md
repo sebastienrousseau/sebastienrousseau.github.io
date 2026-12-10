@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Tubalan da ke haske suna haɗe suna samar da sarƙa a fili mai duhu — littafin lissafi da nodes na hanyar sadarwa suna haɗe, suna nuna saman API na kowa da injina zai iya karantawa da har yanzu layukan banki na kamfanoni ba su da shi a zamanin agentic"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Matériel cryptographique et motifs binaires illustrant les graines des courbes elliptiques ECDSA du NIST, les états du PRNG lrand48 et la cryptanalyse par IA."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

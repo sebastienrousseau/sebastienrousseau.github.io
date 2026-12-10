@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Matriz de probabilidades numéricas en coma flotante: detección de texto de LLM mediante la perplejidad cruzada de tokens de Binoculars en 44 benchmarks."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mika-baumeister-Wpnoqo2plFA.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

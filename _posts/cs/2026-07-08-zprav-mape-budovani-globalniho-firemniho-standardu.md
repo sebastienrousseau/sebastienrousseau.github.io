@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Propojené zářící bloky tvořící řetěz napříč tmavým polem — harmonizované zprávy ISO 20022 se skládají do propojené sítě a evokují chybějící globální mapu, která ze strukturovaných platebních dat vytváří použitelný firemní standard"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

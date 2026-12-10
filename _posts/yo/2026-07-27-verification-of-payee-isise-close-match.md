@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abẹ́ dòmù aláwọ̀n, ọgọ́rọ̀ọ̀rún àwọn sẹ́ẹ̀lì ìkọ́lé tí wọ́n ń pàdé sí ojú-ìmọ́lẹ̀ kan ṣoṣo ní àárín."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

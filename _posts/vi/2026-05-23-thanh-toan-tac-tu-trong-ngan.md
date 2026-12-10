@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sơ đồ kiến trúc thanh toán tác tử mô tả AI agent, ủy quyền đồng ý, thông tin xác thực được mã hóa token, mạng lưới thẻ, ngân hàng, thương nhân và dấu vết kiểm toán"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/ai-robot-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "折射激光的光学玻璃棱镜：维也纳与北京在氟化钙晶体中开展的钍-229核钟光谱测量。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

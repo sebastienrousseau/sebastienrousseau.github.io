@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Современное рабочее пространство для совместной работы, иллюстрирующее автоматизацию рабочих процессов с помощью агентного ИИ, уязвимость задач и сдвиги на корпоративном рынке труда."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Schema di circuito stampato che si trasforma nello skyline di una città — il registro visivo scelto per il banking cloud-nativo: primitive di ingegneria di piattaforma cucite nel tessuto operativo della banca."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

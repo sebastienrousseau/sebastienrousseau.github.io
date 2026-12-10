@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Concentrische, gloeiende driedimensionale lichtbollen: exacte asymptotische vervalsnelheid van de grens uit het lineaire programma van Cohn-Elkies voor bolstapeling."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

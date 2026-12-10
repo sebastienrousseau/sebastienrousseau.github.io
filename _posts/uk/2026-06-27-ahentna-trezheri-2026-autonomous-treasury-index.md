@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Світло торгової зали над атріумом сучасного банку — символізує агентних трежері-копілотів, які перебалансовують інтрадейну ліквідність у межах політикових коридорів під контролем SR 11-7 та EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

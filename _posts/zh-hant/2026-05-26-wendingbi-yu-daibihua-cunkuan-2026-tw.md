@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "比較示意圖,呈現穩定幣、代幣化存款、商業銀行貨幣、準備金資產、錢包、清算、流動性與銀行資產負債表"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/pixabay-210547-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

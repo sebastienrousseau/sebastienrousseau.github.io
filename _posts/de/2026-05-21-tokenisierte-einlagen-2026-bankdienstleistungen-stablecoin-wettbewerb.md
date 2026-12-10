@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Tokenisierte Einlagenbank-Architektur für 2026 mit Geschäftsbankengeld, digitalen Wallets, Stablecoins, CBDCs, tokenisierten Gilts und Project-Agorá-Abwicklungspfaden"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

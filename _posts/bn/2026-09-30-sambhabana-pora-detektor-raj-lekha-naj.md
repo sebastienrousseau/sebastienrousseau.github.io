@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ফ্লোটিং-পয়েন্ট সংখ্যাগত সম্ভাবনার একটি ম্যাট্রিক্স: ৪৪টি বেঞ্চমার্কে Binoculars টোকেন ক্রস-পারপ্লেক্সিটি দিয়ে LLM লেখা শনাক্তকরণ।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mika-baumeister-Wpnoqo2plFA.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "伦敦金融城的鸟瞰图，象征代理型、隐形化、实时化资金流的2026年全球支付运营模式。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

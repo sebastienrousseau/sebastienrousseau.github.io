@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cross-border payment message structured-address diagram with TwnNm and Ctry highlighted"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "monthly"

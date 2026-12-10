@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Birleşen sinyal çizgilerinin soyut ufku — bir banka silüetinin üzerinde çözülen YZ, sentetik medya ve programlanabilir para rayları; 2026'da finansal hizmetler için gelişen teknoloji riskinin denetim taramasını çağrıştırıyor"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

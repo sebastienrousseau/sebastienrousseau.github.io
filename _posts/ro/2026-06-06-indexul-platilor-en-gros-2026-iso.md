@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Registru vizual pentru schimbarea plăților en gros în 2026 — migrarea mesajelor lasă locul decontării programabile prin ISO 20022, depozite tokenizate, rețele în timp real și atomicitate transfrontalieră."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

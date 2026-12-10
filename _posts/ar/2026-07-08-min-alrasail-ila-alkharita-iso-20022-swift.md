@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "كتل متوهجة متشابكة تشكّل سلسلة عبر حقل داكن — رسائل ISO 20022 المنسّقة تتحوّل إلى شبكة مترابطة، تجسّد الخريطة العالمية المفقودة التي تحوّل بيانات المدفوعات المهيكلة إلى معيار مؤسسي قابل للاستخدام"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

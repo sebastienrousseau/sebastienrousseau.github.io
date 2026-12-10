@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "代表英国金融行为监管局（FCA）基于结果的 AI 监管与英国金融服务治理的伦敦金融城建筑。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

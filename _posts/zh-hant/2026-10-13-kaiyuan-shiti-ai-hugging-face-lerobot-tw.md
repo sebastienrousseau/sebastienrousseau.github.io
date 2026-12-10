@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Pepijn Kooijmans在Economist Enterprise Physical AI and Robotics Summit上介紹Hugging Face LeRobot的開源實體AI架構"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/pepijn-kooijmans-hugging-face-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

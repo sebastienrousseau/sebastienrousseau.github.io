@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Tsarin gine-ginen tokenised deposit banking na 2026 yana nuna commercial bank money, digital wallets, stablecoins, CBDCs, tokenised gilts, da hanyoyin settlement na Project Agorá"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

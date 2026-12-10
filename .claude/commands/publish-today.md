@@ -191,12 +191,12 @@ These are Python-only and run identically in both modes. Do not run `gen_layouts
 python3 scripts/generators/gen_articles.py    # auto-prepends today's article via _discover_latest_article()
 python3 scripts/generators/gen_projects.py --dir _posts  # rewrites committed projects.md; --dir is required (ADR-0003)
 python3 scripts/generators/gen_papers.py
-python3 scripts/postbuild/topic_link.py --dir _posts
-python3 scripts/postbuild/post_enrich.py --dir _posts
 python3 scripts/generators/build_topics.py    # if today's article fits an existing cluster OR you've added it to TOPICS, the slug shows up here
 python3 scripts/generators/build_lang_feeds.py
 python3 scripts/generators/build_agent_api.py
 ```
+
+Do not run `post_enrich.py` or `topic_link.py` against `_posts`. `build.sh` runs `post_enrich.py` on its `_posts_build` copy. Run against source, it replaces every post's hand-written TL;DR and takeaways with auto-generated ones (138 posts on 2026-12-09). `topic_link.py` writes Markdown links inside HTML paragraphs and inside existing link text, where they do not render.
 
 **Topic cluster note**: if today's article belongs to an existing cluster in `scripts/generators/build_topics.py:TOPICS`, prepend its slug to that cluster's `slugs:` list. If it needs a brand-new cluster, add it (mirror the existing cluster shape — title, banner, lede, slugs). Per-locale topic clones are generated automatically by `build_translations.py`.
 

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "בלוקים זוהרים המשתלבים לשרשרת על רקע כהה — הודעות ISO 20022 מתואמות המתגבשות לרשת מחוברת, המסמלות את המפה הגלובלית החסרה שהופכת נתוני תשלום מובְנים לתקן ארגוני שמיש"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

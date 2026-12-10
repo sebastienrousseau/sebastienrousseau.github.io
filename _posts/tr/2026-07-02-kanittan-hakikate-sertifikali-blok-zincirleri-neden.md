@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sertifikalı bir denetim omurgasına kristalleşen soyut dağıtık defter kafesi — toptan bankacılık için geriye dönük, kuruluş temelli denetimlerden sürekli, kriptografik olarak doğrulanabilir blok zinciri güvencesine geçişi görselleştiriyor"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

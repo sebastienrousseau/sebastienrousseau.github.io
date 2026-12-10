@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstraktní mřížka distribuovaného registru krystalizující do certifikované auditní páteře — znázorňuje přechod od retrospektivních auditů založených na entitě k průběžnému, kryptograficky ověřitelnému ujištění blockchainu pro velkoobchodní bankovnictví"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

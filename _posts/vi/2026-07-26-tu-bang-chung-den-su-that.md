@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Một chòm sao gồm những điểm sáng kết nối với nhau, tượng trưng cho blockchain được chứng nhận như nền tảng của niềm tin ngân hàng có thể kiểm chứng."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ Một cuộc kiểm toán truyền thống mang tính hồi cứu, kiểm chứn
 * ISO/IEC JTC 1/SC 42, 2023\. *ISO/IEC 42001:2023, Công nghệ thông tin, Trí tuệ nhân tạo, Hệ thống quản lý*. Geneva: Tổ chức Tiêu chuẩn hóa Quốc tế. Có tại: [ISO/IEC JTC 1/SC 42, 2023\.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42, 2023\.").  
 * Ủy ban Kỹ thuật ISO/IEC 307, 2020\. *ISO/IEC 22739:2020, Công nghệ blockchain và sổ cái phân tán, Từ vựng*. Geneva: Tổ chức Tiêu chuẩn hóa Quốc tế. Có tại: [Ủy ban Kỹ thuật ISO/IEC 307, 2020\.](https://www.iso.org/standard/73771.html "Ủy ban Kỹ thuật ISO/IEC 307, 2020\.").  
 * Viện Tiêu chuẩn và Công nghệ Quốc gia (NIST), 2026\. *Ba Tiêu chuẩn Mã hóa Hậu lượng tử Được hoàn thiện Đầu tiên (FIPS 203, 204, và 205\)*. Gaithersburg: Bộ Thương mại Hoa Kỳ. Có tại: [Viện Tiêu chuẩn và Công nghệ Quốc gia (NIST), 2026\.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Viện Tiêu chuẩn và Công nghệ Quốc gia (NIST), 2026\.").
-

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "크고 검은 눈을 가진 흰색 휴머노이드 로봇 Pepper가 태블릿을 들고 있다"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

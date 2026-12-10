@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "त्रि-आयामी सांख्यिकीय लर्निंग मैनिफ़ोल्ड और जाली: Foundations of Machine Learning, PAC लर्निंग, Rademacher जटिलता और VC-आयाम।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-9.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

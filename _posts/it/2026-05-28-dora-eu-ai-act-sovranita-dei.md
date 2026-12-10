@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramma dello stack di conformità che mostra resilienza DORA, trasparenza EU AI Act, sovranità dei dati, rischio di concentrazione cloud, log di audit, governance dei modelli e fornitori terzi"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

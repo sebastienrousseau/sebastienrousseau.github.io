@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Containerschiff in einem Tiefwasserhafen im Morgengrauen — Sinnbild für die mehrgleisige, grenzüberschreitende Bewegung von Unternehmenswerten über ISO 20022, Open Finance und tokenisierte Einlagen-Settlement-Netze im Jahr 2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

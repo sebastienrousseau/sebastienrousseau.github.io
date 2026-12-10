@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Taner Ozcelik, CEO di Mythic AI, parla dell'architettura di calcolo in memoria e dell'impiego dei chiplet con Kenneth Cukier al summit Physical AI and Robotics di Economist Enterprise a Londra"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

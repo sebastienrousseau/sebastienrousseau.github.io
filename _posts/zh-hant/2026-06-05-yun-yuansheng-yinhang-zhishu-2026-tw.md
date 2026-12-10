@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "電路板紋路逐漸幻化為城市天際線 —— 為雲端原生銀行所選擇的視覺基調:把平台工程基本元件縫進銀行的營運織理。"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

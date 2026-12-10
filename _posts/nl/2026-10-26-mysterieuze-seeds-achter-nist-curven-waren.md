@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cryptografische hardware en binaire patronen die de elliptische-curveseeds van NIST ECDSA, lrand48-PRNG-toestanden en AI-cryptanalyse illustreren."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

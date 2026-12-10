@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "একটি কর্পোরেট-ইনভেস্টমেন্ট-ব্যাংকিং ট্রেডিং ফ্লোরের কাচ ও ইস্পাতের অলিন্দ — FINOS, Linux Foundation এবং Rust লাইব্রেরির ওপর গঠিত ওপেন-সোর্স, ক্লাউড-নেটিভ CIB স্ট্যাকের প্রতীক"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

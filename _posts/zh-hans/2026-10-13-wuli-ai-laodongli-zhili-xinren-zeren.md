@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kier Group首席运营官Louisa Finlay与其他嘉宾在伦敦Economist Enterprise Physical AI and Robotics Summit上讨论物理AI与劳动力治理"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/louisa-finlay-kier-group-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

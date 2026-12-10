@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "บล็อกเรืองแสงที่เชื่อมโยงกันเป็นสายโซ่บนพื้นมืด — ข้อความ ISO 20022 ที่ประสานกันจนกลายเป็นเครือข่ายที่เชื่อมต่อถึงกัน สื่อถึงแผนที่ระดับโลกที่ยังขาดหายไปซึ่งเปลี่ยนข้อมูลการชำระเงินที่มีโครงสร้างให้เป็นมาตรฐานองค์กรที่ใช้งานได้จริง"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

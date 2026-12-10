@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "லண்டனின் நிதி மாவட்டத்தின் வான்வழிக் காட்சி, 2026 உலகளாவிய கட்டணங்களின் ஏஜென்டிக், கண்ணுக்குத் தெரியாத, நிகழ்நேர ஓட்டங்களைக் கொண்ட செயல்பாட்டு மாதிரியைக் குறிக்கிறது."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bộ ảnh ghép về sự đổi mới acid jazz Anh năm 2026 với đàn organ Hammond, đĩa than, Ronnie Scott's, Acid Jazz Records, sân khấu jazz-funk festival và văn hóa groove London"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

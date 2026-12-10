@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "لافتة ورقة بيضاء معمارية مصرفية 2026 تُظهر طبقات الإدارة التشفيرية وISO 20022 وتنسيق متعدد القنوات تتقارب في حزمة صامدة واحدة"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

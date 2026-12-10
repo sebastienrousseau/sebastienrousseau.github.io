@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sammanlänkade lysande block som bildar en kedja över ett mörkt fält — sammankopplade huvudböcker och nätverksnoder, som illustrerar den gemensamma, maskinläsbara API-yta som företagsbankernas infrastruktur fortfarande saknar i den agentbaserade eran"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

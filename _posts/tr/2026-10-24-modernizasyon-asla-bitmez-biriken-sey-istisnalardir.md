@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ekim 2026'da Londra'daki Oracle Financial Services Summit'te Oracle fonunun önünde sahnede duran Dr. Leda Glyptis"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "675"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/leda-glyptis-oracle-financial-services-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

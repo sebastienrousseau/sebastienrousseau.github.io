@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Visuelles Register für den Großbetragszahlungsverkehr-Wandel 2026 — die Messaging-Migration weicht der programmierbaren Abwicklung über ISO 20022, tokenisierte Einlagen, Echtzeit-Rails und grenzüberschreitende Atomarität."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

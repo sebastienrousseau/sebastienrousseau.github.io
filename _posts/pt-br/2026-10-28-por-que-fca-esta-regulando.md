@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Arquitetura do distrito financeiro da City de Londres representando a regulação de IA baseada em resultados da FCA e a governança de serviços financeiros do Reino Unido."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

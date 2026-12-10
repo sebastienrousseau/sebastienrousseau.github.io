@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "लेज़र प्रकाश को अपवर्तित करता प्रकाशीय काँच का प्रिज़्म: वियना और बीजिंग में कैल्शियम फ्लोराइड क्रिस्टल में थोरियम-229 नाभिकीय घड़ी की स्पेक्ट्रोस्कोपी।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

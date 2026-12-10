@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Rust derleyici çıktısını kaydıran bir geliştirici terminalinin yakın çekimi — kurumsal bir bankacılık kimlik doğrulama envanterinin altında yatan bellek-güvenli, denetlenebilir kriptografik altyapının görünür disiplini"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

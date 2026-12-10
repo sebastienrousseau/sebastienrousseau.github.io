@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "एजेंटिक AI वर्कफ्लो ऑटोमेशन, टास्क एक्सपोजर आणि एंटरप्राइझ कामगार बाजारपेठेतील बदल दर्शवणारी आधुनिक सहयोगी कार्यशाळा."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

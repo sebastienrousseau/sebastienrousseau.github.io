@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ஏஜென்டிக் AI பணிப்பாய்வு தன்னியக்கமாக்கல், பணி பாதிப்பு மற்றும் நிறுவனத் தொழிலாளர் சந்தை மாற்றங்களை விளக்கும் நவீன கூட்டுப் பணியிடம்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

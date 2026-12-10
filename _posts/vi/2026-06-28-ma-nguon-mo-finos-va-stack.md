@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sảnh kính và thép của một sàn giao dịch ngân hàng đầu tư doanh nghiệp — biểu trưng cho stack CIB cloud-native mã nguồn mở nay được neo quanh FINOS, Linux Foundation và các thư viện Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

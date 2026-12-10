@@ -2,7 +2,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Table de conseil d'administration numérique abstraite se dissolvant en réseaux quantiques — illustrant la gouvernance stratégique requise pour migrer l'infrastructure bancaire centrale vers FIPS 203 et 204"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

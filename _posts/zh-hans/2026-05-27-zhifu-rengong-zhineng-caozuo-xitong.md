@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "人工智能支付操作系统示意图，涵盖欺诈评分、多轨道路由、流动性预测、ISO 20022 数据、合规筛查与异常修复"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "三維統計學習流形與晶格：《Foundations of Machine Learning》、PAC學習、Rademacher複雜度與VC維度。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-9.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

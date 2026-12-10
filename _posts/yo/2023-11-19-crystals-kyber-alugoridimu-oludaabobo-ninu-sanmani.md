@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kọmputa quantum òde-òní tí ó dára"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

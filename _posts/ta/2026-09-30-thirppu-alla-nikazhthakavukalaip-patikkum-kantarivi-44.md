@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "மிதவைப்புள்ளி எண் நிகழ்தகவுகளின் அணி: 44 அளவுகோல்களில் Binoculars டோக்கன் குறுக்குக் குழப்பநிலை மூலம் LLM உரை கண்டறிதல்."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/mika-baumeister-Wpnoqo2plFA.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

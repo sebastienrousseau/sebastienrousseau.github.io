@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "인증 블록체인을 검증 가능한 뱅킹 신뢰의 기반으로 표현한, 서로 연결된 빛의 점들로 이루어진 성좌."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

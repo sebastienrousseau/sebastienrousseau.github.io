@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blok-blok bercahaya yang saling terhubung membentuk rantai di atas bidang gelap — pesan ISO 20022 yang terharmonisasi berpadu menjadi jaringan yang terhubung, membangkitkan gambaran peta global yang hilang yang mengubah data pembayaran terstruktur menjadi standar korporat yang dapat digunakan"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A minimalist, modern corporate office"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/modern-corporate-office-with-technological-displays.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

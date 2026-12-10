@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Dr. Leda Glyptis di pentas berlatarkan Oracle di Oracle Financial Services Summit, London, Oktober 2026"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "675"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/leda-glyptis-oracle-financial-services-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

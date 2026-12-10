@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "嵐の光の下にある鋼鉄の吊り橋ケーブル — DORA の下でコーポレート・インベストメントバンクを常時稼働に保つ、冗長なフォールバックレール、サイバーリカバリ、量子安全なトレジャリーを象徴"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

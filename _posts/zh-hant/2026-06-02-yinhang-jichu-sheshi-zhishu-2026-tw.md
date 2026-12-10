@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Miguel Sousa 操刀的編輯級空拍構圖,以交疊系統暗示 2026 銀行基礎建設指數的董事會儀表板視角"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Taner Ozcelik, PDG de Mythic AI, évoque l'architecture de calcul en mémoire et le déploiement de chiplets avec Kenneth Cukier au sommet Physical AI and Robotics d'Economist Enterprise à Londres"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "অন্ধকার পটভূমিতে আলোর রেখা দ্বারা সংযুক্ত বিমূর্ত ডিজিটাল লেজার ব্লক"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-smigielski-K5mPtONmpHM.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

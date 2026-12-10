@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram ng compliance stack na nagpapakita ng katatagan ng DORA, transparency ng EU AI Act, soberanya ng data, panganib ng konsentrasyon sa cloud, audit logs, model governance, at mga third-party provider"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

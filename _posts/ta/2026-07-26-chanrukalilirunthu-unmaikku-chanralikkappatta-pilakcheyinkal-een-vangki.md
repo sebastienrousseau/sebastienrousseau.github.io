@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ஒன்றோடொன்று இணைக்கப்பட்ட ஒளிப்புள்ளிகளின் விண்மீன் தொகுப்பு, சான்றளிக்கப்பட்ட பிளாக்செயின்களைச் சரிபார்க்கத்தக்க வங்கி நம்பிக்கையின் அடித்தளமாகக் குறிக்கிறது."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Collage del renacimiento del acid jazz del Reino Unido en 2026 con órgano Hammond, vinilo, Ronnie Scott's, Acid Jazz Records, escenarios de festivales de jazz funk y cultura groove londinense"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "తెల్లని వంపు కప్పుల నిర్మాణ వరండా: సంస్థాగత పాలన, ఉన్నత విద్యలో జనరేటివ్ AI పై MIT AI కమిటీ కనుగొన్న విషయాలు."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

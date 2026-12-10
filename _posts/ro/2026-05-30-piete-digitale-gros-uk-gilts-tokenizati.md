@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramă a piețelor digitale de gros din Regatul Unit care arată gilts tokenizați, decontare, active digitale, depozite tokenizate, coordonare de reglementare și infrastructură de piețe de capital"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

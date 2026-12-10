@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zarurukan fibre-optic shuɗi masu haske na hanyar sadarwa: Cloudflare Bootstrap CA, Let's Encrypt da taruwar hukumomin takardar shaida a WebPKI."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

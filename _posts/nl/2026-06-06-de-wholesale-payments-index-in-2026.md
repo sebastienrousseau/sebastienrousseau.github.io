@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Visueel register voor de verschuiving in grootschalig betalingsverkeer in 2026 — berichtenmigratie maakt plaats voor programmeerbare afwikkeling over ISO 20022, getokeniseerde deposito's, real-time rails en grensoverschrijdende atomiciteit."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

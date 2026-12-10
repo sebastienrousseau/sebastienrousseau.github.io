@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ডেভেলপার টার্মিনালে Rust কম্পাইলার আউটপুট স্ক্রল করার ক্লোজ-আপ — একটি এন্টারপ্রাইজ ব্যাংকিং অথেনটিকেশন এস্টেটের নিচে মেমোরি-নিরাপদ, অডিটযোগ্য ক্রিপ্টোগ্রাফিক স্তরের দৃশ্যমান শৃঙ্খলা"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

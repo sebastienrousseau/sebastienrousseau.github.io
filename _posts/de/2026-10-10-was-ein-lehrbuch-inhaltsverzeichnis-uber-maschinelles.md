@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Dreidimensionale Mannigfaltigkeit und Gitter des statistischen Lernens: Foundations of Machine Learning, PAC-Lernen, Rademacher-Komplexität und VC-Dimension."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-9.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

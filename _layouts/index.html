@@ -2081,6 +2081,10 @@
       html[data-theme="light"] .hero-clock-dark{display:none}html[data-theme="light"] .hero-clock-light{display:block}
       .hero-clock-caption{font-family:var(--type-mono);font-size:var(--fs-meta);line-height:1.4;color:var(--ink-soft);margin:0;text-align:center;letter-spacing:.02em}
       @media (max-width:959px){.feat-hero .wrap.feat-hero-grid{grid-template-columns:1fr;text-align:center}.feat-hero-copy{align-items:center;text-align:center}.feat-hero .hero-portrait{margin:0 auto 16px}.feat-hero .feat-headline.center,.feat-hero .feat-sub.center,.feat-credentials{margin-inline:auto;text-align:center}.feat-hero .feat-cta{justify-content:center}.feat-hero-stage{max-width:380px;margin-top:12px}}
+      /* Phones: no clock. It is the hero's largest element there, and as an image
+         it held Largest Contentful Paint at 2.7 s under Lighthouse's mobile
+         profile; hidden, its lazy images are never fetched. */
+      @media (max-width:47.999em){.feat-hero-stage{display:none}}
       /* 3-column feature grid */
       .feat-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:64px;margin-top:64px;text-align:start}
       @media (max-width:833px){.feat-cols{grid-template-columns:1fr;gap:40px;margin-top:48px}}
@@ -2879,9 +2883,10 @@ summary.cs-dropdown-summary {
           <!-- The live clock of the GitHub profile (github.com/sebastienrousseau):
                the same art, holiday variations and London time, served by the
                lang-router Worker from the profile's clock panels. Both images are
-               lazy, so only the one the theme shows is fetched. -->
-          <img class="hero-lattice-clock hero-clock-dark" src="/api/clock/clock-dark.svg" width="640" height="600" alt="" loading="lazy" decoding="async"/>
-          <img class="hero-lattice-clock hero-clock-light" src="/api/clock/clock-light.svg" width="640" height="600" alt="" loading="lazy" decoding="async"/>
+               lazy, so only the one the theme shows is fetched, and none on
+               a phone, where the stage is hidden. -->
+          <img class="hero-lattice-clock hero-clock-dark" src="/api/clock/clock-dark.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
+          <img class="hero-lattice-clock hero-clock-light" src="/api/clock/clock-light.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
           <p class="hero-clock-caption">London · Live UTC/BST · NIST FIPS 203 (ML-KEM) lattice</p>
         </div>
       </div>

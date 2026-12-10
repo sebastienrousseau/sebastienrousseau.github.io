@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Registro visivo della transizione dei pagamenti all'ingrosso nel 2026 — la migrazione di messaggistica cede il passo al regolamento programmabile su ISO 20022, depositi tokenizzati, binari real-time e atomicità transfrontaliera."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

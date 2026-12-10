@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ìwòye láti òkè ti agbègbè ìnáwó London, tí ó ṣàpẹẹrẹ àwòṣe ìṣiṣẹ́ ìsanwó àgbáyé 2026 ti àwọn ìṣàn agentic, àìlèrí, àkókò-gidi."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ Bó tilẹ̀ jẹ́ pé olúkúlùkù àjọ ń wo àyíká-àyè ìsanwó láti
 | **HSBC Insights** | Àwọn Ilé-iṣẹ́ Orílẹ̀-èdè-púpọ̀ | Àṣepọ̀ ERP (SAP/Oracle), Owó Àkókò-gidi | Treasury-as-a-Service, Ìríran Owó | Sọ àwọn àkójọ API ìdúnàádúrà di owó kí o sì fi ìròyìn ìwé-ìṣirò owó àkókò-gidi bọ́ ní orísun. |
 | **The Payments Association** | Àwọn Fintech, Àwọn Ilé-iṣẹ́ Ìsanwó | Stablecoin, Ìsọdí-token, Òfin Àgbáyé | Àwọn Dúkìá Dígítà tí ó Bófin, Ìbófinmu Ìlànà | Múra àwọn ìwé-ìwọ̀ntúnwọ̀nsì sílẹ̀ fún àwọn ìfìpamọ́ tí a sọ di token kí o sì tọpinpin àwọn ètò gbèsè PSD3/PSR. |
 
-Àwọn ojú-ìwòye wọ̀nyí tún wà nínú àjálọ́rí ẹ̀ka-ìjọba tí ó gbòòrò. Lábẹ́ Àwòrán-ọ̀nà G20 fún Ìmúgbòòrò Àwọn Ìsanwó Agbélébùú-ààlà, Igbimọ̀ Ìdúróṣinṣin Ìnáwó ti ṣífúnṣílẹ̀ apá ìmúṣẹ tuntun kan tí ó gbáralé ìfọwọ́sowọ́pọ̀ ìjọba-àti-àdáni tí ó súnmọ́ láti fi àwọn ìṣàn agbélébùú-ààlà tí ó yára, tí ó dín owó, tí ó sì túnmọ́lẹ̀ jù bọ̀. Àwọn ìwòye mẹ́rin láti ọ̀dọ̀ J.P. Morgan, Global Payments, HSBC àti The Payments Association ṣàsọyé àkójọ ìṣiṣẹ́ ẹ̀ka-àdáni tí yóò ṣiṣẹ́ lórí ohun-àmúṣe ìlànà yìí lọ́nà tí ó gún, ó ń túmọ̀ àwọn àfojúsùn G20 sí àwọn ìpinnu gidi lórí owó-ríró, ìsọdí-token, data àti àwọn ìdarí ẹ̀tàn nínú àwọn báńkì. 
+Àwọn ojú-ìwòye wọ̀nyí tún wà nínú àjálọ́rí ẹ̀ka-ìjọba tí ó gbòòrò. Lábẹ́ Àwòrán-ọ̀nà G20 fún Ìmúgbòòrò Àwọn Ìsanwó Agbélébùú-ààlà, Igbimọ̀ Ìdúróṣinṣin Ìnáwó ti ṣífúnṣílẹ̀ apá ìmúṣẹ tuntun kan tí ó gbáralé ìfọwọ́sowọ́pọ̀ ìjọba-àti-àdáni tí ó súnmọ́ láti fi àwọn ìṣàn agbélébùú-ààlà tí ó yára, tí ó dín owó, tí ó sì túnmọ́lẹ̀ jù bọ̀. Àwọn ìwòye mẹ́rin láti ọ̀dọ̀ J.P. Morgan, Global Payments, HSBC àti The Payments Association ṣàsọyé àkójọ ìṣiṣẹ́ ẹ̀ka-àdáni tí yóò ṣiṣẹ́ lórí ohun-àmúṣe ìlànà yìí lọ́nà tí ó gún, ó ń túmọ̀ àwọn àfojúsùn G20 sí àwọn ìpinnu gidi lórí owó-ríró, ìsọdí-token, data àti àwọn ìdarí ẹ̀tàn nínú àwọn báńkì.
 
 Àwọn aláṣẹ wọ̀nyí fi hàn lápapọ̀ pé ìṣiṣẹ́ báńkì tí ó ṣàṣeyọrí nínú àyíká 2026–2028 nílò ọ̀nà tí a ṣàkópọ̀, tí ó ní ẹ̀ka-ìmọ̀-púpọ̀. Olúkúlùkù àwọn òpó mẹ́rin tí a jíròrò nísàlẹ̀ dúró fún ìpín olú-owó, ìnáwó ìmọ̀-ẹ̀rọ, àti àfojúsùn ìṣàkóso-ewu tí yóò pinnu àyíká ìdíje ti báńkì-ìdúnàádúrà fún ẹ̀wádún tí ń bọ̀.
 
 ## Òpó 1: Òwò Agentic àti Àwọn Ìsanwó Àìlèrí
 
-Òwò agentic dúró fún ìyípadà láti àwọn ètò ìjáde-owó dígítà tí ènìyàn ń darí, tí a fi ìtẹ̀-rà ṣe, sí ìpilẹ̀ ìdúnàádúrà aládàáṣiṣẹ́, tí àwòṣe ń darí. Àwọn àsọtẹ́lẹ̀ ilé-iṣẹ́ dábàá pé àwọn agent AI aládàáṣiṣẹ́ lè dá àárín sí òwò ọlọ́dọọdún tó tó $3–$5 trillion ní 2030, tí ó túmọ̀ sí ìpín onínọ́mbà-kékeré-kan ṣoṣo ti iye ìsanwó àgbáyé tí a ń ṣe láìsí kí ènìyàn tẹ bọ́tìnnì 'rà' ní gbangba. 
+Òwò agentic dúró fún ìyípadà láti àwọn ètò ìjáde-owó dígítà tí ènìyàn ń darí, tí a fi ìtẹ̀-rà ṣe, sí ìpilẹ̀ ìdúnàádúrà aládàáṣiṣẹ́, tí àwòṣe ń darí. Àwọn àsọtẹ́lẹ̀ ilé-iṣẹ́ dábàá pé àwọn agent AI aládàáṣiṣẹ́ lè dá àárín sí òwò ọlọ́dọọdún tó tó $3–$5 trillion ní 2030, tí ó túmọ̀ sí ìpín onínọ́mbà-kékeré-kan ṣoṣo ti iye ìsanwó àgbáyé tí a ń ṣe láìsí kí ènìyàn tẹ bọ́tìnnì 'rà' ní gbangba.
 
 Ìyípadà yìí ń dá àlàfo jíjinlẹ̀ sílẹ̀ nínú àyíká-àyè ìtajà àti òwò. Bó tilẹ̀ jẹ́ pé ọ̀pọ̀lọpọ̀ àwọn oníbàárà báyìí ń fojúsọ́nà ìsanwó tí ó fẹ́rẹ̀ẹ́ jẹ́ àìnídíwọ́, ó dín ní ìdajì àwọn oníṣòwò ni ó ti fi ìjáde-owó ìtẹ̀-ẹ̀ẹ̀kan tàbí àwọn àkọsílẹ̀ ọjà tí a lè wọlé sí nípasẹ̀ API sí iwájú pátápátá nínú àwọn àwòrán-ọ̀nà wọn. Àwọn agent AI kò lè tọpinpin àwọn ojú-ìṣàfihàn ìjáde-owó dídíjú, àtijọ́, oníwé-púpọ̀ tí a ṣe fún ojú ènìyàn; wọ́n nílò ìbáradọ́wọ́ API mímọ́, onílànà, ẹ̀rọ-sí-ẹ̀rọ.
 
@@ -203,7 +203,7 @@ Nípa fífi àwọn API báńkì (bíi ìpilẹ̀ ìsanwó tàbí àwọn ìbé�
 
 ### Ìdálare Ọrọ̀-ajé fún Owó-ríró Àkókò-gidi
 
-J.P. Morgan àti HSBC méjèèjì tẹnumọ́ pé àwọn ilé-iṣẹ́ tí wọ́n ní agbára owó àti data tí ó ga, tí ó jẹ́ àkókò-gidi ní àǹfààní púpọ̀ sí i láti ju àwọn ẹlẹgbẹ́ wọn lọ lórí ìdàgbàsókè owó-wíwọlé àti ìṣàǹfààní olú-owó, ní pàtàkì nípa dídín owó-ríró tí a há mọ́lẹ̀ kù àti mímú àwọn àyíká olú-owó-iṣẹ́ dára jù. 
+J.P. Morgan àti HSBC méjèèjì tẹnumọ́ pé àwọn ilé-iṣẹ́ tí wọ́n ní agbára owó àti data tí ó ga, tí ó jẹ́ àkókò-gidi ní àǹfààní púpọ̀ sí i láti ju àwọn ẹlẹgbẹ́ wọn lọ lórí ìdàgbàsókè owó-wíwọlé àti ìṣàǹfààní olú-owó, ní pàtàkì nípa dídín owó-ríró tí a há mọ́lẹ̀ kù àti mímú àwọn àyíká olú-owó-iṣẹ́ dára jù.
 
 Láti gba iye yìí, àwọn báńkì ń pèsè **àwọn ọjà API Treasury-as-a-Service (TaaS)**, tí ń jẹ́ kí àwọn ètò Ìṣètò Ohun-àmúṣe Ilé-iṣẹ́ (ERP) ti ilé-iṣẹ́ (bíi SAP àti Oracle) so pọ̀ tààrà mọ́ ìwé-ìṣirò báńkì:
 
@@ -226,7 +226,7 @@ Ilé-ìṣúra àkókò-gidi kò lè ṣiṣẹ́ nínú ààlà owó kan ṣo�
 
 Ìsọdí-token ti dàgbà láti àwọn àdánwò blockchain ẹlẹ́rìí-ọ̀gbọ̀n tí ó dá dúró sí ohun-àmúṣe owó tí ó fẹ̀, tí ó jẹ́ ìwọ̀n-báńkì. Àfojúsùn ti yí padà láti àwọn stablecoin àdáni àti àwọn cryptoasset àfojúbú sí **àwọn ìfìpamọ́ báńkì òwò tí a sọ di token** àti **àwọn Owó Dígítà Báńkì Àárín àkúnwọ́sílẹ̀ (wCBDC)** tí ń ṣiṣẹ́ lórí àwọn ìwé-ìṣirò ìṣọ̀kan tí a lè ṣe-ìtòlẹ́sẹẹsẹ.
 
-Ìlànà-iṣẹ́ ìtọ́kasí fún ètò owó ìran-tí-ń-bọ̀ yìí ni **Project Agorá**, ìfọwọ́sowọ́pọ̀ ìjọba-àti-àdáni ńlá tí **Bank for International Settlements (BIS)** àti Institute of International Finance (IIF) pè jọ, tí ó kan àwọn báńkì àárín méje àti àwọn ilé-iṣẹ́ ìnáwó àdáni tí ó ju 40 lọ. **Project Agorá**: Iṣẹ́ àgbáyé kan tí ń ṣàwárí bí a ṣe lè ṣàkópọ̀ àwọn ìfìpamọ́ báńkì òwò tí a sọ di token lọ́nà tí kò ní kọ̀ǹbọ̀ pẹ̀lú àwọn Owó Dígítà Báńkì Àárín àkúnwọ́sílẹ̀ tí a sọ di token (wCBDC) lórí ìwé-ìṣirò ìṣọ̀kan tí a pín, tí a lè ṣe-ìtòlẹ́sẹẹsẹ láti mú kọ̀ǹbọ̀ ìsanwó agbélébùú-ààlà kúrò, ṣàkóso àwọn àyẹ̀wò ìbófinmu, àti mú ìparí ìdúnàádúrà átọ́mù 24/7 ṣeéṣe fún àwọn ìsanwó agbélébùú-ààlà. 
+Ìlànà-iṣẹ́ ìtọ́kasí fún ètò owó ìran-tí-ń-bọ̀ yìí ni **Project Agorá**, ìfọwọ́sowọ́pọ̀ ìjọba-àti-àdáni ńlá tí **Bank for International Settlements (BIS)** àti Institute of International Finance (IIF) pè jọ, tí ó kan àwọn báńkì àárín méje àti àwọn ilé-iṣẹ́ ìnáwó àdáni tí ó ju 40 lọ. **Project Agorá**: Iṣẹ́ àgbáyé kan tí ń ṣàwárí bí a ṣe lè ṣàkópọ̀ àwọn ìfìpamọ́ báńkì òwò tí a sọ di token lọ́nà tí kò ní kọ̀ǹbọ̀ pẹ̀lú àwọn Owó Dígítà Báńkì Àárín àkúnwọ́sílẹ̀ tí a sọ di token (wCBDC) lórí ìwé-ìṣirò ìṣọ̀kan tí a pín, tí a lè ṣe-ìtòlẹ́sẹẹsẹ láti mú kọ̀ǹbọ̀ ìsanwó agbélébùú-ààlà kúrò, ṣàkóso àwọn àyẹ̀wò ìbófinmu, àti mú ìparí ìdúnàádúrà átọ́mù 24/7 ṣeéṣe fún àwọn ìsanwó agbélébùú-ààlà.
 
 ### Ìrìnàjò Ìsọdí-token Ìgbésẹ̀-Márùn-ún
 
@@ -257,7 +257,7 @@ Dípò kí wọ́n díje tààrà lórí àwọn ọ̀nà-irin ìtajà, àwọn 
 
 ## Òpó 4: Data Onílànà àti Ìdáàbòbò Ẹ̀tàn
 
-Ìbófinmu ohun-àmúṣe ní 2026 ni **ìyípadà àdírẹ́sì-onílànà ti November 14, 2026** tí a gbé kalẹ̀ lábẹ́ **SWIFT Standards Release (SR) 2026** ń darí. **Ìyípadà àdírẹ́sì-onílànà SWIFT SR 2026**: Láti November 14, 2026, àwọn nẹ́tíwọ́kì ìsanwó SWIFT CBPR+ àti SEPA yóò dá gbígba àwọn àkójọpọ̀ àdírẹ́sì ìfìwéránṣẹ́ ọ̀rọ̀-òmìnira tí kò lónílànà pátápátá (\<AdrLine\>) nínú àwọn ìránṣẹ́ ìsanwó dúró ní ìṣẹ́ọ̀nà. Ìránṣẹ́ ìsanwó agbélébùú-ààlà tàbí ti abẹ́lé èyíkéyìí tí ó bá ru àdírẹ́sì tí kò lónílànà níbi tí a ti ń retí àwọn nǹkan onílànà ni nẹ́tíwọ́kì yóò dádúró tàbí kọ̀ sílẹ̀ lẹ́sẹ̀kẹsẹ̀. 
+Ìbófinmu ohun-àmúṣe ní 2026 ni **ìyípadà àdírẹ́sì-onílànà ti November 14, 2026** tí a gbé kalẹ̀ lábẹ́ **SWIFT Standards Release (SR) 2026** ń darí. **Ìyípadà àdírẹ́sì-onílànà SWIFT SR 2026**: Láti November 14, 2026, àwọn nẹ́tíwọ́kì ìsanwó SWIFT CBPR+ àti SEPA yóò dá gbígba àwọn àkójọpọ̀ àdírẹ́sì ìfìwéránṣẹ́ ọ̀rọ̀-òmìnira tí kò lónílànà pátápátá (\<AdrLine\>) nínú àwọn ìránṣẹ́ ìsanwó dúró ní ìṣẹ́ọ̀nà. Ìránṣẹ́ ìsanwó agbélébùú-ààlà tàbí ti abẹ́lé èyíkéyìí tí ó bá ru àdírẹ́sì tí kò lónílànà níbi tí a ti ń retí àwọn nǹkan onílànà ni nẹ́tíwọ́kì yóò dádúró tàbí kọ̀ sílẹ̀ lẹ́sẹ̀kẹsẹ̀.
 
 Ọ̀pọ̀ àwọn ilé-iṣẹ́ ìnáwó dá déètì náà mọ̀, ṣùgbọ́n ọ̀pọ̀ ti ka á sí gẹ́gẹ́ bí eré ìtọ́ka-ọ̀nà àfojúrí lásán ní ìpele ìdojúkọ. Ní òtítọ́, àṣẹ àdírẹ́sì-onílànà jẹ́ ìpèníjà ìdára-data àti ìṣàkóso-data jíjinlẹ̀. Láti yẹra fún àwọn ìdíwọ̀n-ìkọ̀ tí ó burú, a gbọ́dọ̀ tún àwọn iṣẹ́ ìsanwó ṣètò lábẹ́ ìlànà-iṣẹ́ ìṣàkóso-data tí ó ṣe kedere, tí ó gba ẹ̀ka-iṣẹ́-púpọ̀:
 
@@ -275,7 +275,7 @@ Bó tilẹ̀ jẹ́ pé a sábà máa ń kà á sí iye owó ìbófinmu, data ì
 
 ### Àwòṣe Ìdáàbòbò Ẹ̀tàn AI Onípele
 
-Bí àwọn ìyára ìdúnàádúrà ṣe ń pọ̀ sí àkókò-gidi, àwọn ọgbọ́n ẹ̀tàn ti pọ̀ sí i ní ìdíjú. Ìwádìí àìpẹ́ fi hàn pé **àwọn deepfake ni ó ń dá nǹkan bí 40% àwọn ìgbìyànjú ẹ̀tàn biometric báyìí, pẹ̀lú media àdámọ̀ tí a ń lò ní àfikún sí i láti ṣẹ́gun àwọn ìdarí ìdámọ̀-ohùn àti ìdámọ̀-ojú nínú àwọn ìṣàn ìforúkọsílẹ̀ àti ìsanwó**. 
+Bí àwọn ìyára ìdúnàádúrà ṣe ń pọ̀ sí àkókò-gidi, àwọn ọgbọ́n ẹ̀tàn ti pọ̀ sí i ní ìdíjú. Ìwádìí àìpẹ́ fi hàn pé **àwọn deepfake ni ó ń dá nǹkan bí 40% àwọn ìgbìyànjú ẹ̀tàn biometric báyìí, pẹ̀lú media àdámọ̀ tí a ń lò ní àfikún sí i láti ṣẹ́gun àwọn ìdarí ìdámọ̀-ohùn àti ìdámọ̀-ojú nínú àwọn ìṣàn ìforúkọsílẹ̀ àti ìsanwó**.
 
 Láti dáàbò bo àwọn ọ̀nà ẹ̀tàn àìdálẹ́kun, oníyára-gíga, àwọn báńkì-ìdúnàádúrà gbọ́dọ̀ gbé **Àwòṣe Ìdáàbòbò Ẹ̀tàn AI Onípele-mẹ́ta** kalẹ̀:
 
@@ -283,7 +283,7 @@ Láti dáàbò bo àwọn ọ̀nà ẹ̀tàn àìdálẹ́kun, oníyára-gíga, 
 2. **Ìpele Ìhùwàsí**: Ṣíṣàbójútó àwọn biometrics ìhùwàsí àìdásẹ́kun, bíi ìyára ìtọpinpin ìpàdé, àwọn ìlù-ìtẹ̀wé, àti ìdojúkọ ẹ̀rọ, láti wádìí ìṣiṣẹ́ bot aládàáṣiṣẹ́ tàbí àwọn ìgbìyànjú jíjí-ìpàdé.  
 3. **Ìpele Ìdúnàádúrà**: Lílo àwọn pápá tí ó ní ìlànà gan-an ti àwọn ìránṣẹ́ ISO 20022 láti bọ́ àwọn ẹ̀rọ ewu ẹ̀kọ́-ẹ̀rọ, àkókò-gidi, tí ń ṣàfiwé metadata ìdúnàádúrà pẹ̀lú òye ẹgbẹ́-àpapọ̀ ìpele-nẹ́tíwọ́kì tí a pín láti dá àwọn ìdúnàádúrà tí ó fura sí mọ̀ láàrin àwọn mílíìṣẹ́kọ́ọ̀nù ìpilẹ̀.
 
-Láti tẹ́ àwọn ìfojúsọ́nà aláboojútó lọ́rùn, àwọn àwòṣe AI ìpele-ìdúnàádúrà wọ̀nyí gbọ́dọ̀ ní àwọn **àwọn àbùdá àlàyé** tí ó le kí wọ́n sì ṣiṣẹ́ lábẹ́ ètò **Ìṣàkóso Ewu Àwòṣe (MRM)** àkànṣe. Àwọn olùdarí òfin ń retí kí àwọn báńkì lè ṣàlàyé àwọn kókó data pàtó àti ọgbọ́n algoríìdì tí ó fa ìdí ìsanwó aládàáṣiṣẹ́ tàbí ìkìlọ̀ tí ó jẹmọ́ ẹ̀tàn, ní ìbámu pẹ̀lú àwọn ìfojúsọ́nà aláboojútó bíi **US Federal Reserve SR 11-7** àti àwọn ìlànà Ìṣàkóso Ewu Àwòṣe **PRA SS1/23** ti Bank of England fún àwọn báńkì. 
+Láti tẹ́ àwọn ìfojúsọ́nà aláboojútó lọ́rùn, àwọn àwòṣe AI ìpele-ìdúnàádúrà wọ̀nyí gbọ́dọ̀ ní àwọn **àwọn àbùdá àlàyé** tí ó le kí wọ́n sì ṣiṣẹ́ lábẹ́ ètò **Ìṣàkóso Ewu Àwòṣe (MRM)** àkànṣe. Àwọn olùdarí òfin ń retí kí àwọn báńkì lè ṣàlàyé àwọn kókó data pàtó àti ọgbọ́n algoríìdì tí ó fa ìdí ìsanwó aládàáṣiṣẹ́ tàbí ìkìlọ̀ tí ó jẹmọ́ ẹ̀tàn, ní ìbámu pẹ̀lú àwọn ìfojúsọ́nà aláboojútó bíi **US Federal Reserve SR 11-7** àti àwọn ìlànà Ìṣàkóso Ewu Àwòṣe **PRA SS1/23** ti Bank of England fún àwọn báńkì.
 
 ## Àjálọ́rí Ìgbìmọ̀-olùdarí 2026–2028 fún Àwọn Ìsanwó Àgbáyé
 
@@ -343,4 +343,3 @@ Lábẹ́ SWIFT SR 2026, àwọn ìránṣẹ́ CBPR+ àti SEPA tí ó ru àwọ
 * Federal Reserve Board, (2011). *Supervisory Guidance on Model Risk Management (SR 11-7)* \[orí ayélujára\]. Washington, D.C.: Board of Governors of the Federal Reserve System. Wà ní: [Supervisory Guidance on Model Risk Management](https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm "Federal Reserve Board, (2011).") \[Wọlé sí ní 25 Okudu 2026\].  
 * McKinsey & Company, (2025). *McKinsey Forecast: $5 Trillion in Agentic Commerce Sales by 2030* \[orí ayélujára\]. Chicago: Digital Commerce 360\. Wà ní: [McKinsey Agentic Commerce Forecast](https://www.digitalcommerce360.com/2025/10/20/mckinsey-forecast-5-trillion-agentic-commerce-sales-2030/ "McKinsey & Company, (2025).") \[Wọlé sí ní 25 Okudu 2026\].  
 * J.P. Morgan FX & Cross-Border, (2026). *Wire 365: Global Clearing Reinvented* \[orí ayélujára\]. New York: J.P. Morgan Payments. Wà ní: [J.P. Morgan FX Wire 365](https://www.jpmorgan.com/insights/payments/fx-cross-border/wire-365-global-clearing "J.P. Morgan FX & Cross-Border, (2026).") \[Wọlé sí ní 25 Okudu 2026\].
-

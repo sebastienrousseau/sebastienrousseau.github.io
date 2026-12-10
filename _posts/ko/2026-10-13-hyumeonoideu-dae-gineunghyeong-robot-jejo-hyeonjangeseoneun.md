@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "런던 Economist Enterprise Physical AI and Robotics Summit 무대에서 휴머노이드 로봇과 기능형 로봇을 두고 토론하는 Kenneth Cukier와 Sebastian Jonas"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

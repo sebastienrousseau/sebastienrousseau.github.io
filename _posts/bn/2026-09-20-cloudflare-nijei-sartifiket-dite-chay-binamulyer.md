@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "নীল আলোয় উজ্জ্বল ফাইবার-অপটিক নেটওয়ার্কের তন্তু: Cloudflare Bootstrap CA, Let's Encrypt ও WebPKI-তে সার্টিফিকেট কর্তৃপক্ষের কেন্দ্রীকরণ।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

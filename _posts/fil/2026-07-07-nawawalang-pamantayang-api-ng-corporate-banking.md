@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Magkakaugnay na nagniningning na mga bloke na bumubuo ng kadena sa isang madilim na larangan — magkakakonektang ledger at mga node ng network, na kumakatawan sa karaniwan at nababasa-ng-makina na ibabaw ng API na wala pa rin sa mga riles ng corporate banking sa panahon ng agentic"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "رشته‌های فیبر نوری آبی درخشان در یک شبکه: Cloudflare Bootstrap CA، Let's Encrypt و تمرکز مراجع صدور گواهی در WebPKI."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

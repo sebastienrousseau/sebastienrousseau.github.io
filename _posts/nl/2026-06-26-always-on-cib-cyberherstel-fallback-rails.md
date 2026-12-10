@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Stalen tuikabels van een hangbrug onder stormachtig licht — symbool voor redundante fallback-rails, cyberherstel en kwantumveilige treasury die een corporate and investment bank altijd online houden onder DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

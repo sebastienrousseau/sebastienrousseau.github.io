@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Một nền kỹ thuật trừu tượng, thể hiện lộ trình kiến trúc của một trình tạo trang tĩnh cấp doanh nghiệp."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ Pipeline LLM cục bộ (`src/plugins/llm.rs`) gọi binary `curl` của máy ch
 - [Liên minh Châu Âu, *Chỉ thị (EU) 2019/882 (Đạo luật Khả năng Tiếp cận Châu Âu)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Đạo luật Khả năng Tiếp cận Châu Âu") ⧉. [Nghĩa vụ về khả năng tiếp cận mà cổng WCAG tại thời điểm build được thiết kế để thỏa mãn.]
 
 *Rà soát lần cuối tháng 7 năm 2026. Phân tích gốc dựa trên việc rà soát mã nguồn `static-site-generator` tại v0.0.41; các nguồn được trích dẫn, không tái tạo. Số phiên bản và trạng thái tính năng thay đổi nhanh, hãy kiểm chứng lại với kho lưu trữ trước khi tái bản. Cấp phép theo CC-BY-4.0.*
-

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "동심원으로 빛나는 삼차원 빛의 구: Cohn-Elkies 구 채우기 선형계획 한계의 정확한 점근적 감쇠율."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

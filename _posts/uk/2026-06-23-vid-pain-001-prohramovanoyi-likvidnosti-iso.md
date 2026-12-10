@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Сталеві артерії сучасного клірингового центру на світанку — символізують ISO 20022 pain.001 та pacs.008 як автономну нервову систему, що несе програмовану ліквідність через глобальний казначейський контур, SWIFT MX та CBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

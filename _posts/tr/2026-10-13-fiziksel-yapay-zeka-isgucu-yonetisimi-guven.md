@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kier Group'un operasyon direktörü Louisa Finlay ve panelistler, Londra'daki Economist Enterprise Physical AI and Robotics Summit'te fiziksel yapay zekâyı ve işgücü yönetişimini tartışıyor"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/louisa-finlay-kier-group-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

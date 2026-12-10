@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026년 거액 결제 전환의 시각적 기록 — 메시지 이행에서 ISO 20022, 토큰화 예금, 실시간 레일, 국경 간 원자성에 걸친 프로그래머블 결제로의 이동."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

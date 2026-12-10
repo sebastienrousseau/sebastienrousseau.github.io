@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "లేజర్ కాంతిని వక్రీభవనం చేసే దృశ్య గాజు పట్టకం: వియన్నా, బీజింగ్‌లలో కాల్షియం ఫ్లోరైడ్ స్ఫటికంలో థోరియం-229 కేంద్రక గడియార వర్ణపటమితి."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ספינת מכולות בנמל מים עמוקים עם שחר — מסמלת את התנועה החוצת-גבולות, רב-מסילתית של ערך תאגידי באמצעות ISO 20022, פיננסים פתוחים ורשתות סליקה מבוססות פיקדונות מתויגים ב-2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

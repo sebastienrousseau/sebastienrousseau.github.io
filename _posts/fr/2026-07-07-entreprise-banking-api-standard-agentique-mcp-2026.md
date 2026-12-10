@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blocs lumineux interconnectés formant une chaîne sur un fond sombre — registre relié et nœuds de réseau, évoquant la surface d'API commune et lisible par machine qui manque encore aux rails de la banque d'entreprise à l'ère agentique"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

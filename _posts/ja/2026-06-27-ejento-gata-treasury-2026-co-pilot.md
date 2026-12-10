@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "現代的な銀行アトリウムを照らすトレーディングフロアの光 — SR 11-7 と EU AI Act の統制の下、ポリシー帯域内で日中流動性をリバランスするエージェント型トレジャリー・コ・パイロットを象徴"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

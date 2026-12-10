@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ステーブルコイン、トークン化預金、オープンバンキング、AI エージェント、FCA 規制、PSR 統合、ホールセールデジタル市場を示す英国決済近代化の図解"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/andrea-de-santis-gYINUebkIDg.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

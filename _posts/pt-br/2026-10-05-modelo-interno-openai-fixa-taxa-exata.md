@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Esferas de luz tridimensionais concêntricas e brilhantes: taxa de decaimento assintótica exata da cota de programação linear de Cohn-Elkies para empacotamento de esferas."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

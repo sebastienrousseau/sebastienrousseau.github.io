@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Архитектура финансового района Лондонского Сити, символизирующая ориентированное на результаты регулирование ИИ со стороны FCA и корпоративное управление в сфере финансовых услуг Великобритании."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

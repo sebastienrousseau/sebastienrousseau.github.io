@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "FCA ఫలితాల-ఆధారిత AI నియంత్రణ మరియు UK ఆర్థిక సేవల గవర్నెన్స్‌ను సూచించే లండన్ నగర ఆర్థిక జిల్లా నిర్మాణ శైలి."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

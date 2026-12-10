@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Un centro operativo bancario di notte, con analisti che monitorano dashboard di decisioni autonome, a rappresentare una governance misurabile dell'IA agentica."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "भोर के समय गहरे जल बंदरगाह पर एक कंटेनर पोत — 2026 में ISO 20022, ओपन फ़ाइनेंस और टोकनीकृत-जमा निपटान नेटवर्क के पार कॉर्पोरेट मूल्य की बहु-रेल, सीमा-पार आवाजाही का प्रतीक"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

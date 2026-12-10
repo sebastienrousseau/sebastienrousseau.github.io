@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Szklano-stalowe atrium parkietu bankowości korporacyjnej i inwestycyjnej — symbolizujące otwartoźródłowy, cloud-native stos CIB osadzony wokół FINOS, Linux Foundation i bibliotek w Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "破晓时分现代清算中心的钢制脉络——象征 ISO 20022 pain.001 与 pacs.008 作为可编程流动性的自主神经系统，贯通全球司库、SWIFT MX 与 CBPR+ 通道"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

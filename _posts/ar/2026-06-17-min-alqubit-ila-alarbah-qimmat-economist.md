@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "منظر من خشبة قمة Economist Impact الخامسة لتسويق الكم عالمياً 2026 في لندن — يرمز إلى انتقال تقنية الكم من بحوث الفيزياء إلى تدفقات عمل مؤسسية جاهزة"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

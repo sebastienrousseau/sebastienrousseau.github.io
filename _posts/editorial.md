@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A writing desk with a closed laptop, notepad, pen and a glass of water"
-banner_height: ""
-banner_width: ""
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "monthly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kapal kontainer di pelabuhan laut dalam saat fajar — melambangkan pergerakan nilai korporasi lintas batas multi-rel di seluruh ISO 20022, open finance, dan jaringan settlement tokenised deposit pada 2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

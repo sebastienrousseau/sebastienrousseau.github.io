@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "লেজার আলো প্রতিসরিত করা আলোকীয় কাচের প্রিজম: ভিয়েনা ও বেইজিংয়ে ক্যালসিয়াম ফ্লোরাইড কেলাসে থোরিয়াম-২২৯ নিউক্লীয় ঘড়ির বর্ণালিবীক্ষণ।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

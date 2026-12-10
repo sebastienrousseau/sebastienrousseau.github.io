@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọn okùn afárá ìdádúró irin lábẹ́ ìmọ́lẹ̀ ìjì — àmì àwọn ọ̀nà fallback aláṣàmúlò, ìmúpadàbọ̀sípò cyber, àti ilé-ìṣúra aláìléwu sí kùǹpútà kúántọ́m tí ń jẹ́ kí CIB máa wà lójú-ọ̀nà nígbà gbogbo lábẹ́ DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

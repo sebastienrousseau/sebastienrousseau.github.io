@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A bank operations centre at night with analysts monitoring autonomous decisioning dashboards, representing measurable agentic AI governance."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -296,7 +296,7 @@ Regulatorní krajina pro agentní AI se v první polovině roku 2026 vykrystaliz
 | Úplnost regulatorních důkazů | 20 % | Zásadní pro termín EU AI Act 2. srpna a nepřetržitou dohledovou připravenost |
 | Pokrytí úrovní autonomie | 15 % | Mírně snížena, aby odrážela, že klasifikace úrovní, ačkoli základní, je nyní spíše prahovým očekáváním než diferenciátorem |
 | Ekonomická odpovědnost | 15 % | Kritická pro soulad finančního ředitele/ROI vůči scénářům ziskového poolu a mezery ROTE od McKinsey |
-| Organizační připravenost | 10 % | Zjednodušena: strukturální správa a řízení je nezbytná, ale u institucí Tier 1 stále více samozřejmá | 
+| Organizační připravenost | 10 % | Zjednodušena: strukturální správa a řízení je nezbytná, ale u institucí Tier 1 stále více samozřejmá |
 | Globální regulatorní soulad | 15 % | Zvýšena: musí aktivně zohledňovat riziko koncentrace ICT třetích stran podle DORA, přeshraniční provádění agentů a skórování systémového stádního rizika |
 
 Kompozitní skóre pod 50 znamená, že instituce nedokáže obhájit své současné postavení v agentní AI před inspektorem SR 11-7, při on-site přezkumu PRA nebo při dohledovém posouzení EU AI Act. Skóre 50–74 znamená, že kontroly existují, ale ještě nejsou nepřetržité ani připravené na důkazy. Skóre 75–100 znamená, že správa a řízení je konkurenční aktivum, nikoli náklad na soulad.

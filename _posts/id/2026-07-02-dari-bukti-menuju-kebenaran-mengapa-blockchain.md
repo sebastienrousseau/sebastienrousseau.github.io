@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kisi buku besar terdistribusi abstrak yang mengkristal menjadi tulang punggung audit bersertifikat — memvisualisasikan peralihan dari audit retrospektif berbasis entitas ke jaminan blockchain berkelanjutan yang dapat diverifikasi secara kriptografis untuk perbankan grosir"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

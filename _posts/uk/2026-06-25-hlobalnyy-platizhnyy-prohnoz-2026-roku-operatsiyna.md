@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Світанковий вид із повітря на великий фінансовий центр на межі суші та моря — символ збігу агентської комерції, невидимих платежів і інфраструктури казначейства в режимі реального часу в глобальному платіжному циклі 2026 року"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

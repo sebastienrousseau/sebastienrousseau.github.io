@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "مخطط حزمة الامتثال يوضح مرونة DORA وشفافية قانون الذكاء الاصطناعي الأوروبي وسيادة البيانات ومخاطر التركيز السحابي وسجلات التدقيق وحوكمة النماذج ومقدمي الطرف الثالث"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

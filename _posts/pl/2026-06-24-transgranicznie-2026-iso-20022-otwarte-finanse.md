@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kontenerowiec w głębokowodnym porcie o świcie — symbolizujący wielotorowy, transgraniczny przepływ wartości korporacyjnej przez ISO 20022, otwarte finanse i sieci rozliczeniowe oparte na zdepozytowanych tokenach w 2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

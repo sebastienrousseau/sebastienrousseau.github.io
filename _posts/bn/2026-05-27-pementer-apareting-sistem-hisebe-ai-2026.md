@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "AI পেমেন্টস অপারেটিং সিস্টেম ডায়াগ্রাম — প্রতারণা স্কোরিং, মাল্টি-রেল রাউটিং, তারল্য পূর্বাভাস, ISO 20022 ডেটা, কমপ্লায়েন্স স্ক্রিনিং ও এক্সেপশন মেরামত"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

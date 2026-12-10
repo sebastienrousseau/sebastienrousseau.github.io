@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Μπλε φωτισμένες ίνες οπτικού δικτύου: Cloudflare Bootstrap CA, Let's Encrypt και η συγκέντρωση των αρχών πιστοποίησης στο WebPKI."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

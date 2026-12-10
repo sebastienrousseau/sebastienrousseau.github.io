@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Arterias de acero de un centro de compensación moderno al amanecer — símbolo de ISO 20022 pain.001 y pacs.008 como sistema nervioso autónomo que transporta liquidez programable a través de la tesorería global, SWIFT MX y CBPR+"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

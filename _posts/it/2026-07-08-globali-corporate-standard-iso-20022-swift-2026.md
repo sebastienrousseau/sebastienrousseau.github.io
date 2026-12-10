@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blocchi luminosi interconnessi che formano una catena su un campo scuro — messaggi ISO 20022 armonizzati che si risolvono in una rete connessa, a evocare la mappa globale mancante che trasforma i dati di pagamento strutturati in uno standard corporate utilizzabile"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

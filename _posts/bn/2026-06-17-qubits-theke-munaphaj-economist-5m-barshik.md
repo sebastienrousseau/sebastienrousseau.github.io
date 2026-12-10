@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "লন্ডনে Economist Impact-এর ৫ম বার্ষিক Commercialising Quantum Global 2026 সম্মেলনের মঞ্চ দৃশ্য — পদার্থবিদ্যা গবেষণা থেকে এন্টারপ্রাইজ-প্রস্তুত ওয়ার্কফ্লোয় কোয়ান্টাম প্রযুক্তির উত্তরণের প্রতীক"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

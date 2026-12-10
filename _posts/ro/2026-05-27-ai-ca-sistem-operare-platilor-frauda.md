@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramă a sistemului de operare AI pentru plăți: scoring de fraudă, rutare multi-rail, prognoza lichidității, date ISO 20022, screening de conformitate și repararea excepțiilor"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstrakcyjny horyzont zbiegających się linii sygnałowych — AI, media syntetyczne i szyny pieniądza programowalnego rozwiązujące się nad sylwetką banku, przywołujące nadzorczy skan ryzyka technologii wschodzących dla usług finansowych w 2026 roku"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

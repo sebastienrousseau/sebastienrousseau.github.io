@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Взаємоповʼязані сяючі блоки, що утворюють ланцюг на темному полі — гармонізовані повідомлення ISO 20022 складаються в єдину мережу, символізуючи відсутню глобальну карту, яка перетворює структуровані платіжні дані на придатний до застосування корпоративний стандарт"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

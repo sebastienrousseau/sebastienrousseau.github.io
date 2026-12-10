@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Схема продукту платіжних даних ISO 20022 зі структурованими адресами, кодами призначення, звірянням, виявленням шахрайства, прогнозуванням ліквідності, скринінгом санкцій та аналітичними продуктами"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/humphrey-muleba-1660004-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

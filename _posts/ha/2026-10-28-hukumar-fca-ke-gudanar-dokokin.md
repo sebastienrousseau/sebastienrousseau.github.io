@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Tsarin gine-ginen cibiyar hada-hadar kudi ta City of London da ke wakiltar tsarin dokokin AI na FCA mai dogaro da sakamako da kuma shugabancin ayyukan kudi na Birtaniya."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

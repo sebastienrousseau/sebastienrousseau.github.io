@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Reticolo astratto di registro distribuito che si cristallizza in una spina dorsale di audit certificata — visualizza il passaggio dagli audit retrospettivi per entità a un'assurance blockchain continua e verificabile crittograficamente per il banking all'ingrosso"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

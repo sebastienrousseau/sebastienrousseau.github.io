@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Mga kable ng steel suspension bridge sa ilalim ng storm light — sumisimbolo sa redundant fallback rails, cyber recovery at quantum-safe treasury na nagpapanatiling always-on ang isang corporate at investment bank sa ilalim ng DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

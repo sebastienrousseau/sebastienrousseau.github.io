@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "تركيب جوي تحريري من إخراج أليسيو سوغّيتي يُلمح إلى أنظمة متشابكة — السجل البصري المختار لعرض لوحة مجلس الإدارة لمؤشر البنية التحتية المصرفية 2026"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 में थोक भुगतान बदलाव का दृश्य रजिस्टर — ISO 20022, टोकनयुक्त जमा, रियल-टाइम रेल्स और सीमा पार परमाणुता पर मैसेजिंग माइग्रेशन से प्रोग्रामेबल निपटान की ओर।"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

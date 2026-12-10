@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "FCA च्या परिणाम-आधारित AI नियमनाचे आणि यूके वित्तीय सेवा गव्हर्नन्सचे प्रतिनिधित्व करणारी सिटी ऑफ लंडनच्या वित्तीय जिल्ह्याची वास्तुकला."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

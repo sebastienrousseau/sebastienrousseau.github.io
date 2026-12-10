@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ব্যাংকের জন্য এজেন্টিক ইঞ্জিনিয়ারিং আর্কিটেকচার ডায়াগ্রাম — spec-driven AI agents, গভর্ন্যান্স কন্ট্রোল প্লেন, কোয়ান্টাম-সেফ সাবস্ট্রেট, এবং লিগ্যাসি mainframe আধুনিকায়নের প্রবাহ"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

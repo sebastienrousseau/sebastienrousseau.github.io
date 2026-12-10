@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kurumsal düzeyde bir statik site üreticisinin mimari yol haritasını temsil eden soyut ve teknik bir arka plan."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ Yerel LLM hattı (`src/plugins/llm.rs`), yerel uç noktalara ulaşmak için ana 
 - [Avrupa Birliği, *Direktif (EU) 2019/882 (Avrupa Erişilebilirlik Yasası)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Avrupa Erişilebilirlik Yasası") ⧉. [Derleme zamanı WCAG kapısının karşılamak üzere tasarlandığı erişilebilirlik yükümlülüğü.]
 
 *Son inceleme Temmuz 2026. Özgün analiz, `static-site-generator` kod tabanının v0.0.41 sürümündeki incelemesine dayanmaktadır; kaynaklar alıntılanmıştır, yeniden üretilmemiştir. Sürüm numaraları ve özellik durumu hızla değişir; yeniden yayımlamadan önce depoya karşı doğrulayın. CC-BY-4.0 lisansı altında lisanslanmıştır.*
-

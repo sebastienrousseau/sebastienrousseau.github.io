@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Atrium de sticlă și oțel al unei săli de tranzacționare de corporate și investment banking — simbolizând stiva CIB open-source, cloud-native, ancorată acum în jurul FINOS, Linux Foundation și bibliotecilor Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Luz de mesa de operaciones sobre el atrio de un banco moderno — simboliza copilotos de tesorería agénticos que rebalancean liquidez intradía dentro de bandas de política, bajo controles SR 11-7 y EU AI Act"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "トレジャリーシステム、AI 予測、トークン化預金、リアルタイムレール、ステーブルコイン、バーチャル口座、FX、担保流動性を示すプログラマブル流動性アーキテクチャ図"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sepanduk kertas putih Seni Bina Perbankan 2026 memaparkan lapisan kriptografi, ISO 20022, dan orkestrasi berbilang landasan yang menumpu menjadi satu timbunan berdaya tahan"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

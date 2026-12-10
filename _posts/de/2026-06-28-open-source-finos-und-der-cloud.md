@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Glas- und Stahl-Atrium eines Corporate-Investment-Banking-Handelssaals — Sinnbild des quelloffenen, Cloud-nativen CIB-Stacks, der nun um FINOS, die Linux Foundation und Rust-Bibliotheken verankert ist"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

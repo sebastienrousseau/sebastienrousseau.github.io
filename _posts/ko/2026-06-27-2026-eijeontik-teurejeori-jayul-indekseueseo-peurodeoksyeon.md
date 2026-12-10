@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "현대식 은행 아트리움의 거래 플로어 조명 — SR 11-7 및 EU AI Act 통제 아래 정책 밴드 내에서 일중 유동성을 재조정하는 에이전틱 트레저리 코파일럿을 상징"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

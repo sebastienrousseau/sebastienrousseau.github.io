@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Một mạng lưới sổ cái phân tán trừu tượng kết tinh thành một xương sống kiểm toán được chứng nhận — minh họa sự chuyển đổi từ kiểm toán hồi cố dựa trên thực thể sang bảo đảm blockchain liên tục, có thể xác minh bằng mật mã cho ngân hàng bán buôn"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

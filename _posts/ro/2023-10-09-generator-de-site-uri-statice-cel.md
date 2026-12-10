@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Laptop oprit pe o masă albă cu un pahar cu apă în stânga și un pix, un carnet și o plantă în dreapta"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "כבלי גשר תלוי מפלדה תחת אור סערה — מסמלים מסילות גיבוי יתירות, התאוששות סייבר וגזברות עמידה-קוונטית השומרות על CIB פעיל-תמיד תחת DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Orizzonte astratto di linee di segnale convergenti — IA, media sintetici e binari di denaro programmabile che si risolvono sopra una silhouette bancaria, evocando una scansione supervisoriale del rischio tecnologico emergente per i servizi finanziari nel 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

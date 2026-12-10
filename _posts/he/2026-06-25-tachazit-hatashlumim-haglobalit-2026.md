@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "מבט אווירי בשחר על מרכז פיננסי מרכזי בקו המפגש בין יבשה לים — סמל להתכנסות מסחר סוכני, תשלומים מוטמעים ותשתית אוצר בזמן אמת במחזור התשלומים הגלובלי של 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

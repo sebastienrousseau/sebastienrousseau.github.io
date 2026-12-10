@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sơ đồ thị trường số bán buôn của Anh thể hiện gilt mã hóa, quyết toán, tài sản số, tiền gửi mã hóa, điều phối pháp lý và hạ tầng thị trường vốn"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "سفينة حاويات في ميناء عميق المياه عند الفجر — ترمز إلى الحركة متعددة القضبان وعابرة الحدود للقيمة المؤسسية عبر شبكات تسوية ISO 20022 والتمويل المفتوح والودائع المُرمَّزة في 2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

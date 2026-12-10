@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 için tokenize mevduat bankacılık mimarisi: ticari banka parası, dijital cüzdanlar, stablecoin'ler, CBDC'ler, tokenize gilt'ler ve Project Agorá mutabakat yollarını gösteriyor"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

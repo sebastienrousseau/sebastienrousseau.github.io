@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kriptográfiai hardver és bináris mintázatok, amelyek a NIST ECDSA elliptikus görbék kezdőértékeit, az lrand48 PRNG állapotait és az MI-kriptoanalízist szemléltetik."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

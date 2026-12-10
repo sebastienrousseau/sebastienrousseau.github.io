@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "สายเคเบิลของสะพานแขวนเหล็กภายใต้แสงพายุ — สื่อถึงเส้นทางสำรองที่ซ้อนทับ การกู้คืนหลังเหตุการณ์ไซเบอร์ และคลังควอนตัมเซฟที่ทำให้ธนาคารพาณิชย์และวาณิชธนกิจ (CIB) เดินเครื่องตลอดเวลาภายใต้ DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

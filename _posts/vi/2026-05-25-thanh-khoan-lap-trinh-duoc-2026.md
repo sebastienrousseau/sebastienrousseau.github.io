@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sơ đồ kiến trúc thanh khoản lập trình được hiển thị các hệ thống ngân quỹ, dự báo AI, tiền gửi tokenized, kênh thời gian thực, stablecoin, tài khoản ảo, FX và tính di động của tài sản thế chấp"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "लंदन के वित्तीय जिले का एक विहंगम दृश्य, जो 2026 के वैश्विक भुगतान परिचालन मॉडल—एजेंटिक, अदृश्य, वास्तविक-समय प्रवाहों—का प्रतिनिधित्व करता है।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

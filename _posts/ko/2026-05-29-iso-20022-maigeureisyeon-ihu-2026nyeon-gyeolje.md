@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "구조화 주소, 용도 코드, 대사, 사기 탐지, 유동성 예측, 제재 스크리닝, 분석 제품을 보여주는 ISO 20022 결제 데이터 제품 다이어그램"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/humphrey-muleba-1660004-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

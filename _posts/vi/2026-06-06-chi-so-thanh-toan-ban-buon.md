@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Bảng đăng ký trực quan cho dịch chuyển thanh toán bán buôn 2026 — di trú bản tin nhường chỗ cho quyết toán lập trình được qua ISO 20022, tiền gửi được mã hóa, đường ray thời gian thực và tính nguyên tử xuyên biên giới."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

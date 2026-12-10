@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Cables de un puente colgante de acero bajo luz de tormenta — simbolizan las vías de respaldo redundantes, la recuperación cibernética y la tesorería cuántico-segura que mantienen a un banco corporativo y de inversión siempre operativo bajo DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Диаграмма шестистолповой облачной архитектуры для 2026 года — AI-native, multi-cloud, serverless, edge, DevSecOps и устойчивый дизайн, с наложением исследований CloudCDN edge"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

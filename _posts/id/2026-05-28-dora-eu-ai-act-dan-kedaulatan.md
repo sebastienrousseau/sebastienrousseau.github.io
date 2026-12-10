@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram tumpukan kepatuhan menampilkan ketahanan DORA, transparansi UU AI Uni Eropa, kedaulatan data, risiko konsentrasi cloud, log audit, tata kelola model, dan penyedia pihak ketiga"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

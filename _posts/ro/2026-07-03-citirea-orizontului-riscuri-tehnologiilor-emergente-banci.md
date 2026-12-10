@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Orizont abstract de linii de semnal convergente — IA, media sintetice și șine de bani programabili rezolvându-se deasupra unei siluete bancare, evocând o scanare de supraveghere a riscului tehnologic emergent pentru serviciile financiare în 2026"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

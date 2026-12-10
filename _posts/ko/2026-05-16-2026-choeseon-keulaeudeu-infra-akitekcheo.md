@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026년 6대 기둥 클라우드 아키텍처 다이어그램 — AI 네이티브, 멀티클라우드, 서버리스, 엣지, DevSecOps, 지속 가능한 설계 및 CloudCDN 엣지 리서치 오버레이"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

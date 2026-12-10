@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Atrium na gilashi da ƙarfe na bene na ciniki na bankin saka hannun jari na kamfanoni — alama ce ta tarin CIB na cloud-native, na buɗewa, wanda yanzu ya dogara akan FINOS, Linux Foundation da ɗakunan karatu na Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

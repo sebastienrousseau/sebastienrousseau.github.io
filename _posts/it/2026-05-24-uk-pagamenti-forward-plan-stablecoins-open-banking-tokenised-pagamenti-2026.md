@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagramma di modernizzazione dei pagamenti nel Regno Unito che mostra stablecoin, depositi tokenizzati, open banking, agenti IA, regolamentazione FCA, consolidamento PSR e mercati digitali wholesale"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/andrea-de-santis-gYINUebkIDg.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

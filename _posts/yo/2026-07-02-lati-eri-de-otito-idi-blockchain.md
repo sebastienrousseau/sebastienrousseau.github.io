@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwọ̀n ìwé-àkọsílẹ̀ pínpín aláìlẹ́ye tí ó ń di ẹ̀yìn ìdúró àyẹ̀wò tí a fọwọ́sí — ó ń ṣàfihàn ìyípadà láti àwọn àyẹ̀wò ẹ̀yìn-ọ̀nà tí ó dá lórí ilé-iṣẹ́ sí ìdánilójú blockchain tí ó ń tẹ̀síwájú tí a lè fọwọ́sí lọ́nà ìṣírò fún ìfowópamọ́ oníṣòwò-nlá"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

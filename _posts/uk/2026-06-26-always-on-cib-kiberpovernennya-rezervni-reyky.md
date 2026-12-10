@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Сталеві троси підвісного мосту під штормовим світлом — символізують надлишкові резервні рейки, кіберповернення та квантово-безпечну казначейську функцію, що утримують CIB у режимі always-on під DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

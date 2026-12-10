@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "רובוט דמוי אדם לבן מדגם Pepper עם עיניים כהות גדולות, אוחז בטאבלט"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

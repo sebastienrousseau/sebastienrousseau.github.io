@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "একটি বিমূর্ত প্রযুক্তিগত পটভূমি, যা একটি এন্টারপ্রাইজ-গ্রেড স্ট্যাটিক সাইট জেনারেটরের স্থাপত্যিক রোডম্যাপকে উপস্থাপন করে।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "২০২৬ সালের টোকেনাইজড ডিপোজিট ব্যাংকিং আর্কিটেকচার যা বাণিজ্যিক ব্যাংক অর্থ, ডিজিটাল ওয়ালেট, স্টেবলকয়েন, CBDC, টোকেনাইজড গিল্টস এবং Project Agorá সেটেলমেন্ট পথ দেখাচ্ছে"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

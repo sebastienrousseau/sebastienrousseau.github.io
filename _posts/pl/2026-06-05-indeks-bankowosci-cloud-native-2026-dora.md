@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Wzór płytki obwodu drukowanego przechodzący w panoramę miasta — wizualny rejestr wybrany dla bankowości cloud-native: prymitywy inżynierii platformy wpięte w operacyjną tkankę banku."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

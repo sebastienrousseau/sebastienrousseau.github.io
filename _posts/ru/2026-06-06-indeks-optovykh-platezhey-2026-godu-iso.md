@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Визуальный регистр сдвига в оптовых платежах в 2026 году — миграция сообщений уступает место программируемому расчёту через ISO 20022, токенизированные депозиты, рельсы реального времени и трансграничную атомарность."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

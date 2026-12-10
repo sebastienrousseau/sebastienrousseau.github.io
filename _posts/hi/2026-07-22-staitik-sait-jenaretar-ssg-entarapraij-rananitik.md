@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "एक अमूर्त तकनीकी पृष्ठभूमि, जो एक एंटरप्राइज़-ग्रेड स्टैटिक साइट जेनरेटर के आर्किटेक्चरल रोडमैप का प्रतिनिधित्व करती है।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ HTML पार्सिंग परत को एक पूर्ण इन-म
 - [European Union, *निर्देश (EU) 2019/882 (यूरोपीय सुगम्यता अधिनियम)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [वह सुगम्यता बाध्यता जिसे संतुष्ट करने के लिए बिल्ड-टाइम WCAG गेट डिज़ाइन किया गया है।]
 
 *अंतिम समीक्षा जुलाई 2026। मूल विश्लेषण v0.0.41 पर `static-site-generator` कोडबेस के निरीक्षण पर आधारित; स्रोत उद्धृत किए गए हैं, पुनरुत्पादित नहीं। संस्करण संख्याएँ और सुविधा स्थिति तेज़ी से बदलती हैं, पुनःप्रकाशन से पूर्व रिपॉज़िटरी के विरुद्ध सत्यापित करें। CC-BY-4.0 के अंतर्गत लाइसेंस प्राप्त।*
-

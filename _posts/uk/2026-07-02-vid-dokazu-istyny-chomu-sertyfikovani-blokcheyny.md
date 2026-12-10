@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Абстрактна ґратка розподіленого реєстру, що кристалізується в сертифікований аудиторський хребет — ілюструє перехід від ретроспективних аудитів на основі суб'єкта до безперервного, криптографічно перевірюваного забезпечення блокчейну для оптового банківництва"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

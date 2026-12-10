@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "A writing desk with a closed laptop, notepad, pen and a glass of water"
-banner_height: ""
-banner_width: ""
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"
@@ -104,15 +104,15 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">FEATURED</p><h2>Latest story</h2></header>
 
 <article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">
-<img alt="Front of a server rack, rows of drive bays lit by green and amber status lights" src="https://cloudcdn.pro/stocks/images/domaintechnik-VHmBX7FnXw0-unsplash.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
+<a class="newsroom-featured-media" href="/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/index.html" title="Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution">
+<img alt="Glass office towers in a financial district, seen from street level against a clear blue sky" src="https://cloudcdn.pro/stocks/images/getty-images-f9bcOaV5zbU.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
 </a>
 <div class="newsroom-featured-body">
-<span class="newsroom-eyebrow">Mcp · Tool Poisoning · Agentic Ai</span>
-<h3><a href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement</a></h3>
-<p class="newsroom-meta"><time datetime="2026-12-03">December 3, 2026</time> · Sebastien Rousseau</p>
-<p>The Model Context Protocol hands attacker-controlled text straight to the model, and a cross-framework measurement of 12 frameworks and 18 models shows that the model, not the framework, is the only thing standing in the way.</p>
-<p><a class="pill ghost" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">Read the full story</a></p>
+<span class="newsroom-eyebrow">Agentic Payments · Wholesale Payments · Agentic Ai</span>
+<h3><a href="/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/index.html" title="Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution">Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-09">December 9, 2026</time> · Sebastien Rousseau</p>
+<p>Wholesale payments are already automated. What they lack is a controlled way to delegate the decisions around them, and that, more than faster execution, is the case for agentic payments.</p>
+<p><a class="pill ghost" href="/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/index.html" title="Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution">Read the full story</a></p>
 </div>
 </article>
 
@@ -127,7 +127,7 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
 <h3><a href="https://news.bankingonai.co/" rel="noopener">Banking On AI</a></h3>
-<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 38 articles on Medium</p>
+<p class="newsroom-meta">Build the Bank of Tomorrow. Intelligently. · 44 articles on Medium</p>
 <p class="newsroom-excerpt">Agentic AI, model risk and AI governance for banks and payments. Every story there links back to its original here.</p>
 </div>
 </article>
@@ -161,6 +161,18 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">ARCHIVE</p><h2>All news stories and articles</h2></header>
 
 <div class="newsroom-grid">
+
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement" aria-label="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">
+<img alt="Front of a server rack, rows of drive bays lit by green and amber status lights" src="https://cloudcdn.pro/stocks/images/domaintechnik-VHmBX7FnXw0-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Mcp · Tool Poisoning · Agentic Ai</span>
+<h3><a href="/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/index.html" title="Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement">Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement</a></h3>
+<p class="newsroom-meta"><time datetime="2026-12-03">December 3, 2026</time> · Sebastien Rousseau</p>
+<p class="newsroom-excerpt">The Model Context Protocol hands attacker-controlled text straight to the model, and a cross-framework measurement of 12 frameworks and 18 models shows that the model, not the framework, is the only thing standing in the way.</p>
+</div>
+</article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-12-02-spot-checking-cloud-ai-inference/index.html" title="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees" aria-label="Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees">

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán ètò ìdọgba owó tokenised BlackRock — BRSRV OnChain Shares àti ẹ̀ka ìpín BSTBL ERC-20 pẹ̀lú àwọn ìṣàn ìpamọ́ GENIUS Act"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

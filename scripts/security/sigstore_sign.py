@@ -128,7 +128,7 @@ def _preflight() -> tuple[dict | None, int]:
 
     Returns ``(cfg, 0)`` when signing should proceed. A missing config or
     absent cosign is a deliberate skip (rc 0) — signing is opt-in — whereas
-    an unbuilt ``public/`` is a real error (rc 1).
+    an unbuilt ``public/`` or a missing signing key is a real error (rc 1).
     """
     cfg = _load_config()
     if cfg is None:
@@ -142,6 +142,13 @@ def _preflight() -> tuple[dict | None, int]:
         return None, 0
     if not PUBLIC.is_dir():
         print("sigstore: public/ not built — run ./build.sh first", file=sys.stderr)
+        return None, 1
+    # The config opts in, so a missing key is an error, reported once
+    # rather than as one failure per article.
+    key_var = cfg.get("key_env_var", "COSIGN_KEY_PATH")
+    key_path = os.environ.get(key_var)
+    if not key_path or not Path(key_path).is_file():
+        print(f"sigstore: {key_var} does not name a key file — signing skipped", file=sys.stderr)
         return None, 1
     return cfg, 0
 

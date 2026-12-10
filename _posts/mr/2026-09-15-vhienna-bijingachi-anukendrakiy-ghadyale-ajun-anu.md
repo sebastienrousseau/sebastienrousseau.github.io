@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "लेसर प्रकाशाचे अपवर्तन करणारा प्रकाशीय काचेचा लोलक: व्हिएन्ना आणि बीजिंगमध्ये कॅल्शियम फ्लोराइड स्फटिकातील थोरियम-२२९ अणुकेंद्रकीय घड्याळाचे वर्णपटमापन."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

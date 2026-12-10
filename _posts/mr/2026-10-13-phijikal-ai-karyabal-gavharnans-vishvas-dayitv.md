@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "लंडनमधील Economist Enterprise Physical AI and Robotics Summit च्या व्यासपीठावर Kier Group च्या COO Louisa Finlay आणि सहकारी पॅनेलिस्ट फिजिकल AI आणि कार्यबल गव्हर्नन्सवर चर्चा करताना"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/louisa-finlay-kier-group-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

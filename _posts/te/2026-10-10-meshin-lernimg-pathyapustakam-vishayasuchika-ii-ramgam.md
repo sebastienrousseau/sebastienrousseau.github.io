@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "త్రిమితీయ గణాంక లెర్నింగ్ మానిఫోల్డ్, జాలకం: Foundations of Machine Learning, PAC లెర్నింగ్, Rademacher సంక్లిష్టత, VC-కొలత."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-9.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "폭풍우 빛 아래 강철 현수교 케이블 — DORA 아래에서 CIB를 상시 가동 상태로 유지하는 이중화된 대체 레일, 사이버 복구, 양자내성 트레저리를 상징"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

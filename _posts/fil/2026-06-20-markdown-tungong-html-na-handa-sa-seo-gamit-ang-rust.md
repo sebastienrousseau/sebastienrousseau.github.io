@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Arkitekturang heometriya sa ilalim ng nakabalangkas na liwanag — sumasalamin sa papel ng HTML Generator bilang compile-gated na pipeline mula Markdown patungong HTML para sa naa-access, handa sa SEO, at sandboxed na imprastraktura ng paglalathala"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "সার্কিট-বোর্ড প্যাটার্ন একটি শহুরে স্কাইলাইনে রূপান্তরিত হচ্ছে — ক্লাউড-নেটিভ ব্যাংকিংয়ের জন্য নির্বাচিত ভিজ্যুয়াল রেজিস্টার: প্ল্যাটফর্ম ইঞ্জিনিয়ারিং প্রিমিটিভ ব্যাংকের পরিচালনা কাঠামোয় সেলাই করা।"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

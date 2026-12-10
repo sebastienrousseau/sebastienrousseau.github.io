@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstrakter Horizont konvergierender Signallinien — KI, synthetische Medien und programmierbare Geldschienen, die sich über einer Bankensilhouette auflösen und einen aufsichtsrechtlichen Scan des aufkommenden Technologierisikos für Finanzdienstleistungen 2026 heraufbeschwören"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

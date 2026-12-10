@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "هندسة معمارية هندسية تحت إضاءة منظّمة — ترمز إلى دور HTML Generator بوصفه خط أنابيب مُحكَم التحويل من Markdown إلى HTML لبنية تحتية نشر آمنة وخاضعة للامتثال"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

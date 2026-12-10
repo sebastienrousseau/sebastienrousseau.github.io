@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Kabel jembatan gantung baja di bawah cahaya badai — melambangkan rel cadangan yang redundan, pemulihan siber, dan tresuri quantum-safe yang menjaga bank korporasi dan investasi tetap always-on di bawah DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

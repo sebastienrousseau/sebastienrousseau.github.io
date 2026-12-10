@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 बैंकिंग वास्तुकला श्वेत पत्र बैनर — क्रिप्टोग्राफिक, ISO 20022 और मल्टी-रेल ऑर्केस्ट्रेशन परतें एक लचीले स्टैक में एकीकृत"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

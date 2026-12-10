@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "런던의 Economist Enterprise Physical AI and Robotics Summit에서 Kenneth Cukier와 인메모리 연산 아키텍처와 칩렛 배치에 대해 이야기하는 Mythic AI CEO Taner Ozcelik"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

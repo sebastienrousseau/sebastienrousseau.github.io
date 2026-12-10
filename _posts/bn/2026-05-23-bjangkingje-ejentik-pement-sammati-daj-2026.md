@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "অ্যাজেন্টিক পেমেন্টস আর্কিটেকচার ডায়াগ্রাম, যেখানে AI এজেন্ট, সম্মতি ম্যান্ডেট, টোকেনাইজড ক্রেডেনশিয়াল, কার্ড নেটওয়ার্ক, ব্যাংক, মার্চেন্ট এবং অডিট ট্রেইল দেখানো হয়েছে"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/ai-robot-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

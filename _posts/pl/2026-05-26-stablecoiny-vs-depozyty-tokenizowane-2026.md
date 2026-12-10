@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram porownawczy przedstawiajacy stablecoiny, depozyty tokenizowane, pieniadz banku komercyjnego, aktywa rezerwowe, portfele, rozliczenie, plynnosc oraz bilanse bankow"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/pixabay-210547-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

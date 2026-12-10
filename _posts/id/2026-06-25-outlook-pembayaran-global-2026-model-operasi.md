@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Pemandangan udara fajar pusat keuangan utama di tepi darat dan laut — melambangkan konvergensi perdagangan agentik, pembayaran tertanam, dan infrastruktur tresuri real-time dalam siklus pembayaran global 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

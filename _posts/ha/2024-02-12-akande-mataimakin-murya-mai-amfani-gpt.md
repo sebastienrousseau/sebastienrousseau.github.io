@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Wani farin, zagaye kuma na zamani na'ura"
-banner_height: "100vh"
-banner_width: "100vw"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"

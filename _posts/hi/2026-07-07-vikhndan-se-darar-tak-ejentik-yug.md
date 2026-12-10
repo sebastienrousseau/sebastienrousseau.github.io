@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "गहरे मैदान में एक श्रृंखला बनाते हुए परस्पर जुड़े चमकीले ब्लॉक — जुड़े हुए बहीखाते और नेटवर्क नोड, उस साझा, मशीन-पठनीय API सतह को दर्शाते हैं जिसकी कॉर्पोरेट बैंकिंग रेल में एजेंटिक युग में अब भी कमी है"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

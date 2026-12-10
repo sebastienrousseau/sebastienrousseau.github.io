@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ISO 20022 pacs.008 কাঠামোগত ঠিকানার চিত্রচিহ্ন — TwnNm এবং Ctry হাইলাইট সহ ক্রস-বর্ডার পেমেন্ট বার্তার ক্ষেত্রসমূহ"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

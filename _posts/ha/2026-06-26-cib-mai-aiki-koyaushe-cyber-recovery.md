@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Igiyoyin gada na ƙarfe a ƙarƙashin hasken hadari — alama ce ta hanyoyin fallback masu maimaitawa, dawowa daga harin cyber da treasury mai aminci ga ƙididdigar quantum waɗanda ke ci gaba da kiyaye CIB a kullum a ƙarƙashin DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

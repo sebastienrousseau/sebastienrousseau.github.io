@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Скляно-сталевий атріум торгового залу корпоративно-інвестиційного банку — символізує опенсорсний, cloud-native стек CIB, що тепер тримається на FINOS, Linux Foundation і бібліотеках на Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

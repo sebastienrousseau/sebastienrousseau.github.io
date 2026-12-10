@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blok-blok bercahaya yang saling terhubung membentuk rantai di atas bidang gelap — ledger dan simpul jaringan yang terhubung, membangkitkan permukaan API yang seragam dan dapat dibaca mesin yang masih belum dimiliki rel perbankan korporasi di era agentik"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

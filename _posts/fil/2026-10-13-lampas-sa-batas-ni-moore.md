@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Si Taner Ozcelik, CEO ng Mythic AI, habang tinatalakay ang in-memory compute architecture at ang paggamit ng chiplets kasama si Kenneth Cukier sa Economist Enterprise Physical AI and Robotics Summit sa London"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/taner-ozcelik-mythic-ai-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

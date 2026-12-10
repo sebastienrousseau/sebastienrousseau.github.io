@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zane na zamanantar da tsarin biyan kuɗi na UK yana nuna stablecoins, tokenised deposits, open banking, wakilai na AI, ƙa'idodin FCA, haɗuwar PSR, da kasuwannin dijital na jimla"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/andrea-de-santis-gYINUebkIDg.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

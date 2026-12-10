@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "भोर में आधुनिक क्लियरिंग केंद्र की इस्पात धमनियाँ — ISO 20022 pain.001 और pacs.008 का प्रतीक, जो वैश्विक ट्रेज़री, SWIFT MX और CBPR+ रेलों के पार प्रोग्रामेबल तरलता ढोने वाले स्वायत्त तंत्रिका तंत्र के रूप में"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "నీలి కాంతిలో మెరిసే ఫైబర్-ఆప్టిక్ నెట్‌వర్క్ పోగులు: Cloudflare Bootstrap CA, Let's Encrypt, WebPKIలో సర్టిఫికెట్ అథారిటీల కేంద్రీకరణ."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sander-weeteling-KABfjuSOx74.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

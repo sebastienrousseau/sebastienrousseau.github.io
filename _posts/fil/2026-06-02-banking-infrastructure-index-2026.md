@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Isang editorial aerial composition ni Miguel Sousa na nagpapahiwatig ng magkakaugnay na sistema — ang visual register na napili para sa board-level dashboard view ng 2026 Banking Infrastructure Index"
-banner_height: "800"
-banner_width: "1200"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

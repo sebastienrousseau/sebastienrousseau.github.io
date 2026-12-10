@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "런던에서 열린 Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 무대 전경 — 양자 기술이 물리학 연구에서 기업용 워크플로로 전환되는 흐름을 상징"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

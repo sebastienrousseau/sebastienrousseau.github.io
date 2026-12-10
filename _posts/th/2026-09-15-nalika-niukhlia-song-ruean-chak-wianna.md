@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ปริซึมแก้วเชิงแสงหักเหแสงเลเซอร์: สเปกโทรสโกปีของนาฬิกานิวเคลียร์ทอเรียม-229 ในผลึกแคลเซียมฟลูออไรด์ที่เวียนนาและปักกิ่ง"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Không gian làm việc cộng tác hiện đại minh họa tự động hóa quy trình công việc bằng AI tác tử, mức độ phơi nhiễm tác vụ và những dịch chuyển trên thị trường lao động doanh nghiệp."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

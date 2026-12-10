@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ప్రకాశించే ఏకకేంద్రక త్రిమితీయ కాంతి గోళాలు: Cohn-Elkies గోళ ప్యాకింగ్ రేఖీయ ప్రోగ్రామింగ్ హద్దు కచ్చితమైన అనంతస్పర్శి క్షయ రేటు."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1598"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

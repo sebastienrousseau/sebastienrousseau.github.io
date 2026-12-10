@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Louisa Finlay، مدیر ارشد عملیات Kier Group، و دیگر اعضای پنل در حال گفت‌وگو دربارهٔ هوش مصنوعی فیزیکی و حکمرانی نیروی کار در اجلاس Economist Enterprise Physical AI and Robotics لندن"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1080"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/louisa-finlay-kier-group-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

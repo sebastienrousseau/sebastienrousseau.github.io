@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Діаграма архітектури агентичної інженерії для банків — spec-driven агенти ШІ, площина управління, квантово-безпечний субстрат та потоки модернізації застарілого mainframe"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Góc nhìn bình minh từ trên cao tại một trung tâm tài chính lớn ở ranh giới đất liền và biển — biểu trưng cho sự hội tụ của thương mại tác nhân, thanh toán nhúng vô hình và hạ tầng kho bạc theo thời gian thực trong chu kỳ thanh toán toàn cầu 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

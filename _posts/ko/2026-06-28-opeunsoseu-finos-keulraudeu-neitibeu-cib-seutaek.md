@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "기업 투자은행 트레이딩 플로어의 유리와 강철 아트리움 — FINOS, Linux Foundation, Rust 라이브러리를 중심으로 자리 잡은 오픈소스 클라우드 네이티브 CIB 스택을 상징"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "লন্ডনের আর্থিক জেলার একটি আকাশ-দৃশ্য, যা এজেন্টিক, অদৃশ্য ও রিয়েল-টাইম প্রবাহের ২০২৬ বৈশ্বিক পেমেন্ট অপারেটিং মডেলের প্রতিনিধিত্ব করে।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ο Kenneth Cukier και ο Sebastian Jonas συζητούν επί σκηνής για τα ανθρωποειδή και τα λειτουργικά ρομπότ στο Economist Enterprise Physical AI and Robotics Summit στο Λονδίνο"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/kenneth-cukier-sebastian-jonas-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

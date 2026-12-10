@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vista aérea ao amanhecer de um grande centro financeiro na fronteira entre terra e mar — simbolizando a convergência do comércio agêntico, dos pagamentos invisíveis e da infraestrutura de tesouraria em tempo real no ciclo global de pagamentos de 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

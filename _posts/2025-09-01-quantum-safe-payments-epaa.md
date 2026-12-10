@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Quantum computing circuit board in blue light"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-nodes.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Absztrakt technikai háttér, amely egy vállalati szintű statikus oldalgenerátor architekturális ütemtervét jelképezi."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ A `DepGraph` feltöltése és a `--incremental` kapcsoló bekötése. Az inkreme
 - [Európai Unió, *(EU) 2019/882 irányelv (európai akadálymentesítési irányelv)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — európai akadálymentesítési irányelv") ⧉. [Az akadálymentességi kötelezettség, amelynek kielégítésére a fordítási idejű WCAG-kaput tervezték.]
 
 *Utoljára felülvizsgálva: 2026. július. Az eredeti elemzés a `static-site-generator` kódbázisának v0.0.41 verziójú vizsgálatán alapul; a források hivatkozottak, nem reprodukáltak. A verziószámok és a funkcióállapot gyorsan változik, újraközlés előtt ellenőrizze a tárolóval szemben. CC-BY-4.0 licenc alatt.*
-

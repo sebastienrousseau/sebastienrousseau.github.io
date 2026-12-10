@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "तूफ़ानी प्रकाश में स्टील के निलंबन-पुल के तार — DORA के तहत एक CIB को सदैव-चालू रखने वाली अनावश्यक फ़ॉलबैक रेल्स, साइबर रिकवरी और क्वांटम-सुरक्षित ट्रेज़री का प्रतीक"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

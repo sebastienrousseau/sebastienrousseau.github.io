@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "एक डेवलपर टर्मिनल का क्लोज़-अप, जिसमें Rust कंपाइलर का आउटपुट स्क्रॉल हो रहा है — एक एंटरप्राइज़ बैंकिंग प्रमाणीकरण संपदा के नीचे विद्यमान मेमोरी-सेफ़, अंकेक्षण-योग्य क्रिप्टोग्राफ़िक आधार का दृश्यमान अनुशासन"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

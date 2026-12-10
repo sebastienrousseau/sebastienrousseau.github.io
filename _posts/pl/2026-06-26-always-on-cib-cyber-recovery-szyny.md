@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Stalowe liny mostu wiszącego w burzowym świetle — symbolizujące redundantne szyny zapasowe, cyber recovery i kwantowo bezpieczny treasury utrzymujące CIB w trybie always-on pod DORA"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Sơ đồ hệ điều hành AI cho thanh toán mô tả chấm điểm gian lận, định tuyến đa kênh, dự báo thanh khoản, dữ liệu ISO 20022, sàng lọc tuân thủ và sửa chữa ngoại lệ"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "สถาปัตยกรรม cloud native banking ปี 2026 แสดง Kubernetes, การอยู่ร่วมกันของ VM, ความยืดหยุ่น DORA, sovereign cloud, การสังเกตการณ์ และการวิศวกรรมแพลตฟอร์มธนาคาร"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/freeman-zhou-oV9hp8wXkPE.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

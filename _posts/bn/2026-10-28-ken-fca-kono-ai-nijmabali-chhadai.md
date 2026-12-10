@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "FCA-এর ফলাফল-ভিত্তিক AI নিয়ন্ত্রণ এবং যুক্তরাজ্যের আর্থিক পরিষেবা গভর্ন্যান্সের প্রতিনিধিত্বকারী সিটি অব লন্ডনের আর্থিক জেলার স্থাপত্য।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/brett-sayles-7963572.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

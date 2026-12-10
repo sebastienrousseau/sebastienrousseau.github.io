@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Poste de développeur en lumière tamisée — symbolisant des dotfiles agent-conscients, reproductibles et sécurisés pour serveurs MCP, signature SLSA, secrets age/SOPS et parité multi-shell"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "2026 için altı sütunlu bulut mimarisi diyagramı — AI-yerel, çoklu bulut, sunucusuz, uç, DevSecOps ve sürdürülebilir tasarım, CloudCDN uç araştırması katmanı ile"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2477"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

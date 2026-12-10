@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Prim-plan al unui terminal de dezvoltator care derulează ieșirea compilatorului Rust — disciplina vizibilă a unui substrat criptografic sigur pentru memorie și auditabil, sub un parc de autentificare bancar de întreprindere"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

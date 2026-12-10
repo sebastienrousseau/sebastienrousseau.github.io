@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "深色背景上环环相扣、熠熠生辉的区块连成一条链——互联的账本与网络节点，映射出智能体时代企业银行渠道仍然缺失的那层通用、机器可读的 API 界面"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

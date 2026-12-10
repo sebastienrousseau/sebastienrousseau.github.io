@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "سجل بصري لتحوُّل المدفوعات بالجملة في 2026 — ترحيل الرسائل يُفسح المجال لتسوية قابلة للبرمجة عبر ISO 20022 والودائع المرمَّزة والمسارات الفورية والذرية عبر الحدود."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

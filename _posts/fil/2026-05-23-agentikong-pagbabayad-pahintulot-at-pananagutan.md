@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram ng arkitektura ng agentikong pagbabayad na nagpapakita ng mga AI agent, mandato ng pahintulot, tokenisadong kredensyal, mga card network, bangko, mangangalakal, at audit trail"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/ai-robot-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "किसी कॉर्पोरेट-निवेश-बैंकिंग ट्रेडिंग फ़्लोर का काँच और स्टील का प्रांगण — FINOS, Linux Foundation और Rust पुस्तकालयों पर अब केंद्रित ओपन-सोर्स, क्लाउड-नेटिव CIB स्टैक का प्रतीक"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Οπτικό γυάλινο πρίσμα που διαθλά φως λέιζερ: φασματοσκοπία πυρηνικού ρολογιού θορίου-229 σε κρύσταλλο φθοριούχου ασβεστίου στη Βιέννη και στο Πεκίνο."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/michael-dziedzic--LFxVNhopfs.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

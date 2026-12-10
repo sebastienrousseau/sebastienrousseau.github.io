@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Hangen sama na yankin kuɗi na duniya da safiya — alama ce ta safiyar post-quantum don banki na kasuwanci da na zuba jari da kuma sauyawa daga KyberLib zuwa tarin biyan kuɗi mai juriya ga quantum a fadin dukan kamfani"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

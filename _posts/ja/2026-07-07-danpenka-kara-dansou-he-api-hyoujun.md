@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "暗いフィールドを横断して鎖を形づくる、相互に連結した発光ブロック——連結された台帳とネットワークのノードが、エージェント時代においてコーポレートバンキングの決済基盤がなお欠いている共通の機械可読なAPI面を想起させる"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

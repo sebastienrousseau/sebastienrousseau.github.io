@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ভোরের আলোয় একটি বৈশ্বিক আর্থিক জেলার আকাশ-দৃশ্য — কর্পোরেট ও বিনিয়োগ ব্যাংকিংয়ের জন্য পোস্ট-কোয়ান্টাম ভোর এবং KyberLib থেকে এন্টারপ্রাইজব্যাপী কোয়ান্টাম-প্রতিরোধী পেমেন্ট স্ট্যাকে রূপান্তরের প্রতীক"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

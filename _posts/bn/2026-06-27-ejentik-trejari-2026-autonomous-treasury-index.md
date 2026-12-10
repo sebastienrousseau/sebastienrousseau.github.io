@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "আধুনিক ব্যাংক অ্যাট্রিয়ামের ওপর ট্রেডিং-ফ্লোরের আলো — SR 11-7 ও EU AI Act নিয়ন্ত্রণের অধীনে নীতি ব্যান্ডের ভেতরে ইন্ট্রাডে তারল্য পুনঃসামঞ্জস্য করা এজেন্টিক ট্রেজারি কো-পাইলটের প্রতীক"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

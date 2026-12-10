@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Àwòrán ìfiwéra tí ó fi stablecoins, àwọn ìfowópamọ́ tókènì, owó bánkì òwò, àwọn dúkìá àkójọpọ̀, àwọn àpamọ́wọ́, ìpinnu owó, owó tó ń sàn, àti ìwé ìṣirò bánkì hàn"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/pixabay-210547-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Các khối phát sáng liên kết với nhau tạo thành một chuỗi trên nền tối — các thông điệp ISO 20022 đã hài hòa hóa hội tụ thành một mạng lưới kết nối, gợi lên tấm bản đồ toàn cầu còn thiếu biến dữ liệu thanh toán có cấu trúc thành một chuẩn doanh nghiệp khả dụng"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

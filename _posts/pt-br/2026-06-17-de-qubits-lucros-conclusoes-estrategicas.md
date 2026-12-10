@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Vista do palco do summit Economist Impact 5th Annual Commercialising Quantum Global 2026, em Londres — simbolizando a transição da tecnologia quântica da pesquisa em física para fluxos de trabalho prontos para a empresa"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
 cdn: "https://cloudcdn.pro"

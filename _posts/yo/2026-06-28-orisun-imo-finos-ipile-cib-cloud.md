@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Atrium gíláàsì àti irin ti ilẹ̀ ìṣòwò báńkì àjọṣe àti ìnáwó — àmì ìpọ̀ orísun-ìmọ̀, ìpilẹ̀ CIB cloud-native tó wà báyìí lórí FINOS, Linux Foundation, àti àwọn ilé-ìpamọ́ Rust"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2131"
 banner: "https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstraktní technické pozadí představující architektonický plán generátoru statických webů podnikové úrovně."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ Naplnění `DepGraph` a napojení přepínače `--incremental`. Inkrementální 
 - [Evropská unie, *Směrnice (EU) 2019/882 (evropský akt o přístupnosti)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — evropský akt o přístupnosti") ⧉. [Povinnost přístupnosti, kterou má brána WCAG při sestavení splňovat.]
 
 *Naposledy revidováno v červenci 2026. Původní analýza vychází z inspekce kódové báze `static-site-generator` ve verzi 0.0.41; zdroje jsou citovány, nikoli reprodukovány. Čísla verzí a stav funkcí se rychle mění, před opětovnou publikací ověřte proti repozitáři. Licencováno pod CC-BY-4.0.*
-

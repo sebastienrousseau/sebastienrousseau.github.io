@@ -2,8 +2,8 @@
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ภาพระยะใกล้ของเทอร์มินัลนักพัฒนาที่เลื่อนแสดงเอาต์พุตของคอมไพเลอร์ Rust — วินัยที่มองเห็นได้ของรากฐานเชิงเข้ารหัสที่ปลอดภัยทางหน่วยความจำและตรวจสอบได้ ภายใต้ฐานยืนยันตัวตนของธนาคารระดับองค์กร"
-banner_height: "1597"
-banner_width: "2584"
+banner_height: "1596"
+banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

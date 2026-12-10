@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ISO 20022 pacs.008 structured address diagram — cross-border payment message fields with TwnNm and Ctry highlighted"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "आधुनिक बैंक एट्रियम पर ट्रेडिंग-फ़्लोर की रोशनी — SR 11-7 और EU AI Act नियंत्रणों के तहत नीति बैंडों के भीतर इंट्राडे तरलता को पुनर्संतुलित करते एजेंटिक ट्रेज़री को-पायलट का प्रतीक"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

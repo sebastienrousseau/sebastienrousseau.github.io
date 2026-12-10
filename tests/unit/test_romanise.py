@@ -125,3 +125,19 @@ def test_a_real_zh_hant_title_still_derives():
     """The bound and the empty-body guard must not touch normal input."""
     out = derive_slug("讀懂銀行的新興技術風險地平線", "zh-hant", "2026")
     assert out == "dudong-yinhang-xinxing-jishu-fengxian-dipingxian-tw"
+
+
+def test_latin_letters_nfkd_cannot_fold_are_kept():
+    """ł and ß have no decomposition, so NFKD leaves them and the ASCII
+    filter used to drop them: "Płatności" lost its first syllable."""
+    assert romanise("Płatności Łódź", "pl") == "Platnosci Lodz"
+    assert romanise("Großbanken", "de") == "Grossbanken"
+    assert slugify("Płatności agentowe w bankowości hurtowej", "pl").startswith("platnosci-")
+
+
+def test_devanagari_independent_candra_vowels_are_kept():
+    """The tables held the vowel signs (ॉ ॅ ॊ) but not the independent
+    letters, so "ऑडिट" (audit) romanised to "dit"."""
+    assert romanise("ऑडिट", "hi") == "odit"
+    assert romanise("ऑडिट", "mr") == "odit"
+    assert romanise("ऍ ऒ", "hi") == "e o"

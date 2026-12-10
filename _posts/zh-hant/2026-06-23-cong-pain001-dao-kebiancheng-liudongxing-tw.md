@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "黎明時分現代清算中心的鋼鐵動脈——象徵 ISO 20022 pain.001 與 pacs.008 作為跨全球國庫、SWIFT MX 與 CBPR+ 軌道承載可程式化流動性的自律神經系統"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

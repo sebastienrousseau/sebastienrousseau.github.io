@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "NIST ECDSA উপবৃত্তাকার কার্ভ সিড, lrand48 PRNG অবস্থা এবং AI ক্রিপ্টঅ্যানালাইসিস চিত্রিত করা ক্রিপ্টোগ্রাফিক হার্ডওয়্যার এবং বাইনারি প্যাটার্ন।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

@@ -7,6 +7,9 @@
     "@lhci/cli": "0.14.0"
   },
   "overrides": {
+    "@lhci/cli": {
+      "chrome-launcher": "1.2.3"
+    },
     "@puppeteer/browsers": "^3.0.2",
     "argparse": "^2.0.1",
     "basic-ftp": "^6.2.4",

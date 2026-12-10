@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstract blue light field, representing post-quantum cryptography for financial systems."
-banner_height: "1000"
-banner_width: "1600"
+banner_height: "1187"
+banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA-1920.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "monthly"

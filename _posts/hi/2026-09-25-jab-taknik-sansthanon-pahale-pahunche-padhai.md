@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "सफ़ेद मेहराबदार स्थापत्य गलियारा: संस्थागत शासन और उच्च शिक्षा में जनरेटिव AI पर MIT की AI समिति के निष्कर्ष।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/gdtography-911758.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

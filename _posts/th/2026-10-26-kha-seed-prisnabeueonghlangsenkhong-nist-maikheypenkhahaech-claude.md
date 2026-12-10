@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ฮาร์ดแวร์วิทยาการรหัสลับและรูปแบบเลขฐานสองที่แสดงถึงค่า Seed ของเส้นโค้งเชิงวงรี NIST ECDSA สถานะ PRNG ของ lrand48 และการวิเคราะห์รหัสลับด้วย AI"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-NRWhMzpq8z4.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

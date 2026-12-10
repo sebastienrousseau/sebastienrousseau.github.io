@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "एजेंटिक भुगतान वास्तुकला आरेख — AI एजेंट, सहमति आदेश, टोकनीकृत क्रेडेंशियल, कार्ड नेटवर्क, बैंक, व्यापारी और ऑडिट ट्रेल"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/ai-robot-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

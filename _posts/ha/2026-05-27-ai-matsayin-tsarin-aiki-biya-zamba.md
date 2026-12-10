@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Zane na tsarin aiki na AI na biya wanda yake nuna ƙididdigar zamba, tuƙi mai hanyoyi da yawa, hasashen ruwa-ruwa, bayanan ISO 20022, tantance bin doka, da gyaran biya"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

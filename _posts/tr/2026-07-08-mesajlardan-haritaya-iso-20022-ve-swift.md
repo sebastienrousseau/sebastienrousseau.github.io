@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Karanlık bir zemin boyunca zincir oluşturan, birbirine bağlı ışıltılı bloklar — bağlı bir ağa dönüşen uyumlaştırılmış ISO 20022 mesajları, yapılandırılmış ödeme verisini kullanılabilir bir kurumsal standarda çeviren eksik küresel haritayı çağrıştırır"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

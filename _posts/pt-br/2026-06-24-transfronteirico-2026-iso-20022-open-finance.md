@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Navio porta-contêineres em porto de águas profundas ao amanhecer — simbolizando a movimentação multi-trilho e transfronteiriça do valor corporativo via ISO 20022, open finance e redes de liquidação por depósitos tokenizados em 2026"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

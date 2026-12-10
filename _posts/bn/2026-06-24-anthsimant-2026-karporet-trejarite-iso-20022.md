@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ভোরবেলা গভীর-জলের বন্দরে কন্টেইনার জাহাজ — ২০২৬-এ ISO 20022, ওপেন ফিনান্স ও টোকেনাইজড-ডিপোজিট নিষ্পত্তি নেটওয়ার্ক জুড়ে কর্পোরেট মূল্যের বহু-রেল, আন্তঃসীমান্ত চলাচলের প্রতীক"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

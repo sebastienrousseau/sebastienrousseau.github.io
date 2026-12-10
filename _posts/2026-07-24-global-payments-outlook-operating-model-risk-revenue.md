@@ -4,8 +4,8 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "An aerial view of London's financial district, representing the 2026 global payments operating model of agentic, invisible, real-time flows."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -152,13 +152,13 @@ While each organisation approaches the payments ecosystem from a distinct market
 | **HSBC Insights** | Multinational Corporates | ERP Integrations (SAP/Oracle), Real-Time Cash | Treasury-as-a-Service, Cash Visibility | Monetise transactional API suites and embed real-time cash ledger reporting at source. |
 | **The Payments Association** | Fintechs, Payment Institutions | Stablecoins, Tokenisation, Global Regulation | Regulated Digital Assets, Policy Compliance | Prepare balance sheets for tokenised deposits and navigate PSD3/PSR liability structures. |
 
-These perspectives also sit within a broader public-sector agenda. Under the G20 Roadmap for Enhancing Cross-Border Payments, the Financial Stability Board has launched a new implementation phase that explicitly depends on closer public-private collaboration to deliver faster, cheaper and more transparent cross-border flows. The four outlooks from J.P. Morgan, Global Payments, HSBC and The Payments Association effectively define the private-sector operating stack that will run on top of this policy infrastructure, translating the G20 objectives into concrete decisions on liquidity, tokenisation, data and fraud controls inside banks. 
+These perspectives also sit within a broader public-sector agenda. Under the G20 Roadmap for Enhancing Cross-Border Payments, the Financial Stability Board has launched a new implementation phase that explicitly depends on closer public-private collaboration to deliver faster, cheaper and more transparent cross-border flows. The four outlooks from J.P. Morgan, Global Payments, HSBC and The Payments Association effectively define the private-sector operating stack that will run on top of this policy infrastructure, translating the G20 objectives into concrete decisions on liquidity, tokenisation, data and fraud controls inside banks.
 
 These authorities collectively show that successful bank execution in the 2026–2028 cycle requires an integrated, multi-disciplinary approach. Each of the four pillars discussed below represents an allocation of capital, technology budget, and risk-management focus that will determine the competitive landscape of transaction banking for the next decade.
 
 ## Pillar 1: Agentic Commerce and Invisible Payments
 
-Agentic commerce represents the transition from human-driven, click-to-buy digital checkout structures to autonomous, model-driven transaction initiation. Industry forecasts suggest that autonomous AI agents could mediate on the order of $3–$5 trillion in annual commerce by 2030, implying a low-single-digit share of global payment volumes transacted without a human explicitly clicking the 'buy' button. 
+Agentic commerce represents the transition from human-driven, click-to-buy digital checkout structures to autonomous, model-driven transaction initiation. Industry forecasts suggest that autonomous AI agents could mediate on the order of $3–$5 trillion in annual commerce by 2030, implying a low-single-digit share of global payment volumes transacted without a human explicitly clicking the 'buy' button.
 
 This shift creates a profound gap in the retail and commercial ecosystem. While a clear majority of consumers now expect near-frictionless payments, less than half of merchants have fully prioritised one-click checkout or API-accessible product catalogues in their roadmaps. AI agents cannot navigate complex, legacy, multi-page checkout screens designed for human eyes; they require clean, structured, machine-to-machine API handshakes.
 
@@ -220,7 +220,7 @@ The velocity of transaction banking in 2026 is driven by the shift from legacy, 
 
 ### The Economic Justification for Real-Time Liquidity
 
-J.P. Morgan and HSBC both highlight that corporates with advanced, real-time cash and data capabilities are significantly more likely to outperform peers on revenue growth and capital efficiency, largely by reducing trapped liquidity and optimising working-capital cycles. 
+J.P. Morgan and HSBC both highlight that corporates with advanced, real-time cash and data capabilities are significantly more likely to outperform peers on revenue growth and capital efficiency, largely by reducing trapped liquidity and optimising working-capital cycles.
 
 To capture this value, banks are delivering **Treasury-as-a-Service (TaaS) API products**, allowing corporate Enterprise Resource Planning (ERP) systems (such as SAP and Oracle) to connect directly to the bank's ledger:
 
@@ -243,7 +243,7 @@ The real-time treasury cannot operate within a single currency boundary. To supp
 
 Tokenisation has graduated from isolated, proof-of-concept blockchain pilots to scaled, bank-grade monetary infrastructure. The focus has shifted from private stablecoins and speculative cryptoassets to **tokenised commercial bank deposits** and **wholesale Central Bank Digital Currencies (wCBDCs)** operating on programmable, unified ledgers.
 
-The reference framework for this next-generation monetary system is **Project Agorá**, a major public-private collaboration convened by the **Bank for International Settlements (BIS)** and the Institute of International Finance (IIF), involving seven central banks and over 40 private financial institutions. **Project Agorá**: An international project investigating how tokenised commercial bank deposits can be seamlessly integrated with tokenised wholesale Central Bank Digital Currencies (wCBDCs) on a shared, programmable, unified ledger to eliminate cross-border settlement friction, coordinate compliance checks, and enable 24/7 atomic transaction finality for cross-border payments. 
+The reference framework for this next-generation monetary system is **Project Agorá**, a major public-private collaboration convened by the **Bank for International Settlements (BIS)** and the Institute of International Finance (IIF), involving seven central banks and over 40 private financial institutions. **Project Agorá**: An international project investigating how tokenised commercial bank deposits can be seamlessly integrated with tokenised wholesale Central Bank Digital Currencies (wCBDCs) on a shared, programmable, unified ledger to eliminate cross-border settlement friction, coordinate compliance checks, and enable 24/7 atomic transaction finality for cross-border payments.
 
 ### The Five-Step Tokenisation Journey
 
@@ -274,7 +274,7 @@ Rather than competing directly on retail rails, transaction banks are establishi
 
 ## Pillar 4: Structured Data and Fraud Defense
 
-Infrastructure compliance in 2026 is dominated by the **November 14, 2026 structured address cut-over** established under **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 structured address cut-over**: From November 14, 2026, the SWIFT CBPR+ and SEPA payment networks will officially stop accepting fully unstructured, free-text postal address blocks (\<AdrLine\>) in payment messages. Any cross-border or domestic payment message carrying an unstructured address where structured elements are expected will be immediately delayed or rejected by the network. 
+Infrastructure compliance in 2026 is dominated by the **November 14, 2026 structured address cut-over** established under **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 structured address cut-over**: From November 14, 2026, the SWIFT CBPR+ and SEPA payment networks will officially stop accepting fully unstructured, free-text postal address blocks (\<AdrLine\>) in payment messages. Any cross-border or domestic payment message carrying an unstructured address where structured elements are expected will be immediately delayed or rejected by the network.
 
 Most financial institutions recognise the date, but many have treated it merely as a superficial mapping exercise at the interface level. In reality, the structured address mandate is a profound data-quality and data-governance challenge. To avoid catastrophic reject rates, payment operations must be reorganised under a clear, cross-functional data-governance framework:
 
@@ -292,7 +292,7 @@ While often framed as a compliance cost, high-quality [ISO 20022](/2023-09-29-au
 
 ### A Layered AI Fraud Defense Model
 
-As transaction speeds accelerate to real-time, fraud techniques have scaled in complexity. Recent research indicates that **deepfakes now account for around 40% of biometric fraud attempts, with synthetic media increasingly used to defeat voice and facial-recognition controls in onboarding and payment flows**. 
+As transaction speeds accelerate to real-time, fraud techniques have scaled in complexity. Recent research indicates that **deepfakes now account for around 40% of biometric fraud attempts, with synthetic media increasingly used to defeat voice and facial-recognition controls in onboarding and payment flows**.
 
 To defend against always-on, high-velocity fraud vectors, transaction banks must deploy a **Three-Layer AI Fraud Defense Model**:
 
@@ -300,7 +300,7 @@ To defend against always-on, high-velocity fraud vectors, transaction banks must
 2. **Behavioral Layer**: Monitoring continuous behavioural biometrics, such as session navigation pacing, typing cadences, and device orientation, to detect automated bot execution or session-hijack attempts.  
 3. **Transaction Layer**: Leveraging the highly structured fields of ISO 20022 messages to feed real-time, machine-learning risk engines, cross-referencing transaction metadata with shared, network-level consortium intelligence to identify suspicious transactions within milliseconds of initiation.
 
-To satisfy supervisory expectations, these transaction-layer AI models must incorporate strict **explainability parameters** and operate under a dedicated **Model Risk Management (MRM)** program. Regulators expect banks to be able to explain the specific data points and algorithmic logic that triggered an automated payment block or a fraud-related alert, in line with supervisory expectations such as **US Federal Reserve SR 11-7** and the Bank of England's **PRA SS1/23** Model Risk Management principles for banks. 
+To satisfy supervisory expectations, these transaction-layer AI models must incorporate strict **explainability parameters** and operate under a dedicated **Model Risk Management (MRM)** program. Regulators expect banks to be able to explain the specific data points and algorithmic logic that triggered an automated payment block or a fraud-related alert, in line with supervisory expectations such as **US Federal Reserve SR 11-7** and the Bank of England's **PRA SS1/23** Model Risk Management principles for banks.
 
 ## 2026–2028 Boardroom Agenda for Global Payments
 
@@ -360,4 +360,3 @@ Under SWIFT SR 2026, CBPR+ and SEPA messages carrying unstructured free-text add
 * Federal Reserve Board, (2011). *Supervisory Guidance on Model Risk Management (SR 11-7)* \[online\]. Washington, D.C.: Board of Governors of the Federal Reserve System. Available at: [Supervisory Guidance on Model Risk Management](https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm "Federal Reserve Board, (2011).") \[Accessed 25 June 2026\].  
 * McKinsey & Company, (2025). *McKinsey Forecast: $5 Trillion in Agentic Commerce Sales by 2030* \[online\]. Chicago: Digital Commerce 360\. Available at: [McKinsey Agentic Commerce Forecast](https://www.digitalcommerce360.com/2025/10/20/mckinsey-forecast-5-trillion-agentic-commerce-sales-2030/ "McKinsey & Company, (2025).") \[Accessed 25 June 2026\].  
 * J.P. Morgan FX & Cross-Border, (2026). *Wire 365: Global Clearing Reinvented* \[online\]. New York: J.P. Morgan Payments. Available at: [J.P. Morgan FX Wire 365](https://www.jpmorgan.com/insights/payments/fx-cross-border/wire-365-global-clearing "J.P. Morgan FX & Cross-Border, (2026).") \[Accessed 25 June 2026\].
-

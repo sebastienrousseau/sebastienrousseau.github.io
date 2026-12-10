@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Luchtfoto bij dageraad van een groot financieel centrum aan de rand van land en zee — symbool voor de convergentie van agentische handel, onzichtbare betalingen en realtime treasury-infrastructuur in de mondiale betalingscyclus van 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

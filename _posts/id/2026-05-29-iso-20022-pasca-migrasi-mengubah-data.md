@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram produk data pembayaran ISO 20022 yang menampilkan alamat terstruktur, kode tujuan, rekonsiliasi, deteksi penipuan, perkiraan likuiditas, penyaringan sanksi, dan produk analitik"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "742"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/humphrey-muleba-1660004-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

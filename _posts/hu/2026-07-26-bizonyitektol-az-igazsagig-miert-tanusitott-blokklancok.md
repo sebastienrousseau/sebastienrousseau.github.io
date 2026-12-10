@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Egymással összekapcsolt fénypontok csillagképe, amely a tanúsított blokkláncokat az ellenőrizhető banki bizalom alaprétegeként ábrázolja."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ A legtöbb joghatóságban a tisztán engedélymentes nyilvános blokkláncok ne
 * ISO/IEC JTC 1/SC 42, 2023\. *ISO/IEC 42001:2023, Információtechnológia, mesterséges intelligencia, irányítási rendszer*. Genf: Nemzetközi Szabványügyi Szervezet. Elérhető: [ISO/IEC JTC 1/SC 42, 2023\.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42, 2023\.").  
 * ISO/IEC 307-es Műszaki Bizottság, 2020\. *ISO/IEC 22739:2020, Blokklánc és elosztott főkönyvi technológiák, szókészlet*. Genf: Nemzetközi Szabványügyi Szervezet. Elérhető: [ISO/IEC 307-es Műszaki Bizottság, 2020\.](https://www.iso.org/standard/73771.html "ISO/IEC 307-es Műszaki Bizottság, 2020\.").  
 * Nemzeti Szabványügyi és Technológiai Intézet (NIST), 2026\. *Az első három véglegesített posztkvantum titkosítási szabvány (FIPS 203, 204 és 205\)*. Gaithersburg: Az Egyesült Államok Kereskedelmi Minisztériuma. Elérhető: [Nemzeti Szabványügyi és Technológiai Intézet (NIST), 2026\.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Nemzeti Szabványügyi és Technológiai Intézet (NIST), 2026\.").
-

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram systemu operacyjnego AI dla platnosci pokazujacy scoring oszustw, routing wielo-szynowy, prognoze plynnosci, dane ISO 20022, screening zgodnosci i napraw wyjatkow"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

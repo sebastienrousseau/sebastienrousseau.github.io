@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Diagram över efterlevnadsstack med DORA-resiliens, EU:s AI-förordning, datasuveränitet, molnkoncentrationsrisk, granskningsloggar, modellstyrning och tredjepartsleverantörer"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "672"
+banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/akande-voice-assistant-office-1200.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

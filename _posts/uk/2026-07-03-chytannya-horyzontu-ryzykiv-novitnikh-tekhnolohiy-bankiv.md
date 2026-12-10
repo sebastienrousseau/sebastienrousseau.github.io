@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Абстрактний горизонт конвергентних сигнальних ліній — ШІ, синтетичні медіа та рейки програмованих грошей, що розчиняються над банківським силуетом, викликаючи наглядове сканування ризику новітніх технологій для фінансових послуг у 2026 році"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

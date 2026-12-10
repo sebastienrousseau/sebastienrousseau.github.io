@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Mga steel artery ng isang modernong clearing centre sa madaling-araw — sumisimbolo sa ISO 20022 pain.001 at pacs.008 bilang autonomic nervous system na nagdadala ng programmable liquidity sa global treasury, SWIFT MX, at CBPR+ rails"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

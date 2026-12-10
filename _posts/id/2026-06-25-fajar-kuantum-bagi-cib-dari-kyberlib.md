@@ -4,7 +4,7 @@
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Pemandangan udara distrik keuangan global saat fajar — melambangkan fajar pasca-kuantum bagi perbankan korporasi dan investasi serta transisi dari KyberLib ke tumpukan pembayaran tahan-kuantum tingkat enterprise"
-banner_height: "1597"
+banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp"
 cdn: "https://cloudcdn.pro"

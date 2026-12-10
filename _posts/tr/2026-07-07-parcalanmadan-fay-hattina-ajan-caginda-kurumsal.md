@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Karanlık bir alanda zincir oluşturan, birbirine bağlı parıldayan bloklar — bağlı defter ve ağ düğümleri; kurumsal bankacılık raylarının ajan çağında hâlâ eksik olduğu ortak, makine tarafından okunabilir API yüzeyini çağrıştırıyor"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

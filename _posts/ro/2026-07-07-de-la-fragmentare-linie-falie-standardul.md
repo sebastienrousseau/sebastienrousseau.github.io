@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Blocuri strălucitoare interconectate formând un lanț peste un câmp întunecat — registru și noduri de rețea conectate, evocând suprafața API comună, prelucrabilă automat, pe care circuitele bancare corporative încă o duc lipsă în era agentică"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/block-chain-3055701.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

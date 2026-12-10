@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "En flygvy över Londons finansdistrikt, som representerar 2026 års globala betalningsverksamhetsmodell med agentiska, osynliga flöden i realtid."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -135,13 +135,13 @@ För att kartlägga banan för detta strukturella skifte sammanfattar denna rapp
 | **HSBC Insights** | Multinationella företag | ERP-integrationer (SAP/Oracle), likviditet i realtid | Treasury-as-a-Service, likviditetstransparens | Monetisera transaktions-API-sviter och bädda in likviditetsrapportering i realtid vid källan. |
 | **The Payments Association** | Fintechbolag, betalningsinstitut | Stablecoins, tokenisering, global reglering | Reglerade digitala tillgångar, policyefterlevnad | Förbered balansräkningar för tokeniserade insättningar och navigera ansvarsstrukturer under PSD3/PSR. |
 
-Dessa perspektiv ryms också inom en bredare agenda för den offentliga sektorn. Inom ramen för G20:s färdplan för att förbättra gränsöverskridande betalningar har Financial Stability Board inlett en ny implementeringsfas som uttryckligen förutsätter närmare offentlig-privat samverkan för att leverera snabbare, billigare och mer transparenta gränsöverskridande flöden. De fyra utsikterna från J.P. Morgan, Global Payments, HSBC och The Payments Association definierar i praktiken den privata sektorns operativa stack som ska köras ovanpå denna policyinfrastruktur, och översätter G20:s mål till konkreta beslut om likviditet, tokenisering, data och bedrägerikontroller inuti bankerna. 
+Dessa perspektiv ryms också inom en bredare agenda för den offentliga sektorn. Inom ramen för G20:s färdplan för att förbättra gränsöverskridande betalningar har Financial Stability Board inlett en ny implementeringsfas som uttryckligen förutsätter närmare offentlig-privat samverkan för att leverera snabbare, billigare och mer transparenta gränsöverskridande flöden. De fyra utsikterna från J.P. Morgan, Global Payments, HSBC och The Payments Association definierar i praktiken den privata sektorns operativa stack som ska köras ovanpå denna policyinfrastruktur, och översätter G20:s mål till konkreta beslut om likviditet, tokenisering, data och bedrägerikontroller inuti bankerna.
 
 Dessa auktoriteter visar tillsammans att framgångsrik bankexekvering i cykeln 2026–2028 kräver ett integrerat, tvärvetenskapligt tillvägagångssätt. Var och en av de fyra pelare som diskuteras nedan representerar en allokering av kapital, teknikbudget och riskhanteringsfokus som kommer att avgöra konkurrenslandskapet för transaktionsbanker under det kommande decenniet.
 
 ## Pelare 1: Agentisk handel och osynliga betalningar
 
-Agentisk handel utgör övergången från mänskligt drivna kassastrukturer av klicka-och-köp-typ till autonom, modelldriven transaktionsinitiering. Branschprognoser antyder att autonoma AI-agenter skulle kunna förmedla i storleksordningen 3–5 biljoner dollar i årlig handel till 2030, vilket innebär en låg ensiffrig andel av de globala betalningsvolymerna som genomförs utan att en människa uttryckligen klickar på köpknappen. 
+Agentisk handel utgör övergången från mänskligt drivna kassastrukturer av klicka-och-köp-typ till autonom, modelldriven transaktionsinitiering. Branschprognoser antyder att autonoma AI-agenter skulle kunna förmedla i storleksordningen 3–5 biljoner dollar i årlig handel till 2030, vilket innebär en låg ensiffrig andel av de globala betalningsvolymerna som genomförs utan att en människa uttryckligen klickar på köpknappen.
 
 Detta skifte skapar en djupgående klyfta i detaljhandels- och företagsekosystemet. Även om en klar majoritet av konsumenterna nu förväntar sig nästan friktionsfria betalningar, har mindre än hälften av handlarna fullt ut prioriterat enklickskassa eller API-åtkomliga produktkataloger i sina färdplaner. AI-agenter kan inte navigera i komplexa, äldre kassaskärmar med flera sidor utformade för mänskliga ögon; de kräver rena, strukturerade API-handskakningar från maskin till maskin.
 
@@ -203,7 +203,7 @@ Hastigheten inom transaktionsbankverksamhet 2026 drivs av skiftet från äldre s
 
 ### Den ekonomiska motiveringen för likviditet i realtid
 
-Både J.P. Morgan och HSBC framhäver att företag med avancerade förmågor för likviditet och data i realtid är betydligt mer benägna att överträffa sina jämlikar i intäktstillväxt och kapitaleffektivitet, till stor del genom att minska instängd likviditet och optimera rörelsekapitalcykler. 
+Både J.P. Morgan och HSBC framhäver att företag med avancerade förmågor för likviditet och data i realtid är betydligt mer benägna att överträffa sina jämlikar i intäktstillväxt och kapitaleffektivitet, till stor del genom att minska instängd likviditet och optimera rörelsekapitalcykler.
 
 För att fånga detta värde levererar banker **Treasury-as-a-Service (TaaS) API-produkter**, som gör det möjligt för företagens affärssystem (ERP) (såsom SAP och Oracle) att koppla upp sig direkt mot bankens liggare:
 
@@ -226,7 +226,7 @@ Treasury i realtid kan inte verka inom en enda valutagräns. För att stödja gl
 
 Tokenisering har mognat från isolerade blockkedjepiloter av proof-of-concept-typ till skalad monetär infrastruktur av bankklass. Fokus har skiftat från privata stablecoins och spekulativa kryptotillgångar till **tokeniserade kommersiella bankinsättningar** och **digitala centralbanksvalutor för grossistled (wCBDC)** som verkar på programmerbara, enhetliga liggare.
 
-Referensramverket för detta monetära system av nästa generation är **Project Agorá**, ett stort offentlig-privat samarbete sammankallat av **Bank for International Settlements (BIS)** och Institute of International Finance (IIF), som omfattar sju centralbanker och över 40 privata finansinstitut. **Project Agorá**: Ett internationellt projekt som undersöker hur tokeniserade kommersiella bankinsättningar sömlöst kan integreras med tokeniserade digitala centralbanksvalutor för grossistled (wCBDC) på en gemensam, programmerbar, enhetlig liggare för att eliminera friktion i gränsöverskridande avveckling, samordna efterlevnadskontroller och möjliggöra atomär transaktionsslutförande dygnet runt för gränsöverskridande betalningar. 
+Referensramverket för detta monetära system av nästa generation är **Project Agorá**, ett stort offentlig-privat samarbete sammankallat av **Bank for International Settlements (BIS)** och Institute of International Finance (IIF), som omfattar sju centralbanker och över 40 privata finansinstitut. **Project Agorá**: Ett internationellt projekt som undersöker hur tokeniserade kommersiella bankinsättningar sömlöst kan integreras med tokeniserade digitala centralbanksvalutor för grossistled (wCBDC) på en gemensam, programmerbar, enhetlig liggare för att eliminera friktion i gränsöverskridande avveckling, samordna efterlevnadskontroller och möjliggöra atomär transaktionsslutförande dygnet runt för gränsöverskridande betalningar.
 
 ### Tokeniseringsresan i fem steg
 
@@ -257,7 +257,7 @@ I stället för att konkurrera direkt på privatkundsbetalningsvägar etablerar 
 
 ## Pelare 4: Strukturerad data och bedrägeriförsvar
 
-Infrastrukturefterlevnad 2026 domineras av **övergången till strukturerade adresser den 14 november 2026** som fastställts under **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 övergång till strukturerade adresser**: Från och med den 14 november 2026 kommer SWIFT-betalningsnätverken CBPR+ och SEPA officiellt att sluta acceptera fullständigt ostrukturerade postadressblock i fritext (\<AdrLine\>) i betalningsmeddelanden. Alla gränsöverskridande eller inhemska betalningsmeddelanden som bär en ostrukturerad adress där strukturerade element förväntas kommer omedelbart att fördröjas eller avvisas av nätverket. 
+Infrastrukturefterlevnad 2026 domineras av **övergången till strukturerade adresser den 14 november 2026** som fastställts under **SWIFT Standards Release (SR) 2026**. **SWIFT SR 2026 övergång till strukturerade adresser**: Från och med den 14 november 2026 kommer SWIFT-betalningsnätverken CBPR+ och SEPA officiellt att sluta acceptera fullständigt ostrukturerade postadressblock i fritext (\<AdrLine\>) i betalningsmeddelanden. Alla gränsöverskridande eller inhemska betalningsmeddelanden som bär en ostrukturerad adress där strukturerade element förväntas kommer omedelbart att fördröjas eller avvisas av nätverket.
 
 De flesta finansinstitut känner till datumet, men många har behandlat det enbart som en ytlig mappningsövning på gränssnittsnivå. I verkligheten är kravet på strukturerade adresser en djupgående utmaning för datakvalitet och datastyrning. För att undvika katastrofala avvisningsfrekvenser måste betalningsverksamheten omorganiseras under ett tydligt, tvärfunktionellt ramverk för datastyrning:
 
@@ -275,7 +275,7 @@ De flesta finansinstitut känner till datumet, men många har behandlat det enba
 
 ### En skiktad AI-modell för bedrägeriförsvar
 
-När transaktionshastigheterna accelererar till realtid har bedrägeritekniker skalat upp i komplexitet. Ny forskning tyder på att **deepfakes nu står för omkring 40 % av de biometriska bedrägeriförsöken, där syntetiska medier alltmer används för att kringgå röst- och ansiktsigenkänningskontroller i onboarding- och betalningsflöden**. 
+När transaktionshastigheterna accelererar till realtid har bedrägeritekniker skalat upp i komplexitet. Ny forskning tyder på att **deepfakes nu står för omkring 40 % av de biometriska bedrägeriförsöken, där syntetiska medier alltmer används för att kringgå röst- och ansiktsigenkänningskontroller i onboarding- och betalningsflöden**.
 
 För att försvara sig mot alltid tillgängliga bedrägerivektorer med hög hastighet måste transaktionsbanker införa en **AI-modell för bedrägeriförsvar i tre skikt**:
 
@@ -283,7 +283,7 @@ För att försvara sig mot alltid tillgängliga bedrägerivektorer med hög hast
 2. **Beteendeskikt**: Övervakar kontinuerlig beteendebiometri, såsom navigeringstakt i sessioner, skrivrytm och enhetsorientering, för att upptäcka automatiserad botexekvering eller försök till sessionskapning.  
 3. **Transaktionsskikt**: Utnyttjar de starkt strukturerade fälten i ISO 20022-meddelanden för att mata riskmotorer med maskininlärning i realtid, och korsrefererar transaktionsmetadata med delad underrättelse på nätverksnivå från konsortier för att identifiera misstänkta transaktioner inom millisekunder efter initiering.
 
-För att uppfylla tillsynsförväntningarna måste dessa AI-modeller på transaktionsskiktet innehålla strikta **förklarbarhetsparametrar** och verka under ett dedikerat program för **modellriskhantering (MRM)**. Tillsynsmyndigheter förväntar sig att banker kan förklara de specifika datapunkter och den algoritmiska logik som utlöste en automatiserad betalningsspärr eller en bedrägerirelaterad varning, i linje med tillsynsförväntningar såsom **US Federal Reserve SR 11-7** och Bank of Englands principer för modellriskhantering **PRA SS1/23** för banker. 
+För att uppfylla tillsynsförväntningarna måste dessa AI-modeller på transaktionsskiktet innehålla strikta **förklarbarhetsparametrar** och verka under ett dedikerat program för **modellriskhantering (MRM)**. Tillsynsmyndigheter förväntar sig att banker kan förklara de specifika datapunkter och den algoritmiska logik som utlöste en automatiserad betalningsspärr eller en bedrägerirelaterad varning, i linje med tillsynsförväntningar såsom **US Federal Reserve SR 11-7** och Bank of Englands principer för modellriskhantering **PRA SS1/23** för banker.
 
 ## Styrelseagenda 2026–2028 för globala betalningar
 

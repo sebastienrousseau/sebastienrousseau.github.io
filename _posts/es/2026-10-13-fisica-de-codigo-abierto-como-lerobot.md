@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Pepijn Kooijmans presenta la arquitectura de IA física de código abierto Hugging Face LeRobot en la cumbre Economist Enterprise Physical AI and Robotics"
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1603"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/pepijn-kooijmans-hugging-face-economist-physical-ai-summit-2026.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

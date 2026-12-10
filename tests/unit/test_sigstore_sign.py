@@ -15,6 +15,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -23,6 +25,16 @@ import sigstore_sign as ss
 # ---------------------------------------------------------------------------
 # _load_config
 # ---------------------------------------------------------------------------
+
+
+@pytest.fixture(autouse=True)
+def signing_key(tmp_path, monkeypatch):
+    """A key file in COSIGN_KEY_PATH, as an activated machine has; tests
+    of the missing-key path remove it."""
+    key = tmp_path / "cosign.key"
+    key.write_text("k", encoding="utf-8")
+    monkeypatch.setenv("COSIGN_KEY_PATH", str(key))
+    return key
 
 
 def test_load_config_returns_none_when_missing(tmp_path, monkeypatch):
@@ -333,3 +345,29 @@ def test_main_does_not_touch_committed_store_when_nothing_signed(tmp_path, monke
     rc = ss.main()
     assert rc == 1
     assert not bundles.exists()
+
+
+def test_main_fails_once_when_signing_key_missing(tmp_path, monkeypatch, capsys):
+    """A config with no usable key is one clear error, not a failure per article."""
+    cfg = tmp_path / "config.json"
+    cfg.write_text("{}", encoding="utf-8")
+    public = tmp_path / "public"
+    public.mkdir()
+    for name in ["2026-05-19-foo", "2026-05-18-bar"]:
+        (public / name).mkdir()
+        (public / name / "index.html").write_text("<html></html>", encoding="utf-8")
+    monkeypatch.setattr(ss, "CONFIG_PATH", cfg)
+    monkeypatch.setattr(ss, "PUBLIC", public)
+    monkeypatch.setattr(ss, "SIGSTORE_DIR", public / "sigstore")
+    monkeypatch.setattr(ss, "_cosign_available", lambda: True)
+    monkeypatch.delenv("COSIGN_KEY_PATH", raising=False)
+    calls = []
+    monkeypatch.setattr(ss, "_sign_one", lambda *a, **kw: calls.append(a) or False)
+
+    rc = ss.main()
+
+    assert rc == 1
+    assert calls == []
+    captured = capsys.readouterr()
+    assert "COSIGN_KEY_PATH" in captured.err
+    assert "failed" not in captured.out

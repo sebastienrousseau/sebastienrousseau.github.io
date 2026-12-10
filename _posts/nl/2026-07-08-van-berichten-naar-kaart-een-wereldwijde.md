@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Onderling verbonden gloeiende blokken die een keten vormen over een donker veld — geharmoniseerde ISO 20022-berichten die samenkomen tot een verbonden netwerk, als beeld voor de ontbrekende wereldkaart die gestructureerde betaalgegevens omzet in een bruikbare corporate standaard"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2839"
 banner: "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

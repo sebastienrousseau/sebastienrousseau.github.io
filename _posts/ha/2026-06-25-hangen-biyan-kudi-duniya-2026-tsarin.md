@@ -1,7 +1,7 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Hangen sama na asubahi na wani babban cibiyar kuɗi a gefen ƙasa da teku — alama ce ta haɗuwar agentic commerce, biyan kuɗi marasa ganuwa, da kayan aikin treasury na lokaci-real a zagayowar biyan kuɗi na duniya na 2026"
-banner_height: "1080"
+banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp"
 cdn: "https://cloudcdn.pro"

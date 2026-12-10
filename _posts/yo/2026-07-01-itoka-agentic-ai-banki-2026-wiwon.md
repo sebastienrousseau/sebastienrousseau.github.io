@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Ile-iṣẹ iṣẹ banki ni alẹ pẹlu awọn oluyanju ti n ṣọ awọn dashboard ipinnu aladaaṣe, ti o ṣe afihan iṣakoso agentic AI ti a le wọn."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2582"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

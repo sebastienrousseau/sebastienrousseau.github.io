@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "새벽의 현대 청산 센터를 가로지르는 강철 동맥 — ISO 20022 pain.001과 pacs.008이 글로벌 트레저리, SWIFT MX, CBPR+ 레일에 걸쳐 프로그래머블 유동성을 실어 나르는 자율신경계 역할을 상징"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

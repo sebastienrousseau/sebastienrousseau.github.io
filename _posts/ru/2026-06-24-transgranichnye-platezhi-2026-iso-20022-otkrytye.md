@@ -5,7 +5,7 @@
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Контейнеровоз в глубоководном порту на рассвете — символ многорельсового трансграничного движения корпоративной стоимости через ISO 20022, открытые финансы и сети расчётов на токенизированных депозитах в 2026 году"
 banner_height: "1597"
-banner_width: "2584"
+banner_width: "2433"
 banner: "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

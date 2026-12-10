@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "आपस में जुड़े प्रकाश-बिंदुओं का एक नक्षत्र, जो सत्यापन-योग्य बैंकिंग विश्वास के आधार के रूप में प्रमाणित ब्लॉकचेन को दर्शाता है।"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

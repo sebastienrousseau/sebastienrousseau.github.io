@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "ఏజెంటిక్ AI వర్క్‌ఫ్లో ఆటోమేషన్, టాస్క్ ఎక్స్‌పోజర్ మరియు ఎంటర్‌ప్రైజ్ లేబర్ మార్కెట్ మార్పులను వివరించే ఆధునిక సహకార పని ప్రదేశం."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q.webp"
 cdn: "https://cloudcdn.pro"
 changefreq: "weekly"

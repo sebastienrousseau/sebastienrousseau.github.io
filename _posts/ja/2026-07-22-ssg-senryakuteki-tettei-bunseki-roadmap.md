@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "エンタープライズグレードの静的サイトジェネレーターのアーキテクチャロードマップを表す、抽象的な技術的背景。"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/gemini-background.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -271,4 +271,3 @@ HTML解析レイヤーを（Kuchikiやhtml5everのような）完全なインメ
 - [欧州連合, *指令 (EU) 2019/882（欧州アクセシビリティ法）*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — 欧州アクセシビリティ法") ⧉。［ビルド時のWCAGゲートが満たすべく設計されているアクセシビリティ義務。］
 
 *最終レビュー：2026年7月。当初の分析はv0.0.41時点の `static-site-generator` コードベースの検査に基づきます。出典は引用であり、複製ではありません。バージョン番号と機能の状況は急速に変化するため、再公開前にリポジトリと照合してください。CC-BY-4.0のもとでライセンスされています。*
-

@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstract distributed-ledgerrooster dat uitkristalliseert tot een gecertificeerde auditruggengraat — de overgang van retrospectieve, op entiteiten gebaseerde audits naar continue, cryptografisch verifieerbare blockchainassurance voor wholesalebankieren"
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"

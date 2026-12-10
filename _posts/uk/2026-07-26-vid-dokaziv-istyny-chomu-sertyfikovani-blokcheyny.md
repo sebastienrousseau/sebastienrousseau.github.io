@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Сузір'я взаємопов'язаних світлових точок, що символізує сертифіковані блокчейни як основу перевірюваної банківської довіри."
-banner_height: "1280"
-banner_width: "1920"
+banner_height: "1597"
+banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/digital-constellation.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
@@ -255,4 +255,3 @@ sequenceDiagram
 * ISO/IEC JTC 1/SC 42, 2023\. *ISO/IEC 42001:2023, Інформаційні технології, Штучний інтелект, Система управління*. Женева: Міжнародна організація зі стандартизації. Доступно за посиланням: [ISO/IEC JTC 1/SC 42, 2023\.](https://www.iso.org/standard/81230.html "ISO/IEC JTC 1/SC 42, 2023\.").  
 * Технічний комітет ISO/IEC 307, 2020\. *ISO/IEC 22739:2020, Блокчейн і технології розподіленого реєстру, Словник*. Женева: Міжнародна організація зі стандартизації. Доступно за посиланням: [Технічний комітет ISO/IEC 307, 2020\.](https://www.iso.org/standard/73771.html "Технічний комітет ISO/IEC 307, 2020\.").  
 * Національний інститут стандартів і технологій (NIST), 2026\. *Перші три фіналізовані постквантові стандарти шифрування (FIPS 203, 204 та 205\)*. Ґейтерсберг: Міністерство торгівлі США. Доступно за посиланням: [Національний інститут стандартів і технологій (NIST), 2026\.](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Національний інститут стандартів і технологій (NIST), 2026\.").
-

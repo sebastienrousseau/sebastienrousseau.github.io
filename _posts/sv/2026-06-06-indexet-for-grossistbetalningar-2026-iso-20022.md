@@ -1,8 +1,8 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Visuellt register för skiftet i grossistbetalningar 2026 — meddelandemigration som ger vika för programmerbar avveckling över ISO 20022, tokeniserade insättningar, realtidsspår och gränsöverskridande atomicitet."
-banner_height: "571"
-banner_width: "1425"
+banner_height: "1597"
+banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
 cdn: "https://cloudcdn.pro"
 charset: "UTF-8"
