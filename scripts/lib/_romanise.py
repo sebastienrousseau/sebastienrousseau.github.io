@@ -180,6 +180,9 @@ MR = {
     "ऐ": "ai",
     "ओ": "o",
     "औ": "au",
+    "ऑ": "o",
+    "ऍ": "e",
+    "ऒ": "o",
     "क": "k",
     "ख": "kh",
     "ग": "g",
@@ -788,7 +791,8 @@ STOP = {
     },
     "sv": {"och", "i", "pa", "for", "med", "av", "till", "den", "det", "en", "ett", "som", "att"},
 }
-# Latin-script diacritic folding beyond NFKD (Hausa hooked letters, Yoruba dots).
+# Latin-script letters NFKD cannot fold: Hausa hooked letters, Yoruba dots,
+# Polish ł and German ß, which have no decomposition at all.
 EXTRA = {
     "ɓ": "b",
     "ɗ": "d",
@@ -809,6 +813,9 @@ EXTRA = {
     "Đ": "d",
     "ı": "i",
     "İ": "i",
+    "ł": "l",
+    "Ł": "L",
+    "ß": "ss",
 }
 
 
