@@ -124,10 +124,13 @@ Execute the unit test suites:
 # Postbuild library suite
 python3 -m pytest tests/unit/test_postbuild_*.py
 
-# Full pre-build unit test suite with coverage gate
-pytest tests/unit/ -ra \
-  --cov=scripts/postbuild/postbuild_lib \
-  --cov-fail-under=100
+# Full unit suite after ./build.sh (smoke suites need public/), then CI's
+# two coverage gates, both read from that one run
+pytest tests/unit/ -ra --cov=scripts --cov-report=
+coverage report \
+  --include='scripts/postbuild/postbuild_lib/*,scripts/generators/build_translations/*' \
+  --fail-under=100
+coverage report --fail-under=94
 ```
 
 ### 6. Vulnerability Scanning

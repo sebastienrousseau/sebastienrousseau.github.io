@@ -143,10 +143,14 @@ These run as separate jobs alongside the build audit.
 ### `pytest + coverage`
 
 ```bash
-pytest tests/ --cov=scripts/postbuild_lib --cov-fail-under=100 -q
+pytest tests/unit/ -ra --cov=scripts --cov-report=
+coverage report \
+  --include='scripts/postbuild/postbuild_lib/*,scripts/generators/build_translations/*' \
+  --fail-under=100
+coverage report --fail-under=94
 ```
 
-All unit tests must pass and require full line coverage on the code to verify that all modules are covered by tests.
+CI runs the unit suite once, after `./build.sh`, so the smoke suites that need `public/` execute. Both gates read that run's coverage: `postbuild_lib` and `build_translations` at 100 %, and all of `scripts/` at 94 % or more.
 
 ### `ruff check scripts/ tests/`
 
