@@ -12,6 +12,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- **The 9 December article on Medium**: published in Banking On AI as *Agentic Payments in Wholesale Banking: Delegate the Decision, Not Just the Payment* (story `d26a8918e322`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
 ### Changed
 
 - **CI runs the unit suite once, not three times** (`.github/workflows/ci.yml`): the build job ran all of `tests/unit/` before the build (postbuild_lib at 100 %), after it (postbuild_lib + build_translations at 100 %) and again for the whole-tree ratchet (scripts/ at 94 %), about 20 minutes each. It now runs once after `./build.sh` with coverage of `scripts/`, and two `coverage report` steps apply the same floors. The pre-build run skipped the smoke suites and was a subset of the post-build one. On the same 17 test files, `--cov=scripts` filtered to the two packages gives the same 5,396 statements, 571 missed and 41 files as the per-package flags. `DEVELOPMENT.md` and `docs/ci.md` show the commands.
