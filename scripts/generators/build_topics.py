@@ -204,6 +204,7 @@ TOPICS: dict[str, dict[str, object]] = {
             "lens that turns autonomous workflows into supervisory-ready evidence."
         ),
         "slugs": [
+            "2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution",
             "2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security",
             "2026-11-24-super-agents-one-session-per-task",
             "2026-10-25-agentic-ai-breaks-the-assumption-behind-every-task-exposure-forecast",
