@@ -76,7 +76,10 @@ def test_ctr_and_position_are_impression_weighted(report: ss.Report) -> None:
         (701, 1000, False),  # 29.9%
         (699, 1000, True),
         (0, 1000, True),
-        (7, 10, True),
+        (14, 20, True),  # 30% off exactly the minimum previous week
+        (1, 2, False),  # 50% off 2 impressions: below the minimum, noise
+        (2, 5, False),  # 60% off 5 impressions: below the minimum, noise
+        (13, 19, False),  # one impression short of the minimum
         (1000, 1000, False),
         (5, 0, False),  # no previous impressions: nothing to fall from
         (0, 0, False),
@@ -84,6 +87,11 @@ def test_ctr_and_position_are_impression_weighted(report: ss.Report) -> None:
 )
 def test_thirty_percent_rule(current: int, previous: int, alert: bool) -> None:
     assert ss.dropped(current, previous) is alert
+
+
+def test_minimum_previous_week_is_twenty_impressions() -> None:
+    # Issue #589: a kept locale going from 2 impressions to 1 opened an alert.
+    assert ss.MIN_PREVIOUS_IMPRESSIONS == 20
 
 
 def test_alerts_only_for_kept_locales(report: ss.Report) -> None:
