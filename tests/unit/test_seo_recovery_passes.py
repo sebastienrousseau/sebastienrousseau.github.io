@@ -30,19 +30,19 @@ SITE = "https://sebastienrousseau.com"
 # -- Policy -----------------------------------------------------------------
 
 
-# ADR-0015 as amended on 25 Nov 2026: English plus the twelve locales with
-# at least 10 Google clicks between 11 June and 10 September 2026.
+# ADR-0015 as amended on 12 Dec 2026 (D28 A): English only. The twelve
+# locales indexed from 25 Nov, the first to graduate again once reviewed.
 CLICKED = frozenset(
     {"zh-hant", "fr", "ru", "ko", "es", "zh-hans", "ja", "vi", "it", "fa", "cs", "de"}
 )
 
 
-def test_policy_keeps_english_and_the_locales_that_earned_clicks() -> None:
-    assert li.indexed_codes() == frozenset({"en"}) | CLICKED
-    assert len(li.noindex_codes()) == 22
-    assert not CLICKED & set(li.noindex_codes())
+def test_policy_indexes_english_only() -> None:
+    assert li.indexed_codes() == frozenset({"en"})
+    assert len(li.noindex_codes()) == 34
+    assert set(li.noindex_codes()) >= CLICKED
     assert {"ar", "pt-br", "yo", "nl"} <= set(li.noindex_codes())
-    assert {"pt-br", "pt-BR".lower(), "ar-sa"} <= li.noindex_hreflangs()
+    assert {"pt-br", "pt-BR".lower(), "ar-sa", "fr", "zh-hant"} <= li.noindex_hreflangs()
 
 
 @pytest.mark.parametrize(
@@ -117,10 +117,10 @@ _ALTS = (
 
 def test_strip_hreflang_on_an_indexed_page_drops_only_noindex_targets() -> None:
     out, removed = lx.strip_hreflang(_ALTS, drop_all=False, dropped=li.noindex_codes())
-    # English and French are indexed (v0.0.47): the other alternates go.
-    assert removed == 2
+    # English only (ADR-0015, 12 Dec 2026): every other alternate goes.
+    assert removed == 3
     assert 'hreflang="en"' in out and 'hreflang="x-default"' in out
-    assert "/fr/" in out
+    assert "/fr/" not in out
     assert "/ar/" not in out and "pt-br" not in out
 
 
@@ -141,11 +141,11 @@ def test_apply_locale_indexing_on_a_tree(tmp_path: Path) -> None:
     for rel in ("a/index.html", "fr/a/index.html", "ar/a/index.html"):
         (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
         (tmp_path / rel).write_text(head, encoding="utf-8")
-    # English and French (v0.0.47): the en and fr pages each lose their 2
-    # noindex alternates, and ar is noindex with all 5 alternates removed.
-    assert lx.apply_locale_indexing(tmp_path) == (1, 2 + 2 + 5)
+    # English only (12 Dec 2026): the en page loses its 3 noindex
+    # alternates; fr and ar are noindex with all 5 alternates removed.
+    assert lx.apply_locale_indexing(tmp_path) == (2, 3 + 5 + 5)
     assert "noindex" in (tmp_path / "ar/a/index.html").read_text()
-    assert "noindex" not in (tmp_path / "fr/a/index.html").read_text()
+    assert "noindex" in (tmp_path / "fr/a/index.html").read_text()
     assert "noindex" not in (tmp_path / "a/index.html").read_text()
     assert lx.apply_locale_indexing(tmp_path) == (0, 0)
 

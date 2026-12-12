@@ -126,3 +126,41 @@ sample in locales that were noindex, so the noindex locales had mostly
 not left the index yet. Watch the English trend after this change; if
 English falls further, the newly indexed locales are the change to take
 back.
+
+## Amendment, 12 December 2026: English only again, translations enter one page at a time
+
+The author chose option A of decision D28 in the implementation plan.
+This amendment replaces decision 1 as amended on 22 and 25 November.
+
+1. **English is the only indexed locale again.**
+   `_data/seo/locale-indexing.json` lists `en` only. The twelve locales
+   indexed since 25 November (zh-hant, fr, ru, ko, es, zh-hans, ja, vi,
+   it, fa, cs, de) go back to `noindex, follow`, out of the sitemaps and
+   out of the hreflang clusters. Every translation stays published and in
+   the language switcher.
+2. **A translation is indexed one page at a time, once a person has
+   reviewed it.** Work package WP-I4 adds a per-page review flag. Until
+   it lands, no translated page is indexable.
+3. **Graduation is staged.** Once English impressions recover towards
+   their 1 July to 10 September 2026 run rate, French comes first: its
+   top 15 to 20 articles by clicks before the demotion, each reviewed,
+   plus the home. That holds for 60 days. The next locale is chosen by
+   its clicks before the demotion (zh-hant, ru, ko, es), and only if
+   English impressions have held. A step goes ahead only if at least
+   80 % of its pages are indexed, under 10 % are "Crawled, currently not
+   indexed", and English impressions have not fallen. The Removals tool
+   is not used.
+
+This follows the rule the 25 November amendment set: if English falls
+further, the newly indexed locales are the change to take back. English
+has not recovered since then. The weekly Search Console report for
+2 to 8 December 2026 (run 48866899377) is the baseline:
+
+| Scope | Impressions, week | Clicks, week | Impressions, 28 days | Clicks, 28 days |
+| :--- | ---: | ---: | ---: | ---: |
+| English | 69 | 1 | 264 | 4 |
+| The twelve locales this amendment drops | 27 | 0 | 123 | 1 |
+| The other 22 locales | 10 | 0 | 48 | 0 |
+
+The twelve locales brought one click in 28 days. Decisions 2 to 6 are
+unchanged.

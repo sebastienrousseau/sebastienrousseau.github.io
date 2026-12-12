@@ -116,12 +116,9 @@ def _en(slug: str) -> tuple[str, str]:
 
 
 def test_indexed_locales_follow_the_policy() -> None:
-    # ADR-0015 as amended on 25 Nov 2026: the twelve locales with at least
-    # 10 Google clicks before the September demotion are indexed, so each
-    # one's tag translations are held to the checks below.
-    assert sorted(KEPT) == sorted(
-        ["zh-hant", "fr", "ru", "ko", "es", "zh-hans", "ja", "vi", "it", "fa", "cs", "de"]
-    )
+    # ADR-0015 as amended on 12 Dec 2026 (D28 A): English only. A locale
+    # that graduates again is held to the checks below from that day.
+    assert KEPT == []
 
 
 @pytest.mark.parametrize("lang", KEPT)
