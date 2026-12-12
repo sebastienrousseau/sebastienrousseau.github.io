@@ -12,6 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.83] - 2026-12-12
+
+### Fixed
+
+- **Version references agree with the releases** (`pyproject.toml`, `CITATION.cff`, `docs/releases/`): both files stayed at 0.0.76 while 0.0.77 to 0.0.82 shipped, and those versions had no release page, so `verify-release-versions.sh` in the daily release-drift check failed. Both now name 0.0.83, and `docs/releases/` has a page for 0.0.77 to 0.0.83, taken from each published release's highlights.
+
 ## [0.0.82] - 2026-12-12
 
 ### Changed
