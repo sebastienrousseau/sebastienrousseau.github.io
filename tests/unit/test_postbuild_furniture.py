@@ -435,8 +435,22 @@ def test_render_meta_bar_french_uses_localised_author_url():
         labels=LABELS_FR,
         lang="fr",
     )
-    assert 'href="/fr/a-propos/index.html"' in out
+    assert 'href="/fr/a-propos/"' in out
+    assert "index.html" not in out
     assert "min de lecture" in out
+
+
+def test_render_meta_bar_english_links_the_pretty_about_url():
+    from postbuild_lib.article_furniture import _render_meta_bar
+
+    out = _render_meta_bar(
+        date_pub="2026-05-12T08:00:00+01:00",
+        date_mod="",
+        word_count=220,
+        labels={"Published": "Published", "Updated": "Updated", "min read": "min read"},
+    )
+    assert 'href="/about/" class="article-author"' in out
+    assert "index.html" not in out
 
 
 # ---------------------------------------------------------------------------
@@ -2063,6 +2077,32 @@ def test_inject_breadcrumbs_renders_trail_above_hero():
     assert out.index('class="crumbs"') < out.index('class="ap-hero"')
 
 
+def test_inject_breadcrumbs_links_the_pretty_url():
+    # 38 older posts carry `url: .../index.html`, so their BreadcrumbList
+    # item did too; the visible trail must link the canonical form (F52).
+    from postbuild_lib.navigation import inject_breadcrumbs
+
+    ld = _CRUMB_LD.replace("/2026-01-01-my-post/", "/2026-01-01-my-post/index.html")
+    ld = ld.replace("https://sebastienrousseau.com/articles/", "https://example.org/a/index.html")
+    out = inject_breadcrumbs(_crumb_page(ld))
+    assert '<a href="/2026-01-01-my-post/" aria-current="page">My Post</a>' in out
+    assert '"item":"https://sebastienrousseau.com/2026-01-01-my-post/"' in out
+    assert '"item":"https://example.org/a/index.html"' in out  # external: left alone
+
+
+def test_inject_breadcrumbs_pretty_items_on_a_non_article_page():
+    from postbuild_lib.navigation import inject_breadcrumbs
+
+    ld = (
+        '<script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":['
+        '{"@type":"ListItem","position":2,"item":"https://sebastienrousseau.com/404/index.html"}'
+        "]}</script>"
+    )
+    out = inject_breadcrumbs(ld)
+    assert '"item":"https://sebastienrousseau.com/404/"' in out
+    assert 'class="crumbs"' not in out
+
+
 def test_inject_breadcrumbs_idempotent():
     from postbuild_lib.navigation import inject_breadcrumbs
 
@@ -2462,7 +2502,7 @@ def test_inject_byline_strap_french_role_when_html_lang_fr():
 
     out = inject_byline_strap(_ws2_page(lang="fr-FR"))
     assert "FONDATEUR · INGÉNIEUR" in out
-    assert 'href="/fr/a-propos/index.html"' in out
+    assert 'href="/fr/a-propos/"' in out
 
 
 # ---------------------------------------------------------------------------

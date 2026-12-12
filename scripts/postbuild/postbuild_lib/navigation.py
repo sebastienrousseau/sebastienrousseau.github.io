@@ -38,6 +38,14 @@ def _relativize(url: str) -> str:
     return url
 
 
+# 38 older posts set ``url: .../index.html``, so their BreadcrumbList item
+# was a second URL for the page, filed by Search Console under "Alternate
+# page with proper canonical tag" (F52). Internal items take the pretty form.
+_INDEX_ITEM_RE = re.compile(
+    r'("item"\s*:\s*"https://sebastienrousseau\.com/(?:[^"]*/)?)index\.html"'
+)
+
+
 def _trail_from_node(node: object) -> list[tuple[str, str]]:
     """Extract a 3-level ``(name, root-relative href)`` trail from one
     JSON-LD node; empty list when the node isn't a well-formed
@@ -82,7 +90,10 @@ def inject_breadcrumbs(html: str) -> str:
     ``BreadcrumbList`` JSON-LD (Home > Articles > Title), inserted
     directly above the H1 hero. Names and URLs come from the JSON-LD —
     already localized by build_translations — so the visible UI can
-    never drift from the structured-data markup."""
+    never drift from the structured-data markup. Every page's
+    BreadcrumbList items take their pretty URL first, articles or not
+    (the 404 page named ``/404/index.html``)."""
+    html = _INDEX_ITEM_RE.sub(r'\1"', html)
     if '"@type":"BlogPosting"' not in html:
         return html
     if 'class="crumbs"' in html:

@@ -995,6 +995,37 @@ function shokuninEnv() {
   };
 }
 
+// A doubled-locale path whose corrected form was renamed (a Thai article
+// that took a Thai slug) answered /nl/th/<en-slug>/ -> /th/<en-slug>/ ->
+// /th/<th-slug>/: two hops (F53). It must be one 301 to the final URL.
+const DOUBLED_TH = '/nl/th/2026-06-07-autonomous-treasury-index/';
+const STRIPPED_TH = '/th/2026-06-07-autonomous-treasury-index/';
+const RENAMED_TH = '/th/2026-06-07-dachani-khlang-attanomat/';
+
+function doubledEnv() {
+  return {
+    ASSETS: {
+      fetch: async (req) => (new URL(req.url).pathname === '/redirects.json'
+        ? new Response(JSON.stringify({ version: 1, redirects: { [STRIPPED_TH]: RENAMED_TH } }))
+        : new Response('missing', { status: 404 })),
+    },
+  };
+}
+
+test('handler: doubled locale whose target was renamed is one 301 to the final URL', async () => {
+  for (const method of ['GET', 'HEAD']) {
+    _resetRedirectMapCache();
+    resetLog();
+    const res = await handler.fetch(
+      makeRequest(`https://sebastienrousseau.com${DOUBLED_TH}`, { method }), doubledEnv(), {},
+    );
+    assert.equal(res.status, 301, method);
+    assert.equal(res.headers.get('location'), `https://sebastienrousseau.com${RENAMED_TH}`, method);
+    assert.equal(passThroughLog.length, 0, 'never reaches origin');
+  }
+  _resetRedirectMapCache();
+});
+
 test('handler: rebranded slug that was renamed again is one 301 to the final URL', async () => {
   for (const method of ['GET', 'HEAD']) {
     _resetRedirectMapCache();
