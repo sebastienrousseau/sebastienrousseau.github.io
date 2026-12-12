@@ -317,8 +317,8 @@ import { tryEvent } from './events.js';
 // A former EN-URL rewriter bug (fixed in #464) emitted links such as
 // `/nl/th/<slug>/` and `/zh-hant/zh-hant/<slug>`; Search Console still
 // crawls them and files each as a 404. The second segment is the locale
-// the link meant, so it wins. A missing trailing slash is added in the
-// same hop so the target is not itself a redirect. Returns null when the
+// the link meant, so it wins. A missing slash and a renamed slug (via
+// resolveRenamed) are fixed in the same hop: one 301. Returns null when the
 // first two segments are not both active locales.
 export function tryDoubledLocaleRedirect(url) {
   const m = /^\/([^/]+)\/([^/]+)(\/.*)?$/.exec(url.pathname);
@@ -421,7 +421,7 @@ async function tryPermanentRedirects(request, env, url) {
   }
   const doubledRedirect = tryDoubledLocaleRedirect(url);
   if (doubledRedirect) {
-    return withSecurityHeaders(doubledRedirect, request);
+    return withSecurityHeaders(await resolveRenamed(doubledRedirect, env), request);
   }
   return null;
 }
