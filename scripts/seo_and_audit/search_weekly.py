@@ -19,7 +19,8 @@ Outputs, in ``--out-dir``:
 * ``search-weekly.csv``: the same figures for every locale and every page.
 
 Alert: when English or any kept locale (``_data/seo/locale-indexing.json``)
-loses 30% or more of its impressions week on week, ``--file-issue`` opens
+loses 30% or more of its impressions week on week, from at least
+``search_stats.MIN_PREVIOUS_IMPRESSIONS`` (20) the week before, ``--file-issue`` opens
 or updates the ``search-alert`` issue (``search_alert.py``) with the 10
 pages that lost the most.
 
@@ -195,7 +196,14 @@ def _pages_table(report: ss.Report) -> list[str]:
 
 def _alert_section(report: ss.Report, alerts: list[str]) -> list[str]:
     if not alerts:
-        return ["## Alerts", "", "No kept locale fell 30% or more week on week."]
+        return [
+            "## Alerts",
+            "",
+            (
+                "No kept locale fell 30% or more week on week "
+                f"(from at least {ss.MIN_PREVIOUS_IMPRESSIONS} impressions)."
+            ),
+        ]
     lines = ["## Alert: impressions fell 30% or more", ""]
     for code in alerts:
         table = report.locales[code]

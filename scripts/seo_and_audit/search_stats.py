@@ -32,6 +32,10 @@ PERIODS = ("current", "previous", "trailing")
 # keeps the boundary exact; a float ratio would put 700/1000 on either side
 # of 0.7 depending on rounding.
 DROP_NUM, DROP_DEN = 7, 10
+# A drop is only measured from a previous week of at least this many
+# impressions: below it, a 30% fall is one or two searches (2 to 1 opened
+# issue #589), not a signal.
+MIN_PREVIOUS_IMPRESSIONS = 20
 
 
 @dataclass
@@ -135,8 +139,9 @@ def impressions(table: Mapping[str, Totals], period: str) -> int:
 
 
 def dropped(current: int, previous: int) -> bool:
-    """True when ``current`` is 30% or more below a non-zero ``previous``."""
-    return previous > 0 and current * DROP_DEN <= previous * DROP_NUM
+    """True when ``current`` is 30% or more below a ``previous`` week of at
+    least ``MIN_PREVIOUS_IMPRESSIONS``."""
+    return previous >= MIN_PREVIOUS_IMPRESSIONS and current * DROP_DEN <= previous * DROP_NUM
 
 
 def change(current: int, previous: int) -> float | None:
@@ -145,7 +150,8 @@ def change(current: int, previous: int) -> float | None:
 
 
 def alert_locales(report: Report, kept: Iterable[str]) -> list[str]:
-    """Kept locales whose impressions fell 30% or more week on week."""
+    """Kept locales whose impressions fell 30% or more week on week, from at
+    least ``MIN_PREVIOUS_IMPRESSIONS`` the week before."""
     return [
         code
         for code in sorted(kept)
