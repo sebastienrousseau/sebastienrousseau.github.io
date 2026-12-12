@@ -30,6 +30,9 @@ CODES = frozenset({"fr", "pt-br"})
         "articles/page/2/index.html",
         "fr/articles/page/12/index.html",
         "pt-br/artigos/page/3/index.html",
+        # Localised tag sections, from each locale's slugs.json (F47).
+        "fr/etiquettes/agentic-ai/index.html",
+        "pt-br/etiquetas/agentic-ai/index.html",
     ],
 )
 def test_thin_listings_are_detected(rel: str) -> None:
@@ -51,10 +54,29 @@ def test_thin_listings_are_detected(rel: str) -> None:
         "tags/agentic-ai/rss.xml",
         "xx/tags/agentic-ai/index.html",
         "2026-05-01-tags-explained/index.html",
+        "fr/etiquettes/index.html",
+        "etiquettes/agentic-ai/index.html",  # localised slug without its locale
+        "fr/etiquetas/agentic-ai/index.html",  # another locale's slug
     ],
 )
 def test_hubs_articles_and_first_pages_stay_indexable(rel: str) -> None:
     assert not tl.is_thin_listing(rel, CODES)
+
+
+def test_a_locale_without_a_slug_map_keeps_tags() -> None:
+    codes = frozenset({"xx"})
+    assert tl.is_thin_listing("xx/tags/agentic-ai/index.html", codes)
+    assert not tl.is_thin_listing("xx/etiquettes/agentic-ai/index.html", codes)
+
+
+def test_every_locale_tag_slug_is_covered() -> None:
+    # Each locale's tag section, whatever slugs.json calls it, is a thin listing.
+    import _lang_registry as lr
+
+    codes = frozenset(lang.code for lang in lr.active())
+    for code in sorted(codes - {"en"}):  # English has no slug map
+        slug = lr.load_slugs(code)["static"].get("tags", "tags")
+        assert tl.is_thin_listing(f"{code}/{slug}/agentic-ai/index.html", codes), code
 
 
 def _page(robots: str = "max-snippet:-1") -> str:
