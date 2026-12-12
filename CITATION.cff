@@ -4,8 +4,8 @@ authors:
   - family-names: "Rousseau"
     given-names: "Sebastien"
 title: "sebastienrousseau.com: Research on Applied AI, Wholesale Payments, and Post-Quantum Cryptography"
-version: 0.0.76
-date-released: 2026-12-02
+version: 0.0.83
+date-released: 2026-12-12
 url: "https://sebastienrousseau.com"
 repository-code: "https://github.com/sebastienrousseau/sebastienrousseau.github.io"
 license: "Apache-2.0 OR MIT"
