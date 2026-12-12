@@ -16,7 +16,10 @@ checks one property search engines were penalising:
   of URLs unless every URL carrying it is dated by its own source front
   matter;
 * every meta-refresh stub is in ``worker-assets/redirects.json`` with its
-  final target, and that map has no chains, loops or dead targets.
+  final target, and that map has no chains, loops or dead targets;
+* no page links, or names in a BreadcrumbList, an internal URL ending in
+  ``index.html``: it is a second URL for a page whose canonical is the
+  directory, and a crawled one is filed as "Alternate page" (F52).
 """
 
 from __future__ import annotations
@@ -270,3 +273,22 @@ def test_every_thin_listing_is_noindex() -> None:
         rel for rel, _loc, head in _pages() if is_thin_listing(rel, CODES) and not _is_noindex(head)
     ]
     assert not missing, f"{len(missing)} thin listing page(s) indexable, e.g. {missing[:5]}"
+
+
+# -- Internal links name the canonical URL (F52) ------------------------------
+
+_INDEX_LINK_RE = re.compile(
+    r'(?:\bhref=["\']?|"item"\s*:\s*")(?:https://sebastienrousseau\.com)?/(?:[^"\'\s>]*/)?index\.html\b'
+)
+
+
+def test_no_internal_link_ends_in_index_html() -> None:
+    bad = []
+    for page in sorted(PUBLIC.rglob("index.html")):
+        rel = page.relative_to(PUBLIC).as_posix()
+        if rel.startswith("labs/"):
+            continue
+        m = _INDEX_LINK_RE.search(page.read_text(encoding="utf-8", errors="ignore"))
+        if m:
+            bad.append(f"{rel}: {m.group(0)}")
+    assert not bad, f"{len(bad)} page(s) link an index.html URL, e.g. {bad[:5]}"

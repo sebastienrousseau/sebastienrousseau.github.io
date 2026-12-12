@@ -119,7 +119,7 @@ def inject_byline_strap(html: str) -> str:
     if 'class="byline-strap"' in html:
         return html
     is_fr = _is_french(html)
-    author_url = "/fr/a-propos/index.html" if is_fr else AUTHOR_URL
+    author_url = "/fr/a-propos/" if is_fr else AUTHOR_URL
     role = _byline_role(is_fr)
     strap = (
         '<p class="byline-strap">'

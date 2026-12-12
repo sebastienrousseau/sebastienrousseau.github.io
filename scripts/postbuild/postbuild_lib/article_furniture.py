@@ -54,7 +54,7 @@ PUBLIC = Path("public")
 # Author meta shared across every dated post. Single source of truth.
 AUTHOR_NAME = "Sebastien Rousseau"
 AUTHOR_AVATAR = "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-AUTHOR_URL = "/about/index.html"
+AUTHOR_URL = "/about/"
 
 _HERO_RE = re.compile(
     r'(<section class="ap-hero">\s*'
@@ -320,7 +320,7 @@ def _render_meta_bar(
         alt_text = f"Portrait of {AUTHOR_NAME}"
     else:
         about_slug = _static_slug_for(lang, "about")
-        author_url = f"/{lang}/{about_slug}/index.html"
+        author_url = f"/{lang}/{about_slug}/"
         alt_text = _strings_for_lang(lang).get("author.alt.portrait", f"Portrait of {AUTHOR_NAME}")
     parts.append(
         f'<a href="{author_url}" class="article-author" rel="author">'
