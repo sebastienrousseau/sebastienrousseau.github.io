@@ -12,26 +12,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Added
-
-- **The 9 December article on Medium**: published in Banking On AI as *Agentic Payments in Wholesale Banking: Delegate the Decision, Not Just the Payment* (story `d26a8918e322`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+## [0.0.82] - 2026-12-12
 
 ### Changed
 
 - **English is the only indexed locale again** (`_data/seo/locale-indexing.json`, ADR-0015 amendment of 12 December 2026, decision D28 A): the twelve locales indexed since 25 November go back to `noindex, follow`, out of the sitemaps and the hreflang clusters. Every translation stays published. In the 28 days to 8 December they had 123 impressions and 1 click, against 264 and 4 for English. A translated page will be indexed one at a time, once a person has reviewed it.
-
-- **CI runs the unit suite once, not three times** (`.github/workflows/ci.yml`): the build job ran all of `tests/unit/` before the build (postbuild_lib at 100 %), after it (postbuild_lib + build_translations at 100 %) and again for the whole-tree ratchet (scripts/ at 94 %), about 20 minutes each. It now runs once after `./build.sh` with coverage of `scripts/`, and two `coverage report` steps apply the same floors. The pre-build run skipped the smoke suites and was a subset of the post-build one. On the same 17 test files, `--cov=scripts` filtered to the two packages gives the same 5,396 statements, 571 missed and 41 files as the per-package flags. `DEVELOPMENT.md` and `docs/ci.md` show the commands.
-- **Signing key for the CachyOS workstation** (`KEYS.asc`): commits and tags signed there (`SHA256:6ikFVl77+EMgfPWWJIlHX5RFh3JMONgPABu/dT6nir8`, rousseau-cachyos-geekom-a9) now verify against `KEYS.asc`; the file lists its fingerprint beside the original key's.
-
-- **Dependencies (Dependabot #576 and #577)**: the devcontainer's Node feature moves to major version 2 (still Node 22). In `labs/hsh-demo`, sha2 0.11 and argon2 0.6; argon2 0.6 removed `SaltString` and the two-argument `hash_password`, so `argon2id_phc` now lets argon2 make the salt from `getrandom` 0.4, which reaches the browser's `crypto.getRandomValues` through its `wasm_js` feature. `rand_core` and getrandom 0.2 are gone. New tests check the SHA-256 and BLAKE3 vectors and that each Argon2id hash is salted and verifies.
-
-- **lang-router reads the site from the site Worker** (`workers/wrangler.toml` `[[services]]`): lang-router has a `SITE` service binding to `sebastienrousseau-site` and reads every page and asset from it instead of the GitHub Pages origin. Deployed with `wrangler deploy` on 4 December (version `5754f4ed`), replacing the dashboard paste of 26 November; pages, the locale not-found pages and the renamed-URL 301s answer as before. Cut-over and rollback steps are in `workers/site/README.md`.
-
-- **Theme pinned at ssg-themes cee0f05** (`THEME_SHA` in `ci.yml`, `_layouts/` from `make theme-sync`): the home hero clock is hidden on phones, where it held Largest Contentful Paint at 2.7 s and is now never fetched, and the story hero image carries `width`/`height` from `banner_width`/`banner_height`, so those must be pixels (see Fixed).
-
-- **Dependencies (Dependabot #584, #585 and #586)**: cyclonedx-bom 9.0.2 and google-auth 2.63.3 in `requirements-dev.txt` and `requirements-dev.lock`; actions/setup-node 7.2.0 in every workflow; sha2 0.11.3 and blake3 1.8.9 in `labs/hsh-demo`.
-
-- **No glob 7 in the CI tools** (`.github/ci-tools/lighthouse`, `.github/ci-tools/pa11y`): npm audit flagged GHSA-c6wh-w8c3-cv3g (glob 7 through `@lhci/cli`'s chrome-launcher 0.13 and rimraf 3, and through pa11y-ci's globby 6). Overrides move `@lhci/cli` to chrome-launcher 1.2.3 and pa11y-ci to globby 11.1.0, and both trees audit clean.
 
 ### Fixed
 
@@ -39,11 +24,56 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **A doubled locale path is one 301** (`workers/lang-router.js`): `/nl/th/<English slug>/` went to `/th/<English slug>/` and then to the Thai slug. It now resolves through the renamed-URL map in one hop.
 - **No internal links end in `index.html`** (`article_furniture.py`, `sharing.py`, `navigation.py`): the article byline and author strap linked `/about/index.html`, and 38 older posts named their own `index.html` URL in the BreadcrumbList and the visible breadcrumb. Each is a second URL that Search Console files as "Alternate page with proper canonical tag". A build-output test now fails on any such link.
 
+## [0.0.81] - 2026-12-12
+
+### Fixed
+
 - **Search alert ignores one-search swings** (`scripts/seo_and_audit/search_stats.py`): a kept locale now raises the weekly `search-alert` only when it fell 30 % or more from at least 20 impressions the week before (`MIN_PREVIOUS_IMPRESSIONS`). The first run with the Search Console key opened #589 for Italian (2 to 1) and Simplified Chinese (5 to 2). English, at 59 that week, still triggers it.
 - **Medium story `aa9df79969d2` attached to its article**: it was recorded against the 2026-07-01 Agentic AI Index article but is the 2026-06-03 one, whose canonical it declares (`_data/medium/publications.json`). Found by reading the canonical on 87 of the 89 stories.
+
+## [0.0.80] - 2026-12-10
+
+### Added
+
+- **The 9 December article on Medium**: published in Banking On AI as *Agentic Payments in Wholesale Banking: Delegate the Decision, Not Just the Payment* (story `d26a8918e322`, canonical link to the article here) and recorded in `_data/medium/publications.json`.
+
+## [0.0.79] - 2026-12-10
+
+### Changed
+
+- **CI runs the unit suite once, not three times** (`.github/workflows/ci.yml`): the build job ran all of `tests/unit/` before the build (postbuild_lib at 100 %), after it (postbuild_lib + build_translations at 100 %) and again for the whole-tree ratchet (scripts/ at 94 %), about 20 minutes each. It now runs once after `./build.sh` with coverage of `scripts/`, and two `coverage report` steps apply the same floors. The pre-build run skipped the smoke suites and was a subset of the post-build one. On the same 17 test files, `--cov=scripts` filtered to the two packages gives the same 5,396 statements, 571 missed and 41 files as the per-package flags. `DEVELOPMENT.md` and `docs/ci.md` show the commands.
+
+### Fixed
+
 - **css-what in the pa11y CI tool is 8.1.0** (`.github/ci-tools/pa11y/package.json`): pa11y-ci 4.1.1 pulls css-what 6.2.2 through cheerio 1.0.0 → cheerio-select 2.1.0 and css-select 5.2.2, which no cheerio release yet moves past. It is affected by GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff and GHSA-4x64-245j-54h4 (moderate; Dependabot #56, #57, #58), fixed only in 8.1.0. An `overrides` entry pins `^8.1.0`; the lock is written with Node 22 / npm 10.9, as CI runs it. `npm audit` is clean in both CI tool trees, and pa11y-ci passes over the built home and 9 December pages, by `--config` and by `--sitemap` (the path that loads cheerio).
+
+## [0.0.78] - 2026-12-10
+
+### Added
+
+- **The 9 December article**: *Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution*, on the Deutsche Bank and Ant Digital Technologies white paper of 9 November 2026: an agentic payment is defined by delegated decision authority, not automated execution, independent controls decide whether an agent's proposal proceeds, and the paper's benefits are value hypotheses still to be tested. It ships with 34 translations and joins the Agentic AI in Banking topic cluster.
+
+### Changed
+
+- **Signing key for the CachyOS workstation** (`KEYS.asc`): commits and tags signed there (`SHA256:6ikFVl77+EMgfPWWJIlHX5RFh3JMONgPABu/dT6nir8`, rousseau-cachyos-geekom-a9) now verify against `KEYS.asc`; the file lists its fingerprint beside the original key's.
+- **Theme pinned at ssg-themes cee0f05** (`THEME_SHA` in `ci.yml`, `_layouts/` from `make theme-sync`): the home hero clock is hidden on phones, where it held Largest Contentful Paint at 2.7 s and is now never fetched, and the story hero image carries `width`/`height` from `banner_width`/`banner_height`, so those must be pixels (see Fixed).
+- **Dependencies (Dependabot #584, #585 and #586)**: cyclonedx-bom 9.0.2 and google-auth 2.63.3 in `requirements-dev.txt` and `requirements-dev.lock`; actions/setup-node 7.2.0 in every workflow; sha2 0.11.3 and blake3 1.8.9 in `labs/hsh-demo`.
+- **No glob 7 in the CI tools** (`.github/ci-tools/lighthouse`, `.github/ci-tools/pa11y`): npm audit flagged GHSA-c6wh-w8c3-cv3g (glob 7 through `@lhci/cli`'s chrome-launcher 0.13 and rimraf 3, and through pa11y-ci's globby 6). Overrides move `@lhci/cli` to chrome-launcher 1.2.3 and pa11y-ci to globby 11.1.0, and both trees audit clean.
+
+### Fixed
+
 - **Slugs keep ł, ß and the Devanagari candra vowels** (`scripts/lib/_romanise.py`): NFKD has no decomposition for Polish ł/Ł or German ß, and the Hindi/Marathi table held the vowel signs ॉ ॅ ॊ but not the letters ऑ ऍ ऒ, so the deriver dropped all of them: "Płatności" became `atnosci`, "hasłami" `has-ami` and "ऑडिट" (audit) `dit`. They now romanise to l, ss and o/e/o. The 9 December Polish post is renamed to `platnosci-agentowe-…`. Seventeen published Polish slugs and two Hindi/Marathi ones keep their URLs (ADR-0015) and join `slug-derivable-frozen.json`; one frozen Polish slug now derives and leaves it. Tests in `tests/unit/test_romanise.py`.
 - **Banner and image sizes are the images' own pixels**: 259 pages set `banner_width`/`banner_height` (and 49 of them `image_width`/`image_height`) to `100vw`/`100vh` or left them empty, which reached `og:image:width` as `100vw`. Another 1,731 carried pixel sizes of a different image, mostly `1425x571` or `1920x1280` on banners of about `2584x1597`, so social cards and the hero's reserved box had the wrong aspect ratio. Each now holds the size read from the banner file's own header.
+
+## [0.0.77] - 2026-12-05
+
+### Changed
+
+- **Dependencies (Dependabot #576 and #577)**: the devcontainer's Node feature moves to major version 2 (still Node 22). In `labs/hsh-demo`, sha2 0.11 and argon2 0.6; argon2 0.6 removed `SaltString` and the two-argument `hash_password`, so `argon2id_phc` now lets argon2 make the salt from `getrandom` 0.4, which reaches the browser's `crypto.getRandomValues` through its `wasm_js` feature. `rand_core` and getrandom 0.2 are gone. New tests check the SHA-256 and BLAKE3 vectors and that each Argon2id hash is salted and verifies.
+- **lang-router reads the site from the site Worker** (`workers/wrangler.toml` `[[services]]`): lang-router has a `SITE` service binding to `sebastienrousseau-site` and reads every page and asset from it instead of the GitHub Pages origin. Deployed with `wrangler deploy` on 4 December (version `5754f4ed`), replacing the dashboard paste of 26 November; pages, the locale not-found pages and the renamed-URL 301s answer as before. Cut-over and rollback steps are in `workers/site/README.md`.
+
+### Fixed
+
 - **Project sites under this domain answer again** (`useOrigin` in `workers/edge-routes.js`): since lang-router read the site from the `SITE` binding (4faf19ff), every path the site Worker does not hold answered 404, including the project sites GitHub Pages serves under this domain (`/pain001-lsp/`, `/pain001-loader-xlsx/api.html`, `/pain001/`, which redirects to pain001.com). A 404 from the site Worker for a GET or HEAD is now read again from GitHub Pages, redirects unfollowed, and the locale not-found page follows only a 404 from both. Writes keep the site Worker's answer (`workers/test_site_origin.mjs`).
 - **A missing asset answers the site's not-found page** (`fetchAsset` in `workers/edge-routes.js`): a missing image, script or feed got GitHub Pages' generic 404 document, and through the site Worker would get an empty body. It now gets the not-found page in its locale, else English, with status 404, as a missing page does. A write to a missing path keeps the origin's 404.
 
@@ -51,7 +81,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- **The 9 December article**: *Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution*, on the Deutsche Bank and Ant Digital Technologies white paper of 9 November 2026: an agentic payment is defined by delegated decision authority, not automated execution, independent controls decide whether an agent's proposal proceeds, and the paper's benefits are value hypotheses still to be tested. It ships with 34 translations and joins the Agentic AI in Banking topic cluster.
 - **The 3 December article**: *Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement*, on a Dynatrace measurement (AISec '26) that ran 9,720 MCP tool-poisoning test cells across 12 agent frameworks and 18 models: 22.9% succeeded, no framework had a deliberate defence, and the model, not the framework, set the rate. It ships with 34 translations and joins the Agentic AI in Banking topic cluster. The VP ≠ VNP draft queued for 3 December moves to 14 December, the next free day.
 - **Workers Logs for the edge Worker** (`workers/wrangler.toml` `[observability]`, `workers/locale.js`): one JSON line per redirect, 4xx, 5xx and exception (`{event, path, lang, status, ms, ray}`), never the IP address or user agent; a 200 page writes nothing. The line format is in `docs/operations/cloudflare-queries.md`. The error-rate alert is not set up yet: it needs a webhook secret.
 - **Every lock is audited** (`scripts/security/audit-locks.sh`, in Static analysis): pip-audit on the runtime, dev and fuzz locks, npm audit at high on the three CI-tool locks, and cargo-audit on `labs/hsh-demo` where it is installed. CI used to audit `requirements.txt` and the npm locks only. A fixture lock pinning jinja2 2.10 makes the script fail (`tests/unit/test_audit_locks.py`, network test).
