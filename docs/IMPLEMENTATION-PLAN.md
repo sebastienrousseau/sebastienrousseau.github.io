@@ -2,48 +2,41 @@
 
 # sebastienrousseau.com Implementation Plan
 
-`sebastienrousseau/sebastienrousseau.github.io` at `f600495`, latest tag v0.0.75, v0.0.79 merged, as of 2026-12-10, plan 4.
+`sebastienrousseau/sebastienrousseau.github.io` at `7d9715f`, latest tag v0.0.75, v0.0.81 merged, as of 2026-12-12, plan 4.
 
 | Status | Scope | Owner | Next review |
 |----|----|----|----|
-| Accepted | The site repository, its Cloudflare Worker (`workers/`), the site theme in ssg-themes (`themes/sebastienrousseau`) and the ISO 20022 MCP Suite product pages on the site. The ssg compiler is governed by its own plan. | Sebastien Rousseau | 2027-01-07, or when D28 is decided if sooner |
+| Accepted | The site repository, its Cloudflare Worker (`workers/`), the site theme in ssg-themes (`themes/sebastienrousseau`) and the ISO 20022 MCP Suite product pages on the site. The ssg compiler is governed by its own plan. | Sebastien Rousseau | 2027-01-07 |
 
 This file is the one plan for this repository (WP-D1). Its rendered copy with the same content is kept at <https://claude.ai/artifact/YFrCa2ME1v7A5boyrs5ais>; when they differ, this file wins.
 
 ## 1. Status
 
-### Status on 2026-12-10
+### Status on 2026-12-12
 
-**Google still holds the site down, and the plan now works on what the index contains, not only on what is published.** Search Console shows 17 clicks and 5.5k impressions from 2026-09-11 to 12-08, against 191 clicks and 21.9k impressions in the four weeks before. From 11-01 to 12-08 it is 9 clicks and 763 impressions at an average position of 15. Indexing 12 more locales on 2026-11-25 brought no recovery. A live audit today (section 5) found three problems. The sitemap Google reads is 93 % machine translation (2,832 of 3,031 URLs). Every indexed locale home carries 20 to 21 untranslated English fragments. 49 French tag pages escape the thin-listing `noindex` that ADR-0015 applies in English (F47 to F55).
-
-The owner proposed keeping every translation published but indexing translated pages one at a time, only once a person has reviewed them. I checked that proposal claim by claim (section 5). Its structure holds, so it becomes decision D28 and milestone M5. Three of its explanations did not hold: what causes the "Alternate page" exclusions, crawl budget, and the figures it said differ between the English and French homes. The language-detection libraries it names would be new dependencies (section 13). Hygiene is clear, and PR \#588 (v0.0.80) is the one open PR.
+**The owner chose D28 A: English is the only indexed locale again, and a translation is indexed one page at a time once a person has reviewed it.** `feat/v0.0.82` carries the first step: `locale-indexing.json` lists `en` only, and ADR-0015 records the amendment with the baseline below. The same branch makes 528 localised tag pages `noindex` (WP-I1, F47), turns the two-hop nested-locale redirect into one 301 (WP-I5, F53), and removes the internal `index.html` links that the article byline (two per article page) and the breadcrumb of 38 older posts still carried (WP-I5, F52). A new build-output gate fails on any internal `index.html` link. The weekly Search Console report works (WP-N3): the first run, on 2026-12-11, read 325 rows.
 
 | Measure | Value | How it was measured |
 |----|----|----|
-| Search performance | 191 clicks, 21.9k impressions (2026-08-14 to 09-10); 17 clicks, 5.5k impressions (09-11 to 12-08); 9 clicks, 763 impressions, average position 15 (11-01 to 12-08) | Search Console Performance, web search, read in the owner's session on 2026-12-10 |
-| Indexing | 4.49k indexed, 11k not indexed: 3,758 page with redirect, 2,882 excluded by `noindex`, 1,474 alternate page with proper canonical, 1,443 crawled not indexed, 679 server error (5xx, validation started 2026-11-23), 216 not found (404, validation failed), 98 Google chose a different canonical | Search Console Page indexing, data of 2026-12-07 |
-| Manual actions and security issues | None | Search Console, 2026-12-10 |
-| Sitemap | 3,031 URLs: 199 English; 2,832 in 12 locales (1,668 articles, 1,164 other pages, of which 49 are French tag pages) | `curl /sitemap.xml`, parsed 2026-12-10; Search Console Sitemaps: read 2026-12-07, success, 3,018 discovered |
-| Top English page before the drop | `/2026-05-12-iso-20022-pacs008-structured-address-deadline/` is indexed, Google's canonical matches the site's, last crawl 2026-11-28; Googlebot gets 200 with no `noindex` | URL Inspection; `curl -A Googlebot`, 2026-12-10 |
-| Search Console weekly report | Still skipped on 2026-12-07: "GSC_SERVICE_ACCOUNT_JSON is not set" | `gh run view --log` of `search-weekly.yml` |
-| Releases | Latest tag v0.0.75 (2026-12-02); v0.0.76 to v0.0.79 merged without a tag; v0.0.80 open as \#588 | `gh release list -L 3`; `git log origin/main` |
-| HEAD of `main` | `f600495`, 2026-12-10 (PR \#587, v0.0.79) | `git log -1 origin/main` |
-| Open alerts and work | 0 Dependabot alerts, 0 open issues, 1 open PR (\#588) | `gh api .../dependabot/alerts?state=open`; `gh issue list`; `gh pr list`, 2026-12-10 |
-| CI on `main` | Green; on the \#587 push the Build job took 48 min and the run 57 min, after the unit suite went to one run (`2cb3a27`) | `gh run view` |
+| Search baseline, 28 days to 2026-12-08 | English 264 impressions, 4 clicks; the twelve locales indexed until now 123 impressions, 1 click; the other 22 locales 48 impressions, 0 clicks | `search-weekly.csv` of run 48866899377, 2026-12-11 |
+| Search, week of 2026-12-02 to 12-08 | English 69 impressions (59 the week before), 1 click | the same report |
+| Releases | Latest tag v0.0.75; v0.0.76 to v0.0.81 merged without a tag | `gh release list`; `git log origin/main` |
+| HEAD of `main` | `7d9715f`, 2026-12-12 (PR \#590, v0.0.81) | `git log -1 origin/main` |
+| Open alerts and work | 0 Dependabot alerts, 0 open issues, 0 open PRs | `gh api .../dependabot/alerts?state=open`; `gh issue list`; `gh pr list`, 2026-12-12 |
 
 | Milestone or work item | State | Evidence | What is left |
 |----|----|----|----|
-| WP-S2.1: one unit pytest run per push | **DONE** | `2cb3a27f66` in \#587; coverage gates passed on the single run | Nothing |
-| WP-S3.1: Worker deployed from CI | **PARTIAL** | `6e51454915` serves pages from a site Worker; the "Deploy the site Worker" job passed on `main` (run 48599730187) | Done-when not re-checked against live headers |
-| WP-S3.4, WP-S3.5: Dependabot and audit for every lock | **PARTIAL** | `b960608747` and `25443f55d9` on `main` | Done-when not re-checked |
-| WP-R1: a release per merged label | **PARTIAL** | Tags reach v0.0.75 | v0.0.76 to v0.0.79 have no tag |
-| WP-N3: weekly Search Console report | **BLOCKED** | Secret still unset | The owner adds `GSC_SERVICE_ACCOUNT_JSON`; every exit gate in M5 depends on it |
-| M5: search recovery | **NEXT** | D28 open; WP-I1 and WP-I5 need no decision | WP-I1 first |
+| WP-N3: weekly Search Console report | **PARTIAL** | Secret set 2026-12-11; run 48866899377 uploaded the CSV and opened \#589, closed by \#590 (alert needs 20 impressions) | A second Monday run |
+| WP-I1: localised tag pages `noindex` | **PARTIAL** | `feat/v0.0.82`: tests fail before and pass after | Live sitemap without localised tag pages, after merge |
+| WP-I5: one hop, no `index.html` links | **PARTIAL** | `feat/v0.0.82`: Worker test and build-output gate | Live check after merge; then Validate fix on the 404 report (WP-P1) |
+| WP-I6: staged index reset | **PARTIAL** | Step 1 on `feat/v0.0.82`: English only, ADR-0015 amended, baseline recorded | Graduation steps, after WP-I4 and an English recovery |
+| M5: search recovery | **NEXT** | D28 decided (A) | WP-I2, WP-I3, WP-I4 |
 
-**Next:** WP-I1 (it applies ADR-0015 decision 3 as written, so it needs no decision) and WP-I5. Then the owner decides D28 and adds the Search Console secret (WP-N3), because the M5 exit gates are read from that weekly report.
+**Next:** merge v0.0.82 and check the live sitemap holds English URLs only. Then WP-I4 (the per-page review flag), so French can graduate page by page once English recovers.
 
 ### Earlier status
 
+- 2026-12-10 (plan 4): Google still held the site down; a live audit found the sitemap 93 % machine translation, English fragments on every indexed locale home and 49 French tag pages outside the thin-listing `noindex` (F47 to F55); the owner's page-by-page indexing proposal became D28 and M5.
 - 2026-12-02 (plan v2): the apex served an expired certificate while its records were DNS-only, and re-proxying fixed it (WP-E0 partial); milestones renumbered to start at v0.0.75; hygiene clear after \#572.
 - 2026-11-29 (plan v1): UX, conversion and design-system work shipped; Google demotion since 2026-09-11 unresolved; average 6.1 / 10 over 13 categories; next was M1, tagging the 22 merged versions and starting the Search Console report.
 - 2026-11-08: all code work in the UX, CRO and WCAG plan shipped at `dc42458d` (v0.0.31 to 0.0.34); profile facts, GSC secret and native review were the open items.
@@ -57,11 +50,10 @@ The owner proposed keeping every translation published but indexing translated p
 
 | ID | Question | Options | Recommendation | Blocks |
 |----|----|----|----|----|
-| D28 | How do translations get into Google's index? | A: in stages. Index English only now; every locale stays published with `noindex, follow`. Fix the English leaks and the thin hubs. After English recovers, index translated pages one at a time once a person has reviewed them, one locale at a time, French first. B: keep the 13 indexed locales, fix the leaks and the thin hubs first, and judge after the December core update. C: keep today's state | A. ADR-0015's own rule is that the newest locales go first if English does not recover, and it has not after two weeks (section 1). Indexing page by page keeps every translation for readers. A or B needs ADR-0015 amended, because it replaces decision 1 and the 2026-11-25 amendment | WP-I4, WP-I6 |
 | D2 | Run the English content audit now? | A: yes, export Search Console Pages CSVs for 2026-06-01 to 09-10 and the last 28 days; B: wait for a Google core update first | A: the audit is the one recovery step that is not technical, and it needs only two CSV exports from you | WP-A1 |
 | D3 | Deploy the Worker from CI? | A: `wrangler deploy` in `workers.yml` with a Workers-scoped token in a `production` environment; B: keep the dashboard paste | A: the repo then becomes the source of truth for headers; today live HSTS and code disagree | WP-S3.1, WP-S3.2, WP-S7.1 |
 | D4 | Drop `'unsafe-inline'` from the header CSP? | A: yes, after a build gate proves no page has an inline executable script; B: keep it and document the reason | A, after D3: the homepage already has zero inline executable scripts | WP-S3.2 |
-| D5 | Keep 13 locales indexed? (superseded by D28 once D28 is decided) | A: hold, with a dated check on 2027-01-15; B: revert to en and fr now; C: revert to en only | A, with the rule already in ADR-0015: if English impressions fall further, the newly indexed locales go first | WP-A1, WP-N5 |
+| D5 | Keep 13 locales indexed? (superseded by D28, decided 2026-12-12) | A: hold, with a dated check on 2027-01-15; B: revert to en and fr now; C: revert to en only | A, with the rule already in ADR-0015: if English impressions fall further, the newly indexed locales go first | WP-A1, WP-N5 |
 | D6 | Who reviews the 12 indexed locales? (under D28 A or B, review is per page: WP-I4) | A: name a reviewer per locale; B: review fr and de only and noindex the rest on 2027-01-15; C: leave machine-drafted | B if no reviewers are found: unreviewed indexed translations are the main scaled-content risk | WP-N5 |
 | D7 | What does the newsletter form do? | A: POST to Formspree tagged `newsletter` (already in `form-action`); B: a hosted list provider (needs a CSP change and privacy review); C: remove the form until a list exists | A: no new origin, and the e-mail stops travelling in a URL | WP-F7 |
 | D9 | Build the ISO 20022 browser Playground (WS1)? | A: build it now (L effort); B: build the Schema Explorer and Compliance Pack first and decide the Playground on 28 days of hub event data | B: pillar 4; the simulator already covers the guided demo | WP-WS1 |
@@ -72,6 +64,7 @@ The owner proposed keeping every translation published but indexing translated p
 
 | ID | Decision | Date | Effect on the plan |
 |----|----|----|----|
+| D28 | A: index English only now; every translation stays published with `noindex, follow`; translated pages enter the index one at a time once reviewed, French first, after English recovers | 2026-12-12 | ADR-0015 amended; WP-I4 and WP-I6 unblocked; D5 superseded |
 | D12 | Site generator is ssg; canonical domain is the apex `https://sebastienrousseau.com/`; host is Cloudflare in front of GitHub Pages | 2026-10-15 | IndexNow comes from Cloudflare Crawler Hints, not a build step |
 | D13 | AI retrieval and training crawlers are both allowed | 2026-10-15 | `robots.txt` keeps both groups; WP-P1 checks Cloudflare bot settings do not override it |
 | D14 | Former clients appear as text names under "Worked with", not logos; no disclosure constraints on case studies | 2026-10-15 | Folded into the trust and authority work (M7) |
@@ -428,7 +421,7 @@ release "sebastienrousseau.github.io 0.0.75"
 
 #### WP-N3. Start the weekly Search Console report
 
-- **State:** **BLOCKED** (F2: secret `GSC_SERVICE_ACCOUNT_JSON` not set)
+- **State:** **PARTIAL** (secret set 2026-12-11 for the shared read-only account; first run 48866899377 succeeded; done when a second Monday run uploads)
 - **Problem:** F2. `search-weekly.yml` is built and green but skips every run, so the plan has no weekly measure of F1.
 - **Change:** create a Google Cloud service account with Search Console read access on the Domain property, add its JSON as the repository secret, set `GSC_SITE_URL` to `sc-domain:sebastienrousseau.com`; the workflow then writes `search-weekly.csv` and opens an issue on a 30 % weekly drop by locale or page.
 - **Files:** repository secrets; `.github/workflows/search-weekly.yml` (only if `GSC_SITE_URL` is not yet wired).
@@ -754,7 +747,7 @@ Modified in plan 4. Before any content work, the index Google judges gets clean:
 
 #### WP-I1 (P0.10). Thin-listing `noindex` for localised tag and category slugs
 
-- **Mark:** Added · **State:** **NEXT** (F47; no decision needed, it applies ADR-0015 decision 3 as written)
+- **Mark:** Added · **State:** **PARTIAL** (F47; on `feat/v0.0.82`, live check after merge)
 - **Problem:** F47.
 - **Change:** `is_thin_listing` takes each locale's tag and category slugs from `_data/i18n/<lang>/slugs.json` (`fr` → `etiquettes`, `de` → `etiketten`, `ja` → `tagu`), the source the generators already use, instead of the literal `tags|categories`; `prune_sitemaps` then drops the pages.
 - **Files:** `scripts/postbuild/postbuild_lib/thin_listings.py`, `tests/unit/test_thin_listings.py`.
@@ -768,7 +761,7 @@ Modified in plan 4. Before any content work, the index Google judges gets clean:
 
 #### WP-I5 (P0.11). One redirect hop, and no internal `index.html` links
 
-- **Mark:** Added · **State:** **OPEN** (F52, F53)
+- **Mark:** Added · **State:** **PARTIAL** (F52, F53; on `feat/v0.0.82`, live check after merge). As built: the Worker change is in `lang-router.js`, and the `index.html` links came from the byline and breadcrumb passes, not the chrome patches; the gate is `test_no_internal_link_ends_in_index_html` over the build output, because 557 Markdown sources keep the `/index.html` style that the post-build link pass rewrites
 - **Problem:** F52, F53.
 - **Change:** the Worker resolves a nested locale prefix (`/<a>/<b>/<slug>/`) to the final localised URL through the renamed-URL map in one 301. The theme and the `chrome_patches.json` and `home_patches.json` files link directory paths, not `index.html`. `check_stale_links.py` also fails on an internal link ending in `index.html`.
 - **Files:** `workers/edge-routes.js` and its tests, theme partials, `_data/i18n/*/chrome_patches.json`, `_data/i18n/*/home_patches.json`, `scripts/seo_and_audit/check_stale_links.py`.
@@ -810,7 +803,7 @@ Modified in plan 4. Before any content work, the index Google judges gets clean:
 
 #### WP-I4 (P0.14). Index translated pages one by one
 
-- **Mark:** Added (replaces the locale-wide review of WP-N5) · **State:** **BLOCKED** (D28)
+- **Mark:** Added (replaces the locale-wide review of WP-N5) · **State:** **NEXT** (D28 decided A)
 - **Problem:** F51: indexing is decided per locale, so one decision adds or removes hundreds of unreviewed pages at once.
 - **Change:** every translated post carries `translation: machine | reviewed`, with `reviewed_by` and `reviewed_at` (written as `machine` by `translate_post.py`). Static pages and hubs keep the existing `reviewed` flags in `_data/i18n/<lang>/*.json`. A page is indexable only when its locale is in `_data/seo/locale-indexing.json` and the page is `reviewed`. Every other page keeps `noindex, follow`, stays out of the sitemaps and out of the hreflang clusters; the existing `locale_indexing` and `prune_sitemaps` passes and `test_hreflang_reciprocity.py` already enforce that for any page marked `noindex`. A machine-translated page shows a one-line notice in its language that it is translated from the English original, and the notice names the reviewer once someone has reviewed it.
 - **Files:** `scripts/postbuild/postbuild_lib/locale_indexing.py`, `scripts/editorial/translate_post.py`, the theme article layout, `tests/unit/test_seo_recovery_passes.py`.
@@ -824,7 +817,7 @@ Modified in plan 4. Before any content work, the index Google judges gets clean:
 
 #### WP-I6 (P0.15). Staged index reset and graduation
 
-- **Mark:** Added · **State:** **BLOCKED** (D28, WP-N3)
+- **Mark:** Added · **State:** **PARTIAL** (step 1 on `feat/v0.0.82`: English only, ADR-0015 amended, baseline recorded)
 - **Problem:** F1, F51.
 - **Change:** with D28 A: amend ADR-0015, set `locale-indexing.json` to `en`, and record the before counts from the weekly report. Once English impressions recover toward the 2026-07-01 to 09-10 run rate, index French first: its top 15 to 20 articles by pre-demotion clicks, each reviewed, plus the home. Hold that for 60 days. Then add the next locale by its clicks before the demotion (zh-hant, ru, ko, es), each one only if English impressions hold. Do not use the Removals tool (section 13).
 - **Files:** `docs/adr/0015-url-freeze-and-english-only-index.md`, `_data/seo/locale-indexing.json`, `tests/unit/test_seo_recovery_passes.py`.

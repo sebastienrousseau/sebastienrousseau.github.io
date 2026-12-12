@@ -18,6 +18,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **English is the only indexed locale again** (`_data/seo/locale-indexing.json`, ADR-0015 amendment of 12 December 2026, decision D28 A): the twelve locales indexed since 25 November go back to `noindex, follow`, out of the sitemaps and the hreflang clusters. Every translation stays published. In the 28 days to 8 December they had 123 impressions and 1 click, against 264 and 4 for English. A translated page will be indexed one at a time, once a person has reviewed it.
+
 - **CI runs the unit suite once, not three times** (`.github/workflows/ci.yml`): the build job ran all of `tests/unit/` before the build (postbuild_lib at 100 %), after it (postbuild_lib + build_translations at 100 %) and again for the whole-tree ratchet (scripts/ at 94 %), about 20 minutes each. It now runs once after `./build.sh` with coverage of `scripts/`, and two `coverage report` steps apply the same floors. The pre-build run skipped the smoke suites and was a subset of the post-build one. On the same 17 test files, `--cov=scripts` filtered to the two packages gives the same 5,396 statements, 571 missed and 41 files as the per-package flags. `DEVELOPMENT.md` and `docs/ci.md` show the commands.
 - **Signing key for the CachyOS workstation** (`KEYS.asc`): commits and tags signed there (`SHA256:6ikFVl77+EMgfPWWJIlHX5RFh3JMONgPABu/dT6nir8`, rousseau-cachyos-geekom-a9) now verify against `KEYS.asc`; the file lists its fingerprint beside the original key's.
 
@@ -32,6 +34,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **No glob 7 in the CI tools** (`.github/ci-tools/lighthouse`, `.github/ci-tools/pa11y`): npm audit flagged GHSA-c6wh-w8c3-cv3g (glob 7 through `@lhci/cli`'s chrome-launcher 0.13 and rimraf 3, and through pa11y-ci's globby 6). Overrides move `@lhci/cli` to chrome-launcher 1.2.3 and pa11y-ci to globby 11.1.0, and both trees audit clean.
 
 ### Fixed
+
+- **Localised tag pages are `noindex`** (`postbuild_lib/thin_listings.py`): the thin-listing rule matched only `tags/` and `categories/`, so `/fr/etiquettes/<term>/` and every other locale's tag section stayed indexable. Each locale's tag slug now comes from its `slugs.json`.
+- **A doubled locale path is one 301** (`workers/lang-router.js`): `/nl/th/<English slug>/` went to `/th/<English slug>/` and then to the Thai slug. It now resolves through the renamed-URL map in one hop.
+- **No internal links end in `index.html`** (`article_furniture.py`, `sharing.py`, `navigation.py`): the article byline and author strap linked `/about/index.html`, and 38 older posts named their own `index.html` URL in the BreadcrumbList and the visible breadcrumb. Each is a second URL that Search Console files as "Alternate page with proper canonical tag". A build-output test now fails on any such link.
 
 - **Search alert ignores one-search swings** (`scripts/seo_and_audit/search_stats.py`): a kept locale now raises the weekly `search-alert` only when it fell 30 % or more from at least 20 impressions the week before (`MIN_PREVIOUS_IMPRESSIONS`). The first run with the Search Console key opened #589 for Italian (2 to 1) and Simplified Chinese (5 to 2). English, at 59 that week, still triggers it.
 - **Medium story `aa9df79969d2` attached to its article**: it was recorded against the 2026-07-01 Agentic AI Index article but is the 2026-06-03 one, whose canonical it declares (`_data/medium/publications.json`). Found by reading the canonical on 87 of the 89 stories.
