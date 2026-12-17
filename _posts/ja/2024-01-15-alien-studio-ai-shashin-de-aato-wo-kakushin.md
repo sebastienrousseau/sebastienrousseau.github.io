@@ -20,7 +20,7 @@ last_reviewed: "2026-05-11"
 
 ![divider][divider].class="m-10 w-100"
 
-## 「テック・トリオ」――Rust、AI、そして量子コンピューティング
+## 「テック・トリオ」：Rust、AI、そして量子コンピューティング
 
 ### Rust：新時代の礎
 
