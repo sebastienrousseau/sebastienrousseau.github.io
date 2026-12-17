@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Wichtigste Erkenntnisse</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>HNDL ist ein Verlust für 2026, kein Risiko für 2035.</strong> Heute erfasster verschlüsselter Zahlungsverkehr wird an dem Tag entschlüsselt, an dem ein kryptanalytisch relevanter Quantencomputer eintrifft — und die regulatorische Uhr läuft bereits.</li>
-  <li><strong>Das Größenproblem bricht bestehende Rails.</strong> ML-KEM-768-Public-Keys sind 1.184 Byte groß; ML-DSA-65-Signaturen 3.309 Byte. SWIFT MT und viele ISO-20022-Implementierungen wurden dafür nie ausgelegt.</li>
+  <li><strong>Das Größenproblem bricht bestehende Rails.</strong> ML-KEM-768-Public-Keys sind 1.184 Byte groß; ML-DSA-65-Signaturen 3.309 Byte. SWIFT MT und viele Implementierungen von ISO 20022 wurden dafür nie ausgelegt.</li>
   <li><strong>Nachrüstung hat eine Haltbarkeit von Monaten, nicht Jahren.</strong> RSA aus laufenden Rails herauszuflicken kauft Zeit für ein Ersatzprogramm — es ist nicht der Ersatz.</li>
   <li><strong>Krypto-Agilität ist die einzige dauerhafte Designeigenschaft.</strong> Die Algorithmenwahl muss ein Konfigurationsparameter sein, keine tragende Annahme.</li>
   <li><strong>PKI-Kollaps ist der systemische Versagensmodus.</strong> Wird der Signaturalgorithmus einer Zertifizierungsstelle gebrochen, hört jedes Zertifikat darunter auf, Beweis zu sein — das ist die institutionelle Exposition, die zu steuern ist.</li>
@@ -167,7 +167,7 @@ Nachrüstung bedeutet:
 - Größere MT-Puffer und straffere MTU-Richtlinien in Zahlungs-VPNs.
 - HSM-Firmware-Updates, wo Anbieter PQC-Primitive unterstützen; vollständiger HSM-Ersatz, wo sie es nicht tun.
 
-Diese Arbeit ist machbar. Sie behebt das zugrundeliegende Problem nicht, nämlich dass SWIFT MT und viele ISO-20022-Implementierungen die kryptografische Hülle in einem Nachrichtenformat kodieren, das den Algorithmus festnagelt. Der nächste Algorithmenwechsel — und es wird einen geben, wenn ML-KEM irgendwann Schwäche zeigt oder ein neuer Standard ihn ablöst — führt dieselbe Migration erneut auf denselben Rails durch.
+Diese Arbeit ist machbar. Sie behebt das zugrundeliegende Problem nicht, nämlich dass SWIFT MT und viele Implementierungen von ISO 20022 die kryptografische Hülle in einem Nachrichtenformat kodieren, das den Algorithmus festnagelt. Der nächste Algorithmenwechsel — und es wird einen geben, wenn ML-KEM irgendwann Schwäche zeigt oder ein neuer Standard ihn ablöst — führt dieselbe Migration erneut auf denselben Rails durch.
 
 Ersatz bedeutet, anzuerkennen, dass die kryptografische Schicht keine Eigenschaft des Nachrichtenformats ist. Sie ist Eigenschaft eines separierbaren Hüllendienstes, den das Nachrichtenformat aufruft. Konkret:
 

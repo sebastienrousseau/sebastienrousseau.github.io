@@ -191,7 +191,7 @@ Die Fintechs, die 2026 gewinnen, werden nicht jene sein, die noch ein weiteres I
 
 ### Corporate Treasurer
 
-Akzeptieren Sie keine Tagesend-Berichte mehr. Fordern Sie programmierbares Banking: automatisierte Sweeps, Echtzeit-Liquiditätstransparenz, sofortige Sicherheitenmobilisierung, Abstimmungsdaten in ISO-20022-Qualität. Die Plattformen, die das liefern, existieren bereits. Der Hebel ist die Drohung, den Arbeitsablauf zu verschieben.
+Akzeptieren Sie keine Tagesend-Berichte mehr. Fordern Sie programmierbares Banking: automatisierte Sweeps, Echtzeit-Liquiditätstransparenz, sofortige Sicherheitenmobilisierung, Abstimmungsdaten in der Qualität von ISO 20022. Die Plattformen, die das liefern, existieren bereits. Der Hebel ist die Drohung, den Arbeitsablauf zu verschieben.
 
 ## Was als Nächstes passiert
 
