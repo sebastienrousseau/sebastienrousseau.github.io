@@ -18,7 +18,9 @@ Two steps, both on the built output so every generator benefits:
    and the description; a listing page (articles, years, tags, categories,
    topics) gets the site name in its title and its own title as the lead
    of its description, so a reused English sentence is anchored to the
-   localised listing it describes.
+   localised listing it describes. The lead is the title without the site
+   name, and is left out when it would take the description past
+   ``DESC_MAX`` characters.
 2. *Collisions*, among indexable pages only (self-canonical, not noindex,
    not a redirect stub). A value shared across locales gets the locale's
    native name appended on its non-English members; a value still shared
@@ -46,6 +48,10 @@ import _lang_registry as _lr
 
 SITE_NAME = "Sebastien Rousseau"
 SEP = " · "
+# Search results cut a description past this many characters
+# (check_unique_titles.py enforces the same limit).
+DESC_MAX = 160
+_SITE_SUFFIX_RE = re.compile(rf"\s*(?:·|\||-|:)\s*{SITE_NAME}$")
 _TITLE_RE = re.compile(r"<title>([\s\S]*?)</title>", re.I)
 _META_RE = re.compile(r"<meta\b[^>]*>", re.I)
 _ATTR_RE = re.compile(r'([\w:-]+)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s"\'>]+))')
@@ -159,9 +165,10 @@ def add_context(page: Page) -> None:
             page.desc = f"{_EN_PAGE_RE.sub('', page.desc).rstrip()} {label}."
     if SITE_NAME not in page.title:
         page.title = f"{page.title}{SEP}{SITE_NAME}"
-    head = page.title.split(SEP)[0]
-    if page.desc and not page.desc.startswith(head):
-        page.desc = f"{head}: {page.desc}"
+    head = _SITE_SUFFIX_RE.sub("", page.title.split(SEP)[0])
+    lead = f"{head}: {page.desc}"
+    if page.desc and not page.desc.startswith(head) and len(lead) <= DESC_MAX:
+        page.desc = lead
     page.changed.update({"title", "desc"})
 
 

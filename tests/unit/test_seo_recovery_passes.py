@@ -183,6 +183,17 @@ def test_paged_listing_gets_localised_page_label_and_site_name(tmp_path: Path) -
     assert 'content="Artikel: Alle Artikel. Seite 2 von 3." name=twitter:description' in html
 
 
+def test_listing_lead_drops_the_site_name_and_respects_the_length_limit(tmp_path: Path) -> None:
+    short = "Agent control planes and model-risk evidence for banks."
+    long = "x" * 155
+    a = _write_page(tmp_path, "topics/a/index.html", "Agentic AI | Sebastien Rousseau", short)
+    b = _write_page(tmp_path, "topics/b/index.html", "Treasury | Sebastien Rousseau", long)
+    um.make_unique([(a, "topics/a/index.html", "en", True), (b, "topics/b/index.html", "en", True)])
+    assert f'<meta name="description" content="Agentic AI: {short}">' in a.read_text()
+    # "Treasury: " would take it past 160 characters, so no lead.
+    assert f'<meta name="description" content="{long}">' in b.read_text()
+
+
 def test_cross_locale_collision_gets_native_language_name(tmp_path: Path) -> None:
     a = _write_page(tmp_path, "cs/kontakt/index.html", "Kontakt — Sebastien Rousseau", "K.")
     b = _write_page(tmp_path, "de/kontakt/index.html", "Kontakt — Sebastien Rousseau", "K.")
