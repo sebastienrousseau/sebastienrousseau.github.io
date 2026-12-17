@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Comparison diagram showing stablecoins, tokenised deposits, commercial bank money, reserve assets, wallets, settlement, liquidity, and bank balance sheets"
+banner_alt: "Diagrama comparativo de stablecoins, depósitos tokenizados, dinero de bancos comerciales, activos de reserva, wallets, liquidación, liquidez y balances bancarios"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/pixabay-210547-1200.webp"

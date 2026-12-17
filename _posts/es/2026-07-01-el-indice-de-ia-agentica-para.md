@@ -136,7 +136,7 @@ El informe de Cambridge CCAF de 2026 — el mayor estudio global de IA en servic
 | **Casos de uso agénticos** | El 31 % de los nuevos casos de uso de IA bancaria del primer trimestre de 2026 fueron aplicaciones agénticas — la cifra más alta registrada, frente al 15 % del cuarto trimestre de 2025 | Evident Insights |
 | **Brecha de gobernanza** | El 77 % de 2.000 líderes tecnológicos afirma que la adopción de IA supera las capacidades de gobernanza; un promedio de 54 incidentes con agentes de IA por empresa en 2025 | IBM |
 | **Proliferación de agentes** | Las empresas esperan desplegar un promedio de 1.661 agentes de IA para 2027; solo el 11 % se considera plenamente preparado | IBM |
-| **Riesgo para las reservas de beneficio de McKinsey** | La IA agéntica podría reducir los costes operativos bancarios un 20 %, pero amenaza con erosionar hasta 170.000 millones de dólares en reservas de beneficio globales para 2030 si los modelos de negocio no se adaptan | McKinsey |
+| **Riesgo para las reservas de beneficio de McKinsey** | La IA agéntica podría reducir los costes operativos bancarios un 20 %, pero amenaza con erosionar hasta 170 mil millones de dólares en reservas de beneficio globales para 2030 si los modelos de negocio no se adaptan | McKinsey |
 
 Estas cifras definen el problema con precisión: la adopción va por delante de la gobernanza, las ganancias de productividad son visibles, la transformación es rara y la brecha de medición es mayor donde el riesgo regulatorio es más alto: las grandes entidades financieras.
 
@@ -235,7 +235,7 @@ Las cuatro métricas de economía unitaria que sobreviven a una conversación co
 
 **Completitud de la traza de auditoría** — el porcentaje de decisiones con procedencia completa reconstruible desde el registro WORM. Debería ser del 100 % en los flujos de Nivel 3 y Nivel 4. Cualquier cifra inferior es un fallo de política.
 
-El mercado de la IA agéntica en la banca crece a un ritmo que hace urgente esta infraestructura de medición. El informe Banking Trends 2026 de Newgen prevé que el mercado de la IA agéntica crezca de 2.100 millones a 81.000 millones de dólares para 2034. El modelado de escenarios de McKinsey indica que el resultado más probable — un escenario con un 30 % de probabilidad — implica que los agentes de IA alcancen una ratio agente-humano de aproximadamente 20:1 y generen una reducción de costes del 15-20 %. Los pioneros podrían abrir una brecha de 4 puntos porcentuales de ROTE respecto a los rezagados. Ese margen es real, pero solo es medible y defendible si la economía unitaria se rastrea a nivel de flujo de trabajo.
+El mercado de la IA agéntica en la banca crece a un ritmo que hace urgente esta infraestructura de medición. El informe Banking Trends 2026 de Newgen prevé que el mercado de la IA agéntica crezca de 2,1 mil millones a 81 mil millones de dólares para 2034. El modelado de escenarios de McKinsey indica que el resultado más probable, un escenario con un 30 % de probabilidad, implica que los agentes de IA alcancen una ratio agente-humano de aproximadamente 20:1 y generen una reducción de costes del 15-20 %. Los pioneros podrían abrir una brecha de 4 puntos porcentuales de ROTE respecto a los rezagados. Ese margen es real, pero solo es medible y defendible si la economía unitaria se rastrea a nivel de flujo de trabajo.
 
 | Nivel de madurez | Cómo se ve | Puntuación del índice |
 |---|---|---|
@@ -300,6 +300,13 @@ Las seis puntuaciones dimensionales se combinan en un índice compuesto usando l
 | Alineamiento Regulatorio Global | 15 % | Incrementada: debe tener en cuenta activamente el riesgo de concentración de TIC de terceros de DORA, la ejecución transfronteriza de agentes y la puntuación del riesgo sistémico de manada |
 
 Una puntuación compuesta por debajo de 50 significa que la entidad no puede defender su postura actual de IA agéntica ante un examinador de SR 11-7, una revisión in situ de la PRA o una evaluación supervisora del EU AI Act. Una puntuación de 50 a 74 significa que existen controles pero aún no son continuos ni están listos para evidencia. Una puntuación de 75 a 100 significa que la gobernanza es un activo competitivo, no un coste de cumplimiento.
+
+## Evalúe su entidad
+
+Las seis dimensiones anteriores son una referencia estática. El cuadro de mando interactivo que sigue las convierte en una autoevaluación: sitúe cada dimensión en el nivel de madurez actual de su entidad y lea la puntuación compuesta ponderada, la banda de madurez y el radar de preparación. Los resultados se codifican en la URL de la página, de modo que pueden compartirse o guardarse como marcador, y pueden exportarse como imagen. Ningún dato sale de su navegador.
+
+<div class="index-scorecard" data-index="agentic-ai-index-banks-2026">
+</div>
 
 ## Señales actuales a seguir
 
@@ -415,41 +422,26 @@ No. El FSB afirma explícitamente que las 12 Buenas Prácticas no son estándare
 
 ## Referencias
 
-1. [Cambridge Centre for Alternative](https://lowdown.today/e/cambridge-centre-for-alternative-finance)
-2. [Report finds uneven AI adoption in financial services - News & insight](https://www.jbs.cam.ac.uk/2026/report-finds-uneven-ai-adoption-in-financial-services/)
-3. [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report)
-4. [FSB Issues Consultation on Sound Practices for Responsible AI ...](https://www.licentium.io/post/fsb-consultation-sound-practices-responsible-ai-adoption-finance-june-2026)
-5. [Sound Practices for Responsible Adoption of Artificial Intelligence (AI)](https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/)
-6. [Kakunin Compliance Angle](https://www.kakunin.ai/blog/eu-ai-act-implementation-update-may-2026)
-7. [The EU AI Act Compliance Deadline Is August 2026: What Financial Services Firms Need to Do Now](https://completeflow.ai/blog/eu-ai-act-compliance-deadline-august-2026/)
-8. [JPMorgan Chase plans to deploy more powerful AI agents this year](https://www.cnbc.com/2026/06/09/jpmorgan-chase-ai-agents.html)
-9. [JPMorgan Chase to deploy long-running autonomous AI ...](https://theagenticreview.com/articles/2026-06-15-jpmorgan-chase-to-deploy-long-running-autonomous-ai-agents-this-year-cnbc-report/)
-10. [Evident AI Index](https://evidentinsights.com/evident-ai-index)
-11. [McKinsey's latest report on agentic AI in banking found that](https://www.linkedin.com/posts/avidoai_mckinseys-latest-report-on-agentic-ai-in-activity-7434191049004224512-uQCs)
-12. [Singapore Launches New Model AI Governance Framework for ...](https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/)
-13. [Singapore's Agentic AI Framework: The Most Forward-Looking AI ...](https://uapk.info/blog/sg-agentic-ai-mas-imda-governance-framework-jan-2026/)
-14. [Financial Stability Board points banks towards AI monitoring AI as ...](https://www.theasianbanker.com/updates-and-articles/financial-stability-board-points-banks-towards-ai-monitoring-ai-as-human-oversight-reaches-its-limits)
-15. [[PDF] The 2026 Global AI in Financial Services Report](https://www.jbs.cam.ac.uk/wp-content/uploads/2026/04/ccaf-2026-04-28-global-ai-in-financial-services-report.pdf)
-16. [CCAF AI-Monica Jasuja - LinkedIn](https://www.linkedin.com/posts/jasuja_ccaf-ai-monica-jasuja-activity-7457626463027183617-5jHw)
-17. [Key findings from the 2026 Global AI in Financial Services Report by the University of Cambridge](https://www.youtube.com/watch?v=zcTWu5FKgl0)
-18. [AI Use Case Trends in Banking](https://evidentinsights.com/insights/banking-use-case-trends-q1-2026)
-19. [AI governance gap widens as enterprises race to deploy agentic AI ...](https://www.fierce-network.com/cloud/ai-governance-gap-widens-enterprises-race-deploy-agentic-ai-ibm-warns)
-20. [Agentic AI will shake up banking, shrinking global profit pools](https://www.mckinsey.com/industries/financial-services/our-insights/banking-matters/agentic-ai-will-shake-up-banking-shrinking-global-profit-pools)
-21. [Precision, Not Hype, Will Shape Banks' Use Of AI In 2026 - Forbes](https://www.forbes.com/sites/christerholloman/2025/11/30/precision-not-hype-will-shape-banks-use-of-ai-in-2026/)
-22. [2025 Evident AI Banking Index: Who's Leading in AI? - Teradata](https://www.teradata.com/insights/articles/which-banks-are-leading-in-ai)
-23. [Agentic AI Banking Strategy: A C-Suite Planning Guide](https://www.backbase.com/blog/agentic-ai-banking-strategy)
-24. [Agentic AI: Banking's Next Frontier Beyond the Chatbot - CCG Catalyst](https://www.ccgcatalyst.com/thought-leadership/commentary/agentic-ai-bankings-next-frontier-beyond-the-chatbot/)
-25. [Singapore Introduces New Model AI Governance Framework for ...](https://www.twobirds.com/en/insights/2026/singapore/singapore-introduces-new-model-ai-governance-framework-for-agentic-ai)
-26. [IOSCO sets out supervisory framework for AI use in capital markets](https://www.theasianbanker.com/press-releases/iosco-sets-out-supervisory-framework-for-ai-use-in-capital-markets)
-27. [Publication of IOSCO AI Supervisory Toolkit and Industry Practices ...](https://www.centralbank.ie/regulation/markets-update/iosco/issue-8-2026/central-bank-of-ireland/publication-of-iosco-ai-supervisory-toolkit-and-industry-practices-review-survey)
-28. [Best Practices for AI Governance and Risk Management Published ...](https://www.rajahtannasia.com/viewpoints/best-practices-for-ai-governance-and-risk-management-published-for-singapore-financial-sector/)
-29. [Banking’s agentic AI opportunity](https://www.mckinsey.com/featured-insights/week-in-charts/bankings-agentic-ai-opportunity)
-30. [IOSCO Publishes AI Supervisory Toolkit for Capital Markets - LinkedIn](https://www.linkedin.com/posts/krish-de-97b9751a_aixgrcxfsi-signals-18-june-2026-iosco-activity-7473577084167294977-UiL_)
-31. [Agentic AI Governance in Banking: Closing the Gap in 2026](https://www.jointheconnector.com/post/the-governance-gap-why-agentic-ai-is-breaking-every-procurement-framework-banks-have)
-32. [EU AI Act Compliance for Financial Services: Complete 2026 Guide](https://matproof.com/blog/eu-ai-act-compliance-financial-services)
-33. [MAS and AI in Singapore Financial Services - AIRiskAware](https://www.airiskaware.com/insights/mas-ai-governance-financial-services-singapore)
-34. [MAS Releases AI Governance Framework Version 2 for Singapore Financial Services — AIMenta](https://aimenta.ai/news/singapore-mas-ai-governance-framework-v2-2026)
-35. [Índice de Tesorería Autónoma 2026: agéntica, liquidez programable y depósitos tokenizados — Sebastien Rousseau](https://sebastienrousseau.com/es/2026-06-07-indice-de-tesoreria-autonoma-2026-agentica/)
+- Stanford HAI, (2026). *The 2026 AI Index Report* ⧉. [Capítulo Technical Performance: tasa de éxito del 66,3 % en tareas de OSWorld]
+- Cambridge Centre for Alternative Finance (CCAF), (2026). *2026 Global AI in Financial Services Report: Adoption, Impact and Risks* ⧉. [628 organizaciones, 151 jurisdicciones; 52 % de adopción de IA agéntica; 14 % de tasa de transformación; el 76 % de las grandes entidades financieras no puede medir el valor]
+- Financial Stability Board (FSB), (2026). *Sound Practices for Responsible Adoption of Artificial Intelligence (AI): Consultation Report* ⧉. [Publicado el 10 de junio de 2026; 12 buenas prácticas; comentarios hasta el 22 de julio de 2026]
+- Federal Reserve, (2011). *SR 11-7: Guidance on Model Risk Management* ⧉.
+- Prudential Regulation Authority, (2023). *Supervisory Statement SS1/23: Model risk management principles for banks* ⧉.
+- European Commission, (2024). *Regulation (EU) 2024/1689: AI Act* ⧉. [Obligaciones de los sistemas de alto riesgo del anexo III: 2 de agosto de 2026]
+- EU AI Office, (2026). *Updated guidance on Article 12 audit logging for high-risk AI systems* ⧉. [Identidad por agente; el uso compartido de credenciales entre varios agentes se señala como brecha de cumplimiento]
+- IOSCO, (2026). *Supervisory Toolkit for AI Use in Capital Markets* ⧉. [Publicado el 25 de mayo de 2026; ciclo de vida completo de la IA; riesgos de comportamiento emergente de la IA agéntica]
+- Singapore IMDA, (2026). *Model AI Governance Framework for Agentic AI* ⧉. [Publicado el 22 de enero de 2026; primer marco de gobernanza del mundo específico para la IA agéntica; cuatro dimensiones]
+- Monetary Authority of Singapore (MAS) and Association of Banks in Singapore (ABS), (2026). *AI Risk Management Toolkit (Project MindForge)* ⧉. [Publicado en marzo de 2026; 24 entidades financieras; cuatro secciones sobre el ciclo de vida]
+- Evident Insights, (2026). *Evident AI Index: Q1 2026 Use Case Trends* ⧉. [El 31 % de los nuevos casos de uso de IA de los bancos son agénticos; Anthropic en cabeza; 68 % de proveedores especializados de cola larga]
+- Evident Insights, (2025). *Evident AI Index 2025* ⧉. [Clasificación de 50 bancos: JP Morgan 79, Capital One 78,1; cuatro pilares: talento, innovación, liderazgo, transparencia]
+- McKinsey & Company, (2025–2026). *Agentic AI Will Shake Up Banking* ⧉. [Potencial de reducción de costes del 20 %; brecha de ROTE de 4 puntos porcentuales entre pioneros y rezagados; 1,2 billones de dólares de beneficios en riesgo]
+- IBM, (2026). *Managing Agentic AI's Speed, Scale and Sprawl: Insights from Think 2026* ⧉. [El 77 % afirma que la adopción va por delante de la gobernanza; 1661 agentes de media en 2027; 54 incidentes por empresa en 2025; solo el 11 % está plenamente preparado]
+- CNBC, (2026, 9 de junio). *JPMorgan Chase plans to deploy more powerful AI agents this year* ⧉. [Derek Waldron: agentes autónomos de larga duración, de 1 a 2 horas, desplegados en 2026]
+- Cloud Native Computing Foundation, (2018). *Open Policy Agent (OPA)* ⧉.
+- NVIDIA, (2024). *NeMo Guardrails framework* ⧉.
+
+*Última revisión: junio de 2026. Con licencia CC-BY-4.0.*
+
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Sobre el autor"><img alt="Retrato de Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Tecnólogo bancario sénior que escribe sobre IA aplicada, la migración a ISO 20022, la criptografía poscuántica para servicios financieros y la transformación estructural de los pagos mayoristas.</span><span class="author-credentials">Más de 20 años en HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA y Virgin Group. <a href="/about/index.html">Perfil completo</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Última revisión <time datetime="2026-07-01">2026-07-01</time>.</p>

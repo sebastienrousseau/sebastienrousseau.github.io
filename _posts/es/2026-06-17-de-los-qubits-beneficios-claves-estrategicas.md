@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Conclusiones para el consejo de administración tras la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact: aluvión de financiación de 1.300 millones de dólares, stacks híbridos sin remordimientos, urgencia en la migración a criptografía postcuántica, comercialización del sensado cuántico y la directriz de HSBC: esperar es un error no forzado."
+description: "Conclusiones para el consejo de administración tras la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact: aluvión de financiación de 1,3 mil millones de dólares, stacks híbridos sin remordimientos, urgencia en la migración a criptografía postcuántica, comercialización del sensado cuántico y la directriz de HSBC: esperar es un error no forzado."
 format-detection: "telephone=no"
 hreflang: "es"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Commercialising Quantum 2026: claves para el consejo"
 short_name: "sebastienrousseau"
-subtitle: "La computación cuántica ha cruzado de la ciencia especulativa de laboratorio a los workflows híbridos empresariales; el consejo debe responder a los 1.300 millones de dólares de financiación en 2026, a la migración postcuántica inmediata y a la directriz de HSBC: dejar de esperar."
+subtitle: "La computación cuántica ha cruzado de la ciencia especulativa de laboratorio a los workflows híbridos empresariales; el consejo debe responder a los 1,3 mil millones de dólares de financiación en 2026, a la migración postcuántica inmediata y a la directriz de HSBC: dejar de esperar."
 tags: "cuántica, criptografía postcuántica, NIST ML-KEM, recolectar ahora descifrar después, sensado cuántico, HSBC, Economist Impact, cómputo híbrido, DORA, Ley Cuántica de la UE, NQCC, conclusiones de la cumbre"
 theme-color: "0, 83, 191"
 title: "De los qubits a los beneficios: claves estratégicas de la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de The Economist"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Conclusiones para el consejo de administración tras la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact: aluvión de financiación de 1.300 millones de dólares, stacks híbridos sin remordimientos, urgencia en la migración a criptografía postcuántica, comercialización del sensado cuántico y la directriz de HSBC: esperar es un error no forzado."
+item_description: "Conclusiones para el consejo de administración tras la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact: aluvión de financiación de 1,3 mil millones de dólares, stacks híbridos sin remordimientos, urgencia en la migración a criptografía postcuántica, comercialización del sensado cuántico y la directriz de HSBC: esperar es un error no forzado."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Conclusiones para el consejo de administración tras la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact: aluvión de financiación de 1.300 millones de dólares, stacks híbridos sin remordimientos, urgencia en la migración a criptografía postcuántica, comercialización del sensado cuántico y la directriz de HSBC: esperar es un error no forzado."
+twitter_description: "Conclusiones para el consejo de administración tras la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact: aluvión de financiación de 1,3 mil millones de dólares, stacks híbridos sin remordimientos, urgencia en la migración a criptografía postcuántica, comercialización del sensado cuántico y la directriz de HSBC: esperar es un error no forzado."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "Commercialising Quantum 2026: claves para el consejo"
 twitter_url: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026"
 
-excerpt: "La 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact confirmó el giro cuántico hacia los workflows empresariales: 1.300 millones de dólares levantados en cinco meses, la criptografía postcuántica es una cuestión fiduciaria a nivel de consejo bajo la recolección SNDL, el sensado cuántico ya se despliega para navegación independiente de GPS, y Philip Intallura, de HSBC, lanzó la directriz: esperar al hardware tolerante a fallos es un error no forzado."
+excerpt: "La 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact confirmó el giro cuántico hacia los workflows empresariales: 1,3 mil millones de dólares levantados en cinco meses, la criptografía postcuántica es una cuestión fiduciaria a nivel de consejo bajo la recolección SNDL, el sensado cuántico ya se despliega para navegación independiente de GPS, y Philip Intallura, de HSBC, lanzó la directriz: esperar al hardware tolerante a fallos es un error no forzado."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -105,7 +105,7 @@ site_software: "Static Site Generator, Rust"
 
 Madurez empresarial, migraciones a criptografía postcuántica, stacks de cómputo híbrido y el panorama comercial emergente del sensado y las redes cuánticas.
 
-**En resumen.** La 5.ª Cumbre Anual Commercialising Quantum Global 2026, organizada por Economist Impact los días 16 y 17 de junio de 2026 en el Business Design Centre de Londres, reunió a más de 1.100 líderes globales del mundo empresarial, financiero, político y de la investigación. El tema central marcó un giro estructural claro: la tecnología cuántica ha dejado atrás la ciencia especulativa de laboratorio para convertirse en workflows empresariales híbridos y operativos. Respaldada por 1.300 millones de dólares de capital riesgo levantados solo en los cinco primeros meses de 2026, la conversación en el consejo ya no gira en torno a contar qubits físicos, sino a construir stacks híbridos de cómputo «sin remordimientos», proteger los activos digitales frente a la amenaza criptográfica de la recolección «harvest-now, decrypt-later» (SNDL) y desplegar sistemas de sensado cuántico de corto plazo para navegación independiente de GPS.
+**En resumen.** La 5.ª Cumbre Anual Commercialising Quantum Global 2026, organizada por Economist Impact los días 16 y 17 de junio de 2026 en el Business Design Centre de Londres, reunió a más de 1.100 líderes globales del mundo empresarial, financiero, político y de la investigación. El tema central marcó un giro estructural claro: la tecnología cuántica ha dejado atrás la ciencia especulativa de laboratorio para convertirse en workflows empresariales híbridos y operativos. Respaldada por 1,3 mil millones de dólares de capital riesgo levantados solo en los cinco primeros meses de 2026, la conversación en el consejo ya no gira en torno a contar qubits físicos, sino a construir stacks híbridos de cómputo «sin remordimientos», proteger los activos digitales frente a la amenaza criptográfica de la recolección «harvest-now, decrypt-later» (SNDL) y desplegar sistemas de sensado cuántico de corto plazo para navegación independiente de GPS.
 
 ## Conclusiones clave
 
@@ -150,16 +150,16 @@ Los líderes tecnológicos deben monitorizar métricas de mercado y regulatorias
 
 | Señal | Métrica cuantitativa | Referencia regulatoria / política | Prioridad accionable de plataforma |
 | ---- | ---- | ---- | ---- |
-| **Aluvión de financiación cuántica** | 1.300 millones de dólares levantados a nivel global en los cinco primeros meses de 2026 | Return on Resilience (RoR) | Reorientar presupuestos desde pilotos especulativos hacia cargas híbridas cuántico-clásicas «sin remordimientos». |
+| **Aluvión de financiación cuántica** | 1,3 mil millones de dólares levantados a nivel global en los cinco primeros meses de 2026 | Return on Resilience (RoR) | Reorientar presupuestos desde pilotos especulativos hacia cargas híbridas cuántico-clásicas «sin remordimientos». |
 | **Exposición al descifrado de datos** | 100% de los datos cifrados transmitidos por canales públicos expuestos a la recolección SNDL | DORA artículo 6 (seguridad TIC) | Desplegar herramientas de descubrimiento criptográfico para identificar claves vulnerables RSA/ECC en todo el parque. |
-| **Infraestructura soberana** | 2.500 millones de libras asignados a la UK National Quantum Strategy | UK Quantum Missions / Lord Vallance | Establecer alianzas locales con superclusters nacionales como el NQCC. |
+| **Infraestructura soberana** | 2,5 mil millones de libras asignados a la UK National Quantum Strategy | UK Quantum Missions / Lord Vallance | Establecer alianzas locales con superclusters nacionales como el NQCC. |
 | **Plazos de cumplimiento** | Corte a estructura de direcciones SWIFT el 14 de noviembre de 2026 | Directiva SWIFT SR 2026 | Depurar y formatear las bases de datos interbancarias para cumplir las especificaciones XML estructuradas. |
 
 ## 04. Análisis en profundidad de los temas centrales de la cumbre
 
 ### La cuántica alcanza un punto de inflexión inversor
 
-La financiación de capital riesgo se ha acelerado de forma significativa, captando **1.300 millones de dólares** solo en los cinco primeros meses de 2026. A diferencia de los ciclos especulativos de años anteriores, la actual ola de capital se apoya en cargas reales y de corto plazo. Los ponentes de Classiq y de la plataforma IBM Quantum demostraron cómo las capas de abstracción de software y los compiladores automatizados permiten a equipos de desarrolladores no especialistas ejecutar algoritmos híbridos cuántico-clásicos sobre la infraestructura clásica de hoy. Esta estrategia «sin remordimientos» permite a las organizaciones formar talento y workflows quantum-ready de inmediato.
+La financiación de capital riesgo se ha acelerado de forma significativa, captando **1,3 mil millones de dólares** solo en los cinco primeros meses de 2026. A diferencia de los ciclos especulativos de años anteriores, la actual ola de capital se apoya en cargas reales y de corto plazo. Los ponentes de Classiq y de la plataforma IBM Quantum demostraron cómo las capas de abstracción de software y los compiladores automatizados permiten a equipos de desarrolladores no especialistas ejecutar algoritmos híbridos cuántico-clásicos sobre la infraestructura clásica de hoy. Esta estrategia «sin remordimientos» permite a las organizaciones formar talento y workflows quantum-ready de inmediato.
 
 ### Advertencias legales y regulatorias sobre «harvest now, decrypt later»
 

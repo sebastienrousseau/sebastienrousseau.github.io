@@ -140,7 +140,7 @@ Proponemos un marco de tres pilares para modernizar la pila bancaria central: **
 | SWIFT CBPR+ | sí | T+0–T+2 | €15 | pata corresponsal | — |
 | Depósito tokenizado | no | n/d | n/d | contraparte fuera de la red | — |
 
-El agente no ve la selección del rail. Recibe el resultado — "SEPA CT elegido, traza de auditoría adjunta, liquidación T+1" — y continúa la conversación. La auditoría, el riesgo de modelo y la responsabilidad de `DORA Article 5` permanecen en la capa de política, donde son defendibles ante revisión. Cambie el corredor a GBP → SGD o el importe a €40 K, y la misma matriz selecciona CBPR+ o SEPA CT Inst respectivamente, sin alterar ni una línea del prompt del agente.
+El agente no ve la selección del rail. Recibe el resultado ("SEPA CT elegido, traza de auditoría adjunta, liquidación T+1") y continúa la conversación. La auditoría, el riesgo de modelo y la responsabilidad del artículo 5 de DORA permanecen en la capa de política, donde son defendibles ante revisión. Cambie el corredor a GBP → SGD o el importe a €40 K, y la misma matriz selecciona CBPR+ o SEPA CT Inst respectivamente, sin alterar ni una línea del prompt del agente.
 
 ## Hoja de ruta de implementación arquitectónica
 
@@ -148,7 +148,7 @@ Tres fases secuenciales. Cada una aporta valor por sí sola; juntas componen la 
 
 ### Fase 1 — Auditar y asegurar
 
-Remediar la pudrición criptográfica con primitivas memory-safe para cumplir los mandatos de resiliencia DORA. Inventariar cada almacén de contraseñas, cada conjunto de parámetros KDF y cada librería criptográfica — incluidas las dependencias en C indirectas detrás de capas de FFI. Migrar a un marco criptográfico en Rust puro con despacho `verify_and_upgrade`, peppering enclavado con HSM y telemetría de rotación de claves apta para auditoría. Documentar la migración como un cambio con responsabilidad del consejo bajo `DORA Article 5`.
+Remediar la pudrición criptográfica con primitivas memory-safe para cumplir los mandatos de resiliencia DORA. Inventariar cada almacén de contraseñas, cada conjunto de parámetros KDF y cada librería criptográfica: incluidas las dependencias en C indirectas detrás de capas de FFI. Migrar a un marco criptográfico en Rust puro con despacho `verify_and_upgrade`, peppering enclavado con HSM y telemetría de rotación de claves apta para auditoría. Documentar la migración como un cambio con responsabilidad del consejo conforme al artículo 5 de DORA.
 
 ### Fase 2 — Estandarizar
 
@@ -156,7 +156,7 @@ Alinear los contratos internos de API con los esquemas canónicos de ISO 20022 p
 
 ### Fase 3 — Orquestar
 
-Desplegar un plano de control agnóstico al rail que trate SWIFT CBPR+, A2A / PSD3 y los depósitos tokenizados como sedes de ejecución de tipo commodity gobernadas por política como código. Documentar los perfiles de exposición crediticia por rail y por corredor. Vincular el agente a la política, no al rail. Cablear el gobierno de riesgo de modelo `SR 11-7` y la responsabilidad `DORA Article 5` en la capa de orquestación, no en el modelo.
+Desplegar un plano de control agnóstico al rail que trate SWIFT CBPR+, A2A / PSD3 y los depósitos tokenizados como sedes de ejecución de tipo commodity gobernadas por política como código. Documentar los perfiles de exposición crediticia por rail y por corredor. Vincular el agente a la política, no al rail. Cablear el gobierno de riesgo de modelo de SR 11-7 y la responsabilidad del artículo 5 de DORA en la capa de orquestación, no en el modelo.
 
 ## Tesorería agéntica — lo que la arquitectura realmente habilita
 
@@ -164,7 +164,7 @@ Los tres pilares convergen en un único patrón operativo: un agente de tesorer�
 
 El Pilar I vuelve defendibles las credenciales, las claves de firma y los secretos enclavados con HSM — precondición para cualquier principal no humano en la cadena de pagos. El Pilar II le da al agente algo sobre lo que razonar: `<PstlAdr>`, `<Purp>`, `<RmtInf>` estructurados y referencias de contraparte ancladas en LEI — no prosa de remesa sin estructurar que un LLM tenga que adivinar. El Pilar III traza la línea: el agente puede solicitar un pago; el motor de política como código decide qué rail, qué límite, qué cobertura de cola y qué atribución de auditoría aplican.
 
-Esta separación no es una opción de UX. Es la frontera de riesgo de modelo de `SR 11-7` y la línea de responsabilidad de `DORA Article 5`, trazada justo donde el gobierno puede inspeccionar la decisión. Un banco que lo resuelve bien despliega agentes que pasan la revisión de riesgo de modelo el primer día porque la autoridad del agente está acotada, la política está versionada y la traza es reproducible. Un banco que no lo resuelve despliega un agente que elige sus rails, fija sus propios límites y escribe su propio registro de auditoría — y lo despliega directo a un hallazgo regulatorio.
+Esta separación no es una opción de UX. Es la frontera de riesgo de modelo de SR 11-7 y la línea de responsabilidad del artículo 5 de DORA, trazada justo donde el gobierno puede inspeccionar la decisión. Un banco que lo resuelve bien despliega agentes que pasan la revisión de riesgo de modelo el primer día porque la autoridad del agente está acotada, la política está versionada y la traza es reproducible. Un banco que no lo resuelve despliega un agente que elige sus rails, fija sus propios límites y escribe su propio registro de auditoría, y lo despliega directo a un hallazgo regulatorio.
 
 La conversación de 2027 no irá sobre "¿desplegamos IA en tesorería?". Irá sobre "¿dónde trazamos la línea, quién firmó la política y cómo lo probamos ante el regulador?". La arquitectura anterior es esa línea.
 
@@ -176,15 +176,15 @@ La conversación de 2027 no irá sobre "¿desplegamos IA en tesorería?". Irá s
 
 ## Informe arquitectónico — descargar el PDF
 
-¿Necesita compartir este marco con sus equipos internos de seguridad, tesorería o revisión arquitectónica? Los informes se han condensado en un único PDF — diseñado para Comités de Revisión Arquitectónica (ARB), comités de cumplimiento DORA y sesiones de planificación a nivel de comité ejecutivo. Incluye anclajes empíricos (encuesta de preparación de RedCompass Labs sobre 200 bancos, McKinsey Global Payments Report), un mapeo regulatorio multijurisdiccional (DORA, Fed `SR 21-14`, `OCC`, `MAS TRM`, `HKMA C-RAF`, `APRA CPS 230`), un modelo de amenazas explícito con la migración post-cuántica NIST `FIPS 203/204/205`, el tratamiento Basel LCR/NSFR/liquidez intradía de la liquidación tokenizada, una matriz comparativa de posicionamiento frente a alternativas de core bancario de proveedor, API-first y centradas en rails de CBDC, y un registro de riesgos del programa con 10 entradas. **Versión:** junio de 2026. **Formato:** preimpreso US-letter, columna única estilo arxiv, 16 páginas.
+¿Necesita compartir este marco con sus equipos internos de seguridad, tesorería o revisión arquitectónica? Los informes se han condensado en un único PDF: diseñado para Comités de Revisión Arquitectónica (ARB), comités de cumplimiento DORA y sesiones de planificación a nivel de comité ejecutivo. Incluye anclajes empíricos (encuesta de preparación de RedCompass Labs sobre 200 bancos, McKinsey Global Payments Report), un mapeo regulatorio multijurisdiccional (DORA, Fed SR 21-14, OCC, MAS TRM, HKMA C-RAF, APRA CPS 230), un modelo de amenazas explícito con la migración post-cuántica NIST FIPS 203/204/205, el tratamiento Basel LCR/NSFR/liquidez intradía de la liquidación tokenizada, una matriz comparativa de posicionamiento frente a alternativas de core bancario de proveedor, API-first y centradas en rails de CBDC, y un registro de riesgos del programa con 10 entradas. **Versión:** junio de 2026. **Formato:** preimpreso US-letter, columna única estilo arxiv, 16 páginas.
 
 ### Tres riesgos del registro del programa
 
 El registro de riesgos del programa, con 10 entradas, está calibrado contra las diferencias explícitas que los consejos han marcado respecto a los ciclos de 2024 / 2025. Tres merecen mencionarse aquí:
 
-1. **Concentración de proveedor en la pila de política como código.** La capa de orquestación es el nuevo punto único de apalancamiento. Concentrar en un único proveedor la expresión de políticas, el registro de decisiones y la abstracción del rail crea una exposición a tercero TIC crítico bajo `DORA Article 28` que los comités de riesgo ya están cuestionando activamente. La mitigación es una estrategia de dos proveedores con portabilidad de políticas probada anualmente, no la vía más barata de proveedor único.
+1. **Concentración de proveedor en la pila de política como código.** La capa de orquestación es el nuevo punto único de apalancamiento. Concentrar en un único proveedor la expresión de políticas, el registro de decisiones y la abstracción del rail crea una exposición a tercero TIC crítico conforme al artículo 28 de DORA que los comités de riesgo ya están cuestionando activamente. La mitigación es una estrategia de dos proveedores con portabilidad de políticas probada anualmente, no la vía más barata de proveedor único.
 2. **Pérdida silenciosa de datos de MT a MX.** Los bancos que emiten MT103 con datos de dirección o remesa truncados se ingestan limpiamente en canales MX — pero los campos estructurados quedan vacíos. La consecuencia aguas abajo (fallos de screening de sanciones, alertas AML perdidas, rupturas de conciliación) aflora entre 30 y 90 días después de la fecha de corte, mucho más allá del análisis forense de la ventana de cambio. El registro cuantifica el coste esperado de remediación de cartera histórica por cada €1 000 M de flujo de pagos.
-3. **Atribución de la acción del agente.** Cuando un agente de tesorería respaldado por un LLM dispara una cadena de pagos, tres principales pueden reclamar la propiedad — el dueño del modelo, el proveedor del rail, el autor de la política. Sin una decisión explícita de atribución integrada en la capa de orquestación, el banco hereda las tres responsabilidades. El registro define el árbol de atribución y la cadena de evidencia `SR 11-7` requerida para defenderlo.
+3. **Atribución de la acción del agente.** Cuando un agente de tesorería respaldado por un LLM dispara una cadena de pagos, tres principales pueden reclamar la propiedad: el dueño del modelo, el proveedor del rail, el autor de la política. Sin una decisión explícita de atribución integrada en la capa de orquestación, el banco hereda las tres responsabilidades. El registro define el árbol de atribución y la cadena de evidencia de SR 11-7 requerida para defenderlo.
 
 <p class="cta-actions"><a class="pill primary no-chev" href="https://cloudcdn.pro/stocks/documents/2026-banking-architecture-whitepaper.pdf" rel="noopener" title="Descargar el libro blanco Arquitectura Bancaria 2026 (PDF)">Descargar el informe PDF</a> <a class="pill ghost no-chev" href="/research" title="Ver todos los libros blancos y la investigación publicada">Todos los libros blancos</a></p>
 
