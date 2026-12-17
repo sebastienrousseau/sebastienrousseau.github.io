@@ -2,11 +2,10 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import puppeteer from 'puppeteer-core';
+import { sitemapPaths } from './sitemap-paths.mjs';
 
 const root = process.argv[2] || 'public';
-const xml = readFileSync(join(root, 'sitemap.xml'), 'utf8');
-const paths = [...new Set([...xml.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/g)]
-  .map(match => new URL(match[1].trim()).pathname))];
+const paths = [...new Set(await sitemapPaths(async (pathname) => readFileSync(join(root, pathname), 'utf8')))];
 if (!paths.length) throw new Error('Sitemap contains no pages');
 const browser = await puppeteer.launch({
   executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome-stable',
