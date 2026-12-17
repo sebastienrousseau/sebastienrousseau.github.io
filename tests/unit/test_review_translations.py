@@ -270,3 +270,9 @@ def test_main_writes_reports_and_strict_exits_on_failure(
     assert out_md.read_text().startswith("# Translation review")
     assert "fr: 2 pages, 1 pass, 1 fail" in capsys.readouterr().out
     assert rt.main(["--lang", "fr", "--root", root, "--strict"]) == 1
+
+
+def test_a_period_label_before_a_year_is_not_a_thousands_group() -> None:
+    # "Q4 2025" is a quarter and a year, not the number 4 202 followed by 5.
+    assert checks._numbers("Q4 2025 and H2 2026") == {"4", "2025", "2", "2026"}
+    assert checks._numbers("4 500 and 1 234 567") == {"4500", "1234567"}
