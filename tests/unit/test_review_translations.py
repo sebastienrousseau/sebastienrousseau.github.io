@@ -276,3 +276,13 @@ def test_a_period_label_before_a_year_is_not_a_thousands_group() -> None:
     # "Q4 2025" is a quarter and a year, not the number 4 202 followed by 5.
     assert checks._numbers("Q4 2025 and H2 2026") == {"4", "2025", "2", "2026"}
     assert checks._numbers("4 500 and 1 234 567") == {"4500", "1234567"}
+
+
+def test_the_review_date_is_furniture_inside_or_outside_the_enrich_block() -> None:
+    # English keeps the date after its text; a translation keeps it in its
+    # enrich block, as the build requires. Neither counts as prose.
+    reviewed = (
+        '<p class="post-reviewed">Last reviewed <time datetime="2026-06-29">2026-06-29</time>.</p>'
+    )
+    post = md.parse(f"Text.\n\n{reviewed}\n")
+    assert "2026" not in post.prose and "reviewed" not in post.prose
