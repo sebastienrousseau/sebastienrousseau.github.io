@@ -69,7 +69,7 @@ GENERIC_H2 = {
 LEAD_START = "<!-- lead-start -->"
 LEAD_END = "<!-- lead-end -->"
 LEAD_BLOCK_RE = re.compile(
-    rf"{re.escape(LEAD_START)}[\s\S]*?{re.escape(LEAD_END)}\s*",
+    rf"\n?{re.escape(LEAD_START)}[\s\S]*?{re.escape(LEAD_END)}\s*",
     re.MULTILINE,
 )
 # `<!-- lead-start: manual -->` opts a hand-curated lead aside out of

@@ -52,3 +52,12 @@ def test_analyze_text_strips_code_html_and_links() -> None:
     _, _, _, words, _ = rd.analyze_text(text)
     # words counted: See, and, the, docs, plus, here  (inline/url/block stripped)
     assert words == 6
+
+
+def test_consonant_le_keeps_its_syllable() -> None:
+    """The trailing e of a consonant + "le" ending is voiced ("ta-ble");
+    after a vowel ("whole") it stays silent like any other final e."""
+    for word in ("table", "little", "candle", "apple"):
+        assert rd.count_syllables(word) == 2, word
+    for word in ("whole", "make", "le"):
+        assert rd.count_syllables(word) == 1, word

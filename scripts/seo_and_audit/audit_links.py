@@ -296,11 +296,10 @@ def is_self_link(href: str) -> bool:
 
 
 def _self_path(href: str) -> str:
-    """The root-relative path of an absolute self-link."""
-    for origin in SELF_ORIGINS:
-        if href.startswith(origin):
-            return href[len(origin) :] or "/"
-    return href  # pragma: no cover - guarded by is_self_link
+    """The root-relative path of an absolute self-link; any other href is
+    returned unchanged."""
+    origin = next((o for o in SELF_ORIGINS if href.startswith(o)), "")
+    return href[len(origin) :] or "/"
 
 
 def partition_hrefs(hrefs: set[str]) -> tuple[list[str], list[str]]:

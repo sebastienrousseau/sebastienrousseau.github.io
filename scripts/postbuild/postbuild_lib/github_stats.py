@@ -130,11 +130,12 @@ _DELTA_BUCKETS: tuple[tuple[float, int, str], ...] = (
 
 def _bucket_delta(delta_seconds: float) -> tuple[int, str]:
     """Pick the right ``{n, key}`` pair for the bucket table above."""
-    for upper, divisor, key in _DELTA_BUCKETS:
+    # The last bucket's upper bound is inf, so it is the fallback.
+    *bounded, (_, divisor, key) = _DELTA_BUCKETS
+    for upper, bounded_divisor, bounded_key in bounded:
         if delta_seconds < upper:
-            return int(delta_seconds // divisor), key
-    # _DELTA_BUCKETS' last entry has inf as upper, so we always return inside the loop.
-    raise AssertionError  # pragma: no cover
+            return int(delta_seconds // bounded_divisor), bounded_key
+    return int(delta_seconds // divisor), key
 
 
 def _relative_time(iso_ts: str, fr: bool = False, lang: str | None = None) -> str:

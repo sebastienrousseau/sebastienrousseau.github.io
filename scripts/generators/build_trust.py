@@ -32,7 +32,7 @@ from pathlib import Path
 
 try:
     import yaml  # type: ignore[import-untyped]
-except ImportError:  # pragma: no cover
+except ImportError:
     print("build_trust: pyyaml not installed", file=sys.stderr)
     raise
 

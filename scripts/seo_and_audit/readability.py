@@ -36,9 +36,10 @@ def _silent_ending_adjustment(word: str) -> int:
     'e' ("make"), and 'es'/'ed' ("makes", "walked") — but not '-le', where the
     e carries the syllable ("table")."""
     adjust = 0
-    if word.endswith("e"):
+    voiced_le = len(word) > 2 and word.endswith("le") and word[-3] not in _VOWELS
+    if word.endswith("e") and not voiced_le:
         adjust -= 1
-    if word.endswith(("es", "ed")) and not word.endswith("le"):
+    if word.endswith(("es", "ed")):
         adjust -= 1
     return adjust
 

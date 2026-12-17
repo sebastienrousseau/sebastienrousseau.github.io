@@ -216,8 +216,6 @@ def _rewrite_file(f: Path, missing: dict[str, list[Path]]) -> int:
             if not any(try_ext_variants(c) for c in candidate_paths(url)):
                 missing.setdefault(url, []).append(f)
             continue
-        if url == target:
-            continue
         rewritten += new_text.count(url)
         new_text = new_text.replace(url, target)
 

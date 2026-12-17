@@ -24,7 +24,6 @@ Input:  ``_data/proof/speaking.md``      (single source of truth, markdown)
 
 from __future__ import annotations
 
-import html as _html
 import json
 import re
 import sys
@@ -32,13 +31,13 @@ from pathlib import Path
 
 try:
     import yaml  # type: ignore[import-untyped]
-except ImportError:  # pragma: no cover
+except ImportError:
     sys.stderr.write("build_speaking: pyyaml not installed\n")
     raise
 
 _HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
-from build_case_studies import _swap_into_shell
+from build_case_studies import _swap_into_shell, _unescape_head_metas
 from build_translations._fm import render_markdown
 from case_studies_components import _esc
 
@@ -49,28 +48,6 @@ import _profile
 _DELIVERED = {
     t["title"]: t for t in _profile.load().get("talks", []) if t.get("status") == "delivered"
 }
-
-try:
-    # Shared helper (hosted by build_case_studies): unescapes entity-escaped
-    # <meta>/<link> tags, bounded to the <head>…</head> slice.
-    from build_case_studies import _unescape_head_metas
-except ImportError:  # pragma: no cover — local head-bounded copy until shared
-
-    def _unescape_head_metas(html_text: str) -> str:
-        """Repair entity-escaped ``<meta>`` / ``<link>`` tags some local SSG
-        builds emit in the shell's <head>. No-op on CI (tags are real there).
-        Bounded to the <head> slice so body prose is never unescaped."""
-        end = html_text.find("</head>")
-        if end < 0:
-            return html_text
-        head = re.sub(
-            r"&lt;(?:meta|link)\b.*?&gt;",
-            lambda m: _html.unescape(m.group(0)),
-            html_text[:end],
-            flags=re.DOTALL,
-        )
-        return head + html_text[end:]
-
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
@@ -857,7 +834,7 @@ def _emit_locale_forks(active_shell: str, data: dict, bio_html: str) -> int:
         import _lang_registry  # type: ignore[import-not-found]
         from build_translations import _chrome as _ch  # type: ignore[import-not-found]
         from build_translations import _state as _st  # type: ignore[import-not-found]
-    except ImportError as exc:  # pragma: no cover
+    except ImportError as exc:
         print(f"build_speaking: skip locale forks — {exc}", file=sys.stderr)
         return 0
 

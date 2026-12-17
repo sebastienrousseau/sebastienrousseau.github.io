@@ -1026,5 +1026,5 @@ def main() -> None:
         raise SystemExit(1)
 
 
-if __name__ == "__main__":  # pragma: no cover — exercised by build.sh
+if __name__ == "__main__":
     main()
