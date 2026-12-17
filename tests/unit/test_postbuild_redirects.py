@@ -77,6 +77,24 @@ def test_en_page_becomes_redirect(tmp_path):
     assert "hreflang=" not in html
 
 
+_NOINDEX = '<meta name="robots" content="noindex, follow">'
+
+
+def test_redirect_page_is_noindex(tmp_path):
+    """A redirect is not content: its ssg robots meta (which allows indexing)
+    becomes noindex, follow, and a page with none gets one."""
+    public = _make_tree(tmp_path)
+    en = public / "papers" / "index.html"
+    en.write_text(
+        en.read_text().replace("<head>", '<head><meta name="robots" content="max-snippet:-1">', 1)
+    )
+    apply_redirect_pages(public)
+    for page in (en, public / "fr" / "publications" / "index.html"):
+        html = page.read_text()
+        assert html.count('name="robots"') == 1
+        assert _NOINDEX in html
+
+
 def test_locale_fork_redirects_to_locale_target(tmp_path):
     public = _make_tree(tmp_path)
     apply_redirect_pages(public)
@@ -197,6 +215,7 @@ def test_retired_article_url_is_materialised(tmp_path, _map):
     assert f'content="0; url={_BASE}/2024-01-08-new/"' in html
     assert f'href="{_BASE}/2024-01-08-new/"' in html
     assert "hreflang=" not in html
+    assert _NOINDEX in html
 
 
 def test_locale_key_maps_under_its_prefix(tmp_path, _map):

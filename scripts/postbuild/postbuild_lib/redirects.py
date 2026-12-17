@@ -31,6 +31,9 @@ into a true redirect page the same way:
   (the canonical consolidation signal).
 * The hreflang alternate cluster is stripped: redirect pages are not
   content, and the /research cluster owns the hreflang pairing.
+* The robots meta becomes ``noindex, follow``: ssg stamps every page
+  indexable, and a redirect page that a crawler reaches without running
+  the refresh must not be indexed as a duplicate of its target.
 * The URL is dropped from every sitemap: non-canonical URLs do not belong
   in a sitemap.
 
@@ -64,6 +67,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 import _lang_registry as _lr
 from postbuild_lib._i18n import _all_active_non_en_langs
 from postbuild_lib.article_furniture import BASE_URL, PUBLIC
+from postbuild_lib.indexability import set_noindex
 
 # EN slug pairs: source page -> canonical target. Locale forks are derived
 # from the per-locale slug maps at run time.
@@ -131,6 +135,8 @@ def _convert_page(page: Path, target: str) -> bool:
     out = _OG_URL_RE.sub(lambda m: m.group(1) + target + m.group(3), out, count=1)
     # 3. Strip the hreflang cluster.
     out = _HREFLANG_LINK_RE.sub("", out)
+    # 4. Keep the redirect page itself out of the index.
+    out = set_noindex(out)
     if out != html:
         page.write_text(out, encoding="utf-8")
         return True

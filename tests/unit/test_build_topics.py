@@ -115,8 +115,6 @@ def test_hub_groups_every_topic_once_and_counts_unique_articles() -> None:
 
 
 def test_topic_photographs_are_distinct_cdn_images() -> None:
-    import re
-
     banners = [str(spec["banner"]) for spec in bt.TOPICS.values()]
     assert all(
         url.startswith("https://cloudcdn.pro/stocks/images/") and url.endswith(".webp")
