@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Empleyado sa opisina na may voice assistant at laptop — sumisimbolo sa istrukturado at machine-readable na interbank payment messages na ginagawang programmable ng pacs.008 automation"
+banner_alt: "Empleyado sa opisina na may voice assistant at laptop: sumisimbolo sa istrukturado at machine-readable na interbank payment messages na ginagawang programmable ng pacs.008 automation"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Open-source na Python library ang Pacs008 na nag-aautomate sa pagbuo at validation ng ISO 20022 pacs.008 FI-to-FI customer credit transfer — structured address, BAH head.001 wrapping, BIC/LEI/IBAN checksum, OpenTelemetry UETR tracing — handa para sa SWIFT cutover sa Nobyembre 2026."
+description: "Open-source na Python library ang Pacs008 na nag-aautomate sa pagbuo at validation ng ISO 20022 pacs.008 FI-to-FI customer credit transfer: structured address, BAH head.001 wrapping, BIC/LEI/IBAN checksum, OpenTelemetry UETR tracing: handa para sa SWIFT cutover sa Nobyembre 2026."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "pacs.008 Automation para sa Panahon ng ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "Ang pacs008 ay open-source na Python toolkit na nagpapa-programmable sa ISO 20022 FI-to-FI customer credit transfer messages — structured address, validation, routing, compliance hooks, at ang SWIFT November 2026 deadline na nakabake bilang default."
+excerpt: "Ang pacs008 ay open-source na Python toolkit na nagpapa-programmable sa ISO 20022 FI-to-FI customer credit transfer messages: structured address, validation, routing, compliance hooks, at ang SWIFT November 2026 deadline na nakabake bilang default."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Pagbubuklod sa puwang sa pagitan ng legacy financial data at structured interbank messaging sa pamamagitan ng auditable at schema-validated na Python pipeline.
 
-Ang open-source na sangguniang punto sa artikulong ito ay [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — open-source Python library"). Itinatakda ang repository bilang Python library para sa pag-automate ng ISO 20022 pacs.008 FI-to-FI customer credit transfer XML messages.
+Ang open-source na sangguniang punto sa artikulong ito ay [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: open-source Python library"). Itinatakda ang repository bilang Python library para sa pag-automate ng ISO 20022 pacs.008 FI-to-FI customer credit transfer XML messages.
 
 ## Bakit Mahalaga ang Open-Source na Proyektong Ito sa 2026
 
@@ -149,7 +149,7 @@ karamihan ng ari-ariang pambayaran ay lumikha muna ng mensahe at saka ito
 suriin, sapagkat ganoon ang hubog ng proseso ng pagsusuri: nalilikha ang
 talaksan, may sumisilip dito, at napupunta sa pila ang eksepsiyon. Tinitiyak ng
 pagkakasunod na iyon na matutuklasan ang kapintasan sa puntong pinakamaliit ang
-pingga — matapos matapos ang gawain ng pagbuo sa mensahe, at madalas matapos itong
+pingga: matapos matapos ang gawain ng pagbuo sa mensahe, at madalas matapos itong
 lumabas ng institusyon. Ang unang pagpapatunay ay nangangahulugang ang di-sumusunod
 na tirahan o ang maling anyong IBAN ay nagiging kabiguan ng pagtatayo sa halip na
 pagtanggi ng network.
@@ -169,7 +169,7 @@ lamang na sumalungat.
 
 **Ang tinutumbok nito ay ang CI, hindi ang isang hakbang ng pagsusuri.** Ang
 tagapagpatunay na kailangan pang alalahanin ng tao upang patakbuhin ay
-tagapagpatunay na hihinto sa pagtakbo sa ilalim ng presyon ng takdang-araw — na
+tagapagpatunay na hihinto sa pagtakbo sa ilalim ng presyon ng takdang-araw: na
 siya mismong sandaling pinakamahalaga ito.
 
 Sinadya rin ang hindi ginagawa ng aklatan. Isa itong kasangkapan sa antas ng
@@ -214,7 +214,7 @@ Sa paggamit ng open-source Python library, nakakamit ng mga institusyon ang maka
 
 ## Pagdidisenyo ng Bounded Interbank Pipeline
 
-Isang malaking kahinaan sa interbank clearing ang "uncontrolled batch generation" — pagbuo ng mga file nang walang malinaw at bounded verification loop. Idinisenyo ang pacs008 upang gumana bilang core validation engine sa loob ng mahigpit na kinokontrol at multi-stage transaction pipeline.
+Isang malaking kahinaan sa interbank clearing ang "uncontrolled batch generation": pagbuo ng mga file nang walang malinaw at bounded verification loop. Idinisenyo ang pacs008 upang gumana bilang core validation engine sa loob ng mahigpit na kinokontrol at multi-stage transaction pipeline.
 
 Ipinapakita ng operational flow sa ibaba kung paano dumadaan ang raw transactional data sa pacs008 pipeline upang makabuo ng cryptographically secure at schema-compliant na pacs.008 file na nakabalot sa BAH envelope:
 
@@ -309,7 +309,7 @@ Mayroong built-in na validators ang pacs008 para sa Bank Identifier Codes (BICs)
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Global Wholesale Payments sa 2026: ISO 20022, RTGS Renewal, at ang Ekonomiya ng Interoperability" tabindex="-1"><img alt="Mapa ng arkitektura ng global wholesale payments para sa 2026 na nagpapakita ng ISO 20022, RTGS renewal, cross-border corridors, liquidity windows, at DLT settlement pilots" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Global Wholesale Payments sa 2026: ISO 20022, RTGS Renewal, at ang Ekonomiya ng Interoperability</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="Ang AI bilang Operating System ng Payments: Fraud, Routing, Resilience, at Compliance sa 2026" tabindex="-1"><img alt="Diagram ng AI payments operating system na nagpapakita ng fraud scoring, multi-rail routing, liquidity forecasting, ISO 20022 data, compliance screening, at exception repair" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">Ang AI bilang Operating System ng Payments: Fraud, Routing, Resilience, at Compliance sa 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Ang Nobyembre 2026 pacs.008 Structured-Address Deadline: Isang Anim na Buwang Pananaw" tabindex="-1"><img alt="ISO 20022 pacs.008 structured address diagram — mga field ng cross-border payment message na may naka-highlight na TwnNm at Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Ang Nobyembre 2026 pacs.008 Structured-Address Deadline: Isang Anim na Buwang Pananaw</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Ang Nobyembre 2026 pacs.008 Structured-Address Deadline: Isang Anim na Buwang Pananaw" tabindex="-1"><img alt="ISO 20022 pacs.008 structured address diagram: mga field ng cross-border payment message na may naka-highlight na TwnNm at Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Ang Nobyembre 2026 pacs.008 Structured-Address Deadline: Isang Anim na Buwang Pananaw</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

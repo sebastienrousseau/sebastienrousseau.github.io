@@ -32,7 +32,7 @@ Blockchain працює тому, що кожен учасник може пер
 
 Створення cryptocurrency на Ethereum зазвичай починається з token standard на кшталт ERC-20. Standard визначає базові функції: transfer, balance, allowance і approval для third parties, щоб wallets, exchanges і застосунки могли однаково розуміти token.
 
-Token — це не просто код. Він представляє економічні правила: supply, distribution, access rights, governance і incentives. Оскільки smart contract важко змінити після deployment, початковий дизайн потрібно ретельно тестувати.
+Token: це не просто код. Він представляє економічні правила: supply, distribution, access rights, governance і incentives. Оскільки smart contract важко змінити після deployment, початковий дизайн потрібно ретельно тестувати.
 
 ## Вплив
 

@@ -1,6 +1,6 @@
-# Runbook — Incident response
+# Runbook: Incident response
 
-**When:** the live site is broken or wrong in a user-visible way — pages 404
+**When:** the live site is broken or wrong in a user-visible way, pages 404
 or 500, a deploy shipped a defect, content is incorrect, or a security
 concern is reported.
 
@@ -10,7 +10,7 @@ is healthy.
 
 ---
 
-## 1. Triage — what is actually broken?
+## 1. Triage: what is actually broken?
 
 ```bash
 # Is the origin healthy? (cache-bust to bypass Cloudflare)
@@ -37,7 +37,7 @@ Classify:
 The origin is fine; Cloudflare is serving an old copy. Confirm with the
 cache-bust test above, then purge: Cloudflare dashboard → Caching →
 **Purge Everything** (maintainer action; needs Cloudflare creds). Wait for
-TTL otherwise — it self-heals.
+TTL otherwise: it self-heals.
 
 ## 3. Deploy didn't run / failed
 
@@ -91,4 +91,4 @@ redeploy.
 ## Acceptance
 
 Live origin healthy (cache-busted), Cloudflare cache purged if needed, root
-cause recorded, and — where applicable — a regression test/gate added.
+cause recorded, and, where applicable, a regression test/gate added.

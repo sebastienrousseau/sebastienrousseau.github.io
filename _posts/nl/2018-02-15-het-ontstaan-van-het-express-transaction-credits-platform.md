@@ -60,4 +60,4 @@ Durch de inzet des ERC223-standaards en het Angebot beispielloser snelheid, beve
 
 Mit zunehmender Dynamik en verspreiding de platform verspricht haar Wirkung op de financieellandschaft revolutieär tot worden: Grenzen worden überwunden en de toegang tot economischen kansen demokratisiert.
 
-Ob technikbegeistert, in de financiële sector tätig of einfach nieuwgierig op de toekomst de financiën — EXTC is een platform, de tot Erkundung en Mitwirkung einlädt.
+Ob technikbegeistert, in de financiële sector tätig of einfach nieuwgierig op de toekomst de financiën: EXTC is een platform, de tot Erkundung en Mitwirkung einlädt.

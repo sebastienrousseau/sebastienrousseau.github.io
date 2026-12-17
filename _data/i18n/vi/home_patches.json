@@ -1,5 +1,5 @@
 {
-  "_comment": "VI home-page chrome patches — Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "VI home-page chrome patches: Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán — từ thời gian thực đến quyết toán xuyên biên giới — dựa vào các biện pháp bảo vệ mà lượng tử sẽ làm lỗi thời."
+      "Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán, từ thời gian thực đến quyết toán xuyên biên giới, dựa vào các biện pháp bảo vệ mà lượng tử sẽ làm lỗi thời."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,8 +138,8 @@
       ">Nghiên cứu và bài viết gần đây về mật mã an toàn lượng tử, chuyển đổi ISO 20022 và tương lai của thanh toán bán buôn.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>Stablecoin không thể trả lợi suất theo GENIUS Act. Hồ sơ BRSRV và BSTBL của BlackRock hé lộ giải pháp — một quỹ thị trường tiền tệ token hoá chạy song song với một stablecoin được quản lý để mang lại lợi suất qua một đường ray tuân thủ kế bên.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoin không thể trả lợi suất theo GENIUS Act. Hồ sơ BRSRV và BSTBL của BlackRock hé lộ giải pháp: một quỹ thị trường tiền tệ token hoá chạy song song với một stablecoin được quản lý để mang lại lợi suất qua một đường ray tuân thủ kế bên.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Bản tin hằng tháng dành cho kiến trúc sư ngân hàng cấp cao.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, thanh toán và bảo mật lượng tử, được giải thích rõ ràng.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Khám phá các thư viện ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Khám phá các thư viện ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Xem các thành phần mật mã hậu lượng tử"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Xem bộ công cụ"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Xem nhật ký thay đổi"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Bảo vệ tương lai ngành ngân hàng.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Giám đốc Sản phẩm Cấp cao, Thanh toán Bán buôn &amp; API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Thành viên Nhóm công tác An toàn Lượng tử của EPAA</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">London · UTC/BST trực tiếp · Lưới NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Thanh toán an toàn lượng tử.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Từ nhận thức đến hành động.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Trên Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Ba ấn phẩm, một bàn biên tập.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Mỗi bài viết ở đây cũng được đăng trên Medium, trong ấn phẩm thuộc lĩnh vực của bài, kèm liên kết dẫn về bản gốc.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Ấn phẩm trên Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">AI tác tử, rủi ro mô hình và quản trị AI cho ngân hàng và thanh toán. Mỗi bài viết ở đó đều liên kết về bản gốc tại đây.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Mật mã hậu lượng tử, tính linh hoạt mật mã và thanh toán an toàn lượng tử. Mỗi bài viết ở đó đều liên kết về bản gốc tại đây.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Nền tảng điện toán đám mây gốc, khả năng chống chịu theo DORA và hạ tầng ngân hàng mã nguồn mở. Mỗi bài viết ở đó đều liên kết về bản gốc tại đây.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Địa chỉ email</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Chuyên gia AI, Ngân hàng &amp; Dịch vụ Tài chính · Giám đốc Sản phẩm Cấp cao, Thanh toán Bán buôn &amp; API tại HSBC Commercial &amp; Investment Bank · AI ứng dụng · ISO 20022 · Mật mã hậu lượng tử</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">London, Vương quốc Anh</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · London</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Thẩm định AI · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Tạm dừng video\" data-label-play=\"Phát video\" hidden>Tạm dừng video</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Ấn phẩm tiếp nối vào tháng 11 năm 2026, <em>From Awareness to Action</em>, nêu rõ những gì cần có để sẵn sàng ngay từ bây giờ: một lãnh đạo chịu trách nhiệm giải trình, một đợt đánh giá ban đầu có giới hạn và một luồng thanh toán được truy vết từ đầu đến cuối.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Tác giả của <a href=\"\\g<1>\">\\g<2> gói mã nguồn mở</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Video của \\g<1> từ \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> bài viết trên Medium</p>"
     ]
   ]
 }

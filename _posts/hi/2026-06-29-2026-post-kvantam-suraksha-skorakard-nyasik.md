@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "क्वांटम जालकों में विघटित होती अमूर्त डिजिटल बोर्डरूम मेज़ — कोर बैंकिंग अवसंरचना को FIPS 203 और 204 पर माइग्रेट करने हेतु आवश्यक रणनीतिक अभिशासन का दृश्यांकन"
+banner_alt: "क्वांटम जालकों में विघटित होती अमूर्त डिजिटल बोर्डरूम मेज़: कोर बैंकिंग अवसंरचना को FIPS 203 और 204 पर माइग्रेट करने हेतु आवश्यक रणनीतिक अभिशासन का दृश्यांकन"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## निष्कर्ष
 
-Tier-1 बैंक का क्रिप्टोग्राफ़िक परिसर अब CISO की चिंता नहीं है। यह न्यासिक अवसंरचना है। NIST FIPS 203 और 204 एल्गोरिथ्म निर्धारित करते हैं; DORA Article 5 जवाबदेही सतह निर्धारित करता है; SM&CR इसे एक नामित वरिष्ठ प्रबंधक से जोड़ता है। ऊपर का स्कोरकार्ड — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — बोर्ड को क्रिप्टोग्राफ़िक कोड पढ़े बिना उस परिसर को शासित करने के लिए आवश्यक चार संख्याएँ देता है।
+Tier-1 बैंक का क्रिप्टोग्राफ़िक परिसर अब CISO की चिंता नहीं है। यह न्यासिक अवसंरचना है। NIST FIPS 203 और 204 एल्गोरिथ्म निर्धारित करते हैं; DORA Article 5 जवाबदेही सतह निर्धारित करता है; SM&CR इसे एक नामित वरिष्ठ प्रबंधक से जोड़ता है। ऊपर का स्कोरकार्ड (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) बोर्ड को क्रिप्टोग्राफ़िक कोड पढ़े बिना उस परिसर को शासित करने के लिए आवश्यक चार संख्याएँ देता है।
 
 सबसे महत्वपूर्ण संख्या HNDL Exposure है। आज थोक-भुगतान अभिलेखागार में बैठा प्रत्येक लीगेसी-एन्क्रिप्टेड रिकॉर्ड उस दिन पठनीय होगा जिस दिन पहला क्रिप्टोग्राफ़िक रूप से प्रासंगिक क्वांटम कंप्यूटर भेजा जाएगा। उल्टी गिनती मौन और असममित है: रक्षक केवल उस डेटा पर कार्य कर सकते हैं जो उनके पास है, प्रतिकूल पक्ष उस डेटा पर कार्य कर सकते हैं जिसे उन्होंने वर्षों पहले निष्कासित कर लिया था। 2024 में RSA-2048 के साथ एन्क्रिप्ट किया गया 30-वर्षीय कॉर्पोरेट बॉन्ड अनुबंध एक ऐसा अनुबंध है जो CRQC के लाइव होने के दिन अपनी गोपनीयता गारंटी खो देता है।
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) और इसके समकक्ष इसे एक बहुवर्षीय प्लेटफ़ॉर्म पुनर्लेखन से एक कॉन्फ़िगरेशन परिवर्तन में बदल देते हैं। बोर्ड का काम कोड लिखना नहीं है। बोर्ड का काम यह माँग करना है कि Crypto-Agility Readiness Index — अमूर्त क्रिप्टोग्राफ़िक इंटरफ़ेस के पीछे कोर एप्लिकेशनों का हिस्सा — बारह महीनों के भीतर 85% से आगे बढ़े, और तिमाही स्कोरकार्ड को पढ़े।
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) और इसके समकक्ष इसे एक बहुवर्षीय प्लेटफ़ॉर्म पुनर्लेखन से एक कॉन्फ़िगरेशन परिवर्तन में बदल देते हैं। बोर्ड का काम कोड लिखना नहीं है। बोर्ड का काम यह माँग करना है कि Crypto-Agility Readiness Index, अमूर्त क्रिप्टोग्राफ़िक इंटरफ़ेस के पीछे कोर एप्लिकेशनों का हिस्सा, बारह महीनों के भीतर 85% से आगे बढ़े, और तिमाही स्कोरकार्ड को पढ़े।
 
 <aside class="author-card" aria-label="लेखक के बारे में"><img alt="Sebastien Rousseau का चित्र" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">वरिष्ठ बैंकिंग तकनीशियन जो अनुप्रयुक्त AI, ISO 20022 माइग्रेशन, वित्तीय सेवाओं हेतु पोस्ट-क्वांटम क्रिप्टोग्राफ़ी और थोक भुगतानों के संरचनात्मक परिवर्तन पर लिखते हैं।</span><span class="author-credentials">HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam में 20+ वर्ष। <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">अंतिम समीक्षा <time datetime="2026-06-29">2026-06-29</time>।</p>

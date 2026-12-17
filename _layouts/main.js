@@ -156,11 +156,11 @@ window.serviceWorkerSetup = new ServiceWorkerSetup();
  * On-site search bootstrap (DX plan Phase 2, ADR-0010).
  *
  * The search runtime (/search.js + /search.css) is LAZY-LOADED on first
- * invocation only — Cmd/Ctrl-K, a click on the in-nav .ap-search button, or
- * landing on the /search page — so it adds 0 to initial LCP everywhere else.
+ * invocation only: Cmd/Ctrl-K, a click on the in-nav .ap-search button, or
+ * landing on the /search page, so it adds 0 to initial LCP everywhere else.
  * Both assets are same-origin (script-src/style-src 'self'); no inline handlers,
  * no CSP change. With JS off, the nav button is inert and /search shows its
- * static fallback — progressive enhancement preserved.
+ * static fallback: progressive enhancement preserved.
  */
 (function () {
     var loading = null;
@@ -226,7 +226,7 @@ window.serviceWorkerSetup = new ServiceWorkerSetup();
 })();
 
 /**
- * Listing filter — `/articles/` page <select>s update data-filter-*
+ * Listing filter: `/articles/` page <select>s update data-filter-*
  * attributes on the .tag-landing-list container. CSS in the layout
  * uses attribute selectors to hide non-matching cards. Empty value
  * means "show all". Updates a counter + empty-state marker so screen
@@ -238,12 +238,12 @@ document.addEventListener("change", function (event) {
     var which = target.getAttribute("data-filter-target");
     if (!which) return;
     // Navigate-mode selects (e.g. Year on the paged listing) jump to a
-    // dedicated archive URL instead of mutating filter attributes —
+    // dedicated archive URL instead of mutating filter attributes:
     // see _render_filter_form() for why.
     if (target.getAttribute("data-filter-mode") === "navigate") {
         // Both the base path and the option value are DOM-sourced, so both are
-        // validated against strict allow-lists before they reach location.href
-        // — a crafted attribute or option value can never inject a URL
+        // validated against strict allow-lists before they reach location.href:
+        // a crafted attribute or option value can never inject a URL
         // (js/xss-through-dom). Either failing its check falls back to the
         // safe default listing.
         var base = target.getAttribute("data-navigate-base") || "/articles";
@@ -302,7 +302,7 @@ document.addEventListener("click", function (event) {
 });
 
 /**
- * Copy-to-clipboard handler — single delegate for every [data-copy]
+ * Copy-to-clipboard handler: single delegate for every [data-copy]
  * button inside the cite popover (BibTeX / RIS / Vancouver / Chicago /
  * APA) and the reuse / republish panel. The target is the CSS selector
  * in data-copy, typically "#cite-bibtex" or "#reuse-attribution". On
@@ -331,7 +331,7 @@ document.addEventListener("click", function (event) {
 });
 
 /**
- * Per-card "Copy link" — every .card-share-rail emits a
+ * Per-card "Copy link": every .card-share-rail emits a
  * <button data-copy-link="https://…/<slug>/"> so readers can paste the
  * canonical URL anywhere. Same Clipboard API + textarea fallback as the
  * cite popover handler above. data-copied="1" flips for 2s so CSS can
@@ -494,8 +494,11 @@ function fallbackCopy(text, done) {
         var state = document.getElementById("mode-state");
         var label = labelFor(mode, btn, state);
         if (state) state.textContent = label;
-        btn.setAttribute("aria-label", "Colour scheme: " + label);
-        if (announceIt) announce(label + " on.");
+        // Localised pages carry their own templates; English is the fallback.
+        var ariaTpl = btn.getAttribute("data-aria-template") || "Colour scheme: {label}";
+        var onTpl = btn.getAttribute("data-announce-template") || "{label} on.";
+        btn.setAttribute("aria-label", ariaTpl.replace("{label}", label));
+        if (announceIt) announce(onTpl.replace("{label}", label));
     }
 
     setMode(currentMode(), false);
@@ -540,7 +543,7 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Reading progress bar — sticky 2px line at the top of the viewport that
+ * Reading progress bar: sticky 2px line at the top of the viewport that
  * fills as the user scrolls through the article body. Renders only on
  * pages with substantive <main.content>; nav/listing pages opt out.
  */
@@ -582,7 +585,7 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Language selector — wires up the .ap-lang button + flag-grid menu in
+ * Language selector: wires up the .ap-lang button + flag-grid menu in
  * the nav.
  *   - Reflects the current language on the toggle (globe + code).
  *   - Marks the current language item with aria-current="true".
@@ -607,9 +610,9 @@ function fallbackCopy(text, done) {
             a.setAttribute("aria-current", "true");
             a.classList.add("active");
         }
-        // Per-page hreflang override (live links only — placeholders
+        // Per-page hreflang override (live links only: placeholders
         // are <span> with no href and aria-disabled, skipped here).
-        // Extract just the pathname so the link is origin-relative —
+        // Extract just the pathname so the link is origin-relative:
         // a localhost click shouldn't navigate to prod.
         if (a.tagName !== "A") return;
         var alt = document.querySelector(
@@ -623,7 +626,7 @@ function fallbackCopy(text, done) {
             a.setAttribute("href", alt.getAttribute("href"));
         }
     });
-    // Visible label + aria-label come from the SSR + chrome patches —
+    // Visible label + aria-label come from the SSR + chrome patches:
     // JS leaves them alone.
 
     function setOpen(open) {
@@ -657,7 +660,7 @@ function fallbackCopy(text, done) {
  * newsletter widget submits as GET to /contact/?email=…&subject=newsletter
  * &message=…, so on arrival we pull those values into the matching
  * form fields and focus the Name field (the only one not pre-filled).
- * The contact form's own reCAPTCHA flow then takes over from there —
+ * The contact form's own reCAPTCHA flow then takes over from there:
  * no AJAX shenanigans, no formspree interstitial, no tracker-blocker
  * conflicts. Acts only on the contact page (or any page hosting the
  * full ap-form contact form); silently no-ops elsewhere.
@@ -735,7 +738,94 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Mermaid renderer — lazy-loads the Mermaid library from jsdelivr only
+ * Mermaid theme, written against the site's colour tokens so a diagram
+ * follows the light/dark toggle without being redrawn. The page CSP
+ * (style-src 'self') drops every <style> element and style attribute
+ * Mermaid writes, so these rules, and Mermaid's own per-diagram rules,
+ * are adopted as constructed stylesheets, which style-src does not cover.
+ */
+var MERMAID_CSS = [
+    // The layout's `main.content pre` rule paints a code-block card; a
+    // diagram sits flush on the page instead, centred in the column.
+    "pre.mermaid { background: transparent !important; border: 0 !important; padding: 0 !important; margin: 32px auto !important; width: 100% !important; overflow-x: auto; text-align: center; }",
+    "pre.mermaid svg { max-width: 100%; height: auto; fill: var(--ink) !important; color: var(--ink); }",
+    // Flowchart: nodes, labels, edges and subgraphs.
+    "pre.mermaid .node rect, pre.mermaid .node circle, pre.mermaid .node ellipse, pre.mermaid .node path { fill: var(--card) !important; stroke: var(--border) !important; stroke-width: 1px !important; }",
+    "pre.mermaid .node polygon { fill: var(--bg-alt) !important; stroke: var(--accent) !important; stroke-width: 1px !important; }",
+    "pre.mermaid .node [style*='--tone'] { fill: color-mix(in srgb, var(--tone) 18%, var(--card)) !important; stroke: color-mix(in srgb, var(--tone) 65%, var(--ink)) !important; }",
+    "pre.mermaid .node .label, pre.mermaid .nodeLabel, pre.mermaid .node text { color: var(--ink) !important; fill: var(--ink) !important; }",
+    "pre.mermaid .flowchart-link, pre.mermaid .edgePath .path { stroke: var(--ink-mute) !important; stroke-width: 1.5px !important; fill: none !important; }",
+    "pre.mermaid marker path, pre.mermaid .arrowheadPath, pre.mermaid .marker { fill: var(--ink-mute) !important; stroke: var(--ink-mute) !important; }",
+    "pre.mermaid .edgeLabel, pre.mermaid .edgeLabel p, pre.mermaid .edgeLabel span, pre.mermaid .edgeLabel div { color: var(--ink-soft) !important; background-color: var(--bg) !important; }",
+    "pre.mermaid .edgeLabel rect, pre.mermaid .labelBkg { fill: var(--bg) !important; background-color: var(--bg) !important; opacity: 1 !important; }",
+    "pre.mermaid .cluster rect { fill: none !important; stroke: var(--border) !important; stroke-dasharray: 4 3; }",
+    "pre.mermaid .cluster .nodeLabel, pre.mermaid .cluster-label span { color: var(--ink-mute) !important; }",
+    // Sequence diagrams.
+    "pre.mermaid .actor, pre.mermaid rect.actor { fill: var(--card) !important; stroke: var(--border) !important; }",
+    "pre.mermaid text.actor, pre.mermaid text.actor tspan, pre.mermaid .actor-man text { fill: var(--ink) !important; stroke: none !important; }",
+    "pre.mermaid .actor-line, pre.mermaid .actor-man line, pre.mermaid .actor-man circle { stroke: var(--border) !important; fill: none !important; }",
+    "pre.mermaid .messageLine0, pre.mermaid .messageLine1 { stroke: var(--ink-mute) !important; fill: none !important; }",
+    "pre.mermaid .messageText, pre.mermaid .loopText, pre.mermaid .loopText tspan, pre.mermaid .labelText, pre.mermaid .labelText tspan, pre.mermaid .noteText, pre.mermaid .noteText tspan { fill: var(--ink) !important; stroke: none !important; }",
+    "pre.mermaid .labelBox { fill: var(--bg-alt) !important; stroke: var(--border) !important; }",
+    "pre.mermaid .loopLine { stroke: var(--border) !important; fill: none !important; }",
+    "pre.mermaid .note { fill: var(--bg-alt) !important; stroke: var(--border) !important; }",
+    "pre.mermaid .activation0, pre.mermaid .activation1, pre.mermaid .activation2 { fill: var(--bg-alt) !important; stroke: var(--border) !important; }",
+    "pre.mermaid circle.sequenceNumber, pre.mermaid marker[id$='sequencenumber'] circle { fill: var(--accent) !important; stroke: none !important; }",
+    "pre.mermaid text.sequenceNumber { fill: var(--bg) !important; stroke: none !important; font-weight: 700; }",
+    "pre.mermaid rect.rect { fill: var(--bg-alt) !important; opacity: 0.6; }"
+].join("\n");
+
+/**
+ * Mermaid does not wrap a sequence note that already holds a <br/>, and
+ * draws it in a fixed-width box, so the lines run past the box. Drop the
+ * authored breaks in notes and let Mermaid wrap them to the box.
+ */
+function unbreakMermaidNotes(pre) {
+    pre.textContent = pre.textContent.replace(/^(\s*note\s[^:\n]*:)(.*)$/gim, function (_, head, body) {
+        return head + body.replace(/<br\s*\/?>/gi, " ");
+    });
+}
+
+/** Add CSS to the document as a constructed stylesheet; false if unsupported. */
+function adoptCss(text) {
+    if (!("adoptedStyleSheets" in document) || typeof CSSStyleSheet !== "function") return false;
+    var sheet = new CSSStyleSheet();
+    sheet.replaceSync(text);
+    document.adoptedStyleSheets = document.adoptedStyleSheets.concat([sheet]);
+    return true;
+}
+
+/**
+ * After Mermaid has drawn, put back what the CSP dropped: each diagram's
+ * own id-scoped rules, adopted as a sheet, and every style attribute
+ * (natural width, text anchors, unfilled paths), re-applied through
+ * CSSOM, which style-src permits.
+ */
+function settleMermaidSvgs() {
+    document.querySelectorAll("pre.mermaid svg").forEach(function (svg) {
+        var own = svg.querySelector("style");
+        if (own && !own.sheet) adoptCss(own.textContent);
+        [svg].concat(Array.prototype.slice.call(svg.querySelectorAll("[style]"))).forEach(function (el) {
+            var css = el.getAttribute("style");
+            if (css) el.style.cssText = css;
+            if (el.closest(".node")) toneNode(el);
+        });
+    });
+}
+
+/**
+ * A node an author coloured (`style A fill:#eff5ff,stroke:#0056b3`) keeps
+ * that colour as a tone, but its fill and stroke are mixed with the theme
+ * tokens, so a pale box does not glare on the dark page.
+ */
+function toneNode(el) {
+    var tone = el.style.getPropertyValue("stroke") || el.style.getPropertyValue("fill");
+    ["fill", "stroke", "color"].forEach(function (prop) { el.style.removeProperty(prop); });
+    if (tone && el.tagName.toLowerCase() !== "span") el.style.setProperty("--tone", tone);
+}
+
+/**
+ * Mermaid renderer: lazy-loads the Mermaid library from jsdelivr only
  * when the page actually contains <pre class="mermaid"> blocks. Pages
  * without Mermaid pay no JS / no network cost; pages with Mermaid widen
  * their meta-CSP to allow the import via the postbuild patch.
@@ -747,6 +837,14 @@ function fallbackCopy(text, done) {
         var mod = await import(
             "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs"
         );
+        // Mermaid measures label text with this exact string: a CSS
+        // variable there is measured in a fallback font and the label
+        // overflows its box, so pass the resolved body stack.
+        var font = getComputedStyle(document.body).fontFamily || "system-ui, sans-serif";
+        // Labels are measured inside the <pre> before Mermaid's own rules
+        // apply, so it must already carry the drawn font and size.
+        if (!adoptCss(MERMAID_CSS + "\npre.mermaid { font: 400 16px/1.5 " + font + "; }")) return;
+        if (document.fonts && document.fonts.ready) await document.fonts.ready;
         var isDark = document.documentElement.getAttribute("data-theme") === "dark";
         if (!document.documentElement.getAttribute("data-theme")) {
             isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
@@ -756,8 +854,8 @@ function fallbackCopy(text, done) {
             securityLevel: "antiscript",
             theme: isDark ? "dark" : "base",
             themeVariables: isDark ? {
-                fontFamily: "var(--type-mono), ui-monospace, monospace",
-                fontSize: "14px",
+                fontFamily: font,
+                fontSize: "16px",
                 primaryColor: "#161617",
                 primaryTextColor: "#f5f5f7",
                 primaryBorderColor: "#3a3a3c",
@@ -779,8 +877,8 @@ function fallbackCopy(text, done) {
                 activationBkgColor: "#1d1d1f",
                 sequenceNumberColor: "#f5f5f7",
             } : {
-                fontFamily: "var(--type-mono), ui-monospace, monospace",
-                fontSize: "14px",
+                fontFamily: font,
+                fontSize: "16px",
                 primaryColor: "#ffffff",
                 primaryTextColor: "#111111",
                 primaryBorderColor: "#d2d2d7",
@@ -802,71 +900,27 @@ function fallbackCopy(text, done) {
                 activationBkgColor: "#f1f1f3",
                 sequenceNumberColor: "#1d1d1f",
             },
-            flowchart: { htmlLabels: true, useMaxWidth: true, curve: "basis" },
+            fontFamily: font,
+            flowchart: { htmlLabels: true, useMaxWidth: true, curve: "basis", wrappingWidth: 220 },
+            // Sequence diagrams measure with their own font settings; give
+            // them the drawn font too, and wrap long messages so a diagram
+            // fits the column at a readable size instead of shrinking.
+            sequence: {
+                useMaxWidth: true,
+                wrap: true,
+                width: 170,
+                actorFontFamily: font,
+                noteFontFamily: font,
+                messageFontFamily: font,
+                actorFontSize: 16,
+                noteFontSize: 16,
+                messageFontSize: 16,
+            },
         });
 
-        // Inject dynamic CSS overrides using variables so SVGs update cleanly on theme toggles
-        var style = document.createElement("style");
-        style.textContent = [
-            // Container — the layout's generic `main.content pre` rule paints
-            // a grey card background + padding meant for code blocks. Override
-            // for Mermaid so the SVG sits flush on the page background, and
-            // widen to the banner / page max width so the diagram is legible.
-            // Match the site's existing wide-content pattern (used by tables
-            // and .article-banner) — max-width: var(--max-wide) with auto
-            // margins. The site's <main> doesn't actually constrain to a
-            // narrow column for everything; only paragraphs have max-width:65ch.
-            // pre.mermaid as block-level can therefore go to the full
-            // --max-wide alongside tables and banner figures.
-            "pre.mermaid { background: transparent !important; border: 0 !important; padding: 0 !important; margin: 24px auto !important; width: 100% !important; max-width: var(--max-wide, 1440px) !important; overflow-x: auto; text-align: center; }",
-            "pre.mermaid svg { max-width: 100%; height: auto; }",
-            // Dark mode: Mermaid's themeVariables are baked into the SVG at
-            // render time, so toggling the site theme post-render leaves the
-            // SVG with stale colors. CSS overrides using --ink / --bg-alt /
-            // --border / --card / --accent follow the theme variable
-            // switching at paint time and stay readable in either mode.
-            "[data-theme='dark'] pre.mermaid svg .actor rect { fill: #161617 !important; stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .actor text, [data-theme='dark'] pre.mermaid svg .actor tspan { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg .actor-line { stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .messageLine0, [data-theme='dark'] pre.mermaid svg .messageLine1 { stroke: #b0b0b8 !important; fill: none !important; }",
-            "[data-theme='dark'] pre.mermaid svg .messageText { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg .labelBox { fill: #161617 !important; stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .labelText, [data-theme='dark'] pre.mermaid svg .labelText tspan { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg .note rect { fill: #1d1d1f !important; stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .note text, [data-theme='dark'] pre.mermaid svg .note tspan { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg marker path, [data-theme='dark'] pre.mermaid svg marker polygon { fill: #b0b0b8 !important; stroke: #b0b0b8 !important; }",
-            "@media (prefers-color-scheme: dark) { html:not([data-theme='light']) pre.mermaid svg .actor rect { fill: #161617 !important; stroke: #3a3a3c !important; } html:not([data-theme='light']) pre.mermaid svg .actor text, html:not([data-theme='light']) pre.mermaid svg .actor tspan { fill: #f5f5f7 !important; } html:not([data-theme='light']) pre.mermaid svg .messageText { fill: #f5f5f7 !important; } html:not([data-theme='light']) pre.mermaid svg .note rect { fill: #1d1d1f !important; stroke: #3a3a3c !important; } html:not([data-theme='light']) pre.mermaid svg .note text, html:not([data-theme='light']) pre.mermaid svg .note tspan { fill: #f5f5f7 !important; } html:not([data-theme='light']) pre.mermaid svg marker path { fill: #b0b0b8 !important; stroke: #b0b0b8 !important; } html:not([data-theme='light']) pre.mermaid svg .messageLine0, html:not([data-theme='light']) pre.mermaid svg .messageLine1 { stroke: #b0b0b8 !important; fill: none !important; } }",
-            "pre.mermaid svg .actor rect { fill: var(--bg-alt, #fafafc) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .actor text, pre.mermaid svg .actor tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .actor-line { stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .messageLine0, pre.mermaid svg .messageLine1 { stroke: var(--ink-mute, #3a3a3e) !important; }",
-            "pre.mermaid svg .messageText { fill: var(--ink, #111111) !important; stroke: none !important; }",
-            "pre.mermaid svg .labelBox { fill: var(--card, #ffffff) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .labelText, pre.mermaid svg .labelText tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .note rect { fill: var(--bg-alt, #fafafc) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .note text, pre.mermaid svg .note tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .loopText, pre.mermaid svg .loopText tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .loopLine { stroke: var(--border, #3a3a3e) !important; fill: none !important; }",
-            "pre.mermaid svg .active { fill: var(--bg-alt, #fafafc) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg circle.sequenceNumber { fill: var(--accent, #0043a5) !important; stroke: var(--accent, #0043a5) !important; }",
-            "pre.mermaid svg text.sequenceNumber { fill: #ffffff !important; stroke: none !important; font-weight: bold !important; }",
-            "pre.mermaid svg .edgePath .path { stroke: var(--ink-mute, #3a3a3e) !important; }",
-            "pre.mermaid svg .edgeLabel rect { fill: var(--card, #ffffff) !important; }",
-            "pre.mermaid svg .edgeLabel text, pre.mermaid svg .edgeLabel tspan { fill: var(--ink, #111111) !important; }",
-            // Mermaid v10 renders edge labels through <foreignObject> with
-            // HTML <span>s that inherit a default mid-gray colour (≈ 6.5:1
-            // contrast vs the white edge-label rect). Force the same dark
-            // ink as the SVG-targeted rule so the labels clear WCAG 2.2
-            // AAA on every Mermaid diagram on the site. The ``\x20`` escape
-            // preserves the descendant-combinator space through the SSG's
-            // CSS-aware string minifier, which otherwise collapses spaces
-            // between selectors and class tokens.
-            ".edgeLabel\x20span,.edgeLabel\x20div,.edgeLabel\x20p,.edgeLabel{color:var(--ink,#111111)!important;background-color:var(--card,#ffffff)!important;}",
-            "pre.mermaid svg marker { fill: var(--ink-mute, #3a3a3e) !important; stroke: none !important; }"
-        ].join("\n");
-        document.head.appendChild(style);
-
+        document.querySelectorAll("pre.mermaid").forEach(unbreakMermaidNotes);
         await mod.default.run({ querySelector: "pre.mermaid" });
+        settleMermaidSvgs();
 
         // Dedupe duplicate id attributes across multiple Mermaid SVGs on
         // the same page. Mermaid 10 emits stable IDs (`arrowhead`,
@@ -1072,14 +1126,14 @@ window.__srEmitTrack = emitTrack;
  * so a JS-off reader gets the full page in document order and no
  * inert widget. On load we reveal it, then re-order the tagged sections
  * so the ones tagged for the chosen audience (boards / engineers /
- * regulators) lead — nothing is ever removed, so it's a lens, not a
+ * regulators) lead: nothing is ever removed, so it's a lens, not a
  * destructive filter.
  *
  * The preference is cookie-free: `?read=<audience>` in the URL (a
  * shareable, bookmarkable permalink) plus `localStorage`. URL wins on
  * load so a shared link always reflects its author's lens. Reorders
  * announce via a polite `role="status"` live region. No inline handlers
- * or styles — CSP-hash-clean, same-origin script only.
+ * or styles: CSP-hash-clean, same-origin script only.
  */
 (function () {
     var root = document.querySelector(".read-as");
@@ -1093,7 +1147,7 @@ window.__srEmitTrack = emitTrack;
         document.querySelector(".iso20022-mcp-page");
     if (!home) return;
 
-    // Only these three lenses are honoured — everything else (including a
+    // Only these three lenses are honoured: everything else (including a
     // crafted ?for= or ?read= value) falls back to the authored "Everyone"
     // order, so a hostile query string can never drive the DOM.
     var ALLOWED = ["boards", "engineers", "regulators"];
@@ -1136,7 +1190,13 @@ window.__srEmitTrack = emitTrack;
     for (var si = 1; si < sections.length; si++) {
         if (sections[si].parentNode !== container) return;
     }
-    var tailAnchor = sections[sections.length - 1].nextSibling;
+    // Preserve the positions of non-audience content (such as media bands)
+    // while changing only which audience section occupies each slot.
+    var slots = sections.map(function (sec) {
+        var marker = document.createComment("audience slot");
+        container.insertBefore(marker, sec);
+        return marker;
+    });
     var cards = Array.prototype.slice.call(
         home.querySelectorAll(".offer-card[data-audience-card]")
     );
@@ -1162,8 +1222,8 @@ window.__srEmitTrack = emitTrack;
                 rest.push(sec);
             }
         });
-        lead.concat(rest).concat(tail).forEach(function (sec) {
-            container.insertBefore(sec, tailAnchor);
+        lead.concat(rest).concat(tail).forEach(function (sec, index) {
+            container.insertBefore(sec, slots[index].nextSibling);
         });
     }
 
@@ -1228,14 +1288,14 @@ window.__srEmitTrack = emitTrack;
             try {
                 if (aud) localStorage.setItem(STORE_KEY, aud);
                 else localStorage.removeItem(STORE_KEY);
-            } catch (e) { /* private mode — non-fatal */ }
+            } catch (e) { /* private mode: non-fatal */ }
             try {
                 var url = new URL(window.location.href);
                 url.searchParams.delete("read");
                 if (aud) url.searchParams.set("for", aud);
                 else url.searchParams.delete("for");
                 window.history.replaceState(null, "", url.toString());
-            } catch (e2) { /* older engine — non-fatal */ }
+            } catch (e2) { /* older engine: non-fatal */ }
             emitTrack("read_as_select", { lens: aud || "everyone" });
         }
     }
@@ -1271,7 +1331,7 @@ window.__srEmitTrack = emitTrack;
     try {
         var sp = new URL(window.location.href).searchParams;
         initial = sp.get("for") || sp.get("read") || "";
-    } catch (e) { /* no URL support — stays "" */ }
+    } catch (e) { /* no URL support: stays "" */ }
     if (!initial) {
         try { initial = localStorage.getItem(STORE_KEY) || ""; } catch (e3) {}
     }
@@ -1281,8 +1341,8 @@ window.__srEmitTrack = emitTrack;
 })();
 
 // ---------------------------------------------------------------------------
-// Primary-nav submenu disclosure — drives the per-item .ap-sub-toggle
-// buttons (About / Library / Research / Suite Overview). Progressive
+// Primary-nav submenu disclosure: drives the per-item .ap-sub-toggle
+// buttons (Topics / Insights / Open source / About). Progressive
 // enhancement on top of the CSS-only fallback:
 //   - With JS off, html has no .has-js class, so the stylesheet's
 //     :hover / :focus-within rules open the panels on their own.
@@ -1348,7 +1408,7 @@ window.__srEmitTrack = emitTrack;
 })();
 
 // ---------------------------------------------------------------------------
-// Mobile nav toggle — expose disclosure state to assistive technology.
+// Mobile nav toggle: expose disclosure state to assistive technology.
 // The menu itself is a CSS `:has(.ap-toggle:checked)` disclosure that works
 // with JavaScript disabled; this pass only mirrors the checkbox state into
 // `aria-expanded` (valid on role=checkbox per WAI-ARIA 1.2) and wires
@@ -1498,3 +1558,195 @@ document.addEventListener("click", function (event) {
   btn.replaceWith(frame);
   frame.focus();
 });
+
+/* Card shelves (the latest stories on the profile page, the product shelves
+   on /projects/) stay native scrollable lists without JavaScript; this adds
+   previous/next buttons that step one card at a time. */
+(function () {
+    var language = (document.documentElement.lang || 'en').toLowerCase();
+    var french = language === 'fr' || language.indexOf('fr-') === 0;
+    var labels = french ? ['Élément précédent', 'Élément suivant'] : ['Previous item', 'Next item'];
+    function button(controls, track, index) {
+        var el = document.createElement('button');
+        el.type = 'button';
+        el.setAttribute('aria-label', labels[index]);
+        el.setAttribute('aria-controls', track.id);
+        var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('aria-hidden', 'true');
+        var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', index ? 'M9 5l7 7-7 7' : 'M15 5l-7 7 7 7');
+        svg.appendChild(path);
+        el.appendChild(svg);
+        controls.appendChild(el);
+        return el;
+    }
+    function position(track, cards) {
+        var box = track.getBoundingClientRect();
+        var style = getComputedStyle(track);
+        var rtl = style.direction === 'rtl';
+        var edge = rtl ? box.right - parseFloat(style.paddingRight) : box.left + parseFloat(style.paddingLeft);
+        var nearest = 0, distance = Infinity;
+        cards.forEach(function (card, index) {
+            var rect = card.getBoundingClientRect();
+            var delta = Math.abs((rtl ? rect.right : rect.left) - edge);
+            if (delta < distance) { distance = delta; nearest = index; }
+        });
+        return { index: nearest, edge: edge, rtl: rtl };
+    }
+    function carousel(track, id) {
+        var cards = Array.prototype.slice.call(track.children).filter(function (el) { return el.tagName === 'ARTICLE'; });
+        if (cards.length < 2) return;
+        var controls = document.createElement('div');
+        controls.className = 'profile-carousel-controls';
+        if (!french && language.indexOf('en') !== 0) controls.lang = 'en';
+        track.id = track.id || id;
+        track.setAttribute('tabindex', '0');
+        track.setAttribute('role', 'region');
+        var previous = button(controls, track, 0), next = button(controls, track, 1);
+        track.insertAdjacentElement('afterend', controls);
+        track.classList.add('profile-carousel-ready');
+        function update() {
+            var box = track.getBoundingClientRect();
+            var index = position(track, cards).index;
+            var last = cards[cards.length - 1].getBoundingClientRect();
+            var end = position(track, cards).rtl ? last.left >= box.left - 1 : last.right <= box.right + 1;
+            previous.setAttribute('aria-disabled', String(index === 0 && track.scrollLeft === 0));
+            next.setAttribute('aria-disabled', String(index === cards.length - 1 || end));
+            controls.hidden = index === 0 && track.scrollLeft === 0 && end;
+        }
+        function move(step) {
+            var state = position(track, cards);
+            var target = cards[Math.max(0, Math.min(cards.length - 1, state.index + step))].getBoundingClientRect();
+            var left = (state.rtl ? target.right : target.left) - state.edge;
+            var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            track.scrollBy({ left: left, behavior: reduced ? 'auto' : 'smooth' });
+        }
+        previous.addEventListener('click', function () { move(-1); });
+        next.addEventListener('click', function () { move(1); });
+        track.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update, { passive: true });
+        update();
+    }
+    var latest = document.querySelector('.profile-home-story section[aria-labelledby="latest"] .feat-latest-grid');
+    if (latest) {
+        if (document.getElementById('latest')) latest.setAttribute('aria-labelledby', 'latest');
+        carousel(latest, 'profile-latest-track');
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('.store .store-track'), function (track, index) {
+        carousel(track, 'store-track-' + (index + 1));
+    });
+})();
+
+// Enhance the research feature only when motion and bandwidth are appropriate.
+(function () {
+    function init() {
+        var frame = document.querySelector('[data-feature-video]');
+        if (!frame) return;
+        var button = frame.querySelector('.feature-video-control');
+        var wide = window.matchMedia('(min-width: 48em)');
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var video, visible = false, pausedByUser = false;
+        function eligible() {
+            return wide.matches && !reduced.matches && !(navigator.connection && navigator.connection.saveData);
+        }
+        function update() {
+            if (!eligible() || !visible || pausedByUser) {
+                if (video) {
+                    video.pause();
+                    if (!eligible()) video.classList.remove('is-playing');
+                }
+                if (button) button.hidden = !eligible() || !video;
+                return;
+            }
+            if (!video) {
+                video = document.createElement('video');
+                video.className = 'feature-video';
+                video.muted = true;
+                video.loop = true;
+                video.playsInline = true;
+                video.preload = 'none';
+                video.setAttribute('aria-hidden', 'true');
+                video.src = frame.dataset.featureVideo;
+                video.addEventListener('playing', function () {
+                    video.classList.add('is-playing');
+                    button.hidden = false;
+                    button.textContent = button.dataset.labelPause || 'Pause video';
+                });
+                video.addEventListener('error', function () {
+                    video.classList.remove('is-playing');
+                    button.hidden = true;
+                });
+                frame.insertBefore(video, frame.querySelector('.feat-card-overlay'));
+            }
+            var playing = video.play();
+            if (playing && playing.catch) playing.catch(function () { button.hidden = true; });
+        }
+        button.addEventListener('click', function () {
+            pausedByUser = !pausedByUser;
+            if (pausedByUser) {
+                video.pause();
+                button.textContent = button.dataset.labelPlay || 'Play video';
+            } else update();
+        });
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (entries) {
+                visible = entries[0].isIntersecting;
+                update();
+            }, { threshold: 0.05 }).observe(frame);
+        } else {
+            visible = true;
+            update();
+        }
+        [wide, reduced].forEach(function (query) {
+            if (query.addEventListener) query.addEventListener('change', update);
+            else if (query.addListener) query.addListener(update);
+        });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+})();
+(function () {
+  function init() {
+    var frame = document.querySelector('[data-feature-video]');
+    var reading = document.querySelector('.read-as');
+    if (!frame || !reading) return;
+    var content = frame.querySelector('.feat-card-overlay-content');
+    var section = frame.closest('section');
+    var desktop = matchMedia('(min-width: 60em)');
+    var pending = 0;
+    function measure() {
+      pending = 0;
+      if (!desktop.matches || reading.nextElementSibling !== section) {
+        frame.style.removeProperty('--feature-view-height');
+        return;
+      }
+      var top = 0;
+      for (var el = frame; el; el = el.offsetParent) top += el.offsetTop;
+      var rootSize = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+      var minimum = Math.max(15 * rootSize, Math.ceil(content.getBoundingClientRect().height));
+      var available = innerHeight - top;
+      var height = Math.max(minimum, Math.min(innerWidth * 9 / 16, available));
+      frame.style.setProperty('--feature-view-height', Math.floor(height) + 'px');
+    }
+    function schedule() {
+      if (!pending) pending = requestAnimationFrame(measure);
+    }
+    if ('ResizeObserver' in window) {
+      var observer = new ResizeObserver(schedule);
+      ['.home-intro', '.profile-home-sidebar', '.read-as']
+        .forEach(function (selector) {
+          var element = document.querySelector(selector);
+          if (element) observer.observe(element);
+        });
+    }
+    if ('MutationObserver' in window && reading.parentElement) {
+      new MutationObserver(schedule).observe(reading.parentElement, { childList: true });
+    }
+    addEventListener('resize', schedule, { passive: true });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
+    schedule();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

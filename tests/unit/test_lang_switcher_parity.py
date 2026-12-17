@@ -71,3 +71,14 @@ def test_no_active_locale_is_a_disabled_placeholder() -> None:
         f"active locale(s) still shown as disabled 'Coming soon' switcher "
         f"placeholders: {sorted(stuck)}"
     )
+
+
+def test_no_retired_locale_is_offered_in_any_layout() -> None:
+    # ADR-0015, amendment of 17 December 2026: a retired locale answers 410,
+    # so a switcher link to it would send readers and crawlers to a dead end.
+    retired = {lang.code for lang in LANGUAGES if lang.retired}
+    for layout in sorted((ROOT / "_layouts").glob("*.html")):
+        offered = set(
+            re.findall(r'class="ap-lang-item"[^>]*data-lang="([a-z-]+)"', layout.read_text())
+        )
+        assert not offered & retired, f"{layout.name} offers {sorted(offered & retired)}"

@@ -101,6 +101,8 @@ site_software: "Static Site Generator, Rust"
 
 <p class="story-intro">The ISO 20022 MCP Suite is the open bank-message layer for AI agents: nine vendor-neutral servers to generate, validate, reconcile and settle ISO 20022 payments from natural language. Connect it to the AI client you already use, in one command or one block of JSON, and go from a plain-language prompt to a validated bank message in under a minute. No account, no key, no lock-in.</p>
 
+<p class="docs-glossary">New to the vocabulary? The <a href="/glossary/index.html">glossary</a> defines the ISO 20022, payments and cryptography terms used across this site, each linked to its standards-body source.</p>
+
 <div class="docs-shell">
 <nav class="newsroom docs-rail" aria-label="Tutorial path">
 <ol class="tut-path">

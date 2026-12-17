@@ -16,10 +16,10 @@ keywords: "IA, quantistico, finanza, algoritmi, banking, ottimizzazione, machine
 >
 > **Punti chiave**
 >
-> - **Algoritmi ibridi** — combinano elaborazione classica e quantistica per superare i limiti del solo hardware quantistico attuale.
-> - **Ottimizzazione di portafoglio** — QAOA e annealing quantistico per problemi combinatori finanziari.
-> - **Machine learning quantistico** — feature maps quantistiche per pattern recognition su mercati.
-> - **Orizzonti realistici** — vantaggio pratico atteso entro 5-10 anni per casi d'uso specifici.
+> - **Algoritmi ibridi**: combinano elaborazione classica e quantistica per superare i limiti del solo hardware quantistico attuale.
+> - **Ottimizzazione di portafoglio**: QAOA e annealing quantistico per problemi combinatori finanziari.
+> - **Machine learning quantistico**: feature maps quantistiche per pattern recognition su mercati.
+> - **Orizzonti realistici**: vantaggio pratico atteso entro 5-10 anni per casi d'uso specifici.
 
 ---
 

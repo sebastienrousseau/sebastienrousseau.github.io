@@ -149,7 +149,7 @@ faq:
   - q: Iaakma ba ninyo ang talumpati sa aming institusyon?
     a: Opo. Bawat pangunahing talumpati ay muling binubuo para sa inyong arkitektura, mga regulator, at mapa ng gawain. Nag-uusap tayo bago pa, at makikita ninyo ang hibla ng talumpati bago pa dumating ang araw.
   - q: Walang kayong kinikilingang tagapagtustos, o alok ito ng produkto?
-    a: Walang kinikilingan. Hindi ako nagtitinda ng plataporma at hindi ako umaakyat ng entablado para itaas ang isang tagapagtustos. Kapag binanggit ko ang isang kasangkapan, dahil bagay ito roon — at kung akin, sinasabi ko.
+    a: Walang kinikilingan. Hindi ako nagtitinda ng plataporma at hindi ako umaakyat ng entablado para itaas ang isang tagapagtustos. Kapag binanggit ko ang isang kasangkapan, dahil bagay ito roon, at kung akin, sinasabi ko.
   - q: Maaari ba kayong magsalita sa ilalim ng kasunduan sa pagkalihim o sa mga sensitibong paksa?
     a: Opo. Kumportable akong magtrabaho sa ilalim ng kasunduan sa pagkalihim at kayang magpaliwanag sa mga bagay na kompidensyal. Sabihin ninyo kung ano ang hindi dapat lumabas ng silid.
   - q: Naglalakbay ba kayo, at gaano katagal na abiso ang kailangan?

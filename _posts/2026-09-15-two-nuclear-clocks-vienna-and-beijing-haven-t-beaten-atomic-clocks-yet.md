@@ -43,7 +43,7 @@ seo_title: "Two Nuclear Clocks, Built Separately in Vienna and Beijing, Haven't 
 short_name: "sebastienrousseau"
 subtitle: "The first two operating nuclear clocks arrived together, from teams that didn't coordinate, and neither beats the best atomic clock. The independence of the two results is the more important fact, because it suggests the approach doesn't depend on one lab's particular setup."
 tags: "quantum-computing, cryptography, operational-resilience, technology-strategy, research, innovation, atomic clocks, nuclear clocks, precision timing, metrology"
-topic_clusters: "post-quantum-cryptography"
+topic_clusters: "quantum-computing-science"
 theme-color: "0, 83, 191"
 title: "Two Nuclear Clocks, Built Separately in Vienna and Beijing, Haven't Beaten Atomic Clocks Yet"
 url: "https://sebastienrousseau.com/2026-09-15-two-nuclear-clocks-vienna-and-beijing-haven-t-beaten-atomic-clocks-yet"

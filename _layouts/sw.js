@@ -13,7 +13,7 @@
  *   - Third-party origins: pass-through (no caching) to honour CSP and analytics opt-outs.
  */
 
-const CACHE = "ap-v8";
+const CACHE = "ap-v9";
 const OFFLINE_URL = "/offline/index.html";
 const PRECACHE = [
   "/",
@@ -104,6 +104,13 @@ self.addEventListener("fetch", (event) => {
 
   if (request.mode === "navigate" || request.headers.get("accept")?.includes("text/html")) {
     event.respondWith(networkFirst(request));
+    return;
+  }
+  if (request.integrity && (request.destination === "script" || request.destination === "style")) {
+    event.respondWith(fetch(request).then((response) => {
+      if (response.ok) caches.open(CACHE).then((cache) => cache.put(request, response.clone())).catch(() => {});
+      return response;
+    }).catch(() => caches.match(request).then((cached) => cached || Response.error())));
     return;
   }
   if (isStaticAsset(url)) {

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Widok z lotu ptaka na City of London o zmierzchu — symbol migracji postkwantowej, którą banki muszą przeprowadzić od standardów NIST do możliwego do inspekcji kodu kryptograficznego"
+banner_alt: "Widok z lotu ptaka na City of London o zmierzchu: symbol migracji postkwantowej, którą banki muszą przeprowadzić od standardów NIST do możliwego do inspekcji kodu kryptograficznego"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib przekształca migrację postkwantową banków w możliwy do inspekcji, bezpieczny pamięciowo Rust — ML-KEM FIPS 203, hybrydowe handshake'i, kryptoagilność."
+description: "KyberLib przekształca migrację postkwantową banków w możliwy do inspekcji, bezpieczny pamięciowo Rust: ML-KEM FIPS 203, hybrydowe handshake'i, kryptoagilność."
 format-detection: "telephone=no"
 hreflang: "pl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib przekształca migrację postkwantową banków w możliwy do inspekcji, bezpieczny pamięciowo Rust — ML-KEM FIPS 203, hybrydowe handshake'i, kryptoagilność."
+item_description: "KyberLib przekształca migrację postkwantową banków w możliwy do inspekcji, bezpieczny pamięciowo Rust: ML-KEM FIPS 203, hybrydowe handshake'i, kryptoagilność."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib przekształca migrację postkwantową banków w możliwy do inspekcji, bezpieczny pamięciowo Rust — ML-KEM FIPS 203, hybrydowe handshake'i, kryptoagilność."
+twitter_description: "KyberLib przekształca migrację postkwantową banków w możliwy do inspekcji, bezpieczny pamięciowo Rust: ML-KEM FIPS 203, hybrydowe handshake'i, kryptoagilność."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib i migracja postkwantowa banków 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib przekształca migrację postkwantową w bankowości z dokumentu polityki w możliwy do inspekcji Rust — enkapsulacja kluczy ML-KEM zgodna z FIPS 203, hybrydowe handshake'i klasyczno-kwantowe, kompilacja no_std dla HSM, kryptoagilne granice abstrakcji i dowody nadzorcze wymagane przez art. 5 DORA."
+excerpt: "KyberLib przekształca migrację postkwantową w bankowości z dokumentu polityki w możliwy do inspekcji Rust: enkapsulacja kluczy ML-KEM zgodna z FIPS 203, hybrydowe handshake'i klasyczno-kwantowe, kompilacja no_std dla HSM, kryptoagilne granice abstrakcji i dowody nadzorcze wymagane przez art. 5 DORA."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>W skrócie.</strong> Infrastruktura bankowa w 2026 roku stoi wobec zagrożenia systemowego o znanym punkcie końcowym: obliczenia w skali kwantowej złamią wymianę kluczy RSA i ECC, która chroni dzisiejszy ruch w tranzycie. Standardy federalne i dokumenty nadzorcze podniosły świadomość; wykonanie techniczne pozostaje zamknięte w silosach. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> to open source'owy plan inżynierski, który przenosi narrację postkwantową do konkretnego, bezpiecznego pamięciowo kodu Rust — implementując ustandaryzowany przez NIST ML-KEM (FIPS 203) za kryptoagilnymi granicami abstrakcji, tak aby instytucje mogły zmodernizować bezpieczeństwo transportu i enkapsulację kluczy, zanim ataki „Store Now, Decrypt Later" dosięgną ich archiwów.</p>
+<p class="post-lead-tldr"><strong>W skrócie.</strong> Infrastruktura bankowa w 2026 roku stoi wobec zagrożenia systemowego o znanym punkcie końcowym: obliczenia w skali kwantowej złamią wymianę kluczy RSA i ECC, która chroni dzisiejszy ruch w tranzycie. Standardy federalne i dokumenty nadzorcze podniosły świadomość; wykonanie techniczne pozostaje zamknięte w silosach. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> to open source'owy plan inżynierski, który przenosi narrację postkwantową do konkretnego, bezpiecznego pamięciowo kodu Rust: implementując ustandaryzowany przez NIST ML-KEM (FIPS 203) za kryptoagilnymi granicami abstrakcji, tak aby instytucje mogły zmodernizować bezpieczeństwo transportu i enkapsulację kluczy, zanim ataki „Store Now, Decrypt Later" dosięgną ich archiwów.</p>
 <p class="post-lead-heading"><strong>Wnioski kluczowe</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Od polityki do kodu możliwego do inspekcji.</strong> KyberLib przenosi kryptografię postkwantową z abstrakcyjnych map drogowych do konkretnych, wydajnych, audytowalnych implementacji w Rust.</li>
-  <li><strong>Ustandaryzowane wykonanie ML-KEM zgodne z FIPS 203.</strong> Biblioteka implementuje ML-KEM — algorytm ustanawiania kluczy sfinalizowany w NIST FIPS 203 — utrzymując zgodność z globalnymi oczekiwaniami regulacyjnymi.</li>
+  <li><strong>Ustandaryzowane wykonanie ML-KEM zgodne z FIPS 203.</strong> Biblioteka implementuje ML-KEM, algorytm ustanawiania kluczy sfinalizowany w NIST FIPS 203, utrzymując zgodność z globalnymi oczekiwaniami regulacyjnymi.</li>
   <li><strong>Kryptoagilność z założenia.</strong> Stabilne granice abstrakcji pozwalają aplikacjom bankowym wymieniać prymitywy kryptograficzne bez kosztownych, podatnych na błędy przeróbek aplikacji.</li>
-  <li><strong>Bezpieczeństwo pamięci dzięki Rust.</strong> Reguły własności egzekwowane w czasie kompilacji eliminują przepełnienia bufora i wycieki pamięci, które nękają dziedziczne biblioteki kryptograficzne oparte na C — przy szybkości abstrakcji o zerowym koszcie.</li>
+  <li><strong>Bezpieczeństwo pamięci dzięki Rust.</strong> Reguły własności egzekwowane w czasie kompilacji eliminują przepełnienia bufora i wycieki pamięci, które nękają dziedziczne biblioteki kryptograficzne oparte na C: przy szybkości abstrakcji o zerowym koszcie.</li>
   <li><strong>Ograniczenie odpowiedzialności powierniczej.</strong> Obserwowalne, testowalne dowody migracji dają dyrektorom zapis „rozsądnych kroków", jakiego wymagają audyty odpowiedzialności osobistej z art. 5 DORA.</li>
 </ul>
 <p class="post-lead-related"><strong>Powiązane lektury:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Reset kryptografii kwantowej w 2026: standardy PQC, atestacja QKD i migracja, której banki nie mogą odkładać</a>, <a href="/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/">DORA, AI Act i suwerenność danych: stos zgodności banków w 2026</a>, <a href="/2026-05-20-cloud-native-banking-financial-institutions-2026/">Bankowość cloud-native w 2026</a>.</p>
@@ -110,23 +110,23 @@ Migracja postkwantowa przestała być ćwiczeniem planistycznym. W 2026 roku jes
 > **Podsumowanie dla zarządu / Wnioski kluczowe**
 >
 > - **Zagrożenie jest już operacyjne.** Przeciwnicy prowadzą dziś zbieranie typu „Store Now, Decrypt Later"; poufność danych zawodzi retroaktywnie w dniu, w którym pojawi się kryptograficznie istotny komputer kwantowy.
-> - **Standardy są finalne.** NIST FIPS 203 (ML-KEM) i FIPS 204 (ML-DSA) dają komitetom audytu jasny, testowalny punkt odniesienia — obrona „czekamy na standardy" już nie istnieje.
+> - **Standardy są finalne.** NIST FIPS 203 (ML-KEM) i FIPS 204 (ML-DSA) dają komitetom audytu jasny, testowalny punkt odniesienia: obrona „czekamy na standardy" już nie istnieje.
 > - **KyberLib to plan inżynierski.** Bezpieczny pamięciowo Rust, kompilacja `no_std` dla HSM i kart inteligentnych oraz wzorce hybrydowego handshake'u zachowujące interoperacyjność klasyczną.
-> - **Kryptoagilność jest celem trwałym.** Stabilne granice abstrakcji pozwalają zmieniać prymitywy bez przepisywania aplikacji — lekcja, która przetrwa każdy pojedynczy algorytm.
+> - **Kryptoagilność jest celem trwałym.** Stabilne granice abstrakcji pozwalają zmieniać prymitywy bez przepisywania aplikacji: lekcja, która przetrwa każdy pojedynczy algorytm.
 > - **Odpowiedzialność spoczywa na zarządach.** Art. 5 DORA nakłada na dyrektorów odpowiedzialność osobistą; możliwy do inspekcji, obserwowalny kod migracji jest dowodem, który ją zaspokaja.
 >
 ---
 
 ## Dlaczego ten projekt open source ma znaczenie w 2026
 
-W miarę jak kryptografia asymetryczna zbliża się do kresu użyteczności, zagrożenie nie czeka na zbudowanie kryptograficznie istotnego komputera kwantowego. Przeciwnicy już teraz prowadzą ataki typu **„Store Now, Decrypt Later" (SNDL)** — przechwytują zaszyfrowane strumienie tranzytowe transakcji bankowości korporacyjnej, tajemnic handlowych i komunikacji instytucjonalnej z zamiarem ich odszyfrowania, gdy zdolności kwantowe dojrzeją. Dla banku każdy klasyczny handshake przechodzący dziś przez sieć to naruszenie poufności z odroczoną datą detonacji.
+W miarę jak kryptografia asymetryczna zbliża się do kresu użyteczności, zagrożenie nie czeka na zbudowanie kryptograficznie istotnego komputera kwantowego. Przeciwnicy już teraz prowadzą ataki typu **„Store Now, Decrypt Later" (SNDL)**: przechwytują zaszyfrowane strumienie tranzytowe transakcji bankowości korporacyjnej, tajemnic handlowych i komunikacji instytucjonalnej z zamiarem ich odszyfrowania, gdy zdolności kwantowe dojrzeją. Dla banku każdy klasyczny handshake przechodzący dziś przez sieć to naruszenie poufności z odroczoną datą detonacji.
 
 Regulatorzy odpowiedzieli konkretnymi obowiązkami:
 
-1. **Art. 6 DORA (zarządzanie ryzykiem ICT)** wymaga od instytucji mapowania, identyfikowania i ograniczania podatności w całym majątku kryptograficznym — łącznie z asymetryczną wymianą kluczy ukrytą w middleware, którego nikt nie zinwentaryzował.
+1. **Art. 6 DORA (zarządzanie ryzykiem ICT)** wymaga od instytucji mapowania, identyfikowania i ograniczania podatności w całym majątku kryptograficznym: łącznie z asymetryczną wymianą kluczy ukrytą w middleware, którego nikt nie zinwentaryzował.
 2. **NIST FIPS 203 i 204** ustanawiają oficjalne standardy postkwantowe dla enkapsulacji kluczy (ML-KEM) i podpisów cyfrowych (ML-DSA), dając komitetom audytu ustandaryzowany punkt odniesienia, względem którego mierzy się postęp migracji.
 
-Przeprowadzenie tej migracji bez zakłócania działających operacji wymaga wyjścia poza dokumenty polityki w stronę **możliwej do inspekcji, open source'owej infrastruktury kryptograficznej**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") dostarcza dokładnie to: bezpieczną pamięciowo bibliotekę Rust zgodną z FIPS 203, która przekształca przejście postkwantowe w mierzalny, weryfikowalny potok inżynierski — i przesuwa rozmowę o inwestycjach technologicznych w stronę namacalnego zwrotu z odporności.
+Przeprowadzenie tej migracji bez zakłócania działających operacji wymaga wyjścia poza dokumenty polityki w stronę **możliwej do inspekcji, open source'owej infrastruktury kryptograficznej**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") dostarcza dokładnie to: bezpieczną pamięciowo bibliotekę Rust zgodną z FIPS 203, która przekształca przejście postkwantowe w mierzalny, weryfikowalny potok inżynierski, i przesuwa rozmowę o inwestycjach technologicznych w stronę namacalnego zwrotu z odporności.
 
 ## Soczewka architektoniczna
 
@@ -138,7 +138,7 @@ KyberLib stoi za stabilnymi granicami API, izolując centralne aplikacje transak
 | **Język** | Bezpieczna pamięciowo implementacja w Rust | Eliminuje podatności korupcji pamięci (przepełnienia bufora, use-after-free) endemiczne dla C/C++ | Rozrost zależności podważający integralność łańcucha budowania |
 | **Abstrakcja** | Stabilne kryptoagilne granice | Aplikacje wymieniają algorytmy za ujednoliconym interfejsem w miarę ewolucji standardów | Prymitywy wpisane na sztywno, wymuszające ręczne przepisywanie przy każdej przyszłej migracji |
 | **Wdrożenie** | Hybrydowe handshake'i szyfrujące | Łączy postkwantowe KEM-y z algorytmami klasycznymi w podwójnie opakowanej kopercie | Utrata interoperacyjności z systemami dziedzicznymi lub cichy dryf konfiguracji |
-| **Pewność** | Proweniencja SLSA Level 3 i testy możliwe do inspekcji | Gwarantuje źródło i pochodzenie kodu; przykłady można audytować linia po linii | Teatr bezpieczeństwa — biblioteki typu black box, których błędy implementacyjne ujawniają się dopiero w produkcji |
+| **Pewność** | Proweniencja SLSA Level 3 i testy możliwe do inspekcji | Gwarantuje źródło i pochodzenie kodu; przykłady można audytować linia po linii | Teatr bezpieczeństwa: biblioteki typu black box, których błędy implementacyjne ujawniają się dopiero w produkcji |
 
 ## Sygnały operacyjne do śledzenia
 
@@ -154,17 +154,17 @@ Wykazanie zgodności postkwantowej przed radami nadzorczymi i regulatorami oznac
 
 ## Dlaczego Rust ma znaczenie dla kryptografii postkwantowej
 
-Implementacja algorytmów postkwantowych takich jak ML-KEM wymaga złożonych, niskopoziomowych operacji matematycznych na pierścieniach wielomianów. Historycznie uruchamianie tych operacji z produkcyjną prędkością oznaczało ręcznie pisany C/C++ lub asembler — dużą powierzchnię ataku dla korupcji pamięci, i to dokładnie w tym kodzie, w którym bank najmniej może sobie pozwolić na błąd.
+Implementacja algorytmów postkwantowych takich jak ML-KEM wymaga złożonych, niskopoziomowych operacji matematycznych na pierścieniach wielomianów. Historycznie uruchamianie tych operacji z produkcyjną prędkością oznaczało ręcznie pisany C/C++ lub asembler: dużą powierzchnię ataku dla korupcji pamięci, i to dokładnie w tym kodzie, w którym bank najmniej może sobie pozwolić na błąd.
 
 Rust zmienia postawę bezpieczeństwa inżynierii kryptograficznej na trzy konkretne sposoby:
 
 1. **Bezpieczeństwo pamięci w czasie kompilacji.** Model własności Rust gwarantuje, że przepełnienia bufora, podwójne zwolnienia pamięci i błędy use-after-free są blokowane już na etapie kompilacji. Ma to szczególne znaczenie dla bibliotek postkwantowych, w których rozmiary kluczy i szyfrogramów są znacząco większe niż w odpowiednikach klasycznych.
 2. **Deterministyczne abstrakcje o zerowym koszcie.** Rust kompiluje się do natywnego kodu maszynowego bez garbage collectora, więc szybkość wykonania i zużycie pamięci dorównują bibliotekom opartym na C lub je przewyższają, przy zachowaniu bezpieczeństwa.
-3. **Kompatybilność z `no_std`.** KyberLib kompiluje się bez biblioteki standardowej Rust, więc działa w ograniczonych środowiskach bare metal — w tym w sprzętowych modułach bezpieczeństwa (HSM) i kartach inteligentnych — utrzymując kryptografię klasy bankowej wewnątrz fizycznych granic bezpieczeństwa.
+3. **Kompatybilność z `no_std`.** KyberLib kompiluje się bez biblioteki standardowej Rust, więc działa w ograniczonych środowiskach bare metal, w tym w sprzętowych modułach bezpieczeństwa (HSM) i kartach inteligentnych, utrzymując kryptografię klasy bankowej wewnątrz fizycznych granic bezpieczeństwa.
 
 ## Projektowanie architektury kryptoagilnej
 
-Klasycznym trybem awarii migracji kryptograficznych jest wpisywanie na sztywno: założenia specyficzne dla algorytmu osadzone bezpośrednio w logice aplikacji, boleśnie odkrywane na nowo przy każdym przejściu. Trwałym celem na 2026 rok jest **kryptoagilność** — warstwa abstrakcji traktująca algorytmy jako wymienne moduły za stabilnym interfejsem, dzięki czemu kolejna migracja jest zmianą konfiguracji, a nie przepisywaniem całego majątku.
+Klasycznym trybem awarii migracji kryptograficznych jest wpisywanie na sztywno: założenia specyficzne dla algorytmu osadzone bezpośrednio w logice aplikacji, boleśnie odkrywane na nowo przy każdym przejściu. Trwałym celem na 2026 rok jest **kryptoagilność**: warstwa abstrakcji traktująca algorytmy jako wymienne moduły za stabilnym interfejsem, dzięki czemu kolejna migracja jest zmianą konfiguracji, a nie przepisywaniem całego majątku.
 
 Poniższa sekwencja pokazuje, jak kryptoagilna nakładka KyberLib koordynuje hybrydowy (klasyczny plus postkwantowy) handshake wymiany kluczy:
 
@@ -213,7 +213,7 @@ Koperta hybrydowa to detal istotny operacyjnie. Dopóki prymitywy postkwantowe n
 
 Bezpieczeństwo postkwantowe nie jest zapleczowym problemem szyfrowania; to kwestia nadzoru korporacyjnego z osobistą stawką. Kadra zarządzająca powinna ujmować migrację przez pryzmat odpowiedzialności powierniczej:
 
-- **Art. 5 DORA (zarządzanie i organizacja)** nakłada na zarząd osobistą odpowiedzialność za bezpieczeństwo ICT. Open source'owe, obserwowalne testy to bezpośredni dowód, o który pyta audyt odpowiedzialności osobistej — „wybraliśmy możliwą do inspekcji implementację FIPS 203 i oto jej przebiegi zgodności" jest odpowiedzią dającą się obronić; „nasz dostawca nas zapewnił" nie jest.
+- **Art. 5 DORA (zarządzanie i organizacja)** nakłada na zarząd osobistą odpowiedzialność za bezpieczeństwo ICT. Open source'owe, obserwowalne testy to bezpośredni dowód, o który pyta audyt odpowiedzialności osobistej: „wybraliśmy możliwą do inspekcji implementację FIPS 203 i oto jej przebiegi zgodności" jest odpowiedzią dającą się obronić; „nasz dostawca nas zapewnił" nie jest.
 - **Zarządzanie ryzykiem modeli (amerykański Fed SR 11-7 / brytyjska PRA SS1/23)** dotyczy architektur nakładek kryptograficznych w tym samym stopniu co modeli wyceny. Warstwy abstrakcji powinny przechodzić walidację MRM, łącznie z wydajnością w skrajnych scenariuszach zakłóceń.
 - **Kapitał na ryzyko operacyjne Basel III** premiuje wykazaną dojrzałość kontroli. Przetestowane hybrydowe handshake'i obniżają długoterminowy profil ryzyka operacyjnego instytucji, redukując premię kapitałową i uwalniając pojemność bilansu dla aktywnego zarządzania skarbem.
 
@@ -225,7 +225,7 @@ G-SIB-y prowadzą transakcyjne majątki obciążone systemami dziedzicznymi, wi�
 
 ### Banki transakcyjne i korporacyjne
 
-Poufność na szynach płatniczych to istota franczyzy. Ponieważ KyberLib kompiluje się do celów bare metal `no_std`, banki transakcyjne mogą wdrażać postkwantowe handshake'i bezpośrednio w brzegowym sprzęcie routingu płatności i zarządzania płynnością — a nie tylko w warstwie aplikacyjnej.
+Poufność na szynach płatniczych to istota franczyzy. Ponieważ KyberLib kompiluje się do celów bare metal `no_std`, banki transakcyjne mogą wdrażać postkwantowe handshake'i bezpośrednio w brzegowym sprzęcie routingu płatności i zarządzania płynnością: a nie tylko w warstwie aplikacyjnej.
 
 ### Banki regionalne i mniejsze
 

@@ -10,7 +10,7 @@ win: run ``main()`` against the real post-build tree (idempotent on
 a clean state) and let coverage credit the executed paths.
 
 The main() side-effects (rewriting ``public/<lang>/*``) are
-deterministic — re-running on an unchanged source produces byte-
+deterministic: re-running on an unchanged source produces byte-
 identical output. Concurrent runs are the only risk; this test
 should not run alongside the daily-publishing pipeline.
 """
@@ -29,7 +29,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not PUBLIC.is_dir() or not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built — run ./build.sh first",
+    reason="public/ not built: run ./build.sh first",
 )
 
 
@@ -37,7 +37,7 @@ SKIP_IF_NO_BUILD = pytest.mark.skipif(
 def test_build_translations_main_renders_all_active_locales(capsys):
     """Run main() against the real tree, then re-run postbuild so the
     inline-JSON-LD SHA-256 hashes in CSP are re-stamped on the
-    freshly-rewritten HTML — otherwise test_csp_strict (which runs
+    freshly-rewritten HTML: otherwise test_csp_strict (which runs
     later) sees the intermediate state and fails. Expects
     ``build_translations: N language(s) rendered, M page(s) total``
     on stdout."""
@@ -61,7 +61,7 @@ def test_build_translations_main_renders_all_active_locales(capsys):
 
 @SKIP_IF_NO_BUILD
 def test_build_translations_main_no_op_when_no_active_languages(monkeypatch, capsys):
-    """Pure-control-flow check — if no non-EN active locales are
+    """Pure-control-flow check, if no non-EN active locales are
     registered, main() reports and exits cleanly."""
     import _lang_registry as lr
     import build_translations
@@ -86,7 +86,7 @@ def test_render_translation_idempotent_for_an_existing_post():
     """Pick a post that's already on disk, run the renderer, confirm
     it produces a non-empty HTML string. The render path covers
     frontmatter parsing, markdown rendering, chrome translation,
-    EN-URL canonicalisation, related-cards rewriting — most of the
+    EN-URL canonicalisation, related-cards rewriting: most of the
     non-listing surface of the module."""
     import build_translations as bt
 
@@ -121,7 +121,7 @@ def test_fr_slug_routes_through_slug_registry():
 
     # 'about' is a static slug with a guaranteed FR mapping
     out = bt.fr_slug("about")
-    # Either translated or passed through — both indicate the lookup ran.
+    # Either translated or passed through: both indicate the lookup ran.
     assert isinstance(out, str) and len(out) > 0
 
 

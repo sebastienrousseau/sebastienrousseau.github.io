@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/th/2026-05-19-global-wholesale-payment
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "เรื่องราวการชำระเงินขายส่งในปี 2026 — การประสาน ISO 20022 การปรับปรุง RTGS การขยายชั่วโมงทำการ การเชื่อมโยงระบบ และเศรษฐศาสตร์ของสภาพคล่องข้ามพรมแดน"
+item_description: "เรื่องราวการชำระเงินขายส่งในปี 2026: การประสาน ISO 20022 การปรับปรุง RTGS การขยายชั่วโมงทำการ การเชื่อมโยงระบบ และเศรษฐศาสตร์ของสภาพคล่องข้ามพรมแดน"
 item_guid: "https://sebastienrousseau.com/th/2026-05-19-global-wholesale-payments-economics-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/th/2026-05-19-global-wholesale-payments-economics-2026/rss.xml"
 item_pub_date: "Tue, 19 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "เรื่องราวการชำระเงินขายส่งในปี 2026 — การประสาน ISO 20022 การปรับปรุง RTGS การขยายชั่วโมงทำการ การเชื่อมโยงระบบ และเศรษฐศาสตร์ของสภาพคล่องข้ามพรมแดน"
+twitter_description: "เรื่องราวการชำระเงินขายส่งในปี 2026: การประสาน ISO 20022 การปรับปรุง RTGS การขยายชั่วโมงทำการ การเชื่อมโยงระบบ และเศรษฐศาสตร์ของสภาพคล่องข้ามพรมแดน"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "โลโก้ของ Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -95,7 +95,7 @@ excerpt: "การชำระเงินขายส่งในปี 2026 �
 > - **ISO 20022 เป็นภาษากลางของการปรับปรุงการชำระเงินขายส่งแล้วในปัจจุบัน** BIS CPMI ระบุว่ามาตรฐานนี้แก้ไขปัญหาการรับส่งข้อความที่กระจัดกระจาย การตัดทอนข้อมูล การประมวลผลตรงทางที่อ่อนแอ และความฝืดในการปฏิบัติตามกฎเกณฑ์ ([BIS CPMI](https://www.bis.org/cpmi/publ/brief11.htm "อนาคตของการรับส่งข้อความทางการเงิน: การนำทางในการย้ายสู่ ISO 20022")).
 > - **แผนแม่บท G20 ยังคงล่าช้ากว่าเป้าหมาย** การปรับปรุงข้อมูลของ FSB (คณะกรรมการเสถียรภาพการเงิน) ในเดือนมีนาคม 2026 ระบุว่าความคืบหน้ามีอยู่จริง แต่เป้าหมายปี 2027 ยังไม่อยู่ในเส้นทางที่ถูกต้อง ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "การปฏิรูปการชำระเงินข้ามพรมแดน")).
 > - **ชั่วโมงทำการของ RTGS และการเข้าถึงเป็นเครื่องมือทางเศรษฐกิจ** FSB ตั้งข้อสังเกตว่ามากกว่าครึ่งหนึ่งของเขตอำนาจศาลได้ขยายชั่วโมง RTGS หรือกำลังวางแผนการขยาย ในขณะที่การเข้าถึงโดยตรงสำหรับผู้ให้บริการที่มิใช่ธนาคารกำลังเพิ่มขึ้นทั่วระบบการชำระเงิน ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "การปฏิรูปการชำระเงินข้ามพรมแดน")).
-> - **บริการ RTGS ที่ปรับปรุงใหม่ของ Bank of England ทำให้ความทนทานและการทำงานร่วมกันได้เป็นรูปธรรม** บริการที่ปรับปรุงใหม่ออกแบบมาเพื่อสนับสนุนเสถียรภาพทางการเงินและการคลังผ่านความทนทาน การเข้าถึง การทำงานร่วมกันได้ และฟังก์ชันการทำงาน ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่ — ประโยชน์สำคัญ")).
+> - **บริการ RTGS ที่ปรับปรุงใหม่ของ Bank of England ทำให้ความทนทานและการทำงานร่วมกันได้เป็นรูปธรรม** บริการที่ปรับปรุงใหม่ออกแบบมาเพื่อสนับสนุนเสถียรภาพทางการเงินและการคลังผ่านความทนทาน การเข้าถึง การทำงานร่วมกันได้ และฟังก์ชันการทำงาน ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่: ประโยชน์สำคัญ")).
 > - **การกระจัดกระจายคือความเสี่ยงระดับมหภาค** Atlantic Council เตือนว่าการกระจัดกระจายของระบบการชำระเงินสามารถเพิ่มต้นทุน ทำให้การชำระดุลล่าช้า ลดความโปร่งใส และทำให้การบูรณาการทางการเงินระดับโลกอ่อนแอลง ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "ระบบการชำระเงินระดับโลกกำลังกระจัดกระจาย")).
 > - **การทดลอง DLT เป็นการทดลองโครงสร้างพื้นฐานแล้วในปัจจุบัน มิใช่การละครคริปโต** งานที่เชื่อมโยงกับ BIS เช่น Project Agorá และการทดลองชำระดุลขายส่งของยุโรป กำลังทดสอบว่าเงินของธนาคารพาณิชย์และเงินของธนาคารกลางที่อยู่ในรูปโทเค็นสามารถปรับปรุงการชำระดุลข้ามพรมแดนมูลค่าสูงได้หรือไม่ ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "ระบบการชำระเงินระดับโลกกำลังกระจัดกระจาย")).
 > - **เศรษฐศาสตร์เป็นเรื่องของการปฏิบัติงาน** การชำระเงินข้ามพรมแดนล้มเหลวในเชิงเศรษฐกิจเมื่อข้อมูลที่หลากหลายสูญหาย เมื่อการตรวจสอบการปฏิบัติตามกฎเกณฑ์กลายเป็นงานด้วยมือ เมื่อสภาพคล่องถูกขังโดยเขตเวลา และเมื่อการสืบสวนต้องอาศัยการซ่อมแซมโดยมนุษย์
@@ -120,7 +120,7 @@ excerpt: "การชำระเงินขายส่งในปี 2026 �
 
 หน้าต่างการชำระดุลมีความสำคัญเพราะการชำระเงินขายส่งระดับโลกข้ามเขตเวลา สุนทรพจน์ของ Fabio Panetta ที่ BIS ในเดือนพฤษภาคม 2026 วางกรอบให้โครงสร้างพื้นฐานการชำระเงินของประเทศเป็นพิกัดของการปฏิรูป รวมถึงหน้าต่างการชำระดุลที่กว้างขึ้นและการนำ ISO 20022 ไปใช้อย่างเต็มที่ ([BIS](https://www.bis.org/cpmi/speeches/sp260505.pdf "เชื่อมโยงเพื่อสร้างเสถียรภาพ: การชำระเงินข้ามพรมแดนในโลกที่กำลังกระจัดกระจาย")).
 
-บริการ RTGS ที่ปรับปรุงใหม่ของ Bank of England มุ่งไปในทิศทางเดียวกัน โดยเน้นความทนทาน การเข้าถึงที่กว้างขึ้น การทำงานร่วมกันได้ และอินเทอร์เฟซการชำระดุลแบบประสานเวลาที่สามารถทำงานร่วมกับบัญชีแยกประเภทอื่นๆ และลดความเสี่ยงในการชำระดุลและต้นทุนสภาพคล่อง ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่ — ประโยชน์สำคัญ")).
+บริการ RTGS ที่ปรับปรุงใหม่ของ Bank of England มุ่งไปในทิศทางเดียวกัน โดยเน้นความทนทาน การเข้าถึงที่กว้างขึ้น การทำงานร่วมกันได้ และอินเทอร์เฟซการชำระดุลแบบประสานเวลาที่สามารถทำงานร่วมกับบัญชีแยกประเภทอื่นๆ และลดความเสี่ยงในการชำระดุลและต้นทุนสภาพคล่อง ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่: ประโยชน์สำคัญ")).
 
 ### 3. การเข้าถึงโดยผู้ที่มิใช่ธนาคารเปลี่ยนโครงสร้างการแข่งขัน
 
@@ -201,7 +201,7 @@ FSB ระบุว่ามีความคืบหน้าเกิดข�
 
 **บทบาทของการปรับปรุง RTGS คืออะไร?**
 
-การปรับปรุง RTGS ปรับปรุงความทนทาน การเข้าถึง การทำงานร่วมกันได้ และฟังก์ชันการชำระดุล Bank of England ยังเน้นอินเทอร์เฟซการชำระดุลแบบประสานเวลาและ ISO 20022 เป็นกลไกในการลดความเสี่ยงในการชำระดุลและต้นทุนสภาพคล่อง ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่ — ประโยชน์สำคัญ")).
+การปรับปรุง RTGS ปรับปรุงความทนทาน การเข้าถึง การทำงานร่วมกันได้ และฟังก์ชันการชำระดุล Bank of England ยังเน้นอินเทอร์เฟซการชำระดุลแบบประสานเวลาและ ISO 20022 เป็นกลไกในการลดความเสี่ยงในการชำระดุลและต้นทุนสภาพคล่อง ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่: ประโยชน์สำคัญ")).
 
 **Stablecoin กำลังแทนที่การชำระเงินขายส่งหรือไม่?**
 
@@ -212,5 +212,5 @@ FSB ระบุว่ามีความคืบหน้าเกิดข�
 - BIS CPMI, (2026). [อนาคตของการรับส่งข้อความทางการเงิน: การนำทางในการย้ายสู่ ISO 20022 ⧉](https://www.bis.org/cpmi/publ/brief11.htm "BIS CPMI Brief No 11").
 - FSB, (2026). [การปฏิรูปการชำระเงินข้ามพรมแดน ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "สุนทรพจน์หลักในการประชุม FSB Payments Summit").
 - BIS, (2026). [เชื่อมโยงเพื่อสร้างเสถียรภาพ: การชำระเงินข้ามพรมแดนในโลกที่กำลังกระจัดกระจาย ⧉](https://www.bis.org/cpmi/speeches/sp260505.pdf "สุนทรพจน์ของ Fabio Panetta").
-- Bank of England, (2026). [บริการ RTGS ที่ปรับปรุงใหม่ — ประโยชน์สำคัญ ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่").
+- Bank of England, (2026). [บริการ RTGS ที่ปรับปรุงใหม่: ประโยชน์สำคัญ ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "บริการ RTGS ที่ปรับปรุงใหม่").
 - Atlantic Council, (2026). [ระบบการชำระเงินระดับโลกกำลังกระจัดกระจาย ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "การกระจัดกระจายของระบบการชำระเงิน").

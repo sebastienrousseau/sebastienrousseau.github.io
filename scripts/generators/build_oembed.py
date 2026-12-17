@@ -2,13 +2,13 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Generate static oEmbed JSON per article — ``/oembed/<slug>.json``.
+"""Generate static oEmbed JSON per article: ``/oembed/<slug>.json``.
 
 oEmbed lets services like Notion, Discord, Slack, WordPress, Hugo and
 the Atlassian suite render a rich preview of a URL the user paste-
 shares. We emit it as a STATIC JSON file (build-time generation
 pattern from `~/Drop/editorial-overhaul-plan.md` §4 WS5) so the file
-is served by GitHub Pages with zero Cloudflare Worker invocations —
+is served by GitHub Pages with zero Cloudflare Worker invocations:
 oEmbed clients never reach the dynamic edge.
 
 Each article's `<head>` carries an oEmbed discovery link injected
@@ -46,7 +46,7 @@ _TITLE_FM_RE = re.compile(r'^title:\s*"?([^"\n]+?)"?\s*$', re.MULTILINE)
 _EXCERPT_FM_RE = re.compile(r'^excerpt:\s*"?([^"\n]+?)"?\s*$', re.MULTILINE)
 _BANNER_FM_RE = re.compile(r'^banner:\s*"?([^"\n]+?)"?\s*$', re.MULTILINE)
 
-# Default image when frontmatter has no banner — site brand image.
+# Default image when frontmatter has no banner: site brand image.
 _DEFAULT_THUMBNAIL = "https://cloudcdn.pro/clients/sebastienrousseau/v1/og/sebastienrousseau.png"
 _THUMBNAIL_W = 1200
 _THUMBNAIL_H = 630
@@ -73,7 +73,7 @@ def _post_meta(path: Path) -> tuple[str, str, str, str] | None:
 
 
 def _embed_html(title: str, slug: str, excerpt: str) -> str:
-    """The `html` payload — a single-line <blockquote> with the title,
+    """The `html` payload: a single-line <blockquote> with the title,
     excerpt, and a link to the canonical URL. The receiving service
     typically renders this as-is OR uses the metadata to lay out its
     own card; either way the snippet is self-contained."""
@@ -84,7 +84,7 @@ def _embed_html(title: str, slug: str, excerpt: str) -> str:
         f'<blockquote class="oembed-card">'
         f'<p><a href="{url}">{safe_title}</a></p>'
         + (f"<p>{safe_excerpt}</p>" if safe_excerpt else "")
-        + f"<p><cite>{_AUTHOR_NAME} — sebastienrousseau.com</cite></p>"
+        + f"<p><cite>{_AUTHOR_NAME} · sebastienrousseau.com</cite></p>"
         f"</blockquote>"
     )
     return snippet

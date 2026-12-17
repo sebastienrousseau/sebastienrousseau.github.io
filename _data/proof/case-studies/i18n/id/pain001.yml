@@ -1,5 +1,5 @@
-title: "pain001 — otomatisasi file pembayaran ISO 20022"
-banner_alt: "Lanskap kota dari udara saat senja — melambangkan otomatisasi file pembayaran terstruktur di bawah ISO 20022 lintas jaringan kliring global"
+title: "pain001: otomatisasi file pembayaran ISO 20022"
+banner_alt: "Lanskap kota dari udara saat senja: melambangkan otomatisasi file pembayaran terstruktur di bawah ISO 20022 lintas jaringan kliring global"
 sector: "Sumber terbuka · Treasury korporat · ISO 20022"
 role: "Penulis dan pengelola"
 status: "Produksi, dikelola aktif"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "Dikutip dalam white paper EPAA Quantum-Safe Payments (September 2025).
-  Sumber terbuka, diaudit sejak hari pertama — tanpa translator
+  Sumber terbuka, diaudit sejak hari pertama: tanpa translator
   proprietari antara ERP Anda dan jaringan kliring."
 
 problem: >
@@ -30,7 +30,7 @@ what_i_built: >
   Pustaka Python sumber terbuka yang menghasilkan pesan pain.001 ISO
   20022 (Customer Credit Transfer Initiation) tervalidasi dari CSV /
   SQLite / Parquet. Validasi XSD pre-flight, checksum IBAN / BIC,
-  masking PII, dan kesesuaian skema XSD penuh — semuanya di dalam alur
+  masking PII, dan kesesuaian skema XSD penuh: semuanya di dalam alur
   kerja Python yang menyatu dengan jalur ERP dan treasury yang ada.
 
 rigour:
@@ -41,7 +41,7 @@ rigour:
   - metric: "Validator yang dikirim"
     value: "Check-digit IBAN + checksum BIC + LEI (ISO 7064 Modulo 97-10)"
   - metric: "Lisensi"
-    value: "Apache-2.0 / MIT — bebas digunakan, di-fork, diaudit"
+    value: "Apache-2.0 / MIT: bebas digunakan, di-fork, diaudit"
 
 validation:
   - "Dikutip dalam white paper EPAA Quantum-Safe Payments (September 2025)"

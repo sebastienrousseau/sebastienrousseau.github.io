@@ -6,7 +6,7 @@
 Two invariants, both aimed at stopping visual-system drift at review
 time instead of after deploy:
 
-1. **Hex-literal freeze** — ``_layouts/*.html`` ``<style>`` blocks may
+1. **Hex-literal freeze**: ``_layouts/*.html`` ``<style>`` blocks may
    not gain NEW raw hex colour literals. Colours belong in the token
    definition blocks (custom-property declarations such as
    ``--link-color: light-dark(#004caf, #8cc0ff)``); rule bodies must
@@ -18,7 +18,7 @@ time instead of after deploy:
    did not have, or more occurrences of one it did (i.e. new drift),
    listing the offenders. Removing literals never fails the gate.
 
-2. **``<details>`` accordion contract** — every ``<details>`` element
+2. **``<details>`` accordion contract**: every ``<details>`` element
    in the built site (``public/``, the generator-emitted pages) must
    carry ``class="qa-item"`` so it inherits the accordion styling and
    JS behaviour, except the known legit non-accordion uses:
@@ -65,11 +65,11 @@ BASELINE_PATH = Path(__file__).parent / "golden" / "design_tokens_hex_baseline.j
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not PUBLIC.is_dir() or not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built — run ./build.sh first",
+    reason="public/ not built: run ./build.sh first",
 )
 
 # ---------------------------------------------------------------------------
-# Part 1 — hex literals in _layouts/*.html <style> blocks
+# Part 1: hex literals in _layouts/*.html <style> blocks
 # ---------------------------------------------------------------------------
 
 _STYLE_BLOCK_RE = re.compile(r"<style\b[^>]*>(.*?)</style>", re.IGNORECASE | re.DOTALL)
@@ -83,6 +83,16 @@ _HEX_RE = re.compile(r"#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3,4})(?![0-
 # with a custom property name (``--foo: … #hex …;``) or is the
 # ``initial-value`` inside a CSS ``@property --foo { … }`` registration.
 _TOKEN_DECL_RE = re.compile(r"^\s*(?:--[\w-]+|initial-value)\s*:")
+_CSS_COMMENT_RE = re.compile(r"/\*.*?\*/", re.DOTALL)
+
+
+def _blank_comments(css: str) -> str:
+    """Replace each CSS comment with spaces of the same length.
+
+    A hex value quoted in a comment is not a style, and a ``;`` inside a
+    comment must not end the declaration scan in ``_is_token_definition``.
+    Offsets are kept, so match positions still index the original text."""
+    return _CSS_COMMENT_RE.sub(lambda m: " " * len(m.group(0)), css)
 
 
 def _is_token_definition(css: str, match_start: int) -> bool:
@@ -99,7 +109,7 @@ def collect_hex_literals(layout: Path) -> dict[str, int]:
     counts: dict[str, int] = {}
     text = layout.read_text(encoding="utf-8")
     for block in _STYLE_BLOCK_RE.finditer(text):
-        css = block.group(1)
+        css = _blank_comments(block.group(1))
         for m in _HEX_RE.finditer(css):
             if _is_token_definition(css, m.start()):
                 continue
@@ -131,6 +141,21 @@ def _load_baseline() -> dict[str, dict[str, int]]:
     return json.loads(BASELINE_PATH.read_text(encoding="utf-8"))["layouts"]
 
 
+def test_comments_do_not_hide_or_add_literals(tmp_path: Path) -> None:
+    layout = tmp_path / "page.html"
+    layout.write_text(
+        "<style>:root{\n"
+        "  /* 7.4:1 against #f3f7fb; check in context. */\n"
+        "  --paper-card:#f3f7fb;\n"
+        "  --ink:#111;        /* AAA; note */\n"
+        "  --bg:#0b1118;\n"
+        "}\n"
+        ".x{color:#abcdef}</style>",
+        encoding="utf-8",
+    )
+    assert collect_hex_literals(layout) == {"#abcdef": 1}
+
+
 def test_no_new_hex_literals_in_layout_styles() -> None:
     """Fail when any _layouts/*.html <style> block gains a hex colour
     literal (value or extra occurrence) not in the frozen baseline."""
@@ -146,7 +171,7 @@ def test_no_new_hex_literals_in_layout_styles() -> None:
             allowed = frozen.get(hexval, 0)
             if n > allowed:
                 offenders.append(
-                    f"_layouts/{name}: {hexval} x{n} (baseline allows {allowed}) — "
+                    f"_layouts/{name}: {hexval} x{n} (baseline allows {allowed}), "
                     "define it as a --token or consume an existing var(--…)"
                 )
     assert not offenders, (
@@ -176,7 +201,7 @@ def test_hex_baseline_is_current_format() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Part 2 — <details> accordion contract on generator-emitted pages
+# Part 2: <details> accordion contract on generator-emitted pages
 # ---------------------------------------------------------------------------
 
 _DETAILS_TAG_RE = re.compile(r"<details\b[^>]*>", re.IGNORECASE)
@@ -238,4 +263,4 @@ if __name__ == "__main__":
     }
     BASELINE_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     total = sum(sum(c.values()) for c in snap.values())
-    print(f"wrote {BASELINE_PATH} — {len(snap)} layout file(s), {total} frozen hex literal(s)")
+    print(f"wrote {BASELINE_PATH}: {len(snap)} layout file(s), {total} frozen hex literal(s)")

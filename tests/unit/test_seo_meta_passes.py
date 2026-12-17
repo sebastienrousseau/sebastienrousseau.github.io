@@ -332,11 +332,11 @@ def test_inject_kpi_metrics_fills_entity_escaped_span(monkeypatch):
 
 
 def test_inject_kpi_metrics_fills_minified_unquoted_attributes(monkeypatch):
-    # Regression: the ssg release CI pins emits the homepage minified —
+    # Regression: the ssg release CI pins emits the homepage minified,
     # attribute quotes stripped. The old `class="kpi-cell-value"` pattern
     # (and the `'data-kpi="'` guard) both missed that form, so the live
     # "By the numbers" rail stayed frozen on 37.1M / 663 / 84 while
-    # /about/ and /projects/ — emitted unminified — showed fetched figures.
+    # /about/ and /projects/, emitted unminified, showed fetched figures.
     monkeypatch.setattr(seo, "_kpi_cache", {"downloads_total": "42.1M", "github_stars": "672"})
     html = (
         "<div class=kpi-cell>"
@@ -363,7 +363,7 @@ def test_inject_kpi_metrics_is_quoting_and_order_agnostic(monkeypatch):
 
 
 def test_inject_kpi_metrics_requires_the_kpi_class(monkeypatch):
-    # `data-kpi` alone is not the contract — the cell must also carry
+    # `data-kpi` alone is not the contract: the cell must also carry
     # `kpi-cell-value`, and a tag merely *starting* with "span" is not a span.
     monkeypatch.setattr(seo, "_kpi_cache", {"github_stars": "672"})
     for html in (
@@ -415,7 +415,7 @@ def test_canonicalise_internal_links_preserves_fragment_and_query():
 
 def test_canonicalise_internal_links_leaves_everything_else_alone():
     for html in (
-        # External host — not ours to canonicalise.
+        # External host, not ours to canonicalise.
         '<a href="https://example.com/a/index.html">e</a>',
         # Not an href/action attribute.
         '<img src="/assets/index.html" />',
@@ -490,7 +490,7 @@ def test_inject_kpi_metrics_fills_inline_prose_span(monkeypatch):
 def test_about_prose_article_count_is_not_hand_maintained():
     """The count in /about/ prose must come from metrics.json, in every locale.
 
-    A bare number here goes stale on the next publish — it had drifted 32
+    A bare number here goes stale on the next publish: it had drifted 32
     articles behind (73 in prose, 105 in the rail directly above) before this
     was caught. Asserting on the source rather than the built page means a
     hand-edit is rejected at unit-test time, not noticed months later.
@@ -532,7 +532,7 @@ def test_robots_sitemap_lines_derive_from_disk(tmp_path):
 
     (tmp_path / "fr").mkdir()
     (tmp_path / "sitemap.xml").write_text("<urlset/>")
-    # Root legitimately empty — nothing published inside the 48 h window.
+    # Root legitimately empty: nothing published inside the 48 h window.
     (tmp_path / "news-sitemap.xml").write_text("<urlset></urlset>")
     (tmp_path / "fr" / "news-sitemap.xml").write_text("<urlset><url/></urlset>")
 
@@ -559,7 +559,7 @@ def test_robots_does_not_filter_on_emptiness(tmp_path):
     """Regression: an empty root news sitemap is the *correct* state.
 
     Filtering on `<url>` presence drops the compliant root (nothing published
-    in 48 h) while keeping locale sitemaps that carry months of entries — the
+    in 48 h) while keeping locale sitemaps that carry months of entries: the
     exact inversion of what is wanted. See #433.
     """
     from postbuild_lib import output

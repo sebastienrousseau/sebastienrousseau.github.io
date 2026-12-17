@@ -6,7 +6,7 @@
 automate_tags rewrites the `tags:` line across every post in every locale.
 translate_frontmatter rewrites translated titles and descriptions in place.
 Both edit source files the whole site is generated from, so a wrong rewrite
-does not fail a build — it silently changes what the site says.
+does not fail a build: it silently changes what the site says.
 
 The LLM call in translate_frontmatter is stubbed. What is worth testing is
 either side of it: which locales are judged to need work (a field that still
@@ -25,7 +25,7 @@ import pytest
 import translate_frontmatter as tf
 
 # ---------------------------------------------------------------------------
-# automate_tags — front matter parsing
+# automate_tags: front matter parsing
 # ---------------------------------------------------------------------------
 
 
@@ -69,7 +69,7 @@ def test_extract_frontmatter_keeps_colons_in_the_value(tmp_path: Path) -> None:
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — cleaning
+# automate_tags: cleaning
 # ---------------------------------------------------------------------------
 
 
@@ -134,7 +134,7 @@ def test_optimise_english_still_canonicalises_the_declared_tags(tmp_path: Path) 
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — translation lookup
+# automate_tags: translation lookup
 # ---------------------------------------------------------------------------
 
 
@@ -165,7 +165,7 @@ def test_translate_tag_falls_back_for_an_unknown_tag() -> None:
 
 
 # ---------------------------------------------------------------------------
-# translate_frontmatter — field read/write
+# translate_frontmatter: field read/write
 # ---------------------------------------------------------------------------
 
 
@@ -221,7 +221,7 @@ def test_replace_field_is_a_no_op_when_the_field_is_absent() -> None:
 
 
 # ---------------------------------------------------------------------------
-# translate_frontmatter — which locales need work
+# translate_frontmatter, which locales need work
 # ---------------------------------------------------------------------------
 
 
@@ -278,7 +278,7 @@ def test_locales_needing_skips_a_locale_with_no_file(
 def test_locales_needing_ignores_a_field_the_locale_does_not_declare(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """A field absent from the locale file is not 'untranslated' — it is absent."""
+    """A field absent from the locale file is not 'untranslated': it is absent."""
     fr = _locale_file(tmp_path, "fr", 'unrelated: "x"\n')
     monkeypatch.setattr(tf, "_find_locale_file", lambda slug, lang: fr)
     needing, _ = tf._locales_needing("slug", {tf.FIELDS[0]: "English value"}, ["fr"])
@@ -286,7 +286,7 @@ def test_locales_needing_ignores_a_field_the_locale_does_not_declare(
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — writing the tags line back
+# automate_tags: writing the tags line back
 # ---------------------------------------------------------------------------
 
 
@@ -343,7 +343,7 @@ def test_update_tags_returns_false_without_tags_or_title(tmp_path: Path) -> None
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — translation catalogue
+# automate_tags: translation catalogue
 # ---------------------------------------------------------------------------
 
 
@@ -375,7 +375,7 @@ def test_load_translations_degrades_on_malformed_json(
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — post discovery
+# automate_tags: post discovery
 # ---------------------------------------------------------------------------
 
 
@@ -411,7 +411,7 @@ def test_declared_tags_splits_and_strips() -> None:
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — the English pass and locale propagation
+# automate_tags: the English pass and locale propagation
 # ---------------------------------------------------------------------------
 
 
@@ -460,7 +460,7 @@ def test_process_single_post_counts_english_plus_locales(
 
 
 # ---------------------------------------------------------------------------
-# automate_tags — the tags index page
+# automate_tags: the tags index page
 # ---------------------------------------------------------------------------
 
 
@@ -482,7 +482,7 @@ def test_optimise_tags_page_sets_the_canonical_title(
 
 
 # ---------------------------------------------------------------------------
-# translate_frontmatter — the translator call and its retry policy.
+# translate_frontmatter: the translator call and its retry policy.
 #
 # `claude -p` is stubbed at the subprocess boundary; nothing is executed.
 # What these cover is the failure policy: a translation that cannot be
@@ -514,7 +514,7 @@ def test_invoke_translator_strips_a_markdown_fence(monkeypatch: pytest.MonkeyPat
 
 
 def test_invoke_translator_raises_on_an_empty_reply(monkeypatch: pytest.MonkeyPatch) -> None:
-    """Empty is not an empty translation — it is a failed call, and the
+    """Empty is not an empty translation: it is a failed call, and the
     retry loop above needs to see the difference."""
     monkeypatch.setattr(tf.subprocess, "run", lambda *a, **k: _Proc("", "boom"))
     with pytest.raises(ValueError, match="Empty response"):
@@ -586,7 +586,7 @@ def test_translate_batch_gives_up_after_three_attempts_without_raising(
 def test_translate_batch_retries_every_expected_failure(
     monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str], exc: Exception
 ) -> None:
-    """A missing binary, a timeout and an empty reply are all retryable —
+    """A missing binary, a timeout and an empty reply are all retryable:
     none of them may escape as a traceback mid-run."""
 
     def boom(_prompt):
@@ -613,7 +613,7 @@ def test_translate_batch_lets_an_unexpected_error_traceback(
 
 
 # ---------------------------------------------------------------------------
-# translate_frontmatter — writing the translated fields back
+# translate_frontmatter: writing the translated fields back
 # ---------------------------------------------------------------------------
 
 
@@ -621,7 +621,7 @@ def _fm_file(tmp_path: Path, body: str) -> Path:
     """A bare front-matter fragment for the apply-path tests.
 
     Named distinctly from _locale_file above, which builds a locale-directory
-    post for the _locales_needing tests — shadowing it silently broke three
+    post for the _locales_needing tests: shadowing it silently broke three
     of those.
     """
     p = tmp_path / "post.md"

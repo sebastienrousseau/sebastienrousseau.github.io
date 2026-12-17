@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee a Aiki: Watanni Tara na Close Match, Bulk File da Alhakin da Ba a Sanya Masa Farashi Ba
 
-**Tantance payee ya daina zama samfuri ranar da ya zama wajibi.** Tun 9 ga Oktoba 2025, kowane mai bayar da sabis na biyan kuɗi a ƙasashe membobi na yankin Euro dole ne ya bayar da Verification of Payee kan credit transfer, kyauta, ƙarƙashin Regulation (EU) 2024/886. Dubawar kanta ba ta da wahala: kwatanta suna da sunan da ke kan asusu sannan a amsa. Abin da ya yi wahala shi ne duk abin da ke kewaye da ita — kasafin amsa na daƙiƙa biyar, amsa ta tsakiya wadda ba eh ba ce kuma ba a'a ba, fayilolin kamfanoni da dole a wargaza su kafin a duba su, da iyakar alhakin da ka'idar da rulebook ɗin tsarin suka ƙi zana.
+**Tantance payee ya daina zama samfuri ranar da ya zama wajibi.** Tun 9 ga Oktoba 2025, kowane mai bayar da sabis na biyan kuɗi a ƙasashe membobi na yankin Euro dole ne ya bayar da Verification of Payee kan credit transfer, kyauta, ƙarƙashin Regulation (EU) 2024/886. Dubawar kanta ba ta da wahala: kwatanta suna da sunan da ke kan asusu sannan a amsa. Abin da ya yi wahala shi ne duk abin da ke kewaye da ita: kasafin amsa na daƙiƙa biyar, amsa ta tsakiya wadda ba eh ba ce kuma ba a'a ba, fayilolin kamfanoni da dole a wargaza su kafin a duba su, da iyakar alhakin da ka'idar da rulebook ɗin tsarin suka ƙi zana.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Aikin yau da kullum ne, ba fasali ba.</strong> Article 5c na Regulation (EU) 2024/886 yana buƙatar sabis ɗin kyauta, kuma yana shafar dukkan SEPA credit transfer da ke cikin iyaka, ba na gaggawa kaɗai ba. Babu wani matakin biya da za a sayar.</li>
   <li><strong>Amsar tsakiya ita ce mai wuya.</strong> Match da No Match masu sauƙi ne a aikace. "Close match" yana jibga wa payer nauyin yanke hukunci, kuma ƙirar wannan allo guda ɗaya ce ke ƙayyade ko kulawar tana aiki ko an horar da mutane su yi watsi da ita.</li>
-  <li><strong>Bulk file sun karya samfurin.</strong> Fayil ɗin kamfani ba biya guda ɗaya ba ne. Dole a wargaza shi zuwa buƙatu ɗaiɗaiku, a amsa kowanne cikin iyakar daƙiƙa biyar na tsarin, shi ya sa ka'idar ta ba wa waɗanda ba mabukata ba opt-out — kuma shi ya sa wannan opt-out ɗin yanzu shi ne ainihin wurin kulawa.</li>
+  <li><strong>Bulk file sun karya samfurin.</strong> Fayil ɗin kamfani ba biya guda ɗaya ba ne. Dole a wargaza shi zuwa buƙatu ɗaiɗaiku, a amsa kowanne cikin iyakar daƙiƙa biyar na tsarin, shi ya sa ka'idar ta ba wa waɗanda ba mabukata ba opt-out: kuma shi ya sa wannan opt-out ɗin yanzu shi ne ainihin wurin kulawa.</li>
   <li><strong>Alhaki ya sauya wuri ba tare da an sake kimanta farashinsa ba.</strong> Rulebook yana bayyana amsoshi, ba sakamako ba. Banki da ya yi gargaɗi, da payer da ya ci gaba, yanzu suna gardama kan iyakar da ba kwangila ba ka'ida ta faɗa a fili.</li>
 </ul>
 <p class="post-lead-related"><strong>Ƙarin karatu:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentic Payments a Banki: Yarda, Alhaki, da Sabuwar Payment UX</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Bankin Multi-Rail a 2026</a>.</p>
@@ -118,26 +118,26 @@ Abubuwa uku na wannan wajibi sun fi sauran muhimmanci.
 
 **Bai tsaya kan biyan kuɗi na gaggawa ba.** Ko da yake kayan aikin ya iso cikin Instant Payments Regulation, wajibin tantancewa yana manne da credit transfer da ke cikin iyaka gaba ɗaya, har da SEPA credit transfer na yau da kullum. Cibiyoyin da suka iyakance shirinsu ga SCT Inst kaɗai sun tarar da faɗin haɗin kai ya fi wanda suka tsara girma.
 
-**Yana da lokaci a ƙuƙe.** Tsarin European Payments Council ya sanya rufi na daƙiƙa biyar ga PSP mai buƙata don samun amsa, tare da manufa mai sauri sosai a aikin yau da kullum. Wannan adadi ba manufar matakin sabis ba ce da banki ke tattaunawa a ciki. Sharaɗin tsari ne, kuma duk abin da ke sama da shi — UX ɗin fara biya, timeout na tashoshi, manufar sake gwadawa, sarrafa fayil — dole ne ya shiga cikinsa.
+**Yana da lokaci a ƙuƙe.** Tsarin European Payments Council ya sanya rufi na daƙiƙa biyar ga PSP mai buƙata don samun amsa, tare da manufa mai sauri sosai a aikin yau da kullum. Wannan adadi ba manufar matakin sabis ba ce da banki ke tattaunawa a ciki. Sharaɗin tsari ne, kuma duk abin da ke sama da shi (UX ɗin fara biya, timeout na tashoshi, manufar sake gwadawa, sarrafa fayil) dole ne ya shiga cikinsa.
 
 Sakamakon na tsari ne. Tantancewa ta zama aikin gama-gari mai kasafin jinkiri kayyadadde kuma mara layin kuɗin shiga. Kuɗin gudanar da asusun biyan kuɗi ne.
 
 ## Abin da Tsarin Ke Buƙata a Zahiri
 
-Tsarin EPC yana bayyana musayar saƙo kuma, mafi muhimmanci, ƙamus ɗin amsar. PSP mai buƙata yana tambaya; PSP mai amsa — wanda ke riƙe da asusun da ke bayan IBAN — yana amsawa da rarrabuwa maimakon da cikakken sunan mai asusun.
+Tsarin EPC yana bayyana musayar saƙo kuma, mafi muhimmanci, ƙamus ɗin amsar. PSP mai buƙata yana tambaya; PSP mai amsa, wanda ke riƙe da asusun da ke bayan IBAN, yana amsawa da rarrabuwa maimakon da cikakken sunan mai asusun.
 
 ### Tebur 1: Nau'ikan amsa da abin da kowanne ke wajabtawa
 
 | Amsa | Ma'anarta | Abin da payer ke gani | Abin da PSP dole ne ya iya shaidawa |
 | ---- | ---- | ---- | ---- |
 | **Match** | Sunan da aka bayar ya yi daidai da sunan da ke kan asusu | A ci gaba ba tare da cikas ba | Cewa an yi dubawar kuma an ajiye amsar |
-| **Close match** | Sunayen sun yi kusanci amma ba daidai ba — gajarta, sunan kasuwanci, sassan da aka musanya | Gargaɗi, kuma a ƙirar tsarin sunan da ake riƙe da shi da gaske, domin payer ya yanke hukunci | Ainihin rubutun da aka nuna, lokacin, da zaɓin da payer ya yi bayan haka |
+| **Close match** | Sunayen sun yi kusanci amma ba daidai ba: gajarta, sunan kasuwanci, sassan da aka musanya | Gargaɗi, kuma a ƙirar tsarin sunan da ake riƙe da shi da gaske, domin payer ya yanke hukunci | Ainihin rubutun da aka nuna, lokacin, da zaɓin da payer ya yi bayan haka |
 | **No match** | Sunan bai yi daidai da asusun ba | Gargaɗi bayyananne kafin izini | Abin da ke cikin gargaɗin da kuma override, idan an yi |
 | **Verification not possible** | Babu amsa cikin taga, ko ɓangaren mai amsa ba zai iya biyan buƙatar ba | Bayani mara nuna gefe cewa ba a iya kammala dubawar ba | Dalilin gazawar, da cewa an sanar da payer |
 
-Layi na huɗu shi ne wanda yawancin shirye-shirye suka ƙera da rashin isasshen kulawa. Timeout ba kuskuren ciki ba ne da za a haɗiye. Sakamakon tsari ne mai buƙatar bayyanawa, kuma zai faru — a lokutan matsala a wajen PSP mai amsa, lalacewar RVM, ko sauyin hanyar sadarwa kusa da rufin.
+Layi na huɗu shi ne wanda yawancin shirye-shirye suka ƙera da rashin isasshen kulawa. Timeout ba kuskuren ciki ba ne da za a haɗiye. Sakamakon tsari ne mai buƙatar bayyanawa, kuma zai faru: a lokutan matsala a wajen PSP mai amsa, lalacewar RVM, ko sauyin hanyar sadarwa kusa da rufin.
 
-Ana sarrafa haɗin kai ta **Routing and/or Verification Mechanisms**. PSP na iya haɗuwa da abokan huldarsa ta RVM maimakon gina isa na ɓangarorin biyu zuwa kowace cibiya a SEPA, kuma RVM dole ne su kammala tsarin cancantar EPC. Wannan ita ce shawarar gine-gine daidai — madadin kuwa taru ne da ba za a iya ginawa ba — amma tana shigar da wani ɓangare na uku mai tattaru cikin hanyar bayar da izini ta sabis na biyan kuɗi mai ƙa'ida. Wannan ya cancanci zama a cikin rijistar bayanai ta DORA da kuma a bincike-bincikin haɗarin tattaruwa, ba a fayil ɗin masu bayarwa kawai ba.
+Ana sarrafa haɗin kai ta **Routing and/or Verification Mechanisms**. PSP na iya haɗuwa da abokan huldarsa ta RVM maimakon gina isa na ɓangarorin biyu zuwa kowace cibiya a SEPA, kuma RVM dole ne su kammala tsarin cancantar EPC. Wannan ita ce shawarar gine-gine daidai, madadin kuwa taru ne da ba za a iya ginawa ba, amma tana shigar da wani ɓangare na uku mai tattaru cikin hanyar bayar da izini ta sabis na biyan kuɗi mai ƙa'ida. Wannan ya cancanci zama a cikin rijistar bayanai ta DORA da kuma a bincike-bincikin haɗarin tattaruwa, ba a fayil ɗin masu bayarwa kawai ba.
 
 ## Close Match Shi Ne Duk Matsalar
 
@@ -153,19 +153,19 @@ Alƙawura biyu na ƙira suna canza sakamakon sosai.
 
 **Sanya override ya zama na ganganci kuma an ajiye shi.** Shawarar payer bayan gargaɗi ita ce kayan aiki mafi muhimmanci da hulɗar ke samarwa. Ita ce ke ƙayyade wanda zai ɗauki asara. Ya kamata ta zama aiki bayyananne, wanda aka ajiye tare da ainihin rubutun da aka nuna, ba sakamako a ɓoye na danna maɓalli iri ɗaya kamar kullum ba.
 
-**Sannan a auna abin da ke da muhimmanci da gaske.** Ba adadin gargaɗin da aka tayar ba, sai dai kaso da aka yi wa override — kuma daga cikinsu, nawa ne aka yi jayayya a kai daga baya. Yawan override kan biyan kuɗi na gaskiya yana nufin daidaitawar ta yi tsauri. Yawan jayayya cikin override yana nufin ba a karanta gargaɗin.
+**Sannan a auna abin da ke da muhimmanci da gaske.** Ba adadin gargaɗin da aka tayar ba, sai dai kaso da aka yi wa override: kuma daga cikinsu, nawa ne aka yi jayayya a kai daga baya. Yawan override kan biyan kuɗi na gaskiya yana nufin daidaitawar ta yi tsauri. Yawan jayayya cikin override yana nufin ba a karanta gargaɗin.
 
 ## Bulk File Sun Karya Samfurin, Kuma Opt-Out Ya Zama Kulawar
 
 Biyan kuɗi guda ɗaya na dillanci bai taɓa zama matsalar ba. Fayilolin biyan kuɗi na kamfanoni ne suka zama.
 
-Abokin ciniki na kamfani yana gabatar da fayil ɗin biyan kuɗi — yawanci `pain.001` — mai ɗauke da ɗaruruwa ko dubban credit transfer. Tantancewa ba ta aiki kan fayiloli. Tana aiki kan payee. Saboda haka dole ne banki ya wargaza fayil ɗin, ya tayar da buƙata kowane layi, sannan ya tattara amsoshi, kowanne ƙarƙashin rufin daƙiƙa biyar ɗin, kafin a saki fayil ɗin. Bayanan da tsarin ya bayar kan bulk provision suna nan ne saboda wannan bai bayyana daga rubutun ka'idar ba.
+Abokin ciniki na kamfani yana gabatar da fayil ɗin biyan kuɗi: yawanci `pain.001`: mai ɗauke da ɗaruruwa ko dubban credit transfer. Tantancewa ba ta aiki kan fayiloli. Tana aiki kan payee. Saboda haka dole ne banki ya wargaza fayil ɗin, ya tayar da buƙata kowane layi, sannan ya tattara amsoshi, kowanne ƙarƙashin rufin daƙiƙa biyar ɗin, kafin a saki fayil ɗin. Bayanan da tsarin ya bayar kan bulk provision suna nan ne saboda wannan bai bayyana daga rubutun ka'idar ba.
 
 Ka'idar ta hango matsin. Masu amfani da sabis na biyan kuɗi waɗanda ba mabukata ba za su iya yin opt-out daga karɓar sabis ɗin tantancewa sa'ad da suke gabatar da umarnin biya da yawa a matsayin fakiti guda, kuma za su iya sake shiga. Wannan tanadi guda ɗaya yanzu yana ɗauke da kaso mai yawa fiye da kima na nauyin aiki, kuma ya cancanci a bi da shi a matsayin kulawa maimakon sauƙi.
 
 Sakamako biyu sun biyo baya ga ƙungiyoyin banki na kamfanoni.
 
-Opt-out **shawarar haɗari ce da aka yanke sau ɗaya sannan aka gada ta dubban lokuta**. Ma'ajin da ya yi watsi da tantancewa don gabatarwar bulk ya cire kulawar zamba daga kowane biya a kowane fayil na gaba har sai an sake duba shawarar. Ya kamata ta ɗauki jadawalin bita irin na sauya wakilci, tare da mamallaki mai suna, ranar ƙarewa, da sake tabbatarwa lokaci-lokaci — ba akwatin dubawa da aka cika a lokacin shiga sannan ba a sake ganinsa ba.
+Opt-out **shawarar haɗari ce da aka yanke sau ɗaya sannan aka gada ta dubban lokuta**. Ma'ajin da ya yi watsi da tantancewa don gabatarwar bulk ya cire kulawar zamba daga kowane biya a kowane fayil na gaba har sai an sake duba shawarar. Ya kamata ta ɗauki jadawalin bita irin na sauya wakilci, tare da mamallaki mai suna, ranar ƙarewa, da sake tabbatarwa lokaci-lokaci: ba akwatin dubawa da aka cika a lokacin shiga sannan ba a sake ganinsa ba.
 
 **Amsar da ta fi kyau tana sama da rafin.** Tantancewa a lokacin gabatar da fayil wuri ne mara daidai a rayuwar hanya: an ƙara mai karɓa cikin ERP ko tsarin baitulmali makonni kafin haka, kuma nan ne lambar asusun da aka musanya ke yin barnarta. Gudanar da tantancewa a lokacin shigar da mai karɓa da kuma kan kowane sauyi na bayanan banki daga baya yana motsa kulawar zuwa lokacin sauyin, yana cire matsin jinkiri gaba ɗaya daga gudanar da biya, kuma yana samar da ƙarancin dubawa mai yawa kan shawara mai daraja sosai. Bankunan da ke bayar da tantancewa a matakin mai karɓa a matsayin sabis na dindindin ga abokan cinikin kamfanoni suna warware matsalar ta gaske; bankunan da ke tantancewa a lokacin gabatarwa kawai suna warware wa'adi.
 
@@ -175,7 +175,7 @@ Tsarin yana bayyana amsoshi. Bai bayyana sakamako ba. Wannan gibi shi ne inda ga
 
 Yi la'akari da jerin abubuwan da yanzu suka zama na yau da kullum. Banki ya tayar da gargaɗin close match. Payer ya ci gaba. Kuɗin sun je wurin ɗan zamba. Banki ya cika wajibinsa daidai kuma yana iya shaidawa. Payer ya ce gargaɗin yana da shubuha kuma ba a gaya masa ainihin abin da ba daidai ba ne.
 
-Matsayin biyu suna da kariya, wannan ita ce matsalar. Ka'idar tana wajabta sabis ɗin kuma, inda PSP ya gaza bayarwa, tana la'akari da sakamako kan asarar da ta biyo baya. Ba ta warware matsalar inda sabis ɗin ya yi aiki, aka nuna gargaɗin, kuma mutum ya yanke hukunci mara kyau ba. Aiwatarwar ƙasa-ƙasa, hukuncin ombudsman da — bayan lokaci — hukunce-hukuncen kotu za su warware shi ba daidai ba a tsakanin Ƙasashe Membobi.
+Matsayin biyu suna da kariya, wannan ita ce matsalar. Ka'idar tana wajabta sabis ɗin kuma, inda PSP ya gaza bayarwa, tana la'akari da sakamako kan asarar da ta biyo baya. Ba ta warware matsalar inda sabis ɗin ya yi aiki, aka nuna gargaɗin, kuma mutum ya yanke hukunci mara kyau ba. Aiwatarwar ƙasa-ƙasa, hukuncin ombudsman da, bayan lokaci, hukunce-hukuncen kotu za su warware shi ba daidai ba a tsakanin Ƙasashe Membobi.
 
 Abubuwa uku sun biyo baya ga cibiyoyin da suka gwammace su tsara wannan sakamako maimakon su karɓe shi.
 
@@ -196,7 +196,7 @@ Ga cibiyoyin da suka riga suka fara aiki, aikin yanzu ƙarfafawa ne maimakon isa
 5. **Sake tabbatar da kowane bulk opt-out.** Sanya masa ranar ƙarewa. Naɗa mamallaki. Sanya sabuntawa ta zama shawara maimakon rashin shawara.
 6. **Yi shiri don rukunin da ba na Euro ba.** Masu bayarwa a wajen yankin Euro suna shiga cikin iyaka kan jadawali na gaba wanda ya kai 2027. Cibiyoyin da ke aiki a ɓangarorin biyu ya kamata su gina iko guda ɗaya, ba biyu ba.
 
-Ka'idar ta cire zaɓi kan ko za a tantance. Abin da ya rage gaba ɗaya tambaya ce ta yadda za a yi shi da kyau — kuma bambanci tsakanin aiwatarwar da ke rage zamba da wadda kawai ke gamsar da mai bincike yana bayyana a wurare uku: allon close match, rijistar bulk opt-out, da tarihin shaida da ke bayan override.
+Ka'idar ta cire zaɓi kan ko za a tantance. Abin da ya rage gaba ɗaya tambaya ce ta yadda za a yi shi da kyau: kuma bambanci tsakanin aiwatarwar da ke rage zamba da wadda kawai ke gamsar da mai bincike yana bayyana a wurare uku: allon close match, rijistar bulk opt-out, da tarihin shaida da ke bayan override.
 
 ## Tambayoyin da Ake Yawan Yi
 
@@ -204,7 +204,7 @@ Ka'idar ta cire zaɓi kan ko za a tantance. Abin da ya rage gaba ɗaya tambaya c
 A'a. Ko da yake an gabatar da buƙatar ta Instant Payments Regulation, wajibin tantancewa yana manne da credit transfer da ke cikin iyaka gaba ɗaya, har da SEPA credit transfer na yau da kullum, ba SCT Inst kaɗai ba. Shirye-shiryen da suka iyakance kansu ga biyan kuɗi na gaggawa sun raina faɗin haɗin kai.
 
 **Shin banki zai iya caji kan Verification of Payee?**  
-Ba ga payer kan sabis ɗin da Article 5c ke buƙata ba — ka'idar tana buƙatar shi kyauta. Sabis na kusa da ke wuce wajibin, kamar tantance masu karɓa a lokacin shiga ko kan sauyin bayanan banki ga abokan cinikin kamfanoni, suna wajen wannan iyaka kuma nan ne tayin kasuwanci ke wanzuwa bisa doka.
+Ba ga payer kan sabis ɗin da Article 5c ke buƙata ba: ka'idar tana buƙatar shi kyauta. Sabis na kusa da ke wuce wajibin, kamar tantance masu karɓa a lokacin shiga ko kan sauyin bayanan banki ga abokan cinikin kamfanoni, suna wajen wannan iyaka kuma nan ne tayin kasuwanci ke wanzuwa bisa doka.
 
 **Me zai faru idan cibiyar mai amsa ba ta amsa cikin lokaci ba?**  
 Tsarin ya sanya iyaka na daƙiƙa biyar ga PSP mai buƙata don samun amsa. Timeout yana haifar da sakamakon "verification not possible", wanda sakamako ne bayyananne da dole a gaya wa payer, ba kuskuren ciki da za a danne ba. Kowace cibiya dole ne ta yanke shawara, kowace tasha, ko wannan sakamako yana toshewa, yana gargaɗi, ko yana ci gaba.
@@ -221,6 +221,6 @@ Ba kai tsaye ba, kuma ba a ko'ina iri ɗaya ba. Ka'idar tana wajabta sabis ɗin;
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Ana samunsa a: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Ana samunsa a: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Ana samunsa a: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Ana samunsa a: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Ana samunsa a: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Ana samunsa a: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Ana samunsa a: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

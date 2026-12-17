@@ -16,10 +16,10 @@ keywords: "Gemma, Google, IA open source, LLM, pesi aperti, fine-tuning"
 >
 > **Punti chiave**
 >
-> - **Pesi aperti** — modelli scaricabili per ricerca e deployment.
-> - **Dimensioni efficienti** — 2B e 7B parametri, adatti a inferenza on-device.
-> - **Licenza permissiva** — uso commerciale consentito con clausole responsibility.
-> - **Caso d'uso bancario** — fine-tuning locale per compliance senza esportare dati verso fornitori cloud.
+> - **Pesi aperti**: modelli scaricabili per ricerca e deployment.
+> - **Dimensioni efficienti**: 2B e 7B parametri, adatti a inferenza on-device.
+> - **Licenza permissiva**: uso commerciale consentito con clausole responsibility.
+> - **Caso d'uso bancario**: fine-tuning locale per compliance senza esportare dati verso fornitori cloud.
 
 ---
 

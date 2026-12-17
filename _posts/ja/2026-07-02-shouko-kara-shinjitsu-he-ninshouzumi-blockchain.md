@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "認証済みの監査バックボーンへと結晶化する抽象的な分散型台帳の格子——ホールセール・バンキングのための、事業体ベースの遡及的監査から、継続的で暗号的に検証可能なブロックチェーン保証への移行を可視化"
+banner_alt: "認証済みの監査バックボーンへと結晶化する抽象的な分散型台帳の格子：ホールセール・バンキングのための、事業体ベースの遡及的監査から、継続的で暗号的に検証可能なブロックチェーン保証への移行を可視化"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "証拠から真実へ：認証済みブロックチェーンと銀行信頼"
 short_name: "sebastienrousseau"
-subtitle: "なぜ認証可能な台帳保証が——不変性だけでなく——2026年の機関的信頼を定義するのか：ガバナンス、コンセンサスの完全性、暗号、スマートコントラクト、可観測性をDORA、ISO/IEC TC 307、CPMI-IOSCO PFMIに照らして採点する。"
+subtitle: "なぜ認証可能な台帳保証が（不変性だけでなく）2026年の機関的信頼を定義するのか：ガバナンス、コンセンサスの完全性、暗号、スマートコントラクト、可観測性をDORA、ISO/IEC TC 307、CPMI-IOSCO PFMIに照らして採点する。"
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "証拠から真実へ：なぜ認証済みブロックチェーンが銀行信頼の次の時代を定義するのか"
@@ -156,7 +156,7 @@ ISO/IEC専門委員会TC 307は、分散型台帳技術のための標準化さ�
 | **ISO/IEC TC 307の進展** | ISO/TR技術報告書から正式な認証スキームへの移行 | 分散型台帳エンジンを認証する最初の標準化された枠組みを確立 | **ISO/IEC JTC 1 / SC 44**（分散型台帳技術） |
 | **Agoráプロジェクトのプロトタイプ段階** | 40以上の参加商業銀行；トークン化預金の統合台帳テスト | クロスボーダー清算をメッセージング（SWIFT）からアトミックなトークン化決済へ移行 | **国際決済銀行（BIS）イノベーション・ハブ** |
 | **DORA第30条の第三者監査** | ノードプロバイダーとインフラホストの100%がセキュリティ基準に照らして監査済み | 「シャドウ・バリデータノード」を排除；完全なサプライチェーンの透明性を義務化 | **欧州監督当局（ESA）** |
-| **ISO/IEC 42001（AIガバナンス）** | AIモデルと訓練ログをチェーン上で暗号的に不変化 | ブロックチェーンを機械学習の不変な証拠レジスタ（「監査バックボーン」）として活用 | **ISO/IEC 42001:2023**（情報技術 — 人工知能） |
+| **ISO/IEC 42001（AIガバナンス）** | AIモデルと訓練ログをチェーン上で暗号的に不変化 | ブロックチェーンを機械学習の不変な証拠レジスタ（「監査バックボーン」）として活用 | **ISO/IEC 42001:2023**（情報技術：人工知能） |
 | **Basel III自己資本充実度** | 文書化された複雑性削減に基づくオペレーショナルリスク資本バッファの削減 | 標準化されたオペレーショナルリスクの枠組みが、検証済みの台帳レジリエンスを直接に評価 | **バーゼル銀行監督委員会（BCBS）** |
 
 ## 05. AIの「監査バックボーン」：決定論的インフラ上の確率的知能
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1：Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2：Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3：Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4：Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -230,8 +230,8 @@ DORA第5条の下、銀行の取締役会は技術的レジリエンスについ
 
 * バーゼル銀行監督委員会（BCBS）, 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. バーゼル：国際決済銀行. 入手先：[https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures および Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. バーゼル：国際決済銀行. 入手先：[https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* 欧州銀行監督機構（EBA）, 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. パリ：EBA. 入手先：[https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* 欧州銀行監督機構（EBA）, 2019. *EBA/GL/2019/02：Guidelines on outsourcing arrangements*. パリ：EBA. 入手先：[https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * 欧州議会および欧州連合理事会, 2022. *金融セクターのデジタル・オペレーショナル・レジリエンスに関する規則（EU）2022/2554（DORA）*. ブリュッセル：欧州連合官報. 入手先：[https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. ジュネーブ：国際標準化機構. 入手先：[https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* 専門委員会 ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. ジュネーブ：国際標準化機構. 入手先：[https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023（Information technology）Artificial intelligence：Management system*. ジュネーブ：国際標準化機構. 入手先：[https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* 専門委員会 ISO/IEC 307, 2020. *ISO/IEC 22739:2020（Blockchain and distributed ledger technologies）Vocabulary*. ジュネーブ：国際標準化機構. 入手先：[https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. ゲイザースバーグ：U.S. Department of Commerce. 入手先：[https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

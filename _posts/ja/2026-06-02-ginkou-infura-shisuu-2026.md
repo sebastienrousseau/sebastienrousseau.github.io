@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Miguel Sousa による空撮構図 — 相互に噛み合うシステム群を示唆する写真。2026 年銀行インフラ指数(Banking Infrastructure Index)を取締役会向けダッシュボードとして眺める視覚的レジスターとして選定"
+banner_alt: "Miguel Sousa による空撮構図：相互に噛み合うシステム群を示唆する写真。2026 年銀行インフラ指数(Banking Infrastructure Index)を取締役会向けダッシュボードとして眺める視覚的レジスターとして選定"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "銀行インフラ指数 2026:AI・量子・クラウド・ホールセール決済"
 short_name: "sebastienrousseau"
-subtitle: "銀行はインフラ準備度の年次指数を必要とします — 自律性、量子安全セキュリティ、クラウド・レジリエンス、決済モダナイゼーション、そして計測可能な経済性を一つの運営モデルに統合するための指針です。"
+subtitle: "銀行はインフラ準備度の年次指数を必要とします：自律性、量子安全セキュリティ、クラウド・レジリエンス、決済モダナイゼーション、そして計測可能な経済性を一つの運営モデルに統合するための指針です。"
 tags: "銀行インフラ, エージェント型AI, 量子暗号, クラウドネイティブバンキング, ホールセール決済, DORA, ISO 20022, トークン化預金, ポスト量子暗号, AI, プラットフォームエンジニアリング, ソブリンクラウド, 国境を越えた決済, ステーブルコイン"
 theme-color: "0, 83, 191"
 title: "2026 年銀行インフラ指数:エージェント型 AI、量子安全セキュリティ、クラウドネイティブ・レジリエンス、ホールセール決済の準備度計測"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="記事の要約">
-  <p class="post-lead-tldr"><strong>本稿の主題。</strong> Stanford AI Index 型のフレームワークを用い、2026 年に一体として動く 4 つのインフラ領域 — エージェント型 AI、ポスト量子暗号、クラウドネイティブ・レジリエンス、ホールセール決済 — の銀行準備度を計測します。あわせて、このフレームワークを運営能力へと転換する取締役会レベルの 5 つの指標を提示します。</p>
+  <p class="post-lead-tldr"><strong>本稿の主題。</strong> Stanford AI Index 型のフレームワークを用い、2026 年に一体として動く 4 つのインフラ領域（エージェント型 AI、ポスト量子暗号、クラウドネイティブ・レジリエンス、ホールセール決済）の銀行準備度を計測します。あわせて、このフレームワークを運営能力へと転換する取締役会レベルの 5 つの指標を提示します。</p>
   <p class="post-lead-takeaways"><strong>想定読者。</strong> 銀行 CTO、エンジニアリング責任者、最高リスク・レジリエンス責任者(CRRO)、決済責任者、暗号エンジニアリング責任者、テクノロジー監督を担う取締役、そして彼らを監督する規制当局(PRA、ECB、FCA、OCC)。</p>
 </aside>
 <!-- lead-end -->
@@ -202,7 +202,7 @@ AI Index からの最重要の教訓は、ケイパビリティと信頼性は�
 
 **指数はどの程度の頻度で更新すべきですか?**
 
-戦略比較は年次、変化の早い指標 — とくに AI 展開、クラウド集中度、決済データ準備度 — については四半期ごとに内部更新を行います。
+戦略比較は年次、変化の早い指標（とくに AI 展開、クラウド集中度、決済データ準備度）については四半期ごとに内部更新を行います。
 
 ## 参考文献
 

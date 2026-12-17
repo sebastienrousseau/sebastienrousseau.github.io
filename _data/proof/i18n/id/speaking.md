@@ -149,7 +149,7 @@ faq:
   - q: Apakah Anda menyesuaikan ceramah dengan institusi kami?
     a: Ya. Setiap pidato utama disusun ulang untuk arsitektur, regulator, dan peta jalan Anda. Kita bicara lebih dulu, dan Anda melihat alur ceramahnya sebelum hari pelaksanaan.
   - q: Apakah Anda netral terhadap vendor, atau ini penawaran produk?
-    a: Netral. Saya tidak menjual platform dan tidak naik panggung untuk mengangkat vendor tertentu. Kalau saya menyebut sebuah perkakas, itu karena ia cocok di sana — dan bila itu buatan saya, saya katakan.
+    a: Netral. Saya tidak menjual platform dan tidak naik panggung untuk mengangkat vendor tertentu. Kalau saya menyebut sebuah perkakas, itu karena ia cocok di sana, dan bila itu buatan saya, saya katakan.
   - q: Bisakah Anda tampil di bawah perjanjian kerahasiaan atau membahas topik sensitif?
     a: Bisa. Saya nyaman bekerja di bawah perjanjian kerahasiaan dan dapat menjelaskan hal-hal yang bersifat rahasia. Beri tahu saya apa yang tidak boleh keluar dari ruangan.
   - q: Apakah Anda bepergian, dan berapa lama pemberitahuan yang dibutuhkan?

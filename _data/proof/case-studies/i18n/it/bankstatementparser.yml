@@ -1,5 +1,5 @@
-title: "BankStatementParser — intelligenza unificata delle transazioni per il tesoreria"
-banner_alt: "Ufficio finanziario moderno di notte — a simboleggiare l'intelligenza unificata delle transazioni attraverso i formati di rendiconto bancario CAMT, MT940, OFX e CSV"
+title: "BankStatementParser: intelligenza unificata delle transazioni per il tesoreria"
+banner_alt: "Ufficio finanziario moderno di notte: a simboleggiare l'intelligenza unificata delle transazioni attraverso i formati di rendiconto bancario CAMT, MT940, OFX e CSV"
 sector: "Open source · Tesoreria aziendale · Aggregazione dei dati di rischio"
 role: "Autore e manutentore"
 status: "In produzione, attivamente mantenuto"
@@ -17,7 +17,7 @@ outcome_highlights:
 pull_quote: >
   «Parser CAMT / MT940 / PAIN convalidati a schema, fallback OCR per i
   PDF scansionati, mappatura deterministica dei campi, evidenze di audit
-  conformi a SR 11-7 — ogni passaggio di trasformazione è registrato e
+  conformi a SR 11-7: ogni passaggio di trasformazione è registrato e
   riproducibile.»
 
 problem: >
@@ -41,7 +41,7 @@ rigour:
   - metric: "Obiettivo di normalizzazione"
     value: "Singolo schema unificato di record di transazione"
   - metric: "Pista di audit"
-    value: "Provenienza per campo — formato sorgente e versione del parser registrati per ogni riga"
+    value: "Provenienza per campo: formato sorgente e versione del parser registrati per ogni riga"
   - metric: "Licenza"
     value: "Apache-2.0 / MIT"
 

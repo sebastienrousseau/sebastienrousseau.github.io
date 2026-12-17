@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Il regime ora è specificato, non abbozzato.** Il Commission Delegated Regulation (EU) 2025/1190, pubblicato nella Gazzetta ufficiale il 18 giugno 2025, integra l'Articolo 26 di DORA con norme tecniche di regolamentazione che coprono perimetro, metodologia, risultati, impiego di fornitori di test interni e cooperazione fra autorità di vigilanza, incluso il riconoscimento reciproco fra Stati membri.
 > - **TIBER-EU è il substrato.** Il regime poggia sul quadro europeo per il red teaming etico basato sull'intelligence sulle minacce, quindi le istituzioni con esperienza TIBER non partono da zero, ma la partecipazione a TIBER era volontaria e questo obbligo non lo è.
 > - **Tre anni sono il pavimento, non il piano.** Le entità designate testano almeno ogni tre anni le funzioni critiche, e un'autorità competente può alzare o abbassare quella frequenza in base al profilo di rischio dell'entità.
-> - **Il test è solo metà del prodotto.** Un TLPT genera evidenze per la vigilanza. Gli artefatti — motivazione del perimetro, intelligence sulle minacce, narrativa d'attacco, remediation e nuovo test — sono l'output che conta, e vanno costruiti durante l'esercizio invece che assemblati dopo.
+> - **Il test è solo metà del prodotto.** Un TLPT genera evidenze per la vigilanza. Gli artefatti (motivazione del perimetro, intelligence sulle minacce, narrativa d'attacco, remediation e nuovo test) sono l'output che conta, e vanno costruiti durante l'esercizio invece che assemblati dopo.
 
 ## Cosa cambia davvero quando un test diventa un TLPT
 
@@ -191,7 +191,7 @@ Tre impegni fanno la differenza fra un esercizio che produce evidenze e uno che 
 ## Il playbook operativo
 
 1. **Stabilite se vi aspettate la designazione, e pianificate come se fosse certa.** Il tempo di approvvigionamento è abbastanza lungo da rendere costosa l'attesa della notifica formale.
-2. **Mettete l'approvvigionamento dei fornitori di test su un piano triennale, non su un calendario di progetto.** Qualificate un panel rispetto alle condizioni dell'Articolo 27 — accreditamento o adesione a un codice, relazione di assurance, copertura assicurativa — ben prima che serva una finestra.
+2. **Mettete l'approvvigionamento dei fornitori di test su un piano triennale, non su un calendario di progetto.** Qualificate un panel rispetto alle condizioni dell'Articolo 27 (accreditamento o adesione a un codice, relazione di assurance, copertura assicurativa) ben prima che serva una finestra.
 3. **Contrattualizzate l'intelligence sulle minacce esterna come accordo permanente.** È richiesta in ogni ciclo a prescindere da chi esegue il test, quindi non è un costo variabile.
 4. **Sistemate le clausole con le terze parti in questo trimestre.** Diritto di test, obblighi di partecipazione, allocazione del rischio di incidente. È l'elemento con il tempo di attraversamento più lungo fra quelli elencati qui, e non è un compito di ingegneria.
 5. **Alzate la fedeltà della telemetria di rilevamento prima del primo esercizio.** Il dossier di evidenze vale quanto ciò che è stato registrato mentre il red team operava.

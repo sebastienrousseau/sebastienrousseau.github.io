@@ -162,9 +162,9 @@ LibMake, `--edition` ve `--rustversion` için herhangi bir dizeyi kabul eder ve 
 
 ## Kaynaklar
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
 [00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust kütüphane iskeleti üreticisi"

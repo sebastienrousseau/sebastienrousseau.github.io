@@ -262,12 +262,12 @@ Mengisi `DepGraph` dan menyambungkan flag `--incremental`. Rebuild inkremental a
 
 ## Referensi
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — penulis-ulang HTML streaming") ⧉. [Penulis-ulang HTML streaming zero-copy yang diusulkan untuk menggantikan manipulasi string yang rapuh pada fase 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — Rekomendasi WCAG 2.2") ⧉. [Kriteria sukses Level AA yang ditegakkan oleh gerbang aksesibilitas saat kompilasi.]
-- [Uni Eropa, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [Pasal-pasal manajemen risiko dan ketahanan TIK yang dipetakan oleh postur keamanan.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — spesifikasi v1.0") ⧉. [Kerangka provenans build yang ditargetkan untuk atestasi Level 3 yang dapat diverifikasi pada 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — mesin Jinja2 minimal untuk Rust") ⧉. [Mesin ringan-dependensi yang menggantikan Tera dan memangkas pohon transitif.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — spesifikasi SBOM v1.5") ⧉. [Format SBOM yang dikeluarkan pada setiap build untuk audit rantai pasokan.]
-- [Uni Eropa, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [Kewajiban aksesibilitas yang dirancang untuk dipenuhi oleh gerbang WCAG saat build.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: penulis-ulang HTML streaming") ⧉. [Penulis-ulang HTML streaming zero-copy yang diusulkan untuk menggantikan manipulasi string yang rapuh pada fase 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: Rekomendasi WCAG 2.2") ⧉. [Kriteria sukses Level AA yang ditegakkan oleh gerbang aksesibilitas saat kompilasi.]
+- [Uni Eropa, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [Pasal-pasal manajemen risiko dan ketahanan TIK yang dipetakan oleh postur keamanan.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: spesifikasi v1.0") ⧉. [Kerangka provenans build yang ditargetkan untuk atestasi Level 3 yang dapat diverifikasi pada 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: mesin Jinja2 minimal untuk Rust") ⧉. [Mesin ringan-dependensi yang menggantikan Tera dan memangkas pohon transitif.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: spesifikasi SBOM v1.5") ⧉. [Format SBOM yang dikeluarkan pada setiap build untuk audit rantai pasokan.]
+- [Uni Eropa, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [Kewajiban aksesibilitas yang dirancang untuk dipenuhi oleh gerbang WCAG saat build.]
 
 *Terakhir ditinjau Juli 2026. Analisis asli berdasarkan inspeksi basis kode `static-site-generator` pada v0.0.41; sumber dikutip, bukan direproduksi. Nomor versi dan status fitur bergerak cepat, verifikasi terhadap repositori sebelum penerbitan ulang. Dilisensikan di bawah CC-BY-4.0.*

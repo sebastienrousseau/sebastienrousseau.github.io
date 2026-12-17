@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "programmeerbare liquiditeit 2026, treasury-orkestratie, AI-treasury, getokeniseerde deposito's, real-time liquiditeit, stablecoins treasury, multi-rail betalingen, virtuele rekeningen, transaction banking, onderpandsmobiliteit"
 language: "nl"
-excerpt: "Programmeerbare liquiditeit verbindt in 2026 AI-prognose, getokeniseerde deposito's, real-time rails, virtuele rekeningen, stablecoins en TMS tot één orkestratielaag voor werkkapitaal. De strategische vraag voor banken is ontwerpdiscipline: welke data, rails, controles, aansprakelijkheden en klantworkflows horen samen — en hoe lever je het bewijs aan klanten en toezichthouders."
+excerpt: "Programmeerbare liquiditeit verbindt in 2026 AI-prognose, getokeniseerde deposito's, real-time rails, virtuele rekeningen, stablecoins en TMS tot één orkestratielaag voor werkkapitaal. De strategische vraag voor banken is ontwerpdiscipline: welke data, rails, controles, aansprakelijkheden en klantworkflows horen samen, en hoe lever je het bewijs aan klanten en toezichthouders."
 last_reviewed: "2026-05-25"
 layout: "report"
 locale: "nl_NL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-t
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "De blauwdruk voor programmeerbare liquiditeit in 2026 — AI-prognose, real-time treasury, multi-rail geldverkeer, getokeniseerde deposito's, stablecoins, virtuele rekeningen en onderpandsmobiliteit."
+item_description: "De blauwdruk voor programmeerbare liquiditeit in 2026: AI-prognose, real-time treasury, multi-rail geldverkeer, getokeniseerde deposito's, stablecoins, virtuele rekeningen en onderpandsmobiliteit."
 item_guid: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_pub_date: "Mon, 25 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "De blauwdruk voor programmeerbare liquiditeit in 2026 — AI-prognose, real-time treasury, multi-rail geldverkeer, getokeniseerde deposito's, stablecoins, virtuele rekeningen en onderpandsmobiliteit."
+twitter_description: "De blauwdruk voor programmeerbare liquiditeit in 2026: AI-prognose, real-time treasury, multi-rail geldverkeer, getokeniseerde deposito's, stablecoins, virtuele rekeningen en onderpandsmobiliteit."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Programmeerbare liquiditeit verbindt in 2026 AI-prognose, getokeniseerde deposito's, real-time betaalrails, virtuele rekeningen, stablecoins en treasury management systems (TMS) tot één orkestratielaag voor het werkkapitaal van bedrijven. De strategische vraag voor banken is verschoven van "welk product lanceren we" naar "welke architectuur orkestreren we" — beleid, product, data, railkeuze, risicocontroles en bewijs samen in één bedrijfsmodel dat toezichthouders kunnen auditen en CFO's kunnen gebruiken. De bank die elke treasury-workflow kan routeren, besturen, beprijzen, onderbouwen en uitleggen, presteert beter dan de bank die slechts een extra tool adopteert.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Programmeerbare liquiditeit verbindt in 2026 AI-prognose, getokeniseerde deposito's, real-time betaalrails, virtuele rekeningen, stablecoins en treasury management systems (TMS) tot één orkestratielaag voor het werkkapitaal van bedrijven. De strategische vraag voor banken is verschoven van "welk product lanceren we" naar "welke architectuur orkestreren we": beleid, product, data, railkeuze, risicocontroles en bewijs samen in één bedrijfsmodel dat toezichthouders kunnen auditen en CFO's kunnen gebruiken. De bank die elke treasury-workflow kan routeren, besturen, beprijzen, onderbouwen en uitleggen, presteert beter dan de bank die slechts een extra tool adopteert.</p>
 <p class="post-lead-heading"><strong>Kernpunten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Treasury-orkestratie is strategisch, geen productnieuws.</strong> De 2026-rapporten van Standard Chartered, J.P. Morgan en Oliver Wyman convergeren naar één beeld van het bedrijfsmodel.</li>
   <li><strong>Het ontwerpprincipe is continue liquiditeit.</strong> Inactieve saldi, afwikkelingsvertragingen, FX-float en end-of-day-cycli vormen de wrijving die de orkestratielaag moet wegnemen.</li>
-  <li><strong>Het controlemodel moet real-time zijn.</strong> Beslissingen over liquiditeit, fraude, compliance en operationeel risico moeten op workflowsnelheid plaatsvinden — niet retrospectief tegen batchbestanden.</li>
+  <li><strong>Het controlemodel moet real-time zijn.</strong> Beslissingen over liquiditeit, fraude, compliance en operationeel risico moeten op workflowsnelheid plaatsvinden: niet retrospectief tegen batchbestanden.</li>
   <li><strong>Datakwaliteit wordt een commercieel voordeel.</strong> Gestructureerde ISO 20022-data, transactiecontext, identiteitssignalen en auditlogs vormen het substraat waarvoor bedrijven een premie betalen.</li>
-  <li><strong>Fragmentatie is de vijand.</strong> Geïsoleerde pilots per rail / token / AI-use-case bouwen het operationele risico voor het volgende decennium — alleen orkestratie met meetbare economics wint.</li>
+  <li><strong>Fragmentatie is de vijand.</strong> Geïsoleerde pilots per rail / token / AI-use-case bouwen het operationele risico voor het volgende decennium: alleen orkestratie met meetbare economics wint.</li>
 </ul>
 </aside>
 <!-- lead-end -->

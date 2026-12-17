@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for scripts/topic_link.py — the internal topic-cluster linker."""
+"""Tests for scripts/topic_link.py: the internal topic-cluster linker."""
 
 from __future__ import annotations
 
@@ -42,7 +42,7 @@ def test_split_segments_protects_headings():
 
 def test_split_segments_protects_reference_link_definitions():
     # Reference-link definitions only get protected when they sit at the
-    # start of a line — that's the markdown spec (whitespace-prefixed is OK
+    # start of a line: that's the markdown spec (whitespace-prefixed is OK
     # though). The linker should leave them alone since the URL part is not
     # something we want to rewrite.
     body = "Plain text.\n[01]: https://example.com\nMore plain text.\n"
@@ -108,7 +108,7 @@ I am the canonical CRYSTALS-Kyber post.
 """,
         encoding="utf-8",
     )
-    # The post IS the canonical for CRYSTALS-Kyber — the linker must
+    # The post IS the canonical for CRYSTALS-Kyber: the linker must
     # not self-link.
     tl.process_post(p)
     text = p.read_text()

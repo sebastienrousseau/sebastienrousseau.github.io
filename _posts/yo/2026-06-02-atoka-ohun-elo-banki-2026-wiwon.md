@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àpèjúwe òkè-òfurufú ìtumọ̀-ìròyìn látọwọ́ Miguel Sousa tó ń fi àwọn ètò onírúurú tó ń tipa ara wọn hàn — ìfojúsùn fún òye ojú-pẹpẹ tó ga jùlọ ti Atọ́ka Ohun Èlò Báńkì 2026"
+banner_alt: "Àpèjúwe òkè-òfurufú ìtumọ̀-ìròyìn látọwọ́ Miguel Sousa tó ń fi àwọn ètò onírúurú tó ń tipa ara wọn hàn: ìfojúsùn fún òye ojú-pẹpẹ tó ga jùlọ ti Atọ́ka Ohun Èlò Báńkì 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Ohun èlò báńkì ní 2026 ti dé ojú àkókò tó nílò atọ́ka, kì í ṣe àkójọ àṣà mìíràn. Àpẹẹrẹ àwòkọ́ṣe Stanford AI Index fún wíwọn ìmúrasílẹ̀ báńkì kọjá AI aládàádúró, ààbò ọba-aláṣẹ-quantum, ìfaradà orígínal-àwọsánmà, àti ìsanwó olówó-ńlá — wíwọn gẹ́gẹ́ bí ètò ìṣiṣẹ́ kan."
+excerpt: "Ohun èlò báńkì ní 2026 ti dé ojú àkókò tó nílò atọ́ka, kì í ṣe àkójọ àṣà mìíràn. Àpẹẹrẹ àwòkọ́ṣe Stanford AI Index fún wíwọn ìmúrasílẹ̀ báńkì kọjá AI aládàádúró, ààbò ọba-aláṣẹ-quantum, ìfaradà orígínal-àwọsánmà, àti ìsanwó olówó-ńlá: wíwọn gẹ́gẹ́ bí ètò ìṣiṣẹ́ kan."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-  <p class="post-lead-tldr"><strong>Ohun tí àpilẹ̀kọ yìí jẹ́ nípa:</strong> Àpẹẹrẹ àwòkọ́ṣe Stanford AI Index fún wíwọn ìmúrasílẹ̀ báńkì kọjá àwọn agbègbè ohun èlò mẹ́rin tó ń lọ papọ̀ ní 2026 — AI aládàádúró, cryptography lẹ́yìn-quantum, ìfaradà orígínal-àwọsánmà, àti ìsanwó olówó-ńlá — àti àwọn ìwọ̀n márùn-ún ti ipele igbimọ tó ń sọ àpẹẹrẹ náà di agbára ìṣiṣẹ́.</p>
+  <p class="post-lead-tldr"><strong>Ohun tí àpilẹ̀kọ yìí jẹ́ nípa:</strong> Àpẹẹrẹ àwòkọ́ṣe Stanford AI Index fún wíwọn ìmúrasílẹ̀ báńkì kọjá àwọn agbègbè ohun èlò mẹ́rin tó ń lọ papọ̀ ní 2026 (AI aládàádúró, cryptography lẹ́yìn-quantum, ìfaradà orígínal-àwọsánmà, àti ìsanwó olówó-ńlá) àti àwọn ìwọ̀n márùn-ún ti ipele igbimọ tó ń sọ àpẹẹrẹ náà di agbára ìṣiṣẹ́.</p>
   <p class="post-lead-takeaways"><strong>Ẹni tó yẹ kí ó kà á:</strong> Àwọn CTO báńkì, Olórí Onímọ̀-ẹ̀rọ, Olórí Ewu àti Ìfaradà, Olórí Ìsanwó, Olórí Onímọ̀-ẹ̀rọ Cryptography, àwọn olùdarí igbimọ tó ń bójútó ẹ̀rọ-ìmọ̀, àti àwọn alámójútó (PRA, ECB, FCA, OCC) tó ń bójútó wọn.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Ohun èlò báńkì ní 2026 ti dé ojú àkókò tó nílò atọ́ka, kì í �
 >
 ---
 
-![Pẹpẹ-àfihàn ipele igbimọ ti Atọ́ka Ohun Èlò Báńkì 2026 tó ń fi àwọn agbègbè ìmúrasílẹ̀ mẹ́rin hàn — AI aládàádúró, cryptography lẹ́yìn-quantum, ìfaradà orígínal-àwọsánmà, àti ìsanwó olówó-ńlá — tí a wọ̀n lẹ́gbẹ́ ara wọn lòdì sí ètò ìṣiṣẹ́ kan ṣoṣo](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Pẹpẹ-àfihàn ipele igbimọ ti Atọ́ka Ohun Èlò Báńkì 2026 tó ń fi àwọn agbègbè ìmúrasílẹ̀ mẹ́rin hàn (AI aládàádúró, cryptography lẹ́yìn-quantum, ìfaradà orígínal-àwọsánmà, àti ìsanwó olówó-ńlá) tí a wọ̀n lẹ́gbẹ́ ara wọn lòdì sí ètò ìṣiṣẹ́ kan ṣoṣo](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Ìdí Tí 2026 Fi Jẹ́ Ọdún Tó Atọ́ka Yìí Fi Ṣe Pàtàkì
 

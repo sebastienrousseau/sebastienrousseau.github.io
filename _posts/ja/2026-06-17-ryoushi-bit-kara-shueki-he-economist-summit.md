@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "ロンドンで開催された Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットのステージビュー — 量子技術が物理学研究からエンタープライズ対応ワークフローへ移行することを象徴"
+banner_alt: "ロンドンで開催された Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットのステージビュー：量子技術が物理学研究からエンタープライズ対応ワークフローへ移行することを象徴"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットからの取締役会向け要点 — 13 億ドルの資金調達の急増、ノーリグレットなハイブリッドスタック、ポスト量子暗号への移行の緊急性、量子センシングの商業化、そして待機は自滅的なミスであるとする HSBC の指針を整理します。"
+description: "Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットからの取締役会向け要点：13 億ドルの資金調達の急増、ノーリグレットなハイブリッドスタック、ポスト量子暗号への移行の緊急性、量子センシングの商業化、そして待機は自滅的なミスであるとする HSBC の指針を整理します。"
 format-detection: "telephone=no"
 hreflang: "ja"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットからの取締役会向け要点 — 13 億ドルの資金調達の急増、ノーリグレットなハイブリッドスタック、ポスト量子暗号への移行の緊急性、量子センシングの商業化、そして待機は自滅的なミスであるとする HSBC の指針を整理します。"
+item_description: "Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットからの取締役会向け要点：13 億ドルの資金調達の急増、ノーリグレットなハイブリッドスタック、ポスト量子暗号への移行の緊急性、量子センシングの商業化、そして待機は自滅的なミスであるとする HSBC の指針を整理します。"
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットからの取締役会向け要点 — 13 億ドルの資金調達の急増、ノーリグレットなハイブリッドスタック、ポスト量子暗号への移行の緊急性、量子センシングの商業化、そして待機は自滅的なミスであるとする HSBC の指針を整理します。"
+twitter_description: "Economist Impact 第 5 回年次 Commercialising Quantum Global 2026 サミットからの取締役会向け要点：13 億ドルの資金調達の急増、ノーリグレットなハイブリッドスタック、ポスト量子暗号への移行の緊急性、量子センシングの商業化、そして待機は自滅的なミスであるとする HSBC の指針を整理します。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "セバスチャン・ルソーのロゴ"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr Intallura は、金融機関の間で一般的な「様子見」アプロー�
 
 - **近未来型 ROI は現実です。**実証検証において、HSBC は本番稼働中のモデルを上回り、量子業務を事業の他部門と接続し、最大級の顧客との関係深化に量子を活用し、**HSBC Innovation Banking** へ重要な新規ビジネスを呼び込みました。
 - **量子は急峻な採用曲線です。**高度に規制された組織内で能力を構築し、戦略を策定し、資金を確保し、実験サイクルを回すことは決して短期の取り組みではありません。プロセスは本技術向けに体系的に検証・適応されなければなりません。
-- **量子はエコシステムです。**単独で到達できるプレイヤーは存在しません。HSBC が実行したすべての研究論文、PoC、パイロットは、量子プロバイダーとの緊密な協働の下で行われました — そして場合によっては、学界、規制当局、政府にまで協働が及びます。
+- **量子はエコシステムです。**単独で到達できるプレイヤーは存在しません。HSBC が実行したすべての研究論文、PoC、パイロットは、量子プロバイダーとの緊密な協働の下で行われました：そして場合によっては、学界、規制当局、政府にまで協働が及びます。
 
 **締めくくりの取締役会指針:***「耐故障性の初日に必要となる能力は、今構築している能力です」*
 
@@ -228,7 +228,7 @@ Commercialising Quantum Global 2026 サミットの知見を即時のビジネ�
 ## 07. よくある質問
 
 **「harvest now, decrypt later」(SNDL) とは何ですか。なぜ本日重要なのですか。**
-SNDL とは、暗号学的に意義のある量子コンピュータが利用可能となり次第復号する意図を持ち、本日暗号化データを傍受・保存する慣行です。長期保存される機微データセット — 知的財産、顧客記録、政府通信 — はすでに標的となっています。NIST ML-KEM への移行は、取締役会が先送りできない受託者決定です。
+SNDL とは、暗号学的に意義のある量子コンピュータが利用可能となり次第復号する意図を持ち、本日暗号化データを傍受・保存する慣行です。長期保存される機微データセット（知的財産、顧客記録、政府通信）はすでに標的となっています。NIST ML-KEM への移行は、取締役会が先送りできない受託者決定です。
 
 **なぜコンピューティングではなく量子センシングが最初の商業の波なのですか。**
 量子センサーは、量子コンピューティングが必要とする耐故障ハードウェアを要さず、サブ原子精度で物理定数を測定します。量子時計、重力計、慣性センサーは、GPS 非依存ナビゲーション、超安定型電力網、深宇宙通信向けにすでにパイロット展開段階にあります。

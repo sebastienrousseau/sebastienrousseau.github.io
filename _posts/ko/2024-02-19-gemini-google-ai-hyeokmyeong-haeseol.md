@@ -29,13 +29,13 @@ OpenAI의 GPT-4와 같이 단순한 멀티모달 확장(이미지를 텍스트�
 
 ### Gemini Ultra, Pro, Nano
 
-Gemini 제품군에는 데스크톱 워크로드용 Ultra, API용 Pro, 온디바이스 AI용 Nano가 포함됩니다. 이는 Apple의 전략과 유사합니다 — 엣지에서의 비공개 AI를 위한 온디바이스 모델 + 클라우드 AI.
+Gemini 제품군에는 데스크톱 워크로드용 Ultra, API용 Pro, 온디바이스 AI용 Nano가 포함됩니다. 이는 Apple의 전략과 유사합니다: 엣지에서의 비공개 AI를 위한 온디바이스 모델 + 클라우드 AI.
 
 ## 접근 방식
 
 ### Vertex AI 통합
 
-Gemini는 Google Cloud의 Vertex AI 플랫폼에 통합되어 있습니다. 이를 통하여 기업은 관리형 서비스로서 Gemini를 이용할 수 있습니다 — 자체 인프라를 구축할 필요 없이, 엔터프라이즈 SLA, 규정 준수, 보안에 대응합니다.
+Gemini는 Google Cloud의 Vertex AI 플랫폼에 통합되어 있습니다. 이를 통하여 기업은 관리형 서비스로서 Gemini를 이용할 수 있습니다: 자체 인프라를 구축할 필요 없이, 엔터프라이즈 SLA, 규정 준수, 보안에 대응합니다.
 
 ## 활용 사례
 

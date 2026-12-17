@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for the postbuild article-furniture passes — badges, meta
+"""Tests for the postbuild article-furniture passes: badges, meta
 bar, anchors/ToC, citations, mermaid, sigstore, GitHub stats,
 prev/next nav, nav-active, and the language switcher.
 
@@ -9,6 +9,8 @@ Split out of test_postbuild.py; tests are verbatim copies.
 """
 
 from __future__ import annotations
+
+import re
 
 from postbuild_lib import hreflang as hf
 from postbuild_lib import html_passes as hp
@@ -37,7 +39,7 @@ def test_slugify_folds_accents():
 
 
 def test_slugify_arabic_strips_to_empty():
-    """Pure-Arabic input slugifies to '' — caller must handle fallback."""
+    """Pure-Arabic input slugifies to '': caller must handle fallback."""
     from postbuild_lib.article_furniture import slugify
 
     assert slugify("النص العربي") == ""
@@ -51,7 +53,7 @@ def test_slugify_truncates_long_input():
 
 
 # ---------------------------------------------------------------------------
-# GitHub stats — `_format_count`, `_relative_time`
+# GitHub stats: `_format_count`, `_relative_time`
 # ---------------------------------------------------------------------------
 
 
@@ -116,7 +118,7 @@ def test_gh_stats_index_missing_file_returns_empty():
 
 
 # ---------------------------------------------------------------------------
-# Heading slug uniqueness — `inject_anchor_links_and_toc`
+# Heading slug uniqueness: `inject_anchor_links_and_toc`
 # Guards the WCAG/AAA "Duplicate id attribute value" failure: non-ASCII
 # scripts (Arabic, Cyrillic, CJK) collapse multiple headings to the
 # same Latin fragment (e.g. "FHE", "2026"). Pa11y rejects duplicate ids.
@@ -276,7 +278,7 @@ def test_render_tag_badges_uses_canonical_slug_for_non_ascii_chip(monkeypatch):
     """P1-2: given the canonical EN slug (the same slug that names the
     landing dir, e.g. ``tagu/blockchain``), a non-Latin chip links to
     ``/<loc>/<tagbase>/<canonical-slug>/`` while keeping the localised
-    display TEXT — never slugifying the display text."""
+    display TEXT: never slugifying the display text."""
     from postbuild_lib import article_furniture as af
     from postbuild_lib.article_furniture import _render_tag_badges
 
@@ -461,7 +463,7 @@ def test_render_meta_bar_english_links_the_pretty_about_url():
 def test_inject_sigstore_no_op_without_blogposting():
     from postbuild_lib.html_passes import inject_sigstore_attestation
 
-    html = "<p>plain page, no BlogPosting graph</p>"
+    html = "<p>plain page, no BreadcrumbList</p>"
     assert inject_sigstore_attestation(html, "post-slug") == html
 
 
@@ -507,7 +509,7 @@ def test_inject_sigstore_idempotent():
 
 
 # ---------------------------------------------------------------------------
-# _labels_for_lang — cache + LanguageError fallback
+# _labels_for_lang: cache + LanguageError fallback
 # ---------------------------------------------------------------------------
 
 
@@ -840,7 +842,7 @@ def test_inject_github_stats_inner_new_fallback_path():
             "pushed_at": "",
         },
     }
-    # The inner here has no </div> — regex sub yields unchanged, so the
+    # The inner here has no </div>: regex sub yields unchanged, so the
     # fallback ``inner + badges`` path fires.
     html = (
         '<article class="newsroom-card">'
@@ -852,7 +854,7 @@ def test_inject_github_stats_inner_new_fallback_path():
 
 
 def test_relative_time_handles_each_bucket():
-    """Walk through the duration table — seconds, minutes, hours, days, weeks, months, years."""
+    """Walk through the duration table: seconds, minutes, hours, days, weeks, months, years."""
     from datetime import UTC, datetime, timedelta
 
     from postbuild_lib.github_stats import _relative_time
@@ -873,7 +875,7 @@ def test_relative_time_handles_each_bucket():
 
 
 # ---------------------------------------------------------------------------
-# inject_anchor_links_and_toc — happy path + ToC
+# inject_anchor_links_and_toc: happy path + ToC
 # ---------------------------------------------------------------------------
 
 
@@ -921,7 +923,7 @@ def test_inject_anchor_omits_toc_when_fewer_than_5_h2():
 
 
 def test_inject_anchor_is_idempotent():
-    """Running the pass twice must produce identical HTML — no compounding
+    """Running the pass twice must produce identical HTML: no compounding
     anchor links, no stacked TOCs. The bug this guards: a stale public/
     tree carrying last build's HTML would otherwise pick up "#" as part
     of each heading's text and stack one extra TOC every run."""
@@ -968,7 +970,7 @@ def test_inject_anchor_skips_when_existing_heading_anchors_present():
 
 
 def test_strip_duplicate_body_h1_removes_match():
-    """Layout hero H1 + body H1 with identical text — body H1 dropped."""
+    """Layout hero H1 + body H1 with identical text: body H1 dropped."""
     from postbuild_lib.html_passes import strip_duplicate_body_h1
 
     html = (
@@ -1005,6 +1007,21 @@ def test_strip_duplicate_body_h1_removes_drifted_h1():
     assert out.count("<h1>") == 1
     assert "<h1>Hero Title</h1>" in out
     assert "A different, longer body title" not in out
+
+
+def test_strip_duplicate_body_h1_handles_language_and_inline_markup():
+    from postbuild_lib.html_passes import strip_duplicate_body_h1
+
+    html = (
+        '<section class="ap-hero"><h1>Hero Title</h1></section>'
+        '<main><div class="wrap-article"><aside>Summary</aside>'
+        '<h1 lang="en">A <em>body</em> title</h1><p>Article text</p>'
+        "</div></main>"
+    )
+    out = strip_duplicate_body_h1(html)
+    assert "<h1>Hero Title</h1>" in out
+    assert '<h1 lang="en">' not in out
+    assert "<p>Article text</p>" in out
 
 
 def test_strip_duplicate_body_h1_no_op_without_hero():
@@ -1088,6 +1105,31 @@ def test_build_post_nav_index_chronological_order(tmp_path, monkeypatch):
 # ---------------------------------------------------------------------------
 
 
+_JSDELIVR = "https://cdn.jsdelivr.net"
+
+
+def _script_src(html: str) -> list[str]:
+    """The script-src sources of the page's meta CSP, as a list of tokens."""
+    policy = re.search(r'Content-Security-Policy" content="([^"]*)"', html)
+    assert policy
+    for directive in policy.group(1).split(";"):
+        name, *sources = directive.split()
+        if name == "script-src":
+            return sources
+    return []
+
+
+def test_script_src_matches_whole_sources_only():
+    """A lookalike host is not the jsDelivr source, and no CSP is no source."""
+    html = (
+        '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; '
+        "script-src 'self' https://cdn.jsdelivr.net.example\">"
+    )
+    assert _script_src(html) == ["'self'", "https://cdn.jsdelivr.net.example"]
+    assert _JSDELIVR not in _script_src(html)
+    assert _script_src(html.replace("script-src", "style-src")) == []
+
+
 def test_inject_mermaid_no_op_when_no_mermaid_block():
     from postbuild_lib.content_blocks import inject_mermaid
 
@@ -1106,15 +1148,13 @@ def test_inject_mermaid_converts_fenced_block():
     assert '<pre class="mermaid">' in out
     assert "graph TD" in out
     # CSP widened to allow the Mermaid CDN import
-    assert "cdn.jsdelivr.net" in out
+    assert _JSDELIVR in _script_src(out)
 
 
-def test_inject_mermaid_widens_style_src_and_strips_hashes():
-    """The style-src widening branch:
-    - Adds 'unsafe-inline' so Mermaid's inline styles aren't CSP-blocked.
-    - Strips any existing sha256 hashes (CSP3: hashes silently disable
-      'unsafe-inline' if both are present in the same source list).
-    """
+def test_inject_mermaid_keeps_style_src_strict():
+    """Only script-src widens, for the jsDelivr import. style-src keeps its
+    hashes and never gains 'unsafe-inline': main.js restores Mermaid's
+    styles through CSSOM, which style-src does not govern."""
     from postbuild_lib.content_blocks import inject_mermaid
 
     html = (
@@ -1127,30 +1167,27 @@ def test_inject_mermaid_widens_style_src_and_strips_hashes():
         "</code></pre>"
     )
     out = inject_mermaid(html)
-    assert "'unsafe-inline'" in out
-    # The placeholder sha256 hash must be stripped to make unsafe-inline take effect.
-    assert "sha256-47DEQpj8HBSa" not in out
+    assert "'unsafe-inline'" not in out
+    assert "sha256-47DEQpj8HBSa" in out
     # script-src still widened by the original branch.
-    assert "cdn.jsdelivr.net" in out
+    assert _JSDELIVR in _script_src(out)
     # Raw `>` chars in mermaid block (not re-encoded as &gt;).
     assert "A->>B" in out
 
 
 def test_inject_mermaid_no_re_widen_when_already_widened():
-    """Idempotent: if the CSP already has cdn.jsdelivr.net AND
-    'unsafe-inline', the patch leaves it alone."""
+    """Idempotent: a CSP that already allows cdn.jsdelivr.net is left alone."""
     from postbuild_lib.content_blocks import inject_mermaid
 
     html = (
         '<meta http-equiv="Content-Security-Policy" '
         "content=\"script-src 'self' https://cdn.jsdelivr.net; "
-        "style-src 'unsafe-inline' 'self'\">"
+        "style-src 'self'\">"
         '<pre><code class="language-mermaid">graph TD; X--&gt;Y</code></pre>'
     )
     out = inject_mermaid(html)
-    # No duplicate insertions.
-    assert out.count("'unsafe-inline'") == 1
-    assert out.count("cdn.jsdelivr.net") == 1
+    assert "style-src 'self'\"" in out
+    assert _script_src(out).count(_JSDELIVR) == 1
 
 
 # ---------------------------------------------------------------------------
@@ -1184,7 +1221,7 @@ def test_inject_sources_list_no_op_without_outbound_links():
 
 
 # ---------------------------------------------------------------------------
-# inject_prev_next_nav — happy path + idempotency + lang variants
+# inject_prev_next_nav: happy path + idempotency + lang variants
 # ---------------------------------------------------------------------------
 
 
@@ -1235,7 +1272,7 @@ def test_inject_prev_next_nav_emits_stub_when_slug_not_in_index():
     # Pages that ship BlogPosting JSON-LD but aren't in the dated nav chain
     # (landing pages with frontmatter schema=Article, dateless reports) still
     # need a `.post-pagination` block so validate_jsonld's furniture contract
-    # holds. The block is two stub spans — aria-hidden so it's invisible.
+    # holds. The block is two stub spans: aria-hidden so it's invisible.
     from postbuild_lib.navigation import inject_prev_next_nav
 
     html = _wrap_blogposting("<p>body</p>")
@@ -1261,7 +1298,7 @@ def test_inject_prev_next_nav_idempotent_when_pagination_already_present():
 
 
 # ---------------------------------------------------------------------------
-# Remaining article_furniture coverage — drive to 100 %
+# Remaining article_furniture coverage: drive to 100 %
 # ---------------------------------------------------------------------------
 
 
@@ -1273,7 +1310,7 @@ def test_detect_page_lang_uses_html_attr():
 
 
 def test_render_tag_badges_empty_returns_empty():
-    """Already covered — pin the empty-input path explicitly."""
+    """Already covered: pin the empty-input path explicitly."""
     from postbuild_lib.article_furniture import LABELS_EN, _render_tag_badges
 
     assert _render_tag_badges([], LABELS_EN) == ""
@@ -1367,12 +1404,12 @@ def test_inject_article_furniture_no_fragment_when_no_meta_inputs():
 
     # Has BlogPosting but no <section class="ap-hero">, so _HERO_RE doesn't match.
     # And no keywords/dates/wordCount in the JSON-LD so the fragment is empty.
-    # _render_meta_bar still emits the author block on its own — so to truly
+    # _render_meta_bar still emits the author block on its own, so to truly
     # get an empty fragment we have to short-circuit _render_meta_bar by
     # passing the keywords + dates + wc as empty. The simplest path: assert
     # the call is idempotent (it doesn't raise) when meta is all empty.
     html = '<script type="application/ld+json">{"@type":"BlogPosting"}</script>'
-    # The function runs without raising — that's the line of coverage we want.
+    # The function runs without raising: that's the line of coverage we want.
     out = inject_article_furniture(html)
     assert out == html or 'class="article-meta"' in out
 
@@ -1474,15 +1511,6 @@ def test_inject_sources_list_idempotent_when_aside_present():
     assert inject_sources_list(html) == html
 
 
-def test_nav_target_for_lang_page_uses_localised_articles_slug():
-    """Dated article under ``/fr/`` resolves to the localised articles-hub slug
-    (whatever the FR slug map currently says it is)."""
-    from postbuild_lib.navigation import _nav_target_for_lang_page, _slug_maps
-
-    expected_slug = _slug_maps("fr")["statics_en_to_lang"].get("articles", "articles")
-    assert _nav_target_for_lang_page("fr", "2026-05-12-x") == f"/fr/{expected_slug}/index.html"
-
-
 def test_inject_nav_active_no_op_when_no_header():
     """A page without a ``<header>`` tag is left untouched."""
     from pathlib import Path as _P
@@ -1562,7 +1590,7 @@ def test_inject_mermaid_strips_inner_span_wrappers():
     assert '<pre class="mermaid">' in out
     assert "graph TD" in out
     # CSP already had cdn.jsdelivr.net → not added a second time
-    assert out.count("cdn.jsdelivr.net") == 1
+    assert _script_src(out).count(_JSDELIVR) == 1
 
 
 def test_inject_mermaid_inner_span_stripped_from_code():
@@ -1588,7 +1616,7 @@ def test_inject_article_furniture_no_op_without_blogposting_jsonld():
 
 def test_inject_article_furniture_returns_unchanged_when_fragment_is_empty():
     """If both the tag-badges and meta-bar renderers return empty strings
-    (mocked here — in practice ``_render_meta_bar`` always emits the
+    (mocked here: in practice ``_render_meta_bar`` always emits the
     author block), ``inject_article_furniture`` returns the input as-is
     (covers the ``if not fragment: return html`` guard at line 321)."""
     from unittest.mock import patch
@@ -1605,17 +1633,6 @@ def test_inject_article_furniture_returns_unchanged_when_fragment_is_empty():
     ):
         out = af.inject_article_furniture(html)
     assert out == html
-
-
-def test_nav_active_target_three_part_lang_path_resolves():
-    """``/fr/<top>/index.html`` for an active lang resolves via the lang helper
-    (covers line 577 ``return _nav_target_for_lang_page(...)``)."""
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    target = _nav_active_target(_P("public/fr/a-propos/index.html"))
-    assert target == "/fr/a-propos/index.html"
 
 
 def test_inject_sigstore_no_op_when_no_blogposting_jsonld(tmp_path):
@@ -1724,29 +1741,12 @@ def test_build_post_nav_index_skips_non_blogposting_pages(tmp_path):
     assert idx == {}
 
 
-def test_nav_target_for_lang_page_top_static_path():
-    """A non-dated top-level page under ``/<lang>/`` resolves to the bare lang path."""
-    from postbuild_lib.navigation import _nav_target_for_lang_page
-
-    assert _nav_target_for_lang_page("fr", "a-propos") == "/fr/a-propos/index.html"
-
-
-def test_nav_active_target_three_part_path_unknown_lang_is_none():
-    """``/zz/x/index.html`` with zz not active → ``None`` (line 577-578)."""
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    assert _nav_active_target(_P("public/zz/x/index.html")) is None
-
-
-def test_inject_nav_active_no_op_when_target_is_none():
-    """A page whose ``_nav_active_target`` returns ``None`` is left unchanged."""
+def test_inject_nav_active_no_op_when_page_is_under_no_menu():
+    """A page outside every menu is left unchanged."""
     from pathlib import Path as _P
 
     from postbuild_lib.navigation import inject_nav_active
 
-    # 4-part rel path → _nav_active_target returns None
     html = '<header><a href="/about/">About</a></header>'
     assert inject_nav_active(html, _P("public/a/b/c/index.html")) == html
 
@@ -1785,7 +1785,7 @@ def test_inject_sources_list_no_op_without_blogposting():
 
 def test_inject_article_furniture_no_hero_no_rewrite():
     """A BlogPosting that yields a non-empty meta fragment but has no hero
-    block to anchor against — ``_HERO_RE.sub`` finds nothing → returns html
+    block to anchor against: ``_HERO_RE.sub`` finds nothing → returns html
     unchanged (the post-fragment regex returns the input as-is)."""
     from postbuild_lib.article_furniture import inject_article_furniture
 
@@ -1803,43 +1803,8 @@ def test_inject_article_furniture_no_hero_no_rewrite():
 
 
 # ---------------------------------------------------------------------------
-# inject_nav_active + _nav_active_target dispatch
+# inject_nav_active
 # ---------------------------------------------------------------------------
-
-
-def test_nav_active_target_home_en():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    assert _nav_active_target(_P("public/index.html")) == "/index.html"
-
-
-def test_nav_active_target_top_static_en():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    assert _nav_active_target(_P("public/about/index.html")) == "/about/index.html"
-
-
-def test_nav_active_target_dated_article_maps_to_articles_hub():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    p = _P("public/2026-05-12-some-article/index.html")
-    assert _nav_active_target(p) == "/articles/index.html"
-
-
-def test_nav_active_target_returns_none_for_unknown_lang():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    # /xx/foo/ — xx is not a registered language
-    p = _P("public/xx/foo/index.html")
-    assert _nav_active_target(p) is None
 
 
 def test_inject_nav_active_marks_match_and_clears_others():
@@ -1950,29 +1915,36 @@ def test_inject_lang_switcher_localises_lead_per_locale():
     assert ">Français<" not in out
 
 
-def test_inject_lang_switcher_emits_rtl_for_arabic():
+def test_render_lang_switch_item_emits_rtl_for_a_right_to_left_language():
+    # No published language is right-to-left today (Arabic, Hebrew and
+    # Persian were retired on 17 December 2026), but the item renderer
+    # keeps the base direction for when one is restored.
+    out = hf._render_lang_switch_item("ar", "/ar/x-ar/")
+    assert 'dir="rtl"' in out
+    assert 'hreflang="ar-SA"' in out
+    assert 'dir="rtl"' not in hf._render_lang_switch_item("fr", "/fr/x/")
+
+
+def test_inject_lang_switcher_never_offers_a_retired_language():
     real_alternates = hf._alternates_for_en_slug
     real_resolve = hf._resolve_en_slug
 
     hf._alternates_for_en_slug = lambda en_slug, t: [
         ("en", "https://sebastienrousseau.com/x/"),
         ("ar", "https://sebastienrousseau.com/ar/x-ar/"),
+        ("fr", "https://sebastienrousseau.com/fr/x-fr/"),
     ]
     hf._resolve_en_slug = lambda slug, lang: "x"
     try:
         out = hf.inject_lang_switcher(
-            _LANGSWITCH_BLOGPOST_HTML,
-            "x",
-            "en",
-            {"ar": {"x-ar"}},
+            _LANGSWITCH_BLOGPOST_HTML, "x", "en", {"ar": {"x-ar"}, "fr": {"x-fr"}}
         )
     finally:
         hf._alternates_for_en_slug = real_alternates
         hf._resolve_en_slug = real_resolve
 
-    # Arabic link must carry dir="rtl" so screen readers + browsers
-    # render the script in the correct base direction.
-    assert 'dir="rtl"' in out
+    assert 'href="/fr/x-fr/"' in out
+    assert "/ar/" not in out
 
 
 def test_inject_lang_switcher_skips_non_blogposting():
@@ -2041,7 +2013,7 @@ def test_inject_lang_switcher_is_idempotent():
 
 
 # ---------------------------------------------------------------------------
-# inject_breadcrumbs — visible trail mirroring the BreadcrumbList JSON-LD
+# inject_breadcrumbs: visible trail mirroring the BreadcrumbList JSON-LD
 # ---------------------------------------------------------------------------
 
 _CRUMB_LD = (
@@ -2059,10 +2031,10 @@ def _crumb_page(ld: str = _CRUMB_LD, lang: str = "en-GB") -> str:
     return f'<html lang="{lang}"><head>{ld}</head><body>{_CRUMB_HERO}<main></main></body></html>'
 
 
-def test_inject_breadcrumbs_no_op_without_blogposting():
+def test_inject_breadcrumbs_no_op_without_a_trail():
     from postbuild_lib.navigation import inject_breadcrumbs
 
-    html = "<p>plain page, no BlogPosting graph</p>"
+    html = "<p>plain page, no BreadcrumbList</p>"
     assert inject_breadcrumbs(html) == html
 
 
@@ -2199,7 +2171,7 @@ def test_breadcrumb_items_root_relativizes_and_keeps_external_urls():
 
 
 # ---------------------------------------------------------------------------
-# inject_table_labels — data-label card-collapse stamping
+# inject_table_labels: data-label card-collapse stamping
 # ---------------------------------------------------------------------------
 
 _TBL_LD = '<script type="application/ld+json">{"@type":"BlogPosting"}</script>'
@@ -2291,7 +2263,7 @@ def test_inject_table_labels_handles_multiple_tables():
 
 
 # ---------------------------------------------------------------------------
-# WS2 — FT-tier editorial composition (eyebrow, deck, share-rail, byline-strap)
+# WS2: FT-tier editorial composition (eyebrow, deck, share-rail, byline-strap)
 # ---------------------------------------------------------------------------
 
 _WS2_HEAD = (
@@ -2419,7 +2391,7 @@ def test_inject_share_rail_renders_all_six_anchors_at_top_of_main():
     assert 'class="share-rail share-rail--sticky"' in out
     # All six service endpoints present, with platform-aware URLs.
     # LinkedIn uses the feed composer (?shareActive=true) because the
-    # share-offsite dialog ignores ?text= today — that gets us the
+    # share-offsite dialog ignores ?text= today: that gets us the
     # "Share your thoughts…" prompt pre-filled.
     assert "twitter.com/intent/tweet?text=" in out
     assert "linkedin.com/feed/?shareActive=true&amp;text=" in out
@@ -2434,7 +2406,7 @@ def test_inject_share_rail_renders_all_six_anchors_at_top_of_main():
     # Description renders into the LinkedIn pre-fill so the share
     # dialog opens with a complete card (title + description + URL),
     # which is what the user expects when they click "Share on
-    # LinkedIn" — empty share dialogs get closed.
+    # LinkedIn": empty share dialogs get closed.
     assert "A%20brief%20description%20of%20the%20article" in out
     # Rail sits inside main's wrap-div, before the body paragraph
     assert out.index("share-rail--sticky") < out.index("<p>body</p>")
@@ -2475,8 +2447,8 @@ def test_inject_byline_strap_renders_inside_wrap_div_above_closing_main():
     assert "SEBASTIEN ROUSSEAU" in out
     assert "FOUNDER · ENGINEER" in out
     # Sits INSIDE the wrap-div (immediately before </div></main>) so the
-    # later inject_prev_next_nav pass — which anchors on </div>\s*</main>
-    # — still matches and the pagination ends up below the byline.
+    # later inject_prev_next_nav pass, which anchors on </div>\s*</main>,
+    # still matches and the pagination ends up below the byline.
     assert "</p></div></main>" in out
     assert out.index('class="byline-strap"') < out.rindex("</div>")
 
@@ -2506,7 +2478,7 @@ def test_inject_byline_strap_french_role_when_html_lang_fr():
 
 
 # ---------------------------------------------------------------------------
-# WS2 commit 6 — pull-quotes, section rules, footnotes
+# WS2 commit 6: pull-quotes, section rules, footnotes
 # ---------------------------------------------------------------------------
 
 # inject_pullquotes ---------------------------------------------------------
@@ -2620,7 +2592,7 @@ def test_inject_section_rules_idempotent():
 def test_inject_section_rules_ignores_h2_without_id_attribute():
     from postbuild_lib.content_blocks import inject_section_rules
 
-    # 6 bare <h2>s (no id) — these are ToC / Sources / aside headings.
+    # 6 bare <h2>s (no id): these are ToC / Sources / aside headings.
     # inject_anchor_links_and_toc didn't run, so no prose h2 has an id.
     bare = (
         '<section class="ap-hero"><h1>T</h1></section>'
@@ -2698,7 +2670,7 @@ def test_inject_footnotes_idempotent():
 
 
 # ---------------------------------------------------------------------------
-# WS2 commit 7 — action rail, cite popover, reuse panel
+# WS2 commit 7: action rail, cite popover, reuse panel
 # ---------------------------------------------------------------------------
 
 
@@ -2767,14 +2739,14 @@ def test_inject_cite_popover_emits_meta_and_all_five_formats_with_copy_buttons()
     )
     out = inject_cite_popover(_ws2_page(head=head))
     assert 'class="cite-popover"' in out and 'id="cite-popover"' in out
-    # Meta header — title + description surface above the format blocks
+    # Meta header: title + description surface above the format blocks
     # so the reader sees what they're committing to citing/sharing.
     assert 'class="cite-meta"' in out
     assert "<strong>My Post: A Subtitle</strong>" in out
     assert "<p>A brief description of the article.</p>" in out
     # All 5 format labels present. Emitted as <p class="cite-format-label">
     # (not <h3>) so the cite popover doesn't inject an H1→H3 heading-order
-    # skip into the article — the <details><summary> is the accessible name.
+    # skip into the article: the <details><summary> is the accessible name.
     for fmt in ("BibTeX", "RIS", "Vancouver", "Chicago", "APA"):
         assert f'<p class="cite-format-label">{fmt}</p>' in out
     # Each <pre> has a stable id and a paired copy button so main.js
@@ -2841,7 +2813,7 @@ def test_inject_reuse_panel_emits_share_card_with_title_description_license():
     assert 'class="reuse"' in out
     assert 'rel="license"' in out
     assert 'href="https://creativecommons.org/licenses/by/4.0/"' in out
-    # Visible share-card preview — title + description above the
+    # Visible share-card preview: title + description above the
     # licence + attribution lines, like the cite popover.
     assert 'class="reuse-meta"' in out
     assert "<strong>My Post: A Subtitle</strong>" in out
@@ -2872,7 +2844,7 @@ def test_inject_reuse_panel_compact_when_description_missing():
     assert "<p></p>" not in out
 
 
-# WS5 — syndication panel ----------------------------------------------------
+# WS5: syndication panel ----------------------------------------------------
 
 
 def test_inject_syndication_panel_emits_medium_mastodon_linkedin_payloads():
@@ -2886,7 +2858,7 @@ def test_inject_syndication_panel_emits_medium_mastodon_linkedin_payloads():
     for fmt_id in ("syndicate-medium", "syndicate-mastodon", "syndicate-linkedin"):
         assert f'<pre id="{fmt_id}">' in out
         assert f'data-copy="#{fmt_id}"' in out
-    # Medium payload is markdown — starts with H1.
+    # Medium payload is markdown: starts with H1.
     assert "# My Post: A Subtitle" in out
     # Mastodon payload puts title + description + URL on separate
     # blocks, with the canonical URL last so the link card preview
@@ -3026,7 +2998,7 @@ def test_inject_reuse_panel_unknown_license_falls_back_to_default():
     head = _WS2_HEAD + '<meta name="license" content="bogus-license">'
     out = inject_reuse_panel(_ws2_page(head=head))
     # Falls back to the safe CC-BY-4.0 default rather than emitting a
-    # broken licence URL — the allow-list is the gate.
+    # broken licence URL: the allow-list is the gate.
     assert 'href="https://creativecommons.org/licenses/by/4.0/"' in out
 
 
@@ -3048,7 +3020,7 @@ def test_inject_reuse_panel_idempotent():
 
 
 # ---------------------------------------------------------------------------
-# inject_oembed_link, _has_landing, _parse_iso_date — coverage gap fills
+# inject_oembed_link, _has_landing, _parse_iso_date: coverage gap fills
 # ---------------------------------------------------------------------------
 
 
@@ -3086,7 +3058,7 @@ def test_inject_oembed_link_no_op_without_blogposting():
 
 def test_inject_oembed_link_no_op_when_json_absent(tmp_path, monkeypatch):
     """A localized-slug locale fork references a slug with no generated
-    JSON — the discovery link must be suppressed rather than 404."""
+    JSON: the discovery link must be suppressed rather than 404."""
     from postbuild_lib import sharing
 
     monkeypatch.setattr(sharing, "_OEMBED_DIR", tmp_path)  # empty dir
@@ -3115,7 +3087,7 @@ def test_inject_oembed_link_no_op_when_canonical_or_title_missing():
 
 def test_inject_oembed_link_handles_index_html_canonical_suffix(tmp_path, monkeypatch):
     """Canonical URLs that end with `/index.html` (older slug shape)
-    still resolve to the same bare slug — `/oembed/<slug>.json` should
+    still resolve to the same bare slug: `/oembed/<slug>.json` should
     not contain `index.html` in the filename."""
     from postbuild_lib.sharing import inject_oembed_link
 
@@ -3130,7 +3102,7 @@ def test_inject_oembed_link_handles_index_html_canonical_suffix(tmp_path, monkey
 
 
 def test_has_landing_returns_false_for_missing_path(tmp_path, monkeypatch):
-    """Direct call to _has_landing — exercises the Path.is_file() probe
+    """Direct call to _has_landing: exercises the Path.is_file() probe
     without the per-test monkeypatch the tag-badges tests use."""
     from postbuild_lib import article_furniture as af
 
@@ -3150,7 +3122,7 @@ def test_has_landing_returns_true_for_existing_path(tmp_path, monkeypatch):
 
 def test_parse_iso_date_returns_none_for_unrecognised_format():
     """The third format pattern (`%Y-%m-%d`) is the last fallback;
-    strings that don't match any pattern return None — exercises the
+    strings that don't match any pattern return None: exercises the
     `except ValueError: continue` branches + the final `return None`."""
     from postbuild_lib.citations import _parse_iso_date
 
@@ -3214,7 +3186,7 @@ def test_write_ai_txt_returns_false_when_content_unchanged(tmp_path):
     `if cur == new: return False` branch in output.py."""
     from postbuild_lib.output import write_ai_txt
 
-    # First write — files didn't exist, so it returns True.
+    # First write: files didn't exist, so it returns True.
     assert write_ai_txt(tmp_path) is True
     well_known = (tmp_path / ".well-known" / "ai.txt").read_text(encoding="utf-8")
     root_ai = (tmp_path / "ai.txt").read_text(encoding="utf-8")
@@ -3225,7 +3197,7 @@ def test_write_ai_txt_returns_false_when_content_unchanged(tmp_path):
         "alumni_employers = PayPal; Barclays; Shazam Entertainment; AKQA; Virgin Group"
         in well_known
     )
-    # Second write — same content, returns False.
+    # Second write: same content, returns False.
     assert write_ai_txt(tmp_path) is False
     # If root ai.txt is removed, write_ai_txt rewrites it and returns True.
     (tmp_path / "ai.txt").unlink()

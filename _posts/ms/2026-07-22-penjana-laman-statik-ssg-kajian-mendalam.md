@@ -262,12 +262,12 @@ Mengisi `DepGraph` dan menyambung bendera `--incremental`. Binaan semula tokokan
 
 ## Rujukan
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — penulis semula HTML penstriman") ⧉. [Penulis semula HTML penstriman tanpa salinan yang dicadangkan untuk menggantikan manipulasi rentetan rapuh dalam fasa 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — Syor WCAG 2.2") ⧉. [Kriteria kejayaan Tahap AA yang dikuatkuasakan oleh pagar kebolehcapaian masa kompil.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Akta Daya Tahan Operasi Digital") ⧉. [Perkara pengurusan risiko ICT dan daya tahan yang dipetakan oleh postur keselamatan.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — spesifikasi v1.0") ⧉. [Rangka kerja asal-usul binaan yang disasarkan untuk pengesahan Tahap 3 yang boleh disahkan pada 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — enjin Jinja2 minimum untuk Rust") ⧉. [Enjin ringan kebergantungan yang menggantikan Tera dan memangkas pokok transitif.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — spesifikasi SBOM v1.5") ⧉. [Format SBOM yang dipancarkan pada setiap binaan untuk audit rantaian bekalan.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Akta Kebolehcapaian Eropah") ⧉. [Obligasi kebolehcapaian yang direka untuk dipenuhi oleh pagar WCAG masa binaan.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: penulis semula HTML penstriman") ⧉. [Penulis semula HTML penstriman tanpa salinan yang dicadangkan untuk menggantikan manipulasi rentetan rapuh dalam fasa 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: Syor WCAG 2.2") ⧉. [Kriteria kejayaan Tahap AA yang dikuatkuasakan oleh pagar kebolehcapaian masa kompil.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Akta Daya Tahan Operasi Digital") ⧉. [Perkara pengurusan risiko ICT dan daya tahan yang dipetakan oleh postur keselamatan.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: spesifikasi v1.0") ⧉. [Rangka kerja asal-usul binaan yang disasarkan untuk pengesahan Tahap 3 yang boleh disahkan pada 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: enjin Jinja2 minimum untuk Rust") ⧉. [Enjin ringan kebergantungan yang menggantikan Tera dan memangkas pokok transitif.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: spesifikasi SBOM v1.5") ⧉. [Format SBOM yang dipancarkan pada setiap binaan untuk audit rantaian bekalan.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: Akta Kebolehcapaian Eropah") ⧉. [Obligasi kebolehcapaian yang direka untuk dipenuhi oleh pagar WCAG masa binaan.]
 
 *Disemak kali terakhir Julai 2026. Analisis asal berdasarkan pemeriksaan pangkalan kod `static-site-generator` pada v0.0.41; sumber dipetik, bukan diterbitkan semula. Nombor versi dan status ciri berubah dengan pantas, sahkan berbanding repositori sebelum penerbitan semula. Dilesenkan di bawah CC-BY-4.0.*

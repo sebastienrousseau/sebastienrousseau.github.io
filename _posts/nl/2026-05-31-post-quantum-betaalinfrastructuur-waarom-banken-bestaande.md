@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Cryptografisch sleutelmateriaal dat wegdrijft in diepblauw water — symbool voor het oogst-nu-ontsleutel-later onderscheppen van betaalberichten waarvan de RSA- en ECC-envelop een cryptanalytisch relevante quantumcomputer niet zal overleven"
+banner_alt: "Cryptografisch sleutelmateriaal dat wegdrijft in diepblauw water: symbool voor het oogst-nu-ontsleutel-later onderscheppen van betaalberichten waarvan de RSA- en ECC-envelop een cryptanalytisch relevante quantumcomputer niet zal overleven"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "post-quantum-cryptografie, PQC betalingen, crypto-flexibiliteit, oogst-nu-ontsleutel-later, HNDL, NIST post-quantum-standaarden, ML-KEM, ML-DSA, FIPS 203, FIPS 204, migratie betaalrails, ISO 20022 PQC, SWIFT MT-vervanging, HSM, PKI-instorting, operationele veerkracht, Quantum Computing Cybersecurity Preparedness Act"
 language: "nl"
-excerpt: "Oogst-nu-ontsleutel-later maakt van de TLS-beschermde betaalberichten van vandaag de ontsleutelde blootstelling van morgen. ML-KEM en ML-DSA zijn een orde van grootte groter dan de RSA- en ECC-sleutels waarop bestaande rails zijn gedimensioneerd — aanpassing veroorzaakt fragmentatie, latentie en HSM-uitputting. De architectonische beslissing van 2026 is patchen of vervangen voordat de regelgevende klok afloopt."
+excerpt: "Oogst-nu-ontsleutel-later maakt van de TLS-beschermde betaalberichten van vandaag de ontsleutelde blootstelling van morgen. ML-KEM en ML-DSA zijn een orde van grootte groter dan de RSA- en ECC-sleutels waarop bestaande rails zijn gedimensioneerd: aanpassing veroorzaakt fragmentatie, latentie en HSM-uitputting. De architectonische beslissing van 2026 is patchen of vervangen voordat de regelgevende klok afloopt."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "nl_NL"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>Kort samengevat.</strong> De cryptografische enveloppen die SWIFT MT- en ISO 20022-betalingen dragen, zijn gedimensioneerd voor RSA-2048 en ECC. De door NIST gestandaardiseerde post-quantum-algoritmen — ML-KEM (FIPS 203) en ML-DSA (FIPS 204) — produceren publieke sleutels en handtekeningen tot twintig keer groter. Die payloads inpassen in bestaande rails veroorzaakt pakketfragmentatie, HSM-uitputting en latentiestaarten die operationele teams niet kunnen absorberen. Oogst-nu-ontsleutel-later neemt de optie om te wachten weg. De verdedigbare architectonische keuze in 2026 is vervanging op crypto-flexibele rails, geen patchwerk.</p>
+<p class="post-lead-tldr"><strong>Kort samengevat.</strong> De cryptografische enveloppen die SWIFT MT- en ISO 20022-betalingen dragen, zijn gedimensioneerd voor RSA-2048 en ECC. De door NIST gestandaardiseerde post-quantum-algoritmen, ML-KEM (FIPS 203) en ML-DSA (FIPS 204), produceren publieke sleutels en handtekeningen tot twintig keer groter. Die payloads inpassen in bestaande rails veroorzaakt pakketfragmentatie, HSM-uitputting en latentiestaarten die operationele teams niet kunnen absorberen. Oogst-nu-ontsleutel-later neemt de optie om te wachten weg. De verdedigbare architectonische keuze in 2026 is vervanging op crypto-flexibele rails, geen patchwerk.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL is een verlies in 2026, geen risico in 2035.</strong> Versleuteld betaalverkeer dat vandaag wordt opgevangen, ontsleutelt op de dag dat een cryptanalytisch relevante quantumcomputer er is — en de regelgevende klok loopt al.</li>
+  <li><strong>HNDL is een verlies in 2026, geen risico in 2035.</strong> Versleuteld betaalverkeer dat vandaag wordt opgevangen, ontsleutelt op de dag dat een cryptanalytisch relevante quantumcomputer er is: en de regelgevende klok loopt al.</li>
   <li><strong>Het groottevraagstuk breekt bestaande rails.</strong> Publieke sleutels van ML-KEM-768 zijn 1.184 bytes; ML-DSA-65-handtekeningen 3.309 bytes. SWIFT MT en veel ISO 20022-implementaties zijn daar nooit op gedimensioneerd.</li>
-  <li><strong>Aanpassing heeft een houdbaarheid van maanden, niet jaren.</strong> RSA uit lopende rails patchen koopt tijd voor een vervangingsprogramma — het is niet de vervanging zelf.</li>
+  <li><strong>Aanpassing heeft een houdbaarheid van maanden, niet jaren.</strong> RSA uit lopende rails patchen koopt tijd voor een vervangingsprogramma: het is niet de vervanging zelf.</li>
   <li><strong>Crypto-flexibiliteit is de enige duurzame ontwerpeigenschap.</strong> Algoritmekeuze moet een configuratieparameter zijn, geen dragende aanname.</li>
-  <li><strong>PKI-instorting is de systemische faalmodus.</strong> Wanneer het ondertekenalgoritme van een CA breekt, telt elk certificaat eronder niet langer als bewijs — dat is de institutionele blootstelling om te beheersen.</li>
+  <li><strong>PKI-instorting is de systemische faalmodus.</strong> Wanneer het ondertekenalgoritme van een CA breekt, telt elk certificaat eronder niet langer als bewijs: dat is de institutionele blootstelling om te beheersen.</li>
 </ul>
 <p class="post-lead-related"><strong>Verder lezen:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a>.</p>
 </aside>
 <!-- lead-end -->
 
-De cryptografische primitieven die elke wholesale-betaling in productie vandaag authentiseren — RSA, ECDSA, ECDH — hebben een houdbaarheidsdatum. De Amerikaanse [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") schreef die datum eind 2022 in de federale aanbestedingswet. Het [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") plaatste dezelfde vervaldatum in het toezichtskader voor centrale banken. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") en [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") publiceerden de vervangers in augustus 2024.
+De cryptografische primitieven die elke wholesale-betaling in productie vandaag authentiseren (RSA, ECDSA, ECDH) hebben een houdbaarheidsdatum. De Amerikaanse [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") schreef die datum eind 2022 in de federale aanbestedingswet. Het [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") plaatste dezelfde vervaldatum in het toezichtskader voor centrale banken. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") en [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") publiceerden de vervangers in augustus 2024.
 
 De betalingsinfrastructuur heeft nog niet verwerkt wat dat betekent.
 
@@ -123,9 +123,9 @@ Dit artikel is het technische pleidooi voor vervanging boven aanpassing. Het is 
 
 ## Oogst nu, ontsleutel later: het dreigingsmodel dat wachten uitsluit
 
-HNDL keert de gebruikelijke cryptografische tijdlijn om. Conventionele risicobeoordeling vraagt wanneer de dreiging zich materialiseert. HNDL vraagt wanneer de vandaag opgevangen data nuttig wordt voor een tegenstander. Voor betaalberichten — identiteiten van begunstigden, rekeningnummers, gestructureerde remittance-data, payloads voor sanctiescreening, intra-bank settlementinstructies — bedraagt het venster van gevoeligheid jaren tot decennia. Het meeste van dat verkeer wordt op dit moment ergens opgenomen.
+HNDL keert de gebruikelijke cryptografische tijdlijn om. Conventionele risicobeoordeling vraagt wanneer de dreiging zich materialiseert. HNDL vraagt wanneer de vandaag opgevangen data nuttig wordt voor een tegenstander. Voor betaalberichten (identiteiten van begunstigden, rekeningnummers, gestructureerde remittance-data, payloads voor sanctiescreening, intra-bank settlementinstructies) bedraagt het venster van gevoeligheid jaren tot decennia. Het meeste van dat verkeer wordt op dit moment ergens opgenomen.
 
-De [CNSA 2.0-tijdlijn van de NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") geeft systemen voor nationale veiligheid tot 2035 om de overgang te voltooien. Financiële toezichthouders werken op snellere schema's — de [PRA-verwachtingen over operationele veerkracht ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") behandelen crypto-flexibiliteit als een third-party-concentratierisico. De verwachting in 2026 is dat materiële betaalrails hun PQC-migratieplan publiceren in hun zelfattestatie over veerkracht.
+De [CNSA 2.0-tijdlijn van de NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") geeft systemen voor nationale veiligheid tot 2035 om de overgang te voltooien. Financiële toezichthouders werken op snellere schema's: de [PRA-verwachtingen over operationele veerkracht ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") behandelen crypto-flexibiliteit als een third-party-concentratierisico. De verwachting in 2026 is dat materiële betaalrails hun PQC-migratieplan publiceren in hun zelfattestatie over veerkracht.
 
 De HNDL-tegenstander heeft vandaag geen CRQC nodig. De tegenstander heeft nodig:
 
@@ -154,7 +154,7 @@ Die getallen vertalen rechtstreeks naar faalmodi waarop bestaande betalingsinfra
 - **HSM-doorvoer.** ML-DSA-ondertekening op een geïnstalleerde HSM-vloot is 3–10× trager dan ECDSA per operatie, op hardware waarvan het sleutel-per-seconde-budget aan het einde van de dag tijdens batchvensters al heet draait.
 - **Gewicht van de certificaatketen.** Een vierlaags CA-hiërarchie die opnieuw wordt uitgegeven met ML-DSA-handtekeningen groeit van ongeveer 6 KB naar ongeveer 60 KB. Elke TLS-handshake naar de rail betaalt dat.
 
-Het aanpassingspad behandelt deze beperkingen één voor één — hier grotere buffers, daar snellere HSM's, fragmentatietolerantie in de middleboxes. Dat is een verdedigbare brug van zes maanden. Het is geen architectuur.
+Het aanpassingspad behandelt deze beperkingen één voor één: hier grotere buffers, daar snellere HSM's, fragmentatietolerantie in de middleboxes. Dat is een verdedigbare brug van zes maanden. Het is geen architectuur.
 
 ## Aanpassen of vervangen: de beslissing die het programma definieert
 
@@ -167,7 +167,7 @@ Aanpassing betekent:
 - Grotere MT-buffers en strakker MTU-beleid op betalings-VPN's.
 - HSM-firmware-updates waar leveranciers PQC-primitieven ondersteunen; volledige HSM-vervanging waar dat niet zo is.
 
-Dat werk kan worden gedaan. Het lost het onderliggende probleem niet op: SWIFT MT en veel ISO 20022-implementaties coderen de cryptografische envelop binnen een berichtformaat dat het algoritme vastpint. De volgende algoritmeovergang — en die komt er, wanneer ML-KEM uiteindelijk zwakte vertoont of een nieuwe standaard hem opvolgt — draait dezelfde migratie opnieuw op dezelfde rails.
+Dat werk kan worden gedaan. Het lost het onderliggende probleem niet op: SWIFT MT en veel ISO 20022-implementaties coderen de cryptografische envelop binnen een berichtformaat dat het algoritme vastpint. De volgende algoritmeovergang (en die komt er, wanneer ML-KEM uiteindelijk zwakte vertoont of een nieuwe standaard hem opvolgt) draait dezelfde migratie opnieuw op dezelfde rails.
 
 Vervanging betekent aanvaarden dat de cryptografische laag geen eigenschap is van het berichtformaat. Het is een eigenschap van een afzonderlijke envelop-dienst die het berichtformaat aanroept. Concreet:
 
@@ -198,7 +198,7 @@ Het blootstellingsprofiel verschilt per instelling. De richtlijnen verschillen o
 
 ### Mondiale banken
 
-Mondiale banken exploiteren de grootste geïnstalleerde HSM-vloten, de langste certificaatketens en de meest complexe netwerkpaden tussen tegenpartijen. Het dominante risico is niet de algoritmekeuze — het is de coördinatiekost van het tegelijk wijzigen van algoritmen over honderden interne diensten en tientallen externe tegenpartijen.
+Mondiale banken exploiteren de grootste geïnstalleerde HSM-vloten, de langste certificaatketens en de meest complexe netwerkpaden tussen tegenpartijen. Het dominante risico is niet de algoritmekeuze: het is de coördinatiekost van het tegelijk wijzigen van algoritmen over honderden interne diensten en tientallen externe tegenpartijen.
 
 De richtlijn: financier de PQC-capabele CA, de crypto-flexibele transportgrens en de algoritme-parametriseerbare ondertekenservice als 2026-werk, voordat ook maar één rail wordt aangepast. De aanpassing wordt dan een routinematige productiewijziging binnen een bekend kader. Zonder dat kader heropent elke railaanpassing dezelfde architectonische beslissingen.
 
@@ -206,17 +206,17 @@ De richtlijn: financier de PQC-capabele CA, de crypto-flexibele transportgrens e
 
 Regionale banken hebben minder algoritmisch oppervlak maar verhoudingsgewijs minder specialistisch personeel. Het dominante risico is HSM-leveranciersbinding aan algoritmen die de leverancier niet heeft toegezegd te ondersteunen.
 
-De richtlijn: schrijf PQC-ondersteuning — concreet ML-KEM en ML-DSA, met een geteste firmware-upgradepad — vanaf 2026 in elke verlenging van een HSM-contract. Banken zonder die clausule erven een gedwongen hardware-vervanging op het schema van de leverancier, niet op hun eigen schema.
+De richtlijn: schrijf PQC-ondersteuning (concreet ML-KEM en ML-DSA, met een geteste firmware-upgradepad) vanaf 2026 in elke verlenging van een HSM-contract. Banken zonder die clausule erven een gedwongen hardware-vervanging op het schema van de leverancier, niet op hun eigen schema.
 
 ### Fintechs en PSP's
 
 Betaaldienstverleners en fintechs zitten doorgaans tussen een bancaire tegenpartij en een handelaars- of eindgebruikerssysteem. Hun cryptografische blootstelling zit aan beide zijden op de API-grens.
 
-De richtlijn: publiceer in 2026 een hybride TLS-interface — klassiek plus ML-KEM — aan de bankzijde als basisvereiste in commerciële gesprekken. De fintech die met aantoonbaar werkende PQC-interoperabiliteit binnenkomt, wint integratiecycli van de fintech die er nog niet aan begonnen is.
+De richtlijn: publiceer in 2026 een hybride TLS-interface, klassiek plus ML-KEM, aan de bankzijde als basisvereiste in commerciële gesprekken. De fintech die met aantoonbaar werkende PQC-interoperabiliteit binnenkomt, wint integratiecycli van de fintech die er nog niet aan begonnen is.
 
 ### Corporate treasurers
 
-Treasurers exploiteren geen cryptografische infrastructuur. Ze consumeren ze wel — elke bank-API, elke beveiligde bestandsoverdracht, elke ondertekende bevestiging steunt op de PKI van de bank.
+Treasurers exploiteren geen cryptografische infrastructuur. Ze consumeren ze wel: elke bank-API, elke beveiligde bestandsoverdracht, elke ondertekende bevestiging steunt op de PKI van de bank.
 
 De richtlijn: voeg in 2026 drie vragen toe aan elke bank-RFP: welke PQC-algoritmen gebruikt de bank vandaag in klantgerichte TLS, wat is het plan van de bank voor met ML-DSA ondertekende betalingsbevestigingen, en hoe denkt de bank de verifieerbaarheid van historische ondertekende records te bewaren zodra RSA wordt uitgefaseerd. Banken die deze vragen niet kunnen beantwoorden, geven een signaal af over hun onderliggende technische gereedheid.
 
@@ -250,17 +250,17 @@ Een bank die wacht, erft het migratievenster dat de rail publiceert, en dat is k
 
 **Wat heeft de grootste hefboom om eerst te financieren?**
 
-Een PQC-capabele subordinaire certificeringsinstantie, geïntegreerd in de bestaande PKI, die dubbel-algoritmische certificaten (RSA plus ML-DSA) kan uitgeven zonder het productievertrouwen te verstoren. Dat vestigt de rotatieprimitieve. Alles anders — transport-upgrades, HSM-partitieplanning, wijzigingen aan berichtenveloppen — kan daaromheen worden ingepland.
+Een PQC-capabele subordinaire certificeringsinstantie, geïntegreerd in de bestaande PKI, die dubbel-algoritmische certificaten (RSA plus ML-DSA) kan uitgeven zonder het productievertrouwen te verstoren. Dat vestigt de rotatieprimitieve. Alles anders (transport-upgrades, HSM-partitieplanning, wijzigingen aan berichtenveloppen) kan daaromheen worden ingepland.
 
 ## Referenties
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Over de auteur"><img alt="Portret van Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist, schrijft over toegepaste AI, betalingsinfrastructuur, getokeniseerd geld, ISO 20022, post-kwantumbeveiliging, cloud-native financiële dienstverlening en gereguleerde digitale markten.</span><span class="author-credentials">Meer dan 20 jaar bij HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Volledig profiel</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

@@ -1,8 +1,8 @@
-# Cloudflare KV Free-Tier Optimisation — Implementation Plan
+# Cloudflare KV Free-Tier Optimisation: Implementation Plan
 
 **Site:** sebastienrousseau.com
 **Author:** Sebastien Rousseau
-**Status:** Plan — ready for phased delivery
+**Status:** Plan, ready for phased delivery
 **Date:** 2026-06-21
 **Target:** Stay on Cloudflare Free indefinitely; never breach **1,000 KV writes/day**
 
@@ -16,7 +16,7 @@ ZERO Cloudflare KV write operations per day**. There is no `kv_namespaces` bindi
 declared. Three of the four Worker modules carry explicit "no KV" assertions in
 their header comments.
 
-The 1,000 writes/day limit is therefore not an *active* failure mode — it is a
+The 1,000 writes/day limit is therefore not an *active* failure mode: it is a
 *future* failure mode that will only materialise if the site introduces
 KV-backed runtime mutation. This plan is **forward-defensive**: it locks in the
 zero-write baseline as policy, builds the architecture that lets you stay at
@@ -33,7 +33,7 @@ Seven decisions structure the plan:
 4. **Coalescing primitive.** If runtime mutation IS unavoidable, a single
    Durable Object (`WriteCoalescer`) absorbs the writes; KV sees one PUT per
    key per flush window, never per-request.
-5. **Telemetry off-KV.** Counters, last-seen timestamps, page-view logs — all
+5. **Telemetry off-KV.** Counters, last-seen timestamps, page-view logs: all
    route to Workers Analytics Engine. KV never holds telemetry.
 6. **Bot defence first.** Bot Fight Mode + AI Scraper toggle + Turnstile +
    WAF rate-limit on any mutating endpoint, *before* the endpoint is shipped.
@@ -42,13 +42,13 @@ Seven decisions structure the plan:
 
 ---
 
-## Part 0 — Audit baseline (verified 2026-06-21)
+## Part 0: Audit baseline (verified 2026-06-21)
 
 | Check | Result | Evidence |
 |---|---|---|
 | `kv_namespaces` declared in `workers/wrangler.toml` | None | File is config-only; no bindings of any kind |
 | `env.KV` references in any Worker | None | `grep -rn "KV\|env\." workers/` returns only doc-comment denials |
-| `caches.default` use | None | Cache API not yet leveraged — opportunity, not problem |
+| `caches.default` use | None | Cache API not yet leveraged: opportunity, not problem |
 | Worker count | 1 deployed (`lang-router`) + 2 imported modules (`activitypub`, `mcp`) | All run inside the single Worker invocation |
 | Routes | `sebastienrousseau.com/*`, `www.sebastienrousseau.com/*` | Manual dashboard wiring (per `wrangler.toml` comment) |
 | Origin | GitHub Pages | Static; deploy-immutable |
@@ -57,13 +57,13 @@ Seven decisions structure the plan:
 | Daily write quota consumption | 0 / 1000 | Headroom 100 % |
 
 **Conclusion:** the architecture is already at the theoretical optimum for KV
-write consumption. The risk vector is *additions* — every new feature is an
+write consumption. The risk vector is *additions*: every new feature is an
 opportunity to regress the baseline. This plan exists to make sure that doesn't
 happen.
 
 ---
 
-## Part 1 — Architecture Decision Record: storage-tier picker
+## Part 1: Architecture Decision Record: storage-tier picker
 
 Every future feature requesting persistent state must answer four questions in
 this order. The first "yes" terminates the search.
@@ -104,11 +104,11 @@ They must never be merged. Add this list to `CLAUDE.md` and `CONTRIBUTING.md`.
 
 ---
 
-## Part 2 — Defensive implementation patterns
+## Part 2: Defensive implementation patterns
 
 The following code blocks are ready to paste when the corresponding feature is
 needed. They are written in TypeScript-flavoured JS (matches the existing
-`workers/lang-router.js` style — plain ES modules, no transpile step).
+`workers/lang-router.js` style: plain ES modules, no transpile step).
 
 ### 2.1 Static-assets binding (zero-write default)
 
@@ -189,7 +189,7 @@ ORDER BY hits DESC
 LIMIT 20;
 ```
 
-### 2.3 WriteCoalescer Durable Object — the canonical primitive
+### 2.3 WriteCoalescer Durable Object: the canonical primitive
 
 This is the "if you must write to KV at runtime" pattern. Many Worker calls
 fan in to a single DO; the DO batches in its own SQLite storage and flushes
@@ -204,7 +204,7 @@ class_name = "WriteCoalescer"
 
 [[migrations]]
 tag = "v1"
-new_sqlite_classes = ["WriteCoalescer"]  # SQLite backend — free; KV backend is paid-only
+new_sqlite_classes = ["WriteCoalescer"]  # SQLite backend: free; KV backend is paid-only
 ```
 
 `workers/write-coalescer.js`:
@@ -212,7 +212,7 @@ new_sqlite_classes = ["WriteCoalescer"]  # SQLite backend — free; KV backend i
 ```js
 const FLUSH_INTERVAL_MS = 60_000;        // 1 minute
 const COOLDOWN_MS = 5 * 60 * 1000;       // 5 minutes per logical key
-const KV_BUDGET_PER_DAY = 700;           // 70% of 1000 — soft cap
+const KV_BUDGET_PER_DAY = 700;           // 70% of 1000: soft cap
 
 export class WriteCoalescer {
   constructor(state, env) {
@@ -237,7 +237,7 @@ export class WriteCoalescer {
     const todayKey = `budget:${new Date().toISOString().slice(0, 10)}`;
     const spent = (await this.state.storage.get(todayKey)) ?? 0;
     if (spent >= KV_BUDGET_PER_DAY) {
-      // Re-arm and drop — soft cap reached, write quota protected
+      // Re-arm and drop: soft cap reached, write quota protected
       await this.state.storage.setAlarm(Date.now() + FLUSH_INTERVAL_MS);
       return;
     }
@@ -265,7 +265,7 @@ export class WriteCoalescer {
     await this.state.storage.put(todayKey, spent + writes);
 
     if (pending.size > 0) {
-      // More work pending — re-arm
+      // More work pending: re-arm
       await this.state.storage.setAlarm(Date.now() + FLUSH_INTERVAL_MS);
     }
   }
@@ -339,7 +339,7 @@ const COOLDOWN_MS = 5 * 60 * 1000;
 async function throttledPut(key, value, env, ctx) {
   const { metadata } = await env.KV.getWithMetadata(key);
   if (metadata?.ts && Date.now() - metadata.ts < COOLDOWN_MS) {
-    return false; // dropped — within cooldown
+    return false; // dropped: within cooldown
   }
   ctx.waitUntil(env.KV.put(key, value, {
     metadata: { ts: Date.now() },
@@ -348,7 +348,7 @@ async function throttledPut(key, value, env, ctx) {
 }
 ```
 
-The `getWithMetadata` call adds to the read quota, not the write quota — and
+The `getWithMetadata` call adds to the read quota, not the write quota, and
 reads are 100× cheaper.
 
 ### 2.6 Probabilistic refresh (Cloudflare "Sometimes I cache" pattern)
@@ -363,12 +363,12 @@ function shouldRefresh(remainingTtlSec, steepness = 1 / 300) {
 }
 ```
 
-Use inside a stale-while-revalidate flow — only one of N concurrent reads will
+Use inside a stale-while-revalidate flow: only one of N concurrent reads will
 actually trigger the write.
 
 ---
 
-## Part 3 — Observability and burn-down
+## Part 3: Observability and burn-down
 
 ### 3.1 GraphQL daily-write query
 
@@ -392,7 +392,7 @@ query KvWrites($accountTag: String!, $since: Time!) {
 ```
 
 Schedule weekly via `.github/workflows/kv-burndown.yml` (already-cached
-GitHub Action runner — no Cloudflare cost). Output as a sticky comment on a
+GitHub Action runner: no Cloudflare cost). Output as a sticky comment on a
 tracking issue. Alert if `sum.requests >= 700` in any 24 h window.
 
 ### 3.2 Dashboard budget alert (Jun 2026 feature)
@@ -401,7 +401,7 @@ Cloudflare added a billable-usage sidebar on **4 Jun 2026**. Configure:
 
 - **Threshold:** 70 % of 1,000 writes/day (700 writes/day rolling 24 h)
 - **Channel:** email + the same address that receives security-headers alerts
-- **Action:** automatic — none. Manual triage required (the WriteCoalescer
+- **Action:** automatic, none. Manual triage required (the WriteCoalescer
   soft cap at 700 already protects the budget; the alert is just visibility).
 
 ### 3.3 Analytics Engine self-instrumentation
@@ -429,11 +429,11 @@ ORDER BY writes DESC;
 
 ### 3.4 Pre-flight check in CI
 
-Add to the existing build-audit workflow — runs the same grep that established
+Add to the existing build-audit workflow: runs the same grep that established
 the baseline, fails the build if a KV write slips in without an ADR entry:
 
 ```bash
-# .github/workflows/build-audit.yml — new step
+# .github/workflows/build-audit.yml: new step
 - name: KV write audit
   run: |
     set -euo pipefail
@@ -446,14 +446,14 @@ the baseline, fails the build if a KV write slips in without an ADR entry:
     fi
 ```
 
-To approve a write, add a single-line `// adr: <ADR-NN> — <one-line reason>`
+To approve a write, add a single-line `// adr: <ADR-NN> - <one-line reason>`
 comment immediately above the `.put()` call. The grep silently accepts it; the
 ADR file in `docs/adr/` captures the justification and the write-budget
 estimate.
 
 ---
 
-## Part 4 — Bot / abuse hardening (must precede any KV write feature)
+## Part 4: Bot / abuse hardening (must precede any KV write feature)
 
 Bots and scrapers will find any mutating endpoint within hours. Lock them out
 *before* the endpoint is shipped, not after.
@@ -480,12 +480,12 @@ Bots and scrapers will find any mutating endpoint within hours. Lock them out
 
 ---
 
-## Part 5 — Phased rollout
+## Part 5: Phased rollout
 
 Each phase is one PR. Total estimated effort: 1.5 engineering days, spread
 over four PRs so each ships independently if priorities shift.
 
-### Phase 1 — Lock in the baseline (PR 1, ~30 min)
+### Phase 1: Lock in the baseline (PR 1, ~30 min)
 
 - Add this plan to `docs/adr/0001-kv-free-tier-policy.md` (renamed from
   `~/Drop/sr-kv.md`).
@@ -497,7 +497,7 @@ over four PRs so each ships independently if priorities shift.
 **Acceptance:** CI passes; weekly issue comment renders "writes: 0" the
 following Monday.
 
-### Phase 2 — Static-assets binding (PR 2, ~2 h)
+### Phase 2: Static-assets binding (PR 2, ~2 h)
 
 - Create `worker-assets/` directory.
 - Add `[assets]` block to `workers/wrangler.toml`.
@@ -506,35 +506,35 @@ following Monday.
 - Refactor `workers/lang-router.js` `ACTIVE_LANGS` to lazy-load from
   `env.ASSETS` (cache the parsed Set in module scope on first hit).
 - Keep the in-code fallback for now: `ACTIVE_LANGS_FALLBACK` retains the
-  current hard-coded Set in case the asset is missing — Phase 4 drops it.
+  current hard-coded Set in case the asset is missing: Phase 4 drops it.
 
 **Acceptance:** existing `workers/test_lang_router.mjs` tests pass without
 modification; new test asserts the asset bundle loads.
 
-### Phase 3 — Analytics Engine binding + first useful metric (PR 3, ~2 h)
+### Phase 3: Analytics Engine binding + first useful metric (PR 3, ~2 h)
 
 - Add `[[analytics_engine_datasets]]` block to `workers/wrangler.toml`.
 - Add `env.AE.writeDataPoint(...)` call in the redirect path of
-  `lang-router.js` — one data point per locale redirect: `[country, fromLang,
+  `lang-router.js`: one data point per locale redirect: `[country, fromLang,
   toLang]` blobs.
 - Add SQL queries to `docs/operations/cloudflare-queries.md`.
 
 **Acceptance:** AE dashboard shows a non-zero count of locale redirects
 within an hour of deploy.
 
-### Phase 4 — `WriteCoalescer` DO scaffold (PR 4, ~3 h, deferred until needed)
+### Phase 4: `WriteCoalescer` DO scaffold (PR 4, ~3 h, deferred until needed)
 
 - Add `workers/write-coalescer.js` (the code from §2.3).
 - Add `[[durable_objects.bindings]]` + migrations to `workers/wrangler.toml`.
 - Add unit test `workers/test_write_coalescer.mjs` using `workerd`'s test
   harness (alarm firing, cooldown skip, soft-cap stop).
-- DO NOT wire any caller yet — this PR ships the primitive. The first
+- DO NOT wire any caller yet: this PR ships the primitive. The first
   consumer comes in whatever feature PR needs runtime mutation.
 
 **Acceptance:** wrangler dev runs; the unit test exercises alarm firing
 end-to-end with a mocked `env.KV`.
 
-### Phase 5 — Drop the fallback (PR 5, optional, after Phase 2 has burned in for one release)
+### Phase 5: Drop the fallback (PR 5, optional, after Phase 2 has burned in for one release)
 
 - Remove `ACTIVE_LANGS_FALLBACK` from `lang-router.js`.
 - Make the static-assets binding load mandatory.
@@ -543,7 +543,7 @@ end-to-end with a mocked `env.KV`.
 
 ---
 
-## Part 6 — Rollback and failure modes
+## Part 6: Rollback and failure modes
 
 ### 6.1 If the static-assets binding fails to load
 
@@ -555,7 +555,7 @@ removes the fallback only after a release of clean traffic.
 
 The DO storage and the KV namespace are separable. Wipe the DO instance
 storage via `wrangler durable-objects ...`; the queue drops on the floor. KV
-data is unaffected. No data-integrity contract crosses the DO/KV boundary —
+data is unaffected. No data-integrity contract crosses the DO/KV boundary:
 the DO is a *throughput shaper*, not a system of record.
 
 ### 6.3 If the daily write cap is breached
@@ -569,7 +569,7 @@ within the DO before the next flush.
 ### 6.4 If Analytics Engine writes fail
 
 `env.AE.writeDataPoint()` is fire-and-forget under `waitUntil()`. Failures are
-logged in real-time logs but never propagate to the response. Acceptable —
+logged in real-time logs but never propagate to the response. Acceptable:
 telemetry loss for one invocation is not a correctness issue.
 
 ### 6.5 If WAF or Bot Fight Mode misclassifies a real user
@@ -579,13 +579,13 @@ narrowly as possible. Free tier supports it; no special tooling needed.
 
 ---
 
-## Part 7 — Anti-patterns to add to CLAUDE.md
+## Part 7: Anti-patterns to add to CLAUDE.md
 
 Copy-paste block for the project's CLAUDE.md (place it near the existing
 "Cloudflare Free Tier constraint" memory):
 
 ```markdown
-## Cloudflare KV writes — banned anti-patterns
+## Cloudflare KV writes: banned anti-patterns
 
 Three patterns will exhaust the 1,000 writes/day Free quota in hours and
 must not be merged:
@@ -597,7 +597,7 @@ must not be merged:
 3. Per-pageview log line: `env.KV.put('log:' + uuid, body)`
    → use Analytics Engine: `env.AE.writeDataPoint({ blobs: [...] })`
 
-Every `.put()` call must carry an `// adr: <ADR-NN> — reason` comment.
+Every `.put()` call must carry an `// adr: <ADR-NN>, reason` comment.
 The CI grep step at .github/workflows/build-audit.yml fails the build on
 any `.put()` without one.
 
@@ -606,7 +606,7 @@ Storage-tier picker: static asset → AE → DO → KV (last).
 
 ---
 
-## Appendix A — Capacity-planning worksheet
+## Appendix A: Capacity-planning worksheet
 
 Use this whenever a new feature is proposed that *might* touch KV. The
 formula is:
@@ -625,15 +625,15 @@ Where `write_probability_post_dedup` is the product of all reduction factors:
 | DO coalescing | (writes_window / unique_keys_per_window) | one PUT per logical key per flush |
 
 Worked example: 10,000 unique daily visitors × 1 last-seen update each ×
-5-min-cooldown probability ≈ 7 writes/day. Within budget — but only if the
+5-min-cooldown probability ≈ 7 writes/day. Within budget, but only if the
 cooldown is actually enforced.
 
 Worked counterexample (anti-pattern): 10,000 visitors × 12 pageviews each ×
-1 per-pageview KV log = 120,000 writes — **120× over budget**.
+1 per-pageview KV log = 120,000 writes: **120× over budget**.
 
 ---
 
-## Appendix B — Useful Cloudflare GraphQL queries
+## Appendix B: Useful Cloudflare GraphQL queries
 
 ### Daily write count, all namespaces, 31 days
 
@@ -686,54 +686,54 @@ query {
 
 ---
 
-## Appendix C — Sources
+## Appendix C: Sources
 
 All facts grounded in current Cloudflare developer docs and changelog,
 dated where applicable.
 
 **KV core:**
-- KV limits — https://developers.cloudflare.com/kv/platform/limits/
-- KV how-it-works — https://developers.cloudflare.com/kv/concepts/how-kv-works/
-- KV FAQ — https://developers.cloudflare.com/kv/reference/faq/
-- KV API (write) — https://developers.cloudflare.com/kv/api/write-key-value-pairs/
-- KV API (list) — https://developers.cloudflare.com/kv/api/list-keys/
-- KV metrics & analytics — https://developers.cloudflare.com/kv/observability/metrics-analytics/
-- KV changelog — https://developers.cloudflare.com/changelog/product/kv/
+- KV limits: https://developers.cloudflare.com/kv/platform/limits/
+- KV how-it-works: https://developers.cloudflare.com/kv/concepts/how-kv-works/
+- KV FAQ: https://developers.cloudflare.com/kv/reference/faq/
+- KV API (write): https://developers.cloudflare.com/kv/api/write-key-value-pairs/
+- KV API (list): https://developers.cloudflare.com/kv/api/list-keys/
+- KV metrics & analytics: https://developers.cloudflare.com/kv/observability/metrics-analytics/
+- KV changelog: https://developers.cloudflare.com/changelog/product/kv/
 
 **KV 2025-2026 changes:**
-- Reduced minimum cacheTtl, 30 Jan 2026 — https://developers.cloudflare.com/changelog/post/2026-01-30-kv-reduced-minimum-cachettl/
-- Async stale-while-revalidate, 26 Feb 2026 — https://developers.cloudflare.com/changelog/post/2026-02-26-async-stale-while-revalidate/
-- Rearchitecting Workers KV, 8 Aug 2025 — https://blog.cloudflare.com/rearchitecting-workers-kv-for-redundancy/
-- KV free tier announcement, Nov 2020 — https://blog.cloudflare.com/workers-kv-free-tier/
-- "Sometimes I cache", 26 Dec 2024 — https://blog.cloudflare.com/sometimes-i-cache/
+- Reduced minimum cacheTtl, 30 Jan 2026: https://developers.cloudflare.com/changelog/post/2026-01-30-kv-reduced-minimum-cachettl/
+- Async stale-while-revalidate, 26 Feb 2026: https://developers.cloudflare.com/changelog/post/2026-02-26-async-stale-while-revalidate/
+- Rearchitecting Workers KV, 8 Aug 2025: https://blog.cloudflare.com/rearchitecting-workers-kv-for-redundancy/
+- KV free tier announcement, Nov 2020: https://blog.cloudflare.com/workers-kv-free-tier/
+- "Sometimes I cache", 26 Dec 2024: https://blog.cloudflare.com/sometimes-i-cache/
 
 **Workers and pricing:**
-- Workers pricing — https://developers.cloudflare.com/workers/platform/pricing/
-- Workers platform limits — https://developers.cloudflare.com/workers/platform/limits/
-- Workers best practices — https://developers.cloudflare.com/workers/best-practices/workers-best-practices/
-- Storage options decision matrix — https://developers.cloudflare.com/workers/platform/storage-options/
-- Workers Cache API — https://developers.cloudflare.com/workers/runtime-apis/cache/
-- Workers Static Assets — https://developers.cloudflare.com/workers/static-assets/
+- Workers pricing: https://developers.cloudflare.com/workers/platform/pricing/
+- Workers platform limits: https://developers.cloudflare.com/workers/platform/limits/
+- Workers best practices: https://developers.cloudflare.com/workers/best-practices/workers-best-practices/
+- Storage options decision matrix: https://developers.cloudflare.com/workers/platform/storage-options/
+- Workers Cache API: https://developers.cloudflare.com/workers/runtime-apis/cache/
+- Workers Static Assets: https://developers.cloudflare.com/workers/static-assets/
 
 **Durable Objects:**
-- DO pricing — https://developers.cloudflare.com/durable-objects/platform/pricing/
-- DO alarms — https://developers.cloudflare.com/durable-objects/api/alarms/
-- DO changelog — https://developers.cloudflare.com/changelog/product/durable-objects/
+- DO pricing: https://developers.cloudflare.com/durable-objects/platform/pricing/
+- DO alarms: https://developers.cloudflare.com/durable-objects/api/alarms/
+- DO changelog: https://developers.cloudflare.com/changelog/product/durable-objects/
 
 **Analytics Engine, Queues, Hyperdrive:**
-- Analytics Engine pricing — https://developers.cloudflare.com/analytics/analytics-engine/pricing/
-- Analytics Engine limits — https://developers.cloudflare.com/analytics/analytics-engine/limits/
-- Queues free plan, 4 Feb 2026 — https://developers.cloudflare.com/changelog/post/2026-02-04-queues-free-plan/
-- Hyperdrive going free, 8 Apr 2025 — https://blog.cloudflare.com/how-hyperdrive-speeds-up-database-access/
+- Analytics Engine pricing: https://developers.cloudflare.com/analytics/analytics-engine/pricing/
+- Analytics Engine limits: https://developers.cloudflare.com/analytics/analytics-engine/limits/
+- Queues free plan, 4 Feb 2026: https://developers.cloudflare.com/changelog/post/2026-02-04-queues-free-plan/
+- Hyperdrive going free, 8 Apr 2025: https://blog.cloudflare.com/how-hyperdrive-speeds-up-database-access/
 
 **Security:**
-- WAF custom rules — https://developers.cloudflare.com/waf/custom-rules/
-- WAF rate-limiting rules — https://developers.cloudflare.com/waf/rate-limiting-rules/
-- Bot Fight Mode — https://developers.cloudflare.com/bots/get-started/bot-fight-mode/
-- Turnstile plans — https://developers.cloudflare.com/turnstile/plans/
+- WAF custom rules: https://developers.cloudflare.com/waf/custom-rules/
+- WAF rate-limiting rules: https://developers.cloudflare.com/waf/rate-limiting-rules/
+- Bot Fight Mode: https://developers.cloudflare.com/bots/get-started/bot-fight-mode/
+- Turnstile plans: https://developers.cloudflare.com/turnstile/plans/
 
-**Tail Workers (paid only — for reference):**
-- Tail Workers — https://developers.cloudflare.com/workers/observability/logs/tail-workers/
+**Tail Workers (paid only: for reference):**
+- Tail Workers: https://developers.cloudflare.com/workers/observability/logs/tail-workers/
 
 **Community references:**
-- Architecting on Cloudflare — Chapter 3 — https://architectingoncloudflare.com/chapter-03/
+- Architecting on Cloudflare, Chapter 3, https://architectingoncloudflare.com/chapter-03/

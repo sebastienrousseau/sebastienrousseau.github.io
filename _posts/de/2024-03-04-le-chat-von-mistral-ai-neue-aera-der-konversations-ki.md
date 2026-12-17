@@ -1,7 +1,7 @@
 ---
 title: "Le Chat von Mistral AI: Mehrsprachige Konversations-KI"
 subtitle: "Die Nutzerinteraktion über Sprachen hinweg neu definieren"
-description: "Lernen Sie den neuen mehrsprachigen Assistenten von Mistral AI kennen — eine fortschrittliche KI, die mehrere Sprachen versteht und in Echtzeit innerhalb derselben Unterhaltung antwortet."
+description: "Lernen Sie den neuen mehrsprachigen Assistenten von Mistral AI kennen: eine fortschrittliche KI, die mehrere Sprachen versteht und in Echtzeit innerhalb derselben Unterhaltung antwortet."
 date: "March 04, 2024"
 language: "de"
 locale: "de_DE"
@@ -73,7 +73,7 @@ Die Flexibilität von Le Chat eignet sich für eine breite Palette von Anwendung
 
 Le Chat lässt sich in verschiedenen Branchen einsetzen, darunter:
 
-- **Kundenservice:** Le Chat kann in Kundenservice-Plattformen integriert werden, um mehrsprachige Unterstützung zu bieten und Unternehmen die Kommunikation mit Kunden in deren bevorzugter Sprache zu ermöglichen. Es kann eine breite Palette an Kundenanfragen bearbeiten — von einfachen Fragen bis zu komplexeren Problemen — und schnelle, präzise Antworten liefern.
+- **Kundenservice:** Le Chat kann in Kundenservice-Plattformen integriert werden, um mehrsprachige Unterstützung zu bieten und Unternehmen die Kommunikation mit Kunden in deren bevorzugter Sprache zu ermöglichen. Es kann eine breite Palette an Kundenanfragen bearbeiten, von einfachen Fragen bis zu komplexeren Problemen, und schnelle, präzise Antworten liefern.
 
 - **Gesundheitswesen:** Le Chat kann als virtueller Gesundheitsassistent eingesetzt werden, um Patienten bei der Terminvereinbarung, der Beantwortung medizinischer Fragen und der Einnahme von Medikamenten zu unterstützen. Mit seinen fortschrittlichen NLP-Fähigkeiten kann Le Chat komplexe medizinische Terminologie verstehen und Patienten präzise Informationen bereitstellen.
 

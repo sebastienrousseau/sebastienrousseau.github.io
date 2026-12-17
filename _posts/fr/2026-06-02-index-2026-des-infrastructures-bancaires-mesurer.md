@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Composition aérienne éditoriale d'Miguel Sousa évoquant des systèmes interconnectés — le registre visuel choisi pour une vue tableau de bord destinée au conseil de l'Index 2026 des infrastructures bancaires"
+banner_alt: "Composition aérienne éditoriale d'Miguel Sousa évoquant des systèmes interconnectés : le registre visuel choisi pour une vue tableau de bord destinée au conseil de l'Index 2026 des infrastructures bancaires"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Les infrastructures bancaires en 2026 ont atteint le point où elles ont besoin d'un index, pas d'une liste de tendances supplémentaire. Un cadre inspiré du Stanford AI Index pour mesurer la maturité bancaire sur l'IA agentique, la sécurité post-quantique, la résilience cloud natif et les paiements de gros — mesurée comme un seul modèle opérationnel."
+excerpt: "Les infrastructures bancaires en 2026 ont atteint le point où elles ont besoin d'un index, pas d'une liste de tendances supplémentaire. Un cadre inspiré du Stanford AI Index pour mesurer la maturité bancaire sur l'IA agentique, la sécurité post-quantique, la résilience cloud natif et les paiements de gros : mesurée comme un seul modèle opérationnel."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-  <p class="post-lead-tldr"><strong>Sujet de l'article :</strong> un cadre inspiré de l'AI Index de Stanford pour mesurer la maturité bancaire sur les quatre domaines d'infrastructure de 2026 qui évoluent désormais ensemble — IA agentique, cryptographie post-quantique, résilience cloud natif et paiements de gros — assorti des cinq indicateurs de niveau conseil qui transforment ce cadre en capacité opérationnelle.</p>
+  <p class="post-lead-tldr"><strong>Sujet de l'article :</strong> un cadre inspiré de l'AI Index de Stanford pour mesurer la maturité bancaire sur les quatre domaines d'infrastructure de 2026 qui évoluent désormais ensemble (IA agentique, cryptographie post-quantique, résilience cloud natif et paiements de gros) assorti des cinq indicateurs de niveau conseil qui transforment ce cadre en capacité opérationnelle.</p>
   <p class="post-lead-takeaways"><strong>Public visé :</strong> directeurs techniques de banques, directeurs de l'ingénierie, directeurs des risques et de la résilience, directeurs des paiements, responsables de l'ingénierie cryptographique, administrateurs en charge de la supervision technologique, et les régulateurs (PRA, BCE, FCA, OCC) qui en assurent le contrôle.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Les infrastructures bancaires de 2026 ont atteint le point où elles exigent un 
 >
 ---
 
-![Tableau de bord de niveau conseil de l'Index 2026 des infrastructures bancaires, présentant côte à côte les quatre domaines de maturité — IA agentique, cryptographie post-quantique, résilience cloud natif et paiements de gros — mesurés face à un modèle opérationnel unique](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Tableau de bord de niveau conseil de l'Index 2026 des infrastructures bancaires, présentant côte à côte les quatre domaines de maturité (IA agentique, cryptographie post-quantique, résilience cloud natif et paiements de gros) mesurés face à un modèle opérationnel unique](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Pourquoi 2026 est l'année de cet index
 

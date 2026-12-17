@@ -51,8 +51,8 @@ appropriate.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces — the repository, its
-issues and pull requests, and any discussion of the project — and also applies
+This Code of Conduct applies within all community spaces (the repository, its
+issues and pull requests, and any discussion of the project) and also applies
 when an individual is officially representing the community in public spaces.
 
 ## Enforcement
@@ -73,13 +73,13 @@ done about it.
 The maintainer will follow these Community Impact Guidelines in determining the
 consequences for any action deemed in violation of this Code of Conduct:
 
-1. **Correction** — a private, written warning, with clarity about the nature of
+1. **Correction**: a private, written warning, with clarity about the nature of
    the violation and an explanation of why the behaviour was inappropriate.
-2. **Warning** — a warning with consequences for continued behaviour, including
+2. **Warning**: a warning with consequences for continued behaviour, including
    no interaction with the people involved for a specified period.
-3. **Temporary Ban** — a temporary ban from any sort of interaction or public
+3. **Temporary Ban**: a temporary ban from any sort of interaction or public
    communication with the community.
-4. **Permanent Ban** — a permanent ban from any sort of public interaction
+4. **Permanent Ban**: a permanent ban from any sort of public interaction
    within the community.
 
 ## Attribution

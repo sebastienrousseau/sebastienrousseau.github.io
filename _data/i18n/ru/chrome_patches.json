@@ -1,21 +1,21 @@
 {
-  "_comment": "RU chrome patches (inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches). DRAFT pending native review. Mirrors FR/ES/AR/DE chrome_patches.json.",
+  "_comment": "RU chrome patches (inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches). DRAFT pending native review. Mirrors FR/ES/AR/DE chrome_patches.json.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Подписка на рассылку\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — аналитические заметки о платежах, ИИ и постквантовой криптографии. Без спама."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: аналитические заметки о платежах, ИИ и постквантовой криптографии. Без спама."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"vy@bank.ru\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Подписка на рассылку — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Подписка на рассылку · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Главная страница Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ru/o-mne/index.html\">Обо мне</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ru/issledovaniya/index.html\">Белые книги и отчёты</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ru/kejs-stadi/index.html\">Реальные кейс-стади</a></li>"
     ],
     [

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àwòrán òkè ìlú London ní àṣálẹ́ — àpẹẹrẹ ìrìnkiri lẹ́yìn-quantum tí àwọn báńkì gbọ́dọ̀ ṣe láti àwọn ìpilẹ̀ṣẹ̀ NIST sí kóòdù crypto tí a lè yẹ̀wò"
+banner_alt: "Àwòrán òkè ìlú London ní àṣálẹ́: àpẹẹrẹ ìrìnkiri lẹ́yìn-quantum tí àwọn báńkì gbọ́dọ̀ ṣe láti àwọn ìpilẹ̀ṣẹ̀ NIST sí kóòdù crypto tí a lè yẹ̀wò"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum di kóòdù Rust aláàbò-ìrántí tí a lè yẹ̀wò — FIPS 203 ML-KEM, ìṣàfihàn arabara, àti ààlà crypto-agile."
+description: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum di kóòdù Rust aláàbò-ìrántí tí a lè yẹ̀wò: FIPS 203 ML-KEM, ìṣàfihàn arabara, àti ààlà crypto-agile."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum di kóòdù Rust aláàbò-ìrántí tí a lè yẹ̀wò — FIPS 203 ML-KEM, ìṣàfihàn arabara, àti ààlà crypto-agile."
+item_description: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum di kóòdù Rust aláàbò-ìrántí tí a lè yẹ̀wò: FIPS 203 ML-KEM, ìṣàfihàn arabara, àti ààlà crypto-agile."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum di kóòdù Rust aláàbò-ìrántí tí a lè yẹ̀wò — FIPS 203 ML-KEM, ìṣàfihàn arabara, àti ààlà crypto-agile."
+twitter_description: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum di kóòdù Rust aláàbò-ìrántí tí a lè yẹ̀wò: FIPS 203 ML-KEM, ìṣàfihàn arabara, àti ààlà crypto-agile."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib àti Ìrìnkiri Báńkì Lẹ́yìn-Quantum 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum láti ìwé ìlànà di kóòdù Rust tí a lè yẹ̀wò — ìfilọ́ kọ́kọ́rọ́ ML-KEM FIPS 203, ìṣàfihàn arabara àfọwọ́gbà-pẹ̀lú-quantum, àkójọ no_std fún àwọn HSM, ààlà ìyàsọ́tọ̀ crypto-agile, àti ẹ̀rí ìṣàkóso DORA Abala 5 tí àwọn ìgbìmọ̀ nílò báyìí."
+excerpt: "KyberLib sọ ìrìnkiri báńkì lẹ́yìn-quantum láti ìwé ìlànà di kóòdù Rust tí a lè yẹ̀wò: ìfilọ́ kọ́kọ́rọ́ ML-KEM FIPS 203, ìṣàfihàn arabara àfọwọ́gbà-pẹ̀lú-quantum, àkójọ no_std fún àwọn HSM, ààlà ìyàsọ́tọ̀ crypto-agile, àti ẹ̀rí ìṣàkóso DORA Abala 5 tí àwọn ìgbìmọ̀ nílò báyìí."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,11 +90,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìgbékalẹ̀ báńkì ní 2026 dojú kọ ewu ètò-ara tí òpin rẹ̀ ti hàn kedere: ìṣirò ní ìwọ̀n quantum yóò fọ́ pàṣípààrọ̀ kọ́kọ́rọ́ RSA àti ECC tí ó ń dáàbò bo ìjábọ̀ tí ń kọjá lórí ẹ̀rọ lónìí. Àwọn ìpilẹ̀ṣẹ̀ ìjọba àpapọ̀ àti àwọn ìwé ìlànà alábojútó ti gbé ìmọ̀ sókè; ìmúṣẹ ìmọ̀-iṣẹ́ ṣì wà ní ọ̀tọ̀ọ̀tọ̀. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> jẹ́ àwòrán ìkọ́lé ìmọ̀-iṣẹ́ orisun ṣiṣi tí ó gbé ìtàn lẹ́yìn-quantum lọ sí kóòdù Rust gangan tó ní ààbò ìrántí — ó ń ṣe ìmúṣẹ ML-KEM tí NIST ṣe ìpilẹ̀ṣẹ̀ (FIPS 203) lẹ́yìn àwọn ààlà ìyàsọ́tọ̀ crypto-agile, kí àwọn ilé-iṣẹ́ lè gbé ààbò ìgbéjáde àti ìfilọ́ kọ́kọ́rọ́ ga kí àwọn ìkọlù "Store Now, Decrypt Later" tó dé ibi ìpamọ́ wọn.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìgbékalẹ̀ báńkì ní 2026 dojú kọ ewu ètò-ara tí òpin rẹ̀ ti hàn kedere: ìṣirò ní ìwọ̀n quantum yóò fọ́ pàṣípààrọ̀ kọ́kọ́rọ́ RSA àti ECC tí ó ń dáàbò bo ìjábọ̀ tí ń kọjá lórí ẹ̀rọ lónìí. Àwọn ìpilẹ̀ṣẹ̀ ìjọba àpapọ̀ àti àwọn ìwé ìlànà alábojútó ti gbé ìmọ̀ sókè; ìmúṣẹ ìmọ̀-iṣẹ́ ṣì wà ní ọ̀tọ̀ọ̀tọ̀. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> jẹ́ àwòrán ìkọ́lé ìmọ̀-iṣẹ́ orisun ṣiṣi tí ó gbé ìtàn lẹ́yìn-quantum lọ sí kóòdù Rust gangan tó ní ààbò ìrántí: ó ń ṣe ìmúṣẹ ML-KEM tí NIST ṣe ìpilẹ̀ṣẹ̀ (FIPS 203) lẹ́yìn àwọn ààlà ìyàsọ́tọ̀ crypto-agile, kí àwọn ilé-iṣẹ́ lè gbé ààbò ìgbéjáde àti ìfilọ́ kọ́kọ́rọ́ ga kí àwọn ìkọlù "Store Now, Decrypt Later" tó dé ibi ìpamọ́ wọn.</p>
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Láti ìlànà sí kóòdù tí a lè yẹ̀wò.</strong> KyberLib gbé crypto lẹ́yìn-quantum láti àwọn àwòrán ìlànà àìní-ohun lọ sí àwọn ìmúṣẹ Rust gangan, tó yára, tí a sì lè ṣàyẹ̀wò.</li>
-  <li><strong>Ìmúṣẹ FIPS 203 ML-KEM tó ní ìpilẹ̀ṣẹ̀.</strong> Ilé-ìkàwé náà ń ṣe ìmúṣẹ ML-KEM — algoríthìm ìdásílẹ̀ kọ́kọ́rọ́ tí a parí lábẹ́ NIST FIPS 203 — ó sì ń pa ìbámu mọ́ pẹ̀lú àwọn ìfojúsọ́nà ìlànà àgbáyé.</li>
+  <li><strong>Ìmúṣẹ FIPS 203 ML-KEM tó ní ìpilẹ̀ṣẹ̀.</strong> Ilé-ìkàwé náà ń ṣe ìmúṣẹ ML-KEM, algoríthìm ìdásílẹ̀ kọ́kọ́rọ́ tí a parí lábẹ́ NIST FIPS 203, ó sì ń pa ìbámu mọ́ pẹ̀lú àwọn ìfojúsọ́nà ìlànà àgbáyé.</li>
   <li><strong>Crypto-agility nípa ìpalẹ̀mọ́.</strong> Àwọn ààlà ìyàsọ́tọ̀ tó dúró ṣinṣin ń jẹ́ kí àwọn ohun-èlò báńkì yí àwọn primitive crypto padà láìsí àtúnkọ ohun-èlò tó wọ́n tó sì kún fún àṣìṣe.</li>
   <li><strong>Ààbò ìrántí pẹ̀lú agbára Rust.</strong> Àwọn òfin ìnini ní àkókò àkójọ ń pa àwọn buffer overflow àti jíjò ìrántí tí ń yọ àwọn ilé-ìkàwé crypto C àtijọ́ lẹ́nu run, ní ìyára zero-cost-abstraction.</li>
   <li><strong>Dídín gbèsè aláṣẹ kù.</strong> Ẹ̀rí ìrìnkiri tí a lè wòye tí a sì lè dán wò ń fún àwọn olùdarí ní àkọsílẹ̀ "ìgbésẹ̀ tó bọ́gbọ́n mu" tí àwọn àyẹ̀wò ojúṣe-ẹnìkọ̀ọ̀kan DORA Abala 5 ń béèrè.</li>
@@ -110,23 +110,23 @@ site_software: "Static Site Generator, Rust"
 > **Àkótán Àlàṣẹ / Àwọn Àyọkà Pàtàkì**
 >
 > - **Ewu náà ti ń ṣiṣẹ́ tẹ́lẹ̀.** Àwọn ọ̀tá ń ṣe ìkórè "Store Now, Decrypt Later" lónìí; àṣírí dátà yóò já sí ìbàjẹ́ padà-sẹ́yìn ní ọjọ́ tí kọ̀mpútà quantum tó lágbára nínú crypto bá dé.
-> - **Àwọn ìpilẹ̀ṣẹ̀ ti parí.** NIST FIPS 203 (ML-KEM) àti FIPS 204 (ML-DSA) ń fún àwọn ìgbìmọ̀ àyẹ̀wò ní ìwọ̀n tó ṣe kedere tí a sì lè dán wò — kò sí àwíjàre "a ń dúró de àwọn ìpilẹ̀ṣẹ̀" mọ́.
+> - **Àwọn ìpilẹ̀ṣẹ̀ ti parí.** NIST FIPS 203 (ML-KEM) àti FIPS 204 (ML-DSA) ń fún àwọn ìgbìmọ̀ àyẹ̀wò ní ìwọ̀n tó ṣe kedere tí a sì lè dán wò: kò sí àwíjàre "a ń dúró de àwọn ìpilẹ̀ṣẹ̀" mọ́.
 > - **KyberLib ni àwòrán ìkọ́lé ìmọ̀-iṣẹ́ náà.** Rust aláàbò-ìrántí, àkójọ `no_std` fún àwọn HSM àti káàdì ọlọ́gbọ́n, àti àwọn àpẹẹrẹ ìṣàfihàn arabara tí ó ń pa ìṣiṣẹ́pọ̀ àfọwọ́gbà mọ́.
-> - **Crypto-agility ni àfojúsùn tó dúró pẹ́.** Àwọn ààlà ìyàsọ́tọ̀ tó dúró ṣinṣin ń jẹ́ kí àwọn primitive yí padà láìsí àtúnkọ ohun-èlò — ẹ̀kọ́ tí ó pẹ́ ju algoríthìm kankan lọ.
+> - **Crypto-agility ni àfojúsùn tó dúró pẹ́.** Àwọn ààlà ìyàsọ́tọ̀ tó dúró ṣinṣin ń jẹ́ kí àwọn primitive yí padà láìsí àtúnkọ ohun-èlò: ẹ̀kọ́ tí ó pẹ́ ju algoríthìm kankan lọ.
 > - **Àwọn ìgbìmọ̀ ló gbé gbèsè náà.** DORA Abala 5 gbé ojúṣe ẹnìkọ̀ọ̀kan lé àwọn olùdarí lọ́wọ́; kóòdù ìrìnkiri tí a lè yẹ̀wò tí a sì lè wòye ni ẹ̀rí tí ó tẹ́ ẹ lọ́rùn.
 >
 ---
 
 ## Ìdí Tí Iṣẹ́ Orisun Ṣiṣi Yìí Fi Ṣe Pàtàkì ní 2026
 
-Bí crypto asymmetric ṣe ń súnmọ́ ìgbà àtijọ́ rẹ̀, ewu náà kò dúró de kíkọ́ kọ̀mpútà quantum tó lágbára nínú crypto. Àwọn ọ̀tá ń ṣe àwọn ìkọlù **"Store Now, Decrypt Later" (SNDL)** báyìí — wọ́n ń kórè àwọn ìṣàn ìjábọ̀ tí a ti pamọ́ ti àwọn ìdúnàdúrà báńkì ilé-iṣẹ́, àṣírí òwò, àti ìbánisọ̀rọ̀ àwọn ilé-iṣẹ́, pẹ̀lú èrò láti tú wọn nígbà tí agbára quantum bá dàgbà. Fún báńkì, gbogbo ìṣàfihàn àfọwọ́gbà tó wà lórí ẹ̀rọ lónìí jẹ́ ìfọ́ àṣírí tí ọjọ́ ìbúgbàù rẹ̀ ti sún síwájú.
+Bí crypto asymmetric ṣe ń súnmọ́ ìgbà àtijọ́ rẹ̀, ewu náà kò dúró de kíkọ́ kọ̀mpútà quantum tó lágbára nínú crypto. Àwọn ọ̀tá ń ṣe àwọn ìkọlù **"Store Now, Decrypt Later" (SNDL)** báyìí: wọ́n ń kórè àwọn ìṣàn ìjábọ̀ tí a ti pamọ́ ti àwọn ìdúnàdúrà báńkì ilé-iṣẹ́, àṣírí òwò, àti ìbánisọ̀rọ̀ àwọn ilé-iṣẹ́, pẹ̀lú èrò láti tú wọn nígbà tí agbára quantum bá dàgbà. Fún báńkì, gbogbo ìṣàfihàn àfọwọ́gbà tó wà lórí ẹ̀rọ lónìí jẹ́ ìfọ́ àṣírí tí ọjọ́ ìbúgbàù rẹ̀ ti sún síwájú.
 
 Àwọn alábojútó ti dáhùn pẹ̀lú àwọn ojúṣe gangan:
 
-1. **DORA Abala 6 (ìṣàkóso ewu ICT)** ń béèrè kí àwọn ilé-iṣẹ́ ya àwòrán, dá mọ̀, kí wọ́n sì dín àwọn àìlera kù káàkiri ohun-ìní crypto wọn — pẹ̀lú pàṣípààrọ̀ kọ́kọ́rọ́ asymmetric tí a sin sínú middleware tí ẹnikẹ́ni kò tíì ka sílẹ̀.
+1. **DORA Abala 6 (ìṣàkóso ewu ICT)** ń béèrè kí àwọn ilé-iṣẹ́ ya àwòrán, dá mọ̀, kí wọ́n sì dín àwọn àìlera kù káàkiri ohun-ìní crypto wọn: pẹ̀lú pàṣípààrọ̀ kọ́kọ́rọ́ asymmetric tí a sin sínú middleware tí ẹnikẹ́ni kò tíì ka sílẹ̀.
 2. **NIST FIPS 203 àti 204** ń gbé àwọn ìpilẹ̀ṣẹ̀ lẹ́yìn-quantum oníbiṣẹ́ kalẹ̀ fún ìfilọ́ kọ́kọ́rọ́ (ML-KEM) àti ìfọwọ́sí dígítà (ML-DSA), wọ́n sì ń fún àwọn ìgbìmọ̀ àyẹ̀wò ní ìwọ̀n tó ní ìpilẹ̀ṣẹ̀ tí a fi ń díwọ̀n ìtẹ̀síwájú ìrìnkiri.
 
-Ṣíṣe ìrìnkiri yìí láìsí dídá àwọn iṣẹ́ tó ń lọ lọ́wọ́ dúró nílò gbígbé kọjá àwọn ìwé ìlànà sí **ìgbékalẹ̀ crypto orisun ṣiṣi tí a lè yẹ̀wò**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") ń pèsè ìyẹn gan-an: ilé-ìkàwé Rust aláàbò-ìrántí tó bá FIPS 203 mu, tí ó sọ ìyípadà lẹ́yìn-quantum di ọ̀nà iṣẹ́ ìmọ̀-iṣẹ́ tí a lè wọ̀n tí a sì lè jẹ́rìí sí — ó sì ń yí ọ̀rọ̀ ìdókòwò ìmọ̀-ẹ̀rọ padà sí Èrè Ìfaradà tó dájú.
+Ṣíṣe ìrìnkiri yìí láìsí dídá àwọn iṣẹ́ tó ń lọ lọ́wọ́ dúró nílò gbígbé kọjá àwọn ìwé ìlànà sí **ìgbékalẹ̀ crypto orisun ṣiṣi tí a lè yẹ̀wò**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") ń pèsè ìyẹn gan-an: ilé-ìkàwé Rust aláàbò-ìrántí tó bá FIPS 203 mu, tí ó sọ ìyípadà lẹ́yìn-quantum di ọ̀nà iṣẹ́ ìmọ̀-iṣẹ́ tí a lè wọ̀n tí a sì lè jẹ́rìí sí, ó sì ń yí ọ̀rọ̀ ìdókòwò ìmọ̀-ẹ̀rọ padà sí Èrè Ìfaradà tó dájú.
 
 ## Gilasi Ìpalẹ̀mọ́
 
@@ -138,7 +138,7 @@ KyberLib jókòó sí ẹ̀yìn àwọn ààlà API tó dúró ṣinṣin, ó s�
 | **Èdè** | Ìmúṣẹ Rust aláàbò-ìrántí | Ó ń pa àwọn àìlera ìbàjẹ́-ìrántí (buffer overflow, use-after-free) tó wọ́pọ̀ nínú C/C++ run | Ìtànkálẹ̀ ìgbẹ́kẹ̀lé tó ń ba ìduroṣinṣin ẹ̀wọ̀n ìkọ́lé jẹ́ |
 | **Ìyàsọ́tọ̀** | Àwọn ààlà crypto-agile tó dúró ṣinṣin | Àwọn ohun-èlò ń yí algoríthìm padà lẹ́yìn interface ìṣọ̀kan bí àwọn ìpilẹ̀ṣẹ̀ ṣe ń dàgbà | Àwọn primitive tí a so mọ́ kóòdù tó ń fipá mú àtúnkọ ọwọ́ nínú gbogbo ìrìnkiri ọjọ́ iwájú |
 | **Ìfilọ́lẹ̀** | Àwọn ìṣàfihàn ìpamọ́ arabara | Ó ń pa àwọn KEM lẹ́yìn-quantum àti àwọn algoríthìm àfọwọ́gbà pọ̀ nínú àpò ìbòrí méjì | Pípàdánù ìṣiṣẹ́pọ̀ àtijọ́ tàbí ìyípadà ìṣètò láìfọ̀rọ̀sọ |
-| **Ìdánilójú** | Ìpilẹ̀ṣẹ̀ SLSA Level 3 àti àwọn ìdánwò tí a lè yẹ̀wò | Ó ń ṣe ìdánilójú orisun àti ìpilẹ̀ṣẹ̀ kóòdù; a lè ṣàyẹ̀wò àwọn àpẹẹrẹ ní ìlà-sí-ìlà | Eré ààbò — àwọn ilé-ìkàwé àpótí-dúdú tí àṣìṣe ìmúṣẹ wọn ń yọ jáde ní ibi iṣẹ́ gangan |
+| **Ìdánilójú** | Ìpilẹ̀ṣẹ̀ SLSA Level 3 àti àwọn ìdánwò tí a lè yẹ̀wò | Ó ń ṣe ìdánilójú orisun àti ìpilẹ̀ṣẹ̀ kóòdù; a lè ṣàyẹ̀wò àwọn àpẹẹrẹ ní ìlà-sí-ìlà | Eré ààbò: àwọn ilé-ìkàwé àpótí-dúdú tí àṣìṣe ìmúṣẹ wọn ń yọ jáde ní ibi iṣẹ́ gangan |
 
 ## Àwọn Àmì Ìṣiṣẹ́ Láti Tẹ̀lé
 
@@ -154,17 +154,17 @@ Fífi ìbámu lẹ́yìn-quantum hàn fún àwọn ìgbìmọ̀ alábojútó àt
 
 ## Ìdí Tí Rust Fi Ṣe Pàtàkì fún Crypto Lẹ́yìn-Quantum
 
-Ṣíṣe ìmúṣẹ àwọn algoríthìm lẹ́yìn-quantum bíi ML-KEM nílò àwọn iṣẹ́ ìṣirò ìpele-ìsàlẹ̀ tó díjú lórí àwọn òrùka polynomial. Ní ìtàn, ṣíṣe àwọn iṣẹ́ yẹn ní ìyára ibi-iṣẹ́ túmọ̀ sí C/C++ tàbí assembly tí a fi ọwọ́ kọ — ojú ìkọlù ńlá fún ìbàjẹ́ ìrántí, nínú kóòdù gan-an tí báńkì kò lè fara da àṣìṣe rẹ̀.
+Ṣíṣe ìmúṣẹ àwọn algoríthìm lẹ́yìn-quantum bíi ML-KEM nílò àwọn iṣẹ́ ìṣirò ìpele-ìsàlẹ̀ tó díjú lórí àwọn òrùka polynomial. Ní ìtàn, ṣíṣe àwọn iṣẹ́ yẹn ní ìyára ibi-iṣẹ́ túmọ̀ sí C/C++ tàbí assembly tí a fi ọwọ́ kọ: ojú ìkọlù ńlá fún ìbàjẹ́ ìrántí, nínú kóòdù gan-an tí báńkì kò lè fara da àṣìṣe rẹ̀.
 
 Rust yí ìdúró ààbò ti iṣẹ́ ìmọ̀-iṣẹ́ crypto padà ní ọ̀nà gangan mẹ́ta:
 
 1. **Ààbò ìrántí ní àkókò àkójọ.** Àwòkọ́ṣe ìnini Rust ń ṣe ìdánilójú pé a dí àwọn buffer overflow, double free, àti àṣìṣe use-after-free lọ́wọ́ ní àkókò àkójọ. Ìyẹn ṣe pàtàkì gidigidi fún àwọn ilé-ìkàwé lẹ́yìn-quantum, níbi tí ìwọ̀n kọ́kọ́rọ́ àti ciphertext ti tóbi ju ti àfọwọ́gbà lọ ní pàtàkì.
 2. **Ìyàsọ́tọ̀ aláìlówó tó dájú.** Rust ń ṣàkójọ sí kóòdù ẹ̀rọ ìbílẹ̀ láìsí olùkó-pàǹtírí, nítorí náà ìyára ìṣiṣẹ́ àti ìwọ̀n ìrántí bá àwọn ilé-ìkàwé orísun-C mu tàbí kọjá wọn nígbà tí ó ń pa ààbò mọ́.
-3. **Ìbámu `no_std`.** KyberLib ń ṣàkójọ láìsí ilé-ìkàwé ìpilẹ̀ Rust, nítorí náà ó ń ṣiṣẹ́ ní àwọn àyíká aláàlà, oníbárè-irin — pẹ̀lú àwọn Hardware Security Module àti káàdì ọlọ́gbọ́n — ó sì ń pa crypto onípele-báńkì mọ́ sínú àwọn ààlà ààbò ti ara.
+3. **Ìbámu `no_std`.** KyberLib ń ṣàkójọ láìsí ilé-ìkàwé ìpilẹ̀ Rust, nítorí náà ó ń ṣiṣẹ́ ní àwọn àyíká aláàlà, oníbárè-irin, pẹ̀lú àwọn Hardware Security Module àti káàdì ọlọ́gbọ́n, ó sì ń pa crypto onípele-báńkì mọ́ sínú àwọn ààlà ààbò ti ara.
 
 ## Ìpalẹ̀mọ́ Ètò Crypto-Agile
 
-Ọ̀nà ìkùnà àtọwọ́dọ́wọ́ nínú àwọn ìrìnkiri crypto ni sísopọ̀ mọ́ kóòdù: àwọn àbá tó jẹ mọ́ algoríthìm kan tí a fi sínú ìrònú ohun-èlò tààrà, tí a sì tún ṣàwárí pẹ̀lú ìrora ní gbogbo ìyípadà. Àfojúsùn tó dúró pẹ́ fún 2026 ni **crypto-agility** — ìpele ìyàsọ́tọ̀ tí ó ń wo àwọn algoríthìm gẹ́gẹ́ bí àwọn module tí a lè yí padà lẹ́yìn interface tó dúró ṣinṣin, kí ìrìnkiri tó kàn jẹ́ àyípadà ìṣètò dípò àtúnkọ gbogbo ohun-ìní.
+Ọ̀nà ìkùnà àtọwọ́dọ́wọ́ nínú àwọn ìrìnkiri crypto ni sísopọ̀ mọ́ kóòdù: àwọn àbá tó jẹ mọ́ algoríthìm kan tí a fi sínú ìrònú ohun-èlò tààrà, tí a sì tún ṣàwárí pẹ̀lú ìrora ní gbogbo ìyípadà. Àfojúsùn tó dúró pẹ́ fún 2026 ni **crypto-agility**: ìpele ìyàsọ́tọ̀ tí ó ń wo àwọn algoríthìm gẹ́gẹ́ bí àwọn module tí a lè yí padà lẹ́yìn interface tó dúró ṣinṣin, kí ìrìnkiri tó kàn jẹ́ àyípadà ìṣètò dípò àtúnkọ gbogbo ohun-ìní.
 
 Ìtòlẹ́sẹẹsẹ tó wà nísàlẹ̀ fi hàn bí ìbòrí crypto-agile KyberLib ṣe ń ṣàkóso ìṣàfihàn pàṣípààrọ̀ kọ́kọ́rọ́ arabara (àfọwọ́gbà pẹ̀lú lẹ́yìn-quantum):
 
@@ -213,7 +213,7 @@ sequenceDiagram
 
 Ààbò lẹ́yìn-quantum kìí ṣe ọ̀rọ̀ ìpamọ́ ti ọ́fíìsì ẹ̀yìn; ó jẹ́ ọ̀rọ̀ ìṣàkóso yàrá ìgbìmọ̀ pẹ̀lú àbájáde ti ara ẹni. Àwọn alákòóso àgbà gbọ́dọ̀ gbé ìrìnkiri náà ka orí ojúṣe aláṣẹ:
 
-- **DORA Abala 5 (ìṣàkóso àti ètò-ajọ)** gbé ojúṣe ẹnìkọ̀ọ̀kan fún ààbò ICT lé ìgbìmọ̀ àwọn olùdarí lọ́wọ́. Àwọn ìdánwò orisun ṣiṣi tí a lè wòye ni ẹ̀rí tààrà tí àyẹ̀wò gbèsè-ẹnìkọ̀ọ̀kan ń béèrè — "a yan ìmúṣẹ FIPS 203 tí a lè yẹ̀wò, àwọn ìṣiṣẹ́ ìbámu rẹ̀ sì rèé" jẹ́ ìdáhùn tí a lè gbèjà; "olùtà wa fi wá lọ́kàn balẹ̀" kìí ṣe bẹ́ẹ̀.
+- **DORA Abala 5 (ìṣàkóso àti ètò-ajọ)** gbé ojúṣe ẹnìkọ̀ọ̀kan fún ààbò ICT lé ìgbìmọ̀ àwọn olùdarí lọ́wọ́. Àwọn ìdánwò orisun ṣiṣi tí a lè wòye ni ẹ̀rí tààrà tí àyẹ̀wò gbèsè-ẹnìkọ̀ọ̀kan ń béèrè: "a yan ìmúṣẹ FIPS 203 tí a lè yẹ̀wò, àwọn ìṣiṣẹ́ ìbámu rẹ̀ sì rèé" jẹ́ ìdáhùn tí a lè gbèjà; "olùtà wa fi wá lọ́kàn balẹ̀" kìí ṣe bẹ́ẹ̀.
 - **Ìṣàkóso ewu àwòkọ́ṣe (US Fed SR 11-7 / UK PRA SS1/23)** kan àwọn ètò ìbòrí crypto gẹ́gẹ́ bí ó ti kan àwọn àwòkọ́ṣe ìdíyelé. Àwọn ìpele ìyàsọ́tọ̀ gbọ́dọ̀ kọjá nínú ìjẹ́rìí MRM, pẹ̀lú ìṣiṣẹ́ lábẹ́ àwọn ipò ìdàrúdàpọ̀ tó le gan-an.
 - **Olú-owó ewu-ìṣiṣẹ́ Basel III** ń san èrè fún ìdàgbàsókè ìṣàkóso tí a fi hàn. Àwọn ìṣàfihàn arabara tí a ti dán wò ń rẹ profaìlì ewu ìṣiṣẹ́ ilé-iṣẹ́ sílẹ̀ ní ìgbà pípẹ́, wọ́n ń gé owó àfikún olú-owó kù, wọ́n sì ń tú agbára ìwé-ìṣirò sílẹ̀ fún ìfilọ́lẹ̀ ìṣúra tó ń ṣiṣẹ́.
 
@@ -225,7 +225,7 @@ sequenceDiagram
 
 ### Àwọn Báńkì Ìdúnàdúrà àti ti Ilé-iṣẹ́
 
-Àṣírí káàkiri àwọn ojú-ọ̀nà ìsanwó ni ìpilẹ̀ òwò wọn. Nítorí pé KyberLib ń ṣàkójọ sí àwọn àfojúsùn `no_std` oníbárè-irin, àwọn báńkì ìdúnàdúrà lè fi àwọn ìṣàfihàn lẹ́yìn-quantum lọ́lẹ̀ tààrà sínú ohun-èlò ìtọ́sọ́nà-ìsanwó àti ìṣàkóso-omi-owó ti etí nẹ́tíwọ́ọ̀kì — kìí ṣe nínú ìpele ohun-èlò nìkan.
+Àṣírí káàkiri àwọn ojú-ọ̀nà ìsanwó ni ìpilẹ̀ òwò wọn. Nítorí pé KyberLib ń ṣàkójọ sí àwọn àfojúsùn `no_std` oníbárè-irin, àwọn báńkì ìdúnàdúrà lè fi àwọn ìṣàfihàn lẹ́yìn-quantum lọ́lẹ̀ tààrà sínú ohun-èlò ìtọ́sọ́nà-ìsanwó àti ìṣàkóso-omi-owó ti etí nẹ́tíwọ́ọ̀kì: kìí ṣe nínú ìpele ohun-èlò nìkan.
 
 ### Àwọn Báńkì Àgbègbè àti Kékeré
 

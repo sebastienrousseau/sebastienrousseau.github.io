@@ -15,7 +15,7 @@ already checks the ``inLanguage`` localisation; this gate is the complementary
   3. Every page that publishes an article node exposes at least one with
      ``datePublished`` **and** ``image`` (the primary article schema).
   4. Every ``FAQPage`` node carries a non-empty ``mainEntity`` of ``Question``
-     nodes, each with an answer — so the FAQ rich result can render.
+     nodes, each with an answer, so the FAQ rich result can render.
 
 HTML comments are stripped before extraction: the CSP explainer comment
 mentions "JSON-LD blocks" and would otherwise be mis-parsed as a block.
@@ -118,7 +118,7 @@ def _page_defects(html: str) -> list[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
     bad: dict[str, list[str]] = {}
     scanned = 0
@@ -139,7 +139,7 @@ def main() -> int:
         if len(bad) > 30:
             print(f"  …and {len(bad) - 30} more pages", file=sys.stderr)
         return 1
-    print(f"ok: structured data valid + complete — {scanned} pages scanned")
+    print(f"ok: structured data valid + complete, {scanned} pages scanned")
     return 0
 
 

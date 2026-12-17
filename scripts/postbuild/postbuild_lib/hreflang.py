@@ -5,7 +5,7 @@
 
 Split from article_furniture (Phase 4.1, step 2) atop the _i18n base. Imports
 the i18n foundation from postbuild_lib._i18n and three shared HTML constants
-from article_furniture (one-directional — article_furniture does not import
+from article_furniture (one-directional: article_furniture does not import
 this module).
 """
 
@@ -57,7 +57,7 @@ def build_fr_title_index(pages: list[Path]) -> dict[str, str]:
 #
 # Public because three passes strip hreflang before re-emitting it and each
 # had grown its own copy. Two of those copies used ``[^/]*/>``, which can
-# never match a real tag — every ``https://`` href contains a slash — so the
+# never match a real tag, every ``https://`` href contains a slash, so the
 # strip silently did nothing and the cluster was appended again on every
 # run. One copy was fixed in place; postbuild_transforms kept the broken
 # form, which is how topic and locale-home pages reached 435 hreflang links
@@ -126,84 +126,16 @@ def _alternates_for_en_slug(
     return alts
 
 
+# The five published languages (ADR-0015, amendment of 17 December 2026).
+# The thirty retired ones were dropped; git history holds their strings.
 _LANG_SWITCH_STRINGS: dict[str, tuple[str, str]] = {
     "en": ("This post is also available in", "Available languages"),
     "fr": ("Cet article est aussi disponible en", "Langues disponibles"),
     "es": ("Este artículo también está disponible en", "Idiomas disponibles"),
     "de": ("Dieser Artikel ist auch verfügbar auf", "Verfügbare Sprachen"),
-    "it": ("Questo articolo è disponibile anche in", "Lingue disponibili"),
-    "pt-br": ("Este artigo também está disponível em", "Idiomas disponíveis"),
-    "nl": ("Dit artikel is ook beschikbaar in", "Beschikbare talen"),
     "ja": ("この記事は次の言語でもご覧いただけます", "対応言語"),
-    "zh-hans": ("本文亦提供以下语言版本", "可用语言"),
-    "zh-hant": ("本文亦提供以下語言版本", "可用語言"),
-    "ko": ("이 글은 다음 언어로도 제공됩니다", "지원 언어"),
-    "ar": ("هذه المقالة متوفرة أيضًا باللغات", "اللغات المتوفرة"),
-    "ru": ("Эта статья также доступна на", "Доступные языки"),
-    "pl": ("Ten artykuł jest również dostępny w", "Dostępne języki"),
-    "cs": ("Tento článek je k dispozici také v", "Dostupné jazyky"),
-    "uk": ("Ця стаття також доступна", "Доступні мови"),
-    "ro": ("Acest articol este disponibil și în", "Limbi disponibile"),
-    "tr": ("Bu makale şu dillerde de mevcuttur", "Mevcut diller"),
-    "he": ("מאמר זה זמין גם בשפות", "שפות זמינות"),
-    "hi": ("यह लेख इन भाषाओं में भी उपलब्ध है", "उपलब्ध भाषाएँ"),
-    "bn": ("এই নিবন্ধটি এই ভাষাগুলিতেও উপলব্ধ", "উপলব্ধ ভাষাসমূহ"),
-    "id": ("Artikel ini juga tersedia dalam", "Bahasa yang tersedia"),
-    "vi": ("Bài viết này cũng có sẵn bằng", "Ngôn ngữ có sẵn"),
-    "th": ("บทความนี้มีให้ในภาษาต่อไปนี้ด้วย", "ภาษาที่ใช้ได้"),
-    "fil": ("Available rin ang artikulong ito sa", "Mga available na wika"),
-    "ha": ("Wannan labarin yana samuwa kuma a cikin", "Harsunan da ake samu"),
-    "yo": ("Àpilẹ̀kọ yìí tún wà ní", "Àwọn èdè tó wà"),
-    "sv": ("Den här artikeln finns även på", "Tillgängliga språk"),
-    # Planned locales (issue #360). Present so the article-level switcher
-    # renders correctly the moment each locale's content backfill lands;
-    # inert while the locale is active=False (data-driven — only appears
-    # for articles that actually have a translation).
-    "fa": ("این مقاله به زبان‌های زیر نیز در دسترس است", "زبان‌های موجود"),
-    "mr": ("हा लेख या भाषांमध्येही उपलब्ध आहे", "उपलब्ध भाषा"),
-    "ta": ("இந்தக் கட்டுரை பின்வரும் மொழிகளிலும் கிடைக்கிறது", "கிடைக்கும் மொழிகள்"),
-    "te": ("ఈ కథనం ఈ భాషల్లో కూడా అందుబాటులో ఉంది", "అందుబాటులో ఉన్న భాషలు"),
-    "ms": ("Artikel ini juga tersedia dalam", "Bahasa yang tersedia"),
-    "el": ("Αυτό το άρθρο είναι επίσης διαθέσιμο στα", "Διαθέσιμες γλώσσες"),
-    "hu": ("Ez a cikk a következő nyelveken is elérhető", "Elérhető nyelvek"),
 }
-_LANG_SWITCH_ORDER: tuple[str, ...] = (
-    "fr",
-    "es",
-    "de",
-    "it",
-    "pt-br",
-    "nl",
-    "ja",
-    "zh-hans",
-    "zh-hant",
-    "ko",
-    "ar",
-    "ru",
-    "pl",
-    "cs",
-    "uk",
-    "ro",
-    "tr",
-    "he",
-    "hi",
-    "bn",
-    "id",
-    "vi",
-    "th",
-    "fil",
-    "ha",
-    "yo",
-    "sv",
-    "fa",
-    "mr",
-    "ta",
-    "te",
-    "ms",
-    "el",
-    "hu",
-    "en",
-)
+_LANG_SWITCH_ORDER: tuple[str, ...] = ("fr", "es", "de", "ja", "en")
 _LANG_SWITCH_INSERT_RE = re.compile(
     r"(</section>)(\s*<main\b)",
     re.IGNORECASE,
@@ -249,7 +181,7 @@ def inject_lang_switcher(
     and the article body.
 
     Surfaces the 28-locale advantage to readers as content, not chrome.
-    Different from the site-wide ``.ap-lang-item`` dropdown — that's nav
+    Different from the site-wide ``.ap-lang-item`` dropdown: that's nav
     furniture; this is editorial. Both can coexist on the same page.
 
     Idempotent. Skips:

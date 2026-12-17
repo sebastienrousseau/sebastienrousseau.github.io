@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, endereço estruturado, CBPR+, produtos de dados de pagamento, códigos de finalidade, tesouraria corporativa, conciliação, triagem de sanções, detecção de fraude"
 language: "pt-br"
-excerpt: "ISO 20022 após a migração não é encerramento de projeto — é o início de uma oportunidade de produto de dados. Endereços estruturados, códigos de finalidade, detalhes de fatura e eventos de status ricos viram produtos de conciliação, fraude, liquidez e compliance. A pergunta de 2026 é disciplina de design: quais dados de pagamento sustentam qual fluxo de trabalho do cliente, precificados para qual corporativo."
+excerpt: "ISO 20022 após a migração não é encerramento de projeto: é o início de uma oportunidade de produto de dados. Endereços estruturados, códigos de finalidade, detalhes de fatura e eventos de status ricos viram produtos de conciliação, fraude, liquidez e compliance. A pergunta de 2026 é disciplina de design: quais dados de pagamento sustentam qual fluxo de trabalho do cliente, precificados para qual corporativo."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "pt_BR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "O blueprint de produtos ISO 20022 para 2026 — endereços estruturados, códigos de finalidade, informação de remessa enriquecida, conciliação, triagem de sanções, reparo de pagamento e analytics de tesouraria."
+item_description: "O blueprint de produtos ISO 20022 para 2026: endereços estruturados, códigos de finalidade, informação de remessa enriquecida, conciliação, triagem de sanções, reparo de pagamento e analytics de tesouraria."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "O blueprint de produtos ISO 20022 para 2026 — endereços estruturados, códigos de finalidade, informação de remessa enriquecida, conciliação, triagem de sanções, reparo de pagamento e analytics de tesouraria."
+twitter_description: "O blueprint de produtos ISO 20022 para 2026: endereços estruturados, códigos de finalidade, informação de remessa enriquecida, conciliação, triagem de sanções, reparo de pagamento e analytics de tesouraria."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotipo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>Resumo.</strong> ISO 20022 após a migração não é encerramento de projeto — é o início de uma oportunidade de produto de dados. Endereços estruturados, códigos de finalidade, detalhes de fatura, mensagens de investigação e eventos de status ricos viram produtos de conciliação, fraude, liquidez, compliance e analytics pelos quais corporativos pagarão prêmio. A pergunta estratégica para 2026 nos bancos é disciplina de design: qual produto de dados de pagamento sustenta qual fluxo de trabalho do cliente, quais controles operam na velocidade do fluxo e como precificar a orquestração. Bancos que tratam o ISO 20022 como migração concluída perdem o dividendo de dados; bancos que o tratam como plataforma de produto o capitalizam.</p>
+<p class="post-lead-tldr"><strong>Resumo.</strong> ISO 20022 após a migração não é encerramento de projeto: é o início de uma oportunidade de produto de dados. Endereços estruturados, códigos de finalidade, detalhes de fatura, mensagens de investigação e eventos de status ricos viram produtos de conciliação, fraude, liquidez, compliance e analytics pelos quais corporativos pagarão prêmio. A pergunta estratégica para 2026 nos bancos é disciplina de design: qual produto de dados de pagamento sustenta qual fluxo de trabalho do cliente, quais controles operam na velocidade do fluxo e como precificar a orquestração. Bancos que tratam o ISO 20022 como migração concluída perdem o dividendo de dados; bancos que o tratam como plataforma de produto o capitalizam.</p>
 <p class="post-lead-heading"><strong>Pontos-chave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>O dividendo de dados é real.</strong> Endereços estruturados + códigos de finalidade + informação de remessa + eventos de status ricos são substrato comercial, não apenas campos de compliance.</li>
-  <li><strong>Produto acima de migração.</strong> Com o 20022 em produção, a pergunta passa de "migramos?" para "quais produtos de dados construímos?" — conciliação, sinais de fraude, previsões de liquidez, evidências de compliance.</li>
-  <li><strong>Tempo real é o destravamento.</strong> Dados 20022 só entregam valor se fluem na velocidade do fluxo de trabalho para a tomada de decisão — relatórios em batch desperdiçam o investimento em dados estruturados.</li>
+  <li><strong>Produto acima de migração.</strong> Com o 20022 em produção, a pergunta passa de "migramos?" para "quais produtos de dados construímos?": conciliação, sinais de fraude, previsões de liquidez, evidências de compliance.</li>
+  <li><strong>Tempo real é o destravamento.</strong> Dados 20022 só entregam valor se fluem na velocidade do fluxo de trabalho para a tomada de decisão: relatórios em batch desperdiçam o investimento em dados estruturados.</li>
   <li><strong>O prêmio está na orquestração.</strong> Bancos que roteiam dados enriquecidos pelo 20022 por uma única camada de orquestração precificam acima de bancos que enviam um CSV.</li>
   <li><strong>Fragmentação é o inimigo.</strong> Silos por trilho ou por produto perdem a inteligência cross-rail que o 20022 foi desenhado para habilitar.</li>
 </ul>
@@ -179,7 +179,7 @@ ISO 20022 pós-migração é, em última instância, uma questão de arquitetura
 
 **Por que esse tema é urgente em 2026?**
 
-Porque os sinais relevantes — infraestrutura, regulação e demanda do cliente — convergiram. O que era experimentação opcional vira parte do modelo operacional bancário.
+Porque os sinais relevantes (infraestrutura, regulação e demanda do cliente) convergiram. O que era experimentação opcional vira parte do modelo operacional bancário.
 
 **Qual o maior risco de implementação?**
 

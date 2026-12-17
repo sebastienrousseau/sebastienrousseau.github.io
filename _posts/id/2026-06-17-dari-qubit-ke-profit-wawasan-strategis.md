@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tampilan panggung dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact di London — melambangkan transisi teknologi kuantum dari riset fisika menjadi alur kerja siap-enterprise"
+banner_alt: "Tampilan panggung dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact di London: melambangkan transisi teknologi kuantum dari riset fisika menjadi alur kerja siap-enterprise"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Hak Cipta 2025 - 2026 - Sebastien Rousseau. Seluruh hak cipta dilindungi."
 date: "June 17, 2026"
-description: "Wawasan ruang dewan dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact — lonjakan pendanaan $1,3 miliar, tumpukan hibrida tanpa-penyesalan, urgensi migrasi kriptografi pasca-kuantum, komersialisasi penginderaan kuantum, dan arahan HSBC bahwa menunggu adalah kesalahan yang tidak terpaksa."
+description: "Wawasan ruang dewan dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact: lonjakan pendanaan $1,3 miliar, tumpukan hibrida tanpa-penyesalan, urgensi migrasi kriptografi pasca-kuantum, komersialisasi penginderaan kuantum, dan arahan HSBC bahwa menunggu adalah kesalahan yang tidak terpaksa."
 format-detection: "telephone=no"
 hreflang: "id"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Teknologi"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Wawasan ruang dewan dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact — lonjakan pendanaan $1,3 miliar, tumpukan hibrida tanpa-penyesalan, urgensi migrasi kriptografi pasca-kuantum, komersialisasi penginderaan kuantum, dan arahan HSBC bahwa menunggu adalah kesalahan yang tidak terpaksa."
+item_description: "Wawasan ruang dewan dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact: lonjakan pendanaan $1,3 miliar, tumpukan hibrida tanpa-penyesalan, urgensi migrasi kriptografi pasca-kuantum, komersialisasi penginderaan kuantum, dan arahan HSBC bahwa menunggu adalah kesalahan yang tidak terpaksa."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Wawasan ruang dewan dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact — lonjakan pendanaan $1,3 miliar, tumpukan hibrida tanpa-penyesalan, urgensi migrasi kriptografi pasca-kuantum, komersialisasi penginderaan kuantum, dan arahan HSBC bahwa menunggu adalah kesalahan yang tidak terpaksa."
+twitter_description: "Wawasan ruang dewan dari KTT Commercialising Quantum Global 2026 Tahunan ke-5 Economist Impact: lonjakan pendanaan $1,3 miliar, tumpukan hibrida tanpa-penyesalan, urgensi migrasi kriptografi pasca-kuantum, komersialisasi penginderaan kuantum, dan arahan HSBC bahwa menunggu adalah kesalahan yang tidak terpaksa."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr Intallura berpendapat bahwa pendekatan "tunggu-dan-lihat" yang umum di kalang
 
 - **ROI jangka pendek itu nyata.** Dalam pengujian empiris, HSBC telah mengungguli model yang saat ini berjalan di produksi, menghubungkan pekerjaan kuantum ke bagian lain bisnis, menggunakan kuantum untuk memperdalam hubungan dengan beberapa klien terbesarnya, dan menarik bisnis baru yang signifikan ke **HSBC Innovation Banking**.
 - **Kuantum adalah kurva adopsi yang curam.** Membangun kapabilitas, menetapkan strategi, mengamankan pendanaan, dan menjalankan siklus eksperimen di dalam organisasi yang sangat teregulasi bukan usaha singkat. Proses harus diuji dan diadaptasi secara sistematis untuk teknologi ini.
-- **Kuantum adalah ekosistem.** Tidak ada pemain tunggal yang sampai di sana sendirian. Setiap makalah riset, POC, dan uji coba yang dijalankan HSBC telah dilakukan dalam kolaborasi erat dengan penyedia kuantum — dan dalam beberapa kasus, kolaborasi meluas ke akademisi, regulator, dan pemerintah.
+- **Kuantum adalah ekosistem.** Tidak ada pemain tunggal yang sampai di sana sendirian. Setiap makalah riset, POC, dan uji coba yang dijalankan HSBC telah dilakukan dalam kolaborasi erat dengan penyedia kuantum: dan dalam beberapa kasus, kolaborasi meluas ke akademisi, regulator, dan pemerintah.
 
 **Arahan ruang dewan penutup:** *"Kapabilitas yang Anda butuhkan pada hari pertama toleransi kesalahan adalah kapabilitas yang Anda bangun sekarang."*
 
@@ -228,7 +228,7 @@ Untuk menerjemahkan wawasan KTT Commercialising Quantum Global 2026 menjadi nila
 ## 07. Pertanyaan yang Sering Diajukan
 
 **Apa itu "harvest now, decrypt later" (SNDL) dan mengapa hal ini penting hari ini?**
-SNDL adalah praktik mencegat dan menyimpan data terenkripsi hari ini, dengan niat untuk mendekripsinya nanti setelah komputer kuantum yang relevan secara kriptografis tersedia. Dataset sensitif berumur panjang — kekayaan intelektual, catatan pelanggan, komunikasi pemerintah — sudah menjadi sasaran. Migrasi ke NIST ML-KEM adalah keputusan fidusia yang tidak dapat ditunda oleh dewan.
+SNDL adalah praktik mencegat dan menyimpan data terenkripsi hari ini, dengan niat untuk mendekripsinya nanti setelah komputer kuantum yang relevan secara kriptografis tersedia. Dataset sensitif berumur panjang (kekayaan intelektual, catatan pelanggan, komunikasi pemerintah) sudah menjadi sasaran. Migrasi ke NIST ML-KEM adalah keputusan fidusia yang tidak dapat ditunda oleh dewan.
 
 **Mengapa penginderaan kuantum menjadi gelombang komersial pertama, bukan komputasi?**
 Sensor kuantum mengukur konstanta fisik dengan presisi sub-atomik dan tidak memerlukan perangkat keras toleran-kesalahan yang dibutuhkan komputasi kuantum. Jam kuantum, gravimeter, dan sensor inersial sudah berada dalam penerapan uji coba untuk navigasi independen GPS, jaringan energi ultra-stabil, dan komunikasi luar angkasa.

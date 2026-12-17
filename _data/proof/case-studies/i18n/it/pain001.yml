@@ -1,5 +1,5 @@
-title: "pain001 — automazione dei file di pagamento ISO 20022"
-banner_alt: "Vista aerea della città al tramonto — a simboleggiare l'automazione strutturata dei file di pagamento secondo ISO 20022 attraverso le reti di compensazione globali"
+title: "pain001: automazione dei file di pagamento ISO 20022"
+banner_alt: "Vista aerea della città al tramonto: a simboleggiare l'automazione strutturata dei file di pagamento secondo ISO 20022 attraverso le reti di compensazione globali"
 sector: "Open source · Tesoreria aziendale · ISO 20022"
 role: "Autore e manutentore"
 status: "In produzione, attivamente mantenuto"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   «Citato nel white paper EPAA Quantum-Safe Payments (settembre 2025).
-  Open source, sottoposto ad audit fin dal primo giorno — nessun
+  Open source, sottoposto ad audit fin dal primo giorno: nessun
   traduttore proprietario tra il vostro ERP e la rete di compensazione.»
 
 problem: >
@@ -30,7 +30,7 @@ what_i_built: >
   Una libreria Python open source che genera messaggi ISO 20022 pain.001
   (Customer Credit Transfer Initiation) convalidati da CSV / SQLite /
   Parquet. Validazione XSD pre-invio, checksum IBAN / BIC, mascheratura
-  dei dati personali e piena conformità allo schema XSD — il tutto
+  dei dati personali e piena conformità allo schema XSD: il tutto
   all'interno di un flusso Python che si inserisce nelle pipeline ERP e
   di tesoreria esistenti.
 
@@ -42,7 +42,7 @@ rigour:
   - metric: "Validatori inclusi"
     value: "Cifra di controllo IBAN + checksum BIC e LEI (ISO 7064 Modulo 97-10)"
   - metric: "Licenza"
-    value: "Apache-2.0 / MIT — liberamente utilizzabile, modificabile, verificabile"
+    value: "Apache-2.0 / MIT: liberamente utilizzabile, modificabile, verificabile"
 
 validation:
   - "Citato nel white paper EPAA Quantum-Safe Payments (settembre 2025)"

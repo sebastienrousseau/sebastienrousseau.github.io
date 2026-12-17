@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Widok sceny ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026 w Londynie — symbolizujący przejście technologii kwantowej od badań w fizyce do gotowych do wdrożenia przepływów pracy w przedsiębiorstwie"
+banner_alt: "Widok sceny ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026 w Londynie: symbolizujący przejście technologii kwantowej od badań w fizyce do gotowych do wdrożenia przepływów pracy w przedsiębiorstwie"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Wnioski dla zarządu ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026 — fala finansowania 1,3 mld USD, stosy hybrydowe „bez żalu”, pilność migracji kryptografii post-kwantowej, komercjalizacja sensoryki kwantowej i dyrektywa HSBC, że bezczynność to błąd na własne życzenie."
+description: "Wnioski dla zarządu ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026: fala finansowania 1,3 mld USD, stosy hybrydowe „bez żalu”, pilność migracji kryptografii post-kwantowej, komercjalizacja sensoryki kwantowej i dyrektywa HSBC, że bezczynność to błąd na własne życzenie."
 format-detection: "telephone=no"
 hreflang: "pl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Wnioski dla zarządu ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026 — fala finansowania 1,3 mld USD, stosy hybrydowe „bez żalu”, pilność migracji kryptografii post-kwantowej, komercjalizacja sensoryki kwantowej i dyrektywa HSBC, że bezczynność to błąd na własne życzenie."
+item_description: "Wnioski dla zarządu ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026: fala finansowania 1,3 mld USD, stosy hybrydowe „bez żalu”, pilność migracji kryptografii post-kwantowej, komercjalizacja sensoryki kwantowej i dyrektywa HSBC, że bezczynność to błąd na własne życzenie."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Wnioski dla zarządu ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026 — fala finansowania 1,3 mld USD, stosy hybrydowe „bez żalu”, pilność migracji kryptografii post-kwantowej, komercjalizacja sensoryki kwantowej i dyrektywa HSBC, że bezczynność to błąd na własne życzenie."
+twitter_description: "Wnioski dla zarządu ze szczytu Economist Impact 5th Annual Commercialising Quantum Global 2026: fala finansowania 1,3 mld USD, stosy hybrydowe „bez żalu”, pilność migracji kryptografii post-kwantowej, komercjalizacja sensoryki kwantowej i dyrektywa HSBC, że bezczynność to błąd na własne życzenie."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
@@ -153,7 +153,7 @@ Liderzy technologii muszą monitorować konkretne, mierzalne wskaźniki rynkowe 
 | **Fala finansowania kwantowego** | 1,3 mld USD pozyskane globalnie w pierwszych pięciu miesiącach 2026 | Return on Resilience (RoR) | Przekierować budżety ze spekulatywnych pilotów na hybrydowe obciążenia kwantowo-klasyczne „bez żalu”. |
 | **Ekspozycja na deszyfrowanie danych** | 100% danych szyfrowanych przesyłanych kanałami publicznymi narażone na zbieranie SNDL | DORA art. 6 (bezpieczeństwo ICT) | Wdrożyć narzędzia wykrywania kryptografii w celu identyfikacji podatnych kluczy RSA/ECC w całym majątku. |
 | **Suwerenna infrastruktura** | Alokacja 2,5 mld GBP w ramach UK National Quantum Strategy | UK Quantum Missions / Lord Vallance | Nawiązać lokalne partnerstwa z krajowymi superklastrami, takimi jak NQCC. |
-| **Terminy zgodności** | 14 listopada 2026 — przejście SWIFT na adres strukturalny | Dyrektywa SWIFT SR 2026 | Oczyścić i sformatować bazy danych międzybankowych zgodnie ze strukturalnymi specyfikacjami XML. |
+| **Terminy zgodności** | 14 listopada 2026: przejście SWIFT na adres strukturalny | Dyrektywa SWIFT SR 2026 | Oczyścić i sformatować bazy danych międzybankowych zgodnie ze strukturalnymi specyfikacjami XML. |
 
 ## 04. Pogłębione spojrzenie na kluczowe wątki szczytu
 
@@ -189,7 +189,7 @@ Dr Intallura argumentował, że powszechne wśród instytucji finansowych podej�
 
 - **Krótkoterminowy ROI jest realny.** W testach empirycznych HSBC przewyższył modele aktualnie działające w produkcji, połączył pracę kwantową z innymi obszarami biznesu, wykorzystał kwanty do pogłębienia relacji z największymi klientami i przyciągnął znaczący nowy biznes do **HSBC Innovation Banking**.
 - **Kwanty to stroma krzywa adopcji.** Budowanie kompetencji, ustalanie strategii, zabezpieczanie finansowania i prowadzenie cykli eksperymentów wewnątrz silnie regulowanej organizacji nie jest krótkim przedsięwzięciem. Procesy muszą być systematycznie testowane i adaptowane pod technologię.
-- **Kwanty to ekosystem.** Żaden pojedynczy gracz nie dotrze tam samodzielnie. Każdy artykuł badawczy, POC i pilot zrealizowany przez HSBC powstał w ścisłej współpracy z dostawcą rozwiązań kwantowych — a w niektórych przypadkach współpraca obejmuje środowisko akademickie, regulatorów i rządy.
+- **Kwanty to ekosystem.** Żaden pojedynczy gracz nie dotrze tam samodzielnie. Każdy artykuł badawczy, POC i pilot zrealizowany przez HSBC powstał w ścisłej współpracy z dostawcą rozwiązań kwantowych: a w niektórych przypadkach współpraca obejmuje środowisko akademickie, regulatorów i rządy.
 
 **Końcowa dyrektywa dla zarządu:** *„Zdolności, których będą Państwo potrzebować pierwszego dnia odporności na błędy, to zdolności, które buduje się dziś”.*
 
@@ -228,7 +228,7 @@ Aby przełożyć wnioski ze szczytu Commercialising Quantum Global 2026 na natyc
 ## 07. Najczęściej zadawane pytania
 
 **Czym jest „harvest now, decrypt later” (SNDL) i dlaczego ma to znaczenie już dziś?**
-SNDL to praktyka przechwytywania i przechowywania zaszyfrowanych danych dziś, z zamiarem ich późniejszego odszyfrowania, gdy pojawią się kryptograficznie istotne komputery kwantowe. Długożyciowe wrażliwe zbiory danych — własność intelektualna, rejestry klientów, komunikacja rządowa — są już dziś celem ataków. Migracja do NIST ML-KEM to decyzja fiducjarna, której zarząd nie może odkładać.
+SNDL to praktyka przechwytywania i przechowywania zaszyfrowanych danych dziś, z zamiarem ich późniejszego odszyfrowania, gdy pojawią się kryptograficznie istotne komputery kwantowe. Długożyciowe wrażliwe zbiory danych (własność intelektualna, rejestry klientów, komunikacja rządowa) są już dziś celem ataków. Migracja do NIST ML-KEM to decyzja fiducjarna, której zarząd nie może odkładać.
 
 **Dlaczego sensoryka kwantowa jest pierwszą falą komercyjną zamiast obliczeń?**
 Sensoryka kwantowa mierzy stałe fizyczne z dokładnością subatomową i nie wymaga sprzętu odpornego na błędy, którego potrzebują obliczenia kwantowe. Zegary kwantowe, grawimetry i czujniki inercyjne są już we wdrożeniach pilotażowych dla nawigacji niezależnej od GPS, ultrastabilnych sieci energetycznych i komunikacji dalekiego zasięgu.

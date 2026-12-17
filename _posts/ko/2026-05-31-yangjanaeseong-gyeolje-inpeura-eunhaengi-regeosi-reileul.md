@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "암호 키 자재가 짙은 푸른 물속으로 흘러드는 모습 — 암호 해독 가능 양자컴퓨터에서 살아남지 못할 RSA·ECC 봉투를 가진 결제 메시지의 지금 수집 나중에 복호화(HNDL) 포획을 상징합니다"
+banner_alt: "암호 키 자재가 짙은 푸른 물속으로 흘러드는 모습: 암호 해독 가능 양자컴퓨터에서 살아남지 못할 RSA·ECC 봉투를 가진 결제 메시지의 지금 수집 나중에 복호화(HNDL) 포획을 상징합니다"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -167,7 +167,7 @@ PQC 마이그레이션에 대한 공개 논의는 알고리즘 선택에 치우�
 - 결제 VPN의 MT 버퍼 확대와 더 엄격한 MTU 정책.
 - 벤더가 PQC 프리미티브를 지원하는 경우 HSM 펌웨어 업데이트, 지원하지 않는 경우 전면 HSM 교체.
 
-이 작업은 수행 가능합니다. 다만 근본 문제는 해결하지 않습니다. 그 문제란 SWIFT MT와 다수의 ISO 20022 구현이 알고리즘을 고정시키는 메시지 포맷 내부에 암호 봉투를 인코딩한다는 점입니다. 다음 알고리즘 전환—그리고 ML-KEM이 결국 약점을 드러내거나 새 표준이 그것을 대체할 때 그러한 전환은 반드시 옵니다—은 같은 레일 위에서 같은 마이그레이션을 다시 수행합니다.
+이 작업은 수행 가능합니다. 다만 근본 문제는 해결하지 않습니다. 그 문제란 SWIFT MT와 다수의 ISO 20022 구현이 알고리즘을 고정시키는 메시지 포맷 내부에 암호 봉투를 인코딩한다는 점입니다. 다음 알고리즘 전환, 그리고 ML-KEM이 결국 약점을 드러내거나 새 표준이 그것을 대체할 때 그러한 전환은 반드시 옵니다, 은 같은 레일 위에서 같은 마이그레이션을 다시 수행합니다.
 
 대체란 암호 계층이 메시지 포맷의 속성이 아니라는 사실을 받아들이는 것을 의미합니다. 암호 계층은 메시지 포맷이 호출하는 분리 가능한 봉투 서비스의 속성입니다. 구체적으로는 다음과 같습니다.
 
@@ -254,13 +254,13 @@ SLH-DSA(SPHINCS+의 표준화 버전)는 해시 기반이며 따라서 가장 �
 
 ## 참고문헌
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="저자 소개"><img alt="Sebastien Rousseau의 인물 사진" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">응용 AI, ISO 20022 마이그레이션, 금융 서비스용 양자내성 암호, 도매 결제의 구조적 전환에 관해 집필하는 시니어 뱅킹 기술 전문가입니다.</span><span class="author-credentials">HSBC 상업·투자은행, PayPal, Barclays, Shazam, AKQA, Virgin Group을 아우르는 20년 이상의 경력. <a href="/about/index.html">전체 프로필</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ SLH-DSA(SPHINCS+의 표준화 버전)는 해시 기반이며 따라서 가장 �
 <h2 id="related-heading" class="related-heading">관련 읽을거리</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026년 양자 암호 리셋: PQC 표준, QKD 보증, 그리고 은행이 미룰 수 없는 마이그레이션 작업" tabindex="-1"><img alt="NIST PQC 표준, 하이브리드 프로토콜 작업, QKD 보증, 암호 민첩성, 은행 데이터 위험 등급을 보여주는 2026년 양자내성 암호 마이그레이션 지도" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026년 양자 암호 리셋: PQC 표준, QKD 보증, 그리고 은행이 미룰 수 없는 마이그레이션 작업</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드" tabindex="-1"><img alt="양자내성암호 마이그레이션 로드맵 다이어그램 — RSA에서 ML-KEM과 ML-DSA로 전환하는 기업 뱅킹 인프라" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026년 최적의 클라우드 인프라 아키텍처: 금융 서비스를 위한 AI 네이티브·멀티클라우드·양자 대비 청사진" tabindex="-1"><img alt="2026년 6대 축 클라우드 아키텍처 다이어그램 — AI 네이티브, 멀티클라우드, 서버리스, 엣지, DevSecOps, 지속가능 설계" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026년 최적의 클라우드 인프라 아키텍처: 금융 서비스를 위한 AI 네이티브·멀티클라우드·양자 대비 청사진</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드" tabindex="-1"><img alt="양자내성암호 마이그레이션 로드맵 다이어그램, RSA에서 ML-KEM과 ML-DSA로 전환하는 기업 뱅킹 인프라" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026년 최적의 클라우드 인프라 아키텍처: 금융 서비스를 위한 AI 네이티브·멀티클라우드·양자 대비 청사진" tabindex="-1"><img alt="2026년 6대 축 클라우드 아키텍처 다이어그램, AI 네이티브, 멀티클라우드, 서버리스, 엣지, DevSecOps, 지속가능 설계" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026년 최적의 클라우드 인프라 아키텍처: 금융 서비스를 위한 AI 네이티브·멀티클라우드·양자 대비 청사진</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

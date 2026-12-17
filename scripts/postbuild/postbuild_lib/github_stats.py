@@ -6,7 +6,7 @@
 Reads ``_data/gh-stats.json`` (refreshed nightly by the
 ``refresh-gh-stats`` workflow) and injects star / fork / licence /
 last-commit pill badges into every project + newsroom card that
-resolves to a tracked repo. Build-time injection — zero JS, zero
+resolves to a tracked repo. Build-time injection: zero JS, zero
 CLS, no rate-limit risk.
 
 Lookup heuristics (in order):
@@ -114,7 +114,7 @@ def gh_stats_index() -> dict[str, dict]:
 
 
 # Bucket table for ``_bucket_delta``. Each tuple is
-# ``(upper_bound_seconds, divisor_seconds, format_key)`` — the first
+# ``(upper_bound_seconds, divisor_seconds, format_key)``: the first
 # entry whose upper bound is greater than ``delta`` wins. The final
 # entry uses ``inf`` to catch the years tail.
 _DELTA_BUCKETS: tuple[tuple[float, int, str], ...] = (
@@ -130,11 +130,12 @@ _DELTA_BUCKETS: tuple[tuple[float, int, str], ...] = (
 
 def _bucket_delta(delta_seconds: float) -> tuple[int, str]:
     """Pick the right ``{n, key}`` pair for the bucket table above."""
-    for upper, divisor, key in _DELTA_BUCKETS:
+    # The last bucket's upper bound is inf, so it is the fallback.
+    *bounded, (_, divisor, key) = _DELTA_BUCKETS
+    for upper, bounded_divisor, bounded_key in bounded:
         if delta_seconds < upper:
-            return int(delta_seconds // divisor), key
-    # _DELTA_BUCKETS' last entry has inf as upper, so we always return inside the loop.
-    raise AssertionError  # pragma: no cover
+            return int(delta_seconds // bounded_divisor), bounded_key
+    return int(delta_seconds // divisor), key
 
 
 def _relative_time(iso_ts: str, fr: bool = False, lang: str | None = None) -> str:

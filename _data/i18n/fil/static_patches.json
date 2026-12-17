@@ -1,5 +1,5 @@
 {
-  "_comment": "DRAFT static-page chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "_comment": "DRAFT static-page chrome patches: DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Generative AI, multimodal na LLM, boses, at mga modelo ng pananalita — at kung paano nila hinuhubog muli ang operasyong pambangko, serbisyo sa kliyente, at inhinyeriya ng produkto sa mga institusyong Tier-1.</p>"
+      "<p class=\"newsroom-excerpt\">Generative AI, multimodal na LLM, boses, at mga modelo ng pananalita: at kung paano nila hinuhubog muli ang operasyong pambangko, serbisyo sa kliyente, at inhinyeriya ng produkto sa mga institusyong Tier-1.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Kung paano binabago ng Fully Homomorphic Encryption (FHE) ang seguridad ng datos sa banking at mga serbisyong pinansiyal, habang pinananatili ang pagkapribado laban sa mga banta ng panahong quantum.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Isang pagsusuri sa papel na MM1 ng Apple hinggil sa Multimodal na Malalaking Modelo ng Wika — arkitektura, estratehiya sa paunang pagsasanay, at mga umuusbong na kakayahan.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Isang pagsusuri sa papel na MM1 ng Apple hinggil sa Multimodal na Malalaking Modelo ng Wika: arkitektura, estratehiya sa paunang pagsasanay, at mga umuusbong na kakayahan.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>May dalawang magkasamang linya. Ang <strong>mga white paper para sa industriya</strong>, na ginagawa para sa mga organisasyong tulad ng Emerging Payments Association Asia (EPAA), ay sumusuri sa mga pagbabagong istruktural sa imprastruktura ng pagbabayad — kamakailan, ang epekto ng quantum computing na may bisa sa kriptograpiya sa mga riles ng wholesale at instant na settlement. Ang <strong>mga ulat ng inilapat na pananaliksik</strong> naman ay nakatuon sa tiyak na paksang teknikal (halimbawa: real-time na pagkilala sa pananalita sa pamamagitan ng Whisper + Metal Performance Shaders sa Apple Silicon), at inilalathala bilang PDF na mabibili nang paisa-isa.</p></section>"
+      "\\1<section class=\"qa-a\"><p>May dalawang magkasamang linya. Ang <strong>mga white paper para sa industriya</strong>, na ginagawa para sa mga organisasyong tulad ng Emerging Payments Association Asia (EPAA), ay sumusuri sa mga pagbabagong istruktural sa imprastruktura ng pagbabayad: kamakailan, ang epekto ng quantum computing na may bisa sa kriptograpiya sa mga riles ng wholesale at instant na settlement. Ang <strong>mga ulat ng inilapat na pananaliksik</strong> naman ay nakatuon sa tiyak na paksang teknikal (halimbawa: real-time na pagkilala sa pananalita sa pamamagitan ng Whisper + Metal Performance Shaders sa Apple Silicon), at inilalathala bilang PDF na mabibili nang paisa-isa.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Binabanta ng quantum computing ang mga saligang kriptograpiko ng mga serbisyong pinansiyal. Ang mga pagbabayad — mula real time hanggang settlement na rentas-sempadan — ay nakasalalay sa mga proteksiyong gagawing lipas ng quantum computing. Ipinapaliwanag ng white paper na ito ng EPAA kung bakit dapat kumilos ang sektor ngayon."
+      ">Binabanta ng quantum computing ang mga saligang kriptograpiko ng mga serbisyong pinansiyal. Ang mga pagbabayad, mula real time hanggang settlement na rentas-sempadan, ay nakasalalay sa mga proteksiyong gagawing lipas ng quantum computing. Ipinapaliwanag ng white paper na ito ng EPAA kung bakit dapat kumilos ang sektor ngayon."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oo — depende sa kaso, at sa piling batayan. Kabilang sa mga ipinagagawang gawain ang wholesale na pagbabayad, migrasyon ng ISO 20022, kriptograpiyang post-quantum para sa mga serbisyong pinansiyal, at inilapat na AI sa banking. Ang paglahok sa mga kumperensiya ng industriya, forum ng sentral na bangko, at pulong ng tagapagregula ay tinitingnan ayon sa kaso. Gamitin ang <a href=\"/fil/makipag-ugnayan/\">porma ng pakikipag-ugnayan</a> na tinutukoy ang paksa, ang mambabasa, at ang iskedyul.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Oo: depende sa kaso, at sa piling batayan. Kabilang sa mga ipinagagawang gawain ang wholesale na pagbabayad, migrasyon ng ISO 20022, kriptograpiyang post-quantum para sa mga serbisyong pinansiyal, at inilapat na AI sa banking. Ang paglahok sa mga kumperensiya ng industriya, forum ng sentral na bangko, at pulong ng tagapagregula ay tinitingnan ayon sa kaso. Gamitin ang <a href=\"/fil/makipag-ugnayan/\">porma ng pakikipag-ugnayan</a> na tinutukoy ang paksa, ang mambabasa, at ang iskedyul.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ang mga bagong artikulo at tala ng pananaliksik ay inihahayag muna sa <a href=\"/fil/rss.xml\">feed ng RSS</a> ng sayt at sa newsletter na <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, na sumasaklaw sa kriptograpiyang post-quantum, patakaran ng sentral na bangko, at ang mapa ng migrasyon ng mga pangunahing scheme ng pagbabayad. Walang spam — ang bago lamang.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ang mga bagong artikulo at tala ng pananaliksik ay inihahayag muna sa <a href=\"/fil/rss.xml\">feed ng RSS</a> ng sayt at sa newsletter na <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, na sumasaklaw sa kriptograpiyang post-quantum, patakaran ng sentral na bangko, at ang mapa ng migrasyon ng mga pangunahing scheme ng pagbabayad. Walang spam: ang bago lamang.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oo, kasama ang karaniwang pag-iingat. Ang mga aklatan ay malayang gawang open source, hindi isang reguladong produkto. Ipatupad ang iyong karaniwang proseso para sa rantsong bekalan, seguridad, at pagsusuri ng dependency — vendoring sa iyong panloob na mirror, pagsusuri ng SBOM, pagtali sa Git SHA o kriptograpikong bakas ng daliri — bago ang anumang pagpapakalat sa produksiyon sa imprastruktura ng pagbabayad.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Oo, kasama ang karaniwang pag-iingat. Ang mga aklatan ay malayang gawang open source, hindi isang reguladong produkto. Ipatupad ang iyong karaniwang proseso para sa rantsong bekalan, seguridad, at pagsusuri ng dependency (vendoring sa iyong panloob na mirror, pagsusuri ng SBOM, pagtali sa Git SHA o kriptograpikong bakas ng daliri) bago ang anumang pagpapakalat sa produksiyon sa imprastruktura ng pagbabayad.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -516,6 +516,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Mga naka-index na artikulo</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source para sa mga bangko, mga institusyong pinansyal, malalaking negosyo, at maliliit na negosyo.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source para sa</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>mga bangko.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>mga institusyong pinansyal.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>malalaking negosyo.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>maliliit na negosyo.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Makipag-ugnayan sa amin</a> <a class=\"pill ghost\" href=\"#catalog\">I-browse ang lahat ng produkto</a>"
     ]
   ]
 }

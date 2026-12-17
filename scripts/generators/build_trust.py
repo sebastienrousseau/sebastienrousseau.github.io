@@ -13,7 +13,7 @@ recognition items from ``recognition.yml``. This is the page a vendor-risk
 or compliance reader reaches for when evaluating single-maintainer open
 source for regulated use.
 
-No ROI numbers are invented and no foundation donation is asserted —
+No ROI numbers are invented and no foundation donation is asserted:
 governance is described as intent, provenance as fact.
 
 Runs from ``build.sh`` AFTER ``build_translations`` (English tree only,
@@ -32,7 +32,7 @@ from pathlib import Path
 
 try:
     import yaml  # type: ignore[import-untyped]
-except ImportError:  # pragma: no cover
+except ImportError:
     print("build_trust: pyyaml not installed", file=sys.stderr)
     raise
 
@@ -54,7 +54,7 @@ DESC = (
     "OpenSSF Scorecard, and Apache-2.0 / MIT licensing."
 )
 
-# Flagship libraries positioned for regulated use — license is a fact
+# Flagship libraries positioned for regulated use: license is a fact
 # (Apache-2.0 / MIT) verifiable from each repository.
 _LICENSING = [
     (
@@ -127,7 +127,7 @@ def _provenance_section() -> str:
         f'<pre id="slsa-verify">{_esc(verify)}</pre>'
         '<p class="tr-card-act"><button type="button" class="ap-cta-mini tr-copy" '
         'data-copy="#slsa-verify" '
-        'aria-label="SLSA verify command — Copy">Copy</button></p></article>'
+        'aria-label="SLSA verify command: Copy">Copy</button></p></article>'
         f'<article class="tr-card">{_icon("sign")}'
         "<h3>Signed publications</h3>"
         "<p>Every article is Sigstore-signed and dated, so a reader can prove "
@@ -153,7 +153,7 @@ def _provenance_section() -> str:
 # target pages (the case-study hub card and the article's own h1 + meta
 # description), so the panel adds layout, not claims.
 _PREV_CASE_IMG = (
-    '<img alt="Aerial cityscape at dusk — symbolising structured payment '
+    '<img alt="Aerial cityscape at dusk: symbolising structured payment '
     'file automation under ISO 20022 across global clearing networks" '
     'src="https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo-1200.webp" '
     'loading="lazy" decoding="async" width="800" height="500" '
@@ -223,7 +223,7 @@ def _licensing_section() -> str:
         '<th scope="col">Scope</th><th scope="col">License</th></tr></thead>'
         f"<tbody>{rows}</tbody></table></div>"
         '<p class="tr-note">Every library is permissively licensed and runs on '
-        "your own infrastructure — no proprietary translator between your "
+        "your own infrastructure: no proprietary translator between your "
         "systems and the clearing network, no vendor lock-in.</p>"
         "</div></div></section>"
     )
@@ -306,7 +306,7 @@ def _render_body(items: list[dict]) -> str:
         '<p class="tr-kicker">Enterprise governance &amp; trust</p>'
         '<h1 id="trust-h1">Built to be audited.</h1>'
         '<p class="tr-lede">Provenance, licensing, and governance for the '
-        "open-source payments and post-quantum libraries — the evidence a "
+        "open-source payments and post-quantum libraries: the evidence a "
         "vendor-risk or compliance review needs, in one place.</p>"
         '<div class="tr-cta">'
         '<a class="pill" href="/case-studies/">See the case studies</a></div>'
@@ -336,7 +336,7 @@ def main() -> int:
 
     shell = SHELL_SRC.read_text(encoding="utf-8")
     body = _render_body(items)
-    out = _swap_into_shell(shell, body, "Trust & governance — Sebastien Rousseau", DESC, URL)
+    out = _swap_into_shell(shell, body, "Trust & governance · Sebastien Rousseau", DESC, URL)
     # EN-only page: the copied /articles hreflang alternates are wrong here
     # and a page with no alternates is valid (test_hreflang_reciprocity),
     # same policy as build_iso20022_mcp. Conditional: the raw ssg shell

@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, soberania de dados bancos, resiliência operacional, risco de concentração em nuvem, conformidade de IA em serviços financeiros, IA de alto risco"
 language: "pt-br"
-excerpt: "DORA, EU AI Act, GDPR, risco de concentração em nuvem e soberania de dados convergem em uma stack de conformidade única para bancos em 2026. A questão estratégica é disciplina de arquitetura — conduzir conformidade, governança de IA, evidências de resiliência de TIC e escolhas de dados soberanos como uma arquitetura, não cinco programas paralelos."
+excerpt: "DORA, EU AI Act, GDPR, risco de concentração em nuvem e soberania de dados convergem em uma stack de conformidade única para bancos em 2026. A questão estratégica é disciplina de arquitetura: conduzir conformidade, governança de IA, evidências de resiliência de TIC e escolhas de dados soberanos como uma arquitetura, não cinco programas paralelos."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "pt_BR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "A stack de conformidade bancária 2026 — resiliência DORA, transparência do EU AI Act, controle de dados soberanos, logs de IA, concentração em nuvem e prova de provedores terceirizados."
+item_description: "A stack de conformidade bancária 2026: resiliência DORA, transparência do EU AI Act, controle de dados soberanos, logs de IA, concentração em nuvem e prova de provedores terceirizados."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "A stack de conformidade bancária 2026 — resiliência DORA, transparência do EU AI Act, controle de dados soberanos, logs de IA, concentração em nuvem e prova de provedores terceirizados."
+twitter_description: "A stack de conformidade bancária 2026: resiliência DORA, transparência do EU AI Act, controle de dados soberanos, logs de IA, concentração em nuvem e prova de provedores terceirizados."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, EU AI Act, GDPR, risco de concentração em nuvem e regras de soberania de dados convergem em 2026 em uma stack de conformidade única para bancos. A questão estratégica deixou de ser "qual framework implementar" e passou a ser "qual arquitetura orquestra os cinco" — conduzindo evidências de resiliência de TIC, classificação de risco de IA, registros de base legal, limites de concentração de terceiros e escolhas de dados soberanos por meio de um modelo operacional auditável pelos supervisores. Cinco programas paralelos constroem a próxima década de risco operacional; uma camada de orquestração com evidências mensuráveis vence.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, EU AI Act, GDPR, risco de concentração em nuvem e regras de soberania de dados convergem em 2026 em uma stack de conformidade única para bancos. A questão estratégica deixou de ser "qual framework implementar" e passou a ser "qual arquitetura orquestra os cinco": conduzindo evidências de resiliência de TIC, classificação de risco de IA, registros de base legal, limites de concentração de terceiros e escolhas de dados soberanos por meio de um modelo operacional auditável pelos supervisores. Cinco programas paralelos constroem a próxima década de risco operacional; uma camada de orquestração com evidências mensuráveis vence.</p>
 <p class="post-lead-heading"><strong>Pontos-chave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Os cinco regimes são um único problema de arquitetura.</strong> DORA (resiliência de TIC) + AI Act (risco de modelo) + GDPR (dados) + concentração em nuvem + soberania são ângulos diferentes da mesma pergunta supervisória: o banco consegue evidenciar controle de ponta a ponta?</li>
-  <li><strong>A entrega é evidência, não política.</strong> Os reguladores querem artefatos auditáveis — classificações de risco, logs de incidentes, documentação de modelos, mapas de subcontratados — produzidos como subproduto das operações, não montados em pânico antes de uma inspeção.</li>
+  <li><strong>A entrega é evidência, não política.</strong> Os reguladores querem artefatos auditáveis (classificações de risco, logs de incidentes, documentação de modelos, mapas de subcontratados) produzidos como subproduto das operações, não montados em pânico antes de uma inspeção.</li>
   <li><strong>Soberania agora é restrição de design.</strong> Decisões sobre residência de dados, estratégia de saída e roteamento jurisdicional aterrissam na arquitetura de plataforma de 2026, não em notas de rodapé jurídicas.</li>
-  <li><strong>Governança de IA é tempo real.</strong> Classificação de alto risco do AI Act, monitoramento pós-mercado e relatos de incidentes exigem evidências na velocidade do fluxo de trabalho — relatórios em lote não acompanham.</li>
+  <li><strong>Governança de IA é tempo real.</strong> Classificação de alto risco do AI Act, monitoramento pós-mercado e relatos de incidentes exigem evidências na velocidade do fluxo de trabalho: relatórios em lote não acompanham.</li>
   <li><strong>A fragmentação é o inimigo.</strong> Cinco times de conformidade, cinco ferramentas, cinco repositórios de evidências = falha futura de auditoria. Uma camada de orquestração com economia mensurável vence.</li>
 </ul>
 </aside>

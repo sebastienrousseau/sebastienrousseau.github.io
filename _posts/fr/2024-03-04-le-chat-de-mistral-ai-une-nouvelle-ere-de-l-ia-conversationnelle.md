@@ -1,7 +1,7 @@
 ---
 title: "Le Chat de Mistral AI : IA conversationnelle multilingue"
 subtitle: "Redéfinir l'interaction utilisateur à travers les langues"
-description: "Rencontre avec le nouvel assistant multilingue de Mistral AI — une IA avancée capable de comprendre et répondre dans plusieurs langues, dans une même conversation et en temps réel."
+description: "Rencontre avec le nouvel assistant multilingue de Mistral AI : une IA avancée capable de comprendre et répondre dans plusieurs langues, dans une même conversation et en temps réel."
 date: "March 04, 2024"
 language: "fr"
 locale: "fr_FR"

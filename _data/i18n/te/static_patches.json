@@ -181,7 +181,7 @@
       ">పూర్తిగా హోమోమార్ఫిక్ ఎన్‌క్రిప్షన్ బ్యాంకింగ్ మరియు ఆర్థిక సేవల్లో డేటా భద్రతను ఎలా విప్లవాత్మకం చేస్తుంది, క్వాంటం-యుగపు ముప్పుల నుండి గోప్యతను ఎలా కాపాడుతుంది.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">మల్టీమోడల్ లార్జ్ లాంగ్వేజ్ మోడల్‌లపై Apple యొక్క MM1 పత్రం యొక్క విశ్లేషణ: ఆర్కిటెక్చర్, ప్రీ-ట్రైనింగ్ వ్యూహాలు మరియు ఉద్భవిస్తున్న సామర్థ్యాలు.<"
     ],
     [
@@ -571,6 +571,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">సూచీకరించిన వ్యాసాలు</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"బ్యాంకులు, ఆర్థిక సంస్థలు, పెద్ద సంస్థలు, చిన్న వ్యాపారాల కోసం ఓపెన్ సోర్స్.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">ఓపెన్ సోర్స్</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>బ్యాంకుల కోసం.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>ఆర్థిక సంస్థల కోసం.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>పెద్ద సంస్థల కోసం.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>చిన్న వ్యాపారాల కోసం.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">మమ్మల్ని సంప్రదించండి</a> <a class=\"pill ghost\" href=\"#catalog\">అన్ని ఉత్పత్తులను విహరించండి</a>"
     ]
   ]
 }

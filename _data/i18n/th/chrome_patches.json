@@ -1,21 +1,21 @@
 {
-  "_comment": "Thai chrome patches — DRAFT pending native review.",
+  "_comment": "Thai chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"สมัครรับจดหมายข่าว\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — บันทึกวิจัยเรื่องการชำระเงิน AI และการเข้ารหัสหลังควอนตัม ไม่มีสแปม"
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: บันทึกวิจัยเรื่องการชำระเงิน AI และการเข้ารหัสหลังควอนตัม ไม่มีสแปม"
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"khun@thanakhan.co.th\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"สมัครรับจดหมายข่าว — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"สมัครรับจดหมายข่าว · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"หน้าแรกของ Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/th/nueng-rao/index.html\">เกี่ยวกับเรา</a></li>"
     ],
     [
@@ -111,7 +111,7 @@
     ],
     [
       "<h2 class=\"?ap-foot-title\"?>Work</h2>",
-      "<h2 class=\"ap-foot-title\">Actividad</h2>"
+      "<h2 class=\"ap-foot-title\">ผลงาน</h2>"
     ],
     [
       "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
@@ -362,7 +362,7 @@
       "<li><a href=\"/th/wichai/index.html\">ไวต์เปเปอร์และรายงาน</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/th/krani-suksa/index.html\">กรณีศึกษาจากโลกจริง</a></li>"
     ],
     [

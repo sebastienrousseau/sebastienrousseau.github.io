@@ -18,10 +18,10 @@ keywords: "ERC-20, Ethereum, token, fungibile, smart contract, DeFi, stablecoin,
 >
 > **Punti chiave**
 >
-> - **Interfaccia standard** — sei funzioni (totalSupply, balanceOf, transfer, transferFrom, approve, allowance) consentono interoperabilità totale tra wallet, exchange e protocolli.
-> - **Token fungibili** — ogni unità è identica e intercambiabile, modellando perfettamente valute, punti, azioni tokenizzate.
-> - **Effetto rete** — un'unica interfaccia ha permesso a infrastruttura, tooling e liquidità di concentrarsi rapidamente.
-> - **Limiti noti** — ERC-20 non gestisce nativamente token non fungibili (ERC-721), ricariche meta-transazionali o conformità sofisticata, ragione per cui sono emersi standard successivi.
+> - **Interfaccia standard**: sei funzioni (totalSupply, balanceOf, transfer, transferFrom, approve, allowance) consentono interoperabilità totale tra wallet, exchange e protocolli.
+> - **Token fungibili**: ogni unità è identica e intercambiabile, modellando perfettamente valute, punti, azioni tokenizzate.
+> - **Effetto rete**: un'unica interfaccia ha permesso a infrastruttura, tooling e liquidità di concentrarsi rapidamente.
+> - **Limiti noti**: ERC-20 non gestisce nativamente token non fungibili (ERC-721), ricariche meta-transazionali o conformità sofisticata, ragione per cui sono emersi standard successivi.
 
 ---
 

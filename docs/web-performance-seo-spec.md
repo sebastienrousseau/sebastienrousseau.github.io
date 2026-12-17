@@ -208,7 +208,7 @@ We build a clean DOM tree using standard elements to ensure screen readers can p
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Post-Quantum Payments Security — Sebastien Rousseau</title>
+  <title>Post-Quantum Payments Security · Sebastien Rousseau</title>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>

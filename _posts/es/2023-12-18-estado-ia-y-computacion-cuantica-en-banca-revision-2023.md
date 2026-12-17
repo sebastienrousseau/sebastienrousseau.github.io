@@ -26,7 +26,7 @@ La industria bancaria atraviesa una transformación profunda, impulsada por la c
 
 ![AI Software Market's Surging Revenue: A Visualization of Growth][21].class=\"img-fluid w-100 clearfix fade-in\"
 
-El mercado del software de IA conoce una trayectoria de crecimiento notable, con una facturación anual proyectada en unos **asombrosos 126.000 millones de dólares para 2025**.
+El mercado del software de IA conoce una trayectoria de crecimiento notable, con una facturación anual proyectada en unos **asombrosos 126 mil millones de dólares para 2025**.
 
 Esta visualización pone de manifiesto el crecimiento impresionante del mercado de 2018 a 2025, subrayando la demanda creciente de soluciones impulsadas por IA en diversas industrias.
 
@@ -74,13 +74,13 @@ Varios LLM de código abierto han atraído la atención por sus capacidades revo
 
 - [**Mixtral 8x7B** ⧉][10]: desarrollado por Mistral AI, este potente modelo de lenguaje se distingue por sus pesos abiertos, permitiendo un funcionamiento local con menos restricciones que los modelos competidores. Procesa hasta 32K tokens de contexto y admite varias lenguas: francés, alemán, español, italiano e inglés. [Mixtral 8x7B ⧉][10] está diseñado para el trabajo composicional, el análisis de datos, la depuración de software y la programación. Reivindica igualar o superar a GPT-3.5 de OpenAI y superar a LLaMA 2-70B de Meta en ciertos benchmarks.
 
-- [**GPT-NeoX-20B** ⧉][11]: con 20.000 millones de parámetros, GPT-NeoX-20B es un LLM de código abierto de primer nivel. Se basa en GPT-3 pero introduce el paralelismo síncrono de datos y el gradient checkpointing para mejorar el rendimiento y la eficiencia. El modelo ha demostrado un rendimiento excepcional en diversas tareas: pregunta-respuesta, resumen, traducción.
+- [**GPT-NeoX-20B** ⧉][11]: con 20 mil millones de parámetros, GPT-NeoX-20B es un LLM de código abierto de primer nivel. Se basa en GPT-3 pero introduce el paralelismo síncrono de datos y el gradient checkpointing para mejorar el rendimiento y la eficiencia. El modelo ha demostrado un rendimiento excepcional en diversas tareas: pregunta-respuesta, resumen, traducción.
 
-- [**GPT-J** ⧉][12]: con 6.000 millones de parámetros, [GPT-J ⧉][12] ofrece una mayor accesibilidad que los modelos más grandes. [GPT-J ⧉][12] está entrenado sobre el conjunto de datos Pile y comparte sus raíces con la arquitectura GPT-2. Comprende los matices conversacionales, proporciona perspectivas desde fuentes diversas, adapta su tono y estilo, y prioriza la generación de contenido ético y responsable.
+- [**GPT-J** ⧉][12]: con 6 mil millones de parámetros, [GPT-J ⧉][12] ofrece una mayor accesibilidad que los modelos más grandes. [GPT-J ⧉][12] está entrenado sobre el conjunto de datos Pile y comparte sus raíces con la arquitectura GPT-2. Comprende los matices conversacionales, proporciona perspectivas desde fuentes diversas, adapta su tono y estilo, y prioriza la generación de contenido ético y responsable.
 
-- [**OPT-175B** ⧉][13]: con un tamaño sin precedentes de 175.000 millones de parámetros, [OPT-175B ⧉][13] se erige como un coloso de eficiencia y escala. Entrenado con datos textuales no etiquetados que contienen principalmente frases en inglés, [OPT-175B ⧉][13] emplea la arquitectura Transformer para procesar jerárquicamente el texto de entrada. El modelo ha demostrado un rendimiento impresionante en diversas tareas: pregunta-respuesta, resumen, traducción.
+- [**OPT-175B** ⧉][13]: con un tamaño sin precedentes de 175 mil millones de parámetros, [OPT-175B ⧉][13] se erige como un coloso de eficiencia y escala. Entrenado con datos textuales no etiquetados que contienen principalmente frases en inglés, [OPT-175B ⧉][13] emplea la arquitectura Transformer para procesar jerárquicamente el texto de entrada. El modelo ha demostrado un rendimiento impresionante en diversas tareas: pregunta-respuesta, resumen, traducción.
 
-- [**LLMa 2** ⧉][14]: con 1.600 millones de parámetros, [LLMa 2 ⧉][14] ilustra la versatilidad, respondiendo a una amplia gama de tareas: pregunta-respuesta, resumen, traducción. Entrenado con el conjunto de datos Pile y utilizando la arquitectura Transformer, [LLMa 2 ⧉][14] prueba su adaptabilidad a diversas aplicaciones.
+- [**LLMa 2** ⧉][14]: con 1,6 mil millones de parámetros, [LLMa 2 ⧉][14] ilustra la versatilidad, respondiendo a una amplia gama de tareas: pregunta-respuesta, resumen, traducción. Entrenado con el conjunto de datos Pile y utilizando la arquitectura Transformer, [LLMa 2 ⧉][14] prueba su adaptabilidad a diversas aplicaciones.
 
 - [**Google Gemini LLM** ⧉][26]: desvelado en 2023, [Google Gemini LLM ⧉][26] representa un paso significativo en el campo de los grandes modelos de lenguaje. Presentado como sucesor de [PaLM 2 ⧉][27], [Gemini LLM ⧉][26] está diseñado para sobresalir en diversos dominios: comprensión del lenguaje natural, generación de distintos formatos de texto creativo, aplicación de conocimientos a la resolución de problemas. Con su capacidad para tratar datos multimodales, [Google Gemini LLM ⧉][26] tiene gran potencial para aplicaciones en visión por ordenador, investigación científica y sanidad. El modelo está actualmente disponible en tres tamaños: **Ultra**, **Pro** y **Nano**, respondiendo a distintas necesidades computacionales.
 

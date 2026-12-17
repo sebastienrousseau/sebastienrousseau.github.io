@@ -4,13 +4,13 @@
 """Privacy-preserving traffic measurement, off by default until configured.
 
 Nothing measured the site. No Plausible, Umami, Fathom, GA4 or Cloudflare
-beacon was loaded on any page — the only occurrence of ``cloudflareinsights``
+beacon was loaded on any page: the only occurrence of ``cloudflareinsights``
 anywhere in the HTML was inside the CSP allowlist, permitting a script that
 was never included. The consequence is that none of the site's SEO or AI
 distribution work is falsifiable from the inside: which of the 28 locales earn
 traffic, whether the tag experiment ever helped, what the real Core Web Vitals
 field data says (the Lighthouse number in CI is a lab estimate, and CrUX is
-the only source that counts for ranking) — all unknown.
+the only source that counts for ranking): all unknown.
 
 Cloudflare Web Analytics is the right default here: free, cookieless, no
 personal data, so no consent banner is required, and the edge is already
@@ -22,7 +22,7 @@ then put its token in either:
 
   * the environment: ``CF_BEACON_TOKEN=<token> ./build.sh``, or
   * ``_data/analytics.json``: ``{"cloudflare_beacon_token": "<token>"}``
-    (gitignored — the token is not a secret, but it is deployment config).
+    (gitignored: the token is not a secret, but it is deployment config).
 
 With neither present this pass does nothing at all, so a fork or a local build
 stays beacon-free. That is deliberate: measurement should be opt-in and
@@ -67,7 +67,7 @@ def inject_analytics_beacon(html: str, token: str | None) -> str:
 
     No-op when no token is configured or the beacon is already present, so the
     pass is idempotent and inert on an unconfigured build. ``defer`` keeps it
-    off the critical path — measurement must never cost LCP."""
+    off the critical path: measurement must never cost LCP."""
     if not token or _MARKER in html:
         return html
     tag = (

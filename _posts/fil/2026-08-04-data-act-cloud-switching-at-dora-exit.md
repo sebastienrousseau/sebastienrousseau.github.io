@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Pinresyuhan ang inyong DORA exit plan, hindi pinlano. Sa Enero, mawawala ang presyo.
 
-**Sa loob ng limang buwan, ang singil na nagpahirap isipin ang paglabas sa cloud ay isasabatas nang zero, at kasama nitong mawawala ang pinakamatibay na dahilan sa pamamahala ng panganib sa mga third party.** Mula nang magkabisa ito, iniaatas na ng DORA ang mga estratehiya sa paglabas para sa mga serbisyong ICT na sumusuporta sa mahahalaga o kritikal na tungkulin. Isinulat ito ng karamihan sa mga bangko. Mas kakaunti ang tumaya sa gastos nito, at mas kakaunti pa ang nagsanay, dahil ang tapat na sagot sa tanong na "ano ang kailangan para makaalis?" ay may kasamang singil sa paglabas ng datos na walang gustong ilapag sa harap ng komite sa gastos. Simula **12 Enero 2027**, tuluyang inaalis ng EU Data Act ang mga bayarin sa paglipat ng provider, kasama na ang paglabas ng datos. Hindi nito ginagawang madali ang paglipat. Inaalis nito ang tanging hadlang na maaaring ilarawang hindi malalampasan nang hindi kinailangang subukin ninuman kung talaga ngang ganoon — at kapag naalis na ang hadlang na komersyal, ang natitira ay isang tanong sa inhinyeriya na may karapatan ang superbisor na makita ang sagot.
+**Sa loob ng limang buwan, ang singil na nagpahirap isipin ang paglabas sa cloud ay isasabatas nang zero, at kasama nitong mawawala ang pinakamatibay na dahilan sa pamamahala ng panganib sa mga third party.** Mula nang magkabisa ito, iniaatas na ng DORA ang mga estratehiya sa paglabas para sa mga serbisyong ICT na sumusuporta sa mahahalaga o kritikal na tungkulin. Isinulat ito ng karamihan sa mga bangko. Mas kakaunti ang tumaya sa gastos nito, at mas kakaunti pa ang nagsanay, dahil ang tapat na sagot sa tanong na "ano ang kailangan para makaalis?" ay may kasamang singil sa paglabas ng datos na walang gustong ilapag sa harap ng komite sa gastos. Simula **12 Enero 2027**, tuluyang inaalis ng EU Data Act ang mga bayarin sa paglipat ng provider, kasama na ang paglabas ng datos. Hindi nito ginagawang madali ang paglipat. Inaalis nito ang tanging hadlang na maaaring ilarawang hindi malalampasan nang hindi kinailangang subukin ninuman kung talaga ngang ganoon: at kapag naalis na ang hadlang na komersyal, ang natitira ay isang tanong sa inhinyeriya na may karapatan ang superbisor na makita ang sagot.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Ang libre ay hindi katumbas ng madali.</strong> Inaalis ng batas ang bayarin, hindi ang muling pagbuo ng arkitektura. Hindi nagiging malilipat ang pagdepende sa mga managed service dahil lang naging libre ang paglilipat.</li>
   <li><strong>Ang "sapat na nasubok" ang pariralang tumutusok.</strong> Nasubok na mga exit plan ang hiningi ng DORA, hindi nakasulat lamang, at ang komersyal na dahilan sa kakulangang iyon ay babawiin sa isang kilalang petsa.</li>
   <li><strong>Ang mga kontrata ang malapitang gawain.</strong> Ang mga tadhanang isinulat sa palibot ng isang sistemang paniningil na mawawala na ay kailangang muling isulat bago ang siklo ng pag-renew, hindi pagkatapos.</li>
-  <li><strong>Ang hindi komportableng tanong ay ang konsentrasyon.</strong> Kung mura na ang paglabas ngunit hindi pa rin kapani-paniwala, arkitektural ang dahilan — at iyon mismo ang matagal nang itinatanong ng mga superbisor.</li>
+  <li><strong>Ang hindi komportableng tanong ay ang konsentrasyon.</strong> Kung mura na ang paglabas ngunit hindi pa rin kapani-paniwala, arkitektural ang dahilan: at iyon mismo ang matagal nang itinatanong ng mga superbisor.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na babasahin:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">Iniligtas kayo ng DORA sa NIS2. Hindi kayo maililigtas nito sa CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Naging superbisadong supply chain ang red team: ano talaga ang hinihingi ng rehimeng TLPT ng DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Isang petsa, hindi isang direksyon.** Matatapos ang mga bayarin sa paglipat sa 12 Enero 2027. Ang karapatang lumipat, at tumanggap ng teknikal na tulong dito, ay may bisa na mula 12 Setyembre 2025.
 > - **Ang binabawi ay ang dahilan, hindi ang hirap.** Hindi kailanman ang presyo ng paglabas ng datos ang tanging dahilan kung bakit nanatiling teoretikal ang mga exit plan. Iyon ang dahilang hindi nangangailangang aminin ninuman ang isang problemang arkitektural.
 > - **Higit pa sa dokumento ang matagal nang hinihingi ng DORA.** Iniaatas ng Artikulo 28(8) ang mga estratehiyang masaklaw, nadokumento, at sapat na nasubok, at sinusuri nang pana-panahon.
-> - **Nagbabago ang hugis ng tanong ng superbisor.** Hindi na "may exit plan ba kayo?" kundi "sinabi ninyong gastos ang hadlang — wala na ito, kaya ipakita ninyo ang pagsasanay."
+> - **Nagbabago ang hugis ng tanong ng superbisor.** Hindi na "may exit plan ba kayo?" kundi "sinabi ninyong gastos ang hadlang: wala na ito, kaya ipakita ninyo ang pagsasanay."
 
 ## Ano ang tunay na nagbabago sa 12 Enero 2027
 
@@ -117,7 +117,7 @@ Mula **12 Setyembre 2025**, may karapatang itinatakda ng batas ang mga kliyente 
 
 Mula nang magkabisa ang batas, may transisyonal na rehimeng naglimita sa maaaring singilin ng mga provider. Sa panahong iyon, hindi maaaring lumampas ang mga bayarin sa paglipat at paglabas sa mga gastos na tunay na sinagot ng provider at tuwirang kaugnay ng kaukulang proseso ng paglipat. Walang patong, walang estratehikong pagpepresyo.
 
-Simula **12 Enero 2027**, sa ilalim ng probisyon sa unti-unting pag-aalis sa Artikulo 29, tuluyang ipinagbabawal ang mga bayarin sa paglipat. Kasama rito ang mga bayarin sa paglabas ng datos — ang pagpepresyo kada gigabyte na siyang pinakamalaki ang naging papel sa pagpapamukhang hindi kayang tustusan ang pagmomodelo ng paglabas.
+Simula **12 Enero 2027**, sa ilalim ng probisyon sa unti-unting pag-aalis sa Artikulo 29, tuluyang ipinagbabawal ang mga bayarin sa paglipat. Kasama rito ang mga bayarin sa paglabas ng datos: ang pagpepresyo kada gigabyte na siyang pinakamalaki ang naging papel sa pagpapamukhang hindi kayang tustusan ang pagmomodelo ng paglabas.
 
 Tatlong bunga ang agad sumusunod, at isa lamang sa mga ito ang tungkol sa pera.
 
@@ -141,11 +141,11 @@ Sa ilalim nito, tatlong mas matigas na hangganan ang gumagawa ng tunay na trabah
 
 | Hadlang sa paglabas | Naaalis ba sa 12 Enero 2027? |
 |---|---|
-| Mga bayarin sa paglabas at paglipat | **Oo** — tuluyang ipinagbabawal |
-| Mga tadhana sa kontratang binuo sa palibot ng mga bayaring iyon | Hindi — kailangang muling pag-usapan |
-| Pagkakabuhol sa mga managed service | Hindi — muling arkitektura, hindi paglilipat |
+| Mga bayarin sa paglabas at paglipat | **Oo**: tuluyang ipinagbabawal |
+| Mga tadhana sa kontratang binuo sa palibot ng mga bayaring iyon | Hindi: kailangang muling pag-usapan |
+| Pagkakabuhol sa mga managed service | Hindi: muling arkitektura, hindi paglilipat |
 | Bigat ng datos sa kapaligirang analitikal | Hindi |
-| Kawalan ng nasanay na paglipat | Hindi — iyon mismo ang trabaho |
+| Kawalan ng nasanay na paglipat | Hindi: iyon mismo ang trabaho |
 
 Ang ikalawang hanay ang buod ng lahat. Isang hilera lang ang nagbabago, at iyon ang hilerang matagal nang kumakatawan sa lahat ng iba pa.
 
@@ -153,7 +153,7 @@ Ang ikalawang hanay ang buod ng lahat. Isang hilera lang ang nagbabago, at iyon 
 
 Hindi bago ang obligasyong nabubunyag dito, at higit itong mahigpit kaysa sa karaniwang pagtingin dito.
 
-Iniaatas ng Artikulo 28(8) sa mga institusyong pinansyal na magtatag ng mga estratehiya sa paglabas para sa mga serbisyong ICT na sumusuporta sa mahahalaga o kritikal na tungkulin. Kailangang isaalang-alang ng mga estratehiyang ito ang pagbagsak ng provider, ang paghina ng kalidad ng serbisyo, ang pagkaabala sa negosyo dulot ng kulang na paghahatid, at ang mga materyal na panganib sa tuluy-tuloy na paghahatid ng serbisyo. Kailangang masaklaw, nadokumento, at — ang pariralang mahalaga — **sapat na nasubok at sinusuri nang pana-panahon** ang mga plano.
+Iniaatas ng Artikulo 28(8) sa mga institusyong pinansyal na magtatag ng mga estratehiya sa paglabas para sa mga serbisyong ICT na sumusuporta sa mahahalaga o kritikal na tungkulin. Kailangang isaalang-alang ng mga estratehiyang ito ang pagbagsak ng provider, ang paghina ng kalidad ng serbisyo, ang pagkaabala sa negosyo dulot ng kulang na paghahatid, at ang mga materyal na panganib sa tuluy-tuloy na paghahatid ng serbisyo. Kailangang masaklaw, nadokumento, at, ang pariralang mahalaga, **sapat na nasubok at sinusuri nang pana-panahon** ang mga plano.
 
 Ang "sapat na nasubok" ang laging mahirap na sugnay. Ang dokumentong naglalarawan ng paglipat ay hindi patunay na posible ang paglipat sa loob ng matitiis na panahon. Nakatuon sa kakayahan ang inaasahan ng superbisor, hindi sa artefak.
 
@@ -161,7 +161,7 @@ Sa loob ng dalawang taon, ang gastos ang dahilan kung bakit hindi natupad sa pra
 
 ## Ang gawaing kontraktwal na walang nagtakda
 
-Hindi marangya at may takdang panahon ang malapitang maihahatid — bihirang kombinasyon sa larangang ito.
+Hindi marangya at may takdang panahon ang malapitang maihahatid: bihirang kombinasyon sa larangang ito.
 
 Ang mga kasunduang cloud na isinulat sa nagdaang mga taon ay naglalaman ng ekonomiya ng paglipat at paglabas na labag na sa batas kung sisingilin. May ilang naglalaman ng mga panahon ng abiso, obligasyon sa pagtulong, at mga tadhana sa pagsasauli ng datos na inayon sa mundong inaasahang magbayad ang kliyente para sa pribilehiyong iyon. Hindi kusang naitatama ang mga sugnay na ito sa 12 Enero 2027; nagiging mga tadhana lang silang hindi maipatutupad ayon sa pagkakasulat, habang nananatili sa mga kasunduang namamahala pa rin sa lahat ng iba pa.
 
@@ -182,7 +182,7 @@ Mula rito ay may lumilitaw na tiyak na gawain na may likas na taning: tukuyin an
 
 May hindi komportableng posibilidad na nararapat pangalanan, dahil ilalabas ito ng petsa ng Enero.
 
-Kung libre na ang paglipat at hindi pa rin kapani-paniwala ang paglabas, hindi kailanman ang gastos ang tunay na hangganan. Ang tunay na hangganan ay konsentrasyon — isang mahalagang tungkuling nakaupo sa provider na sa praktika ay hindi kayang iwan; iyon mismo ang kalagayang nilikha ng rehimeng third party ng DORA upang ilantad, at ang dahilan kung bakit itinatalaga at sinusubaybayan ang mga kritikal na third-party na provider ng ICT.
+Kung libre na ang paglipat at hindi pa rin kapani-paniwala ang paglabas, hindi kailanman ang gastos ang tunay na hangganan. Ang tunay na hangganan ay konsentrasyon: isang mahalagang tungkuling nakaupo sa provider na sa praktika ay hindi kayang iwan; iyon mismo ang kalagayang nilikha ng rehimeng third party ng DORA upang ilantad, at ang dahilan kung bakit itinatalaga at sinusubaybayan ang mga kritikal na third-party na provider ng ICT.
 
 Hindi ito argumento para ibalik sa loob ang mga workload. Nananatiling tamang sagot ang cloud para sa karamihan ng pinapatakbo ng mga bangko, at ang masamang isinagawang paglabas ay mas masama kaysa sa maayos na pinamamahalaang pagdepende. Argumento ito para malaman kung nasa alin kayo sa dalawang sitwasyon, at maipakita ito. Ang institusyong makapagsasabing "sinubok namin ang bahagyang paglabas ng serbisyong ito, umabot ito ng labing-isang linggo, at ito ang nasira" ay nasa lubos na magkaibang usapang superbisoryo kaysa sa institusyong gumagawa ng apatnapung pahinang dokumento at isang tantiya.
 
@@ -192,13 +192,13 @@ Inalis na ng regulasyon ang dahilan. Hindi nito inalis ang problema, at hindi ri
 
 Limang hakbang, at ang una ay hindi pagsusuri ng kontrata.
 
-1. **Pumili ng isang mahalaga o kritikal na tungkulin at tapat na tayahin ang gastos sa paglabas — ngayon, sa lumang presyo.** Kailangan ninyo ang bilang habang may presyo pa ang paglabas, dahil sinasabi nito kung gaano karami sa inyong pag-aalangan ang tunay na pinansyal. Madalas ang sagot: mas maliit kaysa sa inakala ng lahat.
+1. **Pumili ng isang mahalaga o kritikal na tungkulin at tapat na tayahin ang gastos sa paglabas: ngayon, sa lumang presyo.** Kailangan ninyo ang bilang habang may presyo pa ang paglabas, dahil sinasabi nito kung gaano karami sa inyong pag-aalangan ang tunay na pinansyal. Madalas ang sagot: mas maliit kaysa sa inakala ng lahat.
 2. **Magsanay ng bahagyang paglabas.** Hindi ang buong kapaligiran. Isang serbisyo, isang dependensiya, isang pagbabalik sa pangalawang provider o sa sariling imprastruktura, habang tumatakbo ang orasan. Ang bunga ay isang tagal at listahan ng depekto, at iyon mismo ang hinihingi ng "sapat na nasubok".
 3. **Itala ang mga tadhanang mamamatay sa Enero.** Mga bayarin sa paglipat, pagpepresyo sa paglabas, at mga obligasyon sa pagtulong na inayon sa mga ito. Isama ang mga pagwawasto sa siklo ng pag-renew sa halip na hayaang manatili sa bisa ang mga sugnay na hindi maipatutupad dahil lang sa pagkukumahog.
 4. **Ihiwalay ang paglilipat sa muling pagsusulat, kada workload.** Dalawang hanay. Ano ang maaaring ilipat kung libre ang paglabas, at ano ang kailangang muling itayo. Ang ikalawang hanay ang tunay ninyong abot-tanaw sa paglabas, at iyon ang bilang na hindi kailanman naibigay sa lupon.
 5. **Magtalaga ng may-hawak sa kakayahang ito sa pagitan ng mga pagsubok.** Ang kahandaang lumabas ay katangian ng kasalukuyang arkitektura, hindi dokumentong may petsa ng pagsusuri. Kung walang pinangalanang may-hawak, tahimik itong humihina sa bawat sprint na nagdaragdag ng managed dependency.
 
-Karaniwang dumarating ang ginhawang regulatoryo bilang isang bagay na inaalis. Inaalis nito ang isang bilang na matagal nang kumakatawan sa isang argumento. Ang mga institusyong pinakamasama ang magmumukha sa 2027 ay hindi ang mga nananatili sa iisang provider — ganoon ang karamihan. Sila ang gumugol ng dalawang taon na sinasabi sa mga superbisor na gastos ang hadlang, at walang masasabi sa Enero kapag hindi na iyon totoo.
+Karaniwang dumarating ang ginhawang regulatoryo bilang isang bagay na inaalis. Inaalis nito ang isang bilang na matagal nang kumakatawan sa isang argumento. Ang mga institusyong pinakamasama ang magmumukha sa 2027 ay hindi ang mga nananatili sa iisang provider: ganoon ang karamihan. Sila ang gumugol ng dalawang taon na sinasabi sa mga superbisor na gastos ang hadlang, at walang masasabi sa Enero kapag hindi na iyon totoo.
 
 ## Mga Madalas Itanong
 

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Fotografia arquitetônica abstrata usada como chave visual do Índice de Resiliência Bancária 2026 — combinando risco de IA, concentração em nuvem, segurança resistente a quântica, continuidade de pagamentos e dependência crítica de terceiros em um único painel de resiliência operacional"
+banner_alt: "Fotografia arquitetônica abstrata usada como chave visual do Índice de Resiliência Bancária 2026: combinando risco de IA, concentração em nuvem, segurança resistente a quântica, continuidade de pagamentos e dependência crítica de terceiros em um único painel de resiliência operacional"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Índice de Resiliência Bancária 2026: IA, nuvem, quântica"
 short_name: "sebastienrousseau"
 subtitle: "A resiliência operacional agora abrange sistemas de IA, plataformas em nuvem, dependências criptográficas, trilhos de pagamento e provedores terceiros; os bancos precisam de um índice combinado."
 tags: "resiliência bancária, DORA, risco de IA, concentração em nuvem, risco quântico, resiliência de pagamentos"
-excerpt: "Um índice de resiliência bancária 2026 — que combina risco de IA, concentração em nuvem, migração resistente a quântica, continuidade de pagamentos e dependência crítica de terceiros em um único painel de resiliência operacional que o conselho e o supervisor conseguem ler."
+excerpt: "Um índice de resiliência bancária 2026: que combina risco de IA, concentração em nuvem, migração resistente a quântica, continuidade de pagamentos e dependência crítica de terceiros em um único painel de resiliência operacional que o conselho e o supervisor conseguem ler."
 theme-color: "0, 83, 191"
 title: "Índice de Resiliência Bancária 2026: IA, nuvem, quântica, pagamentos e risco de terceiros"
 url: "https://sebastienrousseau.com/pt-br/2026-06-08-banking-resilience-index-ai-cloud-quantum-pagamentos-third-party-risk-2026"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Um índice de resiliência bancária 2026 — risco de IA, concentração em nuvem, migração resistente a quântica, continuidade de pagamentos e dependência crítica de terceiros medidos em conjunto, e não como cinco silos de conformidade separados.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Um índice de resiliência bancária 2026: risco de IA, concentração em nuvem, migração resistente a quântica, continuidade de pagamentos e dependência crítica de terceiros medidos em conjunto, e não como cinco silos de conformidade separados.</p>
 <p class="post-lead-heading"><strong>Pontos-chave</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>A resiliência deixou de ser por domínio.</strong> IA, nuvem, criptografia, pagamentos e terceiros formam uma única superfície de falha interdependente — o índice mede o sistema, não as partes.</li>
+  <li><strong>A resiliência deixou de ser por domínio.</strong> IA, nuvem, criptografia, pagamentos e terceiros formam uma única superfície de falha interdependente: o índice mede o sistema, não as partes.</li>
   <li><strong>O conselho precisa de um único painel.</strong> RTO, RPO, evidência de recuperação, recência dos testes de saída e métricas de concentração consolidados em uma leitura única que o comitê de auditoria consegue absorver em uma só sessão.</li>
-  <li><strong>DORA é o marco regulatório vinculante.</strong> Registro de TIC, planos de saída, TLPT e limites de concentração de terceiros definem o que significa estar "pronto" na UE — e os supervisores agora pedem evidências, não narrativa.</li>
+  <li><strong>DORA é o marco regulatório vinculante.</strong> Registro de TIC, planos de saída, TLPT e limites de concentração de terceiros definem o que significa estar "pronto" na UE: e os supervisores agora pedem evidências, não narrativa.</li>
   <li><strong>A migração resistente a quântica é uma métrica de resiliência operacional, não de segurança.</strong> Dados de vida longa expostos hoje falham no teste de resiliência de amanhã.</li>
   <li><strong>A concentração de terceiros é agora sistêmica.</strong> Dependências de um único hyperscaler, único PSP ou único provedor de LLM aparecem como pontos únicos de falha no painel de resiliência.</li>
 </ul>

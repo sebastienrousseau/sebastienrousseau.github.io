@@ -134,14 +134,14 @@ Bank for International Settlements, Committee on Payments and Market Infrastruct
 
 Basel Committee on Banking Supervision (2017). *Basel III: Finalising post-crisis reforms*. Bank for International Settlements. Elérhető: [https://www.bis.org/bcbs/publ/d424.htm](https://www.bis.org/bcbs/publ/d424.htm "Basel III: Finalising post-crisis reforms")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Elérhető: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Elérhető: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
-Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism — Recommendation 16 on wire transfers*. Elérhető: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF-ajánlások")
+Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism: Recommendation 16 on wire transfers*. Elérhető: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF-ajánlások")
 
 Federal Reserve (2011). *SR 11-7 Guidance on Model Risk Management*. Elérhető: [https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Guidance on Model Risk Management")
 
-International Organization for Standardization (2022). *ISO 20022 Financial services — Universal financial industry message scheme*. Elérhető: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022 — Universal financial industry message scheme")
+International Organization for Standardization (2022). *ISO 20022 Financial services: Universal financial industry message scheme*. Elérhető: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022: Universal financial industry message scheme")
 
-RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Elérhető: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs — ISO 20022 deadlines in 2026 onwards")
+RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Elérhető: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: ISO 20022 deadlines in 2026 onwards")
 
 SWIFT (2024). *Cross-Border Payments and Reporting Plus (CBPR+) usage guidelines*. Elérhető: [https://www.swift.com/standards/iso-20022/iso-20022-programme](https://www.swift.com/standards/iso-20022/iso-20022-programme "SWIFT CBPR+ usage guidelines")

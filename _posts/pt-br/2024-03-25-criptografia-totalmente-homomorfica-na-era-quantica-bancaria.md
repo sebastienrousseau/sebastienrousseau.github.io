@@ -10,7 +10,7 @@ banner_alt: "Banner do criptografia completamente homomórfico"
 keywords: "criptografia completamente homomórfico, segurança bancária, computação quântica, criptografia de dados financeiros, FHE, RGPD, CCPA, cumplimiento, computación cloud, IA e confidencialidad, LLM criptografia, Zama, Gentry"
 ---
 
-El **criptografia completamente homomórfico (FHE — Fully Homomorphic Encryption)** promete redefinir a segurança de os dados em ou setor bancário e as finanzas. Permitiendo cálculos sobre dados cifrados, o FHE protege a confidencialidad frente a as amenazas convencionales e quânticas.
+El **criptografia completamente homomórfico (FHE: Fully Homomorphic Encryption)** promete redefinir a segurança de os dados em ou setor bancário e as finanzas. Permitiendo cálculos sobre dados cifrados, o FHE protege a confidencialidad frente a as amenazas convencionales e quânticas.
 
 ## Introducción
 

@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Ang Àkàndé ay isang open-source na Python voice assistant na pinagsama ang OpenAI Whisper speech recognition, GPT-4 chat completions, at lokal na SQLite response cache para sa voice-driven na workflow — gumagawa ng PDF summaries mula sa kasaysayan ng pakikipag-usap."
+description: "Ang Àkàndé ay isang open-source na Python voice assistant na pinagsama ang OpenAI Whisper speech recognition, GPT-4 chat completions, at lokal na SQLite response cache para sa voice-driven na workflow: gumagawa ng PDF summaries mula sa kasaysayan ng pakikipag-usap."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ang Àkàndé ay isang open-source na Python voice assistant na pinagsama ang Whisper, GPT-4, at SQLite cache — gumagawa ng PDF summaries na nakaimbak nang lokal."
+twitter_description: "Ang Àkàndé ay isang open-source na Python voice assistant na pinagsama ang Whisper, GPT-4, at SQLite cache: gumagawa ng PDF summaries na nakaimbak nang lokal."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_last_updated: "2024-02-12"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Ang Àkàndé ay isang open-source na Python voice assistant na pinagsama ang OpenAI Whisper speech recognition, GPT-4 chat completions, at lokal na SQLite response cache sa isang voice-driven na workflow — gumagawa ng PDF summaries gamit ang fpdf2 at pinapanatiling lokal ang lahat ng nakaimbak na data nang walang cloud persistence."
+excerpt: "Ang Àkàndé ay isang open-source na Python voice assistant na pinagsama ang OpenAI Whisper speech recognition, GPT-4 chat completions, at lokal na SQLite response cache sa isang voice-driven na workflow: gumagawa ng PDF summaries gamit ang fpdf2 at pinapanatiling lokal ang lahat ng nakaimbak na data nang walang cloud persistence."
 last_reviewed: "2026-05-24"
 ---
 
@@ -99,8 +99,8 @@ last_reviewed: "2026-05-24"
 <ul class="post-lead-takeaways">
   <li><strong>Inaalis ng SQLite cache ang mga redundanteng tawag sa API.</strong> Ang mga tugon sa query ay iniimbak sa ilalim ng SHA-256 hash ng normalized na query string; ang mga cache hit ay bumabalik sa loob ng 10 ms kumpara sa ~600–900 ms para sa isang live na GPT-4 API round-trip, at walang gastos sa mga token.</li>
   <li><strong>Pinangangalagaan ng Whisper ang multilingual na input nang walang lokal na modelo.</strong> Isinusumite ang audio sa endpoint na <code>openai.audio.transcriptions.create()</code>, na sumusuporta sa 99 na wika; tumatakbo ang transcription sa server-side kaya hindi na kailangan ng malaking ASR model sa host machine.</li>
-  <li><strong>Pinapamahalaan ng client-side ang multi-turn na konteksto.</strong> Pinapanatili ng Àkàndé ang listahan ng <code>messages</code> sa memorya sa buong tagal ng session, ipinasa ang buong kasaysayan ng pag-uusap sa Chat Completions API sa bawat liko — ang karaniwang pattern para sa pagpapanatili ng konteksto sa loob ng GPT context window.</li>
-  <li><strong>Gumagamit ang PDF export ng fpdf2 na may awtomatikong pagination.</strong> Ang buong transcript ng session ay pinahihintulutan gamit ang pamamaraang <code>multi_cell()</code> ng fpdf2, pinapanatili ang mga label ng tagapagsalita, mga timestamp, at mga nako-configure na font, pagkatapos ay isinulat sa disk — hindi na kailangang mag-upload sa cloud.</li>
+  <li><strong>Pinapamahalaan ng client-side ang multi-turn na konteksto.</strong> Pinapanatili ng Àkàndé ang listahan ng <code>messages</code> sa memorya sa buong tagal ng session, ipinasa ang buong kasaysayan ng pag-uusap sa Chat Completions API sa bawat liko: ang karaniwang pattern para sa pagpapanatili ng konteksto sa loob ng GPT context window.</li>
+  <li><strong>Gumagamit ang PDF export ng fpdf2 na may awtomatikong pagination.</strong> Ang buong transcript ng session ay pinahihintulutan gamit ang pamamaraang <code>multi_cell()</code> ng fpdf2, pinapanatili ang mga label ng tagapagsalita, mga timestamp, at mga nako-configure na font, pagkatapos ay isinulat sa disk: hindi na kailangang mag-upload sa cloud.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na pagbabasa:</strong> <a href="https://sebastienrousseau.com/2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper/">Mabilis na Real-Time Speech Recognition sa macOS: OpenAI Whisper</a>, <a href="https://sebastienrousseau.com/2024-01-29-ai-powered-audio-insights-analysis-translations/">Audio Analyser: Azure Speech, NLP, at Translation Pipeline</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">AI Prompt Engineering 2024: Mga Teknikong Gumagana</a>.</p>
 </aside>
@@ -110,9 +110,9 @@ last_reviewed: "2026-05-24"
 >
 > - Ang **[Àkàndé ⧉][00]** ay isang open-source na Python voice assistant na nagbubuklod ng OpenAI Whisper speech-to-text, GPT-4 chat completions, isang lokal na SQLite response cache, at fpdf2 PDF export sa iisang voice-driven na daloy ng trabaho na hindi nangangailangan ng cloud storage at lokal na mga timbang ng AI model.
 > - **Ang SQLite cache** ay nag-iimbak ng mga SHA-256 hash ng mga normalized na query string na naka-mapa sa raw na teksto ng tugon ng API; ang mga cache hit ay walang gastos na token at bumabalik sa loob ng 10 ms, na ginagawang halos libre ang mga paulit-ulit na query (tulad ng pagsusuri ng isang desisyon mula sa naunang bahagi ng pulong).
-> - **Ang multi-turn na pag-uusap** ay pinapanatili sa pamamagitan ng pagbuo ng listahan ng `messages` sa memorya at ipinasa ito sa bawat tawag sa Chat Completions API — tinatanggap ng modelo ang buong kasaysayan ng session upang makatuon sa mga naunang palitan, sa gastos ng unti-unting pagtaas ng paggamit ng token bawat liko.
+> - **Ang multi-turn na pag-uusap** ay pinapanatili sa pamamagitan ng pagbuo ng listahan ng `messages` sa memorya at ipinasa ito sa bawat tawag sa Chat Completions API: tinatanggap ng modelo ang buong kasaysayan ng session upang makatuon sa mga naunang palitan, sa gastos ng unti-unting pagtaas ng paggamit ng token bawat liko.
 > - **Ang pagbuo ng PDF summary** ay nagse-serialize ng listahan ng `messages` ng session sa isang naka-format na dokumento ng fpdf2: ang mga liko ng user at assistant ay naka-label, ang mga timestamp ay inisertan, at ang awtomatikong pagination ay humahawak ng mga session ng anumang haba; ang file ay isinusulat sa lokal na filesystem, hindi na-upload.
-> - **Hangganan ng privacy:** tanging ang live na query (at kasaysayan ng session hanggang sa limitasyon ng context window) lamang ang umaalis sa device — walang mga recording ng audio, transcript, at mga cached na tugon ang ipinapadala sa anumang remote na serbisyo maliban sa API ng OpenAI.
+> - **Hangganan ng privacy:** tanging ang live na query (at kasaysayan ng session hanggang sa limitasyon ng context window) lamang ang umaalis sa device, walang mga recording ng audio, transcript, at mga cached na tugon ang ipinapadala sa anumang remote na serbisyo maliban sa API ng OpenAI.
 
 Ang [**Àkàndé ⧉**][00] ay isang open-source na Python voice assistant na itinayo sa paligid ng tatlong composable na bahagi: OpenAI Whisper para sa pagkilala ng pagsasalita, ang GPT-4 Chat Completions API para sa pag-unawa at pagbuo ng wika, at isang lokal na SQLite database para sa pag-cache ng tugon at pagpapanatili ng session. Ang resulta ay isang voice-driven na daloy ng trabaho na maaaring patakbuhin sa isang laptop nang walang lokal na mga timbang ng modelo, imprastraktura ng offline na imbakan, o stack ng container.
 
@@ -122,12 +122,12 @@ Inilalarawan ng artikulong ito ang teknikal na arkitektura ng bawat bahagi, ang 
 
 Ang isang solong pakikipag-ugnayan ng Àkàndé ay sumusunod sa pagkakasunod-sunod na ito:
 
-1. **Pagkuha ng audio** — nagsasalita ang user; ini-record ng application ang audio sa isang pansamantalang WAV file gamit ang `sounddevice` o isang katugmang library ng audio.
-2. **Speech-to-text** — isinusumite ang WAV file sa `openai.audio.transcriptions.create()` (Whisper API); ibinabalik ang transcript bilang isang plain string.
-3. **Paghahanap sa cache** — na-normalize ang transcript (lower-case, na-collapse ang whitespace) at na-hash ng SHA-256; hinahanap ang hash sa lokal na SQLite na talahanayan ng `response_cache`.
-4. **Tawag sa API o cache hit** — kapag walang natagpuan, ang transcript ay idaragdag sa listahan ng `messages` ng session at ipapadala sa `openai.chat.completions.create()`; ang teksto ng tugon ay iniimbak sa cache.
-5. **Text-to-speech** — ang teksto ng tugon ay iko-convert sa audio gamit ang endpoint na `openai.audio.speech.create()` (TTS) o isang lokal na library ng TTS, at ii-play back.
-6. **PDF export** (sa kahilingan) — ang buong listahan ng `messages` ay ise-serialize sa isang naka-format na dokumento ng fpdf2 at isusulat sa disk.
+1. **Pagkuha ng audio**: nagsasalita ang user; ini-record ng application ang audio sa isang pansamantalang WAV file gamit ang `sounddevice` o isang katugmang library ng audio.
+2. **Speech-to-text**: isinusumite ang WAV file sa `openai.audio.transcriptions.create()` (Whisper API); ibinabalik ang transcript bilang isang plain string.
+3. **Paghahanap sa cache**: na-normalize ang transcript (lower-case, na-collapse ang whitespace) at na-hash ng SHA-256; hinahanap ang hash sa lokal na SQLite na talahanayan ng `response_cache`.
+4. **Tawag sa API o cache hit**: kapag walang natagpuan, ang transcript ay idaragdag sa listahan ng `messages` ng session at ipapadala sa `openai.chat.completions.create()`; ang teksto ng tugon ay iniimbak sa cache.
+5. **Text-to-speech**: ang teksto ng tugon ay iko-convert sa audio gamit ang endpoint na `openai.audio.speech.create()` (TTS) o isang lokal na library ng TTS, at ii-play back.
+6. **PDF export** (sa kahilingan): ang buong listahan ng `messages` ay ise-serialize sa isang naka-format na dokumento ng fpdf2 at isusulat sa disk.
 
 ## Integrasyon ng OpenAI: Chat Completions at Whisper
 
@@ -174,7 +174,7 @@ messages = [
 ]
 ```
 
-Ang pagtatakda ng `temperature=0.2` ay nagpapalitan ng malikhaing pagkakaiba-iba para sa determinismo — mahalaga para sa mga factual na query tulad ng pag-alala sa isang desisyon mula sa mas maagang bahagi ng session.
+Ang pagtatakda ng `temperature=0.2` ay nagpapalitan ng malikhaing pagkakaiba-iba para sa determinismo: mahalaga para sa mga factual na query tulad ng pag-alala sa isang desisyon mula sa mas maagang bahagi ng session.
 
 ## SQLite Response Cache
 
@@ -231,7 +231,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -254,10 +254,10 @@ Hinahawakan ng `multi_cell()` ang line-wrapping at awtomatikong page break, kaya
 Ang hangganan ng privacy sa Àkàndé ay tinukoy ng tatlong katotohanan:
 
 1. Isinusumite ang audio sa Whisper API sa pamamagitan ng HTTPS at hindi pinapanatili ng OpenAI pagkatapos ng tawag sa API (ayon sa patakaran sa paggamit ng data ng API ng OpenAI simula Pebrero 2024).
-2. Ang mga tawag sa Chat Completions API ay nagpapadala ng listahan ng `messages` ng session — na maaaring naglalaman ng buong kasaysayan ng pag-uusap para sa mga multi-turn na session.
+2. Ang mga tawag sa Chat Completions API ay nagpapadala ng listahan ng `messages` ng session: na maaaring naglalaman ng buong kasaysayan ng pag-uusap para sa mga multi-turn na session.
 3. Ang database ng SQLite at mga PDF file ay ganap na nananatili sa lokal na filesystem; walang background sync sa anumang serbisyo ng cloud ang nangyayari.
 
-Para sa mga kaso ng paggamit ng ehekutibo na kinabibilangan ng mga sensitibong paksa — mga talakayan sa M&A, mga usapin ng tauhan, regulatoryo na estratehiya — ang kasaysayan ng session na ipinapadala sa API ay dapat na suriin laban sa patakaran sa paggamit ng AI ng organisasyon bago mag-deploy. Ang limitasyon ng `max_tokens` sa system prompt ay maaaring gamitin upang maiwasan ang hindi sinasadyang pagpapadala ng konteksto na lumagpas sa nilalayong saklaw ng pagsisiwalat.
+Para sa mga kaso ng paggamit ng ehekutibo na kinabibilangan ng mga sensitibong paksa (mga talakayan sa M&A, mga usapin ng tauhan, regulatoryo na estratehiya) ang kasaysayan ng session na ipinapadala sa API ay dapat na suriin laban sa patakaran sa paggamit ng AI ng organisasyon bago mag-deploy. Ang limitasyon ng `max_tokens` sa system prompt ay maaaring gamitin upang maiwasan ang hindi sinasadyang pagpapadala ng konteksto na lumagpas sa nilalayong saklaw ng pagsisiwalat.
 
 ## Mga Madalas Itanong
 
@@ -275,7 +275,7 @@ Oo. Ang function ng export ng fpdf2 ay tinatanggap ang listahan ng `messages` bi
 
 ## Mga Sanggunian
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

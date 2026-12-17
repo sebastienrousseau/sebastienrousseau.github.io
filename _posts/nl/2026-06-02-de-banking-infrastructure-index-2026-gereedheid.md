@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Een redactionele luchtcompositie van Miguel Sousa die in elkaar grijpende systemen suggereert — het visuele register dat is gekozen voor een bestuursdashboard van de Banking Infrastructure Index 2026"
+banner_alt: "Een redactionele luchtcompositie van Miguel Sousa die in elkaar grijpende systemen suggereert: het visuele register dat is gekozen voor een bestuursdashboard van de Banking Infrastructure Index 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "De bankinfrastructuur heeft in 2026 het punt bereikt waarop een index nodig is, niet weer een trendoverzicht. Een door de Stanford AI Index geïnspireerd kader voor het meten van bankgereedheid op agentic AI, kwantumveilige beveiliging, cloud-native veerkracht en wholesale-betalingen — gemeten als één operating model."
+excerpt: "De bankinfrastructuur heeft in 2026 het punt bereikt waarop een index nodig is, niet weer een trendoverzicht. Een door de Stanford AI Index geïnspireerd kader voor het meten van bankgereedheid op agentic AI, kwantumveilige beveiliging, cloud-native veerkracht en wholesale-betalingen: gemeten als één operating model."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-  <p class="post-lead-tldr"><strong>Waar dit artikel over gaat:</strong> Een kader in de stijl van de Stanford AI Index om bankgereedheid te meten in de vier infrastructuurdomeinen die in 2026 samen bewegen — agentic AI, post-kwantumcryptografie, cloud-native veerkracht en wholesale-betalingen — plus de vijf bestuurlijke metrieken die het kader omzetten in een operationele capaciteit.</p>
+  <p class="post-lead-tldr"><strong>Waar dit artikel over gaat:</strong> Een kader in de stijl van de Stanford AI Index om bankgereedheid te meten in de vier infrastructuurdomeinen die in 2026 samen bewegen (agentic AI, post-kwantumcryptografie, cloud-native veerkracht en wholesale-betalingen) plus de vijf bestuurlijke metrieken die het kader omzetten in een operationele capaciteit.</p>
   <p class="post-lead-takeaways"><strong>Voor wie dit relevant is:</strong> CTO's van banken, hoofden Engineering, Chief Risk and Resilience Officers, hoofden Payments, hoofden Cryptographic Engineering, bestuursleden met technologieportefeuille en de toezichthouders (PRA, ECB, FCA, OCC) die hen superviseren.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ De bankinfrastructuur heeft in 2026 het punt bereikt waarop een index nodig is, 
 >
 ---
 
-![Een bestuursdashboard van de Banking Infrastructure Index 2026 dat vier gereedheidsdomeinen toont — agentic AI, post-kwantumcryptografie, cloud-native veerkracht en wholesale-betalingen — zij aan zij gemeten tegen één operating model](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Een bestuursdashboard van de Banking Infrastructure Index 2026 dat vier gereedheidsdomeinen toont (agentic AI, post-kwantumcryptografie, cloud-native veerkracht en wholesale-betalingen) zij aan zij gemeten tegen één operating model](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Waarom 2026 het jaar is waarin deze index ertoe doet
 
@@ -184,7 +184,7 @@ Fintechs en infrastructuuraanbieders moeten hun productroadmaps afstemmen op mee
 
 ## Conclusie
 
-De waarde van een rapport in index-stijl is dat het een gefragmenteerde technologie-agenda omzet in een meetbaar operating model. In 2026 zullen de winnaars in de financiële infrastructuur niet de instellingen zijn met de meeste pilots. Het zullen de instellingen zijn die gereedheid kunnen bewijzen op autonomie, beveiliging, veerkracht, afwikkeling, economie en governance — tegelijkertijd.
+De waarde van een rapport in index-stijl is dat het een gefragmenteerde technologie-agenda omzet in een meetbaar operating model. In 2026 zullen de winnaars in de financiële infrastructuur niet de instellingen zijn met de meeste pilots. Het zullen de instellingen zijn die gereedheid kunnen bewijzen op autonomie, beveiliging, veerkracht, afwikkeling, economie en governance: tegelijkertijd.
 
 ## Veelgestelde vragen
 
@@ -202,7 +202,7 @@ Begin met kritieke workflows: zakelijke betalingen, treasury, fraude, compliance
 
 **Hoe vaak moet de index worden bijgewerkt?**
 
-Jaarlijks voor strategische vergelijking, met kwartaalverversingen voor metrieken die snel verschuiven — vooral AI-uitrol, cloudconcentratie en gereedheid van betalingsdata.
+Jaarlijks voor strategische vergelijking, met kwartaalverversingen voor metrieken die snel verschuiven: vooral AI-uitrol, cloudconcentratie en gereedheid van betalingsdata.
 
 ## Referenties
 

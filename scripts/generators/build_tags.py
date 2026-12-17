@@ -8,12 +8,12 @@ Reads ``_data/taxonomy.yml`` + ``_posts/*.md`` frontmatter, resolves
 each tag string through the taxonomy alias map, and writes a curated
 cover page to ``_posts_build/tags.md``. The cover renders:
 
-1. **6 pillar category cards** — one per editorial pillar (ai /
+1. **6 pillar category cards**: one per editorial pillar (ai /
    payments / infra / policy / open-source / leadership), with the
    total article count under each.
-2. **Featured tags** — top 12 canonicals by article count, rendered
+2. **Featured tags**: top 12 canonicals by article count, rendered
    as cards with article count.
-3. **All canonicals A–Z** — every landing-eligible canonical (≥ 3
+3. **All canonicals A–Z**: every landing-eligible canonical (≥ 3
    posts) as an alphabet jump list. Future commits add per-tag
    landing pages at ``/tags/<slug>/``; for now anchors point at the
    in-page section.
@@ -50,7 +50,7 @@ except ImportError:
 ROOT = Path(__file__).resolve().parents[2]
 TAXONOMY = ROOT / "_data" / "taxonomy.yml"
 SOURCE = ROOT / "_posts" / "tags.md"
-PILLAR_ORDER = ("ai", "payments", "infra", "policy", "open-source", "leadership")
+PILLAR_ORDER = ("ai", "payments", "infra", "policy", "open-source", "leadership", "culture")
 PILLAR_LABELS: dict[str, str] = {
     "ai": "Applied AI",
     "payments": "Payments & money",
@@ -58,14 +58,16 @@ PILLAR_LABELS: dict[str, str] = {
     "policy": "Policy & resilience",
     "open-source": "Open source",
     "leadership": "Banking leadership",
+    "culture": "Culture & society",
 }
 PILLAR_DECKS: dict[str, str] = {
     "ai": "Generative AI, agentic systems, governance, and the LLM tooling that lands in banking workflows.",
     "payments": "Rails, settlement, tokenisation, treasury programmability, and the economics of moving money.",
     "infra": "Post-quantum cryptography, cloud-native banking, platform engineering, and the engineering stack that runs the rail.",
-    "policy": "DORA, EU AI Act, NIST standards, third-party risk — the supervisory pressure shaping technology decisions.",
-    "open-source": "OSS in regulated banking — supply-chain trust, Rust, MCP, the projects banks rely on and ship.",
-    "leadership": "CTO / CIO concerns — strategic technology decisions, organisational design, original analysis.",
+    "policy": "DORA, EU AI Act, NIST standards, third-party risk: the supervisory pressure shaping technology decisions.",
+    "open-source": "OSS in regulated banking: supply-chain trust, Rust, MCP, the projects banks rely on and ship.",
+    "leadership": "CTO / CIO concerns: strategic technology decisions, organisational design, original analysis.",
+    "culture": "Music, creativity, education and the social side of technology, outside the banking stack.",
 }
 _FEATURED_TOP_N = 12
 _LANDING_THRESHOLD = 3
@@ -155,7 +157,7 @@ def _render_pillar_cards(
     by_pillar: dict[str, list[str]],
 ) -> str:
     """Pillar cards are NAVIGATION (anchors that jump to the matching
-    pillar section below) — not section headings themselves. Using
+    pillar section below), not section headings themselves. Using
     <h3> in here would skip from the page <h1> to <h3> with no
     intervening <h2>, which is a WCAG hierarchy violation. The
     accessible name comes from the <a>'s aria-label."""
@@ -163,7 +165,7 @@ def _render_pillar_cards(
     for pillar in PILLAR_ORDER:
         slugs = by_pillar.get(pillar, [])
         article_count = sum(counts.get(s, 0) for s in slugs)
-        label = f"{PILLAR_LABELS[pillar]} — {len(slugs)} tags, {article_count} articles"
+        label = f"{PILLAR_LABELS[pillar]}: {len(slugs)} tags, {article_count} articles"
         cards.append(
             f'<a href="#pillar-{pillar}" class="tag-pillar-card" '
             f'aria-label="{label}">'
@@ -179,7 +181,7 @@ def _render_pillar_cards(
 
 
 def _render_featured_tags(taxonomy: dict, counts: collections.Counter[str]) -> str:
-    """Featured cards mirror the pillar cards — anchors, not headings.
+    """Featured cards mirror the pillar cards: anchors, not headings.
     Card text reads as the link label; aria-label provides the SR
     announcement when the visible text doesn't say "articles"."""
     top = sorted(
@@ -189,7 +191,7 @@ def _render_featured_tags(taxonomy: dict, counts: collections.Counter[str]) -> s
     cards = []
     for slug, n in top:
         entry = taxonomy[slug]
-        label = f"{entry['name']} — {n} articles"
+        label = f"{entry['name']}: {n} articles"
         cards.append(
             f'<a href="#tag-{slug}" class="tag-featured-card" '
             f'aria-label="{label}">'
@@ -208,7 +210,7 @@ def _render_featured_tags(taxonomy: dict, counts: collections.Counter[str]) -> s
 
 def _render_tag_post_list(posts_for_tag: list[tuple[str, str, str]]) -> str:
     """Render a <details> block of articles under this tag, newest first.
-    Title text deliberately keeps the post's own title — search will
+    Title text deliberately keeps the post's own title: search will
     surface them and that's the editorial deep-link readers click.
 
     ``<time datetime="YYYY-MM-DD">`` carries the machine-readable date
@@ -243,7 +245,7 @@ def _render_pillar_section(
         entry = taxonomy[slug]
         items.append(
             f'<li id="tag-{slug}"><strong>{entry["name"]}</strong>'
-            f' <span class="meta">— {n} article{"s" if n != 1 else ""}</span>'
+            f' <span class="meta">{n} article{"s" if n != 1 else ""}</span>'
             f"<p>{entry['description'].strip()}</p>"
             f"{_render_tag_post_list(posts.get(slug, []))}"
             f"</li>"
@@ -310,7 +312,7 @@ def main() -> int:
     dest = _write_cover(out_dir, taxonomy, counts, posts)
     landing = sum(1 for n in counts.values() if n >= _LANDING_THRESHOLD)
     print(
-        f"build_tags: wrote {dest.relative_to(ROOT)} — "
+        f"build_tags: wrote {dest.relative_to(ROOT)}: "
         f"{len(taxonomy)} canonical tags, {sum(counts.values())} tagged-post links resolved, "
         f"{landing} landing-eligible."
     )

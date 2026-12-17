@@ -1,5 +1,5 @@
 {
-  "_comment": "Spanish slugs — DRAFT pending native review. EN → ES slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Spanish slugs: DRAFT pending native review. EN → ES slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "sobre-mi",
     "papers": "publicaciones",
@@ -32,7 +32,8 @@
     "projects-payments": "proyectos-pagos",
     "projects-post-quantum": "proyectos-poscuantico",
     "resources-pacs008-checklist": "recursos-lista-verificacion-pacs008",
-    "resources-quantum-safe-readiness-checklist": "recursos-preparacion-quantum-safe"
+    "resources-quantum-safe-readiness-checklist": "recursos-preparacion-quantum-safe",
+    "insights": "analisis"
   },
   "articles": {
     "2018-01-01-bitcoin-the-year-in-review": "2018-01-01-bitcoin-el-ano-en-revision",
@@ -116,8 +117,8 @@
     "2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026": "2026-06-22-asegurar-la-gestion-de-contrasenas",
     "2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026": "2026-06-23-de-pain-001-liquidez-programable-iso",
     "2026-06-24-cross-border-iso-20022-open-finance-tokenised-deposits-treasury-2026": "2026-06-24-transfronterizo-2026-iso-20022-finanzas-abiertas",
-    "2026-06-25-global-payments-outlook-agentic-invisible-real-time-2026": "2026-06-25-amanecer-cuantico-para-cib-de-kyberlib",
-    "2026-06-25-quantum-dawn-cib-kyberlib-quantum-resilient-payments-stack-2026": "2026-06-25-global-pagos-outlook-agentic-invisible-real-time-2026",
+    "2026-06-25-global-payments-outlook-agentic-invisible-real-time-2026": "2026-06-25-global-pagos-outlook-agentic-invisible-real-time-2026",
+    "2026-06-25-quantum-dawn-cib-kyberlib-quantum-resilient-payments-stack-2026": "2026-06-25-amanecer-cuantico-para-cib-de-kyberlib",
     "2026-06-26-always-on-cib-cyber-recovery-fallback-rails-quantum-safe-treasury-2026": "2026-06-26-cib-siempre-operativa-recuperacion-cibernetica-vias",
     "2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026": "2026-06-26-el-indice-de-resiliencia-bancaria-post",
     "2026-06-27-agentic-treasury-co-pilots-autonomous-treasury-production-2026": "2026-06-27-tesoreria-agentica-2026-del-indice",

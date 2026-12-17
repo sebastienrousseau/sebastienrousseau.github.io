@@ -103,7 +103,7 @@ site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
 
-excerpt: "Audio Analyser — це інструмент з відкритим вихідним кодом на Python, який об'єднує перетворення мовлення на текст Azure Cognitive Services, NLP для аналізу тексту та перекладач Translator в єдиний вебдодаток CherryPy. Це дозволяє перетворювати аудіозаписи на структуровані текстові розшифровки, отримувати оцінки тональності та багатомовні переклади без прив'язки до хмарного постачальника, окрім Azure SDK."
+excerpt: "Audio Analyser: це інструмент з відкритим вихідним кодом на Python, який об'єднує перетворення мовлення на текст Azure Cognitive Services, NLP для аналізу тексту та перекладач Translator в єдиний вебдодаток CherryPy. Це дозволяє перетворювати аудіозаписи на структуровані текстові розшифровки, отримувати оцінки тональності та багатомовні переклади без прив'язки до хмарного постачальника, окрім Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
@@ -123,13 +123,13 @@ last_reviewed: "2026-05-24"
 
 > **Резюме для керівництва / Основні висновки**
 >
-> - **API пакетної транскрипції Azure (Azure Batch Transcription API)** приймає аудіофайли тривалістю до 2,5 годин (WAV/MP3/OGG/FLAC), обробляє їх асинхронно та повертає масив JSON `recognizedPhrases` із кандидатами `nBest` для кожної фрази, показниками достовірності, зворотним нормалізованим текстом (ITN) і додатковою діаризацією спікерів — потокове з'єднання не потрібне (Microsoft Azure, 2024).
+> - **API пакетної транскрипції Azure (Azure Batch Transcription API)** приймає аудіофайли тривалістю до 2,5 годин (WAV/MP3/OGG/FLAC), обробляє їх асинхронно та повертає масив JSON `recognizedPhrases` із кандидатами `nBest` для кожної фрази, показниками достовірності, зворотним нормалізованим текстом (ITN) і додатковою діаризацією спікерів: потокове з'єднання не потрібне (Microsoft Azure, 2024).
 > - **Нейронні акустичні моделі Microsoft** знизили рівень помилок у словах (WER) приблизно на 50% порівняно з попередніми базовими моделями на основі прихованих марковських моделей (HMM) у розмовному тесті Switchboard, досягнувши паритету з професійними транскрибаторами-людьми на цьому наборі даних з показником ~5,1% WER (Xiong et al., Microsoft Research, оновлення 2016/2021 рр.).
-> - **Azure Text Analytics** (тепер частина Azure AI Language) обробляє текст розшифровки шляхом вилучення ключових фраз, розпізнавання іменованих сутностей (NER), аналізу тональності з дослідженням думок та визначення мови — і все це за один виклик `analyze_sentiment` або `begin_analyze_actions` за допомогою Python SDK.
+> - **Azure Text Analytics** (тепер частина Azure AI Language) обробляє текст розшифровки шляхом вилучення ключових фраз, розпізнавання іменованих сутностей (NER), аналізу тональності з дослідженням думок та визначення мови: і все це за один виклик `analyze_sentiment` або `begin_analyze_actions` за допомогою Python SDK.
 > - **CherryPy** забезпечує вебрівень: маршрутизацію URL-адрес, обробку завантажень частинами (multipart upload), керування сесіями та рендеринг шаблонів Jinja2 у мінімалістичному процесі Python, який може працювати на одній недорогій віртуальній машині без додаткових витрат на оркестрацію.
 > - **Нейронний машинний переклад Azure Translator (NMT)** автоматично визначає мову джерела та перекладає розшифровки на будь-юку зі 135 цільових мов, дозволяючи проводити подальший NLP-аналіз як оригінального, так і перекладеного тексту в межах одного запуску конвеєра.
 
-[**Audio Analyser ⧉**][00] — це застосунок Python із відкритим вихідним кодом, який об'єднує три служби Azure Cognitive Services в єдиний робочий процес: пакетну транскрипцію для перетворення мовлення на текст, Azure AI Language (Text Analytics) для обробки природної мови (NLP) та Azure Translator для отримання багатомовного результату. Вебінтерфейс обслуговується CherryPy, а результати можуть бути збережені у форматі JSON, звичайному тексті або локальній базі даних SQLite.
+[**Audio Analyser ⧉**][00]: це застосунок Python із відкритим вихідним кодом, який об'єднує три служби Azure Cognitive Services в єдиний робочий процес: пакетну транскрипцію для перетворення мовлення на текст, Azure AI Language (Text Analytics) для обробки природної мови (NLP) та Azure Translator для отримання багатомовного результату. Вебінтерфейс обслуговується CherryPy, а результати можуть бути збережені у форматі JSON, звичайному тексті або локальній базі даних SQLite.
 
 У цій статті описується технічна архітектура кожного етапу конвеєра, контракти API Azure та вибір дизайну, зроблений на рівні CherryPy.
 
@@ -137,11 +137,11 @@ last_reviewed: "2026-05-24"
 
 Конвеєр складається з п'яти окремих етапів:
 
-1. **Завантаження** — користувач надсилає аудіофайл через вебінтерфейс CherryPy. CherryPy зберігає файл у тимчасовому каталозі та повертає ідентифікатор завдання (job ID).
-2. **Транскрипція** — Audio Analyser надсилає файл до REST API пакетної транскрипції Azure. Оскільки пакетна транскрипція є асинхронною, застосунок періодично опитує кінцеву точку статусу завдання та чекає на стан `Succeeded`, перш ніж продовжити.
-3. **NLP** — сирий текст розшифровки передається до Azure AI Language для вилучення ключових фраз, розпізнавання іменованих сутностей (NER), аналізу тональності та визначення мови.
-4. **Переклад** (необов'язково) — якщо вказано цільову мову, розшифровка надсилається до Azure Translator, а NLP-аналіз запускається повторно для перекладеного тексту.
-5. **Виведення результатів** — результати записуються у вибраний формат виводу (JSON, TXT або SQLite) і відображаються у вебінтерфейсі CherryPy.
+1. **Завантаження**: користувач надсилає аудіофайл через вебінтерфейс CherryPy. CherryPy зберігає файл у тимчасовому каталозі та повертає ідентифікатор завдання (job ID).
+2. **Транскрипція**: Audio Analyser надсилає файл до REST API пакетної транскрипції Azure. Оскільки пакетна транскрипція є асинхронною, застосунок періодично опитує кінцеву точку статусу завдання та чекає на стан `Succeeded`, перш ніж продовжити.
+3. **NLP**: сирий текст розшифровки передається до Azure AI Language для вилучення ключових фраз, розпізнавання іменованих сутностей (NER), аналізу тональності та визначення мови.
+4. **Переклад** (необов'язково): якщо вказано цільову мову, розшифровка надсилається до Azure Translator, а NLP-аналіз запускається повторно для перекладеного тексту.
+5. **Виведення результатів**: результати записуються у вибраний формат виводу (JSON, TXT або SQLite) і відображаються у вебінтерфейсі CherryPy.
 
 Єдиними залежностями часу виконання поза стандартною бібліотекою Python є `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` та `cherrypy`. Усі облікові дані Azure зчитуються зі змінних середовища.
 
@@ -167,11 +167,11 @@ API пакетної транскрипції служби Azure Speech (`/speec
 
 Масив `recognizedPhrases` у відповіді містить один об'єкт для кожного розпізнаного висловлювання. Кожен запис містить:
 
-- `nBest[0].confidence` — число з рухомою комою від 0 до 1
-- `nBest[0].lexical` — вимовлені слова в оригінальному вигляді
-- `nBest[0].itn` — зворотна нормалізована форма тексту (числа, дати, валюти розгорнуто)
-- `nBest[0].display` — відформатовано для читання, з розділовими знаками
-- `speaker` — цілочисельний ідентифікатор спікера, якщо ввімкнено діаризацію
+- `nBest[0].confidence`: число з рухомою комою від 0 до 1
+- `nBest[0].lexical`: вимовлені слова в оригінальному вигляді
+- `nBest[0].itn`: зворотна нормалізована форма тексту (числа, дати, валюти розгорнуто)
+- `nBest[0].display`: відформатовано для читання, з розділовими знаками
+- `speaker`: цілочисельний ідентифікатор спікера, якщо ввімкнено діаризацію
 
 Тонке налаштування **Custom Speech** доступне для предметно-орієнтованого словникового запасу. Завантаження вимовного лексикону або адаптаційного корпусу (набору текстових речень, характерних для певної галузі) коригує мовну модель і може суттєво знизити рівень помилок у словах (WER) для спеціалізованого контенту, наприклад, фінансових термінів або медичного жаргону.
 
@@ -276,12 +276,12 @@ API пакетної транскрипції Azure підтримує файл�
 
 ## Література
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; оновлено у 2021 році. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — інструмент аналізу мовлення на базі Azure"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: інструмент аналізу мовлення на базі Azure"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Про автора"><img alt="Портрет Себастьяна Руссо" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Себастьян Руссо</a></strong><span class="author-card-bio">Старший спеціаліст із банківських технологій, який пише про прикладний ШІ, міграцію на ISO 20022, постквантову криптографію для фінансових послуг та структурну трансформацію оптових платежів.</span><span class="author-credentials">20+ років досвіду в HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Повний профіль</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -289,9 +289,9 @@ API пакетної транскрипції Azure підтримує файл�
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Супутнє читання</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="Індекс хмарно-орієнтованого банкінгу у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість" tabindex="-1"><img alt="Шаблон друкованої плати, що переходить у силует міста — візуальний образ, обраний для хмарно-орієнтованого банкінгу: примітиви інженерії платформ, інтегровані в операційну структуру банку." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">Індекс хмарно-орієнтованого банкінгу у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="Індекс хмарно-орієнтованого банкінгу у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість" tabindex="-1"><img alt="Шаблон друкованої плати, що переходить у силует міста, візуальний образ, обраний для хмарно-орієнтованого банкінгу: примітиви інженерії платформ, інтегровані в операційну структуру банку." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">Індекс хмарно-орієнтованого банкінгу у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026" class="related-media" aria-label="Індекс агентного ШІ для банків у 2026 році: вимірювання автономності, управління, підзвітності та бізнес-ефекту" tabindex="-1"><img alt="Діаграма індексу агентного ШІ для банків та фінансових установ у 2026 році" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026">Індекс агентного ШІ для банків у 2026 році: вимірювання автономності, управління, підзвітності та бізнес-ефекту</a></h3><p><time datetime="2026-06-03">2026-06-03</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Найкраща архітектура хмарної інфраструктури у 2026 році: ШІ-орієнтована, мультихмарна та квантово-захищена модель для фінансових послуг" tabindex="-1"><img alt="Діаграма шестикомпонентної хмарної архітектури для 2026 року — ШІ-орієнтована, мультихмарна, безсерверна, периферійна, DevSecOps та екологічний дизайн із накладенням периферійних досліджень CloudCDN" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Найкраща архітектура хмарної інфраструктури у 2026 році: ШІ-орієнтована, мультихмарна та квантово-захищена модель для фінансових послуг</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Найкраща архітектура хмарної інфраструктури у 2026 році: ШІ-орієнтована, мультихмарна та квантово-захищена модель для фінансових послуг" tabindex="-1"><img alt="Діаграма шестикомпонентної хмарної архітектури для 2026 року, ШІ-орієнтована, мультихмарна, безсерверна, периферійна, DevSecOps та екологічний дизайн із накладенням периферійних досліджень CloudCDN" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Найкраща архітектура хмарної інфраструктури у 2026 році: ШІ-орієнтована, мультихмарна та квантово-захищена модель для фінансових послуг</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

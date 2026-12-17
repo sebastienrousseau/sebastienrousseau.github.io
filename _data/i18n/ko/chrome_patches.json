@@ -1,21 +1,21 @@
 {
-  "_comment": "Korean inline chrome patches — DRAFT pending native review. Inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
+  "_comment": "Korean inline chrome patches: DRAFT pending native review. Inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"뉴스레터 구독\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — 결제, AI, 포스트 양자 암호에 관한 연구 노트. 스팸은 발송하지 않습니다."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: 결제, AI, 포스트 양자 암호에 관한 연구 노트. 스팸은 발송하지 않습니다."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"yongnim@eunhaeng.com\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"뉴스레터 구독 — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"뉴스레터 구독 · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau 홈\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ko/sogae/index.html\">소개</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ko/yeongu/index.html\">백서 및 보고서</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ko/sarye-yeongu/index.html\">실제 사례 연구</a></li>"
     ],
     [

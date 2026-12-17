@@ -1,5 +1,5 @@
 {
-  "_comment": "Polish static-page chrome patches — DRAFT pending native-speaker review. Each [regex, replacement] pair: regex matches EN content in the static-page shells, replacement is Polish. Mirrors STATIC_BODY_PATCHES in build_translations.py; entry count + ordering byte-identical to _data/i18n/fr/static_patches.json so test_i18n_render_data passes.",
+  "_comment": "Polish static-page chrome patches: DRAFT pending native-speaker review. Each [regex, replacement] pair: regex matches EN content in the static-page shells, replacement is Polish. Mirrors STATIC_BODY_PATCHES in build_translations.py; entry count + ordering byte-identical to _data/i18n/fr/static_patches.json so test_i18n_render_data passes.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Generatywna AI, multimodalne LLM-y, modele głosowe i językowe — oraz to, jak przekształcają operacje bankowe, obsługę klienta i inżynierię produktu w instytucjach Tier-1.</p>"
+      "<p class=\"newsroom-excerpt\">Generatywna AI, multimodalne LLM-y, modele głosowe i językowe: oraz to, jak przekształcają operacje bankowe, obsługę klienta i inżynierię produktu w instytucjach Tier-1.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Jak w pełni homomorficzne szyfrowanie rewolucjonizuje bezpieczeństwo danych w bankowości i usługach finansowych, chroniąc prywatność przed zagrożeniami ery kwantowej.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Analiza artykułu MM1 firmy Apple o multimodalnych dużych modelach językowych — architektura, strategie pretreningu i pojawiające się możliwości.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Analiza artykułu MM1 firmy Apple o multimodalnych dużych modelach językowych: architektura, strategie pretreningu i pojawiające się możliwości.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Dwa nurty współistnieją. <strong>Białe księgi branżowe</strong>, tworzone dla organizacji takich jak Emerging Payments Association Asia (EPAA), analizują strukturalne transformacje infrastruktury płatniczej — niedawno wpływ kryptograficznie istotnych obliczeń kwantowych na hurtowe i czasu rzeczywistego szyny rozliczeniowe. <strong>Raporty badawcze stosowane</strong> dotyczą precyzyjnych zagadnień technicznych (np. rozpoznawanie mowy w czasie rzeczywistym z Whisper + Metal Performance Shaders na Apple Silicon) i są publikowane jako PDF do indywidualnego zakupu.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Dwa nurty współistnieją. <strong>Białe księgi branżowe</strong>, tworzone dla organizacji takich jak Emerging Payments Association Asia (EPAA), analizują strukturalne transformacje infrastruktury płatniczej: niedawno wpływ kryptograficznie istotnych obliczeń kwantowych na hurtowe i czasu rzeczywistego szyny rozliczeniowe. <strong>Raporty badawcze stosowane</strong> dotyczą precyzyjnych zagadnień technicznych (np. rozpoznawanie mowy w czasie rzeczywistym z Whisper + Metal Performance Shaders na Apple Silicon) i są publikowane jako PDF do indywidualnego zakupu.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Obliczenia kwantowe zagrażają kryptograficznym fundamentom usług finansowych. Płatności — od czasu rzeczywistego po rozliczenia transgraniczne — opierają się na zabezpieczeniach, które obliczenia kwantowe ostatecznie uczynią przestarzałymi. Ta biała księga EPAA wyjaśnia, dlaczego sektor musi działać już teraz."
+      ">Obliczenia kwantowe zagrażają kryptograficznym fundamentom usług finansowych. Płatności, od czasu rzeczywistego po rozliczenia transgraniczne, opierają się na zabezpieczeniach, które obliczenia kwantowe ostatecznie uczynią przestarzałymi. Ta biała księga EPAA wyjaśnia, dlaczego sektor musi działać już teraz."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Tak — indywidualnie, po selekcji. Zlecone prace dotyczą płatności hurtowych, migracji ISO 20022, kryptografii postkwantowej dla usług finansowych oraz stosowanej AI w bankowości. Wystąpienia na konferencjach branżowych, forach banków centralnych i okrągłych stołach regulatorów są rozpatrywane indywidualnie. Proszę skorzystać z <a href=\"/pl/kontakt/\">formularza kontaktowego</a>, precyzując temat, audytorium i harmonogram.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Tak: indywidualnie, po selekcji. Zlecone prace dotyczą płatności hurtowych, migracji ISO 20022, kryptografii postkwantowej dla usług finansowych oraz stosowanej AI w bankowości. Wystąpienia na konferencjach branżowych, forach banków centralnych i okrągłych stołach regulatorów są rozpatrywane indywidualnie. Proszę skorzystać z <a href=\"/pl/kontakt/\">formularza kontaktowego</a>, precyzując temat, audytorium i harmonogram.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Nowe artykuły i notatki badawcze są zapowiadane priorytetowo poprzez <a href=\"/pl/rss.xml\">kanał RSS</a> witryny oraz newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, obejmujący kryptografię postkwantową, politykę banków centralnych i mapy drogowe migracji głównych schematów płatniczych. Bez spamu — tylko nowości.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Nowe artykuły i notatki badawcze są zapowiadane priorytetowo poprzez <a href=\"/pl/rss.xml\">kanał RSS</a> witryny oraz newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, obejmujący kryptografię postkwantową, politykę banków centralnych i mapy drogowe migracji głównych schematów płatniczych. Bez spamu: tylko nowości.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Tak, z zachowaniem zwykłych środków ostrożności. Biblioteki są niezależnymi pracami open source, a nie regulowanym produktem. Proszę zastosować zwykłe procesy supply-chain, bezpieczeństwa i przeglądu zależności — vendoring przez wewnętrzny mirror, skan SBOM, pinning po Git SHA lub odcisku kryptograficznym — przed jakimkolwiek wdrożeniem produkcyjnym na infrastrukturze płatniczej.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Tak, z zachowaniem zwykłych środków ostrożności. Biblioteki są niezależnymi pracami open source, a nie regulowanym produktem. Proszę zastosować zwykłe procesy supply-chain, bezpieczeństwa i przeglądu zależności (vendoring przez wewnętrzny mirror, skan SBOM, pinning po Git SHA lub odcisku kryptograficznym) przed jakimkolwiek wdrożeniem produkcyjnym na infrastrukturze płatniczej.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -516,6 +516,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Zindeksowane artykuły</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source dla banków, instytucji finansowych, dużych przedsiębiorstw i małych firm.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source dla</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>banków.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>instytucji finansowych.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>dużych przedsiębiorstw.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>małych firm.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Skontaktuj się z nami</a> <a class=\"pill ghost\" href=\"#catalog\">Przeglądaj wszystkie produkty</a>"
     ]
   ]
 }

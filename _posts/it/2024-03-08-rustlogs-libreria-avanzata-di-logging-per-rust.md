@@ -16,10 +16,10 @@ keywords: "RustLogs, Rust, logging, osservabilità, structured logging, performa
 >
 > **Punti chiave**
 >
-> - **Strutturato** — log come dati, non come stringhe; query-friendly.
-> - **Performance** — zero-cost in code path non loggati, contention minima sotto carico.
-> - **Contesto** — propagazione automatica di trace ID e correlazione tra servizi.
-> - **Integrazione** — output JSON/console + integrazione OpenTelemetry per sistemi di osservabilità.
+> - **Strutturato**: log come dati, non come stringhe; query-friendly.
+> - **Performance**: zero-cost in code path non loggati, contention minima sotto carico.
+> - **Contesto**: propagazione automatica di trace ID e correlazione tra servizi.
+> - **Integrazione**: output JSON/console + integrazione OpenTelemetry per sistemi di osservabilità.
 
 ---
 
@@ -31,7 +31,7 @@ In il mondo del desarrollo di software, il registro desempeña un papel crucial 
 
 ### 1. Comprender la necesidad di un registro eficiente
 
-Antes di sumergirnos in i dettagli di RustLogs (RLG), tomemos un momento per comprender perché un registro eficiente è esencial in il desarrollo di software. Il registro è una tecnica crucial per capturar la informazione di ejecución su il comportamiento, il flujo di dati e i problemas potenciales di una applicazione. Colocando estratégicamente instrucciones di log in la base di código, i sviluppatori possono obtener prospettive valiosas su il funcionamiento interno della applicazione e identificare qualsiasi anomalía o error. I sviluppatori possono reunir eficazmente dati cruciales —ejecuciones di funciones, contenuto di variables e notificaciones di error— insertando estratégicamente instrucciones di log in il código. Questa informazione se torna inestimable durante la depuración, la optimización del prestazioni o la ricerca di comportamientos inesperados.
+Antes di sumergirnos in i dettagli di RustLogs (RLG), tomemos un momento per comprender perché un registro eficiente è esencial in il desarrollo di software. Il registro è una tecnica crucial per capturar la informazione di ejecución su il comportamiento, il flujo di dati e i problemas potenciales di una applicazione. Colocando estratégicamente instrucciones di log in la base di código, i sviluppatori possono obtener prospettive valiosas su il funcionamiento interno della applicazione e identificare qualsiasi anomalía o error. I sviluppatori possono reunir eficazmente dati cruciales (ejecuciones di funciones, contenuto di variables e notificaciones di error) insertando estratégicamente instrucciones di log in il código. Questa informazione se torna inestimable durante la depuración, la optimización del prestazioni o la ricerca di comportamientos inesperados.
 
 Tuttavia, implementar una funzionalità di registro da cero può essere una tarea costosa in tiempo e propensa a errores. Exige una atención cuidadosa ai livelli di log, al formato, ai destinos di salida e al sobrecoste di prestazioni. È ahí dove interviene RustLogs (RLG), ofreciendo una soluzione di registro completa e cómoda, progettata específicamente per i sviluppatori Rust.
 
@@ -221,7 +221,7 @@ RustLogs (RLG) le consente controlar il livello di dettaglio in i suoi logs. Pu�
 
 ## Conclusione
 
-RustLogs (RLG) è una libreria di registro potente, flexible e cómoda che simplifica il processo di integración del registro in le applicazioni Rust. Il suo amplio conjunto di funzionalità —registro strutturato, operazioni asíncronas e compatibilidad con le infraestructuras di registro populares— la converte in una opción versátil per necesidades variadas.
+RustLogs (RLG) è una libreria di registro potente, flexible e cómoda che simplifica il processo di integración del registro in le applicazioni Rust. Il suo amplio conjunto di funzionalità (registro strutturato, operazioni asíncronas e compatibilidad con le infraestructuras di registro populares) la converte in una opción versátil per necesidades variadas.
 
 La API intuitiva della libreria, i suoi macros potentes e i suoi mecanismos robustos di gestión di errores consentono ai sviluppatori capturar eficazmente e in modo fiable informazione di ejecución valiosa. Le optimizaciones di prestazioni di RustLogs e i suoi opciones di configuración flexibles refuerzan ancora più il suo usabilidad e il suo adaptabilidad alle diverse necesidades di progetto.
 

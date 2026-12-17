@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Nelze migrovat to, co neumíte vyjmenovat: kryptografický soupis materiálu, který banky stále nemají
 
-**Každý postkvantový plán v bankovnictví počítá s inventarizací, která neexistuje.** Plány jsou napsané, řídicí výbory zasedají, semafory svítí oranžově. Pod tím vším leží předpoklad, že někdo někde dokáže vydat seznam všech míst, kde banka provádí kryptografickou operaci — který algoritmus, jaká délka klíče, která knihovna, který certifikát a kdy vyprší. Téměř žádná instituce to nedokáže. První milník NCSC není milníkem migrace: je to milník **zmapování a inventarizace** se lhůtou do roku 2028 a je to ten, který nikdo nenacenil.
+**Každý postkvantový plán v bankovnictví počítá s inventarizací, která neexistuje.** Plány jsou napsané, řídicí výbory zasedají, semafory svítí oranžově. Pod tím vším leží předpoklad, že někdo někde dokáže vydat seznam všech míst, kde banka provádí kryptografickou operaci: který algoritmus, jaká délka klíče, která knihovna, který certifikát a kdy vyprší. Téměř žádná instituce to nedokáže. První milník NCSC není milníkem migrace: je to milník **zmapování a inventarizace** se lhůtou do roku 2028 a je to ten, který nikdo nenacenil.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Shrnutí.</strong> Prvním postkvantovým termínem je zmapování a inventarizace, nikoli migrace — NCSC očekává úplný obraz kryptografických závislostí do roku 2028, tedy před migračními milníky 2031 a 2035. Banky jej z registru aktiv, který jim DORA už dnes ukládá vést, nesestaví, protože ten registr eviduje server, vlastníka a kritičnost, ale ne algoritmus, délku klíče, knihovnu ani expiraci certifikátu. Kryptografický soupis materiálu (CBOM), dnes součást CycloneDX a standardizovaný jako ECMA-424, je chybějícím datovým modelem. Chápat jej jako jednorázovou postkvantovou tabulku místo udržované kontroly je chyba, která bude stát milník 2031.</p>
+<p class="post-lead-tldr"><strong>Shrnutí.</strong> Prvním postkvantovým termínem je zmapování a inventarizace, nikoli migrace: NCSC očekává úplný obraz kryptografických závislostí do roku 2028, tedy před migračními milníky 2031 a 2035. Banky jej z registru aktiv, který jim DORA už dnes ukládá vést, nesestaví, protože ten registr eviduje server, vlastníka a kritičnost, ale ne algoritmus, délku klíče, knihovnu ani expiraci certifikátu. Kryptografický soupis materiálu (CBOM), dnes součást CycloneDX a standardizovaný jako ECMA-424, je chybějícím datovým modelem. Chápat jej jako jednorázovou postkvantovou tabulku místo udržované kontroly je chyba, která bude stát milník 2031.</p>
 <p class="post-lead-heading"><strong>Klíčové závěry</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Zmapování je svazujícím omezením.</strong> Doporučení NCSC klade úplný obraz kryptografických závislostí do roku 2028, migraci nejvyšší priority do roku 2031 a dokončení do roku 2035. NIST IR 8547 označuje RSA a ECC po roce 2030 za zastaralé a po roce 2035 je zakazuje. Inženýrská dráha je kratší, než napovídá titulkové datum.</li>
@@ -106,16 +106,16 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Pořadí zní: zmapování, pak agilita, pak migrace.** Doporučení NCSC stanoví definovaný milník zmapování a inventarizace v roce 2028, migraci nejvyšší priority v roce 2031 a dokončení do roku 2035. Instituce, která začne migrovat dříve, než provede výčet, bude migrovat ty systémy, o kterých náhodou ví.
 > - **Registr, který máte, neodpovídá na otázku, které dnes čelíte.** Článek 8 nařízení DORA vyžaduje, aby finanční subjekty identifikovaly, klasifikovaly a dokumentovaly ICT aktiva a mapovaly jejich vzájemné závislosti. Nevyžaduje jedinou kryptografickou vlastnost, takže registr plně vyhovující článku 8 může být úplný a přesto k plánování kryptografické agility nepoužitelný.
-> - **Standard už existuje.** Kryptografická aktiva — algoritmy s délkou klíče, režimem a křivkou; klíče; certifikáty; protokoly — lze vyjádřit v CycloneDX, který je publikován jako ECMA-424. Jde o otázku schématu, ne o otázku nákupu.
+> - **Standard už existuje.** Kryptografická aktiva: algoritmy s délkou klíče, režimem a křivkou; klíče; certifikáty; protokoly: lze vyjádřit v CycloneDX, který je publikován jako ECMA-424. Jde o otázku schématu, ne o otázku nákupu.
 > - **Nejtěžší čtvrtina není vaše k oskenování.** Hardwarové bezpečnostní moduly, platební appliance, knihovny zabudované dodavateli a poskytovatelé SaaS se nedají vyjmenovat tím, že na ně namíříte skener. Tato část inventarizace vzniká ze smluvního doložení a příslušná doložka musí existovat dříve než plán.
 
 ## Termín, který nikdo nenacenil
 
-Přečtěte si publikované migrační harmonogramy pozorně a pořadí je jednoznačné. Plán National Cyber Security Centre klade **zmapování a inventarizaci — úplný obraz toho, které systémy a služby závisejí na kryptografii — do roku 2028**, migrační práce nejvyšší priority do roku **2031** a dokončení napříč všemi systémy, službami a produkty do roku **2035**. Přechodová zpráva NIST, IR 8547, běží po slučitelné koleji: algoritmy s veřejným klíčem zranitelné vůči kvantovým útokům včetně RSA a ECC jsou po roce **2030** označeny za zastaralé a po roce **2035** zakázané.
+Přečtěte si publikované migrační harmonogramy pozorně a pořadí je jednoznačné. Plán National Cyber Security Centre klade **zmapování a inventarizaci (úplný obraz toho, které systémy a služby závisejí na kryptografii) do roku 2028**, migrační práce nejvyšší priority do roku **2031** a dokončení napříč všemi systémy, službami a produkty do roku **2035**. Přechodová zpráva NIST, IR 8547, běží po slučitelné koleji: algoritmy s veřejným klíčem zranitelné vůči kvantovým útokům včetně RSA a ECC jsou po roce **2030** označeny za zastaralé a po roce **2035** zakázané.
 
 Většina bankovních programů si jako datum vštípila rok 2035. To je špatný konec harmonogramu, od kterého plánovat.
 
-Mnohem více záleží na dvou datech. Prvním je rok 2028, protože zmapování je vstupem do všeho, co následuje — migraci nelze vymezit, nacenit ani seřadit proti neznámému jmenovateli. Druhým je rok 2030, protože „zastaralý“ není v regulované instituci měkké slovo: je to bod, v němž se další spoléhání na algoritmus stává rozhodnutím, které někdo musí podepsat.
+Mnohem více záleží na dvou datech. Prvním je rok 2028, protože zmapování je vstupem do všeho, co následuje: migraci nelze vymezit, nacenit ani seřadit proti neznámému jmenovateli. Druhým je rok 2030, protože „zastaralý“ není v regulované instituci měkké slovo: je to bod, v němž se další spoléhání na algoritmus stává rozhodnutím, které někdo musí podepsat.
 
 Ode dneška do roku 2028 zbývá méně než třicet měsíců. To je jeden, možná dva rozpočtové cykly na vybudování schopnosti, se kterou většina institucí ještě nezačala.
 
@@ -123,7 +123,7 @@ Ode dneška do roku 2028 zbývá méně než třicet měsíců. To je jeden, mo�
 
 Tady přichází část, která lidi překvapuje. Většina velkých evropských bank už podrobnou a pravidelně přezkoumávanou inventarizaci ICT aktiv vede, protože jim to DORA ukládá.
 
-Článek 8 nařízení (EU) 2022/2554 vyžaduje, aby finanční subjekty identifikovaly, klasifikovaly a náležitě dokumentovaly všechny podnikové funkce podporované ICT, informace a ICT aktiva, která je podporují, a jejich role a závislosti ve vztahu k riziku ICT — a aby mapovaly konfiguraci těchto aktiv a vazby mezi nimi a udržovaly je pod přezkumem.
+Článek 8 nařízení (EU) 2022/2554 vyžaduje, aby finanční subjekty identifikovaly, klasifikovaly a náležitě dokumentovaly všechny podnikové funkce podporované ICT, informace a ICT aktiva, která je podporují, a jejich role a závislosti ve vztahu k riziku ICT: a aby mapovaly konfiguraci těchto aktiv a vazby mezi nimi a udržovaly je pod přezkumem.
 
 To je seriózní inventarizace. A také má pro tento problém špatný tvar.
 
@@ -131,12 +131,12 @@ To je seriózní inventarizace. A také má pro tento problém špatný tvar.
 
 | Otázka | Registr ICT aktiv (DORA, článek 8) | Kryptografická inventarizace (CBOM) |
 | ---- | ---- | ---- |
-| Co je toto aktivum a kdo je jeho vlastníkem? | Ano — to je jádro registru | Není jejím účelem |
-| Jak je kritické a na čem závisí? | Ano — klasifikace a mapování vzájemných závislostí | Přebírá se z registru aktiv |
-| Které algoritmy používá a kde? | **Ne** | Ano — pro každou komponentu, s délkou klíče, režimem a křivkou |
+| Co je toto aktivum a kdo je jeho vlastníkem? | Ano: to je jádro registru | Není jejím účelem |
+| Jak je kritické a na čem závisí? | Ano: klasifikace a mapování vzájemných závislostí | Přebírá se z registru aktiv |
+| Které algoritmy používá a kde? | **Ne** | Ano: pro každou komponentu, s délkou klíče, režimem a křivkou |
 | Která knihovna je implementuje a v jaké verzi? | Částečně, přes SBOM, pokud existuje | Ano, jako explicitní vztah |
 | Které certifikáty předkládá a kdy vyprší? | Zřídka a obvykle v samostatném nástroji PKI | Ano |
-| Kde žijí klíče a jak jsou chráněny? | Ne | Ano — včetně toho, zda je v cestě HSM |
+| Kde žijí klíče a jak jsou chráněny? | Ne | Ano: včetně toho, zda je v cestě HSM |
 | Je toto aktivum zranitelné vůči kvantovým útokům? | Nelze odvodit | **Přímo zodpověditelné** |
 
 Poslední řádek je celý argument. Instituce může být plně v souladu s článkem 8, projít kontrolou a přesto nedokáže odpovědět na otázku „kolik našich systémů se v roce 2030 rozbije“, aniž by zadala mapovací projekt od nuly.
@@ -145,7 +145,7 @@ Není to kritika nařízení DORA. Článek 8 byl napsán, aby odpovídal na ot�
 
 ## Co CBOM ve skutečnosti obsahuje
 
-Kryptografický soupis materiálu je formální inventarizace kryptografických aktiv v systému — algoritmů, klíčů, certifikátů a protokolů a jejich vztahů k softwarovým komponentám, které je používají.
+Kryptografický soupis materiálu je formální inventarizace kryptografických aktiv v systému: algoritmů, klíčů, certifikátů a protokolů a jejich vztahů k softwarovým komponentám, které je používají.
 
 Podstatný strukturální bod je, že nejde o nový formát souboru. Podpora kryptografických aktiv byla přispěna do **CycloneDX**, specifikace soupisu materiálu zaštítěné OWASP, která je publikována jako standard Ecma International, **ECMA-424**. CBOM je tedy dokument CycloneDX s vyplněnými kryptografickými poli. Validuje se stejným schématem, prochází stejnými pipelines a přistává ve stejném registru artefaktů jako SBOM, které instituce už dnes vytváří pro účely dodavatelského řetězce.
 
@@ -161,25 +161,25 @@ To má větší váhu, než to zní. Rozdíl mezi standardem, který se prosadí
 | **Protokol** | Protokol a verze, s nabízenými sadami šifer | Co se skutečně vyjednává na drátě, na rozdíl od toho, co tvrdí konfigurační soubor? |
 | **Související komponenta** | Knihovna, verze a místo v kódu, které výše uvedené implementuje | Pokud se tato knihovna vymění, co se pohne s ní? |
 
-Poslední řádek je ten, který mění inventarizaci v plán. Seznam algoritmů vám řekne velikost problému. Seznam algoritmů **propojený s komponentami, které je implementují**, vám řekne tvar práce — a právě z toho se migrační pořadí ve skutečnosti staví.
+Poslední řádek je ten, který mění inventarizaci v plán. Seznam algoritmů vám řekne velikost problému. Seznam algoritmů **propojený s komponentami, které je implementují**, vám řekne tvar práce: a právě z toho se migrační pořadí ve skutečnosti staví.
 
 ## Zmapování jsou čtyři problémy, ne jeden
 
 Pojímat zmapování a inventarizaci jako jediný pracovní proud je nejběžnější způsob, jak tyto programy selhávají. Jsou to čtyři odlišné problémy se čtyřmi různými nástroji, čtyřmi různými vlastníky a velmi rozdílnou mírou jistoty.
 
-**1. Zdrojový kód — co si kód žádá.** Statická analýza nad vašimi vlastními repozitáři najde kryptografická volání, natvrdo zapsané parametry a volané knihovny. Otevřené nástroje existují: projekt CBOMkit a jeho plugin do SonarQube detekují kryptografická aktiva ve zdrojovém kódu a vydávají CycloneDX. Nejvyšší jistota, nejužší pokrytí — vidí jen kód, který jste napsali a stále sestavujete.
+**1. Zdrojový kód: co si kód žádá.** Statická analýza nad vašimi vlastními repozitáři najde kryptografická volání, natvrdo zapsané parametry a volané knihovny. Otevřené nástroje existují: projekt CBOMkit a jeho plugin do SonarQube detekují kryptografická aktiva ve zdrojovém kódu a vydávají CycloneDX. Nejvyšší jistota, nejužší pokrytí: vidí jen kód, který jste napsali a stále sestavujete.
 
-**2. Binárky a kontejnery — co se skutečně dodává.** Analýza zdrojového kódu přehlédne všechno, co se přitáhne jako zkompilovaná závislost nebo se zapeče do základního image. Skenování kontejnerů a souborového systému část té mezery zavírá. Počítejte s tím, že se oba pohledy neshodnou; ta neshoda je sama o sobě zjištěním.
+**2. Binárky a kontejnery: co se skutečně dodává.** Analýza zdrojového kódu přehlédne všechno, co se přitáhne jako zkompilovaná závislost nebo se zapeče do základního image. Skenování kontejnerů a souborového systému část té mezery zavírá. Počítejte s tím, že se oba pohledy neshodnou; ta neshoda je sama o sobě zjištěním.
 
-**3. Síť — co se opravdu vyjednává.** Konfigurace je záměr, ne pozorování. Pasivní pozorování živého vyjednávání TLS napříč prostředím je jediný způsob, jak zjistit, že služba, která dokumentuje TLS 1.3, stále přijímá něco staršího od interní protistrany, která nikdy neupgradovala. V platebním prostředí je právě tato protistrana často ta rozhodující.
+**3. Síť: co se opravdu vyjednává.** Konfigurace je záměr, ne pozorování. Pasivní pozorování živého vyjednávání TLS napříč prostředím je jediný způsob, jak zjistit, že služba, která dokumentuje TLS 1.3, stále přijímá něco staršího od interní protistrany, která nikdy neupgradovala. V platebním prostředí je právě tato protistrana často ta rozhodující.
 
-**4. Prostředí dodavatelů a hardwaru — co nelze oskenovat vůbec.** Hardwarové bezpečnostní moduly, platební terminály, síťové appliance, subsystémy sálových počítačů a každý poskytovatel SaaS v řetězci. Sem žádný skener nedosáhne. Tato čtvrtina se vyjmenuje tím, že se zeptáte, a to na základě smlouvy, a právě zde se koncentruje skutečná expozice korporátního bankovnictví, protože systémy, které clearují a vypořádávají, dodávají nepoměrně často externí dodavatelé.
+**4. Prostředí dodavatelů a hardwaru: co nelze oskenovat vůbec.** Hardwarové bezpečnostní moduly, platební terminály, síťové appliance, subsystémy sálových počítačů a každý poskytovatel SaaS v řetězci. Sem žádný skener nedosáhne. Tato čtvrtina se vyjmenuje tím, že se zeptáte, a to na základě smlouvy, a právě zde se koncentruje skutečná expozice korporátního bankovnictví, protože systémy, které clearují a vypořádávají, dodávají nepoměrně často externí dodavatelé.
 
 Čtvrtým je třeba začít hned, protože má nejdelší dodací lhůtu a není to inženýrský úkol. Je to nákupní úkol: dostat doložku o kryptografickém zveřejnění a kryptografické agilitě do smlouvy a do šablony pro obnovy, aby do roku 2028 odpověď přicházela jako povinnost dodavatele, a ne jako laskavost. Každé čtvrtletí, kdy ta doložka v šabloně není, je čtvrtletím obnov, které se budou muset později otevírat znovu.
 
 ## Udělat z toho kontrolu, ne projekt
 
-Selhání, na které bych vsadil, není to, že banky inventarizaci vynechají. Je to to, že ji zadají jako jednorázovou zakázku, v roce 2028 dodají obhajitelný snímek a nechají jej zchátrat — protože byla financována jako výstup postkvantového projektu, a ne postavena jako udržovaná kontrola.
+Selhání, na které bych vsadil, není to, že banky inventarizaci vynechají. Je to to, že ji zadají jako jednorázovou zakázku, v roce 2028 dodají obhajitelný snímek a nechají jej zchátrat: protože byla financována jako výstup postkvantového projektu, a ne postavena jako udržovaná kontrola.
 
 Kryptografická inventarizace chátrá rychleji než registr aktiv. Certifikáty rotují. Knihovny povyšuje automatizace závislostí. Změní se základní image a celá služba tiše získá jiný zásobník TLS. Snímek pořízený v roce 2028 bude do roku 2029 podstatně nesprávný, a to je přesně okamžik, kdy na něm závisí prioritizační práce směřující k roku 2031.
 
@@ -187,7 +187,7 @@ Tomu brání tři závazky.
 
 **Generujte ji v pipeline, ne v dotazníku.** CBOM by měl vydávat build, po boku SBOM, a ukládat se jako verzovaný artefakt vázaný na release. Inventarizace poskládaná rozesláním dotazníku vlastníkům aplikací je zastaralá už při doručení a nelze ji diffovat.
 
-**Diffujte ji a alertujte na diff.** Cenným signálem není inventarizace; je jím změna inventarizace. Služba, která získala novou kryptografickou závislost, certifikát, jemuž se zkrátila platnost, algoritmus, který se objevil tam, kde dřív nebyl — to jsou události hodné kontroly. Je to stejná úvaha, která činí diffování SBOM užitečnějším než archivaci SBOM.
+**Diffujte ji a alertujte na diff.** Cenným signálem není inventarizace; je jím změna inventarizace. Služba, která získala novou kryptografickou závislost, certifikát, jemuž se zkrátila platnost, algoritmus, který se objevil tam, kde dřív nebyl: to jsou události hodné kontroly. Je to stejná úvaha, která činí diffování SBOM užitečnějším než archivaci SBOM.
 
 **Propojte ji s registrem, který už vedete.** CBOM odpovídá na „která kryptografie“; registr podle článku 8 odpovídá na „jak kritické, čí a co na tom závisí“. Ani jedno není prioritizací samo o sobě. Propojené vytvoří jediné pořadí, na kterém záleží: operace zranitelné vůči kvantovým útokům seřazené podle kritičnosti podnikové funkce, která na nich sedí. To propojení je skutečným výstupem mapovacího programu a vyplatí se jej tak v plánu i pojmenovat.
 

@@ -1,5 +1,5 @@
 {
-  "_comment": "Japanese home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Japanese home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">量子安全暗号、ISO 20022 移行、ホールセール決済の未来に関する最新のリサーチと執筆。<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>GENIUS Act の下ではステーブルコインは利回りを支払えません。BlackRock の BRSRV および BSTBL の申請は迂回策を示しています。規制対象ステーブルコインと並行して稼働するトークン化マネー・マーケット・ファンドが、隣接する準拠レールを通じて利回りを提供します。</p>"
     ],
     [
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">シニア銀行アーキテクトのための月次ブリーフィング。</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI、決済、量子セキュリティをわかりやすく。</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,174 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 ライブラリを見る <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 ライブラリを見る"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">ポスト量子プリミティブを見る"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">ツールを見る"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">変更履歴を見る"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">銀行業の未来を守る。</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">シニアプロダクトマネージャー（ホールセール決済・API） · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA 量子安全ワーキンググループ メンバー</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">ロンドン · UTC/BST リアルタイム · NIST FIPS 203（ML-KEM）格子</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">量子安全決済。</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">認識から行動へ。</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Medium にて</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">3つのパブリケーション、1つのデスク。</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">ここに掲載するすべての記事は、分野ごとの Medium パブリケーションにも掲載しており、元記事へのリンクを付けています。</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium パブリケーション</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">銀行と決済のためのエージェント型AI、モデルリスク、AIガバナンス。掲載記事はすべて、このサイトの元記事にリンクしています。</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">ポスト量子暗号、暗号アジリティ、量子安全決済。掲載記事はすべて、このサイトの元記事にリンクしています。</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">クラウドネイティブ基盤、DORA に基づくレジリエンス、オープンソースの銀行インフラ。掲載記事はすべて、このサイトの元記事にリンクしています。</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">メールアドレス</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">AI・銀行・金融サービスの専門家 · HSBC Commercial &amp; Investment Bank シニアプロダクトマネージャー（ホールセール決済・API） · 応用AI · ISO 20022 · ポスト量子暗号</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">英国ロンドン</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · ロンドン</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">AI デューデリジェンス · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"動画を一時停止\" data-label-play=\"動画を再生\" hidden>動画を一時停止</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">2026年11月に公表された続編 <em>From Awareness to Action</em> は、いま求められる備えを示しています。説明責任を負う役員、範囲を限定した初回評価、そしてエンドツーエンドで追跡した一つの決済フローです。</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">\\g<2> 件のオープンソースパッケージ</a>の開発者"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">動画提供：\\g<1>（\\g<2>）</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Medium の記事 \\g<1> 本</p>"
+    ],
+    [
+      "alt=\"Blue circuitry connects computer processors\\.\"",
+      "alt=\"青い回路がコンピュータのプロセッサーをつないでいる。\""
+    ],
+    [
+      "<p class=\"feature-kicker\">Follow-up · ([^<]*?) · 13-page PDF</p>",
+      "<p class=\"feature-kicker\">続編 · \\1 · 13 ページの PDF</p>"
+    ],
+    [
+      "aria-label=\"Example ISO 20022 and NIST FIPS 203 ML-KEM verification commands\"",
+      "aria-label=\"ISO 20022 と NIST FIPS 203 ML-KEM の検証コマンド例\""
+    ],
+    [
+      "aria-label=\"Example CLI commands and illustrative output for pacs008, kyberlib, and Sigstore SBOM attestation\"",
+      "aria-label=\"pacs008、kyberlib、Sigstore SBOM 証明の CLI コマンドと出力例\""
+    ],
+    [
+      "aria-label=\"Open source by the numbers\"",
+      "aria-label=\"数字で見るオープンソース\""
+    ],
+    [
+      "aria-label=\"Organisations across my career\"",
+      "aria-label=\"これまでに在籍した組織\""
+    ],
+    [
+      "aria-label=\"Institutional credentials and standards\"",
+      "aria-label=\"所属機関と標準規格\""
+    ],
+    [
+      "(title|aria-label)=\"(Banking On (?:AI|Quantum|Cloud Native)) on Medium\"",
+      "\\1=\"Medium の \\2\""
+    ],
+    [
+      ">Build the Bank of Tomorrow\\. Intelligently\\. · ",
+      ">明日の銀行を、賢く築く。 · "
+    ],
+    [
+      ">Secure the Bank of Tomorrow\\. Quantum-Safe\\. · ",
+      ">明日の銀行を、耐量子で守る。 · "
+    ],
+    [
+      ">Scale the Bank of Tomorrow\\. Natively\\. · ",
+      ">明日の銀行を、ネイティブに拡張する。 · "
+    ],
+    [
+      "<button aria-label=\"subscribe\" type=\"submit\">",
+      "<button aria-label=\"購読する\" type=\"submit\">"
+    ],
+    [
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Sebastien Rousseau: AI, Banking &amp; Financial Services Expert\">",
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Sebastien Rousseau：AI・銀行・金融サービスの専門家\">"
+    ],
+    [
+      "title=\"EPAA Quantum-Safe Payments White Paper \\(PDF\\)\"",
+      "title=\"EPAA ホワイトペーパー『Quantum-Safe Payments』(PDF)\""
+    ],
+    [
+      "title=\"EPAA From Awareness to Action White Paper \\(PDF\\)\"",
+      "title=\"EPAA ホワイトペーパー『From Awareness to Action』(PDF)\""
     ]
   ]
 }

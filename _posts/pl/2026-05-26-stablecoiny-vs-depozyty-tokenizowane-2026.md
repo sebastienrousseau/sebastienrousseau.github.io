@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoiny 2026, depozyty tokenizowane, depozyty bankowe, GENIUS Act, JPM Coin, tokeny depozytowe, rezerwy stablecoinow, finansowanie bankow, pieniadz cyfrowy, MiCA, ISO 20022"
 language: "pl"
-excerpt: "Stablecoiny i depozyty tokenizowane zbiegaja sie wokol rozliczenia programowalnego, lecz roznia sie modelem bilansu, prawnym, plynnosci i zaufania. Strategiczne pytanie 2026 dla bankow to dyscyplina projektowa — ktory model pieniadza obsluguje ktory proces klienta — oraz jak bronic franczyzy depozytowej, roli rozliczeniowej i regulowanej marki przed konkurencja prywatnych emitentow."
+excerpt: "Stablecoiny i depozyty tokenizowane zbiegaja sie wokol rozliczenia programowalnego, lecz roznia sie modelem bilansu, prawnym, plynnosci i zaufania. Strategiczne pytanie 2026 dla bankow to dyscyplina projektowa, ktory model pieniadza obsluguje ktory proces klienta, oraz jak bronic franczyzy depozytowej, roli rozliczeniowej i regulowanej marki przed konkurencja prywatnych emitentow."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "pl_PL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Strategia stablecoinow vs depozytow tokenizowanych w 2026 — finansowanie banku, efekty rezerw, tokeny depozytowe, rozliczenie programowalne i co banki musza obronic."
+item_description: "Strategia stablecoinow vs depozytow tokenizowanych w 2026: finansowanie banku, efekty rezerw, tokeny depozytowe, rozliczenie programowalne i co banki musza obronic."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Strategia stablecoinow vs depozytow tokenizowanych w 2026 — finansowanie banku, efekty rezerw, tokeny depozytowe, rozliczenie programowalne i co banki musza obronic."
+twitter_description: "Strategia stablecoinow vs depozytow tokenizowanych w 2026: finansowanie banku, efekty rezerw, tokeny depozytowe, rozliczenie programowalne i co banki musza obronic."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,16 +91,16 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Stablecoiny i depozyty tokenizowane dostarczaja w 2026 rozliczenie programowalne, ale opieraja sie na innych bilansach, innych roszczeniach prawnych, innych profilach plynnosci i innych modelach zaufania. Banki znajduja sie w punkcie zwrotnym, w ktorym franczyza depozytowa, rola rozliczeniowa i regulowana marka znajduja sie jednoczesnie pod presja prywatnych emitentow oraz alternatyw blogoslawionych przez regulatora. Mozliwa do obrony pozycja to nie "zbuduj jedno i ignoruj drugie", lecz dyscyplina projektowa: jasna architektura modelu pieniadza, ktora mowi, ktory typ tokena obsluguje ktory proces klienta, ktore kontrole dzialaja z predkoscia procesu i ktore dowody powstaja zanim regulator o nie zapyta.</p>
 <p class="post-lead-heading"><strong>Kluczowe wnioski</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Te dwa aktywa to nie ten sam pieniadz.</strong> Stablecoiny sa zobowiazaniami emitenta zabezpieczonymi rezerwami; depozyty tokenizowane sa bezposrednimi zobowiazaniami banku komercyjnego — inne roszczenia, inne perymetry regulacyjne, inne tryby awarii.</li>
-  <li><strong>Model mozliwy do obrony jest hybrydowy z zalozenia.</strong> Banki potrzebuja obu — stablecoinow dla zewnetrznej interoperacyjnosci i zasiegu 24x7, depozytow tokenizowanych, by utrzymac franczyze depozytowa w bilansie i miec programowalna plynnosc srodzienna.</li>
-  <li><strong>Model kontroli musi dzialac w czasie rzeczywistym.</strong> Decyzje w obszarze AML, sankcji, plynnosci, rozliczenia i ryzyka operacyjnego musza zapadac z predkoscia pieniadza programowalnego — nie retrospektywnie na plikach wsadowych.</li>
+  <li><strong>Te dwa aktywa to nie ten sam pieniadz.</strong> Stablecoiny sa zobowiazaniami emitenta zabezpieczonymi rezerwami; depozyty tokenizowane sa bezposrednimi zobowiazaniami banku komercyjnego: inne roszczenia, inne perymetry regulacyjne, inne tryby awarii.</li>
+  <li><strong>Model mozliwy do obrony jest hybrydowy z zalozenia.</strong> Banki potrzebuja obu: stablecoinow dla zewnetrznej interoperacyjnosci i zasiegu 24x7, depozytow tokenizowanych, by utrzymac franczyze depozytowa w bilansie i miec programowalna plynnosc srodzienna.</li>
+  <li><strong>Model kontroli musi dzialac w czasie rzeczywistym.</strong> Decyzje w obszarze AML, sankcji, plynnosci, rozliczenia i ryzyka operacyjnego musza zapadac z predkoscia pieniadza programowalnego: nie retrospektywnie na plikach wsadowych.</li>
   <li><strong>Jakosc danych staje sie przewaga komercyjna.</strong> Ustrukturyzowany kontekst transakcji, sygnaly tozsamosci, dzienniki audytu i wzbogacenie ISO 20022 to substrat, za ktory korporacje zaplaca premie.</li>
-  <li><strong>Fragmentacja to wrog.</strong> Izolowane pilotaze per typ pieniadza / regulator / rynek tworza ryzyko operacyjne na kolejna dekade — wygrywa tylko jedna warstwa orkiestracji z mierzalna ekonomika.</li>
+  <li><strong>Fragmentacja to wrog.</strong> Izolowane pilotaze per typ pieniadza / regulator / rynek tworza ryzyko operacyjne na kolejna dekade: wygrywa tylko jedna warstwa orkiestracji z mierzalna ekonomika.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Stablecoiny i depozyty tokenizowane zbiegaja sie wokol rozliczenia programowalnego, jednak ich modele bilansu, prawne, plynnosci i zaufania pozostaja rozne. Sygnal 2026 jest taki, ze obrona pieniadza cyfrowego przeszla z teatru innowacji do modelu operacyjnego banku, gdzie decydujace pytanie brzmi: dyscyplina projektowa — ktore dane, tory, kontrole, zobowiazania i procesy klienta naleza do siebie ([Federal Reserve](https://www.federalreserve.gov/econres/notes/feds-notes/banks-in-the-age-of-stablecoins-lessons-from-their-historical-responses-to-financial-innovations-20260501.html "Banks in the Age of Stablecoins")).
+Stablecoiny i depozyty tokenizowane zbiegaja sie wokol rozliczenia programowalnego, jednak ich modele bilansu, prawne, plynnosci i zaufania pozostaja rozne. Sygnal 2026 jest taki, ze obrona pieniadza cyfrowego przeszla z teatru innowacji do modelu operacyjnego banku, gdzie decydujace pytanie brzmi: dyscyplina projektowa, ktore dane, tory, kontrole, zobowiazania i procesy klienta naleza do siebie ([Federal Reserve](https://www.federalreserve.gov/econres/notes/feds-notes/banks-in-the-age-of-stablecoins-lessons-from-their-historical-responses-to-financial-innovations-20260501.html "Banks in the Age of Stablecoins")).
 
 ---
 
@@ -129,7 +129,7 @@ Bank powinien zaczac od tarcia: uwiezionej plynnosci, opoznienia rozliczenia, ko
 
 ### 2. Dane jako warstwa kontroli
 
-Ustrukturyzowane, zarzadzane i sledzace dane sa fundamentem. Bez uzytecznych danych automatyzacja staje sie krucha, a zgodnosc — manualna. Z uzytecznymi danymi banki moga tworzyc inteligencje marszrutyzacji, kontrole w czasie rzeczywistym i analityke skierowana do klienta ([Oliver Wyman](https://www.oliverwyman.com/our-expertise/insights/2026/may/digital-assets-future-wholesale-banking.html "Digital assets reshaping the future of wholesale banking")).
+Ustrukturyzowane, zarzadzane i sledzace dane sa fundamentem. Bez uzytecznych danych automatyzacja staje sie krucha, a zgodnosc: manualna. Z uzytecznymi danymi banki moga tworzyc inteligencje marszrutyzacji, kontrole w czasie rzeczywistym i analityke skierowana do klienta ([Oliver Wyman](https://www.oliverwyman.com/our-expertise/insights/2026/may/digital-assets-future-wholesale-banking.html "Digital assets reshaping the future of wholesale banking")).
 
 ### 3. Orkiestracja torow i platform
 

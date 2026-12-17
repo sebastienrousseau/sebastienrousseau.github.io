@@ -282,7 +282,7 @@ class Iso20022Simulator extends HTMLElement {
         { class: "panel" },
         h("h3", { text: "The MCP tool call" }),
         this._callSub,
-        h("pre", { class: "code" }, this._callCode),
+        h("pre", { class: "code", tabindex: "0", role: "region", "aria-label": "MCP tool call" }, this._callCode),
       ),
     );
     this._resultPanel = h("section", { class: "panel" });
@@ -292,7 +292,7 @@ class Iso20022Simulator extends HTMLElement {
     this._resultPanel.append(
       this._resultHead,
       this._resultSub,
-      h("pre", { class: "code" }, this._resultCode),
+      h("pre", { class: "code", tabindex: "0", role: "region", "aria-label": "MCP tool result" }, this._resultCode),
     );
     grid.append(this._resultPanel);
     sim.append(grid);
@@ -394,7 +394,7 @@ class Iso20022Simulator extends HTMLElement {
       class: "mk",
       tabindex: "0",
       "data-m": seg.mappingId,
-      "aria-label": mapping ? `${seg.text}: ${mapping.label}` : seg.text,
+      title: mapping ? mapping.label : null,
       text: seg.text,
     });
   }

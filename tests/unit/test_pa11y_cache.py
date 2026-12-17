@@ -151,7 +151,7 @@ def test_compute_page_hash_normalises_query_cache_busters(tmp_path: Path) -> Non
 
 
 def test_compute_page_hash_still_changes_on_semantic_diff(tmp_path: Path) -> None:
-    """The normaliser must NOT swallow real content changes — a
+    """The normaliser must NOT swallow real content changes: a
     different heading text must still produce a different hash."""
     a = tmp_path / "a.html"
     a.write_text(
@@ -170,7 +170,7 @@ def test_compute_page_hash_still_changes_on_semantic_diff(tmp_path: Path) -> Non
 
 def test_compute_config_hash_ignores_urls() -> None:
     """The config hash MUST be stable across runs even though the URL
-    list changes — otherwise the fingerprint would invalidate the cache
+    list changes: otherwise the fingerprint would invalidate the cache
     on every run."""
     c1 = pc.build_pa11yci_config(
         urls=["http://x.example/"],
@@ -208,7 +208,7 @@ def test_load_cache_invalid_json_returns_skeleton(tmp_path: Path) -> None:
 
 def test_load_cache_old_version_returns_skeleton(tmp_path: Path) -> None:
     """If the schema version drops, the old entries shouldn't be
-    trusted — they could be in a different shape."""
+    trusted: they could be in a different shape."""
     p = tmp_path / "old.json"
     p.write_text(json.dumps({"version": 0, "pages": {"foo/index.html": {}}}), encoding="utf-8")
     cache = pc.load_cache(p)
@@ -291,7 +291,7 @@ def test_page_is_spotify_iframe_scdn_variant() -> None:
 
 
 # ---------------------------------------------------------------------------
-# page_should_skip — composite skip predicate (zero-value + iframe)
+# page_should_skip: composite skip predicate (zero-value + iframe)
 # ---------------------------------------------------------------------------
 
 
@@ -304,7 +304,7 @@ def test_page_should_skip_made_with_static_site_generator() -> None:
 
 
 def test_page_should_skip_normal_content_page() -> None:
-    """Editorial pages must NOT be on the skip list — they carry
+    """Editorial pages must NOT be on the skip list: they carry
     unique semantic content that pa11y has to validate."""
     html = "<html><body><h1>Real article</h1></body></html>"
     assert not pc.page_should_skip(html, "2026-06-18-real-article/index.html")
@@ -318,7 +318,7 @@ def test_page_should_skip_spotify_iframe_via_compound_predicate() -> None:
 
 
 def test_page_should_skip_locale_prefixed_made_with_not_skipped() -> None:
-    """The zero-value list is anchored on bare EN slugs — a locale-
+    """The zero-value list is anchored on bare EN slugs: a locale-
     prefixed equivalent (if one ever existed) would NOT be skipped
     until someone explicitly extends the list."""
     html = "<html><body><p>Made with Static Site Generator.</p></body></html>"
@@ -362,7 +362,7 @@ def test_page_is_redirect_stub_ignores_body_prose_about_meta_refresh() -> None:
 
 
 # ---------------------------------------------------------------------------
-# partition_pages — the heart of the cache decision
+# partition_pages: the heart of the cache decision
 # ---------------------------------------------------------------------------
 
 
@@ -499,7 +499,7 @@ def test_e2e_first_run_sweeps_all_then_caches_all(
     cache = pc.load_cache(cache_path)
     assert len(cache["pages"]) == 3
 
-    # PRE again — every page is now cache-hit
+    # PRE again: every page is now cache-hit
     rc = pc.cmd_pre(
         argparse.Namespace(
             public_dir=str(public_dir),
@@ -527,7 +527,7 @@ def test_e2e_post_drops_stale_pages(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     """A page that disappears from public/ should be evicted from the
-    cache on the next post-pass — otherwise stale entries accumulate."""
+    cache on the next post-pass: otherwise stale entries accumulate."""
     cache_path = tmp_path / "_data" / "pa11y-cache.json"
 
     # Pre-seed cache with an extra entry that won't exist in public/.
@@ -633,7 +633,7 @@ def test_e2e_fingerprint_change_resets_cache(
 
 def test_cmd_post_handles_missing_manifest(tmp_path: Path) -> None:
     """Defensive: if the manifest got lost (e.g. pa11y exited mid-run),
-    post should not crash — it should report and exit non-zero."""
+    post should not crash: it should report and exit non-zero."""
     import argparse
 
     rc = pc.cmd_post(
@@ -734,7 +734,7 @@ def test_post_caches_only_audited_pages_when_partial(
 
     page-a was audited clean by a surviving shard; page-b belonged to the
     shard that hung and was never audited. Only page-a may be
-    checkpointed — otherwise the next run would skip a page nothing has
+    checkpointed: otherwise the next run would skip a page nothing has
     ever checked.
     """
     cache_path = tmp_path / "_data" / "pa11y-cache.json"

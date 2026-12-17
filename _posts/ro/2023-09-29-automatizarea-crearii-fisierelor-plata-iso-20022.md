@@ -122,7 +122,7 @@ Acest articol descrie structura mesajului ISO 20022 pain.001, modul în care pai
 
 Mesajul ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) are trei niveluri:
 
-**GrpHdr** (Group Header) — unul per fișier:
+**GrpHdr** (Group Header): unul per fișier:
 
 | Element | Descriere | Exemplu |
 |---|---|---|
@@ -132,18 +132,18 @@ Mesajul ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) are trei ni
 | `CtrlSum` | Suma tuturor valorilor instruite | `15000.00` |
 | `InitgPty/Nm` | Numele părții inițiatoare | `Acme Corp` |
 
-**PmtInf** (Payment Information) — unul sau mai multe per fișier, grupează tranzacțiile după contul debitorului și data plății:
+**PmtInf** (Payment Information): unul sau mai multe per fișier, grupează tranzacțiile după contul debitorului și data plății:
 
 | Element | Descriere |
 |---|---|
 | `PmtInfId` | Identificatorul informațiilor de plată |
-| `PmtMtd` | Metoda de plată — întotdeauna `TRF` pentru transfer de credit |
+| `PmtMtd` | Metoda de plată: întotdeauna `TRF` pentru transfer de credit |
 | `ReqdExctnDt/Dt` | Data de execuție solicitată |
 | `Dbtr/Nm` | Numele debitorului (expeditorului) |
 | `DbtrAcct/Id/IBAN` | IBAN-ul debitorului |
 | `DbtrAgt/FinInstnId/BICFI` | BIC-ul băncii debitorului |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — unul sau mai multe per bloc PmtInf:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): unul sau mai multe per bloc PmtInf:
 
 | Element | Descriere |
 |---|---|
@@ -266,9 +266,9 @@ pain001 ridică un `pain001.exceptions.ValidationError` cu mesajul de validare l
 ## Referințe
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — servicii financiare — schema universală de mesaje pentru industria financiară*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — generator de fișiere de plată ISO 20022*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, servicii financiare, schema universală de mesaje pentru industria financiară*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: generator de fișiere de plată ISO 20022*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

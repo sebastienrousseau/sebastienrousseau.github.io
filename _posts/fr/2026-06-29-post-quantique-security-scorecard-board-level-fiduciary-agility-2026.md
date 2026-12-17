@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Table de conseil d'administration numérique abstraite se dissolvant en réseaux quantiques — illustrant la gouvernance stratégique requise pour migrer l'infrastructure bancaire centrale vers FIPS 203 et 204"
+banner_alt: "Table de conseil d'administration numérique abstraite se dissolvant en réseaux quantiques : illustrant la gouvernance stratégique requise pour migrer l'infrastructure bancaire centrale vers FIPS 203 et 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,13 @@ graph TD
 
 ## Conclusion
 
-L'estate cryptographique d'une banque de premier rang n'est plus l'affaire du seul CISO. C'est une infrastructure fiduciaire. NIST FIPS 203 et 204 fixent les algorithmes ; l'article 5 de DORA fixe la surface de responsabilité ; le SM&CR la rattache à un dirigeant nommément désigné. Le tableau de bord ci-dessus — complétude de l'inventaire, exposition HNDL, progression de la migration, agilité cryptographique — donne au conseil les quatre chiffres nécessaires pour gouverner cet estate sans avoir à lire le code cryptographique.
+L'estate cryptographique d'une banque de premier rang n'est plus l'affaire du seul CISO. C'est une infrastructure fiduciaire. NIST FIPS 203 et 204 fixent les algorithmes ; l'article 5 de DORA fixe la surface de responsabilité ; le SM&CR la rattache à un dirigeant nommément désigné. Le tableau de bord ci-dessus (complétude de l'inventaire, exposition HNDL, progression de la migration, agilité cryptographique) donne au conseil les quatre chiffres nécessaires pour gouverner cet estate sans avoir à lire le code cryptographique.
 
 Le chiffre qui compte le plus est l'exposition HNDL. Chaque enregistrement chiffré en mode hérité qui dort aujourd'hui dans une archive de paiements de gros sera lisible le jour où le premier ordinateur quantique cryptographiquement pertinent sera livré. Le compte à rebours est silencieux et asymétrique : les défenseurs ne peuvent agir que sur les données qu'ils détiennent, les adversaires peuvent agir sur des données qu'ils ont déjà exfiltrées il y a des années. Un contrat d'obligation d'entreprise à 30 ans chiffré en RSA-2048 en 2024 est un contrat qui perd sa garantie de confidentialité le jour où un CRQC entre en service.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) et ses pairs font passer ce dossier d'une réécriture de plateforme pluriannuelle à un changement de configuration. Le travail du conseil n'est pas d'écrire le code. Le travail du conseil est d'exiger que le Crypto-Agility Readiness Index — la part des applications centrales placées derrière une interface cryptographique abstraite — franchisse les 85 % en douze mois, et de lire le tableau de bord trimestriel.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) et ses pairs font passer ce dossier d'une réécriture de plateforme pluriannuelle à un changement de configuration. Le travail du conseil n'est pas d'écrire le code. Le travail du conseil est d'exiger que le Crypto-Agility Readiness Index, la part des applications centrales placées derrière une interface cryptographique abstraite, franchisse les 85 % en douze mois, et de lire le tableau de bord trimestriel.
 
+<!-- enrich-start -->
 <aside class="author-card" aria-label="À propos de l'auteur"><img alt="Portrait de Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Technologue bancaire senior écrivant sur l'IA appliquée, la migration ISO 20022, la cryptographie post-quantique pour les services financiers et la transformation structurelle des paiements de gros.</span><span class="author-credentials">Plus de 20 ans chez HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Dernière revue <time datetime="2026-06-29">2026-06-29</time>.</p>
+<!-- enrich-end -->

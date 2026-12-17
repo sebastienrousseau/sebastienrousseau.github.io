@@ -1,5 +1,5 @@
 {
-  "_comment": "Yorùbá (yo) slug map — DRAFT pending native review. EN → yo slugs use ASCII-only transliteration to keep URLs safe. Used by scripts/_lang_registry.py and scripts/build_translations.py.",
+  "_comment": "Yorùbá (yo) slug map: DRAFT pending native review. EN → yo slugs use ASCII-only transliteration to keep URLs safe. Used by scripts/_lang_registry.py and scripts/build_translations.py.",
   "static": {
     "about": "nipa-wa",
     "papers": "awon-iwe",

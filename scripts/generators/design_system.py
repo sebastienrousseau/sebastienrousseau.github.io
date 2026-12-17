@@ -32,6 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DS_PATH = ROOT / "assets" / "css" / "design-system.css"
+CORE_PATH = ROOT / "assets" / "css" / "skeletonic-core.min.css"
 
 STYLE_OPEN = "    <style>\n"
 STYLE_CLOSE = "    </style>"
@@ -42,6 +43,25 @@ DS_START = "/* ds:start */\n"
 DS_END = "\n/* ds:end */\n"
 
 _DS_BLOCK_RE = re.compile(re.escape(LAYER_CLOSE) + r".*?" + re.escape(DS_END), re.DOTALL)
+_CORE_OLD_RE = re.compile(r'^      @charset "UTF-8";/\* rtl-safe-ignore[^\n]*$', re.MULTILINE)
+_CORE_MARKED_RE = re.compile(
+    r"^      /\* skeletonic:core-start; rtl-safe-ignore \*/[^\n]*?/\* skeletonic:core-end \*/$",
+    re.MULTILINE,
+)
+
+
+def sync_skeletonic(html: str) -> str:
+    """Keep each shell's bundled Skeletonic core in sync with the vendored file."""
+    core = CORE_PATH.read_text(encoding="utf-8").strip().removeprefix('@charset "UTF-8";')
+    layers = "skeletonic.reset,skeletonic.tokens,skeletonic.layout,skeletonic.elements,"
+    layers += "skeletonic.components,skeletonic.utilities"
+    block = (
+        f"      /* skeletonic:core-start; rtl-safe-ignore */@layer {layers};"
+        f"@layer skeletonic{{{core}}}/* skeletonic:core-end */"
+    )
+    if _CORE_MARKED_RE.search(html):
+        return _CORE_MARKED_RE.sub(lambda _: block, html, count=1)
+    return _CORE_OLD_RE.sub(lambda _: block, html, count=1)
 
 
 def design_system_css() -> str:
@@ -59,7 +79,7 @@ def apply(html: str, css: str | None = None) -> str:
     """Wrap the first shell ``<style>`` block in ``@layer legacy`` and
     append the design system after it. Idempotent."""
     css = design_system_css() if css is None else css
-    html = strip(html)
+    html = sync_skeletonic(strip(html))
     start = html.find(STYLE_OPEN)
     if start == -1:
         raise RuntimeError("design_system.apply: shell <style> block not found")

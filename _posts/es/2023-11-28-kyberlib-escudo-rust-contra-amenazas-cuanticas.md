@@ -33,7 +33,7 @@ Estos algoritmos revolucionarios se apoyan en principios matemáticos diversos: 
 
 ## Explorar la criptografía sobre retículos
 
-La criptografía sobre retículos (LBC — Lattice-Based Cryptography) emerge como favorita en QSC, ofreciendo una solución prometedora de criptografía postcuántica (PQC). La LBC es polivalente, con aplicaciones que van desde los mecanismos de encapsulación de claves (KEM) hasta las firmas digitales y los esquemas de cifrado de clave pública, anclados en los retículos matemáticos.
+La criptografía sobre retículos (LBC: Lattice-Based Cryptography) emerge como favorita en QSC, ofreciendo una solución prometedora de criptografía postcuántica (PQC). La LBC es polivalente, con aplicaciones que van desde los mecanismos de encapsulación de claves (KEM) hasta las firmas digitales y los esquemas de cifrado de clave pública, anclados en los retículos matemáticos.
 
 Los retículos son un concepto fundamental de las matemáticas que han hallado aplicaciones en diversos campos, entre ellos la criptografía. En términos simples, un retículo es un arreglo regular de puntos en el espacio, formando una estructura semejante a una cuadrícula. Estos puntos están conectados por líneas, formando una red de celdas interconectadas. La disposición específica de los puntos y su espaciado definen las características únicas de un retículo.
 

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àwòrán fọ́tò ìfihàn-pípẹ́ ti àwọn ọ̀nà ìmọ́lẹ̀ tó ń kọjá ara wọn ní ibùdó ọkọ̀ ojú-irin alẹ́ — kọ́kọ́rọ́ wíwo fún àpilẹ̀kọ ọ̀nà púpọ̀ ti báńkì: káàdì, A2A, RTP, FedNow, ACH, stablecoins, Open Banking APIs, ISO 20022, àti ẹ̀rọ àkójọpọ̀ tó ń fà ọ̀nà láàárín wọn"
+banner_alt: "Àwòrán fọ́tò ìfihàn-pípẹ́ ti àwọn ọ̀nà ìmọ́lẹ̀ tó ń kọjá ara wọn ní ibùdó ọkọ̀ ojú-irin alẹ́: kọ́kọ́rọ́ wíwo fún àpilẹ̀kọ ọ̀nà púpọ̀ ti báńkì: káàdì, A2A, RTP, FedNow, ACH, stablecoins, Open Banking APIs, ISO 20022, àti ẹ̀rọ àkójọpọ̀ tó ń fà ọ̀nà láàárín wọn"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/joe-gardner-4xv3lqnanYc.webp"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-s
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àwòrán iṣẹ́-ẹ̀rọ fún báńkì ọ̀nà-púpọ̀ 2026 — matrix àfàyà láàárín FedNow, RTP, ACH, káàdì, àti USDC; ìdẹkùn owó tó wà ní àkọ́sẹ̀ 24/7; àti afárá ISO 20022 pacs.008 láti ìpilẹ̀ àtọwọ́dọ́wọ́ wọnú A2A àti Open Banking APIs."
+item_description: "Àwòrán iṣẹ́-ẹ̀rọ fún báńkì ọ̀nà-púpọ̀ 2026: matrix àfàyà láàárín FedNow, RTP, ACH, káàdì, àti USDC; ìdẹkùn owó tó wà ní àkọ́sẹ̀ 24/7; àti afárá ISO 20022 pacs.008 láti ìpilẹ̀ àtọwọ́dọ́wọ́ wọnú A2A àti Open Banking APIs."
 item_guid: "https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026/rss.xml"
 item_pub_date: "Mon, 01 Jun 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ọ̀nà-púpọ̀ kì í ṣe ìfìlọ̀lẹ̀ ọjà — ó jẹ́ ẹ̀rọ àfàyà, ìwé owó, àti olùtumọ̀ pacs.008 tó dúró lórí ìpilẹ̀ àtọwọ́dọ́wọ́. FedNow vs RTP vs ACH vs USDC, lórí iye àti ìparí."
+twitter_description: "Ọ̀nà-púpọ̀ kì í ṣe ìfìlọ̀lẹ̀ ọjà: ó jẹ́ ẹ̀rọ àfàyà, ìwé owó, àti olùtumọ̀ pacs.008 tó dúró lórí ìpilẹ̀ àtọwọ́dọ́wọ́. FedNow vs RTP vs ACH vs USDC, lórí iye àti ìparí."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -94,7 +94,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Ìpinnu àfàyà ni ọjà náà.</strong> Ìsanwó B2B ti USD 500 ń lọ sí FedNow tí owó bá rẹ̀ tí ìparí sì ṣe pàtàkì, ACH tí ẹgbẹ́ ipékùn bá gba T+1, USDC tí ọ̀nà náà bá jẹ́ ti dọ́là tí olùgbà sì ní ìgbékalẹ̀ àpamọ́wọ́. Ẹ̀rọ àkójọpọ̀ máa ń pinnu lórí àwọn òtítọ́ wọ̀nyẹn, kì í ṣe lórí ọ̀nà tí báńkì fẹ́.</li>
   <li><strong>Owó tó wà ní àkọ́sẹ̀ jẹ́ iye tí kò sí ẹni tó sọ nípa ọ̀nà ojúkojú.</strong> FedNow àti RTP béèrè àkọsílẹ̀ àkójọpọ̀ tó wà ní àkọ́sẹ̀ 24/7/365. Báńkì tó ń lo méjèèjì láìsí ìlànà ìbára-mu yóò gbé adágún owó méjì sí ìyókù aláìṣiṣẹ́ tí kò sì ní jèrè lórí ọ̀kankan.</li>
-  <li><strong>ISO 20022 pacs.008 ni afárá, kì í ṣe iṣẹ́ ìṣíkiri.</strong> Àwọn XML tí a ṣètò — debtor/creditor agent BICs, ìfìrànṣẹ́ owó tí a ṣètò, àwọn àpáta ìjábọ̀ ìṣàkóso, koodu ìdí — ni ohun tó ń jẹ́ kí ìsọfúnni ìpilẹ̀-báńkì jẹ ṣíṣe fún A2A àti Open Banking APIs láìsí ìtumọ̀ pẹ̀lú àdánù.</li>
+  <li><strong>ISO 20022 pacs.008 ni afárá, kì í ṣe iṣẹ́ ìṣíkiri.</strong> Àwọn XML tí a ṣètò (debtor/creditor agent BICs, ìfìrànṣẹ́ owó tí a ṣètò, àwọn àpáta ìjábọ̀ ìṣàkóso, koodu ìdí) ni ohun tó ń jẹ́ kí ìsọfúnni ìpilẹ̀-báńkì jẹ ṣíṣe fún A2A àti Open Banking APIs láìsí ìtumọ̀ pẹ̀lú àdánù.</li>
   <li><strong>Stablecoins jẹ́ ohun-ìní ìpinnu, kì í ṣe ọ̀nà.</strong> USDC àti àkọsílẹ̀ tókéníṣé parí pẹ̀lú ìpinnu àtómù lórí owó tó wà lórí ẹ̀wọ̀n. Wọ́n ń gba ipò ilé-ìfowópamọ́ aṣojú lórí àwọn ọ̀nà dọ́là. Wọn kò gba ipò káàdì níbi ìtajà tàbí ACH lórí ìsanwó òṣù.</li>
   <li><strong>Ìpele àkójọpọ̀ jẹ́ aláìfọwọ́sí láti ìṣẹ̀dá.</strong> Tí ẹ̀rọ àfàyà bá so ara rẹ̀ mọ́ SDK olùtà ọ̀nà kan, báńkì máa jogún agbára iye olùtà yẹn. Kọ́ ẹ̀rọ náà gẹ́gẹ́ bí abstraction tó ṣẹ̀ṣẹ̀ lórí àwọn drivers pàtó-ọ̀nà, kì í ṣe gẹ́gẹ́ bí vendor API tí a tún wé.</li>
 </ul>
@@ -112,11 +112,11 @@ Kò sí ọ̀kankan nínú àwọn ọ̀nà wọ̀nyí tó ń rọ́pò àwọn 
 
 > **Àkójọpọ̀ Aláṣẹ / Àwọn Kókó Pàtàkì**
 >
-> - **Ẹ̀rọ àkójọpọ̀ ni ọjà náà.** Ọgbọ́n àfàyà tó ń yan FedNow lórí RTP lórí ACH lórí USDC fún ìṣòwò kọ̀ọ̀kan — lórí iye, ìparí, agbára ẹgbẹ́ ipékùn, àti àpapọ̀ owó tó wà ní àkọ́sẹ̀ — ni ohun tó ń ṣàlàyé báńkì ọ̀nà-púpọ̀. Gbogbo ohun tókù jẹ́ àlàyé ìṣẹ̀dá.
+> - **Ẹ̀rọ àkójọpọ̀ ni ọjà náà.** Ọgbọ́n àfàyà tó ń yan FedNow lórí RTP lórí ACH lórí USDC fún ìṣòwò kọ̀ọ̀kan (lórí iye, ìparí, agbára ẹgbẹ́ ipékùn, àti àpapọ̀ owó tó wà ní àkọ́sẹ̀) ni ohun tó ń ṣàlàyé báńkì ọ̀nà-púpọ̀. Gbogbo ohun tókù jẹ́ àlàyé ìṣẹ̀dá.
 > - **Owó jẹ́ iye iṣẹ́ tí kò sí ẹni tó sọ.** FedNow àti RTP béèrè owó tó wà ní àkọ́sẹ̀ 24/7/365 nínú àkọsílẹ̀ àkójọpọ̀ báńkì àárín. Ìmúṣẹ ọ̀nà-púpọ̀ tí kò ní ọgbọ́n yóò ṣe ìdẹkùn olú-owó náà ní ìlọ́po méjì. Ẹ̀rọ àkójọpọ̀ tó mọ̀ nípa ìbára-mu yóò pa á dà sí adágún kan.
 > - **ISO 20022 pacs.008 ni afárá tó dára nìkan.** Àwọn ètò báńkì ìpilẹ̀ ń jáde MT103 tàbí àwọn ààyè onílàákàyè. A2A APIs àti àwọn ojú-ìpèjọ Open Banking ń gba ìsọfúnni pacs.008 tí a ṣètò. Ìpele ìtumọ̀ nínú ẹ̀rọ àkójọpọ̀ ni ohun tó ń gbé debtor/creditor agent BICs, ìfìrànṣẹ́ owó tí a ṣètò, àti koodu ìdí kọjá láìsí ìtumọ̀ pẹ̀lú àdánù.
 > - **Ìpinnu àtómù lórí àwọn ọ̀nà stablecoin ń yí ilé-ìfowópamọ́ aṣojú padà.** Ìfìrànṣẹ́ USDC láàárín àpamọ́wọ́ méjì parí láàárín ìṣẹ́jú-aaya pẹ̀lú àìsí ìdúró Nostro/Vostro. Ìyẹn jẹ́ ewu ìgbékalẹ̀ sí ìlà owó ìpawọ́ ilé-ìfowópamọ́ aṣojú, kì í ṣe ìfihàn fintech.
-> - **Open Banking APIs ni dígí ti A2A ní apá olùra.** Ẹ̀rọ àkójọpọ̀ kan náà tó ń pinnu FedNow vs ACH lórí ìsanwó B2B ń pinnu PIS (Iṣẹ́ Ìbẹ̀rẹ̀ Ìsanwó) vs card-on-file lórí ìṣayẹ̀wò olùra — láti ọwọ́ àwọn òtítọ́ àfàyà kan náà.
+> - **Open Banking APIs ni dígí ti A2A ní apá olùra.** Ẹ̀rọ àkójọpọ̀ kan náà tó ń pinnu FedNow vs ACH lórí ìsanwó B2B ń pinnu PIS (Iṣẹ́ Ìbẹ̀rẹ̀ Ìsanwó) vs card-on-file lórí ìṣayẹ̀wò olùra: láti ọwọ́ àwọn òtítọ́ àfàyà kan náà.
 > - **Báńkì tó ní ọgbọ́n àfàyà ní gbedeke.** Tí a bá ya ẹ̀rọ àfàyà láti ọwọ́ olùtà, olùtà náà yóò gbé ìpín owó kalẹ̀ lórí gbogbo ìṣòwò tí báńkì kọ.
 >
 ---
@@ -129,18 +129,18 @@ Ilé-iṣẹ́ alábọ́dé tí ó wà ní orílẹ̀-èdè Amẹ́ríkà ń fa
 
 1. **Agbára ọ̀nà ẹgbẹ́ ipékùn.** Báńkì olùpèsè jẹ́ alábàápín TCH RTP. Wọ́n tún lè dé orí FedNow. Wọ́n ń gba ACH credits. Wọn kò ní àpamọ́wọ́ USDC lórí ìfajọ̀sí.
 2. **Iye fún ọ̀nà kọ̀ọ̀kan.** FedNow gbé ìsanwó alánkú USD 0.045 ka olúfi-ránṣẹ́. RTP gbé USD 0.045 plúsì iye owó inú báńkì lórí àkọsílẹ̀ àkójọpọ̀ TCH rẹ̀. ACH ná USD 0.0029 fún credit kọ̀ọ̀kan, pẹ̀lú ìpinnu T+1. USDC: gas plúsì iye owó inú fún ìtọ́jú akójọpọ̀ stablecoin, tí kò sí ní pàtàkì níbi yìí nítorí pé olùgbà kò ní àpamọ́wọ́.
-3. **Àpapọ̀ owó tó wà ní àkọ́sẹ̀.** Ó ti jẹ́ aago 11pm Ìlà-oòrùn. Àkọsílẹ̀ àkójọpọ̀ FedNow báńkì ní Fed ní USD 42 mílíọ̀nù lọ́wọ́. Àkọsílẹ̀ àkójọpọ̀ TCH ní USD 61 mílíọ̀nù. Méjèèjì wà lórí gbogbo òdíwọ̀n ìsanwó-ẹyọkan tó ṣeé fojú-rí. Iye àlòlóò lóró fún lílo ọ̀nà mejèèjì lọ́wọ́lọ́wọ́ ni èrè òru tí a kọ̀ sílẹ̀ lórí USD 500 tí a lò — èyí tí a wọ̀n ní ìpín ti sẹ́ńtì.
+3. **Àpapọ̀ owó tó wà ní àkọ́sẹ̀.** Ó ti jẹ́ aago 11pm Ìlà-oòrùn. Àkọsílẹ̀ àkójọpọ̀ FedNow báńkì ní Fed ní USD 42 mílíọ̀nù lọ́wọ́. Àkọsílẹ̀ àkójọpọ̀ TCH ní USD 61 mílíọ̀nù. Méjèèjì wà lórí gbogbo òdíwọ̀n ìsanwó-ẹyọkan tó ṣeé fojú-rí. Iye àlòlóò lóró fún lílo ọ̀nà mejèèjì lọ́wọ́lọ́wọ́ ni èrè òru tí a kọ̀ sílẹ̀ lórí USD 500 tí a lò: èyí tí a wọ̀n ní ìpín ti sẹ́ńtì.
 4. **Iye fèrèsé ìpinnu sí olùsanwó.** Pacs.008 sọ pé "ọjọ́ iṣẹ́ tó kàn ṣeé gbà." Ìyẹn ni àmì àfàyà tó ń yí ìpinnu padà.
 
 Ẹ̀rọ àkójọpọ̀ ń fà sí ACH. Ìfaradà olùsanwó fún T+1 túmọ̀ sí pé kò sí ìdí ìṣòwò láti san sẹ́ńtì 4.2 mọ́ (iye FedNow yọkù iye ACH) fún ìparí tí olùsanwó ti sọ pé ó jẹ́ aṣàyàn. Àṣẹ pacs.008 ni a tún kọ gẹ́gẹ́ bí NACHA-format CCD entry, ìfìrànṣẹ́ owó tí a ṣètò ni a dáàbò bò gẹ́gẹ́ bí addenda record, ìṣòwò náà ni a sì fi sí òpó fún fèrèsé ACH tó kàn.
 
-Tí ìsanwó kan náà bá dé ní aago 9am Ìlà-oòrùn pẹ̀lú "ìpinnu lónìí" nínú àpáta fèrèsé ìpinnu pacs.008, àfàyà yóò yí padà sí FedNow. Tí ó bá dé pẹ̀lú àmì "ìpinnu dọ́là àtómù, àpamọ́wọ́ wà nínú," àfàyà yóò yí padà sí USDC. Ẹ̀rọ náà kò ní èrò nípa ọ̀nà tó "tó tuntun." Ó ní èrò nípa ọ̀nà tó dín àpapọ̀ iye kù — iye ìsanwó plúsì iye àǹfààní owó — ní ìparí tí olùsanwó béèrè.
+Tí ìsanwó kan náà bá dé ní aago 9am Ìlà-oòrùn pẹ̀lú "ìpinnu lónìí" nínú àpáta fèrèsé ìpinnu pacs.008, àfàyà yóò yí padà sí FedNow. Tí ó bá dé pẹ̀lú àmì "ìpinnu dọ́là àtómù, àpamọ́wọ́ wà nínú," àfàyà yóò yí padà sí USDC. Ẹ̀rọ náà kò ní èrò nípa ọ̀nà tó "tó tuntun." Ó ní èrò nípa ọ̀nà tó dín àpapọ̀ iye kù, iye ìsanwó plúsì iye àǹfààní owó, ní ìparí tí olùsanwó béèrè.
 
 Ọgbọ́n ìpinnu yẹn ni ẹ̀rọ àkójọpọ̀. Ìkọ́ rẹ̀ ni ọjà náà.
 
 ## Ìdẹkùn Owó Tó Wà Ní Àkọ́sẹ̀ 24/7
 
-Gbogbo ọ̀nà ojúkojú tó wà ní iṣẹ́ lónìí ń ṣiṣẹ́ lórí àpẹrẹ tó wà ní àkọ́sẹ̀. Fed kò fún àwọn alábàápín FedNow ní credit ọjọ́. The Clearing House kò fún àwọn alábàápín RTP ní credit. Ìpinnu lórí àwọn ọ̀nà méjèèjì ń wáyé lórí àkọsílẹ̀ àkójọpọ̀ tó wà ní àkọ́sẹ̀ tí báńkì alábàápín ń gbé sí ọ̀dọ̀ olùṣàkóso pàtó — ní Fed fún FedNow, ní TCH fún RTP — tí ó sì ń kún padà 24/7/365.
+Gbogbo ọ̀nà ojúkojú tó wà ní iṣẹ́ lónìí ń ṣiṣẹ́ lórí àpẹrẹ tó wà ní àkọ́sẹ̀. Fed kò fún àwọn alábàápín FedNow ní credit ọjọ́. The Clearing House kò fún àwọn alábàápín RTP ní credit. Ìpinnu lórí àwọn ọ̀nà méjèèjì ń wáyé lórí àkọsílẹ̀ àkójọpọ̀ tó wà ní àkọ́sẹ̀ tí báńkì alábàápín ń gbé sí ọ̀dọ̀ olùṣàkóso pàtó (ní Fed fún FedNow, ní TCH fún RTP) tí ó sì ń kún padà 24/7/365.
 
 Àbájáde iṣẹ́ ríró ni. Báńkì tó ń lo FedNow fún ìpọ́njú ojoojúmọ́ ìsanwó-ojúkojú USD 100 mílíọ̀nù ní ọ̀wọ̀ọ̀dún mílíọ̀nù gẹ́gẹ́ bí ìyókù aláìṣiṣẹ́ kíkún láti bo àwọn ìpọ́njú ọjọ́. Lílo RTP ní àkókò kan náà ń fi adágún aláìṣiṣẹ́ kejì kún. Adágún méjèèjì kò lè bá ara wọn mu nítorí pé wọ́n wà ní ọ̀dọ̀ olùṣàkóso ọ̀tọ̀ọ̀tọ̀. Adágún kọ̀ọ̀kan ń jèrè interest-on-reserves rate tó wà (FedNow) tàbí òfo (TCH operating account) tí ó sì ń kọ̀ ohun tí báńkì lè jèrè lórí ìwọ̀n kan náà nínú repo, money market funds, tàbí Treasuries kúkúrú.
 
@@ -158,15 +158,15 @@ Láìsí ẹ̀rọ àkójọpọ̀, báńkì ń san fún ìbéèrè ìpọ́njú
 
 Àwọn ètò báńkì ìpilẹ̀ tí a kọ́ ní 1980s àti 1990s ń jáde ààyè MT103 tàbí àwọn ètò inú onílàákàyè. A2A APIs (Open Banking PIS, FedNow's FedLine endpoints, RTP messaging TCH) ń gba ISO 20022 pacs.008. Ìpele ìtumọ̀ nínú ẹ̀rọ àkójọpọ̀ ni ohun tó ń gbé àkójọpọ̀ tí a ṣètò kọjá láìsí ìpàdánù àwọn ààyè tí àwọn alábàṣiṣẹ́ A2A gbẹ́kẹ̀ lé.
 
-Ìfiránṣẹ́ pacs.008 ń gbé — ó kéréje:
+Ìfiránṣẹ́ pacs.008 ń gbé: ó kéréje:
 
 - **Ìmọ̀ debtor àti creditor** pẹ̀lú orúkọ tí a ṣètò, àdírẹ́sì (BIC plúsì LEI tí ó bá wà), àti àwọn àkọsílẹ̀ ní apẹrẹ IBAN tàbí BBAN.
 - **Ìmọ̀ debtor àti creditor agent** (BIC ti báńkì alábàápín kọ̀ọ̀kan) plúsì ẹ̀wọ̀n ìpinnu.
-- **Ìsọfúnni ìfìrànṣẹ́ owó tí a ṣètò** — àwọn ààyè tí a ṣètò fún àwọn nọmba ìwé-asopọ̀, koodu ìdí ìsanwó (ISO 20022 ExternalPurposeCode), àti ọ̀rọ̀ òfè gẹ́gẹ́ bí ìfàsílẹ̀.
+- **Ìsọfúnni ìfìrànṣẹ́ owó tí a ṣètò**: àwọn ààyè tí a ṣètò fún àwọn nọmba ìwé-asopọ̀, koodu ìdí ìsanwó (ISO 20022 ExternalPurposeCode), àti ọ̀rọ̀ òfè gẹ́gẹ́ bí ìfàsílẹ̀.
 - **Àwọn àpáta ìjábọ̀ ìṣàkóso** fún àwọn ipinlẹ̀ tí wọ́n béèrè koodu ìdí AML tí a ṣètò nínú.
 - **Àjẹ́pàtàkì ìpinnu àti instruction-for-creditor-agent** àwọn ààyè tí àwọn òfin ètò A2A kà ní tààrà.
 
-Ìtumọ̀ aláìní láti pacs.008 láti MT103 alábọ́nà yóò já tàbí pa àwọn ààyè tí a ṣètò tó pọ̀ jùlọ. Ìfìrànṣẹ́ owó ọ̀rọ̀-òfè ń wọ̀ inú àpáta tí kò tọ́. A tún ṣe koodu ìdí láti àwọn ìbárapọ̀ substring tí wọ́n sì dé bí `OTHR` (èyí tó gba gbogbo nǹkan). Ìjábọ̀ ìṣàkóso ni a já sílẹ̀ pátápátá nítorí pé MT103 orísun kò ní àyè tí a ṣètò fún rẹ̀. Báńkì olùgbà — àti ERP olùṣúra olùgbà — gba ìjẹ́rìí ìsanwó láìsí àkójọpọ̀ tó lè jẹ́ ṣíṣe nípasẹ̀ ẹ̀rọ. Ìdúró pa dà sí àyẹ̀wò ọwọ́.
+Ìtumọ̀ aláìní láti pacs.008 láti MT103 alábọ́nà yóò já tàbí pa àwọn ààyè tí a ṣètò tó pọ̀ jùlọ. Ìfìrànṣẹ́ owó ọ̀rọ̀-òfè ń wọ̀ inú àpáta tí kò tọ́. A tún ṣe koodu ìdí láti àwọn ìbárapọ̀ substring tí wọ́n sì dé bí `OTHR` (èyí tó gba gbogbo nǹkan). Ìjábọ̀ ìṣàkóso ni a já sílẹ̀ pátápátá nítorí pé MT103 orísun kò ní àyè tí a ṣètò fún rẹ̀. Báńkì olùgbà, àti ERP olùṣúra olùgbà, gba ìjẹ́rìí ìsanwó láìsí àkójọpọ̀ tó lè jẹ́ ṣíṣe nípasẹ̀ ẹ̀rọ. Ìdúró pa dà sí àyẹ̀wò ọwọ́.
 
 Ìpele ìtumọ̀ ẹ̀rọ àkójọpọ̀ nílò láti ṣe àwọn nǹkan mẹ́ta tí àwọn MT-to-MX converters ti ọjà kò ṣe:
 
@@ -201,7 +201,7 @@ Láìsí ẹ̀rọ àkójọpọ̀, báńkì ń san fún ìbéèrè ìpọ́njú
 
 ### Àwọn Báńkì Agbègbè
 
-Àwọn báńkì agbègbè dojú kọ ìṣòro tó yàtọ̀. Wọ́n ní ọ̀nà díẹ̀ láti ṣe ìmúdàpọ̀ ṣùgbọ́n olú-owó kékeré ní ìbámu láti gbé sí àkọsílẹ̀ àkójọpọ̀ tó wà ní àkọ́sẹ̀. Báńkì agbègbè tí ó ní ìwé ìsanwó-ojúkojú USD 500 mílíọ̀nù/ọjọ́ ń gbé, ní ìbámu, USD 30-50 mílíọ̀nù sí Fed fún FedNow plúsì USD 20-30 mílíọ̀nù sí TCH fún RTP — ìpín pàtàkì ti ìwé ìwọ̀n discretionary rẹ̀ tó jókòó ní òfo tàbí èrè ti ó súnmọ́ òfo.
+Àwọn báńkì agbègbè dojú kọ ìṣòro tó yàtọ̀. Wọ́n ní ọ̀nà díẹ̀ láti ṣe ìmúdàpọ̀ ṣùgbọ́n olú-owó kékeré ní ìbámu láti gbé sí àkọsílẹ̀ àkójọpọ̀ tó wà ní àkọ́sẹ̀. Báńkì agbègbè tí ó ní ìwé ìsanwó-ojúkojú USD 500 mílíọ̀nù/ọjọ́ ń gbé, ní ìbámu, USD 30-50 mílíọ̀nù sí Fed fún FedNow plúsì USD 20-30 mílíọ̀nù sí TCH fún RTP: ìpín pàtàkì ti ìwé ìwọ̀n discretionary rẹ̀ tó jókòó ní òfo tàbí èrè ti ó súnmọ́ òfo.
 
 Àṣẹ náà: kọ́ ẹ̀rọ àkójọpọ̀ tó mọ̀ nípa owó ṣáájú fífi ọ̀nà ojúkojú kejì kún. Báńkì agbègbè tó dara pọ̀ mọ́ FedNow àti RTP ní àkókò kan láìsí ìlànà ìbára-mu ń ṣe ìdẹkùn owó tó wà ní àkọ́sẹ̀ ní ìlọ́po méjì láìsí ìpọ́njú tó dọ́gba. Ìlànà tó tọ́ ni FedNow ní àkọ́kọ́, dán ìpọ́njú wò, san àkọsílẹ̀ àkójọpọ̀ sí ìpọ́njú tí a rí, lẹ́yìn náà fi RTP kún nígbà tí ẹ̀rọ àkójọpọ̀ bá lè fà ìsanwó lóró sí adágún tó dára jùlọ.
 
@@ -225,7 +225,7 @@ Láìsí ẹ̀rọ àkójọpọ̀, báńkì ń san fún ìbéèrè ìpọ́njú
 
 Àwọn ìṣẹ̀lẹ̀ 2026 tó hàn jẹ́ ti-ètò: ìkọ́kọ́ ìwọ̀n ọ̀nà FedNow àti RTP, ìbo Open Banking PIS kọjá 60% ti àwọn ìṣayẹ̀wò olùra UK, báńkì àkọ́kọ́ orílẹ̀-èdè Amẹ́ríkà tí ń lo stablecoin báńkì-fi-jáde nínú iṣẹ́ fún B2B kárí orílẹ̀-èdè. Àwọn yẹn ni àwọn òtítọ́ ìfìjáde-iròyìn.
 
-Iṣẹ́ 2026 tí kò hàn ni ẹ̀rọ àkójọpọ̀. Àwọn báńkì tó san fún rẹ̀ ní 2026 yóò jẹ́ àwọn báńkì tó ń fà 80% ti àwọn ìsanwó B2B Amẹ́ríkà ní 2028. Àwọn báńkì tó san fún ìmúdàpọ̀ ọ̀nà mìíràn láìsí ẹ̀rọ àkójọpọ̀ yóò ná dọ́là kan náà yóò sì pari níbi tí wọ́n bẹ̀rẹ̀ — tí ń lo ọjà ọ̀nà mẹ́ta tàbí mẹ́rin pẹ̀lú àìní gbígbà-èrè.
+Iṣẹ́ 2026 tí kò hàn ni ẹ̀rọ àkójọpọ̀. Àwọn báńkì tó san fún rẹ̀ ní 2026 yóò jẹ́ àwọn báńkì tó ń fà 80% ti àwọn ìsanwó B2B Amẹ́ríkà ní 2028. Àwọn báńkì tó san fún ìmúdàpọ̀ ọ̀nà mìíràn láìsí ẹ̀rọ àkójọpọ̀ yóò ná dọ́là kan náà yóò sì pari níbi tí wọ́n bẹ̀rẹ̀: tí ń lo ọjà ọ̀nà mẹ́ta tàbí mẹ́rin pẹ̀lú àìní gbígbà-èrè.
 
 Báńkì ọ̀nà-púpọ̀ ní 2026 kì í ṣe báńkì tó ń lo ọ̀nà púpọ̀. Ó jẹ́ báńkì tó kọ́ ẹ̀rọ àfàyà, ìwé owó, àti olùtumọ̀ pacs.008 tí àwọn ọ̀nà sì dúró lórí.
 
@@ -233,7 +233,7 @@ Báńkì ọ̀nà-púpọ̀ ní 2026 kì í ṣe báńkì tó ń lo ọ̀nà pú
 
 **Ṣé FedNow tàbí RTP ni yóò borí?**
 
-Kò sí ọ̀kankan. Àwọn ọ̀nà méjèèjì yóò ṣiṣẹ́ lóró fún àkókò tó wà ní ojú-ọ̀nà. Ìwé alábàápín bá ara wọn mu lọ́pọ̀lọpọ̀ ṣùgbọ́n kì í ṣe pátápátá — àwọn báńkì wà lórí FedNow tí kò sí lórí RTP àti ní ìdáhùn. Títí ìbárapọ̀ alábàápín yóò fi súnmọ́-pátápátá, ẹ̀rọ àkójọpọ̀ ń fà sí ọ̀nà tí ó dé ẹgbẹ́ ipékùn.
+Kò sí ọ̀kankan. Àwọn ọ̀nà méjèèjì yóò ṣiṣẹ́ lóró fún àkókò tó wà ní ojú-ọ̀nà. Ìwé alábàápín bá ara wọn mu lọ́pọ̀lọpọ̀ ṣùgbọ́n kì í ṣe pátápátá: àwọn báńkì wà lórí FedNow tí kò sí lórí RTP àti ní ìdáhùn. Títí ìbárapọ̀ alábàápín yóò fi súnmọ́-pátápátá, ẹ̀rọ àkójọpọ̀ ń fà sí ọ̀nà tí ó dé ẹgbẹ́ ipékùn.
 
 **Ṣé báńkì alábọ́dé yẹ kí ó kọ́ ẹ̀rọ àkójọpọ̀ tirẹ̀ tàbí ra?**
 
@@ -245,17 +245,17 @@ Kọ́ ọgbọ́n àfàyà ní in-house tí ìwọ̀n ìsanwó ojoojúmọ́ b�
 
 **Kí ni ojú-ìbẹ̀rẹ̀ tó tọ́ fún ìpele ìtumọ̀ ISO 20022?**
 
-Bẹ̀rẹ̀ pẹ̀lú pacs.008 ìjáde, pain.001 ìwọlé (ìbẹ̀rẹ̀ ìfìrànṣẹ́ credit olùra), àti ìjábọ̀ ipò pacs.002. Àwọn ìfiránṣẹ́ mẹ́ta yẹn bo 80% ti ìsanwó olówó-ńlá. Fi camt.053 ìdúró àti pacs.004 ìpadà kún gẹ́gẹ́ bí ìgbì kejì. Má bẹ̀rẹ̀ pẹ̀lú ìwé ìfiránṣẹ́ — bẹ̀rẹ̀ pẹ̀lú profáìlì ètò tí ọ̀nà olùgbà kọ̀ọ̀kan béèrè, kí o sì ṣiṣẹ́ padà.
+Bẹ̀rẹ̀ pẹ̀lú pacs.008 ìjáde, pain.001 ìwọlé (ìbẹ̀rẹ̀ ìfìrànṣẹ́ credit olùra), àti ìjábọ̀ ipò pacs.002. Àwọn ìfiránṣẹ́ mẹ́ta yẹn bo 80% ti ìsanwó olówó-ńlá. Fi camt.053 ìdúró àti pacs.004 ìpadà kún gẹ́gẹ́ bí ìgbì kejì. Má bẹ̀rẹ̀ pẹ̀lú ìwé ìfiránṣẹ́: bẹ̀rẹ̀ pẹ̀lú profáìlì ètò tí ọ̀nà olùgbà kọ̀ọ̀kan béèrè, kí o sì ṣiṣẹ́ padà.
 
 **Iye owó tó wà ní àkọ́sẹ̀ wo ni FedNow béèrè ní tòótọ́?**
 
-Ó dá lórí ìwọ̀n alábàápín. Báńkì tó ń rí ìpọ́njú ìṣẹ́jú USD 50 mílíọ̀nù lórí ìsanwó-ojúkojú nílò ìwọ̀n yẹn nínú àkọsílẹ̀ àkójọpọ̀ FedNow rẹ̀ ní Fed, fún wákàtí tó wà níwájú. Pẹ̀lú ìpasẹ̀ ìṣàtọ́tọ́ tó so mọ́ ìpọ́njú àsọtẹ́lẹ̀, ìwọ̀n adúró-lè-lò lè ṣiṣẹ́ súnmọ́ ìpín-àárín kàkà ìpọ́njú — ṣùgbọ́n ìpọ́njú náà ṣì gbọ́dọ̀ jẹ́ ohun tí a lè bo láàárín ìṣẹ́jú díẹ̀.
+Ó dá lórí ìwọ̀n alábàápín. Báńkì tó ń rí ìpọ́njú ìṣẹ́jú USD 50 mílíọ̀nù lórí ìsanwó-ojúkojú nílò ìwọ̀n yẹn nínú àkọsílẹ̀ àkójọpọ̀ FedNow rẹ̀ ní Fed, fún wákàtí tó wà níwájú. Pẹ̀lú ìpasẹ̀ ìṣàtọ́tọ́ tó so mọ́ ìpọ́njú àsọtẹ́lẹ̀, ìwọ̀n adúró-lè-lò lè ṣiṣẹ́ súnmọ́ ìpín-àárín kàkà ìpọ́njú: ṣùgbọ́n ìpọ́njú náà ṣì gbọ́dọ̀ jẹ́ ohun tí a lè bo láàárín ìṣẹ́jú díẹ̀.
 
 ## Ìtọ́kasí
 
 - The Clearing House, (2026). [RTP Network ⧉](https://www.theclearinghouse.org/payment-systems/rtp "TCH RTP").
 - Federal Reserve Financial Services, (2026). [The FedNow Service ⧉](https://www.frbservices.org/financial-services/fednow "FedNow Service").
-- ISO 20022, (2024). [pacs.008.001.10 — FIToFI Customer Credit Transfer message definition ⧉](https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive "ISO 20022 message catalogue").
+- ISO 20022, (2024). [pacs.008.001.10: FIToFI Customer Credit Transfer message definition ⧉](https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive "ISO 20022 message catalogue").
 - NACHA, (2026). [ACH Operating Rules and Guidelines ⧉](https://www.nacha.org/rules "NACHA Operating Rules").
 - BIS Committee on Payments and Market Infrastructures, (2025). [Fast payments and the future of the financial system ⧉](https://www.bis.org/cpmi/publ/d228.htm "CPMI fast payments report").
 - Open Banking Limited, (2026). [Variable Recurring Payments ⧉](https://www.openbanking.org.uk/glossary/variable-recurring-payment/ "Open Banking VRP").

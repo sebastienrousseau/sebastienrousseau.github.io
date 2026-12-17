@@ -96,7 +96,7 @@ site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
 
-excerpt: "Blockchain is an append-only ledger secured by cryptographic hash chains and distributed consensus — a design that makes tampering computationally expensive and auditable by anyone. Ethereum extended this foundation with a programmable execution layer, turning a simple payments record into a platform for smart contracts, tokens, and decentralised finance."
+excerpt: "Blockchain is an append-only ledger secured by cryptographic hash chains and distributed consensus: a design that makes tampering computationally expensive and auditable by anyone. Ethereum extended this foundation with a programmable execution layer, turning a simple payments record into a platform for smart contracts, tokens, and decentralised finance."
 last_reviewed: "2026-05-24"
 ---
 
@@ -106,7 +106,7 @@ last_reviewed: "2026-05-24"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> A technical introduction to how blockchain works: cryptographic hash chains, Merkle trees, distributed consensus, and why Ethereum's programmable layer transformed a payments ledger into a platform for smart contracts and tokenised assets.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>The Problem Blockchain Solved.</strong> Before Bitcoin, digital payments required a trusted intermediary — a bank, payment processor, or clearing house — to prevent double-spending.</li>
+  <li><strong>The Problem Blockchain Solved.</strong> Before Bitcoin, digital payments required a trusted intermediary (a bank, payment processor, or clearing house) to prevent double-spending.</li>
   <li><strong>The Cryptographic Building Blocks.</strong> Blockchain technology assembles three pre-existing cryptographic primitives into a new architecture:.</li>
   <li><strong>How the Bitcoin Blockchain Works.</strong> A Bitcoin block contains three logical components:.</li>
   <li><strong>Ethereum's Programmable Layer.</strong> Ethereum generalised Bitcoin's transaction model from "transfer value" to "execute code." The key additions:.</li>
@@ -121,21 +121,21 @@ last_reviewed: "2026-05-24"
 >
 > - **The problem.** Digital cash requires solving the double-spend problem: preventing the same unit from being spent twice without a trusted clearinghouse. Bitcoin's 2008 whitepaper solved this by replacing trusted intermediaries with cryptographic proof and distributed consensus ([Nakamoto, 2008](https://bitcoin.org/bitcoin.pdf "Bitcoin: A Peer-to-Peer Electronic Cash System")).
 > - **The data structure.** A blockchain is a linked list of blocks where each block header contains the SHA-256 hash of the previous header. The hash chain makes history append-only: altering any past block invalidates every subsequent hash, forcing an attacker to redo all subsequent proof-of-work.
-> - **Merkle trees.** Transactions within a block are hashed into a binary Merkle tree. The root hash, stored in the block header, allows efficient verification of any individual transaction without downloading the full block — the basis for lightweight SPV clients.
-> - **Ethereum's extension.** Ethereum's Yellow Paper (2014) introduced the EVM — a deterministic stack machine running on every full node. Smart contracts are bytecode deployed to the chain; they execute identically on all nodes and settle atomically, replacing trusted intermediaries with self-enforcing code ([Wood, 2014](https://ethereum.github.io/yellowpaper/paper.pdf "Ethereum Yellow Paper")).
+> - **Merkle trees.** Transactions within a block are hashed into a binary Merkle tree. The root hash, stored in the block header, allows efficient verification of any individual transaction without downloading the full block: the basis for lightweight SPV clients.
+> - **Ethereum's extension.** Ethereum's Yellow Paper (2014) introduced the EVM: a deterministic stack machine running on every full node. Smart contracts are bytecode deployed to the chain; they execute identically on all nodes and settle atomically, replacing trusted intermediaries with self-enforcing code ([Wood, 2014](https://ethereum.github.io/yellowpaper/paper.pdf "Ethereum Yellow Paper")).
 > - **Practical significance.** Every tokenised asset, stablecoin, and DeFi protocol deployed since 2017 runs on these foundations. Understanding the hash chain, the Merkle tree, and the EVM execution model is the prerequisite for working with any Ethereum-based system.
 
 ---
 
 ## The Problem Blockchain Solved
 
-Before Bitcoin, digital payments required a trusted intermediary — a bank, payment processor, or clearing house — to prevent double-spending. If Alice sent a digital file representing £10 to Bob, nothing in the file itself stopped her from sending an identical copy to Carol. The solution in every existing system was centralised record-keeping: the bank's ledger said the money was spent, so it could not be spent again.
+Before Bitcoin, digital payments required a trusted intermediary (a bank, payment processor, or clearing house) to prevent double-spending. If Alice sent a digital file representing £10 to Bob, nothing in the file itself stopped her from sending an identical copy to Carol. The solution in every existing system was centralised record-keeping: the bank's ledger said the money was spent, so it could not be spent again.
 
 Bitcoin's contribution was to replace that trusted ledger with a distributed one in which the record of all transactions is replicated across thousands of independent nodes. Mutual distrust between nodes was converted into security through two mechanisms:
 
 1. **Cryptographic linking.** Each block of transactions contains the hash of the previous block. A hash function is a one-way deterministic mapping: given any input, the function produces a fixed-length output, and changing even one bit of the input produces a completely different output. This means any alteration to a historical block invalidates every block after it.
 
-2. **Proof-of-work consensus.** Adding a new block requires finding a nonce value such that the block's hash falls below a target threshold — computationally expensive to find, trivially cheap to verify. This makes rewriting history proportionally expensive to the depth of the block being altered, because an attacker must redo all the proof-of-work from that block to the chain tip.
+2. **Proof-of-work consensus.** Adding a new block requires finding a nonce value such that the block's hash falls below a target threshold: computationally expensive to find, trivially cheap to verify. This makes rewriting history proportionally expensive to the depth of the block being altered, because an attacker must redo all the proof-of-work from that block to the chain tip.
 
 The combination means that the longest chain with the most cumulative proof-of-work is, by construction, the one maintained by honest participants spending real resources.
 
@@ -156,25 +156,25 @@ Bitcoin applies SHA-256 twice (SHA-256d) for added security against length-exten
 
 ### Merkle Trees
 
-A Merkle tree is a binary tree of hashes. Each leaf node is the hash of a transaction. Each internal node is the hash of its two children. The root — the Merkle root — summarises all transactions in the block in a single 32-byte value stored in the block header.
+A Merkle tree is a binary tree of hashes. Each leaf node is the hash of a transaction. Each internal node is the hash of its two children. The root, the Merkle root, summarises all transactions in the block in a single 32-byte value stored in the block header.
 
-The practical consequence: to verify that a specific transaction is included in a block, you only need `log₂(n)` hashes, not all `n` transactions. For a block with 2,000 transactions, verification requires 11 hashes rather than 2,000 — the basis for Simplified Payment Verification (SPV) in lightweight clients.
+The practical consequence: to verify that a specific transaction is included in a block, you only need `log₂(n)` hashes, not all `n` transactions. For a block with 2,000 transactions, verification requires 11 hashes rather than 2,000: the basis for Simplified Payment Verification (SPV) in lightweight clients.
 
 ### Digital Signatures (ECDSA)
 
 Transaction authorisation in Bitcoin and Ethereum uses the Elliptic Curve Digital Signature Algorithm (ECDSA) over the secp256k1 curve. A private key signs a transaction; any node can verify the signature using the corresponding public key without knowing the private key. This ensures that only the holder of the private key can authorise a spend from an address.
 
-Ethereum addresses are the last 20 bytes of the Keccak-256 hash of the public key — a derivation that makes addresses compact and portable while remaining cryptographically tied to the key pair.
+Ethereum addresses are the last 20 bytes of the Keccak-256 hash of the public key: a derivation that makes addresses compact and portable while remaining cryptographically tied to the key pair.
 
 ## How the Bitcoin Blockchain Works
 
 A Bitcoin block contains three logical components:
 
-**The block header** — 80 bytes comprising: the protocol version, the hash of the previous block header, the Merkle root of transactions, a Unix timestamp, the current difficulty target, and the nonce. Miners iterate the nonce (and sometimes the timestamp or extra-nonce in the coinbase transaction) until the double-SHA-256 hash of the header falls below the difficulty target.
+**The block header**: 80 bytes comprising: the protocol version, the hash of the previous block header, the Merkle root of transactions, a Unix timestamp, the current difficulty target, and the nonce. Miners iterate the nonce (and sometimes the timestamp or extra-nonce in the coinbase transaction) until the double-SHA-256 hash of the header falls below the difficulty target.
 
-**The transaction list** — the ordered set of transactions included in the block. The coinbase transaction (the first) assigns the block reward and transaction fees to the miner's address.
+**The transaction list**: the ordered set of transactions included in the block. The coinbase transaction (the first) assigns the block reward and transaction fees to the miner's address.
 
-**The chain** — the linkage of headers. The cumulative proof-of-work in the chain (the sum of all work done to produce every block) determines which fork is the canonical chain. Nodes always follow the chain with the most cumulative work.
+**The chain**: the linkage of headers. The cumulative proof-of-work in the chain (the sum of all work done to produce every block) determines which fork is the canonical chain. Nodes always follow the chain with the most cumulative work.
 
 Block time is targeted at 10 minutes for Bitcoin. Difficulty adjusts every 2,016 blocks (approximately two weeks) to maintain that target as total network hash rate changes.
 
@@ -182,11 +182,11 @@ Block time is targeted at 10 minutes for Bitcoin. Difficulty adjusts every 2,016
 
 Ethereum generalised Bitcoin's transaction model from "transfer value" to "execute code." The key additions:
 
-**The Ethereum Virtual Machine (EVM).** A 256-bit word, stack-based virtual machine that executes deterministically on all full nodes. Every opcode has an explicit gas cost. Computation is bounded by the block gas limit, preventing infinite loops from halting the network. All nodes executing the same bytecode on the same state must produce the same output — this consensus on execution is what makes smart contracts trustless.
+**The Ethereum Virtual Machine (EVM).** A 256-bit word, stack-based virtual machine that executes deterministically on all full nodes. Every opcode has an explicit gas cost. Computation is bounded by the block gas limit, preventing infinite loops from halting the network. All nodes executing the same bytecode on the same state must produce the same output: this consensus on execution is what makes smart contracts trustless.
 
 **Accounts.** Ethereum has two account types: Externally Owned Accounts (EOAs) controlled by private keys, and Contract Accounts whose code is stored on-chain. A transaction sent to a contract address triggers the contract's bytecode execution.
 
-**State.** Ethereum's global state is a mapping of addresses to account states (nonce, balance, storage, code hash). The state root — a Merkle Patricia trie of all account states — is included in each block header, allowing efficient proof of any account's state at any block height.
+**State.** Ethereum's global state is a mapping of addresses to account states (nonce, balance, storage, code hash). The state root, a Merkle Patricia trie of all account states, is included in each block header, allowing efficient proof of any account's state at any block height.
 
 **Gas.** Users pay gas (in ETH) for every EVM operation. Gas serves two functions: it compensates miners/validators for computation, and it caps the resources any single transaction can consume, preventing denial-of-service attacks via expensive operations.
 
@@ -229,17 +229,17 @@ contract MyToken {
 }
 ```
 
-Key observations: `mapping(address => uint256)` is an EVM storage layout, not an in-memory data structure — reads and writes cost gas. `require` reverts the entire transaction on failure, returning unused gas. `event Transfer` emits a log that off-chain indexers use to track transfers without re-reading full state. The `constructor` runs once at deployment; subsequent calls go to the named functions.
+Key observations: `mapping(address => uint256)` is an EVM storage layout, not an in-memory data structure, reads and writes cost gas. `require` reverts the entire transaction on failure, returning unused gas. `event Transfer` emits a log that off-chain indexers use to track transfers without re-reading full state. The `constructor` runs once at deployment; subsequent calls go to the named functions.
 
-The ERC-20 standard formalised a common interface for fungible tokens — `transfer`, `transferFrom`, `approve`, `allowance`, `balanceOf`, `totalSupply` — allowing any ERC-20-compliant token to work with any ERC-20-aware exchange or wallet without custom integration.
+The ERC-20 standard formalised a common interface for fungible tokens (`transfer`, `transferFrom`, `approve`, `allowance`, `balanceOf`, `totalSupply`) allowing any ERC-20-compliant token to work with any ERC-20-aware exchange or wallet without custom integration.
 
 ## From Ledger to Financial Infrastructure
 
-The blockchain primitives described here — hash chains, Merkle trees, the EVM, and ERC-20 — became the foundation for a broader set of financial applications between 2018 and 2026:
+The blockchain primitives described here (hash chains, Merkle trees, the EVM, and ERC-20) became the foundation for a broader set of financial applications between 2018 and 2026:
 
 **Decentralised Finance (DeFi).** Lending protocols (Compound, Aave), automated market makers (Uniswap), and yield aggregators all run as EVM smart contracts. They replace the clearing, custody, and settlement functions of traditional financial intermediaries with self-executing code and on-chain liquidity pools.
 
-**Tokenised Assets.** Central banks and commercial banks are piloting tokenised deposits, tokenised bonds, and tokenised money market funds on permissioned variants of EVM-compatible chains. The underlying mechanics — hash-secured state transitions, atomic settlement, programmable transfer rules — are direct descendants of the 2014 Ethereum architecture.
+**Tokenised Assets.** Central banks and commercial banks are piloting tokenised deposits, tokenised bonds, and tokenised money market funds on permissioned variants of EVM-compatible chains. The underlying mechanics (hash-secured state transitions, atomic settlement, programmable transfer rules) are direct descendants of the 2014 Ethereum architecture.
 
 **Central Bank Digital Currencies.** The Bank of England's wholesale CBDC research, the ECB's digital euro programme, and Project Agorá all explore DLT architectures derived from or compatible with the foundational designs in Bitcoin and Ethereum. The consensus and hash-chain structures remain relevant even where the permissioning and governance model differs entirely from public blockchains.
 
@@ -249,7 +249,7 @@ The journey from the 2008 Bitcoin whitepaper to 2026 tokenised finance spans two
 
 **What is the difference between a blockchain and a distributed database?**
 
-A traditional distributed database replicates data across nodes for availability and performance, but trust is centralised — an administrator can modify records. A blockchain makes tampering computationally expensive through hash chaining and consensus: modifying any historical record requires redoing all subsequent proof-of-work or proof-of-stake, and convincing the network to accept the altered fork. The distinguishing property is tamper-evidence enforced by cryptography and incentive design rather than by access controls.
+A traditional distributed database replicates data across nodes for availability and performance, but trust is centralised: an administrator can modify records. A blockchain makes tampering computationally expensive through hash chaining and consensus: modifying any historical record requires redoing all subsequent proof-of-work or proof-of-stake, and convincing the network to accept the altered fork. The distinguishing property is tamper-evidence enforced by cryptography and incentive design rather than by access controls.
 
 **Why does Ethereum use Keccak-256 rather than SHA-256?**
 
@@ -261,7 +261,7 @@ Gas prevents two categories of attack. First, it prevents denial-of-service via 
 
 **How does proof-of-stake change the security model compared to proof-of-work?**
 
-In proof-of-work, security is provided by energy expenditure: attacking the chain requires controlling more than 50% of the network's hash rate, which means controlling more than 50% of its physical hardware and power. In proof-of-stake (used by Ethereum since the Merge in 2022), security is provided by economic stake: validators lock ETH as collateral, which is slashed if they sign conflicting blocks. A 51% attack requires acquiring and risking more than 50% of all staked ETH — a capital cost rather than a hardware and energy cost. The security model is different but mathematically comparable in economic terms under the assumption that rational validators prefer fee income to capital destruction.
+In proof-of-work, security is provided by energy expenditure: attacking the chain requires controlling more than 50% of the network's hash rate, which means controlling more than 50% of its physical hardware and power. In proof-of-stake (used by Ethereum since the Merge in 2022), security is provided by economic stake: validators lock ETH as collateral, which is slashed if they sign conflicting blocks. A 51% attack requires acquiring and risking more than 50% of all staked ETH: a capital cost rather than a hardware and energy cost. The security model is different but mathematically comparable in economic terms under the assumption that rational validators prefer fee income to capital destruction.
 
 ## References
 
@@ -278,7 +278,7 @@ In proof-of-work, security is provided by energy expenditure: attacking the chai
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2018-02-04-unveiling-a-new-cryptocurrency-and-offering-future-faster-payment-solution/index.html" class="related-media" aria-label="Unveiling a new Cryptocurrency and Faster Payment Solution" tabindex="-1"><img alt="Turned off laptop computer on top of brown wooden table" src="https://cloudcdn.pro/stocks/images/laureen-missaire-DBbuhMbAIsQ.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2018-02-04-unveiling-a-new-cryptocurrency-and-offering-future-faster-payment-solution/index.html">Unveiling a new Cryptocurrency and Faster Payment Solution</a></h3><p><time datetime="2018-02-04">2018-02-04</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2018-02-15-the-making-of-the-express-transaction-credits-platform/index.html" class="related-media" aria-label="The making of the Express Transaction Credits Platform" tabindex="-1"><img alt="Giant white pillars" src="https://cloudcdn.pro/stocks/images/tarik-haiga-3637943.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2018-02-15-the-making-of-the-express-transaction-credits-platform/index.html">The making of the Express Transaction Credits Platform</a></h3><p><time datetime="2018-02-15">2018-02-15</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf" class="related-media" aria-label="Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded" tabindex="-1"><img alt="BlackRock tokenised money market fund architecture diagram — BRSRV OnChain Shares and BSTBL ERC-20 share class with GENIUS Act reserve flows" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf">Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded</a></h3><p><time datetime="2026-05-15">2026-05-15</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf" class="related-media" aria-label="Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded" tabindex="-1"><img alt="BlackRock tokenised money market fund architecture diagram, BRSRV OnChain Shares and BSTBL ERC-20 share class with GENIUS Act reserve flows" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf">Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded</a></h3><p><time datetime="2026-05-15">2026-05-15</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ohun-èlò kọ́kọ́rọ́ cryptography tó ń tẹ̀lẹ̀ sínú omi tó jinlẹ̀ aláwọ̀ búlúù — àpẹẹrẹ kórè-báyìí-fọkàn-báyẹn ti àwọn iléèsé ìsanwó tí àwọn ìdìpọ̀ RSA àti ECC kò ní lè la kọ̀ǹpútà quantum tó bámu pẹ̀lú ìpinnu cryptography já"
+banner_alt: "Ohun-èlò kọ́kọ́rọ́ cryptography tó ń tẹ̀lẹ̀ sínú omi tó jinlẹ̀ aláwọ̀ búlúù: àpẹẹrẹ kórè-báyìí-fọkàn-báyẹn ti àwọn iléèsé ìsanwó tí àwọn ìdìpọ̀ RSA àti ECC kò ní lè la kọ̀ǹpútà quantum tó bámu pẹ̀lú ìpinnu cryptography já"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "cryptography lẹyin-quantum, ìsanwó PQC, ìyára crypto, kórè-báyìí-fọkàn-báyẹn, HNDL, ìlànà PQC NIST, ML-KEM, ML-DSA, FIPS 203, FIPS 204, ìṣíkiri ọ̀nà ìsanwó, ISO 20022 PQC, ìfìrọ́pò SWIFT MT, HSM, ìṣubú PKI, ìduróṣinṣin iṣẹ, Quantum Computing Cybersecurity Preparedness Act"
 language: "yo"
-excerpt: "Kórè-báyìí-fọkàn-báyẹn yí àwọn iléèsé ìsanwó tí TLS ń dáàbò bo lónìí padà sí àlọ́ ọ̀la. ML-KEM àti ML-DSA ńlá ní ìlọ́pò mẹ́wàá ju kọ́kọ́rọ́ RSA àti ECC tí ọ̀nà àkànṣe bá mu — ìbámu ń mú ìpínyà ìdìpọ̀, ìdúró, àti ìparun HSM jáde. Ìpinnu ìgbékalẹ̀ 2026 ni bóyá láti ṣàtúnṣe tàbí láti fìrọ́pò kí àkókò òfin tó pari."
+excerpt: "Kórè-báyìí-fọkàn-báyẹn yí àwọn iléèsé ìsanwó tí TLS ń dáàbò bo lónìí padà sí àlọ́ ọ̀la. ML-KEM àti ML-DSA ńlá ní ìlọ́pò mẹ́wàá ju kọ́kọ́rọ́ RSA àti ECC tí ọ̀nà àkànṣe bá mu: ìbámu ń mú ìpínyà ìdìpọ̀, ìdúró, àti ìparun HSM jáde. Ìpinnu ìgbékalẹ̀ 2026 ni bóyá láti ṣàtúnṣe tàbí láti fìrọ́pò kí àkókò òfin tó pari."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "yo_NG"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>Lókè-rẹpẹtẹ.</strong> Àwọn ìdìpọ̀ cryptography tí ó ń gbé ìsanwó SWIFT MT àti ISO 20022 ni a kọ́ fún RSA-2048 àti ECC. Àwọn algorithm lẹyin-quantum tí NIST gbé kalẹ̀ — ML-KEM (FIPS 203) àti ML-DSA (FIPS 204) — ń mú kọ́kọ́rọ́ ìgbangba àti àmì-iwé jáde tí ó tó ìlọ́pò ogún ní títóbi. Bí ìbámu àwọn iléèsé wọ̀nyẹn sí ọ̀nà àkànṣe ṣe ń mú ìpínyà ìdìpọ̀, ìparun HSM, àti ìdúró tí àwọn ẹgbẹ́ iṣẹ́ kò lè gba jáde. Kórè-báyìí-fọkàn-báyẹn ti yọ àyàn láti dúró kúrò. Àyàn ìgbékalẹ̀ tí ó dúró ní 2026 ni ìfìrọ́pò lórí ọ̀nà ìyára crypto, kì í ṣe ìṣàtúnṣe.</p>
+<p class="post-lead-tldr"><strong>Lókè-rẹpẹtẹ.</strong> Àwọn ìdìpọ̀ cryptography tí ó ń gbé ìsanwó SWIFT MT àti ISO 20022 ni a kọ́ fún RSA-2048 àti ECC. Àwọn algorithm lẹyin-quantum tí NIST gbé kalẹ̀, ML-KEM (FIPS 203) àti ML-DSA (FIPS 204), ń mú kọ́kọ́rọ́ ìgbangba àti àmì-iwé jáde tí ó tó ìlọ́pò ogún ní títóbi. Bí ìbámu àwọn iléèsé wọ̀nyẹn sí ọ̀nà àkànṣe ṣe ń mú ìpínyà ìdìpọ̀, ìparun HSM, àti ìdúró tí àwọn ẹgbẹ́ iṣẹ́ kò lè gba jáde. Kórè-báyìí-fọkàn-báyẹn ti yọ àyàn láti dúró kúrò. Àyàn ìgbékalẹ̀ tí ó dúró ní 2026 ni ìfìrọ́pò lórí ọ̀nà ìyára crypto, kì í ṣe ìṣàtúnṣe.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL jẹ́ àdánù 2026, kì í ṣe ewu 2035.</strong> Ìpalọ̀ ìsanwó tí ó ti dí lónìí yóò ṣí ọjọ́ tí kọ̀ǹpútà quantum tó bámu pẹ̀lú ìpinnu cryptography bá dé — àkókò òfin sì ti bẹ̀rẹ̀.</li>
+  <li><strong>HNDL jẹ́ àdánù 2026, kì í ṣe ewu 2035.</strong> Ìpalọ̀ ìsanwó tí ó ti dí lónìí yóò ṣí ọjọ́ tí kọ̀ǹpútà quantum tó bámu pẹ̀lú ìpinnu cryptography bá dé: àkókò òfin sì ti bẹ̀rẹ̀.</li>
   <li><strong>Ìṣòro títóbi ń pa ọ̀nà àkànṣe.</strong> Kọ́kọ́rọ́ ìgbangba ML-KEM-768 jẹ́ bytes 1,184; àmì-iwé ML-DSA-65 jẹ́ bytes 3,309. SWIFT MT àti ọ̀pọ̀lọpọ̀ àkànṣe ISO 20022 kò bá ìyẹn mu rí.</li>
-  <li><strong>Ìbámu kò ní pẹ́ ju oṣù díẹ̀ lọ.</strong> Yíyọ RSA kúrò nínú ọ̀nà tí ó ń lọ ń ra àkókò fún ètò ìfìrọ́pò — kì í ṣe ìfìrọ́pò pẹ̀lú.</li>
+  <li><strong>Ìbámu kò ní pẹ́ ju oṣù díẹ̀ lọ.</strong> Yíyọ RSA kúrò nínú ọ̀nà tí ó ń lọ ń ra àkókò fún ètò ìfìrọ́pò: kì í ṣe ìfìrọ́pò pẹ̀lú.</li>
   <li><strong>Ìyára crypto ni ohun-ìní ìgbékalẹ̀ tí ó dúró nìkan.</strong> Àyàn algorithm gbọ́dọ̀ jẹ́ àyíká ìsètò, kì í ṣe ìgbàgbọ́ tí ó gbé ẹrù.</li>
-  <li><strong>Ìṣubú PKI ni ọ̀nà ìkùnà ètò.</strong> Bí algorithm àmì-iwé ọ̀gá ìjẹ́rìí (CA) bá ṣubú, gbogbo ìjẹ́rìí tí ó wà ní abẹ́ rẹ̀ kò ní jẹ́ ẹ̀rí mọ́ — ìyẹn ni ewu ìṣètò tí báńkì gbọ́dọ̀ ṣàkóso.</li>
+  <li><strong>Ìṣubú PKI ni ọ̀nà ìkùnà ètò.</strong> Bí algorithm àmì-iwé ọ̀gá ìjẹ́rìí (CA) bá ṣubú, gbogbo ìjẹ́rìí tí ó wà ní abẹ́ rẹ̀ kò ní jẹ́ ẹ̀rí mọ́: ìyẹn ni ewu ìṣètò tí báńkì gbọ́dọ̀ ṣàkóso.</li>
 </ul>
 <p class="post-lead-related"><strong>Àkàwé Ìtọ́kasí:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Ìpadàbẹ̀rẹ̀ Cryptography Quantum ní 2026: Ìlànà PQC, Ìdánilójú QKD, àti Iṣẹ́ Ìṣíkiri Tí Báńkì Kò Lè Pẹ́</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Dídáàbò Bo Ìwé-ìkàwé: Ìtọ́nisọ́nà Ìpele-Ìgbìmọ̀ fún Ìṣíkiri Lẹyin-Quantum nínú Ìnáwó Ilé-iṣẹ́</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">Ìgbékalẹ̀ Ìpẹ̀pẹ̀ Sánmọ̀ Tí Ó Dára Jùlọ ní 2026: Àwòrán AI-abínibí, Sánmọ̀-Ọ̀pọ̀, Tí Ó Mọ Quantum fún Iṣẹ́ Ìnáwó</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Àwọn ohun cryptography tí ó ń jẹ́rìí gbogbo ìsanwó ńlá tí ó wà nínú iṣẹ́ lónìí — RSA, ECDSA, ECDH — ní ọjọ́ ìparí. [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") ti orílẹ̀-èdè Amẹ́ríkà fi ọjọ́ ìparí yẹn sínú òfin rírà ìjọba ní ìparí 2022. [Iwé Iṣẹ́ BIS Nọ. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") fi ọjọ́ ìparí kan náà sínú èrò àbójútó fún báńkì àárín. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") àti [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") tẹ àwọn ohun ìfìrọ́pò jáde ní Òṣù Kẹjọ 2024.
+Àwọn ohun cryptography tí ó ń jẹ́rìí gbogbo ìsanwó ńlá tí ó wà nínú iṣẹ́ lónìí (RSA, ECDSA, ECDH) ní ọjọ́ ìparí. [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") ti orílẹ̀-èdè Amẹ́ríkà fi ọjọ́ ìparí yẹn sínú òfin rírà ìjọba ní ìparí 2022. [Iwé Iṣẹ́ BIS Nọ. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") fi ọjọ́ ìparí kan náà sínú èrò àbójútó fún báńkì àárín. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") àti [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") tẹ àwọn ohun ìfìrọ́pò jáde ní Òṣù Kẹjọ 2024.
 
 Ìgbékalẹ̀ ìsanwó kò tíì gba ohun tí ìyẹn túmọ̀ sí.
 
@@ -123,9 +123,9 @@ site_software: "Static Site Generator, Rust"
 
 ## Kórè Báyìí, Ṣí Báyẹn: Àwòṣe Ìhalẹ̀ Tí Ó Yọ Àyàn Láti Dúró Kúrò
 
-HNDL yí àkókò cryptography pápá sódì padà. Ìṣàyẹ̀wò ewu lóòótọ́ ń béèrè ìgbà tí ìhalẹ̀ yóò hàn. HNDL ń béèrè ìgbà tí ìpalọ̀ tí a dí lónìí yóò wúlò fún ọ̀tá. Fún àwọn iléèsé ìsanwó — ìdánimọ̀ olùgbà, nọ́mbà àkáǹtì, ìsọfúnni ìfowópamọ́ alábàápín, iléèsé yíyẹ̀ àtìmọ́lé, àti ìtọ́nisọ́nà ìpinnu nínú-báńkì — fèrèsé ìfọwọ́sí jẹ́ ọdún sí ẹ̀wádún. Ọ̀pọ̀ ìpalọ̀ wọ̀nyẹn ni a ń kọ síbi kan ní báyìí.
+HNDL yí àkókò cryptography pápá sódì padà. Ìṣàyẹ̀wò ewu lóòótọ́ ń béèrè ìgbà tí ìhalẹ̀ yóò hàn. HNDL ń béèrè ìgbà tí ìpalọ̀ tí a dí lónìí yóò wúlò fún ọ̀tá. Fún àwọn iléèsé ìsanwó (ìdánimọ̀ olùgbà, nọ́mbà àkáǹtì, ìsọfúnni ìfowópamọ́ alábàápín, iléèsé yíyẹ̀ àtìmọ́lé, àti ìtọ́nisọ́nà ìpinnu nínú-báńkì) fèrèsé ìfọwọ́sí jẹ́ ọdún sí ẹ̀wádún. Ọ̀pọ̀ ìpalọ̀ wọ̀nyẹn ni a ń kọ síbi kan ní báyìí.
 
-[Àkókò CNSA 2.0 ti NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") fún ètò ààbò orílẹ̀-èdè títí di 2035 láti parí ìṣíkiri. Àwọn alábòójútó ìnáwó ń lọ pẹ̀lú àkókò tí ó yára síi — [àwọn ìfojúsọ́nà PRA lórí ìduróṣinṣin iṣẹ ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") ka ìyára crypto sí ewu àdájọpọ̀ ẹgbẹ́-kẹta. Ìfojúsọ́nà ní 2026 ni pé àwọn ọ̀nà ìsanwó pàtàkì gbọ́dọ̀ tẹ ètò ìṣíkiri PQC wọn jáde nínú ìjẹ́rìí-ara wọn lórí ìduróṣinṣin.
+[Àkókò CNSA 2.0 ti NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") fún ètò ààbò orílẹ̀-èdè títí di 2035 láti parí ìṣíkiri. Àwọn alábòójútó ìnáwó ń lọ pẹ̀lú àkókò tí ó yára síi: [àwọn ìfojúsọ́nà PRA lórí ìduróṣinṣin iṣẹ ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") ka ìyára crypto sí ewu àdájọpọ̀ ẹgbẹ́-kẹta. Ìfojúsọ́nà ní 2026 ni pé àwọn ọ̀nà ìsanwó pàtàkì gbọ́dọ̀ tẹ ètò ìṣíkiri PQC wọn jáde nínú ìjẹ́rìí-ara wọn lórí ìduróṣinṣin.
 
 Ọ̀tá HNDL kò nílò CRQC lónìí. Ohun tí ọ̀tá nílò ni:
 
@@ -154,7 +154,7 @@ Nítorí náà, àríyànjiyàn ìṣíkiri kì í ṣe pé "àwọn kọ̀ǹpú
 - **Agbára HSM.** Fífi àmì-iwé sí pẹ̀lú ML-DSA lórí ọkọ̀ HSM tí a fi sílẹ̀ jẹ́ ìlọ́pò 3–10 lọ́ra ju ECDSA fún iṣẹ́ kọ̀ọ̀kan, lórí ohun-èlò tí ètò kọ́kọ́rọ́-fún-ìṣẹ́jú-aaya rẹ̀ ti gbóná ní àkókò ìparí ọjọ́.
 - **Wíwúwo ẹ̀wọ̀n ìjẹ́rìí.** Ìpèsè CA ìpele mẹ́rin tí a tún tẹ pẹ̀lú àmì-iwé ML-DSA ń dàgbà láti bí 6 KB sí bí 60 KB. Gbogbo ìfọwọ́wọ́ TLS sí ọ̀nà náà yóò san ìyẹn.
 
-Ọ̀nà ìbámu ni láti yan àwọn ìdènà wọ̀nyí lọ́kọ̀ọ̀kan — ìpamọ́ tí ó tóbi níhìn-ín, HSM yíyára níbẹ̀, ìfaradà ìpínyà nínú àwọn middlebox. Ìyẹn jẹ́ afárá oṣù mẹ́fà tí ó dúró. Kì í ṣe ìgbékalẹ̀.
+Ọ̀nà ìbámu ni láti yan àwọn ìdènà wọ̀nyí lọ́kọ̀ọ̀kan: ìpamọ́ tí ó tóbi níhìn-ín, HSM yíyára níbẹ̀, ìfaradà ìpínyà nínú àwọn middlebox. Ìyẹn jẹ́ afárá oṣù mẹ́fà tí ó dúró. Kì í ṣe ìgbékalẹ̀.
 
 ## Ìbámu Lòdì sí Ìfìrọ́pò: Ìpinnu Tí Ó Sọ Ètò Náà
 
@@ -167,7 +167,7 @@ Nítorí náà, àríyànjiyàn ìṣíkiri kì í ṣe pé "àwọn kọ̀ǹpú
 - Ìpamọ́ MT tí ó tóbi àti ìlànà MTU tí ó le lórí VPN ìsanwó.
 - Ìtúnse firmware HSM níbi tí àwọn olùtà bá fọwọ́ sí ohun PQC; ìfìrọ́pò HSM kíkún níbi tí wọn kò bá fọwọ́ sí.
 
-Iṣẹ́ yẹn ṣeé ṣe. Kì í yanjú ìṣòro tí ó wà ní abẹ́, èyí tí ó jẹ́ pé SWIFT MT àti ọ̀pọ̀ àkànṣe ISO 20022 ń kọ ìdìpọ̀ cryptography sínú fọ́mù iléèsé tí ó múra algorithm. Ìyípadà algorithm tí ó tẹ̀le — bẹ́ẹ̀ ni yóò sì wà, nígbà tí ML-KEM bá fi àìlera hàn tàbí tí ìlànà tuntun bá rọ́pò rẹ̀ — yóò ṣiṣẹ́ ìṣíkiri kan náà lórí ọ̀nà kan náà.
+Iṣẹ́ yẹn ṣeé ṣe. Kì í yanjú ìṣòro tí ó wà ní abẹ́, èyí tí ó jẹ́ pé SWIFT MT àti ọ̀pọ̀ àkànṣe ISO 20022 ń kọ ìdìpọ̀ cryptography sínú fọ́mù iléèsé tí ó múra algorithm. Ìyípadà algorithm tí ó tẹ̀le (bẹ́ẹ̀ ni yóò sì wà, nígbà tí ML-KEM bá fi àìlera hàn tàbí tí ìlànà tuntun bá rọ́pò rẹ̀) yóò ṣiṣẹ́ ìṣíkiri kan náà lórí ọ̀nà kan náà.
 
 Ìfìrọ́pò túmọ̀ sí gbígba pé ipele cryptography kì í ṣe ohun-ìní fọ́mù iléèsé. Ó jẹ́ ohun-ìní iṣẹ́ ìdìpọ̀ tí a lè yà tí fọ́mù iléèsé ń pè. Ní kókó:
 
@@ -198,7 +198,7 @@ Iṣẹ́ yẹn ṣeé ṣe. Kì í yanjú ìṣòro tí ó wà ní abẹ́, èy
 
 ### Báńkì Àgbáyé
 
-Báńkì àgbáyé ń ṣiṣẹ́ pẹ̀lú ọkọ̀ HSM tí ó tóbi jùlọ, ẹ̀wọ̀n ìjẹ́rìí tí ó gùn jùlọ, àti àwọn ọ̀nà nẹ́tíwọ́kì tí ó péré jùlọ láàrín àwọn alábàákẹ́gbẹ́. Ewu pàtàkì kì í ṣe àyàn algorithm — ó jẹ́ owó ìṣàkóso láti yí àwọn algorithm padà kọjá ọgọ́rọ̀ọ̀rún iṣẹ́ inú-ilé àti ọ̀pọ̀ àwọn alábàákẹ́gbẹ́ òde ní àkókò kan náà.
+Báńkì àgbáyé ń ṣiṣẹ́ pẹ̀lú ọkọ̀ HSM tí ó tóbi jùlọ, ẹ̀wọ̀n ìjẹ́rìí tí ó gùn jùlọ, àti àwọn ọ̀nà nẹ́tíwọ́kì tí ó péré jùlọ láàrín àwọn alábàákẹ́gbẹ́. Ewu pàtàkì kì í ṣe àyàn algorithm: ó jẹ́ owó ìṣàkóso láti yí àwọn algorithm padà kọjá ọgọ́rọ̀ọ̀rún iṣẹ́ inú-ilé àti ọ̀pọ̀ àwọn alábàákẹ́gbẹ́ òde ní àkókò kan náà.
 
 Ìtọ́nisọ́nà ni láti ná CA tí ó ní agbára PQC, àlà ìgbé tí ó ní ìyára crypto, àti iṣẹ́ ìfàmìsí tí algorithm rẹ̀ jẹ́ àyàn-àyíká gẹ́gẹ́ bí iṣẹ́ 2026, kí a tó ṣe ìbámu sí ọ̀nà kankan. Ìbámu yóò di ìyípadà iṣẹ́ àdéédéé nínú ìlànà tí a mọ̀. Láìsí ìlànà, gbogbo ìbámu ọ̀nà yóò tún àwọn ìpinnu ìgbékalẹ̀ kan náà ṣe.
 
@@ -206,17 +206,17 @@ Báńkì àgbáyé ń ṣiṣẹ́ pẹ̀lú ọkọ̀ HSM tí ó tóbi jùlọ,
 
 Báńkì agbègbè ní ipele algorithm tí ó kéré ṣùgbọ́n àwọn ọmọ ẹgbẹ́ olùmọ̀ tí ó kéré ní ìbáṣepọ̀. Ewu pàtàkì ni ìmúra báńkì sí olùtà HSM lórí àwọn algorithm tí olùtà kò ti fọwọ́ sí láti fọwọ́ sí.
 
-Ìtọ́nisọ́nà ni láti kọ àtìlẹ́yìn PQC — pàtó ML-KEM àti ML-DSA, pẹ̀lú ọ̀nà ìtúnse firmware tí a dán wò — sínú àdéhùn HSM kọ̀ọ̀kan láti 2026 síwájú. Báńkì láìsí ìpinnu yẹn ń gba ìfìrọ́pò ohun-èlò tí ó dandan lórí àkókò olùtà, kì í ṣe ti ara wọn.
+Ìtọ́nisọ́nà ni láti kọ àtìlẹ́yìn PQC (pàtó ML-KEM àti ML-DSA, pẹ̀lú ọ̀nà ìtúnse firmware tí a dán wò) sínú àdéhùn HSM kọ̀ọ̀kan láti 2026 síwájú. Báńkì láìsí ìpinnu yẹn ń gba ìfìrọ́pò ohun-èlò tí ó dandan lórí àkókò olùtà, kì í ṣe ti ara wọn.
 
 ### Fintech àti PSP
 
 Àwọn olùpèsè iṣẹ́ ìsanwó àti fintech sábà máa ń jókòó láàrín alábàákẹ́gbẹ́ báńkì àti ètò oníṣòwò tàbí lílo-tó-gbẹ̀yìn. Ewu cryptography wọn ni àlà API lẹ́gbẹ̀ẹ́ méjèèjì.
 
-Ìtọ́nisọ́nà ni láti tẹ àlà TLS àdàpọ̀ jáde — kíláàsíkì pẹ̀lú ML-KEM — lẹ́gbẹ̀ẹ́ tí ó dojú kọ báńkì gẹ́gẹ́ bí àdéédéé nínú ìjíròrò ìṣòwò 2026. Fintech tí ó dé pẹ̀lú àjọṣepọ̀ PQC tí a ti fihàn tẹ́lẹ̀ yóò ṣẹ́gun ìṣèjọpọ̀ àyípoke lórí fintech tí kò tíì bẹ̀rẹ̀.
+Ìtọ́nisọ́nà ni láti tẹ àlà TLS àdàpọ̀ jáde, kíláàsíkì pẹ̀lú ML-KEM, lẹ́gbẹ̀ẹ́ tí ó dojú kọ báńkì gẹ́gẹ́ bí àdéédéé nínú ìjíròrò ìṣòwò 2026. Fintech tí ó dé pẹ̀lú àjọṣepọ̀ PQC tí a ti fihàn tẹ́lẹ̀ yóò ṣẹ́gun ìṣèjọpọ̀ àyípoke lórí fintech tí kò tíì bẹ̀rẹ̀.
 
 ### Olùṣe Owó Ile-iṣẹ́
 
-Olùṣe owó kì í ṣiṣẹ́ ìgbékalẹ̀ cryptography pẹ̀lú ọwọ́. Wọ́n ń lò ó — gbogbo API báńkì, gbogbo ìfàṣẹ́ faili ààbò, gbogbo ìjẹ́rìí àmì-iwé dá lórí PKI báńkì.
+Olùṣe owó kì í ṣiṣẹ́ ìgbékalẹ̀ cryptography pẹ̀lú ọwọ́. Wọ́n ń lò ó: gbogbo API báńkì, gbogbo ìfàṣẹ́ faili ààbò, gbogbo ìjẹ́rìí àmì-iwé dá lórí PKI báńkì.
 
 Ìtọ́nisọ́nà ni láti fi ìbéèrè mẹ́ta kún RFP báńkì kọ̀ọ̀kan ní 2026: àwọn algorithm PQC wo ni báńkì ń lò lónìí nínú TLS tí ó dojú kọ alábàápín, kí ni ètò báńkì fún àwọn ìjẹ́rìí ìsanwó tí ML-DSA fi àmì-iwé sí, àti bí báńkì ṣe gbèrò láti dáàbò bo agbára ìjẹ́rìí ti àwọn àkọsílẹ̀ àmì-iwé ìtàn nígbà tí RSA bá di àìlò. Báńkì tí kò lè dáhùn ìbéèrè wọ̀nyẹn ń fi nǹkan kan hàn nípa ìmúratán ìmọ̀ ẹ̀rọ wọn.
 
@@ -250,17 +250,17 @@ Báńkì tí ó dúró ń gba fèrèsé ìṣíkiri tí ọ̀nà tẹ̀ jáde, �
 
 **Kí ni ohun kan tí ó ní agbára jùlọ tí a gbọ́dọ̀ ná kọ́kọ́?**
 
-Ọ̀gá ìjẹ́rìí abẹ́-iṣẹ́ tí ó ní agbára PQC, tí a so pọ̀ mọ́ PKI tí ó wà, tí ó lè tẹ àwọn ìjẹ́rìí algorithm méjì (RSA pẹ̀lú ML-DSA) jáde láìsí dídì ìgbẹ́kẹ̀lé iṣẹ́. Ìyẹn ń fi ohun yíyíká kalẹ̀. Gbogbo nǹkan míràn — àwọn ìtúnse ìgbé, ètò ìpín HSM, àwọn ìyípadà ìdìpọ̀-iléèsé — ni a lè ṣètò ní àyíká rẹ̀.
+Ọ̀gá ìjẹ́rìí abẹ́-iṣẹ́ tí ó ní agbára PQC, tí a so pọ̀ mọ́ PKI tí ó wà, tí ó lè tẹ àwọn ìjẹ́rìí algorithm méjì (RSA pẹ̀lú ML-DSA) jáde láìsí dídì ìgbẹ́kẹ̀lé iṣẹ́. Ìyẹn ń fi ohun yíyíká kalẹ̀. Gbogbo nǹkan míràn (àwọn ìtúnse ìgbé, ètò ìpín HSM, àwọn ìyípadà ìdìpọ̀-iléèsé) ni a lè ṣètò ní àyíká rẹ̀.
 
 ## Ìtọ́kasí
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Nípa òǹkọ̀wé"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Onímọ̀ ẹ̀rọ bánkì àgbà tí ó ń kọ nípa AI tí a lo, ìṣíkiri ISO 20022, cryptography lẹyin-quantum fún iṣẹ́ ìnáwó, àti ìyípadà ìgbékalẹ̀ ti àwọn ìsanwó ti olówó-ńlá.</span><span class="author-credentials">Ọdún 20+ kọjá HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Profaìlì kíkún</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ Báńkì tí ó dúró ń gba fèrèsé ìṣíkiri tí ọ̀nà tẹ̀ jáde, �
 <h2 id="related-heading" class="related-heading">Àkàwé Ìtọ́kasí</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer" tabindex="-1"><img alt="Àwòrán ìṣíkiri cryptography ààbò-quantum fún 2026 tó fihan ìlànà PQC NIST, iṣẹ́ ìlànà àdàpọ̀, ìdánilójú QKD, ìyára crypto, àti àwọn ìpele ewu ìsọfúnni báńkì" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" tabindex="-1"><img alt="Àwòrán ọ̀nà ìṣíkiri cryptography lẹyin-quantum — ìgbékalẹ̀ báńkì ile-iṣẹ́ tí ń ṣíkiri láti RSA sí ML-KEM àti ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Àwòrán ìgbékalẹ̀ sánmọ̀ ìpèlé mẹ́fà fún 2026 — AI-abínibí, sánmọ̀-ọ̀pọ̀, láìsí olùṣe, etí, DevSecOps, àti àpèrè tí ó dúró" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" tabindex="-1"><img alt="Àwòrán ọ̀nà ìṣíkiri cryptography lẹyin-quantum, ìgbékalẹ̀ báńkì ile-iṣẹ́ tí ń ṣíkiri láti RSA sí ML-KEM àti ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Àwòrán ìgbékalẹ̀ sánmọ̀ ìpèlé mẹ́fà fún 2026, AI-abínibí, sánmọ̀-ọ̀pọ̀, láìsí olùṣe, etí, DevSecOps, àti àpèrè tí ó dúró" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

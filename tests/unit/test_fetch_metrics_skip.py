@@ -3,7 +3,7 @@
 
 """``fetch_metrics`` must be able to leave the committed snapshot alone.
 
-Every figure in _data/proof/metrics.json is fetched live — the GitHub
+Every figure in _data/proof/metrics.json is fetched live: the GitHub
 profile's profile.json and the GitHub API. The reproducible-build CI job builds twice and
 requires byte-identical output, so any counter moving between the two
 builds broke it: github_stars and github_forks render in `plain` format,
@@ -71,7 +71,7 @@ def test_skip_is_reported_when_there_is_no_snapshot(tmp_path, monkeypatch, capsy
 
 
 def test_unset_flag_still_fetches(snapshot, monkeypatch):
-    """The default path must be untouched — the flag is opt-in only."""
+    """The default path must be untouched: the flag is opt-in only."""
     monkeypatch.delenv(fetch_metrics.SKIP_ENV, raising=False)
     called: list[str] = []
     monkeypatch.setattr(fetch_metrics, "_profile_numbers", lambda: called.append("profile"))

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Rajistar gani na sauyin biyan kuɗi na wholesale a 2026 — ƙaurawar saƙo tana ba da damar zuwa settlement mai shiryarwa a kan ISO 20022, tokenised deposits, layukan ainihin-lokaci, da atomicity na cross-border."
+banner_alt: "Rajistar gani na sauyin biyan kuɗi na wholesale a 2026: ƙaurawar saƙo tana ba da damar zuwa settlement mai shiryarwa a kan ISO 20022, tokenised deposits, layukan ainihin-lokaci, da atomicity na cross-border."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 6, 2026"
 description: "Index na 2026 don shirin biyan kuɗi na wholesale, yana auna ingancin bayanan ISO 20022, tokenised deposits, layukan ainihin-lokaci, settlement na cross-border, da ingantaccen ruwa."
-excerpt: "Tsarin index don auna shirin biyan kuɗi na wholesale a 2026: bin doka na structured-address na ISO 20022 kafin matakin Nuwamba 2026 na SWIFT, settlement na tokenised-deposit, atomicity na cross-border na BIS Project Agorá, jagoranci na layukan ainihin-lokaci, da ingancin ruwa. Kashi huɗu — cikar bayanan da aka tsara, mafi kyawun jagorancin layi, jinkirin settlement-finality, da rufin Agorá-corridor — suna mai da matsayin aikin biyan kuɗi shaida da ke shirye don kulawa."
+excerpt: "Tsarin index don auna shirin biyan kuɗi na wholesale a 2026: bin doka na structured-address na ISO 20022 kafin matakin Nuwamba 2026 na SWIFT, settlement na tokenised-deposit, atomicity na cross-border na BIS Project Agorá, jagoranci na layukan ainihin-lokaci, da ingancin ruwa. Kashi huɗu (cikar bayanan da aka tsara, mafi kyawun jagorancin layi, jinkirin settlement-finality, da rufin Agorá-corridor) suna mai da matsayin aikin biyan kuɗi shaida da ke shirye don kulawa."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>Taƙaice.</strong> Biyan kuɗi na wholesale a 2026 yana zaune a mahaɗar sauye-sauyen tsari guda biyu: ISO 20022 yana tilasta bayanan biyan kuɗi da aka tsara cikin tsarin aiki, da tokenised deposits + BIS Project Agorá suna motsa settlement na cross-border zuwa layukan atomic, masu shiryarwa, na koyaushe. Tambayar 2026 ga banki ba ta sake zama "shin mun ƙaura saƙonnin ba" amma "shin aikin biyan kuɗinmu mai aunawa, mai jagoranci, da mai kulawa" — kuma index ɗin yana raba wannan zuwa kashi huɗu na ainihi: cikar bayanan da aka tsara, mafi kyawun jagorancin layi, jinkirin settlement-finality, da rufin Agorá-corridor.</p>
+<p class="post-lead-tldr"><strong>Taƙaice.</strong> Biyan kuɗi na wholesale a 2026 yana zaune a mahaɗar sauye-sauyen tsari guda biyu: ISO 20022 yana tilasta bayanan biyan kuɗi da aka tsara cikin tsarin aiki, da tokenised deposits + BIS Project Agorá suna motsa settlement na cross-border zuwa layukan atomic, masu shiryarwa, na koyaushe. Tambayar 2026 ga banki ba ta sake zama "shin mun ƙaura saƙonnin ba" amma "shin aikin biyan kuɗinmu mai aunawa, mai jagoranci, da mai kulawa": kuma index ɗin yana raba wannan zuwa kashi huɗu na ainihi: cikar bayanan da aka tsara, mafi kyawun jagorancin layi, jinkirin settlement-finality, da rufin Agorá-corridor.</p>
 <p class="post-lead-heading"><strong>Mahimman ma'auni</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Nuwamba 2026 wa'adi ne mai tsanani, ba shawara ba.</strong> SWIFT yana cire tallafin unstructured-address a SR 2026; biyan kuɗi ba tare da gari da ƙasa a filayen da aka ƙaddara ba zai daina share. Farashin gyara, ƙimar ƙi, da iyawar aiki duk suna motsi daga "ma'auni" zuwa "matsayin da mai kulawa zai iya gani".</li>
   <li><strong>Tokenised deposits sun fi stablecoins ga wholesale da aka tsara.</strong> Suna kiyaye dangantakar banki-mai-ajiya da kuma kadarar settlement ta babban banki yayin da suke fallasa shiryarwa. Stablecoins suna riƙe matsayi a gefen; tokenised deposits suna sa ginshiƙin tsakiya.</li>
   <li><strong>BIS Project Agorá shine ma'aunin corridor.</strong> Idan samfurin cross-border na banki ba zai iya gudana a cikin corridor ɗin Agorá kafin 2027 ba, yana fafatawa a kan layi wanda sauran kasuwa ke ficewa daga ciki.</li>
-  <li><strong>Jagoranci na layukan ainihin-lokaci shine tsarin aiki.</strong> Shawarar multi-rail ta 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) ba "wane layi" ba ce — ita ce rajistar manufofin, bayanin ruwa, da injin jagoranci wanda ke zaɓen layi a kowane biyan kuɗi.</li>
-  <li><strong>Auna ko a auna ku.</strong> Kashi huɗu — cikar bayanan da aka tsara, mafi kyawun jagorancin layi, jinkirin settlement-finality, rufin Agorá-corridor — suna mai da matsayin biyan kuɗi shaida da ke shirye don kulawa kafin tagar binciken 2026/27.</li>
+  <li><strong>Jagoranci na layukan ainihin-lokaci shine tsarin aiki.</strong> Shawarar multi-rail ta 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) ba "wane layi" ba ce: ita ce rajistar manufofin, bayanin ruwa, da injin jagoranci wanda ke zaɓen layi a kowane biyan kuɗi.</li>
+  <li><strong>Auna ko a auna ku.</strong> Kashi huɗu (cikar bayanan da aka tsara, mafi kyawun jagorancin layi, jinkirin settlement-finality, rufin Agorá-corridor) suna mai da matsayin biyan kuɗi shaida da ke shirye don kulawa kafin tagar binciken 2026/27.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ Saitin alamomin 2026 ba shirin bincike ba ne. Lissafin isar da kaya ne wanda Chi
 
 | Alama | Tushen G20 / SWIFT / BIS | Aiwatar da Dandamali na Fasaha |
 |---|---|---|
-| **65% na saƙonnin biyan kuɗi har yanzu suna ɗauke da unstructured addresses** | [SWIFT SR 2026 — matakin structured-address, Nuwamba 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Tabbatar da schema a payment middleware kafin saƙon ya kai ga adapter na SWIFTNet; warware adireshi ta atomatik a ingress na corporate-channel + correspondent-bank. |
+| **65% na saƙonnin biyan kuɗi har yanzu suna ɗauke da unstructured addresses** | [SWIFT SR 2026: matakin structured-address, Nuwamba 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Tabbatar da schema a payment middleware kafin saƙon ya kai ga adapter na SWIFTNet; warware adireshi ta atomatik a ingress na corporate-channel + correspondent-bank. |
 | **Manufar FSB G20: 75% na biyan kuɗi na cross-border an kammala su a cikin awa 1 nan da 2027** | [Tsarin biyan kuɗi na cross-border na FSB, lokacin aiwatarwa na 2026 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Gateways na canza FX a ainihin-lokaci tare da windows na ruwa da aka amince da su; T+0 confirmation hooks zuwa portal ɗin abokin ciniki; injin jagoranci na layi wanda ke cire kowane corridor wanda ba zai iya cika ambulan na awa 1 ba. |
 | **Manufar FSB G20: matsakaicin farashin ma'amalar cross-border ƙasa da 1%, na retail ƙasa da 3%** | [Manufofin masu yawa na FSB G20 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Telemetry na danganta farashi a kowane corridor (FX spread, correspondent fee, lifting cost); rajistar manufofin gefen riba wanda ke fitar da farashi mara bin doka kafin quote. |
 | **BIS Project Agorá ya shiga matakin prototype a fadin manyan bankuna bakwai + bankunan kasuwanci 41** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Ƙayyadaddun haɗin unified-ledger: node na ledger ɗin tokenised-deposit + plane na settlement na wholesale-CBDC + KYC/AML hooks; on-chain liquidity pools da aka girmama zuwa rabon corridor na banki. |
-| **Tsarin "digital money" na Deutsche Bank ya bayyana a gine-ginen abokin ciniki** | [Deutsche Bank — Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | API na settlement wanda ba ya damuwa da wallet wanda ke abstract zaɓin stablecoin / tokenised-deposit / CBDC a kowane biyan kuɗi; sharuɗɗa masu shiryarwa ana tantance su a kan rajistar manufofin banki, ba na abokin ciniki ba. |
+| **Tsarin "digital money" na Deutsche Bank ya bayyana a gine-ginen abokin ciniki** | [Deutsche Bank: Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | API na settlement wanda ba ya damuwa da wallet wanda ke abstract zaɓin stablecoin / tokenised-deposit / CBDC a kowane biyan kuɗi; sharuɗɗa masu shiryarwa ana tantance su a kan rajistar manufofin banki, ba na abokin ciniki ba. |
 
 ## Mahallin Sauyin Bayanan Biyan Kuɗi
 
 ISO 20022 ya motsa daga aikin tsarin saƙo zuwa tsarin aiki na ingancin bayanai. Idan bayanan beneficiary, debtor, creditor, agent, gari, ƙasa, manufa, da party suna da rauni, banki zai fuskanci ƙin, gyara, gogayya na sanctions, takaicin abokin ciniki, da raunin nazari.
 
-**SR 2026 ya mai da wannan kwangila mai tsanani, ba shawara ba.** SWIFT Standards Release 2026 (Nuwamba 2026) yana tilasta ƙa'idar structured-address a network layer — saƙonnin da `<PstlAdr>` element ɗinsu ba ya ɗauke da `<TwnNm>` da `<Ctry>` za a ƙi su a karɓa ta hanyar SWIFTNet validation stack, ba a alamta su don gyara ba. Layin gyara ya daina zama layin farashin back-office kuma ya zama lamarin gazawar settlement tare da jinkiri da abokin ciniki zai gani. Ƙungiyoyin aiki da ke ɗauke SR 2026 a matsayin "shawara mai tsauri" suna aiki daga runbook na kuskure.
+**SR 2026 ya mai da wannan kwangila mai tsanani, ba shawara ba.** SWIFT Standards Release 2026 (Nuwamba 2026) yana tilasta ƙa'idar structured-address a network layer: saƙonnin da `<PstlAdr>` element ɗinsu ba ya ɗauke da `<TwnNm>` da `<Ctry>` za a ƙi su a karɓa ta hanyar SWIFTNet validation stack, ba a alamta su don gyara ba. Layin gyara ya daina zama layin farashin back-office kuma ya zama lamarin gazawar settlement tare da jinkiri da abokin ciniki zai gani. Ƙungiyoyin aiki da ke ɗauke SR 2026 a matsayin "shawara mai tsauri" suna aiki daga runbook na kuskure.
 
 ### Bin Doka na Bayanan Biyan Kuɗi da Aka Tsara a Ƙarƙashin ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: PvP settlement complete
 ```
 
-Settlement ɗin atomic ne ta gine-gine: ƙafafu biyu suna commit ko duka biyu suna roll back. Finality na settlement a ƙafar wholesale-CBDC yana sa canja wurin tokenised-deposit na bankin kasuwanci ya yi tasiri ba tare da haɗarin correspondent ba. Unified ledger shine plane na haɗin gwiwa, ba tsarin biyan kuɗi a kansa ba — babban banki har yanzu yana fitar da kadarar settlement kuma bankin kasuwanci har yanzu yana yin littafin deposit liability.
+Settlement ɗin atomic ne ta gine-gine: ƙafafu biyu suna commit ko duka biyu suna roll back. Finality na settlement a ƙafar wholesale-CBDC yana sa canja wurin tokenised-deposit na bankin kasuwanci ya yi tasiri ba tare da haɗarin correspondent ba. Unified ledger shine plane na haɗin gwiwa, ba tsarin biyan kuɗi a kansa ba: babban banki har yanzu yana fitar da kadarar settlement kuma bankin kasuwanci har yanzu yana yin littafin deposit liability.
 
 ## Sabon Samfurin Biyan Kuɗi na Wholesale
 

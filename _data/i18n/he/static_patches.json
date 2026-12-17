@@ -1,5 +1,5 @@
 {
-  "_comment": "DRAFT static-page chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "_comment": "DRAFT static-page chrome patches: DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">בינה מלאכותית יוצרת, מודלי שפה גדולים רב-מודליים, קול ומודלי דיבור — וכיצד הם מעצבים מחדש את התפעול הבנקאי, את שירות הלקוחות ואת הנדסת המוצר במוסדות מהשורה הראשונה.</p>"
+      "<p class=\"newsroom-excerpt\">בינה מלאכותית יוצרת, מודלי שפה גדולים רב-מודליים, קול ומודלי דיבור: וכיצד הם מעצבים מחדש את התפעול הבנקאי, את שירות הלקוחות ואת הנדסת המוצר במוסדות מהשורה הראשונה.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">כיצד הצפנה הומומורפית מלאה (FHE) מחוללת מהפכה באבטחת נתונים בבנקאות ובשירותים פיננסיים, תוך שמירה על פרטיות מול איומי העידן הקוונטי.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">ניתוח של מאמר MM1 של Apple על מודלי שפה גדולים רב-מודליים — ארכיטקטורה, אסטרטגיות אימון מקדים ויכולות מתהוות.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">ניתוח של מאמר MM1 של Apple על מודלי שפה גדולים רב-מודליים: ארכיטקטורה, אסטרטגיות אימון מקדים ויכולות מתהוות.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>שני קווים מתקיימים זה לצד זה. <strong>ניירות העמדה לענף</strong>, המופקים עבור ארגונים כמו Emerging Payments Association Asia (EPAA), בוחנים שינויים מבניים בתשתיות התשלום — לאחרונה, השפעת המחשוב הקוונטי בעל המשמעות הקריפטוגרפית על מסילות סליקה סיטונאיות ומיידיות. <strong>דוחות המחקר היישומי</strong> מכוונים לנושא טכני מוגדר (למשל: זיהוי דיבור בזמן אמת באמצעות Whisper + Metal Performance Shaders על Apple Silicon), ומתפרסמים כקובצי PDF הניתנים לרכישה בנפרד.</p></section>"
+      "\\1<section class=\"qa-a\"><p>שני קווים מתקיימים זה לצד זה. <strong>ניירות העמדה לענף</strong>, המופקים עבור ארגונים כמו Emerging Payments Association Asia (EPAA), בוחנים שינויים מבניים בתשתיות התשלום: לאחרונה, השפעת המחשוב הקוונטי בעל המשמעות הקריפטוגרפית על מסילות סליקה סיטונאיות ומיידיות. <strong>דוחות המחקר היישומי</strong> מכוונים לנושא טכני מוגדר (למשל: זיהוי דיבור בזמן אמת באמצעות Whisper + Metal Performance Shaders על Apple Silicon), ומתפרסמים כקובצי PDF הניתנים לרכישה בנפרד.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">המחשוב הקוונטי מאיים על היסודות הקריפטוגרפיים של השירותים הפיננסיים. התשלומים — מזמן אמת ועד סליקה חוצת גבולות — נשענים על אמצעי הגנה שהמחשוב הקוונטי יהפוך בסופו של דבר למיושנים. נייר עמדה זה של EPAA מסביר מדוע על הענף לפעול עכשיו."
+      ">המחשוב הקוונטי מאיים על היסודות הקריפטוגרפיים של השירותים הפיננסיים. התשלומים, מזמן אמת ועד סליקה חוצת גבולות, נשענים על אמצעי הגנה שהמחשוב הקוונטי יהפוך בסופו של דבר למיושנים. נייר עמדה זה של EPAA מסביר מדוע על הענף לפעול עכשיו."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>כן — לפי המקרה, ועל בסיס בררני. בין המשימות בהזמנה: תשלומים סיטונאיים, הגירת ISO 20022, קריפטוגרפיה פוסט-קוונטית לשירותים פיננסיים, ובינה מלאכותית יישומית בבנקאות. השתתפות בכנסי ענף, בפורומים של בנקים מרכזיים ובמפגשי רגולטורים נבחנת לפי המקרה. השתמשו ב<a href=\"/he/tsor-kesher/\">טופס יצירת הקשר</a> תוך ציון הנושא, הקהל ולוח הזמנים.</p></section>"
+      "\\1<section class=\"qa-a\"><p>כן: לפי המקרה, ועל בסיס בררני. בין המשימות בהזמנה: תשלומים סיטונאיים, הגירת ISO 20022, קריפטוגרפיה פוסט-קוונטית לשירותים פיננסיים, ובינה מלאכותית יישומית בבנקאות. השתתפות בכנסי ענף, בפורומים של בנקים מרכזיים ובמפגשי רגולטורים נבחנת לפי המקרה. השתמשו ב<a href=\"/he/tsor-kesher/\">טופס יצירת הקשר</a> תוך ציון הנושא, הקהל ולוח הזמנים.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>מאמרים והערות מחקר חדשים מוכרזים תחילה ב<a href=\"/he/rss.xml\">פיד ה-RSS</a> של האתר ובניוזלטר <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, המכסה קריפטוגרפיה פוסט-קוונטית, מדיניות בנקים מרכזיים ואת מפת ההגירה של סכמות התשלום המרכזיות. בלי ספאם — רק מה שחדש.</p></section>"
+      "\\1<section class=\"qa-a\"><p>מאמרים והערות מחקר חדשים מוכרזים תחילה ב<a href=\"/he/rss.xml\">פיד ה-RSS</a> של האתר ובניוזלטר <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, המכסה קריפטוגרפיה פוסט-קוונטית, מדיניות בנקים מרכזיים ואת מפת ההגירה של סכמות התשלום המרכזיות. בלי ספאם: רק מה שחדש.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>כן, בכפוף לזהירות הרגילה. הספריות הן עבודות קוד פתוח עצמאיות, לא מוצר מפוקח. הפעילו את התהליכים הרגילים שלכם לשרשרת אספקה, אבטחה וסקירת תלויות — vendoring דרך המראה הפנימית שלכם, בדיקת SBOM, נעילה ל-Git SHA או לטביעת אצבע קריפטוגרפית — לפני כל הטמעה בייצור על תשתית תשלומים.</p></section>"
+      "\\1<section class=\"qa-a\"><p>כן, בכפוף לזהירות הרגילה. הספריות הן עבודות קוד פתוח עצמאיות, לא מוצר מפוקח. הפעילו את התהליכים הרגילים שלכם לשרשרת אספקה, אבטחה וסקירת תלויות (vendoring דרך המראה הפנימית שלכם, בדיקת SBOM, נעילה ל-Git SHA או לטביעת אצבע קריפטוגרפית) לפני כל הטמעה בייצור על תשתית תשלומים.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -516,6 +516,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">מאמרים מאונדקסים</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"קוד פתוח לבנקים, למוסדות פיננסיים, לארגונים גדולים ולעסקים קטנים.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">קוד פתוח</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>לבנקים.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>למוסדות פיננסיים.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>לארגונים גדולים.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>לעסקים קטנים.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">דברו איתנו</a> <a class=\"pill ghost\" href=\"#catalog\">עיינו בכל המוצרים</a>"
     ]
   ]
 }

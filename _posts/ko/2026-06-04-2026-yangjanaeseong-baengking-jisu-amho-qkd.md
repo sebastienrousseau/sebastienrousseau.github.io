@@ -92,8 +92,8 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>알고리즘 논쟁은 2024년 8월 13일에 종결되었습니다.</strong> 답은 ML-KEM (FIPS 203), ML-DSA (FIPS 204), SLH-DSA (FIPS 205)입니다. 2026년에도 "승자 가리기" 내부 평가를 돌리는 은행은 18개월 뒤처져 있습니다.</li>
-  <li><strong>수집 후 복호화는 이미 적용되고 있습니다.</strong> 기밀 유지 수명이 신뢰할 수 있는 CRQC 도래 시점을 넘기는 자산 — 30년 만기 모기지, 생명보험 인수 자료, MiFID II / GDPR 거래 녹취, M&amp;A 보유 아카이브 — 은 CRQC가 발표될 때가 아니라 지금 하이브리드 양자내성 키 캡슐화로 이전해야 합니다.</li>
-  <li><strong>인벤토리는 성숙도의 관문입니다.</strong> 암호 자산 명세서(CBOM) — 프로토콜, 라이브러리, 인증서, HSM 파티션, 벤더 의존성, 애플리케이션 소유자, 데이터 분류 수명 — 는 이후 모든 작업의 전제 조건입니다. 측정 지표는 커버리지가 아니라 최신성입니다.</li>
+  <li><strong>수집 후 복호화는 이미 적용되고 있습니다.</strong> 기밀 유지 수명이 신뢰할 수 있는 CRQC 도래 시점을 넘기는 자산: 30년 만기 모기지, 생명보험 인수 자료, MiFID II / GDPR 거래 녹취, M&amp;A 보유 아카이브: 은 CRQC가 발표될 때가 아니라 지금 하이브리드 양자내성 키 캡슐화로 이전해야 합니다.</li>
+  <li><strong>인벤토리는 성숙도의 관문입니다.</strong> 암호 자산 명세서(CBOM) (프로토콜, 라이브러리, 인증서, HSM 파티션, 벤더 의존성, 애플리케이션 소유자, 데이터 분류 수명) 는 이후 모든 작업의 전제 조건입니다. 측정 지표는 커버리지가 아니라 최신성입니다.</li>
   <li><strong>하이브리드 TLS 1.3은 2026년의 표준 배포입니다.</strong> X25519MLKEM768 하이브리드 키 셰어는 Chrome / Firefox / Cloudflare / Akamai가 오늘 실제로 협상하는 방식입니다. 순수 ML-KEM TLS는 HSM 펌웨어와 CA 준비를 기다려야 합니다.</li>
   <li><strong>암호 민첩성은 영속적인 산출물입니다.</strong> PKCS#11 추상화, 레이블링된 키, 비즈니스 서비스를 허용 알고리즘 집합에 매핑하는 정책 레지스트리. 이것이 없으면 다음 알고리즘 전환은 또 한 번의 다년간 프로그램이 됩니다.</li>
 </ul>
@@ -116,7 +116,7 @@ site_software: "Static Site Generator, Rust"
 
 ## 2026년이 이 지수가 중요한 해인 이유
 
-2024-2025년의 세 가지 변화가 양자내성 작업을 연구 관찰 대상이 아니라 측정 가능한 은행 프로그램으로 만들었습니다. 첫째, NIST는 2024년 8월 13일에 주요 양자내성 표준을 최종 확정했습니다. [FIPS 203 (ML-KEM) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism"), [FIPS 204 (ML-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204 — Module-Lattice-Based Digital Signature Standard"), [FIPS 205 (SLH-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205 — Stateless Hash-Based Digital Signature Standard")입니다. 알고리즘 선정 논쟁은 그 날 종결되었고, 2026년에도 "어느 방식이 이기는가" 내부 워크스트림을 돌리는 은행은 18개월 뒤처져 있습니다.
+2024-2025년의 세 가지 변화가 양자내성 작업을 연구 관찰 대상이 아니라 측정 가능한 은행 프로그램으로 만들었습니다. 첫째, NIST는 2024년 8월 13일에 주요 양자내성 표준을 최종 확정했습니다. [FIPS 203 (ML-KEM) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism"), [FIPS 204 (ML-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204: Module-Lattice-Based Digital Signature Standard"), [FIPS 205 (SLH-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205: Stateless Hash-Based Digital Signature Standard")입니다. 알고리즘 선정 논쟁은 그 날 종결되었고, 2026년에도 "어느 방식이 이기는가" 내부 워크스트림을 돌리는 은행은 18개월 뒤처져 있습니다.
 
 둘째, [NSA의 CNSA 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0")은 미국 연방의 최종 도달 시점을 2033년으로 설정하고, 소프트웨어·펌웨어 서명은 2027년, 브라우저와 운영체제는 2030년부터 중간 컷오프를 두었습니다. FedNow, 미 재무부 거래, 연방 고객 계좌 등 미국 연방 카운터파티 노출이 있는 은행은 연방 데이터를 다루는 시스템에 한해 이 경계 안에 들어갑니다. 시계는 더 이상 추상적이지 않습니다.
 
@@ -175,7 +175,7 @@ flowchart LR
 
 첫 번째 산출물은 새로운 알고리즘이 아니라 암호 자산 명세서(CBOM)입니다. 은행은 비즈니스 서비스와 알고리즘, 라이브러리, 인증서, 키 길이, HSM, 데이터 수명, 벤더, 운영 책임자를 연결하는 살아 있는 인벤토리가 필요합니다. 이 원장이 없으면 양자내성 마이그레이션은 추측이 됩니다.
 
-CBOM 레코드 세트는 각 암호 기본요소에 대해 다음 항목을 담아야 합니다. 프로토콜 또는 인터페이스(TLS 1.3, IPsec, SSH, 자체 결제 메시지 포맷), 알고리즘과 매개변수 집합(RSA-2048, ECDH P-256, ML-KEM-768, ML-DSA-65), 라이브러리와 버전(OpenSSL 3.4, BoringSSL 커밋 해시, 벤더 SDK 빌드), 하드웨어 경계(HSM 파티션, TPM, 보안 엔클레이브 또는 없음), 해당 시 인증서 신원, 애플리케이션 소유자, 데이터 분류 수명. 2025-2026년 운영 환경에 도착하는 도구 — IBM Quantum Safe Inventory, 오픈소스 [CycloneDX CBOM 명세 ⧉](https://cyclonedx.org/capabilities/cbom/ "CycloneDX Cryptography Bill of Materials"), CryptoNext / Sandbox / PQShield의 엔터프라이즈 스캐너 — 는 기존 CMDB 파이프라인과 통합됩니다. 어느 것도 단독으로는 완전하지 않습니다. 벤더 도구와 전담 인력이 있어도 CBOM 구축 사이클은 12-18개월로 잡아야 합니다.
+CBOM 레코드 세트는 각 암호 기본요소에 대해 다음 항목을 담아야 합니다. 프로토콜 또는 인터페이스(TLS 1.3, IPsec, SSH, 자체 결제 메시지 포맷), 알고리즘과 매개변수 집합(RSA-2048, ECDH P-256, ML-KEM-768, ML-DSA-65), 라이브러리와 버전(OpenSSL 3.4, BoringSSL 커밋 해시, 벤더 SDK 빌드), 하드웨어 경계(HSM 파티션, TPM, 보안 엔클레이브 또는 없음), 해당 시 인증서 신원, 애플리케이션 소유자, 데이터 분류 수명. 2025-2026년 운영 환경에 도착하는 도구: IBM Quantum Safe Inventory, 오픈소스 [CycloneDX CBOM 명세 ⧉](https://cyclonedx.org/capabilities/cbom/ "CycloneDX Cryptography Bill of Materials"), CryptoNext / Sandbox / PQShield의 엔터프라이즈 스캐너: 는 기존 CMDB 파이프라인과 통합됩니다. 어느 것도 단독으로는 완전하지 않습니다. 벤더 도구와 전담 인력이 있어도 CBOM 구축 사이클은 12-18개월로 잡아야 합니다.
 
 추적해야 할 지표는 커버리지가 아니라 최신성입니다. 두 달 묵은 CBOM은 보안팀에 무엇이 마이그레이션되었는지에 대한 잘못된 확신을 주기 때문에 CBOM이 없는 것보다 더 나쁩니다.
 
@@ -183,7 +183,7 @@ CBOM 레코드 세트는 각 암호 기본요소에 대해 다음 항목을 담�
 
 대부분의 은행은 한 번에 모든 것을 바꾸지 않습니다. 현실적인 패턴은 벤더, 프로토콜, 인증서, 운영 도구가 성숙해 가는 동안 기존 방식과 양자내성 메커니즘이 함께 돌아가는 하이브리드 배포입니다. 장기 목표는 암호 민첩성입니다. 즉, 비즈니스 애플리케이션을 다시 만들지 않고도 변경할 수 있는 정책 통제 방식의 암호 선택지입니다.
 
-[인터랙티브 컴포넌트 삽입: 수집 후 복호화(HNDL) 리스크 계산기 — 경영진이 데이터 보존 기간과 추정된 양자 도래 시점을 슬라이더로 입력해 노출 창을 확인하는 도구.]
+[인터랙티브 컴포넌트 삽입: 수집 후 복호화(HNDL) 리스크 계산기, 경영진이 데이터 보존 기간과 추정된 양자 도래 시점을 슬라이더로 입력해 노출 창을 확인하는 도구.]
 
 > **핵심 통찰:** 데이터를 10년간 기밀로 유지해야 하고 암호학적으로 유의미한 양자 컴퓨터(CRQC)가 7년 뒤에 도래한다면, 마이그레이션 마감은 7년 뒤가 아니라 3년 전이었습니다.
 
@@ -247,7 +247,7 @@ CBOM 레코드 세트는 각 암호 기본요소에 대해 다음 항목을 담�
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026" class="related-media" aria-label="양자내성 결제 인프라: 개조가 아니라 교체" tabindex="-1"><img alt="결제 인프라에서 RSA·ECC를 ML-KEM과 ML-DSA로 교체하는 양자내성 마이그레이션 다이어그램" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026">양자내성 결제 인프라: 개조가 아니라 교체</a></h3><p><time datetime="2026-05-31">2026-05-31</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026년 양자 암호 리셋: PQC 표준, QKD 보증, 그리고 은행이 미룰 수 없는 마이그레이션 작업" tabindex="-1"><img alt="NIST PQC 표준, 하이브리드 프로토콜 작업, QKD 보증, 암호 민첩성, 은행 데이터 위험 등급을 보여주는 2026년 양자내성 암호 마이그레이션 지도" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026년 양자 암호 리셋: PQC 표준, QKD 보증, 그리고 은행이 미룰 수 없는 마이그레이션 작업</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드" tabindex="-1"><img alt="양자내성암호 마이그레이션 로드맵 다이어그램 — RSA에서 ML-KEM과 ML-DSA로 전환하는 기업 뱅킹 인프라" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드" tabindex="-1"><img alt="양자내성암호 마이그레이션 로드맵 다이어그램, RSA에서 ML-KEM과 ML-DSA로 전환하는 기업 뱅킹 인프라" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">원장 보호: 기업 금융을 위한 양자내성 마이그레이션 이사회 가이드</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

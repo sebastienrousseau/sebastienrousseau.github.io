@@ -6,7 +6,7 @@
 ssg's news-sitemap generator falls back to the CURRENT TIME when the field is
 blank, stamping a build timestamp onto an article as its publication date
 (#433). Only 141 of 3,640 dated posts declared it; the other 3,499 logged a
-parse warning every build — 3,556 lines in a 6.3 MB log.
+parse warning every build: 3,556 lines in a 6.3 MB log.
 
 The property that matters most here is determinism: the value is a function of
 the post's own `date:`, never of when the build ran. If that ever stopped being
@@ -44,7 +44,7 @@ def _field(p: Path) -> str | None:
 def test_long_and_abbreviated_months_both_parse():
     """Both spellings occur in this corpus and look alike enough that a survey
     regex counts them as one. Accepting only the full name silently skipped
-    539 posts — each keeping the build-time fallback."""
+    539 posts: each keeping the build-time fallback."""
     assert bnd.parse_date("January 1, 2018") == dt.datetime(2018, 1, 1, tzinfo=dt.UTC)
     assert bnd.parse_date("Jan 01, 2018") == dt.datetime(2018, 1, 1, tzinfo=dt.UTC)
 

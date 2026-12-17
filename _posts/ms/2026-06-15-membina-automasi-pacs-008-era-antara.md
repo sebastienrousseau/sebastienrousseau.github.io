@@ -15,7 +15,7 @@ keywords: "pacs008, ISO 20022 pacs.008, pemindahan kredit pelanggan FI ke FI, al
 
 Merapatkan jurang antara data kewangan warisan dan pemesejan antara bank berstruktur melalui saluran paip Python yang boleh diaudit dan disahkan skema.
 
-Titik rujukan sumber terbuka untuk artikel ini ialah [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — pustaka Python sumber terbuka"). Repositori ini diletakkan sebagai pustaka Python untuk mengautomasikan mesej XML pemindahan kredit pelanggan FI-ke-FI pacs.008 [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html).
+Titik rujukan sumber terbuka untuk artikel ini ialah [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: pustaka Python sumber terbuka"). Repositori ini diletakkan sebagai pustaka Python untuk mengautomasikan mesej XML pemindahan kredit pelanggan FI-ke-FI pacs.008 [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html).
 
 ## Mengapa Projek Sumber Terbuka Ini Penting pada 2026
 
@@ -41,7 +41,7 @@ tersebut dinyatakan secara terang, bukan dibiarkan tersirat dalam kod.
 warisan sistem pembayaran ialah menjana mesej kemudian memeriksanya, kerana
 begitulah proses semakan dibentuk: fail dihasilkan, seseorang memeriksanya,
 pengecualian masuk ke barisan. Susunan itu menjamin kecacatan ditemui pada titik
-tuas paling rendah — selepas kerja menyusun mesej sudah selesai, dan selalunya
+tuas paling rendah: selepas kerja menyusun mesej sudah selesai, dan selalunya
 selepas mesej meninggalkan institusi. Mengesahkan dahulu bermakna alamat tidak
 patuh atau IBAN cacat menjadi kegagalan binaan, bukan penolakan rangkaian.
 
@@ -58,7 +58,7 @@ apa-apa lain ialah sumber kebenaran kedua yang menanti untuk bercanggah.
 
 **Ia menyasarkan CI, bukan langkah semakan.** Pengesah yang perlu diingat oleh
 seseorang untuk dijalankan ialah pengesah yang berhenti dijalankan di bawah
-tekanan tarikh akhir — tepat ketika ia paling penting.
+tekanan tarikh akhir: tepat ketika ia paling penting.
 
 Apa yang sengaja tidak dilakukan pustaka ini sama sengajanya. Ia ialah kit alat
 lapisan mesej. Ia tidak menggantikan enjin pembayaran, sistem saringan sekatan,
@@ -102,7 +102,7 @@ Dengan memanfaatkan pustaka Python sumber terbuka, institusi mencapai kelebihan 
 
 ## Mereka Bentuk Saluran Paip Antara Bank Bersempadan
 
-Kelemahan utama dalam penjelasan antara bank ialah "penjanaan kelompok tidak terkawal" — menjana fail tanpa gelung pengesahan yang jelas dan bersempadan. Pacs008 direka untuk beroperasi sebagai enjin pengesahan teras dalam saluran paip transaksi berbilang peringkat yang dikawal ketat.
+Kelemahan utama dalam penjelasan antara bank ialah "penjanaan kelompok tidak terkawal": menjana fail tanpa gelung pengesahan yang jelas dan bersempadan. Pacs008 direka untuk beroperasi sebagai enjin pengesahan teras dalam saluran paip transaksi berbilang peringkat yang dikawal ketat.
 
 Aliran operasi di bawah menunjukkan cara data transaksi mentah melalui saluran paip pacs008 untuk menjana fail pacs.008 yang selamat secara kriptografi dan mematuhi skema, dibalut dalam sampul BAH:
 

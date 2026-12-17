@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI 法 2026, 銀行資料主權, 營運韌性, 雲端集中風險, 金融服務 AI 法遵, 高風險 AI"
 language: "zh-hant"
-excerpt: "DORA、EU AI 法、GDPR、雲端集中風險與資料主權,2026 年匯流為銀行的單一法遵堆疊。戰略命題在於設計紀律——將法遵、AI 治理、ICT 韌性證據與主權資料抉擇整合為一套架構,而非五條平行計畫。"
+excerpt: "DORA、EU AI 法、GDPR、雲端集中風險與資料主權,2026 年匯流為銀行的單一法遵堆疊。戰略命題在於設計紀律：將法遵、AI 治理、ICT 韌性證據與主權資料抉擇整合為一套架構,而非五條平行計畫。"
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "zh_TW"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年銀行法遵堆疊——DORA 韌性、EU AI 法透明度、主權資料控制、AI 日誌、雲端集中與第三方供應商證據。"
+item_description: "2026 年銀行法遵堆疊：DORA 韌性、EU AI 法透明度、主權資料控制、AI 日誌、雲端集中與第三方供應商證據。"
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年銀行法遵堆疊——DORA 韌性、EU AI 法透明度、主權資料控制、AI 日誌、雲端集中與第三方供應商證據。"
+twitter_description: "2026 年銀行法遵堆疊：DORA 韌性、EU AI 法透明度、主權資料控制、AI 日誌、雲端集中與第三方供應商證據。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>重點速覽。</strong>DORA、EU AI 法、GDPR、雲端集中風險與資料主權規範,在 2026 年匯流為銀行的單一法遵堆疊。戰略命題已從「要實作哪一套框架」轉為「以何種架構統一編排五者」——將 ICT 韌性證據、AI 風險分類、法律依據紀錄、第三方集中限額與主權資料抉擇,透過監理機關可稽核的單一營運模型運作。五條平行計畫只會堆積未來十年的營運風險;具備可量測證據的單一編排層才會勝出。</p>
+<p class="post-lead-tldr"><strong>重點速覽。</strong>DORA、EU AI 法、GDPR、雲端集中風險與資料主權規範,在 2026 年匯流為銀行的單一法遵堆疊。戰略命題已從「要實作哪一套框架」轉為「以何種架構統一編排五者」：將 ICT 韌性證據、AI 風險分類、法律依據紀錄、第三方集中限額與主權資料抉擇,透過監理機關可稽核的單一營運模型運作。五條平行計畫只會堆積未來十年的營運風險;具備可量測證據的單一編排層才會勝出。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>五項法規其實是同一道架構題。</strong>DORA(ICT 韌性)+ AI 法(模型風險)+ GDPR(資料)+ 雲端集中 + 主權,是同一個監理命題的不同切面:能否端到端地以證據證明控制力?</li>
-  <li><strong>產出是證據,而非政策。</strong>監理機關要的是可稽核的成品——風險分類、事件日誌、模型文件、次級處理者地圖——應是營運過程的副產品,而非檢查前臨時拼湊。</li>
+  <li><strong>產出是證據,而非政策。</strong>監理機關要的是可稽核的成品（風險分類、事件日誌、模型文件、次級處理者地圖）應是營運過程的副產品,而非檢查前臨時拼湊。</li>
   <li><strong>主權如今是設計約束。</strong>資料駐留、退出策略與司法管轄路由決策,都將落在 2026 年的平台架構上,而非法律附註。</li>
-  <li><strong>AI 治理必須即時。</strong>AI 法的高風險分類、上市後監控與事件通報,都需要符合工作流速度的證據——批次報告已跟不上節奏。</li>
+  <li><strong>AI 治理必須即時。</strong>AI 法的高風險分類、上市後監控與事件通報,都需要符合工作流速度的證據：批次報告已跟不上節奏。</li>
   <li><strong>碎片化才是真敵人。</strong>五個法遵團隊、五套工具、五個證據庫,等於未來稽核失敗。具備可量測經濟效益的單一編排層,才是贏家。</li>
 </ul>
 </aside>

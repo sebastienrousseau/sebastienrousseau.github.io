@@ -11,7 +11,7 @@ keywords: "OpenVoice, voice-cloning, AI, spraak, open source, meertalig"
 ---
 [**OpenVoice ⧉**][00] is een innovative voice-cloning-Technologie, ontwikkeld vom [**MIT ⧉**][03], de [**Tsinghua-Universität ⧉**][04] en [**MyShell ⧉**][01], een kanadischen AI-Start-up. U maakt mogelijk een snele en präzise Sprachsynthese met detaillierter controle over stimmliche Merkmale. MyShell spielte een centrale Rolle in de ontwikkeling van OpenVoice, het millionenfach als voice-cloning-Backend de eigenn platform gebenut werd. U zeichnet sich door snelheid, Präzision en Anpassungsfähigkeit uit.
 
-OpenVoice biedt erhebliche voordelen gegenüber bestaanden toolsn. U maakt mogelijk een flexible controle des Sprachstils over Ton en Klangfarbe uit. Darüber uit verfügt ze over Zero-Shot-Fähigkeiten tot sprachübergrijpenden Synthese, zonder umfangreiche trainingsdaten voor iedere Sprache tot vereisen. uw open source-Natur macht ze in verschillenden sectoren wertvoll — Barrierefreiheit, Unterhoudung en klantenservice. U verspricht continue Verbeterungen en festigt daarmee haar Position als führende oplossing in de synthetischen Stimmgenerierung.
+OpenVoice biedt erhebliche voordelen gegenüber bestaanden toolsn. U maakt mogelijk een flexible controle des Sprachstils over Ton en Klangfarbe uit. Darüber uit verfügt ze over Zero-Shot-Fähigkeiten tot sprachübergrijpenden Synthese, zonder umfangreiche trainingsdaten voor iedere Sprache tot vereisen. uw open source-Natur macht ze in verschillenden sectoren wertvoll: Barrierefreiheit, Unterhoudung en klantenservice. U verspricht continue Verbeterungen en festigt daarmee haar Position als führende oplossing in de synthetischen Stimmgenerierung.
 
 ## Einleitung
 
@@ -21,13 +21,13 @@ Während [**OpenAI ⧉**][02] vanwege mogelijker Missbrauchsrisiken de toegang t
 
 ## De Vorreitpasellung van OpenVoice
 
-OpenVoice unterscheidet sich door de Unmittelbarkeit ihres Voice Cloning: Een kurzer Audioausschnitt genügt, um de Stimme een Sprechers over mehrere Sprachen hinweg präzise tot reproduzieren. De Architektur bestaat uit zwei Teilen: een Basis-Sprechermodell en een Tone-Color-Converter. Dies maakt mogelijk een präzise controle over Sprachstile — einuiteindelijk emotionalem Ton, Akzentuierung, Rhythmus en Intonation. Gleichzeitig bleiben de einzigartigen stimmlichen Merkmale des Sprechers erhouden. Deze Vielseitigkeit befähigt Kreative en Technologen, Stimmen tot generieren, de met Authentizität en emotionaler diepte überzeugen.
+OpenVoice unterscheidet sich door de Unmittelbarkeit ihres Voice Cloning: Een kurzer Audioausschnitt genügt, um de Stimme een Sprechers over mehrere Sprachen hinweg präzise tot reproduzieren. De Architektur bestaat uit zwei Teilen: een Basis-Sprechermodell en een Tone-Color-Converter. Dies maakt mogelijk een präzise controle over Sprachstile: einuiteindelijk emotionalem Ton, Akzentuierung, Rhythmus en Intonation. Gleichzeitig bleiben de einzigartigen stimmlichen Merkmale des Sprechers erhouden. Deze Vielseitigkeit befähigt Kreative en Technologen, Stimmen tot generieren, de met Authentizität en emotionaler diepte überzeugen.
 
 ![divider][divider].class=\"m-10 w-100\"
 
 ## snelheid en Präzision: Een doppelter Erfolg
 
-De Architektur van OpenVoice maakt mogelijk es, concurrentieer zowel in snelheid als in Präzision tot übertreffen — Sprache wordt op een einzigen GPU 12-mal sneler als in real-time synthetisiert, zonder dat de Qualität de geklonten Stimme leidet. Deze snele Verarbeitung wordt door een außergewöhnliche nauwkeurigheid ergänzt.
+De Architektur van OpenVoice maakt mogelijk es, concurrentieer zowel in snelheid als in Präzision tot übertreffen: Sprache wordt op een einzigen GPU 12-mal sneler als in real-time synthetisiert, zonder dat de Qualität de geklonten Stimme leidet. Deze snele Verarbeitung wordt door een außergewöhnliche nauwkeurigheid ergänzt.
 
 OpenVoice exzelliert darin, de einzigartigen Klangqualitäten en sprachlichen Nuancen de Referenzstimme einzufangen. Dies macht ze tot een führenden oplossing in de voice-cloning-Technologie.
 
@@ -35,7 +35,7 @@ OpenVoice exzelliert darin, de einzigartigen Klangqualitäten en sprachlichen Nu
 
 ## Sprachübergrijpendes Voice Cloning in Zero-Shot-procedure
 
-Een herausragende Eigenschaft van OpenVoice is de Fähigkeit, sprachübergrijpendes Voice Cloning in Zero-Shot-procedure tot realisieren — zonder umfangreiche trainingsdaten voor iedere Sprache. OpenVoice benut een universelles Phonemsystem en een sprachnieuwtrale Repräsentation in haar Tone-Color-Converter. U kan Stimmen in nieuwen Sprachen reproduzieren, de niet in haar trainingsdaten enthouden waren. Dies is een erheblicher voordeel gegenüber früheren Methoden.
+Een herausragende Eigenschaft van OpenVoice is de Fähigkeit, sprachübergrijpendes Voice Cloning in Zero-Shot-procedure tot realisieren: zonder umfangreiche trainingsdaten voor iedere Sprache. OpenVoice benut een universelles Phonemsystem en een sprachnieuwtrale Repräsentation in haar Tone-Color-Converter. U kan Stimmen in nieuwen Sprachen reproduzieren, de niet in haar trainingsdaten enthouden waren. Dies is een erheblicher voordeel gegenüber früheren Methoden.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -96,7 +96,7 @@ De open source-ontwikkeling sichert, dat OpenVoice innovativ bleibt. Community-B
 
 ## Fazit
 
-OpenVoice markiert een wegweisenden Punkt in de ontwikkeling de voice-cloning-Technologie. OpenVoice verbindet een snele, präzise Sprachsynthese met unübertroffener controle over stimmliche Merkmale. U übertrifft bestaande tools en zet nieuwe industriestandards. Als open-source-project met realen inzetgebieden is OpenVoice de continuen Verbeterung verpflichtet. U is een sleuteltechnologie, de de Art en Weise prägen wordt, zoals synthetische Sprache toekomstig produziert wordt — met inzetbereichen in talrijken sectorn en toepassingen.
+OpenVoice markiert een wegweisenden Punkt in de ontwikkeling de voice-cloning-Technologie. OpenVoice verbindet een snele, präzise Sprachsynthese met unübertroffener controle over stimmliche Merkmale. U übertrifft bestaande tools en zet nieuwe industriestandards. Als open-source-project met realen inzetgebieden is OpenVoice de continuen Verbeterung verpflichtet. U is een sleuteltechnologie, de de Art en Weise prägen wordt, zoals synthetische Sprache toekomstig produziert wordt: met inzetbereichen in talrijken sectorn en toepassingen.
 
 ## Referenzen
 

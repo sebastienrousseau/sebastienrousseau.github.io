@@ -44,7 +44,7 @@ keywords: "Static Site Generator, 靜態網站生成器, SSG, Rust, Markdown, SE
 
 ### 擁抱新正規化需要勇氣與信心
 
-[**Static Site Generator ⧉**][00] 引入了全新視角——理解網路的創新方法。憑藉精心打磨的設計，它賦能內容創作者和創意專業人士提升以客戶為中心的體驗。
+[**Static Site Generator ⧉**][00] 引入了全新視角：理解網路的創新方法。憑藉精心打磨的設計，它賦能內容創作者和創意專業人士提升以客戶為中心的體驗。
 
 **主要特性包括：**
 

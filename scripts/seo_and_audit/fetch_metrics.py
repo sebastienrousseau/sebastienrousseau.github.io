@@ -128,7 +128,7 @@ def _github_forks() -> int:
 
 
 def _articles_count() -> int:
-    """Count dated _posts/*.md — local, never fails."""
+    """Count dated _posts/*.md: local, never fails."""
     return sum(
         1 for p in (ROOT / "_posts").glob("*.md") if p.name[:4].isdigit() and "-" in p.name[4:5]
     )
@@ -220,7 +220,7 @@ def _headline_figures(fallback: dict) -> tuple[dict[str, int], dict[str, str]]:
 #
 # Set by the reproducible-build CI job, which builds twice and requires
 # byte-identical output. Every number below is fetched live, so the two
-# builds saw different values whenever a counter moved between them —
+# builds saw different values whenever a counter moved between them:
 # github_stars and github_forks render in `plain` format, so a single
 # star was enough. That rewrote the KPI figure on /, /about/, /projects/
 # and /speaking/ plus all 34 locale forks, and search-index.json with

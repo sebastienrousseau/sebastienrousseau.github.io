@@ -1,21 +1,21 @@
 {
-  "_comment": "Yorùbá (yo) inline chrome patches — DRAFT pending native review.",
+  "_comment": "Yorùbá (yo) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Ìforúkọsílẹ̀ ìwé ìròyìn\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — àwọn àkíyèsí ìwádìí lórí ìsanwó, AI àti kírípító lẹ́yìn-kuántọ́mù. Kò sí spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: àwọn àkíyèsí ìwádìí lórí ìsanwó, AI àti kírípító lẹ́yìn-kuántọ́mù. Kò sí spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"iwo@banki.com.ng\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Ìforúkọsílẹ̀ ìwé ìròyìn — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Ìforúkọsílẹ̀ ìwé ìròyìn · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Ilé Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/yo/nipa-wa/index.html\">About</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/yo/iwadi/index.html\">Àwọn ìwé funfun àti ìròyìn</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/yo/iwadi-apeere/index.html\">Ìwádìí àpẹẹrẹ gidi</a></li>"
     ],
     [

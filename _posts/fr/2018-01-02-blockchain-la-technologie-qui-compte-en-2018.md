@@ -68,7 +68,7 @@ La polyvalence de la blockchain a engendré des applications innovantes dans tou
 
 ### Obstacles persistants à l'adoption massive
 
-Bien que transformatrice, la blockchain présente des limites — réglementation, interopérabilité, complexité et scalabilité — qui freinent l'adoption massive.
+Bien que transformatrice, la blockchain présente des limites (réglementation, interopérabilité, complexité et scalabilité) qui freinent l'adoption massive.
 
 Le manque de clarté réglementaire entre juridictions inhibe l'investissement institutionnel. Résoudre les défis liés à la vie privée et à la gestion des données est crucial. La sécurité du réseau et la consommation d'énergie nécessitent aussi de l'attention à mesure que la blockchain monte en charge.
 
@@ -82,7 +82,7 @@ La blockchain semble prête à poursuivre sa croissance exponentielle à mesure 
 
 La technologie devrait se propager à travers les secteurs économiques, avec une forte croissance projetée notamment dans la finance, les chaînes logistiques et la santé. Mais une innovation responsable est essentielle.
 
-Avec des moutures favorables — politiques de soutien, solutions d'interopérabilité et design centré utilisateur — surmontant les limites actuelles, la blockchain pourrait profondément recâbler la manière dont la société enregistre, transfère et distribue la valeur.
+Avec des moutures favorables (politiques de soutien, solutions d'interopérabilité et design centré utilisateur) surmontant les limites actuelles, la blockchain pourrait profondément recâbler la manière dont la société enregistre, transfère et distribue la valeur.
 
 ## Conclusion
 

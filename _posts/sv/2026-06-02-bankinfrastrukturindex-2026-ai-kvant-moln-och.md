@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "En redaktionell flygkomposition av Miguel Sousa som antyder sammanlänkade system — det visuella registret valt för en styrelsenivåvy av Banking Infrastructure Index 2026"
+banner_alt: "En redaktionell flygkomposition av Miguel Sousa som antyder sammanlänkade system: det visuella registret valt för en styrelsenivåvy av Banking Infrastructure Index 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Bankinfrastrukturen 2026 har nått den punkt där den behöver ett index, inte ännu en trendlista. Ett ramverk inspirerat av Stanford AI Index för att mäta bankernas beredskap inom agentisk AI, kvantsäker säkerhet, molnnativ motståndskraft och wholesale-betalningar — mätt som en gemensam driftsmodell."
+excerpt: "Bankinfrastrukturen 2026 har nått den punkt där den behöver ett index, inte ännu en trendlista. Ett ramverk inspirerat av Stanford AI Index för att mäta bankernas beredskap inom agentisk AI, kvantsäker säkerhet, molnnativ motståndskraft och wholesale-betalningar: mätt som en gemensam driftsmodell."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-  <p class="post-lead-tldr"><strong>Vad artikeln handlar om:</strong> Ett ramverk i Stanford AI Index-anda för att mäta bankernas beredskap inom de fyra infrastrukturdomäner som under 2026 rör sig tillsammans — agentisk AI, postkvantkryptografi, molnnativ motståndskraft och wholesale-betalningar — samt de fem styrelsenivåmått som omvandlar ramverket till en operativ förmåga.</p>
+  <p class="post-lead-tldr"><strong>Vad artikeln handlar om:</strong> Ett ramverk i Stanford AI Index-anda för att mäta bankernas beredskap inom de fyra infrastrukturdomäner som under 2026 rör sig tillsammans (agentisk AI, postkvantkryptografi, molnnativ motståndskraft och wholesale-betalningar) samt de fem styrelsenivåmått som omvandlar ramverket till en operativ förmåga.</p>
   <p class="post-lead-takeaways"><strong>För vem:</strong> Bank-CTO:er, chefer för engineering, Chief Risk and Resilience Officers, betalningschefer, ansvariga för kryptografisk teknik, styrelseledamöter med teknologiansvar samt de tillsynsmyndigheter (PRA, ECB, FCA, OCC) som övervakar dem.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Bankinfrastrukturen 2026 har nått den punkt där den behöver ett index, inte �
 >
 ---
 
-![En styrelsenivåvy av Bankinfrastrukturindex 2026 som visar fyra beredskapsdomäner — agentisk AI, postkvantkryptografi, molnnativ motståndskraft och wholesale-betalningar — mätta sida vid sida mot en gemensam driftsmodell](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![En styrelsenivåvy av Bankinfrastrukturindex 2026 som visar fyra beredskapsdomäner (agentisk AI, postkvantkryptografi, molnnativ motståndskraft och wholesale-betalningar) mätta sida vid sida mot en gemensam driftsmodell](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Varför 2026 är året då detta index spelar roll
 
@@ -202,7 +202,7 @@ Börja med kritiska arbetsflöden: företagsbetalningar, treasury, bedrägeri, r
 
 **Hur ofta bör indexet uppdateras?**
 
-Årligen för strategisk jämförelse, med kvartalsvis intern uppdatering av de mått som förändras snabbt — särskilt AI-driftsättning, molnkoncentration och betalningsdataberedskap.
+Årligen för strategisk jämförelse, med kvartalsvis intern uppdatering av de mått som förändras snabbt: särskilt AI-driftsättning, molnkoncentration och betalningsdataberedskap.
 
 ## Referenser
 

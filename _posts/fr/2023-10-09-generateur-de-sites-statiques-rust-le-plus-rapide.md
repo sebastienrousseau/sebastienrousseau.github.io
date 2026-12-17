@@ -1,7 +1,7 @@
 ---
 title: "Static Site Generator : le générateur de sites statiques le plus rapide basé sur Rust"
 subtitle: "Un SSG ultra-rapide, accessible et optimisé SEO, écrit en Rust"
-description: "Créez des sites statiques à fort impact, scalables à l'infini et entièrement sous votre contrôle, grâce à Static Site Generator — un SSG ultra-rapide écrit en Rust."
+description: "Créez des sites statiques à fort impact, scalables à l'infini et entièrement sous votre contrôle, grâce à Static Site Generator : un SSG ultra-rapide écrit en Rust."
 date: "October 9, 2023"
 language: "fr"
 locale: "fr_FR"
@@ -44,7 +44,7 @@ En résultent des sites entièrement responsives, conformes aux [**Web Content A
 
 ### Embrasser un nouveau paradigme demande courage et confiance
 
-[**Static Site Generator ⧉**][00] introduit une perspective neuve — une approche innovante pour appréhender le web. Avec un design méticuleusement conçu, il permet aux créateurs de contenu et aux professionnels de la création d'enrichir l'expérience centrée sur le client.
+[**Static Site Generator ⧉**][00] introduit une perspective neuve : une approche innovante pour appréhender le web. Avec un design méticuleusement conçu, il permet aux créateurs de contenu et aux professionnels de la création d'enrichir l'expérience centrée sur le client.
 
 **Fonctionnalités clés :**
 

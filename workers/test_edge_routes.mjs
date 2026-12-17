@@ -106,7 +106,7 @@ test('isEdgeCacheable: GET/HEAD HTML pages in any locale, not assets/APIs/other 
   assert.equal(get('https://x.example/'), true);
   assert.equal(get('https://x.example/about/'), true);
   assert.equal(get('https://x.example/fr/a-propos/'), true);
-  assert.equal(get('https://x.example/zh-hant/2026-07-08-slug/', 'HEAD'), true);
+  assert.equal(get('https://x.example/ja/2026-07-08-slug/', 'HEAD'), true);
   assert.equal(get('https://x.example/about/', 'POST'), false);
   assert.equal(get('https://x.example/sitemap.xml'), false);
   assert.equal(get('https://x.example/main.css'), false);
@@ -176,8 +176,8 @@ test('handler: an origin 429 is passed through unchanged with browser revalidati
 const REDIRECTS_PAYLOAD = {
   version: 1,
   redirects: {
-    '/zh-hant/2026-07-08-global-corporate-standard-iso-20022-swift-2026/':
-      '/zh-hant/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/',
+    '/ja/2026-07-08-global-corporate-standard-iso-20022-swift-2026/':
+      '/ja/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/',
     '/2026-banking-architecture-whitepaper/': '/2026-06-21-banking-architecture-whitepaper/',
   },
 };
@@ -230,16 +230,16 @@ test('tryRenamedUrlRedirect: exact, slashless and index.html forms; query kept',
     const res = tryRenamedUrlRedirect(new URL(u), map);
     return res && { status: res.status, location: res.headers.get('location') };
   };
-  const target = 'https://x.example/zh-hant/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/';
-  assert.deepEqual(loc('https://x.example/zh-hant/2026-07-08-global-corporate-standard-iso-20022-swift-2026/'),
+  const target = 'https://x.example/ja/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/';
+  assert.deepEqual(loc('https://x.example/ja/2026-07-08-global-corporate-standard-iso-20022-swift-2026/'),
     { status: 301, location: target });
-  assert.deepEqual(loc('https://x.example/zh-hant/2026-07-08-global-corporate-standard-iso-20022-swift-2026'),
+  assert.deepEqual(loc('https://x.example/ja/2026-07-08-global-corporate-standard-iso-20022-swift-2026'),
     { status: 301, location: target });
-  assert.deepEqual(loc('https://x.example/zh-hant/2026-07-08-global-corporate-standard-iso-20022-swift-2026/index.html'),
+  assert.deepEqual(loc('https://x.example/ja/2026-07-08-global-corporate-standard-iso-20022-swift-2026/index.html'),
     { status: 301, location: target });
   assert.deepEqual(loc('https://x.example/2026-banking-architecture-whitepaper/?utm_source=x'),
     { status: 301, location: 'https://x.example/2026-06-21-banking-architecture-whitepaper/?utm_source=x' });
-  assert.equal(loc('https://x.example/zh-hant/'), null);
+  assert.equal(loc('https://x.example/ja/'), null);
   assert.equal(loc('https://x.example/main.css'), null);
 });
 
@@ -248,12 +248,12 @@ test('handler: renamed locale URL answers a single-hop 301 without touching orig
   await withInitCapture(async (calls) => {
     const env = assetsEnv(REDIRECTS_PAYLOAD);
     const res = await handler.fetch(
-      makeRequest('https://sebastienrousseau.com/zh-hant/2026-07-08-global-corporate-standard-iso-20022-swift-2026/'),
+      makeRequest('https://sebastienrousseau.com/ja/2026-07-08-global-corporate-standard-iso-20022-swift-2026/'),
       env, {},
     );
     assert.equal(res.status, 301);
     assert.equal(res.headers.get('location'),
-      'https://sebastienrousseau.com/zh-hant/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/');
+      'https://sebastienrousseau.com/ja/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/');
     for (const name of Object.keys(SECURITY_HEADERS)) assert.ok(res.headers.get(name), name);
     assert.equal(calls.length, 0);
   });
@@ -267,7 +267,7 @@ test('handler: renamed-URL map is skipped for POST and for unmapped paths', asyn
       makeRequest('https://sebastienrousseau.com/2026-banking-architecture-whitepaper/', { method: 'POST' }),
       env, {},
     );
-    const live = await handler.fetch(makeRequest('https://sebastienrousseau.com/zh-hant/'), env, {});
+    const live = await handler.fetch(makeRequest('https://sebastienrousseau.com/ja/'), env, {});
     assert.equal(post.status, 200);
     assert.equal(live.status, 200);
     assert.equal(calls.length, 2);
@@ -291,19 +291,19 @@ test('tryRetiredPdf: EN and locale PDFs 301 to the article, query dropped', asyn
   const en = await tryRetiredPdf(new URL(`${PDF}2026-11-17-treasury-automation-half-done.pdf?utm=x`), {});
   assert.equal(en.status, 301);
   assert.equal(en.headers.get('location'), 'https://sebastienrousseau.com/2026-11-17-treasury-automation-half-done/');
-  const fr = await tryRetiredPdf(new URL(`${PDF}zh-hans/2026-11-17-caiwu-zidonghua.pdf`), {});
-  assert.equal(fr.headers.get('location'), 'https://sebastienrousseau.com/zh-hans/2026-11-17-caiwu-zidonghua/');
+  const fr = await tryRetiredPdf(new URL(`${PDF}fr/2026-11-17-automatisation-tresorerie.pdf`), {});
+  assert.equal(fr.headers.get('location'), 'https://sebastienrousseau.com/fr/2026-11-17-automatisation-tresorerie/');
 });
 
 test('tryRetiredPdf: a renamed article resolves to its final URL in one hop', async () => {
   _resetRedirectMapCache();
   const res = await tryRetiredPdf(
-    new URL(`${PDF}zh-hant/2026-07-08-global-corporate-standard-iso-20022-swift-2026.pdf`),
+    new URL(`${PDF}ja/2026-07-08-global-corporate-standard-iso-20022-swift-2026.pdf`),
     assetsEnv(REDIRECTS_PAYLOAD),
   );
   assert.equal(res.status, 301);
   assert.equal(res.headers.get('location'),
-    'https://sebastienrousseau.com/zh-hant/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/');
+    'https://sebastienrousseau.com/ja/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/');
   _resetRedirectMapCache();
 });
 
@@ -312,7 +312,7 @@ const LOCALES_PAYLOAD = {
   articles: {
     '2026-11-17-treasury-automation-half-done': 'en',
     '2025-09-01-pagos-resistentes-al-cuantico-epaa': 'es',
-    '2026-07-08-global-corporate-standard-iso-20022-swift-2026': 'zh-hant',
+    '2026-07-08-global-corporate-standard-iso-20022-swift-2026': 'ja',
   },
 };
 
@@ -330,7 +330,7 @@ test('tryRetiredPdf: a locale-less PDF of a translated article goes to its local
   const renamed = await tryRetiredPdf(
     new URL(`${PDF}2026-07-08-global-corporate-standard-iso-20022-swift-2026.pdf`), env);
   assert.equal(renamed.headers.get('location'),
-    'https://sebastienrousseau.com/zh-hant/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/');
+    'https://sebastienrousseau.com/ja/2026-07-08-cong-baowen-dao-ditu-iso-20022-swift-tw/');
   _resetRedirectMapCache();
 });
 
@@ -722,7 +722,7 @@ const go = (path, method = 'GET', ctx, cache) =>
   fetchOrigin(new Request(`${SITE}${path}`, { method }), new URL(`${SITE}${path}`), ctx, cache);
 
 test('isNotFoundPage: /404/ in any locale, nothing else', () => {
-  for (const p of ['/404/', '/404/index.html', '/de/404/', '/zh-hant/404/', '/pt-br/404/index.html']) {
+  for (const p of ['/404/', '/404/index.html', '/de/404/', '/ja/404/', '/pt-br/404/index.html']) {
     assert.equal(isNotFoundPage(p), true, p);
   }
   for (const p of ['/404', '/about/', '/de/404-fehler/', '/2026-04-04-404/', '/x/y/404/']) {
@@ -812,4 +812,12 @@ test('not found: with no not-found page anywhere, the origin 404 passes through'
     const nf = await go('/404/');
     assert.equal(nf.status, 404);
   });
+});
+
+test('tryRetiredPdf: a PDF under a retired locale is 410, not a 301 to a 410', async () => {
+  _resetRedirectMapCache();
+  const res = await tryRetiredPdf(new URL(`${PDF}zh-hant/2026-07-08-any-slug.pdf`), assetsEnv(REDIRECTS_PAYLOAD));
+  assert.equal(res.status, 410);
+  assert.equal(res.headers.get('x-robots-tag'), 'noindex');
+  _resetRedirectMapCache();
 });

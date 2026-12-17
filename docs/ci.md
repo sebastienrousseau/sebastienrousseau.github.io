@@ -30,12 +30,12 @@ flowchart TB
     PUSH --> LH
     PUSH --> PD
 
-    subgraph CI["ci.yml — build-audit"]
+    subgraph CI["ci.yml: build-audit"]
         direction TB
         L1["ruff"] --> L2["radon"] --> L3["pytest + 100% coverage"]
         L3 --> L4["build.sh + 14 in-repo gates"]
         L4 --> L5["validate_jsonld"]
-        L5 --> L6["pa11y AAA — 1850 pages"]
+        L5 --> L6["pa11y AAA: 1850 pages"]
         L6 --> L7["Lighthouse nested"]
     end
 
@@ -44,7 +44,7 @@ flowchart TB
     end
 
     subgraph LH["lighthouse.yml"]
-        H1["Lighthouse CI — 7 URLs × 3 runs"]
+        H1["Lighthouse CI: 7 URLs × 3 runs"]
     end
 
     subgraph PD["pages-deploy.yml"]
@@ -116,7 +116,7 @@ The language key in the page schema must match the page language, and each page 
 
 ### 10: `test_sitemap_completeness`
 
-Each page must be present in the main sitemap XML file so that search engines can index the whole site structure.
+Each page must be present in the main sitemap so that search engines can index the whole site structure. `sitemap.xml` is a sitemap index; the gate follows it into its children under `sitemaps/` (one per indexed language and content type). `test_sitemap_indexable` reads the same children and fails on a child named for a locale outside `_data/seo/locale-indexing.json`.
 
 ### 11: `test_lang_no_leakage`
 
@@ -150,7 +150,7 @@ coverage report \
 coverage report --fail-under=94
 ```
 
-CI runs the unit suite once, after `./build.sh`, so the smoke suites that need `public/` execute. Both gates read that run's coverage: `postbuild_lib` and `build_translations` at 100 %, and all of `scripts/` at 94 % or more.
+CI runs the unit suite once, after `./build.sh`, so the smoke suites that need `public/` execute. Both gates read that run's coverage: `postbuild_lib` and `build_translations` at 100 %, and all of `scripts/` at 100 % too, with no `# pragma: no cover` (the only exclusion is the `if __name__ == "__main__":` line, configured in `pyproject.toml`).
 
 ### `ruff check scripts/ tests/`
 
@@ -174,10 +174,10 @@ The tool checks key pages across multiple runs to verify performance, and a week
 
 | Category | Warn | Error |
 |---|---|---|
-| Performance | <0.90 | — |
-| Accessibility | — | <0.95 |
-| Best Practices | — | <0.95 |
-| SEO | — | <0.95 |
+| Performance | <0.90 | - |
+| Accessibility | - | <0.95 |
+| Best Practices | - | <0.95 |
+| SEO | - | <0.95 |
 
 ### `lighthouse.yml`
 

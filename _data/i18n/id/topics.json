@@ -1,5 +1,5 @@
 {
-  "_comment": "Topic-cluster titles + ledes for the Indonesian edition. DRAFT — pending native-speaker review.",
+  "_comment": "Topic-cluster titles + ledes for the Indonesian edition. DRAFT: pending native-speaker review.",
   "post-quantum-cryptography": {
     "title": "Kriptografi pasca-kuantum",
     "lede": "Kriptografi berbasis lattice, standar NIST PQC, pembayaran tahan-kuantum, dan ancaman «harvest now, decrypt later». Catatan riset, pustaka sumber terbuka, dan playbook migrasi untuk tim keamanan di layanan keuangan."
@@ -10,11 +10,11 @@
   },
   "applied-ai-banking": {
     "title": "AI terapan di perbankan",
-    "lede": "AI generatif, LLM multimodal, model suara dan ucapan — dan bagaimana semua ini menata ulang operasi perbankan, layanan pelanggan, dan rekayasa produk di institusi Tier-1."
+    "lede": "AI generatif, LLM multimodal, model suara dan ucapan: dan bagaimana semua ini menata ulang operasi perbankan, layanan pelanggan, dan rekayasa produk di institusi Tier-1."
   },
   "rust-open-source": {
-    "title": "Rust & Sumber terbuka",
-    "lede": "Pustaka Rust sumber terbuka yang saya tulis dan pelihara: logging, generasi kode, tanggal-waktu, primitif kriptografi, KEM berbasis Kyber, dan generator situs statis Rust."
+    "title": "Sumber terbuka dan alat pengembang",
+    "lede": "Artikel dan analisis: Sumber terbuka dan alat pengembang."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & Aset digital",
@@ -72,15 +72,39 @@
     {
       "name": "Sumber terbuka dan kriya",
       "lede": "Pustaka Rust, primitif blockchain, dan disiplin rekayasa sumber terbuka di baliknya."
+    },
+    {
+      "name": "Sains dan budaya",
+      "lede": "Artikel dan analisis: Sains dan budaya."
     }
   ],
-  "_hub_lede": "Empat pilar, empat belas gugus topik, setiap artikel bertanggal. Pilih satu benang dan telusuri sepanjang arsip.",
+  "_hub_lede": "Pilih satu benang dan telusuri sepanjang arsip.",
   "_banner_word": "spanduk topik",
   "_kpi": [
     "Pilar",
     "Gugus topik",
-    "Artikel terindeks"
+    "Artikel dalam topik"
   ],
   "_article_count": "{n} artikel",
-  "_pillar_kicker": "PILAR"
+  "_pillar_kicker": "PILAR",
+  "open-finance-digital-identity": {
+    "title": "Keuangan terbuka dan identitas digital",
+    "lede": "Artikel dan analisis: Keuangan terbuka dan identitas digital."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Keamanan siber dan rekayasa aman",
+    "lede": "Artikel dan analisis: Keamanan siber dan rekayasa aman."
+  },
+  "quantum-computing-science": {
+    "title": "Komputasi kuantum dan sains",
+    "lede": "Artikel dan analisis: Komputasi kuantum dan sains."
+  },
+  "physical-ai-robotics": {
+    "title": "AI fisik dan robotika",
+    "lede": "Artikel dan analisis: AI fisik dan robotika."
+  },
+  "culture-society": {
+    "title": "Budaya dan masyarakat",
+    "lede": "Artikel dan analisis: Budaya dan masyarakat."
+  }
 }

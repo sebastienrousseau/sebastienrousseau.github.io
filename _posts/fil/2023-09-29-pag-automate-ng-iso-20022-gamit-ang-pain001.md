@@ -88,7 +88,7 @@ site_last_updated: "2023-09-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "pain001 is an open-source Python library that generates ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML from CSV or SQLite input, validates output against the XSD schema, and computes CtrlSum and NbOfTxs automatically — supporting both SEPA SCT and CBPR+ cross-border message formats."
+excerpt: "pain001 is an open-source Python library that generates ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML from CSV or SQLite input, validates output against the XSD schema, and computes CtrlSum and NbOfTxs automatically: supporting both SEPA SCT and CBPR+ cross-border message formats."
 last_reviewed: "2026-05-24"
 ---
 
@@ -97,7 +97,7 @@ last_reviewed: "2026-05-24"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Ang <a href="https://pain001.com/">pain001</a> ay open-source Python library na bumabasa ng payment data mula sa CSV o SQLite file at bumubuo ng ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML, vini-validate ang output laban sa ISO 20022 XSD schema, at awtomatikong kino-compute ang <code>CtrlSum</code> at <code>NbOfTxs</code>. Suportado nito ang parehong SEPA Credit Transfer at CBPR+ cross-border message variants.</p>
 <p class="post-lead-heading"><strong>Mahahalagang punto</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Istruktura ng pain.001.001.09 message.</strong> Ang CustomerCreditTransferInitiation message ay may tatlong hierarchical blocks: <code>GrpHdr</code> (Group Header, 1 kada file), <code>PmtInf</code> (Payment Information, 1..n), at <code>CdtTrfTxInf</code> (Credit Transfer Transaction, 1..n kada PmtInf) — direktang mina-map ng pain001 ang CSV columns sa mga block na ito.</li>
+  <li><strong>Istruktura ng pain.001.001.09 message.</strong> Ang CustomerCreditTransferInitiation message ay may tatlong hierarchical blocks: <code>GrpHdr</code> (Group Header, 1 kada file), <code>PmtInf</code> (Payment Information, 1..n), at <code>CdtTrfTxInf</code> (Credit Transfer Transaction, 1..n kada PmtInf): direktang mina-map ng pain001 ang CSV columns sa mga block na ito.</li>
   <li><strong>XSD validation sa generation time.</strong> Vini-validate ng pain001 ang bawat generated XML document laban sa opisyal na ISO 20022 pain.001.001.09 XSD bago isulat ang output, kaya nahuhuli ang nawawalang mandatory elements at type violations bago makarating ang file sa bangko.</li>
   <li><strong>Awtomatikong kino-compute ang CtrlSum.</strong> Ang control sum, o kabuuang instructed amount sa lahat ng transactions, at ang transaction count ay kinukuha programmatically mula sa input data. Inaalis nito ang karaniwang error ng manually calculated total na hindi tugma sa aktwal na transaction list.</li>
   <li><strong>SEPA at CBPR+ sa iisang library.</strong> Suportado ang SEPA Credit Transfer (EPC SCT rulebook, EUR zone) at CBPR+ (SWIFT cross-border payments, mandatory mula Nobyembre 2025 para sa correspondent banks) sa pamamagitan ng message-type configuration parameter.</li>
@@ -109,12 +109,12 @@ last_reviewed: "2026-05-24"
 > **Executive Summary / Mahahalagang punto**
 >
 > - Ang **ISO 20022 pain.001** (CustomerCreditTransferInitiation) ay structured XML message format para magsimula ng credit transfers sa ilalim ng SEPA (EPC SCT rulebook) at CBPR+ (cross-border messaging standard ng SWIFT, mandatory para sa correspondent banks mula Nobyembre 2025).
-> - Binabasa ng **[pain001 ⧉][00]** ang payment data mula sa CSV o SQLite, mina-map ang rows sa hierarchy ng pain.001.001.09 message (GrpHdr -> PmtInf -> CdtTrfTxInf), at nagre-render ng conformant XML file gamit ang templated generator — tatlong linya ng Python mula data hanggang validated XML.
+> - Binabasa ng **[pain001 ⧉][00]** ang payment data mula sa CSV o SQLite, mina-map ang rows sa hierarchy ng pain.001.001.09 message (GrpHdr -> PmtInf -> CdtTrfTxInf), at nagre-render ng conformant XML file gamit ang templated generator: tatlong linya ng Python mula data hanggang validated XML.
 > - Tumatakbo ang **XSD validation** sa bawat generated file bago isulat ang output; naglalabas ang library ng descriptive exception na tumutukoy sa failing element, cardinality, o type mismatch, kaya nahuhuli ang errors sa generation time sa halip na sa bank submission.
-> - Kino-compute ang **CtrlSum at NbOfTxs** mula sa transaction set, hindi manu-manong ini-input — inaalis nito ang pinakakaraniwang sanhi ng payment file rejection sa SEPA at CBPR+ processing gateways.
+> - Kino-compute ang **CtrlSum at NbOfTxs** mula sa transaction set, hindi manu-manong ini-input: inaalis nito ang pinakakaraniwang sanhi ng payment file rejection sa SEPA at CBPR+ processing gateways.
 > - Suportado ang parehong **SEPA Credit Transfer** (EUR, sa loob ng SEPA zone) at **CBPR+** (cross-border, multi-currency) message variants sa pamamagitan ng `message_type` parameter, habang internal na hinahandle ang field-level validation differences.
 
-Ang [**pain001 ⧉**][00] ay open-source Python library para bumuo ng ISO 20022 payment initiation files. Binabasa nito ang payment data mula sa structured input (CSV o SQLite), vini-validate ang data, nagre-render ng conformant pain.001.001.09 XML document, at vini-validate ang output laban sa ISO 20022 XSD schema — lahat sa isang function call.
+Ang [**pain001 ⧉**][00] ay open-source Python library para bumuo ng ISO 20022 payment initiation files. Binabasa nito ang payment data mula sa structured input (CSV o SQLite), vini-validate ang data, nagre-render ng conformant pain.001.001.09 XML document, at vini-validate ang output laban sa ISO 20022 XSD schema: lahat sa isang function call.
 
 Inilalarawan ng artikulong ito ang istruktura ng ISO 20022 pain.001 message, kung paano mina-map ng pain001 ang input data sa message elements, ang validation pipeline, at ang configuration options para sa SEPA kumpara sa CBPR+.
 
@@ -122,7 +122,7 @@ Inilalarawan ng artikulong ito ang istruktura ng ISO 20022 pain.001 message, kun
 
 May tatlong antas ang ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) message:
 
-**GrpHdr** (Group Header) — isa kada file:
+**GrpHdr** (Group Header): isa kada file:
 
 | Element | Paglalarawan | Halimbawa |
 |---|---|---|
@@ -132,18 +132,18 @@ May tatlong antas ang ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiatio
 | `CtrlSum` | Kabuuan ng lahat ng instructed amounts | `15000.00` |
 | `InitgPty/Nm` | Pangalan ng initiating party | `Acme Corp` |
 
-**PmtInf** (Payment Information) — isa o higit pa kada file; pinapangkat ang transactions ayon sa debtor account at payment date:
+**PmtInf** (Payment Information): isa o higit pa kada file; pinapangkat ang transactions ayon sa debtor account at payment date:
 
 | Element | Paglalarawan |
 |---|---|
 | `PmtInfId` | Payment information identifier |
-| `PmtMtd` | Payment method — laging `TRF` para sa credit transfer |
+| `PmtMtd` | Payment method: laging `TRF` para sa credit transfer |
 | `ReqdExctnDt/Dt` | Requested execution date |
 | `Dbtr/Nm` | Pangalan ng debtor (sender) |
 | `DbtrAcct/Id/IBAN` | IBAN ng debtor |
 | `DbtrAgt/FinInstnId/BICFI` | BIC ng debtor bank |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — isa o higit pa kada PmtInf block:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): isa o higit pa kada PmtInf block:
 
 | Element | Paglalarawan |
 |---|---|
@@ -252,7 +252,7 @@ Naging mandatory ang CBPR+ compliance para sa SWIFT correspondent banking noong 
 ## Mga madalas itanong
 
 **Ano ang pagkakaiba ng pain.001 at pain.008?**
-Ang pain.001 (CustomerCreditTransferInitiation) ay nagsisimula ng credit transfer — dine-debit ng bangko ng sender ang account ng sender at kine-credit ang receiver. Ang pain.008 (CustomerDirectDebitInitiation) ay nagsisimula ng direct debit — kinokolekta ng bangko ng creditor ang pondo mula sa debtor. Ang pain001 library ay gumagawa lamang ng pain.001 files.
+Ang pain.001 (CustomerCreditTransferInitiation) ay nagsisimula ng credit transfer: dine-debit ng bangko ng sender ang account ng sender at kine-credit ang receiver. Ang pain.008 (CustomerDirectDebitInitiation) ay nagsisimula ng direct debit: kinokolekta ng bangko ng creditor ang pondo mula sa debtor. Ang pain001 library ay gumagawa lamang ng pain.001 files.
 
 **Aling ISO 20022 version ang target ng pain001?**
 Ang pangunahing target ay pain.001.001.09, ang version na kailangan para sa CBPR+ at iniutos ng EPC para sa bagong SEPA implementations. Sinusuportahan din ng library ang pain.001.001.03, ang legacy SEPA version, sa pamamagitan ng `payment_initiation_message_type` parameter para sa mga organisasyong gumagamit pa rin ng mas lumang bank interfaces.
@@ -266,9 +266,9 @@ Nagtataas ang pain001 ng `pain001.exceptions.ValidationError` kasama ang lxml va
 ## Mga sanggunian
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

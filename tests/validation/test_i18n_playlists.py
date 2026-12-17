@@ -4,8 +4,8 @@
 
 """Gate: every active language ships a complete /playlists/ catalogue.
 
-The /playlists/ page is generated from ``scripts/lib/_playlist_copy.py``
-— 39 cards, a featured band, five lane heads, a seven-question FAQ and a
+The /playlists/ page is generated from ``scripts/lib/_playlist_copy.py``:
+39 cards, a featured band, five lane heads, a seven-question FAQ and a
 device aside. Because all of that lives inside ``<main>``, the EN-leakage
 gate (``test_lang_no_leakage.py``, which deliberately scopes to chrome)
 could not see it, and the whole body shipped in English on all 34
@@ -14,11 +14,11 @@ localized trees while the page's ``<title>`` claimed otherwise.
 This gate closes that hole. For every active non-EN language it checks
 ``_data/i18n/<code>/playlists.json`` against the English reference:
 
-  * same key set — every UI string, lane, card id, FAQ row and device;
+  * same key set: every UI string, lane, card id, FAQ row and device;
   * ``{title}`` placeholder preserved in the three strings that
     interpolate a playlist name;
   * values safe to splice into HTML (no raw ``<`` or ``"``);
-  * prose actually translated — a paragraph, blurb, FAQ answer or
+  * prose actually translated: a paragraph, blurb, FAQ answer or
     heading that is byte-identical to the English is a gap, not a
     choice.
 
@@ -31,7 +31,7 @@ Run from repo root: ``python3 tests/validation/test_i18n_playlists.py``.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))

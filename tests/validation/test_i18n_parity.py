@@ -18,7 +18,7 @@ This is the parity gate for the multi-language rollout. For every
      becomes "match every EN static page".)
   4. No two articles in the same language share the same translated
      slug (would collide on case-insensitive filesystems).
-  5. The inverse map is unique — no two EN slugs collapse to the
+  5. The inverse map is unique: no two EN slugs collapse to the
      same translated slug.
   6. Every translated slug is ASCII-only, lowercase, hyphen-joined,
      length ≤ 90 chars.
@@ -30,7 +30,7 @@ if a translation goes missing.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -149,7 +149,7 @@ def main() -> int:
     all_problems: list[str] = []
     languages = [lang for lang in _lang_registry.active() if lang.code != "en"]
     if not languages:
-        print("warn: no active non-EN languages — nothing to check", file=sys.stderr)
+        print("warn: no active non-EN languages, nothing to check", file=sys.stderr)
         return 0
     for lang in languages:
         all_problems.extend(check_language(lang))

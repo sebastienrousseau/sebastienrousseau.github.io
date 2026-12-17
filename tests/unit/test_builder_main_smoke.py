@@ -4,7 +4,7 @@
 """Run ``main()`` on the big builder scripts against a disposable clone
 of the build tree.
 
-Each test is a single ``main()`` invocation — deliberately
+Each test is a single ``main()`` invocation: deliberately
 unsophisticated. The pay-off is coverage: each main() walks 100+ to
 1000+ lines of branchy logic that is untouchable from a unit test
 without a vast fixture.
@@ -19,12 +19,12 @@ failed in a full run for exactly that reason. CI only hid it by
 partitioning the suite across shards.
 
 Worse, two builders anchor on ``__file__`` rather than the CWD and so
-wrote into committed source — ``gen_layouts`` into ``_layouts/`` and
+wrote into committed source: ``gen_layouts`` into ``_layouts/`` and
 ``gen_articles`` into ``_posts/articles.md``. A test run left the repo
 dirty, which ADR-0003 and ``_copy_root_posts`` below already forbade for
 the enrichers but nothing enforced for the rest.
 
-The whole unit session now runs inside a disposable clone of the tree —
+The whole unit session now runs inside a disposable clone of the tree:
 see ``tests/unit/conftest.py``, which also gates the property: the run
 fails if any test leaves the real ``public/`` altered or a tracked file
 dirty. Scoping the clone per-module was not enough; a first pass at this
@@ -50,14 +50,14 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not PUBLIC.is_dir() or not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built — run ./build.sh first",
+    reason="public/ not built: run ./build.sh first",
 )
 
 
 def _copy_root_posts(tmp_path: Path) -> Path:
     """Copy the root-level dated posts into an isolated working dir so the
     in-place enrichers (post_enrich, topic_link) can run with full coverage
-    WITHOUT mutating committed source — see ADR-0003."""
+    WITHOUT mutating committed source: see ADR-0003."""
     work = tmp_path / "_posts"
     work.mkdir()
     for md in POSTS.glob("*.md"):
@@ -203,7 +203,7 @@ def test_fix_cdn_urls_main_runs(capsys):
 
 @SKIP_IF_NO_BUILD
 def test_validate_jsonld_main_runs(monkeypatch):
-    """Run the JSON-LD validator. Exits non-zero if defects found —
+    """Run the JSON-LD validator. Exits non-zero if defects found:
     expects a clean tree here. main() uses argparse so we need to
     blank sys.argv."""
     import validate_jsonld
@@ -226,13 +226,13 @@ def test_jsonld_diff_main_runs():
 
 # ---------------------------------------------------------------------------
 # Generators whose main() was not previously smoked. Together these were the
-# largest remaining coverage gap in the tree — nine files, ~1,100 statements,
+# largest remaining coverage gap in the tree: nine files, ~1,100 statements,
 # every one of them writing real pages on every build with no test running
 # the code that writes them.
 #
 # Same contract as the block above: one main() call each, deliberately
 # unsophisticated, against the session's disposable clone. The assertion is
-# only that the entry point completes — the interesting behaviour is unit
+# only that the entry point completes: the interesting behaviour is unit
 # tested elsewhere. What these buy is the branchy assembly code in between,
 # which no unit test can reach without exactly this fixture.
 # ---------------------------------------------------------------------------
@@ -244,7 +244,7 @@ def _isolated_tree(tmp_path: Path) -> Path:
     The session sandbox in conftest is shared by every test, so a builder that
     writes into it leaves that state for whatever runs next. These builders
     emit pages carrying inline JSON-LD whose sha256 tokens are stamped into
-    each page's CSP by a *later* postbuild pass — so their raw output is
+    each page's CSP by a *later* postbuild pass, so their raw output is
     legitimately CSP-incoherent until that pass runs. Writing it into the
     shared sandbox made test_csp_strict_passes fail with 6,862 defects: the
     exact order-dependence the sandbox exists to prevent, reintroduced.
@@ -279,11 +279,11 @@ def _sandbox_module(mod, monkeypatch, tree: Path) -> None:
     """Repoint a builder's absolute Path constants at ``tree``.
 
     conftest already repoints modules, but it walks ``sys.modules`` in
-    ``pytest_runtest_setup`` — i.e. *between* tests. A module first imported
+    ``pytest_runtest_setup``: i.e. *between* tests. A module first imported
     inside the test that uses it misses that pass and keeps real-repo paths,
     so its main() writes into the committed tree. That is what the isolation
     gate caught here: build_tag_landings rewrote 1,855 real files. They were
-    byte-identical, so only mtimes moved — invisible without the gate.
+    byte-identical, so only mtimes moved: invisible without the gate.
 
     Repointing explicitly, at the top of each test, removes the ordering
     dependency instead of relying on import luck.
@@ -403,8 +403,8 @@ def test_build_changelog_main_runs(monkeypatch, tmp_path):
 
 # ---------------------------------------------------------------------------
 # Audit / maintenance entry points. Same contract and isolation as the block
-# above; every one of these reads and writes only local files — no network,
-# no subprocess — so a main() call is safe inside a private tree.
+# above; every one of these reads and writes only local files (no network,
+# no subprocess) so a main() call is safe inside a private tree.
 #
 # Their argparse mains read sys.argv, which under pytest holds pytest's own
 # arguments, so argv is blanked as well.
@@ -530,7 +530,7 @@ def test_pick_banner_main_lists(monkeypatch, tmp_path):
 
 @SKIP_IF_NO_BUILD
 def test_automate_tags_main_runs(monkeypatch, tmp_path):
-    """Rewrites the tags line across every post and locale — in a private tree."""
+    """Rewrites the tags line across every post and locale: in a private tree."""
     import automate_tags
 
     _sandbox_module(automate_tags, monkeypatch, _isolated_tree(tmp_path))

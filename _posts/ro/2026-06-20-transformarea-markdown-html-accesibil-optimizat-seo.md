@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometrie arhitecturală sub lumină structurată — simbolizând rolul HTML Generator ca pipeline compilat Markdown-to-HTML pentru infrastructură de publicare accesibilă, optimizată SEO și izolată în sandbox"
+banner_alt: "Geometrie arhitecturală sub lumină structurată: simbolizând rolul HTML Generator ca pipeline compilat Markdown-to-HTML pentru infrastructură de publicare accesibilă, optimizată SEO și izolată în sandbox"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator este o bibliotecă Rust care transformă Markdown în HTML conform WCAG, optimizat SEO și îmbogățit cu JSON-LD — accesibilitate ca și cod, suport MathML și Mermaid, execuție izolată în sandbox WebAssembly pentru publicare corporativă sigură."
+description: "HTML Generator este o bibliotecă Rust care transformă Markdown în HTML conform WCAG, optimizat SEO și îmbogățit cu JSON-LD: accesibilitate ca și cod, suport MathML și Mermaid, execuție izolată în sandbox WebAssembly pentru publicare corporativă sigură."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator este o bibliotecă Rust care transformă Markdown în HTML conform WCAG, optimizat SEO și îmbogățit cu JSON-LD — accesibilitate ca și cod, suport MathML și Mermaid, execuție izolată în sandbox WebAssembly pentru publicare corporativă sigură."
+item_description: "HTML Generator este o bibliotecă Rust care transformă Markdown în HTML conform WCAG, optimizat SEO și îmbogățit cu JSON-LD: accesibilitate ca și cod, suport MathML și Mermaid, execuție izolată în sandbox WebAssembly pentru publicare corporativă sigură."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator este o bibliotecă Rust care transformă Markdown în HTML conform WCAG, optimizat SEO și îmbogățit cu JSON-LD — accesibilitate ca și cod, suport MathML și Mermaid, execuție izolată în sandbox WebAssembly pentru publicare corporativă sigură."
+twitter_description: "HTML Generator este o bibliotecă Rust care transformă Markdown în HTML conform WCAG, optimizat SEO și îmbogățit cu JSON-LD: accesibilitate ca și cod, suport MathML și Mermaid, execuție izolată în sandbox WebAssembly pentru publicare corporativă sigură."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator este un compilator Markdown-to-HTML scris integral în Rust, care impune conformitatea WCAG 2.1 AA la momentul compilării, injectează JSON-LD conform schemei, redă nativ MathML și SVG Mermaid și izolează parsarea într-un sandbox WebAssembly — transformând publicarea într-un plan de control compilat pentru accesibilitate, SEO și securitate ICT.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator este un compilator Markdown-to-HTML scris integral în Rust, care impune conformitatea WCAG 2.1 AA la momentul compilării, injectează JSON-LD conform schemei, redă nativ MathML și SVG Mermaid și izolează parsarea într-un sandbox WebAssembly: transformând publicarea într-un plan de control compilat pentru accesibilitate, SEO și securitate ICT.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Răspuns rapid.</strong> Ce este HTML Generator într-o singură propoziție?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-În 2026, conținutul web este consumat în aceeași măsură de crawlerele AI de căutare, motoarele de căutare bazate pe LLM și pipeline-urile Retrieval-Augmented Generation (RAG), cât și de cititorii umani. HTML-ul plat sau malformat compromite vizibilitatea pentru mașini, iar nerespectarea reglementărilor globale stricte, precum [Actul European privind Accesibilitatea (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) și [ADA Title III din SUA](https://www.ada.gov/topics/title-iii/), constituie în prezent o răspundere civilă neechivocă. [HTML Generator](https://github.com/sebastienrousseau/html-generator) este o bibliotecă Rust de înaltă performanță concepută să elimine aceste deficiențe — la nivelul compilatorului, nu prin corecții post-implementare.
+În 2026, conținutul web este consumat în aceeași măsură de crawlerele AI de căutare, motoarele de căutare bazate pe LLM și pipeline-urile Retrieval-Augmented Generation (RAG), cât și de cititorii umani. HTML-ul plat sau malformat compromite vizibilitatea pentru mașini, iar nerespectarea reglementărilor globale stricte, precum [Actul European privind Accesibilitatea (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) și [ADA Title III din SUA](https://www.ada.gov/topics/title-iii/), constituie în prezent o răspundere civilă neechivocă. [HTML Generator](https://github.com/sebastienrousseau/html-generator) este o bibliotecă Rust de înaltă performanță concepută să elimine aceste deficiențe: la nivelul compilatorului, nu prin corecții post-implementare.
 
 ## Răspuns rapid
 
-**Ce este HTML Generator într-o singură propoziție?** HTML Generator este un compilator Markdown-to-HTML open-source, scris integral în Rust, care impune conformitatea [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) la momentul compilării, generează automat repere semantice și atribute ARIA, injectează metadate [JSON-LD](https://json-ld.org/) conforme cu schema din frontmatter YAML, redă diagrame Mermaid și expresii matematice în SVG accesibil și MathML și rulează într-un sandbox [WebAssembly](https://webassembly.org/) — transformând publicarea corporativă într-un plan de control compilat, de calitate fiduciară.
+**Ce este HTML Generator într-o singură propoziție?** HTML Generator este un compilator Markdown-to-HTML open-source, scris integral în Rust, care impune conformitatea [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) la momentul compilării, generează automat repere semantice și atribute ARIA, injectează metadate [JSON-LD](https://json-ld.org/) conforme cu schema din frontmatter YAML, redă diagrame Mermaid și expresii matematice în SVG accesibil și MathML și rulează într-un sandbox [WebAssembly](https://webassembly.org/): transformând publicarea corporativă într-un plan de control compilat, de calitate fiduciară.
 
 ## Rezumat executiv
 
-Redarea Markdown pare trivială. HTML-ul de calitate publicistică este o problemă de conformitate. În iunie 2026, fiecare punct de contact corporativ — portaluri de relații cu investitorii, depuneri de rapoarte de reglementare, documentație pentru clienți, referințe API, patrimonii de marketing — este procesat atât de oameni, cât și de mașini. Două presiuni se ciocnesc pe fiecare pagină: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) și [ADA Title III](https://www.ada.gov/topics/title-iii/) transformă accesibilitatea într-o expunere juridică la nivel de consiliu de administrație, în timp ce ingestia AI și pipeline-urile RAG recompensează outputul structurat și ușor de interpretat de mașini. Bibliotecile Markdown standard produc HTML plat care eșuează la ambele verificări. HTML Generator tratează generarea documentelor ca un pipeline compilat: validarea WCAG este o eroare de compilare, JSON-LD provine din frontmatter YAML fără marcare manuală, MathML și Mermaid se redau accesibil, iar întregul motor este livrat ca target WebAssembly, astfel că parsarea documentelor neîncredere rămâne izolată față de gazdă.
+Redarea Markdown pare trivială. HTML-ul de calitate publicistică este o problemă de conformitate. În iunie 2026, fiecare punct de contact corporativ (portaluri de relații cu investitorii, depuneri de rapoarte de reglementare, documentație pentru clienți, referințe API, patrimonii de marketing) este procesat atât de oameni, cât și de mașini. Două presiuni se ciocnesc pe fiecare pagină: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) și [ADA Title III](https://www.ada.gov/topics/title-iii/) transformă accesibilitatea într-o expunere juridică la nivel de consiliu de administrație, în timp ce ingestia AI și pipeline-urile RAG recompensează outputul structurat și ușor de interpretat de mașini. Bibliotecile Markdown standard produc HTML plat care eșuează la ambele verificări. HTML Generator tratează generarea documentelor ca un pipeline compilat: validarea WCAG este o eroare de compilare, JSON-LD provine din frontmatter YAML fără marcare manuală, MathML și Mermaid se redau accesibil, iar întregul motor este livrat ca target WebAssembly, astfel că parsarea documentelor neîncredere rămâne izolată față de gazdă.
 
 ## Concluzii cheie
 
-- **Accesibilitatea ca și cod este noul standard de bază.** EAA impune accesibilitatea pentru serviciile digitale destinate consumatorilor. HTML Generator evaluează arborele documentului la momentul compilării, generând automat repere semantice și atribute ARIA — mai puține corecții post-implementare, bugete de remediere reduse, niciun text alternativ lipsă ajuns în producție.
+- **Accesibilitatea ca și cod este noul standard de bază.** EAA impune accesibilitatea pentru serviciile digitale destinate consumatorilor. HTML Generator evaluează arborele documentului la momentul compilării, generând automat repere semantice și atribute ARIA: mai puține corecții post-implementare, bugete de remediere reduse, niciun text alternativ lipsă ajuns în producție.
 - **Date structurate pentru descoperire AI.** Căutarea modernă și RAG depind de metadatele interpretabile de mașini. Compilatorul parsează frontmatter YAML și injectează [JSON-LD conform Schema.org](https://schema.org/) direct în antetul documentului, făcând conținutul pe deplin interpretabil de [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) și crawlerele bazate pe LLM.
-- **Excelență în publicarea de conținut tehnic.** Publicarea tehnică nu înseamnă text plat. HTML Generator compilează extensiile matematice raw Markdown în [MathML](https://www.w3.org/Math/) accesibil și redă diagramele [Mermaid.js](https://mermaid.js.org/) în SVG responsiv — ambele păstrând structura conformă WCAG, fără a recurge la imagini opace.
-- **Izolare WebAssembly.** Parsarea Markdown neîncredere reprezintă un risc de securitate. Prin targetarea [WASM](https://webassembly.org/), HTML Generator execută codul într-un sandbox izolat, care previne execuția arbitrară de cod și protejează sistemul gazdă — satisfăcând direct obligațiile de securitate ICT din [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
+- **Excelență în publicarea de conținut tehnic.** Publicarea tehnică nu înseamnă text plat. HTML Generator compilează extensiile matematice raw Markdown în [MathML](https://www.w3.org/Math/) accesibil și redă diagramele [Mermaid.js](https://mermaid.js.org/) în SVG responsiv: ambele păstrând structura conformă WCAG, fără a recurge la imagini opace.
+- **Izolare WebAssembly.** Parsarea Markdown neîncredere reprezintă un risc de securitate. Prin targetarea [WASM](https://webassembly.org/), HTML Generator execută codul într-un sandbox izolat, care previne execuția arbitrară de cod și protejează sistemul gazdă: satisfăcând direct obligațiile de securitate ICT din [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
 - **Protecție fiduciară pentru consiliile de administrație.** Neconformitatea tehnică a intrat în sala de consiliu. Standardizarea pe un motor HTML compilat protejează directorii și managementul superior de expunerea civilă și de reglementare personală sub DORA, EAA și ADA Title III.
 
 **Lectură recomandată:** [De ce YAML are nevoie de un stac Rust mai sigur pentru AI, MCP și infrastructura financiară în 2026](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), Un generator de site-uri statice securizat implicit pentru publicarea în era AI în 2026, [CloudCDN: Un plan open-source pentru edge-ul nativ AI în 2026](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ Redarea Markdown pare trivială. HTML-ul de calitate publicistică este o proble
 
 Patrimoniile web corporative, bibliotecile de documentație și centrele de asistență pentru produse sunt puncte de contact digitale critice. Ele sunt supuse acum la două presiuni intense și convergente.
 
-Prima este **ingestia și vizibilitatea pentru AI**. Conținutul este din ce în ce mai procesat de modele lingvistice de mari dimensiuni și pipeline-uri Retrieval-Augmented Generation. HTML-ul plat sau malformat dezorientează parsarea crawlerelor, lăsând cercetarea corporativă și documentația invizibile pentru paradigmele moderne de căutare — inclusiv [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), navigarea [ChatGPT](https://chat.openai.com/) și agenții RAG de întreprindere.
+Prima este **ingestia și vizibilitatea pentru AI**. Conținutul este din ce în ce mai procesat de modele lingvistice de mari dimensiuni și pipeline-uri Retrieval-Augmented Generation. HTML-ul plat sau malformat dezorientează parsarea crawlerelor, lăsând cercetarea corporativă și documentația invizibile pentru paradigmele moderne de căutare: inclusiv [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), navigarea [ChatGPT](https://chat.openai.com/) și agenții RAG de întreprindere.
 
 A doua este **legislația globală strictă privind accesibilitatea**. Sub incidența [Actului European privind Accesibilitatea](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (pe deplin aplicabil din iunie 2025) și a [ADA Title III din SUA](https://www.ada.gov/topics/title-iii/), platformele de publicare corporativă trebuie să garanteze accesibilitatea digitală completă. Nerespectarea [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) nu mai este o omisiune inginerească; este o răspundere civilă și de reglementare care a generat acorduri de soluționare de mai multe milioane de dolari.
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) abordează direct ambele presiuni. Este o bibliotecă Rust thread-safe, concepută să transforme Markdown în HTML accesibil, optimizat SEO și structurat. Prin tratarea generării documentelor ca un pipeline compilat, motorul oferă un **Return on Resilience (RoR)** ridicat — protejând bilanțurile de litigiile privind accesibilitatea și maximizând în același timp lizibilitatea pentru mașini în vederea descoperirii AI.
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) abordează direct ambele presiuni. Este o bibliotecă Rust thread-safe, concepută să transforme Markdown în HTML accesibil, optimizat SEO și structurat. Prin tratarea generării documentelor ca un pipeline compilat, motorul oferă un **Return on Resilience (RoR)** ridicat: protejând bilanțurile de litigiile privind accesibilitatea și maximizând în același timp lizibilitatea pentru mașini în vederea descoperirii AI.
 
 ## 02. Arhitectura HTML Generator din perspectiva anului 2026
 
@@ -183,7 +183,7 @@ HTML-ul plat lipsește, de regulă, de trei lucruri.
 2. **Semantică explicită a tabelelor.** Tabelele Markdown standard sunt rareori redate cu atributele corecte de tip `<th>` scope și `<tbody>`, necesare pentru parsarea accesibilă.
 3. **Metadate interpretabile de mașini.** HTML standard nu conține cârligele JSON-LD de care depind platformele moderne de căutare AI și sistemele de ingestie RAG.
 
-HTML Generator rezolvă această problemă prin parsarea Markdown într-un **Abstract Syntax Tree (AST)**. Motorul evaluează structura documentului înainte de a emite HTML, validând imbricarea titlurilor, injectând atributele ARIA corespunzătoare și asigurând că fiecare element media conține text alternativ — transformând accesibilitatea dintr-un audit manual într-o invariantă garantată la momentul compilării.
+HTML Generator rezolvă această problemă prin parsarea Markdown într-un **Abstract Syntax Tree (AST)**. Motorul evaluează structura documentului înainte de a emite HTML, validând imbricarea titlurilor, injectând atributele ARIA corespunzătoare și asigurând că fiecare element media conține text alternativ: transformând accesibilitatea dintr-un audit manual într-o invariantă garantată la momentul compilării.
 
 ## 05. Proiectarea unui pipeline de compilare cu accesibilitate ca și cod
 
@@ -223,19 +223,19 @@ graph TD
 
 Conformitatea modernă privind accesibilitatea și securitatea web sunt probleme obligatorii la nivelul consiliului de administrație. Managementul superior trebuie să abordeze infrastructura de publicare prin prisma riscului juridic, a protejării resurselor financiare și a expunerii de reglementare.
 
-- **Actul European privind Accesibilitatea (EAA).** Impune mandate de conformitate direct obligatorii din punct de vedere juridic pentru portalurile digitale publice și private. Neconformitatea poate genera penalități financiare severe, litigii civile și retragerea imediată a activului de pe piața UE. Prin integrarea accesibilității ca și cod, consiliile de administrație pot certifica că un cod neconform nu poate fi livrat — transformând remedierea reactivă într-un scut juridic structural.
+- **Actul European privind Accesibilitatea (EAA).** Impune mandate de conformitate direct obligatorii din punct de vedere juridic pentru portalurile digitale publice și private. Neconformitatea poate genera penalități financiare severe, litigii civile și retragerea imediată a activului de pe piața UE. Prin integrarea accesibilității ca și cod, consiliile de administrație pot certifica că un cod neconform nu poate fi livrat: transformând remedierea reactivă într-un scut juridic structural.
 - **DORA Article 6 (Medii ICT securizate).** Stabilește reguli stricte pentru securitatea mediilor ICT. Prin izolarea compilării Markdown într-un sandbox WebAssembly, organizațiile asigură că parsarea documentației încărcate de clienți sau a fluxurilor de parteneri nu poate expune serverele gazdă la execuție arbitrară de cod, protejând portalurile bancare critice.
-- **Reducerea costurilor auditurilor de conformitate.** Conformitatea tradițională privind accesibilitatea se bazează pe audituri retrospective costisitoare post-implementare — zeci de mii de dolari anual per site. Implementarea validării WCAG ca blocare la momentul compilării elimină acele costuri retrospective, mutând bugetul de conformitate de la apărare la inovare.
+- **Reducerea costurilor auditurilor de conformitate.** Conformitatea tradițională privind accesibilitatea se bazează pe audituri retrospective costisitoare post-implementare: zeci de mii de dolari anual per site. Implementarea validării WCAG ca blocare la momentul compilării elimină acele costuri retrospective, mutând bugetul de conformitate de la apărare la inovare.
 
 ## 07. Implicații pe tipuri de bănci și întreprinderi
 
 ### Bănci de importanță sistemică globală (G-SIB)
 
-G-SIB-urile operează patrimonii publice masive, multilingve, care publică mii de lucrări de cercetare, dezvăluiri de reglementare și documente de relații cu investitorii în mai multe jurisdicții. Provocarea lor este scala și paritatea multilingvă. Targetul WebAssembly al HTML Generator și motorul Rust de înalt randament permit actualizarea, compilarea și implementarea globală a bibliotecilor de cercetare localizate la scară largă în câteva secunde — fără latență de redare sau regres al accesibilității.
+G-SIB-urile operează patrimonii publice masive, multilingve, care publică mii de lucrări de cercetare, dezvăluiri de reglementare și documente de relații cu investitorii în mai multe jurisdicții. Provocarea lor este scala și paritatea multilingvă. Targetul WebAssembly al HTML Generator și motorul Rust de înalt randament permit actualizarea, compilarea și implementarea globală a bibliotecilor de cercetare localizate la scară largă în câteva secunde: fără latență de redare sau regres al accesibilității.
 
 ### Bănci de tranzacții și bănci corporative
 
-Pentru băncile de tranzacții, portalurile pentru clienți, hub-urile de documentație și ghidurile API pentru dezvoltatori sunt puncte de contact digitale critice. Compilarea acelor active prin HTML Generator înseamnă că canalele orientate către clienți nu conțin expunere XSS, niciun vector de deturnare a dependențelor și niciun deficit de accesibilitate — păstrând încrederea instituțională și reducând suprafața litigioasă.
+Pentru băncile de tranzacții, portalurile pentru clienți, hub-urile de documentație și ghidurile API pentru dezvoltatori sunt puncte de contact digitale critice. Compilarea acelor active prin HTML Generator înseamnă că canalele orientate către clienți nu conțin expunere XSS, niciun vector de deturnare a dependențelor și niciun deficit de accesibilitate: păstrând încrederea instituțională și reducând suprafața litigioasă.
 
 ### Bănci regionale și fintech-uri
 
@@ -243,7 +243,7 @@ Băncile regionale și fintech-urile agile concurează pe experiența digitală 
 
 ## 08. Foaia de parcurs pentru infrastructura de publicare
 
-Patrimoniile web publice corporative sunt o componentă esențială a rezilienței operaționale. Dependența de motoare web dinamice lente și vulnerabile, bazate pe baze de date — sau de active statice nesemnate — reprezintă un risc de afaceri inacceptabil.
+Patrimoniile web publice corporative sunt o componentă esențială a rezilienței operaționale. Dependența de motoare web dinamice lente și vulnerabile, bazate pe baze de date, sau de active statice nesemnate, reprezintă un risc de afaceri inacceptabil.
 
 Pentru a securiza punctele de contact digitale publice și a proteja bilanțurile de litigiile privind accesibilitatea, managerii superiori de tehnologie și securitate trebuie să execute o foaie de parcurs clară.
 
@@ -256,15 +256,15 @@ Pentru a securiza punctele de contact digitale publice și a proteja bilanțuril
 
 **Cum impune HTML Generator accesibilitatea?**
 
-Parsează Abstract Syntax Tree-ul HTML generat la momentul compilării, evaluând documentul față de regulile [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Dacă o regulă este încălcată — un atribut alt lipsă, un salt de titlu, un control de formular neetachetat — compilatorul oprește compilarea, tratând accesibilitatea ca o invariantă la momentul compilării, nu ca o sarcină de audit post-implementare.
+Parsează Abstract Syntax Tree-ul HTML generat la momentul compilării, evaluând documentul față de regulile [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Dacă o regulă este încălcată (un atribut alt lipsă, un salt de titlu, un control de formular neetachetat) compilatorul oprește compilarea, tratând accesibilitatea ca o invariantă la momentul compilării, nu ca o sarcină de audit post-implementare.
 
 **De ce este importantă izolarea WebAssembly?**
 
-[WebAssembly](https://webassembly.org/) permite motorului de parsare Markdown să execute codul într-un sandbox izolat, segregat de serverul gazdă. Chiar și atunci când un actor ostil încarcă un document Markdown elaborat pentru a exploata vulnerabilitățile parserului, execuția este capturată — protejând sistemele gazdă și satisfăcând obligațiile de securitate ICT din DORA Article 6.
+[WebAssembly](https://webassembly.org/) permite motorului de parsare Markdown să execute codul într-un sandbox izolat, segregat de serverul gazdă. Chiar și atunci când un actor ostil încarcă un document Markdown elaborat pentru a exploata vulnerabilitățile parserului, execuția este capturată: protejând sistemele gazdă și satisfăcând obligațiile de securitate ICT din DORA Article 6.
 
 **Cum beneficiază JSON-LD vizibilitatea în căutare în 2026?**
 
-[JSON-LD](https://json-ld.org/) furnizează metadate structurate, interpretabile de mașini, în antetul documentului. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), crawlerele Bing și agenții de căutare bazați pe LLM identifică imediat autorul, licența, data publicării și contextul semantic — depășind ambiguitatea HTML-ului standard și crescând suprafața de descoperire AI.
+[JSON-LD](https://json-ld.org/) furnizează metadate structurate, interpretabile de mașini, în antetul documentului. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), crawlerele Bing și agenții de căutare bazați pe LLM identifică imediat autorul, licența, data publicării și contextul semantic: depășind ambiguitatea HTML-ului standard și crescând suprafața de descoperire AI.
 
 **Care este publicul țintă al HTML Generator?**
 

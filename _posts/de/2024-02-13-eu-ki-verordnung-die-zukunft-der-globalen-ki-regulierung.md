@@ -20,19 +20,19 @@ Die KI-Verordnung der Europäischen Union markiert einen bedeutsamen Schritt im 
 
 ### Verbotene Praktiken und Hochrisikoanwendungen
 
-Im Kern ist die KI-Verordnung darauf ausgelegt, EU-Bürger vor potenziellen Schäden durch KI zu schützen, indem sie als inakzeptabel erachtete Praktiken untersagt — manipulative KI, die Schwachstellen ausnutzt, oder Systeme, die ein „Social Scoring" von Personen erlauben. Hochrisikoanwendungen, einschließlich in kritischen Infrastrukturen, Bildung, Beschäftigung und Strafverfolgung, werden mit strengen Anforderungen konfrontiert, die Sicherheit, Transparenz und Rechenschaftspflicht gewährleisten.
+Im Kern ist die KI-Verordnung darauf ausgelegt, EU-Bürger vor potenziellen Schäden durch KI zu schützen, indem sie als inakzeptabel erachtete Praktiken untersagt: manipulative KI, die Schwachstellen ausnutzt, oder Systeme, die ein „Social Scoring" von Personen erlauben. Hochrisikoanwendungen, einschließlich in kritischen Infrastrukturen, Bildung, Beschäftigung und Strafverfolgung, werden mit strengen Anforderungen konfrontiert, die Sicherheit, Transparenz und Rechenschaftspflicht gewährleisten.
 
 ### Innovation und KI-Kompetenz fördern
 
-Während sie Hochrisikoanwendungen reguliert, fördert die Verordnung auch Innovation — insbesondere bei KMU und Start-ups — durch Unterstützung der Entwicklung sicherer und vertrauenswürdiger KI. Sie betont die KI-Kompetenz und verlangt von Anbietern und Betreibern, sicherzustellen, dass ihr Personal angemessen geschult und sich der ethischen und operativen Aspekte der KI bewusst ist.
+Während sie Hochrisikoanwendungen reguliert, fördert die Verordnung auch Innovation, insbesondere bei KMU und Start-ups, durch Unterstützung der Entwicklung sicherer und vertrauenswürdiger KI. Sie betont die KI-Kompetenz und verlangt von Anbietern und Betreibern, sicherzustellen, dass ihr Personal angemessen geschult und sich der ethischen und operativen Aspekte der KI bewusst ist.
 
 ### Globale Implikationen: einen Standard setzen
 
-Der umfassende und nuancierte Ansatz der KI-Verordnung könnte als Vorlage für die globale KI-Regulierung dienen — ähnlich wie die DSGVO zum weltweiten Maßstab für Datenschutz geworden ist. Ihr Fokus auf einen risikobasierten Ansatz, gekoppelt mit strikten Schutzmechanismen für Grundrechte, positioniert die EU an der Spitze ethischer KI-Governance.
+Der umfassende und nuancierte Ansatz der KI-Verordnung könnte als Vorlage für die globale KI-Regulierung dienen: ähnlich wie die DSGVO zum weltweiten Maßstab für Datenschutz geworden ist. Ihr Fokus auf einen risikobasierten Ansatz, gekoppelt mit strikten Schutzmechanismen für Grundrechte, positioniert die EU an der Spitze ethischer KI-Governance.
 
 ### Transparenz und Verbraucherrechte
 
-Mit dem Fokus auf Transparenz und Verbraucherschutz schreibt die KI-Verordnung klare Offenlegungen vor, wenn Personen mit KI interagieren — insbesondere mit generativer KI, die Inhalte erzeugt oder manipuliert. Sie verankert das Recht, Beschwerden einzureichen und Erklärungen zu Entscheidungen von Hochrisiko-KI-Systemen zu erhalten, und stärkt damit die Verbraucherrechte im digitalen Zeitalter.
+Mit dem Fokus auf Transparenz und Verbraucherschutz schreibt die KI-Verordnung klare Offenlegungen vor, wenn Personen mit KI interagieren: insbesondere mit generativer KI, die Inhalte erzeugt oder manipuliert. Sie verankert das Recht, Beschwerden einzureichen und Erklärungen zu Entscheidungen von Hochrisiko-KI-Systemen zu erhalten, und stärkt damit die Verbraucherrechte im digitalen Zeitalter.
 
 ### Durchsetzung und Sanktionen
 

@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-  <p class="post-lead-tldr"><strong>本文主題:</strong> 一套類似史丹佛 AI 指數的框架,用來衡量銀行在 2026 年四大同步演進的基礎建設領域——自主式 AI、後量子密碼學、雲原生韌性與大額支付——之準備度,並提出將框架轉化為營運能力的五項董事會層級指標。</p>
+  <p class="post-lead-tldr"><strong>本文主題:</strong> 一套類似史丹佛 AI 指數的框架,用來衡量銀行在 2026 年四大同步演進的基礎建設領域（自主式 AI、後量子密碼學、雲原生韌性與大額支付）之準備度,並提出將框架轉化為營運能力的五項董事會層級指標。</p>
   <p class="post-lead-takeaways"><strong>適讀對象:</strong> 銀行 CTO、工程主管、首席風險長與韌性長、支付主管、密碼工程主管、具科技督導職責的董事,以及監理機構(PRA、ECB、FCA、OCC)的相關官員。</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ site_software: "Static Site Generator, Rust"
 >
 ---
 
-![一張董事會層級的儀表板,呈現 2026 銀行基礎建設指數的四大準備度領域——自主式 AI、後量子密碼學、雲原生韌性與大額支付——並以同一套營運模型並列衡量](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![一張董事會層級的儀表板,呈現 2026 銀行基礎建設指數的四大準備度領域（自主式 AI、後量子密碼學、雲原生韌性與大額支付）並以同一套營運模型並列衡量](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## 為何 2026 年是這份指數登場的時機
 
@@ -202,7 +202,7 @@ Fintech 與基礎建設供應商應讓產品藍圖對齊可衡量的銀行準備
 
 **這份指數應該多久更新一次?**
 
-策略性比較以年度為單位,並對快速變化的指標——特別是 AI 部署、雲端集中度與支付資料準備度——進行季度內部更新。
+策略性比較以年度為單位,並對快速變化的指標（特別是 AI 部署、雲端集中度與支付資料準備度）進行季度內部更新。
 
 ## 參考資料
 

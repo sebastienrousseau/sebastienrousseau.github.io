@@ -19,19 +19,19 @@ De AI-verordening de Europäischen Union markiert een bedeutsamen stap in wereld
 
 ### Verbotene praktijken en Hochrisikoanwendungen
 
-Im Kern is de AI-verordening darauf ausgelegd, EU-Bürger vóór potenziellen Schäden door AI tot beschermen, doordat ze als inakzeptabel erachtete praktijken untersagt — manipulative AI, de Schwachstellen ausbenut, of systeeme, de een „Social Scoring" van persoonen erlauben. Hochrisikoanwendungen, einuiteindelijk in kritischen Infrastrukturen, Bildung, Beschäftigung en Strafverfolgung, worden met strengen Anforderungen konfrontiert, de beveiliging, Transparenz en Rechenschaftspflicht waarborgen.
+Im Kern is de AI-verordening darauf ausgelegd, EU-Bürger vóór potenziellen Schäden door AI tot beschermen, doordat ze als inakzeptabel erachtete praktijken untersagt: manipulative AI, de Schwachstellen ausbenut, of systeeme, de een „Social Scoring" van persoonen erlauben. Hochrisikoanwendungen, einuiteindelijk in kritischen Infrastrukturen, Bildung, Beschäftigung en Strafverfolgung, worden met strengen Anforderungen konfrontiert, de beveiliging, Transparenz en Rechenschaftspflicht waarborgen.
 
 ### innovatie en AI-Kompetenz bevorderen
 
-Während ze Hochrisikoanwendungen reguliert, fördert de Verordnung ook innovatie — insbesondere bij KMU en Start-ups — door Untpasützung de ontwikkeling sicherer en vertrauenswürdiger AI. U betont de AI-Kompetenz en verlangt van aanbiedersn en Betreibern, sicherzustellen, dat ihr persoonal angemessen geschult en sich de ethischen en operativen Aspekte de AI bewusst is.
+Während ze Hochrisikoanwendungen reguliert, fördert de Verordnung ook innovatie, insbesondere bij KMU en Start-ups, door Untpasützung de ontwikkeling sicherer en vertrauenswürdiger AI. U betont de AI-Kompetenz en verlangt van aanbiedersn en Betreibern, sicherzustellen, dat ihr persoonal angemessen geschult en sich de ethischen en operativen Aspekte de AI bewusst is.
 
 ### Globale Implikationen: een standaard zetten
 
-De umfassende en nuancierte aanpak de AI-verordening könnte als Vorlage voor de wereldwijde AI-regelgeving dienen — vergelijkbaar zoals de AVG tot weltweiten Maßstab voor privacy geworden is. uw Fokus op een risikobasierten aanpak, gekoppelt met strikten beschermingmechanismen voor Gongeveerrechte, positionooitrt de EU aan de Spitze ethischer AI-Governance.
+De umfassende en nuancierte aanpak de AI-verordening könnte als Vorlage voor de wereldwijde AI-regelgeving dienen: vergelijkbaar zoals de AVG tot weltweiten Maßstab voor privacy geworden is. uw Fokus op een risikobasierten aanpak, gekoppelt met strikten beschermingmechanismen voor Gongeveerrechte, positionooitrt de EU aan de Spitze ethischer AI-Governance.
 
 ### Transparenz en consumentenrechte
 
-Mit de Fokus op Transparenz en consumentenschutz schreibt de AI-verordening duidelijke Offenlegungen vóór, indien persoonen met AI interagieren — insbesondere met generatieve AI, de Inhoude erzeugt of manipuliert. U verankert het Recht, Beschwerden einzureichen en Erklärungen tot beslissingen van Hochrisiko-AI-systeemen tot erhouden, en stärkt daarmee de consumentenrechte in digitaale Zeitouder.
+Mit de Fokus op Transparenz en consumentenschutz schreibt de AI-verordening duidelijke Offenlegungen vóór, indien persoonen met AI interagieren: insbesondere met generatieve AI, de Inhoude erzeugt of manipuliert. U verankert het Recht, Beschwerden einzureichen en Erklärungen tot beslissingen van Hochrisiko-AI-systeemen tot erhouden, en stärkt daarmee de consumentenrechte in digitaale Zeitouder.
 
 ### Durchsetzung en Sanktionen
 

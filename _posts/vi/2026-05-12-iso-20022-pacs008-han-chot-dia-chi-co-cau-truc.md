@@ -107,4 +107,4 @@ Hạn chót địa chỉ có cấu trúc chỉ là bước đầu tiên. Các h�
 
 ## Kết luận
 
-Hạn chót tháng 11 năm 2026 không phải là một đề xuất mềm — đó là một thay đổi đột phá. Các ngân hàng không hoàn thành khắc phục trước đó sẽ thấy các thanh toán xuyên biên giới của họ bị từ chối. Hành động ngay bây giờ là không thể thương lượng.
+Hạn chót tháng 11 năm 2026 không phải là một đề xuất mềm: đó là một thay đổi đột phá. Các ngân hàng không hoàn thành khắc phục trước đó sẽ thấy các thanh toán xuyên biên giới của họ bị từ chối. Hành động ngay bây giờ là không thể thương lượng.

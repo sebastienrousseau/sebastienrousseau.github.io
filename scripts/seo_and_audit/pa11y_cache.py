@@ -9,10 +9,10 @@ the other 1960 every run is pure waste.
 
 This module gives the accessibility CI job a content-addressed cache:
 
-  * ``pre``  — read ``public/`` + the existing cache, decide which URLs
+  * ``pre``: read ``public/`` + the existing cache, decide which URLs
     actually need a pa11y run, and write the ``.pa11yci`` config for
     just those URLs.
-  * ``post`` — given a record of which delta URLs passed, update the
+  * ``post``: given a record of which delta URLs passed, update the
     cache with their hashes so the next run can skip them.
 
 The cache JSON shape:
@@ -87,7 +87,7 @@ _NORMALISERS: list[tuple[re.Pattern[bytes], bytes]] = [
     # this rule, the cache would miss across the whole site for any
     # CSS-only edit.
     (re.compile(rb"_csp/[0-9a-f]{16,}\.(css|js|mjs)"), rb"_csp/X.\1"),
-    # SRI integrity attributes — same hash, same SRI. Stripping the
+    # SRI integrity attributes: same hash, same SRI. Stripping the
     # value entirely is safe because we already gate on the asset URL
     # above; if the JS content actually changed, the URL hash above
     # will diverge.
@@ -137,8 +137,8 @@ def compute_page_hash(path: Path) -> str:
 
 def compute_config_hash(config: dict[str, Any]) -> str:
     """Hash the pa11y config sans the URL list. The URL list changes
-    every run (different cache state), but the *settings* — standard,
-    timeout, hideElements, chromeLaunchConfig — are what actually
+    every run (different cache state), but the *settings*: standard,
+    timeout, hideElements, chromeLaunchConfig: are what actually
     determine whether the cached pass is still valid."""
     sans_urls = {k: v for k, v in config.items() if k != "urls"}
     payload = json.dumps(sans_urls, sort_keys=True, separators=(",", ":")).encode("utf-8")
@@ -168,7 +168,7 @@ def detect_chromium_version() -> str:
     """Probe the Chromium binary that Puppeteer ships with pa11y. The
     CI runner has /usr/bin/chromium or /usr/bin/chromium-browser; locally
     macOS users typically hit a Puppeteer-bundled copy. Returns
-    "unknown" if no candidate responds — degrading to a full re-sweep
+    "unknown" if no candidate responds: degrading to a full re-sweep
     on the next run rather than a stale-cache hit."""
     candidates = [
         "/usr/bin/chromium-browser",
@@ -203,7 +203,7 @@ def load_cache(cache_path: Path) -> dict[str, Any]:
         with cache_path.open("r", encoding="utf-8") as f:
             data = json.load(f)
         if data.get("version") != CACHE_VERSION:
-            # Schema bump — discard and start fresh.
+            # Schema bump: discard and start fresh.
             return {"version": CACHE_VERSION, "fingerprint": {}, "pages": {}}
         data.setdefault("fingerprint", {})
         data.setdefault("pages", {})
@@ -235,7 +235,7 @@ def page_is_spotify_iframe(html: str) -> bool:
     if "<iframe" not in html:
         return False
     # NOTE: this is page-content detection (does the page embed Spotify?),
-    # not a security boundary — a bare-domain substring is exactly right and
+    # not a security boundary: a bare-domain substring is exactly right and
     # must stay broad to keep the pa11y URL count identical to legacy. The
     # py/incomplete-url-substring-sanitization alert here is a false positive
     # (dismissed in code-scanning).
@@ -243,12 +243,12 @@ def page_is_spotify_iframe(html: str) -> bool:
 
 
 # Relative paths (POSIX) of pages whose content is generated boilerplate
-# with no original editorial signal — running pa11y on them only
+# with no original editorial signal: running pa11y on them only
 # duplicates checks already performed against the layout templates that
 # generate them. Skipping them costs nothing and trims the sweep.
 _ZERO_VALUE_RELPATHS: frozenset[str] = frozenset(
     {
-        # Credit page for the Static Site Generator — single short
+        # Credit page for the Static Site Generator: single short
         # paragraph plus the standard site chrome. Whatever a11y
         # signal it carries is already exercised on every other page
         # in the site, so pa11y can skip it.
@@ -298,10 +298,10 @@ def partition_pages(
 ) -> tuple[list[tuple[Path, str]], list[tuple[Path, str]], list[str]]:
     """Walk public/ and partition pages into:
 
-      * ``to_sweep`` — (path, current_hash) for pages that need a pa11y
+      * ``to_sweep``: (path, current_hash) for pages that need a pa11y
         run. Either they aren't in the cache, the stored hash differs,
         or the fingerprint changed (forces full re-sweep).
-      * ``cache_hits`` — (path, current_hash) for pages whose stored
+      * ``cache_hits``: (path, current_hash) for pages whose stored
         hash matches AND fingerprint matches. These get marked
         ``status="pass"`` without running pa11y.
       * ``skipped`` - relpaths the cache layer ignored: they embed a
@@ -365,7 +365,7 @@ def build_pa11yci_config(urls: list[str], hide_elements: str) -> dict[str, Any]:
             # the Puppeteer evaluate call and produce
             # "Execution context was destroyed, most likely because of a
             # navigation." See 2026-05-31 build-audit run 26711760568 for
-            # the symptom — a single /he/2024-04-01-openvoice/ page failed
+            # the symptom: a single /he/2024-04-01-openvoice/ page failed
             # while the other 2,296 URLs passed.
             "wait": 500,
             "chromeLaunchConfig": {
@@ -385,7 +385,7 @@ def build_pa11yci_config(urls: list[str], hide_elements: str) -> dict[str, Any]:
 # is how a 2.31:1 dark-mode contrast failure shipped in July 2026: every
 # colour pair was AAA in light mode and never evaluated in dark. Rather
 # than double the ~40-minute wall time by re-sweeping all ~2,000 pages,
-# a fixed representative subset — one page per layout/surface family —
+# a fixed representative subset, one page per layout/surface family,
 # is re-audited with the site's dark theme forced.
 #
 # Mechanism: theme-init.js (inline in <head>) sets ``data-theme`` on
@@ -395,10 +395,10 @@ def build_pa11yci_config(urls: list[str], hide_elements: str) -> dict[str, Any]:
 # dark. Two reinforcing flags (verified locally on Chrome 150 against a
 # host in BOTH light and dark system themes):
 #
-#   * ``--blink-settings=preferredColorScheme=0`` — Blink's
+#   * ``--blink-settings=preferredColorScheme=0``: Blink's
 #     PreferredColorScheme enum is kDark=0 / kLight=1; this overrides
 #     the host/system theme in both directions.
-#   * ``--force-dark-mode`` — forces the browser-side dark theme, which
+#   * ``--force-dark-mode``: forces the browser-side dark theme, which
 #     also reports prefers-color-scheme: dark on current Chromium.
 #
 # NOTE click-based since the three-state control (v1.2.1): the page
@@ -406,9 +406,9 @@ def build_pa11yci_config(urls: list[str], hide_elements: str) -> dict[str, Any]:
 # ``prefers-color-scheme``), and ``#mode-toggle`` cycles system, light,
 # dark deterministically, so two clicks land on dark whatever the host
 # prefers. The ``wait for element html[data-theme="dark"]`` that follows
-# is the assertion — if the control or the cycle changes, the wait times
+# is the assertion, if the control or the cycle changes, the wait times
 # out and the shard fails loudly instead of silently auditing light mode. The ``#dark`` URL fragment is
-# a human-readable marker in reports/logs only — it does not affect
+# a human-readable marker in reports/logs only: it does not affect
 # navigation.
 #
 # Cache interaction: none, by design. The dark subset is small enough
@@ -435,7 +435,7 @@ DARK_THEME_ACTIONS: list[str] = [
 
 # Representative subset: home, ISO 20022 MCP hub, MCP docs, speaking,
 # trust, one article (report layout + cite/QA furniture), one locale
-# home (RTL/i18n chrome). One page per surface family — the dark-mode
+# home (RTL/i18n chrome). One page per surface family: the dark-mode
 # CSS is defined centrally in the layout <style> blocks, so one page
 # per layout exercises every dark token pair without re-sweeping the
 # whole tree.
@@ -477,7 +477,7 @@ _DEFAULT_HIDE_ELEMENTS = (
     # behind a dark scrim. pa11y cannot read an image/gradient background and
     # returns NaN contrast (flaky even with the image hidden). The overlay is
     # genuinely legible (white on a dark scrim, manually verified), so hide the
-    # whole decorative hero from the contrast sweep — it carries no links and
+    # whole decorative hero from the contrast sweep: it carries no links and
     # htmlcs does not require an h1.
     ".story-hero"
 )
@@ -545,14 +545,14 @@ def cmd_pre(args: argparse.Namespace) -> int:
 
     total = len(to_sweep) + len(cache_hits) + len(skipped)
     print(
-        f"pa11y-cache pre: {total} pages — "
+        f"pa11y-cache pre: {total} pages, "
         f"{len(cache_hits)} cached pass, "
         f"{len(to_sweep)} to sweep, "
         f"{len(skipped)} Spotify-iframe skips."
     )
     if dark_out:
         print(
-            f"pa11y-cache pre: dark-mode subset — "
+            f"pa11y-cache pre: dark-mode subset, "
             f"{len(dark_config['urls'])} URLs written to {dark_out}"
         )
     print(
@@ -570,7 +570,7 @@ def _audited_clean_relpaths(args: argparse.Namespace) -> set[str] | None:
     ``{"results": {url: [issue, ...]}}`` and a *passing* URL is present
     with an empty issue list, so "audited clean" is exactly
     ``url in results and not results[url]``. A URL absent from every
-    report was never audited — a hung shard never wrote one — and must
+    report was never audited, a hung shard never wrote one, and must
     not be cached.
     """
     reports_dir = getattr(args, "audited_reports", "") or ""
@@ -599,8 +599,8 @@ def _checkpoint_swept(args: argparse.Namespace, manifest: dict) -> dict[str, str
     Without ``--audited-reports`` this is the whole delta, which is only
     sound on a green run: pa11y exited 0, so every swept URL passed.
 
-    With ``--audited-reports`` the run was NOT fully green — one shard hung
-    or failed — and only URLs some shard actually audited and found clean may
+    With ``--audited-reports`` the run was NOT fully green: one shard hung
+    or failed, and only URLs some shard actually audited and found clean may
     be checkpointed. That keeps a transient hang in one shard from throwing
     away the other shards' work, which is what turns a single bad run into a
     compounding backlog: an unsaved cache means the next run re-sweeps
@@ -613,7 +613,7 @@ def _checkpoint_swept(args: argparse.Namespace, manifest: dict) -> dict[str, str
         return swept
     kept = {rel: h for rel, h in swept.items() if rel in audited}
     print(
-        f"pa11y-cache post: partial update — {len(kept)} of "
+        f"pa11y-cache post: partial update, {len(kept)} of "
         f"{len(swept)} swept pages were audited clean; "
         f"{len(swept) - len(kept)} left uncached for the next run.",
     )
@@ -638,7 +638,7 @@ def cmd_post(args: argparse.Namespace) -> int:
     next run can skip them."""
     manifest_path = Path(args.manifest)
     if not manifest_path.is_file():
-        print(f"pa11y-cache post: manifest {manifest_path} missing — nothing to update")
+        print(f"pa11y-cache post: manifest {manifest_path} missing, nothing to update")
         return 1
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 
@@ -647,7 +647,7 @@ def cmd_post(args: argparse.Namespace) -> int:
     current_fp = manifest["fingerprint"]
 
     # If the fingerprint moved relative to the stored cache, replace it
-    # wholesale — old entries shouldn't survive a config/version change.
+    # wholesale: old entries shouldn't survive a config/version change.
     if not fingerprint_matches(cache, current_fp):
         cache["fingerprint"] = current_fp
         cache["pages"] = {}
@@ -699,7 +699,7 @@ def main(argv: list[str] | None = None) -> int:
         default="",
         help=(
             "Directory of pa11y-ci shard JSON reports. When given, only "
-            "URLs a shard actually audited and found clean are cached — "
+            "URLs a shard actually audited and found clean are cached: "
             "use this to checkpoint a partially-green run."
         ),
     )

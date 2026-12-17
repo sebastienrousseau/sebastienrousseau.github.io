@@ -13,7 +13,13 @@
     "paginationAria": "ページ送り",
     "emptyState": "現在の絞り込み条件に一致する記事はありません。",
     "previous": "前へ",
-    "next": "次へ"
+    "next": "次へ",
+    "description": "Sebastien Rousseau による、AI、決済、耐量子暗号、銀行テクノロジーに関する記事。",
+    "yearHeading": "{year}年の記事",
+    "allArticles": "すべての記事",
+    "yearCount": "{count} 件の記事",
+    "yearAria": "{year}年に公開された記事",
+    "yearDescription": "Sebastien Rousseau が {year}年に公開したすべての記事。AI、決済、耐量子暗号、銀行テクノロジーに関する {count} 件の記事。"
   },
   "pillars": {
     "ai": "応用AI",
@@ -21,6 +27,7 @@
     "infra": "インフラと暗号技術",
     "policy": "政策とレジリエンス",
     "open-source": "オープンソース",
-    "leadership": "バンキング・リーダーシップ"
+    "leadership": "バンキング・リーダーシップ",
+    "culture": "文化と社会"
   }
 }

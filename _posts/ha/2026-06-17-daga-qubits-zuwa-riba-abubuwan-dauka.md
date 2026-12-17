@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kallon dandali daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026 a London — alama ce ta sauyin fasahar quantum daga binciken kimiyyar lissafi zuwa hanyoyin aiki da suka shirya don kamfanoni"
+banner_alt: "Kallon dandali daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026 a London: alama ce ta sauyin fasahar quantum daga binciken kimiyyar lissafi zuwa hanyoyin aiki da suka shirya don kamfanoni"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Abubuwan ɗauka na hukumar daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026 — karuwar tallafi na $1.3B, tarin hybrid marasa nadama, gaggawar ƙaurar cryptography post-quantum, kasuwancin quantum sensing, da umarni na HSBC cewa jira kuskure ne na rashin tursasawa."
+description: "Abubuwan ɗauka na hukumar daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026: karuwar tallafi na $1.3B, tarin hybrid marasa nadama, gaggawar ƙaurar cryptography post-quantum, kasuwancin quantum sensing, da umarni na HSBC cewa jira kuskure ne na rashin tursasawa."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Abubuwan ɗauka na hukumar daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026 — karuwar tallafi na $1.3B, tarin hybrid marasa nadama, gaggawar ƙaurar cryptography post-quantum, kasuwancin quantum sensing, da umarni na HSBC cewa jira kuskure ne na rashin tursasawa."
+item_description: "Abubuwan ɗauka na hukumar daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026: karuwar tallafi na $1.3B, tarin hybrid marasa nadama, gaggawar ƙaurar cryptography post-quantum, kasuwancin quantum sensing, da umarni na HSBC cewa jira kuskure ne na rashin tursasawa."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Abubuwan ɗauka na hukumar daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026 — karuwar tallafi na $1.3B, tarin hybrid marasa nadama, gaggawar ƙaurar cryptography post-quantum, kasuwancin quantum sensing, da umarni na HSBC cewa jira kuskure ne na rashin tursasawa."
+twitter_description: "Abubuwan ɗauka na hukumar daga taron Economist Impact na 5 na shekara-shekara Commercialising Quantum Global 2026: karuwar tallafi na $1.3B, tarin hybrid marasa nadama, gaggawar ƙaurar cryptography post-quantum, kasuwancin quantum sensing, da umarni na HSBC cewa jira kuskure ne na rashin tursasawa."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Tambarin Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr Intallura ya yi gardama cewa hanyar "jira-da-gani" gama gari tsakanin cibiyoy
 
 - **ROI na kusa-da-yanzu na gaske ne.** A gwajin gaske, HSBC ya zarce samfuran da ke gudana a samarwa, ya haɗa aikin quantum zuwa wasu sassan kasuwanci, ya yi amfani da quantum don zurfafa dangantaka tare da wasu daga cikin manyan abokan cinikinsa, kuma ya jawo sabbin kasuwanci masu mahimmanci cikin **HSBC Innovation Banking**.
 - **Quantum lankwasa ne mai tsanani na ɗauka.** Gina ƙarfi, saita dabaru, samun tallafi, da gudanar da zagayowar gwaji a cikin ƙungiya mai tsananin tsari ba ƙaramin aiki ba ne. Dole ne a gwada hanyoyi a tsari kuma a daidaita su don fasahar.
-- **Quantum yanayin halittu ne.** Babu ɗan wasa guda ɗaya da zai iso wurin shi kaɗai. Kowane takarda na bincike, POC, da matukin jirgi na HSBC an aiwatar da shi cikin haɗin gwiwa kusa da mai bayar da quantum — kuma a wasu lokuta, haɗin gwiwa yana faɗaɗa zuwa ilimi, masu tsara doka, da gwamnati.
+- **Quantum yanayin halittu ne.** Babu ɗan wasa guda ɗaya da zai iso wurin shi kaɗai. Kowane takarda na bincike, POC, da matukin jirgi na HSBC an aiwatar da shi cikin haɗin gwiwa kusa da mai bayar da quantum: kuma a wasu lokuta, haɗin gwiwa yana faɗaɗa zuwa ilimi, masu tsara doka, da gwamnati.
 
 **Umarnin rufewa na hukumar:** *"Ƙarfin da za ku buƙaci a rana ɗaya ta juriya ga kuskure shi ne ƙarfin da kuke gina yanzu."*
 
@@ -228,7 +228,7 @@ Don juya fahimtar taron Commercialising Quantum Global 2026 zuwa darajar kasuwan
 ## 07. Tambayoyin Akai-akai
 
 **Menene "harvest now, decrypt later" (SNDL) kuma me yasa yake da mahimmanci a yau?**
-SNDL aiki ne na katsewa da adana bayanan da aka rufa wa ido a yau, tare da niyyar buɗe lambar su daga baya da zarar kwamfutoci na quantum masu dacewa da cryptography sun zama akwai. Saitin bayanai masu mahimmanci masu daɗewa — dukiya ta hankali, bayanan abokan ciniki, sadarwar gwamnati — an riga an yi niyya akan su. Ƙaura zuwa NIST ML-KEM yanke shawara ce ta fiduciary wanda hukumar ba za ta iya jinkirtawa ba.
+SNDL aiki ne na katsewa da adana bayanan da aka rufa wa ido a yau, tare da niyyar buɗe lambar su daga baya da zarar kwamfutoci na quantum masu dacewa da cryptography sun zama akwai. Saitin bayanai masu mahimmanci masu daɗewa (dukiya ta hankali, bayanan abokan ciniki, sadarwar gwamnati) an riga an yi niyya akan su. Ƙaura zuwa NIST ML-KEM yanke shawara ce ta fiduciary wanda hukumar ba za ta iya jinkirtawa ba.
 
 **Me yasa quantum sensing igiya ce ta farko ta kasuwanci maimakon kwamfuta?**
 Na'urori masu auna quantum suna auna abubuwa na zahiri tare da daidaito na sub-atomic kuma ba sa buƙatar hardware mai juriya ga kuskure wanda kwamfuta ta quantum ke buƙata. Agogon quantum, gravimeters, da na'urori masu auna saurin motsi sun riga sun kasance a matakin matukin jirgi don kewayawa mai zaman kanta daga GPS, grids na makamashi masu kwanciyar hankali, da sadarwar sararin samaniya mai zurfi.

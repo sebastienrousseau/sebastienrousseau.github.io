@@ -1,5 +1,5 @@
 {
-  "_comment": "Italian topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Italian topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "Crittografia post-quantistica",
     "lede": "Crittografia basata su reticoli, standard NIST PQC, pagamenti resistenti al quantum e la minaccia «harvest now, decrypt later». Note di ricerca, librerie open source e manuali di migrazione per i team di sicurezza dei servizi finanziari."
@@ -10,11 +10,11 @@
   },
   "applied-ai-banking": {
     "title": "IA applicata al banking",
-    "lede": "IA generativa, LLM multimodali, voce e modelli vocali — e come stanno ridisegnando le operazioni bancarie, l'assistenza clienti e l'ingegneria di prodotto nelle istituzioni di primo livello."
+    "lede": "IA generativa, LLM multimodali, voce e modelli vocali: e come stanno ridisegnando le operazioni bancarie, l'assistenza clienti e l'ingegneria di prodotto nelle istituzioni di primo livello."
   },
   "rust-open-source": {
-    "title": "Rust e open source",
-    "lede": "Librerie Rust open source che scrivo e mantengo: logging, generazione di codice, data e ora, primitive crittografiche, KEM basato su Kyber e un generatore di siti statici in Rust."
+    "title": "Open source e strumenti per sviluppatori",
+    "lede": "Articoli e analisi: Open source e strumenti per sviluppatori."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain e attività digitali",
@@ -72,15 +72,39 @@
     {
       "name": "Open source e artigianato",
       "lede": "Librerie Rust, primitive blockchain e la disciplina ingegneristica open source che le sostiene."
+    },
+    {
+      "name": "Scienza e cultura",
+      "lede": "Articoli e analisi: Scienza e cultura."
     }
   ],
-  "_hub_lede": "Quattro pilastri, quattordici cluster tematici, ogni articolo datato. Scegli un filo e seguilo attraverso l'archivio.",
+  "_hub_lede": "Scegli un filo e seguilo attraverso l'archivio.",
   "_banner_word": "banner del tema",
   "_kpi": [
     "Pilastri",
     "Cluster tematici",
-    "Articoli indicizzati"
+    "Articoli negli argomenti"
   ],
   "_article_count": "{n} articolo/i",
-  "_pillar_kicker": "PILASTRO"
+  "_pillar_kicker": "PILASTRO",
+  "open-finance-digital-identity": {
+    "title": "Finanza aperta e identità digitale",
+    "lede": "Articoli e analisi: Finanza aperta e identità digitale."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cibersicurezza e ingegneria sicura",
+    "lede": "Articoli e analisi: Cibersicurezza e ingegneria sicura."
+  },
+  "quantum-computing-science": {
+    "title": "Informatica quantistica e scienza",
+    "lede": "Articoli e analisi: Informatica quantistica e scienza."
+  },
+  "physical-ai-robotics": {
+    "title": "IA fisica e robotica",
+    "lede": "Articoli e analisi: IA fisica e robotica."
+  },
+  "culture-society": {
+    "title": "Cultura e società",
+    "lede": "Articoli e analisi: Cultura e società."
+  }
 }

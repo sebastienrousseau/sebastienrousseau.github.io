@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # An sanya wa shirin ficewarku na DORA farashi, ba a tsara shi ba. A watan Janairu farashin zai ɓace.
 
-**Cikin watanni biyar, takardar biyan kuɗin da ta sa ficewa daga girgije ta zama abin da ba a iya tunaninsa za a mai da ita sifiri ta hanyar doka, kuma hujjar da ta fi dorewa a fannin sarrafa haɗarin ɓangare na uku za ta tafi tare da ita.** Tun daga lokacin da DORA ta fara aiki, tana buƙatar dabarun ficewa ga hidimomin fasahar sadarwa da ke tallafa wa muhimman ayyuka ko masu mahimmanci. Yawancin bankuna sun rubuta su. Kaɗan ne suka ƙididdige kuɗinsu, kuma kaɗan ma daga cikinsu suka gwada su a aikace, saboda amsar gaskiya ga tambayar "me ake buƙata don mu fice?" ta ƙunshi takardar kuɗin fitar da bayanai da babu wanda ya so ya ajiye a gaban kwamitin kashe kuɗi. Daga **12 ga Janairu 2027**, Dokar Bayanai ta Tarayyar Turai ta soke kuɗaɗen sauya mai bayarwa gaba ɗaya, har da fitar da bayanai. Wannan bai sa ƙaura ta zama mai sauƙi ba. Yana kawar da cikas guda ɗaya kaɗai da za a iya kwatanta shi da wanda ba a iya tsallakewa ba tare da wani ya buƙaci ya gwada ko lallai haka yake ba — kuma da zarar shingen kasuwanci ya tafi, abin da ya rage tambaya ce ta injiniya wadda mai kula yake da hakkin ganin amsarta.
+**Cikin watanni biyar, takardar biyan kuɗin da ta sa ficewa daga girgije ta zama abin da ba a iya tunaninsa za a mai da ita sifiri ta hanyar doka, kuma hujjar da ta fi dorewa a fannin sarrafa haɗarin ɓangare na uku za ta tafi tare da ita.** Tun daga lokacin da DORA ta fara aiki, tana buƙatar dabarun ficewa ga hidimomin fasahar sadarwa da ke tallafa wa muhimman ayyuka ko masu mahimmanci. Yawancin bankuna sun rubuta su. Kaɗan ne suka ƙididdige kuɗinsu, kuma kaɗan ma daga cikinsu suka gwada su a aikace, saboda amsar gaskiya ga tambayar "me ake buƙata don mu fice?" ta ƙunshi takardar kuɗin fitar da bayanai da babu wanda ya so ya ajiye a gaban kwamitin kashe kuɗi. Daga **12 ga Janairu 2027**, Dokar Bayanai ta Tarayyar Turai ta soke kuɗaɗen sauya mai bayarwa gaba ɗaya, har da fitar da bayanai. Wannan bai sa ƙaura ta zama mai sauƙi ba. Yana kawar da cikas guda ɗaya kaɗai da za a iya kwatanta shi da wanda ba a iya tsallakewa ba tare da wani ya buƙaci ya gwada ko lallai haka yake ba: kuma da zarar shingen kasuwanci ya tafi, abin da ya rage tambaya ce ta injiniya wadda mai kula yake da hakkin ganin amsarta.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Kyauta ba yana nufin sauƙi ba.</strong> Dokar tana cire kuɗin, ba sake gina tsarin ginin ba. Dogaro kan hidimomin da ake sarrafa musu ba ya zama mai motsuwa saboda kawai mayarwa ta zama kyauta.</li>
   <li><strong>"An gwada su yadda ya kamata" ita ce kalmar da take cizo.</strong> DORA ta nemi shirye-shiryen ficewa da aka gwada, ba waɗanda aka rubuta ba, kuma za a janye hujjar kasuwanci ta wannan gibin a ranar da aka sani.</li>
   <li><strong>Kwangiloli su ne aikin da ke gaba.</strong> Sharuɗɗan da aka tsara kewaye da tsarin biyan kuɗi da ba zai wanzu ba suna buƙatar sake rubutawa kafin zagayen sabuntawa, ba bayansa ba.</li>
-  <li><strong>Tambayar da ba ta daɗi ita ce tattarowa.</strong> Idan ficewa yanzu ta yi arha amma har yanzu ba abin dogaro ba ce, dalilin na tsarin gini ne — kuma wannan daidai shi ne abin da masu kula suke tambaya.</li>
+  <li><strong>Tambayar da ba ta daɗi ita ce tattarowa.</strong> Idan ficewa yanzu ta yi arha amma har yanzu ba abin dogaro ba ce, dalilin na tsarin gini ne: kuma wannan daidai shi ne abin da masu kula suke tambaya.</li>
 </ul>
 <p class="post-lead-related"><strong>Karatun da ya danganta:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA ta kuɓutar da ku daga NIS2. Ba za ta kuɓutar da ku daga CRA ba.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Ƙungiyar ja ta zama sarƙar samarwa mai kulawa: me tsarin TLPT na DORA yake buƙata da gaske</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Rana ce, ba shugabanci ba.** Kuɗaɗen sauyawa za su ƙare a 12 ga Janairu 2027. Hakkin doka na sauyawa, da samun taimakon fasaha wajen yin hakan, yana aiki tun 12 ga Satumba 2025.
 > - **Abin da ake janyewa hujja ce, ba wahala ba.** Farashin fitar da bayanai bai taɓa zama dalili ɗaya tilo da ya sa shirye-shiryen ficewa suka tsaya a matakin ka'ida ba. Shi ne dalilin da bai buƙaci kowa ya yarda da matsalar tsarin gini ba.
 > - **DORA ta riga ta nemi fiye da takarda.** Sashe na 28(8) yana buƙatar dabarun ficewa cikakku, waɗanda aka rubuta kuma aka gwada yadda ya kamata, ana kuma bitar su lokaci-lokaci.
-> - **Tambayar kulawa tana canza siffa.** Ba "kuna da shirin ficewa?" ba ne, sai dai "kun gaya mana cewa kuɗi ne cikas — ya tafi, don haka ku nuna mana atisayen."
+> - **Tambayar kulawa tana canza siffa.** Ba "kuna da shirin ficewa?" ba ne, sai dai "kun gaya mana cewa kuɗi ne cikas: ya tafi, don haka ku nuna mana atisayen."
 
 ## Abin da ke canzawa da gaske a 12 ga Janairu 2027
 
@@ -117,7 +117,7 @@ Tun **12 ga Satumba 2025**, abokan hulɗar hidimomin sarrafa bayanai da abin ya 
 
 Tun da dokar ta fara aiki, tsarin riƙon ƙwarya ya sanya iyaka kan abin da masu bayarwa za su iya karɓa. A cikin wannan lokacin, kuɗaɗen sauyawa da na fitarwa ba za su iya wuce kuɗaɗen da mai bayarwa ya ɗauka da gaske ba kuma waɗanda ke da alaƙa kai tsaye da tsarin sauyawar da ake magana a kai. Babu riba, babu farashi na dabara.
 
-Daga **12 ga Janairu 2027**, ƙarƙashin tanadin cirewa a hankali da ke Sashe na 29, an haramta kuɗaɗen sauyawa gaba ɗaya. Wannan ya haɗa da kuɗaɗen fitar da bayanai — farashin mayarwa kan kowace gigabyte da ya fi kowa aiki wajen sa ƙididdigar ficewa ta yi kama da abin da ba a iya ɗaukarsa.
+Daga **12 ga Janairu 2027**, ƙarƙashin tanadin cirewa a hankali da ke Sashe na 29, an haramta kuɗaɗen sauyawa gaba ɗaya. Wannan ya haɗa da kuɗaɗen fitar da bayanai: farashin mayarwa kan kowace gigabyte da ya fi kowa aiki wajen sa ƙididdigar ficewa ta yi kama da abin da ba a iya ɗaukarsa.
 
 Sakamako uku suna biyo baya nan take, kuma ɗaya kaɗai daga cikinsu ya shafi kuɗi.
 
@@ -141,11 +141,11 @@ A ƙarƙashinsa, ƙuntatawa uku masu wuya suna yin ainihin aikin, kuma babu ɗay
 
 | Cikas ga ficewa | An cire shi a 12 ga Janairu 2027? |
 |---|---|
-| Kuɗaɗen fitarwa da na sauyawa | **Eh** — an haramta gaba ɗaya |
-| Sharuɗɗan kwangilar da aka gina kewaye da waɗannan kuɗaɗe | A'a — suna buƙatar sake tattaunawa |
-| Haɗuwa da hidimomin da ake sarrafa musu | A'a — sake gina tsari, ba mayarwa ba |
+| Kuɗaɗen fitarwa da na sauyawa | **Eh**: an haramta gaba ɗaya |
+| Sharuɗɗan kwangilar da aka gina kewaye da waɗannan kuɗaɗe | A'a: suna buƙatar sake tattaunawa |
+| Haɗuwa da hidimomin da ake sarrafa musu | A'a: sake gina tsari, ba mayarwa ba |
 | Nauyin bayanai a wurin nazari | A'a |
-| Rashin sauyawar da aka yi atisayenta | A'a — wannan shi ne aikin |
+| Rashin sauyawar da aka yi atisayenta | A'a: wannan shi ne aikin |
 
 Ginshiƙi na biyu shi ne muhimmin abu. Layi ɗaya ne kawai yake canzawa, kuma shi ne layin da ya kasance yana wakiltar sauran duka.
 
@@ -153,7 +153,7 @@ Ginshiƙi na biyu shi ne muhimmin abu. Layi ɗaya ne kawai yake canzawa, kuma sh
 
 Wajibin da ake bayyanawa a nan ba sabo ba ne, kuma ya fi buƙata fiye da yadda aka saba ɗaukarsa.
 
-Sashe na 28(8) yana buƙatar cibiyoyin kuɗi su kafa dabarun ficewa ga hidimomin fasahar sadarwa da ke tallafa wa muhimman ayyuka ko masu mahimmanci. Waɗannan dabarun dole ne su yi la'akari da faɗuwar mai bayarwa, raguwar ingancin hidima, tsangwamar kasuwanci sakamakon rashin isasshen bayarwa, da haɗarin da suka shafi ci gaba da isar da hidimar. Shirye-shiryen dole ne su kasance cikakku, an rubuta su, kuma — kalmar da take da muhimmanci — **an gwada su yadda ya kamata kuma ana bitar su lokaci-lokaci**.
+Sashe na 28(8) yana buƙatar cibiyoyin kuɗi su kafa dabarun ficewa ga hidimomin fasahar sadarwa da ke tallafa wa muhimman ayyuka ko masu mahimmanci. Waɗannan dabarun dole ne su yi la'akari da faɗuwar mai bayarwa, raguwar ingancin hidima, tsangwamar kasuwanci sakamakon rashin isasshen bayarwa, da haɗarin da suka shafi ci gaba da isar da hidimar. Shirye-shiryen dole ne su kasance cikakku, an rubuta su, kuma, kalmar da take da muhimmanci, **an gwada su yadda ya kamata kuma ana bitar su lokaci-lokaci**.
 
 "An gwada su yadda ya kamata" ita ce sharaɗin da ya fi wahala kullum. Takardar da take bayanin ƙaura ba shaida ba ce cewa ƙaurar tana yiwuwa cikin lokacin da za a iya jurewa. Tsammanin mai kula yana kan iyawa ne, ba kan takardar ba.
 
@@ -182,7 +182,7 @@ Daga nan sai wani aiki na daban ya taso mai iyakar lokaci ta dabi'a: gano yarjej
 
 Akwai yiwuwar da ba ta daɗi wadda ya kamata a ambace ta, saboda ranar Janairu za ta tilasta ta fito fili.
 
-Idan sauyawa kyauta ce kuma ficewa har yanzu ba abin dogaro ba ce, to kuɗi bai taɓa zama ƙuntatawar da take ɗaure ba. Ƙuntatawar da take ɗaure ita ce tattarowa — muhimmin aiki da yake zaune kan mai bayarwa wanda a aikace ba za a iya barinsa ba, wanda daidai shi ne yanayin da tsarin ɓangare na uku na DORA yake nan don ya fallasa, kuma shi ne dalilin da ya sa ake ware muhimman masu bayar da fasahar sadarwa na ɓangare na uku ana kuma sa ido kansu.
+Idan sauyawa kyauta ce kuma ficewa har yanzu ba abin dogaro ba ce, to kuɗi bai taɓa zama ƙuntatawar da take ɗaure ba. Ƙuntatawar da take ɗaure ita ce tattarowa: muhimmin aiki da yake zaune kan mai bayarwa wanda a aikace ba za a iya barinsa ba, wanda daidai shi ne yanayin da tsarin ɓangare na uku na DORA yake nan don ya fallasa, kuma shi ne dalilin da ya sa ake ware muhimman masu bayar da fasahar sadarwa na ɓangare na uku ana kuma sa ido kansu.
 
 Wannan ba hujja ba ce ta mayar da ayyukan sarrafawa gida. Girgije ya kasance amsar da ta dace ga yawancin abin da bankuna suke gudanarwa, kuma ficewar da aka aiwatar da ita marar kyau ta fi muni fiye da dogaro da aka sarrafa da kyau. Hujja ce ta sanin a wanne daga cikin yanayi biyu kuke, da kuma iya tabbatar da hakan. Cibiyar da za ta iya cewa "mun gwada ficewar wannan hidimar a sashi, ya ɗauki makonni goma sha ɗaya, ga abin da ya lalace" tana cikin tattaunawa ta kulawa da ta bambanta sosai da cibiyar da take samar da takarda mai shafuka arba'in da wani ƙiyasi.
 
@@ -192,13 +192,13 @@ Ka'idar ta cire hujjar. Ba ta cire matsalar ba, kuma ba za ta taɓa yin haka ba.
 
 Matakai biyar, kuma na farko ba dubawar kwangila ba ne.
 
-1. **Zaɓi muhimmin aiki ɗaya kuma ku ƙididdige kuɗin ficewa da gaskiya — yanzu, kan tsofaffin farashi.** Kuna son lambar tun fitar da bayanai yana da farashi, saboda tana gaya muku nawa daga jinkirinku ya taɓa kasancewa na kuɗi da gaske. Sau da yawa amsar ita ce: ƙasa da yadda kowa ya zata.
+1. **Zaɓi muhimmin aiki ɗaya kuma ku ƙididdige kuɗin ficewa da gaskiya: yanzu, kan tsofaffin farashi.** Kuna son lambar tun fitar da bayanai yana da farashi, saboda tana gaya muku nawa daga jinkirinku ya taɓa kasancewa na kuɗi da gaske. Sau da yawa amsar ita ce: ƙasa da yadda kowa ya zata.
 2. **Ku yi atisayen ficewa a sashi.** Ba dukan wurin aiki ba. Hidima ɗaya, dogaro ɗaya, mayarwa ɗaya zuwa ga mai bayarwa na biyu ko kayan aikin ku, agogo yana tafiya. Sakamakon shi ne tsawon lokaci da jerin lahani, kuma wannan shi ne abin da "an gwada yadda ya kamata" yake nema.
 3. **Ku ƙirƙiri jerin sharuɗɗan da za su mutu a Janairu.** Kuɗaɗen sauyawa, farashin fitarwa, da wajibcin taimako da aka daidaita bisa gare su. Ku shigar da gyare-gyare a zagayen sabuntawa maimakon barin sharuɗɗan da ba a iya aiwatarwa su ci gaba saboda kasala.
 4. **Ku raba mayarwa da sake rubutawa, ga kowane aikin sarrafawa.** Ginshiƙai biyu. Me zai iya motsawa idan fitarwa kyauta ce, da me zai buƙaci a sake ginawa. Ginshiƙi na biyu shi ne ainihin iyakar ficewarku, kuma ita ce lambar da hukumar gudanarwa ba ta taɓa samu ba.
 5. **Ku sanya wa wannan ikon mai alhaki tsakanin gwaje-gwaje.** Shirin ficewa siffa ce ta tsarin gini na yanzu, ba takarda mai ranar bita ba. Ba tare da mai alhakin da aka ambaci sunansa ba, yana raguwa a hankali da kowane zagaye da yake ƙara dogaro da ake sarrafa masa.
 
-Sauƙin ka'ida yakan zo a matsayin wani abu da aka cire. Wannan yana cire lamba da ta kasance tana wakiltar hujja. Cibiyoyin da za su fi muni a 2027 ba su ne waɗanda har yanzu suke kan mai bayarwa ɗaya ba — yawancinsu haka za su kasance. Su ne waɗanda suka shafe shekaru biyu suna gaya wa masu kula cewa kuɗi ne cikas, kuma ba su da abin faɗa a Janairu lokacin da ba haka ba ne.
+Sauƙin ka'ida yakan zo a matsayin wani abu da aka cire. Wannan yana cire lamba da ta kasance tana wakiltar hujja. Cibiyoyin da za su fi muni a 2027 ba su ne waɗanda har yanzu suke kan mai bayarwa ɗaya ba: yawancinsu haka za su kasance. Su ne waɗanda suka shafe shekaru biyu suna gaya wa masu kula cewa kuɗi ne cikas, kuma ba su da abin faɗa a Janairu lokacin da ba haka ba ne.
 
 ## Tambayoyin da Ake Yawan Yi
 

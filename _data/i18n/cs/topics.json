@@ -1,5 +1,5 @@
 {
-  "_comment": "Czech topic-cluster titles + ledes — DRAFT pending native review.",
+  "_comment": "Czech topic-cluster titles + ledes: DRAFT pending native review.",
   "post-quantum-cryptography": {
     "title": "Postkvantová kryptografie",
     "lede": "Kryptografie založená na mřížkách, standardy NIST PQC, kvantově odolné platby a hrozba „sklízej teď, dešifruj později“. Výzkumné poznámky, open-source knihovny a migrační příručky pro bezpečnostní týmy finančních služeb."
@@ -10,11 +10,11 @@
   },
   "applied-ai-banking": {
     "title": "Aplikovaná AI v bankovnictví",
-    "lede": "Generativní AI, multimodální LLM, hlas a modely řeči — a jak přetvářejí bankovní operace, péči o zákazníka a produktové inženýrství u špičkových institucí."
+    "lede": "Generativní AI, multimodální LLM, hlas a modely řeči: a jak přetvářejí bankovní operace, péči o zákazníka a produktové inženýrství u špičkových institucí."
   },
   "rust-open-source": {
-    "title": "Rust a open source",
-    "lede": "Open-source Rust knihovny, které vytvářím a udržuji: logování, generování kódu, datum a čas, kryptografické primitivy, KEM založený na Kyberu a statický generátor webu v Rustu."
+    "title": "Open source a vývojářské nástroje",
+    "lede": "Články a analýzy: Open source a vývojářské nástroje."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain a digitální aktiva",
@@ -72,15 +72,39 @@
     {
       "name": "Open source a řemeslo",
       "lede": "Knihovny v Rustu, blockchainové primitivy a open-source inženýrská disciplína, která za nimi stojí."
+    },
+    {
+      "name": "Věda a kultura",
+      "lede": "Články a analýzy: Věda a kultura."
     }
   ],
-  "_hub_lede": "Čtyři pilíře, čtrnáct tematických okruhů, každý datovaný článek. Vyberte si nit a sledujte ji archivem.",
+  "_hub_lede": "Vyberte si nit a sledujte ji archivem.",
   "_banner_word": "banner tématu",
   "_kpi": [
     "Pilíře",
     "Tematické okruhy",
-    "Indexované články"
+    "Články v tématech"
   ],
   "_article_count": "Počet článků: {n}",
-  "_pillar_kicker": "PILÍŘ"
+  "_pillar_kicker": "PILÍŘ",
+  "open-finance-digital-identity": {
+    "title": "Otevřené finance a digitální identita",
+    "lede": "Články a analýzy: Otevřené finance a digitální identita."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Kyberbezpečnost a bezpečný vývoj",
+    "lede": "Články a analýzy: Kyberbezpečnost a bezpečný vývoj."
+  },
+  "quantum-computing-science": {
+    "title": "Kvantové výpočty a věda",
+    "lede": "Články a analýzy: Kvantové výpočty a věda."
+  },
+  "physical-ai-robotics": {
+    "title": "Fyzická AI a robotika",
+    "lede": "Články a analýzy: Fyzická AI a robotika."
+  },
+  "culture-society": {
+    "title": "Kultura a společnost",
+    "lede": "Články a analýzy: Kultura a společnost."
+  }
 }

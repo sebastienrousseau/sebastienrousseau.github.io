@@ -262,12 +262,12 @@ Yerel LLM hattı (`src/plugins/llm.rs`), yerel uç noktalara ulaşmak için ana 
 
 ## Kaynaklar
 
-- [Cloudflare, *lol-html: Düşük Çıktı Gecikmeli akış tabanlı HTML yeniden yazıcısı*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — akış tabanlı HTML yeniden yazıcısı") ⧉. [0.1.0 aşamasında kırılgan dize işlemenin yerini alması önerilen akış tabanlı, sıfır kopyalı HTML yeniden yazıcısı.]
-- [W3C, *Web İçeriği Erişilebilirlik Yönergeleri (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Tavsiyesi") ⧉. [Derleme zamanı erişilebilirlik kapısı tarafından zorunlu kılınan AA Düzeyi başarı ölçütleri.]
-- [Avrupa Birliği, *Tüzük (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Dijital Operasyonel Dayanıklılık Yasası") ⧉. [Güvenlik duruşunun karşılık geldiği BİT risk yönetimi ve dayanıklılık maddeleri.]
-- [OpenSSF, *Yazılım Artefaktları İçin Tedarik Zinciri Düzeyleri (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 belirtimi") ⧉. [1.0'da doğrulanabilir Düzey 3 kanıtı için hedeflenen derleme kanıtı çerçevesi.]
-- [Armin Ronacher, *MiniJinja şablon motoru*](https://github.com/mitsuhiko/minijinja "MiniJinja — Rust için asgari Jinja2 motoru") ⧉. [Tera'nın yerini alan ve geçişli ağacı budayan bağımlılığı hafif motor.]
-- [CycloneDX, *Yazılım Malzeme Listesi belirtimi v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM belirtimi v1.5") ⧉. [Tedarik zinciri denetimi için her derlemede yayılan SBOM biçimi.]
-- [Avrupa Birliği, *Direktif (EU) 2019/882 (Avrupa Erişilebilirlik Yasası)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Avrupa Erişilebilirlik Yasası") ⧉. [Derleme zamanı WCAG kapısının karşılamak üzere tasarlandığı erişilebilirlik yükümlülüğü.]
+- [Cloudflare, *lol-html: Düşük Çıktı Gecikmeli akış tabanlı HTML yeniden yazıcısı*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: akış tabanlı HTML yeniden yazıcısı") ⧉. [0.1.0 aşamasında kırılgan dize işlemenin yerini alması önerilen akış tabanlı, sıfır kopyalı HTML yeniden yazıcısı.]
+- [W3C, *Web İçeriği Erişilebilirlik Yönergeleri (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Tavsiyesi") ⧉. [Derleme zamanı erişilebilirlik kapısı tarafından zorunlu kılınan AA Düzeyi başarı ölçütleri.]
+- [Avrupa Birliği, *Tüzük (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Dijital Operasyonel Dayanıklılık Yasası") ⧉. [Güvenlik duruşunun karşılık geldiği BİT risk yönetimi ve dayanıklılık maddeleri.]
+- [OpenSSF, *Yazılım Artefaktları İçin Tedarik Zinciri Düzeyleri (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 belirtimi") ⧉. [1.0'da doğrulanabilir Düzey 3 kanıtı için hedeflenen derleme kanıtı çerçevesi.]
+- [Armin Ronacher, *MiniJinja şablon motoru*](https://github.com/mitsuhiko/minijinja "MiniJinja: Rust için asgari Jinja2 motoru") ⧉. [Tera'nın yerini alan ve geçişli ağacı budayan bağımlılığı hafif motor.]
+- [CycloneDX, *Yazılım Malzeme Listesi belirtimi v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM belirtimi v1.5") ⧉. [Tedarik zinciri denetimi için her derlemede yayılan SBOM biçimi.]
+- [Avrupa Birliği, *Direktif (EU) 2019/882 (Avrupa Erişilebilirlik Yasası)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: Avrupa Erişilebilirlik Yasası") ⧉. [Derleme zamanı WCAG kapısının karşılamak üzere tasarlandığı erişilebilirlik yükümlülüğü.]
 
 *Son inceleme Temmuz 2026. Özgün analiz, `static-site-generator` kod tabanının v0.0.41 sürümündeki incelemesine dayanmaktadır; kaynaklar alıntılanmıştır, yeniden üretilmemiştir. Sürüm numaraları ve özellik durumu hızla değişir; yeniden yayımlamadan önce depoya karşı doğrulayın. CC-BY-4.0 lisansı altında lisanslanmıştır.*

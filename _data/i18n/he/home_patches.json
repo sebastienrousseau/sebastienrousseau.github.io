@@ -1,5 +1,5 @@
 {
-  "_comment": "DRAFT home-page chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "_comment": "DRAFT home-page chrome patches: DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "המחשוב הקוונטי מאיים על היסודות הקריפטוגרפיים של השירותים הפיננסיים. התשלומים — מזמן אמת ועד סליקה חוצת גבולות — נשענים על אמצעי הגנה שהמחשוב הקוונטי יהפוך בסופו של דבר למיושנים."
+      "המחשוב הקוונטי מאיים על היסודות הקריפטוגרפיים של השירותים הפיננסיים. התשלומים, מזמן אמת ועד סליקה חוצת גבולות, נשענים על אמצעי הגנה שהמחשוב הקוונטי יהפוך בסופו של דבר למיושנים."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,8 +138,8 @@
       ">מחקר וכתיבה אחרונים על קריפטוגרפיה עמידת-קוונטים, הגירה ל-ISO 20022, ועתיד תשלומי הסיטונאות.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>מטבעות יציבים אינם רשאים לשלם תשואה תחת חוק GENIUS. הגשות ה-BRSRV וה-BSTBL של BlackRock חושפות את הדרך לעקוף זאת — קרן כספית מתומכנת הפועלת לצד מטבע יציב מפוקח כדי לספק תשואה דרך ערוץ סמוך העומד בדרישות.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>מטבעות יציבים אינם רשאים לשלם תשואה תחת חוק GENIUS. הגשות ה-BRSRV וה-BSTBL של BlackRock חושפות את הדרך לעקוף זאת: קרן כספית מתומכנת הפועלת לצד מטבע יציב מפוקח כדי לספק תשואה דרך ערוץ סמוך העומד בדרישות.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">תדריכים חודשיים לארכיטקטים בכירים בבנקאות.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">בינה מלאכותית, תשלומים ואבטחה קוונטית, בהסבר ברור.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">גלו את ספריות ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">גלו את ספריות ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">ראו את הפרימיטיבים הפוסט-קוונטיים"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">ראו את הכלים"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">עיינו ביומן השינויים"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">אבטחת עתיד הבנקאות.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">מנהל מוצר בכיר, תשלומים סיטונאיים ו-API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">חבר בקבוצת העבודה של EPAA לעמידות קוונטית</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">לונדון · UTC/BST בזמן אמת · סריג NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">תשלומים עמידי-קוונטים.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">ממודעות לפעולה.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">ב-Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">שלושה פרסומים, דסק אחד.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">כל מאמר כאן מתפרסם גם ב-Medium, בפרסום של התחום שלו, עם קישור חזרה למקור.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">פרסום ב-Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">בינה מלאכותית סוכנית, סיכוני מודלים וממשל בינה מלאכותית לבנקים ולתשלומים. כל מאמר שם מקשר חזרה למקור כאן.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">קריפטוגרפיה פוסט-קוונטית, זריזות קריפטוגרפית ותשלומים עמידי-קוונטים. כל מאמר שם מקשר חזרה למקור כאן.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">פלטפורמות Cloud-native, חוסן לפי DORA ותשתיות בנקאות בקוד פתוח. כל מאמר שם מקשר חזרה למקור כאן.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">כתובת אימייל</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">מומחה לבינה מלאכותית, בנקאות ושירותים פיננסיים · מנהל מוצר בכיר, תשלומים סיטונאיים ו-API ב-HSBC Commercial &amp; Investment Bank · בינה מלאכותית יישומית · ISO 20022 · קריפטוגרפיה פוסט-קוונטית</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">לונדון, בריטניה</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · לונדון</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">בדיקת נאותות לבינה מלאכותית · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"השהיית הווידאו\" data-label-play=\"הפעלת הווידאו\" hidden>השהיית הווידאו</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">המסמך ההמשכי מנובמבר 2026, <em>From Awareness to Action</em>, מפרט מה נדרש כבר עכשיו לשם מוכנות: בכיר אחראי, הערכה ראשונית מוגבלת ותזרים תשלום אחד שנעקב מקצה לקצה.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "יוצר <a href=\"\\g<1>\">\\g<2> חבילות קוד פתוח</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">וידאו מאת \\g<1> מתוך \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> מאמרים ב-Medium</p>"
     ]
   ]
 }

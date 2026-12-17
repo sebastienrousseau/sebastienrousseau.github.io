@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Modern financieel kantoor 's nachts — symbool voor de uniforme transactie-intelligentie die BankStatementParser opbouwt uit CAMT, PAIN.001, MT940, OFX, CSV en gescande PDF-bestanden"
+banner_alt: "Modern financieel kantoor 's nachts: symbool voor de uniforme transactie-intelligentie die BankStatementParser opbouwt uit CAMT, PAIN.001, MT940, OFX, CSV en gescande PDF-bestanden"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser: transactie-intelligentie voor treasury"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser is een open-source Python-toolkit die CAMT, PAIN.001, MT940, OFX/QFX, CSV en gescande PDF's omzet in een uniform transactiemodel dat treasury kan auditen — deterministische parsers, LLM-fallback, OCR, saldoverificatie en review."
+excerpt: "BankStatementParser is een open-source Python-toolkit die CAMT, PAIN.001, MT940, OFX/QFX, CSV en gescande PDF's omzet in een uniform transactiemodel dat treasury kan auditen: deterministische parsers, LLM-fallback, OCR, saldoverificatie en review."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="In één oogopslag">
 
-**TL;DR.** Bankafschriften zijn operationeel bewijs — maar ze komen binnen in CAMT, PAIN.001, MT940, OFX/QFX, CSV, native PDF en gescande PDF, elk met eigen eigenaardigheden. BankStatementParser is de open-source Python-toolkit die al die formaten samenvouwt in één auditeerbaar transactiemodel: deterministische ISO 20022-parsers, LLM-fallback voor rommelige PDF's, OCR voor scans, saldoverificatie, categorisatie en een interactieve review die treasury daadwerkelijk kan gebruiken.
+**TL;DR.** Bankafschriften zijn operationeel bewijs: maar ze komen binnen in CAMT, PAIN.001, MT940, OFX/QFX, CSV, native PDF en gescande PDF, elk met eigen eigenaardigheden. BankStatementParser is de open-source Python-toolkit die al die formaten samenvouwt in één auditeerbaar transactiemodel: deterministische ISO 20022-parsers, LLM-fallback voor rommelige PDF's, OCR voor scans, saldoverificatie, categorisatie en een interactieve review die treasury daadwerkelijk kan gebruiken.
 
 **Belangrijkste punten:**
 
 - **Het uniform transactiemodel is het product.** Parsing is het middel; reconciliatie, forecasting en audit zijn het doel.
 - **Eerst deterministisch, daarna AI.** Gestructureerde formaten worden deterministisch geparsed; alleen rommelige PDF's bereiken de LLM/OCR-fallback.
-- **Saldoverificatie is de vertrouwenspoort.** Beginsaldo + som(mutaties) = eindsaldo — anders wordt het bestand geweigerd, niet stilzwijgend geïmporteerd.
+- **Saldoverificatie is de vertrouwenspoort.** Beginsaldo + som(mutaties) = eindsaldo: anders wordt het bestand geweigerd, niet stilzwijgend geïmporteerd.
 - **Categorisatie is een workflow, geen model.** Regels, suggesties en menselijke review winnen het van ondoorgrondelijke end-to-end-classificatie.
 - **Open source is het audittraject.** Treasury en risk kunnen elke parsing-regel, elke fallback en elke prompt inspecteren.
 

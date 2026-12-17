@@ -49,6 +49,15 @@ def test_layout_carries_current_design_system(path: Path) -> None:
 
 
 @pytest.mark.parametrize("path", LAYOUT_FILES, ids=lambda p: p.name)
+def test_layout_carries_current_skeletonic_core(path: Path) -> None:
+    html = path.read_text(encoding="utf-8")
+    assert "/* skeletonic:core-start; rtl-safe-ignore */" in html
+    assert ds.sync_skeletonic(html) == html
+    core = ds.CORE_PATH.read_text(encoding="utf-8").strip().removeprefix('@charset "UTF-8";')
+    assert core in html
+
+
+@pytest.mark.parametrize("path", LAYOUT_FILES, ids=lambda p: p.name)
 def test_apply_is_idempotent(path: Path) -> None:
     html = path.read_text(encoding="utf-8")
     assert ds.apply(html) == html
@@ -73,7 +82,8 @@ def test_page_css_appended_after_apply_lands_in_legacy_layer() -> None:
 
 def test_only_three_column_widths() -> None:
     widths = set(re.findall(r"max-width:\s*([^;]+);", CSS_NO_COMMENTS))
-    allowed = {"var(--max)", "var(--measure)", "calc(var(--max) + 2 * var(--pad-x))"}
+    # "none" lifts a cap (edge-to-edge band media) and adds no column width.
+    allowed = {"var(--max)", "var(--measure)", "calc(var(--max) + 2 * var(--pad-x))", "none"}
     assert widths <= allowed, f"unexpected column widths: {widths - allowed}"
 
 

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "辦公室人員搭配語音助理與筆電——象徵 pacs.008 自動化所實現的結構化、可被機器解讀的銀行間支付訊息"
+banner_alt: "辦公室人員搭配語音助理與筆電：象徵 pacs.008 自動化所實現的結構化、可被機器解讀的銀行間支付訊息"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Pacs008 是開源 Python 函式庫,自動化 ISO 20022 pacs.008 FI-to-FI 客戶信用轉帳的產生與驗證——結構化地址、BAH head.001 封裝、BIC/LEI/IBAN 校驗碼、OpenTelemetry UETR 追蹤——為 2026 年 11 月 SWIFT 截止日打造。"
+description: "Pacs008 是開源 Python 函式庫,自動化 ISO 20022 pacs.008 FI-to-FI 客戶信用轉帳的產生與驗證：結構化地址、BAH head.001 封裝、BIC/LEI/IBAN 校驗碼、OpenTelemetry UETR 追蹤：為 2026 年 11 月 SWIFT 截止日打造。"
 format-detection: "telephone=no"
 hreflang: "zh-hant"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "ISO 20022 時代的 pacs.008 自動化"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 是一套開源 Python 工具包,讓 ISO 20022 FI-to-FI 客戶信用轉帳訊息可被程式化操作——結構化地址、驗證、路由、合規勾點,以及 SWIFT 2026 年 11 月截止日皆內建為預設值。"
+excerpt: "pacs008 是一套開源 Python 工具包,讓 ISO 20022 FI-to-FI 客戶信用轉帳訊息可被程式化操作：結構化地址、驗證、路由、合規勾點,以及 SWIFT 2026 年 11 月截止日皆內建為預設值。"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 透過可稽核、依綱要驗證的 Python 管線,銜接傳統金融資料與結構化的銀行間訊息。
 
-本文的開源參考點是 [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — 開源 Python 函式庫")。該專案的定位為自動化 ISO 20022 pacs.008 FI-to-FI 客戶信用轉帳 XML 訊息的 Python 函式庫。
+本文的開源參考點是 [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008：開源 Python 函式庫")。該專案的定位為自動化 ISO 20022 pacs.008 FI-to-FI 客戶信用轉帳 XML 訊息的 Python 函式庫。
 
 ## 此開源專案為何在 2026 年具備戰略意義
 
@@ -144,7 +144,7 @@ site_software: "Static Site Generator, Rust"
 
 **驗證發生在產生之前，而不是之後。** 多數支付既有系統的本能是先產生報文再檢查，
 因為審查流程就是這樣成形的：產出一個檔案，有人查看，例外進入佇列。這個順序注定
-缺陷會在槓桿最小的位置被發現——在組裝報文的工作已經完成之後，而且往往是在報文已
+缺陷會在槓桿最小的位置被發現：在組裝報文的工作已經完成之後，而且往往是在報文已
 經離開機構之後。先驗證意味著不合規的地址或格式錯誤的 IBAN 會成為建置失敗，而不
 是網路拒付。
 
@@ -157,7 +157,7 @@ site_software: "Static Site Generator, Rust"
 是等著與之矛盾的第二套真相來源。
 
 **它面向 CI，而不是面向審查環節。** 需要靠人記得去執行的驗證器，正是會在交付壓
-力下停止執行的驗證器——而那恰恰是它最重要的時刻。
+力下停止執行的驗證器：而那恰恰是它最重要的時刻。
 
 這套函式庫刻意不做的事同樣出於刻意。它是報文層的工具集。它不取代支付引擎、制裁
 篩查系統，也不取代機構必須在源頭完成的客戶主資料治理。它讓這項治理變得可強制執
@@ -199,7 +199,7 @@ pacs008 函式庫的結構為一座具隔離性的驗證與產生引擎,確保�
 
 ## 設計一條有邊界的銀行間管線
 
-銀行間清算的一項主要弱點,是「未受控的批次產生」——在沒有明確、有邊界的驗證迴圈下產出檔案。pacs008 的設計,正是要做為嚴格控管的多階段交易管線中的核心驗證引擎。
+銀行間清算的一項主要弱點,是「未受控的批次產生」：在沒有明確、有邊界的驗證迴圈下產出檔案。pacs008 的設計,正是要做為嚴格控管的多階段交易管線中的核心驗證引擎。
 
 下方營運流程展示原始交易資料如何穿越 pacs008 管線,產生密碼學安全、符合綱要、並封裝於 BAH 信封中的 pacs.008 檔案:
 
@@ -294,7 +294,7 @@ pacs008 內建 Bank Identifier Code(BIC)與 Legal Entity Identifier(LEI)的驗�
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="2026 年全球大額支付:ISO 20022、RTGS 更新與互通性的經濟學" tabindex="-1"><img alt="2026 年全球大額支付架構地圖,呈現 ISO 20022、RTGS 更新、跨境通道、流動性視窗與 DLT 結算試點" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">2026 年全球大額支付:ISO 20022、RTGS 更新與互通性的經濟學</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="支付的作業系統 AI:2026 年的詐欺、路由、韌性與合規" tabindex="-1"><img alt="AI 支付作業系統圖,呈現詐欺評分、多軌路由、流動性預測、ISO 20022 資料、合規篩查與例外修復" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">支付的作業系統 AI:2026 年的詐欺、路由、韌性與合規</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="2026 年 11 月 pacs.008 結構化地址截止日:六個月視角" tabindex="-1"><img alt="ISO 20022 pacs.008 結構化地址圖——跨境支付訊息欄位,並標示 TwnNm 與 Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">2026 年 11 月 pacs.008 結構化地址截止日:六個月視角</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="2026 年 11 月 pacs.008 結構化地址截止日:六個月視角" tabindex="-1"><img alt="ISO 20022 pacs.008 結構化地址圖：跨境支付訊息欄位,並標示 TwnNm 與 Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">2026 年 11 月 pacs.008 結構化地址截止日:六個月視角</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

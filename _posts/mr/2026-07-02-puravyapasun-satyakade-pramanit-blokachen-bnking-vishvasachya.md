@@ -84,7 +84,7 @@ ISO/IEC Technical Committee 307 (TC 307) ने वितरित लेजर 
 | **ISO/IEC TC 307 प्रगती** | ISO/TR तांत्रिक अहवालांपासून औपचारिक प्रमाणन योजनांकडे स्थित्यंतर | वितरित लेजर इंजिने प्रमाणित करण्यासाठी पहिली मानकीकृत चौकट प्रस्थापित करते | **ISO/IEC JTC 1 / SC 44** (Distributed Ledger Technologies) |
 | **Project Agorá प्रोटोटाइप टप्पा** | ४०+ सहभागी वाणिज्य बँका; टोकनकृत ठेवींची एकीकृत लेजर चाचणी | सीमापार क्लिअरिंग संदेशवहनापासून (SWIFT) अणुक टोकनकृत सेटलमेंटकडे हलवते | **Bank for International Settlements (BIS) Innovation Hub** |
 | **DORA कलम 30 तृतीय-पक्ष ऑडिट** | सुरक्षा निकषांविरुद्ध १००% नोड प्रदाते व पायाभूत सुविधा होस्ट ऑडिट केलेले | "छाया व्हॅलिडेटर नोड्स" नष्ट करते; संपूर्ण पुरवठा-साखळी पारदर्शकता अनिवार्य करते | **European Supervisory Authorities (ESA)** |
-| **ISO/IEC 42001 (AI प्रशासन)** | क्रिप्टोग्राफिकदृष्ट्या अपरिवर्तनीय केलेले AI मॉडेल व प्रशिक्षण लॉग ऑन-चेन | यंत्र-शिक्षणासाठी अपरिवर्तनीय पुरावात्मक लेजर ("ऑडिट स्पाइन") म्हणून ब्लॉकचेन वापरते | **ISO/IEC 42001:2023** (माहिती तंत्रज्ञान — कृत्रिम बुद्धिमत्ता) |
+| **ISO/IEC 42001 (AI प्रशासन)** | क्रिप्टोग्राफिकदृष्ट्या अपरिवर्तनीय केलेले AI मॉडेल व प्रशिक्षण लॉग ऑन-चेन | यंत्र-शिक्षणासाठी अपरिवर्तनीय पुरावात्मक लेजर ("ऑडिट स्पाइन") म्हणून ब्लॉकचेन वापरते | **ISO/IEC 42001:2023** (माहिती तंत्रज्ञान, कृत्रिम बुद्धिमत्ता) |
 | **Basel III भांडवली पर्याप्तता** | दस्तऐवजीकृत जटिलता कपातीवर आधारित कार्यचालन जोखीम भांडवली बफरमध्ये घट | मानकीकृत कार्यचालन जोखीम चौकटी थेट सत्यापित लेजर लवचिकतेला श्रेय देतात | **Basel Committee on Banking Supervision (BCBS)** |
 
 ## 05. AI "ऑडिट स्पाइन": निर्धारक पायाभूत सुविधेवर संभाव्यतावादी बुद्धिमत्ता
@@ -114,17 +114,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -135,7 +135,7 @@ sequenceDiagram
 
 संघटनात्मक विश्वासापासून पायाभूत सुविधात्मक विश्वासाकडे होणारे स्थित्यंतर यशस्वीरित्या पार पाडण्यासाठी, बँक कार्यकारी आणि वरिष्ठ व्यवस्थापकांनी तात्काळ चार मुख्य निर्देश अंमलात आणले पाहिजेत:
 
-1. **एंटरप्राइझ जोखीम व्यवस्थापनात (ERM) लेजर ऑडिट अनिवार्य करा**: असे धोरण लागू करा की कोणतेही वितरित लेजर प्लॅटफॉर्म—खासगी, सार्वजनिक किंवा संघ-आधारित असो—गंभीर किंवा महत्त्वाच्या कार्यांसाठी (CIFs) तेव्हाच तैनात केले जाईल जेव्हा त्याचे ५-स्तरीय **Certified Blockchain Index स्थापत्य** (किमान CMM Level 3) विरुद्ध ऑडिट झाले असेल.
+1. **एंटरप्राइझ जोखीम व्यवस्थापनात (ERM) लेजर ऑडिट अनिवार्य करा**: असे धोरण लागू करा की कोणतेही वितरित लेजर प्लॅटफॉर्म (खासगी, सार्वजनिक किंवा संघ-आधारित असो) गंभीर किंवा महत्त्वाच्या कार्यांसाठी (CIFs) तेव्हाच तैनात केले जाईल जेव्हा त्याचे ५-स्तरीय **Certified Blockchain Index स्थापत्य** (किमान CMM Level 3) विरुद्ध ऑडिट झाले असेल.
 2. **ब्लॉकचेनना ISO 42001 AI पुरावात्मक कणा म्हणून एकीकृत करा**: Chief Risk Officer आणि Lead AI Architect यांना सर्व उच्च-परिणाम यंत्र-शिक्षण मॉडेल एका प्रमाणित ब्लॉकचेनशी एकीकृत करण्याचे निर्देश द्या, ज्यामुळे मॉडेल आवृत्त्या, वजने, इनपुट्स आणि निर्णयांचे छेडछाड-स्पष्ट ऑडिट लेजर तयार होईल.
 3. **व्हॅलिडेटर नोड पुरवठा साखळी ऑडिट करा (DORA कलम 30)**: खरेदी विभागाला DLT नेटवर्कसाठी व्हॅलिडेटर नोड्स होस्ट करणाऱ्या किंवा क्लाउड होस्टिंग व्यवस्थापित करणाऱ्या सर्व तृतीय-पक्ष घटकांचे ऑडिट करण्याची आवश्यकता ठेवा, आणि बँकेच्या अंतर्गत क्लाउड नोड्सना लागू असलेल्या त्याच सायबरसुरक्षा व कार्यचालन लवचिकता मानकांचे पालन अनिवार्य करा.
 4. **लेजर स्थापत्यांना CPMI-IOSCO आणि BCBS 239 शी संरेखित करा**: प्लॅटफॉर्म अभियांत्रिकी संघाला लेजर आउटपुट टेलिमेट्री थेट **BCBS 239** डेटा अहवाल आवश्यकतांशी संरेखित करण्याचे निर्देश द्या, आणि सहमती व सेटलमेंट अंतिमता मापदंड **CPMI-IOSCO Principles 8 आणि 9** चे काटेकोर पालन करतात याची खात्री करा.
@@ -158,8 +158,8 @@ DORA कलम ५ अंतर्गत, बँक संचालक मंड
 
 * Basel Committee on Banking Supervision (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. येथे उपलब्ध: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).
 * Committee on Payments and Market Infrastructures and Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. येथे उपलब्ध: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).
-* European Banking Authority (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. येथे उपलब्ध: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
+* European Banking Authority (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. येथे उपलब्ध: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
 * European Parliament and Council of the European Union, 2022. *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Brussels: Official Journal of the European Union. येथे उपलब्ध: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. येथे उपलब्ध: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
-* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. येथे उपलब्ध: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: International Organization for Standardization. येथे उपलब्ध: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
+* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: International Organization for Standardization. येथे उपलब्ध: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. येथे उपलब्ध: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

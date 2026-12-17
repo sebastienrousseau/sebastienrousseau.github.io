@@ -19,7 +19,7 @@ from pathlib import Path
 from postbuild_lib.output import _all_active_non_en_langs, _lr, _parse_frontmatter
 
 # ---------------------------------------------------------------------------
-# 6c. XML feed URL rewrite — repair Static Site Generator RSS/Atom/news-sitemap output
+# 6c. XML feed URL rewrite: repair Static Site Generator RSS/Atom/news-sitemap output
 # ---------------------------------------------------------------------------
 
 
@@ -53,7 +53,7 @@ def _build_title_index() -> dict[str, str]:
         if title and url:
             _index_title(idx, title, url.strip())
     # Per-language: _posts/<lang>/<slug>.md. Frontmatter `url:` is
-    # frequently the EN URL (translators copy from source) — so we
+    # frequently the EN URL (translators copy from source), so we
     # synthesise the per-language URL from the post's filesystem path
     # instead of trusting frontmatter. That avoids feed-entry guid
     # collisions where multiple translations all point at the EN URL.
@@ -103,7 +103,7 @@ def _patch_block(block: str, title_index: dict[str, str]) -> str:
         return block
 
     # Replace any URL inside this block that either has a localhost host or
-    # has /.meta/ anywhere in its path — that's the Static Site Generator bug signature.
+    # has /.meta/ anywhere in its path: that's the Static Site Generator bug signature.
     bad_url = (
         r"https?://"
         r"(?:"
@@ -142,7 +142,7 @@ def fix_xml_feed_urls(public: Path) -> int:
             text = _NEWS_URL_RE.sub(lambda m: _patch_block(m.group(0), title_index), text)
 
         # Strip any residual <url>…</url> block whose <loc> still has the
-        # dev-artefact /.meta/ path — those entries come from Static Site Generator
+        # dev-artefact /.meta/ path: those entries come from Static Site Generator
         # processing the nested _posts/fr/ directory and don't belong in
         # the news-sitemap.
         text = re.sub(
@@ -166,7 +166,7 @@ def fix_xml_feed_urls(public: Path) -> int:
 
 
 # ---------------------------------------------------------------------------
-# 6d. XML feed entity-escape pass — scrub bare ampersands in titles
+# 6d. XML feed entity-escape pass: scrub bare ampersands in titles
 # ---------------------------------------------------------------------------
 
 
@@ -219,7 +219,7 @@ def fix_xml_feeds(public: Path) -> int:
 
 
 # Detect and strip duplicate <item>/<entry>/<url> blocks emitted by the upstream
-# SSG when many translation files share the same publication date — the
+# SSG when many translation files share the same publication date: the
 # generator can collapse multiple locale files onto the same per-item URL
 # instead of emitting distinct per-locale URLs, producing identical-by-link
 # duplicates that fail xmlls/lib2-news validation downstream.
@@ -356,7 +356,7 @@ def augment_sitemap_with_rendered_pages(public: Path) -> int:
     sitemap. Without this pass, ``test_sitemap_completeness`` fails on
     every new cluster.
 
-    Emits the canonical pretty URL (``/<slug>/``) — the ``/index.html``
+    Emits the canonical pretty URL (``/<slug>/``): the ``/index.html``
     form is a search-engine duplicate that hurts crawl budget.
 
     Returns the count of `<url>` entries appended."""
@@ -369,7 +369,7 @@ def augment_sitemap_with_rendered_pages(public: Path) -> int:
         return 0
     m = re.search(r"<lastmod>(\d{4}-\d{2}-\d{2})</lastmod>", text)
     today = m.group(1) if m else ""
-    # `additions` already ends with `/` — the canonical pretty URL.
+    # `additions` already ends with `/`: the canonical pretty URL.
     block = "".join(
         f"\n<url>\n  <changefreq>weekly</changefreq>\n"
         f"  <lastmod>{today}</lastmod>\n  <loc>{u}</loc>\n</url>"
@@ -392,7 +392,7 @@ def dedupe_sitemap_index_html(sitemap_path: Path) -> int:
     ``<loc>...slug/index.html</loc>`` with a generic homepage-stub
     ``<lastmod>``. Postbuild's ``_splice_fr_urls`` adds the canonical
     pretty URL (``/<slug>/``) with the article's actual last-reviewed
-    date. The two coexist until this pass cleans them up — Google
+    date. The two coexist until this pass cleans them up: Google
     treats them as separate URLs and the stale lastmod tells the
     crawler the page hasn't changed since 2024.
 
@@ -427,10 +427,10 @@ def dedupe_sitemap_index_html(sitemap_path: Path) -> int:
             return block
         pretty = loc[: -len("index.html")]
         if pretty in pretty_urls:
-            # Twin exists — drop the duplicate /index.html block entirely.
+            # Twin exists: drop the duplicate /index.html block entirely.
             touched += 1
             return ""
-        # Orphan — rewrite this block's <loc> to the pretty URL in place.
+        # Orphan: rewrite this block's <loc> to the pretty URL in place.
         touched += 1
         pretty_urls.add(pretty)
         return block.replace(f"<loc>{loc}</loc>", f"<loc>{pretty}</loc>", 1)
@@ -651,7 +651,7 @@ def _lang_sitemap_urls(code: str, lastmod_index: dict[str, str]) -> list[tuple[s
 
 def _splice_fr_urls(xml: str, lastmod_index: dict[str, str]) -> str:
     """Splice every missing EN + non-EN URL into Static Site Generator's sitemap.xml,
-    which ships empty. Idempotent — re-runs don't dupe."""
+    which ships empty. Idempotent: re-runs don't dupe."""
     existing_locs = {m.group(1).strip() for m in _LOC_RE.finditer(xml)}
     seen: set[str] = set()
     new_blocks: list[str] = []

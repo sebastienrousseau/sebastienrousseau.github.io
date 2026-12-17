@@ -38,7 +38,7 @@
 - [Pipeline overview](#pipeline-overview) - source -> compile -> generate -> postbuild -> CI
 - [Build stages](#build-stages) - the six generator steps
 - [Postbuild passes](#postbuild-passes) - per-page transforms
-- [Internationalisation](#internationalisation) - 34 locales, translation pipeline, parity gates
+- [Internationalisation](#internationalisation) - 5 languages, translation pipeline, parity gates
 
 **Platform**
 
@@ -82,7 +82,7 @@ dev tools:
 git clone https://github.com/sebastienrousseau/sebastienrousseau.github.io.git
 cd sebastienrousseau.github.io
 make bootstrap   # provision the pinned toolchain + dependencies (idempotent)
-make build       # emits public/ across 34 locales - first build target: under 10 min
+make build       # emits public/ in 5 languages - first build target: under 10 min
 ```
 
 `make serve` builds and serves on <http://127.0.0.1:8000>. Ensure your
@@ -94,7 +94,7 @@ commit-signing key is active before committing.
 ```bash
 cargo install ssg --locked --version 0.0.77  # Rust SSG compiler (pinned in ci.yml: ADR-0002)
 pip install -r requirements.txt               # Python build dependencies
-./build.sh                                     # emits public/ across 34 locales
+./build.sh                                     # emits public/ in 5 languages
 ```
 
 </details>
@@ -179,7 +179,7 @@ Six generator steps turn English source drafts into fully translated pages:
 
 ## Internationalisation
 
-Twenty-eight languages are active on the live site. The language registry (`scripts/lib/_lang_registry.py`) holds display names and switcher settings; locale strings live under `_data/i18n/<lang>/`.
+Five languages are active on the live site: English, French, German, Spanish and Japanese. Thirty more are retired and answer 410 Gone (ADR-0015). The language registry (`scripts/lib/_lang_registry.py`) holds display names and switcher settings; locale strings live under `_data/i18n/<lang>/`.
 
 `build_translations.py` runs locally to render every active non-English locale from the English page shell:
 
@@ -204,7 +204,7 @@ sequenceDiagram
  BT->>BT: apply body patches (home or static)
  BT->>BT: rewrite EN slug links → <lang> slugs
  BT->>BT: set <html lang>, og:locale, JSON-LD inLanguage
- BT->>BT: inject hreflang block (28 entries + x-default)
+ BT->>BT: inject hreflang block (one per indexed language + x-default)
  BT->>Out: write public/<lang>/<lang-slug>/index.html
  end
 ```

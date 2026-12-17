@@ -1,4 +1,4 @@
-# ADR-0011: Interactive index scorecard — component architecture and URL-state encoding
+# ADR-0011: Interactive index scorecard, component architecture and URL-state encoding
 
 **Site:** sebastienrousseau.com
 **Author:** Sebastien Rousseau
@@ -10,7 +10,7 @@
 
 ## Context
 
-The site publishes measurement frameworks ("indices") as static tables — the
+The site publishes measurement frameworks ("indices") as static tables: the
 Agentic AI Index (six dimensions, four maturity levels each, regulatory-
 materiality weights) and, on a later branch, the Certified Blockchain Index
 (five layers × 0–5 CMM). A static table is authoritative but inert. Phase 1 of
@@ -21,7 +21,7 @@ a maturity band, a radar, and can share or export the result.
 The site's guardrails constrain how this can be built:
 
 * **Hash-strict CSP.** `script-src 'self'` (same-origin modules allowed, no
-  inline JS, no `unsafe-eval`); `style-src 'self' 'sha256-<empty>'` — exactly
+  inline JS, no `unsafe-eval`); `style-src 'self' 'sha256-<empty>'`: exactly
   one empty inline-style hash, so **no** new inline `<style>` or `style=""` may
   ship. `img-src` allows `data:`/`blob:`.
 * **Progressive enhancement is mandatory.** Every feature must degrade to the
@@ -41,7 +41,7 @@ with no backend.
 
 A single custom element `<index-scorecard>` renders *any* index from a JSON
 spec in `_data/indices/<slug>.json` (dimensions, levels, weights, scale, bands,
-copy). One component, N indices — the Certified Blockchain Index drops in as a
+copy). One component, N indices: the Certified Blockchain Index drops in as a
 second spec with no code change (its 0–5 CMM scale is just a different
 `scale`/`levels`).
 
@@ -65,19 +65,19 @@ CSP compliance falls out of this shape:
 * Styling uses a **constructable stylesheet** (`new CSSStyleSheet()` +
   `replaceSync`, adopted via `adoptedStyleSheets`), which is governed by
   `script-src` (the script that creates it is already trusted), **not**
-  `style-src` — so the empty-hash `style-src` is untouched. No inline `<style>`,
+  `style-src`, so the empty-hash `style-src` is untouched. No inline `<style>`,
   no `style=""`, no inline event handlers; every listener is `addEventListener`.
 * The module script is same-origin (`script-src 'self'`) and is staged into
   `public/_csp/` so the existing asset pipeline minifies it, computes its SRI
   digest, and the injection pass stamps `integrity="sha256-…" crossorigin`.
-* The data island is `type="application/json"` — not executable, and not
+* The data island is `type="application/json"`, not executable, and not
   matched by any of postbuild's inline-script hash regexes, so it needs no CSP
   hash. Its content is unicode-escaped (`<`/`>`/`&`) so a stray `</script>` in
   the copy cannot break out.
 
 a11y: native `<input type=range>` per dimension with `<label>`, `aria-valuetext`
 reflecting the live maturity level, an `aria-live="polite"` composite readout,
-and — as the **text equivalent of the radar** — a proper `<table>` (the radar
+and, as the **text equivalent of the radar**, a proper `<table>` (the radar
 SVG is `aria-hidden`, so assistive tech reads the numbers, not a decorative
 chart). Perf: no charting library (hand-rolled SVG + a hand-drawn canvas for
 PNG export), and the UI is lazy-built via `IntersectionObserver` so it adds
@@ -128,7 +128,7 @@ spec, so the change is localized.
   (small bytes, only on index articles) rather than fetched, trading a little
   page weight for zero runtime requests and full offline behaviour. The radar is
   decorative (`aria-hidden`) with the table as the authoritative text
-  equivalent, so screen-reader users get numbers, not a described chart —
+  equivalent, so screen-reader users get numbers, not a described chart:
   acceptable and simpler than an accessible-SVG description tree. The URL codec
   is bespoke; the versioned prefix is the migration escape hatch.
 * **Follow-ups.** Wire the Certified Blockchain Index spec when that branch

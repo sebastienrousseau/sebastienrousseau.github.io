@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "plăți agentice 2026, plăți agenți AI, Mastercard Agent Pay, plată AI Rabobank, AP2, A2A, x402, MCP, protocol plăți mașini, consimțământ plăți, Regulation E, EFTA, răspundere plăți, intenție verificabilă, tokenizare, chei de acces, UX bancar, comerț AI"
 language: "ro"
-excerpt: "Plățile agentice au trecut de la concept la tranzacție reală în 2026 — Mastercard și Rabobank au executat în Țările de Jos o plată inițiată de un agent AI prin Agent Pay, mandatele criptografice de tip AP2 își fac apariția, iar HM Treasury anunță că reglementarea serviciilor de plată trebuie adaptată. Miza arhitecturală bancară este consimțământul, identitatea, răspunderea și dovada pre-decontare."
+excerpt: "Plățile agentice au trecut de la concept la tranzacție reală în 2026: Mastercard și Rabobank au executat în Țările de Jos o plată inițiată de un agent AI prin Agent Pay, mandatele criptografice de tip AP2 își fac apariția, iar HM Treasury anunță că reglementarea serviciilor de plată trebuie adaptată. Miza arhitecturală bancară este consimțământul, identitatea, răspunderea și dovada pre-decontare."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "ro_RO"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Plăți agentice în bănci 2026: consimțământ și răspundere"
 short_name: "sebastienrousseau"
-subtitle: "Plățile agentice transformă UX-ul de plată din tranzacții cu clic uman în execuție AI delegată, delimitată și auditabilă — obligând băncile să-și reproiecteze consimțământul, autentificarea, gestionarea disputelor și răspunderea."
+subtitle: "Plățile agentice transformă UX-ul de plată din tranzacții cu clic uman în execuție AI delegată, delimitată și auditabilă: obligând băncile să-și reproiecteze consimțământul, autentificarea, gestionarea disputelor și răspunderea."
 tags: "plăți agentice, AI payments, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, intenție verificabilă, consimțământ, răspundere, Regulation E, EFTA, tokenizare, chei de acces, UX plăți, inovație bancară, ISO 20022, DORA, criptografie post-cuantică, calcul cuantic, AI, stablecoinuri, depozite tokenizate, plăți transfrontaliere"
 theme-color: "0, 83, 191"
 title: "Plăți agentice în bănci: consimțământ, răspundere și noul UX de plată în 2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Schița plăților agentice 2026 — mandate de consimțământ, intenție verificabilă, răspundere, securitatea token-urilor de card, protocoale de plată AI și mutarea UX-ului bancar de la click-to-pay la execuție delegată."
+item_description: "Schița plăților agentice 2026: mandate de consimțământ, intenție verificabilă, răspundere, securitatea token-urilor de card, protocoale de plată AI și mutarea UX-ului bancar de la click-to-pay la execuție delegată."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Schița plăților agentice 2026 — mandate de consimțământ, intenție verificabilă, răspundere, securitatea token-urilor de card, protocoale de plată AI și mutarea UX-ului bancar de la click-to-pay la execuție delegată."
+twitter_description: "Schița plăților agentice 2026: mandate de consimțământ, intenție verificabilă, răspundere, securitatea token-urilor de card, protocoale de plată AI și mutarea UX-ului bancar de la click-to-pay la execuție delegată."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Plățile agentice nu mai sunt un concept în 2026: Mastercard și Rabobank au executat în Țările de Jos o tranzacție reală în care un agent AI (inteligență artificială) a inițiat plata prin Mastercard Agent Pay fără să atingă datele cardului. Mandatele criptografice de tip AP2, alături de x402, A2A, MCP și MPP, se conturează drept strat de protocol, în timp ce EFTA, Regulation E și legislația britanică privind serviciile de plată nu au fost încă actualizate pentru tranzacțiile cu agenți autonomi. Băncile au nevoie acum de o arhitectură consimțământ + identitate + răspundere care să producă dovezi pre-decontare — nu apărări retrospective în disputele de plată.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Plățile agentice nu mai sunt un concept în 2026: Mastercard și Rabobank au executat în Țările de Jos o tranzacție reală în care un agent AI (inteligență artificială) a inițiat plata prin Mastercard Agent Pay fără să atingă datele cardului. Mandatele criptografice de tip AP2, alături de x402, A2A, MCP și MPP, se conturează drept strat de protocol, în timp ce EFTA, Regulation E și legislația britanică privind serviciile de plată nu au fost încă actualizate pentru tranzacțiile cu agenți autonomi. Băncile au nevoie acum de o arhitectură consimțământ + identitate + răspundere care să producă dovezi pre-decontare: nu apărări retrospective în disputele de plată.</p>
 <p class="post-lead-heading"><strong>Concluzii-cheie</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Primele semnale de piață sunt deja active.</strong> Mastercard și Rabobank au finalizat în Țările de Jos o plată inițiată de un agent AI; agentului i s-a interzis accesul direct la datele cardului, iar consimțământul consumatorului a fost înregistrat înaintea execuției.</li>
-  <li><strong>Consimțământul devine primitiva bancară centrală.</strong> Credențialele, token-urile și permisiunile de acces la cont nu mai dovedesc intenția — mandatele criptografice de tip AP2 înregistrează instrucțiunea delimitată și aprobarea finală ca dovadă auditabilă.</li>
+  <li><strong>Consimțământul devine primitiva bancară centrală.</strong> Credențialele, token-urile și permisiunile de acces la cont nu mai dovedesc intenția: mandatele criptografice de tip AP2 înregistrează instrucțiunea delimitată și aprobarea finală ca dovadă auditabilă.</li>
   <li><strong>Răspunderea rămâne nerezolvată.</strong> EFTA (Electronic Fund Transfer Act) / Regulation E / dreptul britanic al plăților presupun un decident uman; rămâne deschisă întrebarea dacă acordarea accesului unui agent la cont constituie autoritate efectivă.</li>
-  <li><strong>Politica britanică se mișcă.</strong> HM Treasury va consulta piața privind adoptarea în siguranță a agenților AI care efectuează plăți în numele consumatorilor și al firmelor — plățile agentice intră în reglementarea principală a plăților, nu în nișa AI.</li>
-  <li><strong>Noul UX este delegat, nu click-to-pay.</strong> Negociere agent-comerciant, autoritate delimitată, credențiale tokenizate, chei de acces (passkeys), limite de cheltuieli și dovezi de dispută generate înainte ca banii să circule — banca incapabilă să verifice identitatea agentului și aria mandatului nu trebuie să permită decontarea.</li>
+  <li><strong>Politica britanică se mișcă.</strong> HM Treasury va consulta piața privind adoptarea în siguranță a agenților AI care efectuează plăți în numele consumatorilor și al firmelor: plățile agentice intră în reglementarea principală a plăților, nu în nișa AI.</li>
+  <li><strong>Noul UX este delegat, nu click-to-pay.</strong> Negociere agent-comerciant, autoritate delimitată, credențiale tokenizate, chei de acces (passkeys), limite de cheltuieli și dovezi de dispută generate înainte ca banii să circule: banca incapabilă să verifice identitatea agentului și aria mandatului nu trebuie să permită decontarea.</li>
 </ul>
 </aside>
 <!-- lead-end -->

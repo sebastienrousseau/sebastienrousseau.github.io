@@ -16,10 +16,10 @@ keywords: "Qiskit, IBM, quantistico, Fourier, credito, finanza, ratio, ottimizza
 >
 > **Punti chiave**
 >
-> - **QFT applicata** — la trasformata di Fourier quantistica accelera il calcolo di certe trasformazioni spettrali.
-> - **Caso d'uso credito** — analisi di ratio di credito su grandi portafogli con miglioramenti di velocità.
-> - **Implementazione Qiskit** — codice riproducibile su simulatore e hardware reale (limitato).
-> - **Limiti attuali** — la dimensione del problema è ancora vincolata da rumore e qubit disponibili.
+> - **QFT applicata**: la trasformata di Fourier quantistica accelera il calcolo di certe trasformazioni spettrali.
+> - **Caso d'uso credito**: analisi di ratio di credito su grandi portafogli con miglioramenti di velocità.
+> - **Implementazione Qiskit**: codice riproducibile su simulatore e hardware reale (limitato).
+> - **Limiti attuali**: la dimensione del problema è ancora vincolata da rumore e qubit disponibili.
 
 ---
 

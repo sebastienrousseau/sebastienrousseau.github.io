@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Sep 29, 2023"
-description: "Автоматизуйте створення платіжних файлів ISO 20022 pain.001 з CSV або SQLite. pain001 — бібліотека Python з відкритим кодом, яка спрощує дотримання вимог."
+description: "Автоматизуйте створення платіжних файлів ISO 20022 pain.001 з CSV або SQLite. pain001: бібліотека Python з відкритим кодом, яка спрощує дотримання вимог."
 format-detection: "telephone=no"
 hreflang: "uk"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -53,7 +53,7 @@ atom_link: "https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compli
 category: "Payments"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "pain001 — це бібліотека Python з відкритим кодом, яка генерує XML-файли платежів ISO 20022 pain.001.001.09 із даних CSV або SQLite з автоматичною валідацією XSD, обчисленням контрольної суми та підтримкою форматів повідомлень SEPA SCT та транскордонних переказів CBPR+."
+item_description: "pain001: це бібліотека Python з відкритим кодом, яка генерує XML-файли платежів ISO 20022 pain.001.001.09 із даних CSV або SQLite з автоматичною валідацією XSD, обчисленням контрольної суми та підтримкою форматів повідомлень SEPA SCT та транскордонних переказів CBPR+."
 item_guid: "https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/rss.xml"
 item_link: "https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/rss.xml"
 item_pub_date: "Fri, 29 Sep 2023 08:57:00 +0000"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "pain001 — це бібліотека Python з відкритим кодом, яка генерує XML-файли платежів ISO 20022 pain.001.001.09 із даних CSV або SQLite з автоматичною валідацією XSD, обчисленням контрольної суми та підтримкою форматів повідомлень SEPA SCT та транскордонних переказів CBPR+."
+twitter_description: "pain001: це бібліотека Python з відкритим кодом, яка генерує XML-файли платежів ISO 20022 pain.001.001.09 із даних CSV або SQLite з автоматичною валідацією XSD, обчисленням контрольної суми та підтримкою форматів повідомлень SEPA SCT та транскордонних переказів CBPR+."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Логотип Себастьяна Руссо"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_last_updated: "2023-09-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "pain001 — це бібліотека Python з відкритим кодом, яка генерує XML-код ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) із вхідних даних CSV або SQLite, валідує вихідні дані за схемою XSD та автоматично обчислює CtrlSum і NbOfTxs, підтримуючи формати повідомлень як SEPA SCT, так і транскордонні перекази CBPR+."
+excerpt: "pain001: це бібліотека Python з відкритим кодом, яка генерує XML-код ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) із вхідних даних CSV або SQLite, валідує вихідні дані за схемою XSD та автоматично обчислює CtrlSum і NbOfTxs, підтримуючи формати повідомлень як SEPA SCT, так і транскордонні перекази CBPR+."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Стислий зміст статті">
-<p class="post-lead-tldr"><strong>Стислий опис.</strong> Автоматизуйте створення платіжних файлів ISO 20022 pain.001 з CSV або SQLite. pain001 — це бібліотека Python з відкритим кодом, яка спрощує дотримання вимог.</p>
+<p class="post-lead-tldr"><strong>Стислий опис.</strong> Автоматизуйте створення платіжних файлів ISO 20022 pain.001 з CSV або SQLite. pain001: це бібліотека Python з відкритим кодом, яка спрощує дотримання вимог.</p>
 <p class="post-lead-heading"><strong>Основні тези</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Структура повідомлення ISO 20022 pain.001.</strong> Повідомлення ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) має три рівні:.</li>
@@ -108,13 +108,13 @@ last_reviewed: "2026-05-24"
 
 > **Резюме / Основні тези**
 >
-> - **ISO 20022 pain.001** (CustomerCreditTransferInitiation) — це структурований формат XML-повідомлень, що використовується для ініціювання кредитних переказів у межах SEPA (звід правил EPC SCT) та CBPR+ (стандарт транскордонного обміну повідомленнями SWIFT, обов'язковий для банків-кореспондентів з листопада 2025 року).
-> - **[pain001 ⧉][00]** зчитує платіжні дані з CSV або SQLite, сопоставляє рядки з ієрархією повідомлень pain.001.001.09 (GrpHdr → PmtInf → CdtTrfTxInf) та створює відповідний XML-файл за допомогою шаблонного генератора — усього три рядки коду Python від даних до перевіреного XML.
+> - **ISO 20022 pain.001** (CustomerCreditTransferInitiation): це структурований формат XML-повідомлень, що використовується для ініціювання кредитних переказів у межах SEPA (звід правил EPC SCT) та CBPR+ (стандарт транскордонного обміну повідомленнями SWIFT, обов'язковий для банків-кореспондентів з листопада 2025 року).
+> - **[pain001 ⧉][00]** зчитує платіжні дані з CSV або SQLite, сопоставляє рядки з ієрархією повідомлень pain.001.001.09 (GrpHdr → PmtInf → CdtTrfTxInf) та створює відповідний XML-файл за допомогою шаблонного генератора: усього три рядки коду Python від даних до перевіреного XML.
 > - **Валідація XSD** виконується для кожного згенерованого файлу перед записом результату; бібліотека викликає описовий виняток із зазначенням помилкового елемента, кардинальності або невідповідності типів, завдяки чому помилки виявляються під час генерації, а не при поданні до банку.
-> - **CtrlSum та NbOfTxs** обчислюються на основі набору транзакцій, а не вводяться вручну — це усуває найпоширенішу причину відхилення платіжних файлів на шлюзах обробки SEPA та CBPR+.
-> - Обидва варіанти повідомлень — **SEPA Credit Transfer** (EUR, в межах зони SEPA) та **CBPR+** (транскордонні, мультивалютні) — підтримуються за допомогою параметра `message_type`, а розбіжності у валідації на рівні полів обробляються внутрішньо.
+> - **CtrlSum та NbOfTxs** обчислюються на основі набору транзакцій, а не вводяться вручну: це усуває найпоширенішу причину відхилення платіжних файлів на шлюзах обробки SEPA та CBPR+.
+> - Обидва варіанти повідомлень (**SEPA Credit Transfer** (EUR, в межах зони SEPA) та **CBPR+** (транскордонні, мультивалютні)) підтримуються за допомогою параметра `message_type`, а розбіжності у валідації на рівні полів обробляються внутрішньо.
 
-[**pain001 ⧉**][00] — це бібліотека Python з відкритим кодом для генерації файлів ініціювання платежів ISO 20022. Вона зчитує платіжні дані зі структурованого джерела (CSV або SQLite), перевіряє дані, створює відповідний XML-документ pain.001.001.09 та валідує вихідний результат за XSD-схемою ISO 20022 — і все це за один виклик функції.
+[**pain001 ⧉**][00]: це бібліотека Python з відкритим кодом для генерації файлів ініціювання платежів ISO 20022. Вона зчитує платіжні дані зі структурованого джерела (CSV або SQLite), перевіряє дані, створює відповідний XML-документ pain.001.001.09 та валідує вихідний результат за XSD-схемою ISO 20022: і все це за один виклик функції.
 
 У цій статті описано структуру повідомлень ISO 20022 pain.001, те, як pain001 сопоставляє вхідні дані з елементами повідомлення, конвеєр валідації, а також варіанти конфігурації для SEPA порівняно з CBPR+.
 
@@ -122,7 +122,7 @@ last_reviewed: "2026-05-24"
 
 Повідомлення ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) має три рівні:
 
-**GrpHdr** (Груповий заголовок) — один на файл:
+**GrpHdr** (Груповий заголовок): один на файл:
 
 | Елемент | Опис | Приклад |
 |---|---|---|
@@ -132,18 +132,18 @@ last_reviewed: "2026-05-24"
 | `CtrlSum` | Сума всіх зазначених сум | `15000.00` |
 | `InitgPty/Nm` | Назва сторони, що ініціює платіж | `Acme Corp` |
 
-**PmtInf** (Інформація про платіж) — один або кілька на файл, групує транзакції за рахунком дебітора та датою платежу:
+**PmtInf** (Інформація про платіж): один або кілька на файл, групує транзакції за рахунком дебітора та датою платежу:
 
 | Елемент | Опис |
 |---|---|
 | `PmtInfId` | Ідентифікатор інформації про платіж |
-| `PmtMtd` | Метод платежу — завжди `TRF` для кредитного переказу |
+| `PmtMtd` | Метод платежу: завжди `TRF` для кредитного переказу |
 | `ReqdExctnDt/Dt` | Запитувана дата виконання |
 | `Dbtr/Nm` | Ім'я/найменування дебітора (відправника) |
 | `DbtrAcct/Id/IBAN` | IBAN дебітора |
 | `DbtrAgt/FinInstnId/BICFI` | BIC банку дебітора |
 
-**CdtTrfTxInf** (Інформація про транзакцію кредитного переказу) — один або кілька на блок PmtInf:
+**CdtTrfTxInf** (Інформація про транзакцію кредитного переказу): один або кілька на блок PmtInf:
 
 | Елемент | Опис |
 |---|---|
@@ -252,7 +252,7 @@ create_xml_v9(
 ## Часті запитання
 
 **У чому різниця між pain.001 та pain.008?**
-pain.001 (CustomerCreditTransferInitiation) ініціює кредитний переказ — банк відправника списує кошти з рахунку відправника та зараховує їх одержувачу. pain.008 (CustomerDirectDebitInitiation) ініціює пряме дебетування — банк кредитора стягує кошти з дебітора. Бібліотека pain001 генерує лише файли pain.001.
+pain.001 (CustomerCreditTransferInitiation) ініціює кредитний переказ: банк відправника списує кошти з рахунку відправника та зараховує їх одержувачу. pain.008 (CustomerDirectDebitInitiation) ініціює пряме дебетування: банк кредитора стягує кошти з дебітора. Бібліотека pain001 генерує лише файли pain.001.
 
 **На яку версію ISO 20022 орієнтована бібліотека pain001?**
 Основною цільовою версією є pain.001.001.09, яка необхідна для CBPR+ та рекомендована EPC для нових впроваджень SEPA. Бібліотека також підтримує pain.001.001.03 (застарілу версію SEPA) за допомогою параметра `payment_initiation_message_type` для організацій, які все ще використовують старіші банківські інтерфейси.
@@ -266,9 +266,9 @@ pain001 викликає виняток `pain001.exceptions.ValidationError` з 
 ## Джерела
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Автоматизуйте створення платіжних файлів, сумісних з ISO 20022"
 [01]: https://www.iso20022.org/ "ISO 20022: Універсальна схема фінансових повідомлень"
@@ -281,7 +281,7 @@ pain001 викликає виняток `pain001.exceptions.ValidationError` з 
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-10-09-the-fastest-rust-based-static-site-generator/index.html" class="related-media" aria-label="Генератор статичних сайтів: найшвидший SSG на базі Rust" tabindex="-1"><img alt="Вимкнений ноутбук на білому столі зі склянкою води ліворуч, ручкою, блокнотом і рослиною праворуч" src="https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-10-09-the-fastest-rust-based-static-site-generator/index.html">Генератор статичних сайтів: найшвидший SSG на базі Rust</a></h3><p><time datetime="2023-10-09">2023-10-09</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2018-01-02-blockchain-the-technology-that-matters-in-2018/index.html" class="related-media" aria-label="Блокчейн простими словами: технологія, яка має найбільше значення" tabindex="-1"><img alt="Вимкнений ноутбук на коричневому дерев'яному столі" src="https://cloudcdn.pro/stocks/images/bogdan-karlenko-cNcX6PPjEm8.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2018-01-02-blockchain-the-technology-that-matters-in-2018/index.html">Блокчейн простими словами: технологія, яка має найбільше значення</a></h3><p><time datetime="2018-01-02">2018-01-02</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Захист реєстру: посібник для ради директорів щодо постквантової міграції для корпоративних фінансів" tabindex="-1"><img alt="Діаграма дорожньої карти міграції на постквантову криптографію — корпоративна банківська інфраструктура переходить від RSA до ML-KEM та ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Захист реєстру: посібник для ради директорів щодо постквантової міграції для корпоративних фінансів</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Захист реєстру: посібник для ради директорів щодо постквантової міграції для корпоративних фінансів" tabindex="-1"><img alt="Діаграма дорожньої карти міграції на постквантову криптографію, корпоративна банківська інфраструктура переходить від RSA до ML-KEM та ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Захист реєстру: посібник для ради директорів щодо постквантової міграції для корпоративних фінансів</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

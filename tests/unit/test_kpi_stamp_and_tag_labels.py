@@ -61,3 +61,21 @@ def test_tag_pills_show_canonical_names_in_english():
 def test_tag_pills_keep_keyword_outside_english():
     html = af._render_tag_badges(["ai-governance"], {}, "fr")
     assert ">ai-governance</a>" in html
+
+
+def test_stamp_date_follows_the_page_language(monkeypatch, tmp_path):
+    """A French page read "Mis à jour le 17 Dec 2026": the month is now
+    written in the page's own language."""
+    monkeypatch.setattr(seo, "_METRICS_JSON", _metrics(tmp_path, "2026-12-17T06:00:00+00:00"))
+    monkeypatch.setattr(seo, "_kpi_stamp_cache", None)
+    want = {
+        "en-GB": ">17 Dec 2026</time>",
+        "fr-FR": ">17 déc. 2026</time>",
+        "de-DE": ">17. Dez. 2026</time>",
+        "es-ES": ">17 dic. 2026</time>",
+        "ja-JP": ">2026年12月17日</time>",
+        "pt-BR": ">17 Dec 2026</time>",
+    }
+    for tag, label in want.items():
+        out = seo.inject_kpi_stamp(f'<html lang="{tag}"><body>{STAMP_RAW}</body></html>')
+        assert label in out, (tag, out)

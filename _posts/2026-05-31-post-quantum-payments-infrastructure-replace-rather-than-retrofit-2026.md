@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Cryptographic key material drifting into deep blue water — symbolising harvest-now-decrypt-later capture of payment messages whose RSA and ECC envelopes will not survive a cryptanalytically relevant quantum computer"
+banner_alt: "Cryptographic key material drifting into deep blue water: symbolising harvest-now-decrypt-later capture of payment messages whose RSA and ECC envelopes will not survive a cryptanalytically relevant quantum computer"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -23,7 +23,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "post-quantum cryptography, PQC payments, crypto-agility, Harvest Now Decrypt Later, HNDL, NIST post-quantum standards, ML-KEM, ML-DSA, FIPS 203, FIPS 204, payment rail migration, ISO 20022 PQC, SWIFT MT replacement, HSM, PKI collapse, operational resilience, Quantum Computing Cybersecurity Preparedness Act"
 language: "en-GB"
-excerpt: "Harvest-now-decrypt-later turns today's TLS-protected payment messages into tomorrow's decrypted exposure. ML-KEM and ML-DSA are an order of magnitude larger than the RSA and ECC keys legacy rails were sized for — retrofit triggers fragmentation, latency, and HSM exhaustion. The 2026 architectural decision is whether to patch or replace before the regulatory clock runs out."
+excerpt: "Harvest-now-decrypt-later turns today's TLS-protected payment messages into tomorrow's decrypted exposure. ML-KEM and ML-DSA are an order of magnitude larger than the RSA and ECC keys legacy rails were sized for: retrofit triggers fragmentation, latency, and HSM exhaustion. The 2026 architectural decision is whether to patch or replace before the regulatory clock runs out."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "en_GB"
@@ -105,20 +105,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> The cryptographic envelopes that carry SWIFT MT and ISO 20022 payments were sized for RSA-2048 and ECC. NIST's standardised post-quantum algorithms — ML-KEM (FIPS 203) and ML-DSA (FIPS 204) — produce public keys and signatures up to twenty times larger. Retrofitting those payloads into legacy rails causes packet fragmentation, HSM exhaustion, and latency tails that operations teams cannot absorb. Harvest-now-decrypt-later removes the option to wait. The defensible architectural choice in 2026 is replacement on crypto-agile rails, not patching.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> The cryptographic envelopes that carry SWIFT MT and ISO 20022 payments were sized for RSA-2048 and ECC. NIST's standardised post-quantum algorithms, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), produce public keys and signatures up to twenty times larger. Retrofitting those payloads into legacy rails causes packet fragmentation, HSM exhaustion, and latency tails that operations teams cannot absorb. Harvest-now-decrypt-later removes the option to wait. The defensible architectural choice in 2026 is replacement on crypto-agile rails, not patching.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL is a 2026 loss, not a 2035 risk.</strong> Encrypted payment traffic captured today decrypts the day a cryptanalytically relevant quantum computer arrives — and the regulatory clock is already running.</li>
+  <li><strong>HNDL is a 2026 loss, not a 2035 risk.</strong> Encrypted payment traffic captured today decrypts the day a cryptanalytically relevant quantum computer arrives, and the regulatory clock is already running.</li>
   <li><strong>The size problem breaks legacy rails.</strong> ML-KEM-768 public keys are 1,184 bytes; ML-DSA-65 signatures are 3,309 bytes. SWIFT MT and many ISO 20022 implementations were never sized for that.</li>
-  <li><strong>Retrofit has a shelf life of months, not years.</strong> Patching RSA out of in-flight rails buys time for a replacement programme — it is not the replacement.</li>
+  <li><strong>Retrofit has a shelf life of months, not years.</strong> Patching RSA out of in-flight rails buys time for a replacement programme: it is not the replacement.</li>
   <li><strong>Crypto-agility is the only durable design property.</strong> Algorithm choice must be a configuration parameter, not a load-bearing assumption.</li>
-  <li><strong>PKI collapse is the systemic failure mode.</strong> When a CA's signing algorithm is broken, every certificate beneath it stops being evidence — that is the institutional exposure to manage.</li>
+  <li><strong>PKI collapse is the systemic failure mode.</strong> When a CA's signing algorithm is broken, every certificate beneath it stops being evidence: that is the institutional exposure to manage.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a>.</p>
 </aside>
 <!-- lead-end -->
 
-The cryptographic primitives that authenticate every wholesale payment in production today — RSA, ECDSA, ECDH — have an expiry date. The US [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") wrote that expiry date into federal procurement law in late 2022. The [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") put the same expiry into the supervisory frame for central banks. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") and [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") published the replacements in August 2024.
+The cryptographic primitives that authenticate every wholesale payment in production today (RSA, ECDSA, ECDH) have an expiry date. The US [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") wrote that expiry date into federal procurement law in late 2022. The [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") put the same expiry into the supervisory frame for central banks. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") and [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") published the replacements in August 2024.
 
 Payment infrastructure has not yet absorbed what that means.
 
@@ -139,9 +139,9 @@ This article is the engineering case for replacement over retrofit. It is writte
 
 ## Harvest Now, Decrypt Later: The Threat Model That Removes the Option to Wait
 
-HNDL inverts the usual cryptographic timeline. Conventional risk assessment asks when the threat materialises. HNDL asks when the data captured today becomes useful to an adversary. For payment messages — beneficiary identities, account numbers, structured remittance data, sanction-screening payloads, intra-bank settlement instructions — the window of sensitivity is years to decades. Most of that traffic is recorded somewhere right now.
+HNDL inverts the usual cryptographic timeline. Conventional risk assessment asks when the threat materialises. HNDL asks when the data captured today becomes useful to an adversary. For payment messages (beneficiary identities, account numbers, structured remittance data, sanction-screening payloads, intra-bank settlement instructions) the window of sensitivity is years to decades. Most of that traffic is recorded somewhere right now.
 
-The [NSA's CNSA 2.0 timeline ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") gives national-security systems until 2035 to complete the transition. Financial supervisors are moving on faster schedules — the [PRA's expectations on operational resilience ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") treat cryptographic agility as a third-party concentration risk. The expectation in 2026 is that material payment rails publish their PQC migration plan in their resilience self-attestation.
+The [NSA's CNSA 2.0 timeline ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") gives national-security systems until 2035 to complete the transition. Financial supervisors are moving on faster schedules: the [PRA's expectations on operational resilience ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") treat cryptographic agility as a third-party concentration risk. The expectation in 2026 is that material payment rails publish their PQC migration plan in their resilience self-attestation.
 
 The HNDL adversary does not need a CRQC today. The adversary needs:
 
@@ -170,7 +170,7 @@ Those numbers map directly onto failure modes that legacy payment infrastructure
 - **HSM throughput.** ML-DSA signing on an installed HSM fleet is 3–10× slower than ECDSA per operation, on hardware whose key-per-second budget already runs hot during end-of-day batch windows.
 - **Certificate chain weight.** A four-level CA hierarchy reissued with ML-DSA signatures grows from roughly 6 KB to roughly 60 KB. Every TLS handshake to the rail pays that.
 
-The retrofit path is to triage these constraints individually — bigger buffers here, faster HSMs there, fragmentation tolerance in the middleboxes. That is a defensible six-month bridge. It is not an architecture.
+The retrofit path is to triage these constraints individually: bigger buffers here, faster HSMs there, fragmentation tolerance in the middleboxes. That is a defensible six-month bridge. It is not an architecture.
 
 ## Retrofit Versus Replace: The Decision That Defines the Programme
 
@@ -183,7 +183,7 @@ Retrofit means:
 - Larger MT buffers and tighter MTU policy on payment VPNs.
 - HSM firmware updates where vendors support PQC primitives; full HSM replacement where they do not.
 
-That work can be done. It does not fix the underlying problem, which is that SWIFT MT and many ISO 20022 implementations encode the cryptographic envelope inside a message format that pins the algorithm. The next algorithm transition — and there will be one, when ML-KEM eventually shows weakness or a new standard supersedes it — runs the same migration again on the same rails.
+That work can be done. It does not fix the underlying problem, which is that SWIFT MT and many ISO 20022 implementations encode the cryptographic envelope inside a message format that pins the algorithm. The next algorithm transition (and there will be one, when ML-KEM eventually shows weakness or a new standard supersedes it) runs the same migration again on the same rails.
 
 Replacement means accepting that the cryptographic layer is not a property of the message format. It is a property of a separable envelope service that the message format calls into. Concretely:
 
@@ -214,7 +214,7 @@ The exposure profile differs by institution. The directives differ accordingly.
 
 ### Global Banks
 
-Global banks operate the largest installed HSM fleets, the longest certificate chains, and the most complex network paths between counterparties. The dominant risk is not algorithm selection — it is the coordination cost of changing algorithms across hundreds of internal services and dozens of external counterparties simultaneously.
+Global banks operate the largest installed HSM fleets, the longest certificate chains, and the most complex network paths between counterparties. The dominant risk is not algorithm selection: it is the coordination cost of changing algorithms across hundreds of internal services and dozens of external counterparties simultaneously.
 
 The directive is to fund the PQC-capable CA, the crypto-agile transport boundary, and the algorithm-parameterised signing service as 2026 work, before any single rail is retrofitted. The retrofit then becomes a routine production change inside a known framework. Without the framework, every rail retrofit re-litigates the same architectural decisions.
 
@@ -222,17 +222,17 @@ The directive is to fund the PQC-capable CA, the crypto-agile transport boundary
 
 Regional banks have less algorithmic surface area but proportionally fewer specialist staff. The dominant risk is HSM vendor lock-in to algorithms the vendor has not committed to support.
 
-The directive is to write PQC support — specifically ML-KEM and ML-DSA, with a tested firmware upgrade path — into every HSM contract renewal from 2026 onward. Banks without that clause inherit a forced hardware replacement on the vendor's timetable, not their own.
+The directive is to write PQC support (specifically ML-KEM and ML-DSA, with a tested firmware upgrade path) into every HSM contract renewal from 2026 onward. Banks without that clause inherit a forced hardware replacement on the vendor's timetable, not their own.
 
 ### Fintechs and PSPs
 
 Payment service providers and fintechs typically sit between a bank counterparty and a merchant or end-user system. Their cryptographic exposure is the API boundary on both sides.
 
-The directive is to publish a hybrid TLS interface — classical plus ML-KEM — on the bank-facing side as table stakes in 2026 commercial conversations. The fintech that arrives with PQC interoperability already demonstrated wins integration cycles against the fintech that has not yet started.
+The directive is to publish a hybrid TLS interface, classical plus ML-KEM, on the bank-facing side as table stakes in 2026 commercial conversations. The fintech that arrives with PQC interoperability already demonstrated wins integration cycles against the fintech that has not yet started.
 
 ### Corporate Treasurers
 
-Treasurers do not operate cryptographic infrastructure directly. They do consume it — every bank API, every secure file transfer, every signed confirmation depends on the bank's PKI.
+Treasurers do not operate cryptographic infrastructure directly. They do consume it: every bank API, every secure file transfer, every signed confirmation depends on the bank's PKI.
 
 The directive is to add three questions to every bank RFP in 2026: which PQC algorithms is the bank using today in customer-facing TLS, what is the bank's plan for ML-DSA-signed payment confirmations, and how does the bank intend to preserve verifiability of historical signed records once RSA is deprecated. Banks that cannot answer those questions are signalling something about their underlying engineering readiness.
 
@@ -266,17 +266,17 @@ A bank that waits inherits the migration window the rail publishes, which is sho
 
 **What is the single highest-leverage thing to fund first?**
 
-A PQC-capable subordinate certificate authority, integrated into the existing PKI, that can issue dual-algorithm certificates (RSA plus ML-DSA) without disrupting production trust. That establishes the rotation primitive. Everything else — transport upgrades, HSM partition planning, message-envelope changes — can be scheduled around it.
+A PQC-capable subordinate certificate authority, integrated into the existing PKI, that can issue dual-algorithm certificates (RSA plus ML-DSA) without disrupting production trust. That establishes the rotation primitive. Everything else (transport upgrades, HSM partition planning, message-envelope changes) can be scheduled around it.
 
 ## References
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="About the author"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -285,8 +285,8 @@ A PQC-capable subordinate certificate authority, integrated into the existing PK
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer" tabindex="-1"><img alt="Quantum-safe cryptography migration map for 2026 showing NIST PQC standards, hybrid protocol work, QKD assurance, crypto-agility, and bank data-risk tiers" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">The Quantum Cryptography Reset in 2026: PQC Standards, QKD Assurance, and the Migration Work Banks Cannot Defer</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" tabindex="-1"><img alt="Post-quantum cryptography migration roadmap diagram — corporate banking infrastructure transitioning from RSA to ML-KEM and ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" tabindex="-1"><img alt="Post-quantum cryptography migration roadmap diagram, corporate banking infrastructure transitioning from RSA to ML-KEM and ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026, AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

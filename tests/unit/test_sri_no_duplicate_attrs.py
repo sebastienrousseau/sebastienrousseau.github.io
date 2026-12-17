@@ -4,7 +4,7 @@
 """`fix_sri` must leave exactly one `integrity` attribute per tag.
 
 ssg writes its own `integrity` on the stylesheet link it emits, using the
-configured `sri_algorithm` — which defaults to **SHA-384**. `fix_sri` then
+configured `sri_algorithm`, which defaults to **SHA-384**. `fix_sri` then
 stamps its own digest, and its docstring has always promised that "stale/bogus
 integrity ... [is] stripped first so we don't accumulate duplicates".
 
@@ -14,7 +14,7 @@ was stripped and every page shipped two integrity attributes:
     <link ... integrity="sha384-2x89..." integrity="sha256-ObNF... sha256-ldKU...">
 
 HTML parsers take the first attribute and drop the rest, so SRI still held via
-the sha384 value — which is precisely why it went unnoticed. The markup was
+the sha384 value, which is precisely why it went unnoticed. The markup was
 invalid, the second attribute was dead, and 6,854 of 6,856 pages carried it.
 
 It was invisible for as long as ssg happened to emit sha256, which is what the

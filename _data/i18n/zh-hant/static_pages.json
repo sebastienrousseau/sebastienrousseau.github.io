@@ -1,103 +1,103 @@
 {
   "suite": {
-    "title": "面向銀行與支付的企業級 AI 軟體套件 — Sebastien Rousseau",
+    "title": "面向銀行與支付的企業級 AI 軟體套件 · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseau 打造的面向銀行與支付的企業級 AI 軟體套件。",
     "description": "Sebastien Rousseau 打造的面向銀行與支付的企業級 AI 軟體套件。探索 ISO 20022 MCP Suite:在您自己的基礎設施上為 AI 代理提供經過驗證的工具。",
     "keywords": "AI 銀行軟體, 支付軟體套件, ISO 20022 MCP, MCP 伺服器, 銀行 AI 代理"
   },
   "research": {
-    "title": "ISO 20022 研究、白皮書與技術分析 — Sebastien Rousseau",
+    "title": "ISO 20022 研究、白皮書與技術分析 · Sebastien Rousseau",
     "subtitle": "關於銀行業 AI、支付基礎設施與後量子密碼學的 ISO 20022 研究、白皮書與技術分析,作者 Sebastien Rousseau。",
     "description": "關於銀行業 AI、支付基礎設施與後量子密碼學的 ISO 20022 研究、白皮書與技術分析,作者 Sebastien Rousseau。",
     "keywords": "ISO 20022 研究, 白皮書, 技術分析, AI 銀行研究, 後量子密碼學"
   },
   "library": {
-    "title": "開發者資料庫:銀行主題、開源專案與播放清單 — Sebastien Rousseau",
+    "title": "開發者資料庫:銀行主題、開源專案與播放清單 · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseau 的開發者資料庫:精選銀行主題、開源專案,以及關於銀行 AI、ISO 20022 支付與後量子安全的影片播放清單。",
     "description": "Sebastien Rousseau 的開發者資料庫:精選銀行主題、開源專案,以及關於銀行 AI、ISO 20022 支付與後量子安全的影片播放清單。",
     "keywords": "開發者資料庫, 銀行主題, 播放清單, 開源專案, ISO 20022"
   },
-  "_comment": "Traditional Chinese (zh-hant) static-page metadata — DRAFT pending native review. Mirrors AR/ES/FR/DE static_pages.json shape; includes 'articles' key.",
+  "_comment": "Traditional Chinese (zh-hant) static-page metadata：DRAFT pending native review. Mirrors AR/ES/FR/DE static_pages.json shape; includes 'articles' key.",
   "404": {
-    "title": "404 — 頁面未找到 — Sebastien Rousseau",
+    "title": "404（頁面未找到 · Sebastien Rousseau",
     "subtitle": "您查詢的頁面不存在。",
-    "description": "404 — 頁面未找到。返回首頁或搜尋站點。",
+    "description": "404：頁面未找到。返回首頁或搜尋站點。",
     "keywords": "404, 錯誤, 頁面未找到, Sebastien Rousseau"
   },
   "about": {
-    "title": "關於 — Sebastien Rousseau",
+    "title": "關於 · Sebastien Rousseau",
     "subtitle": "透過人工智慧、後量子密碼學與區塊鏈技術的戰略整合，塑造銀行業與金融服務業的未來。",
     "description": "透過人工智慧、後量子密碼學與區塊鏈技術的戰略整合，塑造銀行業與金融服務業的未來。",
     "keywords": "Sebastien Rousseau, 簡介, 銀行業, 支付, 人工智慧, ISO 20022, 後量子密碼學, 滙豐, PayPal, 巴克萊"
   },
   "accessibility": {
-    "title": "無障礙訪問 — Sebastien Rousseau",
+    "title": "無障礙訪問 · Sebastien Rousseau",
     "subtitle": "我們承諾為殘障人士提供數字無障礙訪問。",
     "description": "無障礙訪問宣告：遵循 WCAG 2.2 AA 標準、包容性原則、反饋渠道與問題報告聯絡方式。",
     "keywords": "無障礙訪問, WCAG, 合規, 數字包容, 審計"
   },
   "contact": {
-    "title": "聯絡 — Sebastien Rousseau",
+    "title": "聯絡 · Sebastien Rousseau",
     "subtitle": "有問題或需要諮詢？請聯絡我。",
     "description": "聯絡 Sebastien Rousseau，諮詢支付轉型、ISO 20022 遷移或後量子戰略。",
     "keywords": "聯絡, 諮詢, 支付, ISO 20022, 後量子密碼學"
   },
   "made-with-static-site-generator": {
-    "title": "使用 Static Site Generator 構建 — Sebastien Rousseau",
+    "title": "使用 Static Site Generator 構建 · Sebastien Rousseau",
     "subtitle": "瞭解如何使用新一代靜態站點生成器。",
-    "description": "本站由 Static Site Generator 生成——一款用 Rust 編寫的高速靜態站點生成器。",
+    "description": "本站由 Static Site Generator 生成：一款用 Rust 編寫的高速靜態站點生成器。",
     "keywords": "Static Site Generator, 靜態站點生成器, Rust, 效能"
   },
   "offline": {
-    "title": "離線 — Sebastien Rousseau",
+    "title": "離線 · Sebastien Rousseau",
     "subtitle": "請檢查網路連線後重試。",
     "description": "您當前處於離線狀態。重新連線以訪問內容。",
     "keywords": "離線, PWA"
   },
   "papers": {
-    "title": "論文與白皮書 — Sebastien Rousseau",
+    "title": "論文與白皮書 · Sebastien Rousseau",
     "subtitle": "面向支付與安全領域高階決策者的行業白皮書與應用研究。",
     "description": "Sebastien Rousseau 關於人工智慧、ISO 20022 支付與後量子密碼學的論文、報告與出版物。",
     "keywords": "論文, 白皮書, 報告, 研究, ISO 20022, 人工智慧, 後量子密碼學"
   },
   "playlists": {
-    "title": "39 個用於專注與深度工作的播放清單 — Sebastien Rousseau",
-    "subtitle": "新靈魂樂、爵士放克、boom bap、法式浩室、深浩室與西非節奏——39 個播放清單、1,700 多首曲目，在 Spotify 與 Apple Music 上免費聆聽。",
+    "title": "39 個用於專注與深度工作的播放清單 · Sebastien Rousseau",
+    "subtitle": "新靈魂樂、爵士放克、boom bap、法式浩室、深浩室與西非節奏：39 個播放清單、1,700 多首曲目，在 Spotify 與 Apple Music 上免費聆聽。",
     "description": "39 個為專注與深度工作親手編排的音樂播放清單：新靈魂樂、新爵士、boom bap、法式浩室、深浩室、lo-fi 與非洲節拍。1,700 多首曲目，在 Spotify 與 Apple Music 上免費。",
     "keywords": "專注播放清單, 深度工作音樂, 工作播放清單, 讀書播放清單, 新靈魂樂播放清單, 新爵士播放清單, 爵士放克播放清單, boom bap 播放清單, 爵士饒舌播放清單, 法式浩室播放清單, 深浩室播放清單, 讀書用 lo-fi, 非洲節拍播放清單, 迪斯可浩室播放清單, 慢拍播放清單, trip-hop 播放清單, Spotify 播放清單, Apple Music 播放清單, 精選播放清單, 寫程式聽的音樂"
   },
   "privacy": {
-    "title": "隱私政策 — Sebastien Rousseau",
+    "title": "隱私政策 · Sebastien Rousseau",
     "subtitle": "您的隱私對我們很重要。",
     "description": "本網站處理哪些個人資料、原因、由誰代我們處理、保留多長時間，以及您依據 UK GDPR 享有的權利，包括向 ICO 提出申訴的權利。",
     "keywords": "隱私聲明, UK GDPR, PECR, 聯絡表單, Formspree, reCAPTCHA, 匿名計數, Cookie, 本機儲存空間, 資料權利, Information Commissioner's Office"
   },
   "projects": {
-    "title": "專案 — Sebastien Rousseau",
+    "title": "面向銀行的開源軟體：ISO 20022 與後量子密碼庫",
     "subtitle": "面向金融未來的 Python、Rust 與 JavaScript 開源專案。",
     "description": "Sebastien Rousseau 維護的開源庫組合，應用於支付、跨境結算與抗量子密碼學。",
     "keywords": "開源專案, Python, Rust, 支付, ISO 20022, 後量子密碼學"
   },
   "tags": {
-    "title": "標籤 — Sebastien Rousseau",
+    "title": "標籤 · Sebastien Rousseau",
     "subtitle": "按主題瀏覽站點：人工智慧、支付、後量子密碼學、開源。",
     "description": "按標籤瀏覽文章：人工智慧、ISO 20022、區塊鏈、後量子密碼學等。",
     "keywords": "標籤, 標籤雲, 按主題瀏覽"
   },
   "terms": {
-    "title": "使用條款 — Sebastien Rousseau",
+    "title": "使用條款 · Sebastien Rousseau",
     "subtitle": "本站的一般使用條款。",
     "description": "sebastienrousseau.com 的一般使用條款：內容許可、限制、商標與司法管轄。",
     "keywords": "條款, 法律宣告, 許可, 版權"
   },
   "thanks": {
-    "title": "感謝 — Sebastien Rousseau",
+    "title": "感謝 · Sebastien Rousseau",
     "subtitle": "感謝您的聯絡！",
     "description": "感謝您的留言。我會盡快回復。",
     "keywords": "感謝"
   },
   "topics": {
-    "title": "主題 — Sebastien Rousseau",
+    "title": "主題 · Sebastien Rousseau",
     "subtitle": "關於人工智慧、後量子密碼學、ISO 20022 與支付未來的文章。",
     "description": "按主題探索分析：應用人工智慧、ISO 20022 支付、後量子密碼學以及批發支付轉型。",
     "keywords": "主題, 議題, 人工智慧, 支付, ISO 20022, 後量子密碼學"

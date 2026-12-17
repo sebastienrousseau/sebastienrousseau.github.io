@@ -15,8 +15,8 @@ posts in hi, it, pt-br and nl had been rewritten this way and shipped:
     sebastienrousseau.com/2018-01-24-the-erc-20-token-standard/
                             -> …-the-erc-20-टोकन-standard/   (a broken internal link)
 
-It went unnoticed because the external link audit is not part of CI — it
-needs RUN_NETWORK_TESTS=1 — and when run it aborted on the first malformed
+It went unnoticed because the external link audit is not part of CI: it
+needs RUN_NETWORK_TESTS=1, and when run it aborted on the first malformed
 URL rather than reporting it. On a site whose authority rests on its
 citations, a source link that 404s is a broken claim.
 
@@ -81,7 +81,7 @@ BAD_PATH_TOKENS = (
 ALLOW: frozenset[str] = frozenset()
 
 # The same rewrite in Latin script, which the non-ASCII rule cannot see: the
-# /en/ path segment translated into the locale's own word — "em" (pt-br, it),
+# /en/ path segment translated into the locale's own word: "em" (pt-br, it),
 # "in" (id, ms, it). Host-scoped on purpose. linkedin.com/in/<profile> is a real
 # path, and a blanket /in/ rule proposed rewriting 1798 correct URLs
 # including every LinkedIn link on the site.
@@ -151,7 +151,7 @@ def main() -> int:
             print(f"  …and {len(failures) - 40} more", file=sys.stderr)
         print(
             f"\nurl-integrity: {len(failures)} rewritten URL(s) in {scanned} posts. "
-            f"Restore the original URL — the English post is the reference.",
+            f"Restore the original URL: the English post is the reference.",
             file=sys.stderr,
         )
         return 1

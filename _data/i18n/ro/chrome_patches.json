@@ -1,21 +1,21 @@
 {
-  "_comment": "Română (ro) inline chrome patches — DRAFT pending native review.",
+  "_comment": "Română (ro) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Abonare la newsletter\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — note de cercetare despre plăți, IA și criptografia post-cuantică. Fără spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: note de cercetare despre plăți, IA și criptografia post-cuantică. Fără spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"tu@banca.ro\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Abonare la newsletter — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Abonare la newsletter · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Pagina principală Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ro/despre/index.html\">About</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ro/cercetare/index.html\">Whitepapere și rapoarte</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ro/studii-de-caz/index.html\">Studii de caz reale</a></li>"
     ],
     [

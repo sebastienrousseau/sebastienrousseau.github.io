@@ -1,7 +1,7 @@
 ---
 title: "क्वांटम-सीमाएँ फिर से बदल रही हैं"
 subtitle: "नई-संख्या-तथ्य, बेहतर अनुमान, और बैंकों के लिए इसका क्या अर्थ है"
-description: "नवीनतम संख्या और बेहतर अनुमान दर्शाते हैं कि क्वांटम-सीमाएँ फिर से बदल रही हैं — और बैंकों को क्या करना चाहिए।"
+description: "नवीनतम संख्या और बेहतर अनुमान दर्शाते हैं कि क्वांटम-सीमाएँ फिर से बदल रही हैं: और बैंकों को क्या करना चाहिए।"
 date: "April 11, 2026"
 language: "hi-IN"
 locale: "hi_IN"
@@ -14,7 +14,7 @@ keywords: "क्वांटम, थ्रेसहोल्ड, post-quantum, 
 
 Un नया artículo sugiere जो वह algoritmo का Shor podría ejecutarse के साथ solo 10.000 qubits. El umbral का वह क्वांटम कंप्यूटिंग criptográficamente relevante cae अधिक तेज़ का lo जो वह mayoría suponía.
 
-> **TL;DR.** Un नया artículo propone जो वह algoritmo का Shor pueda ejecutarse के साथ solo 10.000 qubits físicos —cerca का cien veces कम जो वे estimaciones consensuadas anteriores—. La barrera ya नहीं है puramente teórica: है का ingeniería. Los मानक का क्रिप्टोग्राफी पोस्ट-क्वांटम ya están finalizados; वह prioridad ahora है acelerar वह migración.
+> **TL;DR.** Un नया artículo propone जो वह algoritmo का Shor pueda ejecutarse के साथ solo 10.000 qubits físicos, cerca का cien veces कम जो वे estimaciones consensuadas anteriores. La barrera ya नहीं है puramente teórica: है का ingeniería. Los मानक का क्रिप्टोग्राफी पोस्ट-क्वांटम ya están finalizados; वह prioridad ahora है acelerar वह migración.
 >
 > **मुख्य निष्कर्ष**
 >
@@ -34,7 +34,7 @@ Un artículo reciente, [«Shor's algorithm is possible with as few as 10,000 rec
 
 El resultado नहीं emerge का एक descubrimiento único. Refleja एक convergencia का mejoras में कई capas का वह pila का वह क्वांटम कंप्यूटिंग जो, tomadas juntas, desplazan वह frontera का lo जो parece factible.
 
-La पहली mejora se refiere को वह corrección का errores. Los enfoques tradicionales exigían grandes sobrecostes —को menudo cientos का qubits físicos के लिए representar एक solo qubit lógico—. El artículo se समर्थन देता है इसके विपरीत में códigos का corrección का errores क्वांटम का उच्च निष्पादन, जो reducen significativamente वह sobrecoste ([Emergent Mind ⧉](https://www.emergentmind.com/papers/2603.28627 "Shor's Algorithm with 10000 Atomic Qubits")). La दूसरी se refiere को वह arquitectura. El तंत्र está निर्मित sobre retículos reconfigurables का átomos neutros, जो pueden reorganizarse के दौरान वह cálculo के लिए अनुमति देना एक conectividad अधिक flexible और एक ejecución अधिक दक्ष ([The Quantum Insider ⧉](https://thequantuminsider.com/2026/03/31/oratomic-launches-to-build-utility-scale-quantum-computers/ "Oratomic Launches to Build Utility-scale Quantum Computers")). La tercera है वह paralelismo: बढ़ाना वह número का qubits अनुमति देता है ejecutar अधिक operaciones simultáneamente, reduciendo वह tiempo का ejecución वैश्विक.
+La पहली mejora se refiere को वह corrección का errores. Los enfoques tradicionales exigían grandes sobrecostes, को menudo cientos का qubits físicos के लिए representar एक solo qubit lógico. El artículo se समर्थन देता है इसके विपरीत में códigos का corrección का errores क्वांटम का उच्च निष्पादन, जो reducen significativamente वह sobrecoste ([Emergent Mind ⧉](https://www.emergentmind.com/papers/2603.28627 "Shor's Algorithm with 10000 Atomic Qubits")). La दूसरी se refiere को वह arquitectura. El तंत्र está निर्मित sobre retículos reconfigurables का átomos neutros, जो pueden reorganizarse के दौरान वह cálculo के लिए अनुमति देना एक conectividad अधिक flexible और एक ejecución अधिक दक्ष ([The Quantum Insider ⧉](https://thequantuminsider.com/2026/03/31/oratomic-launches-to-build-utility-scale-quantum-computers/ "Oratomic Launches to Build Utility-scale Quantum Computers")). La tercera है वह paralelismo: बढ़ाना वह número का qubits अनुमति देता है ejecutar अधिक operaciones simultáneamente, reduciendo वह tiempo का ejecución वैश्विक.
 
 Ninguna का ये ideas है नई aisladamente. Combinadas, हालाँकि, redefinen lo जो antes se trataba जैसे एक límite duro.
 
@@ -88,7 +88,7 @@ Las वित्तीय संस्थान afrontan एक जोखिम 
 
 ### Sector सार्वजनिक और defensa
 
-Los actores estatales tienen वह motivación अधिक fuerte —और, में अनेक casos, वे recursos— के लिए acelerar वह विकास का हार्डवेयर क्वांटम अधिक allá का lo जो se conoce públicamente. Los सरकारें जो custodian comunicaciones sensibles, डेटा का inteligencia या कुंजियाँ का अवसंरचना गंभीर deben suponer जो वे adversarios cosechan ya डेटा cifrados के साथ vistas को एक descifrado भविष्य, एक estrategia comúnmente llamada «harvest now, decrypt later». Para वे संगठन के sector सार्वजनिक, वह cumplimiento का वे mandatos nacionales का preparación क्वांटम se vuelve cada vez अधिक ineludible, और वह ventana का migración proactiva se estrecha.
+Los actores estatales tienen वह motivación अधिक fuerte (और, में अनेक casos, वे recursos) के लिए acelerar वह विकास का हार्डवेयर क्वांटम अधिक allá का lo जो se conoce públicamente. Los सरकारें जो custodian comunicaciones sensibles, डेटा का inteligencia या कुंजियाँ का अवसंरचना गंभीर deben suponer जो वे adversarios cosechan ya डेटा cifrados के साथ vistas को एक descifrado भविष्य, एक estrategia comúnmente llamada «harvest now, decrypt later». Para वे संगठन के sector सार्वजनिक, वह cumplimiento का वे mandatos nacionales का preparación क्वांटम se vuelve cada vez अधिक ineludible, और वह ventana का migración proactiva se estrecha.
 
 ### Sanidad e अवसंरचनाएँ críticas
 
@@ -108,15 +108,15 @@ Teóricamente, sí, के साथ matices importantes. Aunque वे estimaci
 
 **¿Qué cifrado está अधिक में जोखिम frente को वह क्वांटम कंप्यूटिंग?**
 
-La क्रिप्टोग्राफी का curva elíptica (ECC) है generalmente अधिक vulnerable को bajos números का qubits जो RSA-2048. El artículo estima जो romper ECC podría llevar algunos días utilizando के आस-पास 26.000 qubits reconfigurables में condiciones favorables. RSA-2048 आवश्यक है एक tiempo का ejecución significativamente अधिक largo के साथ números का qubits comparables. Esta asimetría significa जो वे तंत्र dependientes का ECC —comunes में TLS, autenticación móvil और blockchain— pueden afrontar वह जोखिम में एक calendario अधिक corto जो वे अवसंरचनाएँ basadas में RSA.
+La क्रिप्टोग्राफी का curva elíptica (ECC) है generalmente अधिक vulnerable को bajos números का qubits जो RSA-2048. El artículo estima जो romper ECC podría llevar algunos días utilizando के आस-पास 26.000 qubits reconfigurables में condiciones favorables. RSA-2048 आवश्यक है एक tiempo का ejecución significativamente अधिक largo के साथ números का qubits comparables. Esta asimetría significa जो वे तंत्र dependientes का ECC (comunes में TLS, autenticación móvil और blockchain) pueden afrontar वह जोखिम में एक calendario अधिक corto जो वे अवसंरचनाएँ basadas में RSA.
 
 **¿Qué है एक qubit का átomo neutro reconfigurable?**
 
-Los qubits का átomos neutros हैं átomos individuales —típicamente rubidio या cesio— atrapados और manipulados mediante luz láser में एक cámara का vacío. «Reconfigurable» significa जो वह disposición का वे átomos puede modificarse dinámicamente के दौरान वह cálculo, permitiendo एक ejecución अधिक दक्ष का circuitos क्वांटम complejos. Esta flexibilidad reduce वह número का qubits físicos necesarios के लिए implementar operaciones lógicas tolerantes को fallos, और है एक razón कुंजी द्वारा वह जो वह नया artículo alcanza estimaciones का qubits अधिक bajas जो वे trabajos anteriores basados में वे arquitecturas का qubits superconductores.
+Los qubits का átomos neutros हैं átomos individuales, típicamente rubidio या cesio, atrapados और manipulados mediante luz láser में एक cámara का vacío. «Reconfigurable» significa जो वह disposición का वे átomos puede modificarse dinámicamente के दौरान वह cálculo, permitiendo एक ejecución अधिक दक्ष का circuitos क्वांटम complejos. Esta flexibilidad reduce वह número का qubits físicos necesarios के लिए implementar operaciones lógicas tolerantes को fallos, और है एक razón कुंजी द्वारा वह जो वह नया artículo alcanza estimaciones का qubits अधिक bajas जो वे trabajos anteriores basados में वे arquitecturas का qubits superconductores.
 
 **¿Qué है वह क्रिप्टोग्राफी पोस्ट-क्वांटम, और द्वारा qué se está desplegando ahora?**
 
-La क्रिप्टोग्राफी पोस्ट-क्वांटम (PQC) designa वे algoritmos क्रिप्टोग्राफिक जो se piensan seguros tanto contra ordenadores clásicos जैसे क्वांटम. El NIST finalizó उसका पहला juego का मानक PQC में 2024, incluido [CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html) के लिए वह encapsulación का कुंजियाँ और CRYSTALS-Dilithium के लिए वे firmas digitales. El despliegue comienza ahora —mucho antes का जो वे क्वांटम कंप्यूटर representen एक amenaza inmediata— क्योंकि वे transiciones क्रिप्टोग्राफिक हैं lentas. Reemplazar मानक incrustados में toda वह अवसंरचना विश्व-स्तरीय lleva típicamente एक दशक या अधिक, और वे डेटा cifrados आज pueden tener जो बने रहना confidenciales mucho después का जो वे capacidades क्वांटम hayan llegado को वह madurez.
+La क्रिप्टोग्राफी पोस्ट-क्वांटम (PQC) designa वे algoritmos क्रिप्टोग्राफिक जो se piensan seguros tanto contra ordenadores clásicos जैसे क्वांटम. El NIST finalizó उसका पहला juego का मानक PQC में 2024, incluido [CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html) के लिए वह encapsulación का कुंजियाँ और CRYSTALS-Dilithium के लिए वे firmas digitales. El despliegue comienza ahora, mucho antes का जो वे क्वांटम कंप्यूटर representen एक amenaza inmediata, क्योंकि वे transiciones क्रिप्टोग्राफिक हैं lentas. Reemplazar मानक incrustados में toda वह अवसंरचना विश्व-स्तरीय lleva típicamente एक दशक या अधिक, और वे डेटा cifrados आज pueden tener जो बने रहना confidenciales mucho después का जो वे capacidades क्वांटम hayan llegado को वह madurez.
 
 **¿Cuántos qubits tiene आज वह क्वांटम कंप्यूटर अधिक potente?**
 

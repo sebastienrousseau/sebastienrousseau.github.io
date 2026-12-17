@@ -13,6 +13,11 @@ default; CI passes the PR's base), this reports:
 * a ``slugs.json`` entry (article or static page) whose value changed or
   that was removed.
 
+A swap is not a move: when the changed entries of one slug map trade
+values among themselves, every URL still exists and only the pairing of
+English and translated pages changes (fixing a crossed hreflang pair,
+for example). That is reported as a notice, not a failure.
+
 Adding pages is fine. There is no allowlist: a published URL that must
 change needs the ADR to be amended first.
 """
@@ -62,18 +67,35 @@ def _slug_values(raw: str) -> dict[str, str]:
 
 def changed_slugs(base: str, head: str = "HEAD") -> list[str]:
     """Slug-map entries that changed value or vanished between base and head."""
+    return _slug_changes(base, head)[0]
+
+
+def repaired_slugs(base: str, head: str = "HEAD") -> list[str]:
+    """Slug-map entries that only swapped values with each other."""
+    return _slug_changes(base, head)[1]
+
+
+def _slug_changes(base: str, head: str) -> tuple[list[str], list[str]]:
     files = _git("ls-tree", "-r", "--name-only", base, "--", "_data/i18n").split()
-    problems = []
+    problems: list[str] = []
+    swaps: list[str] = []
     for rel in (f for f in files if f.endswith("/slugs.json")):
-        old = _slug_values(_git("show", f"{base}:{rel}"))
-        try:
-            new = _slug_values(_git("show", f"{head}:{rel}"))
-        except subprocess.CalledProcessError:
-            new = {}
-        for key, value in old.items():
-            if new.get(key) != value:
-                problems.append(f"{rel}: {key} {value} -> {new.get(key, '(removed)')}")
-    return problems
+        lines, is_swap = _map_changes(rel, base, head)
+        (swaps if is_swap else problems).extend(lines)
+    return problems, swaps
+
+
+def _map_changes(rel: str, base: str, head: str) -> tuple[list[str], bool]:
+    """One slug map's changed entries, and whether they only swap values."""
+    old = _slug_values(_git("show", f"{base}:{rel}"))
+    try:
+        new = _slug_values(_git("show", f"{head}:{rel}"))
+    except subprocess.CalledProcessError:
+        new = {}
+    changed = {key: value for key, value in old.items() if new.get(key) != value}
+    lines = [f"{rel}: {k} {v} -> {new.get(k, '(removed)')}" for k, v in changed.items()]
+    kept = all(k in new for k in changed)
+    return lines, kept and sorted(changed.values()) == sorted(new[k] for k in changed if k in new)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -81,7 +103,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--base", default="origin/main", help="ref holding the published URLs")
     ap.add_argument("--head", default="HEAD")
     args = ap.parse_args(argv)
-    problems = moved_posts(args.base, args.head) + changed_slugs(args.base, args.head)
+    slug_problems, swaps = _slug_changes(args.base, args.head)
+    problems = moved_posts(args.base, args.head) + slug_problems
+    for swap in swaps:
+        print(f"::notice::URL freeze (ADR-0015): pairing changed, no URL moved: {swap}")
     for p in problems[:50]:
         print(f"::error::URL freeze (ADR-0015): {p}")
     print(f"check_url_freeze: {len(problems)} published URL change(s) against {args.base}")

@@ -1,5 +1,5 @@
 {
-  "_comment": "Japanese static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Japanese static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -135,7 +135,7 @@
     ],
     [
       ">English · PDF",
-      ">日本語 · PDF"
+      ">英語 · PDF"
     ],
     [
       "<time datetime=\"(\\d{4})-09-01\">September \\d{4}</time>",
@@ -162,8 +162,8 @@
       ">完全準同型暗号が銀行・金融サービスのデータセキュリティをどのように革新し、量子時代の脅威に対してプライバシーを保護するか。<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Apple のマルチモーダル大規模言語モデルに関する MM1 論文の分析 — アーキテクチャ、事前学習戦略、創発的能力。<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Apple のマルチモーダル大規模言語モデルに関する MM1 論文の分析：アーキテクチャ、事前学習戦略、創発的能力。<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">量子コンピューティングは金融サービスの暗号基盤を脅かします。決済 — リアルタイムから国際送金まで — は、量子コンピューティングが最終的に陳腐化させる保護に依存しています。この EPAA ホワイトペーパーは、業界が今すぐ行動しなければならない理由を示します。"
+      ">量子コンピューティングは金融サービスの暗号基盤を脅かします。決済（リアルタイムから国際送金まで）は、量子コンピューティングが最終的に陳腐化させる保護に依存しています。この EPAA ホワイトペーパーは、業界が今すぐ行動しなければならない理由を示します。"
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>論文の委託やイベントでの講演を依頼できますか\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>はい — 事前選定のうえケースバイケースで。委託はホールセール決済、ISO 20022 移行、金融サービス向けポスト量子暗号、銀行業務における応用 AI を扱います。業界カンファレンス、中央銀行フォーラム、規制当局ラウンドテーブルでの講演はケースバイケースで検討します。<a href=\"/ja/otoiawase/\">お問い合わせフォーム</a>にテーマ、聴衆、スケジュールを明記してください。</p></section>"
+      "\\1<section class=\"qa-a\"><p>はい：事前選定のうえケースバイケースで。委託はホールセール決済、ISO 20022 移行、金融サービス向けポスト量子暗号、銀行業務における応用 AI を扱います。業界カンファレンス、中央銀行フォーラム、規制当局ラウンドテーブルでの講演はケースバイケースで検討します。<a href=\"/ja/otoiawase/\">お問い合わせフォーム</a>にテーマ、聴衆、スケジュールを明記してください。</p></section>"
     ],
     [
       "(<summary[^>]*>新しい刊行物をどのようにフォローしますか\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>新しい記事とリサーチノートは、サイトの <a href=\"/ja/rss.xml\">RSS フィード</a>とニュースレター <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> で優先的にお知らせします。ポスト量子暗号、中央銀行政策、主要決済スキームの移行ロードマップを扱います。スパムは送りません — 新着情報のみです。</p></section>"
+      "\\1<section class=\"qa-a\"><p>新しい記事とリサーチノートは、サイトの <a href=\"/ja/rss.xml\">RSS フィード</a>とニュースレター <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> で優先的にお知らせします。ポスト量子暗号、中央銀行政策、主要決済スキームの移行ロードマップを扱います。スパムは送りません：新着情報のみです。</p></section>"
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",
@@ -492,6 +492,38 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">索引済み記事</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"銀行、金融機関、大企業、中小企業のためのオープンソース。\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">オープンソースを、</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>銀行に。</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>金融機関に。</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>大企業に。</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>中小企業に。</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">お問い合わせ</a> <a class=\"pill ghost\" href=\"#catalog\">すべての製品を見る</a>"
+    ],
+    [
+      "<p class=\"topic-glossary\">Unfamiliar term\\? The (<a [^>]*>)glossary(</a>) defines the payments, AI and cryptography terms used across the site\\.</p>",
+      "<p class=\"topic-glossary\">わからない用語があれば、\\g<1>用語集\\g<2>をご覧ください。サイトで使う決済、AI、暗号の用語を定義しています。</p>"
     ]
   ]
 }

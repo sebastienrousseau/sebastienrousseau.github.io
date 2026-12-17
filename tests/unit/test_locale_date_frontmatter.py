@@ -13,7 +13,7 @@ RSS feeds, invisible because a <pubDate> was always present and plausible.
 The assertion is against the English counterpart rather than mere
 parseability: `date` is not in the translation allow-list, so the English
 value is what the locale file was scaffolded from, and a divergence means
-something rewrote it. Compared as a resolved calendar date, not as a string —
+something rewrote it. Compared as a resolved calendar date, not as a string:
 parts of the corpus legitimately differ in format ("January 1, 2018" vs
 "Jan 01, 2018"), which is a cosmetic difference, not a wrong date.
 """
@@ -65,7 +65,7 @@ def test_every_locale_date_is_parseable():
     """The invariant that prevents the defect: no consumer may have to guess.
 
     Asserted as parseability rather than equality with the English original.
-    Equality is not a true invariant of this corpus — 92 locale posts already
+    Equality is not a true invariant of this corpus: 92 locale posts already
     differ from their English counterpart, and in 46 of those the locale date
     matches its own slug while the English one does not. Those are a real
     pre-existing discrepancy (tracked in #433), not something this guard
@@ -115,12 +115,12 @@ def test_every_post_date_agrees_with_its_slug():
     Three English posts carried a `date:` that disagreed with their own slug
     and with their own `pub_date` (e.g. slug 2024-01-01, pub_date 01 Jan,
     date "Jan 08, 2024"), and 50 locale copies inherited it. Nothing caught it
-    because each value was individually well-formed — the same shape as the
+    because each value was individually well-formed: the same shape as the
     build-time fallback: plausible output, no signal.
 
     Corroboration for the correction was `pub_date` and the English
     counterpart, both of which agreed with the slug in every case; none were
-    guessed. Slugs were not touched — they are URLs.
+    guessed. Slugs were not touched: they are URLs.
     """
     from datetime import date
 

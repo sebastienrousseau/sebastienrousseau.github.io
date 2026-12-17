@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for the postbuild asset passes — stylesheet sanitising,
+"""Tests for the postbuild asset passes: stylesheet sanitising,
 image dimensions, asset fingerprints, speculation rules, and the
 hero banner.
 
@@ -15,7 +15,7 @@ import json
 import postbuild as pb
 
 # ---------------------------------------------------------------------------
-# Stylesheet sanitizer — `_sanitize_link_tag` + `hoist_body_link_stylesheets`
+# Stylesheet sanitizer: `_sanitize_link_tag` + `hoist_body_link_stylesheets`
 # ---------------------------------------------------------------------------
 
 
@@ -91,7 +91,7 @@ def test_inject_speculation_rules_inserts_when_missing():
 
 
 # ---------------------------------------------------------------------------
-# stamp_image_dimensions — width/height + fetchpriority for LCP / lazy below
+# stamp_image_dimensions: width/height + fetchpriority for LCP / lazy below
 # ---------------------------------------------------------------------------
 
 
@@ -156,7 +156,7 @@ def test_stamp_image_dimensions_default_dimensions_for_unknown_src():
 
 
 def test_stamp_image_dimensions_first_image_with_fetchpri_no_loading_unchanged():
-    """First image with all attrs except ``loading`` set — extras list is empty
+    """First image with all attrs except ``loading`` set: extras list is empty
     (the LCP image legitimately doesn't need loading), so the tag is returned
     untouched (covers the ``if not extras: return m.group(0)`` branch)."""
     html = (
@@ -169,7 +169,7 @@ def test_stamp_image_dimensions_first_image_with_fetchpri_no_loading_unchanged()
 
 
 # ---------------------------------------------------------------------------
-# Asset-URL fingerprint stamping — guards stale CDN cache after a content change
+# Asset-URL fingerprint stamping: guards stale CDN cache after a content change
 # ---------------------------------------------------------------------------
 
 
@@ -294,14 +294,14 @@ def test_inject_hero_banner_happy_path():
     assert 'class="article-banner"' in out
     assert 'fetchpriority="high"' in out
     assert 'decoding="async"' in out
-    # Banner URL passes through unchanged — postbuild's CDN-transform
+    # Banner URL passes through unchanged: postbuild's CDN-transform
     # wrapper later in the pipeline picks the right width from the
     # rendered <img width="..."> attribute.
     figure = out.split('class="article-banner"', 1)[1].split("</figure>", 1)[0]
     assert "w=1425" in figure  # original URL preserved
     # Alt taken from twitter:image:alt meta.
     assert 'alt="An editorial banner photograph"' in out
-    # Width/height from og:image:width/og:image:height — natural 2.5:1.
+    # Width/height from og:image:width/og:image:height, natural 2.5:1.
     assert 'width="1425"' in out
     assert 'height="571"' in out
 
@@ -404,7 +404,7 @@ def test_inject_hero_banner_non_cdn_url_passes_through_unchanged():
 
 def test_inject_hero_banner_uses_og_alt_when_twitter_alt_absent():
     """If twitter:image:alt is missing but og:image:alt is present, prefer
-    twitter (the helper's default) — and when neither, fall back to H1."""
+    twitter (the helper's default), and when neither, fall back to H1."""
     from postbuild_lib.content_blocks import inject_hero_banner
 
     html = (
@@ -430,7 +430,7 @@ def test_inject_hero_banner_returns_unchanged_when_anchor_missing():
         '<meta property="og:image" content="https://example.com/x.webp" />'
         "</head><body>"
         '<script type="application/ld+json">{"@type":"BlogPosting"}</script>'
-        # NB: no <section class="ap-hero">…</section> at all — the
+        # NB: no <section class="ap-hero">…</section> at all, the
         # HERO_BANNER_INSERT_RE anchor can't match.
         "</body></html>"
     )

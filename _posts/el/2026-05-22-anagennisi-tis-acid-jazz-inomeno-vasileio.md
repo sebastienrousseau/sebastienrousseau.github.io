@@ -1,6 +1,6 @@
 ---
 title: "Η Αναγέννηση της Acid Jazz στο Ηνωμένο Βασίλειο: Καλλιτέχνες, Συναυλίες, Άλμπουμ του 2026 και η Επιστροφή της Ζωντανής Κουλτούρας με Επίκεντρο το Groove"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "Η acid jazz στο Ηνωμένο Βασίλειο ανανεώνεται μέσα από ένα μείγμα ιστορικών σχημάτων, κυκλοφοριών της Acid Jazz Records, φεστιβάλ jazz-funk, κοινού της soul-jazz, ζωντανών εμφανίσεων με επίκεντρο το Hammond και νεότερων Βρετανών μουσικών της jazz που επαναφέρουν το groove στο κέντρο της σκηνής."
 description: "Η αναγέννηση της acid jazz στο Ηνωμένο Βασίλειο το 2026 είναι ορατή στις κυκλοφορίες της Acid Jazz Records, στους Bangs & Talbot, στους Brand New Heavies με τους Galliano, στο James Taylor Quartet στο Ronnie Scott’s, στο Mostly Jazz Funk & Soul Festival και στην ανανεωμένη όρεξη της ευρύτερης βρετανικής σκηνής jazz για groove, soul, funk και μουσικότητα της πίστας."
 date: "May 22, 2026"
@@ -20,7 +20,7 @@ keywords: "acid jazz ΗΒ 2026, Acid Jazz Records, Brand New Heavies, Galliano, 
 > **Σύνοψη / Βασικά Συμπεράσματα**
 >
 > - **Η Acid Jazz Records παραμένει ένα ενεργό πολιτισμικό άγκυρωμα.** Η συλλογή της για το 2026 περιλαμβάνει τους Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine και Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Οι Bangs & Talbot επαναφέρουν την αρχική γλώσσα της δισκογραφικής στην κουλτούρα των κυκλοφοριών.** Η Presto Music καταγράφει το *Smokin’ Aces* των Bangs & Talbot ως κυκλοφορία της Acid Jazz στις 23 Ιανουαρίου 2026, επανενώνοντας τον πρωτοπόρο της acid jazz Chris Bangs και τον πληκτρά Mick Talbot με ήχους groove, funk, soul και παγκόσμιας fusion ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+> - **Οι Bangs & Talbot επαναφέρουν την αρχική γλώσσα της δισκογραφικής στην κουλτούρα των κυκλοφοριών.** Η Presto Music καταγράφει το *Smokin’ Aces* των Bangs & Talbot ως κυκλοφορία της Acid Jazz στις 23 Ιανουαρίου 2026, επανενώνοντας τον πρωτοπόρο της acid jazz Chris Bangs και τον πληκτρά Mick Talbot με ήχους groove, funk, soul και παγκόσμιας fusion ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 > - **Οι Brand New Heavies και οι Galliano επιστρέφουν μπροστά στο βρετανικό κοινό.** Το The Glasshouse καταγράφει τους The Brand New Heavies με ειδικούς καλεσμένους τους Galliano στο Sage One στις 18 Μαρτίου 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")).
 > - **Το James Taylor Quartet παραμένει το ζωντανό σημείο αναφοράς με κινητήρια δύναμη το Hammond.** Το Songkick καταγράφει το JTQ στο Ronnie Scott’s στις 30 Μαΐου 2026 και περιγράφει το συγκρότημα ως κεντρικό για τη funky acid jazz και την αναβίωση του Hammond B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's")).
 > - **Ο προγραμματισμός των φεστιβάλ κρατά την jazz-funk και τη soul στη δημόσια σφαίρα.** Το Mostly Jazz Funk & Soul Festival διεξάγεται 10–12 Ιουλίου 2026 στο Moseley Park με καλλιτέχνες όπως οι Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls και Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -44,7 +44,7 @@ keywords: "acid jazz ΗΒ 2026, Acid Jazz Records, Brand New Heavies, Galliano, 
 
 ### 2. Οι Bangs & Talbot Τεκμηριώνουν το Στούντιο
 
-Η Presto Music αναδεικνύει το *Smokin’ Aces* των Bangs & Talbot ως κυκλοφορία της Acid Jazz στις 23 Ιανουαρίου 2026, περιγράφοντάς το ως επανένωση των Chris Bangs και Mick Talbot με χρώματα groove, funk, soul και fusion από την Ευρώπη, την Αφρική, την Ασία και τις Αμερικές ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Η Presto Music αναδεικνύει το *Smokin’ Aces* των Bangs & Talbot ως κυκλοφορία της Acid Jazz στις 23 Ιανουαρίου 2026, περιγράφοντάς το ως επανένωση των Chris Bangs και Mick Talbot με χρώματα groove, funk, soul και fusion από την Ευρώπη, την Αφρική, την Ασία και τις Αμερικές ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 Αυτό έχει σημασία επειδή η αναγέννηση της acid jazz χρειάζεται νέα δημιουργήματα στούντιο, όχι μόνο επετειακές περιοδείες. Μια κυκλοφορία όπως το *Smokin’ Aces* λέει στο κοινό ότι ο ήχος μπορεί ακόμη να συντεθεί, να ενορχηστρωθεί, να ηχογραφηθεί και να επιμεληθεί τώρα.
 
@@ -76,7 +76,7 @@ keywords: "acid jazz ΗΒ 2026, Acid Jazz Records, Brand New Heavies, Galliano, 
 
 ### Bangs & Talbot
 
-Οι Chris Bangs και Mick Talbot κουβαλούν βαθιά καταγωγή. Το *Smokin’ Aces* είναι σημαντικό επειδή πλαισιώνει την acid jazz ως μια γλώσσα σύνθεσης και παραγωγής ικανή ακόμη να απορροφά διεθνείς επιρροές ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Οι Chris Bangs και Mick Talbot κουβαλούν βαθιά καταγωγή. Το *Smokin’ Aces* είναι σημαντικό επειδή πλαισιώνει την acid jazz ως μια γλώσσα σύνθεσης και παραγωγής ικανή ακόμη να απορροφά διεθνείς επιρροές ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 ### Η Mama Terra και η Νεότερη Τροχιά της Δισκογραφικής
 
@@ -137,7 +137,7 @@ keywords: "acid jazz ΗΒ 2026, Acid Jazz Records, Brand New Heavies, Galliano, 
 ## Αναφορές
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

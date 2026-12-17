@@ -18,10 +18,10 @@ keywords: "IA generativa, LLM, GPT, banking, automazione, prompt engineering, ap
 >
 > **Punti chiave**
 >
-> - **Architetture trasformatori** — i modelli moderni si basano sull'attenzione, scalando capacità con dati e parametri.
-> - **Applicazioni bancarie** — assistenza clienti, sintesi documentale, supporto agli analisti, generazione di codice.
-> - **Rischi noti** — allucinazioni, fuga di dati, bias e necessità di governance.
-> - **Pattern di integrazione** — RAG, fine-tuning e guardrail per portare LLM in produzione regolamentata.
+> - **Architetture trasformatori**: i modelli moderni si basano sull'attenzione, scalando capacità con dati e parametri.
+> - **Applicazioni bancarie**: assistenza clienti, sintesi documentale, supporto agli analisti, generazione di codice.
+> - **Rischi noti**: allucinazioni, fuga di dati, bias e necessità di governance.
+> - **Pattern di integrazione**: RAG, fine-tuning e guardrail per portare LLM in produzione regolamentata.
 
 ---
 
@@ -73,7 +73,7 @@ Il contraste tra la IA generativa e i suoi predecesoras è nítido. Allí dove i
 
 #### Influencia in diversos settori
 
-La IA generativa non è solo una curiosidad académica; è una fuerza transformadora attraverso múltiples industrias. In i settori creativos —música, literatura— la IA ha comenzado a difuminar la frontera tra creatividad humana e máquina.
+La IA generativa non è solo una curiosidad académica; è una fuerza transformadora attraverso múltiples industrias. In i settori creativos (música, literatura) la IA ha comenzado a difuminar la frontera tra creatividad humana e máquina.
 
 La IA anche ha mejorado il servizio al cliente in le aziende, dando respuestas humanas alle preguntas dei clienti. In sanidad, i modelli generativos sirven per predecir le estructuras moleculares.
 

@@ -18,10 +18,10 @@ Doce años dopo di il suo estreno, *Lucy* di Luc Besson se lee meno come pseudoc
 >
 > **Punti chiave**
 >
-> - **Mentorship strutturata** — programmi formali di trasferimento intergenerazionale.
-> - **Documentazione vivente** — knowledge base che crescono con la pratica.
-> - **Communities of practice** — gruppi interni dove le competenze si diffondono organicamente.
-> - **Trattenere il know-how** — strategie di retention per i talenti rari nel mercato attuale.
+> - **Mentorship strutturata**: programmi formali di trasferimento intergenerazionale.
+> - **Documentazione vivente**: knowledge base che crescono con la pratica.
+> - **Communities of practice**: gruppi interni dove le competenze si diffondono organicamente.
+> - **Trattenere il know-how**: strategie di retention per i talenti rari nel mercato attuale.
 
 ## Una premisa burlada, che merece essere revisitada
 

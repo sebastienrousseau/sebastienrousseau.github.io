@@ -149,7 +149,7 @@ faq:
   - q: Za ka daidaita jawabin da cibiyarmu?
     a: Eh. Ana sake tsara kowane babban jawabi domin tsarinku, masu kula da ku, da taswirar hanyar ku. Muna magana tun kafin, kuma kuna ganin zaren jawabin kafin ranar.
   - q: Ba ka nuna son kai ga mai kaya, ko wannan tallar kaya ne?
-    a: Ba na nuna son kai. Ba na sayar da dandali, kuma ba na hawa dandamali don ɗaukaka wani mai kaya. Idan na ambaci wani kayan aiki, saboda ya dace a wurin — kuma idan nawa ne, ina faɗi.
+    a: Ba na nuna son kai. Ba na sayar da dandali, kuma ba na hawa dandamali don ɗaukaka wani mai kaya. Idan na ambaci wani kayan aiki, saboda ya dace a wurin, kuma idan nawa ne, ina faɗi.
   - q: Za ka iya yin jawabi ƙarƙashin yarjejeniyar sirri ko kan batutuwa masu tsanani?
     a: Eh. Ina aiki cikin sauƙi ƙarƙashin yarjejeniyar sirri, kuma zan iya bayyana batutuwa na sirri. Ka gaya mini abin da bai kamata ya fita daga ɗakin ba.
   - q: Kana tafiya, kuma nawa lokaci kake buƙata tun da wuri?

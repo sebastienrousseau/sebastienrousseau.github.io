@@ -6,7 +6,7 @@
 
 One Claude API call per English article → translates all 27 locales in batch.
 Only overwrites fields whose value is still identical to the English source.
-Idempotent — safe to re-run.
+Idempotent: safe to re-run.
 
 Fields translated:
   description, subtitle, seo_title, keywords, tags, banner_alt,
@@ -175,7 +175,7 @@ You are a professional translator and SEO specialist for financial technology co
 Translate blog post frontmatter fields precisely, preserving technical terms,
 product names, and brand names in their original form while making the text
 native-sounding in the target language.
-Return ONLY a valid JSON object — no prose, no markdown code fences, no explanations.
+Return ONLY a valid JSON object: no prose, no markdown code fences, no explanations.
 
 English source frontmatter fields:
 {json.dumps(en_fields, ensure_ascii=False, indent=2)}
@@ -232,7 +232,7 @@ def _translate_batch(
     One ``claude -p`` call: translate ``en_fields`` into every language in
     ``locales_needing`` (lang → list of fields needed).
     Returns {lang: {field: translated_value}}. Three attempts, then gives up
-    and returns {} — a failed translation must not abort the run.
+    and returns {}: a failed translation must not abort the run.
     """
     if not locales_needing:
         return {}
@@ -245,7 +245,7 @@ def _translate_batch(
             print(f"  [attempt {attempt + 1}] JSON parse error: {e}", file=sys.stderr)
             delay = 3
         except subprocess.TimeoutExpired:
-            print("  Timeout — retrying", file=sys.stderr)
+            print("  Timeout: retrying", file=sys.stderr)
             delay = 5
         except (OSError, ValueError) as e:
             # OSError: claude binary missing/unrunnable; ValueError: the

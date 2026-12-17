@@ -18,10 +18,10 @@ keywords: "Rust, matematica, crittografia, costanti, precisione, calcolo scienti
 >
 > **Punti chiave**
 >
-> - **Precisione canonica** — valori derivati da fonti autoritative (NIST, IEEE, RFC).
-> - **Type-safe** — esposizione tipizzata che previene categorie di bug numerici.
-> - **Cripto-pronto** — costanti per curve ellittiche, parametri RSA e parametri PQC.
-> - **Performance** — zero allocazioni di runtime, tutto è `const`.
+> - **Precisione canonica**: valori derivati da fonti autoritative (NIST, IEEE, RFC).
+> - **Type-safe**: esposizione tipizzata che previene categorie di bug numerici.
+> - **Cripto-pronto**: costanti per curve ellittiche, parametri RSA e parametri PQC.
+> - **Performance**: zero allocazioni di runtime, tutto è `const`.
 
 ---
 
@@ -29,7 +29,7 @@ keywords: "Rust, matematica, crittografia, costanti, precisione, calcolo scienti
 
 ### Il fundamento della comunicación segura
 
-Le matemáticas forniscono constantes che sono le piedras angulares della tecnologia e della comunicación segura. Constantes come pi (π) e il número di Euler (e) sono cruciales in tutto —da la geometría fino a la criptografía— garantizando la nostra sicurezza digitale.
+Le matemáticas forniscono constantes che sono le piedras angulares della tecnologia e della comunicación segura. Constantes come pi (π) e il número di Euler (e) sono cruciales in tutto, da la geometría fino a la criptografía, garantizando la nostra sicurezza digitale.
 
 In criptografía, le constantes hanno un propósito único. Se eligen meticulosamente, non in modo arbitraria, conformando il fundamento di métodos di cifrado seguros come RSA e la criptografía di curva elíptica. Queste constantes sono chiavi in il sentido più literal, protegiendo le nostre comunicaciones, identidades digitali e transazioni electrónicas.
 

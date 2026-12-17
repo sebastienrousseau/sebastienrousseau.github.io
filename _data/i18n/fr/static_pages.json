@@ -1,105 +1,107 @@
 {
   "suite": {
-    "title": "Suite logicielle d'IA d'entreprise pour la banque et les paiements — Sebastien Rousseau",
+    "title": "Suite logicielle d'IA d'entreprise pour la banque et les paiements",
     "subtitle": "La suite logicielle d'IA d'entreprise pour la banque et les paiements de Sebastien Rousseau.",
-    "description": "La suite logicielle d'IA d'entreprise pour la banque et les paiements de Sebastien Rousseau. Découvrez la ISO 20022 MCP Suite : des outils validés pour les agents IA, sur votre propre infrastructure.",
+    "description": "La suite logicielle d'IA d'entreprise pour la banque et les paiements de Sebastien Rousseau. Découvrez la suite ISO 20022 MCP : des outils validés qui permettent aux agents IA de créer, vérifier et expliquer des messages de paiement sur votre propre infrastructure.",
     "keywords": "logiciel bancaire IA, suite logicielle de paiement, ISO 20022 MCP, serveur MCP, agents IA bancaires"
   },
   "research": {
-    "title": "Recherche ISO 20022, livres blancs et analyses techniques — Sebastien Rousseau",
+    "title": "Recherche ISO 20022, livres blancs et analyses techniques",
     "subtitle": "Recherche ISO 20022, livres blancs industriels et analyses techniques sur l'IA bancaire, l'infrastructure de paiement et la cryptographie post-quantique, par Sebastien Rousseau.",
     "description": "Recherche ISO 20022, livres blancs industriels et analyses techniques sur l'IA bancaire, l'infrastructure de paiement et la cryptographie post-quantique, par Sebastien Rousseau.",
     "keywords": "recherche ISO 20022, livres blancs, analyses techniques, recherche IA bancaire, cryptographie post-quantique"
   },
   "library": {
-    "title": "Bibliothèque développeur : sujets bancaires, open source et playlists — Sebastien Rousseau",
+    "title": "Bibliothèque développeur : sujets bancaires, open source et playlists · Sebastien Rousseau",
     "subtitle": "La bibliothèque développeur de Sebastien Rousseau : sujets bancaires choisis, projets open source et playlists vidéo autour de l'IA bancaire, des paiements ISO 20022 et de la sécurité post-quantique.",
-    "description": "La bibliothèque développeur de Sebastien Rousseau : sujets bancaires choisis, projets open source et playlists vidéo autour de l'IA bancaire, des paiements ISO 20022 et de la sécurité post-quantique.",
+    "description": "Cette page a été déplacée. Les sujets bancaires de Sebastien Rousseau se trouvent désormais dans Sujets.",
     "keywords": "bibliothèque développeur, sujets bancaires, playlists, projets open source, ISO 20022"
   },
   "_comment": "Per-static-page metadata for the French mirror. Keys are the EN slug; each entry replaces the EN values in <title>, <meta name=description>, <meta name=keywords>, og:*, twitter:*, and the hero subtitle. STATIC_BODIES_FR in build_translations.py supplies the curated FR <main> body for pages that need more than a regex pass.",
   "about": {
-    "title": "À propos — Sebastien Rousseau",
+    "title": "À propos · Sebastien Rousseau",
     "subtitle": "Façonner l'avenir de la banque et des services financiers par l'intégration stratégique de l'intelligence artificielle, de la cryptographie post-quantique et de la technologie blockchain.",
-    "description": "Sebastien Rousseau, cadre senior des paiements et des services financiers : IA appliquée, migration ISO 20022, cryptographie post-quantique, transformation structurelle des paiements wholesale.",
+    "description": "Façonner l'avenir de la banque et des services financiers en intégrant de façon stratégique l'IA, la cryptographie post-quantique et la blockchain.",
     "keywords": "Sebastien Rousseau, biographie, banque, paiements, IA, ISO 20022, cryptographie post-quantique, HSBC, PayPal, Barclays"
   },
   "papers": {
-    "title": "Publications — Sebastien Rousseau",
+    "title": "Publications · Sebastien Rousseau",
     "subtitle": "Livres blancs industriels et recherche appliquée pour les dirigeants seniors en paiements et sécurité.",
     "description": "Articles, rapports et publications de Sebastien Rousseau sur l'IA, les paiements ISO 20022 et la cryptographie post-quantique.",
     "keywords": "publications, articles, rapports, recherche, ISO 20022, IA, cryptographie post-quantique"
   },
   "projects": {
-    "title": "Projets — Sebastien Rousseau",
+    "title": "Open source bancaire : bibliothèques ISO 20022 et post-quantiques",
     "subtitle": "Projets open source en Python, Rust et JavaScript pour l'avenir de la finance.",
-    "description": "Portfolio de bibliothèques open source maintenues par Sebastien Rousseau pour les paiements, le règlement transfrontalier et la cryptographie résistante au quantique.",
+    "description": "Bibliothèques open source Python et Rust pour les paiements ISO 20022, la cryptographie post-quantique et les données financières. Apache-2.0 ou MIT, gratuites.",
     "keywords": "projets open source, Python, Rust, paiements, ISO 20022, cryptographie post-quantique"
   },
   "topics": {
-    "title": "Sujets — Sebastien Rousseau",
+    "title": "Sujets · Sebastien Rousseau",
     "subtitle": "Articles sur l'IA, la cryptographie post-quantique, ISO 20022 et l'avenir des paiements.",
     "description": "Explorez les analyses par thématique : IA appliquée, paiements ISO 20022, cryptographie post-quantique, et transformation des paiements wholesale.",
     "keywords": "sujets, thématiques, IA, paiements, ISO 20022, cryptographie post-quantique"
   },
   "tags": {
-    "title": "Étiquettes — Sebastien Rousseau",
+    "title": "Étiquettes · Sebastien Rousseau",
     "subtitle": "Parcourez le site par thème : IA, paiements, cryptographie post-quantique, open source.",
     "description": "Parcourez les articles par étiquette : IA, ISO 20022, blockchain, cryptographie post-quantique et bien plus.",
     "keywords": "étiquettes, tags, navigation par sujet"
   },
   "contact": {
-    "title": "Me contacter — Sebastien Rousseau",
-    "subtitle": "Une question ou un besoin de conseil ? Écrivez-moi.",
-    "description": "Entrez en contact avec Sebastien Rousseau pour les conseils en transformation des paiements, la migration ISO 20022 ou la stratégie post-quantique.",
-    "keywords": "contact, conseil, paiements, ISO 20022, cryptographie post-quantique"
+    "title": "Me contacter · Sebastien Rousseau",
+    "subtitle": "Conseil, conférences, presse ou question sur mes travaux : quelques lignes suffisent pour obtenir une réponse utile.",
+    "description": "Contactez Sebastien Rousseau pour du conseil, de l'accompagnement, une conférence, la presse ou un produit. Première réponse sous 48 heures en général.",
+    "keywords": "contact, conseil, paiements, ISO 20022, cryptographie post-quantique",
+    "h1": "Parlons-en."
   },
   "accessibility": {
-    "title": "Accessibilité — Sebastien Rousseau",
+    "title": "Déclaration d'accessibilité du site, normes et contact",
     "subtitle": "Engagé pour l'accessibilité numérique des personnes en situation de handicap.",
-    "description": "Déclaration d'accessibilité : conformité WCAG 2.2 AA, principes inclusifs, retour d'expérience et coordonnées de signalement.",
-    "keywords": "accessibilité, WCAG, conformité, inclusion numérique, audit"
+    "description": "Cette déclaration présente l'accessibilité de notre site, les mesures que nous prenons pour l'améliorer et la façon de nous contacter à ce sujet.",
+    "keywords": "accessibilité, WCAG, conformité, inclusion numérique, audit",
+    "h1": "Déclaration d'accessibilité"
   },
   "privacy": {
-    "title": "Politique de confidentialité — Sebastien Rousseau",
+    "title": "Politique de confidentialité · Sebastien Rousseau",
     "subtitle": "Votre vie privée nous importe.",
-    "description": "Quelles données personnelles ce site traite, pourquoi, qui les traite pour notre compte, combien de temps elles sont conservées, et vos droits au titre du UK GDPR, y compris celui de saisir l'ICO.",
+    "description": "Données personnelles traitées par ce site, finalités, sous-traitants, durées de conservation et vos droits selon le UK GDPR, dont la plainte auprès de l'ICO.",
     "keywords": "politique de confidentialité, UK GDPR, PECR, formulaire de contact, Formspree, reCAPTCHA, comptages anonymes, cookies, stockage local, droits sur les données, Information Commissioner's Office"
   },
   "terms": {
-    "title": "Conditions d'utilisation — Sebastien Rousseau",
-    "subtitle": "Conditions générales d'utilisation du site.",
-    "description": "Conditions générales d'utilisation du site sebastienrousseau.com : licence du contenu, restrictions, marques et juridiction.",
-    "keywords": "conditions, mentions légales, licence, copyright"
+    "title": "Conditions générales d'utilisation du site, Sebastien Rousseau",
+    "subtitle": "Les conditions qui s'appliquent lorsque vous utilisez ce site et son contenu.",
+    "description": "En accédant à ce site, vous reconnaissez et acceptez d'être lié par les présentes conditions générales d'utilisation et par les lois et règlements applicables.",
+    "keywords": "conditions d'utilisation, mentions légales, propriété intellectuelle, droit d'auteur, limitation de responsabilité"
   },
   "made-with-static-site-generator": {
-    "title": "Conçu avec Static Site Generator — Sebastien Rousseau",
+    "title": "Conçu avec Static Site Generator · Sebastien Rousseau",
     "subtitle": "Découvrez comment utiliser le générateur de sites statiques de nouvelle génération.",
-    "description": "Ce site est conçu avec Static Site Generator, un générateur de sites statiques en Rust optimisé pour la performance et le SEO.",
+    "description": "Static Site Generator, générateur de sites statiques en Rust conçu pour la performance, l'accessibilité et le référencement. Compilation rapide, JSON-LD natif.",
     "keywords": "Static Site Generator, SSG, Rust, performance, SEO"
   },
   "playlists": {
-    "title": "39 playlists pour la concentration et le deep work — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house et rythmes ouest-africains — plus de 1 700 titres répartis sur 39 playlists, gratuits sur Spotify et Apple Music.",
-    "description": "39 playlists musicales faites main pour la concentration et le deep work : neo soul, nu jazz, boom bap, French touch, deep house, lo-fi et afrobeat. Plus de 1 700 titres, gratuits sur Spotify et Apple Music.",
+    "title": "39 playlists pour se concentrer : soul, jazz, hip-hop, house",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house et rythmes ouest-africains : plus de 1 700 titres répartis sur 39 playlists, gratuits sur Spotify et Apple Music.",
+    "description": "39 playlists musicales composées avec soin pour la concentration et le travail en profondeur : neo soul, nu jazz, boom bap, French touch, deep house, lo-fi et afrobeat. Plus de 1 700 titres, gratuits sur Spotify et Apple Music.",
     "keywords": "playlists concentration, musique deep work, playlists de travail, playlists pour réviser, playlist neo soul, playlist nu jazz, playlist jazz funk, playlist boom bap, playlist jazz rap, playlist French touch, playlist deep house, lo-fi pour réviser, playlist afrobeat, playlist disco house, playlist downtempo, playlist trip-hop, playlists Spotify, playlists Apple Music, playlists sélectionnées, musique pour coder"
   },
   "404": {
-    "title": "Page introuvable — Sebastien Rousseau",
+    "title": "Page introuvable · Sebastien Rousseau",
     "subtitle": "Désolé, cette page est introuvable.",
     "description": "La page demandée est introuvable. Retournez à l'accueil ou utilisez la recherche.",
     "keywords": "404, page introuvable"
   },
   "offline": {
-    "title": "Hors ligne — Sebastien Rousseau",
+    "title": "Hors ligne · Sebastien Rousseau",
     "subtitle": "Vérifiez votre connexion et réessayez.",
     "description": "Vous êtes hors ligne. Reconnectez-vous pour accéder au contenu.",
     "keywords": "hors ligne, PWA"
   },
   "thanks": {
-    "title": "Merci — Sebastien Rousseau",
+    "title": "Merci · Sebastien Rousseau",
     "subtitle": "Merci de m'avoir contacté !",
-    "description": "Merci de votre message. Je reviendrai vers vous très bientôt.",
+    "description": "J'ai bien reçu votre message. Merci beaucoup pour votre intérêt et votre demande. Je m'en occupe et je reviendrai vers vous dans les meilleurs délais.",
     "keywords": "merci"
   },
   "editorial": {
@@ -119,7 +121,7 @@
   "search": {
     "title": "Recherche : sebastienrousseau.com",
     "subtitle": "Recherche plein texte instantanée, côté client et adaptée à chaque langue, dans tous les articles, publications et études de cas. Appuyez sur ⌘K ou Ctrl-K partout sur le site.",
-    "description": "Recherchez dans tous les articles, publications et études de cas de sebastienrousseau.com. Recherche plein texte instantanée, côté client, sans suivi ni serveur.",
+    "description": "Cherchez dans tous les articles, publications et études de cas de sebastienrousseau.com. Recherche plein texte instantanée, côté client, sans suivi ni serveur.",
     "keywords": "recherche, recherche sur le site, recherche plein texte, articles, publications, études de cas, banque, paiements, cryptographie post-quantique, ISO 20022"
   },
   "iso20022-mcp": {
@@ -161,7 +163,7 @@
   },
   "projects-payments": {
     "title": "Les paiements ISO 20022 de bout en bout.",
-    "description": "Bibliothèques ISO 20022 open source pour pain.001, pacs.008, camt.053 et acmt.001, avec analyse des relevés bancaires. Pour banques, prestataires et trésoreries.",
+    "description": "Bibliothèques ISO 20022 open source pour pain.001, pacs.008, camt.053 et acmt.001, avec analyse des relevés bancaires. Pour banques, prestataires et trésoriers.",
     "keywords": "ISO 20022, pain.001, pacs.008, camt.053, acmt.001, analyseur de relevés bancaires, CBPR+, SEPA, outils de paiement",
     "h1": "Les paiements selon la norme mondiale.",
     "hero_sub": "Tout le cycle de vie ISO 20022, en open source. Conçu pour s'adapter à votre calendrier, et non l'inverse.",
@@ -176,15 +178,22 @@
     "hero_alt": "Champ lumineux bleu abstrait, symbole de la cryptographie post-quantique pour les systèmes financiers."
   },
   "resources-pacs008-checklist": {
-    "title": "Liste de contrôle de migration des adresses structurées ISO 20022 pacs.008 : PDF gratuit",
+    "title": "Migration des adresses structurées pacs.008 : liste de contrôle PDF",
     "subtitle": "23 points de contrôle sur l'adresse structurée avant l'échéance SWIFT CBPR+ de novembre 2026.",
     "description": "PDF gratuit : 23 points de contrôle pour migrer vers l'adresse structurée avant l'échéance pacs.008 de novembre 2026. Fondé sur l'EPAA, SWIFT et CBPR+.",
     "keywords": "ISO 20022, pacs.008, adresse structurée, CBPR+, SWIFT, liste de contrôle de migration, échéance de novembre 2026, paiements de gros montant"
   },
   "resources-quantum-safe-readiness-checklist": {
-    "title": "Liste de contrôle de préparation quantique pour les acteurs du paiement : PDF gratuit",
+    "title": "Préparation quantique des acteurs du paiement : liste de contrôle PDF",
     "subtitle": "20 étapes de la prise de conscience à l'action, d'après le livre blanc de l'EPAA de novembre 2026 sur la préparation quantique.",
     "description": "PDF gratuit : 20 étapes de première évaluation de la préparation quantique, d'après le livre blanc de l'EPAA de novembre 2026. Nommez un responsable, tracez un flux.",
     "keywords": "paiements résistants au quantique, cryptographie post-quantique, inventaire cryptographique, EPAA, HKMA, MAS, liste de contrôle de préparation, paiements"
+  },
+  "insights": {
+    "title": "Analyses : articles, recherche, études de cas et conférences",
+    "h1": "Analyses",
+    "subtitle": "Articles, recherche, études de cas, conférences, listes de contrôle et newsletter, réunis en un seul endroit.",
+    "description": "Analyses de Sebastien Rousseau : articles, recherche, études de cas, conférences, listes de contrôle et newsletter sur l'IA, les paiements et le post-quantique.",
+    "keywords": "analyses, articles, recherche, livres blancs, études de cas, conférences, listes de contrôle, newsletter, ISO 20022, cryptographie post-quantique, IA appliquée à la banque"
   }
 }

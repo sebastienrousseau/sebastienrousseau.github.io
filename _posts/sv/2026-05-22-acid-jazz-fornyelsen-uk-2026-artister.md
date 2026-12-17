@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK acid jazz 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, UK jazz-revival, jazzfunk, souljazz, Londonjazz konserter"
 language: "sv"
-excerpt: "UK:s acid jazz-revival 2026 är inte nostalgi — det är ett levande ekosystem där Acid Jazz Records, första vågens artister, jazzfunk-festivaler och yngre groove-orienterade musiker är aktiva på en gång."
+excerpt: "UK:s acid jazz-revival 2026 är inte nostalgi, det är ett levande ekosystem där Acid Jazz Records, första vågens artister, jazzfunk-festivaler och yngre groove-orienterade musiker är aktiva på en gång."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "sv_SE"
@@ -38,7 +38,7 @@ schema: "FAQPage, Article"
 seo_title: "UK Acid Jazz 2026: Artister, Konserter, Album, Revival"
 short_name: "sebastienrousseau"
 subtitle: "Acid jazz i Storbritannien förnyas genom en kombination av legacyartister, Acid Jazz Records-utgivningar, jazzfunk-festivaler, souljazz-publik, Hammondorgel-drivna liveframträdanden och yngre brittiska jazzmusiker som för tillbaka groove till scenens centrum."
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, postkvantkryptografi, AI, DORA, tokeniserade insättningar, plattformsteknik, suverän moln, molnbaserad bankverksamhet, gränsöverskridande betalningar, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 theme-color: "0, 83, 191"
 title: "Acid jazz-förnyelsen i UK: 2026 artister, konserter och album"
 url: "https://sebastienrousseau.com/sv/2026-05-22-acid-jazz-fornyelsen-uk-2026-artister"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 UK acid jazz-förnyelsen — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival och groove-driven brittisk jazz."
+item_description: "2026 UK acid jazz-förnyelsen: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival och groove-driven brittisk jazz."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 UK acid jazz-förnyelsen — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival och groove-driven brittisk jazz."
+twitter_description: "2026 UK acid jazz-förnyelsen: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival och groove-driven brittisk jazz."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>Sammanfattning.</strong> UK:s acid jazz-revival 2026 är inte nostalgi — det är ett levande ekosystem där Acid Jazz Records, första vågens artister, jazzfunk-festivaler och yngre groove-orienterade musiker är aktiva på en gång.</p>
+<p class="post-lead-tldr"><strong>Sammanfattning.</strong> UK:s acid jazz-revival 2026 är inte nostalgi, det är ett levande ekosystem där Acid Jazz Records, första vågens artister, jazzfunk-festivaler och yngre groove-orienterade musiker är aktiva på en gång.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Skivbolag.</strong> Acid Jazz Records' Bandcamp-samling för 2026 inkluderar Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine och Mama Terra.</li>
@@ -100,14 +100,14 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-UK acid jazz-förnyelsen 2026 är inget nostalgiskt museistycke. Det är ett levande ekosystem där legacyartister, oberoende skivbolag, jazzfunk-festivaler, Hammondorgel-kultur, souljazz-sångare, vinylsamlare och yngre brittiska jazzmusiker åter samlas kring groove. Acid Jazz Records' Bandcamp-samling för 2026 listar Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine och Mama Terra — ett tecken på att bolaget fortfarande kurerar bryggan mellan katalogminne och samtida smak ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
+UK acid jazz-förnyelsen 2026 är inget nostalgiskt museistycke. Det är ett levande ekosystem där legacyartister, oberoende skivbolag, jazzfunk-festivaler, Hammondorgel-kultur, souljazz-sångare, vinylsamlare och yngre brittiska jazzmusiker åter samlas kring groove. Acid Jazz Records' Bandcamp-samling för 2026 listar Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine och Mama Terra: ett tecken på att bolaget fortfarande kurerar bryggan mellan katalogminne och samtida smak ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
 
 ---
 
 > **Sammanfattning för ledningen / Viktigaste slutsatserna**
 >
 > - **Acid Jazz Records förblir ett aktivt kulturellt ankare.** Dess samling för 2026 inkluderar Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine och Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot för tillbaka bolagets ursprungliga språk till utgivningskulturen.** Presto Music listar *Smokin' Aces* av Bangs & Talbot som en Acid Jazz-utgivning från 23 januari 2026 och återförenar acid jazz-pionjären Chris Bangs och keyboardisten Mick Talbot med groove, funk, soul och globala fusionssound ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+> - **Bangs & Talbot för tillbaka bolagets ursprungliga språk till utgivningskulturen.** Presto Music listar *Smokin' Aces* av Bangs & Talbot som en Acid Jazz-utgivning från 23 januari 2026 och återförenar acid jazz-pionjären Chris Bangs och keyboardisten Mick Talbot med groove, funk, soul och globala fusionssound ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 > - **The Brand New Heavies och Galliano är tillbaka inför brittisk publik.** The Glasshouse listar The Brand New Heavies med special guests Galliano på Sage One den 18 mars 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")).
 > - **The James Taylor Quartet förblir livescenens Hammondorgel-referenspunkt.** Songkick listar JTQ på Ronnie Scott's den 30 maj 2026 och beskriver bandet som centralt för funky acid jazz och återkomsten av Hammondorgeln B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's")).
 > - **Festivalprogrammeringen håller jazzfunk och soul i det offentliga rummet.** Mostly Jazz Funk & Soul Festival löper 10–12 juli 2026 i Moseley Park med artister som Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls och Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -131,7 +131,7 @@ Bolagets roll är inte enbart arkivmässig. Det skapar kontinuitet mellan den f�
 
 ### 2. Bangs & Talbot argumenterar för studion
 
-Presto Music lyfter fram *Smokin' Aces* av Bangs & Talbot som en Acid Jazz-utgivning den 23 januari 2026 och beskriver det som en återförening av Chris Bangs och Mick Talbot med groove, funk, soul och fusionsfärger från Europa, Afrika, Asien och Amerika ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Presto Music lyfter fram *Smokin' Aces* av Bangs & Talbot som en Acid Jazz-utgivning den 23 januari 2026 och beskriver det som en återförening av Chris Bangs och Mick Talbot med groove, funk, soul och fusionsfärger från Europa, Afrika, Asien och Amerika ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 Det spelar roll eftersom acid jazz-förnyelsen behöver nya studioapster, inte bara jubileumsturnéer. En utgivning som *Smokin' Aces* berättar för publiken att soundet fortfarande kan komponeras, arrangeras, spelas in och kureras nu.
 
@@ -163,7 +163,7 @@ JTQ:s Hammondorgelspråk förblir ett av de mest omedelbart igenkännbara acid j
 
 ### Bangs & Talbot
 
-Chris Bangs och Mick Talbot bär djup musikalisk härstamning. *Smokin' Aces* är viktig eftersom den inramar acid jazz som ett kompositionellt och produktionsmässigt språk som fortfarande förmår ta upp internationella influenser ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Chris Bangs och Mick Talbot bär djup musikalisk härstamning. *Smokin' Aces* är viktig eftersom den inramar acid jazz som ett kompositionellt och produktionsmässigt språk som fortfarande förmår ta upp internationella influenser ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 ### Mama Terra och den yngre skivbolagssfären
 
@@ -224,7 +224,7 @@ Kopplingen är groove, inte strikt genreklassificering. Festivaler som Mostly Ja
 ## Referenser
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

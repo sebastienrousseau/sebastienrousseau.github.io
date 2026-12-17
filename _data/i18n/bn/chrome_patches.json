@@ -1,21 +1,21 @@
 {
-  "_comment": "বাংলা (bn) inline chrome patches — DRAFT pending native review.",
+  "_comment": "বাংলা (bn) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"নিউজলেটার সাবস্ক্রিপশন\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — পেমেন্ট, এআই এবং পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি বিষয়ক গবেষণা নোট। কোনও স্প্যাম নয়।"
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: পেমেন্ট, এআই এবং পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি বিষয়ক গবেষণা নোট। কোনও স্প্যাম নয়।"
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"apni@bank.bd\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"নিউজলেটার সাবস্ক্রিপশন — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"নিউজলেটার সাবস্ক্রিপশন · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau হোম\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/bn/amader-shomporke/index.html\">About</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/bn/gobeshona/index.html\">হোয়াইটপেপার ও রিপোর্ট</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/bn/case-studies/index.html\">বাস্তব কেস স্টাডি</a></li>"
     ],
     [

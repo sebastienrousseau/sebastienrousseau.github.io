@@ -1,5 +1,5 @@
 {
-  "_comment": "Topic-cluster titles + ledes for the Polish edition. DRAFT — pending native-speaker review. Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
+  "_comment": "Topic-cluster titles + ledes for the Polish edition. DRAFT: pending native-speaker review. Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
   "post-quantum-cryptography": {
     "title": "Kryptografia postkwantowa",
     "lede": "Kryptografia oparta na kratach, standardy NIST PQC, płatności odporne na kwanty oraz zagrożenie typu „zbieraj teraz, odszyfruj później”. Notatki badawcze, biblioteki open source i playbooki migracyjne dla zespołów bezpieczeństwa w usługach finansowych."
@@ -10,11 +10,11 @@
   },
   "applied-ai-banking": {
     "title": "Stosowana AI w bankowości",
-    "lede": "Generatywna AI, multimodalne LLM-y, modele językowe i głosowe — oraz to, jak przekształcają operacje bankowe, obsługę klienta i inżynierię produktu w instytucjach Tier-1."
+    "lede": "Generatywna AI, multimodalne LLM-y, modele językowe i głosowe: oraz to, jak przekształcają operacje bankowe, obsługę klienta i inżynierię produktu w instytucjach Tier-1."
   },
   "rust-open-source": {
-    "title": "Rust i open source",
-    "lede": "Biblioteki Rust open source, które rozwijam: logowanie, generowanie kodu, data i czas, prymitywy kryptograficzne, KEM oparty na Kyberze oraz generator stron statycznych w Rust."
+    "title": "Otwarte oprogramowanie i narzędzia programistów",
+    "lede": "Artykuły i analizy: Otwarte oprogramowanie i narzędzia programistów."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain i aktywa cyfrowe",
@@ -72,15 +72,39 @@
     {
       "name": "Open source i rzemiosło",
       "lede": "Biblioteki Rust, prymitywy blockchain oraz stojąca za nimi dyscyplina inżynierska open source."
+    },
+    {
+      "name": "Nauka i kultura",
+      "lede": "Artykuły i analizy: Nauka i kultura."
     }
   ],
-  "_hub_lede": "Cztery filary, czternaście klastrów tematycznych, każdy datowany artykuł. Wybierz wątek i prześledź go w archiwum.",
+  "_hub_lede": "Wybierz wątek i prześledź go w archiwum.",
   "_banner_word": "baner tematu",
   "_kpi": [
     "Filary",
     "Klastry tematyczne",
-    "Zindeksowane artykuły"
+    "Artykuły w tematach"
   ],
   "_article_count": "Artykuły: {n}",
-  "_pillar_kicker": "FILAR"
+  "_pillar_kicker": "FILAR",
+  "open-finance-digital-identity": {
+    "title": "Otwarte finanse i tożsamość cyfrowa",
+    "lede": "Artykuły i analizy: Otwarte finanse i tożsamość cyfrowa."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cyberbezpieczeństwo i bezpieczna inżynieria",
+    "lede": "Artykuły i analizy: Cyberbezpieczeństwo i bezpieczna inżynieria."
+  },
+  "quantum-computing-science": {
+    "title": "Obliczenia kwantowe i nauka",
+    "lede": "Artykuły i analizy: Obliczenia kwantowe i nauka."
+  },
+  "physical-ai-robotics": {
+    "title": "Fizyczna AI i robotyka",
+    "lede": "Artykuły i analizy: Fizyczna AI i robotyka."
+  },
+  "culture-society": {
+    "title": "Kultura i społeczeństwo",
+    "lede": "Artykuły i analizy: Kultura i społeczeństwo."
+  }
 }

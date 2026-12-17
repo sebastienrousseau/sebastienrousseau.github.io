@@ -48,10 +48,9 @@ class TestLanguagesTable:
             assert lg is not None, f"{code} missing"
             assert lg.rtl is True, f"{code} should carry rtl=True"
 
-    def test_issue_360_locales_active(self) -> None:
-        # issue #360 (28 → 35): each locale flipped active=True once its
-        # 92-article corpus + _data/i18n/<code>/ glossary shipped
-        # (hu in #367, the remaining six in the final tranche). fa is RTL.
+    def test_issue_360_locales_keep_their_tags_while_retired(self) -> None:
+        # issue #360 (28 -> 35) added these; the 17 December 2026 amendment
+        # of ADR-0015 retired them. Their tags stay for a later restore.
         expected = {
             "fa": ("fa-IR", "fa_IR", True),
             "mr": ("mr-IN", "mr_IN", False),
@@ -62,19 +61,21 @@ class TestLanguagesTable:
             "hu": ("hu-HU", "hu_HU", False),
         }
         by_code = {lg.code: lg for lg in lr.LANGUAGES}
-        active_codes = {lg.code for lg in lr.active()}
         for code, (bcp47, og_locale, rtl) in expected.items():
-            lg = by_code.get(code)
-            assert lg is not None, f"{code} missing from LANGUAGES"
-            assert lg.active is True, f"{code} should be active=True post-backfill"
-            assert lg.bcp47 == bcp47
-            assert lg.og_locale == og_locale
-            assert lg.rtl is rtl
-            assert code in active_codes
+            lg = by_code[code]
+            assert (lg.bcp47, lg.og_locale, lg.rtl) == (bcp47, og_locale, rtl)
+            assert lg.retired is True and lg.active is False
 
-    def test_active_count_is_35(self) -> None:
-        # 35 live locales: EN + 34 translations (issue #360 complete).
-        assert len(lr.active()) == 35
+    def test_five_languages_are_active(self) -> None:
+        # ADR-0015, amendment of 17 December 2026: English plus four.
+        assert [lg.code for lg in lr.active()] == ["en", "fr", "de", "es", "ja"]
+
+    def test_the_other_thirty_are_retired_not_planned(self) -> None:
+        retired = {lg.code for lg in lr.retired()}
+        assert len(retired) == 30
+        assert retired.isdisjoint(lg.code for lg in lr.active())
+        assert retired | {lg.code for lg in lr.active()} == {lg.code for lg in lr.LANGUAGES}
+        assert lr.planned() == ()
 
     def test_codes_are_unique(self) -> None:
         codes = [lg.code for lg in lr.LANGUAGES]
@@ -142,7 +143,7 @@ class TestSlugResolution:
 
 
 class TestParityShapes:
-    """These complement the CI gates — every parity gate's reference is EN."""
+    """These complement the CI gates: every parity gate's reference is EN."""
 
     @pytest.mark.parametrize(
         "loader,active_only",

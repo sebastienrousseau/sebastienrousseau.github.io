@@ -37,13 +37,13 @@ Um uw cryptovaluta tot Leben tot erwecken, moeten Sie Smart Contracts programmie
 
 Einige centrale Eigenschaften, de Smart Contracts ideal voor cryptovaluta's machen, zijn:
 
-- **Selbstausführend** — ze laufen zonder Beteiligung Dritter automatisch ab, sobald ze uitgeontketent worden.
-- **Unveränderlichkeit** — einmal bereitgestelt, kan de Code niet meer geändert worden. Dies sorgt voor beveiliging.
-- **Autonomie** — es is keine centrale instantie nötig, um Smart Contracts tot verwouden.
-- **Transparenz** — iedere kan de Logik een Smart Contracts einsehen.
-- **Automatisierung** — actieen zoals Mittelübertragungen lassen sich over de Vertragscode automatisieren.
-- **beveiliging** — Mittel in een Contract zijn gesichert, bis de Freigabebedingungen erfüllt zijn.
-- **efficiëntie** — Smart Contracts schouden Intermediäre uit en machen procese sneler en günstiger.
+- **Selbstausführend**: ze laufen zonder Beteiligung Dritter automatisch ab, sobald ze uitgeontketent worden.
+- **Unveränderlichkeit**: einmal bereitgestelt, kan de Code niet meer geändert worden. Dies sorgt voor beveiliging.
+- **Autonomie**: es is keine centrale instantie nötig, um Smart Contracts tot verwouden.
+- **Transparenz**: iedere kan de Logik een Smart Contracts einsehen.
+- **Automatisierung**: actieen zoals Mittelübertragungen lassen sich over de Vertragscode automatisieren.
+- **beveiliging**: Mittel in een Contract zijn gesichert, bis de Freigabebedingungen erfüllt zijn.
+- **efficiëntie**: Smart Contracts schouden Intermediäre uit en machen procese sneler en günstiger.
 
 voorbeeldcode voor een Contract in Solidity.
 
@@ -89,7 +89,7 @@ gevolgen Sie deze stapen, um loszuleggen:
 
 #### Go-Ethereum (Geth) herunterladen
 
-beginen Sie met de Download van [Go-Ethereum][00], ook als Geth bekannt — een in Go geschriebenen Ethereum-Client. Geth is de Command-Line-Interface-(CLI-)Ethereum-Client, de op Windows-, Mac- en Linux-platformen läuft. Es handelt sich um een vielseitiges tool, met de Sie minen, Smart Contracts pasellen en met ihnen in Ethereum-netwerk interagieren kunnen. U kunnen Geth hier herunterladen.
+beginen Sie met de Download van [Go-Ethereum][00], ook als Geth bekannt: een in Go geschriebenen Ethereum-Client. Geth is de Command-Line-Interface-(CLI-)Ethereum-Client, de op Windows-, Mac- en Linux-platformen läuft. Es handelt sich um een vielseitiges tool, met de Sie minen, Smart Contracts pasellen en met ihnen in Ethereum-netwerk interagieren kunnen. U kunnen Geth hier herunterladen.
 
 #### Ethereum installieren
 
@@ -127,7 +127,7 @@ U erwerben wertvolle Fähigkeiten, um uw Karriere in de Blockchain-Programmierun
 
 ## Fazit
 
-Im domein de blockchaintechnologie wordt Vpasändnis am besten door praktische Umsetzung erreicht. Een cryptovaluta op de Ethereum-platform tot bouwen, biedt een einzigartige Geleggenheit, uit paser Hand Erfahrung met de mogelijkheiden en Grenzen de Technologie tot sammeln. Deze Leitfaden gibt u het kennis en de Fähigkeiten aan de Hand, um deze spannende Reise tot beginnen — en fördert innovatie en Entdeckergeist in de sich stetig weiterontwikkelenden wereld de Blockchain- en cryptovalutasentwicklung.
+Im domein de blockchaintechnologie wordt Vpasändnis am besten door praktische Umsetzung erreicht. Een cryptovaluta op de Ethereum-platform tot bouwen, biedt een einzigartige Geleggenheit, uit paser Hand Erfahrung met de mogelijkheiden en Grenzen de Technologie tot sammeln. Deze Leitfaden gibt u het kennis en de Fähigkeiten aan de Hand, um deze spannende Reise tot beginnen: en fördert innovatie en Entdeckergeist in de sich stetig weiterontwikkelenden wereld de Blockchain- en cryptovalutasentwicklung.
 
 [00]: https://geth.ethereum.org/downloads/
 [01]: https://geth.ethereum.org/docs/getting-started/installing-geth

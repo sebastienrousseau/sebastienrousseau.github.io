@@ -80,19 +80,19 @@ site_last_updated: "2023-11-05"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "AI àgbékalẹ̀ gba ọ̀nà láti ìwádìí sí ìgbéṣẹ̀ gidi ní 2023. GPT-4, Claude 2, Llama 2, àti Mistral fi hàn pé àwọn ọ̀nà ẹ̀kọ́ èdè ńlá lè ṣàmúlò àtúnyẹ̀wò ìwé òfin, ìpilẹ̀ṣẹ̀ kóòdù, àti ìfọ̀rọ̀wérọ̀ oníbàárà ní ìpele tó jọ ti ènìyàn — tí ó fa àwọn ìbéèrè ìṣàkóso lẹ́sẹ̀kẹsẹ̀ nípa hallucination, jíjáde àlàyé, àti ìbámu àwọn òfin nínú àwọn iṣẹ́ owó."
+excerpt: "AI àgbékalẹ̀ gba ọ̀nà láti ìwádìí sí ìgbéṣẹ̀ gidi ní 2023. GPT-4, Claude 2, Llama 2, àti Mistral fi hàn pé àwọn ọ̀nà ẹ̀kọ́ èdè ńlá lè ṣàmúlò àtúnyẹ̀wò ìwé òfin, ìpilẹ̀ṣẹ̀ kóòdù, àti ìfọ̀rọ̀wérọ̀ oníbàárà ní ìpele tó jọ ti ènìyàn: tí ó fa àwọn ìbéèrè ìṣàkóso lẹ́sẹ̀kẹsẹ̀ nípa hallucination, jíjáde àlàyé, àti ìbámu àwọn òfin nínú àwọn iṣẹ́ owó."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Generative AI yipada lati iwadi si iṣelọpọ ni ọdun 2023. Ẹya transformer — paapaa ẹrọ self-attention — ni ohun ti o fun awọn awoṣe ede nla agbara lati mu ẹsun gigun ninu awọn iwe aṣẹ. GPT-4, Claude 2, Llama 2, ati Mistral ṣalaye ala-ilẹ benchmark ti ọdun 2023. Awọn iṣẹ owo ri awọn imọran ile-iṣẹ akọkọ ni ẹda koodu, idinku aṣẹ ilana, ati ifikọti KYC, ṣugbọn lilo iṣelọpọ nilo dojukọ ewu hallucination, ijọba data, ati awọn ireti ilana ti awọn aṣofin ti n wo ni itara.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Generative AI yipada lati iwadi si iṣelọpọ ni ọdun 2023. Ẹya transformer, paapaa ẹrọ self-attention, ni ohun ti o fun awọn awoṣe ede nla agbara lati mu ẹsun gigun ninu awọn iwe aṣẹ. GPT-4, Claude 2, Llama 2, ati Mistral ṣalaye ala-ilẹ benchmark ti ọdun 2023. Awọn iṣẹ owo ri awọn imọran ile-iṣẹ akọkọ ni ẹda koodu, idinku aṣẹ ilana, ati ifikọti KYC, ṣugbọn lilo iṣelọpọ nilo dojukọ ewu hallucination, ijọba data, ati awọn ireti ilana ti awọn aṣofin ti n wo ni itara.</p>
 <p class="post-lead-heading"><strong>Awọn ẹkọ pataki</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Transformer ni ipilẹ.</strong> Gbogbo LLM pataki ni ọdun 2023 ni a kọ lori ẹya transformer ti o da lori attention ti a ṣafihan ni "Attention Is All You Need" (2017). Ẹrọ self-attention ngbanilaaye awoṣe lati iwọn pataki ti gbogbo token si gbogbo token miiran ninu window ẹsun — ṣiṣe ipilẹṣẹ fọọmu pipẹ ti o ni ibamu kọja ẹgbẹẹgbẹrun awọn token.</li>
-  <li><strong>Iwọn ṣe iyipada didara.</strong> GPT-4 (Oṣù Kẹta 2023) gba awọn ami ti o dọgba si percentile 90th ninu idanwo Bar AMẸRIKA ati percentile 99th ninu apakan GRE verbal — ṣafihan pe iwọn awoṣe ṣe awọn agbara ti a ko le sọtọ lati awọn asaaju kekere.</li>
-  <li><strong>Awọn awoṣe open-weight yipada idogba iraye si.</strong> Llama 2 (Meta, Oṣù Keje 2023) ati Mistral 7B (Oṣù Kẹsan 2023) fihan pe awọn awoṣe ti o dije pẹlu awọn ọna ṣiṣe kilasi GPT-3 ti iṣaaju le ṣiṣẹ lori ohun elo ti o wọpọ tabi amayederun ikọkọ — ti yọ igbẹkẹle awọsanma bi idena fun awọn ile-iṣẹ ti o ṣakoso pẹlu awọn ibeere ibugbe data ti o muna.</li>
-  <li><strong>Awọn ọran lilo ninu awọn iṣẹ owo jẹ gidi ṣugbọn awọn ewu kii ṣe kekere.</strong> Ni ipari ọdun 2023, awọn banki pataki n ṣe awọn awakọ inu fun atunyẹwo adehun, idinku iyipada ilana, ati iṣelọpọ olupilẹṣẹ. Awọn ewu iṣelọpọ ti a ko yanju — hallucination, prompt injection, awọn itọpa ayẹwo, ati ipilẹṣẹ awoṣe — wa ni awọn idena akọkọ si imọran jakejado.</li>
+  <li><strong>Transformer ni ipilẹ.</strong> Gbogbo LLM pataki ni ọdun 2023 ni a kọ lori ẹya transformer ti o da lori attention ti a ṣafihan ni "Attention Is All You Need" (2017). Ẹrọ self-attention ngbanilaaye awoṣe lati iwọn pataki ti gbogbo token si gbogbo token miiran ninu window ẹsun: ṣiṣe ipilẹṣẹ fọọmu pipẹ ti o ni ibamu kọja ẹgbẹẹgbẹrun awọn token.</li>
+  <li><strong>Iwọn ṣe iyipada didara.</strong> GPT-4 (Oṣù Kẹta 2023) gba awọn ami ti o dọgba si percentile 90th ninu idanwo Bar AMẸRIKA ati percentile 99th ninu apakan GRE verbal: ṣafihan pe iwọn awoṣe ṣe awọn agbara ti a ko le sọtọ lati awọn asaaju kekere.</li>
+  <li><strong>Awọn awoṣe open-weight yipada idogba iraye si.</strong> Llama 2 (Meta, Oṣù Keje 2023) ati Mistral 7B (Oṣù Kẹsan 2023) fihan pe awọn awoṣe ti o dije pẹlu awọn ọna ṣiṣe kilasi GPT-3 ti iṣaaju le ṣiṣẹ lori ohun elo ti o wọpọ tabi amayederun ikọkọ: ti yọ igbẹkẹle awọsanma bi idena fun awọn ile-iṣẹ ti o ṣakoso pẹlu awọn ibeere ibugbe data ti o muna.</li>
+  <li><strong>Awọn ọran lilo ninu awọn iṣẹ owo jẹ gidi ṣugbọn awọn ewu kii ṣe kekere.</strong> Ni ipari ọdun 2023, awọn banki pataki n ṣe awọn awakọ inu fun atunyẹwo adehun, idinku iyipada ilana, ati iṣelọpọ olupilẹṣẹ. Awọn ewu iṣelọpọ ti a ko yanju (hallucination, prompt injection, awọn itọpa ayẹwo, ati ipilẹṣẹ awoṣe) wa ni awọn idena akọkọ si imọran jakejado.</li>
 </ul>
 <p class="post-lead-related"><strong>Kika siwaju:</strong> <a href="https://sebastienrousseau.com/2024-01-01-ai-trends-2024-insights-and-predictions-for-the-future">Awọn Aṣa AI 2024: Awọn Imọran ati Awọn Asọtẹlẹ</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering">Imọ-ẹrọ Prompt AI 2024: Awọn Ilana Ti Ṣiṣẹ</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation">Ofin AI EU: Ṣiṣṣọtọ Ilana AI Ti Ẹdajẹ Ni Agbaye</a>.</p>
 </aside>
@@ -104,25 +104,25 @@ last_reviewed: "2026-05-24"
 >
 > - **Ẹya ti o yi ohun gbogbo pada.** Iwe transformer ti ọdun 2017 ṣafihan self-attention: ẹrọ kan ti o ṣe iṣiro awọn iwuwo pataki laarin gbogbo tọkọtaya ti awọn token ninu titẹ sii, rọpo sisẹ lẹsẹsẹ ti RNNs pẹlu awọn iṣẹ matrix ti a le jẹ ẹgbẹ. Gbogbo awoṣe ede pataki ni ọdun 2023 jẹ iyatọ transformer ([Vaswani et al., 2017](https://arxiv.org/abs/1706.03762 "Attention Is All You Need")).
 > - **GPT-4 gẹgẹ bi benchmark ti ọdun 2023.** Ti tu silẹ ni Oṣù Kẹta 2023, GPT-4 gba percentile 90th ninu idanwo Bar AMẸRIKA, 99th ninu GRE Verbal, ati ṣafihan ero inu igbese pupọ kọja awọn iwe aṣẹ gigun. O ṣeto benchmark agbara ti awọn awoṣe atẹle ní ero lati pade tabi ju kọja ([OpenAI, 2023](https://arxiv.org/abs/2303.08774 "GPT-4 Technical Report")).
-> - **Awọn awoṣe open-weight ṣe ijọba tiwantiwa iraye si.** Llama 2 ti Meta (Oṣù Keje 2023) ati Mistral 7B ti Mistral AI (Oṣù Kẹsan 2023) fihan pe awọn awoṣe ti o dije pẹlu agbara kilasi GPT-3.5 le ṣiṣẹ lori amayederun ikọkọ — ti o ni ipa awọn ibeere ibugbe data ti awọn ile-iṣẹ ti o ṣakoso.
+> - **Awọn awoṣe open-weight ṣe ijọba tiwantiwa iraye si.** Llama 2 ti Meta (Oṣù Keje 2023) ati Mistral 7B ti Mistral AI (Oṣù Kẹsan 2023) fihan pe awọn awoṣe ti o dije pẹlu agbara kilasi GPT-3.5 le ṣiṣẹ lori amayederun ikọkọ: ti o ni ipa awọn ibeere ibugbe data ti awọn ile-iṣẹ ti o ṣakoso.
 > - **Awọn awakọ iṣẹ owo ni ọdun 2023.** Awọn imọran gbooro ni ipari ọdun 2023 pẹlu atunyẹwo adehun ofin (iwadi DocLLM JPMorgan), ibojuwo iyipada ilana, ati awọn irinṣẹ iṣelọpọ olupilẹṣẹ. Goldman Sachs royin lilo inu ti awọn oluranlọwọ koodu AI kọja awọn olupilẹṣẹ 10,000.
-> - **Hallucination jẹ idena iṣelọpọ.** Awọn LLM ṣe awọn abajade ti ko tọ ti o dun ni igbẹkẹle ni awọn oṣuwọn ti o yatọ nipasẹ iru iṣẹ ati awoṣe. Ninu awọn ọran lilo ti o ṣakoso — awọn ipinnu kirẹditi, awọn ero inu ibamu, awọn ifihan si alabara — hallucination kii ṣe abawọn ohun ọṣọ; o jẹ ewu ilana ati ojuṣe ti o nilo awọn idinku ẹya bii retrieval-augmented generation (RAG).
+> - **Hallucination jẹ idena iṣelọpọ.** Awọn LLM ṣe awọn abajade ti ko tọ ti o dun ni igbẹkẹle ni awọn oṣuwọn ti o yatọ nipasẹ iru iṣẹ ati awoṣe. Ninu awọn ọran lilo ti o ṣakoso (awọn ipinnu kirẹditi, awọn ero inu ibamu, awọn ifihan si alabara) hallucination kii ṣe abawọn ohun ọṣọ; o jẹ ewu ilana ati ojuṣe ti o nilo awọn idinku ẹya bii retrieval-augmented generation (RAG).
 
 ---
 
 ## Bii Ẹya Transformer Ṣe Ṣiṣẹ
 
-Gbogbo awoṣe ede pataki ti a fi ranṣẹ ni ọdun 2023 — GPT-4, Claude 2, Llama 2, Mistral, Falcon — ni a kọ lori ẹya transformer ti a ṣafihan ninu iwe ti ọdun 2017 "Attention Is All You Need." Oye ti ẹrọ akọkọ ṣalaye idi ti awọn awoṣe wọnyi ṣe ṣiṣẹ ati ibi ti wọn kuna.
+Gbogbo awoṣe ede pataki ti a fi ranṣẹ ni ọdun 2023 (GPT-4, Claude 2, Llama 2, Mistral, Falcon) ni a kọ lori ẹya transformer ti a ṣafihan ninu iwe ti ọdun 2017 "Attention Is All You Need." Oye ti ẹrọ akọkọ ṣalaye idi ti awọn awoṣe wọnyi ṣe ṣiṣẹ ati ibi ti wọn kuna.
 
 **Awọn token ati awọn embedding.** Awoṣe bẹrẹ nipa pipin ọrọ titẹ sii sinu awọn token ọrọ-abẹ (ni gbogbogbo nipa lilo byte-pair encoding). Token kọọkan ni a ṣe afiwe si vector iwọn giga (embedding) ti o ṣe koodu awọn ibatan itumo rẹ pẹlu awọn token miiran, ti a kọ lakoko pre-training.
 
-**Self-attention.** Fun token kọọkan, awoṣe ṣe iṣiro awọn vector mẹta: Query (kini token yii n wa), Key (kini token yii nfunni), ati Value (kini token yii n ṣe ipa). Awọn ami attention ni a ṣe iṣiro nipa ṣiṣe ọja dot ti Query kọọkan si gbogbo Keys, ṣiṣe softmax lati ṣe awọn iwuwo, ati yiyi awọn Value ti a wọn pẹlu awọn ami wọnyẹn. Eyi tumọ si pe token kọọkan fiyesi si gbogbo token miiran ninu window ẹsun ni akoko kanna — ẹrọ ti o fun awọn transformer agbara wọn lati mu awọn igbẹkẹle gigun.
+**Self-attention.** Fun token kọọkan, awoṣe ṣe iṣiro awọn vector mẹta: Query (kini token yii n wa), Key (kini token yii nfunni), ati Value (kini token yii n ṣe ipa). Awọn ami attention ni a ṣe iṣiro nipa ṣiṣe ọja dot ti Query kọọkan si gbogbo Keys, ṣiṣe softmax lati ṣe awọn iwuwo, ati yiyi awọn Value ti a wọn pẹlu awọn ami wọnyẹn. Eyi tumọ si pe token kọọkan fiyesi si gbogbo token miiran ninu window ẹsun ni akoko kanna: ẹrọ ti o fun awọn transformer agbara wọn lati mu awọn igbẹkẹle gigun.
 
 **Multi-head attention.** Awọn ori attention pupọ n ṣiṣẹ ni afiwera, olukuluku n kọ awọn iru ibatan ti o yatọ (atọwọdọwọ, itumo, ipo). Awọn abajade wọn ni a sopọ ati ṣe asọtẹlẹ laini.
 
 **Awọn Layer feed-forward.** Lẹhin attention, ipo kọọkan kọja nipasẹ awọn iyipada laini meji pẹlu imudara ti kii ṣe laini. Layer yii n ṣe iṣiro fun token kọọkan ni ominira, ti o mu awọn iyipada ẹya agbegbe.
 
-**Iwọn.** GPT-4 ni ifoju ni ju trillion kan lọ awọn paramita (ti OpenAI ko tii jẹrisi). Llama 2 70B nlo 70 bilionu. Mistral 7B nlo 7 bilionu, pẹlu grouped-query attention ati sliding window attention fun ṣiṣe daradara. Awọn awoṣe nla ni gbogbogbo ṣe afihan ero inu zero-shot ati few-shot ti o dara julọ — awọn agbara ti n jade ti o jẹ ki wọn ṣe anfani fun awọn iṣẹ ti a ko kọ wọn ni gbangba fun.
+**Iwọn.** GPT-4 ni ifoju ni ju trillion kan lọ awọn paramita (ti OpenAI ko tii jẹrisi). Llama 2 70B nlo 70 bilionu. Mistral 7B nlo 7 bilionu, pẹlu grouped-query attention ati sliding window attention fun ṣiṣe daradara. Awọn awoṣe nla ni gbogbogbo ṣe afihan ero inu zero-shot ati few-shot ti o dara julọ: awọn agbara ti n jade ti o jẹ ki wọn ṣe anfani fun awọn iṣẹ ti a ko kọ wọn ni gbangba fun.
 
 ## Ala-Ilẹ Awoṣe ti ọdun 2023
 
@@ -148,7 +148,7 @@ Ni ipari ọdun 2023, awọn ile-iṣẹ owo ti yipada lati idanwo inu si awọn
 
 **Imudara iṣẹ alabara.** Awọn banki fi ranṣẹ awọn oluranlọwọ ti LLM ṣe agbara fun awọn ibeere alabara ila-akọkọ, pẹlu igoke eniyan fun imọran ti o ṣakoso. Awọn ihamọ pataki: awoṣe ko le fun imọran ti o ṣakoso, ko gbọdọ hallucinate awọn ofin ọja, ati pe o gbọdọ jẹ ayẹwọ.
 
-**Ẹda itan KYC ati AML.** Ṣidinku awọn ilana iṣowo eka ati awọn profaili alabara fun atunyẹwo onínọmbà — rọpo ohun ti ti jẹ iṣẹ kikọ ọwọ — jade bi ọran lilo ti a le gbẹkẹle pẹlu ewu hallucination kekere nitori awoṣe ṣidinku data ti a pese dipo ṣe awọn ẹtọ tuntun.
+**Ẹda itan KYC ati AML.** Ṣidinku awọn ilana iṣowo eka ati awọn profaili alabara fun atunyẹwo onínọmbà, rọpo ohun ti ti jẹ iṣẹ kikọ ọwọ, jade bi ọran lilo ti a le gbẹkẹle pẹlu ewu hallucination kekere nitori awoṣe ṣidinku data ti a pese dipo ṣe awọn ẹtọ tuntun.
 
 ## Awọn Ewu Ti Iṣelọpọ Ṣafihan
 
@@ -158,15 +158,15 @@ Gbigbe lati afihan si iṣelọpọ ninu awọn iṣẹ owo ṣafihan eto awọn
 
 **Prompt injection.** Awọn titẹ sii ọtá ti a fi sinu awọn iwe aṣẹ tabi awọn ifiranṣẹ olumulo le tun tọ ihuwasi awoṣe. Ninu awọn iṣẹ owo, ibi ti awọn LLM n ṣe ilana awọn iwe aṣẹ ti a ko gbẹkẹle (awọn adehun, awọn imeeli, awọn ifisilẹ alabara), prompt injection jẹ ewu aabo iṣelọpọ, kii ṣe imọ-ọrọ.
 
-**Jiju data.** Awọn awoṣe fine-tuned tabi ti a fun pẹlu data ikọkọ le ṣe atunṣe data yẹn ninu abajade — ewu ohun elo fun PII, awọn ipo iṣowo, ati alaye alabara. Awọn iṣakoso ẹya (imọran ikọkọ, iṣakoso data-ninu-ẹsun, sisẹ abajade) ni a nilo, kii ṣe aṣayan.
+**Jiju data.** Awọn awoṣe fine-tuned tabi ti a fun pẹlu data ikọkọ le ṣe atunṣe data yẹn ninu abajade: ewu ohun elo fun PII, awọn ipo iṣowo, ati alaye alabara. Awọn iṣakoso ẹya (imọran ikọkọ, iṣakoso data-ninu-ẹsun, sisẹ abajade) ni a nilo, kii ṣe aṣayan.
 
 **Ipilẹṣẹ awoṣe ati iyẹwọ.** Awọn aṣofin nireti awọn ile-iṣẹ owo lati ṣe alaye awọn ipinnu adaṣe. LLM kan ti o ṣe igbelewọn kirẹditi laisi itọpa ero inu ti a le ṣe ayẹwo kuna awọn ibeere ṣiṣe alaye ti GDPR Abala 22, awọn ipese AI eewu-giga ti EU AI Act, ati itọnisọna eewu awoṣe FCA ti isiyi.
 
-**Imọ ti ogbo.** Awọn LLM ni awọn ọjọ ipalẹmọ ikẹkọ. Awoṣe ti a kọ lori data titi di ibẹrẹ ọdun 2023 ko mọ nipa awọn iyipada ilana, awọn ipinnu oṣuwọn, tabi awọn iṣẹlẹ ọja lẹhin ọjọ yẹn — ihamọ pataki fun lilo akoko gidi tabi awọn ọran lilo asọye ọja laisi RAG tabi gbigba akoko gidi.
+**Imọ ti ogbo.** Awọn LLM ni awọn ọjọ ipalẹmọ ikẹkọ. Awoṣe ti a kọ lori data titi di ibẹrẹ ọdun 2023 ko mọ nipa awọn iyipada ilana, awọn ipinnu oṣuwọn, tabi awọn iṣẹlẹ ọja lẹhin ọjọ yẹn: ihamọ pataki fun lilo akoko gidi tabi awọn ọran lilo asọye ọja laisi RAG tabi gbigba akoko gidi.
 
 ## Awọn Ibeere Ijọba Ṣaaju Imọran
 
-Awọn akosemose iṣẹ owo ti n ṣiṣẹ ni ọdun 2023 ko duro de idaniloju ilana ṣaaju imọran — ṣugbọn awọn ile-iṣẹ olori gba awọn ilana iṣakoso eewu awoṣe (MRM) ti a ṣatunṣe lati itọnisọna SR 11-7 ati SS3/18:
+Awọn akosemose iṣẹ owo ti n ṣiṣẹ ni ọdun 2023 ko duro de idaniloju ilana ṣaaju imọran: ṣugbọn awọn ile-iṣẹ olori gba awọn ilana iṣakoso eewu awoṣe (MRM) ti a ṣatunṣe lati itọnisọna SR 11-7 ati SS3/18:
 
 **Ipo awoṣe ati iwe aṣẹ.** Awọn LLM ti a fi ranṣẹ fun awọn iṣẹ iṣowo nilo iwe aṣẹ ti ipilẹṣẹ data ikẹkọ, ilana fine-tuning, awọn ipo ikuna ti a mọ, ati iṣẹ lori awọn eto ijẹrisi pato ibugbe.
 
@@ -180,7 +180,7 @@ Awọn akosemose iṣẹ owo ti n ṣiṣẹ ni ọdun 2023 ko duro de idaniloju
 
 **Kini iyatọ laarin awoṣe ede nla ati awoṣe ipilẹ?**
 
-Awoṣe ede nla (LLM) jẹ awoṣe ti a kọ lori data ọrọ ni iwọn lati sọtẹlẹ ati ṣe ede. Awoṣe ipilẹ jẹ ọrọ ti o gbooro julọ fun eyikeyi awoṣe ti a ti kọ tẹlẹ nla ti o le ṣatunṣe (fine-tuned tabi ti a fun) fun ọpọlọpọ awọn iṣẹ downstream — pẹlu awọn LLM ṣugbọn tun awọn awoṣe iran, awọn awoṣe koodu, ati awọn awoṣe ọpọ-ọna. GPT-4 jẹ LLM mejeeji ati awoṣe ipilẹ. DALL-E 3 jẹ awoṣe ipilẹ ṣugbọn kii ṣe LLM. Ni iṣe, awọn ọrọ naa ni a maa n lo ni paarọ nigbati o n tọka si awọn ọna ṣiṣe ẹda ọrọ.
+Awoṣe ede nla (LLM) jẹ awoṣe ti a kọ lori data ọrọ ni iwọn lati sọtẹlẹ ati ṣe ede. Awoṣe ipilẹ jẹ ọrọ ti o gbooro julọ fun eyikeyi awoṣe ti a ti kọ tẹlẹ nla ti o le ṣatunṣe (fine-tuned tabi ti a fun) fun ọpọlọpọ awọn iṣẹ downstream: pẹlu awọn LLM ṣugbọn tun awọn awoṣe iran, awọn awoṣe koodu, ati awọn awoṣe ọpọ-ọna. GPT-4 jẹ LLM mejeeji ati awoṣe ipilẹ. DALL-E 3 jẹ awoṣe ipilẹ ṣugbọn kii ṣe LLM. Ni iṣe, awọn ọrọ naa ni a maa n lo ni paarọ nigbati o n tọka si awọn ọna ṣiṣe ẹda ọrọ.
 
 **Kini retrieval-augmented generation ati idi ti o ṣe pataki fun awọn iṣẹ owo?**
 
@@ -188,11 +188,11 @@ RAG darapo awoṣe ede pẹlu eto gbigba: dipo gbẹkẹle nikan lori imọ para
 
 **Bawo ni awọn ile-iṣẹ owo ṣe yẹ ki o ṣe mu EU AI Act si awọn imọran generative AI ni ọdun 2023?**
 
-EU AI Act wa ni ilana ofin ni ọdun 2023 (Ile-igbimọ Ilu Yuroopu gbekalẹ ni Oṣù Kẹta 2024, wọ si agbara Oṣù Kẹjọ 2024). Sibẹsibẹ, awọn ile-iṣẹ ti o ni awọn iṣẹ EU tabi awọn alabara EU ti n ṣe iṣiro awọn paipu wọn tẹlẹ. Awọn ọna ṣiṣe AI eewu-giga ni ṣiṣe aami kirẹditi, awọn ipinnu iṣẹ, ati amayederun pataki nilo awọn igbelewọn ibamu, awọn ẹrọ abojuto eniyan, ati iwesilẹ ayẹwo. Awọn awoṣe General-purpose AI (GPAI) — eyiti o pẹlu awọn awoṣe ipilẹ bii GPT-4 — ni ipele tiwọn ti awọn ibeere ni ayika ìmọ ati eewu eto. Awọn ile-iṣẹ ti o bẹrẹ iṣẹ iwe aṣẹ ati ijọba ni ọdun 2023 wa ni ipo ti o dara julọ fun awọn ọjọ gbepọ imọran.
+EU AI Act wa ni ilana ofin ni ọdun 2023 (Ile-igbimọ Ilu Yuroopu gbekalẹ ni Oṣù Kẹta 2024, wọ si agbara Oṣù Kẹjọ 2024). Sibẹsibẹ, awọn ile-iṣẹ ti o ni awọn iṣẹ EU tabi awọn alabara EU ti n ṣe iṣiro awọn paipu wọn tẹlẹ. Awọn ọna ṣiṣe AI eewu-giga ni ṣiṣe aami kirẹditi, awọn ipinnu iṣẹ, ati amayederun pataki nilo awọn igbelewọn ibamu, awọn ẹrọ abojuto eniyan, ati iwesilẹ ayẹwo. Awọn awoṣe General-purpose AI (GPAI), eyiti o pẹlu awọn awoṣe ipilẹ bii GPT-4, ni ipele tiwọn ti awọn ibeere ni ayika ìmọ ati eewu eto. Awọn ile-iṣẹ ti o bẹrẹ iṣẹ iwe aṣẹ ati ijọba ni ọdun 2023 wa ni ipo ti o dara julọ fun awọn ọjọ gbepọ imọran.
 
 **Kini iyatọ iṣe laarin fine-tuning ati prompt engineering fun awọn imọran LLM ile-iṣẹ?**
 
-Fine-tuning ṣe atunṣe awọn iwuwo awoṣe nipa tẹsiwaju ikẹkọ lori data pato ibugbe — o kọ awoṣe imọ tuntun ati awọn ilana ihuwasi. O nilo data ikẹkọ ti a samisi, isuna iṣiro, ati itọju itẹsiwaju bi awọn awoṣe ipilẹ ti wa ni imudojuiwọn. Prompt engineering (pẹlu awọn apẹẹrẹ few-shot ati awọn prompt eto) ṣe apẹrẹ ihuwasi ni akoko inference laisi yiyipada awọn iwuwo — yiyara lati ṣe imọran ati imudojuiwọn, ṣugbọn ti diwọn nipasẹ ohun ti awoṣe ipilẹ mọ tẹlẹ. Fun ọpọlọpọ awọn imọran iṣẹ owo ọdun 2023, RAG pẹlu prompt engineering ni ibẹrẹ ibẹrẹ ti a fẹ; fine-tuning ni a fi pamọ fun awọn ọran ibi ti awoṣe nilo lati kọ ọrọ-aṣẹ tabi gba awọn ọna abajade to muna.
+Fine-tuning ṣe atunṣe awọn iwuwo awoṣe nipa tẹsiwaju ikẹkọ lori data pato ibugbe: o kọ awoṣe imọ tuntun ati awọn ilana ihuwasi. O nilo data ikẹkọ ti a samisi, isuna iṣiro, ati itọju itẹsiwaju bi awọn awoṣe ipilẹ ti wa ni imudojuiwọn. Prompt engineering (pẹlu awọn apẹẹrẹ few-shot ati awọn prompt eto) ṣe apẹrẹ ihuwasi ni akoko inference laisi yiyipada awọn iwuwo: yiyara lati ṣe imọran ati imudojuiwọn, ṣugbọn ti diwọn nipasẹ ohun ti awoṣe ipilẹ mọ tẹlẹ. Fun ọpọlọpọ awọn imọran iṣẹ owo ọdun 2023, RAG pẹlu prompt engineering ni ibẹrẹ ibẹrẹ ti a fẹ; fine-tuning ni a fi pamọ fun awọn ọran ibi ti awoṣe nilo lati kọ ọrọ-aṣẹ tabi gba awọn ọna abajade to muna.
 
 ## Awọn Itọkasi
 

@@ -169,4 +169,4 @@ LibMake menerima string apa pun untuk `--edition` dan `--rustversion`, lalu menu
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
 4. Keats, V. et al. *Tera - A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

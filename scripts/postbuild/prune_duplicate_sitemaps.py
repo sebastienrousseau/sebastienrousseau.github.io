@@ -6,7 +6,7 @@
 
 ssg writes a full copy of ``sitemap.xml`` and ``news-sitemap.xml`` into every
 output directory it renders. On this site that is ~3,670 sitemap copies and
-~3,704 news-sitemap copies — 17 MB of the deploy artifact — and each nested
+~3,704 news-sitemap copies, 17 MB of the deploy artifact, and each nested
 copy prefixes its URLs with the containing directory, producing malformed
 double-slash entries like::
 
@@ -21,13 +21,15 @@ older build rather than the file ``build_lang_feeds.py`` intends to write.
 so nothing downstream has to know they ever existed.
 
 Kept:
-  * ``public/sitemap.xml``                     — the one real sitemap
-  * ``public/news-sitemap.xml``                — the root news sitemap
-  * ``public/<lang>/news-sitemap.xml``         — per-locale, written by
-                                                 build_lang_feeds.py for every
-                                                 active non-English locale
+  * ``public/sitemap.xml``: the one real sitemap (made a sitemap index
+    later, by finalize_seo.py)
+  * ``public/news-sitemap.xml``: the root news sitemap
+  * ``public/<lang>/news-sitemap.xml``: per-locale, written by
+    build_lang_feeds.py for every active non-English locale
 
-Everything else matching those two names is deleted. Idempotent.
+Everything else matching those two names is deleted. Idempotent. The
+index's children (``public/sitemaps/<locale>-<kind>.xml``) have other
+names and are written after this pass, so it never sees them.
 """
 
 from __future__ import annotations

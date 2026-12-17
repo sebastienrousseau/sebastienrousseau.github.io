@@ -137,7 +137,7 @@
       ">குவாண்டம்-பாதுகாப்பு குறியாக்கவியல், ISO 20022 இடம்பெயர்வு மற்றும் மொத்த கொடுப்பனவுகளின் எதிர்காலம் குறித்த சமீபத்திய ஆராய்ச்சி மற்றும் எழுத்துகள்.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>GENIUS Act இன் கீழ் stablecoins வருவாய் வழங்க முடியாது. BlackRock இன் BRSRV மற்றும் BSTBL தாக்கல்கள் மாற்று வழியைக் காட்டுகின்றன: அருகிலுள்ள, இணக்கமான தடம் வழியாக வருவாயை வழங்குவதற்கு ஒழுங்குபடுத்தப்பட்ட stablecoin உடன் இணையாக இயங்கும் டோக்கனாக்கப்பட்ட பணச் சந்தை நிதி.</p>"
     ],
     [
@@ -265,8 +265,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">மூத்த வங்கிக் கட்டமைப்பாளர்களுக்கான மாதாந்திர விளக்கங்கள்.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">செயற்கை நுண்ணறிவு, பணப் பரிவர்த்தனைகள் மற்றும் குவாண்டம் பாதுகாப்பு, தெளிவாக.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -363,6 +363,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 நூலகங்களை ஆராயுங்கள் <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 நூலகங்களை ஆராயுங்கள்"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">பிந்தைய-குவாண்டம் அடிப்படைக் கூறுகளைக் காண்க"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">கருவிகளைக் காண்க"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">மாற்றப் பதிவை உலாவுக"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">வங்கியின் எதிர்காலத்தைப் பாதுகாத்தல்.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">மூத்த தயாரிப்பு மேலாளர், மொத்த கொடுப்பனவுகள் &amp; API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA குவாண்டம்-பாதுகாப்பு பணிக்குழு உறுப்பினர்</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">லண்டன் · நேரலை UTC/BST · NIST FIPS 203 (ML-KEM) லேட்டிஸ்</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">குவாண்டம்-பாதுகாப்பான கொடுப்பனவுகள்.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">விழிப்புணர்விலிருந்து செயலுக்கு.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Medium இல்</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">மூன்று வெளியீடுகள், ஒரே மேசை.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">இங்குள்ள ஒவ்வொரு கட்டுரையும் அதன் துறைக்கான Medium வெளியீட்டிலும், மூலக் கட்டுரைக்கான இணைப்புடன் வெளியிடப்படுகிறது.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium வெளியீடு</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">வங்கிகள் மற்றும் கொடுப்பனவுகளுக்கான முகவர் சார்ந்த AI, மாதிரி அபாயம் மற்றும் AI ஆளுகை. அங்குள்ள ஒவ்வொரு கட்டுரையும் இங்குள்ள மூலக் கட்டுரைக்கு இணைப்பு தருகிறது.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">பிந்தைய-குவாண்டம் குறியாக்கவியல், கிரிப்டோ-சுறுசுறுப்பு மற்றும் குவாண்டம்-பாதுகாப்பான கொடுப்பனவுகள். அங்குள்ள ஒவ்வொரு கட்டுரையும் இங்குள்ள மூலக் கட்டுரைக்கு இணைப்பு தருகிறது.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">கிளவுட்-நேட்டிவ் தளங்கள், DORA மீள்தன்மை மற்றும் open source வங்கி உள்கட்டமைப்பு. அங்குள்ள ஒவ்வொரு கட்டுரையும் இங்குள்ள மூலக் கட்டுரைக்கு இணைப்பு தருகிறது.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">மின்னஞ்சல் முகவரி</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">AI, வங்கி &amp; நிதிச் சேவைகள் நிபுணர் · HSBC Commercial &amp; Investment Bank இல் மூத்த தயாரிப்பு மேலாளர், மொத்த கொடுப்பனவுகள் &amp; API · பயன்பாட்டு AI · ISO 20022 · பிந்தைய-குவாண்டம் குறியாக்கவியல்</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">லண்டன், ஐக்கிய இராச்சியம்</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · லண்டன்</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">AI உரிய விடாமுயற்சி · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"வீடியோவை இடைநிறுத்து\" data-label-play=\"வீடியோவை இயக்கு\" hidden>வீடியோவை இடைநிறுத்து</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">நவம்பர் 2026 இல் வெளியான அதன் தொடர் அறிக்கை, <em>From Awareness to Action</em>, தயார்நிலைக்கு இப்போது என்ன தேவை என்பதை விவரிக்கிறது: பொறுப்புக்கூறும் ஒரு நிர்வாகி, வரையறுக்கப்பட்ட முதல் மதிப்பீடு, மற்றும் தொடக்கம் முதல் இறுதி வரை கண்டறியப்பட்ட ஒரு கொடுப்பனவு ஓட்டம்.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">\\g<2> open source தொகுப்புகளை</a> உருவாக்கியவர்"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">\\g<2> இலிருந்து \\g<1> வழங்கிய வீடியோ.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Medium இல் \\g<1> கட்டுரைகள்</p>"
     ]
   ]
 }

@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee i drift: nio månader av nära träffar, massfiler och oprissatt ansvar
 
-**Kontroll av betalningsmottagaren slutade vara en produkt den dag den blev en skyldighet.** Sedan den 9 oktober 2025 måste varje betaltjänstleverantör i en medlemsstat inom euroområdet erbjuda Verification of Payee på kreditöverföringar, kostnadsfritt, enligt Regulation (EU) 2024/886. Själva kontrollen är inte svår: jämför ett namn med det namn som är registrerat på kontot och lämna ett svar. Det som visat sig svårt är allt runt omkring — en svarsbudget på fem sekunder, ett mellansvar som varken är ja eller nej, företagsfiler som måste plockas isär innan de kan kontrolleras, och en ansvarsgräns som varken förordningen eller systemets regelbok vill dra.
+**Kontroll av betalningsmottagaren slutade vara en produkt den dag den blev en skyldighet.** Sedan den 9 oktober 2025 måste varje betaltjänstleverantör i en medlemsstat inom euroområdet erbjuda Verification of Payee på kreditöverföringar, kostnadsfritt, enligt Regulation (EU) 2024/886. Själva kontrollen är inte svår: jämför ett namn med det namn som är registrerat på kontot och lämna ett svar. Det som visat sig svårt är allt runt omkring: en svarsbudget på fem sekunder, ett mellansvar som varken är ja eller nej, företagsfiler som måste plockas isär innan de kan kontrolleras, och en ansvarsgräns som varken förordningen eller systemets regelbok vill dra.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Det är en basfunktion, inte en finess.</strong> Article 5c i Regulation (EU) 2024/886 kräver att tjänsten är kostnadsfri, och den gäller alla SEPA-kreditöverföringar inom tillämpningsområdet, inte bara omedelbara. Det finns ingen premiumnivå att sälja.</li>
   <li><strong>Mellansvaret är det svåra.</strong> Träff och Ingen träff är operativt enkla. "Nära träff" lämnar bedömningen till betalaren, och utformningen av den enda skärmen avgör om kontrollen fungerar eller tränas bort.</li>
-  <li><strong>Massbetalningsfilerna sprängde modellen.</strong> En företagsfil är inte en betalning. Den måste styckas upp i enskilda förfrågningar som var och en besvaras inom systemets femsekundersgräns, vilket är skälet till att förordningen ger icke-konsumenter rätt att avstå från tjänsten — och till att det avståendet nu är den verkliga kontrollpunkten.</li>
+  <li><strong>Massbetalningsfilerna sprängde modellen.</strong> En företagsfil är inte en betalning. Den måste styckas upp i enskilda förfrågningar som var och en besvaras inom systemets femsekundersgräns, vilket är skälet till att förordningen ger icke-konsumenter rätt att avstå från tjänsten: och till att det avståendet nu är den verkliga kontrollpunkten.</li>
   <li><strong>Ansvaret flyttades utan att prissättas om.</strong> Regelboken definierar svar, inte konsekvenser. En bank som varnade och en betalare som fortsatte tvistar nu om en gräns som varken avtal eller förordning anger med precision.</li>
 </ul>
 <p class="post-lead-related"><strong>Relaterad läsning:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentbaserade betalningar i bank: samtycke, ansvar och den nya betalnings-UX:en</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Banken med flera betalningsspår 2026</a>.</p>
@@ -118,26 +118,26 @@ Den är **kostnadsfri för betalaren**. Article 5c lämnar inget utrymme för en
 
 Den är **inte begränsad till omedelbara betalningar**. Även om instrumentet kom via Instant Payments Regulation knyts verifieringsplikten till kreditöverföringar inom tillämpningsområdet generellt, inklusive vanliga SEPA-kreditöverföringar. Institut som avgränsade sitt program till enbart SCT Inst upptäckte en väsentligt större integrationsyta än planerat.
 
-Den är **tidsbegränsad**. European Payments Councils system sätter ett tak på fem sekunder för den begärande PSP:n att få ett svar, med ett betydligt snabbare mål vid normal drift. Den siffran är inte ett servicenivåmål som en bank förhandlar internt. Den är ett systemvillkor, och allt uppströms — betalningsinitieringens UX, kanalernas timeouts, omförsökspolicy, filbearbetning — måste rymmas inom det.
+Den är **tidsbegränsad**. European Payments Councils system sätter ett tak på fem sekunder för den begärande PSP:n att få ett svar, med ett betydligt snabbare mål vid normal drift. Den siffran är inte ett servicenivåmål som en bank förhandlar internt. Den är ett systemvillkor, och allt uppströms (betalningsinitieringens UX, kanalernas timeouts, omförsökspolicy, filbearbetning) måste rymmas inom det.
 
 Konsekvensen är strukturell. Verifieringen blev en delad basfunktion med en fast latensbudget och ingen intäktsrad. Den är en kostnad för att driva ett betalkonto.
 
 ## Vad systemet faktiskt kräver
 
-EPC-systemet definierar meddelandeutbytet och, framför allt, svarets vokabulär. Den begärande PSP:n frågar; den svarande PSP:n — den som håller kontot bakom IBAN — svarar med en klassificering i stället för med kontohavarens fullständiga namn.
+EPC-systemet definierar meddelandeutbytet och, framför allt, svarets vokabulär. Den begärande PSP:n frågar; den svarande PSP:n, den som håller kontot bakom IBAN, svarar med en klassificering i stället för med kontohavarens fullständiga namn.
 
 ### Tabell 1: Svarstyper och vad var och en förpliktar till
 
 | Svar | Vad det betyder | Vad betalaren ser | Vad PSP:n måste kunna belägga |
 | ---- | ---- | ---- | ---- |
 | **Träff** | Det angivna namnet motsvarar namnet som är registrerat på kontot | Fortsätt utan friktion | Att kontrollen utfördes och att svaret registrerades |
-| **Nära träff** | Namnen stämmer nära men inte exakt — förkortning, firmanamn, omkastade led | En varning, och i systemets utformning det namn som faktiskt är registrerat, så att betalaren kan bedöma | Den exakta sträng som visades, tidsstämpeln och betalarens efterföljande val |
+| **Nära träff** | Namnen stämmer nära men inte exakt: förkortning, firmanamn, omkastade led | En varning, och i systemets utformning det namn som faktiskt är registrerat, så att betalaren kan bedöma | Den exakta sträng som visades, tidsstämpeln och betalarens efterföljande val |
 | **Ingen träff** | Namnet motsvarar inte kontot | En uttrycklig varning före godkännandet | Varningens innehåll och en eventuell ignorering av den |
 | **Verifiering inte möjlig** | Inget svar inom fönstret, eller så kan den svarande sidan inte betjäna förfrågan | Ett neutralt besked om att kontrollen inte kunde slutföras | Varför den misslyckades, och att betalaren informerades |
 
-Den fjärde raden är den som flest program underdimensionerade. En timeout är inte ett internt fel att svälja. Den är ett systemutfall med krav på upplysning, och den kommer att inträffa — vid incidenter hos den svarande PSP:n, vid försämrad RVM-prestanda eller vid enkel nätverksvariation nära taket.
+Den fjärde raden är den som flest program underdimensionerade. En timeout är inte ett internt fel att svälja. Den är ett systemutfall med krav på upplysning, och den kommer att inträffa: vid incidenter hos den svarande PSP:n, vid försämrad RVM-prestanda eller vid enkel nätverksvariation nära taket.
 
-Interoperabiliteten hanteras av **Routing and/or Verification Mechanisms**. En PSP får ansluta till motparter via en RVM i stället för att bygga bilateral nåbarhet till varje institut i SEPA, och RVM:er måste genomgå en kvalificeringsprocess hos EPC. Det var rätt arkitekturval — alternativet är ett ogenomförbart nät — men det för in en koncentrerad tredje part i auktoriseringsvägen för en reglerad betaltjänst. Det hör hemma i informationsregistret enligt DORA och i analysen av koncentrationsrisk, inte enbart i en leverantörsakt.
+Interoperabiliteten hanteras av **Routing and/or Verification Mechanisms**. En PSP får ansluta till motparter via en RVM i stället för att bygga bilateral nåbarhet till varje institut i SEPA, och RVM:er måste genomgå en kvalificeringsprocess hos EPC. Det var rätt arkitekturval, alternativet är ett ogenomförbart nät, men det för in en koncentrerad tredje part i auktoriseringsvägen för en reglerad betaltjänst. Det hör hemma i informationsregistret enligt DORA och i analysen av koncentrationsrisk, inte enbart i en leverantörsakt.
 
 ## Den nära träffen är hela problemet
 
@@ -153,19 +153,19 @@ Två designåtaganden ändrar utfallet på riktigt.
 
 **Gör ignoreringen medveten och registrerad.** Betalarens beslut efter en varning är den viktigaste artefakt interaktionen producerar. Det avgör vem som bär en förlust. Det bör vara en uttrycklig handling, fångad tillsammans med den exakta sträng som visades, inte en underförstådd följd av att man klickar på samma knapp som alltid.
 
-**Mät sedan det som faktiskt betyder något.** Inte antalet varningar som utlöstes, utan andelen som ignorerades — och bland dem, hur många som senare bestreds. En hög andel ignorerade varningar på genuina betalningar betyder att matchningen är för strikt. En hög tvistandel bland de ignorerade betyder att varningen inte läses.
+**Mät sedan det som faktiskt betyder något.** Inte antalet varningar som utlöstes, utan andelen som ignorerades: och bland dem, hur många som senare bestreds. En hög andel ignorerade varningar på genuina betalningar betyder att matchningen är för strikt. En hög tvistandel bland de ignorerade betyder att varningen inte läses.
 
 ## Massbetalningsfilerna sprängde modellen, och avståendet blev kontrollen
 
 Enskilda privatbetalningar var aldrig det svåra fallet. Företagens betalningsfiler var det.
 
-En företagskund skickar in en betalningsfil — vanligen en `pain.001` — med hundratals eller tusentals kreditöverföringar. Verifieringen arbetar inte på filer. Den arbetar på betalningsmottagare. Banken måste därför stycka upp filen, skicka en förfrågan per rad och samla in svar, var och en underkastad samma femsekundersgräns, innan filen kan frisläppas. Systemets egna förtydliganden om leverans för massfiler finns just för att detta inte framgick av förordningstexten.
+En företagskund skickar in en betalningsfil: vanligen en `pain.001`: med hundratals eller tusentals kreditöverföringar. Verifieringen arbetar inte på filer. Den arbetar på betalningsmottagare. Banken måste därför stycka upp filen, skicka en förfrågan per rad och samla in svar, var och en underkastad samma femsekundersgräns, innan filen kan frisläppas. Systemets egna förtydliganden om leverans för massfiler finns just för att detta inte framgick av förordningstexten.
 
 Förordningen förutsåg trycket. Betaltjänstanvändare som inte är konsumenter får avstå från verifieringstjänsten när de lämnar in flera betalningsuppdrag som ett paket, och får ansluta sig igen. Den enda bestämmelsen bär nu en oproportionerlig del av den operativa lasten, och den förtjänar att behandlas som en kontroll snarare än en bekvämlighet.
 
 Två konsekvenser följer för företagsbankernas team.
 
-Avståendet är ett **riskbeslut som fattas en gång och ärvs tusentals gånger**. En finanschef som avsäger sig verifiering för massinlämning har tagit bort en bedrägerikontroll från varje betalning i varje framtida fil till dess att beslutet omprövas. Det bör ha samma granskningsfrekvens som en fullmaktsändring, med en namngiven ägare, ett utgångsdatum och en återkommande omattestering — inte en kryssruta som sätts vid onboarding och aldrig ses igen.
+Avståendet är ett **riskbeslut som fattas en gång och ärvs tusentals gånger**. En finanschef som avsäger sig verifiering för massinlämning har tagit bort en bedrägerikontroll från varje betalning i varje framtida fil till dess att beslutet omprövas. Det bör ha samma granskningsfrekvens som en fullmaktsändring, med en namngiven ägare, ett utgångsdatum och en återkommande omattestering: inte en kryssruta som sätts vid onboarding och aldrig ses igen.
 
 Det **bättre svaret ligger uppströms**. Verifiering vid filinlämning är fel punkt i livscykeln: mottagaren lades in i affärssystemet eller treasurysystemet veckor tidigare, och det är där ett utbytt kontonummer gör sin skada. Att köra verifiering vid upplägg av mottagare och vid varje efterföljande ändring av bankuppgifter flyttar kontrollen till ändringens ögonblick, tar bort latenstrycket från betalningskörningen helt och ger en långt mindre volym kontroller mot ett långt mer värdefullt beslut. Banker som erbjuder verifiering på mottagarnivå som en stående tjänst till företagskunder löser det verkliga problemet; banker som bara verifierar vid inlämning löser deadlinen.
 
@@ -175,7 +175,7 @@ Systemet definierar svar. Det definierar inte konsekvenser. I den luckan kommer 
 
 Betrakta det förlopp som nu är rutin. En bank utlöser en varning om nära träff. Betalaren fortsätter. Pengarna går till en bedragare. Banken uppfyllde sin skyldighet exakt och kan belägga det. Betalaren säger att varningen var tvetydig och att hon inte fick veta vad som faktiskt var fel.
 
-Båda ståndpunkterna är försvarbara, och däri ligger problemet. Förordningen ålägger tjänsten och förutser, när en PSP inte tillhandahåller den, konsekvenser för uppkommen förlust. Den löser inte fallet där tjänsten fungerade, varningen visades och människan gjorde fel bedömning. Nationell implementering, avgöranden från tvistlösningsorgan och — med tiden — rättspraxis kommer att avgöra det ojämnt mellan medlemsstaterna.
+Båda ståndpunkterna är försvarbara, och däri ligger problemet. Förordningen ålägger tjänsten och förutser, när en PSP inte tillhandahåller den, konsekvenser för uppkommen förlust. Den löser inte fallet där tjänsten fungerade, varningen visades och människan gjorde fel bedömning. Nationell implementering, avgöranden från tvistlösningsorgan och, med tiden, rättspraxis kommer att avgöra det ojämnt mellan medlemsstaterna.
 
 Tre saker följer för institut som hellre formar det utfallet än tar emot det.
 
@@ -196,7 +196,7 @@ För institut som redan är i drift handlar arbetet nu om konsolidering snarare 
 5. **Omattestera varje avstående för massfiler.** Sätt ett utgångsdatum på det. Utse en ägare. Gör förnyelsen till ett beslut snarare än till frånvaron av ett.
 6. **Förbered er för tranchen utanför euroområdet.** Leverantörer utanför euroområdet omfattas enligt en senare tidplan som löper in i 2027. Institut som verkar i båda bör bygga en förmåga, inte två.
 
-Förordningen tog bort valet om huruvida man ska verifiera. Kvar står helt och hållet frågan om hur väl — och skillnaden mellan en implementation som minskar bedrägerier och en som bara tillfredsställer en revisor syns på tre ställen: skärmen för nära träff, registret över avståenden för massfiler och bevisspåret bakom en ignorerad varning.
+Förordningen tog bort valet om huruvida man ska verifiera. Kvar står helt och hållet frågan om hur väl: och skillnaden mellan en implementation som minskar bedrägerier och en som bara tillfredsställer en revisor syns på tre ställen: skärmen för nära träff, registret över avståenden för massfiler och bevisspåret bakom en ignorerad varning.
 
 ## Vanliga frågor
 
@@ -204,7 +204,7 @@ Förordningen tog bort valet om huruvida man ska verifiera. Kvar står helt och 
 Nej. Även om kravet infördes genom Instant Payments Regulation knyts verifieringsplikten till kreditöverföringar inom tillämpningsområdet generellt, inklusive vanliga SEPA-kreditöverföringar, inte bara till SCT Inst. Program som avgränsades till enbart omedelbara betalningar underskattade integrationsytan.
 
 **Får en bank ta betalt för Verification of Payee?**  
-Inte av betalaren för den tjänst som krävs enligt Article 5c — förordningen kräver att den är kostnadsfri. Angränsande tjänster som går utöver skyldigheten, som att verifiera mottagare vid upplägg eller vid ändring av bankuppgifter för företagskunder, faller utanför den begränsningen och är där ett kommersiellt erbjudande legitimt finns.
+Inte av betalaren för den tjänst som krävs enligt Article 5c: förordningen kräver att den är kostnadsfri. Angränsande tjänster som går utöver skyldigheten, som att verifiera mottagare vid upplägg eller vid ändring av bankuppgifter för företagskunder, faller utanför den begränsningen och är där ett kommersiellt erbjudande legitimt finns.
 
 **Vad händer om det svarande institutet inte svarar i tid?**  
 Systemet sätter ett tak på fem sekunder för den begärande PSP:n att få ett svar. En timeout ger utfallet "verifiering inte möjlig", vilket är ett definierat resultat som betalaren måste informeras om, inte ett internt fel att undertrycka. Varje institut måste besluta, per kanal, om det utfallet blockerar, varnar eller släpper igenom.
@@ -221,6 +221,6 @@ Inte automatiskt, och inte enhetligt. Förordningen ålägger tjänsten; den lö
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: Europeiska centralbanken. Tillgänglig på: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Bryssel: Generaldirektoratet för finansiell stabilitet, finansiella tjänster och kapitalmarknadsunionen. Tillgänglig på: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Bryssel: EPC. Tillgänglig på: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Bryssel: EPC. Tillgänglig på: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Bryssel: EPC. Tillgänglig på: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Bryssel: EPC. Tillgänglig på: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Bryssel: EPC. Tillgänglig på: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

@@ -3,7 +3,7 @@
 
 """The translation defect scanner and the locale front-matter backfiller.
 
-audit_translations is the scanner every other translation tool defers to —
+audit_translations is the scanner every other translation tool defers to:
 translate_stubs_ollama.validate() calls straight into its HARD_PATTERNS. If a
 pattern stopped matching, a stub would pass validation and ship as a finished
 translation, so the patterns are asserted individually rather than in bulk.
@@ -25,7 +25,7 @@ import backfill_locale_frontmatter as bf
 import pytest
 
 # ---------------------------------------------------------------------------
-# audit_translations — the patterns every other tool trusts
+# audit_translations: the patterns every other tool trusts
 # ---------------------------------------------------------------------------
 
 
@@ -91,7 +91,7 @@ def test_iter_locale_posts_only_walks_locale_directories(
 
 
 # ---------------------------------------------------------------------------
-# backfill — is this text in the target locale?
+# backfill: is this text in the target locale?
 # ---------------------------------------------------------------------------
 
 
@@ -147,7 +147,7 @@ def test_tokenize_keeps_accented_letters() -> None:
 
 
 # ---------------------------------------------------------------------------
-# backfill — does the existing value look English enough to overwrite?
+# backfill: does the existing value look English enough to overwrite?
 # ---------------------------------------------------------------------------
 
 
@@ -174,7 +174,7 @@ def test_field_with_no_word_tokens_is_not_flagged() -> None:
 
 
 # ---------------------------------------------------------------------------
-# backfill — front-matter surgery
+# backfill: front-matter surgery
 # ---------------------------------------------------------------------------
 
 
@@ -204,7 +204,7 @@ def test_replace_field_escapes_a_quote_in_the_written_value() -> None:
 def test_read_field_does_not_unescape_and_that_is_safe_here() -> None:
     """_read_field returns the raw stored form, so read(write(x)) != x.
 
-    That asymmetry would be a bug if a read value were ever written back —
+    That asymmetry would be a bug if a read value were ever written back:
     the escaping would compound on each pass. It is not: _read_field feeds
     only _looks_english_field and a None check, while everything written
     comes from _extract_h1 / _extract_tldr, i.e. raw body text. Pinning it
@@ -217,7 +217,7 @@ def test_read_field_does_not_unescape_and_that_is_safe_here() -> None:
 def test_replace_field_escapes_a_backslash() -> None:
     """re.sub processes escapes in a *string* replacement, which silently
     undid the doubling and wrote a lone backslash into a YAML double-quoted
-    scalar — where \\b means backspace. Fixed by using a callable
+    scalar, where \\b means backspace. Fixed by using a callable
     replacement; this pins it so the regression cannot come back."""
     out = bf._replace_field(FM, "title", r"a\b")
     assert r'title: "a\\b"' in out
@@ -236,7 +236,7 @@ def test_insert_excerpt_escapes_its_value() -> None:
 
 
 # ---------------------------------------------------------------------------
-# backfill — document structure
+# backfill: document structure
 # ---------------------------------------------------------------------------
 
 

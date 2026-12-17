@@ -18,10 +18,10 @@ keywords: "criptovaluta, pagamenti istantanei, regolamento, blockchain, scalabil
 >
 > **Punti chiave**
 >
-> - **Regolamento veloce** — design ottimizzato per finalità in pochi secondi, non in minuti o ore.
-> - **Costi ridotti** — commissioni di transazione predicibili e basse, adatte a micropagamenti e remittance.
-> - **Scalabilità** — soluzioni Layer-2 e ottimizzazioni di consenso per sostenere volumi elevati.
-> - **Posizionamento di mercato** — una valuta di pagamento concorre direttamente con sistemi tradizionali e altre soluzioni cripto-native.
+> - **Regolamento veloce**: design ottimizzato per finalità in pochi secondi, non in minuti o ore.
+> - **Costi ridotti**: commissioni di transazione predicibili e basse, adatte a micropagamenti e remittance.
+> - **Scalabilità**: soluzioni Layer-2 e ottimizzazioni di consenso per sostenere volumi elevati.
+> - **Posizionamento di mercato**: una valuta di pagamento concorre direttamente con sistemi tradizionali e altre soluzioni cripto-native.
 
 ---
 

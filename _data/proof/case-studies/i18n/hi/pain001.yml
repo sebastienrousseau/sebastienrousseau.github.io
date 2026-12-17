@@ -1,7 +1,7 @@
 slug: pain001
-title: "pain001 — ISO 20022 भुगतान फ़ाइलों का स्वचालन"
+title: "pain001: ISO 20022 भुगतान फ़ाइलों का स्वचालन"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
-banner_alt: "गोधूलि में हवाई शहर का दृश्य — वैश्विक क्लियरिंग नेटवर्क में ISO 20022 के तहत संरचित भुगतान फ़ाइल स्वचालन का प्रतीक"
+banner_alt: "गोधूलि में हवाई शहर का दृश्य: वैश्विक क्लियरिंग नेटवर्क में ISO 20022 के तहत संरचित भुगतान फ़ाइल स्वचालन का प्रतीक"
 category: "Payments"
 category_slug: "payments"
 kicker: "ISO 20022 · PAIN.001 · MT→MX MIGRATION"
@@ -22,7 +22,7 @@ outcome_highlights:
 
 pull_quote: >
   "EPAA Quantum-Safe Payments श्वेत पत्र (सितंबर 2025) में उद्धृत।
-  ओपन-सोर्स, पहले दिन से ऑडिट किया गया — आपके ERP और क्लियरिंग नेटवर्क
+  ओपन-सोर्स, पहले दिन से ऑडिट किया गया: आपके ERP और क्लियरिंग नेटवर्क
   के बीच कोई स्वामित्व अनुवादक नहीं।"
 
 problem: >
@@ -36,10 +36,10 @@ what_i_built: >
   एक ओपन-सोर्स Python लाइब्रेरी जो CSV / SQLite / Parquet से सत्यापित
   ISO 20022 pain.001 (Customer Credit Transfer Initiation) संदेश उत्पन्न
   करती है। प्री-फ़्लाइट XSD सत्यापन, IBAN / BIC चेकसम, PII मास्किंग,
-  और पूर्ण XSD स्कीमा अनुरूपता — सब कुछ एक Python वर्कफ़्लो के अंदर
+  और पूर्ण XSD स्कीमा अनुरूपता: सब कुछ एक Python वर्कफ़्लो के अंदर
   जो मौजूदा ERP और ट्रेज़री पाइपलाइनों में सीधे एकीकृत होता है।
 
-# Engineering rigour metrics — verifiable from the repository.
+# Engineering rigour metrics: verifiable from the repository.
 # Adoption metrics live in metrics.json (fetched at build time from
 # pypistats and pepy). Never fabricate adopter counts.
 rigour:
@@ -50,9 +50,9 @@ rigour:
   - metric: "प्रदान किए गए सत्यापनकर्ता"
     value: "IBAN चेक-डिजिट + BIC + LEI चेकसम (ISO 7064 मोडुलो 97-10)"
   - metric: "लाइसेंस"
-    value: "Apache-2.0 / MIT — उपयोग, फोर्क और ऑडिट के लिए निःशुल्क"
+    value: "Apache-2.0 / MIT: उपयोग, फोर्क और ऑडिट के लिए निःशुल्क"
 
-# Adoption / external validation — externally verifiable items only.
+# Adoption / external validation: externally verifiable items only.
 validation:
   - "EPAA Quantum-Safe Payments श्वेत पत्र (सितंबर 2025) में उद्धृत"
   - "2023-09 से sebastienrousseau.com पर प्रकाशित लेखों में प्रस्तुत"

@@ -15,12 +15,12 @@ Usage:
     python3 scripts/jsonld_diff.py BASE_DIR HEAD_DIR [--max-pages N]
 
 Exit status:
-    0 — always (informational; never fails the build).
+    0: always (informational; never fails the build).
 """
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -93,7 +93,7 @@ def _truncated(keys: list[str]) -> list[str]:
 
 def _added_section(added: list[str], head: dict[str, list[object]]) -> list[str]:
     lines = [f"### ➕ {len(added)} page(s) added\n"]
-    lines += [f"- `{k}` — {_sig(head[k])}" for k in added[:_MAX_LISTED]]
+    lines += [f"- `{k}`: {_sig(head[k])}" for k in added[:_MAX_LISTED]]
     return [*lines, *_truncated(added), ""]
 
 
@@ -105,8 +105,8 @@ def _removed_section(removed: list[str]) -> list[str]:
 
 def _changed_line(key: str, base_sig: str, head_sig: str) -> str:
     if base_sig == head_sig:
-        # Same shape, different content — count BlogPosting prop deltas.
-        return f"- `{key}` — content changed ({base_sig})"
+        # Same shape, different content: count BlogPosting prop deltas.
+        return f"- `{key}`: content changed ({base_sig})"
     return f"- `{key}`\n  - was: {base_sig}\n  - now: {head_sig}"
 
 

@@ -1,21 +1,21 @@
 {
-  "_comment": "Traditional Chinese (zh-hant) inline chrome patches — DRAFT pending native review. Inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
+  "_comment": "Traditional Chinese (zh-hant) inline chrome patches: DRAFT pending native review. Inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"通訊訂閱\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — 關於支付、人工智慧與後量子密碼學的研究筆記。無垃圾郵件。"
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum：關於支付、人工智慧與後量子密碼學的研究筆記。無垃圾郵件。"
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"nin@yinhang-tw.com\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"通訊訂閱 — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"通訊訂閱 · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau 首頁\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/zh-hant/guanyu-tw/index.html\">關於</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/zh-hant/yanjiu-tw/index.html\">白皮書與報告</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/zh-hant/anli-yanjiu/index.html\">真實案例研究</a></li>"
     ],
     [

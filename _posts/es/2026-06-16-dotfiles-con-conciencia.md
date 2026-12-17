@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Estación de trabajo del desarrollador con luz tenue — simboliza dotfiles con conciencia de IA, reproducibles y seguros, para servidores MCP, firma SLSA, secretos con age/SOPS y paridad multi-shell"
+banner_alt: "Estación de trabajo del desarrollador con luz tenue: simboliza dotfiles con conciencia de IA, reproducibles y seguros, para servidores MCP, firma SLSA, secretos con age/SOPS y paridad multi-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Salvar la distancia entre configuración declarativa de la estación de trabajo y cadenas de suministro de software seguras en la era de los modelos de IA locales y las herramientas agentivas para desarrolladores.
 
-La referencia de código abierto de este artículo es [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — configuración declarativa de la estación de trabajo"). El repositorio se posiciona así: dotfiles declarativos para macOS, Linux y WSL, con paridad multi-shell, arranque sub-segundo, releases firmadas con SLSA y configuración con conciencia de IA/MCP.
+La referencia de código abierto de este artículo es [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: configuración declarativa de la estación de trabajo"). El repositorio se posiciona así: dotfiles declarativos para macOS, Linux y WSL, con paridad multi-shell, arranque sub-segundo, releases firmadas con SLSA y configuración con conciencia de IA/MCP.
 
 ## Por qué este proyecto de código abierto importa en 2026
 
@@ -135,7 +135,7 @@ La seguridad del entorno de desarrollo ha cambiado de forma radical con la llega
 
 Si el entorno local del desarrollador carece de límites estrictos, estas herramientas autónomas de IA pueden leer sin querer datos personales sensibles, filtrar credenciales cloud a APIs públicas de LLM o ejecutar paquetes maliciosos durante builds automatizados.
 
-Bajo el Reglamento de Resiliencia Operativa Digital (DORA) y el NIST Cybersecurity Framework (CSF) 2.0, las entidades financieras están legalmente obligadas a verificar la procedencia y la integridad de seguridad de cada dispositivo que accede a la cadena de suministro de software. Los "portátiles únicos" — configuraciones manuales, sin auditar y a la deriva — han dejado de ser compatibles con los estándares bancarios globales.
+Bajo el Reglamento de Resiliencia Operativa Digital (DORA) y el NIST Cybersecurity Framework (CSF) 2.0, las entidades financieras están legalmente obligadas a verificar la procedencia y la integridad de seguridad de cada dispositivo que accede a la cadena de suministro de software. Los "portátiles únicos" (configuraciones manuales, sin auditar y a la deriva) han dejado de ser compatibles con los estándares bancarios globales.
 
 [Sebastien Rousseau's Dotfiles](https://github.com/sebastienrousseau/dotfiles) resuelve este problema. Es un framework declarativo y open-source de gestión de la estación de trabajo que establece entornos de desarrollo seguros y reproducibles. Al imponer una línea base de configuración estandarizada y auditable, el proyecto ofrece un alto Return on Resilience (RoR), reduce el onboarding de desarrolladores de semanas a horas y protege las cadenas de suministro financieras frente a vulnerabilidades en el endpoint.
 

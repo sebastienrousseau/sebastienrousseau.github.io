@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Òṣìṣẹ́ ọ́fíìsì pẹ̀lú olùrànlọ́wọ́ ohùn àti laptop — àpẹẹrẹ àwọn ìránṣẹ́ ìsanwó láàárín àwọn báńkì tó ní ètò, tó ṣe é kà fún ẹ̀rọ, tí àdàṣe pacs.008 ń mú di ṣíṣe ìṣàmúlò"
+banner_alt: "Òṣìṣẹ́ ọ́fíìsì pẹ̀lú olùrànlọ́wọ́ ohùn àti laptop: àpẹẹrẹ àwọn ìránṣẹ́ ìsanwó láàárín àwọn báńkì tó ní ètò, tó ṣe é kà fún ẹ̀rọ, tí àdàṣe pacs.008 ń mú di ṣíṣe ìṣàmúlò"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008 jẹ́ ìwé-ìkàwé Python orisun ṣiṣi tó ń ṣe àdàṣe ìṣẹ̀dá àti ìfọwọsì ìránṣẹ́ ISO 20022 pacs.008 FI-to-FI gbígbé awin onibara — àdírẹ́sì tó ní ètò, ìfìpamọ́ BAH head.001, ìfọwọsì BIC/LEI/IBAN, ìwádìí UETR OpenTelemetry — tí a kọ́ fún ọjọ́ ìparí SWIFT November 2026."
+description: "pacs008 jẹ́ ìwé-ìkàwé Python orisun ṣiṣi tó ń ṣe àdàṣe ìṣẹ̀dá àti ìfọwọsì ìránṣẹ́ ISO 20022 pacs.008 FI-to-FI gbígbé awin onibara: àdírẹ́sì tó ní ètò, ìfìpamọ́ BAH head.001, ìfọwọsì BIC/LEI/IBAN, ìwádìí UETR OpenTelemetry: tí a kọ́ fún ọjọ́ ìparí SWIFT November 2026."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Àdàṣe pacs.008 fún Àkókò ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 jẹ́ irinṣẹ́ Python orisun ṣiṣi tó ń mú àwọn ìránṣẹ́ ISO 20022 FI-to-FI gbígbé awin onibara di ṣíṣe ìṣàmúlò — àdírẹ́sì tó ní ètò, ìfọwọsì, ìṣàrọ́, àwọn ìkọ́ ìbámu, àti ọjọ́ ìparí SWIFT November 2026 ti wà gẹ́gẹ́ bí àwọn ààyò ìpìlẹ̀."
+excerpt: "pacs008 jẹ́ irinṣẹ́ Python orisun ṣiṣi tó ń mú àwọn ìránṣẹ́ ISO 20022 FI-to-FI gbígbé awin onibara di ṣíṣe ìṣàmúlò: àdírẹ́sì tó ní ètò, ìfọwọsì, ìṣàrọ́, àwọn ìkọ́ ìbámu, àti ọjọ́ ìparí SWIFT November 2026 ti wà gẹ́gẹ́ bí àwọn ààyò ìpìlẹ̀."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Ìsopọ̀ aafo láàárín dátà ìnáwó àtijọ́ àti ìfìránṣẹ́ interbank tó ní ètò nípasẹ̀ ọ̀nà Python tí a lè ṣàyẹ̀wò, tí a sì fọwọsi pẹ̀lú àwòkọ́ṣe.
 
-Ipilẹ̀ ìtọ́kasí orisun ṣiṣi fún àpilẹ̀kọ yìí ni [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — ìwé-ìkàwé Python orisun ṣiṣi"). A ti fi ìpamọ́ náà sí gẹ́gẹ́ bí ìwé-ìkàwé Python fún àdàṣe àwọn ìránṣẹ́ XML ISO 20022 pacs.008 FI-to-FI gbígbé awin onibara.
+Ipilẹ̀ ìtọ́kasí orisun ṣiṣi fún àpilẹ̀kọ yìí ni [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: ìwé-ìkàwé Python orisun ṣiṣi"). A ti fi ìpamọ́ náà sí gẹ́gẹ́ bí ìwé-ìkàwé Python fún àdàṣe àwọn ìránṣẹ́ XML ISO 20022 pacs.008 FI-to-FI gbígbé awin onibara.
 
 ## Ìdí Tí Iṣẹ́ Orisun Ṣiṣi Yìí Fi Ṣe Pàtàkì ní 2026
 
@@ -146,7 +146,7 @@ pamọ́ nínú kóòdù.
 **Ìfẹsẹ̀múlẹ̀ ń ṣiṣẹ́ ṣáájú ìṣẹ̀dá, kì í ṣe lẹ́yìn rẹ̀.** Àṣà tí ó wọ́pọ̀ nínú ọ̀pọ̀
 ètò ìsanwó ni láti ṣẹ̀dá ìfìwéránṣẹ́ kí a tó yẹ̀ ẹ́ wò, nítorí bẹ́ẹ̀ ni a ṣe ètò
 àyẹ̀wò: a ṣẹ̀dá fáìlì, ẹnìkan yẹ̀ ẹ́ wò, àwọn àyàfi lọ sí ìlà ìdúró. Ètò yìí ń mú
-kí a rí àṣìṣe níbi tí agbára àtúnṣe kéré jù — lẹ́yìn tí iṣẹ́ kíkó ìfìwéránṣẹ́
+kí a rí àṣìṣe níbi tí agbára àtúnṣe kéré jù: lẹ́yìn tí iṣẹ́ kíkó ìfìwéránṣẹ́
 papọ̀ ti parí, àti lọ́pọ̀ ìgbà lẹ́yìn tí ó ti kúrò ní ilé-iṣẹ́. Ìfẹsẹ̀múlẹ̀ ṣáájú
 túmọ̀ sí pé àdírẹ́sì tí kò bá òfin mu tàbí IBAN tí kò tọ́ di àṣìṣe ìkọ́, kì í ṣe
 ìkọ̀sílẹ̀ láti ọ̀dọ̀ nẹ́tíwọ́kì.
@@ -163,7 +163,7 @@ tí ẹgbẹ́ kankan bá yípadà. Àwọn àwòrán náà ni àdéhùn; ohunk�
 òtítọ́ kejì tí ó ń dúró láti tako.
 
 **Ó ń fojúsùn CI dípò ìgbésẹ̀ àyẹ̀wò.** Olùfẹsẹ̀múlẹ̀ tí ènìyàn gbọ́dọ̀ rántí láti
-ṣiṣẹ́ jẹ́ olùfẹsẹ̀múlẹ̀ tí a máa dá ṣíṣe dúró nígbà ìdààmú àkókò — èyí tí ó jẹ́ ìgbà
+ṣiṣẹ́ jẹ́ olùfẹsẹ̀múlẹ̀ tí a máa dá ṣíṣe dúró nígbà ìdààmú àkókò: èyí tí ó jẹ́ ìgbà
 tí ó ṣe pàtàkì jùlọ.
 
 Ohun tí ilé-ìkàwé náà kò ṣe mọ̀ọ́mọ̀ jẹ́ mọ̀ọ́mọ̀ bákan náà. Ohun èlò ìpele
@@ -207,7 +207,7 @@ Nípa lílo ìwé-ìkàwé Python orisun ṣiṣi, àwọn ilé-ìṣirò owó �
 
 ## Ṣíṣe Ìpèsè Ọ̀nà Interbank Tó Ní Àlọ́
 
-Ààlà pàtàkì kan ní ìpinnu interbank ni "ìṣẹ̀dá òbìrìkítí láìní ìṣàkóso" — ṣíṣe àwọn fáìlì láìsí àyè ìfọwọsì tó ní ààlà tó kedere. A ti ṣe àpẹẹrẹ pacs008 láti ṣiṣẹ́ gẹ́gẹ́ bí ẹ̀rọ ìfọwọsì ìpìlẹ̀ nínú ọ̀nà ìṣòwò onípele-pupọ̀ tí a ṣàkóso ní gbígbóná.
+Ààlà pàtàkì kan ní ìpinnu interbank ni "ìṣẹ̀dá òbìrìkítí láìní ìṣàkóso": ṣíṣe àwọn fáìlì láìsí àyè ìfọwọsì tó ní ààlà tó kedere. A ti ṣe àpẹẹrẹ pacs008 láti ṣiṣẹ́ gẹ́gẹ́ bí ẹ̀rọ ìfọwọsì ìpìlẹ̀ nínú ọ̀nà ìṣòwò onípele-pupọ̀ tí a ṣàkóso ní gbígbóná.
 
 Ọ̀nà ìṣiṣẹ́ tó wà nísàlẹ̀ ń fi hàn bí dátà ìṣòwò òṣùwọ̀n ṣe ń kọjá inú ọ̀nà pacs008 láti ṣẹ̀dá fáìlì pacs.008 tó ní ààbò ìpamọ́, tó bá àwòkọ́ṣe mu, tí a fi pamọ́ sínú òbìrìkítí BAH:
 
@@ -302,7 +302,7 @@ pacs008 wá pẹ̀lú àwọn olùfọwọsì tí a sin sí inú fún Bank Ident
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Ìsanwó Òṣùnwọ̀n Àgbáyé ní 2026: ISO 20022, Ìmúlò RTGS, àti Ọrọ̀-ajé Ìbárasọ̀rọ̀" tabindex="-1"><img alt="Àwòrán ìkọ́lé ìsanwó òṣùnwọ̀n àgbáyé fún 2026 tó ń fi ISO 20022, ìmúlò RTGS, àwọn ọ̀nà kọjá ààlà, àwọn àkókò owó wíwà, àti àwọn ìdánwò ìpinnu DLT hàn" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Ìsanwó Òṣùnwọ̀n Àgbáyé ní 2026: ISO 20022, Ìmúlò RTGS, àti Ọrọ̀-ajé Ìbárasọ̀rọ̀</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI gẹ́gẹ́ bí Ètò Ìṣiṣẹ́ Ìsanwó: Jìbìtì, Ìṣàrọ́, Ìfaradà, àti Ìbámu ní 2026" tabindex="-1"><img alt="Àwòrán ètò ìṣiṣẹ́ ìsanwó AI tó ń fi ìṣirò jìbìtì, ìṣàrọ́ ọ̀nà-pupọ̀, àsọtẹ́lẹ̀ owó wíwà, dátà ISO 20022, àyẹ̀wò ìbámu, àti àtúnṣe ìjásí hàn" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI gẹ́gẹ́ bí Ètò Ìṣiṣẹ́ Ìsanwó: Jìbìtì, Ìṣàrọ́, Ìfaradà, àti Ìbámu ní 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Ọjọ́ Ìparí Àdírẹ́sì Tó Ní Ètò pacs.008 November 2026: Èèdì Oṣù Mẹ́fà" tabindex="-1"><img alt="Àwòrán àdírẹ́sì tó ní ètò ISO 20022 pacs.008 — àwọn pápá ìránṣẹ́ ìsanwó kọjá ààlà pẹ̀lú TwnNm àti Ctry tí a tọ́ka sí" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Ọjọ́ Ìparí Àdírẹ́sì Tó Ní Ètò pacs.008 November 2026: Èèdì Oṣù Mẹ́fà</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Ọjọ́ Ìparí Àdírẹ́sì Tó Ní Ètò pacs.008 November 2026: Èèdì Oṣù Mẹ́fà" tabindex="-1"><img alt="Àwòrán àdírẹ́sì tó ní ètò ISO 20022 pacs.008: àwọn pápá ìránṣẹ́ ìsanwó kọjá ààlà pẹ̀lú TwnNm àti Ctry tí a tọ́ka sí" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Ọjọ́ Ìparí Àdírẹ́sì Tó Ní Ètò pacs.008 November 2026: Èèdì Oṣù Mẹ́fà</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

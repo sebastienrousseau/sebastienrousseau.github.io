@@ -62,6 +62,22 @@ def test_committed_maps_match_the_emitter() -> None:
         }, f"{path} is stale: run scripts/build_worker_assets.py"
 
 
+def test_no_map_is_committed_for_a_retired_locale() -> None:
+    committed = {p.stem for p in (ROOT / "worker-assets" / "slugs").glob("*.json")}
+    assert committed == set(ACTIVE)
+
+
+def test_emit_prunes_maps_of_locales_that_are_no_longer_active(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(bwa, "OUT_DIR", tmp_path)
+    (tmp_path / "slugs").mkdir()
+    (tmp_path / "slugs" / "mr.json").write_text("{}", encoding="utf-8")
+    written = bwa.emit_static_slugs(tmp_path / "i18n")
+    assert sorted(p.stem for p in written) == sorted(ACTIVE)
+    assert not (tmp_path / "slugs" / "mr.json").exists()
+
+
 def missing_targets(public: Path) -> list[str]:
     """``/<lang>/<segment>/`` targets the maps name that were not built."""
     return [

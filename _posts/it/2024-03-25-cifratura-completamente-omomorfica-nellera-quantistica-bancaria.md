@@ -16,14 +16,14 @@ keywords: "FHE, cifratura omomorfica, banking, post-quantistica, privacy, calcol
 >
 > **Punti chiave**
 >
-> - **Calcolo sicuro** — operazioni aritmetiche su ciphertext senza accesso al plaintext.
-> - **Privacy preservata** — il fornitore di calcolo non vede mai i dati in chiaro.
-> - **Casi d'uso bancari** — credit scoring delegato, ML su dati sensibili, audit conformi.
-> - **Sfide pratiche** — overhead computazionale ancora elevato, ma in calo rapido.
+> - **Calcolo sicuro**: operazioni aritmetiche su ciphertext senza accesso al plaintext.
+> - **Privacy preservata**: il fornitore di calcolo non vede mai i dati in chiaro.
+> - **Casi d'uso bancari**: credit scoring delegato, ML su dati sensibili, audit conformi.
+> - **Sfide pratiche**: overhead computazionale ancora elevato, ma in calo rapido.
 
 ---
 
-Il **cifrado completamente homomórfico (FHE — Fully Homomorphic Encryption)** promete redefinir la sicurezza dei dati in la banca e le finanzas. Permitiendo cálculos su dati cifrados, il FHE protege la confidencialidad rispetto alle amenazas convencionales e quantistiche.
+Il **cifrado completamente homomórfico (FHE: Fully Homomorphic Encryption)** promete redefinir la sicurezza dei dati in la banca e le finanzas. Permitiendo cálculos su dati cifrados, il FHE protege la confidencialidad rispetto alle amenazas convencionales e quantistiche.
 
 ## Introducción
 

@@ -1,5 +1,5 @@
 {
-  "_comment": "Hausa (ha) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Hausa (ha) home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">Bincike da rubuce-rubuce na baya-bayan nan kan kiriftografi mai jure wa kwantum, ƙaura zuwa ISO 20022 da makomar biyan kuɗi na manyan cibiyoyi.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoin ba za su iya biyan riba ba a ƙarƙashin GENIUS Act. Takardun BRSRV da BSTBL na BlackRock sun nuna hanyar kauce wa hakan: asusun kasuwar kuɗi da aka mayar token wanda ke aiki tare da stablecoin mai lasisi, don isar da riba ta wata hanya maƙwabciya mai bin doka.</p>"
     ],
     [
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Taƙaitaccen bayani na wata-wata ga manyan masu tsara tsarin banki.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, biyan kuɗi da tsaron kwantum, a bayyane.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Bincika ɗakunan karatu na ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Bincika ɗakunan karatu na ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Duba ginshiƙan kiriftografi bayan kwantum"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Duba kayan aiki"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Duba tarihin sauye-sauye"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Tabbatar da makomar banki.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Babban Manajan Samfura, Biyan Kuɗi na Manyan Cibiyoyi da API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Memba a Ƙungiyar Aiki ta EPAA kan Jure wa Kwantum</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Landan · UTC/BST kai tsaye · Tsarin lattice na NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Biyan kuɗi mai jure wa kwantum.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Daga sani zuwa aiki.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">A Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Wallafe-wallafe uku, tebur ɗaya.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Kowane labari a nan ana kuma wallafa shi a Medium a cikin wallafar fanninsa, tare da hanyar haɗi zuwa na asali.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Wallafar Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">AI mai cin gashin kai, haɗarin samfura da shugabancin AI ga bankuna da biyan kuɗi. Kowane labari a can yana da hanyar haɗi zuwa na asali a nan.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Kiriftografi bayan kwantum, sassaucin kiriftografi da biyan kuɗi mai jure wa kwantum. Kowane labari a can yana da hanyar haɗi zuwa na asali a nan.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Dandamalin cloud-native, juriyar DORA da ababen more rayuwa na banki na buɗaɗɗen tushe. Kowane labari a can yana da hanyar haɗi zuwa na asali a nan.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Adireshin imel</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Ƙwararre a AI, Banki da Ayyukan Kuɗi · Babban Manajan Samfura, Biyan Kuɗi na Manyan Cibiyoyi da API a HSBC Commercial &amp; Investment Bank · AI mai Amfani · ISO 20022 · Kiriftografi Bayan Kwantum</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Landan, Birtaniya</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Landan</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Cikakken Bincike kan AI · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Dakatar da bidiyo\" data-label-play=\"Kunna bidiyo\" hidden>Dakatar da bidiyo</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Takardar da ta biyo bayanta a Nuwamba 2026, <em>From Awareness to Action</em>, ta bayyana abin da shiri ke buƙata yanzu: babban jami'i mai ɗaukar alhaki, ƙayyadadden kimantawa ta farko da hanyar biyan kuɗi guda ɗaya da aka bibiya daga farko zuwa ƙarshe.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Wanda ya ƙirƙiri <a href=\"\\g<1>\">fakitin buɗaɗɗen tushe guda \\g<2></a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Bidiyo daga \\g<1> a \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Labarai \\g<1> a Medium</p>"
     ]
   ]
 }

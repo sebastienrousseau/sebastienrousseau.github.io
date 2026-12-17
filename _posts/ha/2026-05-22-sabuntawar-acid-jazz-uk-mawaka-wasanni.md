@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "acid jazz na UK 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, farfaɗowar jazz ta UK, jazz funk, soul jazz, wasannin jazz na London"
 language: "ha"
-excerpt: "Farfaɗowar acid jazz ta UK a 2026 ba ta neman tsohon lokaci ba — ta kasance muhalli mai rai inda Acid Jazz Records, tsofaffin mawaka, bukukuwan jazz funk, da ƙaramar mawaka masu sha'awar groove suke aiki a lokaci ɗaya."
+excerpt: "Farfaɗowar acid jazz ta UK a 2026 ba ta neman tsohon lokaci ba: ta kasance muhalli mai rai inda Acid Jazz Records, tsofaffin mawaka, bukukuwan jazz funk, da ƙaramar mawaka masu sha'awar groove suke aiki a lokaci ɗaya."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "ha_NG"
@@ -38,7 +38,7 @@ schema: "FAQPage, Article"
 seo_title: "UK Acid Jazz 2026: Mawaka, Wasanni, Albam, Farfaɗowa"
 short_name: "sebastienrousseau"
 subtitle: "Acid jazz a UK na sabuntawa ta hanyar haɗuwar tsofaffin mawaka, fitarwar Acid Jazz Records, bukukuwan jazz funk, masu saurar soul jazz, wasannin kayan kiɗa na Hammond da ƙarfi, da kuma ƙaramar mawaka ta UK jazz da ke dawo da groove zuwa tsakiyar fage."
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, biyan kuɗi na cross-border, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 theme-color: "0, 83, 191"
 title: "Sabuntawar Acid Jazz a UK: Mawaka, Wasanni, Albam na 2026"
 url: "https://sebastienrousseau.com/ha/2026-05-22-sabuntawar-acid-jazz-uk-mawaka-wasanni"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Sabuntawar acid jazz ta UK a 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, da jazz mai ƙarfin groove na UK."
+item_description: "Sabuntawar acid jazz ta UK a 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, da jazz mai ƙarfin groove na UK."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Sabuntawar acid jazz ta UK a 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, da jazz mai ƙarfin groove na UK."
+twitter_description: "Sabuntawar acid jazz ta UK a 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, da jazz mai ƙarfin groove na UK."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Farfaɗowar acid jazz ta UK a 2026 ba ta neman tsohon lokaci ba — ta kasance muhalli mai rai inda Acid Jazz Records, tsofaffin mawaka, bukukuwan jazz funk, da ƙaramar mawaka masu sha'awar groove suke aiki a lokaci ɗaya.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Farfaɗowar acid jazz ta UK a 2026 ba ta neman tsohon lokaci ba: ta kasance muhalli mai rai inda Acid Jazz Records, tsofaffin mawaka, bukukuwan jazz funk, da ƙaramar mawaka masu sha'awar groove suke aiki a lokaci ɗaya.</p>
 <p class="post-lead-heading"><strong>Mahimman bayanai</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Lakabi.</strong> Tattarawa ta 2026 na Acid Jazz Records a Bandcamp ta haɗa da Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine, da Mama Terra.</li>
@@ -107,7 +107,7 @@ Sabuntawar acid jazz ta UK a 2026 ba wani kayan tarihi da ake nuna don nostaljiy
 > **Taƙaitaccen Bayani / Mahimman Abubuwa**
 >
 > - **Acid Jazz Records ta kasance mai aiki a matsayin ginshiƙi na al'adu.** Tattarawar ta 2026 ta haɗa da Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine, da Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot sun dawo da asalin harshen lakabi zuwa al'adun fitarwa.** Presto Music ta jera *Smokin' Aces* na Bangs & Talbot a matsayin fitarwa na Acid Jazz daga 23 Janairu 2026, tana sake haɗa majagaba na acid jazz Chris Bangs da maikiyoda Mick Talbot tare da sautukan groove, funk, soul, da haɗewar duniya ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+> - **Bangs & Talbot sun dawo da asalin harshen lakabi zuwa al'adun fitarwa.** Presto Music ta jera *Smokin' Aces* na Bangs & Talbot a matsayin fitarwa na Acid Jazz daga 23 Janairu 2026, tana sake haɗa majagaba na acid jazz Chris Bangs da maikiyoda Mick Talbot tare da sautukan groove, funk, soul, da haɗewar duniya ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 > - **The Brand New Heavies da Galliano sun dawo a gaban masu sauraro na UK.** The Glasshouse ta jera The Brand New Heavies tare da baƙi na musamman Galliano a Sage One a ranar 18 Maris 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")).
 > - **The James Taylor Quartet ya kasance ginshiƙin wasan kwaikwayo mai ƙarfin Hammond.** Songkick ta jera JTQ a Ronnie Scott's a ranar 30 Mayu 2026 kuma ta bayyana ƙungiyar a matsayin ta tsakiya ga acid jazz mai ɗaci da kuma dawowar Hammond B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's")).
 > - **Tsarin shirye-shiryen biki na ci gaba da kiyaye jazz funk da soul a cikin fagen jama'a.** Mostly Jazz Funk & Soul Festival yana gudana daga 10–12 Yuli 2026 a Moseley Park tare da mawaka ciki har da Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls, da Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -131,7 +131,7 @@ Rawar lakabi ba ta ajiya kawai ba. Tana ba da ci gaba tsakanin farkon zamani da 
 
 ### 2. Bangs & Talbot Sun Tabbatar da Dalili a Studio
 
-Presto Music ta fito da *Smokin' Aces* na Bangs & Talbot a matsayin fitarwa ta Acid Jazz ta 23 Janairu 2026, tana bayyana ta a matsayin sake haɗa Chris Bangs da Mick Talbot tare da sautukan groove, funk, soul, da haɗewar ƙolorori daga Turai, Afirka, Asiya, da Amurka ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Presto Music ta fito da *Smokin' Aces* na Bangs & Talbot a matsayin fitarwa ta Acid Jazz ta 23 Janairu 2026, tana bayyana ta a matsayin sake haɗa Chris Bangs da Mick Talbot tare da sautukan groove, funk, soul, da haɗewar ƙolorori daga Turai, Afirka, Asiya, da Amurka ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 Wannan yana da muhimmanci saboda sabuntawar acid jazz na buƙatar kayan tarihi sababbi na studio, ba kawai rangadin tunawa ba. Fitarwa kamar *Smokin' Aces* ta gaya wa masu sauraro cewa sauti yana iya a tsara shi, a shirya shi, a ɗauke shi, da kuma a gyara shi yanzu.
 
@@ -163,7 +163,7 @@ Harshen kayan kiɗa na Hammond na JTQ ya kasance ɗaya daga cikin sautukan acid 
 
 ### Bangs & Talbot
 
-Chris Bangs da Mick Talbot suna ɗauke da zuriya mai zurfi. *Smokin' Aces* tana da muhimmanci saboda ta tsara acid jazz a matsayin harshen tsarawa da samarwa har yanzu mai iya shan hangen duniya ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Chris Bangs da Mick Talbot suna ɗauke da zuriya mai zurfi. *Smokin' Aces* tana da muhimmanci saboda ta tsara acid jazz a matsayin harshen tsarawa da samarwa har yanzu mai iya shan hangen duniya ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 ### Mama Terra da Kewayon Sabon Lakabi
 
@@ -224,7 +224,7 @@ Haɗin ita ce groove, ba tsattsauran lakaban nau'in kiɗa ba. Bukukuwa kamar Mos
 ## Manazarta
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 29, 2026"
-description: "Pagkatapos ng migration, ang ISO 20022 ay isang pagkakataon para sa mga payment data product — structured address, purpose code, impormasyon ng remittance, investigation message, at reconciliation bilang produkto ng bangko."
+description: "Pagkatapos ng migration, ang ISO 20022 ay isang pagkakataon para sa mga payment data product: structured address, purpose code, impormasyon ng remittance, investigation message, at reconciliation bilang produkto ng bangko."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, structured address, CBPR+, mga payment data product, purpose code, corporate treasury, reconciliation, sanctions screening, fraud detection, pacs.008, pain.001, SWIFT gpi, SEPA Instant, FedNow"
 language: "fil"
-excerpt: "Hindi proyektong tapos na ang ISO 20022 pagkatapos ng migration — simula ito ng pagkakataon para sa data product. Ang structured address, purpose code, detalye ng invoice, at masaganang status event ay nagiging produkto sa reconciliation, fraud, liquidity, at compliance. Ang tanong sa 2026 ay disiplina sa disenyo: aling payment data ang nagdadala ng aling client workflow, presyo para sa aling korporasyon."
+excerpt: "Hindi proyektong tapos na ang ISO 20022 pagkatapos ng migration: simula ito ng pagkakataon para sa data product. Ang structured address, purpose code, detalye ng invoice, at masaganang status event ay nagiging produkto sa reconciliation, fraud, liquidity, at compliance. Ang tanong sa 2026 ay disiplina sa disenyo: aling payment data ang nagdadala ng aling client workflow, presyo para sa aling korporasyon."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "fil_PH"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ang blueprint ng ISO 20022 product para sa 2026 — structured address, purpose code, payaman na remittance, reconciliation, sanctions screening, payment repair, at treasury analytics."
+item_description: "Ang blueprint ng ISO 20022 product para sa 2026: structured address, purpose code, payaman na remittance, reconciliation, sanctions screening, payment repair, at treasury analytics."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ang blueprint ng ISO 20022 product para sa 2026 — structured address, purpose code, payaman na remittance, reconciliation, sanctions screening, payment repair, at treasury analytics."
+twitter_description: "Ang blueprint ng ISO 20022 product para sa 2026: structured address, purpose code, payaman na remittance, reconciliation, sanctions screening, payment repair, at treasury analytics."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi pagsasara ng proyekto ang ISO 20022 pagkatapos ng migration — simula ito ng pagkakataon para sa data product. Ang structured address, purpose code, detalye ng invoice, investigation message, at masaganang status event ay nagiging mga produkto sa reconciliation, fraud, liquidity, compliance, at analytics na pagbabayaran ng mga korporasyon ng premium. Ang estratehikong tanong para sa mga bangko sa 2026 ay disiplina sa disenyo: aling payment data product ang nagdadala ng aling client workflow, aling kontrol ang tumatakbo sa bilis ng workflow, at paano presyuhin ang orchestration. Ang mga bangko na ituturing ang ISO 20022 bilang tapos nang migration ay mawawalan ng data dividend; ang mga bangko na ituturing ito bilang plataporma ng produkto ay magpapalago nito.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi pagsasara ng proyekto ang ISO 20022 pagkatapos ng migration: simula ito ng pagkakataon para sa data product. Ang structured address, purpose code, detalye ng invoice, investigation message, at masaganang status event ay nagiging mga produkto sa reconciliation, fraud, liquidity, compliance, at analytics na pagbabayaran ng mga korporasyon ng premium. Ang estratehikong tanong para sa mga bangko sa 2026 ay disiplina sa disenyo: aling payment data product ang nagdadala ng aling client workflow, aling kontrol ang tumatakbo sa bilis ng workflow, at paano presyuhin ang orchestration. Ang mga bangko na ituturing ang ISO 20022 bilang tapos nang migration ay mawawalan ng data dividend; ang mga bangko na ituturing ito bilang plataporma ng produkto ay magpapalago nito.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing tinik</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Totoo ang data dividend.</strong> Ang structured address + purpose code + impormasyon ng remittance + masaganang status event ay komersyal na substrate, hindi lamang mga field ng compliance.</li>
-  <li><strong>Produkto kaysa sa migration.</strong> Kapag in-flight na ang 20022, lumilipat ang tanong mula "nag-migrate ba tayo" tungo sa "aling mga data product ang itinayo natin" — reconciliation, fraud signals, liquidity forecasts, ebidensya ng compliance.</li>
-  <li><strong>Ang real-time ang susi.</strong> May halaga lamang ang data ng 20022 kung umagos ito sa bilis ng workflow tungo sa desisyon — sayang ang inilagay sa structured data kung batch report lamang.</li>
+  <li><strong>Produkto kaysa sa migration.</strong> Kapag in-flight na ang 20022, lumilipat ang tanong mula "nag-migrate ba tayo" tungo sa "aling mga data product ang itinayo natin": reconciliation, fraud signals, liquidity forecasts, ebidensya ng compliance.</li>
+  <li><strong>Ang real-time ang susi.</strong> May halaga lamang ang data ng 20022 kung umagos ito sa bilis ng workflow tungo sa desisyon: sayang ang inilagay sa structured data kung batch report lamang.</li>
   <li><strong>Nasa orchestration ang premium.</strong> Ang mga bangko na nagruruta ng data na pinayaman ng 20022 sa iisang orchestration layer ay mas mataas ang presyo kaysa sa mga bangko na nagpapadala lamang ng CSV.</li>
   <li><strong>Ang pagkakahati-hati ang kalaban.</strong> Sumisira ang per-rail / per-product silos sa cross-rail intelligence na sadyang nilayon ng 20022.</li>
 </ul>

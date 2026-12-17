@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, ikon mallakar bayanai bankuna, juriya na ICT, haɗarin tarawar cloud, bin doka na AI, AI mai haɗari"
 language: "ha"
-excerpt: "DORA, EU AI Act, GDPR, haɗarin tarawar cloud, da ikon mallakar bayanai sun haɗu zuwa tarin bin doka guda na bankuna a 2026. Tambayar dabara ita ce horon ƙira — tafiyar da bin doka, gudanar da AI, shaida ta juriya na ICT, da zaɓuɓɓukan bayanai masu cin gashin kai a matsayin gine-gine ɗaya, ba shirye-shirye biyar a layi ɗaya ba."
+excerpt: "DORA, EU AI Act, GDPR, haɗarin tarawar cloud, da ikon mallakar bayanai sun haɗu zuwa tarin bin doka guda na bankuna a 2026. Tambayar dabara ita ce horon ƙira: tafiyar da bin doka, gudanar da AI, shaida ta juriya na ICT, da zaɓuɓɓukan bayanai masu cin gashin kai a matsayin gine-gine ɗaya, ba shirye-shirye biyar a layi ɗaya ba."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "ha_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Tarin bin doka na bankuna 2026 — juriya ta DORA, gaskiya ta EU AI Act, ikon bayanai mai cin gashin kai, log ɗin AI, tarawar cloud, da shaidar ɓangare na uku."
+item_description: "Tarin bin doka na bankuna 2026: juriya ta DORA, gaskiya ta EU AI Act, ikon bayanai mai cin gashin kai, log ɗin AI, tarawar cloud, da shaidar ɓangare na uku."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Tarin bin doka na bankuna 2026 — juriya ta DORA, gaskiya ta EU AI Act, ikon bayanai mai cin gashin kai, log ɗin AI, tarawar cloud, da shaidar ɓangare na uku."
+twitter_description: "Tarin bin doka na bankuna 2026: juriya ta DORA, gaskiya ta EU AI Act, ikon bayanai mai cin gashin kai, log ɗin AI, tarawar cloud, da shaidar ɓangare na uku."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, EU AI Act, GDPR, haɗarin tarawar cloud, da dokokin ikon mallakar bayanai suna haɗuwa a 2026 zuwa tarin bin doka guda ga bankuna. Tambayar dabara ta canza daga "wace tsari za a aiwatar" zuwa "wace gine-gine ke tsara duka biyar" — tafiyar da shaida ta juriya na ICT, rabe-raben haɗari na AI, bayanan tushen doka, iyakokin tarawar ɓangare na uku, da zaɓuɓɓukan bayanai masu cin gashin kai ta cikin samfurin aiki guda da hukumomi za su iya bincika. Shirye-shirye biyar a layi ɗaya suna gina shekaru goma masu zuwa na haɗarin aiki; tsari guda mai shaida mai aunawa ne ke nasara.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> DORA, EU AI Act, GDPR, haɗarin tarawar cloud, da dokokin ikon mallakar bayanai suna haɗuwa a 2026 zuwa tarin bin doka guda ga bankuna. Tambayar dabara ta canza daga "wace tsari za a aiwatar" zuwa "wace gine-gine ke tsara duka biyar": tafiyar da shaida ta juriya na ICT, rabe-raben haɗari na AI, bayanan tushen doka, iyakokin tarawar ɓangare na uku, da zaɓuɓɓukan bayanai masu cin gashin kai ta cikin samfurin aiki guda da hukumomi za su iya bincika. Shirye-shirye biyar a layi ɗaya suna gina shekaru goma masu zuwa na haɗarin aiki; tsari guda mai shaida mai aunawa ne ke nasara.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan ɗauka</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Tsare-tsaren biyar matsala ce ta gine-gine guda.</strong> DORA (juriya na ICT) + AI Act (haɗarin samfuri) + GDPR (bayanai) + tarawar cloud + ikon mallaka ra'ayoyi ne dabam dabam na tambaya guda ta hukuma: za ka iya shaidar iko daga ƙarshe zuwa ƙarshe?</li>
-  <li><strong>Shaida ita ce abin da ake bayarwa, ba manufa ba.</strong> Hukumomi suna son kayan tarihi da za a iya bincika — rabe-raben haɗari, log ɗin abubuwan da suka faru, takardun samfuri, taswirar sub-processor — waɗanda aka samar a matsayin sakamako na ayyuka, ba a haɗa su cikin firgita kafin binciken ba.</li>
+  <li><strong>Shaida ita ce abin da ake bayarwa, ba manufa ba.</strong> Hukumomi suna son kayan tarihi da za a iya bincika (rabe-raben haɗari, log ɗin abubuwan da suka faru, takardun samfuri, taswirar sub-processor) waɗanda aka samar a matsayin sakamako na ayyuka, ba a haɗa su cikin firgita kafin binciken ba.</li>
   <li><strong>Ikon mallaka yanzu ƙuntataccen ƙira ne.</strong> Yanke shawara kan zama-bayanai, dabarar fita, da hanyoyin shari'a sun shiga gine-ginen dandamali na 2026, ba bayanan kula na shari'a ba.</li>
-  <li><strong>Gudanar da AI a ainihin lokaci yake.</strong> Rabe-raben haɗari mai girma na AI Act, sa ido bayan kasuwa, da bayar da rahoton abubuwan da suka faru suna buƙatar shaida cikin saurin tafiyar aiki — rahotanni na batch ba za su iya bi ba.</li>
+  <li><strong>Gudanar da AI a ainihin lokaci yake.</strong> Rabe-raben haɗari mai girma na AI Act, sa ido bayan kasuwa, da bayar da rahoton abubuwan da suka faru suna buƙatar shaida cikin saurin tafiyar aiki: rahotanni na batch ba za su iya bi ba.</li>
   <li><strong>Wargajewa ita ce abokin gaba.</strong> Ƙungiyoyi biyar na bin doka, kayan aiki biyar, ɗakunan ajiya biyar na shaida = gazawar binciken nan gaba. Tsari guda mai tattalin arziki mai aunawa ne ke nasara.</li>
 </ul>
 </aside>

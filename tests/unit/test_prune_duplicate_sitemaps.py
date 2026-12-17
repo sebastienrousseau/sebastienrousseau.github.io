@@ -51,7 +51,7 @@ def test_locale_news_sitemap_survives(tree: Path) -> None:
 
 
 def test_locale_plain_sitemap_is_pruned(tree: Path) -> None:
-    """Only the root sitemap.xml is real — there is no sitemap index."""
+    """Only the root sitemap.xml is real; there is no per-locale sitemap."""
     pruner.prune(tree)
     assert not (tree / "fr" / "sitemap.xml").exists()
 

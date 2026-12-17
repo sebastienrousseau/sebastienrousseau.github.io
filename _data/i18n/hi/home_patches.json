@@ -1,5 +1,5 @@
 {
-  "_comment": "Hindi (hi) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Hindi (hi) home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,8 +138,8 @@
       ">क्वांटम-सुरक्षित क्रिप्टोग्राफी, ISO 20022 माइग्रेशन और थोक भुगतानों के भविष्य पर हाल का शोध और लेखन।<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>GENIUS Act के तहत स्टेबलकॉइन उपज नहीं दे सकते। BlackRock की BRSRV और BSTBL फ़ाइलिंग्स विकल्प दिखाती हैं — एक टोकनाइज़्ड मनी-मार्केट फ़ंड जो विनियमित स्टेबलकॉइन के साथ-साथ चलता है और एक अनुपालक, समानांतर रेल के माध्यम से उपज प्रदान करता है।</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>GENIUS Act के तहत स्टेबलकॉइन उपज नहीं दे सकते। BlackRock की BRSRV और BSTBL फ़ाइलिंग्स विकल्प दिखाती हैं: एक टोकनाइज़्ड मनी-मार्केट फ़ंड जो विनियमित स्टेबलकॉइन के साथ-साथ चलता है और एक अनुपालक, समानांतर रेल के माध्यम से उपज प्रदान करता है।</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">वरिष्ठ बैंकिंग आर्किटेक्ट्स के लिए मासिक ब्रीफ़िंग।</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">एआई, भुगतान और क्वांटम सुरक्षा, सरल भाषा में।</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 लाइब्रेरियाँ देखें <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 लाइब्रेरियाँ देखें"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">पोस्ट-क्वांटम प्रिमिटिव देखें"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">टूलिंग देखें"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">चेंजलॉग देखें"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">बैंकिंग के भविष्य को सुरक्षित करना।</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">सीनियर प्रोडक्ट मैनेजर, थोक भुगतान और API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA क्वांटम-सुरक्षित कार्य समूह के सदस्य</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">लंदन · लाइव UTC/BST · NIST FIPS 203 (ML-KEM) लैटिस</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">क्वांटम-सुरक्षित भुगतान।</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">जागरूकता से कार्रवाई तक।</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Medium पर</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">तीन प्रकाशन, एक डेस्क।</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">यहाँ का हर लेख Medium पर अपने क्षेत्र के प्रकाशन में भी प्रकाशित होता है, मूल लेख के लिंक के साथ।</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium प्रकाशन</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">बैंकों और भुगतानों के लिए एजेंटिक AI, मॉडल जोखिम और AI गवर्नेंस। वहाँ का हर लेख यहाँ के मूल लेख से जुड़ा है।</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">पोस्ट-क्वांटम क्रिप्टोग्राफी, क्रिप्टो-एजिलिटी और क्वांटम-सुरक्षित भुगतान। वहाँ का हर लेख यहाँ के मूल लेख से जुड़ा है।</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">क्लाउड-नेटिव प्लेटफ़ॉर्म, DORA लचीलापन और ओपन-सोर्स बैंकिंग इन्फ्रास्ट्रक्चर। वहाँ का हर लेख यहाँ के मूल लेख से जुड़ा है।</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">ईमेल पता</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">AI, बैंकिंग और वित्तीय सेवा विशेषज्ञ · HSBC Commercial &amp; Investment Bank में सीनियर प्रोडक्ट मैनेजर, थोक भुगतान और API · एप्लाइड AI · ISO 20022 · पोस्ट-क्वांटम क्रिप्टोग्राफी</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">लंदन, यूनाइटेड किंगडम</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · लंदन</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">AI ड्यू डिलिजेंस · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"वीडियो रोकें\" data-label-play=\"वीडियो चलाएँ\" hidden>वीडियो रोकें</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">नवंबर 2026 में आया इसका अगला पत्र, <em>From Awareness to Action</em>, बताता है कि तैयारी के लिए अभी क्या आवश्यक है: एक जवाबदेह कार्यकारी, एक सीमित प्रारंभिक आकलन और एक भुगतान प्रवाह जिसे शुरू से अंत तक ट्रेस किया गया हो।</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">\\g<2> ओपन-सोर्स पैकेज</a> के निर्माता"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">\\g<2> से \\g<1> का वीडियो।</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Medium पर \\g<1> लेख</p>"
     ]
   ]
 }

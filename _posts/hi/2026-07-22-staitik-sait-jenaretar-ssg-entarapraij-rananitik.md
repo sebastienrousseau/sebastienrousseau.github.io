@@ -262,12 +262,12 @@ HTML पार्सिंग परत को एक पूर्ण इन-म
 
 ## संदर्भ
 
-- [Cloudflare, *lol-html: लो-आउटपुट-लेटेंसी स्ट्रीमिंग HTML रीराइटर*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [वह स्ट्रीमिंग, ज़ीरो-कॉपी HTML रीराइटर जिसे 0.1.0 चरण में भंगुर स्ट्रिंग हेरफेर को प्रतिस्थापित करने के लिए प्रस्तावित किया गया है।]
-- [W3C, *वेब कंटेंट एक्सेसिबिलिटी गाइडलाइन्स (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [कंपाइल-टाइम सुगम्यता गेट द्वारा प्रवर्तित स्तर AA सफलता मानदंड।]
-- [European Union, *विनियमन (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [वे ICT जोखिम-प्रबंधन और लचीलापन अनुच्छेद जिनसे सुरक्षा मुद्रा मेल खाती है।]
-- [OpenSSF, *सप्लाई-चेन लेवल्स फ़ॉर सॉफ़्टवेयर आर्टिफैक्ट्स (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [वह बिल्ड-उद्गम ढाँचा जिसे 1.0 पर सत्यापन-योग्य स्तर 3 सत्यापन के लिए लक्षित किया गया है।]
-- [Armin Ronacher, *MiniJinja टेम्पलेट इंजन*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [वह निर्भरता-हल्का इंजन जिसने Tera को प्रतिस्थापित किया और सकर्मक वृक्ष को छाँटा।]
-- [CycloneDX, *सॉफ़्टवेयर बिल ऑफ़ मैटेरियल्स विनिर्देश v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [आपूर्ति श्रृंखला ऑडिट के लिए प्रत्येक बिल्ड पर उत्सर्जित SBOM प्रारूप।]
-- [European Union, *निर्देश (EU) 2019/882 (यूरोपीय सुगम्यता अधिनियम)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [वह सुगम्यता बाध्यता जिसे संतुष्ट करने के लिए बिल्ड-टाइम WCAG गेट डिज़ाइन किया गया है।]
+- [Cloudflare, *lol-html: लो-आउटपुट-लेटेंसी स्ट्रीमिंग HTML रीराइटर*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [वह स्ट्रीमिंग, ज़ीरो-कॉपी HTML रीराइटर जिसे 0.1.0 चरण में भंगुर स्ट्रिंग हेरफेर को प्रतिस्थापित करने के लिए प्रस्तावित किया गया है।]
+- [W3C, *वेब कंटेंट एक्सेसिबिलिटी गाइडलाइन्स (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [कंपाइल-टाइम सुगम्यता गेट द्वारा प्रवर्तित स्तर AA सफलता मानदंड।]
+- [European Union, *विनियमन (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [वे ICT जोखिम-प्रबंधन और लचीलापन अनुच्छेद जिनसे सुरक्षा मुद्रा मेल खाती है।]
+- [OpenSSF, *सप्लाई-चेन लेवल्स फ़ॉर सॉफ़्टवेयर आर्टिफैक्ट्स (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [वह बिल्ड-उद्गम ढाँचा जिसे 1.0 पर सत्यापन-योग्य स्तर 3 सत्यापन के लिए लक्षित किया गया है।]
+- [Armin Ronacher, *MiniJinja टेम्पलेट इंजन*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [वह निर्भरता-हल्का इंजन जिसने Tera को प्रतिस्थापित किया और सकर्मक वृक्ष को छाँटा।]
+- [CycloneDX, *सॉफ़्टवेयर बिल ऑफ़ मैटेरियल्स विनिर्देश v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [आपूर्ति श्रृंखला ऑडिट के लिए प्रत्येक बिल्ड पर उत्सर्जित SBOM प्रारूप।]
+- [European Union, *निर्देश (EU) 2019/882 (यूरोपीय सुगम्यता अधिनियम)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [वह सुगम्यता बाध्यता जिसे संतुष्ट करने के लिए बिल्ड-टाइम WCAG गेट डिज़ाइन किया गया है।]
 
 *अंतिम समीक्षा जुलाई 2026। मूल विश्लेषण v0.0.41 पर `static-site-generator` कोडबेस के निरीक्षण पर आधारित; स्रोत उद्धृत किए गए हैं, पुनरुत्पादित नहीं। संस्करण संख्याएँ और सुविधा स्थिति तेज़ी से बदलती हैं, पुनःप्रकाशन से पूर्व रिपॉज़िटरी के विरुद्ध सत्यापित करें। CC-BY-4.0 के अंतर्गत लाइसेंस प्राप्त।*

@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # La cartera llega en diciembre. Los bancos la aceptan un año después.
 
-**Durante una década, los bancos han sido dueños del inicio de sesión.** La entidad emitía la credencial, ejecutaba la autenticación, conservaba el registro de auditoría y decidía qué significaba «verificado». El Reglamento europeo de identidad digital acaba con ese reparto sin decirlo nunca de forma directa. Obliga a cada Estado miembro a poner una cartera a disposición de la ciudadanía en diciembre de 2026, y obliga a los bancos —nombrados por sector, no por deducción— a aceptar esa cartera para la autenticación reforzada del usuario en diciembre de 2027. Entre esas dos fechas hay un año en el que la credencial existe, los clientes la llevan encima y la obligación todavía no ha mordido. La mayoría de las entidades trata ese año como holgura. Es la ventana de construcción.
+**Durante una década, los bancos han sido dueños del inicio de sesión.** La entidad emitía la credencial, ejecutaba la autenticación, conservaba el registro de auditoría y decidía qué significaba «verificado». El Reglamento europeo de identidad digital acaba con ese reparto sin decirlo nunca de forma directa. Obliga a cada Estado miembro a poner una cartera a disposición de la ciudadanía en diciembre de 2026, y obliga a los bancos (nombrados por sector, no por deducción) a aceptar esa cartera para la autenticación reforzada del usuario en diciembre de 2027. Entre esas dos fechas hay un año en el que la credencial existe, los clientes la llevan encima y la obligación todavía no ha mordido. La mayoría de las entidades trata ese año como holgura. Es la ventana de construcción.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumen del artículo">
-<p class="post-lead-tldr"><strong>Resumen.</strong> El Regulation (EU) 2024/1183 reescribió eIDAS. Importan dos fechas: antes del <strong>24 de diciembre de 2026</strong> cada Estado miembro debe facilitar al menos una cartera europea de identidad digital, y antes del <strong>24 de diciembre de 2027</strong> las partes usuarias grandes y medianas de los sectores listados —banca y servicios financieros entre ellos— deben aceptarla para la autenticación reforzada del usuario cuando el usuario lo pida. El papel del banco pasa de emisor de credenciales a parte usuaria registrada, y el registro es una condición previa jurídica, no técnica. La ingeniería no tiene nada de particular. Las consecuencias de gobernanza, responsabilidad y verificación de identidad, sí.</p>
+<p class="post-lead-tldr"><strong>Resumen.</strong> El Regulation (EU) 2024/1183 reescribió eIDAS. Importan dos fechas: antes del <strong>24 de diciembre de 2026</strong> cada Estado miembro debe facilitar al menos una cartera europea de identidad digital, y antes del <strong>24 de diciembre de 2027</strong> las partes usuarias grandes y medianas de los sectores listados, banca y servicios financieros entre ellos, deben aceptarla para la autenticación reforzada del usuario cuando el usuario lo pida. El papel del banco pasa de emisor de credenciales a parte usuaria registrada, y el registro es una condición previa jurídica, no técnica. La ingeniería no tiene nada de particular. Las consecuencias de gobernanza, responsabilidad y verificación de identidad, sí.</p>
 <p class="post-lead-heading"><strong>Ideas clave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>La aceptación se produce en los términos del usuario.</strong> La obligación se activa a petición voluntaria del usuario. Un banco no decide qué clientes pueden presentar una cartera, solo si está preparado cuando lo hagan.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Esto es derecho consolidado, a diferencia de casi todo el expediente de 2026.** El Regulation (EU) 2024/1183 está en vigor. Las fechas están fijadas en el texto en lugar de pendientes de trílogo, lo que convierte a este en uno de los pocos programas que se pueden planificar con confianza.
 > - **El banco se convierte en parte usuaria.** Es un papel jurídico definido, con una obligación de registro asociada. Es el primer régimen de identidad en el que un banco debe declarar formalmente, ante un registro público, qué pretende pedir a sus clientes.
-> - **Aceptar no es una estrategia de autenticación.** La obligación consiste en aceptar la presentación de una cartera cuando el usuario la ofrece. Qué hace el banco con la garantía resultante —y cómo la concilia con su propio modelo de riesgo— queda en manos del banco.
+> - **Aceptar no es una estrategia de autenticación.** La obligación consiste en aceptar la presentación de una cartera cuando el usuario la ofrece. Qué hace el banco con la garantía resultante, y cómo la concilia con su propio modelo de riesgo, queda en manos del banco.
 > - **Lo difícil ocurre después de que la credencial se verifique.** Una presentación criptográficamente válida le dice que el titular es quien el Estado dice que es. No le dice si es la persona que abrió la cuenta en 2014.
 
 ## Dos fechas, un intervalo
@@ -117,7 +117,7 @@ El Regulation (EU) 2024/1183 modificó el Reglamento eIDAS original, el Regulati
 
 La primera recae en los Estados miembros. Antes del **24 de diciembre de 2026**, cada uno debe poner al menos una cartera europea de identidad digital a disposición de sus ciudadanos y residentes. Es una obligación de suministro: el Estado, o la parte que designe, facilita la cartera, y a las personas físicas no se les cobra por ella.
 
-La segunda recae en las partes usuarias. Antes del **24 de diciembre de 2027**, conforme al Article 5f, las partes usuarias grandes y medianas obligadas por ley o por contrato a emplear autenticación reforzada del usuario para la identificación —y que operan en uno de los sectores listados, entre los que figuran la banca y los servicios financieros— deben aceptar la cartera cuando el usuario pida voluntariamente utilizarla.
+La segunda recae en las partes usuarias. Antes del **24 de diciembre de 2027**, conforme al Article 5f, las partes usuarias grandes y medianas obligadas por ley o por contrato a emplear autenticación reforzada del usuario para la identificación (y que operan en uno de los sectores listados, entre los que figuran la banca y los servicios financieros) deben aceptar la cartera cuando el usuario pida voluntariamente utilizarla.
 
 Median doce meses entre ambas, y el orden importa. La credencial llega primero. La obligación de aceptarla llega un año después.
 
@@ -135,7 +135,7 @@ De ahí se derivan tres consecuencias, y ninguna es un problema de ingeniería.
 
 **Los cambios de producto adquieren una dependencia de registro.** Un recorrido nuevo que necesite un atributo fuera del alcance registrado no es una tarea de sprint. Sea cual sea el plazo administrativo en cada Estado miembro, no es el mismo día.
 
-**Los bancos multijurisdiccionales se registran en más de un sitio.** Una entidad establecida en varios Estados miembros trata con varios registros. La cartera está diseñada para funcionar de forma transfronteriza —una cartera alemana funciona con una parte usuaria francesa—, pero la obligación de registro va unida al establecimiento, y la estructura del grupo determina cuántas conversaciones supone eso.
+**Los bancos multijurisdiccionales se registran en más de un sitio.** Una entidad establecida en varios Estados miembros trata con varios registros. La cartera está diseñada para funcionar de forma transfronteriza, una cartera alemana funciona con una parte usuaria francesa, pero la obligación de registro va unida al establecimiento, y la estructura del grupo determina cuántas conversaciones supone eso.
 
 ### Tabla 1: dónde queda el banco antes y después
 

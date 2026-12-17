@@ -5,7 +5,7 @@
 stylesheet hoisting, duplicate-H1 stripping, and data-table label wrapping.
 
 Split from article_furniture (Phase 4.1). Imports shared constants + _is_french
-from article_furniture (one-directional — article_furniture does not import this
+from article_furniture (one-directional: article_furniture does not import this
 module; the rest only calls the staying _is_french).
 """
 
@@ -124,7 +124,7 @@ def strip_duplicate_body_h1(html: str) -> str:
     Every dated article runs the markdown body through Static Site
     Generator with an H1 at the top. The layout *also* emits
     ``<h1>{{title}}</h1>`` in the hero band. The rendered output
-    therefore carries two H1s — WCAG 1.3.1 / 2.4.6 violation, plus a
+    therefore carries two H1s: WCAG 1.3.1 / 2.4.6 violation, plus a
     noisy duplicate headline directly above the article body.
 
     This used to strip the body H1 only when its text matched the hero
@@ -132,7 +132,7 @@ def strip_duplicate_body_h1(html: str) -> str:
     That left the drifted majority in place: ``title:`` is the short
     SEO form and the body H1 the long headline, so on 267 posts the two
     differ by wording alone and both survived. The duplicate is one of
-    *role*, not of text — a second H1 is wrong whatever it says — so the
+    *role*, not of text, a second H1 is wrong whatever it says, so the
     match is now on position rather than on content.
 
     The fix stays render-only: the markdown keeps its full headline for
@@ -169,12 +169,12 @@ def decode_entities_in_jsonld(html: str) -> str:
     entity that arrives inside it is read literally: consumers see the six
     characters ``&amp;`` in a page name rather than ``&``. The layouts embed
     ``"name":"{{title}}"`` directly inside the JSON block, and the template
-    layer fills variables with the HTML-escaped form — correct for the rest of
+    layer fills variables with the HTML-escaped form: correct for the rest of
     the page, wrong here. Measured on this corpus: 1,528 of 26,001 blocks.
 
     The decode runs on parsed **string values only**, never on the raw text.
     Unescaping the block wholesale would turn a ``&quot;`` inside a value into
-    a bare quote and break the JSON it was trying to fix — the naive version
+    a bare quote and break the JSON it was trying to fix: the naive version
     of this pass is worse than the bug.
 
     A block that does not parse is left exactly as found: this pass never
@@ -235,7 +235,7 @@ def hoist_body_link_stylesheets(html: str) -> tuple[str, int]:
     head, body = html[:head_end], html[head_end:]
 
     # Also sanitize any in-head stylesheet tags that already have the malformed
-    # attribute — a previous hoist pass may have moved them up without fixing.
+    # attribute: a previous hoist pass may have moved them up without fixing.
     head = _BODY_LINK_STYLESHEET_RE.sub(lambda m: _sanitize_link_tag(m.group(0)), head)
 
     matches = list(_BODY_LINK_STYLESHEET_RE.finditer(body))
@@ -250,7 +250,7 @@ def hoist_body_link_stylesheets(html: str) -> tuple[str, int]:
 
 
 # ---------------------------------------------------------------------------
-# Localised listing titles — 2154 of the 7004 non-EN pages served a <title>
+# Localised listing titles: 2154 of the 7004 non-EN pages served a <title>
 # byte-identical to an English page's, from four templates repeated across all
 # 34 locales: the article listing, its year archives, the six editorial-pillar
 # pages and the tag landings. Each of those pages is self-canonical and
@@ -273,8 +273,12 @@ _EN_PILLARS = {
     "Policy & resilience": "policy",
     "Open source": "open-source",
     "Banking leadership": "leadership",
+    "Culture &amp; society": "culture",
+    "Culture & society": "culture",
 }
-_YEAR_TITLE_RE = re.compile(r"^Articles &mdash; (\d{4})$|^Articles — (\d{4})$")
+_YEAR_TITLE_RE = re.compile(r"^Articles: (\d{4})$")
+# A locale's colon: full-width in Chinese and Japanese, spaced in French.
+_COLONS = {"fr": " : ", "ja": "\uff1a", "zh-hans": "\uff1a", "zh-hant": "\uff1a"}
 _LISTINGS_CACHE: dict[str, dict] = {}
 
 
@@ -297,10 +301,10 @@ def localised_listing_title(title: str, locale: str, labels: dict[str, str]) -> 
         return articles
     year = _YEAR_TITLE_RE.match(title)
     if year:
-        return f"{articles} — {year.group(1) or year.group(2)}"
+        return f"{articles}{_COLONS.get(locale, ': ')}{year.group(1)}"
     for suffix, key in (
-        (" — Editorial pillar", "Editorial pillar"),
-        (" — Articles by topic", "Articles by topic"),
+        (": Editorial pillar", "Editorial pillar"),
+        (": Articles by topic", "Articles by topic"),
     ):
         if not title.endswith(suffix):
             continue
@@ -312,7 +316,7 @@ def localised_listing_title(title: str, locale: str, labels: dict[str, str]) -> 
             # The pillar name is translated; a tag name is a canonical
             # taxonomy label and stays as it is.
             head = _pillars_for(locale).get(_EN_PILLARS.get(head, ""), head)
-        return f"{head} — {frame}"
+        return f"{head}{_COLONS.get(locale, ': ')}{frame}"
     return title
 
 
@@ -374,7 +378,7 @@ def _localise_pillar_h1(html: str, old: str, locale: str) -> str:
     """A pillar page's H1 is the bare pillar name, not the full title, so the
     title rewrite does not reach it: the title read Arabic while the visible
     heading still read "Infrastructure &amp; cryptography"."""
-    head = old.removesuffix(" — Editorial pillar")
+    head = old.removesuffix(": Editorial pillar")
     if head == old:
         return html
     translated = _pillars_for(locale).get(_EN_PILLARS.get(head, ""), head)

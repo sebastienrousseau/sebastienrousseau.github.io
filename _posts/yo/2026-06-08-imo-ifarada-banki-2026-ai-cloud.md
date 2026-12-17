@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àwòrán ìkọ́lé tó fihan Ìmọ̀ Ìfaradà Báńkì 2026 — tó so ewu AI, ewu ìkójọpọ̀ cloud, ààbò quantum-safe, ìtẹ̀síwájú ìsanwó, àti ìgbẹ́kẹ̀lé ẹgbẹ́ kẹta pàtàkì pọ̀ sí pátákó ìpamọ́ ìfaradà iṣẹ́ kan"
+banner_alt: "Àwòrán ìkọ́lé tó fihan Ìmọ̀ Ìfaradà Báńkì 2026: tó so ewu AI, ewu ìkójọpọ̀ cloud, ààbò quantum-safe, ìtẹ̀síwájú ìsanwó, àti ìgbẹ́kẹ̀lé ẹgbẹ́ kẹta pàtàkì pọ̀ sí pátákó ìpamọ́ ìfaradà iṣẹ́ kan"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Ìmọ̀ Ìfaradà Báńkì 2026: AI, Cloud, Quantum, Ìsanwó"
 short_name: "sebastienrousseau"
 subtitle: "Ìfaradà iṣẹ́ ti gbòòrò sí AI, pẹpẹ cloud, ìgbẹ́kẹ̀lé cryptography, rọ́ọ̀dù ìsanwó, àti àwọn olùpèsè ẹgbẹ́ kẹta; àwọn báńkì nílò ìmọ̀ àpapọ̀ kan."
 tags: "ìfaradà báńkì, DORA, ewu AI, ìkójọpọ̀ cloud, ewu quantum, ìfaradà ìsanwó"
-excerpt: "Ìmọ̀ ìfaradà báńkì 2026 — tó so ewu AI, ewu ìkójọpọ̀ cloud, ìṣílọ quantum-safe, ìtẹ̀síwájú ìsanwó, àti ìgbẹ́kẹ̀lé ẹgbẹ́ kẹta pàtàkì pọ̀ sí pátákó ìfaradà iṣẹ́ kan tí ìgbìmọ̀ àti alábojútó lè kà pọ̀."
+excerpt: "Ìmọ̀ ìfaradà báńkì 2026: tó so ewu AI, ewu ìkójọpọ̀ cloud, ìṣílọ quantum-safe, ìtẹ̀síwájú ìsanwó, àti ìgbẹ́kẹ̀lé ẹgbẹ́ kẹta pàtàkì pọ̀ sí pátákó ìfaradà iṣẹ́ kan tí ìgbìmọ̀ àti alábojútó lè kà pọ̀."
 theme-color: "0, 83, 191"
 title: "Ìmọ̀ Ìfaradà Báńkì ní 2026: AI, Cloud, Quantum, Ìsanwó, àti Ewu Ìkójọpọ̀ Ẹgbẹ́ Kẹta"
 url: "https://sebastienrousseau.com/yo/2026-06-08-imo-ifarada-banki-2026-ai-cloud"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìmọ̀ ìfaradà báńkì 2026 — a ń wọn ewu AI, ewu ìkójọpọ̀ cloud, ìṣílọ quantum-safe, ìtẹ̀síwájú ìsanwó, àti ìgbẹ́kẹ̀lé ẹgbẹ́ kẹta pàtàkì papọ̀, kìí ṣe gẹ́gẹ́ bí àwọn àpótí ìbámu márùn-ún ọ̀tọ̀ọ̀tọ̀.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìmọ̀ ìfaradà báńkì 2026: a ń wọn ewu AI, ewu ìkójọpọ̀ cloud, ìṣílọ quantum-safe, ìtẹ̀síwájú ìsanwó, àti ìgbẹ́kẹ̀lé ẹgbẹ́ kẹta pàtàkì papọ̀, kìí ṣe gẹ́gẹ́ bí àwọn àpótí ìbámu márùn-ún ọ̀tọ̀ọ̀tọ̀.</p>
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Ìfaradà kò sí mọ́ ní agbo ọ̀tọ̀ọ̀tọ̀.</strong> AI, cloud, cryptography, ìsanwó, àti àwọn ẹgbẹ́ kẹta jẹ́ ojú ìkùnà kan tí ó so mọ́ ara wọn — ìmọ̀ náà ń wọn ètò náà, kìí ṣe àwọn apá rẹ̀.</li>
+  <li><strong>Ìfaradà kò sí mọ́ ní agbo ọ̀tọ̀ọ̀tọ̀.</strong> AI, cloud, cryptography, ìsanwó, àti àwọn ẹgbẹ́ kẹta jẹ́ ojú ìkùnà kan tí ó so mọ́ ara wọn: ìmọ̀ náà ń wọn ètò náà, kìí ṣe àwọn apá rẹ̀.</li>
   <li><strong>Ìgbìmọ̀ olùṣàkóso nílò pátákó kan ṣoṣo.</strong> RTO, RPO, ẹ̀rí-ìmúpadàbọ̀sípò, àkókò ìdánwò ìjáde tó ṣẹ̀ṣẹ̀ wáyé, àti ìwọ̀n ìkójọpọ̀ tí a kó pọ̀ sí àkọsílẹ̀ kan tí ìgbìmọ̀ àyẹ̀wò lè kà ní ìjókòó kan.</li>
-  <li><strong>DORA ni àkómọ́ òfin tó di mọ́lẹ̀.</strong> Àkọsílẹ̀ ICT, ètò ìjáde, TLPT, àti ààlà ìkójọpọ̀ ẹgbẹ́ kẹta ló sọ ohun tí "ìmúrasílẹ̀" túmọ̀ sí ní EU — àwọn alábojútó sì ń béèrè ẹ̀rí báyìí, kìí ṣe ìtàn.</li>
+  <li><strong>DORA ni àkómọ́ òfin tó di mọ́lẹ̀.</strong> Àkọsílẹ̀ ICT, ètò ìjáde, TLPT, àti ààlà ìkójọpọ̀ ẹgbẹ́ kẹta ló sọ ohun tí "ìmúrasílẹ̀" túmọ̀ sí ní EU: àwọn alábojútó sì ń béèrè ẹ̀rí báyìí, kìí ṣe ìtàn.</li>
   <li><strong>Ìṣílọ quantum-safe jẹ́ ìwọ̀n ìfaradà iṣẹ́, kìí ṣe ìwọ̀n ààbò nìkan.</strong> Data tó pẹ́ tí a fi sílẹ̀ lónìí ni yóò kùnà ìdánwò ìfaradà ọ̀la.</li>
   <li><strong>Ìkójọpọ̀ ẹgbẹ́ kẹta ti di ti gbogbo ètò.</strong> Ìgbẹ́kẹ̀lé lórí hyperscaler kan, PSP kan, tàbí olùpèsè LLM kan ń farahàn gẹ́gẹ́ bí ààyè ìkùnà kan lórí pátákó ìfaradà.</li>
 </ul>

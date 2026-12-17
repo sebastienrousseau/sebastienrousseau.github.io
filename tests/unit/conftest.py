@@ -51,7 +51,7 @@ if str(SCRIPTS) not in sys.path:
 # Several modules invoke real builder / postbuild entry points for coverage,
 # and those write. They used to write into the real ``public/``: measured at
 # 6,497 files rewritten across a full run. That made the suite
-# order-dependent — a module reading ``public/`` after another had rewritten
+# order-dependent: a module reading ``public/`` after another had rewritten
 # it saw an incoherent build, which is why ``test_csp_strict_passes`` and
 # ``test_pages_with_eager_image_have_preload`` passed alone and failed in a
 # full run. CI hid it by partitioning the suite across shards.
@@ -63,7 +63,7 @@ if str(SCRIPTS) not in sys.path:
 # So the whole session runs inside a clone:
 #
 #   * ``chdir`` redirects everything that resolves a CWD-relative path
-#     (``Path("public")`` and friends — the common case by far).
+#     (``Path("public")`` and friends: the common case by far).
 #   * ``__file__``-anchored constants are absolute by import time, so every
 #     Path attribute on a ``scripts/`` module is repointed into the sandbox
 #     as that module appears in ``sys.modules``. Walking attributes rather
@@ -218,14 +218,14 @@ def pytest_unconfigure(config: pytest.Config) -> None:
 
 
 # ---------------------------------------------------------------------------
-# Isolation gate — the unit suite must not mutate the working tree.
+# Isolation gate: the unit suite must not mutate the working tree.
 #
 # It used to. ``test_builder_main_smoke`` invoked real builder ``main()``s
 # against the real ``public/`` for coverage and repaired CSP/SRI at module
 # teardown. Measured: 6,453 files rewritten. Any module that read the tree
 # before that teardown saw an incoherent build, which is why
 # ``test_csp_strict_passes`` and ``test_pages_with_eager_image_have_preload``
-# passed alone and failed in a full run — order-dependence CI only hid
+# passed alone and failed in a full run: order-dependence CI only hid
 # because it partitions the suite.
 #
 # Two builders anchored on ``__file__`` rather than the CWD and wrote into
@@ -246,7 +246,7 @@ _OS_DEBRIS = frozenset({".DS_Store", "Thumbs.db", "desktop.ini"})
 
 
 def _public_manifest() -> dict[str, tuple[int, int]]:
-    """(size, mtime_ns) per file. stat only — hashing 24k files would
+    """(size, mtime_ns) per file. stat only: hashing 24k files would
     cost more than the suite it guards."""
     if not PUBLIC.is_dir():
         return {}
@@ -302,7 +302,7 @@ def _working_tree_is_not_mutated() -> object:
         )
     if problems:
         raise AssertionError(
-            "unit tests mutated the working tree — they must run against a "
+            "unit tests mutated the working tree: they must run against a "
             "disposable clone instead (see test_builder_main_smoke."
             "_sandboxed_build_tree):\n  " + "\n  ".join(problems)
         )

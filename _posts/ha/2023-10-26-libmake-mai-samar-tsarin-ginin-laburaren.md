@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Oct 26, 2023"
-description: "LibMake Rust CLI tool ne da ke samar da cikakken library scaffold — Cargo.toml, src/lib.rs tare da doc templates, test da benchmark harnesses, da GitHub Actions CI — daga command guda ko versioned TOML/YAML config file."
+description: "LibMake Rust CLI tool ne da ke samar da cikakken library scaffold: Cargo.toml, src/lib.rs tare da doc templates, test da benchmark harnesses, da GitHub Actions CI: daga command guda ko versioned TOML/YAML config file."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -53,7 +53,7 @@ atom_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to
 category: "Open Source"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "LibMake Rust CLI tool ne da ke samar da cikakken library scaffold — Cargo.toml, src/lib.rs tare da doc templates, test da benchmark harnesses, da GitHub Actions CI — daga command guda ko versioned config file."
+item_description: "LibMake Rust CLI tool ne da ke samar da cikakken library scaffold: Cargo.toml, src/lib.rs tare da doc templates, test da benchmark harnesses, da GitHub Actions CI: daga command guda ko versioned config file."
 item_guid: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_pub_date: "Thu, 26 Oct 2023 11:21:00 +0000"
@@ -88,7 +88,7 @@ site_last_updated: "2023-10-26"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "LibMake Rust CLI tool ne na open-source da ke samar da cikakken library scaffold daga command guda ko TOML/YAML config file — yana ƙirƙirar Cargo.toml, src/lib.rs mai doc comments, integration test da benchmark harnesses, da GitHub Actions CI workflow da ke rufe stable/beta/nightly Rust, clippy, rustfmt da cargo-audit."
+excerpt: "LibMake Rust CLI tool ne na open-source da ke samar da cikakken library scaffold daga command guda ko TOML/YAML config file: yana ƙirƙirar Cargo.toml, src/lib.rs mai doc comments, integration test da benchmark harnesses, da GitHub Actions CI workflow da ke rufe stable/beta/nightly Rust, clippy, rustfmt da cargo-audit."
 last_reviewed: "2026-05-24"
 ---
 
@@ -97,7 +97,7 @@ last_reviewed: "2026-05-24"
 <p class="post-lead-tldr"><strong>A takaice.</strong> <a href="https://github.com/sebastienrousseau/libmake">LibMake</a> Rust CLI tool ne na open-source (<code>cargo install libmake</code>) da ke samar da production-ready library scaffold daga CLI flags ko versioned config file (TOML, YAML, JSON, ko CSV), yana ƙirƙirar cikakken project structure da Cargo.toml, src/lib.rs, tests/, benches/, da GitHub Actions CI workflow a invocation guda.</p>
 <p class="post-lead-heading"><strong>Mahimman bayanai</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Cikakken scaffold, ba Cargo.toml kawai ba.</strong> LibMake yana samar da src/lib.rs tare da module doc comments da aka riga aka cika da <code>#![doc = include_str!("../README.md")]</code>, integration test file, Criterion benchmark harness, CONTRIBUTING.md, da MIT/Apache-2.0 dual-licence files — duk abin da ake buƙata don <code>cargo test</code> da <code>cargo bench</code> su wuce nan take bayan generation.</li>
+  <li><strong>Cikakken scaffold, ba Cargo.toml kawai ba.</strong> LibMake yana samar da src/lib.rs tare da module doc comments da aka riga aka cika da <code>#![doc = include_str!("../README.md")]</code>, integration test file, Criterion benchmark harness, CONTRIBUTING.md, da MIT/Apache-2.0 dual-licence files: duk abin da ake buƙata don <code>cargo test</code> da <code>cargo bench</code> su wuce nan take bayan generation.</li>
   <li><strong>Config-file mode yana ba team-level templates dama.</strong> Commit ɗin <code>libmake.toml</code> zuwa repository yana sa scaffold generation ya zama reproducible: kowane developer yana gudu <code>libmake --config libmake.toml</code> kuma yana samun structure iri ɗaya, yana enforce conventions ba tare da shared mental checklist ba.</li>
   <li><strong>GitHub Actions workflow yana rufe cikakken Rust CI matrix.</strong> Generated workflow yana da jobs daban don testing a stable, beta da nightly toolchains, clippy linting da <code>-D warnings</code>, rustfmt format checking, da cargo-audit don dependency vulnerability scanning.</li>
   <li><strong>Za a iya override Tera templates.</strong> LibMake yana amfani da Tera templating engine a ciki; ana iya bayar da custom template directories ta <code>--template</code> flag, don haka teams masu non-standard directory layout ko ƙarin file requirements ba sa kullewa a default output.</li>
@@ -110,7 +110,7 @@ last_reviewed: "2026-05-24"
 >
 > - **[LibMake ⧉][00]** Rust CLI tool ne na open-source da ake install ta `cargo install libmake`, yana samar da cikakken library scaffold daga CLI flags ko config file (TOML, YAML, JSON, ko CSV), tare da output da ya ƙunshi Cargo.toml, source, tests, benchmarks, documentation da CI a invocation guda.
 > - **Generated project yana bin Rust API Guidelines**: module-level da item-level doc comments a src/lib.rs, `#![deny(missing_docs)]` a crate root, da README da aka haɗa da crate documentation ta `#![doc = include_str!("../README.md")]`.
-> - **Config-file mode** (`--config libmake.toml`) yana ba teams damar commit single file da ke ƙayyade library template gaba ɗaya — author, licence, categories, Rust edition, MSRV, repository URL — yana sa scaffold generation repeatable kuma diffable a Git.
+> - **Config-file mode** (`--config libmake.toml`) yana ba teams damar commit single file da ke ƙayyade library template gaba ɗaya (author, licence, categories, Rust edition, MSRV, repository URL) yana sa scaffold generation repeatable kuma diffable a Git.
 > - **GitHub Actions workflow** da LibMake ke generate yana test a stable, beta da nightly Rust toolchains, yana enforce `clippy -D warnings`, yana check `rustfmt`, kuma yana run `cargo-audit` don known CVEs a dependency tree.
 > - **Tera templates** ne ke sarrafa code generation: LibMake yana zuwa da default template set amma yana karɓar custom template directory ta `--template`, don haka non-standard project layouts da ƙarin generated files suna samun support ba tare da forking tool ba.
 
@@ -214,7 +214,7 @@ Nightly job yana da `continue-on-error: true`, don haka nightly regression ba ya
 
 ## Templating da Tera
 
-LibMake yana amfani da [Tera](https://keats.github.io/tera/) template engine — syntax mai kama da Jinja2 don Rust — don render duk generated files. Kowane template yana karɓar full config struct a matsayin context:
+LibMake yana amfani da [Tera](https://keats.github.io/tera/) template engine, syntax mai kama da Jinja2 don Rust, don render duk generated files. Kowane template yana karɓar full config struct a matsayin context:
 
 ```
 {{ name }}            → my_library
@@ -229,12 +229,12 @@ Ana support custom template directories ta `--template` flag:
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-Custom directory dole ya mirror default template structure (filenames iri ɗaya). Duk file da ke cikin custom directory yana override corresponding built-in template; files da ba su cikin custom directory suna fallback zuwa built-in version. Wannan yana ba da partial overrides — misali, maye gurbin CI workflow template kawai yayin da ake barin default src/lib.rs da Cargo.toml templates.
+Custom directory dole ya mirror default template structure (filenames iri ɗaya). Duk file da ke cikin custom directory yana override corresponding built-in template; files da ba su cikin custom directory suna fallback zuwa built-in version. Wannan yana ba da partial overrides: misali, maye gurbin CI workflow template kawai yayin da ake barin default src/lib.rs da Cargo.toml templates.
 
 ## Tambayoyin da ake yawan yi
 
 **Yaya LibMake ya bambanta da `cargo new --lib`?**
-`cargo new --lib` yana ƙirƙirar minimal project da `Cargo.toml` da `src/lib.rs` kaɗai (mai ɗauke da `#[cfg(test)]` block guda). LibMake yana generate full structure — integration tests, benchmarks, CI, CONTRIBUTING.md, dual-licence files, da src/lib.rs mai documentation mai kyau — configured da actual metadata na project maimakon placeholders.
+`cargo new --lib` yana ƙirƙirar minimal project da `Cargo.toml` da `src/lib.rs` kaɗai (mai ɗauke da `#[cfg(test)]` block guda). LibMake yana generate full structure: integration tests, benchmarks, CI, CONTRIBUTING.md, dual-licence files, da src/lib.rs mai documentation mai kyau: configured da actual metadata na project maimakon placeholders.
 
 **Za a iya amfani da LibMake da existing Cargo workspace?**
 LibMake yana generate standalone crate directory. Don ƙara generated crate zuwa existing workspace, a ƙara output path zuwa workspace `members` array a root `Cargo.toml`. LibMake ba ya modify existing workspace files.
@@ -247,12 +247,12 @@ LibMake yana karɓar kowace string don `--edition` da `--rustversion` kuma yana 
 
 ## Manazarta
 
-1. Rousseau, S. *LibMake — code generator don rage repetitive tasks da gina high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: code generator don rage repetitive tasks da gina high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — template engine da Jinja2 da Django templates suka yi tasiri a kansa*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: template engine da Jinja2 da Django templates suka yi tasiri a kansa*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Game da marubucin"><img alt="Hoton Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Babban masanin fasahar banki da ke rubutu kan AI mai amfani, ISO 20022 migration, post-quantum cryptography don financial services, da structural transformation na wholesale payments.</span><span class="author-credentials">Sama da shekaru 20 a HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Cikakken bayanin martaba</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "극적인 조명 아래 펼쳐진 건축적 기하학 — CI, Kubernetes, MCP, 금융 서비스 구성 아래에 자리한 안전한 Rust YAML 파서로서 NoyaLib의 하중 지지 역할을 상징"
+banner_alt: "극적인 조명 아래 펼쳐진 건축적 기하학: CI, Kubernetes, MCP, 금융 서비스 구성 아래에 자리한 안전한 Rust YAML 파서로서 NoyaLib의 하중 지지 역할을 상징"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -129,7 +129,7 @@ YAML은 모호한 파싱이나 스키마 위반이 수십억 달러 규모의 �
 
 YAML은 조용히 소프트웨어 엔지니어링 스택 전반의 하중 지지 구성 언어가 되었습니다. 운영 산출물을 컴파일하는 지속적 통합 (CI) 워크플로, 글로벌 클라우드 네이티브 클러스터를 오케스트레이션하는 [Kubernetes](https://kubernetes.io/docs/concepts/overview/) 매니페스트, 그리고 로컬 AI 에이전트에게 로컬 작업을 실행할 권한을 부여하는 [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) 서버 스키마를 실어 나릅니다.
 
-레거시 YAML 파서 — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — 는 두 가지 구조적 리스크를 안고 있습니다.
+레거시 YAML 파서: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): 는 두 가지 구조적 리스크를 안고 있습니다.
 
 1. **타입 강제 변환 취약점 ("Norway problem").** 레거시 파서는 종종 따옴표 없는 문자열을 강제 변환합니다. 국가 코드 `NO`를 불리언 `false`로, `yes`/`no`도 같은 방식으로 처리합니다. [YAML 1.1 vs 1.2 boolean tag](https://yaml.org/type/bool.html)를 참고하십시오. 이 동작은 치명적 시스템 장애나 조용한 보안 오구성을 유발합니다.
 2. **메모리 안전성 익스플로잇.** C/C++로 작성된 불투명한 파서는 메모리 누수와 버퍼 오버플로 익스플로잇에 노출되어 있으며, 이는 핵심 빌드 서버에서의 원격 코드 실행 (RCE)으로 이어질 수 있습니다.
@@ -239,7 +239,7 @@ G-SIBs는 여러 관할권에 걸쳐 수천 개의 마이크로서비스와 배�
 NoyaLib는 오픈소스 순수 Rust zero-unsafe YAML 1.2 파서입니다. 406개 공식 테스트 스위트를 100% 통과하고, 파싱 중 엄격한 [JSON Schema](https://json-schema.org/) 검증을 강제하며, WASM과 [MCP](https://modelcontextprotocol.io/) 바인딩을 노출합니다. AI 에이전트, Kubernetes, 금융 인프라를 위한 더 안전한 Rust YAML 스택입니다.
 
 **구성 파싱에서 zero-unsafe 설계가 왜 중요합니까?**
-C/C++로 작성된 레거시 파서 내부의 메모리 안전성 취약점 — 버퍼 오버플로, use-after-free — 은 핵심 빌드 서버에서의 원격 코드 실행으로 이어질 수 있습니다. NoyaLib의 순수 Rust 설계와 [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute)는 컴파일 시점에 이러한 취약점을 수학적으로 제거합니다.
+C/C++로 작성된 레거시 파서 내부의 메모리 안전성 취약점 (버퍼 오버플로, use-after-free) 은 핵심 빌드 서버에서의 원격 코드 실행으로 이어질 수 있습니다. NoyaLib의 순수 Rust 설계와 [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute)는 컴파일 시점에 이러한 취약점을 수학적으로 제거합니다.
 
 **무손실 Concrete Syntax Tree (CST)란 무엇이며 왜 중요합니까?**
 전통적인 파서는 주석과 형식을 버리기 때문에 AI 에이전트의 자동 편집이 파괴적으로 작용합니다. NoyaLib의 무손실 Concrete Syntax Tree는 모든 주석, 공백, 문서 행을 보존합니다. AI 어시스턴트는 개발자 맥락, 사고 후 포렌식, 감사 추적을 그대로 유지하면서 안전하게 구성 파일을 편집하고 리팩터링할 수 있습니다.

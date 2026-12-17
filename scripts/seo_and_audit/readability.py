@@ -18,7 +18,7 @@ _VOWELS = "aeiouy"
 
 
 def _vowel_groups(word: str) -> int:
-    """Count runs of vowels — one syllable nucleus per run."""
+    """Count runs of vowels: one syllable nucleus per run."""
     count = 0
     in_run = False
     for char in word:
@@ -33,12 +33,13 @@ def _vowel_groups(word: str) -> int:
 
 def _silent_ending_adjustment(word: str) -> int:
     """English spelling adds vowels that are not pronounced. Trailing silent
-    'e' ("make"), and 'es'/'ed' ("makes", "walked") — but not '-le', where the
+    'e' ("make"), and 'es'/'ed' ("makes", "walked"), but not '-le', where the
     e carries the syllable ("table")."""
     adjust = 0
-    if word.endswith("e"):
+    voiced_le = len(word) > 2 and word.endswith("le") and word[-3] not in _VOWELS
+    if word.endswith("e") and not voiced_le:
         adjust -= 1
-    if word.endswith(("es", "ed")) and not word.endswith("le"):
+    if word.endswith(("es", "ed")):
         adjust -= 1
     return adjust
 

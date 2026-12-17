@@ -1,21 +1,21 @@
 {
-  "_comment": "FR chrome patches (inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches). Extracted from build_translations.py for symmetry with _data/i18n/de/chrome_patches.json.",
+  "_comment": "FR chrome patches (inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches). Extracted from build_translations.py for symmetry with _data/i18n/de/chrome_patches.json.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Inscription à la newsletter\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — notes de recherche sur les paiements, l'IA et la cryptographie post-quantique. Pas de spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum : notes de recherche sur les paiements, l'IA et la cryptographie post-quantique. Pas de spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"vous@banque.com\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Inscription newsletter — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Inscription newsletter · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,22 +70,6 @@
       "aria-label=\"Accueil de Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
-      "<li><a href=\"/fr/a-propos/index.html\">À propos</a></li>"
-    ],
-    [
-      "<li><a href=\"?/papers/index\\.html\"?>Papers</a></li>",
-      "<li><a href=\"/fr/recherche/index.html\">Publications</a></li>"
-    ],
-    [
-      "<li><a href=\"?/topics/index\\.html\"?>Topics</a></li>",
-      "<li><a href=\"/fr/sujets/index.html\">Sujets</a></li>"
-    ],
-    [
-      "<li><a href=\"?/projects/index\\.html\"?>Projects</a></li>",
-      "<li><a href=\"/fr/projets/index.html\">Projets</a></li>"
-    ],
-    [
       "<li><a href=\"?/articles/index\\.html\"?>Articles</a></li>",
       "<li><a href=\"/fr/articles/index.html\">Articles</a></li>"
     ],
@@ -106,36 +90,8 @@
       "aria-label=\"Retour en haut\""
     ],
     [
-      "<h2 class=\"?ap-foot-title\"?>Writing</h2>",
-      "<h2 class=\"ap-foot-title\">Écrits</h2>"
-    ],
-    [
-      "<h2 class=\"?ap-foot-title\"?>Work</h2>",
-      "<h2 class=\"ap-foot-title\">Activité</h2>"
-    ],
-    [
-      "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
-      "<h2 class=\"ap-foot-title\">Réseaux</h2>"
-    ],
-    [
-      "<a href=\"?/about/index\\.html\"?>About</a>",
-      "<a href=\"/fr/a-propos/index.html\">À propos</a>"
-    ],
-    [
       "<a href=\"?/made-with-static-site-generator/index\\.html\"?>Made with Static Site Generator</a>",
       "<a href=\"/fr/concu-avec-static-site-generator/index.html\">Conçu avec Static Site Generator</a>"
-    ],
-    [
-      "<a href=\"?/papers/index\\.html\"?>Papers</a>",
-      "<a href=\"/fr/recherche/index.html\">Publications</a>"
-    ],
-    [
-      "<a href=\"?/tags/index\\.html\"?>Tags</a>",
-      "<a href=\"/fr/etiquettes/index.html\">Étiquettes</a>"
-    ],
-    [
-      "<a href=\"?/projects/index\\.html\"?>Projects</a>",
-      "<a href=\"/fr/projets/index.html\">Projets</a>"
     ],
     [
       "<a href=\"?/playlists/index\\.html\"?>Playlists</a>",
@@ -275,7 +231,7 @@
     ],
     [
       "<a href=\"/articles/index\\.html\">Read latest research</a>",
-      "<a href=\"/articles/index.html\">Lire les recherches récentes</a>"
+      "<a href=\"/fr/articles/index.html\">Lire les recherches récentes</a>"
     ],
     [
       "<a href=\"/contact/index\\.html\">Get in touch</a>",
@@ -286,18 +242,6 @@
       "<a href=\"/fr/etudes-de-cas/index.html\">Études de cas</a>"
     ],
     [
-      "<li><a href=\"?/research/index\\.html\"?>Research</a></li>",
-      "<li><a href=\"/fr/recherche/index.html\">Recherche</a></li>"
-    ],
-    [
-      "<a href=\"?/speaking/index\\.html\"?>Speaking</a>",
-      "<a href=\"/fr/speaking/index.html\">Conférences</a>"
-    ],
-    [
-      "<a href=\"?/suite/index\\.html\"?>(?:Suite|Open source)</a>",
-      "<a href=\"/fr/suite/index.html\">Suite</a>"
-    ],
-    [
       "<a href=\"?/research/index\\.html\"?>Research</a>",
       "<a href=\"/fr/recherche/index.html\">Recherche</a>"
     ],
@@ -306,64 +250,8 @@
       "<li><a href=\"/iso20022-mcp-docs/index.html\">Documentation</a></li>"
     ],
     [
-      "<li><a href=\"?/iso20022-mcp-reference/index\\.html\"?>API Reference</a></li>",
-      "<li><a href=\"/iso20022-mcp-reference/index.html\">Référence API</a></li>"
-    ],
-    [
-      "<li><a href=\"?/iso20022-mcp-recipes/index\\.html\"?>Integration Recipes</a></li>",
-      "<li><a href=\"/iso20022-mcp-recipes/index.html\">Recettes d'intégration</a></li>"
-    ],
-    [
-      "<li><a href=\"?/trust/index\\.html\"?>Trust</a></li>",
-      "<li><a href=\"/trust/index.html\">Confiance</a></li>"
-    ],
-    [
-      "aria-label=\"Toggle About submenu\"",
-      "aria-label=\"Basculer le sous-menu À propos\""
-    ],
-    [
-      "aria-label=\"Toggle (?:Library|Insights) submenu\"",
-      "aria-label=\"Basculer le sous-menu Bibliothèque\""
-    ],
-    [
-      "aria-label=\"Toggle (?:Research|Speaking) submenu\"",
-      "aria-label=\"Basculer le sous-menu Recherche\""
-    ],
-    [
-      "aria-label=\"Toggle (?:Suite|Open source) submenu\"",
-      "aria-label=\"Basculer le sous-menu Suite\""
-    ],
-    [
-      "<li><a href=\"?/trust/index\\.html\"?>Trust (?:&amp;|&) Compliance</a></li>",
-      "<li><a href=\"/trust/index.html\">Confiance et conformité</a></li>"
-    ],
-    [
-      "<li><a href=\"?/speaking/index\\.html\"?>Public Speaking</a></li>",
-      "<li><a href=\"/fr/speaking/index.html\">Conférences publiques</a></li>"
-    ],
-    [
-      "<a href=\"?/library/index\\.html\"?>(?:Library|Insights)</a>",
-      "<a href=\"/fr/bibliotheque/index.html\">Bibliothèque</a>"
-    ],
-    [
-      "<li><a href=\"?/topics/index\\.html\"?>Browse by Topic</a></li>",
-      "<li><a href=\"/fr/sujets/index.html\">Parcourir par sujet</a></li>"
-    ],
-    [
-      "<li><a href=\"?/projects/index\\.html\"?>Open Source Projects</a></li>",
-      "<li><a href=\"/fr/projets/index.html\">Projets open source</a></li>"
-    ],
-    [
       "<li><a href=\"?/playlists/index\\.html\"?>Playlists</a></li>",
       "<li><a href=\"/fr/playlists/index.html\">Playlists</a></li>"
-    ],
-    [
-      "<li><a href=\"?/research/index\\.html\"?>Whitepapers (?:&amp;|&) Reports</a></li>",
-      "<li><a href=\"/fr/recherche/index.html\">Livres blancs et rapports</a></li>"
-    ],
-    [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
-      "<li><a href=\"/fr/etudes-de-cas/index.html\">Études de cas réels</a></li>"
     ],
     [
       "aria-label=\"Share on X\"",
@@ -396,6 +284,34 @@
     [
       "<a href=\"?/editorial/index\\.html\"?>Editorial policy</a>",
       "<a href=\"/editorial/index.html\">Politique éditoriale</a>"
+    ],
+    [
+      "data-label-light=\"Light theme\" data-label-dark=\"Dark theme\" title=\"Colour scheme\">",
+      "data-label-light=\"Thème clair\" data-label-dark=\"Thème sombre\" data-aria-template=\"Apparence : {label}\" data-announce-template=\"{label} activé.\" title=\"Apparence\">"
+    ],
+    [
+      "<span class=\"visually-hidden\">Colour scheme</span>",
+      "<span class=\"visually-hidden\">Apparence</span>"
+    ],
+    [
+      "data-label-system=\"System\">System</span>",
+      "data-label-system=\"Thème du système\">Thème du système</span>"
+    ],
+    [
+      "class=\"ap-newsletter-label\">Monthly insights on AI, ISO 20022 payments and quantum security\\. Unsubscribe anytime\\.</label>",
+      "class=\"ap-newsletter-label\">Chaque mois, des analyses sur l'IA, les paiements ISO 20022 et la sécurité quantique. Désinscription à tout moment.</label>"
+    ],
+    [
+      "title=\"Hosted on 100% renewable energy \\(Cloudflare\\), estimated with the Sustainable Web Design v4 model\">Carbon: ~0\\.04 g/visit · green-hosted</a>",
+      "title=\"Hébergé à 100 % avec de l'énergie renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4\">Carbone : ~0,04 g par visite · hébergement vert</a>"
+    ],
+    [
+      "title=\"Every dated article is signed with Sigstore\\. Verify the bytes match what was published\">Verify signatures</a>",
+      "title=\"Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la version publiée\">Vérifier les signatures</a>"
+    ],
+    [
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Discover How Technology Is Changing Banking and Finance\">",
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Comment la technologie transforme la banque et la finance\">"
     ]
   ]
 }

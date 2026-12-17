@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Verlicht datacenter-rackstack bij nacht — symbool voor de inspecteerbare, agent-bestuurbare, open source edge waarop CloudCDN is gebouwd"
+banner_alt: "Verlicht datacenter-rackstack bij nacht: symbool voor de inspecteerbare, agent-bestuurbare, open source edge waarop CloudCDN is gebouwd"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Alle rechten voorbehouden."
 date: "June 11, 2026"
-description: "CloudCDN maakt van de CDN een cryptografisch beveiligd, agent-bestuurbaar edge-controlevlak — zero-trust MCP-gateway, Durable Objects, SLSA Level 3, DORA-bewijs."
+description: "CloudCDN maakt van de CDN een cryptografisch beveiligd, agent-bestuurbaar edge-controlevlak: zero-trust MCP-gateway, Durable Objects, SLSA Level 3, DORA-bewijs."
 format-detection: "telephone=no"
 hreflang: "nl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN maakt van de CDN een cryptografisch beveiligd, agent-bestuurbaar edge-controlevlak — zero-trust MCP-gateway, Durable Objects, SLSA Level 3, DORA-bewijs."
+item_description: "CloudCDN maakt van de CDN een cryptografisch beveiligd, agent-bestuurbaar edge-controlevlak: zero-trust MCP-gateway, Durable Objects, SLSA Level 3, DORA-bewijs."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN maakt van de CDN een cryptografisch beveiligd, agent-bestuurbaar edge-controlevlak — zero-trust MCP-gateway, Durable Objects, SLSA Level 3, DORA-bewijs."
+twitter_description: "CloudCDN maakt van de CDN een cryptografisch beveiligd, agent-bestuurbaar edge-controlevlak: zero-trust MCP-gateway, Durable Objects, SLSA Level 3, DORA-bewijs."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: open source AI-native edge-blauwdruk"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN is een open source blauwdruk voor de AI-native edge — een zero-trust MCP-gateway met 42 tools, atomair rate limiting via Durable Objects, WebAuthn-passkeys, ondertekende URLs, SLSA Level 3-provenance en 3.185 tests bij 100% dekking, gekoppeld aan DORA, BCBS 239 en Basel III."
+excerpt: "CloudCDN is een open source blauwdruk voor de AI-native edge: een zero-trust MCP-gateway met 42 tools, atomair rate limiting via Durable Objects, WebAuthn-passkeys, ondertekende URLs, SLSA Level 3-provenance en 3.185 tests bij 100% dekking, gekoppeld aan DORA, BCBS 239 en Basel III."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -108,11 +108,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Enterprise-technologie in 2026 wordt bepaald door de samenkomst van wereldwijd gedistribueerde serverless-uitvoering en agentische AI. Standaard-CDN's — gebouwd voor het cachen van statische bestanden en elementaire verkeersroutering — zijn structureel verouderd in een tijdperk van actieve, realtime data-orkestratie. CloudCDN is een open source blauwdruk die de edge herinricht als een actief controlevlak: serverless-runtimes, stateful coördinatie via Cloudflare Durable Objects, en een zero-trust Model Context Protocol (MCP)-gateway waarmee autonome AI-agents webinfrastructuur bedienen binnen begrensde, cryptografisch beveiligde operationele kaders.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Enterprise-technologie in 2026 wordt bepaald door de samenkomst van wereldwijd gedistribueerde serverless-uitvoering en agentische AI. Standaard-CDN's, gebouwd voor het cachen van statische bestanden en elementaire verkeersroutering, zijn structureel verouderd in een tijdperk van actieve, realtime data-orkestratie. CloudCDN is een open source blauwdruk die de edge herinricht als een actief controlevlak: serverless-runtimes, stateful coördinatie via Cloudflare Durable Objects, en een zero-trust Model Context Protocol (MCP)-gateway waarmee autonome AI-agents webinfrastructuur bedienen binnen begrensde, cryptografisch beveiligde operationele kaders.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Van statische cache naar begrensd controlevlak.</strong> CloudCDN verplaatst de operationele grens naar de edge en maakt van CDN-knooppunten actieve beleidspoorten die beveiligings-, routerings- en toegangsbeslissingen in sub-milliseconden uitvoeren.</li>
-  <li><strong>Stateful edge-coördinatie.</strong> Cloudflare Durable Objects dwingen atomair, realtime rate limiting en statecoördinatie wereldwijd af — geen gedistribueerde race-condities, geen systemisch quotamisbruik over edge-regio's heen.</li>
+  <li><strong>Stateful edge-coördinatie.</strong> Cloudflare Durable Objects dwingen atomair, realtime rate limiting en statecoördinatie wereldwijd af: geen gedistribueerde race-condities, geen systemisch quotamisbruik over edge-regio's heen.</li>
   <li><strong>Veilig agentisch infrastructuurbeheer via MCP.</strong> Een zero-trust gateway stelt 42 gespecialiseerde MCP-tools beschikbaar, waarmee AI-agents infrastructuur inspecteren, configureren en bedienen binnen cryptografisch ondertekende grenzen.</li>
   <li><strong>Toeleveringsketenbeveiliging als pipeline-deliverable.</strong> SLSA Level 3-buildprovenance via Sigstore/Cosign en 3.185 unit tests bij 100% dekking op elke release.</li>
   <li><strong>Bewijs op bestuursniveau, geen dashboards.</strong> Edge-telemetrie sluit direct aan op de bestuursverantwoordelijkheid van DORA artikel 5, BCBS 239-risicorapportage en de Basel III-kapitaalregels voor operationeel risico.</li>
@@ -133,7 +133,7 @@ Het open source referentiepunt voor dit artikel is [cloudcdn.pro ⧉](https://gi
 > - **Durable Objects maken rate limiting atomair.** Realtime, wereldwijd consistente quotahandhaving sluit het race-conditievenster dat eventueel consistente limiters openlaten voor aanvallers en haperende agents.
 > - **Agents bedienen infrastructuur via 42 begrensde MCP-tools.** Elke aanroep wordt gevalideerd tegen WebAuthn-passkeys, ondertekende payloads en OPA-beleid voordat er iets wordt uitgevoerd.
 > - **De toeleveringsketen is onderdeel van het product.** SLSA Level 3-provenance via Sigstore/Cosign koppelt elke release cryptografisch aan de geauditeerde broncode.
-> - **Telemetrie is compliance-bewijs.** Edge-operaties sluiten aan op DORA artikel 5, BCBS 239 en Basel III-kapitaal voor operationeel risico — direct, niet via rapportage achteraf.
+> - **Telemetrie is compliance-bewijs.** Edge-operaties sluiten aan op DORA artikel 5, BCBS 239 en Basel III-kapitaal voor operationeel risico: direct, niet via rapportage achteraf.
 >
 ---
 
@@ -141,7 +141,7 @@ Het open source referentiepunt voor dit artikel is [cloudcdn.pro ⧉](https://gi
 
 Enterprise-IT is in 2026 verschoven van statische infrastructuurprovisioning naar realtime, event-gedreven data-orkestratie. Twee marktkrachten drijven die verschuiving.
 
-De eerste is de opmars van agentische AI. Autonome modellen en softwareagents voeren inmiddels complexe operationele taken uit — geautomatiseerde dreigingsmitigatie, routeringsbeslissingen, realtime grootboekafstemming. Ze gebruiken geen dashboards. Ze roepen tools aan.
+De eerste is de opmars van agentische AI. Autonome modellen en softwareagents voeren inmiddels complexe operationele taken uit: geautomatiseerde dreigingsmitigatie, routeringsbeslissingen, realtime grootboekafstemming. Ze gebruiken geen dashboards. Ze roepen tools aan.
 
 De tweede is de actieve handhaving van de [Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Verordening (EU) 2022/2554 betreffende digitale operationele weerbaarheid voor de financiële sector"). Bankinstellingen kunnen niet langer leunen op ondoorzichtige, proprietaire CDN's van derden. Toezichthouders eisen volledig zicht op de softwaretoeleveringsketen, aantoonbare exitcapaciteit en onveranderbare cryptografische audittrails.
 
@@ -215,28 +215,28 @@ Voor Chief Information Security Officers vormen ondoorzichtige proprietaire CDN'
 
 CloudCDN vervangt die asymmetrie door een volledig auditeerbaar, open source vertrouwensmodel dat steunt op drie mechanismen:
 
-1. **Wiskundige buildprovenance.** Onder SLSA Level 3 wordt elke release cryptografisch gekoppeld aan de open source GitHub-repository. Een CISO kan verifiëren — wiskundig, niet contractueel — dat de binary op de wereldwijde edge-knooppunten van Cloudflare exact de geauditeerde broncode bevat.
+1. **Wiskundige buildprovenance.** Onder SLSA Level 3 wordt elke release cryptografisch gekoppeld aan de open source GitHub-repository. Een CISO kan verifiëren (wiskundig, niet contractueel) dat de binary op de wereldwijde edge-knooppunten van Cloudflare exact de geauditeerde broncode bevat.
 2. **Doorlopende, publieke beveiligingsaudits.** De codebase wordt onderworpen aan geautomatiseerde scans, publieke kwetsbaarheidsmeldingen en peer-reviewed code-audits. Obscuriteit is geen beheersmaatregel; review wel.
-3. **Geen vendor lock-in (DORA artikel 28).** DORA verplicht banken een duidelijke, geteste exitstrategie aan te tonen voor kritieke derde aanbieders. Omdat CloudCDN open source is en op standaard serverless-primitieven is gebouwd, kunnen instellingen edge-configuraties migreren van Cloudflare naar andere serverless-runtimes of private Kubernetes-clusters — en die capaciteit aantonen bij de toezichthouder.
+3. **Geen vendor lock-in (DORA artikel 28).** DORA verplicht banken een duidelijke, geteste exitstrategie aan te tonen voor kritieke derde aanbieders. Omdat CloudCDN open source is en op standaard serverless-primitieven is gebouwd, kunnen instellingen edge-configuraties migreren van Cloudflare naar andere serverless-runtimes of private Kubernetes-clusters: en die capaciteit aantonen bij de toezichthouder.
 
 ## Het bank-grade edge-patroon
 
 CloudCDN is ontworpen om te voldoen aan de compliance-standaarden van de mondiale financiële sector en koppelt technische edge-operaties direct aan de kaders die toezichthouders daadwerkelijk toetsen:
 
 - **Modelrisicobeheer ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Toezichtsrichtsnoeren voor modelrisicobeheer") / UK PRA SS1/23).** Autonome modellen die operationele taken uitvoeren, vallen onder modelrisicogovernance. De MCP-gateway van CloudCDN behandelt agentische tools als kwantitatieve modellen: strikte beleidsgrenzen, realtime logging en verplichte human-in-the-loop-overrides voor acties met grote impact.
-- **BCBS 239 (aggregatie van risicodata).** Door transactiedata aan de edge vast te leggen, te taggen en te structureren, ontstaan operationele metrieken in realtime — conform de BCBS 239-eisen voor data-integriteit, tijdigheid en traceerbaarheid richting de toezichthouder.
+- **BCBS 239 (aggregatie van risicodata).** Door transactiedata aan de edge vast te leggen, te taggen en te structureren, ontstaan operationele metrieken in realtime: conform de BCBS 239-eisen voor data-integriteit, tijdigheid en traceerbaarheid richting de toezichthouder.
 - **DORA artikel 5 (bestuursverantwoordelijkheid).** Het bestuur draagt de uiteindelijke persoonlijke aansprakelijkheid voor operationele weerbaarheid. CloudCDN vertaalt edge-telemetrie naar gekwantificeerd, verifieerbaar bewijs dat niet-technische bestuurders kunnen meenemen naar een audit met persoonlijke aansprakelijkheid.
-- **Basel III-kapitaal voor operationeel risico.** Banken houden regelgevend kapitaal aan tegen operationeel risico. Geautomatiseerde DR-failover en SLSA Level 3-provenance verlagen het operationeel risicoprofiel van de instelling — kapitaal dat op de balans behouden blijft, niet alleen een afgevinkte audit.
+- **Basel III-kapitaal voor operationeel risico.** Banken houden regelgevend kapitaal aan tegen operationeel risico. Geautomatiseerde DR-failover en SLSA Level 3-provenance verlagen het operationeel risicoprofiel van de instelling: kapitaal dat op de balans behouden blijft, niet alleen een afgevinkte audit.
 
 ## Wat dit per banktype betekent
 
 ### Mondiaal systeemrelevante banken (G-SIB's)
 
-G-SIB's verwerken enorme transactievolumes over meerdere jurisdicties. De prioriteit is het vervangen van gefragmenteerde legacy-perimetercontroles door één uniform edge-vlak. Met het CloudCDN-patroon kan een G-SIB beveiligingsbeleid, API-gateways en agentische governance wereldwijd standaardiseren — en DORA-conforme bewijspipelines genereren als bijproduct van de operatie in plaats van als kwartaalsprint.
+G-SIB's verwerken enorme transactievolumes over meerdere jurisdicties. De prioriteit is het vervangen van gefragmenteerde legacy-perimetercontroles door één uniform edge-vlak. Met het CloudCDN-patroon kan een G-SIB beveiligingsbeleid, API-gateways en agentische governance wereldwijd standaardiseren: en DORA-conforme bewijspipelines genereren als bijproduct van de operatie in plaats van als kwartaalsprint.
 
 ### Transactiebanken en corporate banks
 
-Voor transactiebanken is het klantgerichte product een bundel van uitvoeringssnelheid, beveiliging en datatransparantie. Met het CloudCDN-patroon kunnen deze banken beveiligde API-dashboards en realtime cash-trackingdiensten aanbieden aan corporate treasurers — een weerbare edge-houding die zakelijke deposito's verdedigt.
+Voor transactiebanken is het klantgerichte product een bundel van uitvoeringssnelheid, beveiliging en datatransparantie. Met het CloudCDN-patroon kunnen deze banken beveiligde API-dashboards en realtime cash-trackingdiensten aanbieden aan corporate treasurers: een weerbare edge-houding die zakelijke deposito's verdedigt.
 
 ### Regionale en kleinere banken
 
@@ -248,7 +248,7 @@ Operationele weerbaarheid is niet langer een onzichtbare backoffice-IT-metriek; 
 
 De routekaart voor senior technologieleiders is kort:
 
-1. **Maak bewijs een product.** Budgetteer voor geautomatiseerde, zelfdocumenterende pipelines aan de edge — bewijs dat de operatie zelf genereert, niet dat voor de auditor wordt samengesteld.
+1. **Maak bewijs een product.** Budgetteer voor geautomatiseerde, zelfdocumenterende pipelines aan de edge: bewijs dat de operatie zelf genereert, niet dat voor de auditor wordt samengesteld.
 2. **Stap over op stateful edge-controle.** Haal rate limiting, WAF en identiteitsverificatie van gecentraliseerde servers af en breng ze onder bij atomaire edge-primitieven.
 3. **Stel cryptografische agentische grenzen in.** Dwing zero-trust MCP-gateways af met passkey- en OPA-validatie voor elke geautomatiseerde tool-aanroep.
 4. **Eis open source build-audits.** Maak SLSA Level 3-buildprovenance een voorwaarde voor deployment, geen ambitie.
@@ -265,11 +265,11 @@ Traditionele gedistribueerde rate limiters leunen op eventuele consistentie, wat
 
 **Wat maakt CloudCDN AI-native?**
 
-De MCP-bestuurde operaties en het agent-bewuste controlemodel. Infrastructuur wordt bediend via 42 beheerde tools met cryptografische identiteit en beleidsgrenzen — ontworpen voor autonome workflows, niet alleen voor menselijke dashboards.
+De MCP-bestuurde operaties en het agent-bewuste controlemodel. Infrastructuur wordt bediend via 42 beheerde tools met cryptografische identiteit en beleidsgrenzen: ontworpen voor autonome workflows, niet alleen voor menselijke dashboards.
 
 **Vergroot open source code het risico op zero-day-exploits?**
 
-Nee. Proprietaire, closed source CDN's leunen op beveiliging door obscuriteit. De codebase van CloudCDN wordt doorlopend onderworpen aan geautomatiseerde tests, publieke peer review en SLSA Level 3-validatie — een aantoonbaar hogere vertrouwensdrempel.
+Nee. Proprietaire, closed source CDN's leunen op beveiliging door obscuriteit. De codebase van CloudCDN wordt doorlopend onderworpen aan geautomatiseerde tests, publieke peer review en SLSA Level 3-validatie: een aantoonbaar hogere vertrouwensdrempel.
 
 ## Referenties
 

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kryptografický klíčový materiál unášený do tmavě modré vody — symbol zachycení platebních zpráv ve stylu sklízej-nyní-dešifruj-později, jejichž obálky RSA a ECC nepřežijí kryptanalyticky relevantní kvantový počítač"
+banner_alt: "Kryptografický klíčový materiál unášený do tmavě modré vody: symbol zachycení platebních zpráv ve stylu sklízej-nyní-dešifruj-později, jejichž obálky RSA a ECC nepřežijí kryptanalyticky relevantní kvantový počítač"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "postkvantová kryptografie, PQC platby, krypto-agilita, sklízej nyní dešifruj později, HNDL, NIST postkvantové standardy, ML-KEM, ML-DSA, FIPS 203, FIPS 204, migrace platebních kolejnic, ISO 20022 PQC, náhrada SWIFT MT, HSM, kolaps PKI, provozní odolnost, Quantum Computing Cybersecurity Preparedness Act"
 language: "cs"
-excerpt: "Sklízej-nyní-dešifruj-později mění dnešní platební zprávy chráněné TLS v zítřejší dešifrovanou expozici. ML-KEM a ML-DSA jsou o řád větší než klíče RSA a ECC, pro něž byly starší kolejnice dimenzovány — úprava vyvolává fragmentaci, latenci a vyčerpání HSM. Architektonická volba roku 2026 zní, zda záplatovat, nebo nahradit, než vyprší regulační lhůta."
+excerpt: "Sklízej-nyní-dešifruj-později mění dnešní platební zprávy chráněné TLS v zítřejší dešifrovanou expozici. ML-KEM a ML-DSA jsou o řád větší než klíče RSA a ECC, pro něž byly starší kolejnice dimenzovány: úprava vyvolává fragmentaci, latenci a vyčerpání HSM. Architektonická volba roku 2026 zní, zda záplatovat, nebo nahradit, než vyprší regulační lhůta."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "cs_CZ"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Kryptografické obálky, které přenášejí platby SWIFT MT a ISO 20022, byly dimenzovány pro RSA-2048 a ECC. Standardizované postkvantové algoritmy NIST — ML-KEM (FIPS 203) a ML-DSA (FIPS 204) — produkují veřejné klíče a podpisy až dvacetkrát větší. Vkládání takových obsahů do starších kolejnic vyvolává fragmentaci paketů, vyčerpání HSM a chvosty latence, které provozní týmy neabsorbují. Sklízej-nyní-dešifruj-později odstraňuje možnost vyčkávat. Obhajitelnou architektonickou volbou v roce 2026 je nahrazení krypto-agilními kolejnicemi, nikoli záplatování.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Kryptografické obálky, které přenášejí platby SWIFT MT a ISO 20022, byly dimenzovány pro RSA-2048 a ECC. Standardizované postkvantové algoritmy NIST, ML-KEM (FIPS 203) a ML-DSA (FIPS 204), produkují veřejné klíče a podpisy až dvacetkrát větší. Vkládání takových obsahů do starších kolejnic vyvolává fragmentaci paketů, vyčerpání HSM a chvosty latence, které provozní týmy neabsorbují. Sklízej-nyní-dešifruj-později odstraňuje možnost vyčkávat. Obhajitelnou architektonickou volbou v roce 2026 je nahrazení krypto-agilními kolejnicemi, nikoli záplatování.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL je ztráta roku 2026, ne riziko roku 2035.</strong> Šifrovaný platební provoz zachycený dnes se dešifruje v okamžiku, kdy přijde kryptanalyticky relevantní kvantový počítač — a regulační hodiny už tikají.</li>
+  <li><strong>HNDL je ztráta roku 2026, ne riziko roku 2035.</strong> Šifrovaný platební provoz zachycený dnes se dešifruje v okamžiku, kdy přijde kryptanalyticky relevantní kvantový počítač: a regulační hodiny už tikají.</li>
   <li><strong>Problém velikosti láme starší kolejnice.</strong> Veřejné klíče ML-KEM-768 mají 1 184 bajtů; podpisy ML-DSA-65 mají 3 309 bajtů. SWIFT MT a řada implementací ISO 20022 na to nikdy nebyly dimenzovány.</li>
-  <li><strong>Úprava má trvanlivost v měsících, ne letech.</strong> Vypnutí RSA z běžících kolejnic kupuje čas na program nahrazení — samo nahrazením není.</li>
+  <li><strong>Úprava má trvanlivost v měsících, ne letech.</strong> Vypnutí RSA z běžících kolejnic kupuje čas na program nahrazení: samo nahrazením není.</li>
   <li><strong>Krypto-agilita je jedinou trvanlivou návrhovou vlastností.</strong> Volba algoritmu musí být konfiguračním parametrem, nikoli nosným předpokladem.</li>
-  <li><strong>Kolaps PKI je systémový režim selhání.</strong> Jakmile je podpisový algoritmus certifikační autority prolomen, každý certifikát pod ní přestává být důkazem — to je institucionální expozice, kterou je třeba řídit.</li>
+  <li><strong>Kolaps PKI je systémový režim selhání.</strong> Jakmile je podpisový algoritmus certifikační autority prolomen, každý certifikát pod ní přestává být důkazem: to je institucionální expozice, kterou je třeba řídit.</li>
 </ul>
 <p class="post-lead-related"><strong>Související čtení:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Kvantový kryptografický reset v roce 2026: standardy PQC, záruky QKD a migrační práce, kterou banky nemohou odložit</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Zabezpečení účetní knihy: průvodce postkvantovou migrací podnikových financí na úrovni představenstva</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">Nejlepší cloudová architektura pro rok 2026: AI-nativní, vícecloudový a kvantově uvědomělý plán pro finanční služby</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Kryptografické primitivy, které dnes v produkci autentizují každou velkoobchodní platbu — RSA, ECDSA, ECDH — mají datum expirace. Americký [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") zapsal toto datum do federálního zákona o veřejných zakázkách na konci roku 2022. [Pracovní dokument BIS č. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") zařadil stejné datum do dohledového rámce centrálních bank. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") a [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") publikovaly náhrady v srpnu 2024.
+Kryptografické primitivy, které dnes v produkci autentizují každou velkoobchodní platbu (RSA, ECDSA, ECDH) mají datum expirace. Americký [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") zapsal toto datum do federálního zákona o veřejných zakázkách na konci roku 2022. [Pracovní dokument BIS č. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") zařadil stejné datum do dohledového rámce centrálních bank. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") a [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") publikovaly náhrady v srpnu 2024.
 
 Platební infrastruktura ještě nevstřebala, co to znamená.
 
@@ -123,9 +123,9 @@ Tento článek je inženýrský argument pro nahrazení namísto úpravy. Je ps�
 
 ## Sklízej nyní, dešifruj později: model hrozby, který odstraňuje možnost vyčkávat
 
-HNDL obrací obvyklou kryptografickou časovou osu. Konvenční hodnocení rizik se ptá, kdy se hrozba materializuje. HNDL se ptá, kdy se data zachycená dnes stanou užitečnými pro protivníka. U platebních zpráv — identity příjemců, čísla účtů, strukturované údaje o platbě, sankčně-screeningové obsahy, vnitrobankovní pokyny k zúčtování — je okno citlivosti v letech až desetiletích. Většina tohoto provozu je právě teď někde zaznamenávána.
+HNDL obrací obvyklou kryptografickou časovou osu. Konvenční hodnocení rizik se ptá, kdy se hrozba materializuje. HNDL se ptá, kdy se data zachycená dnes stanou užitečnými pro protivníka. U platebních zpráv (identity příjemců, čísla účtů, strukturované údaje o platbě, sankčně-screeningové obsahy, vnitrobankovní pokyny k zúčtování) je okno citlivosti v letech až desetiletích. Většina tohoto provozu je právě teď někde zaznamenávána.
 
-[Časový plán NSA CNSA 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") dává systémům národní bezpečnosti čas do roku 2035 na dokončení přechodu. Finanční dohledové orgány postupují rychleji — [očekávání PRA k provozní odolnosti ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") nahlížejí na krypto-agilitu jako na koncentrační riziko třetí strany. Očekává se, že v roce 2026 zveřejní každá významná platební kolejnice svůj plán PQC migrace v rámci výkazu o odolnosti.
+[Časový plán NSA CNSA 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") dává systémům národní bezpečnosti čas do roku 2035 na dokončení přechodu. Finanční dohledové orgány postupují rychleji: [očekávání PRA k provozní odolnosti ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") nahlížejí na krypto-agilitu jako na koncentrační riziko třetí strany. Očekává se, že v roce 2026 zveřejní každá významná platební kolejnice svůj plán PQC migrace v rámci výkazu o odolnosti.
 
 Protivník HNDL nepotřebuje CRQC dnes. Potřebuje:
 
@@ -154,7 +154,7 @@ Tato čísla se mapují přímo na režimy selhání, na něž starší platebn�
 - **Propustnost HSM.** Podepisování ML-DSA na nainstalované flotile HSM je 3–10× pomalejší než ECDSA na operaci, na hardwaru, jehož rozpočet klíčů za sekundu už v oknech závěrečného denního zpracování běží na hranici.
 - **Hmotnost řetězce certifikátů.** Čtyřúrovňová hierarchie CA znovu vydaná s podpisy ML-DSA naroste z přibližně 6 KB na přibližně 60 KB. Za to platí každý handshake TLS na kolejnici.
 
-Cesta úpravy spočívá v individuálním třídění těchto omezení — větší buffery zde, rychlejší HSM tam, tolerance fragmentace v middleboxech. To je obhajitelný šestiměsíční most. Není to architektura.
+Cesta úpravy spočívá v individuálním třídění těchto omezení: větší buffery zde, rychlejší HSM tam, tolerance fragmentace v middleboxech. To je obhajitelný šestiměsíční most. Není to architektura.
 
 ## Úprava versus nahrazení: rozhodnutí, které definuje program
 
@@ -167,7 +167,7 @@ Poctivý rámec zní, že úprava je řízený migrační plán s krátkou trvan
 - Větší buffery MT a přísnější politiku MTU na platebních VPN.
 - Aktualizace firmwaru HSM tam, kde dodavatelé podporují PQC primitiva; plnou náhradu HSM tam, kde ne.
 
-Tu práci lze odvést. Neřeší podkladový problém, jímž je to, že SWIFT MT a řada implementací ISO 20022 kódují kryptografickou obálku uvnitř formátu zprávy, který připíná algoritmus. Další algoritmická tranzice — a ta nastane, až ML-KEM časem ukáže slabinu nebo jej nahradí nový standard — proběhne na stejných kolejnicích stejnou migrací znovu.
+Tu práci lze odvést. Neřeší podkladový problém, jímž je to, že SWIFT MT a řada implementací ISO 20022 kódují kryptografickou obálku uvnitř formátu zprávy, který připíná algoritmus. Další algoritmická tranzice (a ta nastane, až ML-KEM časem ukáže slabinu nebo jej nahradí nový standard) proběhne na stejných kolejnicích stejnou migrací znovu.
 
 Nahrazení znamená přijmout, že kryptografická vrstva není vlastností formátu zprávy. Je vlastností oddělitelné služby obálky, kterou formát zprávy volá. Konkrétně:
 
@@ -198,7 +198,7 @@ Expoziční profil se liší podle instituce. Direktivy se liší odpovídajíc�
 
 ### Globální banky
 
-Globální banky provozují největší nainstalované flotily HSM, nejdelší řetězce certifikátů a nejsložitější síťové cesty mezi protistranami. Dominantním rizikem není výběr algoritmu — je to koordinační náklad změny algoritmů napříč stovkami interních služeb a desítkami externích protistran současně.
+Globální banky provozují největší nainstalované flotily HSM, nejdelší řetězce certifikátů a nejsložitější síťové cesty mezi protistranami. Dominantním rizikem není výběr algoritmu: je to koordinační náklad změny algoritmů napříč stovkami interních služeb a desítkami externích protistran současně.
 
 Direktivou je financovat CA schopnou PQC, krypto-agilní přenosovou hranici a algoritmově parametrizovanou podpisovou službu jako práci roku 2026, dříve než se upraví jakákoli jednotlivá kolejnice. Úprava se pak stává rutinní produkční změnou v rámci známého rámce. Bez rámce každá úprava kolejnice znovu otevírá stejná architektonická rozhodnutí.
 
@@ -206,17 +206,17 @@ Direktivou je financovat CA schopnou PQC, krypto-agilní přenosovou hranici a a
 
 Regionální banky mají menší algoritmickou plochu, ale poměrně méně specializovaného personálu. Dominantním rizikem je závislost na dodavateli HSM u algoritmů, jejichž podporu dodavatel nedeklaroval.
 
-Direktivou je zapsat podporu PQC — konkrétně ML-KEM a ML-DSA s otestovanou cestou aktualizace firmwaru — do každého obnovení smlouvy o HSM od roku 2026. Banky bez této doložky zdědí vynucenou výměnu hardwaru podle harmonogramu dodavatele, nikoli vlastního.
+Direktivou je zapsat podporu PQC, konkrétně ML-KEM a ML-DSA s otestovanou cestou aktualizace firmwaru, do každého obnovení smlouvy o HSM od roku 2026. Banky bez této doložky zdědí vynucenou výměnu hardwaru podle harmonogramu dodavatele, nikoli vlastního.
 
 ### Fintechy a PSP
 
 Poskytovatelé platebních služeb a fintechy obvykle sedí mezi protistranou-bankou a obchodníkem nebo systémem koncového uživatele. Jejich kryptografickou expozicí je API hranice na obou stranách.
 
-Direktivou je publikovat hybridní TLS rozhraní — klasické plus ML-KEM — na straně k bance jako základní podmínku obchodních jednání v roce 2026. Fintech, který přichází s již demonstrovanou PQC interoperabilitou, vyhrává integrační cykly proti fintechu, který ještě nezačal.
+Direktivou je publikovat hybridní TLS rozhraní, klasické plus ML-KEM, na straně k bance jako základní podmínku obchodních jednání v roce 2026. Fintech, který přichází s již demonstrovanou PQC interoperabilitou, vyhrává integrační cykly proti fintechu, který ještě nezačal.
 
 ### Podnikoví treasurerové
 
-Treasurerové neprovozují kryptografickou infrastrukturu přímo. Spotřebovávají ji — každé bankovní API, každý zabezpečený přenos souboru, každé podepsané potvrzení závisí na PKI banky.
+Treasurerové neprovozují kryptografickou infrastrukturu přímo. Spotřebovávají ji: každé bankovní API, každý zabezpečený přenos souboru, každé podepsané potvrzení závisí na PKI banky.
 
 Direktivou je přidat do každého bankovního RFP v roce 2026 tři otázky: které PQC algoritmy banka dnes používá v zákaznicky orientovaném TLS, jaký je plán banky pro ML-DSA-podepsaná platební potvrzení a jak banka zamýšlí zachovat ověřitelnost historických podepsaných záznamů po deprekaci RSA. Banky, které tyto otázky neumějí zodpovědět, signalizují něco o své podkladové inženýrské připravenosti.
 
@@ -250,17 +250,17 @@ Banka, která čeká, zdědí migrační okno, jež kolejnice publikuje, a to je
 
 **Co je jediná věc s nejvyšší pákou, kterou financovat jako první?**
 
-Podřízená certifikační autorita schopná PQC, integrovaná do stávající PKI, která dokáže vydávat duálně algoritmické certifikáty (RSA plus ML-DSA), aniž by narušila produkční důvěru. To zakládá primitivu rotace. Vše ostatní — modernizace přenosu, plánování oddílů HSM, změny obálky zprávy — lze rozvrhnout kolem toho.
+Podřízená certifikační autorita schopná PQC, integrovaná do stávající PKI, která dokáže vydávat duálně algoritmické certifikáty (RSA plus ML-DSA), aniž by narušila produkční důvěru. To zakládá primitivu rotace. Vše ostatní (modernizace přenosu, plánování oddílů HSM, změny obálky zprávy) lze rozvrhnout kolem toho.
 
 ## Reference
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="O autorovi"><img alt="Portrét Sebastiena Rousseaua" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Seniorní bankovní technolog, který píše o aplikované AI, migraci ISO 20022, postkvantové kryptografii pro finanční služby a strukturální transformaci velkoobchodních plateb.</span><span class="author-credentials">Více než 20 let zkušeností napříč HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA a Virgin Group. <a href="/about/index.html">Úplný profil</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ Podřízená certifikační autorita schopná PQC, integrovaná do stávající 
 <h2 id="related-heading" class="related-heading">Související čtení</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="Kvantový kryptografický reset v roce 2026: standardy PQC, záruky QKD a migrační práce, kterou banky nemohou odložit" tabindex="-1"><img alt="Mapa migrace na kvantově odolnou kryptografii pro rok 2026 se standardy NIST PQC, prací na hybridních protokolech, zárukami QKD, krypto-agilitou a úrovněmi datového rizika bank" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">Kvantový kryptografický reset v roce 2026: standardy PQC, záruky QKD a migrační práce, kterou banky nemohou odložit</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Zabezpečení účetní knihy: průvodce postkvantovou migrací podnikových financí na úrovni představenstva" tabindex="-1"><img alt="Diagram cestovní mapy postkvantové migrace — infrastruktura podnikového bankovnictví přechází z RSA na ML-KEM a ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Zabezpečení účetní knihy: průvodce postkvantovou migrací podnikových financí na úrovni představenstva</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Nejlepší cloudová architektura pro rok 2026: AI-nativní, vícecloudový a kvantově uvědomělý plán pro finanční služby" tabindex="-1"><img alt="Diagram cloudové architektury se šesti pilíři pro rok 2026 — AI-nativní, vícecloud, serverless, edge, DevSecOps a udržitelný design" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Nejlepší cloudová architektura pro rok 2026: AI-nativní, vícecloudový a kvantově uvědomělý plán pro finanční služby</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Zabezpečení účetní knihy: průvodce postkvantovou migrací podnikových financí na úrovni představenstva" tabindex="-1"><img alt="Diagram cestovní mapy postkvantové migrace, infrastruktura podnikového bankovnictví přechází z RSA na ML-KEM a ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Zabezpečení účetní knihy: průvodce postkvantovou migrací podnikových financí na úrovni představenstva</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Nejlepší cloudová architektura pro rok 2026: AI-nativní, vícecloudový a kvantově uvědomělý plán pro finanční služby" tabindex="-1"><img alt="Diagram cloudové architektury se šesti pilíři pro rok 2026, AI-nativní, vícecloud, serverless, edge, DevSecOps a udržitelný design" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Nejlepší cloudová architektura pro rok 2026: AI-nativní, vícecloudový a kvantově uvědomělý plán pro finanční služby</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

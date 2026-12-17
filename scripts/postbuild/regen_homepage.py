@@ -6,19 +6,19 @@
 ``_posts/index.md`` from the top-6 most recent dated EN posts.
 
 Why: each article PR used to commit a hand-edited 6-card rotation in
-``_posts/index.md`` — every stacked PR collided on that file. By
+``_posts/index.md``: every stacked PR collided on that file. By
 deriving the cards from the actual ``_posts/YYYY-MM-DD-*.md`` files at
 build time, article PRs become additive-only and the rotation always
 reflects the on-disk truth.
 
 Algorithm:
-    1. Glob ``_posts/YYYY-MM-DD-*.md``, sort by date descending, take
-       the first 6.
+    1. Glob ``_posts/YYYY-MM-DD-*.md``, prioritise the site pillars,
+       then sort by date descending and take the first 6.
     2. For each, parse just enough frontmatter to populate one card:
        title, banner, banner_alt, tags (→ eyebrow), excerpt, date.
     3. Render the canonical ``<article class="newsroom-card">`` block
        used by Sebastien's existing homepage layout.
-    4. Find the ``<div class="newsroom-grid feat-latest-grid">`` block
+    4. Find the ``newsroom-grid feat-latest-grid`` block
        in ``_posts/index.md`` and replace its inner cards with the
        freshly-rendered set. Outer wrapper + surrounding markup are
        preserved verbatim.
@@ -40,7 +40,7 @@ INDEX = POSTS / "index.md"
 
 _DATED_RE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})-.+\.md$")
 _GRID_RE = re.compile(
-    r'(<div class="newsroom-grid feat-latest-grid">)(.*?)(</div>\s*\n\s*<div class="feat-cta-row">)',
+    r'(<div class="newsroom-grid feat-latest-grid(?: [^"]*)?"(?:\s+[^>]*)?>)(.*?)(</div>\s*\n\s*<div class="feat-cta-row">)',
     re.DOTALL,
 )
 _MONTHS = [
@@ -64,8 +64,8 @@ def _display_date(y: int, m: int, d: int) -> str:
 
 
 def _parse_minimal_frontmatter(text: str) -> dict[str, str]:
-    """Pick out only the fields we need for the card. Lightweight — no
-    YAML library — because the publish flow's check_voice.py already
+    """Pick out only the fields we need for the card. Lightweight: no
+    YAML library, because the publish flow's check_voice.py already
     validates the frontmatter shape.
     """
     out: dict[str, str] = {}
@@ -281,7 +281,7 @@ def _tldr_for(fm: dict[str, str]) -> str:
     """TL;DR preference order: description → subtitle → excerpt → title.
 
     Description is the SEO-tuned 140-160 char punchline at the top of
-    the frontmatter — exactly the right shape for a homepage card's
+    the frontmatter: exactly the right shape for a homepage card's
     one-line summary. Falls back to subtitle (editorial) or excerpt
     (longer) if a post lacks a description."""
     return fm.get("description") or fm.get("subtitle") or fm.get("excerpt") or fm.get("title", "")
@@ -290,9 +290,14 @@ def _tldr_for(fm: dict[str, str]) -> str:
 def _esc(s: str) -> str:
     """Escape user text for HTML, idempotent w.r.t. already-escaped
     ampersands. Frontmatter is hand-authored Markdown and sometimes
-    already contains ``&amp;`` — naive ``html.escape`` would turn that
+    already contains ``&amp;``: naive ``html.escape`` would turn that
     into ``&amp;amp;``, which is wrong. Unescape first, then re-escape."""
     return html.escape(html.unescape(s), quote=False)
+
+
+def _esc_attr(value: str) -> str:
+    """Escape a frontmatter value for use inside a quoted HTML attribute."""
+    return html.escape(html.unescape(value), quote=True)
 
 
 def _render_card(slug: str, year: int, month: int, day: int, fm: dict[str, str]) -> str:
@@ -305,12 +310,12 @@ def _render_card(slug: str, year: int, month: int, day: int, fm: dict[str, str])
     tldr = _tldr_for(fm)
     return (
         f'<article class="newsroom-card">\n'
-        f'<a class="newsroom-card-media" href="{href}" title="{_esc(title)}" aria-label="{_esc(title)}">\n'
-        f'<img alt="{_esc(banner_alt)}" src="{banner}" loading="lazy" decoding="async" width="600" height="600" />\n'
+        f'<a class="newsroom-card-media" href="{_esc_attr(href)}" title="{_esc_attr(title)}" aria-label="{_esc_attr(title)}">\n'
+        f'<img alt="{_esc_attr(banner_alt)}" src="{_esc_attr(banner)}" loading="lazy" decoding="async" width="600" height="600" />\n'
         f"</a>\n"
         f'<div class="newsroom-card-body">\n'
         f'<span class="newsroom-eyebrow">{_esc(eyebrow)}</span>\n'
-        f'<h3><a href="{href}">{_esc(title)}</a></h3>\n'
+        f'<h3><a href="{_esc_attr(href)}">{_esc(title)}</a></h3>\n'
         f'<p class="newsroom-meta"><time datetime="{date_iso}">{_display_date(year, month, day)}</time></p>\n'
         f'<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> {_esc(tldr)}</p>\n'
         f"</div>\n"
@@ -319,12 +324,12 @@ def _render_card(slug: str, year: int, month: int, day: int, fm: dict[str, str])
 
 
 def _collect_top_six() -> list[tuple[str, int, int, int, dict[str, str]]]:
-    """Top 3 pillar posts by date descending. Returns ``(slug, y, m, d, frontmatter)``.
+    """Return up to six posts, prioritising pillars and then newest dates.
 
-    The home page keeps a single, minimal row of the three newest pillar
-    pieces (banking, payments, post-quantum cryptography, and financial
-    regulation); off-pillar side-track articles remain in the full archive
-    at /articles/ and /changelog/."""
+    Each row is ``(slug, y, m, d, frontmatter)``. Banking, payments,
+    post-quantum cryptography and financial-regulation posts come first;
+    other posts fill any remaining spaces in the gallery.
+    """
     rows: list[tuple[str, int, int, int, dict[str, str]]] = []
     for md in POSTS.glob("*.md"):
         m = _DATED_RE.match(md.name)
@@ -338,7 +343,7 @@ def _collect_top_six() -> list[tuple[str, int, int, int, dict[str, str]]]:
             continue
         rows.append((slug, y, mo, d, fm))
     rows.sort(key=lambda r: (_is_pillar_post(r[4]), r[1], r[2], r[3], r[0]), reverse=True)
-    return rows[:3]
+    return rows[:6]
 
 
 def main() -> int:
@@ -375,11 +380,11 @@ def main() -> int:
         count=1,
     )
     if new_text == text:
-        print("regen_homepage: 6 cards rendered, no change.")
+        print(f"regen_homepage: {len(cards)} cards rendered, no change.")
         return 0
     INDEX.write_text(new_text, encoding="utf-8")
     top_titles = [c[4].get("title", c[0])[:40] for c in cards]
-    print(f"regen_homepage: rewrote 6-card grid with {top_titles[0]} on top")
+    print(f"regen_homepage: rewrote {len(cards)}-card grid with {top_titles[0]} on top")
     return 0
 
 

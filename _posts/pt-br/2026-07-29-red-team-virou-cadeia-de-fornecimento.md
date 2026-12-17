@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Designação, não autoavaliação.</strong> As autoridades competentes identificam quais entidades precisam executar TLPT, com base em importância sistêmica, porte e perfil de risco de TIC. Microempresas ficam de fora. Você não adere por vontade própria nem sai discretamente.</li>
   <li><strong>O mercado fornecedor é a restrição.</strong> O Article 27 estabelece exigências de acreditação ou de código de conduta formal, um relatório de asseguração independente e seguro de responsabilidade civil profissional cobrindo má conduta e negligência. É um conjunto pequeno de firmas, e toda entidade designada na União está no mesmo relógio de três anos.</li>
-  <li><strong>Red teams internos não sustentam o programa.</strong> São permitidos em até dois de cada três testes, sujeitos a aprovação supervisória e controle de conflito de interesses — e a inteligência de ameaças precisa vir de fora da instituição de qualquer forma.</li>
+  <li><strong>Red teams internos não sustentam o programa.</strong> São permitidos em até dois de cada três testes, sujeitos a aprovação supervisória e controle de conflito de interesses: e a inteligência de ameaças precisa vir de fora da instituição de qualquer forma.</li>
   <li><strong>Suas funções críticas terceirizadas estão no escopo.</strong> Quando uma função crítica ou importante depende de um provedor terceiro de TIC, esse provedor pode ser puxado para dentro do teste. O contrato precisa permitir isso antes da conversa de escopo, não depois.</li>
 </ul>
 <p class="post-lead-related"><strong>Leitura relacionada:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">O Índice de Resiliência Bancária em 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, o AI Act da UE e soberania de dados</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Resumo executivo**
 >
 > - **O regime agora está especificado, não esboçado.** O Commission Delegated Regulation (EU) 2025/1190, publicado no Jornal Oficial em 18 de junho de 2025, complementa o Article 26 do DORA com normas técnicas regulatórias que cobrem escopo, metodologia, resultados, uso de prestadores internos e cooperação supervisória, incluindo reconhecimento mútuo entre Estados-Membros.
-> - **O TIBER-EU é o substrato.** O regime foi construído sobre o arcabouço europeu de red teaming ético baseado em inteligência de ameaças, então instituições com experiência em TIBER não partem do zero — mas a participação no TIBER era voluntária e esta obrigação não é.
+> - **O TIBER-EU é o substrato.** O regime foi construído sobre o arcabouço europeu de red teaming ético baseado em inteligência de ameaças, então instituições com experiência em TIBER não partem do zero: mas a participação no TIBER era voluntária e esta obrigação não é.
 > - **Três anos são o piso, não o plano.** As entidades designadas testam pelo menos a cada três anos as funções críticas, e uma autoridade competente pode elevar ou reduzir essa frequência conforme o perfil de risco da entidade.
-> - **O teste é só metade da entrega.** Um TLPT produz evidência supervisória. Os artefatos — justificativa de escopo, inteligência de ameaças, narrativa de ataque, remediação e reteste — são o resultado que importa, e precisam ser construídos durante o exercício, não montados depois.
+> - **O teste é só metade da entrega.** Um TLPT produz evidência supervisória. Os artefatos (justificativa de escopo, inteligência de ameaças, narrativa de ataque, remediação e reteste) são o resultado que importa, e precisam ser construídos durante o exercício, não montados depois.
 
 ## O que muda de fato quando um teste vira um TLPT
 
@@ -158,9 +158,9 @@ Instituições que tratam a contratação de prestadores como sourcing rotineiro
 
 Bancos com capacidade ofensiva madura perguntam, com razão, se a equipe interna consegue absorver isso. Em parte.
 
-Prestadores internos são permitidos, sujeitos a aprovação supervisória, recursos adequados e gestão de conflito de interesses — mas com dois limites duros. Prestadores externos precisam ser contratados a cada três testes, então uma equipe interna cobre no máximo dois ciclos em três. E o provedor de inteligência de ameaças precisa ser externo à instituição **em todos os testes**, inclusive naqueles que a equipe interna executa.
+Prestadores internos são permitidos, sujeitos a aprovação supervisória, recursos adequados e gestão de conflito de interesses: mas com dois limites duros. Prestadores externos precisam ser contratados a cada três testes, então uma equipe interna cobre no máximo dois ciclos em três. E o provedor de inteligência de ameaças precisa ser externo à instituição **em todos os testes**, inclusive naqueles que a equipe interna executa.
 
-Essa segunda regra é a mais interessante, porque não trata realmente de capacidade. Uma função interna de inteligência sabe quais conclusões seriam inconvenientes. Exigir que a inteligência venha de fora é uma defesa estrutural contra um red team que discretamente testa aquilo que a organização já se sente confortável em ver testado — o modo de falha que torna um exercício tranquilizador em vez de informativo.
+Essa segunda regra é a mais interessante, porque não trata realmente de capacidade. Uma função interna de inteligência sabe quais conclusões seriam inconvenientes. Exigir que a inteligência venha de fora é uma defesa estrutural contra um red team que discretamente testa aquilo que a organização já se sente confortável em ver testado: o modo de falha que torna um exercício tranquilizador em vez de informativo.
 
 A consequência prática de planejamento: construa a capacidade interna para os ciclos que ela pode atender, mas trate a inteligência externa como uma linha permanente de custo, não periódica.
 
@@ -172,7 +172,7 @@ Para um banco de atacado, isso não é nota de rodapé. As funções críticas e
 
 1. **O contrato permite?** Cláusulas de direito de teste escritas para avaliações convencionais muitas vezes não contemplam um red team orientado por inteligência operando contra produção sem que a equipe de operações do provedor seja avisada.
 2. **Quem carrega o risco se o teste causar um incidente?** Entre o banco, o prestador de testes e o provedor, isso precisa ficar resolvido por escrito antes do escopo, não negociado sob pressão de tempo depois que a janela de teste já foi reservada.
-3. **O provedor consegue atender todos ao mesmo tempo?** Um provedor concentrado que atende muitas entidades designadas enfrenta a mesma demanda sincronizada que o mercado de prestadores enfrenta — e não tem obrigação nenhuma de priorizar você.
+3. **O provedor consegue atender todos ao mesmo tempo?** Um provedor concentrado que atende muitas entidades designadas enfrenta a mesma demanda sincronizada que o mercado de prestadores enfrenta: e não tem obrigação nenhuma de priorizar você.
 
 O trabalho de cláusula tem prazo de maturação maior que o do teste. Ele pertence ao modelo de renovação agora, pela mesma razão e pela mesma lógica de qualquer outro direito supervisório de acesso.
 
@@ -191,7 +191,7 @@ Três compromissos separam um exercício que produz evidência de um que produz 
 ## O manual operacional
 
 1. **Determine se você espera ser designado, e planeje como se fosse.** O prazo de contratação é longo o bastante para que esperar a notificação formal seja a opção cara.
-2. **Coloque a contratação de prestadores num plano trienal, não num cronograma de projeto.** Qualifique um painel contra as condições do Article 27 — acreditação ou adesão a código, relatório de asseguração, cobertura de responsabilidade civil — bem antes de precisar de uma janela.
+2. **Coloque a contratação de prestadores num plano trienal, não num cronograma de projeto.** Qualifique um painel contra as condições do Article 27 (acreditação ou adesão a código, relatório de asseguração, cobertura de responsabilidade civil) bem antes de precisar de uma janela.
 3. **Contrate inteligência de ameaças externa como arranjo permanente.** Ela é exigida em todos os ciclos, independentemente de quem executa o teste, portanto não é custo variável.
 4. **Corrija as cláusulas com terceiros neste trimestre.** Direito de teste, obrigações de participação, alocação do risco de incidente. É o item de maior prazo de maturação em toda esta lista, e não é tarefa de engenharia.
 5. **Eleve a fidelidade da telemetria de detecção antes do primeiro exercício.** O pacote de evidência vale apenas o que foi registrado enquanto o red team operava.
@@ -202,7 +202,7 @@ As instituições que vão lidar bem com isso não são as que têm o red team i
 ## Perguntas frequentes
 
 **Toda entidade regulada pelo DORA precisa executar TLPT?**  
-Não. As autoridades competentes identificam as entidades obrigadas a executá-lo, com base em importância sistêmica, porte e perfil de risco de TIC, e microempresas ficam excluídas. Entidades não designadas continuam sujeitas aos requisitos gerais de testes de resiliência operacional digital do DORA — a expectativa não desaparece, apenas o regime formal.
+Não. As autoridades competentes identificam as entidades obrigadas a executá-lo, com base em importância sistêmica, porte e perfil de risco de TIC, e microempresas ficam excluídas. Entidades não designadas continuam sujeitas aos requisitos gerais de testes de resiliência operacional digital do DORA: a expectativa não desaparece, apenas o regime formal.
 
 **Com que frequência uma entidade designada precisa testar?**  
 Pelo menos a cada três anos, cobrindo funções críticas ou importantes. Uma autoridade competente pode exigir frequência maior ou menor conforme o perfil de risco da entidade e as circunstâncias operacionais.
@@ -211,7 +211,7 @@ Pelo menos a cada três anos, cobrindo funções críticas ou importantes. Uma a
 Em até dois de cada três testes, sujeito a aprovação supervisória, recursos adequados e gestão de conflito de interesses; prestadores de testes externos precisam ser contratados a cada terceiro teste. Separadamente, e em todos os ciclos, o provedor de inteligência de ameaças precisa ser externo à instituição.
 
 **Nossos provedores terceirizados precisam participar?**  
-Podem ser obrigados a isso. Quando uma função crítica ou importante depende de um provedor terceiro de TIC, os sistemas desse provedor podem cair no escopo do teste e o provedor pode ser obrigado a participar — e é por isso que o direito de teste e a alocação do risco de incidente precisam ficar resolvidos contratualmente com antecedência.
+Podem ser obrigados a isso. Quando uma função crítica ou importante depende de um provedor terceiro de TIC, os sistemas desse provedor podem cair no escopo do teste e o provedor pode ser obrigado a participar: e é por isso que o direito de teste e a alocação do risco de incidente precisam ficar resolvidos contratualmente com antecedência.
 
 **Já rodamos exercícios TIBER-EU. Estamos em conformidade?**  
 Vocês estão bem posicionados, porque o regime se apoia no mesmo arcabouço, mas os dois não são equivalentes. A participação no TIBER era voluntária; a obrigação do DORA é supervisionada, tem cadência obrigatória e vem com as condições específicas de prestadores de testes e os arranjos de reconhecimento transfronteiriço estabelecidos nas normas técnicas regulatórias.

@@ -12,14 +12,14 @@ keywords: "OpenVoice, clonazione vocale, sintesi vocale, TTS, open source, deepf
 
 ---
 
-> **TL;DR.** OpenVoice è un toolkit open source che permette la clonazione vocale con pochi secondi di campione. Una capacità con grandi applicazioni — e altrettanto grandi rischi di abuso.
+> **TL;DR.** OpenVoice è un toolkit open source che permette la clonazione vocale con pochi secondi di campione. Una capacità con grandi applicazioni: e altrettanto grandi rischi di abuso.
 >
 > **Punti chiave**
 >
-> - **Clonazione veloce** — voci di qualità da pochi secondi di campione audio.
-> - **Controllo del tono** — modifica indipendente di emozione, accento e stile.
-> - **Applicazioni positive** — accessibilità, doppiaggio, creazione contenuti.
-> - **Rischi di abuso** — frodi vocali nel banking, disinformazione: il rilevamento di deepfake diventa critico.
+> - **Clonazione veloce**: voci di qualità da pochi secondi di campione audio.
+> - **Controllo del tono**: modifica indipendente di emozione, accento e stile.
+> - **Applicazioni positive**: accessibilità, doppiaggio, creazione contenuti.
+> - **Rischi di abuso**: frodi vocali nel banking, disinformazione: il rilevamento di deepfake diventa critico.
 
 ---
 

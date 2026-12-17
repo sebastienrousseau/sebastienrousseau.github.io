@@ -1,7 +1,8 @@
 ---
+topic_clusters: "post-quantum-cryptography, operational-resilience-dora"
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract digital boardroom table dissolving into quantum lattices — visualising the strategic governance required to migrate core banking infrastructure to FIPS 203 and 204"
+banner_alt: "Abstract digital boardroom table dissolving into quantum lattices: visualising the strategic governance required to migrate core banking infrastructure to FIPS 203 and 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -170,10 +171,10 @@ graph TD
 
 ## Conclusion
 
-The cryptographic estate of a Tier-1 bank is no longer a CISO concern. It is fiduciary infrastructure. NIST FIPS 203 and 204 set the algorithms; DORA Article 5 sets the accountability surface; SM&CR pins it to a named senior manager. The scorecard above — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — gives a board the four numbers it needs to govern that estate without having to read the cryptographic code.
+The cryptographic estate of a Tier-1 bank is no longer a CISO concern. It is fiduciary infrastructure. NIST FIPS 203 and 204 set the algorithms; DORA Article 5 sets the accountability surface; SM&CR pins it to a named senior manager. The scorecard above (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) gives a board the four numbers it needs to govern that estate without having to read the cryptographic code.
 
 The number that matters most is HNDL Exposure. Every legacy-encrypted record sitting in a wholesale-payments archive today will be readable on the day the first cryptographically relevant quantum computer is shipped. The countdown is silent and asymmetric: defenders can only act on the data they hold, adversaries can act on data they already exfiltrated years ago. A 30-year corporate bond contract encrypted with RSA-2048 in 2024 is a contract that loses its confidentiality guarantee the day a CRQC goes live.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) and its peers turn this from a multi-year platform rewrite into a configuration change. The board's job is not to write the code. The board's job is to demand that the Crypto-Agility Readiness Index — the share of core applications behind an abstracted cryptographic interface — moves through 85 % within twelve months, and to read the quarterly scorecard.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) and its peers turn this from a multi-year platform rewrite into a configuration change. The board's job is not to write the code. The board's job is to demand that the Crypto-Agility Readiness Index, the share of core applications behind an abstracted cryptographic interface, moves through 85 % within twelve months, and to read the quarterly scorecard.
 
 <p class="post-reviewed">Last reviewed <time datetime="2026-06-29">2026-06-29</time>.</p>

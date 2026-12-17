@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "런던에서 열린 Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 무대 전경 — 양자 기술이 물리학 연구에서 기업용 워크플로로 전환되는 흐름을 상징"
+banner_alt: "런던에서 열린 Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 무대 전경: 양자 기술이 물리학 연구에서 기업용 워크플로로 전환되는 흐름을 상징"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 이사회 시사점 — 13억 달러 자금 급증, 무리 없는 하이브리드 스택, 양자내성 암호 이전의 시급성, 양자 센싱의 상업화, 그리고 기다림이 자초한 실책이라는 HSBC의 단호한 지침."
+description: "Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 이사회 시사점: 13억 달러 자금 급증, 무리 없는 하이브리드 스택, 양자내성 암호 이전의 시급성, 양자 센싱의 상업화, 그리고 기다림이 자초한 실책이라는 HSBC의 단호한 지침."
 format-detection: "telephone=no"
 hreflang: "ko"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 이사회 시사점 — 13억 달러 자금 급증, 무리 없는 하이브리드 스택, 양자내성 암호 이전의 시급성, 양자 센싱의 상업화, 그리고 기다림이 자초한 실책이라는 HSBC의 단호한 지침."
+item_description: "Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 이사회 시사점: 13억 달러 자금 급증, 무리 없는 하이브리드 스택, 양자내성 암호 이전의 시급성, 양자 센싱의 상업화, 그리고 기다림이 자초한 실책이라는 HSBC의 단호한 지침."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 이사회 시사점 — 13억 달러 자금 급증, 무리 없는 하이브리드 스택, 양자내성 암호 이전의 시급성, 양자 센싱의 상업화, 그리고 기다림이 자초한 실책이라는 HSBC의 단호한 지침."
+twitter_description: "Economist Impact 제5회 Commercialising Quantum Global 2026 정상회의의 이사회 시사점: 13억 달러 자금 급증, 무리 없는 하이브리드 스택, 양자내성 암호 이전의 시급성, 양자 센싱의 상업화, 그리고 기다림이 자초한 실책이라는 HSBC의 단호한 지침."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -228,7 +228,7 @@ Commercialising Quantum Global 2026 정상회의의 통찰을 즉각적 사업 �
 ## 07. 자주 묻는 질문
 
 **"harvest now, decrypt later" (SNDL)란 무엇이며, 왜 오늘 중요한가요?**
-SNDL은 암호학적으로 유효한 양자 컴퓨터가 등장하는 시점에 복호화할 의도로 오늘 암호화된 데이터를 가로채 저장하는 행위입니다. 장기 보존 민감 데이터셋 — 지적 재산, 고객 기록, 정부 통신 — 은 이미 표적이 되고 있습니다. NIST ML-KEM으로의 이전은 이사회가 미룰 수 없는 수탁자 결정입니다.
+SNDL은 암호학적으로 유효한 양자 컴퓨터가 등장하는 시점에 복호화할 의도로 오늘 암호화된 데이터를 가로채 저장하는 행위입니다. 장기 보존 민감 데이터셋 (지적 재산, 고객 기록, 정부 통신) 은 이미 표적이 되고 있습니다. NIST ML-KEM으로의 이전은 이사회가 미룰 수 없는 수탁자 결정입니다.
 
 **컴퓨팅이 아닌 양자 센싱이 첫 상업 물결인 이유는 무엇인가요?**
 양자 센서는 물리 상수를 원자 이하의 정밀도로 측정하며, 양자 컴퓨팅이 요구하는 결함 허용 하드웨어를 필요로 하지 않습니다. 양자 시계, 중력계, 관성 센서는 이미 GPS 독립 항법, 초안정 에너지 그리드, 심우주 통신을 위한 파일럿 배치에 들어가 있습니다.

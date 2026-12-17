@@ -1,5 +1,5 @@
-title: "HSBC Treasury APIs — pembayaran dan Banking-as-a-Service"
-banner_alt: "Panorama langit City of London — melambangkan platform API treasury yang dikirim di bawah program Commercial & Investment Bank HSBC"
+title: "HSBC Treasury APIs: pembayaran dan Banking-as-a-Service"
+banner_alt: "Panorama langit City of London: melambangkan platform API treasury yang dikirim di bawah program Commercial & Investment Bank HSBC"
 sector: "Bank komersial Tier-1 · Treasury korporat · Pembayaran teregulasi"
 role: "Pimpinan senior produk / teknologi"
 status: "Live di produksi pada bank global Tier-1"
@@ -16,13 +16,13 @@ outcome_highlights:
 
 pull_quote: >
   "Mengirim API pembayaran, saldo, dan likuiditas ke produksi di dalam
-  perimeter regulasi bank — mencakup arsitektur, integrasi vendor, bukti
+  perimeter regulasi bank: mencakup arsitektur, integrasi vendor, bukti
   supervisi, dan kontrol ketahanan operasional yang kini diwajibkan DORA
   dan SR 11-7."
 
 problem: >
   Tim treasury korporat menuntut akses programatik ke manajemen kas,
-  likuiditas, dan rel pembayaran di dalam bank Tier-1 — tanpa
+  likuiditas, dan rel pembayaran di dalam bank Tier-1: tanpa
   mengorbankan lapisan bukti regulasi yang harus dihasilkan bank itu
   sendiri.
 
@@ -45,5 +45,5 @@ rigour:
     value: "Treasurer korporat di perusahaan multinasional dan bank Tier-2"
 
 validation:
-  - "Peran publik di HSBC Commercial & Investment Bank — dapat diverifikasi melalui LinkedIn"
+  - "Peran publik di HSBC Commercial & Investment Bank: dapat diverifikasi melalui LinkedIn"
   - "Cakupan program dirujuk di bagian About / Experience"

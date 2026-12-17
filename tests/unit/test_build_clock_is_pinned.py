@@ -4,7 +4,7 @@
 """`build.sh` must pin the build clock, or the output is not reproducible.
 
 ssg stamps `metadata.timestamp` into `sbom.cdx.json` from the wall clock
-unless `SOURCE_DATE_EPOCH` is set (it honours the variable — see ssg's
+unless `SOURCE_DATE_EPOCH` is set (it honours the variable: see ssg's
 `current_iso_timestamp`). Without it, two builds of the same commit produce
 two different SBOMs, and the byte-identical-rebuild gate fails on that single
 file long after every real non-determinism has been fixed. That is exactly
@@ -28,7 +28,7 @@ def test_build_sh_exports_source_date_epoch():
     body = BUILD_SH.read_text(encoding="utf-8")
     assert "SOURCE_DATE_EPOCH" in body, "build.sh must pin the build clock"
     assert re.search(r"export\s+SOURCE_DATE_EPOCH", body), (
-        "SOURCE_DATE_EPOCH must be exported, not just assigned — child "
+        "SOURCE_DATE_EPOCH must be exported, not just assigned: child "
         "processes (ssg, pandoc) read it from the environment"
     )
 
@@ -43,7 +43,7 @@ def test_pin_defers_to_an_already_exported_value():
 
 
 def test_pinned_value_is_the_commit_time_and_is_stable():
-    """The value must be a function of the commit, not of when the build ran —
+    """The value must be a function of the commit, not of when the build ran:
     two evaluations in the same repo state must agree."""
     body = BUILD_SH.read_text(encoding="utf-8")
     assert "git log -1 --format=%ct" in body, (

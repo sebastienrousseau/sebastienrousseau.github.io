@@ -1,5 +1,5 @@
 {
-  "_comment": "Ukrainian static_patches.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
+  "_comment": "Ukrainian static_patches.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Генеративний ШІ, мультимодальні LLM, голосові й мовленнєві моделі — і як вони перебудовують банківські операції, обслуговування клієнтів та інженерію продуктів у провідних інституціях.</p>"
+      "<p class=\"newsroom-excerpt\">Генеративний ШІ, мультимодальні LLM, голосові й мовленнєві моделі: і як вони перебудовують банківські операції, обслуговування клієнтів та інженерію продуктів у провідних інституціях.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -119,7 +119,7 @@
     ],
     [
       ">Buy &middot; \\$([0-9]+)\\.([0-9]+)</a>",
-      ">Acheter &middot; \\1,\\2 $</a>"
+      ">Купити &middot; \\1,\\2 $</a>"
     ],
     [
       "title=\"Buy the publication on PayPal\"",
@@ -143,43 +143,43 @@
     ],
     [
       ">A system for real-time speech-to-text transcription that leverages OpenAI Whisper and Metal Performance Shaders GPU acceleration on macOS to achieve sub-second latency at 8-12x real-time on M1 Max\\.<",
-      ">Un système de transcription voix-texte en temps réel s'appuyant sur OpenAI Whisper et l'accélération GPU Metal Performance Shaders sur macOS pour atteindre une latence inférieure à la seconde, 8 à 12× le temps réel sur M1 Max.<"
+      ">Система перетворення мовлення на текст у реальному часі, яка використовує OpenAI Whisper і GPU-прискорення Metal Performance Shaders на macOS, щоб досягти затримки менше секунди та швидкості у 8-12 разів вищої за реальний час на M1 Max.<"
     ],
     [
       ">A new paper suggests Shor\\'s algorithm could run on as few as 10,000 qubits\\. The threshold for cryptographically relevant quantum computing is dropping fast\\.<",
-      ">Un nouvel article suggère que l'algorithme de Shor pourrait fonctionner avec seulement 10 000 qubits. Le seuil de l'informatique quantique cryptographiquement pertinente baisse rapidement.<"
+      ">Нова стаття припускає, що алгоритм Шора може працювати лише на 10 000 кубітів. Поріг криптографічно значущих квантових обчислень стрімко знижується.<"
     ],
     [
       ">A bug in Yilei Chen's quantum algorithm for solving LWE has been found, temporarily securing lattice-based cryptography and highlighting the need for ongoing research\\.<",
-      ">Un bug a été découvert dans l'algorithme quantique de Yilei Chen pour résoudre LWE, sécurisant temporairement la cryptographie sur réseaux et soulignant le besoin de recherches continues.<"
+      ">У квантовому алгоритмі Yilei Chen для розв’язання LWE виявлено помилку, що тимчасово зберігає стійкість ґраткової криптографії та підкреслює потребу в подальших дослідженнях.<"
     ],
     [
       ">New quantum algorithm solves a key cryptographic problem, urging accelerated research into quantum-safe security\\.<",
-      ">Un nouvel algorithme quantique résout un problème cryptographique clé, appelant à accélérer la recherche en sécurité résistante au quantique.<"
+      ">Новий квантовий алгоритм розв’язує ключову криптографічну задачу, що спонукає прискорити дослідження квантово-стійкої безпеки.<"
     ],
     [
       ">How Fully Homomorphic Encryption revolutionises data security in banking and financial services, preserving privacy against quantum-era threats\\.<",
-      ">Comment le chiffrement entièrement homomorphe révolutionne la sécurité des données dans la banque et les services financiers, préservant la vie privée face aux menaces de l'ère quantique.<"
+      ">Як повністю гомоморфне шифрування змінює безпеку даних у банківській справі та фінансових послугах, захищаючи конфіденційність від загроз квантової ери.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Une analyse de l'article MM1 d'Apple sur les grands modèles de langage multimodaux — architecture, stratégies de pré-entraînement et capacités émergentes.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Аналіз статті Apple MM1 про мультимодальні великі мовні моделі: архітектура, стратегії попереднього навчання та нові можливості.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
-      ">Comment IBM Qiskit et la transformée de Fourier quantique redessinent l'analyse des ratios de crédit en finance, offrant une précision et une vitesse sans précédent.<"
+      ">Як IBM Qiskit і квантове перетворення Фур’є змінюють аналіз кредитних коефіцієнтів у фінансах, забезпечуючи безпрецедентну точність і швидкість.<"
     ],
     [
       ">The transformative role of AI inside quantum algorithms for finance, focusing on their mathematical structure and banking applications\\.<",
-      ">Le rôle transformateur de l'IA au sein des algorithmes quantiques en finance, en se concentrant sur leur structure mathématique et leurs applications bancaires.<"
+      ">Трансформаційна роль ШІ всередині квантових алгоритмів для фінансів з акцентом на їхню математичну структуру та банківські застосування.<"
     ],
     [
       ">As quantum computers threaten traditional encryption, Quantum Key Distribution \\(QKD\\) emerges as a structural answer for financial-grade security\\.<",
-      ">Alors que les ordinateurs quantiques menacent le chiffrement traditionnel, la distribution quantique de clés (QKD) émerge comme une réponse structurelle pour la sécurité financière.<"
+      ">Оскільки квантові комп’ютери загрожують традиційному шифруванню, квантовий розподіл ключів (QKD) стає структурною відповіддю для безпеки фінансового рівня.<"
     ],
     [
       ">How CRYSTALS-Kyber, the NIST-selected quantum-resistant key-encapsulation mechanism, is reshaping cryptography for the quantum era\\.<",
-      ">Comment CRYSTALS-Kyber, le mécanisme d'encapsulation de clés résistant au quantique sélectionné par le NIST, redessine la cryptographie à l'ère quantique.<"
+      ">Як CRYSTALS-Kyber, обраний NIST квантово-стійкий механізм інкапсуляції ключів, змінює криптографію для квантової ери.<"
     ],
     [
       ">What kind of research and papers do you publish\\?</summary>",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Deux axes coexistent. Les <strong>livres blancs industriels</strong>, produits pour des organisations comme l\\'Emerging Payments Association Asia (EPAA), examinent les transformations structurelles des infrastructures de paiement — récemment l\\'impact de l\\'informatique quantique cryptographiquement pertinente sur les rails de règlement wholesale et temps réel. Les <strong>rapports de recherche appliquée</strong> ciblent des sujets techniques précis (par exemple : reconnaissance vocale en temps réel avec Whisper + Metal Performance Shaders sur Apple Silicon) et sont publiés sous forme de PDF achetables individuellement.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Існують два напрями. <strong>Галузеві білі книги</strong>, підготовлені для таких організацій, як Emerging Payments Association Asia (EPAA), досліджують структурні зміни платіжної інфраструктури, зокрема нещодавно вплив криптографічно значущих квантових обчислень на оптові розрахункові рейки та розрахунки в реальному часі. <strong>Звіти з прикладних досліджень</strong> присвячені конкретним технічним темам (наприклад, розпізнавання мовлення в реальному часі з Whisper + Metal Performance Shaders на Apple Silicon) і публікуються у форматі PDF, доступних для окремої покупки.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">L'informatique quantique menace les fondations cryptographiques des services financiers. Les paiements — du temps réel au règlement transfrontalier — reposent sur des protections que l'informatique quantique finira par rendre obsolètes. Ce livre blanc EPAA expose pourquoi le secteur doit agir dès maintenant."
+      ">Квантові обчислення загрожують криптографічним основам фінансових послуг. Платежі, від розрахунків у реальному часі до транскордонних розрахунків, спираються на захист, який квантові обчислення з часом зроблять застарілим. Ця біла книга EPAA пояснює, чому сектор має діяти вже зараз."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -231,43 +231,43 @@
     ],
     [
       "(<summary[^>]*>Les livres blancs sont-ils en libre lecture \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Le livre blanc EPAA <em>Quantum-Safe Payments</em> est en téléchargement public gratuit sur <a href=\"https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf\" rel=\"external noopener\">emergingpaymentsasia.org</a>. Le rapport de recherche indépendant sur la reconnaissance vocale en temps réel avec OpenAI Whisper et Metal Performance Shaders est sous licence et disponible à l\\'achat individuel à 49,00 $ (anglais, PDF, ~95 Ko). Один примірник на покупця ; téléchargements à usage personnel uniquement, non redistribuables.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Білу книгу EPAA <em>Quantum-Safe Payments</em> можна безкоштовно завантажити на сайті <a href=\"https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf\" rel=\"external noopener\">emergingpaymentsasia.org</a>. Незалежний дослідницький звіт про розпізнавання мовлення в реальному часі з OpenAI Whisper і Metal Performance Shaders розповсюджується за ліцензією та доступний для індивідуальної покупки за 49,00 $ (англійською мовою, PDF, ~95 КБ). Один примірник на покупця; завантаження лише для особистого використання, без права подальшого поширення.</p></section>"
     ],
     [
       "(<summary[^>]*>Puis-je citer ces documents \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oui. Les courtes citations avec attribution sont bienvenues dans le cadre du fair use. Pour les publications EPAA, citez l\\'EPAA comme éditeur avec le groupe de travail, l\\'année et l\\'URL du PDF. Pour les rapports de recherche indépendants, citez sous la forme : <em>Rousseau, S. (année). Titre. Auto-publié.</em> avec l\\'URL canonique. Pour reproduire une figure ou un passage étendu, дякую de <a href=\"/uk/kontakt/\">зв’язатися зі мною</a> au préalable.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Так. Короткі цитати із зазначенням авторства вітаються в межах добросовісного використання (fair use). Для публікацій EPAA зазначайте EPAA як видавця, а також робочу групу, рік і URL-адресу PDF. Незалежні дослідницькі звіти цитуйте у форматі: <em>Rousseau, S. (рік). Назва. Самвидав.</em> із канонічною URL-адресою. Щоб відтворити ілюстрацію або великий фрагмент, будь ласка, спершу <a href=\"/uk/kontakt/\">зв’яжіться зі мною</a>.</p></section>"
     ],
     [
       "(<summary[^>]*>À qui s’adressent ces publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Directeurs des paiements, RSSI et architectes seniors dans les banques de premier rang, banques centrales, opérateurs de systèmes de paiement et propriétaires de schémas. La recherche appliquée s\\'adresse aux ingénieurs et responsables produit qui bâtissent sur les grands modèles de langage, l\\'IA on-device et la cryptographie résistante au quantique. Chaque article suppose une connaissance du domain et omet les rappels qu\\'un professionnel en exercice possède déjà.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Керівникам платіжних підрозділів, CISO та старшим архітекторам банків першого ешелону, центральних банків, операторів платіжних систем і власників платіжних схем. Прикладні дослідження адресовані інженерам і продуктовим керівникам, які створюють рішення на основі великих мовних моделей, ШІ на пристрої та квантово-стійкої криптографії. Кожна стаття передбачає знання предметної області й не повторює базових відомостей, якими вже володіє практикуючий фахівець.</p></section>"
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oui — au cas par cas, sur sélection. Les missions commandées portent sur les paiements wholesale, la migration ISO 20022, la cryptographie post-quantique pour les services financiers et l\\'Прикладний ШІ у банківській справі. Les interventions en conférences industrielles, forums de banques centrales et tables rondes de régulateurs sont étudiées au cas par cas. Utilisez le <a href=\"/uk/kontakt/\">formulaire de contact</a> en précisant le sujet, l\\'audience et le calendrier.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Так, вибірково та в кожному випадку окремо. Замовні роботи охоплюють оптові платежі, міграцію на ISO 20022, постквантову криптографію для фінансових послуг і прикладний ШІ в банківській справі. Виступи на галузевих конференціях, форумах центральних банків і круглих столах регуляторів розглядаються індивідуально. Скористайтеся <a href=\"/uk/kontakt/\">контактною формою</a>, вказавши тему, аудиторію та терміни.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Les nouveaux articles et notes de recherche sont annoncés en priorité via le <a href=\"/uk/rss.xml\">flux RSS</a> du site et la newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, qui couvre la cryptographie post-quantique, la politique des banques centrales et la feuille de route de migration des principaux schémas de paiement. Pas de spam — uniquement les nouveautés.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Нові статті та дослідницькі нотатки насамперед анонсуються через <a href=\"/uk/rss.xml\">RSS-стрічку</a> сайту та розсилку <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, яка охоплює постквантову криптографію, політику центральних банків і дорожню карту міграції основних платіжних схем. Без спаму, лише нові матеріали.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Tous les projets sont publiés sous licence <strong>Apache-2.0</strong>. Le fichier <code>LICENSE</code> à la racine de chaque dépôt fait foi.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Усі проєкти випускаються за ліцензією <strong>Apache-2.0</strong>. Визначальним є файл <code>LICENSE</code> у корені кожного репозиторію.</p></section>"
     ],
     [
       "(<summary[^>]*>Ces projets sont-ils prêts pour la production \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Cela dépend du projet. Les bibliothèques marquées <em>v1.x</em> sont stabilisées et testées en charge ; les pré-v1 sont des bases solides mais peuvent encore évoluer. Le README de chaque dépôt précise le statut actuel ; si vous avez besoin d\\'une garantie spécifique pour un usage en production, <a href=\"/uk/kontakt/\">contactez-moi</a>.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Це залежить від проєкту. Бібліотеки з позначкою <em>v1.x</em> стабілізовані й перевірені під навантаженням; версії до v1 є надійною основою, але ще можуть змінюватися. Поточний стан указано у файлі README кожного репозиторію; якщо вам потрібна конкретна гарантія для промислового використання, <a href=\"/uk/kontakt/\">зв’яжіться зі мною</a>.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment puis-je contribuer ou signaler un problème \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Chaque projet dispose d\\'un dépôt GitHub public sous <a href=\"https://github.com/sebastienrousseau\" rel=\"external noopener\">github.com/sebastienrousseau</a>. Ouvrez une issue décrivant le problème (un reproducteur minimal est apprécié) ou une pull request liée à une issue. Les contributions sont régies par le <em>Developer Certificate of Origin</em> et exigent des commits signés.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Кожен проєкт має відкритий репозиторій на GitHub за адресою <a href=\"https://github.com/sebastienrousseau\" rel=\"external noopener\">github.com/sebastienrousseau</a>. Створіть issue з описом проблеми (мінімальний відтворюваний приклад буде корисним) або pull request, пов’язаний з issue. Внесок регулюється <em>Developer Certificate of Origin</em> і потребує підписаних комітів.</p></section>"
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oui, avec les précautions habituelles. Les bibliothèques sont des travaux open source indépendants, et non un produit régulé. Appliquez vos processus habituels de supply-chain, sécurité et revue de dépendances — vendoring via votre miroir interne, scan SBOM, pinning par Git SHA ou empreinte cryptographique — avant tout déploiement en production sur l\\'infrastructure de paiement.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Так, зі звичайними застереженнями. Бібліотеки є незалежною роботою з відкритим кодом, а не регульованим продуктом. Перш ніж розгортати їх у промисловій платіжній інфраструктурі, застосуйте свої звичні процеси перевірки ланцюга постачання, безпеки та залежностей: vendoring через внутрішнє дзеркало, сканування SBOM, фіксацію за Git SHA або криптографічним відбитком.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Chaque article daté du site est annoncé via le <a href=\"/uk/rss.xml\">flux RSS</a> et la newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>. Les dépôts individuels publient également des releases sur GitHub que vous pouvez suivre directement.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Про кожну датовану статтю на сайті повідомляється через <a href=\"/uk/rss.xml\">RSS-стрічку</a> та розсилку <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>. Окремі репозиторії також публікують релізи на GitHub, за якими можна стежити безпосередньо.</p></section>"
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",
@@ -275,7 +275,7 @@
     ],
     [
       "Static Site Generator is a Rust-based static site generator built for performance, accessibility and SEO\\. Lightning-fast builds with first-class JSON-LD\\.",
-      "Static Site Generator — це генератор статичних сайтів на Rust, розроблений для продуктивності, доступності та SEO. Надшвидкі збірки з вбудованою підтримкою JSON-LD."
+      "Static Site Generator: це генератор статичних сайтів на Rust, розроблений для продуктивності, доступності та SEO. Надшвидкі збірки з вбудованою підтримкою JSON-LD."
     ],
     [
       "Website created with Static Site Generator \\(SSG\\)",
@@ -512,6 +512,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Проіндексовані статті</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Відкритий код для банків, фінансових установ, великого та малого бізнесу.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Відкритий код для</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>банків.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>фінансових установ.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>великого бізнесу.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>малого бізнесу.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Зв’язатися з нами</a> <a class=\"pill ghost\" href=\"#catalog\">Переглянути всі продукти</a>"
     ]
   ]
 }

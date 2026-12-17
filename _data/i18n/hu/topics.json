@@ -13,8 +13,8 @@
     "lede": "Generatív MI, multimodális LLM-ek, hang- és beszédmodellek, és ahogyan újrarajzolják a banki működést, az ügyfélkiszolgálást és a termékfejlesztést az élvonalbeli intézményekben."
   },
   "rust-open-source": {
-    "title": "Rust és nyílt forráskód",
-    "lede": "Nyílt forráskódú Rust programkönyvtárak, amelyeket írok és karbantartok: naplózás, kódgenerálás, dátum és idő, kriptográfiai primitívek, Kyber-alapú KEM, valamint egy Rust statikus oldalgenerátor."
+    "title": "Nyílt forráskód és fejlesztői eszközök",
+    "lede": "Cikkek és elemzések: Nyílt forráskód és fejlesztői eszközök."
   },
   "blockchain-digital-assets": {
     "title": "Blokklánc és digitális eszközök",
@@ -72,15 +72,39 @@
     {
       "name": "Nyílt forráskód és mesterség",
       "lede": "Rust-könyvtárak, blokklánc-primitívek, és a mögöttük álló nyílt forráskódú mérnöki fegyelem."
+    },
+    {
+      "name": "Tudomány és kultúra",
+      "lede": "Cikkek és elemzések: Tudomány és kultúra."
     }
   ],
-  "_hub_lede": "Négy pillér, tizennégy témacsoport, minden keltezett cikk. Válasszon egy szálat, és kövesse végig az archívumon.",
+  "_hub_lede": "Válasszon egy szálat, és kövesse végig az archívumon.",
   "_banner_word": "témaszalag",
   "_kpi": [
     "Pillérek",
     "Témacsoportok",
-    "Indexelt cikkek"
+    "Cikkek a témákban"
   ],
   "_article_count": "{n} cikk",
-  "_pillar_kicker": "PILLÉR"
+  "_pillar_kicker": "PILLÉR",
+  "open-finance-digital-identity": {
+    "title": "Nyílt pénzügyek és digitális identitás",
+    "lede": "Cikkek és elemzések: Nyílt pénzügyek és digitális identitás."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Kiberbiztonság és biztonságos fejlesztés",
+    "lede": "Cikkek és elemzések: Kiberbiztonság és biztonságos fejlesztés."
+  },
+  "quantum-computing-science": {
+    "title": "Kvantumszámítás és tudomány",
+    "lede": "Cikkek és elemzések: Kvantumszámítás és tudomány."
+  },
+  "physical-ai-robotics": {
+    "title": "Fizikai MI és robotika",
+    "lede": "Cikkek és elemzések: Fizikai MI és robotika."
+  },
+  "culture-society": {
+    "title": "Kultúra és társadalom",
+    "lede": "Cikkek és elemzések: Kultúra és társadalom."
+  }
 }

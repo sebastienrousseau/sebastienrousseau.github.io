@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, suverenita dat banky, provozní odolnost, koncentrační riziko v cloudu, AI compliance finančních služeb, vysokorizikové AI"
 language: "cs"
-excerpt: "DORA, EU AI Act, GDPR, koncentrační riziko v cloudu a suverenita dat se v roce 2026 sbíhají do jediného compliance stacku pro banky. Strategickou otázkou je disciplína návrhu — vést compliance, governance AI, důkazy ICT odolnosti a volby suverenity dat jako jedinou architekturu, nikoli pět paralelních programů."
+excerpt: "DORA, EU AI Act, GDPR, koncentrační riziko v cloudu a suverenita dat se v roce 2026 sbíhají do jediného compliance stacku pro banky. Strategickou otázkou je disciplína návrhu: vést compliance, governance AI, důkazy ICT odolnosti a volby suverenity dat jako jedinou architekturu, nikoli pět paralelních programů."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "cs_CZ"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Bankovní compliance stack roku 2026 — odolnost DORA, transparentnost EU AI Act, suverénní kontrola dat, AI logy, koncentrace v cloudu a důkazy od třetích stran."
+item_description: "Bankovní compliance stack roku 2026: odolnost DORA, transparentnost EU AI Act, suverénní kontrola dat, AI logy, koncentrace v cloudu a důkazy od třetích stran."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Bankovní compliance stack roku 2026 — odolnost DORA, transparentnost EU AI Act, suverénní kontrola dat, AI logy, koncentrace v cloudu a důkazy od třetích stran."
+twitter_description: "Bankovní compliance stack roku 2026: odolnost DORA, transparentnost EU AI Act, suverénní kontrola dat, AI logy, koncentrace v cloudu a důkazy od třetích stran."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> DORA, EU AI Act, GDPR, koncentrační riziko v cloudu a pravidla suverenity dat se v roce 2026 sbíhají do jediného compliance stacku pro banky. Strategická otázka se posunula od „který rámec implementovat" k „která architektura orchestruje všech pět" — vést důkazy ICT odolnosti, klasifikaci rizik AI, záznamy o právním základu, koncentrační limity třetích stran a volby suverenity dat skrze jeden provozní model, který dohled dokáže auditovat. Pět paralelních programů buduje provozní riziko na další dekádu; vyhrává jedna orchestrační vrstva s měřitelnými důkazy.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> DORA, EU AI Act, GDPR, koncentrační riziko v cloudu a pravidla suverenity dat se v roce 2026 sbíhají do jediného compliance stacku pro banky. Strategická otázka se posunula od „který rámec implementovat" k „která architektura orchestruje všech pět": vést důkazy ICT odolnosti, klasifikaci rizik AI, záznamy o právním základu, koncentrační limity třetích stran a volby suverenity dat skrze jeden provozní model, který dohled dokáže auditovat. Pět paralelních programů buduje provozní riziko na další dekádu; vyhrává jedna orchestrační vrstva s měřitelnými důkazy.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Pět režimů je jediným architektonickým problémem.</strong> DORA (ICT odolnost) + AI Act (riziko modelů) + GDPR (data) + koncentrace v cloudu + suverenita jsou různé úhly stejné dohledové otázky: dokážete prokázat kontrolu od začátku do konce?</li>
-  <li><strong>Důkazy jsou výstupem, nikoli politika.</strong> Regulátoři chtějí auditovatelné artefakty — rizikové klasifikace, incidentní logy, dokumentaci modelů, mapy dílčích zpracovatelů — vznikající jako vedlejší produkt provozu, nikoli sestavené v panice před inspekcí.</li>
+  <li><strong>Důkazy jsou výstupem, nikoli politika.</strong> Regulátoři chtějí auditovatelné artefakty (rizikové klasifikace, incidentní logy, dokumentaci modelů, mapy dílčích zpracovatelů) vznikající jako vedlejší produkt provozu, nikoli sestavené v panice před inspekcí.</li>
   <li><strong>Suverenita je nyní designové omezení.</strong> Rozhodnutí o rezidenci dat, exit strategii a jurisdikčním směrování patří do platformové architektury roku 2026, nikoli do právních poznámek pod čarou.</li>
-  <li><strong>Governance AI je v reálném čase.</strong> Vysokorizikové zařazení podle AI Act, monitoring po uvedení na trh a hlášení incidentů potřebují důkazy v rychlosti workflow — dávkové reporty to nestihnou.</li>
+  <li><strong>Governance AI je v reálném čase.</strong> Vysokorizikové zařazení podle AI Act, monitoring po uvedení na trh a hlášení incidentů potřebují důkazy v rychlosti workflow: dávkové reporty to nestihnou.</li>
   <li><strong>Fragmentace je nepřítel.</strong> Pět compliance týmů, pět nástrojů, pět repozitářů důkazů = budoucí selhání auditu. Vyhrává jedna orchestrační vrstva s měřitelnou ekonomikou.</li>
 </ul>
 </aside>

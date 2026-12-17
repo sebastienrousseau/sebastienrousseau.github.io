@@ -16,10 +16,10 @@ keywords: "AI Act, UE, regolamentazione, IA, conformità, alto rischio, GDPR"
 >
 > **Punti chiave**
 >
-> - **Classificazione del rischio** — quattro livelli, da minimo a inaccettabile.
-> - **Sistemi ad alto rischio** — obblighi su dati, documentazione tecnica, sorveglianza umana, robustezza.
-> - **Sanzioni** — fino a 35 milioni di euro o 7% del fatturato globale.
-> - **Effetto Bruxelles** — le aziende globali si conformeranno una volta e applicheranno ovunque.
+> - **Classificazione del rischio**: quattro livelli, da minimo a inaccettabile.
+> - **Sistemi ad alto rischio**: obblighi su dati, documentazione tecnica, sorveglianza umana, robustezza.
+> - **Sanzioni**: fino a 35 milioni di euro o 7% del fatturato globale.
+> - **Effetto Bruxelles**: le aziende globali si conformeranno una volta e applicheranno ovunque.
 
 ---
 

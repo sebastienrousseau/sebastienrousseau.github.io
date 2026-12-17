@@ -1,21 +1,21 @@
 {
-  "_comment": "Czech chrome patches — DRAFT pending native review.",
+  "_comment": "Czech chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Přihlášení k odběru newsletteru\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — výzkumné poznámky o platbách, AI a postkvantové kryptografii. Žádný spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: výzkumné poznámky o platbách, AI a postkvantové kryptografii. Žádný spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"vy@banka.cz\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Přihlášení k odběru newsletteru — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Přihlášení k odběru newsletteru · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Domovská stránka Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/cs/o-mne/index.html\">O mně</a></li>"
     ],
     [
@@ -111,7 +111,7 @@
     ],
     [
       "<h2 class=\"?ap-foot-title\"?>Work</h2>",
-      "<h2 class=\"ap-foot-title\">Actividad</h2>"
+      "<h2 class=\"ap-foot-title\">Práce</h2>"
     ],
     [
       "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
@@ -362,7 +362,7 @@
       "<li><a href=\"/cs/vyzkum/index.html\">Whitepapery a zprávy</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/cs/pripadove-studie/index.html\">Případové studie z praxe</a></li>"
     ],
     [

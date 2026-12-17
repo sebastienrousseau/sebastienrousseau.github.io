@@ -112,7 +112,7 @@ Tugas nightly mempunyai `continue-on-error: true` supaya regresi nightly tidak m
 
 ## Templat dengan Tera
 
-LibMake menggunakan enjin templat [Tera](https://keats.github.io/tera/) — sintaks serupa Jinja2 untuk Rust — bagi memaparkan semua fail yang dijana. Setiap templat menerima keseluruhan struct konfigurasi sebagai konteks:
+LibMake menggunakan enjin templat [Tera](https://keats.github.io/tera/), sintaks serupa Jinja2 untuk Rust, bagi memaparkan semua fail yang dijana. Setiap templat menerima keseluruhan struct konfigurasi sebagai konteks:
 
 ```
 {{ name }}            → my_library
@@ -127,12 +127,12 @@ Direktori templat tersuai disokong melalui bendera `--template`:
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-Direktori tersuai mesti mencerminkan struktur templat lalai (nama fail yang sama). Mana-mana fail yang hadir dalam direktori tersuai akan mengatasi templat terbina dalam yang sepadan; fail yang tiada dalam direktori tersuai akan kembali kepada versi terbina dalam. Ini membolehkan pengatasan separa — sebagai contoh, menggantikan hanya templat aliran kerja CI sambil mengekalkan templat src/lib.rs dan Cargo.toml lalai.
+Direktori tersuai mesti mencerminkan struktur templat lalai (nama fail yang sama). Mana-mana fail yang hadir dalam direktori tersuai akan mengatasi templat terbina dalam yang sepadan; fail yang tiada dalam direktori tersuai akan kembali kepada versi terbina dalam. Ini membolehkan pengatasan separa: sebagai contoh, menggantikan hanya templat aliran kerja CI sambil mengekalkan templat src/lib.rs dan Cargo.toml lalai.
 
 ## Soalan Lazim
 
 **Bagaimana LibMake berbeza daripada `cargo new --lib`?**
-`cargo new --lib` mencipta projek minimum dengan hanya `Cargo.toml` dan `src/lib.rs` (yang mengandungi satu blok `#[cfg(test)]` sahaja). LibMake menjana struktur penuh — ujian penyepaduan, penanda aras, CI, CONTRIBUTING.md, fail lesen berkembar, dan src/lib.rs yang didokumentasikan dengan betul — yang dikonfigurasikan dengan metadata sebenar projek dan bukannya ruang letak.
+`cargo new --lib` mencipta projek minimum dengan hanya `Cargo.toml` dan `src/lib.rs` (yang mengandungi satu blok `#[cfg(test)]` sahaja). LibMake menjana struktur penuh: ujian penyepaduan, penanda aras, CI, CONTRIBUTING.md, fail lesen berkembar, dan src/lib.rs yang didokumentasikan dengan betul: yang dikonfigurasikan dengan metadata sebenar projek dan bukannya ruang letak.
 
 **Bolehkah LibMake digunakan dengan ruang kerja (workspace) Cargo yang sedia ada?**
 LibMake menjana direktori crate berdiri sendiri. Untuk menambah crate yang dijana ke ruang kerja sedia ada, tambahkan laluan output ke dalam tatasusunan `members` ruang kerja dalam `Cargo.toml` akar. LibMake tidak mengubah suai fail ruang kerja yang sedia ada.
@@ -145,9 +145,9 @@ LibMake menerima sebarang rentetan untuk `--edition` dan `--rustversion` serta m
 
 ## Rujukan
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Penjana rangka pustaka Rust"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Penjana rangka pustaka Rust"

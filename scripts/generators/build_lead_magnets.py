@@ -30,7 +30,7 @@ pure function of its input: xelatex stamps a build timestamp inside a
 *compressed* object stream, so two runs over identical markdown differ in
 45,270 of 57,408 bytes. ``SOURCE_DATE_EPOCH`` pins the trailer ``/ID`` but
 not that stream, and the one engine that does honour it (pdflatex) emits a
-4x larger file — so neither is a fix.
+4x larger file, so neither is a fix.
 
 Re-rendering unconditionally therefore made ``./build.sh`` non-idempotent
 and left ``_data/lead-magnets/pdf/`` dirty after every build and every test
@@ -47,7 +47,7 @@ the markdown or the options and the next build re-renders and re-stamps it.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -64,7 +64,7 @@ COMMITTED = Path("_data/lead-magnets/pdf")
 
 # Content-affecting pandoc arguments, kept in one place so the freshness
 # stamp can hash them: changing a layout flag must invalidate every PDF.
-# The engine is deliberately NOT part of the fingerprint — which LaTeX is
+# The engine is deliberately NOT part of the fingerprint, which LaTeX is
 # installed is a property of the developer's machine, not of the repo, and
 # the committed PDF is the canonical artefact either way.
 PANDOC_OPTIONS = (
@@ -89,7 +89,7 @@ def usable(exe: str) -> bool:
 
     Presence on PATH is not proof a tool works. Version managers (mise,
     asdf) install shims that resolve happily but exit non-zero when no
-    version is bound for the current directory — ``shutil.which()``
+    version is bound for the current directory: ``shutil.which()``
     reports those as available, so the caller sails past the fallback
     and dies later on a real invocation. Probing ``--version`` is the
     cheapest way to tell a working binary from a dangling shim.
@@ -105,16 +105,16 @@ def usable(exe: str) -> bool:
             check=False,
         )
     except (OSError, subprocess.SubprocessError):
-        # Not executable, killed, or timed out — all mean "cannot use".
+        # Not executable, killed, or timed out: all mean "cannot use".
         return False
     return proc.returncode == 0
 
 
 def have_tooling() -> tuple[bool, str]:
     if not usable("pandoc"):
-        return False, "pandoc not usable — falling back to committed PDFs"
+        return False, "pandoc not usable: falling back to committed PDFs"
     if not (usable("xelatex") or usable("pdflatex")):
-        return False, "no working LaTeX engine — falling back to committed PDFs"
+        return False, "no working LaTeX engine: falling back to committed PDFs"
     return True, ""
 
 
@@ -174,7 +174,7 @@ def _render_all(
 ) -> list[tuple[Path, Path, subprocess.CalledProcessError | None]]:
     """Render each source to ``OUT`` in parallel, collecting failures.
 
-    pandoc spawns a separate OS process — safe to fan out across a thread
+    pandoc spawns a separate OS process: safe to fan out across a thread
     pool because the GIL is irrelevant once ``subprocess.run()`` has handed
     off to the child. On 5+ lead magnets this cuts wall time to ~one pandoc
     invocation.
@@ -214,7 +214,7 @@ def _nothing_to_render() -> int | None:
         print(f"build_lead_magnets: {msg}{suffix}")
         return 0
     if not SRC.is_dir():
-        print("build_lead_magnets: _data/lead-magnets/ missing — nothing to do")
+        print("build_lead_magnets: _data/lead-magnets/ missing, nothing to do")
         return 0
     return None
 

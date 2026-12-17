@@ -19,7 +19,7 @@ Tindanan pematuhan EU 2026 bukan lagi topik yang menghala ke masa hadapan. DORA 
 
 > **Ringkasan Eksekutif / Intipati Utama**
 >
-> - **DORA berada dalam fasa audit.** [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Akta Daya Tahan Operasi Digital") Perkara 6 (rangka kerja pengurusan risiko ICT), 8 (daftar maklumat), 18 (pelaporan insiden), 26 (ujian penembusan dipacu ancaman) dan rejim CTPP di bawah Perkara 28-44 telah berkuat kuasa selama 16 bulan. Jangkaan penyeliaan kini ialah penemuan peperiksaan rasmi, bukan ulasan nasihat.
+> - **DORA berada dalam fasa audit.** [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Akta Daya Tahan Operasi Digital") Perkara 6 (rangka kerja pengurusan risiko ICT), 8 (daftar maklumat), 18 (pelaporan insiden), 26 (ujian penembusan dipacu ancaman) dan rejim CTPP di bawah Perkara 28-44 telah berkuat kuasa selama 16 bulan. Jangkaan penyeliaan kini ialah penemuan peperiksaan rasmi, bukan ulasan nasihat.
 > - **Tarikh akhir berisiko tinggi Akta AI EU ialah 2 Ogos 2026.** Lampiran III Perkara 5(b) meliputi pemarkahan kredit; Perkara 1 meliputi pengenalpastian biometrik semasa pendaftaran pelanggan; Perkara 7 meliputi penilaian risiko insurans hayat dan kesihatan. Kewajipan Perkara 16-29, iaitu pengurusan risiko, tadbir urus data, dokumentasi teknikal, penyimpanan rekod, ketelusan, pengawasan manusia, ketepatan dan keselamatan siber, terpakai dari tarikh tersebut.
 > - **Pemindahan data rentas sempadan ialah SCC + TIA, bukan "kedaulatan data" yang kabur.** Klausa Kontrak Standard, penilaian kesan pemindahan, langkah tambahan apabila TIA menunjukkan ia diperlukan. DPF hanya meliputi penerima AS yang diperakui DPF; segala-galanya yang lain masih memerlukan SCC + TIA. Suruhanjaya Perlindungan Data Ireland, CNIL, dan Garante kesemuanya telah mengeluarkan keputusan penguatkuasaan pada 2025.
 > - **Penumpuan awan direka bentuk, bukan diisytiharkan.** Berbilang wilayah aktif-aktif untuk perkhidmatan kritikal; pelan keluar terdokumen dengan bukti pelaksanaan teruji; penilaian kebolehgantian mengikut peringkat perkhidmatan; daftar ICT pihak ketiga yang berpadanan dengan inventori perkhidmatan penyedia awan itu sendiri. Perenggan 81 EBA/GL/2019/02 ialah perkara yang disemak oleh juruaudit.
@@ -31,7 +31,7 @@ Tindanan pematuhan EU 2026 bukan lagi topik yang menghala ke masa hadapan. DORA 
 
 Tiga rejim kawal selia menepati realiti operasi secara serentak.
 
-**Penguatkuasaan DORA (mulai 17 Januari 2025).** Pihak Berkuasa Penyeliaan Eropah (EBA, EIOPA, ESMA) menerbitkan RTS dan ITS muktamad sepanjang 2024, rejim penetapan CTPP dibuka pada awal 2025, dan bank peringkat pertama telah memfailkan laporan insiden Perkara 18 di bawah peraturan pemberitahuan awal 4 jam sepanjang 2025. Rangka kerja TLPT bersama ESA, iaitu secara rasmi [rangka kerja TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU — Threat Intelligence-based Ethical Red Teaming") yang diselaraskan dengan Perkara 26 DORA, ialah asas bagi program ujian penembusan dipacu ancaman yang dijalankan oleh kebanyakan G-SIB hari ini. Penemuan daripada gelombang pertama peperiksaan penyeliaan mula mendarat pada S4 2025.
+**Penguatkuasaan DORA (mulai 17 Januari 2025).** Pihak Berkuasa Penyeliaan Eropah (EBA, EIOPA, ESMA) menerbitkan RTS dan ITS muktamad sepanjang 2024, rejim penetapan CTPP dibuka pada awal 2025, dan bank peringkat pertama telah memfailkan laporan insiden Perkara 18 di bawah peraturan pemberitahuan awal 4 jam sepanjang 2025. Rangka kerja TLPT bersama ESA, iaitu secara rasmi [rangka kerja TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU: Threat Intelligence-based Ethical Red Teaming") yang diselaraskan dengan Perkara 26 DORA, ialah asas bagi program ujian penembusan dipacu ancaman yang dijalankan oleh kebanyakan G-SIB hari ini. Penemuan daripada gelombang pertama peperiksaan penyeliaan mula mendarat pada S4 2025.
 
 **Penerapan berperingkat Akta AI EU.** Akta ini berkuat kuasa pada 1 Ogos 2024. Peruntukan amalan larangan terpakai mulai 2 Februari 2025; kewajipan AI tujuan umum terpakai mulai 2 Ogos 2025; kewajipan sistem berisiko tinggi terpakai mulai **2 Ogos 2026**. Itulah tarikh akhir yang penting bagi bank. Kebanyakan institusi peringkat pertama mempunyai sekurang-kurangnya satu sistem Lampiran III dalam pengeluaran, iaitu pemarkahan kredit (Perkara 5b), pengenalpastian biometrik berhadapan pelanggan (Perkara 1), atau penilaian risiko insurans hayat/kesihatan (Perkara 7). Kewajipan di bawah Perkara 16-29, iaitu pengurusan risiko, tadbir urus data, dokumentasi teknikal, penyimpanan rekod, ketelusan, pengawasan manusia, ketepatan, keteguhan, dan keselamatan siber, terpakai dari satu tarikh itu tanpa tempoh peralihan lembut.
 
@@ -39,27 +39,27 @@ Tiga rejim kawal selia menepati realiti operasi secara serentak.
 
 Persoalan institusi bagi 2026 bukanlah sama ada setiap rejim terpakai. Persoalannya ialah sama ada bukti pematuhan yang dihasilkan oleh institusi di bawah penelitian peperiksaan bertahan secara keseluruhan.
 
-## DORA dalam Fasa Audit — Mekanik Khusus Perkara
+## DORA dalam Fasa Audit: Mekanik Khusus Perkara
 
 Perkara yang menghasilkan penemuan penyeliaan pada 2026:
 
-### Perkara 6 — Rangka Kerja Pengurusan Risiko ICT
+### Perkara 6: Rangka Kerja Pengurusan Risiko ICT
 
 Rangka kerja mesti didokumenkan, diluluskan oleh badan pengurusan, disemak sekurang-kurangnya setahun sekali, dan bersepadu dengan rangka kerja pengurusan risiko keseluruhan institusi. Penyelia menguji: pernyataan toleransi risiko eksplisit bagi setiap kategori risiko ICT; dasar keselamatan maklumat terdokumen; peranan dan tanggungjawab tertakrif pada barisan pertahanan kedua dan ketiga; penilaian risiko ICT tahunan terkuantiti yang memacu selera risiko institusi. Corak dalam penemuan awal 2026: institusi yang taksonomi risiko ICT-nya tidak berpadanan dengan taksonomi pelaporan insiden di bawah Perkara 18.
 
-### Perkara 8 — Daftar Maklumat (ICT Pihak Ketiga)
+### Perkara 8: Daftar Maklumat (ICT Pihak Ketiga)
 
 Daftar mesti mengandungi setiap perkiraan kontraktual mengenai penggunaan perkhidmatan ICT. Medan wajib menurut [ITS mengenai daftar maklumat ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") termasuk fungsi yang disokong, pengelasan kekritikalan, lokasi pemprosesan dan penyimpanan data, rantaian sub-penyumberluaran, dan penilaian strategi keluar. Rejim penetapan CTPP di bawah Perkara 31 membaca daftar-daftar di seluruh EU untuk mengenal pasti pihak ketiga yang melepasi ambang sistemik. Daftar Perkara 8 yang tidak lengkap atau tidak konsisten kini merupakan kedua-dua penemuan individu dan risiko integriti perimeter CTPP.
 
-### Perkara 18 — Pelaporan Insiden Berkaitan ICT
+### Perkara 18: Pelaporan Insiden Berkaitan ICT
 
 Tempoh pemberitahuan awal 4 jam bagi insiden ICT utama ialah perkara yang menjerat institusi. Kriteria pengelasan "utama" mengikut Perkara 18(3) dan RTS teknikal, iaitu bilangan pelanggan terjejas, jangkauan geografi, kehilangan data, kesan ekonomi, kesan reputasi, kekritikalan perkhidmatan terjejas, tempoh. Bank yang menjalankan proses insiden matang pun masih bergelut dengan keputusan pengelasan jam pertama. Penghasilan kejuruteraan: pembantu pengelasan keterukan terautomasi yang berpaut ke platform pengurusan insiden yang menghasilkan rasional keputusan Perkara 18 dalam kitaran tindak balas pertama, bukan selepas mesyuarat triaj.
 
-### Perkara 26 — Ujian Penembusan Dipacu Ancaman
+### Perkara 26: Ujian Penembusan Dipacu Ancaman
 
 TLPT terpakai kepada entiti kewangan yang ditetapkan oleh pihak berkuasa berwibawa, dengan skop mengikut fungsi kritikal atau penting institusi. Ujian mesti mengikut metodologi TIBER-EU (atau rangka kerja kebangsaan setara), menggunakan risikan ancaman untuk membina senario serangan, dan dijalankan sekurang-kurangnya setiap tiga tahun. Penglibatan penyedia dikawal selia di bawah Perkara 27 (pemilihan penyedia) dan Perkara 28 (pelaksanaan ujian). Persoalan penyeliaan 2026: adakah skop TLPT institusi merangkumi fungsi kritikalnya yang dihoskan pada awan awam, dan adakah model penglibatan penyedia mengendalikan sempadan keselamatan penyedia awan itu sendiri dengan kemas?
 
-### Perkara 28-44 — Penyedia Pihak Ketiga Kritikal
+### Perkara 28-44: Penyedia Pihak Ketiga Kritikal
 
 Rejim CTPP ialah inovasi penyeliaan yang paling langsung menjejaskan strategi awan. AWS, Microsoft (Azure), Google (GCP), Salesforce, Workday, dan segelintir penyedia strategik lain berada di dalam atau berhampiran perimeter penetapan. Penetapan mencetuskan pengawasan langsung oleh ESA, termasuk hak untuk permintaan maklumat, pemeriksaan di tapak, dan syor penyeliaan. Implikasi bagi bank peringkat pertama: penumpuan penyedia awan kini merupakan metrik penyeliaan terkawal selia, bukan sekadar kebimbangan pengurusan risiko dalaman.
 
@@ -77,10 +77,10 @@ Garis masa penerapan berperingkat:
 
 Peruntukan Lampiran III yang paling kuat menjejaskan bank:
 
-- **Lampiran III Perkara 1 — Pengenalpastian dan pengkategorian biometrik.** Padanan biometrik semasa pendaftaran pelanggan (contohnya, pengesanan hayat ditambah padanan foto dokumen) tergolong dalam risiko tinggi jika digunakan untuk pengenalpastian dan bukan pengesahan seorang individu terhadap suatu dakwaan. Pembezaan ini bermakna dari segi operasi: padanan terhadap satu identiti yang diisytiharkan ialah pengesahan; padanan terhadap pangkalan data ialah pengenalpastian.
-- **Lampiran III Perkara 5(b) — Penilaian kelayakan kredit.** Sebarang sistem yang digunakan untuk menilai kelayakan kredit orang perseorangan atau menetapkan skor kredit mereka termasuk dalam skop. Ini meliputi pemarkahan kad kredit runcit, pemarkahan permulaan gadai janji, penjaminan BNPL, dan pembuatan keputusan kredit PKS apabila orang perseorangan menjadi subjek. Tidak termasuk sistem yang mengesan penipuan kewangan (Resital 58).
-- **Lampiran III Perkara 5(c) — Penilaian risiko dan penetapan harga dalam insurans hayat dan kesihatan.** Cabang bancassurance yang menjalankan model penjaminan pada produk hayat atau kesihatan berada dalam perkara ini walaupun operasi kredit runcit bank induk juga berada dalam skop di bawah Perkara 5(b).
-- **Lampiran III Perkara 7 — Pentadbiran keadilan dan proses demokratik.** Biasanya tidak relevan dengan perbankan tetapi wajar disahkan bagi institusi yang menyediakan perkhidmatan pembayaran mahkamah atau akaun kehakiman.
+- **Lampiran III Perkara 1: Pengenalpastian dan pengkategorian biometrik.** Padanan biometrik semasa pendaftaran pelanggan (contohnya, pengesanan hayat ditambah padanan foto dokumen) tergolong dalam risiko tinggi jika digunakan untuk pengenalpastian dan bukan pengesahan seorang individu terhadap suatu dakwaan. Pembezaan ini bermakna dari segi operasi: padanan terhadap satu identiti yang diisytiharkan ialah pengesahan; padanan terhadap pangkalan data ialah pengenalpastian.
+- **Lampiran III Perkara 5(b): Penilaian kelayakan kredit.** Sebarang sistem yang digunakan untuk menilai kelayakan kredit orang perseorangan atau menetapkan skor kredit mereka termasuk dalam skop. Ini meliputi pemarkahan kad kredit runcit, pemarkahan permulaan gadai janji, penjaminan BNPL, dan pembuatan keputusan kredit PKS apabila orang perseorangan menjadi subjek. Tidak termasuk sistem yang mengesan penipuan kewangan (Resital 58).
+- **Lampiran III Perkara 5(c): Penilaian risiko dan penetapan harga dalam insurans hayat dan kesihatan.** Cabang bancassurance yang menjalankan model penjaminan pada produk hayat atau kesihatan berada dalam perkara ini walaupun operasi kredit runcit bank induk juga berada dalam skop di bawah Perkara 5(b).
+- **Lampiran III Perkara 7: Pentadbiran keadilan dan proses demokratik.** Biasanya tidak relevan dengan perbankan tetapi wajar disahkan bagi institusi yang menyediakan perkhidmatan pembayaran mahkamah atau akaun kehakiman.
 
 Ringkasan kewajipan Perkara 16-29:
 
@@ -99,7 +99,7 @@ Model kedaulatan data operasi pada 2026:
 
 **Klausa Kontrak Standard (Modul 2 atau 3 mengikut kesesuaian).** SCC dikemas kini yang diterima pakai oleh Keputusan Suruhanjaya (EU) 2021/914 ialah garis dasar. SCC pra-2021 diberi tempoh tangguh; menggunakannya pada 2026 ialah suatu penemuan.
 
-**Penilaian Kesan Pemindahan.** Bagi setiap pemindahan ke negara ketiga yang tidak mencukupi, dokumenkan: undang-undang dan amalan di negara penerima yang berkaitan dengan perlindungan data; sama ada undang-undang tersebut membenarkan akses oleh pihak berkuasa awam yang melebihi apa yang perlu dan berkadar dalam masyarakat demokratik; data khusus yang dipindahkan; langkah tambahan teknikal dan organisasi yang diterapkan. [Recommendations 01/2020 ⧉](https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en "EDPB Recommendations 01/2020 — Supplementary Measures") EDPB menyediakan rangka kerja tersebut.
+**Penilaian Kesan Pemindahan.** Bagi setiap pemindahan ke negara ketiga yang tidak mencukupi, dokumenkan: undang-undang dan amalan di negara penerima yang berkaitan dengan perlindungan data; sama ada undang-undang tersebut membenarkan akses oleh pihak berkuasa awam yang melebihi apa yang perlu dan berkadar dalam masyarakat demokratik; data khusus yang dipindahkan; langkah tambahan teknikal dan organisasi yang diterapkan. [Recommendations 01/2020 ⧉](https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en "EDPB Recommendations 01/2020: Supplementary Measures") EDPB menyediakan rangka kerja tersebut.
 
 **Semakan pensijilan Rangka Kerja Privasi Data EU-AS.** Penerima AS yang diperakui DPF membenarkan pemindahan di bawah keputusan kecukupan tanpa SCC + TIA. Pengesahan: [halaman pensijilan DPF ⧉](https://www.dataprivacyframework.gov/list "Data Privacy Framework List") penerima ditambah rekod dalaman tarikh pengesahan. DPF bertahan menerusi semakan tahunan pertamanya pada 2024; ketahanan jangka panjangnya kekal sebagai persoalan yang belum selesai.
 
@@ -177,11 +177,11 @@ Ya, di bawah Perkara 28-44. Rejim penetapan CTPP memberi Pihak Berkuasa Penyelia
 
 ## Rujukan
 
-- European Union, (2022). [Regulation (EU) 2022/2554 — Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Union, (2024). [Regulation (EU) 2024/1689 — Artificial Intelligence Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "EU AI Act").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
+- European Union, (2022). [Regulation (EU) 2022/2554: Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Union, (2024). [Regulation (EU) 2024/1689: Artificial Intelligence Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "EU AI Act").
+- European Banking Authority, (2019). [EBA/GL/2019/02: Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
 - European Supervisory Authorities, (2024). [Final Report on the ITS on the Register of Information under DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - European Central Bank, (2024). [TIBER-EU framework ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").
 - European Data Protection Board, (2020). [Recommendations 01/2020 on supplementary measures ⧉](https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en "EDPB Recommendations 01/2020").
 - US Department of Commerce, (2023). [EU-US Data Privacy Framework ⧉](https://www.dataprivacyframework.gov/list "DPF participant list").
-- European Commission, (2021). [Commission Implementing Decision (EU) 2021/914 — Standard Contractual Clauses ⧉](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj "2021 SCCs").
+- European Commission, (2021). [Commission Implementing Decision (EU) 2021/914: Standard Contractual Clauses ⧉](https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj "2021 SCCs").

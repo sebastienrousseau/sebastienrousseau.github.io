@@ -1,6 +1,6 @@
 ---
 title: 'Ngưỡng lượng tử lại dịch chuyển'
-subtitle: 'Shor có thể chạy trên 10.000 qubit — và điều đó thay đổi mọi thứ'
+subtitle: 'Shor có thể chạy trên 10.000 qubit: và điều đó thay đổi mọi thứ'
 description: 'Một bài báo mới cho rằng thuật toán Shor có thể chạy với chỉ 10.000 qubit. Ngưỡng cho tính toán lượng tử liên quan đến mật mã đang giảm nhanh.'
 date: 'April 11, 2026'
 language: 'vi-VN'
@@ -12,12 +12,12 @@ keywords: 'Shor, qubit, lượng tử, mật mã, RSA, hậu lượng tử, ngư
 
 ![Ngưỡng lượng tử](https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Một bài báo nghiên cứu năm 2026 cho rằng thuật toán Shor có thể chạy với chỉ 10.000 qubit nguyên tử trung tính có thể tái cấu hình — không phải các triệu qubit đã được giả định trong nhiều năm. Ngưỡng cho lượng tử liên quan đến mật mã đang giảm nhanh, và lộ trình PQC phải tăng tốc.
+> **TL;DR.** Một bài báo nghiên cứu năm 2026 cho rằng thuật toán Shor có thể chạy với chỉ 10.000 qubit nguyên tử trung tính có thể tái cấu hình: không phải các triệu qubit đã được giả định trong nhiều năm. Ngưỡng cho lượng tử liên quan đến mật mã đang giảm nhanh, và lộ trình PQC phải tăng tốc.
 >
 > **Điểm chính**
 >
 > - **Cách tiếp cận.** Các nguyên tử trung tính có thể tái cấu hình cho phép cánh cửa hai-qubit có tính kết nối cao.
-> - **Phát hiện.** RSA-2048 có thể bị phá vỡ với 10.000 qubit logic — giảm 100x so với ước tính trước đó.
+> - **Phát hiện.** RSA-2048 có thể bị phá vỡ với 10.000 qubit logic: giảm 100x so với ước tính trước đó.
 > - **Tác động.** Lộ trình PQC phải tăng tốc; mục tiêu 2030 không còn an toàn.
 > - **Triển vọng.** Fujitsu và Riken đang xây dựng máy 10.000 qubit cho năm 2026; PsiQuantum nhắm vào triệu qubit vào 2027.
 
@@ -57,7 +57,7 @@ Thuật toán Shor cho RSA-2048 yêu cầu:
 - **Biến đổi Fourier lượng tử** (QFT).
 - **Sửa lỗi** cho các cánh cửa logic.
 
-Bằng cách tận dụng tái cấu hình, các tác giả cho thấy rằng số qubit logic có thể giảm xuống còn vài nghìn — một cải thiện cấp độ.
+Bằng cách tận dụng tái cấu hình, các tác giả cho thấy rằng số qubit logic có thể giảm xuống còn vài nghìn: một cải thiện cấp độ.
 
 ## Phần cứng hiện tại
 
@@ -92,4 +92,4 @@ Tháng 1 năm 2026, G7 đã công bố một lộ trình chuyển đổi PQC chi
 
 ## Kết luận
 
-Ngưỡng cho tính toán lượng tử liên quan đến mật mã không phải là một con số cố định — nó đang chuyển động xuống. Các tổ chức không tăng tốc lộ trình PQC năm 2026 có thể thấy mình thiếu chuẩn bị vào năm 2030. Thời gian an toàn không còn là một thập kỷ.
+Ngưỡng cho tính toán lượng tử liên quan đến mật mã không phải là một con số cố định: nó đang chuyển động xuống. Các tổ chức không tăng tốc lộ trình PQC năm 2026 có thể thấy mình thiếu chuẩn bị vào năm 2030. Thời gian an toàn không còn là một thập kỷ.

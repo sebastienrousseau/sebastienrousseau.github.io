@@ -1,5 +1,5 @@
 {
-  "_comment": "Brazilian Portuguese home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Brazilian Portuguese home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">Pesquisas e escritos recentes sobre criptografia resistente ao quântico, migração para ISO 20022 e o futuro dos pagamentos de atacado.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>As stablecoins não podem pagar rendimento sob o GENIUS Act. Os registros BRSRV e BSTBL da BlackRock mostram o atalho: um fundo monetário tokenizado rodando em paralelo a uma stablecoin regulamentada para entregar rendimento por um trilho adjacente e em conformidade.</p>"
     ],
     [
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Briefings mensais para arquitetos bancários seniores.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">IA, pagamentos e segurança quântica, explicados com clareza.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Explorar as bibliotecas ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Explorar as bibliotecas ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Ver as primitivas pós-quânticas"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Ver as ferramentas"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Consultar o registro de alterações"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Protegendo o futuro dos bancos.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Gerente Sênior de Produto, Pagamentos de Atacado e API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Membro do grupo de trabalho de segurança quântica da EPAA</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Londres · UTC/BST ao vivo · Reticulado NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Pagamentos resistentes ao quântico.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Da conscientização à ação.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">No Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Três publicações, uma mesa de trabalho.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Cada artigo daqui também é publicado no Medium, na publicação da sua área, com um link para o original.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Publicação no Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">IA agêntica, risco de modelo e governança de IA para bancos e pagamentos. Cada artigo publicado lá traz um link para o original aqui.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Criptografia pós-quântica, criptoagilidade e pagamentos resistentes ao quântico. Cada artigo publicado lá traz um link para o original aqui.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Plataformas cloud-native, resiliência sob o DORA e infraestrutura bancária de código aberto. Cada artigo publicado lá traz um link para o original aqui.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Endereço de e-mail</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Especialista em IA, Bancos e Serviços Financeiros · Gerente Sênior de Produto, Pagamentos de Atacado e API no HSBC Commercial &amp; Investment Bank · IA Aplicada · ISO 20022 · Criptografia Pós-Quântica</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Londres, Reino Unido</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Londres</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Due diligence de IA · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Pausar vídeo\" data-label-play=\"Reproduzir vídeo\" hidden>Pausar vídeo</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Sua continuação de novembro de 2026, <em>From Awareness to Action</em>, expõe o que a prontidão exige desde já: um executivo responsável, uma primeira avaliação delimitada e um fluxo de pagamento rastreado de ponta a ponta.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Criador de <a href=\"\\g<1>\">\\g<2> pacotes de código aberto</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Vídeo de \\g<1>, via \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> artigos no Medium</p>"
     ]
   ]
 }

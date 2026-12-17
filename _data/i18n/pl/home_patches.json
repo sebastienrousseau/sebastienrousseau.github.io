@@ -1,5 +1,5 @@
 {
-  "_comment": "Polish home-page chrome patches — DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to the EN home-page shell to translate it into Polish. Mirrors HOME_FR_PATCHES in build_translations.py. Formal banking register.",
+  "_comment": "Polish home-page chrome patches: DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to the EN home-page shell to translate it into Polish. Mirrors HOME_FR_PATCHES in build_translations.py. Formal banking register.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "Obliczenia kwantowe zagrażają kryptograficznym fundamentom usług finansowych. Płatności — od czasu rzeczywistego po rozliczenia transgraniczne — opierają się na zabezpieczeniach, które kwanty ostatecznie uczynią przestarzałymi."
+      "Obliczenia kwantowe zagrażają kryptograficznym fundamentom usług finansowych. Płatności, od czasu rzeczywistego po rozliczenia transgraniczne, opierają się na zabezpieczeniach, które kwanty ostatecznie uczynią przestarzałymi."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,8 +138,8 @@
       ">Najnowsze badania i artykuły o kryptografii odpornej na kwanty, migracji ISO 20022 i przyszłości płatności hurtowych.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie — tokenizowany fundusz rynku pieniężnego działający równolegle do regulowanego stablecoina, aby dostarczać zyski przez sąsiednią, zgodną szynę.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie: tokenizowany fundusz rynku pieniężnego działający równolegle do regulowanego stablecoina, aby dostarczać zyski przez sąsiednią, zgodną szynę.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Comiesięczne briefingi dla starszych architektów bankowych.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, płatności i bezpieczeństwo kwantowe, jasno wyjaśnione.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Poznaj biblioteki ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Poznaj biblioteki ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Zobacz prymitywy postkwantowe"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Zobacz narzędzia"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Przeglądaj dziennik zmian"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Zabezpieczanie przyszłości bankowości.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Starszy menedżer produktu, płatności hurtowe i API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Członek grupy roboczej EPAA ds. bezpieczeństwa kwantowego</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Londyn · UTC/BST na żywo · Krata NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Płatności odporne na kwanty.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Od świadomości do działania.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Na Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Trzy publikacje, jedno biurko.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Każdy artykuł z tej strony ukazuje się również na Medium, w publikacji poświęconej jego dziedzinie, z linkiem do oryginału.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Publikacja na Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Agentowa SI, ryzyko modeli i ład SI w bankowości i płatnościach. Każdy tekst opublikowany tam zawiera link do oryginału na tej stronie.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Kryptografia postkwantowa, kryptozwinność i płatności odporne na kwanty. Każdy tekst opublikowany tam zawiera link do oryginału na tej stronie.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Platformy cloud-native, odporność operacyjna zgodna z DORA i bankowa infrastruktura open source. Każdy tekst opublikowany tam zawiera link do oryginału na tej stronie.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Adres e-mail</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Ekspert ds. SI, bankowości i usług finansowych · Starszy menedżer produktu, płatności hurtowe i API w HSBC Commercial &amp; Investment Bank · Stosowana SI · ISO 20022 · Kryptografia postkwantowa</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Londyn, Wielka Brytania</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Londyn</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Due diligence w zakresie SI · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Wstrzymaj wideo\" data-label-play=\"Odtwórz wideo\" hidden>Wstrzymaj wideo</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Jej kontynuacja z listopada 2026 r., <em>From Awareness to Action</em>, określa, czego gotowość wymaga już teraz: odpowiedzialnego członka kierownictwa, ograniczonej wstępnej oceny i jednego przepływu płatności prześledzonego od początku do końca.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Twórca <a href=\"\\g<1>\">\\g<2> pakietów open source</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Wideo: \\g<1>, źródło: \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Artykuły na Medium: \\g<1></p>"
     ]
   ]
 }

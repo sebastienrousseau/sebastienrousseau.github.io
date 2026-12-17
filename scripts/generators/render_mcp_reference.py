@@ -135,7 +135,7 @@ _EMPH = re.compile(r"(?<!\*)\*([^*\n]+)\*(?!\*)")
 def _strip_em_dashes(text: str) -> str:
     """House style bans em dashes; captured docstrings occasionally carry
     them. Normalise to a plain hyphen without touching the JSON snapshots."""
-    return text.replace(" — ", " - ").replace("—", "-")
+    return text.replace(" \u2014 ", " - ").replace("\u2014", "-")
 
 
 def _paragraphs(description: str) -> list[str]:
@@ -365,7 +365,7 @@ def render_catalog() -> str:
     lines.append("")
     lines.append(END)
     out = "\n".join(lines)
-    if "—" in out:
+    if "\u2014" in out:
         raise SystemExit("render_mcp_reference: em dash escaped into output")
     return out
 

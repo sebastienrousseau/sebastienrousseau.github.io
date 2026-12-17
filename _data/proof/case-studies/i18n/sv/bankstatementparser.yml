@@ -1,5 +1,5 @@
-title: "BankStatementParser — enhetlig transaktionsintelligens för treasury"
-banner_alt: "Modernt finanskontor om natten — bild för enhetlig transaktionsintelligens över kontoutdragsformaten CAMT, MT940, OFX och CSV"
+title: "BankStatementParser: enhetlig transaktionsintelligens för treasury"
+banner_alt: "Modernt finanskontor om natten: bild för enhetlig transaktionsintelligens över kontoutdragsformaten CAMT, MT940, OFX och CSV"
 sector: "Öppen källkod · Corporate treasury · Aggregering av riskdata"
 role: "Författare och underhållare"
 status: "I produktion, aktivt underhållen"
@@ -13,7 +13,7 @@ outcome_highlights:
 pull_quote: >
   "Schemavaliderade parsrar för CAMT, MT940 och PAIN, OCR-fallback för
   skannade PDF-filer, deterministisk fältmappning och granskningsbevis
-  på SR 11-7-nivå — varje transformationssteg loggat och reproducerbart."
+  på SR 11-7-nivå: varje transformationssteg loggat och reproducerbart."
 
 problem: >
   Corporate treasury-team tar emot kontoutdrag i CAMT, PAIN.001, MT940,
@@ -36,7 +36,7 @@ rigour:
   - metric: "Normaliseringsmål"
     value: "Ett enhetligt schema för transaktionspost"
   - metric: "Granskningsspår"
-    value: "Härkomst per fält — källformat och parserversion loggas per rad"
+    value: "Härkomst per fält: källformat och parserversion loggas per rad"
   - metric: "Licens"
     value: "Apache-2.0 / MIT"
 

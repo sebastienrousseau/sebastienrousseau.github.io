@@ -1,5 +1,5 @@
 {
-  "_comment": "Korean topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Korean topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "포스트 양자 암호",
     "lede": "격자 기반 암호, NIST PQC 표준, 양자 내성 결제, 그리고 「Harvest Now, Decrypt Later」 위협. 금융 서비스 보안 팀을 위한 연구 노트, 오픈소스 라이브러리, 이행 가이드."
@@ -13,8 +13,8 @@
     "lede": "생성 AI, 멀티모달 LLM, 음성·말하기 모델. 이러한 기술이 Tier-1 기관의 은행 운영, 고객 응대, 제품 엔지니어링을 어떻게 재설계하고 있는지에 관한 분석."
   },
   "rust-open-source": {
-    "title": "Rust 와 오픈소스",
-    "lede": "본인이 직접 집필하고 유지 관리하는 오픈소스 Rust 라이브러리: 로깅, 코드 생성, 날짜·시간, 암호 프리미티브, Kyber 기반 KEM, Rust 로 작성된 정적 사이트 생성기."
+    "title": "오픈 소스와 개발 도구",
+    "lede": "기사와 분석: 오픈 소스와 개발 도구."
   },
   "blockchain-digital-assets": {
     "title": "블록체인과 디지털 자산",
@@ -72,15 +72,39 @@
     {
       "name": "오픈소스와 장인정신",
       "lede": "Rust 라이브러리, 블록체인 프리미티브, 그리고 그 뒤에 있는 오픈소스 엔지니어링 규율."
+    },
+    {
+      "name": "과학과 문화",
+      "lede": "기사와 분석: 과학과 문화."
     }
   ],
-  "_hub_lede": "네 개의 기둥, 열네 개의 주제 클러스터, 날짜가 붙은 모든 글. 실마리를 하나 골라 아카이브를 따라가 보세요.",
+  "_hub_lede": "실마리를 하나 골라 아카이브를 따라가 보세요.",
   "_banner_word": "주제 배너",
   "_kpi": [
     "기둥",
     "주제 클러스터",
-    "색인된 글"
+    "주제별 기사"
   ],
   "_article_count": "{n}개의 글",
-  "_pillar_kicker": "기둥"
+  "_pillar_kicker": "기둥",
+  "open-finance-digital-identity": {
+    "title": "오픈 금융과 디지털 신원",
+    "lede": "기사와 분석: 오픈 금융과 디지털 신원."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "사이버 보안과 안전한 엔지니어링",
+    "lede": "기사와 분석: 사이버 보안과 안전한 엔지니어링."
+  },
+  "quantum-computing-science": {
+    "title": "양자 컴퓨팅과 과학",
+    "lede": "기사와 분석: 양자 컴퓨팅과 과학."
+  },
+  "physical-ai-robotics": {
+    "title": "피지컬 AI와 로보틱스",
+    "lede": "기사와 분석: 피지컬 AI와 로보틱스."
+  },
+  "culture-society": {
+    "title": "문화와 사회",
+    "lede": "기사와 분석: 문화와 사회."
+  }
 }

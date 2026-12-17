@@ -5,20 +5,20 @@
 
 A page that stamps the wall clock cannot be rebuilt byte-identically. The
 `Reproducible build` CI job builds twice and diffs, and it caught this the
-only way it could — by chance. Run 33281416595 built from 23:37:39Z to
+only way it could: by chance. Run 33281416595 built from 23:37:39Z to
 00:09:41Z, straddling midnight, so the first build stamped 2026-08-29 and
 the second stamped 2026-08-30. Every page carrying a build-time date
 differed. The same branch had passed the same job twice earlier that day;
 nothing about the code had changed, only the hour it ran at.
 
-The affected pages are the ones with no `last_reviewed` in frontmatter —
-category, topic, case-study and speaking listings — which fall back to
+The affected pages are the ones with no `last_reviewed` in frontmatter:
+category, topic, case-study and speaking listings, which fall back to
 today's date. Articles carry a real reviewed date and were unaffected.
 
 `SOURCE_DATE_EPOCH` is the reproducible-builds.org convention for pinning
 a build's idea of now. When it is set, every date the build stamps comes
 from it, so two builds of the same commit agree no matter when they run.
-When it is unset — every normal build — behaviour is unchanged.
+When it is unset, every normal build, behaviour is unchanged.
 
 A malformed value raises rather than falling back to the wall clock: a
 typo in CI would otherwise silently restore the flake this exists to fix.
@@ -51,5 +51,5 @@ def build_today() -> date:
 
 
 def build_today_iso() -> str:
-    """`build_today()` as YYYY-MM-DD — the form every call site stamps."""
+    """`build_today()` as YYYY-MM-DD: the form every call site stamps."""
     return build_today().isoformat()

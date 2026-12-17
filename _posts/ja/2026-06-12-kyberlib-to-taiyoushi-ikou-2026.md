@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "夕暮れのシティ・オブ・ロンドンを上空から望む景観 — 銀行が NIST 規格から検査可能な暗号コードへと進めるべき耐量子移行を象徴"
+banner_alt: "夕暮れのシティ・オブ・ロンドンを上空から望む景観：銀行が NIST 規格から検査可能な暗号コードへと進めるべき耐量子移行を象徴"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib は銀行の耐量子移行を検査可能でメモリ安全な Rust へと転換します — FIPS 203 ML-KEM、ハイブリッドハンドシェイク、暗号アジリティ境界。"
+description: "KyberLib は銀行の耐量子移行を検査可能でメモリ安全な Rust へと転換します：FIPS 203 ML-KEM、ハイブリッドハンドシェイク、暗号アジリティ境界。"
 format-detection: "telephone=no"
 hreflang: "ja"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "KyberLib と銀行の耐量子移行 2026"
 short_name: "sebastienrousseau"
 slug: "2026-06-12-kyberlib-taiyoushi-iko-ginkou-kikaku-kara-code"
-subtitle: "レガシーの RSA・ECC から NIST 規格化された耐量子プリミティブへ — 検査可能でメモリ安全、暗号アジリティを備えた Rust による銀行暗号の移行。"
+subtitle: "レガシーの RSA・ECC から NIST 規格化された耐量子プリミティブへ：検査可能でメモリ安全、暗号アジリティを備えた Rust による銀行暗号の移行。"
 tags: "KyberLib, 耐量子計算機暗号, 量子安全な銀行, Rust, ML-KEM, FIPS 203, CRYSTALS-Kyber, 暗号アジリティ, ハイブリッド鍵交換, SNDL, DORA, SR 11-7, Basel III, オープンソース"
 theme-color: "0, 83, 191"
 title: "KyberLib と 2026 年銀行の耐量子移行:規格からコードへ"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib は銀行の耐量子移行を検査可能でメモリ安全な Rust へと転換します — FIPS 203 ML-KEM、ハイブリッドハンドシェイク、暗号アジリティ境界。"
+item_description: "KyberLib は銀行の耐量子移行を検査可能でメモリ安全な Rust へと転換します：FIPS 203 ML-KEM、ハイブリッドハンドシェイク、暗号アジリティ境界。"
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib は銀行の耐量子移行を検査可能でメモリ安全な Rust へと転換します — FIPS 203 ML-KEM、ハイブリッドハンドシェイク、暗号アジリティ境界。"
+twitter_description: "KyberLib は銀行の耐量子移行を検査可能でメモリ安全な Rust へと転換します：FIPS 203 ML-KEM、ハイブリッドハンドシェイク、暗号アジリティ境界。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau のロゴ"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib と銀行の耐量子移行 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib は銀行の耐量子移行を方針文書から検査可能な Rust へと転換します — FIPS 203 ML-KEM 鍵カプセル化、従来方式と量子安全方式を組み合わせたハイブリッドハンドシェイク、HSM 向け no_std コンパイル、暗号アジリティの抽象化境界、そして DORA 第 5 条のガバナンス・エビデンスを提供します。"
+excerpt: "KyberLib は銀行の耐量子移行を方針文書から検査可能な Rust へと転換します：FIPS 203 ML-KEM 鍵カプセル化、従来方式と量子安全方式を組み合わせたハイブリッドハンドシェイク、HSM 向け no_std コンパイル、暗号アジリティの抽象化境界、そして DORA 第 5 条のガバナンス・エビデンスを提供します。"
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -99,7 +99,7 @@ site_software: "Static Site Generator, Rust"
   <li><strong>Rust によるメモリ安全性。</strong>コンパイル時の所有権ルールが、レガシーな C 系暗号ライブラリを蝕むバッファオーバーフローとメモリリークを、ゼロコスト抽象化の速度のまま根絶します。</li>
   <li><strong>受託者責任リスクの低減。</strong>観測可能でテスト可能な移行エビデンスは、DORA 第 5 条の個人責任監査が求める「合理的措置」の記録を取締役に与えます。</li>
 </ul>
-<p class="post-lead-related"><strong>関連記事:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">2026 年の量子暗号リセット — PQC 規格、QKD 保証、銀行が先送りできない移行作業</a>、<a href="/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/">DORA + AI Act コンプライアンス・スタック</a>、<a href="/2026-05-20-cloud-native-banking-financial-institutions-2026/">クラウドネイティブ銀行</a>。</p>
+<p class="post-lead-related"><strong>関連記事:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">2026 年の量子暗号リセット：PQC 規格、QKD 保証、銀行が先送りできない移行作業</a>、<a href="/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/">DORA + AI Act コンプライアンス・スタック</a>、<a href="/2026-05-20-cloud-native-banking-financial-institutions-2026/">クラウドネイティブ銀行</a>。</p>
 </aside>
 <!-- lead-end -->
 
@@ -112,7 +112,7 @@ site_software: "Static Site Generator, Rust"
 > - **脅威はすでに運用段階にあります。**攻撃者は今日「Store Now, Decrypt Later」型の収集を実行しています。暗号学的に意味のある量子コンピュータが到来した日に、データの機密性は遡及的に破られます。
 > - **規格は最終化されています。**NIST FIPS 203(ML-KEM)と FIPS 204(ML-DSA)は、監査委員会に明確で検証可能な基準を与えました。「規格待ち」という弁明はもはや成立しません。
 > - **KyberLib は工学的ブループリントです。**メモリ安全な Rust、HSM やスマートカード向けの `no_std` コンパイル、そして従来方式との相互運用性を保つハイブリッドハンドシェイクのパターンを備えます。
-> - **暗号アジリティこそ持続的な目標です。**安定した抽象化境界により、アプリケーションを書き直さずにプリミティブを変更できます — 個々のアルゴリズムより長く生きる教訓です。
+> - **暗号アジリティこそ持続的な目標です。**安定した抽象化境界により、アプリケーションを書き直さずにプリミティブを変更できます：個々のアルゴリズムより長く生きる教訓です。
 > - **責任は取締役会が負います。**DORA 第 5 条は取締役個人に責任を課します。検査可能で観測可能な移行コードこそ、それを満たすエビデンスです。
 >
 ---
@@ -123,7 +123,7 @@ site_software: "Static Site Generator, Rust"
 
 規制当局は具体的な義務で応じています。
 
-1. **DORA 第 6 条(ICT リスク管理)**は、暗号資産全域 — 誰も棚卸ししていないミドルウェアに埋もれた非対称鍵交換を含む — の脆弱性のマッピング、特定、低減を金融機関に求めます。
+1. **DORA 第 6 条(ICT リスク管理)**は、暗号資産全域（誰も棚卸ししていないミドルウェアに埋もれた非対称鍵交換を含む）の脆弱性のマッピング、特定、低減を金融機関に求めます。
 2. **NIST FIPS 203 および 204** は、鍵カプセル化(ML-KEM)とデジタル署名(ML-DSA)の公式な耐量子規格を確立し、移行の進捗を測る規格化された基準を監査委員会に与えます。
 
 稼働中の業務を止めずにこの移行を実行するには、方針文書を超えて、**検査可能なオープンソースの暗号インフラ**へと進む必要があります。[KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") はまさにそれを提供します。FIPS 203 に準拠したメモリ安全な Rust ライブラリであり、耐量子移行を計測可能で検証可能な工学パイプラインへと転換し、技術投資の議論を具体的な「レジリエンスへのリターン」へと向け直します。
@@ -138,7 +138,7 @@ KyberLib は安定した API 境界の背後に位置し、低レベル暗号プ
 | **言語** | メモリ安全な Rust 実装 | C/C++ に固有のメモリ破壊脆弱性(バッファオーバーフロー、解放後使用)を排除 | 依存関係の肥大化によるビルドチェーン完全性の毀損 |
 | **抽象化** | 安定した暗号アジリティ境界 | 規格の進化に応じ、統一インタフェースの背後でアルゴリズムを切替可能 | プリミティブのハードコードにより将来のすべての移行で手作業の書き直しが発生 |
 | **展開** | ハイブリッド暗号化ハンドシェイク | 耐量子 KEM と従来方式アルゴリズムを二重ラップのエンベロープで併用 | レガシー相互運用性の喪失、または静かな設定ドリフト |
-| **保証** | SLSA Level 3 の来歴と検査可能なテスト | コードの出所と来歴を保証し、サンプルを 1 行ずつ監査可能 | セキュリティ演劇 — 実装エラーが本番で露見するブラックボックス・ライブラリ |
+| **保証** | SLSA Level 3 の来歴と検査可能なテスト | コードの出所と来歴を保証し、サンプルを 1 行ずつ監査可能 | セキュリティ演劇：実装エラーが本番で露見するブラックボックス・ライブラリ |
 
 ## 追跡すべき運用シグナル
 
@@ -154,13 +154,13 @@ KyberLib は安定した API 境界の背後に位置し、低レベル暗号プ
 
 ## なぜ Rust が耐量子計算機暗号に重要なのか
 
-ML-KEM のような耐量子アルゴリズムの実装には、多項式環上の複雑で低レベルな数学的演算が必要です。歴史的に、これを本番速度で動かすには手書きの C/C++ かアセンブリが必要でした — 銀行が最も誤りを許容できないコードの中に、メモリ破壊の巨大な攻撃対象面を抱えることを意味します。
+ML-KEM のような耐量子アルゴリズムの実装には、多項式環上の複雑で低レベルな数学的演算が必要です。歴史的に、これを本番速度で動かすには手書きの C/C++ かアセンブリが必要でした：銀行が最も誤りを許容できないコードの中に、メモリ破壊の巨大な攻撃対象面を抱えることを意味します。
 
 Rust は、暗号エンジニアリングのセキュリティ態勢を 3 つの具体的な点で変えます。
 
 1. **コンパイル時のメモリ安全性。**Rust の所有権モデルは、バッファオーバーフロー、二重解放、解放後使用をコンパイル時に防止することを保証します。鍵やシファーテキストのサイズが従来方式より大幅に大きい耐量子ライブラリでは、この点が決定的に重要です。
 2. **決定的でゼロコストの抽象化。**Rust はガベージコレクタなしでネイティブの機械語にコンパイルされるため、安全性を保ったまま、実行速度とメモリフットプリントは C 系ライブラリと同等以上です。
-3. **`no_std` 互換性。**KyberLib は Rust の標準ライブラリなしでコンパイルできるため、制約されたベアメタル環境 — Hardware Security Module やスマートカードを含む — で動作し、銀行品質の暗号を物理的セキュリティ境界の内側に保ちます。
+3. **`no_std` 互換性。**KyberLib は Rust の標準ライブラリなしでコンパイルできるため、制約されたベアメタル環境（Hardware Security Module やスマートカードを含む）で動作し、銀行品質の暗号を物理的セキュリティ境界の内側に保ちます。
 
 ## 暗号アジリティを備えたアーキテクチャの設計
 

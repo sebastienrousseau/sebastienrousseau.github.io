@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Di Luar Ruang Lingkup Bukan Bebas Risiko: SR 26-2 & GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Pembacaan tata kelola untuk chief risk officer dan kepala risiko model: otoritas Amerika Serikat menulis ulang manajemen risiko model pada April 2026 dan secara tegas mengecualikan AI generatif dan agentik, sementara pernyataan pengawasan Inggris yang netral teknologi tetap menarik model yang sama ke dalam ruang lingkupnya — sehingga bank grup menjalankan satu model dengan dua jawaban."
+subtitle: "Pembacaan tata kelola untuk chief risk officer dan kepala risiko model: otoritas Amerika Serikat menulis ulang manajemen risiko model pada April 2026 dan secara tegas mengecualikan AI generatif dan agentik, sementara pernyataan pengawasan Inggris yang netral teknologi tetap menarik model yang sama ke dalam ruang lingkupnya, sehingga bank grup menjalankan satu model dengan dua jawaban."
 tags: "risiko model, AI generatif, tata kelola AI, SR 26-2, PRA SS1/23, EU AI Act, pengawasan perbankan, kepatuhan regulasi, validasi, risiko pihak ketiga, perbankan"
 theme-color: "0, 83, 191"
 title: "Di Luar Ruang Lingkup Bukan Berarti Bebas Risiko: Revisi 2026"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Otoritas AS menulis ulang manajemen risiko model pada April 2026 dan secara tegas mengecualikan AI generatif dan agentik. Di luar ruang lingkup bukan berarti bebas risiko — dan Inggris berpendapat lain."
+twitter_description: "Otoritas AS menulis ulang manajemen risiko model pada April 2026 dan secara tegas mengecualikan AI generatif dan agentik. Di luar ruang lingkup bukan berarti bebas risiko: dan Inggris berpendapat lain."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Di Luar Ruang Lingkup Bukan Berarti Bebas Risiko: Revisi Risiko Model 2026 Meninggalkan Model yang Justru Dipakai Bank
 
-**Lima belas tahun doktrin risiko model ditulis ulang pada April, dan paragraf yang paling menentukan adalah paragraf yang menyebut apa yang tidak dicakup panduan itu.** Pada 17 April 2026 Federal Reserve, OCC dan FDIC menerbitkan panduan pengawasan hasil revisi tentang manajemen risiko model, menggantikan kerangka 2011 yang menjadi acuan penataan industri selama satu setengah dekade. Revisi ini cermat, berbasis risiko dan sebagian besar patut disambut. Panduan itu juga menyatakan secara harfiah bahwa model AI generatif dan AI agentik berada di luar ruang lingkupnya — dengan permintaan masukan yang akan menyusul. Bank karenanya berada di masa antara: menerapkan model yang justru dikecualikan kerangka itu, di bawah kerangka yang belum ditulis.
+**Lima belas tahun doktrin risiko model ditulis ulang pada April, dan paragraf yang paling menentukan adalah paragraf yang menyebut apa yang tidak dicakup panduan itu.** Pada 17 April 2026 Federal Reserve, OCC dan FDIC menerbitkan panduan pengawasan hasil revisi tentang manajemen risiko model, menggantikan kerangka 2011 yang menjadi acuan penataan industri selama satu setengah dekade. Revisi ini cermat, berbasis risiko dan sebagian besar patut disambut. Panduan itu juga menyatakan secara harfiah bahwa model AI generatif dan AI agentik berada di luar ruang lingkupnya: dengan permintaan masukan yang akan menyusul. Bank karenanya berada di masa antara: menerapkan model yang justru dikecualikan kerangka itu, di bawah kerangka yang belum ditulis.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Ringkasan Eksekutif**
 >
-> - **Kesepakatan 2011 dipensiunkan.** SR 26-2 dan OCC Bulletin 2026-13, keduanya bertanggal 17 April 2026, menggantikan panduan pengawasan 2011 yang berlaku lama beserta pelengkapnya dari 2021. Arsitektur tiga pilar — pengembangan yang sehat, uji tanding yang efektif, pemantauan berkelanjutan — tetap dibawa maju.
+> - **Kesepakatan 2011 dipensiunkan.** SR 26-2 dan OCC Bulletin 2026-13, keduanya bertanggal 17 April 2026, menggantikan panduan pengawasan 2011 yang berlaku lama beserta pelengkapnya dari 2021. Arsitektur tiga pilar (pengembangan yang sehat, uji tanding yang efektif, pemantauan berkelanjutan) tetap dibawa maju.
 > - **Proporsionalitas kini eksplisit.** Otoritas menyatakan panduan ini diperkirakan paling relevan bagi organisasi perbankan dengan total aset di atas USD 30 miliar, sekaligus tetap relevan bagi institusi lebih kecil yang memikul risiko model signifikan. Itu perubahan penekanan yang berarti, bukan pengecualian.
 > - **Pertanyaan AI ditunda, bukan dijawab.** AI generatif dan agentik dikecualikan dari panduan ini, dengan permintaan masukan yang akan menyusul membahas manajemen risiko model secara umum dan penggunaan AI oleh bank secara khusus.
-> - **Penundaan bukan izin.** Pembacaan yang tepat adalah bahwa otoritas belum memutuskan cara mengawasi model-model ini — hal yang secara material berbeda dari memutuskan bahwa model itu tidak butuh tata kelola.
+> - **Penundaan bukan izin.** Pembacaan yang tepat adalah bahwa otoritas belum memutuskan cara mengawasi model-model ini: hal yang secara material berbeda dari memutuskan bahwa model itu tidak butuh tata kelola.
 
 ## Apa yang Sebenarnya Diubah Otoritas
 
@@ -153,7 +153,7 @@ Salah baca paling mahal yang tersedia pada 2026 adalah menganggap pengecualian d
 | Menyentuh keputusan kredit atau penetapan harga | Perlindungan konsumen dan pemberian kredit yang adil | Bisakah Anda menunjukkan hasilnya tidak diskriminatif, dan merekonstruksi alasan hasil itu dicapai? |
 | Berada dalam proses yang menghadap nasabah atau operasional | Risiko operasional dan resiliensi | Apa yang terjadi ketika kinerjanya menurun, dan siapa yang menyadarinya? |
 | Menghasilkan keluaran yang diandalkan staf | Tata kelola dan akuntabilitas senior | Siapa pemilik sistem ini, dan apa yang diberitahukan kepada mereka tentang batasnya? |
-| Diterapkan di Uni Eropa atau Inggris | EU AI Act; PRA SS1/23 | Jawaban ruang lingkupnya berbeda di sini — lihat di bawah |
+| Diterapkan di Uni Eropa atau Inggris | EU AI Act; PRA SS1/23 | Jawaban ruang lingkupnya berbeda di sini: lihat di bawah |
 
 Tidak satu pun dari itu kewajiban baru. Justru itu intinya: panduan April mempersempit apa yang dicakup *panduan itu sendiri*, dan tidak memindahkan apa pun keluar dari kerangka lain.
 
@@ -163,7 +163,7 @@ Ada pula asimetri ekspektasi pengawas yang layak disebut terus terang. Ketika se
 
 Bagi institusi yang beroperasi di kedua sisi Atlantik, keputusan April menciptakan divergensi yang nyata.
 
-Pernyataan pengawasan Inggris tentang prinsip manajemen risiko model untuk bank, SS1/23, berlaku sejak 17 Mei 2024. Pernyataan itu dibangun di atas lima prinsip — identifikasi dan inventaris model, tata kelola, pengembangan dan implementasi serta penggunaan, validasi independen, dan mitigasi bagi model yang memiliki kelemahan — dan sengaja dibuat netral teknologi. Kecerdasan buatan dan machine learning tidak dikecualikan; keduanya justru diperhitungkan.
+Pernyataan pengawasan Inggris tentang prinsip manajemen risiko model untuk bank, SS1/23, berlaku sejak 17 Mei 2024. Pernyataan itu dibangun di atas lima prinsip (identifikasi dan inventaris model, tata kelola, pengembangan dan implementasi serta penggunaan, validasi independen, dan mitigasi bagi model yang memiliki kelemahan) dan sengaja dibuat netral teknologi. Kecerdasan buatan dan machine learning tidak dikecualikan; keduanya justru diperhitungkan.
 
 Jadi model generatif yang sama, diterapkan dalam grup yang sama, pada lini bisnis yang sama, berada di dalam perimeter risiko model Inggris dan di luar perimeter Amerika Serikat yang baru direvisi. Tambahkan kewajiban EU AI Act untuk penerapan di Eropa dan jumlahnya menjadi tiga jawaban, bukan dua.
 
@@ -171,7 +171,7 @@ Institusi hanya punya dua respons yang koheren.
 
 **Jalankan satu kerangka pada standar paling ketat.** Kelola AI generatif seolah ia masuk ruang lingkup di mana pun, karena ia memang masuk ruang lingkup di suatu yurisdiksi dan akan masuk lebih luas begitu permintaan masukan tuntas. Ini lebih mahal sekarang dan bisa dipertahankan di setiap yurisdiksi.
 
-**Jalankan perimeter yang benar-benar terpisah.** Secara hukum mungkin, secara operasional menyiksa. Artinya dua inventaris, dua standar validasi dan dua set bukti untuk satu model — plus eksposur reputasi karena harus menjelaskan, setelah insiden, bahwa versi kendali yang seharusnya menangkapnya adalah versi yang diterapkan di yurisdiksi sebelah.
+**Jalankan perimeter yang benar-benar terpisah.** Secara hukum mungkin, secara operasional menyiksa. Artinya dua inventaris, dua standar validasi dan dua set bukti untuk satu model: plus eksposur reputasi karena harus menjelaskan, setelah insiden, bahwa versi kendali yang seharusnya menangkapnya adalah versi yang diterapkan di yurisdiksi sebelah.
 
 Yang pertama adalah jawaban benar bagi hampir setiap institusi yang cukup besar sehingga hal ini menjadi pertanyaan. Yang kedua adalah yang terjadi secara default ketika tidak ada yang memutuskan.
 
@@ -181,7 +181,7 @@ Permintaan masukan akan datang. Jendela antara sekarang dan kerangka yang mapan 
 
 Tiga komitmen membuat masa antara itu bisa dilalui.
 
-**Inventarisasi sekarang, klasifikasi belakangan.** Artefak paling bernilai adalah daftar lengkap tentang di mana sistem generatif dan agentik benar-benar berjalan — termasuk yang dibeli sebagai fitur di dalam produk SaaS, yang justru menjadi tempat sebagian besar di antaranya bersembunyi. Apakah masing-masing secara formal adalah "model" menurut definisi masa depan adalah pertanyaan yang bisa Anda jawab setelah Anda tahu keberadaannya. Anda tidak bisa mengklasifikasi apa yang belum Anda temukan.
+**Inventarisasi sekarang, klasifikasi belakangan.** Artefak paling bernilai adalah daftar lengkap tentang di mana sistem generatif dan agentik benar-benar berjalan: termasuk yang dibeli sebagai fitur di dalam produk SaaS, yang justru menjadi tempat sebagian besar di antaranya bersembunyi. Apakah masing-masing secara formal adalah "model" menurut definisi masa depan adalah pertanyaan yang bisa Anda jawab setelah Anda tahu keberadaannya. Anda tidak bisa mengklasifikasi apa yang belum Anda temukan.
 
 **Tulis pendekatan validasi yang siap Anda pertahankan.** Backtesting tradisional tidak berpindah mulus ke sistem nondeterministik, dan justru karena itulah otoritas menunda. Itu bukan alasan untuk tidak punya pendekatan sama sekali. Pengujian generasi terhadap kasus yang disisihkan, pelacakan pembatalan oleh manusia, analisis hasil paralel terhadap proses eksisting, dan ambang penerimaan yang terdokumentasi semuanya tersedia hari ini dan semuanya terbaca oleh pengawas.
 
@@ -192,7 +192,7 @@ Tiga komitmen membuat masa antara itu bisa dilalui.
 1. **Tetapkan ulang basis terhadap panduan hasil revisi sekarang.** Pastikan model eksisting mana yang bergeser di bawah bahasa proporsionalitas eksplisit, ke kedua arah. Sebagian akan butuh lebih sedikit; sebagian akan butuh lebih banyak.
 2. **Jangan keluarkan apa pun dari inventaris model karena pengecualian AI.** Penghapusan adalah keputusan yang akan terbaca sangat buruk di kemudian hari, dan penemuan ulang lebih mahal ketimbang mempertahankan.
 3. **Tandai setiap sistem generatif dan agentik dalam inventaris sebagai menunggu klasifikasi.** Buat masa antara terlihat di dalam daftar, bukan absen darinya.
-4. **Petakan masing-masing ke kerangka yang memang mengikatnya** — pihak ketiga, operasional, perlindungan konsumen, pemberian kredit yang adil — dan pastikan tiap kerangka punya pemilik bernama.
+4. **Petakan masing-masing ke kerangka yang memang mengikatnya** (pihak ketiga, operasional, perlindungan konsumen, pemberian kredit yang adil) dan pastikan tiap kerangka punya pemilik bernama.
 5. **Adopsi standar transatlantik yang lebih ketat sebagai kebijakan grup.** Satu inventaris, satu ambang validasi, satu paket bukti.
 6. **Siapkan tanggapan atas permintaan masukan.** Itu pengaruh termurah yang tersedia atas standar yang kelak akan dipakai memeriksa Anda.
 
@@ -204,7 +204,7 @@ Otoritas melakukan sesuatu yang masuk akal pada April: mereka menolak menulis at
 Tidak. Artinya model AI generatif dan agentik berada di luar ruang lingkup *panduan spesifik itu*. Sistem tersebut tetap tunduk pada manajemen risiko pihak ketiga, risiko operasional, perlindungan konsumen, pemberian kredit yang adil dan ekspektasi umum keamanan serta kesehatan usaha. Otoritas juga telah berkomitmen menerbitkan permintaan masukan yang membahas penggunaan AI oleh bank, termasuk AI generatif dan agentik.
 
 **Apa persisnya yang digantikan?**  
-Panduan pengawasan hasil revisi, yang diterbitkan 17 April 2026 oleh Federal Reserve, OCC dan FDIC, menggantikan panduan manajemen risiko model 2011 beserta pelengkapnya dari 2021. Arsitektur intinya — pengembangan yang sehat, uji tanding yang efektif, pemantauan berkelanjutan — tetap dibawa maju.
+Panduan pengawasan hasil revisi, yang diterbitkan 17 April 2026 oleh Federal Reserve, OCC dan FDIC, menggantikan panduan manajemen risiko model 2011 beserta pelengkapnya dari 2021. Arsitektur intinya (pengembangan yang sehat, uji tanding yang efektif, pemantauan berkelanjutan) tetap dibawa maju.
 
 **Apakah ambang USD 30 miliar berarti bank yang lebih kecil boleh mengabaikannya?**  
 Tidak. Panduan menyatakan dirinya diperkirakan paling relevan bagi organisasi di atas ukuran itu, dan menambahkan bahwa ia dapat pula relevan bagi organisasi lebih kecil dengan eksposur signifikan terhadap risiko model karena banyaknya dan kompleksitas model mereka, atau aktivitas di luar perbankan komunitas tradisional. Itu pernyataan proporsionalitas, bukan garis pengecualian.
@@ -213,7 +213,7 @@ Tidak. Panduan menyatakan dirinya diperkirakan paling relevan bagi organisasi di
 Ia menyimpang darinya. SS1/23, berlaku 17 Mei 2024, bersifat netral teknologi dan tidak mengecualikan AI maupun machine learning. Bank grup yang menjalankan model sama di kedua yurisdiksi kini menghadapi jawaban ruang lingkup yang berbeda, dan karena itu mengelola menurut standar yang lebih ketat adalah rute praktisnya.
 
 **Haruskah kami mengeluarkan perangkat AI generatif dari inventaris model kami sekarang setelah berada di luar ruang lingkup?**  
-Tidak — dan ini keputusan yang paling mungkin disesali. Kelengkapan inventaris murah dipelihara dan mahal dibangun ulang. Tandai sistem tersebut sebagai menunggu klasifikasi, sehingga daftar mencerminkan apa yang benar-benar diterapkan ketika kerangkanya tiba.
+Tidak: dan ini keputusan yang paling mungkin disesali. Kelengkapan inventaris murah dipelihara dan mahal dibangun ulang. Tandai sistem tersebut sebagai menunggu klasifikasi, sehingga daftar mencerminkan apa yang benar-benar diterapkan ketika kerangkanya tiba.
 
 ## Referensi
 

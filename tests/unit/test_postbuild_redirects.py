@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for postbuild_lib.redirects — the /papers -> /research
+"""Unit coverage for postbuild_lib.redirects: the /papers -> /research
 legacy-URL conversion (5-item nav re-architecture).
 
 Covers: meta-refresh injection, canonical/og:url retargeting, hreflang
@@ -77,6 +77,24 @@ def test_en_page_becomes_redirect(tmp_path):
     assert "hreflang=" not in html
 
 
+_NOINDEX = '<meta name="robots" content="noindex, follow">'
+
+
+def test_redirect_page_is_noindex(tmp_path):
+    """A redirect is not content: its ssg robots meta (which allows indexing)
+    becomes noindex, follow, and a page with none gets one."""
+    public = _make_tree(tmp_path)
+    en = public / "papers" / "index.html"
+    en.write_text(
+        en.read_text().replace("<head>", '<head><meta name="robots" content="max-snippet:-1">', 1)
+    )
+    apply_redirect_pages(public)
+    for page in (en, public / "fr" / "publications" / "index.html"):
+        html = page.read_text()
+        assert html.count('name="robots"') == 1
+        assert _NOINDEX in html
+
+
 def test_locale_fork_redirects_to_locale_target(tmp_path):
     public = _make_tree(tmp_path)
     apply_redirect_pages(public)
@@ -84,6 +102,28 @@ def test_locale_fork_redirects_to_locale_target(tmp_path):
     assert f'content="0; url={_BASE}/fr/recherche/"' in html
     assert f'<link rel="canonical" href="{_BASE}/fr/recherche/" />' in html
     assert "hreflang=" not in html
+
+
+@pytest.mark.parametrize(
+    ("rel", "target"),
+    [
+        ("library", "/topics/"),
+        ("fr/bibliotheque", "/fr/sujets/"),
+        ("de/bibliothek", "/de/themen/"),
+        ("es/biblioteca", "/es/temas/"),
+        ("ja/raiburari", "/ja/toppikku/"),
+    ],
+)
+def test_library_moves_to_topics_in_every_published_language(tmp_path, rel, target):
+    # The library hub duplicated the topic hubs; it moved on 17 December 2026.
+    page = tmp_path / "public" / rel / "index.html"
+    page.parent.mkdir(parents=True)
+    page.write_text(_page(f"{_BASE}/{rel}/"))
+    (tmp_path / "public" / "sitemap.xml").write_text("<urlset></urlset>")
+    assert apply_redirect_pages(tmp_path / "public")[0] == 1
+    html = page.read_text()
+    assert f'content="0; url={_BASE}{target}"' in html
+    assert f'<link rel="canonical" href="{_BASE}{target}" />' in html
 
 
 def test_sitemap_purged_but_target_kept(tmp_path):
@@ -175,6 +215,7 @@ def test_retired_article_url_is_materialised(tmp_path, _map):
     assert f'content="0; url={_BASE}/2024-01-08-new/"' in html
     assert f'href="{_BASE}/2024-01-08-new/"' in html
     assert "hreflang=" not in html
+    assert _NOINDEX in html
 
 
 def test_locale_key_maps_under_its_prefix(tmp_path, _map):
@@ -192,7 +233,7 @@ def test_is_idempotent(tmp_path, _map):
 
     assert apply_article_redirects(public) == 1
     before = (public / "2024-01-01-old" / "index.html").read_text()
-    # A second pass must not rewrite the page — the byte-identical rebuild
+    # A second pass must not rewrite the page: the byte-identical rebuild
     # job diffs two consecutive builds.
     assert apply_article_redirects(public) == 0
     assert (public / "2024-01-01-old" / "index.html").read_text() == before

@@ -1,7 +1,7 @@
 ---
 title: "Isang algoritmong kuwantum na humahamon sa kriptograpiyang nakabatay sa sala-sala"
 tags: "quantum algorithms, cryptography, lattice problems, LWE, post-quantum cryptography, cybersecurity, research, innovation, future-proofing, ISO 20022, quantum computing, AI"
-subtitle: "Ang algoritmo ni Yilei Chen sa polinomyal na oras para sa LWE, GapSVP at SIVP — at kung bakit hindi pa ito agarang banta."
+subtitle: "Ang algoritmo ni Yilei Chen sa polinomyal na oras para sa LWE, GapSVP at SIVP: at kung bakit hindi pa ito agarang banta."
 description: "Ang algoritmong kuwantum ni Yilei Chen sa polinomyal na oras para sa Learning With Errors: ang punsiyong Gaussian na may masalimuot na baryansiya, ang transpormasyong Fourier na may bintana, at kung bakit nananatiling ligtas ang umiiral nang balangkas na nakabatay sa LWE."
 date: "April 15, 2024"
 language: "fil-PH"

@@ -1,103 +1,103 @@
 {
   "suite": {
-    "title": "Suite de software de IA empresarial para bancos e pagamentos — Sebastien Rousseau",
+    "title": "Suite de software de IA empresarial para bancos e pagamentos · Sebastien Rousseau",
     "subtitle": "A suite de software de IA empresarial para bancos e pagamentos de Sebastien Rousseau.",
     "description": "A suite de software de IA empresarial para bancos e pagamentos de Sebastien Rousseau. Conheça a ISO 20022 MCP Suite: ferramentas validadas para agentes de IA na sua própria infraestrutura.",
     "keywords": "software bancário de IA, suite de software de pagamentos, ISO 20022 MCP, servidor MCP, agentes de IA bancários"
   },
   "research": {
-    "title": "Pesquisa ISO 20022, white papers e análises técnicas — Sebastien Rousseau",
+    "title": "Pesquisa ISO 20022, white papers e análises técnicas · Sebastien Rousseau",
     "subtitle": "Pesquisa ISO 20022, white papers e análises técnicas sobre IA em bancos, infraestrutura de pagamentos e criptografia pós-quântica, por Sebastien Rousseau.",
     "description": "Pesquisa ISO 20022, white papers e análises técnicas sobre IA em bancos, infraestrutura de pagamentos e criptografia pós-quântica, por Sebastien Rousseau.",
     "keywords": "pesquisa ISO 20022, white papers, análises técnicas, pesquisa de IA bancária, criptografia pós-quântica"
   },
   "library": {
-    "title": "Biblioteca do desenvolvedor: temas bancários, open source e playlists — Sebastien Rousseau",
+    "title": "Biblioteca do desenvolvedor: temas bancários, open source e playlists · Sebastien Rousseau",
     "subtitle": "A biblioteca do desenvolvedor de Sebastien Rousseau: temas bancários selecionados, projetos open source e playlists de vídeo sobre IA bancária, pagamentos ISO 20022 e segurança pós-quântica.",
     "description": "A biblioteca do desenvolvedor de Sebastien Rousseau: temas bancários selecionados, projetos open source e playlists de vídeo sobre IA bancária, pagamentos ISO 20022 e segurança pós-quântica.",
     "keywords": "biblioteca do desenvolvedor, temas bancários, playlists, open source, ISO 20022"
   },
-  "_comment": "Brazilian Portuguese static-page metadata — DRAFT pending native review. Mirrors EN/FR/ES/AR static_pages.json shape.",
+  "_comment": "Brazilian Portuguese static-page metadata: DRAFT pending native review. Mirrors EN/FR/ES/AR static_pages.json shape.",
   "404": {
-    "title": "Página não encontrada — Sebastien Rousseau",
+    "title": "Página não encontrada · Sebastien Rousseau",
     "subtitle": "Desculpe, esta página não existe.",
     "description": "A página solicitada não foi encontrada. Volte ao início ou utilize a busca.",
     "keywords": "404, página não encontrada"
   },
   "about": {
-    "title": "Sobre — Sebastien Rousseau",
+    "title": "Sobre · Sebastien Rousseau",
     "subtitle": "Moldar o futuro dos serviços bancários e financeiros pela integração estratégica da inteligência artificial, da criptografia pós-quântica e da tecnologia blockchain.",
     "description": "Sebastien Rousseau, líder sênior de pagamentos e serviços financeiros: IA aplicada, migração para ISO 20022, criptografia pós-quântica, transformação estrutural dos pagamentos de atacado.",
     "keywords": "Sebastien Rousseau, biografia, banco, pagamentos, IA, ISO 20022, criptografia pós-quântica, HSBC, PayPal, Barclays"
   },
   "accessibility": {
-    "title": "Acessibilidade — Sebastien Rousseau",
+    "title": "Acessibilidade · Sebastien Rousseau",
     "subtitle": "Comprometidos com a acessibilidade digital das pessoas com deficiência.",
     "description": "Declaração de acessibilidade: conformidade com WCAG 2.2 AA, princípios inclusivos, retorno e dados de contato para reportar problemas.",
     "keywords": "acessibilidade, WCAG, conformidade, inclusão digital, auditoria"
   },
   "contact": {
-    "title": "Contato — Sebastien Rousseau",
+    "title": "Contato · Sebastien Rousseau",
     "subtitle": "Tem uma pergunta ou precisa de orientação? Escreva-me.",
     "description": "Entre em contato com Sebastien Rousseau para consultoria em transformação de pagamentos, migração para ISO 20022 ou estratégia pós-quântica.",
     "keywords": "contato, consultoria, pagamentos, ISO 20022, criptografia pós-quântica"
   },
   "made-with-static-site-generator": {
-    "title": "Feito com Static Site Generator — Sebastien Rousseau",
+    "title": "Feito com Static Site Generator · Sebastien Rousseau",
     "subtitle": "Descubra como utilizar o gerador de sites estáticos de nova geração.",
     "description": "Este site é gerado com Static Site Generator, um gerador de sites estáticos rápido escrito em Rust.",
     "keywords": "Static Site Generator, gerador de sites estáticos, Rust, desempenho"
   },
   "offline": {
-    "title": "Sem conexão — Sebastien Rousseau",
+    "title": "Sem conexão · Sebastien Rousseau",
     "subtitle": "Verifique sua conexão e tente novamente.",
     "description": "Você está sem conexão. Reconecte-se para acessar o conteúdo.",
     "keywords": "sem conexão, offline, PWA"
   },
   "papers": {
-    "title": "Publicações — Sebastien Rousseau",
+    "title": "Publicações · Sebastien Rousseau",
     "subtitle": "White papers setoriais e pesquisa aplicada para executivos sêniores em pagamentos e segurança.",
     "description": "Artigos, relatórios e publicações de Sebastien Rousseau sobre IA, pagamentos ISO 20022 e criptografia pós-quântica.",
     "keywords": "publicações, artigos, relatórios, pesquisa, ISO 20022, IA, criptografia pós-quântica"
   },
   "playlists": {
-    "title": "39 playlists para foco e deep work — Sebastien Rousseau",
+    "title": "39 playlists para foco e deep work · Sebastien Rousseau",
     "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house e ritmos da África Ocidental: mais de 1.700 faixas em 39 playlists, de graça no Spotify e no Apple Music.",
     "description": "39 playlists musicais feitas à mão para foco e deep work: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi e afrobeat. Mais de 1.700 faixas, de graça no Spotify e no Apple Music.",
     "keywords": "playlists para foco, música para deep work, playlists para trabalhar, playlists para estudar, playlist neo soul, playlist nu jazz, playlist jazz funk, playlist boom bap, playlist jazz rap, playlist French touch, playlist deep house, lo-fi para estudar, playlist afrobeat, playlist disco house, playlist downtempo, playlist trip-hop, playlists do Spotify, playlists do Apple Music, playlists selecionadas, música para programar"
   },
   "privacy": {
-    "title": "Política de privacidade — Sebastien Rousseau",
+    "title": "Política de privacidade · Sebastien Rousseau",
     "subtitle": "Sua privacidade é importante.",
     "description": "Quais dados pessoais este site trata, por quê, quem os trata em nosso nome, por quanto tempo são mantidos e seus direitos segundo o UK GDPR, incluindo reclamar ao ICO.",
     "keywords": "aviso de privacidade, UK GDPR, PECR, formulário de contato, Formspree, reCAPTCHA, contagens anônimas, cookies, armazenamento local, direitos sobre os dados, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Projetos — Sebastien Rousseau",
+    "title": "Código aberto para bancos: bibliotecas ISO 20022 e pós-quânticas",
     "subtitle": "Projetos de código aberto em Python, Rust e JavaScript para o futuro das finanças.",
     "description": "Portfólio de bibliotecas de código aberto que Sebastien Rousseau mantém para pagamentos, liquidação transfronteiriça e criptografia resistente ao quântico.",
     "keywords": "projetos de código aberto, Python, Rust, pagamentos, ISO 20022, criptografia pós-quântica"
   },
   "tags": {
-    "title": "Etiquetas — Sebastien Rousseau",
+    "title": "Etiquetas · Sebastien Rousseau",
     "subtitle": "Navegue pelo site por tema: IA, pagamentos, criptografia pós-quântica, código aberto.",
     "description": "Navegue pelos artigos por etiqueta: IA, ISO 20022, blockchain, criptografia pós-quântica e muito mais.",
     "keywords": "etiquetas, tags, navegação por tema"
   },
   "terms": {
-    "title": "Termos de uso — Sebastien Rousseau",
+    "title": "Termos de uso · Sebastien Rousseau",
     "subtitle": "Termos gerais de uso do site.",
     "description": "Termos gerais de uso do site sebastienrousseau.com: licença do conteúdo, restrições, marcas e jurisdição.",
     "keywords": "termos, aviso legal, licença, copyright"
   },
   "thanks": {
-    "title": "Obrigado — Sebastien Rousseau",
+    "title": "Obrigado · Sebastien Rousseau",
     "subtitle": "Obrigado por entrar em contato!",
     "description": "Obrigado por sua mensagem. Responderei em breve.",
     "keywords": "obrigado"
   },
   "topics": {
-    "title": "Tópicos — Sebastien Rousseau",
+    "title": "Tópicos · Sebastien Rousseau",
     "subtitle": "Artigos sobre IA, criptografia pós-quântica, ISO 20022 e o futuro dos pagamentos.",
     "description": "Explore as análises por tema: IA aplicada, pagamentos ISO 20022, criptografia pós-quântica e transformação dos pagamentos de atacado.",
     "keywords": "tópicos, temas, IA, pagamentos, ISO 20022, criptografia pós-quântica"

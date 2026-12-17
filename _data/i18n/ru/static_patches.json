@@ -1,5 +1,5 @@
 {
-  "_comment": "RU static-page chrome patches — DRAFT pending native review. Mirrors FR/ES/AR/DE static_patches.json.",
+  "_comment": "RU static-page chrome patches: DRAFT pending native review. Mirrors FR/ES/AR/DE static_patches.json.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -63,7 +63,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Lattice-based cryptography, NIST PQC standards, quantum-safe payments,[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Криптография на решётках, стандарты NIST PQC, квантово-устойчивые платежи и угроза «собрать сейчас — расшифровать позже». Аналитические заметки, библиотеки с открытым исходным кодом и планы миграции для команд безопасности финансовых услуг.</p>"
+      "<p class=\"newsroom-excerpt\">Криптография на решётках, стандарты NIST PQC, квантово-устойчивые платежи и угроза «собрать сейчас: расшифровать позже». Аналитические заметки, библиотеки с открытым исходным кодом и планы миграции для команд безопасности финансовых услуг.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Cross-border message migration, structured-address compliance,[^<]+</p>",
@@ -71,7 +71,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Генеративный ИИ, мультимодальные LLM, голосовые и речевые модели — и то, как они меняют банковские операции, клиентское обслуживание и продуктовую инженерию в банках первого эшелона.</p>"
+      "<p class=\"newsroom-excerpt\">Генеративный ИИ, мультимодальные LLM, голосовые и речевые модели: и то, как они меняют банковские операции, клиентское обслуживание и продуктовую инженерию в банках первого эшелона.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -182,8 +182,8 @@
       ">Как полностью гомоморфное шифрование революционизирует безопасность данных в банковском деле и финансовых услугах, сохраняя конфиденциальность перед угрозами квантовой эпохи.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Анализ статьи Apple MM1 о мультимодальных больших языковых моделях — архитектура, стратегии предварительного обучения и новые возможности.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Анализ статьи Apple MM1 о мультимодальных больших языковых моделях: архитектура, стратегии предварительного обучения и новые возможности.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -199,7 +199,7 @@
     ],
     [
       ">How CRYSTALS-Kyber, the NIST-selected quantum-resistant key-encapsulation mechanism, is reshaping cryptography for the quantum era\\.<",
-      ">Как CRYSTALS-Kyber — выбранный NIST квантово-устойчивый механизм инкапсуляции ключей — меняет криптографию для квантовой эпохи.<"
+      ">Как CRYSTALS-Kyber, выбранный NIST квантово-устойчивый механизм инкапсуляции ключей, меняет криптографию для квантовой эпохи.<"
     ],
     [
       ">What kind of research and papers do you publish\\?</summary>",
@@ -207,7 +207,7 @@
     ],
     [
       "(<summary[^>]*>Какие исследования и публикации Вы выпускаете\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Существуют две линии работ. <strong>Отраслевые white paper</strong>, подготовленные для таких организаций, как Emerging Payments Association Asia (EPAA), рассматривают структурные изменения платёжной инфраструктуры — в частности, влияние криптографически значимых квантовых вычислений на оптовые и расчётные рельсы. <strong>Прикладные исследовательские отчёты</strong> посвящены конкретным техническим темам (например, распознавание речи в реальном времени с Whisper + Metal Performance Shaders на Apple Silicon) и публикуются в виде отдельно продаваемых PDF.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Существуют две линии работ. <strong>Отраслевые white paper</strong>, подготовленные для таких организаций, как Emerging Payments Association Asia (EPAA), рассматривают структурные изменения платёжной инфраструктуры: в частности, влияние криптографически значимых квантовых вычислений на оптовые и расчётные рельсы. <strong>Прикладные исследовательские отчёты</strong> посвящены конкретным техническим темам (например, распознавание речи в реальном времени с Whisper + Metal Performance Shaders на Apple Silicon) и публикуются в виде отдельно продаваемых PDF.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -223,7 +223,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Квантовые вычисления угрожают криптографическим основам финансовых услуг. Платежи — от расчётов в реальном времени до трансграничных — опираются на защиту, которую квантовые вычисления в конечном счёте сделают устаревшей. В этом white paper EPAA изложено, почему индустрия должна действовать уже сейчас."
+      ">Квантовые вычисления угрожают криптографическим основам финансовых услуг. Платежи, от расчётов в реальном времени до трансграничных, опираются на защиту, которую квантовые вычисления в конечном счёте сделают устаревшей. В этом white paper EPAA изложено, почему индустрия должна действовать уже сейчас."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -263,11 +263,11 @@
     ],
     [
       "(<summary[^>]*>Могу ли я заказать исследование или пригласить Вас на мероприятие\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Да — по отдельной договорённости. Заказные исследования охватывают оптовые платежи, миграцию на ISO 20022, постквантовую криптографию для финансовых услуг и прикладной ИИ в банковском деле. Выступления на отраслевых конференциях, форумах центральных банков и круглых столах регуляторов рассматриваются индивидуально. Используйте <a href=\"/ru/kontakty/\">форму обратной связи</a>, указав тему, аудиторию и сроки.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Да: по отдельной договорённости. Заказные исследования охватывают оптовые платежи, миграцию на ISO 20022, постквантовую криптографию для финансовых услуг и прикладной ИИ в банковском деле. Выступления на отраслевых конференциях, форумах центральных банков и круглых столах регуляторов рассматриваются индивидуально. Используйте <a href=\"/ru/kontakty/\">форму обратной связи</a>, указав тему, аудиторию и сроки.</p></section>"
     ],
     [
       "(<summary[^>]*>Как следить за новыми публикациями\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Новые статьи и аналитические заметки в первую очередь анонсируются через <a href=\"/ru/rss.xml\">RSS-ленту</a> сайта и рассылку <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, охватывающую постквантовую криптографию, политику центральных банков и дорожную карту миграции основных платёжных схем. Без спама — только новые материалы.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Новые статьи и аналитические заметки в первую очередь анонсируются через <a href=\"/ru/rss.xml\">RSS-ленту</a> сайта и рассылку <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, охватывающую постквантовую криптографию, политику центральных банков и дорожную карту миграции основных платёжных схем. Без спама: только новые материалы.</p></section>"
     ],
     [
       "(<summary[^>]*>Как я могу внести вклад или сообщить о проблеме\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -275,7 +275,7 @@
     ],
     [
       "(<summary[^>]*>Можно ли использовать эти библиотеки в регулируемой банковской среде\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Да, с обычными мерами предосторожности. Библиотеки являются независимыми open-source разработками, а не регулируемым продуктом. Применяйте обычные процессы supply-chain, безопасности и ревью зависимостей — vendoring через внутреннее зеркало, сканирование SBOM, привязка по Git SHA или криптографическому отпечатку — перед любым продуктивным развёртыванием в платёжной инфраструктуре.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Да, с обычными мерами предосторожности. Библиотеки являются независимыми open-source разработками, а не регулируемым продуктом. Применяйте обычные процессы supply-chain, безопасности и ревью зависимостей (vendoring через внутреннее зеркало, сканирование SBOM, привязка по Git SHA или криптографическому отпечатку) перед любым продуктивным развёртыванием в платёжной инфраструктуре.</p></section>"
     ],
     [
       "(<summary[^>]*>Как следить за новыми выпусками\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -287,7 +287,7 @@
     ],
     [
       "Static Site Generator is a Rust-based static site generator built for performance, accessibility and SEO\\. Lightning-fast builds with first-class JSON-LD\\.",
-      "Static Site Generator — статический генератор сайтов на Rust, созданный для производительности, доступности и SEO. Молниеносные сборки с первоклассной поддержкой JSON-LD."
+      "Static Site Generator: статический генератор сайтов на Rust, созданный для производительности, доступности и SEO. Молниеносные сборки с первоклассной поддержкой JSON-LD."
     ],
     [
       "Website created with Static Site Generator \\(SSG\\)",
@@ -524,6 +524,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Проиндексированные статьи</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source для банков, финансовых организаций, крупного и малого бизнеса.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source для</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>банков.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>финансовых организаций.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>крупного бизнеса.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>малого бизнеса.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Связаться с нами</a> <a class=\"pill ghost\" href=\"#catalog\">Просмотреть все продукты</a>"
     ]
   ]
 }

@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "תשלומים אגנטיים 2026, תשלומי סוכני AI, Mastercard Agent Pay, תשלום Rabobank AI, AP2, A2A, x402, MCP, פרוטוקול תשלומי מכונה, הסכמת תשלום, Regulation E, EFTA, אחריות תשלום, כוונה בת-אימות, המרה לטוקנים, מפתחות גישה, UX בנקאי, מסחר AI"
 language: "he"
-excerpt: "תשלומים אגנטיים חצו את הסף מקונספט לעסקה חיה ב-2026 — Mastercard ו-Rabobank ביצעו בהולנד תשלום סוכן AI דרך Agent Pay, מנדטים קריפטוגרפיים בסגנון AP2 צצים, ו-HM Treasury קובע שרגולציית שירותי התשלום חייבת להסתגל. שאלת הארכיטקטורה הבנקאית היא הסכמה, זהות, אחריות וראיה טרום-סליקה."
+excerpt: "תשלומים אגנטיים חצו את הסף מקונספט לעסקה חיה ב-2026: Mastercard ו-Rabobank ביצעו בהולנד תשלום סוכן AI דרך Agent Pay, מנדטים קריפטוגרפיים בסגנון AP2 צצים, ו-HM Treasury קובע שרגולציית שירותי התשלום חייבת להסתגל. שאלת הארכיטקטורה הבנקאית היא הסכמה, זהות, אחריות וראיה טרום-סליקה."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "he_IL"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "תשלומים אגנטיים בבנקאות 2026: הסכמה ואחריות"
 short_name: "sebastienrousseau"
-subtitle: "תשלומים אגנטיים משנים את ה-UX של התשלום מעסקאות בלחיצה אנושית לביצוע AI מואצל, תחום ובר-ביקורת — ומחייבים בנקים לעצב מחדש הסכמה, אימות, טיפול בסכסוכים ואחריות."
+subtitle: "תשלומים אגנטיים משנים את ה-UX של התשלום מעסקאות בלחיצה אנושית לביצוע AI מואצל, תחום ובר-ביקורת: ומחייבים בנקים לעצב מחדש הסכמה, אימות, טיפול בסכסוכים ואחריות."
 tags: "agentic payments, AI בתשלומים, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, כוונה ניתנת לאימות, הסכמה, אחריות, Regulation E, EFTA, טוקניזציה, passkeys, חוויית משתמש בתשלומים, חדשנות בנקאית, ISO 20022, DORA, קריפטוגרפיה פוסט-קוונטית, מחשוב קוונטי, AI, סטייבלקוינים, פיקדונות מתואדים, תשלומים חוצי גבולות"
 theme-color: "0, 83, 191"
 title: "תשלומים אגנטיים בבנקאות: הסכמה, אחריות ו-UX התשלום החדש ב-2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "מתווה התשלומים האגנטיים של 2026 — מנדטי הסכמה, כוונה בת-אימות, אחריות, אבטחת טוקני כרטיס, פרוטוקולי תשלום AI, ומעבר ה-UX הבנקאי מתשלום בלחיצה לביצוע מואצל."
+item_description: "מתווה התשלומים האגנטיים של 2026: מנדטי הסכמה, כוונה בת-אימות, אחריות, אבטחת טוקני כרטיס, פרוטוקולי תשלום AI, ומעבר ה-UX הבנקאי מתשלום בלחיצה לביצוע מואצל."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "מתווה התשלומים האגנטיים של 2026 — מנדטי הסכמה, כוונה בת-אימות, אחריות, אבטחת טוקני כרטיס, פרוטוקולי תשלום AI, ומעבר ה-UX הבנקאי מתשלום בלחיצה לביצוע מואצל."
+twitter_description: "מתווה התשלומים האגנטיים של 2026: מנדטי הסכמה, כוונה בת-אימות, אחריות, אבטחת טוקני כרטיס, פרוטוקולי תשלום AI, ומעבר ה-UX הבנקאי מתשלום בלחיצה לביצוע מואצל."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר">
-<p class="post-lead-tldr"><strong>תקציר.</strong> תשלומים אגנטיים (agentic payments) ב-2026 חדלו להיות קונספט: Mastercard ו-Rabobank ביצעו בהולנד עסקה חיה שבה סוכן AI (בינה מלאכותית) יזם תשלום דרך Mastercard Agent Pay מבלי לגעת כלל בנתוני הכרטיס. מנדטים קריפטוגרפיים בסגנון AP2, וכן x402, A2A, MCP ו-MPP, צצים כשכבת הפרוטוקול — בעוד EFTA, Regulation E וחוק שירותי התשלום הבריטי טרם עודכנו לעסקאות סוכן אוטונומי. בנקים זקוקים כעת לארכיטקטורת הסכמה + זהות + אחריות שמייצרת ראיה טרום-סליקה — לא הגנת סכסוכים בדיעבד.</p>
+<p class="post-lead-tldr"><strong>תקציר.</strong> תשלומים אגנטיים (agentic payments) ב-2026 חדלו להיות קונספט: Mastercard ו-Rabobank ביצעו בהולנד עסקה חיה שבה סוכן AI (בינה מלאכותית) יזם תשלום דרך Mastercard Agent Pay מבלי לגעת כלל בנתוני הכרטיס. מנדטים קריפטוגרפיים בסגנון AP2, וכן x402, A2A, MCP ו-MPP, צצים כשכבת הפרוטוקול: בעוד EFTA, Regulation E וחוק שירותי התשלום הבריטי טרם עודכנו לעסקאות סוכן אוטונומי. בנקים זקוקים כעת לארכיטקטורת הסכמה + זהות + אחריות שמייצרת ראיה טרום-סליקה: לא הגנת סכסוכים בדיעבד.</p>
 <p class="post-lead-heading"><strong>נקודות מפתח</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>אותות השוק הראשונים חיים.</strong> Mastercard + Rabobank השלימו תשלום סוכן AI בהולנד; הסוכן נמנע מגישה ישירה לנתוני כרטיס והסכמת הצרכן תועדה לפני הביצוע.</li>
-  <li><strong>הסכמה הופכת לפרימיטיב הבנקאי המרכזי.</strong> אישורים, טוקנים והרשאות גישה לחשבון אינם מוכיחים עוד כוונה — מנדטים קריפטוגרפיים בסגנון AP2 מתעדים הוראה תחומה + אישור סופי כראיה ברת-ביקורת.</li>
+  <li><strong>הסכמה הופכת לפרימיטיב הבנקאי המרכזי.</strong> אישורים, טוקנים והרשאות גישה לחשבון אינם מוכיחים עוד כוונה: מנדטים קריפטוגרפיים בסגנון AP2 מתעדים הוראה תחומה + אישור סופי כראיה ברת-ביקורת.</li>
   <li><strong>האחריות לא הוכרעה.</strong> EFTA / Regulation E / חוק התשלום הבריטי הקיימים מניחים מקבל החלטות אנושי; השאלה האם מתן גישה לחשבון לסוכן מהווה סמכות בפועל נותרה פתוחה.</li>
-  <li><strong>מדיניות בריטניה נעה.</strong> HM Treasury (משרד האוצר הבריטי) יקיים התייעצות על אימוץ בטוח של סוכני AI לביצוע תשלומים בשם צרכנים ועסקים — תשלומים אגנטיים נכנסים לרגולציית התשלומים המרכזית, לא ל-AI sandbox.</li>
-  <li><strong>ה-UX החדש מואצל, לא תשלום בלחיצה.</strong> משא ומתן סוכן-סוחר, סמכות תחומה, אישורים בטוקנים, מפתחות גישה (passkeys), מגבלות הוצאה וראיית סכסוכים שנוצרת לפני שהכסף זז — בנק שאינו יכול לאמת זהות סוכן והיקף מנדט אסור לו לאפשר סליקה.</li>
+  <li><strong>מדיניות בריטניה נעה.</strong> HM Treasury (משרד האוצר הבריטי) יקיים התייעצות על אימוץ בטוח של סוכני AI לביצוע תשלומים בשם צרכנים ועסקים: תשלומים אגנטיים נכנסים לרגולציית התשלומים המרכזית, לא ל-AI sandbox.</li>
+  <li><strong>ה-UX החדש מואצל, לא תשלום בלחיצה.</strong> משא ומתן סוכן-סוחר, סמכות תחומה, אישורים בטוקנים, מפתחות גישה (passkeys), מגבלות הוצאה וראיית סכסוכים שנוצרת לפני שהכסף זז: בנק שאינו יכול לאמת זהות סוכן והיקף מנדט אסור לו לאפשר סליקה.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -112,7 +112,7 @@ site_software: "Static Site Generator, Rust"
 > - **האחריות נותרה בלתי פתורה.** דיני התשלום הקיימים תוכננו סביב עסקאות שהוכרעו על ידי בני אדם, לא סביב מערכות AI אוטונומיות הפועלות בסמכות מואצלת ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")).
 > - **בריטניה כבר מתאימה מדיניות.** HM Treasury מצהיר שיבחן כיצד רגולציית שירותי התשלום אמורה להסתגל לתשלומי סוכן AI ([GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "UK fintech backed to embrace future payments technology")).
 > - **ה-UX החדש אינו עמוד תשלום.** מדובר במשא ומתן סוכן-סוחר, סמכות תחומה, אישורים בטוקנים, מפתחות גישה, מגבלות הוצאה וראיית סכסוכים שנוצרת לפני שהכסף זז.
-> - **בנקים זקוקים למישור בקרת סוכנים.** בנק שאינו מאמת זהות סוכן, היקף מנדט, אנומליה התנהגותית ומקור עסקה — אסור לו לאפשר סליקה.
+> - **בנקים זקוקים למישור בקרת סוכנים.** בנק שאינו מאמת זהות סוכן, היקף מנדט, אנומליה התנהגותית ומקור עסקה: אסור לו לאפשר סליקה.
 >
 ---
 

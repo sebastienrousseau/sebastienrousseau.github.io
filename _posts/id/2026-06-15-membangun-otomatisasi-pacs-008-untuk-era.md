@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Pekerja kantor dengan asisten suara dan laptop — melambangkan pesan pembayaran antarbank terstruktur dan terbaca mesin yang dijadikan programmable oleh otomatisasi pacs.008"
+banner_alt: "Pekerja kantor dengan asisten suara dan laptop: melambangkan pesan pembayaran antarbank terstruktur dan terbaca mesin yang dijadikan programmable oleh otomatisasi pacs.008"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Hak Cipta 2025 - 2026 - Sebastien Rousseau. Seluruh hak cipta dilindungi."
 date: "June 15, 2026"
-description: "Pacs008 adalah pustaka Python open source yang mengotomatisasi pembuatan dan validasi pesan transfer kredit nasabah FI-to-FI pacs.008 ISO 20022 — alamat terstruktur, pembungkusan BAH head.001, checksum BIC/LEI/IBAN, pelacakan UETR OpenTelemetry — dibangun untuk cutover SWIFT November 2026."
+description: "Pacs008 adalah pustaka Python open source yang mengotomatisasi pembuatan dan validasi pesan transfer kredit nasabah FI-to-FI pacs.008 ISO 20022: alamat terstruktur, pembungkusan BAH head.001, checksum BIC/LEI/IBAN, pelacakan UETR OpenTelemetry: dibangun untuk cutover SWIFT November 2026."
 format-detection: "telephone=no"
 hreflang: "id"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Otomatisasi pacs.008 untuk Era ISO 20022"
 twitter_url: "https://sebastienrousseau.com/id/2026-06-15-membangun-otomatisasi-pacs-008-untuk-era"
 
-excerpt: "pacs008 adalah toolkit Python open source yang menjadikan pesan transfer kredit nasabah FI-to-FI ISO 20022 dapat diprogram — alamat terstruktur, validasi, routing, hook kepatuhan, dan tenggat SWIFT November 2026 sebagai default bawaan."
+excerpt: "pacs008 adalah toolkit Python open source yang menjadikan pesan transfer kredit nasabah FI-to-FI ISO 20022 dapat diprogram: alamat terstruktur, validasi, routing, hook kepatuhan, dan tenggat SWIFT November 2026 sebagai default bawaan."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Menjembatani jurang antara data keuangan legacy dan pesan antarbank terstruktur melalui pipeline Python yang dapat diaudit dan tervalidasi skema.
 
-Titik rujukan open source untuk artikel ini adalah [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — pustaka Python open source"). Repositori ini diposisikan sebagai pustaka Python untuk mengotomatisasi pesan XML transfer kredit nasabah FI-to-FI pacs.008 ISO 20022.
+Titik rujukan open source untuk artikel ini adalah [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: pustaka Python open source"). Repositori ini diposisikan sebagai pustaka Python untuk mengotomatisasi pesan XML transfer kredit nasabah FI-to-FI pacs.008 ISO 20022.
 
 ## Mengapa Proyek Open Source Ini Penting pada 2026
 
@@ -147,7 +147,7 @@ tersebut dinyatakan terbuka daripada dibiarkan tersirat di dalam kode.
 besar lanskap pembayaran adalah membuat pesan lalu memeriksanya, karena begitulah
 proses telaah dibentuk: berkas dihasilkan, seseorang memeriksanya, pengecualian
 masuk antrean. Urutan itu menjamin cacat ditemukan pada titik dengan daya ungkit
-paling kecil — setelah pekerjaan menyusun pesan selesai, dan sering kali setelah
+paling kecil: setelah pekerjaan menyusun pesan selesai, dan sering kali setelah
 pesan meninggalkan institusi. Memvalidasi lebih dulu berarti alamat yang tidak
 patuh atau IBAN yang cacat menjadi kegagalan build, bukan penolakan jaringan.
 
@@ -164,7 +164,7 @@ sumber kebenaran kedua yang menunggu untuk berselisih.
 
 **Ia menyasar CI, bukan langkah telaah.** Validator yang harus diingat seseorang
 untuk dijalankan adalah validator yang berhenti dijalankan di bawah tekanan
-tenggat — persis ketika ia paling penting.
+tenggat: persis ketika ia paling penting.
 
 Apa yang sengaja tidak dilakukan pustaka ini sama disengajanya. Ini adalah
 perkakas lapisan pesan. Ia tidak menggantikan mesin pembayaran, sistem penyaringan
@@ -208,7 +208,7 @@ Dengan memanfaatkan pustaka Python open source, lembaga memperoleh keuntungan si
 
 ## Merancang Pipeline Antarbank yang Terbatas
 
-Kerentanan besar dalam kliring antarbank adalah "pembuatan batch tak terkendali" — menghasilkan file tanpa loop verifikasi yang jelas dan terbatas. Pacs008 dirancang untuk beroperasi sebagai mesin validasi inti di dalam pipeline transaksi multi-tahap yang dikontrol ketat.
+Kerentanan besar dalam kliring antarbank adalah "pembuatan batch tak terkendali": menghasilkan file tanpa loop verifikasi yang jelas dan terbatas. Pacs008 dirancang untuk beroperasi sebagai mesin validasi inti di dalam pipeline transaksi multi-tahap yang dikontrol ketat.
 
 Alur operasional di bawah ini menunjukkan bagaimana data transaksional mentah melewati pipeline pacs008 untuk menghasilkan file pacs.008 yang aman secara kriptografis dan patuh skema, dibungkus dalam selubung BAH:
 
@@ -303,7 +303,7 @@ Pacs008 hadir dengan validator bawaan untuk Bank Identifier Code (BIC) dan Legal
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Pembayaran Wholesale Global pada 2026: ISO 20022, Pembaruan RTGS, dan Ekonomi Interoperabilitas" tabindex="-1"><img alt="Peta arsitektur pembayaran wholesale global 2026 menampilkan ISO 20022, pembaruan RTGS, koridor lintas batas, jendela likuiditas, dan pilot penyelesaian DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Pembayaran Wholesale Global pada 2026: ISO 20022, Pembaruan RTGS, dan Ekonomi Interoperabilitas</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI sebagai Sistem Operasi Pembayaran: Fraud, Routing, Ketahanan, dan Kepatuhan pada 2026" tabindex="-1"><img alt="Diagram sistem operasi pembayaran AI menampilkan skoring fraud, routing multi-rel, peramalan likuiditas, data ISO 20022, penyaringan kepatuhan, dan perbaikan exception" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI sebagai Sistem Operasi Pembayaran: Fraud, Routing, Ketahanan, dan Kepatuhan pada 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Tenggat Alamat Terstruktur pacs.008 November 2026: Pandangan Enam Bulan" tabindex="-1"><img alt="Diagram alamat terstruktur pacs.008 ISO 20022 — field pesan pembayaran lintas batas dengan TwnNm dan Ctry disorot" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Tenggat Alamat Terstruktur pacs.008 November 2026: Pandangan Enam Bulan</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Tenggat Alamat Terstruktur pacs.008 November 2026: Pandangan Enam Bulan" tabindex="-1"><img alt="Diagram alamat terstruktur pacs.008 ISO 20022: field pesan pembayaran lintas batas dengan TwnNm dan Ctry disorot" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Tenggat Alamat Terstruktur pacs.008 November 2026: Pandangan Enam Bulan</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

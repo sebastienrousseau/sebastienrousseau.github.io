@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "抽象建築攝影,作為 2026 年銀行業營運韌性指數的視覺主軸——將 AI 風險、雲端集中風險、抗量子安全、支付連續性與關鍵第三方依賴整合為單一營運韌性儀表板"
+banner_alt: "抽象建築攝影,作為 2026 年銀行業營運韌性指數的視覺主軸：將 AI 風險、雲端集中風險、抗量子安全、支付連續性與關鍵第三方依賴整合為單一營運韌性儀表板"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "2026 年銀行業營運韌性指數"
 short_name: "sebastienrousseau"
 subtitle: "營運韌性如今橫跨 AI 系統、雲端平台、密碼依賴、支付軌道與第三方供應商,銀行需要一份整合指數。"
 tags: "銀行營運韌性, DORA, AI 風險, 雲端集中, 量子風險, 支付韌性"
-excerpt: "2026 年銀行業營運韌性指數——將 AI 風險、雲端集中、抗量子遷移、支付連續性與關鍵第三方依賴整合為單一營運韌性儀表板,讓董事會與主管機關都能一目了然。"
+excerpt: "2026 年銀行業營運韌性指數：將 AI 風險、雲端集中、抗量子遷移、支付連續性與關鍵第三方依賴整合為單一營運韌性儀表板,讓董事會與主管機關都能一目了然。"
 theme-color: "0, 83, 191"
 title: "2026 年銀行業營運韌性指數:AI、雲端、量子、支付與第三方集中風險"
 url: "https://sebastienrousseau.com/zh-hant/2026-06-08-yinhang-yunying-renxing-zhishu-2026-tw"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>重點速覽。</strong>2026 年銀行業營運韌性指數——將 AI 風險、雲端集中風險、抗量子遷移、支付連續性與關鍵第三方依賴整合衡量,而非拆分為五個各自為政的法遵筒倉。</p>
+<p class="post-lead-tldr"><strong>重點速覽。</strong>2026 年銀行業營運韌性指數：將 AI 風險、雲端集中風險、抗量子遷移、支付連續性與關鍵第三方依賴整合衡量,而非拆分為五個各自為政的法遵筒倉。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>韌性不再以單一領域為界。</strong>AI、雲端、密碼、支付與第三方共同構成一個相互依存的故障面——指數衡量的是整個系統,而非各個零件。</li>
+  <li><strong>韌性不再以單一領域為界。</strong>AI、雲端、密碼、支付與第三方共同構成一個相互依存的故障面：指數衡量的是整個系統,而非各個零件。</li>
   <li><strong>董事會需要單一儀表板。</strong>RTO、RPO、恢復證據、退出測試新近度與集中風險指標,匯整為稽核委員會能在一次會議中讀完的單一讀數。</li>
-  <li><strong>DORA 是具拘束力的法遵框架。</strong>ICT 登錄冊、退出計畫、TLPT 與第三方集中限額,定義了歐盟對「就緒」的標準——主管機關如今要的是證據,而非敘事。</li>
+  <li><strong>DORA 是具拘束力的法遵框架。</strong>ICT 登錄冊、退出計畫、TLPT 與第三方集中限額,定義了歐盟對「就緒」的標準：主管機關如今要的是證據,而非敘事。</li>
   <li><strong>抗量子遷移是營運韌性指標,而非單純安全指標。</strong>今日暴露的長期保存資料,將通不過明日的韌性檢驗。</li>
   <li><strong>第三方集中風險如今已具系統性。</strong>單一超大規模服務商、單一 PSP、單一 LLM 供應商的依賴,在韌性儀表板上等同於單點故障。</li>
 </ul>

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "抽象的數位董事會會議桌溶入量子晶格——具象化將核心銀行基礎建設遷移至 FIPS 203 與 204 所需的戰略治理"
+banner_alt: "抽象的數位董事會會議桌溶入量子晶格：具象化將核心銀行基礎建設遷移至 FIPS 203 與 204 所需的戰略治理"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -129,7 +129,7 @@ ICP 指標需以一套完整的 **CBOM 探勘階段**為基準。此為自動化
 
 對手正積極鎖定批發支付與長壽命的企業資料庫。這些「Harvest-Now-Decrypt-Later」(HNDL)攻擊牽涉到對當前加密流量的攔截與封存。
 
-即便密碼學上相關的量子電腦(CRQC)今日尚不存在,如今攔截的資料未來仍將暴露於風險之下。緩解此風險,需要對長壽命資料(例如身分紀錄、30 年期債券契約與法律檔案)進行高優先級遷移,此舉直接降低 HER 指標。將支付通道升級為混合 PQC—傳統加密(ML-KEM 搭配 X25519),可立即抵禦封存威脅。
+即便密碼學上相關的量子電腦(CRQC)今日尚不存在,如今攔截的資料未來仍將暴露於風險之下。緩解此風險,需要對長壽命資料(例如身分紀錄、30 年期債券契約與法律檔案)進行高優先級遷移,此舉直接降低 HER 指標。將支付通道升級為混合 PQC：傳統加密(ML-KEM 搭配 X25519),可立即抵禦封存威脅。
 
 ## 04. 透過妥善設計的介面落實密碼學敏捷性
 
@@ -161,11 +161,11 @@ graph TD
 
 ## 結論
 
-第一級銀行的密碼學版圖已不再僅是 CISO 的議題。它是受託基礎建設。NIST FIPS 203 與 204 設定演算法;DORA 第 5 條設定問責面;SM&CR 則將其釘在指名的高階主管身上。上述計分卡——庫存完整度、HNDL 曝險、遷移進度、密碼學敏捷性——為董事會提供治理此一版圖所需的四個數字,毋須親自讀懂密碼學程式碼。
+第一級銀行的密碼學版圖已不再僅是 CISO 的議題。它是受託基礎建設。NIST FIPS 203 與 204 設定演算法;DORA 第 5 條設定問責面;SM&CR 則將其釘在指名的高階主管身上。上述計分卡（庫存完整度、HNDL 曝險、遷移進度、密碼學敏捷性）為董事會提供治理此一版圖所需的四個數字,毋須親自讀懂密碼學程式碼。
 
 最關鍵的數字是 HNDL 曝險。每一筆今日仍以舊式加密躺在批發支付封存庫中的紀錄,都會在第一台密碼學上相關的量子電腦上市的當天變得可讀。倒數計時是無聲且不對稱的:防守方僅能對手上持有的資料採取行動,對手卻能對多年前已外洩的資料採取行動。一份 2024 年以 RSA-2048 加密的 30 年期企業債契約,將在 CRQC 上線當日失去其機密性保證。
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) 及其同類函式庫,將此從多年期的平台改寫,轉化為一次組態變更。董事會的職責不是寫程式。董事會的職責是要求密碼學敏捷性準備度指數——亦即位於抽象化密碼學介面之後的核心應用占比——於十二個月內穿越 85%,並逐季閱讀計分卡。
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) 及其同類函式庫,將此從多年期的平台改寫,轉化為一次組態變更。董事會的職責不是寫程式。董事會的職責是要求密碼學敏捷性準備度指數（亦即位於抽象化密碼學介面之後的核心應用占比）於十二個月內穿越 85%,並逐季閱讀計分卡。
 
 <aside class="author-card" aria-label="關於作者"><img alt="Sebastien Rousseau 的肖像" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">資深銀行科技人,專注於應用 AI、ISO 20022 遷移、金融服務後量子密碼學,以及批發支付的結構性轉型。</span><span class="author-credentials">逾 20 年資歷,橫跨 HSBC 商業與投資銀行、PayPal、Barclays、Shazam。<a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">最後審閱日期 <time datetime="2026-06-29">2026-06-29</time>。</p>

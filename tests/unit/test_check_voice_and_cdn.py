@@ -8,8 +8,8 @@ last thing between a draft and the live site, so a check that silently stops
 detecting is worse than no check: the article ships and nobody looks again.
 
 fix_cdn_urls rewrites asset URLs to their current CDN locations. Its candidate
-ordering is load-bearing — the unmodified path is tried first so an
-already-correct URL is never rewritten — and that ordering had no test.
+ordering is load-bearing: the unmodified path is tried first so an
+already-correct URL is never rewritten, and that ordering had no test.
 """
 
 from __future__ import annotations
@@ -23,7 +23,7 @@ import fix_cdn_urls as cdn
 import pytest
 
 # ---------------------------------------------------------------------------
-# check_voice — front matter
+# check_voice: front matter
 # ---------------------------------------------------------------------------
 
 
@@ -44,7 +44,7 @@ def test_frontmatter_is_clean_when_every_field_is_filled() -> None:
 
 
 # ---------------------------------------------------------------------------
-# check_voice — filler
+# check_voice: filler
 # ---------------------------------------------------------------------------
 
 
@@ -65,7 +65,7 @@ def test_filler_reports_each_distinct_phrase() -> None:
 
 
 # ---------------------------------------------------------------------------
-# check_voice — markdown discipline
+# check_voice: markdown discipline
 # ---------------------------------------------------------------------------
 
 
@@ -90,7 +90,7 @@ def test_markdown_detects_a_broken_citation_link() -> None:
 
 
 # ---------------------------------------------------------------------------
-# check_voice — dates
+# check_voice: dates
 # ---------------------------------------------------------------------------
 
 
@@ -133,7 +133,7 @@ def test_date_ignores_an_absent_frontmatter_date() -> None:
 
 
 # ---------------------------------------------------------------------------
-# check_voice — banner reachability
+# check_voice: banner reachability
 # ---------------------------------------------------------------------------
 
 
@@ -177,7 +177,7 @@ def test_banner_non_2xx_is_a_defect(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_cdn_urls — candidate generation
+# fix_cdn_urls: candidate generation
 # ---------------------------------------------------------------------------
 
 
@@ -246,7 +246,7 @@ def test_client_rewrite_ignores_an_unknown_project() -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_cdn_urls — resolution against disk
+# fix_cdn_urls: resolution against disk
 # ---------------------------------------------------------------------------
 
 
@@ -310,11 +310,14 @@ def test_resolve_returns_none_when_nothing_resolves(
 
 
 # ---------------------------------------------------------------------------
-# check_voice — structure, the gate that differs by language
+# check_voice: structure, the gate that differs by language
 # ---------------------------------------------------------------------------
 
 
 _CITE = '[source](https://example.com/a "Title")'
+
+
+_DIAGRAM = "```mermaid\nflowchart LR\n    A[Request] --> B[Policy]\n    B --> C[Ledger]\n```\n"
 
 
 def _en_article(**drop: bool) -> str:
@@ -322,7 +325,7 @@ def _en_article(**drop: bool) -> str:
     parts = ["<!-- lead-start -->\n"]
     if drop.get("summary", True):
         parts.append("> **Executive Summary** the summary.\n\n")
-    parts.append("## One\ntext\n\n## Two\ntext\n\n")
+    parts.append("## One\ntext\n\n" + _DIAGRAM + "\n## Two\ntext\n\n")
     if drop.get("faq", True):
         parts.append("## Frequently Asked Questions\n\n**A question?**\n\n")
     if drop.get("refs", True):
@@ -365,7 +368,7 @@ def test_structure_names_each_missing_english_section() -> None:
 
 
 def test_structure_does_not_apply_english_heading_text_to_a_locale() -> None:
-    """A German article carries '## Häufige Fragen', not '## FAQ' — matching
+    """A German article carries '## Häufige Fragen', not '## FAQ': matching
     on English heading text would fail every translated file."""
     body = (
         "<!-- lead-start -->\n"
@@ -394,13 +397,13 @@ def test_locale_structure_needs_three_question_shaped_paragraphs() -> None:
 
 
 def test_locale_structure_stops_early_with_fewer_than_two_h2() -> None:
-    """Too few sections to judge shape — report only what is knowable."""
+    """Too few sections to judge shape: report only what is knowable."""
     defects = cv._check_locale_structure("> **Zusammenfassung** text.\n\n## Nur eins\n")
     assert not any("FAQ" in d or "References" in d for d in defects)
 
 
 # ---------------------------------------------------------------------------
-# check_voice — external link probing
+# check_voice: external link probing
 # ---------------------------------------------------------------------------
 
 
@@ -444,7 +447,7 @@ def test_external_links_deduplicates_repeated_urls(
 
 
 # ---------------------------------------------------------------------------
-# check_voice — the orchestrator
+# check_voice: the orchestrator
 # ---------------------------------------------------------------------------
 
 
@@ -496,7 +499,7 @@ def test_check_article_picks_the_locale_from_frontmatter(tmp_path: Path) -> None
     """A German post must be judged by locale shape, not English headings."""
     body = (
         "> **Zusammenfassung** der Text.\n\n"
-        "## Einleitung\ntext\n\n"
+        "## Einleitung\ntext\n\n" + _DIAGRAM + "\n"
         "## Häufige Fragen\n\n**Eins?**\n\n**Zwei?**\n\n**Drei?**\n\n"
         "## Referenzen\n\n"
         f"{_CITE}\n{_CITE.replace('/a', '/b')}\n{_CITE.replace('/a', '/c')}\n"

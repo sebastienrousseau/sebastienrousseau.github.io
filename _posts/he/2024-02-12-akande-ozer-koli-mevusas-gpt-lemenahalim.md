@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Àkàndé הוא עוזר קולי פתוח לשימוש ב-Python המשלב זיהוי דיבור OpenAI Whisper, השלמות צ'אט GPT-4 ומטמון תגובות SQLite מקומי לתהליך עבודה מונחה-קול — ויוצר סיכומי PDF מהיסטוריית שיחות תוך שמירת כל הנתונים מקומית."
+description: "Àkàndé הוא עוזר קולי פתוח לשימוש ב-Python המשלב זיהוי דיבור OpenAI Whisper, השלמות צ'אט GPT-4 ומטמון תגובות SQLite מקומי לתהליך עבודה מונחה-קול: ויוצר סיכומי PDF מהיסטוריית שיחות תוך שמירת כל הנתונים מקומית."
 format-detection: "telephone=no"
 hreflang: "he"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àkàndé הוא עוזר קולי פתוח ב-Python המשלב Whisper, GPT-4 ומטמון SQLite — יוצר סיכומי PDF השמורים מקומית."
+twitter_description: "Àkàndé הוא עוזר קולי פתוח ב-Python המשלב Whisper, GPT-4 ומטמון SQLite: יוצר סיכומי PDF השמורים מקומית."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_last_updated: "2024-02-12"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Àkàndé הוא עוזר קולי פתוח ב-Python המשלב זיהוי דיבור OpenAI Whisper, השלמות צ'אט GPT-4 ומטמון תגובות SQLite מקומי לתהליך עבודה מונחה-קול — יוצר סיכומי PDF באמצעות fpdf2 ושומר את כל הנתונים מקומית ללא שמירה בענן."
+excerpt: "Àkàndé הוא עוזר קולי פתוח ב-Python המשלב זיהוי דיבור OpenAI Whisper, השלמות צ'אט GPT-4 ומטמון תגובות SQLite מקומי לתהליך עבודה מונחה-קול: יוצר סיכומי PDF באמצעות fpdf2 ושומר את כל הנתונים מקומית ללא שמירה בענן."
 last_reviewed: "2026-05-24"
 ---
 
@@ -99,8 +99,8 @@ last_reviewed: "2026-05-24"
 <ul class="post-lead-takeaways">
   <li><strong>מטמון SQLite מבטל קריאות API מיותרות.</strong> תגובות לשאילתות נשמרות תחת hash SHA-256 של מחרוזת השאילתה המנורמלת; פגיעות במטמון מוחזרות בפחות מ-10 מ"ש לעומת ~600–900 מ"ש עבור סיבוב חי של GPT-4 API, וללא עלות בטוקנים.</li>
   <li><strong>Whisper מטפל בקלט רב-לשוני ללא מודל מקומי.</strong> האודיו נשלח לנקודת הקצה <code>openai.audio.transcriptions.create()</code> התומכת ב-99 שפות; התמלול מתבצע בצד השרת כך שאין צורך במודל ASR גדול על מכונת המארח.</li>
-  <li><strong>הקשר רב-תורות מנוהל בצד הלקוח.</strong> Àkàndé שומר רשימת <code>messages</code> בזיכרון לאורך כל הסשן, ומעביר את היסטוריית השיחה המלאה ל-Chat Completions API בכל תור — התבנית הסטנדרטית לשמירה על הקשר בתוך חלון ההקשר של GPT.</li>
-  <li><strong>ייצוא PDF משתמש ב-fpdf2 עם עימוד אוטומטי.</strong> תמליל הסשן המלא מחולק לעמודים בשיטת <code>multi_cell()</code> של fpdf2, תוך שמירה על תוויות הדוברים, חותמות הזמן וגופנים ניתנים להגדרה, ולאחר מכן נכתב לדיסק — ללא העלאה לענן.</li>
+  <li><strong>הקשר רב-תורות מנוהל בצד הלקוח.</strong> Àkàndé שומר רשימת <code>messages</code> בזיכרון לאורך כל הסשן, ומעביר את היסטוריית השיחה המלאה ל-Chat Completions API בכל תור: התבנית הסטנדרטית לשמירה על הקשר בתוך חלון ההקשר של GPT.</li>
+  <li><strong>ייצוא PDF משתמש ב-fpdf2 עם עימוד אוטומטי.</strong> תמליל הסשן המלא מחולק לעמודים בשיטת <code>multi_cell()</code> של fpdf2, תוך שמירה על תוויות הדוברים, חותמות הזמן וגופנים ניתנים להגדרה, ולאחר מכן נכתב לדיסק: ללא העלאה לענן.</li>
 </ul>
 <p class="post-lead-related"><strong>קריאה נוספת:</strong> <a href="https://sebastienrousseau.com/2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper/">זיהוי דיבור בזמן אמת על macOS: OpenAI Whisper</a>, <a href="https://sebastienrousseau.com/2024-01-29-ai-powered-audio-insights-analysis-translations/">Audio Analyser: Azure Speech, NLP וצינור תרגום</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">הנדסת פרומפטים של AI לשנת 2024: טכניקות שעובדות</a>.</p>
 </aside>
@@ -110,9 +110,9 @@ last_reviewed: "2026-05-24"
 >
 > - **[Àkàndé ⧉][00]** הוא עוזר קולי בקוד פתוח בשפת Python המשרשר את OpenAI Whisper להמרת דיבור לטקסט, השלמות צ'אט GPT-4, מטמון תגובות SQLite מקומי וייצוא PDF של fpdf2 לתזרים עבודה בודד המונע בקול, שאינו דורש אחסון בענן ואינו דורש משקלי מודל AI מקומיים.
 > - **מטמון SQLite** שומר hash-ים SHA-256 של מחרוזות שאילתה מנורמלות הממופות לטקסט תגובת ה-API הגולמי; פגיעות במטמון עולות אפס טוקנים ומוחזרות בפחות מ-10 מ"ש, מה שהופך שאילתות חוזרות (כמו סקירת החלטה מוקדמת יותר בישיבה) לחינמיות בעיקרן.
-> - **שיחה רב-תורות** נשמרת על ידי בניית רשימת ה-`messages` בזיכרון והעברתה בכל קריאת Chat Completions API — המודל מקבל את היסטוריית הסשן המלאה כדי שיוכל להתייחס לחליפות קודמות, במחיר של שימוש הולך וגדל בטוקנים בכל תור.
+> - **שיחה רב-תורות** נשמרת על ידי בניית רשימת ה-`messages` בזיכרון והעברתה בכל קריאת Chat Completions API: המודל מקבל את היסטוריית הסשן המלאה כדי שיוכל להתייחס לחליפות קודמות, במחיר של שימוש הולך וגדל בטוקנים בכל תור.
 > - **יצירת סיכום PDF** מסריאלת את רשימת ה-`messages` של הסשן למסמך fpdf2 מעוצב: תורות המשתמש והעוזר מסומנים, חותמות זמן מוכנסות, ועימוד אוטומטי מטפל בסשנים בכל אורך שהוא; הקובץ נכתב למערכת הקבצים המקומית ולא מועלה.
-> - **גבול הפרטיות:** רק השאילתה החיה (והיסטוריית הסשן עד לגבול חלון ההקשר) יוצאת מהמכשיר — לא הקלטות אודיו, לא תמלילים ולא תגובות שמורות במטמון נשלחות לשום שירות מרוחק מלבד ה-API של OpenAI.
+> - **גבול הפרטיות:** רק השאילתה החיה (והיסטוריית הסשן עד לגבול חלון ההקשר) יוצאת מהמכשיר, לא הקלטות אודיו, לא תמלילים ולא תגובות שמורות במטמון נשלחות לשום שירות מרוחק מלבד ה-API של OpenAI.
 
 [**Àkàndé ⧉**][00] הוא עוזר קולי בקוד פתוח בשפת Python הבנוי סביב שלושה רכיבים הניתנים לשילוב: OpenAI Whisper לזיהוי דיבור, ה-API של GPT-4 Chat Completions להבנה וייצור שפה, ומסד נתונים SQLite מקומי לאחסון תגובות במטמון ושמירת הסשן. התוצאה היא תזרים עבודה המונע בקול שניתן להפעיל על מחשב נייד ללא משקלי מודל מקומיים, תשתית אחסון לא מקוונת או ערימת קונטיינרים.
 
@@ -122,12 +122,12 @@ last_reviewed: "2026-05-24"
 
 אינטראקציה בודדת עם Àkàndé עוקבת אחר הרצף הזה:
 
-1. **לכידת אודיו** — המשתמש מדבר; האפליקציה מקליטה אודיו לקובץ WAV זמני באמצעות `sounddevice` או ספריית אודיו תואמת.
-2. **המרת דיבור לטקסט** — קובץ ה-WAV נשלח ל-`openai.audio.transcriptions.create()` (Whisper API); התמליל מוחזר כמחרוזת פשוטה.
-3. **חיפוש במטמון** — התמליל מנורמל (אותיות קטנות, רווחים דחוסים) ומוכנס ל-hash SHA-256; ה-hash נחפש בטבלת ה-SQLite המקומית `response_cache`.
-4. **קריאת API או פגיעה במטמון** — במקרה של החמצה, התמליל מצורף לרשימת ה-`messages` של הסשן ונשלח ל-`openai.chat.completions.create()`; טקסט התגובה נשמר במטמון.
-5. **המרת טקסט לדיבור** — טקסט התגובה מומר לאודיו באמצעות נקודת הקצה `openai.audio.speech.create()` (TTS) או ספריית TTS מקומית, ומושמע.
-6. **ייצוא PDF** (על פי דרישה) — רשימת ה-`messages` המלאה מסורייאלת למסמך fpdf2 מעוצב ונכתבת לדיסק.
+1. **לכידת אודיו**: המשתמש מדבר; האפליקציה מקליטה אודיו לקובץ WAV זמני באמצעות `sounddevice` או ספריית אודיו תואמת.
+2. **המרת דיבור לטקסט**: קובץ ה-WAV נשלח ל-`openai.audio.transcriptions.create()` (Whisper API); התמליל מוחזר כמחרוזת פשוטה.
+3. **חיפוש במטמון**: התמליל מנורמל (אותיות קטנות, רווחים דחוסים) ומוכנס ל-hash SHA-256; ה-hash נחפש בטבלת ה-SQLite המקומית `response_cache`.
+4. **קריאת API או פגיעה במטמון**: במקרה של החמצה, התמליל מצורף לרשימת ה-`messages` של הסשן ונשלח ל-`openai.chat.completions.create()`; טקסט התגובה נשמר במטמון.
+5. **המרת טקסט לדיבור**: טקסט התגובה מומר לאודיו באמצעות נקודת הקצה `openai.audio.speech.create()` (TTS) או ספריית TTS מקומית, ומושמע.
+6. **ייצוא PDF** (על פי דרישה): רשימת ה-`messages` המלאה מסורייאלת למסמך fpdf2 מעוצב ונכתבת לדיסק.
 
 ## שילוב עם OpenAI: Chat Completions ו-Whisper
 
@@ -174,7 +174,7 @@ messages = [
 ]
 ```
 
-הגדרת `temperature=0.2` מחליפה גיוון יצירתי בדטרמיניזם — חשוב לשאילתות עובדתיות כמו שחזור החלטה מוקדמת יותר בסשן.
+הגדרת `temperature=0.2` מחליפה גיוון יצירתי בדטרמיניזם: חשוב לשאילתות עובדתיות כמו שחזור החלטה מוקדמת יותר בסשן.
 
 ## מטמון תגובות SQLite
 
@@ -231,7 +231,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -254,10 +254,10 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 גבול הפרטיות ב-Àkàndé מוגדר על ידי שלושה עובדות:
 
 1. האודיו נשלח ל-Whisper API דרך HTTPS ואינו נשמר על ידי OpenAI מעבר לקריאת ה-API (בהתאם למדיניות השימוש בנתוני ה-API של OpenAI נכון לפברואר 2024).
-2. קריאות Chat Completions API מעבירות את רשימת ה-`messages` של הסשן — שעשויה להכיל את היסטוריית השיחה המלאה לסשנים רב-תורות.
+2. קריאות Chat Completions API מעבירות את רשימת ה-`messages` של הסשן: שעשויה להכיל את היסטוריית השיחה המלאה לסשנים רב-תורות.
 3. מסד הנתונים SQLite וקובצי ה-PDF חיים לחלוטין במערכת הקבצים המקומית; לא מתרחשת סנכרון ברקע לשום שירות ענן.
 
-עבור מקרי שימוש בכירים הכרוכים בנושאים רגישים — דיוני M&A, עניינים אנושיים, אסטרטגיה רגולטורית — יש לסקור את היסטוריית הסשן המועברת ל-API אל מול מדיניות השימוש ב-AI של הארגון לפני הפריסה. ניתן להשתמש בגבול `max_tokens` בפרומפט המערכת כדי למנוע העברה בלתי מכוונת של הקשר העולה על היקף הגילוי המיועד.
+עבור מקרי שימוש בכירים הכרוכים בנושאים רגישים (דיוני M&A, עניינים אנושיים, אסטרטגיה רגולטורית) יש לסקור את היסטוריית הסשן המועברת ל-API אל מול מדיניות השימוש ב-AI של הארגון לפני הפריסה. ניתן להשתמש בגבול `max_tokens` בפרומפט המערכת כדי למנוע העברה בלתי מכוונת של הקשר העולה על היקף הגילוי המיועד.
 
 ## שאלות נפוצות
 
@@ -275,7 +275,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 
 ## הפניות
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. ואחרים. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

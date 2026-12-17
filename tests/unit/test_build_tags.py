@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for the /tags/ cover generator — Phase 1.3.
+"""Unit coverage for the /tags/ cover generator: Phase 1.3.
 
 `scripts/generators/build_tags.py` builds the curated /tags/ cover (pillar
 cards, featured topics, A–Z canonicals) from the taxonomy + post frontmatter.
@@ -98,10 +98,10 @@ def test_render_featured_tags_respects_threshold_and_cap() -> None:
     tax = {f"t{i}": {"category": "ai", "name": f"Tag {i}"} for i in range(20)}
     counts = collections.Counter({f"t{i}": i for i in range(20)})  # t0..t2 below threshold
     out = bt._render_featured_tags(tax, counts)
-    # Below-threshold tags (count < 3) are excluded — check by unique aria-label.
-    assert 'aria-label="Tag 1 — 1 articles"' not in out
-    assert 'aria-label="Tag 2 — 2 articles"' not in out
-    assert 'aria-label="Tag 19 — 19 articles"' in out
+    # Below-threshold tags (count < 3) are excluded: check by unique aria-label.
+    assert 'aria-label="Tag 1: 1 articles"' not in out
+    assert 'aria-label="Tag 2: 2 articles"' not in out
+    assert 'aria-label="Tag 19: 19 articles"' in out
     # Capped at _FEATURED_TOP_N cards.
     assert out.count('class="tag-featured-card"') == bt._FEATURED_TOP_N
 
@@ -109,7 +109,7 @@ def test_render_featured_tags_respects_threshold_and_cap() -> None:
 def test_render_featured_tags_labels_article_count() -> None:
     tax = {"rust": {"category": "open-source", "name": "Rust"}}
     out = bt._render_featured_tags(tax, collections.Counter({"rust": 7}))
-    assert "Rust — 7 articles" in out
+    assert "Rust: 7 articles" in out
     assert 'href="#tag-rust"' in out
 
 

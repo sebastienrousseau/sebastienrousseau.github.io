@@ -1,5 +1,5 @@
 {
-  "_comment": "Swedish home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Swedish home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -91,7 +91,7 @@
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
-      ">Libro blanco Quantum-Safe Payments · September 2025 · Läs vitboken<"
+      ">Vitboken Quantum-Safe Payments · September 2025 · Läs vitboken<"
     ],
     [
       ">Read the paper<",
@@ -103,7 +103,7 @@
     ],
     [
       ">Quantum-Safe Payments\\.<",
-      ">Betalningar resistentes al cuántico.<"
+      ">Kvantsäkra betalningar.<"
     ],
     [
       ">Industry white paper for the Emerging Payments Association Asia\\.\\s*The structural threat quantum computing poses to payment infrastructure, and the case for coordinated action now\\.<",
@@ -138,7 +138,7 @@
       ">Aktuell forskning och texter om kvantsäker kryptografi, migrering till ISO 20022 och framtidens grossistbetalningar.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoins får inte betala avkastning enligt GENIUS Act. BlackRocks ansökningar för BRSRV och BSTBL visar lösningen: en tokeniserad penningmarknadsfond som löper parallellt med en reglerad stablecoin och ger avkastning via en angränsande, regelefterlevande kanal.</p>"
     ],
     [
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Månatliga genomgångar för seniora bankarkitekter.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, betalningar och kvantsäkerhet, enkelt förklarat.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -291,7 +291,7 @@
     ],
     [
       ">Read full article<",
-      "<>Läs artikeln completo<"
+      "<>Läs hela artikeln<"
     ],
     [
       ">Get in touch ›</a>",
@@ -311,11 +311,11 @@
     ],
     [
       ">Quantum · Banking<",
-      ">Kvant · Banca<"
+      ">Kvant · Bank<"
     ],
     [
       ">Quantum · Cryptography<",
-      ">Kvant · Criptografía<"
+      ">Kvant · Kryptografi<"
     ],
     [
       ">Read the white paper(?: \\(PDF\\))?</a>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Utforska ISO 20022-biblioteken <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Utforska ISO 20022-biblioteken"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Se de postkvantkryptografiska primitiverna"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Se verktygen"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Bläddra i ändringsloggen"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Säkrar framtidens bankverksamhet.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Senior produktchef, grossistbetalningar och API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Medlem i EPAA:s arbetsgrupp för kvantsäkerhet</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">London · UTC/BST i realtid · Gitter enligt NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Kvantsäkra betalningar.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Från insikt till handling.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">På Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Tre publikationer, ett skrivbord.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Varje artikel här publiceras även på Medium, i publikationen för dess område, med en länk tillbaka till originalet.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium-publikation</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Agentbaserad AI, modellrisk och AI-styrning för banker och betalningar. Varje artikel där länkar tillbaka till originalet här.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Postkvantkryptografi, kryptoagilitet och kvantsäkra betalningar. Varje artikel där länkar tillbaka till originalet här.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Molnbaserade plattformar, DORA-resiliens och bankinfrastruktur med öppen källkod. Varje artikel där länkar tillbaka till originalet här.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">E-postadress</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Expert inom AI, bank och finansiella tjänster · Senior produktchef, grossistbetalningar och API på HSBC Commercial &amp; Investment Bank · Tillämpad AI · ISO 20022 · Postkvantkryptografi</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">London, Storbritannien</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · London</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Due diligence för AI · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Pausa video\" data-label-play=\"Spela upp video\" hidden>Pausa video</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Uppföljningen från november 2026, <em>From Awareness to Action</em>, anger vad beredskap kräver redan nu: en ansvarig befattningshavare, en avgränsad första bedömning och ett betalflöde som spåras från början till slut.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Skapare av <a href=\"\\g<1>\">\\g<2> paket med öppen källkod</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Video av \\g<1> från \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> artiklar på Medium</p>"
     ]
   ]
 }

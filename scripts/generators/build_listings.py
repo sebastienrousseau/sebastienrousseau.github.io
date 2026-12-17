@@ -2,15 +2,15 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Paged article listing generator — `/articles/`, `/articles/page/N/`.
+"""Paged article listing generator: `/articles/`, `/articles/page/N/`.
 
 Runs after ssg, before build_translations + postbuild. Reads all
 dated posts under ``_posts/`` (slug starts ``YYYY-MM-DD-``), sorts by
 date descending, chunks into pages of 24, and writes:
 
-  - ``public/articles/index.html``        — page 1 (rewritten from
+  - ``public/articles/index.html``: page 1 (rewritten from
                                             the ssg-produced cover)
-  - ``public/articles/page/N/index.html`` — N >= 2
+  - ``public/articles/page/N/index.html``: N >= 2
 
 For each non-English locale, the same structure is replicated under
 ``public/<lang>/<localised-articles>/page/N/index.html``, using the
@@ -24,7 +24,7 @@ Each page renders:
   - Pagination nav (Prev / numbered / Next)
 
 Template skeleton comes from the ssg-emitted
-``public/articles/index.html`` — the same approach
+``public/articles/index.html``: the same approach
 ``build_tag_landings.py`` uses. The hero ``.ap-hero`` block is
 stripped to keep exactly one ``<h1>`` per page (AAA).
 """
@@ -68,6 +68,8 @@ _BASE_URL = "https://sebastienrousseau.com"
 _BANNER_ALT_FM_RE = re.compile(r'^banner_alt:\s*"?([^"\n]+?)"?\s*$', re.MULTILINE)
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
 import _lang_registry
+import _listing_copy
+import listing_locale_copy
 import listing_medium
 from _core import DATED_SLUG_RE as _DATED_SLUG_RE  # canonical dated-slug matcher
 from _svg_icons import (
@@ -86,6 +88,7 @@ PILLAR_LABELS: dict[str, str] = {
     "policy": "Policy & resilience",
     "open-source": "Open source",
     "leadership": "Banking leadership",
+    "culture": "Culture & society",
 }
 _MAIN_RE = re.compile(r"(<main\b[^>]*>)([\s\S]*?)(</main>)", re.IGNORECASE)
 _AP_HERO_BLOCK_RE = re.compile(r'<section class="ap-hero">[\s\S]*?</section>', re.IGNORECASE)
@@ -99,42 +102,8 @@ _OG_URL_RE = re.compile(r'<meta property="og:url" content="[^"]*"', re.IGNORECAS
 _INLANG_RE = re.compile(r'"inLanguage":\s*"(?:en|en-GB|en-US)"')
 _HREFLANG_ARTICLE_RE = re.compile(r'href="/(\d{4}-\d{2}-\d{2}-[^/"]+)/"')
 
-LOCALES_NON_EN = (
-    "ar",
-    "bn",
-    "cs",
-    "de",
-    "el",
-    "es",
-    "fa",
-    "fil",
-    "fr",
-    "ha",
-    "he",
-    "hi",
-    "hu",
-    "id",
-    "it",
-    "ja",
-    "ko",
-    "mr",
-    "ms",
-    "nl",
-    "pl",
-    "pt-br",
-    "ro",
-    "ru",
-    "sv",
-    "ta",
-    "te",
-    "th",
-    "tr",
-    "uk",
-    "vi",
-    "yo",
-    "zh-hans",
-    "zh-hant",
-)
+# Published translations only (ADR-0015, amendment of 17 December 2026).
+LOCALES_NON_EN = tuple(sorted(lang.code for lang in _lang_registry.active() if lang.code != "en"))
 
 
 def _esc(s: str) -> str:
@@ -155,7 +124,7 @@ def _load_taxonomy() -> tuple[dict, dict[str, str]]:
     return taxonomy, _alias_map(taxonomy)
 
 
-# Tiny per-card share rail — 5 monochrome SVG glyphs (X, LinkedIn, Facebook,
+# Tiny per-card share rail: 5 monochrome SVG glyphs (X, LinkedIn, Facebook,
 # WhatsApp, email). Shorter than the article-level rail (no Bluesky, no copy-
 # link) because cards are dense and the 5 anchors fit 16px row at 44px touch
 # target.
@@ -163,7 +132,7 @@ def _load_taxonomy() -> tuple[dict, dict[str, str]]:
 
 def _card_share_rail(url: str, title: str, desc: str) -> str:
     """Render a 6-icon per-card share rail (X / LinkedIn / Facebook /
-    WhatsApp / email / copy-link). Anchors only — CSP-safe — and the
+    WhatsApp / email / copy-link). Anchors only, CSP-safe, and the
     copy-link button is a ``<button data-copy-link>`` that main.js
     wires to ``navigator.clipboard.writeText(href)`` with a textarea
     fallback for insecure contexts."""
@@ -191,7 +160,7 @@ def _card_share_rail(url: str, title: str, desc: str) -> str:
         f'<li><button type="button" data-copy-link="{_esc(abs_url)}" '
         f'aria-label="Copy link">{_CARD_SVG_LINK}</button></li>'
     )
-    # `<div role="group">` instead of `<nav>` — every card emits a
+    # `<div role="group">` instead of `<nav>`: every card emits a
     # share rail, so 24 `<nav aria-label="Share this article">` landmarks
     # per page would all share the same accessible name and trip
     # landmark-unique. role="group" carries semantic intent without
@@ -221,7 +190,7 @@ def _post_card_fields(
     banner_alt_m = _BANNER_ALT_FM_RE.search(text)
     pillars = _post_pillars(text, taxonomy, amap) if taxonomy else []
     title = title_m.group(1) if title_m else path.stem
-    # Excerpt > description > "" — most posts have only description.
+    # Excerpt > description > "": most posts have only description.
     excerpt = excerpt_m.group(1) if excerpt_m else (desc_m.group(1) if desc_m else "")
     banner = banner_m.group(1) if banner_m else _DEFAULT_BANNER
     banner_alt = banner_alt_m.group(1) if banner_alt_m else title
@@ -267,7 +236,7 @@ def _render_card(
     eyebrow_override: str | None = None,
     featured: bool = False,
 ) -> str:
-    """Render one FT-tier ``article.tag-landing-card`` — image left,
+    """Render one FT-tier ``article.tag-landing-card``: image left,
     eyebrow + headline + date + excerpt right. Pillar-derived eyebrow
     is rendered in caps using the first pillar (or "Editorial" if the
     post has no canonical pillar). On locale forks, ``href_override``
@@ -281,7 +250,7 @@ def _render_card(
     href = href_override or f"/{slug}/"
     safe_alt = banner_alt or title
     # The featured card is the first <img> on the listing, so postbuild's
-    # stamp_image_dimensions stamps it fetchpriority="high" — which in turn
+    # stamp_image_dimensions stamps it fetchpriority="high", which in turn
     # makes add_responsive_srcset skip it (it assumes a width-matched
     # preload it must not fight). That leaves the LCP image on whatever
     # single variant `width` resolves to, so both attributes below matter:
@@ -294,7 +263,7 @@ def _render_card(
     #
     # Both stay square, and .card-media img is width/height:100% with
     # object-fit:cover over a 1/1 container, so these are aspect-ratio
-    # hints only — no layout or visual change.
+    # hints only: no layout or visual change.
     loading, box = ("eager", 600) if featured else ("lazy", 800)
     img_html = (
         f'<a class="card-media" href="{href}" tabindex="-1" aria-hidden="true">'
@@ -331,7 +300,7 @@ def _render_filter_form(
     year_opts = '<option value="">All years</option>' + "".join(
         f'<option value="{year}">{year}</option>' for year in year_options
     )
-    # `<div role="search">` rather than `<form>` — there's no submit
+    # `<div role="search">` rather than `<form>`: there's no submit
     # target (selects fire JS change events that mutate the list's
     # data attributes), and a form-without-submit-button trips
     # WCAG H32.2 AAA. The role keeps SR announcement as "search".
@@ -359,7 +328,7 @@ def _render_filter_form(
 
 def _render_pagination(page: int, total_pages: int, base_path: str) -> str:
     """Render a Prev/numbered/Next pagination nav. ``base_path`` is the
-    URL prefix (no trailing slash) — e.g. ``/articles`` for EN or
+    URL prefix (no trailing slash): e.g. ``/articles`` for EN or
     ``/fr/articles`` for FR locale. Page 1 lives at ``<base_path>/``;
     page N lives at ``<base_path>/page/N/``."""
     if total_pages <= 1:
@@ -444,10 +413,7 @@ def _render_page_html(
     all_years: list[str],
 ) -> str:
     page_label = f"Page {page} of {total_pages}"
-    desc = (
-        f"Articles by Sebastien Rousseau on AI, payments, post-quantum "
-        f"cryptography, and the technology of banking. {page_label}."
-    )
+    desc = f"{_listing_copy.DESCRIPTION} {page_label}."
     body = _render_listing_body(
         page, total_pages, page_posts, base_path, page_label, title, all_years
     )
@@ -482,7 +448,11 @@ def _localised_card(
         href = f"/{lang}/{locale_slug}/"
     else:
         href = f"/{lang}/{slug}/"
-    eyebrow = PILLAR_LABELS[pillars[0]] if pillars else "Editorial"
+    eyebrow = (
+        listing_locale_copy.pillar_label(lang, pillars[0], PILLAR_LABELS[pillars[0]])
+        if pillars
+        else "Editorial"
+    )
     return _render_card(
         title,
         iso_date,
@@ -508,7 +478,7 @@ def _swap_locale_cards(
     list">`` with the locale-translated card grid. Posts without a
     locale frontmatter fall back to the EN card (rendered with locale
     URL anyway). When ``feature_first`` is True, the newest card gets
-    the featured (2-column-spanning) treatment — used on page-1 paged
+    the featured (2-column-spanning) treatment: used on page-1 paged
     listings, not year archives."""
     body = "".join(
         _localised_card(card, lang, locale_index, featured=(feature_first and i == 0))
@@ -520,7 +490,7 @@ def _swap_locale_cards(
 def _translate_listing_body(lang: str, html: str) -> str:
     """Translate the listing body this generator emits itself.
 
-    ``_translate_chrome_for`` deliberately stops at ``<main>`` — its own
+    ``_translate_chrome_for`` deliberately stops at ``<main>``: its own
     docstring says body content "which we emit ourselves" is left alone.
     Nothing ever picked it up from there, so every locale listing shipped
     FEED / Page N of M / N visible / Category / Year / All categories /
@@ -570,7 +540,7 @@ def _translate_listing_body(lang: str, html: str) -> str:
     swap(f"&larr; {u['previous']}</a>", f"&larr; {_esc(ui.get('previous', ''))}</a>")
     swap(f"{u['next']} &rarr;</a>", f"{_esc(ui.get('next', ''))} &rarr;</a>")
 
-    # "Page 2 of 5" — rebuilt from the locale template so word order can move.
+    # "Page 2 of 5": rebuilt from the locale template so word order can move.
     m = re.search(r'<p class="tag-landing-meta">Page (\d+) of (\d+) ', html)
     if m and ui.get("pageLabel"):
         label = ui["pageLabel"].replace("{page}", m.group(1)).replace("{total}", m.group(2))
@@ -582,7 +552,7 @@ def _translate_listing_body(lang: str, html: str) -> str:
 
     for key, en_label in en["pillars"].items():
         swap(f">{_esc(en_label)}</option>", f">{_esc(pillars.get(key, en_label))}</option>")
-    return html
+    return listing_locale_copy.localise(html, ui, u)
 
 
 def _write_locale_page(
@@ -650,7 +620,7 @@ def _render_year_filter_form(
     nav_base: str = "/articles",
 ) -> str:
     """Filter form for year archives. Year select defaults to the
-    current archive's year and exposes "All articles" as the way out —
+    current archive's year and exposes "All articles" as the way out:
     picking it navigates back to ``<nav_base>/``."""
     pillar_opts = '<option value="">All categories</option>' + "".join(
         f'<option value="{slug}">{_esc(label)}</option>' for slug, label in pillar_options
@@ -682,15 +652,17 @@ def _render_year_body(
     n = len(posts_for_year)
     pillar_options = [(p, PILLAR_LABELS[p]) for p in PILLAR_ORDER]
     filter_form = _render_year_filter_form(pillar_options, all_years, year)
+    lc = _listing_copy
+    count = lc.YEAR_COUNT.format(count=n) if n != 1 else "1 article"
     return (
         f'<div class="wrap report-wrap">'
         f'<header class="tag-landing-hero">'
-        f'<p class="eyebrow"><a href="/articles/">&larr; All articles</a></p>'
-        f"<h1>Articles — {year}</h1>"
-        f'<p class="tag-landing-meta">{n} article{"s" if n != 1 else ""}</p>'
+        f'<p class="eyebrow"><a href="/articles/">&larr; {lc.ALL_ARTICLES}</a></p>'
+        f"<h1>{lc.YEAR_HEADING.format(year=year)}</h1>"
+        f'<p class="tag-landing-meta">{count}</p>'
         f"</header>"
         f"{filter_form}"
-        f'<section class="tag-landing-list" aria-label="Articles published in {year}">'
+        f'<section class="tag-landing-list" aria-label="{lc.YEAR_ARIA.format(year=year)}">'
         f"{cards}"
         f"</section>"
         f'<p class="listing-empty" role="status">No articles match the current filters.</p>'
@@ -707,12 +679,8 @@ def _write_year_archives(
     en_pages: list[tuple[str, str, list[tuple[str, str, str, str, list[str], str, str]]]] = []
     for year, year_posts in sorted(by_year.items(), reverse=True):
         canonical = f"{_BASE_URL}/articles/{year}/"
-        title = f"Articles — {year}"
-        desc = (
-            f"All articles published by Sebastien Rousseau in {year}. "
-            f"{len(year_posts)} articles on AI, payments, post-quantum "
-            f"cryptography, and the technology of banking."
-        )
+        title = _listing_copy.YEAR_HEADING.format(year=year)
+        desc = _listing_copy.YEAR_DESCRIPTION.format(year=year, count=len(year_posts))
         out = _swap_head(template, title, desc, canonical)
         out = _AP_HERO_BLOCK_RE.sub("", out, count=1)
         out = _MAIN_RE.sub(rf"\1{_render_year_body(year, year_posts, all_years)}\3", out, count=1)

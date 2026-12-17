@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "מבט מעל הבמה בפסגת Economist Impact Commercialising Quantum Global 2026 החמישית בלונדון — מסמל את המעבר של הטכנולוגיה הקוונטית ממחקר פיזיקה לזרימות עבודה ארגוניות מוכנות לשימוש"
+banner_alt: "מבט מעל הבמה בפסגת Economist Impact Commercialising Quantum Global 2026 החמישית בלונדון: מסמל את המעבר של הטכנולוגיה הקוונטית ממחקר פיזיקה לזרימות עבודה ארגוניות מוכנות לשימוש"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "תובנות חדר ישיבות מפסגת Economist Impact Commercialising Quantum Global 2026 החמישית — גל מימון של 1.3 מיליארד דולר, ערימות היברידיות 'ללא חרטה', דחיפות הגירה לקריפטוגרפיה פוסט-קוונטית, מסחור חישת קוונטים, וההנחיה של HSBC כי המתנה היא טעות מיותרת."
+description: "תובנות חדר ישיבות מפסגת Economist Impact Commercialising Quantum Global 2026 החמישית: גל מימון של 1.3 מיליארד דולר, ערימות היברידיות 'ללא חרטה', דחיפות הגירה לקריפטוגרפיה פוסט-קוונטית, מסחור חישת קוונטים, וההנחיה של HSBC כי המתנה היא טעות מיותרת."
 format-detection: "telephone=no"
 hreflang: "he"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "תובנות חדר ישיבות מפסגת Economist Impact Commercialising Quantum Global 2026 החמישית — גל מימון של 1.3 מיליארד דולר, ערימות היברידיות 'ללא חרטה', דחיפות הגירה לקריפטוגרפיה פוסט-קוונטית, מסחור חישת קוונטים, וההנחיה של HSBC כי המתנה היא טעות מיותרת."
+item_description: "תובנות חדר ישיבות מפסגת Economist Impact Commercialising Quantum Global 2026 החמישית: גל מימון של 1.3 מיליארד דולר, ערימות היברידיות 'ללא חרטה', דחיפות הגירה לקריפטוגרפיה פוסט-קוונטית, מסחור חישת קוונטים, וההנחיה של HSBC כי המתנה היא טעות מיותרת."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "תובנות חדר ישיבות מפסגת Economist Impact Commercialising Quantum Global 2026 החמישית — גל מימון של 1.3 מיליארד דולר, ערימות היברידיות 'ללא חרטה', דחיפות הגירה לקריפטוגרפיה פוסט-קוונטית, מסחור חישת קוונטים, וההנחיה של HSBC כי המתנה היא טעות מיותרת."
+twitter_description: "תובנות חדר ישיבות מפסגת Economist Impact Commercialising Quantum Global 2026 החמישית: גל מימון של 1.3 מיליארד דולר, ערימות היברידיות 'ללא חרטה', דחיפות הגירה לקריפטוגרפיה פוסט-קוונטית, מסחור חישת קוונטים, וההנחיה של HSBC כי המתנה היא טעות מיותרת."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ site_software: "Static Site Generator, Rust"
 
 - **תשואה על השקעה לטווח הקצר אמיתית.** בבדיקות אמפיריות, HSBC השיגה ביצועים טובים יותר ממודלים הפועלים כיום בייצור, חיברה עבודה קוונטית לחלקים אחרים של העסק, השתמשה בקוונטים להעמקת קשרים עם חלק מלקוחותיה הגדולים ביותר, ומשכה עסקים חדשים משמעותיים אל **HSBC Innovation Banking**.
 - **הקוונטים הוא עקומת אימוץ תלולה.** בניית יכולת, קביעת אסטרטגיה, גיוס מימון והרצת מחזורי ניסויים בתוך ארגון מפוקח מאוד אינה משימה קצרה. תהליכים חייבים להיבחן ולהותאם באופן שיטתי לטכנולוגיה.
-- **הקוונטים הוא אקוסיסטם.** אף שחקן יחיד לא מגיע לשם לבדו. כל מאמר מחקר, POC ופיילוט ש-HSBC ביצעה היו בשיתוף פעולה הדוק עם ספק קוונטי — ובמקרים מסוימים שיתוף הפעולה משתרע על האקדמיה, הרגולטורים והממשלה.
+- **הקוונטים הוא אקוסיסטם.** אף שחקן יחיד לא מגיע לשם לבדו. כל מאמר מחקר, POC ופיילוט ש-HSBC ביצעה היו בשיתוף פעולה הדוק עם ספק קוונטי: ובמקרים מסוימים שיתוף הפעולה משתרע על האקדמיה, הרגולטורים והממשלה.
 
 **הנחיית סיכום לחדר הישיבות:** *"היכולת שתזדקקו לה ביום הראשון של עמידות בפני תקלות היא היכולת שתבנו עכשיו."*
 
@@ -228,7 +228,7 @@ graph TD
 ## 07. שאלות נפוצות
 
 **מהו "harvest now, decrypt later" (SNDL) ומדוע זה חשוב היום?**
-SNDL הוא הנוהג של יירוט ואחסון נתונים מוצפנים היום, בכוונה לפענח אותם מאוחר יותר ברגע שמחשבים קוונטיים רלוונטיים קריפטוגרפית יהיו זמינים. מערכי נתונים רגישים ארוכי-חיים — קניין רוחני, רשומות לקוחות, תקשורת ממשלתית — הם כבר מטרות. הגירה ל-NIST ML-KEM היא החלטה נאמנותית שהדירקטוריון אינו יכול לדחות.
+SNDL הוא הנוהג של יירוט ואחסון נתונים מוצפנים היום, בכוונה לפענח אותם מאוחר יותר ברגע שמחשבים קוונטיים רלוונטיים קריפטוגרפית יהיו זמינים. מערכי נתונים רגישים ארוכי-חיים (קניין רוחני, רשומות לקוחות, תקשורת ממשלתית) הם כבר מטרות. הגירה ל-NIST ML-KEM היא החלטה נאמנותית שהדירקטוריון אינו יכול לדחות.
 
 **מדוע חישת קוונטים היא הגל המסחרי הראשון במקום מחשוב?**
 חיישנים קוונטיים מודדים קבועים פיזיקליים בדיוק תת-אטומי ואינם דורשים את החומרה העמידה בפני תקלות הנדרשת למחשוב קוונטי. שעוני קוונטים, גרבימטרים וחיישנים אינרציאליים כבר נמצאים בפריסת פיילוט לניווט בלתי תלוי ב-GPS, רשתות אנרגיה יציבות במיוחד ותקשורת חלל עמוק.

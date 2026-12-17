@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Oct 26, 2023"
-description: "LibMake jẹ́ Rust CLI tool tó ń dá complete library scaffold — Cargo.toml, src/lib.rs pẹ̀lú doc templates, test àti benchmark harnesses, àti GitHub Actions CI — láti command kan tàbí versioned TOML/YAML config file."
+description: "LibMake jẹ́ Rust CLI tool tó ń dá complete library scaffold: Cargo.toml, src/lib.rs pẹ̀lú doc templates, test àti benchmark harnesses, àti GitHub Actions CI: láti command kan tàbí versioned TOML/YAML config file."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -53,7 +53,7 @@ atom_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to
 category: "Open Source"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "LibMake jẹ́ Rust CLI tool tó ń dá complete library scaffold — Cargo.toml, src/lib.rs pẹ̀lú doc templates, test àti benchmark harnesses, àti GitHub Actions CI — láti command kan tàbí versioned config file."
+item_description: "LibMake jẹ́ Rust CLI tool tó ń dá complete library scaffold: Cargo.toml, src/lib.rs pẹ̀lú doc templates, test àti benchmark harnesses, àti GitHub Actions CI: láti command kan tàbí versioned config file."
 item_guid: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_pub_date: "Thu, 26 Oct 2023 11:21:00 +0000"
@@ -88,7 +88,7 @@ site_last_updated: "2023-10-26"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "LibMake jẹ́ open-source Rust CLI tool tó ń dá complete library scaffold láti command kan tàbí TOML/YAML config file — pẹ̀lú Cargo.toml, src/lib.rs tó ní doc comments, integration test àti benchmark harnesses, àti GitHub Actions CI workflow tó bo stable/beta/nightly Rust, clippy, rustfmt àti cargo-audit."
+excerpt: "LibMake jẹ́ open-source Rust CLI tool tó ń dá complete library scaffold láti command kan tàbí TOML/YAML config file: pẹ̀lú Cargo.toml, src/lib.rs tó ní doc comments, integration test àti benchmark harnesses, àti GitHub Actions CI workflow tó bo stable/beta/nightly Rust, clippy, rustfmt àti cargo-audit."
 last_reviewed: "2026-05-24"
 ---
 
@@ -97,7 +97,7 @@ last_reviewed: "2026-05-24"
 <p class="post-lead-tldr"><strong>Ní ṣókí.</strong> <a href="https://github.com/sebastienrousseau/libmake">LibMake</a> jẹ́ open-source Rust CLI tool (<code>cargo install libmake</code>) tó ń dá production-ready library scaffold láti CLI flags tàbí versioned config file (TOML, YAML, JSON, tàbí CSV), ó ń produce complete project structure pẹ̀lú Cargo.toml, src/lib.rs, tests/, benches/, àti GitHub Actions CI workflow nínú invocation kan.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Complete scaffold, kì í ṣe Cargo.toml nìkan.</strong> LibMake ń generate src/lib.rs pẹ̀lú pre-populated module doc comments àti <code>#![doc = include_str!("../README.md")]</code>, integration test file, Criterion benchmark harness, CONTRIBUTING.md, àti MIT/Apache-2.0 dual-licence files — gbogbo ohun tí a nílò kí <code>cargo test</code> àti <code>cargo bench</code> lè pass lẹ́sẹ̀kẹsẹ̀ lẹ́yìn generation.</li>
+  <li><strong>Complete scaffold, kì í ṣe Cargo.toml nìkan.</strong> LibMake ń generate src/lib.rs pẹ̀lú pre-populated module doc comments àti <code>#![doc = include_str!("../README.md")]</code>, integration test file, Criterion benchmark harness, CONTRIBUTING.md, àti MIT/Apache-2.0 dual-licence files: gbogbo ohun tí a nílò kí <code>cargo test</code> àti <code>cargo bench</code> lè pass lẹ́sẹ̀kẹsẹ̀ lẹ́yìn generation.</li>
   <li><strong>Config-file mode ń jẹ́ kí team-level templates ṣeé ṣe.</strong> Commit <code>libmake.toml</code> sí repository ń jẹ́ kí scaffold generation reproducible: developer kọọkan ń run <code>libmake --config libmake.toml</code>, ó sì gba structure kan náà, pẹ̀lú conventions tí a enforce láì sí shared mental checklist.</li>
   <li><strong>GitHub Actions workflow ń bo Rust CI matrix kikun.</strong> Generated workflow ní jobs lọ́tọ̀ fún testing lórí stable, beta àti nightly toolchains, clippy linting pẹ̀lú <code>-D warnings</code>, rustfmt format checking, àti cargo-audit fún dependency vulnerability scanning.</li>
   <li><strong>Tera templates lè jẹ́ user-overridable.</strong> LibMake ń lo Tera templating engine internally; custom template directories lè jẹ́ pípa wọlé nípasẹ̀ <code>--template</code> flag, kí teams pẹ̀lú non-standard directory layouts tàbí additional file requirements má bà a ní default output.</li>
@@ -110,7 +110,7 @@ last_reviewed: "2026-05-24"
 >
 > - **[LibMake ⧉][00]** jẹ́ open-source Rust CLI tool tí a install nípasẹ̀ `cargo install libmake`, tó ń generate complete library scaffold láti CLI flags tàbí config file (TOML, YAML, JSON, tàbí CSV), pẹ̀lú output tó bo Cargo.toml, source, tests, benchmarks, documentation àti CI nínú invocation kan.
 > - **Generated project ń tẹ̀lé Rust API Guidelines**: module-level àti item-level doc comments nínú src/lib.rs, `#![deny(missing_docs)]` ní crate root, àti README tí a so mọ́ crate documentation nípasẹ̀ `#![doc = include_str!("../README.md")]`.
-> - **Config-file mode** (`--config libmake.toml`) ń jẹ́ kí teams commit single file tó ṣàlàyé library template wọn patapata — author, licence, categories, Rust edition, MSRV, repository URL — ó ń jẹ́ kí scaffold generation repeatable àti diffable ní Git.
+> - **Config-file mode** (`--config libmake.toml`) ń jẹ́ kí teams commit single file tó ṣàlàyé library template wọn patapata (author, licence, categories, Rust edition, MSRV, repository URL) ó ń jẹ́ kí scaffold generation repeatable àti diffable ní Git.
 > - **GitHub Actions workflow** tí LibMake generate ń test lórí stable, beta àti nightly Rust toolchains, ń enforce `clippy -D warnings`, ń check `rustfmt`, ó sì ń run `cargo-audit` fún known CVEs nínú dependency tree.
 > - **Tera templates** ni ń drive code generation: LibMake wá pẹ̀lú default template set ṣùgbọ́n ó gba custom template directory nípasẹ̀ `--template`, nítorí náà non-standard project layouts àti additional generated files ni support láì fork tool náà.
 
@@ -214,7 +214,7 @@ Nightly job ní `continue-on-error: true`, nítorí náà nightly regression kì
 
 ## Templating pẹ̀lú Tera
 
-LibMake ń lo [Tera](https://keats.github.io/tera/) template engine — syntax tó dà bí Jinja2 fún Rust — láti render gbogbo generated files. Template kọọkan ń gba full config struct gẹ́gẹ́ bí context:
+LibMake ń lo [Tera](https://keats.github.io/tera/) template engine, syntax tó dà bí Jinja2 fún Rust, láti render gbogbo generated files. Template kọọkan ń gba full config struct gẹ́gẹ́ bí context:
 
 ```
 {{ name }}            → my_library
@@ -229,12 +229,12 @@ Custom template directories ni support nípasẹ̀ `--template` flag:
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-Custom directory gbọ́dọ̀ mirror default template structure (filenames kan náà). Fáìlì kankan tó wà nínú custom directory máa override corresponding built-in template; fáìlì tí kò sí nínú custom directory máa fall back sí built-in version. Èyí ń gba partial overrides laaye — fún àpẹẹrẹ, rirọ́pò CI workflow template nìkan nígbà tí default src/lib.rs àti Cargo.toml templates ṣi wà.
+Custom directory gbọ́dọ̀ mirror default template structure (filenames kan náà). Fáìlì kankan tó wà nínú custom directory máa override corresponding built-in template; fáìlì tí kò sí nínú custom directory máa fall back sí built-in version. Èyí ń gba partial overrides laaye: fún àpẹẹrẹ, rirọ́pò CI workflow template nìkan nígbà tí default src/lib.rs àti Cargo.toml templates ṣi wà.
 
 ## Ìbéèrè tí a máa ń béèrè
 
 **Báwo ni LibMake ṣe yàtọ̀ sí `cargo new --lib`?**
-`cargo new --lib` ń ṣẹ̀dá minimal project pẹ̀lú `Cargo.toml` àti `src/lib.rs` nìkan (tó ní `#[cfg(test)]` block kan). LibMake ń generate full structure — integration tests, benchmarks, CI, CONTRIBUTING.md, dual-licence files, àti src/lib.rs tó ní documentation dáadáa — configured pẹ̀lú actual metadata ti project dípò placeholders.
+`cargo new --lib` ń ṣẹ̀dá minimal project pẹ̀lú `Cargo.toml` àti `src/lib.rs` nìkan (tó ní `#[cfg(test)]` block kan). LibMake ń generate full structure: integration tests, benchmarks, CI, CONTRIBUTING.md, dual-licence files, àti src/lib.rs tó ní documentation dáadáa: configured pẹ̀lú actual metadata ti project dípò placeholders.
 
 **Ṣé a lè lo LibMake pẹ̀lú existing Cargo workspace?**
 LibMake ń generate standalone crate directory. Láti fi generated crate kún existing workspace, fi output path sí workspace `members` array nínú root `Cargo.toml`. LibMake kì í modify existing workspace files.
@@ -247,12 +247,12 @@ LibMake ń gba string kankan fún `--edition` àti `--rustversion`, ó sì ń k�
 
 ## Àwọn ìtọ́kasí
 
-1. Rousseau, S. *LibMake — code generator fún dín repetitive tasks kù àti kíkọ high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: code generator fún dín repetitive tasks kù àti kíkọ high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — template engine tí Jinja2 àti Django templates ní ìmísí sí*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: template engine tí Jinja2 àti Django templates ní ìmísí sí*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Nípa òǹkọ̀wé"><img alt="Àwòrán Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Onímọ̀ ẹrọ banking agba tó ń kọ nípa applied AI, ISO 20022 migration, post-quantum cryptography fún financial services, àti structural transformation ti wholesale payments.</span><span class="author-credentials">Ọdún 20+ kọjá HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Profaili kikun</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

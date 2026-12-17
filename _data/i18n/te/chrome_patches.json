@@ -5,7 +5,7 @@
       "aria-label=\"న్యూస్‌లెటర్ సైన్‌అప్\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
       "Banking On Quantum - చెల్లింపులు, AI మరియు పోస్ట్-క్వాంటం క్రిప్టోపై పరిశోధన గమనికలు. స్పామ్ లేదు."
     ],
     [
@@ -13,7 +13,7 @@
       "placeholder=\"meeru@bank.in\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
       "value=\"న్యూస్‌లెటర్ సైన్‌అప్ - sebastienrousseau.com\""
     ],
     [
@@ -69,7 +69,7 @@
       "aria-label=\"Sebastien Rousseau హోమ్\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/te/about/index.html\">పరిచయం</a></li>"
     ],
     [
@@ -361,7 +361,7 @@
       "<li><a href=\"/te/research/index.html\">వైట్‌పేపర్లు మరియు నివేదికలు</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/te/case-studies/index.html\">వాస్తవ కేస్ స్టడీలు</a></li>"
     ],
     [

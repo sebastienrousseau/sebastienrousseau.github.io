@@ -1,5 +1,5 @@
 {
-  "_comment": "Swedish slugs — DRAFT pending native review. EN → SV slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Swedish slugs: DRAFT pending native review. EN → SV slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "om-mig",
     "papers": "publikationer",

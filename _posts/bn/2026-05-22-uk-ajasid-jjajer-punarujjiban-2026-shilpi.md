@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK অ্যাসিড জ্যাজ ২০২৬, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, UK জ্যাজ পুনরুজ্জীবন, jazz funk, soul jazz, লন্ডন জ্যাজ কনসার্ট"
 language: "bn"
-excerpt: "২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন নস্টালজিয়া নয় — এটি একটি সক্রিয় পরিবেশতন্ত্র, যেখানে Acid Jazz Records, প্রথম প্রজন্মের শিল্পী, জ্যাজ-ফাঙ্ক উৎসব এবং তরুণ গ্রুভ-কেন্দ্রিক সংগীতশিল্পীরা একযোগে সক্রিয়।"
+excerpt: "২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন নস্টালজিয়া নয়: এটি একটি সক্রিয় পরিবেশতন্ত্র, যেখানে Acid Jazz Records, প্রথম প্রজন্মের শিল্পী, জ্যাজ-ফাঙ্ক উৎসব এবং তরুণ গ্রুভ-কেন্দ্রিক সংগীতশিল্পীরা একযোগে সক্রিয়।"
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "bn_BD"
@@ -37,8 +37,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "UK Acid Jazz 2026: শিল্পী, কনসার্ট, অ্যালবাম, পুনরুজ্জীবন"
 short_name: "sebastienrousseau"
-subtitle: "UK-এ অ্যাসিড জ্যাজের পুনরুজ্জীবন ঘটছে ঐতিহ্যবাহী শিল্পী, Acid Jazz Records-এর রিলিজ, জ্যাজ-ফাঙ্ক উৎসব, সোল-জ্যাজ দর্শক, হ্যামন্ড অর্গান-চালিত লাইভ শো এবং নতুন প্রজন্মের UK জ্যাজ সংগীতশিল্পীদের মাধ্যমে — যারা গ্রুভকে আবার দৃশ্যের কেন্দ্রে নিয়ে আসছেন।"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি, AI, DORA, টোকেনাইজড আমানত, প্ল্যাটফর্ম ইঞ্জিনিয়ারিং, সার্বভৌম ক্লাউড, ক্লাউড নেটিভ ব্যাংকিং, সীমান্ত-পার পেমেন্ট, stablecoins"
+subtitle: "UK-এ অ্যাসিড জ্যাজের পুনরুজ্জীবন ঘটছে ঐতিহ্যবাহী শিল্পী, Acid Jazz Records-এর রিলিজ, জ্যাজ-ফাঙ্ক উৎসব, সোল-জ্যাজ দর্শক, হ্যামন্ড অর্গান-চালিত লাইভ শো এবং নতুন প্রজন্মের UK জ্যাজ সংগীতশিল্পীদের মাধ্যমে: যারা গ্রুভকে আবার দৃশ্যের কেন্দ্রে নিয়ে আসছেন।"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 theme-color: "0, 83, 191"
 title: "UK-এ অ্যাসিড জ্যাজের পুনরুজ্জীবন: ২০২৬-এর শিল্পী, কনসার্ট ও অ্যালবাম"
 url: "https://sebastienrousseau.com/bn/2026-05-22-uk-ajasid-jjajer-punarujjiban-2026-shilpi"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival এবং গ্রুভ-কেন্দ্রিক UK জ্যাজ।"
+item_description: "২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival এবং গ্রুভ-কেন্দ্রিক UK জ্যাজ।"
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival এবং গ্রুভ-কেন্দ্রিক UK জ্যাজ।"
+twitter_description: "২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival এবং গ্রুভ-কেন্দ্রিক UK জ্যাজ।"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,30 +88,30 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="নিবন্ধের সারসংক্ষেপ">
-<p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> ২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন নস্টালজিয়া নয় — এটি একটি সক্রিয় পরিবেশতন্ত্র, যেখানে Acid Jazz Records, প্রথম প্রজন্মের শিল্পী, জ্যাজ-ফাঙ্ক উৎসব এবং তরুণ গ্রুভ-কেন্দ্রিক সংগীতশিল্পীরা একযোগে সক্রিয়।</p>
+<p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> ২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন নস্টালজিয়া নয়: এটি একটি সক্রিয় পরিবেশতন্ত্র, যেখানে Acid Jazz Records, প্রথম প্রজন্মের শিল্পী, জ্যাজ-ফাঙ্ক উৎসব এবং তরুণ গ্রুভ-কেন্দ্রিক সংগীতশিল্পীরা একযোগে সক্রিয়।</p>
 <p class="post-lead-heading"><strong>মূল বিষয়সমূহ</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>লেবেল।</strong> Acid Jazz Records-এর ২০২৬ Bandcamp সংকলনে রয়েছেন Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine এবং Mama Terra।</li>
   <li><strong>রিলিজ।</strong> Bangs & Talbot-এর <em>Smokin' Aces</em> (২৩ জানুয়ারি ২০২৬, Acid Jazz) Chris Bangs ও Mick Talbot-কে গ্রুভ, ফাঙ্ক, সোল এবং বৈশ্বিক ফিউশন সুরের সাথে পুনর্মিলিত করেছে।</li>
-  <li><strong>লাইভ।</strong> The Glasshouse-এ The Brand New Heavies-এর সাথে Galliano এবং Ronnie Scott's-এ The James Taylor Quartet — ২০২৬-এর তালিকায় অ্যাসিড জ্যাজের সবচেয়ে স্পষ্ট সংকেত।</li>
-  <li><strong>উৎসব।</strong> Mostly Jazz Funk & Soul Festival (১০–১২ জুলাই ২০২৬) প্রোগ্রামে রয়েছেন Soul II Soul, Cymande, Jordan Rakei এবং Sampa The Great — ঐতিহ্যবাহী জ্যাজ-ফাঙ্ক শিল্পীদের পাশাপাশি।</li>
+  <li><strong>লাইভ।</strong> The Glasshouse-এ The Brand New Heavies-এর সাথে Galliano এবং Ronnie Scott's-এ The James Taylor Quartet: ২০২৬-এর তালিকায় অ্যাসিড জ্যাজের সবচেয়ে স্পষ্ট সংকেত।</li>
+  <li><strong>উৎসব।</strong> Mostly Jazz Funk & Soul Festival (১০–১২ জুলাই ২০২৬) প্রোগ্রামে রয়েছেন Soul II Soul, Cymande, Jordan Rakei এবং Sampa The Great: ঐতিহ্যবাহী জ্যাজ-ফাঙ্ক শিল্পীদের পাশাপাশি।</li>
 </ul>
 <p class="post-lead-related"><strong>সম্পর্কিত পাঠ:</strong> <a href="https://sebastienrousseau.com/2026-05-21-tokenised-deposits-banking-services-status-2026/index.html">টোকেনাইজড ডিপোজিট: ২০২৬ সালে ব্যাংকিং রূপান্তরের গতিপথ</a>।</p>
 </aside>
 <!-- lead-end -->
 
-২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন কোনো নস্টালজিক জাদুঘরের প্রদর্শনী নয়। এটি এমন একটি সক্রিয় পরিবেশতন্ত্র, যেখানে ঐতিহ্যবাহী শিল্পী, স্বাধীন লেবেল, জ্যাজ-ফাঙ্ক উৎসব, হ্যামন্ড অর্গান সংস্কৃতি, সোল-জ্যাজ গায়ক, ভিনাইল সংগ্রাহক এবং নতুন প্রজন্মের UK জ্যাজ সংগীতশিল্পীরা আবার গ্রুভকে কেন্দ্র করে একত্রিত হচ্ছেন। Acid Jazz Records-এর ২০২৬ Bandcamp সংকলনে Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine এবং Mama Terra-র নাম রয়েছে — যা প্রমাণ করে যে লেবেলটি এখনো ক্যাটালগ-স্মৃতি ও সমসাময়িক রুচির মধ্যে সেতু নির্মাণ করছে ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))।
+২০২৬ সালে UK অ্যাসিড জ্যাজের পুনরুজ্জীবন কোনো নস্টালজিক জাদুঘরের প্রদর্শনী নয়। এটি এমন একটি সক্রিয় পরিবেশতন্ত্র, যেখানে ঐতিহ্যবাহী শিল্পী, স্বাধীন লেবেল, জ্যাজ-ফাঙ্ক উৎসব, হ্যামন্ড অর্গান সংস্কৃতি, সোল-জ্যাজ গায়ক, ভিনাইল সংগ্রাহক এবং নতুন প্রজন্মের UK জ্যাজ সংগীতশিল্পীরা আবার গ্রুভকে কেন্দ্র করে একত্রিত হচ্ছেন। Acid Jazz Records-এর ২০২৬ Bandcamp সংকলনে Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine এবং Mama Terra-র নাম রয়েছে: যা প্রমাণ করে যে লেবেলটি এখনো ক্যাটালগ-স্মৃতি ও সমসাময়িক রুচির মধ্যে সেতু নির্মাণ করছে ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))।
 
 ---
 
 > **সার-সংক্ষেপ / মূল পর্যবেক্ষণ**
 >
 > - **Acid Jazz Records একটি সক্রিয় সাংস্কৃতিক কেন্দ্র হিসেবে অব্যাহত।** এর ২০২৬ সংকলনে রয়েছেন Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine এবং Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))।
-> - **Bangs & Talbot লেবেলের মূল ভাষাকে রিলিজ সংস্কৃতিতে ফিরিয়ে এনেছেন।** Presto Music জানায়, Bangs & Talbot-এর *Smokin' Aces* একটি Acid Jazz রিলিজ হিসেবে ২৩ জানুয়ারি ২০২৬ তারিখে প্রকাশিত হয়েছে, যা অ্যাসিড জ্যাজের পথিকৃৎ Chris Bangs ও কীবোর্ডিস্ট Mick Talbot-কে গ্রুভ, ফাঙ্ক, সোল এবং বৈশ্বিক ফিউশন ধ্বনির সাথে পুনর্মিলিত করেছে ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026"))।
+> - **Bangs & Talbot লেবেলের মূল ভাষাকে রিলিজ সংস্কৃতিতে ফিরিয়ে এনেছেন।** Presto Music জানায়, Bangs & Talbot-এর *Smokin' Aces* একটি Acid Jazz রিলিজ হিসেবে ২৩ জানুয়ারি ২০২৬ তারিখে প্রকাশিত হয়েছে, যা অ্যাসিড জ্যাজের পথিকৃৎ Chris Bangs ও কীবোর্ডিস্ট Mick Talbot-কে গ্রুভ, ফাঙ্ক, সোল এবং বৈশ্বিক ফিউশন ধ্বনির সাথে পুনর্মিলিত করেছে ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026"))।
 > - **The Brand New Heavies ও Galliano আবার UK দর্শকদের সামনে।** The Glasshouse-এর তালিকায় রয়েছে, ১৮ মার্চ ২০২৬ তারিখে Sage One-এ The Brand New Heavies-এর সাথে বিশেষ অতিথি Galliano ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse"))।
 > - **The James Taylor Quartet হ্যামন্ড-চালিত লাইভ সংগীতের প্রধান রেফারেন্স পয়েন্ট।** Songkick-এর তালিকায় ৩০ মে ২০২৬ তারিখে Ronnie Scott's-এ JTQ-এর কনসার্ট আছে এবং ব্যান্ডটিকে ফাঙ্কি অ্যাসিড জ্যাজ ও Hammond B3-এর পুনরুত্থানের কেন্দ্রীয় শক্তি হিসেবে বর্ণনা করা হয়েছে ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's"))।
 > - **উৎসব-পরিকল্পনা জ্যাজ-ফাঙ্ক ও সোলকে জনপরিসরে জীবন্ত রাখছে।** Mostly Jazz Funk & Soul Festival ১০–১২ জুলাই ২০২৬ Moseley Park-এ অনুষ্ঠিত হবে, যেখানে রয়েছেন Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls এবং Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026"))।
-> - **এই পুনরুজ্জীবন শুধু "অ্যাসিড জ্যাজ রিভাইভালিজম" নয়।** এটি একটি বৃহত্তর UK গ্রুভ ধারাবাহিকতা — যা জ্যাজ-ফাঙ্ক, সোল-জ্যাজ, রেয়ার গ্রুভ, ক্লাব সংস্কৃতি, লন্ডনের ভেন্যু, বার্মিংহামের উৎসব এবং UK জ্যাজ অ্যালবামগুলোকে একসূত্রে গেঁথেছে।
+> - **এই পুনরুজ্জীবন শুধু "অ্যাসিড জ্যাজ রিভাইভালিজম" নয়।** এটি একটি বৃহত্তর UK গ্রুভ ধারাবাহিকতা: যা জ্যাজ-ফাঙ্ক, সোল-জ্যাজ, রেয়ার গ্রুভ, ক্লাব সংস্কৃতি, লন্ডনের ভেন্যু, বার্মিংহামের উৎসব এবং UK জ্যাজ অ্যালবামগুলোকে একসূত্রে গেঁথেছে।
 >
 ---
 
@@ -125,19 +125,19 @@ site_software: "Static Site Generator, Rust"
 
 ### ১. লেবেলের স্মৃতি সক্রিয়
 
-Acid Jazz Records-এর ২০২৬ Bandcamp সংকলন, *Totally Wired... A New Collection From Acid Jazz*, লেবেলের সমসাময়িক পরিসর থেকে শিল্পীদের অন্তর্ভুক্ত করেছে — তার মধ্যে Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine এবং Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))। শিরোনামটিই লেবেলের ঐতিহাসিক সংকেত বহন করে: *Totally Wired* অ্যাসিড জ্যাজের শব্দভাণ্ডারের অংশ।
+Acid Jazz Records-এর ২০২৬ Bandcamp সংকলন, *Totally Wired... A New Collection From Acid Jazz*, লেবেলের সমসাময়িক পরিসর থেকে শিল্পীদের অন্তর্ভুক্ত করেছে: তার মধ্যে Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine এবং Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))। শিরোনামটিই লেবেলের ঐতিহাসিক সংকেত বহন করে: *Totally Wired* অ্যাসিড জ্যাজের শব্দভাণ্ডারের অংশ।
 
-লেবেলের ভূমিকা কেবল সংরক্ষণশালার নয়। এটি প্রথম প্রজন্ম ও বর্তমানের মধ্যে ধারাবাহিকতা প্রদান করে — নতুন শ্রোতাদের সুরের মানচিত্র দেয়, আবার পুরনো শ্রোতাদের প্রমাণ দেয় যে ক্যাটালগ এখনো জীবন্ত।
+লেবেলের ভূমিকা কেবল সংরক্ষণশালার নয়। এটি প্রথম প্রজন্ম ও বর্তমানের মধ্যে ধারাবাহিকতা প্রদান করে: নতুন শ্রোতাদের সুরের মানচিত্র দেয়, আবার পুরনো শ্রোতাদের প্রমাণ দেয় যে ক্যাটালগ এখনো জীবন্ত।
 
 ### ২. Bangs & Talbot স্টুডিওর পক্ষে যুক্তি উপস্থাপন করছেন
 
-Presto Music জানায়, Bangs & Talbot-এর *Smokin' Aces* ২৩ জানুয়ারি ২০২৬-এ Acid Jazz রিলিজ হিসেবে প্রকাশিত হয়েছে — যা Chris Bangs ও Mick Talbot-এর পুনর্মিলন এবং ইউরোপ, আফ্রিকা, এশিয়া ও আমেরিকার ফিউশন রঙের সমন্বয় ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026"))।
+Presto Music জানায়, Bangs & Talbot-এর *Smokin' Aces* ২৩ জানুয়ারি ২০২৬-এ Acid Jazz রিলিজ হিসেবে প্রকাশিত হয়েছে: যা Chris Bangs ও Mick Talbot-এর পুনর্মিলন এবং ইউরোপ, আফ্রিকা, এশিয়া ও আমেরিকার ফিউশন রঙের সমন্বয় ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026"))।
 
 এটি গুরুত্বপূর্ণ কারণ অ্যাসিড জ্যাজের পুনরুজ্জীবনের জন্য কেবল বার্ষিকী সফর নয়, নতুন স্টুডিও সৃষ্টিকর্মও প্রয়োজন। *Smokin' Aces*-এর মতো একটি রিলিজ দর্শকদের বলে যে এই সুর এখনো রচনা, বিন্যাস, রেকর্ড এবং পরিচর্যা করা যায়।
 
 ### ৩. লাইভ সার্কিট গল্পটি বহন করছে
 
-The Glasshouse-এর তালিকায় ১৮ মার্চ ২০২৬ তারিখে Sage One-এ The Brand New Heavies-এর সাথে Galliano রয়েছেন — টিকিটের দাম £৪১.৪০ থেকে £৪৯.৮০ ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse"))। এই জুটিটি সাংস্কৃতিকভাবে চমৎকার: Brand New Heavies অ্যাসিড জ্যাজ ও ফাঙ্ককে বিস্তৃত দর্শকদের কাছে নিয়ে গেছেন, আর Galliano আন্দোলনের ক্লাব-সচেতন, কথ্য-সোল, লন্ডন-মুখী সংস্করণ বহন করেছেন।
+The Glasshouse-এর তালিকায় ১৮ মার্চ ২০২৬ তারিখে Sage One-এ The Brand New Heavies-এর সাথে Galliano রয়েছেন: টিকিটের দাম £৪১.৪০ থেকে £৪৯.৮০ ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse"))। এই জুটিটি সাংস্কৃতিকভাবে চমৎকার: Brand New Heavies অ্যাসিড জ্যাজ ও ফাঙ্ককে বিস্তৃত দর্শকদের কাছে নিয়ে গেছেন, আর Galliano আন্দোলনের ক্লাব-সচেতন, কথ্য-সোল, লন্ডন-মুখী সংস্করণ বহন করেছেন।
 
 Ronnie Scott's-এ JTQ হলো পুনরুজ্জীবনের অন্য দিক। Songkick জানায়, ৩০ মে ২০২৬ তারিখে Yvonne Yanney-সহ The James Taylor Quartet-এর কনসার্ট আছে এবং JTQ-কে জনপ্রিয় সংগীতে Hammond B3-এর পুনরুত্থানের জন্য মূলত দায়ী হিসেবে বর্ণনা করা হয়েছে ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's"))। ভেন্যুটির গুরুত্ব এখানে যে Ronnie Scott's হ্যামন্ড-চালিত ডান্স-ফ্লোরের ভাষাকে একটি প্রামাণিক জ্যাজ-রুমের কাঠামো দেয়।
 
@@ -159,15 +159,15 @@ Galliano-র উপস্থিতি গুরুত্বপূর্ণ ক�
 
 ### The James Taylor Quartet
 
-JTQ-এর হ্যামন্ড অর্গান ভাষা অ্যাসিড জ্যাজের সবচেয়ে তাৎক্ষণিক পরিচিত শব্দগুলোর একটি। Ronnie Scott's-এর ২০২৬ তারিখটি নিশ্চিত করে যে ব্যান্ডটি এখনো একটি সক্রিয় লাইভ প্রস্তাবনা — ঐতিহাসিক পাদটীকা নয় ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's"))।
+JTQ-এর হ্যামন্ড অর্গান ভাষা অ্যাসিড জ্যাজের সবচেয়ে তাৎক্ষণিক পরিচিত শব্দগুলোর একটি। Ronnie Scott's-এর ২০২৬ তারিখটি নিশ্চিত করে যে ব্যান্ডটি এখনো একটি সক্রিয় লাইভ প্রস্তাবনা: ঐতিহাসিক পাদটীকা নয় ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's"))।
 
 ### Bangs & Talbot
 
-Chris Bangs ও Mick Talbot গভীর উত্তরাধিকার বহন করেন। *Smokin' Aces* গুরুত্বপূর্ণ কারণ এটি অ্যাসিড জ্যাজকে একটি রচনামূলক ও প্রযোজনা ভাষা হিসেবে উপস্থাপন করে, যা এখনো আন্তর্জাতিক প্রভাব শোষণ করতে সক্ষম ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026"))।
+Chris Bangs ও Mick Talbot গভীর উত্তরাধিকার বহন করেন। *Smokin' Aces* গুরুত্বপূর্ণ কারণ এটি অ্যাসিড জ্যাজকে একটি রচনামূলক ও প্রযোজনা ভাষা হিসেবে উপস্থাপন করে, যা এখনো আন্তর্জাতিক প্রভাব শোষণ করতে সক্ষম ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026"))।
 
 ### Mama Terra এবং নতুন লেবেল কক্ষপথ
 
-Acid Jazz Records সংকলনে Mama Terra-র অন্তর্ভুক্তি একটি কার্যকর সংকেত, কারণ এটি শ্রোতাদের একটি তরুণ, জ্যাজ-সোল-সংলগ্ন লেবেল কক্ষপথের দিকে নির্দেশ করে — কেবল ঐতিহ্যবাহী শিল্পীদের তালিকার বাইরে ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))।
+Acid Jazz Records সংকলনে Mama Terra-র অন্তর্ভুক্তি একটি কার্যকর সংকেত, কারণ এটি শ্রোতাদের একটি তরুণ, জ্যাজ-সোল-সংলগ্ন লেবেল কক্ষপথের দিকে নির্দেশ করে: কেবল ঐতিহ্যবাহী শিল্পীদের তালিকার বাইরে ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz"))।
 
 ## ২০২৬ শ্রবণ ও লাইভ নির্দেশিকা
 
@@ -187,7 +187,7 @@ Acid Jazz Records সংকলনে Mama Terra-র অন্তর্ভুক�
 
 ### তরুণ UK জ্যাজ ভক্তরা
 
-অ্যাসিড জ্যাজের পুনরুজ্জীবন গ্রুভ-নির্ভর জ্যাজ ইতিহাসে প্রবেশের একটি পথ দেয় — যাদুঘরের ভক্তি ছাড়াই। সংযোগ-বিন্দুগুলো স্পষ্ট: নৃত্যশীল রিদম সেকশন, ইমপ্রোভাইজেশন, সোল কণ্ঠ, DJ সংস্কৃতি, এবং জ্যাজকে ক্লাব থেকে দূরে রাখতে অস্বীকার করা।
+অ্যাসিড জ্যাজের পুনরুজ্জীবন গ্রুভ-নির্ভর জ্যাজ ইতিহাসে প্রবেশের একটি পথ দেয়: যাদুঘরের ভক্তি ছাড়াই। সংযোগ-বিন্দুগুলো স্পষ্ট: নৃত্যশীল রিদম সেকশন, ইমপ্রোভাইজেশন, সোল কণ্ঠ, DJ সংস্কৃতি, এবং জ্যাজকে ক্লাব থেকে দূরে রাখতে অস্বীকার করা।
 
 ### প্রমোটার ও ভেন্যুগুলো
 
@@ -219,12 +219,12 @@ The Glasshouse-এ The Brand New Heavies-এর সাথে Galliano এবং 
 
 **বৃহত্তর UK জ্যাজ দৃশ্য কীভাবে সংযুক্ত?**
 
-সংযোগ হলো গ্রুভ, কঠোর ঘরানার লেবেলিং নয়। Mostly Jazz Funk & Soul-এর মতো উৎসবগুলো জ্যাজ, ফাঙ্ক, সোল, ডাব এবং ক্লাব-সংলগ্ন শিল্পীদের একসাথে প্রোগ্রাম করে — যা অ্যাসিড জ্যাজের মূল মিশ্র যুক্তির প্রতিফলন ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival"))।
+সংযোগ হলো গ্রুভ, কঠোর ঘরানার লেবেলিং নয়। Mostly Jazz Funk & Soul-এর মতো উৎসবগুলো জ্যাজ, ফাঙ্ক, সোল, ডাব এবং ক্লাব-সংলগ্ন শিল্পীদের একসাথে প্রোগ্রাম করে: যা অ্যাসিড জ্যাজের মূল মিশ্র যুক্তির প্রতিফলন ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival"))।
 
 ## তথ্যসূত্র
 
 - Acid Jazz Records, (২০২৬)। [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired")।
-- Presto Music, (২০২৬)। [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases")।
+- Presto Music, (২০২৬)। [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases")।
 - The Glasshouse, (২০২৬)। [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies")।
 - Songkick, (২০২৬)। [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's")।
 - Mostly Jazz Funk & Soul Festival, (২০২৬)। [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival")।

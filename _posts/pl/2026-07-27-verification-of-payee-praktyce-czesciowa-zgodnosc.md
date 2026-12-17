@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee w praktyce: dziewięć miesięcy częściowych zgodności, plików zbiorczych i niewycenionej odpowiedzialności
 
-**Weryfikacja odbiorcy płatności przestała być produktem w dniu, w którym stała się obowiązkiem.** Od 9 października 2025 r. każdy dostawca usług płatniczych w państwie członkowskim strefy euro musi oferować Verification of Payee dla poleceń przelewu, bezpłatnie, na mocy Regulation (EU) 2024/886. Sama kontrola nie jest trudna: porównaj nazwę z nazwą zapisaną na rachunku i odpowiedz. Trudne okazało się wszystko wokół niej — budżet pięciu sekund na odpowiedź, odpowiedź pośrednia, która nie jest ani „tak", ani „nie", pliki korporacyjne, które trzeba rozłożyć na części, zanim da się je sprawdzić, oraz granica odpowiedzialności, której ani rozporządzenie, ani regulamin schematu wyznaczyć nie chcą.
+**Weryfikacja odbiorcy płatności przestała być produktem w dniu, w którym stała się obowiązkiem.** Od 9 października 2025 r. każdy dostawca usług płatniczych w państwie członkowskim strefy euro musi oferować Verification of Payee dla poleceń przelewu, bezpłatnie, na mocy Regulation (EU) 2024/886. Sama kontrola nie jest trudna: porównaj nazwę z nazwą zapisaną na rachunku i odpowiedz. Trudne okazało się wszystko wokół niej: budżet pięciu sekund na odpowiedź, odpowiedź pośrednia, która nie jest ani „tak", ani „nie", pliki korporacyjne, które trzeba rozłożyć na części, zanim da się je sprawdzić, oraz granica odpowiedzialności, której ani rozporządzenie, ani regulamin schematu wyznaczyć nie chcą.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>To usługa powszechna, nie funkcja.</strong> Article 5c rozporządzenia Regulation (EU) 2024/886 wymaga świadczenia usługi bezpłatnie i obejmuje wszystkie objęte zakresem polecenia przelewu SEPA, nie tylko natychmiastowe. Nie ma tu wersji premium do sprzedania.</li>
   <li><strong>Odpowiedź pośrednia jest tą trudną.</strong> Zgodność i brak zgodności są operacyjnie proste. „Częściowa zgodność" przerzuca ocenę na płatnika, a projekt tego jednego ekranu decyduje, czy mechanizm kontrolny działa, czy zostaje wytresowany do odruchu.</li>
-  <li><strong>Pliki zbiorcze złamały model.</strong> Plik korporacyjny to nie jedna płatność. Trzeba go rozbić na pojedyncze zapytania, z których każde otrzymuje odpowiedź w schematowym limicie pięciu sekund — dlatego rozporządzenie daje klientom niebędącym konsumentami możliwość rezygnacji z usługi, i dlatego ta rezygnacja jest dziś prawdziwym punktem kontroli.</li>
+  <li><strong>Pliki zbiorcze złamały model.</strong> Plik korporacyjny to nie jedna płatność. Trzeba go rozbić na pojedyncze zapytania, z których każde otrzymuje odpowiedź w schematowym limicie pięciu sekund: dlatego rozporządzenie daje klientom niebędącym konsumentami możliwość rezygnacji z usługi, i dlatego ta rezygnacja jest dziś prawdziwym punktem kontroli.</li>
   <li><strong>Odpowiedzialność się przesunęła, ale nie została przewyceniona.</strong> Regulamin definiuje odpowiedzi, nie skutki. Bank, który ostrzegł, i płatnik, który mimo to poszedł dalej, spierają się dziś o granicę, której precyzyjnie nie wyznacza ani umowa, ani rozporządzenie.</li>
 </ul>
 <p class="post-lead-related"><strong>Powiązane lektury:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Płatności agentowe w bankowości: zgoda, odpowiedzialność i nowy UX płatności</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Bank wielotorowy w 2026 roku</a>.</p>
@@ -118,26 +118,26 @@ Jest **bezpłatny dla płatnika**. Article 5c nie zostawia miejsca na płatną w
 
 Nie **ogranicza się do płatności natychmiastowych**. Choć instrument pojawił się wewnątrz rozporządzenia o płatnościach natychmiastowych, obowiązek weryfikacji dotyczy objętych zakresem poleceń przelewu w ogóle, w tym zwykłych poleceń przelewu SEPA. Instytucje, które zawęziły program wyłącznie do SCT Inst, odkryły istotnie większą powierzchnię integracji, niż planowały.
 
-Jest **ograniczony czasowo**. Schemat European Payments Council wyznacza pułap pięciu sekund na uzyskanie odpowiedzi przez PSP zadający pytanie, przy znacznie szybszym celu w normalnej pracy. Ta liczba nie jest celem poziomu usług negocjowanym wewnętrznie w banku. To warunek schematu, a wszystko powyżej — UX inicjowania płatności, limity czasu kanałów, polityka ponowień, przetwarzanie plików — musi się w nim zmieścić.
+Jest **ograniczony czasowo**. Schemat European Payments Council wyznacza pułap pięciu sekund na uzyskanie odpowiedzi przez PSP zadający pytanie, przy znacznie szybszym celu w normalnej pracy. Ta liczba nie jest celem poziomu usług negocjowanym wewnętrznie w banku. To warunek schematu, a wszystko powyżej (UX inicjowania płatności, limity czasu kanałów, polityka ponowień, przetwarzanie plików) musi się w nim zmieścić.
 
 Konsekwencja jest strukturalna. Weryfikacja stała się wspólną usługą powszechną ze sztywnym budżetem opóźnienia i bez linii przychodowej. To koszt prowadzenia rachunku płatniczego.
 
 ## Czego naprawdę wymaga schemat
 
-Schemat EPC definiuje wymianę komunikatów i, co najważniejsze, słownik odpowiedzi. PSP zadający pytanie pyta; PSP odpowiadający — ten, który prowadzi rachunek stojący za IBAN — odpowiada klasyfikacją, a nie pełną nazwą posiadacza rachunku.
+Schemat EPC definiuje wymianę komunikatów i, co najważniejsze, słownik odpowiedzi. PSP zadający pytanie pyta; PSP odpowiadający (ten, który prowadzi rachunek stojący za IBAN) odpowiada klasyfikacją, a nie pełną nazwą posiadacza rachunku.
 
 ### Tabela 1: Rodzaje odpowiedzi i obowiązki, które z nich wynikają
 
 | Odpowiedź | Co oznacza | Co widzi płatnik | Co PSP musi umieć udowodnić |
 | ---- | ---- | ---- | ---- |
 | **Zgodność** | Podana nazwa odpowiada nazwie zapisanej na rachunku | Przejście dalej bez tarcia | Że kontrola została wykonana, a odpowiedź zarejestrowana |
-| **Częściowa zgodność** | Nazwy odpowiadają sobie blisko, lecz nie dokładnie — skrót, nazwa handlowa, przestawione elementy | Ostrzeżenie, a w projekcie schematu również nazwa faktycznie zapisana, by płatnik mógł rozstrzygnąć | Dokładny wyświetlony ciąg znaków, znacznik czasu i późniejszy wybór płatnika |
+| **Częściowa zgodność** | Nazwy odpowiadają sobie blisko, lecz nie dokładnie: skrót, nazwa handlowa, przestawione elementy | Ostrzeżenie, a w projekcie schematu również nazwa faktycznie zapisana, by płatnik mógł rozstrzygnąć | Dokładny wyświetlony ciąg znaków, znacznik czasu i późniejszy wybór płatnika |
 | **Brak zgodności** | Nazwa nie odpowiada rachunkowi | Wyraźne ostrzeżenie przed autoryzacją | Treść ostrzeżenia i ewentualne jego zignorowanie |
 | **Weryfikacja niemożliwa** | Brak odpowiedzi w oknie czasowym albo strona odpowiadająca nie może obsłużyć zapytania | Neutralna informacja, że kontroli nie dało się dokończyć | Dlaczego się nie powiodła i że płatnik został o tym poinformowany |
 
-Czwarty wiersz to ten, który większość programów zaprojektowała zbyt pobieżnie. Przekroczenie limitu czasu nie jest błędem wewnętrznym do połknięcia. Jest wynikiem przewidzianym w schemacie, z wymaganym ujawnieniem, i będzie występować — podczas incydentów po stronie odpowiadającego PSP, przy degradacji RVM albo przy zwykłej zmienności sieci blisko pułapu.
+Czwarty wiersz to ten, który większość programów zaprojektowała zbyt pobieżnie. Przekroczenie limitu czasu nie jest błędem wewnętrznym do połknięcia. Jest wynikiem przewidzianym w schemacie, z wymaganym ujawnieniem, i będzie występować: podczas incydentów po stronie odpowiadającego PSP, przy degradacji RVM albo przy zwykłej zmienności sieci blisko pułapu.
 
-Interoperacyjność obsługują **Routing and/or Verification Mechanisms**. PSP może łączyć się z kontrahentami przez RVM, zamiast budować dwustronną osiągalność do każdej instytucji w SEPA, a RVM muszą przejść proces kwalifikacji EPC. To była właściwa decyzja architektoniczna — alternatywą jest siatka niemożliwa do zbudowania — ale wprowadza skoncentrowaną stronę trzecią na ścieżkę autoryzacji regulowanej usługi płatniczej. To należy do rejestru informacji wymaganego przez DORA i do analizy ryzyka koncentracji, a nie wyłącznie do teczki dostawcy.
+Interoperacyjność obsługują **Routing and/or Verification Mechanisms**. PSP może łączyć się z kontrahentami przez RVM, zamiast budować dwustronną osiągalność do każdej instytucji w SEPA, a RVM muszą przejść proces kwalifikacji EPC. To była właściwa decyzja architektoniczna, alternatywą jest siatka niemożliwa do zbudowania, ale wprowadza skoncentrowaną stronę trzecią na ścieżkę autoryzacji regulowanej usługi płatniczej. To należy do rejestru informacji wymaganego przez DORA i do analizy ryzyka koncentracji, a nie wyłącznie do teczki dostawcy.
 
 ## Częściowa zgodność to cały problem
 
@@ -149,23 +149,23 @@ To daje stały strumień częściowych zgodności przy całkowicie prawdziwych p
 
 Dwa zobowiązania projektowe istotnie zmieniają wynik.
 
-**Pokaż nazwę, nie sam werdykt.** Ostrzeżenie mówiące „dane nie zgadzają się dokładnie" nie daje płatnikowi niczego, na czym mógłby oprzeć rozumowanie. Projekt schematu przewiduje zwracanie nazwy zapisanej na rachunku przy częściowej zgodności właśnie po to, by płatnik rozpoznał, że „ACME Trading Ltd" i „Acme Trading Limited" to ten sam kontrahent, a „A. Trading Services" — już nie.
+**Pokaż nazwę, nie sam werdykt.** Ostrzeżenie mówiące „dane nie zgadzają się dokładnie" nie daje płatnikowi niczego, na czym mógłby oprzeć rozumowanie. Projekt schematu przewiduje zwracanie nazwy zapisanej na rachunku przy częściowej zgodności właśnie po to, by płatnik rozpoznał, że „ACME Trading Ltd" i „Acme Trading Limited" to ten sam kontrahent, a „A. Trading Services": już nie.
 
 **Uczyń zignorowanie ostrzeżenia świadomym i zarejestrowanym.** Decyzja płatnika po ostrzeżeniu jest najważniejszym artefaktem, jaki wytwarza ta interakcja. Rozstrzyga, kto poniesie stratę. Powinna być wyraźnym aktem, utrwalonym wraz z dokładnym wyświetlonym ciągiem znaków, a nie ubocznym skutkiem kliknięcia tego samego przycisku co zawsze.
 
-**Potem mierz to, co naprawdę ma znaczenie.** Nie liczbę podniesionych ostrzeżeń, lecz odsetek zignorowanych — a wśród nich to, ile trafiło później do reklamacji. Wysoki odsetek zignorowań przy prawdziwych płatnościach oznacza, że dopasowanie jest zbyt rygorystyczne. Wysoki odsetek reklamacji wśród zignorowań oznacza, że ostrzeżenie nie jest czytane.
+**Potem mierz to, co naprawdę ma znaczenie.** Nie liczbę podniesionych ostrzeżeń, lecz odsetek zignorowanych: a wśród nich to, ile trafiło później do reklamacji. Wysoki odsetek zignorowań przy prawdziwych płatnościach oznacza, że dopasowanie jest zbyt rygorystyczne. Wysoki odsetek reklamacji wśród zignorowań oznacza, że ostrzeżenie nie jest czytane.
 
 ## Pliki zbiorcze złamały model, a rezygnacja z usługi stała się mechanizmem kontrolnym
 
 Pojedyncze płatności detaliczne nigdy nie były trudnym przypadkiem. Były nim korporacyjne pliki płatnicze.
 
-Klient korporacyjny składa plik płatniczy — najczęściej `pain.001` — zawierający setki lub tysiące poleceń przelewu. Weryfikacja nie działa na plikach. Działa na odbiorcach płatności. Bank musi więc rozbić plik zbiorczy, wygenerować zapytanie dla każdej linii i zebrać odpowiedzi, każdą w tym samym limicie pięciu sekund, zanim plik zostanie zwolniony. Wyjaśnienia samego schematu dotyczące obsługi plików zbiorczych istnieją dlatego, że z tekstu rozporządzenia nie wynikało to oczywiście.
+Klient korporacyjny składa plik płatniczy: najczęściej `pain.001`: zawierający setki lub tysiące poleceń przelewu. Weryfikacja nie działa na plikach. Działa na odbiorcach płatności. Bank musi więc rozbić plik zbiorczy, wygenerować zapytanie dla każdej linii i zebrać odpowiedzi, każdą w tym samym limicie pięciu sekund, zanim plik zostanie zwolniony. Wyjaśnienia samego schematu dotyczące obsługi plików zbiorczych istnieją dlatego, że z tekstu rozporządzenia nie wynikało to oczywiście.
 
 Rozporządzenie przewidziało tę presję. Użytkownicy usług płatniczych niebędący konsumentami mogą zrezygnować z otrzymywania usługi weryfikacji przy składaniu wielu zleceń płatniczych w pakiecie i mogą do niej wrócić. Ten jeden przepis niesie dziś nieproporcjonalnie dużą część obciążenia operacyjnego i zasługuje na traktowanie jak mechanizm kontrolny, a nie udogodnienie.
 
 Dla zespołów bankowości korporacyjnej wynikają z tego dwie konsekwencje.
 
-Rezygnacja z usługi to **decyzja ryzyka podjęta raz i dziedziczona tysiące razy**. Skarbnik, który zrzeka się weryfikacji dla wysyłki zbiorczej, usunął mechanizm antyfraudowy z każdej płatności w każdym przyszłym pliku, dopóki decyzja nie zostanie ponownie rozpatrzona. Powinna mieć rytm przeglądu jak zmiana pełnomocnictwa, z imiennym właścicielem, terminem wygaśnięcia i okresowym potwierdzeniem — a nie być polem wyboru zaznaczonym przy onboardingu i nigdy więcej nieoglądanym.
+Rezygnacja z usługi to **decyzja ryzyka podjęta raz i dziedziczona tysiące razy**. Skarbnik, który zrzeka się weryfikacji dla wysyłki zbiorczej, usunął mechanizm antyfraudowy z każdej płatności w każdym przyszłym pliku, dopóki decyzja nie zostanie ponownie rozpatrzona. Powinna mieć rytm przeglądu jak zmiana pełnomocnictwa, z imiennym właścicielem, terminem wygaśnięcia i okresowym potwierdzeniem: a nie być polem wyboru zaznaczonym przy onboardingu i nigdy więcej nieoglądanym.
 
 **Lepsza odpowiedź leży wyżej w procesie.** Weryfikacja przy składaniu pliku to zły moment cyklu życia: beneficjenta dodano do systemu ERP lub treasury wiele tygodni wcześniej i to tam podmieniony numer rachunku robi szkodę. Uruchomienie weryfikacji przy zakładaniu beneficjenta i przy każdej późniejszej zmianie danych bankowych przenosi kontrolę na moment zmiany, całkowicie zdejmuje presję opóźnienia z przebiegu płatności i daje znacznie mniejszy wolumen sprawdzeń wobec decyzji o znacznie wyższej wartości. Banki oferujące klientom korporacyjnym weryfikację na poziomie beneficjenta jako usługę stałą rozwiązują rzeczywisty problem; banki weryfikujące wyłącznie przy składaniu pliku rozwiązują termin z rozporządzenia.
 
@@ -175,7 +175,7 @@ Schemat definiuje odpowiedzi. Nie definiuje skutków. W tej luce osiądzie spór
 
 Rozważ sekwencję, która jest już rutyną. Bank podnosi ostrzeżenie o częściowej zgodności. Płatnik idzie dalej. Pieniądze trafiają do oszusta. Bank wykonał swój obowiązek dokładnie i potrafi to udowodnić. Płatnik twierdzi, że ostrzeżenie było niejednoznaczne i że nie powiedziano mu, co konkretnie się nie zgadzało.
 
-Obie pozycje da się obronić i na tym polega problem. Rozporządzenie nakłada obowiązek świadczenia usługi i — gdy PSP jej nie zapewni — przewiduje konsekwencje za wynikłą stratę. Nie rozstrzyga przypadku, w którym usługa zadziałała, ostrzeżenie zostało pokazane, a człowiek podjął złą decyzję. Wdrożenia krajowe, rozstrzygnięcia rzeczników finansowych i — z czasem — orzecznictwo ułożą to nierówno w poszczególnych państwach członkowskich.
+Obie pozycje da się obronić i na tym polega problem. Rozporządzenie nakłada obowiązek świadczenia usługi i, gdy PSP jej nie zapewni, przewiduje konsekwencje za wynikłą stratę. Nie rozstrzyga przypadku, w którym usługa zadziałała, ostrzeżenie zostało pokazane, a człowiek podjął złą decyzję. Wdrożenia krajowe, rozstrzygnięcia rzeczników finansowych i, z czasem, orzecznictwo ułożą to nierówno w poszczególnych państwach członkowskich.
 
 Dla instytucji, które wolą ten wynik kształtować niż przyjmować, wynikają z tego trzy rzeczy.
 
@@ -183,7 +183,7 @@ Dla instytucji, które wolą ten wynik kształtować niż przyjmować, wynikają
 
 **Jakość ostrzeżenia jest drugą obroną.** Instytucja, której ostrzeżenia o częściowej zgodności są konkretne i czytelne, stoi istotnie mocniej niż ta, której ostrzeżenia są ogólnikowe. To samo zignorowanie ostrzeżenia, przed tym samym rozstrzygającym, czyta się inaczej w zależności od tego, co płatnikowi faktycznie pokazano.
 
-**Korporacyjna rezygnacja z usługi wymaga śladu dokumentacyjnego.** Gdy plik zbiorczy zostanie złożony ze zniesioną weryfikacją, a jedna z płatności w nim pójdzie źle, pytanie będzie brzmiało, czy klient rozumiał, z czego zrezygnował. Datowany, przypisany i ponownie potwierdzony zapis odpowiada na to pytanie. Pole wyboru z onboardingu — nie.
+**Korporacyjna rezygnacja z usługi wymaga śladu dokumentacyjnego.** Gdy plik zbiorczy zostanie złożony ze zniesioną weryfikacją, a jedna z płatności w nim pójdzie źle, pytanie będzie brzmiało, czy klient rozumiał, z czego zrezygnował. Datowany, przypisany i ponownie potwierdzony zapis odpowiada na to pytanie. Pole wyboru z onboardingu: nie.
 
 ## Podręcznik operacyjny
 
@@ -191,12 +191,12 @@ Dla instytucji już działających produkcyjnie praca to dziś konsolidacja, a n
 
 1. **Oprzyrząduj środek.** Raportuj odsetek częściowych zgodności, odsetek zignorowanych ostrzeżeń i odsetek zignorowań objętych reklamacją jako szereg miesięczny, w podziale na kanały i typy klientów. Te trzy liczby mówią, czy mechanizm kontrolny działa; wolumen sprawdzeń tego nie mówi.
 2. **Traktuj RVM jak krytyczną stronę trzecią.** Znajduje się na ścieżce autoryzacji. Wymaga planu wyjścia, analizy zastępowalności i włączenia do reagowania na incydenty na równi z każdym innym krytycznym dostawcą.
-3. **Zaprojektuj świadomie ścieżkę przekroczenia limitu czasu.** Zdecyduj i udokumentuj, czy wynik „weryfikacja niemożliwa" blokuje, ostrzega czy przepuszcza — osobno dla każdego kanału i przedziału kwotowego. Domyślne milczenie to decyzja podjęta przez zaniechanie.
+3. **Zaprojektuj świadomie ścieżkę przekroczenia limitu czasu.** Zdecyduj i udokumentuj, czy wynik „weryfikacja niemożliwa" blokuje, ostrzega czy przepuszcza: osobno dla każdego kanału i przedziału kwotowego. Domyślne milczenie to decyzja podjęta przez zaniechanie.
 4. **Przesuń weryfikację korporacyjną wyżej w procesie.** Zaoferuj weryfikację przy zakładaniu beneficjenta i przy zmianie danych bankowych jako usługę stałą. Zmniejsza opóźnienie przebiegu płatności, poprawia mechanizm kontrolny i jest realną propozycją handlową w rozporządzeniu, które poza tym zabrania pobierania opłat.
 5. **Potwierdzaj ponownie każdą zbiorczą rezygnację z usługi.** Nadaj jej termin wygaśnięcia. Wskaż właściciela. Zrób z odnowienia decyzję, a nie brak decyzji.
 6. **Przygotuj się na transzę spoza strefy euro.** Dostawcy spoza strefy euro wchodzą w zakres według późniejszego harmonogramu, sięgającego 2027 roku. Instytucje działające po obu stronach powinny budować jedną zdolność, nie dwie.
 
-Rozporządzenie odebrało wybór, czy weryfikować. Zostaje wyłącznie pytanie, jak dobrze — a różnica między wdrożeniem, które ogranicza oszustwa, a takim, które jedynie zadowala audytora, widać w trzech miejscach: na ekranie częściowej zgodności, w rejestrze zbiorczych rezygnacji z usługi i w śladzie dowodowym stojącym za zignorowaniem ostrzeżenia.
+Rozporządzenie odebrało wybór, czy weryfikować. Zostaje wyłącznie pytanie, jak dobrze: a różnica między wdrożeniem, które ogranicza oszustwa, a takim, które jedynie zadowala audytora, widać w trzech miejscach: na ekranie częściowej zgodności, w rejestrze zbiorczych rezygnacji z usługi i w śladzie dowodowym stojącym za zignorowaniem ostrzeżenia.
 
 ## Najczęściej zadawane pytania
 
@@ -204,7 +204,7 @@ Rozporządzenie odebrało wybór, czy weryfikować. Zostaje wyłącznie pytanie,
 Nie. Choć wymóg wprowadzono przez rozporządzenie o płatnościach natychmiastowych, obowiązek weryfikacji dotyczy objętych zakresem poleceń przelewu w ogóle, w tym zwykłych poleceń przelewu SEPA, a nie tylko SCT Inst. Programy zawężone wyłącznie do płatności natychmiastowych zaniżyły powierzchnię integracji.
 
 **Czy bank może pobierać opłatę za Verification of Payee?**  
-Nie od płatnika za usługę wymaganą przez Article 5c — rozporządzenie nakazuje świadczyć ją bezpłatnie. Usługi towarzyszące wykraczające poza ten obowiązek, takie jak weryfikacja beneficjentów przy zakładaniu lub przy zmianie danych bankowych dla klientów korporacyjnych, leżą poza tym ograniczeniem i to tam legalnie istnieje propozycja handlowa.
+Nie od płatnika za usługę wymaganą przez Article 5c: rozporządzenie nakazuje świadczyć ją bezpłatnie. Usługi towarzyszące wykraczające poza ten obowiązek, takie jak weryfikacja beneficjentów przy zakładaniu lub przy zmianie danych bankowych dla klientów korporacyjnych, leżą poza tym ograniczeniem i to tam legalnie istnieje propozycja handlowa.
 
 **Co się dzieje, gdy instytucja odpowiadająca nie odpowie na czas?**  
 Schemat wyznacza maksymalnie pięć sekund na uzyskanie odpowiedzi przez PSP zadający pytanie. Przekroczenie limitu daje wynik „weryfikacja niemożliwa", który jest zdefiniowanym rezultatem wymagającym poinformowania płatnika, a nie błędem wewnętrznym do stłumienia. Każda instytucja musi zdecydować, osobno dla każdego kanału, czy ten wynik blokuje, ostrzega czy przepuszcza.
@@ -221,6 +221,6 @@ Nie automatycznie i nie jednolicie. Rozporządzenie nakłada obowiązek świadcz
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Dostępne pod adresem: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Dostępne pod adresem: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Dostępne pod adresem: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Dostępne pod adresem: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Dostępne pod adresem: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Dostępne pod adresem: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Dostępne pod adresem: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

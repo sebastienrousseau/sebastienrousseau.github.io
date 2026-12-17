@@ -43,7 +43,7 @@ short_name: "sebastienrousseau"
 subtitle: "23-point structured-address checklist before the November 2026 SWIFT CBPR+ deadline."
 tags: "ISO 20022, pacs.008, structured address, CBPR+, deadline checklist"
 theme-color: "0, 67, 165"
-title: "ISO 20022 pacs.008 Structured-Address Migration Checklist — Free PDF"
+title: "ISO 20022 pacs.008 Structured-Address Migration Checklist: Free PDF"
 url: "https://sebastienrousseau.com/resources-pacs008-checklist"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
@@ -83,7 +83,7 @@ twitter_description: "Free PDF: 23-point structured-address migration checklist 
 twitter_image: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp"
 twitter_image_alt: "Cross-border payment message structured-address diagram"
 twitter_site: "@wwdseb"
-twitter_title: "pacs.008 Structured-Address Migration Checklist — Free PDF"
+twitter_title: "pacs.008 Structured-Address Migration Checklist: Free PDF"
 twitter_url: "https://sebastienrousseau.com/resources-pacs008-checklist"
 
 # Humans.txt
@@ -100,17 +100,17 @@ site_software: "Static Site Generator, Rust"
 
 ## What's in the PDF
 
-A **23-point migration checklist** for the **November 2026 pacs.008 structured-address deadline** — distilled from EPAA working-group output, SWIFT CBPR+ guidance and the 308-bank RedCompass survey.
+A **23-point migration checklist** for the **November 2026 pacs.008 structured-address deadline**: distilled from EPAA working-group output, SWIFT CBPR+ guidance and the 308-bank RedCompass survey.
 
 The checklist covers:
 
-- **Inventory** — auditing your outbound pacs.008 traffic for unstructured-address residue
-- **Mapping rules** — decomposing free-text addresses into ISO 20022 `PostalAddress` slots (TwnNm, PostCode, Ctry, BldgNb, StrtNm, Dept, SubDept)
-- **Generator updates** — patching your pacs.008 templating layer so every new message emits structured fields by default
-- **Receiver fallback** — keeping legacy unstructured handling alive for non-migrated counterparties
-- **End-to-end test harness** — scheme-specific test cases for SWIFT, SEPA, CHAPS, T2
-- **Cutover signalling** — coordinating with your scheme manager on the activation date
-- **KPI reporting** — bytes-on-the-wire of structured-vs-unstructured per FI, week over week
+- **Inventory**: auditing your outbound pacs.008 traffic for unstructured-address residue
+- **Mapping rules**: decomposing free-text addresses into ISO 20022 `PostalAddress` slots (TwnNm, PostCode, Ctry, BldgNb, StrtNm, Dept, SubDept)
+- **Generator updates**: patching your pacs.008 templating layer so every new message emits structured fields by default
+- **Receiver fallback**: keeping legacy unstructured handling alive for non-migrated counterparties
+- **End-to-end test harness**: scheme-specific test cases for SWIFT, SEPA, CHAPS, T2
+- **Cutover signalling**: coordinating with your scheme manager on the activation date
+- **KPI reporting**: bytes-on-the-wire of structured-vs-unstructured per FI, week over week
 
 Use it as a project tracker through cutover.
 
@@ -118,7 +118,7 @@ Use it as a project tracker through cutover.
 
 Two ways to grab it:
 
-1. **[Download the PDF directly →](/resources/pacs008-checklist.pdf)** — no email required.
+1. **[Download the PDF directly →](/resources/pacs008-checklist.pdf)**: no email required.
 2. Or drop your work email below and I'll send the link plus follow-up notes when the November 2026 cutover signal lands. No newsletter signup, no list rental, no follow-up sales sequence. One email, one link, you're done.
 
 <form class="ap-form ap-form-narrow" action="https://formspree.io/f/mjvqpwyo" method="POST">
@@ -136,6 +136,6 @@ Two ways to grab it:
 
 ## Why I wrote it
 
-I [wrote the pacs.008 deadline analysis](/2026-05-12-iso-20022-pacs008-structured-address-deadline/index.html) earlier this month. Several readers asked for a project-tracker version — something they could circulate to their migration squad. This is that.
+I [wrote the pacs.008 deadline analysis](/2026-05-12-iso-20022-pacs008-structured-address-deadline/index.html) earlier this month. Several readers asked for a project-tracker version: something they could circulate to their migration squad. This is that.
 
-If your bank is behind on the migration, [get in touch](/contact/) — I do selective ISO 20022 transformation consulting and can usually shorten a residual programme by 4-6 weeks with the right intervention point.
+If your bank is behind on the migration, [get in touch](/contact/): I do selective ISO 20022 transformation consulting and can usually shorten a residual programme by 4-6 weeks with the right intervention point.

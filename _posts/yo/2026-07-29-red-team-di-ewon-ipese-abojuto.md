@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Yíyàn ni, kì í ṣe ìṣàyẹ̀wò ara-ẹni.</strong> Àwọn aláṣẹ tó ní ẹ̀tọ́ ni ó ń dá àwọn ilé-iṣẹ́ tí ó gbọ́dọ̀ ṣe TLPT mọ̀, lórí ìjẹ́pàtàkì sí ètò náà, ìwọ̀n, àti ìhùwà ewu ICT. Àwọn ilé-iṣẹ́ kékeré (microenterprises) kò sí nínú rẹ̀. Ìwọ kò forúkọ sílẹ̀ fúnra rẹ, o kò sì lè fà á sẹ́yìn ní ìdákẹ́jẹ́ẹ́.</li>
   <li><strong>Ọjà olùpèsè ni ìdíwọ́ náà.</strong> Article 27 gbé àwọn ìbéèrè accreditation tàbí òfin ìwà tí ó péye kalẹ̀, ìròyìn ìdánilójú òmìnira, àti professional indemnity insurance tí ó bo ìwà búburú àti àìbìkítà. Àdàgún kékeré ni ìyẹn, gbogbo ilé-iṣẹ́ tí a yàn ní Ìṣọ̀kan Yúróòpù sì wà lórí aago ọdún mẹ́ta kan náà.</li>
-  <li><strong>Red team inú ilé kò lè ru ètò náà.</strong> A gbà wọ́n láàyè fún méjì nínú gbogbo ìdánwò mẹ́ta, lábẹ́ ìfọwọ́sí aláṣẹ àti ìdarí ìforígbárí ìfẹ́-ọkàn — threat intelligence sì gbọ́dọ̀ wá láti òde ilé-iṣẹ́ náà bákan náà.</li>
+  <li><strong>Red team inú ilé kò lè ru ètò náà.</strong> A gbà wọ́n láàyè fún méjì nínú gbogbo ìdánwò mẹ́ta, lábẹ́ ìfọwọ́sí aláṣẹ àti ìdarí ìforígbárí ìfẹ́-ọkàn: threat intelligence sì gbọ́dọ̀ wá láti òde ilé-iṣẹ́ náà bákan náà.</li>
   <li><strong>Àwọn iṣẹ́ pàtàkì tí o kó lé ẹlòmíràn lọ́wọ́ wà nínú scope.</strong> Níbi tí iṣẹ́ pàtàkì tàbí kókó bá gbára lé olùpèsè ẹnìkẹta ICT, a lè fa olùpèsè yẹn wọ inú ìdánwò náà. Àdéhùn náà gbọ́dọ̀ gbà á láàyè kí ìjíròrò scope tó bẹ̀rẹ̀, kì í ṣe lẹ́yìn rẹ̀.</li>
 </ul>
 <p class="post-lead-related"><strong>Ìkàwé tí ó bá a mu:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Àtọ́ka Ìfaradà Báńkì ní 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, Òfin AI ti EU, àti Ọba-Aláṣẹ Àkójọ Data</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Àkópọ̀ fún Àwọn Aláṣẹ**
 >
 > - **A ti sọ ìlànà náà ní kíkún, kì í ṣe àfọwọ́kọ mọ́.** Commission Delegated Regulation (EU) 2025/1190, tí a tẹ̀ jáde nínú Ìwé Ìròyìn Ìjọba ní 18 Òkúdù 2025, fi kún Article 26 ti DORA pẹ̀lú àwọn ìlànà ìmọ̀-ẹ̀rọ ìṣàkóso tí ó bo scope, ọ̀nà ìṣe, àbájáde, lílo àwọn tester inú ilé, àti ìfọwọ́sowọ́pọ̀ àwọn aláṣẹ pẹ̀lú ìdámọ̀ ara-wọn ní àwọn Orílẹ̀-èdè Ọmọ Ẹgbẹ́.
-> - **TIBER-EU ni ìpìlẹ̀ rẹ̀.** A kọ́ ìlànà náà lórí ìlànà Yúróòpù fún threat intelligence-based ethical red-teaming, nítorí náà àwọn ilé-iṣẹ́ tí ó ní ìrírí TIBER kò bẹ̀rẹ̀ láti òfo — ṣùgbọ́n kíkópa nínú TIBER jẹ́ ti ìfẹ́ ọkàn, èyí kọ́.
+> - **TIBER-EU ni ìpìlẹ̀ rẹ̀.** A kọ́ ìlànà náà lórí ìlànà Yúróòpù fún threat intelligence-based ethical red-teaming, nítorí náà àwọn ilé-iṣẹ́ tí ó ní ìrírí TIBER kò bẹ̀rẹ̀ láti òfo: ṣùgbọ́n kíkópa nínú TIBER jẹ́ ti ìfẹ́ ọkàn, èyí kọ́.
 > - **Ọdún mẹ́ta ni ilẹ̀ rẹ̀, kì í ṣe ètò náà.** Àwọn ilé-iṣẹ́ tí a yàn ń dánwò ó kéré tán ní gbogbo ọdún mẹ́ta káàkiri àwọn iṣẹ́ pàtàkì, aláṣẹ tó ní ẹ̀tọ́ sì lè gbé ìwọ̀n yẹn sókè tàbí sọ̀ ọ́ kalẹ̀ lórí ìhùwà ewu ilé-iṣẹ́ náà.
-> - **Ìdánwò jẹ́ ìdajì iṣẹ́ náà nìkan.** TLPT ń mú ẹ̀rí fún aláṣẹ jáde. Àwọn ohun-èlò náà — ìdí scope, threat intelligence, ìtàn ìkọlù, remediation àti ìdánwò-tún — ni àbájáde tí ó ṣe pàtàkì, a sì gbọ́dọ̀ kọ́ wọn nígbà eré náà dípò kí a kó wọn jọ lẹ́yìn ìgbà.
+> - **Ìdánwò jẹ́ ìdajì iṣẹ́ náà nìkan.** TLPT ń mú ẹ̀rí fún aláṣẹ jáde. Àwọn ohun-èlò náà (ìdí scope, threat intelligence, ìtàn ìkọlù, remediation àti ìdánwò-tún) ni àbájáde tí ó ṣe pàtàkì, a sì gbọ́dọ̀ kọ́ wọn nígbà eré náà dípò kí a kó wọn jọ lẹ́yìn ìgbà.
 
 ## Ohun Tí Ó Yípadà Ní Ti Gidi Nígbà Tí Ìdánwò Bá Di TLPT
 
@@ -158,9 +158,9 @@ Ka àwọn ìlà mẹ́rin yẹn papọ̀, ìrísí ọjà náà yóò sì hàn 
 
 Àwọn báńkì tí ó ní agbára ìkọlù tí ó dàgbà máa ń béèrè lọ́nà tí ó tọ́ bóyá ẹgbẹ́ inú ilé lè gba èyí sínú. Ní apákan.
 
-A gba àwọn tester inú ilé láàyè, lábẹ́ ìfọwọ́sí aláṣẹ, ìpèsè ohun-èlò tí ó tó, àti ìdarí ìforígbárí ìfẹ́-ọkàn — ṣùgbọ́n pẹ̀lú ààlà líle méjì. A gbọ́dọ̀ fi àdéhùn gba àwọn tester òde ní gbogbo ìdánwò mẹ́ta, nítorí náà ẹgbẹ́ inú ilé lè bo méjì nínú mẹ́ta ní pàtàkì jù. Olùpèsè threat intelligence sì gbọ́dọ̀ wà lóde ilé-iṣẹ́ náà **nínú gbogbo ìdánwò**, pẹ̀lú àwọn tí ẹgbẹ́ inú ilé ṣe.
+A gba àwọn tester inú ilé láàyè, lábẹ́ ìfọwọ́sí aláṣẹ, ìpèsè ohun-èlò tí ó tó, àti ìdarí ìforígbárí ìfẹ́-ọkàn: ṣùgbọ́n pẹ̀lú ààlà líle méjì. A gbọ́dọ̀ fi àdéhùn gba àwọn tester òde ní gbogbo ìdánwò mẹ́ta, nítorí náà ẹgbẹ́ inú ilé lè bo méjì nínú mẹ́ta ní pàtàkì jù. Olùpèsè threat intelligence sì gbọ́dọ̀ wà lóde ilé-iṣẹ́ náà **nínú gbogbo ìdánwò**, pẹ̀lú àwọn tí ẹgbẹ́ inú ilé ṣe.
 
-Òfin kejì yẹn ni ó fani lọ́kàn mọ́ra jù, nítorí kì í ṣe nípa agbára ní ti gidi. Ẹ̀ka intelligence inú ilé mọ àwọn ìparí tí kò ní rọrùn. Bíbéèrè pé kí intelligence náà wá láti òde jẹ́ ààbò ìhun lòdì sí red team tí ó ń dán ohun tí ètò-àjọ náà ti tẹ́wọ́ gbà tẹ́lẹ̀ wò ní ìdákẹ́jẹ́ẹ́ — ọ̀nà ìkùnà tí ó ń sọ eré kan di ohun ìtùnú dípò ohun ìkọ́ni.
+Òfin kejì yẹn ni ó fani lọ́kàn mọ́ra jù, nítorí kì í ṣe nípa agbára ní ti gidi. Ẹ̀ka intelligence inú ilé mọ àwọn ìparí tí kò ní rọrùn. Bíbéèrè pé kí intelligence náà wá láti òde jẹ́ ààbò ìhun lòdì sí red team tí ó ń dán ohun tí ètò-àjọ náà ti tẹ́wọ́ gbà tẹ́lẹ̀ wò ní ìdákẹ́jẹ́ẹ́: ọ̀nà ìkùnà tí ó ń sọ eré kan di ohun ìtùnú dípò ohun ìkọ́ni.
 
 Àbájáde ètò tí ó wúlò: kọ́ agbára inú ilé fún àwọn ìgbà tí ó lè bò, ṣùgbọ́n mú intelligence òde gẹ́gẹ́ bí ìnáwó tí ó dúró ṣinṣin dípò ọ̀kan tí ó ń wá lẹ́ẹ̀kọ̀ọ̀kan.
 
@@ -172,7 +172,7 @@ Fún báńkì gbogbogbò, ìyẹn kì í ṣe àkọsílẹ̀ ẹsẹ̀ ìwé. �
 
 1. **Ṣé àdéhùn náà gbà á láàyè?** Àwọn gbólóhùn ẹ̀tọ́-láti-dánwò tí a kọ fún ìṣàyẹ̀wò àbáláyé kì í sábà gbé red team tí ó dá lórí intelligence tí ó ń ṣiṣẹ́ lòdì sí production láìsí kíkìlọ̀ fún àwọn òṣìṣẹ́ ìṣiṣẹ́ olùpèsè náà yẹ̀wò.
 2. **Ta ni ó ru ewu bí ìdánwò náà bá fa ìṣẹ̀lẹ̀?** Láàrin báńkì, tester àti olùpèsè, a gbọ́dọ̀ yanjú èyí ní ìkọ̀wé kí scope tó bẹ̀rẹ̀, kì í ṣe kí a jíròrò rẹ̀ lábẹ́ ìdààmú àkókò lẹ́yìn tí a bá ti fi fèrèsé ìdánwò sílẹ̀.
-3. **Ṣé olùpèsè náà lè ṣiṣẹ́ fún gbogbo ènìyàn lẹ́ẹ̀kan náà?** Olùpèsè tí ó pọ̀ ní ọwọ́ díẹ̀ tí ó ń ṣiṣẹ́ fún ọ̀pọ̀ ilé-iṣẹ́ tí a yàn ń dojú kọ ìbéèrè ìṣọ̀kan kan náà tí ọjà tester ń dojú kọ — kò sì ní ojúṣe kankan láti fi ọ́ ṣáájú.
+3. **Ṣé olùpèsè náà lè ṣiṣẹ́ fún gbogbo ènìyàn lẹ́ẹ̀kan náà?** Olùpèsè tí ó pọ̀ ní ọwọ́ díẹ̀ tí ó ń ṣiṣẹ́ fún ọ̀pọ̀ ilé-iṣẹ́ tí a yàn ń dojú kọ ìbéèrè ìṣọ̀kan kan náà tí ọjà tester ń dojú kọ: kò sì ní ojúṣe kankan láti fi ọ́ ṣáájú.
 
 Iṣẹ́ gbólóhùn àdéhùn ní àkókò ìdúró tí ó gùn ju ìdánwò náà lọ. Ó yẹ kí ó wà nínú àwòṣe ìsọdọ̀tun báyìí, fún ìdí kan náà àti lórí ọgbọ́n kan náà bí ẹ̀tọ́ ìwọlé aláṣẹ èyíkéyìí mìíràn.
 
@@ -191,7 +191,7 @@ Red team tí ó ṣàṣeyọrí ní ìdákẹ́jẹ́ẹ́ kọ́ ilé-iṣẹ�
 ## Ìwé Iṣẹ́ Ìṣàkóso
 
 1. **Pinnu bóyá o retí yíyàn, kí o sì ṣètò bí ẹni pé o wà nínú rẹ̀.** Àkókò ìdúró ìrà gùn tó bẹ́ẹ̀ tí dídúró de ìwífún òṣìṣẹ́ jẹ́ àṣàyàn tí ó gbówó lórí.
-2. **Fi ìrà tester sínú ètò ọdún mẹ́ta tí ó ń wo iwájú, kì í ṣe ètò iṣẹ́ àkànṣe.** Yẹ àwùjọ olùpèsè wò lòdì sí àwọn ipò Article 27 — accreditation tàbí ìtẹ̀lé òfin ìwà, ìròyìn ìdánilójú, professional indemnity insurance — kí a tó nílò fèrèsé àkókò.
+2. **Fi ìrà tester sínú ètò ọdún mẹ́ta tí ó ń wo iwájú, kì í ṣe ètò iṣẹ́ àkànṣe.** Yẹ àwùjọ olùpèsè wò lòdì sí àwọn ipò Article 27 (accreditation tàbí ìtẹ̀lé òfin ìwà, ìròyìn ìdánilójú, professional indemnity insurance) kí a tó nílò fèrèsé àkókò.
 3. **Fi àdéhùn gba threat intelligence òde gẹ́gẹ́ bí ètò tí ó dúró ṣinṣin.** A ń béèrè rẹ̀ ní ìgbà kọ̀ọ̀kan láìka ẹni tí ó ṣe ìdánwò náà sí, nítorí náà kì í ṣe ìnáwó tí ó ń yípadà.
 4. **Tún àwọn gbólóhùn ẹnìkẹta ṣe ní ìdámẹ́rin ọdún yìí.** Ẹ̀tọ́ láti dánwò, ojúṣe kíkópa, ìpín ewu ìṣẹ̀lẹ̀. Èyí ní àkókò ìdúró tí ó gùn jù nínú gbogbo ohun tí ó wà níhìn-ín, kì í sì í ṣe iṣẹ́ ìmọ̀-ẹ̀rọ.
 5. **Gbé ìpele detection telemetry sókè kí eré àkọ́kọ́ tó dé.** Àkójọ ẹ̀rí náà dára tó ohun tí a kọ sílẹ̀ nígbà tí red team ń ṣiṣẹ́ nìkan.
@@ -202,7 +202,7 @@ Red team tí ó ṣàṣeyọrí ní ìdákẹ́jẹ́ẹ́ kọ́ ilé-iṣẹ�
 ## Àwọn Ìbéèrè Tí A Sábà Béèrè
 
 **Ṣé gbogbo ilé-iṣẹ́ tí DORA ń ṣàkóso ni ó gbọ́dọ̀ ṣe TLPT?**  
-Bẹ́ẹ̀ kọ́. Àwọn aláṣẹ tó ní ẹ̀tọ́ ni ó ń dá àwọn ilé-iṣẹ́ tí ó gbọ́dọ̀ ṣe é mọ̀, lórí ìjẹ́pàtàkì sí ètò náà, ìwọ̀n àti ìhùwà ewu ICT, a sì yọ àwọn ilé-iṣẹ́ kékeré (microenterprises) kúrò. Àwọn ilé-iṣẹ́ tí a kò yàn ṣì wà lábẹ́ àwọn ìbéèrè ìdánwò ìfaradà iṣẹ́ díjítà gbogbogbò ti DORA — ìrètí náà kò pòórá, ìlànà òṣìṣẹ́ náà nìkan ni ó ṣe bẹ́ẹ̀.
+Bẹ́ẹ̀ kọ́. Àwọn aláṣẹ tó ní ẹ̀tọ́ ni ó ń dá àwọn ilé-iṣẹ́ tí ó gbọ́dọ̀ ṣe é mọ̀, lórí ìjẹ́pàtàkì sí ètò náà, ìwọ̀n àti ìhùwà ewu ICT, a sì yọ àwọn ilé-iṣẹ́ kékeré (microenterprises) kúrò. Àwọn ilé-iṣẹ́ tí a kò yàn ṣì wà lábẹ́ àwọn ìbéèrè ìdánwò ìfaradà iṣẹ́ díjítà gbogbogbò ti DORA: ìrètí náà kò pòórá, ìlànà òṣìṣẹ́ náà nìkan ni ó ṣe bẹ́ẹ̀.
 
 **Ìgbà mélòó ni ilé-iṣẹ́ tí a yàn gbọ́dọ̀ dánwò?**  
 Ó kéré tán ní gbogbo ọdún mẹ́ta, tí ó bo àwọn iṣẹ́ pàtàkì tàbí kókó. Aláṣẹ tó ní ẹ̀tọ́ lè béèrè ìwọ̀n tí ó ga tàbí tí ó kéré sí i gẹ́gẹ́ bí ìhùwà ewu ilé-iṣẹ́ náà àti ipò iṣẹ́ rẹ̀ ti rí.
@@ -211,7 +211,7 @@ Bẹ́ẹ̀ kọ́. Àwọn aláṣẹ tó ní ẹ̀tọ́ ni ó ń dá àwọn 
 Fún méjì nínú gbogbo ìdánwò mẹ́ta, lábẹ́ ìfọwọ́sí aláṣẹ, ìpèsè ohun-èlò tí ó tó àti ìdarí ìforígbárí ìfẹ́-ọkàn; a gbọ́dọ̀ fi àdéhùn gba àwọn tester òde ní gbogbo ìdánwò kẹta. Lọ́tọ̀ọ̀tọ̀, àti ní ìgbà kọ̀ọ̀kan, olùpèsè threat intelligence gbọ́dọ̀ wà lóde ilé-iṣẹ́ náà.
 
 **Ṣé àwọn olùpèsè tí a kó iṣẹ́ lé lọ́wọ́ gbọ́dọ̀ kópa?**  
-A lè béèrè rẹ̀ lọ́wọ́ wọn. Níbi tí iṣẹ́ pàtàkì tàbí kókó bá gbára lé olùpèsè ẹnìkẹta ICT, àwọn ètò olùpèsè yẹn lè bọ́ sínú scope ìdánwò náà, a sì lè béèrè pé kí olùpèsè náà kópa — ìdí nìyí tí a fi gbọ́dọ̀ yanjú ẹ̀tọ́ láti dánwò àti ìpín ewu ìṣẹ̀lẹ̀ nínú àdéhùn ṣáájú.
+A lè béèrè rẹ̀ lọ́wọ́ wọn. Níbi tí iṣẹ́ pàtàkì tàbí kókó bá gbára lé olùpèsè ẹnìkẹta ICT, àwọn ètò olùpèsè yẹn lè bọ́ sínú scope ìdánwò náà, a sì lè béèrè pé kí olùpèsè náà kópa: ìdí nìyí tí a fi gbọ́dọ̀ yanjú ẹ̀tọ́ láti dánwò àti ìpín ewu ìṣẹ̀lẹ̀ nínú àdéhùn ṣáájú.
 
 **A ti ń ṣe eré TIBER-EU tẹ́lẹ̀. Ṣé a bá òfin mu?**  
 O wà ní ipò tí ó dára, nítorí a kọ́ ìlànà náà lórí ìlànà kan náà, ṣùgbọ́n àwọn méjèèjì kò dọ́gba. Kíkópa nínú TIBER jẹ́ ti ìfẹ́ ọkàn; a ń bójú tó ojúṣe DORA, ó ru àkókò tí òfin gbé kalẹ̀, ó sì wá pẹ̀lú àwọn ipò tester pàtó àti àwọn ètò ìdámọ̀ ní ìlà-ààlà tí àwọn ìlànà ìmọ̀-ẹ̀rọ ìṣàkóso gbé kalẹ̀.

@@ -18,7 +18,7 @@ def test_a_clean_url_passes():
 
 
 def test_devanagari_in_a_url_fails():
-    """andrea-de-santis became andrea-का-santis — a broken image."""
+    """andrea-de-santis became andrea-का-santis: a broken image."""
     out = gate.offences("https://cloudcdn.pro/stocks/images/andrea-का-santis-x.webp")
     assert len(out) == 1
     assert "non-ASCII" in out[0]
@@ -71,8 +71,8 @@ def test_the_en_form_on_those_hosts_passes():
 
 
 def test_the_rule_is_host_scoped():
-    """A blanket /in/ rule proposed rewriting every LinkedIn profile link —
-    1798 correct URLs — so it only applies to the hosts known to be hit."""
+    """A blanket /in/ rule proposed rewriting every LinkedIn profile link:
+    1798 correct URLs, so it only applies to the hosts known to be hit."""
     assert gate.offences("https://www.linkedin.com/in/sebastienrousseau/") == []
     assert gate.offences("https://example.test/in/anything") == []
 

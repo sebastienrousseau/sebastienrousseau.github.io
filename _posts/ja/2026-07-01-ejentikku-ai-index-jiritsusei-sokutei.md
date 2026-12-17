@@ -166,10 +166,10 @@ Deloitteの2026年テックトレンドは、エージェンティックAIを本
 
 | 成熟度レベル | 具体的な状態 | インデックススコア |
 |---|---|---|
-| **レベル1 — 未分類** | 正式な分類体系なし、エージェントは「アシスタント」または「コパイロット」と非公式に説明される、レベルの文書化なし | 0–24 |
-| **レベル2 — 分類済み・未検証** | レベルのラベルは付与済み、ラッパーが宣言されたレベルを強制することの正式な検証なし、レベル5ワークフローが検知されずに存在し得る | 25–49 |
-| **レベル3 — 分類済み・統制済み** | すべての本番ワークフローがレベル0～4でタグ付け、レベル5は契約上禁止、四半期ごとのレベル監査成果物がMRMレビュー用に利用可能 | 50–74 |
-| **レベル4 — 分類済み・統制済み・エビデンス対応済み** | 完全なレベル登録簿、継続的なドリフト監視、いかなるレベルの再分類も新たなMRM検証を発動、監査人が要求に応じて任意のワークフローのレベル割り当てを再構成可能 | 75–100 |
+| **レベル1：未分類** | 正式な分類体系なし、エージェントは「アシスタント」または「コパイロット」と非公式に説明される、レベルの文書化なし | 0–24 |
+| **レベル2：分類済み・未検証** | レベルのラベルは付与済み、ラッパーが宣言されたレベルを強制することの正式な検証なし、レベル5ワークフローが検知されずに存在し得る | 25–49 |
+| **レベル3：分類済み・統制済み** | すべての本番ワークフローがレベル0～4でタグ付け、レベル5は契約上禁止、四半期ごとのレベル監査成果物がMRMレビュー用に利用可能 | 50–74 |
+| **レベル4：分類済み・統制済み・エビデンス対応済み** | 完全なレベル登録簿、継続的なドリフト監視、いかなるレベルの再分類も新たなMRM検証を発動、監査人が要求に応じて任意のワークフローのレベル割り当てを再構成可能 | 75–100 |
 
 ### 次元2：ガバナンス・アーキテクチャ
 
@@ -193,10 +193,10 @@ AMI層は人間の監督の代替ではありません。それは人間の監�
 
 | 成熟度レベル | 具体的な状態 | インデックススコア |
 |---|---|---|
-| **レベル1 — その場しのぎ** | 一部の要素は存在するが文書化されていない、正式なコントロールプレーンのオーナーなし、キルスイッチの検証記録なし | 0–24 |
-| **レベル2 — 文書化済み** | 5要素すべてが文書化済み、実装上のギャップが存在、キルスイッチは存在するが未検証、WORMログが不完全 | 25–49 |
-| **レベル3 — 稼働中** | 5要素すべてが本番で稼働、キルスイッチは四半期ごとに検証、レベル3以上のワークフローについてWORMログが完備、`OPA` ポリシーはバージョン管理済み | 50–74 |
-| **レベル4 — エビデンス対応済み** | コントロールプレーンが継続的に暗号署名済みエビデンスを生成、エージェント単位のアイデンティティがEU AI法第12条（Article 12）を満たす、キルスイッチの検証結果が監査成果物、ドリフト検知が自動化 | 75–100 |
+| **レベル1：その場しのぎ** | 一部の要素は存在するが文書化されていない、正式なコントロールプレーンのオーナーなし、キルスイッチの検証記録なし | 0–24 |
+| **レベル2：文書化済み** | 5要素すべてが文書化済み、実装上のギャップが存在、キルスイッチは存在するが未検証、WORMログが不完全 | 25–49 |
+| **レベル3：稼働中** | 5要素すべてが本番で稼働、キルスイッチは四半期ごとに検証、レベル3以上のワークフローについてWORMログが完備、`OPA` ポリシーはバージョン管理済み | 50–74 |
+| **レベル4：エビデンス対応済み** | コントロールプレーンが継続的に暗号署名済みエビデンスを生成、エージェント単位のアイデンティティがEU AI法第12条（Article 12）を満たす、キルスイッチの検証結果が監査成果物、ドリフト検知が自動化 | 75–100 |
 
 ### 次元3：規制エビデンスの完全性
 
@@ -214,10 +214,10 @@ AMI層は人間の監督の代替ではありません。それは人間の監�
 
 | 成熟度レベル | 具体的な状態 | インデックススコア |
 |---|---|---|
-| **レベル1 — 遵守の認識** | 規制上の義務は特定済み、ワークフローレベルのエビデンスは未作成、`SR 11-7` モデルカードが欠落または不完全 | 0–24 |
-| **レベル2 — 時点検証** | デプロイ前検証は完了、デプロイ日時点のエビデンスは存在、継続的監視なし、ワークフローごとのエビデンス更新頻度なし | 25–49 |
-| **レベル3 — 継続的エビデンス** | ワークフローごとにモデルカードを維持、継続的評価スイートを毎週再実行、EU AI法第12条（Article 12）のエージェント単位ログが稼働、FSB健全な実務指針のカテゴリーを内部統制に対応付け済み | 50–74 |
-| **レベル4 — 検査官対応済み** | ワークフローごとの完全な規制エビデンスパッケージを要求に応じて取得可能、三線防御の検証記録が最新、銀行固有の評価スイートがベンダーのリリースサイクルより速くモデル更新による退行を検知、MAS MGFの4次元対応付けが完了 | 75–100 |
+| **レベル1：遵守の認識** | 規制上の義務は特定済み、ワークフローレベルのエビデンスは未作成、`SR 11-7` モデルカードが欠落または不完全 | 0–24 |
+| **レベル2：時点検証** | デプロイ前検証は完了、デプロイ日時点のエビデンスは存在、継続的監視なし、ワークフローごとのエビデンス更新頻度なし | 25–49 |
+| **レベル3：継続的エビデンス** | ワークフローごとにモデルカードを維持、継続的評価スイートを毎週再実行、EU AI法第12条（Article 12）のエージェント単位ログが稼働、FSB健全な実務指針のカテゴリーを内部統制に対応付け済み | 50–74 |
+| **レベル4：検査官対応済み** | ワークフローごとの完全な規制エビデンスパッケージを要求に応じて取得可能、三線防御の検証記録が最新、銀行固有の評価スイートがベンダーのリリースサイクルより速くモデル更新による退行を検知、MAS MGFの4次元対応付けが完了 | 75–100 |
 
 ### 次元4：経済的説明責任
 
@@ -239,10 +239,10 @@ CFOとの対話を生き延びる4つのユニットエコノミクス指標は�
 
 | 成熟度レベル | 具体的な状態 | インデックススコア |
 |---|---|---|
-| **レベル1 — 予算レベルの報告** | AI支出は追跡、ワークフローレベルのユニットエコノミクスなし、生産性主張は運用ベースラインに照らして検証されていない | 0–24 |
-| **レベル2 — 集計指標** | プログラムレベルの生産性・コスト指標は利用可能、取り消し率はワークフロー単位で追跡されていない、CFO報告は回避された人員数に依存 | 25–49 |
-| **レベル3 — ワークフローレベルの追跡** | 完遂された意思決定あたりのコストをワークフロー単位で追跡、取り消し率を監視、回避された手作業対応件数をコントロールプレーンのオーバーヘッドを差し引いて算出 | 50–74 |
-| **レベル4 — 完全な経済的説明責任** | 4つのユニットエコノミクス指標すべてをワークフロー単位で追跡、2%を超える取り消し率は自動的なワークフローレビューを発動、監査証跡の完全性は四半期ごとに取締役会へ報告されるダッシュボード指標 | 75–100 |
+| **レベル1：予算レベルの報告** | AI支出は追跡、ワークフローレベルのユニットエコノミクスなし、生産性主張は運用ベースラインに照らして検証されていない | 0–24 |
+| **レベル2：集計指標** | プログラムレベルの生産性・コスト指標は利用可能、取り消し率はワークフロー単位で追跡されていない、CFO報告は回避された人員数に依存 | 25–49 |
+| **レベル3：ワークフローレベルの追跡** | 完遂された意思決定あたりのコストをワークフロー単位で追跡、取り消し率を監視、回避された手作業対応件数をコントロールプレーンのオーバーヘッドを差し引いて算出 | 50–74 |
+| **レベル4：完全な経済的説明責任** | 4つのユニットエコノミクス指標すべてをワークフロー単位で追跡、2%を超える取り消し率は自動的なワークフローレビューを発動、監査証跡の完全性は四半期ごとに取締役会へ報告されるダッシュボード指標 | 75–100 |
 
 ### 次元5：組織的準備態勢
 
@@ -258,10 +258,10 @@ FSB健全な実務指針1は、取締役会の説明責任を直接扱ってい�
 
 | 成熟度レベル | 具体的な状態 | インデックススコア |
 |---|---|---|
-| **レベル1 — 認識** | 取締役会はAIプログラムを認識、エージェント固有のガバナンスなし、最高AI責任者の役職が不在、部門横断的ガバナンス委員会が未設置 | 0–24 |
-| **レベル2 — 体制形成中** | 専任のAIガバナンス機能を設置、説明責任構造を定義、AIのリスク選好度表明を起草中、従業員のAIリテラシー・プログラムが初期段階 | 25–49 |
-| **レベル3 — 稼働中のガバナンス** | 取締役会がワークフローごとの指標を伴う四半期エージェンティックAIダッシュボードを受領、部門横断的なモデルリスク委員会がエージェントを網羅、従業員の準備態勢をベンチマークに照らして追跡、MRMの検証体制が四半期あたり20体以上のエージェントを検証できる規模に拡大 | 50–74 |
-| **レベル4 — 競争優位としてのガバナンス** | 取締役会のエビデンスパッケージがFSB健全な実務指針1～4およびDORA第5条（Article 5）の個人責任要件を満たす、MRM体制が四半期あたり50体以上のエージェントを検証、継続的なガバナンス改善の文化を年次報告書に記載、金融機関がFSB意見公募に回答 | 75–100 |
+| **レベル1：認識** | 取締役会はAIプログラムを認識、エージェント固有のガバナンスなし、最高AI責任者の役職が不在、部門横断的ガバナンス委員会が未設置 | 0–24 |
+| **レベル2：体制形成中** | 専任のAIガバナンス機能を設置、説明責任構造を定義、AIのリスク選好度表明を起草中、従業員のAIリテラシー・プログラムが初期段階 | 25–49 |
+| **レベル3：稼働中のガバナンス** | 取締役会がワークフローごとの指標を伴う四半期エージェンティックAIダッシュボードを受領、部門横断的なモデルリスク委員会がエージェントを網羅、従業員の準備態勢をベンチマークに照らして追跡、MRMの検証体制が四半期あたり20体以上のエージェントを検証できる規模に拡大 | 50–74 |
+| **レベル4：競争優位としてのガバナンス** | 取締役会のエビデンスパッケージがFSB健全な実務指針1～4およびDORA第5条（Article 5）の個人責任要件を満たす、MRM体制が四半期あたり50体以上のエージェントを検証、継続的なガバナンス改善の文化を年次報告書に記載、金融機関がFSB意見公募に回答 | 75–100 |
 
 ### 次元6：グローバル規制整合性
 
@@ -281,10 +281,10 @@ FSB健全な実務指針1は、取締役会の説明責任を直接扱ってい�
 
 | 成熟度レベル | 具体的な状態 | インデックススコア |
 |---|---|---|
-| **レベル1 — 法域別の棚卸し** | 法域ごとに適用フレームワークを特定、ワークフローレベルの対応付けなし、AI以前のフレームワークへの「類推による遵守」 | 0–24 |
-| **レベル2 — フレームワークの対応付け** | 各本番エージェンティックワークフローを適用フレームワークに対応付け、ギャップを特定、是正計画を起草 | 25–49 |
-| **レベル3 — エビデンスに基づく遵守** | 適用フレームワークに照らしたワークフローごとのエビデンスパッケージを作成、EU AI法第12条（Article 12）のエージェント単位ログが完備、FSB健全な実務指針5～10を内部統制に対応付け、シンガポールMGFの4次元対応付けが完了 | 50–74 |
-| **レベル4 — 能動的な規制関与** | 金融機関がFSB、IOSCO、各国規制当局の意見公募に参加、規制インテリジェンスをエージェント導入ライフサイクルに統合、監督エビデンスを事後的に組み立てるのではなく運用パイプラインが自動生成 | 75–100 |
+| **レベル1：法域別の棚卸し** | 法域ごとに適用フレームワークを特定、ワークフローレベルの対応付けなし、AI以前のフレームワークへの「類推による遵守」 | 0–24 |
+| **レベル2：フレームワークの対応付け** | 各本番エージェンティックワークフローを適用フレームワークに対応付け、ギャップを特定、是正計画を起草 | 25–49 |
+| **レベル3：エビデンスに基づく遵守** | 適用フレームワークに照らしたワークフローごとのエビデンスパッケージを作成、EU AI法第12条（Article 12）のエージェント単位ログが完備、FSB健全な実務指針5～10を内部統制に対応付け、シンガポールMGFの4次元対応付けが完了 | 50–74 |
+| **レベル4：能動的な規制関与** | 金融機関がFSB、IOSCO、各国規制当局の意見公募に参加、規制インテリジェンスをエージェント導入ライフサイクルに統合、監督エビデンスを事後的に組み立てるのではなく運用パイプラインが自動生成 | 75–100 |
 
 ## 複合インデックススコア
 
@@ -300,6 +300,13 @@ FSB健全な実務指針1は、取締役会の説明責任を直接扱ってい�
 | グローバル規制整合性 | 15% | 引き上げ：DORAの第三者ICT集中リスク、国境を越えるエージェント実行、システミックな群集行動リスクの採点を能動的に勘案する必要 |
 
 複合スコアが50を下回る場合、その金融機関は現行のエージェンティックAI態勢を、`SR 11-7` 検査官、PRAの臨店検査、またはEU AI法の監督評価に対して擁護できないことを意味します。50～74のスコアは、統制は存在するがまだ継続的でもエビデンス対応済みでもないことを意味します。75～100のスコアは、ガバナンスが遵守コストではなく競争上の資産であることを意味します。
+
+## 自社のスコアを算出する
+
+上記の6つの次元は静的な参照基準です。以下のインタラクティブなスコアカードは、それを自己評価に変えます。各次元を自社の現在の成熟度レベルに設定すると、加重複合スコア、成熟度バンド、準備状況のレーダーチャートが表示されます。結果はページのURLに記録されるため、共有やブックマークができ、画像としてエクスポートすることもできます。データがブラウザの外に送信されることはありません。
+
+<div class="index-scorecard" data-index="agentic-ai-index-banks-2026">
+</div>
 
 ## 追跡すべき現在のシグナル
 
@@ -415,41 +422,26 @@ Evident AIインデックスは、公開データを用いて世界の主要銀�
 
 ## 参考文献
 
-1. [Cambridge Centre for Alternative](https://lowdown.today/e/cambridge-centre-for-alternative-finance)
-2. [Report finds uneven AI adoption in financial services - News & insight](https://www.jbs.cam.ac.uk/2026/report-finds-uneven-ai-adoption-in-financial-services/)
-3. [The 2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report)
-4. [FSB Issues Consultation on Sound Practices for Responsible AI ...](https://www.licentium.io/post/fsb-consultation-sound-practices-responsible-ai-adoption-finance-june-2026)
-5. [Sound Practices for Responsible Adoption of Artificial Intelligence (AI)](https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report/)
-6. [Kakunin Compliance Angle](https://www.kakunin.ai/blog/eu-ai-act-implementation-update-may-2026)
-7. [The EU AI Act Compliance Deadline Is August 2026: What Financial Services Firms Need to Do Now](https://completeflow.ai/blog/eu-ai-act-compliance-deadline-august-2026/)
-8. [JPMorgan Chase plans to deploy more powerful AI agents this year](https://www.cnbc.com/2026/06/09/jpmorgan-chase-ai-agents.html)
-9. [JPMorgan Chase to deploy long-running autonomous AI ...](https://theagenticreview.com/articles/2026-06-15-jpmorgan-chase-to-deploy-long-running-autonomous-ai-agents-this-year-cnbc-report/)
-10. [Evident AI Index](https://evidentinsights.com/evident-ai-index)
-11. [McKinsey's latest report on agentic AI in banking found that](https://www.linkedin.com/posts/avidoai_mckinseys-latest-report-on-agentic-ai-in-activity-7434191049004224512-uQCs)
-12. [Singapore Launches New Model AI Governance Framework for ...](https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/)
-13. [Singapore's Agentic AI Framework: The Most Forward-Looking AI ...](https://uapk.info/blog/sg-agentic-ai-mas-imda-governance-framework-jan-2026/)
-14. [Financial Stability Board points banks towards AI monitoring AI as ...](https://www.theasianbanker.com/updates-and-articles/financial-stability-board-points-banks-towards-ai-monitoring-ai-as-human-oversight-reaches-its-limits)
-15. [[PDF] The 2026 Global AI in Financial Services Report](https://www.jbs.cam.ac.uk/wp-content/uploads/2026/04/ccaf-2026-04-28-global-ai-in-financial-services-report.pdf)
-16. [CCAF AI-Monica Jasuja - LinkedIn](https://www.linkedin.com/posts/jasuja_ccaf-ai-monica-jasuja-activity-7457626463027183617-5jHw)
-17. [Key findings from the 2026 Global AI in Financial Services Report by the University of Cambridge](https://www.youtube.com/watch?v=zcTWu5FKgl0)
-18. [AI Use Case Trends in Banking](https://evidentinsights.com/insights/banking-use-case-trends-q1-2026)
-19. [AI governance gap widens as enterprises race to deploy agentic AI ...](https://www.fierce-network.com/cloud/ai-governance-gap-widens-enterprises-race-deploy-agentic-ai-ibm-warns)
-20. [Agentic AI will shake up banking, shrinking global profit pools](https://www.mckinsey.com/industries/financial-services/our-insights/banking-matters/agentic-ai-will-shake-up-banking-shrinking-global-profit-pools)
-21. [Precision, Not Hype, Will Shape Banks' Use Of AI In 2026 - Forbes](https://www.forbes.com/sites/christerholloman/2025/11/30/precision-not-hype-will-shape-banks-use-of-ai-in-2026/)
-22. [2025 Evident AI Banking Index: Who's Leading in AI? - Teradata](https://www.teradata.com/insights/articles/which-banks-are-leading-in-ai)
-23. [Agentic AI Banking Strategy: A C-Suite Planning Guide](https://www.backbase.com/blog/agentic-ai-banking-strategy)
-24. [Agentic AI: Banking's Next Frontier Beyond the Chatbot - CCG Catalyst](https://www.ccgcatalyst.com/thought-leadership/commentary/agentic-ai-bankings-next-frontier-beyond-the-chatbot/)
-25. [Singapore Introduces New Model AI Governance Framework for ...](https://www.twobirds.com/en/insights/2026/singapore/singapore-introduces-new-model-ai-governance-framework-for-agentic-ai)
-26. [IOSCO sets out supervisory framework for AI use in capital markets](https://www.theasianbanker.com/press-releases/iosco-sets-out-supervisory-framework-for-ai-use-in-capital-markets)
-27. [Publication of IOSCO AI Supervisory Toolkit and Industry Practices ...](https://www.centralbank.ie/regulation/markets-update/iosco/issue-8-2026/central-bank-of-ireland/publication-of-iosco-ai-supervisory-toolkit-and-industry-practices-review-survey)
-28. [Best Practices for AI Governance and Risk Management Published ...](https://www.rajahtannasia.com/viewpoints/best-practices-for-ai-governance-and-risk-management-published-for-singapore-financial-sector/)
-29. [Banking’s agentic AI opportunity](https://www.mckinsey.com/featured-insights/week-in-charts/bankings-agentic-ai-opportunity)
-30. [IOSCO Publishes AI Supervisory Toolkit for Capital Markets - LinkedIn](https://www.linkedin.com/posts/krish-de-97b9751a_aixgrcxfsi-signals-18-june-2026-iosco-activity-7473577084167294977-UiL_)
-31. [Agentic AI Governance in Banking: Closing the Gap in 2026](https://www.jointheconnector.com/post/the-governance-gap-why-agentic-ai-is-breaking-every-procurement-framework-banks-have)
-32. [EU AI Act Compliance for Financial Services: Complete 2026 Guide](https://matproof.com/blog/eu-ai-act-compliance-financial-services)
-33. [MAS and AI in Singapore Financial Services - AIRiskAware](https://www.airiskaware.com/insights/mas-ai-governance-financial-services-singapore)
-34. [MAS Releases AI Governance Framework Version 2 for Singapore Financial Services — AIMenta](https://aimenta.ai/news/singapore-mas-ai-governance-framework-v2-2026)
-35. [2026 年の自律トレジャリー指数:エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイムキャッシュ管理 — Sebastien Rousseau](https://sebastienrousseau.com/ja/2026-06-07-jiritsu-treasury-shisuu-2026/)
+- Stanford HAI, (2026). *The 2026 AI Index Report* ⧉. [Technical Performanceの章：OSWorldのタスク成功率66.3%]
+- Cambridge Centre for Alternative Finance (CCAF), (2026). *2026 Global AI in Financial Services Report: Adoption, Impact and Risks* ⧉. [628組織、151の法域、エージェンティックAIの導入率52%、変革率14%、大手金融機関の76%が価値を測定できていない]
+- Financial Stability Board (FSB), (2026). *Sound Practices for Responsible Adoption of Artificial Intelligence (AI): Consultation Report* ⧉. [2026年6月10日公表、12のサウンド・プラクティス、意見募集は2026年7月22日まで]
+- Federal Reserve, (2011). *SR 11-7: Guidance on Model Risk Management* ⧉.
+- Prudential Regulation Authority, (2023). *Supervisory Statement SS1/23: Model risk management principles for banks* ⧉.
+- European Commission, (2024). *Regulation (EU) 2024/1689: AI Act* ⧉. [附属書IIIの高リスクシステムに関する義務：2026年8月2日]
+- EU AI Office, (2026). *Updated guidance on Article 12 audit logging for high-risk AI systems* ⧉. [エージェントごとのID、複数エージェント間での認証情報の共有はコンプライアンス上のギャップとして明記]
+- IOSCO, (2026). *Supervisory Toolkit for AI Use in Capital Markets* ⧉. [2026年5月25日公表、AIライフサイクル全体、エージェンティックAIの創発的行動のリスク]
+- Singapore IMDA, (2026). *Model AI Governance Framework for Agentic AI* ⧉. [2026年1月22日公表、エージェンティックAIに特化した世界初のガバナンス・フレームワーク、4つの次元]
+- Monetary Authority of Singapore (MAS) and Association of Banks in Singapore (ABS), (2026). *AI Risk Management Toolkit (Project MindForge)* ⧉. [2026年3月公表、24の金融機関、ライフサイクルに関する4つのセクション]
+- Evident Insights, (2026). *Evident AI Index: Q1 2026 Use Case Trends* ⧉. [銀行の新しいAIユースケースの31%がエージェンティック、Anthropicが首位、68%がロングテールの専門ベンダー]
+- Evident Insights, (2025). *Evident AI Index 2025* ⧉. [50行のランキング：JP Morgan 79、Capital One 78.1、4つの柱：人材、イノベーション、リーダーシップ、透明性]
+- McKinsey & Company, (2025–2026). *Agentic AI Will Shake Up Banking* ⧉. [コスト削減の可能性20%、先行行と後発行のROTE格差4ポイント、1.2兆ドルの利益プールが危機に]
+- IBM, (2026). *Managing Agentic AI's Speed, Scale and Sprawl: Insights from Think 2026* ⧉. [77%が導入がガバナンスを上回っていると回答、2027年までに平均1,661エージェント、2025年に企業あたり54件のインシデント、完全に準備ができているのは11%のみ]
+- CNBC, (2026, June 9). *JPMorgan Chase plans to deploy more powerful AI agents this year* ⧉. [Derek Waldron：1〜2時間稼働する長時間型の自律エージェントを2026年に展開]
+- Cloud Native Computing Foundation, (2018). *Open Policy Agent (OPA)* ⧉.
+- NVIDIA, (2024). *NeMo Guardrails framework* ⧉.
+
+*最終レビュー：2026年6月。ライセンスはCC-BY-4.0です。*
+
 <!-- enrich-start -->
 <aside class="author-card" aria-label="著者について"><img alt="セバスティアン・ルソーのポートレート" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">応用AI、ISO 20022移行、金融サービス向けポスト量子暗号、そしてホールセール決済の構造的変革について執筆するシニア・バンキング・テクノロジスト。</span><span class="author-credentials">HSBCコマーシャル＆インベストメント・バンク、PayPal、Barclays、Shazam、AKQA、Virgin Groupにわたる20年以上の経験。<a href="/about/index.html">詳細プロフィール</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">最終レビュー日 <time datetime="2026-07-01">2026-07-01</time>。</p>

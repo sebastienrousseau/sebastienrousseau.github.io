@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Veduta del palco del summit Economist Impact 5th Annual Commercialising Quantum Global 2026 a Londra — emblema della transizione del quantum dalla ricerca fisica ai flussi di lavoro pronti per l'impresa"
+banner_alt: "Veduta del palco del summit Economist Impact 5th Annual Commercialising Quantum Global 2026 a Londra: emblema della transizione del quantum dalla ricerca fisica ai flussi di lavoro pronti per l'impresa"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Tutti i diritti riservati."
 date: "June 17, 2026"
-description: "Conclusioni per il consiglio dal summit Economist Impact 5th Annual Commercialising Quantum Global 2026 — 1,3 miliardi di dollari di finanziamenti, stack ibridi 'no-regrets', urgenza della migrazione alla crittografia post-quantistica, commercializzazione del quantum sensing e la direttiva di HSBC secondo cui attendere è un errore non forzato."
+description: "Conclusioni per il consiglio dal summit Economist Impact 5th Annual Commercialising Quantum Global 2026: 1,3 miliardi di dollari di finanziamenti, stack ibridi 'no-regrets', urgenza della migrazione alla crittografia post-quantistica, commercializzazione del quantum sensing e la direttiva di HSBC secondo cui attendere è un errore non forzato."
 format-detection: "telephone=no"
 hreflang: "it"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Conclusioni per il consiglio dal summit Economist Impact 5th Annual Commercialising Quantum Global 2026 — 1,3 miliardi di dollari di finanziamenti, stack ibridi 'no-regrets', urgenza della migrazione alla crittografia post-quantistica, commercializzazione del quantum sensing e la direttiva di HSBC secondo cui attendere è un errore non forzato."
+item_description: "Conclusioni per il consiglio dal summit Economist Impact 5th Annual Commercialising Quantum Global 2026: 1,3 miliardi di dollari di finanziamenti, stack ibridi 'no-regrets', urgenza della migrazione alla crittografia post-quantistica, commercializzazione del quantum sensing e la direttiva di HSBC secondo cui attendere è un errore non forzato."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Conclusioni per il consiglio dal summit Economist Impact 5th Annual Commercialising Quantum Global 2026 — 1,3 miliardi di dollari di finanziamenti, stack ibridi 'no-regrets', urgenza della migrazione alla crittografia post-quantistica, commercializzazione del quantum sensing e la direttiva di HSBC secondo cui attendere è un errore non forzato."
+twitter_description: "Conclusioni per il consiglio dal summit Economist Impact 5th Annual Commercialising Quantum Global 2026: 1,3 miliardi di dollari di finanziamenti, stack ibridi 'no-regrets', urgenza della migrazione alla crittografia post-quantistica, commercializzazione del quantum sensing e la direttiva di HSBC secondo cui attendere è un errore non forzato."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo di Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Il dott. Intallura ha sostenuto che il comune approccio "wait-and-see" tra le is
 
 - **Il ROI di breve termine è reale.** In test empirici, HSBC ha superato i modelli attualmente in produzione, ha collegato il lavoro quantistico ad altre aree del business, ha usato il quantum per approfondire i rapporti con alcuni dei suoi maggiori clienti e ha attratto significativo nuovo business in **HSBC Innovation Banking**.
 - **Il quantum è una curva di adozione ripida.** Costruire capability, definire la strategia, ottenere i finanziamenti ed eseguire cicli sperimentali all'interno di un'organizzazione fortemente regolamentata non è un'impresa breve. I processi vanno sistematicamente testati e adattati alla tecnologia.
-- **Il quantum è un ecosistema.** Nessun singolo player arriva da solo. Ogni paper di ricerca, POC e pilota eseguito da HSBC è avvenuto in stretta collaborazione con un fornitore quantistico — e in alcuni casi la collaborazione si estende ad accademia, regolatori e governo.
+- **Il quantum è un ecosistema.** Nessun singolo player arriva da solo. Ogni paper di ricerca, POC e pilota eseguito da HSBC è avvenuto in stretta collaborazione con un fornitore quantistico: e in alcuni casi la collaborazione si estende ad accademia, regolatori e governo.
 
 **Direttiva finale per il consiglio:** *"La capability di cui avrete bisogno al giorno uno della fault tolerance è la capability che costruite ora."*
 
@@ -228,7 +228,7 @@ Per tradurre le conclusioni del summit Commercialising Quantum Global 2026 in va
 ## 07. Domande frequenti
 
 **Cos'è l'"harvest now, decrypt later" (SNDL) e perché conta oggi?**
-SNDL è la pratica di intercettare e archiviare dati cifrati oggi, con l'intento di decifrarli più avanti, una volta disponibili computer quantistici rilevanti per la crittografia. Dataset sensibili di lunga durata — proprietà intellettuale, archivi clienti, comunicazioni governative — sono già nel mirino. Migrare a NIST ML-KEM è una decisione fiduciaria che il consiglio non può rinviare.
+SNDL è la pratica di intercettare e archiviare dati cifrati oggi, con l'intento di decifrarli più avanti, una volta disponibili computer quantistici rilevanti per la crittografia. Dataset sensibili di lunga durata (proprietà intellettuale, archivi clienti, comunicazioni governative) sono già nel mirino. Migrare a NIST ML-KEM è una decisione fiduciaria che il consiglio non può rinviare.
 
 **Perché il quantum sensing è la prima ondata commerciale, non il calcolo?**
 I sensori quantistici misurano costanti fisiche con precisione subatomica e non richiedono l'hardware fault-tolerant necessario al calcolo quantistico. Orologi quantistici, gravimetri e sensori inerziali sono già in pilota per la navigazione GPS-independent, reti energetiche ultra-stabili e comunicazioni nello spazio profondo.

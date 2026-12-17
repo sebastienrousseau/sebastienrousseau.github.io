@@ -116,9 +116,9 @@ def _en(slug: str) -> tuple[str, str]:
 
 
 def test_indexed_locales_follow_the_policy() -> None:
-    # ADR-0015 as amended on 12 Dec 2026 (D28 A): English only. A locale
-    # that graduates again is held to the checks below from that day.
-    assert KEPT == []
+    # ADR-0015 as amended on 17 Dec 2026: English and French. A locale
+    # that graduates is held to the checks below from that day.
+    assert KEPT == ["fr"]
 
 
 @pytest.mark.parametrize("lang", KEPT)

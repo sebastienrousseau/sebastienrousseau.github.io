@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "โต๊ะห้องประชุมบอร์ดดิจิทัลเชิงนามธรรมที่สลายตัวเป็นโครงข่ายควอนตัม — สื่อถึงธรรมาภิบาลเชิงกลยุทธ์ที่จำเป็นในการย้ายโครงสร้างพื้นฐานธนาคารหลักไปสู่ FIPS 203 และ 204"
+banner_alt: "โต๊ะห้องประชุมบอร์ดดิจิทัลเชิงนามธรรมที่สลายตัวเป็นโครงข่ายควอนตัม: สื่อถึงธรรมาภิบาลเชิงกลยุทธ์ที่จำเป็นในการย้ายโครงสร้างพื้นฐานธนาคารหลักไปสู่ FIPS 203 และ 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## บทสรุป
 
-ที่ดินเชิงเข้ารหัสของธนาคาร Tier-1 ไม่ใช่เรื่องของ CISO อีกต่อไป มันคือโครงสร้างพื้นฐานเชิงทรัสตี NIST FIPS 203 และ 204 กำหนดอัลกอริทึม DORA Article 5 กำหนดพื้นที่ความรับผิด SM&CR ผูกมันไว้กับชื่อผู้บริหารระดับสูงรายหนึ่ง สกอร์การ์ดข้างต้น — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — มอบตัวเลขสี่ตัวที่คณะกรรมการต้องการเพื่อกำกับที่ดินผืนนี้ โดยไม่ต้องอ่านโค้ดเข้ารหัส
+ที่ดินเชิงเข้ารหัสของธนาคาร Tier-1 ไม่ใช่เรื่องของ CISO อีกต่อไป มันคือโครงสร้างพื้นฐานเชิงทรัสตี NIST FIPS 203 และ 204 กำหนดอัลกอริทึม DORA Article 5 กำหนดพื้นที่ความรับผิด SM&CR ผูกมันไว้กับชื่อผู้บริหารระดับสูงรายหนึ่ง สกอร์การ์ดข้างต้น (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) มอบตัวเลขสี่ตัวที่คณะกรรมการต้องการเพื่อกำกับที่ดินผืนนี้ โดยไม่ต้องอ่านโค้ดเข้ารหัส
 
 ตัวเลขที่สำคัญที่สุดคือ HNDL Exposure ทุกบันทึกที่เข้ารหัสด้วยระบบเดิมซึ่งอยู่ในคลังการชำระเงินขายส่งในวันนี้ จะสามารถอ่านได้ในวันที่คอมพิวเตอร์ควอนตัมที่เกี่ยวข้องเชิงเข้ารหัสเครื่องแรกถูกส่งมอบ การนับถอยหลังนี้เงียบและไม่สมมาตร ผู้ป้องกันสามารถลงมือได้เฉพาะกับข้อมูลที่ตนถืออยู่ ส่วนผู้โจมตีลงมือกับข้อมูลที่ขโมยไปแล้วเมื่อหลายปีก่อน สัญญาพันธบัตรองค์กร 30 ปี ที่เข้ารหัสด้วย RSA-2048 ในปี 2024 คือสัญญาที่สูญเสียการรับประกันความลับในวันที่ CRQC เริ่มใช้งาน
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) และไลบรารีพันธมิตรเปลี่ยนเรื่องนี้จากการเขียนแพลตฟอร์มใหม่หลายปีให้กลายเป็นการเปลี่ยนค่าคอนฟิก งานของคณะกรรมการไม่ใช่การเขียนโค้ด งานของคณะกรรมการคือเรียกร้องให้ Crypto-Agility Readiness Index — สัดส่วนแอปพลิเคชันหลักที่อยู่หลังอินเทอร์เฟซเข้ารหัสแบบนามธรรม — ขยับผ่าน 85% ภายในสิบสองเดือน และอ่านสกอร์การ์ดรายไตรมาส
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) และไลบรารีพันธมิตรเปลี่ยนเรื่องนี้จากการเขียนแพลตฟอร์มใหม่หลายปีให้กลายเป็นการเปลี่ยนค่าคอนฟิก งานของคณะกรรมการไม่ใช่การเขียนโค้ด งานของคณะกรรมการคือเรียกร้องให้ Crypto-Agility Readiness Index, สัดส่วนแอปพลิเคชันหลักที่อยู่หลังอินเทอร์เฟซเข้ารหัสแบบนามธรรม, ขยับผ่าน 85% ภายในสิบสองเดือน และอ่านสกอร์การ์ดรายไตรมาส
 
 <aside class="author-card" aria-label="เกี่ยวกับผู้เขียน"><img alt="ภาพบุคคลของ Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">นักเทคโนโลยีธนาคารอาวุโส เขียนเรื่อง AI ที่นำไปใช้จริง การย้าย ISO 20022 การเข้ารหัสหลังควอนตัมสำหรับบริการทางการเงิน และการเปลี่ยนแปลงเชิงโครงสร้างของการชำระเงินขายส่ง</span><span class="author-credentials">ประสบการณ์มากกว่า 20 ปีใน HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">ตรวจทานล่าสุด <time datetime="2026-06-29">2026-06-29</time></p>

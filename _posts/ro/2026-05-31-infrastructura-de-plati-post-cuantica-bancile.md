@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Material criptografic de chei care se dispersează în apă albastră adâncă — simbolizând colectarea de tip colectează-acum-decriptează-mai-târziu a mesajelor de plată ale căror anvelope RSA și ECC nu vor supraviețui unui computer cuantic relevant criptanalitic"
+banner_alt: "Material criptografic de chei care se dispersează în apă albastră adâncă: simbolizând colectarea de tip colectează-acum-decriptează-mai-târziu a mesajelor de plată ale căror anvelope RSA și ECC nu vor supraviețui unui computer cuantic relevant criptanalitic"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "criptografie post-cuantică, plăți PQC, cripto-agilitate, Harvest Now Decrypt Later, HNDL, standarde post-cuantice NIST, ML-KEM, ML-DSA, FIPS 203, FIPS 204, migrare cale de plată, ISO 20022 PQC, înlocuire SWIFT MT, HSM, prăbușire PKI, reziliență operațională, Quantum Computing Cybersecurity Preparedness Act"
 language: "ro"
-excerpt: "Colectează-acum-decriptează-mai-târziu transformă mesajele de plată protejate astăzi prin TLS în expunere decriptată mâine. ML-KEM și ML-DSA sunt cu un ordin de mărime mai mari decât cheile RSA și ECC pentru care au fost dimensionate căile moștenite — adaptarea declanșează fragmentare, latență și epuizarea HSM. Decizia arhitecturală din 2026 este dacă se petice sau se înlocuiește înainte ca ceasul de reglementare să expire."
+excerpt: "Colectează-acum-decriptează-mai-târziu transformă mesajele de plată protejate astăzi prin TLS în expunere decriptată mâine. ML-KEM și ML-DSA sunt cu un ordin de mărime mai mari decât cheile RSA și ECC pentru care au fost dimensionate căile moștenite: adaptarea declanșează fragmentare, latență și epuizarea HSM. Decizia arhitecturală din 2026 este dacă se petice sau se înlocuiește înainte ca ceasul de reglementare să expire."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "ro_RO"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Anvelopele criptografice care transportă plățile SWIFT MT și ISO 20022 au fost dimensionate pentru RSA-2048 și ECC. Algoritmii post-cuantici standardizați de NIST — ML-KEM (FIPS 203) și ML-DSA (FIPS 204) — produc chei publice și semnături de până la douăzeci de ori mai mari. Adaptarea acelor sarcini utile în căile moștenite cauzează fragmentare a pachetelor, epuizare HSM și cozi de latență pe care echipele operaționale nu le pot absorbi. Colectează-acum-decriptează-mai-târziu elimină opțiunea de a aștepta. Alegerea arhitecturală defensabilă în 2026 este înlocuirea pe căi cripto-agile, nu peticirea.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Anvelopele criptografice care transportă plățile SWIFT MT și ISO 20022 au fost dimensionate pentru RSA-2048 și ECC. Algoritmii post-cuantici standardizați de NIST, ML-KEM (FIPS 203) și ML-DSA (FIPS 204), produc chei publice și semnături de până la douăzeci de ori mai mari. Adaptarea acelor sarcini utile în căile moștenite cauzează fragmentare a pachetelor, epuizare HSM și cozi de latență pe care echipele operaționale nu le pot absorbi. Colectează-acum-decriptează-mai-târziu elimină opțiunea de a aștepta. Alegerea arhitecturală defensabilă în 2026 este înlocuirea pe căi cripto-agile, nu peticirea.</p>
 <p class="post-lead-heading"><strong>Concluzii-cheie</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL este o pierdere din 2026, nu un risc din 2035.</strong> Traficul de plată criptat captat astăzi se decriptează în ziua în care apare un computer cuantic relevant criptanalitic — iar ceasul de reglementare deja merge.</li>
+  <li><strong>HNDL este o pierdere din 2026, nu un risc din 2035.</strong> Traficul de plată criptat captat astăzi se decriptează în ziua în care apare un computer cuantic relevant criptanalitic: iar ceasul de reglementare deja merge.</li>
   <li><strong>Problema dimensiunii rupe căile moștenite.</strong> Cheile publice ML-KEM-768 au 1.184 octeți; semnăturile ML-DSA-65 au 3.309 octeți. SWIFT MT și multe implementări ISO 20022 nu au fost dimensionate pentru asta.</li>
-  <li><strong>Adaptarea are o durată de utilizare de luni, nu de ani.</strong> Eliminarea RSA prin petice din căile în funcțiune cumpără timp pentru un program de înlocuire — nu este înlocuirea.</li>
+  <li><strong>Adaptarea are o durată de utilizare de luni, nu de ani.</strong> Eliminarea RSA prin petice din căile în funcțiune cumpără timp pentru un program de înlocuire: nu este înlocuirea.</li>
   <li><strong>Cripto-agilitatea este singura proprietate de proiectare durabilă.</strong> Alegerea algoritmului trebuie să fie un parametru de configurare, nu o ipoteză portantă.</li>
-  <li><strong>Prăbușirea PKI este modul sistemic de eșec.</strong> Când algoritmul de semnătură al unei CA este compromis, fiecare certificat de sub el încetează să mai fie dovadă — aceasta este expunerea instituțională de gestionat.</li>
+  <li><strong>Prăbușirea PKI este modul sistemic de eșec.</strong> Când algoritmul de semnătură al unei CA este compromis, fiecare certificat de sub el încetează să mai fie dovadă: aceasta este expunerea instituțională de gestionat.</li>
 </ul>
 <p class="post-lead-related"><strong>Lectură conexă:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Resetarea criptografiei cuantice în 2026: standarde PQC, asigurare QKD și munca de migrare pe care băncile nu o pot amâna</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Securizarea registrului: un ghid la nivel de consiliu pentru migrarea post-cuantică în finanțele corporative</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">Cea mai bună arhitectură de infrastructură cloud în 2026: un plan AI-nativ, multi-cloud și conștient cuantic pentru serviciile financiare</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Primitivele criptografice care autentifică astăzi fiecare plată de gros aflată în producție — RSA, ECDSA, ECDH — au o dată de expirare. [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") al SUA a înscris acea dată de expirare în legea federală a achizițiilor la sfârșitul anului 2022. [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") a transpus aceeași expirare în cadrul de supraveghere al băncilor centrale. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") și [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") au publicat înlocuitorii în august 2024.
+Primitivele criptografice care autentifică astăzi fiecare plată de gros aflată în producție (RSA, ECDSA, ECDH) au o dată de expirare. [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") al SUA a înscris acea dată de expirare în legea federală a achizițiilor la sfârșitul anului 2022. [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") a transpus aceeași expirare în cadrul de supraveghere al băncilor centrale. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") și [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") au publicat înlocuitorii în august 2024.
 
 Infrastructura de plăți nu a asimilat încă ce înseamnă acest lucru.
 
@@ -123,9 +123,9 @@ Acest articol prezintă argumentul ingineresc pentru înlocuire în detrimentul 
 
 ## Colectează acum, decriptează mai târziu: modelul de amenințare care elimină opțiunea de a aștepta
 
-HNDL inversează cronologia criptografică obișnuită. Evaluarea convențională a riscului întreabă când se materializează amenințarea. HNDL întreabă când datele captate astăzi devin utile pentru un adversar. Pentru mesajele de plată — identități ale beneficiarilor, numere de cont, date structurate de remitență, sarcini utile de filtrare a sancțiunilor, instrucțiuni interbancare de decontare — fereastra de sensibilitate este de ani până la decenii. Cea mai mare parte a acestui trafic este înregistrată undeva chiar acum.
+HNDL inversează cronologia criptografică obișnuită. Evaluarea convențională a riscului întreabă când se materializează amenințarea. HNDL întreabă când datele captate astăzi devin utile pentru un adversar. Pentru mesajele de plată (identități ale beneficiarilor, numere de cont, date structurate de remitență, sarcini utile de filtrare a sancțiunilor, instrucțiuni interbancare de decontare) fereastra de sensibilitate este de ani până la decenii. Cea mai mare parte a acestui trafic este înregistrată undeva chiar acum.
 
-[Calendarul CNSA 2.0 al NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") oferă sistemelor de securitate națională termen până în 2035 pentru a finaliza tranziția. Supraveghetorii financiari avansează pe calendare mai rapide — [așteptările PRA privind reziliența operațională ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") tratează agilitatea criptografică drept un risc de concentrare a terților. Așteptarea în 2026 este că toate căile de plată materiale publică planul lor de migrare PQC în auto-atestarea de reziliență.
+[Calendarul CNSA 2.0 al NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") oferă sistemelor de securitate națională termen până în 2035 pentru a finaliza tranziția. Supraveghetorii financiari avansează pe calendare mai rapide: [așteptările PRA privind reziliența operațională ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") tratează agilitatea criptografică drept un risc de concentrare a terților. Așteptarea în 2026 este că toate căile de plată materiale publică planul lor de migrare PQC în auto-atestarea de reziliență.
 
 Adversarul HNDL nu are nevoie astăzi de un CRQC. Adversarul are nevoie de:
 
@@ -154,7 +154,7 @@ Aceste numere se mapează direct pe moduri de eșec pentru care infrastructura d
 - **Debit HSM.** Semnarea ML-DSA pe o flotă HSM instalată este de 3–10× mai lentă decât ECDSA per operație, pe hardware al cărui buget de chei-pe-secundă deja funcționează la limită în ferestrele de procesare batch de sfârșit de zi.
 - **Greutatea lanțului de certificate.** O ierarhie CA pe patru niveluri reeditată cu semnături ML-DSA crește de la aproximativ 6 KB la aproximativ 60 KB. Fiecare handshake TLS către calea de plată plătește acest cost.
 
-Calea de adaptare constă în triajul individual al acestor constrângeri — buffere mai mari aici, HSM mai rapide acolo, toleranță la fragmentare în middleboxes. Acesta este un pod defensabil de șase luni. Nu este o arhitectură.
+Calea de adaptare constă în triajul individual al acestor constrângeri: buffere mai mari aici, HSM mai rapide acolo, toleranță la fragmentare în middleboxes. Acesta este un pod defensabil de șase luni. Nu este o arhitectură.
 
 ## Adaptare versus înlocuire: decizia care definește programul
 
@@ -167,7 +167,7 @@ Adaptarea înseamnă:
 - Buffere MT mai mari și politică MTU mai strictă pe VPN-urile de plată.
 - Actualizări de firmware HSM acolo unde furnizorii susțin primitivele PQC; înlocuirea completă a HSM acolo unde nu o fac.
 
-Acea muncă poate fi făcută. Nu remediază problema subiacentă, anume că SWIFT MT și multe implementări ISO 20022 codifică anvelopa criptografică în interiorul unui format de mesaj care fixează algoritmul. Următoarea tranziție de algoritm — și va exista una, când ML-KEM va arăta în cele din urmă slăbiciune sau un standard nou îl va înlocui — derulează aceeași migrare din nou pe aceleași căi.
+Acea muncă poate fi făcută. Nu remediază problema subiacentă, anume că SWIFT MT și multe implementări ISO 20022 codifică anvelopa criptografică în interiorul unui format de mesaj care fixează algoritmul. Următoarea tranziție de algoritm (și va exista una, când ML-KEM va arăta în cele din urmă slăbiciune sau un standard nou îl va înlocui) derulează aceeași migrare din nou pe aceleași căi.
 
 Înlocuirea înseamnă acceptarea faptului că stratul criptografic nu este o proprietate a formatului de mesaj. Este o proprietate a unui serviciu de anvelopă separabil pe care formatul de mesaj îl apelează. Concret:
 
@@ -198,7 +198,7 @@ Profilul de expunere diferă de la o instituție la alta. Directivele diferă î
 
 ### Bănci globale
 
-Băncile globale operează cele mai mari flote HSM instalate, cele mai lungi lanțuri de certificate și cele mai complexe trasee de rețea între contrapartide. Riscul dominant nu este selectarea algoritmului — este costul de coordonare al schimbării algoritmilor între sute de servicii interne și zeci de contrapartide externe simultan.
+Băncile globale operează cele mai mari flote HSM instalate, cele mai lungi lanțuri de certificate și cele mai complexe trasee de rețea între contrapartide. Riscul dominant nu este selectarea algoritmului: este costul de coordonare al schimbării algoritmilor între sute de servicii interne și zeci de contrapartide externe simultan.
 
 Directiva este de a finanța CA cu capabilități PQC, limita de transport cripto-agilă și serviciul de semnare parametrizat pe algoritm ca muncă din 2026, înainte ca vreo cale să fie adaptată. Adaptarea devine apoi o schimbare de producție de rutină într-un cadru cunoscut. Fără cadru, fiecare adaptare de cale relitigează aceleași decizii arhitecturale.
 
@@ -206,17 +206,17 @@ Directiva este de a finanța CA cu capabilități PQC, limita de transport cript
 
 Băncile regionale au mai puțină suprafață algoritmică, dar proporțional mai puțin personal specializat. Riscul dominant este blocarea de furnizor HSM pe algoritmi pe care furnizorul nu s-a angajat să-i susțină.
 
-Directiva este de a înscrie suportul PQC — specific ML-KEM și ML-DSA, cu o cale testată de actualizare a firmware-ului — în fiecare reînnoire de contract HSM începând cu 2026. Băncile fără acea clauză moștenesc o înlocuire hardware forțată pe calendarul furnizorului, nu pe al lor.
+Directiva este de a înscrie suportul PQC (specific ML-KEM și ML-DSA, cu o cale testată de actualizare a firmware-ului) în fiecare reînnoire de contract HSM începând cu 2026. Băncile fără acea clauză moștenesc o înlocuire hardware forțată pe calendarul furnizorului, nu pe al lor.
 
 ### Fintech-uri și PSP-uri
 
 Furnizorii de servicii de plată și fintech-urile se află de obicei între o contrapartidă bancară și un sistem comerciant sau de utilizator final. Expunerea lor criptografică este limita API pe ambele părți.
 
-Directiva este de a publica o interfață TLS hibridă — clasică plus ML-KEM — pe partea orientată către bancă drept condiție minimă în conversațiile comerciale din 2026. Fintech-ul care sosește cu interoperabilitate PQC deja demonstrată câștigă cicluri de integrare împotriva fintech-ului care nu a început încă.
+Directiva este de a publica o interfață TLS hibridă, clasică plus ML-KEM, pe partea orientată către bancă drept condiție minimă în conversațiile comerciale din 2026. Fintech-ul care sosește cu interoperabilitate PQC deja demonstrată câștigă cicluri de integrare împotriva fintech-ului care nu a început încă.
 
 ### Trezorieri corporativi
 
-Trezorierii nu operează direct infrastructură criptografică. O consumă — fiecare API bancar, fiecare transfer securizat de fișiere, fiecare confirmare semnată depinde de PKI-ul băncii.
+Trezorierii nu operează direct infrastructură criptografică. O consumă: fiecare API bancar, fiecare transfer securizat de fișiere, fiecare confirmare semnată depinde de PKI-ul băncii.
 
 Directiva este de a adăuga trei întrebări la fiecare RFP bancar din 2026: ce algoritmi PQC folosește banca astăzi în TLS-ul orientat către client, care este planul băncii pentru confirmările de plată semnate ML-DSA și cum intenționează banca să păstreze verificabilitatea înregistrărilor semnate istoric odată ce RSA este depreciat. Băncile care nu pot răspunde la aceste întrebări semnalizează ceva despre pregătirea lor inginerească subiacentă.
 
@@ -250,17 +250,17 @@ O bancă care așteaptă moștenește fereastra de migrare pe care o publică ca
 
 **Care este lucrul cu cel mai mare efect de pârghie de finanțat primul?**
 
-O autoritate de certificare subordonată cu capabilități PQC, integrată în PKI-ul existent, care poate emite certificate dual-algoritm (RSA plus ML-DSA) fără a perturba încrederea de producție. Aceasta stabilește primitiva de rotire. Orice altceva — actualizări de transport, planificarea partițiilor HSM, schimbări ale anvelopei de mesaj — poate fi programat în jurul ei.
+O autoritate de certificare subordonată cu capabilități PQC, integrată în PKI-ul existent, care poate emite certificate dual-algoritm (RSA plus ML-DSA) fără a perturba încrederea de producție. Aceasta stabilește primitiva de rotire. Orice altceva (actualizări de transport, planificarea partițiilor HSM, schimbări ale anvelopei de mesaj) poate fi programat în jurul ei.
 
 ## Referințe
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Despre autor"><img alt="Portret al lui Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Tehnolog bancar senior care scrie despre AI aplicat, migrarea ISO 20022, criptografia post-cuantică pentru servicii financiare și transformarea structurală a plăților de gros.</span><span class="author-credentials">Peste 20 de ani de experiență la HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Profil complet</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ O autoritate de certificare subordonată cu capabilități PQC, integrată în P
 <h2 id="related-heading" class="related-heading">Lectură conexă</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="Resetarea criptografiei cuantice în 2026: standarde PQC, asigurare QKD și munca de migrare pe care băncile nu o pot amâna" tabindex="-1"><img alt="Hartă de migrare a criptografiei sigure cuantic pentru 2026 care arată standardele NIST PQC, lucrul pe protocoale hibride, asigurarea QKD, cripto-agilitatea și nivelurile de risc al datelor bancare" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">Resetarea criptografiei cuantice în 2026: standarde PQC, asigurare QKD și munca de migrare pe care băncile nu o pot amâna</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securizarea registrului: un ghid la nivel de consiliu pentru migrarea post-cuantică în finanțele corporative" tabindex="-1"><img alt="Diagramă de foaie de parcurs pentru migrarea criptografiei post-cuantice — infrastructura bancară corporativă în tranziție de la RSA la ML-KEM și ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securizarea registrului: un ghid la nivel de consiliu pentru migrarea post-cuantică în finanțele corporative</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Cea mai bună arhitectură de infrastructură cloud în 2026: un plan AI-nativ, multi-cloud și conștient cuantic pentru serviciile financiare" tabindex="-1"><img alt="Diagramă a arhitecturii cloud pe șase piloni pentru 2026 — AI-nativ, multi-cloud, serverless, edge, DevSecOps și proiectare durabilă" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Cea mai bună arhitectură de infrastructură cloud în 2026: un plan AI-nativ, multi-cloud și conștient cuantic pentru serviciile financiare</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securizarea registrului: un ghid la nivel de consiliu pentru migrarea post-cuantică în finanțele corporative" tabindex="-1"><img alt="Diagramă de foaie de parcurs pentru migrarea criptografiei post-cuantice, infrastructura bancară corporativă în tranziție de la RSA la ML-KEM și ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securizarea registrului: un ghid la nivel de consiliu pentru migrarea post-cuantică în finanțele corporative</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Cea mai bună arhitectură de infrastructură cloud în 2026: un plan AI-nativ, multi-cloud și conștient cuantic pentru serviciile financiare" tabindex="-1"><img alt="Diagramă a arhitecturii cloud pe șase piloni pentru 2026, AI-nativ, multi-cloud, serverless, edge, DevSecOps și proiectare durabilă" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Cea mai bună arhitectură de infrastructură cloud în 2026: un plan AI-nativ, multi-cloud și conștient cuantic pentru serviciile financiare</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

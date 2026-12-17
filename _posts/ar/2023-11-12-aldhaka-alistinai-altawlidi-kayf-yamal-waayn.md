@@ -80,19 +80,19 @@ site_last_updated: "2023-11-05"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "عبر الذكاء الاصطناعي التوليدي في عام 2023 من فضول البحث إلى النشر الإنتاجي. أثبتت GPT-4 وClaude 2 وLlama 2 وMistral أن نماذج اللغة الكبيرة قادرة على التعامل مع مراجعة المستندات القانونية وتوليد الكود وحوارات العملاء بجودة مماثلة للبشر — مما أثار تساؤلات فورية حول الحوكمة بشأن الهلوسة وتسريب البيانات والامتثال التنظيمي في الخدمات المالية."
+excerpt: "عبر الذكاء الاصطناعي التوليدي في عام 2023 من فضول البحث إلى النشر الإنتاجي. أثبتت GPT-4 وClaude 2 وLlama 2 وMistral أن نماذج اللغة الكبيرة قادرة على التعامل مع مراجعة المستندات القانونية وتوليد الكود وحوارات العملاء بجودة مماثلة للبشر: مما أثار تساؤلات فورية حول الحوكمة بشأن الهلوسة وتسريب البيانات والامتثال التنظيمي في الخدمات المالية."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="ملخص المقال">
-<p class="post-lead-tldr"><strong>خلاصة.</strong> انتقل الذكاء الاصطناعي التوليدي في عام 2023 من مرحلة البحث إلى النشر الفعلي في بيئات الإنتاج. منحت بنية transformer—ولا سيما آلية الانتباه الذاتي—نماذجَ اللغة الكبيرة القدرةَ على معالجة السياق طويل المدى عبر المستندات. حدّد كلٌّ من GPT-4 وClaude 2 وLlama 2 وMistral ملامح بيئة المعايير في عام 2023. شهدت الخدمات المالية أوائل عمليات النشر المؤسسي في توليد الأكواد البرمجية وتلخيص الوثائق التنظيمية وأتمتة KYC، غير أن الاستخدام الإنتاجي يستلزم مواجهة مخاطر الهلوسة وحوكمة البيانات والتوقعات التنظيمية للجهات الرقابية الفاعلة.</p>
+<p class="post-lead-tldr"><strong>خلاصة.</strong> انتقل الذكاء الاصطناعي التوليدي في عام 2023 من مرحلة البحث إلى النشر الفعلي في بيئات الإنتاج. منحت بنية transformer، ولا سيما آلية الانتباه الذاتي، نماذجَ اللغة الكبيرة القدرةَ على معالجة السياق طويل المدى عبر المستندات. حدّد كلٌّ من GPT-4 وClaude 2 وLlama 2 وMistral ملامح بيئة المعايير في عام 2023. شهدت الخدمات المالية أوائل عمليات النشر المؤسسي في توليد الأكواد البرمجية وتلخيص الوثائق التنظيمية وأتمتة KYC، غير أن الاستخدام الإنتاجي يستلزم مواجهة مخاطر الهلوسة وحوكمة البيانات والتوقعات التنظيمية للجهات الرقابية الفاعلة.</p>
 <p class="post-lead-heading"><strong>أبرز النقاط</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>transformer هو الأساس.</strong> تُبنى جميع نماذج LLM الكبرى لعام 2023 على بنية transformer القائمة على الانتباه المُقدَّمة في ورقة "Attention Is All You Need" (2017). تتيح آلية الانتباه الذاتي للنموذج ترجيح أهمية كل token مقارنةً بسائر tokens في نافذة السياق، مما يُمكّن التوليد المتماسك لنصوص طويلة تمتد عبر آلاف الـ tokens.</li>
   <li><strong>الحجم أحدث تحولاً نوعياً.</strong> حقق GPT-4 (مارس 2023) درجات في المئين التسعين على اختبار نقابة المحامين الأمريكية، والمئين التاسع والتسعين في القسم اللفظي من GRE، مما يُثبت أن الحجم يُولّد قدرات لا يمكن استقراؤها من النماذج الأصغر.</li>
   <li><strong>نماذج الأوزان المفتوحة غيّرت معادلة الوصول.</strong> أثبتت Llama 2 (Meta، يوليو 2023) وMistral 7B (سبتمبر 2023) أن نماذج منافسة لأنظمة GPT-3 الأقدم يمكنها العمل على أجهزة عادية أو بنية تحتية خاصة، مما أزال الاعتماد على السحابة بوصفه عائقاً أمام الصناعات الخاضعة للتنظيم التي تشترط صرامةً الإقامة المحلية للبيانات.</li>
-  <li><strong>حالات الاستخدام المالي حقيقية لكن المخاطر ليست هيّنة.</strong> بحلول أواخر 2023 كانت كبرى البنوك تُجري تجارب داخلية لمراجعة العقود وتلخيص التغييرات التنظيمية وتعزيز إنتاجية المطورين. ظلّت المخاطر الإنتاجية غير المحلولة—الهلوسة وحقن الأوامر وسجلات التدقيق ومصدر النموذج—العوائق الرئيسية أمام الانتشار الواسع.</li>
+  <li><strong>حالات الاستخدام المالي حقيقية لكن المخاطر ليست هيّنة.</strong> بحلول أواخر 2023 كانت كبرى البنوك تُجري تجارب داخلية لمراجعة العقود وتلخيص التغييرات التنظيمية وتعزيز إنتاجية المطورين. ظلّت المخاطر الإنتاجية غير المحلولة، الهلوسة وحقن الأوامر وسجلات التدقيق ومصدر النموذج، العوائق الرئيسية أمام الانتشار الواسع.</li>
 </ul>
 <p class="post-lead-related"><strong>قراءات ذات صلة:</strong> <a href="https://sebastienrousseau.com/2024-01-01-ai-trends-2024-insights-and-predictions-for-the-future">اتجاهات الذكاء الاصطناعي 2024: رؤى وتوقعات</a>، <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering">هندسة الأوامر للذكاء الاصطناعي 2024: أساليب ناجعة</a>، <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation">قانون الذكاء الاصطناعي الأوروبي: رائد التنظيم الأخلاقي العالمي</a>.</p>
 </aside>
@@ -106,23 +106,23 @@ last_reviewed: "2026-05-24"
 > - **GPT-4 كمعيار 2023.** أثبت GPT-4 الصادر في مارس 2023 تحقيقه المئين التسعين في اختبار نقابة المحامين الأمريكية والمئين التاسع والتسعين في القسم اللفظي من GRE، مع قدرة استدلال متعدد الخطوات عبر وثائق طويلة. وضع معيار القدرة الذي سعت النماذج اللاحقة إلى مجاراته أو تجاوزه ([OpenAI, 2023](https://arxiv.org/abs/2303.08774 "GPT-4 Technical Report")).
 > - **نماذج الأوزان المفتوحة دمقرطت الوصول.** أثبتت Llama 2 من Meta (يوليو 2023) وMistral 7B من Mistral AI (سبتمبر 2023) أن نماذج مماثلة في قدراتها لـ GPT-3.5 تستطيع العمل على بنية تحتية خاصة، مستوفيةً بذلك متطلبات الإقامة المحلية للبيانات في الصناعات الخاضعة للتنظيم.
 > - **تجارب الخدمات المالية في 2023.** شملت عمليات النشر الواسعة بنهاية 2023 مراجعة العقود القانونية (بحث JPMorgan على DocLLM) ورصد التغييرات التنظيمية وأدوات إنتاجية المطورين. أفادت Goldman Sachs بأن 10,000 مطوّر يستخدمون أدوات مساعدة الترميز بالذكاء الاصطناعي داخلياً.
-> - **الهلوسة عائق أمام الإنتاج.** تُنتج نماذج LLM مخرجات تبدو منطقية لكنها خاطئة واقعياً بمعدلات غير مهملة. في حالات الاستخدام الخاضعة للتنظيم—قرارات الائتمان والآراء الامتثالية وإفصاحات العملاء—لا تُعدّ الهلوسة عيباً شكلياً، بل هي مخاطرة تنظيمية وقانونية تستلزم إجراءات تخفيف معمارية كالتوليد المعزز بالاسترجاع (RAG).
+> - **الهلوسة عائق أمام الإنتاج.** تُنتج نماذج LLM مخرجات تبدو منطقية لكنها خاطئة واقعياً بمعدلات غير مهملة. في حالات الاستخدام الخاضعة للتنظيم، قرارات الائتمان والآراء الامتثالية وإفصاحات العملاء، لا تُعدّ الهلوسة عيباً شكلياً، بل هي مخاطرة تنظيمية وقانونية تستلزم إجراءات تخفيف معمارية كالتوليد المعزز بالاسترجاع (RAG).
 
 ---
 
 ## كيف تعمل بنية transformer
 
-كل نموذج لغوي مهم نُشر في 2023—GPT-4 وClaude 2 وLlama 2 وMistral وFalcon—مبني على بنية transformer المُقدَّمة في ورقة "Attention Is All You Need" عام 2017. فهم الآلية الجوهرية يُفسّر كلاً من سبب نجاح هذه النماذج ومواطن إخفاقها.
+كل نموذج لغوي مهم نُشر في 2023، GPT-4 وClaude 2 وLlama 2 وMistral وFalcon، مبني على بنية transformer المُقدَّمة في ورقة "Attention Is All You Need" عام 2017. فهم الآلية الجوهرية يُفسّر كلاً من سبب نجاح هذه النماذج ومواطن إخفاقها.
 
 **الـ Tokens والتمثيلات المتجهة.** يبدأ النموذج بتقسيم النص إلى tokens دون الكلمة (باستخدام ترميز أزواج البايتات عادةً). يُعيَّن لكل token متجهٌ عالي الأبعاد (تمثيل متجه) يُشفّر علاقاته الدلالية مع سائر tokens المُتعلَّمة أثناء التدريب المسبق.
 
-**الانتباه الذاتي.** لكل token يحسب النموذج ثلاثة متجهات: Query (ما يبحث عنه هذا الـ token) وKey (ما يعرضه هذا الـ token) وValue (ما يُسهم به هذا الـ token). تُحسَب درجات الانتباه بأخذ حاصل ضرب كل Query مع كل Keys، ثم تطبيق softmax لإنتاج الأوزان، وتجميع Values المرجَّحة بتلك الدرجات. وهذا يعني أن كل token ينتبه إلى جميع tokens الأخرى في نافذة السياق في الوقت ذاته—وهي الآلية التي تمنح نماذج transformer قدرتها على التعامل مع الاعتماديات بعيدة المدى.
+**الانتباه الذاتي.** لكل token يحسب النموذج ثلاثة متجهات: Query (ما يبحث عنه هذا الـ token) وKey (ما يعرضه هذا الـ token) وValue (ما يُسهم به هذا الـ token). تُحسَب درجات الانتباه بأخذ حاصل ضرب كل Query مع كل Keys، ثم تطبيق softmax لإنتاج الأوزان، وتجميع Values المرجَّحة بتلك الدرجات. وهذا يعني أن كل token ينتبه إلى جميع tokens الأخرى في نافذة السياق في الوقت ذاته: وهي الآلية التي تمنح نماذج transformer قدرتها على التعامل مع الاعتماديات بعيدة المدى.
 
 **الانتباه متعدد الرؤوس.** تعمل رؤوس انتباه متعددة بالتوازي، يتعلم كلٌّ منها أنواعاً مختلفة من العلاقات (نحوية ودلالية وموضعية). تُدمَج مخرجاتها ثم تُسقَط خطياً.
 
 **طبقات التغذية الأمامية.** بعد الانتباه يمر كل موضع عبر تحويلين خطيين مع تنشيط غير خطي. تنفّذ هذه الطبقة عمليات حسابية مستقلة لكل token، مما يلتقط التحويلات المحلية للميزات.
 
-**الحجم.** يُقدَّر حجم GPT-4 بأكثر من تريليون معامل (غير مؤكّد من OpenAI). تستخدم Llama 2 70B سبعين مليار معامل. أما Mistral 7B فتستخدم سبعة مليارات مع انتباه مجمَّع الاستعلامات وانتباه نافذة منزلقة لتحسين الكفاءة. تُظهر النماذج الأكبر عموماً استدلالاً أفضل بدون أمثلة (zero-shot) وبأمثلة قليلة (few-shot)—وهي القدرات الناشئة التي تجعلها مفيدة في مهام لم تُدرَّب عليها صراحةً.
+**الحجم.** يُقدَّر حجم GPT-4 بأكثر من تريليون معامل (غير مؤكّد من OpenAI). تستخدم Llama 2 70B سبعين مليار معامل. أما Mistral 7B فتستخدم سبعة مليارات مع انتباه مجمَّع الاستعلامات وانتباه نافذة منزلقة لتحسين الكفاءة. تُظهر النماذج الأكبر عموماً استدلالاً أفضل بدون أمثلة (zero-shot) وبأمثلة قليلة (few-shot): وهي القدرات الناشئة التي تجعلها مفيدة في مهام لم تُدرَّب عليها صراحةً.
 
 ## مشهد النماذج في 2023
 
@@ -148,7 +148,7 @@ last_reviewed: "2026-05-24"
 
 **تعزيز خدمة العملاء.** نشرت البنوك مساعدين مدعومين بـ LLM للاستفسارات الأولية للعملاء مع تصعيد المشورة المنظَّمة إلى الإنسان. القيود الرئيسية: لا يمكن للنموذج تقديم مشورة خاضعة للتنظيم، ويجب ألا يهلوس في شروط المنتجات، ويجب أن يكون قابلاً للتدقيق.
 
-**توليد السرديات لـ KYC وAML.** ظهر تلخيص أنماط المعاملات المعقدة وملفات العملاء لمراجعة المحللين—بديلاً عن عمل الكتابة اليدوية السابق—بوصفه حالة استخدام موثوقة ذات مخاطر هلوسة منخفضة لأن النموذج يُلخّص البيانات المقدَّمة بدلاً من توليد ادعاءات جديدة.
+**توليد السرديات لـ KYC وAML.** ظهر تلخيص أنماط المعاملات المعقدة وملفات العملاء لمراجعة المحللين، بديلاً عن عمل الكتابة اليدوية السابق، بوصفه حالة استخدام موثوقة ذات مخاطر هلوسة منخفضة لأن النموذج يُلخّص البيانات المقدَّمة بدلاً من توليد ادعاءات جديدة.
 
 ## المخاطر التي كشفها الإنتاج
 
@@ -158,15 +158,15 @@ last_reviewed: "2026-05-24"
 
 **حقن الأوامر.** يمكن للمدخلات العدائية المُضمَّنة في المستندات أو رسائل المستخدمين إعادة توجيه سلوك النموذج. في الخدمات المالية حيث تعالج نماذج LLM وثائق غير موثوقة (عقوداً ورسائل إلكترونية وتقديمات العملاء)، يُعدّ حقن الأوامر مخاطرة أمنية إنتاجية لا نظرية.
 
-**تسرب البيانات.** يمكن للنماذج المُضبَّطة دقيقاً أو المُحثَّة على بيانات سرية أن تُعيد إنتاج تلك البيانات في المخرجات—مخاطرة جوهرية تتعلق بالمعلومات الشخصية والمراكز التجارية ومعلومات العملاء. الضوابط المعمارية (النشر الخاص وإدارة البيانات في السياق وفلترة المخرجات) ضرورة لا خيار.
+**تسرب البيانات.** يمكن للنماذج المُضبَّطة دقيقاً أو المُحثَّة على بيانات سرية أن تُعيد إنتاج تلك البيانات في المخرجات: مخاطرة جوهرية تتعلق بالمعلومات الشخصية والمراكز التجارية ومعلومات العملاء. الضوابط المعمارية (النشر الخاص وإدارة البيانات في السياق وفلترة المخرجات) ضرورة لا خيار.
 
 **مصدر النموذج وإمكانية التدقيق.** تتوقع الجهات التنظيمية من المؤسسات المالية تفسير قراراتها الآلية. يُخفق نموذج LLM يُصدر تقييماً ائتمانياً دون مسار استدلال قابل للتدقيق في استيفاء متطلبات قابلية التفسير الواردة في المادة 22 من GDPR وأحكام الذكاء الاصطناعي عالي الخطورة في EU AI Act وتوجيهات مخاطر النماذج الصادرة عن FCA.
 
-**قِدَم المعرفة.** تمتلك نماذج LLM تواريخ قطع التدريب. نموذج مُدرَّب على بيانات حتى مطلع 2023 لا يعلم بالتغييرات التنظيمية أو قرارات أسعار الفائدة أو الأحداث السوقية اللاحقة—قيد جوهري لحالات استخدام الامتثال الفوري أو التعليق على السوق دون RAG أو استرجاع آني.
+**قِدَم المعرفة.** تمتلك نماذج LLM تواريخ قطع التدريب. نموذج مُدرَّب على بيانات حتى مطلع 2023 لا يعلم بالتغييرات التنظيمية أو قرارات أسعار الفائدة أو الأحداث السوقية اللاحقة: قيد جوهري لحالات استخدام الامتثال الفوري أو التعليق على السوق دون RAG أو استرجاع آني.
 
 ## متطلبات الحوكمة قبل النشر
 
-لم ينتظر الممارسون في الخدمات المالية عام 2023 اليقين التنظيمي قبل النشر—لكن المؤسسات الرائدة اعتمدت أطر إدارة مخاطر النماذج (MRM) المُكيَّفة من توجيهات SR 11-7 وSS3/18:
+لم ينتظر الممارسون في الخدمات المالية عام 2023 اليقين التنظيمي قبل النشر: لكن المؤسسات الرائدة اعتمدت أطر إدارة مخاطر النماذج (MRM) المُكيَّفة من توجيهات SR 11-7 وSS3/18:
 
 **جرد النماذج وتوثيقها.** تستلزم نماذج LLM المنشورة للوظائف التجارية توثيقاً لمصدر بيانات التدريب ومنهجية الضبط الدقيق وأوضاع الفشل المعروفة والأداء على مجموعات التحقق الخاصة بالمجال.
 
@@ -180,7 +180,7 @@ last_reviewed: "2026-05-24"
 
 **ما الفرق بين نموذج اللغة الكبير والنموذج التأسيسي؟**
 
-نموذج اللغة الكبير (LLM) هو نموذج مُدرَّب على بيانات نصية واسعة النطاق للتنبؤ بالغة وتوليدها. أما النموذج التأسيسي فهو مصطلح أشمل يشير إلى أي نموذج كبير مُدرَّب مسبقاً يمكن تكييفه (ضبط دقيق أو توجيه بالأوامر) لمهام متعددة في مراحل لاحقة—بما فيها نماذج LLM ونماذج الرؤية والكود والنماذج متعددة الوسائط. GPT-4 نموذج LLM ونموذج تأسيسي في آنٍ واحد. DALL-E 3 نموذج تأسيسي وليس نموذج LLM. ويُستخدم المصطلحان في الغالب بالتبادل للإشارة إلى أنظمة توليد النصوص.
+نموذج اللغة الكبير (LLM) هو نموذج مُدرَّب على بيانات نصية واسعة النطاق للتنبؤ بالغة وتوليدها. أما النموذج التأسيسي فهو مصطلح أشمل يشير إلى أي نموذج كبير مُدرَّب مسبقاً يمكن تكييفه (ضبط دقيق أو توجيه بالأوامر) لمهام متعددة في مراحل لاحقة: بما فيها نماذج LLM ونماذج الرؤية والكود والنماذج متعددة الوسائط. GPT-4 نموذج LLM ونموذج تأسيسي في آنٍ واحد. DALL-E 3 نموذج تأسيسي وليس نموذج LLM. ويُستخدم المصطلحان في الغالب بالتبادل للإشارة إلى أنظمة توليد النصوص.
 
 **ما التوليد المعزز بالاسترجاع ولماذا يهمّ الخدمات المالية؟**
 
@@ -188,11 +188,11 @@ last_reviewed: "2026-05-24"
 
 **كيف ينبغي للمؤسسات المالية التعامل مع EU AI Act في ما يخص عمليات نشر الذكاء الاصطناعي التوليدي في 2023؟**
 
-كان EU AI Act لا يزال في طور التشريع عام 2023 (أقرّه البرلمان الأوروبي في مارس 2024، ودخل حيز التنفيذ في أغسطس 2024). غير أن المؤسسات ذات العمليات أو العملاء في الاتحاد الأوروبي كانت تُقيّم مسارات عملها بالفعل. تستلزم أنظمة الذكاء الاصطناعي عالية الخطورة في التقييم الائتماني وقرارات التوظيف والبنية التحتية الحيوية إجراء تقييمات مطابقة وآليات إشراف بشري وتسجيل تدقيق. للنماذج ذات الأغراض العامة (GPAI)—بما فيها النماذج التأسيسية كـ GPT-4—متطلبات خاصة تتعلق بالشفافية والمخاطر الجهازية. المؤسسات التي بدأت أعمال التوثيق والحوكمة في 2023 كانت في وضع أفضل لمواجهة مواعيد التنفيذ.
+كان EU AI Act لا يزال في طور التشريع عام 2023 (أقرّه البرلمان الأوروبي في مارس 2024، ودخل حيز التنفيذ في أغسطس 2024). غير أن المؤسسات ذات العمليات أو العملاء في الاتحاد الأوروبي كانت تُقيّم مسارات عملها بالفعل. تستلزم أنظمة الذكاء الاصطناعي عالية الخطورة في التقييم الائتماني وقرارات التوظيف والبنية التحتية الحيوية إجراء تقييمات مطابقة وآليات إشراف بشري وتسجيل تدقيق. للنماذج ذات الأغراض العامة (GPAI)، بما فيها النماذج التأسيسية كـ GPT-4، متطلبات خاصة تتعلق بالشفافية والمخاطر الجهازية. المؤسسات التي بدأت أعمال التوثيق والحوكمة في 2023 كانت في وضع أفضل لمواجهة مواعيد التنفيذ.
 
 **ما الفرق العملي بين الضبط الدقيق وهندسة الأوامر في عمليات نشر LLM المؤسسي؟**
 
-يُعدّل الضبط الدقيق (fine-tuning) أوزان النموذج بمواصلة تدريبه على بيانات خاصة بالمجال—يُعلّم النموذج معرفة جديدة وأنماط سلوكية. يتطلب بيانات تدريب مُوسَمة وميزانية حوسبة وصيانة مستمرة مع تحديث النماذج الأساسية. أما هندسة الأوامر (بما تشمله من أمثلة قليلة وأوامر نظام) فتُشكّل السلوك في وقت الاستدلال دون تغيير الأوزان—أسرع تطبيقاً وتحديثاً لكنها مقيّدة بما يعرفه النموذج الأساسي. بالنسبة لمعظم عمليات نشر الخدمات المالية في 2023 كان RAG مع هندسة الأوامر هو نقطة البداية المفضّلة؛ يُحفظ الضبط الدقيق للحالات التي يحتاج فيها النموذج لتعلّم مصطلحات خاصة أو اعتماد صيغ مخرجات صارمة.
+يُعدّل الضبط الدقيق (fine-tuning) أوزان النموذج بمواصلة تدريبه على بيانات خاصة بالمجال: يُعلّم النموذج معرفة جديدة وأنماط سلوكية. يتطلب بيانات تدريب مُوسَمة وميزانية حوسبة وصيانة مستمرة مع تحديث النماذج الأساسية. أما هندسة الأوامر (بما تشمله من أمثلة قليلة وأوامر نظام) فتُشكّل السلوك في وقت الاستدلال دون تغيير الأوزان: أسرع تطبيقاً وتحديثاً لكنها مقيّدة بما يعرفه النموذج الأساسي. بالنسبة لمعظم عمليات نشر الخدمات المالية في 2023 كان RAG مع هندسة الأوامر هو نقطة البداية المفضّلة؛ يُحفظ الضبط الدقيق للحالات التي يحتاج فيها النموذج لتعلّم مصطلحات خاصة أو اعتماد صيغ مخرجات صارمة.
 
 ## المراجع
 
@@ -216,13 +216,13 @@ last_reviewed: "2026-05-24"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="ملخص المقال">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Generative AI moved from research to production in 2023. The transformer architecture — specifically the self-attention mechanism — is what gave large language models their ability to handle long-range context across documents. GPT-4, Claude 2, Llama 2, and Mistral defined the 2023 benchmark landscape. Financial services saw the earliest enterprise deployments in code generation, regulatory document summarisation, and KYC automation, but production use requires confronting hallucination risk, data governance, and the regulatory expectations of supervisors who are actively watching.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Generative AI moved from research to production in 2023. The transformer architecture، specifically the self-attention mechanism، is what gave large language models their ability to handle long-range context across documents. GPT-4, Claude 2, Llama 2, and Mistral defined the 2023 benchmark landscape. Financial services saw the earliest enterprise deployments in code generation, regulatory document summarisation, and KYC automation, but production use requires confronting hallucination risk, data governance, and the regulatory expectations of supervisors who are actively watching.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>The transformer is the foundation.</strong> All major 2023 LLMs are built on the attention-based transformer architecture introduced in "Attention Is All You Need" (2017). The self-attention mechanism allows a model to weigh the relevance of every token against every other token in the context window — enabling coherent long-form generation across thousands of tokens.</li>
-  <li><strong>Scale drove qualitative change.</strong> GPT-4 (March 2023) achieved pass-rate scores equivalent to the 90th percentile on the US Bar exam and the 99th percentile on the GRE verbal section — demonstrating that model scale produced capabilities that could not be extrapolated from smaller predecessors.</li>
-  <li><strong>Open-weight models changed the access equation.</strong> Llama 2 (Meta, July 2023) and Mistral 7B (September 2023) showed that models competitive with earlier GPT-3-class systems could run on commodity hardware or private infrastructure — removing cloud dependency as a blocker for regulated industries with strict data residency requirements.</li>
-  <li><strong>Financial services use cases are real but the risks are not trivial.</strong> By late 2023, major banks were running internal pilots for contract review, regulatory change summarisation, and developer productivity. The unresolved production risks — hallucination, prompt injection, audit trails, and model provenance — remained the primary barriers to broad deployment.</li>
+  <li><strong>The transformer is the foundation.</strong> All major 2023 LLMs are built on the attention-based transformer architecture introduced in "Attention Is All You Need" (2017). The self-attention mechanism allows a model to weigh the relevance of every token against every other token in the context window: enabling coherent long-form generation across thousands of tokens.</li>
+  <li><strong>Scale drove qualitative change.</strong> GPT-4 (March 2023) achieved pass-rate scores equivalent to the 90th percentile on the US Bar exam and the 99th percentile on the GRE verbal section: demonstrating that model scale produced capabilities that could not be extrapolated from smaller predecessors.</li>
+  <li><strong>Open-weight models changed the access equation.</strong> Llama 2 (Meta, July 2023) and Mistral 7B (September 2023) showed that models competitive with earlier GPT-3-class systems could run on commodity hardware or private infrastructure: removing cloud dependency as a blocker for regulated industries with strict data residency requirements.</li>
+  <li><strong>Financial services use cases are real but the risks are not trivial.</strong> By late 2023, major banks were running internal pilots for contract review, regulatory change summarisation, and developer productivity. The unresolved production risks (hallucination, prompt injection, audit trails, and model provenance) remained the primary barriers to broad deployment.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2024-01-01-ai-trends-2024-insights-and-predictions-for-the-future">AI Trends 2024: Insights and Predictions</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering">AI Prompt Engineering 2024: Techniques That Work</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation">EU's AI Act: Pioneering Ethical AI Regulation Worldwide</a>.</p>
 </aside>
@@ -234,25 +234,25 @@ last_reviewed: "2026-05-24"
 >
 > - **The architecture that changed everything.** The 2017 transformer paper introduced self-attention: a mechanism that computes relevance weights between every pair of tokens in the input, replacing the sequential processing of RNNs with parallelisable matrix operations. Every major language model in 2023 is a transformer variant ([Vaswani et al., 2017](https://arxiv.org/abs/1706.03762 "Attention Is All You Need")).
 > - **GPT-4 as the 2023 benchmark.** Released March 2023, GPT-4 scored in the 90th percentile on the US Bar exam, 99th on GRE Verbal, and demonstrated multi-step reasoning across long documents. It set the capability benchmark that subsequent models aimed to meet or exceed ([OpenAI, 2023](https://arxiv.org/abs/2303.08774 "GPT-4 Technical Report")).
-> - **Open-weight models democratised access.** Meta's Llama 2 (July 2023) and Mistral AI's Mistral 7B (September 2023) showed that models competitive with GPT-3.5-class capability could run on private infrastructure — addressing the data residency requirements of regulated industries.
+> - **Open-weight models democratised access.** Meta's Llama 2 (July 2023) and Mistral AI's Mistral 7B (September 2023) showed that models competitive with GPT-3.5-class capability could run on private infrastructure: addressing the data residency requirements of regulated industries.
 > - **Financial services pilots in 2023.** Broad deployments by late 2023 included legal contract review (JPMorgan's DocLLM research), regulatory change monitoring, and developer productivity tools. Goldman Sachs reported internal use of AI coding assistants across 10,000 developers.
-> - **Hallucination is a production blocker.** LLMs generate plausible-sounding but factually incorrect outputs at non-trivial rates. In regulated use cases — credit decisions, compliance opinions, customer disclosures — hallucination is not a cosmetic flaw; it is a regulatory and liability risk requiring architectural mitigations such as retrieval-augmented generation (RAG).
+> - **Hallucination is a production blocker.** LLMs generate plausible-sounding but factually incorrect outputs at non-trivial rates. In regulated use cases (credit decisions, compliance opinions, customer disclosures) hallucination is not a cosmetic flaw; it is a regulatory and liability risk requiring architectural mitigations such as retrieval-augmented generation (RAG).
 
 ---
 
 ## How the Transformer Architecture Works
 
-Every significant language model deployed in 2023 — GPT-4, Claude 2, Llama 2, Mistral, Falcon — is built on the transformer architecture introduced in the 2017 paper "Attention Is All You Need." Understanding the core mechanism explains both why these models work and where they fail.
+Every significant language model deployed in 2023 (GPT-4, Claude 2, Llama 2, Mistral, Falcon) is built on the transformer architecture introduced in the 2017 paper "Attention Is All You Need." Understanding the core mechanism explains both why these models work and where they fail.
 
 **Tokens and embeddings.** The model begins by splitting input text into sub-word tokens (typically using byte-pair encoding). Each token is mapped to a high-dimensional vector (an embedding) that encodes its semantic relationships with other tokens, learned during pre-training.
 
-**Self-attention.** For each token, the model computes three vectors: a Query (what this token is looking for), a Key (what this token offers), and a Value (what this token contributes). Attention scores are computed by taking the dot product of each Query against all Keys, applying softmax to produce weights, and summing the Values weighted by those scores. This means every token attends to every other token in the context window simultaneously — the mechanism that gives transformers their ability to handle long-range dependencies.
+**Self-attention.** For each token, the model computes three vectors: a Query (what this token is looking for), a Key (what this token offers), and a Value (what this token contributes). Attention scores are computed by taking the dot product of each Query against all Keys, applying softmax to produce weights, and summing the Values weighted by those scores. This means every token attends to every other token in the context window simultaneously: the mechanism that gives transformers their ability to handle long-range dependencies.
 
 **Multi-head attention.** Multiple attention heads run in parallel, each learning different types of relationships (syntactic, semantic, positional). Their outputs are concatenated and linearly projected.
 
 **Feed-forward layers.** After attention, each position passes through two linear transformations with a non-linear activation. This layer performs per-token computation independently, capturing local feature transformations.
 
-**Scale.** GPT-4 is estimated at over one trillion parameters (unconfirmed by OpenAI). Llama 2 70B uses 70 billion. Mistral 7B uses 7 billion, with grouped-query attention and sliding window attention for efficiency. Larger models generally exhibit better zero-shot and few-shot reasoning — the emergent capabilities that make them useful for tasks they were not explicitly trained on.
+**Scale.** GPT-4 is estimated at over one trillion parameters (unconfirmed by OpenAI). Llama 2 70B uses 70 billion. Mistral 7B uses 7 billion, with grouped-query attention and sliding window attention for efficiency. Larger models generally exhibit better zero-shot and few-shot reasoning: the emergent capabilities that make them useful for tasks they were not explicitly trained on.
 
 ## The 2023 Model Landscape
 
@@ -278,7 +278,7 @@ By late 2023, financial institutions had moved from internal experimentation to 
 
 **Customer service augmentation.** Banks deployed LLM-powered assistants for first-line customer queries, with human escalation for regulated advice. Key constraints: the model cannot give regulated advice, must not hallucinate product terms, and must be auditable.
 
-**KYC and AML narrative generation.** Summarising complex transaction patterns and customer profiles for analyst review — replacing what had been manual write-up work — emerged as a credible use case with lower hallucination risk because the model summarises provided data rather than generating novel claims.
+**KYC and AML narrative generation.** Summarising complex transaction patterns and customer profiles for analyst review، replacing what had been manual write-up work، emerged as a credible use case with lower hallucination risk because the model summarises provided data rather than generating novel claims.
 
 ## The Risks That Production Exposed
 
@@ -288,15 +288,15 @@ Moving from demo to production in financial services surfaced a set of risks tha
 
 **Prompt injection.** Adversarial inputs embedded in documents or user messages can redirect model behaviour. In financial services, where LLMs process untrusted documents (contracts, emails, customer submissions), prompt injection is a production security risk, not a theoretical one.
 
-**Data leakage.** Models fine-tuned or prompted on confidential data can reproduce that data in output — a material risk for PII, trading positions, and client information. Architectural controls (private deployment, data-in-context management, output filtering) are required, not optional.
+**Data leakage.** Models fine-tuned or prompted on confidential data can reproduce that data in output: a material risk for PII, trading positions, and client information. Architectural controls (private deployment, data-in-context management, output filtering) are required, not optional.
 
 **Model provenance and auditability.** Regulators expect financial institutions to explain automated decisions. An LLM that produces a credit assessment without an auditable reasoning trail fails the explainability requirements of GDPR Article 22, the EU AI Act's high-risk AI provisions, and existing FCA model risk guidance.
 
-**Stale knowledge.** LLMs have training cutoffs. A model trained on data through early 2023 does not know about regulatory changes, rate decisions, or market events after that date — a significant limitation for real-time compliance or market commentary use cases without RAG or real-time retrieval.
+**Stale knowledge.** LLMs have training cutoffs. A model trained on data through early 2023 does not know about regulatory changes, rate decisions, or market events after that date: a significant limitation for real-time compliance or market commentary use cases without RAG or real-time retrieval.
 
 ## Governance Requirements Before Deployment
 
-Financial services practitioners operating in 2023 were not waiting for regulatory certainty before deploying — but leading institutions adopted model risk management (MRM) frameworks adapted from SR 11-7 and SS3/18 guidance:
+Financial services practitioners operating in 2023 were not waiting for regulatory certainty before deploying: but leading institutions adopted model risk management (MRM) frameworks adapted from SR 11-7 and SS3/18 guidance:
 
 **Model inventory and documentation.** LLMs deployed for business functions require documentation of training data provenance, fine-tuning methodology, known failure modes, and performance on domain-specific validation sets.
 
@@ -310,7 +310,7 @@ Financial services practitioners operating in 2023 were not waiting for regulato
 
 **What is the difference between a large language model and a foundation model?**
 
-A large language model (LLM) is a model trained on text data at scale to predict and generate language. A foundation model is a broader term for any large pre-trained model that can be adapted (fine-tuned or prompted) for multiple downstream tasks — including LLMs but also vision models, code models, and multimodal models. GPT-4 is both an LLM and a foundation model. DALL-E 3 is a foundation model but not an LLM. In practice, the terms are often used interchangeably when referring to text-generation systems.
+A large language model (LLM) is a model trained on text data at scale to predict and generate language. A foundation model is a broader term for any large pre-trained model that can be adapted (fine-tuned or prompted) for multiple downstream tasks: including LLMs but also vision models, code models, and multimodal models. GPT-4 is both an LLM and a foundation model. DALL-E 3 is a foundation model but not an LLM. In practice, the terms are often used interchangeably when referring to text-generation systems.
 
 **What is retrieval-augmented generation and why does it matter for financial services?**
 
@@ -318,11 +318,11 @@ RAG combines a language model with a retrieval system: rather than relying solel
 
 **How should financial institutions handle the EU AI Act in relation to generative AI deployments in 2023?**
 
-The EU AI Act was still in legislative process in 2023 (passed by the European Parliament in March 2024, entered into force August 2024). However, institutions with EU operations or EU customers were already assessing their pipelines. High-risk AI systems in credit scoring, employment decisions, and critical infrastructure require conformity assessments, human oversight mechanisms, and audit logging. General-purpose AI (GPAI) models — which includes foundation models like GPT-4 — have their own tier of requirements around transparency and systemic risk. Firms that began documentation and governance work in 2023 were better positioned for the implementation deadlines.
+The EU AI Act was still in legislative process in 2023 (passed by the European Parliament in March 2024, entered into force August 2024). However, institutions with EU operations or EU customers were already assessing their pipelines. High-risk AI systems in credit scoring, employment decisions, and critical infrastructure require conformity assessments, human oversight mechanisms, and audit logging. General-purpose AI (GPAI) models، which includes foundation models like GPT-4، have their own tier of requirements around transparency and systemic risk. Firms that began documentation and governance work in 2023 were better positioned for the implementation deadlines.
 
 **What is the practical difference between fine-tuning and prompt engineering for enterprise LLM deployments?**
 
-Fine-tuning modifies the model's weights by continuing training on domain-specific data — it teaches the model new knowledge and behavioural patterns. It requires labelled training data, compute budget, and ongoing maintenance as base models are updated. Prompt engineering (including few-shot examples and system prompts) shapes behaviour at inference time without changing weights — faster to implement and update, but bounded by what the base model already knows. For most 2023 financial services deployments, RAG plus prompt engineering was the preferred starting point; fine-tuning was reserved for cases where the model needed to learn proprietary terminology or adopt strict output formats.
+Fine-tuning modifies the model's weights by continuing training on domain-specific data: it teaches the model new knowledge and behavioural patterns. It requires labelled training data, compute budget, and ongoing maintenance as base models are updated. Prompt engineering (including few-shot examples and system prompts) shapes behaviour at inference time without changing weights: faster to implement and update, but bounded by what the base model already knows. For most 2023 financial services deployments, RAG plus prompt engineering was the preferred starting point; fine-tuning was reserved for cases where the model needed to learn proprietary terminology or adopt strict output formats.
 
 ## References
 

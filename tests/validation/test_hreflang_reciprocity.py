@@ -14,7 +14,7 @@ Also asserts:
   - every active non-EN language listed in ``_lang_registry`` is
     represented in *every* EN page's alternate set (a freshly-shipped
     language must rebuild every existing page so its hreflang gets
-    injected — this guard catches a forgotten rebuild)
+    injected: this guard catches a forgotten rebuild)
   - ``x-default`` is present on every paired page, and points at the
     EN canonical of that pair
 
@@ -24,7 +24,7 @@ Exits non-zero on any defect.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -61,9 +61,9 @@ def _url_to_local_path(url: str) -> str | None:
     return path.lstrip("/")
 
 
-def main() -> int:  # noqa: C901 — reciprocity validator is a sequential ladder
+def main() -> int:  # noqa: C901, reciprocity validator is a sequential ladder
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
 
     # Pass 1: gather alternates per page
@@ -78,11 +78,11 @@ def main() -> int:  # noqa: C901 — reciprocity validator is a sequential ladde
             alts[rel] = page_alts
 
     if not alts:
-        print("warn: no hreflang found anywhere — skipping reciprocity check", file=sys.stderr)
+        print("warn: no hreflang found anywhere, skipping reciprocity check", file=sys.stderr)
         return 0
 
     problems: list[str] = []
-    # Pass 2: reciprocity — every alternate must be reciprocated
+    # Pass 2: reciprocity, every alternate must be reciprocated
     for src, src_alts in alts.items():
         for tag, href in src_alts.items():
             if tag == "x-default":

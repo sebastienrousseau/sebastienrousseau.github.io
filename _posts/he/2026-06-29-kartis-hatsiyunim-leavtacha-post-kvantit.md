@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "שולחן דירקטוריון דיגיטלי מופשט נמס לסריגים קוונטיים — המחשת הממשל האסטרטגי הנדרש להעברת תשתית בנקאות הליבה לתקני FIPS 203 ו-204"
+banner_alt: "שולחן דירקטוריון דיגיטלי מופשט נמס לסריגים קוונטיים: המחשת הממשל האסטרטגי הנדרש להעברת תשתית בנקאות הליבה לתקני FIPS 203 ו-204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## סיכום
 
-הנכס הקריפטוגרפי של בנק Tier-1 כבר אינו עניינו של ה-CISO. הוא תשתית נאמנותית. NIST FIPS 203 ו-204 קובעים את האלגוריתמים; DORA סעיף 5 קובע את משטח האחריות; SM&CR מצמיד אותו למנהל בכיר נקוב בשם. כרטיס הציונים שלעיל — שלמות מצאי, חשיפת HNDL, התקדמות הגירה, זריזות קריפטוגרפית — מספק לדירקטוריון את ארבעת המספרים הדרושים לו לנהל את הנכס הזה מבלי שיצטרך לקרוא את הקוד הקריפטוגרפי.
+הנכס הקריפטוגרפי של בנק Tier-1 כבר אינו עניינו של ה-CISO. הוא תשתית נאמנותית. NIST FIPS 203 ו-204 קובעים את האלגוריתמים; DORA סעיף 5 קובע את משטח האחריות; SM&CR מצמיד אותו למנהל בכיר נקוב בשם. כרטיס הציונים שלעיל (שלמות מצאי, חשיפת HNDL, התקדמות הגירה, זריזות קריפטוגרפית) מספק לדירקטוריון את ארבעת המספרים הדרושים לו לנהל את הנכס הזה מבלי שיצטרך לקרוא את הקוד הקריפטוגרפי.
 
 המספר החשוב ביותר הוא חשיפת HNDL. כל רשומה מוצפנת מדור קודם היושבת בארכיון תשלומים סיטוניים היום, תהיה ניתנת לקריאה ביום שבו ייצא לראשונה מחשב קוונטי רלוונטי קריפטוגרפית. הספירה לאחור שקטה ואסימטרית: מגנים יכולים לפעול רק על הנתונים שברשותם, יריבים יכולים לפעול על נתונים שכבר חילצו לפני שנים. חוזה איגרת חוב תאגידית ל-30 שנה שהוצפן ב-RSA-2048 ב-2024 הוא חוזה המאבד את הבטחת הסודיות שלו ביום שבו ה-CRQC עולה לאוויר.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026 "KyberLib וההגירה הבנקאית הפוסט-קוונטית") ובני זמנו הופכים זאת מכתיבה מחדש של פלטפורמה רב-שנתית לשינוי תצורה. תפקיד הדירקטוריון אינו לכתוב את הקוד. תפקיד הדירקטוריון הוא לדרוש שמדד מוכנות הזריזות הקריפטוגרפית — שיעור אפליקציות הליבה מאחורי ממשק קריפטוגרפי מופשט — יחצה את ה-85% תוך שנים-עשר חודשים, ולקרוא את כרטיס הציונים הרבעוני.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026 "KyberLib וההגירה הבנקאית הפוסט-קוונטית") ובני זמנו הופכים זאת מכתיבה מחדש של פלטפורמה רב-שנתית לשינוי תצורה. תפקיד הדירקטוריון אינו לכתוב את הקוד. תפקיד הדירקטוריון הוא לדרוש שמדד מוכנות הזריזות הקריפטוגרפית, שיעור אפליקציות הליבה מאחורי ממשק קריפטוגרפי מופשט, יחצה את ה-85% תוך שנים-עשר חודשים, ולקרוא את כרטיס הציונים הרבעוני.
 
 <aside class="author-card" aria-label="אודות הכותב"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">טכנולוג בנקאות בכיר הכותב על AI יישומי, הגירה ל-ISO 20022, קריפטוגרפיה פוסט-קוונטית לשירותים פיננסיים והטרנספורמציה המבנית של תשלומים סיטוניים.</span><span class="author-credentials">למעלה מ-20 שנה ב-HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">נסקר לאחרונה <time datetime="2026-06-29">2026-06-29</time>.</p>

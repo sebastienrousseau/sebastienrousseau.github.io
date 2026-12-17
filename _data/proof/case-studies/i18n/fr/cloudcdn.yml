@@ -1,5 +1,7 @@
-title: "CloudCDN — schéma directeur open source pour le edge natif IA"
-banner_alt: "Infrastructure edge native IA — symbolisant la passerelle MCP zero-trust, la limitation de débit atomique par Durable Objects et le périmètre WebAuthn par passkeys que CloudCDN livre en implémentation de référence"
+title: "CloudCDN : schéma directeur open source pour le edge natif IA"
+category: "Infrastructure"
+kicker: "MCP · ZERO TRUST · DORA"
+banner_alt: "Infrastructure edge native IA : symbolisant la passerelle MCP zero-trust, la limitation de débit atomique par Durable Objects et le périmètre WebAuthn par passkeys que CloudCDN livre en implémentation de référence"
 sector: "Open source · Edge · Infrastructure IA"
 role: "Auteur et mainteneur"
 status: "En production, activement maintenu"
@@ -16,7 +18,7 @@ outcome_highlights:
 
 pull_quote: >
   « Une implémentation de référence open source qu'une équipe sécurité
-  peut lire, forker et signer — au lieu d'un PDF marketing. Limitation
+  peut lire, forker et signer : au lieu d'un PDF marketing. Limitation
   de débit atomique par Durable Objects, périmètre WebAuthn,
   provenance SLSA L3. »
 
@@ -25,7 +27,7 @@ problem: >
   API edge à grande échelle, les banques ont besoin d'un périmètre qui
   survit au trafic autonome sans sacrifier les preuves d'audit de niveau
   DORA. Les CDN existants proposent soit du langage marketing, soit des
-  plans opaques — aucun ne produit l'implémentation de référence qu'une
+  plans opaques : aucun ne produit l'implémentation de référence qu'une
   équipe sécurité peut lire, forker et signer.
 
 what_i_built: >
@@ -41,7 +43,7 @@ rigour:
   - metric: "Provenance de la chaîne d'approvisionnement"
     value: "Provenance de build SLSA niveau 3 et signature Sigstore"
   - metric: "Outils MCP livrés"
-    value: "42 outils — chaque appel journalisé avec preuves structurées"
+    value: "42 outils : chaque appel journalisé avec preuves structurées"
   - metric: "Limitation de débit"
     value: "Durable Objects atomiques (aucune condition de course, aucun double comptage)"
   - metric: "Authentification"
@@ -50,5 +52,11 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "Présenté dans l'article du 2026-06-11 : CloudCDN — An Open-Source Blueprint for the AI-Native Edge"
+  - "Présenté dans l'article du 2026-06-11 : CloudCDN, An Open-Source Blueprint for the AI-Native Edge"
   - "Cartographié sur l'article 5 de DORA, BCBS 239 et le risque opérationnel Bâle III"
+
+standards:
+  - "SLSA niveau 3"
+  - "WebAuthn (FIDO2)"
+  - "DORA, article 5"
+  - "BCBS 239"

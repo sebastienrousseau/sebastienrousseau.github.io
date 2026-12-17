@@ -30,7 +30,7 @@ only.
 - **`main` is the deploy.** There is no separate deploy artefact in the repo;
   whatever `build-audit` produces from `main` is what goes live.
 - **Never commit `docs/` or `public/`.** Both are `.gitignore`d. Commits carry
-  source only — `_posts/`, `_layouts/`, `_data/`, `scripts/` — plus
+  source only (`_posts/`, `_layouts/`, `_data/`, `scripts/`) plus
   `sigstore-bundles/` when a local signed build refreshed it (see ADR-0009).
 
 ## Consequences
@@ -41,7 +41,7 @@ only.
 - **+** Smaller repo, faster clones.
 - **−** The deployed output is not inspectable in the repo; you read it from
   the live site or a local `./build.sh`. This makes build **determinism** and
-  the validation gates (ADR-0003, the `tests/validation/` suite) load-bearing —
+  the validation gates (ADR-0003, the `tests/validation/` suite) load-bearing:
   if the build isn't reproducible, there's no committed artefact to fall back
   on. Rollback is therefore "revert source, let CI redeploy" (see
   `operations/rollback.md`), not "check out an old `docs/`".

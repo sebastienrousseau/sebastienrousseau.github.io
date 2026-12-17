@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Wọ́n díyelé ètò ìjáde DORA yín, wọn kò gbé e kalẹ̀. Ní January, iye náà yóò parẹ́.
 
-**Ní oṣù márùn-ún sí i, òfin yóò sọ ìwé owó tí ó mú kí jíjáde kúrò nínú àwọsánmà dàbí ohun tí a kò lè fojú inú rí di òdo, àwáwí tí ó tọ́jọ́ jùlọ nínú ìṣàkóso ewu ẹgbẹ́ kẹta yóò sì bá a lọ.** Láti ìgbà tí DORA ti bẹ̀rẹ̀ sí í ṣiṣẹ́, ó ti ń béèrè fún àwọn ọgbọ́n ìjáde fún àwọn iṣẹ́ ìmọ̀-ẹ̀rọ ìbánisọ̀rọ̀ tí ń ti àwọn iṣẹ́ pàtàkì tàbí kókó lẹ́yìn. Ọ̀pọ̀ àwọn báńkì ti kọ wọ́n sílẹ̀. Díẹ̀ ni ó ka owó rẹ̀, díẹ̀ sí i sì ni ó ṣe ìdánrawò rẹ̀, nítorí ìdáhùn òtítọ́ sí ìbéèrè náà "kí ni yóò gbà kí a tó lè lọ?" ní ìwé owó ìjáde dátà nínú tí kò sí ẹni tí ó fẹ́ gbé kalẹ̀ níwájú ìgbìmọ̀ ìnáwó. Láti **12 January 2027**, Òfin Dátà ti Ìṣọ̀kan Yúróòpù pa gbogbo owó ìyípadà olùpèsè rẹ́ pátápátá, pẹ̀lú owó ìjáde dátà. Èyí kò mú kí ìṣípòpadà rọrùn. Ó yọ ìdíwọ́ kan ṣoṣo tí a lè pè ní èyí tí a kò lè borí kúrò, láìjẹ́ pé ẹnikẹ́ni ní láti dán an wò bóyá bẹ́ẹ̀ ni ní tòótọ́ — bí ìdíwọ́ òwò bá sì kúrò, ohun tí ó ṣẹ́kù jẹ́ ìbéèrè ìmọ̀-ẹ̀rọ tí olùbójútó ní ẹ̀tọ́ láti rí ìdáhùn rẹ̀.
+**Ní oṣù márùn-ún sí i, òfin yóò sọ ìwé owó tí ó mú kí jíjáde kúrò nínú àwọsánmà dàbí ohun tí a kò lè fojú inú rí di òdo, àwáwí tí ó tọ́jọ́ jùlọ nínú ìṣàkóso ewu ẹgbẹ́ kẹta yóò sì bá a lọ.** Láti ìgbà tí DORA ti bẹ̀rẹ̀ sí í ṣiṣẹ́, ó ti ń béèrè fún àwọn ọgbọ́n ìjáde fún àwọn iṣẹ́ ìmọ̀-ẹ̀rọ ìbánisọ̀rọ̀ tí ń ti àwọn iṣẹ́ pàtàkì tàbí kókó lẹ́yìn. Ọ̀pọ̀ àwọn báńkì ti kọ wọ́n sílẹ̀. Díẹ̀ ni ó ka owó rẹ̀, díẹ̀ sí i sì ni ó ṣe ìdánrawò rẹ̀, nítorí ìdáhùn òtítọ́ sí ìbéèrè náà "kí ni yóò gbà kí a tó lè lọ?" ní ìwé owó ìjáde dátà nínú tí kò sí ẹni tí ó fẹ́ gbé kalẹ̀ níwájú ìgbìmọ̀ ìnáwó. Láti **12 January 2027**, Òfin Dátà ti Ìṣọ̀kan Yúróòpù pa gbogbo owó ìyípadà olùpèsè rẹ́ pátápátá, pẹ̀lú owó ìjáde dátà. Èyí kò mú kí ìṣípòpadà rọrùn. Ó yọ ìdíwọ́ kan ṣoṣo tí a lè pè ní èyí tí a kò lè borí kúrò, láìjẹ́ pé ẹnikẹ́ni ní láti dán an wò bóyá bẹ́ẹ̀ ni ní tòótọ́: bí ìdíwọ́ òwò bá sì kúrò, ohun tí ó ṣẹ́kù jẹ́ ìbéèrè ìmọ̀-ẹ̀rọ tí olùbójútó ní ẹ̀tọ́ láti rí ìdáhùn rẹ̀.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Ọ̀fẹ́ kò dọ́gba pẹ̀lú ìrọrùn.</strong> Òfin náà yọ owó náà kúrò, kì í ṣe àtúnkọ́ ètò ìkọ́lé. Ìgbẹ́kẹ̀lé lórí àwọn iṣẹ́ tí wọ́n ń ṣàkóso kò di ohun tí a lè gbé nítorí pé gbígbé ti di ọ̀fẹ́.</li>
   <li><strong>"Dán wọn wò tó" ni gbólóhùn tí ó ń bunijẹ.</strong> Àwọn ètò ìjáde tí a ti dán wò ni DORA béèrè, kì í ṣe èyí tí a kọ sílẹ̀, àwáwí òwò fún àlàfo náà sì ni a ń fà sẹ́yìn ní ọjọ́ tí a mọ̀.</li>
   <li><strong>Àwọn àdéhùn ni iṣẹ́ tí ó wà nítòsí.</strong> Àwọn ìlànà tí a kọ yí ètò ìgbà owó tí kò ní sí mọ́ ká gbọ́dọ̀ jẹ́ àtúnkọ ṣáájú àyíká ìsọdọ̀tun, kì í ṣe lẹ́yìn rẹ̀.</li>
-  <li><strong>Ìbéèrè tí kò tuni lára ni ìkójọpọ̀.</strong> Bí ìjáde bá ti wọ́n nísinsìnyí síbẹ̀ tí kò ṣeé gbẹ́kẹ̀lé, ìdí rẹ̀ jẹ́ ti ètò ìkọ́lé — èyí sì ni gan-an ohun tí àwọn olùbójútó ti ń béèrè.</li>
+  <li><strong>Ìbéèrè tí kò tuni lára ni ìkójọpọ̀.</strong> Bí ìjáde bá ti wọ́n nísinsìnyí síbẹ̀ tí kò ṣeé gbẹ́kẹ̀lé, ìdí rẹ̀ jẹ́ ti ètò ìkọ́lé: èyí sì ni gan-an ohun tí àwọn olùbójútó ti ń béèrè.</li>
 </ul>
 <p class="post-lead-related"><strong>Ìwé kíkà tí ó jọra:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA gbà yín lọ́wọ́ NIS2. Kò ní gbà yín lọ́wọ́ CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Ẹgbẹ́ pupa di ẹ̀wọ̀n ìpèsè tí a ń bójútó: kí ni ètò TLPT ti DORA ń béèrè ní tòótọ́</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Ọjọ́ kan ni, kì í ṣe ìtọ́sọ́nà.** Owó ìyípadà yóò parí ní 12 January 2027. Ẹ̀tọ́ lábẹ́ òfin láti yí padà, àti láti gba ìrànlọ́wọ́ ìmọ̀-ẹ̀rọ, ti wà ní ipa láti 12 September 2025.
 > - **Àwáwí ni a ń fà sẹ́yìn, kì í ṣe ìṣòro náà.** Iye owó ìjáde dátà kò jẹ́ ìdí kan ṣoṣo tí àwọn ètò ìjáde fi dúró ní ipò àbá rí. Ó jẹ́ ìdí tí kò béèrè pé kí ẹnikẹ́ni gbà pé ìṣòro ètò ìkọ́lé wà.
 > - **DORA ti béèrè ju ìwé lọ tẹ́lẹ̀.** Abala 28(8) ń béèrè fún àwọn ọgbọ́n ìjáde tí ó kún, tí a kọ sílẹ̀, tí a sì dán wò tó, tí a sì ń ṣàyẹ̀wò lóòrèkóòrè.
-> - **Ìbéèrè ìbójútó yí ìrísí padà.** Kì í ṣe "ṣé ẹ ní ètò ìjáde?" mọ́, bí kò ṣe "ẹ sọ fún wa pé owó ni ìdíwọ́ — ó ti lọ, nítorí náà ẹ fi ìdánrawò náà hàn wá."
+> - **Ìbéèrè ìbójútó yí ìrísí padà.** Kì í ṣe "ṣé ẹ ní ètò ìjáde?" mọ́, bí kò ṣe "ẹ sọ fún wa pé owó ni ìdíwọ́: ó ti lọ, nítorí náà ẹ fi ìdánrawò náà hàn wá."
 
 ## Kí ni ó ń yí padà ní tòótọ́ ní 12 January 2027
 
@@ -117,7 +117,7 @@ Láti **12 September 2025**, àwọn oníbàárà iṣẹ́ ìṣàkóso dátà 
 
 Láti ìgbà tí Òfin náà ti bẹ̀rẹ̀ sí í ṣiṣẹ́, ètò àsìkò ìyípadà ti fi ààlà sí ohun tí àwọn olùpèsè lè gbà. Nínú àsìkò yẹn, owó ìyípadà àti ìjáde kò lè kọjá owó tí olùpèsè ná ní tòótọ́ tí ó sì ní ìsopọ̀ tààrà pẹ̀lú ètò ìyípadà tí ó kàn. Kò sí èrè, kò sí ìdíyelé ọgbọ́n.
 
-Láti **12 January 2027**, lábẹ́ ìpèsè yíyọ kúrò díẹ̀díẹ̀ nínú Abala 29, a fi òfin de owó ìyípadà pátápátá. Èyí ní owó ìjáde dátà nínú — ìdíyelé gbígbé fún gigabyte kọ̀ọ̀kan tí ó ṣe iṣẹ́ jùlọ nínú mímú kí ìṣírò ìjáde dàbí ohun tí a kò lè rù.
+Láti **12 January 2027**, lábẹ́ ìpèsè yíyọ kúrò díẹ̀díẹ̀ nínú Abala 29, a fi òfin de owó ìyípadà pátápátá. Èyí ní owó ìjáde dátà nínú: ìdíyelé gbígbé fún gigabyte kọ̀ọ̀kan tí ó ṣe iṣẹ́ jùlọ nínú mímú kí ìṣírò ìjáde dàbí ohun tí a kò lè rù.
 
 Àbájáde mẹ́ta ni ó tẹ̀lé e lẹ́sẹ̀kẹsẹ̀, ọ̀kan ṣoṣo nínú wọn sì ni ó jẹ mọ́ owó.
 
@@ -141,11 +141,11 @@ Lábẹ́ rẹ̀, ààlà mẹ́ta tí ó le jù ni ó ń ṣe iṣẹ́ gidi n�
 
 | Ìdíwọ́ sí ìjáde | Ṣé a yọ ọ́ kúrò ní 12 January 2027? |
 |---|---|
-| Owó ìjáde àti ìyípadà | **Bẹ́ẹ̀ ni** — a fi òfin de pátápátá |
-| Àwọn ìlànà àdéhùn tí a kọ́ yí owó wọ̀nyẹn ká | Rárá — wọ́n nílò ìjíròrò tuntun |
-| Ìsopọ̀ pẹ̀lú àwọn iṣẹ́ tí wọ́n ń ṣàkóso | Rárá — àtúnkọ́ ètò, kì í ṣe gbígbé |
+| Owó ìjáde àti ìyípadà | **Bẹ́ẹ̀ ni**: a fi òfin de pátápátá |
+| Àwọn ìlànà àdéhùn tí a kọ́ yí owó wọ̀nyẹn ká | Rárá: wọ́n nílò ìjíròrò tuntun |
+| Ìsopọ̀ pẹ̀lú àwọn iṣẹ́ tí wọ́n ń ṣàkóso | Rárá: àtúnkọ́ ètò, kì í ṣe gbígbé |
 | Ìwúwo dátà nínú àyíká ìtúpalẹ̀ | Rárá |
-| Àìsí ìyípadà tí a ti ṣe ìdánrawò rẹ̀ | Rárá — iṣẹ́ náà nìyẹn |
+| Àìsí ìyípadà tí a ti ṣe ìdánrawò rẹ̀ | Rárá: iṣẹ́ náà nìyẹn |
 
 Ọwọ̀n kejì ni kókó náà. Ìlà kan ṣoṣo ni ó yí padà, ó sì jẹ́ ìlà tí ó ti ń dúró fún gbogbo àwọn yòókù.
 
@@ -153,7 +153,7 @@ Lábẹ́ rẹ̀, ààlà mẹ́ta tí ó le jù ni ó ń ṣe iṣẹ́ gidi n�
 
 Ojúṣe tí a ń ṣí payá níbí kì í ṣe tuntun, ó sì ń béèrè ju bí a ṣe sábà ń tọ́jú rẹ̀ lọ.
 
-Abala 28(8) ń béèrè pé kí àwọn ilé-iṣẹ́ ìnáwó gbé àwọn ọgbọ́n ìjáde kalẹ̀ fún àwọn iṣẹ́ ìmọ̀-ẹ̀rọ ìbánisọ̀rọ̀ tí ń ti àwọn iṣẹ́ pàtàkì tàbí kókó lẹ́yìn. Àwọn ọgbọ́n wọ̀nyí gbọ́dọ̀ ka ìṣubú olùpèsè, ìdínkù ìdára iṣẹ́, ìdàrúdàpọ̀ òwò láti inú ìpèsè tí kò tó, àti àwọn ewu pàtàkì sí ìfijíṣẹ́ iṣẹ́ láìdábọ̀. Àwọn ètò gbọ́dọ̀ kún, kí a kọ wọ́n sílẹ̀, kí a sì — gbólóhùn tí ó ṣe pàtàkì — **dán wọn wò tó kí a sì ṣàyẹ̀wò wọn lóòrèkóòrè**.
+Abala 28(8) ń béèrè pé kí àwọn ilé-iṣẹ́ ìnáwó gbé àwọn ọgbọ́n ìjáde kalẹ̀ fún àwọn iṣẹ́ ìmọ̀-ẹ̀rọ ìbánisọ̀rọ̀ tí ń ti àwọn iṣẹ́ pàtàkì tàbí kókó lẹ́yìn. Àwọn ọgbọ́n wọ̀nyí gbọ́dọ̀ ka ìṣubú olùpèsè, ìdínkù ìdára iṣẹ́, ìdàrúdàpọ̀ òwò láti inú ìpèsè tí kò tó, àti àwọn ewu pàtàkì sí ìfijíṣẹ́ iṣẹ́ láìdábọ̀. Àwọn ètò gbọ́dọ̀ kún, kí a kọ wọ́n sílẹ̀, kí a sì, gbólóhùn tí ó ṣe pàtàkì, **dán wọn wò tó kí a sì ṣàyẹ̀wò wọn lóòrèkóòrè**.
 
 "Dán wọn wò tó" ni ìlànà tí ó ṣòro nígbà gbogbo. Ìwé tí ó ṣàpèjúwe ìṣípòpadà kì í ṣe ẹ̀rí pé ìṣípòpadà náà ṣeé ṣe láàrin àsìkò tí a lè fi ara dà. Ìrètí ìbójútó dá lórí agbára, kì í ṣe lórí ìwé.
 
@@ -182,7 +182,7 @@ Láti inú èyí, iṣẹ́ ọ̀tọ̀ kan yọ jáde pẹ̀lú ọjọ́ ìpar
 
 Àǹfààní kan wà tí kò tuni lára tí ó yẹ kí a dárúkọ, nítorí ọjọ́ January yóò tì í jáde sí gbangba.
 
-Bí ìyípadà bá jẹ́ ọ̀fẹ́ tí ìjáde sì ṣì kò ṣeé gbẹ́kẹ̀lé, nígbà náà owó kò jẹ́ ààlà tí ó ń dè rí. Ààlà tí ó ń dè ni ìkójọpọ̀ — iṣẹ́ pàtàkì kan tí ó jókòó lórí olùpèsè tí a kò lè fi sílẹ̀ ní ìṣe, èyí sì ni gan-an ipò tí ètò ẹgbẹ́ kẹta ti DORA wà láti ṣí payá, àti ìdí tí a fi ń yan àwọn olùpèsè ẹgbẹ́ kẹta pàtàkì tí a sì ń bójútó wọn.
+Bí ìyípadà bá jẹ́ ọ̀fẹ́ tí ìjáde sì ṣì kò ṣeé gbẹ́kẹ̀lé, nígbà náà owó kò jẹ́ ààlà tí ó ń dè rí. Ààlà tí ó ń dè ni ìkójọpọ̀: iṣẹ́ pàtàkì kan tí ó jókòó lórí olùpèsè tí a kò lè fi sílẹ̀ ní ìṣe, èyí sì ni gan-an ipò tí ètò ẹgbẹ́ kẹta ti DORA wà láti ṣí payá, àti ìdí tí a fi ń yan àwọn olùpèsè ẹgbẹ́ kẹta pàtàkì tí a sì ń bójútó wọn.
 
 Èyí kì í ṣe àríyànjiyàn fún mímú àwọn iṣẹ́ padà sílé. Àwọsánmà ṣì jẹ́ ìdáhùn tí ó tọ́ fún ọ̀pọ̀ ohun tí àwọn báńkì ń ṣàkóso, ìjáde tí a ṣe ní àìdára sì burú ju ìgbẹ́kẹ̀lé tí a ṣàkóso dáadáa lọ. Ó jẹ́ àríyànjiyàn fún mímọ̀ èwo nínú ipò méjèèjì ni ẹ wà, àti fún agbára láti fi hàn. Ilé-iṣẹ́ tí ó lè sọ pé "a dán ìjáde apá kan iṣẹ́ yìí wò, ó gba ọ̀sẹ̀ mọ́kànlá, èyí sì ni ohun tí ó bàjẹ́" wà nínú ìjíròrò ìbójútó tí ó yàtọ̀ pátápátá sí ilé-iṣẹ́ tí ó ń mú ìwé ojú-ewé ogójì àti ìṣírò kan jáde.
 
@@ -192,13 +192,13 @@ Bí ìyípadà bá jẹ́ ọ̀fẹ́ tí ìjáde sì ṣì kò ṣeé gbẹ́k�
 
 Ìgbésẹ̀ márùn-ún, èyí àkọ́kọ́ sì kì í ṣe àyẹ̀wò àdéhùn.
 
-1. **Yan iṣẹ́ pàtàkì tàbí kókó kan kí ẹ sì ka owó ìjáde ní òtítọ́ — nísinsìnyí, ní àwọn iye àtijọ́.** Ẹ fẹ́ nọ́mbà náà nígbà tí ìjáde ṣì ní iye, nítorí ó sọ fún yín iye tí ìṣiyèméjì yín jẹ́ ti owó ní tòótọ́. Ní ọ̀pọ̀ ìgbà ìdáhùn ni: kéré ju bí gbogbo ènìyàn ṣe rò lọ.
+1. **Yan iṣẹ́ pàtàkì tàbí kókó kan kí ẹ sì ka owó ìjáde ní òtítọ́: nísinsìnyí, ní àwọn iye àtijọ́.** Ẹ fẹ́ nọ́mbà náà nígbà tí ìjáde ṣì ní iye, nítorí ó sọ fún yín iye tí ìṣiyèméjì yín jẹ́ ti owó ní tòótọ́. Ní ọ̀pọ̀ ìgbà ìdáhùn ni: kéré ju bí gbogbo ènìyàn ṣe rò lọ.
 2. **Ẹ ṣe ìdánrawò ìjáde apá kan.** Kì í ṣe gbogbo àyíká náà. Iṣẹ́ kan, ìgbẹ́kẹ̀lé kan, ìdápadà kan sí olùpèsè kejì tàbí sí ohun èlò yín, pẹ̀lú aago tí ń sáré. Àbájáde rẹ̀ ni àsìkò kan àti àkọsílẹ̀ àṣìṣe, èyí sì ni ohun tí "dán wò tó" ń béèrè.
 3. **Ẹ ṣe àkọsílẹ̀ àwọn ìlànà tí yóò kú ní January.** Owó ìyípadà, ìdíyelé ìjáde, àti ojúṣe ìrànlọ́wọ́ tí a ṣe déédé sí wọn. Ẹ fi àwọn àtúnṣe sínú àyíká ìsọdọ̀tun dípò kí ẹ fi àwọn ìlànà tí a kò lè fipá múlò sílẹ̀ ní ipa nítorí ìṣiwọ́.
 4. **Ẹ ya gbígbé kúrò lọ́wọ́ àtúnkọ, fún iṣẹ́ kọ̀ọ̀kan.** Ọwọ̀n méjì. Kí ni ó lè lọ bí ìjáde bá jẹ́ ọ̀fẹ́, àti kí ni yóò nílò àtúnkọ́. Ọwọ̀n kejì ni ojú-ọ̀nà ìjáde yín gidi, ó sì ni nọ́mbà tí ìgbìmọ̀ olùdarí kò tíì gbà rí.
 5. **Ẹ yan olùdarí fún agbára yìí láàrin àwọn ìdánwò.** Ìmúrasílẹ̀ ìjáde jẹ́ àbùdá ètò ìkọ́lé ìsinsìnyí, kì í ṣe ìwé pẹ̀lú ọjọ́ àyẹ̀wò. Láìsí olùdarí tí a dárúkọ, ó ń dínkù ní ìdákẹ́jẹ́ẹ́ pẹ̀lú gbogbo àyíká iṣẹ́ tí ó ń fi ìgbẹ́kẹ̀lé tuntun kún un.
 
-Ìtura ìlànà máa ń dé bí ohun kan tí a yọ kúrò. Èyí yọ nọ́mbà kan kúrò tí ó ti ń dúró fún àríyànjiyàn. Àwọn ilé-iṣẹ́ tí yóò burú jùlọ ní 2027 kì í ṣe àwọn tí ó ṣì wà lórí olùpèsè kan ṣoṣo — ọ̀pọ̀ ni yóò rí bẹ́ẹ̀. Àwọn ni tí ó lo ọdún méjì láti sọ fún àwọn olùbójútó pé owó ni ìdíwọ́, tí wọn kò sì ní ohun tí wọn yóò sọ ní January nígbà tí kò bá rí bẹ́ẹ̀ mọ́.
+Ìtura ìlànà máa ń dé bí ohun kan tí a yọ kúrò. Èyí yọ nọ́mbà kan kúrò tí ó ti ń dúró fún àríyànjiyàn. Àwọn ilé-iṣẹ́ tí yóò burú jùlọ ní 2027 kì í ṣe àwọn tí ó ṣì wà lórí olùpèsè kan ṣoṣo: ọ̀pọ̀ ni yóò rí bẹ́ẹ̀. Àwọn ni tí ó lo ọdún méjì láti sọ fún àwọn olùbójútó pé owó ni ìdíwọ́, tí wọn kò sì ní ohun tí wọn yóò sọ ní January nígbà tí kò bá rí bẹ́ẹ̀ mọ́.
 
 ## Àwọn Ìbéèrè Tí A Sábà Ń Bèèrè
 

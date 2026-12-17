@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for gen_projects render helpers — Phase 1.3.
+"""Unit coverage for gen_projects render helpers: Phase 1.3.
 
 gen_projects.py builds the /projects newsroom page. It was untested. Cover the
 logo heuristic and the featured/card block renderers, which decide the media
@@ -9,6 +9,8 @@ CSS class and assemble the card markup.
 """
 
 from __future__ import annotations
+
+import re
 
 import gen_projects as gp
 
@@ -66,3 +68,39 @@ def test_card_block_omits_eyebrow_and_renders_fields() -> None:
     assert 'class="newsroom-card-media logo"' in out
     assert "PainLib" in out and "A payments library." in out
     assert "Eyebrow Tag" not in out  # eyebrow intentionally unused on cards
+
+
+# --- store shelves ----------------------------------------------------------
+
+
+def test_catalogue_shelf_is_a_region_named_by_its_heading() -> None:
+    html = gp.section_block_anchored(gp.CATEGORIES[0])
+    heading = re.search(r'<h2 id="([^"]+)" class="cat-headline">', html)
+    assert heading, html[:200]
+    name = heading.group(1)
+    assert f'<section class="store-shelf" aria-labelledby="{name}">' in html
+    assert (
+        f'class="newsroom-grid cat-grid store-track" role="region" tabindex="0" '
+        f'aria-labelledby="{name}"'
+    ) in html
+    # Every product card is still the unchanged card block, which the 34
+    # locale catalogues match by position (build_translations/_projects.py).
+    for item in gp.CATEGORIES[0]["items"]:
+        assert gp.card_block(item) in html
+
+
+def test_shelf_headings_are_unique() -> None:
+    ids = [
+        re.search(r'<h2 id="([^"]+)"', gp.section_block_anchored(c)).group(1) for c in gp.CATEGORIES
+    ]
+    assert len(ids) == len(set(ids))
+
+
+def test_area_shelf_is_a_named_scrolling_region() -> None:
+    html = gp.setup_three_block()
+    assert '<section class="setup-three store-shelf" aria-labelledby="setup-three-heading">' in html
+    assert (
+        'class="areas-grid store-track store-track-feature" role="region" tabindex="0" '
+        'aria-labelledby="setup-three-heading"'
+    ) in html
+    assert html.count('<article class="area-card">') == len(gp.AREAS)

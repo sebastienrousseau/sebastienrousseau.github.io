@@ -10,7 +10,7 @@ its own Newsroom grid of cards.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -350,7 +350,7 @@ def section_block(cat: dict) -> str:
     return head + '\n\n<div class="newsroom-grid">\n\n' + cards + "\n\n</div>"
 
 
-# Three areas of practice — full-bleed alternating image/text panels
+# Three areas of practice: full-bleed alternating image/text panels
 # (Apple "section-content" pattern). Each panel lands on a dedicated
 # success-story page. `reverse` flips the image to the right.
 AREAS = [
@@ -464,7 +464,7 @@ def setup_hero_block() -> str:
     """Single eyebrow + CTA strip that sits directly below the layout's
     ap-hero (which already carries the page H1 + subtitle via frontmatter).
     Centered, no duplicate headline."""
-    # Rotating ending — pure CSS (no JS, CSP-safe). The animation is
+    # Rotating ending: pure CSS (no JS, CSP-safe). The animation is
     # aria-hidden; the <p> carries the full phrase as an aria-label for AT.
     # The first word repeats as a 5th cell so the loop resets seamlessly.
     words = ["banks.", "financial institutions.", "enterprise.", "small business."]
@@ -488,7 +488,7 @@ def proof_rail_block() -> str:
     """Apple-HIG proof rail. Reads _data/proof/metrics.json so the numbers
     stay in sync with the case-studies hub and the home-page stats. If the
     metrics file is missing or unreadable, render zero values rather than
-    breaking the build — postbuild link audit will surface the issue."""
+    breaking the build: postbuild link audit will surface the issue."""
     import json
 
     metrics_path = ROOT / "_data" / "proof" / "metrics.json"
@@ -519,7 +519,7 @@ def proof_rail_block() -> str:
     stars = _fmt("github_stars", "694")
     articles = _fmt("articles_signed", "115")
     years = _fmt("years_payments", "20+")
-    # Split each kpi-cell across multiple lines — SSG's custom-block parser
+    # Split each kpi-cell across multiple lines: SSG's custom-block parser
     # treats single-line <div class="x-y"> as a shortcode and replaces the
     # body with an error alert. Multi-line divs pass through as raw HTML.
     #
@@ -541,11 +541,11 @@ def _area_card_img(area: dict, *, eager: bool) -> str:
     """The card's image tag; the first card's is the page's LCP element.
 
     Lazy-loading it deferred the largest paint to 1.8 s and cost the page its
-    performance budget — 0.93 against a 0.94 floor, identical across all three
+    performance budget: 0.93 against a 0.94 floor, identical across all three
     Lighthouse runs, so not noise. It also left /projects/ with NO non-lazy
     image at all, which made postbuild's inject_lcp_preload find no LCP
     candidate: it took its "nothing to preload" path and left the layout's
-    preload pointing at a portrait this page never renders — a high-priority
+    preload pointing at a portrait this page never renders: a high-priority
     fetch of an unused image, competing with the real LCP.
 
     Eager-loading the first card fixes both halves, because it also gives
@@ -582,13 +582,25 @@ def setup_three_block() -> str:
         for i, a in enumerate(AREAS)
     ]
     return (
-        '<section class="setup-three" aria-labelledby="setup-three-heading">'
-        '<header class="setup-three-head">'
+        '<section class="setup-three store-shelf" aria-labelledby="setup-three-heading">'
+        '<header class="setup-three-head store-head">'
         '<p class="setup-three-kicker">BUILT FOR FINANCIAL SERVICES</p>'
         '<h2 id="setup-three-heading" class="setup-three-headline">Three areas of work. <span class="setup-three-headline-soft">Payments, security, and tooling.</span></h2>'
-        "</header>"
-        '<div class="areas-grid">' + "\n".join(cards) + "</div>"
-        "</section>"
+        "</header>\n"
+        + _track("areas-grid store-track store-track-feature", "setup-three-heading", cards)
+        + "</section>"
+    )
+
+
+def _track(classes: str, heading_id: str, cards: list[str]) -> str:
+    """A shelf of cards: a native horizontal scroller, keyboard-focusable and
+    named by its heading. main.js adds previous/next buttons; without
+    JavaScript it still scrolls by touch, trackpad and arrow keys. Multi-line
+    so SSG's custom-block parser passes the div through as raw HTML."""
+    return (
+        f'<div class="{classes}" role="region" tabindex="0" aria-labelledby="{heading_id}">\n\n'
+        + "\n\n".join(cards)
+        + "\n\n</div>\n"
     )
 
 
@@ -632,26 +644,33 @@ ANCHOR_MAP = {
 
 
 def section_block_anchored(cat: dict) -> str:
-    """Emit a centred section header (Apple Personal-Setup pattern) and a
-    uniform 3-up card grid for the catalogue."""
+    """One catalogue shelf: a left-aligned head (kicker, headline, lede) and
+    a scrolling track of product cards, in the pattern of a store page."""
     anchor = ANCHOR_MAP.get(cat["kicker"])
     id_attr = f' id="{anchor}"' if anchor else ""
+    heading_id = f"{anchor or 'cat'}-heading"
     head = (
-        f'<header class="cat-section-head"{id_attr}>'
+        f'<header class="cat-section-head store-head"{id_attr}>'
         f'<p class="cat-kicker">{cat["kicker"]}</p>'
-        f'<h2 class="cat-headline">{cat["title"]}</h2>'
+        f'<h2 id="{heading_id}" class="cat-headline">{cat["title"]}</h2>'
         + (f'<p class="cat-lede">{cat["lede"]}</p>' if cat.get("lede") else "")
         + "</header>"
     )
-    cards = "\n\n".join(card_block(i) for i in cat["items"])
-    return head + '\n\n<div class="newsroom-grid cat-grid">\n\n' + cards + "\n\n</div>"
+    cards = [card_block(i) for i in cat["items"]]
+    return (
+        f'<section class="store-shelf" aria-labelledby="{heading_id}">'
+        + head
+        + "\n\n"
+        + _track("newsroom-grid cat-grid store-track", heading_id, cards)
+        + "</section>"
+    )
 
 
 def main() -> None:
     import argparse
 
     parser = argparse.ArgumentParser(description="Rewrite the projects.md listing body.")
-    # `--dir` is REQUIRED, with no default — see ADR-0003. This generator
+    # `--dir` is REQUIRED, with no default: see ADR-0003. This generator
     # rewrites projects.md in place; defaulting to `_posts` meant a bare run
     # silently reverted committed source to the constants baked in above.
     # An intentional source regeneration must pass `--dir _posts` explicitly.
@@ -673,7 +692,9 @@ def main() -> None:
 
     body_parts = [
         # The hero (rotating animated title + CTAs) now lives in the project
-        # layout's ap-hero, so the body starts with the proof rail.
+        # layout's ap-hero, so the body starts with the proof rail. The
+        # "store" wrapper scopes the shelf design (design-system.css).
+        '<div class="store">',
         proof_rail_block(),
         setup_three_block(),
         '<section class="newsroom" id="catalog">',
@@ -682,6 +703,7 @@ def main() -> None:
     body_parts.append("</section>")
     body_parts.append(faq_block())
     body_parts.append(bottom_cta_block())
+    body_parts.append("</div>")
     body = "\n\n".join(body_parts) + "\n"
 
     src.write_text(head + "\n" + body)

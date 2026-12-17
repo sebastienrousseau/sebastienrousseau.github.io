@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "תחנת עבודה למפתח באור עמום — מסמלת dotfiles מודעי AI, ניתנים לשחזור ומאובטחים עבור שרתי MCP, חתימת SLSA, סודות age/SOPS ותאימות רב-shell"
+banner_alt: "תחנת עבודה למפתח באור עמום: מסמלת dotfiles מודעי AI, ניתנים לשחזור ומאובטחים עבור שרתי MCP, חתימת SLSA, סודות age/SOPS ותאימות רב-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "dotfiles מודעי AI הם דפוס תחנת עבודה מאובטחת וניתנת לשחזור לעידן MCP — תצורה דקלרטיבית באמצעות Chezmoi, סודות SOPS/age, מקור SLSA רמה 3, תאימות רב-shell וגבולות סנדבוקס תחומים לסוכני AI מקומיים."
+description: "dotfiles מודעי AI הם דפוס תחנת עבודה מאובטחת וניתנת לשחזור לעידן MCP: תצורה דקלרטיבית באמצעות Chezmoi, סודות SOPS/age, מקור SLSA רמה 3, תאימות רב-shell וגבולות סנדבוקס תחומים לסוכני AI מקומיים."
 format-detection: "telephone=no"
 hreflang: "he"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "dotfiles מודעי AI לתחנת עבודה מאובטחת למפתח"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "dotfiles מודעי AI ב-2026 מתייחסים לתחנת העבודה למפתח כאל תשתית שרשרת אספקה — תצורה דקלרטיבית מנוהלת ב-chezmoi עם מודעות MCP, גרסאות חתומות SLSA, סודות age/SOPS, הפעלה מתחת לשנייה ותאימות בין macOS/Linux/WSL."
+excerpt: "dotfiles מודעי AI ב-2026 מתייחסים לתחנת העבודה למפתח כאל תשתית שרשרת אספקה: תצורה דקלרטיבית מנוהלת ב-chezmoi עם מודעות MCP, גרסאות חתומות SLSA, סודות age/SOPS, הפעלה מתחת לשנייה ותאימות בין macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר">
-<p class="post-lead-tldr"><strong>תקציר.</strong> תחנת העבודה למפתח אינה עוד נקודת קצה בלבד; היא משתתפת פעילה בשרשרת האספקה של התוכנה וממשק ישיר למישור הבקרה המקומי של ה-AI. עוזרי AI מבוססי טרמינל ושרתי <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> מפעילים פקודות shell מקומיות, בוחנים מאגרים וקוראים קבצי תצורה רגישים ישירות. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles של Sebastien Rousseau</a> הוא מסגרת דקלרטיבית בקוד פתוח הבונה תחנות עבודה מאובטחות וניתנות לשחזור על פני macOS, Linux ו-Windows Subsystem for Linux (WSL) — תוך שילוב <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> ומקור בנייה ברמת SLSA Level 3 לבידוד סודות בטוח בזיכרון ולמסלולי הפעלה תחומים עבור מודלי AI מקומיים.</p>
+<p class="post-lead-tldr"><strong>תקציר.</strong> תחנת העבודה למפתח אינה עוד נקודת קצה בלבד; היא משתתפת פעילה בשרשרת האספקה של התוכנה וממשק ישיר למישור הבקרה המקומי של ה-AI. עוזרי AI מבוססי טרמינל ושרתי <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> מפעילים פקודות shell מקומיות, בוחנים מאגרים וקוראים קבצי תצורה רגישים ישירות. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles של Sebastien Rousseau</a> הוא מסגרת דקלרטיבית בקוד פתוח הבונה תחנות עבודה מאובטחות וניתנות לשחזור על פני macOS, Linux ו-Windows Subsystem for Linux (WSL): תוך שילוב <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> ומקור בנייה ברמת SLSA Level 3 לבידוד סודות בטוח בזיכרון ולמסלולי הפעלה תחומים עבור מודלי AI מקומיים.</p>
 <p class="post-lead-heading"><strong>נקודות מפתח</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>תחנות עבודה הן תשתית שרשרת אספקה.</strong> יש להתייחס לתצורות סביבת מפתח באותה קפדנות דקלרטיבית כמו לפריסות שרתי ייצור, תוך ביטול סחיפת תצורה ידנית.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 גישור בין תצורת תחנת עבודה דקלרטיבית לבין שרשראות אספקה מאובטחות של תוכנה בעידן של מודלי AI מקומיים וכלי מפתחים סוכניים.
 
-נקודת הייחוס בקוד פתוח למאמר זה היא [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — תצורת תחנת עבודה דקלרטיבית"). המאגר ממוצב כך: dotfiles דקלרטיביים ל-macOS, Linux ו-WSL, המציעים תאימות רב-shell, הפעלה מתחת לשנייה, גרסאות חתומות SLSA ותצורה מודעת AI/MCP.
+נקודת הייחוס בקוד פתוח למאמר זה היא [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: תצורת תחנת עבודה דקלרטיבית"). המאגר ממוצב כך: dotfiles דקלרטיביים ל-macOS, Linux ו-WSL, המציעים תאימות רב-shell, הפעלה מתחת לשנייה, גרסאות חתומות SLSA ותצורה מודעת AI/MCP.
 
 ## מדוע פרויקט הקוד פתוח הזה חשוב ב-2026
 
@@ -135,13 +135,13 @@ site_software: "Static Site Generator, Rust"
 
 אם לסביבה המקומית של המפתח חסרים גבולות מחמירים, כלי AI אוטונומיים אלה עלולים לקרוא בטעות נתונים אישיים רגישים, להדליף אישורי גישה לענן ל-APIs ציבוריים של LLM, או להפעיל חבילות זדוניות במהלך בנייה אוטומטית.
 
-תחת תקנת החוסן התפעולי הדיגיטלי (DORA) ומסגרת אבטחת הסייבר של NIST (CSF) 2.0, מוסדות פיננסיים מחויבים משפטית לאמת את המקור ואת שלמות האבטחה של כל מכשיר הניגש לשרשרת האספקה של התוכנה. "מחשבי snowflake" — תצורות שהוגדרו ידנית, לא נבדקו ועברו סחיפה — אינם עוד תואמים לתקני הבנקאות הגלובליים.
+תחת תקנת החוסן התפעולי הדיגיטלי (DORA) ומסגרת אבטחת הסייבר של NIST (CSF) 2.0, מוסדות פיננסיים מחויבים משפטית לאמת את המקור ואת שלמות האבטחה של כל מכשיר הניגש לשרשרת האספקה של התוכנה. "מחשבי snowflake" (תצורות שהוגדרו ידנית, לא נבדקו ועברו סחיפה) אינם עוד תואמים לתקני הבנקאות הגלובליים.
 
 [Dotfiles של Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) פותר את הבעיה הזו. זוהי מסגרת ניהול תחנת עבודה דקלרטיבית בקוד פתוח, המבססת תחנות עבודה מפתחים מאובטחות וניתנות לשחזור. על ידי אכיפת קו בסיס תצורה סטנדרטי וניתן לביקורת, הפרויקט מספק תשואה גבוהה על חוסן (Return on Resilience, RoR), מקצר את זמן קליטת המפתחים משבועות לשעות ומגן על שרשראות אספקה פיננסיות רגישות מפני פגיעות בנקודות קצה.
 
 ## עדשת ארכיטקטורת תחנת העבודה מודעת ה-AI 2026
 
-מסגרת ה-dotfiles פועלת כמנהל סביבה דקלרטיבי ומאובטח — כל ה-shells, הכלים והסודות המקומיים מנוהלים, נבדקים ומבודדים באופן שיטתי:
+מסגרת ה-dotfiles פועלת כמנהל סביבה דקלרטיבי ומאובטח: כל ה-shells, הכלים והסודות המקומיים מנוהלים, נבדקים ומבודדים באופן שיטתי:
 
 | שכבה | החלטת תכנון | מדוע זה חשוב | סיכון בטיפול שגוי |
 |---|---|---|---|
@@ -165,7 +165,7 @@ site_software: "Static Site Generator, Rust"
 
 ## מדוע תצורה דקלרטיבית היא ליבת אבטחת תחנת העבודה
 
-גישות מסורתיות להגדרת תחנת עבודה למפתח הן ידניות מאוד, ומובילות ל"מחשבי snowflake" — סביבות שבהן תצורות סוחפות עם הזמן כאשר מפתחים מתקינים כלים מותאמים אישית, מתאימים משתנים ומשנים סקריפטים מקומיים. סחיפה זו יוצרת מספר פגיעויות קריטיות:
+גישות מסורתיות להגדרת תחנת עבודה למפתח הן ידניות מאוד, ומובילות ל"מחשבי snowflake": סביבות שבהן תצורות סוחפות עם הזמן כאשר מפתחים מתקינים כלים מותאמים אישית, מתאימים משתנים ומשנים סקריפטים מקומיים. סחיפה זו יוצרת מספר פגיעויות קריטיות:
 
 1. **תצורות צל לא מתועדות.** מחשבים סוחפים מריצים לעתים קרובות חבילות תוכנה מיושנות ופגיעות או סקריפטים מקומיים העוקפים את כלי האבטחה התאגידיים.
 2. **דליפת סודות.** מפתחים מקודדים תכופות מפתחות API, אסימוני GitHub או אישורי גישה ל-AWS ישירות לתוך סקריפטים בטקסט גלוי או פרופילי shell, מה שהופך אותם פגיעים מאוד לגניבה.
@@ -250,7 +250,7 @@ MCP הוא תקן פתוח המאפשר למודלי AI להפעיל בבטחה 
 
 **אילו shells המסגרת תומכת?**
 
-Bash, Zsh, Fish, Nushell ו-PowerShell — עם תאימות על פני macOS, Linux ו-WSL כך שהתנהגות הפקודה נשארת זהה ללא קשר לטרמינל שהמפתח פותח.
+Bash, Zsh, Fish, Nushell ו-PowerShell: עם תאימות על פני macOS, Linux ו-WSL כך שהתנהגות הפקודה נשארת זהה ללא קשר לטרמינל שהמפתח פותח.
 
 ## הפניות
 

@@ -58,7 +58,7 @@ Trotz seines Wachstums steht Bitcoin vor mehreren Herausforderungen: Volatilitä
 
 Die dezentrale Natur von Bitcoin erschwert eine umfassende Regulierung, und das Fehlen klarer rechtlicher Rahmenbedingungen behindert die institutionelle Adoption in vielen Ländern. Darüber hinaus bleiben Benutzerfreundlichkeit und Schlüsselverwaltung für Privatanwender Hürden im Alltag.
 
-Bemühungen, diese Herausforderungen anzugehen — etwa durch die Erkundung von Alternativen wie Proof-of-Stake — sind entscheidend für das anhaltende Wachstum und die langfristige Bedeutung von Bitcoin.
+Bemühungen, diese Herausforderungen anzugehen, etwa durch die Erkundung von Alternativen wie Proof-of-Stake, sind entscheidend für das anhaltende Wachstum und die langfristige Bedeutung von Bitcoin.
 
 ## Regulierung
 

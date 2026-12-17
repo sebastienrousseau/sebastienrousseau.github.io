@@ -108,7 +108,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Xuất bản giờ đây là một vành đai rủi ro vận hành.** Theo DORA, Đạo luật Khả năng Tiếp cận Châu Âu và GDPR, mọi tài sản hướng ra công chúng đều là một điểm xâm nhập tiềm tàng cho việc xâm phạm chuỗi cung ứng, phá hoại giao diện và phơi nhiễm pháp lý. Một mô hình tại thời điểm biên dịch thu hẹp vành đai đó bằng cách từ chối đầu ra không tuân thủ trước khi nó được phát hành.
 > - **Các yếu tố khác biệt của engine được trình biên dịch thực thi, không phải là những kỳ vọng trên giấy tờ.** `forbid(unsafe_code)` trên toàn workspace, SRI SHA-256/384 thực thụ, trích xuất CSP tự động và một cổng WCAG 2.2 AA tại thời điểm build biến bảo mật và khả năng tiếp cận từ kiểm toán hậu kỳ thành các lỗi build cứng.
 > - **Phiên bản 0.0.41 có khoảng cách giữa tài liệu và mã.** Minify gốc, build tăng dần qua đồ thị phụ thuộc và hỗ trợ AVIF được mô tả nhưng không hoạt động; bài viết chỉ đích danh từng khoảng trống với vị trí mã nguồn chính xác.
-> - **Con đường tới 1.0 là một trình tự, không phải danh sách mong ước.** Độ bền vững trước (0.0.42), rồi tính đúng đắn của build tăng dần (0.1.0), rồi các năng lực doanh nghiệp — hộp cát WASM, tìm kiếm ngữ nghĩa cục bộ và nguồn gốc xuất xứ SLSA có thể xác minh — mà một bên mua chịu sự quản lý yêu cầu (1.0.0).
+> - **Con đường tới 1.0 là một trình tự, không phải danh sách mong ước.** Độ bền vững trước (0.0.42), rồi tính đúng đắn của build tăng dần (0.1.0), rồi các năng lực doanh nghiệp (hộp cát WASM, tìm kiếm ngữ nghĩa cục bộ và nguồn gốc xuất xứ SLSA có thể xác minh) mà một bên mua chịu sự quản lý yêu cầu (1.0.0).
 
 ## Những thế mạnh hiện tại
 
@@ -262,12 +262,12 @@ Pipeline LLM cục bộ (`src/plugins/llm.rs`) gọi binary `curl` của máy ch
 
 ## Tài liệu tham khảo
 
-- [Cloudflare, *lol-html: Bộ ghi lại HTML streaming có độ trễ đầu ra thấp*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — bộ ghi lại HTML streaming") ⧉. [Bộ ghi lại HTML kiểu streaming, zero-copy được đề xuất để thay thế thao tác chuỗi mong manh trong giai đoạn 0.1.0.]
-- [W3C, *Nguyên tắc Tiếp cận Nội dung Web (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — Khuyến nghị WCAG 2.2") ⧉. [Các tiêu chí thành công Mức AA được cổng khả năng tiếp cận tại thời điểm biên dịch thực thi.]
-- [Liên minh Châu Âu, *Quy định (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Đạo luật Khả năng Phục hồi Vận hành Số") ⧉. [Các điều khoản về quản lý rủi ro ICT và khả năng phục hồi mà tư thế bảo mật ánh xạ tới.]
-- [OpenSSF, *Các mức chuỗi cung ứng cho tạo phẩm phần mềm (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — đặc tả v1.0") ⧉. [Khung nguồn gốc xuất xứ build được nhắm tới cho chứng thực Mức 3 có thể xác minh ở 1.0.]
-- [Armin Ronacher, *Engine template MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja — engine Jinja2 tối giản cho Rust") ⧉. [Engine ít phụ thuộc đã thay thế Tera và cắt gọn cây phụ thuộc bắc cầu.]
-- [CycloneDX, *Đặc tả Danh mục Nguyên vật liệu Phần mềm v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — đặc tả SBOM v1.5") ⧉. [Định dạng SBOM được phát ra trên mỗi lần build để kiểm toán chuỗi cung ứng.]
-- [Liên minh Châu Âu, *Chỉ thị (EU) 2019/882 (Đạo luật Khả năng Tiếp cận Châu Âu)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Đạo luật Khả năng Tiếp cận Châu Âu") ⧉. [Nghĩa vụ về khả năng tiếp cận mà cổng WCAG tại thời điểm build được thiết kế để thỏa mãn.]
+- [Cloudflare, *lol-html: Bộ ghi lại HTML streaming có độ trễ đầu ra thấp*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: bộ ghi lại HTML streaming") ⧉. [Bộ ghi lại HTML kiểu streaming, zero-copy được đề xuất để thay thế thao tác chuỗi mong manh trong giai đoạn 0.1.0.]
+- [W3C, *Nguyên tắc Tiếp cận Nội dung Web (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: Khuyến nghị WCAG 2.2") ⧉. [Các tiêu chí thành công Mức AA được cổng khả năng tiếp cận tại thời điểm biên dịch thực thi.]
+- [Liên minh Châu Âu, *Quy định (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Đạo luật Khả năng Phục hồi Vận hành Số") ⧉. [Các điều khoản về quản lý rủi ro ICT và khả năng phục hồi mà tư thế bảo mật ánh xạ tới.]
+- [OpenSSF, *Các mức chuỗi cung ứng cho tạo phẩm phần mềm (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: đặc tả v1.0") ⧉. [Khung nguồn gốc xuất xứ build được nhắm tới cho chứng thực Mức 3 có thể xác minh ở 1.0.]
+- [Armin Ronacher, *Engine template MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja: engine Jinja2 tối giản cho Rust") ⧉. [Engine ít phụ thuộc đã thay thế Tera và cắt gọn cây phụ thuộc bắc cầu.]
+- [CycloneDX, *Đặc tả Danh mục Nguyên vật liệu Phần mềm v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: đặc tả SBOM v1.5") ⧉. [Định dạng SBOM được phát ra trên mỗi lần build để kiểm toán chuỗi cung ứng.]
+- [Liên minh Châu Âu, *Chỉ thị (EU) 2019/882 (Đạo luật Khả năng Tiếp cận Châu Âu)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: Đạo luật Khả năng Tiếp cận Châu Âu") ⧉. [Nghĩa vụ về khả năng tiếp cận mà cổng WCAG tại thời điểm build được thiết kế để thỏa mãn.]
 
 *Rà soát lần cuối tháng 7 năm 2026. Phân tích gốc dựa trên việc rà soát mã nguồn `static-site-generator` tại v0.0.41; các nguồn được trích dẫn, không tái tạo. Số phiên bản và trạng thái tính năng thay đổi nhanh, hãy kiểm chứng lại với kho lưu trữ trước khi tái bản. Cấp phép theo CC-BY-4.0.*

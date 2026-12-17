@@ -111,7 +111,7 @@ Esto cambia la carga de la prueba. Un banco ya no puede decir que una caída de 
 
 ### 1. Kubernetes como capa operativa
 
-Kubernetes aporta a los bancos automatización del despliegue, elasticidad, aplicación de políticas, orquestación de contenedores y una abstracción común entre nube privada, nube pública y entornos soberanos. Para las nuevas cargas de trabajo —especialmente detección de fraude basada en IA, personalización en tiempo real, analítica de liquidez y reporting regulatorio— se ha convertido en el plano de control natural ([Red Hat](https://www.redhat.com/en/resources/bridge-legacy-vms-banking-overview "Cerrando la brecha entre las VM heredadas y la banca cloud-nativa")).
+Kubernetes aporta a los bancos automatización del despliegue, elasticidad, aplicación de políticas, orquestación de contenedores y una abstracción común entre nube privada, nube pública y entornos soberanos. Para las nuevas cargas de trabajo (especialmente detección de fraude basada en IA, personalización en tiempo real, analítica de liquidez y reporting regulatorio) se ha convertido en el plano de control natural ([Red Hat](https://www.redhat.com/en/resources/bridge-legacy-vms-banking-overview "Cerrando la brecha entre las VM heredadas y la banca cloud-nativa")).
 
 El error es tratar Kubernetes como destino. Para los bancos es el sustrato que sostiene una plataforma de desarrollador gobernada.
 

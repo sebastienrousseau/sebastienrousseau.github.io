@@ -65,3 +65,23 @@ it afterwards; that rewrite becomes a no-op.
   only in the per-locale feeds (`lastBuildDate` from the wall clock) and
   the changelog page (pull-request links read from git history, absent
   in the scratch checkout).
+
+## Amendment, 16 December 2026: the sync is suspended until the site sets the theme's keys
+
+ssg-themes renamed this theme to `themes/profile` (8043a8b) and made it
+anonymous (8aaf093): every site value in the layouts, from the brand
+name to the schema graph, is now a `{{key}}` filled from each page's
+front matter. This site sets none of those 72 keys, so flattening the
+theme over `_layouts/` would publish empty placeholders.
+
+Until the site supplies them, `_layouts/` is edited here.
+`make theme-sync` points at `themes/profile` and runs
+`scripts/dev/theme_sync.py`, which flattens into a scratch directory and
+refuses, writing nothing, while the theme needs a key the layouts do not
+use. The `layouts-theme` CI job asserts that refusal at a pinned theme
+commit instead of the strict drift check.
+
+The migration restores this ADR's decision: the site writes the keys
+into each page's build copy from one data file, the layout work made
+here since 8aaf093 moves into the theme as placeholders, and the CI job
+returns to failing on any difference between `_layouts/` and the theme.

@@ -27,11 +27,11 @@ Bu makale, her hat aşamasının teknik mimarisini, Azure API sözleşmelerini v
 
 Hattın beş ayrı aşaması vardır:
 
-1. **Yükleme** — kullanıcı, CherryPy web arayüzü üzerinden bir ses dosyası gönderir. CherryPy dosyayı geçici bir dizinde saklar ve bir iş kimliği döndürür.
-2. **Döküm** — Audio Analyser dosyayı Azure Batch Transcription REST API'sine gönderir. Toplu döküm eşzamansız olduğundan, uygulama iş durumu uç noktasını belirli aralıklarla yoklar ve devam etmeden önce `Succeeded` durumunu bekler.
-3. **NLP** — ham döküm metni, anahtar ifade çıkarımı, NER, duygu analizi ve dil algılama için Azure AI Language'e iletilir.
-4. **Çeviri** (isteğe bağlı) — bir hedef dil belirtilmişse döküm Azure Translator'a gönderilir ve NLP analizi çevrilmiş metin üzerinde yeniden çalıştırılır.
-5. **Çıktı** — sonuçlar seçilen çıktı biçimine (JSON, TXT veya SQLite) yazılır ve CherryPy web kullanıcı arayüzünde işlenir.
+1. **Yükleme**: kullanıcı, CherryPy web arayüzü üzerinden bir ses dosyası gönderir. CherryPy dosyayı geçici bir dizinde saklar ve bir iş kimliği döndürür.
+2. **Döküm**: Audio Analyser dosyayı Azure Batch Transcription REST API'sine gönderir. Toplu döküm eşzamansız olduğundan, uygulama iş durumu uç noktasını belirli aralıklarla yoklar ve devam etmeden önce `Succeeded` durumunu bekler.
+3. **NLP**: ham döküm metni, anahtar ifade çıkarımı, NER, duygu analizi ve dil algılama için Azure AI Language'e iletilir.
+4. **Çeviri** (isteğe bağlı): bir hedef dil belirtilmişse döküm Azure Translator'a gönderilir ve NLP analizi çevrilmiş metin üzerinde yeniden çalıştırılır.
+5. **Çıktı**: sonuçlar seçilen çıktı biçimine (JSON, TXT veya SQLite) yazılır ve CherryPy web kullanıcı arayüzünde işlenir.
 
 Python standart kütüphanesi dışındaki tek çalışma zamanı bağımlılıkları `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` ve `cherrypy`'dir. Tüm Azure kimlik bilgileri ortam değişkenlerinden okunur.
 
@@ -166,9 +166,9 @@ Evet. Çeviri, `--target-lang` CLI bayrağı veya web kullanıcı arayüzündeki
 
 ## Kaynakça
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. ve diğerleri. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; 2021'de güncellendi. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
 [00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Azure destekli konuşma analizi aracı"

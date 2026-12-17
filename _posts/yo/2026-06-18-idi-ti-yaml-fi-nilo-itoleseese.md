@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometry ilé-iṣẹ́ lábẹ́ ìmọ́lẹ̀ ńlá — àmì ipa NoyaLib gẹ́gẹ́ bí olùgbé ẹrù YAML parser Rust aláìléwu lábẹ́ CI, Kubernetes, MCP, àti ìṣètò àwọn iṣẹ́ ìnáwó"
+banner_alt: "Geometry ilé-iṣẹ́ lábẹ́ ìmọ́lẹ̀ ńlá: àmì ipa NoyaLib gẹ́gẹ́ bí olùgbé ẹrù YAML parser Rust aláìléwu lábẹ́ CI, Kubernetes, MCP, àti ìṣètò àwọn iṣẹ́ ìnáwó"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "YAML Parser Rust Aláìléwu fún AI, MCP & Ìnáwó"
 short_name: "sebastienrousseau"
-subtitle: "Ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu — NoyaLib — ń yí YAML 1.2 padà láti ìṣàmì ìrọ̀rùn sí pẹpẹ ìṣàkóso ìṣètò tó dára ní cryptography, tó bámu pẹ̀lú àpẹẹrẹ, fún àwọn aṣojú AI, MCP, Kubernetes, àti àwọn iṣẹ́ ìnáwó."
+subtitle: "Ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu, NoyaLib, ń yí YAML 1.2 padà láti ìṣàmì ìrọ̀rùn sí pẹpẹ ìṣàkóso ìṣètò tó dára ní cryptography, tó bámu pẹ̀lú àpẹẹrẹ, fún àwọn aṣojú AI, MCP, Kubernetes, àti àwọn iṣẹ́ ìnáwó."
 tags: "YAML parser Rust aláìléwu, NoyaLib, YAML 1.2, Rust aláìní unsafe, JSON Schema, MCP, WebAssembly, Kubernetes, DORA, BCBS 239, Basel III, àwọn iṣẹ́ ìnáwó, ààbò ẹ̀wọ̀n ìpèsè"
 theme-color: "0, 83, 191"
 title: "Ìdí Tí YAML Fi Nílò Ìtolẹ̀sẹẹsẹ Rust Aláìléwu fún AI, MCP, àti Àwọn Iṣẹ́ Ìnáwó ní 2026"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "YAML Parser Rust Aláìléwu fún AI, MCP & Ìnáwó"
 twitter_url: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026"
 
-excerpt: "NoyaLib jẹ́ ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu — odo bulọ́ọ̀kì unsafe, ìbámu 406/406 pẹ̀lú àpẹẹrẹ YAML 1.2, Concrete Syntax Tree aláìpàdánù, ìfọwọ́sí JSON Schema (Draft 2020-12), àti àwọn ìsopọ̀ MCP/WASM — tí a ṣe fún àwọn aṣojú AI, Kubernetes, CI/CD, àti pẹpẹ ìṣàkóso ìṣètò lẹ́yìn àwọn iṣẹ́ ìnáwó."
+excerpt: "NoyaLib jẹ́ ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu: odo bulọ́ọ̀kì unsafe, ìbámu 406/406 pẹ̀lú àpẹẹrẹ YAML 1.2, Concrete Syntax Tree aláìpàdánù, ìfọwọ́sí JSON Schema (Draft 2020-12), àti àwọn ìsopọ̀ MCP/WASM: tí a ṣe fún àwọn aṣojú AI, Kubernetes, CI/CD, àti pẹpẹ ìṣàkóso ìṣètò lẹ́yìn àwọn iṣẹ́ ìnáwó."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -103,20 +103,20 @@ site_software: "Static Site Generator, Rust"
 
 # Ìdí Tí YAML Fi Nílò Ìtolẹ̀sẹẹsẹ Rust Aláìléwu fún AI, MCP, àti Àwọn Iṣẹ́ Ìnáwó ní 2026
 
-Ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu ṣe pàtàkì nítorí pé YAML báyìí ni ó gbé àwọn ìṣàn CI/CD, àwọn manifest Kubernetes, àwọn òfin [Open Policy Agent](https://www.openpolicyagent.org/), àti àwọn ìforúkọsílẹ̀ irinṣẹ́ Model Context Protocol (MCP) — kí ìṣàlàyé parse aláìṣedéédéé kan ṣoṣo sì lè fọ́ ètò ìparí, ṣàmì àwọn ẹgbẹ́ ààbò ní àìtọ́, tàbí fún aṣojú AI àdúgbò ní ìyọ̀nda àìtọ́. [NoyaLib](https://github.com/sebastienrousseau/noyalib) jẹ́ ecosystem parsing àti ìfọwọ́sí [YAML 1.2](https://yaml.org/spec/1.2.2/) tí ó jẹ́ Rust mímọ́, tí kò ní unsafe, tí a ṣe láti jẹ́ kí ìṣètò yẹn jẹ́ aláìléwu láìfipá.
+Ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu ṣe pàtàkì nítorí pé YAML báyìí ni ó gbé àwọn ìṣàn CI/CD, àwọn manifest Kubernetes, àwọn òfin [Open Policy Agent](https://www.openpolicyagent.org/), àti àwọn ìforúkọsílẹ̀ irinṣẹ́ Model Context Protocol (MCP): kí ìṣàlàyé parse aláìṣedéédéé kan ṣoṣo sì lè fọ́ ètò ìparí, ṣàmì àwọn ẹgbẹ́ ààbò ní àìtọ́, tàbí fún aṣojú AI àdúgbò ní ìyọ̀nda àìtọ́. [NoyaLib](https://github.com/sebastienrousseau/noyalib) jẹ́ ecosystem parsing àti ìfọwọ́sí [YAML 1.2](https://yaml.org/spec/1.2.2/) tí ó jẹ́ Rust mímọ́, tí kò ní unsafe, tí a ṣe láti jẹ́ kí ìṣètò yẹn jẹ́ aláìléwu láìfipá.
 
 ## Ìdáhùn kíákíá
 
-**Kí ni NoyaLib ní gbólóhùn kan?** NoyaLib jẹ́ ecosystem parser àti ìfọwọ́sí YAML 1.2 ìmọ̀-ìpilẹ̀, Rust mímọ́, pẹ̀lú odo kóòdù `unsafe`, ìbámu àpẹẹrẹ 100% kọjá àpẹẹrẹ YAML aṣẹ́ 406-ìdánwò, Concrete Syntax Tree aláìpàdánù, àti ìfọwọ́sí [JSON Schema](https://json-schema.org/) àkókò-gidi — tí a ṣe láti jẹ́ kí ìṣètò aṣojú AI, MCP, Kubernetes, àti àwọn iṣẹ́ ìnáwó jẹ́ aláìléwu láìfipá.
+**Kí ni NoyaLib ní gbólóhùn kan?** NoyaLib jẹ́ ecosystem parser àti ìfọwọ́sí YAML 1.2 ìmọ̀-ìpilẹ̀, Rust mímọ́, pẹ̀lú odo kóòdù `unsafe`, ìbámu àpẹẹrẹ 100% kọjá àpẹẹrẹ YAML aṣẹ́ 406-ìdánwò, Concrete Syntax Tree aláìpàdánù, àti ìfọwọ́sí [JSON Schema](https://json-schema.org/) àkókò-gidi: tí a ṣe láti jẹ́ kí ìṣètò aṣojú AI, MCP, Kubernetes, àti àwọn iṣẹ́ ìnáwó jẹ́ aláìléwu láìfipá.
 
 ## Ìsọnísókí olùdarí
 
-YAML rí àìfojúsùn títí tí ìṣàlàyé parse aláìṣedéédéé tàbí ìrú àpẹẹrẹ kan yóò fi fọ́ ètò ìparí ìṣelọ́jà bíi bílíọ̀nù-dọ́là pupọ̀. Ní 2026, YAML jẹ́ àpẹẹrẹ de-facto fún àwọn ìṣàn [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), àwọn manifest [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), àwọn òfin [Open Policy Agent](https://www.openpolicyagent.org/), àti àwọn ìforúkọsílẹ̀ irinṣẹ́ Model Context Protocol (MCP). Àwọn parser ìbílẹ̀ aláìmọ́ — pẹ̀lú àwọn àìlera ìrántí àti parsing apanirun — jẹ́ ewu ààbò tí a kò lè gbà. NoyaLib jẹ́ ecosystem YAML 1.2 tó jẹ́ Rust mímọ́, aláìní unsafe: ìbámu àpẹẹrẹ 100% kọjá gbogbo àwọn ìdánwò àpẹẹrẹ aṣẹ́ 406, Concrete Syntax Tree (CST) aláìpàdánù tí ó pa àwọn àlàyé àti àyè mọ́, àti ìfọwọ́sí JSON Schema tí a kọ́ sínú. Àbájáde rẹ̀ ni YAML tí a tún ṣe gẹ́gẹ́ bí pẹpẹ ìṣàkóso ìṣètò tó ṣeé yẹ̀wò, aláìléwu, tí aṣojú sì lè wọlé.
+YAML rí àìfojúsùn títí tí ìṣàlàyé parse aláìṣedéédéé tàbí ìrú àpẹẹrẹ kan yóò fi fọ́ ètò ìparí ìṣelọ́jà bíi bílíọ̀nù-dọ́là pupọ̀. Ní 2026, YAML jẹ́ àpẹẹrẹ de-facto fún àwọn ìṣàn [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), àwọn manifest [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), àwọn òfin [Open Policy Agent](https://www.openpolicyagent.org/), àti àwọn ìforúkọsílẹ̀ irinṣẹ́ Model Context Protocol (MCP). Àwọn parser ìbílẹ̀ aláìmọ́, pẹ̀lú àwọn àìlera ìrántí àti parsing apanirun, jẹ́ ewu ààbò tí a kò lè gbà. NoyaLib jẹ́ ecosystem YAML 1.2 tó jẹ́ Rust mímọ́, aláìní unsafe: ìbámu àpẹẹrẹ 100% kọjá gbogbo àwọn ìdánwò àpẹẹrẹ aṣẹ́ 406, Concrete Syntax Tree (CST) aláìpàdánù tí ó pa àwọn àlàyé àti àyè mọ́, àti ìfọwọ́sí JSON Schema tí a kọ́ sínú. Àbájáde rẹ̀ ni YAML tí a tún ṣe gẹ́gẹ́ bí pẹpẹ ìṣàkóso ìṣètò tó ṣeé yẹ̀wò, aláìléwu, tí aṣojú sì lè wọlé.
 
 ## Àwọn àyọkà pàtàkì
 
 - **Ìṣètò jẹ́ kóòdù ìṣelọ́jà.** Faili YAML kan tó tì sí àìtọ́ lè ṣàmì àwọn ẹgbẹ́ ààbò cloud-native tàbí àwọn ìyọ̀nda aṣojú AI ní àìtọ́. NoyaLib ń bá YAML lò gẹ́gẹ́ bí àwọn iṣẹ́ pàtàkì.
-- **Apẹrẹ aláìní unsafe.** Tí a kọ́ pátápátá nínú Rust aláìléwu pẹ̀lú odo bulọ́ọ̀kì `unsafe`, NoyaLib ń pa àwọn àìlera ìpamọ́-ìrántí — buffer overflow, RCE — rẹ́ nínú àwọn ìpele parsing pàtàkì.
+- **Apẹrẹ aláìní unsafe.** Tí a kọ́ pátápátá nínú Rust aláìléwu pẹ̀lú odo bulọ́ọ̀kì `unsafe`, NoyaLib ń pa àwọn àìlera ìpamọ́-ìrántí (buffer overflow, RCE) rẹ́ nínú àwọn ìpele parsing pàtàkì.
 - **Ìbámu àpẹẹrẹ pípé 406/406.** Ó ń fọwọ́sí àwọn ìṣètò ní ọ̀nà tó dá lórí ìṣirò, ó ń pa ìyàtọ̀ parsing rẹ́, ó sì ń yọ ìyípadà ìṣẹ̀dá láàárín àyíká staging àti ìṣelọ́jà.
 - **Concrete Syntax Tree aláìpàdánù.** Yàtọ̀ sí àwọn parser ìbílẹ̀ tó ń sọ àwọn àlàyé àti ọ̀nà-ìkọ̀wé nù, NoyaLib ń pa àwọn àyè àti àkíyèsí mọ́, ó ń jẹ́ kí refactoring aládàṣe tó dá pa-padà tí àwọn aṣojú AI ń ṣe jẹ́ aláìléwu.
 - **Iye fiduciary ìpele-ìgbìmọ̀ olórí.** Ó so ìṣòkan ìṣètò pọ̀ pẹ̀lú [DORA Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) àti àwọn àmì owó-orí ewu-ìṣiṣẹ́ [Basel III](https://www.bis.org/bcbs/publ/d424.htm), tí ó ń dáàbò bo àwọn olùṣàkóso àgbà lòdì sí ọ̀ràn ti ara wọn.
@@ -129,12 +129,12 @@ Ní Òṣù Kẹfà 2026, àwọn ìṣètò IT ilé-iṣẹ́ ti pin gan-an, w�
 
 YAML ti di àpẹẹrẹ ìṣètò olùgbé ẹrù fún gbogbo ìtolẹ̀sẹẹsẹ ìmọ̀-ẹ̀rọ software ní fífẹsẹ̀mulẹ̀. Ó gbé àwọn ìṣàn continuous-integration (CI) tí ó ń ṣe àwọn ohun-ìṣẹ̀dá ìṣelọ́jà, àwọn manifest [Kubernetes](https://kubernetes.io/docs/concepts/overview/) tí ó ń ṣakoso àwọn ìkórè cloud-native àgbáyé, àti àwọn àpẹẹrẹ ìránṣẹ́ [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) tí ó ń fún àwọn aṣojú AI àdúgbò ní ìyọ̀nda láti ṣe àwọn iṣẹ́ àdúgbò.
 
-Àwọn parser YAML ìbílẹ̀ — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — gbé ewu ìṣàlàyé méjì:
+Àwọn parser YAML ìbílẹ̀: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): gbé ewu ìṣàlàyé méjì:
 
-1. **Àwọn àìlera ìfipá-mu ìṣe (ìṣòro "Norway").** Àwọn parser ìbílẹ̀ ń ṣe ìfipá-mu àwọn ọ̀rọ̀ aláìní àmì-ọ̀rọ̀ (kóòdù orílẹ̀-èdè `NO` di boolean `false`, `yes`/`no` bákan náà) — wo [àpẹẹrẹ boolean YAML 1.1 vs 1.2](https://yaml.org/type/bool.html) — tí ó ń fa àwọn àìlera ètò pàtàkì tàbí àwọn àìtọ́ ìṣètò ààbò aláìfọhùn.
+1. **Àwọn àìlera ìfipá-mu ìṣe (ìṣòro "Norway").** Àwọn parser ìbílẹ̀ ń ṣe ìfipá-mu àwọn ọ̀rọ̀ aláìní àmì-ọ̀rọ̀ (kóòdù orílẹ̀-èdè `NO` di boolean `false`, `yes`/`no` bákan náà): wo [àpẹẹrẹ boolean YAML 1.1 vs 1.2](https://yaml.org/type/bool.html): tí ó ń fa àwọn àìlera ètò pàtàkì tàbí àwọn àìtọ́ ìṣètò ààbò aláìfọhùn.
 2. **Àwọn ìfọwọ́kàn ìpamọ́-ìrántí.** Àwọn parser aláìmọ́ tí a kọ́ ní C/C++ ń jìyà àwọn ìfọwọ́kàn ìjò-ìrántí àti buffer overflow, tí ó lè fa RCE lórí àwọn olùpèsè ìṣẹ̀dá pàtàkì.
 
-[NoyaLib](https://github.com/sebastienrousseau/noyalib) ń yanjú àwọn àìnífẹ̀ẹ́ wọ̀nyí. Ó jẹ́ ecosystem parsing àti ìfọwọ́sí YAML 1.2 tó jẹ́ Rust mímọ́, aláìní unsafe. Nípa dída ìbámu àpẹẹrẹ pípé 406/406 dìde àti fífipá-mu ìfọwọ́sí JSON Schema lánàdá nígbà tí ó ń parse, NoyaLib ń fi **Return on Resilience (RoR)** gíga jíṣẹ́ — ó ń yọ ìdúró tí ìṣètò fa, ó sì ń dáàbò bo àwọn ẹ̀wọ̀n ìpèsè software ti ìpele-ìnáwó.
+[NoyaLib](https://github.com/sebastienrousseau/noyalib) ń yanjú àwọn àìnífẹ̀ẹ́ wọ̀nyí. Ó jẹ́ ecosystem parsing àti ìfọwọ́sí YAML 1.2 tó jẹ́ Rust mímọ́, aláìní unsafe. Nípa dída ìbámu àpẹẹrẹ pípé 406/406 dìde àti fífipá-mu ìfọwọ́sí JSON Schema lánàdá nígbà tí ó ń parse, NoyaLib ń fi **Return on Resilience (RoR)** gíga jíṣẹ́: ó ń yọ ìdúró tí ìṣètò fa, ó sì ń dáàbò bo àwọn ẹ̀wọ̀n ìpèsè software ti ìpele-ìnáwó.
 
 ## 02. Ojú Ìṣètò NoyaLib 2026
 
@@ -166,12 +166,12 @@ Láti tọ́jú ààbò pípé kọjá ohun ìní ìdàgbàsókè àti ìṣiṣ
 
 ## 04. Àṣìṣe Ìṣètò Parsing Aláìmọ́
 
-Àìlera pàtàkì kan nínú àwọn iṣẹ́ cloud-native ni *parsing aláìmọ́* — lílo àwọn parser tó ń sọ metadata ìṣẹ̀dá nù (àwọn àlàyé, àyè, ètò ìwé) tàbí ń ṣe ìfipá-mu ìṣe láìfọhùn nígbà ìṣẹ̀dá. Ìṣe yìí ń mú ewu ààbò gbígbóná méjì wá:
+Àìlera pàtàkì kan nínú àwọn iṣẹ́ cloud-native ni *parsing aláìmọ́*: lílo àwọn parser tó ń sọ metadata ìṣẹ̀dá nù (àwọn àlàyé, àyè, ètò ìwé) tàbí ń ṣe ìfipá-mu ìṣe láìfọhùn nígbà ìṣẹ̀dá. Ìṣe yìí ń mú ewu ààbò gbígbóná méjì wá:
 
 1. **Refactoring apanirun.** Nígbà tí olùrànlọ́wọ́ kóòdù AI tàbí irinṣẹ́ refactoring aládàṣe bá tún manifest deployment ṣe, àwọn parser ìbílẹ̀ ń sọ àwọn àlàyé àti ọ̀nà-ìkọ̀wé olùdàgbàsókè nù, tí ó ń pa ìṣèlò tí a nílò fún àwọn àyẹ̀wò ènìyàn àti ìwádìí lẹ́yìn ìṣẹ̀lẹ̀.
 2. **Àwọn ìyàtọ̀ parsing.** Tí àyíká staging bá ń lo parser tó dá lórí Python, tí ìṣelọ́jà sì ń lo parser tó dá lórí C, àwọn ìyàtọ̀ kéékèèké nínú ìbámu àpẹẹrẹ YAML 1.2 lè jẹ́ kí manifest staging tó tọ́ kùnà tàbí kí ó hùwà yàtọ̀ ní ìṣelọ́jà, tí ó ń dá àwọn àìlera ààbò ìpamọ́ sílẹ̀.
 
-**Concrete Syntax Tree (CST) aláìpàdánù** ti NoyaLib ń yanjú èyí. Ó ń pa gbogbo àyè, àlàyé, àti ìlà ìwé mọ́ nígbà yíká parse-àti-serialise. Àwọn olùrànlọ́wọ́ AI aládàṣe lè ṣàtúnṣe, refactor, kí wọ́n sì fi àwọn faili ìṣètò sí ile-iṣẹ́ pẹ̀lú pípa 100% àwọn àkíyèsí tí ènìyàn kọ mọ́ — àkọsílẹ̀ ìwádìí pípé.
+**Concrete Syntax Tree (CST) aláìpàdánù** ti NoyaLib ń yanjú èyí. Ó ń pa gbogbo àyè, àlàyé, àti ìlà ìwé mọ́ nígbà yíká parse-àti-serialise. Àwọn olùrànlọ́wọ́ AI aládàṣe lè ṣàtúnṣe, refactor, kí wọ́n sì fi àwọn faili ìṣètò sí ile-iṣẹ́ pẹ̀lú pípa 100% àwọn àkíyèsí tí ènìyàn kọ mọ́: àkọsílẹ̀ ìwádìí pípé.
 
 ## 05. Apẹrẹ Ìṣàn Ìṣètò AI Tó Dájú
 
@@ -212,11 +212,11 @@ graph TD
 
 ### Àwọn Báńkì Pàtàkì Àgbáyé (G-SIB)
 
-G-SIB ń ṣàkóso ẹgbẹẹgbẹ̀rún àwọn microservice àti àwọn ìṣàn deployment kọjá ọ̀pọ̀ orílẹ̀-èdè. Ìpèníjà àárín wọn ni mímú ìṣòkan ìṣètò dúró àti yíyọ ìyípadà ààbò kọjá àwọn ohun ìní cloud-native ńlá. Ìmúdúró lórí ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu bíi NoyaLib ń ṣe ìdánilójú pé gbogbo manifest Kubernetes, àwọn ìṣàn CI/CD, àti àwọn òfin ààbò ni a ti parse, tí a sì fọwọ́sí lábẹ́ ìpilẹ̀ kan ṣoṣo tó ní ìpamọ́-ìrántí — tí ó ń pa ewu àwọn ìṣètò "snowflake" aláìnídánwò rẹ́.
+G-SIB ń ṣàkóso ẹgbẹẹgbẹ̀rún àwọn microservice àti àwọn ìṣàn deployment kọjá ọ̀pọ̀ orílẹ̀-èdè. Ìpèníjà àárín wọn ni mímú ìṣòkan ìṣètò dúró àti yíyọ ìyípadà ààbò kọjá àwọn ohun ìní cloud-native ńlá. Ìmúdúró lórí ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu bíi NoyaLib ń ṣe ìdánilójú pé gbogbo manifest Kubernetes, àwọn ìṣàn CI/CD, àti àwọn òfin ààbò ni a ti parse, tí a sì fọwọ́sí lábẹ́ ìpilẹ̀ kan ṣoṣo tó ní ìpamọ́-ìrántí: tí ó ń pa ewu àwọn ìṣètò "snowflake" aláìnídánwò rẹ́.
 
 ### Àwọn báńkì ìṣòwò àti olú-ọ̀rọ̀
 
-Àwọn báńkì ìṣòwò ń ṣiṣẹ́ àwọn ọ̀nà ìsanwó tó dìmú àti àwọn ètò ìparí wholesale. Pípa ààbò pípé ti kóòdù àti ìṣètò tí a fi sí àwọn àyíká ìṣelọ́jà wọ̀nyí jẹ́ ìbéèrè ìlànà tí a kò lè dúnà. Dída NoyaLib mọ́ ń ṣe ìdánilójú pé ẹ̀wọ̀n ìpèsè software jẹ́ aláìpàdánù, ti a yẹ̀wò pátápátá, tí a sì dáàbò bo lòdì sí àwọn àìlera parsing — ìṣàkóso tó tẹ́ DORA Article 6 àti [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) abala 6 lọ́rùn.
+Àwọn báńkì ìṣòwò ń ṣiṣẹ́ àwọn ọ̀nà ìsanwó tó dìmú àti àwọn ètò ìparí wholesale. Pípa ààbò pípé ti kóòdù àti ìṣètò tí a fi sí àwọn àyíká ìṣelọ́jà wọ̀nyí jẹ́ ìbéèrè ìlànà tí a kò lè dúnà. Dída NoyaLib mọ́ ń ṣe ìdánilójú pé ẹ̀wọ̀n ìpèsè software jẹ́ aláìpàdánù, ti a yẹ̀wò pátápátá, tí a sì dáàbò bo lòdì sí àwọn àìlera parsing: ìṣàkóso tó tẹ́ DORA Article 6 àti [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) abala 6 lọ́rùn.
 
 ### Àwọn báńkì àdúgbò àti kéékèèké
 
@@ -236,16 +236,16 @@ Láti dáàbò bo ẹ̀wọ̀n ìpèsè software àti láti dáàbò bo àwọn 
 ## 09. Àwọn Ìbéèrè Tí A Sábà Béèrè
 
 **Kí ni NoyaLib, kí sì ni ìdí tí a fi ń lò ó fún parsing YAML?**
-NoyaLib jẹ́ parser YAML 1.2 tó jẹ́ ìmọ̀-ìpilẹ̀, Rust mímọ́, aláìní unsafe. Ó ń dé ìbámu àpẹẹrẹ 100% kọjá àpẹẹrẹ aṣẹ́ 406-ìdánwò, ó ń fipá-mu ìfọwọ́sí [JSON Schema](https://json-schema.org/) muna nígbà parsing, ó sì ń tú àwọn ìsopọ̀ WASM àti [MCP](https://modelcontextprotocol.io/) jáde — tí ó ń jẹ́ ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu fún àwọn aṣojú AI, Kubernetes, àti àwọn iṣẹ́ ìnáwó.
+NoyaLib jẹ́ parser YAML 1.2 tó jẹ́ ìmọ̀-ìpilẹ̀, Rust mímọ́, aláìní unsafe. Ó ń dé ìbámu àpẹẹrẹ 100% kọjá àpẹẹrẹ aṣẹ́ 406-ìdánwò, ó ń fipá-mu ìfọwọ́sí [JSON Schema](https://json-schema.org/) muna nígbà parsing, ó sì ń tú àwọn ìsopọ̀ WASM àti [MCP](https://modelcontextprotocol.io/) jáde: tí ó ń jẹ́ ìtolẹ̀sẹẹsẹ YAML Rust aláìléwu fún àwọn aṣojú AI, Kubernetes, àti àwọn iṣẹ́ ìnáwó.
 
 **Ìdí tí apẹrẹ aláìní unsafe fi ṣe pàtàkì fún parsing ìṣètò?**
-Àwọn àìlera ìpamọ́-ìrántí — buffer overflow, use-after-free — nínú àwọn parser ìbílẹ̀ tí a kọ́ ní C/C++ lè fa RCE lórí àwọn olùpèsè ìṣẹ̀dá pàtàkì. Apẹrẹ Rust mímọ́ NoyaLib pẹ̀lú [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) ń pa àwọn àìlera wọ̀nyí rẹ́ ní ọ̀nà ìṣirò nígbà compile.
+Àwọn àìlera ìpamọ́-ìrántí (buffer overflow, use-after-free) nínú àwọn parser ìbílẹ̀ tí a kọ́ ní C/C++ lè fa RCE lórí àwọn olùpèsè ìṣẹ̀dá pàtàkì. Apẹrẹ Rust mímọ́ NoyaLib pẹ̀lú [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) ń pa àwọn àìlera wọ̀nyí rẹ́ ní ọ̀nà ìṣirò nígbà compile.
 
 **Kí ni Concrete Syntax Tree (CST) aláìpàdánù, kí sì ni ìdí tí ó fi ṣe pàtàkì?**
-Àwọn parser ìbílẹ̀ ń sọ àwọn àlàyé àti ọ̀nà-ìkọ̀wé nù, tí ó ń jẹ́ kí ìṣàtúnṣe aládàṣe láti ọ̀dọ̀ àwọn aṣojú AI jẹ́ apanirun. Concrete Syntax Tree aláìpàdánù NoyaLib ń pa gbogbo àlàyé, àyè, àti ìlà ìwé mọ́ — kí àwọn olùrànlọ́wọ́ AI lè ṣàtúnṣe àti refactor àwọn faili ìṣètò ní aláìléwu nígbà tí wọ́n ń pa ìṣèlò olùdàgbàsókè, ìwádìí lẹ́yìn ìṣẹ̀lẹ̀, àti àkọsílẹ̀ ìwádìí mọ́.
+Àwọn parser ìbílẹ̀ ń sọ àwọn àlàyé àti ọ̀nà-ìkọ̀wé nù, tí ó ń jẹ́ kí ìṣàtúnṣe aládàṣe láti ọ̀dọ̀ àwọn aṣojú AI jẹ́ apanirun. Concrete Syntax Tree aláìpàdánù NoyaLib ń pa gbogbo àlàyé, àyè, àti ìlà ìwé mọ́: kí àwọn olùrànlọ́wọ́ AI lè ṣàtúnṣe àti refactor àwọn faili ìṣètò ní aláìléwu nígbà tí wọ́n ń pa ìṣèlò olùdàgbàsókè, ìwádìí lẹ́yìn ìṣẹ̀lẹ̀, àti àkọsílẹ̀ ìwádìí mọ́.
 
 **Báwo ni NoyaLib ṣe ń tẹ̀lé DORA, BCBS 239, àti Basel III?**
-DORA Article 5 ń fi ojúṣe ewu-ICT sí ìgbìmọ̀ olórí; BCBS 239 ń béèrè àwọn ìṣàkóso dátà-dára lórí àkójọ ìròyìn ewu; Basel III ń san owó-orí ewu-ìṣiṣẹ́. NoyaLib ń pèsè ìpele parse tí a ti fọwọ́sí pẹ̀lú àpẹẹrẹ, tí ó ní ìpamọ́-ìrántí tí àwọn ìlànà yìí béèrè fún ìṣètò gẹ́gẹ́ bí kóòdù — tí ó ń jẹ́ kí àtẹ̀jáde ìlànà jẹ́ tó rọrùn àti owó-orí ewu-ìṣiṣẹ́ kéré.
+DORA Article 5 ń fi ojúṣe ewu-ICT sí ìgbìmọ̀ olórí; BCBS 239 ń béèrè àwọn ìṣàkóso dátà-dára lórí àkójọ ìròyìn ewu; Basel III ń san owó-orí ewu-ìṣiṣẹ́. NoyaLib ń pèsè ìpele parse tí a ti fọwọ́sí pẹ̀lú àpẹẹrẹ, tí ó ní ìpamọ́-ìrántí tí àwọn ìlànà yìí béèrè fún ìṣètò gẹ́gẹ́ bí kóòdù: tí ó ń jẹ́ kí àtẹ̀jáde ìlànà jẹ́ tó rọrùn àti owó-orí ewu-ìṣiṣẹ́ kéré.
 
 ## 10. Àwọn Ìtọ́kasí
 

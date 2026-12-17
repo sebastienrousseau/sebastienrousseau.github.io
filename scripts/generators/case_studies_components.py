@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Case-study render components (leaf): reusable sub-renderers — breadcrumb,
+"""Case-study render components (leaf): reusable sub-renderers, breadcrumb,
 meta bars, side panels, share rail, inline outcome/rigour/validation blocks,
 pull-quotes, related-article links, and the _esc/_json_ld_block helpers.
 
@@ -19,6 +19,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
+import _lang_registry as _lr
+import _site_nav as _nav
 from _svg_icons import _CARD_SVG_EMAIL, _CARD_SVG_FB, _CARD_SVG_LI, _CARD_SVG_X
 from case_studies_schema import (
     _BASE_URL,
@@ -33,6 +35,23 @@ def _esc(s: str) -> str:
     return _html.escape(str(s or ""), quote=True)
 
 
+_FM_TITLE_RE = re.compile(r'^title:\s*"((?:[^"\\]|\\.)*)"\s*$', re.MULTILINE)
+
+
+def _related_article_title(slug: str, lang: str, article_slug_map: dict[str, str]) -> str:
+    """The translated article's own title on a locale page, else a label
+    derived from the English slug."""
+    local = ROOT / "_posts" / lang / f"{article_slug_map.get(slug, '')}.md"
+    m = (
+        _FM_TITLE_RE.search(local.read_text(encoding="utf-8"))
+        if lang != "en" and local.is_file()
+        else None
+    )
+    if m:
+        return json.loads(f'"{m.group(1)}"')
+    return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug).replace("-", " ").capitalize()
+
+
 def _related_article_href(slug: str, lang: str, article_slug_map: dict[str, str]) -> str:
     target_slug = article_slug_map.get(slug, slug) if lang != "en" else slug
     return f"/{slug}/" if lang == "en" else f"/{lang}/{target_slug}/"
@@ -44,8 +63,13 @@ def _render_breadcrumb(
     sep = '<span aria-hidden="true"> › </span>'
     home_href = "/" if lang == "en" else f"/{lang}/"
     hub_href = _hub_url(lang, url_segment)
+    # Case studies sit under Insights in the menu (_site_nav), and the
+    # BreadcrumbList JSON-LD says so; the visible trail names it too.
+    statics = {} if lang == "en" else _lr.load_slugs(lang).get("static", {})
+    insights_href = _nav.localise_path("/insights/", lang, statics)
     parts = [
         f'<a href="{home_href}">{_esc(lbl["Home"])}</a>{sep}',
+        f'<a href="{insights_href}">{_esc(_nav.labels(lang)["insights"])}</a>{sep}',
         f'<a href="{hub_href}">{_esc(lbl["Case studies"])}</a>',
     ]
     if current:
@@ -127,8 +151,8 @@ _LINK_LABELS = {
     "crates": "crates.io",
     "docs": "Docs.rs",
     "stats": "PyPI download stats",
-    "qtonic_evaluation": "Qtonic Quantum Lab — independent evaluation",
-    "qgram_adopter": "QGram (Quantum2pi) — KyberLib adopter",
+    "qtonic_evaluation": "Qtonic Quantum Lab: independent evaluation",
+    "qgram_adopter": "QGram (Quantum2pi): KyberLib adopter",
     "bank": "HSBC",
     "linkedin": "LinkedIn",
 }
@@ -197,8 +221,7 @@ def _render_related_articles_section(
     items = []
     for slug in slugs:
         href = _related_article_href(slug, lang, article_slug_map)
-        # Strip date prefix for display; keep underscores → spaces fallback.
-        display = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug).replace("-", " ").capitalize()
+        display = _related_article_title(slug, lang, article_slug_map)
         items.append(f'<li><a href="{href}">{_esc(display)}</a></li>')
     return (
         '<section class="cs-related-articles">'
@@ -256,16 +279,16 @@ def _json_ld_block(payload: dict) -> str:
 
 
 def _stage_no(n: int, label: str) -> str:
-    """Numbered stage eyebrow — '01 — THE PROBLEM' style."""
+    """Numbered stage eyebrow, '01 · THE PROBLEM' style."""
     return (
         f'<p class="cs-stage-no">'
-        f'<span aria-hidden="true">{n:02d} — </span>'
+        f'<span aria-hidden="true">{n:02d} · </span>'
         f"{_esc(label.upper())}</p>"
     )
 
 
 def _render_meta_bar(study: dict, lbl: dict[str, str]) -> str:
-    """Compact meta strip below hero — role / period / status / sector."""
+    """Compact meta strip below hero: role / period / status / sector."""
     pieces: list[str] = []
     fields = [
         ("Role", study.get("role", "")),
@@ -331,7 +354,7 @@ def _render_side_meta(study: dict, lbl: dict[str, str]) -> str:
 
 
 def _render_side_links(links: dict, lbl: dict[str, str]) -> str:
-    """Verifiable-links block — _LINK_ORDER first, remainder appended."""
+    """Verifiable-links block: _LINK_ORDER first, remainder appended."""
     if not links:
         return ""
     link_rows: list[str] = []
@@ -362,11 +385,11 @@ def _render_share_block(study: dict, lbl: dict[str, str], lang: str) -> str:
     full_url = f"{_BASE_URL}{_study_url(lang, '', study['slug'])}"
     enc_url = _up.quote(full_url, safe="")
     enc_title = _up.quote(study.get("title", study["slug"]), safe="")
-    enc_mail_body = _up.quote(f"Read more: {full_url}", safe="")
+    enc_mail_body = _up.quote(f"{lbl.get('Read more', 'Read more')}: {full_url}", safe="")
     return (
         '<div class="cs-side-section cs-side-share-block">'
         f'<p class="cs-side-heading">{_esc(lbl["Share"])}</p>'
-        '<nav class="share-rail" aria-label="Share">'
+        f'<nav class="share-rail" aria-label="{_esc(lbl["Share"])}">'
         "<ul>"
         f'<li><a href="https://twitter.com/intent/tweet?url={enc_url}&amp;text={enc_title}" '
         f'rel="noopener noreferrer" target="_blank" '
@@ -376,10 +399,12 @@ def _render_share_block(study: dict, lbl: dict[str, str], lang: str) -> str:
         f'aria-label="{_esc(lbl["Share on LinkedIn"])}">{_SHARE_SVG["li"]}</a></li>'
         f'<li><a href="https://www.facebook.com/sharer/sharer.php?u={enc_url}" '
         f'rel="noopener noreferrer" target="_blank" '
-        f'aria-label="Share on Facebook">{_SHARE_SVG["fb"]}</a></li>'
+        f'aria-label="{_esc(lbl.get("Share on Facebook", "Share on Facebook"))}">'
+        f"{_SHARE_SVG['fb']}</a></li>"
         f'<li><a href="mailto:?subject={enc_title}&amp;body={enc_mail_body}" '
         f'rel="noopener noreferrer" '
-        f'aria-label="Share by email">{_SHARE_SVG["mail"]}</a></li>'
+        f'aria-label="{_esc(lbl.get("Share by email", "Share by email"))}">'
+        f"{_SHARE_SVG['mail']}</a></li>"
         "</ul></nav>"
         "</div>"
     )
@@ -397,7 +422,7 @@ def _render_side_panel(study: dict, lbl: dict[str, str], lang: str) -> str:
             f"<ul>{pills}</ul></div>"
         )
     return (
-        '<aside class="cs-side" aria-label="Story details">'
+        f'<aside class="cs-side" aria-label="{_esc(lbl.get("Story details", "Story details"))}">'
         + _render_side_meta(study, lbl)
         + standards_block
         + _render_side_links(study.get("links", {}) or {}, lbl)
@@ -423,7 +448,7 @@ def _render_inline_pull_quote(quote: str) -> str:
     return (
         '<aside class="cs-pull-inline">'
         f"<p>{_esc(q)}</p>"
-        f"<cite>— from the case-study brief</cite>"
+        f"<cite>from the case-study brief</cite>"
         "</aside>"
     )
 
@@ -456,7 +481,7 @@ def _render_inline_related_articles(
     items: list[str] = []
     for slug in slugs:
         href = _related_article_href(slug, lang, article_slug_map)
-        display = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug).replace("-", " ").capitalize()
+        display = _related_article_title(slug, lang, article_slug_map)
         items.append(f'<li><a href="{href}">{_esc(display)}</a></li>')
     return f'<ul class="cs-side-links cs-related-rows" role="list">{"".join(items)}</ul>'
 
@@ -497,7 +522,7 @@ def _prose_body_for(
 
 
 def _stage_n(n: int) -> str:
-    return f'<span aria-hidden="true">{n:02d} — </span>'
+    return f'<span aria-hidden="true">{n:02d} · </span>'
 
 
 def _collect_categories(studies: list[dict]) -> list[tuple[str, str]]:

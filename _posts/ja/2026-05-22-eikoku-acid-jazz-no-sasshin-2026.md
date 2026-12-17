@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026年英国アシッド・ジャズ復興のコラージュ — ハモンド・オルガン、ヴァイナル、ロニー・スコッツ、Acid Jazz Records、ジャズ・ファンク・フェスティバルのステージ、ロンドンのグルーヴ・カルチャー"
+banner_alt: "2026年英国アシッド・ジャズ復興のコラージュ：ハモンド・オルガン、ヴァイナル、ロニー・スコッツ、Acid Jazz Records、ジャズ・ファンク・フェスティバルのステージ、ロンドンのグルーヴ・カルチャー"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/aperture-vintage-SshYpuf607g-1200.webp"
@@ -38,7 +38,7 @@ schema: "FAQPage, Article"
 seo_title: "英国アシッド・ジャズ 2026: アーティスト、コンサート、アルバム、復興"
 short_name: "sebastienrousseau"
 subtitle: "英国のアシッド・ジャズは、レガシー・アクト、Acid Jazz Recordsのリリース、ジャズ・ファンク・フェスティバル、ソウル・ジャズの聴衆、ハモンド・オルガン主導のライヴ、そしてグルーヴをシーンの中心に引き戻す若い世代の英国人ミュージシャンが交わることで刷新されつつある。"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, ポスト量子暗号, AI, DORA, トークン化預金, プラットフォームエンジニアリング, ソブリンクラウド, クラウドネイティブバンキング, 国境を越えた決済, ステーブルコイン"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 theme-color: "0, 83, 191"
 title: "英国アシッド・ジャズの刷新：2026年のアーティスト、コンサート、アルバムとグルーヴ主導のライヴ・カルチャーの帰還"
 url: "https://sebastienrousseau.com/ja/2026-05-22-eikoku-acid-jazz-no-sasshin-2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026年の英国アシッド・ジャズ復興 — Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival、グルーヴ主導の英国ジャズ。"
+item_description: "2026年の英国アシッド・ジャズ復興：Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival、グルーヴ主導の英国ジャズ。"
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026年の英国アシッド・ジャズ復興 — Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival、グルーヴ主導の英国ジャズ。"
+twitter_description: "2026年の英国アシッド・ジャズ復興：Acid Jazz Records、Bangs & Talbot、Brand New Heavies、Galliano、James Taylor Quartet、Mostly Jazz Funk & Soul Festival、グルーヴ主導の英国ジャズ。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -107,7 +107,7 @@ site_software: "Static Site Generator, Rust"
 > **エグゼクティブ・サマリー / 主なポイント**
 >
 > - **Acid Jazz Recordsは依然として文化的錨として機能している。** 2026年のコンピレーションにはMatt Berry、Kevin Fingier、The Brand New Heavies、Billy Valentine、Mama Terraが収録されている（[Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")）。
-> - **Bangs & Talbotはレーベル本来の言語をリリース文化に取り戻した。** Presto Musicは*Smokin' Aces*をBangs & Talbotによる2026年1月23日のAcid Jazz発売作品として掲載し、アシッド・ジャズのパイオニアChris Bangsとキーボーディストのミック・タルボットがグルーヴ、ファンク、ソウル、そしてヨーロッパ・アフリカ・アジア・南北アメリカのフュージョン・カラーとともに再結集した作品と紹介している（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース — 2026年1月2日号")）。
+> - **Bangs & Talbotはレーベル本来の言語をリリース文化に取り戻した。** Presto Musicは*Smokin' Aces*をBangs & Talbotによる2026年1月23日のAcid Jazz発売作品として掲載し、アシッド・ジャズのパイオニアChris Bangsとキーボーディストのミック・タルボットがグルーヴ、ファンク、ソウル、そしてヨーロッパ・アフリカ・アジア・南北アメリカのフュージョン・カラーとともに再結集した作品と紹介している（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース：2026年1月2日号")）。
 > - **The Brand New HeaviesとGallianoが英国のオーディエンスの前に戻ってきた。** The Glasshouseは2026年3月18日にSage Oneで行われるThe Brand New HeaviesとゲストのGallianoの公演を掲載している（[The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")）。
 > - **James Taylor Quartetはハモンド・オルガン主導のライヴの基準点であり続ける。** SongkickはJTQを2026年5月30日にロニー・スコッツで行われる公演として掲載し、バンドをファンキーなアシッド・ジャズとHammond B3の復興の中心的存在として紹介している（[Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's")）。
 > - **フェスティバルのプログラミングがジャズ・ファンクとソウルを公共の場に保ち続けている。** Mostly Jazz Funk & Soul Festivalは2026年7月10〜12日にバーミンガムのモーズリー・パークで開催され、Soul II Soul、Cymande、Jordan Rakei、Jalen Ngonda、Thee Sacred Souls、Sampa The Greatらが出演する（[Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")）。
@@ -131,7 +131,7 @@ Acid Jazz Recordsの2026年Bandcampコンピレーション*Totally Wired... A N
 
 ### 2. Bangs & Talbotがスタジオ側の論拠を示す
 
-Presto MusicはBangs & Talbotの*Smokin' Aces*を2026年1月23日のAcid Jazz発売作品として取り上げ、Chris BangsとMick Talbotがグルーヴ、ファンク、ソウル、そしてヨーロッパ・アフリカ・アジア・南北アメリカのフュージョン・カラーとともに再結集した作品として紹介している（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース — 2026年1月2日号")）。
+Presto MusicはBangs & Talbotの*Smokin' Aces*を2026年1月23日のAcid Jazz発売作品として取り上げ、Chris BangsとMick Talbotがグルーヴ、ファンク、ソウル、そしてヨーロッパ・アフリカ・アジア・南北アメリカのフュージョン・カラーとともに再結集した作品として紹介している（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース：2026年1月2日号")）。
 
 これが重要なのは、アシッド・ジャズの刷新には記念ツアーだけでなく新たなスタジオ作品が必要だからだ。*Smokin' Aces*のようなリリースは、このサウンドが今も作曲・アレンジ・録音・キュレーションできることをオーディエンスに示す。
 
@@ -163,7 +163,7 @@ JTQのハモンド・オルガン言語は、最も瞬時に認識できるア�
 
 ### Bangs & Talbot
 
-Chris BangsとMick Talbotは深い系譜を持つ。*Smokin' Aces*が重要なのは、アシッド・ジャズを国際的な影響を今なお吸収できる作曲・プロダクション言語として位置づけているからだ（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース — 2026年1月2日号")）。
+Chris BangsとMick Talbotは深い系譜を持つ。*Smokin' Aces*が重要なのは、アシッド・ジャズを国際的な影響を今なお吸収できる作曲・プロダクション言語として位置づけているからだ（[Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース：2026年1月2日号")）。
 
 ### Mama Terraと新しいレーベルの軌道
 
@@ -224,7 +224,7 @@ The GlasshouseでのThe Brand New HeaviesとGalliano、そしてロニー・ス�
 ## 参考資料
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [ジャズの新リリース — 2026年1月2日号 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース").
+- Presto Music, (2026). [ジャズの新リリース：2026年1月2日号 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "ジャズの新リリース").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

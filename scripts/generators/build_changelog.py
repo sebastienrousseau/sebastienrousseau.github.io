@@ -2,10 +2,10 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Changelog + "what's new" + status generator — Phase 5 (freshness signals).
+"""Changelog + "what's new" + status generator: Phase 5 (freshness signals).
 
 Runs after ``ssg`` (and after ``build_translations`` so the homepage
-strip only lands on the *English* ``public/index.html`` — locale
+strip only lands on the *English* ``public/index.html``: locale
 homepages are forked earlier and must not carry untranslated English
 entries) and before ``postbuild.py`` (so the emitted pages are picked
 up by the sitemap-augment pass and their inline JSON-LD is hashed into
@@ -13,14 +13,14 @@ the per-page CSP by the postbuild contract).
 
 Deliverables
 ------------
-  - ``public/changelog/index.html`` — every dated post as a changelog
+  - ``public/changelog/index.html``: every dated post as a changelog
     entry, grouped by month, newest first, each linking to its article.
   - A "What's new" strip injected into ``public/index.html`` listing
     the latest N entries + a link to the changelog.
-  - ``public/status/index.html`` — a lightweight build/deploy + uptime
+  - ``public/status/index.html``: a lightweight build/deploy + uptime
     status page (no backend).
-  - ``public/status.json`` — machine-readable status for badges/agents.
-  - ``public/status/badge.svg`` — a self-hosted, same-origin build badge.
+  - ``public/status.json``: machine-readable status for badges/agents.
+  - ``public/status/badge.svg``: a self-hosted, same-origin build badge.
 
 Determinism
 -----------
@@ -59,7 +59,7 @@ POSTS = ROOT / "_posts"
 SHELL_SRC = PUBLIC / "articles" / "index.html"
 
 BASE = "https://sebastienrousseau.com"
-SSG_PIN = "0.0.44"  # ADR-0002 — the CI-pinned generator version.
+SSG_PIN = "0.0.44"  # ADR-0002: the CI-pinned generator version.
 WHATS_NEW_LIMIT = 5  # entries surfaced in the homepage strip.
 
 _MONTHS = (
@@ -89,7 +89,7 @@ _OG_URL_RE = re.compile(r'<meta property="og:url" content="[^"]*"', re.IGNORECAS
 _LDJSON_BLOCKS_RE = re.compile(
     r'<script type="application/ld\+json">[\s\S]*?</script>', re.IGNORECASE
 )
-# Homepage injection anchor — the layout wraps markdown output in
+# Homepage injection anchor: the layout wraps markdown output in
 # `<div class="home-content">`. Tolerant of ssg minifying the quotes away.
 _HOME_ANCHOR_RE = re.compile(r'(<div\s+class=["\']?home-content["\']?\s*>)', re.IGNORECASE)
 
@@ -104,13 +104,13 @@ class Entry(NamedTuple):
 
 
 # ---------------------------------------------------------------------------
-# Collection (pure, deterministic — the unit-tested core)
+# Collection (pure, deterministic: the unit-tested core)
 # ---------------------------------------------------------------------------
 def collect_entries(posts_dir: Path = POSTS) -> list[Entry]:
     """Every dated ``_posts/`` article as an :class:`Entry`, newest first.
 
     Deterministic: the date is the slug's ISO prefix (committed), and the
-    sort key is ``(iso, slug)`` descending — stable across environments
+    sort key is ``(iso, slug)`` descending: stable across environments
     regardless of filesystem iteration order.
     """
     entries: list[Entry] = []
@@ -162,7 +162,7 @@ def group_by_month(entries: list[Entry]) -> list[tuple[str, list[Entry]]]:
 def pr_links(posts_dir: Path = POSTS) -> dict[str, int]:
     """Map ``slug -> PR number`` from git history, best-effort.
 
-    Only runs when the working copy has full history — a shallow clone
+    Only runs when the working copy has full history: a shallow clone
     (the CI default) returns an empty map, keeping CI output byte-stable.
     Any git failure is swallowed: the changelog degrades to article-only
     links, never breaks the build.
@@ -227,7 +227,7 @@ def render_changelog_body(
     lede: str,
     prs: dict[str, int] | None = None,
 ) -> str:
-    """The changelog page's ``<main>`` inner HTML — one section per month
+    """The changelog page's ``<main>`` inner HTML: one section per month
     (``<h2>``), each a semantic list of entries. Reuses existing listing
     CSS classes so no new styles are required."""
     prs = prs or {}
@@ -275,7 +275,7 @@ def render_changelog_body(
 
 
 def render_whats_new_section(entries: list[Entry], strings: dict[str, str]) -> str:
-    """The homepage "what's new" strip — the latest N entries + a CTA.
+    """The homepage "what's new" strip: the latest N entries + a CTA.
     Reuses the homepage's ``.feat`` section chrome for visual parity."""
     label = strings.get("whatsNew.title") or "What's new"
     cta = strings.get("whatsNew.cta") or "View the changelog"
@@ -320,10 +320,10 @@ def render_whats_new_section(entries: list[Entry], strings: dict[str, str]) -> s
 
 def inject_whats_new(home_html: str, section: str) -> tuple[str, bool]:
     """Insert the strip as the first child of ``home-content``. Returns
-    ``(html, injected?)`` — fail-soft so a template change never breaks
+    ``(html, injected?)``: fail-soft so a template change never breaks
     the build."""
     if "whats-new" in home_html and 'aria-labelledby="whats-new-h"' in home_html:
-        return home_html, False  # idempotent — already injected
+        return home_html, False  # idempotent: already injected
     new, n = _HOME_ANCHOR_RE.subn(lambda m: m.group(1) + section, home_html, count=1)
     return (new, True) if n else (home_html, False)
 
@@ -408,7 +408,7 @@ def render_page(
 
 
 # ---------------------------------------------------------------------------
-# Status surfaces (deterministic — no wall-clock)
+# Status surfaces (deterministic: no wall-clock)
 # ---------------------------------------------------------------------------
 def render_status_json(entries: list[Entry]) -> str:
     """Machine-readable status. Intentionally carries no timestamp so the
@@ -501,7 +501,7 @@ def render_status_body(entries: list[Entry], strings: dict[str, str]) -> str:
 # ---------------------------------------------------------------------------
 def main() -> int:
     if not SHELL_SRC.is_file():
-        raise SystemExit(f"shell template missing: {SHELL_SRC} — run ssg + build_listings first")
+        raise SystemExit(f"shell template missing: {SHELL_SRC}, run ssg + build_listings first")
     shell = SHELL_SRC.read_text(encoding="utf-8")
     strings = load_strings("en")
 
@@ -517,8 +517,8 @@ def main() -> int:
     page = render_page(
         shell,
         body,
-        title=f"{cl_title} — Sebastien Rousseau",
-        desc=cl_lede,
+        title=f"{cl_title} · Sebastien Rousseau",
+        desc="Browse Sebastien Rousseau’s latest articles and publication history, grouped by month, on banking, payments, AI and security.",
         canonical=f"{BASE}/changelog/",
         jsonld=jsonld,
     )
@@ -537,8 +537,8 @@ def main() -> int:
     st_page = render_page(
         shell,
         st_body,
-        title=f"{st_title} — Sebastien Rousseau",
-        desc="Build, deploy and uptime status for sebastienrousseau.com.",
+        title=f"{st_title} · Sebastien Rousseau",
+        desc="Check the publication, deployment and uptime information for sebastienrousseau.com, with links to the latest articles and issue tracker.",
         canonical=f"{BASE}/status/",
     )
     (PUBLIC / "status").mkdir(parents=True, exist_ok=True)

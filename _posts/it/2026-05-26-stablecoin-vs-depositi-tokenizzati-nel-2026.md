@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoin 2026, depositi tokenizzati, depositi bancari, GENIUS Act, JPM Coin, deposit token, riserve stablecoin, funding bancario, moneta digitale"
 language: "it"
-excerpt: "Stablecoin e depositi tokenizzati convergono sul regolamento programmabile ma divergono su bilancio, profilo legale, liquidità e fiducia. La domanda strategica 2026 per le banche è la disciplina di design — quale modello di moneta accompagna quale workflow cliente — e come difendere franchise dei depositi, ruolo nel regolamento e marchio regolato dalla concorrenza degli emittenti privati."
+excerpt: "Stablecoin e depositi tokenizzati convergono sul regolamento programmabile ma divergono su bilancio, profilo legale, liquidità e fiducia. La domanda strategica 2026 per le banche è la disciplina di design, quale modello di moneta accompagna quale workflow cliente, e come difendere franchise dei depositi, ruolo nel regolamento e marchio regolato dalla concorrenza degli emittenti privati."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "it_IT"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "La strategia 2026 su stablecoin e depositi tokenizzati — funding bancario, effetti sulle riserve, deposit token, regolamento programmabile e cosa le banche devono difendere."
+item_description: "La strategia 2026 su stablecoin e depositi tokenizzati: funding bancario, effetti sulle riserve, deposit token, regolamento programmabile e cosa le banche devono difendere."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "La strategia 2026 su stablecoin e depositi tokenizzati — funding bancario, effetti sulle riserve, deposit token, regolamento programmabile e cosa le banche devono difendere."
+twitter_description: "La strategia 2026 su stablecoin e depositi tokenizzati: funding bancario, effetti sulle riserve, deposit token, regolamento programmabile e cosa le banche devono difendere."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo di Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>In sintesi.</strong> Stablecoin e depositi tokenizzati offrono entrambi regolamento programmabile nel 2026, ma poggiano su bilanci diversi, rivendicazioni legali diverse, profili di liquidità diversi e modelli di fiducia diversi. Le banche sono a un punto di svolta in cui il franchise dei depositi, il ruolo nel regolamento e il marchio regolato subiscono pressione simultanea dagli emittenti privati e dalle alternative validate dal regolatore. La posizione difendibile non è "costruire l'uno e ignorare l'altro" ma disciplina di design: un'architettura chiara del modello di moneta che stabilisca quale tipo di token sostiene quale workflow cliente, quali controlli operano alla velocità del workflow e quali prove vengono prodotte prima che il regolatore le richieda.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>I due strumenti non sono la stessa moneta.</strong> Le stablecoin sono passività dell'emittente coperte da riserve; i depositi tokenizzati sono passività dirette di banca commerciale — rivendicazioni diverse, perimetri regolamentari diversi, modalità di fallimento diverse.</li>
-  <li><strong>Il modello difendibile è ibrido per design.</strong> Le banche hanno bisogno di entrambi — stablecoin per l'interoperabilità esterna e la copertura 24×7, depositi tokenizzati per mantenere il franchise dei depositi in bilancio e la liquidità infragiornaliera programmabile.</li>
-  <li><strong>Il modello di controllo deve essere in tempo reale.</strong> Decisioni di AML, sanzioni, liquidità, regolamento e rischio operativo devono operare alla velocità della moneta programmabile — non retrospettivamente su file batch.</li>
+  <li><strong>I due strumenti non sono la stessa moneta.</strong> Le stablecoin sono passività dell'emittente coperte da riserve; i depositi tokenizzati sono passività dirette di banca commerciale: rivendicazioni diverse, perimetri regolamentari diversi, modalità di fallimento diverse.</li>
+  <li><strong>Il modello difendibile è ibrido per design.</strong> Le banche hanno bisogno di entrambi: stablecoin per l'interoperabilità esterna e la copertura 24×7, depositi tokenizzati per mantenere il franchise dei depositi in bilancio e la liquidità infragiornaliera programmabile.</li>
+  <li><strong>Il modello di controllo deve essere in tempo reale.</strong> Decisioni di AML, sanzioni, liquidità, regolamento e rischio operativo devono operare alla velocità della moneta programmabile: non retrospettivamente su file batch.</li>
   <li><strong>La qualità dei dati diventa vantaggio commerciale.</strong> Contesto strutturato delle transazioni, segnali identitari, log di audit e arricchimento ISO 20022 sono il substrato per cui i corporate pagheranno un premium.</li>
-  <li><strong>La frammentazione è il nemico.</strong> Pilot isolati per tipo di moneta / regolatore / mercato creano il rischio operativo del prossimo decennio — vince solo un livello di orchestrazione con economia misurabile.</li>
+  <li><strong>La frammentazione è il nemico.</strong> Pilot isolati per tipo di moneta / regolatore / mercato creano il rischio operativo del prossimo decennio: vince solo un livello di orchestrazione con economia misurabile.</li>
 </ul>
 </aside>
 <!-- lead-end -->

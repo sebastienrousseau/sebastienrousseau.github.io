@@ -262,12 +262,12 @@ HTML 파싱 계층을 완전한 인메모리 DOM 라이브러리(예: Kuchiki �
 
 ## 참고 자료
 
-- [Cloudflare, *lol-html: 낮은 출력 지연 스트리밍 HTML 리라이터*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — 스트리밍 HTML 리라이터") ⧉. [0.1.0 단계에서 취약한 문자열 조작을 대체하도록 제안된 스트리밍 제로 카피 HTML 리라이터.]
-- [W3C, *웹 콘텐츠 접근성 지침(WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 권고안") ⧉. [컴파일 타임 접근성 게이트가 강제하는 Level AA 성공 기준.]
-- [European Union, *규정 (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — 디지털 운영 회복 탄력성법") ⧉. [보안 태세가 대응하는 ICT 리스크 관리 및 회복 탄력성 조항.]
-- [OpenSSF, *소프트웨어 아티팩트를 위한 공급망 수준(SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 명세") ⧉. [1.0에서 검증 가능한 Level 3 증명을 목표로 하는 빌드 프로비넌스 프레임워크.]
-- [Armin Ronacher, *MiniJinja 템플릿 엔진*](https://github.com/mitsuhiko/minijinja "MiniJinja — Rust를 위한 최소 Jinja2 엔진") ⧉. [Tera를 대체하고 전이 트리를 정리한 의존성이 가벼운 엔진.]
-- [CycloneDX, *소프트웨어 자재 명세서(SBOM) 명세 v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM 명세 v1.5") ⧉. [공급망 감사를 위해 빌드마다 생성되는 SBOM 형식.]
-- [European Union, *지침 (EU) 2019/882 (유럽 접근성법)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — 유럽 접근성법") ⧉. [빌드 타임 WCAG 게이트가 충족하도록 설계된 접근성 의무.]
+- [Cloudflare, *lol-html: 낮은 출력 지연 스트리밍 HTML 리라이터*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: 스트리밍 HTML 리라이터") ⧉. [0.1.0 단계에서 취약한 문자열 조작을 대체하도록 제안된 스트리밍 제로 카피 HTML 리라이터.]
+- [W3C, *웹 콘텐츠 접근성 지침(WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 권고안") ⧉. [컴파일 타임 접근성 게이트가 강제하는 Level AA 성공 기준.]
+- [European Union, *규정 (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: 디지털 운영 회복 탄력성법") ⧉. [보안 태세가 대응하는 ICT 리스크 관리 및 회복 탄력성 조항.]
+- [OpenSSF, *소프트웨어 아티팩트를 위한 공급망 수준(SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 명세") ⧉. [1.0에서 검증 가능한 Level 3 증명을 목표로 하는 빌드 프로비넌스 프레임워크.]
+- [Armin Ronacher, *MiniJinja 템플릿 엔진*](https://github.com/mitsuhiko/minijinja "MiniJinja: Rust를 위한 최소 Jinja2 엔진") ⧉. [Tera를 대체하고 전이 트리를 정리한 의존성이 가벼운 엔진.]
+- [CycloneDX, *소프트웨어 자재 명세서(SBOM) 명세 v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM 명세 v1.5") ⧉. [공급망 감사를 위해 빌드마다 생성되는 SBOM 형식.]
+- [European Union, *지침 (EU) 2019/882 (유럽 접근성법)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: 유럽 접근성법") ⧉. [빌드 타임 WCAG 게이트가 충족하도록 설계된 접근성 의무.]
 
 *최종 검토 2026년 7월. 원 분석은 v0.0.41 시점의 `static-site-generator` 코드베이스 검토를 바탕으로 하며, 출처는 인용되었을 뿐 재현되지 않았습니다. 버전 번호와 기능 상태는 빠르게 변하므로, 재출판 전에 저장소와 대조하여 확인하십시오. CC-BY-4.0 라이선스 아래 배포됩니다.*

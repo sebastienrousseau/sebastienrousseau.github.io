@@ -1,7 +1,7 @@
 ---
 title: "बैंकिंग क्वांटम-युग में पूर्ण-होमोमॉर्फ़िक एन्क्रिप्शन"
-subtitle: "एन्क्रिप्टेड डेटा पर सीधे गणना — व्यावहारिक FHE की ओर"
-description: "FHE बैंकिंग-डेटा को क्वांटम-युग में कैसे सुरक्षित कर सकती है — एन्क्रिप्टेड डेटा पर सीधी गणना।"
+subtitle: "एन्क्रिप्टेड डेटा पर सीधे गणना: व्यावहारिक FHE की ओर"
+description: "FHE बैंकिंग-डेटा को क्वांटम-युग में कैसे सुरक्षित कर सकती है: एन्क्रिप्टेड डेटा पर सीधी गणना।"
 date: "March 25, 2024"
 language: "hi-IN"
 locale: "hi_IN"
@@ -10,7 +10,7 @@ banner_alt: "एन्क्रिप्शन की अमूर्त डि�
 keywords: "FHE, होमोमॉर्फ़िक एन्क्रिप्शन, बैंकिंग, क्वांटम, post-quantum, क्रिप्टोग्राफी, BFV, CKKS, गोपनीयता, सुरक्षा"
 ---
 
-El **cifrado completamente homomórfico (FHE — Fully Homomorphic Encryption)** promete redefinir वह सुरक्षा का वे डेटा में वह बैंकिंग और वे वित्त. Permitiendo cálculos sobre डेटा cifrados, वह FHE protege वह confidencialidad frente को वे amenazas convencionales और क्वांटम.
+El **cifrado completamente homomórfico (FHE: Fully Homomorphic Encryption)** promete redefinir वह सुरक्षा का वे डेटा में वह बैंकिंग और वे वित्त. Permitiendo cálculos sobre डेटा cifrados, वह FHE protege वह confidencialidad frente को वे amenazas convencionales और क्वांटम.
 
 ## परिचय
 
@@ -32,7 +32,7 @@ Aunque वे métodos tradicionales aseguran eficazmente वे डेटा �
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** FHE बैंकिंग-डेटा को क्वांटम-युग में कैसे सुरक्षित कर सकती है — एन्क्रिप्टेड डेटा पर सीधी गणना। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** FHE बैंकिंग-डेटा को क्वांटम-युग में कैसे सुरक्षित कर सकती है, एन्क्रिप्टेड डेटा पर सीधी गणना। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

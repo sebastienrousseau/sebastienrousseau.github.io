@@ -88,19 +88,19 @@ site_last_updated: "2024-01-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Audio Analyser este un instrument Python open-source care înlănțuie Azure Cognitive Services speech-to-text, Text Analytics NLP și Translator într-o singură aplicație web CherryPy — transformând înregistrările audio în transcrieri structurate, scoruri de sentiment și traduceri multilingve fără dependență de cloud dincolo de Azure SDK."
+excerpt: "Audio Analyser este un instrument Python open-source care înlănțuie Azure Cognitive Services speech-to-text, Text Analytics NLP și Translator într-o singură aplicație web CherryPy: transformând înregistrările audio în transcrieri structurate, scoruri de sentiment și traduceri multilingve fără dependență de cloud dincolo de Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Audio Analyser este o aplicație Python open-source care conectează Azure Cognitive Services — transcriere batch speech-to-text, Text Analytics NLP și Translator — printr-o interfață web CherryPy ușoară, producând transcrieri structurate, scoruri de sentiment și traduceri din fișiere audio în format WAV, MP3, OGG sau FLAC.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Audio Analyser este o aplicație Python open-source care conectează Azure Cognitive Services (transcriere batch speech-to-text, Text Analytics NLP și Translator) printr-o interfață web CherryPy ușoară, producând transcrieri structurate, scoruri de sentiment și traduceri din fișiere audio în format WAV, MP3, OGG sau FLAC.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Motor neural ASR.</strong> Azure Batch Transcription API folosește un model acustic hibrid CTC/attention care atinge rate de eroare a cuvintelor sub 6% pentru vorbirea din difuzare și suportă diarizarea (etichetarea vorbitorilor) printr-un singur indicator JSON.</li>
   <li><strong>NLP într-un singur apel.</strong> Azure Text Analytics API returnează fraze cheie, entități numite, scoruri de sentiment (pozitiv / negativ / neutru / mixt cu încredere per etichetă) și detectarea limbii într-o singură solicitare HTTP.</li>
-  <li><strong>Gazdă ușoară.</strong> Amprenta de ~3 MB a CherryPy gestionează încărcarea fișierelor, interogarea asincronă a transcrierii și randarea șabloanelor într-un singur proces Python — nu este necesară orchestrarea containerelor.</li>
-  <li><strong>Traducere în 135 de limbi.</strong> Azure Translator Neural Machine Translation acoperă 135 de limbi și dialecte, aplicat după transcriere cu detectare automată a limbii — nu este necesar niciun indicator de limbă sursă.</li>
+  <li><strong>Gazdă ușoară.</strong> Amprenta de ~3 MB a CherryPy gestionează încărcarea fișierelor, interogarea asincronă a transcrierii și randarea șabloanelor într-un singur proces Python: nu este necesară orchestrarea containerelor.</li>
+  <li><strong>Traducere în 135 de limbi.</strong> Azure Translator Neural Machine Translation acoperă 135 de limbi și dialecte, aplicat după transcriere cu detectare automată a limbii: nu este necesar niciun indicator de limbă sursă.</li>
 </ul>
 <p class="post-lead-related"><strong>Lectură suplimentară:</strong> <a href="https://sebastienrousseau.com/2024-02-08-revolutionising-advertising-how-ai-shapes-the-future/">Generative AI in Advertising: Amazon Rufus & Meta</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation/">EU's AI Act: Pioneering Ethical AI Regulation Worldwide</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">AI Prompt Engineering 2024: Techniques That Work</a>.</p>
 </aside>
@@ -108,9 +108,9 @@ last_reviewed: "2026-05-24"
 
 > **Rezumat executiv / Concluzii cheie**
 >
-> - **Azure Batch Transcription API** acceptă fișiere audio de până la 2,5 ore (WAV/MP3/OGG/FLAC), le procesează asincron și returnează un array JSON `recognizedPhrases` cu candidați `nBest` per frază, scoruri de încredere, ieșire normalizată invers (ITN) și diarizare opțională a vorbitorului — nu este necesară o conexiune în flux (Microsoft Azure, 2024).
+> - **Azure Batch Transcription API** acceptă fișiere audio de până la 2,5 ore (WAV/MP3/OGG/FLAC), le procesează asincron și returnează un array JSON `recognizedPhrases` cu candidați `nBest` per frază, scoruri de încredere, ieșire normalizată invers (ITN) și diarizare opțională a vorbitorului: nu este necesară o conexiune în flux (Microsoft Azure, 2024).
 > - **Modelele acustice neuronale Microsoft** au redus rata de eroare a cuvintelor cu aproximativ 50% față de bazele anterioare ale modelului Markov ascuns (HMM) pe benchmark-ul conversațional Switchboard, atingând paritatea cu transcriitorii umani profesioniști pe acel set de date la ~5,1% WER (Xiong et al., Microsoft Research, actualizare 2016/2021).
-> - **Azure Text Analytics** (acum parte din Azure AI Language) procesează textul transcrierii prin extragerea frazelor cheie, recunoașterea entităților numite (NER), analiza sentimentului cu opinion mining și detectarea limbii — toate printr-un singur apel `analyze_sentiment` sau `begin_analyze_actions` folosind Python SDK.
+> - **Azure Text Analytics** (acum parte din Azure AI Language) procesează textul transcrierii prin extragerea frazelor cheie, recunoașterea entităților numite (NER), analiza sentimentului cu opinion mining și detectarea limbii: toate printr-un singur apel `analyze_sentiment` sau `begin_analyze_actions` folosind Python SDK.
 > - **CherryPy** furnizează stratul web: rutarea URL, gestionarea încărcărilor multipart, managementul sesiunilor și randarea șabloanelor Jinja2 într-un proces Python minimal care poate rula pe o singură VM de cost redus fără overhead de orchestrare.
 > - **Azure Translator NMT** detectează automat limba sursă și traduce transcrierile în oricare dintre cele 135 de limbi țintă, permițând analiza NLP în aval atât pe textul original, cât și pe cel tradus în cadrul aceluiași rulaj al conductei.
 
@@ -122,11 +122,11 @@ Acest articol descrie arhitectura tehnică a fiecărei etape a conductei, contra
 
 Conducta are cinci etape distincte:
 
-1. **Încărcare** — utilizatorul trimite un fișier audio prin interfața web CherryPy. CherryPy stochează fișierul într-un director temporar și returnează un ID de job.
-2. **Transcriere** — Audio Analyser trimite fișierul la Azure Batch Transcription REST API. Deoarece transcrierea batch este asincronă, aplicația interogează periodic endpoint-ul de status al job-ului și așteaptă starea `Succeeded` înainte de a continua.
-3. **NLP** — textul brut al transcrierii este transmis la Azure AI Language pentru extragerea frazelor cheie, NER, analiza sentimentului și detectarea limbii.
-4. **Traducere** (opțional) — dacă este specificată o limbă țintă, transcrierea este trimisă la Azure Translator, iar analiza NLP este re-rulată pe textul tradus.
-5. **Ieșire** — rezultatele sunt scrise în formatul de ieșire selectat (JSON, TXT sau SQLite) și randate în interfața web CherryPy.
+1. **Încărcare**: utilizatorul trimite un fișier audio prin interfața web CherryPy. CherryPy stochează fișierul într-un director temporar și returnează un ID de job.
+2. **Transcriere**: Audio Analyser trimite fișierul la Azure Batch Transcription REST API. Deoarece transcrierea batch este asincronă, aplicația interogează periodic endpoint-ul de status al job-ului și așteaptă starea `Succeeded` înainte de a continua.
+3. **NLP**: textul brut al transcrierii este transmis la Azure AI Language pentru extragerea frazelor cheie, NER, analiza sentimentului și detectarea limbii.
+4. **Traducere** (opțional): dacă este specificată o limbă țintă, transcrierea este trimisă la Azure Translator, iar analiza NLP este re-rulată pe textul tradus.
+5. **Ieșire**: rezultatele sunt scrise în formatul de ieșire selectat (JSON, TXT sau SQLite) și randate în interfața web CherryPy.
 
 Singurele dependențe de rulare din afara bibliotecii standard Python sunt `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` și `cherrypy`. Toate credențialele Azure sunt citite din variabilele de mediu.
 
@@ -152,11 +152,11 @@ Un payload minim de trimitere a job-ului:
 
 Array-ul `recognizedPhrases` din răspuns conține un obiect per enunț recunoscut. Fiecare intrare include:
 
-- `nBest[0].confidence` — număr flotant între 0 și 1
-- `nBest[0].lexical` — cuvintele brute așa cum au fost rostite
-- `nBest[0].itn` — forma normalizată invers (numere, date, valute expandate)
-- `nBest[0].display` — formatat pentru citire, cu punctuație
-- `speaker` — ID întreg al vorbitorului când diarizarea este activată
+- `nBest[0].confidence`: număr flotant între 0 și 1
+- `nBest[0].lexical`: cuvintele brute așa cum au fost rostite
+- `nBest[0].itn`: forma normalizată invers (numere, date, valute expandate)
+- `nBest[0].display`: formatat pentru citire, cu punctuație
+- `speaker`: ID întreg al vorbitorului când diarizarea este activată
 
 Ajustarea fină **Custom Speech** este disponibilă pentru vocabularul specific domeniului. Încărcarea unui lexicon de pronunție sau a unui corpus de adaptare (un set de propoziții text reprezentative pentru domeniu) ajustează modelul de limbă și poate reduce substanțial WER pentru conținut specializat, cum ar fi termeni financiari sau jargon medical.
 
@@ -217,7 +217,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 După traducere, Audio Analyser re-rulează opțional pasul NLP Text Analytics pe textul tradus, astfel încât ieșirile de fraze cheie și sentiment sunt disponibile atât în limba sursă, cât și în cea țintă.
 
-Selecția formatului de ieșire (JSON, TXT, SQLite) este setată la pornire. Ieșirea SQLite stochează fiecare sesiune de analiză ca un rând cu coloane pentru ID job, marcaj temporal, limbă sursă, transcriere, transcriere tradusă, scoruri de sentiment și fraze cheie ca blob JSON — permițând interogări SQL între sesiuni.
+Selecția formatului de ieșire (JSON, TXT, SQLite) este setată la pornire. Ieșirea SQLite stochează fiecare sesiune de analiză ca un rând cu coloane pentru ID job, marcaj temporal, limbă sursă, transcriere, transcriere tradusă, scoruri de sentiment și fraze cheie ca blob JSON: permițând interogări SQL între sesiuni.
 
 ## CherryPy ca strat web
 
@@ -261,12 +261,12 @@ Da. Traducerea este o etapă opțională a conductei controlată de indicatorul 
 
 ## Referințe
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — instrument de analiză vocală bazat pe Azure"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: instrument de analiză vocală bazat pe Azure"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Despre autor"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

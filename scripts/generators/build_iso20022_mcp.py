@@ -27,7 +27,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts" / "generators"))
+sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 
+import _site_nav
 from build_case_studies import _swap_into_shell, _unescape_head_metas
 from build_speaking import _esc, _rich
 
@@ -192,9 +194,9 @@ CODEX_TOML = f'[mcp_servers.iso20022]\ncommand = "uvx"\nargs = [{UVX_ARGS}]'
 SCHEMAS_SRC = ROOT / "_data" / "mcp" / "tool_schemas.json"
 
 # Live-verified evidence data, committed next to the schema snapshot:
-# * hub_transcripts.json — prompt/result transcripts captured over stdio
+# * hub_transcripts.json: prompt/result transcripts captured over stdio
 #   JSON-RPC (the proof blocks render the excerpts verbatim);
-# * verified_metrics.json — measured timings and adoption figures, each
+# * verified_metrics.json: measured timings and adoption figures, each
 #   carrying its as-of date and collection method.
 # Same policy as the schema viewer: a missing file skips its section with
 # a stderr note instead of failing the build.
@@ -268,22 +270,22 @@ def _aud(html: str, section_id: str) -> str:
 
 # --- Content (single source of copy) ----------------------------------------
 C: dict = {
-    "meta_title": "ISO 20022 MCP Suite: let AI agents make bank payments",
+    "meta_title": "ISO 20022 MCP Suite: payment messages for AI agents",
     "meta_description": (
         "The open ISO 20022 layer for AI agents. Nine vendor-neutral MCP "
-        "servers to generate, validate, reconcile and settle bank payments "
-        "from natural language. Apache-2.0, on PyPI and the MCP registry."
+        "servers to generate and validate payment messages and reconcile "
+        "statements. Apache-2.0, on PyPI and the MCP registry."
     ),
     "hero": {
         "eyebrow": "OPEN SOURCE · APACHE-2.0 · ON PYPI + THE MCP REGISTRY",
-        "headline": "Let your AI agent make real bank payments.",
+        "headline": "Bring AI agents to ISO 20022 payments.",
         "lede": (
-            "Nine open MCP servers that turn plain language into validated ISO "
-            "20022 bank messages: initiate, settle, reconcile and resolve. "
-            "Vendor-neutral, runs anywhere, installed in one line."
+            "Nine open MCP servers help AI agents generate and validate ISO "
+            "20022 payment messages and reconcile statements. Your payment "
+            "system remains responsible for authorisation and sending."
         ),
     },
-    # What you can do — benefit-led, business.apple.com "Run / Grow" style.
+    # What you can do: benefit-led, business.apple.com "Run / Grow" style.
     "benefits": {
         "eyebrow": "WHAT YOU CAN DO",
         "headline": "Payment operations, from a sentence.",
@@ -1246,7 +1248,7 @@ def _read_as() -> str:
     """The "Read as…" audience selector, mirroring the homepage control
     (PR #338): ships [hidden] so a JS-off reader never sees an inert
     widget; main.js reveals it and re-orders the [data-audience] sections.
-    A lens, not a filter — nothing is ever removed."""
+    A lens, not a filter: nothing is ever removed."""
     buttons = "".join(
         f'<button type="button" class="read-as-btn" data-read="{val}" '
         f'aria-pressed="{"true" if val == "" else "false"}">{label}</button>'
@@ -1258,7 +1260,7 @@ def _read_as() -> str:
         )
     )
     return (
-        '<section class="read-as" data-announce="Now showing content for" '
+        '<section class="read-as" role="complementary" data-announce="Now showing content for" '
         'aria-labelledby="read-as-label" hidden>'
         '<div class="read-as-inner">'
         '<span class="read-as-label" id="read-as-label">Read as…</span>'
@@ -1783,8 +1785,8 @@ def _hub_finale() -> str:
         '<h2 id="hub-newsletter-heading" class="feat-headline center">Banking On Quantum</h2>'
         '<p class="feat-sub center">Research notes on ISO 20022, agentic payments and post-quantum banking. One email when a new paper or release ships.</p>'
         '<form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="POST" aria-label="Newsletter signup">'
-        '<label class="visually-hidden" for="ap-newsletter-email">Work email</label>'
-        '<input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />'
+        '<label class="visually-hidden" for="ap-newsletter-email">Email address</label>'
+        '<input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />'
         '<input type="hidden" name="_subject" value="Newsletter signup - sebastienrousseau.com" />'
         '<button type="submit" class="pill">Subscribe</button>'
         "</form></div></aside>"
@@ -1809,7 +1811,6 @@ def _render_body(d: dict) -> str:
         _aud(_board_and_free(d["board"], d["free"]), "mcp-board"),
         _aud(_cards(d["benefits"], "mcp-benefits", bullets=False), "mcp-benefits"),
         _aud(_simulator(), "mcp-simulator"),
-        _imgband("ocean-ng-L0xOtAnv94Y", cls="mcp-band-img-tall"),
         _aud(_evidence(d["capability"], d["proof"], d["adoption"], metrics), "mcp-capability"),
         _aud(_what(d["what"]), "mcp-what"),
         _aud(_arc_and_matrix(d["arc"], d["matrix"]), "mcp-arc"),
@@ -1833,56 +1834,15 @@ def _render_body(d: dict) -> str:
 
 
 def _nav(shell: str) -> str:
-    """Rebuild the primary nav as the site-wide 5-item dropdown structure (Fix 2.7).
-    Idempotent, and robust to a stale shell that still carries a different
-    nav (the regex consumes everything up to the </ul> that closes
-    ap-menu, i.e. the one directly followed by </nav>, so nested ap-sub
-    lists are handled).
+    """Rebuild the primary nav from the site-wide table in
+    ``scripts/lib/_site_nav.py``, so this page carries the same four menus
+    as every layout. Idempotent, and robust to a stale shell that still
+    carries a different nav (the regex consumes everything up to the </ul>
+    that closes ap-menu, i.e. the one directly followed by </nav>, so
+    nested ap-sub lists are handled).
     """
-    chev = (
-        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-        '<path d="M6 9l6 6 6-6"/></svg>'
-    )
-
-    def _toggle(item_id: str, label: str) -> str:
-        return (
-            '<button type="button" class="ap-sub-toggle" aria-expanded="false" '
-            f'aria-controls="sub-{item_id}" aria-label="Toggle {label} submenu">'
-            f"{chev}</button>"
-        )
-
-    items = (
-        '<li class="has-sub"><a href="/library/index.html">Insights</a>'
-        + _toggle("insights", "Insights")
-        + '<ul id="sub-insights" class="ap-sub">'
-        '<li><a href="/articles/index.html">Articles</a></li>'
-        '<li><a href="/research/index.html">Whitepapers &amp; Reports</a></li>'
-        '<li><a href="/case-studies/index.html">Real-World Case Studies</a></li>'
-        '<li><a href="/topics/index.html">Browse by Topic</a></li>'
-        "</ul></li>"
-        '<li class="has-sub"><a href="/suite/index.html">Open source</a>'
-        + _toggle("suite", "Open source")
-        + '<ul id="sub-suite" class="ap-sub">'
-        '<li><a href="/iso20022-mcp/index.html">ISO 20022 MCP Suite</a></li>'
-        '<li><a href="/iso20022-mcp-docs/index.html">Documentation</a></li>'
-        '<li><a href="/iso20022-mcp-reference/index.html">API Reference</a></li>'
-        '<li><a href="/iso20022-mcp-recipes/index.html">Integration Recipes</a></li>'
-        '<li><a href="/projects/index.html">Open Source Projects</a></li>'
-        "</ul></li>"
-        '<li class="has-sub"><a href="/speaking/index.html">Speaking</a>'
-        + _toggle("speaking", "Speaking")
-        + '<ul id="sub-speaking" class="ap-sub">'
-        '<li><a href="/speaking/index.html#spk-topics">Public Speaking</a></li>'
-        '<li><a href="/playlists/index.html">Playlists</a></li>'
-        "</ul></li>"
-        '<li class="has-sub"><a href="/about/index.html">About</a>'
-        + _toggle("about", "About")
-        + '<ul id="sub-about" class="ap-sub">'
-        '<li><a href="/about/index.html#main">Full profile</a></li>'
-        '<li><a href="/trust/index.html">Trust &amp; Compliance</a></li>'
-        '<li><a href="/contact/index.html">Contact</a></li>'
-        "</ul></li>"
-    )
+    menu = _site_nav.render_menu(_site_nav.labels("en"))
+    items = menu.split('<ul class="ap-menu">', 1)[1].rsplit("</ul>", 1)[0]
     out, n = re.subn(
         r'(<ul class="ap-menu">)[\s\S]*?(</ul>)(?=\s*</nav>)',
         lambda m: m.group(1) + items + m.group(2),
@@ -1910,7 +1870,7 @@ def _lang_switcher_home(html: str) -> str:
     and scripts/postbuild/fix_lang_switcher.py rewires switcher items from a
     page's *own* hreflang links, returning early when there are none. Left
     alone, the switcher would keep the articles shell's misleading
-    ``/<lang>/articles-segment/`` links — so degrade it here to the locale
+    ``/<lang>/articles-segment/`` links, so degrade it here to the locale
     homepages (``/`` for EN).
     """
 
@@ -1936,7 +1896,7 @@ HERO_OG_SIZE = (1920, 1076)
 
 def _sub_required(html: str, pattern: str, rep: str, what: str, count: int = 1) -> str:
     """Targeted single-tag swap that fails the build if the anchor tag is
-    missing from the shell — a silent no-op ships the articles metadata."""
+    missing from the shell: a silent no-op ships the articles metadata."""
     out, n = re.subn(pattern, lambda m: rep, html, count=count)
     if n == 0:
         raise SystemExit(f"build_iso20022_mcp: _fix_metas anchor missing: {what}")
@@ -1960,7 +1920,7 @@ def _keep_first_tag(html: str, pattern: str) -> str:
     """Keep only the first tag matching ``pattern``, dropping later repeats
     even when their content differs. Used for viewport: the local shell can
     carry a second, entity-escaped viewport meta that _unescape_head_metas
-    revives — a page must ship exactly one."""
+    revives: a page must ship exactly one."""
     seen = False
 
     def repl(m: re.Match) -> str:
@@ -2063,7 +2023,7 @@ def _hub_jsonld() -> str:
 
 
 # The articles shell's page-level JSON-LD: a @graph of CollectionPage +
-# BreadcrumbList describing /articles/. Wrong for this page — swapped out
+# BreadcrumbList describing /articles/. Wrong for this page: swapped out
 # wholesale for the hub's WebPage graph.
 _COLLECTION_LD_RE = re.compile(
     r'<script type="application/ld\+json">\s*\{"@context":"https://schema\.org",'
@@ -2135,7 +2095,7 @@ def _fix_metas(html: str) -> str:
         count=1,
     )
 
-    # These aren't in every shell build — upsert so the page always has them.
+    # These aren't in every shell build: upsert so the page always has them.
     for pattern, tag, what in (
         (
             r'<meta name="keywords"[^>]*>',

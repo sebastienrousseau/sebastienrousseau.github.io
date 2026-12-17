@@ -18,9 +18,9 @@ Doce anos depois de seu estreno, *Lucy* de Luc Besson se lee menos como pseudoci
 >
 > **Principais Conclusões**
 >
-> - *Lucy* (2014) foi descartada em seu tempo como espectáculo pseudocientífico, mas seu apuesta central —que o conhecimento é **independiente do sustrato** e migrará rumo a o meio que melhor lo preserve e transmita— se aplica directamente ao panorama 2026 de LLM, hardware quântico de átomos neutros e emulación cerebral completa.
-> - El monólogo do Profesor Norman —«a única finalidad de a vida foi transmitir lo aprendido»— é uma descripción quase literal de a maneira em que os sistemas de IA punteros se entrenan hoje sobre a producción escrita acumulada de a civilización humana.
-> - La imagem mais burlada do filme —uma **memoria flash USB que contiene tudo o conhecimento humano**— era uma metáfora sobre ou sustrato, no uma previsão sobre ou meio de almacenamiento. Esa metáfora tem envejecido melhor que a crítica.
+> - *Lucy* (2014) foi descartada em seu tempo como espectáculo pseudocientífico, mas seu apuesta central, que o conhecimento é **independiente do sustrato** e migrará rumo a o meio que melhor lo preserve e transmita, se aplica directamente ao panorama 2026 de LLM, hardware quântico de átomos neutros e emulación cerebral completa.
+> - El monólogo do Profesor Norman, «a única finalidad de a vida foi transmitir lo aprendido», é uma descripción quase literal de a maneira em que os sistemas de IA punteros se entrenan hoje sobre a producción escrita acumulada de a civilización humana.
+> - La imagem mais burlada do filme, uma **memoria flash USB que contiene tudo o conhecimento humano**, era uma metáfora sobre ou sustrato, no uma previsão sobre ou meio de almacenamiento. Esa metáfora tem envejecido melhor que a crítica.
 > - La escena em a que o cuerpo de Lucy **se reorganiza em um computador orgánico oscuro** prefigura de maneira turbadora a arquitectura quântica dominante de hoje: os retículos de átomos neutros reconfigurables, agora apuntados a a escala de os 10.000 qubits por Fujitsu e Riken.
 > - *Lucy* no é uma profecía. Es uma pergunta sobre ou **tener frente ao ser** em uma época em a que as máquinas custodian cada vez mais o conhecimento que antes portaban os humanos. Esta questão ya se plantea seriamente por investigadores, filósofos e laboratorios.
 

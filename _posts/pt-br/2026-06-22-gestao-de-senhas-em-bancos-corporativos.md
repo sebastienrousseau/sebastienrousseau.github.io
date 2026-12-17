@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Close-up do terminal de um desenvolvedor exibindo a saída do compilador Rust — a disciplina visível de um substrato criptográfico memory-safe e auditável sob um parque de autenticação bancária corporativa"
+banner_alt: "Close-up do terminal de um desenvolvedor exibindo a saída do compilador Rust: a disciplina visível de um substrato criptográfico memory-safe e auditável sob um parque de autenticação bancária corporativa"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: stewardship criptográfico zero-downtime em Rust para bancos"
 short_name: "sebastienrousseau"
-subtitle: "Como um framework criptográfico puro em Rust permite que bancos atualizem senhas legadas para Argon2id com interlock HSM — e o que isso significa para conformidade com DORA e Basel III."
+subtitle: "Como um framework criptográfico puro em Rust permite que bancos atualizem senhas legadas para Argon2id com interlock HSM: e o que isso significa para conformidade com DORA e Basel III."
 tags: "hsh, Rust, banking, cryptography, Argon2id, HSM, DORA, Basel-III, security, open-source, operational-resilience"
 theme-color: "0, 83, 191"
 title: "Gestão de senhas em bancos corporativos: hashing multi-algoritmo e upgrades com hsh"
@@ -108,13 +108,13 @@ twitter_image_alt: "Retrato em preto e branco de Sebastien Rousseau"
 </aside>
 <!-- lead-end -->
 
-> **Resumo executivo.** A autenticação bancária construída contra um modelo de ameaças de 2018 já não serve ao regime regulatório de 2026. Quebra acelerada por GPU, densidade ASIC e o horizonte pós-quântico que se aproxima colapsaram a margem de segurança do PBKDF2 e do scrypt de parâmetros iniciais; o Artigo 5 do DORA transformou essa deterioração em responsabilidade prestada ao conselho. O hsh, framework open-source puro em Rust, ataca o problema em três camadas em paralelo: um dispatcher `verify_and_upgrade` que recalcula uma credencial armazenada para os parâmetros Argon2id atuais a cada login bem-sucedido, sem janela de manutenção; uma camada de peppering com interlock de HSM ou KMS que faz com que uma violação isolada da base de dados não renda nada quebrável; e uma cadeia de suprimentos memory-safe que elimina a superfície de ataque por foreign-function-interface inerente às bibliotecas criptográficas baseadas em C. O resultado é um substrato que satisfaz o DORA, a disciplina de risco operacional do Basel III, a responsabilidade de gestor sênior do SM&CR e o horizonte de migração pós-quântica do NIST IR 8547 — sem o programa de reset em massa historicamente exigido para atualizar um parque de autenticação.
+> **Resumo executivo.** A autenticação bancária construída contra um modelo de ameaças de 2018 já não serve ao regime regulatório de 2026. Quebra acelerada por GPU, densidade ASIC e o horizonte pós-quântico que se aproxima colapsaram a margem de segurança do PBKDF2 e do scrypt de parâmetros iniciais; o Artigo 5 do DORA transformou essa deterioração em responsabilidade prestada ao conselho. O hsh, framework open-source puro em Rust, ataca o problema em três camadas em paralelo: um dispatcher `verify_and_upgrade` que recalcula uma credencial armazenada para os parâmetros Argon2id atuais a cada login bem-sucedido, sem janela de manutenção; uma camada de peppering com interlock de HSM ou KMS que faz com que uma violação isolada da base de dados não renda nada quebrável; e uma cadeia de suprimentos memory-safe que elimina a superfície de ataque por foreign-function-interface inerente às bibliotecas criptográficas baseadas em C. O resultado é um substrato que satisfaz o DORA, a disciplina de risco operacional do Basel III, a responsabilidade de gestor sênior do SM&CR e o horizonte de migração pós-quântica do NIST IR 8547: sem o programa de reset em massa historicamente exigido para atualizar um parque de autenticação.
 
-A maior parte da autenticação em bancos corporativos ainda repousa sobre uma camada de senhas endurecida contra um modelo de ameaça de 2018. O hardware que a quebra evoluiu. Conforme as GPU farms ganham escala e os computadores quânticos criptograficamente relevantes (CRQCs) se aproximam, hashing legado — PBKDF2, scrypt inicial — se deteriora a cada hora de compute que os atacantes gastam na fila de quebra offline. A deterioração é silenciosa: nada na base de dados de produção avisa que o hash forte de ontem já não é.
+A maior parte da autenticação em bancos corporativos ainda repousa sobre uma camada de senhas endurecida contra um modelo de ameaça de 2018. O hardware que a quebra evoluiu. Conforme as GPU farms ganham escala e os computadores quânticos criptograficamente relevantes (CRQCs) se aproximam, hashing legado (PBKDF2, scrypt inicial) se deteriora a cada hora de compute que os atacantes gastam na fila de quebra offline. A deterioração é silenciosa: nada na base de dados de produção avisa que o hash forte de ontem já não é.
 
-Sob o [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulamento (UE) 2022/2554 — Digital Operational Resilience Act"), deixar ativos criptográficos legados e não rotacionados em produção deixou de ser dívida técnica. É responsabilidade regulatória nomeada.
+Sob o [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulamento (UE) 2022/2554: Digital Operational Resilience Act"), deixar ativos criptográficos legados e não rotacionados em produção deixou de ser dívida técnica. É responsabilidade regulatória nomeada.
 
-O [hsh](https://github.com/sebastienrousseau/hsh "hsh — framework de hashing de senhas puro em Rust") fecha essa lacuna. Framework puro em Rust, ele gerencia múltiplos formatos de hash lado a lado e atualiza credenciais fracas em pleno voo durante sessões de login ativas. A infraestrutura de autenticação se alinha aos mandatos de resiliência de 2026 sem janela de manutenção, sem reset forçado, sem um único segundo de downtime.
+O [hsh](https://github.com/sebastienrousseau/hsh "hsh: framework de hashing de senhas puro em Rust") fecha essa lacuna. Framework puro em Rust, ele gerencia múltiplos formatos de hash lado a lado e atualiza credenciais fracas em pleno voo durante sessões de login ativas. A infraestrutura de autenticação se alinha aos mandatos de resiliência de 2026 sem janela de manutenção, sem reset forçado, sem um único segundo de downtime.
 
 ## 01. O problema da deterioração criptográfica em bancos
 
@@ -122,19 +122,19 @@ Para entender a necessidade de um framework como o hsh, é preciso entender o ci
 
 **A diferença de aceleração ASIC/GPU.** Algoritmos como PBKDF2 foram projetados para serem computacionalmente caros em CPUs. Hoje, atacantes usam GPUs altamente paralelizadas para executar ataques de dicionário offline. Um hash legado gerado em 2018 é vastamente mais fraco diante de um adversário de 2026.
 
-**O risco de migração big-bang.** Quando um CISO decide migrar de PBKDF2 para um algoritmo memory-hard como o Argon2id, não dá para reverter os hashes para recriptografá-los. Soluções tradicionais — forçar resets de senha de milhões de usuários — geram fricção massiva com clientes e risco operacional.
+**O risco de migração big-bang.** Quando um CISO decide migrar de PBKDF2 para um algoritmo memory-hard como o Argon2id, não dá para reverter os hashes para recriptografá-los. Soluções tradicionais, forçar resets de senha de milhões de usuários, geram fricção massiva com clientes e risco operacional.
 
 **A cadeia de suprimentos de bibliotecas C.** Historicamente, middleware bancário depende de bibliotecas como `argonautica` ou bindings C brutos para hashing. Essas bibliotecas carregam um risco oculto de cadeia de suprimentos: um único buffer overflow no módulo de autenticação pode levar à execução remota de código (RCE) na camada mais privilegiada do stack bancário.
 
-### Comparação de algoritmos — resistência a hardware e superfície de ajuste
+### Comparação de algoritmos: resistência a hardware e superfície de ajuste
 
 Os três algoritmos que um banco realisticamente encontra em um corpus de migração diferem menos pela escolha de primitiva criptográfica e mais por como envelhecem sob pressão de hardware. A tabela abaixo resume a postura prática.
 
 | Algoritmo | Memory-hard | Resistência a GPU / ASIC | Superfície de ajuste | Status em 2026 |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | Não | Baixa — vetoriza em GPU; submilissegundo por palpite em hardware comum. | Apenas contagem de iterações. | Legado. Aceitável somente como fallback do lado da verificação durante a migração. |
-| **scrypt** | Sim (modesto) | Média — o custo de memória derrota GPU farms simples; amortizável em ASIC em escala. | `N` (CPU/memória), `r` (tamanho de bloco), `p` (paralelismo). | Deprecado para greenfield. Ativo em corpora de migração. |
-| **Argon2id** | Sim (alto) | Alta — memory- e time-hard; resiste a ataques de canal lateral e TMTO. | Custo de memória (`m`), custo de tempo (`t`), paralelismo (`p`), segredo (pepper). | Padrão recomendado. OWASP, draft NIST SP 800-63B-4, FedRAMP. |
+| **PBKDF2** | Não | Baixa: vetoriza em GPU; submilissegundo por palpite em hardware comum. | Apenas contagem de iterações. | Legado. Aceitável somente como fallback do lado da verificação durante a migração. |
+| **scrypt** | Sim (modesto) | Média: o custo de memória derrota GPU farms simples; amortizável em ASIC em escala. | `N` (CPU/memória), `r` (tamanho de bloco), `p` (paralelismo). | Deprecado para greenfield. Ativo em corpora de migração. |
+| **Argon2id** | Sim (alto) | Alta: memory- e time-hard; resiste a ataques de canal lateral e TMTO. | Custo de memória (`m`), custo de tempo (`t`), paralelismo (`p`), segredo (pepper). | Padrão recomendado. OWASP, draft NIST SP 800-63B-4, FedRAMP. |
 
 A conclusão para o plano de migração é estreita: PBKDF2 é um estado *do lado da verificação*, não um destino *do lado da escrita*. Cada login bem-sucedido em um registro PBKDF2 deve produzir um registro Argon2id na saída.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Padrão de implementação — dispatch `verify_and_upgrade`
+### Padrão de implementação: dispatch `verify_and_upgrade`
 
 A superfície de integração dentro de um serviço de autenticação é pequena. O caminho de código legado permanece como fallback; o novo caminho de código é o dispatcher.
 
@@ -214,9 +214,9 @@ Três propriedades importam:
 
 - **Consciência de estado.** O `verify_and_upgrade` inspeciona o prefixo da string PHC. Se o marcador de algoritmo for legado, o framework dispara o re-hash automaticamente contra a política Argon2id configurada. Sem ramificação no código chamador.
 - **Atomicidade.** O re-hash acontece apenas após a verificação legada ter sucesso, dentro do mesmo evento de autenticação. Não há job batch separado, nem janela de migração agendada, nem migração em massa destrutiva para reverter.
-- **Persistência.** A variante `UpgradeResult::Upgraded` carrega a nova string PHC. A aplicação a persiste pelo mesmo caminho de dados que já existe para o registro legado — sem superfície de escrita paralela, sem protocolo de escrita em duas fases.
+- **Persistência.** A variante `UpgradeResult::Upgraded` carrega a nova string PHC. A aplicação a persiste pelo mesmo caminho de dados que já existe para o registro legado: sem superfície de escrita paralela, sem protocolo de escrita em duas fases.
 
-**Modos de falha.** Se a escrita na base de dados falhar ou o KMS estiver brevemente inalcançável durante a escrita do upgrade, a sessão ainda assim tem sucesso contra o hash legado e o registro permanece no algoritmo antigo. O próximo login bem-sucedido tenta o upgrade novamente. Não há estado meio-migrado e nenhuma falha visível ao usuário — a migração é monotônica entre eventos de login, e o custo por registro de um upgrade falho é exatamente uma tentativa extra no próximo login.
+**Modos de falha.** Se a escrita na base de dados falhar ou o KMS estiver brevemente inalcançável durante a escrita do upgrade, a sessão ainda assim tem sucesso contra o hash legado e o registro permanece no algoritmo antigo. O próximo login bem-sucedido tenta o upgrade novamente. Não há estado meio-migrado e nenhuma falha visível ao usuário: a migração é monotônica entre eventos de login, e o custo por registro de um upgrade falho é exatamente uma tentativa extra no próximo login.
 
 ## 04. Hashes peppered via interlock HSM / KMS
 
@@ -224,7 +224,7 @@ O hashing-padrão de senhas protege contra vazamentos diretos da base de dados, 
 
 O hsh introduz uma camada robusta de segurança "peppered". Ao integrar com Hardware Security Modules (HSMs) ou serviços nativos de nuvem de Key Management Services (KMS), a saída final do Argon2id é envolvida criptograficamente com uma chave de alta entropia que nunca deixa a fronteira do hardware seguro. Se a base de usuários é exfiltrada, o atacante possui apenas blobs criptografados. Ele não consegue começar a quebrar senhas sem também violar a infraestrutura de HSM fisicamente isolada do banco.
 
-O diagrama de arquitetura abaixo traça o caminho do segredo. O pepper nunca chega à base de dados; a base de dados nunca guarda nada endereçável por si só. Os dois repositórios podem falhar de forma independente — o sistema só perde confidencialidade se ambos falharem juntos.
+O diagrama de arquitetura abaixo traça o caminho do segredo. O pepper nunca chega à base de dados; a base de dados nunca guarda nada endereçável por si só. Os dois repositórios podem falhar de forma independente: o sistema só perde confidencialidade se ambos falharem juntos.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Padrão de implementação — Argon2id peppered ancorado em HSM
+### Padrão de implementação: Argon2id peppered ancorado em HSM
 
 O pepper é obtido do HSM no momento da requisição, não de um arquivo de configuração. O `Argon2::new_with_secret` o consome pelo parâmetro de segredo do algoritmo, não via concatenação de strings.
 
@@ -289,7 +289,7 @@ Três consequências alinhadas ao DORA decorrem deste formato:
 
 - **Rotação de chaves como problema de gestão de chaves.** O pepper vive atrás da fronteira HSM/KMS, não na base de dados. A rotação torna-se uma mudança de gestão de chaves, não uma campanha de re-hash sobre o estado de usuários. Hashes novos vinculam-se à versão atual do pepper; hashes antigos verificam-se sob sua versão vinculada até serem atualizados naturalmente.
 - **Segregação de funções.** A identidade de serviço que lê o pepper precisa ser auditável e ter privilégio mínimo. Uma exfiltração total da base de dados sem o grant HSM correspondente não rende nada quebrável. Um comprometimento de grant HSM sem a base de dados não rende nada endereçável. O raio de impacto de qualquer falha isolada é limitado.
-- **Evitar bugs de length-extension e de concatenação.** Usar o parâmetro de segredo do Argon2 em vez de concatenação de strings remove uma classe inteira de armadilhas criptográficas — length-extension, concatenação UTF-8 mal-tipada, bugs de ordenação de salt/pepper — da superfície de implementação.
+- **Evitar bugs de length-extension e de concatenação.** Usar o parâmetro de segredo do Argon2 em vez de concatenação de strings remove uma classe inteira de armadilhas criptográficas (length-extension, concatenação UTF-8 mal-tipada, bugs de ordenação de salt/pepper) da superfície de implementação.
 
 ## 05. Alinhamento regulatório: DORA, Basel III e SM&CR
 
@@ -303,7 +303,7 @@ Três consequências alinhadas ao DORA decorrem deste formato:
 A biblioteca é open-source, documentada e exercita Argon2id pela mesma crate `argon2` que sustenta o ecossistema de hashing de senhas RustCrypto. A adoção tier-1 segue a due-diligence do próprio banco: revisão de código independente, atestação de build reproduzível, pinagem da árvore de dependências, testes de integração com fornecedores de HSM e sign-off de Risco Operacional. O hsh entrega o substrato; o banco certifica o deployment.
 
 **Como o `verify_and_upgrade` evita o risco de migração em massa?**
-O verificador inspeciona a string PHC no momento do parse, executa o algoritmo legado para validar a senha e — se o algoritmo armazenado ou o conjunto de parâmetros estiver abaixo do piso atual — recalcula o hash do texto-claro sob Argon2id com o pepper HSM vinculado e escreve a nova string PHC de volta atomicamente. O usuário tem um login normal. O parque se fortalece em um registro por autenticação bem-sucedida. Sem campanha de reset, sem janela de manutenção, sem evento de risco operacional.
+O verificador inspeciona a string PHC no momento do parse, executa o algoritmo legado para validar a senha e, se o algoritmo armazenado ou o conjunto de parâmetros estiver abaixo do piso atual, recalcula o hash do texto-claro sob Argon2id com o pepper HSM vinculado e escreve a nova string PHC de volta atomicamente. O usuário tem um login normal. O parque se fortalece em um registro por autenticação bem-sucedida. Sem campanha de reset, sem janela de manutenção, sem evento de risco operacional.
 
 **O que acontece com contas dormentes que nunca fazem login?**
 Registros que nunca se autenticam nunca recalculam o hash. Os bancos endereçam isso com duas políticas complementares: um limiar de dormência documentado (frequentemente 18–24 meses) após o qual a conta é administrativamente rotacionada sob uma campanha controlada de reset, e uma execução sintética de re-hash durante manutenção agendada para contas em cohorts definidas (alto valor, alto privilégio, regulamentadas). Ambas são políticas, não comportamentos da biblioteca; o hsh registra a decisão de dispatch em telemetria de auditoria para que o dono operacional possa provar cobertura.
@@ -312,25 +312,25 @@ Registros que nunca se autenticam nunca recalculam o hash. Os bancos endereçam 
 O mesmo HSM que assina mensagens de pagamento e rotaciona chaves ancoradas em KMS já está no caminho. O risco é idêntico à postura existente do banco; o hsh o herda em vez de introduzi-lo. As mitigações são padrão: pares HSM em HA, regiões KMS hot-spare, obtenção de pepper escopada à requisição com fallback por circuit-breaker para modo somente-leitura, e runbook operacional explícito para indisponibilidade de HSM. O pepper é o parâmetro de segredo do `argon2`, consumido em processo e descartado da memória após uso.
 
 **Onde o hsh se posiciona em relação à migração pós-quântica?**
-O hsh é um framework de hashing de senhas e segredos, não uma primitiva de key-encapsulation ou assinatura. A transição PQC documentada no [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") foca em estabelecimento de chaves (ML-KEM, FIPS 203) e assinaturas (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). A camada de hashing que o hsh cobre é amplamente ortogonal a essa migração. As duas convergem no nível de substrato — ambas querem uma cadeia de suprimentos criptográfica memory-safe, auditável e de build reproduzível — que é exatamente a postura que o hsh viabiliza hoje.
+O hsh é um framework de hashing de senhas e segredos, não uma primitiva de key-encapsulation ou assinatura. A transição PQC documentada no [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") foca em estabelecimento de chaves (ML-KEM, FIPS 203) e assinaturas (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). A camada de hashing que o hsh cobre é amplamente ortogonal a essa migração. As duas convergem no nível de substrato (ambas querem uma cadeia de suprimentos criptográfica memory-safe, auditável e de build reproduzível) que é exatamente a postura que o hsh viabiliza hoje.
 
 ## Conclusão
 
-Hashing de senhas no estilo "deploy-and-forget" acabou. O DORA moveu a passividade criptográfica de dívida técnica para responsabilidade regulatória nomeada, e a curva do hardware fica mais íngreme a cada ano. A contribuição do hsh não é um algoritmo mais forte — o Argon2id já está disponível há anos. A contribuição é a maquinaria operacional para migrar para ele sem agendar downtime, sem forçar resets de usuário e sem confiar em shims FFI baseados em C no caminho de autenticação do banco.
+Hashing de senhas no estilo "deploy-and-forget" acabou. O DORA moveu a passividade criptográfica de dívida técnica para responsabilidade regulatória nomeada, e a curva do hardware fica mais íngreme a cada ano. A contribuição do hsh não é um algoritmo mais forte: o Argon2id já está disponível há anos. A contribuição é a maquinaria operacional para migrar para ele sem agendar downtime, sem forçar resets de usuário e sem confiar em shims FFI baseados em C no caminho de autenticação do banco.
 
-O [código-fonte do hsh](https://github.com/sebastienrousseau/hsh "hsh — framework de hashing de senhas puro em Rust, licença dupla MIT e Apache 2.0") está disponível sob licença dupla MIT e Apache 2.0.
+O [código-fonte do hsh](https://github.com/sebastienrousseau/hsh "hsh: framework de hashing de senhas puro em Rust, licença dupla MIT e Apache 2.0") está disponível sob licença dupla MIT e Apache 2.0.
 
 ## Referências
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Disponível em: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., e Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Disponível em: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., e Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Disponível em: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-Parlamento Europeu e Conselho (2022). *Regulamento (UE) 2022/2554 sobre resiliência operacional digital para o setor financeiro (DORA)*. Disponível em: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulamento (UE) 2022/2554 — DORA")
+Parlamento Europeu e Conselho (2022). *Regulamento (UE) 2022/2554 sobre resiliência operacional digital para o setor financeiro (DORA)*. Disponível em: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulamento (UE) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Disponível em: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Disponível em: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Disponível em: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Disponível em: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

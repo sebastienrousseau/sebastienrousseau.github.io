@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for build_case_studies — Phase 1.3 / de-risks Phase 4.1.
+"""Unit coverage for build_case_studies: Phase 1.3 / de-risks Phase 4.1.
 
 build_case_studies.py (1.5k LOC, a Phase 4.1 split target) generates the
 /case-studies/ hub + per-study pages across locales, with a per-locale
 overlay-merge system, and had no unit tests. Cover the pure overlay-merge
-logic and URL builders — the parts a split must preserve exactly.
+logic and URL builders: the parts a split must preserve exactly.
 """
 
 from __future__ import annotations
@@ -90,3 +90,20 @@ def test_related_article_href_locale_uses_slug_map() -> None:
 def test_related_article_href_locale_falls_back_to_en_slug() -> None:
     # slug absent from the map → fall back to the EN slug under the /<lang>/ path
     assert csc._related_article_href("my-post", "fr", {}) == "/fr/my-post/"
+
+
+def test_swap_into_shell_retitles_twitter_and_skips_a_shell_without_it() -> None:
+    head = (
+        "<title>Articles</title>"
+        '<meta name="description" content="d">'
+        '<link rel="canonical" href="u">'
+        '<meta property="og:title" content="Articles">'
+        '<meta property="og:description" content="d">'
+        '<meta property="og:url" content="u">'
+    )
+    tw = '<meta name="twitter:title" content="Articles · Sebastien Rousseau">'
+    body = '<main><div class="wrap">x</div></main>'
+    out = cs._swap_into_shell(head + tw + body, "B", "Étude", "D", "/fr/x/")
+    assert '<meta name="twitter:title" content="Étude">' in out
+    assert "Articles" not in out
+    assert "twitter:title" not in cs._swap_into_shell(head + body, "B", "Étude", "D", "/fr/x/")

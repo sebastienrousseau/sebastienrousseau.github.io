@@ -3,7 +3,7 @@
 
 """A page must not high-priority-fetch an image it never renders.
 
-`/projects/` scored 0.93 against a 0.94 Lighthouse floor — identical across
+`/projects/` scored 0.93 against a 0.94 Lighthouse floor: identical across
 all three runs, so not noise. LCP was the only imperfect metric (1.8 s, score
 0.71, weight 25; FCP/TBT/CLS/SI were all perfect), and two faults compounded:
 
@@ -11,7 +11,7 @@ all three runs, so not noise. LCP was the only imperfect metric (1.8 s, score
     in the first screenful that *was* the LCP element; and
   * because there was then no non-lazy `<img>` at all, `inject_lcp_preload`
     took its "nothing to preload" path and left the layout's preload pointing
-    at a portrait the page never renders — a high-priority fetch of an unused
+    at a portrait the page never renders: a high-priority fetch of an unused
     image, competing with the real LCP.
 
 Fixing the first also fixes the second, since an eager card gives the pass a

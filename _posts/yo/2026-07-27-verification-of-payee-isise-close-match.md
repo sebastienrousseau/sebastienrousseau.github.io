@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee ní Ìṣiṣẹ́: Oṣù Mẹ́sàn-án ti Close Match, Bulk File àti Ẹrù-Ojúṣe Aláìníye
 
-**Ìjẹ́rìísí payee dá dúró láti jẹ́ ọjà ní ọjọ́ tí ó di ọ̀ranyàn.** Láti 9 Oṣù Kẹ̀wá 2025, gbogbo olùpèsè iṣẹ́ ìsanwó nínú Orílẹ̀-èdè Ọmọ-ẹgbẹ́ agbègbè yúrò ní láti pèsè Verification of Payee lórí àwọn credit transfer, láìsí owó kankan, lábẹ́ Regulation (EU) 2024/886. Àyẹ̀wò fúnra rẹ̀ kò ṣòro: fi orúkọ kan wé orúkọ tí ó wà lórí àkàǹtì kí o sì dáhùn. Ohun tí ó ti ṣòro ni gbogbo ohun tí ó yí i ká — ìsúnwọ̀n ìdáhùn ìṣẹ́jú-àáyá márùn-ún, ìdáhùn àárín tí kì í ṣe bẹ́ẹ̀ ni tàbí bẹ́ẹ̀kọ́, àwọn fáìlì ilé-iṣẹ́ tí a gbọ́dọ̀ tú palẹ̀ kí a tó lè yẹ̀ wọ́n wò, àti ààlà ẹrù-ojúṣe tí òfin àti ìwé ìlànà ètò náà jọ kọ̀ láti fà.
+**Ìjẹ́rìísí payee dá dúró láti jẹ́ ọjà ní ọjọ́ tí ó di ọ̀ranyàn.** Láti 9 Oṣù Kẹ̀wá 2025, gbogbo olùpèsè iṣẹ́ ìsanwó nínú Orílẹ̀-èdè Ọmọ-ẹgbẹ́ agbègbè yúrò ní láti pèsè Verification of Payee lórí àwọn credit transfer, láìsí owó kankan, lábẹ́ Regulation (EU) 2024/886. Àyẹ̀wò fúnra rẹ̀ kò ṣòro: fi orúkọ kan wé orúkọ tí ó wà lórí àkàǹtì kí o sì dáhùn. Ohun tí ó ti ṣòro ni gbogbo ohun tí ó yí i ká: ìsúnwọ̀n ìdáhùn ìṣẹ́jú-àáyá márùn-ún, ìdáhùn àárín tí kì í ṣe bẹ́ẹ̀ ni tàbí bẹ́ẹ̀kọ́, àwọn fáìlì ilé-iṣẹ́ tí a gbọ́dọ̀ tú palẹ̀ kí a tó lè yẹ̀ wọ́n wò, àti ààlà ẹrù-ojúṣe tí òfin àti ìwé ìlànà ètò náà jọ kọ̀ láti fà.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Iṣẹ́ ìpìlẹ̀ ni, kì í ṣe àfikún.</strong> Article 5c ti Regulation (EU) 2024/886 béèrè iṣẹ́ náà láìsí owó, ó sì kan gbogbo credit transfer SEPA tí ó wà nínú ààlà, kì í ṣe ti ojú-ẹsẹ̀ nìkan. Kò sí ìpele owó-gíga láti tà.</li>
   <li><strong>Ìdáhùn àárín ni ó le jùlọ.</strong> Match àti No Match rọrùn ní ìṣiṣẹ́. "Close match" fi ìdájọ́ lé payer lọ́wọ́, ìṣètò ojú-ìwé kan yẹn sì ni ó pinnu bóyá ìdarí náà ń ṣiṣẹ́ tàbí bóyá a kọ́ àwọn ènìyàn láti kọ̀ ọ́ sílẹ̀.</li>
-  <li><strong>Bulk file ba àwòṣe náà jẹ́.</strong> Fáìlì ilé-iṣẹ́ kì í ṣe ìsanwó kan. A gbọ́dọ̀ tú u palẹ̀ sí àwọn ìbéèrè ọ̀tọ̀ọ̀tọ̀, kí a sì dá ọ̀kọ̀ọ̀kan wọn lóhùn nínú àjà ìṣẹ́jú-àáyá márùn-ún ti ètò náà — ìdí nìyí tí òfin fi fún àwọn tí kì í ṣe oníbàárà onílò ní opt-out — àti ìdí tí opt-out yẹn fi jẹ́ ojúlé ìdarí gidi lónìí.</li>
+  <li><strong>Bulk file ba àwòṣe náà jẹ́.</strong> Fáìlì ilé-iṣẹ́ kì í ṣe ìsanwó kan. A gbọ́dọ̀ tú u palẹ̀ sí àwọn ìbéèrè ọ̀tọ̀ọ̀tọ̀, kí a sì dá ọ̀kọ̀ọ̀kan wọn lóhùn nínú àjà ìṣẹ́jú-àáyá márùn-ún ti ètò náà, ìdí nìyí tí òfin fi fún àwọn tí kì í ṣe oníbàárà onílò ní opt-out, àti ìdí tí opt-out yẹn fi jẹ́ ojúlé ìdarí gidi lónìí.</li>
   <li><strong>Ẹrù-ojúṣe yí ipò padà láìsí àtúnṣe iye.</strong> Ìwé ìlànà náà ṣàlàyé àwọn ìdáhùn, kì í ṣe àbájáde. Báńkì tí ó kìlọ̀, àti payer tí ó tẹ̀síwájú, ń jiyàn nísinsìnyí lórí ààlà tí bẹ́ẹ̀ àdéhùn tàbí òfin kò sọ ní pàtó.</li>
 </ul>
 <p class="post-lead-related"><strong>Àwọn àkọsílẹ̀ tí ó bá a mu:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentic Payments nínú Báńkì: Ìfọwọ́sí, Ẹrù-Ojúṣe àti UX Ìsanwó Tuntun</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Báńkì Ọ̀nà-Púpọ̀ ní 2026</a>.</p>
@@ -118,26 +118,26 @@ Fún ọdún mẹ́wàá, àyẹ̀wò orúkọ jẹ́ ìsapá orílẹ̀-èdè k
 
 Kò **dá lórí àwọn ìsanwó ojú-ẹsẹ̀ nìkan**. Bí ó tilẹ̀ jẹ́ pé ohun-èlò náà dé inú Instant Payments Regulation, ojúṣe ìjẹ́rìísí so mọ́ àwọn credit transfer tí ó wà nínú ààlà lápapọ̀, títí kan àwọn credit transfer SEPA déédéé. Àwọn ilé-iṣẹ́ tí ó dá ètò wọn lé SCT Inst nìkan rí ojú-ìsopọ̀ tí ó tóbi gan-an ju bí wọ́n ti gbèrò lọ.
 
-Ó **ní ààlà àkókò**. Ètò European Payments Council gbé àjà ìṣẹ́jú-àáyá márùn-ún kalẹ̀ fún PSP tí ń béèrè láti gba ìdáhùn, pẹ̀lú àfojúsùn tí ó yára gan-an nínú ìṣiṣẹ́ déédéé. Nọ́mbà yẹn kì í ṣe àfojúsùn ìpele-iṣẹ́ tí báńkì ń jíròrò nínú ilé. Ọ̀rọ̀ ètò ni, gbogbo ohun tí ó wà ní òkè odò rẹ̀ sì gbọ́dọ̀ bá a mu — UX ìbẹ̀rẹ̀ ìsanwó, timeout ọ̀nà, ìlànà ìtúnbéèrè, ìṣiṣẹ́ fáìlì.
+Ó **ní ààlà àkókò**. Ètò European Payments Council gbé àjà ìṣẹ́jú-àáyá márùn-ún kalẹ̀ fún PSP tí ń béèrè láti gba ìdáhùn, pẹ̀lú àfojúsùn tí ó yára gan-an nínú ìṣiṣẹ́ déédéé. Nọ́mbà yẹn kì í ṣe àfojúsùn ìpele-iṣẹ́ tí báńkì ń jíròrò nínú ilé. Ọ̀rọ̀ ètò ni, gbogbo ohun tí ó wà ní òkè odò rẹ̀ sì gbọ́dọ̀ bá a mu: UX ìbẹ̀rẹ̀ ìsanwó, timeout ọ̀nà, ìlànà ìtúnbéèrè, ìṣiṣẹ́ fáìlì.
 
 Àbájáde rẹ̀ jẹ́ ti ìṣètò. Ìjẹ́rìísí di iṣẹ́ ìpìlẹ̀ àjùmọ̀lò pẹ̀lú ìsúnwọ̀n ìdádúró tí a dì mú àti láìsí ìlà owó-wọlé. Ó jẹ́ ìnáwó ṣíṣiṣẹ́ àkàǹtì ìsanwó.
 
 ## Ohun Tí Ètò Náà Béèrè Ní Gidi
 
-Ètò EPC ṣàlàyé ìfìwéránṣẹ́ àti, ní pàtàkì, àwọn ọ̀rọ̀ ìdáhùn. PSP tí ń béèrè ní í béèrè; PSP tí ń dáhùn — èyí tí ó ní àkàǹtì lẹ́yìn IBAN — ń fèsì pẹ̀lú ìpín-ìsọ̀rí dípò orúkọ olówó àkàǹtì ní kíkún.
+Ètò EPC ṣàlàyé ìfìwéránṣẹ́ àti, ní pàtàkì, àwọn ọ̀rọ̀ ìdáhùn. PSP tí ń béèrè ní í béèrè; PSP tí ń dáhùn, èyí tí ó ní àkàǹtì lẹ́yìn IBAN, ń fèsì pẹ̀lú ìpín-ìsọ̀rí dípò orúkọ olówó àkàǹtì ní kíkún.
 
 ### Tábìlì 1: Àwọn irú ìdáhùn àti ohun tí ọ̀kọ̀ọ̀kan gbé kalẹ̀
 
 | Ìdáhùn | Ohun tí ó túmọ̀ sí | Ohun tí payer rí | Ohun tí PSP gbọ́dọ̀ lè fi ẹ̀rí hàn |
 | ---- | ---- | ---- | ---- |
 | **Match** | Orúkọ tí a pèsè bá orúkọ tí ó wà lórí àkàǹtì mu | Tẹ̀síwájú láìsí ìdíwọ́ | Pé a ṣe àyẹ̀wò náà àti pé a kọ ìdáhùn sílẹ̀ |
-| **Close match** | Àwọn orúkọ bá ara wọn mu ní ẹ̀kúnrẹ́rẹ́ ṣùgbọ́n kì í ṣe ní pàtó — ìdinkù, orúkọ ìṣòwò, àwọn ẹ̀ka tí a yí padà | Ìkìlọ̀, àti nínú ìṣètò ètò náà, orúkọ tí ó wà lórí àkàǹtì gan-an, kí payer lè dájọ́ | Àkànlò ọ̀rọ̀ gan-an tí a fi hàn, àkókò rẹ̀, àti ìpinnu payer lẹ́yìn náà |
+| **Close match** | Àwọn orúkọ bá ara wọn mu ní ẹ̀kúnrẹ́rẹ́ ṣùgbọ́n kì í ṣe ní pàtó: ìdinkù, orúkọ ìṣòwò, àwọn ẹ̀ka tí a yí padà | Ìkìlọ̀, àti nínú ìṣètò ètò náà, orúkọ tí ó wà lórí àkàǹtì gan-an, kí payer lè dájọ́ | Àkànlò ọ̀rọ̀ gan-an tí a fi hàn, àkókò rẹ̀, àti ìpinnu payer lẹ́yìn náà |
 | **No match** | Orúkọ náà kò bá àkàǹtì mu | Ìkìlọ̀ tí ó hàn kedere ṣáájú ìfọwọ́sí | Àkóónú ìkìlọ̀ àti override, bí ó bá wà |
 | **Verification not possible** | Kò sí ìdáhùn nínú fèrèsé náà, tàbí ẹ̀gbẹ́ tí ń dáhùn kò lè ṣe ìbéèrè náà | Ọ̀rọ̀ tí kò tẹ̀ sí ìhà kan pé a kò lè parí àyẹ̀wò náà | Ìdí tí ó fi kùnà, àti pé a sọ fún payer |
 
-Ìlà kẹrin ni ọ̀pọ̀ ètò kò ṣètò tó. Timeout kì í ṣe àṣìṣe inú ilé láti gbé mì. Àbájáde ètò ni pẹ̀lú ìfihàn tí ó jẹ́ dandan, yóò sì ṣẹlẹ̀ — nígbà ìjàǹbá PSP tí ń dáhùn, ìrẹ̀wẹ̀sì RVM, tàbí ìyàtọ̀ nẹ́tíwọ́kì lásán nítòsí àjà náà.
+Ìlà kẹrin ni ọ̀pọ̀ ètò kò ṣètò tó. Timeout kì í ṣe àṣìṣe inú ilé láti gbé mì. Àbájáde ètò ni pẹ̀lú ìfihàn tí ó jẹ́ dandan, yóò sì ṣẹlẹ̀: nígbà ìjàǹbá PSP tí ń dáhùn, ìrẹ̀wẹ̀sì RVM, tàbí ìyàtọ̀ nẹ́tíwọ́kì lásán nítòsí àjà náà.
 
-A ń tọ́jú ìṣiṣẹ́pọ̀ nípasẹ̀ **Routing and/or Verification Mechanisms**. PSP lè sopọ̀ mọ́ àwọn alábàáṣiṣẹ́pọ̀ nípasẹ̀ RVM dípò kíkọ́ ìdé alápá-méjì sí gbogbo ilé-iṣẹ́ nínú SEPA, àwọn RVM sì gbọ́dọ̀ parí ìlànà ìfọwọ́sí EPC. Ìpinnu ìṣètò-ẹ̀rọ tí ó tọ́ ni èyí — ọ̀nà mìíràn jẹ́ àwọ̀n tí a kò lè kọ́ — ṣùgbọ́n ó gbé ẹnìkẹta tí a kó jọ sínú ọ̀nà ìfọwọ́sí iṣẹ́ ìsanwó tí a ń ṣàkóso. Ìyẹn wà nínú ìwé-àkọsílẹ̀ ìròyìn DORA àti nínú ìtúpalẹ̀ ewu-ìkójọpọ̀, kì í ṣe nínú fáìlì olùtajà nìkan.
+A ń tọ́jú ìṣiṣẹ́pọ̀ nípasẹ̀ **Routing and/or Verification Mechanisms**. PSP lè sopọ̀ mọ́ àwọn alábàáṣiṣẹ́pọ̀ nípasẹ̀ RVM dípò kíkọ́ ìdé alápá-méjì sí gbogbo ilé-iṣẹ́ nínú SEPA, àwọn RVM sì gbọ́dọ̀ parí ìlànà ìfọwọ́sí EPC. Ìpinnu ìṣètò-ẹ̀rọ tí ó tọ́ ni èyí, ọ̀nà mìíràn jẹ́ àwọ̀n tí a kò lè kọ́, ṣùgbọ́n ó gbé ẹnìkẹta tí a kó jọ sínú ọ̀nà ìfọwọ́sí iṣẹ́ ìsanwó tí a ń ṣàkóso. Ìyẹn wà nínú ìwé-àkọsílẹ̀ ìròyìn DORA àti nínú ìtúpalẹ̀ ewu-ìkójọpọ̀, kì í ṣe nínú fáìlì olùtajà nìkan.
 
 ## Close Match Ni Gbogbo Ìṣòro Náà
 
@@ -153,19 +153,19 @@ Match àti No Match rọrùn. Wọ́n bá "tẹ̀síwájú" àti "dúró" mu. Cl
 
 **Sọ override di ìṣe tí a mọ̀ọ́mọ̀ ṣe tí a sì kọ sílẹ̀.** Ìpinnu payer lẹ́yìn ìkìlọ̀ ni ohun-ẹ̀rí tí ó ṣe pàtàkì jùlọ tí ìbáraẹnisọ̀rọ̀ náà ń mú jáde. Ó ń pinnu ẹni tí yóò ru àdánù. Ó yẹ kí ó jẹ́ ìṣe tí ó hàn kedere, tí a kọ sílẹ̀ pẹ̀lú àkànlò ọ̀rọ̀ gan-an tí a fi hàn, kì í ṣe àbájáde ìtẹ̀lé bọ́tìnnì kan náà bí ìgbà gbogbo.
 
-**Lẹ́yìn náà, díwọ̀n ohun tí ó ṣe pàtàkì ní gidi.** Kì í ṣe iye ìkìlọ̀ tí a gbé dìde, ṣùgbọ́n ìpín tí a override — àti nínú àwọn wọ̀nyẹn, iye tí a jiyàn lé lórí lẹ́yìn náà. Iye override gíga lórí àwọn ìsanwó gidi túmọ̀ sí pé ìfiwéra náà le jù. Iye àríyànjiyàn gíga láàrin àwọn override túmọ̀ sí pé a kò ka ìkìlọ̀ náà.
+**Lẹ́yìn náà, díwọ̀n ohun tí ó ṣe pàtàkì ní gidi.** Kì í ṣe iye ìkìlọ̀ tí a gbé dìde, ṣùgbọ́n ìpín tí a override: àti nínú àwọn wọ̀nyẹn, iye tí a jiyàn lé lórí lẹ́yìn náà. Iye override gíga lórí àwọn ìsanwó gidi túmọ̀ sí pé ìfiwéra náà le jù. Iye àríyànjiyàn gíga láàrin àwọn override túmọ̀ sí pé a kò ka ìkìlọ̀ náà.
 
 ## Bulk File Ba Àwòṣe Náà Jẹ́, Opt-Out Sì Di Ìdarí
 
 Àwọn ìsanwó ẹyọ kan ti oníbàárà kì í ṣe ọ̀ràn tí ó le rí. Àwọn fáìlì ìsanwó ilé-iṣẹ́ ni.
 
-Oníbàárà ilé-iṣẹ́ kan ń fi fáìlì ìsanwó ránṣẹ́ — ní ọ̀pọ̀ ìgbà `pain.001` — tí ó ní ọgọ́rọ̀ọ̀rún tàbí ẹgbẹẹgbẹ̀rún credit transfer nínú. Ìjẹ́rìísí kì í ṣiṣẹ́ lórí àwọn fáìlì. Ó ń ṣiṣẹ́ lórí àwọn payee. Nítorí náà, báńkì gbọ́dọ̀ tú fáìlì náà palẹ̀, gbé ìbéèrè kan dìde fún ìlà kọ̀ọ̀kan, kí ó sì kó àwọn ìdáhùn jọ, tí ọ̀kọ̀ọ̀kan wà lábẹ́ àjà ìṣẹ́jú-àáyá márùn-ún kan náà, kí a tó lè tú fáìlì náà sílẹ̀. Àwọn àlàyé ètò náà fúnra rẹ̀ lórí ìpèsè bulk wà nítorí pé èyí kò hàn kedere láti inú ọ̀rọ̀ òfin náà.
+Oníbàárà ilé-iṣẹ́ kan ń fi fáìlì ìsanwó ránṣẹ́: ní ọ̀pọ̀ ìgbà `pain.001`: tí ó ní ọgọ́rọ̀ọ̀rún tàbí ẹgbẹẹgbẹ̀rún credit transfer nínú. Ìjẹ́rìísí kì í ṣiṣẹ́ lórí àwọn fáìlì. Ó ń ṣiṣẹ́ lórí àwọn payee. Nítorí náà, báńkì gbọ́dọ̀ tú fáìlì náà palẹ̀, gbé ìbéèrè kan dìde fún ìlà kọ̀ọ̀kan, kí ó sì kó àwọn ìdáhùn jọ, tí ọ̀kọ̀ọ̀kan wà lábẹ́ àjà ìṣẹ́jú-àáyá márùn-ún kan náà, kí a tó lè tú fáìlì náà sílẹ̀. Àwọn àlàyé ètò náà fúnra rẹ̀ lórí ìpèsè bulk wà nítorí pé èyí kò hàn kedere láti inú ọ̀rọ̀ òfin náà.
 
 Òfin náà retí ìkì náà. Àwọn olùlò iṣẹ́ ìsanwó tí kì í ṣe oníbàárà onílò lè opt-out kúrò nínú gbígba iṣẹ́ ìjẹ́rìísí nígbà tí wọ́n bá ń fi àwọn àṣẹ ìsanwó púpọ̀ ránṣẹ́ gẹ́gẹ́ bí ìdì kan, wọ́n sì lè padà wọlé. Ìpèsè kan ṣoṣo yẹn ni ó gbé ìpín ẹrù ìṣiṣẹ́ tí ó pọ̀ jù lọ nísinsìnyí, ó sì tọ́ sí pé kí a tọ́jú rẹ̀ gẹ́gẹ́ bí ìdarí dípò ìrọ̀rùn.
 
 Àbájáde méjì ń tẹ̀lé fún àwọn ẹgbẹ́ báńkì ilé-iṣẹ́.
 
-Opt-out jẹ́ **ìpinnu ewu tí a ṣe lẹ́ẹ̀kan tí a sì jogún rẹ̀ lẹ́ẹ̀ ẹgbẹẹgbẹ̀rún**. Olùtọ́jú-owó tí ó fi ìjẹ́rìísí sílẹ̀ fún ìfisílẹ̀ bulk ti yọ ìdarí jìbìtì kúrò nínú gbogbo ìsanwó nínú gbogbo fáìlì ọjọ́ iwájú títí tí a ó fi tún ìpinnu náà wò. Ó yẹ kí ó gbé ìlànà àyẹ̀wò tí ó dà bí ìyípadà àṣẹ, pẹ̀lú olùdarí tí a dárúkọ, ọjọ́ ìparí, àti ìtúnjẹ́rìí lóòrèkóòrè — kì í ṣe àpótí ìwọ̀nsí tí a tẹ̀ nígbà ìforúkọsílẹ̀ tí a kò sì rí i mọ́.
+Opt-out jẹ́ **ìpinnu ewu tí a ṣe lẹ́ẹ̀kan tí a sì jogún rẹ̀ lẹ́ẹ̀ ẹgbẹẹgbẹ̀rún**. Olùtọ́jú-owó tí ó fi ìjẹ́rìísí sílẹ̀ fún ìfisílẹ̀ bulk ti yọ ìdarí jìbìtì kúrò nínú gbogbo ìsanwó nínú gbogbo fáìlì ọjọ́ iwájú títí tí a ó fi tún ìpinnu náà wò. Ó yẹ kí ó gbé ìlànà àyẹ̀wò tí ó dà bí ìyípadà àṣẹ, pẹ̀lú olùdarí tí a dárúkọ, ọjọ́ ìparí, àti ìtúnjẹ́rìí lóòrèkóòrè: kì í ṣe àpótí ìwọ̀nsí tí a tẹ̀ nígbà ìforúkọsílẹ̀ tí a kò sì rí i mọ́.
 
 **Ìdáhùn tí ó dára jù wà ní òkè odò.** Ìjẹ́rìísí ní ìgbà ìfisílẹ̀ fáìlì jẹ́ ojúlé tí kò tọ́ nínú ìgbésí-ayé ìsanwó: a fi olùgbà kún ERP tàbí ètò ìṣúnná-owó ní ọ̀sẹ̀ díẹ̀ ṣáájú, ibẹ̀ sì ni nọ́mbà àkàǹtì tí a fi rọ́pò ti ń ṣe ìbàjẹ́ rẹ̀. Ṣíṣe ìjẹ́rìísí ní ìgbà ìforúkọsílẹ̀ olùgbà àti lórí ìyípadà àlàyé báńkì èyíkéyìí tí ó tẹ̀lé ń gbé ìdarí náà sí àkókò ìyípadà, ó ń mú ìkì ìdádúró kúrò lórí ìṣiṣẹ́ ìsanwó pátápátá, ó sì ń mú iye àyẹ̀wò tí ó kéré gan-an jáde lórí ìpinnu tí ó níye lórí gan-an. Àwọn báńkì tí ń pèsè ìjẹ́rìísí ìpele-olùgbà gẹ́gẹ́ bí iṣẹ́ tí ó dúró fún àwọn oníbàárà ilé-iṣẹ́ ń yanjú ìṣòro gidi; àwọn báńkì tí ń jẹ́rìísí ní ìgbà ìfisílẹ̀ nìkan ń yanjú ọjọ́ gbèdéke.
 
@@ -175,7 +175,7 @@ Opt-out jẹ́ **ìpinnu ewu tí a ṣe lẹ́ẹ̀kan tí a sì jogún rẹ̀ l
 
 Wo ọ̀wọ́ ìṣẹ̀lẹ̀ tí ó ti wọ́pọ̀ báyìí. Báńkì kan gbé ìkìlọ̀ close match dìde. Payer tẹ̀síwájú. Owó náà lọ sọ́dọ̀ jìbìtì. Báńkì ṣe ọ̀ranyàn rẹ̀ ní pàtó, ó sì lè fi ẹ̀rí hàn. Payer sọ pé ìkìlọ̀ náà kò ṣe kedere àti pé a kò sọ ohun tí ó ṣì ní gidi fún òun.
 
-Ipò méjèèjì lè dúró, ìyẹn sì ni ìṣòro náà. Òfin náà gbé iṣẹ́ náà kalẹ̀, ó sì gbèrò àbájáde fún àdánù tí ó jẹ yọ níbi tí PSP bá kùnà láti pèsè rẹ̀. Kò yanjú ọ̀ràn tí iṣẹ́ náà ti ṣiṣẹ́, tí a fi ìkìlọ̀ hàn, tí ènìyàn sì ṣe ìpinnu tí kò tọ́. Àwọn ìgbékalẹ̀ orílẹ̀-èdè, àwọn ìdájọ́ ombudsman àti — lẹ́yìn ìgbà díẹ̀ — òfin ẹjọ́ yóò yanjú rẹ̀ ní ọ̀nà tí kò dọ́gba kọjá àwọn Orílẹ̀-èdè Ọmọ-ẹgbẹ́.
+Ipò méjèèjì lè dúró, ìyẹn sì ni ìṣòro náà. Òfin náà gbé iṣẹ́ náà kalẹ̀, ó sì gbèrò àbájáde fún àdánù tí ó jẹ yọ níbi tí PSP bá kùnà láti pèsè rẹ̀. Kò yanjú ọ̀ràn tí iṣẹ́ náà ti ṣiṣẹ́, tí a fi ìkìlọ̀ hàn, tí ènìyàn sì ṣe ìpinnu tí kò tọ́. Àwọn ìgbékalẹ̀ orílẹ̀-èdè, àwọn ìdájọ́ ombudsman àti, lẹ́yìn ìgbà díẹ̀, òfin ẹjọ́ yóò yanjú rẹ̀ ní ọ̀nà tí kò dọ́gba kọjá àwọn Orílẹ̀-èdè Ọmọ-ẹgbẹ́.
 
 Ohun mẹ́ta ń tẹ̀lé fún àwọn ilé-iṣẹ́ tí ó fẹ́ ṣe àpẹrẹ àbájáde yẹn dípò gbígbà á.
 
@@ -196,7 +196,7 @@ Fún àwọn ilé-iṣẹ́ tí ó ti ń ṣiṣẹ́ tẹ́lẹ̀, iṣẹ́ t�
 5. **Tún gbogbo bulk opt-out jẹ́rìí sí.** Fi ọjọ́ ìparí sí i. Dárúkọ olùdarí kan. Sọ ìtúnṣe di ìpinnu dípò àìsí ìpinnu.
 6. **Múra fún ìpín tí kì í ṣe ti yúrò.** Àwọn olùpèsè lóde agbègbè yúrò ń wọ inú ààlà lórí àkókò tí ó gbẹ̀yìn tí ó ń lọ sí 2027. Àwọn ilé-iṣẹ́ tí ń ṣiṣẹ́ kọjá méjèèjì gbọ́dọ̀ máa kọ́ agbára kan, kì í ṣe méjì.
 
-Òfin náà yọ ìyàn kúrò nípa bóyá kí a jẹ́rìísí. Ohun tí ó kù jẹ́ ìbéèrè bí ó ti dára tó pátápátá — ìyàtọ̀ láàrin ìgbékalẹ̀ tí ó ń dín jìbìtì kù àti èyí tí ó kàn ń tẹ́ olùṣàyẹ̀wò lọ́rùn hàn ní ojúlé mẹ́ta: ojú-ìwé close match, ìwé-àkọsílẹ̀ bulk opt-out, àti ọ̀nà ẹ̀rí lẹ́yìn override.
+Òfin náà yọ ìyàn kúrò nípa bóyá kí a jẹ́rìísí. Ohun tí ó kù jẹ́ ìbéèrè bí ó ti dára tó pátápátá: ìyàtọ̀ láàrin ìgbékalẹ̀ tí ó ń dín jìbìtì kù àti èyí tí ó kàn ń tẹ́ olùṣàyẹ̀wò lọ́rùn hàn ní ojúlé mẹ́ta: ojú-ìwé close match, ìwé-àkọsílẹ̀ bulk opt-out, àti ọ̀nà ẹ̀rí lẹ́yìn override.
 
 ## Àwọn Ìbéèrè Tí A Sábà Ń Béèrè
 
@@ -204,7 +204,7 @@ Fún àwọn ilé-iṣẹ́ tí ó ti ń ṣiṣẹ́ tẹ́lẹ̀, iṣẹ́ t�
 Bẹ́ẹ̀kọ́. Bí ó tilẹ̀ jẹ́ pé a gbé ìbéèrè náà wọlé nípasẹ̀ Instant Payments Regulation, ojúṣe ìjẹ́rìísí so mọ́ àwọn credit transfer tí ó wà nínú ààlà lápapọ̀, títí kan àwọn credit transfer SEPA déédéé, kì í ṣe SCT Inst nìkan. Àwọn ètò tí a dá lé àwọn ìsanwó ojú-ẹsẹ̀ nìkan dín ojú-ìsopọ̀ náà kù ní ìwọ̀n.
 
 **Ṣé báńkì lè gba owó fún Verification of Payee?**  
-Kì í ṣe lọ́wọ́ payer fún iṣẹ́ tí Article 5c béèrè — òfin náà béèrè kí ó jẹ́ ọ̀fẹ́. Àwọn iṣẹ́ tí ó bá a rìn tí ó kọjá ọ̀ranyàn náà, bí ṣíṣe ìjẹ́rìísí àwọn olùgbà ní ìgbà ìforúkọsílẹ̀ tàbí lórí ìyípadà àlàyé báńkì fún àwọn oníbàárà ilé-iṣẹ́, wà lóde ààlà yẹn, ibẹ̀ sì ni àbá ìṣòwò wà ní ẹ̀tọ́.
+Kì í ṣe lọ́wọ́ payer fún iṣẹ́ tí Article 5c béèrè: òfin náà béèrè kí ó jẹ́ ọ̀fẹ́. Àwọn iṣẹ́ tí ó bá a rìn tí ó kọjá ọ̀ranyàn náà, bí ṣíṣe ìjẹ́rìísí àwọn olùgbà ní ìgbà ìforúkọsílẹ̀ tàbí lórí ìyípadà àlàyé báńkì fún àwọn oníbàárà ilé-iṣẹ́, wà lóde ààlà yẹn, ibẹ̀ sì ni àbá ìṣòwò wà ní ẹ̀tọ́.
 
 **Kí ni ó ń ṣẹlẹ̀ bí ilé-iṣẹ́ tí ń dáhùn kò bá dáhùn ní àkókò?**  
 Ètò náà gbé ààlà ìṣẹ́jú-àáyá márùn-ún kalẹ̀ fún PSP tí ń béèrè láti gba ìdáhùn. Timeout ń mú àbájáde "verification not possible" jáde, èyí tí ó jẹ́ àbájáde tí a ti ṣàlàyé tí a gbọ́dọ̀ sọ fún payer, kì í ṣe àṣìṣe inú ilé láti fi pamọ́. Ilé-iṣẹ́ kọ̀ọ̀kan gbọ́dọ̀ pinnu, fún ọ̀nà kọ̀ọ̀kan, bóyá àbájáde yẹn ń dí, ń kìlọ̀, tàbí ń tẹ̀síwájú.
@@ -221,6 +221,6 @@ Kì í ṣe fúnra rẹ̀, kì í sì í ṣe ní ọ̀nà kan náà. Òfin ná�
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Wà ní: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Wà ní: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Wà ní: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Wà ní: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Wà ní: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Wà ní: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Wà ní: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

@@ -11,14 +11,14 @@
  *
  * Read path: a single static manifest at /api/mcp-resources.json built
  * at postbuild time. Per-resource bodies come from the existing static
- * JSONL feeds (/feed.jsonl + /tags/<slug>/feed.jsonl) — already
+ * JSONL feeds (/feed.jsonl + /tags/<slug>/feed.jsonl): already
  * Edge-cacheable, immutable, served by GitHub Pages with zero KV hits.
  *
  * Cloudflare Free Tier-safe: every response is `Cache-Control: public,
  * max-age=86400, immutable` so the Edge Cache absorbs repeat traffic
  * before the Worker fires. Rate-limiting on /mcp/v1/* is enforced by
  * Cloudflare's Free WAF (UA allow-list + 30 req/min/IP), not the
- * Worker — see docs/CLOUDFLARE-WAF.md.
+ * Worker: see docs/CLOUDFLARE-WAF.md.
  *
  * Routes:
  *   GET /mcp/v1/list_resources?cursor=<n>&limit=<n>
@@ -101,7 +101,7 @@ function clampLimit(v) {
 }
 
 // Origin-relative fetch helper. Cloudflare Workers can call `fetch()` on
-// an absolute URL to hit the same zone's origin — that's the documented
+// an absolute URL to hit the same zone's origin: that's the documented
 // pattern for reading static assets from the bound site. The `cf:`
 // directive marks the response as cacheable for an hour so the Edge
 // absorbs repeats.
@@ -228,7 +228,7 @@ async function handleSearch(url, manifest) {
 }
 
 /**
- * Entry point — return a Response if the path is an MCP route, null
+ * Entry point: return a Response if the path is an MCP route, null
  * otherwise. The lang-router checks this before locale routing.
  */
 export async function tryMCP(request, originBase = ORIGIN_BASE) {

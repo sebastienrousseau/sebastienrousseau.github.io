@@ -262,12 +262,12 @@ HTML पार्सिंग स्तर एका पूर्ण इन-म�
 
 ## संदर्भ
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [0.1.0 टप्प्यात नाजूक स्ट्रिंग हाताळणी बदलण्यासाठी प्रस्तावित केलेला स्ट्रीमिंग, झिरो-कॉपी HTML रीरायटर.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [कंपाइल-टाइम अ‍ॅक्सेसिबिलिटी गेटद्वारे लागू केलेले Level AA यशाचे निकष.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [सुरक्षा पवित्रा ज्याच्याशी जुळतो ते ICT जोखीम-व्यवस्थापन आणि लवचिकता अनुच्छेद.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [1.0 वर पडताळणीयोग्य Level 3 attestation साठी लक्ष्यित बिल्ड-provenance चौकट.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [Tera च्या जागी आलेले आणि ट्रान्झिटिव्ह ट्री छाटणारे डिपेंडन्सी-हलके इंजिन.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [पुरवठा-साखळी लेखापरीक्षणासाठी प्रत्येक बिल्डवर उत्सर्जित होणारे SBOM स्वरूप.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [बिल्ड-टाइम WCAG गेट पूर्ण करण्यासाठी अभिकल्पित केलेले अ‍ॅक्सेसिबिलिटी बंधन.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [0.1.0 टप्प्यात नाजूक स्ट्रिंग हाताळणी बदलण्यासाठी प्रस्तावित केलेला स्ट्रीमिंग, झिरो-कॉपी HTML रीरायटर.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [कंपाइल-टाइम अ‍ॅक्सेसिबिलिटी गेटद्वारे लागू केलेले Level AA यशाचे निकष.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [सुरक्षा पवित्रा ज्याच्याशी जुळतो ते ICT जोखीम-व्यवस्थापन आणि लवचिकता अनुच्छेद.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [1.0 वर पडताळणीयोग्य Level 3 attestation साठी लक्ष्यित बिल्ड-provenance चौकट.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [Tera च्या जागी आलेले आणि ट्रान्झिटिव्ह ट्री छाटणारे डिपेंडन्सी-हलके इंजिन.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [पुरवठा-साखळी लेखापरीक्षणासाठी प्रत्येक बिल्डवर उत्सर्जित होणारे SBOM स्वरूप.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [बिल्ड-टाइम WCAG गेट पूर्ण करण्यासाठी अभिकल्पित केलेले अ‍ॅक्सेसिबिलिटी बंधन.]
 
 *शेवटचे पुनरावलोकन जुलै 2026. मूळ विश्लेषण `static-site-generator` कोडबेसच्या v0.0.41 आवृत्तीच्या तपासणीवर आधारित; स्रोत उद्धृत केले आहेत, पुनरुत्पादित केलेले नाहीत. आवृत्ती क्रमांक आणि वैशिष्ट्य-स्थिती वेगाने बदलतात, पुनःप्रकाशनापूर्वी रिपॉझिटरीविरुद्ध पडताळा. CC-BY-4.0 अंतर्गत परवानाकृत.*

@@ -53,9 +53,9 @@ event Approval(address indexed owner, address indexed spender, uint256 value);
 
 ### Hệ sinh thái mà ERC-20 đã tạo ra
 
-- **Stablecoin.** USDC và USDT — hai token được giao dịch nhiều nhất theo khối lượng trên toàn bộ thị trường tiền mã hoá — đều là ERC-20.
+- **Stablecoin.** USDC và USDT, hai token được giao dịch nhiều nhất theo khối lượng trên toàn bộ thị trường tiền mã hoá, đều là ERC-20.
 - **DeFi.** Các giao thức như Uniswap, Aave và Compound xây dựng trên giả định rằng các token tuân thủ ERC-20.
-- **Token hoá tài sản.** Cổ phần công ty, bất động sản, hàng hoá — tất cả đều có thể được đại diện bằng token ERC-20.
+- **Token hoá tài sản.** Cổ phần công ty, bất động sản, hàng hoá: tất cả đều có thể được đại diện bằng token ERC-20.
 
 ## Đổi mới
 
@@ -69,8 +69,8 @@ event Approval(address indexed owner, address indexed spender, uint256 value);
 
 ### Những gì ERC-20 không giải quyết được
 
-Chuyển token ERC-20 đòi hỏi ETH cho phí gas, ngay cả khi người dùng chỉ giữ stablecoin. Một số biến thể (như ERC-777) cố gắng giải quyết điều này nhưng chưa đạt được sự áp dụng rộng rãi. Lỗi lập trình trong các hợp đồng ERC-20 có thể dẫn đến mất tiền — ví dụ vụ Parity bug năm 2017.
+Chuyển token ERC-20 đòi hỏi ETH cho phí gas, ngay cả khi người dùng chỉ giữ stablecoin. Một số biến thể (như ERC-777) cố gắng giải quyết điều này nhưng chưa đạt được sự áp dụng rộng rãi. Lỗi lập trình trong các hợp đồng ERC-20 có thể dẫn đến mất tiền: ví dụ vụ Parity bug năm 2017.
 
 ## Kết luận
 
-ERC-20 là một ví dụ kinh điển về việc một tiêu chuẩn đơn giản tạo ra hiệu ứng mạng khổng lồ. Sáu hàm và ba sự kiện đã định nghĩa cách các token số hoạt động trên Ethereum trong gần một thập kỷ, và bài học của nó — khả năng tương tác là tài sản chiến lược — áp dụng vượt ra ngoài blockchain.
+ERC-20 là một ví dụ kinh điển về việc một tiêu chuẩn đơn giản tạo ra hiệu ứng mạng khổng lồ. Sáu hàm và ba sự kiện đã định nghĩa cách các token số hoạt động trên Ethereum trong gần một thập kỷ, và bài học của nó, khả năng tương tác là tài sản chiến lược, áp dụng vượt ra ngoài blockchain.

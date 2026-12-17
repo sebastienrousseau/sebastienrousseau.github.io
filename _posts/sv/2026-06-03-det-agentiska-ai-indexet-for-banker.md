@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "Det agentiska AI-indexet för banker 2026"
 short_name: "sebastienrousseau"
 subtitle: "Agentisk AI i bank är ett ingenjörsproblem förklätt till ett AI-problem. Modellen är utbytbar; OAuth-avgränsade tjänstekonton, den deterministiska semantiska routern, Open Policy Agent-grindarna, WORM-revisionsloggen och det testade nödstoppet är det inte."
-excerpt: "En ingenjörsritning för agentisk AI i Tier-1-banker: klassificera efter behörigheter, inte intelligens, behandla varje produktionsagent som en SR 11-7 / SS1/23-modell från dag ett och bygg det femkomponentskontrollplan — OAuth-avgränsade tjänstekonton, deterministisk semantisk routing, OPA-policygrindar, oföränderliga WORM-revisionsloggar och ett testat nödstopp — som omvandlar autonoma arbetsprocesser till granskningsbara bevis."
+excerpt: "En ingenjörsritning för agentisk AI i Tier-1-banker: klassificera efter behörigheter, inte intelligens, behandla varje produktionsagent som en SR 11-7 / SS1/23-modell från dag ett och bygg det femkomponentskontrollplan (OAuth-avgränsade tjänstekonton, deterministisk semantisk routing, OPA-policygrindar, oföränderliga WORM-revisionsloggar och ett testat nödstopp) som omvandlar autonoma arbetsprocesser till granskningsbara bevis."
 tags: "agentisk AI, bank-AI, AI-styrning, autonoma arbetsflöden, modellrisk, revisionsbarhet, ISO 20022, DORA, postkvantkryptografi, AI, open source, molnbaserad bankverksamhet, plattformsteknik, suverän moln"
 theme-color: "0, 83, 191"
 title: "Det agentiska AI-indexet för banker 2026: Att mäta autonomi, styrning, revisionsbarhet och affärspåverkan"
@@ -93,14 +93,14 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Sluta kalla dem chattbottar.</strong> Produktionsenheten är en avgränsad arbetsprocess med strikta verktygsanropsbehörigheter. Arbetet sker inne i arbetsprocessen, inte inne i LLM:en.</li>
   <li><strong>OSWorld på 66,3 % är tillförlitlighetstaket.</strong> Stanford HAI:s närmaste benchmark för verktygsanvändning i företag missar fortfarande en av tre strukturerade uppgifter. Aggressiv utrullning med människa i loopen är försvarbar; oövervakad körning mot API:er som rör kundmedel är det inte.</li>
-  <li><strong>Autonomistegen går från Nivå 0 till Nivå 4.</strong> Nivå 5 — självorkestrering utan kontrollpunkter — bör inte existera i produktionsbank 2026. Den sammansatta felfrekvensen över sammanlänkade verktygsanrop omöjliggör det.</li>
+  <li><strong>Autonomistegen går från Nivå 0 till Nivå 4.</strong> Nivå 5, självorkestrering utan kontrollpunkter, bör inte existera i produktionsbank 2026. Den sammansatta felfrekvensen över sammanlänkade verktygsanrop omöjliggör det.</li>
   <li><strong>Agentens kontrollplan består av fem ingenjörsbyggda komponenter.</strong> OAuth-avgränsade tjänstekonton, deterministisk semantisk routing (NeMo Guardrails eller motsvarande), Open Policy Agent-grindning, WORM-revisionsloggning och ett testat nödstopp. Allt som saknas är en revisionsanmärkning.</li>
   <li><strong>SR 11-7 och PRA SS1/23 gäller redan.</strong> Banker som hävdar att en LLM inte är en modell har förlorat den regulatoriska debatten innan de ens fört den.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Agentisk AI i bank är nu ett ingenjörsproblem förklätt till ett AI-problem. Modellen är utbytbar; kontrollplanet är det inte. Utmaningen för 2026 är inte införande — Cambridge CCAF anger att den siffran redan är 52 % — utan huruvida de autonoma system som banken kör idag kan klara en SR 11-7-granskning nästa kvartal. De flesta klarar det inte.
+Agentisk AI i bank är nu ett ingenjörsproblem förklätt till ett AI-problem. Modellen är utbytbar; kontrollplanet är det inte. Utmaningen för 2026 är inte införande, Cambridge CCAF anger att den siffran redan är 52 %, utan huruvida de autonoma system som banken kör idag kan klara en SR 11-7-granskning nästa kvartal. De flesta klarar det inte.
 
 ---
 
@@ -108,7 +108,7 @@ Agentisk AI i bank är nu ett ingenjörsproblem förklätt till ett AI-problem. 
 >
 > - **Sluta kalla dem chattbottar.** Produktionsenheten är en avgränsad arbetsprocess med strikta verktygsanropsbehörigheter. Arbetet sker inne i arbetsprocessen, inte inne i LLM:en.
 > - **OSWorld på 66,3 % är tillförlitlighetstaket.** Stanford HAI:s närmaste benchmark för verktygsanvändning i företag missar fortfarande en av tre strukturerade uppgifter. Den siffran motiverar aggressiv utrullning med människa i loopen; den motiverar inte oövervakad körning mot något som rör kundmedel.
-> - **Klassificera efter behörigheter, inte efter intelligens.** Autonomistegen går från Nivå 0 (skrivskyddad ISDA-klausulextraktion) till Nivå 4 (flerverktygsbetalningsreparation med obligatoriska kontrollpunkter). Nivå 5 — självorkestrerande körning utan kontrollpunkter — bör inte existera i produktionsbank 2026.
+> - **Klassificera efter behörigheter, inte efter intelligens.** Autonomistegen går från Nivå 0 (skrivskyddad ISDA-klausulextraktion) till Nivå 4 (flerverktygsbetalningsreparation med obligatoriska kontrollpunkter). Nivå 5, självorkestrerande körning utan kontrollpunkter, bör inte existera i produktionsbank 2026.
 > - **Agentens kontrollplan är fem ingenjörsbyggda komponenter, inte ett policydokument.** OAuth-avgränsade tjänstekonton, deterministisk semantisk routing, Open Policy Agent-grindning, WORM-revisionsloggning och ett testat nödstopp. Allt som saknas är en anmärkning.
 > - **SR 11-7 och PRA SS1/23 gäller redan.** Fed har upprepade gånger klargjort att alla beslutsstödssystem från indata till utdata omfattas. Banker som hävdar att en LLM inte är en modell har förlorat den regulatoriska debatten innan de ens fört den.
 >
@@ -122,7 +122,7 @@ Två saker ändrades parallellt med införandet.
 
 För det första slutade tillsynsmyndigheterna behandla LLM:er som en nyhet. Federal Reserve har klargjort att [SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Vägledning om modellriskhantering") gäller LLM-baserat beslutsfattande oavsett om LLM:en internt är klassificerad som modell eller inte. PRA:s [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "Tillsynsuttalande SS1/23") var alltid tillräckligt brett för att fånga in dem. EU:s AI-akts klassificering av högrisksystem täcker merparten av LLM-användningen inom finansiella tjänster. Det finns inget "vi är osäkra på om detta räknas"-argument kvar.
 
-För det andra hann benchmarkverkligheten ikapp. Stanford HAI:s AI-index för 2026 rapporterar OSWorld — den närmaste tillgängliga benchmark för verklig verktygsanvändning i företag — på 66,3 % noggrannhet ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Kapitlet om teknisk prestanda")). En av tre strukturerade uppgifter misslyckas fortfarande. Den siffran sätter det tekniska taket för autonomi 2026. Högt nog att motivera avgränsade Nivå 3-utrullningar under HITL-tillsyn; inte högt nog att motivera oövervakad körning mot någon API som rör kundmedel.
+För det andra hann benchmarkverkligheten ikapp. Stanford HAI:s AI-index för 2026 rapporterar OSWorld, den närmaste tillgängliga benchmark för verklig verktygsanvändning i företag, på 66,3 % noggrannhet ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Kapitlet om teknisk prestanda")). En av tre strukturerade uppgifter misslyckas fortfarande. Den siffran sätter det tekniska taket för autonomi 2026. Högt nog att motivera avgränsade Nivå 3-utrullningar under HITL-tillsyn; inte högt nog att motivera oövervakad körning mot någon API som rör kundmedel.
 
 Det agentiska AI-indexet för banker måste göra för LLM-baserat beslutsfattande vad Basel-ramverket gjorde för kapital: omvandla påståenden om att "vi har kontroller" till mätbara, granskningsbara bevis per arbetsprocess.
 
@@ -151,12 +151,12 @@ Det agentiska AI-indexet för banker måste göra för LLM-baserat beslutsfattan
 
 Klassificera agenter efter vad de får göra, inte efter hur smart den underliggande modellen är. Samma GPT-5 / Claude 4 / Gemini 3-instans kan sitta på varje nivå; det är omslaget som skiljer sig.
 
-- **Nivå 0 — Observera.** Skrivskyddad åtkomst till loggar, spår eller transaktioner. Agenten lyfter mönster eller anomalier; inga skrivningar någonstans. Exempel: upptäcka drift i `pacs.008`-avvisningsfrekvenser per korridor och larma driftsteamet.
-- **Nivå 1 — Skrivskyddad hämtning.** Läser från operativa system; producerar strukturerad utdata för mänsklig konsumtion. Exempel: extrahera CSA-klausulvariationer från en motparts ISDA-huvudavtal och flagga avvikelser från bankens standardmall. Agenten skriver aldrig tillbaka till avtalslagret.
-- **Nivå 2 — Utkast för mänsklig inlämning.** Genererar innehåll som en människa granskar och lämnar in. Exempel: utkasta en rapport om misstänkt aktivitet utifrån ett bedrägerisystemlarm plus KYC-uppgifter plus transaktionsspår; BSA-handläggaren läser, redigerar vid behov och lämnar in. Systemet av rekord ser endast den människogodkända versionen.
-- **Nivå 3 — Avgränsad körning.** Anropar ett produktions-API med hårda, deterministiska gränser upprätthållna av omslaget. Exempel: API-anrop för kortfrysning med `max-amount-at-risk: 5000 USD` upprätthållet av en tillåtlistepolicy; agenten kan inte frysa ett kort kopplat till saldon över den tröskeln utan en Nivå 2-eskalering. Gränsen lever i policy som kod, inte i prompten — prompter är inte en säkerhetsgräns.
-- **Nivå 4 — Flerverktygsorkestrering med obligatoriska kontrollpunkter.** Kör en sekvens över system; varje tillståndsövergång loggas; kontrollpunkter kräver mänskligt godkännande före nästa verktygsanrop. Exempel: arbetsprocess för betalningsreparation — extrahera misslyckad `pacs.008` från dead-letter-kön → slå upp korrekt mottagare via SWIFT KYC Registry → generera korrigerat meddelande → skriv till utgående kö → människa godkänner återsändningen. Om något steg misslyckas hos schemavalidatorn stannar arbetsprocessen och skapar ett undantagsärende.
-- **Nivå 5 — Självorkestrering.** Agenten planerar och kör utan kontrollpunktsgodkännande. **Ingen produktionsbankarbetsprocess bör befinna sig på Nivå 5 år 2026.** Det är inte ett mognadsuttalande; det är ett tillförlitlighetsuttalande. OSWorld på 66,3 % kombineras över sammanlänkade API-anrop. Tre verktygsanrop på 66 % vardera ger 29 % framgång från ände till ände. Fem ger 13 %. Låt bli.
+- **Nivå 0: Observera.** Skrivskyddad åtkomst till loggar, spår eller transaktioner. Agenten lyfter mönster eller anomalier; inga skrivningar någonstans. Exempel: upptäcka drift i `pacs.008`-avvisningsfrekvenser per korridor och larma driftsteamet.
+- **Nivå 1: Skrivskyddad hämtning.** Läser från operativa system; producerar strukturerad utdata för mänsklig konsumtion. Exempel: extrahera CSA-klausulvariationer från en motparts ISDA-huvudavtal och flagga avvikelser från bankens standardmall. Agenten skriver aldrig tillbaka till avtalslagret.
+- **Nivå 2: Utkast för mänsklig inlämning.** Genererar innehåll som en människa granskar och lämnar in. Exempel: utkasta en rapport om misstänkt aktivitet utifrån ett bedrägerisystemlarm plus KYC-uppgifter plus transaktionsspår; BSA-handläggaren läser, redigerar vid behov och lämnar in. Systemet av rekord ser endast den människogodkända versionen.
+- **Nivå 3: Avgränsad körning.** Anropar ett produktions-API med hårda, deterministiska gränser upprätthållna av omslaget. Exempel: API-anrop för kortfrysning med `max-amount-at-risk: 5000 USD` upprätthållet av en tillåtlistepolicy; agenten kan inte frysa ett kort kopplat till saldon över den tröskeln utan en Nivå 2-eskalering. Gränsen lever i policy som kod, inte i prompten: prompter är inte en säkerhetsgräns.
+- **Nivå 4: Flerverktygsorkestrering med obligatoriska kontrollpunkter.** Kör en sekvens över system; varje tillståndsövergång loggas; kontrollpunkter kräver mänskligt godkännande före nästa verktygsanrop. Exempel: arbetsprocess för betalningsreparation, extrahera misslyckad `pacs.008` från dead-letter-kön → slå upp korrekt mottagare via SWIFT KYC Registry → generera korrigerat meddelande → skriv till utgående kö → människa godkänner återsändningen. Om något steg misslyckas hos schemavalidatorn stannar arbetsprocessen och skapar ett undantagsärende.
+- **Nivå 5: Självorkestrering.** Agenten planerar och kör utan kontrollpunktsgodkännande. **Ingen produktionsbankarbetsprocess bör befinna sig på Nivå 5 år 2026.** Det är inte ett mognadsuttalande; det är ett tillförlitlighetsuttalande. OSWorld på 66,3 % kombineras över sammanlänkade API-anrop. Tre verktygsanrop på 66 % vardera ger 29 % framgång från ände till ände. Fem ger 13 %. Låt bli.
 
 ## Agentens kontrollplan
 
@@ -168,7 +168,7 @@ Varje agent kopplas till exakt ett tjänstekonto. Det kontot innehar OAuth `clie
 
 ### 2. Deterministiska skyddsmekanismer på verktygsanrop
 
-Varje LLM-verktygsanrop passerar genom en deterministisk semantisk router (NeMo Guardrails, LangChain Guardrails eller motsvarande) **innan** anropet träffar produktions-API:et. Routern klassificerar avsikten mot en ändlig tillåtlista; anrop utanför listan avvisas och loggas. Sedan kontrollerar en JSON-schemavalidator payloaden — obligatoriska fält närvarande, dollarbelopp inom gränserna, ISO-landskoder giltiga, mottagar-BIC på bankens förgodkända motpartslista. Validatorn bör vara paranoid: en `pacs.008` med `amount: 0` är ett modellfel, inte en legitim transaktion. Det är även en banköverföring till ett land som ditt sanktionsfilter inte har förgodkänt för det avsändande kundsegmentet.
+Varje LLM-verktygsanrop passerar genom en deterministisk semantisk router (NeMo Guardrails, LangChain Guardrails eller motsvarande) **innan** anropet träffar produktions-API:et. Routern klassificerar avsikten mot en ändlig tillåtlista; anrop utanför listan avvisas och loggas. Sedan kontrollerar en JSON-schemavalidator payloaden: obligatoriska fält närvarande, dollarbelopp inom gränserna, ISO-landskoder giltiga, mottagar-BIC på bankens förgodkända motpartslista. Validatorn bör vara paranoid: en `pacs.008` med `amount: 0` är ett modellfel, inte en legitim transaktion. Det är även en banköverföring till ett land som ditt sanktionsfilter inte har förgodkänt för det avsändande kundsegmentet.
 
 ### 3. Policy som kod
 
@@ -176,7 +176,7 @@ Open Policy Agent (eller motsvarande) sitter mellan validatorn och API:et. Polic
 
 ### 4. Revisionsloggning
 
-Oföränderlig WORM-lagring — S3 Object Lock, Azure Blob-oföränderlighet eller en reskontraförd databas. Varje anrop fångar: tidsstämpel, agent-ID, tjänstekonto-ID, hash av systemprompten, hämtad kontext, LLM-leverantör plus modell plus version, rå LLM-utdata, parsat verktygsanrop, OPA-beslut, API-svar, nedströmseffekt och godkännar-UID där det är tillämpligt. Poster signeras kryptografiskt vid skrivning. Det är denna logg som SR 11-7- och SS1/23-granskare kommer att begära. Om du inte kan producera ett fullständigt spår för ett givet beslut har du ingen modellriskhanterad agent.
+Oföränderlig WORM-lagring: S3 Object Lock, Azure Blob-oföränderlighet eller en reskontraförd databas. Varje anrop fångar: tidsstämpel, agent-ID, tjänstekonto-ID, hash av systemprompten, hämtad kontext, LLM-leverantör plus modell plus version, rå LLM-utdata, parsat verktygsanrop, OPA-beslut, API-svar, nedströmseffekt och godkännar-UID där det är tillämpligt. Poster signeras kryptografiskt vid skrivning. Det är denna logg som SR 11-7- och SS1/23-granskare kommer att begära. Om du inte kan producera ett fullständigt spår för ett givet beslut har du ingen modellriskhanterad agent.
 
 ### 5. Nödstopp
 
@@ -189,7 +189,7 @@ Banker som hävdar att "en LLM inte är en modell enligt SR 11-7" har redan för
 Tre försvarslinjer, tillämpade på agenter:
 
 - **Första linjen (modellägaren).** Dokumenterar agentens avsedda användning, härkomst för tränings- och utvärderingsdata, systempromptschema, tillåtlista för verktygsanrop och resultat från nödstoppstester. Äger driftsövervakning i produktion.
-- **Andra linjen (MRM-teamet).** Validerar agenten före produktion. Valideringsrapporten omfattar leverantörens publicerade utvärderingspoäng (MMLU, HumanEval, HellaSwag är användbara men inte tillräckliga), bankspecifika utvärderingspoäng (din egen utvärderingsuppsättning byggd från operativa exempel — detta är det arbete de flesta banker underinvesterar i), resultat från röda-team-tester för promptinjektion, bias- och rättvisanalys där arbetsprocessen påverkar kunden, samt ett kvantifierat uttalande om residualrisk.
+- **Andra linjen (MRM-teamet).** Validerar agenten före produktion. Valideringsrapporten omfattar leverantörens publicerade utvärderingspoäng (MMLU, HumanEval, HellaSwag är användbara men inte tillräckliga), bankspecifika utvärderingspoäng (din egen utvärderingsuppsättning byggd från operativa exempel: detta är det arbete de flesta banker underinvesterar i), resultat från röda-team-tester för promptinjektion, bias- och rättvisanalys där arbetsprocessen påverkar kunden, samt ett kvantifierat uttalande om residualrisk.
 - **Tredje linjen (internrevision).** Testar kontrollplanets grindar och revisionsloggens fullständighet mot ett urval av produktionsbeslut. 2027 års revisionscykel kommer att se mycket annorlunda ut än 2025 års; budgetera för den nu.
 
 Kontinuerlig övervakning är viktigare än validering vid en given tidpunkt. Bankspecifika utvärderingssviter som körs om varje vecka fångar modelluppdateringsregressioner som leverantörsbenchmarkar inte avslöjar. Releasetakten hos OpenAI, Anthropic och Google är snabbare än din valideringstakt; antingen sluts glappet genom att du kör kontinuerliga utvärderingar, eller så sluts det genom en granskaranmärkning åt dig.
@@ -200,8 +200,8 @@ Generiska produktivitetspåståenden överlever inte ett CFO-samtal. Mät agente
 
 - **Kostnad per genomfört beslut**, inklusive återförings- och reparationskostnaden för misslyckade beslut. En SAR-utkastande agent som kapar BSA-handläggartiden med 40 % men genererar 12 % falskpositiva inlämningar har förstört värde, inte skapat det.
 - **Manuella ingrepp som undvikits**, räknade netto efter nya ingrepp som skapats av kontrollplanets tillsyn och undantagshantering. Poängen är inte att minimera mänsklig uppmärksamhet; det är att omdirigera den till beslut med högre hävstång.
-- **Återföringsfrekvens** — andelen agentutförda åtgärder som rullats tillbaka inom 24 timmar. En återföringsfrekvens över 2 % i en Nivå 3-arbetsprocess är ett tillförlitlighetsproblem. Över 5 % är ett kontrollplansproblem.
-- **Revisionsspårens fullständighet** — andelen beslut med fullständig härkomst rekonstruerbar från WORM-loggen. Bör vara 100 % på Nivå 3- och Nivå 4-arbetsprocesser. Allt mindre är ett policymisslyckande som kommer att dyka upp vid revision.
+- **Återföringsfrekvens**: andelen agentutförda åtgärder som rullats tillbaka inom 24 timmar. En återföringsfrekvens över 2 % i en Nivå 3-arbetsprocess är ett tillförlitlighetsproblem. Över 5 % är ett kontrollplansproblem.
+- **Revisionsspårens fullständighet**: andelen beslut med fullständig härkomst rekonstruerbar från WORM-loggen. Bör vara 100 % på Nivå 3- och Nivå 4-arbetsprocesser. Allt mindre är ett policymisslyckande som kommer att dyka upp vid revision.
 
 Om en arbetsprocess blir snabbare men mindre förklarbar måste indexet straffa det. Det billigaste sättet att underkännas i en regulatorisk granskning är att optimera för genomströmning och tappa spåret.
 
@@ -217,7 +217,7 @@ Arbetsprocesser med högst ROI är betalningsreparation, KYC-dokumentextraktion,
 
 ### Regionala banker
 
-Köp, bygg inte. Välj en leverantör vars agentplattform redan har kontrollplanets primitiver — OAuth-scoping, OPA-integration, WORM-revisionsloggning, testat nödstopp — och validera den plattformen mot ditt MRM-ramverk. Att bygga ett skräddarsytt kontrollplan är en flerårig investering som inte differentierar i regional skala. Lägg ingenjörskapaciteten på arbetsprocessdesign och operatörsupplevelse i stället.
+Köp, bygg inte. Välj en leverantör vars agentplattform redan har kontrollplanets primitiver (OAuth-scoping, OPA-integration, WORM-revisionsloggning, testat nödstopp) och validera den plattformen mot ditt MRM-ramverk. Att bygga ett skräddarsytt kontrollplan är en flerårig investering som inte differentierar i regional skala. Lägg ingenjörskapaciteten på arbetsprocessdesign och operatörsupplevelse i stället.
 
 ### Fintechbolag, betaltjänstleverantörer och infrastrukturleverantörer
 
@@ -260,9 +260,9 @@ Fyra siffror per arbetsprocess: autonominivå, fullständighet i revisionsspår,
 - Cambridge Centre for Alternative Finance, (2026). [Global AI in Financial Services Report 2026 ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Global AI in Financial Services Report 2026").
 - Federal Reserve, (2011). [SR 11-7: Vägledning om modellriskhantering ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Vägledning om modellriskhantering").
 - Prudential Regulation Authority, (2023). [Tillsynsuttalande SS1/23: Principer för modellriskhantering för banker ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23: Principer för modellriskhantering för banker").
-- Europeiska kommissionen, (2024). [Förordning (EU) 2024/1689 — AI-akten ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Förordning (EU) 2024/1689 — EU:s AI-akt").
-- NVIDIA, (2024). [NeMo Guardrails-ramverket ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails — verktygslåda med öppen källkod för att lägga till programmerbara skyddsmekanismer i LLM-baserade konversationssystem").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent — policybaserad kontroll för molnnativa miljöer").
+- Europeiska kommissionen, (2024). [Förordning (EU) 2024/1689: AI-akten ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Förordning (EU) 2024/1689: EU:s AI-akt").
+- NVIDIA, (2024). [NeMo Guardrails-ramverket ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails: verktygslåda med öppen källkod för att lägga till programmerbara skyddsmekanismer i LLM-baserade konversationssystem").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent: policybaserad kontroll för molnnativa miljöer").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Om författaren"><img alt="Porträtt av Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banktechnolog som skriver om tillämpad AI, betalningsinfrastruktur, tokeniserade pengar, ISO 20022, postkvantsäkerhet, molnnativa finansiella tjänster och reglerade digitala marknader.</span><span class="author-credentials">Över 20 år inom HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Fullständig profil</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

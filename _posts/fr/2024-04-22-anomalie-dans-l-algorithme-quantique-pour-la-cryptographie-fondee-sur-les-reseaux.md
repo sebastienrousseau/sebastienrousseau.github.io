@@ -6,7 +6,7 @@ date: "April 22, 2024"
 language: "fr"
 locale: "fr_FR"
 banner: "https://cloudcdn.pro/stocks/images/digital-nodes.webp"
-banner_alt: "Image générée avec MidJourney — un réseau de nœuds numériques aux tons rouges et bleus."
+banner_alt: "Image générée avec MidJourney : un réseau de nœuds numériques aux tons rouges et bleus."
 keywords: "cryptographie post-quantique, NIST, standardisation PQC, Yilei Chen, algorithme quantique, cryptographie sur réseaux, problème LWE, CRYSTALS-KYBER, CRYSTALS-Dilithium, cryptographie quantique-résistante"
 ---
 

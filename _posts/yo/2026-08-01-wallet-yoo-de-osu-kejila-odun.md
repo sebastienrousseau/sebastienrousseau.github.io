@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Wallet Yóò Dé ní Oṣù Kejìlá. Ọdún Kan Lẹ́yìn Ni Báńkì Yóò Gbà Á.
 
-**Fún ọdún mẹ́wàá, báńkì ni ó ni login.** Ilé-iṣẹ́ náà ni ó ń mú credential jáde, ó ń ṣàkóso ìjẹ́rìí, ó ń tọ́jú audit trail ó sì ń pinnu ohun tí "a ti jẹ́rìí" túmọ̀ sí. European Digital Identity Regulation fi òpin sí ètò yẹn láìsọ ọ́ ní gbangba rárá. Ó ń béèrè pé kí gbogbo orílẹ̀-èdè ọmọ-ẹgbẹ́ pèsè wallet fún àwọn ará ìlú ṣáájú Oṣù Kejìlá 2026, ó sì ń béèrè pé kí àwọn báńkì — tí a dárúkọ nípa ẹ̀ka, kì í ṣe nípa àbá — gba wallet yẹn fún strong user authentication ṣáájú Oṣù Kejìlá 2027. Láàrin ọjọ́ méjì yẹn ni ọdún kan wà níbi tí credential ti wà, tí àwọn oníbàárà sì ń rù ú, ṣùgbọ́n tí ojúṣe náà kò tíì bẹ̀rẹ̀. Ọ̀pọ̀ ilé-iṣẹ́ ń kà ọdún yẹn sí àyè òfìfo. Àkókò ìkọ́lé ni.
+**Fún ọdún mẹ́wàá, báńkì ni ó ni login.** Ilé-iṣẹ́ náà ni ó ń mú credential jáde, ó ń ṣàkóso ìjẹ́rìí, ó ń tọ́jú audit trail ó sì ń pinnu ohun tí "a ti jẹ́rìí" túmọ̀ sí. European Digital Identity Regulation fi òpin sí ètò yẹn láìsọ ọ́ ní gbangba rárá. Ó ń béèrè pé kí gbogbo orílẹ̀-èdè ọmọ-ẹgbẹ́ pèsè wallet fún àwọn ará ìlú ṣáájú Oṣù Kejìlá 2026, ó sì ń béèrè pé kí àwọn báńkì (tí a dárúkọ nípa ẹ̀ka, kì í ṣe nípa àbá) gba wallet yẹn fún strong user authentication ṣáájú Oṣù Kejìlá 2027. Láàrin ọjọ́ méjì yẹn ni ọdún kan wà níbi tí credential ti wà, tí àwọn oníbàárà sì ń rù ú, ṣùgbọ́n tí ojúṣe náà kò tíì bẹ̀rẹ̀. Ọ̀pọ̀ ilé-iṣẹ́ ń kà ọdún yẹn sí àyè òfìfo. Àkókò ìkọ́lé ni.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 tún eIDAS kọ. Ọjọ́ méjì ni ó ṣe pàtàkì: ṣáájú <strong>24 Oṣù Kejìlá 2026</strong> gbogbo orílẹ̀-èdè ọmọ-ẹgbẹ́ gbọ́dọ̀ pèsè ó kéré tán European Digital Identity Wallet kan, àti ṣáájú <strong>24 Oṣù Kejìlá 2027</strong> àwọn relying party ńlá àti alábọ́dé nínú àwọn ẹ̀ka tí a tò — báńkì àti iṣẹ́ ìṣúnná owó nínú wọn — gbọ́dọ̀ gbà á fún strong user authentication nígbà tí olùmúlò bá béèrè. Ipa báńkì yí padà láti ọ̀dọ̀ olùmú-credential-jáde sí relying party tí a forúkọ sílẹ̀, ìforúkọsílẹ̀ sì jẹ́ ohun tí òfin ń béèrè, kì í ṣe ti ìmọ̀-ẹ̀rọ. Iṣẹ́ ẹ̀rọ náà kò ṣàjèjì. Àbájáde ìṣàkóso, ojúṣe àti ìmúdájú ìdánimọ̀ ni ó ṣàjèjì.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 tún eIDAS kọ. Ọjọ́ méjì ni ó ṣe pàtàkì: ṣáájú <strong>24 Oṣù Kejìlá 2026</strong> gbogbo orílẹ̀-èdè ọmọ-ẹgbẹ́ gbọ́dọ̀ pèsè ó kéré tán European Digital Identity Wallet kan, àti ṣáájú <strong>24 Oṣù Kejìlá 2027</strong> àwọn relying party ńlá àti alábọ́dé nínú àwọn ẹ̀ka tí a tò, báńkì àti iṣẹ́ ìṣúnná owó nínú wọn, gbọ́dọ̀ gbà á fún strong user authentication nígbà tí olùmúlò bá béèrè. Ipa báńkì yí padà láti ọ̀dọ̀ olùmú-credential-jáde sí relying party tí a forúkọ sílẹ̀, ìforúkọsílẹ̀ sì jẹ́ ohun tí òfin ń béèrè, kì í ṣe ti ìmọ̀-ẹ̀rọ. Iṣẹ́ ẹ̀rọ náà kò ṣàjèjì. Àbájáde ìṣàkóso, ojúṣe àti ìmúdájú ìdánimọ̀ ni ó ṣàjèjì.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ìgbàgbà wà lórí àṣẹ olùmúlò.</strong> Ojúṣe náà bẹ̀rẹ̀ nípa ìbéèrè àtinúwá ti olùmúlò. Báńkì kò ní àyè láti yan oníbàárà tí ó lè fi wallet hàn, bí kò ṣe bóyá ó ti ṣetán nígbà tí wọ́n bá ṣe é.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Òfin tí a ti fìdí múlẹ̀ ni èyí, kì í ṣe bí ọ̀pọ̀ fáìlì 2026.** Regulation (EU) 2024/1183 ti wà ní ipa. Àwọn ọjọ́ wà nínú ọ̀rọ̀ tí a gbà, kì í ṣe nínú àbá tí a ṣì ń jíròrò, èyí sì mú kí ó jẹ́ ọ̀kan lára àwọn ètò díẹ̀ tí a lè fi ìdánilójú gbé ètò lé.
 > - **Báńkì di relying party.** Ipa òfin tí a ti túmọ̀ ni èyí tí ó ní ojúṣe ìforúkọsílẹ̀ lára. Ó jẹ́ ètò ìdánimọ̀ àkọ́kọ́ níbi tí báńkì gbọ́dọ̀ kéde, fún ilé-iṣẹ́ ìforúkọsílẹ̀ gbogbo ènìyàn, ohun tí ó fẹ́ béèrè lọ́wọ́ àwọn oníbàárà.
-> - **Ìgbàgbà kì í ṣe ìlànà ìjẹ́rìí.** Ojúṣe náà ni láti gba ìfihàn wallet nígbà tí olùmúlò bá fi lọ. Ohun tí báńkì yóò ṣe pẹ̀lú ìdánilójú tí ó rí — àti bí yóò ṣe bá àwòṣe ewu tirẹ̀ mu — ni a fi sílẹ̀ fún báńkì.
+> - **Ìgbàgbà kì í ṣe ìlànà ìjẹ́rìí.** Ojúṣe náà ni láti gba ìfihàn wallet nígbà tí olùmúlò bá fi lọ. Ohun tí báńkì yóò ṣe pẹ̀lú ìdánilójú tí ó rí, àti bí yóò ṣe bá àwòṣe ewu tirẹ̀ mu, ni a fi sílẹ̀ fún báńkì.
 > - **Apá tí ó le jù ni ohun tí ó ń ṣẹlẹ̀ lẹ́yìn tí a bá jẹ́rìí credential.** Ìfihàn tó tọ̀nà ń sọ fún ọ pé ẹni tí ó ń rù ú ni ẹni tí ìjọba sọ. Kò sọ fún ọ pé òun ni ẹni tí ó ṣí àkàǹtì ní 2014.
 
 ## Ọjọ́ Méjì, Àyè Kan
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 ṣàtúnṣe eIDAS Regulation àkọ́kọ́, èyí n
 
 Èkínní wà lórí àwọn orílẹ̀-èdè ọmọ-ẹgbẹ́. Ṣáájú **24 Oṣù Kejìlá 2026**, gbogbo wọn gbọ́dọ̀ mú ó kéré tán European Digital Identity Wallet kan wà fún àwọn ará ìlú àti olùgbé wọn. Ojúṣe ìpèsè ni: ìjọba, tàbí ẹni tí ó yàn, ni ó ń pèsè wallet, a kò sì ń gba owó lọ́wọ́ àwọn ènìyàn àdánidá.
 
-Èkejì wà lórí àwọn relying party. Ṣáájú **24 Oṣù Kejìlá 2027**, lábẹ́ Article 5f, àwọn relying party ńlá àti alábọ́dé tí òfin tàbí àdéhùn ń béèrè pé kí wọ́n lo strong user authentication fún ìdánimọ̀ — tí wọ́n sì ń ṣiṣẹ́ nínú ọ̀kan lára àwọn ẹ̀ka tí a tò, èyí tí ó ní báńkì àti iṣẹ́ ìṣúnná owó nínú — gbọ́dọ̀ gba wallet nígbà tí olùmúlò bá fi àtinúwá béèrè láti lò ó.
+Èkejì wà lórí àwọn relying party. Ṣáájú **24 Oṣù Kejìlá 2027**, lábẹ́ Article 5f, àwọn relying party ńlá àti alábọ́dé tí òfin tàbí àdéhùn ń béèrè pé kí wọ́n lo strong user authentication fún ìdánimọ̀ (tí wọ́n sì ń ṣiṣẹ́ nínú ọ̀kan lára àwọn ẹ̀ka tí a tò, èyí tí ó ní báńkì àti iṣẹ́ ìṣúnná owó nínú) gbọ́dọ̀ gba wallet nígbà tí olùmúlò bá fi àtinúwá béèrè láti lò ó.
 
 Oṣù méjìlá ni ó wà láàrin wọn, ètò náà sì ṣe pàtàkì. Credential ni ó kọ́kọ́ dé. Ojúṣe gbígbà á dé ọdún kan lẹ́yìn.
 
-Ọ̀pọ̀ ètò tí mo ti rí ni ó gbé orí ọjọ́ 2027, èyí tí ó jẹ́ ìkàwé tí ó bọ́gbọ́n mu fún àkókò ìpari ìbámu ṣùgbọ́n ìkàwé búburú ti ewu gidi. Láti Oṣù Kejìlá 2026 lọ, àwọn oníbàárà báńkì lè máa rù credential ìdánimọ̀ dígítà tí ìjọba mú jáde tí báńkì kò tíì lè kà. Àwọn olùdíje tí ó bá lè ṣe é yóò lò ó — fún onboarding tí a ń wọn ní ìṣẹ́jú-àáyá dípò ọjọ́, àti fún ìjẹ́rìí àtúnṣe tí ó ń fo ìgbésókè àkọsílẹ̀ pátápátá. Àkókò ìpari ni 2027. Ewu ìdíje bẹ̀rẹ̀ ní 2026.
+Ọ̀pọ̀ ètò tí mo ti rí ni ó gbé orí ọjọ́ 2027, èyí tí ó jẹ́ ìkàwé tí ó bọ́gbọ́n mu fún àkókò ìpari ìbámu ṣùgbọ́n ìkàwé búburú ti ewu gidi. Láti Oṣù Kejìlá 2026 lọ, àwọn oníbàárà báńkì lè máa rù credential ìdánimọ̀ dígítà tí ìjọba mú jáde tí báńkì kò tíì lè kà. Àwọn olùdíje tí ó bá lè ṣe é yóò lò ó: fún onboarding tí a ń wọn ní ìṣẹ́jú-àáyá dípò ọjọ́, àti fún ìjẹ́rìí àtúnṣe tí ó ń fo ìgbésókè àkọsílẹ̀ pátápátá. Àkókò ìpari ni 2027. Ewu ìdíje bẹ̀rẹ̀ ní 2026.
 
 ## Relying Party Jẹ́ Ipa Òfin, Kì Í Ṣe Ìlànà Ìsopọ̀
 
 Èyí ni ìpèsè tí a sábà máa ń fò ní ìkàwé ìmọ̀-ẹ̀rọ, òun sì ni ó ní àkókò ìmúrasílẹ̀ tí ó gùn jù.
 
-Lábẹ́ Article 5b, ẹgbẹ́ tí ó fẹ́ gbẹ́kẹ̀lé European Digital Identity Wallets gbọ́dọ̀ forúkọsílẹ̀ ní orílẹ̀-èdè ọmọ-ẹgbẹ́ níbi tí a ti dá a sílẹ̀. Ìforúkọsílẹ̀ kì í ṣe ìforúkọsílẹ̀ ojúlé-ẹ̀rọ olùdásílẹ̀. Ó ń dá ilé-iṣẹ́ mọ̀, ó ń kọ orílẹ̀-èdè ọmọ-ẹgbẹ́ tí a ti dá a sílẹ̀ àti nọ́mbà ìforúkọsílẹ̀, ó sì — èyí ṣe pàtàkì — bo lílo tí a fẹ́, pẹ̀lú àwọn ànímọ́ tí relying party yóò béèrè.
+Lábẹ́ Article 5b, ẹgbẹ́ tí ó fẹ́ gbẹ́kẹ̀lé European Digital Identity Wallets gbọ́dọ̀ forúkọsílẹ̀ ní orílẹ̀-èdè ọmọ-ẹgbẹ́ níbi tí a ti dá a sílẹ̀. Ìforúkọsílẹ̀ kì í ṣe ìforúkọsílẹ̀ ojúlé-ẹ̀rọ olùdásílẹ̀. Ó ń dá ilé-iṣẹ́ mọ̀, ó ń kọ orílẹ̀-èdè ọmọ-ẹgbẹ́ tí a ti dá a sílẹ̀ àti nọ́mbà ìforúkọsílẹ̀, ó sì, èyí ṣe pàtàkì, bo lílo tí a fẹ́, pẹ̀lú àwọn ànímọ́ tí relying party yóò béèrè.
 
 Àbájáde mẹ́ta ni ó tẹ̀lé e, kò sì sí ọ̀kan lára wọn tí ó jẹ́ ìṣòro iṣẹ́-ẹ̀rọ.
 
@@ -135,7 +135,7 @@ Lábẹ́ Article 5b, ẹgbẹ́ tí ó fẹ́ gbẹ́kẹ̀lé European Digital
 
 **Àyípadà ọjà ní ìgbẹ́kẹ̀lé lórí ìforúkọsílẹ̀.** Ọ̀nà tuntun tí ó nílò ànímọ́ ní ìta ààlà tí a forúkọsílẹ̀ kì í ṣe nǹkan sprint. Yálà kí ni ìyára ìṣàkóso náà jẹ́ ní orílẹ̀-èdè ọmọ-ẹgbẹ́ kọ̀ọ̀kan, kì í ṣe ọjọ́ kan náà.
 
-**Àwọn báńkì tí ó wà ní agbègbè òfin púpọ̀ ń forúkọsílẹ̀ ní ibì kan ju ọ̀kan lọ.** Ilé-iṣẹ́ tí a dá sílẹ̀ ní ọ̀pọ̀ orílẹ̀-èdè ọmọ-ẹgbẹ́ yóò bá ọ̀pọ̀ ilé-iṣẹ́ ìforúkọsílẹ̀ ṣe. A ṣe wallet láti kọjá ààlà — wallet Jámánì ń ṣiṣẹ́ pẹ̀lú relying party Faransé — ṣùgbọ́n ojúṣe ìforúkọsílẹ̀ so mọ́ ibi ìdásílẹ̀, ìṣètò ẹgbẹ́ sì ni ó ń pinnu iye ìjíròrò tí ìyẹn túmọ̀ sí.
+**Àwọn báńkì tí ó wà ní agbègbè òfin púpọ̀ ń forúkọsílẹ̀ ní ibì kan ju ọ̀kan lọ.** Ilé-iṣẹ́ tí a dá sílẹ̀ ní ọ̀pọ̀ orílẹ̀-èdè ọmọ-ẹgbẹ́ yóò bá ọ̀pọ̀ ilé-iṣẹ́ ìforúkọsílẹ̀ ṣe. A ṣe wallet láti kọjá ààlà, wallet Jámánì ń ṣiṣẹ́ pẹ̀lú relying party Faransé, ṣùgbọ́n ojúṣe ìforúkọsílẹ̀ so mọ́ ibi ìdásílẹ̀, ìṣètò ẹgbẹ́ sì ni ó ń pinnu iye ìjíròrò tí ìyẹn túmọ̀ sí.
 
 ### Tábìlì 1: Ibi tí báńkì wà ṣáájú àti lẹ́yìn
 
@@ -166,7 +166,7 @@ Nítorí náà ìbéèrè gidi kì í ṣe "ṣé wallet ń rọ́pò àwọn n�
 
 Kò ń sọ fún ọ pé ẹni yìí ni oníbàárà tí ó ṣí àkàǹtì náà.
 
-Fún onboarding, ìyàtọ̀ yẹn kò ṣe pàtàkì púpọ̀ — wallet fẹ́rẹ̀ẹ́ pé, ìmúdájú ìdánimọ̀ tí ó ń nílò ìwòyẹ̀wò àkọsílẹ̀, àyẹ̀wò ìwàláàyè àti àtúnyẹ̀wò ọwọ́ ní báyìí sì ń wó lulẹ̀ sí ìfihàn kan ṣoṣo. Fún ìwé oníbàárà tí ó wà tẹ́lẹ̀, ó ṣe pàtàkì gan-an. Sísopọ̀ ìdánimọ̀ dígítà tí ìjọba mú jáde mọ́ àkàǹtì tí a ṣí ní 2014 lórí ìwé-ìrìnnà tí ó ti pé, lábẹ́ orúkọ tí ó ti lè yípadà, jẹ́ ìṣòro ìsopọ̀ àkọsílẹ̀. Iṣẹ́ entity resolution kan náà ni tí open finance àti àwọn ètò dátà oníbàárà ń tún ṣe àwárí rẹ̀, kò sì rọrùn nítorí pé credential tí ń wọlé ní ìsírò-àṣírí tí ó dára.
+Fún onboarding, ìyàtọ̀ yẹn kò ṣe pàtàkì púpọ̀: wallet fẹ́rẹ̀ẹ́ pé, ìmúdájú ìdánimọ̀ tí ó ń nílò ìwòyẹ̀wò àkọsílẹ̀, àyẹ̀wò ìwàláàyè àti àtúnyẹ̀wò ọwọ́ ní báyìí sì ń wó lulẹ̀ sí ìfihàn kan ṣoṣo. Fún ìwé oníbàárà tí ó wà tẹ́lẹ̀, ó ṣe pàtàkì gan-an. Sísopọ̀ ìdánimọ̀ dígítà tí ìjọba mú jáde mọ́ àkàǹtì tí a ṣí ní 2014 lórí ìwé-ìrìnnà tí ó ti pé, lábẹ́ orúkọ tí ó ti lè yípadà, jẹ́ ìṣòro ìsopọ̀ àkọsílẹ̀. Iṣẹ́ entity resolution kan náà ni tí open finance àti àwọn ètò dátà oníbàárà ń tún ṣe àwárí rẹ̀, kò sì rọrùn nítorí pé credential tí ń wọlé ní ìsírò-àṣírí tí ó dára.
 
 Àwọn ilé-iṣẹ́ tí ń kà ìsopọ̀ wallet sí iṣẹ́ ọ̀nà yóò kọ́ ìṣàn ìfihàn tí ó ń ṣiṣẹ́ wọn yóò sì wá ṣàwárí pé ìkùnà tí ó gbádùn mọ́ni ni match rate lórí customer master tiwọn. Iṣẹ́ yẹn ní àkókò ìmúrasílẹ̀ gígùn kò sì ní ìgbẹ́kẹ̀lé lórí implementing act kankan. A lè bẹ̀rẹ̀ rẹ̀ báyìí.
 
@@ -176,7 +176,7 @@ Fún onboarding, ìyàtọ̀ yẹn kò ṣe pàtàkì púpọ̀ — wallet fẹ�
 |---|---|---|
 | Ìforúkọsílẹ̀ relying party ní orílẹ̀-èdè ọmọ-ẹgbẹ́ kọ̀ọ̀kan tí a dá sílẹ̀ | Ilé-iṣẹ́ ìforúkọsílẹ̀ ń ṣiṣẹ́ | Pinnu ààlà ànímọ́ tí ẹ ó kéde |
 | Ìjẹ́rìí ìfihàn, trust list àti ìṣàkóso ìfagilé | Bẹ́ẹ̀ ni, fún àyẹ̀wò láti ìbẹ̀rẹ̀ dé òpin | Yíyan ìlànà àti ìṣètò iṣẹ́ |
-| Sísopọ̀ ìdánimọ̀ tí a jẹ́rìí mọ́ àkọsílẹ̀ oníbàárà tí ó wà | Bẹ́ẹ̀ kọ́ | Bẹ́ẹ̀ ni — èyí ni ó gùn jù |
+| Sísopọ̀ ìdánimọ̀ tí a jẹ́rìí mọ́ àkọsílẹ̀ oníbàárà tí ó wà | Bẹ́ẹ̀ kọ́ | Bẹ́ẹ̀ ni: èyí ni ó gùn jù |
 | Bíbá ìgbàgbà wallet mu pẹ̀lú ojúṣe SCA | Bẹ́ẹ̀ kọ́ | Bẹ́ẹ̀ ni |
 | Ojúṣe, ìṣẹ̀lẹ̀ àti ìyanjú àríyànjiyàn fún credential tí ẹ kò mú jáde | Bẹ́ẹ̀ kọ́ | Bẹ́ẹ̀ ni |
 | Àtúnyẹ̀wò dídín ànímọ́ kù nínú àwọn ọ̀nà tí ó wà | Bẹ́ẹ̀ kọ́ | Bẹ́ẹ̀ ni |

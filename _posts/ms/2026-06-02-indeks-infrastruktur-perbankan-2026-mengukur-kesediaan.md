@@ -28,7 +28,7 @@ Infrastruktur perbankan pada 2026 telah mencapai titik di mana ia memerlukan seb
 >
 ---
 
-![Papan pemuka peringkat lembaga pengarah bagi Indeks Infrastruktur Perbankan 2026 yang menunjukkan empat domain kesediaan — AI agentik, kriptografi pasca-kuantum, daya tahan cloud-native, dan pembayaran borong — diukur secara bersebelahan berbanding satu model operasi tunggal](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Papan pemuka peringkat lembaga pengarah bagi Indeks Infrastruktur Perbankan 2026 yang menunjukkan empat domain kesediaan (AI agentik, kriptografi pasca-kuantum, daya tahan cloud-native, dan pembayaran borong) diukur secara bersebelahan berbanding satu model operasi tunggal](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Mengapa 2026 Ialah Tahun Indeks Ini Penting
 

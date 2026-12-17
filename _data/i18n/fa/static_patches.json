@@ -181,7 +181,7 @@
       ">چگونه رمزگذاری کاملاً هم‌ریخت امنیت داده‌ها را در بانکداری و خدمات مالی متحول می‌کند و حریم خصوصی را در برابر تهدیدهای عصر کوانتوم حفظ می‌کند.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">تحلیلی از مقالهٔ MM1 شرکت Apple دربارهٔ مدل‌های زبانی بزرگ چندوجهی: معماری، راهبردهای پیش‌آموزش و قابلیت‌های نوظهور.<"
     ],
     [
@@ -571,6 +571,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">نوشته‌های نمایه‌شده</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"متن‌باز برای بانک‌ها، مؤسسات مالی، شرکت‌های بزرگ و کسب‌وکارهای کوچک.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">متن‌باز برای</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>بانک‌ها.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>مؤسسات مالی.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>شرکت‌های بزرگ.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>کسب‌وکارهای کوچک.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">با ما تماس بگیرید</a> <a class=\"pill ghost\" href=\"#catalog\">مرور همهٔ محصولات</a>"
     ]
   ]
 }

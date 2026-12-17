@@ -9,10 +9,10 @@ frontmatter tag through the alias table in ``_data/taxonomy.yml``.
 Reports:
 
 * Total taxonomy size (canonical tag count + alias count).
-* Coverage — how many tag occurrences across all posts resolve to a
+* Coverage: how many tag occurrences across all posts resolve to a
   canonical via aliases vs how many are orphan.
 * Per-canonical post counts after alias collapse.
-* Top orphan tags (frequency-sorted) — these are the ones to either
+* Top orphan tags (frequency-sorted): these are the ones to either
   add to the taxonomy as canonicals/aliases, or to clean up in post
   frontmatter.
 * Landing eligibility: per the editorial-overhaul plan, only
@@ -21,7 +21,7 @@ Reports:
 
 **Lenient by default.** Exits 0 even with orphans so the build pipeline
 keeps moving while the editorial sweep happens. Pass ``--strict`` to
-fail on any orphan — wire that into CI once frontmatter is cleaned up
+fail on any orphan: wire that into CI once frontmatter is cleaned up
 (WS3 commit 10 follow-up).
 
 Run from repo root::
@@ -41,14 +41,14 @@ from pathlib import Path
 try:
     import yaml
 except ImportError:
-    print("error: PyYAML not installed — pip install pyyaml", file=sys.stderr)
+    print("error: PyYAML not installed, pip install pyyaml", file=sys.stderr)
     sys.exit(2)
 
 ROOT = Path(__file__).resolve().parents[2]
 TAXONOMY = ROOT / "_data" / "taxonomy.yml"
 POSTS = ROOT / "_posts"
 
-_PILLARS = ("ai", "payments", "infra", "policy", "open-source", "leadership")
+_PILLARS = ("ai", "payments", "infra", "policy", "open-source", "leadership", "culture")
 _TAG_FM_RE = re.compile(r'^tags:\s*"?([^"\n]+)"?', re.MULTILINE)
 _LANDING_THRESHOLD = 3
 

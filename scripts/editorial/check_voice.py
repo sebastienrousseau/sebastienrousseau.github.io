@@ -11,23 +11,26 @@ house editorial rules.
 
 Checks (in order):
 
-  1. Frontmatter completeness — title, subtitle, description, banner,
+  1. Frontmatter completeness: title, subtitle, description, banner,
      banner_alt, tags, twitter_*, excerpt, date, keywords are all
      present and non-empty.
-  2. Banner reachability — the `banner:` URL must return HTTP 200
+  2. Banner reachability: the `banner:` URL must return HTTP 200
      from the CDN (no broken images cascading through 28 locales).
-  3. Banned filler — phrases that mark hype rather than executive
+  3. Banned filler: phrases that mark hype rather than executive
      register: "delve into", "embark on", "in conclusion", "let's
      explore", "it is worth noting", "in today's fast-paced world",
      "in this article", etc.
-  4. Structural shape — must have a lead aside block, an executive
+  4. Structural shape: must have a lead aside block, an executive
      summary blockquote, at least 3 H2 sections, at least one
      citation link with title attribute, an FAQ section, and a
      References section.
-  5. Markdown discipline — H1 appears exactly once; no broken
+  5. Markdown discipline: H1 appears exactly once; no broken
      citation links (`[text](]` patterns).
-  6. Date sanity — frontmatter `date:` matches the YYYY-MM-DD in
+  6. Date sanity: frontmatter `date:` matches the YYYY-MM-DD in
      the filename, and filename date is today's UTC date.
+  7. Diagram: at least one Mermaid diagram (WEBSITE-STANDARD.md
+     section 4), a fenced ``mermaid`` block with a type and at least
+     two statements.
 
 Usage:
     python3 scripts/check_voice.py _posts/2026-05-20-*.md
@@ -38,7 +41,7 @@ Exit codes: 0 clean, 1 defects found.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -53,7 +56,7 @@ from pathlib import Path
 from _core import ROOT, parse_frontmatter  # shared with gen_articles, build_topics
 
 # ---------------------------------------------------------------------------
-# Banned phrases — hype filler that mark non-executive register
+# Banned phrases: hype filler that mark non-executive register
 # ---------------------------------------------------------------------------
 
 _BANNED_FILLER = (
@@ -97,11 +100,11 @@ _REQUIRED_FM = (
     "twitter_description",
 )
 
-# Frontmatter parser is imported from _core — single canonical impl.
+# Frontmatter parser is imported from _core: single canonical impl.
 
 
 # ---------------------------------------------------------------------------
-# Individual checks — each returns list[str] of defects
+# Individual checks: each returns list[str] of defects
 # ---------------------------------------------------------------------------
 
 
@@ -134,7 +137,7 @@ def check_banner_reachable(banner: str, timeout: float = 10.0) -> list[str]:
 def check_filler(body: str) -> list[str]:
     """Return one defect per banned phrase found (case-insensitive)."""
     lower = body.lower()
-    return [f"voice: banned filler — {p!r}" for p in _BANNED_FILLER if p in lower]
+    return [f"voice: banned filler, {p!r}" for p in _BANNED_FILLER if p in lower]
 
 
 def _check_locale_structure(body: str) -> list[str]:
@@ -179,7 +182,7 @@ def check_structure(body: str, *, lang: str = "en") -> list[str]:
     translations carry the same sections rendered in their native language
     (``## Häufige Fragen``, ``## 常见问题``, ``## Referencias``…), so on
     non-EN files the heading-text checks are relaxed to a positional/
-    proximity check — see ``_check_locale_structure``.
+    proximity check: see ``_check_locale_structure``.
     """
     defects: list[str] = []
     is_en = lang.lower().startswith("en")
@@ -206,11 +209,25 @@ def check_structure(body: str, *, lang: str = "en") -> list[str]:
     return defects
 
 
+_MERMAID_RE = re.compile(r"^```mermaid[ \t]*\n(.*?)^```[ \t]*$", re.MULTILINE | re.DOTALL)
+
+
+def check_diagram(body: str) -> list[str]:
+    """Every article carries a Mermaid diagram that supports its argument
+    (WEBSITE-STANDARD.md section 4). A block counts when it holds a diagram
+    type and at least two statements; an empty or stub block does not."""
+    for match in _MERMAID_RE.finditer(body):
+        lines = [ln for ln in match.group(1).splitlines() if ln.strip()]
+        if len([ln for ln in lines if not ln.strip().startswith("%%")]) >= 3:
+            return []
+    return ["diagram: no Mermaid diagram (a ```mermaid block with a type and two statements)"]
+
+
 def check_markdown_discipline(body: str) -> list[str]:
     defects: list[str] = []
     h1_count = len(re.findall(r"^# ", body, re.MULTILINE))
     if h1_count != 1:
-        defects.append(f"markdown: H1 appears {h1_count}× — should be exactly 1")
+        defects.append(f"markdown: H1 appears {h1_count}×, should be exactly 1")
     if re.search(r"\]\(\]", body):
         defects.append("markdown: broken citation link `](]` detected")
     return defects
@@ -287,11 +304,11 @@ def check_article(
     strings. Empty list = clean.
 
     Flags:
-      ``skip_date``     — disable filename/today/frontmatter date checks
+      ``skip_date``: disable filename/today/frontmatter date checks
                           (useful for backfills + dry-run drafting)
-      ``skip_network``  — disable banner-reachability HEAD/Range GET
+      ``skip_network``: disable banner-reachability HEAD/Range GET
                           (useful for offline drafting)
-      ``check_links``   — additionally probe every external citation URL
+      ``check_links``: additionally probe every external citation URL
                           with a Range GET, surface 404s as defects
     """
     text = path.read_text(encoding="utf-8")
@@ -301,12 +318,13 @@ def check_article(
     if not skip_network:
         defects.extend(check_banner_reachable(fm.get("banner", "")))
     defects.extend(check_filler(body))
-    # Locale-aware structure check — EN sources gate against literal
+    # Locale-aware structure check: EN sources gate against literal
     # heading text; locale forks pass when the same shape is present
     # rendered into the native language (see check_structure docstring).
     lang = (fm.get("hreflang") or fm.get("language") or fm.get("locale") or "en")[:2].lower()
     defects.extend(check_structure(body, lang=lang))
     defects.extend(check_markdown_discipline(body))
+    defects.extend(check_diagram(body))
     if not skip_date:
         defects.extend(check_date_consistency(path, fm))
     if check_links and not skip_network:
@@ -370,7 +388,7 @@ def main() -> int:
         for d in defects:
             print(f"  - {d}", file=sys.stderr)
         return 1
-    print(f"check_voice: {path.name} — OK")
+    print(f"check_voice: {path.name}: OK")
     return 0
 
 

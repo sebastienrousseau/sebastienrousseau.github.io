@@ -1,4 +1,5 @@
 ---
+topic_clusters: "open-finance-digital-identity"
 
 # Front Matter (YAML)
 
@@ -102,12 +103,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # The Wallet Ships in December. Banks Must Accept It a Year Later.
 
-**For a decade, banks have owned the login.** The institution issued the credential, ran the authentication, held the audit trail and decided what "verified" meant. The European Digital Identity Regulation ends that arrangement without ever saying so directly. It requires every Member State to make a wallet available to citizens by December 2026, and it requires banks — named by sector, not by inference — to accept that wallet for strong user authentication by December 2027. Between those two dates sits a year in which the credential exists, customers hold it, and the obligation has not yet bitten. Most institutions are treating that year as slack. It is the build window.
+**For a decade, banks have owned the login.** The institution issued the credential, ran the authentication, held the audit trail and decided what "verified" meant. The European Digital Identity Regulation ends that arrangement without ever saying so directly. It requires every Member State to make a wallet available to citizens by December 2026, and it requires banks (named by sector, not by inference) to accept that wallet for strong user authentication by December 2027. Between those two dates sits a year in which the credential exists, customers hold it, and the obligation has not yet bitten. Most institutions are treating that year as slack. It is the build window.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 rewrote eIDAS. Two dates matter: by <strong>24 December 2026</strong> each Member State must provide at least one European Digital Identity Wallet, and by <strong>24 December 2027</strong> large and medium relying parties in listed sectors — banking and financial services among them — must accept it for strong user authentication when a user asks. The bank's role changes from credential issuer to registered relying party, and registration is a legal precondition, not a technical one. The engineering is unremarkable. The governance, liability and identity-proofing consequences are not.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 rewrote eIDAS. Two dates matter: by <strong>24 December 2026</strong> each Member State must provide at least one European Digital Identity Wallet, and by <strong>24 December 2027</strong> large and medium relying parties in listed sectors, banking and financial services among them, must accept it for strong user authentication when a user asks. The bank's role changes from credential issuer to registered relying party, and registration is a legal precondition, not a technical one. The engineering is unremarkable. The governance, liability and identity-proofing consequences are not.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Acceptance is on the user's terms.</strong> The obligation triggers on the user's voluntary request. A bank does not get to decide which customers may present a wallet, only whether it is ready when they do.</li>
@@ -123,7 +124,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **This is settled law, unlike most of the 2026 file.** Regulation (EU) 2024/1183 is in force. The dates are fixed in the text rather than pending in trilogue, which makes this one of the few programmes that can be planned against with confidence.
 > - **The bank becomes a relying party.** That is a defined legal role with a registration obligation attached. It is the first identity regime in which a bank must formally declare, to a public registrar, what it intends to ask customers for.
-> - **Acceptance is not authentication strategy.** The obligation is to accept a wallet presentation when a user offers one. What the bank does with the resulting assurance — and how it reconciles that with its own risk model — is left to the bank.
+> - **Acceptance is not authentication strategy.** The obligation is to accept a wallet presentation when a user offers one. What the bank does with the resulting assurance, and how it reconciles that with its own risk model, is left to the bank.
 > - **The hard part is what happens after the credential verifies.** A cryptographically valid presentation tells you the holder is who the state says they are. It does not tell you whether they are the person who opened the account in 2014.
 
 ## Two Dates, One Gap
@@ -134,17 +135,17 @@ Regulation (EU) 2024/1183 amended the original eIDAS Regulation, Regulation (EU)
 
 The first falls on Member States. By **24 December 2026**, each must make at least one European Digital Identity Wallet available to its citizens and residents. That is a supply obligation: the state, or a party it designates, provides the wallet, and natural persons are not charged for it.
 
-The second falls on relying parties. By **24 December 2027**, under Article 5f, large and medium relying parties that are legally or contractually required to use strong user authentication for identification — and that operate in one of the listed sectors, which include banking and financial services — must accept the wallet where a user voluntarily asks to use it.
+The second falls on relying parties. By **24 December 2027**, under Article 5f, large and medium relying parties that are legally or contractually required to use strong user authentication for identification (and that operate in one of the listed sectors, which include banking and financial services) must accept the wallet where a user voluntarily asks to use it.
 
 Those are twelve months apart, and the order matters. The credential arrives first. The obligation to accept it arrives a year later.
 
-Most programme plans I have seen anchor on the 2027 date, which is a reasonable reading of a compliance deadline and a poor reading of the actual risk. From December 2026 onward, a bank's customers can hold a state-issued digital identity credential that the bank cannot yet consume. Competitors who can will use it — for onboarding times measured in seconds rather than days, and for re-authentication journeys that skip the document upload entirely. The deadline is 2027. The competitive exposure starts in 2026.
+Most programme plans I have seen anchor on the 2027 date, which is a reasonable reading of a compliance deadline and a poor reading of the actual risk. From December 2026 onward, a bank's customers can hold a state-issued digital identity credential that the bank cannot yet consume. Competitors who can will use it: for onboarding times measured in seconds rather than days, and for re-authentication journeys that skip the document upload entirely. The deadline is 2027. The competitive exposure starts in 2026.
 
 ## Relying Party Is a Legal Role, Not an Integration Pattern
 
 This is the provision most often skipped in technical readings, and it is the one with the longest lead time.
 
-Under Article 5b, a party that intends to rely on European Digital Identity Wallets must register in the Member State where it is established. Registration is not a developer-portal signup. It identifies the institution, records the Member State of establishment and registration number, and — critically — covers the intended use, including the attributes the relying party will request.
+Under Article 5b, a party that intends to rely on European Digital Identity Wallets must register in the Member State where it is established. Registration is not a developer-portal signup. It identifies the institution, records the Member State of establishment and registration number, and, critically, covers the intended use, including the attributes the relying party will request.
 
 Three consequences follow, and none of them are engineering problems.
 
@@ -152,7 +153,7 @@ Three consequences follow, and none of them are engineering problems.
 
 **Product changes acquire a registration dependency.** A new journey that needs an attribute outside the registered scope is not a sprint item. Whatever the administrative turnaround proves to be in each Member State, it is not the same day.
 
-**Multi-jurisdiction banks register in more than one place.** An institution established in several Member States deals with several registrars. The wallet is designed to be cross-border — a German wallet works with a French relying party — but the registration obligation attaches to establishment, and group structure determines how many conversations that means.
+**Multi-jurisdiction banks register in more than one place.** An institution established in several Member States deals with several registrars. The wallet is designed to be cross-border, a German wallet works with a French relying party, but the registration obligation attaches to establishment, and group structure determines how many conversations that means.
 
 ### Table 1: Where the bank sits before and after
 
@@ -183,7 +184,7 @@ A wallet presentation gives cryptographic assurance that a set of attributes was
 
 It does not tell you that this person is the customer who opened the account.
 
-For onboarding, that distinction does not matter much — the wallet is close to ideal, and identity proofing that currently takes a document scan, a liveness check and a manual review collapses into a single presentation. For an existing book, it matters enormously. Binding a state-issued digital identity to an account opened in 2014 against a passport that has since expired, under a name that may have changed, is a record-linkage problem. It is the same entity-resolution work that open finance and customer-data programmes keep rediscovering, and it does not get easier because the incoming credential is cryptographically excellent.
+For onboarding, that distinction does not matter much: the wallet is close to ideal, and identity proofing that currently takes a document scan, a liveness check and a manual review collapses into a single presentation. For an existing book, it matters enormously. Binding a state-issued digital identity to an account opened in 2014 against a passport that has since expired, under a name that may have changed, is a record-linkage problem. It is the same entity-resolution work that open finance and customer-data programmes keep rediscovering, and it does not get easier because the incoming credential is cryptographically excellent.
 
 Institutions that treat wallet integration as a channel project will build a working presentation flow and then discover that the interesting failure is a match rate against their own customer master. That work has a long lead time and no dependency on any implementing act. It can start now.
 
@@ -193,7 +194,7 @@ Institutions that treat wallet integration as a channel project will build a wor
 |---|---|---|
 | Relying-party registration in each Member State of establishment | Registrar operational | Decide the attribute scope you will declare |
 | Presentation verification, trust-list and revocation handling | Yes, for end-to-end testing | Protocol selection and service design |
-| Binding a verified identity to an existing customer record | No | Yes — this is the long pole |
+| Binding a verified identity to an existing customer record | No | Yes: this is the long pole |
 | Reconciling wallet acceptance with SCA obligations | No | Yes |
 | Liability, incident and dispute handling for a credential you did not issue | No | Yes |
 | Attribute-minimisation review of existing journeys | No | Yes |

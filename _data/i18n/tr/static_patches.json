@@ -1,5 +1,5 @@
 {
-  "_comment": "Turkish static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Turkish static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Üretken yapay zeka, çok modlu büyük dil modelleri, ses ve konuşma modelleri — ve bunların birinci kademe kurumlarda bankacılık operasyonlarını, müşteri desteğini ve ürün mühendisliğini nasıl yeniden tasarladığı.</p>"
+      "<p class=\"newsroom-excerpt\">Üretken yapay zeka, çok modlu büyük dil modelleri, ses ve konuşma modelleri: ve bunların birinci kademe kurumlarda bankacılık operasyonlarını, müşteri desteğini ve ürün mühendisliğini nasıl yeniden tasarladığı.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Tamamen homomorfik şifrelemenin bankacılık ve finansal hizmetlerde veri güvenliğini nasıl dönüştürdüğü, kuantum çağı tehditlerine karşı gizliliği nasıl koruduğu.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Apple'ın çok modlu büyük dil modelleri üzerine MM1 makalesinin analizi — mimari, ön eğitim stratejileri ve ortaya çıkan yetenekler.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Apple'ın çok modlu büyük dil modelleri üzerine MM1 makalesinin analizi: mimari, ön eğitim stratejileri ve ortaya çıkan yetenekler.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Ne tür araştırma ve yayınlar yayımlıyorsunuz\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>İki eksen birlikte var. <strong>Sektörel beyaz kitaplar</strong>, Emerging Payments Association Asia (EPAA) gibi kuruluşlar için üretilir ve ödeme altyapısındaki yapısal dönüşümleri inceler — en son kriptografik olarak ilgili kuantum bilişimin toptan ve gerçek zamanlı mutabakat rayları üzerindeki etkisi. <strong>Uygulamalı araştırma raporları</strong> belirli teknik konuları ele alır (örneğin: Apple Silicon üzerinde Whisper + Metal Performance Shaders ile gerçek zamanlı konuşma tanıma) ve bireysel satın alma PDF olarak yayımlanır.</p></section>"
+      "\\1<section class=\"qa-a\"><p>İki eksen birlikte var. <strong>Sektörel beyaz kitaplar</strong>, Emerging Payments Association Asia (EPAA) gibi kuruluşlar için üretilir ve ödeme altyapısındaki yapısal dönüşümleri inceler: en son kriptografik olarak ilgili kuantum bilişimin toptan ve gerçek zamanlı mutabakat rayları üzerindeki etkisi. <strong>Uygulamalı araştırma raporları</strong> belirli teknik konuları ele alır (örneğin: Apple Silicon üzerinde Whisper + Metal Performance Shaders ile gerçek zamanlı konuşma tanıma) ve bireysel satın alma PDF olarak yayımlanır.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Kuantum bilişim, finansal hizmetlerin kriptografik temellerini tehdit ediyor. Ödemeler — gerçek zamanlıdan sınır ötesi mutabakata kadar — kuantum bilişimin er ya da geç geçersiz kılacağı korumalara dayanıyor. Bu EPAA beyaz kitabı, sektörün neden şimdi harekete geçmesi gerektiğini ortaya koyuyor."
+      ">Kuantum bilişim, finansal hizmetlerin kriptografik temellerini tehdit ediyor. Ödemeler, gerçek zamanlıdan sınır ötesi mutabakata kadar, kuantum bilişimin er ya da geç geçersiz kılacağı korumalara dayanıyor. Bu EPAA beyaz kitabı, sektörün neden şimdi harekete geçmesi gerektiğini ortaya koyuyor."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Bir çalışma talep edebilir veya konferansa davet edebilir miyim\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Evet — vaka bazında, ön seçimle. Çalışmalar toptan ödemeler, ISO 20022 geçişi, finansal hizmetler için post-kuantum kriptografi ve bankacılıkta uygulamalı yapay zeka üzerinedir. Sektör konferansları, merkez bankası forumları ve düzenleyici yuvarlak masa toplantılarında konuşmalar vaka bazında değerlendirilir. Konuyu, hedef kitleyi ve takvimi belirterek <a href=\"/tr/iletisim/\">iletişim formunu</a> kullanın.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Evet: vaka bazında, ön seçimle. Çalışmalar toptan ödemeler, ISO 20022 geçişi, finansal hizmetler için post-kuantum kriptografi ve bankacılıkta uygulamalı yapay zeka üzerinedir. Sektör konferansları, merkez bankası forumları ve düzenleyici yuvarlak masa toplantılarında konuşmalar vaka bazında değerlendirilir. Konuyu, hedef kitleyi ve takvimi belirterek <a href=\"/tr/iletisim/\">iletişim formunu</a> kullanın.</p></section>"
     ],
     [
       "(<summary[^>]*>Yeni yayınları nasıl takip ederim\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Yeni makaleler ve araştırma notları, sitenin <a href=\"/tr/rss.xml\">RSS akışı</a> ve post-kuantum kriptografi, merkez bankası politikası ve büyük ödeme şemalarının geçiş yol haritasını kapsayan <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> bültenimle öncelikli olarak duyurulur. Spam yok — yalnızca yenilikler.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Yeni makaleler ve araştırma notları, sitenin <a href=\"/tr/rss.xml\">RSS akışı</a> ve post-kuantum kriptografi, merkez bankası politikası ve büyük ödeme şemalarının geçiş yol haritasını kapsayan <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> bültenimle öncelikli olarak duyurulur. Spam yok: yalnızca yenilikler.</p></section>"
     ],
     [
       "(<summary[^>]*>Bu projeler üretime hazır mı\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -500,6 +500,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Dizinlenen yazılar</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Bankalar, finans kuruluşları, büyük şirketler ve küçük işletmeler için açık kaynak.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Açık kaynak</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bankalar için.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>finans kuruluşları için.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>büyük şirketler için.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>küçük işletmeler için.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Bize ulaşın</a> <a class=\"pill ghost\" href=\"#catalog\">Tüm ürünleri görüntüle</a>"
     ]
   ]
 }

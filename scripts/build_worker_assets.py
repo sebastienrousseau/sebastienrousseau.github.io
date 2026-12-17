@@ -76,6 +76,7 @@ def emit_lang_registry() -> Path:
     payload = {
         "version": 1,
         "active": active,
+        "retired": sorted(lang.code for lang in registry.retired()),
     }
     out = OUT_DIR / "lang-registry.json"
     out.write_text(json.dumps(payload, separators=(",", ":")) + "\n", encoding="utf-8")
@@ -203,8 +204,13 @@ def emit_static_slugs(i18n: Path = I18N) -> list[Path]:
     """
     out_dir = OUT_DIR / "slugs"
     out_dir.mkdir(parents=True, exist_ok=True)
+    maps = static_slugs(i18n)
+    # A map left behind by a retired locale would let the Worker route to it.
+    for stale in out_dir.glob("*.json"):
+        if stale.stem not in maps:
+            stale.unlink()
     written = []
-    for lang, slugs in static_slugs(i18n).items():
+    for lang, slugs in maps.items():
         out = out_dir / f"{lang}.json"
         payload = {"version": 1, "slugs": slugs}
         out.write_text(

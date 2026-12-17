@@ -5,7 +5,7 @@
 
 The site had 105 dated articles on six coherent pillars and almost nothing
 wiring them together: a median of 2 unique internal links per article inside
-``<main>``, 65 % of articles below three, and — on the pages sampled — zero
+``<main>``, 65 % of articles below three, and, on the pages sampled, zero
 contextual links in the prose itself. Meanwhile each article carried a median
 of 8 outbound links, so the corpus passed more authority out than it
 circulated. Topical clusters, which are how a focused corpus outranks a larger
@@ -24,7 +24,7 @@ For a given article: find sibling articles sharing canonical tags, rank them
 by shared-tag count then recency, and link the first in-prose occurrence of a
 tag's alias to the best sibling carrying that tag.
 
-Safety — a link is only ever placed inside a ``<p>`` that:
+Safety: a link is only ever placed inside a ``<p>`` that:
   * lives in the article body (after ``<main>``),
   * contains no existing ``<a``, ``<code`` or ``<pre`` (never re-links, never
     touches code),
@@ -42,7 +42,7 @@ from pathlib import Path
 
 try:
     import yaml
-except ImportError:  # pragma: no cover - yaml ships in requirements.txt
+except ImportError:  # yaml ships in requirements.txt
     yaml = None  # type: ignore[assignment]
 
 from _frontmatter import parse_frontmatter as _parse_frontmatter
@@ -64,7 +64,13 @@ _MAIN_OPEN_RE = re.compile(r"<main\b[^>]*>", re.IGNORECASE)
 _PARA_RE = re.compile(r"<p\b[^>]*>(?P<body>[\s\S]*?)</p>", re.IGNORECASE)
 # Paragraphs we never touch: anything already carrying a link or code, and the
 # lead/summary strip (which has its own curated related-reading list).
-_SKIP_IN_PARA_RE = re.compile(r"<a\b|<code\b|<pre\b|post-lead|heading-anchor", re.IGNORECASE)
+_SKIP_IN_PARA_RE = re.compile(
+    r"<(?:a|code|pre|script|style|textarea|svg|math)\b|post-lead|heading-anchor",
+    re.IGNORECASE,
+)
+# Attribute values can contain topic names or a quoted `>`; only text between
+# complete tags is eligible for an anchor.
+_HTML_TAG_RE = re.compile(r"""<!--[\s\S]*?-->|<(?:"[^"]*"|'[^']*'|[^'">])*?>""")
 # Anchors this pass placed on a previous run, identified by their marker
 # attribute so re-running is a no-op rather than a second round of links.
 _EXISTING_LINK_RE = re.compile(
@@ -182,7 +188,7 @@ def _localised_url(en_stem: str, lang: str) -> str:
 def rank_targets(self_tags: set[str], corpus: list[dict], self_stem: str) -> list[dict]:
     """Siblings sharing at least one canonical tag, best first.
 
-    Ordered by shared-tag count, then by recency — the stem carries a
+    Ordered by shared-tag count, then by recency: the stem carries a
     ``YYYY-MM-DD`` prefix, so a descending lexical sort is a descending date
     sort. Recency is the tiebreak that matters: a 2026 regulatory piece
     should link the current treatment of a topic, not a 2023 post that
@@ -249,22 +255,46 @@ class _Placer:
         title = _html.escape(article["title"], quote=True)
         return f'<a href="{url}" title="{title}" data-topic-link>{text}</a>'
 
-    def paragraph(self, m: re.Match[str]) -> str:
-        whole = m.group(0)
-        if self.placed >= MAX_LINKS_PER_PAGE or _SKIP_IN_PARA_RE.search(whole):
-            return whole
+    def _first_hit(
+        self, whole: str, ranges: list[tuple[int, int]]
+    ) -> tuple[dict, re.Match[str], str] | None:
         for tag, pattern in self.patterns:
             article = self._candidate(tag)
             if article is None:
                 continue
-            hit = pattern.search(whole)
-            if not hit:
-                continue
-            self.used_stems.add(article["stem"])
-            self.used_tags.add(tag)
-            self.placed += 1
-            return whole[: hit.start()] + self._anchor(article, hit.group(0)) + whole[hit.end() :]
-        return whole
+            hit = next(
+                (match for start, end in ranges if (match := pattern.search(whole, start, end))),
+                None,
+            )
+            if hit:
+                return article, hit, tag
+        return None
+
+    def paragraph(self, m: re.Match[str]) -> str:
+        whole = m.group(0)
+        if self.placed >= MAX_LINKS_PER_PAGE or _SKIP_IN_PARA_RE.search(whole):
+            return whole
+        found = self._first_hit(whole, _text_ranges(whole))
+        if found is None:
+            return whole
+        article, hit, tag = found
+        self.used_stems.add(article["stem"])
+        self.used_tags.add(tag)
+        self.placed += 1
+        return whole[: hit.start()] + self._anchor(article, hit.group(0)) + whole[hit.end() :]
+
+
+def _text_ranges(whole: str) -> list[tuple[int, int]]:
+    """Return the spans of ``whole`` that sit between HTML tags."""
+    ranges = []
+    cursor = 0
+    for element in _HTML_TAG_RE.finditer(whole):
+        if element.start() > cursor:
+            ranges.append((cursor, element.start()))
+        cursor = element.end()
+    if cursor < len(whole):
+        ranges.append((cursor, len(whole)))
+    return ranges
 
 
 def inject_contextual_links(
@@ -280,7 +310,7 @@ def inject_contextual_links(
     if not en_stem:
         return html
     # Locale pages are forked from the English shell before this pass, and a
-    # locale's prose is a translation — the English alias strings do not
+    # locale's prose is a translation: the English alias strings do not
     # appear in it. Linking there needs per-locale alias tables the taxonomy
     # does not carry.
     lang = _detect_page_lang(html)
@@ -292,7 +322,7 @@ def inject_contextual_links(
     targets = rank_targets(self_article["tags"], corpus, en_stem)
     if not targets:
         return html
-    # Only the article body — never the head, nav, or lead aside.
+    # Only the article body: never the head, nav, or lead aside.
     main_m = _MAIN_OPEN_RE.search(html)
     if not main_m:
         return html
@@ -323,7 +353,7 @@ def canonicalise_absolute_self_links(html: str, base: str = BASE_URL) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Cluster floor — guarantee every article is reachable from its siblings
+# Cluster floor: guarantee every article is reachable from its siblings
 # ---------------------------------------------------------------------------
 #
 # Contextual linking is precise but its density is bounded by how much of the
@@ -334,7 +364,7 @@ def canonicalise_absolute_self_links(html: str, base: str = BASE_URL) -> str:
 # internal link. This block is the floor: the highest-overlap siblings not
 # already linked on the page, rendered at the end of the article body.
 #
-# Postbuild-only — it never touches `_posts/` source, so it applies equally to
+# Postbuild-only: it never touches `_posts/` source, so it applies equally to
 # manual and generated leads.
 
 CLUSTER_LINK_TARGET = 5
@@ -346,6 +376,12 @@ _ARTICLE_CLOSE_RE = re.compile(r"</article>", re.IGNORECASE)
 # strip, never inside a card.
 _RELATED_STRIP_RE = re.compile(r'<aside class="related-posts"[\s\S]*?</aside>', re.IGNORECASE)
 _MAIN_CLOSE_RE = re.compile(r"</main>", re.IGNORECASE)
+# The content column's closing </div>, which only asides may follow before
+# </main>. post-pagination is inserted at the same point, so a cluster block
+# placed here stays inside the column and leaves that anchor intact.
+_COLUMN_CLOSE_RE = re.compile(
+    r"</div>(?=\s*(?:<aside\b[^>]*>[\s\S]*?</aside>\s*)*</main>)", re.IGNORECASE
+)
 _ANY_ARTICLE_HREF_RE = re.compile(
     r'href="(?:' + re.escape(BASE_URL) + r')?/(?:[a-z-]+/)?(\d{4}-\d{2}-\d{2}-[^"/?#]+)/?"'
 )
@@ -373,7 +409,7 @@ def locale_titles(lang: str) -> dict[str, str]:
     (some are absent, some partly translated) while the English taxonomy is
     the curated one. Presentation is localised; relevance is not re-derived.
 
-    Cached per locale — this reads ~105 files per language across 33 of them.
+    Cached per locale: this reads ~105 files per language across 33 of them.
     """
     if lang in _LOCALE_TITLES:
         return _LOCALE_TITLES[lang]
@@ -409,7 +445,7 @@ def cluster_heading(lang: str) -> str:
 def _cluster_picks(
     page: Path, html: str, corpus: list[dict], public: Path, target: int
 ) -> tuple[list[dict], str] | None:
-    """The siblings to link, plus the page language — or None if not eligible."""
+    """The siblings to link, plus the page language, or None if not eligible."""
     stem = _page_stem(page, public)
     if not stem:
         return None
@@ -479,9 +515,18 @@ def inject_related_cluster(
 
 
 def _cluster_insertion(html: str) -> int | None:
-    """After the related-reading strip, else at the end of the article body."""
+    """After the related-reading strip, else at the end of the article body.
+
+    The body ends at ``</article>`` when there is one, else at the content
+    column's closing ``</div>``, and only then at ``</main>``: inserting
+    after the column would leave the block outside it and hide the anchor
+    the prev/next navigation pass looks for."""
     strip = _RELATED_STRIP_RE.search(html)
     if strip:
         return strip.end()
-    close = _ARTICLE_CLOSE_RE.search(html) or _MAIN_CLOSE_RE.search(html)
+    close = (
+        _ARTICLE_CLOSE_RE.search(html)
+        or _COLUMN_CLOSE_RE.search(html)
+        or _MAIN_CLOSE_RE.search(html)
+    )
     return close.start() if close else None

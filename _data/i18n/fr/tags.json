@@ -19,8 +19,36 @@
     "open-source",
     "rust",
     "mcp",
-    "innovation"
+    "innovation",
+    "rtgs"
   ],
+  "_hub": {
+    "deck": "Parcourez le corpus éditorial par pilier, par sujet phare ou par étiquette. Chaque étiquette se déplie pour afficher les articles qu'elle couvre.",
+    "pillars_aria": "Piliers éditoriaux",
+    "featured_heading": "Sujets phares",
+    "featured_aria": "Liste des sujets phares",
+    "tags": {
+      "one": "{n} étiquette",
+      "other": "{n} étiquettes"
+    },
+    "articles": {
+      "one": "{n} article",
+      "other": "{n} articles"
+    },
+    "view": {
+      "one": "Voir l'article",
+      "other": "Voir les {n} articles"
+    },
+    "pillar_decks": {
+      "ai": "IA générative, systèmes agentiques, gouvernance et outillage LLM qui s'invitent dans les processus bancaires.",
+      "payments": "Infrastructures de paiement, règlement, tokenisation, trésorerie programmable et économie des flux financiers.",
+      "infra": "Cryptographie post-quantique, banque cloud-native, ingénierie de plateforme et socle technique qui fait tourner les infrastructures.",
+      "policy": "DORA, EU AI Act, normes NIST, risque lié aux tiers : la pression prudentielle qui oriente les choix technologiques.",
+      "open-source": "L'open source dans la banque régulée : confiance dans la chaîne d'approvisionnement logicielle, Rust, MCP, les projets sur lesquels les banques s'appuient et ceux qu'elles publient.",
+      "leadership": "Préoccupations des DSI et directeurs techniques : décisions technologiques stratégiques, organisation, analyses originales.",
+      "culture": "Musique, créativité, éducation et dimension sociale de la technologie, en dehors de la pile bancaire."
+    }
+  },
   "ai": {
     "name": "IA",
     "description": "L'IA appliquée aux services financiers : déploiement de modèles, gouvernance, agents d'IA, outillage LLM et l'infrastructure d'IA qui tourne dans les environnements bancaires.",
@@ -259,6 +287,36 @@
   "banking": {
     "name": "Banque",
     "description": "Le secteur bancaire comme sujet éditorial : ce qui change, pourquoi, et ce que cela signifie pour la technologie, les paiements, le risque et le modèle opérationnel.",
+    "reviewed": false
+  },
+  "arts-culture": {
+    "name": "Arts et culture",
+    "description": "La musique, l'art, le cinéma, l'éducation et les questions humaines que pose la technologie, traités pour eux-mêmes et non comme un regard sur la technologie bancaire.",
+    "reviewed": false
+  },
+  "cbdc": {
+    "name": "MNBC",
+    "description": "Monnaies numériques de banque centrale de gros et de détail : choix de conception, état d'avancement des projets et débat de politique publique.",
+    "reviewed": false
+  },
+  "rtgs": {
+    "name": "RTGS",
+    "description": "Systèmes de règlement brut en temps réel : RTGS Renewal (Royaume-Uni), TARGET2/T2, Fedwire et les fenêtres opérationnelles auxquelles les banques se raccordent.",
+    "reviewed": false
+  },
+  "agentic-payments": {
+    "name": "Paiements agentiques",
+    "description": "Des agents d'IA qui initient des paiements : consentement, responsabilité, contrôles antifraude, audit et nouvelle expérience de paiement.",
+    "reviewed": false
+  },
+  "multi-rail": {
+    "name": "Multi-rails",
+    "description": "Acheminer chaque paiement selon son coût, son caractère définitif et la liquidité : la pile d'orchestration multi-rails.",
+    "reviewed": false
+  },
+  "static-site-generator": {
+    "name": "Générateur de sites statiques",
+    "description": "Modèles de génération de sites statiques pour la publication éditoriale : performance, sécurité et chaîne de production.",
     "reviewed": false
   }
 }

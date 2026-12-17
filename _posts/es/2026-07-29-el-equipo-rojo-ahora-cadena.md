@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **El régimen ya está especificado, no esbozado.** El Commission Delegated Regulation (EU) 2025/1190, publicado en el Diario Oficial el 18 de junio de 2025, completa el Article 26 de DORA con normas técnicas de regulación sobre alcance, metodología, resultados, uso de proveedores de pruebas internos y cooperación supervisora, incluido el reconocimiento mutuo entre Estados miembros.
 > - **TIBER-EU es el sustrato.** El régimen se construye sobre el marco europeo de red teaming ético basado en inteligencia de amenazas, de modo que las entidades con experiencia TIBER no parten de cero, pero la participación en TIBER era voluntaria y esto no lo es.
 > - **Tres años son el suelo, no el plan.** Las entidades designadas prueban al menos cada tres años sobre sus funciones críticas, y una autoridad competente puede elevar o rebajar esa frecuencia según el perfil de riesgo de la entidad.
-> - **Probar es solo la mitad del entregable.** Un TLPT produce evidencia supervisora. Los artefactos —justificación del alcance, inteligencia de amenazas, narrativa del ataque, remediación y nueva prueba— son la salida que importa, y hay que construirlos durante el ejercicio en lugar de ensamblarlos después.
+> - **Probar es solo la mitad del entregable.** Un TLPT produce evidencia supervisora. Los artefactos (justificación del alcance, inteligencia de amenazas, narrativa del ataque, remediación y nueva prueba) son la salida que importa, y hay que construirlos durante el ejercicio en lugar de ensamblarlos después.
 
 ## Qué cambia de verdad cuando una prueba se convierte en TLPT
 
@@ -191,7 +191,7 @@ Tres compromisos marcan la diferencia entre un ejercicio que produce evidencia y
 ## El manual operativo
 
 1. **Determine si espera ser designado y planifique como si lo fuera.** El plazo de contratación es lo bastante largo como para que esperar a la notificación formal sea la opción cara.
-2. **Ponga la contratación del proveedor de pruebas en un plan a tres años, no en un calendario de proyecto.** Cualifique un panel frente a las condiciones del Article 27 —acreditación o adhesión a código, informe de aseguramiento, cobertura de responsabilidad— mucho antes de necesitar una ventana.
+2. **Ponga la contratación del proveedor de pruebas en un plan a tres años, no en un calendario de proyecto.** Cualifique un panel frente a las condiciones del Article 27 (acreditación o adhesión a código, informe de aseguramiento, cobertura de responsabilidad) mucho antes de necesitar una ventana.
 3. **Contrate la inteligencia de amenazas externa como un acuerdo permanente.** Se exige en todos los ciclos, ejecute quien ejecute la prueba, así que no es un coste variable.
 4. **Arregle las cláusulas con terceros este trimestre.** Derecho a probar, obligaciones de participación, reparto del riesgo de incidente. Es lo que tiene el plazo más largo de todo esto y no es una tarea de ingeniería.
 5. **Eleve la fidelidad de la telemetría de detección antes del primer ejercicio.** El paquete de evidencia solo vale lo que se registró mientras el equipo rojo estaba operando.

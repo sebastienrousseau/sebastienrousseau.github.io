@@ -512,7 +512,7 @@
     {
       "name": "classify_address",
       "title": "Classify a postal address",
-      "description": "Classify a postal address as structured, hybrid, or unstructured.\n\nUse this to see where an address stands against the 14 November 2026 SWIFT\ncliff: ``structured`` (town + country + structured detail, no free-form\nlines), ``hybrid`` (town + country + 1-2 free-form ``adr_line`` lines, the\nminimum CBPR+ UG2026 bar), or ``unstructured`` (free-form only — rejected\nfrom the cliff date). To check acceptability under a policy use\n``validate_address``; to upgrade legacy lines use ``repair_address``.\n\nReturns ``{\"classification\": str, \"is_structured\": bool, \"is_hybrid\":\nbool, \"is_unstructured\": bool, \"has_structured_fields\": bool}`` or an\n``{\"error\": ...}`` payload.\n\nArgs:\n    address: The postal address as a dict of snake_case fields.\n",
+      "description": "Classify a postal address as structured, hybrid, or unstructured.\n\nUse this to see where an address stands against the 14 November 2026 SWIFT\ncliff: ``structured`` (town + country + structured detail, no free-form\nlines), ``hybrid`` (town + country + 1-2 free-form ``adr_line`` lines, the\nminimum CBPR+ UG2026 bar), or ``unstructured`` (free-form only, rejected\nfrom the cliff date). To check acceptability under a policy use\n``validate_address``; to upgrade legacy lines use ``repair_address``.\n\nReturns ``{\"classification\": str, \"is_structured\": bool, \"is_hybrid\":\nbool, \"is_unstructured\": bool, \"has_structured_fields\": bool}`` or an\n``{\"error\": ...}`` payload.\n\nArgs:\n    address: The postal address as a dict of snake_case fields.\n",
       "inputSchema": {
         "properties": {
           "address": {

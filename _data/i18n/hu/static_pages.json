@@ -1,18 +1,18 @@
 {
   "suite": {
-    "title": "Vállalati AI szoftvercsomag bankoknak és fizetési rendszereknek — Sebastien Rousseau",
+    "title": "Vállalati AI szoftvercsomag bankoknak és fizetési rendszereknek · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseau vállalati AI szoftvercsomagja bankoknak és fizetési rendszereknek.",
     "description": "Sebastien Rousseau vállalati AI szoftvercsomagja bankoknak és fizetési rendszereknek. Fedezze fel az ISO 20022 MCP Suite-ot: ellenőrzött eszközök AI-ügynökökhöz, saját infrastruktúrán.",
     "keywords": "AI banki szoftver, fizetési szoftvercsomag, ISO 20022 MCP, MCP szerver, banki AI-ügynökök"
   },
   "research": {
-    "title": "ISO 20022 kutatás, fehér könyvek és műszaki elemzések — Sebastien Rousseau",
+    "title": "ISO 20022 kutatás, fehér könyvek és műszaki elemzések · Sebastien Rousseau",
     "subtitle": "ISO 20022 kutatás, fehér könyvek és műszaki elemzések a banki AI-ról, a fizetési infrastruktúráról és a posztkvantum-kriptográfiáról, Sebastien Rousseau tollából.",
     "description": "ISO 20022 kutatás, fehér könyvek és műszaki elemzések a banki AI-ról, a fizetési infrastruktúráról és a posztkvantum-kriptográfiáról, Sebastien Rousseau tollából.",
     "keywords": "ISO 20022 kutatás, fehér könyvek, műszaki elemzés, banki AI kutatás, posztkvantum-kriptográfia"
   },
   "library": {
-    "title": "Fejlesztői könyvtár: banki témák, nyílt forráskód és lejátszási listák — Sebastien Rousseau",
+    "title": "Fejlesztői könyvtár: banki témák, nyílt forráskód és lejátszási listák · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseau fejlesztői könyvtára: válogatott banki témák, nyílt forráskódú projektek és videó lejátszási listák a banki AI-ról, az ISO 20022 fizetésekről és a posztkvantum biztonságról.",
     "description": "Sebastien Rousseau fejlesztői könyvtára: válogatott banki témák, nyílt forráskódú projektek és videó lejátszási listák a banki AI-ról, az ISO 20022 fizetésekről és a posztkvantum biztonságról.",
     "keywords": "fejlesztői könyvtár, banki témák, lejátszási listák, nyílt forráskód, ISO 20022"
@@ -31,7 +31,7 @@
     "keywords": "publikációk, cikkek, jelentések, kutatás, ISO 20022, MI, posztkvantum kriptográfia"
   },
   "projects": {
-    "title": "Projektek - Sebastien Rousseau",
+    "title": "Nyílt forráskód bankoknak: ISO 20022 és posztkvantum könyvtárak",
     "subtitle": "Nyílt forráskódú projektek Pythonban, Rustban és JavaScriptben a pénzügyek jövőjéért.",
     "description": "Sebastien Rousseau által karbantartott nyílt forráskódú programkönyvtárak portfóliója a fizetésekhez, a határon átnyúló elszámoláshoz és a kvantumbiztos kriptográfiához.",
     "keywords": "nyílt forráskódú projektek, Python, Rust, fizetések, ISO 20022, posztkvantum kriptográfia"
@@ -79,8 +79,8 @@
     "keywords": "Static Site Generator, SSG, Rust, teljesítmény, SEO"
   },
   "playlists": {
-    "title": "39 lejátszási lista összpontosításhoz és mély munkához — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house és nyugat-afrikai ritmusok — több mint 1700 szám 39 lejátszási listán, ingyen a Spotifyon és az Apple Musicon.",
+    "title": "39 lejátszási lista összpontosításhoz és mély munkához · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house és nyugat-afrikai ritmusok: több mint 1700 szám 39 lejátszási listán, ingyen a Spotifyon és az Apple Musicon.",
     "description": "39 kézzel épített zenei lejátszási lista összpontosításhoz és mély munkához: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi és afrobeat. Több mint 1700 szám, ingyen a Spotifyon és az Apple Musicon.",
     "keywords": "listák összpontosításhoz, zene mély munkához, munkához való lejátszási listák, tanuláshoz való listák, neo soul lista, nu jazz lista, jazz funk lista, boom bap lista, jazz rap lista, French touch lista, deep house lista, lo-fi beatek tanuláshoz, afrobeat lista, disco house lista, downtempo lista, trip-hop lista, Spotify listák, Apple Music listák, válogatott listák, zene programozáshoz"
   },

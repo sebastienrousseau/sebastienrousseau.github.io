@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakcyjny cyfrowy stół zarządu rozpływający się w siatkach kwantowych — wizualizacja strategicznego nadzoru wymaganego do migracji rdzeniowej infrastruktury bankowej do FIPS 203 i 204"
+banner_alt: "Abstrakcyjny cyfrowy stół zarządu rozpływający się w siatkach kwantowych: wizualizacja strategicznego nadzoru wymaganego do migracji rdzeniowej infrastruktury bankowej do FIPS 203 i 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -91,7 +91,7 @@ webmaster: "contact@sebastienrousseau.com"
 <p class="post-lead-heading"><strong>Kluczowe wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Wyrównanie G20 i twarde terminy.</strong> Międzynarodowe organy regulacyjne wyznaczyły późne lata 2020. jako twardy termin przejść kwantowo-odpornych, wymagając od instytucji wykazania mierzalnego postępu migracji.</li>
-  <li><strong>Cryptographic Bill of Materials (CBOM).</strong> Analogicznie do BOM oprogramowania, CBOM to żywy, zautomatyzowany inwentarz wszystkich aktywów kryptograficznych — niezbędny do zapewnienia widoczności w łańcuchu dostaw.</li>
+  <li><strong>Cryptographic Bill of Materials (CBOM).</strong> Analogicznie do BOM oprogramowania, CBOM to żywy, zautomatyzowany inwentarz wszystkich aktywów kryptograficznych: niezbędny do zapewnienia widoczności w łańcuchu dostaw.</li>
   <li><strong>Ekspozycja Harvest-Now-Decrypt-Later (HNDL).</strong> Przeciwnicy przechwytują i przechowują dziś szyfrowane dane wysokowartościowych płatności hurtowych; ograniczenie tego ryzyka wymaga natychmiastowego wdrożenia hybrydowych architektur PQC.</li>
   <li><strong>Nadzór fiducjarny przez kryptograficzną zwinność.</strong> Kryptograficzna zwinność to mierzalna metryka nadzoru. Zdolność do wymiany prymitywów kryptograficznych bez re-inżynierii systemów rdzeniowych (przy użyciu bibliotek takich jak KyberLib) to obecnie odpowiedzialność na poziomie zarządu w ramach SM&CR.</li>
 </ul>
@@ -161,11 +161,11 @@ graph TD
 
 ## Wnioski
 
-Majątek kryptograficzny banku Tier-1 to już nie sprawa CISO. To infrastruktura fiducjarna. NIST FIPS 203 i 204 ustalają algorytmy; art. 5 DORA wyznacza powierzchnię odpowiedzialności; SM&CR przypisuje ją wskazanemu z imienia członkowi kadry kierowniczej. Powyższa karta wyników — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — daje zarządowi cztery liczby potrzebne do nadzorowania tego majątku bez konieczności czytania kodu kryptograficznego.
+Majątek kryptograficzny banku Tier-1 to już nie sprawa CISO. To infrastruktura fiducjarna. NIST FIPS 203 i 204 ustalają algorytmy; art. 5 DORA wyznacza powierzchnię odpowiedzialności; SM&CR przypisuje ją wskazanemu z imienia członkowi kadry kierowniczej. Powyższa karta wyników (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) daje zarządowi cztery liczby potrzebne do nadzorowania tego majątku bez konieczności czytania kodu kryptograficznego.
 
 Liczbą, która ma największe znaczenie, jest HNDL Exposure. Każdy rekord zaszyfrowany starszym algorytmem leżący dziś w archiwum płatności hurtowych będzie czytelny w dniu, w którym dostarczony zostanie pierwszy cryptographically relevant quantum computer. Odliczanie jest ciche i asymetryczne: obrońcy mogą działać tylko na danych, które posiadają, przeciwnicy mogą działać na danych, które wyeksfiltrowali lata temu. 30-letni kontrakt obligacji korporacyjnej zaszyfrowany RSA-2048 w 2024 r. to kontrakt, który traci gwarancję poufności w dniu uruchomienia CRQC.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) i jego odpowiedniki przekuwają to z wieloletniego przepisywania platformy w zmianę konfiguracji. Zadaniem zarządu nie jest pisanie kodu. Zadaniem zarządu jest żądać, by Crypto-Agility Readiness Index — udział aplikacji rdzeniowych za abstrakcyjnym interfejsem kryptograficznym — przekroczył 85% w ciągu dwunastu miesięcy, i czytać kwartalną kartę wyników.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) i jego odpowiedniki przekuwają to z wieloletniego przepisywania platformy w zmianę konfiguracji. Zadaniem zarządu nie jest pisanie kodu. Zadaniem zarządu jest żądać, by Crypto-Agility Readiness Index, udział aplikacji rdzeniowych za abstrakcyjnym interfejsem kryptograficznym, przekroczył 85% w ciągu dwunastu miesięcy, i czytać kwartalną kartę wyników.
 
 <aside class="author-card" aria-label="O autorze"><img alt="Portret Sebastiena Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Starszy technolog bankowy piszący o stosowanej AI, migracji ISO 20022, kryptografii post-kwantowej dla usług finansowych i strukturalnej transformacji płatności hurtowych.</span><span class="author-credentials">Ponad 20 lat doświadczenia w HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Ostatnio sprawdzono <time datetime="2026-06-29">2026-06-29</time>.</p>

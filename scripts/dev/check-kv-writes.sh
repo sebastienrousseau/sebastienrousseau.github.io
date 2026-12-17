@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Cloudflare KV write audit — guards the 1,000 writes/day Free-tier budget.
+# Cloudflare KV write audit: guards the 1,000 writes/day Free-tier budget.
 #
 # Fails the build when a Worker module calls `.put()` on a KV-like binding
-# without an `// adr: <ADR-NN> — <reason>` opt-in comment on the line
+# without an `// adr: <ADR-NN> - <reason>` opt-in comment on the line
 # immediately above.
 #
 # Heuristics applied:

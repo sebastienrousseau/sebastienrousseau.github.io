@@ -13,10 +13,10 @@ keywords: "Azure Cognitive Services, speech-to-text, न्यूरल अक�
 
 > **कार्यकारी सारांश / मुख्य मुद्दे**
 >
-> - **Azure Batch Transcription API** हे 2.5 तासांपर्यंतच्या ऑडिओ फाइल्स (WAV/MP3/OGG/FLAC) स्वीकारते, त्या अ‍ॅसिंक्रोनसपणे प्रक्रिया करते आणि प्रत्येक वाक्यासाठी `nBest` उमेदवार, आत्मविश्वास-गुणांक, inverse-text-normalised (ITN) आउटपुट आणि पर्यायी स्पीकर डायरायझेशनसह एक `recognizedPhrases` JSON अ‍ॅरे परत करते — कोणत्याही स्ट्रीमिंग कनेक्शनची गरज नाही (Microsoft Azure, 2024).
+> - **Azure Batch Transcription API** हे 2.5 तासांपर्यंतच्या ऑडिओ फाइल्स (WAV/MP3/OGG/FLAC) स्वीकारते, त्या अ‍ॅसिंक्रोनसपणे प्रक्रिया करते आणि प्रत्येक वाक्यासाठी `nBest` उमेदवार, आत्मविश्वास-गुणांक, inverse-text-normalised (ITN) आउटपुट आणि पर्यायी स्पीकर डायरायझेशनसह एक `recognizedPhrases` JSON अ‍ॅरे परत करते: कोणत्याही स्ट्रीमिंग कनेक्शनची गरज नाही (Microsoft Azure, 2024).
 > - **Microsoft चे न्यूरल अकॉस्टिक मॉडेल्स** यांनी Switchboard संभाषण-आधारित बेंचमार्कवर पूर्वीच्या hidden Markov model (HMM) आधाररेषांच्या तुलनेत शब्द-त्रुटी-दर (word error rate) सुमारे 50% ने कमी केला, त्या डेटासेटवर ~5.1% WER गाठत व्यावसायिक मानवी ट्रान्सक्रायबर्सशी बरोबरी साधली (Xiong et al., Microsoft Research, 2016/2021 अद्यतन).
 > - **Azure Text Analytics** (आता Azure AI Language चा भाग) हे Python SDK वापरून एकाच `analyze_sentiment` किंवा `begin_analyze_actions` कॉलमध्ये key phrase निष्कर्षण, named entity recognition (NER), opinion mining सह भावना विश्लेषण, आणि भाषा-ओळख यांद्वारे ट्रान्सक्रिप्ट मजकुरावर प्रक्रिया करते.
-> - **CherryPy** वेब स्तर पुरवते: URL राउटिंग, multipart अपलोड हाताळणी, सत्र व्यवस्थापन, आणि Jinja2 टेम्पलेट रेंडरिंग — हे सर्व एका किमान Python प्रक्रियेत, जी ऑर्केस्ट्रेशनच्या अतिरिक्त भारशिवाय एकाच कमी किंमतीच्या VM वर चालू शकते.
+> - **CherryPy** वेब स्तर पुरवते: URL राउटिंग, multipart अपलोड हाताळणी, सत्र व्यवस्थापन, आणि Jinja2 टेम्पलेट रेंडरिंग, हे सर्व एका किमान Python प्रक्रियेत, जी ऑर्केस्ट्रेशनच्या अतिरिक्त भारशिवाय एकाच कमी किंमतीच्या VM वर चालू शकते.
 > - **Azure Translator NMT** हे स्रोत भाषा आपोआप ओळखते आणि ट्रान्सक्रिप्ट्सचे 135 लक्ष्य भाषांपैकी कोणत्याहीमध्ये भाषांतर करते, ज्यामुळे एकाच पाइपलाइन रनमध्ये मूळ आणि भाषांतरित अशा दोन्ही मजकुरांवर पुढील NLP विश्लेषण करता येते.
 
 [**Audio Analyser ⧉**][00] हे एक ओपन-सोर्स Python अ‍ॅप्लिकेशन आहे जे तीन Azure Cognitive Services ना एकाच वर्कफ्लोमध्ये जोडते: speech-to-text साठी Batch Transcription, NLP साठी Azure AI Language (Text Analytics), आणि बहुभाषिक आउटपुटसाठी Azure Translator. वेब इंटरफेस CherryPy द्वारे सर्व्ह केला जातो, आणि निकाल JSON, साध्या मजकुरात, किंवा स्थानिक SQLite डेटाबेसमध्ये जतन केले जाऊ शकतात.
@@ -27,11 +27,11 @@ keywords: "Azure Cognitive Services, speech-to-text, न्यूरल अक�
 
 पाइपलाइनमध्ये पाच स्वतंत्र टप्पे आहेत:
 
-1. **अपलोड** — वापरकर्ता CherryPy वेब इंटरफेसद्वारे एक ऑडिओ फाइल सादर करतो. CherryPy ती फाइल एका तात्पुरत्या डिरेक्टरीत साठवते आणि एक job ID परत करते.
-2. **ट्रान्सक्रिप्शन** — Audio Analyser ती फाइल Azure Batch Transcription REST API कडे सादर करते. batch transcription अ‍ॅसिंक्रोनस असल्याने, अ‍ॅप्लिकेशन ठराविक अंतराने job स्थिती एंडपॉइंटची तपासणी करते आणि पुढे जाण्यापूर्वी `Succeeded` स्थितीची वाट पाहते.
-3. **NLP** — कच्चा ट्रान्सक्रिप्ट मजकूर key phrase निष्कर्षण, NER, भावना विश्लेषण, आणि भाषा-ओळखीसाठी Azure AI Language कडे पाठवला जातो.
-4. **भाषांतर** (पर्यायी) — जर एखादी लक्ष्य भाषा निर्दिष्ट केली असेल, तर ट्रान्सक्रिप्ट Azure Translator कडे पाठवला जातो, आणि भाषांतरित मजकुरावर NLP विश्लेषण पुन्हा चालवले जाते.
-5. **आउटपुट** — निकाल निवडलेल्या आउटपुट स्वरूपात (JSON, TXT, किंवा SQLite) लिहिले जातात आणि CherryPy वेब UI मध्ये रेंडर केले जातात.
+1. **अपलोड**: वापरकर्ता CherryPy वेब इंटरफेसद्वारे एक ऑडिओ फाइल सादर करतो. CherryPy ती फाइल एका तात्पुरत्या डिरेक्टरीत साठवते आणि एक job ID परत करते.
+2. **ट्रान्सक्रिप्शन**: Audio Analyser ती फाइल Azure Batch Transcription REST API कडे सादर करते. batch transcription अ‍ॅसिंक्रोनस असल्याने, अ‍ॅप्लिकेशन ठराविक अंतराने job स्थिती एंडपॉइंटची तपासणी करते आणि पुढे जाण्यापूर्वी `Succeeded` स्थितीची वाट पाहते.
+3. **NLP**: कच्चा ट्रान्सक्रिप्ट मजकूर key phrase निष्कर्षण, NER, भावना विश्लेषण, आणि भाषा-ओळखीसाठी Azure AI Language कडे पाठवला जातो.
+4. **भाषांतर** (पर्यायी): जर एखादी लक्ष्य भाषा निर्दिष्ट केली असेल, तर ट्रान्सक्रिप्ट Azure Translator कडे पाठवला जातो, आणि भाषांतरित मजकुरावर NLP विश्लेषण पुन्हा चालवले जाते.
+5. **आउटपुट**: निकाल निवडलेल्या आउटपुट स्वरूपात (JSON, TXT, किंवा SQLite) लिहिले जातात आणि CherryPy वेब UI मध्ये रेंडर केले जातात.
 
 Python स्टँडर्ड लायब्ररी बाहेरील एकमेव रनटाइम अवलंबित्वे म्हणजे `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, आणि `cherrypy`. सर्व Azure क्रेडेन्शियल्स environment variables मधून वाचले जातात.
 
@@ -57,11 +57,11 @@ Azure Speech सेवेचे batch transcription API (`/speechtotext/v3.0/tra
 
 प्रतिसादातील `recognizedPhrases` अ‍ॅरेमध्ये प्रत्येक ओळखल्या गेलेल्या उच्चारासाठी एक ऑब्जेक्ट असतो. प्रत्येक नोंदीमध्ये हे समाविष्ट असते:
 
-- `nBest[0].confidence` — 0 आणि 1 दरम्यानचा float
-- `nBest[0].lexical` — बोलल्याप्रमाणे कच्चे शब्द
-- `nBest[0].itn` — inverse-text-normalised स्वरूप (आकडे, तारखा, चलन विस्तारित)
-- `nBest[0].display` — विरामचिन्हांसह, वाचनासाठी स्वरूपित
-- `speaker` — डायरायझेशन सक्षम असताना integer स्पीकर ID
+- `nBest[0].confidence`: 0 आणि 1 दरम्यानचा float
+- `nBest[0].lexical`: बोलल्याप्रमाणे कच्चे शब्द
+- `nBest[0].itn`: inverse-text-normalised स्वरूप (आकडे, तारखा, चलन विस्तारित)
+- `nBest[0].display`: विरामचिन्हांसह, वाचनासाठी स्वरूपित
+- `speaker`: डायरायझेशन सक्षम असताना integer स्पीकर ID
 
 **Custom Speech** फाइन-ट्यूनिंग हे डोमेन-विशिष्ट शब्दसंग्रहासाठी उपलब्ध आहे. एक pronunciation lexicon किंवा adaptation corpus (डोमेनचे प्रतिनिधित्व करणाऱ्या मजकूर वाक्यांचा संच) अपलोड केल्याने भाषा मॉडेल समायोजित होते आणि आर्थिक संज्ञा किंवा वैद्यकीय परिभाषा यांसारख्या विशेष सामग्रीवरील WER लक्षणीयरीत्या कमी करू शकते.
 
@@ -122,7 +122,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 भाषांतरानंतर, Audio Analyser पर्यायाने भाषांतरित मजकुरावर Text Analytics NLP पास पुन्हा चालवते, जेणेकरून key phrase आणि भावना आउटपुट स्रोत आणि लक्ष्य अशा दोन्ही भाषांमध्ये उपलब्ध होतात.
 
-आउटपुट स्वरूप निवड (JSON, TXT, SQLite) सुरुवातीलाच सेट केली जाते. SQLite आउटपुट प्रत्येक विश्लेषण सत्र एक पंक्ती (row) म्हणून साठवते, ज्यामध्ये job ID, टाइमस्टॅम्प, स्रोत भाषा, ट्रान्सक्रिप्ट, भाषांतरित ट्रान्सक्रिप्ट, भावना-गुणांक, आणि key phrases यांसाठी JSON blob अशा स्तंभांचा समावेश असतो — यामुळे सत्रांमध्ये SQL क्वेरीज करता येतात.
+आउटपुट स्वरूप निवड (JSON, TXT, SQLite) सुरुवातीलाच सेट केली जाते. SQLite आउटपुट प्रत्येक विश्लेषण सत्र एक पंक्ती (row) म्हणून साठवते, ज्यामध्ये job ID, टाइमस्टॅम्प, स्रोत भाषा, ट्रान्सक्रिप्ट, भाषांतरित ट्रान्सक्रिप्ट, भावना-गुणांक, आणि key phrases यांसाठी JSON blob अशा स्तंभांचा समावेश असतो: यामुळे सत्रांमध्ये SQL क्वेरीज करता येतात.
 
 ## वेब स्तर म्हणून CherryPy
 
@@ -166,9 +166,9 @@ batch transcription विनंतीत `diarizationEnabled: true` सेट �
 
 ## संदर्भ
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Azure-backed speech analytics tool"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Azure-backed speech analytics tool"

@@ -1,21 +1,21 @@
 {
-  "_comment": "Polish chrome patches — DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to every translated page after build_chrome_patches() runs. Mirrors the inline portion of CHROME_PATCHES in build_translations.py (not the auto-generated portion from strings.json).",
+  "_comment": "Polish chrome patches: DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to every translated page after build_chrome_patches() runs. Mirrors the inline portion of CHROME_PATCHES in build_translations.py (not the auto-generated portion from strings.json).",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Zapis do newslettera\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — notatki badawcze o płatnościach, AI i kryptografii postkwantowej. Bez spamu."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: notatki badawcze o płatnościach, AI i kryptografii postkwantowej. Bez spamu."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"ty@bank.pl\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Zapis do newslettera — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Zapis do newslettera · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Strona główna Sebastiena Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/pl/o-mnie/index.html\">O mnie</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/pl/badania/index.html\">Whitepapery i raporty</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/pl/studia-przypadkow/index.html\">Studia przypadków z praktyki</a></li>"
     ],
     [

@@ -15,7 +15,7 @@ without flooding sitemaps + hreflang with non-existent URLs.
 
 Reading the JSON glossary
 =========================
-Use ``load_strings(code)`` rather than opening JSON directly — that
+Use ``load_strings(code)`` rather than opening JSON directly: that
 function validates the shape against the English reference and
 raises ``LanguageError`` on missing keys, which is what the CI gate
 ``scripts/test_i18n_strings.py`` relies on.
@@ -49,6 +49,10 @@ class Language:
         rtl: True for right-to-left languages (Arabic, Hebrew).
         active: True if full translations ship; False if the lang
                 switcher lists it as "coming soon" only.
+        retired: True if the language was published and then withdrawn.
+                 Its sources stay in the repository, it is not built, and
+                 the Worker answers 410 Gone under its prefix (ADR-0015,
+                 amendment of 17 December 2026).
     """
 
     code: str
@@ -59,55 +63,50 @@ class Language:
     flag_emoji: str
     rtl: bool = False
     active: bool = False
+    retired: bool = False
 
 
 LANGUAGES: tuple[Language, ...] = (
-    # English is the source of truth — always active, always first.
+    # English is the source of truth: always active, always first.
     Language("en", "en-GB", "en_GB", "EN", "English", "🇬🇧", active=True),
     # Active translations. Each ships a complete site under /<code>/.
+    # The others were retired on 17 December 2026 (ADR-0015 amendment):
+    # their sources stay under _posts/<code>/ and _data/i18n/<code>/,
+    # nothing is built for them, and the Worker answers 410 Gone.
     Language("fr", "fr-FR", "fr_FR", "FR", "Français", "🇫🇷", active=True),
-    # Planned languages — listed in the lang switcher but no content
-    # yet. They are intentionally ``active=False`` so hreflang +
-    # sitemap don't reference URLs that don't exist. Flipping
-    # ``active=True`` requires the matching ``_data/i18n/<code>/``
-    # tree to exist; ``scripts/test_i18n_parity.py`` enforces that.
-    Language("ar", "ar-SA", "ar_SA", "AR", "العربية", "🇸🇦", rtl=True, active=True),
-    Language("bn", "bn-BD", "bn_BD", "BN", "বাংলা", "🇧🇩", active=True),
-    Language("cs", "cs-CZ", "cs_CZ", "CS", "Čeština", "🇨🇿", active=True),
+    Language("ar", "ar-SA", "ar_SA", "AR", "العربية", "🇸🇦", rtl=True, active=False, retired=True),
+    Language("bn", "bn-BD", "bn_BD", "BN", "বাংলা", "🇧🇩", active=False, retired=True),
+    Language("cs", "cs-CZ", "cs_CZ", "CS", "Čeština", "🇨🇿", active=False, retired=True),
     Language("de", "de-DE", "de_DE", "DE", "Deutsch", "🇩🇪", active=True),
     Language("es", "es-ES", "es_ES", "ES", "Español", "🇪🇸", active=True),
-    Language("fil", "fil-PH", "fil_PH", "FIL", "Filipino", "🇵🇭", active=True),
-    Language("ha", "ha-NG", "ha_NG", "HA", "Hausa", "🇳🇬", active=True),
-    Language("he", "he-IL", "he_IL", "HE", "עברית", "🇮🇱", rtl=True, active=True),
-    Language("hi", "hi-IN", "hi_IN", "HI", "हिन्दी", "🇮🇳", active=True),
-    Language("id", "id-ID", "id_ID", "ID", "Indonesia", "🇮🇩", active=True),
-    Language("it", "it-IT", "it_IT", "IT", "Italiano", "🇮🇹", active=True),
+    Language("fil", "fil-PH", "fil_PH", "FIL", "Filipino", "🇵🇭", active=False, retired=True),
+    Language("ha", "ha-NG", "ha_NG", "HA", "Hausa", "🇳🇬", active=False, retired=True),
+    Language("he", "he-IL", "he_IL", "HE", "עברית", "🇮🇱", rtl=True, active=False, retired=True),
+    Language("hi", "hi-IN", "hi_IN", "HI", "हिन्दी", "🇮🇳", active=False, retired=True),
+    Language("id", "id-ID", "id_ID", "ID", "Indonesia", "🇮🇩", active=False, retired=True),
+    Language("it", "it-IT", "it_IT", "IT", "Italiano", "🇮🇹", active=False, retired=True),
     Language("ja", "ja-JP", "ja_JP", "JA", "日本語", "🇯🇵", active=True),
-    Language("ko", "ko-KR", "ko_KR", "KO", "한국어", "🇰🇷", active=True),
-    Language("nl", "nl-NL", "nl_NL", "NL", "Nederlands", "🇳🇱", active=True),
-    Language("pl", "pl-PL", "pl_PL", "PL", "Polski", "🇵🇱", active=True),
-    Language("pt-br", "pt-BR", "pt_BR", "PT", "Português", "🇧🇷", active=True),
-    Language("ro", "ro-RO", "ro_RO", "RO", "Română", "🇷🇴", active=True),
-    Language("ru", "ru-RU", "ru_RU", "RU", "Русский", "🇷🇺", active=True),
-    Language("sv", "sv-SE", "sv_SE", "SV", "Svenska", "🇸🇪", active=True),
-    Language("th", "th-TH", "th_TH", "TH", "ไทย", "🇹🇭", active=True),
-    Language("tr", "tr-TR", "tr_TR", "TR", "Türkçe", "🇹🇷", active=True),
-    Language("uk", "uk-UA", "uk_UA", "UK", "Українська", "🇺🇦", active=True),
-    Language("vi", "vi-VN", "vi_VN", "VI", "Tiếng Việt", "🇻🇳", active=True),
-    Language("yo", "yo-NG", "yo_NG", "YO", "Yorùbá", "🇳🇬", active=True),
-    Language("zh-hans", "zh-Hans", "zh_CN", "ZH", "简体中文", "🇨🇳", active=True),
-    Language("zh-hant", "zh-Hant", "zh_TW", "ZH-TW", "繁體中文", "🇹🇼", active=True),
-    # Issue #360 locales (28 → 35) — each activated once its 92-article
-    # corpus + ``_data/i18n/<code>/`` glossary tree shipped (hu first in
-    # #367, the remaining six in the final backfill tranche).
-    # Persian is RTL (reuses the ``ar``/``he`` dir="rtl" path).
-    Language("fa", "fa-IR", "fa_IR", "FA", "فارسی", "🇮🇷", rtl=True, active=True),
-    Language("mr", "mr-IN", "mr_IN", "MR", "मराठी", "🇮🇳", active=True),
-    Language("ta", "ta-IN", "ta_IN", "TA", "தமிழ்", "🇮🇳", active=True),
-    Language("te", "te-IN", "te_IN", "TE", "తెలుగు", "🇮🇳", active=True),
-    Language("ms", "ms-MY", "ms_MY", "MS", "Bahasa Melayu", "🇲🇾", active=True),
-    Language("el", "el-GR", "el_GR", "EL", "Ελληνικά", "🇬🇷", active=True),
-    Language("hu", "hu-HU", "hu_HU", "HU", "Magyar", "🇭🇺", active=True),
+    Language("ko", "ko-KR", "ko_KR", "KO", "한국어", "🇰🇷", active=False, retired=True),
+    Language("nl", "nl-NL", "nl_NL", "NL", "Nederlands", "🇳🇱", active=False, retired=True),
+    Language("pl", "pl-PL", "pl_PL", "PL", "Polski", "🇵🇱", active=False, retired=True),
+    Language("pt-br", "pt-BR", "pt_BR", "PT", "Português", "🇧🇷", active=False, retired=True),
+    Language("ro", "ro-RO", "ro_RO", "RO", "Română", "🇷🇴", active=False, retired=True),
+    Language("ru", "ru-RU", "ru_RU", "RU", "Русский", "🇷🇺", active=False, retired=True),
+    Language("sv", "sv-SE", "sv_SE", "SV", "Svenska", "🇸🇪", active=False, retired=True),
+    Language("th", "th-TH", "th_TH", "TH", "ไทย", "🇹🇭", active=False, retired=True),
+    Language("tr", "tr-TR", "tr_TR", "TR", "Türkçe", "🇹🇷", active=False, retired=True),
+    Language("uk", "uk-UA", "uk_UA", "UK", "Українська", "🇺🇦", active=False, retired=True),
+    Language("vi", "vi-VN", "vi_VN", "VI", "Tiếng Việt", "🇻🇳", active=False, retired=True),
+    Language("yo", "yo-NG", "yo_NG", "YO", "Yorùbá", "🇳🇬", active=False, retired=True),
+    Language("zh-hans", "zh-Hans", "zh_CN", "ZH", "简体中文", "🇨🇳", active=False, retired=True),
+    Language("zh-hant", "zh-Hant", "zh_TW", "ZH-TW", "繁體中文", "🇹🇼", active=False, retired=True),
+    Language("fa", "fa-IR", "fa_IR", "FA", "فارسی", "🇮🇷", rtl=True, active=False, retired=True),
+    Language("mr", "mr-IN", "mr_IN", "MR", "मराठी", "🇮🇳", active=False, retired=True),
+    Language("ta", "ta-IN", "ta_IN", "TA", "தமிழ்", "🇮🇳", active=False, retired=True),
+    Language("te", "te-IN", "te_IN", "TE", "తెలుగు", "🇮🇳", active=False, retired=True),
+    Language("ms", "ms-MY", "ms_MY", "MS", "Bahasa Melayu", "🇲🇾", active=False, retired=True),
+    Language("el", "el-GR", "el_GR", "EL", "Ελληνικά", "🇬🇷", active=False, retired=True),
+    Language("hu", "hu-HU", "hu_HU", "HU", "Magyar", "🇭🇺", active=False, retired=True),
 )
 
 _BY_CODE: dict[str, Language] = {lang.code: lang for lang in LANGUAGES}
@@ -132,7 +131,14 @@ def active() -> tuple[Language, ...]:
 
 def planned() -> tuple[Language, ...]:
     """Languages listed in the switcher but without content yet."""
-    return tuple(lang for lang in LANGUAGES if not lang.active and lang.code != "en")
+    return tuple(
+        lang for lang in LANGUAGES if not lang.active and not lang.retired and lang.code != "en"
+    )
+
+
+def retired() -> tuple[Language, ...]:
+    """Languages withdrawn from the site: not built, 410 Gone at the edge."""
+    return tuple(lang for lang in LANGUAGES if lang.retired)
 
 
 # ---------------------------------------------------------------------------
@@ -187,7 +193,7 @@ def load_strings(code: str) -> dict[str, str]:
     ``_comment``) are documentation-only and stripped.
 
     The English file at ``_data/i18n/en/strings.json`` is the canonical
-    reference — every other language must carry the same key set.
+    reference: every other language must carry the same key set.
     Enforce via :mod:`scripts.test_i18n_strings`.
     """
     path = I18N_DIR / code / "strings.json"
@@ -275,7 +281,7 @@ def load_chrome_patches_inline(code: str) -> list[tuple[str, str]]:
     auto-generated portion (from strings.json via
     :func:`build_chrome_patches`) prepended to this inline portion. The
     auto-generated portion comes from key-value swaps in
-    ``strings.json``; this inline portion is the rest — page-specific
+    ``strings.json``; this inline portion is the rest: page-specific
     regex replacements that don't fit the simple key-value shape.
     """
     path = I18N_DIR / code / "chrome_patches.json"
@@ -392,7 +398,7 @@ def playlist_reference() -> dict:
 def load_projects(code: str) -> dict:
     """Load the /projects/ body copy for ``code``.
 
-    Positional arrays keyed by section — see
+    Positional arrays keyed by section: see
     ``build_translations/_projects.py`` for why the English reference is
     read from the built page rather than duplicated here.
     """
@@ -423,7 +429,7 @@ def load_listings(code: str) -> dict:
     """Load the listing-body copy for ``code``.
 
     Mirrors :func:`listings_reference`. ``en`` returns the reference so
-    callers can treat every language uniformly. A missing file raises —
+    callers can treat every language uniformly. A missing file raises:
     the generator falls back to English rather than shipping a
     half-translated listing, and the CI gate fails.
     """
@@ -441,8 +447,8 @@ def load_listings(code: str) -> dict:
 def load_playlists(code: str) -> dict:
     """Load the /playlists/ copy catalogue for ``code``.
 
-    Mirrors the structure of :func:`playlist_reference` — the English
-    source — with every prose string translated. Cards are keyed by
+    Mirrors the structure of :func:`playlist_reference`, the English
+    source, with every prose string translated. Cards are keyed by
     Spotify playlist id and lanes by lane key, so re-ordering the page
     never invalidates a translation. Playlist *names* are proper nouns
     and stay in the catalogue's source module, not here.
@@ -463,7 +469,7 @@ def load_playlists(code: str) -> dict:
 
 def fr_slug(en_slug: str) -> str:
     """Convenience: EN slug → FR slug. Returns input unchanged if no
-    translation is recorded — matches the legacy ``_fr_slugs.fr_slug``
+    translation is recorded: matches the legacy ``_fr_slugs.fr_slug``
     behaviour. Caches the slug map on first call."""
     return _fr_article_map().get(en_slug, en_slug)
 
@@ -476,7 +482,7 @@ def fr_slug(en_slug: str) -> str:
 # tuples derived from ``_data/i18n/<lang>/strings.json``, suitable for
 # pre-pending to the manual ``CHROME_PATCHES`` list in
 # ``scripts/build_translations.py``. Existing manual entries stay in
-# place — the auto-generated patches act as a *backup* source of truth.
+# place: the auto-generated patches act as a *backup* source of truth.
 # When the auto-gen entry fires first, the manual one becomes a harmless
 # no-op (regex won't match the already-translated string).
 #
@@ -529,7 +535,7 @@ _STRINGS_KEY_TO_PATCH: tuple[tuple[str, str], ...] = (
     ("author.fullProfile", "text-a"),
     ("author.alt.portrait", "attr:alt"),
     ("home.cta.startConversation", "text-a"),
-    # Phase 8 — "Read as…" audience path selector (homepage lens).
+    # Phase 8: "Read as…" audience path selector (homepage lens).
     ("home.readAs.heading", "text-span"),
     ("home.readAs.groupLabel", "attr:aria-label"),
     ("home.readAs.announce", "attr:data-announce"),
@@ -546,7 +552,7 @@ def _build_one_patch(kind: str, en_val: str, target_val: str) -> tuple[str, str]
     en_esc = _re.escape(en_val)
     if kind.startswith("attr:"):
         attr = kind.split(":", 1)[1]
-        # Quote-tolerant — the minifier strips quotes on some shells, so
+        # Quote-tolerant: the minifier strips quotes on some shells, so
         # accept both `aria-label="X"` and `aria-label=X`. Anchor with a
         # lookahead so the value isn't eaten past its boundary.
         regex = rf'{attr}="?{en_esc}"?(?=[\s>])'

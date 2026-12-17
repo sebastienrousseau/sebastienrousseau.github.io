@@ -1,5 +1,5 @@
-title: "KyberLib — ML-KEM de calidad productiva en Rust"
-banner_alt: "Intercambio de claves criptográficas resistente a la computación cuántica — simboliza la migración a FIPS 203 ML-KEM en la banca"
+title: "KyberLib: ML-KEM de calidad productiva en Rust"
+banner_alt: "Intercambio de claves criptográficas resistente a la computación cuántica: simboliza la migración a FIPS 203 ML-KEM en la banca"
 sector: "Código abierto · Banca · Estándares"
 role: "Autor y mantenedor"
 status: "En producción, mantenido activamente"
@@ -15,8 +15,8 @@ outcome_highlights:
     label: "Mensajero post-cuántico QGram (Quantum2pi)"
 
 pull_quote: >
-  "Evaluado por Qtonic Quantum Lab —registro independiente de criptografía
-  post-cuántica— y adoptado por QGram (Quantum2pi) para mensajería cifrada
+  "Evaluado por Qtonic Quantum Lab, registro independiente de criptografía
+  post-cuántica, y adoptado por QGram (Quantum2pi) para mensajería cifrada
   de extremo a extremo. Ambos hechos son verificables sin pasar por mí."
 
 problem: >
@@ -40,7 +40,7 @@ rigour:
   - metric: "Soporte de negociación híbrida"
     value: "TLS clásico más modo ML-KEM-768 X25519MLKEM768"
   - metric: "Compilación"
-    value: "no_std — embebible en HSM, enclaves seguros y objetivos embebidos"
+    value: "no_std: embebible en HSM, enclaves seguros y objetivos embebidos"
   - metric: "Cripto-agilidad"
     value: "Las fronteras de abstracción permiten intercambiar el algoritmo sin cambiar la API"
   - metric: "Licencia"
@@ -50,5 +50,5 @@ validation:
   - "Citada en el documento técnico EPAA Quantum-Safe Payments (septiembre de 2025)"
   - "Destacada en el artículo del 12-06-2026: KyberLib y la migración bancaria post-cuántica"
   - "Alineada con la vía de publicación NIST FIPS 203 / 204 / 205"
-  - "Evaluada por Qtonic Quantum Lab — registro independiente de evaluación de criptografía post-cuántica, ~182 librerías PQC evaluadas (top 44 %, sin pago de proveedor por inclusión)"
-  - "Adoptada por QGram (Quantum2pi) — un mensajero post-cuántico peer-to-peer cifrado de extremo a extremo que utiliza KyberLib para el cifrado de mensajes (verificable en f6s.com/software/qgram)"
+  - "Evaluada por Qtonic Quantum Lab: registro independiente de evaluación de criptografía post-cuántica, ~182 librerías PQC evaluadas (top 44 %, sin pago de proveedor por inclusión)"
+  - "Adoptada por QGram (Quantum2pi): un mensajero post-cuántico peer-to-peer cifrado de extremo a extremo que utiliza KyberLib para el cifrado de mensajes (verificable en f6s.com/software/qgram)"

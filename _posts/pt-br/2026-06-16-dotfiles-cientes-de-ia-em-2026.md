@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Estação de trabalho do desenvolvedor em luz baixa — simbolizando dotfiles cientes de IA, reprodutíveis e seguros para servidores MCP, assinatura SLSA, segredos age/SOPS e paridade multi-shell"
+banner_alt: "Estação de trabalho do desenvolvedor em luz baixa: simbolizando dotfiles cientes de IA, reprodutíveis e seguros para servidores MCP, assinatura SLSA, segredos age/SOPS e paridade multi-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Dotfiles cientes de IA são um padrão de estação de trabalho seguro e reprodutível para a era MCP — configuração declarativa via Chezmoi, segredos SOPS/age, proveniência SLSA Nível 3, paridade multi-shell e limites de sandbox para agentes de IA locais."
+description: "Dotfiles cientes de IA são um padrão de estação de trabalho seguro e reprodutível para a era MCP: configuração declarativa via Chezmoi, segredos SOPS/age, proveniência SLSA Nível 3, paridade multi-shell e limites de sandbox para agentes de IA locais."
 format-detection: "telephone=no"
 hreflang: "pt-br"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles cientes de IA para estação de trabalho segura"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles cientes de IA em 2026 tratam a estação de trabalho do desenvolvedor como infraestrutura da cadeia de suprimentos — configuração declarativa gerenciada por chezmoi com consciência MCP, releases assinados por SLSA, segredos age/SOPS, inicialização sub-segundo e paridade macOS/Linux/WSL."
+excerpt: "Dotfiles cientes de IA em 2026 tratam a estação de trabalho do desenvolvedor como infraestrutura da cadeia de suprimentos: configuração declarativa gerenciada por chezmoi com consciência MCP, releases assinados por SLSA, segredos age/SOPS, inicialização sub-segundo e paridade macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> A estação de trabalho do desenvolvedor deixou de ser apenas um endpoint; é participante ativa da cadeia de suprimentos de software e interface direta para o plano de controle de IA local. Assistentes de IA baseados em terminal e servidores <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> executam comandos shell locais, inspecionam repositórios e leem arquivos de configuração sensíveis diretamente. O <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles de Sebastien Rousseau</a> é um framework declarativo de código aberto que constrói estações de trabalho seguras e reprodutíveis em macOS, Linux e Windows Subsystem for Linux (WSL) — integrando <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> e proveniência de build SLSA Nível 3 para isolamento de segredos com memória segura e caminhos de execução limitados para modelos de IA locais.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> A estação de trabalho do desenvolvedor deixou de ser apenas um endpoint; é participante ativa da cadeia de suprimentos de software e interface direta para o plano de controle de IA local. Assistentes de IA baseados em terminal e servidores <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> executam comandos shell locais, inspecionam repositórios e leem arquivos de configuração sensíveis diretamente. O <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles de Sebastien Rousseau</a> é um framework declarativo de código aberto que constrói estações de trabalho seguras e reprodutíveis em macOS, Linux e Windows Subsystem for Linux (WSL): integrando <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> e proveniência de build SLSA Nível 3 para isolamento de segredos com memória segura e caminhos de execução limitados para modelos de IA locais.</p>
 <p class="post-lead-heading"><strong>Pontos-chave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Estações de trabalho são infraestrutura da cadeia de suprimentos.</strong> Configurações de ambiente do desenvolvedor exigem o mesmo rigor declarativo das implantações em servidores de produção, eliminando o desvio de configuração manual.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Conectando a configuração declarativa da estação de trabalho a cadeias de suprimentos de software seguras numa era de modelos de IA locais e ferramentas agênticas de desenvolvimento.
 
-A referência de código aberto deste artigo é [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — configuração declarativa da estação de trabalho"). O repositório é posicionado como: dotfiles declarativos para macOS, Linux e WSL, oferecendo paridade multi-shell, inicialização sub-segundo, releases assinados por SLSA e configuração ciente de IA/MCP.
+A referência de código aberto deste artigo é [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: configuração declarativa da estação de trabalho"). O repositório é posicionado como: dotfiles declarativos para macOS, Linux e WSL, oferecendo paridade multi-shell, inicialização sub-segundo, releases assinados por SLSA e configuração ciente de IA/MCP.
 
 ## Por que este projeto de código aberto importa em 2026
 
@@ -135,13 +135,13 @@ A segurança do ambiente de desenvolvimento mudou radicalmente com a ascensão d
 
 Se o ambiente local do desenvolvedor não tiver limites estritos, essas ferramentas autônomas de IA podem ler dados pessoais sensíveis sem querer, vazar credenciais de nuvem para APIs públicas de LLM ou executar pacotes maliciosos durante builds automatizados.
 
-Sob o Digital Operational Resilience Act (DORA) e o NIST Cybersecurity Framework (CSF) 2.0, as instituições financeiras são legalmente obrigadas a verificar a proveniência e a integridade de segurança de cada dispositivo que acessa a cadeia de suprimentos de software. "Laptops snowflake" — configurações manuais, não auditadas e em deriva — não cumprem mais os padrões bancários globais.
+Sob o Digital Operational Resilience Act (DORA) e o NIST Cybersecurity Framework (CSF) 2.0, as instituições financeiras são legalmente obrigadas a verificar a proveniência e a integridade de segurança de cada dispositivo que acessa a cadeia de suprimentos de software. "Laptops snowflake" (configurações manuais, não auditadas e em deriva) não cumprem mais os padrões bancários globais.
 
 O [Dotfiles de Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) resolve esse problema. É um framework declarativo de gestão de estação de trabalho, de código aberto, que estabelece estações de trabalho seguras e reprodutíveis. Ao impor uma base de configuração padronizada e auditável, o projeto entrega Retorno em Resiliência (RoR) elevado, reduzindo o onboarding do desenvolvedor de semanas para horas e protegendo cadeias de suprimentos financeiras sensíveis contra vulnerabilidades de endpoint.
 
 ## A lente de arquitetura da estação de trabalho ciente de IA em 2026
 
-O framework de dotfiles opera como um gerenciador de ambiente declarativo e seguro — todos os shells, ferramentas e segredos locais são gerenciados, auditados e isolados de forma sistemática:
+O framework de dotfiles opera como um gerenciador de ambiente declarativo e seguro: todos os shells, ferramentas e segredos locais são gerenciados, auditados e isolados de forma sistemática:
 
 | Camada | Decisão de design | Por que importa | Risco se mal conduzida |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Para manter segurança absoluta em todo o parque de desenvolvimento, Chief Infor
 
 ## Por que a configuração declarativa é o núcleo da segurança da estação de trabalho
 
-Abordagens tradicionais de setup da estação de trabalho do desenvolvedor são altamente manuais, resultando em "laptops snowflake" — ambientes em que as configurações entram em desvio com o tempo, à medida que desenvolvedores instalam ferramentas personalizadas, ajustam variáveis e modificam scripts locais. Esse desvio cria diversas vulnerabilidades críticas:
+Abordagens tradicionais de setup da estação de trabalho do desenvolvedor são altamente manuais, resultando em "laptops snowflake": ambientes em que as configurações entram em desvio com o tempo, à medida que desenvolvedores instalam ferramentas personalizadas, ajustam variáveis e modificam scripts locais. Esse desvio cria diversas vulnerabilidades críticas:
 
 1. **Configurações sombra não rastreadas.** Laptops em deriva muitas vezes executam pacotes de software desatualizados e vulneráveis ou scripts locais que driblam as ferramentas corporativas de segurança.
 2. **Vazamento de segredos.** Desenvolvedores frequentemente embutem chaves de API, tokens GitHub ou credenciais AWS diretamente em scripts em texto plano ou perfis de shell, tornando-os altamente vulneráveis a roubo.
@@ -250,7 +250,7 @@ MCP é um padrão aberto que permite que modelos de IA executem ferramentas loca
 
 **Quais shells o framework suporta?**
 
-Bash, Zsh, Fish, Nushell e PowerShell — com paridade entre macOS, Linux e WSL, de modo que o comportamento dos comandos permaneça idêntico em qualquer terminal que o desenvolvedor abra.
+Bash, Zsh, Fish, Nushell e PowerShell: com paridade entre macOS, Linux e WSL, de modo que o comportamento dos comandos permaneça idêntico em qualquer terminal que o desenvolvedor abra.
 
 ## Referências
 

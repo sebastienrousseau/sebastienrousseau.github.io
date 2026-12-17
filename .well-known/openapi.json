@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Sebastien Rousseau — Agent API",
+    "title": "Sebastien Rousseau · Agent API",
     "version": "1.2.0",
     "summary": "Static JSON access to Sebastien Rousseau's post + topic graph.",
     "description": "Read-only, no-auth, no-rate-limit static endpoints designed for AI crawlers, RAG indexers, and downstream agent toolchains. Backed by the same source-of-truth as the site's RSS / Atom / sitemap / JSON-LD. Attribution is requested when surfacing content in agent output.\n\nSee also: /llms.txt, /llms-full.txt, /sitemap.xml.",
@@ -25,7 +25,7 @@
     "/api/agents/index.json": {
       "get": {
         "operationId": "getIndex",
-        "summary": "Discovery document — entry point listing all endpoints.",
+        "summary": "Discovery document: entry point listing all endpoints.",
         "responses": {
           "200": {
             "description": "Discovery document.",

@@ -5,7 +5,7 @@
       "aria-label=\"Feliratkozás a hírlevélre\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
       "Banking On Quantum: kutatási jegyzetek a fizetésekről, az MI-ről és a posztkvantum kriptográfiáról. Nincs spam."
     ],
     [
@@ -13,7 +13,7 @@
       "placeholder=\"on@bank.hu\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
       "value=\"Hírlevél-feliratkozás - sebastienrousseau.com\""
     ],
     [
@@ -69,7 +69,7 @@
       "aria-label=\"Sebastien Rousseau kezdőlapja\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/hu/about/index.html\">Rólam</a></li>"
     ],
     [
@@ -361,7 +361,7 @@
       "<li><a href=\"/hu/research/index.html\">Whitepaperek és jelentések</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/hu/case-studies/index.html\">Valós esettanulmányok</a></li>"
     ],
     [

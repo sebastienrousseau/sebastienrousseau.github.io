@@ -7,7 +7,7 @@ redundant link-title stripping, theme-init inlining, and persisted-transform
 rewriting. Split from postbuild (Phase 4.1).
 
 Imports the i18n slug helpers from postbuild_lib, the CDN transform builder from
-postbuild_assets, and (type-only) the orchestration counters from postbuild —
+postbuild_assets, and (type-only) the orchestration counters from postbuild:
 all one-directional; postbuild imports the pass entry points back.
 """
 
@@ -119,7 +119,7 @@ LISTING_PAGES = {
     "papers/index.html": ("newsroom-card", "book"),
     "projects/index.html": ("newsroom-card",),
     # Playlists embed Spotify iframes per card, not internal links, so an
-    # ItemList over those is semantically wrong — Schema.org's ItemList is
+    # ItemList over those is semantically wrong: Schema.org's ItemList is
     # for an enumerated list of items addressable by URL on this site.
 }
 SITE = "https://sebastienrousseau.com"
@@ -142,7 +142,7 @@ def _strip_tags(s: str) -> str:
 def _card_title_url(body: str) -> tuple[str, str] | None:
     """Pick the canonical ``(title, url)`` pair from one card body.
     The card's H3-title link carries the visible text; the media link
-    (wrapping the thumbnail) carries the URL but no text — we want the
+    (wrapping the thumbnail) carries the URL but no text: we want the
     longest-text candidate."""
     best: tuple[int, str, str] | None = None
     for lm in _first_link_re.finditer(body):
@@ -206,7 +206,7 @@ def inject_itemlist(page: Path, html: str) -> str:
 
     Replaces rather than appends. Postbuild is re-run over built pages, and
     this inserted a fresh <script> before </body> every time with nothing
-    checking for one already there — /projects/ grew by a full 29-item
+    checking for one already there: /projects/ grew by a full 29-item
     graph per run, about 18.7 KB, and never reached a fixed point.
     """
     rel = page.relative_to(PUBLIC).as_posix()

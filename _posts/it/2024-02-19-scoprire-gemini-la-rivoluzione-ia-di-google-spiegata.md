@@ -16,10 +16,10 @@ keywords: "Gemini, Google, IA, multimodale, GPT-4, Claude, LLM"
 >
 > **Punti chiave**
 >
-> - **Multimodalità nativa** — non un add-on, ma la base dell'architettura.
-> - **Tre dimensioni** — Ultra (frontier), Pro (production-ready), Nano (on-device).
-> - **Integrazione Workspace** — disponibile in Gmail, Docs, Meet e nei prodotti enterprise di Google Cloud.
-> - **Roadmap competitivo** — pressione su OpenAI e Anthropic, accelerazione del ciclo di rilascio.
+> - **Multimodalità nativa**: non un add-on, ma la base dell'architettura.
+> - **Tre dimensioni**: Ultra (frontier), Pro (production-ready), Nano (on-device).
+> - **Integrazione Workspace**: disponibile in Gmail, Docs, Meet e nei prodotti enterprise di Google Cloud.
+> - **Roadmap competitivo**: pressione su OpenAI e Anthropic, accelerazione del ciclo di rilascio.
 
 ---
 
@@ -27,7 +27,7 @@ keywords: "Gemini, Google, IA, multimodale, GPT-4, Claude, LLM"
 
 ## La evolución di Gemini: di 1.0 a 1.5
 
-Gemini 1.5 è costruito su una nuova versión della arquitectura Mixture of Experts (MoE), reforzando il suo capacità per activar selectivamente le rutas più pertinentes di il suo rete neurale. Questo progresso aumenta significativamente la eficiencia e il prestazioni, permitiendo a Gemini 1.5 tratar fino a un millón di tokens. Questa funzionalità consente al modello tratar grandi conjuntos di dati —vídeos, audios e bases di código complejas— superando a Gemini 1.0.
+Gemini 1.5 è costruito su una nuova versión della arquitectura Mixture of Experts (MoE), reforzando il suo capacità per activar selectivamente le rutas più pertinentes di il suo rete neurale. Questo progresso aumenta significativamente la eficiencia e il prestazioni, permitiendo a Gemini 1.5 tratar fino a un millón di tokens. Questa funzionalità consente al modello tratar grandi conjuntos di dati (vídeos, audios e bases di código complejas) superando a Gemini 1.0.
 
 ### Avance in eficiencia e qualità
 

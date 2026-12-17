@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Stacja robocza programisty w przyciemnionym świetle — symbolizująca świadome AI, odtwarzalne i bezpieczne dotfiles dla serwerów MCP, podpisów SLSA, sekretów age/SOPS oraz parytetu wielu powłok"
+banner_alt: "Stacja robocza programisty w przyciemnionym świetle: symbolizująca świadome AI, odtwarzalne i bezpieczne dotfiles dla serwerów MCP, podpisów SLSA, sekretów age/SOPS oraz parytetu wielu powłok"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Dotfiles świadome AI to wzorzec bezpiecznej, odtwarzalnej stacji roboczej dla ery MCP — deklaratywna konfiguracja przez Chezmoi, sekrety SOPS/age, proweniencja SLSA Level 3, parytet wielu powłok i ograniczone granice sandboxa dla lokalnych agentów AI."
+description: "Dotfiles świadome AI to wzorzec bezpiecznej, odtwarzalnej stacji roboczej dla ery MCP: deklaratywna konfiguracja przez Chezmoi, sekrety SOPS/age, proweniencja SLSA Level 3, parytet wielu powłok i ograniczone granice sandboxa dla lokalnych agentów AI."
 format-detection: "telephone=no"
 hreflang: "pl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-re
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Spojrzenie na deklaratywne dotfiles dla bezpiecznych, odtwarzalnych stacji roboczych programisty w macOS, Linux i WSL — ze świadomością MCP, SLSA, age, SOPS i parytetem wielu powłok."
+item_description: "Spojrzenie na deklaratywne dotfiles dla bezpiecznych, odtwarzalnych stacji roboczych programisty w macOS, Linux i WSL: ze świadomością MCP, SLSA, age, SOPS i parytetem wielu powłok."
 item_guid: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_pub_date: "Tue, 16 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Spojrzenie na deklaratywne dotfiles dla bezpiecznych, odtwarzalnych stacji roboczych programisty w macOS, Linux i WSL — ze świadomością MCP, SLSA, age, SOPS i parytetem wielu powłok."
+twitter_description: "Spojrzenie na deklaratywne dotfiles dla bezpiecznych, odtwarzalnych stacji roboczych programisty w macOS, Linux i WSL: ze świadomością MCP, SLSA, age, SOPS i parytetem wielu powłok."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "Dotfiles świadome AI dla bezpiecznej stacji roboczej"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles świadome AI w 2026 traktują stację roboczą programisty jako infrastrukturę łańcucha dostaw — deklaratywna konfiguracja zarządzana przez chezmoi ze świadomością MCP, wydania podpisane SLSA, sekrety age/SOPS, uruchamianie w czasie poniżej sekundy oraz parytet macOS/Linux/WSL."
+excerpt: "Dotfiles świadome AI w 2026 traktują stację roboczą programisty jako infrastrukturę łańcucha dostaw: deklaratywna konfiguracja zarządzana przez chezmoi ze świadomością MCP, wydania podpisane SLSA, sekrety age/SOPS, uruchamianie w czasie poniżej sekundy oraz parytet macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,12 +106,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>W skrócie.</strong> Stacja robocza programisty nie jest już zwykłym endpointem; jest aktywnym uczestnikiem łańcucha dostaw oprogramowania i bezpośrednim interfejsem lokalnej płaszczyzny sterowania AI. Asystenci AI w terminalu i serwery <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> wykonują lokalne polecenia powłoki, przeglądają repozytoria i bezpośrednio odczytują wrażliwe pliki konfiguracyjne. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastiena Rousseau</a> to deklaratywny framework open source budujący bezpieczne, odtwarzalne stacje robocze w macOS, Linux i Windows Subsystem for Linux (WSL) — integrujący <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> oraz proweniencję wydań SLSA Level 3 dla izolacji sekretów bezpiecznej pamięciowo i ograniczonych ścieżek wykonania lokalnych modeli AI.</p>
+<p class="post-lead-tldr"><strong>W skrócie.</strong> Stacja robocza programisty nie jest już zwykłym endpointem; jest aktywnym uczestnikiem łańcucha dostaw oprogramowania i bezpośrednim interfejsem lokalnej płaszczyzny sterowania AI. Asystenci AI w terminalu i serwery <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> wykonują lokalne polecenia powłoki, przeglądają repozytoria i bezpośrednio odczytują wrażliwe pliki konfiguracyjne. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastiena Rousseau</a> to deklaratywny framework open source budujący bezpieczne, odtwarzalne stacje robocze w macOS, Linux i Windows Subsystem for Linux (WSL): integrujący <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> oraz proweniencję wydań SLSA Level 3 dla izolacji sekretów bezpiecznej pamięciowo i ograniczonych ścieżek wykonania lokalnych modeli AI.</p>
 <p class="post-lead-heading"><strong>Wnioski kluczowe</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Stacje robocze to infrastruktura łańcucha dostaw.</strong> Konfiguracje środowisk programisty muszą być traktowane z tą samą deklaratywną rygoryzmem co wdrożenia serwerów produkcyjnych, eliminując ręczny dryf konfiguracji.</li>
   <li><strong>Wyzwanie płaszczyzny sterowania AI.</strong> Modele AI w terminalu oraz narzędzia MCP mogą uzyskać dostęp do lokalnych katalogów. Dotfiles muszą wymuszać ograniczone granice sandboxa, ścisłe listy uprawnień narzędzi i niemodyfikowalne lokalne logi, aby zapobiec wyciekowi danych.</li>
-  <li><strong>Absolutny parytet międzyplatformowy.</strong> Identyczna, poniżejsekundowa wydajność powłoki i profile bezpieczeństwa w macOS, Linux (Zsh, Fish, Nushell) i WSL — skracają onboarding programisty z tygodni do minut.</li>
+  <li><strong>Absolutny parytet międzyplatformowy.</strong> Identyczna, poniżejsekundowa wydajność powłoki i profile bezpieczeństwa w macOS, Linux (Zsh, Fish, Nushell) i WSL: skracają onboarding programisty z tygodni do minut.</li>
   <li><strong>Kryptograficznie bezpieczna izolacja sekretów.</strong> Szyfrowanie plików przez SOPS i age uniemożliwia wprowadzanie zakodowanych na sztywno poświadczeń (tokenów GitHub, kluczy dostępu chmury) do Git lub odczyt ich przez lokalne LLM-y.</li>
   <li><strong>Wartość fiducjarna na poziomie zarządu.</strong> Przekłada zgodność konfiguracji stacji roboczej na klarowne priorytety zarządu, wspierając DORA art. 5, standardy endpointów NIST CSF 2.0 oraz redukcję ryzyka operacyjnego Basel III.</li>
 </ul>
@@ -121,11 +121,11 @@ site_software: "Static Site Generator, Rust"
 
 Łączenie deklaratywnej konfiguracji stacji roboczej z bezpiecznymi łańcuchami dostaw oprogramowania w epoce lokalnych modeli AI i agentowych narzędzi programisty.
 
-Punktem odniesienia w open source dla tego artykułu jest [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — deklaratywna konfiguracja stacji roboczej"). Repozytorium pozycjonowane jest jako: deklaratywne dotfiles dla macOS, Linux i WSL, oferujące parytet wielu powłok, uruchamianie w czasie poniżej sekundy, wydania podpisane SLSA oraz konfigurację świadomą AI/MCP.
+Punktem odniesienia w open source dla tego artykułu jest [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: deklaratywna konfiguracja stacji roboczej"). Repozytorium pozycjonowane jest jako: deklaratywne dotfiles dla macOS, Linux i WSL, oferujące parytet wielu powłok, uruchamianie w czasie poniżej sekundy, wydania podpisane SLSA oraz konfigurację świadomą AI/MCP.
 
 ## Dlaczego ten projekt open source ma znaczenie w 2026
 
-W czerwcu 2026 roku stacja robocza programisty jest najsłabszym ogniwem łańcucha dostaw oprogramowania i wysoko cenionym celem zaawansowanych syndykatów cybernetycznych — zarówno państwowych, jak i kryminalnych.
+W czerwcu 2026 roku stacja robocza programisty jest najsłabszym ogniwem łańcucha dostaw oprogramowania i wysoko cenionym celem zaawansowanych syndykatów cybernetycznych: zarówno państwowych, jak i kryminalnych.
 
 Bezpieczeństwo środowiska programistycznego zmieniło się radykalnie wraz z pojawieniem się asystentów AI do kodu w terminalu (takich jak Claude Code) i adopcją Model Context Protocol (MCP). Lokalne terminale programistów hostują dziś aktywnych, autonomicznych agentów AI zdolnych do:
 
@@ -135,13 +135,13 @@ Bezpieczeństwo środowiska programistycznego zmieniło się radykalnie wraz z p
 
 Jeśli środowisko lokalne programisty nie ma ścisłych granic, autonomiczne narzędzia AI mogą mimowolnie odczytać wrażliwe dane osobowe, ujawnić poświadczenia chmury publicznym API LLM-ów lub uruchomić złośliwe pakiety podczas zautomatyzowanych buildów.
 
-Na mocy Digital Operational Resilience Act (DORA) oraz NIST Cybersecurity Framework (CSF) 2.0 instytucje finansowe są prawnie zobowiązane do weryfikacji proweniencji i integralności bezpieczeństwa każdego urządzenia uzyskującego dostęp do łańcucha dostaw oprogramowania. „Laptopy-płatki śniegu” — konfigurowane ręcznie, niezauditowane, dryfujące — nie są już zgodne z globalnymi standardami bankowymi.
+Na mocy Digital Operational Resilience Act (DORA) oraz NIST Cybersecurity Framework (CSF) 2.0 instytucje finansowe są prawnie zobowiązane do weryfikacji proweniencji i integralności bezpieczeństwa każdego urządzenia uzyskującego dostęp do łańcucha dostaw oprogramowania. „Laptopy-płatki śniegu” (konfigurowane ręcznie, niezauditowane, dryfujące) nie są już zgodne z globalnymi standardami bankowymi.
 
 [Dotfiles Sebastiena Rousseau](https://github.com/sebastienrousseau/dotfiles) rozwiązują ten problem. To open source'owy, deklaratywny framework zarządzania stacją roboczą, który ustanawia bezpieczne, odtwarzalne stacje robocze programisty. Wymuszając ustandaryzowany, audytowalny bazowy stan konfiguracji, projekt zapewnia wysoki Return on Resilience (RoR), skracając czas onboardingu programisty z tygodni do godzin i chroniąc wrażliwe finansowe łańcuchy dostaw przed podatnościami endpointów.
 
 ## Soczewka architektoniczna stacji roboczej świadomej AI w 2026
 
-Framework dotfiles działa jako bezpieczny, deklaratywny menedżer środowiska — wszystkie lokalne powłoki, narzędzia i sekrety są systematycznie zarządzane, audytowane i izolowane:
+Framework dotfiles działa jako bezpieczny, deklaratywny menedżer środowiska: wszystkie lokalne powłoki, narzędzia i sekrety są systematycznie zarządzane, audytowane i izolowane:
 
 | Warstwa | Decyzja projektowa | Dlaczego ma znaczenie | Ryzyko przy złym wdrożeniu |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Aby utrzymać absolutne bezpieczeństwo w całym majątku programistycznym, Chie
 
 ## Dlaczego konfiguracja deklaratywna jest rdzeniem bezpieczeństwa stacji roboczej
 
-Tradycyjne podejścia do konfiguracji stacji roboczej programisty są wysoce ręczne, co skutkuje „laptopami-płatkami śniegu” — środowiskami, w których konfiguracje dryfują w czasie, gdy programiści instalują własne narzędzia, dostosowują zmienne i modyfikują lokalne skrypty. Ten dryf tworzy kilka krytycznych podatności:
+Tradycyjne podejścia do konfiguracji stacji roboczej programisty są wysoce ręczne, co skutkuje „laptopami-płatkami śniegu”: środowiskami, w których konfiguracje dryfują w czasie, gdy programiści instalują własne narzędzia, dostosowują zmienne i modyfikują lokalne skrypty. Ten dryf tworzy kilka krytycznych podatności:
 
 1. **Nieśledzone konfiguracje cieni.** Dryfujące laptopy często uruchamiają przestarzałe, podatne pakiety oprogramowania lub lokalne skrypty omijające korporacyjne narzędzia bezpieczeństwa.
 2. **Wyciek sekretów.** Programiści często kodują na sztywno klucze API, tokeny GitHub lub poświadczenia AWS bezpośrednio w skryptach w postaci jawnej lub profilach powłoki, czyniąc je wysoce podatnymi na kradzież.
@@ -250,7 +250,7 @@ MCP to otwarty standard, który pozwala modelom AI bezpiecznie wykonywać lokaln
 
 **Które powłoki wspiera framework?**
 
-Bash, Zsh, Fish, Nushell i PowerShell — z parytetem w macOS, Linux i WSL, dzięki czemu zachowanie poleceń pozostaje identyczne niezależnie od tego, który terminal otworzy programista.
+Bash, Zsh, Fish, Nushell i PowerShell: z parytetem w macOS, Linux i WSL, dzięki czemu zachowanie poleceń pozostaje identyczne niezależnie od tego, który terminal otworzy programista.
 
 ## Źródła
 

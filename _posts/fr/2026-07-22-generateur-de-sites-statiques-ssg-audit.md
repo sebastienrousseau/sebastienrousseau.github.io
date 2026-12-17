@@ -262,12 +262,12 @@ Renseigner le `DepGraph` et relier l'option `--incremental`. Les constructions i
 
 ## Références
 
-- [Cloudflare, *lol-html : réécrivain HTML en flux à faible latence de sortie*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — réécrivain HTML en flux") ⧉. [Le réécrivain HTML en flux, sans copie, proposé pour remplacer la manipulation de chaînes fragile en phase 0.1.0.]
-- [W3C, *Règles pour l'accessibilité des contenus web (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — Recommandation WCAG 2.2") ⧉. [Les critères de succès de niveau AA imposés par la barrière d'accessibilité à la compilation.]
-- [Union européenne, *Règlement (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Règlement sur la résilience opérationnelle numérique") ⧉. [Les articles de gestion du risque TIC et de résilience auxquels la posture de sécurité correspond.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — spécification v1.0") ⧉. [Le cadre de provenance de construction visé pour une attestation de niveau 3 vérifiable à la 1.0.]
-- [Armin Ronacher, *Moteur de gabarits MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja — moteur Jinja2 minimal pour Rust") ⧉. [Le moteur à faibles dépendances qui a remplacé Tera et allégé l'arbre transitif.]
-- [CycloneDX, *Spécification de la nomenclature logicielle (SBOM) v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — spécification SBOM v1.5") ⧉. [Le format de SBOM émis à chaque construction pour l'audit de la chaîne d'approvisionnement.]
-- [Union européenne, *Directive (UE) 2019/882 (loi européenne sur l'accessibilité)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Loi européenne sur l'accessibilité") ⧉. [L'obligation d'accessibilité que la barrière WCAG à la compilation est conçue pour satisfaire.]
+- [Cloudflare, *lol-html : réécrivain HTML en flux à faible latence de sortie*](https://github.com/cloudflare/lol-html "Cloudflare lol-html : réécrivain HTML en flux") ⧉. [Le réécrivain HTML en flux, sans copie, proposé pour remplacer la manipulation de chaînes fragile en phase 0.1.0.]
+- [W3C, *Règles pour l'accessibilité des contenus web (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C : Recommandation WCAG 2.2") ⧉. [Les critères de succès de niveau AA imposés par la barrière d'accessibilité à la compilation.]
+- [Union européenne, *Règlement (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex : Règlement sur la résilience opérationnelle numérique") ⧉. [Les articles de gestion du risque TIC et de résilience auxquels la posture de sécurité correspond.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA : spécification v1.0") ⧉. [Le cadre de provenance de construction visé pour une attestation de niveau 3 vérifiable à la 1.0.]
+- [Armin Ronacher, *Moteur de gabarits MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja : moteur Jinja2 minimal pour Rust") ⧉. [Le moteur à faibles dépendances qui a remplacé Tera et allégé l'arbre transitif.]
+- [CycloneDX, *Spécification de la nomenclature logicielle (SBOM) v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX : spécification SBOM v1.5") ⧉. [Le format de SBOM émis à chaque construction pour l'audit de la chaîne d'approvisionnement.]
+- [Union européenne, *Directive (UE) 2019/882 (loi européenne sur l'accessibilité)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex : Loi européenne sur l'accessibilité") ⧉. [L'obligation d'accessibilité que la barrière WCAG à la compilation est conçue pour satisfaire.]
 
 *Dernière relecture en juillet 2026. Analyse d'origine fondée sur l'inspection du code de `static-site-generator` en v0.0.41 ; les sources sont citées, non reproduites. Les numéros de version et l'état des fonctionnalités évoluent rapidement : vérifiez dans le dépôt avant toute republication. Sous licence CC-BY-4.0.*

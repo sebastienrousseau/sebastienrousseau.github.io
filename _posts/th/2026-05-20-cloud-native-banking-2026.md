@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financ
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "พิมพ์เขียว cloud native banking 2026 — Kubernetes, การกำกับดูแล DORA, การรวม VM/container, sovereign cloud, ความยืดหยุ่นเชิงปฏิบัติการ และความสามารถพกพาข้อมูล"
+item_description: "พิมพ์เขียว cloud native banking 2026: Kubernetes, การกำกับดูแล DORA, การรวม VM/container, sovereign cloud, ความยืดหยุ่นเชิงปฏิบัติการ และความสามารถพกพาข้อมูล"
 item_guid: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_pub_date: "Wed, 20 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "พิมพ์เขียว cloud native banking 2026 — Kubernetes, การกำกับดูแล DORA, การรวม VM/container, sovereign cloud, ความยืดหยุ่นเชิงปฏิบัติการ และความสามารถพกพาข้อมูล"
+twitter_description: "พิมพ์เขียว cloud native banking 2026: Kubernetes, การกำกับดูแล DORA, การรวม VM/container, sovereign cloud, ความยืดหยุ่นเชิงปฏิบัติการ และความสามารถพกพาข้อมูล"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -180,7 +180,7 @@ FMI (Financial Market Infrastructures) ต้องการหลักฐา�
 
 ### ฟินเทคและ PSP
 
-ฟินเทคและ PSP (Payment Service Providers — ผู้ให้บริการชำระเงิน) สามารถเคลื่อนไหวได้อย่างรวดเร็ว แต่ต้องหลีกเลี่ยงการเติบโตเกินกรอบการควบคุมของตนเอง เมื่อพวกเขามีความสำคัญในเชิงระบบ ความคาดหวังเรื่องความยืดหยุ่น ความเสี่ยงบุคคลที่สาม การรายงานเหตุการณ์ และอธิปไตยข้อมูลในระดับเดียวกันก็จะตามมา
+ฟินเทคและ PSP (Payment Service Providers: ผู้ให้บริการชำระเงิน) สามารถเคลื่อนไหวได้อย่างรวดเร็ว แต่ต้องหลีกเลี่ยงการเติบโตเกินกรอบการควบคุมของตนเอง เมื่อพวกเขามีความสำคัญในเชิงระบบ ความคาดหวังเรื่องความยืดหยุ่น ความเสี่ยงบุคคลที่สาม การรายงานเหตุการณ์ และอธิปไตยข้อมูลในระดับเดียวกันก็จะตามมา
 
 ## บทสรุป
 

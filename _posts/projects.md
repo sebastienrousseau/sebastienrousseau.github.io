@@ -42,7 +42,7 @@ short_name: "sebastienrousseau"
 subtitle: "Payments, post-quantum security, and applied AI. Open source, audited, and built to run on your own infrastructure."
 tags: "Artificial Intelligence, Voice Assistant, Audio Analysis, Quantum Computing, Quantum Cryptography, CRYSTALS-Kyber, ISO 20022, Payment Automation, Bank Statement Parsing, Finance, Rust, Static Site Generator, Web Development, Password Generation, Cryptography, Rust Library, Logging, Serialization, YAML, Mersenne Twister"
 theme-color: "0, 67, 165"
-title: "Innovative and Creative Solutions Built with Open Source"
+title: "Open Source for Banks: ISO 20022 & Post-Quantum Libraries"
 url: "https://sebastienrousseau.com/projects"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
@@ -55,7 +55,7 @@ item_description: "Open-source tools for payments, post-quantum security, and ap
 item_guid: "https://sebastienrousseau.com/projects/rss.xml"
 item_link: "https://sebastienrousseau.com/projects/rss.xml"
 item_pub_date: "Mon, 01 Apr 2024 06:06:06 +0000"
-item_title: "Innovative and Creative Solutions Built with Open Source"
+item_title: "Open Source for Banks: ISO 20022 & Post-Quantum Libraries"
 last_build_date: "Mon, 01 Apr 2024 06:06:06 +0000"
 managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 pub_date: "Mon, 01 Apr 2024 06:06:06 +0000"
@@ -84,7 +84,7 @@ twitter_description: "Open-source tools for payments, post-quantum security, and
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
-twitter_title: "Innovative and Creative Solutions Built with Open Source"
+twitter_title: "Open Source for Banks: ISO 20022 & Post-Quantum Libraries"
 twitter_url: "https://sebastienrousseau.com"
 
 # Humans.txt - The Humans.txt front matter (YAML).
@@ -99,17 +99,19 @@ site_software: "Static Site Generator, Rust"
 
 ---
 
+<div class="store">
+
 <section class="proof-rail projects-proof" aria-label="Open source by the numbers">
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="downloads_total">54.7M</span>
+  <span class="kpi-cell-value" data-kpi="downloads_total">56.6M</span>
   <span class="kpi-cell-label">Open-source downloads</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="github_stars">760</span>
+  <span class="kpi-cell-value" data-kpi="github_stars">777</span>
   <span class="kpi-cell-label">GitHub stars</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="articles_signed">129</span>
+  <span class="kpi-cell-value" data-kpi="articles_signed">139</span>
   <span class="kpi-cell-label">Sigstore-signed articles</span>
 </div>
 <div class="kpi-cell">
@@ -118,7 +120,10 @@ site_software: "Static Site Generator, Rust"
 </div>
 </section>
 
-<section class="setup-three" aria-labelledby="setup-three-heading"><header class="setup-three-head"><p class="setup-three-kicker">BUILT FOR FINANCIAL SERVICES</p><h2 id="setup-three-heading" class="setup-three-headline">Three areas of work. <span class="setup-three-headline-soft">Payments, security, and tooling.</span></h2></header><div class="areas-grid"><article class="area-card">
+<section class="setup-three store-shelf" aria-labelledby="setup-three-heading"><header class="setup-three-head store-head"><p class="setup-three-kicker">BUILT FOR FINANCIAL SERVICES</p><h2 id="setup-three-heading" class="setup-three-headline">Three areas of work. <span class="setup-three-headline-soft">Payments, security, and tooling.</span></h2></header>
+<div class="areas-grid store-track store-track-feature" role="region" tabindex="0" aria-labelledby="setup-three-heading">
+
+<article class="area-card">
 <figure class="area-card-media">
 <img alt="Aerial view of city interchanges at night, representing cross-border payment rails." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-1920.webp" loading="eager" fetchpriority="high" decoding="async" width="1600" height="1000" />
 </figure>
@@ -129,6 +134,7 @@ site_software: "Static Site Generator, Rust"
 <p class="area-card-cta"><a href="/projects-payments/index.html">Read the payments story <span aria-hidden="true">›</span></a></p>
 </div>
 </article>
+
 <article class="area-card">
 <figure class="area-card-media">
 <img alt="Abstract blue light field, representing post-quantum cryptography for financial systems." src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA-1920.webp" loading="lazy" decoding="async" width="1600" height="1000" />
@@ -140,6 +146,7 @@ site_software: "Static Site Generator, Rust"
 <p class="area-card-cta"><a href="/projects-post-quantum/index.html">Read the security story <span aria-hidden="true">›</span></a></p>
 </div>
 </article>
+
 <article class="area-card">
 <figure class="area-card-media">
 <img alt="Clean architectural lines in soft light, representing dependable developer foundations." src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash-1920.webp" loading="lazy" decoding="async" width="1600" height="1000" />
@@ -150,13 +157,16 @@ site_software: "Static Site Generator, Rust"
 <p class="area-card-text">The same Rust libraries that build and secure this site. They include <strong>noyalib</strong> for YAML and the <strong>Static Site Generator</strong> itself, published with CycloneDX SBOMs and Sigstore signatures. Your engineers build on them instead of maintaining the equivalents in-house.</p>
 <p class="area-card-cta"><a href="/projects-developer-platform/index.html">Read the platform story <span aria-hidden="true">›</span></a></p>
 </div>
-</article></div></section>
+</article>
+
+</div>
+</section>
 
 <section class="newsroom" id="catalog">
 
-<header class="cat-section-head" id="cat-payments"><p class="cat-kicker">AUTOMATED FINANCIAL INFRASTRUCTURE</p><h2 class="cat-headline">Financial data, untangled.</h2><p class="cat-lede">Payment files and bank statements, without the friction. These tools generate the full ISO 20022 message lifecycle and parse messy real-world statements with deterministic precision. Bring your CSVs, PDFs, or databases. The data just flows.</p></header>
+<section class="store-shelf" aria-labelledby="cat-payments-heading"><header class="cat-section-head store-head" id="cat-payments"><p class="cat-kicker">AUTOMATED FINANCIAL INFRASTRUCTURE</p><h2 id="cat-payments-heading" class="cat-headline">Financial data, untangled.</h2><p class="cat-lede">Payment files and bank statements, without the friction. These tools generate the full ISO 20022 message lifecycle and parse messy real-world statements with deterministic precision. Bring your CSVs, PDFs, or databases. The data just flows.</p></header>
 
-<div class="newsroom-grid cat-grid">
+<div class="newsroom-grid cat-grid store-track" role="region" tabindex="0" aria-labelledby="cat-payments-heading">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media logo" href="https://pain001.com" title="pain001">
@@ -236,10 +246,11 @@ site_software: "Static Site Generator, Rust"
 </article>
 
 </div>
+</section>
 
-<header class="cat-section-head" id="cat-quantum"><p class="cat-kicker">POST-QUANTUM FINANCIAL SECURITY</p><h2 class="cat-headline">Quantum-safe. Enterprise ready.</h2><p class="cat-lede">Security built for the quantum era, applied today. These libraries track the NIST standards for key encapsulation and hashing, so you can future-proof financial infrastructure long before the threat lands.</p></header>
+<section class="store-shelf" aria-labelledby="cat-quantum-heading"><header class="cat-section-head store-head" id="cat-quantum"><p class="cat-kicker">POST-QUANTUM FINANCIAL SECURITY</p><h2 id="cat-quantum-heading" class="cat-headline">Quantum-safe. Enterprise ready.</h2><p class="cat-lede">Security built for the quantum era, applied today. These libraries track the NIST standards for key encapsulation and hashing, so you can future-proof financial infrastructure long before the threat lands.</p></header>
 
-<div class="newsroom-grid cat-grid">
+<div class="newsroom-grid cat-grid store-track" role="region" tabindex="0" aria-labelledby="cat-quantum-heading">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media logo" href="https://kyberlib.com/" title="KyberLib">
@@ -275,10 +286,11 @@ site_software: "Static Site Generator, Rust"
 </article>
 
 </div>
+</section>
 
-<header class="cat-section-head" id="cat-ai"><p class="cat-kicker">APPLIED AI & EXECUTIVE INTELLIGENCE</p><h2 class="cat-headline">Ask a question. Get the briefing.</h2><p class="cat-lede">AI put to work on everyday operations. Scan code for vulnerabilities, turn a question into a structured briefing, and work by voice. On your terms, without vendor lock-in.</p></header>
+<section class="store-shelf" aria-labelledby="cat-ai-heading"><header class="cat-section-head store-head" id="cat-ai"><p class="cat-kicker">APPLIED AI & EXECUTIVE INTELLIGENCE</p><h2 id="cat-ai-heading" class="cat-headline">Ask a question. Get the briefing.</h2><p class="cat-lede">AI put to work on everyday operations. Scan code for vulnerabilities, turn a question into a structured briefing, and work by voice. On your terms, without vendor lock-in.</p></header>
 
-<div class="newsroom-grid cat-grid">
+<div class="newsroom-grid cat-grid store-track" role="region" tabindex="0" aria-labelledby="cat-ai-heading">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/euxis" title="Euxis">
@@ -325,10 +337,11 @@ site_software: "Static Site Generator, Rust"
 </article>
 
 </div>
+</section>
 
-<header class="cat-section-head" id="cat-rust"><p class="cat-kicker">SOVEREIGN ENTERPRISE TECH</p><h2 class="cat-headline">Your hardware. Your data.</h2><p class="cat-lede">Foundations you can own. Audited, memory-safe Rust libraries that run on your infrastructure and ship with a software bill of materials and a Sigstore signature. Read every line. Vendor it. Keep it in-house.</p></header>
+<section class="store-shelf" aria-labelledby="cat-rust-heading"><header class="cat-section-head store-head" id="cat-rust"><p class="cat-kicker">SOVEREIGN ENTERPRISE TECH</p><h2 id="cat-rust-heading" class="cat-headline">Your hardware. Your data.</h2><p class="cat-lede">Foundations you can own. Audited, memory-safe Rust libraries that run on your infrastructure and ship with a software bill of materials and a Sigstore signature. Read every line. Vendor it. Keep it in-house.</p></header>
 
-<div class="newsroom-grid cat-grid">
+<div class="newsroom-grid cat-grid store-track" role="region" tabindex="0" aria-labelledby="cat-rust-heading">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/static-site-generator" title="Static Site Generator">
@@ -430,10 +443,11 @@ site_software: "Static Site Generator, Rust"
 </article>
 
 </div>
+</section>
 
-<header class="cat-section-head" id="cat-web"><p class="cat-kicker">WEB, PUBLISHING & ENVIRONMENT</p><h2 class="cat-headline">Ship it your way.</h2><p class="cat-lede">Templates, a CSS framework, two industry publications, and the reproducible setup that ships them all. The stack this site runs on.</p></header>
+<section class="store-shelf" aria-labelledby="cat-web-heading"><header class="cat-section-head store-head" id="cat-web"><p class="cat-kicker">WEB, PUBLISHING & ENVIRONMENT</p><h2 id="cat-web-heading" class="cat-headline">Ship it your way.</h2><p class="cat-lede">Templates, a CSS framework, two industry publications, and the reproducible setup that ships them all. The stack this site runs on.</p></header>
 
-<div class="newsroom-grid cat-grid">
+<div class="newsroom-grid cat-grid store-track" role="region" tabindex="0" aria-labelledby="cat-web-heading">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/static-site-generator" title="Kaishi">
@@ -502,6 +516,7 @@ site_software: "Static Site Generator, Rust"
 </article>
 
 </div>
+</section>
 
 </section>
 
@@ -536,3 +551,5 @@ site_software: "Static Site Generator, Rust"
 <p class="setup-finale-lede">Planning an ISO 20022 migration, a post-quantum review, or applied AI in production? Tell me what you are building. I will show you where these tools fit.</p>
 <p class="setup-finale-cta"><a class="pill" href="/contact/index.html">Get in touch</a></p>
 </aside>
+
+</div>

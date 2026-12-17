@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Plan produktowy ISO 20022 2026 — adresy strukturalne, kody celu, wzbogacona informacja przekazu, uzgadnianie, sankcyjne screening, naprawa płatności i analityka treasury."
+item_description: "Plan produktowy ISO 20022 2026: adresy strukturalne, kody celu, wzbogacona informacja przekazu, uzgadnianie, sankcyjne screening, naprawa płatności i analityka treasury."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Plan produktowy ISO 20022 2026 — adresy strukturalne, kody celu, wzbogacona informacja przekazu, uzgadnianie, sankcyjne screening, naprawa płatności i analityka treasury."
+twitter_description: "Plan produktowy ISO 20022 2026: adresy strukturalne, kody celu, wzbogacona informacja przekazu, uzgadnianie, sankcyjne screening, naprawa płatności i analityka treasury."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 po migracji to nie zamknięcie projektu — to początek szansy na produkty danych. Adresy strukturalne, kody celu, dane faktur, wiadomości dochodzeniowe i bogate zdarzenia statusowe stają się produktami uzgadniania, fraudów, płynności, zgodności i analityki, za które korporacje zapłacą premię. Strategiczne pytanie banków w 2026 to dyscyplina projektowa: który produkt danych płatniczych niesie który proces klienta, które kontrole pracują w tempie procesu i jak wycenić orkiestrację. Banki traktujące ISO 20022 jako zakończoną migrację tracą dywidendę danych; banki traktujące to jako platformę produktową ją kapitalizują.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 po migracji to nie zamknięcie projektu: to początek szansy na produkty danych. Adresy strukturalne, kody celu, dane faktur, wiadomości dochodzeniowe i bogate zdarzenia statusowe stają się produktami uzgadniania, fraudów, płynności, zgodności i analityki, za które korporacje zapłacą premię. Strategiczne pytanie banków w 2026 to dyscyplina projektowa: który produkt danych płatniczych niesie który proces klienta, które kontrole pracują w tempie procesu i jak wycenić orkiestrację. Banki traktujące ISO 20022 jako zakończoną migrację tracą dywidendę danych; banki traktujące to jako platformę produktową ją kapitalizują.</p>
 <p class="post-lead-heading"><strong>Kluczowe wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Dywidenda danych jest realna.</strong> Adresy strukturalne + kody celu + informacja przekazu + bogate zdarzenia statusowe to substrat komercyjny, nie tylko pola zgodności.</li>
-  <li><strong>Produkt ponad migracją.</strong> Gdy ISO 20022 jest już w ruchu, pytanie przesuwa się z "czy zmigrowaliśmy" do "jakie produkty danych zbudowaliśmy" — uzgadnianie, sygnały fraudowe, prognozy płynności, dowody zgodności.</li>
-  <li><strong>Czas rzeczywisty to dźwignia.</strong> Dane ISO 20022 dostarczają wartości tylko wtedy, gdy płyną w tempie procesu do decyzji — raporty wsadowe marnują inwestycję w dane strukturalne.</li>
+  <li><strong>Produkt ponad migracją.</strong> Gdy ISO 20022 jest już w ruchu, pytanie przesuwa się z "czy zmigrowaliśmy" do "jakie produkty danych zbudowaliśmy": uzgadnianie, sygnały fraudowe, prognozy płynności, dowody zgodności.</li>
+  <li><strong>Czas rzeczywisty to dźwignia.</strong> Dane ISO 20022 dostarczają wartości tylko wtedy, gdy płyną w tempie procesu do decyzji: raporty wsadowe marnują inwestycję w dane strukturalne.</li>
   <li><strong>Premia tkwi w orkiestracji.</strong> Banki kierujące wzbogacone dane ISO 20022 przez jedną warstwę orkiestracji wycenią je wyżej niż banki dostarczające CSV.</li>
   <li><strong>Fragmentacja jest wrogiem.</strong> Silosy per szyna / per produkt tracą inteligencję międzyszynową, którą ISO 20022 miało umożliwić.</li>
 </ul>
@@ -119,7 +119,7 @@ ISO 20022 po migracji to szansa na produkty danych. Adresy strukturalne, kody ce
 
 Branża wyszła poza fazę adopcji. Nie wystarczy już podłączyć się do szyny, zmigrować komunikat, uruchomić pilotaż AI czy ogłosić pilotaż tokenizacji. W 2026 przewagę strategiczną daje orkiestracja tych zdolności wokół realnego procesu, a następnie dowiedzenie, że proces jest bezpieczniejszy, szybszy, tańszy, bardziej odporny lub bardziej użyteczny dla klientów.
 
-Dlatego produkty danych płatniczych są dziś tematem zarządczym. Te same presje powracają: bogatsze dane płatnicze, rozrachunek w czasie rzeczywistym, pieniądz tokenizowany, decyzje AI, Open Banking, odporność operacyjna, koncentracja chmurowa i mocniejsze dowody regulacyjne. Traktowane osobno te presje tworzą rozrost programów. Traktowane jako jedna architektura — tworzą dźwignię operacyjną ([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"), [Montran](https://www.montran.com/resources/44-of-banks-will-miss-the-next-iso-20022-deadline-and-compliance-isnt-the-real-risk/ "44% of Banks Will Miss the Next ISO 20022 Deadline")).
+Dlatego produkty danych płatniczych są dziś tematem zarządczym. Te same presje powracają: bogatsze dane płatnicze, rozrachunek w czasie rzeczywistym, pieniądz tokenizowany, decyzje AI, Open Banking, odporność operacyjna, koncentracja chmurowa i mocniejsze dowody regulacyjne. Traktowane osobno te presje tworzą rozrost programów. Traktowane jako jedna architektura: tworzą dźwignię operacyjną ([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"), [Montran](https://www.montran.com/resources/44-of-banks-will-miss-the-next-iso-20022-deadline-and-compliance-isnt-the-real-risk/ "44% of Banks Will Miss the Next ISO 20022 Deadline")).
 
 ## Bazowa architektura 2026
 
@@ -187,7 +187,7 @@ Największym ryzykiem jest fragmentacja: odrębne zespoły budują odrębne pilo
 
 **Co bank powinien zbudować jako pierwsze?**
 
-Bank powinien zacząć od procesu o mierzalnej wartości — szybszego rozrachunku, niższego kosztu uzgadniania, mniejszej liczby śledztw, lepszej prewencji fraudów lub lepszej widoczności płynności.
+Bank powinien zacząć od procesu o mierzalnej wartości: szybszego rozrachunku, niższego kosztu uzgadniania, mniejszej liczby śledztw, lepszej prewencji fraudów lub lepszej widoczności płynności.
 
 **Jak mierzyć sukces?**
 

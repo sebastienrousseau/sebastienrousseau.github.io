@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Luchtfoto van de City of London bij schemering — symbool voor de post-quantum-migratie die banken moeten uitvoeren, van NIST-standaarden naar inspecteerbare cryptografische code"
+banner_alt: "Luchtfoto van de City of London bij schemering: symbool voor de post-quantum-migratie die banken moeten uitvoeren, van NIST-standaarden naar inspecteerbare cryptografische code"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Alle rechten voorbehouden."
 date: "June 12, 2026"
-description: "KyberLib vertaalt de post-quantum-migratie van banken naar inspecteerbare, geheugenveilige Rust — FIPS 203 ML-KEM, hybride handshakes en crypto-agile grenzen."
+description: "KyberLib vertaalt de post-quantum-migratie van banken naar inspecteerbare, geheugenveilige Rust: FIPS 203 ML-KEM, hybride handshakes en crypto-agile grenzen."
 format-detection: "telephone=no"
 hreflang: "nl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib vertaalt de post-quantum-migratie van banken naar inspecteerbare, geheugenveilige Rust — FIPS 203 ML-KEM, hybride handshakes en crypto-agile grenzen."
+item_description: "KyberLib vertaalt de post-quantum-migratie van banken naar inspecteerbare, geheugenveilige Rust: FIPS 203 ML-KEM, hybride handshakes en crypto-agile grenzen."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib vertaalt de post-quantum-migratie van banken naar inspecteerbare, geheugenveilige Rust — FIPS 203 ML-KEM, hybride handshakes en crypto-agile grenzen."
+twitter_description: "KyberLib vertaalt de post-quantum-migratie van banken naar inspecteerbare, geheugenveilige Rust: FIPS 203 ML-KEM, hybride handshakes en crypto-agile grenzen."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib en de post-quantum-migratie van banken"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib vertaalt de post-quantum-migratie van banken van beleidsnota naar inspecteerbare Rust — FIPS 203 ML-KEM-sleutel-encapsulatie, hybride klassiek-plus-quantum-handshakes, no_std-compilatie voor HSM's, crypto-agile abstractiegrenzen en het governancebewijs dat besturen onder DORA artikel 5 nodig hebben."
+excerpt: "KyberLib vertaalt de post-quantum-migratie van banken van beleidsnota naar inspecteerbare Rust: FIPS 203 ML-KEM-sleutel-encapsulatie, hybride klassiek-plus-quantum-handshakes, no_std-compilatie voor HSM's, crypto-agile abstractiegrenzen en het governancebewijs dat besturen onder DORA artikel 5 nodig hebben."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,11 +90,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> De bancaire infrastructuur staat in 2026 tegenover een systemische dreiging met een bekend eindpunt: rekenkracht op quantumschaal breekt de RSA- en ECC-sleuteluitwisseling die het transitverkeer van vandaag beschermt. Federale standaarden en toezichtnota's hebben het bewustzijn vergroot; de technische uitvoering blijft versnipperd. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> is een open source-engineeringblauwdruk die het post-quantum-verhaal vertaalt naar concrete, geheugenveilige Rust-code — met een implementatie van door NIST gestandaardiseerde ML-KEM (FIPS 203) achter crypto-agile abstractiegrenzen, zodat instellingen transportbeveiliging en sleutel-encapsulatie kunnen opwaarderen voordat "Store Now, Decrypt Later"-aanvallen hun archieven bereiken.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> De bancaire infrastructuur staat in 2026 tegenover een systemische dreiging met een bekend eindpunt: rekenkracht op quantumschaal breekt de RSA- en ECC-sleuteluitwisseling die het transitverkeer van vandaag beschermt. Federale standaarden en toezichtnota's hebben het bewustzijn vergroot; de technische uitvoering blijft versnipperd. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> is een open source-engineeringblauwdruk die het post-quantum-verhaal vertaalt naar concrete, geheugenveilige Rust-code: met een implementatie van door NIST gestandaardiseerde ML-KEM (FIPS 203) achter crypto-agile abstractiegrenzen, zodat instellingen transportbeveiliging en sleutel-encapsulatie kunnen opwaarderen voordat "Store Now, Decrypt Later"-aanvallen hun archieven bereiken.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Van beleid naar inspecteerbare code.</strong> KyberLib verplaatst post-quantum-cryptografie van abstracte strategische roadmaps naar concrete, hoogperformante, auditeerbare Rust-implementaties.</li>
-  <li><strong>Gestandaardiseerde FIPS 203 ML-KEM-uitvoering.</strong> De bibliotheek implementeert ML-KEM — het sleutelvaststellingsalgoritme dat onder NIST FIPS 203 definitief is gemaakt — en houdt conformiteit in lijn met mondiale toezichtverwachtingen.</li>
+  <li><strong>Gestandaardiseerde FIPS 203 ML-KEM-uitvoering.</strong> De bibliotheek implementeert ML-KEM, het sleutelvaststellingsalgoritme dat onder NIST FIPS 203 definitief is gemaakt, en houdt conformiteit in lijn met mondiale toezichtverwachtingen.</li>
   <li><strong>Crypto-agility by design.</strong> Stabiele abstractiegrenzen laten bankapplicaties cryptografische primitieven wisselen zonder dure, foutgevoelige herschrijvingen van applicaties.</li>
   <li><strong>Geheugenveiligheid op Rust-niveau.</strong> Eigenaarschapsregels op compileertijd elimineren de bufferoverflows en geheugenlekken die legacy C-cryptobibliotheken teisteren, op zero-cost-abstractiesnelheid.</li>
   <li><strong>Beperking van fiduciaire aansprakelijkheid.</strong> Observeerbaar, testbaar migratiebewijs geeft bestuurders het "redelijke stappen"-dossier dat persoonlijke-aansprakelijkheidsaudits onder DORA artikel 5 vereisen.</li>
@@ -110,23 +110,23 @@ De post-quantum-migratie is geen planningsoefening meer. In 2026 is zij een acti
 > **Managementsamenvatting / belangrijkste punten**
 >
 > - **De dreiging is al operationeel.** Tegenstanders voeren vandaag "Store Now, Decrypt Later"-harvesting uit; datavertrouwelijkheid faalt met terugwerkende kracht op de dag dat een cryptografisch relevante quantumcomputer arriveert.
-> - **De standaarden zijn definitief.** NIST FIPS 203 (ML-KEM) en FIPS 204 (ML-DSA) geven auditcommissies een helder, testbaar ijkpunt — het verweer "wachten op standaarden" bestaat niet meer.
+> - **De standaarden zijn definitief.** NIST FIPS 203 (ML-KEM) en FIPS 204 (ML-DSA) geven auditcommissies een helder, testbaar ijkpunt: het verweer "wachten op standaarden" bestaat niet meer.
 > - **KyberLib is de engineeringblauwdruk.** Geheugenveilige Rust, `no_std`-compilatie voor HSM's en smartcards, en hybride handshake-patronen die klassieke interoperabiliteit behouden.
-> - **Crypto-agility is het duurzame doel.** Stabiele abstractiegrenzen laten primitieven veranderen zonder applicatieherschrijvingen — de les die elk afzonderlijk algoritme overleeft.
+> - **Crypto-agility is het duurzame doel.** Stabiele abstractiegrenzen laten primitieven veranderen zonder applicatieherschrijvingen: de les die elk afzonderlijk algoritme overleeft.
 > - **Besturen dragen de aansprakelijkheid.** DORA artikel 5 legt persoonlijke verantwoordelijkheid bij bestuurders; inspecteerbare, observeerbare migratiecode is het bewijs dat daaraan voldoet.
 >
 ---
 
 ## Waarom dit open source-project er in 2026 toe doet
 
-Nu asymmetrische cryptografie haar einde nadert, wacht de dreiging niet tot een cryptografisch relevante quantumcomputer is gebouwd. Tegenstanders voeren nu **"Store Now, Decrypt Later" (SNDL)**-aanvallen uit — zij oogsten versleutelde transitstromen van zakelijke banktransacties, handelsgeheimen en institutionele communicatie met de intentie die te ontsleutelen zodra quantumcapaciteiten volwassen zijn. Voor een bank is elke klassieke handshake die vandaag over de lijn gaat een vertrouwelijkheidsinbreuk met een uitgestelde ontploffingsdatum.
+Nu asymmetrische cryptografie haar einde nadert, wacht de dreiging niet tot een cryptografisch relevante quantumcomputer is gebouwd. Tegenstanders voeren nu **"Store Now, Decrypt Later" (SNDL)**-aanvallen uit: zij oogsten versleutelde transitstromen van zakelijke banktransacties, handelsgeheimen en institutionele communicatie met de intentie die te ontsleutelen zodra quantumcapaciteiten volwassen zijn. Voor een bank is elke klassieke handshake die vandaag over de lijn gaat een vertrouwelijkheidsinbreuk met een uitgestelde ontploffingsdatum.
 
 Toezichthouders hebben gereageerd met concrete verplichtingen:
 
-1. **DORA artikel 6 (ICT-risicobeheer)** verplicht instellingen kwetsbaarheden in hun cryptografische omgeving in kaart te brengen, te identificeren en te mitigeren — inclusief de asymmetrische sleuteluitwisseling die begraven ligt in middleware die niemand heeft geïnventariseerd.
+1. **DORA artikel 6 (ICT-risicobeheer)** verplicht instellingen kwetsbaarheden in hun cryptografische omgeving in kaart te brengen, te identificeren en te mitigeren: inclusief de asymmetrische sleuteluitwisseling die begraven ligt in middleware die niemand heeft geïnventariseerd.
 2. **NIST FIPS 203 en 204** vestigen de officiële post-quantum-standaarden voor sleutel-encapsulatie (ML-KEM) en digitale handtekeningen (ML-DSA), en geven auditcommissies een gestandaardiseerd ijkpunt waaraan zij migratievoortgang afmeten.
 
-Deze migratie uitvoeren zonder lopende operaties te verstoren, vraagt meer dan beleidsnota's: het vraagt **inspecteerbare, open source cryptografische infrastructuur**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") levert precies dat: een geheugenveilige Rust-bibliotheek conform FIPS 203 die de post-quantum-transitie omzet in een meetbare, verifieerbare engineeringpijplijn — en het gesprek over technologie-investeringen verschuift naar een tastbare Return on Resilience.
+Deze migratie uitvoeren zonder lopende operaties te verstoren, vraagt meer dan beleidsnota's: het vraagt **inspecteerbare, open source cryptografische infrastructuur**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") levert precies dat: een geheugenveilige Rust-bibliotheek conform FIPS 203 die de post-quantum-transitie omzet in een meetbare, verifieerbare engineeringpijplijn, en het gesprek over technologie-investeringen verschuift naar een tastbare Return on Resilience.
 
 ## De architectuurlens
 
@@ -138,7 +138,7 @@ KyberLib zit achter stabiele API-grenzen en schermt de transactionele kernapplic
 | **Taal** | Geheugenveilige Rust-implementatie | Elimineert de geheugencorruptiekwetsbaarheden (bufferoverflows, use-after-free) die endemisch zijn in C/C++ | Wildgroei aan afhankelijkheden die de integriteit van de buildketen ondermijnt |
 | **Abstractie** | Stabiele crypto-agile grenzen | Applicaties wisselen algoritmen achter één uniforme interface terwijl standaarden evolueren | Hard gecodeerde primitieven die bij elke toekomstige migratie handmatige herschrijvingen afdwingen |
 | **Uitrol** | Hybride encryptie-handshakes | Combineert post-quantum-KEM's met klassieke algoritmen in een dubbel gewikkelde envelop | Verlies van legacy-interoperabiliteit of stille configuratiedrift |
-| **Assurance** | SLSA Level 3-herkomst en inspecteerbare tests | Garandeert codebron en herkomst; voorbeelden zijn regel voor regel te auditen | Veiligheidstheater — black-box-bibliotheken waarvan implementatiefouten pas in productie opduiken |
+| **Assurance** | SLSA Level 3-herkomst en inspecteerbare tests | Garandeert codebron en herkomst; voorbeelden zijn regel voor regel te auditen | Veiligheidstheater: black-box-bibliotheken waarvan implementatiefouten pas in productie opduiken |
 
 ## Operationele signalen om te volgen
 
@@ -154,17 +154,17 @@ Post-quantum-compliance aantonen tegenover raden van toezicht en toezichthouders
 
 ## Waarom Rust ertoe doet voor post-quantum-cryptografie
 
-Het implementeren van post-quantum-algoritmen zoals ML-KEM vereist complexe, laag-niveau wiskundige bewerkingen op polynoomringen. Historisch betekende het op productiesnelheid draaien van die bewerkingen handgeschreven C/C++ of assembly — een groot aanvalsoppervlak voor geheugencorruptie, in precies de code waar een bank zich het minst een fout kan veroorloven.
+Het implementeren van post-quantum-algoritmen zoals ML-KEM vereist complexe, laag-niveau wiskundige bewerkingen op polynoomringen. Historisch betekende het op productiesnelheid draaien van die bewerkingen handgeschreven C/C++ of assembly: een groot aanvalsoppervlak voor geheugencorruptie, in precies de code waar een bank zich het minst een fout kan veroorloven.
 
 Rust verandert de beveiligingspositie van cryptografische engineering op drie concrete manieren:
 
 1. **Geheugenveiligheid op compileertijd.** Het eigenaarschapsmodel van Rust garandeert dat bufferoverflows, double frees en use-after-free-fouten op compileertijd worden voorkomen. Dat telt extra zwaar voor post-quantum-bibliotheken, waar sleutelgroottes en ciphertexts aanzienlijk groter zijn dan hun klassieke tegenhangers.
 2. **Deterministische, zero-cost abstracties.** Rust compileert naar native machinecode zonder garbage collector, zodat uitvoeringssnelheid en geheugenvoetafdruk C-bibliotheken evenaren of overtreffen met behoud van veiligheid.
-3. **`no_std`-compatibiliteit.** KyberLib compileert zonder de standaardbibliotheek van Rust en draait dus in beperkte, bare-metal-omgevingen — Hardware Security Modules en smartcards inbegrepen — zodat cryptografie van bancaire kwaliteit binnen fysieke beveiligingsgrenzen blijft.
+3. **`no_std`-compatibiliteit.** KyberLib compileert zonder de standaardbibliotheek van Rust en draait dus in beperkte, bare-metal-omgevingen, Hardware Security Modules en smartcards inbegrepen, zodat cryptografie van bancaire kwaliteit binnen fysieke beveiligingsgrenzen blijft.
 
 ## Een crypto-agile architectuur ontwerpen
 
-De klassieke faalwijze bij cryptografische migraties is hardcoderen: algoritmespecifieke aannames rechtstreeks ingebed in applicatielogica, bij elke transitie opnieuw pijnlijk herontdekt. Het duurzame doel voor 2026 is **crypto-agility** — een abstractielaag die algoritmen behandelt als verwisselbare modules achter een stabiele interface, zodat de volgende migratie een configuratiewijziging is in plaats van een herschrijving van het hele applicatiepark.
+De klassieke faalwijze bij cryptografische migraties is hardcoderen: algoritmespecifieke aannames rechtstreeks ingebed in applicatielogica, bij elke transitie opnieuw pijnlijk herontdekt. Het duurzame doel voor 2026 is **crypto-agility**: een abstractielaag die algoritmen behandelt als verwisselbare modules achter een stabiele interface, zodat de volgende migratie een configuratiewijziging is in plaats van een herschrijving van het hele applicatiepark.
 
 De sequentie hieronder toont hoe de crypto-agile wrapper van KyberLib een hybride (klassiek plus post-quantum) sleuteluitwisselings-handshake coördineert:
 
@@ -213,7 +213,7 @@ De hybride envelop is het operationeel belangrijke detail. Totdat post-quantum-p
 
 Post-quantum-beveiliging is geen encryptiekwestie voor de backoffice; het is een governancevraagstuk voor de bestuurskamer met persoonlijke inzet. Senior managers horen de migratie te framen via fiduciaire verantwoordelijkheid:
 
-- **DORA artikel 5 (governance en organisatie)** legt de persoonlijke verantwoordelijkheid voor ICT-beveiliging bij de raad van bestuur. Open source, observeerbare tests zijn het directe bewijs waar een persoonlijke-aansprakelijkheidsaudit om vraagt — "wij hebben een inspecteerbare FIPS 203-implementatie geselecteerd en dit zijn haar conformiteitsruns" is een verdedigbaar antwoord; "onze leverancier heeft ons gerustgesteld" is dat niet.
+- **DORA artikel 5 (governance en organisatie)** legt de persoonlijke verantwoordelijkheid voor ICT-beveiliging bij de raad van bestuur. Open source, observeerbare tests zijn het directe bewijs waar een persoonlijke-aansprakelijkheidsaudit om vraagt: "wij hebben een inspecteerbare FIPS 203-implementatie geselecteerd en dit zijn haar conformiteitsruns" is een verdedigbaar antwoord; "onze leverancier heeft ons gerustgesteld" is dat niet.
 - **Modelrisicobeheer (US Fed SR 11-7 / UK PRA SS1/23)** geldt evenzeer voor cryptografische wrapper-architecturen als voor pricingmodellen. Abstractielagen horen door MRM-validatie te gaan, inclusief prestaties onder extreme verstoringsscenario's.
 - **Operationeel-risicokapitaal onder Basel III** beloont aangetoonde controlematuriteit. Geteste hybride handshakes verlagen het operationele risicoprofiel van de instelling op lange termijn, drukken de kapitaalpremie en maken balanscapaciteit vrij voor actieve treasury-inzet.
 
@@ -225,7 +225,7 @@ G-SIB's draaien transactionele omgevingen vol legacy, dus hun bindende beperking
 
 ### Transactie- en corporate banken
 
-Vertrouwelijkheid over betaalrails is de franchise. Omdat KyberLib compileert naar bare-metal `no_std`-targets, kunnen transactiebanken post-quantum-handshakes rechtstreeks uitrollen binnen edge-hardware voor betalingsroutering en liquiditeitsbeheer — niet alleen in de applicatielaag.
+Vertrouwelijkheid over betaalrails is de franchise. Omdat KyberLib compileert naar bare-metal `no_std`-targets, kunnen transactiebanken post-quantum-handshakes rechtstreeks uitrollen binnen edge-hardware voor betalingsroutering en liquiditeitsbeheer: niet alleen in de applicatielaag.
 
 ### Regionale en kleinere banken
 

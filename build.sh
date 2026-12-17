@@ -29,7 +29,7 @@ SERVE=0
 # the same variable, so pinning it here covers anything else that reaches for
 # a clock.
 #
-# The value is the last commit's timestamp — the reproducible-builds
+# The value is the last commit's timestamp: the reproducible-builds
 # convention. It makes the SBOM describe when the content was authored rather
 # than when CI happened to run, which is the more useful claim anyway. An
 # already-exported value wins, so a caller can pin it explicitly.
@@ -53,7 +53,7 @@ fi
 # Refuse to build with an ssg other than the pinned one.
 #
 # CI asserts the version in the workflow before building. Nothing asserted it
-# locally, so `./build.sh` used whatever `ssg` resolved to on PATH — and a
+# locally, so `./build.sh` used whatever `ssg` resolved to on PATH, and a
 # global mise entry (`cargo:ssg`) shadows ~/.cargo/bin, so a repo-local
 # `cargo install --version` can be silently overridden. That is not
 # hypothetical: it produced a 14,045-page tree with 7,240 /tags/ pages titled
@@ -62,8 +62,8 @@ fi
 # into one tag (see the SSG_VERSION comment in .github/workflows/ci.yml, #431).
 #
 # There is a second way local and CI diverge, and it is not a mistake anyone
-# made. mise withholds releases below `minimum_release_age` — a supply-chain
-# guard against adopting a freshly published version — so with SSG_VERSION
+# made. mise withholds releases below `minimum_release_age`, a supply-chain
+# guard against adopting a freshly published version, so with SSG_VERSION
 # tracking `latest`, CI installs a new ssg the moment it is published while
 # this machine keeps resolving the previous one for about a day. `mise
 # ls-remote cargo:ssg` says so explicitly: "N newer releases hidden by
@@ -79,7 +79,7 @@ fi
 #
 # A wrong build that looks plausible is worse than no build, so fail loudly.
 # The version is read from ci.yml, which is the single source of truth for the
-# pin (ADR-0002) — the Makefile derives it the same way.
+# pin (ADR-0002): the Makefile derives it the same way.
 _ssg_want="$(sed -n 's/^[[:space:]]*SSG_VERSION:[[:space:]]*"\([^"]*\)".*/\1/p' \
   .github/workflows/ci.yml | head -1)"
 _ssg_have="$(ssg --version 2>/dev/null | awk '{print $2}' || true)"
@@ -91,7 +91,7 @@ fi
 # assert against locally, so just record what built the site. A concrete
 # version is asserted exactly.
 if [ "${_ssg_want}" = "latest" ]; then
-  echo "ssg ${_ssg_have} (tracking latest; mise may hold back a newer release — see above)"
+  echo "ssg ${_ssg_have} (tracking latest; mise may hold back a newer release: see above)"
   _ssg_want=""
 fi
 if [ -n "${_ssg_want}" ] && [ "${_ssg_have}" != "${_ssg_want}" ]; then
@@ -106,7 +106,7 @@ fi
 # replacing it, so without this every build layered onto the last one and
 # public/ became an archaeological record: 7,172 stale /tags/ pages from a
 # superseded tag scheme (6,508 of them linking no articles, all titled
-# "— My SSG Site"), a 13,940-URL sitemap against production's 6,816, and a
+# "My SSG Site"), a 13,940-URL sitemap against production's 6,816, and a
 # 32.5 MB search index against production's 806 KB. CI never saw it because
 # a CI checkout is already empty, so `make verify` and `make serve` measured
 # a tree neither CI nor production ever had. The SRI pass also re-stamped
@@ -125,6 +125,10 @@ cp -R _posts _posts_build
 # on ssg >=0.0.44. Strip non-content markdown from the build copy (committed
 # source is untouched).
 find _posts_build -name 'README.md' -delete
+
+# Retired locales (ADR-0015, amendment of 17 December 2026) keep their
+# sources under _posts/<code>/ but are not built; the Worker answers 410.
+python3 scripts/postbuild/drop_retired_locales.py --dir _posts_build
 
 # Run homepage rotation and post-enrichment on the temporary directory
 python3 scripts/postbuild/regen_slug_maps.py
@@ -170,12 +174,12 @@ cp -f _layouts/theme-init.js public/theme-init.js
 
 # On-site search runtime (DX plan Phase 2, ADR-0010). Same hands-off pattern as
 # theme-init.js: SSG doesn't manage these, so ship them verbatim to public/. Both
-# are lazy-loaded on first Cmd/Ctrl-K (or on /search) by main.js — never on the
-# initial LCP path — and are same-origin under script-src/style-src 'self', so
+# are lazy-loaded on first Cmd/Ctrl-K (or on /search) by main.js, never on the
+# initial LCP path, and are same-origin under script-src/style-src 'self', so
 # they need no CSP change and no SRI attribute. postbuild minifies them in place.
 cp -f _layouts/search.js public/search.js
 cp -f _layouts/search.css public/search.css
-# Interactive <index-scorecard> web component (progressive enhancement — see
+# Interactive <index-scorecard> web component (progressive enhancement: see
 # docs/adr/0001-index-scorecard-architecture.md). Stage the component + its
 # pure scoring core into public/_csp/ *before* postbuild runs so the existing
 # asset pipeline minifies them, computes their SRI digest, and the injection
@@ -187,7 +191,7 @@ if [[ -d assets/js/index-scorecard ]]; then
   cp -f assets/js/index-scorecard/index-scorecard.js public/_csp/index-scorecard.js
 fi
 
-# Interactive <iso20022-simulator> web component for /iso20022-mcp/ — same
+# Interactive <iso20022-simulator> web component for /iso20022-mcp/: same
 # staging pattern as index-scorecard above: component + pure core + the baked
 # MCP transcript data module land in public/_csp/ before postbuild so the
 # asset pipeline minifies them and fix_sri stamps integrity on the module
@@ -251,7 +255,7 @@ cp -f assets/clock/clock-light.svg assets/clock/clock-dark.svg public/api/clock/
 
 # Mirror fonts/ (self-hosted Inter + Newsreader + JetBrains Mono variable
 # WOFF2, latin + latin-ext subsets) into public/fonts/. Same hands-off
-# pattern as .well-known — files are static, served as-is, immutable cache.
+# pattern as .well-known: files are static, served as-is, immutable cache.
 if [[ -d fonts ]]; then
   mkdir -p public/fonts
   cp -R fonts/. public/fonts/
@@ -296,7 +300,7 @@ fi
 # Copy the fingerprinted service worker to its unfingerprinted alias.
 #
 # ONLY sw.js. A service worker's scope is bound to the path it is registered
-# from, so it needs a stable URL — a fingerprinted worker would orphan its own
+# from, so it needs a stable URL: a fingerprinted worker would orphan its own
 # registration on every deploy. main.js is registered from it at /sw.js, and
 # every page's speculation-rules block excludes that exact path.
 #
@@ -306,7 +310,7 @@ fi
 # head outright. Measured on the built tree: /main.js, /highlight.css and
 # /theme-init.js are referenced by 0 of 6,856 pages, while /sw.js is
 # referenced by all of them. Shipping the unreferenced copies also cost them
-# `cache-control: max-age=0, must-revalidate` — the opposite of the immutable
+# `cache-control: max-age=0, must-revalidate`, the opposite of the immutable
 # caching the fingerprinted originals get. The comment here previously
 # asserted all four were needed, which is what kept them alive.
 for f in public/sw.*.js; do
@@ -327,7 +331,7 @@ done
 # stamp_asset_fingerprints() rewrite.
 #
 # The consequence is not a cosmetic 404: cache.addAll() is atomic, so one
-# missing entry rejects the whole batch and NOTHING is precached — including
+# missing entry rejects the whole batch and NOTHING is precached, including
 # the offline page the worker exists to serve. The rejection is caught and
 # discarded, so it fails silently.
 #
@@ -374,7 +378,7 @@ SWFIX
 #
 # The SSG bundles Base16 Ocean Dark as its syntect highlighter theme. The
 # theme's token palette does not all clear 7:1 contrast against its own
-# background (#2b303b). pa11y under WCAG2AAA flags multiple tokens — the
+# background (#2b303b). pa11y under WCAG2AAA flags multiple tokens: the
 # comment colour (#65737e on #2b303b = 2.71:1) is the worst, the red error
 # colour (#bf616a) sits at 3.62:1, and tokens like #8fa1b3 / #b48ead /
 # #d08770 land in the 4-5:1 band that still fails AAA.
@@ -396,8 +400,8 @@ import re
 REMAP = {
     "background-color:#2b303b": "background-color:#000000",
     # Tokens that still fail 7:1 on #000 get explicit replacements.
-    "color:#65737e": "color:#aab8cc",  # comments  — 2.71:1 → 9.78:1 on #000
-    "color:#bf616a": "color:#ff8a93",  # red errors — 6.27:1 on #000 → 9.40:1
+    "color:#65737e": "color:#aab8cc",  # comments, 2.71:1 → 9.78:1 on #000
+    "color:#bf616a": "color:#ff8a93",  # red errors, 6.27:1 on #000 → 9.40:1
 }
 # Match either `style="...background-color:#2b303b..."` (the inner-pre wrapper)
 # or `style="color:#XXXXXX"` (per-token spans). Restrict to syntect outputs
@@ -425,26 +429,26 @@ for html in root.rglob("*.html"):
 print(f"syntect-aaa-recolor: {touched} html files, {total_subs} inline-style substitutions")
 PY
 
-# Authority Playbook surfaces — fetch externally verifiable metrics first
+# Authority Playbook surfaces: fetch externally verifiable metrics first
 # (graceful fallback if any single fetch errors) so the case-study templates
 # can render aggregate numbers from the same source the homepage does.
 python3 scripts/seo_and_audit/fetch_metrics.py
-# Outcome-led case studies — reads `_data/proof/case-studies/*.yml` and
+# Outcome-led case studies: reads `_data/proof/case-studies/*.yml` and
 # forks the FT-tier `/articles/index.html` shell as template skeleton.
 python3 scripts/generators/build_case_studies.py
-# Speaking page — reads `_data/proof/speaking.md` (markdown-driven) and forks
+# Speaking page: reads `_data/proof/speaking.md` (markdown-driven) and forks
 # the `/articles/index.html` shell + translate_chrome for every active locale,
 # like build_case_studies. Runs BEFORE build_translations so its locale forks
 # land in the same pass and enter postbuild's SRI / CSP / sitemap passes.
 python3 scripts/generators/build_speaking.py
 python3 scripts/generators/build_iso20022_mcp.py
 python3 scripts/generators/build_topics.py
-# Per-tag landing pages — reads the ssg-emitted /tags/index.html as
+# Per-tag landing pages: reads the ssg-emitted /tags/index.html as
 # template skeleton + the canonical taxonomy, and writes
 # /tags/<slug>/index.html per landing-eligible canonical (>=3 posts).
 # Locale forks land in a follow-up WS3 commit.
 python3 scripts/generators/build_tag_landings.py
-# Paged article listings — /articles/page/N/ + locale forks. Must run
+# Paged article listings: /articles/page/N/ + locale forks. Must run
 # after ssg has produced /articles/index.html (used as template
 # skeleton) and before build_translations (so the locale variants the
 # generator emits don't get clobbered).
@@ -463,7 +467,7 @@ python3 scripts/generators/build_translations/__main__.py
 # docs/operations/ci-flake-triage.md §4.
 #
 # NB: this previously read "has no locale translation sources". That was
-# wrong — 27 are committed under _posts/<lang>/. They are deliberately not
+# wrong: 27 are committed under _posts/<lang>/. They are deliberately not
 # published because the front matter says EN-only, which is a different
 # statement from them not existing. Under the pinned ssg nothing links to the
 # deleted URLs, so there is no broken link; newer ssg emits locale tag pages
@@ -476,13 +480,13 @@ done
 # locale's own shard was just written by build_translations.
 python3 scripts/postbuild/scope_root_search_index.py
 # Per-locale search UI microcopy (search-ui.json) for the client-side search
-# runtime — projected from _data/i18n/<lang>/strings.json (ADR-0010). Runs after
+# runtime: projected from _data/i18n/<lang>/strings.json (ADR-0010). Runs after
 # build_translations so every public/<lang>/ directory exists.
 python3 scripts/generators/build_search_ui.py
 python3 scripts/generators/build_lang_feeds.py
 python3 scripts/generators/build_lead_magnets.py
 python3 scripts/generators/build_news_sitemap.py
-# Authority hub page — /trust/ (provenance, licensing, governance, recognition).
+# Authority hub page: /trust/ (provenance, licensing, governance, recognition).
 # Reuses the /articles/ shell and, like build_changelog, runs AFTER
 # build_translations so it lands only on the English tree, and BEFORE postbuild
 # so the sitemap-augment pass adds it and its inline JSON-LD is CSP-hashed.
@@ -502,10 +506,13 @@ python3 scripts/generators/build_changelog.py
 # also mislabelled translated bodies; this marks only the English parts. Runs
 # after every generator that writes locale pages and before postbuild, so
 # the later passes see the final HTML.
+# Card images on translated pages take their article's translated alt text.
+python3 scripts/postbuild/localise_banner_alts.py
 python3 scripts/postbuild/mark_untranslated_english.py
 python3 scripts/postbuild/postbuild.py
+python3 scripts/postbuild/sync_lab_chrome.py
 python3 scripts/generators/build_agent_api.py
-# RAG-ready corpus export — JSONL one-object-per-article + per-tag
+# RAG-ready corpus export: JSONL one-object-per-article + per-tag
 # subsets. Consumed by Claude / ChatGPT / Perplexity / LangChain etc.
 # Runs after postbuild so body_text reflects the final article HTML
 # (table-card data-labels stamped, breadcrumb chrome injected, etc.).
@@ -534,7 +541,7 @@ python3 scripts/postbuild/finalize_seo.py
 # the meta-refresh stubs just built. Commit worker-assets/ when it changes;
 # the lang-router Worker deploys it as its ASSETS binding.
 python3 scripts/build_worker_assets.py
-# Sigstore signing pass — no-op unless _data/sigstore/config.json exists
+# Sigstore signing pass: no-op unless _data/sigstore/config.json exists
 # (the cosign private key is machine-local, never in CI). Always mirror
 # the *committed* bundles from sigstore-bundles/ into public/sigstore/
 # first, so CI deploys ship the signatures even though CI has no key.
@@ -546,7 +553,7 @@ if [[ -d sigstore-bundles ]]; then
   cp -a sigstore-bundles/. public/sigstore/
 fi
 # Allow the signing pass to fail (e.g. wrong COSIGN_PASSWORD on this
-# machine) without breaking the build — the committed bundles still ship.
+# machine) without breaking the build: the committed bundles still ship.
 python3 scripts/security/sigstore_sign.py || true
 python3 tests/validation/test_search_indexes.py
 python3 tests/validation/test_search_ui_parity.py
@@ -570,7 +577,7 @@ python3 tests/validation/test_localised_titles.py
 python3 tests/validation/test_body_translation.py --strict
 python3 tests/validation/test_rtl_safe.py --strict
 # Locale slug policy (ADR-0012): every locale localises its article slugs.
-# Ratcheted — fails only when a locale goes backwards against the recorded
+# Ratcheted: fails only when a locale goes backwards against the recorded
 # baseline, and prints the remaining backlog every run.
 python3 tests/validation/test_slug_policy.py --strict
 python3 tests/validation/test_slug_derivable.py
@@ -582,13 +589,15 @@ python3 tests/validation/test_url_integrity.py
 python3 tests/validation/test_wcag_manual_criteria.py
 python3 tests/validation/test_csp_strict.py
 python3 tests/validation/test_sri_integrity.py
+python3 tests/validation/test_shared_manifest.py
+python3 tests/validation/test_retired_contact.py
 python3 tests/validation/test_meta_description_clean.py
 python3 tests/validation/test_canonical_consistency.py
 python3 tests/validation/test_structured_data.py
 # Author facts on every built page match _data/profile.yml.
 python3 tests/validation/test_profile_built.py
 python3 scripts/seo_and_audit/check_unique_titles.py
-# Cloudflare Worker (edge Accept-Language router + security headers) —
+# Cloudflare Worker (edge Accept-Language router + security headers):
 # pure-logic tests, no Cloudflare runtime required. 100% line/branch/
 # function coverage is enforced via Node's built-in test coverage so the
 # CSP and locale-routing decision tree stays exhaustively tested.
@@ -605,12 +614,13 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-include='workers/live-kpi.js' \
     --test-coverage-include='workers/clock.js' \
     --test-coverage-include='workers/locale.js' \
+    --test-coverage-include='workers/retired-locales.js' \
     workers/test_lang_router.mjs workers/test_edge_routes.mjs \
     workers/test_edge_redirects.mjs \
     workers/test_crawl_redirects.mjs workers/test_live_kpi.mjs \
     workers/test_clock.mjs workers/test_locale_routing.mjs \
     workers/test_site_origin.mjs
-  # ActivityPub sibling — same 100% line/branch/function coverage gate,
+  # ActivityPub sibling: same 100% line/branch/function coverage gate,
   # tested in isolation so the webfinger / actor / inbox / outbox decision
   # tree stays exhaustively covered as it grows past starter scope.
   node --test \
@@ -620,7 +630,7 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-functions=100 \
     --test-coverage-include='workers/activitypub.js' \
     workers/test_activitypub.mjs
-  # MCP sibling — exposes the corpus over /mcp/v1/* as a read-only API.
+  # MCP sibling: exposes the corpus over /mcp/v1/* as a read-only API.
   # Same exhaustive-coverage gate; hermetic (stubs globalThis.fetch for
   # manifest + JSONL). 100/100/100 mandatory because the route is the
   # discovery surface that AI clients hit.
@@ -645,7 +655,7 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-functions=100 \
     --test-coverage-include='assets/js/vendor/web-vitals.js' \
     tests/unit/web-vitals/web-vitals.test.mjs
-  # index-scorecard scoring core — the single source of truth for the
+  # index-scorecard scoring core: the single source of truth for the
   # self-assessment composite maths + URL-state codec, imported unchanged by
   # the browser component. Golden-file pinned + gated at 100/100/100 so the
   # number a reader shares can never silently drift.
@@ -656,7 +666,7 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-functions=100 \
     --test-coverage-include='assets/js/index-scorecard/scoring.js' \
     tests/unit/index-scorecard/scoring.test.mjs
-  # iso20022-simulator core + baked capture data — the pure logic behind the
+  # iso20022-simulator core + baked capture data: the pure logic behind the
   # /iso20022-mcp/ interactive simulator, imported unchanged by the browser
   # component. Golden-file pinned + gated at 100/100/100 so neither the
   # captured transcripts nor their sentence-to-XML mappings can silently
@@ -672,7 +682,7 @@ if command -v node >/dev/null 2>&1; then
 fi
 
 # Deployment is the public/ Pages artifact uploaded by CI
-# (.github/workflows/ci.yml) — nothing is served from a git-tracked
+# (.github/workflows/ci.yml): nothing is served from a git-tracked
 # directory, so no local mirror step is needed.
 
 if (( SERVE )); then

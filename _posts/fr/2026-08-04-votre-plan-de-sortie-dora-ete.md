@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Votre plan de sortie DORA a été chiffré, pas planifié. Le prix disparaît en janvier.
 
-**Dans cinq mois, la facture qui rendait la sortie du cloud impensable est ramenée à zéro par la loi, et la plus solide des excuses en gestion du risque tiers disparaît avec elle.** DORA impose des stratégies de sortie pour les services informatiques soutenant des fonctions critiques ou importantes depuis son entrée en application. La plupart des banques les ont rédigées. Bien moins les ont chiffrées, et moins encore les ont répétées, parce que la réponse honnête à « que faudrait-il pour partir ? » supposait une facture de transfert de données que personne ne souhaitait poser devant un comité des coûts. À compter du **12 janvier 2027**, le règlement européen sur les données supprime purement et simplement les frais de changement de fournisseur, transfert de données compris. Cela ne rend pas la migration facile. Cela retire le seul obstacle que l'on pouvait qualifier d'insurmontable sans que personne ait eu à vérifier s'il l'était — et une fois la barrière commerciale levée, il reste une question d'ingénierie à laquelle un superviseur est en droit d'obtenir une réponse.
+**Dans cinq mois, la facture qui rendait la sortie du cloud impensable est ramenée à zéro par la loi, et la plus solide des excuses en gestion du risque tiers disparaît avec elle.** DORA impose des stratégies de sortie pour les services informatiques soutenant des fonctions critiques ou importantes depuis son entrée en application. La plupart des banques les ont rédigées. Bien moins les ont chiffrées, et moins encore les ont répétées, parce que la réponse honnête à « que faudrait-il pour partir ? » supposait une facture de transfert de données que personne ne souhaitait poser devant un comité des coûts. À compter du **12 janvier 2027**, le règlement européen sur les données supprime purement et simplement les frais de changement de fournisseur, transfert de données compris. Cela ne rend pas la migration facile. Cela retire le seul obstacle que l'on pouvait qualifier d'insurmontable sans que personne ait eu à vérifier s'il l'était, et une fois la barrière commerciale levée, il reste une question d'ingénierie à laquelle un superviseur est en droit d'obtenir une réponse.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Gratuit ne veut pas dire facile.</strong> Le règlement supprime les frais, pas la réarchitecture. Les dépendances aux services managés ne deviennent pas portables parce que le transfert est devenu gratuit.</li>
   <li><strong>« Suffisamment testés » est la formule qui mord.</strong> DORA demandait des plans de sortie testés, pas rédigés, et l'excuse commerciale justifiant l'écart est retirée à une date connue.</li>
   <li><strong>Les contrats sont le chantier immédiat.</strong> Des clauses rédigées autour d'un régime tarifaire qui cesse d'exister doivent être réécrites avant le cycle de renouvellement, pas après.</li>
-  <li><strong>La question gênante est la concentration.</strong> Si la sortie est désormais peu coûteuse et reste peu crédible, la raison est architecturale — et c'est précisément ce sur quoi les superviseurs interrogent.</li>
+  <li><strong>La question gênante est la concentration.</strong> Si la sortie est désormais peu coûteuse et reste peu crédible, la raison est architecturale, et c'est précisément ce sur quoi les superviseurs interrogent.</li>
 </ul>
 <p class="post-lead-related"><strong>Lectures associées :</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA vous a exemptés de NIS2. Il ne vous exemptera pas du CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">La red team est devenue une chaîne d'approvisionnement supervisée : ce qu'exige vraiment le régime TLPT de DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Une date, pas une tendance.** Les frais de changement prennent fin le 12 janvier 2027. Le droit légal de changer de fournisseur, et de recevoir une assistance technique pour le faire, est en vigueur depuis le 12 septembre 2025.
 > - **C'est l'excuse qui est retirée, pas la difficulté.** La tarification du transfert n'a jamais été la seule raison pour laquelle les plans de sortie restaient théoriques. C'était la raison qui n'obligeait personne à admettre un problème d'architecture.
 > - **DORA demandait déjà plus qu'un document.** L'article 28, paragraphe 8, impose des stratégies de sortie complètes, documentées, suffisamment testées et réexaminées périodiquement.
-> - **La question du superviseur change de forme.** Non plus « avez-vous un plan de sortie ? » mais « vous nous avez dit que le coût était la contrainte — elle a disparu, montrez-nous la répétition. »
+> - **La question du superviseur change de forme.** Non plus « avez-vous un plan de sortie ? » mais « vous nous avez dit que le coût était la contrainte : elle a disparu, montrez-nous la répétition. »
 
 ## Ce qui change réellement le 12 janvier 2027
 
@@ -117,7 +117,7 @@ Depuis le **12 septembre 2025**, les clients des services de traitement de donn�
 
 Depuis l'entrée en vigueur du règlement, un régime transitoire a plafonné ce que les fournisseurs peuvent facturer. Durant cette fenêtre, les frais de changement et de transfert ne pouvaient excéder les coûts réellement supportés par le fournisseur et directement liés au processus de changement concerné. Aucune marge, aucune tarification stratégique.
 
-À compter du **12 janvier 2027**, en vertu de la disposition de retrait progressif de l'article 29, les frais de changement sont purement interdits. Cela inclut les frais de transfert de données — la tarification au gigaoctet qui a fait l'essentiel du travail pour rendre la modélisation d'une sortie prohibitive.
+À compter du **12 janvier 2027**, en vertu de la disposition de retrait progressif de l'article 29, les frais de changement sont purement interdits. Cela inclut les frais de transfert de données : la tarification au gigaoctet qui a fait l'essentiel du travail pour rendre la modélisation d'une sortie prohibitive.
 
 Trois conséquences en découlent immédiatement, et une seule concerne l'argent.
 
@@ -141,11 +141,11 @@ En dessous, trois contraintes plus dures faisaient le vrai travail, et aucune n'
 
 | Obstacle à la sortie | Supprimé le 12 janvier 2027 ? |
 |---|---|
-| Frais de transfert et de changement | **Oui** — purement interdits |
-| Clauses contractuelles bâties sur ces frais | Non — à renégocier |
-| Couplage aux services managés | Non — réarchitecture, pas transfert |
+| Frais de transfert et de changement | **Oui** : purement interdits |
+| Clauses contractuelles bâties sur ces frais | Non : à renégocier |
+| Couplage aux services managés | Non : réarchitecture, pas transfert |
 | Gravité des données du parc analytique | Non |
-| Absence de bascule répétée | Non — c'est là le travail |
+| Absence de bascule répétée | Non : c'est là le travail |
 
 La colonne de droite est le sujet. Une seule ligne change, et c'est celle qui tenait lieu de toutes les autres.
 
@@ -153,7 +153,7 @@ La colonne de droite est le sujet. Une seule ligne change, et c'est celle qui te
 
 L'obligation ainsi mise à nu n'est pas nouvelle, et elle est plus exigeante qu'on ne la traite habituellement.
 
-L'article 28, paragraphe 8, impose aux entités financières de mettre en place des stratégies de sortie pour les services informatiques soutenant des fonctions critiques ou importantes. Ces stratégies doivent tenir compte de la défaillance du fournisseur, de la détérioration de la qualité de service, des perturbations d'activité résultant d'une fourniture inadéquate et des risques matériels pesant sur le déploiement continu du service. Les plans doivent être complets, documentés et — la formule qui compte — **suffisamment testés et réexaminés périodiquement**.
+L'article 28, paragraphe 8, impose aux entités financières de mettre en place des stratégies de sortie pour les services informatiques soutenant des fonctions critiques ou importantes. Ces stratégies doivent tenir compte de la défaillance du fournisseur, de la détérioration de la qualité de service, des perturbations d'activité résultant d'une fourniture inadéquate et des risques matériels pesant sur le déploiement continu du service. Les plans doivent être complets, documentés et, la formule qui compte, **suffisamment testés et réexaminés périodiquement**.
 
 « Suffisamment testés » a toujours été la clause difficile. Un document décrivant une migration n'est pas la preuve que la migration est possible dans un délai tolérable. L'attente prudentielle porte sur la capacité, pas sur l'artefact.
 
@@ -182,7 +182,7 @@ Cela produit un chantier discret avec une échéance naturelle : recenser les co
 
 Il existe une possibilité inconfortable qu'il faut nommer, car la date de janvier la mettra au grand jour.
 
-Si le changement est gratuit et que la sortie demeure peu crédible, alors le coût n'a jamais été la contrainte déterminante. La contrainte déterminante était la concentration — une fonction critique reposant sur un fournisseur qu'elle ne peut pratiquement pas quitter, ce qui est précisément la situation que le régime des tiers de DORA existe pour révéler, et la raison pour laquelle les fournisseurs tiers critiques de services informatiques sont désignés et supervisés.
+Si le changement est gratuit et que la sortie demeure peu crédible, alors le coût n'a jamais été la contrainte déterminante. La contrainte déterminante était la concentration : une fonction critique reposant sur un fournisseur qu'elle ne peut pratiquement pas quitter, ce qui est précisément la situation que le régime des tiers de DORA existe pour révéler, et la raison pour laquelle les fournisseurs tiers critiques de services informatiques sont désignés et supervisés.
 
 Ce n'est pas un plaidoyer pour rapatrier les charges de travail. Le cloud reste la bonne réponse pour l'essentiel de ce que font tourner les banques, et une sortie mal exécutée vaut moins qu'une dépendance bien gérée. C'est un plaidoyer pour savoir dans laquelle des deux situations on se trouve, et pouvoir le démontrer. L'établissement capable de dire « nous avons testé une sortie partielle de ce service, elle a pris onze semaines, voici ce qui a cassé » se trouve dans une conversation prudentielle radicalement différente de celui qui produit un document de quarante pages et une estimation.
 
@@ -192,13 +192,13 @@ Le règlement a retiré l'excuse. Il n'a pas retiré le problème, et il n'allai
 
 Cinq mouvements, et le premier n'est pas une revue contractuelle.
 
-1. **Choisissez une fonction critique ou importante et chiffrez honnêtement la sortie — maintenant, aux anciens prix.** Vous voulez le chiffre tant que le transfert a encore un prix, car il vous dit quelle part de votre réticence était financière. Souvent, la réponse est : moins qu'on ne le supposait.
+1. **Choisissez une fonction critique ou importante et chiffrez honnêtement la sortie : maintenant, aux anciens prix.** Vous voulez le chiffre tant que le transfert a encore un prix, car il vous dit quelle part de votre réticence était financière. Souvent, la réponse est : moins qu'on ne le supposait.
 2. **Répétez une sortie partielle.** Pas tout le parc. Un service, une dépendance, une restauration chez un second fournisseur ou sur une empreinte interne, chronomètre en marche. Le produit est une durée et une liste de défauts, ce que « suffisamment testé » réclame.
 3. **Recensez les clauses qui meurent en janvier.** Frais de changement, tarification du transfert, obligations d'assistance calibrées sur eux. Intégrez les corrections au cycle de renouvellement plutôt que de laisser en vigueur par inertie des stipulations inapplicables.
 4. **Séparez transfert et réécriture, charge par charge.** Deux colonnes. Ce qui pourrait bouger avec un transfert gratuit, et ce qu'il faudrait reconstruire. La seconde colonne est votre véritable horizon de sortie, et c'est le chiffre que le conseil n'a jamais reçu.
 5. **Attribuez la capacité à un responsable entre les tests.** La capacité de sortie est une propriété de l'architecture actuelle, pas un document avec une date de revue. Sans responsable désigné, elle se dégrade discrètement à chaque sprint qui ajoute une dépendance managée.
 
-L'allègement réglementaire arrive généralement sous la forme d'un retrait. Celui-ci retire un chiffre qui tenait lieu d'argument. Les établissements qui paraîtront les plus mauvais en 2027 ne seront pas ceux restés chez un fournisseur unique — la plupart le seront. Ce seront ceux qui auront passé deux ans à dire aux superviseurs que le coût était l'obstacle, et qui n'auront rien à répondre en janvier lorsqu'il ne le sera plus.
+L'allègement réglementaire arrive généralement sous la forme d'un retrait. Celui-ci retire un chiffre qui tenait lieu d'argument. Les établissements qui paraîtront les plus mauvais en 2027 ne seront pas ceux restés chez un fournisseur unique : la plupart le seront. Ce seront ceux qui auront passé deux ans à dire aux superviseurs que le coût était l'obstacle, et qui n'auront rien à répondre en janvier lorsqu'il ne le sera plus.
 
 ## Foire aux questions
 

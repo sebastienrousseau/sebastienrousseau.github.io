@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstracte digitale bestuurstafel die oplost in kwantumroosters — visualisatie van de strategische governance die nodig is om de kernbankinfrastructuur naar FIPS 203 en 204 te migreren"
+banner_alt: "Abstracte digitale bestuurstafel die oplost in kwantumroosters: visualisatie van de strategische governance die nodig is om de kernbankinfrastructuur naar FIPS 203 en 204 te migreren"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -35,7 +35,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Post-Quantum Security Scorecard 2026: een bestuurskader"
 short_name: "sebastienrousseau"
-subtitle: "Hoe besturen de migratie naar NIST FIPS 203 en 204 moeten meten en besturen — CBOM-volledigheid bewaken en Harvest-Now-Decrypt-Later (HNDL)-blootstelling in corporate treasury beperken."
+subtitle: "Hoe besturen de migratie naar NIST FIPS 203 en 204 moeten meten en besturen: CBOM-volledigheid bewaken en Harvest-Now-Decrypt-Later (HNDL)-blootstelling in corporate treasury beperken."
 tags: "post-kwantum, cryptografie, banken, governance, DORA, FIPS-203, FIPS-204, CBOM, HNDL, KyberLib, SM&CR"
 theme-color: "0, 83, 191"
 title: "Post-Quantum Security Scorecard 2026: een metriekkader op bestuursniveau"
@@ -161,11 +161,11 @@ graph TD
 
 ## Conclusie
 
-Het cryptografische domein van een Tier-1 bank is niet langer een CISO-zorg. Het is fiduciaire infrastructuur. NIST FIPS 203 en 204 leggen de algoritmen vast; DORA Artikel 5 legt het verantwoordingsoppervlak vast; SM&CR koppelt het aan een met naam genoemde senior manager. De bovenstaande scorecard — Inventarisvolledigheid, HNDL-blootstelling, Migratievoortgang, Crypto-Agility — geeft het bestuur de vier cijfers die het nodig heeft om dit domein te besturen zonder de cryptografische code te hoeven lezen.
+Het cryptografische domein van een Tier-1 bank is niet langer een CISO-zorg. Het is fiduciaire infrastructuur. NIST FIPS 203 en 204 leggen de algoritmen vast; DORA Artikel 5 legt het verantwoordingsoppervlak vast; SM&CR koppelt het aan een met naam genoemde senior manager. De bovenstaande scorecard (Inventarisvolledigheid, HNDL-blootstelling, Migratievoortgang, Crypto-Agility) geeft het bestuur de vier cijfers die het nodig heeft om dit domein te besturen zonder de cryptografische code te hoeven lezen.
 
 Het belangrijkste cijfer is HNDL-blootstelling. Elk verouderd versleuteld record dat vandaag in een wholesale-betalingsarchief staat, zal leesbaar zijn op de dag dat de eerste cryptografisch relevante kwantumcomputer wordt geleverd. Het aftellen verloopt stil en asymmetrisch: verdedigers kunnen alleen handelen op de data die zij in handen hebben, tegenstanders kunnen handelen op data die zij jaren geleden al hebben geëxfiltreerd. Een 30-jarig bedrijfsobligatiecontract dat in 2024 met RSA-2048 is versleuteld, is een contract dat zijn vertrouwelijkheidsgarantie verliest op de dag dat een CRQC operationeel wordt.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) en zijn tegenhangers veranderen dit van een meerjarige platformherschrijving in een configuratiewijziging. De taak van het bestuur is niet om de code te schrijven. De taak van het bestuur is te eisen dat de Crypto-Agility Readiness Index — het aandeel kerntoepassingen achter een geabstraheerde cryptografische interface — binnen twaalf maanden door de 85% gaat, en de kwartaalscorecard te lezen.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) en zijn tegenhangers veranderen dit van een meerjarige platformherschrijving in een configuratiewijziging. De taak van het bestuur is niet om de code te schrijven. De taak van het bestuur is te eisen dat de Crypto-Agility Readiness Index, het aandeel kerntoepassingen achter een geabstraheerde cryptografische interface, binnen twaalf maanden door de 85% gaat, en de kwartaalscorecard te lezen.
 
 <aside class="author-card" aria-label="Over de auteur"><img alt="Portret van Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banktechnoloog die schrijft over toegepaste AI, ISO 20022-migratie, post-kwantum cryptografie voor financiële dienstverlening en de structurele transformatie van wholesale-betalingen.</span><span class="author-credentials">Meer dan 20 jaar bij HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Laatst beoordeeld op <time datetime="2026-06-29">2026-06-29</time>.</p>

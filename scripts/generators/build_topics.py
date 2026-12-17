@@ -8,7 +8,7 @@ A pillar page bundles a curated set of dated posts under a named topic
 (e.g. "Post-Quantum Cryptography") with a hand-written lede + a card
 grid of the cluster's posts. The page is a full standalone HTML
 document sharing the same shell (nav, footer, head meta, CSS) as the
-existing /articles/ listing — we fork the rendered shell rather than
+existing /articles/ listing: we fork the rendered shell rather than
 re-implementing it, so layout drift can't happen.
 
 Inputs:
@@ -24,7 +24,7 @@ Outputs:
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -44,9 +44,39 @@ OUT = PUBLIC / "topics"
 # Curated topic clusters. Slug -> {title, lede, slugs[]}. Edit here when
 # you reshape the taxonomy or add new posts.
 TOPICS: dict[str, dict[str, object]] = {
+    "open-finance-digital-identity": {
+        "title": "Open Finance & Digital Identity",
+        "banner": "https://cloudcdn.pro/stocks/images/adam-smigielski-K5mPtONmpHM.webp",
+        "lede": "Open banking APIs, financial data sharing and digital identity wallets: analysis of FiDA, eIDAS and the choices facing banks and their customers.",
+        "slugs": [],
+    },
+    "cybersecurity-secure-engineering": {
+        "title": "Cybersecurity & Secure Engineering",
+        "banner": "https://cloudcdn.pro/stocks/images/fully-homomorphic-encryption.webp",
+        "lede": "Practical security for financial infrastructure and software: threat-led testing, cryptographic inventories, identity and resilient developer tooling.",
+        "slugs": [],
+    },
+    "quantum-computing-science": {
+        "title": "Quantum Computing & Science",
+        "banner": "https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp",
+        "lede": "Quantum algorithms, computing research and emerging physics, from financial experiments with Qiskit to precision clocks and celestial holography.",
+        "slugs": [],
+    },
+    "physical-ai-robotics": {
+        "title": "Physical AI & Robotics",
+        "banner": "https://cloudcdn.pro/stocks/images/alex-knight-2EJCSULRwC8.webp",
+        "lede": "Explore robotics, open models and in-memory computing, with reporting on industrial automation and the people who work alongside machines.",
+        "slugs": [],
+    },
+    "culture-society": {
+        "title": "Culture & Society",
+        "banner": "https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA.webp",
+        "lede": "Ideas about creativity, education, music and the social implications of technology, from AI photography to the UK's acid jazz scene.",
+        "slugs": [],
+    },
     "post-quantum-cryptography": {
         "title": "Post-Quantum Cryptography",
-        "banner": "https://cloudcdn.pro/stocks/images/leo_visions-Q_y8ZzhQ2_s-unsplash.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash.webp",
         "lede": (
             "Lattice-based cryptography, NIST PQC standards, quantum-safe payments, "
             "and the harvest-now-decrypt-later threat. Research notes, open-source "
@@ -57,7 +87,6 @@ TOPICS: dict[str, dict[str, object]] = {
             "2026-11-23-composite-ml-dsa-rfc-10073",
             "2026-11-16-quantum-safe-readiness-epaa",
             "2026-10-26-mystery-seeds-behind-nist-curves-were-never-hashes-claude",
-            "2026-09-15-two-nuclear-clocks-vienna-and-beijing-haven-t-beaten-atomic-clocks-yet",
             "2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026",
             "2026-05-18-quantum-cryptography-standards-developments-2026",
             "2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance",
@@ -76,7 +105,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "iso-20022-payments": {
         "title": "ISO 20022 & Payments",
-        "banner": "https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/digital-constellation.webp",
         "lede": (
             "Cross-border message migration, structured-address compliance, "
             "SEPA Instant, SWIFT gpi, and the wholesale-payments rails carrying "
@@ -95,13 +124,11 @@ TOPICS: dict[str, dict[str, object]] = {
             "2026-05-12-iso-20022-pacs008-structured-address-deadline",
             "2025-09-01-quantum-safe-payments-epaa",
             "2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001",
-            "2018-02-15-the-making-of-the-express-transaction-credits-platform",
-            "2018-02-04-unveiling-a-new-cryptocurrency-and-offering-future-faster-payment-solution",
         ],
     },
     "cloud-native-banking": {
         "title": "Cloud Native Banking",
-        "banner": "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp",
         "lede": (
             "Kubernetes-based platform engineering for regulated institutions: "
             "DORA-tested operational resilience, VM and container convergence, "
@@ -109,7 +136,6 @@ TOPICS: dict[str, dict[str, object]] = {
             "ship critical services under supervision."
         ),
         "slugs": [
-            "2026-10-13-moving-past-moores-law-in-memory-compute-edge-robotics",
             "2026-09-20-cloudflare-wants-to-issue-its-own-certificates-free-ca-concentration",
             "2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026",
             "2026-05-20-cloud-native-banking-financial-institutions-2026",
@@ -118,7 +144,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "applied-ai-banking": {
         "title": "Applied AI in Banking",
-        "banner": "https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp",
         "lede": (
             "Generative AI, multimodal LLMs, voice, and speech models, and how they "
             "reshape banking operations, customer service, and product engineering "
@@ -131,15 +157,10 @@ TOPICS: dict[str, dict[str, object]] = {
             "2026-10-28-why-the-fca-is-regulating-ai-without-an-ai-rulebook",
             "2026-10-25-agentic-ai-breaks-the-assumption-behind-every-task-exposure-forecast",
             "2026-10-24-modernisation-never-finishes-exceptions-pile-up",
-            "2026-10-13-physical-ai-robotics-workforce-governance-industrial-operations",
-            "2026-10-13-open-source-physical-ai-lerobot-end-to-end-robotics",
-            "2026-10-13-moving-past-moores-law-in-memory-compute-edge-robotics",
-            "2026-10-13-humanoid-functional-robotics-manufacturing-automation",
             "2026-09-30-detector-reads-probabilities-instead-of-verdicts-44-benchmarks",
             "2026-09-25-when-technology-lands-before-institutions-adapt-mit-ai-committee",
             "2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026",
             "2026-05-17-agentic-engineering-banks-blueprint-2026",
-            "2026-05-11-lucy-besson-knowledge-transfer-ai-quantum",
             "2024-04-01-openvoice-leading-innovation-in-voice-cloning-technology",
             "2024-03-18-advancing-ai-with-multimodal-llms-insights-from-mm1",
             "2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper",
@@ -148,21 +169,18 @@ TOPICS: dict[str, dict[str, object]] = {
             "2024-02-19-unlocking-gemini-google-ai-revolution-explained",
             "2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation",
             "2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance",
-            "2024-02-08-revolutionising-advertising-how-ai-shapes-the-future",
             "2024-01-29-ai-powered-audio-insights-analysis-translations",
             "2024-01-23-advancements-in-ai-prompt-engineering",
-            "2024-01-15-alien-studio-revolutionising-art-with-ai-photography",
             "2024-01-01-ai-trends-2024-insights-and-predictions-for-the-future",
             "2023-11-12-exploring-generative-ai",
         ],
     },
     "rust-open-source": {
-        "title": "Rust & Open Source",
-        "banner": "https://cloudcdn.pro/stocks/images/rustlogs.webp",
+        "title": "Open Source & Developer Tools",
+        "banner": "https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA.webp",
         "lede": (
-            "Open-source Rust libraries I author and maintain: logging, code "
-            "generation, date-time, cryptographic primitives, Kyber-based KEM, "
-            "and a Rust static site generator."
+            "Open-source libraries, infrastructure and developer tools, from Rust cryptography "
+            "and accessible HTML generation to secure workstations and cloud platforms."
         ),
         "slugs": [
             "2026-10-13-open-source-physical-ai-lerobot-end-to-end-robotics",
@@ -208,7 +226,6 @@ TOPICS: dict[str, dict[str, object]] = {
             "2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security",
             "2026-11-24-super-agents-one-session-per-task",
             "2026-10-25-agentic-ai-breaks-the-assumption-behind-every-task-exposure-forecast",
-            "2026-10-13-humanoid-functional-robotics-manufacturing-automation",
             "2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026",
             "2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026",
             "2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026",
@@ -219,7 +236,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "treasury-automation": {
         "title": "Treasury Automation",
-        "banner": "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/corporate-finance.webp",
         "lede": (
             "Programmable liquidity, autonomous treasury, ISO 20022 payment "
             "engines, and the open-source toolkits that turn CAMT / pacs.008 / "
@@ -237,7 +254,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "operational-resilience-dora": {
         "title": "Operational Resilience & DORA",
-        "banner": "https://cloudcdn.pro/stocks/images/simone-hutsch-oqlh6RsrYB0.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/jez-timms-4xLteCXh6X0.webp",
         "lede": (
             "DORA Article 5 board accountability, BCBS 239 risk-data aggregation, "
             "third-party concentration risk, exit testing, and the engineering "
@@ -258,7 +275,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "stablecoins-tokenisation": {
         "title": "Stablecoins & Tokenisation",
-        "banner": "https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp",
         "lede": (
             "Tokenised deposits, money-market funds, wholesale CBDC pilots, "
             "BlackRock's BRSRV/BSTBL, the GENIUS Act, and the engineering choices "
@@ -277,7 +294,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "generative-ai-llms": {
         "title": "Generative AI & LLMs",
-        "banner": "https://cloudcdn.pro/stocks/images/mm1-visual.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/tim-mossholder-z8y36JocqkU.webp",
         "lede": (
             "Foundation models, multimodal LLMs (Gemini, Gemma, Mistral, MM1), "
             "prompt engineering, and the open-source releases that shape what "
@@ -318,7 +335,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "ai-governance-regulation": {
         "title": "AI Governance & Regulation",
-        "banner": "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/vladislav-klapin-YeO44yVTl20.webp",
         "lede": (
             "EU AI Act conformity, SR 11-7 model risk, board-level accountability, "
             "auditability of autonomous workflows, and the regulatory frame for "
@@ -332,7 +349,6 @@ TOPICS: dict[str, dict[str, object]] = {
             "2026-11-20-ai-adoption-uk-financial-services-2026",
             "2026-10-28-why-the-fca-is-regulating-ai-without-an-ai-rulebook",
             "2026-10-24-modernisation-never-finishes-exceptions-pile-up",
-            "2026-10-13-physical-ai-robotics-workforce-governance-industrial-operations",
             "2026-09-25-when-technology-lands-before-institutions-adapt-mit-ai-committee",
             "2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026",
             "2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026",
@@ -342,7 +358,7 @@ TOPICS: dict[str, dict[str, object]] = {
     },
     "wholesale-payments-rails": {
         "title": "Wholesale Payments Rails",
-        "banner": "https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp",
+        "banner": "https://cloudcdn.pro/stocks/images/johann-juraver-qyFaXDPecSQ.webp",
         "lede": (
             "Multi-rail strategy across cards, A2A, RTP, FedNow, open banking, "
             "and stablecoin corridors. Wholesale economics, settlement finality, "
@@ -372,6 +388,7 @@ PILLARS: list[dict[str, object]] = [
         "lede": "Post-quantum migration, DORA-grade operational resilience, and the governance framework around AI in financial services.",
         "topics": [
             "post-quantum-cryptography",
+            "cybersecurity-secure-engineering",
             "operational-resilience-dora",
             "ai-governance-regulation",
         ],
@@ -382,6 +399,7 @@ PILLARS: list[dict[str, object]] = [
         "lede": "ISO 20022 migration, wholesale settlement, stablecoins, tokenised deposits, and the corporate treasury function around them.",
         "topics": [
             "iso-20022-payments",
+            "open-finance-digital-identity",
             "wholesale-payments-rails",
             "stablecoins-tokenisation",
             "treasury-automation",
@@ -408,12 +426,18 @@ PILLARS: list[dict[str, object]] = [
             "blockchain-digital-assets",
         ],
     },
+    {
+        "slug": "science-culture",
+        "name": "Science & culture",
+        "lede": "Quantum research, physical AI, creativity and the ideas shaping society.",
+        "topics": ["quantum-computing-science", "physical-ai-robotics", "culture-society"],
+    },
 ]
 
 
 def read_frontmatter(slug: str) -> dict[str, str]:
     """Parse a post's YAML frontmatter into a flat dict. Returns {} if
-    the slug doesn't resolve to a file — callers warn/exit on that case."""
+    the slug doesn't resolve to a file: callers warn/exit on that case."""
     return _core_read_frontmatter(POSTS / f"{slug}.md")
 
 
@@ -447,7 +471,7 @@ def _discover_frontmatter_topic_assignments() -> dict[str, list[str]]:
     PRs collided every time on those edits. Articles now self-assign
     via frontmatter (``topic_clusters: "iso-20022-payments, applied-ai-banking"``)
     and the merge happens at build time. PRs that don't set the field
-    just don't appear in any topic page — same as before.
+    just don't appear in any topic page: same as before.
     """
     out: dict[str, list[str]] = {}
     dated = _dated_post_frontmatter()
@@ -484,12 +508,12 @@ def _merge_frontmatter_assignments_into_topics() -> None:
             merged.append(s)
         TOPICS[cluster]["slugs"] = merged
     if unknown_clusters:
-        # Don't hard-fail — an article referencing an unknown cluster
+        # Don't hard-fail: an article referencing an unknown cluster
         # is recoverable (drop the bad reference at merge time). But
         # surface it so the typo gets caught.
         for c in sorted(set(unknown_clusters)):
             print(
-                f"build_topics: warning — article frontmatter references "
+                f"build_topics: warning, article frontmatter references "
                 f"unknown topic_cluster '{c}'; skipping.",
                 file=sys.stderr,
             )
@@ -602,7 +626,7 @@ def _strip_shell_hero(shell: str) -> str:
 
 def _strip_extra_jsonld(shell: str) -> str:
     """The articles shell ships an ItemList JSON-LD block listing every
-    article. Strip it — the topic page emits its own ItemList scoped to
+    article. Strip it: the topic page emits its own ItemList scoped to
     the cluster."""
     blocks = _LDJSON_BLOCKS_RE.findall(shell)
     if not blocks:
@@ -708,12 +732,12 @@ def render_topic(slug: str, spec: dict[str, object], shell: str) -> tuple[str, s
         cards.append(render_card(s, fm))
         post_titles.append(fm.get("title") or s)
     if missing:
-        # Hard fail — silently dropping cards from a topic page lets a
+        # Hard fail: silently dropping cards from a topic page lets a
         # typo in TOPICS[].slugs ship to production unnoticed. Surface
         # the bad slugs so the editor fixes the typo before the build
         # completes.
         print(
-            f"build_topics: ERROR — topic '{slug}' references unknown slug(s):",
+            f"build_topics: ERROR, topic '{slug}' references unknown slug(s):",
             file=sys.stderr,
         )
         for s in missing:
@@ -727,7 +751,7 @@ def render_topic(slug: str, spec: dict[str, object], shell: str) -> tuple[str, s
     out = _strip_shell_hero(out)
     out = _swap_main_body(out, body)
 
-    page_title = f"{title} — Sebastien Rousseau"
+    page_title = f"{title} | Sebastien Rousseau"
     out = _TITLE_RE.sub(f"<title>{html.escape(page_title)}</title>", out, count=1)
     out = _DESC_RE.sub(
         f'<meta name="description" content="{html.escape(lede, quote=True)}"',
@@ -747,7 +771,7 @@ def render_topic(slug: str, spec: dict[str, object], shell: str) -> tuple[str, s
 
 def _render_topic_card(topic_slug: str) -> str:
     """Render a single topic card for the hub. Returns empty string if
-    the slug is missing from TOPICS — surfaces a build warning instead."""
+    the slug is missing from TOPICS: surfaces a build warning instead."""
     spec = TOPICS.get(topic_slug)
     if not spec:
         sys.stderr.write(f"build_topics: PILLARS references unknown topic {topic_slug!r}\n")
@@ -757,16 +781,18 @@ def _render_topic_card(topic_slug: str) -> str:
     banner = html.escape(str(spec.get("banner") or ""))
     count = len(spec["slugs"])  # type: ignore[arg-type]
     url = f"/topics/{topic_slug}/index.html"
+    # The heading link below names the card; the picture repeats it, so
+    # it stays out of the accessibility tree and the tab order.
     if banner:
         media = (
-            f'<a class="newsroom-card-media" href="{url}" aria-label="{title}">'
-            f'<img src="{banner}" alt="{title} topic banner" '
+            f'<a class="newsroom-card-media" href="{url}" aria-hidden="true" tabindex="-1">'
+            f'<img src="{banner}" alt="" '
             f'loading="lazy" decoding="async" '
             f'width="800" height="800"></a>'
         )
     else:
         media = (
-            f'<a class="newsroom-card-media" href="{url}" aria-label="{title}" '
+            f'<a class="newsroom-card-media" href="{url}" aria-hidden="true" tabindex="-1" '
             'style="background:linear-gradient(135deg,var(--cl-grey-100,#f1f3f7),var(--cl-grey-200,#e3e6ed));aspect-ratio:1/1"></a>'
         )
     return (
@@ -783,9 +809,9 @@ def _render_topic_card(topic_slug: str) -> str:
 def render_hub(shell: str) -> tuple[str, str]:
     """Topic-hub page: /topics/index.html grouped by pillar."""
     total_topics = sum(len(p["topics"]) for p in PILLARS)  # type: ignore[arg-type]
-    total_articles = sum(len(spec["slugs"]) for spec in TOPICS.values())  # type: ignore[arg-type]
+    total_articles = len({slug for spec in TOPICS.values() for slug in spec["slugs"]})  # type: ignore[union-attr]
 
-    # Pillar groups — each pillar gets a header + a 3-up card grid.
+    # Pillar groups: each pillar gets a header + a 3-up card grid.
     pillar_sections: list[str] = []
     for pillar in PILLARS:
         pillar_slug = html.escape(str(pillar["slug"]))
@@ -803,7 +829,7 @@ def render_hub(shell: str) -> tuple[str, str]:
             "</section>"
         )
 
-    # Pillar quick-nav (chips). Anchor links into each section — Apple-HIG
+    # Pillar quick-nav (chips). Anchor links into each section: Apple-HIG
     # selective navigation, no full filter UI for 14 items.
     chips = "".join(
         f'<a class="topic-chip" href="#pillar-{html.escape(str(p["slug"]))}">{html.escape(str(p["name"]))}</a>'
@@ -817,21 +843,23 @@ def render_hub(shell: str) -> tuple[str, str]:
         '<header class="newsroom-section-head topic-hub-head" data-reveal>'
         '<p class="newsroom-kicker">PILLARS</p>'
         "<h1>Topics</h1>"
-        '<p class="topic-lede">Four pillars, fourteen topic clusters, every dated article. '
-        "Pick a thread and follow it through the archive.</p>"
+        '<p class="topic-lede">Explore ideas across technology, finance, science and culture. '
+        "Pick a subject and follow it through the archive.</p>"
+        '<p class="topic-glossary">Unfamiliar term? The <a href="/glossary/index.html">glossary</a> '
+        "defines the payments, AI and cryptography terms used across the site.</p>"
         f'<nav class="topic-chips" aria-label="Jump to pillar">{chips}</nav>'
         "</header>"
         '<section class="proof-rail topic-proof" aria-label="Topics at a glance">'
         f'<div class="kpi-cell"><span class="kpi-cell-value">{len(PILLARS)}</span><span class="kpi-cell-label">Pillars</span></div>'
         f'<div class="kpi-cell"><span class="kpi-cell-value">{total_topics}</span><span class="kpi-cell-label">Topic clusters</span></div>'
-        f'<div class="kpi-cell"><span class="kpi-cell-value">{total_articles}</span><span class="kpi-cell-label">Articles indexed</span></div>'
+        f'<div class="kpi-cell"><span class="kpi-cell-value">{total_articles}</span><span class="kpi-cell-label">Articles in topics</span></div>'
         "</section>" + "".join(pillar_sections) + "</section>"
     )
     out = _strip_extra_jsonld(shell)
     out = _strip_shell_hero(out)
     out = _swap_main_body(out, body)
-    title = "Topics — Sebastien Rousseau"
-    desc = "Curated topic clusters covering post-quantum cryptography, ISO 20022, applied AI in banking, Rust open source, and digital assets."
+    title = "Topics | Sebastien Rousseau"
+    desc = "Explore articles on payments, AI, cybersecurity, quantum science, open-source engineering and culture in Sebastien Rousseau’s topic archive."
     out = _TITLE_RE.sub(f"<title>{html.escape(title)}</title>", out, count=1)
     out = _DESC_RE.sub(
         f'<meta name="description" content="{html.escape(desc, quote=True)}"', out, count=1
@@ -845,7 +873,7 @@ def render_hub(shell: str) -> tuple[str, str]:
 
 def main() -> None:
     if not SHELL_SRC.is_file():
-        raise SystemExit(f"shell template missing: {SHELL_SRC} — run ssg first")
+        raise SystemExit(f"shell template missing: {SHELL_SRC}, run ssg first")
     shell = SHELL_SRC.read_text(encoding="utf-8")
     OUT.mkdir(parents=True, exist_ok=True)
     count = 0

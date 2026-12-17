@@ -13,7 +13,13 @@
     "paginationAria": "Paginación",
     "emptyState": "Ningún artículo coincide con los filtros actuales.",
     "previous": "Anterior",
-    "next": "Siguiente"
+    "next": "Siguiente",
+    "description": "Artículos de Sebastien Rousseau sobre IA, pagos, criptografía poscuántica y la tecnología de la banca.",
+    "yearHeading": "Artículos de {year}",
+    "allArticles": "Todos los artículos",
+    "yearCount": "{count} artículos",
+    "yearAria": "Artículos publicados en {year}",
+    "yearDescription": "Todos los artículos publicados por Sebastien Rousseau en {year}: {count} artículos sobre IA, pagos, criptografía poscuántica y la tecnología de la banca."
   },
   "pillars": {
     "ai": "IA aplicada",
@@ -21,6 +27,7 @@
     "infra": "Infraestructura y criptografía",
     "policy": "Política y resiliencia",
     "open-source": "Open source",
-    "leadership": "Dirección bancaria"
+    "leadership": "Dirección bancaria",
+    "culture": "Cultura y sociedad"
   }
 }

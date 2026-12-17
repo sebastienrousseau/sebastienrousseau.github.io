@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, àdírẹ́ẹ̀sì tó ní ìṣètò, CBPR+, àwọn ọjà dátà ìsanwó, kóòdù ìdí ìsanwó, akápò ilé-iṣẹ́, ìbáramu, àyẹ̀wò ìfòfindè, ìṣàwárí àdàmọ̀"
 language: "yo"
-excerpt: "ISO 20022 lẹ́yìn ìṣíkiri kìí ṣe ìparí ètò — ó jẹ́ ìbẹ̀rẹ̀ àǹfààní ọjà dátà. Àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, àlàyé invoice, àti ìṣẹ̀lẹ̀ ipò tó kún ń di àwọn ọjà ìbáramu, àdàmọ̀, owó wíwà, àti ìbámu. Ìbéèrè 2026 ni ìbáwí àpẹẹrẹ: dátà ìsanwó wo ló gbé àkọsílẹ̀ iṣẹ́ oníbàátì wo, tí a sì díyelé fún ilé-iṣẹ́ wo."
+excerpt: "ISO 20022 lẹ́yìn ìṣíkiri kìí ṣe ìparí ètò: ó jẹ́ ìbẹ̀rẹ̀ àǹfààní ọjà dátà. Àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, àlàyé invoice, àti ìṣẹ̀lẹ̀ ipò tó kún ń di àwọn ọjà ìbáramu, àdàmọ̀, owó wíwà, àti ìbámu. Ìbéèrè 2026 ni ìbáwí àpẹẹrẹ: dátà ìsanwó wo ló gbé àkọsílẹ̀ iṣẹ́ oníbàátì wo, tí a sì díyelé fún ilé-iṣẹ́ wo."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "yo_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àwòrán ọjà ISO 20022 2026 — àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, ìránṣẹ́ ìfowó ránṣẹ́ tó kún, ìbáramu, àyẹ̀wò ìfòfindè, àtúnṣe ìsanwó, àti àlàyé akápò."
+item_description: "Àwòrán ọjà ISO 20022 2026: àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, ìránṣẹ́ ìfowó ránṣẹ́ tó kún, ìbáramu, àyẹ̀wò ìfòfindè, àtúnṣe ìsanwó, àti àlàyé akápò."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àwòrán ọjà ISO 20022 2026 — àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, ìránṣẹ́ ìfowó ránṣẹ́ tó kún, ìbáramu, àyẹ̀wò ìfòfindè, àtúnṣe ìsanwó, àti àlàyé akápò."
+twitter_description: "Àwòrán ọjà ISO 20022 2026: àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, ìránṣẹ́ ìfowó ránṣẹ́ tó kún, ìbáramu, àyẹ̀wò ìfòfindè, àtúnṣe ìsanwó, àti àlàyé akápò."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 lẹ́yìn ìṣíkiri kìí ṣe ìparí ètò — ó jẹ́ ìbẹ̀rẹ̀ àǹfààní ọjà dátà. Àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, àlàyé invoice, àwọn ìránṣẹ́ ìwádìí, àti ìṣẹ̀lẹ̀ ipò tó kún ń di àwọn ọjà ìbáramu, àdàmọ̀, owó wíwà, ìbámu, àti àlàyé tí àwọn ilé-iṣẹ́ yóò sanwó owó àfikún fún. Ìbéèrè ìlànà 2026 fún àwọn báńkì ni ìbáwí àpẹẹrẹ: ọjà dátà ìsanwó wo ló gbé àkọsílẹ̀ iṣẹ́ oníbàátì wo, ìṣàkóso wo ló ń ṣiṣẹ́ ní ìyára iṣẹ́, àti báwo ni a ṣe lè díyelé ìṣètò náà. Àwọn báńkì tó tọ́jú ISO 20022 gẹ́gẹ́ bí ìṣíkiri tó parí pàdánù èrè dátà; àwọn báńkì tó tọ́jú gẹ́gẹ́ bí pẹpẹ ọjà ń bú u sí i.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 lẹ́yìn ìṣíkiri kìí ṣe ìparí ètò: ó jẹ́ ìbẹ̀rẹ̀ àǹfààní ọjà dátà. Àdírẹ́ẹ̀sì tó ní ìṣètò, kóòdù ìdí, àlàyé invoice, àwọn ìránṣẹ́ ìwádìí, àti ìṣẹ̀lẹ̀ ipò tó kún ń di àwọn ọjà ìbáramu, àdàmọ̀, owó wíwà, ìbámu, àti àlàyé tí àwọn ilé-iṣẹ́ yóò sanwó owó àfikún fún. Ìbéèrè ìlànà 2026 fún àwọn báńkì ni ìbáwí àpẹẹrẹ: ọjà dátà ìsanwó wo ló gbé àkọsílẹ̀ iṣẹ́ oníbàátì wo, ìṣàkóso wo ló ń ṣiṣẹ́ ní ìyára iṣẹ́, àti báwo ni a ṣe lè díyelé ìṣètò náà. Àwọn báńkì tó tọ́jú ISO 20022 gẹ́gẹ́ bí ìṣíkiri tó parí pàdánù èrè dátà; àwọn báńkì tó tọ́jú gẹ́gẹ́ bí pẹpẹ ọjà ń bú u sí i.</p>
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Èrè dátà jẹ́ gidi.</strong> Àdírẹ́ẹ̀sì tó ní ìṣètò + kóòdù ìdí + àlàyé ìránṣẹ́ ìfowó ránṣẹ́ + ìṣẹ̀lẹ̀ ipò tó kún jẹ́ ipilẹ̀ òwò, kìí ṣe àwọn pápá ìbámu lásán.</li>
-  <li><strong>Ọjà ju ìṣíkiri lọ.</strong> Lẹ́yìn tí 20022 bá wà ní ìṣiṣẹ́, ìbéèrè yí padà láti "ǹjẹ́ a ṣíkiri" sí "ọjà dátà wo ni a kọ́" — ìbáramu, àmì àdàmọ̀, àsọtẹ́lẹ̀ owó wíwà, ẹ̀rí ìbámu.</li>
-  <li><strong>Àkókò gangan ni ìṣíí.</strong> Dátà 20022 ń mú iye wá nìkan bí ó bá ń ṣàn ní ìyára iṣẹ́ sínú ìpinnu — ìròyìn ìpamọ́ ń pa ìnáwó dátà tó ní ìṣètò ṣòfò.</li>
+  <li><strong>Ọjà ju ìṣíkiri lọ.</strong> Lẹ́yìn tí 20022 bá wà ní ìṣiṣẹ́, ìbéèrè yí padà láti "ǹjẹ́ a ṣíkiri" sí "ọjà dátà wo ni a kọ́": ìbáramu, àmì àdàmọ̀, àsọtẹ́lẹ̀ owó wíwà, ẹ̀rí ìbámu.</li>
+  <li><strong>Àkókò gangan ni ìṣíí.</strong> Dátà 20022 ń mú iye wá nìkan bí ó bá ń ṣàn ní ìyára iṣẹ́ sínú ìpinnu: ìròyìn ìpamọ́ ń pa ìnáwó dátà tó ní ìṣètò ṣòfò.</li>
   <li><strong>Èrè náà wà nínú ìṣètò.</strong> Àwọn báńkì tó ń darí dátà tó ní àfikún 20022 nípasẹ̀ ìpele ìṣètò kan ṣoṣo ń ta ní iye tó ga ju àwọn báńkì tó ń fi CSV ránṣẹ́ lọ.</li>
   <li><strong>Pípín jẹ́ ọ̀tá.</strong> Àwọn ìṣàlàyé ìpín-fún-rọ́ọ̀dù / ìpín-fún-ọjà ń pàdánù òye àkọjá-rọ́ọ̀dù tí ISO 20022 fẹ́ ṣẹ̀dá.</li>
 </ul>

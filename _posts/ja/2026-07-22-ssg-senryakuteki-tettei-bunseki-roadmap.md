@@ -262,12 +262,12 @@ HTML解析レイヤーを（Kuchikiやhtml5everのような）完全なインメ
 
 ## 参考文献
 
-- [Cloudflare, *lol-html: Low-Output-Latency ストリーミングHTMLリライター*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — ストリーミングHTMLリライター") ⧉。［0.1.0フェーズで脆い文字列操作を置き換えるべく提案された、ストリーミング型のゼロコピーHTMLリライター。］
-- [W3C, *Webコンテンツアクセシビリティ・ガイドライン（WCAG）2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 勧告") ⧉。［コンパイル時のアクセシビリティゲートによって強制されるレベルAAの達成基準。］
-- [欧州連合, *規則 (EU) 2022/2554（DORA）*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — デジタルオペレーショナルレジリエンス法") ⧉。［本セキュリティ姿勢が対応するICTリスク管理および耐障害性の条項。］
-- [OpenSSF, *Supply-chain Levels for Software Artifacts（SLSA）v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 仕様") ⧉。［1.0で検証可能なレベル3の証跡を目標とするビルドプロベナンスのフレームワーク。］
-- [Armin Ronacher, *MiniJinjaテンプレートエンジン*](https://github.com/mitsuhiko/minijinja "MiniJinja — Rust向けの最小限のJinja2エンジン") ⧉。［Teraを置き換え推移的ツリーを削減した、依存関係の軽いエンジン。］
-- [CycloneDX, *ソフトウェア部品表仕様 v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM仕様 v1.5") ⧉。［サプライチェーン監査のためにビルドごとに生成されるSBOM形式。］
-- [欧州連合, *指令 (EU) 2019/882（欧州アクセシビリティ法）*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — 欧州アクセシビリティ法") ⧉。［ビルド時のWCAGゲートが満たすべく設計されているアクセシビリティ義務。］
+- [Cloudflare, *lol-html: Low-Output-Latency ストリーミングHTMLリライター*](https://github.com/cloudflare/lol-html "Cloudflare lol-html：ストリーミングHTMLリライター") ⧉。［0.1.0フェーズで脆い文字列操作を置き換えるべく提案された、ストリーミング型のゼロコピーHTMLリライター。］
+- [W3C, *Webコンテンツアクセシビリティ・ガイドライン（WCAG）2.2*](https://www.w3.org/TR/WCAG22/ "W3C：WCAG 2.2 勧告") ⧉。［コンパイル時のアクセシビリティゲートによって強制されるレベルAAの達成基準。］
+- [欧州連合, *規則 (EU) 2022/2554（DORA）*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex：デジタルオペレーショナルレジリエンス法") ⧉。［本セキュリティ姿勢が対応するICTリスク管理および耐障害性の条項。］
+- [OpenSSF, *Supply-chain Levels for Software Artifacts（SLSA）v1.0*](https://slsa.dev/spec/v1.0/ "SLSA：v1.0 仕様") ⧉。［1.0で検証可能なレベル3の証跡を目標とするビルドプロベナンスのフレームワーク。］
+- [Armin Ronacher, *MiniJinjaテンプレートエンジン*](https://github.com/mitsuhiko/minijinja "MiniJinja：Rust向けの最小限のJinja2エンジン") ⧉。［Teraを置き換え推移的ツリーを削減した、依存関係の軽いエンジン。］
+- [CycloneDX, *ソフトウェア部品表仕様 v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX：SBOM仕様 v1.5") ⧉。［サプライチェーン監査のためにビルドごとに生成されるSBOM形式。］
+- [欧州連合, *指令 (EU) 2019/882（欧州アクセシビリティ法）*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex：欧州アクセシビリティ法") ⧉。［ビルド時のWCAGゲートが満たすべく設計されているアクセシビリティ義務。］
 
 *最終レビュー：2026年7月。当初の分析はv0.0.41時点の `static-site-generator` コードベースの検査に基づきます。出典は引用であり、複製ではありません。バージョン番号と機能の状況は急速に変化するため、再公開前にリポジトリと照合してください。CC-BY-4.0のもとでライセンスされています。*

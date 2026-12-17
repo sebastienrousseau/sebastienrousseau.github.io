@@ -1,9 +1,10 @@
 ---
+topic_clusters: "quantum-computing-science, post-quantum-cryptography"
 
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Stage view from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit in London — symbolising quantum technology's transition from physics research to enterprise-ready workflows"
+banner_alt: "Stage view from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit in London: symbolising quantum technology's transition from physics research to enterprise-ready workflows"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error."
+description: "Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error."
+item_description: "Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +81,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error."
+twitter_description: "Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -115,7 +116,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Boardroom takeaways from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stacks, post-quantum cryptography migration urgency, quantum sensing commercialisation, and HSBC's directive that waiting is an unforced error.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>01. Why the 2026 Summit Matters to the Boardroom.</strong> The 2026 edition of the Economist's Commercialising Quantum Global summit marked a permanent shift in how the corporate world evaluates deep tech.</li>
@@ -213,7 +214,7 @@ Dr Intallura argued that the common "wait-and-see" approach among financial inst
 
 - **Near-term ROI is real.** In empirical testing, HSBC has outperformed models currently running in production, connected quantum work to other parts of the business, used quantum to deepen relationships with some of their largest clients, and attracted significant new business into **HSBC Innovation Banking**.
 - **Quantum is a steep adoption curve.** Building capability, setting strategy, securing funding, and running experiment cycles inside a heavily regulated organisation is no short undertaking. Processes must be systematically tested and adapted for the technology.
-- **Quantum is an ecosystem.** No single player gets there alone. Every research paper, POC, and pilot HSBC has executed has been in close collaboration with a quantum provider — and in some cases, collaboration extends to academia, regulators, and government.
+- **Quantum is an ecosystem.** No single player gets there alone. Every research paper, POC, and pilot HSBC has executed has been in close collaboration with a quantum provider, and in some cases, collaboration extends to academia, regulators, and government.
 
 **Closing boardroom directive:** *"The capability you'll need on day one of fault tolerance is the capability you build now."*
 
@@ -252,7 +253,7 @@ To translate the insights of the Commercialising Quantum Global 2026 summit into
 ## 07. Frequently Asked Questions
 
 **What is "harvest now, decrypt later" (SNDL) and why does it matter today?**
-SNDL is the practice of intercepting and storing encrypted data today, with the intention of decrypting it later once cryptographically relevant quantum computers become available. Long-lived sensitive datasets — intellectual property, customer records, government communications — are already being targeted. Migrating to NIST ML-KEM is a fiduciary decision the board cannot defer.
+SNDL is the practice of intercepting and storing encrypted data today, with the intention of decrypting it later once cryptographically relevant quantum computers become available. Long-lived sensitive datasets (intellectual property, customer records, government communications) are already being targeted. Migrating to NIST ML-KEM is a fiduciary decision the board cannot defer.
 
 **Why is quantum sensing the first commercial wave instead of computing?**
 Quantum sensors measure physical constants with sub-atomic precision and do not require the fault-tolerant hardware that quantum computing does. Quantum clocks, gravimeters, and inertial sensors are already in pilot deployment for GPS-independent navigation, ultra-stable energy grids, and deep-space communications.
@@ -275,7 +276,7 @@ According to Philip Intallura at the summit, HSBC has outperformed models curren
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-12-11-quantum-key-distribution-revolutionising-security-in-banking/index.html" class="related-media" aria-label="Quantum Key Distribution Revolutionising Security in Banking" tabindex="-1"><img alt="HSBC From the Docks" src="https://cloudcdn.pro/stocks/images/hsbc-from-the-docks.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-12-11-quantum-key-distribution-revolutionising-security-in-banking/index.html">Quantum Key Distribution Revolutionising Security in Banking</a></h3><p><time datetime="2023-12-11">2023-12-11</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html" class="related-media" aria-label="CRYSTALS-Kyber: The Safeguarding Algorithm in a Quantum Age" tabindex="-1"><img alt="A modern, sleek quantum computer" src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html">CRYSTALS-Kyber: The Safeguarding Algorithm in a Quantum Age</a></h3><p><time datetime="2023-11-19">2023-11-19</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026" class="related-media" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" tabindex="-1"><img alt="Aerial view of the City of London at dusk — symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3><p><time datetime="2026-06-12">2026-06-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026" class="related-media" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" tabindex="-1"><img alt="Aerial view of the City of London at dusk, symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3><p><time datetime="2026-06-12">2026-06-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Material kunci kriptografi yang tenggelam ke dalam air biru pekat — melambangkan kumpulkan-sekarang-dekripsi-nanti atas pesan pembayaran yang amplop RSA dan ECC-nya tidak akan bertahan menghadapi komputer kuantum yang relevan secara kriptanalitik"
+banner_alt: "Material kunci kriptografi yang tenggelam ke dalam air biru pekat: melambangkan kumpulkan-sekarang-dekripsi-nanti atas pesan pembayaran yang amplop RSA dan ECC-nya tidak akan bertahan menghadapi komputer kuantum yang relevan secara kriptanalitik"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "kriptografi pasca-kuantum, pembayaran PQC, kripto-agilitas, kumpulkan sekarang dekripsi nanti, HNDL, standar pasca-kuantum NIST, ML-KEM, ML-DSA, FIPS 203, FIPS 204, migrasi rel pembayaran, ISO 20022 PQC, penggantian SWIFT MT, HSM, keruntuhan PKI, ketahanan operasional, Quantum Computing Cybersecurity Preparedness Act"
 language: "id"
-excerpt: "Kumpulkan-sekarang-dekripsi-nanti mengubah pesan pembayaran terlindung TLS hari ini menjadi paparan terdekripsi esok hari. ML-KEM dan ML-DSA berukuran satu orde lebih besar dari kunci RSA dan ECC yang menjadi acuan ukuran rel warisan — penyesuaian memicu fragmentasi, latensi, dan kelelahan HSM. Keputusan arsitektur 2026 adalah memilih menambal atau mengganti sebelum jam regulasi habis."
+excerpt: "Kumpulkan-sekarang-dekripsi-nanti mengubah pesan pembayaran terlindung TLS hari ini menjadi paparan terdekripsi esok hari. ML-KEM dan ML-DSA berukuran satu orde lebih besar dari kunci RSA dan ECC yang menjadi acuan ukuran rel warisan: penyesuaian memicu fragmentasi, latensi, dan kelelahan HSM. Keputusan arsitektur 2026 adalah memilih menambal atau mengganti sebelum jam regulasi habis."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "id_ID"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Amplop kriptografi yang mengangkut pembayaran SWIFT MT dan ISO 20022 dirancang seukuran RSA-2048 dan ECC. Algoritma pasca-kuantum yang sudah distandardisasi NIST — ML-KEM (FIPS 203) dan ML-DSA (FIPS 204) — menghasilkan kunci publik dan tanda tangan hingga dua puluh kali lebih besar. Memasukkan muatan tersebut ke rel warisan menyebabkan fragmentasi paket, kelelahan HSM, dan ekor latensi yang tidak dapat diserap tim operasi. Kumpulkan-sekarang-dekripsi-nanti menghapus opsi untuk menunggu. Pilihan arsitektur yang dapat dipertahankan pada 2026 adalah penggantian pada rel kripto-agil, bukan tambalan.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Amplop kriptografi yang mengangkut pembayaran SWIFT MT dan ISO 20022 dirancang seukuran RSA-2048 dan ECC. Algoritma pasca-kuantum yang sudah distandardisasi NIST, ML-KEM (FIPS 203) dan ML-DSA (FIPS 204), menghasilkan kunci publik dan tanda tangan hingga dua puluh kali lebih besar. Memasukkan muatan tersebut ke rel warisan menyebabkan fragmentasi paket, kelelahan HSM, dan ekor latensi yang tidak dapat diserap tim operasi. Kumpulkan-sekarang-dekripsi-nanti menghapus opsi untuk menunggu. Pilihan arsitektur yang dapat dipertahankan pada 2026 adalah penggantian pada rel kripto-agil, bukan tambalan.</p>
 <p class="post-lead-heading"><strong>Poin-poin utama</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL adalah kerugian 2026, bukan risiko 2035.</strong> Lalu lintas pembayaran terenkripsi yang ditangkap hari ini akan terdekripsi pada hari komputer kuantum yang relevan secara kriptanalitik tiba — dan jam regulasi sudah berjalan.</li>
+  <li><strong>HNDL adalah kerugian 2026, bukan risiko 2035.</strong> Lalu lintas pembayaran terenkripsi yang ditangkap hari ini akan terdekripsi pada hari komputer kuantum yang relevan secara kriptanalitik tiba: dan jam regulasi sudah berjalan.</li>
   <li><strong>Masalah ukuran merusak rel warisan.</strong> Kunci publik ML-KEM-768 berukuran 1.184 byte; tanda tangan ML-DSA-65 berukuran 3.309 byte. SWIFT MT dan banyak implementasi ISO 20022 tidak pernah diukur untuk itu.</li>
-  <li><strong>Penyesuaian punya masa pakai bulanan, bukan tahunan.</strong> Menambal RSA keluar dari rel yang sedang berjalan membeli waktu untuk program penggantian — itu bukan penggantiannya.</li>
+  <li><strong>Penyesuaian punya masa pakai bulanan, bukan tahunan.</strong> Menambal RSA keluar dari rel yang sedang berjalan membeli waktu untuk program penggantian: itu bukan penggantiannya.</li>
   <li><strong>Kripto-agilitas adalah satu-satunya properti desain yang tahan lama.</strong> Pilihan algoritma harus menjadi parameter konfigurasi, bukan asumsi yang menopang beban.</li>
-  <li><strong>Keruntuhan PKI adalah mode kegagalan sistemik.</strong> Ketika algoritma penandatanganan suatu CA pecah, setiap sertifikat di bawahnya berhenti menjadi bukti — itulah paparan institusional yang harus dikelola.</li>
+  <li><strong>Keruntuhan PKI adalah mode kegagalan sistemik.</strong> Ketika algoritma penandatanganan suatu CA pecah, setiap sertifikat di bawahnya berhenti menjadi bukti: itulah paparan institusional yang harus dikelola.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan terkait:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Reset Kriptografi Kuantum pada 2026: Standar PQC, Asuransi QKD, dan Pekerjaan Migrasi yang Tidak Dapat Ditunda Bank</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Mengamankan Buku Besar: Panduan Tingkat Dewan untuk Migrasi Pasca-Kuantum bagi Keuangan Korporat</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">Arsitektur Infrastruktur Cloud Terbaik pada 2026: Cetak Biru AI-Native, Multi-Cloud, Sadar-Kuantum untuk Layanan Keuangan</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Primitif kriptografi yang mengautentikasi setiap pembayaran grosir di produksi hari ini — RSA, ECDSA, ECDH — memiliki tanggal kedaluwarsa. [Quantum Computing Cybersecurity Preparedness Act AS ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") menuliskan tanggal kedaluwarsa itu ke dalam hukum pengadaan federal pada akhir 2022. [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") menempatkan kedaluwarsa yang sama dalam kerangka pengawasan bagi bank sentral. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") dan [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") menerbitkan penggantinya pada Agustus 2024.
+Primitif kriptografi yang mengautentikasi setiap pembayaran grosir di produksi hari ini (RSA, ECDSA, ECDH) memiliki tanggal kedaluwarsa. [Quantum Computing Cybersecurity Preparedness Act AS ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") menuliskan tanggal kedaluwarsa itu ke dalam hukum pengadaan federal pada akhir 2022. [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") menempatkan kedaluwarsa yang sama dalam kerangka pengawasan bagi bank sentral. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") dan [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") menerbitkan penggantinya pada Agustus 2024.
 
 Infrastruktur pembayaran belum menyerap arti perubahan tersebut.
 
@@ -123,9 +123,9 @@ Artikel ini adalah argumen rekayasa untuk penggantian dibanding penyesuaian. Dit
 
 ## Kumpulkan Sekarang, Dekripsi Nanti: Model Ancaman yang Menghapus Opsi Menunggu
 
-HNDL membalik lini waktu kriptografi yang lazim. Penilaian risiko konvensional bertanya kapan ancaman terwujud. HNDL bertanya kapan data yang ditangkap hari ini menjadi berguna bagi lawan. Untuk pesan pembayaran — identitas penerima, nomor rekening, data remitansi terstruktur, muatan penyaringan sanksi, instruksi penyelesaian antar-bank — jendela sensitivitas berkisar tahunan hingga puluhan tahun. Sebagian besar lalu lintas itu direkam di suatu tempat saat ini.
+HNDL membalik lini waktu kriptografi yang lazim. Penilaian risiko konvensional bertanya kapan ancaman terwujud. HNDL bertanya kapan data yang ditangkap hari ini menjadi berguna bagi lawan. Untuk pesan pembayaran (identitas penerima, nomor rekening, data remitansi terstruktur, muatan penyaringan sanksi, instruksi penyelesaian antar-bank) jendela sensitivitas berkisar tahunan hingga puluhan tahun. Sebagian besar lalu lintas itu direkam di suatu tempat saat ini.
 
-[Lini waktu CNSA 2.0 NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") memberi sistem keamanan nasional hingga 2035 untuk menyelesaikan transisi. Pengawas keuangan bergerak pada jadwal yang lebih cepat — [ekspektasi PRA atas ketahanan operasional ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") memperlakukan agilitas kriptografi sebagai risiko konsentrasi pihak ketiga. Ekspektasi pada 2026 adalah rel pembayaran material menerbitkan rencana migrasi PQC mereka dalam atestasi-mandiri ketahanan operasional.
+[Lini waktu CNSA 2.0 NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") memberi sistem keamanan nasional hingga 2035 untuk menyelesaikan transisi. Pengawas keuangan bergerak pada jadwal yang lebih cepat: [ekspektasi PRA atas ketahanan operasional ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") memperlakukan agilitas kriptografi sebagai risiko konsentrasi pihak ketiga. Ekspektasi pada 2026 adalah rel pembayaran material menerbitkan rencana migrasi PQC mereka dalam atestasi-mandiri ketahanan operasional.
 
 Lawan HNDL tidak membutuhkan CRQC hari ini. Lawan membutuhkan:
 
@@ -154,7 +154,7 @@ Angka-angka itu memetakan langsung ke mode kegagalan yang tidak pernah dirancang
 - **Throughput HSM.** Penandatanganan ML-DSA pada armada HSM terpasang 3–10× lebih lambat dari ECDSA per operasi, pada perangkat keras yang anggaran kunci-per-detiknya sudah panas selama jendela batch akhir hari.
 - **Bobot rantai sertifikat.** Hierarki CA empat tingkat yang diterbitkan ulang dengan tanda tangan ML-DSA membengkak dari sekitar 6 KB ke sekitar 60 KB. Setiap handshake TLS ke rel membayar harga itu.
 
-Jalur penyesuaian adalah memilah kendala-kendala ini satu per satu — buffer lebih besar di sini, HSM lebih cepat di sana, toleransi fragmentasi di middlebox. Itu adalah jembatan enam bulan yang dapat dipertahankan. Itu bukan arsitektur.
+Jalur penyesuaian adalah memilah kendala-kendala ini satu per satu: buffer lebih besar di sini, HSM lebih cepat di sana, toleransi fragmentasi di middlebox. Itu adalah jembatan enam bulan yang dapat dipertahankan. Itu bukan arsitektur.
 
 ## Penyesuaian Versus Penggantian: Keputusan yang Menentukan Program
 
@@ -167,7 +167,7 @@ Penyesuaian berarti:
 - Buffer MT lebih besar dan kebijakan MTU lebih ketat pada VPN pembayaran.
 - Pembaruan firmware HSM ketika vendor mendukung primitif PQC; penggantian penuh HSM ketika vendor tidak mendukung.
 
-Pekerjaan itu dapat dilakukan. Itu tidak memperbaiki masalah yang mendasari, yaitu SWIFT MT dan banyak implementasi ISO 20022 mengkodekan amplop kriptografi di dalam format pesan yang memaku algoritma. Transisi algoritma berikutnya — dan akan ada satu, ketika ML-KEM akhirnya menunjukkan kelemahan atau standar baru menggantikannya — menjalankan migrasi yang sama lagi pada rel yang sama.
+Pekerjaan itu dapat dilakukan. Itu tidak memperbaiki masalah yang mendasari, yaitu SWIFT MT dan banyak implementasi ISO 20022 mengkodekan amplop kriptografi di dalam format pesan yang memaku algoritma. Transisi algoritma berikutnya (dan akan ada satu, ketika ML-KEM akhirnya menunjukkan kelemahan atau standar baru menggantikannya) menjalankan migrasi yang sama lagi pada rel yang sama.
 
 Penggantian berarti menerima bahwa lapisan kriptografi bukan properti dari format pesan. Ia adalah properti dari layanan amplop terpisah yang dipanggil oleh format pesan. Secara konkret:
 
@@ -198,7 +198,7 @@ Profil paparan berbeda menurut institusi. Arahan pun berbeda sesuai itu.
 
 ### Bank Global
 
-Bank global mengoperasikan armada HSM terpasang terbesar, rantai sertifikat terpanjang, dan jalur jaringan terkompleks antar pihak lawan. Risiko dominan bukanlah pemilihan algoritma — melainkan biaya koordinasi untuk mengubah algoritma di ratusan layanan internal dan puluhan pihak lawan eksternal secara bersamaan.
+Bank global mengoperasikan armada HSM terpasang terbesar, rantai sertifikat terpanjang, dan jalur jaringan terkompleks antar pihak lawan. Risiko dominan bukanlah pemilihan algoritma: melainkan biaya koordinasi untuk mengubah algoritma di ratusan layanan internal dan puluhan pihak lawan eksternal secara bersamaan.
 
 Arahannya adalah mendanai CA berkemampuan PQC, batas transport kripto-agil, dan layanan penandatanganan berparameter-algoritma sebagai pekerjaan 2026, sebelum satu rel pun disesuaikan. Penyesuaian kemudian menjadi perubahan produksi rutin di dalam kerangka yang sudah dikenal. Tanpa kerangka itu, setiap penyesuaian rel mengulang perdebatan keputusan arsitektur yang sama.
 
@@ -206,17 +206,17 @@ Arahannya adalah mendanai CA berkemampuan PQC, batas transport kripto-agil, dan 
 
 Bank regional memiliki permukaan algoritma yang lebih kecil tetapi staf spesialis yang secara proporsional lebih sedikit. Risiko dominan adalah penguncian vendor HSM pada algoritma yang belum dikomitmenkan vendor untuk didukung.
 
-Arahannya adalah menuliskan dukungan PQC — secara spesifik ML-KEM dan ML-DSA, dengan jalur peningkatan firmware teruji — ke dalam setiap pembaruan kontrak HSM mulai 2026. Bank yang tanpa klausul itu mewarisi penggantian perangkat keras paksa pada jadwal vendor, bukan jadwal mereka sendiri.
+Arahannya adalah menuliskan dukungan PQC (secara spesifik ML-KEM dan ML-DSA, dengan jalur peningkatan firmware teruji) ke dalam setiap pembaruan kontrak HSM mulai 2026. Bank yang tanpa klausul itu mewarisi penggantian perangkat keras paksa pada jadwal vendor, bukan jadwal mereka sendiri.
 
 ### Fintech dan PSP
 
 Penyedia jasa pembayaran dan fintech umumnya duduk di antara pihak lawan bank dan sistem pedagang atau pengguna akhir. Paparan kriptografi mereka adalah batas API di kedua sisi.
 
-Arahannya adalah menerbitkan antarmuka TLS hibrida — klasik ditambah ML-KEM — di sisi yang menghadap bank sebagai persyaratan dasar dalam pembicaraan komersial 2026. Fintech yang datang dengan interoperabilitas PQC yang sudah terbukti memenangkan siklus integrasi melawan fintech yang belum memulainya.
+Arahannya adalah menerbitkan antarmuka TLS hibrida, klasik ditambah ML-KEM, di sisi yang menghadap bank sebagai persyaratan dasar dalam pembicaraan komersial 2026. Fintech yang datang dengan interoperabilitas PQC yang sudah terbukti memenangkan siklus integrasi melawan fintech yang belum memulainya.
 
 ### Treasurer Korporat
 
-Treasurer tidak mengoperasikan infrastruktur kriptografi secara langsung. Mereka mengonsumsinya — setiap API bank, setiap transfer berkas aman, setiap konfirmasi bertanda tangan bergantung pada PKI bank.
+Treasurer tidak mengoperasikan infrastruktur kriptografi secara langsung. Mereka mengonsumsinya: setiap API bank, setiap transfer berkas aman, setiap konfirmasi bertanda tangan bergantung pada PKI bank.
 
 Arahannya adalah menambahkan tiga pertanyaan ke setiap RFP bank pada 2026: algoritma PQC mana yang digunakan bank hari ini pada TLS yang menghadap pelanggan, apa rencana bank untuk konfirmasi pembayaran bertanda tangan ML-DSA, dan bagaimana bank bermaksud menjaga keterverifikasian catatan bertanda tangan historis setelah RSA ditinggalkan. Bank yang tidak dapat menjawab pertanyaan-pertanyaan itu menyiratkan sesuatu tentang kesiapan rekayasa yang mendasari mereka.
 
@@ -250,17 +250,17 @@ Bank yang menunggu mewarisi jendela migrasi yang diterbitkan rel, yang lebih pen
 
 **Apa satu hal berdaya-ungkit tertinggi yang harus didanai lebih dahulu?**
 
-Otoritas sertifikat subordinat berkemampuan PQC, terintegrasi ke dalam PKI yang ada, yang dapat menerbitkan sertifikat dwi-algoritma (RSA ditambah ML-DSA) tanpa mengganggu kepercayaan produksi. Itu menegakkan primitif rotasi. Segalanya yang lain — peningkatan transport, perencanaan partisi HSM, perubahan amplop pesan — dapat dijadwalkan di sekitarnya.
+Otoritas sertifikat subordinat berkemampuan PQC, terintegrasi ke dalam PKI yang ada, yang dapat menerbitkan sertifikat dwi-algoritma (RSA ditambah ML-DSA) tanpa mengganggu kepercayaan produksi. Itu menegakkan primitif rotasi. Segalanya yang lain (peningkatan transport, perencanaan partisi HSM, perubahan amplop pesan) dapat dijadwalkan di sekitarnya.
 
 ## Referensi
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Tentang penulis"><img alt="Potret Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Teknolog perbankan senior yang menulis tentang AI terapan, migrasi ISO 20022, kriptografi pasca-kuantum untuk layanan keuangan, dan transformasi struktural pembayaran grosir.</span><span class="author-credentials">Lebih dari 20 tahun pengalaman di HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Profil lengkap</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ Otoritas sertifikat subordinat berkemampuan PQC, terintegrasi ke dalam PKI yang 
 <h2 id="related-heading" class="related-heading">Bacaan terkait</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="Reset Kriptografi Kuantum pada 2026: Standar PQC, Asuransi QKD, dan Pekerjaan Migrasi yang Tidak Dapat Ditunda Bank" tabindex="-1"><img alt="Peta migrasi kriptografi aman-kuantum untuk 2026 yang menunjukkan standar PQC NIST, pekerjaan protokol hibrida, jaminan QKD, kripto-agilitas, dan tingkatan risiko-data bank" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">Reset Kriptografi Kuantum pada 2026: Standar PQC, Asuransi QKD, dan Pekerjaan Migrasi yang Tidak Dapat Ditunda Bank</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Mengamankan Buku Besar: Panduan Tingkat Dewan untuk Migrasi Pasca-Kuantum bagi Keuangan Korporat" tabindex="-1"><img alt="Diagram peta jalan migrasi kriptografi pasca-kuantum — infrastruktur perbankan korporat bertransisi dari RSA ke ML-KEM dan ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Mengamankan Buku Besar: Panduan Tingkat Dewan untuk Migrasi Pasca-Kuantum bagi Keuangan Korporat</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Arsitektur Infrastruktur Cloud Terbaik pada 2026: Cetak Biru AI-Native, Multi-Cloud, Sadar-Kuantum untuk Layanan Keuangan" tabindex="-1"><img alt="Diagram arsitektur cloud enam-pilar untuk 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, dan desain berkelanjutan" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Arsitektur Infrastruktur Cloud Terbaik pada 2026: Cetak Biru AI-Native, Multi-Cloud, Sadar-Kuantum untuk Layanan Keuangan</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Mengamankan Buku Besar: Panduan Tingkat Dewan untuk Migrasi Pasca-Kuantum bagi Keuangan Korporat" tabindex="-1"><img alt="Diagram peta jalan migrasi kriptografi pasca-kuantum, infrastruktur perbankan korporat bertransisi dari RSA ke ML-KEM dan ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Mengamankan Buku Besar: Panduan Tingkat Dewan untuk Migrasi Pasca-Kuantum bagi Keuangan Korporat</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Arsitektur Infrastruktur Cloud Terbaik pada 2026: Cetak Biru AI-Native, Multi-Cloud, Sadar-Kuantum untuk Layanan Keuangan" tabindex="-1"><img alt="Diagram arsitektur cloud enam-pilar untuk 2026, AI-native, multi-cloud, serverless, edge, DevSecOps, dan desain berkelanjutan" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Arsitektur Infrastruktur Cloud Terbaik pada 2026: Cetak Biru AI-Native, Multi-Cloud, Sadar-Kuantum untuk Layanan Keuangan</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

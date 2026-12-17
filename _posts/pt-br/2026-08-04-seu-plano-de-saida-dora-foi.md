@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Seu plano de saída DORA foi orçado, não planejado. O preço desaparece em janeiro.
 
-**Em cinco meses a fatura que tornava impensável a saída da nuvem é zerada por lei, e com ela vai embora o álibi mais duradouro da gestão de risco de terceiros.** O DORA exige estratégias de saída para serviços de TIC que sustentam funções críticas ou importantes desde que passou a ser aplicável. A maioria dos bancos as escreveu. Bem menos as precificou, e menos ainda as ensaiou, porque a resposta honesta a "o que seria necessário para sair?" envolvia uma fatura de egresso que ninguém queria colocar diante de um comitê de custos. A partir de **12 de janeiro de 2027**, o Regulamento europeu de Dados abole por completo as taxas de troca de provedor, egresso de dados incluído. Isso não torna a migração fácil. Remove o único obstáculo que podia ser chamado de intransponível sem que ninguém precisasse testar se era — e, uma vez derrubada a barreira comercial, resta uma questão de engenharia cuja resposta um supervisor tem o direito de ver.
+**Em cinco meses a fatura que tornava impensável a saída da nuvem é zerada por lei, e com ela vai embora o álibi mais duradouro da gestão de risco de terceiros.** O DORA exige estratégias de saída para serviços de TIC que sustentam funções críticas ou importantes desde que passou a ser aplicável. A maioria dos bancos as escreveu. Bem menos as precificou, e menos ainda as ensaiou, porque a resposta honesta a "o que seria necessário para sair?" envolvia uma fatura de egresso que ninguém queria colocar diante de um comitê de custos. A partir de **12 de janeiro de 2027**, o Regulamento europeu de Dados abole por completo as taxas de troca de provedor, egresso de dados incluído. Isso não torna a migração fácil. Remove o único obstáculo que podia ser chamado de intransponível sem que ninguém precisasse testar se era: e, uma vez derrubada a barreira comercial, resta uma questão de engenharia cuja resposta um supervisor tem o direito de ver.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Grátis não é o mesmo que fácil.</strong> O Regulamento remove a taxa, não a rearquitetura. Dependências de serviços gerenciados não se tornam portáveis porque a transferência ficou gratuita.</li>
   <li><strong>"Suficientemente testados" é a expressão que morde.</strong> O DORA pediu planos de saída testados, não escritos, e o álibi comercial para essa lacuna é retirado numa data conhecida.</li>
   <li><strong>Os contratos são o trabalho imediato.</strong> Cláusulas redigidas em torno de um regime tarifário que deixa de existir precisam ser reescritas antes do ciclo de renovação, não depois.</li>
-  <li><strong>A pergunta desconfortável é concentração.</strong> Se a saída agora é barata e continua pouco crível, a razão é arquitetural — e é exatamente sobre isso que os supervisores vêm perguntando.</li>
+  <li><strong>A pergunta desconfortável é concentração.</strong> Se a saída agora é barata e continua pouco crível, a razão é arquitetural: e é exatamente sobre isso que os supervisores vêm perguntando.</li>
 </ul>
 <p class="post-lead-related"><strong>Leituras relacionadas:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">O DORA livrou vocês da NIS2. Não livrará do CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">O red team virou uma cadeia de suprimentos supervisionada: o que o regime TLPT do DORA realmente exige</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Uma data, não uma tendência.** As taxas de troca acabam em 12 de janeiro de 2027. O direito legal de trocar de provedor, e de receber assistência técnica para isso, está em vigor desde 12 de setembro de 2025.
 > - **Retira-se o álibi, não a dificuldade.** A precificação do egresso nunca foi a única razão pela qual os planos de saída permaneciam teóricos. Era a razão que não obrigava ninguém a admitir um problema de arquitetura.
 > - **O DORA já pedia mais do que um documento.** O artigo 28.º, n.º 8, exige estratégias de saída abrangentes, documentadas, suficientemente testadas e revistas periodicamente.
-> - **A pergunta supervisora muda de forma.** Não mais "vocês têm um plano de saída?", mas "vocês nos disseram que o custo era a restrição — ela sumiu, mostrem-nos o ensaio".
+> - **A pergunta supervisora muda de forma.** Não mais "vocês têm um plano de saída?", mas "vocês nos disseram que o custo era a restrição: ela sumiu, mostrem-nos o ensaio".
 
 ## O que muda de fato em 12 de janeiro de 2027
 
@@ -117,7 +117,7 @@ Desde **12 de setembro de 2025**, os clientes dos serviços de tratamento de dad
 
 Desde a entrada em vigor do Regulamento, um regime transitório limitou o que os provedores podem cobrar. Nessa janela, as taxas de troca e egresso não podiam exceder os custos efetivamente incorridos pelo provedor e diretamente ligados ao processo de troca em causa. Sem margem, sem precificação estratégica.
 
-A partir de **12 de janeiro de 2027**, por força da disposição de retirada gradual do artigo 29.º, as taxas de troca ficam proibidas por completo. Isso inclui as taxas de egresso de dados — a precificação por gigabyte que fez quase todo o trabalho para tornar proibitiva a modelagem de uma saída.
+A partir de **12 de janeiro de 2027**, por força da disposição de retirada gradual do artigo 29.º, as taxas de troca ficam proibidas por completo. Isso inclui as taxas de egresso de dados: a precificação por gigabyte que fez quase todo o trabalho para tornar proibitiva a modelagem de uma saída.
 
 Três consequências decorrem de imediato, e apenas uma é sobre dinheiro.
 
@@ -141,11 +141,11 @@ Por baixo, três restrições mais duras faziam o trabalho de verdade, e nenhuma
 
 | Obstáculo à saída | Removido em 12 de janeiro de 2027? |
 |---|---|
-| Taxas de egresso e de troca | **Sim** — proibidas por completo |
-| Cláusulas contratuais construídas sobre essas taxas | Não — precisam ser renegociadas |
-| Acoplamento a serviços gerenciados | Não — rearquitetura, não transferência |
+| Taxas de egresso e de troca | **Sim**: proibidas por completo |
+| Cláusulas contratuais construídas sobre essas taxas | Não: precisam ser renegociadas |
+| Acoplamento a serviços gerenciados | Não: rearquitetura, não transferência |
 | Gravidade dos dados no parque analítico | Não |
-| Ausência de uma virada ensaiada | Não — esse é o trabalho |
+| Ausência de uma virada ensaiada | Não: esse é o trabalho |
 
 A coluna da direita é o ponto. Uma linha muda, e é a que vinha substituindo todas as outras.
 
@@ -153,7 +153,7 @@ A coluna da direita é o ponto. Uma linha muda, e é a que vinha substituindo to
 
 A obrigação aqui exposta não é nova, e é mais exigente do que costuma ser tratada.
 
-O artigo 28.º, n.º 8, exige que as entidades financeiras estabeleçam estratégias de saída para os serviços de TIC que sustentam funções críticas ou importantes. Essas estratégias devem considerar a falha do provedor, a deterioração da qualidade do serviço, a interrupção de negócio decorrente de prestação inadequada e riscos materiais para a implantação contínua do serviço. Os planos devem ser abrangentes, documentados e — a expressão que importa — **suficientemente testados e revistos periodicamente**.
+O artigo 28.º, n.º 8, exige que as entidades financeiras estabeleçam estratégias de saída para os serviços de TIC que sustentam funções críticas ou importantes. Essas estratégias devem considerar a falha do provedor, a deterioração da qualidade do serviço, a interrupção de negócio decorrente de prestação inadequada e riscos materiais para a implantação contínua do serviço. Os planos devem ser abrangentes, documentados e, a expressão que importa, **suficientemente testados e revistos periodicamente**.
 
 "Suficientemente testados" sempre foi a cláusula difícil. Um documento descrevendo uma migração não é prova de que a migração seja possível numa janela tolerável. A expectativa supervisora incide sobre a capacidade, não sobre o artefato.
 
@@ -182,7 +182,7 @@ Isso produz um trabalho discreto com prazo natural: identificar os contratos afe
 
 Há uma possibilidade desconfortável que merece ser nomeada, porque a data de janeiro vai trazê-la à tona.
 
-Se a troca é gratuita e a saída continua pouco crível, então o custo nunca foi a restrição determinante. A restrição determinante era a concentração — uma função crítica assentada sobre um provedor que ela não consegue deixar na prática, que é exatamente a condição que o regime de terceiros do DORA existe para revelar, e a razão pela qual provedores terceiros críticos de TIC são designados e supervisionados.
+Se a troca é gratuita e a saída continua pouco crível, então o custo nunca foi a restrição determinante. A restrição determinante era a concentração: uma função crítica assentada sobre um provedor que ela não consegue deixar na prática, que é exatamente a condição que o regime de terceiros do DORA existe para revelar, e a razão pela qual provedores terceiros críticos de TIC são designados e supervisionados.
 
 Isso não é um argumento para repatriar cargas de trabalho. A nuvem segue sendo a resposta certa para a maior parte do que os bancos executam, e uma saída mal executada é pior que uma dependência bem gerida. É um argumento para saber em qual das duas situações se está, e conseguir demonstrá-lo. A instituição que pode dizer "testamos uma saída parcial desse serviço, levou onze semanas, foi isso que quebrou" está numa conversa supervisora materialmente diferente daquela que produz um documento de quarenta páginas e uma estimativa.
 
@@ -192,13 +192,13 @@ O Regulamento removeu o álibi. Não removeu o problema, e nunca iria remover.
 
 Cinco movimentos, e o primeiro não é uma revisão contratual.
 
-1. **Escolham uma função crítica ou importante e precifiquem a saída com honestidade — agora, aos preços antigos.** Vocês querem o número enquanto o egresso ainda tem preço, porque ele diz quanto da relutância alguma vez foi financeira. Com frequência a resposta é: menos do que todos supunham.
+1. **Escolham uma função crítica ou importante e precifiquem a saída com honestidade: agora, aos preços antigos.** Vocês querem o número enquanto o egresso ainda tem preço, porque ele diz quanto da relutância alguma vez foi financeira. Com frequência a resposta é: menos do que todos supunham.
 2. **Ensaiem uma saída parcial.** Não o parque inteiro. Um serviço, uma dependência, uma restauração num segundo provedor ou em infraestrutura própria, com o cronômetro correndo. O resultado é uma duração e uma lista de defeitos, que é o que "suficientemente testado" pede.
 3. **Inventariem as cláusulas que morrem em janeiro.** Taxas de troca, precificação de egresso, obrigações de assistência calibradas por elas. Incorporem as correções ao ciclo de renovação em vez de deixar em vigor por inércia estipulações inexequíveis.
 4. **Separem transferência de reescrita, carga por carga.** Duas colunas. O que poderia se mover com egresso gratuito, e o que teria de ser reconstruído. A segunda coluna é o horizonte real de saída, e é o número que o conselho nunca recebeu.
 5. **Atribuam um dono à capacidade entre testes.** A prontidão de saída é uma propriedade da arquitetura atual, não um documento com data de revisão. Sem um responsável nomeado, degrada-se silenciosamente a cada sprint que adiciona uma dependência gerenciada.
 
-Alívio regulatório costuma chegar como algo removido. Este remove um número que vinha substituindo um argumento. As instituições que ficarão pior em 2027 não são as que seguem num único provedor — a maioria seguirá. São as que passaram dois anos dizendo aos supervisores que o custo era o obstáculo, e não terão o que dizer em janeiro quando ele deixar de ser.
+Alívio regulatório costuma chegar como algo removido. Este remove um número que vinha substituindo um argumento. As instituições que ficarão pior em 2027 não são as que seguem num único provedor: a maioria seguirá. São as que passaram dois anos dizendo aos supervisores que o custo era o obstáculo, e não terão o que dizer em janeiro quando ele deixar de ser.
 
 ## Perguntas frequentes
 

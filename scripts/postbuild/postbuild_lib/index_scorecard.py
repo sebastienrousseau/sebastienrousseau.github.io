@@ -11,7 +11,7 @@ should appear::
 This pass upgrades that marker, at build time, into an inert ``<index-scorecard>``
 custom element that carries:
 
-* a light-DOM fallback paragraph (shown when JS is off — the article's static
+* a light-DOM fallback paragraph (shown when JS is off: the article's static
   maturity tables above remain the real baseline), and
 * a ``<script type="application/json">`` data island holding the per-index JSON
   spec (from ``_data/indices/<slug>.json``) plus the page-language UI strings
@@ -22,7 +22,7 @@ The component hydrates entirely client-side; nothing here executes.
 
 CSP/SRI notes:
 
-* The data island is ``type="application/json"`` — not executable, and not
+* The data island is ``type="application/json"``, not executable, and not
   matched by any of postbuild's inline-script hash regexes, so it needs no CSP
   hash. Its content is unicode-escaped (``<``/``>``/``&``) so a stray
   ``</script>`` in the copy can never break out of the block.
@@ -69,21 +69,27 @@ def _page_lang(html: str) -> str:
     return m.group(1).lower() if m else "en"
 
 
-def _load_spec(slug: str) -> dict | None:
-    """Parse ``_data/indices/<slug>.json``; return ``None`` if missing/invalid."""
-    path = INDICES_DIR / f"{slug}.json"
-    if not path.is_file():
-        return None
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (ValueError, OSError):
-        return None
+def _load_spec(slug: str, lang: str = "en") -> dict | None:
+    """Parse the spec for ``lang`` (``_data/indices/<lang>/<slug>.json``),
+    else the English ``_data/indices/<slug>.json``; ``None`` if neither is
+    readable. A translated spec carries the same ids, weights and ranges;
+    only its labels and descriptions are in the page's language."""
+    base = lang.split("-")[0]
+    candidates = [INDICES_DIR / base / f"{slug}.json"] if base != "en" else []
+    for path in [*candidates, INDICES_DIR / f"{slug}.json"]:
+        if not path.is_file():
+            continue
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+    return None
 
 
 def _load_strings(lang: str) -> dict[str, str]:
     """The ``scorecard.*`` UI strings for ``lang`` (falling back to ``en`` when
     that locale's strings file is missing). Only the scorecard namespace is
-    inlined — the parity gate guarantees every locale carries the same keys."""
+    inlined: the parity gate guarantees every locale carries the same keys."""
     for candidate in (lang, "en"):
         path = I18N_DIR / candidate / "strings.json"
         if not path.is_file():
@@ -145,7 +151,7 @@ def inject_index_scorecard(html: str) -> str:
     if "index-scorecard" not in html:
         return html
     if "<index-scorecard" in html:
-        return html  # already hydrated — idempotent
+        return html  # already hydrated: idempotent
 
     lang = _page_lang(html)
 
@@ -153,7 +159,7 @@ def inject_index_scorecard(html: str) -> str:
         di = _DATA_INDEX_RE.search(match.group(0))
         if not di:
             return match.group(0)
-        spec = _load_spec(di.group(1))
+        spec = _load_spec(di.group(1), lang)
         if spec is None:
             return match.group(0)
         strings = _load_strings(lang)

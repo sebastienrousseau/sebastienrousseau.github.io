@@ -84,11 +84,11 @@ La sua forza è generare testo coerente da immagini. Davanti alla foto di una st
 
 MM1 offre una base per MLLM più capaci. Le prossime aree di lavoro sono connector più adattivi, attention più efficiente e valutazioni più robuste per casi d'uso reali.
 
-> Inventiamo il domani invece di preoccuparci di ieri. — **Steve Jobs**
+> Inventiamo il domani invece di preoccuparci di ieri.: **Steve Jobs**
 
 Le applicazioni sono ampie: assistenti screen-aware, strumenti didattici, analisi documentale e generazione creativa. Ma la forza multimodale aumenta anche il carico di validazione. Più modalità significano più superfici di errore.
 
-> Il prossimo grande passo dell'IA saranno macchine che comprendono molto meglio il mondo intorno a loro e ragionano su dati che non hanno mai visto. — **Yann LeCun**
+> Il prossimo grande passo dell'IA saranno macchine che comprendono molto meglio il mondo intorno a loro e ragionano su dati che non hanno mai visto.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

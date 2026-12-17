@@ -3,7 +3,7 @@
 
 // In-browser driver for the hsh WASM demo. Loads the wasm-bindgen-generated
 // module, then wires the SHA-256 / BLAKE3 text fields to live keystrokes and
-// the Argon2id field to an explicit button (Argon2id is intentionally slow —
+// the Argon2id field to an explicit button (Argon2id is intentionally slow:
 // running it on every keystroke would freeze the input).
 import init, { sha256_hex, blake3_hex, argon2id_phc } from "./hsh_demo.js";
 
@@ -20,8 +20,8 @@ async function boot() {
   const refreshFast = () => {
     const v = input.value;
     if (!v) {
-      outSha.textContent = "—";
-      outBlake.textContent = "—";
+      outSha.textContent = "-";
+      outBlake.textContent = "-";
       return;
     }
     outSha.textContent = sha256_hex(v);

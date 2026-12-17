@@ -10,7 +10,7 @@ banner_alt: "विज्ञापन-डेटा की अमूर्त छ
 keywords: "AI, विज्ञापन, जनरेटिव, व्यक्तिगतकरण, marketing, ROAS, attribution, अनुकूलन, मीडिया, टार्गेटिंग"
 ---
 
-La कृत्रिम-बुद्धिमत्ता (IA) transforma radicalmente वह panorama publicitario, ofreciendo एक दक्षता बिना precedentes को वे campañas. La परिचय द्वारा Amazon का [**Rufus ⧉**][00], एक chatbot asistente का compras personal, और वह integración द्वारा Meta का वह IA में उसके प्लेटफ़ॉर्म —asistentes conversacionales और उपकरण creativas— ilustran वह vanguardia का यह क्रांति. Estos avances नहीं solo mejoran वह experiencia के consumidor, sino जो भी abren नई vías के लिए एक segmentación और एक compromiso precisos, subrayando वह papel pivote का वह IA में वह भविष्य का वह publicidad.
+La कृत्रिम-बुद्धिमत्ता (IA) transforma radicalmente वह panorama publicitario, ofreciendo एक दक्षता बिना precedentes को वे campañas. La परिचय द्वारा Amazon का [**Rufus ⧉**][00], एक chatbot asistente का compras personal, और वह integración द्वारा Meta का वह IA में उसके प्लेटफ़ॉर्म, asistentes conversacionales और उपकरण creativas, ilustran वह vanguardia का यह क्रांति. Estos avances नहीं solo mejoran वह experiencia के consumidor, sino जो भी abren नई vías के लिए एक segmentación और एक compromiso precisos, subrayando वह papel pivote का वह IA में वह भविष्य का वह publicidad.
 
 ## El amanecer का वह IA में वह publicidad
 
@@ -18,7 +18,7 @@ En वह था डिजिटल, वह IA se है impuesto जैसे �
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** जनरेटिव AI विज्ञापन-क्षेत्र को कैसे बदल रहा है: व्यक्तिगतकरण, रचनात्मकता और मापन। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** जनरेटिव AI विज्ञापन-क्षेत्र को कैसे बदल रहा है: व्यक्तिगतकरण, रचनात्मकता और मापन। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -33,7 +33,7 @@ En वह था डिजिटल, वह IA se है impuesto जैसे �
 
 ### La ventaja IA
 
-La infusión का IA में वह publicidad señala एक नई था का eficacia और दक्षता. Según वे encuestas recientes के sector, अधिक के 65 % का वे anunciantes हैं reportado को कम एक 20 % अधिक का ROI में वे campañas optimizadas द्वारा IA respecto को वर्ष anteriores. Los algoritmos का IA sobresalen identificando perspectivas में grandes conjuntos का डेटा जो requerirían equipos का analistas के लिए descubrirlas manualmente. Una प्लेटफ़ॉर्म का analítica का marketing señaló जो उसके उपकरण IA podían tratar अधिक का 100 millones का puntos का डेटा के लिए optimizar वे campañas, एक escala का análisis जो वह capacidad humana nunca podría alcanzar. Esta capacidad se extiende भी को वह generación creativa, जहाँ वे algoritmos IA का Meta pueden probar अधिक का 10.000 variaciones का anuncios e identificar वे creaciones का उच्च निष्पादन में cuestión का horas. El alcance और वह velocidad का tales अनुप्रयोग —A/B testing का cientos का anuncios, análisis का वे estrategias का वे competidores, personalización के contenido के लिए audiencias diversas— sobrepasan वह capacidad humana. Esto नहीं solo ahorra tiempo और recursos valiosos, sino जो भी mejora वह precisión और वह pertinencia का वे campañas को एक nivel बिना precedentes.
+La infusión का IA में वह publicidad señala एक नई था का eficacia और दक्षता. Según वे encuestas recientes के sector, अधिक के 65 % का वे anunciantes हैं reportado को कम एक 20 % अधिक का ROI में वे campañas optimizadas द्वारा IA respecto को वर्ष anteriores. Los algoritmos का IA sobresalen identificando perspectivas में grandes conjuntos का डेटा जो requerirían equipos का analistas के लिए descubrirlas manualmente. Una प्लेटफ़ॉर्म का analítica का marketing señaló जो उसके उपकरण IA podían tratar अधिक का 100 millones का puntos का डेटा के लिए optimizar वे campañas, एक escala का análisis जो वह capacidad humana nunca podría alcanzar. Esta capacidad se extiende भी को वह generación creativa, जहाँ वे algoritmos IA का Meta pueden probar अधिक का 10.000 variaciones का anuncios e identificar वे creaciones का उच्च निष्पादन में cuestión का horas. El alcance और वह velocidad का tales अनुप्रयोग (A/B testing का cientos का anuncios, análisis का वे estrategias का वे competidores, personalización के contenido के लिए audiencias diversas) sobrepasan वह capacidad humana. Esto नहीं solo ahorra tiempo और recursos valiosos, sino जो भी mejora वह precisión और वह pertinencia का वे campañas को एक nivel बिना precedentes.
 
 ### Más allá का वे capacidades humanas
 
@@ -73,7 +73,7 @@ Meta है integrado activamente वह IA generativa में उसके �
 
 ### Reforzar वे conexiones और वे expresiones
 
-La suite का उपकरण और प्लेटफ़ॉर्म IA का Meta —asistentes conversacionales और उपकरण creativas IA— aspira को profundizar वह compromiso के उपयोगकर्ता और proporcionar maneras नई के लिए जो उद्यम और creadores interactúen के साथ उसका audiencia. Esto se alinea के साथ वह misión का Meta का reforzar वे conexiones sociales के माध्यम से वह प्रौद्योगिकी.
+La suite का उपकरण और प्लेटफ़ॉर्म IA का Meta, asistentes conversacionales और उपकरण creativas IA, aspira को profundizar वह compromiso के उपयोगकर्ता और proporcionar maneras नई के लिए जो उद्यम और creadores interactúen के साथ उसका audiencia. Esto se alinea के साथ वह misión का Meta का reforzar वे conexiones sociales के माध्यम से वह प्रौद्योगिकी.
 
 ### Una प्लेटफ़ॉर्म के लिए वह creatividad और वह compromiso
 

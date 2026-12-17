@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Moderní finanční kancelář v noci — symbol jednotné transakční inteligence, kterou BankStatementParser sestavuje z CAMT, PAIN.001, MT940, OFX, CSV a skenovaných PDF"
+banner_alt: "Moderní finanční kancelář v noci: symbol jednotné transakční inteligence, kterou BankStatementParser sestavuje z CAMT, PAIN.001, MT940, OFX, CSV a skenovaných PDF"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser: transakční inteligence pro treasury"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser je open-source Python sada, která proměňuje CAMT, PAIN.001, MT940, OFX/QFX, CSV a skenované PDF v jednotný transakční model auditovatelný pro treasury — deterministický parsing, LLM fallback, OCR, ověření zůstatku a interaktivní revize."
+excerpt: "BankStatementParser je open-source Python sada, která proměňuje CAMT, PAIN.001, MT940, OFX/QFX, CSV a skenované PDF v jednotný transakční model auditovatelný pro treasury: deterministický parsing, LLM fallback, OCR, ověření zůstatku a interaktivní revize."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Shrnutí článku">
 
-**Stručně.** Bankovní výpisy jsou provozním důkazem — přicházejí ovšem v CAMT, PAIN.001, MT940, OFX/QFX, CSV, nativním PDF a skenovaném PDF, každý se svými zvláštnostmi. BankStatementParser je open-source Python sada, která je sjednocuje do jediného auditovatelného transakčního modelu: deterministické ISO 20022 parsery, LLM fallback pro nečitelná PDF, OCR pro skeny, ověření zůstatku, kategorizace a režim interaktivní revize, který treasury skutečně používá.
+**Stručně.** Bankovní výpisy jsou provozním důkazem: přicházejí ovšem v CAMT, PAIN.001, MT940, OFX/QFX, CSV, nativním PDF a skenovaném PDF, každý se svými zvláštnostmi. BankStatementParser je open-source Python sada, která je sjednocuje do jediného auditovatelného transakčního modelu: deterministické ISO 20022 parsery, LLM fallback pro nečitelná PDF, OCR pro skeny, ověření zůstatku, kategorizace a režim interaktivní revize, který treasury skutečně používá.
 
 **Klíčové body:**
 
 - **Jednotný transakční model je produktem.** Parsing je prostředek; odsouhlasení, prognózování a audit jsou cíl.
 - **Nejprve deterministicky, AI až poté.** Strukturované formáty se parsují deterministicky; do LLM/OCR fallbacku se dostanou pouze nečitelná PDF.
-- **Ověření zůstatku je branou důvěry.** Počáteční stav + součet pohybů = konečný stav — nebo je soubor odmítnut, nikoli tiše importován.
+- **Ověření zůstatku je branou důvěry.** Počáteční stav + součet pohybů = konečný stav: nebo je soubor odmítnut, nikoli tiše importován.
 - **Kategorizace je workflow, nikoli model.** Pravidla, návrhy a lidská revize porazí neprůhlednou end-to-end klasifikaci.
 - **Open source je auditní stopa.** Treasury a risk si mohou prohlédnout každé pravidlo parsingu, každý fallback, každý prompt.
 

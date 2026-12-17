@@ -30,19 +30,19 @@ SITE = "https://sebastienrousseau.com"
 # -- Policy -----------------------------------------------------------------
 
 
-# ADR-0015 as amended on 12 Dec 2026 (D28 A): English only. The twelve
-# locales indexed from 25 Nov, the first to graduate again once reviewed.
-CLICKED = frozenset(
-    {"zh-hant", "fr", "ru", "ko", "es", "zh-hans", "ja", "vi", "it", "fa", "cs", "de"}
-)
+# ADR-0015 as amended on 17 Dec 2026: English and French are indexed;
+# German, Spanish and Japanese follow one at a time once reviewed; the
+# thirty retired locales are noindex wherever a page of theirs survives.
+WAITING = frozenset({"de", "es", "ja"})
 
 
-def test_policy_indexes_english_only() -> None:
-    assert li.indexed_codes() == frozenset({"en"})
-    assert len(li.noindex_codes()) == 34
-    assert set(li.noindex_codes()) >= CLICKED
-    assert {"ar", "pt-br", "yo", "nl"} <= set(li.noindex_codes())
-    assert {"pt-br", "pt-BR".lower(), "ar-sa", "fr", "zh-hant"} <= li.noindex_hreflangs()
+def test_policy_indexes_english_and_french() -> None:
+    assert li.indexed_codes() == frozenset({"en", "fr"})
+    assert len(li.noindex_codes()) == 33
+    assert set(li.noindex_codes()) >= WAITING
+    assert {"ar", "pt-br", "yo", "nl", "zh-hant"} <= set(li.noindex_codes())
+    assert "fr" not in li.noindex_hreflangs()
+    assert {"pt-br", "ar-sa", "de", "zh-hant"} <= li.noindex_hreflangs()
 
 
 @pytest.mark.parametrize(
@@ -117,10 +117,10 @@ _ALTS = (
 
 def test_strip_hreflang_on_an_indexed_page_drops_only_noindex_targets() -> None:
     out, removed = lx.strip_hreflang(_ALTS, drop_all=False, dropped=li.noindex_codes())
-    # English only (ADR-0015, 12 Dec 2026): every other alternate goes.
-    assert removed == 3
+    # English and French (ADR-0015, 17 Dec 2026): the other alternates go.
+    assert removed == 2
     assert 'hreflang="en"' in out and 'hreflang="x-default"' in out
-    assert "/fr/" not in out
+    assert 'hreflang="fr"' in out
     assert "/ar/" not in out and "pt-br" not in out
 
 
@@ -141,11 +141,12 @@ def test_apply_locale_indexing_on_a_tree(tmp_path: Path) -> None:
     for rel in ("a/index.html", "fr/a/index.html", "ar/a/index.html"):
         (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
         (tmp_path / rel).write_text(head, encoding="utf-8")
-    # English only (12 Dec 2026): the en page loses its 3 noindex
-    # alternates; fr and ar are noindex with all 5 alternates removed.
-    assert lx.apply_locale_indexing(tmp_path) == (2, 3 + 5 + 5)
+    # English and French (17 Dec 2026): the en and fr pages each lose
+    # their 2 noindex alternates; ar is noindex with all 5 removed.
+    # Arabic is retired, and a stray page of it is still caught.
+    assert lx.apply_locale_indexing(tmp_path) == (1, 2 + 2 + 5)
     assert "noindex" in (tmp_path / "ar/a/index.html").read_text()
-    assert "noindex" in (tmp_path / "fr/a/index.html").read_text()
+    assert "noindex" not in (tmp_path / "fr/a/index.html").read_text()
     assert "noindex" not in (tmp_path / "a/index.html").read_text()
     assert lx.apply_locale_indexing(tmp_path) == (0, 0)
 
@@ -183,13 +184,13 @@ def test_paged_listing_gets_localised_page_label_and_site_name(tmp_path: Path) -
 
 
 def test_cross_locale_collision_gets_native_language_name(tmp_path: Path) -> None:
-    a = _write_page(tmp_path, "cs/kontakt/index.html", "Kontakt — Sebastien Rousseau", "K.")
-    b = _write_page(tmp_path, "de/kontakt/index.html", "Kontakt — Sebastien Rousseau", "K.")
+    a = _write_page(tmp_path, "cs/kontakt/index.html", "Kontakt · Sebastien Rousseau", "K.")
+    b = _write_page(tmp_path, "de/kontakt/index.html", "Kontakt · Sebastien Rousseau", "K.")
     um.make_unique(
         [(a, "cs/kontakt/index.html", "cs", True), (b, "de/kontakt/index.html", "de", True)]
     )
-    assert "<title>Kontakt — Sebastien Rousseau · Čeština</title>" in a.read_text()
-    assert "<title>Kontakt — Sebastien Rousseau · Deutsch</title>" in b.read_text()
+    assert "<title>Kontakt · Sebastien Rousseau · Čeština</title>" in a.read_text()
+    assert "<title>Kontakt · Sebastien Rousseau · Deutsch</title>" in b.read_text()
     assert 'content="K. (Deutsch)"' in b.read_text()
 
 

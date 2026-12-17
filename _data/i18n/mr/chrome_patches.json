@@ -5,7 +5,7 @@
       "aria-label=\"वृत्तपत्र नोंदणी\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
       "Banking On Quantum: पेमेंट्स, AI आणि पोस्ट-क्वांटम क्रिप्टोवरील संशोधन नोंदी. स्पॅम नाही."
     ],
     [
@@ -13,7 +13,7 @@
       "placeholder=\"tumhi@bank.in\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
       "value=\"वृत्तपत्र नोंदणी: sebastienrousseau.com\""
     ],
     [
@@ -69,7 +69,7 @@
       "aria-label=\"Sebastien Rousseau मुख्यपृष्ठ\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/mr/about/index.html\">विषयी</a></li>"
     ],
     [
@@ -361,7 +361,7 @@
       "<li><a href=\"/mr/research/index.html\">व्हाइटपेपर आणि अहवाल</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/mr/case-studies/index.html\">वास्तविक केस स्टडीज</a></li>"
     ],
     [

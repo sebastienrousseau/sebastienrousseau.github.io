@@ -4,7 +4,7 @@ meta_title: 'Sebastien Rousseau: Keynotes, Panels und Experteneinschätzungen zu
 meta_description: 'Senior-Führungskraft für Zahlungsverkehr und Finanzdienstleistungen, 20+ Jahre in Banking und Technologie. Keynotes und Expertise: Payments, Post-Quantum, KI.'
 hero:
   eyebrow: Keynotes · Panels · Experteneinschätzung
-  headline: Die Technologien, die das Bankwesen umbauen — erklärt für die, die entscheiden müssen.
+  headline: Die Technologien, die das Bankwesen umbauen, erklärt für die, die entscheiden müssen.
   lede: 'Sebastien Rousseau ist Senior-Führungskraft für Zahlungsverkehr und Finanzdienstleistungen mit mehr als 20 Jahren Erfahrung in Zahlungsverkehr, Banking und digitaler Technologie. Er überführt die Modernisierung des Zahlungsverkehrs, post-quantensichere Kryptografie und angewandte KI vom Strategiepapier in prüfbaren Code und in Keynotes, auf deren Grundlage ein Aufsichtsrat handeln kann.'
   primary_cta: Laden Sie mich ein
   secondary_cta: Keynotes ansehen
@@ -28,7 +28,7 @@ stats:
 stats_foot: 'Mitglied der EPAA-Arbeitsgruppe Quantum-Safe Cryptography und Mitwirkender an deren Whitepaper „Quantum-Safe Payments: Why the Payments Industry Must Act Now“ (September 2025).'
 paths:
   eyebrow: Zwei Wege der Zusammenarbeit
-  headline: Buchen Sie eine Bühne — oder eine Quelle.
+  headline: Buchen Sie eine Bühne, oder eine Quelle.
   lede: Aufsichtsräte und Konferenzen brauchen jemanden, der einen Raum hält. Redaktionen brauchen jemanden, der richtig antwortet, und schnell. Beides ist möglich.
   items:
   - eyebrow: Für Veranstalter
@@ -59,7 +59,7 @@ keynotes:
   talks:
   - title: 'Post-Quanten-Migration im Zahlungsverkehr: von FIPS 203 zu prüfbarem Code'
     new: false
-    desc: Was die CBPR+-Frist für strukturierte Adressen im November 2026, FIPS 203 und das vorsorgliche Abgreifen von Daten für eine Bank konkret bedeuten — und in welcher Reihenfolge das anzugehen ist.
+    desc: Was die CBPR+-Frist für strukturierte Adressen im November 2026, FIPS 203 und das vorsorgliche Abgreifen von Daten für eine Bank konkret bedeuten, und in welcher Reihenfolge das anzugehen ist.
     outcome: einem Migrationsfahrplan für den Aufsichtsrat und den Kennzahlen zu seiner Steuerung.
     audience: Aufsichtsrat / CISO / Leitung Zahlungsverkehr
   - title: 'ISO 20022 in der Praxis: pacs.008, pain.001 und die Frist für strukturierte Adressen'
@@ -69,17 +69,17 @@ keynotes:
     audience: Zahlungsverkehrsarchitekten / Leitung Treasury-Engineering
   - title: Open Source als Finanzinfrastruktur
     new: false
-    desc: Warum quelloffene Referenzimplementierungen proprietären Blackboxes überlegen sind, sobald eine Aufsicht die Funktionsweise sehen will — und wie sich dieses Lieferantenrisiko fassen lässt.
+    desc: Warum quelloffene Referenzimplementierungen proprietären Blackboxes überlegen sind, sobald eine Aufsicht die Funktionsweise sehen will, und wie sich dieses Lieferantenrisiko fassen lässt.
     outcome: einem Rahmen für Lieferantenrisiko bei Open Source im Produktivbetrieb.
     audience: Leitung Engineering / Einkauf / Risiko
   - title: 'Heute abgreifen, später entschlüsseln: der Fall für quantensicheren Zahlungsverkehr'
     new: false
-    desc: Kryptografische Agilität aus einem Projektpapier in eine Aufsichtsratsentscheidung übersetzen — mit der Sprache und den Fristen, die sie verhandelbar machen.
+    desc: Kryptografische Agilität aus einem Projektpapier in eine Aufsichtsratsentscheidung übersetzen, mit der Sprache und den Fristen, die sie verhandelbar machen.
     outcome: den Worten, um einen Aufsichtsrat über kryptografisches Risiko zu unterrichten.
     audience: Aufsichtsrat / Vorstand / Group CRO
   - title: 'Agentische KI im Bankwesen: von der Demo zum prüfbaren Arbeitsablauf'
     new: true
-    desc: Die fünf Bausteine einer Kontrollebene, die autonome Abläufe zu etwas machen, das ein Modellrisiko-Team freigeben kann — und was Aufsichtsbehörden als Nächstes verlangen werden.
+    desc: Die fünf Bausteine einer Kontrollebene, die autonome Abläufe zu etwas machen, das ein Modellrisiko-Team freigeben kann, und was Aufsichtsbehörden als Nächstes verlangen werden.
     outcome: einer Kontrollebene, die Ihr Modellrisiko-Team tatsächlich freigeben kann.
     audience: CTO / Leitung KI / Modellrisikomanagement
   custom:
@@ -149,7 +149,7 @@ faq:
   - q: Schneiden Sie den Vortrag auf unser Haus zu?
     a: Ja. Jede Keynote wird für Ihre Architektur, Ihre Aufsicht und Ihren Fahrplan neu geschnitten. Wir sprechen vorher darüber, und Sie sehen den roten Faden vor dem Termin.
   - q: Sind Sie herstellerneutral, oder ist das ein Produktpitch?
-    a: Herstellerneutral. Ich verkaufe keine Plattform und stehe nicht für einen Anbieter auf der Bühne. Wenn ich ein Werkzeug nenne, dann weil es passt — und ich sage dazu, wenn es meines ist.
+    a: Herstellerneutral. Ich verkaufe keine Plattform und stehe nicht für einen Anbieter auf der Bühne. Wenn ich ein Werkzeug nenne, dann weil es passt, und ich sage dazu, wenn es meines ist.
   - q: Können Sie unter Vertraulichkeit oder zu sensiblen Themen vortragen?
     a: Ja. Ich arbeite ohne Weiteres unter Vertraulichkeitsvereinbarung und unterrichte auch zu vertraulichen Themen. Sagen Sie mir, was den Raum nicht verlassen darf.
   - q: Reisen Sie, und welchen Vorlauf brauchen Sie?

@@ -13,20 +13,20 @@ keywords: "penghurai YAML Rust lebih selamat, NoyaLib, pematuhan spesifikasi YAM
 
 ## Mengapa YAML Memerlukan Timbunan Rust yang Lebih Selamat untuk AI, MCP, dan Infrastruktur Kewangan pada 2026
 
-Timbunan YAML Rust yang lebih selamat penting kerana YAML kini membawa saluran paip CI/CD, manifes Kubernetes, peraturan [Open Policy Agent](https://www.openpolicyagent.org/), dan pendaftaran alat Model Context Protocol (MCP) — dan satu huraian yang taksa boleh merosakkan sistem penjelasan, tersalah konfigurasi kumpulan keselamatan, atau menyerahkan kebenaran yang salah kepada ejen AI tempatan. [NoyaLib](https://github.com/sebastienrousseau/noyalib) ialah ekosistem penghuraian dan pengesahan [YAML 1.2](https://yaml.org/spec/1.2.2/) Rust tulen tanpa unsafe yang direka bentuk untuk menjadikan infrastruktur itu selamat secara lalai.
+Timbunan YAML Rust yang lebih selamat penting kerana YAML kini membawa saluran paip CI/CD, manifes Kubernetes, peraturan [Open Policy Agent](https://www.openpolicyagent.org/), dan pendaftaran alat Model Context Protocol (MCP): dan satu huraian yang taksa boleh merosakkan sistem penjelasan, tersalah konfigurasi kumpulan keselamatan, atau menyerahkan kebenaran yang salah kepada ejen AI tempatan. [NoyaLib](https://github.com/sebastienrousseau/noyalib) ialah ekosistem penghuraian dan pengesahan [YAML 1.2](https://yaml.org/spec/1.2.2/) Rust tulen tanpa unsafe yang direka bentuk untuk menjadikan infrastruktur itu selamat secara lalai.
 
 ## Jawapan pantas
 
-**Apakah NoyaLib dalam satu ayat?** NoyaLib ialah ekosistem penghurai dan pengesahan YAML 1.2 Rust tulen sumber terbuka dengan kod `unsafe` sifar, pematuhan spesifikasi 100 % merentas suite YAML 406-ujian rasmi, Concrete Syntax Tree tanpa kehilangan, dan pengesahan [JSON Schema](https://json-schema.org/) masa nyata — direka bentuk untuk menjadikan konfigurasi ejen AI, MCP, Kubernetes, dan infrastruktur kewangan selamat secara lalai.
+**Apakah NoyaLib dalam satu ayat?** NoyaLib ialah ekosistem penghurai dan pengesahan YAML 1.2 Rust tulen sumber terbuka dengan kod `unsafe` sifar, pematuhan spesifikasi 100 % merentas suite YAML 406-ujian rasmi, Concrete Syntax Tree tanpa kehilangan, dan pengesahan [JSON Schema](https://json-schema.org/) masa nyata: direka bentuk untuk menjadikan konfigurasi ejen AI, MCP, Kubernetes, dan infrastruktur kewangan selamat secara lalai.
 
 ## Ringkasan eksekutif
 
-YAML kelihatan sederhana sehinggalah huraian yang taksa atau pelanggaran skema merosakkan sistem penjelasan pengeluaran bernilai berbilion dolar. Pada 2026, YAML ialah piawai de-facto untuk saluran paip [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifes [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), peraturan [Open Policy Agent](https://www.openpolicyagent.org/), dan pendaftaran alat Model Context Protocol (MCP). Penghurai warisan yang legap — dengan kerentanan memori dan penghuraian yang merosakkan — merupakan risiko keselamatan yang tidak boleh diterima. NoyaLib ialah ekosistem YAML 1.2 Rust tulen tanpa unsafe: pematuhan spesifikasi 100 % merentas kesemua 406 ujian suite rasmi, Concrete Syntax Tree (CST) tanpa kehilangan yang mengekalkan komen dan jarak, dan pengesahan JSON-Schema terbina dalam. Hasilnya ialah YAML yang dibentuk semula sebagai satah kawalan konfigurasi yang boleh diaudit, selamat, dan boleh diakses ejen.
+YAML kelihatan sederhana sehinggalah huraian yang taksa atau pelanggaran skema merosakkan sistem penjelasan pengeluaran bernilai berbilion dolar. Pada 2026, YAML ialah piawai de-facto untuk saluran paip [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifes [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), peraturan [Open Policy Agent](https://www.openpolicyagent.org/), dan pendaftaran alat Model Context Protocol (MCP). Penghurai warisan yang legap, dengan kerentanan memori dan penghuraian yang merosakkan, merupakan risiko keselamatan yang tidak boleh diterima. NoyaLib ialah ekosistem YAML 1.2 Rust tulen tanpa unsafe: pematuhan spesifikasi 100 % merentas kesemua 406 ujian suite rasmi, Concrete Syntax Tree (CST) tanpa kehilangan yang mengekalkan komen dan jarak, dan pengesahan JSON-Schema terbina dalam. Hasilnya ialah YAML yang dibentuk semula sebagai satah kawalan konfigurasi yang boleh diaudit, selamat, dan boleh diakses ejen.
 
 ## Intipati penting
 
 - **Konfigurasi ialah kod pengeluaran.** Satu fail YAML yang cacat boleh tersalah konfigurasi kumpulan keselamatan asli-awan atau kebenaran ejen AI. NoyaLib memperlakukan YAML sebagai infrastruktur kritikal.
-- **Reka bentuk tanpa unsafe.** Dibina sepenuhnya dalam Rust selamat dengan sifar blok `unsafe`, NoyaLib menghapuskan kerentanan keselamatan memori — limpahan penimbal, pelaksanaan kod jarak jauh — dalam lapisan penghuraian teras.
+- **Reka bentuk tanpa unsafe.** Dibina sepenuhnya dalam Rust selamat dengan sifar blok `unsafe`, NoyaLib menghapuskan kerentanan keselamatan memori (limpahan penimbal, pelaksanaan kod jarak jauh) dalam lapisan penghuraian teras.
 - **Pematuhan spesifikasi mutlak 406/406.** Mengesahkan struktur konfigurasi secara matematik, menghapuskan percanggahan penghuraian dan hanyutan struktur antara persekitaran pementasan dan pengeluaran.
 - **Concrete Syntax Tree tanpa kehilangan.** Tidak seperti penghurai warisan yang membuang komen dan pemformatan, NoyaLib mengekalkan jarak dan anotasi, membolehkan pemfaktoran semula automatik pergi-balik yang selamat oleh ejen AI.
 - **Nilai fidusiari peringkat lembaga.** Menghubungkan integriti konfigurasi dengan metrik modal risiko operasi [DORA Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) dan [Basel III](https://www.bis.org/bcbs/publ/d424.htm), secara langsung melindungi pengurusan kanan daripada liabiliti peribadi.
@@ -39,12 +39,12 @@ Pada Jun 2026, infrastruktur IT perusahaan sangat teragih dan semakin automatik.
 
 YAML secara senyap telah menjadi bahasa konfigurasi yang menanggung beban untuk keseluruhan timbunan kejuruteraan perisian. Ia membawa aliran kerja penyepaduan berterusan (CI) yang mengkompil artifak pengeluaran, manifes [Kubernetes](https://kubernetes.io/docs/concepts/overview/) yang mengorkestra kluster asli-awan global, dan skema pelayan [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) yang memberi ejen AI tempatan kebenaran untuk melaksanakan operasi tempatan.
 
-Penghurai YAML warisan — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — membawa dua risiko struktur:
+Penghurai YAML warisan: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): membawa dua risiko struktur:
 
-1. **Kerentanan pemaksaan jenis ("masalah Norway").** Penghurai warisan kerap memaksa rentetan tidak berpetik (kod negara `NO` menjadi boolean `false`, `yes`/`no` begitu juga) — lihat [tag boolean YAML 1.1 vs 1.2](https://yaml.org/type/bool.html) — menyebabkan kegagalan sistem kritikal atau salah konfigurasi keselamatan secara senyap.
+1. **Kerentanan pemaksaan jenis ("masalah Norway").** Penghurai warisan kerap memaksa rentetan tidak berpetik (kod negara `NO` menjadi boolean `false`, `yes`/`no` begitu juga): lihat [tag boolean YAML 1.1 vs 1.2](https://yaml.org/type/bool.html): menyebabkan kegagalan sistem kritikal atau salah konfigurasi keselamatan secara senyap.
 2. **Eksploitasi keselamatan memori.** Penghurai legap yang ditulis dalam C/C++ mengalami eksploitasi kebocoran memori dan limpahan penimbal, yang boleh membawa kepada pelaksanaan kod jarak jauh (RCE) pada pelayan binaan teras.
 
-[NoyaLib](https://github.com/sebastienrousseau/noyalib) menyelesaikan cabaran ini. Ia ialah ekosistem penghuraian dan pengesahan YAML 1.2 Rust tulen tanpa unsafe. Dengan mencapai pematuhan spesifikasi mutlak 406/406 dan menguatkuasakan pengesahan JSON-Schema yang ketat secara langsung semasa huraian, NoyaLib menyampaikan **Pulangan atas Daya Tahan (Return on Resilience, RoR)** yang tinggi — mencegah masa henti akibat konfigurasi dan mengamankan rantaian bekalan perisian bertaraf kewangan.
+[NoyaLib](https://github.com/sebastienrousseau/noyalib) menyelesaikan cabaran ini. Ia ialah ekosistem penghuraian dan pengesahan YAML 1.2 Rust tulen tanpa unsafe. Dengan mencapai pematuhan spesifikasi mutlak 406/406 dan menguatkuasakan pengesahan JSON-Schema yang ketat secara langsung semasa huraian, NoyaLib menyampaikan **Pulangan atas Daya Tahan (Return on Resilience, RoR)** yang tinggi: mencegah masa henti akibat konfigurasi dan mengamankan rantaian bekalan perisian bertaraf kewangan.
 
 ## 02. Kanta Seni Bina NoyaLib 2026
 
@@ -76,12 +76,12 @@ Untuk mengekalkan keselamatan mutlak merentas estet pembangunan dan operasi, Ket
 
 ## 04. Kesilapan Penghuraian Konfigurasi Legap
 
-Satu kerentanan utama dalam operasi asli-awan ialah *penghuraian legap* — menggunakan penghurai yang membuang metadata struktur (komen, ruang putih, turutan dokumen) atau memaksa jenis secara senyap semasa kompilasi. Tingkah laku ini memperkenalkan dua risiko keselamatan yang serius:
+Satu kerentanan utama dalam operasi asli-awan ialah *penghuraian legap*: menggunakan penghurai yang membuang metadata struktur (komen, ruang putih, turutan dokumen) atau memaksa jenis secara senyap semasa kompilasi. Tingkah laku ini memperkenalkan dua risiko keselamatan yang serius:
 
 1. **Pemfaktoran semula yang merosakkan.** Apabila pembantu pengekodan AI atau alat pemfaktoran semula automatik mengemas kini manifes penggunaan, penghurai tradisional membuang komen dan pemformatan pembangun, memusnahkan konteks yang diperlukan untuk semakan manusia dan forensik pasca-insiden.
 2. **Percanggahan penghuraian.** Jika persekitaran pementasan menggunakan penghurai berasaskan Python dan pengeluaran menjalankan penghurai berasaskan C, perbezaan kecil dalam pematuhan spesifikasi YAML 1.2 boleh menyebabkan manifes pementasan yang sah gagal atau berkelakuan berbeza dalam pengeluaran, mewujudkan kerentanan keselamatan tersembunyi.
 
-**Concrete Syntax Tree (CST) tanpa kehilangan** milik NoyaLib menyelesaikan hal ini. Ia mengekalkan setiap ruang, komen, dan baris dokumen semasa gelung huraian-dan-siri. Pembantu AI automatik boleh menyunting, memfaktor semula, dan komit fail konfigurasi sambil mengekalkan 100 % anotasi yang ditulis manusia — jejak audit yang mutlak.
+**Concrete Syntax Tree (CST) tanpa kehilangan** milik NoyaLib menyelesaikan hal ini. Ia mengekalkan setiap ruang, komen, dan baris dokumen semasa gelung huraian-dan-siri. Pembantu AI automatik boleh menyunting, memfaktor semula, dan komit fail konfigurasi sambil mengekalkan 100 % anotasi yang ditulis manusia: jejak audit yang mutlak.
 
 ## 05. Mereka Bentuk Saluran Paip Konfigurasi AI yang Terbatas
 
@@ -122,11 +122,11 @@ Keselamatan konfigurasi dan integriti rantaian bekalan perisian ialah keutamaan 
 
 ### Bank Penting Sistemik Global (G-SIB)
 
-G-SIB mengurus ribuan perkhidmatan mikro dan saluran paip penggunaan merentas pelbagai bidang kuasa. Cabaran utama mereka ialah mengekalkan konsistensi konfigurasi dan mencegah hanyutan keselamatan merentas estet asli-awan yang besar. Menyeragamkan pada timbunan YAML Rust yang lebih selamat seperti NoyaLib menjamin bahawa semua manifes Kubernetes, saluran paip CI/CD, dan dasar keselamatan dihuraikan dan disahkan di bawah rangka kerja yang seragam dan selamat memori — menghapuskan risiko konfigurasi "snowflake" yang tidak diaudit.
+G-SIB mengurus ribuan perkhidmatan mikro dan saluran paip penggunaan merentas pelbagai bidang kuasa. Cabaran utama mereka ialah mengekalkan konsistensi konfigurasi dan mencegah hanyutan keselamatan merentas estet asli-awan yang besar. Menyeragamkan pada timbunan YAML Rust yang lebih selamat seperti NoyaLib menjamin bahawa semua manifes Kubernetes, saluran paip CI/CD, dan dasar keselamatan dihuraikan dan disahkan di bawah rangka kerja yang seragam dan selamat memori: menghapuskan risiko konfigurasi "snowflake" yang tidak diaudit.
 
 ### Bank transaksi dan korporat
 
-Bank transaksi mengendalikan get pembayaran yang sensitif dan infrastruktur penjelasan borong. Membuktikan keselamatan mutlak kod dan konfigurasi yang digunakan dalam persekitaran pengeluaran ini ialah tuntutan kawal selia yang tidak boleh ditawar. Menyepadukan NoyaLib menjamin bahawa rantaian bekalan perisian diaudit sepenuhnya, tanpa kehilangan, dan dilindungi daripada kerentanan penghuraian — kawalan yang dipetakan dengan kemas kepada DORA Article 6 dan [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) seksyen 6.
+Bank transaksi mengendalikan get pembayaran yang sensitif dan infrastruktur penjelasan borong. Membuktikan keselamatan mutlak kod dan konfigurasi yang digunakan dalam persekitaran pengeluaran ini ialah tuntutan kawal selia yang tidak boleh ditawar. Menyepadukan NoyaLib menjamin bahawa rantaian bekalan perisian diaudit sepenuhnya, tanpa kehilangan, dan dilindungi daripada kerentanan penghuraian: kawalan yang dipetakan dengan kemas kepada DORA Article 6 dan [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) seksyen 6.
 
 ### Bank serantau dan lebih kecil
 
@@ -146,16 +146,16 @@ Untuk mengamankan rantaian bekalan perisian dan melindungi titik akhir daripada 
 ## 09. Soalan Lazim
 
 **Apakah NoyaLib dan mengapa ia digunakan untuk penghuraian YAML?**
-NoyaLib ialah penghurai YAML 1.2 Rust tulen tanpa unsafe yang bersifat sumber terbuka. Ia mencapai pematuhan spesifikasi 100 % merentas suite 406-ujian rasmi, menguatkuasakan pengesahan [JSON Schema](https://json-schema.org/) yang ketat semasa penghuraian, dan mendedahkan pengikatan WASM dan [MCP](https://modelcontextprotocol.io/) — menjadikannya timbunan YAML Rust yang lebih selamat untuk ejen AI, Kubernetes, dan infrastruktur kewangan.
+NoyaLib ialah penghurai YAML 1.2 Rust tulen tanpa unsafe yang bersifat sumber terbuka. Ia mencapai pematuhan spesifikasi 100 % merentas suite 406-ujian rasmi, menguatkuasakan pengesahan [JSON Schema](https://json-schema.org/) yang ketat semasa penghuraian, dan mendedahkan pengikatan WASM dan [MCP](https://modelcontextprotocol.io/): menjadikannya timbunan YAML Rust yang lebih selamat untuk ejen AI, Kubernetes, dan infrastruktur kewangan.
 
 **Mengapa reka bentuk tanpa unsafe penting untuk penghuraian konfigurasi?**
-Kerentanan keselamatan memori — limpahan penimbal, use-after-free — dalam penghurai warisan yang ditulis dalam C/C++ boleh membawa kepada pelaksanaan kod jarak jauh pada pelayan binaan teras. Reka bentuk Rust tulen NoyaLib dengan [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) menghapuskan kerentanan ini secara matematik pada masa kompilasi.
+Kerentanan keselamatan memori (limpahan penimbal, use-after-free) dalam penghurai warisan yang ditulis dalam C/C++ boleh membawa kepada pelaksanaan kod jarak jauh pada pelayan binaan teras. Reka bentuk Rust tulen NoyaLib dengan [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) menghapuskan kerentanan ini secara matematik pada masa kompilasi.
 
 **Apakah Concrete Syntax Tree (CST) tanpa kehilangan dan mengapa ia penting?**
-Penghurai tradisional membuang komen dan pemformatan, menjadikan suntingan automatik oleh ejen AI merosakkan. Concrete Syntax Tree tanpa kehilangan milik NoyaLib mengekalkan setiap komen, ruang, dan baris dokumen — jadi pembantu AI boleh menyunting dan memfaktor semula fail konfigurasi dengan selamat sambil mengekalkan konteks pembangun, forensik pasca-insiden, dan jejak audit tetap utuh.
+Penghurai tradisional membuang komen dan pemformatan, menjadikan suntingan automatik oleh ejen AI merosakkan. Concrete Syntax Tree tanpa kehilangan milik NoyaLib mengekalkan setiap komen, ruang, dan baris dokumen: jadi pembantu AI boleh menyunting dan memfaktor semula fail konfigurasi dengan selamat sambil mengekalkan konteks pembangun, forensik pasca-insiden, dan jejak audit tetap utuh.
 
 **Bagaimana NoyaLib dipetakan kepada DORA, BCBS 239, dan Basel III?**
-DORA Article 5 meletakkan akauntabiliti risiko-ICT pada lembaga; BCBS 239 menuntut kawalan kualiti data pada pelaporan risiko; Basel III mengenakan cukai pada modal risiko operasi. NoyaLib membekalkan lapisan huraian yang disahkan skema dan selamat memori yang diperlukan oleh peraturan tersebut untuk konfigurasi sebagai kod — menjadikan pemetaan kawal selia mudah dan caj modal risiko operasi lebih kecil.
+DORA Article 5 meletakkan akauntabiliti risiko-ICT pada lembaga; BCBS 239 menuntut kawalan kualiti data pada pelaporan risiko; Basel III mengenakan cukai pada modal risiko operasi. NoyaLib membekalkan lapisan huraian yang disahkan skema dan selamat memori yang diperlukan oleh peraturan tersebut untuk konfigurasi sebagai kod: menjadikan pemetaan kawal selia mudah dan caj modal risiko operasi lebih kecil.
 
 ## 10. Rujukan
 

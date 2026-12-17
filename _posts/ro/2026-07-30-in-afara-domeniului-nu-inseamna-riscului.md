@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "În afara domeniului nu înseamnă fără risc: SR 26-2 și GenAI"
 short_name: "sebastienrousseau"
-subtitle: "O lectură de guvernanță pentru directorii de risc și responsabilii de riscul de model: agențiile americane au rescris gestionarea riscului de model în aprilie 2026 și au exclus expres IA generativă și agentică, în timp ce declarația de supraveghere britanică, neutră din punct de vedere tehnologic, continuă să atragă aceleași modele în domeniul ei de aplicare — lăsând grupurile bancare cu un singur model și două răspunsuri."
+subtitle: "O lectură de guvernanță pentru directorii de risc și responsabilii de riscul de model: agențiile americane au rescris gestionarea riscului de model în aprilie 2026 și au exclus expres IA generativă și agentică, în timp ce declarația de supraveghere britanică, neutră din punct de vedere tehnologic, continuă să atragă aceleași modele în domeniul ei de aplicare, lăsând grupurile bancare cu un singur model și două răspunsuri."
 tags: "risc de model, IA generativă, guvernanța IA, SR 26-2, PRA SS1/23, EU AI Act, supraveghere bancară, conformitate reglementară, validare, riscul terților, bănci"
 theme-color: "0, 83, 191"
 title: "În afara domeniului nu înseamnă în afara riscului: riscul de model"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Agențiile americane au rescris gestionarea riscului de model în aprilie 2026 și au exclus expres IA generativă și agentică. În afara domeniului de aplicare nu înseamnă în afara riscului — iar declarația britanică, neutră tehnologic, spune altceva."
+twitter_description: "Agențiile americane au rescris gestionarea riscului de model în aprilie 2026 și au exclus expres IA generativă și agentică. În afara domeniului de aplicare nu înseamnă în afara riscului: iar declarația britanică, neutră tehnologic, spune altceva."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sigla lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # În afara domeniului de aplicare nu înseamnă în afara riscului: revizuirea riscului de model din 2026 a lăsat pe dinafară exact modelele pe care băncile le pun în producție
 
-**Cincisprezece ani de doctrină a riscului de model au fost rescriși în aprilie, iar paragraful cu cele mai mari consecințe este cel care spune ce nu acoperă orientările.** La 17 aprilie 2026, Federal Reserve, OCC și FDIC au emis orientări de supraveghere revizuite privind gestionarea riscului de model, care înlocuiesc cadrul din 2011 în jurul căruia industria s-a organizat un deceniu și jumătate. Revizuirea este atentă, bazată pe risc și în mare parte binevenită. Ea afirmă totodată, în termeni expliciți, că modelele de IA generativă și de IA agentică nu intră în domeniul său de aplicare — urmând o consultare publică. Băncile se află, prin urmare, într-un interval: pun în producție exact modelele pe care cadrul le exclude, sub un cadru care încă nu a fost scris.
+**Cincisprezece ani de doctrină a riscului de model au fost rescriși în aprilie, iar paragraful cu cele mai mari consecințe este cel care spune ce nu acoperă orientările.** La 17 aprilie 2026, Federal Reserve, OCC și FDIC au emis orientări de supraveghere revizuite privind gestionarea riscului de model, care înlocuiesc cadrul din 2011 în jurul căruia industria s-a organizat un deceniu și jumătate. Revizuirea este atentă, bazată pe risc și în mare parte binevenită. Ea afirmă totodată, în termeni expliciți, că modelele de IA generativă și de IA agentică nu intră în domeniul său de aplicare: urmând o consultare publică. Băncile se află, prin urmare, într-un interval: pun în producție exact modelele pe care cadrul le exclude, sub un cadru care încă nu a fost scris.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Rezumat executiv**
 >
-> - **Consensul din 2011 se retrage.** SR 26-2 și OCC Bulletin 2026-13, ambele datate 17 aprilie 2026, înlocuiesc orientările de multă vreme în vigoare din 2011 și documentul lor complementar din 2021. Arhitectura pe trei piloni — dezvoltare solidă, contestare eficace, monitorizare continuă — se păstrează.
+> - **Consensul din 2011 se retrage.** SR 26-2 și OCC Bulletin 2026-13, ambele datate 17 aprilie 2026, înlocuiesc orientările de multă vreme în vigoare din 2011 și documentul lor complementar din 2021. Arhitectura pe trei piloni (dezvoltare solidă, contestare eficace, monitorizare continuă) se păstrează.
 > - **Proporționalitatea devine explicită.** Agențiile precizează că orientările sunt cele mai relevante pentru organizațiile bancare cu active totale de peste 30 de miliarde de dolari, rămânând totodată relevante pentru instituțiile mai mici cu risc de model semnificativ. Este o schimbare reală de accent, nu o derogare.
 > - **Întrebarea despre IA a fost amânată, nu rezolvată.** IA generativă și cea agentică sunt excluse din aceste orientări, urmând o consultare publică privind gestionarea riscului de model în general și utilizarea IA de către bănci în special.
-> - **Amânarea nu este permisiune.** Lectura corectă este că agențiile nu au decis încă modul de supraveghere a acestor modele — ceea ce diferă substanțial de a decide că ele nu au nevoie de guvernanță.
+> - **Amânarea nu este permisiune.** Lectura corectă este că agențiile nu au decis încă modul de supraveghere a acestor modele: ceea ce diferă substanțial de a decide că ele nu au nevoie de guvernanță.
 
 ## Ce au schimbat efectiv agențiile
 
@@ -153,7 +153,7 @@ Cea mai costisitoare interpretare greșită disponibilă în 2026 este că exclu
 | Atinge o decizie de creditare sau de preț | Protecția consumatorilor și creditarea echitabilă | Puteți demonstra că rezultatul nu a fost discriminatoriu și puteți reconstitui de ce s-a ajuns la el? |
 | Se află într-un proces operațional sau orientat spre client | Riscul operațional și reziliența | Ce se întâmplă când se degradează și cine observă? |
 | Produce rezultate pe care angajații se bazează | Guvernanță și responsabilitate la nivel de conducere | Cine deține acest sistem și ce i s-a spus despre limitele lui? |
-| Este utilizat în UE sau în Regatul Unit | EU AI Act; PRA SS1/23 | Răspunsul privind domeniul de aplicare este aici diferit — vezi mai jos |
+| Este utilizat în UE sau în Regatul Unit | EU AI Act; PRA SS1/23 | Răspunsul privind domeniul de aplicare este aici diferit: vezi mai jos |
 
 Niciuna dintre acestea nu este o obligație nouă. Exact acesta este punctul: orientările din aprilie au restrâns ce acoperă *ele* și nu au scos nimic din altceva.
 
@@ -163,7 +163,7 @@ Există și o asimetrie a așteptărilor de supraveghere care merită numită di
 
 Pentru o instituție care operează pe ambele maluri ale Atlanticului, decizia din aprilie creează o divergență activă.
 
-Declarația de supraveghere britanică privind principiile de gestionare a riscului de model pentru bănci, SS1/23, a intrat în vigoare la 17 mai 2024. Este construită pe cinci principii — identificare și inventarul modelelor, guvernanță, dezvoltare și implementare și utilizare, validare independentă și măsuri de atenuare pentru modelele cu deficiențe — și este deliberat neutră tehnologic. Inteligența artificială și învățarea automată nu sunt excluse; sunt avute în vedere.
+Declarația de supraveghere britanică privind principiile de gestionare a riscului de model pentru bănci, SS1/23, a intrat în vigoare la 17 mai 2024. Este construită pe cinci principii (identificare și inventarul modelelor, guvernanță, dezvoltare și implementare și utilizare, validare independentă și măsuri de atenuare pentru modelele cu deficiențe) și este deliberat neutră tehnologic. Inteligența artificială și învățarea automată nu sunt excluse; sunt avute în vedere.
 
 Așadar, același model generativ, utilizat în același grup, în aceeași linie de activitate, se află în interiorul perimetrului britanic de risc de model și în afara celui american tocmai revizuit. Adăugați obligațiile EU AI Act pentru o implementare europeană și avem trei răspunsuri, nu două.
 
@@ -171,7 +171,7 @@ Instituțiile au exact două reacții coerente.
 
 **Un singur cadru, la standardul cel mai strict.** Guvernați IA generativă ca și cum ar fi în domeniul de aplicare peste tot, fiindcă este în domeniul de aplicare undeva și va fi mai larg după finalizarea consultării. Costă mai mult acum și este defendabil în orice jurisdicție.
 
-**Perimetre cu adevărat separate.** Posibil juridic, mizerabil operațional. Înseamnă două inventare, două standarde de validare și două seturi de probe pentru un singur model — plus expunerea reputațională de a explica, după un incident, că versiunea controlului care l-ar fi prins era cea aplicată în cealaltă jurisdicție.
+**Perimetre cu adevărat separate.** Posibil juridic, mizerabil operațional. Înseamnă două inventare, două standarde de validare și două seturi de probe pentru un singur model: plus expunerea reputațională de a explica, după un incident, că versiunea controlului care l-ar fi prins era cea aplicată în cealaltă jurisdicție.
 
 Prima este răspunsul corect pentru aproape orice instituție suficient de mare încât întrebarea să se pună. A doua este ce se întâmplă implicit când nimeni nu decide.
 
@@ -181,7 +181,7 @@ Consultarea publică vine. Fereastra dintre acest moment și un cadru stabilit e
 
 Trei angajamente fac intervalul suportabil.
 
-**Inventariați acum, clasificați mai târziu.** Cel mai valoros artefact este un registru complet al locurilor unde rulează efectiv sisteme generative și agentice — inclusiv cele achiziționate ca funcționalități în interiorul produselor SaaS, unde se ascund cele mai multe. Dacă fiecare este formal un „model” conform vreunei definiții viitoare este o întrebare la care puteți răspunde după ce știți că există. Nu puteți clasifica ceea ce nu ați găsit.
+**Inventariați acum, clasificați mai târziu.** Cel mai valoros artefact este un registru complet al locurilor unde rulează efectiv sisteme generative și agentice: inclusiv cele achiziționate ca funcționalități în interiorul produselor SaaS, unde se ascund cele mai multe. Dacă fiecare este formal un „model” conform vreunei definiții viitoare este o întrebare la care puteți răspunde după ce știți că există. Nu puteți clasifica ceea ce nu ați găsit.
 
 **Scrieți abordarea de validare pe care ați apăra-o.** Testarea retrospectivă clasică nu se transferă curat către un sistem nedeterminist, exact motivul pentru care agențiile au amânat. Nu este un motiv pentru a nu avea nicio abordare. Testarea generării pe cazuri păstrate deoparte, urmărirea intervențiilor umane de suprascriere, analiza paralelă a rezultatelor față de procesul existent și pragurile de acceptare documentate sunt toate disponibile astăzi și toate lizibile pentru un supraveghetor.
 
@@ -192,7 +192,7 @@ Trei angajamente fac intervalul suportabil.
 1. **Recalibrați acum față de orientările revizuite.** Confirmați care dintre modelele existente se mută sub formularea explicită a proporționalității, în ambele direcții. Unele vor cere mai puțin; altele, mai mult.
 2. **Nu scoateți nimic din inventarul modelelor din cauza excluderii IA.** Eliminarea este o decizie care se va citi foarte prost retrospectiv, iar redescoperirea costă mai mult decât păstrarea.
 3. **Marcați fiecare sistem generativ și agentic din inventar drept în așteptarea clasificării.** Faceți intervalul vizibil în registru, nu absent din el.
-4. **Corelați fiecare sistem cu cadrele cărora chiar le răspunde** — terți, operațional, protecția consumatorilor, creditare echitabilă — și confirmați că fiecare are un titular desemnat în cadrul acestora.
+4. **Corelați fiecare sistem cu cadrele cărora chiar le răspunde** (terți, operațional, protecția consumatorilor, creditare echitabilă) și confirmați că fiecare are un titular desemnat în cadrul acestora.
 5. **Adoptați standardul transatlantic mai strict drept politică de grup.** Un inventar, un prag de validare, un dosar de probe.
 6. **Pregătiți un răspuns la consultare.** Este cea mai ieftină influență disponibilă asupra standardului după care veți fi verificați.
 
@@ -204,7 +204,7 @@ Agențiile au făcut ceva rezonabil în aprilie: au refuzat să scrie o regulă 
 Nu. Înseamnă că modelele de IA generativă și agentică se află în afara domeniului de aplicare al *acelor orientări anume*. Aceste sisteme rămân supuse gestionării riscului terților, riscului operațional, protecției consumatorilor, creditării echitabile și așteptărilor generale de siguranță și soliditate. Agențiile s-au angajat totodată la o consultare publică privind utilizarea IA de către bănci, inclusiv IA generativă și agentică.
 
 **Ce anume a fost înlocuit?**  
-Orientările revizuite, emise la 17 aprilie 2026 de Federal Reserve, OCC și FDIC, înlocuiesc orientările din 2011 privind gestionarea riscului de model și documentul lor complementar din 2021. Arhitectura de bază — dezvoltare solidă, contestare eficace, monitorizare continuă — se păstrează.
+Orientările revizuite, emise la 17 aprilie 2026 de Federal Reserve, OCC și FDIC, înlocuiesc orientările din 2011 privind gestionarea riscului de model și documentul lor complementar din 2021. Arhitectura de bază (dezvoltare solidă, contestare eficace, monitorizare continuă) se păstrează.
 
 **Pragul de 30 de miliarde de dolari înseamnă că băncile mai mici pot ignora acest lucru?**  
 Nu. Orientările precizează că sunt cele mai relevante pentru organizațiile peste acea dimensiune și adaugă că pot fi relevante și pentru organizațiile mai mici cu expunere semnificativă la riscul de model, din cauza numărului și complexității modelelor lor sau a activităților din afara serviciilor bancare comunitare tradiționale. Este o afirmație de proporționalitate, nu o linie de exceptare.
@@ -213,7 +213,7 @@ Nu. Orientările precizează că sunt cele mai relevante pentru organizațiile p
 Diverge de ea. SS1/23, în vigoare din 17 mai 2024, este neutră tehnologic și nu exclude IA sau învățarea automată. Un grup bancar care operează același model în ambele jurisdicții se confruntă acum cu răspunsuri diferite privind domeniul de aplicare, motiv pentru care guvernarea după standardul mai strict este calea practică.
 
 **Ar trebui să scoatem instrumentele de IA generativă din inventarul modelelor acum, când sunt în afara domeniului de aplicare?**  
-Nu — și aceasta este decizia cu cele mai mari șanse de a fi regretată. Exhaustivitatea inventarului este ieftin de menținut și scumpă de reconstruit. Marcați în schimb aceste sisteme drept în așteptarea clasificării, astfel încât registrul să reflecte ce este efectiv în producție atunci când sosește cadrul.
+Nu: și aceasta este decizia cu cele mai mari șanse de a fi regretată. Exhaustivitatea inventarului este ieftin de menținut și scumpă de reconstruit. Marcați în schimb aceste sisteme drept în așteptarea clasificării, astfel încât registrul să reflecte ce este efectiv în producție atunci când sosește cadrul.
 
 ## Referințe
 

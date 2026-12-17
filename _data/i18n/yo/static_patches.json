@@ -1,5 +1,5 @@
 {
-  "_comment": "Yorùbá (yo) static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Yorùbá (yo) static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">AI aṣẹ̀dá, LLM oníhànà púpọ̀, ohùn àti àwọn àwòṣe ọ̀rọ̀ sísọ — àti bí wọ́n ṣe ń tún àwọn iṣẹ́ ilé ìfowópamọ́, ìtọ́jú oníbàárà, àti iṣẹ́ ẹ̀rọ ọjà ṣe ní àwọn ilé-iṣẹ́ gíga.</p>"
+      "<p class=\"newsroom-excerpt\">AI aṣẹ̀dá, LLM oníhànà púpọ̀, ohùn àti àwọn àwòṣe ọ̀rọ̀ sísọ: àti bí wọ́n ṣe ń tún àwọn iṣẹ́ ilé ìfowópamọ́, ìtọ́jú oníbàárà, àti iṣẹ́ ẹ̀rọ ọjà ṣe ní àwọn ilé-iṣẹ́ gíga.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Bí ìsekóòdù homomorphic kíkún ṣe ń yí ààbò dátà padà nínú ilé ìfowópamọ́ àti iṣẹ́ ìnáwó, tí ó ń dáàbò bo àṣírí níwájú àwọn ewu ìgbà kuántọ́mù.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Ìtúpalẹ̀ ìwé MM1 ti Apple lórí àwọn àwòṣe èdè ńlá oníhànà púpọ̀ — ìkọ́lé, àwọn ọ̀nà ìkọ́ni ṣáájú, àti àwọn agbára tí ń yọjú.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Ìtúpalẹ̀ ìwé MM1 ti Apple lórí àwọn àwòṣe èdè ńlá oníhànà púpọ̀: ìkọ́lé, àwọn ọ̀nà ìkọ́ni ṣáájú, àti àwọn agbára tí ń yọjú.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Irú ìwádìí àti ìtẹ̀jáde wo ni ẹ̀ ń ṣe\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ọ̀nà méjì ni ó ń lọ pọ̀. <strong>Àwọn ìwé funfun ilé-iṣẹ́</strong>, tí a ṣe fún àwọn ẹgbẹ́ bíi Emerging Payments Association Asia (EPAA), ń ṣàyẹ̀wò àwọn ìyípadà ìpìlẹ̀ nínú ìdàgbàsókè ìsanwó — láìpẹ́ yìí, ipa ìṣirò kuántọ́mù tí ó ṣe pàtàkì fún kírípítógíráfì lórí àwọn ọ̀nà ìparí ìdúnàádúrà ńlá àti ti àkókò gidi. <strong>Àwọn ìròyìn ìwádìí tí a lò</strong> ń pàkíyèsí àwọn kókó ẹ̀rọ pàtó (bí àpẹẹrẹ: ìdámọ̀ ọ̀rọ̀ sísọ ní àkókò gidi pẹ̀lú Whisper + Metal Performance Shaders lórí Apple Silicon), a sì ń tẹ̀ wọ́n jáde gẹ́gẹ́ bí PDF tí a lè rà ní ọ̀kọ̀ọ̀kan.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ọ̀nà méjì ni ó ń lọ pọ̀. <strong>Àwọn ìwé funfun ilé-iṣẹ́</strong>, tí a ṣe fún àwọn ẹgbẹ́ bíi Emerging Payments Association Asia (EPAA), ń ṣàyẹ̀wò àwọn ìyípadà ìpìlẹ̀ nínú ìdàgbàsókè ìsanwó: láìpẹ́ yìí, ipa ìṣirò kuántọ́mù tí ó ṣe pàtàkì fún kírípítógíráfì lórí àwọn ọ̀nà ìparí ìdúnàádúrà ńlá àti ti àkókò gidi. <strong>Àwọn ìròyìn ìwádìí tí a lò</strong> ń pàkíyèsí àwọn kókó ẹ̀rọ pàtó (bí àpẹẹrẹ: ìdámọ̀ ọ̀rọ̀ sísọ ní àkókò gidi pẹ̀lú Whisper + Metal Performance Shaders lórí Apple Silicon), a sì ń tẹ̀ wọ́n jáde gẹ́gẹ́ bí PDF tí a lè rà ní ọ̀kọ̀ọ̀kan.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Ìṣirò kuántọ́mù ń halẹ̀ mọ́ àwọn ìpìlẹ̀ kírípítógíráfì ti iṣẹ́ ìnáwó. Ìsanwó — láti àkókò gidi dé ìparí ìdúnàádúrà kọjá orílẹ̀-èdè — dúró lórí àwọn ààbò tí ìṣirò kuántọ́mù yóò sọ di aláìwúlò níkẹyìn. Ìwé funfun EPAA yìí fi ìdí hàn tí ilé-iṣẹ́ náà fi gbọ́dọ̀ gbé ìgbésẹ̀ báyìí."
+      ">Ìṣirò kuántọ́mù ń halẹ̀ mọ́ àwọn ìpìlẹ̀ kírípítógíráfì ti iṣẹ́ ìnáwó. Ìsanwó, láti àkókò gidi dé ìparí ìdúnàádúrà kọjá orílẹ̀-èdè, dúró lórí àwọn ààbò tí ìṣirò kuántọ́mù yóò sọ di aláìwúlò níkẹyìn. Ìwé funfun EPAA yìí fi ìdí hàn tí ilé-iṣẹ́ náà fi gbọ́dọ̀ gbé ìgbésẹ̀ báyìí."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Ṣé mo lè paṣẹ ìwádìí tàbí pè yín sí ìpàdé\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Bẹ́ẹ̀ ni — ní ọ̀kọ̀ọ̀kan, lórí àyànfẹ́. Àwọn iṣẹ́ tí a paṣẹ dá lé ìsanwó ńlá, ìṣípòpadà ISO 20022, kírípítógíráfì lẹ́yìn-kuántọ́mù fún iṣẹ́ ìnáwó, àti AI tí a lò nínú ilé ìfowópamọ́. A ń wo ọ̀rọ̀ sísọ ní àpéjọ ilé-iṣẹ́, àpérò báńkì àárín gbùngbùn àti tábìlì àwọn olùṣèlànà ní ọ̀kọ̀ọ̀kan. Lo <a href=\"/yo/kan-si-wa/\">fọ́ọ̀mù ìbánisọ̀rọ̀</a>, kí o sì sọ kókó, àwùjọ olùgbọ́ àti àkókò.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Bẹ́ẹ̀ ni: ní ọ̀kọ̀ọ̀kan, lórí àyànfẹ́. Àwọn iṣẹ́ tí a paṣẹ dá lé ìsanwó ńlá, ìṣípòpadà ISO 20022, kírípítógíráfì lẹ́yìn-kuántọ́mù fún iṣẹ́ ìnáwó, àti AI tí a lò nínú ilé ìfowópamọ́. A ń wo ọ̀rọ̀ sísọ ní àpéjọ ilé-iṣẹ́, àpérò báńkì àárín gbùngbùn àti tábìlì àwọn olùṣèlànà ní ọ̀kọ̀ọ̀kan. Lo <a href=\"/yo/kan-si-wa/\">fọ́ọ̀mù ìbánisọ̀rọ̀</a>, kí o sì sọ kókó, àwùjọ olùgbọ́ àti àkókò.</p></section>"
     ],
     [
       "(<summary[^>]*>Báwo ni màá ṣe tẹ̀lé àwọn ìtẹ̀jáde tuntun\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>A ń kéde àwọn ìwé àti àkọsílẹ̀ ìwádìí tuntun ní àkọ́kọ́ nípasẹ̀ <a href=\"/yo/rss.xml\">ìṣàn RSS</a> ojú-òpó náà àti ìwé ìròyìn <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, tí ó bo kírípítógíráfì lẹ́yìn-kuántọ́mù, ìlànà báńkì àárín gbùngbùn, àti ètò ìṣípòpadà àwọn ètò ìsanwó pàtàkì. Kò sí spam — àwọn ohun tuntun nìkan.</p></section>"
+      "\\1<section class=\"qa-a\"><p>A ń kéde àwọn ìwé àti àkọsílẹ̀ ìwádìí tuntun ní àkọ́kọ́ nípasẹ̀ <a href=\"/yo/rss.xml\">ìṣàn RSS</a> ojú-òpó náà àti ìwé ìròyìn <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, tí ó bo kírípítógíráfì lẹ́yìn-kuántọ́mù, ìlànà báńkì àárín gbùngbùn, àti ètò ìṣípòpadà àwọn ètò ìsanwó pàtàkì. Kò sí spam: àwọn ohun tuntun nìkan.</p></section>"
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",
@@ -492,6 +492,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Àwọn àpilẹ̀kọ tí a tò</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Orísun ṣíṣí fún àwọn ilé-ìfowópamọ́, àwọn ilé-iṣẹ́ ìṣúná, àwọn ilé-iṣẹ́ ńlá àti àwọn òwò kékeré.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Orísun ṣíṣí fún</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>àwọn ilé-ìfowópamọ́.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>àwọn ilé-iṣẹ́ ìṣúná.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>àwọn ilé-iṣẹ́ ńlá.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>àwọn òwò kékeré.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Bá wa sọ̀rọ̀</a> <a class=\"pill ghost\" href=\"#catalog\">Wo gbogbo àwọn ọjà</a>"
     ]
   ]
 }

@@ -1,4 +1,5 @@
 ---
+topic_clusters: "open-finance-digital-identity"
 
 # Front Matter (YAML)
 
@@ -80,7 +81,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA is not PSD2 with more endpoints. Scheme membership, priced access and a far wider scope turn open finance into a market banks have to join — and the terms are being written now."
+twitter_description: "FiDA is not PSD2 with more endpoints. Scheme membership, priced access and a far wider scope turn open finance into a market banks have to join, and the terms are being written now."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -102,17 +103,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 Made Banks Build an API. FiDA Makes Them Join a Market.
 
-**Under PSD2 a bank could comply on its own.** Build the endpoint, publish the specification, meet the availability target, done. The European Commission's Financial Data Access proposal removes that option. Compliance runs through a Financial Data Sharing Scheme — a framework agreement negotiated between data holders, data users and customer representatives — and no institution can constitute one alone. The technical work is the smaller half. The larger half is a commercial negotiation about scope, standards, liability and price, and it is happening now, while most banks wait for a final text.
+**Under PSD2 a bank could comply on its own.** Build the endpoint, publish the specification, meet the availability target, done. The European Commission's Financial Data Access proposal removes that option. Compliance runs through a Financial Data Sharing Scheme (a framework agreement negotiated between data holders, data users and customer representatives) and no institution can constitute one alone. The technical work is the smaller half. The larger half is a commercial negotiation about scope, standards, liability and price, and it is happening now, while most banks wait for a final text.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA is not PSD2 with more endpoints. Three structural breaks change what compliance means: access is governed by a scheme you must join rather than an interface you build alone; data holders may seek reasonable compensation, so access becomes a priced product rather than a free duty; and the scope reaches mortgages, savings, investments, pensions and non-life insurance — the products banks actually earn on. The text is still in trilogue, but the schemes that will define the standards are being designed now, and that is where the leverage sits.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA is not PSD2 with more endpoints. Three structural breaks change what compliance means: access is governed by a scheme you must join rather than an interface you build alone; data holders may seek reasonable compensation, so access becomes a priced product rather than a free duty; and the scope reaches mortgages, savings, investments, pensions and non-life insurance: the products banks actually earn on. The text is still in trilogue, but the schemes that will define the standards are being designed now, and that is where the leverage sits.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>You cannot comply unilaterally.</strong> A Financial Data Sharing Scheme is a multi-party framework agreement covering standards, interface requirements, liability allocation and dispute resolution. Membership is the compliance route.</li>
   <li><strong>Data access acquires a price.</strong> Unlike PSD2's free payment-account access, the proposal allows data holders reasonable compensation tied to the cost of making data available. That is a pricing capability most banks do not have.</li>
-  <li><strong>The scope reaches the profitable products.</strong> Mortgages, loans, savings, investments, crypto-assets, pensions and non-life insurance — not just the current account.</li>
+  <li><strong>The scope reaches the profitable products.</strong> Mortgages, loans, savings, investments, crypto-assets, pensions and non-life insurance, not just the current account.</li>
   <li><strong>The text is not final, and that is the point.</strong> FiDA was nearly dropped in early 2025 and survived. It remains in trilogue, and the scheme rulebooks are being drafted in parallel by whoever turns up.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">The UK Payments Forward Plan in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 After Migration: Turning Payment Data into Banking Products</a>.</p>
@@ -130,13 +131,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Any strategy built on FiDA has to start with an honest statement of where the file actually is.
 
-The Commission proposed it in **June 2023**, alongside the payments package that carries PSD3 and the Payment Services Regulation. In early 2025 a leaked draft of the Commission's work programme suggested FiDA might be withdrawn — reported at the time as a response to concerns about the burden on EU financial institutions. The final work programme kept it among pending proposals, and negotiation continued. It has been through trilogue and the institutions are working toward political agreement, with obligations expected to phase in after adoption as schemes are established.
+The Commission proposed it in **June 2023**, alongside the payments package that carries PSD3 and the Payment Services Regulation. In early 2025 a leaked draft of the Commission's work programme suggested FiDA might be withdrawn: reported at the time as a response to concerns about the burden on EU financial institutions. The final work programme kept it among pending proposals, and negotiation continued. It has been through trilogue and the institutions are working toward political agreement, with obligations expected to phase in after adoption as schemes are established.
 
 Two things follow from that history, and they pull in opposite directions.
 
 The proposal is **politically survivable but not politically safe**, so a programme that assumes the current text will emerge unchanged is exposed. Scope, timing and the compensation mechanism are precisely the provisions that move in trilogue.
 
-At the same time, the parts most likely to survive are the **structural** ones — scheme-based governance, permission dashboards, compensation in principle — because they are the architecture of the proposal rather than its parameters. Those are also the parts with the longest build lead time.
+At the same time, the parts most likely to survive are the **structural** ones (scheme-based governance, permission dashboards, compensation in principle) because they are the architecture of the proposal rather than its parameters. Those are also the parts with the longest build lead time.
 
 The correct posture is therefore neither "wait for the final text" nor "build to the current draft". It is to build the capabilities that every plausible version requires, and to be present where the parameters are decided.
 
@@ -171,7 +172,7 @@ This is the single most under-resourced part of the average FiDA programme. Inst
 
 PSD2 obliged banks to give payment-account access away. The FiDA proposal takes a different position: data holders may seek **reasonable compensation** from data users, tied to the cost of making the data available, on a methodology that is objective, transparent and non-discriminatory.
 
-That single change converts an obligation into something closer to a regulated product line — and it demands a capability most banks have never needed.
+That single change converts an obligation into something closer to a regulated product line, and it demands a capability most banks have never needed.
 
 ### Table 2: What a defensible compensation position has to answer
 
@@ -196,16 +197,16 @@ Three capabilities carry the lead time, and none of them depends on the final te
 
 **Product data normalisation.** A scheme will define common formats. Whatever they turn out to be, the work of mapping legacy product data to *any* external standard is the same work, and it is the largest item in the plan.
 
-**Permission state as infrastructure.** A dashboard is a view. Underneath it must sit a durable, auditable record of which permission was granted, by whom, over what data, for how long, and when it was withdrawn — queryable in real time by every system that serves a request. Institutions that build the dashboard before the permission ledger build the thing they will have to rebuild.
+**Permission state as infrastructure.** A dashboard is a view. Underneath it must sit a durable, auditable record of which permission was granted, by whom, over what data, for how long, and when it was withdrawn: queryable in real time by every system that serves a request. Institutions that build the dashboard before the permission ledger build the thing they will have to rebuild.
 
 ## The Operating Playbook
 
-1. **Put someone in the scheme conversation.** Not an architect — a commercial negotiator with a mandate on liability and pricing. This is the highest-leverage action available and the one most often deferred.
+1. **Put someone in the scheme conversation.** Not an architect: a commercial negotiator with a mandate on liability and pricing. This is the highest-leverage action available and the one most often deferred.
 2. **Cost data provision now.** Build the attribution model while it is an internal question. A compensation methodology invented under negotiating pressure will not survive scrutiny.
 3. **Start entity resolution before scope is settled.** Every version of FiDA requires knowing your customer is one customer. Nothing about that changes in trilogue.
 4. **Build the permission ledger, not the dashboard.** The visible artefact is a week of front-end work. The record underneath it is the part with a two-year tail.
 5. **Inventory the silos honestly.** Identify which in-scope products cannot currently produce structured, current data at all. That list is the real programme plan.
-6. **Track scope, not headlines.** The parameters most likely to move in trilogue — which products, which data, what timing — are exactly the ones your plan should be able to absorb without redesign.
+6. **Track scope, not headlines.** The parameters most likely to move in trilogue (which products, which data, what timing) are exactly the ones your plan should be able to absorb without redesign.
 
 PSD2 taught banks to treat open data as a compliance cost to be minimised. That instinct is the wrong starting point here. When access is priced, scoped by negotiation, and covers the products a bank actually earns on, the institutions that treat it as a market will set terms for the ones that treat it as a burden.
 
@@ -224,7 +225,7 @@ A framework agreement among data holders, data users and customer or consumer re
 The parts every version needs: customer entity resolution across product silos, normalisation of legacy product data toward an external standard, and a durable permission ledger beneath the dashboard. None of those depend on how scope or timing settle, and all three have long lead times.
 
 **Should we resist FiDA or lean into it?**  
-Resisting a proposal that has already survived a withdrawal attempt is a poor use of the remaining window. The more productive question is whether your institution is a net data holder or a net data user in the segments you care about — because that determines whether you want the compensation methodology high or low, and that argument is settled in the scheme, not in Brussels.
+Resisting a proposal that has already survived a withdrawal attempt is a poor use of the remaining window. The more productive question is whether your institution is a net data holder or a net data user in the segments you care about, because that determines whether you want the compensation methodology high or low, and that argument is settled in the scheme, not in Brussels.
 
 ## References
 

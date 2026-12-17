@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Bảng đăng ký trực quan cho dịch chuyển thanh toán bán buôn 2026 — di trú bản tin nhường chỗ cho quyết toán lập trình được qua ISO 20022, tiền gửi được mã hóa, đường ray thời gian thực và tính nguyên tử xuyên biên giới."
+banner_alt: "Bảng đăng ký trực quan cho dịch chuyển thanh toán bán buôn 2026: di trú bản tin nhường chỗ cho quyết toán lập trình được qua ISO 20022, tiền gửi được mã hóa, đường ray thời gian thực và tính nguyên tử xuyên biên giới."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Bản quyền 2025 - 2026 - Sebastien Rousseau. Bảo lưu mọi quyền."
 date: "June 6, 2026"
 description: "Chỉ số 2026 đo mức sẵn sàng thanh toán bán buôn: chất lượng dữ liệu ISO 20022, tiền gửi được mã hóa, đường ray thời gian thực, quyết toán xuyên biên giới và hiệu quả thanh khoản."
-excerpt: "Khung chỉ số đo mức sẵn sàng thanh toán bán buôn 2026: tuân thủ địa chỉ có cấu trúc ISO 20022 trước cột mốc SWIFT tháng 11/2026, quyết toán bằng tiền gửi được mã hóa, tính nguyên tử xuyên biên giới của BIS Project Agorá, điều phối đường ray thời gian thực và hiệu quả thanh khoản. Bốn tỷ lệ phần trăm — độ đầy đủ dữ liệu có cấu trúc, mức tối ưu định tuyến đường ray, độ trễ tính cuối cùng và phạm vi hành lang Agorá — biến thế đứng vận hành thanh toán thành bằng chứng sẵn sàng cho giám sát."
+excerpt: "Khung chỉ số đo mức sẵn sàng thanh toán bán buôn 2026: tuân thủ địa chỉ có cấu trúc ISO 20022 trước cột mốc SWIFT tháng 11/2026, quyết toán bằng tiền gửi được mã hóa, tính nguyên tử xuyên biên giới của BIS Project Agorá, điều phối đường ray thời gian thực và hiệu quả thanh khoản. Bốn tỷ lệ phần trăm (độ đầy đủ dữ liệu có cấu trúc, mức tối ưu định tuyến đường ray, độ trễ tính cuối cùng và phạm vi hành lang Agorá) biến thế đứng vận hành thanh toán thành bằng chứng sẵn sàng cho giám sát."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>Tóm lược.</strong> Thanh toán bán buôn năm 2026 nằm ở giao điểm của hai dịch chuyển cấu trúc: ISO 20022 buộc dữ liệu thanh toán có cấu trúc đi vào mô hình vận hành, còn tiền gửi được mã hóa cộng với BIS Project Agorá đẩy quyết toán xuyên biên giới về phía đường ray nguyên tử, lập trình được, luôn-bật. Câu hỏi 2026 cho một ngân hàng không còn là "đã di trú bản tin chưa" mà là "vận hành thanh toán của chúng ta có đo được, có định tuyến được và có giám sát được không" — và chỉ số bóc tách điều đó thành bốn tỷ lệ phần trăm rõ ràng: độ đầy đủ dữ liệu có cấu trúc, mức tối ưu định tuyến đường ray, độ trễ tính cuối cùng quyết toán, và phạm vi hành lang Agorá.</p>
+<p class="post-lead-tldr"><strong>Tóm lược.</strong> Thanh toán bán buôn năm 2026 nằm ở giao điểm của hai dịch chuyển cấu trúc: ISO 20022 buộc dữ liệu thanh toán có cấu trúc đi vào mô hình vận hành, còn tiền gửi được mã hóa cộng với BIS Project Agorá đẩy quyết toán xuyên biên giới về phía đường ray nguyên tử, lập trình được, luôn-bật. Câu hỏi 2026 cho một ngân hàng không còn là "đã di trú bản tin chưa" mà là "vận hành thanh toán của chúng ta có đo được, có định tuyến được và có giám sát được không": và chỉ số bóc tách điều đó thành bốn tỷ lệ phần trăm rõ ràng: độ đầy đủ dữ liệu có cấu trúc, mức tối ưu định tuyến đường ray, độ trễ tính cuối cùng quyết toán, và phạm vi hành lang Agorá.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Tháng 11/2026 là hạn chót cứng, không phải hướng dẫn.</strong> SWIFT loại bỏ hỗ trợ địa chỉ phi cấu trúc trong SR 2026; thanh toán thiếu thành phố và quốc gia ở các trường được chỉ định sẽ ngừng được thanh toán bù trừ. Chi phí sửa lỗi, tỷ lệ từ chối và năng lực vận hành đều chuyển từ "chỉ số" sang "thế đứng hiển hiện với cơ quan quản lý".</li>
   <li><strong>Tiền gửi được mã hóa vượt stablecoin cho bán buôn được quản lý.</strong> Chúng bảo toàn quan hệ ngân hàng-người gửi tiền và tài sản quyết toán của ngân hàng trung ương đồng thời bộc lộ tính lập trình được. Stablecoin giữ vai trò ở rìa; tiền gửi được mã hóa neo phần lõi.</li>
   <li><strong>BIS Project Agorá là tham chiếu hành lang.</strong> Nếu sản phẩm xuyên biên giới của một ngân hàng không chạy được trong hành lang Agorá vào năm 2027, ngân hàng đó đang cạnh tranh trên đường ray mà phần còn lại của thị trường đã rời bỏ.</li>
-  <li><strong>Điều phối đường ray thời gian thực là mô hình vận hành.</strong> Quyết định đa-đường-ray năm 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) không phải là "chọn đường ray nào" — mà là sổ đăng ký chính sách, hồ sơ thanh khoản và động cơ định tuyến chọn đường ray cho từng khoản thanh toán.</li>
-  <li><strong>Đo lường hoặc bị đo lường.</strong> Bốn tỷ lệ phần trăm — độ đầy đủ dữ liệu có cấu trúc, mức tối ưu định tuyến đường ray, độ trễ tính cuối cùng quyết toán, phạm vi hành lang Agorá — biến thế đứng thanh toán thành bằng chứng sẵn sàng cho giám sát trước cửa sổ kiểm toán 2026/27.</li>
+  <li><strong>Điều phối đường ray thời gian thực là mô hình vận hành.</strong> Quyết định đa-đường-ray năm 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) không phải là "chọn đường ray nào": mà là sổ đăng ký chính sách, hồ sơ thanh khoản và động cơ định tuyến chọn đường ray cho từng khoản thanh toán.</li>
+  <li><strong>Đo lường hoặc bị đo lường.</strong> Bốn tỷ lệ phần trăm (độ đầy đủ dữ liệu có cấu trúc, mức tối ưu định tuyến đường ray, độ trễ tính cuối cùng quyết toán, phạm vi hành lang Agorá) biến thế đứng thanh toán thành bằng chứng sẵn sàng cho giám sát trước cửa sổ kiểm toán 2026/27.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ Tập tín hiệu năm 2026 không phải là chương trình nghiên cứu. Đ�
 
 | Tín hiệu | Tham chiếu G20 / SWIFT / BIS | Triển khai trên Nền tảng Kỹ thuật |
 |---|---|---|
-| **65% bản tin thanh toán vẫn chứa địa chỉ phi cấu trúc** | [SWIFT SR 2026 — cột mốc địa chỉ có cấu trúc, tháng 11/2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Cột mốc địa chỉ có cấu trúc ISO 20022 tháng 11/2026") | Xác thực schema trong middleware thanh toán trước khi bản tin chạm bộ chuyển đổi SWIFTNet; phân tích cú pháp địa chỉ tự động ở cổng vào kênh doanh nghiệp + ngân hàng đại lý. |
+| **65% bản tin thanh toán vẫn chứa địa chỉ phi cấu trúc** | [SWIFT SR 2026: cột mốc địa chỉ có cấu trúc, tháng 11/2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Cột mốc địa chỉ có cấu trúc ISO 20022 tháng 11/2026") | Xác thực schema trong middleware thanh toán trước khi bản tin chạm bộ chuyển đổi SWIFTNet; phân tích cú pháp địa chỉ tự động ở cổng vào kênh doanh nghiệp + ngân hàng đại lý. |
 | **Mục tiêu G20 của FSB: 75% thanh toán xuyên biên giới hoàn tất trong vòng 1 giờ vào năm 2027** | [Lộ trình thanh toán xuyên biên giới của FSB, pha triển khai 2026 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "Pha triển khai thanh toán xuyên biên giới của FSB") | Cổng chuyển đổi FX thời gian thực với cửa sổ thanh khoản đã thỏa thuận trước; hook xác nhận T+0 vào cổng khách hàng; động cơ định tuyến đường ray loại trừ mọi hành lang không đáp ứng phong bì 1 giờ. |
 | **Mục tiêu G20 của FSB: chi phí giao dịch xuyên biên giới trung bình dưới 1%, bán lẻ dưới 3%** | [Mục tiêu định lượng G20 của FSB ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "Pha triển khai thanh toán xuyên biên giới của FSB") | Đo từ xa quy chiếu chi phí trên mọi hành lang (chênh lệch FX, phí đại lý, chi phí nâng); sổ đăng ký chính sách biên lợi nhuận làm nổi giá không tuân thủ trước khi báo giá. |
 | **BIS Project Agorá bước vào pha nguyên mẫu trên bảy ngân hàng trung ương + 41 ngân hàng thương mại** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Đặc tả tích hợp sổ cái thống nhất: nút sổ cái tiền gửi được mã hóa + mặt phẳng quyết toán CBDC bán buôn + hook KYC/AML; bể thanh khoản on-chain được điều chỉnh quy mô theo thị phần hành lang của ngân hàng. |
-| **Khung "tiền số" của Deutsche Bank kết tinh trong kiến trúc khách hàng** | [Deutsche Bank — Tiền số: stablecoin, tiền gửi được mã hóa và CBDC ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Tiền số: stablecoin, tiền gửi được mã hóa và CBDC") | API quyết toán không phụ thuộc ví, trừu tượng hóa lựa chọn stablecoin / tiền gửi được mã hóa / CBDC cho mỗi khoản thanh toán; điều kiện lập trình được đánh giá theo sổ đăng ký chính sách của ngân hàng, không phải của khách hàng. |
+| **Khung "tiền số" của Deutsche Bank kết tinh trong kiến trúc khách hàng** | [Deutsche Bank: Tiền số: stablecoin, tiền gửi được mã hóa và CBDC ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Tiền số: stablecoin, tiền gửi được mã hóa và CBDC") | API quyết toán không phụ thuộc ví, trừu tượng hóa lựa chọn stablecoin / tiền gửi được mã hóa / CBDC cho mỗi khoản thanh toán; điều kiện lập trình được đánh giá theo sổ đăng ký chính sách của ngân hàng, không phải của khách hàng. |
 
 ## Điểm Uốn của Dữ liệu Thanh toán
 
 ISO 20022 đã chuyển từ một dự án định dạng bản tin sang mô hình vận hành chất lượng dữ liệu. Nếu dữ liệu người thụ hưởng, người ghi nợ, người ghi có, tác nhân, thành phố, quốc gia, mục đích và bên đối tác yếu, ngân hàng sẽ gặp từ chối, sửa lỗi, ma sát trừng phạt, khách hàng bực bội và phân tích kém.
 
-**SR 2026 biến điều này thành một hợp đồng cứng, không phải khuyến nghị.** SWIFT Standards Release 2026 (tháng 11/2026) thực thi quy tắc địa chỉ có cấu trúc ở lớp mạng — các bản tin có phần tử `<PstlAdr>` không mang `<TwnNm>` và `<Ctry>` sẽ bị bộ xác thực SWIFTNet từ chối ngay khi nhận, chứ không phải gắn cờ để sửa. Hàng đợi sửa lỗi thôi không còn là một dòng chi phí hậu phòng mà trở thành một sự kiện thất bại quyết toán với độ trễ hiển hiện với khách hàng. Các đội vận hành đang coi SR 2026 là "hướng dẫn chặt hơn" đang làm việc theo sai sách vận hành.
+**SR 2026 biến điều này thành một hợp đồng cứng, không phải khuyến nghị.** SWIFT Standards Release 2026 (tháng 11/2026) thực thi quy tắc địa chỉ có cấu trúc ở lớp mạng: các bản tin có phần tử `<PstlAdr>` không mang `<TwnNm>` và `<Ctry>` sẽ bị bộ xác thực SWIFTNet từ chối ngay khi nhận, chứ không phải gắn cờ để sửa. Hàng đợi sửa lỗi thôi không còn là một dòng chi phí hậu phòng mà trở thành một sự kiện thất bại quyết toán với độ trễ hiển hiện với khách hàng. Các đội vận hành đang coi SR 2026 là "hướng dẫn chặt hơn" đang làm việc theo sai sách vận hành.
 
 ### Tuân thủ Dữ liệu Thanh toán Có Cấu trúc theo ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: Quyết toán PvP hoàn tất
 ```
 
-Quyết toán mang tính nguyên tử theo thiết kế: cả hai nhánh cùng cam kết hoặc cùng quay lại. Tính cuối cùng quyết toán ở nhánh CBDC bán buôn khiến chuyển giao tiền gửi được mã hóa của ngân hàng thương mại có hiệu lực mà không có rủi ro đại lý. Sổ cái thống nhất là mặt phẳng phối hợp, không phải một hệ thống thanh toán riêng — ngân hàng trung ương vẫn phát hành tài sản quyết toán và ngân hàng thương mại vẫn ghi sổ trách nhiệm tiền gửi.
+Quyết toán mang tính nguyên tử theo thiết kế: cả hai nhánh cùng cam kết hoặc cùng quay lại. Tính cuối cùng quyết toán ở nhánh CBDC bán buôn khiến chuyển giao tiền gửi được mã hóa của ngân hàng thương mại có hiệu lực mà không có rủi ro đại lý. Sổ cái thống nhất là mặt phẳng phối hợp, không phải một hệ thống thanh toán riêng: ngân hàng trung ương vẫn phát hành tài sản quyết toán và ngân hàng thương mại vẫn ghi sổ trách nhiệm tiền gửi.
 
 ## Sản phẩm Thanh toán Bán buôn Mới
 

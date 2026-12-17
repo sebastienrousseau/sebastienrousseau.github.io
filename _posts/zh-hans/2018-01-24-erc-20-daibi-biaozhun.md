@@ -1,6 +1,6 @@
 ---
 title: "ERC-20 代币标准"
-subtitle: "以太坊上最常见的代币类型——通常被称为智能合约数字契约"
+subtitle: "以太坊上最常见的代币类型：通常被称为智能合约数字契约"
 description: "ERC-20 标准为以太坊代币定义了一套通用规则与功能，是 DeFi 兴起和以太坊广泛采用的关键推动力。"
 date: "January 24, 2018"
 language: "zh-Hans"

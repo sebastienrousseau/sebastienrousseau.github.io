@@ -1,5 +1,5 @@
 {
-  "_comment": "Simplified Chinese (zh-hans) static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Simplified Chinese (zh-hans) static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">生成式人工智能、多模态大语言模型、语音与语音模型——以及它们如何重塑一流机构的银行运营、客户服务和产品工程。</p>"
+      "<p class=\"newsroom-excerpt\">生成式人工智能、多模态大语言模型、语音与语音模型：以及它们如何重塑一流机构的银行运营、客户服务和产品工程。</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">全同态加密如何变革银行业与金融服务的数据安全，在量子时代威胁下保护隐私。<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">解析苹果的 MM1 多模态大语言模型论文——架构、预训练策略与新兴能力。<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">解析苹果的 MM1 多模态大语言模型论文：架构、预训练策略与新兴能力。<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>您发布哪类研究与论文？</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>共有两条主线。其一为面向 Emerging Payments Association Asia（EPAA）等组织撰写的<strong>行业白皮书</strong>，剖析支付基础设施的结构性转变——最近的研究包括具备密码学意义的量子计算对批发与实时结算通道的影响。其二为<strong>应用研究报告</strong>，聚焦具体的技术议题（例如在 Apple Silicon 上使用 Whisper + Metal Performance Shaders 实现实时语音识别），以单独购买的 PDF 形式发布。</p></section>"
+      "\\1<section class=\"qa-a\"><p>共有两条主线。其一为面向 Emerging Payments Association Asia（EPAA）等组织撰写的<strong>行业白皮书</strong>，剖析支付基础设施的结构性转变：最近的研究包括具备密码学意义的量子计算对批发与实时结算通道的影响。其二为<strong>应用研究报告</strong>，聚焦具体的技术议题（例如在 Apple Silicon 上使用 Whisper + Metal Performance Shaders 实现实时语音识别），以单独购买的 PDF 形式发布。</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>我可以委托撰写论文或邀请演讲吗？</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>可以——按个案处理并需要预先筛选。委托范围涵盖批发支付、ISO 20022 迁移、面向金融服务的后量子密码学，以及应用于银行业的人工智能。行业大会、央行论坛与监管圆桌的演讲邀请也按个案评估。请通过<a href=\"/zh-hans/lianxi/\">联系表单</a>说明主题、受众与时间安排。</p></section>"
+      "\\1<section class=\"qa-a\"><p>可以：按个案处理并需要预先筛选。委托范围涵盖批发支付、ISO 20022 迁移、面向金融服务的后量子密码学，以及应用于银行业的人工智能。行业大会、央行论坛与监管圆桌的演讲邀请也按个案评估。请通过<a href=\"/zh-hans/lianxi/\">联系表单</a>说明主题、受众与时间安排。</p></section>"
     ],
     [
       "(<summary[^>]*>如何关注新出版物？</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>新文章与研究笔记会通过本站<a href=\"/zh-hans/rss.xml\">RSS 订阅源</a>及 <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> 通讯优先发布，内容涵盖后量子密码学、央行政策与主要支付方案的迁移路线图。无垃圾邮件——仅有更新。</p></section>"
+      "\\1<section class=\"qa-a\"><p>新文章与研究笔记会通过本站<a href=\"/zh-hans/rss.xml\">RSS 订阅源</a>及 <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> 通讯优先发布，内容涵盖后量子密码学、央行政策与主要支付方案的迁移路线图。无垃圾邮件：仅有更新。</p></section>"
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",
@@ -492,6 +492,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">已收录文章</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"面向银行、金融机构、大型企业和小微企业的开源。\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">开源，服务于</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>银行。</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>金融机构。</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>大型企业。</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>小微企业。</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">联系我们</a> <a class=\"pill ghost\" href=\"#catalog\">浏览所有产品</a>"
     ]
   ]
 }

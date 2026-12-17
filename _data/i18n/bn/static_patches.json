@@ -1,5 +1,5 @@
 {
-  "_comment": "বাংলা (bn) static-page chrome patches — DRAFT pending native review.",
+  "_comment": "বাংলা (bn) static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">জেনারেটিভ এআই, মাল্টিমোডাল LLM, কণ্ঠ ও বাক্‌-মডেল — এবং শীর্ষস্থানীয় প্রতিষ্ঠানে ব্যাংকিং পরিচালনা, গ্রাহকসেবা ও পণ্য প্রকৌশলকে সেগুলো কীভাবে নতুন করে গড়ছে।</p>"
+      "<p class=\"newsroom-excerpt\">জেনারেটিভ এআই, মাল্টিমোডাল LLM, কণ্ঠ ও বাক্‌-মডেল: এবং শীর্ষস্থানীয় প্রতিষ্ঠানে ব্যাংকিং পরিচালনা, গ্রাহকসেবা ও পণ্য প্রকৌশলকে সেগুলো কীভাবে নতুন করে গড়ছে।</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">সম্পূর্ণ হোমোমরফিক এনক্রিপশন কীভাবে ব্যাংকিং ও আর্থিক পরিষেবায় তথ্যনিরাপত্তায় বিপ্লব আনছে এবং কোয়ান্টাম যুগের হুমকির মুখে গোপনীয়তা রক্ষা করছে।<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">মাল্টিমোডাল বৃহৎ ভাষা মডেল নিয়ে Apple-এর MM1 গবেষণাপত্রের একটি বিশ্লেষণ — স্থাপত্য, প্রাক-প্রশিক্ষণ কৌশল ও উদীয়মান সক্ষমতা।<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">মাল্টিমোডাল বৃহৎ ভাষা মডেল নিয়ে Apple-এর MM1 গবেষণাপত্রের একটি বিশ্লেষণ: স্থাপত্য, প্রাক-প্রশিক্ষণ কৌশল ও উদীয়মান সক্ষমতা।<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>আপনি কী ধরনের গবেষণা ও প্রকাশনা প্রকাশ করেন\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>দুটি ধারা পাশাপাশি চলে। <strong>শিল্প-হোয়াইট পেপার</strong>, যেগুলো Emerging Payments Association Asia (EPAA)-র মতো সংগঠনের জন্য তৈরি, পেমেন্ট অবকাঠামোর কাঠামোগত রূপান্তর পরীক্ষা করে — সাম্প্রতিক কালে পাইকারি ও রিয়েল-টাইম নিষ্পত্তি রেলে ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটিংয়ের প্রভাব। <strong>প্রযুক্ত গবেষণা প্রতিবেদন</strong> নির্দিষ্ট কারিগরি বিষয়ে লক্ষ্য রাখে (যেমন: Apple Silicon-এ Whisper + Metal Performance Shaders দিয়ে রিয়েল-টাইম বাক্‌-শনাক্তকরণ) এবং আলাদাভাবে কেনা যায় এমন PDF হিসেবে প্রকাশিত হয়।</p></section>"
+      "\\1<section class=\"qa-a\"><p>দুটি ধারা পাশাপাশি চলে। <strong>শিল্প-হোয়াইট পেপার</strong>, যেগুলো Emerging Payments Association Asia (EPAA)-র মতো সংগঠনের জন্য তৈরি, পেমেন্ট অবকাঠামোর কাঠামোগত রূপান্তর পরীক্ষা করে: সাম্প্রতিক কালে পাইকারি ও রিয়েল-টাইম নিষ্পত্তি রেলে ক্রিপ্টোগ্রাফিকভাবে প্রাসঙ্গিক কোয়ান্টাম কম্পিউটিংয়ের প্রভাব। <strong>প্রযুক্ত গবেষণা প্রতিবেদন</strong> নির্দিষ্ট কারিগরি বিষয়ে লক্ষ্য রাখে (যেমন: Apple Silicon-এ Whisper + Metal Performance Shaders দিয়ে রিয়েল-টাইম বাক্‌-শনাক্তকরণ) এবং আলাদাভাবে কেনা যায় এমন PDF হিসেবে প্রকাশিত হয়।</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">কোয়ান্টাম কম্পিউটিং আর্থিক পরিষেবার ক্রিপ্টোগ্রাফিক ভিত্তিকে হুমকিতে ফেলছে। পেমেন্ট — রিয়েল টাইম থেকে সীমান্ত-পার নিষ্পত্তি পর্যন্ত — এমন সুরক্ষার ওপর দাঁড়িয়ে যা কোয়ান্টাম কম্পিউটিং একদিন অকার্যকর করে দেবে। এই EPAA হোয়াইট পেপার দেখায় কেন শিল্পকে এখনই পদক্ষেপ নিতে হবে।"
+      ">কোয়ান্টাম কম্পিউটিং আর্থিক পরিষেবার ক্রিপ্টোগ্রাফিক ভিত্তিকে হুমকিতে ফেলছে। পেমেন্ট, রিয়েল টাইম থেকে সীমান্ত-পার নিষ্পত্তি পর্যন্ত, এমন সুরক্ষার ওপর দাঁড়িয়ে যা কোয়ান্টাম কম্পিউটিং একদিন অকার্যকর করে দেবে। এই EPAA হোয়াইট পেপার দেখায় কেন শিল্পকে এখনই পদক্ষেপ নিতে হবে।"
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>আমি কি কোনো গবেষণার ফরমায়েশ দিতে বা কোনো আয়োজনে আমন্ত্রণ জানাতে পারি\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>হ্যাঁ — বেছে নেওয়া সাপেক্ষে, প্রতিটি ক্ষেত্র আলাদাভাবে বিবেচনা করে। ফরমায়েশি কাজ পাইকারি পেমেন্ট, ISO 20022 মাইগ্রেশন, আর্থিক পরিষেবার উত্তর-কোয়ান্টাম ক্রিপ্টোগ্রাফি ও ব্যাংকিংয়ে প্রযুক্ত এআই নিয়ে হয়। শিল্প সম্মেলন, কেন্দ্রীয় ব্যাংকের ফোরাম ও নিয়ন্ত্রকদের গোলটেবিলে বক্তৃতা আলাদাভাবে বিবেচনা করা হয়। বিষয়, শ্রোতা ও সময়সূচি উল্লেখ করে <a href=\"/bn/jogajog/\">যোগাযোগ ফর্ম</a> ব্যবহার করুন।</p></section>"
+      "\\1<section class=\"qa-a\"><p>হ্যাঁ: বেছে নেওয়া সাপেক্ষে, প্রতিটি ক্ষেত্র আলাদাভাবে বিবেচনা করে। ফরমায়েশি কাজ পাইকারি পেমেন্ট, ISO 20022 মাইগ্রেশন, আর্থিক পরিষেবার উত্তর-কোয়ান্টাম ক্রিপ্টোগ্রাফি ও ব্যাংকিংয়ে প্রযুক্ত এআই নিয়ে হয়। শিল্প সম্মেলন, কেন্দ্রীয় ব্যাংকের ফোরাম ও নিয়ন্ত্রকদের গোলটেবিলে বক্তৃতা আলাদাভাবে বিবেচনা করা হয়। বিষয়, শ্রোতা ও সময়সূচি উল্লেখ করে <a href=\"/bn/jogajog/\">যোগাযোগ ফর্ম</a> ব্যবহার করুন।</p></section>"
     ],
     [
       "(<summary[^>]*>নতুন প্রকাশনা কীভাবে অনুসরণ করব\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>নতুন লেখা ও গবেষণা নোট প্রথমে সাইটের <a href=\"/bn/rss.xml\">RSS ফিড</a> এবং <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> নিউজলেটারে জানানো হয়, যা উত্তর-কোয়ান্টাম ক্রিপ্টোগ্রাফি, কেন্দ্রীয় ব্যাংক নীতি ও প্রধান পেমেন্ট স্কিমগুলোর মাইগ্রেশন পরিকল্পনা নিয়ে কাজ করে। কোনো স্প্যাম নয় — কেবল নতুন যা কিছু।</p></section>"
+      "\\1<section class=\"qa-a\"><p>নতুন লেখা ও গবেষণা নোট প্রথমে সাইটের <a href=\"/bn/rss.xml\">RSS ফিড</a> এবং <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> নিউজলেটারে জানানো হয়, যা উত্তর-কোয়ান্টাম ক্রিপ্টোগ্রাফি, কেন্দ্রীয় ব্যাংক নীতি ও প্রধান পেমেন্ট স্কিমগুলোর মাইগ্রেশন পরিকল্পনা নিয়ে কাজ করে। কোনো স্প্যাম নয়: কেবল নতুন যা কিছু।</p></section>"
     ],
     [
       "(<summary[^>]*>আমি কীভাবে অবদান রাখতে বা সমস্যা জানাতে পারি\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -500,6 +500,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">সূচিভুক্ত লেখা</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"ব্যাংক, আর্থিক প্রতিষ্ঠান, বড় ব্যবসা ও ছোট ব্যবসার জন্য ওপেন সোর্স।\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">ওপেন সোর্স</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>ব্যাংকের জন্য।</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>আর্থিক প্রতিষ্ঠানের জন্য।</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>বড় ব্যবসার জন্য।</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>ছোট ব্যবসার জন্য।</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">আমাদের সঙ্গে কথা বলুন</a> <a class=\"pill ghost\" href=\"#catalog\">সব পণ্য ব্রাউজ করুন</a>"
     ]
   ]
 }

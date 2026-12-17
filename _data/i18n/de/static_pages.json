@@ -1,103 +1,103 @@
 {
   "suite": {
-    "title": "Enterprise-KI-Software-Suite für Banken und Zahlungsverkehr — Sebastien Rousseau",
+    "title": "Enterprise-KI-Software-Suite für Banken und Zahlungsverkehr · Sebastien Rousseau",
     "subtitle": "Die Enterprise-KI-Software-Suite für Banken und Zahlungsverkehr von Sebastien Rousseau.",
     "description": "Die Enterprise-KI-Software-Suite für Banken und Zahlungsverkehr von Sebastien Rousseau. Entdecken Sie die ISO 20022 MCP Suite: validierte Werkzeuge für KI-Agenten auf Ihrer eigenen Infrastruktur.",
     "keywords": "KI-Banking-Software, Zahlungssoftware-Suite, ISO 20022 MCP, MCP-Server, KI-Agenten Banking"
   },
   "research": {
-    "title": "ISO-20022-Forschung, Whitepaper und technische Analysen — Sebastien Rousseau",
+    "title": "ISO-20022-Forschung, Whitepaper und technische Analysen · Sebastien Rousseau",
     "subtitle": "ISO-20022-Forschung, Whitepaper und technische Analysen zu KI im Banking, Zahlungsinfrastruktur und Post-Quanten-Kryptografie, von Sebastien Rousseau.",
     "description": "ISO-20022-Forschung, Whitepaper und technische Analysen zu KI im Banking, Zahlungsinfrastruktur und Post-Quanten-Kryptografie, von Sebastien Rousseau.",
     "keywords": "ISO 20022 Forschung, Whitepaper, technische Analysen, KI-Banking-Forschung, Post-Quanten-Kryptografie"
   },
   "library": {
-    "title": "Entwickler-Bibliothek: Banking-Themen, Open-Source-Projekte und Playlists — Sebastien Rousseau",
+    "title": "Entwickler-Bibliothek: Banking-Themen, Open-Source-Projekte und Playlists · Sebastien Rousseau",
     "subtitle": "Die Entwickler-Bibliothek von Sebastien Rousseau: kuratierte Banking-Themen, Open-Source-Projekte und Video-Playlists zu Banking-KI, ISO-20022-Zahlungen und Post-Quanten-Sicherheit.",
-    "description": "Die Entwickler-Bibliothek von Sebastien Rousseau: kuratierte Banking-Themen, Open-Source-Projekte und Video-Playlists zu Banking-KI, ISO-20022-Zahlungen und Post-Quanten-Sicherheit.",
+    "description": "Diese Seite ist umgezogen. Die Banking-Themen von Sebastien Rousseau finden Sie jetzt unter Themen.",
     "keywords": "Entwickler-Bibliothek, Banking-Themen, Playlists, Open-Source-Projekte, ISO 20022"
   },
-  "_comment": "Per-static-page metadata for the German mirror. DRAFT — pending native-speaker review. Keys are EN slugs; entries replace EN values in <title>, <meta name=description>, <meta name=keywords>, og:*, twitter:*, and the hero subtitle. German text expansion vs EN is typically +30% — verify nothing wraps awkwardly in the rendered nav/CTAs before flipping active=True.",
+  "_comment": "Per-static-page metadata for the German mirror. DRAFT: pending native-speaker review. Keys are EN slugs; entries replace EN values in <title>, <meta name=description>, <meta name=keywords>, og:*, twitter:*, and the hero subtitle. German text expansion vs EN is typically +30%: verify nothing wraps awkwardly in the rendered nav/CTAs before flipping active=True.",
   "about": {
-    "title": "Über mich — Sebastien Rousseau",
+    "title": "Über mich · Sebastien Rousseau",
     "subtitle": "Die Zukunft von Bank- und Finanzdienstleistungen gestalten durch die strategische Integration von Künstlicher Intelligenz, Post-Quanten-Kryptografie und Blockchain-Technologie.",
     "description": "Sebastien Rousseau, Senior-Führungskraft für Zahlungsverkehr und Finanzdienstleistungen: angewandte KI, ISO-20022-Migration, Post-Quanten-Kryptografie, strukturelle Transformation des Wholesale-Payments-Sektors.",
     "keywords": "Sebastien Rousseau, Biografie, Banking, Zahlungen, KI, ISO 20022, Post-Quanten-Kryptografie, HSBC, PayPal, Barclays"
   },
   "papers": {
-    "title": "Publikationen — Sebastien Rousseau",
+    "title": "Publikationen · Sebastien Rousseau",
     "subtitle": "Industrie-Whitepaper und angewandte Forschung für leitende Entscheider in Zahlungsverkehr und Sicherheit.",
     "description": "Artikel, Berichte und Publikationen von Sebastien Rousseau über KI, ISO-20022-Zahlungen und Post-Quanten-Kryptografie.",
     "keywords": "Publikationen, Artikel, Berichte, Forschung, ISO 20022, KI, Post-Quanten-Kryptografie"
   },
   "projects": {
-    "title": "Projekte — Sebastien Rousseau",
+    "title": "Open Source für Banken: ISO 20022 und Post-Quanten-Bibliotheken",
     "subtitle": "Open-Source-Projekte in Python, Rust und JavaScript für die Zukunft der Finanzbranche.",
     "description": "Portfolio von Open-Source-Bibliotheken, gepflegt von Sebastien Rousseau für Zahlungsverkehr, grenzüberschreitendes Settlement und quantensichere Kryptografie.",
     "keywords": "Open-Source-Projekte, Python, Rust, Zahlungen, ISO 20022, Post-Quanten-Kryptografie"
   },
   "topics": {
-    "title": "Themen — Sebastien Rousseau",
+    "title": "Themen · Sebastien Rousseau",
     "subtitle": "Artikel zu KI, Post-Quanten-Kryptografie, ISO 20022 und der Zukunft des Zahlungsverkehrs.",
     "description": "Analysen nach Themengebieten: angewandte KI, ISO-20022-Zahlungen, Post-Quanten-Kryptografie und die Transformation des Wholesale-Zahlungsverkehrs.",
     "keywords": "Themen, Themengebiete, KI, Zahlungen, ISO 20022, Post-Quanten-Kryptografie"
   },
   "tags": {
-    "title": "Etiketten — Sebastien Rousseau",
+    "title": "Etiketten · Sebastien Rousseau",
     "subtitle": "Durchsuchen Sie die Website nach Thema: KI, Zahlungen, Post-Quanten-Kryptografie, Open Source.",
     "description": "Artikel nach Etikett durchsuchen: KI, ISO 20022, Blockchain, Post-Quanten-Kryptografie und mehr.",
     "keywords": "Etiketten, Tags, Themen-Navigation"
   },
   "contact": {
-    "title": "Kontakt — Sebastien Rousseau",
+    "title": "Kontakt · Sebastien Rousseau",
     "subtitle": "Eine Frage oder ein Beratungsbedarf? Schreiben Sie mir.",
     "description": "Kontaktieren Sie Sebastien Rousseau für Beratung zur Zahlungsverkehrstransformation, ISO-20022-Migration oder Post-Quanten-Strategie.",
     "keywords": "Kontakt, Beratung, Zahlungen, ISO 20022, Post-Quanten-Kryptografie"
   },
   "accessibility": {
-    "title": "Barrierefreiheit — Sebastien Rousseau",
+    "title": "Barrierefreiheit · Sebastien Rousseau",
     "subtitle": "Verpflichtet zur digitalen Barrierefreiheit für Menschen mit Behinderung.",
     "description": "Erklärung zur Barrierefreiheit: WCAG-2.2-AA-Konformität, inklusive Prinzipien, Erfahrungsberichte und Kontaktdaten für Meldungen.",
     "keywords": "Barrierefreiheit, WCAG, Konformität, digitale Inklusion, Audit"
   },
   "privacy": {
-    "title": "Datenschutzerklärung — Sebastien Rousseau",
+    "title": "Datenschutzerklärung · Sebastien Rousseau",
     "subtitle": "Ihre Privatsphäre ist uns wichtig.",
     "description": "Welche personenbezogenen Daten diese Website verarbeitet, warum, wer sie in unserem Auftrag verarbeitet, wie lange sie gespeichert werden und Ihre Rechte nach UK GDPR, einschließlich der Beschwerde beim ICO.",
     "keywords": "Datenschutzerklärung, UK GDPR, PECR, Kontaktformular, Formspree, reCAPTCHA, anonyme Zählungen, Cookies, Local Storage, Betroffenenrechte, Information Commissioner's Office"
   },
   "terms": {
-    "title": "Nutzungsbedingungen — Sebastien Rousseau",
+    "title": "Nutzungsbedingungen · Sebastien Rousseau",
     "subtitle": "Allgemeine Nutzungsbedingungen der Website.",
     "description": "Allgemeine Nutzungsbedingungen der Website sebastienrousseau.com: Inhaltslizenz, Beschränkungen, Marken und Gerichtsstand.",
     "keywords": "Nutzungsbedingungen, Impressum, Lizenz, Copyright"
   },
   "made-with-static-site-generator": {
-    "title": "Erstellt mit Static Site Generator — Sebastien Rousseau",
+    "title": "Erstellt mit Static Site Generator · Sebastien Rousseau",
     "subtitle": "Entdecken Sie den Static-Site-Generator der nächsten Generation.",
     "description": "Diese Website ist mit Static Site Generator erstellt, einem Rust-Static-Site-Generator, optimiert für Performance und SEO.",
     "keywords": "Static Site Generator, SSG, Rust, Performance, SEO"
   },
   "playlists": {
-    "title": "39 Playlists für Konzentration und Deep Work — Sebastien Rousseau",
-    "subtitle": "Neo Soul, Jazz Funk, Boom Bap, French Touch, Deep House und westafrikanische Rhythmen — über 1.700 Titel in 39 Playlists, kostenlos auf Spotify und Apple Music.",
+    "title": "39 Playlists für Konzentration und Deep Work · Sebastien Rousseau",
+    "subtitle": "Neo Soul, Jazz Funk, Boom Bap, French Touch, Deep House und westafrikanische Rhythmen: über 1.700 Titel in 39 Playlists, kostenlos auf Spotify und Apple Music.",
     "description": "39 handgebaute Musik-Playlists für Konzentration und Deep Work: Neo Soul, Nu Jazz, Boom Bap, French Touch, Deep House, Lo-Fi und Afrobeat. Über 1.700 Titel, kostenlos auf Spotify und Apple Music.",
     "keywords": "Playlists zum Konzentrieren, Musik für Deep Work, Playlists zum Arbeiten, Playlists zum Lernen, Neo-Soul-Playlist, Nu-Jazz-Playlist, Jazz-Funk-Playlist, Boom-Bap-Playlist, Jazz-Rap-Playlist, French-Touch-Playlist, Deep-House-Playlist, Lo-Fi-Beats zum Lernen, Afrobeat-Playlist, Disco-House-Playlist, Downtempo-Playlist, Trip-Hop-Playlist, Spotify-Playlists, Apple-Music-Playlists, kuratierte Playlists, Musik zum Programmieren"
   },
   "404": {
-    "title": "Seite nicht gefunden — Sebastien Rousseau",
+    "title": "Seite nicht gefunden · Sebastien Rousseau",
     "subtitle": "Diese Seite konnte leider nicht gefunden werden.",
     "description": "Die angeforderte Seite wurde nicht gefunden. Kehren Sie zur Startseite zurück oder verwenden Sie die Suche.",
     "keywords": "404, Seite nicht gefunden"
   },
   "offline": {
-    "title": "Offline — Sebastien Rousseau",
+    "title": "Offline · Sebastien Rousseau",
     "subtitle": "Bitte überprüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
     "description": "Sie sind offline. Stellen Sie die Verbindung wieder her, um auf die Inhalte zuzugreifen.",
     "keywords": "Offline, PWA"
   },
   "thanks": {
-    "title": "Danke — Sebastien Rousseau",
+    "title": "Danke · Sebastien Rousseau",
     "subtitle": "Vielen Dank für Ihre Nachricht!",
     "description": "Danke für Ihre Nachricht. Ich melde mich in Kürze bei Ihnen.",
     "keywords": "Danke"
@@ -186,5 +186,12 @@
     "subtitle": "20 Schritte vom Bewusstsein zum Handeln, auf Basis des EPAA-Papiers zur Quantensicherheit vom November 2026.",
     "description": "Kostenloses PDF: 20 Schritte zur ersten Bewertung der Quantensicherheit, auf Basis des EPAA-White-Papers vom November 2026. Verantwortliche benennen, Zahlungsfluss prüfen.",
     "keywords": "quantensichere Zahlungen, Post-Quanten-Kryptografie, kryptografisches Inventar, EPAA, HKMA, MAS, Bereitschafts-Checkliste, Zahlungsverkehr"
+  },
+  "insights": {
+    "title": "Analysen: Artikel, Forschung, Fallstudien und Vorträge",
+    "h1": "Analysen",
+    "subtitle": "Artikel, Forschung, Fallstudien, Vorträge, Checklisten und der Newsletter an einem Ort.",
+    "description": "Analysen von Sebastien Rousseau: Artikel, Forschung, Fallstudien, Vorträge, Checklisten und Newsletter zu KI, ISO-20022-Zahlungen und Post-Quanten-Sicherheit.",
+    "keywords": "Analysen, Artikel, Forschung, Whitepaper, Fallstudien, Vorträge, Checklisten, Newsletter, ISO 20022, Post-Quanten-Kryptografie, angewandte KI im Bankwesen"
   }
 }

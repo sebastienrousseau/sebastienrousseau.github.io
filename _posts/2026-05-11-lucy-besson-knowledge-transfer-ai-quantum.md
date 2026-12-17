@@ -1,4 +1,5 @@
 ---
+topic_clusters: "culture-society"
 
 # Front Matter (YAML)
 
@@ -13,7 +14,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 11, 2026"
-description: "Twelve years on, Besson's Lucy reads like a thought experiment about knowledge migrating from flesh to machine — quietly validated by LLMs and qubits."
+description: "Twelve years on, Besson's Lucy reads like a thought experiment about knowledge migrating from flesh to machine: quietly validated by LLMs and qubits."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"

@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Plånboken kommer i december. Bankerna måste ta emot den 2027.
 
-**I ett decennium har bankerna ägt inloggningen.** Institutet utfärdade identitetsintyget, körde autentiseringen, höll revisionsspåret och avgjorde vad "verifierad" betydde. EU:s förordning om europeisk digital identitet avvecklar den ordningen utan att någonsin säga det rakt ut. Den kräver att varje medlemsstat tillhandahåller en plånbok till sina medborgare senast december 2026, och den kräver att bankerna — utpekade per sektor, inte genom tolkning — accepterar den plånboken för stark användarautentisering senast december 2027. Mellan de två datumen ligger ett år där identitetsintyget existerar, kunderna bär det, och skyldigheten ännu inte biter. De flesta institut behandlar det året som luft i planen. Det är byggfönstret.
+**I ett decennium har bankerna ägt inloggningen.** Institutet utfärdade identitetsintyget, körde autentiseringen, höll revisionsspåret och avgjorde vad "verifierad" betydde. EU:s förordning om europeisk digital identitet avvecklar den ordningen utan att någonsin säga det rakt ut. Den kräver att varje medlemsstat tillhandahåller en plånbok till sina medborgare senast december 2026, och den kräver att bankerna (utpekade per sektor, inte genom tolkning) accepterar den plånboken för stark användarautentisering senast december 2027. Mellan de två datumen ligger ett år där identitetsintyget existerar, kunderna bär det, och skyldigheten ännu inte biter. De flesta institut behandlar det året som luft i planen. Det är byggfönstret.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 skrev om eIDAS. Två datum spelar roll: senast <strong>24 december 2026</strong> ska varje medlemsstat tillhandahålla minst en europeisk digital identitetsplånbok, och senast <strong>24 december 2027</strong> ska stora och medelstora förlitande parter i uppräknade sektorer — bank och finansiella tjänster bland dem — acceptera den för stark användarautentisering när en användare begär det. Bankens roll skiftar från utfärdare av identitetsintyg till registrerad förlitande part, och registreringen är en rättslig förutsättning, inte en teknisk. Ingenjörsarbetet är odramatiskt. Konsekvenserna för styrning, ansvar och identitetskontroll är det inte.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 skrev om eIDAS. Två datum spelar roll: senast <strong>24 december 2026</strong> ska varje medlemsstat tillhandahålla minst en europeisk digital identitetsplånbok, och senast <strong>24 december 2027</strong> ska stora och medelstora förlitande parter i uppräknade sektorer, bank och finansiella tjänster bland dem, acceptera den för stark användarautentisering när en användare begär det. Bankens roll skiftar från utfärdare av identitetsintyg till registrerad förlitande part, och registreringen är en rättslig förutsättning, inte en teknisk. Ingenjörsarbetet är odramatiskt. Konsekvenserna för styrning, ansvar och identitetskontroll är det inte.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Acceptansen sker på användarens villkor.</strong> Skyldigheten utlöses av användarens frivilliga begäran. En bank får inte välja vilka kunder som får visa upp en plånbok, bara om den själv är redo när de gör det.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Detta är fastlagd rätt, till skillnad från det mesta i 2026 års portfölj.** Regulation (EU) 2024/1183 är i kraft. Datumen står i texten i stället för att förhandlas i trilog, vilket gör detta till ett av få program som går att planera mot med säkerhet.
 > - **Banken blir en förlitande part.** Det är en definierad rättslig roll med en registreringsskyldighet fäst vid sig. Det är den första identitetsregimen där en bank formellt måste förklara, för en offentlig registreringsmyndighet, vad den avser att be kunderna om.
-> - **Acceptans är inte autentiseringsstrategi.** Skyldigheten är att ta emot en plånboksuppvisning när en användare erbjuder en. Vad banken gör med den tillit som följer — och hur den stäms av mot bankens egen riskmodell — lämnas åt banken.
+> - **Acceptans är inte autentiseringsstrategi.** Skyldigheten är att ta emot en plånboksuppvisning när en användare erbjuder en. Vad banken gör med den tillit som följer, och hur den stäms av mot bankens egen riskmodell, lämnas åt banken.
 > - **Det svåra är vad som händer efter att identitetsintyget verifierats.** En kryptografiskt giltig uppvisning säger att innehavaren är den staten säger att hen är. Den säger inte om hen är personen som öppnade kontot 2014.
 
 ## Två datum, ett gap
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 ändrade den ursprungliga eIDAS-förordningen, Regulat
 
 Den första faller på medlemsstaterna. Senast den **24 december 2026** ska var och en göra minst en europeisk digital identitetsplånbok tillgänglig för sina medborgare och invånare. Det är en leveransskyldighet: staten, eller en part den utser, tillhandahåller plånboken, och fysiska personer betalar inget för den.
 
-Den andra faller på förlitande parter. Senast den **24 december 2027**, enligt Article 5f, ska stora och medelstora förlitande parter som är rättsligt eller avtalsmässigt skyldiga att använda stark användarautentisering för identifiering — och som verkar i en av de uppräknade sektorerna, däribland bank och finansiella tjänster — acceptera plånboken när en användare frivilligt ber att få använda den.
+Den andra faller på förlitande parter. Senast den **24 december 2027**, enligt Article 5f, ska stora och medelstora förlitande parter som är rättsligt eller avtalsmässigt skyldiga att använda stark användarautentisering för identifiering (och som verkar i en av de uppräknade sektorerna, däribland bank och finansiella tjänster) acceptera plånboken när en användare frivilligt ber att få använda den.
 
 Det ligger tolv månader mellan dem, och ordningen spelar roll. Identitetsintyget kommer först. Skyldigheten att ta emot det kommer ett år senare.
 
-De flesta programplaner jag sett förankras i 2027-datumet, vilket är en rimlig läsning av en efterlevnadsdeadline och en dålig läsning av den faktiska risken. Från december 2026 och framåt kan en banks kunder bära ett statligt utfärdat digitalt identitetsintyg som banken ännu inte kan konsumera. Konkurrenter som kan kommer att använda det — för kundanslutning mätt i sekunder i stället för dagar, och för återautentiseringsflöden som hoppar över dokumentuppladdningen helt. Deadline är 2027. Den konkurrensmässiga exponeringen börjar 2026.
+De flesta programplaner jag sett förankras i 2027-datumet, vilket är en rimlig läsning av en efterlevnadsdeadline och en dålig läsning av den faktiska risken. Från december 2026 och framåt kan en banks kunder bära ett statligt utfärdat digitalt identitetsintyg som banken ännu inte kan konsumera. Konkurrenter som kan kommer att använda det: för kundanslutning mätt i sekunder i stället för dagar, och för återautentiseringsflöden som hoppar över dokumentuppladdningen helt. Deadline är 2027. Den konkurrensmässiga exponeringen börjar 2026.
 
 ## Förlitande part är en rättslig roll, inte ett integrationsmönster
 
 Detta är den bestämmelse som oftast hoppas över i tekniska läsningar, och den har den längsta ledtiden.
 
-Enligt Article 5b måste en part som avser att förlita sig på europeiska digitala identitetsplånböcker registrera sig i den medlemsstat där den är etablerad. Registreringen är ingen anmälan i en utvecklarportal. Den identifierar institutet, noterar etableringsmedlemsstat och registreringsnummer och — avgörande — täcker den avsedda användningen, inklusive de attribut den förlitande parten kommer att begära.
+Enligt Article 5b måste en part som avser att förlita sig på europeiska digitala identitetsplånböcker registrera sig i den medlemsstat där den är etablerad. Registreringen är ingen anmälan i en utvecklarportal. Den identifierar institutet, noterar etableringsmedlemsstat och registreringsnummer och, avgörande, täcker den avsedda användningen, inklusive de attribut den förlitande parten kommer att begära.
 
 Tre konsekvenser följer, och ingen av dem är ett ingenjörsproblem.
 
@@ -135,7 +135,7 @@ Tre konsekvenser följer, och ingen av dem är ett ingenjörsproblem.
 
 **Produktändringar får ett registreringsberoende.** Ett nytt flöde som behöver ett attribut utanför den registrerade omfattningen är inget sprintärende. Vad den administrativa handläggningstiden än visar sig bli i varje medlemsstat är den inte samma dag.
 
-**Banker i flera jurisdiktioner registrerar sig på fler än ett ställe.** Ett institut etablerat i flera medlemsstater hanterar flera registreringsmyndigheter. Plånboken är byggd för att fungera gränsöverskridande — en tysk plånbok fungerar mot en fransk förlitande part — men registreringsskyldigheten fäster vid etableringen, och koncernstrukturen avgör hur många samtal det innebär.
+**Banker i flera jurisdiktioner registrerar sig på fler än ett ställe.** Ett institut etablerat i flera medlemsstater hanterar flera registreringsmyndigheter. Plånboken är byggd för att fungera gränsöverskridande, en tysk plånbok fungerar mot en fransk förlitande part, men registreringsskyldigheten fäster vid etableringen, och koncernstrukturen avgör hur många samtal det innebär.
 
 ### Tabell 1: Var banken står före och efter
 
@@ -166,7 +166,7 @@ En plånboksuppvisning ger kryptografisk säkerhet om att en uppsättning attrib
 
 Den säger dig inte att den här personen är kunden som öppnade kontot.
 
-För kundanslutning spelar den skillnaden liten roll — plånboken är nära idealisk, och identitetskontroll som i dag kräver en dokumentskanning, en liveness-kontroll och en manuell granskning kollapsar till en enda uppvisning. För en befintlig kundstock spelar den enorm roll. Att binda en statligt utfärdad digital identitet till ett konto som öppnades 2014 mot ett pass som sedan gått ut, under ett namn som kan ha ändrats, är ett postmatchningsproblem. Det är samma entitetsmatchningsarbete som open finance- och kunddataprogram gång på gång återupptäcker, och det blir inte lättare för att det inkommande identitetsintyget är kryptografiskt utmärkt.
+För kundanslutning spelar den skillnaden liten roll: plånboken är nära idealisk, och identitetskontroll som i dag kräver en dokumentskanning, en liveness-kontroll och en manuell granskning kollapsar till en enda uppvisning. För en befintlig kundstock spelar den enorm roll. Att binda en statligt utfärdad digital identitet till ett konto som öppnades 2014 mot ett pass som sedan gått ut, under ett namn som kan ha ändrats, är ett postmatchningsproblem. Det är samma entitetsmatchningsarbete som open finance- och kunddataprogram gång på gång återupptäcker, och det blir inte lättare för att det inkommande identitetsintyget är kryptografiskt utmärkt.
 
 Institut som behandlar plånboksintegration som ett kanalprojekt kommer att bygga ett fungerande uppvisningsflöde och sedan upptäcka att det intressanta felet är träffgraden mot deras eget kundregister. Det arbetet har lång ledtid och inget beroende av någon genomförandeakt. Det kan börja nu.
 
@@ -176,7 +176,7 @@ Institut som behandlar plånboksintegration som ett kanalprojekt kommer att bygg
 |---|---|---|
 | Registrering som förlitande part i varje etableringsmedlemsstat | Registreringsmyndigheten i drift | Bestäm den attributomfattning ni ska deklarera |
 | Verifiering av uppvisningar, tillitsförteckning och hantering av återkallelse | Ja, för test från början till slut | Protokollval och tjänstedesign |
-| Bindning av en verifierad identitet till en befintlig kundpost | Nej | Ja — detta är den långa stången |
+| Bindning av en verifierad identitet till en befintlig kundpost | Nej | Ja: detta är den långa stången |
 | Avstämning av plånboksacceptans mot SCA-skyldigheter | Nej | Ja |
 | Ansvar, incident- och tvistehantering för ett identitetsintyg ni inte utfärdat | Nej | Ja |
 | Genomgång av attributminimering i befintliga flöden | Nej | Ja |

@@ -88,7 +88,7 @@ site_last_updated: "2023-09-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "pain001 היא ספריית Python בקוד פתוח שמייצרת XML מסוג ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) מקלט CSV או SQLite, מאמתת את הפלט מול סכמת XSD ומחשבת אוטומטית את CtrlSum ו-NbOfTxs — עם תמיכה ב-SEPA SCT וב-CBPR+."
+excerpt: "pain001 היא ספריית Python בקוד פתוח שמייצרת XML מסוג ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) מקלט CSV או SQLite, מאמתת את הפלט מול סכמת XSD ומחשבת אוטומטית את CtrlSum ו-NbOfTxs: עם תמיכה ב-SEPA SCT וב-CBPR+."
 last_reviewed: "2026-05-24"
 ---
 
@@ -97,7 +97,7 @@ last_reviewed: "2026-05-24"
 <p class="post-lead-tldr"><strong>תקציר.</strong> <a href="https://pain001.com/">pain001</a> היא ספריית Python בקוד פתוח שקוראת נתוני תשלום מקובץ CSV או SQLite ומייצרת XML מסוג ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation), מאמתת את הפלט מול סכמת ISO 20022 XSD ומחשבת אוטומטית את <code>CtrlSum</code> ואת <code>NbOfTxs</code>. נתמכים גם SEPA Credit Transfer וגם וריאנטים חוצי-גבולות של CBPR+.</p>
 <p class="post-lead-heading"><strong>תובנות מרכזיות</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>מבנה הודעת pain.001.001.09.</strong> הודעת CustomerCreditTransferInitiation כוללת שלושה בלוקים היררכיים: <code>GrpHdr</code> (Group Header, אחד לכל קובץ), <code>PmtInf</code> (Payment Information, אחד עד רבים), ו-<code>CdtTrfTxInf</code> (Credit Transfer Transaction, אחד עד רבים לכל PmtInf) — pain001 ממפה עמודות CSV ישירות לבלוקים האלה.</li>
+  <li><strong>מבנה הודעת pain.001.001.09.</strong> הודעת CustomerCreditTransferInitiation כוללת שלושה בלוקים היררכיים: <code>GrpHdr</code> (Group Header, אחד לכל קובץ), <code>PmtInf</code> (Payment Information, אחד עד רבים), ו-<code>CdtTrfTxInf</code> (Credit Transfer Transaction, אחד עד רבים לכל PmtInf), pain001 ממפה עמודות CSV ישירות לבלוקים האלה.</li>
   <li><strong>אימות XSD בזמן הייצור.</strong> pain001 מאמתת כל מסמך XML שנוצר מול סכמת ISO 20022 pain.001.001.09 הרשמית לפני כתיבת הפלט, וכך תופסת רכיבי חובה חסרים והפרות type לפני שהקובץ מגיע לבנק.</li>
   <li><strong>CtrlSum מחושב אוטומטית.</strong> סכום הבקרה, כלומר הסכום הכולל של כל ההוראות, ומספר העסקאות נגזרים תכנותית מנתוני הקלט. כך נמנעת הטעות הנפוצה של סך ידני שאינו תואם לרשימת העסקאות בפועל.</li>
   <li><strong>SEPA ו-CBPR+ בספרייה אחת.</strong> SEPA Credit Transfer (EPC SCT rulebook, אזור EUR) ו-CBPR+ (תשלומי SWIFT חוצי-גבולות, חובה לבנקים קורספונדנטיים מנובמבר 2025) נתמכים דרך פרמטר תצורת סוג ההודעה.</li>
@@ -109,12 +109,12 @@ last_reviewed: "2026-05-24"
 > **סיכום מנהלים / תובנות מרכזיות**
 >
 > - **ISO 20022 pain.001** (CustomerCreditTransferInitiation) הוא פורמט XML מובנה המשמש ליזום credit transfers תחת SEPA (EPC SCT rulebook) ו-CBPR+ (תקן המסרים חוצה הגבולות של SWIFT, חובה לבנקים קורספונדנטיים מנובמבר 2025).
-> - **[pain001 ⧉][00]** קוראת נתוני תשלום מ-CSV או SQLite, ממפה שורות להיררכיית הודעות pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf), ומרנדרת קובץ XML תקני באמצעות generator מבוסס template — שלוש שורות Python מנתונים ל-XML מאומת.
+> - **[pain001 ⧉][00]** קוראת נתוני תשלום מ-CSV או SQLite, ממפה שורות להיררכיית הודעות pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf), ומרנדרת קובץ XML תקני באמצעות generator מבוסס template: שלוש שורות Python מנתונים ל-XML מאומת.
 > - **אימות XSD** רץ על כל קובץ שנוצר לפני כתיבת הפלט; הספרייה מעלה חריגה תיאורית שמזהה את הרכיב הכושל, cardinality או type mismatch, כך ששגיאות נתפסות בזמן הייצור ולא בעת שליחה לבנק.
-> - **CtrlSum ו-NbOfTxs** מחושבים מקבוצת העסקאות, לא מוזנים ידנית — וכך מסירים את סיבת הדחייה הנפוצה ביותר של קובצי תשלום בשערי SEPA ו-CBPR+.
+> - **CtrlSum ו-NbOfTxs** מחושבים מקבוצת העסקאות, לא מוזנים ידנית: וכך מסירים את סיבת הדחייה הנפוצה ביותר של קובצי תשלום בשערי SEPA ו-CBPR+.
 > - גם **SEPA Credit Transfer** (EUR בתוך אזור SEPA) וגם **CBPR+** (חוצה גבולות, רב-מטבעי) נתמכים דרך הפרמטר `message_type`, עם הבדלי אימות ברמת שדה המטופלים פנימית.
 
-[**pain001 ⧉**][00] היא ספריית Python בקוד פתוח לייצור קובצי payment initiation לפי ISO 20022. היא קוראת נתוני תשלום מקלט מובנה (CSV או SQLite), מאמתת את הנתונים, מרנדרת מסמך XML תקני מסוג pain.001.001.09 ומאמתת את הפלט מול סכמת ISO 20022 XSD — הכול בקריאת פונקציה אחת.
+[**pain001 ⧉**][00] היא ספריית Python בקוד פתוח לייצור קובצי payment initiation לפי ISO 20022. היא קוראת נתוני תשלום מקלט מובנה (CSV או SQLite), מאמתת את הנתונים, מרנדרת מסמך XML תקני מסוג pain.001.001.09 ומאמתת את הפלט מול סכמת ISO 20022 XSD: הכול בקריאת פונקציה אחת.
 
 המאמר מתאר את מבנה הודעת ISO 20022 pain.001, כיצד pain001 ממפה נתוני קלט לרכיבי הודעה, את צינור האימות ואת אפשרויות התצורה של SEPA מול CBPR+.
 
@@ -122,7 +122,7 @@ last_reviewed: "2026-05-24"
 
 להודעת ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) יש שלוש רמות:
 
-**GrpHdr** (Group Header) — אחד לכל קובץ:
+**GrpHdr** (Group Header): אחד לכל קובץ:
 
 | רכיב | תיאור | דוגמה |
 |---|---|---|
@@ -132,18 +132,18 @@ last_reviewed: "2026-05-24"
 | `CtrlSum` | סכום כל הסכומים המונחים | `15000.00` |
 | `InitgPty/Nm` | שם הצד היוזם | `Acme Corp` |
 
-**PmtInf** (Payment Information) — אחד או יותר לכל קובץ, מקבץ עסקאות לפי חשבון debtor ותאריך תשלום:
+**PmtInf** (Payment Information): אחד או יותר לכל קובץ, מקבץ עסקאות לפי חשבון debtor ותאריך תשלום:
 
 | רכיב | תיאור |
 |---|---|
 | `PmtInfId` | Payment information identifier |
-| `PmtMtd` | שיטת תשלום — תמיד `TRF` עבור credit transfer |
+| `PmtMtd` | שיטת תשלום: תמיד `TRF` עבור credit transfer |
 | `ReqdExctnDt/Dt` | Requested execution date |
 | `Dbtr/Nm` | שם ה-debtor (השולח) |
 | `DbtrAcct/Id/IBAN` | IBAN של ה-debtor |
 | `DbtrAgt/FinInstnId/BICFI` | BIC של בנק ה-debtor |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — אחד או יותר לכל בלוק PmtInf:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): אחד או יותר לכל בלוק PmtInf:
 
 | רכיב | תיאור |
 |---|---|
@@ -252,7 +252,7 @@ create_xml_v9(
 ## שאלות נפוצות
 
 **מה ההבדל בין pain.001 ל-pain.008?**
-pain.001 (CustomerCreditTransferInitiation) יוזם credit transfer — בנק השולח מחייב את חשבון השולח ומזכה את המקבל. pain.008 (CustomerDirectDebitInitiation) יוזם direct debit — בנק ה-creditor גובה כספים מה-debtor. הספרייה pain001 מייצרת קובצי pain.001 בלבד.
+pain.001 (CustomerCreditTransferInitiation) יוזם credit transfer: בנק השולח מחייב את חשבון השולח ומזכה את המקבל. pain.008 (CustomerDirectDebitInitiation) יוזם direct debit: בנק ה-creditor גובה כספים מה-debtor. הספרייה pain001 מייצרת קובצי pain.001 בלבד.
 
 **לאיזו גרסת ISO 20022 מכוונת pain001?**
 היעד העיקרי הוא pain.001.001.09, הגרסה הנדרשת עבור CBPR+ וש-EPC מחייב עבור מימושי SEPA חדשים. הספרייה תומכת גם ב-pain.001.001.03, גרסת SEPA הישנה, דרך הפרמטר `payment_initiation_message_type` עבור ארגונים שעדיין משתמשים בממשקי בנק ישנים יותר.
@@ -266,9 +266,9 @@ pain001 מעלה `pain001.exceptions.ValidationError` עם הודעת האימו
 ## מקורות
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

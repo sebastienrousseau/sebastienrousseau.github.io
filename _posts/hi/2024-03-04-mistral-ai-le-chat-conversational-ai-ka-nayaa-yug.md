@@ -1,7 +1,7 @@
 ---
 title: "Mistral AI का Le Chat: संवादात्मक AI का नया युग"
 subtitle: "एक यूरोपीय फाउंडेशन-मॉडल जो दक्षता और गोपनीयता पर ज़ोर देता है"
-description: "Mistral AI का Le Chat: संवादात्मक AI के लिए एक यूरोपीय विकल्प — दक्षता और गोपनीयता।"
+description: "Mistral AI का Le Chat: संवादात्मक AI के लिए एक यूरोपीय विकल्प, दक्षता और गोपनीयता।"
 date: "March 04, 2024"
 language: "hi-IN"
 locale: "hi_IN"
@@ -18,7 +18,7 @@ La IA conversacional evoluciona rápidamente, और Le Chat का Mistral AI l
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** Mistral AI का Le Chat: संवादात्मक AI के लिए एक यूरोपीय विकल्प — दक्षता और गोपनीयता। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** Mistral AI का Le Chat: संवादात्मक AI के लिए एक यूरोपीय विकल्प, दक्षता और गोपनीयता। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

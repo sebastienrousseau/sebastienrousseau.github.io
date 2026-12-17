@@ -12,6 +12,55 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.84] - 2026-12-17
+
+### Added
+
+- **An /insights/ hub in every indexed and preview language** (`_posts/insights.md`; `/fr/analyses/`, `/de/analysen/`, `/es/analisis/`, `/ja/insaito/`): one page that leads to articles, research, case studies and talks, with sections for the two checklists (`#checklists`) and the newsletter signup (`#newsletter`). Existing URLs are unchanged (ADR-0015).
+- **An announcement bar** on every page: "New: Explore the ISO 20022 MCP server" links to `/iso20022-mcp/`, translated in every locale.
+- **A glossary link** on the ISO 20022 MCP docs page and the Topics hub, in every language.
+
+- **A culture pillar** (`_data/taxonomy.yml`, `_data/i18n/*/listings.json`): arts and culture articles, such as the UK acid jazz renewal, get their own topic hub instead of sitting under an unrelated pillar. Its label is translated in every locale.
+- **A Reader View gate** (`.github/ci-tools/visual/reader-view.mjs`, CI): Mozilla Readability 0.6.0 (pinned) runs on 18 pages in English, French, Arabic and Japanese. Each page must count as readerable (except the contact and search tools), keep its visible H1, start with it on profile pages, and keep at least 75 % of its main text.
+- **A sitemap index** (`scripts/postbuild/postbuild_lib/sitemap_index.py`): `/sitemap.xml` keeps its URL but becomes a `<sitemapindex>` listing one child per indexed language and content type (`/sitemaps/en-articles.xml`, `/sitemaps/en-pages.xml`, `/sitemaps/fr-articles.xml`, `/sitemaps/fr-pages.xml`) and the news sitemaps, each with the newest `<lastmod>` of its child. The children hold exactly the 399 URLs of the old flat sitemap, every `<url>` block byte for byte. Noindex locales stay out, as before. The lastmod, prune and redirect-purge passes, the sitemap gates, `validate_jsonld.py`, the Pages-shadowing alarm and the visual CI tools follow the index into its children.
+- **A language-purity test** (`tests/unit/test_i18n_language_purity.py`): flags locale strings that are in another language. It found 182 values in sv, cs, th, id and uk; all are corrected.
+- **A translation reviewer** (`scripts/editorial/review_translations.py`): compares each translated article with its English source (figures, ISO 20022 message ids, sources, links, headings, tables, code, leftover English, front matter, length). French, German, Spanish and Japanese all pass 139 of 139 articles.
+- **DeepL retranslation** (`scripts/editorial/retranslate.py`): only prose reaches DeepL; code, URLs and Markdown become placeholders. It keeps a character budget, uses the French glossary, and reads its key from the keyring without logging it.
+- **A Mermaid diagram for every new article** (`WEBSITE-STANDARD.md` section 4): `check_voice.py` fails a draft without one, and `test_article_diagrams.py` fails the build on any locale of an article dated 2026-12-17 or later without one.
+- **An em dash gate** (`tests/unit/test_no_em_dashes.py`, `scripts/editorial/strip_em_dashes.py`): fails on any U+2014 or U+2015 in a tracked file or in the built site. The strip tool replaces each dash by reading its context.
+- **A featured white paper on /insights/**: the hub opens with a photo card for the EPAA white paper, as /suite/ does, in all five languages.
+
+### Changed
+
+- **The header menu has four sections**: Topics, Insights, Open source and About, plus "Get in touch". Topics lists the seven pillars, Playlists and All topics; Insights lists Articles, Research, Case studies, Talks, Checklists and Newsletter; Open source features the ISO 20022 MCP server with its Docs and API, then Payments, Post-quantum, Developer platform, Trust and All projects; About lists Biography, Glossary and Contact. One table (`scripts/lib/_site_nav.py`) drives the menu, the footer and the translations (`_data/i18n/<lang>/nav.json`); `scripts/generators/sync_site_chrome.py` writes it into all 12 layouts and a test fails on drift. The French, German, Spanish and Japanese menus link to the locale's own pages, pillar pages included.
+- **The footer mirrors the menu** in four columns, with a social row (X, LinkedIn, Medium, YouTube, RSS) above the unchanged legal row.
+- **Breadcrumbs follow the menu**: Home > Insights > Research, Home > Insights > Articles > title, Home > Topics > pillar, Home > Open source > Payments, Home > About > Glossary. The JSON-LD `BreadcrumbList` carries the section level in the page's language, with the section pointing at the locale hub, and the visible trail is drawn from it on every page three or more levels deep. Pages that carried two lists, or a wrong one (Trust under Articles, pillars under a "Tags Index"), now carry one.
+- **The header marks the current page**: its own link has `aria-current="page"` and the entries above it `aria-current="true"`. The old pass looked for `/x/index.html` links after they had become `/x/`, so it marked nothing.
+
+- **/projects/ is a shelf of product cards**: each area and category is a horizontally scrolling row of cards, with logo or image on top, title, summary and a "Learn more" link, under a two-part heading. Previous and next buttons appear only when a row overflows, and each row is a named, keyboard-scrollable region. The hero is left-aligned, and its headline, rotating words and buttons are translated in all 34 locales.
+- **/projects/ has a page title that matches its headline**: "Open Source for Banks: ISO 20022 & Post-Quantum Libraries", translated in every locale. The old title, "Innovative and Creative Solutions Built with Open Source", matched neither the headline nor any product keyword.
+- **Every middle column is as wide as the header**: article bodies, summaries, tables, forms and the newsletter form span the header's content width on every page, with no narrower reading measure. `column-width.mjs` checks 15 pages at 5 widths, and the design-system gate's prose rule now requires both header edges.
+- **The home page reads correctly in Reader View**: the hero is inside `<main>` and opens it with the H1, and the audience selector is marked as complementary. Readability keeps 86 % to 87 % of the home page text in English, French and Arabic.
+- **Home page copy is translated in every locale** (`_data/i18n/*/home_patches.json`): the headline, credentials, captions, video labels, publication blurbs and sidebar no longer fall back to English.
+- **Five languages, thirty retired** (ADR-0015): English, French, German, Spanish and Japanese stay. Every URL under the thirty retired prefixes answers `410 Gone` with `X-Robots-Tag: noindex`. English and French are indexed; German, Spanish and Japanese stay `noindex` until a native reader has checked them.
+- **/library/ moves to /topics/** with a 301 in every language; `check_url_freeze.py` reports a pure slug swap as a notice, not a URL move.
+- **French is reviewed end to end**: 12 articles retranslated and 8 fixed by hand, then every static page (contact form restored, terms, about, accessibility, suite and tags retranslated) and the chrome around them.
+- **German, Spanish and Japanese pass the review**: 11, 12 and 44 articles retranslated, plus hand fixes; the crossed 2026-06-20 and 2026-06-25 slug pairs are uncrossed with no URL change.
+- **No em dash anywhere**: 3,800 files and every page of the built site, in every language, including the Japanese horizontal bar. Sigstore bundles keep theirs, because their signed format requires it.
+- **Research PDFs say they are in English** on every locale page, and the proof-rail date is written in the page's language.
+
+### Fixed
+
+- **Home bands no longer scroll sideways**: the full-width bands were sized with `100vw`, which includes a classic scrollbar, so they overflowed by half its width on desktop browsers. They now use `100cqw` from the root container.
+- **The latest-stories rail stays in the column at 3840 px**: its end padding came from the viewport, so on very wide screens it exceeded the column and the rail spread past the header's right edge. The padding is now the column width minus one card.
+- **Topic hub spacing is on the 4 px grid**: the fluid paddings of the topic hub resolved to fractional pixels.
+- **The design-system gate checks the current home markup**: its intro, frame and heading rules selected a class the home layout no longer has, so they had stopped running.
+- **`make coverage` no longer rewrites committed source** (`tests/validation/coverage-build.sh`): it ran `gen_layouts`, `gen_articles` and `gen_papers` against the working tree, and they replaced `_layouts/`, `_posts/articles.md` and the home page's publication cards with their own stale templates (an e-mail form sent by GET, among others). They now run only inside the unit suite's disposable clone, and the script fails if any tracked file outside `public/` changes during the run. It also reads the coverage config from `pyproject.toml`: the `.coveragerc` it wrote shadowed it, dropped the `__main__` exclusion and reported 59 false misses.
+- **Mermaid diagrams render under the strict CSP** in light and dark, with no black shapes or clipped labels, and diagram pages no longer widen `style-src`.
+- **Every redirect page is `noindex`**, including the `/fr/<english-slug>/` stubs.
+- **The case-study breadcrumb names Insights**, as the menu does.
+- **Dependencies**: `semver` is pinned past GHSA-rfgr-cjwv-66j6 (ReDoS) in the Lighthouse tooling, and two CodeQL findings are cleared.
+
 ## [0.0.83] - 2026-12-12
 
 ### Fixed

@@ -1,21 +1,21 @@
 {
-  "_comment": "DRAFT inline chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "_comment": "DRAFT inline chrome patches: DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"הרשמה לניוזלטר\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — פתקי מחקר על תשלומים, AI וקריפטוגרפיה פוסט-קוונטית. ללא ספאם."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: פתקי מחקר על תשלומים, AI וקריפטוגרפיה פוסט-קוונטית. ללא ספאם."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"atah@bank.co.il\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"הרשמה לניוזלטר — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"הרשמה לניוזלטר · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"דף הבית של Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/he/aleynu/index.html\">אודות</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/he/mechkar/index.html\">ניירות עמדה ודוחות</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/he/mikrey-vohan/index.html\">מקרי בוחן מהעולם האמיתי</a></li>"
     ],
     [

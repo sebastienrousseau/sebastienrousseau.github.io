@@ -5,7 +5,7 @@
 
 The corpus had a median of 2 unique internal links per article inside
 <main>, 65 % of articles below three, and zero contextual in-prose links on
-the pages sampled — while averaging 8 outbound links each.
+the pages sampled, while averaging 8 outbound links each.
 """
 
 from __future__ import annotations
@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "postbuild"))
 
 from postbuild_lib.internal_links import (
     _alias_patterns,
+    _text_ranges,
     alias_to_canonical,
     canonicalise_absolute_self_links,
     inject_contextual_links,
@@ -111,6 +112,18 @@ def test_paragraph_with_an_existing_link_is_skipped() -> None:
 def test_code_is_never_linked() -> None:
     html = _page("<p>Run <code>DORA</code> in the shell to see it.</p>")
     assert inject_contextual_links(PAGE, html, CORPUS, TAXONOMY, public=PUBLIC) == html
+
+
+def test_image_alt_text_is_never_rewritten_as_html() -> None:
+    html = _page('<p><img src="/chart.webp" alt="DORA readiness"></p>')
+    assert inject_contextual_links(PAGE, html, CORPUS, TAXONOMY, public=PUBLIC) == html
+
+
+def test_contextual_link_targets_visible_text_after_an_attribute() -> None:
+    html = _page('<p><span title="DORA > a checklist">Read more</span>: DORA applies.</p>')
+    out = inject_contextual_links(PAGE, html, CORPUS, TAXONOMY, public=PUBLIC)
+    assert '<span title="DORA > a checklist">Read more</span>' in out
+    assert _anchors(out) == [("/2026-08-03-cra-reporting/", "DORA")]
 
 
 def test_lead_aside_is_skipped() -> None:
@@ -343,6 +356,33 @@ def test_cluster_block_prefers_article_close_over_main_close() -> None:
     assert out.index("cluster-links") < out.index("</article>")
 
 
+def test_cluster_block_without_strip_or_article_stays_in_the_column() -> None:
+    """A page with no related-reading strip and no <article> (the Arabic
+    acid-jazz translation) put the block after the column's </div>, so the
+    prev/next pass that inserts before that </div> found no anchor."""
+    html = (
+        '<html lang="en-GB"><body><main><div class="post"><p>Body.</p>'
+        '<aside class="lead">Lead.</aside></div></main></body></html>'
+    )
+    out = inject_related_cluster(PAGE, html, CORPUS, public=PUBLIC)
+    assert out.index('<nav class="cluster-links"') < out.index("</div></main>")
+    assert out.endswith("</nav></div></main></body></html>")
+
+
+def test_cluster_block_skips_asides_after_the_column() -> None:
+    html = (
+        '<html lang="en-GB"><body><main><div class="post"><p>Body.</p></div>'
+        '<aside class="rail">Rail.</aside></main></body></html>'
+    )
+    out = inject_related_cluster(PAGE, html, CORPUS, public=PUBLIC)
+    assert out.index("cluster-links") < out.index('</div><aside class="rail">')
+
+
+def test_text_ranges_keep_text_after_the_last_tag() -> None:
+    assert _text_ranges("a<b>c</b>d") == [(0, 1), (4, 5), (9, 10)]
+    assert _text_ranges("<p>x</p>") == [(3, 4)]
+
+
 def test_cluster_block_follows_the_related_reading_strip_not_its_first_card() -> None:
     """Dated articles have no outer <article>: the first </article> on the
     page closes the first card of the related-reading grid, so the block
@@ -403,7 +443,7 @@ def test_cluster_block_skips_locale_pages() -> None:
 #
 # The linker is English-only for *contextual* links: locale prose is a
 # translation, so the English alias vocabulary does not appear in it. But the
-# cluster block is just links, and it was skipping locales too — leaving 3,536
+# cluster block is just links, and it was skipping locales too: leaving 3,536
 # of 3,640 dated pages (97.1 %) with no internal links at all, while the
 # English median read 16. Relevance is still ranked on the English tag graph;
 # only the presentation is localised.

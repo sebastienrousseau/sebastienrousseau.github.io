@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ìsanwó alábòójútó 2026, ìsanwó AI agent, Mastercard Agent Pay, ìsanwó AI Rabobank, AP2, A2A, x402, MCP, machine payments protocol, àṣẹ ìfọwọ́sí ìsanwó, Regulation E, EFTA, ojúṣe ìsanwó, ète tí a lè jẹ́rìí sí, ìṣe àmì-tókènì, kọ́kọ́rọ́ ìwọlé, UX báńkì, ìṣòwò AI"
 language: "yo"
-excerpt: "Ìsanwó alábòójútó kọjá láti inú èrò sí ìṣòwò alààyè ní 2026 — Mastercard àti Rabobank ṣe ìsanwó AI agent ní Netherlands nípasẹ̀ Agent Pay, àwọn àṣẹ cryptographic onírúurú AP2 ń farahàn, HM Treasury sì sọ pé ìlànà iṣẹ́ ìsanwó gbọ́dọ̀ bá ipò mu. Ìbéèrè ìgbékalẹ̀ báńkì ni àṣẹ ìfọwọ́sí, ìdánimọ̀, ojúṣe, àti ẹ̀rí ṣáájú ìpinnu owó."
+excerpt: "Ìsanwó alábòójútó kọjá láti inú èrò sí ìṣòwò alààyè ní 2026: Mastercard àti Rabobank ṣe ìsanwó AI agent ní Netherlands nípasẹ̀ Agent Pay, àwọn àṣẹ cryptographic onírúurú AP2 ń farahàn, HM Treasury sì sọ pé ìlànà iṣẹ́ ìsanwó gbọ́dọ̀ bá ipò mu. Ìbéèrè ìgbékalẹ̀ báńkì ni àṣẹ ìfọwọ́sí, ìdánimọ̀, ojúṣe, àti ẹ̀rí ṣáájú ìpinnu owó."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "yo_NG"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Ìsanwó Alábòójútó nínú Báńkì 2026: Àṣẹ Ìfọwọ́sí àti Ojúṣe"
 short_name: "sebastienrousseau"
-subtitle: "Ìsanwó alábòójútó ń yí UX ìsanwó padà láti ìṣòwò ti ènìyàn tẹ̀ sí ìṣiṣẹ́ AI tí a fún ní àṣẹ, tí ó ní ààlà, tí ó sì lè jẹ́ àyẹ̀wò — ó ń fipá mú àwọn báńkì láti tún àṣẹ ìfọwọ́sí, ìjẹ́rìí, ìmúdájú ìjà, àti ojúṣe ṣe."
+subtitle: "Ìsanwó alábòójútó ń yí UX ìsanwó padà láti ìṣòwò ti ènìyàn tẹ̀ sí ìṣiṣẹ́ AI tí a fún ní àṣẹ, tí ó ní ààlà, tí ó sì lè jẹ́ àyẹ̀wò: ó ń fipá mú àwọn báńkì láti tún àṣẹ ìfọwọ́sí, ìjẹ́rìí, ìmúdájú ìjà, àti ojúṣe ṣe."
 tags: "ìsanwó alábòójútó, AI payments, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, ète tí a lè jẹ́rìí sí, àṣẹ ìfọwọ́sí, ojúṣe, Regulation E, EFTA, ìṣètokenì, kọ́kọ́rọ́ ìwọlé, UX ìsanwó, ìṣẹ̀dá báńkì, ISO 20022, DORA, ìsirò ìpamọ́ lẹ́yìn quantum, quantum computing, AI, stablecoins, tokenised deposits, ìsanwó kọjá-ààlà"
 theme-color: "0, 83, 191"
 title: "Ìsanwó Alábòójútó nínú Báńkì: Àṣẹ Ìfọwọ́sí, Ojúṣe, UX Ìsanwó 2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àwòṣe ìsanwó alábòójútó 2026 — àwọn àṣẹ ìfọwọ́sí, ète tí a lè jẹ́rìí sí, ojúṣe, ààbò àmì-káàdì, àwọn protocol ìsanwó AI, àti ìyípadà UX báńkì láti tẹ̀-láti-san sí ìṣiṣẹ́ tí a fún ní àṣẹ."
+item_description: "Àwòṣe ìsanwó alábòójútó 2026: àwọn àṣẹ ìfọwọ́sí, ète tí a lè jẹ́rìí sí, ojúṣe, ààbò àmì-káàdì, àwọn protocol ìsanwó AI, àti ìyípadà UX báńkì láti tẹ̀-láti-san sí ìṣiṣẹ́ tí a fún ní àṣẹ."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àwòṣe ìsanwó alábòójútó 2026 — àwọn àṣẹ ìfọwọ́sí, ète tí a lè jẹ́rìí sí, ojúṣe, ààbò àmì-káàdì, àwọn protocol ìsanwó AI, àti ìyípadà UX báńkì láti tẹ̀-láti-san sí ìṣiṣẹ́ tí a fún ní àṣẹ."
+twitter_description: "Àwòṣe ìsanwó alábòójútó 2026: àwọn àṣẹ ìfọwọ́sí, ète tí a lè jẹ́rìí sí, ojúṣe, ààbò àmì-káàdì, àwọn protocol ìsanwó AI, àti ìyípadà UX báńkì láti tẹ̀-láti-san sí ìṣiṣẹ́ tí a fún ní àṣẹ."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìsanwó alábòójútó (agentic payments) ní 2026 kì í ṣe èrò mọ́: Mastercard àti Rabobank ṣe ìṣòwò alààyè ní Netherlands nínú èyí tí AI agent kan bẹ̀rẹ̀ ìsanwó nípasẹ̀ Mastercard Agent Pay láìfọwọ́kan dátà káàdì rárá. Àwọn àṣẹ cryptographic onírúurú AP2, x402, A2A, MCP àti MPP ń farahàn gẹ́gẹ́ bí ìpele protocol, nígbà tí EFTA, Regulation E, àti òfin iṣẹ́-ìsanwó UK kò ì tí ì gba àtúnṣe fún àwọn ìṣòwò agent aládàáṣe. Báyìí àwọn báńkì nílò ìgbékalẹ̀ àṣẹ ìfọwọ́sí + ìdánimọ̀ + ojúṣe tí ó ń mú ẹ̀rí ṣáájú ìpinnu jáde — kì í ṣe ìgbèjà ìjà lẹ́yìn-ọ̀rọ̀.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìsanwó alábòójútó (agentic payments) ní 2026 kì í ṣe èrò mọ́: Mastercard àti Rabobank ṣe ìṣòwò alààyè ní Netherlands nínú èyí tí AI agent kan bẹ̀rẹ̀ ìsanwó nípasẹ̀ Mastercard Agent Pay láìfọwọ́kan dátà káàdì rárá. Àwọn àṣẹ cryptographic onírúurú AP2, x402, A2A, MCP àti MPP ń farahàn gẹ́gẹ́ bí ìpele protocol, nígbà tí EFTA, Regulation E, àti òfin iṣẹ́-ìsanwó UK kò ì tí ì gba àtúnṣe fún àwọn ìṣòwò agent aládàáṣe. Báyìí àwọn báńkì nílò ìgbékalẹ̀ àṣẹ ìfọwọ́sí + ìdánimọ̀ + ojúṣe tí ó ń mú ẹ̀rí ṣáájú ìpinnu jáde: kì í ṣe ìgbèjà ìjà lẹ́yìn-ọ̀rọ̀.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Àwọn àmì ọjà àkọ́kọ́ ti wà láàyè.</strong> Mastercard + Rabobank parí ìsanwó AI agent ní Netherlands; a dí agent náà lọ́wọ́ láti wọlé sí dátà káàdì tààrà, a sì kọ àṣẹ ìfọwọ́sí oníbàárà sílẹ̀ ṣáájú ìṣiṣẹ́.</li>
-  <li><strong>Àṣẹ ìfọwọ́sí ń di kókó báńkì pàtàkì.</strong> Àwọn iwèé-ẹ̀rí, tókènì, àti ààyè ìwọlé sí àkáǹtì kò mọ́ ète mọ́ — àwọn àṣẹ cryptographic onírúurú AP2 ń kọ ìtọ́ni tí ó ní ààlà + ìfọwọ́sí ìkẹyìn sílẹ̀ gẹ́gẹ́ bí ẹ̀rí àyẹ̀wò.</li>
+  <li><strong>Àṣẹ ìfọwọ́sí ń di kókó báńkì pàtàkì.</strong> Àwọn iwèé-ẹ̀rí, tókènì, àti ààyè ìwọlé sí àkáǹtì kò mọ́ ète mọ́: àwọn àṣẹ cryptographic onírúurú AP2 ń kọ ìtọ́ni tí ó ní ààlà + ìfọwọ́sí ìkẹyìn sílẹ̀ gẹ́gẹ́ bí ẹ̀rí àyẹ̀wò.</li>
   <li><strong>Ojúṣe kò tíì ní ìdáhùn.</strong> EFTA / Regulation E / òfin ìsanwó UK tí ó wà náà rò pé olùpinnu jẹ́ ènìyàn; ìbéèrè bóyá fífún agent ní ààyè àkáǹtì jẹ́ àṣẹ tòótọ́ ṣì wà ní ṣíṣí.</li>
-  <li><strong>Ìlànà UK ń lọ.</strong> HM Treasury yóò ṣe ìjùmọ̀sọ̀rọ̀ lórí ṣíṣe ìfìnúfọ̀nú gbígba AI agent láti ṣe ìsanwó fún àwọn oníbàárà àti àwọn ilé-iṣẹ́ — ìsanwó alábòójútó ń wọ inú ìlànà ìsanwó pàtàkì, kì í ṣe sandbox AI.</li>
-  <li><strong>UX tuntun jẹ́ tí a fi lélẹ̀, kì í ṣe tẹ̀-láti-san.</strong> Ìbáṣepọ̀ agent-sí-oníṣòwò, àṣẹ tí ó ní ààlà, àwọn iwèé-ẹ̀rí tókènì, kọ́kọ́rọ́ ìwọlé (passkeys), opin ìnáwó, àti ẹ̀rí ìjà tí a ṣe ṣáájú kí owó tó rin — báńkì tí kò lè jẹ́rìí ìdánimọ̀ agent àti ààlà àṣẹ kò gbọ́dọ̀ jẹ́ kí ìsanwó parí.</li>
+  <li><strong>Ìlànà UK ń lọ.</strong> HM Treasury yóò ṣe ìjùmọ̀sọ̀rọ̀ lórí ṣíṣe ìfìnúfọ̀nú gbígba AI agent láti ṣe ìsanwó fún àwọn oníbàárà àti àwọn ilé-iṣẹ́: ìsanwó alábòójútó ń wọ inú ìlànà ìsanwó pàtàkì, kì í ṣe sandbox AI.</li>
+  <li><strong>UX tuntun jẹ́ tí a fi lélẹ̀, kì í ṣe tẹ̀-láti-san.</strong> Ìbáṣepọ̀ agent-sí-oníṣòwò, àṣẹ tí ó ní ààlà, àwọn iwèé-ẹ̀rí tókènì, kọ́kọ́rọ́ ìwọlé (passkeys), opin ìnáwó, àti ẹ̀rí ìjà tí a ṣe ṣáájú kí owó tó rin: báńkì tí kò lè jẹ́rìí ìdánimọ̀ agent àti ààlà àṣẹ kò gbọ́dọ̀ jẹ́ kí ìsanwó parí.</li>
 </ul>
 </aside>
 <!-- lead-end -->

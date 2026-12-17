@@ -1,5 +1,5 @@
 {
-  "_comment": "Thai home patches — DRAFT pending native review.",
+  "_comment": "Thai home patches: DRAFT pending native review.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -31,7 +31,7 @@
     ],
     [
       ">Browse all projects<",
-      ">Ver todos los khrong-kan<"
+      ">ดูโครงการทั้งหมด<"
     ],
     [
       ">See the post-quantum primitives <span",
@@ -138,12 +138,12 @@
       ">งานวิจัยและงานเขียนล่าสุดเกี่ยวกับการเข้ารหัสที่ทนต่อควอนตัม การย้าย ISO 20022 และอนาคตของการชำระเงินขายส่ง<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoin ไม่สามารถจ่ายผลตอบแทนตาม GENIUS Act ได้ การลงทะเบียน BRSRV และ BSTBL ของ BlackRock แสดงให้เห็นทางอ้อม: กองทุนตลาดเงินแบบโทเค็นที่ทำงานควบคู่ไปกับ stablecoin ที่อยู่ภายใต้การกำกับดูแลเพื่อมอบผลตอบแทนผ่านรางที่อยู่ติดกันและเป็นไปตามข้อกำหนด</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
-      "<p class=newsroom-excerpt>El riesgo cuántico ha pasado de curiosidad investigadora a mandato regulatorio activo. Con la hoja de ruta del G7 publicada en มกราคม de 2026 y el BIS Project Leap demostrando viabilidad en sishua-kho de pago en producción, la pregunta en el consejo ya no es si migrar.</p>"
+      "<p class=newsroom-excerpt>ความเสี่ยงด้านควอนตัมได้เปลี่ยนจากประเด็นที่น่าสนใจในงานวิจัยไปเป็นข้อกำหนดด้านการกำกับดูแลที่มีผลจริงแล้ว ด้วยแผนงานของ G7 ที่เผยแพร่ในเดือนมกราคม 2026 และ BIS Project Leap ที่พิสูจน์ความเป็นไปได้ในระบบการชำระเงินที่ใช้งานจริง คำถามระดับคณะกรรมการจึงไม่ใช่ว่าจะย้ายระบบหรือไม่อีกต่อไป</p>"
     ],
     [
       "<p class=newsroom-excerpt>From November 2026, SWIFT CBPR\\+ rejects unstructured postal addresses in cross-border payment messages\\. Six months out, 65% of pacs\\.008 messages still ship non-compliant addresses and 44% of banks remain behind on the remediation programme\\.</p>",
@@ -191,7 +191,7 @@
     ],
     [
       "<h2 class=ap-foot-title>Work</h2>",
-      "<h2 class=ap-foot-title>Actividad</h2>"
+      "<h2 class=ap-foot-title>ผลงาน</h2>"
     ],
     [
       "<h2 class=ap-foot-title>Reach</h2>",
@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">บทสรุปรายเดือนสำหรับสถาปนิกระบบธนาคารระดับอาวุโส</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI การชำระเงิน และความปลอดภัยควอนตัม อธิบายอย่างชัดเจน</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">สำรวจไลบรารี ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">สำรวจไลบรารี ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">ดูองค์ประกอบพื้นฐานการเข้ารหัสหลังควอนตัม"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">ดูเครื่องมือ"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">ดูบันทึกการเปลี่ยนแปลง"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">ปกป้องอนาคตของธนาคาร</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">ผู้จัดการผลิตภัณฑ์อาวุโส การชำระเงินขายส่งและ API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">สมาชิกคณะทำงานด้านความปลอดภัยควอนตัมของ EPAA</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">ลอนดอน · เวลา UTC/BST แบบเรียลไทม์ · แลตทิซ NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">การชำระเงินที่ทนต่อควอนตัม</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">จากการตระหนักรู้สู่การลงมือทำ</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">บน Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">สามสิ่งพิมพ์ หนึ่งโต๊ะทำงาน</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">บทความทุกชิ้นที่นี่เผยแพร่บน Medium ด้วย ในสิ่งพิมพ์ตามสาขาของบทความนั้น พร้อมลิงก์กลับมายังต้นฉบับ</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">สิ่งพิมพ์บน Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">AI แบบเอเจนต์ ความเสี่ยงด้านโมเดล และธรรมาภิบาล AI สำหรับธนาคารและการชำระเงิน ทุกบทความที่นั่นมีลิงก์กลับมายังต้นฉบับที่นี่</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">การเข้ารหัสหลังควอนตัม ความคล่องตัวด้านการเข้ารหัส และการชำระเงินที่ทนต่อควอนตัม ทุกบทความที่นั่นมีลิงก์กลับมายังต้นฉบับที่นี่</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">แพลตฟอร์มคลาวด์เนทีฟ ความยืดหยุ่นตาม DORA และโครงสร้างพื้นฐานธนาคารแบบโอเพนซอร์ส ทุกบทความที่นั่นมีลิงก์กลับมายังต้นฉบับที่นี่</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">ที่อยู่อีเมล</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">ผู้เชี่ยวชาญด้าน AI ธนาคาร และบริการทางการเงิน · ผู้จัดการผลิตภัณฑ์อาวุโส การชำระเงินขายส่งและ API ที่ HSBC Commercial &amp; Investment Bank · AI ประยุกต์ · ISO 20022 · การเข้ารหัสหลังควอนตัม</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">ลอนดอน สหราชอาณาจักร</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · ลอนดอน</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">การตรวจสอบสถานะด้าน AI · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"หยุดวิดีโอชั่วคราว\" data-label-play=\"เล่นวิดีโอ\" hidden>หยุดวิดีโอชั่วคราว</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">เอกสารฉบับต่อเนื่องเมื่อเดือนพฤศจิกายน 2026 <em>From Awareness to Action</em> ระบุสิ่งที่การเตรียมความพร้อมต้องมีในขณะนี้ ได้แก่ ผู้บริหารที่รับผิดชอบ การประเมินเบื้องต้นในขอบเขตจำกัด และกระแสการชำระเงินหนึ่งรายการที่ติดตามตั้งแต่ต้นจนจบ</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "ผู้สร้าง<a href=\"\\g<1>\">แพ็กเกจโอเพนซอร์ส \\g<2> รายการ</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">วิดีโอโดย \\g<1> จาก \\g<2></p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> บทความบน Medium</p>"
     ]
   ]
 }

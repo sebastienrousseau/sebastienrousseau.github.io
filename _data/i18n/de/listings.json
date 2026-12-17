@@ -13,7 +13,13 @@
     "paginationAria": "Seitennummerierung",
     "emptyState": "Keine Artikel entsprechen den aktuellen Filtern.",
     "previous": "Zurück",
-    "next": "Weiter"
+    "next": "Weiter",
+    "description": "Artikel von Sebastien Rousseau über KI, Zahlungsverkehr, Post-Quanten-Kryptografie und die Technologie des Bankwesens.",
+    "yearHeading": "Artikel aus {year}",
+    "allArticles": "Alle Artikel",
+    "yearCount": "{count} Artikel",
+    "yearAria": "Im Jahr {year} veröffentlichte Artikel",
+    "yearDescription": "Alle Artikel, die Sebastien Rousseau {year} veröffentlicht hat: {count} Artikel über KI, Zahlungsverkehr, Post-Quanten-Kryptografie und Banktechnologie."
   },
   "pillars": {
     "ai": "Angewandte KI",
@@ -21,6 +27,7 @@
     "infra": "Infrastruktur & Kryptografie",
     "policy": "Politik & Resilienz",
     "open-source": "Open Source",
-    "leadership": "Bankenführung"
+    "leadership": "Bankenführung",
+    "culture": "Kultur und Gesellschaft"
   }
 }

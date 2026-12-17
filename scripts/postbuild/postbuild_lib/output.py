@@ -25,28 +25,28 @@ from _frontmatter import parse_frontmatter as _shared_parse_frontmatter
 
 
 def _all_active_non_en_langs() -> list[str]:
-    """Locally-scoped copy of the helper defined in postbuild.py — keeps
+    """Locally-scoped copy of the helper defined in postbuild.py: keeps
     this module independent of the orchestrator."""
     return [lg.code for lg in _lr.LANGUAGES if lg.active and lg.code != "en"]
 
 
 # ---------------------------------------------------------------------------
-# 6a. robots.txt — explicit per-category crawler stance
+# 6a. robots.txt: explicit per-category crawler stance
 # ---------------------------------------------------------------------------
 #
 # Default robots.txt that SSG emits is just "User-agent: *" + Sitemap. We
 # replace it with an explicit per-bot taxonomy so each crawler family
 # (search / social preview / AI retrieval / AI training / SEO audit) can
-# be addressed and reasoned about independently — and so the stance is
+# be addressed and reasoned about independently, and so the stance is
 # legible to humans, not just bots.
 #
 # Current stance: ALLOW everywhere. Goal is broad LLM citation under the
 # CC BY-4.0 license posted at /about/#bot-policy. Flip any block to
-# `Disallow: /` to opt out per-bot — the categorisation makes the
+# `Disallow: /` to opt out per-bot, the categorisation makes the
 # trade-off visible at the point of decision.
 ROBOTS_BODY = """# Crawler policy for sebastienrousseau.com
 # Human-readable version: https://sebastienrousseau.com/about/#bot-policy
-# License of crawled content: CC BY-4.0 — attribution required.
+# License of crawled content: CC BY-4.0: attribution required.
 
 User-agent: *
 Allow: /
@@ -171,11 +171,11 @@ Allow: /
 {sitemaps}
 
 # -- Machine-readable surfaces ---------------------------------------------
-# llms.txt        — navigation index for LLM ingestion (llmstxt.org)
-# llms-ctx.txt    — compact agent-context format (URLs + one-line context)
-# llms-full.txt   — full article corpus, navigation-stripped
-# api/agents/     — JSON API: posts, topics, person, organization
-# Bot policy      — https://sebastienrousseau.com/about/#bot-policy
+# llms.txt: navigation index for LLM ingestion (llmstxt.org)
+# llms-ctx.txt: compact agent-context format (URLs + one-line context)
+# llms-full.txt (full article corpus, navigation-stripped
+# api/agents/) JSON API: posts, topics, person, organization
+# Bot policy: https://sebastienrousseau.com/about/#bot-policy
 
 # llms.txt:       https://sebastienrousseau.com/llms.txt
 # llms-ctx.txt:   https://sebastienrousseau.com/llms-ctx.txt
@@ -192,7 +192,7 @@ ROBOTS_BODY = ROBOTS_BODY.replace("\nAllow: /\n", "\nAllow: /\nDisallow: /cdn-cg
 
 # Locales whose news sitemap is advertised in robots.txt. A Google News
 # sitemap only does anything for a property approved in Publisher Center, so
-# advertising an unapproved locale is inert — this is an editorial list, not a
+# advertising an unapproved locale is inert: this is an editorial list, not a
 # completeness one. "" is the English root.
 #
 # It is a *filter* over what the build actually produced, not a list of URLs.
@@ -209,7 +209,7 @@ def _news_sitemap_lines(public: Path, origin: str = "https://sebastienrousseau.c
     lines = [f"Sitemap: {origin}/sitemap.xml"]
     for loc in sorted(NEWS_SITEMAP_LOCALES):
         rel = "news-sitemap.xml" if not loc else f"{loc}/news-sitemap.xml"
-        # Existence only — deliberately not emptiness. The English root news
+        # Existence only: deliberately not emptiness. The English root news
         # sitemap is legitimately empty whenever nothing was published in the
         # last 48 h, which is the correct state for a Google News sitemap, and
         # filtering on <url> would drop precisely the compliant one while
@@ -230,7 +230,7 @@ def write_robots(public: Path) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# 6a-iii. CNAME — force a bare hostname
+# 6a-iii. CNAME: force a bare hostname
 # ---------------------------------------------------------------------------
 #
 # GitHub Pages reads public/CNAME to learn the custom domain, and the file
@@ -239,8 +239,8 @@ def write_robots(public: Path) -> bool:
 #
 #     sebastienrousseau.com 3600 IN CNAME www.sebastienrousseau.com
 #
-# Pages currently tolerates that — it takes the first token, which is why
-# the API still reports cname=sebastienrousseau.com — but it re-reads the
+# Pages currently tolerates that: it takes the first token, which is why
+# the API still reports cname=sebastienrousseau.com, but it re-reads the
 # file on every deploy, and a malformed value is a bad thing to leave
 # sitting under a domain whose certificate is issued off that setting.
 # Normalise to the first token so what we publish says exactly what we
@@ -266,13 +266,13 @@ def normalise_cname(public: Path) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# 6a-ii. humans.txt + security.txt — copy the source files into public/
+# 6a-ii. humans.txt + security.txt: copy the source files into public/
 # ---------------------------------------------------------------------------
 #
 # Static Site Generator emits empty placeholder humans.txt + security.txt at the site root
 # regardless of source. The canonical RFC-9116 disclosure file lives at
 # /.well-known/security.txt and the human-readable colophon at /humans.txt
-# — both authored in the repo root. This pass copies them through so they
+# both authored in the repo root. This pass copies them through so they
 # survive the SSG's auxiliary-file emission. Idempotent.
 
 
@@ -302,7 +302,7 @@ def write_security_txt(public: Path, source_root: Path) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# 6b. llms.txt — structured directory for AI crawlers
+# 6b. llms.txt: structured directory for AI crawlers
 # ---------------------------------------------------------------------------
 
 
@@ -327,13 +327,13 @@ def _dataset_lines(base: str) -> list[str]:
     if not entries:
         return []
     lines = [
-        f"- [/data/<slug>.json]({base}/data/{entries[0]['slug']}.json) — the scoring "
+        f"- [/data/<slug>.json]({base}/data/{entries[0]['slug']}.json): the scoring "
         f"framework behind each index and scorecard article, as JSON "
         f"({len(entries)} today); `.csv` alongside each. Described on the article "
         f"page as schema.org Dataset with variableMeasured and both distributions."
     ]
     lines.extend(
-        f"- [{entry['name']}]({base}/data/{entry['slug']}.json) — "
+        f"- [{entry['name']}]({base}/data/{entry['slug']}.json): "
         f"{len(entry.get('variables', []))} measured variables."
         for entry in entries
     )
@@ -341,7 +341,7 @@ def _dataset_lines(base: str) -> list[str]:
 
 
 def build_llms_txt() -> str:
-    """Render llms.txt — a curated index designed for LLM consumption.
+    """Render llms.txt: a curated index designed for LLM consumption.
     Format: H1 site name + summary, then bulleted sections for the
     canonical entry points (home, articles, papers, projects, topics,
     about, contact).
@@ -354,27 +354,27 @@ def build_llms_txt() -> str:
     out.append("")
     out.append("## Canonical entry points")
     out.append("")
-    out.append(f"- [Home]({base}/) — landing page with the latest research and projects.")
+    out.append(f"- [Home]({base}/): landing page with the latest research and projects.")
     out.append(
-        f"- [About]({base}/about/) — full biography, professional history, areas of expertise."
+        f"- [About]({base}/about/): full biography, professional history, areas of expertise."
     )
     out.append(
-        f"- [Articles]({base}/articles/) — research notes on quantum-safe cryptography, ISO 20022, applied AI, wholesale payments."
+        f"- [Articles]({base}/articles/): research notes on quantum-safe cryptography, ISO 20022, applied AI, wholesale payments."
     )
     out.append(
-        f"- [Research]({base}/research/) — industry white papers, peer-reviewed analysis, regulatory submissions."
+        f"- [Research]({base}/research/): industry white papers, peer-reviewed analysis, regulatory submissions."
     )
     out.append(
-        f"- [Projects]({base}/projects/) — open-source Python and Rust libraries for payments, post-quantum crypto, AI tooling."
+        f"- [Projects]({base}/projects/): open-source Python and Rust libraries for payments, post-quantum crypto, AI tooling."
     )
     out.append(
-        f"- [Topics]({base}/topics/) — topic hubs: post-quantum, ISO 20022, applied AI, Rust, blockchain."
+        f"- [Topics]({base}/topics/): topic hubs: post-quantum, ISO 20022, applied AI, Rust, blockchain."
     )
     out.append(
-        f"- [Playlists]({base}/playlists/) — curated music libraries for deep work and engineering flow."
+        f"- [Playlists]({base}/playlists/): curated music libraries for deep work and engineering flow."
     )
     out.append(
-        f"- [Contact]({base}/contact/) — professional contact form for consulting, speaking, advisory engagements."
+        f"- [Contact]({base}/contact/): professional contact form for consulting, speaking, advisory engagements."
     )
     out.append("")
     out.append("## Feeds")
@@ -390,33 +390,33 @@ def build_llms_txt() -> str:
     out.append("## RAG corpus + oEmbed (machine-readable surfaces)")
     out.append("")
     out.append(
-        f"- [/feed.jsonl]({base}/feed.jsonl) — full editorial corpus, "
+        f"- [/feed.jsonl]({base}/feed.jsonl): full editorial corpus, "
         f"newline-delimited JSON, one record per article with title, "
         f"summary, body_markdown, body_text, tags, pillars, license."
     )
     out.append(
-        f"- [/tags/<slug>/feed.jsonl]({base}/tags/iso-20022/feed.jsonl) — "
+        f"- [/tags/<slug>/feed.jsonl]({base}/tags/iso-20022/feed.jsonl): "
         f"per-canonical-tag subsets (51 tags today; substitute any "
         f"canonical slug from taxonomy.yml)."
     )
     out.append(
-        f"- [/oembed/<slug>.json]({base}/oembed/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026.json) — "
+        f"- [/oembed/<slug>.json]({base}/oembed/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026.json): "
         f"static oEmbed metadata per article. Notion / Discord / Slack / "
         f"WordPress / Atlassian consume this directly."
     )
     out.extend(_dataset_lines(base))
     out.append(
-        "- [/tags/](https://sebastienrousseau.com/tags/) — curated "
+        "- [/tags/](https://sebastienrousseau.com/tags/): curated "
         "6-pillar editorial cover with featured tags and per-tag "
         "collapsible article lists."
     )
     out.append(
-        f"- [/categories/<pillar>/]({base}/categories/ai/) — per-pillar "
+        f"- [/categories/<pillar>/]({base}/categories/ai/): per-pillar "
         f"landing pages (ai, payments, infra, policy, open-source, "
         f"leadership) with the tags + recent articles in each."
     )
     out.append(
-        f"- [/.well-known/ai.txt]({base}/.well-known/ai.txt) — AI usage "
+        f"- [/.well-known/ai.txt]({base}/.well-known/ai.txt): AI usage "
         f"policy (attribution + license terms)."
     )
     out.append("")
@@ -458,7 +458,7 @@ def write_llms_txt(public: Path) -> bool:
 
 
 def build_ai_txt() -> str:
-    """Render `/.well-known/ai.txt` (and `/ai.txt`) — AI usage & representation policy.
+    """Render `/.well-known/ai.txt` (and `/ai.txt`): AI usage & representation policy.
     Combines the emerging ai.txt convention (Substack, GitHub, IETF drafts) with
     AKQA-grade structured agentic governance blocks ([entity], [identity],
     [career_record], [representation], [permissions], [restrictions],
@@ -560,15 +560,15 @@ def build_ai_txt() -> str:
         "",
         "## Machine-readable surfaces",
         "",
-        f"- {base}/feed.jsonl                    — full editorial corpus, RAG-ready",
-        f"- {base}/tags/<slug>/feed.jsonl        — per-canonical-tag subsets",
-        f"- {base}/oembed/<slug>.json            — per-article oEmbed metadata",
-        f"- {base}/.well-known/ai.txt            — AI usage & representation policy",
-        f"- {base}/ai.txt                        — same policy at root for agent compat",
-        f"- {base}/.well-known/llm.txt           — LLM site index",
-        f"- {base}/llms.txt                      — same content at root for crawler compat",
-        f"- {base}/llms-ctx.txt                  — terse agent-context companion",
-        f"- {base}/llms-full.txt                 — full corpus dump as plain text",
+        f"- {base}/feed.jsonl: full editorial corpus, RAG-ready",
+        f"- {base}/tags/<slug>/feed.jsonl: per-canonical-tag subsets",
+        f"- {base}/oembed/<slug>.json: per-article oEmbed metadata",
+        f"- {base}/.well-known/ai.txt: AI usage & representation policy",
+        f"- {base}/ai.txt: same policy at root for agent compat",
+        f"- {base}/.well-known/llm.txt: LLM site index",
+        f"- {base}/llms.txt: same content at root for crawler compat",
+        f"- {base}/llms-ctx.txt: terse agent-context companion",
+        f"- {base}/llms-full.txt: full corpus dump as plain text",
         "",
     ]
     return "\n".join(lines)
@@ -589,13 +589,13 @@ def write_ai_txt(public: Path) -> bool:
 
 
 def build_llms_ctx_txt() -> str:
-    """Render llms-ctx.txt — the compact "agent context" companion to
+    """Render llms-ctx.txt: the compact "agent context" companion to
     llms.txt designed to drop directly into an LLM context window.
 
     Per the llmstxt.org convention, llms-ctx.txt strips marketing prose
     and groups the site's machine-readable surfaces into terse
     URL + one-line description pairs. The audience is a tool-using
-    agent that wants to know "where do I look?" — not a human reader.
+    agent that wants to know "where do I look?", not a human reader.
 
     Structure: site identity → primary content URLs → feeds / JSON
     endpoints → author profile → bot policy. Every line is either a
@@ -603,7 +603,7 @@ def build_llms_ctx_txt() -> str:
     """
     base = "https://sebastienrousseau.com"
     out: list[str] = []
-    out.append("# Sebastien Rousseau — agent context")
+    out.append("# Sebastien Rousseau · agent context")
     out.append("")
     out.append(
         "Compact reference for LLM/agent ingestion. URLs + one-line "
@@ -612,33 +612,31 @@ def build_llms_ctx_txt() -> str:
     )
     out.append("")
     out.append("## Content")
-    out.append(f"- {base}/                — Home: latest research and projects.")
-    out.append(f"- {base}/about/          — Biography, credentials (ORCID 0009-0005-1434-284X).")
-    out.append(f"- {base}/articles/       — Research notes: PQC, ISO 20022, payments, applied AI.")
+    out.append(f"- {base}/: Home: latest research and projects.")
+    out.append(f"- {base}/about/: Biography, credentials (ORCID 0009-0005-1434-284X).")
+    out.append(f"- {base}/articles/: Research notes: PQC, ISO 20022, payments, applied AI.")
+    out.append(f"- {base}/research/: White papers, peer-reviewed analysis, regulatory submissions.")
+    out.append(f"- {base}/projects/: Open-source Python and Rust libraries.")
     out.append(
-        f"- {base}/research/       — White papers, peer-reviewed analysis, regulatory submissions."
+        f"- {base}/topics/: Topic hubs: post-quantum, ISO 20022, applied AI, Rust, blockchain."
     )
-    out.append(f"- {base}/projects/       — Open-source Python and Rust libraries.")
-    out.append(
-        f"- {base}/topics/         — Topic hubs: post-quantum, ISO 20022, applied AI, Rust, blockchain."
-    )
-    out.append(f"- {base}/contact/        — Professional contact form.")
+    out.append(f"- {base}/contact/: Professional contact form.")
     out.append("")
     out.append("## Feeds")
-    out.append(f"- {base}/llms.txt        — Site directory (llmstxt.org navigation format).")
-    out.append(f"- {base}/llms-full.txt   — Full article corpus, navigation-stripped.")
-    out.append(f"- {base}/sitemap.xml     — All URLs, with hreflang per locale.")
-    out.append(f"- {base}/news-sitemap.xml — Last 48 h news entries.")
-    out.append(f"- {base}/rss.xml         — RSS feed.")
-    out.append(f"- {base}/atom.xml        — Atom feed.")
-    out.append(f"- {base}/feed.json       — JSON Feed 1.1.")
+    out.append(f"- {base}/llms.txt: Site directory (llmstxt.org navigation format).")
+    out.append(f"- {base}/llms-full.txt: Full article corpus, navigation-stripped.")
+    out.append(f"- {base}/sitemap.xml: All URLs, with hreflang per locale.")
+    out.append(f"- {base}/news-sitemap.xml: Last 48 h news entries.")
+    out.append(f"- {base}/rss.xml: RSS feed.")
+    out.append(f"- {base}/atom.xml: Atom feed.")
+    out.append(f"- {base}/feed.json: JSON Feed 1.1.")
     out.append("")
     out.append("## JSON API")
-    out.append(f"- {base}/api/agents/index.json        — Endpoint index + crawl policy.")
-    out.append(f"- {base}/api/agents/posts.json        — Every dated post with metadata.")
-    out.append(f"- {base}/api/agents/topics.json       — Curated topic clusters.")
-    out.append(f"- {base}/api/agents/person.json       — Author (Person + ORCID + hasCredential).")
-    out.append(f"- {base}/api/agents/organization.json — Publisher (Organization + Brand).")
+    out.append(f"- {base}/api/agents/index.json: Endpoint index + crawl policy.")
+    out.append(f"- {base}/api/agents/posts.json: Every dated post with metadata.")
+    out.append(f"- {base}/api/agents/topics.json: Curated topic clusters.")
+    out.append(f"- {base}/api/agents/person.json: Author (Person + ORCID + hasCredential).")
+    out.append(f"- {base}/api/agents/organization.json: Publisher (Organization + Brand).")
     out.append("")
     out.append("## Author")
     out.append("- Sebastien Rousseau, London, UK.")
@@ -649,7 +647,7 @@ def build_llms_ctx_txt() -> str:
     out.append("")
     out.append("## Bot policy")
     out.append("- Allow: all categories (web search, social, AI retrieval, AI training, indexers).")
-    out.append("- License: CC BY-4.0 — attribution required.")
+    out.append("- License: CC BY-4.0: attribution required.")
     out.append(f"- Full text: {base}/about/#bot-policy")
     out.append("")
     return "\n".join(out)
@@ -666,7 +664,7 @@ def write_llms_ctx_txt(public: Path) -> bool:
 
 
 def build_llms_full_txt(public: Path) -> str:
-    """Render llms-full.txt — the full text of every article concatenated
+    """Render llms-full.txt: the full text of every article concatenated
     in chronological (newest-first) order. Drops navigation furniture so
     LLM ingestion gets just the substantive prose.
     """
@@ -696,7 +694,7 @@ def build_llms_full_txt(public: Path) -> str:
         posts.append((md.stem, md, fm, body))
 
     lines: list[str] = []
-    lines.append("# Sebastien Rousseau — full article corpus")
+    lines.append("# Sebastien Rousseau · full article corpus")
     lines.append("")
     lines.append(
         "Every article on sebastienrousseau.com, newest-first, with "
@@ -730,7 +728,7 @@ def _parse_frontmatter(md: Path) -> dict[str, str]:
     helper", which was itself a copy). Its regex only accepted double-quoted
     values with lowercase-and-hyphen keys, so it silently dropped everything
     else. Differential-tested against the shared parser over all 240 posts
-    before switching: zero value mismatches on shared keys — the shared parser
+    before switching: zero value mismatches on shared keys, the shared parser
     is a strict superset, recovering keys this one dropped. Callers read
     specific known keys, so the extra ones are inert.
     """

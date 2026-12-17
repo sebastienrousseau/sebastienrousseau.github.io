@@ -1,17 +1,17 @@
-# humanstxt.org — the humans behind sebastienrousseau.com.
+# humanstxt.org: the humans behind sebastienrousseau.com.
 
 /* TEAM */
   Author: Sebastien Rousseau
-  Contact: sebastian.rousseau [at] gmail.com
+  Contact: contact@sebastienrousseau.com
   Twitter / X: @wwdseb
   GitHub: @sebastienrousseau
   From: London, United Kingdom
 
 /* THANKS */
-  Anthropic Claude — editorial + translation collaboration.
-  Cloudflare Workers — edge routing + CSP enforcement.
-  Static Site Generator (SSG) — Rust-based static site generator.
-  Inter, Newsreader, JetBrains Mono — open-source variable typefaces.
+  Anthropic Claude: editorial + translation collaboration.
+  Cloudflare Workers: edge routing + CSP enforcement.
+  Static Site Generator (SSG): Rust-based static site generator.
+  Inter, Newsreader, JetBrains Mono: open-source variable typefaces.
 
 /* SITE */
   Last update: 2026-06-04

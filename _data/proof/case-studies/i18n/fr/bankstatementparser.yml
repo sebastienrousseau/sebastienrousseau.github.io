@@ -1,5 +1,7 @@
-title: "BankStatementParser — intelligence unifiée des transactions pour la trésorerie"
-banner_alt: "Salle de marchés moderne de nuit — symbolisant l'intelligence unifiée des transactions à travers les formats de relevés bancaires CAMT, MT940, OFX et CSV"
+title: "BankStatementParser : intelligence unifiée des transactions pour la trésorerie"
+category: "Paiements"
+kicker: "CAMT · MT940 · OFX · TRÉSORERIE"
+banner_alt: "Salle de marchés moderne de nuit : symbolisant l'intelligence unifiée des transactions à travers les formats de relevés bancaires CAMT, MT940, OFX et CSV"
 sector: "Open source · Trésorerie d'entreprise · Agrégation des données de risque"
 role: "Auteur et mainteneur"
 status: "En production, activement maintenu"
@@ -17,7 +19,7 @@ outcome_highlights:
 pull_quote: >
   « Parseurs CAMT / MT940 / PAIN validés par schéma, repli OCR pour les
   PDF numérisés, mappage déterministe des champs, preuves d'audit de
-  niveau SR 11-7 — chaque étape de transformation enregistrée et
+  niveau SR 11-7 : chaque étape de transformation enregistrée et
   reproductible. »
 
 problem: >
@@ -42,7 +44,7 @@ rigour:
   - metric: "Cible de normalisation"
     value: "Schéma unique unifié d'enregistrement de transaction"
   - metric: "Piste d'audit"
-    value: "Traçabilité par champ — format source et version du parseur journalisés par ligne"
+    value: "Traçabilité par champ : format source et version du parseur journalisés par ligne"
   - metric: "Licence"
     value: "Apache-2.0 / MIT"
 

@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Ngoài phạm vi không phải hết rủi ro: SR 26-2 và GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Một cách đọc dưới góc độ quản trị dành cho giám đốc rủi ro và trưởng bộ phận rủi ro mô hình: các cơ quan quản lý Hoa Kỳ đã viết lại quản trị rủi ro mô hình vào tháng 4/2026 và loại trừ minh thị AI tạo sinh cùng AI tác tử, trong khi tuyên bố giám sát trung lập công nghệ của Anh Quốc vẫn kéo đúng những mô hình đó vào phạm vi — để lại các tập đoàn ngân hàng vận hành một mô hình dưới hai câu trả lời."
+subtitle: "Một cách đọc dưới góc độ quản trị dành cho giám đốc rủi ro và trưởng bộ phận rủi ro mô hình: các cơ quan quản lý Hoa Kỳ đã viết lại quản trị rủi ro mô hình vào tháng 4/2026 và loại trừ minh thị AI tạo sinh cùng AI tác tử, trong khi tuyên bố giám sát trung lập công nghệ của Anh Quốc vẫn kéo đúng những mô hình đó vào phạm vi, để lại các tập đoàn ngân hàng vận hành một mô hình dưới hai câu trả lời."
 tags: "rủi ro mô hình, AI tạo sinh, quản trị AI, SR 26-2, PRA SS1/23, EU AI Act, giám sát ngân hàng, tuân thủ quy định, thẩm định mô hình, rủi ro bên thứ ba, ngân hàng"
 theme-color: "0, 83, 191"
 title: "Ngoài phạm vi áp dụng không phải hết rủi ro: bản sửa đổi 2026"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Hoa Kỳ viết lại quản trị rủi ro mô hình tháng 4/2026 và loại trừ AI tạo sinh cùng AI tác tử. Ngoài phạm vi áp dụng không phải hết rủi ro — Anh Quốc bất đồng."
+twitter_description: "Hoa Kỳ viết lại quản trị rủi ro mô hình tháng 4/2026 và loại trừ AI tạo sinh cùng AI tác tử. Ngoài phạm vi áp dụng không phải hết rủi ro: Anh Quốc bất đồng."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo của Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Ngoài phạm vi áp dụng không phải hết rủi ro: bản sửa đổi quản trị rủi ro mô hình 2026 đã bỏ lại chính những mô hình ngân hàng đang triển khai
 
-**Mười lăm năm học thuyết rủi ro mô hình đã được viết lại hồi tháng 4, và đoạn văn có sức nặng nhất là đoạn nói rõ hướng dẫn giám sát không bao trùm điều gì.** Ngày 17/4/2026, Cục Dự trữ Liên bang, OCC và FDIC ban hành hướng dẫn giám sát sửa đổi về quản trị rủi ro mô hình, thay thế khuôn khổ năm 2011 mà ngành ngân hàng đã tự tổ chức xung quanh suốt mười lăm năm. Bản sửa đổi thận trọng, dựa trên rủi ro và phần lớn đáng hoan nghênh. Nó cũng nêu rõ, bằng câu chữ minh thị, rằng các mô hình AI tạo sinh và AI tác tử không nằm trong phạm vi áp dụng của nó — kèm lời hứa sẽ có một đợt lấy ý kiến công khai. Vì vậy các ngân hàng đang ở trong một khoảng trống: triển khai chính những mô hình mà khuôn khổ loại trừ, dưới một khuôn khổ chưa được viết ra.
+**Mười lăm năm học thuyết rủi ro mô hình đã được viết lại hồi tháng 4, và đoạn văn có sức nặng nhất là đoạn nói rõ hướng dẫn giám sát không bao trùm điều gì.** Ngày 17/4/2026, Cục Dự trữ Liên bang, OCC và FDIC ban hành hướng dẫn giám sát sửa đổi về quản trị rủi ro mô hình, thay thế khuôn khổ năm 2011 mà ngành ngân hàng đã tự tổ chức xung quanh suốt mười lăm năm. Bản sửa đổi thận trọng, dựa trên rủi ro và phần lớn đáng hoan nghênh. Nó cũng nêu rõ, bằng câu chữ minh thị, rằng các mô hình AI tạo sinh và AI tác tử không nằm trong phạm vi áp dụng của nó: kèm lời hứa sẽ có một đợt lấy ý kiến công khai. Vì vậy các ngân hàng đang ở trong một khoảng trống: triển khai chính những mô hình mà khuôn khổ loại trừ, dưới một khuôn khổ chưa được viết ra.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Tóm lược điều hành**
 >
-> - **Thỏa thuận năm 2011 đã nghỉ hưu.** SR 26-2 và OCC Bulletin 2026-13, cùng đề ngày 17/4/2026, thay thế hướng dẫn giám sát năm 2011 tồn tại lâu nay và văn bản đi kèm năm 2021. Kiến trúc ba trụ cột — phát triển chuẩn mực, phản biện độc lập hiệu quả, giám sát liên tục — được giữ nguyên.
+> - **Thỏa thuận năm 2011 đã nghỉ hưu.** SR 26-2 và OCC Bulletin 2026-13, cùng đề ngày 17/4/2026, thay thế hướng dẫn giám sát năm 2011 tồn tại lâu nay và văn bản đi kèm năm 2021. Kiến trúc ba trụ cột (phát triển chuẩn mực, phản biện độc lập hiệu quả, giám sát liên tục) được giữ nguyên.
 > - **Nguyên tắc tương xứng nay được nêu minh thị.** Các cơ quan quản lý nói hướng dẫn này dự kiến phù hợp nhất với các tổ chức ngân hàng có trên 30 tỷ USD tổng tài sản, đồng thời vẫn phù hợp với những định chế nhỏ hơn có rủi ro mô hình đáng kể. Đó là một chuyển dịch trọng tâm thực chất, không phải một ngoại lệ.
 > - **Câu hỏi về AI bị hoãn lại, không được trả lời.** AI tạo sinh và AI tác tử bị loại khỏi hướng dẫn này, kèm một đợt lấy ý kiến công khai sẽ được mở về quản trị rủi ro mô hình nói chung và việc ngân hàng sử dụng AI nói riêng.
-> - **Hoãn lại không phải là cho phép.** Cách đọc đúng là các cơ quan quản lý chưa quyết định giám sát những mô hình này ra sao — điều khác hẳn về bản chất với việc kết luận rằng chúng không cần quản trị.
+> - **Hoãn lại không phải là cho phép.** Cách đọc đúng là các cơ quan quản lý chưa quyết định giám sát những mô hình này ra sao: điều khác hẳn về bản chất với việc kết luận rằng chúng không cần quản trị.
 
 ## Các cơ quan quản lý thực sự đã thay đổi điều gì
 
@@ -153,7 +153,7 @@ Cách đọc sai đắt giá nhất có thể mắc phải trong năm 2026 là c
 | Chạm tới một quyết định tín dụng hoặc định giá | Bảo vệ người tiêu dùng và cho vay công bằng | Bạn có chứng minh được kết quả không mang tính phân biệt đối xử, và tái dựng được vì sao đi tới kết quả đó không? |
 | Nằm trong một quy trình tiếp xúc khách hàng hoặc vận hành | Rủi ro hoạt động và khả năng chống chịu | Điều gì xảy ra khi nó suy giảm chất lượng, và ai là người nhận ra? |
 | Tạo ra đầu ra mà nhân viên dựa vào | Quản trị và trách nhiệm giải trình cấp cao | Ai sở hữu hệ thống này, và họ đã được thông báo gì về giới hạn của nó? |
-| Được triển khai tại EU hoặc Anh Quốc | EU AI Act; PRA SS1/23 | Câu trả lời về phạm vi áp dụng ở đây khác — xem bên dưới |
+| Được triển khai tại EU hoặc Anh Quốc | EU AI Act; PRA SS1/23 | Câu trả lời về phạm vi áp dụng ở đây khác: xem bên dưới |
 
 Không nghĩa vụ nào trong số đó là mới. Đó chính là điểm mấu chốt: hướng dẫn tháng 4 thu hẹp phạm vi của *chính nó*, và không đưa bất cứ thứ gì ra khỏi bất cứ khuôn khổ nào khác.
 
@@ -163,7 +163,7 @@ Còn một sự bất đối xứng về kỳ vọng giám sát đáng gọi tê
 
 Với một định chế hoạt động ở cả hai bờ Đại Tây Dương, quyết định tháng 4 tạo ra một phân kỳ đang có hiệu lực.
 
-Tuyên bố giám sát của Anh Quốc về các nguyên tắc quản trị rủi ro mô hình cho ngân hàng, SS1/23, có hiệu lực từ ngày 17/5/2024. Nó dựng trên năm nguyên tắc — nhận diện và danh mục mô hình, quản trị, phát triển và triển khai và sử dụng, thẩm định độc lập, cùng các biện pháp giảm thiểu cho mô hình có khiếm khuyết — và nó trung lập công nghệ một cách có chủ đích. Trí tuệ nhân tạo và học máy không bị tách ra khỏi phạm vi; chúng được tính đến.
+Tuyên bố giám sát của Anh Quốc về các nguyên tắc quản trị rủi ro mô hình cho ngân hàng, SS1/23, có hiệu lực từ ngày 17/5/2024. Nó dựng trên năm nguyên tắc (nhận diện và danh mục mô hình, quản trị, phát triển và triển khai và sử dụng, thẩm định độc lập, cùng các biện pháp giảm thiểu cho mô hình có khiếm khuyết) và nó trung lập công nghệ một cách có chủ đích. Trí tuệ nhân tạo và học máy không bị tách ra khỏi phạm vi; chúng được tính đến.
 
 Vậy nên cùng một mô hình tạo sinh, triển khai trong cùng một tập đoàn, trong cùng một mảng kinh doanh, lại nằm trong vành đai rủi ro mô hình của Anh Quốc và nằm ngoài vành đai Hoa Kỳ vừa sửa đổi. Cộng thêm nghĩa vụ theo EU AI Act cho một lần triển khai tại châu Âu và ta có ba câu trả lời, chứ không phải hai.
 
@@ -171,7 +171,7 @@ Các định chế có đúng hai cách phản ứng nhất quán.
 
 **Vận hành một khuôn khổ duy nhất theo chuẩn chặt nhất.** Quản trị AI tạo sinh như thể nó thuộc phạm vi áp dụng ở mọi nơi, vì nó đã thuộc phạm vi ở đâu đó và sẽ thuộc phạm vi rộng hơn khi đợt lấy ý kiến ngã ngũ. Cách này tốn kém hơn ngay lúc này và bảo vệ được ở mọi khu vực pháp lý.
 
-**Vận hành hai vành đai thực sự tách biệt.** Khả thi về pháp lý, khổ sở về vận hành. Nó có nghĩa là hai danh mục mô hình, hai chuẩn thẩm định và hai bộ hồ sơ bằng chứng cho một mô hình — cùng rủi ro danh tiếng khi phải giải thích, sau một sự cố, rằng phiên bản chốt kiểm soát lẽ ra chặn được sự cố lại là phiên bản áp dụng ở khu vực pháp lý bên kia.
+**Vận hành hai vành đai thực sự tách biệt.** Khả thi về pháp lý, khổ sở về vận hành. Nó có nghĩa là hai danh mục mô hình, hai chuẩn thẩm định và hai bộ hồ sơ bằng chứng cho một mô hình: cùng rủi ro danh tiếng khi phải giải thích, sau một sự cố, rằng phiên bản chốt kiểm soát lẽ ra chặn được sự cố lại là phiên bản áp dụng ở khu vực pháp lý bên kia.
 
 Cách thứ nhất là câu trả lời đúng cho gần như mọi định chế đủ lớn để câu hỏi này phát sinh. Cách thứ hai là điều xảy ra theo mặc định khi không ai quyết định.
 
@@ -181,7 +181,7 @@ Cách thứ nhất là câu trả lời đúng cho gần như mọi định ch�
 
 Ba cam kết khiến khoảng trống đó có thể vượt qua.
 
-**Lập danh mục ngay, phân loại sau.** Sản phẩm giá trị nhất là một sổ đăng ký đầy đủ về nơi các hệ thống tạo sinh và tác tử đang thực sự chạy — kể cả những hệ thống được mua kèm dưới dạng tính năng bên trong sản phẩm SaaS, vốn là nơi phần lớn chúng ẩn mình. Việc từng hệ thống có chính thức là một "mô hình" theo định nghĩa tương lai nào đó hay không là câu hỏi bạn có thể trả lời sau khi biết chúng tồn tại. Bạn không thể phân loại thứ mình chưa tìm ra.
+**Lập danh mục ngay, phân loại sau.** Sản phẩm giá trị nhất là một sổ đăng ký đầy đủ về nơi các hệ thống tạo sinh và tác tử đang thực sự chạy: kể cả những hệ thống được mua kèm dưới dạng tính năng bên trong sản phẩm SaaS, vốn là nơi phần lớn chúng ẩn mình. Việc từng hệ thống có chính thức là một "mô hình" theo định nghĩa tương lai nào đó hay không là câu hỏi bạn có thể trả lời sau khi biết chúng tồn tại. Bạn không thể phân loại thứ mình chưa tìm ra.
 
 **Viết ra cách tiếp cận thẩm định mà bạn sẵn sàng bảo vệ.** Kiểm định hồi tố truyền thống không chuyển giao trọn vẹn sang một hệ thống phi tất định, và đó chính xác là lý do các cơ quan quản lý hoãn lại. Đó không phải lý do để không có cách tiếp cận nào. Kiểm thử sinh nội dung trên tập ca tách riêng, theo dõi việc con người ghi đè, phân tích kết quả song song so với quy trình hiện hữu, cùng các ngưỡng chấp nhận đã lập hồ sơ đều khả dụng ngay hôm nay và đều dễ đọc với một cơ quan giám sát.
 
@@ -192,7 +192,7 @@ Ba cam kết khiến khoảng trống đó có thể vượt qua.
 1. **Tái thiết lập chuẩn đối chiếu với hướng dẫn sửa đổi ngay bây giờ.** Xác nhận mô hình hiện có nào dịch chuyển theo câu chữ minh thị về nguyên tắc tương xứng, theo cả hai chiều. Một số sẽ cần ít hơn; một số sẽ cần nhiều hơn.
 2. **Đừng gỡ bất cứ thứ gì khỏi danh mục mô hình vì lý do AI bị loại trừ.** Việc gỡ bỏ là một quyết định sẽ rất khó nhìn khi nhìn lại, và chi phí tái phát hiện cao hơn chi phí giữ lại.
 3. **Gắn nhãn "chờ phân loại" cho mọi hệ thống tạo sinh và tác tử trong danh mục.** Hãy để khoảng trống hiện diện trong sổ đăng ký thay vì vắng mặt khỏi nó.
-4. **Ánh xạ từng hệ thống tới các khuôn khổ mà nó vẫn phải trả lời** — bên thứ ba, rủi ro hoạt động, bảo vệ người tiêu dùng, cho vay công bằng — và xác nhận mỗi khuôn khổ đều có một chủ sở hữu được nêu tên.
+4. **Ánh xạ từng hệ thống tới các khuôn khổ mà nó vẫn phải trả lời** (bên thứ ba, rủi ro hoạt động, bảo vệ người tiêu dùng, cho vay công bằng) và xác nhận mỗi khuôn khổ đều có một chủ sở hữu được nêu tên.
 5. **Lấy chuẩn xuyên Đại Tây Dương chặt hơn làm chính sách tập đoàn.** Một danh mục, một ngưỡng thẩm định, một bộ hồ sơ bằng chứng.
 6. **Chuẩn bị văn bản góp ý cho đợt lấy ý kiến.** Đó là cách rẻ nhất để tác động tới chuẩn mực mà bạn sẽ bị thanh tra theo.
 
@@ -204,7 +204,7 @@ Các cơ quan quản lý đã làm một việc hợp lý hồi tháng 4: họ t
 Không. Nó có nghĩa là các mô hình AI tạo sinh và AI tác tử nằm ngoài phạm vi áp dụng của *riêng hướng dẫn đó*. Những hệ thống ấy vẫn chịu sự điều chỉnh của quản trị rủi ro bên thứ ba, rủi ro hoạt động, bảo vệ người tiêu dùng, cho vay công bằng và các kỳ vọng chung về an toàn và lành mạnh. Các cơ quan quản lý cũng đã cam kết mở một đợt lấy ý kiến công khai về việc ngân hàng sử dụng AI, bao gồm AI tạo sinh và AI tác tử.
 
 **Chính xác thì điều gì đã bị thay thế?**  
-Hướng dẫn sửa đổi, ban hành ngày 17/4/2026 bởi Cục Dự trữ Liên bang, OCC và FDIC, thay thế hướng dẫn quản trị rủi ro mô hình năm 2011 và văn bản đi kèm năm 2021. Kiến trúc cốt lõi — phát triển chuẩn mực, phản biện độc lập hiệu quả, giám sát liên tục — được giữ nguyên.
+Hướng dẫn sửa đổi, ban hành ngày 17/4/2026 bởi Cục Dự trữ Liên bang, OCC và FDIC, thay thế hướng dẫn quản trị rủi ro mô hình năm 2011 và văn bản đi kèm năm 2021. Kiến trúc cốt lõi (phát triển chuẩn mực, phản biện độc lập hiệu quả, giám sát liên tục) được giữ nguyên.
 
 **Ngưỡng 30 tỷ USD có nghĩa là ngân hàng nhỏ hơn được bỏ qua chuyện này?**  
 Không. Hướng dẫn nêu rằng nó dự kiến phù hợp nhất với các tổ chức trên ngưỡng quy mô đó, và bổ sung rằng nó cũng có thể phù hợp với các tổ chức nhỏ hơn có mức phơi nhiễm đáng kể với rủi ro mô hình do mật độ và độ phức tạp của mô hình, hoặc do hoạt động ngoài phạm vi ngân hàng cộng đồng truyền thống. Đó là một tuyên bố về nguyên tắc tương xứng, không phải một lằn ranh miễn trừ.
@@ -213,7 +213,7 @@ Không. Hướng dẫn nêu rằng nó dự kiến phù hợp nhất với các 
 Nó phân kỳ khỏi SS1/23. SS1/23, có hiệu lực từ ngày 17/5/2024, trung lập công nghệ và không loại trừ AI hay học máy. Một tập đoàn ngân hàng vận hành cùng một mô hình ở cả hai khu vực pháp lý nay đối mặt với hai câu trả lời khác nhau về phạm vi áp dụng, và đó là lý do quản trị theo chuẩn chặt hơn là con đường thực tế.
 
 **Chúng tôi có nên gỡ các công cụ AI tạo sinh khỏi danh mục mô hình khi chúng đã ngoài phạm vi áp dụng?**  
-Không — và đây là quyết định dễ hối tiếc nhất. Tính đầy đủ của danh mục thì rẻ để duy trì và đắt để dựng lại. Thay vào đó hãy gắn nhãn "chờ phân loại" cho những hệ thống ấy, để sổ đăng ký phản ánh đúng những gì đang thực sự được triển khai khi khuôn khổ mới xuất hiện.
+Không: và đây là quyết định dễ hối tiếc nhất. Tính đầy đủ của danh mục thì rẻ để duy trì và đắt để dựng lại. Thay vào đó hãy gắn nhãn "chờ phân loại" cho những hệ thống ấy, để sổ đăng ký phản ánh đúng những gì đang thực sự được triển khai khi khuôn khổ mới xuất hiện.
 
 ## Tài liệu tham khảo
 

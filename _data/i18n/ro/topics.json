@@ -1,5 +1,5 @@
 {
-  "_comment": "Română (ro) topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change.",
+  "_comment": "Română (ro) topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change.",
   "post-quantum-cryptography": {
     "title": "Criptografie post-cuantică",
     "lede": "Criptografie pe rețele de tip lattice, standardele NIST PQC, plăți rezistente cuantic și amenințarea „harvest now, decrypt later”. Note de cercetare, biblioteci open source și ghiduri de migrare pentru echipele de securitate din serviciile financiare."
@@ -10,11 +10,11 @@
   },
   "applied-ai-banking": {
     "title": "IA aplicată în bănci",
-    "lede": "IA generativă, LLM-uri multimodale, voce și modele de vorbire — și modul în care reconfigurează operațiunile bancare, asistența clienților și ingineria de produs în instituțiile de top."
+    "lede": "IA generativă, LLM-uri multimodale, voce și modele de vorbire: și modul în care reconfigurează operațiunile bancare, asistența clienților și ingineria de produs în instituțiile de top."
   },
   "rust-open-source": {
-    "title": "Rust și open source",
-    "lede": "Biblioteci Rust open source pe care le scriu și le mențin: logging, generare de cod, dată și oră, primitive criptografice, KEM bazat pe Kyber și un generator de site-uri statice în Rust."
+    "title": "Sursă deschisă și instrumente pentru dezvoltatori",
+    "lede": "Articole și analize: Sursă deschisă și instrumente pentru dezvoltatori."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & Active digitale",
@@ -72,15 +72,39 @@
     {
       "name": "Open source și meșteșug",
       "lede": "Biblioteci Rust, primitive blockchain și disciplina de inginerie open-source din spatele lor."
+    },
+    {
+      "name": "Știință și cultură",
+      "lede": "Articole și analize: Știință și cultură."
     }
   ],
-  "_hub_lede": "Patru piloni, paisprezece grupuri tematice, fiecare articol datat. Alegeți un fir și urmăriți-l prin arhivă.",
+  "_hub_lede": "Alegeți un fir și urmăriți-l prin arhivă.",
   "_banner_word": "banner de subiect",
   "_kpi": [
     "Piloni",
     "Grupuri tematice",
-    "Articole indexate"
+    "Articole în subiecte"
   ],
   "_article_count": "{n} articol(e)",
-  "_pillar_kicker": "PILON"
+  "_pillar_kicker": "PILON",
+  "open-finance-digital-identity": {
+    "title": "Finanțe deschise și identitate digitală",
+    "lede": "Articole și analize: Finanțe deschise și identitate digitală."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Securitate cibernetică și inginerie sigură",
+    "lede": "Articole și analize: Securitate cibernetică și inginerie sigură."
+  },
+  "quantum-computing-science": {
+    "title": "Calcul cuantic și știință",
+    "lede": "Articole și analize: Calcul cuantic și știință."
+  },
+  "physical-ai-robotics": {
+    "title": "IA fizică și robotică",
+    "lede": "Articole și analize: IA fizică și robotică."
+  },
+  "culture-society": {
+    "title": "Cultură și societate",
+    "lede": "Articole și analize: Cultură și societate."
+  }
 }

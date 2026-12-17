@@ -116,7 +116,7 @@ site_software: "Static Site Generator, Rust"
 
 ## なぜ 2026 年がこのインデックスにとって重要なのか
 
-2024 年から 2025 年にかけての 3 つの変化が、量子セーフを研究上の注視対象ではなく、測定可能な銀行プログラムに変えました。第 1 に、NIST が 2024 年 8 月 13 日に主要なポスト量子標準、すなわち [FIPS 203 (ML-KEM) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203 — 格子ベース鍵カプセル化メカニズム")、[FIPS 204 (ML-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204 — 格子ベース電子署名標準")、[FIPS 205 (SLH-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205 — ステートレスハッシュベース電子署名標準") を確定しました。アルゴリズム選定の議論はその日に終結しました。2026 年になっても「どの方式が勝つか」を内部で検討しているワークストリームは 18 か月遅れています。
+2024 年から 2025 年にかけての 3 つの変化が、量子セーフを研究上の注視対象ではなく、測定可能な銀行プログラムに変えました。第 1 に、NIST が 2024 年 8 月 13 日に主要なポスト量子標準、すなわち [FIPS 203 (ML-KEM) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203：格子ベース鍵カプセル化メカニズム")、[FIPS 204 (ML-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204：格子ベース電子署名標準")、[FIPS 205 (SLH-DSA) ⧉](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205：ステートレスハッシュベース電子署名標準") を確定しました。アルゴリズム選定の議論はその日に終結しました。2026 年になっても「どの方式が勝つか」を内部で検討しているワークストリームは 18 か月遅れています。
 
 第 2 に、[NSA の CNSA 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") は米国連邦の最終形を 2033 年と定め、その中間期限として 2027 年にソフトウェア・ファームウェア署名、2030 年にブラウザと OS を区切っています。米国連邦のカウンターパーティ・エクスポージャ、すなわち FedNow、財務省オペレーション、連邦顧客口座を抱える銀行は、連邦データに触れるシステムについてはその境界線の内側にいます。時計はもはや抽象的な存在ではありません。
 

@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Tests for workers/lang-router.js — pure-logic + integrated fetch handler.
+ * Tests for workers/lang-router.js: pure-logic + integrated fetch handler.
  *
  * Run from repo root:
  *   node --test --experimental-test-coverage \
@@ -63,7 +63,7 @@ function resetLog() {
 }
 
 function makeRequest(url, opts = {}) {
-  // The Worker only reads .method, .url, .headers — Node's Request honours
+  // The Worker only reads .method, .url, .headers: Node's Request honours
   // GET-with-Body restrictions, so build manually when we need POST with
   // a header-only payload.
   const headers = new Headers(opts.headers || {});
@@ -171,7 +171,7 @@ test('isPageNavigation: API + well-known + CSP-internal paths excluded', () => {
 
 test('isPageNavigation: already-inside-lang subtree excluded', () => {
   assert.equal(isPageNavigation('/fr/'), false);
-  assert.equal(isPageNavigation('/zh-hans/about/index.html'), false);
+  assert.equal(isPageNavigation('/ja/about/index.html'), false);
   assert.equal(isPageNavigation('/FR/something'), false, 'lang segment is case-insensitive');
 });
 
@@ -236,11 +236,9 @@ test('ACTIVE_LANGS entries are lowercase', () => {
   }
 });
 
-test('ACTIVE_LANGS includes the 27 site languages', () => {
-  // Spot-check a few that have unusual fold rules.
-  for (const l of ['fr', 'pt-br', 'zh-hans', 'zh-hant', 'fil', 'uk', 'yo']) {
-    assert.ok(ACTIVE_LANGS.has(l), `expected ${l} in ACTIVE_LANGS`);
-  }
+test('ACTIVE_LANGS is the four kept translations', () => {
+  // ADR-0015, amendment of 17 December 2026: the other thirty are retired.
+  assert.deepEqual([...ACTIVE_LANGS].sort(), ['de', 'es', 'fr', 'ja']);
 });
 
 test('ACTIVE_LANGS_FALLBACK is the same Set as ACTIVE_LANGS', () => {
@@ -248,14 +246,15 @@ test('ACTIVE_LANGS_FALLBACK is the same Set as ACTIVE_LANGS', () => {
 });
 
 // ---------------------------------------------------------------------------
-// getActiveLangs — ASSETS-binding-aware lookup with fallback
+// getActiveLangs: ASSETS-binding-aware lookup with fallback
 // ---------------------------------------------------------------------------
 
 test('getActiveLangs: no env → fallback set', async () => {
   _resetActiveLangsCache();
   const set = await getActiveLangs(undefined);
   assert.ok(set.has('fr'));
-  assert.ok(set.has('zh-hans'));
+  assert.ok(set.has('ja'));
+  assert.ok(!set.has('zh-hans'), 'retired');
 });
 
 test('getActiveLangs: env without ASSETS → fallback set', async () => {
@@ -342,7 +341,7 @@ test('getActiveLangs: ASSETS.fetch returns falsy → falls back', async () => {
 });
 
 // ---------------------------------------------------------------------------
-// recordRedirect — Analytics Engine telemetry, fire-and-forget
+// recordRedirect: Analytics Engine telemetry, fire-and-forget
 // ---------------------------------------------------------------------------
 
 test('recordRedirect: no env.AE → no-op (no throw)', () => {
@@ -613,7 +612,7 @@ test('withSecurityHeaders works on a 302 redirect response', () => {
 });
 
 // ---------------------------------------------------------------------------
-// Integrated handler.fetch — covers every branch of the routing decision tree.
+// Integrated handler.fetch: covers every branch of the routing decision tree.
 // ---------------------------------------------------------------------------
 
 test('handler: POST request passes through with security headers', async () => {
@@ -729,10 +728,10 @@ test('handler: ?lang=fr redirects, sets cookie, drops ?lang param', async () => 
   assert.ok(cookies.some(c => c.includes('SameSite=Lax')));
 });
 
-test('handler: ?lang=ZH-HANS (case mixed) normalises + redirects', async () => {
-  const req = makeRequest('https://sebastienrousseau.com/?lang=ZH-HANS');
+test('handler: ?lang=JA (case mixed) normalises + redirects', async () => {
+  const req = makeRequest('https://sebastienrousseau.com/?lang=JA');
   const res = await callHandler(req);
-  assert.equal(res.headers.get('location'), 'https://sebastienrousseau.com/zh-hans/');
+  assert.equal(res.headers.get('location'), 'https://sebastienrousseau.com/ja/');
 });
 
 test('handler: ?lang=xx (inactive) falls through to canonical site', async () => {
@@ -808,7 +807,7 @@ test('handler: formspree.io is allowlisted by every response CSP', async () => {
 });
 
 // ---------------------------------------------------------------------------
-// ActivityPub delegation — exercised via /actor (the AP route that needs
+// ActivityPub delegation: exercised via /actor (the AP route that needs
 // no origin fetch, so the lang-router test stays origin-free). The
 // activitypub.js module owns its own coverage; this only verifies the
 // router's truthy fast-path branch.
@@ -887,8 +886,8 @@ test('handler: /actor delegates to ActivityPub handler, skips locale + CSP path'
   resetLog();
   const res = await callHandler(makeRequest('https://sebastienrousseau.com/actor'));
   // While PUBLIC_KEY_PEM is the placeholder, activitypub.js short-circuits to
-  // 503 + text/plain (see commit e9caa541cd). The router's responsibility —
-  // delegate to AP, never pass to origin — is still what we assert. When a
+  // 503 + text/plain (see commit e9caa541cd). The router's responsibility (
+  // delegate to AP, never pass to origin) is still what we assert. When a
   // real RSA-2048 key replaces the PEM, flip these back to 200 + /activity\+json/.
   assert.equal(res.status, 503);
   assert.match(res.headers.get('content-type'), /text\/plain/);
@@ -899,15 +898,15 @@ test('handler: /actor delegates to ActivityPub handler, skips locale + CSP path'
 // Doubled locale prefix (/<lang>/<lang>/...) → 301 to the second locale.
 // ---------------------------------------------------------------------------
 
-test('tryDoubledLocaleRedirect: /nl/th/<slug>/ → /th/<slug>/', () => {
-  const res = tryDoubledLocaleRedirect(new URL('https://x.example/nl/th/2026-06-07-slug/'));
+test('tryDoubledLocaleRedirect: /de/es/<slug>/ → /es/<slug>/', () => {
+  const res = tryDoubledLocaleRedirect(new URL('https://x.example/de/es/2026-06-07-slug/'));
   assert.equal(res.status, 301);
-  assert.equal(new URL(res.headers.get('location')).pathname, '/th/2026-06-07-slug/');
+  assert.equal(new URL(res.headers.get('location')).pathname, '/es/2026-06-07-slug/');
 });
 
 test('tryDoubledLocaleRedirect: adds the missing trailing slash in one hop', () => {
-  const res = tryDoubledLocaleRedirect(new URL('https://x.example/zh-hant/zh-hant/2026-05-27-slug'));
-  assert.equal(new URL(res.headers.get('location')).pathname, '/zh-hant/2026-05-27-slug/');
+  const res = tryDoubledLocaleRedirect(new URL('https://x.example/ja/ja/2026-05-27-slug'));
+  assert.equal(new URL(res.headers.get('location')).pathname, '/ja/2026-05-27-slug/');
 });
 
 test('tryDoubledLocaleRedirect: keeps file paths and bare doubled roots', () => {
@@ -918,16 +917,18 @@ test('tryDoubledLocaleRedirect: keeps file paths and bare doubled roots', () => 
 });
 
 test('tryDoubledLocaleRedirect: leaves single-locale and non-locale paths alone', () => {
-  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/nl/2026-06-07-slug/')), null);
-  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/nl/tags/')), null);
-  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/about/th/')), null);
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/de/2026-06-07-slug/')), null);
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/de/tags/')), null);
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/about/es/')), null);
+  // A retired code is not a locale prefix any more.
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/nl/th/2026-06-07-slug/')), null);
   assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/')), null);
 });
 
 test('handler 301s a doubled locale path before locale routing', async () => {
-  const res = await callHandler(new Request('https://sebastienrousseau.com/nl/hi/2026-06-07-slug/'));
+  const res = await callHandler(new Request('https://sebastienrousseau.com/es/de/2026-06-07-slug/'));
   assert.equal(res.status, 301);
-  assert.equal(new URL(res.headers.get('location')).pathname, '/hi/2026-06-07-slug/');
+  assert.equal(new URL(res.headers.get('location')).pathname, '/de/2026-06-07-slug/');
 });
 
 // ---------------------------------------------------------------------------
@@ -981,9 +982,9 @@ test('handler: renamed URL is a 301, not a 302, even with a locale preference', 
 // that article was renamed again (the Arabic slug), the stripped path is
 // itself a key in redirects.json, and answering it alone made two hops:
 // shokunin -> stripped -> renamed. deploy-drift's live check caught it.
-const SHOKUNIN_AR = '/ar/2023-10-09-shokunin-the-fastest-rust-based-static-site-generator/';
-const STRIPPED_AR = '/ar/2023-10-09-the-fastest-rust-based-static-site-generator/';
-const RENAMED_AR = '/ar/2023-10-09-asra-muwallid-lilmawaqi-alsakina-rust/';
+const SHOKUNIN_AR = '/de/2023-10-09-shokunin-the-fastest-rust-based-static-site-generator/';
+const STRIPPED_AR = '/de/2023-10-09-the-fastest-rust-based-static-site-generator/';
+const RENAMED_AR = '/de/2023-10-09-asra-muwallid-lilmawaqi-alsakina-rust/';
 
 function shokuninEnv() {
   return {
@@ -998,9 +999,9 @@ function shokuninEnv() {
 // A doubled-locale path whose corrected form was renamed (a Thai article
 // that took a Thai slug) answered /nl/th/<en-slug>/ -> /th/<en-slug>/ ->
 // /th/<th-slug>/: two hops (F53). It must be one 301 to the final URL.
-const DOUBLED_TH = '/nl/th/2026-06-07-autonomous-treasury-index/';
-const STRIPPED_TH = '/th/2026-06-07-autonomous-treasury-index/';
-const RENAMED_TH = '/th/2026-06-07-dachani-khlang-attanomat/';
+const DOUBLED_TH = '/fr/es/2026-06-07-autonomous-treasury-index/';
+const STRIPPED_TH = '/es/2026-06-07-autonomous-treasury-index/';
+const RENAMED_TH = '/es/2026-06-07-dachani-khlang-attanomat/';
 
 function doubledEnv() {
   return {

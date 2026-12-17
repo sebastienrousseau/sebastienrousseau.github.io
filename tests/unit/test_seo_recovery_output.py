@@ -44,6 +44,7 @@ import _lang_registry as _lr
 import _locale_indexing as _li
 import build_worker_assets as bwa
 from postbuild_lib.indexability import UTILITY_KEYS
+from postbuild_lib.sitemap_index import child_paths, newest_date, news_sitemaps, urlset_text
 from postbuild_lib.sitemap_lastmod import linked_article_dates, source_date, split_locale, url_path
 from postbuild_lib.thin_listings import is_thin_listing
 from postbuild_transforms import build_comprehensive_lastmod_index
@@ -100,7 +101,7 @@ def _is_utility(rel: str, locale: str) -> bool:
 
 
 def _sitemap_locs() -> list[str]:
-    return re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", (PUBLIC / "sitemap.xml").read_text())
+    return re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", urlset_text(PUBLIC))
 
 
 # -- Locale indexing --------------------------------------------------------
@@ -134,6 +135,25 @@ def test_sitemap_lists_only_indexed_locales() -> None:
     locales = Counter(split_locale(url_path(loc) or "/", CODES)[0] for loc in _sitemap_locs())
     assert set(locales) <= _li.indexed_codes(), sorted(set(locales) - _li.indexed_codes())
     assert set(locales) == _li.indexed_codes(), "an indexed locale vanished from the sitemap"
+
+
+def test_sitemap_is_an_index_of_one_child_per_indexed_locale_and_kind() -> None:
+    index = (PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+    assert "<sitemapindex" in index
+    children = sorted(
+        f"sitemaps/{locale}-{kind}.xml"
+        for locale in _li.indexed_codes()
+        for kind in ("articles", "pages")
+    )
+    assert sorted(p.relative_to(PUBLIC).as_posix() for p in child_paths(PUBLIC)) == children
+    listed = re.findall(r"<loc>https://sebastienrousseau\.com/([^<]+)</loc>", index)
+    assert sorted(listed) == sorted(children + news_sitemaps(PUBLIC))
+    for rel in children:
+        lastmod = re.search(
+            rf"<loc>[^<]*/{re.escape(rel)}</loc>\s*<lastmod>([^<]+)</lastmod>", index
+        )
+        assert lastmod, f"{rel} has no <lastmod> in the index"
+        assert lastmod.group(1) == newest_date((PUBLIC / rel).read_text(encoding="utf-8"))
 
 
 def test_no_hreflang_targets_a_noindex_locale() -> None:
@@ -190,7 +210,7 @@ def test_descriptions_unique_among_indexable_pages() -> None:
 
 
 def _sitemap_dates() -> dict[str, str]:
-    text = (PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+    text = urlset_text(PUBLIC)
     out = {}
     for block in re.findall(r"<url>[\s\S]*?</url>", text):
         lm = re.search(r"<lastmod>([^<]+)</lastmod>", block)
@@ -232,7 +252,7 @@ def test_no_lastmod_date_dominates_unless_sourced() -> None:
 
 
 def test_nearly_every_sitemap_url_has_a_real_lastmod() -> None:
-    text = (PUBLIC / "sitemap.xml").read_text(encoding="utf-8")
+    text = urlset_text(PUBLIC)
     dated = len(re.findall(r"<lastmod>", text))
     assert dated >= 0.9 * len(_sitemap_locs()), f"only {dated} URLs dated"
 

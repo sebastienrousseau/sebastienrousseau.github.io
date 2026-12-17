@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Case-study page stages — the section renderers behind every study page.
+"""Case-study page stages: the section renderers behind every study page.
 
 Each stage takes study data and returns a fragment of a published page, in
 English and 34 locales. The contract every one of them shares is that absent
@@ -9,8 +9,8 @@ data renders NOTHING: an empty <section> carrying a heading and a stage
 number reads as missing content rather than content that does not apply, and
 it still consumes a numbered slot in the visible sequence.
 
-That contract is the bulk of what is tested here, alongside escaping — the
-inputs are hand-authored prose from a YAML brief — and the accessibility
+That contract is the bulk of what is tested here, alongside escaping: the
+inputs are hand-authored prose from a YAML brief, and the accessibility
 affordances that are invisible when they break.
 """
 
@@ -126,7 +126,7 @@ def test_rigour_stage_renders_a_row_per_signal() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Links stage — ordering and safety
+# Links stage: ordering and safety
 # ---------------------------------------------------------------------------
 
 
@@ -161,7 +161,7 @@ def test_links_grid_is_marked_as_a_list() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Escaping — every stage takes hand-authored prose
+# Escaping: every stage takes hand-authored prose
 # ---------------------------------------------------------------------------
 
 

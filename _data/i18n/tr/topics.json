@@ -1,5 +1,5 @@
 {
-  "_comment": "Turkish topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Turkish topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "Post-kuantum kriptografi",
     "lede": "Kafes tabanlı kriptografi, NIST PQC standartları, kuantuma dayanıklı ödemeler ve „şimdi topla, sonra çöz\" tehdidi. Finansal hizmetlerin güvenlik ekipleri için araştırma notları, açık kaynak kütüphaneleri ve geçiş kılavuzları."
@@ -10,11 +10,11 @@
   },
   "applied-ai-banking": {
     "title": "Bankacılıkta uygulamalı yapay zeka",
-    "lede": "Üretken yapay zeka, çok modlu büyük dil modelleri, ses ve konuşma modelleri — ve bunların birinci kademe kurumlarda bankacılık operasyonlarını, müşteri desteğini ve ürün mühendisliğini nasıl yeniden tasarladığı."
+    "lede": "Üretken yapay zeka, çok modlu büyük dil modelleri, ses ve konuşma modelleri: ve bunların birinci kademe kurumlarda bankacılık operasyonlarını, müşteri desteğini ve ürün mühendisliğini nasıl yeniden tasarladığı."
   },
   "rust-open-source": {
-    "title": "Rust ve açık kaynak",
-    "lede": "Yazıp sürdürdüğüm açık kaynak Rust kütüphaneleri: loglama, kod üretimi, tarih ve saat, kriptografik temel yapı taşları, Kyber tabanlı KEM ve Rust ile yazılmış bir statik site jeneratörü."
+    "title": "Açık kaynak ve geliştirici araçları",
+    "lede": "Makaleler ve analizler: Açık kaynak ve geliştirici araçları."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain ve dijital varlıklar",
@@ -72,15 +72,39 @@
     {
       "name": "Açık kaynak ve zanaat",
       "lede": "Rust kütüphaneleri, blok zinciri ilkelleri ve bunların ardındaki açık kaynak mühendislik disiplini."
+    },
+    {
+      "name": "Bilim ve kültür",
+      "lede": "Makaleler ve analizler: Bilim ve kültür."
     }
   ],
-  "_hub_lede": "Dört sütun, on dört konu kümesi, tarihli her yazı. Bir ipucu seçin ve arşiv boyunca izleyin.",
+  "_hub_lede": "Bir ipucu seçin ve arşiv boyunca izleyin.",
   "_banner_word": "konu afişi",
   "_kpi": [
     "Sütunlar",
     "Konu kümeleri",
-    "Dizinlenen yazılar"
+    "Konulardaki makaleler"
   ],
   "_article_count": "{n} yazı",
-  "_pillar_kicker": "SÜTUN"
+  "_pillar_kicker": "SÜTUN",
+  "open-finance-digital-identity": {
+    "title": "Açık finans ve dijital kimlik",
+    "lede": "Makaleler ve analizler: Açık finans ve dijital kimlik."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Siber güvenlik ve güvenli mühendislik",
+    "lede": "Makaleler ve analizler: Siber güvenlik ve güvenli mühendislik."
+  },
+  "quantum-computing-science": {
+    "title": "Kuantum hesaplama ve bilim",
+    "lede": "Makaleler ve analizler: Kuantum hesaplama ve bilim."
+  },
+  "physical-ai-robotics": {
+    "title": "Fiziksel yapay zekâ ve robotik",
+    "lede": "Makaleler ve analizler: Fiziksel yapay zekâ ve robotik."
+  },
+  "culture-society": {
+    "title": "Kültür ve toplum",
+    "lede": "Makaleler ve analizler: Kültür ve toplum."
+  }
 }

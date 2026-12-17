@@ -6,7 +6,7 @@ panel, action rail, oEmbed link, and byline strap.
 
 Split from article_furniture (Phase 4.1). Imports shared author/URL constants,
 regexes, and SVG glyphs from article_furniture and _labels from _i18n
-(one-directional — article_furniture does not import this module).
+(one-directional: article_furniture does not import this module).
 """
 
 from __future__ import annotations
@@ -112,7 +112,7 @@ def inject_byline_strap(html: str) -> str:
     immediately before the prev/next pagination (which the later
     ``inject_prev_next_nav`` pass anchors on ``</div>\\s*</main>``).
     The strap signals the editorial credit attached to the foregoing
-    piece — the same gesture FT Professional uses to close a Features
+    piece: the same gesture FT Professional uses to close a Features
     post. BlogPosting pages only; idempotent."""
     if '"@type":"BlogPosting"' not in html:
         return html
@@ -188,18 +188,18 @@ def _generate_linkedin_post(payload: dict[str, str], html: str, labels: dict[str
     """Build a copy-ready LinkedIn post from article metadata and lead block.
 
     Structure (mirrors the Readable Framework the editorial team uses):
-      Hook      — article title on its own line
-      Opening   — first 1-2 sentences of the meta description
-      Takeaways — bullet list extracted from the lead block (3-5 items)
-      CTA       — engagement question found in the body or a locale fallback
-      Link note — placeholder for the first-comment link
-      Footer    — canonical URL + CC-BY-4.0 attribution
-      Hashtags  — up to 5 #CamelCase tags from JSON-LD keywords
+      Hook: article title on its own line
+      Opening: first 1-2 sentences of the meta description
+      Takeaways: bullet list extracted from the lead block (3-5 items)
+      CTA: engagement question found in the body or a locale fallback
+      Link note: placeholder for the first-comment link
+      Footer: canonical URL + CC-BY-4.0 attribution
+      Hashtags: up to 5 #CamelCase tags from JSON-LD keywords
     """
     url, title, desc = payload["url"], payload["title"], payload["desc"]
 
     # Opening: first two short sentences of the description, max ~220 chars
-    sentences = desc.replace("—", "-").split(". ")
+    sentences = desc.replace("\u2014", "-").split(". ")
     opening = sentences[0].rstrip(".")
     if len(sentences) > 1 and len(opening) < 120:
         second = sentences[1].rstrip(".")
@@ -240,7 +240,7 @@ def _share_payload(html: str) -> dict[str, str] | None:
         return None
     url = url_m.group(1)
     # Strip the /index.html canonical suffix so previews carry a clean
-    # trailing-slash URL — browsers resolve either.
+    # trailing-slash URL: browsers resolve either.
     if url.endswith("/index.html"):
         url = url[: -len("/index.html")] + "/"
     title = _unesc(title_m.group(1))
@@ -256,18 +256,18 @@ def _share_payload(html: str) -> dict[str, str] | None:
 def _share_rail_items(payload: dict[str, str], labels: dict[str, str]) -> str:
     """Render the 5 share-rail <li> anchors. Per-platform pre-fill
     strategy (the richer the prompt, the more likely the reader
-    actually shares — empty share dialogs get closed):
+    actually shares: empty share dialogs get closed):
 
-    * **X** — 280 char limit; title + URL fits, description usually
+    * **X**: 280 char limit; title + URL fits, description usually
       doesn't, so it's omitted and the OG meta card carries the
       visual preview.
-    * **LinkedIn** — the share-offsite dialog ignores ``?text=`` today,
+    * **LinkedIn**: the share-offsite dialog ignores ``?text=`` today,
       so we open the feed composer (``?shareActive=true``) with
       title + description + URL pre-filled. That's the
       "Share your thoughts…" prompt the FT pattern lives in.
-    * **Facebook** — stripped all ``?quote=`` support in 2017. Only
+    * **Facebook**: stripped all ``?quote=`` support in 2017. Only
       the URL gets through; OG meta drives the preview card.
-    * **WhatsApp + email** — no length cap, so they get the full
+    * **WhatsApp + email**: no length cap, so they get the full
       title + description + URL share-card payload.
     """
     url, title, desc = payload["url"], payload["title"], payload["desc"]
@@ -304,7 +304,7 @@ def _share_rail_items(payload: dict[str, str], labels: dict[str, str]) -> str:
             _SVG_EMAIL,
         )
         + _share_li(
-            # Bluesky's compose intent accepts ?text= with title+URL —
+            # Bluesky's compose intent accepts ?text= with title+URL:
             # 300 char post limit so we send title + URL like X.
             f"https://bsky.app/intent/compose?text={_url_quote(x_text, safe='')}",
             labels.get("Share.bluesky", "Share on Bluesky"),
@@ -317,12 +317,12 @@ def _syndication_payloads(
     payload: dict[str, str], html: str, labels: dict[str, str]
 ) -> dict[str, str]:
     """Return pre-formatted text payloads for platforms that don't
-    accept ?text= compose intents — Medium (markdown import), Mastodon
+    accept ?text= compose intents: Medium (markdown import), Mastodon
     (no universal share URL across instances), LinkedIn (structured
     thought-leadership post). The reader copies and pastes into the
     platform of their choice."""
     url, title, desc = payload["url"], payload["title"], payload["desc"]
-    # Medium import-style markdown — Medium's web importer reads the
+    # Medium import-style markdown: Medium's web importer reads the
     # first H1 + body. The canonical link goes at the top so the
     # Medium copy preserves the canonical URL.
     medium_md = "\n\n".join(
@@ -335,7 +335,7 @@ def _syndication_payloads(
         )
         if p
     )
-    # Mastodon toot — 500 char limit on mastodon.social. Title +
+    # Mastodon toot: 500 char limit on mastodon.social. Title +
     # truncated description + URL.
     desc_trunc = desc[:300].rstrip()
     if len(desc) > 300:
@@ -364,7 +364,7 @@ def _render_syndication_panel(payload: dict[str, str], labels: dict[str, str], h
             f'<p class="cite-format-label">{_esc(label_map[key])}</p>'
             f'<pre id="{target_id}">{_esc(body)}</pre>'
             f'<button type="button" class="copy-btn" data-copy="#{target_id}" '
-            f'aria-label="{_esc(label_map[key], quote=True)} — {copy_label}">'
+            f'aria-label="{_esc(label_map[key], quote=True)}: {copy_label}">'
             f"{copy_label}</button>"
             f"</div>"
         )
@@ -376,7 +376,7 @@ def _render_syndication_panel(payload: dict[str, str], labels: dict[str, str], h
 
 
 def inject_syndication_panel(html: str) -> str:
-    """Append a syndication payload panel at the wrap-div close —
+    """Append a syndication payload panel at the wrap-div close:
     pre-formatted blocks for Medium import, Mastodon, and LinkedIn,
     each with a copy button. Bluesky has a compose-intent URL so it
     joins the share rail directly; Medium, Mastodon, and LinkedIn have
@@ -397,7 +397,7 @@ def inject_share_rail(html: str) -> str:
     """Render an FT-style vertical share rail (X / LinkedIn / Facebook
     / WhatsApp / email / Bluesky) at the top of the article body. CSS
     makes it ``position: sticky`` on >=64em and flows it inline on
-    mobile. Anchors only — no inline JavaScript, CSP-safe.
+    mobile. Anchors only: no inline JavaScript, CSP-safe.
     Medium / Mastodon payloads ship via inject_syndication_panel at
     the wrap-div close (no universal share URL). BlogPosting pages
     only; idempotent."""
@@ -514,7 +514,7 @@ def inject_reuse_panel(html: str) -> str:
     # republishers immediate context; URL + author + licence carry
     # the legal attribution requirement. The visible URL drops the
     # /index.html canonical suffix so the share payload reads
-    # naturally — browsers resolve either form.
+    # naturally: browsers resolve either form.
     share_url = url[: -len("/index.html")] + "/" if url.endswith("/index.html") else url
     attribution_lines = [title]
     if desc:

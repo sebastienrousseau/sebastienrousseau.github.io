@@ -157,18 +157,18 @@ sequenceDiagram
     participant Treasurer as Tesorero Humano
     participant Rails as Raíles de Pago
     Banks->>Agent: flujo de saldos intradía camt.052
-    Agent->>Agent: Observar — refrescar posición en tiempo real
-    Agent->>Agent: Detectar — la entidad X rompe el suelo de liquidez
+    Agent->>Agent: Observar, refrescar posición en tiempo real
+    Agent->>Agent: Detectar, la entidad X rompe el suelo de liquidez
     Agent->>Forecast: Solicitar proyección de cierre de día
     Forecast-->>Agent: Brecha confirmada (USD 12.4m)
-    Agent->>Agent: Preparar — borrador de pain.001 (repo / sweep) dentro de los límites del mandato
+    Agent->>Agent: Preparar, borrador de pain.001 (repo / sweep) dentro de los límites del mandato
     Agent->>Treasurer: Enviar solicitud segura de aprobación (payload preparado + evidencia)
     Note over Treasurer: MFA criptográfica sobre clave anclada al hardware
     Treasurer-->>Agent: Autorización firmada
     Agent->>Rails: Enviar pain.001 firmado
     Rails-->>Agent: ACK pain.002 + finalidad
     Banks->>Agent: extracto de cierre de día camt.053
-    Agent->>Agent: Evidencia — vincular acción al registro camt.053
+    Agent->>Agent: Evidencia, vincular acción al registro camt.053
 ```
 
 La frontera es el punto: cada acción que mueve dinero real queda detrás de una puerta criptográfica que el agente no puede satisfacer por sí solo.
@@ -183,7 +183,7 @@ Programable no significa fuera de estándar. La ruta de ejecución es `pain.001`
 
 El modelo operativo debe parecerse a una sala de control: posiciones, previsiones, estados de pago, uso de límites, excepciones, aprobaciones y evidencia en una sola interfaz. El índice debe penalizar las pilas de tesorería que obligan a los equipos a coser correos, hojas de cálculo, portales bancarios y cuadros de mando desconectados.
 
-El plano de datos detrás de esa interfaz es el cash management ISO 20022. La posición intradía es `camt.052` — Bank-to-Customer Account Report — transmitida desde cada banco de cash management hacia la capa de observación del agente con la frecuencia que publique el banco (minutos para proveedores GTB de primer nivel, fin de ciclo para la cola larga). La conciliación de cierre de día es `camt.053` — Bank-to-Customer Statement — el registro auditable contra el que se mide la previsión del agente a la mañana siguiente. Las plataformas de tesorería que leen extractos en PDF o hacen screen-scraping de portales bancarios no pueden alcanzar el Nivel 4 del índice; la telemetría intradía tiene que llegar como `camt.052` estructurado para que el bucle de previsión cierre a tiempo de actuar.
+El plano de datos detrás de esa interfaz es el cash management ISO 20022. La posición intradía es `camt.052`, Bank-to-Customer Account Report, transmitida desde cada banco de cash management hacia la capa de observación del agente con la frecuencia que publique el banco (minutos para proveedores GTB de primer nivel, fin de ciclo para la cola larga). La conciliación de cierre de día es `camt.053`, Bank-to-Customer Statement, el registro auditable contra el que se mide la previsión del agente a la mañana siguiente. Las plataformas de tesorería que leen extractos en PDF o hacen screen-scraping de portales bancarios no pueden alcanzar el Nivel 4 del índice; la telemetría intradía tiene que llegar como `camt.052` estructurado para que el bucle de previsión cierre a tiempo de actuar.
 
 ## Qué implica según el tipo de banco
 

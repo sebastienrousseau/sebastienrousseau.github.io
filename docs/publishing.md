@@ -1,8 +1,8 @@
 # Publishing guide
 
-> Last Updated: October 24, 2026
+> Last Updated: December 17, 2026
 
-This guide explains how an article moves from a local Markdown file to a live page in thirty-five languages.
+This guide explains how an article moves from a local Markdown file to a live page in five languages.
 We use the Static Site Generator static site generator and automated postbuild scripts to compile the pages for the Sebastien Rousseau web platform.
 
 ## Contents
@@ -11,17 +11,17 @@ This guide covers the mental model, prerequisites, daily flow, draft promotion s
 
 ## Mental model
 
-Every published article translates into thirty-five different files and formats during the build run.
+Every published article becomes five pages, one per language, during the build run.
 
 First, we create one English source file in the posts folder.
-Second, we write thirty-four translated posts in their respective language directories.
-Third, we update thirty-four slug mapping files to link the localized pages.
+Second, we write four translated posts, in French, German, Spanish and Japanese.
+Third, we update the four slug mapping files to link the localized pages.
 
 The static site generator compiles these sources into HTML pages, and the postbuild script adds hreflang tags, feeds, sitemaps, and schemas.
 
-- Hreflang alternates: each page links to its thirty-four siblings
-- Sitemap files: the tool writes sitemap entries for all rendered pages
-- Feeds: the build creates thirty-five RSS, Atom, and JSON feeds
+- Hreflang alternates: each page links to its siblings in the indexed languages
+- Sitemap files: the tool writes sitemap entries for all rendered pages; `/sitemap.xml` is an index of one child per indexed language and content type under `/sitemaps/`
+- Feeds: the build creates RSS, Atom, and JSON feeds for each language
 - Schema blocks: we add BlogPosting, TechArticle, and Person schemas
 - Listings: the generator updates the article and project cards
 - Homepage: we manually update the recent posts grid
@@ -83,7 +83,7 @@ Run the promotion script to move the draft and create translation files for all 
 
 - Step 1: Locate the daily draft file in the drafts folder.
 - Step 2: Move the file to the posts directory.
-- Step 3: Create thirty-four translation stubs with header mappings.
+- Step 3: Create the four translation stubs with header mappings.
 - Step 4: Regenerate the listing grids and homepage files.
 - Step 5: Run the build script to verify all gates pass.
 
@@ -98,7 +98,7 @@ We update these files manually because card selection requires human choice.
 For `_posts/index.md`, add today's card to the grid and remove the oldest card to keep five items.
 For `gen_articles.py`, prepend the article tuple to the list and re-run the generator script.
 
-### Step 5: Translate the thirty-four stubs
+### Step 5: Translate the four stubs
 
 Translate the body of each stub post in your terminal using the tone and layout rules.
 
@@ -208,7 +208,7 @@ The build tool updates feeds, maps, schemas, and security hashes, but you must e
 
 The system automates mechanical tasks so you can focus on writing.
 
-### Fully automatic — never touch
+### Fully automatic: never touch
 
 The compiler generates sitemaps, RSS feeds, JSON data, and security hashes automatically on every run.
 
@@ -218,14 +218,14 @@ The compiler generates sitemaps, RSS feeds, JSON data, and security hashes autom
 - Topic grids: updated with new article paths.
 - Security hashes: computed for content rules.
 
-### Editorial — you decide
+### Editorial: you decide
 
 You choose which cards to feature and which older articles to move off the grids.
 
 - Homepage cards: updated manually in the posts index file.
 - Featured order: updated in the articles generator file.
 
-### Scaffolded — you fill in
+### Scaffolded: you fill in
 
 The script creates the language stub files that you translate in local terminal sessions.
 

@@ -2,42 +2,42 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Emit `/feed.jsonl` + `/tags/<slug>/feed.jsonl` — RAG-ready corpus.
+"""Emit `/feed.jsonl` + `/tags/<slug>/feed.jsonl`: RAG-ready corpus.
 
 JSONL (newline-delimited JSON, one object per article) is the
-de-facto exchange format for retrieval-augmented-generation pipelines
-— Claude, Anthropic Workbench, LlamaIndex, LangChain, Pinecone, FAISS
+de-facto exchange format for retrieval-augmented-generation pipelines:
+Claude, Anthropic Workbench, LlamaIndex, LangChain, Pinecone, FAISS
 all consume it natively. Per the editorial-overhaul plan §4 WS6, we
 expose the full editorial corpus this way so AI clients can index +
 cite our work with the canonical URL preserved.
 
 Each record fields:
 
-  url             — canonical article URL
-  title           — frontmatter title
-  summary         — frontmatter excerpt (1–2 sentences)
-  body_markdown   — raw markdown source (lossy: shortcodes / Tera
+  url: canonical article URL
+  title: frontmatter title
+  summary: frontmatter excerpt (1–2 sentences)
+  body_markdown: raw markdown source (lossy: shortcodes / Tera
                     blocks left as-is for the reader's tokeniser)
-  body_text       — HTML-stripped plaintext from the built article
+  body_text: HTML-stripped plaintext from the built article
                     (post-postbuild, so the table-card data-labels +
                     breadcrumb visible chrome are removed)
-  tags            — frontmatter `tags:` list (raw author strings —
+  tags, frontmatter `tags:` list (raw author strings,
                     canonical resolution happens client-side via
                     `_data/taxonomy.yml`)
-  pillars         — list of editorial pillars the post belongs to
+  pillars: list of editorial pillars the post belongs to
                     (resolved here for caller convenience)
-  lang            — IETF tag (always en at root; locale variants
+  lang: IETF tag (always en at root; locale variants
                     follow in a future commit)
-  license         — frontmatter override or "CC-BY-4.0" default
-  published_at    — ISO 8601 from the slug date prefix
-  updated_at      — frontmatter `last_reviewed:` or published_at
+  license: frontmatter override or "CC-BY-4.0" default
+  published_at: ISO 8601 from the slug date prefix
+  updated_at: frontmatter `last_reviewed:` or published_at
 
 Outputs:
-  /feed.jsonl                — all dated articles, newest first
-  /tags/<slug>/feed.jsonl    — per-canonical-tag subset
+  /feed.jsonl: all dated articles, newest first
+  /tags/<slug>/feed.jsonl: per-canonical-tag subset
 
 Runs in build.sh after postbuild has finalised every article. Static
-files served by GitHub Pages — zero Worker invocations.
+files served by GitHub Pages: zero Worker invocations.
 """
 
 from __future__ import annotations
@@ -195,7 +195,7 @@ def _write_global_and_per_tag(records: list[dict], amap: dict[str, str]) -> tupl
 
 
 def _write_mcp_manifest(records: list[dict]) -> int:
-    """Write `/api/mcp-resources.json` — the static resource manifest
+    """Write `/api/mcp-resources.json`: the static resource manifest
     consumed by the lang-router MCP routes. Mirrors the JSONL feed but
     keeps only the discovery fields the MCP handlers need (slug, url,
     title, summary, tags, pillars, lang, license, published_at,

@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Dataset JSON-LD pass — postbuild_lib.schemas.inject_dataset."""
+"""Dataset JSON-LD pass: postbuild_lib.schemas.inject_dataset."""
 
 from __future__ import annotations
 

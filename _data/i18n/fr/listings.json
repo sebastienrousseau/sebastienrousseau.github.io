@@ -13,7 +13,13 @@
     "paginationAria": "Pagination",
     "emptyState": "Aucun article ne correspond aux filtres actuels.",
     "previous": "Précédent",
-    "next": "Suivant"
+    "next": "Suivant",
+    "description": "Tous les articles de Sebastien Rousseau sur l'IA, les paiements, la cryptographie post-quantique et la technologie au service de la banque.",
+    "yearHeading": "Articles de {year}",
+    "allArticles": "Tous les articles",
+    "yearCount": "{count} articles publiés",
+    "yearAria": "Articles publiés en {year}",
+    "yearDescription": "Tous les articles publiés par Sebastien Rousseau en {year} : {count} articles sur l'IA, les paiements, la cryptographie post-quantique et la technologie bancaire."
   },
   "pillars": {
     "ai": "IA appliquée",
@@ -21,6 +27,7 @@
     "infra": "Infrastructure & cryptographie",
     "policy": "Politique & résilience",
     "open-source": "Open source",
-    "leadership": "Direction bancaire"
+    "leadership": "Direction bancaire",
+    "culture": "Culture et société"
   }
 }

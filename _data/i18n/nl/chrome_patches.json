@@ -1,21 +1,21 @@
 {
-  "_comment": "Dutch chrome patches — DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to every translated page after build_chrome_patches() runs. Mirrors the inline portion of CHROME_PATCHES in build_translations.py (not the auto-generated portion from strings.json).",
+  "_comment": "Dutch chrome patches: DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to every translated page after build_chrome_patches() runs. Mirrors the inline portion of CHROME_PATCHES in build_translations.py (not the auto-generated portion from strings.json).",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Aanmelding nieuwsbrief\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — onderzoeksnotities over betalingen, AI en post-kwantumcryptografie. Geen spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: onderzoeksnotities over betalingen, AI en post-kwantumcryptografie. Geen spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"jij@bank.nl\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Aanmelding nieuwsbrief — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Aanmelding nieuwsbrief · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Startpagina van Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/nl/over/index.html\">Over mij</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/nl/onderzoek/index.html\">Whitepapers en rapporten</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/nl/casestudies/index.html\">Praktijkcasestudy's</a></li>"
     ],
     [

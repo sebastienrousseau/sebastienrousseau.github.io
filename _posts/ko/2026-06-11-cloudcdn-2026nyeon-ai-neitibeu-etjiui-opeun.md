@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "야간에 빛나는 데이터센터 랙 — CloudCDN이 토대로 삼는 검사 가능하고 에이전트가 제어할 수 있는 오픈 소스 엣지를 상징"
+banner_alt: "야간에 빛나는 데이터센터 랙: CloudCDN이 토대로 삼는 검사 가능하고 에이전트가 제어할 수 있는 오픈 소스 엣지를 상징"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"

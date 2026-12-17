@@ -2,7 +2,7 @@
 title: "Alien Studio: رحلتي من التكنولوجيا إلى الفنّ التصويري"
 tags: "Technology, Art, Photography, Rust, AI, الحوسبة الكمومية, Personal Journey, Alien Studio, Digital Art, Innovation, ISO 20022, التشفير ما بعد الكمي"
 subtitle: "بدايات ملحمة تكنولوجية"
-description: "انضمّ إليّ في رحلتي الشخصية — من Rust والذكاء الاصطناعي والحوسبة الكمومية إلى إعادة تعريف الفنّ والتصوير عبر Alien Studio."
+description: "انضمّ إليّ في رحلتي الشخصية: من Rust والذكاء الاصطناعي والحوسبة الكمومية إلى إعادة تعريف الفنّ والتصوير عبر Alien Studio."
 date: "Jan 15, 2024"
 language: "ar"
 locale: "ar_SA"
@@ -19,7 +19,7 @@ keywords: "رحلة تقنية شخصية، اكتشاف Rust، استكشاف �
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## الثلاثي التقني — Rust والذكاء الاصطناعي والحوسبة الكمومية
+## الثلاثي التقني: Rust والذكاء الاصطناعي والحوسبة الكمومية
 
 ### Rust: أسس عصر جديد
 

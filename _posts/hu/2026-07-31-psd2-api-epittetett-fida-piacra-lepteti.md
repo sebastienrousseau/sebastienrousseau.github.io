@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "A FiDA nem több végpontot jelentő PSD2. A rendszertagság, a díjazott hozzáférés és a jóval tágabb hatály piaccá teszi a nyílt pénzügyeket, amelybe a bankoknak be kell lépniük — és a feltételek most íródnak."
+twitter_description: "A FiDA nem több végpontot jelentő PSD2. A rendszertagság, a díjazott hozzáférés és a jóval tágabb hatály piaccá teszi a nyílt pénzügyeket, amelybe a bankoknak be kell lépniük: és a feltételek most íródnak."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau logója"
 twitter_site: "@wwdseb"
@@ -85,18 +85,18 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A PSD2 API-t építtetett. A FiDA piacra lépteti a bankokat.
 
-**A PSD2 alatt a bank egyedül is megfelelhetett.** Megépíti a végpontot, közzéteszi a specifikációt, teljesíti a rendelkezésre állási célt, kész. Az Európai Bizottság pénzügyi adathozzáférési javaslata ezt a lehetőséget megszünteti. A megfelelés egy pénzügyi adatmegosztási rendszeren keresztül vezet — ez adatbirtokosok, adatfelhasználók és ügyfélképviseletek között kitárgyalt keretmegállapodás —, és ilyet egyetlen intézmény sem hozhat létre egyedül. A technikai munka a kisebbik fele. A nagyobbik fele kereskedelmi tárgyalás a hatályról, a szabványokról, a felelősségről és az árról, és ez most zajlik, miközben a bankok többsége a végleges szövegre vár.
+**A PSD2 alatt a bank egyedül is megfelelhetett.** Megépíti a végpontot, közzéteszi a specifikációt, teljesíti a rendelkezésre állási célt, kész. Az Európai Bizottság pénzügyi adathozzáférési javaslata ezt a lehetőséget megszünteti. A megfelelés egy pénzügyi adatmegosztási rendszeren keresztül vezet (ez adatbirtokosok, adatfelhasználók és ügyfélképviseletek között kitárgyalt keretmegállapodás), és ilyet egyetlen intézmény sem hozhat létre egyedül. A technikai munka a kisebbik fele. A nagyobbik fele kereskedelmi tárgyalás a hatályról, a szabványokról, a felelősségről és az árról, és ez most zajlik, miközben a bankok többsége a végleges szövegre vár.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
-<p class="post-lead-tldr"><strong>Röviden.</strong> A FiDA nem több végpontot jelentő PSD2. Három szerkezeti törés írja át a megfelelés jelentését: a hozzáférést egy rendszer szabályozza, amelybe be kell lépni, nem egy interfész, amelyet egyedül megépít; az adatbirtokos ésszerű díjazást kérhet, így a hozzáférés ingyenes kötelezettségből árazott termékké válik; a hatály pedig kiterjed a jelzáloghitelekre, a megtakarításokra, a befektetésekre, a nyugdíjakra és a nem-életbiztosításra — azokra a termékekre, amelyeken a bankok valóban keresnek. A szöveg még trilógusban van, de a szabványokat meghatározó rendszereket most tervezik, és a mozgástér ott van.</p>
+<p class="post-lead-tldr"><strong>Röviden.</strong> A FiDA nem több végpontot jelentő PSD2. Három szerkezeti törés írja át a megfelelés jelentését: a hozzáférést egy rendszer szabályozza, amelybe be kell lépni, nem egy interfész, amelyet egyedül megépít; az adatbirtokos ésszerű díjazást kérhet, így a hozzáférés ingyenes kötelezettségből árazott termékké válik; a hatály pedig kiterjed a jelzáloghitelekre, a megtakarításokra, a befektetésekre, a nyugdíjakra és a nem-életbiztosításra: azokra a termékekre, amelyeken a bankok valóban keresnek. A szöveg még trilógusban van, de a szabványokat meghatározó rendszereket most tervezik, és a mozgástér ott van.</p>
 <p class="post-lead-heading"><strong>Legfontosabb tanulságok</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Egyoldalúan nem lehet megfelelni.</strong> A pénzügyi adatmegosztási rendszer többszereplős keretmegállapodás, amely lefedi a szabványokat, az interfészkövetelményeket, a felelősségmegosztást és a vitarendezést. A megfelelés útja a tagság.</li>
   <li><strong>Az adathozzáférés árat kap.</strong> A PSD2 ingyenes fizetésiszámla-hozzáférésével szemben a javaslat megengedi az adatbirtokosnak az ésszerű díjazást, amely az adatok rendelkezésre bocsátásának költségéhez kötött. Ez olyan árazási képesség, amellyel a bankok többsége nem rendelkezik.</li>
-  <li><strong>A hatály a nyereséges termékekig ér.</strong> Jelzáloghitelek, hitelek, megtakarítások, befektetések, kriptoeszközök, nyugdíjak és nem-életbiztosítás — nem csak a folyószámla.</li>
-  <li><strong>A szöveg nem végleges, és éppen ez a lényeg.</strong> A FiDA-t 2025 elején majdnem elejtették, mégis fennmaradt. Továbbra is trilógusban van, a rendszerek szabálykönyvei pedig párhuzamosan íródnak — azok írják, akik megjelennek.</li>
+  <li><strong>A hatály a nyereséges termékekig ér.</strong> Jelzáloghitelek, hitelek, megtakarítások, befektetések, kriptoeszközök, nyugdíjak és nem-életbiztosítás: nem csak a folyószámla.</li>
+  <li><strong>A szöveg nem végleges, és éppen ez a lényeg.</strong> A FiDA-t 2025 elején majdnem elejtették, mégis fennmaradt. Továbbra is trilógusban van, a rendszerek szabálykönyvei pedig párhuzamosan íródnak: azok írják, akik megjelennek.</li>
 </ul>
 <p class="post-lead-related"><strong>Kapcsolódó olvasmányok:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">A brit fizetési előreterv 2026-ban</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 a migráció után: fizetési adatból banki termék</a>.</p>
 </aside>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Minden FiDA-ra épülő stratégiának őszinte helyzetjelentéssel kell kezdődnie arról, hol tart valójában a dosszié.
 
-A Bizottság **2023 júniusában** terjesztette elő, a PSD3-at és a fizetési szolgáltatási rendeletet vivő fizetési csomaggal együtt. 2025 elején a Bizottság munkaprogramjának kiszivárgott tervezete arra utalt, hogy a FiDA-t visszavonhatják — ezt akkoriban az uniós pénzügyi intézményekre háruló teher miatti aggodalmakra adott válaszként közölték. A végleges munkaprogram a függőben lévő javaslatok között tartotta, és a tárgyalás folytatódott. Túljutott a trilóguson, az intézmények pedig politikai megállapodásra törekszenek; a kötelezettségek várhatóan az elfogadás után, a rendszerek felállásával párhuzamosan lépnek életbe szakaszosan.
+A Bizottság **2023 júniusában** terjesztette elő, a PSD3-at és a fizetési szolgáltatási rendeletet vivő fizetési csomaggal együtt. 2025 elején a Bizottság munkaprogramjának kiszivárgott tervezete arra utalt, hogy a FiDA-t visszavonhatják: ezt akkoriban az uniós pénzügyi intézményekre háruló teher miatti aggodalmakra adott válaszként közölték. A végleges munkaprogram a függőben lévő javaslatok között tartotta, és a tárgyalás folytatódott. Túljutott a trilóguson, az intézmények pedig politikai megállapodásra törekszenek; a kötelezettségek várhatóan az elfogadás után, a rendszerek felállásával párhuzamosan lépnek életbe szakaszosan.
 
 Ebből a történetből két dolog következik, és ellentétes irányba húznak.
 
 A javaslat **politikailag túlélőképes, de politikailag nem biztonságos**, ezért kitett minden olyan program, amely a jelenlegi szöveg változatlan elfogadására épít. A hatály, az ütemezés és a díjazási mechanizmus pontosan azok a rendelkezések, amelyek a trilógusban mozognak.
 
-Ugyanakkor a legnagyobb eséllyel a **szerkezeti** elemek maradnak fenn — a rendszeralapú irányítás, a hozzájárulás-kezelő felületek, a díjazás elve —, mert ezek a javaslat architektúráját adják, nem a paramétereit. Egyben ezeknek a leghosszabb a fejlesztési átfutási idejük is.
+Ugyanakkor a legnagyobb eséllyel a **szerkezeti** elemek maradnak fenn (a rendszeralapú irányítás, a hozzájárulás-kezelő felületek, a díjazás elve), mert ezek a javaslat architektúráját adják, nem a paramétereit. Egyben ezeknek a leghosszabb a fejlesztési átfutási idejük is.
 
 A helyes tartás tehát sem a „várjuk meg a végleges szöveget”, sem az „építsünk a mostani tervezetre”. Azokat a képességeket kell felépíteni, amelyeket minden elképzelhető változat megkövetel, és ott kell jelen lenni, ahol a paraméterekről döntenek.
 
@@ -154,7 +154,7 @@ Ez az átlagos FiDA-program legszűkösebben ellátott része. Az intézmények 
 
 A PSD2 arra kötelezte a bankokat, hogy ingyen adják oda a fizetésiszámla-hozzáférést. A FiDA-javaslat máshonnan indul: az adatbirtokos **ésszerű díjazást** kérhet az adatfelhasználótól, az adatok rendelkezésre bocsátásának költségéhez kötve, objektív, átlátható és megkülönböztetésmentes módszertan alapján.
 
-Ez az egyetlen változás a kötelezettséget szabályozott terméksorhoz közelíti — és olyan képességet követel, amelyre a bankok többségének soha nem volt szüksége.
+Ez az egyetlen változás a kötelezettséget szabályozott terméksorhoz közelíti: és olyan képességet követel, amelyre a bankok többségének soha nem volt szüksége.
 
 ### 2. táblázat: Mire kell válaszolnia egy védhető díjazási álláspontnak
 
@@ -175,22 +175,22 @@ A fizetésiszámla-adat már strukturált volt, már valós idejű volt, és má
 
 Három képesség viszi az átfutási időt, és egyik sem függ a végleges szövegtől.
 
-**Ügyfélazonosítás-egyesítő réteg.** Egy adatkérés kiszolgálása azt jelenti, hogy tudni kell: a jelzáloghitel-ügyfél, a nyugdíjszámla-tulajdonos és a folyószámla-tulajdonos ugyanaz a személy — akkora bizonyossággal, amely mellett adat is kiadható. A legtöbb intézmény pontosan a próbálkozás pillanatában fedezi fel, hogy az azonosítás-egyesítése gyengébb a feltételezettnél.
+**Ügyfélazonosítás-egyesítő réteg.** Egy adatkérés kiszolgálása azt jelenti, hogy tudni kell: a jelzáloghitel-ügyfél, a nyugdíjszámla-tulajdonos és a folyószámla-tulajdonos ugyanaz a személy, akkora bizonyossággal, amely mellett adat is kiadható. A legtöbb intézmény pontosan a próbálkozás pillanatában fedezi fel, hogy az azonosítás-egyesítése gyengébb a feltételezettnél.
 
 **Termékadat-normalizálás.** A rendszer közös formátumokat fog meghatározni. Bármik legyenek is azok, az örökölt termékadat *bármely* külső szabványra való leképezése ugyanaz a munka, és ez a terv legnagyobb tétele.
 
-**A hozzájárulási állapot mint infrastruktúra.** A felület csak nézet. Alatta tartós, auditálható nyilvántartásnak kell állnia arról, melyik hozzájárulást adták meg, ki, milyen adatra, mennyi időre, és mikor vonták vissza — valós időben lekérdezhetően minden rendszer számára, amely kérést szolgál ki. Amelyik intézmény a hozzájárulási főkönyv előtt építi meg a felületet, azt építi meg, amit újra kell majd építenie.
+**A hozzájárulási állapot mint infrastruktúra.** A felület csak nézet. Alatta tartós, auditálható nyilvántartásnak kell állnia arról, melyik hozzájárulást adták meg, ki, milyen adatra, mennyi időre, és mikor vonták vissza: valós időben lekérdezhetően minden rendszer számára, amely kérést szolgál ki. Amelyik intézmény a hozzájárulási főkönyv előtt építi meg a felületet, azt építi meg, amit újra kell majd építenie.
 
 ## Működési forgatókönyv
 
-1. **Ültessen valakit a rendszerről szóló tárgyalásba.** Ne építészt — kereskedelmi tárgyalót, felelősségi és árazási mandátummal. Ez a rendelkezésre álló legnagyobb hozamú lépés, és ezt halasztják el a leggyakrabban.
+1. **Ültessen valakit a rendszerről szóló tárgyalásba.** Ne építészt: kereskedelmi tárgyalót, felelősségi és árazási mandátummal. Ez a rendelkezésre álló legnagyobb hozamú lépés, és ezt halasztják el a leggyakrabban.
 2. **Számolja ki most az adatszolgáltatás költségét.** Építse fel a felosztási modellt, amíg belső kérdés. A tárgyalási nyomás alatt kitalált díjazási módszertan nem állja ki a vizsgálódást.
 3. **Kezdje az ügyfélazonosítás-egyesítést, mielőtt a hatály eldől.** A FiDA minden változata megköveteli, hogy tudja: az ügyfele egyetlen ügyfél. Ezen a trilógus semmit nem változtat.
 4. **A hozzájárulási főkönyvet építse, ne a felületet.** A látható termék egy hét frontend-munka. Az alatta fekvő nyilvántartás az, aminek kétéves farka van.
 5. **Vegye számba őszintén a silókat.** Azonosítsa, mely hatály alá eső termékek nem képesek ma egyáltalán strukturált, aktuális adatot előállítani. Ez a lista a valódi programterv.
-6. **A hatályt kövesse, ne a címlapokat.** Azok a paraméterek, amelyek a trilógusban a legnagyobb eséllyel mozdulnak — mely termékek, mely adatok, milyen ütemezés —, pontosan azok, amelyeket a tervének újratervezés nélkül kell elnyelnie.
+6. **A hatályt kövesse, ne a címlapokat.** Azok a paraméterek, amelyek a trilógusban a legnagyobb eséllyel mozdulnak (mely termékek, mely adatok, milyen ütemezés), pontosan azok, amelyeket a tervének újratervezés nélkül kell elnyelnie.
 
-A PSD2 arra tanította a bankokat, hogy a nyílt adatot minimalizálandó megfelelési költségnek tekintsék. Ez az ösztön itt rossz kiindulópont. Amikor a hozzáférés árazott, a hatályát tárgyalás szabja meg, és azokra a termékekre terjed ki, amelyeken a bank valóban keres, akkor azok az intézmények szabják majd a feltételeket, amelyek piacként kezelik — azoknak, amelyek teherként.
+A PSD2 arra tanította a bankokat, hogy a nyílt adatot minimalizálandó megfelelési költségnek tekintsék. Ez az ösztön itt rossz kiindulópont. Amikor a hozzáférés árazott, a hatályát tárgyalás szabja meg, és azokra a termékekre terjed ki, amelyeken a bank valóban keres, akkor azok az intézmények szabják majd a feltételeket, amelyek piacként kezelik: azoknak, amelyek teherként.
 
 ## Gyakran ismételt kérdések
 
@@ -207,7 +207,7 @@ Keretmegállapodás adatbirtokosok, adatfelhasználók, valamint ügyfél- vagy 
 Azt, amire minden változatnak szüksége lesz: ügyfélazonosítás-egyesítést a terméksilók között, az örökölt termékadat normalizálását egy külső szabvány irányába, és tartós hozzájárulási főkönyvet a felület alatt. Ezek egyike sem függ attól, hogyan alakul a hatály vagy az ütemezés, és mindháromnak hosszú az átfutási ideje.
 
 **Ellenálljunk a FiDA-nak, vagy álljunk mögé?**  
-Egy olyan javaslattal szembeszegülni, amely már túlélt egy visszavonási kísérletet, rosszul használja fel a maradék időt. Termékenyebb kérdés, hogy az intézménye az Önt érdeklő szegmensekben nettó adatbirtokos-e vagy nettó adatfelhasználó — mert ez dönti el, hogy magas vagy alacsony díjazási módszertant akar-e, és ez a vita a rendszerben dől el, nem Brüsszelben.
+Egy olyan javaslattal szembeszegülni, amely már túlélt egy visszavonási kísérletet, rosszul használja fel a maradék időt. Termékenyebb kérdés, hogy az intézménye az Önt érdeklő szegmensekben nettó adatbirtokos-e vagy nettó adatfelhasználó: mert ez dönti el, hogy magas vagy alacsony díjazási módszertant akar-e, és ez a vita a rendszerben dől el, nem Brüsszelben.
 
 ## Hivatkozások
 

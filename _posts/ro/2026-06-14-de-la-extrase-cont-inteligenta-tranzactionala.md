@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Spațiu modern de birou financiar pe timp de noapte — simbolizând inteligența tranzacțională unificată pe care BankStatementParser o construiește din CAMT, PAIN.001, MT940, OFX, CSV și PDF-uri scanate"
+banner_alt: "Spațiu modern de birou financiar pe timp de noapte: simbolizând inteligența tranzacțională unificată pe care BankStatementParser o construiește din CAMT, PAIN.001, MT940, OFX, CSV și PDF-uri scanate"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "BankStatementParser, parser extrase de cont, CAMT, PAIN.001, MT940, OFX, QFX, OCR PDF, inteligență tranzacțională pentru trezorerie"
 language: "ro"
-excerpt: "BankStatementParser este un set de unelte open source în Python care transformă CAMT, PAIN.001, MT940, OFX/QFX, CSV și PDF-uri scanate într-un model unificat de tranzacții pe care trezoreria îl poate audita — parsere deterministe, fallback LLM, OCR, verificare a soldului și revizuire."
+excerpt: "BankStatementParser este un set de unelte open source în Python care transformă CAMT, PAIN.001, MT940, OFX/QFX, CSV și PDF-uri scanate într-un model unificat de tranzacții pe care trezoreria îl poate audita: parsere deterministe, fallback LLM, OCR, verificare a soldului și revizuire."
 last_reviewed: "2026-06-14"
 layout: "report"
 locale: "ro_RO"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Pe scurt">
 
-**Pe scurt.** Extrasele de cont sunt probă operațională — dar sosesc în CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF nativ și PDF scanat, fiecare cu particularitățile sale. BankStatementParser este setul de unelte open source în Python care le comprimă într-un singur model auditabil de tranzacții: parsere deterministe ISO 20022, fallback LLM pentru PDF-uri dezordonate, OCR pentru documente scanate, verificare a soldului, categorizare și o revizuire interactivă pe care trezoreria o poate folosi efectiv.
+**Pe scurt.** Extrasele de cont sunt probă operațională: dar sosesc în CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF nativ și PDF scanat, fiecare cu particularitățile sale. BankStatementParser este setul de unelte open source în Python care le comprimă într-un singur model auditabil de tranzacții: parsere deterministe ISO 20022, fallback LLM pentru PDF-uri dezordonate, OCR pentru documente scanate, verificare a soldului, categorizare și o revizuire interactivă pe care trezoreria o poate folosi efectiv.
 
 **Concluzii principale:**
 
 - **Modelul unificat de tranzacții este produsul.** Parsarea este mijlocul; reconcilierea, prognoza și auditul sunt finalitatea.
 - **Întâi deterministic, apoi AI.** Formatele structurate se parsează deterministic; doar PDF-urile dezordonate ajung la fallback LLM/OCR.
-- **Verificarea soldului este poarta de încredere.** Sold inițial + sum(mișcări) = sold final — sau fișierul este respins, nu importat în tăcere.
+- **Verificarea soldului este poarta de încredere.** Sold inițial + sum(mișcări) = sold final: sau fișierul este respins, nu importat în tăcere.
 - **Categorizarea este un flux de lucru, nu un model.** Regulile, sugestiile și revizuirea umană bat clasificarea opacă end-to-end.
 - **Open source este pista de audit.** Trezoreria și riscul pot inspecta fiecare regulă de parsare, fiecare fallback, fiecare prompt.
 

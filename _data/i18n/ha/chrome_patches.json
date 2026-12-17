@@ -1,21 +1,21 @@
 {
-  "_comment": "Hausa (ha) inline chrome patches — DRAFT pending native review.",
+  "_comment": "Hausa (ha) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Yi rajistar wasiƙar labarai\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — bayanan bincike kan biyan kuɗi, AI da kiriftografi bayan kwantum. Babu spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: bayanan bincike kan biyan kuɗi, AI da kiriftografi bayan kwantum. Babu spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"kai@banki.com.ng\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Yi rajistar wasiƙar labarai — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Yi rajistar wasiƙar labarai · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau gida\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ha/game-da-mu/index.html\">About</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ha/bincike/index.html\">Farar takardu da rahotanni</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ha/nazarin-shari-a/index.html\">Nazarin shari'a na zahiri</a></li>"
     ],
     [

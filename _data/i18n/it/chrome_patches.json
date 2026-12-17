@@ -1,21 +1,21 @@
 {
-  "_comment": "Italian inline chrome patches — DRAFT pending native review. Inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
+  "_comment": "Italian inline chrome patches: DRAFT pending native review. Inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Iscrizione alla newsletter\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — note di ricerca su pagamenti, IA e crittografia post-quantistica. Niente spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: note di ricerca su pagamenti, IA e crittografia post-quantistica. Niente spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"tu@banca.it\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Iscrizione alla newsletter — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Iscrizione alla newsletter · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",
@@ -70,7 +70,7 @@
       "aria-label=\"Home di Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/it/chi-sono/index.html\">Chi sono</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/it/ricerca/index.html\">Whitepaper e report</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/it/casi-di-studio/index.html\">Casi di studio reali</a></li>"
     ],
     [

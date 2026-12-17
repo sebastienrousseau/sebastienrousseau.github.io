@@ -16,10 +16,10 @@ keywords: "KyberLib, CRYSTALS-Kyber, NIST, FIPS 203, Rust, KEM, post-quantistica
 >
 > **Punti chiave**
 >
-> - **Implementazione di riferimento** — segue la specifica FIPS 203 in modo verificabile e testabile.
-> - **Sicurezza Rust** — memory-safety, immunità da buffer overflow, build deterministica.
-> - **Performance bancaria** — tempi di esecuzione misurati e prevedibili, adatti a integrazione in motore di autenticazione.
-> - **Open source** — disponibile con licenza Apache-2.0 per audit e riuso.
+> - **Implementazione di riferimento**: segue la specifica FIPS 203 in modo verificabile e testabile.
+> - **Sicurezza Rust**: memory-safety, immunità da buffer overflow, build deterministica.
+> - **Performance bancaria**: tempi di esecuzione misurati e prevedibili, adatti a integrazione in motore di autenticazione.
+> - **Open source**: disponibile con licenza Apache-2.0 per audit e riuso.
 
 ---
 
@@ -46,7 +46,7 @@ Questi algoritmos revolucionarios se apoyan in principios matemáticos diversos:
 
 ## Explorar la criptografía su retículos
 
-La criptografía su retículos (LBC — Lattice-Based Cryptography) emerge come favorita in QSC, ofreciendo una soluzione prometedora di crittografia post-quantistica (PQC). La LBC è polivalente, con applicazioni che van da i mecanismos di encapsulación di chiavi (KEM) fino a le firmas digitali e i esquemas di cifrado di chiave pública, anclados in i retículos matemáticos.
+La criptografía su retículos (LBC: Lattice-Based Cryptography) emerge come favorita in QSC, ofreciendo una soluzione prometedora di crittografia post-quantistica (PQC). La LBC è polivalente, con applicazioni che van da i mecanismos di encapsulación di chiavi (KEM) fino a le firmas digitali e i esquemas di cifrado di chiave pública, anclados in i retículos matemáticos.
 
 I retículos sono un concepto fundamental delle matemáticas che hanno hallado applicazioni in diversos campos, tra ellos la criptografía. In términos simples, un retículo è un arreglo regular di puntos in il espacio, formando una estructura semejante a una cuadrícula. Questi puntos sono conectados per líneas, formando una rete di celdas interconectadas. La disposición específica dei puntos e il suo espaciado definen le caratteristiche únicas di un retículo.
 

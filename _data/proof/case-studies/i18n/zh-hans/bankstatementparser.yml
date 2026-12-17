@@ -1,5 +1,5 @@
-title: "BankStatementParser——面向司库的统一交易情报引擎"
-banner_alt: "夜幕下的现代金融办公场景——象征 CAMT、MT940、OFX 与 CSV 银行对账单格式的统一交易情报"
+title: "BankStatementParser：面向司库的统一交易情报引擎"
+banner_alt: "夜幕下的现代金融办公场景：象征 CAMT、MT940、OFX 与 CSV 银行对账单格式的统一交易情报"
 sector: "开源 · 企业司库 · 风险数据聚合"
 role: "作者与维护者"
 status: "生产环境运行，持续维护"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   「带模式校验的 CAMT / MT940 / PAIN 解析器，针对扫描 PDF 的 OCR 回退路径，
-  确定性字段映射，符合 SR 11-7 审计取证要求——每一步转换均可记录、可复现。」
+  确定性字段映射，符合 SR 11-7 审计取证要求：每一步转换均可记录、可复现。」
 
 problem: >
   企业司库团队每日从数十家银行接收 CAMT、PAIN.001、MT940、OFX、CSV 以及扫描
@@ -35,7 +35,7 @@ rigour:
   - metric: "规范化目标"
     value: "单一统一交易记录模式"
   - metric: "审计轨迹"
-    value: "逐字段溯源——每行均记录源格式与解析器版本"
+    value: "逐字段溯源：每行均记录源格式与解析器版本"
   - metric: "许可证"
     value: "Apache-2.0 / MIT"
 

@@ -2,7 +2,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""CSP regression test — keep the Content-Security-Policy tight.
+"""CSP regression test: keep the Content-Security-Policy tight.
 
 The policy is shipped via `<meta http-equiv="Content-Security-Policy">`
 in every layout. Past regressions: someone adds `'unsafe-inline'` to
@@ -12,7 +12,7 @@ image stops loading. This gate fails the build on those changes.
 Properties enforced (across every rendered page):
 1. `script-src` has no `'unsafe-inline'` or `'unsafe-eval'`.
 2. `style-src` has no `'unsafe-inline'` or `'unsafe-eval'`.
-3. `img-src` has no bare `https:` allow — origins must be enumerated.
+3. `img-src` has no bare `https:` allow, origins must be enumerated.
 4. `default-src 'self'` is the policy's default.
 5. `object-src 'none'` is present (no embedded plugins).
 6. `base-uri 'self'` is present (no <base> shenanigans).
@@ -24,7 +24,7 @@ Run from repo root: ``python3 tests/validation/test_csp_strict.py``.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -38,7 +38,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 
-# Two orderings of the meta tag's attributes — Static Site Generator's minifier emits
+# Two orderings of the meta tag's attributes: Static Site Generator's minifier emits
 # `content` either before or after `http-equiv` depending on page kind.
 _CSP_META_RE_HTTP_FIRST = re.compile(
     r'<meta\b[^>]*?http-equiv=["\']?Content-Security-Policy["\']?[^>]*?'
@@ -75,7 +75,7 @@ def _b64_sha256(data: bytes) -> str:
 
 def _parse_directives(policy: str) -> dict[str, list[str]]:
     """Parse a CSP string into ``{directive: [tokens…]}``. Whitespace
-    is tolerant — Cloudflare's minifier may strip multiple spaces."""
+    is tolerant: Cloudflare's minifier may strip multiple spaces."""
     out: dict[str, list[str]] = {}
     for clause in policy.split(";"):
         clause = clause.strip()
@@ -90,18 +90,11 @@ def _has_bad_token(tokens: list[str], bad: str) -> bool:
     return any(t.strip("'\"") == bad for t in tokens)
 
 
-def check_policy(
-    directives: dict[str, list[str]],
-    rel: str,
-    *,
-    has_mermaid: bool = False,
-) -> list[str]:
+def check_policy(directives: dict[str, list[str]], rel: str) -> list[str]:
     """Static-shape checks on the policy itself.
 
-    `has_mermaid=True` exempts the page from the style-src 'unsafe-inline'
-    check. Mermaid v10 sets per-element fills/colors via element.style.X
-    at render time, which CSP would otherwise block. The Cloudflare Worker
-    CSP at the edge mirrors this allowance (workers/lang-router.js:79).
+    Pages with a Mermaid diagram get no exemption: main.js restores
+    Mermaid's styles through CSSOM, which style-src does not govern.
     """
     defects: list[str] = []
     script = directives.get("script-src", [])
@@ -110,15 +103,15 @@ def check_policy(
     if _has_bad_token(script, "unsafe-eval"):
         defects.append(f"{rel}: script-src contains 'unsafe-eval'")
     style = directives.get("style-src", [])
-    if _has_bad_token(style, "unsafe-inline") and not has_mermaid:
+    if _has_bad_token(style, "unsafe-inline"):
         defects.append(f"{rel}: style-src contains 'unsafe-inline'")
     if _has_bad_token(style, "unsafe-eval"):
         defects.append(f"{rel}: style-src contains 'unsafe-eval'")
     img = directives.get("img-src", [])
     if any(t == "https:" for t in img):
-        defects.append(f"{rel}: img-src has bare 'https:' — enumerate origins")
+        defects.append(f"{rel}: img-src has bare 'https:', enumerate origins")
     if "default-src" not in directives:
-        defects.append(f"{rel}: default-src missing — must be 'self'")
+        defects.append(f"{rel}: default-src missing, must be 'self'")
     elif "'self'" not in directives["default-src"]:
         defects.append(f"{rel}: default-src must include 'self'")
     if "object-src" not in directives or "'none'" not in directives["object-src"]:
@@ -130,7 +123,7 @@ def check_policy(
 
 def check_jsonld_hashes(policy: str, html: str, rel: str) -> list[str]:
     """Every inline JSON-LD body must have its sha256 covered by
-    script-src — otherwise the browser blocks the block and breaks
+    script-src: otherwise the browser blocks the block and breaks
     structured data. HTML comments are stripped first since the
     parser ignores `<script>` literals inside comments, and we
     mirror that behaviour to avoid false positives on the on-page
@@ -150,11 +143,11 @@ def check_jsonld_hashes(policy: str, html: str, rel: str) -> list[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
     pages = sorted(PUBLIC.rglob("index.html"))
     if not pages:
-        print("warn: no pages found — skipping CSP check", file=sys.stderr)
+        print("warn: no pages found, skipping CSP check", file=sys.stderr)
         return 0
     problems: list[str] = []
     for page in pages:
@@ -165,8 +158,7 @@ def main() -> int:
             problems.append(f"{rel}: no CSP <meta> tag found")
             continue
         directives = _parse_directives(policy)
-        has_mermaid = '<pre class="mermaid">' in html
-        problems.extend(check_policy(directives, rel, has_mermaid=has_mermaid))
+        problems.extend(check_policy(directives, rel))
         problems.extend(check_jsonld_hashes(policy, html, rel))
     if problems:
         print(f"csp-strict: {len(problems)} defect(s):", file=sys.stderr)

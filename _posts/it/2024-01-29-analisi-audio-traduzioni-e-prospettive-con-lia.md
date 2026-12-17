@@ -16,16 +16,16 @@ keywords: "IA, audio, trascrizione, Whisper, traduzione, sentiment, insight"
 >
 > **Punti chiave**
 >
-> - **Trascrizione di precisione** — Whisper e modelli analoghi raggiungono accuratezza umana su molte lingue.
-> - **Traduzione cross-lingua** — pipeline end-to-end da audio sorgente a testo nella lingua target.
-> - **Sentiment e intent** — estrazione di stati emotivi e intenzioni dalle chiamate clienti.
-> - **Casi d'uso bancari** — qualità delle chiamate, compliance KYC remoto, supporto al wealth management.
+> - **Trascrizione di precisione**: Whisper e modelli analoghi raggiungono accuratezza umana su molte lingue.
+> - **Traduzione cross-lingua**: pipeline end-to-end da audio sorgente a testo nella lingua target.
+> - **Sentiment e intent**: estrazione di stati emotivi e intenzioni dalle chiamate clienti.
+> - **Casi d'uso bancari**: qualità delle chiamate, compliance KYC remoto, supporto al wealth management.
 
 ---
 
 [**Audio Analyser ⧉**][00], apoyándose in Microsoft Azure AI Platform, redefine il panorama del análisis dei dati di audio. Questa strumento offre una conversión speech-to-text avanzada, un análisis di texto exhaustivo, insights accionables e traducciones fluidas, proporcionando eficientemente analíticas detalladas a partire da i dati di audio. È un activo esencial per settori come il studio di mercado, i centros di contacto, il servizio al cliente, la sanidad, la banca e le finanzas, transformando la manera in che interpretamos e utilizamos la informazione di audio.
 
-In il mercado actual impulsado per la experiencia, la capacità di analizar rapidamente i dati di audio del cliente —llamadas, chats, messaggi di voz— è stato vuelto esencial per fornire un soporte excepcional. Con expectativas crecientes, la analítica di voz nativa come **Audio Analyser** marca la differenza per le aziende che desean retener a i suoi clienti e cultivar relaciones duraderas.
+In il mercado actual impulsado per la experiencia, la capacità di analizar rapidamente i dati di audio del cliente (llamadas, chats, messaggi di voz) è stato vuelto esencial per fornire un soporte excepcional. Con expectativas crecientes, la analítica di voz nativa come **Audio Analyser** marca la differenza per le aziende che desean retener a i suoi clienti e cultivar relaciones duraderas.
 
 Impulsado per Microsoft Azure AI, **Audio Analyser** va più allá della transcripción básica per revelar insights accionables di ogni interacción di servizio. I suoi capacità punteras in lenguaje natural tratan instantáneamente più di 100 lenguas, analizan il texto in busca di sentimientos e intenciones e generano indicadores impactantes su i puntos di contacto críticos che i clienti mencionan più.
 
@@ -125,7 +125,7 @@ In suma, **Audio Analyser** reinventa lo posible per la utilización dei dati di
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## Fundamento tecnico — costruito su lo sólido
+## Fundamento tecnico: costruito su lo sólido
 
 ### Il papel della IA Azure in un análisis preciso
 

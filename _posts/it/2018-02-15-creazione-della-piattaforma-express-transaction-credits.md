@@ -18,10 +18,10 @@ keywords: "Express Transaction Credits, piattaforma, fintech, pagamenti, integra
 >
 > **Punti chiave**
 >
-> - **Crediti di transazione veloci** — esperienza istantanea per l'utente finale, regolamento posticipato in background.
-> - **Integrazione bancaria** — connessioni API con sistemi core banking esistenti, senza richiedere ricostruzioni infrastrutturali.
-> - **Sicurezza e conformità** — strati di autenticazione, anti-frode e audit progettati per ambienti regolamentati.
-> - **Esperienza prodotto** — flussi utente semplificati ottimizzati per la conversione mobile.
+> - **Crediti di transazione veloci**: esperienza istantanea per l'utente finale, regolamento posticipato in background.
+> - **Integrazione bancaria**: connessioni API con sistemi core banking esistenti, senza richiedere ricostruzioni infrastrutturali.
+> - **Sicurezza e conformità**: strati di autenticazione, anti-frode e audit progettati per ambienti regolamentati.
+> - **Esperienza prodotto**: flussi utente semplificati ottimizzati per la conversione mobile.
 
 ---
 

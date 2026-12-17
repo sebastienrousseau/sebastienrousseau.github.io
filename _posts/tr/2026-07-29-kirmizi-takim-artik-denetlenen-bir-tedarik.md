@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Belirleme, öz değerlendirme değil.</strong> Yetkili otoriteler hangi kuruluşların TLPT yapmak zorunda olduğunu sistemik önem, büyüklük ve BİT risk profiline göre belirler. Mikro işletmeler kapsam dışıdır. Kendi isteğinizle dahil olmazsınız ve sessizce çıkamazsınız.</li>
   <li><strong>Kısıt, tedarikçi pazarıdır.</strong> Article 27 akreditasyon ya da resmi davranış kuralları şartı, bağımsız bir güvence raporu ve suistimal ile ihmali de kapsayan mesleki sorumluluk sigortası getirir. Bu küçük bir havuzdur ve Birlik genelindeki her belirlenmiş kuruluş aynı üç yıllık saate bağlıdır.</li>
-  <li><strong>İç kırmızı takımlar programı tek başına taşıyamaz.</strong> Denetim onayı ve çıkar çatışması kontrolü koşuluyla her üç testin en fazla ikisinde kullanılabilirler — ve tehdit istihbaratı yine de kuruluşun dışından gelmek zorundadır.</li>
+  <li><strong>İç kırmızı takımlar programı tek başına taşıyamaz.</strong> Denetim onayı ve çıkar çatışması kontrolü koşuluyla her üç testin en fazla ikisinde kullanılabilirler: ve tehdit istihbaratı yine de kuruluşun dışından gelmek zorundadır.</li>
   <li><strong>Dışarıya verdiğiniz kritik işlevler kapsamdadır.</strong> Kritik veya önemli bir işlev bir BİT üçüncü taraf sağlayıcısına bağlıysa, o sağlayıcı testin içine çekilebilir. Sözleşmenin buna izin vermesi gereken an, kapsam görüşmesinden önceki andır, sonrası değil.</li>
 </ul>
 <p class="post-lead-related"><strong>İlgili okumalar:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">2026'da Bankacılık Dayanıklılık Endeksi</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, AB Yapay Zekâ Yasası ve Veri Egemenliği</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Yönetici Özeti**
 >
 > - **Rejim artık taslak değil, tanımlanmış durumda.** 18 Haziran 2025'te Resmî Gazete'de yayımlanan Commission Delegated Regulation (EU) 2025/1190, DORA Article 26 hükmünü; test kapsamı, metodoloji, sonuçlar, iç test sağlayıcılarının kullanımı ve Üye Devletler arasında karşılıklı tanımayı içeren denetim iş birliğini kapsayan düzenleyici teknik standartlarla tamamlar.
-> - **Zemin TIBER-EU'dur.** Rejim, tehdit istihbaratına dayalı etik kırmızı takım çalışması için Avrupa çerçevesi üzerine kuruludur; dolayısıyla TIBER deneyimi olan kuruluşlar sıfırdan başlamaz — ancak TIBER katılımı gönüllüydü, bu değil.
+> - **Zemin TIBER-EU'dur.** Rejim, tehdit istihbaratına dayalı etik kırmızı takım çalışması için Avrupa çerçevesi üzerine kuruludur; dolayısıyla TIBER deneyimi olan kuruluşlar sıfırdan başlamaz: ancak TIBER katılımı gönüllüydü, bu değil.
 > - **Üç yıl taban, plan değil.** Belirlenmiş kuruluşlar kritik işlevler genelinde en az üç yılda bir test yapar ve yetkili otorite bu sıklığı kuruluşun risk profiline göre artırabilir veya azaltabilir.
-> - **Test, teslimatın yalnızca yarısıdır.** Bir TLPT denetim kanıtı üretir. Çıktılar — kapsam gerekçesi, tehdit istihbaratı, saldırı anlatısı, giderme ve yeniden test — asıl önemli olan üründür ve sonradan derlenmek yerine egzersiz sırasında oluşturulmalıdır.
+> - **Test, teslimatın yalnızca yarısıdır.** Bir TLPT denetim kanıtı üretir. Çıktılar (kapsam gerekçesi, tehdit istihbaratı, saldırı anlatısı, giderme ve yeniden test) asıl önemli olan üründür ve sonradan derlenmek yerine egzersiz sırasında oluşturulmalıdır.
 
 ## Bir Test TLPT'ye Dönüştüğünde Gerçekte Ne Değişir
 
@@ -158,9 +158,9 @@ Test sağlayıcısı tedariğini bir çeyrek önceden planlanan rutin bir satın
 
 Olgun saldırgan yeteneği olan bankalar, iç ekibin bu yükü üstlenip üstlenemeyeceğini haklı olarak soruyor. Kısmen.
 
-İç test sağlayıcılarına; denetim onayı, yeterli kaynak ve çıkar çatışması yönetimi koşuluyla izin verilir — ancak iki katı sınırla. Her üç testte bir dış test sağlayıcısıyla sözleşme yapılmalıdır, yani bir iç ekip üç döngünün en fazla ikisini karşılayabilir. Ve tehdit istihbaratı sağlayıcısı, iç ekibin yürüttüğü testler dahil **her testte** kuruluşun dışından olmak zorundadır.
+İç test sağlayıcılarına; denetim onayı, yeterli kaynak ve çıkar çatışması yönetimi koşuluyla izin verilir: ancak iki katı sınırla. Her üç testte bir dış test sağlayıcısıyla sözleşme yapılmalıdır, yani bir iç ekip üç döngünün en fazla ikisini karşılayabilir. Ve tehdit istihbaratı sağlayıcısı, iç ekibin yürüttüğü testler dahil **her testte** kuruluşun dışından olmak zorundadır.
 
-Bu ikinci kural daha ilginç olanıdır, çünkü aslında yetenekle ilgili değildir. Bir iç istihbarat birimi, hangi sonuçların rahatsız edici olacağını bilir. İstihbaratın dışarıdan gelmesini şart koşmak, kurumun zaten test edilmekten rahatsızlık duymadığı şeyleri sessizce test eden bir kırmızı takıma karşı yapısal bir savunmadır — bir egzersizi bilgilendirici değil rahatlatıcı kılan başarısızlık biçimi budur.
+Bu ikinci kural daha ilginç olanıdır, çünkü aslında yetenekle ilgili değildir. Bir iç istihbarat birimi, hangi sonuçların rahatsız edici olacağını bilir. İstihbaratın dışarıdan gelmesini şart koşmak, kurumun zaten test edilmekten rahatsızlık duymadığı şeyleri sessizce test eden bir kırmızı takıma karşı yapısal bir savunmadır: bir egzersizi bilgilendirici değil rahatlatıcı kılan başarısızlık biçimi budur.
 
 Planlamaya pratik yansıması şu: iç yeteneği hizmet edebileceği döngüler için kurun, ama dış istihbaratı dönemsel değil kalıcı bir bütçe kalemi olarak ele alın.
 
@@ -172,7 +172,7 @@ Kurumsal bir banka için bu bir dipnot değildir. Ödemeler, saklama ve mutabaka
 
 1. **Sözleşme buna izin veriyor mu?** Geleneksel değerlendirme için yazılmış test hakkı maddeleri, sağlayıcının operasyon ekibi önceden uyarılmadan üretime karşı çalışan istihbarat odaklı bir kırmızı takımı çoğu zaman öngörmez.
 2. **Test bir olaya yol açarsa riski kim taşır?** Banka, test sağlayıcısı ve sağlayıcı arasında bu, bir test aralığı ayrıldıktan sonra zaman baskısı altında pazarlık edilerek değil, kapsam belirlemeden önce yazılı olarak çözülmelidir.
-3. **Sağlayıcı herkese aynı anda hizmet verebilir mi?** Çok sayıda belirlenmiş kuruluşa hizmet veren yoğunlaşmış bir sağlayıcı, test sağlayıcısı pazarıyla aynı eşzamanlı talebe maruz kalır — ve size öncelik verme yükümlülüğü yoktur.
+3. **Sağlayıcı herkese aynı anda hizmet verebilir mi?** Çok sayıda belirlenmiş kuruluşa hizmet veren yoğunlaşmış bir sağlayıcı, test sağlayıcısı pazarıyla aynı eşzamanlı talebe maruz kalır: ve size öncelik verme yükümlülüğü yoktur.
 
 Madde çalışmasının teslim süresi testinkinden uzundur. Diğer her denetimsel erişim hakkıyla aynı gerekçe ve aynı mantıkla, şimdi yenileme şablonuna girmesi gerekir.
 
@@ -191,7 +191,7 @@ Kanıt üreten bir egzersizle hikâye üreten bir egzersiz arasındaki farkı ü
 ## Operasyonel Uygulama Planı
 
 1. **Belirlenmeyi bekleyip beklemediğinizi netleştirin ve beklediğinizi varsayarak planlayın.** Tedarik süresi, resmi bildirimi beklemeyi pahalı seçenek yapacak kadar uzundur.
-2. **Test sağlayıcısı tedariğini bir proje takvimine değil, üç yıllık ileriye dönük plana koyun.** Bir sağlayıcı panelini Article 27 koşullarına — akreditasyon veya davranış kurallarına bağlılık, güvence raporu, sorumluluk sigortası — göre, bir zaman aralığına ihtiyaç duymadan çok önce nitelendirin.
+2. **Test sağlayıcısı tedariğini bir proje takvimine değil, üç yıllık ileriye dönük plana koyun.** Bir sağlayıcı panelini Article 27 koşullarına (akreditasyon veya davranış kurallarına bağlılık, güvence raporu, sorumluluk sigortası) göre, bir zaman aralığına ihtiyaç duymadan çok önce nitelendirin.
 3. **Dış tehdit istihbaratını kalıcı bir düzenleme olarak sözleşmeye bağlayın.** Testi kimin yürüttüğünden bağımsız olarak her döngüde gereklidir, dolayısıyla değişken bir maliyet değildir.
 4. **Üçüncü taraf maddelerini bu çeyrekte düzeltin.** Test hakkı, katılım yükümlülükleri, olay riskinin paylaşımı. Buradaki her şeyin içinde teslim süresi en uzun olan budur ve bir mühendislik işi değildir.
 5. **İlk egzersizden önce tespit telemetrisinin çözünürlüğünü yükseltin.** Kanıt paketi, kırmızı takım çalışırken kaydedilenden daha iyi olamaz.
@@ -202,7 +202,7 @@ Bu işi rahatça yürütecek kurumlar en etkileyici iç kırmızı takıma sahip
 ## Sıkça Sorulan Sorular
 
 **DORA'ya tabi her kuruluşun TLPT yapması gerekiyor mu?**  
-Hayır. Yetkili otoriteler bunu yapmakla yükümlü kuruluşları sistemik önem, büyüklük ve BİT risk profiline göre belirler ve mikro işletmeler kapsam dışıdır. Belirlenmemiş kuruluşlar DORA'nın genel dijital operasyonel dayanıklılık testi şartlarına tabi olmaya devam eder — beklenti ortadan kalkmaz, yalnızca resmi rejim kalkar.
+Hayır. Yetkili otoriteler bunu yapmakla yükümlü kuruluşları sistemik önem, büyüklük ve BİT risk profiline göre belirler ve mikro işletmeler kapsam dışıdır. Belirlenmemiş kuruluşlar DORA'nın genel dijital operasyonel dayanıklılık testi şartlarına tabi olmaya devam eder: beklenti ortadan kalkmaz, yalnızca resmi rejim kalkar.
 
 **Belirlenmiş bir kuruluş ne sıklıkla test yapmalı?**  
 Kritik veya önemli işlevleri kapsayacak şekilde en az üç yılda bir. Yetkili otorite, kuruluşun risk profiline ve operasyonel koşullarına göre daha yüksek ya da daha düşük bir sıklık talep edebilir.
@@ -211,7 +211,7 @@ Kritik veya önemli işlevleri kapsayacak şekilde en az üç yılda bir. Yetkil
 Denetim onayı, yeterli kaynak ve çıkar çatışması yönetimi koşuluyla her üç testin en fazla ikisinde; her üçüncü testte dış test sağlayıcısıyla sözleşme yapılmalıdır. Bundan ayrı olarak ve her döngüde, tehdit istihbaratı sağlayıcısı kuruluşun dışında olmak zorundadır.
 
 **Dışarıya iş verdiğimiz sağlayıcıların katılması gerekiyor mu?**  
-Katılmaları istenebilir. Kritik veya önemli bir işlev bir BİT üçüncü taraf sağlayıcısına bağlı olduğunda, o sağlayıcının sistemleri testin kapsamına girebilir ve sağlayıcının katılması istenebilir — test hakkının ve olay riskinin paylaşımının önceden sözleşmeyle çözülmesi gerekmesinin nedeni budur.
+Katılmaları istenebilir. Kritik veya önemli bir işlev bir BİT üçüncü taraf sağlayıcısına bağlı olduğunda, o sağlayıcının sistemleri testin kapsamına girebilir ve sağlayıcının katılması istenebilir: test hakkının ve olay riskinin paylaşımının önceden sözleşmeyle çözülmesi gerekmesinin nedeni budur.
 
 **Zaten TIBER-EU tatbikatları yapıyoruz. Uyumlu muyuz?**  
 İyi bir konumdasınız, çünkü rejim aynı çerçeve üzerine kurulu, ancak ikisi eşdeğer değil. TIBER katılımı gönüllüydü; DORA yükümlülüğü denetlenir, zorunlu bir sıklık taşır ve düzenleyici teknik standartlarda belirlenen özel test sağlayıcısı koşulları ile sınır ötesi tanıma düzenlemeleriyle birlikte gelir.

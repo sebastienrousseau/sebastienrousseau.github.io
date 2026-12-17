@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A carteira chega em dezembro. Os bancos aceitam um ano depois.
 
-**Por uma década, os bancos foram donos do login.** A instituição emitia a credencial, executava a autenticação, guardava a trilha de auditoria e decidia o que significava "verificado". O Regulamento Europeu de Identidade Digital encerra esse arranjo sem jamais dizê-lo de forma direta. Ele exige que todos os Estados-Membros disponibilizem uma carteira aos cidadãos até dezembro de 2026, e exige que os bancos — nomeados por setor, não por inferência — aceitem essa carteira para autenticação forte do usuário até dezembro de 2027. Entre essas duas datas há um ano em que a credencial existe, os clientes a carregam e a obrigação ainda não pesa. A maioria das instituições trata esse ano como folga. Ele é a janela de construção.
+**Por uma década, os bancos foram donos do login.** A instituição emitia a credencial, executava a autenticação, guardava a trilha de auditoria e decidia o que significava "verificado". O Regulamento Europeu de Identidade Digital encerra esse arranjo sem jamais dizê-lo de forma direta. Ele exige que todos os Estados-Membros disponibilizem uma carteira aos cidadãos até dezembro de 2026, e exige que os bancos (nomeados por setor, não por inferência) aceitem essa carteira para autenticação forte do usuário até dezembro de 2027. Entre essas duas datas há um ano em que a credencial existe, os clientes a carregam e a obrigação ainda não pesa. A maioria das instituições trata esse ano como folga. Ele é a janela de construção.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> O Regulation (EU) 2024/1183 reescreveu o eIDAS. Duas datas importam: até <strong>24 de dezembro de 2026</strong> cada Estado-Membro deve fornecer ao menos uma European Digital Identity Wallet, e até <strong>24 de dezembro de 2027</strong> as partes confiantes de grande e médio porte nos setores listados — entre eles bancos e serviços financeiros — devem aceitá-la para autenticação forte do usuário quando o usuário pedir. O papel do banco muda de emissor de credencial para parte confiante registrada, e o registro é uma precondição jurídica, não técnica. A engenharia é banal. As consequências de governança, responsabilidade civil e comprovação de identidade não são.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> O Regulation (EU) 2024/1183 reescreveu o eIDAS. Duas datas importam: até <strong>24 de dezembro de 2026</strong> cada Estado-Membro deve fornecer ao menos uma European Digital Identity Wallet, e até <strong>24 de dezembro de 2027</strong> as partes confiantes de grande e médio porte nos setores listados, entre eles bancos e serviços financeiros, devem aceitá-la para autenticação forte do usuário quando o usuário pedir. O papel do banco muda de emissor de credencial para parte confiante registrada, e o registro é uma precondição jurídica, não técnica. A engenharia é banal. As consequências de governança, responsabilidade civil e comprovação de identidade não são.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>A aceitação ocorre nos termos do usuário.</strong> A obrigação é acionada pelo pedido voluntário do usuário. O banco não escolhe quais clientes podem apresentar uma carteira, apenas se estará pronto quando isso acontecer.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Isto é lei consolidada, ao contrário da maior parte da pauta de 2026.** O Regulation (EU) 2024/1183 está em vigor. As datas estão fixadas no texto, e não pendentes em trílogo, o que faz deste um dos poucos programas que se pode planejar com confiança.
 > - **O banco se torna uma parte confiante.** Esse é um papel jurídico definido, com obrigação de registro anexada. É o primeiro regime de identidade em que um banco precisa declarar formalmente, a um órgão de registro público, o que pretende pedir aos clientes.
-> - **Aceitação não é estratégia de autenticação.** A obrigação é aceitar a apresentação de uma carteira quando o usuário a oferece. O que o banco faz com a garantia resultante — e como a concilia com o próprio modelo de risco — fica a cargo do banco.
+> - **Aceitação não é estratégia de autenticação.** A obrigação é aceitar a apresentação de uma carteira quando o usuário a oferece. O que o banco faz com a garantia resultante, e como a concilia com o próprio modelo de risco, fica a cargo do banco.
 > - **A parte difícil é o que acontece depois que a credencial é verificada.** Uma apresentação criptograficamente válida diz que o portador é quem o Estado afirma que ele é. Não diz se ele é a pessoa que abriu a conta em 2014.
 
 ## Duas datas, um intervalo
@@ -117,17 +117,17 @@ O Regulation (EU) 2024/1183 alterou o regulamento eIDAS original, o Regulation (
 
 A primeira recai sobre os Estados-Membros. Até **24 de dezembro de 2026**, cada um deve disponibilizar ao menos uma European Digital Identity Wallet a seus cidadãos e residentes. Trata-se de uma obrigação de oferta: o Estado, ou uma parte por ele designada, fornece a carteira, e as pessoas físicas não pagam por ela.
 
-A segunda recai sobre as partes confiantes. Até **24 de dezembro de 2027**, sob o Article 5f, as partes confiantes de grande e médio porte legal ou contratualmente obrigadas a usar autenticação forte do usuário para identificação — e que atuam em um dos setores listados, entre eles bancos e serviços financeiros — devem aceitar a carteira quando o usuário pedir voluntariamente para usá-la.
+A segunda recai sobre as partes confiantes. Até **24 de dezembro de 2027**, sob o Article 5f, as partes confiantes de grande e médio porte legal ou contratualmente obrigadas a usar autenticação forte do usuário para identificação (e que atuam em um dos setores listados, entre eles bancos e serviços financeiros) devem aceitar a carteira quando o usuário pedir voluntariamente para usá-la.
 
 São doze meses de distância, e a ordem importa. A credencial chega primeiro. A obrigação de aceitá-la chega um ano depois.
 
-A maioria dos planos de programa que vi ancora na data de 2027, o que é uma leitura razoável de um prazo de conformidade e uma leitura pobre do risco real. De dezembro de 2026 em diante, os clientes de um banco podem portar uma credencial de identidade digital emitida pelo Estado que o banco ainda não consegue consumir. Concorrentes que conseguem vão usá-la — para tempos de abertura de relacionamento medidos em segundos, e não em dias, e para jornadas de reautenticação que dispensam por completo o upload de documento. O prazo é 2027. A exposição competitiva começa em 2026.
+A maioria dos planos de programa que vi ancora na data de 2027, o que é uma leitura razoável de um prazo de conformidade e uma leitura pobre do risco real. De dezembro de 2026 em diante, os clientes de um banco podem portar uma credencial de identidade digital emitida pelo Estado que o banco ainda não consegue consumir. Concorrentes que conseguem vão usá-la: para tempos de abertura de relacionamento medidos em segundos, e não em dias, e para jornadas de reautenticação que dispensam por completo o upload de documento. O prazo é 2027. A exposição competitiva começa em 2026.
 
 ## Parte confiante é um papel jurídico, não um padrão de integração
 
 Esta é a disposição mais frequentemente ignorada nas leituras técnicas, e é a de maior prazo de maturação.
 
-Sob o Article 5b, quem pretende confiar em European Digital Identity Wallets deve se registrar no Estado-Membro onde está estabelecido. O registro não é um cadastro em portal de desenvolvedores. Ele identifica a instituição, consigna o Estado-Membro de estabelecimento e o número de registro e — decisivamente — cobre o uso pretendido, incluindo os atributos que a parte confiante vai solicitar.
+Sob o Article 5b, quem pretende confiar em European Digital Identity Wallets deve se registrar no Estado-Membro onde está estabelecido. O registro não é um cadastro em portal de desenvolvedores. Ele identifica a instituição, consigna o Estado-Membro de estabelecimento e o número de registro e, decisivamente, cobre o uso pretendido, incluindo os atributos que a parte confiante vai solicitar.
 
 Seguem três consequências, e nenhuma delas é um problema de engenharia.
 
@@ -135,7 +135,7 @@ Seguem três consequências, e nenhuma delas é um problema de engenharia.
 
 **Mudanças de produto adquirem dependência de registro.** Uma nova jornada que precise de um atributo fora do escopo registrado não é um item de sprint. Qualquer que seja o prazo administrativo em cada Estado-Membro, ele não é o mesmo dia.
 
-**Bancos multijurisdicionais se registram em mais de um lugar.** Uma instituição estabelecida em vários Estados-Membros lida com vários órgãos de registro. A carteira foi desenhada para ser transfronteiriça — uma carteira alemã funciona com uma parte confiante francesa —, mas a obrigação de registro se prende ao estabelecimento, e a estrutura do grupo determina quantas conversas isso significa.
+**Bancos multijurisdicionais se registram em mais de um lugar.** Uma instituição estabelecida em vários Estados-Membros lida com vários órgãos de registro. A carteira foi desenhada para ser transfronteiriça, uma carteira alemã funciona com uma parte confiante francesa, mas a obrigação de registro se prende ao estabelecimento, e a estrutura do grupo determina quantas conversas isso significa.
 
 ### Tabela 1: onde o banco se posiciona antes e depois
 
@@ -166,7 +166,7 @@ Uma apresentação de carteira dá garantia criptográfica de que um conjunto de
 
 Ela não diz que essa pessoa é o cliente que abriu a conta.
 
-Para a abertura de relacionamento, essa distinção pouco importa — a carteira chega perto do ideal, e a comprovação de identidade que hoje exige digitalização de documento, prova de vida e revisão manual colapsa em uma única apresentação. Para uma carteira de clientes existente, importa enormemente. Vincular uma identidade digital emitida pelo Estado a uma conta aberta em 2014 contra um passaporte já vencido, sob um nome que pode ter mudado, é um problema de correspondência de registros. É o mesmo trabalho de resolução de entidades que os programas de open finance e de dados de clientes redescobrem sem parar, e ele não fica mais fácil porque a credencial de entrada é criptograficamente excelente.
+Para a abertura de relacionamento, essa distinção pouco importa: a carteira chega perto do ideal, e a comprovação de identidade que hoje exige digitalização de documento, prova de vida e revisão manual colapsa em uma única apresentação. Para uma carteira de clientes existente, importa enormemente. Vincular uma identidade digital emitida pelo Estado a uma conta aberta em 2014 contra um passaporte já vencido, sob um nome que pode ter mudado, é um problema de correspondência de registros. É o mesmo trabalho de resolução de entidades que os programas de open finance e de dados de clientes redescobrem sem parar, e ele não fica mais fácil porque a credencial de entrada é criptograficamente excelente.
 
 Instituições que tratam a integração da carteira como um projeto de canal vão construir um fluxo de apresentação funcional e depois descobrir que a falha interessante é a taxa de correspondência contra seu próprio cadastro-mestre de clientes. Esse trabalho tem prazo longo e nenhuma dependência de qualquer ato de execução. Pode começar agora.
 
@@ -176,7 +176,7 @@ Instituições que tratam a integração da carteira como um projeto de canal v�
 |---|---|---|
 | Registro como parte confiante em cada Estado-Membro de estabelecimento | Órgão de registro em operação | Definir o escopo de atributos que você vai declarar |
 | Verificação de apresentação, lista de confiança e tratamento de revogação | Sim, para testes ponta a ponta | Seleção de protocolo e desenho do serviço |
-| Vincular uma identidade verificada a um registro de cliente existente | Não | Sim — este é o caminho crítico |
+| Vincular uma identidade verificada a um registro de cliente existente | Não | Sim: este é o caminho crítico |
 | Conciliar a aceitação da carteira com as obrigações de SCA | Não | Sim |
 | Responsabilidade, incidentes e disputas de uma credencial que você não emitiu | Não | Sim |
 | Revisão de minimização de atributos nas jornadas existentes | Não | Sim |

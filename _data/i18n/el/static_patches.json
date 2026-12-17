@@ -181,7 +181,7 @@
       ">Πώς η πλήρως ομομορφική κρυπτογράφηση επαναστατικοποιεί την ασφάλεια δεδομένων στην τραπεζική και τις χρηματοοικονομικές υπηρεσίες, διαφυλάσσοντας την ιδιωτικότητα απέναντι στις απειλές της κβαντικής εποχής.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">Μια ανάλυση του άρθρου MM1 της Apple για τα πολυτροπικά μεγάλα γλωσσικά μοντέλα: αρχιτεκτονική, στρατηγικές προεκπαίδευσης και αναδυόμενες δυνατότητες.<"
     ],
     [
@@ -571,6 +571,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Ευρετηριασμένα άρθρα</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Ανοιχτός κώδικας για τράπεζες, χρηματοπιστωτικά ιδρύματα, μεγάλες επιχειρήσεις και μικρές επιχειρήσεις.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Ανοιχτός κώδικας για</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>τράπεζες.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>χρηματοπιστωτικά ιδρύματα.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>μεγάλες επιχειρήσεις.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>μικρές επιχειρήσεις.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Επικοινωνήστε μαζί μας</a> <a class=\"pill ghost\" href=\"#catalog\">Περιήγηση σε όλα τα προϊόντα</a>"
     ]
   ]
 }

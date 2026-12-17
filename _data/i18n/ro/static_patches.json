@@ -1,5 +1,5 @@
 {
-  "_comment": "Română (ro) static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Română (ro) static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">IA generativă, LLM-uri multimodale, voce și modele de vorbire — și felul în care remodelează operațiunile bancare, relația cu clienții și ingineria de produs în instituțiile de prim rang.</p>"
+      "<p class=\"newsroom-excerpt\">IA generativă, LLM-uri multimodale, voce și modele de vorbire: și felul în care remodelează operațiunile bancare, relația cu clienții și ingineria de produs în instituțiile de prim rang.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Cum revoluționează criptarea complet homomorfă securitatea datelor în domeniul bancar și în serviciile financiare, protejând confidențialitatea în fața amenințărilor erei cuantice.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">O analiză a lucrării MM1 de la Apple despre modelele lingvistice mari multimodale — arhitectură, strategii de preantrenare și capabilități emergente.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">O analiză a lucrării MM1 de la Apple despre modelele lingvistice mari multimodale: arhitectură, strategii de preantrenare și capabilități emergente.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Ce fel de cercetări și publicații publicați\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Coexistă două direcții. <strong>Lucrările albe industriale</strong>, realizate pentru organizații precum Emerging Payments Association Asia (EPAA), examinează transformările structurale ale infrastructurilor de plăți — recent, impactul calculului cuantic relevant criptografic asupra rețelelor de decontare de gros și în timp real. <strong>Rapoartele de cercetare aplicată</strong> vizează subiecte tehnice precise (de exemplu: recunoașterea vocală în timp real cu Whisper + Metal Performance Shaders pe Apple Silicon) și apar ca PDF-uri care pot fi achiziționate individual.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Coexistă două direcții. <strong>Lucrările albe industriale</strong>, realizate pentru organizații precum Emerging Payments Association Asia (EPAA), examinează transformările structurale ale infrastructurilor de plăți: recent, impactul calculului cuantic relevant criptografic asupra rețelelor de decontare de gros și în timp real. <strong>Rapoartele de cercetare aplicată</strong> vizează subiecte tehnice precise (de exemplu: recunoașterea vocală în timp real cu Whisper + Metal Performance Shaders pe Apple Silicon) și apar ca PDF-uri care pot fi achiziționate individual.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Calculul cuantic amenință fundamentele criptografice ale serviciilor financiare. Plățile — de la timp real la decontarea transfrontalieră — se sprijină pe protecții pe care calculul cuantic le va face în cele din urmă caduce. Această lucrare albă EPAA arată de ce industria trebuie să acționeze acum."
+      ">Calculul cuantic amenință fundamentele criptografice ale serviciilor financiare. Plățile, de la timp real la decontarea transfrontalieră, se sprijină pe protecții pe care calculul cuantic le va face în cele din urmă caduce. Această lucrare albă EPAA arată de ce industria trebuie să acționeze acum."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Pot comanda o lucrare sau vă pot invita la un eveniment\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Da — de la caz la caz, prin selecție. Misiunile comandate vizează plățile de gros, migrarea ISO 20022, criptografia post-cuantică pentru serviciile financiare și IA aplicată în domeniul bancar. Intervențiile la conferințe industriale, forumuri ale băncilor centrale și mese rotunde ale autorităților de reglementare sunt analizate individual. Folosiți <a href=\"/ro/contact/\">formularul de contact</a>, precizând tema, publicul și calendarul.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Da: de la caz la caz, prin selecție. Misiunile comandate vizează plățile de gros, migrarea ISO 20022, criptografia post-cuantică pentru serviciile financiare și IA aplicată în domeniul bancar. Intervențiile la conferințe industriale, forumuri ale băncilor centrale și mese rotunde ale autorităților de reglementare sunt analizate individual. Folosiți <a href=\"/ro/contact/\">formularul de contact</a>, precizând tema, publicul și calendarul.</p></section>"
     ],
     [
       "(<summary[^>]*>Cum urmăresc publicațiile noi\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Articolele și notele de cercetare noi sunt anunțate cu prioritate prin <a href=\"/ro/rss.xml\">fluxul RSS</a> al site-ului și prin buletinul informativ <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, care acoperă criptografia post-cuantică, politica băncilor centrale și foaia de parcurs a migrării principalelor scheme de plăți. Fără spam — doar noutățile.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Articolele și notele de cercetare noi sunt anunțate cu prioritate prin <a href=\"/ro/rss.xml\">fluxul RSS</a> al site-ului și prin buletinul informativ <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, care acoperă criptografia post-cuantică, politica băncilor centrale și foaia de parcurs a migrării principalelor scheme de plăți. Fără spam: doar noutățile.</p></section>"
     ],
     [
       "(<summary[^>]*>Sub ce licență sunt publicate aceste proiecte\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Pot folosi aceste biblioteci într-un mediu bancar reglementat\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Da, cu precauțiile obișnuite. Bibliotecile sunt lucrări open source independente, nu un produs reglementat. Aplicați procesele voastre obișnuite de lanț de aprovizionare, securitate și revizuire a dependențelor — vendoring prin oglinda internă, scanare SBOM, fixare prin Git SHA sau amprentă criptografică — înainte de orice implementare în producție pe infrastructura de plăți.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Da, cu precauțiile obișnuite. Bibliotecile sunt lucrări open source independente, nu un produs reglementat. Aplicați procesele voastre obișnuite de lanț de aprovizionare, securitate și revizuire a dependențelor (vendoring prin oglinda internă, scanare SBOM, fixare prin Git SHA sau amprentă criptografică) înainte de orice implementare în producție pe infrastructura de plăți.</p></section>"
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",
@@ -508,6 +508,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Articole indexate</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source pentru bănci, instituții financiare, companii mari și afaceri mici.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source pentru</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bănci.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>instituții financiare.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>companii mari.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>afaceri mici.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Contactați-ne</a> <a class=\"pill ghost\" href=\"#catalog\">Explorează toate produsele</a>"
     ]
   ]
 }

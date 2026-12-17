@@ -15,7 +15,7 @@ keywords: "pacs008, ISO 20022 pacs.008, انتقال اعتباری مشتری �
 
 پل‌زدن میان داده‌های مالی قدیمی و پیام‌رسانی ساختاریافته‌ی بین‌بانکی از طریق یک خط‌لوله‌ی پایتون قابل‌ممیزی و اعتبارسنجی‌شده با اسکیما.
 
-نقطه‌ی مرجع متن‌باز این مقاله [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — open-source Python library") است. این مخزن به‌عنوان یک کتابخانه‌ی پایتون برای خودکارسازی پیام‌های XML انتقال اعتباری مشتری میان مؤسسات مالی (FI-to-FI) بر پایه‌ی [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) pacs.008 معرفی شده است.
+نقطه‌ی مرجع متن‌باز این مقاله [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: open-source Python library") است. این مخزن به‌عنوان یک کتابخانه‌ی پایتون برای خودکارسازی پیام‌های XML انتقال اعتباری مشتری میان مؤسسات مالی (FI-to-FI) بر پایه‌ی [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) pacs.008 معرفی شده است.
 
 ## چرا این پروژه‌ی متن‌باز در سال ۲۰۲۶ اهمیت دارد
 

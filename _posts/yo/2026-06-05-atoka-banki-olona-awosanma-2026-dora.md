@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àpẹrẹ pátákó circuit tó yí padà di àwòrán ìlú — èyí ni ìmúrasílẹ̀ ìríran tí a yàn fún bánkì ọlọ́nà-àwọsánmà: àwọn ìpilẹ̀ platform-engineering tí a rán mọ́ aṣọ iṣẹ́ bánkì."
+banner_alt: "Àpẹrẹ pátákó circuit tó yí padà di àwòrán ìlú: èyí ni ìmúrasílẹ̀ ìríran tí a yàn fún bánkì ọlọ́nà-àwọsánmà: àwọn ìpilẹ̀ platform-engineering tí a rán mọ́ aṣọ iṣẹ́ bánkì."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Atọ́ka Bánkì Ọlọ́nà-Àwọsánmà 2026"
 short_name: "sebastienrousseau"
-subtitle: "Ìfaradà àwọsánmà DORA wà ní ìpele àbójútó. Àwọn ìpinnu platform-engineering tí a ṣe láti 2024-2025 ni ohun tí ìyípo àbójútó 2026 yóò ṣàyẹ̀wò — paved roads Kubernetes, Backstage portal, GitOps, Open Policy Agent ní admission, OpenTelemetry láti ibẹ̀rẹ̀ dé òpin — tí ń ṣe ẹ̀rí àkójọpọ̀ DORA Article 8 gẹ́gẹ́ bí ohun ìfilọ́lẹ̀, kì í ṣe ní àkókò ìdánwò."
-excerpt: "Àpẹrẹ ẹ̀rọ fún bánkì ọlọ́nà-àwọsánmà ní ìpele àbójútó DORA. Àwọn ìpilẹ̀ platform-engineering márùn — paved roads Kubernetes, Backstage portal, GitOps nípasẹ̀ ArgoCD, admission Open Policy Agent, OpenTelemetry láti ibẹ̀rẹ̀ dé òpin — ṣe ẹ̀rí àkójọpọ̀ DORA Article 8 ní iyara pipeline. Àwọn àdánwò ìjáde tí a ṣe lọ́dọọdún fún àwọn CIF tó dá lórí CTPP lórí àfojúsùn RTO tó wá látinú BIA. Àwọn àṣàyàn àwọsánmà alágbára (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) gẹ́gẹ́ bí ìpinnu ẹ̀rọ, kì í ṣe àmì òwò."
+subtitle: "Ìfaradà àwọsánmà DORA wà ní ìpele àbójútó. Àwọn ìpinnu platform-engineering tí a ṣe láti 2024-2025 ni ohun tí ìyípo àbójútó 2026 yóò ṣàyẹ̀wò (paved roads Kubernetes, Backstage portal, GitOps, Open Policy Agent ní admission, OpenTelemetry láti ibẹ̀rẹ̀ dé òpin) tí ń ṣe ẹ̀rí àkójọpọ̀ DORA Article 8 gẹ́gẹ́ bí ohun ìfilọ́lẹ̀, kì í ṣe ní àkókò ìdánwò."
+excerpt: "Àpẹrẹ ẹ̀rọ fún bánkì ọlọ́nà-àwọsánmà ní ìpele àbójútó DORA. Àwọn ìpilẹ̀ platform-engineering márùn (paved roads Kubernetes, Backstage portal, GitOps nípasẹ̀ ArgoCD, admission Open Policy Agent, OpenTelemetry láti ibẹ̀rẹ̀ dé òpin) ṣe ẹ̀rí àkójọpọ̀ DORA Article 8 ní iyara pipeline. Àwọn àdánwò ìjáde tí a ṣe lọ́dọọdún fún àwọn CIF tó dá lórí CTPP lórí àfojúsùn RTO tó wá látinú BIA. Àwọn àṣàyàn àwọsánmà alágbára (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) gẹ́gẹ́ bí ìpinnu ẹ̀rọ, kì í ṣe àmì òwò."
 tags: "cloud native banking, DORA, platform engineering, ìfaradà àwọsánmà, sovereign cloud, ìrójú ìṣiṣẹ́, ISO 20022, ìsirò ìpamọ́ lẹ́yìn quantum, AI, open source"
 theme-color: "0, 83, 191"
 title: "Atọ́ka Bánkì Ọlọ́nà-Àwọsánmà ní 2026: DORA, Platform Engineering, Àwọsánmà Alágbára, àti Ìfaradà Iṣẹ́"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA, kì í ṣe ìpele ìmúrasílẹ̀. Ìlànà náà ti wà ní agbára láti 17 January 2025; ètò ìfìdíkalẹ̀ CTPP lábẹ́ Articles 28-44 ti ń ṣí láti 2025-2026; AWS, Microsoft (Azure), Google (GCP), àti Salesforce gbogbo wọn wà nínú tàbí lẹ́bàá àlà ìfìdíkalẹ̀; [àwọn àyájẹ́yọ àbójútó 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28") ECB ní àwọn ètò gbangba lórí ìmúrasílẹ̀ ìparun-àwọsánmà àti penetration testing tí ìhàlẹ̀ ń darí. Iṣẹ́ ẹ̀rọ tó ṣe pàtàkì ni àwọn ìpilẹ̀ platform-engineering — paved roads lórí Kubernetes pẹ̀lú Backstage àti OPA àti OpenTelemetry — tí ó ṣe ẹ̀rí àkójọpọ̀ DORA Article 8 ní iyara pipeline ìfilọ́lẹ̀, pẹ̀lú ẹ̀rí àdánwò ìjáde tí ó yà ìrọ́pò gbígbàgbọ́ kúrò nínú eré ìwé.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA, kì í ṣe ìpele ìmúrasílẹ̀. Ìlànà náà ti wà ní agbára láti 17 January 2025; ètò ìfìdíkalẹ̀ CTPP lábẹ́ Articles 28-44 ti ń ṣí láti 2025-2026; AWS, Microsoft (Azure), Google (GCP), àti Salesforce gbogbo wọn wà nínú tàbí lẹ́bàá àlà ìfìdíkalẹ̀; [àwọn àyájẹ́yọ àbójútó 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28") ECB ní àwọn ètò gbangba lórí ìmúrasílẹ̀ ìparun-àwọsánmà àti penetration testing tí ìhàlẹ̀ ń darí. Iṣẹ́ ẹ̀rọ tó ṣe pàtàkì ni àwọn ìpilẹ̀ platform-engineering, paved roads lórí Kubernetes pẹ̀lú Backstage àti OPA àti OpenTelemetry, tí ó ṣe ẹ̀rí àkójọpọ̀ DORA Article 8 ní iyara pipeline ìfilọ́lẹ̀, pẹ̀lú ẹ̀rí àdánwò ìjáde tí ó yà ìrọ́pò gbígbàgbọ́ kúrò nínú eré ìwé.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Ìfaradà àwọsánmà DORA wà ní ìfipá-mú gbígbóná.</strong> Article 6 (ètò ìṣàkóso ewu ICT), Article 8 (àkójọpọ̀ ìwífúnni + ITS), Article 18 (ìròyìn ìṣẹ̀lẹ̀ ní wákàtí 4), Article 26 (TLPT tí a ṣàjọṣe pẹ̀lú TIBER-EU), Articles 28-44 (ètò CTPP) — gbogbo rẹ̀ wà ní agbára láti 17 January 2025. Ọ̀rọ̀ "ìmúrasílẹ̀ fún DORA" ti pẹ́ jù ní ìyípo ìṣàkóso méjì.</li>
+  <li><strong>Ìfaradà àwọsánmà DORA wà ní ìfipá-mú gbígbóná.</strong> Article 6 (ètò ìṣàkóso ewu ICT), Article 8 (àkójọpọ̀ ìwífúnni + ITS), Article 18 (ìròyìn ìṣẹ̀lẹ̀ ní wákàtí 4), Article 26 (TLPT tí a ṣàjọṣe pẹ̀lú TIBER-EU), Articles 28-44 (ètò CTPP): gbogbo rẹ̀ wà ní agbára láti 17 January 2025. Ọ̀rọ̀ "ìmúrasílẹ̀ fún DORA" ti pẹ́ jù ní ìyípo ìṣàkóso méjì.</li>
   <li><strong>Ètò ìfìdíkalẹ̀ CTPP ń ṣí.</strong> AWS, Microsoft (Azure), Google (GCP), àti Salesforce wà nínú tàbí lẹ́bàá àlà ìfìdíkalẹ̀. Ìfìdíkalẹ̀ fún European Supervisory Authorities ní àbójútó tààrà: àwọn ìbéèrè ìwífúnni, àyẹ̀wò orí-ìpò, ìmọ̀ràn àbójútó. Ìkójọpọ̀ olùpèsè-àwọsánmà ti di àfojúsùn àbójútó tí a ṣàkóso báyìí.</li>
   <li><strong>Platform engineering ni ohun-ìfilọ́lẹ̀ àpẹrẹ-iṣẹ́.</strong> Àwọn ìpilẹ̀ runtime márùn tí a sọ orúkọ wọn: paved roads tí ó dá lórí Kubernetes, portal olùdàgbàsókè Backstage (tàbí dọ́gba), GitOps nípasẹ̀ ArgoCD tàbí Flux, Open Policy Agent ní admission, OpenTelemetry láti ibẹ̀rẹ̀ dé òpin. Ẹ̀rí ní iyara pipeline borí àkójọ ìwé ní àkókò ìdánwò.</li>
-  <li><strong>Àwọsánmà alágbára jẹ́ ẹ̀rọ, kì í ṣe àmì òwò.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, àwọn àjọṣepọ̀ alágbára Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud, àti àwọn àṣàyàn tí ó dá lórí Gaia-X — kọ̀ọ̀kan ń bá ipò Schrems II + DORA Article 28 + EBA/GL/2019/02 ìfijáde pàtó kan. Kò sí ọ̀kan tí ó jẹ́ ìdáhùn tí a ti ṣe tán.</li>
-  <li><strong>Ẹ̀rí ìjáde tí a ṣe àdánwò ni ìyàtọ̀.</strong> Àwọn ìpín 81 àti 113-117 EBA/GL/2019/02 nílò ìṣàyẹ̀wò ìrọ́pò àti ẹ̀rí ìṣiṣẹ́ ètò-ìjáde — kì í ṣe PDF ètò-ìjáde nìkan. Tabletop ìdámẹ́rin ọdún kò tó; àwọn olùṣàbójútó retí ó kéré tán àdánwò ìṣiṣẹ́-ìjáde láti ibẹ̀rẹ̀ dé òpin ní ọdún kọ̀ọ̀kan fún iṣẹ́ pàtàkì tàbí pàtàkì.</li>
-  <li><strong>Àwọn nọ́mbà RTO àti RPO wá látinú àkójọ CIF, kì í ṣe ìrọ̀rùn ẹ̀rọ.</strong> Iṣẹ́ pàtàkì tàbí pàtàkì (CIF) kọ̀ọ̀kan ní àfojúsùn RTO / RPO tí ó dá lórí ipele — láàárọ̀ 2h / 15min fún Tier 1, 4h / 1h fún Tier 2, 24h / 4h fún Tier 3 — tí a yọrí láti inú ìṣàyẹ̀wò ipa-iṣẹ́ ti ilé-iṣẹ́, kì í ṣe láti ohun tí ẹgbẹ́ platform lè ṣe.</li>
+  <li><strong>Àwọsánmà alágbára jẹ́ ẹ̀rọ, kì í ṣe àmì òwò.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, àwọn àjọṣepọ̀ alágbára Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud, àti àwọn àṣàyàn tí ó dá lórí Gaia-X: kọ̀ọ̀kan ń bá ipò Schrems II + DORA Article 28 + EBA/GL/2019/02 ìfijáde pàtó kan. Kò sí ọ̀kan tí ó jẹ́ ìdáhùn tí a ti ṣe tán.</li>
+  <li><strong>Ẹ̀rí ìjáde tí a ṣe àdánwò ni ìyàtọ̀.</strong> Àwọn ìpín 81 àti 113-117 EBA/GL/2019/02 nílò ìṣàyẹ̀wò ìrọ́pò àti ẹ̀rí ìṣiṣẹ́ ètò-ìjáde: kì í ṣe PDF ètò-ìjáde nìkan. Tabletop ìdámẹ́rin ọdún kò tó; àwọn olùṣàbójútó retí ó kéré tán àdánwò ìṣiṣẹ́-ìjáde láti ibẹ̀rẹ̀ dé òpin ní ọdún kọ̀ọ̀kan fún iṣẹ́ pàtàkì tàbí pàtàkì.</li>
+  <li><strong>Àwọn nọ́mbà RTO àti RPO wá látinú àkójọ CIF, kì í ṣe ìrọ̀rùn ẹ̀rọ.</strong> Iṣẹ́ pàtàkì tàbí pàtàkì (CIF) kọ̀ọ̀kan ní àfojúsùn RTO / RPO tí ó dá lórí ipele (láàárọ̀ 2h / 15min fún Tier 1, 4h / 1h fún Tier 2, 24h / 4h fún Tier 3) tí a yọrí láti inú ìṣàyẹ̀wò ipa-iṣẹ́ ti ilé-iṣẹ́, kì í ṣe láti ohun tí ẹgbẹ́ platform lè ṣe.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA. [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Digital Operational Resilience Act") ti wà ní agbára láti 17 January 2025. Ètò ìfìdíkalẹ̀ olùpèsè-ẹgbẹ́-kẹta pàtàkì (CTPP) lábẹ́ Articles 28-44 ti ń ṣí láti 2025-2026, pẹ̀lú AWS, Microsoft (Azure), Google (GCP), àti Salesforce nínú tàbí lẹ́bàá àlà ìfìdíkalẹ̀. European Supervisory Authorities (EBA, EIOPA, ESMA) tẹ RTS àti ITS ìparí lórí [Register of Information ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") jáde ní 2024. Ẹgbẹ́ ECB Banking Supervision ní àwọn ètò gbangba lórí ìmúrasílẹ̀ ìparun-àwọsánmà àti penetration testing tí ìhàlẹ̀ ń darí nínú [àwọn àyájẹ́yọ àbójútó 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28"). Ìbéèrè ilé-iṣẹ́ kì í ṣe ìbéèrè bóyá láti ṣàjọṣe ètò àwọsánmà pẹ̀lú DORA — tí a ti pinnu — bí kò ṣe bóyá àwọn ìpilẹ̀ platform-engineering ilé-iṣẹ́ ń ṣe ẹ̀rí ní iyara pipeline ìfilọ́lẹ̀ dípò nínú àwọn PDF tí a kó papọ̀ ní ọ̀sẹ̀ kan ṣáájú ìdánwò.
+Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA. [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Digital Operational Resilience Act") ti wà ní agbára láti 17 January 2025. Ètò ìfìdíkalẹ̀ olùpèsè-ẹgbẹ́-kẹta pàtàkì (CTPP) lábẹ́ Articles 28-44 ti ń ṣí láti 2025-2026, pẹ̀lú AWS, Microsoft (Azure), Google (GCP), àti Salesforce nínú tàbí lẹ́bàá àlà ìfìdíkalẹ̀. European Supervisory Authorities (EBA, EIOPA, ESMA) tẹ RTS àti ITS ìparí lórí [Register of Information ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") jáde ní 2024. Ẹgbẹ́ ECB Banking Supervision ní àwọn ètò gbangba lórí ìmúrasílẹ̀ ìparun-àwọsánmà àti penetration testing tí ìhàlẹ̀ ń darí nínú [àwọn àyájẹ́yọ àbójútó 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28"). Ìbéèrè ilé-iṣẹ́ kì í ṣe ìbéèrè bóyá láti ṣàjọṣe ètò àwọsánmà pẹ̀lú DORA, tí a ti pinnu, bí kò ṣe bóyá àwọn ìpilẹ̀ platform-engineering ilé-iṣẹ́ ń ṣe ẹ̀rí ní iyara pipeline ìfilọ́lẹ̀ dípò nínú àwọn PDF tí a kó papọ̀ ní ọ̀sẹ̀ kan ṣáájú ìdánwò.
 
 ---
 
 > **Àkótán Aṣáájú / Àwọn Kókó Pàtàkì**
 >
 > - **Ìfaradà àwọsánmà DORA wà ní ìfipá-mú gbígbóná láti 17 January 2025.** Articles 6, 8, 18, 26 àti 28-44 gbogbo rẹ̀ wà ní agbára. Àwọn ìwádìí àbójútó láti ìgbì àkọ́kọ́ ìdánwò dé ní Q4 2025. Ọ̀rọ̀ "ìmúrasílẹ̀" ti pẹ́ jù ní ìyípo méjì.
-> - **Ètò ìfìdíkalẹ̀ CTPP ń ṣí.** AWS, Microsoft, Google, Salesforce — nínú tàbí lẹ́bàá. Ìfìdíkalẹ̀ fún ESAs ní ẹ̀tọ́ àbójútó tààrà tó ní àwọn ìbéèrè ìwífúnni, àyẹ̀wò orí-ìpò, àti ìmọ̀ràn àbójútó.
+> - **Ètò ìfìdíkalẹ̀ CTPP ń ṣí.** AWS, Microsoft, Google, Salesforce: nínú tàbí lẹ́bàá. Ìfìdíkalẹ̀ fún ESAs ní ẹ̀tọ́ àbójútó tààrà tó ní àwọn ìbéèrè ìwífúnni, àyẹ̀wò orí-ìpò, àti ìmọ̀ràn àbójútó.
 > - **Platform engineering ni ohun-ìfilọ́lẹ̀.** Paved roads Kubernetes (EKS / AKS / GKE / OpenShift), portal olùdàgbàsókè Backstage, GitOps (ArgoCD tàbí Flux), Open Policy Agent ní admission, OpenTelemetry láti ibẹ̀rẹ̀ dé òpin. Ìpilẹ̀ márùn tí a sọ orúkọ wọn; ohunkóhun tó bá ṣì kù jẹ́ ìwádìí.
-> - **Àwọsánmà alágbára jẹ́ ẹ̀rọ, kì í ṣe àmì òwò.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — kọ̀ọ̀kan ń bá ipò Schrems II + DORA Article 28 pàtó kan; kò sí ọ̀kan tí ó jẹ́ ìdáhùn tí a ti ṣe tán.
+> - **Àwọsánmà alágbára jẹ́ ẹ̀rọ, kì í ṣe àmì òwò.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: kọ̀ọ̀kan ń bá ipò Schrems II + DORA Article 28 pàtó kan; kò sí ọ̀kan tí ó jẹ́ ìdáhùn tí a ti ṣe tán.
 > - **Ẹ̀rí ìjáde tí a ṣe àdánwò nílò.** Àwọn ìpín 81 àti 113-117 EBA/GL/2019/02. Tabletop ìdámẹ́rin ọdún kò tó; àwọn olùṣàbójútó retí àdánwò ìṣiṣẹ́-ìjáde láti ibẹ̀rẹ̀ dé òpin ní ọdún kọ̀ọ̀kan fún iṣẹ́ pàtàkì tàbí pàtàkì kọ̀ọ̀kan.
 > - **RTO / RPO láti àkójọ CIF.** Tier 1: 2h / 15min. Tier 2: 4h / 1h. Tier 3: 24h / 4h. Tí a yọrí láti inú ìṣàyẹ̀wò ipa-iṣẹ́, kì í ṣe agbára ẹgbẹ́ platform.
 >
@@ -120,7 +120,7 @@ Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA. [Re
 
 Ìdí mẹ́ta tí ọ̀rọ̀ "ìmúrasílẹ̀" fi jẹ́ àṣìṣe ní 2026.
 
-**Lákọ̀ọ́kọ́, àkókò.** DORA ni a tẹ jáde ní December 2022. Àkókò ohun-èlò oṣù 24 parí ní 17 January 2025. RTS àti ITS ìparí ESAs — tó pẹ̀lú ITS lórí Register of Information tí a lo fún ìfìdíkalẹ̀ CTPP — a tẹ jáde ní 2024. Ìgbì àkọ́kọ́ àyẹ̀wò àbójútó ṣiṣẹ́ jálẹ̀ 2025; àwọn ìwádìí lórí ìpé ètò ìṣàkóso ewu ICT Article 6 àti ìbámu àkójọpọ̀ Article 8 dé ní Q4 2025 ní àwọn ilé-iṣẹ́ tier-1 púpọ̀.
+**Lákọ̀ọ́kọ́, àkókò.** DORA ni a tẹ jáde ní December 2022. Àkókò ohun-èlò oṣù 24 parí ní 17 January 2025. RTS àti ITS ìparí ESAs, tó pẹ̀lú ITS lórí Register of Information tí a lo fún ìfìdíkalẹ̀ CTPP, a tẹ jáde ní 2024. Ìgbì àkọ́kọ́ àyẹ̀wò àbójútó ṣiṣẹ́ jálẹ̀ 2025; àwọn ìwádìí lórí ìpé ètò ìṣàkóso ewu ICT Article 6 àti ìbámu àkójọpọ̀ Article 8 dé ní Q4 2025 ní àwọn ilé-iṣẹ́ tier-1 púpọ̀.
 
 **Ìkejì, ètò ìfìdíkalẹ̀ CTPP.** Article 31 ṣètò àwọn ìpinnu fún ìfìdíkalẹ̀ gẹ́gẹ́ bí olùpèsè-ẹgbẹ́-kẹta pàtàkì: ipa ètò bí ó bá kùnà, ìjẹ́pàtàkì àwọn iṣẹ́ tí a pèsè, ìwọ̀n àti ìdíjú àwọn iṣẹ́, ìrọ́pò. ESAs ń tọ́jú àkójọpọ̀ wọ́n sì ń tẹ àwọn ìpinnu ìfìdíkalẹ̀ jáde. AWS, Microsoft (Azure), Google (GCP), àti Salesforce wà nínú tàbí lẹ́bàá àlà ìfìdíkalẹ̀, gẹ́gẹ́ bí ìpín ọjà iṣẹ́-ìnáwó nípa ìpínlẹ̀ kọ̀ọ̀kan. Ìfìdíkalẹ̀ fún olùṣàbójútó aṣáájú (ọ̀kan nínú ESAs, tí a pín fún olùpèsè kọ̀ọ̀kan) ní àṣẹ àbójútó tààrà: àwọn ìbéèrè ìwífúnni lábẹ́ Article 37, àyẹ̀wò orí-ìpò lábẹ́ Article 38, ìmọ̀ràn lábẹ́ Article 35, àti ètò ìfihàn-gbangba lábẹ́ Article 41. Àwọn bánkì tí ó ń ṣiṣẹ́ lórí àwọn CTPP yẹn wà lábẹ́ ìfojúsọ́nà àbójútó dógba lórí bí wọ́n ṣe ṣàkóso ìgbẹ́kẹ̀lé tí a fìdíkalẹ̀ yẹn.
 
@@ -144,11 +144,11 @@ Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA. [Re
 | Àmì | Ohun Tí Ó Túmọ̀ Sí Fún Àwọn Bánkì | Orísun |
 |---|---|---|
 | **DORA ní ìfipá-mú gbígbóná láti 17 Jan 2025** | Àwọn ìwádìí àbójútó ìgbì àkọ́kọ́ dé Q4 2025; ìgbì kejì retí jálẹ̀ 2026 H2 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Ìfìdíkalẹ̀ CTPP ń ṣí jálẹ̀ 2025-2026** | AWS, Microsoft, Google, Salesforce nínú tàbí lẹ́bàá àlà; ìfìdíkalẹ̀ fún ESAs ní ẹ̀tọ́ àbójútó tààrà | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight") |
+| **Ìfìdíkalẹ̀ CTPP ń ṣí jálẹ̀ 2025-2026** | AWS, Microsoft, Google, Salesforce nínú tàbí lẹ́bàá àlà; ìfìdíkalẹ̀ fún ESAs ní ẹ̀tọ́ àbójútó tààrà | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight") |
 | **Àwọn àyájẹ́yọ àbójútó ECB 2026-28 ń sọ ìparun àwọsánmà ní gbangba** | Àwọn àpẹrẹ àbójútó tí a ṣe àfọwọ́yàn ń dán agbára láti gba ìparun CTPP tí a fìdíkalẹ̀ tó pẹ́ wò | [ECB Banking Supervision ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") |
 | **TIBER-EU tí a ṣàjọṣe pẹ̀lú DORA Article 26** | Ìwọ̀n TLPT bo àwọn iṣẹ́ pàtàkì / pàtàkì tí ó ní àwọn iṣẹ́ tí àwọsánmà ń gbé | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Àwọn ìtọ́ni ìfijáde EBA (EBA/GL/2019/02) ń bá DORA Article 28 ṣiṣẹ́** | Wíwà gangan (¶64), ìṣàyẹ̀wò ìrọ́pò (¶81), ètò ìjáde (¶113-117) — àwọn ìpín tí àwọn olùṣàbójútó ń dánwò ní gangan | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
-| **EU Cloud Services Scheme (EUCS) draft ń tẹ̀síwájú** | Ètò ìjẹ́rìí àwọsánmà alágbára ọjọ́ ọ̀la lábẹ́ EU Cybersecurity Act; draft tí ENISA tẹ jáde | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Cybersecurity Scheme for Cloud Services") |
+| **Àwọn ìtọ́ni ìfijáde EBA (EBA/GL/2019/02) ń bá DORA Article 28 ṣiṣẹ́** | Wíwà gangan (¶64), ìṣàyẹ̀wò ìrọ́pò (¶81), ètò ìjáde (¶113-117): àwọn ìpín tí àwọn olùṣàbójútó ń dánwò ní gangan | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
+| **EU Cloud Services Scheme (EUCS) draft ń tẹ̀síwájú** | Ètò ìjẹ́rìí àwọsánmà alágbára ọjọ́ ọ̀la lábẹ́ EU Cybersecurity Act; draft tí ENISA tẹ jáde | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Cybersecurity Scheme for Cloud Services") |
 
 ## Platform Engineering: Àwọn Ìpilẹ̀ Márùn Tí A Sọ Orúkọ Wọn
 
@@ -156,15 +156,15 @@ Bánkì ọlọ́nà-àwọsánmà ní 2026 wà ní ìpele àbójútó DORA. [Re
 
 ### 1. Paved Roads Tí Ó Dá Lórí Kubernetes
 
-CIF kọ̀ọ̀kan ń ṣiṣẹ́ lórí platform Kubernetes tí a ṣàkóso — EKS, AKS, GKE, tàbí OpenShift lórí CTPP tí a fìdíkalẹ̀, tàbí àṣàyàn tí vendor ń ṣàkóso. Ẹgbẹ́ platform ń ṣiṣẹ́ àpẹrẹ cluster wúrà kan ṣoṣo pẹ̀lú àbámọ tí a ṣàkóso: àwọn node láti inú àwòrán ìpilẹ̀ tí a kọ; ìyà-sọ́tọ̀ namespace-fún-ẹgbẹ́; profile pod-security-standards-restricted; àwọn policy nẹ́tíwọ́kì; ìgbé service-mesh (Istio tàbí Linkerd) fún ìfọwọ́sí àti ìríran àárín-iṣẹ́. Àwọn iṣẹ́ tuntun darapọ̀ mọ́ paved road nípasẹ̀ workflow ìbẹ̀rẹ̀ pẹ̀lú template tí ń ṣe àkójọpọ̀ Article 8 gẹ́gẹ́ bí ohun ìfilọ́lẹ̀.
+CIF kọ̀ọ̀kan ń ṣiṣẹ́ lórí platform Kubernetes tí a ṣàkóso: EKS, AKS, GKE, tàbí OpenShift lórí CTPP tí a fìdíkalẹ̀, tàbí àṣàyàn tí vendor ń ṣàkóso. Ẹgbẹ́ platform ń ṣiṣẹ́ àpẹrẹ cluster wúrà kan ṣoṣo pẹ̀lú àbámọ tí a ṣàkóso: àwọn node láti inú àwòrán ìpilẹ̀ tí a kọ; ìyà-sọ́tọ̀ namespace-fún-ẹgbẹ́; profile pod-security-standards-restricted; àwọn policy nẹ́tíwọ́kì; ìgbé service-mesh (Istio tàbí Linkerd) fún ìfọwọ́sí àti ìríran àárín-iṣẹ́. Àwọn iṣẹ́ tuntun darapọ̀ mọ́ paved road nípasẹ̀ workflow ìbẹ̀rẹ̀ pẹ̀lú template tí ń ṣe àkójọpọ̀ Article 8 gẹ́gẹ́ bí ohun ìfilọ́lẹ̀.
 
 ### 2. Portal Olùdàgbàsókè Bí Backstage
 
-Portal olùdàgbàsókè aárín — [Backstage ⧉](https://backstage.io/ "Backstage developer portal") koodu-ìṣí ti Spotify ni àpẹrẹ ìtọ́kasí, pẹ̀lú àwọn àṣàyàn ilé-iṣẹ́ tí ó yàtọ̀ — ń pèsè ìpamọ́ ohun tí ń ṣiṣẹ́ ní ibo. Ìwé-àkójọ ń ṣàkójọ iṣẹ́ kọ̀ọ̀kan, oníṣẹ́, ìgbẹ́kẹ̀lé, ìpín ìjẹ́pàtàkì, runbook, ìyípo on-call. Portal ń bá àkójọpọ̀ Article 8 ṣiṣẹ́ pọ̀: ohun tó wà ní ìwé-àkójọ kọ̀ọ̀kan ń yàwòrán sí ohun tó wà ní àkójọpọ̀; ohun tí kò ní ìtọ́kasí àkójọpọ̀ ń ṣe ìkùnà CI; ohun tó wà ní àkójọpọ̀ tí kò sí ní ìwé-àkójọ ń ṣe ìkìlọ̀ tó ń sọ àbójútó ṣáájú.
+Portal olùdàgbàsókè aárín: [Backstage ⧉](https://backstage.io/ "Backstage developer portal") koodu-ìṣí ti Spotify ni àpẹrẹ ìtọ́kasí, pẹ̀lú àwọn àṣàyàn ilé-iṣẹ́ tí ó yàtọ̀: ń pèsè ìpamọ́ ohun tí ń ṣiṣẹ́ ní ibo. Ìwé-àkójọ ń ṣàkójọ iṣẹ́ kọ̀ọ̀kan, oníṣẹ́, ìgbẹ́kẹ̀lé, ìpín ìjẹ́pàtàkì, runbook, ìyípo on-call. Portal ń bá àkójọpọ̀ Article 8 ṣiṣẹ́ pọ̀: ohun tó wà ní ìwé-àkójọ kọ̀ọ̀kan ń yàwòrán sí ohun tó wà ní àkójọpọ̀; ohun tí kò ní ìtọ́kasí àkójọpọ̀ ń ṣe ìkùnà CI; ohun tó wà ní àkójọpọ̀ tí kò sí ní ìwé-àkójọ ń ṣe ìkìlọ̀ tó ń sọ àbójútó ṣáájú.
 
 ### 3. Ìfilọ́lẹ̀ GitOps Nípasẹ̀ ArgoCD tàbí Flux
 
-Ìfilọ́lẹ̀ ìmúṣẹ ń lo olùṣàkóso GitOps — ArgoCD tàbí Flux ni ìmúrasílẹ̀ ìmúṣẹ ní 2026 — tí ń bá ipò ìkéde tí Git ti ṣe àkọsílẹ̀ mu pẹ̀lú cluster tí ń ṣiṣẹ́. `kubectl apply` ọwọ́ ń ṣe ìparí; ọ̀nà kan ṣoṣo sí ìmúṣẹ ni pull request tí a tipa. Ibi ìpamọ́ Git ni audit log; àwọn olùṣàbójútó tí ń béèrè "fihàn mí ìṣètò iṣẹ́ X ní ọjọ́ Y" gba Git tag, kì í ṣe screenshot.
+Ìfilọ́lẹ̀ ìmúṣẹ ń lo olùṣàkóso GitOps, ArgoCD tàbí Flux ni ìmúrasílẹ̀ ìmúṣẹ ní 2026, tí ń bá ipò ìkéde tí Git ti ṣe àkọsílẹ̀ mu pẹ̀lú cluster tí ń ṣiṣẹ́. `kubectl apply` ọwọ́ ń ṣe ìparí; ọ̀nà kan ṣoṣo sí ìmúṣẹ ni pull request tí a tipa. Ibi ìpamọ́ Git ni audit log; àwọn olùṣàbójútó tí ń béèrè "fihàn mí ìṣètò iṣẹ́ X ní ọjọ́ Y" gba Git tag, kì í ṣe screenshot.
 
 ### 4. Open Policy Agent Ní Admission
 
@@ -172,7 +172,7 @@ Open Policy Agent (OPA) jókòó nínú ìṣàka admission cluster ó sì ń m�
 
 ### 5. OpenTelemetry Láti Ibẹ̀rẹ̀ Dé Òpin
 
-Iṣẹ́ kọ̀ọ̀kan ń tu àwọn trace OpenTelemetry, àfojúsùn, àti log jáde. Ẹgbẹ́ platform ń ṣiṣẹ́ pipeline ìríran aárín — ní àbúrú Tempo tàbí Jaeger fún àwọn trace, Prometheus fún àwọn àfojúsùn, Loki tàbí OpenSearch fún àwọn log — tí ń fi ìlera CIF láti ibẹ̀rẹ̀ dé òpin, àwòrán ìgbẹ́kẹ̀lé, àti àwọn àkọ́sílẹ̀ ìpín-ìṣẹ̀lẹ̀ hàn. Fèrèsé ìpín Article 18 wákàtí-4 bẹ̀rẹ̀ pẹ̀lú àwárí; pipeline OTel ń kúrùn ọ̀nà láti àwárí sí ìpín sí ìbéèrè tí a lè wọ́, kì í ṣe ìpàdé triage.
+Iṣẹ́ kọ̀ọ̀kan ń tu àwọn trace OpenTelemetry, àfojúsùn, àti log jáde. Ẹgbẹ́ platform ń ṣiṣẹ́ pipeline ìríran aárín (ní àbúrú Tempo tàbí Jaeger fún àwọn trace, Prometheus fún àwọn àfojúsùn, Loki tàbí OpenSearch fún àwọn log) tí ń fi ìlera CIF láti ibẹ̀rẹ̀ dé òpin, àwòrán ìgbẹ́kẹ̀lé, àti àwọn àkọ́sílẹ̀ ìpín-ìṣẹ̀lẹ̀ hàn. Fèrèsé ìpín Article 18 wákàtí-4 bẹ̀rẹ̀ pẹ̀lú àwárí; pipeline OTel ń kúrùn ọ̀nà láti àwárí sí ìpín sí ìbéèrè tí a lè wọ́, kì í ṣe ìpàdé triage.
 
 ## Àwọsánmà Alágbára Gẹ́gẹ́ Bí Ẹ̀rọ, Kì í Ṣe Àmì Òwò
 
@@ -217,21 +217,21 @@ Iṣẹ́ pàtàkì tàbí pàtàkì kọ̀ọ̀kan ń yàwòrán sí ìpín ipe
 | **Tier 3 (important)** | Ìròyìn àti ìfijíṣẹ́ ìṣàkóso, ibi-ìmọ̀ tí ó dojú kọ oníbàárà, platform ìjọṣepọ̀ inú | wákàtí 24 | wákàtí 4 |
 | **Tier 4 (kò ṣe pàtàkì)** | Ètò HR inú, irinṣẹ́ ìpolówó, ìròyìn tí kò dojú kọ oníbàárà | wákàtí 72 | wákàtí 24 |
 
-Àwọn nọ́mbà wọ̀nyí jẹ́ àpẹẹrẹ — BIA ti ilé-iṣẹ́ ń ṣe tirẹ̀. Ohun tí platform engineering yóò fi jiṣẹ́ ni agbára tí a ti ṣe regression-test láti pé àwọn àfojúsùn tí ó wá látinú BIA, tí a fi hàn nípasẹ̀ àdánwò DR aládàáṣe fún iṣẹ́ kọ̀ọ̀kan tí a sì fọwọ́sí nípasẹ̀ àdánwò ìṣiṣẹ́-ìjáde ọdún fún àwọn CIF tó dá lórí CTPP.
+Àwọn nọ́mbà wọ̀nyí jẹ́ àpẹẹrẹ: BIA ti ilé-iṣẹ́ ń ṣe tirẹ̀. Ohun tí platform engineering yóò fi jiṣẹ́ ni agbára tí a ti ṣe regression-test láti pé àwọn àfojúsùn tí ó wá látinú BIA, tí a fi hàn nípasẹ̀ àdánwò DR aládàáṣe fún iṣẹ́ kọ̀ọ̀kan tí a sì fọwọ́sí nípasẹ̀ àdánwò ìṣiṣẹ́-ìjáde ọdún fún àwọn CIF tó dá lórí CTPP.
 
 ## Ohun Tí Èyí Túmọ̀ Sí Nípa Irú Bánkì
 
 ### Àwọn Bánkì Pàtàkì-Ètò Káàkiri Ayé
 
-Iṣòro tó le ni ìwọ̀n káàkiri àwọn ìlà-ìṣòwò: ẹgbẹẹgbẹ̀rún iṣẹ́, ọgọ́rùn-ún CIF, ìfihàn CTPP-tí-a-fìdíkalẹ̀ púpọ̀ jákèjádò àwọn ọjà, ìpínlẹ̀, àti profile ìfaradà. Ìnáwó ni agbára platform-engineering aárín — paved roads Kubernetes, portal Backstage, GitOps, OPA, OTel — tí ń ṣe ìbámu àkójọpọ̀ Article 8, àwòrán ìkójọpọ̀ CTPP, àti agbára ìṣiṣẹ́-ìjáde CIF-fún-CIF láìsí ìkọ̀-fún-ìlà-ìṣòwò àkànṣe.
+Iṣòro tó le ni ìwọ̀n káàkiri àwọn ìlà-ìṣòwò: ẹgbẹẹgbẹ̀rún iṣẹ́, ọgọ́rùn-ún CIF, ìfihàn CTPP-tí-a-fìdíkalẹ̀ púpọ̀ jákèjádò àwọn ọjà, ìpínlẹ̀, àti profile ìfaradà. Ìnáwó ni agbára platform-engineering aárín (paved roads Kubernetes, portal Backstage, GitOps, OPA, OTel) tí ń ṣe ìbámu àkójọpọ̀ Article 8, àwòrán ìkójọpọ̀ CTPP, àti agbára ìṣiṣẹ́-ìjáde CIF-fún-CIF láìsí ìkọ̀-fún-ìlà-ìṣòwò àkànṣe.
 
 ### Àwọn Bánkì Káàkiri àti Aárín-Ìwọ̀n
 
-Ìnáwó platform-engineering ní ìdáláre ní ipele yìí ṣùgbọ́n ìwọ̀n náà ní ààlà: yàn CIF méjì tàbí mẹ́ta tó ní ìjẹ́pàtàkì gíga jùlọ, kọ́ àpẹrẹ paved-road yí wọn ká, gba pé ohun-èlò àtijọ́ ń tẹ̀síwájú lórí àwọn ìṣàkóso tí ó wà fún àkókò àárín. Ipò àbójútó ṣe pàtàkì ju ìbo platform — agbára láti fi ẹ̀rí ìpé àkójọpọ̀ DORA Article 8 àti ìjáde tí a ṣe àdánwò hàn fún CIF mẹ́ta tó ga jùlọ bo àwọn ìdàrú àkọ́kọ́ ti olùṣàbójútó.
+Ìnáwó platform-engineering ní ìdáláre ní ipele yìí ṣùgbọ́n ìwọ̀n náà ní ààlà: yàn CIF méjì tàbí mẹ́ta tó ní ìjẹ́pàtàkì gíga jùlọ, kọ́ àpẹrẹ paved-road yí wọn ká, gba pé ohun-èlò àtijọ́ ń tẹ̀síwájú lórí àwọn ìṣàkóso tí ó wà fún àkókò àárín. Ipò àbójútó ṣe pàtàkì ju ìbo platform: agbára láti fi ẹ̀rí ìpé àkójọpọ̀ DORA Article 8 àti ìjáde tí a ṣe àdánwò hàn fún CIF mẹ́ta tó ga jùlọ bo àwọn ìdàrú àkọ́kọ́ ti olùṣàbójútó.
 
 ### Àwọn Bánkì Agbègbè àti Kéré
 
-Yíyàn vendor ju ìkọ́ inú. Yàn vendor platform bánkì tí ìṣètò Kubernetes-native rẹ̀ wà ní àkọsílẹ̀, tí ìbámu àkójọpọ̀ Article 8 rẹ̀ wà nínú, tí àwọn àdéhùn àkóónú àdéhùn DORA Article 28 rẹ̀ sì jẹ́ gbangba. Agbára ẹ̀rọ inú yí ìṣètò, ìbojú, àti ìdáhùn ìṣẹ̀lẹ̀ ká — kì í ṣe ìkọ́ platform.
+Yíyàn vendor ju ìkọ́ inú. Yàn vendor platform bánkì tí ìṣètò Kubernetes-native rẹ̀ wà ní àkọsílẹ̀, tí ìbámu àkójọpọ̀ Article 8 rẹ̀ wà nínú, tí àwọn àdéhùn àkóónú àdéhùn DORA Article 28 rẹ̀ sì jẹ́ gbangba. Agbára ẹ̀rọ inú yí ìṣètò, ìbojú, àti ìdáhùn ìṣẹ̀lẹ̀ ká: kì í ṣe ìkọ́ platform.
 
 ### Àwọn Fintech, PSP, àti Olùpèsè SaaS Tí Ń Sin Bánkì
 
@@ -239,7 +239,7 @@ Yíyàn vendor ju ìkọ́ inú. Yàn vendor platform bánkì tí ìṣètò Kub
 
 ## Ìparí
 
-Ìfaradà àwọsánmà DORA wà ní ìpele àbójútó. Àwọn ìpinnu platform-engineering tí a ṣe láti 2024-2025 ni ohun tí ìyípo àbójútó 2026 yóò ṣàyẹ̀wò. Àwọn ilé-iṣẹ́ tí yóò dabi ẹni tí ó gbàgbọ́ fún ECB àti EBA ní 2026-2028 ni àwọn tí ń ṣiṣẹ́ paved roads Kubernetes pẹ̀lú àwọn portal bí Backstage àti ìfilọ́lẹ̀ GitOps lábẹ́ admission Open Policy Agent pẹ̀lú OpenTelemetry láti ibẹ̀rẹ̀ dé òpin — tí ń ṣe ẹ̀rí àkójọpọ̀ Article 8 gẹ́gẹ́ bí ohun ìfilọ́lẹ̀ àti ẹ̀rí ìṣiṣẹ́-ìjáde tí a ṣe àdánwò gẹ́gẹ́ bí ìyípo ọdún, kì í ṣe ìdáhùn ìbéèrè àbójútó.
+Ìfaradà àwọsánmà DORA wà ní ìpele àbójútó. Àwọn ìpinnu platform-engineering tí a ṣe láti 2024-2025 ni ohun tí ìyípo àbójútó 2026 yóò ṣàyẹ̀wò. Àwọn ilé-iṣẹ́ tí yóò dabi ẹni tí ó gbàgbọ́ fún ECB àti EBA ní 2026-2028 ni àwọn tí ń ṣiṣẹ́ paved roads Kubernetes pẹ̀lú àwọn portal bí Backstage àti ìfilọ́lẹ̀ GitOps lábẹ́ admission Open Policy Agent pẹ̀lú OpenTelemetry láti ibẹ̀rẹ̀ dé òpin: tí ń ṣe ẹ̀rí àkójọpọ̀ Article 8 gẹ́gẹ́ bí ohun ìfilọ́lẹ̀ àti ẹ̀rí ìṣiṣẹ́-ìjáde tí a ṣe àdánwò gẹ́gẹ́ bí ìyípo ọdún, kì í ṣe ìdáhùn ìbéèrè àbójútó.
 
 Àwọn ilé-iṣẹ́ tí kò ṣe àwọn ìnáwó wọ̀nyẹn yóò ṣàwárí bóyá ẹgbẹ́ ìbámu ìlà-kejì wọn lè gba ìyípo àkọ́kọ́ ìwádìí àbójútó wọ̀ ṣáájú kí ìyípo kejì tó dé.
 
@@ -265,13 +265,13 @@ Bẹ́ẹ̀ kọ́. Àwọsánmà alágbára ń bá ipò Schrems II + ibùgbé-d
 
 **Báwo ni a ṣe nílò láti dán ìṣiṣẹ́-ìjáde wò ní ìgbà mélòó?**
 
-Àdánwò ìṣiṣẹ́-ìjáde láti ibẹ̀rẹ̀ dé òpin lọ́dọọdún fún CIF kọ̀ọ̀kan tó dá lórí CTPP tí a fìdíkalẹ̀. Idárayá tabletop àti àyẹ̀wò ìwé kò tó. Àdánwò gbọdọ̀ ṣe àkókò-sí-mímú-pa dà, ẹ̀rí ìgbé-data, ìdọ́gba iṣẹ́, àti ẹ̀rí ìnáwó — tí a wọn lórí àfojúsùn RTO àti RPO tí ó wá látinú BIA.
+Àdánwò ìṣiṣẹ́-ìjáde láti ibẹ̀rẹ̀ dé òpin lọ́dọọdún fún CIF kọ̀ọ̀kan tó dá lórí CTPP tí a fìdíkalẹ̀. Idárayá tabletop àti àyẹ̀wò ìwé kò tó. Àdánwò gbọdọ̀ ṣe àkókò-sí-mímú-pa dà, ẹ̀rí ìgbé-data, ìdọ́gba iṣẹ́, àti ẹ̀rí ìnáwó: tí a wọn lórí àfojúsùn RTO àti RPO tí ó wá látinú BIA.
 
 ## Àwọn Ìtọ́kasí
 
-- European Union, (2022). [Regulation (EU) 2022/2554 — Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
-- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight").
+- European Union, (2022). [Regulation (EU) 2022/2554: Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Banking Authority, (2019). [EBA/GL/2019/02: Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
+- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight").
 - European Supervisory Authorities, (2024). [Final Report on the ITS on the Register of Information under DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Supervisory priorities 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB priorities 2026-28").
 - European Central Bank, (2024). [TIBER-EU framework ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

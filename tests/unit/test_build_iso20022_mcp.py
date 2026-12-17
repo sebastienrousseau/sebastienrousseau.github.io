@@ -9,9 +9,9 @@ Cover the three failure classes a review found there:
 
 * the full swap pipeline against a minimal fake shell (hub metadata in,
   articles CollectionPage / hreflang / share-icon metadata out);
-* anti-silent-no-op behaviour — a shell missing an anchor must abort the
+* anti-silent-no-op behaviour: a shell missing an anchor must abort the
   build (SystemExit) instead of shipping /articles metadata;
-* replacement-template injection — body/title text containing ``\\g<0>`` or
+* replacement-template injection: body/title text containing ``\\g<0>`` or
   lone backslashes must land verbatim, never be re-interpreted by re.sub.
 
 Standalone run: ``python3 tests/unit/test_build_iso20022_mcp.py``
@@ -127,62 +127,35 @@ def test_full_build_swaps_hub_metadata_in() -> None:
     assert "x-black.svg" not in out.split("</head>")[0]  # no share icon in head
 
 
-def test_full_build_nav_has_five_top_items_with_dropdowns() -> None:
+def test_full_build_nav_is_the_site_wide_menu() -> None:
     out = _run_build(_fake_shell())
     # Nav ends at the </ul> directly before </nav> (nested ap-sub lists).
-    nav = out.split('<ul class="ap-menu">', 1)[1].split("</ul></nav>", 1)[0]
-    # 4 top-level dropdown items inside ap-menu (+ Get in touch CTA in .ap-nav-right).
+    site = mcp._site_nav.render_menu(mcp._site_nav.labels("en"))
+    items = site.split('<ul class="ap-menu">', 1)[1].rsplit("</ul>", 1)[0]
+    after = out.split('<ul class="ap-menu">', 1)[1]
+    assert after.startswith(items + "</ul>")
+    nav = after[: len(items)]
+    # The four menus of every layout, none of the retired labels.
     assert nav.count('<li class="has-sub">') == 4
-    assert nav.count('class="ap-sub"') == 4
-    for label in (
-        "Insights",
-        "Open source",
-        "Speaking",
-        "About",
-    ):
-        assert f">{label}</a>" in nav
-    # Each dropdown carries a disclosure button wired to its panel id.
-    for item_id, label in (
-        ("insights", "Insights"),
-        ("suite", "Open source"),
-        ("speaking", "Speaking"),
-        ("about", "About"),
-    ):
-        assert (
-            f'<button type="button" class="ap-sub-toggle" aria-expanded="false" '
-            f'aria-controls="sub-{item_id}" aria-label="Toggle {label} submenu">'
-        ) in nav
-        assert f'<ul id="sub-{item_id}" class="ap-sub">' in nav
-    # Sub-items present with their canonical hrefs.
-    for href, label in (
-        ("/articles/index.html", "Articles"),
-        ("/research/index.html", "Whitepapers &amp; Reports"),
-        ("/case-studies/index.html", "Real-World Case Studies"),
-        ("/topics/index.html", "Browse by Topic"),
-        ("/iso20022-mcp/index.html", "ISO 20022 MCP Suite"),
-        ("/iso20022-mcp-docs/index.html", "Documentation"),
-        ("/iso20022-mcp-reference/index.html", "API Reference"),
-        ("/iso20022-mcp-recipes/index.html", "Integration Recipes"),
-        ("/projects/index.html", "Open Source Projects"),
-        ("/speaking/index.html#spk-topics", "Public Speaking"),
-        ("/playlists/index.html", "Playlists"),
-        ("/about/index.html#main", "Full profile"),
-        ("/trust/index.html", "Trust &amp; Compliance"),
-        ("/contact/index.html", "Contact"),
-    ):
-        assert f'<li><a href="{href}">{label}</a></li>' in nav
+    for retired in ("Whitepapers", "Browse by Topic", "Toggle Speaking", "Trust &amp; Compliance"):
+        assert retired not in nav
     # No nav link points at the /papers/ redirect page.
     assert "/papers/" not in nav
-    # Ordering: Insights -> Open source -> Speaking -> About.
-    assert (
-        nav.index(">Insights</a>")
-        < nav.index(">Open source</a>")
-        < nav.index(">Speaking</a>")
-        < nav.index(">About</a>")
-    )
-    # No baked active marker — postbuild's inject_nav_active marks the
-    # /iso20022-mcp/ sub-item on the final page.
+    # The postbuild pass marks the active sub-item on the final page.
     assert "aria-current" not in nav
+
+
+def test_shared_layout_navigation_uses_the_same_concise_labels() -> None:
+    layouts = list((_ROOT / "_layouts").glob("*.html"))
+    checked = 0
+    for path in layouts:
+        shell = path.read_text(encoding="utf-8")
+        if 'id="sub-insights"' not in shell:
+            continue
+        assert '<a href="/case-studies/index.html">Case studies</a>' in shell, path
+        assert '<a href="/about/index.html">Biography</a>' in shell, path
+        checked += 1
+    assert checked > 0
 
 
 def test_full_build_replaces_collectionpage_jsonld() -> None:
@@ -224,8 +197,6 @@ def test_full_build_head_hygiene_and_copy() -> None:
     assert "`" not in body  # no literal backticks in rendered copy
     assert "Nine servers, one payment lifecycle." in out
     assert "Eight" not in out
-    # CLS guard: dimensions match the CSS aspect-ratio (16/9 tall band).
-    assert 'class="mcp-band-img-tall" width="1920" height="1080"' in out
     # Commands are <code>, arrows are hidden from AT, CTAs carry card names.
     assert '<code class="spk-mono">' in out
     assert '<span class="spk-arw" aria-hidden="true">' in out
@@ -440,11 +411,12 @@ def test_start_has_four_steps_with_human_loop() -> None:
     assert "final human approval and settlement" in sec
 
 
-def test_clock_band_uses_tall_crop() -> None:
+def test_hub_leads_with_useful_content_and_accurate_scope() -> None:
     out = _run_build(_fake_shell())
-    assert 'class="mcp-band-img-tall" width="1920" height="1080"' in out
-    assert "ocean-ng-L0xOtAnv94Y-1920.webp" in out
-    assert 'alt="" role="presentation"' in out
+    assert "Bring AI agents to ISO 20022 payments." in out
+    assert "responsible for authorisation and sending" in out
+    assert "ocean-ng-L0xOtAnv94Y-1920.webp" not in out
+    assert out.index('class="read-as"') < out.index('id="mcp-board"')
 
 
 def test_safety_section_has_four_cards_from_verified_copy() -> None:
@@ -464,7 +436,7 @@ def test_body_ships_no_inline_styles_or_em_dashes() -> None:
     out = _run_build(_fake_shell())
     body = out.split("<body", 1)[1]
     assert "style=" not in body  # strict CSP: zero inline styles
-    assert "—" not in body  # no em dashes anywhere in rendered copy
+    assert "\u2014" not in body  # no em dashes anywhere in rendered copy
 
 
 # --- benchmark sections: audience lens / board / regulators / receipts -------
@@ -713,7 +685,7 @@ def test_missing_og_title_exits_nonzero() -> None:
 
 def test_swap_into_shell_body_with_backslashes_lands_verbatim() -> None:
     body = r'<div class="x">literal \g<0> then \1 and a lone backslash \ end</div>'
-    # \w and a trailing lone backslash are invalid re replacement templates —
+    # \w and a trailing lone backslash are invalid re replacement templates:
     # they must pass through untouched (title is HTML-escaped, not re-parsed).
     title = "Title \\with backslashes \\"
     out = cs._swap_into_shell(_fake_shell(), body, title, "Desc", "https://example.com/x/")

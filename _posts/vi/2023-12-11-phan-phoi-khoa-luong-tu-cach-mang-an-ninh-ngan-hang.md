@@ -12,7 +12,7 @@ keywords: 'QKD, phân phối khoá lượng tử, BB84, mật mã lượng tử,
 
 ![Sơ đồ QKD](https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Phân phối Khoá Lượng tử (QKD) sử dụng các tính chất của cơ học lượng tử để phân phối khoá mã hoá với bảo mật được đảm bảo về mặt vật lý. Đối với các ngân hàng, nó là một câu trả lời cấu trúc — bổ sung cho PQC — đối với mối đe doạ lượng tử.
+> **TL;DR.** Phân phối Khoá Lượng tử (QKD) sử dụng các tính chất của cơ học lượng tử để phân phối khoá mã hoá với bảo mật được đảm bảo về mặt vật lý. Đối với các ngân hàng, nó là một câu trả lời cấu trúc, bổ sung cho PQC, đối với mối đe doạ lượng tử.
 >
 > **Điểm chính**
 >
@@ -38,7 +38,7 @@ Giao thức BB84 (Bennett & Brassard, 1984) là QKD đầu tiên và vẫn đư�
 3. Họ trao đổi công khai các bộ lọc đã sử dụng (không phải kết quả).
 4. Họ giữ lại chỉ các bit nơi cả hai sử dụng cùng bộ lọc.
 
-Nếu Eve cố gắng đo các photon trên đường, định lý không nhân bản (no-cloning) đảm bảo cô ấy gây nhiễu — và Alice và Bob phát hiện qua tỉ lệ lỗi.
+Nếu Eve cố gắng đo các photon trên đường, định lý không nhân bản (no-cloning) đảm bảo cô ấy gây nhiễu: và Alice và Bob phát hiện qua tỉ lệ lỗi.
 
 ## Triển khai thực tế
 

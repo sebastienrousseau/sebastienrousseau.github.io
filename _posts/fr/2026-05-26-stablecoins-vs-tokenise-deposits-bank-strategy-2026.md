@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoins 2026, dépôts tokenisés, dépôts bancaires, GENIUS Act, JPM Coin, jetons de dépôt, réserves de stablecoins, financement bancaire, monnaie numérique"
 language: "fr"
-excerpt: "Stablecoins et dépôts tokenisés convergent vers le règlement programmable mais divergent sur les modèles de bilan, juridiques, de liquidité et de confiance. La question stratégique 2026 pour les banques est la discipline de conception — quel modèle monétaire porte quel workflow client — et comment défendre la franchise de dépôts, le rôle de règlement et la marque régulée face à la concurrence des émetteurs privés."
+excerpt: "Stablecoins et dépôts tokenisés convergent vers le règlement programmable mais divergent sur les modèles de bilan, juridiques, de liquidité et de confiance. La question stratégique 2026 pour les banques est la discipline de conception, quel modèle monétaire porte quel workflow client, et comment défendre la franchise de dépôts, le rôle de règlement et la marque régulée face à la concurrence des émetteurs privés."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "fr_FR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Stratégie 2026 stablecoins versus dépôts tokenisés — financement bancaire, effets de réserve, jetons de dépôt, règlement programmable, et ce que les banques doivent défendre."
+item_description: "Stratégie 2026 stablecoins versus dépôts tokenisés : financement bancaire, effets de réserve, jetons de dépôt, règlement programmable, et ce que les banques doivent défendre."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Stratégie 2026 stablecoins versus dépôts tokenisés — financement bancaire, effets de réserve, jetons de dépôt, règlement programmable, et ce que les banques doivent défendre."
+twitter_description: "Stratégie 2026 stablecoins versus dépôts tokenisés : financement bancaire, effets de réserve, jetons de dépôt, règlement programmable, et ce que les banques doivent défendre."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>L'essentiel.</strong> Stablecoins et dépôts tokenisés délivrent tous deux un règlement programmable en 2026, mais ils reposent sur des bilans différents, des créances juridiques différentes, des profils de liquidité différents et des modèles de confiance différents. Les banques se trouvent à un point d'inflexion où la franchise de dépôts, le rôle de règlement et la marque régulée subissent simultanément la pression des émetteurs privés et celle d'alternatives bénies par le régulateur. La position défendable n'est pas « en construire un et ignorer l'autre » mais la discipline de conception : une architecture monétaire claire qui précise quel type de jeton porte quel workflow client, quels contrôles s'exécutent à la vitesse du workflow, et quelles preuves sont produites avant que le régulateur ne les demande.</p>
 <p class="post-lead-heading"><strong>Points clés</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Les deux actifs ne sont pas la même monnaie.</strong> Les stablecoins sont des passifs d'émetteur adossés à des réserves ; les dépôts tokenisés sont des passifs directs de banque commerciale — créances différentes, périmètres réglementaires différents, modes de défaillance différents.</li>
-  <li><strong>Le modèle défendable est hybride par conception.</strong> Les banques ont besoin des deux — stablecoins pour l'interopérabilité externe et la couverture 24×7, dépôts tokenisés pour maintenir la franchise de dépôts au bilan et rendre la liquidité intra-journalière programmable.</li>
-  <li><strong>Le modèle de contrôle doit être en temps réel.</strong> Les décisions AML, sanctions, liquidité, règlement et risque opérationnel doivent s'exécuter à la vitesse de la monnaie programmable — pas rétrospectivement sur des fichiers batch.</li>
+  <li><strong>Les deux actifs ne sont pas la même monnaie.</strong> Les stablecoins sont des passifs d'émetteur adossés à des réserves ; les dépôts tokenisés sont des passifs directs de banque commerciale : créances différentes, périmètres réglementaires différents, modes de défaillance différents.</li>
+  <li><strong>Le modèle défendable est hybride par conception.</strong> Les banques ont besoin des deux : stablecoins pour l'interopérabilité externe et la couverture 24×7, dépôts tokenisés pour maintenir la franchise de dépôts au bilan et rendre la liquidité intra-journalière programmable.</li>
+  <li><strong>Le modèle de contrôle doit être en temps réel.</strong> Les décisions AML, sanctions, liquidité, règlement et risque opérationnel doivent s'exécuter à la vitesse de la monnaie programmable, pas rétrospectivement sur des fichiers batch.</li>
   <li><strong>La qualité des données devient un avantage commercial.</strong> Contexte transactionnel structuré, signaux d'identité, journaux d'audit et enrichissement ISO 20022 constituent le substrat que les corporates paieront au prix fort.</li>
-  <li><strong>La fragmentation est l'ennemie.</strong> Des pilotes isolés par type de monnaie / régulateur / marché créent la prochaine décennie de risque opérationnel — seule une couche d'orchestration unique à l'économie mesurable l'emporte.</li>
+  <li><strong>La fragmentation est l'ennemie.</strong> Des pilotes isolés par type de monnaie / régulateur / marché créent la prochaine décennie de risque opérationnel : seule une couche d'orchestration unique à l'économie mesurable l'emporte.</li>
 </ul>
 </aside>
 <!-- lead-end -->

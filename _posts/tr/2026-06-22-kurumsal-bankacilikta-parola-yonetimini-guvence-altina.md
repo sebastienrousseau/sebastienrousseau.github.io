@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Rust derleyici çıktısını kaydıran bir geliştirici terminalinin yakın çekimi — kurumsal bir bankacılık kimlik doğrulama envanterinin altında yatan bellek-güvenli, denetlenebilir kriptografik altyapının görünür disiplini"
+banner_alt: "Rust derleyici çıktısını kaydıran bir geliştirici terminalinin yakın çekimi: kurumsal bir bankacılık kimlik doğrulama envanterinin altında yatan bellek-güvenli, denetlenebilir kriptografik altyapının görünür disiplini"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Bankacılık için Rust ile Sıfır Kesintili Kriptografik Yönetim"
 short_name: "sebastienrousseau"
-subtitle: "Saf Rust bir kriptografik çerçeve, bankaların eski parolaları HSM kilitlemeleriyle Argon2id'ye sorunsuzca yükseltmesini nasıl sağlar — ve bunun DORA ile Basel III uyumu için anlamı."
+subtitle: "Saf Rust bir kriptografik çerçeve, bankaların eski parolaları HSM kilitlemeleriyle Argon2id'ye sorunsuzca yükseltmesini nasıl sağlar: ve bunun DORA ile Basel III uyumu için anlamı."
 tags: "hsh, Rust, bankacılık, kriptografi, Argon2id, HSM, DORA, Basel-III, güvenlik, açık kaynak, operasyonel-dayanıklılık"
 theme-color: "0, 83, 191"
 title: "Kurumsal Bankacılıkta Parola Yönetimini Güvence Altına Almak: hsh ile Çoklu Algoritma Özetleme ve Yükseltmeler"
@@ -108,13 +108,13 @@ twitter_image_alt: "Sebastien Rousseau'nun siyah beyaz portresi"
 </aside>
 <!-- lead-end -->
 
-> **Yönetici özeti.** 2018 tehdit modeline göre kurulmuş bankacılık kimlik doğrulaması, 2026 düzenleyici rejimi altında artık amaca uygun değildir. GPU hızlandırmalı kırma, ASIC yoğunluğu ve yaklaşan post-kuantum ufku, PBKDF2 ile erken parametreli scrypt'in güvenlik marjını çökertmiştir; DORA Madde 5 bu çürümeyi yönetim kuruluna hesap veren bir yükümlülüğe dönüştürmüştür. Açık kaynaklı saf Rust bir çerçeve olan hsh sorunu paralel olarak üç katmanda ele alır: her başarılı oturum açmada saklanan kimlik bilgisini güncel Argon2id parametrelerine, bakım penceresi olmadan yeniden özetleyen bir `verify_and_upgrade` dağıtıcısı; tek başına bir veritabanı ihlalinin kırılabilir hiçbir şey üretmemesini sağlayan, HSM veya KMS ile kilitlenmiş bir peppering katmanı; ve C destekli kriptografik kütüphanelerin doğasında bulunan yabancı işlev arayüzü saldırı yüzeyini ortadan kaldıran bellek-güvenli bir tedarik zinciri. Sonuç, DORA'yı, Basel III operasyonel risk disiplinini, SM&CR üst düzey yönetici hesap verebilirliğini ve NIST IR 8547 post-kuantum göç ufkunu — kimlik doğrulama envanterini yükseltmek için tarihsel olarak gereken toplu sıfırlama programı olmadan — karşılayan bir altyapıdır.
+> **Yönetici özeti.** 2018 tehdit modeline göre kurulmuş bankacılık kimlik doğrulaması, 2026 düzenleyici rejimi altında artık amaca uygun değildir. GPU hızlandırmalı kırma, ASIC yoğunluğu ve yaklaşan post-kuantum ufku, PBKDF2 ile erken parametreli scrypt'in güvenlik marjını çökertmiştir; DORA Madde 5 bu çürümeyi yönetim kuruluna hesap veren bir yükümlülüğe dönüştürmüştür. Açık kaynaklı saf Rust bir çerçeve olan hsh sorunu paralel olarak üç katmanda ele alır: her başarılı oturum açmada saklanan kimlik bilgisini güncel Argon2id parametrelerine, bakım penceresi olmadan yeniden özetleyen bir `verify_and_upgrade` dağıtıcısı; tek başına bir veritabanı ihlalinin kırılabilir hiçbir şey üretmemesini sağlayan, HSM veya KMS ile kilitlenmiş bir peppering katmanı; ve C destekli kriptografik kütüphanelerin doğasında bulunan yabancı işlev arayüzü saldırı yüzeyini ortadan kaldıran bellek-güvenli bir tedarik zinciri. Sonuç, DORA'yı, Basel III operasyonel risk disiplinini, SM&CR üst düzey yönetici hesap verebilirliğini ve NIST IR 8547 post-kuantum göç ufkunu, kimlik doğrulama envanterini yükseltmek için tarihsel olarak gereken toplu sıfırlama programı olmadan, karşılayan bir altyapıdır.
 
-Kurumsal bankacılıkta kimlik doğrulamanın büyük çoğunluğu hâlâ 2018 tehdit modeline göre sertleştirilmiş bir parola katmanına dayanmaktadır. Onu kıran donanım ise ilerlemiştir. GPU çiftlikleri ölçeklenirken ve kriptografik açıdan önemli kuantum bilgisayarları (CRQC'ler) yaklaşırken eski özetleme — PBKDF2, erken scrypt — saldırganların çevrimdışı kırma kuyruğunda harcadığı her hesaplama saati altında çürür. Bu çürüme sessizdir: üretim veritabanında hiçbir şey size dün güçlü olan özetin artık güçlü olmadığını söylemez.
+Kurumsal bankacılıkta kimlik doğrulamanın büyük çoğunluğu hâlâ 2018 tehdit modeline göre sertleştirilmiş bir parola katmanına dayanmaktadır. Onu kıran donanım ise ilerlemiştir. GPU çiftlikleri ölçeklenirken ve kriptografik açıdan önemli kuantum bilgisayarları (CRQC'ler) yaklaşırken eski özetleme (PBKDF2, erken scrypt) saldırganların çevrimdışı kırma kuyruğunda harcadığı her hesaplama saati altında çürür. Bu çürüme sessizdir: üretim veritabanında hiçbir şey size dün güçlü olan özetin artık güçlü olmadığını söylemez.
 
-[Dijital Operasyonel Dayanıklılık Yasası (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Yönetmelik (AB) 2022/2554 — Dijital Operasyonel Dayanıklılık Yasası") kapsamında, üretimde döndürülmemiş, eski kriptografik varlıkları bırakmak artık teknik borç değildir. Adı konmuş bir düzenleyici yükümlülüktür.
+[Dijital Operasyonel Dayanıklılık Yasası (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Yönetmelik (AB) 2022/2554: Dijital Operasyonel Dayanıklılık Yasası") kapsamında, üretimde döndürülmemiş, eski kriptografik varlıkları bırakmak artık teknik borç değildir. Adı konmuş bir düzenleyici yükümlülüktür.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — saf Rust parola özetleme çerçevesi") bu açığı kapatır. Saf Rust bir çerçevedir; birden fazla özet biçimini yan yana yönetir ve etkin oturum açma seansları sırasında zayıf kimlik bilgilerini akış halinde yükseltir. Kimlik doğrulama altyapısı 2026 dayanıklılık taleplerine bir bakım penceresi olmadan, bir zorunlu sıfırlama olmadan, tek bir saniyelik kesinti olmadan uyumlanır.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: saf Rust parola özetleme çerçevesi") bu açığı kapatır. Saf Rust bir çerçevedir; birden fazla özet biçimini yan yana yönetir ve etkin oturum açma seansları sırasında zayıf kimlik bilgilerini akış halinde yükseltir. Kimlik doğrulama altyapısı 2026 dayanıklılık taleplerine bir bakım penceresi olmadan, bir zorunlu sıfırlama olmadan, tek bir saniyelik kesinti olmadan uyumlanır.
 
 ## 01. Bankacılıkta Kriptografik Çürüme Sorunu
 
@@ -122,19 +122,19 @@ hsh gibi bir çerçevenin gerekliliğini anlamak için bir parola özetinin yaş
 
 **ASIC/GPU hızlandırma açığı.** PBKDF2 gibi algoritmalar CPU'lar için hesaplama açısından pahalı olacak şekilde tasarlandı. Bugün saldırganlar çevrimdışı sözlük saldırıları yürütmek için yüksek oranda paralelleştirilmiş GPU'lar kullanıyor. 2018'de üretilmiş bir eski özet, 2026 rakibine karşı oldukça zayıftır.
 
-**Büyük patlama göç riski.** Bir CISO PBKDF2'den Argon2id gibi bellek-zor bir algoritmaya geçmeye karar verdiğinde, özetleri yeniden şifrelemek için tersine çeviremez. Geleneksel çözümler — milyonlarca kullanıcıyı parola sıfırlamaya zorlamak — devasa müşteri sürtünmesine ve operasyonel riske yol açar.
+**Büyük patlama göç riski.** Bir CISO PBKDF2'den Argon2id gibi bellek-zor bir algoritmaya geçmeye karar verdiğinde, özetleri yeniden şifrelemek için tersine çeviremez. Geleneksel çözümler, milyonlarca kullanıcıyı parola sıfırlamaya zorlamak, devasa müşteri sürtünmesine ve operasyonel riske yol açar.
 
 **C kütüphanesi tedarik zinciri.** Tarihsel olarak bankacılık ara yazılımı özetleme için `argonautica` gibi kütüphanelere veya ham C bağlamalarına dayandı. Bu kütüphaneler gizli bir tedarik zinciri riski taşır: kimlik doğrulama modülündeki tek bir bellek arabelleği taşması bankacılık yığınının en ayrıcalıklı katmanında uzaktan kod yürütmeye (RCE) yol açabilir.
 
-### Algoritma karşılaştırması — donanım direnci ve ayar yüzeyi
+### Algoritma karşılaştırması: donanım direnci ve ayar yüzeyi
 
 Bir bankanın bir göç korpusunda gerçekçi olarak karşılaştığı üç algoritma, kriptografik primitif seçimi açısından değil, donanım baskısı altında nasıl yaşlandıkları açısından farklılaşır. Aşağıdaki tablo pratik duruşu özetler.
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | Hayır | Düşük — GPU'da vektörleşir; tüketici donanımında tahmin başına alt milisaniye. | Yalnızca iterasyon sayısı. | Eski. Yalnızca göç sırasında doğrulama tarafı yedeği olarak kabul edilebilir. |
-| **scrypt** | Evet (orta) | Orta — bellek maliyeti basit GPU çiftliklerini bozar; ölçekte ASIC ile amorti edilebilir. | `N` (CPU/bellek), `r` (blok boyutu), `p` (paralellik). | Yeni projelerde önerilmez. Göç korpuslarında aktif. |
-| **Argon2id** | Evet (yüksek) | Yüksek — bellek- ve zaman-zor; yan kanal ve TMTO saldırılarına direnir. | Bellek maliyeti (`m`), zaman maliyeti (`t`), paralellik (`p`), gizli (pepper). | Önerilen varsayılan. OWASP, NIST SP 800-63B-4 taslağı, FedRAMP. |
+| **PBKDF2** | Hayır | Düşük: GPU'da vektörleşir; tüketici donanımında tahmin başına alt milisaniye. | Yalnızca iterasyon sayısı. | Eski. Yalnızca göç sırasında doğrulama tarafı yedeği olarak kabul edilebilir. |
+| **scrypt** | Evet (orta) | Orta: bellek maliyeti basit GPU çiftliklerini bozar; ölçekte ASIC ile amorti edilebilir. | `N` (CPU/bellek), `r` (blok boyutu), `p` (paralellik). | Yeni projelerde önerilmez. Göç korpuslarında aktif. |
+| **Argon2id** | Evet (yüksek) | Yüksek: bellek- ve zaman-zor; yan kanal ve TMTO saldırılarına direnir. | Bellek maliyeti (`m`), zaman maliyeti (`t`), paralellik (`p`), gizli (pepper). | Önerilen varsayılan. OWASP, NIST SP 800-63B-4 taslağı, FedRAMP. |
 
 Göç planı için çıkarım dardır: PBKDF2 bir *doğrulama tarafı* durumudur, bir *yazma tarafı* hedefi değildir. Bir PBKDF2 kaydında her başarılı oturum açma, çıkışta bir Argon2id kaydı üretmelidir.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Uygulama deseni — `verify_and_upgrade` dağıtımı
+### Uygulama deseni: `verify_and_upgrade` dağıtımı
 
 Bir kimlik doğrulama servisi içindeki entegrasyon yüzeyi küçüktür. Eski kod yolu yedek olarak kalır; yeni kod yolu dağıtıcıdır.
 
@@ -214,9 +214,9 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 - **Durum farkındalığı.** `verify_and_upgrade`, PHC dizesi önekini inceler. Algoritma işaretleyicisi eski ise çerçeve, yapılandırılmış Argon2id politikasına karşı yeniden özetlemeyi otomatik olarak tetikler. Çağıran kodda dallanma yoktur.
 - **Atomiklik.** Yeniden özetleme yalnızca eski doğrulama başarılı olduktan sonra, aynı kimlik doğrulama olayı içinde gerçekleşir. Ayrı bir toplu iş, planlanmış bir göç penceresi veya geri alınacak yıkıcı bir toplu göç yoktur.
-- **Kalıcılık.** `UpgradeResult::Upgraded` çeşidi yeni PHC dizesini taşır. Uygulama bunu, eski kayıt için zaten var olan aynı veri yolundan kalıcı hale getirir — paralel yazma yüzeyi yok, iki aşamalı yazma protokolü yok.
+- **Kalıcılık.** `UpgradeResult::Upgraded` çeşidi yeni PHC dizesini taşır. Uygulama bunu, eski kayıt için zaten var olan aynı veri yolundan kalıcı hale getirir: paralel yazma yüzeyi yok, iki aşamalı yazma protokolü yok.
 
-**Hata modları.** Yükseltme yazımı sırasında veritabanı yazımı başarısız olursa veya KMS kısa süreliğine erişilemez kalırsa oturum yine de eski özete karşı başarılı olur ve kayıt eski algoritmada kalır. Bir sonraki başarılı oturum açma yükseltmeyi yeniden dener. Yarı göç edilmiş bir durum ve kullanıcıya görünür bir başarısızlık yoktur — göç, oturum açma olayları boyunca monotondur ve başarısız bir yükseltmenin kayıt başına maliyeti, bir sonraki oturum açmada tam olarak bir ek deneme kadardır.
+**Hata modları.** Yükseltme yazımı sırasında veritabanı yazımı başarısız olursa veya KMS kısa süreliğine erişilemez kalırsa oturum yine de eski özete karşı başarılı olur ve kayıt eski algoritmada kalır. Bir sonraki başarılı oturum açma yükseltmeyi yeniden dener. Yarı göç edilmiş bir durum ve kullanıcıya görünür bir başarısızlık yoktur: göç, oturum açma olayları boyunca monotondur ve başarısız bir yükseltmenin kayıt başına maliyeti, bir sonraki oturum açmada tam olarak bir ek deneme kadardır.
 
 ## 04. HSM / KMS Kilitlemesi ile Peppered Özetler
 
@@ -224,7 +224,7 @@ Standart parola özetleme doğrudan veritabanı sızıntılarına karşı korur;
 
 hsh sağlam bir "peppered" güvenlik katmanı sunar. Donanım Güvenlik Modülleri (HSM'ler) veya bulut yerel Anahtar Yönetim Hizmetleri (KMS) ile entegre olarak son Argon2id çıktısı, güvenli donanım sınırından asla çıkmayan yüksek entropili bir anahtarla kriptografik olarak sarılır. Kullanıcı veritabanı dışarı sızdırılırsa saldırgan yalnızca şifreli bloblara sahip olur. Bankanın fiziksel olarak izole edilmiş HSM altyapısını da ihlal etmeden parolaları kırmaya başlayamaz.
 
-Aşağıdaki mimari diyagram gizli anahtarın izlediği yolu çıkarır. Pepper veritabanına asla düşmez; veritabanı tek başına adreslenebilir hiçbir şey tutmaz. İki depo bağımsız olarak başarısız olabilir — sistem gizliliğini yalnızca her ikisi birlikte başarısız olursa kaybeder.
+Aşağıdaki mimari diyagram gizli anahtarın izlediği yolu çıkarır. Pepper veritabanına asla düşmez; veritabanı tek başına adreslenebilir hiçbir şey tutmaz. İki depo bağımsız olarak başarısız olabilir: sistem gizliliğini yalnızca her ikisi birlikte başarısız olursa kaybeder.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Uygulama deseni — HSM destekli peppered Argon2id
+### Uygulama deseni: HSM destekli peppered Argon2id
 
 Pepper, istek anında HSM'den alınır, bir yapılandırma dosyasından değil. `Argon2::new_with_secret` onu, dize birleştirmesi yoluyla değil, algoritmanın gizli parametresi aracılığıyla tüketir.
 
@@ -289,7 +289,7 @@ Bu yapıdan DORA ile hizalı üç sonuç doğar:
 
 - **Anahtar yönetim sorunu olarak anahtar rotasyonu.** Pepper, veritabanında değil HSM/KMS sınırının arkasında yaşar. Rotasyon, kullanıcı tabanı genelinde bir yeniden özetleme kampanyası değil, bir anahtar yönetim değişikliği haline gelir. Yeni özetler mevcut pepper sürümüne bağlanır; eski özetler doğal olarak yükseltilene kadar bağlı oldukları sürüm altında doğrulanır.
 - **Görevlerin ayrılması.** Pepper'ı okuyan servis kimliği denetlenebilir ve en az ayrıcalıklı olmalıdır. Karşılık gelen HSM hibesi olmadan tam bir veritabanı sızdırması kırılabilir hiçbir şey üretmez. Veritabanı olmadan bir HSM hibesi ele geçirme adreslenebilir hiçbir şey üretmez. Tek bir hatanın patlama yarıçapı sınırlıdır.
-- **Length extension ve concat hatalarından kaçınma.** Dize birleştirmesi yerine Argon2'nin gizli parametresinin kullanılması, bütün bir kriptografik tuzak sınıfını — uzunluk-uzatma, yanlış yazılmış UTF-8 birleştirmesi, salt/pepper sıralama hataları — uygulama yüzeyinden kaldırır.
+- **Length extension ve concat hatalarından kaçınma.** Dize birleştirmesi yerine Argon2'nin gizli parametresinin kullanılması, bütün bir kriptografik tuzak sınıfını (uzunluk-uzatma, yanlış yazılmış UTF-8 birleştirmesi, salt/pepper sıralama hataları) uygulama yüzeyinden kaldırır.
 
 ## 05. Düzenleyici Uyum: DORA, Basel III ve SM&CR
 
@@ -303,7 +303,7 @@ Bu yapıdan DORA ile hizalı üç sonuç doğar:
 Kütüphane açık kaynaklıdır, belgelenmiştir ve Argon2id'yi RustCrypto parola özetleme ekosisteminin temelini oluşturan aynı `argon2` crate'i üzerinden çalıştırır. Birinci kademe benimseme, bankanın kendi inceleme sürecini izler: bağımsız kod incelemesi, yeniden üretilebilir derleme onayı, bağımlılık ağacı sabitleme, HSM satıcı entegrasyon testleri ve Operasyonel Risk onayı. hsh altyapıyı sağlar; banka konuşlandırmayı sertifikalandırır.
 
 **`verify_and_upgrade`, toplu göç riskini nasıl ortadan kaldırır?**
-Doğrulayıcı, ayrıştırma anında PHC dizesini inceler, parolayı doğrulamak için eski algoritmayı çalıştırır ve — saklanan algoritma veya parametre seti güncel taban çizgisinin altındaysa — düz metni bağlı HSM pepper ile Argon2id altında yeniden özetler ve yeni PHC dizesini atomik olarak geri yazar. Kullanıcı normal bir oturum açma deneyimler. Envanter, başarılı her kimlik doğrulamada bir kayıt kadar güçlenir. Sıfırlama kampanyası yok, bakım penceresi yok, operasyonel risk olayı yok.
+Doğrulayıcı, ayrıştırma anında PHC dizesini inceler, parolayı doğrulamak için eski algoritmayı çalıştırır ve, saklanan algoritma veya parametre seti güncel taban çizgisinin altındaysa, düz metni bağlı HSM pepper ile Argon2id altında yeniden özetler ve yeni PHC dizesini atomik olarak geri yazar. Kullanıcı normal bir oturum açma deneyimler. Envanter, başarılı her kimlik doğrulamada bir kayıt kadar güçlenir. Sıfırlama kampanyası yok, bakım penceresi yok, operasyonel risk olayı yok.
 
 **Asla oturum açmayan uykudaki hesaplara ne olur?**
 Asla kimlik doğrulaması yapmayan kayıtlar asla yeniden özetlenmez. Bankalar bunu birbirini tamamlayan iki politikayla ele alır: hesabın kontrollü bir sıfırlama kampanyası altında idari olarak döndürüldüğü, belgelenmiş bir hareketsizlik eşiği (genellikle 18–24 ay) ve tanımlı kohortlardaki hesaplar (yüksek değerli, yüksek ayrıcalıklı, düzenlenmiş) için planlı bakım sırasında çalıştırılan bir sentetik yeniden özetleme. Her ikisi de politikadır, kütüphane davranışı değildir; hsh, dağıtım kararını denetim telemetrisine kaydeder, böylece operasyonel sahip kapsamı kanıtlayabilir.
@@ -312,25 +312,25 @@ Asla kimlik doğrulaması yapmayan kayıtlar asla yeniden özetlenmez. Bankalar 
 Ödeme mesajlarını imzalayan ve KMS destekli anahtarları döndüren aynı HSM zaten yoldadır. Risk, bankanın mevcut duruşuyla aynıdır; hsh onu eklemez, devralır. Azaltıcılar standarttır: HA HSM çiftleri, sıcak yedek KMS bölgeleri, devre kesicili salt okunur moduna geri çekilen istek-kapsamlı pepper alımı ve HSM kullanılamazlığı için açık bir operasyonel kılavuz. Pepper, `argon2`'nin gizli parametresidir; süreç içinde tüketilir ve kullanımdan sonra bellekten düşürülür.
 
 **hsh, post-kuantum göçüne göre nerede konumlanır?**
-hsh, bir parola ve gizli özetleme çerçevesidir; bir anahtar kapsülleme veya imza primitifi değildir. [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Post-Kuantum Kriptografi Standartlarına Geçiş")'de belgelenen PQC geçişi anahtar tesisini (ML-KEM, FIPS 203) ve imzaları (ML-DSA, FIPS 204; SLH-DSA, FIPS 205) hedefler. hsh'nin kapsadığı özetleme katmanı bu göçe büyük ölçüde diktir. İkisi altyapı seviyesinde birleşir — her ikisi de bellek-güvenli, denetlenebilir, yeniden üretilebilir derleme bir kriptografik tedarik zinciri ister — ki hsh bugün tam olarak bu duruşu sağlar.
+hsh, bir parola ve gizli özetleme çerçevesidir; bir anahtar kapsülleme veya imza primitifi değildir. [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Post-Kuantum Kriptografi Standartlarına Geçiş")'de belgelenen PQC geçişi anahtar tesisini (ML-KEM, FIPS 203) ve imzaları (ML-DSA, FIPS 204; SLH-DSA, FIPS 205) hedefler. hsh'nin kapsadığı özetleme katmanı bu göçe büyük ölçüde diktir. İkisi altyapı seviyesinde birleşir (her ikisi de bellek-güvenli, denetlenebilir, yeniden üretilebilir derleme bir kriptografik tedarik zinciri ister) ki hsh bugün tam olarak bu duruşu sağlar.
 
 ## Sonuç
 
-Konuşlandır-ve-unut parola özetleme bitti. DORA, kriptografik pasifliği teknik borçtan adı konmuş bir düzenleyici yükümlülüğe taşıdı ve donanım eğrisi her yıl daha dik hale geliyor. hsh'nin katkısı daha güçlü bir algoritma değil — Argon2id yıllardır kullanılabilir. Katkı, ona geçmek için operasyonel makinedir; kesinti planlamadan, kullanıcı sıfırlamaları zorlamadan ve bankanın kimlik doğrulama yolunu C tabanlı FFI sarmalayıcılarına emanet etmeden.
+Konuşlandır-ve-unut parola özetleme bitti. DORA, kriptografik pasifliği teknik borçtan adı konmuş bir düzenleyici yükümlülüğe taşıdı ve donanım eğrisi her yıl daha dik hale geliyor. hsh'nin katkısı daha güçlü bir algoritma değil: Argon2id yıllardır kullanılabilir. Katkı, ona geçmek için operasyonel makinedir; kesinti planlamadan, kullanıcı sıfırlamaları zorlamadan ve bankanın kimlik doğrulama yolunu C tabanlı FFI sarmalayıcılarına emanet etmeden.
 
-[hsh kaynak kodu](https://github.com/sebastienrousseau/hsh "hsh — saf Rust parola özetleme çerçevesi, MIT ve Apache 2.0 ikili lisansı") MIT ve Apache 2.0 ikili lisansı altında erişilebilirdir.
+[hsh kaynak kodu](https://github.com/sebastienrousseau/hsh "hsh: saf Rust parola özetleme çerçevesi, MIT ve Apache 2.0 ikili lisansı") MIT ve Apache 2.0 ikili lisansı altında erişilebilirdir.
 
 ## Kaynaklar
 
 Basel Bankacılık Denetim Komitesi (2011). *Basel III: Daha dayanıklı bankalar ve bankacılık sistemleri için küresel bir düzenleyici çerçeve*. Uluslararası Ödemeler Bankası. Erişim: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: Daha dayanıklı bankalar ve bankacılık sistemleri için küresel bir düzenleyici çerçeve")
 
-Biryukov, A., Dinu, D., Khovratovich, D. ve Josefsson, S. (2021). *RFC 9106: Parola Özetleme ve İş Kanıtı Uygulamaları için Argon2 Bellek-Zor İşlevi*. Internet Engineering Task Force. Erişim: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Parola Özetleme için Argon2 Bellek-Zor İşlevi")
+Biryukov, A., Dinu, D., Khovratovich, D. ve Josefsson, S. (2021). *RFC 9106: Parola Özetleme ve İş Kanıtı Uygulamaları için Argon2 Bellek-Zor İşlevi*. Internet Engineering Task Force. Erişim: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Parola Özetleme için Argon2 Bellek-Zor İşlevi")
 
-Avrupa Parlamentosu ve Konseyi (2022). *Finansal sektör için dijital operasyonel dayanıklılığa ilişkin (AB) 2022/2554 Sayılı Yönetmelik (DORA)*. Erişim: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Yönetmelik (AB) 2022/2554 — DORA")
+Avrupa Parlamentosu ve Konseyi (2022). *Finansal sektör için dijital operasyonel dayanıklılığa ilişkin (AB) 2022/2554 Sayılı Yönetmelik (DORA)*. Erişim: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Yönetmelik (AB) 2022/2554: DORA")
 
 Mali Davranış Otoritesi (2015). *Üst Düzey Yöneticiler ve Sertifikasyon Rejimi (SM&CR)*. Erişim: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Üst Düzey Yöneticiler ve Sertifikasyon Rejimi")
 
-Ulusal Standartlar ve Teknoloji Enstitüsü (2024). *İlk Kamu Taslağı — Post-Kuantum Kriptografi Standartlarına Geçiş (NIST IR 8547)*. Erişim: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Post-Kuantum Kriptografi Standartlarına Geçiş")
+Ulusal Standartlar ve Teknoloji Enstitüsü (2024). *İlk Kamu Taslağı: Post-Kuantum Kriptografi Standartlarına Geçiş (NIST IR 8547)*. Erişim: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Post-Kuantum Kriptografi Standartlarına Geçiş")
 
 OWASP Vakfı (2024). *Parola Saklama Kılavuzu*. Erişim: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Parola Saklama Kılavuzu")
 

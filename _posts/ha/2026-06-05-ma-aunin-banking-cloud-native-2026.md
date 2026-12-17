@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tsarin allon kewayawa wanda ke juyawa zuwa hoton birni — alamar gani da aka zaba don cloud-native banking: ginshikan platform-engineering da aka dunkule cikin tsarin aiki na banki."
+banner_alt: "Tsarin allon kewayawa wanda ke juyawa zuwa hoton birni: alamar gani da aka zaba don cloud-native banking: ginshikan platform-engineering da aka dunkule cikin tsarin aiki na banki."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Ma'aunin Banking Cloud-Native na 2026"
 short_name: "sebastienrousseau"
-subtitle: "Juriyar cloud ta DORA na cikin matakin binciken da ake yi. Shawarwarin platform engineering da aka ɗauka tsakanin 2024-2025 su ne abin da zagayowar gudanarwa ta 2026 take bincika — hanyoyin shimfiɗa na Kubernetes, tashar Backstage, GitOps, Open Policy Agent a shigarwa, OpenTelemetry daga ƙarshe zuwa ƙarshe — suna samar da shaidar Mataki 8 a matsayin kayan turawa, ba a lokacin gwaji ba."
-excerpt: "Shirin injiniya don banking cloud-native a matakin binciken DORA. Primitives biyar na platform engineering — hanyoyin shimfiɗa na Kubernetes, tashar Backstage, GitOps ta ArgoCD, shigarwar Open Policy Agent, OpenTelemetry daga ƙarshe zuwa ƙarshe — suna samar da shaidar rajistar Mataki 8 a gudun bututun aiki. Gwajin aiwatar da fita na shekara-shekara ga CIF masu dogaro da CTPP bisa manufofin RTO da aka samo daga BIA. An magance zaɓuɓɓukan sovereign-cloud (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) a matsayin shawarwarin injiniya, ba alama ba."
+subtitle: "Juriyar cloud ta DORA na cikin matakin binciken da ake yi. Shawarwarin platform engineering da aka ɗauka tsakanin 2024-2025 su ne abin da zagayowar gudanarwa ta 2026 take bincika (hanyoyin shimfiɗa na Kubernetes, tashar Backstage, GitOps, Open Policy Agent a shigarwa, OpenTelemetry daga ƙarshe zuwa ƙarshe) suna samar da shaidar Mataki 8 a matsayin kayan turawa, ba a lokacin gwaji ba."
+excerpt: "Shirin injiniya don banking cloud-native a matakin binciken DORA. Primitives biyar na platform engineering (hanyoyin shimfiɗa na Kubernetes, tashar Backstage, GitOps ta ArgoCD, shigarwar Open Policy Agent, OpenTelemetry daga ƙarshe zuwa ƙarshe) suna samar da shaidar rajistar Mataki 8 a gudun bututun aiki. Gwajin aiwatar da fita na shekara-shekara ga CIF masu dogaro da CTPP bisa manufofin RTO da aka samo daga BIA. An magance zaɓuɓɓukan sovereign-cloud (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) a matsayin shawarwarin injiniya, ba alama ba."
 tags: "cloud native banking, DORA, platform engineering, juriyar cloud, sovereign cloud, juriya ta aiki, ISO 20022, post-quantum cryptography, AI, open source"
 theme-color: "0, 83, 191"
 title: "Ma'aunin Banking Cloud-Native a 2026: DORA, Platform Engineering, Sovereign Cloud, da Juriya na Aiki"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>Taƙaice.</strong> Banking cloud-native a 2026 yana cikin matakin binciken DORA, ba matakin shirye-shirye ba. Tsarin ya fara aiki tun 17 ga Janairu 2025; tsarin keɓe CTPP ƙarƙashin Mataki na 28-44 yana buɗewa tsawon 2025-2026; AWS, Microsoft (Azure), Google (GCP), da Salesforce duk suna kusa ko cikin iyakar keɓancewar; [fifikon gudanarwa na 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Fifikon Gudanarwar Banki na ECB 2026-28") na ECB suna da bayyananniyar shirye-shirye kan shirin saurin tashe-tashen cloud da gwajin shiga ƙarƙashin barazana. Aikin injiniyan da ya fi muhimmanci shi ne primitives na platform engineering — hanyoyin shimfiɗa kan Kubernetes haɗe da Backstage haɗe da OPA haɗe da OpenTelemetry — waɗanda ke samar da shaidar rajistar Mataki 8 na DORA a saurin bututun turawa, da kuma shaidar aiwatar da fita da aka gwada da ke bambance tabbatacciyar maye gurbinsa daga waƙar bayanan da ake yi.</p>
+<p class="post-lead-tldr"><strong>Taƙaice.</strong> Banking cloud-native a 2026 yana cikin matakin binciken DORA, ba matakin shirye-shirye ba. Tsarin ya fara aiki tun 17 ga Janairu 2025; tsarin keɓe CTPP ƙarƙashin Mataki na 28-44 yana buɗewa tsawon 2025-2026; AWS, Microsoft (Azure), Google (GCP), da Salesforce duk suna kusa ko cikin iyakar keɓancewar; [fifikon gudanarwa na 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Fifikon Gudanarwar Banki na ECB 2026-28") na ECB suna da bayyananniyar shirye-shirye kan shirin saurin tashe-tashen cloud da gwajin shiga ƙarƙashin barazana. Aikin injiniyan da ya fi muhimmanci shi ne primitives na platform engineering, hanyoyin shimfiɗa kan Kubernetes haɗe da Backstage haɗe da OPA haɗe da OpenTelemetry, waɗanda ke samar da shaidar rajistar Mataki 8 na DORA a saurin bututun turawa, da kuma shaidar aiwatar da fita da aka gwada da ke bambance tabbatacciyar maye gurbinsa daga waƙar bayanan da ake yi.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan da za a ɗauka</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Juriyar cloud ta DORA na cikin tsananin tilastawa.</strong> Mataki 6 (tsarin gudanar da haɗarin ICT), Mataki 8 (rajistar bayanai + ITS), Mataki 18 (rahoton lamarin sa'o'i 4), Mataki 26 (TLPT da aka daidaita da TIBER-EU), Mataki 28-44 (tsarin CTPP) — duka suna aiki tun 17 ga Janairu 2025. Tsarin "shiri don DORA" ya tsufa da zagayowar tsari biyu.</li>
+  <li><strong>Juriyar cloud ta DORA na cikin tsananin tilastawa.</strong> Mataki 6 (tsarin gudanar da haɗarin ICT), Mataki 8 (rajistar bayanai + ITS), Mataki 18 (rahoton lamarin sa'o'i 4), Mataki 26 (TLPT da aka daidaita da TIBER-EU), Mataki 28-44 (tsarin CTPP): duka suna aiki tun 17 ga Janairu 2025. Tsarin "shiri don DORA" ya tsufa da zagayowar tsari biyu.</li>
   <li><strong>Tsarin keɓe CTPP yana buɗewa.</strong> AWS, Microsoft (Azure), Google (GCP), da Salesforce suna kusa ko cikin iyakar keɓancewar. Keɓancewa yana ba Hukumomin Gudanarwa na Turai ikon kulawa kai tsaye: buƙatun bayanai, dubawar wurin, shawarwarin gudanarwa. Tarin masu samar da cloud yanzu ma'aunin gudanarwa ne da aka daidaita.</li>
   <li><strong>Platform engineering shine abin da za a tsara a samfurin aiki.</strong> Primitives biyar masu suna na runtime: hanyoyin shimfiɗa na Kubernetes, tashar masu haɓakawa Backstage (ko makamancin haka), GitOps ta ArgoCD ko Flux, Open Policy Agent a shigarwa, OpenTelemetry daga ƙarshe zuwa ƙarshe. Shaida a saurin bututun aiki ta fi kwalin takardun a lokacin gwaji.</li>
   <li><strong>An yi sovereign cloud da injiniya, ba alama ba.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, haɗin gwiwar sovereign na Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud, da zaɓuɓɓukan da aka daidaita da Gaia-X kowace na magance takamaiman ɓangaren outsourcing na Schrems II + DORA Mataki 28 + EBA/GL/2019/02. Babu wani da ke amsa cikakke.</li>
-  <li><strong>Shaidar fita da aka gwada ita ce bambanci.</strong> EBA/GL/2019/02 sakin layi na 81 da 113-117 suna buƙatar tantance maye gurbinsa da shaidar aiwatar da dabarar fita — ba kawai PDF na shirin fita ba. Tebur na kwata-kwata bai isa ba; masu kulawa suna sa rai aƙalla gwaji ɗaya na shekara-shekara na aiwatar da fita daga ƙarshe zuwa ƙarshe ga kowane aiki mai mahimmanci ko muhimmi.</li>
-  <li><strong>Lambobin RTO da RPO sun fito daga jerin sunayen CIF, ba sauƙin injiniya ba.</strong> Kowane aiki mai mahimmanci ko muhimmi (CIF) yana samun manufar RTO / RPO bisa matsayi — yawanci awa 2 / mintuna 15 don Mataki 1, awa 4 / awa 1 don Mataki 2, awa 24 / awa 4 don Mataki 3 — wanda aka samo daga binciken tasirin kasuwanci na cibiyar, ba daga abin da ƙungiyar dandalin za ta iya bayarwa ba.</li>
+  <li><strong>Shaidar fita da aka gwada ita ce bambanci.</strong> EBA/GL/2019/02 sakin layi na 81 da 113-117 suna buƙatar tantance maye gurbinsa da shaidar aiwatar da dabarar fita: ba kawai PDF na shirin fita ba. Tebur na kwata-kwata bai isa ba; masu kulawa suna sa rai aƙalla gwaji ɗaya na shekara-shekara na aiwatar da fita daga ƙarshe zuwa ƙarshe ga kowane aiki mai mahimmanci ko muhimmi.</li>
+  <li><strong>Lambobin RTO da RPO sun fito daga jerin sunayen CIF, ba sauƙin injiniya ba.</strong> Kowane aiki mai mahimmanci ko muhimmi (CIF) yana samun manufar RTO / RPO bisa matsayi (yawanci awa 2 / mintuna 15 don Mataki 1, awa 4 / awa 1 don Mataki 2, awa 24 / awa 4 don Mataki 3) wanda aka samo daga binciken tasirin kasuwanci na cibiyar, ba daga abin da ƙungiyar dandalin za ta iya bayarwa ba.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Banking cloud-native a 2026 yana cikin matakin binciken DORA. [Dokar (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Dokar Juriya na Dijital na Aiki") ta fara aiki tun 17 ga Janairu 2025. Tsarin keɓe critical third-party provider (CTPP) ƙarƙashin Mataki na 28-44 yana buɗewa tsawon 2025-2026, tare da AWS, Microsoft (Azure), Google (GCP), da Salesforce kusa ko cikin iyakar keɓancewar. Hukumomin Gudanarwa na Turai (EBA, EIOPA, ESMA) sun buga RTS da ITS na ƙarshe kan [Rajistar Bayanai ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS kan Rajistar Bayanai") a 2024. Ƙungiyar Gudanar da Banki ta ECB tana da bayyananniyar shirye-shirye kan shirin saurin tashe-tashen cloud da gwajin shiga ƙarƙashin barazana a cikin [fifikon gudanarwa na 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Fifikon gudanarwa 2026-28"). Tambayar cibiyar ba ko a daidaita dabarar cloud da DORA ba ce — wannan an daidaita ta — sai dai ko primitives na platform engineering na cibiyar suna samar da shaida a saurin bututun turawa maimakon a cikin PDF da aka tara mako kafin gwajin.
+Banking cloud-native a 2026 yana cikin matakin binciken DORA. [Dokar (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Dokar Juriya na Dijital na Aiki") ta fara aiki tun 17 ga Janairu 2025. Tsarin keɓe critical third-party provider (CTPP) ƙarƙashin Mataki na 28-44 yana buɗewa tsawon 2025-2026, tare da AWS, Microsoft (Azure), Google (GCP), da Salesforce kusa ko cikin iyakar keɓancewar. Hukumomin Gudanarwa na Turai (EBA, EIOPA, ESMA) sun buga RTS da ITS na ƙarshe kan [Rajistar Bayanai ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS kan Rajistar Bayanai") a 2024. Ƙungiyar Gudanar da Banki ta ECB tana da bayyananniyar shirye-shirye kan shirin saurin tashe-tashen cloud da gwajin shiga ƙarƙashin barazana a cikin [fifikon gudanarwa na 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Fifikon gudanarwa 2026-28"). Tambayar cibiyar ba ko a daidaita dabarar cloud da DORA ba ce, wannan an daidaita ta, sai dai ko primitives na platform engineering na cibiyar suna samar da shaida a saurin bututun turawa maimakon a cikin PDF da aka tara mako kafin gwajin.
 
 ---
 
 > **Taƙaitaccen Manaja / Manyan Abubuwan da za a Ɗauka**
 >
 > - **Juriyar cloud ta DORA na cikin tsananin tilastawa tun 17 ga Janairu 2025.** Mataki 6, 8, 18, 26 da 28-44 duka suna aiki. Binciken gudanarwa daga raƙumin gwaji na farko ya sauka a Q4 2025. Tsarin "shirye-shirye" ya tsufa da zagayowar biyu.
-> - **Tsarin keɓe CTPP yana buɗewa.** AWS, Microsoft, Google, Salesforce — kusa ko ciki. Keɓancewa yana ba ESAs hakkokin kulawa kai tsaye ciki har da buƙatun bayanai, dubawar wurin, da shawarwarin gudanarwa.
+> - **Tsarin keɓe CTPP yana buɗewa.** AWS, Microsoft, Google, Salesforce: kusa ko ciki. Keɓancewa yana ba ESAs hakkokin kulawa kai tsaye ciki har da buƙatun bayanai, dubawar wurin, da shawarwarin gudanarwa.
 > - **Platform engineering shine abin tsarawa.** Hanyoyin shimfiɗa na Kubernetes (EKS / AKS / GKE / OpenShift), tashar masu haɓakawa irin ta Backstage, GitOps (ArgoCD ko Flux), Open Policy Agent a shigarwa, OpenTelemetry daga ƙarshe zuwa ƙarshe. Primitives biyar masu suna; duk abin da ya ɓace bincike ne.
-> - **An yi sovereign cloud da injiniya, ba alama ba.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — kowace tana magance takamaiman ɓangaren Schrems II + DORA Mataki 28; babu wani da ke amsa cikakke.
+> - **An yi sovereign cloud da injiniya, ba alama ba.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: kowace tana magance takamaiman ɓangaren Schrems II + DORA Mataki 28; babu wani da ke amsa cikakke.
 > - **Ana buƙatar shaidar fita da aka gwada.** EBA/GL/2019/02 sakin layi na 81 da 113-117. Tebur na kwata-kwata bai isa ba; masu kulawa suna sa ran gwajin aiwatar da fita na shekara-shekara daga ƙarshe zuwa ƙarshe ga kowane aiki mai mahimmanci ko muhimmi.
 > - **RTO / RPO daga jerin sunayen CIF.** Mataki 1: awa 2 / mintuna 15. Mataki 2: awa 4 / awa 1. Mataki 3: awa 24 / awa 4. An samo daga binciken tasirin kasuwanci, ba ƙarfin ƙungiyar dandalin ba.
 >
@@ -120,7 +120,7 @@ Banking cloud-native a 2026 yana cikin matakin binciken DORA. [Dokar (EU) 2022/2
 
 Dalilai uku da suka sa tsarin "shirye-shirye" bai dace a 2026 ba.
 
-**Na farko, lokaci.** An buga DORA a Disamba 2022. Lokacin amfani na watanni 24 ya rufe a 17 ga Janairu 2025. RTS da ITS na ƙarshe na ESAs — gami da ITS kan Rajistar Bayanai da ake amfani da shi don keɓe CTPP — an buga tsawon 2024. Raƙumin gwajin gudanarwa na farko ya gudana tsawon 2025; binciken kan cikar tsarin gudanar da haɗarin ICT na Mataki 6 da daidaita rajistar Mataki 8 sun sauka a Q4 2025 a cibiyoyi da yawa na tier-1.
+**Na farko, lokaci.** An buga DORA a Disamba 2022. Lokacin amfani na watanni 24 ya rufe a 17 ga Janairu 2025. RTS da ITS na ƙarshe na ESAs, gami da ITS kan Rajistar Bayanai da ake amfani da shi don keɓe CTPP, an buga tsawon 2024. Raƙumin gwajin gudanarwa na farko ya gudana tsawon 2025; binciken kan cikar tsarin gudanar da haɗarin ICT na Mataki 6 da daidaita rajistar Mataki 8 sun sauka a Q4 2025 a cibiyoyi da yawa na tier-1.
 
 **Na biyu, tsarin keɓe CTPP.** Mataki 31 ya kafa ma'aunin keɓe a matsayin critical third-party provider: tasirin tsarin idan ya kasa, mahimmancin sabis ɗin da aka bayar, girma da rikitarwar sabis, maye gurbinsa. ESAs suna kula da rajista kuma suna buga shawarwarin keɓe. AWS, Microsoft (Azure), Google (GCP), da Salesforce suna kusa ko cikin iyakar keɓancewar, dangane da rabon kasuwa na sabis na kuɗi a kowace ƙasar mamba. Keɓancewa yana ba babban mai kulawa (ɗayan ESAs, an raba shi ga kowane mai bayarwa) ikon kulawa kai tsaye: buƙatun bayanai ƙarƙashin Mataki 37, dubawar wurin ƙarƙashin Mataki 38, shawarwari ƙarƙashin Mataki 35, da tsarin bayyana jama'a ƙarƙashin Mataki 41. Bankuna da aka kula da su a kan waɗannan CTPP suna ƙarƙashin sa ran gudanarwa daidai kan yadda suke gudanar da wannan dogaron da aka keɓe.
 
@@ -144,11 +144,11 @@ Tsarin na 2026 ba "DORA ya zo" ba ne; "binciken gwajin DORA suna isa akwatin gid
 | Sako | Abin da ke Nufi ga Bankuna | Tushe |
 |---|---|---|
 | **DORA na tsananin tilastawa tun 17 Jan 2025** | Binciken gudanarwa na raƙumin farko ya sauka Q4 2025; ana sa ran binciken raƙumin biyu tsawon 2026 H2 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Keɓe CTPP yana buɗewa tsawon 2025-2026** | AWS, Microsoft, Google, Salesforce kusa ko cikin iyakar; keɓancewa yana ba ESAs hakkokin kulawa kai tsaye | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — kulawar DORA kai tsaye da gudanarwa") |
+| **Keɓe CTPP yana buɗewa tsawon 2025-2026** | AWS, Microsoft, Google, Salesforce kusa ko cikin iyakar; keɓancewa yana ba ESAs hakkokin kulawa kai tsaye | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: kulawar DORA kai tsaye da gudanarwa") |
 | **Fifikon gudanarwa na ECB 2026-28 sun ambata tashe-tashen cloud a fili** | Saɓanin gudanarwar da aka tsara yana gwada ikon ɗaukar dadewar fitar CTPP da aka keɓe | [Gudanar da Banki na ECB ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Fifikon gudanarwa 2026-28") |
 | **TIBER-EU an daidaita da DORA Mataki 26** | Iyakar TLPT tana rufe ayyukan mahimmanci / muhimmai ciki har da sabis ɗin da aka kashe a cloud | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Jagororin outsourcing na EBA (EBA/GL/2019/02) suna haɗawa da DORA Mataki 28** | Kasancewar gaske (¶64), tantance maye gurbinsa (¶81), dabarar fita (¶113-117) — sakin layi da masu kulawa ke gwadawa | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Jagororin Outsourcing na EBA") |
-| **Tsarin Sabis na Cloud na EU (EUCS) na ci gaba** | Tsarin takardar shaidar sovereign-cloud na gaba ƙarƙashin Dokar Tsaron Yanar Gizo na EU; daftari da ENISA ta buga | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Tsarin Tsaron Yanar Gizo na Sabis na Cloud") |
+| **Jagororin outsourcing na EBA (EBA/GL/2019/02) suna haɗawa da DORA Mataki 28** | Kasancewar gaske (¶64), tantance maye gurbinsa (¶81), dabarar fita (¶113-117): sakin layi da masu kulawa ke gwadawa | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Jagororin Outsourcing na EBA") |
+| **Tsarin Sabis na Cloud na EU (EUCS) na ci gaba** | Tsarin takardar shaidar sovereign-cloud na gaba ƙarƙashin Dokar Tsaron Yanar Gizo na EU; daftari da ENISA ta buga | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Tsarin Tsaron Yanar Gizo na Sabis na Cloud") |
 
 ## Platform Engineering: Primitives Biyar Masu Suna
 
@@ -156,15 +156,15 @@ Balagar cloud-native a 2026 ta ragu zuwa primitives biyar na injiniya da suka ha
 
 ### 1. Hanyoyin Shimfiɗa na Kubernetes
 
-Kowane CIF yana gudana akan dandalin Kubernetes da aka gudanar — EKS, AKS, GKE, ko OpenShift akan CTPP da aka keɓe, ko madadin da mai siyarwa yake gudanarwa. Ƙungiyar dandalin tana aiki da tsarin golden cluster guda ɗaya tare da karkacewar da aka sarrafa: nodes daga base image da aka rubuta; ware namespace-per-team; profile na pod-security-standards-restricted; manufofin sadarwa; allurar service-mesh (Istio ko Linkerd) don tabbatar da inter-service da lura. Sababbin sabis suna shiga hanyar shimfiɗa ta hanyar templated onboarding workflow wanda ke samar da shigarwar rajistar Mataki 8 a matsayin kayan turawa.
+Kowane CIF yana gudana akan dandalin Kubernetes da aka gudanar: EKS, AKS, GKE, ko OpenShift akan CTPP da aka keɓe, ko madadin da mai siyarwa yake gudanarwa. Ƙungiyar dandalin tana aiki da tsarin golden cluster guda ɗaya tare da karkacewar da aka sarrafa: nodes daga base image da aka rubuta; ware namespace-per-team; profile na pod-security-standards-restricted; manufofin sadarwa; allurar service-mesh (Istio ko Linkerd) don tabbatar da inter-service da lura. Sababbin sabis suna shiga hanyar shimfiɗa ta hanyar templated onboarding workflow wanda ke samar da shigarwar rajistar Mataki 8 a matsayin kayan turawa.
 
 ### 2. Tashar Masu Haɓakawa Irin ta Backstage
 
-Tashar tsakiya ta masu haɓakawa — [Backstage ⧉](https://backstage.io/ "Tashar masu haɓakawa Backstage") na open-source na Spotify ita ce aiwatar da tunani, tare da madadin kasuwanci daban-daban — tana samar da tsarin rikodi na abin da ke gudana inda. Catalogue yana lissafa kowane sabis, mai shi, dogaro, rarrabawar mahimmanci, runbook, juyawar on-call. Tashar tana haɗawa da rajistar Mataki 8: kowane shigarwar catalogue yana tsara shi zuwa shigarwar rajista; shigarwar da ba ta da nassoshin rajista suna haifar da gazawar CI; shigarwar rajista ba tare da kasancewar catalogue ba suna haifar da gargaɗin riga-kafi-mai-kulawa.
+Tashar tsakiya ta masu haɓakawa: [Backstage ⧉](https://backstage.io/ "Tashar masu haɓakawa Backstage") na open-source na Spotify ita ce aiwatar da tunani, tare da madadin kasuwanci daban-daban: tana samar da tsarin rikodi na abin da ke gudana inda. Catalogue yana lissafa kowane sabis, mai shi, dogaro, rarrabawar mahimmanci, runbook, juyawar on-call. Tashar tana haɗawa da rajistar Mataki 8: kowane shigarwar catalogue yana tsara shi zuwa shigarwar rajista; shigarwar da ba ta da nassoshin rajista suna haifar da gazawar CI; shigarwar rajista ba tare da kasancewar catalogue ba suna haifar da gargaɗin riga-kafi-mai-kulawa.
 
 ### 3. Turawar GitOps ta ArgoCD ko Flux
 
-Turawar samarwa tana gudana ta GitOps controller — ArgoCD ko Flux shine ma'aunin samarwa a 2026 — wanda ke daidaita yanayin Git-versioned declarative zuwa cluster da ke gudana. An kashe `kubectl apply` na hannu; hanya kawai zuwa samarwa ita ce pull request da aka haɗa. Ma'ajiyar Git ita ce audit log; masu kulawa da ke tambaya "nuna mini sanyin sabis X a ranar Y" suna samun Git tag, ba screenshot ba.
+Turawar samarwa tana gudana ta GitOps controller, ArgoCD ko Flux shine ma'aunin samarwa a 2026, wanda ke daidaita yanayin Git-versioned declarative zuwa cluster da ke gudana. An kashe `kubectl apply` na hannu; hanya kawai zuwa samarwa ita ce pull request da aka haɗa. Ma'ajiyar Git ita ce audit log; masu kulawa da ke tambaya "nuna mini sanyin sabis X a ranar Y" suna samun Git tag, ba screenshot ba.
 
 ### 4. Open Policy Agent a Shigarwa
 
@@ -172,7 +172,7 @@ Open Policy Agent (OPA) yana zaune a sarkar shigarwar cluster yana aiwatar da ma
 
 ### 5. OpenTelemetry Daga Ƙarshe zuwa Ƙarshe
 
-Kowane sabis yana fitar da hanyoyin OpenTelemetry, ma'aunai, da logs. Ƙungiyar dandalin tana aiki da bututun lura na tsakiya — yawanci Tempo ko Jaeger don hanyoyi, Prometheus don ma'aunai, Loki ko OpenSearch don logs — wanda ke nuna lafiyar CIF daga ƙarshe zuwa ƙarshe, taswirar dogaro, da abubuwan shigarwar rarrabawar lamari. Taga rarrabawar sa'o'i 4 na Mataki 18 yana farawa da ganowa; bututun OTel yana taƙaita hanya daga ganowa zuwa rarrabawa zuwa neman da za a iya tambaya, ba tarurrukan triage ba.
+Kowane sabis yana fitar da hanyoyin OpenTelemetry, ma'aunai, da logs. Ƙungiyar dandalin tana aiki da bututun lura na tsakiya (yawanci Tempo ko Jaeger don hanyoyi, Prometheus don ma'aunai, Loki ko OpenSearch don logs) wanda ke nuna lafiyar CIF daga ƙarshe zuwa ƙarshe, taswirar dogaro, da abubuwan shigarwar rarrabawar lamari. Taga rarrabawar sa'o'i 4 na Mataki 18 yana farawa da ganowa; bututun OTel yana taƙaita hanya daga ganowa zuwa rarrabawa zuwa neman da za a iya tambaya, ba tarurrukan triage ba.
 
 ## Sovereign Cloud a Matsayin Injiniya, Ba Alama Ba
 
@@ -217,21 +217,21 @@ Kowane aiki mai mahimmanci ko muhimmi yana taswirewa zuwa rarrabawar matsayi da 
 | **Matsayi 3 (muhimmi)** | Rahoto da gabatarwar tsari, tushen ilimin abokin ciniki, dandulan haɗin gwiwa na ciki | sa'o'i 24 | sa'o'i 4 |
 | **Matsayi 4 (ba mai mahimmanci ba)** | Tsarin HR na ciki, kayan aikin tallace-tallace, rahoton da ba na abokin ciniki ba | sa'o'i 72 | sa'o'i 24 |
 
-Waɗannan lambobi misali ne — BIA na cibiyar yana samar da nasu. Abin da platform engineering ke bayarwa shine ƙarfin da aka gwada na regression don cika manufofin da aka samo daga BIA, an shaida ta gwajin DR mai sarrafa kansa kowane sabis kuma an tabbatar da shi ta gwajin aiwatar da fita na shekara-shekara ga CIF masu dogaro da CTPP.
+Waɗannan lambobi misali ne: BIA na cibiyar yana samar da nasu. Abin da platform engineering ke bayarwa shine ƙarfin da aka gwada na regression don cika manufofin da aka samo daga BIA, an shaida ta gwajin DR mai sarrafa kansa kowane sabis kuma an tabbatar da shi ta gwajin aiwatar da fita na shekara-shekara ga CIF masu dogaro da CTPP.
 
 ## Abin da Wannan ke Nufi Bisa Nau'in Banki
 
 ### Banks na Tsarin Tsari na Duniya
 
-Matsalar mai wahala ita ce girma a kan layukan kasuwanci: dubban sabis, daruruwan CIF, fallasawar CTPP da aka keɓe da yawa a kan kayayyaki, hukunce-hukunce da bayanin juriya. Saka hannun jari shine ƙarfin platform engineering na tsakiya — hanyoyin shimfiɗa na Kubernetes, tashar Backstage, GitOps, OPA, OTel — wanda ke samar da daidaita rajistar Mataki 8, taswirar tarin CTPP, da ƙarfin aiwatar da fita CIF-bisa-CIF ba tare da gini na musamman a kowane layin kasuwanci ba.
+Matsalar mai wahala ita ce girma a kan layukan kasuwanci: dubban sabis, daruruwan CIF, fallasawar CTPP da aka keɓe da yawa a kan kayayyaki, hukunce-hukunce da bayanin juriya. Saka hannun jari shine ƙarfin platform engineering na tsakiya (hanyoyin shimfiɗa na Kubernetes, tashar Backstage, GitOps, OPA, OTel) wanda ke samar da daidaita rajistar Mataki 8, taswirar tarin CTPP, da ƙarfin aiwatar da fita CIF-bisa-CIF ba tare da gini na musamman a kowane layin kasuwanci ba.
 
 ### Bankuna na Duniya da na Matsakaici
 
-Ana ba da hujjar saka hannun jarin platform engineering a wannan matsayi amma iyakar ƙanƙanci ne: zaɓi CIF biyu ko uku na mafi girman mahimmanci, gina tsarin hanyar shimfiɗa a kewayensu, yarda gandun gargajiya ya ci gaba akan sarrafawa da ake da su na matsakaicin lokaci. Matsayin gudanarwa ya fi mahimmanci fiye da fadin dandalin — iya shaida cikar rajistar DORA Mataki 8 da fita da aka gwada ga manyan CIF uku yana rufe damuwar farko na mai kulawa.
+Ana ba da hujjar saka hannun jarin platform engineering a wannan matsayi amma iyakar ƙanƙanci ne: zaɓi CIF biyu ko uku na mafi girman mahimmanci, gina tsarin hanyar shimfiɗa a kewayensu, yarda gandun gargajiya ya ci gaba akan sarrafawa da ake da su na matsakaicin lokaci. Matsayin gudanarwa ya fi mahimmanci fiye da fadin dandalin: iya shaida cikar rajistar DORA Mataki 8 da fita da aka gwada ga manyan CIF uku yana rufe damuwar farko na mai kulawa.
 
 ### Bankunan Yanki da Ƙanana
 
-Zaɓin mai siyarwa fiye da gina ciki. Zaɓi mai siyarwar dandalin banki wanda gininsa na Kubernetes-native an rubuta, wanda haɗin rajistar Mataki 8 na DORA aka gina shi, kuma wanda alkawura na abubuwan kwangila na DORA Mataki 28 a bayyane suke. Ƙarfin injiniya na ciki yana kewaye da sanyi, sa ido, da amsar lamari — ba ginin dandalin ba.
+Zaɓin mai siyarwa fiye da gina ciki. Zaɓi mai siyarwar dandalin banki wanda gininsa na Kubernetes-native an rubuta, wanda haɗin rajistar Mataki 8 na DORA aka gina shi, kuma wanda alkawura na abubuwan kwangila na DORA Mataki 28 a bayyane suke. Ƙarfin injiniya na ciki yana kewaye da sanyi, sa ido, da amsar lamari: ba ginin dandalin ba.
 
 ### Fintechs, PSPs, da Masu Bayar da SaaS da ke Hidima ga Bankuna
 
@@ -239,7 +239,7 @@ Tambayar samfur ga masu siyarwa da ke siyarwa zuwa bankunan EU a 2026 ita ce ko 
 
 ## Ƙarshe
 
-Juriyar cloud ta DORA na cikin matakin bincike. Shawarwarin platform engineering da aka ɗauka tsawon 2024-2025 su ne abin da zagayowar gudanarwa ta 2026 take bincika. Cibiyoyin da suke da kamala ga ECB da EBA a 2026-2028 su ne waɗanda ke gudanar da hanyoyin shimfiɗa na Kubernetes tare da tashoshi irin na Backstage da turawar GitOps ƙarƙashin shigarwar Open Policy Agent tare da OpenTelemetry daga ƙarshe zuwa ƙarshe — suna samar da shaidar rajistar Mataki 8 a matsayin kayan turawa da shaidar aiwatar da fita da aka gwada a matsayin zagayowar shekara-shekara, ba amsar buƙatar gudanarwa ba.
+Juriyar cloud ta DORA na cikin matakin bincike. Shawarwarin platform engineering da aka ɗauka tsawon 2024-2025 su ne abin da zagayowar gudanarwa ta 2026 take bincika. Cibiyoyin da suke da kamala ga ECB da EBA a 2026-2028 su ne waɗanda ke gudanar da hanyoyin shimfiɗa na Kubernetes tare da tashoshi irin na Backstage da turawar GitOps ƙarƙashin shigarwar Open Policy Agent tare da OpenTelemetry daga ƙarshe zuwa ƙarshe: suna samar da shaidar rajistar Mataki 8 a matsayin kayan turawa da shaidar aiwatar da fita da aka gwada a matsayin zagayowar shekara-shekara, ba amsar buƙatar gudanarwa ba.
 
 Cibiyoyin da ba su yi waɗannan saka hannun jari ba za su gano ko ƙungiyar yarda ta layi na biyu nasu za ta iya ɗaukar zagaye na farko na binciken gudanarwa kafin zagaye na biyu ya iso.
 
@@ -265,13 +265,13 @@ Primitives biyar na platform engineering suna haɗawa: hanyoyin shimfiɗa na Kub
 
 **Sau nawa ake buƙatar gwada aiwatar da fita?**
 
-Gwajin aiwatar da fita na shekara-shekara daga ƙarshe zuwa ƙarshe kowane CIF mai dogaro da CTPP da aka keɓe. Motsa jiki na tebur da bita na takarda ba su isa ba. Gwajin dole ne ya samar da lokaci-zuwa-dawowa, shaidar ɗaukar bayanai, daidaiton aiki, da shaidar farashi — ana auna su bisa manufofin RTO da RPO da aka samo daga BIA.
+Gwajin aiwatar da fita na shekara-shekara daga ƙarshe zuwa ƙarshe kowane CIF mai dogaro da CTPP da aka keɓe. Motsa jiki na tebur da bita na takarda ba su isa ba. Gwajin dole ne ya samar da lokaci-zuwa-dawowa, shaidar ɗaukar bayanai, daidaiton aiki, da shaidar farashi: ana auna su bisa manufofin RTO da RPO da aka samo daga BIA.
 
 ## Tushe
 
-- European Union, (2022). [Dokar (EU) 2022/2554 — Dokar Juriya na Dijital na Aiki (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — Jagororin kan shirye-shiryen outsourcing ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Jagororin Outsourcing na EBA").
-- European Banking Authority, (2026). [Dokar Juriya na Dijital na Aiki ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — kulawar DORA kai tsaye da gudanarwa").
+- European Union, (2022). [Dokar (EU) 2022/2554: Dokar Juriya na Dijital na Aiki (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Banking Authority, (2019). [EBA/GL/2019/02: Jagororin kan shirye-shiryen outsourcing ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Jagororin Outsourcing na EBA").
+- European Banking Authority, (2026). [Dokar Juriya na Dijital na Aiki ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: kulawar DORA kai tsaye da gudanarwa").
 - European Supervisory Authorities, (2024). [Rahoto na Ƙarshe akan ITS na Rajistar Bayanai ƙarƙashin DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Fifikon gudanarwa 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Fifikon ECB 2026-28").
 - European Central Bank, (2024). [Tsarin TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

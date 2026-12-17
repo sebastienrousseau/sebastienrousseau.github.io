@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Hors périmètre, pas hors risque : SR 26-2 et l'IA générative"
 short_name: "sebastienrousseau"
-subtitle: "Une lecture de gouvernance pour les directeurs des risques et les responsables du risque de modèle : les agences américaines ont réécrit la gestion du risque de modèle en avril 2026 et en ont expressément exclu l'IA générative et agentique, tandis que la déclaration prudentielle britannique, neutre sur le plan technologique, continue d'y intégrer les mêmes modèles — laissant les groupes bancaires exploiter un seul modèle sous deux réponses."
+subtitle: "Une lecture de gouvernance pour les directeurs des risques et les responsables du risque de modèle : les agences américaines ont réécrit la gestion du risque de modèle en avril 2026 et en ont expressément exclu l'IA générative et agentique, tandis que la déclaration prudentielle britannique, neutre sur le plan technologique, continue d'y intégrer les mêmes modèles, laissant les groupes bancaires exploiter un seul modèle sous deux réponses."
 tags: "risque de modèle, IA générative, gouvernance de l'IA, SR 26-2, PRA SS1/23, EU AI Act, supervision bancaire, conformité réglementaire, validation, risque lié aux tiers, banque"
 theme-color: "0, 83, 191"
 title: "Hors périmètre n'est pas hors risque : la réforme du risque de modèle"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Les agences américaines ont réécrit le risque de modèle en avril 2026 et exclu l'IA générative et agentique. Hors périmètre n'est pas hors risque — le Royaume-Uni en juge autrement."
+twitter_description: "Les agences américaines ont réécrit le risque de modèle en avril 2026 et exclu l'IA générative et agentique. Hors périmètre n'est pas hors risque : le Royaume-Uni en juge autrement."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Hors périmètre n'est pas hors risque : la réforme 2026 du risque de modèle a laissé de côté les modèles que les banques déploient réellement
 
-**Quinze ans de doctrine du risque de modèle ont été réécrits en avril, et le paragraphe le plus lourd de conséquences est celui qui dit ce que les orientations ne couvrent pas.** Le 17 avril 2026, la Réserve fédérale, l'OCC et la FDIC ont publié des orientations prudentielles révisées sur la gestion du risque de modèle, remplaçant le cadre de 2011 autour duquel le secteur s'est organisé pendant quinze ans. La révision est soignée, fondée sur le risque et globalement bienvenue. Elle énonce aussi, en toutes lettres, que les modèles d'IA générative et d'IA agentique n'entrent pas dans son périmètre — un appel à contributions devant suivre. Les banques se trouvent donc dans un intervalle : elles déploient les modèles que le cadre exclut, sous un cadre qui n'a pas encore été écrit.
+**Quinze ans de doctrine du risque de modèle ont été réécrits en avril, et le paragraphe le plus lourd de conséquences est celui qui dit ce que les orientations ne couvrent pas.** Le 17 avril 2026, la Réserve fédérale, l'OCC et la FDIC ont publié des orientations prudentielles révisées sur la gestion du risque de modèle, remplaçant le cadre de 2011 autour duquel le secteur s'est organisé pendant quinze ans. La révision est soignée, fondée sur le risque et globalement bienvenue. Elle énonce aussi, en toutes lettres, que les modèles d'IA générative et d'IA agentique n'entrent pas dans son périmètre : un appel à contributions devant suivre. Les banques se trouvent donc dans un intervalle : elles déploient les modèles que le cadre exclut, sous un cadre qui n'a pas encore été écrit.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Synthèse pour dirigeants**
 >
-> - **Le compromis de 2011 est retiré.** SR 26-2 et OCC Bulletin 2026-13, tous deux datés du 17 avril 2026, remplacent les orientations de 2011 et leur complément de 2021. L'architecture à trois piliers — développement solide, contestation effective, surveillance continue — est maintenue.
+> - **Le compromis de 2011 est retiré.** SR 26-2 et OCC Bulletin 2026-13, tous deux datés du 17 avril 2026, remplacent les orientations de 2011 et leur complément de 2021. L'architecture à trois piliers (développement solide, contestation effective, surveillance continue) est maintenue.
 > - **La proportionnalité devient explicite.** Les agences indiquent que les orientations sont censées concerner au premier chef les organisations bancaires détenant plus de 30 milliards de dollars d'actifs totaux, tout en restant pertinentes pour les établissements plus petits exposés à un risque de modèle significatif. C'est un déplacement d'accent réel, pas une dérogation.
 > - **La question de l'IA a été différée, pas tranchée.** L'IA générative et agentique est exclue de ces orientations, un appel à contributions devant suivre sur la gestion du risque de modèle en général et sur l'usage de l'IA par les banques en particulier.
-> - **Différer n'est pas autoriser.** La lecture correcte est que les agences n'ont pas encore décidé comment superviser ces modèles — ce qui diffère substantiellement de décider qu'ils n'ont besoin d'aucune gouvernance.
+> - **Différer n'est pas autoriser.** La lecture correcte est que les agences n'ont pas encore décidé comment superviser ces modèles : ce qui diffère substantiellement de décider qu'ils n'ont besoin d'aucune gouvernance.
 
 ## Ce que les agences ont réellement changé
 
@@ -153,7 +153,7 @@ L'erreur de lecture la plus coûteuse en 2026 consiste à croire que l'exclusion
 | Il touche une décision de crédit ou de tarification | Protection des consommateurs et équité de l'octroi de crédit | Pouvez-vous démontrer que le résultat n'était pas discriminatoire et reconstituer comment il a été obtenu ? |
 | Il s'insère dans un processus opérationnel ou en contact client | Risque opérationnel et résilience | Que se passe-t-il lorsqu'il se dégrade, et qui s'en aperçoit ? |
 | Il produit des sorties sur lesquelles le personnel s'appuie | Gouvernance et responsabilité des dirigeants | Qui est propriétaire de ce système, et que lui a-t-on dit de ses limites ? |
-| Il est déployé dans l'UE ou au Royaume-Uni | EU AI Act ; PRA SS1/23 | La réponse de périmètre y est différente — voir plus bas |
+| Il est déployé dans l'UE ou au Royaume-Uni | EU AI Act ; PRA SS1/23 | La réponse de périmètre y est différente : voir plus bas |
 
 Aucune de ces obligations n'est nouvelle. C'est précisément le point : les orientations d'avril ont restreint ce que *ces orientations* couvrent, et n'ont rien retiré d'ailleurs.
 
@@ -163,7 +163,7 @@ Il existe aussi une asymétrie d'attentes prudentielles qu'il faut nommer claire
 
 Pour un établissement présent des deux côtés de l'Atlantique, la décision d'avril crée une divergence active.
 
-La déclaration prudentielle britannique sur les principes de gestion du risque de modèle pour les banques, SS1/23, est entrée en vigueur le 17 mai 2024. Elle repose sur cinq principes — identification et inventaire des modèles, gouvernance, développement, mise en œuvre et utilisation, validation indépendante, et mesures d'atténuation pour les modèles déficients — et elle est délibérément neutre sur le plan technologique. L'intelligence artificielle et l'apprentissage automatique n'en sont pas exclus ; ils y sont envisagés.
+La déclaration prudentielle britannique sur les principes de gestion du risque de modèle pour les banques, SS1/23, est entrée en vigueur le 17 mai 2024. Elle repose sur cinq principes (identification et inventaire des modèles, gouvernance, développement, mise en œuvre et utilisation, validation indépendante, et mesures d'atténuation pour les modèles déficients) et elle est délibérément neutre sur le plan technologique. L'intelligence artificielle et l'apprentissage automatique n'en sont pas exclus ; ils y sont envisagés.
 
 Le même modèle génératif, déployé dans le même groupe, dans la même ligne métier, se trouve donc dans le périmètre britannique du risque de modèle et hors du périmètre américain nouvellement révisé. Ajoutez les obligations de l'EU AI Act pour un déploiement européen et il y a trois réponses, pas deux.
 
@@ -171,7 +171,7 @@ Les établissements disposent d'exactement deux réponses cohérentes.
 
 **Exploiter un cadre unique aligné sur la norme la plus stricte.** Gouverner l'IA générative comme si elle entrait dans le périmètre partout, parce qu'elle y entre quelque part et y entrera plus largement une fois l'appel à contributions clos. Cela coûte plus cher aujourd'hui et se défend dans toutes les juridictions.
 
-**Exploiter des périmètres réellement séparés.** Juridiquement possible, opérationnellement pénible. Cela suppose deux inventaires, deux normes de validation et deux jeux de preuves pour un seul modèle — plus l'exposition réputationnelle liée au fait d'expliquer, après un incident, que la version du contrôle qui l'aurait détecté était celle appliquée dans l'autre juridiction.
+**Exploiter des périmètres réellement séparés.** Juridiquement possible, opérationnellement pénible. Cela suppose deux inventaires, deux normes de validation et deux jeux de preuves pour un seul modèle : plus l'exposition réputationnelle liée au fait d'expliquer, après un incident, que la version du contrôle qui l'aurait détecté était celle appliquée dans l'autre juridiction.
 
 La première est la bonne réponse pour presque tout établissement assez grand pour que la question se pose. La seconde est ce qui advient par défaut quand personne ne tranche.
 
@@ -181,7 +181,7 @@ L'appel à contributions arrive. La fenêtre entre aujourd'hui et un cadre stabi
 
 Trois engagements rendent cet intervalle tenable.
 
-**Inventoriez maintenant, classez plus tard.** L'artefact le plus utile est un registre complet de l'endroit où tournent réellement les systèmes génératifs et agentiques — y compris ceux acquis comme fonctionnalités à l'intérieur de produits SaaS, là où la plupart se dissimulent. Savoir si chacun constitue formellement un « modèle » au sens d'une définition future est une question à laquelle vous pourrez répondre une fois que vous saurez qu'ils existent. On ne classe pas ce qu'on n'a pas trouvé.
+**Inventoriez maintenant, classez plus tard.** L'artefact le plus utile est un registre complet de l'endroit où tournent réellement les systèmes génératifs et agentiques : y compris ceux acquis comme fonctionnalités à l'intérieur de produits SaaS, là où la plupart se dissimulent. Savoir si chacun constitue formellement un « modèle » au sens d'une définition future est une question à laquelle vous pourrez répondre une fois que vous saurez qu'ils existent. On ne classe pas ce qu'on n'a pas trouvé.
 
 **Rédigez l'approche de validation que vous défendriez.** Le contrôle a posteriori (backtesting) classique ne se transpose pas proprement à un système non déterministe, ce qui explique précisément le report des agences. Ce n'est pas une raison pour n'avoir aucune approche. Les tests de génération sur des cas retenus hors échantillon, le suivi des réfutations humaines, l'analyse parallèle des résultats face au processus en place et des seuils d'acceptation documentés sont tous disponibles aujourd'hui et tous lisibles pour un superviseur.
 
@@ -192,7 +192,7 @@ Trois engagements rendent cet intervalle tenable.
 1. **Recalibrez dès maintenant au regard des orientations révisées.** Vérifiez lesquels de vos modèles existants basculent sous la formulation explicite de proportionnalité, dans les deux sens. Certains en demanderont moins ; d'autres, plus.
 2. **Ne retirez rien de l'inventaire des modèles au motif de l'exclusion de l'IA.** Un retrait est une décision qui se lira très mal rétrospectivement, et redécouvrir coûte plus cher que conserver.
 3. **Marquez chaque système génératif et agentique de l'inventaire comme « en attente de classement ».** Rendez l'intervalle visible dans le registre plutôt qu'absent de celui-ci.
-4. **Rattachez chacun aux cadres auxquels il répond bel et bien** — tiers, opérationnel, protection des consommateurs, équité de l'octroi de crédit — et confirmez que chacun dispose d'un propriétaire nommé à ce titre.
+4. **Rattachez chacun aux cadres auxquels il répond bel et bien** (tiers, opérationnel, protection des consommateurs, équité de l'octroi de crédit) et confirmez que chacun dispose d'un propriétaire nommé à ce titre.
 5. **Adoptez la norme transatlantique la plus stricte comme politique de groupe.** Un inventaire, un seuil de validation, un dossier de preuves.
 6. **Préparez une réponse à l'appel à contributions.** C'est le moyen le moins coûteux d'influer sur la norme au regard de laquelle vous serez examiné.
 
@@ -204,7 +204,7 @@ Les agences ont fait quelque chose de raisonnable en avril : elles ont refusé d
 Non. Elles signifient que les modèles d'IA générative et agentique sont hors du périmètre de *ces orientations précises*. Ces systèmes restent soumis à la gestion du risque lié aux tiers, au risque opérationnel, à la protection des consommateurs, à l'équité de l'octroi de crédit et aux attentes générales de sécurité et de solidité. Les agences se sont en outre engagées à lancer un appel à contributions sur l'usage de l'IA par les banques, IA générative et agentique comprises.
 
 **Qu'est-ce qui a exactement été remplacé ?**  
-Les orientations révisées, publiées le 17 avril 2026 par la Réserve fédérale, l'OCC et la FDIC, remplacent les orientations de 2011 sur la gestion du risque de modèle et leur complément de 2021. L'architecture centrale — développement solide, contestation effective, surveillance continue — est maintenue.
+Les orientations révisées, publiées le 17 avril 2026 par la Réserve fédérale, l'OCC et la FDIC, remplacent les orientations de 2011 sur la gestion du risque de modèle et leur complément de 2021. L'architecture centrale (développement solide, contestation effective, surveillance continue) est maintenue.
 
 **Le seuil de 30 milliards de dollars signifie-t-il que les banques plus petites peuvent ignorer le sujet ?**  
 Non. Les orientations indiquent qu'elles sont censées concerner au premier chef les organisations au-dessus de cette taille, et ajoutent qu'elles peuvent aussi concerner des organisations plus petites fortement exposées au risque de modèle en raison du nombre et de la complexité de leurs modèles, ou d'activités sortant de la banque de proximité traditionnelle. C'est un énoncé de proportionnalité, pas une ligne d'exemption.
@@ -213,7 +213,7 @@ Non. Les orientations indiquent qu'elles sont censées concerner au premier chef
 Cela en diverge. La SS1/23, en vigueur depuis le 17 mai 2024, est neutre sur le plan technologique et n'exclut ni l'IA ni l'apprentissage automatique. Un groupe bancaire exploitant le même modèle dans les deux juridictions fait désormais face à des réponses de périmètre différentes, raison pour laquelle gouverner selon la norme la plus stricte est la voie pratique.
 
 **Faut-il retirer les outils d'IA générative de notre inventaire des modèles maintenant qu'ils sont hors périmètre ?**  
-Non — et c'est la décision la plus susceptible d'être regrettée. L'exhaustivité de l'inventaire coûte peu à entretenir et cher à reconstituer. Marquez plutôt ces systèmes comme en attente de classement, afin que le registre reflète ce qui est réellement déployé quand le cadre arrivera.
+Non, et c'est la décision la plus susceptible d'être regrettée. L'exhaustivité de l'inventaire coûte peu à entretenir et cher à reconstituer. Marquez plutôt ces systèmes comme en attente de classement, afin que le registre reflète ce qui est réellement déployé quand le cadre arrivera.
 
 ## Références
 
