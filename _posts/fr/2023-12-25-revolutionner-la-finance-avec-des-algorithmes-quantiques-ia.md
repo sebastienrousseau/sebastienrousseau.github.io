@@ -1,7 +1,8 @@
 ---
 title: "Révolutionner la finance par les algorithmes quantiques augmentés par l'IA"
+seo_title: "Algorithmes quantiques et IA : ce qui change pour la finance"
 subtitle: "Libérer la puissance quantique pour l'innovation financière : l'IA au cœur des algorithmes de nouvelle génération"
-description: "Le rôle transformateur de l'IA dans les algorithmes quantiques pour la finance, avec un focus sur leurs subtilités mathématiques et leurs applications bancaires."
+description: "Le rôle de l'IA dans les algorithmes quantiques appliqués à la finance : leurs subtilités mathématiques et leurs applications concrètes en banque."
 date: "December 25, 2023"
 language: "fr"
 locale: "fr_FR"

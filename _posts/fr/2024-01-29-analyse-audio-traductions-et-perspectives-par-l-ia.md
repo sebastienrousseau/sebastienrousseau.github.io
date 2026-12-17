@@ -1,7 +1,8 @@
 ---
 title: "Analyse audio, traduction et enseignements propulsés par l'IA"
+seo_title: "Analyse audio et traduction assistées par l'IA"
 subtitle: "Révolutionner le traitement des données audio avec Azure AI Platform"
-description: "Comment Audio Analyser, propulsé par Azure AI, transforme la conversion speech-to-text, l'analyse de texte et les traductions pour des enseignements exploitables."
+description: "Audio Analyser, fondé sur Azure AI, transcrit les enregistrements, analyse le texte et le traduit pour en tirer des enseignements exploitables."
 date: "January 29, 2024"
 language: "fr"
 locale: "fr_FR"

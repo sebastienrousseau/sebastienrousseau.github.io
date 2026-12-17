@@ -1,5 +1,6 @@
 ---
 title: "Protéger les données à l'ère quantique : la bibliothèque Hash (HSH)"
+seo_title: "Protéger les données à l'ère quantique : la bibliothèque HSH"
 subtitle: "Une bibliothèque Rust résistante au quantique pour le hachage et la vérification cryptographiques"
 description: "HSH s'appuie sur des primitives cryptographiques résistantes au quantique pour protéger vos données face aux avancées futures du calcul quantique."
 date: "October 16, 2023"

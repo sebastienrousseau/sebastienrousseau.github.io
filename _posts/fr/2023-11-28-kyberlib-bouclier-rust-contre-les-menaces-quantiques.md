@@ -1,7 +1,8 @@
 ---
 title: "KyberLib : CRYSTALS-Kyber en Rust pour le post-quantique"
+seo_title: "KyberLib : CRYSTALS-Kyber en Rust contre la menace quantique"
 subtitle: "KyberLib, une implémentation Rust robuste de CRYSTALS-Kyber pour l'ère quantique"
-description: "Implémentation cryptographique robuste et quantique-résistante de l'algorithme CRYSTALS-Kyber, pour protéger vos données des menaces quantiques et attaques cryptanalytiques."
+description: "KyberLib implémente en Rust l'algorithme CRYSTALS-Kyber, résistant au quantique, pour protéger les données contre les attaques quantiques et cryptanalytiques."
 date: "November 28, 2023"
 language: "fr"
 locale: "fr_FR"

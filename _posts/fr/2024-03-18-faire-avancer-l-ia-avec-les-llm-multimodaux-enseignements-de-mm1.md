@@ -1,5 +1,6 @@
 ---
 title: "Faire progresser l'IA avec les LLM multimodaux : enseignements de MM1"
+seo_title: "LLM multimodaux : les enseignements de MM1"
 subtitle: "Dévoiler le futur de l'IA : comment l'étude révolutionnaire MM1 d'Apple transforme l'apprentissage multimodal"
 description: "Découvrez l'article MM1 d'Apple sur les grands modèles de langage multimodaux (MLLM). Architecture, stratégies de pré-entraînement et potentiels de l'IA."
 date: "March 18, 2024"

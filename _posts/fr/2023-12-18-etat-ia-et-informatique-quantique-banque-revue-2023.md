@@ -1,7 +1,8 @@
 ---
 title: "État de l'IA et du calcul quantique dans la banque : revue 2023"
+seo_title: "IA et calcul quantique dans la banque : bilan 2023"
 subtitle: "Façonner l'avenir de la banque : IA, calcul quantique, modèles open source et paysage réglementaire"
-description: "Explorer le paysage technologique 2023 : IA et calcul quantique révolutionnant la banque, montée des modèles open source, régulations et gouvernance en évolution."
+description: "Bilan technologique 2023 : l'IA et le calcul quantique transforment la banque, les modèles ouverts progressent, la régulation et la gouvernance évoluent."
 date: "December 18, 2023"
 language: "fr"
 locale: "fr_FR"

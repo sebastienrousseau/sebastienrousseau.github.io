@@ -1,5 +1,6 @@
 ---
 title: "Gestion efficace des dates et heures avec DateTime (DTT)"
+seo_title: "Maîtriser dates et heures en Rust avec la bibliothèque DTT"
 subtitle: "DTT, la bibliothèque Rust de haute précision pour les opérations de date et d'heure"
 description: "DateTime (DTT) est une bibliothèque Rust pour parser, valider, manipuler et formater dates et heures — haute précision, large fonctionnalité."
 date: "December 04, 2023"

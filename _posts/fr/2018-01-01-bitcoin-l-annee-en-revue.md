@@ -1,5 +1,6 @@
 ---
 title: "Bitcoin : l'année en revue de la première cryptomonnaie"
+seo_title: "Bitcoin : l'année en revue de la première cryptomonnaie"
 subtitle: "Un système de paiement électronique pair-à-pair qui a redéfini l'argent"
 description: "Bitcoin : un système de paiement électronique pair-à-pair (P2P ECS) qui peut révolutionner la manière dont les gens transactent en ligne."
 date: "January 1, 2018"

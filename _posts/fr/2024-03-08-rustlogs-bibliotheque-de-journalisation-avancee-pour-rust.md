@@ -1,7 +1,8 @@
 ---
 title: "RustLogs (RLG) : bibliothèque de journalisation structurée pour Rust"
+seo_title: "RustLogs (RLG) : la journalisation structurée pour Rust"
 subtitle: "Simplifier votre workflow de journalisation Rust"
-description: "Découvrez RustLogs (RLG), la bibliothèque flexible de journalisation pour Rust avec formats de logs structurés, journalisation asynchrone et options de personnalisation étendues."
+description: "RustLogs (RLG) est une bibliothèque de journalisation pour Rust : formats structurés, écriture asynchrone et nombreuses options de configuration."
 date: "March 08, 2024"
 language: "fr"
 locale: "fr_FR"

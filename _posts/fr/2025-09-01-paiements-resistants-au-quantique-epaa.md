@@ -1,7 +1,8 @@
 ---
 title: "Paiements quantique-résistants : pourquoi l'industrie doit agir maintenant"
+seo_title: "Paiements résistants au quantique : il faut agir maintenant"
 subtitle: "La cryptographie post-quantique est désormais une décision d'infrastructure actuelle, et non future. Le livre blanc EPAA expose le risque structurel et le besoin urgent de migration."
-description: "Le calcul quantique menace la cryptographie des systèmes de paiement. Le livre blanc EPAA expose le risque structurel et plaide pour une migration urgente vers la cryptographie post-quantique."
+description: "Le calcul quantique menace la cryptographie des paiements. Le livre blanc de l'EPAA expose ce risque structurel et plaide pour migrer sans attendre."
 date: "September 01, 2025"
 language: "fr"
 locale: "fr_FR"

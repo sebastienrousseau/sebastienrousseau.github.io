@@ -1,7 +1,7 @@
 ---
 title: "Les seuils quantiques bougent à nouveau"
 subtitle: "Un nouvel article suggère que l'algorithme de Shor pourrait s'exécuter sur seulement 10 000 qubits. Le seuil du calcul quantique cryptographiquement pertinent chute plus vite que la plupart ne le supposaient."
-description: "Un nouvel article suggère que l'algorithme de Shor pourrait s'exécuter sur seulement 10 000 qubits. Le seuil du calcul quantique cryptographiquement pertinent chute plus vite que la plupart ne le supposaient."
+description: "Selon un nouvel article, l'algorithme de Shor pourrait tourner sur 10 000 qubits. Le seuil d'un calcul quantique dangereux pour la cryptographie recule vite."
 date: "April 11, 2026"
 language: "fr"
 locale: "fr_FR"

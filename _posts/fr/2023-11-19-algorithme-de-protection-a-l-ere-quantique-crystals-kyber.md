@@ -1,5 +1,6 @@
 ---
 title: "CRYSTALS-Kyber : l'algorithme de protection à l'ère quantique"
+seo_title: "CRYSTALS-Kyber : l'algorithme de protection à l'ère quantique"
 subtitle: "CRYSTALS-Kyber, le standard NIST FIPS 203 pour l'encapsulation de clés post-quantique"
 description: "Comment CRYSTALS-Kyber, algorithme de cryptographie quantique-résistant, révolutionne le monde de la cryptographie et nous prépare à l'ère quantique."
 date: "November 19, 2023"

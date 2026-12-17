@@ -1,7 +1,8 @@
 ---
 title: "Sécuriser le registre : guide à l'usage des conseils d'administration sur la migration post-quantique en banque de financement"
+seo_title: "Migration post-quantique : guide pour les conseils d'administration"
 subtitle: "Le risque quantique est passé de la curiosité académique à un mandat réglementaire actif. La feuille de route du G7, BIS Project Leap et les calendriers UE/UK/Australie posent désormais la question non plus du quand, mais du comment."
-description: "Le risque quantique est passé de la curiosité académique au mandat réglementaire. Avec la feuille de route du G7 de janvier 2026, des calendriers UE, UK et australien désormais clarifiés, et BIS Project Leap qui a fait la démonstration de la faisabilité en système de paiement réel, la question pour les conseils d'administration n'est plus celle de la migration, mais celle des délais."
+description: "Le risque quantique relève désormais de la réglementation. Après la feuille de route du G7, les conseils doivent savoir si la migration finira à temps."
 date: "May 14, 2026"
 language: "fr"
 locale: "fr_FR"

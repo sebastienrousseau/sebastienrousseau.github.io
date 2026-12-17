@@ -1,5 +1,6 @@
 ---
 title: "Google Gemma : transformer le développement de l'IA open source"
+seo_title: "Google Gemma et l'avenir de l'IA en source ouverte"
 subtitle: "Un regard de l'intérieur sur les capacités, les contributions open source et la suite"
 description: "Découvrez le modèle Gemma de Google : un projet open source proposant des solutions d'IA éthique pour un usage personnel comme entreprise."
 date: "February 26, 2024"

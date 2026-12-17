@@ -1,7 +1,8 @@
 ---
 title: "OpenVoice : à la pointe de l'innovation en clonage vocal"
+seo_title: "OpenVoice : l'innovation de pointe en clonage vocal"
 subtitle: "L'outil open-source de clonage vocal de nouvelle génération"
-description: "OpenVoice, du MIT, Tsinghua et MyShell : un clonage vocal de qualité production avec contrôle du ton, de l'accent et de l'émotion — et les compromis à connaître."
+description: "OpenVoice, du MIT, de Tsinghua et de MyShell, clone les voix en contrôlant le ton, l'accent et l'émotion. Ses atouts et les compromis à connaître."
 date: "April 01, 2024"
 language: "fr"
 locale: "fr_FR"

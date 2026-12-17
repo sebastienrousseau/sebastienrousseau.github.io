@@ -1,7 +1,8 @@
 ---
 title: "L'AI Act de l'UE : pionnier de la régulation éthique de l'IA dans le monde"
+seo_title: "Le règlement européen sur l'IA, pionnier de la régulation"
 subtitle: "Naviguer l'avenir de l'IA avec le cadre juridique révolutionnaire de l'UE"
-description: "L'AI Act de l'UE établit le premier cadre complet de régulation éthique et risquée de l'IA dans le monde. Ce qui change pour les banques, les fournisseurs et les systèmes à haut risque."
+description: "Le règlement européen sur l'IA pose le premier cadre complet fondé sur les risques. Ce qui change pour les banques, les fournisseurs et l'IA à haut risque."
 date: "February 13, 2024"
 language: "fr"
 locale: "fr_FR"

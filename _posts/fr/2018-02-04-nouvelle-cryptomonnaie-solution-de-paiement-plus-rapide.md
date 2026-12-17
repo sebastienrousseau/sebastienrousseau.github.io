@@ -1,7 +1,8 @@
 ---
 title: "Dévoiler une nouvelle cryptomonnaie et une solution de paiement plus rapide"
+seo_title: "Une nouvelle cryptomonnaie pour des paiements plus rapides"
 subtitle: "EXTC Network : une vision pour des paiements instantanés sur blockchain"
-description: "Un chapitre significatif dans l'évolution du paysage financier mondial, façonné par l'innovation technologique, les bascules géopolitiques et la finance durable."
+description: "Début 2018, la plateforme EXTC explorait des paiements transfrontaliers plus rapides grâce aux contrats intelligents ERC-223 sur Ethereum."
 date: "February 4, 2018"
 language: "fr"
 locale: "fr_FR"
