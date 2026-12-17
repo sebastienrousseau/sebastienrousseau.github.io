@@ -878,6 +878,19 @@ def test_legal_page_h1_prefers_the_configured_heading():
     assert "<h1>Glossaire</h1>" in out
 
 
+@pytest.mark.parametrize(
+    ("slug", "english", "cfg", "expected"),
+    [
+        ("contact", "Let's talk.", {"title": "Contact", "h1": "Parlons-en."}, "Parlons-en."),
+        ("accessibility", "Accessibility Statement", {"title": "Accessibilité"}, "Accessibilité"),
+    ],
+)
+def test_contact_and_accessibility_hero_h1_is_localised(slug, english, cfg, expected):
+    shell = f'<section class="ap-hero"><h1>{english}</h1></section>'
+    out = _pages._retitle_static_shell(shell, slug, {"description": "d", **cfg}, "https://x/")
+    assert f"<h1>{expected}</h1>" in out
+
+
 APP_TITLE = '<meta name="apple-mobile-web-app-title" content="Search">'
 
 

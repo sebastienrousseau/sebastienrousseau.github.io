@@ -441,7 +441,15 @@ def _retitle_static_shell(shell: str, slug: str, cfg: dict[str, str], url_fr: st
         shell,
         count=1,
     )
-    if slug in ("privacy", "terms", "editorial", "glossary", "insights"):
+    if slug in (
+        "privacy",
+        "terms",
+        "editorial",
+        "glossary",
+        "insights",
+        "contact",
+        "accessibility",
+    ):
         h1_text = cfg.get("h1") or re.split(r"\s+[\u2014·-]\s+|,\s+", title, maxsplit=1)[0]
         shell = re.sub(
             r'(<section class="ap-hero"[^>]*>[\s\S]*?<h1[^>]*>)[^<]*(</h1>)',

@@ -560,6 +560,34 @@
     [
       "aria-label=\"Topics at a glance\"",
       "aria-label=\"Les sujets en un coup d'œil\""
+    ],
+    [
+      "aria-label=\"Open source by the numbers\"",
+      "aria-label=\"L'open source en chiffres\""
+    ],
+    [
+      "alt=\"A white and blue building with blue windows\"",
+      "alt=\"Un bâtiment blanc et bleu aux fenêtres bleues\""
+    ],
+    [
+      "<section class=\"proof-rail contact-promise\" aria-label=\"What to expect\"",
+      "<section class=\"proof-rail contact-promise\" aria-label=\"À quoi vous attendre\""
+    ],
+    [
+      ">Typical first response<",
+      ">Délai habituel de première réponse<"
+    ],
+    [
+      "<span class=\"kpi-cell-value\">London</span><span class=\"kpi-cell-label\">Time zone · UK \\+ EU \\+ APAC overlap<",
+      "<span class=\"kpi-cell-value\">Londres</span><span class=\"kpi-cell-label\">Fuseau horaire compatible Royaume-Uni, UE et Asie-Pacifique<"
+    ],
+    [
+      ">Banking · payments · post-quantum<",
+      ">Banque · paiements · post-quantique<"
+    ],
+    [
+      "aria-label=\"Code snippet\"",
+      "aria-label=\"Extrait de code\""
     ]
   ]
 }
