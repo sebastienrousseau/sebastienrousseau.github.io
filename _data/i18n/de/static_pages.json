@@ -14,7 +14,7 @@
   "library": {
     "title": "Entwickler-Bibliothek: Banking-Themen, Open-Source-Projekte und Playlists — Sebastien Rousseau",
     "subtitle": "Die Entwickler-Bibliothek von Sebastien Rousseau: kuratierte Banking-Themen, Open-Source-Projekte und Video-Playlists zu Banking-KI, ISO-20022-Zahlungen und Post-Quanten-Sicherheit.",
-    "description": "Die Entwickler-Bibliothek von Sebastien Rousseau: kuratierte Banking-Themen, Open-Source-Projekte und Video-Playlists zu Banking-KI, ISO-20022-Zahlungen und Post-Quanten-Sicherheit.",
+    "description": "Diese Seite ist umgezogen. Die Banking-Themen von Sebastien Rousseau finden Sie jetzt unter Themen.",
     "keywords": "Entwickler-Bibliothek, Banking-Themen, Playlists, Open-Source-Projekte, ISO 20022"
   },
   "_comment": "Per-static-page metadata for the German mirror. DRAFT — pending native-speaker review. Keys are EN slugs; entries replace EN values in <title>, <meta name=description>, <meta name=keywords>, og:*, twitter:*, and the hero subtitle. German text expansion vs EN is typically +30% — verify nothing wraps awkwardly in the rendered nav/CTAs before flipping active=True.",

@@ -54,3 +54,8 @@ def test_static_required_pattern_missing_fails() -> None:
     assert problems == [
         "[xx/static_patches] 2 shared FR/DE pattern(s) missing (first: '>What I build</p>')"
     ]
+
+
+def test_only_rendered_locales_are_compared() -> None:
+    assert gate.render_targets() == ["de", "es", "ja"]
+    assert gate.main() == 0

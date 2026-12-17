@@ -123,6 +123,19 @@ def check_bodies(code: str, fr_keys: set[str]) -> list[str]:
     return problems
 
 
+def render_targets() -> list[str]:
+    """Rendered locales to compare with FR: the registry's active ones.
+
+    A retired locale keeps its data files but is never rendered, so its
+    patches no longer have to follow FR's."""
+    active = {lang.code for lang in _lang_registry.active()}
+    return sorted(
+        d.name
+        for d in I18N_DIR.iterdir()
+        if d.name in active - {"fr", "en"} and (d / "home_patches.json").is_file()
+    )
+
+
 def main() -> int:
     # FR is the canonical reference.
     try:
@@ -138,11 +151,7 @@ def main() -> int:
     de_static = {p for p, _ in _lang_registry.load_static_patches("de")}
     static_shared = [p for p, _ in fr_static if p in de_static]
 
-    targets = sorted(
-        d.name
-        for d in I18N_DIR.iterdir()
-        if d.is_dir() and d.name not in ("fr", "en") and (d / "home_patches.json").is_file()
-    )
+    targets = render_targets()
     if not targets:
         print("warn: no non-FR languages with home_patches.json", file=sys.stderr)
         return 0
