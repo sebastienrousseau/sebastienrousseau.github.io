@@ -260,5 +260,10 @@
     "name": "Banque",
     "description": "Le secteur bancaire comme sujet éditorial : ce qui change, pourquoi, et ce que cela signifie pour la technologie, les paiements, le risque et le modèle opérationnel.",
     "reviewed": false
+  },
+  "arts-culture": {
+    "name": "Arts et culture",
+    "description": "La musique, l'art, le cinéma, l'éducation et les questions humaines que pose la technologie, traités pour eux-mêmes et non comme un regard sur la technologie bancaire.",
+    "reviewed": false
   }
 }

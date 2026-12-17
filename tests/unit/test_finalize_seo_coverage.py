@@ -28,23 +28,23 @@ def _page(lang: str, title: str, canonical: str) -> str:
         f'<meta name="description" content="{title} description text">'
         f'<link rel="canonical" href="{canonical}">'
         f'<link rel="alternate" hreflang="en" href="{SITE}/">'
-        f'<link rel="alternate" hreflang="fr" href="{SITE}/fr/">'
+        f'<link rel="alternate" hreflang="de" href="{SITE}/de/">'
         f"</head><body><main><h1>{title}</h1></main></body></html>"
     )
 
 
 def _tree(tmp_path: Path) -> Path:
     public = tmp_path / "public"
-    (public / "fr").mkdir(parents=True)
+    (public / "de").mkdir(parents=True)
     (public / "index.html").write_text(_page("en", "Home", f"{SITE}/"), encoding="utf-8")
-    (public / "fr" / "index.html").write_text(
-        _page("fr", "Accueil", f"{SITE}/fr/"), encoding="utf-8"
+    (public / "de" / "index.html").write_text(
+        _page("de", "Startseite", f"{SITE}/de/"), encoding="utf-8"
     )
     (public / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"<url><loc>{SITE}/</loc></url>\n"
-        f"<url><loc>{SITE}/fr/</loc></url>\n"
+        f"<url><loc>{SITE}/de/</loc></url>\n"
         "</urlset>\n",
         encoding="utf-8",
     )
@@ -61,7 +61,7 @@ def test_entries_reports_locale_and_indexability(tmp_path: Path) -> None:
     entries = finalize_seo._entries(public)
     by_rel = {rel: (locale, indexable) for _page, rel, locale, indexable in entries}
     assert by_rel["index.html"] == ("en", True)
-    assert by_rel["fr/index.html"][0] == "fr"
+    assert by_rel["de/index.html"][0] == "de"
 
 
 def test_main_noindexes_the_unindexed_locale(tmp_path: Path, monkeypatch, capsys) -> None:
@@ -72,14 +72,14 @@ def test_main_noindexes_the_unindexed_locale(tmp_path: Path, monkeypatch, capsys
     out = capsys.readouterr().out
     assert out.startswith("finalize_seo: 1 page(s) set noindex")
 
-    fr = (public / "fr" / "index.html").read_text(encoding="utf-8")
-    assert "noindex" in fr
-    assert "hreflang" not in fr
+    de = (public / "de" / "index.html").read_text(encoding="utf-8")
+    assert "noindex" in de
+    assert "hreflang" not in de
     en = (public / "index.html").read_text(encoding="utf-8")
     assert "noindex" not in en
     sitemap = (public / "sitemap.xml").read_text(encoding="utf-8")
     assert f"<loc>{SITE}/</loc>" in sitemap
-    assert f"{SITE}/fr/" not in sitemap
+    assert f"{SITE}/de/" not in sitemap
 
     # Idempotent: a second run sets nothing new.
     assert finalize_seo.main(public) == 0
