@@ -28,6 +28,9 @@ from deepl import segments as sg
 # -- segments: protecting a line ---------------------------------------------------
 
 
+_EXAMPLE_HOST_RE = re.compile(r"\bexample\.com\b")
+
+
 def test_protect_turns_markdown_syntax_into_placeholders():
     unit = sg.protect(
         'Run `cargo test` and read [the guide](https://x.dev "Guide"), '
@@ -124,7 +127,7 @@ def test_split_keeps_code_definitions_and_syntax_out_of_units():
     ]
     assert [u.prefix for u in doc.units][:5] == ["## ", "", "- ", "- ", "> "]
     assert doc.units[-1].kind == "html"
-    assert not any("untouched" in u.xml or "example.com" in u.xml for u in doc.units)
+    assert not any("untouched" in u.xml or _EXAMPLE_HOST_RE.search(u.xml) for u in doc.units)
 
 
 def test_join_rebuilds_the_body_from_translations():

@@ -25,7 +25,7 @@ import _site_nav
 PUBLIC = Path("public")
 BASE = "https://sebastienrousseau.com"
 
-_DATED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-")
+DATED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-")
 
 # Lang-parametric globals: rebound per-language by ``bind_lang()``
 # before the render functions are called.
