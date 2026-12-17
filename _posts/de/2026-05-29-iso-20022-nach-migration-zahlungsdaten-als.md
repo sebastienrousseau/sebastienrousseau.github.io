@@ -134,7 +134,8 @@ site_software: "Static Site Generator, Rust"
 > - **Der zweite Punkt betrifft die Reduzierung von Fehlalarmen bei Sanktionen.** Durch strukturierte `<Nm>`, `<PstlAdr>`, BIC, LEI und `<Othr>` werden Fehlalarme in den konsolidierten Listen von OFAC, OFSI und der EU im Vergleich zu den frei formatierten Feldern von MT 103 um 15–40 % reduziert, je nach Qualität der Altdaten.
 > - **Der dritte Bereich betrifft Daten aus dem Unternehmens-Treasury.** pacs.008 `<RmtInf><Strd><RfrdDocAmt>`, `<CdtrRefInf>`, `<AddtlRmtInf>` sowie pain.001 `<RmtId>` ermöglichen einen Abgleich auf Rechnungsebene. Die Unternehmen tragen die Kosten hierfür; die meisten Banken haben dieses Angebot noch nicht in ihr Produktportfolio aufgenommen.
 > - **SWIFT gpi ist nun ISO-nativ.** UETR wird weiterhin verwendet; der Tracker liest pacs.002 / .004 / .028 direkt ein. Die Benutzererfahrung für Treasury-Kunden hängt davon ab, ob die MX-native Pipeline strukturierte Statusereignisse oder generische Bestätigungen generiert.
-> ---
+>
+---
 
 ## Was im November 2025 geschlossen wurde und was nicht
 

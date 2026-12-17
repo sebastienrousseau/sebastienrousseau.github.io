@@ -114,7 +114,8 @@ La mise en œuvre de[ la norme ISO 20022](/2023-09-29-automating-iso-20022-compl
 > - **Le deuxième point concerne la réduction des faux positifs liés aux sanctions.** Les champs structurés `<Nm>`, `<PstlAdr>`, BIC, LEI et `<Othr>` permettent de réduire les faux positifs liés aux listes de l'OFAC, de l'OFSI et de l'UE de 15 à 40 % par rapport aux champs libres du format MT 103, en fonction de la qualité des messages hérités.
 > - **Le troisième concerne les données de trésorerie d'entreprise.** Les fichiers pacs.008 `<RmtInf><Strd><RfrdDocAmt>`, `<CdtrRefInf>` et `<AddtlRmtInf>`, ainsi que le fichier pain.001 `<RmtId>`, permettent un rapprochement au niveau des factures. Ce sont les entreprises qui prennent en charge ce service ; la plupart des banques ne l'ont pas encore intégré à leurs offres.
 > - **SWIFT gpi est désormais natif ISO.** L'UETR est toujours d'actualité ; le tracker lit directement les fichiers pacs.002 / .004 / .028. L'expérience client en matière de trésorerie dépend du fait que le pipeline natif MX génère des événements d'état structurés ou des accusés de réception génériques.
-> ---
+>
+---
 
 ## Ce qui a fermé en novembre 2025 et ce qui n'a pas fermé
 

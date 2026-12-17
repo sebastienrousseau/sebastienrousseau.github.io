@@ -132,7 +132,8 @@ Die Einhaltung der EU-Vorschriften für das Jahr 2026 ist kein Zukunftsthema meh
 > - **Grenzüberschreitende Datenübermittlungen erfolgen auf der Grundlage von Standardvertragsklauseln (SCCs) und einer Datenübermittlungsprüfung (TIA), nicht aufgrund einer vagen „Datensouveränität“.** Standardvertragsklauseln, Folgenabschätzungen zur Datenübermittlung sowie ergänzende Maßnahmen, sofern die Folgenabschätzung deren Notwendigkeit belegt. Das DPF gilt ausschließlich für DPF-zertifizierte Empfänger in den USA; für alle anderen Fälle sind weiterhin Standardvertragsklauseln und eine Folgenabschätzung erforderlich. Die irische Datenschutzkommission, die CNIL und der Garante haben im Jahr 2025 jeweils Durchsetzungsentscheidungen erlassen.
 > - **Die Cloud-Konzentration wird technisch umgesetzt, nicht lediglich deklariert.** Aktive-Aktive-Konfiguration über mehrere Regionen hinweg für kritische Dienste; dokumentierter Ausstiegsplan mit Nachweisen für die getestete Umsetzung; Substituierbarkeitsbewertungen nach Service-Stufen; ein von einem unabhängigen Dritten geführtes IKT-Register, das mit dem eigenen Dienstinventar des Cloud-Anbieters abgeglichen wird. Die Prüfer überprüfen die Vorgaben gemäß EBA/GL/2019/02, Absatz 81.
 > - **Das Alleinstellungsmerkmal für 2026 ist Policy-as-Code, das fest in die Laufzeitumgebung integriert ist.** Der Open Policy Agent steuert Produktionsbereitstellungen anhand von DORA-basierten Regeln; unveränderliche Audit-Protokolle liefern Nachweise für das Register gemäß Artikel 8; das Inventar der KI-Systeme mit der Klassifizierung gemäß Anhang III wird in der CI/CD-Pipeline angezeigt. Nachweise in Echtzeit, nicht in PDF-Dateien, die erst in der Woche vor der Prüfung zusammengestellt wurden.
-> ---
+>
+---
 
 ## Warum 2026 das Jahr der Prüfungsphase ist
 

@@ -134,7 +134,8 @@ site_software: "Static Site Generator, Rust"
 > - **El segundo aspecto es la reducción de los falsos positivos en las sanciones.** Los campos estructurados `<Nm>`, `<PstlAdr>`, BIC, LEI y `<Othr>` reducen los falsos positivos de la lista consolidada de la OFAC, la OFSI y la UE entre un 15 % y un 40 % en comparación con los campos de formato libre del MT 103, en función de la calidad de los mensajes heredados.
 > - **El tercero son los datos de tesorería corporativa.** Los archivos pacs.008 `<RmtInf><Strd><RfrdDocAmt>`, `<CdtrRefInf>` y `<AddtlRmtInf>`, junto con pain.001 `<RmtId>`, permiten la conciliación a nivel de factura. Son las empresas las que pagan por este servicio; la mayoría de los bancos aún no lo han incorporado a sus paquetes de servicios.
 > - **SWIFT gpi ya es nativo de ISO.** El UETR sigue vigente; el rastreador lee directamente los archivos pacs.002, .004 y .028. La experiencia del cliente de tesorería depende de si el canal nativo de MX genera eventos de estado estructurados o acuses de recibo genéricos.
-> ---
+>
+---
 
 ## Lo que cerró en noviembre de 2025 y lo que no
 

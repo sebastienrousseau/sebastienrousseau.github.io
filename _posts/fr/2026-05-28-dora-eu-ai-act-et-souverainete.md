@@ -111,7 +111,8 @@ La mise en conformité avec la législation européenne de 2026 n'est plus une s
 > - **Les transferts transfrontaliers de données s'appuient sur les clauses contractuelles types (SCC) et l'évaluation d'impact du transfert (TIA), et non sur une notion vague de « souveraineté des données ».** Clauses contractuelles types, analyses d'impact des transferts, mesures complémentaires lorsque l'analyse d'impact démontre qu'elles sont nécessaires. Le DPF ne couvre que les destinataires américains certifiés DPF ; pour tous les autres cas, les clauses contractuelles types et l'analyse d'impact restent obligatoires. La Commission irlandaise de protection des données, la CNIL et le Garante ont toutes rendu des décisions d'application en 2025.
 > - **La concentration dans le cloud est conçue de manière technique, et non simplement déclarée.** Configuration « actif-actif » multirégionale pour les services critiques ; plan de sortie documenté, accompagné de preuves d'exécution validées ; évaluations de la substituabilité par niveau de service ; registre TIC tiers dont les données concordent avec l'inventaire des services du fournisseur de cloud. Les auditeurs vérifient le paragraphe 81 de l'EBA/GL/2019/02.
 > - **Ce qui fera la différence en 2026, c'est la policy-as-code intégrée au runtime.** Open Policy Agent contrôle les déploiements en production à l'aune de règles dérivées de DORA ; des journaux d'audit immuables alimentent les preuves du registre visées à l'article 8 ; l'inventaire des systèmes d'IA, avec la classification de l'annexe III, est mis en évidence dans le pipeline CI/CD. Des preuves fournies à la vitesse du flux de travail, et non sous forme de fichiers PDF rassemblés la semaine précédant l'examen.
-> ---
+>
+---
 
 ## Pourquoi 2026 est l'année de la phase d'audit
 

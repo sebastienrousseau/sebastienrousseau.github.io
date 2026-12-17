@@ -132,7 +132,8 @@ El marco normativo de la UE para 2026 ya no es un tema de futuro. La DORA se apl
 > - **Las transferencias transfronterizas de datos se rigen por las Cláusulas Contractuales Típicas (SCC) y las evaluaciones de impacto de la transferencia (TIA), y no por un concepto vago como la «soberanía de los datos».** Cláusulas contractuales tipo, evaluaciones de impacto de la transferencia y medidas complementarias cuando la TIA demuestre que son necesarias. El DPF solo cubre a los destinatarios estadounidenses certificados por el DPF; para todo lo demás siguen siendo necesarias las SCC y la TIA. La Comisión de Protección de Datos de Irlanda, la CNIL y el Garante han dictado resoluciones de ejecución en 2025.
 > - **La concentración en la nube se diseña, no se declara. Configur**ación «activo-activo» en varias regiones para los servicios críticos; plan de salida documentado con pruebas de su ejecución; evaluaciones de sustituibilidad por nivel de servicio; un registro de TIC de terceros que concuerde con el propio inventario de servicios del proveedor de la nube. Los auditores comprueban lo establecido en el párrafo 81 de la EBA/GL/2019/02.
 > - **El factor diferenciador de 2026 es la política como código integrada en el entorno de ejecución.** Open Policy Agent controla las implementaciones en producción según reglas derivadas de DORA; los registros de auditoría inmutables aportan pruebas para el registro previsto en el artículo 8; y el inventario de sistemas de IA, con la clasificación del anexo III, se integra en el proceso de CI/CD. Pruebas a la velocidad del flujo de trabajo, no en archivos PDF recopilados la semana anterior al examen.
-> ---
+>
+---
 
 ## Por qué 2026 es el año de la fase de auditoría
 
