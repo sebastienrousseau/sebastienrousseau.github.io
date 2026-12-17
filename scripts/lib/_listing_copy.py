@@ -57,7 +57,7 @@ DESCRIPTION = (
 
 # Year archives (/articles/<year>/): heading, back link, card count,
 # landmark label and meta description.
-YEAR_HEADING = "Articles \u2014 {year}"
+YEAR_HEADING = "Articles: {year}"
 ALL_ARTICLES = "All articles"
 YEAR_COUNT = "{count} articles"
 YEAR_ARIA = "Articles published in {year}"
