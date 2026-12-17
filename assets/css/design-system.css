@@ -2399,7 +2399,7 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   border-radius: 0;
   background: none;
 }
-.profile-home-story .feat-card-visual > :is(img, video) {
+.profile-home-story .feat-card-visual > :is(img, video, .feature-video) {
   inset-inline-start: calc(50% - 50cqw);
   width: 100cqw;
   max-width: none;

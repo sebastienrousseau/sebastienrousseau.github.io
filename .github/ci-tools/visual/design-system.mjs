@@ -296,13 +296,31 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
           }
         }
         // Bands and the video's painted media run edge to edge; the video
-        // keeps its box, so its media is what must reach both edges.
-        for (const selector of ['.profile-home-story .read-as', '.profile-home-story .feat.offer', '.profile-home-story .feat-card-visual > :is(img, video)']) {
+        // keeps its box, so its media is what must reach both edges. The
+        // still and the video are checked apart: when only the still
+        // widened, it showed around a column-wide video.
+        for (const selector of ['.profile-home-story .read-as', '.profile-home-story .feat.offer', '.profile-home-story .feat-card-visual > img']) {
           const el = document.querySelector(selector);
           if (!el || !isVisible(el)) continue;
           const rect = el.getBoundingClientRect();
           if (Math.abs(rect.left) > 2.2 || Math.abs(rect.right - cw) > 2.2) {
             errs.push({ kind: 'full-bleed', selector, detail: `section=${rect.left.toFixed(1)}–${rect.right.toFixed(1)}px vs viewport=0–${cw}px` });
+          }
+        }
+        // main.js adds the video only when motion is allowed, and this gate
+        // forces reduced motion, so a probe built the way main.js builds it
+        // is laid out for one measurement and removed.
+        const videoFrame = document.querySelector('.profile-home-story .feat-card-visual[data-feature-video]');
+        if (videoFrame && isVisible(videoFrame) && getComputedStyle(videoFrame.querySelector(':scope > img') || videoFrame).display !== 'none') {
+          const probe = document.createElement('video');
+          probe.className = 'feature-video is-playing';
+          probe.style.display = 'block';
+          videoFrame.insertBefore(probe, videoFrame.querySelector('.feat-card-overlay'));
+          const rect = probe.getBoundingClientRect();
+          const still = videoFrame.querySelector(':scope > img')?.getBoundingClientRect();
+          probe.remove();
+          if (Math.abs(rect.left) > 2.2 || Math.abs(rect.right - cw) > 2.2 || (still && Math.abs(rect.height - still.height) > 2.2)) {
+            errs.push({ kind: 'full-bleed', selector: '.feat-card-visual > video.feature-video', detail: `video=${rect.left.toFixed(1)}–${rect.right.toFixed(1)}px h=${rect.height.toFixed(1)} vs viewport=0–${cw}px` });
           }
         }
         // The latest-stories rail scrolls inside the column: its box keeps
