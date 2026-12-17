@@ -20,8 +20,11 @@ The rule
 
 On every page under ``public/<lang>/``, an ``alt`` attribute whose value
 is the English ``banner_alt`` of an article translated into ``<lang>``
-becomes that translation's ``banner_alt``. A value no translated article
-owns is left alone, so a second run changes nothing.
+becomes that translation's ``banner_alt``. A card image inside a link to
+a translated article (``/<lang>/<slug>/``) takes that article's
+``banner_alt`` too, which covers the cards whose alt was written by hand
+(the research page). A value no translated article owns is left alone,
+so a second run changes nothing.
 """
 
 from __future__ import annotations
@@ -43,6 +46,7 @@ I18N = ROOT / "_data" / "i18n"
 
 _BANNER_ALT_RE = re.compile(r'^banner_alt:\s*"((?:[^"\\]|\\.)*)"\s*$', re.MULTILINE)
 _ALT_RE = re.compile(r'(\balt=")([^"]*)(")')
+_CARD_RE = r'(<a\b[^>]*\bhref="/{lang}/([a-z0-9-]+)/"[^>]*>\s*<img\b[^>]*?\balt=")([^"]*)(")'
 
 
 def banner_alt(path: Path) -> str | None:
@@ -55,14 +59,42 @@ def banner_alt(path: Path) -> str | None:
 
 def alt_map(lang: str, posts: Path = POSTS, i18n: Path = I18N) -> dict[str, str]:
     """``{English banner_alt: translated banner_alt}`` for ``lang``."""
-    slugs = json.loads((i18n / lang / "slugs.json").read_text(encoding="utf-8"))
     out: dict[str, str] = {}
-    for en_slug, local_slug in slugs.get("articles", {}).items():
+    for en_slug, local_slug in _slugs(lang, i18n).items():
         en = banner_alt(posts / f"{en_slug}.md")
         local = banner_alt(posts / lang / f"{local_slug}.md")
         if en and local and en != local:
             out[en] = local
     return out
+
+
+def _slugs(lang: str, i18n: Path) -> dict[str, str]:
+    return json.loads((i18n / lang / "slugs.json").read_text(encoding="utf-8")).get("articles", {})
+
+
+def href_map(lang: str, posts: Path = POSTS, i18n: Path = I18N) -> dict[str, str]:
+    """``{translated slug: its banner_alt}`` for ``lang``."""
+    out: dict[str, str] = {}
+    for local_slug in _slugs(lang, i18n).values():
+        local = banner_alt(posts / lang / f"{local_slug}.md")
+        if local:
+            out[local_slug] = local
+    return out
+
+
+def localise_cards(source: str, lang: str, by_href: dict[str, str]) -> tuple[str, int]:
+    """Give each card image linking to a translated article its alt."""
+    count = 0
+
+    def repl(m: re.Match[str]) -> str:
+        nonlocal count
+        local = by_href.get(m.group(2))
+        if local is None or html.unescape(m.group(3)) == local:
+            return m.group(0)
+        count += 1
+        return m.group(1) + html.escape(local, quote=True) + m.group(4)
+
+    return re.sub(_CARD_RE.format(lang=re.escape(lang)), repl, source), count
 
 
 def localise(source: str, mapping: dict[str, str]) -> tuple[str, int]:
@@ -86,9 +118,11 @@ def process(public: Path = PUBLIC, langs: tuple[str, ...] | None = None) -> tupl
         langs = tuple(lg.code for lg in _lang_registry.active() if lg.code != "en")
     pages = alts = 0
     for lang in langs:
-        mapping = alt_map(lang)
+        mapping, by_href = alt_map(lang), href_map(lang)
         for page in sorted((public / lang).rglob("*.html")):
             out, count = localise(page.read_text(encoding="utf-8"), mapping)
+            out, by_card = localise_cards(out, lang, by_href)
+            count += by_card
             if count:
                 page.write_text(out, encoding="utf-8")
                 pages += 1

@@ -309,7 +309,8 @@ def _build_fr_eyebrow_map() -> dict[str, str]:
             continue
         en = st.FR_TO_EN.get(md.stem, md.stem)
         fm, _ = parse_frontmatter(md.read_text(encoding="utf-8"))
-        tags = fm.get("tags") or ""
+        # The EN card falls back to keywords when tags are absent; so do we.
+        tags = fm.get("tags") or fm.get("keywords") or ""
         eyebrow = _eyebrow_from_locale_tags(tags)
         if eyebrow:
             out[en] = eyebrow

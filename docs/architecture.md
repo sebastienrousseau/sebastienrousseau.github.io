@@ -121,6 +121,7 @@ The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the E
 
 ### Phase D — postbuild + finalisation
 
+- **`scripts/postbuild/localise_banner_alts.py`**: gives article-card images on translated pages the `banner_alt` of the translation (matched by the English `banner_alt`, or by the card's link to a translated article). Runs just before `mark_untranslated_english.py`; idempotent.
 - **`scripts/postbuild/mark_untranslated_english.py`** — gives `lang="en"` to English left untranslated in `<main>` of translated pages (WCAG 3.1.2): any text node of three or more words that appears verbatim on an English page. Runs after every locale generator and before `postbuild.py`; idempotent.
 17. **`scripts/postbuild/postbuild.py`** — the per-page optimisation pass: real SRI hashes, per-page CSP JSON-LD hashes, structured data, og/twitter tags, image width/height stamping, asset fingerprinting, breadcrumbs, and the rest of the page furniture.
 - **`scripts/postbuild/sync_lab_chrome.py`** - copies the rendered site header, footer, shared stylesheets and fingerprinted scripts from the built homepage into the standalone labs, so their navigation cannot drift from the site. Each lab keeps its own restrictive CSP and script. Runs right after `postbuild.py`, which fingerprints the assets it copies; idempotent, and it fails the build if a lab output or a chrome region is missing.

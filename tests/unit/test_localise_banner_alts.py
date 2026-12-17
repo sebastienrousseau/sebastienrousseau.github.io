@@ -45,6 +45,7 @@ def tree(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     monkeypatch.setattr(lba, "POSTS", posts)
     monkeypatch.setattr(lba, "I18N", i18n)
     monkeypatch.setattr(lba.alt_map, "__defaults__", (posts, i18n))
+    monkeypatch.setattr(lba.href_map, "__defaults__", (posts, i18n))
     return tmp_path
 
 
@@ -85,6 +86,7 @@ def test_process_defaults_to_the_active_languages(
 ) -> None:
     seen: list[str] = []
     monkeypatch.setattr(lba, "alt_map", lambda lang: seen.append(lang) or {})
+    monkeypatch.setattr(lba, "href_map", lambda lang: {})
     lba.process(tree / "public")
     assert "fr" in seen and "en" not in seen
 
@@ -97,3 +99,32 @@ def test_main(tree: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.Captur
     monkeypatch.setattr(lba, "process", lambda: (2, 3))
     assert lba.main() == 0
     assert "translated 3 card alt texts on 2 pages" in capsys.readouterr().out
+
+
+def test_card_alt_follows_the_linked_article(tree: Path) -> None:
+    # A card whose image alt was written by hand (not the English
+    # banner_alt) still gets the alt of the translation it links to.
+    by_href = lba.href_map("fr")
+    assert by_href == {
+        "2026-01-01-tours": "Tours de verre, vues depuis la rue",
+        "2026-01-02-meme": "Same text",
+        "2026-01-03-nu": "Nu",
+    }
+    src = (
+        '<a class="newsroom-card-media" href="/fr/2026-01-03-nu/"> <img alt="Hand written" src="a">'
+        '<a href="/fr/2026-01-02-meme/"><img alt="Same text">'
+        '<a href="/fr/unknown/"><img alt="Left">'
+    )
+    out, count = lba.localise_cards(src, "fr", by_href)
+    assert count == 1
+    assert '<img alt="Nu" src="a">' in out
+    assert '<img alt="Left">' in out
+    assert lba.localise_cards(out, "fr", by_href) == (out, 0)
+
+
+def test_process_also_fixes_hand_written_card_alts(tree: Path) -> None:
+    page = tree / "public" / "fr" / "r" / "index.html"
+    page.parent.mkdir(parents=True)
+    page.write_text('<a href="/fr/2026-01-01-tours/"><img alt="Towers">', "utf-8")
+    assert lba.process(tree / "public", ("fr",)) == (1, 1)
+    assert 'alt="Tours de verre, vues depuis la rue"' in page.read_text("utf-8")

@@ -568,6 +568,25 @@ def test_map_builders_with_missing_src_dir(monkeypatch):
     assert _maps._build_fr_eyebrow_map() == {}
 
 
+def test_eyebrow_map_falls_back_to_keywords_without_tags(tmp_path, monkeypatch):
+    # The EN card eyebrow comes from the first three keywords when a post
+    # has no tags; a FR post with keywords only must still get a FR one.
+    (tmp_path / "2026-01-01-mots-cles.md").write_text(
+        '---\nkeywords: "ingénierie agentique, banques, IA, extra"\n---\nx\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "2026-01-02-etiquettes.md").write_text(
+        '---\ntags: "paiements, ISO 20022"\nkeywords: "ignored"\n---\nx\n',
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(st, "SRC", tmp_path)
+    monkeypatch.setattr(st, "FR_TO_EN", {})
+    assert _maps._build_fr_eyebrow_map() == {
+        "2026-01-01-mots-cles": "Ingénierie agentique · Banques · IA",
+        "2026-01-02-etiquettes": "Paiements · ISO 20022",
+    }
+
+
 def test_en_subst_passes_with_no_posts(tmp_path, monkeypatch):
     # No _posts/ in cwd → empty desc/title tables → passthrough branches.
     monkeypatch.chdir(tmp_path)
