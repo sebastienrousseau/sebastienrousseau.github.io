@@ -136,3 +136,9 @@ def test_locale_forks_skip_when_registry_unavailable(
     monkeypatch.setitem(sys.modules, "_lang_registry", None)
     assert bs._emit_locale_forks("<html></html>", {}, "") == 0
     assert "skip locale forks" in capsys.readouterr().err
+
+
+def test_meta_description_trims_at_a_word_boundary() -> None:
+    assert bs._meta_description("short") == "short"
+    assert bs._meta_description("alpha beta, gamma", limit=12) == "alpha beta"
+    assert bs._meta_description("abcdefghij.", limit=10) == "abcdefghij"

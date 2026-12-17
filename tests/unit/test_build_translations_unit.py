@@ -449,6 +449,12 @@ def test_collect_paragraph_skips_and_breaks_on_link_definitions():
     assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
 
 
+def test_collect_paragraph_breaks_on_a_list_item():
+    # A list item skipped before the paragraph, and one after it ends it.
+    lines = ["- intro bullet", "Première phrase.", "* puce", "Suite."]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+
+
 def test_french_body_uses_shell_lead_when_no_takeaways():
     out = _article._french_body("<p>corps</p>", "desc", "<aside>EN LEAD</aside>", "", body_md="")
     assert "EN LEAD" in out
