@@ -4259,13 +4259,15 @@ a > .link-arrow, a > [aria-hidden="true"] { display: inline-block; text-decorati
   }
 }
 
-/* Keep text legible without shading the moving image. */
+/* Keep text legible without shading the moving image. The chip is opaque:
+   contrast checkers (HTML_CodeSniffer in pa11y) cannot score text on a
+   translucent background over a transparent ancestor chain. */
 .profile-home-story .feat-card-overlay .feat-eyebrow {
   display: table;
   width: fit-content;
   padding: .2em .45em;
   border-radius: .25em;
-  background: rgba(0, 0, 0, .9);
+  background: rgb(0, 0, 0);
 }
 .profile-home-story .feat-card-overlay .feat-card-title {
   padding: 0;
