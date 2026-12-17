@@ -91,6 +91,8 @@ postbuild pass over `public/`. The steps below are in execution order;
 5. **`scripts/postbuild/backfill_permalink.py`** — backfills a `permalink:` into any build-copy post that lacks one (older locale archive posts), derived from the post's locale dir + slug. ssg ≥ 0.0.45 derives the RSS channel `<link>` from `permalink` and aborts without it; source stays untouched (ADR-0002).
 6. **`scripts/postbuild/backfill_news_date.py`** — backfills `news_publication_date:` into any build-copy post that lacks one, derived from the post's own `date:`. ssg's news-sitemap generator falls back to the *current time* when the field is blank, stamping a build timestamp onto an article as its publication date (#433); only 141 of 3,640 dated posts declared it. Deterministic by construction — a function of the post's date, never of the clock — so the byte-identical rebuild gate still holds. An unparseable date leaves the post as found; source stays untouched (ADR-0003).
 
+The site chrome (header menu, announcement bar, footer columns and social row) is generated, not hand-edited: `scripts/generators/sync_site_chrome.py` writes it into every layout from the table in `scripts/lib/_site_nav.py`, and `tests/unit/test_site_nav.py` fails when a layout drifts. Run it with `--check` to see drift; after a stylesheet change, `design_system.apply` re-embeds `assets/css/design-system.css` in each layout.
+
 ### Phase B — `ssg` (Static Site Generator)
 
 The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the English pages to `public/`, choosing each layout from the frontmatter. It externalises inline CSS/JS to `/_csp/<hash>` files with placeholder integrity hashes that postbuild later replaces with real SHA-256 values.

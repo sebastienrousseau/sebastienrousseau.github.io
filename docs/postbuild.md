@@ -142,7 +142,11 @@ This pass loads the diagram library if a post contains raw diagram code blocks.
 
 ### 19: `inject_nav_active`
 
-This pass marks the active header nav link to highlight the current section page.
+This pass marks where the page sits in the header menu. The page's own link gets `aria-current="page"`, and the menu entries above it get `aria-current="true"`; both get `class="active"`. The menu has four sections, each with a dropdown: Topics (the seven pillars, Playlists, All topics), Insights (Articles, Research, Case studies, Talks, Checklists, Newsletter), Open source (the featured ISO 20022 MCP server with its Docs and API, then Payments, Post-quantum, Developer platform, Trust, All projects) and About (Biography, Glossary, Contact). `scripts/lib/_site_nav.py` holds that table, and `postbuild_lib/sections.py` looks a page up in it, so the marker and the breadcrumbs always agree.
+
+### Breadcrumbs
+
+`sections.sectionise_breadcrumbs` rewrites each page's `BreadcrumbList` JSON-LD to follow the menu: Home > section > [parent] > page, for example Home > Insights > Articles > title, or Home > Open source > ISO 20022 MCP > Docs. Names are the locale's menu labels and the section item points at the locale's hub. Duplicate lists on one page are dropped. `inject_breadcrumbs` then renders the visible trail from that JSON-LD on any page three or more levels deep; the topic pages keep the trail they draw themselves.
 
 ### 20: `inject_prev_next_nav`
 

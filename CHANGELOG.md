@@ -14,11 +14,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **An /insights/ hub in every indexed and preview language** (`_posts/insights.md`; `/fr/analyses/`, `/de/analysen/`, `/es/analisis/`, `/ja/insaito/`): one page that leads to articles, research, case studies and talks, with sections for the two checklists (`#checklists`) and the newsletter signup (`#newsletter`). Existing URLs are unchanged (ADR-0015).
+- **An announcement bar** on every page: "New: Explore the ISO 20022 MCP server" links to `/iso20022-mcp/`, translated in every locale.
+- **A glossary link** on the ISO 20022 MCP docs page and the Topics hub, in every language.
+
 - **A culture pillar** (`_data/taxonomy.yml`, `_data/i18n/*/listings.json`): arts and culture articles, such as the UK acid jazz renewal, get their own topic hub instead of sitting under an unrelated pillar. Its label is translated in every locale.
 - **A Reader View gate** (`.github/ci-tools/visual/reader-view.mjs`, CI): Mozilla Readability 0.6.0 (pinned) runs on 18 pages in English, French, Arabic and Japanese. Each page must count as readerable (except the contact and search tools), keep its visible H1, start with it on profile pages, and keep at least 75 % of its main text.
 - **A language-purity test** (`tests/unit/test_i18n_language_purity.py`): flags locale strings that are in another language. It found 182 values in sv, cs, th, id and uk; all are corrected.
 
 ### Changed
+
+- **The header menu has four sections**: Topics, Insights, Open source and About, plus "Get in touch". Topics lists the seven pillars, Playlists and All topics; Insights lists Articles, Research, Case studies, Talks, Checklists and Newsletter; Open source features the ISO 20022 MCP server with its Docs and API, then Payments, Post-quantum, Developer platform, Trust and All projects; About lists Biography, Glossary and Contact. One table (`scripts/lib/_site_nav.py`) drives the menu, the footer and the translations (`_data/i18n/<lang>/nav.json`); `scripts/generators/sync_site_chrome.py` writes it into all 12 layouts and a test fails on drift. The French, German, Spanish and Japanese menus link to the locale's own pages, pillar pages included.
+- **The footer mirrors the menu** in four columns, with a social row (X, LinkedIn, Medium, YouTube, RSS) above the unchanged legal row.
+- **Breadcrumbs follow the menu**: Home > Insights > Research, Home > Insights > Articles > title, Home > Topics > pillar, Home > Open source > Payments, Home > About > Glossary. The JSON-LD `BreadcrumbList` carries the section level in the page's language, with the section pointing at the locale hub, and the visible trail is drawn from it on every page three or more levels deep. Pages that carried two lists, or a wrong one (Trust under Articles, pillars under a "Tags Index"), now carry one.
+- **The header marks the current page**: its own link has `aria-current="page"` and the entries above it `aria-current="true"`. The old pass looked for `/x/index.html` links after they had become `/x/`, so it marked nothing.
 
 - **/projects/ is a shelf of product cards**: each area and category is a horizontally scrolling row of cards, with logo or image on top, title, summary and a "Learn more" link, under a two-part heading. Previous and next buttons appear only when a row overflows, and each row is a named, keyboard-scrollable region. The hero is left-aligned, and its headline, rotating words and buttons are translated in all 34 locales.
 - **/projects/ has a page title that matches its headline**: "Open Source for Banks: ISO 20022 & Post-Quantum Libraries", translated in every locale. The old title, "Innovative and Creative Solutions Built with Open Source", matched neither the headline nor any product keyword.
