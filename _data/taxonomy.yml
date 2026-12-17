@@ -17,8 +17,8 @@
 #    on the /tags/ cover only. Keeps the URL set ≈ 28 × ~30 = ~840
 #    pages instead of 500+ near-empty tags.
 #
-# 3. Each entry's `category` puts it under one of six pillars
-#    (ai, payments, infra, policy, open-source, leadership). The
+# 3. Each entry's `category` puts it under one of seven pillars
+#    (ai, payments, infra, policy, open-source, leadership, culture). The
 #    /categories/<pillar>/ landings aggregate every tag in that
 #    pillar.
 #
@@ -744,8 +744,38 @@ banking:
     - financial services
   category: leadership
 
+arts-culture:
+  name: Arts & culture
+  plural: Arts & culture
+  description: >
+    Music, art, film, education and the human questions technology
+    raises, written about for their own sake rather than as a lens on
+    banking technology.
+  aliases:
+    - Arts & culture
+    - arts and culture
+    - Culture
+    - culture
+    - Music
+    - music
+    - acid jazz
+    - UK jazz
+    - jazz funk
+    - soul jazz
+    - Acid Jazz Records
+    - Art
+    - Digital Art
+    - Photography
+    - Advertising
+    - film philosophy
+    - human dignity
+    - transhumanism
+    - posthumanism
+    - higher education
+  category: culture
+
 # ----------------------------------------------------------------- #
-# End of taxonomy. ~45 canonical tags across 6 pillars.             #
+# End of taxonomy. 54 canonical tags across 7 pillars.              #
 # Long-tail singleton tags from the audit (503 in total at         #
 # 2026-06-13) are NOT included here — they must either be folded   #
 # into one of the canonicals above via aliases (preferred) or      #

@@ -53,7 +53,7 @@ category: "Quantum"
 changefreq: "weekly"
 revisit-after: "7 days"
 site_software: "Static Site Generator, Rust"
-topic_clusters: "post-quantum-cryptography"
+topic_clusters: "post-quantum-cryptography, quantum-computing-science"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
 draft_engine: "claude"

@@ -47,7 +47,7 @@ def _strip_fm_quotes(value: str) -> str:
     return value
 
 
-PILLAR_ORDER = ("ai", "payments", "infra", "policy", "open-source", "leadership")
+PILLAR_ORDER = ("ai", "payments", "infra", "policy", "open-source", "leadership", "culture")
 
 
 def _alias_map(taxonomy: dict) -> dict[str, str]:

@@ -1,4 +1,5 @@
 ---
+topic_clusters: "post-quantum-cryptography, operational-resilience-dora"
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Abstract digital boardroom table dissolving into quantum lattices — visualising the strategic governance required to migrate core banking infrastructure to FIPS 203 and 204"

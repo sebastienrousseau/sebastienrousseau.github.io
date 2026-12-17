@@ -44,6 +44,7 @@ PILLAR_LABELS: dict[str, str] = {
     "policy": "Policy & resilience",
     "open-source": "Open source",
     "leadership": "Banking leadership",
+    "culture": "Culture & society",
 }
 PILLAR_DECKS: dict[str, str] = {
     "ai": "Generative AI, agentic systems, governance, and the LLM tooling that lands in banking workflows.",
@@ -52,6 +53,7 @@ PILLAR_DECKS: dict[str, str] = {
     "policy": "DORA, EU AI Act, NIST standards, third-party risk — the supervisory pressure shaping technology decisions.",
     "open-source": "OSS in regulated banking — supply-chain trust, Rust, MCP, the projects banks rely on and ship.",
     "leadership": "CTO / CIO concerns — strategic technology decisions, organisational design, original analysis.",
+    "culture": "Music, creativity, education and the social side of technology, outside the banking stack.",
 }
 # Derived from the slug registry rather than hand-maintained. The literal
 # dict this replaces had drifted: it listed 28 locales while the registry

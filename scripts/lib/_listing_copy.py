@@ -49,7 +49,7 @@ EMPTY_STATE = "No articles match the current filters."
 PREVIOUS = "Previous"
 NEXT = "Next"
 
-# The six editorial pillars, in the order the category select lists them.
+# The seven editorial pillars, in the order the category select lists them.
 # Keys match build_listings.PILLAR_ORDER.
 PILLARS: dict[str, str] = {
     "ai": "Applied AI",
@@ -58,6 +58,7 @@ PILLARS: dict[str, str] = {
     "policy": "Policy & resilience",
     "open-source": "Open source",
     "leadership": "Banking leadership",
+    "culture": "Culture & society",
 }
 
 # Flat UI keys, in the order a translator meets them on the page.

@@ -48,7 +48,7 @@ ROOT = Path(__file__).resolve().parents[2]
 TAXONOMY = ROOT / "_data" / "taxonomy.yml"
 POSTS = ROOT / "_posts"
 
-_PILLARS = ("ai", "payments", "infra", "policy", "open-source", "leadership")
+_PILLARS = ("ai", "payments", "infra", "policy", "open-source", "leadership", "culture")
 _TAG_FM_RE = re.compile(r'^tags:\s*"?([^"\n]+)"?', re.MULTILINE)
 _LANDING_THRESHOLD = 3
 

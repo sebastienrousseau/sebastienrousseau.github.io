@@ -50,7 +50,7 @@ except ImportError:
 ROOT = Path(__file__).resolve().parents[2]
 TAXONOMY = ROOT / "_data" / "taxonomy.yml"
 SOURCE = ROOT / "_posts" / "tags.md"
-PILLAR_ORDER = ("ai", "payments", "infra", "policy", "open-source", "leadership")
+PILLAR_ORDER = ("ai", "payments", "infra", "policy", "open-source", "leadership", "culture")
 PILLAR_LABELS: dict[str, str] = {
     "ai": "Applied AI",
     "payments": "Payments & money",
@@ -58,6 +58,7 @@ PILLAR_LABELS: dict[str, str] = {
     "policy": "Policy & resilience",
     "open-source": "Open source",
     "leadership": "Banking leadership",
+    "culture": "Culture & society",
 }
 PILLAR_DECKS: dict[str, str] = {
     "ai": "Generative AI, agentic systems, governance, and the LLM tooling that lands in banking workflows.",
@@ -66,6 +67,7 @@ PILLAR_DECKS: dict[str, str] = {
     "policy": "DORA, EU AI Act, NIST standards, third-party risk — the supervisory pressure shaping technology decisions.",
     "open-source": "OSS in regulated banking — supply-chain trust, Rust, MCP, the projects banks rely on and ship.",
     "leadership": "CTO / CIO concerns — strategic technology decisions, organisational design, original analysis.",
+    "culture": "Music, creativity, education and the social side of technology, outside the banking stack.",
 }
 _FEATURED_TOP_N = 12
 _LANDING_THRESHOLD = 3

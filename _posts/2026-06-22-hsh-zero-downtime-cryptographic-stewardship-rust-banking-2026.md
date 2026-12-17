@@ -1,4 +1,5 @@
 ---
+topic_clusters: "cybersecurity-secure-engineering, rust-open-source"
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 banner_alt: "Close-up of a developer terminal scrolling Rust compiler output — the visible discipline of a memory-safe, audit-able cryptographic substrate beneath an enterprise banking authentication estate"

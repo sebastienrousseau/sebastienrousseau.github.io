@@ -42,7 +42,7 @@ from pathlib import Path
 
 try:
     import yaml
-except ImportError:  # pragma: no cover - yaml ships in requirements.txt
+except ImportError:  # yaml ships in requirements.txt
     yaml = None  # type: ignore[assignment]
 
 from _frontmatter import parse_frontmatter as _parse_frontmatter
@@ -64,7 +64,13 @@ _MAIN_OPEN_RE = re.compile(r"<main\b[^>]*>", re.IGNORECASE)
 _PARA_RE = re.compile(r"<p\b[^>]*>(?P<body>[\s\S]*?)</p>", re.IGNORECASE)
 # Paragraphs we never touch: anything already carrying a link or code, and the
 # lead/summary strip (which has its own curated related-reading list).
-_SKIP_IN_PARA_RE = re.compile(r"<a\b|<code\b|<pre\b|post-lead|heading-anchor", re.IGNORECASE)
+_SKIP_IN_PARA_RE = re.compile(
+    r"<(?:a|code|pre|script|style|textarea|svg|math)\b|post-lead|heading-anchor",
+    re.IGNORECASE,
+)
+# Attribute values can contain topic names or a quoted `>`; only text between
+# complete tags is eligible for an anchor.
+_HTML_TAG_RE = re.compile(r"""<!--[\s\S]*?-->|<(?:"[^"]*"|'[^']*'|[^'">])*?>""")
 # Anchors this pass placed on a previous run, identified by their marker
 # attribute so re-running is a no-op rather than a second round of links.
 _EXISTING_LINK_RE = re.compile(
@@ -249,22 +255,46 @@ class _Placer:
         title = _html.escape(article["title"], quote=True)
         return f'<a href="{url}" title="{title}" data-topic-link>{text}</a>'
 
-    def paragraph(self, m: re.Match[str]) -> str:
-        whole = m.group(0)
-        if self.placed >= MAX_LINKS_PER_PAGE or _SKIP_IN_PARA_RE.search(whole):
-            return whole
+    def _first_hit(
+        self, whole: str, ranges: list[tuple[int, int]]
+    ) -> tuple[dict, re.Match[str], str] | None:
         for tag, pattern in self.patterns:
             article = self._candidate(tag)
             if article is None:
                 continue
-            hit = pattern.search(whole)
-            if not hit:
-                continue
-            self.used_stems.add(article["stem"])
-            self.used_tags.add(tag)
-            self.placed += 1
-            return whole[: hit.start()] + self._anchor(article, hit.group(0)) + whole[hit.end() :]
-        return whole
+            hit = next(
+                (match for start, end in ranges if (match := pattern.search(whole, start, end))),
+                None,
+            )
+            if hit:
+                return article, hit, tag
+        return None
+
+    def paragraph(self, m: re.Match[str]) -> str:
+        whole = m.group(0)
+        if self.placed >= MAX_LINKS_PER_PAGE or _SKIP_IN_PARA_RE.search(whole):
+            return whole
+        found = self._first_hit(whole, _text_ranges(whole))
+        if found is None:
+            return whole
+        article, hit, tag = found
+        self.used_stems.add(article["stem"])
+        self.used_tags.add(tag)
+        self.placed += 1
+        return whole[: hit.start()] + self._anchor(article, hit.group(0)) + whole[hit.end() :]
+
+
+def _text_ranges(whole: str) -> list[tuple[int, int]]:
+    """Return the spans of ``whole`` that sit between HTML tags."""
+    ranges = []
+    cursor = 0
+    for element in _HTML_TAG_RE.finditer(whole):
+        if element.start() > cursor:
+            ranges.append((cursor, element.start()))
+        cursor = element.end()
+    if cursor < len(whole):
+        ranges.append((cursor, len(whole)))
+    return ranges
 
 
 def inject_contextual_links(
@@ -346,6 +376,12 @@ _ARTICLE_CLOSE_RE = re.compile(r"</article>", re.IGNORECASE)
 # strip, never inside a card.
 _RELATED_STRIP_RE = re.compile(r'<aside class="related-posts"[\s\S]*?</aside>', re.IGNORECASE)
 _MAIN_CLOSE_RE = re.compile(r"</main>", re.IGNORECASE)
+# The content column's closing </div>, which only asides may follow before
+# </main>. post-pagination is inserted at the same point, so a cluster block
+# placed here stays inside the column and leaves that anchor intact.
+_COLUMN_CLOSE_RE = re.compile(
+    r"</div>(?=\s*(?:<aside\b[^>]*>[\s\S]*?</aside>\s*)*</main>)", re.IGNORECASE
+)
 _ANY_ARTICLE_HREF_RE = re.compile(
     r'href="(?:' + re.escape(BASE_URL) + r')?/(?:[a-z-]+/)?(\d{4}-\d{2}-\d{2}-[^"/?#]+)/?"'
 )
@@ -479,9 +515,18 @@ def inject_related_cluster(
 
 
 def _cluster_insertion(html: str) -> int | None:
-    """After the related-reading strip, else at the end of the article body."""
+    """After the related-reading strip, else at the end of the article body.
+
+    The body ends at ``</article>`` when there is one, else at the content
+    column's closing ``</div>``, and only then at ``</main>``: inserting
+    after the column would leave the block outside it and hide the anchor
+    the prev/next navigation pass looks for."""
     strip = _RELATED_STRIP_RE.search(html)
     if strip:
         return strip.end()
-    close = _ARTICLE_CLOSE_RE.search(html) or _MAIN_CLOSE_RE.search(html)
+    close = (
+        _ARTICLE_CLOSE_RE.search(html)
+        or _COLUMN_CLOSE_RE.search(html)
+        or _MAIN_CLOSE_RE.search(html)
+    )
     return close.start() if close else None

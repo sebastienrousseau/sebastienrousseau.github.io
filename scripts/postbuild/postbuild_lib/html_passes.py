@@ -273,6 +273,8 @@ _EN_PILLARS = {
     "Policy & resilience": "policy",
     "Open source": "open-source",
     "Banking leadership": "leadership",
+    "Culture &amp; society": "culture",
+    "Culture & society": "culture",
 }
 _YEAR_TITLE_RE = re.compile(r"^Articles &mdash; (\d{4})$|^Articles — (\d{4})$")
 _LISTINGS_CACHE: dict[str, dict] = {}

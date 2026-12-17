@@ -86,6 +86,7 @@ PILLAR_LABELS: dict[str, str] = {
     "policy": "Policy & resilience",
     "open-source": "Open source",
     "leadership": "Banking leadership",
+    "culture": "Culture & society",
 }
 _MAIN_RE = re.compile(r"(<main\b[^>]*>)([\s\S]*?)(</main>)", re.IGNORECASE)
 _AP_HERO_BLOCK_RE = re.compile(r'<section class="ap-hero">[\s\S]*?</section>', re.IGNORECASE)

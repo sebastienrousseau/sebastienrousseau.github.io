@@ -1,4 +1,5 @@
 ---
+topic_clusters: "treasury-automation, agentic-ai-banking"
 
 # Front Matter (YAML)
 
