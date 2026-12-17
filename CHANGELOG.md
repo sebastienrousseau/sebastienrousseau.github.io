@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **A culture pillar** (`_data/taxonomy.yml`, `_data/i18n/*/listings.json`): arts and culture articles, such as the UK acid jazz renewal, get their own topic hub instead of sitting under an unrelated pillar. Its label is translated in every locale.
 - **A Reader View gate** (`.github/ci-tools/visual/reader-view.mjs`, CI): Mozilla Readability 0.6.0 (pinned) runs on 18 pages in English, French, Arabic and Japanese. Each page must count as readerable (except the contact and search tools), keep its visible H1, start with it on profile pages, and keep at least 75 % of its main text.
+- **A sitemap index** (`scripts/postbuild/postbuild_lib/sitemap_index.py`): `/sitemap.xml` keeps its URL but becomes a `<sitemapindex>` listing one child per indexed language and content type (`/sitemaps/en-articles.xml`, `/sitemaps/en-pages.xml`, `/sitemaps/fr-articles.xml`, `/sitemaps/fr-pages.xml`) and the news sitemaps, each with the newest `<lastmod>` of its child. The children hold exactly the 399 URLs of the old flat sitemap, every `<url>` block byte for byte. Noindex locales stay out, as before. The lastmod, prune and redirect-purge passes, the sitemap gates, `validate_jsonld.py`, the Pages-shadowing alarm and the visual CI tools follow the index into its children.
 - **A language-purity test** (`tests/unit/test_i18n_language_purity.py`): flags locale strings that are in another language. It found 182 values in sv, cs, th, id and uk; all are corrected.
 
 ### Changed

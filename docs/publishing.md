@@ -20,7 +20,7 @@ Third, we update the four slug mapping files to link the localized pages.
 The static site generator compiles these sources into HTML pages, and the postbuild script adds hreflang tags, feeds, sitemaps, and schemas.
 
 - Hreflang alternates: each page links to its siblings in the indexed languages
-- Sitemap files: the tool writes sitemap entries for all rendered pages
+- Sitemap files: the tool writes sitemap entries for all rendered pages; `/sitemap.xml` is an index of one child per indexed language and content type under `/sitemaps/`
 - Feeds: the build creates RSS, Atom, and JSON feeds for each language
 - Schema blocks: we add BlogPosting, TechArticle, and Person schemas
 - Listings: the generator updates the article and project cards
