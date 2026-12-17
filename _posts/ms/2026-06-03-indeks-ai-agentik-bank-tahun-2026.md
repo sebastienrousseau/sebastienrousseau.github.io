@@ -13,7 +13,7 @@ keywords: "AI agentik perbankan 2026, ejen AI bank, tadbir urus AI perkhidmatan 
 
 ## Indeks AI Agentik untuk Bank pada Tahun 2026: Mengukur Autonomi, Tadbir Urus, Kebolehauditan, dan Kesan Perniagaan
 
-AI agentik dalam perbankan kini merupakan masalah kejuruteraan yang disamarkan sebagai masalah AI. Modelnya boleh ditukar ganti; satah kawalan tidak boleh. Cabaran untuk 2026 bukanlah penerimaan gunapakai — Cambridge CCAF sudah meletakkannya pada 52% — tetapi sama ada sistem autonomi yang dijalankan bank anda hari ini boleh lulus pemeriksaan SR 11-7 pada suku tahun hadapan. Kebanyakannya tidak.
+AI agentik dalam perbankan kini merupakan masalah kejuruteraan yang disamarkan sebagai masalah AI. Modelnya boleh ditukar ganti; satah kawalan tidak boleh. Cabaran untuk 2026 bukanlah penerimaan gunapakai, Cambridge CCAF sudah meletakkannya pada 52%, tetapi sama ada sistem autonomi yang dijalankan bank anda hari ini boleh lulus pemeriksaan SR 11-7 pada suku tahun hadapan. Kebanyakannya tidak.
 
 ---
 
@@ -21,7 +21,7 @@ AI agentik dalam perbankan kini merupakan masalah kejuruteraan yang disamarkan s
 >
 > - **Berhenti memanggilnya chatbot.** Unit pengeluaran ialah aliran kerja bersempadan dengan kebenaran panggilan alat yang ketat. Kerja berlaku di dalam aliran kerja, bukan di dalam LLM.
 > - **OSWorld pada 66.3% ialah siling kebolehpercayaan.** Penanda aras Stanford HAI yang paling hampir dengan penggunaan alat perusahaan masih gagal pada satu daripada tiga tugas berstruktur. Itu ialah angka yang mewajarkan penggunaan human-in-the-loop yang agresif; ia tidak mewajarkan pelaksanaan tanpa penyeliaan terhadap apa-apa yang menyentuh wang pelanggan.
-> - **Klasifikasikan mengikut kebenaran, bukan mengikut kecerdasan.** Tangga Autonomi bermula dari Tahap 0 (pengekstrakan klausa ISDA baca-sahaja) hingga Tahap 4 (pembaikan pembayaran berbilang alat dengan titik semak wajib). Tahap 5 — pelaksanaan orkestrasi kendiri tanpa titik semak — tidak sepatutnya wujud dalam perbankan pengeluaran pada tahun 2026.
+> - **Klasifikasikan mengikut kebenaran, bukan mengikut kecerdasan.** Tangga Autonomi bermula dari Tahap 0 (pengekstrakan klausa ISDA baca-sahaja) hingga Tahap 4 (pembaikan pembayaran berbilang alat dengan titik semak wajib). Tahap 5, pelaksanaan orkestrasi kendiri tanpa titik semak, tidak sepatutnya wujud dalam perbankan pengeluaran pada tahun 2026.
 > - **Satah Kawalan Ejen ialah lima komponen kejuruteraan, bukan dokumen dasar.** Akaun perkhidmatan berskop OAuth, penghalaan semantik berketentuan, get Open Policy Agent, pengelogan audit WORM, dan suis mematikan yang telah diuji. Apa sahaja yang hilang ialah satu penemuan.
 > - **SR 11-7 dan PRA SS1/23 sudah pun terpakai.** Fed telah berulang kali menjelaskan bahawa apa-apa sistem membuat keputusan input-ke-output berada dalam skop. Bank yang berhujah bahawa LLM bukan model telah kalah dalam hujah kawal selia sebelum sempat mengemukakannya.
 >
@@ -35,7 +35,7 @@ Dua perkara beralih seiring dengan penerimaan gunapakai.
 
 Pertama, pengawal selia berhenti melayan LLM sebagai sesuatu yang baharu. Rizab Persekutuan telah menjelaskan bahawa [SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Guidance on Model Risk Management") terpakai kepada pembuatan keputusan berasaskan LLM tanpa mengira sama ada LLM tersebut diklasifikasikan secara dalaman sebagai model. [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "Supervisory Statement SS1/23") PRA sememangnya sentiasa cukup luas untuk merangkuminya. Klasifikasi berisiko tinggi Akta AI EU merangkumi kebanyakan penggunaan LLM perkhidmatan kewangan. Tiada lagi hujah "kami tidak pasti sama ada ini dikira".
 
-Kedua, realiti penanda aras menyusul. Indeks AI 2026 Stanford HAI melaporkan OSWorld — penanda aras yang paling hampir dengan penggunaan alat perusahaan sebenar — pada ketepatan 66.3% ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Technical Performance chapter")). Satu daripada tiga tugas berstruktur masih gagal. Angka itu menetapkan siling teknikal terhadap autonomi pada tahun 2026. Cukup tinggi untuk mewajarkan penggunaan Tahap-3 bersempadan di bawah penyeliaan HITL; tidak cukup tinggi untuk mewajarkan pelaksanaan tanpa penyeliaan terhadap mana-mana API yang menyentuh dana pelanggan.
+Kedua, realiti penanda aras menyusul. Indeks AI 2026 Stanford HAI melaporkan OSWorld, penanda aras yang paling hampir dengan penggunaan alat perusahaan sebenar, pada ketepatan 66.3% ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Technical Performance chapter")). Satu daripada tiga tugas berstruktur masih gagal. Angka itu menetapkan siling teknikal terhadap autonomi pada tahun 2026. Cukup tinggi untuk mewajarkan penggunaan Tahap-3 bersempadan di bawah penyeliaan HITL; tidak cukup tinggi untuk mewajarkan pelaksanaan tanpa penyeliaan terhadap mana-mana API yang menyentuh dana pelanggan.
 
 Indeks AI Agentik untuk bank perlu melakukan bagi pembuatan keputusan berasaskan LLM apa yang dilakukan oleh rangka kerja Basel bagi modal: menukar dakwaan "kami mempunyai kawalan" menjadi bukti yang boleh diukur dan diaudit bagi setiap aliran kerja.
 
@@ -64,12 +64,12 @@ Indeks AI Agentik untuk bank perlu melakukan bagi pembuatan keputusan berasaskan
 
 Klasifikasikan ejen berdasarkan apa yang dibenarkan untuk dilakukannya, bukan berdasarkan betapa pintarnya model yang mendasarinya. Kejadian GPT-5 / Claude 4 / Gemini 3 yang sama boleh berada pada setiap peringkat; pembalut itulah yang berbeza.
 
-- **Tahap 0 — Perhati.** Akses baca-sahaja kepada log, surih, atau transaksi. Ejen menampilkan corak atau anomali; tiada penulisan di mana-mana. Contoh: mengesan hanyutan dalam kadar penolakan `pacs.008` mengikut koridor dan memberi amaran kepada pasukan operasi.
-- **Tahap 1 — Perolehan baca-sahaja.** Membaca daripada sistem operasi; memancarkan output berstruktur untuk kegunaan manusia. Contoh: mengekstrak variasi klausa CSA daripada ISDA Master Agreement pihak lawan dan menandakan penyimpangan daripada templat piawai bank. Ejen tidak sekali-kali menulis kembali ke stor kontrak.
-- **Tahap 2 — Draf untuk pemfailan manusia.** Menjana kandungan yang disemak dan diserahkan oleh manusia. Contoh: mendraf Suspicious Activity Report daripada amaran sistem penipuan serta rekod KYC serta surih transaksi; pegawai BSA membaca, menyunting jika perlu, dan memfailkan. Sistem rekod hanya melihat versi yang diluluskan manusia.
-- **Tahap 3 — Pelaksanaan bersempadan.** Memanggil API pengeluaran dengan had keras yang berketentuan dikuatkuasakan oleh pembalut. Contoh: panggilan API pembekuan kad dengan `max-amount-at-risk: 5000 USD` dikuatkuasakan oleh dasar senarai kebenaran; ejen tidak boleh membekukan kad yang terpaut dengan baki melebihi ambang itu tanpa eskalasi Tahap-2. Had itu berada dalam dasar-sebagai-kod, bukan dalam gesaan — gesaan bukan sempadan keselamatan.
-- **Tahap 4 — Orkestrasi berbilang alat dengan titik semak wajib.** Menjalankan urutan merentasi sistem; setiap peralihan keadaan dilog; titik semak memerlukan kelulusan manusia sebelum panggilan alat seterusnya. Contoh: aliran kerja pembaikan pembayaran — ekstrak `pacs.008` yang gagal daripada baris gilir surat-mati → cari benefisiari yang betul melalui SWIFT KYC Registry → jana mesej yang dibetulkan → tulis ke baris gilir keluar → manusia meluluskan penghantaran semula. Jika mana-mana langkah gagal pengesah skema, aliran kerja terhenti dan mencipta kes pengecualian.
-- **Tahap 5 — Orkestrasi kendiri.** Ejen merancang dan melaksana tanpa kelulusan titik semak. **Tiada aliran kerja perbankan pengeluaran yang sepatutnya berada pada Tahap 5 pada tahun 2026.** Ini bukan kenyataan kematangan; ia kenyataan kebolehpercayaan. OSWorld pada 66.3% berkompaun merentasi panggilan API yang berangkai. Tiga panggilan alat pada 66% setiap satu ialah 29% kejayaan hujung-ke-hujung. Lima ialah 13%. Jangan.
+- **Tahap 0: Perhati.** Akses baca-sahaja kepada log, surih, atau transaksi. Ejen menampilkan corak atau anomali; tiada penulisan di mana-mana. Contoh: mengesan hanyutan dalam kadar penolakan `pacs.008` mengikut koridor dan memberi amaran kepada pasukan operasi.
+- **Tahap 1: Perolehan baca-sahaja.** Membaca daripada sistem operasi; memancarkan output berstruktur untuk kegunaan manusia. Contoh: mengekstrak variasi klausa CSA daripada ISDA Master Agreement pihak lawan dan menandakan penyimpangan daripada templat piawai bank. Ejen tidak sekali-kali menulis kembali ke stor kontrak.
+- **Tahap 2: Draf untuk pemfailan manusia.** Menjana kandungan yang disemak dan diserahkan oleh manusia. Contoh: mendraf Suspicious Activity Report daripada amaran sistem penipuan serta rekod KYC serta surih transaksi; pegawai BSA membaca, menyunting jika perlu, dan memfailkan. Sistem rekod hanya melihat versi yang diluluskan manusia.
+- **Tahap 3: Pelaksanaan bersempadan.** Memanggil API pengeluaran dengan had keras yang berketentuan dikuatkuasakan oleh pembalut. Contoh: panggilan API pembekuan kad dengan `max-amount-at-risk: 5000 USD` dikuatkuasakan oleh dasar senarai kebenaran; ejen tidak boleh membekukan kad yang terpaut dengan baki melebihi ambang itu tanpa eskalasi Tahap-2. Had itu berada dalam dasar-sebagai-kod, bukan dalam gesaan: gesaan bukan sempadan keselamatan.
+- **Tahap 4: Orkestrasi berbilang alat dengan titik semak wajib.** Menjalankan urutan merentasi sistem; setiap peralihan keadaan dilog; titik semak memerlukan kelulusan manusia sebelum panggilan alat seterusnya. Contoh: aliran kerja pembaikan pembayaran, ekstrak `pacs.008` yang gagal daripada baris gilir surat-mati → cari benefisiari yang betul melalui SWIFT KYC Registry → jana mesej yang dibetulkan → tulis ke baris gilir keluar → manusia meluluskan penghantaran semula. Jika mana-mana langkah gagal pengesah skema, aliran kerja terhenti dan mencipta kes pengecualian.
+- **Tahap 5: Orkestrasi kendiri.** Ejen merancang dan melaksana tanpa kelulusan titik semak. **Tiada aliran kerja perbankan pengeluaran yang sepatutnya berada pada Tahap 5 pada tahun 2026.** Ini bukan kenyataan kematangan; ia kenyataan kebolehpercayaan. OSWorld pada 66.3% berkompaun merentasi panggilan API yang berangkai. Tiga panggilan alat pada 66% setiap satu ialah 29% kejayaan hujung-ke-hujung. Lima ialah 13%. Jangan.
 
 ## Satah Kawalan Ejen
 
@@ -81,7 +81,7 @@ Setiap ejen dipetakan kepada tepat satu akaun perkhidmatan. Akaun tersebut memeg
 
 ### 2. Pagar Pelindung Berketentuan pada Panggilan Alat
 
-Setiap panggilan alat LLM melalui penghala semantik berketentuan (NeMo Guardrails, LangChain Guardrails, atau setara) **sebelum** panggilan itu mencapai API pengeluaran. Penghala mengklasifikasikan niat terhadap senarai kebenaran terhingga; panggilan di luar senarai ditolak dan dilog. Kemudian pengesah skema JSON menyemak muatan — medan yang diperlukan hadir, jumlah dolar dalam sempadan, kod negara ISO sah, BIC benefisiari berada dalam senarai pihak lawan pra-lulus bank. Pengesah sepatutnya paranoid: `pacs.008` dengan `amount: 0` ialah kegagalan model, bukan transaksi yang sah. Begitu juga wayar ke negara yang penapis sekatan anda belum pra-luluskan untuk segmen pelanggan pengasal.
+Setiap panggilan alat LLM melalui penghala semantik berketentuan (NeMo Guardrails, LangChain Guardrails, atau setara) **sebelum** panggilan itu mencapai API pengeluaran. Penghala mengklasifikasikan niat terhadap senarai kebenaran terhingga; panggilan di luar senarai ditolak dan dilog. Kemudian pengesah skema JSON menyemak muatan: medan yang diperlukan hadir, jumlah dolar dalam sempadan, kod negara ISO sah, BIC benefisiari berada dalam senarai pihak lawan pra-lulus bank. Pengesah sepatutnya paranoid: `pacs.008` dengan `amount: 0` ialah kegagalan model, bukan transaksi yang sah. Begitu juga wayar ke negara yang penapis sekatan anda belum pra-luluskan untuk segmen pelanggan pengasal.
 
 ### 3. Dasar-sebagai-Kod
 
@@ -89,7 +89,7 @@ Open Policy Agent (atau setara) berada antara pengesah dan API. Dasar diberi ver
 
 ### 4. Pengelogan Audit
 
-Storan WORM tidak boleh diubah — S3 Object Lock, kebolehubahan Azure Blob, atau pangkalan data berlejar. Setiap pemanggilan menangkap: cap masa, ID ejen, ID akaun perkhidmatan, cincang gesaan sistem, konteks yang diperoleh, penyedia LLM serta model serta versi, output LLM mentah, panggilan alat yang dihurai, keputusan OPA, respons API, kesan hiliran, dan UID pelulus jika berkenaan. Rekod ditandatangani secara kriptografi pada masa penulisan. Log inilah yang akan diminta oleh pemeriksa SR 11-7 dan SS1/23. Jika anda tidak dapat menghasilkan surih lengkap bagi mana-mana keputusan tertentu, anda tidak mempunyai ejen yang diurus risiko-modelnya.
+Storan WORM tidak boleh diubah: S3 Object Lock, kebolehubahan Azure Blob, atau pangkalan data berlejar. Setiap pemanggilan menangkap: cap masa, ID ejen, ID akaun perkhidmatan, cincang gesaan sistem, konteks yang diperoleh, penyedia LLM serta model serta versi, output LLM mentah, panggilan alat yang dihurai, keputusan OPA, respons API, kesan hiliran, dan UID pelulus jika berkenaan. Rekod ditandatangani secara kriptografi pada masa penulisan. Log inilah yang akan diminta oleh pemeriksa SR 11-7 dan SS1/23. Jika anda tidak dapat menghasilkan surih lengkap bagi mana-mana keputusan tertentu, anda tidak mempunyai ejen yang diurus risiko-modelnya.
 
 ### 5. Suis Mematikan
 
@@ -102,7 +102,7 @@ Bank yang berhujah "LLM bukan model di bawah SR 11-7" telah pun kalah. Rizab Per
 Tiga barisan pertahanan, diterapkan pada ejen:
 
 - **Barisan pertama (pemilik model).** Mendokumenkan tujuan ejen, silsilah data latihan dan penilaian, skema gesaan sistem, senarai kebenaran panggilan alat, keputusan ujian suis mematikan. Memiliki pemantauan hanyutan dalam pengeluaran.
-- **Barisan kedua (pasukan MRM).** Mengesahkan ejen sebelum pengeluaran. Laporan pengesahan meliputi skor penilaian yang dikeluarkan vendor (MMLU, HumanEval, HellaSwag berguna tetapi tidak mencukupi), skor penilaian khusus-bank (set penilaian tertahan anda sendiri yang dibina daripada contoh operasi — inilah kerja yang paling kurang dilaburkan oleh kebanyakan bank), keputusan pasukan-merah suntikan-gesaan, analisis bias dan keadilan apabila aliran kerja mempunyai kesan pelanggan, dan pernyataan risiko-baki yang dikuantitikan.
+- **Barisan kedua (pasukan MRM).** Mengesahkan ejen sebelum pengeluaran. Laporan pengesahan meliputi skor penilaian yang dikeluarkan vendor (MMLU, HumanEval, HellaSwag berguna tetapi tidak mencukupi), skor penilaian khusus-bank (set penilaian tertahan anda sendiri yang dibina daripada contoh operasi: inilah kerja yang paling kurang dilaburkan oleh kebanyakan bank), keputusan pasukan-merah suntikan-gesaan, analisis bias dan keadilan apabila aliran kerja mempunyai kesan pelanggan, dan pernyataan risiko-baki yang dikuantitikan.
 - **Barisan ketiga (audit dalaman).** Menguji get satah-kawalan dan kelengkapan log-audit terhadap sampel keputusan pengeluaran. Kitaran audit 2027 akan kelihatan amat berbeza daripada kitaran 2025; peruntukkan untuknya sekarang.
 
 Pemantauan berterusan lebih penting daripada pengesahan titik-masa. Suit penilaian khusus-bank yang dijalankan semula setiap minggu menangkap regresi kemas kini-model yang tidak akan ditampilkan oleh penanda aras vendor. Kadans pelepasan OpenAI, Anthropic, dan Google lebih pantas daripada kadans pengesahan anda; sama ada jurang itu ditutup oleh anda menjalankan penilaian berterusan, atau ia ditutup oleh penemuan pemeriksa untuk anda.
@@ -113,8 +113,8 @@ Dakwaan produktiviti generik tidak bertahan dalam perbualan dengan CFO. Ukur eje
 
 - **Kos setiap keputusan yang selesai**, termasuk kos pembalikan dan pembaikan bagi keputusan yang gagal. Ejen pendrafan SAR yang memotong masa pegawai-BSA sebanyak 40% tetapi menjana 12% pemfailan positif-palsu telah memusnahkan nilai, bukan menciptanya.
 - **Sentuhan manual yang dielakkan**, dikira secara bersih daripada sentuhan baharu yang dicipta oleh penyeliaan satah-kawalan dan pengendalian pengecualian. Matlamatnya bukan meminimumkan perhatian manusia; ia mengarah semula perhatian itu kepada keputusan yang lebih berpengaruh.
-- **Kadar pembalikan** — peratusan tindakan yang dilaksana ejen yang digulung semula dalam masa 24 jam. Kadar pembalikan melebihi 2% pada aliran kerja Tahap-3 ialah masalah kebolehpercayaan. Melebihi 5% ialah masalah satah-kawalan.
-- **Kelengkapan surih-audit** — peratusan keputusan dengan asal-usul penuh yang boleh dibina semula daripada log WORM. Sepatutnya 100% pada aliran kerja Tahap-3 dan Tahap-4. Apa-apa yang kurang ialah kegagalan dasar yang akan timbul dalam audit.
+- **Kadar pembalikan**: peratusan tindakan yang dilaksana ejen yang digulung semula dalam masa 24 jam. Kadar pembalikan melebihi 2% pada aliran kerja Tahap-3 ialah masalah kebolehpercayaan. Melebihi 5% ialah masalah satah-kawalan.
+- **Kelengkapan surih-audit**: peratusan keputusan dengan asal-usul penuh yang boleh dibina semula daripada log WORM. Sepatutnya 100% pada aliran kerja Tahap-3 dan Tahap-4. Apa-apa yang kurang ialah kegagalan dasar yang akan timbul dalam audit.
 
 Jika sesuatu aliran kerja menjadi lebih pantas tetapi kurang boleh dijelaskan, indeks perlu menghukumnya. Cara paling murah untuk gagal peperiksaan kawal selia ialah mengoptimumkan untuk daya pemprosesan dan kehilangan surih.
 
@@ -130,7 +130,7 @@ Aliran kerja ROI-tertinggi ialah pembaikan pembayaran, pengekstrakan dokumen KYC
 
 ### Bank Serantau
 
-Beli, jangan bina. Pilih vendor yang platform ejennya sudah mempunyai primitif satah-kawalan — pengeskopan OAuth, integrasi OPA, pengelogan audit WORM, suis mematikan yang telah diuji — dan sahkan platform itu terhadap rangka kerja MRM anda. Membina satah kawalan tersendiri ialah pelaburan bertahun-tahun yang tidak membezakan pada skala serantau. Belanjakan kapasiti kejuruteraan pada reka bentuk aliran kerja dan UX pengendali sebaliknya.
+Beli, jangan bina. Pilih vendor yang platform ejennya sudah mempunyai primitif satah-kawalan (pengeskopan OAuth, integrasi OPA, pengelogan audit WORM, suis mematikan yang telah diuji) dan sahkan platform itu terhadap rangka kerja MRM anda. Membina satah kawalan tersendiri ialah pelaburan bertahun-tahun yang tidak membezakan pada skala serantau. Belanjakan kapasiti kejuruteraan pada reka bentuk aliran kerja dan UX pengendali sebaliknya.
 
 ### Fintech, PSP, dan Penyedia Infrastruktur
 
@@ -173,6 +173,6 @@ Empat angka setiap aliran kerja: peringkat autonomi, kelengkapan surih-audit, ka
 - Cambridge Centre for Alternative Finance, (2026). [2026 Global AI in Financial Services Report ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 Global AI in Financial Services Report").
 - Federal Reserve, (2011). [SR 11-7: Guidance on Model Risk Management ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Guidance on Model Risk Management").
 - Prudential Regulation Authority, (2023). [Supervisory Statement SS1/23: Model risk management principles for banks ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23: Model risk management principles for banks").
-- European Commission, (2024). [Regulation (EU) 2024/1689 — AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Regulation (EU) 2024/1689 — the EU AI Act").
-- NVIDIA, (2024). [NeMo Guardrails framework ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails — open-source toolkit for adding programmable guardrails to LLM-based conversational systems").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent — policy-based control for cloud native environments").
+- European Commission, (2024). [Regulation (EU) 2024/1689: AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Regulation (EU) 2024/1689: the EU AI Act").
+- NVIDIA, (2024). [NeMo Guardrails framework ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails: open-source toolkit for adding programmable guardrails to LLM-based conversational systems").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent: policy-based control for cloud native environments").

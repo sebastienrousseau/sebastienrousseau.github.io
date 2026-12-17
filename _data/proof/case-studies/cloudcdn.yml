@@ -1,7 +1,7 @@
 slug: cloudcdn
-title: "CloudCDN — open-source blueprint for the AI-native edge"
+title: "CloudCDN: open-source blueprint for the AI-native edge"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
-banner_alt: "AI-native edge infrastructure — symbolising the zero-trust MCP gateway, atomic Durable Objects rate limiting, and WebAuthn passkey perimeter that CloudCDN ships as a reference implementation"
+banner_alt: "AI-native edge infrastructure: symbolising the zero-trust MCP gateway, atomic Durable Objects rate limiting, and WebAuthn passkey perimeter that CloudCDN ships as a reference implementation"
 category: "Infrastructure"
 category_slug: "infrastructure"
 kicker: "MCP · ZERO-TRUST · DORA"
@@ -22,14 +22,14 @@ outcome_highlights:
 
 pull_quote: >
   "An open-source reference implementation a security team can read, fork,
-  and sign — instead of a marketing PDF. Atomic Durable Objects rate
+  and sign: instead of a marketing PDF. Atomic Durable Objects rate
   limiting, WebAuthn perimeter, SLSA L3 provenance."
 
 problem: >
   As AI agents and MCP tools start calling edge APIs at scale, banks
   need a perimeter that survives autonomous traffic without trading
   away DORA-grade audit evidence. Existing CDNs offer either marketing
-  language or opaque plans — neither produces the reference
+  language or opaque plans: neither produces the reference
   implementation a security team can read, fork, and sign.
 
 what_i_built: >
@@ -45,7 +45,7 @@ rigour:
   - metric: "Supply-chain provenance"
     value: "SLSA Level 3 build provenance + Sigstore signing"
   - metric: "MCP tools shipped"
-    value: "42 tools — every call audit-logged with structured evidence"
+    value: "42 tools: every call audit-logged with structured evidence"
   - metric: "Rate limiting"
     value: "Atomic Durable Objects (no race conditions, no double-counts)"
   - metric: "Authentication"
@@ -54,7 +54,7 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "Featured in the 2026-06-11 article: CloudCDN — An Open-Source Blueprint for the AI-Native Edge"
+  - "Featured in the 2026-06-11 article: CloudCDN, An Open-Source Blueprint for the AI-Native Edge"
   - "Mapped to DORA Article 5, BCBS 239, Basel III operational risk"
 
 standards:

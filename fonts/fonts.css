@@ -1,8 +1,8 @@
-/* SPDX-License-Identifier: OFL-1.1 — Inter, Newsreader, JetBrains Mono.
+/* SPDX-License-Identifier: OFL-1.1: Inter, Newsreader, JetBrains Mono.
  *
  * Self-hosted variable WOFF2 (latin + latin-ext subsets only). CJK / RTL /
  * Indic / Thai / Devanagari locales fall through to their native system
- * fonts — the Latin-only payload keeps the Web font budget at ~285 KB and
+ * fonts: the Latin-only payload keeps the Web font budget at ~285 KB and
  * the rest of the 28-locale matrix renders in OS-native shape.
  *
  * Each family ships a metric-matched fallback @font-face so the swap
@@ -10,7 +10,7 @@
  * #162). size-adjust + ascent-override + descent-override values from
  * the Industrial Empathy / Capsize datasets for Arial (sans/mono base)
  * and Georgia (serif base). After the WOFF2 lands the layout stays
- * dimensionally identical — no reflow, no CLS spike.
+ * dimensionally identical: no reflow, no CLS spike.
  *
  * Loading model: a first view never waits on these files. The stylesheet's
  * type stacks start at the metric-matched fallbacks below; main.js fetches
@@ -48,7 +48,7 @@
                  U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* Metric-matched fallback — Arial as the base, adjusted to Inter's
+/* Metric-matched fallback: Arial as the base, adjusted to Inter's
  * cap-height + x-height so the swap doesn't shift. Values from
  * https://www.industrialempathy.com/perfect-ish-font-fallback/. */
 @font-face {
@@ -86,7 +86,7 @@
                  U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* Metric-matched fallback — Georgia as the serif base. size-adjust
+/* Metric-matched fallback: Georgia as the serif base. size-adjust
  * matches advance width: on the site's 192 Newsreader headings (weights
  * 500 and 600), Georgia at 97.6% and 100.4% sets the same line length,
  * so 99%. At 104% headings ran 4 to 6% wider and some wrapped onto an
@@ -126,7 +126,7 @@
                  U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* Metric-matched fallback — Menlo as the mono base. local() matches a
+/* Metric-matched fallback: Menlo as the mono base. local() matches a
  * face's full or PostScript name: Chrome does not resolve local('Menlo'),
  * which left this face unloaded. */
 @font-face {
@@ -150,7 +150,7 @@
  *
  * unicode-range confines each face to its own block, so these files are
  * fetched ONLY when Tamil/Telugu codepoints appear (i.e. on /ta/ /te/
- * pages) — zero payload for every other locale. Latin within a Tamil
+ * pages): zero payload for every other locale. Latin within a Tamil
  * page still resolves to Inter. Self-hosted → CSP stays `font-src 'self'`.
  */
 @font-face {
@@ -188,9 +188,9 @@ html:lang(te) {
 /* --- Non-Latin scripts without a bundled webfont ---------------------------
  *
  * Tamil and Telugu above ship a subsetted Noto face because no platform can
- * be relied on to have one. The other non-Latin locales the site publishes —
+ * be relied on to have one. The other non-Latin locales the site publishes (
  * Arabic, Hebrew, Devanagari (hi, mr), Bengali, Thai, Greek, Japanese,
- * Korean and both Chinese scripts — deliberately do NOT get a webfont: the
+ * Korean and both Chinese scripts) deliberately do NOT get a webfont: the
  * system faces are excellent, and a CJK subset is megabytes.
  *
  * They were, however, left on the Latin stack, whose first entries (Inter,

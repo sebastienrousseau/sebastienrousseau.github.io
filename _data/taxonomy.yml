@@ -32,16 +32,16 @@
 #   Top 12 canonical tags cover ~80 % of tagged content.
 #
 # Fields:
-#   name         — Display name (capitalised as it appears in body
+#   name: Display name (capitalised as it appears in body
 #                  text and the tag landing h1)
-#   plural       — Plural for headings ("12 articles tagged
+#   plural: Plural for headings ("12 articles tagged
 #                  Stablecoins")
-#   description  — 1–2 line summary that appears on the tag landing
+#   description: 1–2 line summary that appears on the tag landing
 #                  page's deck and feeds out to the per-tag RSS
 #                  channel description
-#   aliases      — Spellings / casings / synonyms collapsed into
+#   aliases: Spellings / casings / synonyms collapsed into
 #                  this canonical at build time
-#   category     — One of { ai | payments | infra | policy |
+#   category: One of { ai | payments | infra | policy |
 #                  open-source | leadership }
 #
 # ----------------------------------------------------------------- #
@@ -52,7 +52,7 @@ ai:
   name: AI
   plural: AI
   description: >
-    Applied AI in financial services — model deployment, governance,
+    Applied AI in financial services: model deployment, governance,
     AI agents, LLM tooling, and the AI infrastructure that runs in
     banking environments.
   aliases:
@@ -69,7 +69,7 @@ agentic-ai:
   plural: Agentic AI
   description: >
     Autonomous AI agents in payments, treasury, and back-office
-    banking — consent, liability, audit trails, and protocol
+    banking: consent, liability, audit trails, and protocol
     interoperability.
   aliases:
     - Agentic AI
@@ -83,7 +83,7 @@ llm:
   name: LLM
   plural: LLMs
   description: >
-    Large language models in financial workflows — fine-tuning, RAG,
+    Large language models in financial workflows: fine-tuning, RAG,
     prompt engineering, on-device LLMs, and inference cost economics.
   aliases:
     - LLM
@@ -96,8 +96,8 @@ generative-ai:
   name: Generative AI
   plural: Generative AI
   description: >
-    Generative models for banking — code, content, search,
-    simulation — and the engineering required to ship them safely.
+    Generative models for banking (code, content, search,
+    simulation) and the engineering required to ship them safely.
   aliases:
     - generative AI
     - generative-ai
@@ -125,7 +125,7 @@ iso-20022:
   name: ISO 20022
   plural: ISO 20022
   description: >
-    Wholesale and retail payments migration to ISO 20022 — pacs.008,
+    Wholesale and retail payments migration to ISO 20022: pacs.008,
     pain.001, camt messaging, CBPR+, and the data-rich rail.
   aliases:
     - ISO 20022
@@ -183,7 +183,7 @@ cbdc:
   name: CBDC
   plural: CBDC
   description: >
-    Wholesale and retail central bank digital currencies — design
+    Wholesale and retail central bank digital currencies: design
     choices, project status, and the policy debate.
   aliases:
     - CBDC
@@ -194,7 +194,7 @@ real-time-payments:
   name: Real-time payments
   plural: Real-time payments
   description: >
-    RTP, FedNow, SEPA Instant, UK Faster Payments — instant rail
+    RTP, FedNow, SEPA Instant, UK Faster Payments: instant rail
     mechanics, liquidity, fraud, and pricing.
   aliases:
     - real-time payments
@@ -222,7 +222,7 @@ open-banking:
   name: Open banking
   plural: Open banking
   description: >
-    PSD2, PSD3, CMA9, FDX — open banking APIs, payment initiation,
+    PSD2, PSD3, CMA9, FDX: open banking APIs, payment initiation,
     and the data-portability fabric.
   aliases:
     - open banking
@@ -235,7 +235,7 @@ rtgs:
   name: RTGS
   plural: RTGS
   description: >
-    Real-time gross settlement systems — RTGS Renewal (UK),
+    Real-time gross settlement systems: RTGS Renewal (UK),
     TARGET2/T2, Fedwire, and the operational windows banks integrate
     against.
   aliases:
@@ -261,7 +261,7 @@ cbpr-plus:
   name: CBPR+
   plural: CBPR+
   description: >
-    Cross-Border Payments and Reporting Plus — the SWIFT ISO 20022
+    Cross-Border Payments and Reporting Plus: the SWIFT ISO 20022
     usage guidelines for correspondent banking.
   aliases:
     - CBPR+
@@ -273,7 +273,7 @@ wholesale-payments:
   name: Wholesale payments
   plural: Wholesale payments
   description: >
-    Interbank, large-value, market infrastructure payments — the
+    Interbank, large-value, market infrastructure payments: the
     wholesale side of banking infrastructure economics.
   aliases:
     - wholesale payments
@@ -285,7 +285,7 @@ pacs-008:
   plural: pacs.008
   description: >
     The customer credit transfer message at the heart of cross-border
-    ISO 20022 — schema, validation, automation, and orchestration.
+    ISO 20022: schema, validation, automation, and orchestration.
   aliases:
     - pacs.008
     - pacs008
@@ -296,7 +296,7 @@ pain-001:
   name: pain.001
   plural: pain.001
   description: >
-    Customer payment initiation message — corporate payment factories,
+    Customer payment initiation message: corporate payment factories,
     validation, and the migration off MT101.
   aliases:
     - pain001
@@ -323,7 +323,7 @@ agentic-payments:
   name: Agentic payments
   plural: Agentic payments
   description: >
-    AI agents initiating payments — consent, liability, fraud
+    AI agents initiating payments: consent, liability, fraud
     controls, audit, and the new payment UX.
   aliases:
     - agentic payments
@@ -345,7 +345,7 @@ multi-rail:
   name: Multi-rail
   plural: Multi-rail
   description: >
-    Routing each payment by cost, finality, and liquidity — the
+    Routing each payment by cost, finality, and liquidity: the
     multi-rail orchestration stack.
   aliases:
     - multi-rail
@@ -358,7 +358,7 @@ payments:
   plural: Payments
   description: >
     Broad coverage of payment systems, rails, and the economics of
-    moving money — sits above the rail-specific canonicals as the
+    moving money: sits above the rail-specific canonicals as the
     catch-all editorial entry point.
   aliases:
     - payments
@@ -369,7 +369,7 @@ treasury:
   name: Treasury
   plural: Treasury
   description: >
-    Corporate and bank treasury operations — liquidity management,
+    Corporate and bank treasury operations: liquidity management,
     cash forecasting, FX hedging, and the operating model that
     sits behind real-time treasury. The agentic, autonomous-treasury
     angle lives under Programmable liquidity.
@@ -433,7 +433,7 @@ blockchain:
   name: Blockchain
   plural: Blockchain
   description: >
-    Distributed ledger technology in financial infrastructure —
+    Distributed ledger technology in financial infrastructure:
     consensus, validators, smart-contract execution, and where the
     primitive shows up in banking.
   aliases:
@@ -449,7 +449,7 @@ ml-kem:
   name: ML-KEM
   plural: ML-KEM
   description: >
-    FIPS 203 — the standardised post-quantum key encapsulation
+    FIPS 203: the standardised post-quantum key encapsulation
     mechanism (formerly CRYSTALS-Kyber).
   aliases:
     - ML-KEM
@@ -463,7 +463,7 @@ ml-dsa:
   name: ML-DSA
   plural: ML-DSA
   description: >
-    FIPS 204 — the standardised post-quantum digital signature
+    FIPS 204: the standardised post-quantum digital signature
     algorithm (formerly CRYSTALS-Dilithium).
   aliases:
     - ML-DSA
@@ -489,7 +489,7 @@ cryptography:
   name: Cryptography
   plural: Cryptography
   description: >
-    Applied cryptography in banking — hashes, signatures, KEMs, key
+    Applied cryptography in banking: hashes, signatures, KEMs, key
     management, and the cryptographic primitives that secure the
     rails.
   aliases:
@@ -513,7 +513,7 @@ hndl:
   name: Harvest now, decrypt later
   plural: Harvest now, decrypt later
   description: >
-    The HNDL threat model — adversaries capturing encrypted traffic
+    The HNDL threat model: adversaries capturing encrypted traffic
     today to decrypt once quantum hardware is available.
   aliases:
     - HNDL
@@ -549,7 +549,7 @@ platform-engineering:
   name: Platform engineering
   plural: Platform engineering
   description: >
-    Internal developer platforms, golden paths, paved roads — how
+    Internal developer platforms, golden paths, paved roads: how
     banking technology orgs ship engineering productivity.
   aliases:
     - platform engineering
@@ -570,7 +570,7 @@ cybersecurity:
   name: Cybersecurity
   plural: Cybersecurity
   description: >
-    Operational security in banking — threats, controls, incident
+    Operational security in banking: threats, controls, incident
     response, and the regulatory expectations around resilience.
   aliases:
     - cybersecurity
@@ -582,7 +582,7 @@ edge-computing:
   name: Edge computing
   plural: Edge computing
   description: >
-    Edge workers, anti-fraud at the edge, CDN-as-platform — the
+    Edge workers, anti-fraud at the edge, CDN-as-platform: the
     role of edge compute in financial workloads.
   aliases:
     - edge computing
@@ -596,7 +596,7 @@ dora:
   name: DORA
   plural: DORA
   description: >
-    Digital Operational Resilience Act — register of information,
+    Digital Operational Resilience Act: register of information,
     ICT third-party risk, threat-led penetration testing, and the
     operational resilience programme banks must run.
   aliases:
@@ -621,8 +621,8 @@ nist:
   name: NIST
   plural: NIST
   description: >
-    NIST standards relevant to banking — FIPS 203/204, AI RMF,
-    SP 800/1800 series — and the supervisory adoption patterns
+    NIST standards relevant to banking (FIPS 203/204, AI RMF,
+    SP 800/1800 series) and the supervisory adoption patterns
     around them.
   aliases:
     - NIST
@@ -649,7 +649,7 @@ open-source:
   name: Open source
   plural: Open source
   description: >
-    Open-source software in regulated banking — supply-chain risk,
+    Open-source software in regulated banking: supply-chain risk,
     attestations, contribution policy, and the OSS projects banks
     rely on.
   aliases:
@@ -662,7 +662,7 @@ rust:
   name: Rust
   plural: Rust
   description: >
-    Rust in banking infrastructure — memory safety, performance,
+    Rust in banking infrastructure: memory safety, performance,
     and the ecosystem of crates relevant to financial workloads.
   aliases:
     - Rust
@@ -673,7 +673,7 @@ mcp:
   name: MCP
   plural: MCP
   description: >
-    Model Context Protocol — how AI clients discover and consume
+    Model Context Protocol: how AI clients discover and consume
     banking content as structured resources.
   aliases:
     - MCP
@@ -684,7 +684,7 @@ static-site-generator:
   name: Static site generator
   plural: Static site generators
   description: >
-    Static-site-generation patterns for editorial publishing —
+    Static-site-generation patterns for editorial publishing:
     performance, security, and the build pipeline.
   aliases:
     - static site generator
@@ -699,7 +699,7 @@ technology-strategy:
   name: Technology strategy
   plural: Technology strategy
   description: >
-    Bank CTO / CIO concerns — make-vs-buy, build-vs-partner,
+    Bank CTO / CIO concerns: make-vs-buy, build-vs-partner,
     organisational design, and the strategic technology agenda.
   aliases:
     - Technology
@@ -711,7 +711,7 @@ innovation:
   name: Innovation
   plural: Innovation
   description: >
-    Editorial coverage of strategic technology shifts in banking —
+    Editorial coverage of strategic technology shifts in banking:
     what's coming, who's shipping it, and what it changes.
   aliases:
     - Innovation
@@ -722,7 +722,7 @@ research:
   name: Research
   plural: Research
   description: >
-    Original analysis, indices, and benchmarks — the data work that
+    Original analysis, indices, and benchmarks: the data work that
     backs the editorial position.
   aliases:
     - Research
@@ -733,7 +733,7 @@ banking:
   name: Banking
   plural: Banking
   description: >
-    The banking industry as the editorial subject — what's
+    The banking industry as the editorial subject: what's
     changing, why, and what it means for technology, payments,
     risk, and the operating model.
   aliases:
@@ -777,14 +777,14 @@ arts-culture:
 # ----------------------------------------------------------------- #
 # End of taxonomy. 54 canonical tags across 7 pillars.              #
 # Long-tail singleton tags from the audit (503 in total at         #
-# 2026-06-13) are NOT included here — they must either be folded   #
+# 2026-06-13) are NOT included here: they must either be folded   #
 # into one of the canonicals above via aliases (preferred) or      #
 # dropped from post frontmatter.                                   #
 #                                                                  #
 # Process for adding a new canonical:                              #
 #   1. Add the entry here with name/plural/description/aliases/    #
 #      category.                                                   #
-#   2. Rebuild — test_taxonomy_parity.py (WS3 commit 10) will      #
+#   2. Rebuild: test_taxonomy_parity.py (WS3 commit 10) will      #
 #      catch any orphan post tags that need an alias.              #
 #   3. Add per-locale slug under _data/i18n/<lang>/slugs.json's   #
 #      `tags.<canonical>` key.                                     #

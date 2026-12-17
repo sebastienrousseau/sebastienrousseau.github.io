@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "도시 스카이라인으로 이어지는 회로 기판 패턴 — 클라우드 네이티브 뱅킹의 시각적 등록부: 은행의 운영 패브릭에 짜여 들어간 플랫폼 엔지니어링 프리미티브."
+banner_alt: "도시 스카이라인으로 이어지는 회로 기판 패턴: 클라우드 네이티브 뱅킹의 시각적 등록부: 은행의 운영 패브릭에 짜여 들어간 플랫폼 엔지니어링 프리미티브."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "2026년 클라우드 네이티브 뱅킹 지수"
 short_name: "sebastienrousseau"
-subtitle: "DORA 클라우드 회복력은 감사 단계에 들어섰습니다. 2026년 감독 사이클이 들여다보는 것은 2024-2025년에 내린 플랫폼 엔지니어링 결정 — Kubernetes 포장도로, Backstage 포털, GitOps, 어드미션 단계의 Open Policy Agent, 엔드투엔드 OpenTelemetry — 가 제8조 등록부 증거를 시험 시점이 아니라 배포 산출물로 생산하는지 여부입니다."
-excerpt: "DORA 감사 단계에 들어선 클라우드 네이티브 뱅킹을 위한 엔지니어링 청사진. 다섯 개의 플랫폼 엔지니어링 프리미티브 — Kubernetes 포장도로, Backstage 포털, ArgoCD GitOps, Open Policy Agent 어드미션, 엔드투엔드 OpenTelemetry — 가 파이프라인 속도로 제8조 등록부 증거를 생산합니다. CTPP 의존 CIF에 대해 BIA 기반 RTO 목표 대비 출구 실행을 매년 시험합니다. 소버린 클라우드 옵션(AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS)은 브랜딩이 아닌 엔지니어링 의사결정으로 다룹니다."
+subtitle: "DORA 클라우드 회복력은 감사 단계에 들어섰습니다. 2026년 감독 사이클이 들여다보는 것은 2024-2025년에 내린 플랫폼 엔지니어링 결정 (Kubernetes 포장도로, Backstage 포털, GitOps, 어드미션 단계의 Open Policy Agent, 엔드투엔드 OpenTelemetry) 가 제8조 등록부 증거를 시험 시점이 아니라 배포 산출물로 생산하는지 여부입니다."
+excerpt: "DORA 감사 단계에 들어선 클라우드 네이티브 뱅킹을 위한 엔지니어링 청사진. 다섯 개의 플랫폼 엔지니어링 프리미티브 (Kubernetes 포장도로, Backstage 포털, ArgoCD GitOps, Open Policy Agent 어드미션, 엔드투엔드 OpenTelemetry) 가 파이프라인 속도로 제8조 등록부 증거를 생산합니다. CTPP 의존 CIF에 대해 BIA 기반 RTO 목표 대비 출구 실행을 매년 시험합니다. 소버린 클라우드 옵션(AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS)은 브랜딩이 아닌 엔지니어링 의사결정으로 다룹니다."
 tags: "클라우드 네이티브 뱅킹, DORA, 플랫폼 엔지니어링, 클라우드 회복력, 소버린 클라우드, 운영 복원력, ISO 20022, 양자내성 암호, AI, open source"
 theme-color: "0, 83, 191"
 title: "2026년 클라우드 네이티브 뱅킹 지수: DORA, 플랫폼 엔지니어링, 소버린 클라우드, 운영 회복력"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
-<p class="post-lead-tldr"><strong>요약.</strong> 2026년 클라우드 네이티브 뱅킹은 준비 단계가 아니라 DORA 감사 단계에 있습니다. 규제는 2025년 1월 17일부터 시행되었고, 제28-44조에 따른 CTPP 지정 체계는 2025-2026년에 걸쳐 열리고 있으며, AWS, Microsoft(Azure), Google(GCP), Salesforce는 모두 지정 경계 안이나 그 인접 구역에 위치합니다. ECB의 [2026-28 감독 우선순위 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28")는 클라우드 중단 대비 및 위협 기반 침투 시험에 관한 명시적 프로그램을 담고 있습니다. 의미 있는 엔지니어링 작업은 Kubernetes 위 포장도로에 Backstage, OPA, OpenTelemetry를 결합한 플랫폼 엔지니어링 프리미티브 — DORA 제8조 등록부 증거를 배포 파이프라인 속도로 생산하는 동시에, 신뢰할 수 있는 대체 가능성과 문서상의 시늉을 가르는 시험된 출구 실행 증거를 만들어 내는 것 — 입니다.</p>
+<p class="post-lead-tldr"><strong>요약.</strong> 2026년 클라우드 네이티브 뱅킹은 준비 단계가 아니라 DORA 감사 단계에 있습니다. 규제는 2025년 1월 17일부터 시행되었고, 제28-44조에 따른 CTPP 지정 체계는 2025-2026년에 걸쳐 열리고 있으며, AWS, Microsoft(Azure), Google(GCP), Salesforce는 모두 지정 경계 안이나 그 인접 구역에 위치합니다. ECB의 [2026-28 감독 우선순위 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28")는 클라우드 중단 대비 및 위협 기반 침투 시험에 관한 명시적 프로그램을 담고 있습니다. 의미 있는 엔지니어링 작업은 Kubernetes 위 포장도로에 Backstage, OPA, OpenTelemetry를 결합한 플랫폼 엔지니어링 프리미티브 (DORA 제8조 등록부 증거를 배포 파이프라인 속도로 생산하는 동시에, 신뢰할 수 있는 대체 가능성과 문서상의 시늉을 가르는 시험된 출구 실행 증거를 만들어 내는 것) 입니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>DORA 클라우드 회복력은 실제 집행 단계에 있습니다.</strong> 제6조(ICT 위험관리 프레임워크), 제8조(정보 등록부 + ITS), 제18조(4시간 사고 보고), 제26조(TIBER-EU 정합 TLPT), 제28-44조(CTPP 체계)가 2025년 1월 17일부터 모두 시행 중입니다. "DORA 대비"라는 프레임은 두 감독 사이클 뒤떨어진 표현입니다.</li>
-  <li><strong>CTPP 지정 체계가 열리고 있습니다.</strong> AWS, Microsoft(Azure), Google(GCP), Salesforce가 지정 경계 안이나 그 인접 구역에 위치합니다. 지정은 유럽 감독당국(ESA)에 직접적 감독 권한 — 정보 요청, 현장 검사, 감독 권고 — 을 부여합니다. 클라우드 사업자 집중도는 이제 규제 대상 감독 지표입니다.</li>
+  <li><strong>CTPP 지정 체계가 열리고 있습니다.</strong> AWS, Microsoft(Azure), Google(GCP), Salesforce가 지정 경계 안이나 그 인접 구역에 위치합니다. 지정은 유럽 감독당국(ESA)에 직접적 감독 권한 (정보 요청, 현장 검사, 감독 권고) 을 부여합니다. 클라우드 사업자 집중도는 이제 규제 대상 감독 지표입니다.</li>
   <li><strong>플랫폼 엔지니어링이 운영 모델의 산출물입니다.</strong> 다섯 가지로 지정된 런타임 프리미티브, 즉 Kubernetes 기반 포장도로, Backstage(또는 동등한) 개발자 포털, ArgoCD 또는 Flux 기반 GitOps, 어드미션 단계의 Open Policy Agent, 엔드투엔드 OpenTelemetry입니다. 파이프라인 속도의 증거가 시험 시점의 문서 패킷보다 우월합니다.</li>
   <li><strong>소버린 클라우드는 브랜딩이 아니라 엔지니어링입니다.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, Google Cloud의 소버린 파트너십(Bleu, Thales / S3NS), Oracle EU Sovereign Cloud, 그리고 Gaia-X 정합 옵션은 각각 Schrems II + DORA 제28조 + EBA/GL/2019/02 위탁 차원의 특정 문제를 다룹니다. 어느 것도 턴키 답안이 아닙니다.</li>
   <li><strong>시험된 출구 증거가 차별 요인입니다.</strong> EBA/GL/2019/02 81항과 113-117항은 출구 계획 PDF가 아니라 대체 가능성 평가와 출구 전략 실행 증거를 요구합니다. 분기별 탁상 훈련은 충분하지 않으며, 감독자는 모든 핵심·중요 기능에 대해 연 1회 이상의 엔드투엔드 출구 실행 시험을 기대합니다.</li>
-  <li><strong>RTO와 RPO 수치는 플랫폼 편의가 아니라 CIF 인벤토리에서 도출됩니다.</strong> 각 핵심·중요 기능(CIF)에는 등급 기반 RTO / RPO 목표 — 일반적으로 Tier 1은 2h / 15min, Tier 2는 4h / 1h, Tier 3은 24h / 4h — 가 부여되며, 이는 기관의 비즈니스 영향 분석에서 도출되는 것이지 플랫폼 팀이 제공할 수 있는 수준에서 도출되는 것이 아닙니다.</li>
+  <li><strong>RTO와 RPO 수치는 플랫폼 편의가 아니라 CIF 인벤토리에서 도출됩니다.</strong> 각 핵심·중요 기능(CIF)에는 등급 기반 RTO / RPO 목표 (일반적으로 Tier 1은 2h / 15min, Tier 2는 4h / 1h, Tier 3은 24h / 4h) 가 부여되며, 이는 기관의 비즈니스 영향 분석에서 도출되는 것이지 플랫폼 팀이 제공할 수 있는 수준에서 도출되는 것이 아닙니다.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-2026년 클라우드 네이티브 뱅킹은 DORA 감사 단계에 있습니다. [규정 (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Digital Operational Resilience Act")는 2025년 1월 17일부터 시행되고 있습니다. 제28-44조에 따른 중요 제3자 제공자(CTPP) 지정 체계는 2025-2026년에 걸쳐 열리고 있으며, AWS, Microsoft(Azure), Google(GCP), Salesforce가 지정 경계 안이나 그 인접 구역에 위치합니다. 유럽 감독당국(EBA, EIOPA, ESMA)은 2024년에 [정보 등록부 ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information")에 관한 최종 RTS와 ITS를 발표했습니다. ECB 은행감독팀은 [2026-28 감독 우선순위 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28")에서 클라우드 중단 대비와 위협 기반 침투 시험에 관한 명시적 프로그램을 두고 있습니다. 기관이 마주한 질문은 클라우드 전략을 DORA에 맞출지 여부 — 이는 이미 결론이 났습니다 — 가 아니라, 기관의 플랫폼 엔지니어링 프리미티브가 시험 일주일 전에 만들어진 PDF가 아니라 배포 파이프라인 속도로 증거를 생산하느냐는 것입니다.
+2026년 클라우드 네이티브 뱅킹은 DORA 감사 단계에 있습니다. [규정 (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Digital Operational Resilience Act")는 2025년 1월 17일부터 시행되고 있습니다. 제28-44조에 따른 중요 제3자 제공자(CTPP) 지정 체계는 2025-2026년에 걸쳐 열리고 있으며, AWS, Microsoft(Azure), Google(GCP), Salesforce가 지정 경계 안이나 그 인접 구역에 위치합니다. 유럽 감독당국(EBA, EIOPA, ESMA)은 2024년에 [정보 등록부 ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information")에 관한 최종 RTS와 ITS를 발표했습니다. ECB 은행감독팀은 [2026-28 감독 우선순위 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28")에서 클라우드 중단 대비와 위협 기반 침투 시험에 관한 명시적 프로그램을 두고 있습니다. 기관이 마주한 질문은 클라우드 전략을 DORA에 맞출지 여부, 이는 이미 결론이 났습니다, 가 아니라, 기관의 플랫폼 엔지니어링 프리미티브가 시험 일주일 전에 만들어진 PDF가 아니라 배포 파이프라인 속도로 증거를 생산하느냐는 것입니다.
 
 ---
 
 > **경영진 요약 / 핵심 시사점**
 >
 > - **DORA 클라우드 회복력은 2025년 1월 17일부터 실제 집행 단계에 있습니다.** 제6, 8, 18, 26조 및 제28-44조 모두 시행 중입니다. 1차 시험 사이클의 감독 지적사항은 2025년 4분기에 도착했습니다. "준비" 프레임은 두 사이클 뒤떨어졌습니다.
-> - **CTPP 지정 체계가 열리고 있습니다.** AWS, Microsoft, Google, Salesforce — 경계 안이나 인접 구역. 지정은 ESA에 정보 요청, 현장 검사, 감독 권고를 포함한 직접 감독권을 부여합니다.
+> - **CTPP 지정 체계가 열리고 있습니다.** AWS, Microsoft, Google, Salesforce: 경계 안이나 인접 구역. 지정은 ESA에 정보 요청, 현장 검사, 감독 권고를 포함한 직접 감독권을 부여합니다.
 > - **플랫폼 엔지니어링이 곧 산출물입니다.** Kubernetes 포장도로(EKS / AKS / GKE / OpenShift), Backstage 스타일 개발자 포털, GitOps(ArgoCD 또는 Flux), 어드미션 단계의 Open Policy Agent, 엔드투엔드 OpenTelemetry. 다섯 가지로 명명된 프리미티브이며, 빠진 것이 있으면 지적사항입니다.
-> - **소버린 클라우드는 브랜딩이 아니라 엔지니어링입니다.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu(Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — 각각 Schrems II + DORA 제28조의 특정 차원을 다룹니다. 어느 것도 턴키 답안이 아닙니다.
+> - **소버린 클라우드는 브랜딩이 아니라 엔지니어링입니다.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu(Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: 각각 Schrems II + DORA 제28조의 특정 차원을 다룹니다. 어느 것도 턴키 답안이 아닙니다.
 > - **시험된 출구 증거가 필수입니다.** EBA/GL/2019/02 81항과 113-117항. 분기별 탁상 훈련은 충분하지 않으며, 감독자는 모든 핵심·중요 기능에 대해 연간 엔드투엔드 출구 실행 시험을 기대합니다.
 > - **RTO / RPO는 CIF 인벤토리에서 나옵니다.** Tier 1: 2h / 15min. Tier 2: 4h / 1h. Tier 3: 24h / 4h. 플랫폼 팀 역량이 아니라 비즈니스 영향 분석에서 도출됩니다.
 >
@@ -133,10 +133,10 @@ site_software: "Static Site Generator, Rust"
 | 지수 계층 | "준비됨"의 모습 | 준비도 지표 | 실패 양상 |
 |---|---|---|---|
 | **플랫폼 성숙도** | 워크로드의 80% 이상이 정책-코드 어드미션, GitOps 배포, 자동화된 DR 시험을 갖춘 포장도로 Kubernetes 플랫폼(EKS / AKS / GKE / OpenShift) 위에서 운영 | 포장도로 플랫폼 위 CIF 비율, 섀도 배포 수, 새 서비스를 플랫폼에 온보딩하기까지 평균 시간 | 통제가 일관되지 않은 섀도 플랫폼, 제8조 등록부 정합화에 보이지 않는 비포장 인프라 위에서 동작하는 CIF |
-| **제8조 등록부 무결성** | 정보 등록부가 플랫폼의 제3자 API 사용량 + 클라우드 부품표(BOM)와 자동으로 정합화되며, 중요도 분류가 기관의 CIF 인벤토리와 일관됨 | 플랫폼 텔레메트리와 정합화된 등록부 항목 비율, 고아 항목 수, CTPP 경계 무결성 점검 결과 | 기관이 제8조에 따라 공시하지 않은 지정 CTPP 의존성을 ESA가 식별 — 개별 지적사항과 CTPP 경계 차원의 후속 결과 |
+| **제8조 등록부 무결성** | 정보 등록부가 플랫폼의 제3자 API 사용량 + 클라우드 부품표(BOM)와 자동으로 정합화되며, 중요도 분류가 기관의 CIF 인벤토리와 일관됨 | 플랫폼 텔레메트리와 정합화된 등록부 항목 비율, 고아 항목 수, CTPP 경계 무결성 점검 결과 | 기관이 제8조에 따라 공시하지 않은 지정 CTPP 의존성을 ESA가 식별: 개별 지적사항과 CTPP 경계 차원의 후속 결과 |
 | **클라우드 집중도** | 핵심 기능이 클라우드 사업자, 하위 리전, 서비스, 대체 가능성 평가에 매핑되고, CIF 간 상관 노출이 정량화됨 | CIF별 집중도 점수, 동일 지정 CTPP 리전을 공유하는 CIF 간 상관 노출 | 단 한 번의 AWS us-east-1 IAM 장애가 기관이 독립적으로 자원화되어 있다고 믿었던 네 개의 CIF를 동시에 다운시킴 |
 | **시험된 출구 역량** | 지정 CTPP에 의존하는 모든 CIF에 대해 연간 엔드투엔드 출구 실행 시험, 문서화된 RTO / RPO가 BIA 기반 목표를 충족, 데이터 이동성 경로 시험 완료 | CIF별 시험 통과율, RTO 목표 대비 평균 출구 실행 시간, 데이터 이동성 경로 지연 | PDF로만 존재하는 출구 계획, 탁상 훈련은 4h RTO라고 말하지만 실제 시험에서는 첫 시도에 48h가 소요 |
-| **관측 가능성 + 사고 보고** | 서비스 전반에 걸친 엔드투엔드 OpenTelemetry 트레이스, 사고 관리 플랫폼에 통합된 자동화된 제18조 4시간 분류 보조 도구 | OTel 트레이스로 커버되는 CIF 트래픽 비율, 사고 탐지에서 제18조 분류 결정까지의 평균 시간 | 중요성 판단에 분류 회의가 필요했다는 이유로 4시간 창 바깥에서 분류된 주요 사고 — 제18조 지적사항 |
+| **관측 가능성 + 사고 보고** | 서비스 전반에 걸친 엔드투엔드 OpenTelemetry 트레이스, 사고 관리 플랫폼에 통합된 자동화된 제18조 4시간 분류 보조 도구 | OTel 트레이스로 커버되는 CIF 트래픽 비율, 사고 탐지에서 제18조 분류 결정까지의 평균 시간 | 중요성 판단에 분류 회의가 필요했다는 이유로 4시간 창 바깥에서 분류된 주요 사고: 제18조 지적사항 |
 | **TLPT 통합** | CIF 인벤토리에서 도출되어 지속적으로 갱신되는 TLPT 범위, 지적사항이 플랫폼 정책-코드로 환류되고, 종결된 지적사항이 감독 대응 가능 증거 패킷을 생산 | TLPT 지적사항 종결률, 지적사항-정책 갱신 사이클 시간 | TLPT가 발견한 취약점을 기관의 플랫폼 엔지니어링 팀이 두 릴리스 사이클 이내에 해결하지 못함 |
 
 ## 추적해야 할 현재 신호
@@ -144,11 +144,11 @@ site_software: "Static Site Generator, Rust"
 | 신호 | 은행에 갖는 의미 | 출처 |
 |---|---|---|
 | **DORA 2025년 1월 17일부터 실제 집행** | 2025년 4분기에 1차 감독 지적사항 도착, 2차 지적사항은 2026년 하반기 예상 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **2025-2026년에 걸친 CTPP 지정 개시** | AWS, Microsoft, Google, Salesforce가 경계 안이나 인접 구역에 위치, 지정은 ESA에 직접 감독권 부여 | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight") |
+| **2025-2026년에 걸친 CTPP 지정 개시** | AWS, Microsoft, Google, Salesforce가 경계 안이나 인접 구역에 위치, 지정은 ESA에 직접 감독권 부여 | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight") |
 | **ECB 2026-28 감독 우선순위가 클라우드 중단을 명시적으로 거명** | 모형화된 감독 시나리오가 지정 CTPP의 장기 장애를 흡수할 능력을 시험 | [ECB Banking Supervision ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") |
 | **TIBER-EU가 DORA 제26조에 정합화** | TLPT 범위가 클라우드 호스팅 서비스를 포함한 핵심·중요 기능을 커버 | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **EBA 위탁 가이드라인(EBA/GL/2019/02)이 DORA 제28조와 맞물림** | 실질적 존재(64항), 대체 가능성 평가(81항), 출구 전략(113-117항) — 감독자가 실제로 시험하는 항목 | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
-| **EU Cloud Services Scheme(EUCS) 초안 진전** | EU 사이버보안법에 따른 향후 소버린 클라우드 인증 체계, ENISA가 초안 공개 | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Cybersecurity Scheme for Cloud Services") |
+| **EBA 위탁 가이드라인(EBA/GL/2019/02)이 DORA 제28조와 맞물림** | 실질적 존재(64항), 대체 가능성 평가(81항), 출구 전략(113-117항): 감독자가 실제로 시험하는 항목 | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
+| **EU Cloud Services Scheme(EUCS) 초안 진전** | EU 사이버보안법에 따른 향후 소버린 클라우드 인증 체계, ENISA가 초안 공개 | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Cybersecurity Scheme for Cloud Services") |
 
 ## 플랫폼 엔지니어링: 다섯 가지로 명명된 프리미티브
 
@@ -156,15 +156,15 @@ site_software: "Static Site Generator, Rust"
 
 ### 1. Kubernetes 기반 포장도로
 
-모든 CIF는 관리형 Kubernetes 플랫폼 — 지정 CTPP 위의 EKS, AKS, GKE, OpenShift, 또는 벤더 관리형 대안 — 에서 동작합니다. 플랫폼 팀은 통제된 편차를 허용하는 단일 골든 클러스터 패턴을 운영합니다. 문서화된 베이스 이미지에서 비롯되는 노드, 팀별 네임스페이스 격리, 파드 보안 표준 제한 프로파일, 네트워크 정책, 서비스 간 인증과 관측성을 위한 서비스 메시 주입(Istio 또는 Linkerd). 새 서비스는 템플릿 기반 온보딩 워크플로를 통해 포장도로에 합류하며, 그 결과 제8조 등록부 항목이 배포 산출물로 생성됩니다.
+모든 CIF는 관리형 Kubernetes 플랫폼 (지정 CTPP 위의 EKS, AKS, GKE, OpenShift, 또는 벤더 관리형 대안) 에서 동작합니다. 플랫폼 팀은 통제된 편차를 허용하는 단일 골든 클러스터 패턴을 운영합니다. 문서화된 베이스 이미지에서 비롯되는 노드, 팀별 네임스페이스 격리, 파드 보안 표준 제한 프로파일, 네트워크 정책, 서비스 간 인증과 관측성을 위한 서비스 메시 주입(Istio 또는 Linkerd). 새 서비스는 템플릿 기반 온보딩 워크플로를 통해 포장도로에 합류하며, 그 결과 제8조 등록부 항목이 배포 산출물로 생성됩니다.
 
 ### 2. Backstage 스타일 개발자 포털
 
-중앙 개발자 포털 — Spotify의 오픈소스 [Backstage ⧉](https://backstage.io/ "Backstage developer portal")가 참조 구현이며 다양한 엔터프라이즈 대안 존재 — 이 무엇이 어디에서 동작하는지에 관한 단일 진실 공급원을 제공합니다. 카탈로그는 모든 서비스, 소유자, 의존성, 중요도 분류, 런북, 온콜 로테이션을 나열합니다. 포털은 제8조 등록부와 맞물려, 모든 카탈로그 항목이 등록부 항목과 매핑되고, 등록부 참조가 없는 항목은 CI 실패를 유발하며, 카탈로그에 존재하지 않는 등록부 항목은 감독자 대응에 앞서 작동하는 경보를 트리거합니다.
+중앙 개발자 포털: Spotify의 오픈소스 [Backstage ⧉](https://backstage.io/ "Backstage developer portal")가 참조 구현이며 다양한 엔터프라이즈 대안 존재: 이 무엇이 어디에서 동작하는지에 관한 단일 진실 공급원을 제공합니다. 카탈로그는 모든 서비스, 소유자, 의존성, 중요도 분류, 런북, 온콜 로테이션을 나열합니다. 포털은 제8조 등록부와 맞물려, 모든 카탈로그 항목이 등록부 항목과 매핑되고, 등록부 참조가 없는 항목은 CI 실패를 유발하며, 카탈로그에 존재하지 않는 등록부 항목은 감독자 대응에 앞서 작동하는 경보를 트리거합니다.
 
 ### 3. ArgoCD 또는 Flux를 통한 GitOps 배포
 
-운영 배포는 GitOps 컨트롤러 — 2026년 운영 표준은 ArgoCD 또는 Flux — 를 통해 진행되며, Git에서 버전 관리되는 선언적 상태를 동작 중인 클러스터와 정합화합니다. 수동 `kubectl apply`는 비활성화되어 있으며, 운영으로 가는 유일한 경로는 머지된 풀 리퀘스트입니다. Git 저장소가 감사 추적이 되며, "Y일 시점 서비스 X의 구성을 보여달라"는 감독자의 요청에는 스크린샷이 아니라 Git 태그로 응답합니다.
+운영 배포는 GitOps 컨트롤러, 2026년 운영 표준은 ArgoCD 또는 Flux, 를 통해 진행되며, Git에서 버전 관리되는 선언적 상태를 동작 중인 클러스터와 정합화합니다. 수동 `kubectl apply`는 비활성화되어 있으며, 운영으로 가는 유일한 경로는 머지된 풀 리퀘스트입니다. Git 저장소가 감사 추적이 되며, "Y일 시점 서비스 X의 구성을 보여달라"는 감독자의 요청에는 스크린샷이 아니라 Git 태그로 응답합니다.
 
 ### 4. 어드미션 단계의 Open Policy Agent
 
@@ -172,7 +172,7 @@ Open Policy Agent(OPA)는 클러스터 어드미션 체인에 위치하여 플�
 
 ### 5. 엔드투엔드 OpenTelemetry
 
-모든 서비스는 OpenTelemetry 트레이스, 메트릭, 로그를 방출합니다. 플랫폼 팀은 중앙화된 관측성 파이프라인 — 일반적으로 트레이스는 Tempo 또는 Jaeger, 메트릭은 Prometheus, 로그는 Loki 또는 OpenSearch — 을 운영하여 엔드투엔드 CIF 상태, 의존성 매핑, 사고 분류 입력값을 드러냅니다. 4시간의 제18조 분류 창은 탐지로 시작되며, OTel 파이프라인은 탐지에서 분류까지의 경로를 분류 회의가 아닌 쿼리 가능한 조회로 단축합니다.
+모든 서비스는 OpenTelemetry 트레이스, 메트릭, 로그를 방출합니다. 플랫폼 팀은 중앙화된 관측성 파이프라인 (일반적으로 트레이스는 Tempo 또는 Jaeger, 메트릭은 Prometheus, 로그는 Loki 또는 OpenSearch) 을 운영하여 엔드투엔드 CIF 상태, 의존성 매핑, 사고 분류 입력값을 드러냅니다. 4시간의 제18조 분류 창은 탐지로 시작되며, OTel 파이프라인은 탐지에서 분류까지의 경로를 분류 회의가 아닌 쿼리 가능한 조회로 단축합니다.
 
 ## 브랜딩이 아니라 엔지니어링으로서의 소버린 클라우드
 
@@ -217,13 +217,13 @@ CIF에 대한 첫 엔드투엔드 출구 시험은 일반적으로 문서화된 
 | **Tier 3 (중요)** | 보고 및 규제 제출, 고객 대면 지식 베이스, 내부 협업 플랫폼 | 24 hours | 4 hours |
 | **Tier 4 (비핵심)** | 내부 HR 시스템, 마케팅 도구, 고객 비대면 보고 | 72 hours | 24 hours |
 
-이 수치는 예시이며, 각 기관의 BIA가 자체 수치를 산출합니다. 플랫폼 엔지니어링 산출물은 BIA 기반 목표를 충족할 수 있는 회귀 시험된 역량 — 서비스별 자동화된 DR 시험으로 입증되고, CTPP 의존 CIF에 대한 연간 출구 실행 시험으로 검증되는 역량 — 입니다.
+이 수치는 예시이며, 각 기관의 BIA가 자체 수치를 산출합니다. 플랫폼 엔지니어링 산출물은 BIA 기반 목표를 충족할 수 있는 회귀 시험된 역량 (서비스별 자동화된 DR 시험으로 입증되고, CTPP 의존 CIF에 대한 연간 출구 실행 시험으로 검증되는 역량) 입니다.
 
 ## 은행 유형별 시사점
 
 ### 글로벌 시스템적 중요 은행
 
-어려운 문제는 사업 라인 전반의 규모입니다. 수천 개의 서비스, 수백 개의 CIF, 제품·관할권·회복력 프로파일에 걸친 다수의 지정 CTPP 노출. 투자는 중앙 플랫폼 엔지니어링 역량 — Kubernetes 포장도로, Backstage 포털, GitOps, OPA, OTel — 이며, 이를 통해 사업 라인별 맞춤 구축 없이 제8조 등록부 정합화, CTPP 집중도 지도, CIF 단위의 출구 실행 역량을 생산합니다.
+어려운 문제는 사업 라인 전반의 규모입니다. 수천 개의 서비스, 수백 개의 CIF, 제품·관할권·회복력 프로파일에 걸친 다수의 지정 CTPP 노출. 투자는 중앙 플랫폼 엔지니어링 역량 (Kubernetes 포장도로, Backstage 포털, GitOps, OPA, OTel) 이며, 이를 통해 사업 라인별 맞춤 구축 없이 제8조 등록부 정합화, CTPP 집중도 지도, CIF 단위의 출구 실행 역량을 생산합니다.
 
 ### 유니버설 및 중견 은행
 
@@ -239,7 +239,7 @@ CIF에 대한 첫 엔드투엔드 출구 시험은 일반적으로 문서화된 
 
 ## 결론
 
-DORA 클라우드 회복력은 감사 단계에 있습니다. 2026년 감독 사이클이 들여다보는 것은 2024-2025년에 내린 플랫폼 엔지니어링 결정입니다. 2026-2028년에 ECB와 EBA에 신뢰감 있게 보이는 기관은 Backstage 스타일 포털과 함께 Kubernetes 포장도로를 운영하고, Open Policy Agent 어드미션 하에 GitOps 배포를 진행하며, 엔드투엔드 OpenTelemetry를 갖춘 기관 — 제8조 등록부 증거를 배포 산출물로, 시험된 출구 실행 증거를 감독 요청 대응이 아니라 연간 사이클로 생산하는 기관 — 입니다.
+DORA 클라우드 회복력은 감사 단계에 있습니다. 2026년 감독 사이클이 들여다보는 것은 2024-2025년에 내린 플랫폼 엔지니어링 결정입니다. 2026-2028년에 ECB와 EBA에 신뢰감 있게 보이는 기관은 Backstage 스타일 포털과 함께 Kubernetes 포장도로를 운영하고, Open Policy Agent 어드미션 하에 GitOps 배포를 진행하며, 엔드투엔드 OpenTelemetry를 갖춘 기관 (제8조 등록부 증거를 배포 산출물로, 시험된 출구 실행 증거를 감독 요청 대응이 아니라 연간 사이클로 생산하는 기관) 입니다.
 
 그러한 투자를 하지 않은 기관은, 2차 감독 지적사항이 도착하기 전에 1차 지적사항을 2선 컴플라이언스 팀이 소화할 수 있는지 확인하게 될 것입니다.
 
@@ -269,9 +269,9 @@ ESA는 지정 결정을 웹사이트에 공표합니다. 2026년 경계 안이�
 
 ## 참고문헌
 
-- European Union, (2022). [Regulation (EU) 2022/2554 — Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
-- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight").
+- European Union, (2022). [Regulation (EU) 2022/2554: Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Banking Authority, (2019). [EBA/GL/2019/02: Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
+- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight").
 - European Supervisory Authorities, (2024). [Final Report on the ITS on the Register of Information under DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Supervisory priorities 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB priorities 2026-28").
 - European Central Bank, (2024). [TIBER-EU framework ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

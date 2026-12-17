@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "Agentic AI-index voor banken 2026"
 short_name: "sebastienrousseau"
 subtitle: "Agentic AI in het bankwezen is een engineeringvraagstuk verkleed als AI-vraagstuk. Het model is uitwisselbaar; de OAuth-gescopete service-accounts, de deterministische semantische router, de Open Policy Agent-poorten, het WORM-auditlog en de geteste noodknop zijn dat niet."
-excerpt: "Een engineering-blauwdruk voor agentic AI bij Tier-1-banken: classificeer op rechten in plaats van intelligentie, behandel elke productie-agent vanaf dag één als een SR 11-7- / SS1/23-model en bouw het vijfdelige control plane — OAuth-gescopete service-accounts, deterministische semantische routing, OPA-policy-poorten, onveranderbare WORM-auditlogs en een geteste noodknop — dat autonome workflows omzet in auditeerbaar bewijs."
+excerpt: "Een engineering-blauwdruk voor agentic AI bij Tier-1-banken: classificeer op rechten in plaats van intelligentie, behandel elke productie-agent vanaf dag één als een SR 11-7- / SS1/23-model en bouw het vijfdelige control plane (OAuth-gescopete service-accounts, deterministische semantische routing, OPA-policy-poorten, onveranderbare WORM-auditlogs en een geteste noodknop) dat autonome workflows omzet in auditeerbaar bewijs."
 tags: "agentic AI, banking AI, AI-governance, autonome workflows, model risk, auditeerbaarheid, ISO 20022, DORA, post-kwantumcryptografie, AI, open source, cloud native banking, platform engineering, soevereine cloud"
 theme-color: "0, 83, 191"
 title: "Agentic AI-index voor banken 2026: autonomie, governance en impact"
@@ -93,14 +93,14 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Stop met de term chatbot.</strong> De productie-eenheid is een afgebakende workflow met strikte rechten op tool-aanroepen. Het werk gebeurt binnen de workflow, niet binnen het LLM.</li>
   <li><strong>OSWorld op 66,3% is het betrouwbaarheidsplafond.</strong> De benchmark van Stanford HAI die het dichtst bij enterprise tool-aanroepen ligt, faalt nog steeds op één op drie gestructureerde taken. Forse uitrol met human-in-the-loop is verdedigbaar; ongesuperviseerde uitvoering tegen API's voor klantgelden is dat niet.</li>
-  <li><strong>De Autonomieladder loopt van Niveau 0 tot Niveau 4.</strong> Niveau 5 — zelfsturing zonder controlepunten — hoort in 2026 niet thuis in productie binnen het bankwezen. De cumulatieve foutkans over gekoppelde tool-aanroepen sluit dit uit.</li>
+  <li><strong>De Autonomieladder loopt van Niveau 0 tot Niveau 4.</strong> Niveau 5, zelfsturing zonder controlepunten, hoort in 2026 niet thuis in productie binnen het bankwezen. De cumulatieve foutkans over gekoppelde tool-aanroepen sluit dit uit.</li>
   <li><strong>Het Agent Control Plane bestaat uit vijf geëngineerde componenten.</strong> OAuth-gescopete service-accounts, deterministische semantische routing (NeMo Guardrails of gelijkwaardig), Open Policy Agent als poort, WORM-auditlogging en een geteste noodknop. Wat ontbreekt, wordt een auditbevinding.</li>
   <li><strong>SR 11-7 en PRA SS1/23 zijn al van toepassing.</strong> Banken die betogen dat een LLM geen model is, hebben de toezichtsdiscussie verloren voordat zij hem begonnen.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Agentic AI in het bankwezen is een engineeringvraagstuk verkleed als AI-vraagstuk. Het model is uitwisselbaar; het control plane niet. De uitdaging voor 2026 is niet adoptie — Cambridge CCAF zet die al op 52% — maar de vraag of de autonome systemen die uw bank vandaag draait volgend kwartaal een SR 11-7-onderzoek doorstaan. De meeste niet.
+Agentic AI in het bankwezen is een engineeringvraagstuk verkleed als AI-vraagstuk. Het model is uitwisselbaar; het control plane niet. De uitdaging voor 2026 is niet adoptie, Cambridge CCAF zet die al op 52%, maar de vraag of de autonome systemen die uw bank vandaag draait volgend kwartaal een SR 11-7-onderzoek doorstaan. De meeste niet.
 
 ---
 
@@ -108,7 +108,7 @@ Agentic AI in het bankwezen is een engineeringvraagstuk verkleed als AI-vraagstu
 >
 > - **Stop met de term chatbot.** De productie-eenheid is een afgebakende workflow met strikte rechten op tool-aanroepen. Het werk gebeurt binnen de workflow, niet binnen het LLM.
 > - **OSWorld op 66,3% is het betrouwbaarheidsplafond.** De benchmark van Stanford HAI die het dichtst bij enterprise tool-aanroepen ligt, faalt nog steeds op één op drie gestructureerde taken. Dat cijfer rechtvaardigt forse uitrol met human-in-the-loop; het rechtvaardigt geen ongesuperviseerde uitvoering op iets dat klantgeld raakt.
-> - **Classificeer op rechten, niet op intelligentie.** De Autonomieladder loopt van Niveau 0 (read-only ISDA-clausule-extractie) tot Niveau 4 (multi-tool payment repair met verplichte controlepunten). Niveau 5 — zelfsturende uitvoering zonder controlepunten — hoort in 2026 niet thuis in productie binnen het bankwezen.
+> - **Classificeer op rechten, niet op intelligentie.** De Autonomieladder loopt van Niveau 0 (read-only ISDA-clausule-extractie) tot Niveau 4 (multi-tool payment repair met verplichte controlepunten). Niveau 5, zelfsturende uitvoering zonder controlepunten, hoort in 2026 niet thuis in productie binnen het bankwezen.
 > - **Het Agent Control Plane bestaat uit vijf geëngineerde componenten, geen beleidsdocument.** OAuth-gescopete service-accounts, deterministische semantische routing, Open Policy Agent als poort, WORM-auditlogging en een geteste noodknop. Wat ontbreekt, wordt een bevinding.
 > - **SR 11-7 en PRA SS1/23 zijn al van toepassing.** De Fed heeft herhaaldelijk verduidelijkt dat elk beslissingssysteem van input naar output binnen het bereik valt. Banken die betogen dat een LLM geen model is, hebben de toezichtsdiscussie verloren voordat zij hem begonnen.
 >
@@ -122,7 +122,7 @@ Twee dingen zijn naast de adoptie verschoven.
 
 Ten eerste behandelen toezichthouders LLM's niet langer als een nieuwigheid. De Federal Reserve heeft verduidelijkt dat [SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Richtlijn voor Model Risk Management") van toepassing is op LLM-gedreven besluitvorming, ongeacht of het LLM intern als model is geclassificeerd. De [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "Toezichtsbrief SS1/23") van de PRA was altijd al ruim genoeg om ze te vatten. De hoog-risicoclassificatie van de EU AI Act dekt het merendeel van het LLM-gebruik in de financiële sector. Het argument "we weten niet zeker of dit eronder valt" bestaat niet meer.
 
-Ten tweede heeft de benchmarkrealiteit zich aangepast. De 2026 AI Index van Stanford HAI noteert OSWorld — de dichtstbijzijnde benchmark voor echt enterprise tool-gebruik — op 66,3% nauwkeurigheid ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Hoofdstuk Technische prestaties")). Eén op drie gestructureerde taken faalt nog steeds. Dat cijfer zet het technische plafond voor autonomie in 2026. Hoog genoeg om afgebakende Niveau-3-uitrol onder HITL-toezicht te rechtvaardigen; niet hoog genoeg voor ongesuperviseerde uitvoering tegen welke API dan ook die klantgeld raakt.
+Ten tweede heeft de benchmarkrealiteit zich aangepast. De 2026 AI Index van Stanford HAI noteert OSWorld, de dichtstbijzijnde benchmark voor echt enterprise tool-gebruik, op 66,3% nauwkeurigheid ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Hoofdstuk Technische prestaties")). Eén op drie gestructureerde taken faalt nog steeds. Dat cijfer zet het technische plafond voor autonomie in 2026. Hoog genoeg om afgebakende Niveau-3-uitrol onder HITL-toezicht te rechtvaardigen; niet hoog genoeg voor ongesuperviseerde uitvoering tegen welke API dan ook die klantgeld raakt.
 
 De Agentic AI-index voor banken moet voor LLM-gedreven besluitvorming doen wat het Basel-raamwerk deed voor kapitaal: de claim "we hebben controls" omzetten in meetbaar, auditeerbaar bewijs per workflow.
 
@@ -151,12 +151,12 @@ De Agentic AI-index voor banken moet voor LLM-gedreven besluitvorming doen wat h
 
 Classificeer agents op wat zij mogen doen, niet op hoe slim het onderliggende model is. Dezelfde GPT-5- / Claude 4- / Gemini 3-instantie kan op elk niveau zitten; de wrapper is wat verschilt.
 
-- **Niveau 0 — Observeren.** Read-only toegang tot logs, traces of transacties. De agent legt patronen of anomalieën bloot; nergens schrijfacties. Voorbeeld: drift in `pacs.008`-afwijzingspercentages per corridor detecteren en het operationsteam alerteren.
-- **Niveau 1 — Read-only retrieval.** Leest uit operationele systemen; produceert gestructureerde output voor menselijke consumptie. Voorbeeld: CSA-clausulevariaties uit het ISDA Master Agreement van een tegenpartij halen en afwijkingen ten opzichte van het standaardtemplate van de bank markeren. De agent schrijft nooit terug naar de contractenstore.
-- **Niveau 2 — Opstellen voor menselijke indiening.** Genereert inhoud die een mens beoordeelt en indient. Voorbeeld: een Suspicious Activity Report opstellen op basis van een fraud-system-alert plus KYC-record plus transactietrace; de BSA-officer leest, bewerkt indien nodig en dient in. Het system of record ziet alleen de door de mens goedgekeurde versie.
-- **Niveau 3 — Afgebakende uitvoering.** Roept een productie-API aan met harde, deterministische limieten die door de wrapper worden afgedwongen. Voorbeeld: card-freeze-API-aanroep met `max-amount-at-risk: 5000 USD` afgedwongen door een allow-list-beleid; de agent kan geen kaart bevriezen die gekoppeld is aan saldi boven die drempel zonder Niveau-2-escalatie. De limiet zit in policy-as-code, niet in de prompt — prompts vormen geen beveiligingsgrens.
-- **Niveau 4 — Multi-tool-orkestratie met verplichte controlepunten.** Doorloopt een reeks over systemen; elke statetransitie wordt gelogd; controlepunten vragen menselijke goedkeuring voor de volgende tool-aanroep. Voorbeeld: payment-repair-workflow — gefaalde `pacs.008` uit de dead-letter queue halen → juiste begunstigde opzoeken via SWIFT KYC Registry → gecorrigeerd bericht genereren → naar de uitgaande queue schrijven → mens keurt het opnieuw versturen goed. Faalt een stap op de schema-validator, dan stopt de workflow en wordt een uitzonderingszaak aangemaakt.
-- **Niveau 5 — Zelfsturing.** De agent plant en voert uit zonder goedkeuring op controlepunten. **Geen enkele productie-bankworkflow hoort in 2026 op Niveau 5 te draaien.** Dit is geen volwassenheidsstelling; het is een betrouwbaarheidsstelling. OSWorld op 66,3% stapelt over gekoppelde API-aanroepen. Drie tool-aanroepen van elk 66% levert 29% end-to-end-succes op. Vijf is 13%. Doen niet.
+- **Niveau 0: Observeren.** Read-only toegang tot logs, traces of transacties. De agent legt patronen of anomalieën bloot; nergens schrijfacties. Voorbeeld: drift in `pacs.008`-afwijzingspercentages per corridor detecteren en het operationsteam alerteren.
+- **Niveau 1: Read-only retrieval.** Leest uit operationele systemen; produceert gestructureerde output voor menselijke consumptie. Voorbeeld: CSA-clausulevariaties uit het ISDA Master Agreement van een tegenpartij halen en afwijkingen ten opzichte van het standaardtemplate van de bank markeren. De agent schrijft nooit terug naar de contractenstore.
+- **Niveau 2: Opstellen voor menselijke indiening.** Genereert inhoud die een mens beoordeelt en indient. Voorbeeld: een Suspicious Activity Report opstellen op basis van een fraud-system-alert plus KYC-record plus transactietrace; de BSA-officer leest, bewerkt indien nodig en dient in. Het system of record ziet alleen de door de mens goedgekeurde versie.
+- **Niveau 3: Afgebakende uitvoering.** Roept een productie-API aan met harde, deterministische limieten die door de wrapper worden afgedwongen. Voorbeeld: card-freeze-API-aanroep met `max-amount-at-risk: 5000 USD` afgedwongen door een allow-list-beleid; de agent kan geen kaart bevriezen die gekoppeld is aan saldi boven die drempel zonder Niveau-2-escalatie. De limiet zit in policy-as-code, niet in de prompt: prompts vormen geen beveiligingsgrens.
+- **Niveau 4: Multi-tool-orkestratie met verplichte controlepunten.** Doorloopt een reeks over systemen; elke statetransitie wordt gelogd; controlepunten vragen menselijke goedkeuring voor de volgende tool-aanroep. Voorbeeld: payment-repair-workflow, gefaalde `pacs.008` uit de dead-letter queue halen → juiste begunstigde opzoeken via SWIFT KYC Registry → gecorrigeerd bericht genereren → naar de uitgaande queue schrijven → mens keurt het opnieuw versturen goed. Faalt een stap op de schema-validator, dan stopt de workflow en wordt een uitzonderingszaak aangemaakt.
+- **Niveau 5: Zelfsturing.** De agent plant en voert uit zonder goedkeuring op controlepunten. **Geen enkele productie-bankworkflow hoort in 2026 op Niveau 5 te draaien.** Dit is geen volwassenheidsstelling; het is een betrouwbaarheidsstelling. OSWorld op 66,3% stapelt over gekoppelde API-aanroepen. Drie tool-aanroepen van elk 66% levert 29% end-to-end-succes op. Vijf is 13%. Doen niet.
 
 ## Het Agent Control Plane
 
@@ -168,7 +168,7 @@ Elke agent koppelt aan precies één service-account. Dat account houdt OAuth-`c
 
 ### 2. Deterministische vangrails op tool-aanroepen
 
-Elke LLM-tool-aanroep gaat door een deterministische semantische router (NeMo Guardrails, LangChain Guardrails of gelijkwaardig) **voordat** de aanroep de productie-API raakt. De router classificeert de intentie tegen een eindige allow-list; aanroepen daarbuiten worden afgewezen en gelogd. Daarna controleert een JSON-schema-validator de payload — verplichte velden aanwezig, bedragen binnen grenzen, ISO-landcodes valide, begunstigde-BIC op de vooraf goedgekeurde tegenpartijlijst van de bank. De validator hoort paranoïde te zijn: een `pacs.008` met `amount: 0` is een modelfout, geen legitieme transactie. Een wire naar een land dat uw sanctiefilter niet vooraf heeft goedgekeurd voor het uitgaande klantsegment evenmin.
+Elke LLM-tool-aanroep gaat door een deterministische semantische router (NeMo Guardrails, LangChain Guardrails of gelijkwaardig) **voordat** de aanroep de productie-API raakt. De router classificeert de intentie tegen een eindige allow-list; aanroepen daarbuiten worden afgewezen en gelogd. Daarna controleert een JSON-schema-validator de payload: verplichte velden aanwezig, bedragen binnen grenzen, ISO-landcodes valide, begunstigde-BIC op de vooraf goedgekeurde tegenpartijlijst van de bank. De validator hoort paranoïde te zijn: een `pacs.008` met `amount: 0` is een modelfout, geen legitieme transactie. Een wire naar een land dat uw sanctiefilter niet vooraf heeft goedgekeurd voor het uitgaande klantsegment evenmin.
 
 ### 3. Policy-as-code
 
@@ -176,7 +176,7 @@ Open Policy Agent (of gelijkwaardig) zit tussen de validator en de API. Policies
 
 ### 4. Auditlogging
 
-Onveranderbare WORM-opslag — S3 Object Lock, Azure Blob immutability of een ledger-database. Elke aanroep legt vast: tijdstempel, agent-ID, service-account-ID, hash van de system prompt, opgehaalde context, LLM-provider plus model plus versie, ruwe LLM-output, geparseerde tool-aanroep, OPA-beslissing, API-respons, downstream-effect en UID van de goedkeurder waar van toepassing. Records worden cryptografisch ondertekend bij wegschrijven. Dit log is wat SR 11-7- en SS1/23-onderzoekers zullen opvragen. Kunt u voor een gegeven beslissing geen volledig spoor leveren, dan beheert u geen model-risk-managed agent.
+Onveranderbare WORM-opslag: S3 Object Lock, Azure Blob immutability of een ledger-database. Elke aanroep legt vast: tijdstempel, agent-ID, service-account-ID, hash van de system prompt, opgehaalde context, LLM-provider plus model plus versie, ruwe LLM-output, geparseerde tool-aanroep, OPA-beslissing, API-respons, downstream-effect en UID van de goedkeurder waar van toepassing. Records worden cryptografisch ondertekend bij wegschrijven. Dit log is wat SR 11-7- en SS1/23-onderzoekers zullen opvragen. Kunt u voor een gegeven beslissing geen volledig spoor leveren, dan beheert u geen model-risk-managed agent.
 
 ### 5. Noodknop
 
@@ -189,7 +189,7 @@ Banken die beweren "een LLM is geen model onder SR 11-7" hebben al verloren. De 
 Drie verdedigingslinies, toegepast op agents:
 
 - **Eerste lijn (modeleigenaar).** Documenteert het beoogde gebruik van de agent, de lineage van trainings- en evaluatiedata, het schema van de system prompt, de allow-list voor tool-aanroepen en de testresultaten van de noodknop. Eigenaar van drift-monitoring in productie.
-- **Tweede lijn (MRM-team).** Valideert de agent voor productie. Het validatierapport dekt vendor-evaluatiescores (MMLU, HumanEval, HellaSwag zijn nuttig maar niet voldoende), bank-specifieke evaluatiescores (uw eigen held-out evaluatieset opgebouwd uit operationele voorbeelden — dit is het werk waar de meeste banken te weinig in investeren), red-team-resultaten op prompt-injection, bias- en fairnessanalyse waar de workflow klantimpact heeft en een gekwantificeerde residual-risk-verklaring.
+- **Tweede lijn (MRM-team).** Valideert de agent voor productie. Het validatierapport dekt vendor-evaluatiescores (MMLU, HumanEval, HellaSwag zijn nuttig maar niet voldoende), bank-specifieke evaluatiescores (uw eigen held-out evaluatieset opgebouwd uit operationele voorbeelden: dit is het werk waar de meeste banken te weinig in investeren), red-team-resultaten op prompt-injection, bias- en fairnessanalyse waar de workflow klantimpact heeft en een gekwantificeerde residual-risk-verklaring.
 - **Derde lijn (internal audit).** Test de control-plane-poorten en de volledigheid van het auditlog tegen een steekproef van productie-beslissingen. De auditcyclus van 2027 zal er heel anders uitzien dan die van 2025; reserveer er nu budget voor.
 
 Continue monitoring telt meer dan punt-in-tijdvalidatie. Wekelijks herdraaiende bank-specifieke evaluatiesuites vangen modelupdate-regressies die vendor-benchmarks niet aan het licht brengen. De releasecadans van OpenAI, Anthropic en Google ligt hoger dan uw validatiecadans; of u sluit het gat door continue evaluaties te draaien, of een onderzoeker sluit het voor u via een bevinding.
@@ -200,8 +200,8 @@ Algemene productiviteitsclaims overleven geen gesprek met de CFO. Meet agents zo
 
 - **Kosten per voltooide beslissing**, inclusief de reversal- en herstelkosten van gefaalde beslissingen. Een SAR-opstellende agent die BSA-officer-tijd met 40% terugbrengt maar 12% fout-positieve filings genereert, heeft waarde vernietigd, niet gecreëerd.
 - **Vermeden handmatige acties**, geteld na aftrek van nieuwe handmatige acties die ontstaan door control-plane-toezicht en exception handling. Het doel is niet menselijke aandacht minimaliseren; het is die aandacht herleiden naar beslissingen met meer hefboom.
-- **Reversal-percentage** — aandeel agent-uitgevoerde acties dat binnen 24 uur wordt teruggedraaid. Een reversal-percentage boven 2% op een Niveau-3-workflow is een betrouwbaarheidsprobleem. Boven 5% is een control-plane-probleem.
-- **Volledigheid van het audit-spoor** — aandeel beslissingen met volledige provenance reconstrueerbaar uit het WORM-log. Hoort 100% te zijn op Niveau-3- en Niveau-4-workflows. Minder is een beleidsfout die in audit naar boven komt.
+- **Reversal-percentage**: aandeel agent-uitgevoerde acties dat binnen 24 uur wordt teruggedraaid. Een reversal-percentage boven 2% op een Niveau-3-workflow is een betrouwbaarheidsprobleem. Boven 5% is een control-plane-probleem.
+- **Volledigheid van het audit-spoor**: aandeel beslissingen met volledige provenance reconstrueerbaar uit het WORM-log. Hoort 100% te zijn op Niveau-3- en Niveau-4-workflows. Minder is een beleidsfout die in audit naar boven komt.
 
 Wordt een workflow sneller maar minder verklaarbaar, dan moet de index hem afstraffen. De goedkoopste manier om een toezichtsonderzoek te falen, is optimaliseren op doorvoer en het spoor verliezen.
 
@@ -217,7 +217,7 @@ De workflows met de hoogste ROI zijn payment repair, KYC-documentextractie, trea
 
 ### Regionale banken
 
-Kopen, niet bouwen. Kies een leverancier wiens agent-platform de control-plane-primitieven al heeft — OAuth-scoping, OPA-integratie, WORM-auditlogging, geteste noodknop — en valideer dat platform tegen uw MRM-raamwerk. Een eigen control plane bouwen is een meerjarige investering die op regionale schaal niet onderscheidt. Besteed de engineeringcapaciteit aan workflowontwerp en operator-UX.
+Kopen, niet bouwen. Kies een leverancier wiens agent-platform de control-plane-primitieven al heeft (OAuth-scoping, OPA-integratie, WORM-auditlogging, geteste noodknop) en valideer dat platform tegen uw MRM-raamwerk. Een eigen control plane bouwen is een meerjarige investering die op regionale schaal niet onderscheidt. Besteed de engineeringcapaciteit aan workflowontwerp en operator-UX.
 
 ### Fintechs, PSP's en infrastructuuraanbieders
 
@@ -260,9 +260,9 @@ Vier cijfers per workflow: autonomieniveau, volledigheid van het audit-spoor, re
 - Cambridge Centre for Alternative Finance, (2026). [Wereldwijd rapport AI in financiële dienstverlening 2026 ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Wereldwijd rapport AI in financiële dienstverlening 2026").
 - Federal Reserve, (2011). [SR 11-7: Richtlijn voor Model Risk Management ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Richtlijn voor Model Risk Management").
 - Prudential Regulation Authority, (2023). [Toezichtsbrief SS1/23: principes voor model risk management bij banken ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23: principes voor model risk management bij banken").
-- Europese Commissie, (2024). [Verordening (EU) 2024/1689 — AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Verordening (EU) 2024/1689 — de EU AI Act").
-- NVIDIA, (2024). [NeMo Guardrails-framework ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails — open-source toolkit om programmeerbare vangrails toe te voegen aan LLM-gebaseerde conversatiesystemen").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent — policy-gestuurde controle voor cloud-native omgevingen").
+- Europese Commissie, (2024). [Verordening (EU) 2024/1689: AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Verordening (EU) 2024/1689: de EU AI Act").
+- NVIDIA, (2024). [NeMo Guardrails-framework ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails: open-source toolkit om programmeerbare vangrails toe te voegen aan LLM-gebaseerde conversatiesystemen").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent: policy-gestuurde controle voor cloud-native omgevingen").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Over de auteur"><img alt="Portret van Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist, schrijft over toegepaste AI, betalingsinfrastructuur, getokeniseerd geld, ISO 20022, post-kwantumbeveiliging, cloud-native financiële dienstverlening en gereguleerde digitale markten.</span><span class="author-credentials">Meer dan 20 jaar bij HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Volledig profiel</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

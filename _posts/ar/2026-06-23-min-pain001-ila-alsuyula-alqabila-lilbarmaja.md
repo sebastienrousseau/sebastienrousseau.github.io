@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "شرايين فولاذية لمركز مقاصة حديث عند الفجر — ترمز إلى ISO 20022 وpain.001 وpacs.008 بوصفها الجهاز العصبي اللاإرادي الذي يحمل السيولة القابلة للبرمجة عبر الخزينة العالمية وقضبان SWIFT MX وCBPR+"
+banner_alt: "شرايين فولاذية لمركز مقاصة حديث عند الفجر: ترمز إلى ISO 20022 وpain.001 وpacs.008 بوصفها الجهاز العصبي اللاإرادي الذي يحمل السيولة القابلة للبرمجة عبر الخزينة العالمية وقضبان SWIFT MX وCBPR+"
 banner_height: "1597"
 banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 23, 2026"
-description: "ISO 20022 وpain.001 وpacs.008 في 2026 — كيف تُعيد واجهات الخزينة الأصلية على MX، والعناوين المُهيكَلة، والسيولة القابلة للبرمجة بناءَ الجهاز العصبي اللاإرادي لخزينة CIB."
+description: "ISO 20022 وpain.001 وpacs.008 في 2026: كيف تُعيد واجهات الخزينة الأصلية على MX، والعناوين المُهيكَلة، والسيولة القابلة للبرمجة بناءَ الجهاز العصبي اللاإرادي لخزينة CIB."
 format-detection: "telephone=no"
 hreflang: "ar"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programma
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "ISO 20022 وpain.001 وpacs.008 في 2026 — كيف تُعيد واجهات الخزينة الأصلية على MX، والعناوين المُهيكَلة، والسيولة القابلة للبرمجة بناءَ الجهاز العصبي اللاإرادي لخزينة CIB."
+item_description: "ISO 20022 وpain.001 وpacs.008 في 2026: كيف تُعيد واجهات الخزينة الأصلية على MX، والعناوين المُهيكَلة، والسيولة القابلة للبرمجة بناءَ الجهاز العصبي اللاإرادي لخزينة CIB."
 item_guid: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_pub_date: "Tue, 23 Jun 2026 07:07:07 +0000"
@@ -80,11 +80,11 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "ISO 20022 وpain.001 وpacs.008 في 2026 — كيف تُعيد واجهات الخزينة الأصلية على MX، والعناوين المُهيكَلة، والسيولة القابلة للبرمجة بناءَ الجهاز العصبي اللاإرادي لخزينة CIB."
+twitter_description: "ISO 20022 وpain.001 وpacs.008 في 2026: كيف تُعيد واجهات الخزينة الأصلية على MX، والعناوين المُهيكَلة، والسيولة القابلة للبرمجة بناءَ الجهاز العصبي اللاإرادي لخزينة CIB."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "شعار Sebastien Rousseau"
 twitter_site: "@wwdseb"
-twitter_title: "pain.001 إلى السيولة القابلة للبرمجة بـ ISO 20022 — 2026"
+twitter_title: "pain.001 إلى السيولة القابلة للبرمجة بـ ISO 20022: 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026"
 
 excerpt: "ISO 20022 في 2026 هو الجهاز العصبي اللاإرادي للخزينة. يحمل pain.001 وpacs.008 بيانات أغنى مما حمله أي رسالة MT يوماً. ما زال نصف البنوك تقريباً متأخراً عن موعد إيقاف SWIFT MT/MX في نوفمبر 2026، وتُصبح العناوين المُهيكَلة إلزامية، ولا يمكن للخزينة الوكيلية أن توجد دون واجهات أصلية على MX. تُحدِّد هذه المقالة الواقع الهندسي، من قواعد التحقق في CBPR+ حتى مقطع pain.001 فعلي بحقول PstlAdr."
@@ -109,7 +109,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>أبرز النقاط</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>الموعد النهائي حقيقي.</strong> تُحيل SWIFT معيار MT للمدفوعات عبر الحدود إلى التقاعد في 22 نوفمبر 2026. ينتهي التعايش. تُصبح العناوين المُهيكَلة إلزامية.</li>
-  <li><strong>MX طبقة بيانات لا تنسيق سلكي.</strong> يحمل pain.001 وpacs.008 بيانات الحوالة والغرض والإبلاغ التنظيمي والأطراف بما لم يستطعه MT103 يوماً — والوكلاء يحتاجون كل حقل.</li>
+  <li><strong>MX طبقة بيانات لا تنسيق سلكي.</strong> يحمل pain.001 وpacs.008 بيانات الحوالة والغرض والإبلاغ التنظيمي والأطراف بما لم يستطعه MT103 يوماً: والوكلاء يحتاجون كل حقل.</li>
   <li><strong>نماذج الرسوم الإضافية ستُؤدِّب المتأخرين.</strong> البنوك المراسلة تُسعِّر اليوم ترجمة MT إلى MX بوصفها ضريبة على المعاملات. وبحلول الربع الرابع من 2026 تتحول إلى عبء هيكلي على الهامش.</li>
   <li><strong>واجهات الخزينة يجب أن تكون ISO-first.</strong> غلِّف pain.001 في JSON إن لزم الأمر، لكن المخطط، والعنوان المُهيكَل، ورمز الغرض تبقى قانونية من طرف إلى طرف.</li>
 </ul>
@@ -117,17 +117,17 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-> **ملخص تنفيذي.** قبل خمسة أشهر من إيقاف SWIFT MT/MX في 22 نوفمبر 2026، توقف ISO 20022 عن كونه مشروع ترحيل وأصبح طبقة بيانات الخزينة في الخدمات المصرفية للشركات والاستثمار. الـ 44% من البنوك التي أفاد استطلاع جاهزية RedCompass Labs بأنها متأخرة ليست متأخرة عن تبديل تنسيق سلكي؛ بل عن التزام يخضع لمساءلة مجلس الإدارة بتسليم رموز غرض مُهيكَلة، وكتل عناوين `<PstlAdr>` مُهيكَلة، وبيانات حوالة متوافقة مع CBPR+ في كل دفعة عبر الحدود تُصدِرها أو تستقبلها. تطرح هذه المقالة pain.001 بوصفه نبض حزمة السيولة القابلة للبرمجة — كيف يبدو مخطط قانوني على نهج ISO-first، ودخول يتحقق عند التحليل، ومستوى تحكم يستهلك pacs.008 مباشرةً في الإنتاج — وما هي العقوبة التنظيمية للبنوك التي تصل في 22 نوفمبر وهي لا تزال تتعامل معه بوصفه مشكلة ترجمة.
+> **ملخص تنفيذي.** قبل خمسة أشهر من إيقاف SWIFT MT/MX في 22 نوفمبر 2026، توقف ISO 20022 عن كونه مشروع ترحيل وأصبح طبقة بيانات الخزينة في الخدمات المصرفية للشركات والاستثمار. الـ 44% من البنوك التي أفاد استطلاع جاهزية RedCompass Labs بأنها متأخرة ليست متأخرة عن تبديل تنسيق سلكي؛ بل عن التزام يخضع لمساءلة مجلس الإدارة بتسليم رموز غرض مُهيكَلة، وكتل عناوين `<PstlAdr>` مُهيكَلة، وبيانات حوالة متوافقة مع CBPR+ في كل دفعة عبر الحدود تُصدِرها أو تستقبلها. تطرح هذه المقالة pain.001 بوصفه نبض حزمة السيولة القابلة للبرمجة: كيف يبدو مخطط قانوني على نهج ISO-first، ودخول يتحقق عند التحليل، ومستوى تحكم يستهلك pacs.008 مباشرةً في الإنتاج: وما هي العقوبة التنظيمية للبنوك التي تصل في 22 نوفمبر وهي لا تزال تتعامل معه بوصفه مشكلة ترجمة.
 
 في يونيو 2026، توقف ISO 20022 عن كونه قصة ترحيل. صار هو الطبقة الأساسية. كل بنك تجاري واستثماري جاد يتعامل اليوم مع `pain.001` و`pacs.008` و`camt.053` بوصفها نموذج البيانات الأساسي للخزينة، لا تنسيقاً سلكياً يُترجَم عند الحافة. ومع ذلك، وقبل خمسة أشهر من [موعد إيقاف SWIFT MT/MX في 22 نوفمبر 2026](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: المواعيد النهائية لـ ISO 20022 في 2026 وما بعدها")، [ما زال نصف بنوك العالم تقريباً متأخراً](https://financialit.net/news/banking/nearly-half-banks-are-behind-iso-20022 "Financial IT: نصف البنوك تقريباً متأخرة عن ISO 20022") عن الوفاء بالتزامات البيانات المُهيكَلة، والعناوين المُهيكَلة، وCBPR+ التي تفرضها الشبكة.
 
-هذا الرقم — 44% بحسب أحدث استطلاع في القطاع — هو الحقيقة الأهم في المدفوعات عبر الحدود هذا العام. ليست قصة تقنية. إنها قصة مساءلة مجلس إدارة. البنوك التي تصل إلى 22 نوفمبر وهي لا تزال تُصدر رسائل MT103 أو pain.001 بكتل عناوين غير مُهيكَلة ستُقطَع عن المراسلين العاملين على MX حصراً، وتُفرَض عليها رسوم إضافية من البقية، ولن تستطيع تغذية أي محرك خزينة وكيلي يعتمد على بيانات الغرض والحوالة والإبلاغ التنظيمي القابلة للقراءة آلياً.
+هذا الرقم، 44% بحسب أحدث استطلاع في القطاع، هو الحقيقة الأهم في المدفوعات عبر الحدود هذا العام. ليست قصة تقنية. إنها قصة مساءلة مجلس إدارة. البنوك التي تصل إلى 22 نوفمبر وهي لا تزال تُصدر رسائل MT103 أو pain.001 بكتل عناوين غير مُهيكَلة ستُقطَع عن المراسلين العاملين على MX حصراً، وتُفرَض عليها رسوم إضافية من البقية، ولن تستطيع تغذية أي محرك خزينة وكيلي يعتمد على بيانات الغرض والحوالة والإبلاغ التنظيمي القابلة للقراءة آلياً.
 
-المقالة المنشورة على هذا الموقع في 2023، [أتمتة إنشاء ملفات المدفوعات المتوافقة مع ISO 20022 باستخدام pain.001](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001)، طرحت pain.001 بوصفه مشكلة توليد. في 2026 الإطار مختلف. صار pain.001 اليوم نبض حزمة السيولة القابلة للبرمجة — ما يصفه [مؤشر الخزينة المستقلة 2026](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026) بالجهاز العصبي اللاإرادي لخزينة CIB. الرسائل هي الإشارة. والمخطط هو الأسلاك.
+المقالة المنشورة على هذا الموقع في 2023، [أتمتة إنشاء ملفات المدفوعات المتوافقة مع ISO 20022 باستخدام pain.001](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001)، طرحت pain.001 بوصفه مشكلة توليد. في 2026 الإطار مختلف. صار pain.001 اليوم نبض حزمة السيولة القابلة للبرمجة: ما يصفه [مؤشر الخزينة المستقلة 2026](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026) بالجهاز العصبي اللاإرادي لخزينة CIB. الرسائل هي الإشارة. والمخطط هو الأسلاك.
 
 ## 01. نهاية التعايش
 
-تنتهي فترة تعايش MT/MX في SWIFT في 22 نوفمبر 2026. بعد ذلك التاريخ، تُحال فئات FIN MT للمدفوعات عبر الحدود — MT103 وMT202 وMT202COV ورسائل الإبلاغ المرتبطة من فئة MT9xx — إلى التقاعد من الاستخدام عبر الحدود. يصف [موجز "الفصل الأخير" من Banking Vision](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022 — يبدأ الفصل الأخير") الأمر بدقة: ليست تمديداً آخر. ستبقى بوابة الترجمة في الشبكة عاملةً، لكن كل بنك يُرسل أو يستقبل رسالة مترجمة يدفع ثمن الامتياز مرتين — مرة في الرسوم، ومرة في فقدان أمانة البيانات.
+تنتهي فترة تعايش MT/MX في SWIFT في 22 نوفمبر 2026. بعد ذلك التاريخ، تُحال فئات FIN MT للمدفوعات عبر الحدود، MT103 وMT202 وMT202COV ورسائل الإبلاغ المرتبطة من فئة MT9xx، إلى التقاعد من الاستخدام عبر الحدود. يصف [موجز "الفصل الأخير" من Banking Vision](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022، يبدأ الفصل الأخير") الأمر بدقة: ليست تمديداً آخر. ستبقى بوابة الترجمة في الشبكة عاملةً، لكن كل بنك يُرسل أو يستقبل رسالة مترجمة يدفع ثمن الامتياز مرتين: مرة في الرسوم، ومرة في فقدان أمانة البيانات.
 
 المشكلة الهيكلية هي البيانات. يحمل MT103 خمسة وثلاثين حرفاً من الحوالة غير المُهيكَلة في الحقل 70 وعنواناً نصياً حراً في الحقل 50K. أما pacs.008 فيحمل `<RmtInf>` بمرجع دائن مُهيكَل، و`<PstlAdr>` بالشارع والرمز البريدي والمدينة ورمز الدولة عناصر منفصلة، و`<RgltryRptg>` للالتزامات الخاصة بكل ولاية قضائية. حوَّلت ترقية CBPR+ لعام 2024 ما كان حقولاً "يجوز" إلى حقول "يجب". البنوك التي تُترجِم نزولاً إلى MT103 تفقد البيانات التي تحتاجها لاستيفاء [التوصية 16 لمجموعة العمل المالي FATF](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "توصيات FATF") بشأن معلومات المُرسِل والمستفيد.
 
@@ -135,7 +135,7 @@ site_software: "Static Site Generator, Rust"
 
 ## 02. ISO بوصفه طبقة بيانات للوكلاء
 
-العمل المثير في خزينة 2026 يقع فوق المخطط. محركات السيولة القابلة للبرمجة، ومُحسِّنات الائتمان خلال اليوم، وتدفقات عمل الخزينة الوكيلية، كلها تعتمد على بيانات مدفوعات قابلة للقراءة آلياً ومُتحقَّق منها وفق المخطط. عملياً، تُحسِّن الخزينة الوكيلية تموضع السيولة خلال اليوم تلقائياً بمطابقة رموز `<Purp>` المُهيكَلة وبيانات الحوالة مع احتياجات التمويل اللحظية — تُحرِّك النقد، وتسحب من خطوط الائتمان، أو تُمسك عن التنفيذ، دون تدخل بشري في الحلقة. لا يستطيع MT103 توفيرها. وpacs.008 يستطيع.
+العمل المثير في خزينة 2026 يقع فوق المخطط. محركات السيولة القابلة للبرمجة، ومُحسِّنات الائتمان خلال اليوم، وتدفقات عمل الخزينة الوكيلية، كلها تعتمد على بيانات مدفوعات قابلة للقراءة آلياً ومُتحقَّق منها وفق المخطط. عملياً، تُحسِّن الخزينة الوكيلية تموضع السيولة خلال اليوم تلقائياً بمطابقة رموز `<Purp>` المُهيكَلة وبيانات الحوالة مع احتياجات التمويل اللحظية: تُحرِّك النقد، وتسحب من خطوط الائتمان، أو تُمسك عن التنفيذ، دون تدخل بشري في الحلقة. لا يستطيع MT103 توفيرها. وpacs.008 يستطيع.
 
 نشر [تقرير BIS CPMI بشأن مواءمة ISO 20022 للمدفوعات عبر الحدود](https://www.bis.org/cpmi/publ/d230.pdf "BIS CPMI: متطلبات بيانات ISO 20022 المُواءَمة") المجموعة القانونية لمتطلبات الرسائل والبيانات في 2023. وملحق 2026 يعيد طرح الفكرة ذاتها بأسنان أحدّ: المواءمة لم تعد توصية، بل شرطاً مسبقاً لتحقيق أهداف [خارطة طريق G20 للمدفوعات عبر الحدود](https://www.bis.org/cpmi/publ/d193.htm "BIS CPMI: خارطة طريق G20 للمدفوعات عبر الحدود") في الكلفة والسرعة والشفافية والوصول. دون رموز `<Purp>` مُهيكَلة، وعناوين مُهيكَلة، وحوالة مُهيكَلة، لا يجد الوكيل شيئاً يستدل عليه. لديه نثر فقط.
 
@@ -145,11 +145,11 @@ site_software: "Static Site Generator, Rust"
 
 ## 03. أصلي على MX أو مواطن من الدرجة الثانية
 
-واقعتان تشغيليتان تُعيدان رسم الاقتصاديات هذا الربع. أولاً، نشرت كبرى البنوك المراسلة جداول رسوم إضافية على نظراء MT-only تسري في الربع الرابع من 2026 — عادةً زيادة لكل رسالة على حركة المرور المترجمة، إضافةً إلى رسوم رفض على الرسائل التي تفشل في اجتياز التحقق من العنوان المُهيكَل وفق CBPR+. ثانياً، ترفض قناة SWIFT FINplus رسائل pacs.008 المُشوَّهة مباشرةً، دون احتياط MT للتدفقات الجديدة عبر الحدود.
+واقعتان تشغيليتان تُعيدان رسم الاقتصاديات هذا الربع. أولاً، نشرت كبرى البنوك المراسلة جداول رسوم إضافية على نظراء MT-only تسري في الربع الرابع من 2026: عادةً زيادة لكل رسالة على حركة المرور المترجمة، إضافةً إلى رسوم رفض على الرسائل التي تفشل في اجتياز التحقق من العنوان المُهيكَل وفق CBPR+. ثانياً، ترفض قناة SWIFT FINplus رسائل pacs.008 المُشوَّهة مباشرةً، دون احتياط MT للتدفقات الجديدة عبر الحدود.
 
 هذا يُحوِّل كلفة سلوك المتأخر من تجاوز مشروع إلى عبء متكرر على الهامش. بنك معاملات متوسط يُعالج مليوني دفعة عبر الحدود شهرياً بزيادة قدرها بضعة سنتات لكل رسالة يُواجه كلفة سنوية إضافية بسبعة أرقام، قبل احتساب كلفة تجربة العميل من المدفوعات الفاشلة والكلفة السمعية لكونه دافع ضريبة الترجمة.
 
-قواعد التحقق في CBPR+ نفسها غير قابلة للتفاوض. `<PstlAdr>` مُهيكَل مع `<Ctry>` وواحد على الأقل من `<StrtNm>`/`<TwnNm>`/`<PstCd>` مُعبَّأ. LEI في `<OrgId>/<LEI>` حيث يكون المُرسِل أو المستفيد النهائي كياناً قانونياً. رموز عملات ISO 4217. تواريخ ISO 8601 مع المنطقة الزمنية. أي شيء غير ذلك يفشل عند بوابة الشبكة لا عند البنك الوجهة — مما يعني أن البنك المُرسِل يدفع كلفة الرفض ويرى العميل المدفوعة الفاشلة أولاً.
+قواعد التحقق في CBPR+ نفسها غير قابلة للتفاوض. `<PstlAdr>` مُهيكَل مع `<Ctry>` وواحد على الأقل من `<StrtNm>`/`<TwnNm>`/`<PstCd>` مُعبَّأ. LEI في `<OrgId>/<LEI>` حيث يكون المُرسِل أو المستفيد النهائي كياناً قانونياً. رموز عملات ISO 4217. تواريخ ISO 8601 مع المنطقة الزمنية. أي شيء غير ذلك يفشل عند بوابة الشبكة لا عند البنك الوجهة: مما يعني أن البنك المُرسِل يدفع كلفة الرفض ويرى العميل المدفوعة الفاشلة أولاً.
 
 لا هبوط ناعم هنا.
 
@@ -211,7 +211,7 @@ site_software: "Static Site Generator, Rust"
 نوفمبر 2025 كان بداية تقليص تعايش FIN MT/MX لفئات المدفوعات عبر الحدود. نوفمبر 2026 هو النهاية. بعد ذلك التاريخ، تُحال FIN MT103 وMT202 وMT202COV وسلسلة الإبلاغ MT9xx إلى التقاعد من الاستخدام عبر الحدود. ستبقى بوابة الترجمة في الشبكة عاملةً، لكن كل رسالة مترجمة تدفع ثمناً في الرسوم وفي فقدان أمانة البيانات. حقول العنوان المُهيكَل والحوالة المُهيكَلة في CBPR+ تتوقف عن كونها اختيارية.
 
 **هل pain.001 هو نفسه pacs.008؟**
-لا. pain.001 هو رسالة بدء التحويل الدائن للعميل — من ERP الشركة إلى البنك. pacs.008 هو التحويل الدائن بين البنوك — من بنك إلى بنك، عبر SWIFT أو سكة معادلة. الاثنان يتشاركان قواعد ISO 20022 ومعظم العناصر الهيكلية (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`)، لكنهما رسالتان مختلفتان على ساقين مختلفتين. منصة خزينة 2026 تتحقق من pain.001 للشركة عند الدخول وتُصدر pacs.008 على الساق بين البنوك دون إعادة تخطيط.
+لا. pain.001 هو رسالة بدء التحويل الدائن للعميل: من ERP الشركة إلى البنك. pacs.008 هو التحويل الدائن بين البنوك: من بنك إلى بنك، عبر SWIFT أو سكة معادلة. الاثنان يتشاركان قواعد ISO 20022 ومعظم العناصر الهيكلية (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`)، لكنهما رسالتان مختلفتان على ساقين مختلفتين. منصة خزينة 2026 تتحقق من pain.001 للشركة عند الدخول وتُصدر pacs.008 على الساق بين البنوك دون إعادة تخطيط.
 
 **لماذا كتلة `<PstlAdr>` المُهيكَلة مهمة إلى هذا الحد؟**
 لأن توصية FATF رقم 16 والمرحلة الثالثة من CBPR+ كلتيهما تتطلبان بيانات عنوان مُهيكَلة في حقول المُنشئ والمستفيد عبر الحدود. لا يمكن التحقق من سطر عنوان نصي حر، أو فحصه، أو مطابقته على نطاق واسع. عناصر `StrtNm` / `PstCd` / `TwnNm` / `Ctry` المُهيكَلة يمكن ذلك. اعتباراً من نوفمبر 2026، البنوك التي تُصدِر عناوين غير مُهيكَلة تُرفَض عند التحليل من قِبل المراسلين العاملين على MX حصراً، وتُفرَض عليها رسوم إضافية من المتسامحين مع الترجمة.
@@ -226,25 +226,25 @@ site_software: "Static Site Generator, Rust"
 
 موعد نوفمبر 2026 النهائي هو الجزء السهل. الجزء الصعب هو ما يفرضه الموعد. البنوك التي تصل في الوقت وهي لا تزال تتعامل مع pain.001 بوصفه مشكلة ترجمة ستقضي العقد التالي في إعادة بناء نموذج بيانات الخزينة من السلك إلى الداخل. البنوك التي تصل بمخطط قانوني على نهج ISO-first، وعناوين مُهيكَلة افتراضياً، ومستوى تحكم في السيولة القابلة للبرمجة يستهلك pacs.008 مباشرةً، ستُشغِّل خزينة وكيلية تحت مساءلة مجلس الإدارة وفق المادة 5 من DORA، وانضباط المخاطر التشغيلية وفق [Basel III](https://www.bis.org/bcbs/publ/d424.htm "Basel III: استكمال إصلاحات ما بعد الأزمة")، وحوكمة النماذج وفق [SR 11-7](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "إرشاد SR 11-7 لإدارة مخاطر النماذج").
 
-استعارة الجهاز العصبي اللاإرادي ليست زخرفاً. لا يمكن للخزينة أن تستدل على سيولة لا تراها. ولا يمكن للوكلاء أن يعملوا على بيانات لا يستطيعون تحليلها. ISO 20022 هو أسلاك خزينة CIB في 2026 — الرسالة المُهيكَلة هي جهد الفعل، والمخطط هو سجل التدقيق الذي ستطلبه الجهة التنظيمية صباح اليوم التالي للحادثة المقبلة.
+استعارة الجهاز العصبي اللاإرادي ليست زخرفاً. لا يمكن للخزينة أن تستدل على سيولة لا تراها. ولا يمكن للوكلاء أن يعملوا على بيانات لا يستطيعون تحليلها. ISO 20022 هو أسلاك خزينة CIB في 2026: الرسالة المُهيكَلة هي جهد الفعل، والمخطط هو سجل التدقيق الذي ستطلبه الجهة التنظيمية صباح اليوم التالي للحادثة المقبلة.
 
 خمسة أشهر. ابنِ المخطط، لا الحل الالتفافي.
 
 ## المراجع
 
-Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). متاح على: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230 — Harmonised ISO 20022 data requirements")
+Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). متاح على: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230: Harmonised ISO 20022 data requirements")
 
 Basel Committee on Banking Supervision (2017). *Basel III: Finalising post-crisis reforms*. Bank for International Settlements. متاح على: [https://www.bis.org/bcbs/publ/d424.htm](https://www.bis.org/bcbs/publ/d424.htm "Basel III: Finalising post-crisis reforms")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. متاح على: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. متاح على: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
-Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism — Recommendation 16 on wire transfers*. متاح على: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")
+Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism: Recommendation 16 on wire transfers*. متاح على: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")
 
 Federal Reserve (2011). *SR 11-7 Guidance on Model Risk Management*. متاح على: [https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Guidance on Model Risk Management")
 
-International Organization for Standardization (2022). *ISO 20022 Financial services — Universal financial industry message scheme*. متاح على: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022 — Universal financial industry message scheme")
+International Organization for Standardization (2022). *ISO 20022 Financial services: Universal financial industry message scheme*. متاح على: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022: Universal financial industry message scheme")
 
-RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. متاح على: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs — ISO 20022 deadlines in 2026 onwards")
+RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. متاح على: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: ISO 20022 deadlines in 2026 onwards")
 
 SWIFT (2024). *Cross-Border Payments and Reporting Plus (CBPR+) usage guidelines*. متاح على: [https://www.swift.com/standards/iso-20022/iso-20022-programme](https://www.swift.com/standards/iso-20022/iso-20022-programme "SWIFT CBPR+ usage guidelines")
 

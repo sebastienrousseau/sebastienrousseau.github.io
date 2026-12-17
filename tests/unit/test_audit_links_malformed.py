@@ -5,8 +5,8 @@
 
 http.client.InvalidURL derives from HTTPException, not from OSError or
 ValueError, so it escaped check_external's handler. The external audit died
-on the first malformed URL it met — a CDN path built from a front-matter
-field containing a space — and every link after it went unchecked.
+on the first malformed URL it met: a CDN path built from a front-matter
+field containing a space, and every link after it went unchecked.
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ def test_invalid_url_is_reported_not_raised():
 
 
 def test_invalid_url_is_not_an_oserror_or_valueerror():
-    """The reason the old handler missed it — guard the assumption."""
+    """The reason the old handler missed it: guard the assumption."""
     assert not issubclass(http.client.InvalidURL, OSError)
     assert not issubclass(http.client.InvalidURL, ValueError)
     assert issubclass(http.client.InvalidURL, http.client.HTTPException)

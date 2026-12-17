@@ -3,7 +3,7 @@ title: "Plățile cu ridicata la nivel mondial în 2026: ISO 20022, reînnoirea 
 subtitle: "Plățile cu ridicata au devenit o pârghie de politică economică: ISO 20022, orarul de funcționare al RTGS, accesul entităților nebancare, interconectarea, piloții de decontare DLT și foaia de parcurs a G20 converg în jurul costului circulației mondiale a lichidității."
 description: "Plățile cu ridicata la nivel mondial în 2026 sunt remodelate de armonizarea ISO 20022, reînnoirea RTGS, extinderea ferestrelor de decontare, accesul entităților nebancare, guvernanța API, piloții DLT și fragmentarea plăților transfrontaliere. Miza economică este interoperabilitatea, nu doar mesageria."
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hartă de arhitectură a plăților cu ridicata la nivel mondial pentru 2026 — ISO 20022, reînnoirea RTGS, coridoare transfrontaliere, ferestre de lichiditate și piloți de decontare DLT"
+banner_alt: "Hartă de arhitectură a plăților cu ridicata la nivel mondial pentru 2026: ISO 20022, reînnoirea RTGS, coridoare transfrontaliere, ferestre de lichiditate și piloți de decontare DLT"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/ro/2026-05-19-global-wholesale-payment
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Povestea plăților cu ridicata în 2026 — armonizarea ISO 20022, reînnoirea RTGS, extinderea orarului de funcționare, interconectarea și economia lichidității transfrontaliere."
+item_description: "Povestea plăților cu ridicata în 2026: armonizarea ISO 20022, reînnoirea RTGS, extinderea orarului de funcționare, interconectarea și economia lichidității transfrontaliere."
 item_guid: "https://sebastienrousseau.com/ro/2026-05-19-global-wholesale-payments-economics-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/ro/2026-05-19-global-wholesale-payments-economics-2026/rss.xml"
 item_pub_date: "Tue, 19 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Povestea plăților cu ridicata în 2026 — armonizarea ISO 20022, reînnoirea RTGS, extinderea orarului de funcționare, interconectarea și economia lichidității transfrontaliere."
+twitter_description: "Povestea plăților cu ridicata în 2026: armonizarea ISO 20022, reînnoirea RTGS, extinderea orarului de funcționare, interconectarea și economia lichidității transfrontaliere."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -95,7 +95,7 @@ Plățile cu ridicata în 2026 nu mai sunt o simplă instalație bancară. Ele f
 > - **ISO 20022 este de acum limbajul comun al modernizării plăților cu ridicata.** BIS CPMI arată că standardul abordează mesageria fragmentată, trunchierea datelor, slăbiciunea procesării directe și frecările de conformitate ([BIS CPMI](https://www.bis.org/cpmi/publ/brief11.htm "Viitorul mesageriei financiare: navigarea migrării ISO 20022")).
 > - **Foaia de parcurs a G20 rămâne în urmă față de obiective.** Actualizarea FSB (Consiliul de Stabilitate Financiară) din martie 2026 indică faptul că progresele sunt reale, dar țintele pentru 2027 nu sunt încă pe drumul cel bun ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "Reforma plăților transfrontaliere")).
 > - **Orarul de funcționare și accesul la RTGS sunt pârghii economice.** FSB notează că mai mult de jumătate dintre jurisdicții și-au extins orarul RTGS sau planifică extinderi, în timp ce accesul direct al furnizorilor nebancari progresează în sistemele de plăți ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "Reforma plăților transfrontaliere")).
-> - **Serviciul RTGS reînnoit al Băncii Angliei face explicite reziliența și interoperabilitatea.** Serviciul reînnoit este conceput pentru a susține stabilitatea monetară și financiară prin reziliență, acces, interoperabilitate și funcționalitate ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Serviciul RTGS reînnoit — beneficii cheie")).
+> - **Serviciul RTGS reînnoit al Băncii Angliei face explicite reziliența și interoperabilitatea.** Serviciul reînnoit este conceput pentru a susține stabilitatea monetară și financiară prin reziliență, acces, interoperabilitate și funcționalitate ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Serviciul RTGS reînnoit: beneficii cheie")).
 > - **Fragmentarea este riscul macro.** Atlantic Council avertizează că fragmentarea sistemelor de plăți poate crește costurile, încetini decontarea, reduce transparența și slăbi integrarea financiară mondială ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Sistemele de plăți mondiale se fragmentează")).
 > - **Piloții DLT sunt de acum experimente de infrastructură, nu teatru cripto.** Lucrările legate de BIS, precum Project Agorá și piloții europeni de decontare cu ridicata, testează dacă moneda de bancă comercială tokenizată și moneda de bancă centrală pot îmbunătăți decontarea transfrontalieră de valori mari ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Sistemele de plăți mondiale se fragmentează")).
 > - **Economia este operațională.** O plată transfrontalieră eșuează economic atunci când datele bogate sunt pierdute, controalele de conformitate devin manuale, lichiditatea este blocată de fusurile orare, iar investigațiile necesită reparație umană.
@@ -120,7 +120,7 @@ Dificultatea constă în faptul că ISO 20022 se poate fragmenta totuși dacă j
 
 Fereastra de decontare contează deoarece plățile cu ridicata mondiale traversează fusurile orare. Discursul lui Fabio Panetta la BIS din mai 2026 prezintă infrastructura națională de plăți ca o coordonată a reformei, incluzând ferestre de decontare extinse și adoptarea completă a ISO 20022 ([BIS](https://www.bis.org/cpmi/speeches/sp260505.pdf "Interconectare pentru stabilizare: plățile transfrontaliere într-o lume care se fragmentează")).
 
-Serviciul RTGS (Sistem de decontare brută în timp real) reînnoit al Băncii Angliei se îndreaptă în aceeași direcție. Acesta pune accent pe reziliență, un acces mai larg, interoperabilitate și o interfață de decontare sincronizată capabilă să interopereze cu alte registre și să reducă riscul de decontare și costurile de lichiditate ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Serviciul RTGS reînnoit — beneficii cheie")).
+Serviciul RTGS (Sistem de decontare brută în timp real) reînnoit al Băncii Angliei se îndreaptă în aceeași direcție. Acesta pune accent pe reziliență, un acces mai larg, interoperabilitate și o interfață de decontare sincronizată capabilă să interopereze cu alte registre și să reducă riscul de decontare și costurile de lichiditate ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Serviciul RTGS reînnoit: beneficii cheie")).
 
 ### 3. Accesul entităților nebancare schimbă structura concurențială
 
@@ -201,7 +201,7 @@ FSB indică faptul că s-au înregistrat progrese, dar țintele pentru 2027 nu s
 
 **Care este rolul reînnoirii RTGS?**
 
-Reînnoirea RTGS îmbunătățește reziliența, accesul, interoperabilitatea și funcționalitatea decontării. Banca Angliei evidențiază, de asemenea, interfețele de decontare sincronizate și ISO 20022 ca mecanisme de reducere a riscului de decontare și a costurilor de lichiditate ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Serviciul RTGS reînnoit — beneficii cheie")).
+Reînnoirea RTGS îmbunătățește reziliența, accesul, interoperabilitatea și funcționalitatea decontării. Banca Angliei evidențiază, de asemenea, interfețele de decontare sincronizate și ISO 20022 ca mecanisme de reducere a riscului de decontare și a costurilor de lichiditate ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Serviciul RTGS reînnoit: beneficii cheie")).
 
 **Înlocuiesc stablecoin-urile plățile cu ridicata?**
 
@@ -210,7 +210,7 @@ Nu. Stablecoin-urile pot influența designul plăților transfrontaliere, dar pl
 ## Referințe
 
 - BIS CPMI, (2026). [Viitorul mesageriei financiare: navigarea migrării ISO 20022 ⧉](https://www.bis.org/cpmi/publ/brief11.htm "BIS CPMI Brief No 11").
-- FSB, (2026). [Reforma plăților transfrontaliere — discurs liminar la FSB Payments Summit ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
+- FSB, (2026). [Reforma plăților transfrontaliere: discurs liminar la FSB Payments Summit ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
 - BIS, (2026). [Interconectare pentru stabilizare: plățile transfrontaliere într-o lume care se fragmentează ⧉](https://www.bis.org/cpmi/speeches/sp260505.pdf "Discursul lui Fabio Panetta").
-- Bank of England, (2026). [Serviciul RTGS reînnoit — beneficii cheie ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
-- Atlantic Council, (2026). [Sistemele de plăți mondiale se fragmentează — iată ce poate face G20 ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").
+- Bank of England, (2026). [Serviciul RTGS reînnoit: beneficii cheie ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
+- Atlantic Council, (2026). [Sistemele de plăți mondiale se fragmentează: iată ce poate face G20 ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").

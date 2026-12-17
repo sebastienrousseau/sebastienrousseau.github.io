@@ -33,7 +33,7 @@ L'étude [**MM1 : Methods Analysis & Insights from Multimodal LLM Pre-training �
 
 La publication MM1 a employé une approche expérimentale rigoureuse pour investiguer les subtilités de l'architecture multimodale et des stratégies de pré-entraînement. Les chercheurs ont exploré divers aspects du modèle, dont l'encodeur d'images, le connecteur vision-langage et la sélection de divers ensembles de données de pré-entraînement. En analysant systématiquement ces composants, l'étude visait à identifier les facteurs critiques qui contribuent à une performance accrue des MLLM.
 
-Un objectif principal de la recherche était de déterminer le mélange optimal de données de pré-entraînement pour atteindre des capacités d'apprentissage few-shot supérieures. L'apprentissage few-shot désigne la capacité d'un modèle à s'adapter et apprendre à partir d'un nombre limité d'exemples — un aspect crucial des systèmes d'IA qui doivent être flexibles et efficaces en conditions réelles.
+Un objectif principal de la recherche était de déterminer le mélange optimal de données de pré-entraînement pour atteindre des capacités d'apprentissage few-shot supérieures. L'apprentissage few-shot désigne la capacité d'un modèle à s'adapter et apprendre à partir d'un nombre limité d'exemples : un aspect crucial des systèmes d'IA qui doivent être flexibles et efficaces en conditions réelles.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -69,13 +69,13 @@ L'une des forces clés de MM1 réside dans sa capacité à générer un texte co
 
 Les conclusions de l'étude MM1 ont des implications de grande portée pour le futur de l'IA et de l'apprentissage multimodal. Les enseignements tirés de cette recherche fournissent une base solide pour le développement d'architectures MLLM plus avancées et plus capables, ouvrant la voie à des systèmes d'IA capables de naviguer et interpréter de manière fluide le monde multimodal dans lequel nous vivons.
 
-> Allons inventer demain au lieu de nous inquiéter de ce qui s'est passé hier. — **Steve Jobs**
+> Allons inventer demain au lieu de nous inquiéter de ce qui s'est passé hier. : **Steve Jobs**
 
 Une direction de recherche future excitante est l'exploration de nouvelles approches pour intégrer informations visuelles et textuelles au sein des MLLM. L'étude MM1 a souligné l'efficacité des mécanismes d'attention croisée et de l'attention multi-tête, mais il reste un vaste potentiel d'innovations supplémentaires dans ce domaine. Les chercheurs pourront investiguer de nouvelles architectures qui s'adaptent dynamiquement au contenu et à la structure des données d'entrée, permettant des interactions multimodales encore plus flexibles et conscientes du contexte.
 
 Une autre direction prometteuse est l'application des MLLM à des scénarios réels, tels que les assistants virtuels intelligents, les outils éducatifs et la génération de contenu créatif. La capacité des MLLM à traiter et générer des informations à travers texte et images ouvre un large éventail de possibilités pour améliorer la communication humain-machine et créer des expériences plus engageantes et immersives.
 
-> La prochaine grande étape de l'IA sera des machines qui comprennent le monde qui les entoure bien mieux, en étant capables de comprendre et raisonner sur des données qu'elles n'ont jamais vues auparavant. — **Yann LeCun**
+> La prochaine grande étape de l'IA sera des machines qui comprennent le monde qui les entoure bien mieux, en étant capables de comprendre et raisonner sur des données qu'elles n'ont jamais vues auparavant. : **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

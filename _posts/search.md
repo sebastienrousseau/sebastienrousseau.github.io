@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: ""
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Jul 03, 2026"
-description: "Search across every article, paper and case study on sebastienrousseau.com. Instant, client-side, locale-aware full-text search — no tracking, no backend."
+description: "Search across every article, paper and case study on sebastienrousseau.com. Instant, client-side, locale-aware full-text search: no tracking, no backend."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -99,17 +99,17 @@ site_software: "Static Site Generator, Rust"
 
 ---
 
-Search runs entirely in your browser over a pre-built index — nothing you type leaves the page, and there is no backend to query. Press <kbd>⌘K</kbd> (macOS) or <kbd>Ctrl-K</kbd> (Windows/Linux) anywhere on the site to open the same search as a command palette.
+Search runs entirely in your browser over a pre-built index: nothing you type leaves the page, and there is no backend to query. Press <kbd>⌘K</kbd> (macOS) or <kbd>Ctrl-K</kbd> (Windows/Linux) anywhere on the site to open the same search as a command palette.
 
 <div id="search-page">
   <div class="ss-page-fallback">
     <p><strong>Interactive search needs JavaScript.</strong> With scripting disabled you can still browse the whole corpus through these indexes:</p>
     <ul>
-      <li><a href="/articles/index.html">All articles</a> — the full, dated writing archive.</li>
-      <li><a href="/topics/index.html">Browse by topic</a> — the editorial pillars.</li>
-      <li><a href="/tags/index.html">Browse by tag</a> — every subject tag.</li>
-      <li><a href="/research/index.html">Research</a> — long-form research notes and whitepapers.</li>
-      <li><a href="/case-studies/index.html">Case studies</a> — outcome-led write-ups.</li>
+      <li><a href="/articles/index.html">All articles</a>: the full, dated writing archive.</li>
+      <li><a href="/topics/index.html">Browse by topic</a>: the editorial pillars.</li>
+      <li><a href="/tags/index.html">Browse by tag</a>: every subject tag.</li>
+      <li><a href="/research/index.html">Research</a>: long-form research notes and whitepapers.</li>
+      <li><a href="/case-studies/index.html">Case studies</a>: outcome-led write-ups.</li>
     </ul>
   </div>
 </div>

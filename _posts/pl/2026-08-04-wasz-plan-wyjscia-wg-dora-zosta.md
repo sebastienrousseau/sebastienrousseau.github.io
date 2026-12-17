@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Wasz plan wyjścia wg DORA został wyceniony, a nie zaplanowany. W styczniu cena znika.
 
-**Za pięć miesięcy rachunek, który czynił wyjście z chmury nie do pomyślenia, zostaje ustawowo wyzerowany, a wraz z nim znika najtrwalsza wymówka w zarządzaniu ryzykiem stron trzecich.** DORA wymaga strategii wyjścia dla usług ICT wspierających funkcje krytyczne lub istotne od dnia, w którym zaczęła obowiązywać. Większość banków je spisała. Znacznie mniej je wyceniło, a jeszcze mniej przećwiczyło, bo uczciwa odpowiedź na pytanie „czego trzeba, żeby odejść?" zawierała rachunek za wyjście danych, którego nikt nie chciał położyć przed komitetem kosztowym. Od **12 stycznia 2027 r.** europejskie rozporządzenie o danych całkowicie znosi opłaty za zmianę dostawcy, wraz z wyjściem danych. To nie czyni migracji łatwą. Usuwa jedyną przeszkodę, którą dało się nazwać nie do pokonania, bez konieczności sprawdzenia przez kogokolwiek, czy taka była — a gdy bariera handlowa znika, zostaje pytanie inżynierskie, na które nadzorca ma prawo zobaczyć odpowiedź.
+**Za pięć miesięcy rachunek, który czynił wyjście z chmury nie do pomyślenia, zostaje ustawowo wyzerowany, a wraz z nim znika najtrwalsza wymówka w zarządzaniu ryzykiem stron trzecich.** DORA wymaga strategii wyjścia dla usług ICT wspierających funkcje krytyczne lub istotne od dnia, w którym zaczęła obowiązywać. Większość banków je spisała. Znacznie mniej je wyceniło, a jeszcze mniej przećwiczyło, bo uczciwa odpowiedź na pytanie „czego trzeba, żeby odejść?" zawierała rachunek za wyjście danych, którego nikt nie chciał położyć przed komitetem kosztowym. Od **12 stycznia 2027 r.** europejskie rozporządzenie o danych całkowicie znosi opłaty za zmianę dostawcy, wraz z wyjściem danych. To nie czyni migracji łatwą. Usuwa jedyną przeszkodę, którą dało się nazwać nie do pokonania, bez konieczności sprawdzenia przez kogokolwiek, czy taka była: a gdy bariera handlowa znika, zostaje pytanie inżynierskie, na które nadzorca ma prawo zobaczyć odpowiedź.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Za darmo to nie to samo co łatwo.</strong> Rozporządzenie usuwa opłatę, nie przebudowę architektury. Zależności od usług zarządzanych nie stają się przenoszalne dlatego, że transfer stał się bezpłatny.</li>
   <li><strong>„Wystarczająco przetestowane" to sformułowanie, które gryzie.</strong> DORA żądała przetestowanych planów wyjścia, nie spisanych, a handlowa wymówka dla tej luki zostaje wycofana w znanym dniu.</li>
   <li><strong>Umowy to praca na najbliższy czas.</strong> Postanowienia napisane wokół reżimu opłat, który przestaje istnieć, trzeba przepisać przed cyklem przedłużeń, a nie po nim.</li>
-  <li><strong>Niewygodnym pytaniem jest koncentracja.</strong> Jeśli wyjście jest teraz tanie i nadal niewiarygodne, przyczyna leży w architekturze — a właśnie o to pytają nadzorcy.</li>
+  <li><strong>Niewygodnym pytaniem jest koncentracja.</strong> Jeśli wyjście jest teraz tanie i nadal niewiarygodne, przyczyna leży w architekturze: a właśnie o to pytają nadzorcy.</li>
 </ul>
 <p class="post-lead-related"><strong>Powiązane lektury:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA uchroniła was przed NIS2. Przed CRA nie uchroni.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Red team stał się nadzorowanym łańcuchem dostaw: czego naprawdę wymaga reżim TLPT w DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Data, nie kierunek.** Opłaty za zmianę kończą się 12 stycznia 2027 r. Ustawowe prawo do zmiany dostawcy i do pomocy technicznej przy niej obowiązuje od 12 września 2025 r.
 > - **Wycofywana jest wymówka, nie trudność.** Wycena wyjścia danych nigdy nie była jedynym powodem, dla którego plany wyjścia pozostawały teoretyczne. Była powodem, który nie zmuszał nikogo do przyznania się do problemu architektonicznego.
 > - **DORA już wymagała czegoś więcej niż dokumentu.** Artykuł 28 ust. 8 wymaga strategii wyjścia kompleksowych, udokumentowanych, wystarczająco przetestowanych i okresowo przeglądanych.
-> - **Pytanie nadzorcze zmienia kształt.** Już nie „czy macie plan wyjścia?", lecz „mówiliście, że ograniczeniem jest koszt — zniknął, pokażcie próbę".
+> - **Pytanie nadzorcze zmienia kształt.** Już nie „czy macie plan wyjścia?", lecz „mówiliście, że ograniczeniem jest koszt: zniknął, pokażcie próbę".
 
 ## Co naprawdę zmienia się 12 stycznia 2027 r.
 
@@ -117,11 +117,11 @@ Od **12 września 2025 r.** klienci objętych usług przetwarzania danych mają 
 
 Od wejścia rozporządzenia w życie reżim przejściowy ograniczał to, co dostawcy mogą pobierać. W tym oknie opłaty za zmianę i wyjście danych nie mogły przekraczać kosztów faktycznie poniesionych przez dostawcę i bezpośrednio związanych z danym procesem zmiany. Bez marży, bez wyceny strategicznej.
 
-Od **12 stycznia 2027 r.**, na mocy przepisu o stopniowym wycofaniu w artykule 29, opłaty za zmianę są zakazane całkowicie. Obejmuje to opłaty za wyjście danych — wycenę za gigabajt, która wykonała większość pracy, by modelowanie wyjścia wyglądało na zaporowe.
+Od **12 stycznia 2027 r.**, na mocy przepisu o stopniowym wycofaniu w artykule 29, opłaty za zmianę są zakazane całkowicie. Obejmuje to opłaty za wyjście danych: wycenę za gigabajt, która wykonała większość pracy, by modelowanie wyjścia wyglądało na zaporowe.
 
 Wynikają z tego natychmiast trzy konsekwencje, a tylko jedna dotyczy pieniędzy.
 
-Handlowy argument za pozostaniem traci pozycję, która często dźwigała spory ciężar retoryczny. Postanowienia umowne napisane wokół reżimu opłat, który przestanie istnieć, wymagają rewizji. A pytanie analityczne przesuwa się z *ile to by kosztowało* na *czego by to wymagało* — pytania znacznie trudniejszego do pozostawienia bez odpowiedzi w materiale dla zarządu.
+Handlowy argument za pozostaniem traci pozycję, która często dźwigała spory ciężar retoryczny. Postanowienia umowne napisane wokół reżimu opłat, który przestanie istnieć, wymagają rewizji. A pytanie analityczne przesuwa się z *ile to by kosztowało* na *czego by to wymagało*: pytania znacznie trudniejszego do pozostawienia bez odpowiedzi w materiale dla zarządu.
 
 ## Dlaczego plany wyjścia zostały na papierze
 
@@ -141,11 +141,11 @@ Pod spodem prawdziwą pracę wykonywały trzy twardsze ograniczenia i żadnego z
 
 | Przeszkoda dla wyjścia | Usunięta 12 stycznia 2027 r.? |
 |---|---|
-| Opłaty za wyjście danych i zmianę | **Tak** — zakazane całkowicie |
-| Postanowienia umowne oparte na tych opłatach | Nie — wymagają renegocjacji |
-| Sprzężenie z usługami zarządzanymi | Nie — przebudowa architektury, nie transfer |
+| Opłaty za wyjście danych i zmianę | **Tak**: zakazane całkowicie |
+| Postanowienia umowne oparte na tych opłatach | Nie: wymagają renegocjacji |
+| Sprzężenie z usługami zarządzanymi | Nie: przebudowa architektury, nie transfer |
 | Grawitacja danych w warstwie analitycznej | Nie |
-| Brak przećwiczonego przełączenia | Nie — to właśnie jest praca |
+| Brak przećwiczonego przełączenia | Nie: to właśnie jest praca |
 
 Prawa kolumna to sedno. Zmienia się jeden wiersz i jest to ten, który zastępował wszystkie pozostałe.
 
@@ -153,7 +153,7 @@ Prawa kolumna to sedno. Zmienia się jeden wiersz i jest to ten, który zastępo
 
 Obowiązek tu obnażony nie jest nowy i jest bardziej wymagający, niż się go zwykle traktuje.
 
-Artykuł 28 ust. 8 zobowiązuje podmioty finansowe do wprowadzenia strategii wyjścia dla usług ICT wspierających funkcje krytyczne lub istotne. Strategie te muszą uwzględniać upadłość dostawcy, pogorszenie jakości usług, zakłócenie działalności wynikające z nienależytego świadczenia oraz istotne ryzyka dla ciągłego wdrażania usługi. Plany muszą być kompleksowe, udokumentowane oraz — oto sformułowanie, które się liczy — **wystarczająco przetestowane i okresowo przeglądane**.
+Artykuł 28 ust. 8 zobowiązuje podmioty finansowe do wprowadzenia strategii wyjścia dla usług ICT wspierających funkcje krytyczne lub istotne. Strategie te muszą uwzględniać upadłość dostawcy, pogorszenie jakości usług, zakłócenie działalności wynikające z nienależytego świadczenia oraz istotne ryzyka dla ciągłego wdrażania usługi. Plany muszą być kompleksowe, udokumentowane oraz (oto sformułowanie, które się liczy) **wystarczająco przetestowane i okresowo przeglądane**.
 
 „Wystarczająco przetestowane" zawsze było trudną klauzulą. Dokument opisujący migrację nie jest dowodem, że migracja jest możliwa w znośnym oknie. Oczekiwanie nadzorcze celuje w zdolność, nie w artefakt.
 
@@ -161,7 +161,7 @@ Przez dwa lata koszt był powodem, dla którego klauzula testowa pozostawała w 
 
 ## Praca umowna, której nikt nie zaplanował
 
-Krótkoterminowy rezultat jest niewdzięczny i ograniczony czasowo — rzadkie połączenie w tej dziedzinie.
+Krótkoterminowy rezultat jest niewdzięczny i ograniczony czasowo: rzadkie połączenie w tej dziedzinie.
 
 Umowy chmurowe pisane w ostatnich latach zawierają ekonomikę zmiany i wyjścia danych, której pobieranie będzie niezgodne z prawem. Niektóre zawierają okresy wypowiedzenia, obowiązki wsparcia i klauzule zwrotu danych skalibrowane na świat, w którym klient miał płacić za ten przywilej. Klauzule te nie skorygują się same 12 stycznia 2027 r.; staną się po prostu postanowieniami niewykonalnymi w brzmieniu, osadzonymi w umowach, które nadal regulują całą resztę.
 
@@ -182,7 +182,7 @@ Rodzi to wyodrębnioną pracę z naturalnym terminem: zidentyfikować dotknięte
 
 Istnieje niewygodna możliwość, którą warto nazwać, bo styczniowa data wypchnie ją na wierzch.
 
-Jeśli zmiana jest darmowa, a wyjście nadal niewiarygodne, to koszt nigdy nie był ograniczeniem wiążącym. Ograniczeniem wiążącym była koncentracja — funkcja krytyczna osadzona u dostawcy, którego praktycznie nie może opuścić, czyli dokładnie ten stan, dla którego ujawnienia istnieje reżim stron trzecich w DORA i z którego powodu krytyczni zewnętrzni dostawcy usług ICT są wyznaczani i nadzorowani.
+Jeśli zmiana jest darmowa, a wyjście nadal niewiarygodne, to koszt nigdy nie był ograniczeniem wiążącym. Ograniczeniem wiążącym była koncentracja: funkcja krytyczna osadzona u dostawcy, którego praktycznie nie może opuścić, czyli dokładnie ten stan, dla którego ujawnienia istnieje reżim stron trzecich w DORA i z którego powodu krytyczni zewnętrzni dostawcy usług ICT są wyznaczani i nadzorowani.
 
 To nie jest argument za repatriacją obciążeń. Chmura pozostaje właściwą odpowiedzią dla większości tego, co banki uruchamiają, a źle wykonane wyjście jest gorsze niż dobrze zarządzana zależność. To argument za tym, by wiedzieć, w której z dwóch sytuacji się jest, i umieć to wykazać. Instytucja, która może powiedzieć „przetestowaliśmy częściowe wyjście tej usługi, zajęło jedenaście tygodni, oto co się zepsuło", prowadzi zasadniczo inną rozmowę nadzorczą niż ta, która przedstawia czterdziestostronicowy dokument i szacunek.
 
@@ -192,13 +192,13 @@ Regulacja usunęła wymówkę. Problemu nie usunęła i nigdy nie miała.
 
 Pięć ruchów, a pierwszy nie jest przeglądem umów.
 
-1. **Wybierzcie jedną funkcję krytyczną lub istotną i uczciwie wyceńcie wyjście — teraz, po starych cenach.** Chcecie tej liczby, póki wyjście danych ma jeszcze cenę, bo mówi ona, jaka część waszej niechęci kiedykolwiek była finansowa. Często odpowiedź brzmi: mniejsza, niż wszyscy zakładali.
+1. **Wybierzcie jedną funkcję krytyczną lub istotną i uczciwie wyceńcie wyjście: teraz, po starych cenach.** Chcecie tej liczby, póki wyjście danych ma jeszcze cenę, bo mówi ona, jaka część waszej niechęci kiedykolwiek była finansowa. Często odpowiedź brzmi: mniejsza, niż wszyscy zakładali.
 2. **Przećwiczcie częściowe wyjście.** Nie całego środowiska. Jedna usługa, jedna zależność, jedno odtworzenie u drugiego dostawcy lub na własnej infrastrukturze, z włączonym zegarem. Wynikiem jest czas trwania i lista usterek, a właśnie o to prosi „wystarczająco przetestowane".
 3. **Zinwentaryzujcie postanowienia, które umierają w styczniu.** Opłaty za zmianę, wycena wyjścia danych, skalibrowane na nie obowiązki wsparcia. Wplećcie korekty w cykl przedłużeń zamiast pozostawiać niewykonalne postanowienia w mocy z bezwładu.
 4. **Rozdzielcie transfer od przepisania, obciążenie po obciążeniu.** Dwie kolumny. Co mogłoby się przenieść przy darmowym wyjściu danych i co trzeba by zbudować od nowa. Druga kolumna to wasz prawdziwy horyzont wyjścia i liczba, której zarząd nigdy nie dostał.
 5. **Przypiszcie zdolności właściciela na czas między testami.** Gotowość do wyjścia jest właściwością bieżącej architektury, nie dokumentem z datą przeglądu. Bez wskazanego właściciela degraduje się cicho z każdym sprintem dokładającym zależność zarządzaną.
 
-Ulga regulacyjna przychodzi zwykle jako coś usuniętego. Ta usuwa liczbę, która zastępowała argument. Najgorzej w 2027 r. wypadną nie te instytucje, które wciąż są u jednego dostawcy — będzie ich większość. Lecz te, które przez dwa lata mówiły nadzorcom, że przeszkodą jest koszt, i nie będą miały nic do powiedzenia w styczniu, gdy przestanie nią być.
+Ulga regulacyjna przychodzi zwykle jako coś usuniętego. Ta usuwa liczbę, która zastępowała argument. Najgorzej w 2027 r. wypadną nie te instytucje, które wciąż są u jednego dostawcy: będzie ich większość. Lecz te, które przez dwa lata mówiły nadzorcom, że przeszkodą jest koszt, i nie będą miały nic do powiedzenia w styczniu, gdy przestanie nią być.
 
 ## Najczęściej zadawane pytania
 
@@ -223,6 +223,6 @@ Przećwiczyć częściowe wyjście jednej funkcji krytycznej lub istotnej i zapi
 ## Bibliografia
 
 * Parlament Europejski i Rada Unii Europejskiej, 2023\. *Rozporządzenie (UE) 2023/2854 w sprawie zharmonizowanych przepisów dotyczących sprawiedliwego dostępu do danych i ich wykorzystywania (akt w sprawie danych)*. Bruksela: Dziennik Urzędowy Unii Europejskiej. Dostępne pod adresem: [Parlament Europejski i Rada Unii Europejskiej, 2023\.](https://eur-lex.europa.eu/eli/reg/2023/2854/oj "Parlament Europejski i Rada Unii Europejskiej, 2023.").  
-* Komisja Europejska, 2026\. *Akt w sprawie danych — objaśnienie*. Bruksela: Dyrekcja Generalna ds. Sieci Komunikacyjnych, Treści i Technologii. Dostępne pod adresem: [Komisja Europejska, 2026\.](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained "Komisja Europejska, 2026.").  
+* Komisja Europejska, 2026\. *Akt w sprawie danych: objaśnienie*. Bruksela: Dyrekcja Generalna ds. Sieci Komunikacyjnych, Treści i Technologii. Dostępne pod adresem: [Komisja Europejska, 2026\.](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained "Komisja Europejska, 2026.").  
 * Parlament Europejski i Rada Unii Europejskiej, 2022\. *Rozporządzenie (UE) 2022/2554 w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)*. Bruksela: Dziennik Urzędowy Unii Europejskiej. Dostępne pod adresem: [Parlament Europejski i Rada Unii Europejskiej, 2022\.](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Parlament Europejski i Rada Unii Europejskiej, 2022.").  
 * Europejski Urząd Nadzoru Bankowego, 2025\. *Wytyczne dotyczące outsourcingu*. Paryż: Europejski Urząd Nadzoru Bankowego. Dostępne pod adresem: [Europejski Urząd Nadzoru Bankowego, 2025\.](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Europejski Urząd Nadzoru Bankowego, 2025.").

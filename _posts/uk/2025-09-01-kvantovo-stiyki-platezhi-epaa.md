@@ -35,7 +35,7 @@ referrer: "no-referrer"
 revisit-after: "7 days"
 robots: "index, follow"
 short_name: "sebastienrousseau"
-subtitle: "Готовність до квантової безпеки — це нинішнє інфраструктурне рішення. Не майбутнє."
+subtitle: "Готовність до квантової безпеки: це нинішнє інфраструктурне рішення. Не майбутнє."
 tags: "квантово-безпечні платежі, пост-квантова криптографія, платежі, EPAA, ISO 20022, SWIFT, SEPA, DORA, квантові обчислення, ШІ, транскордонні платежі, стейблкоїни"
 theme-color: "0, 67, 165"
 title: "Квантово-безпечні платежі: чому індустрія має діяти негайно"
@@ -105,7 +105,7 @@ last_reviewed: "2026-05-11"
   <li><strong>Квантова загроза для платіжних систем.</strong> Сучасна платіжна інфраструктура покладається на криптографію з відкритим ключем.</li>
   <li><strong>Ризик «перехопити зараз, розшифрувати пізніше» (Harvest-Now Decrypt-Later).</strong> Загроза не обмежується майбутньою датою, коли квантові комп'ютери досягнуть достатньої потужності.</li>
   <li><strong>Вплив на платіжні канали.</strong> Наслідки охоплюють увесь спектр платіжної інфраструктури.</li>
-  <li><strong>Що організації повинні робити вже зараз.</strong> Перехід до квантово-безпечної криптографії — це не одноразове оновлення, а багаторічна програма, що потребує структурованої підготовки.</li>
+  <li><strong>Що організації повинні робити вже зараз.</strong> Перехід до квантово-безпечної криптографії: це не одноразове оновлення, а багаторічна програма, що потребує структурованої підготовки.</li>
 </ul>
 <p class="post-lead-related"><strong>Рекомендована література:</strong> <a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Крайній термін для структурованих адрес pacs.008 у листопаді 2026 року: огляд за шість місяців</a>, <a href="https://sebastienrousseau.com/2026-04-11-quantum-thresholds-are-moving-again">Квантові пороги знову змінюються: ризик алгоритму Шора на 10 000 кубітів</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Мультирейковий банк у 2026 році: картки, A2A, стейблкоїни, RTP, FedNow та відкритий банкінг в одній стратегії</a>.</p>
 </aside>
@@ -139,7 +139,7 @@ last_reviewed: "2026-05-11"
 
 ## What Organisations Must Do Now
 
-Перехід до квантово-безпечної криптографії — це не одноразове оновлення, а багаторічна програма, що потребує структурованої підготовки:
+Перехід до квантово-безпечної криптографії: це не одноразове оновлення, а багаторічна програма, що потребує структурованої підготовки:
 
 **Криптографічний аудит:** організації повинні каталогізувати кожну систему, протокол і сховище даних, які залежать від класичної криптографії з відкритим ключем. Сюди входять сертифікати TLS, автентифікація API, конфігурації HSM, системи управління ключами та шифрування збережених даних (data-at-rest).
 
@@ -155,7 +155,7 @@ last_reviewed: "2026-05-11"
 
 Завдяки семінарам, проведеним у Сіднеї, Гонконзі та Сінгапурі, робоча група розробила спільну структуру для оцінки квантових ризиків у платіжних системах та визначення практичних шляхів міграції. Створений у результаті white paper [Квантово-безпечні платежі: чому платіжна індустрія має діяти негайно][epaa] представляє консенсусну позицію щодо терміновості та масштабів цього виклику.
 
-Аналіз робочої групи показує, що готовність до квантової безпеки — це нинішнє інфраструктурне рішення, а не майбутнє. Організації, які зволікають, ризикують виявитися неспроможними відповідати очікуванням регуляторів, захищати довговічні дані або підтримувати сумісність із партнерами, які вже здійснили міграцію.
+Аналіз робочої групи показує, що готовність до квантової безпеки: це нинішнє інфраструктурне рішення, а не майбутнє. Організації, які зволікають, ризикують виявитися неспроможними відповідати очікуванням регуляторів, захищати довговічні дані або підтримувати сумісність із партнерами, які вже здійснили міграцію.
 
 ## About the Author
 
@@ -177,9 +177,9 @@ last_reviewed: "2026-05-11"
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Рекомендована література</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Крайній термін для структурованих адрес pacs.008 у листопаді 2026 року: огляд за шість місяців" tabindex="-1"><img alt="Діаграма структурованої адреси ISO 20022 pacs.008 — поля повідомлень транскордонних платежів із виділеними TwnNm та Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Крайній термін для структурованих адрес pacs.008 у листопаді 2026 року: огляд за шість місяців</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Крайній термін для структурованих адрес pacs.008 у листопаді 2026 року: огляд за шість місяців" tabindex="-1"><img alt="Діаграма структурованої адреси ISO 20022 pacs.008: поля повідомлень транскордонних платежів із виділеними TwnNm та Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Крайній термін для структурованих адрес pacs.008 у листопаді 2026 року: огляд за шість місяців</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-04-11-quantum-thresholds-are-moving-again" class="related-media" aria-label="Квантові пороги знову змінюються: ризик алгоритму Шора на 10 000 кубітів" tabindex="-1"><img alt="Діаграма порогу кубітів для алгоритму Шора. Плата квантового комп'ютера з візерунками синього світла" src="https://cloudcdn.pro/stocks/images/leo_visions-Q_y8ZzhQ2_s-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-04-11-quantum-thresholds-are-moving-again">Квантові пороги знову змінюються: ризик алгоритму Шора на 10 000 кубітів</a></h3><p><time datetime="2026-04-11">2026-04-11</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026" class="related-media" aria-label="Мультирейковий банк у 2026 році: картки, A2A, стейблкоїни, RTP, FedNow та відкритий банкінг в одній стратегії" tabindex="-1"><img alt="Фотографія з довгою витримкою світлових слідів, що перетинаються на великій залізничній розв'язці вночі — візуальний ключ для статті про мультирейковий банк: картки, A2A, RTP, FedNow, ACH, стейблкоїни, API відкритого банкінгу, ISO 20022 та система оркестрації, яка направляє потоки між ними" src="https://cloudcdn.pro/stocks/images/joe-gardner-4xv3lqnanYc.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Мультирейковий банк у 2026 році: картки, A2A, стейблкоїни, RTP, FedNow та відкритий банкінг в одній стратегії</a></h3><p><time datetime="2026-06-01">2026-06-01</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026" class="related-media" aria-label="Мультирейковий банк у 2026 році: картки, A2A, стейблкоїни, RTP, FedNow та відкритий банкінг в одній стратегії" tabindex="-1"><img alt="Фотографія з довгою витримкою світлових слідів, що перетинаються на великій залізничній розв'язці вночі, візуальний ключ для статті про мультирейковий банк: картки, A2A, RTP, FedNow, ACH, стейблкоїни, API відкритого банкінгу, ISO 20022 та система оркестрації, яка направляє потоки між ними" src="https://cloudcdn.pro/stocks/images/joe-gardner-4xv3lqnanYc.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Мультирейковий банк у 2026 році: картки, A2A, стейблкоїни, RTP, FedNow та відкритий банкінг в одній стратегії</a></h3><p><time datetime="2026-06-01">2026-06-01</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

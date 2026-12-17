@@ -17,7 +17,7 @@ keywords: "constantes mathématiques, constantes cryptographiques, sécurité Ru
 
 ### Le fondement de la communication sécurisée
 
-Les mathématiques fournissent des constantes qui sont les pierres angulaires de la technologie et de la communication sécurisée. Des constantes comme pi (π) et le nombre d'Euler (e) sont cruciales dans tout — de la géométrie à la cryptographie — garantissant notre sécurité numérique.
+Les mathématiques fournissent des constantes qui sont les pierres angulaires de la technologie et de la communication sécurisée. Des constantes comme pi (π) et le nombre d'Euler (e) sont cruciales dans tout, de la géométrie à la cryptographie, garantissant notre sécurité numérique.
 
 En cryptographie, les constantes ont un objectif unique. Elles sont méticuleusement choisies, non arbitraires, formant le fondement de méthodes de chiffrement sécurisées telles que RSA et la cryptographie sur courbe elliptique. Ces constantes sont des clés au sens le plus littéral, protégeant nos communications, identités numériques et transactions électroniques.
 

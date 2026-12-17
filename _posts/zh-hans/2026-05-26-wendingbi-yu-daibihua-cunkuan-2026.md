@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "稳定币 2026, 代币化存款, 银行存款, GENIUS Act, JPM Coin, 存款代币, 稳定币储备, 银行资金, 数字货币"
 language: "zh-hans"
-excerpt: "稳定币与代币化存款围绕可编程清算趋同，但在资产负债表、法律、流动性与信任模型上仍存在分歧。2026 年银行面临的战略命题是设计纪律——哪种货币模型承载哪条客户工作流——以及如何在私人发行方竞争中守住存款业务、清算角色与受监管品牌。"
+excerpt: "稳定币与代币化存款围绕可编程清算趋同，但在资产负债表、法律、流动性与信任模型上仍存在分歧。2026 年银行面临的战略命题是设计纪律（哪种货币模型承载哪条客户工作流）以及如何在私人发行方竞争中守住存款业务、清算角色与受监管品牌。"
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "zh_CN"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年稳定币与代币化存款的战略要点——银行资金、储备效应、存款代币、可编程清算，以及银行必须守住的阵地。"
+item_description: "2026 年稳定币与代币化存款的战略要点：银行资金、储备效应、存款代币、可编程清算，以及银行必须守住的阵地。"
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年稳定币与代币化存款的战略要点——银行资金、储备效应、存款代币、可编程清算，以及银行必须守住的阵地。"
+twitter_description: "2026 年稳定币与代币化存款的战略要点：银行资金、储备效应、存款代币、可编程清算，以及银行必须守住的阵地。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速读。</strong>2026 年，稳定币与代币化存款都能提供可编程清算，但它们分属不同的资产负债表、不同的法律请求权、不同的流动性特征与不同的信任模型。银行正处于关键转折：存款业务、清算角色与受监管品牌同时面临私人发行方与监管认可替代品的双重压力。可守的位置不是"只建一种、忽略另一种"，而是设计纪律——明确的货币模型架构界定哪类代币承载哪条客户工作流、哪些控制以工作流速度运行、哪些证据在监管开口之前已经备齐。</p>
+<p class="post-lead-tldr"><strong>要点速读。</strong>2026 年，稳定币与代币化存款都能提供可编程清算，但它们分属不同的资产负债表、不同的法律请求权、不同的流动性特征与不同的信任模型。银行正处于关键转折：存款业务、清算角色与受监管品牌同时面临私人发行方与监管认可替代品的双重压力。可守的位置不是"只建一种、忽略另一种"，而是设计纪律：明确的货币模型架构界定哪类代币承载哪条客户工作流、哪些控制以工作流速度运行、哪些证据在监管开口之前已经备齐。</p>
 <p class="post-lead-heading"><strong>核心结论</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>两类资产并非同一种货币。</strong>稳定币是发行人负债、由储备支持；代币化存款是直接的商业银行负债——请求权不同、监管边界不同、失败模式不同。</li>
-  <li><strong>可守的模型本质上是混合架构。</strong>银行二者都需要——稳定币用于对外互通与 24×7 触达，代币化存款则把存款业务留在资产负债表内，并使日内流动性可编程。</li>
-  <li><strong>控制模型必须实时运行。</strong>AML、制裁、流动性、清算与操作风险决策必须以可编程货币的速度执行——不能事后再回头比对批处理文件。</li>
+  <li><strong>两类资产并非同一种货币。</strong>稳定币是发行人负债、由储备支持；代币化存款是直接的商业银行负债：请求权不同、监管边界不同、失败模式不同。</li>
+  <li><strong>可守的模型本质上是混合架构。</strong>银行二者都需要：稳定币用于对外互通与 24×7 触达，代币化存款则把存款业务留在资产负债表内，并使日内流动性可编程。</li>
+  <li><strong>控制模型必须实时运行。</strong>AML、制裁、流动性、清算与操作风险决策必须以可编程货币的速度执行：不能事后再回头比对批处理文件。</li>
   <li><strong>数据质量将成为商业优势。</strong>结构化交易上下文、身份信号、审计日志与 ISO 20022 富化数据，是企业客户愿意为之支付溢价的基础。</li>
-  <li><strong>碎片化是最大敌人。</strong>按货币类型／监管方／市场各自试点会埋下未来十年的操作风险——唯有具备可衡量经济性的单一编排层能胜出。</li>
+  <li><strong>碎片化是最大敌人。</strong>按货币类型／监管方／市场各自试点会埋下未来十年的操作风险：唯有具备可衡量经济性的单一编排层能胜出。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-稳定币与代币化存款正围绕可编程清算趋同，但其资产负债表、法律、流动性与信任模型仍各不相同。2026 年的信号是：数字货币防守已从创新表演阶段进入银行运营模式的核心，决定性命题是设计纪律——哪些数据、通道、控制、负债与客户工作流应归属一处（[Federal Reserve](https://www.federalreserve.gov/econres/notes/feds-notes/banks-in-the-age-of-stablecoins-lessons-from-their-historical-responses-to-financial-innovations-20260501.html "Banks in the Age of Stablecoins")）。
+稳定币与代币化存款正围绕可编程清算趋同，但其资产负债表、法律、流动性与信任模型仍各不相同。2026 年的信号是：数字货币防守已从创新表演阶段进入银行运营模式的核心，决定性命题是设计纪律：哪些数据、通道、控制、负债与客户工作流应归属一处（[Federal Reserve](https://www.federalreserve.gov/econres/notes/feds-notes/banks-in-the-age-of-stablecoins-lessons-from-their-historical-responses-to-financial-innovations-20260501.html "Banks in the Age of Stablecoins")）。
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Kwantumveilige betalingen — EPAA-whitepaper"
+title: "Kwantumveilige betalingen: EPAA-whitepaper"
 subtitle: "Waarom de betaalsector nu moet handelen tegen de kwantumdreiging"
 description: "Branche-whitepaper voor de Emerging Payments Association Asia over de structurele dreiging die kwantumcomputing vormt voor de betaalinfrastructuur."
 date: "September 01, 2025"

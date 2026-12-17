@@ -118,13 +118,13 @@ Tre proprietà dell'obbligo contano più delle altre.
 
 **Non è limitato ai pagamenti istantanei.** Anche se lo strumento è arrivato dentro l'Instant Payments Regulation, il dovere di verifica si attacca ai bonifici rientranti nel perimetro in generale, inclusi i bonifici SEPA ordinari. Gli istituti che hanno perimetrato il programma sui soli SCT Inst hanno scoperto una superficie di integrazione molto più ampia del previsto.
 
-**Ha un tempo massimo.** Lo schema dell'European Payments Council fissa un tetto di cinque secondi perché il PSP richiedente ottenga una risposta, con un obiettivo sensibilmente più rapido in esercizio normale. Quel numero non è un obiettivo di servizio che una banca negozia al proprio interno. È una regola di schema, e tutto ciò che sta a monte — UX di disposizione del pagamento, timeout di canale, politica di ritentativo, elaborazione dei file — deve starci dentro.
+**Ha un tempo massimo.** Lo schema dell'European Payments Council fissa un tetto di cinque secondi perché il PSP richiedente ottenga una risposta, con un obiettivo sensibilmente più rapido in esercizio normale. Quel numero non è un obiettivo di servizio che una banca negozia al proprio interno. È una regola di schema, e tutto ciò che sta a monte (UX di disposizione del pagamento, timeout di canale, politica di ritentativo, elaborazione dei file) deve starci dentro.
 
 La conseguenza è strutturale. La verifica è diventata un servizio condiviso con un budget di latenza fisso e nessuna riga di ricavo. È un costo di gestione di un conto di pagamento.
 
 ## Che cosa richiede davvero lo schema
 
-Lo schema EPC definisce lo scambio di messaggi e, soprattutto, il vocabolario della risposta. Il PSP richiedente domanda; il PSP rispondente — quello che detiene il conto dietro l'IBAN — replica con una classificazione, non con il nome per esteso del titolare del conto.
+Lo schema EPC definisce lo scambio di messaggi e, soprattutto, il vocabolario della risposta. Il PSP richiedente domanda; il PSP rispondente, quello che detiene il conto dietro l'IBAN, replica con una classificazione, non con il nome per esteso del titolare del conto.
 
 ### Tabella 1: tipi di risposta e obblighi corrispondenti
 
@@ -137,7 +137,7 @@ Lo schema EPC definisce lo scambio di messaggi e, soprattutto, il vocabolario de
 
 La quarta riga è quella che la maggior parte dei programmi ha progettato per difetto. Un timeout non è un errore interno da inghiottire. È un esito previsto dallo schema, con un obbligo di comunicazione, e si verificherà: durante incidenti del PSP rispondente, degradi dell'RVM o semplice variabilità di rete vicino al tetto.
 
-L'interoperabilità è gestita dai **Routing and/or Verification Mechanisms**. Un PSP può raggiungere le controparti attraverso un RVM invece di costruire raggiungibilità bilaterale verso ogni istituto in SEPA, e gli RVM devono superare un processo di qualificazione EPC. È stata la scelta architetturale corretta — l'alternativa è una maglia impossibile da costruire — ma inserisce una terza parte concentrata nel percorso di autorizzazione di un servizio di pagamento regolamentato. Questo appartiene al registro delle informazioni DORA e all'analisi del rischio di concentrazione, non solo a un fascicolo fornitori.
+L'interoperabilità è gestita dai **Routing and/or Verification Mechanisms**. Un PSP può raggiungere le controparti attraverso un RVM invece di costruire raggiungibilità bilaterale verso ogni istituto in SEPA, e gli RVM devono superare un processo di qualificazione EPC. È stata la scelta architetturale corretta, l'alternativa è una maglia impossibile da costruire, ma inserisce una terza parte concentrata nel percorso di autorizzazione di un servizio di pagamento regolamentato. Questo appartiene al registro delle informazioni DORA e all'analisi del rischio di concentrazione, non solo a un fascicolo fornitori.
 
 ## La corrispondenza approssimativa è tutto il problema
 
@@ -159,7 +159,7 @@ Due scelte di design cambiano l'esito in modo sostanziale.
 
 I pagamenti singoli al dettaglio non sono mai stati il caso difficile. Lo erano i file di pagamento aziendali.
 
-Un cliente corporate invia un file di pagamento — tipicamente un `pain.001` — che contiene centinaia o migliaia di bonifici. La verifica non opera sui file. Opera sui beneficiari. La banca deve quindi scomporre il file massivo, generare una richiesta per riga e raccogliere le risposte, ciascuna soggetta allo stesso tetto di cinque secondi, prima che il file possa essere rilasciato. I chiarimenti dello schema sull'erogazione per i file massivi esistono perché tutto questo non era ovvio dal testo del regolamento.
+Un cliente corporate invia un file di pagamento: tipicamente un `pain.001`: che contiene centinaia o migliaia di bonifici. La verifica non opera sui file. Opera sui beneficiari. La banca deve quindi scomporre il file massivo, generare una richiesta per riga e raccogliere le risposte, ciascuna soggetta allo stesso tetto di cinque secondi, prima che il file possa essere rilasciato. I chiarimenti dello schema sull'erogazione per i file massivi esistono perché tutto questo non era ovvio dal testo del regolamento.
 
 Il regolamento aveva previsto la pressione. Gli utenti di servizi di pagamento diversi dai consumatori possono rinunciare al servizio di verifica quando trasmettono più ordini di pagamento come pacchetto, e possono rientrarvi. Quell'unica previsione porta oggi una quota sproporzionata del carico operativo e merita di essere trattata come un controllo, non come una comodità.
 
@@ -196,7 +196,7 @@ Per gli istituti già in esercizio, il lavoro oggi è consolidamento, non rilasc
 5. **Ri-attestate ogni rinuncia per i file massivi.** Metteteci una scadenza. Nominate un titolare. Fate del rinnovo una decisione, non l'assenza di una decisione.
 6. **Preparatevi al blocco fuori area euro.** I prestatori esterni all'area euro entrano nel perimetro con un calendario successivo che arriva fino al 2027. Chi opera su entrambi i fronti dovrebbe costruire una sola capacità, non due.
 
-Il regolamento ha tolto la scelta se verificare. Resta soltanto la questione di quanto bene si verifichi — e la differenza tra un'implementazione che riduce le frodi e una che si limita a soddisfare un revisore si vede in tre punti: la schermata della corrispondenza approssimativa, il registro delle rinunce sui file massivi e la traccia probatoria dietro un avviso ignorato.
+Il regolamento ha tolto la scelta se verificare. Resta soltanto la questione di quanto bene si verifichi: e la differenza tra un'implementazione che riduce le frodi e una che si limita a soddisfare un revisore si vede in tre punti: la schermata della corrispondenza approssimativa, il registro delle rinunce sui file massivi e la traccia probatoria dietro un avviso ignorato.
 
 ## Domande frequenti
 
@@ -221,6 +221,6 @@ Non automaticamente e non in modo uniforme. Il regolamento impone il servizio; n
 * Banca centrale europea, 2026\. *Instant Payments Regulation*. Francoforte sul Meno: Banca centrale europea. Disponibile all'indirizzo: [Banca centrale europea, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "Banca centrale europea, 2026.").  
 * Commissione europea, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Bruxelles: Direzione generale della Stabilità finanziaria, dei servizi finanziari e dell'Unione dei mercati dei capitali. Disponibile all'indirizzo: [Commissione europea, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "Commissione europea, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Bruxelles: EPC. Disponibile all'indirizzo: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Bruxelles: EPC. Disponibile all'indirizzo: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Bruxelles: EPC. Disponibile all'indirizzo: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Bruxelles: EPC. Disponibile all'indirizzo: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Bruxelles: EPC. Disponibile all'indirizzo: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

@@ -25,7 +25,7 @@ ADR-0007 / architecture.md):
 
 - The pass is a **no-op unless `_data/sigstore/config.json` exists**, so a
   default build (and contributor forks) never fail for lack of signing
-  credentials — it logs `signing skipped` and continues.
+  credentials: it logs `signing skipped` and continues.
 - Committed signature bundles live in `sigstore-bundles/` and are copied into
   `public/sigstore/` at build time; a local signed build refreshes the bundles,
   which are then committed (the one generated artefact ADR-0007 allows in a
@@ -35,7 +35,7 @@ ADR-0007 / architecture.md):
 
 ## Consequences
 
-- **+** Content provenance is verifiable, not asserted — the "signed articles"
+- **+** Content provenance is verifiable, not asserted: the "signed articles"
   claim is backed by checkable signatures.
 - **+** Decoupled from CI secrets: signing is opt-in via local config, so the
   public build stays green without any Sigstore credentials in CI.

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "ISO 20022 ödeme verisi ürünü şeması — yapılandırılmış adresler, amaç kodları, mutabakat, dolandırıcılık tespiti, likidite tahmini, yaptırım taraması ve analitik ürünleri"
+banner_alt: "ISO 20022 ödeme verisi ürünü şeması: yapılandırılmış adresler, amaç kodları, mutabakat, dolandırıcılık tespiti, likidite tahmini, yaptırım taraması ve analitik ürünleri"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/humphrey-muleba-1660004-1200.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, yapılandırılmış adres, CBPR+, ödeme verisi ürünleri, amaç kodu, kurumsal hazine, mutabakat, yaptırım taraması, dolandırıcılık tespiti, pacs.008, pain.001, SWIFT gpi, SEPA Instant, FedNow"
 language: "tr"
-excerpt: "ISO 20022 göçten sonra bir proje kapanışı değildir — bir ödeme verisi ürünleri fırsatının başlangıcıdır. Yapılandırılmış adresler, amaç kodları, fatura ayrıntıları ve zengin statü olayları mutabakat, dolandırıcılık, likidite ve uyum ürünlerine dönüşür. 2026 sorusu tasarım disiplinidir: hangi ödeme verisi hangi müşteri iş akışını taşır ve hangi kurumsal için fiyatlanır."
+excerpt: "ISO 20022 göçten sonra bir proje kapanışı değildir: bir ödeme verisi ürünleri fırsatının başlangıcıdır. Yapılandırılmış adresler, amaç kodları, fatura ayrıntıları ve zengin statü olayları mutabakat, dolandırıcılık, likidite ve uyum ürünlerine dönüşür. 2026 sorusu tasarım disiplinidir: hangi ödeme verisi hangi müşteri iş akışını taşır ve hangi kurumsal için fiyatlanır."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "tr_TR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 ISO 20022 ürün taslağı — yapılandırılmış adresler, amaç kodları, zenginleştirilmiş havale bilgisi, mutabakat, yaptırım taraması, ödeme onarımı ve hazine analitiği."
+item_description: "2026 ISO 20022 ürün taslağı: yapılandırılmış adresler, amaç kodları, zenginleştirilmiş havale bilgisi, mutabakat, yaptırım taraması, ödeme onarımı ve hazine analitiği."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 ISO 20022 ürün taslağı — yapılandırılmış adresler, amaç kodları, zenginleştirilmiş havale bilgisi, mutabakat, yaptırım taraması, ödeme onarımı ve hazine analitiği."
+twitter_description: "2026 ISO 20022 ürün taslağı: yapılandırılmış adresler, amaç kodları, zenginleştirilmiş havale bilgisi, mutabakat, yaptırım taraması, ödeme onarımı ve hazine analitiği."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> ISO 20022 göçten sonra bir proje kapanışı değildir — bir ödeme verisi ürünleri fırsatının başlangıcıdır. Yapılandırılmış adresler, amaç kodları, fatura ayrıntıları, soruşturma mesajları ve zengin statü olayları, kurumsal müşterilerin prim ödeyeceği mutabakat, dolandırıcılık, likidite, uyum ve analitik ürünlerine dönüşür. Bankalar için 2026 stratejik sorusu tasarım disiplinidir: hangi ödeme verisi ürünü hangi müşteri iş akışını taşır, hangi kontroller iş akışı hızında çalışır ve orkestrasyon nasıl fiyatlanır. ISO 20022'yi tamamlanmış bir göç olarak gören bankalar veri temettüsünü kaybeder; ürün platformu olarak gören bankalar bu temettüyü bileşikler.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> ISO 20022 göçten sonra bir proje kapanışı değildir: bir ödeme verisi ürünleri fırsatının başlangıcıdır. Yapılandırılmış adresler, amaç kodları, fatura ayrıntıları, soruşturma mesajları ve zengin statü olayları, kurumsal müşterilerin prim ödeyeceği mutabakat, dolandırıcılık, likidite, uyum ve analitik ürünlerine dönüşür. Bankalar için 2026 stratejik sorusu tasarım disiplinidir: hangi ödeme verisi ürünü hangi müşteri iş akışını taşır, hangi kontroller iş akışı hızında çalışır ve orkestrasyon nasıl fiyatlanır. ISO 20022'yi tamamlanmış bir göç olarak gören bankalar veri temettüsünü kaybeder; ürün platformu olarak gören bankalar bu temettüyü bileşikler.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Veri temettüsü gerçektir.</strong> Yapılandırılmış adresler + amaç kodları + havale bilgisi ayrıntıları + zengin statü olayları yalnızca uyum alanları değil, ticari altyapıdır.</li>
-  <li><strong>Göçün ötesinde ürün.</strong> 20022 devreye girdiğinde soru "göç ettik mi" olmaktan çıkıp "hangi veri ürünlerini inşa ettik" olur — mutabakat, dolandırıcılık sinyalleri, likidite tahminleri, uyum kanıtı.</li>
-  <li><strong>Kilidi gerçek zamanlı açar.</strong> 20022 verisi yalnızca iş akışı hızında karar verme süreçlerine aktığında değer üretir — toplu raporlar yapılandırılmış veri yatırımını boşa harcar.</li>
+  <li><strong>Göçün ötesinde ürün.</strong> 20022 devreye girdiğinde soru "göç ettik mi" olmaktan çıkıp "hangi veri ürünlerini inşa ettik" olur: mutabakat, dolandırıcılık sinyalleri, likidite tahminleri, uyum kanıtı.</li>
+  <li><strong>Kilidi gerçek zamanlı açar.</strong> 20022 verisi yalnızca iş akışı hızında karar verme süreçlerine aktığında değer üretir: toplu raporlar yapılandırılmış veri yatırımını boşa harcar.</li>
   <li><strong>Prim orkestrasyondadır.</strong> 20022 ile zenginleştirilmiş veriyi tek bir orkestrasyon katmanı üzerinden yönlendiren bankalar, CSV gönderen bankaların üstüne fiyat koyar.</li>
   <li><strong>Parçalanma düşmandır.</strong> Kanal başına / ürün başına silolar, 20022'nin etkinleştirmek üzere tasarlandığı çapraz kanal istihbaratını kaybeder.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-ISO 20022 göçten sonra bir ödeme verisi ürünleri fırsatıdır. Yapılandırılmış adresler, amaç kodları, fatura ayrıntıları, soruşturma mesajları ve daha zengin ödeme statü olayları; mutabakat, dolandırıcılık, likidite, uyum ve analitik ürünlerine dönüşebilir. 2026 sinyali şudur: ödeme verisi ürünleri inovasyon tiyatrosundan bankacılık işletim modeline geçmiştir ve belirleyici soru tasarım disiplinidir — hangi veri, hangi kanal, hangi kontrol, hangi yükümlülük ve hangi müşteri iş akışı birlikte durmalıdır ([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration")).
+ISO 20022 göçten sonra bir ödeme verisi ürünleri fırsatıdır. Yapılandırılmış adresler, amaç kodları, fatura ayrıntıları, soruşturma mesajları ve daha zengin ödeme statü olayları; mutabakat, dolandırıcılık, likidite, uyum ve analitik ürünlerine dönüşebilir. 2026 sinyali şudur: ödeme verisi ürünleri inovasyon tiyatrosundan bankacılık işletim modeline geçmiştir ve belirleyici soru tasarım disiplinidir, hangi veri, hangi kanal, hangi kontrol, hangi yükümlülük ve hangi müşteri iş akışı birlikte durmalıdır ([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration")).
 
 ---
 

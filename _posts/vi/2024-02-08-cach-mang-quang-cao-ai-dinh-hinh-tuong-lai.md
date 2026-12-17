@@ -1,7 +1,7 @@
 ---
 title: 'Cách mạng hoá quảng cáo: cách AI định hình tương lai'
 subtitle: 'Từ cá nhân hoá đến sáng tạo: AI thay đổi marketing như thế nào'
-description: 'AI biến đổi từng giai đoạn của quảng cáo — sáng tạo, nhắm mục tiêu, tối ưu hoá, đo lường. Tổng quan các xu hướng và rủi ro cho marketers năm 2024.'
+description: 'AI biến đổi từng giai đoạn của quảng cáo: sáng tạo, nhắm mục tiêu, tối ưu hoá, đo lường. Tổng quan các xu hướng và rủi ro cho marketers năm 2024.'
 date: 'February 8, 2024'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -55,7 +55,7 @@ Trên các nền tảng quảng cáo, các mô hình AI tham gia vào các phiê
 
 ### Phân bổ đa kênh
 
-Khách hàng tương tác với một thương hiệu trên nhiều kênh trước khi chuyển đổi. AI gắn các điểm tiếp xúc và phân bổ doanh thu một cách công bằng cho từng kênh — một bài toán mà các mô hình lần chạm cuối đơn giản không giải quyết được.
+Khách hàng tương tác với một thương hiệu trên nhiều kênh trước khi chuyển đổi. AI gắn các điểm tiếp xúc và phân bổ doanh thu một cách công bằng cho từng kênh: một bài toán mà các mô hình lần chạm cuối đơn giản không giải quyết được.
 
 ## Rủi ro
 
@@ -78,8 +78,8 @@ Khách hàng tương tác với một thương hiệu trên nhiều kênh trư�
 
 ### Marketing 2024
 
-Các marketer giành chiến thắng năm 2024 sẽ là những người điều phối các pipeline AI — không phải những người chỉ tạo ra các chiến dịch tĩnh. Kỹ năng quan trọng nhất sẽ là kỹ thuật prompt, phân tích dữ liệu và giám sát đạo đức.
+Các marketer giành chiến thắng năm 2024 sẽ là những người điều phối các pipeline AI: không phải những người chỉ tạo ra các chiến dịch tĩnh. Kỹ năng quan trọng nhất sẽ là kỹ thuật prompt, phân tích dữ liệu và giám sát đạo đức.
 
 ## Kết luận
 
-AI không thay thế các marketer giỏi — nó khuếch đại chúng. Các marketer hiểu cả công cụ và đạo đức của chúng sẽ định hình cách các thương hiệu giao tiếp với khách hàng trong thập kỷ tiếp theo.
+AI không thay thế các marketer giỏi: nó khuếch đại chúng. Các marketer hiểu cả công cụ và đạo đức của chúng sẽ định hình cách các thương hiệu giao tiếp với khách hàng trong thập kỷ tiếp theo.

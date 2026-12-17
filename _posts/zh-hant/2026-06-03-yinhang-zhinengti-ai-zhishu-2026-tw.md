@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "2026 銀行智能體 AI 指數"
 short_name: "sebastienrousseau"
 subtitle: "銀行的智能體 AI 表面上是 AI 問題,本質上是工程問題。模型可以替換,但 OAuth 範圍化的服務帳戶、確定性語意路由器、Open Policy Agent 政策閘、WORM 稽核日誌與經過演練的緊急關閉開關,卻無法替換。"
-excerpt: "面向一級銀行的智能體 AI 工程藍圖:以權限而非智力分級、自第一天起就把每個生產智能體當作 SR 11-7 / SS1/23 模型治理,並打造五大元件的控制平面 —— OAuth 範圍化服務帳戶、確定性語意路由、OPA 策略閘、不可變的 WORM 稽核日誌,以及經過演練的緊急關閉開關 —— 把自主工作流程轉化為可稽核的證據。"
+excerpt: "面向一級銀行的智能體 AI 工程藍圖:以權限而非智力分級、自第一天起就把每個生產智能體當作 SR 11-7 / SS1/23 模型治理,並打造五大元件的控制平面（OAuth 範圍化服務帳戶、確定性語意路由、OPA 策略閘、不可變的 WORM 稽核日誌,以及經過演練的緊急關閉開關）把自主工作流程轉化為可稽核的證據。"
 tags: "智能體 AI, 銀行 AI, AI 治理, 自主工作流程, 模型風險, 可稽核性, ISO 20022, DORA, 後量子密碼學, AI, open source, 雲原生銀行, 平台工程, 主權雲"
 theme-color: "0, 83, 191"
 title: "2026 銀行智能體 AI 指數:量測自主性、治理、可稽核性與業務影響"
@@ -93,14 +93,14 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>別再叫它聊天機器人。</strong> 生產端的基本單位是一條工具呼叫權限受嚴格控管的有界工作流程。真正的工作發生在工作流程之內,而不是在 LLM 之內。</li>
   <li><strong>OSWorld 66.3% 就是當前的可靠度天花板。</strong> 史丹佛 HAI 最貼近企業工具呼叫的基準測試,在結構化任務上仍有三分之一失敗。積極佈署人在迴路是可以接受的;對客戶資金 API 的非監督執行則不行。</li>
-  <li><strong>自主性階梯從 Level 0 走到 Level 4。</strong> Level 5 —— 沒有檢查點的自我編排 —— 在 2026 年的生產級銀行業務中不應該存在。跨多次工具呼叫累積的複合失敗率已經把它排除在外。</li>
+  <li><strong>自主性階梯從 Level 0 走到 Level 4。</strong> Level 5（沒有檢查點的自我編排）在 2026 年的生產級銀行業務中不應該存在。跨多次工具呼叫累積的複合失敗率已經把它排除在外。</li>
   <li><strong>智能體控制平面是五項工程化元件。</strong> OAuth 範圍化的服務帳戶、確定性語意路由(NeMo Guardrails 或同等品)、Open Policy Agent 策略閘、WORM 稽核日誌,以及經過演練的緊急關閉開關。少一個就是稽核缺失。</li>
   <li><strong>SR 11-7 與 PRA SS1/23 早已適用。</strong> 主張「LLM 不算模型」的銀行,在開口爭辯之前就已經輸掉這場監理辯論。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-銀行的智能體 AI 現在表面上是 AI 議題,本質上卻是工程議題。模型可以替換,控制平面不能。2026 年的挑戰不是採用率 —— 劍橋 CCAF 統計已達 52% —— 而是你的銀行今天正在跑的那些自主系統,下一季能不能通過 SR 11-7 檢查。大多數通不過。
+銀行的智能體 AI 現在表面上是 AI 議題,本質上卻是工程議題。模型可以替換,控制平面不能。2026 年的挑戰不是採用率（劍橋 CCAF 統計已達 52%）而是你的銀行今天正在跑的那些自主系統,下一季能不能通過 SR 11-7 檢查。大多數通不過。
 
 ---
 
@@ -108,7 +108,7 @@ site_software: "Static Site Generator, Rust"
 >
 > - **別再叫它聊天機器人。** 生產端的基本單位是一條工具呼叫權限受嚴格控管的有界工作流程。真正的工作發生在工作流程之內,而不是在 LLM 之內。
 > - **OSWorld 66.3% 就是可靠度天花板。** 史丹佛 HAI 最貼近企業工具呼叫的基準測試,在結構化任務上仍有三分之一失敗。這個數字足以支持積極導入人在迴路;但無法支持對任何沾到客戶資金的系統進行非監督執行。
-> - **依權限分類,而非依智力分類。** 自主性階梯從 Level 0(唯讀的 ISDA 條款擷取)走到 Level 4(具強制檢查點的多工具支付修補)。Level 5 —— 沒有檢查點的自我編排 —— 在 2026 年的生產級銀行業務中不應該存在。
+> - **依權限分類,而非依智力分類。** 自主性階梯從 Level 0(唯讀的 ISDA 條款擷取)走到 Level 4(具強制檢查點的多工具支付修補)。Level 5（沒有檢查點的自我編排）在 2026 年的生產級銀行業務中不應該存在。
 > - **智能體控制平面是五項工程化元件,不是一份政策文件。** OAuth 範圍化的服務帳戶、確定性語意路由、Open Policy Agent 策略閘、WORM 稽核日誌,以及經過演練的緊急關閉開關。少一個就是稽核缺失。
 > - **SR 11-7 與 PRA SS1/23 早已適用。** 聯準會已多次澄清,任何輸入到輸出的決策系統都在規範範圍內。主張「LLM 不算模型」的銀行,在開口爭辯之前就已經輸掉這場監理辯論。
 >
@@ -122,7 +122,7 @@ site_software: "Static Site Generator, Rust"
 
 第一,監理機關不再把 LLM 當作新鮮玩意。聯準會已澄清:[SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7:模型風險管理指引")適用於以 LLM 為基礎的決策流程,無論該 LLM 在機構內部是否被歸類為「模型」。PRA 的 [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "監理聲明 SS1/23") 從一開始的範圍就足以納入。歐盟 AI Act 的「高風險」分類涵蓋金融服務業大多數 LLM 用例。「我們不確定這算不算」這種說法,已經沒有立足之地。
 
-第二,基準測試的現實追了上來。史丹佛 HAI 的 2026 年 AI 指數報告指出,OSWorld —— 目前最接近真實企業工具呼叫場景的基準 —— 準確率為 66.3%([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "技術效能章節"))。結構化任務仍有三分之一會失敗。這個數字定義了 2026 年自主性的技術天花板。它高到足以支持在 HITL 監督下進行有界的 Level-3 佈署;但不足以支持對任何沾到客戶資金的 API 進行非監督執行。
+第二,基準測試的現實追了上來。史丹佛 HAI 的 2026 年 AI 指數報告指出,OSWorld（目前最接近真實企業工具呼叫場景的基準）準確率為 66.3%([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "技術效能章節"))。結構化任務仍有三分之一會失敗。這個數字定義了 2026 年自主性的技術天花板。它高到足以支持在 HITL 監督下進行有界的 Level-3 佈署;但不足以支持對任何沾到客戶資金的 API 進行非監督執行。
 
 銀行業需要的智能體 AI 指數,要為 LLM 決策系統做巴塞爾框架對資本所做的事:把「我們有控制」這種口頭主張,逐一工作流程地轉換成可量測、可稽核的證據。
 
@@ -151,12 +151,12 @@ site_software: "Static Site Generator, Rust"
 
 請依照智能體「被允許做什麼」分類,而不是依底層模型「有多聰明」分類。同一個 GPT-5 / Claude 4 / Gemini 3 實例可以同時待在每一個等級;真正的差別在外包覆的那層工程。
 
-- **Level 0 — 觀察。** 對日誌、軌跡或交易具備唯讀存取。智能體呈現樣態或異常,不寫入任何地方。範例:偵測各走廊 `pacs.008` 拒絕率的漂移,並警示營運團隊。
-- **Level 1 — 唯讀檢索。** 從營運系統讀取,輸出結構化內容供人類消費。範例:從交易對手的 ISDA 主協議中擷取 CSA 條款變體,標示出與銀行標準範本的偏離。智能體不會回寫合約倉儲。
-- **Level 2 — 起草供人類提交。** 產生由人類審閱後送出的內容。範例:根據詐欺系統警示加上 KYC 紀錄加上交易軌跡,起草可疑活動報告;BSA 官員閱讀後視情況修改、再提交。記錄系統只看到經人類核可的版本。
-- **Level 3 — 有界工作流程內的執行。** 在外包覆強制執行確定性硬上限的前提下,呼叫生產 API。範例:卡片凍結 API 呼叫,由允許清單政策強制執行 `max-amount-at-risk: 5000 USD`;智能體不能在未經 Level-2 升級的情況下,凍結餘額高於該門檻的關聯卡片。這個上限是寫在策略即程式碼裡,不是寫在提示詞裡 —— 提示詞不是安全邊界。
-- **Level 4 — 帶強制檢查點的多工具編排。** 跨系統執行一連串動作;每一次狀態轉換都被記錄;在下一次工具呼叫之前,檢查點需要人類核可。範例:支付修補工作流程 —— 從死信佇列取出失敗的 `pacs.008` → 透過 SWIFT KYC Registry 查出正確受款人 → 產生修正後的訊息 → 寫入出向佇列 → 由人類核可再送。任一步通不過 schema 驗證,工作流程便停下並建立例外案件。
-- **Level 5 — 自我編排。** 智能體在沒有檢查點核可的情況下自行規劃並執行。**2026 年的生產級銀行工作流程都不應該停在 Level 5。** 這不是成熟度的陳述,而是可靠度的陳述。OSWorld 66.3% 會沿著串接的 API 呼叫複合下去。三次工具呼叫各 66%,端到端成功率剩 29%。五次只剩 13%。別這麼做。
+- **Level 0：觀察。** 對日誌、軌跡或交易具備唯讀存取。智能體呈現樣態或異常,不寫入任何地方。範例:偵測各走廊 `pacs.008` 拒絕率的漂移,並警示營運團隊。
+- **Level 1：唯讀檢索。** 從營運系統讀取,輸出結構化內容供人類消費。範例:從交易對手的 ISDA 主協議中擷取 CSA 條款變體,標示出與銀行標準範本的偏離。智能體不會回寫合約倉儲。
+- **Level 2：起草供人類提交。** 產生由人類審閱後送出的內容。範例:根據詐欺系統警示加上 KYC 紀錄加上交易軌跡,起草可疑活動報告;BSA 官員閱讀後視情況修改、再提交。記錄系統只看到經人類核可的版本。
+- **Level 3：有界工作流程內的執行。** 在外包覆強制執行確定性硬上限的前提下,呼叫生產 API。範例:卡片凍結 API 呼叫,由允許清單政策強制執行 `max-amount-at-risk: 5000 USD`;智能體不能在未經 Level-2 升級的情況下,凍結餘額高於該門檻的關聯卡片。這個上限是寫在策略即程式碼裡,不是寫在提示詞裡：提示詞不是安全邊界。
+- **Level 4：帶強制檢查點的多工具編排。** 跨系統執行一連串動作;每一次狀態轉換都被記錄;在下一次工具呼叫之前,檢查點需要人類核可。範例:支付修補工作流程：從死信佇列取出失敗的 `pacs.008` → 透過 SWIFT KYC Registry 查出正確受款人 → 產生修正後的訊息 → 寫入出向佇列 → 由人類核可再送。任一步通不過 schema 驗證,工作流程便停下並建立例外案件。
+- **Level 5：自我編排。** 智能體在沒有檢查點核可的情況下自行規劃並執行。**2026 年的生產級銀行工作流程都不應該停在 Level 5。** 這不是成熟度的陳述,而是可靠度的陳述。OSWorld 66.3% 會沿著串接的 API 呼叫複合下去。三次工具呼叫各 66%,端到端成功率剩 29%。五次只剩 13%。別這麼做。
 
 ## 智能體控制平面
 
@@ -168,7 +168,7 @@ site_software: "Static Site Generator, Rust"
 
 ### 2. 工具呼叫上的確定性護欄機制
 
-每一次 LLM 工具呼叫,**在**抵達生產 API **之前**,都必須穿過一個確定性語意路由器(NeMo Guardrails、LangChain Guardrails,或同等品)。路由器把意圖比對到一份有限的允許清單;清單以外的呼叫被拒絕並記錄。接著由 JSON-schema 驗證器檢查 payload —— 必填欄位齊全、金額落在區間內、ISO 國別碼合法、受款人 BIC 落在銀行預先核可的交易對手名單上。驗證器要假設最壞情況:`pacs.008` 帶著 `amount: 0` 是模型故障,不是合法交易;送往一個你的制裁過濾尚未為發起客戶分群預先核可的國家的電匯,也一樣。
+每一次 LLM 工具呼叫,**在**抵達生產 API **之前**,都必須穿過一個確定性語意路由器(NeMo Guardrails、LangChain Guardrails,或同等品)。路由器把意圖比對到一份有限的允許清單;清單以外的呼叫被拒絕並記錄。接著由 JSON-schema 驗證器檢查 payload：必填欄位齊全、金額落在區間內、ISO 國別碼合法、受款人 BIC 落在銀行預先核可的交易對手名單上。驗證器要假設最壞情況:`pacs.008` 帶著 `amount: 0` 是模型故障,不是合法交易;送往一個你的制裁過濾尚未為發起客戶分群預先核可的國家的電匯,也一樣。
 
 ### 3. 策略即程式碼
 
@@ -176,7 +176,7 @@ Open Policy Agent(或同等品)坐在驗證器與 API 之間。策略以 Git 版
 
 ### 4. 稽核日誌
 
-不可變的 WORM 儲存 —— S3 Object Lock、Azure Blob 不可變性,或一個帳本式資料庫。每一次呼叫都要捕捉:時間戳、智能體 ID、服務帳戶 ID、系統提示詞雜湊、取回的上下文、LLM 供應商加上模型加上版本、原始 LLM 輸出、解析後的工具呼叫、OPA 裁決、API 回應、下游影響,以及適用情況下的核可人員 UID。紀錄在寫入時即以密碼學簽章。SR 11-7 與 SS1/23 檢查員要的,就是這份日誌。如果你拿不出任一筆決策的完整軌跡,你就沒有一個經模型風險管理的智能體。
+不可變的 WORM 儲存：S3 Object Lock、Azure Blob 不可變性,或一個帳本式資料庫。每一次呼叫都要捕捉:時間戳、智能體 ID、服務帳戶 ID、系統提示詞雜湊、取回的上下文、LLM 供應商加上模型加上版本、原始 LLM 輸出、解析後的工具呼叫、OPA 裁決、API 回應、下游影響,以及適用情況下的核可人員 UID。紀錄在寫入時即以密碼學簽章。SR 11-7 與 SS1/23 檢查員要的,就是這份日誌。如果你拿不出任一筆決策的完整軌跡,你就沒有一個經模型風險管理的智能體。
 
 ### 5. 緊急關閉開關
 
@@ -189,7 +189,7 @@ Open Policy Agent(或同等品)坐在驗證器與 API 之間。策略以 Git 版
 三道防線,套用到智能體:
 
 - **第一道(模型擁有者)。** 記錄智能體的預期用途、訓練與評估資料血緣、系統提示詞架構、工具呼叫允許清單、緊急關閉開關測試結果。負責生產環境的漂移監控。
-- **第二道(MRM 模型風險管理團隊)。** 在生產佈署前驗證智能體。驗證報告涵蓋:供應商釋出的評測分數(MMLU、HumanEval、HellaSwag 有用但不充分)、銀行自有評測分數(從真實營運案例構建的留出評測集 —— 大多數銀行最該補強卻投入不足的就是這塊)、提示詞注入紅隊測試結果、對有客戶影響的工作流程進行偏見與公平性分析,以及一份量化的剩餘風險陳述。
+- **第二道(MRM 模型風險管理團隊)。** 在生產佈署前驗證智能體。驗證報告涵蓋:供應商釋出的評測分數(MMLU、HumanEval、HellaSwag 有用但不充分)、銀行自有評測分數(從真實營運案例構建的留出評測集：大多數銀行最該補強卻投入不足的就是這塊)、提示詞注入紅隊測試結果、對有客戶影響的工作流程進行偏見與公平性分析,以及一份量化的剩餘風險陳述。
 - **第三道(內部稽核)。** 針對抽樣的生產決策,測試控制平面閘控與稽核日誌的完整性。2027 年的稽核循環會跟 2025 年完全不一樣;現在就把預算編出來。
 
 持續監控比單一時點驗證更重要。每週重跑的銀行自有評測組合,會抓到供應商基準測試浮不出來的模型更新退化。OpenAI、Anthropic 與 Google 的釋出節奏比你的驗證節奏快;要嘛你跑持續評估把這個落差關上,要嘛由檢查員開個缺失替你關上。
@@ -200,8 +200,8 @@ Open Policy Agent(或同等品)坐在驗證器與 API 之間。策略以 Git 版
 
 - **每筆完成決策的成本**,含失敗決策的逆轉與修補成本。一個讓 BSA 官員時間減少 40%、卻產生 12% 偽陽性提報的 SAR 起草智能體,是在毀滅價值,不是在創造價值。
 - **被省下的人工接觸次數**,要扣掉控制平面監督與例外處理所新增的人工接觸。重點不是把人類注意力極小化,而是把它重新導向更高槓桿的決策。
-- **逆轉率** —— 智能體執行的動作在 24 小時內被回滾的比例。在 Level-3 工作流程上逆轉率超過 2% 是可靠度問題;超過 5% 是控制平面問題。
-- **稽核軌跡完整性** —— 可從 WORM 日誌完整重建血緣的決策比例。Level-3 與 Level-4 工作流程應該維持在 100%。少一點就是政策層級的失敗,而且會在稽核中浮出來。
+- **逆轉率**：智能體執行的動作在 24 小時內被回滾的比例。在 Level-3 工作流程上逆轉率超過 2% 是可靠度問題;超過 5% 是控制平面問題。
+- **稽核軌跡完整性**：可從 WORM 日誌完整重建血緣的決策比例。Level-3 與 Level-4 工作流程應該維持在 100%。少一點就是政策層級的失敗,而且會在稽核中浮出來。
 
 如果一條工作流程變快了、卻變得更難解釋,指數就應該扣它分。要在監理檢查中失敗,最便宜的方法,就是只衝吞吐量、把軌跡丟掉。
 
@@ -217,7 +217,7 @@ Open Policy Agent(或同等品)坐在驗證器與 API 之間。策略以 Git 版
 
 ### 區域銀行
 
-買,別自建。挑一家供應商,其智能體平台已經具備控制平面的基本元件 —— OAuth 範圍化、OPA 整合、WORM 稽核日誌、經過演練的緊急關閉開關 —— 然後依你自己的 MRM 框架去驗證該平台。打造一個客製化的控制平面是多年期的投資,在區域型規模下並不會產生差異化。把工程產能花在工作流程設計與操作員 UX 上才划算。
+買,別自建。挑一家供應商,其智能體平台已經具備控制平面的基本元件（OAuth 範圍化、OPA 整合、WORM 稽核日誌、經過演練的緊急關閉開關）然後依你自己的 MRM 框架去驗證該平台。打造一個客製化的控制平面是多年期的投資,在區域型規模下並不會產生差異化。把工程產能花在工作流程設計與操作員 UX 上才划算。
 
 ### 金融科技、PSP 與基礎建設供應商
 
@@ -260,9 +260,9 @@ Open Policy Agent(或同等品)坐在驗證器與 API 之間。策略以 Git 版
 - Cambridge Centre for Alternative Finance, (2026). [2026 全球金融服務業 AI 報告 ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 全球金融服務業 AI 報告").
 - Federal Reserve, (2011). [SR 11-7:模型風險管理指引 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7:模型風險管理指引").
 - Prudential Regulation Authority, (2023). [監理聲明 SS1/23:銀行模型風險管理原則 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23:銀行模型風險管理原則").
-- European Commission, (2024). [規則 (EU) 2024/1689 —— AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "規則 (EU) 2024/1689 —— 歐盟 AI Act").
-- NVIDIA, (2024). [NeMo Guardrails 框架 ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails —— 為以 LLM 為基礎的對話系統加上可程式化護欄機制的開源工具組").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent —— 雲端原生環境的策略式控制").
+- European Commission, (2024). [規則 (EU) 2024/1689：AI Act ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "規則 (EU) 2024/1689：歐盟 AI Act").
+- NVIDIA, (2024). [NeMo Guardrails 框架 ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails：為以 LLM 為基礎的對話系統加上可程式化護欄機制的開源工具組").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent：雲端原生環境的策略式控制").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="關於作者"><img alt="Sebastien Rousseau 的肖像" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">資深銀行科技人,長期撰寫應用 AI、支付基礎建設、代幣化貨幣、ISO 20022、後量子安全、雲端原生金融服務與受監理數位市場等主題。</span><span class="author-credentials">在 HSBC 商業與投資銀行、PayPal、Barclays、Shazam、AKQA、Virgin Group 等機構累積 20 年以上經驗。<a href="/about/index.html">完整檔案</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

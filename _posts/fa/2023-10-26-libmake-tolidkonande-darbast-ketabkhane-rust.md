@@ -112,7 +112,7 @@ my_library/
 
 ## قالب‌سازی با Tera
 
-LibMake از موتور قالب [Tera](https://keats.github.io/tera/) — یک نحو شبیه Jinja2 برای Rust — برای رندر کردن همه فایل‌های تولیدشده استفاده می‌کند. هر قالب کل ساختار پیکربندی را به‌عنوان زمینه (context) دریافت می‌کند:
+LibMake از موتور قالب [Tera](https://keats.github.io/tera/)، یک نحو شبیه Jinja2 برای Rust، برای رندر کردن همه فایل‌های تولیدشده استفاده می‌کند. هر قالب کل ساختار پیکربندی را به‌عنوان زمینه (context) دریافت می‌کند:
 
 ```
 {{ name }}            → my_library
@@ -127,12 +127,12 @@ LibMake از موتور قالب [Tera](https://keats.github.io/tera/) — یک 
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-دایرکتوری سفارشی باید ساختار قالب پیش‌فرض (همان نام‌های فایل) را بازتاب دهد. هر فایلی که در دایرکتوری سفارشی موجود باشد، قالب داخلی متناظر را بازنویسی می‌کند؛ فایل‌هایی که در دایرکتوری سفارشی موجود نباشند، به نسخه داخلی بازمی‌گردند. این امکان بازنویسی جزئی را فراهم می‌کند — برای مثال، جایگزین کردن تنها قالب گردش‌کار CI در حالی که قالب‌های پیش‌فرض src/lib.rs و Cargo.toml حفظ می‌شوند.
+دایرکتوری سفارشی باید ساختار قالب پیش‌فرض (همان نام‌های فایل) را بازتاب دهد. هر فایلی که در دایرکتوری سفارشی موجود باشد، قالب داخلی متناظر را بازنویسی می‌کند؛ فایل‌هایی که در دایرکتوری سفارشی موجود نباشند، به نسخه داخلی بازمی‌گردند. این امکان بازنویسی جزئی را فراهم می‌کند: برای مثال، جایگزین کردن تنها قالب گردش‌کار CI در حالی که قالب‌های پیش‌فرض src/lib.rs و Cargo.toml حفظ می‌شوند.
 
 ## پرسش‌های پرتکرار
 
 **LibMake چه تفاوتی با `cargo new --lib` دارد؟**
-`cargo new --lib` یک پروژه کمینه تنها با `Cargo.toml` و `src/lib.rs` (شامل یک بلوک `#[cfg(test)]` واحد) ایجاد می‌کند. LibMake ساختار کامل را تولید می‌کند — آزمون‌های یکپارچگی، بنچمارک‌ها، CI، CONTRIBUTING.md، فایل‌های مجوز دوگانه، و یک src/lib.rs که به‌درستی مستندسازی شده — که به‌جای مقادیر جای‌گیر (placeholder) با فراداده واقعی پروژه پیکربندی شده است.
+`cargo new --lib` یک پروژه کمینه تنها با `Cargo.toml` و `src/lib.rs` (شامل یک بلوک `#[cfg(test)]` واحد) ایجاد می‌کند. LibMake ساختار کامل را تولید می‌کند: آزمون‌های یکپارچگی، بنچمارک‌ها، CI، CONTRIBUTING.md، فایل‌های مجوز دوگانه، و یک src/lib.rs که به‌درستی مستندسازی شده: که به‌جای مقادیر جای‌گیر (placeholder) با فراداده واقعی پروژه پیکربندی شده است.
 
 **آیا می‌توان از LibMake با یک workspace موجود Cargo استفاده کرد؟**
 LibMake یک دایرکتوری crate مستقل تولید می‌کند. برای افزودن crate تولیدشده به یک workspace موجود، مسیر خروجی را به آرایه `members` مربوط به workspace در `Cargo.toml` ریشه اضافه کنید. LibMake فایل‌های موجود workspace را تغییر نمی‌دهد.
@@ -145,9 +145,9 @@ LibMake هر رشته‌ای را برای `--edition` و `--rustversion` می�
 
 ## منابع
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

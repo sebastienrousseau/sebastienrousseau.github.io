@@ -262,12 +262,12 @@ Kíkún `DepGraph` àti sísopọ̀ àsíá `--incremental`. Àwọn àkópọ̀
 
 ## Àwọn Ìtọ́ka
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — atúntò HTML ìṣàn-lọ") ⧉. [Atúntò HTML ìṣàn-lọ, aláìní-àdà tí a dábàá láti rọ́pò ìdarí-ọ̀rọ̀ aláìlera nínú ìpele 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [Àwọn àmì-àṣeyọrí Level AA tí ẹnu-ọ̀nà ìwọlé-fún-gbogbo àkókò-àkópọ̀ ń fipá múlò.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [Àwọn ìwé ìdarí-ewu ICT àti ìdúróṣinṣin tí ìdúró ààbò ń tọ́ka sí.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [Àwòṣe ìjẹ́rìí-àkópọ̀ tí a fojúsùn fún ìjẹ́rìí Level 3 tí a lè fọwọ́sí ní 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — ẹ̀rọ Jinja2 kékeré fún Rust") ⧉. [Ẹ̀rọ ìgbẹ́kẹ̀lé-fúyẹ́ tó rọ́pò Tera tó sì gé igi ìdàpọ̀ kúru.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [Ọ̀nà-àkọsílẹ̀ SBOM tí a gbé jáde lórí àkópọ̀ kọ̀ọ̀kan fún àyẹ̀wò ẹ̀wọ̀n-ìpèsè.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [Ọ̀ranyàn ìwọlé-fún-gbogbo tí ẹnu-ọ̀nà WCAG àkókò-àkópọ̀ ni a ṣe láti tẹ́ lọ́rùn.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: atúntò HTML ìṣàn-lọ") ⧉. [Atúntò HTML ìṣàn-lọ, aláìní-àdà tí a dábàá láti rọ́pò ìdarí-ọ̀rọ̀ aláìlera nínú ìpele 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [Àwọn àmì-àṣeyọrí Level AA tí ẹnu-ọ̀nà ìwọlé-fún-gbogbo àkókò-àkópọ̀ ń fipá múlò.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [Àwọn ìwé ìdarí-ewu ICT àti ìdúróṣinṣin tí ìdúró ààbò ń tọ́ka sí.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [Àwòṣe ìjẹ́rìí-àkópọ̀ tí a fojúsùn fún ìjẹ́rìí Level 3 tí a lè fọwọ́sí ní 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: ẹ̀rọ Jinja2 kékeré fún Rust") ⧉. [Ẹ̀rọ ìgbẹ́kẹ̀lé-fúyẹ́ tó rọ́pò Tera tó sì gé igi ìdàpọ̀ kúru.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [Ọ̀nà-àkọsílẹ̀ SBOM tí a gbé jáde lórí àkópọ̀ kọ̀ọ̀kan fún àyẹ̀wò ẹ̀wọ̀n-ìpèsè.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [Ọ̀ranyàn ìwọlé-fún-gbogbo tí ẹnu-ọ̀nà WCAG àkókò-àkópọ̀ ni a ṣe láti tẹ́ lọ́rùn.]
 
 *Àyẹ̀wò tó gbẹ̀yìn ní July 2026. Ìtúpalẹ̀ àkọ́kọ́ dá lórí àyẹ̀wò kóòdù `static-site-generator` ní v0.0.41; a tọ́ka àwọn orísun, a kò tún wọn ṣe. Àwọn nọ́mbà version àti ipò ẹ̀yà ń yára yí padà, ṣàyẹ̀wò lòdì sí ibi-ìpamọ́ ṣáájú àtúntẹ̀jáde. Licensed under CC-BY-4.0.*

@@ -146,3 +146,6 @@ def test_meta_description_trims_at_a_word_boundary() -> None:
     assert out == "word word word word"
     assert build_speaking._meta_description("x" * 30, limit=10) == "x" * 10
     assert build_speaking._meta_description(" short,  text ") == "short, text"
+    assert bs._meta_description("short") == "short"
+    assert bs._meta_description("alpha beta, gamma", limit=12) == "alpha beta"
+    assert bs._meta_description("abcdefghij.", limit=10) == "abcdefghij"

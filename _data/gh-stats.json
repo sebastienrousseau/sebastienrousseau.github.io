@@ -38,7 +38,7 @@
     {
       "slug": "sebastienrousseau/bankstatementparser",
       "name": "bankstatementparser",
-      "description": "Parse bank statements — CAMT/ISO 20022, PAIN.001, CSV (EN/DE/FR/ES), OFX/QFX, MT940, PDFs (digital + scanned) — into unified Transactions. Deterministic parsers, LLM/vision fallback, Golden Rule + multi-currency + continuity verification, page provenance, dedupe, review, accuracy evals, CLI + REST API. 100% test coverage.",
+      "description": "Parse bank statements: CAMT/ISO 20022, PAIN.001, CSV (EN/DE/FR/ES), OFX/QFX, MT940, PDFs (digital + scanned): into unified Transactions. Deterministic parsers, LLM/vision fallback, Golden Rule + multi-currency + continuity verification, page provenance, dedupe, review, accuracy evals, CLI + REST API. 100% test coverage.",
       "homepage": "http://docs.bankstatementparser.com/",
       "stars": 31,
       "forks": 6,
@@ -106,7 +106,7 @@
     {
       "slug": "sebastienrousseau/hsh",
       "name": "hsh",
-      "description": "Multi-algorithm password hashing for Rust — typed Policy, PHC/MCF storage, auto-rehash on drift across Argon2id/bcrypt/scrypt/PBKDF2, KMS-backed pepper with key versioning, FIPS 140-3 fail-closed contract, hsh CLI, hsh-digest companion (SHA-2/SHA-3/BLAKE3). #![forbid(unsafe_code)] workspace.",
+      "description": "Multi-algorithm password hashing for Rust: typed Policy, PHC/MCF storage, auto-rehash on drift across Argon2id/bcrypt/scrypt/PBKDF2, KMS-backed pepper with key versioning, FIPS 140-3 fail-closed contract, hsh CLI, hsh-digest companion (SHA-2/SHA-3/BLAKE3). #![forbid(unsafe_code)] workspace.",
       "homepage": "https://doc.hshlib.com/",
       "stars": 20,
       "forks": 1,
@@ -123,7 +123,7 @@
     {
       "slug": "sebastienrousseau/cmn",
       "name": "cmn",
-      "description": "121 mathematical, physical, and cryptographic constants for Rust — no_std, WASM, compile-time const, typed runtime lookup, datetime, 15 macros, MIT/Apache-2.0",
+      "description": "121 mathematical, physical, and cryptographic constants for Rust: no_std, WASM, compile-time const, typed runtime lookup, datetime, 15 macros, MIT/Apache-2.0",
       "homepage": "https://cmnlib.com/",
       "stars": 5,
       "forks": 0,
@@ -208,7 +208,7 @@
     {
       "slug": "sebastienrousseau/euxis",
       "name": "euxis",
-      "description": "Ultra-fast open-source code security scanner. Finds vulnerabilities across 8 languages (Rust, Go, Python, JS, TS, Java, C, C++) using SAST + taint analysis + LLM verification — fewer false positives, faster audits. Outputs Sigstore-signed SARIF, SBOM, and OpenVEX bundles for supply-chain compliance.",
+      "description": "Ultra-fast open-source code security scanner. Finds vulnerabilities across 8 languages (Rust, Go, Python, JS, TS, Java, C, C++) using SAST + taint analysis + LLM verification: fewer false positives, faster audits. Outputs Sigstore-signed SARIF, SBOM, and OpenVEX bundles for supply-chain compliance.",
       "homepage": "https://euxis.co",
       "stars": 1,
       "forks": 0,
@@ -242,7 +242,7 @@
     {
       "slug": "sebastienrousseau/serde_yml",
       "name": "serde_yml",
-      "description": "[DEPRECATED] Final release is a thin compatibility shim. RUSTSEC-2025-0068 structurally fixed in 0.0.13. Migrate to a maintained alternative — see MIGRATION.md.",
+      "description": "[DEPRECATED] Final release is a thin compatibility shim. RUSTSEC-2025-0068 structurally fixed in 0.0.13. Migrate to a maintained alternative: see MIGRATION.md.",
       "homepage": "http://doc.serdeyml.com/",
       "stars": 121,
       "forks": 19,
@@ -293,7 +293,7 @@
     {
       "slug": "sebastienrousseau/skeletonic-stylus",
       "name": "skeletonic-stylus",
-      "description": "Lightweight, accessible Stylus library — OKLCH colours, native @layer, CSS Grid + container queries, light-dark(), WCAG 2.2 AA. Sub-5kb core.",
+      "description": "Lightweight, accessible Stylus library: OKLCH colours, native @layer, CSS Grid + container queries, light-dark(), WCAG 2.2 AA. Sub-5kb core.",
       "homepage": "https://skeletonic.com",
       "stars": 3,
       "forks": 2,
@@ -310,7 +310,7 @@
     {
       "slug": "sebastienrousseau/dotfiles",
       "name": "dotfiles",
-      "description": "Declarative dotfiles for macOS, Linux, and WSL — multi-shell parity, sub-second startup, wallpaper-driven themes, SLSA-signed releases, AI/MCP-aware.",
+      "description": "Declarative dotfiles for macOS, Linux, and WSL: multi-shell parity, sub-second startup, wallpaper-driven themes, SLSA-signed releases, AI/MCP-aware.",
       "homepage": "https://doc.dotfiles.io/",
       "stars": 69,
       "forks": 16,

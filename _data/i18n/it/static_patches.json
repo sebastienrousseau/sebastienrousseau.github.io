@@ -1,5 +1,5 @@
 {
-  "_comment": "Italian static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Italian static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">IA generativa, LLM multimodali, voce e modelli vocali — e come stanno ridisegnando le operazioni bancarie, l'assistenza clienti e l'ingegneria di prodotto nelle istituzioni di primo livello.</p>"
+      "<p class=\"newsroom-excerpt\">IA generativa, LLM multimodali, voce e modelli vocali: e come stanno ridisegnando le operazioni bancarie, l'assistenza clienti e l'ingegneria di prodotto nelle istituzioni di primo livello.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Come la cifratura completamente omomorfica rivoluziona la sicurezza dei dati nel banking e nei servizi finanziari, preservando la privacy contro le minacce dell'era quantistica.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Un'analisi dell'articolo MM1 di Apple sui Multimodal Large Language Models — architettura, strategie di pre-training e capacità emergenti.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Un'analisi dell'articolo MM1 di Apple sui Multimodal Large Language Models: architettura, strategie di pre-training e capacità emergenti.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Che tipo di ricerca e pubblicazioni pubblichi\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Coesistono due filoni. I <strong>libri bianchi di settore</strong>, prodotti per organizzazioni come la Emerging Payments Association Asia (EPAA), esaminano le trasformazioni strutturali delle infrastrutture di pagamento — di recente l'impatto del calcolo quantistico crittograficamente rilevante sui rail di regolamento wholesale e in tempo reale. I <strong>rapporti di ricerca applicata</strong> affrontano temi tecnici concreti (ad esempio: riconoscimento vocale in tempo reale con Whisper + Metal Performance Shaders su Apple Silicon) e vengono pubblicati come PDF di acquisto individuale.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Coesistono due filoni. I <strong>libri bianchi di settore</strong>, prodotti per organizzazioni come la Emerging Payments Association Asia (EPAA), esaminano le trasformazioni strutturali delle infrastrutture di pagamento: di recente l'impatto del calcolo quantistico crittograficamente rilevante sui rail di regolamento wholesale e in tempo reale. I <strong>rapporti di ricerca applicata</strong> affrontano temi tecnici concreti (ad esempio: riconoscimento vocale in tempo reale con Whisper + Metal Performance Shaders su Apple Silicon) e vengono pubblicati come PDF di acquisto individuale.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Il calcolo quantistico minaccia le fondamenta crittografiche dei servizi finanziari. I pagamenti — dal tempo reale al regolamento transfrontaliero — dipendono da protezioni che il calcolo quantistico finirà per rendere obsolete. Questo libro bianco EPAA illustra perché il settore deve agire ora."
+      ">Il calcolo quantistico minaccia le fondamenta crittografiche dei servizi finanziari. I pagamenti, dal tempo reale al regolamento transfrontaliero, dipendono da protezioni che il calcolo quantistico finirà per rendere obsolete. Questo libro bianco EPAA illustra perché il settore deve agire ora."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Posso commissionare uno studio o invitarti a una conferenza\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Sì — caso per caso, con selezione preventiva. Gli incarichi vertono sui pagamenti wholesale, sulla migrazione a ISO 20022, sulla crittografia post-quantistica per i servizi finanziari e sull'IA applicata al banking. Gli interventi a conferenze di settore, forum di banche centrali e tavole rotonde di regolatori sono valutati caso per caso. Utilizza il <a href=\"/it/contatti/\">modulo di contatto</a> indicando il tema, il pubblico e il calendario.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Sì: caso per caso, con selezione preventiva. Gli incarichi vertono sui pagamenti wholesale, sulla migrazione a ISO 20022, sulla crittografia post-quantistica per i servizi finanziari e sull'IA applicata al banking. Gli interventi a conferenze di settore, forum di banche centrali e tavole rotonde di regolatori sono valutati caso per caso. Utilizza il <a href=\"/it/contatti/\">modulo di contatto</a> indicando il tema, il pubblico e il calendario.</p></section>"
     ],
     [
       "(<summary[^>]*>Come seguire le nuove pubblicazioni\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>I nuovi articoli e note di ricerca sono annunciati in via prioritaria tramite il <a href=\"/it/rss.xml\">feed RSS</a> del sito e la newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, che copre crittografia post-quantistica, politica delle banche centrali e roadmap di migrazione dei principali schemi di pagamento. Niente spam — solo novità.</p></section>"
+      "\\1<section class=\"qa-a\"><p>I nuovi articoli e note di ricerca sono annunciati in via prioritaria tramite il <a href=\"/it/rss.xml\">feed RSS</a> del sito e la newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, che copre crittografia post-quantistica, politica delle banche centrali e roadmap di migrazione dei principali schemi di pagamento. Niente spam: solo novità.</p></section>"
     ],
     [
       "(<summary[^>]*>Questi progetti sono pronti per la produzione\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -259,7 +259,7 @@
     ],
     [
       "(<summary[^>]*>Posso usare queste librerie in un ambiente bancario regolamentato\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Sì, con le consuete precauzioni. Le librerie sono lavori open source indipendenti e non un prodotto regolamentato. Applica i tuoi processi consueti di supply chain, sicurezza e revisione delle dipendenze — vendoring tramite il tuo mirror interno, scansione SBOM, pinning per Git SHA o impronta crittografica — prima di qualsiasi distribuzione in produzione su infrastruttura di pagamento.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Sì, con le consuete precauzioni. Le librerie sono lavori open source indipendenti e non un prodotto regolamentato. Applica i tuoi processi consueti di supply chain, sicurezza e revisione delle dipendenze (vendoring tramite il tuo mirror interno, scansione SBOM, pinning per Git SHA o impronta crittografica) prima di qualsiasi distribuzione in produzione su infrastruttura di pagamento.</p></section>"
     ],
     [
       "(<summary[^>]*>Offri supporto commerciale o consulenza\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

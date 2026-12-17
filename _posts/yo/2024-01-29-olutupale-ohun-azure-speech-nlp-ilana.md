@@ -88,18 +88,18 @@ site_last_updated: "2024-01-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Audio Analyser jẹ́ irinṣẹ́ Python tí ó ṣí sílẹ̀ tó so Azure Cognitive Services speech-to-text, Text Analytics NLP, àti Translator pọ̀ sínú ètò wẹ́ẹ̀bù CherryPy kan — tó ń yí àwọn gbigbasilẹ ohun pada sí àwọn ìwé afọwọkọ tí a tò, àwọn ìdámọ̀ ìmọ̀lára, àti àwọn ìtumọ̀ èdè laisi dídíwọ̀n sí ìgbẹ́kẹ̀lé ìkùnà ojú-ọjọ́ kọjá Azure SDK."
+excerpt: "Audio Analyser jẹ́ irinṣẹ́ Python tí ó ṣí sílẹ̀ tó so Azure Cognitive Services speech-to-text, Text Analytics NLP, àti Translator pọ̀ sínú ètò wẹ́ẹ̀bù CherryPy kan: tó ń yí àwọn gbigbasilẹ ohun pada sí àwọn ìwé afọwọkọ tí a tò, àwọn ìdámọ̀ ìmọ̀lára, àti àwọn ìtumọ̀ èdè laisi dídíwọ̀n sí ìgbẹ́kẹ̀lé ìkùnà ojú-ọjọ́ kọjá Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Audio Analyser jẹ́ ohun èlò Python tí ó ṣi silẹ tí ó so Azure Cognitive Services pọ̀ — batch speech-to-text, Text Analytics NLP, àti Translator — nípasẹ̀ atọ́kùn wẹ́bù CherryPy tí ó fẹ́rẹ̀ẹ́ fẹ́, tó ń ṣẹ̀dá àwọn ìdánwò tí a ṣètò, àwọn ìwọ̀n ìmọ̀lára, àti àwọn ìtumọ̀ láti àwọn fáìlì ìtẹ̀wé ni àwọn ìdánwò WAV, MP3, OGG, tàbí FLAC.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Audio Analyser jẹ́ ohun èlò Python tí ó ṣi silẹ tí ó so Azure Cognitive Services pọ̀ (batch speech-to-text, Text Analytics NLP, àti Translator) nípasẹ̀ atọ́kùn wẹ́bù CherryPy tí ó fẹ́rẹ̀ẹ́ fẹ́, tó ń ṣẹ̀dá àwọn ìdánwò tí a ṣètò, àwọn ìwọ̀n ìmọ̀lára, àti àwọn ìtumọ̀ láti àwọn fáìlì ìtẹ̀wé ni àwọn ìdánwò WAV, MP3, OGG, tàbí FLAC.</p>
 <p class="post-lead-heading"><strong>Àwọn ohun pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ẹ̀rọ Neural ASR.</strong> Azure Batch Transcription API ń lo àwòṣe àkústíkì CTC/attention tí a dàpọ̀ tí ó ń dé àwọn ìwọ̀n àṣìṣe ọ̀rọ̀ ní ìsàlẹ̀ 6% lórí ọ̀rọ̀ ìgbóhùnsáfẹ́fẹ́ àti ń ṣètìlẹyìn fún diarisation (ìfàwọ̀ sí ẹni tó ń sọ) nípasẹ̀ àmìsí JSON kan ṣoṣo.</li>
   <li><strong>NLP ìpèpè kan ṣoṣo.</strong> Azure Text Analytics API ń dá pada àwọn gbólóhùn pàtàkì, àwọn ohun tí a npè, àwọn ìwọ̀n ìmọ̀lára (rere / búburú / ìdádúró / àwọ̀ pẹ̀lú ìdánimọ̀ fún àmì kọ̀ọ̀kan), àti ìwádìí èdè nínú ìbéèrè HTTP kan ṣoṣo.</li>
-  <li><strong>Olùgbalẹ tí ó fẹ́rẹ̀ẹ́ fẹ́.</strong> Iwọ̀n ~3 MB ti CherryPy ń ṣàkóso gbígbeérù fáìlì, ìpolówó ìdánwò àìmọ̀tọ, àti ìfihàn àpẹẹrẹ nínú ìlànà Python kan ṣoṣo — kò sí ìṣàkóso àpòtí àmúlò tó nílò.</li>
+  <li><strong>Olùgbalẹ tí ó fẹ́rẹ̀ẹ́ fẹ́.</strong> Iwọ̀n ~3 MB ti CherryPy ń ṣàkóso gbígbeérù fáìlì, ìpolówó ìdánwò àìmọ̀tọ, àti ìfihàn àpẹẹrẹ nínú ìlànà Python kan ṣoṣo: kò sí ìṣàkóso àpòtí àmúlò tó nílò.</li>
   <li><strong>Ìtumọ̀ èdè 135.</strong> Azure Translator Neural Machine Translation bo àwọn èdè 135 àti àwọn àfonífojì, tí a lo lẹ́yìn ìdánwò pẹ̀lú ìwádìí èdè àdáwọlé kí àmìsí èdè ìpilẹ̀ṣẹ̀ má jẹ́ dandan.</li>
 </ul>
 <p class="post-lead-related"><strong>Kíkà tó ní ìbámu:</strong> <a href="https://sebastienrousseau.com/2024-02-08-revolutionising-advertising-how-ai-shapes-the-future/">Generative AI nínú Ìpolówó: Amazon Rufus & Meta</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation/">Òfin AI ti EU: Ààtò Ìṣàkóso AI Ìhùwàsí Káàárọ̀ Àgbáyé</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">Ẹ̀rọ Prompt AI 2024: Àwọn Ọgbọ́n Tó Ń Ṣiṣẹ</a>.</p>
@@ -108,9 +108,9 @@ last_reviewed: "2026-05-24"
 
 > **Àkópọ̀ Àgbófinró / Àwọn Ohun Pàtàkì**
 >
-> - **Azure Batch Transcription API** gba àwọn fáìlì ìtẹ̀wé tó to wákàtí 2.5 (WAV/MP3/OGG/FLAC), ń ṣàgbéwọlé wọn lórí ìgbà àìmọ̀tọ, àti ń dá pada `recognizedPhrases` JSON array pẹ̀lú àwọn oludije `nBest` fún gbólóhùn kọ̀ọ̀kan, àwọn ìwọ̀n ìgbẹ́kẹ̀lé, àbájáde tí a ṣètò ìkọ̀wé ìyìpadà bùyì (ITN), àti diarisation àṣàyàn ẹni tó ń sọ — kò sí àjọpọ̀ ìṣàn tó nílò (Microsoft Azure, 2024).
+> - **Azure Batch Transcription API** gba àwọn fáìlì ìtẹ̀wé tó to wákàtí 2.5 (WAV/MP3/OGG/FLAC), ń ṣàgbéwọlé wọn lórí ìgbà àìmọ̀tọ, àti ń dá pada `recognizedPhrases` JSON array pẹ̀lú àwọn oludije `nBest` fún gbólóhùn kọ̀ọ̀kan, àwọn ìwọ̀n ìgbẹ́kẹ̀lé, àbájáde tí a ṣètò ìkọ̀wé ìyìpadà bùyì (ITN), àti diarisation àṣàyàn ẹni tó ń sọ: kò sí àjọpọ̀ ìṣàn tó nílò (Microsoft Azure, 2024).
 > - **Àwọn àwòṣe àkústíkì neural ti Microsoft** dín àwọn ìwọ̀n àṣìṣe ọ̀rọ̀ kù ní nǹkan bí 50% ní àfiwé pẹ̀lú àwọn àgbékalẹ̀ hidden Markov model (HMM) tẹ́lẹ̀ lórí àgbékàlẹ̀ ìjíròrò Switchboard, tó dé ìbáramu pẹ̀lú àwọn akọ̀wé ènìyàn akọṣẹ lórí ìwádìí ìdánwò nà ní ~5.1% WER (Xiong et al., Microsoft Research, 2016/ìmúdójúìwọ̀n 2021).
-> - **Azure Text Analytics** (tó jẹ́ apá Azure AI Language báyìí) ń ṣàgbéwọlé ìkọ̀wé àkọsílẹ̀ nípasẹ̀ yíyọ gbólóhùn pàtàkì, ìmọ̀ ohun tí a npè (NER), ìtúpalẹ̀ ìmọ̀lára pẹ̀lú ìwakùsà ìbí, àti ìwádìí èdè — gbogbo rẹ̀ nínú ìpèpè `analyze_sentiment` tàbí `begin_analyze_actions` kan ṣoṣo pẹ̀lú àtọ́kùn Python SDK.
+> - **Azure Text Analytics** (tó jẹ́ apá Azure AI Language báyìí) ń ṣàgbéwọlé ìkọ̀wé àkọsílẹ̀ nípasẹ̀ yíyọ gbólóhùn pàtàkì, ìmọ̀ ohun tí a npè (NER), ìtúpalẹ̀ ìmọ̀lára pẹ̀lú ìwakùsà ìbí, àti ìwádìí èdè: gbogbo rẹ̀ nínú ìpèpè `analyze_sentiment` tàbí `begin_analyze_actions` kan ṣoṣo pẹ̀lú àtọ́kùn Python SDK.
 > - **CherryPy** pèsè ìpele wẹ́bù: ìtọ́sọ̀nà URL, ìṣàkóso gbígbeérù multipart, ìṣàkóso ìjókòó, àti ìfihàn àpẹẹrẹ Jinja2 nínú ìlànà Python tí ó kéré tó lè ṣiṣẹ́ lórí VM ọ̀kan tí ó din owo láìsí ìdiyẹlé ìṣàkóso.
 > - **Azure Translator NMT** ń wádìí èdè ìpilẹ̀ṣẹ̀ àdáwọlé àti ń túmọ̀ àwọn àkọsílẹ̀ sí èdè àfojúsùn èyíkéyìí nínú àwọn èdè 135, tó ń mú kí ìtúpalẹ̀ NLP tó tẹ̀lé wà ṣiṣẹ́ lórí àwọn ìkọ̀wé àti ìtumọ̀ nínú ìsele pipeline kanna.
 
@@ -122,11 +122,11 @@ last_reviewed: "2026-05-24"
 
 Pipeline ní ìpele márùnún tí ó yàtọ̀:
 
-1. **Gbígbeérù** — olùmúlò fi fáìlì ìtẹ̀wé ránṣẹ́ nípasẹ̀ CherryPy web interface. CherryPy ń tọ́jú fáìlì nínú àkójọ ìgbà díẹ̀ àti ń dá pada ID iṣẹ́.
-2. **Ìdánwò** — Audio Analyser fi fáìlì ránṣẹ́ sí Azure Batch Transcription REST API. Nítorí pé ìdánwò àpò jẹ́ àìmọ̀tọ, ohun èlò ń ṣàgbéwọlé ojúbode ìpele iṣẹ́ ní àkókò àti dúró de ìpele `Succeeded` kí ó tó tẹ̀síwájú.
-3. **NLP** — a fi ìkọ̀wé àkọsílẹ̀ ìgbékalẹ̀ ránṣẹ́ sí Azure AI Language fún yíyọ gbólóhùn pàtàkì, NER, ìtúpalẹ̀ ìmọ̀lára, àti ìwádìí èdè.
-4. **Ìtumọ̀** (àṣàyàn) — tí a bá ṣọ̀ọ̀ sí èdè àfojúsùn, a fi àkọsílẹ̀ ránṣẹ́ sí Azure Translator, àti pé a ń tún ṣe ìtúpalẹ̀ NLP lórí ìkọ̀wé tí a túmọ̀.
-5. **Àbájáde** — a kọ àwọn àbájáde sí ìdánwò àbájáde tí a yàn (JSON, TXT, tàbí SQLite) àti fi hàn nínú CherryPy web UI.
+1. **Gbígbeérù**: olùmúlò fi fáìlì ìtẹ̀wé ránṣẹ́ nípasẹ̀ CherryPy web interface. CherryPy ń tọ́jú fáìlì nínú àkójọ ìgbà díẹ̀ àti ń dá pada ID iṣẹ́.
+2. **Ìdánwò**: Audio Analyser fi fáìlì ránṣẹ́ sí Azure Batch Transcription REST API. Nítorí pé ìdánwò àpò jẹ́ àìmọ̀tọ, ohun èlò ń ṣàgbéwọlé ojúbode ìpele iṣẹ́ ní àkókò àti dúró de ìpele `Succeeded` kí ó tó tẹ̀síwájú.
+3. **NLP**: a fi ìkọ̀wé àkọsílẹ̀ ìgbékalẹ̀ ránṣẹ́ sí Azure AI Language fún yíyọ gbólóhùn pàtàkì, NER, ìtúpalẹ̀ ìmọ̀lára, àti ìwádìí èdè.
+4. **Ìtumọ̀** (àṣàyàn): tí a bá ṣọ̀ọ̀ sí èdè àfojúsùn, a fi àkọsílẹ̀ ránṣẹ́ sí Azure Translator, àti pé a ń tún ṣe ìtúpalẹ̀ NLP lórí ìkọ̀wé tí a túmọ̀.
+5. **Àbájáde**: a kọ àwọn àbájáde sí ìdánwò àbájáde tí a yàn (JSON, TXT, tàbí SQLite) àti fi hàn nínú CherryPy web UI.
 
 Àwọn ìgbẹ́kẹ̀lé àkókò-ìṣiṣẹ́ kan ṣoṣo tó wà lóde àwọn ilé-iṣẹ́ ìkọ̀wé àgbékalẹ̀ Python ni `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, àti `cherrypy`. A ka gbogbo àwọn ìẹ̀rí Azure láti àwọn ìyípadà àyíká.
 
@@ -152,11 +152,11 @@ Azure Speech service batch transcription API (`/speechtotext/v3.0/transcriptions
 
 Array `recognizedPhrases` nínú ìdáhùn ní ohun kan fún gbólóhùn kọ̀ọ̀kan tí a mọ̀. Iforúkọsilẹ̀ kọ̀ọ̀kan ní:
 
-- `nBest[0].confidence` — float láàárín 0 àti 1
-- `nBest[0].lexical` — àwọn ọ̀rọ̀ ìgbékalẹ̀ bí a ṣe sọ wọn
-- `nBest[0].itn` — ìdánwò tí a ṣètò ìkọ̀wé ìyìpadà bùyì (àwọn nọ́mbà, ìjọ, owó tí a gbòòrò)
-- `nBest[0].display` — tí a ṣè fún kíkà, pẹ̀lú àmì ìdásọ̀rọ̀
-- `speaker` — ID ẹni tó ń sọ nọ́mbà onísọ̀rọ̀ nígbà tí a bá fi diarisation ṣiṣẹ́
+- `nBest[0].confidence`: float láàárín 0 àti 1
+- `nBest[0].lexical`: àwọn ọ̀rọ̀ ìgbékalẹ̀ bí a ṣe sọ wọn
+- `nBest[0].itn`: ìdánwò tí a ṣètò ìkọ̀wé ìyìpadà bùyì (àwọn nọ́mbà, ìjọ, owó tí a gbòòrò)
+- `nBest[0].display`: tí a ṣè fún kíkà, pẹ̀lú àmì ìdásọ̀rọ̀
+- `speaker`: ID ẹni tó ń sọ nọ́mbà onísọ̀rọ̀ nígbà tí a bá fi diarisation ṣiṣẹ́
 
 Ìfọwọ́túnṣe **Custom Speech** wà fún àwọn ọ̀rọ̀ àkànṣe-àgbègbè. Gbígbeérù ìwé àtọ̀nà ìpèsè tàbí àkóbá ìmúdójúìwọ̀n (àkójọ àwọn gbólóhùn ìkọ̀wé tí ó ṣojúmọ́ àgbègbè) ń ṣàtúnṣe àwòṣe èdè àti lè dín WER kù ní pàtó lórí àkóónú tó ṣe pàtàkì bíi àwọn ọ̀rọ̀ ọrọ̀ ajé tàbí ìsọ̀rọ̀ ìṣègùn.
 
@@ -217,7 +217,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 Lẹ́yìn ìtumọ̀, Audio Analyser àṣàyàn ń tún ṣe Text Analytics NLP lórí ìkọ̀wé tí a túmọ̀ kí àwọn àbájáde gbólóhùn pàtàkì àti ìmọ̀lára wà ní èdè ìpilẹ̀ṣẹ̀ àti èdè àfojúsùn.
 
-A ṣeto ìyàn àbájáde ìdánwò (JSON, TXT, SQLite) nígbà bẹ̀rẹ̀. Àbájáde SQLite ń tọ́jú ìjókòó ìtúpalẹ̀ kọ̀ọ̀kan gẹ́gẹ́ bí ìlà pẹ̀lú àwọn ọ̀wọ̀n fún ID iṣẹ́, àkókò, èdè ìpilẹ̀ṣẹ̀, àkọsílẹ̀, àkọsílẹ̀ tí a túmọ̀, àwọn ìwọ̀n ìmọ̀lára, àti àwọn gbólóhùn pàtàkì gẹ́gẹ́ bí JSON blob — tó ń mú kí àwọn àbéèrè SQL ṣiṣẹ́ káàkiri àwọn ìjókòó.
+A ṣeto ìyàn àbájáde ìdánwò (JSON, TXT, SQLite) nígbà bẹ̀rẹ̀. Àbájáde SQLite ń tọ́jú ìjókòó ìtúpalẹ̀ kọ̀ọ̀kan gẹ́gẹ́ bí ìlà pẹ̀lú àwọn ọ̀wọ̀n fún ID iṣẹ́, àkókò, èdè ìpilẹ̀ṣẹ̀, àkọsílẹ̀, àkọsílẹ̀ tí a túmọ̀, àwọn ìwọ̀n ìmọ̀lára, àti àwọn gbólóhùn pàtàkì gẹ́gẹ́ bí JSON blob: tó ń mú kí àwọn àbéèrè SQL ṣiṣẹ́ káàkiri àwọn ìjókòó.
 
 ## CherryPy gẹ́gẹ́ bí Ìpele Wẹ́bù
 
@@ -261,12 +261,12 @@ Bẹ́ẹ̀ni. Ìtumọ̀ jẹ́ ìpele pipeline àṣàyàn tí `--target-lang`
 
 ## Àwọn Ìtọ́kasi
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Ohun èlò ìtúpalẹ̀ ọ̀rọ̀ tí Azure ń ṣètìlẹyìn"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Ohun èlò ìtúpalẹ̀ ọ̀rọ̀ tí Azure ń ṣètìlẹyìn"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Nípa òǹkọ̀wé"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

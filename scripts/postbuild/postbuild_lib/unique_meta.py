@@ -7,7 +7,7 @@ Bing Webmaster Tools flagged the site for identical titles and
 descriptions, and the build confirms it: paginated listings repeat their
 first page's title (``Artikel`` five times in ``/de/artikel/page/N/``),
 year archives and static pages share a title across locales whose word
-for it is the same (``Kontakt``, ``文章 — 2025``), and the tag, category
+for it is the same (``Kontakt``, ``文章：2025``), and the tag, category
 and year-archive descriptions are one English sentence reused by every
 locale.
 

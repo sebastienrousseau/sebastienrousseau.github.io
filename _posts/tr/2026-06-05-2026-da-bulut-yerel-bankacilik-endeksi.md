@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Bir şehir silüetine dönüşen devre kartı deseni — bulut-yerel bankacılık için seçilen görsel sicil: bankanın operasyonel dokusuna işlenmiş platform mühendisliği primitifleri."
+banner_alt: "Bir şehir silüetine dönüşen devre kartı deseni: bulut-yerel bankacılık için seçilen görsel sicil: bankanın operasyonel dokusuna işlenmiş platform mühendisliği primitifleri."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "2026 Bulut-Yerel Bankacılık Endeksi"
 short_name: "sebastienrousseau"
-subtitle: "DORA bulut dayanıklılığı denetim aşamasında. 2024-2025 boyunca alınan platform mühendisliği kararları, 2026 denetim döngüsünün incelediği şeydir — Kubernetes asfaltlanmış yollar, Backstage portalı, GitOps, kabulde Open Policy Agent, uçtan uca OpenTelemetry — sınav zamanında değil, dağıtım yapıtı olarak Madde 8 sicil kanıtı üretir."
-excerpt: "DORA denetim aşamasındaki bulut-yerel bankacılık için mühendislik planı. Beş platform mühendisliği primitifi — Kubernetes asfaltlanmış yollar, Backstage portalı, ArgoCD üzerinden GitOps, Open Policy Agent kabulü, uçtan uca OpenTelemetry — Madde 8 sicil kanıtını boru hattının hızında üretir. CTPP'ye bağımlı CIF'ler için BIA türevli RTO hedeflerine karşı yıllık test edilmiş çıkış uygulaması. Egemen-bulut seçenekleri (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) markalama değil, mühendislik kararları olarak ele alınır."
+subtitle: "DORA bulut dayanıklılığı denetim aşamasında. 2024-2025 boyunca alınan platform mühendisliği kararları, 2026 denetim döngüsünün incelediği şeydir (Kubernetes asfaltlanmış yollar, Backstage portalı, GitOps, kabulde Open Policy Agent, uçtan uca OpenTelemetry) sınav zamanında değil, dağıtım yapıtı olarak Madde 8 sicil kanıtı üretir."
+excerpt: "DORA denetim aşamasındaki bulut-yerel bankacılık için mühendislik planı. Beş platform mühendisliği primitifi (Kubernetes asfaltlanmış yollar, Backstage portalı, ArgoCD üzerinden GitOps, Open Policy Agent kabulü, uçtan uca OpenTelemetry) Madde 8 sicil kanıtını boru hattının hızında üretir. CTPP'ye bağımlı CIF'ler için BIA türevli RTO hedeflerine karşı yıllık test edilmiş çıkış uygulaması. Egemen-bulut seçenekleri (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) markalama değil, mühendislik kararları olarak ele alınır."
 tags: "cloud native bankacılık, DORA, platform mühendisliği, bulut dayanıklılığı, egemen bulut, operasyonel dayanıklılık, ISO 20022, kuantum sonrası kriptografi, AI, open source"
 theme-color: "0, 83, 191"
 title: "2026'da Bulut-Yerel Bankacılık Endeksi: DORA, Platform Mühendisliği, Egemen Bulut ve Operasyonel Dayanıklılık"
@@ -88,29 +88,29 @@ site_software: "Statik Site Üreticisi, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> 2026'da bulut-yerel bankacılık hazırlık aşamasında değil, DORA denetim aşamasındadır. Rejim 17 Ocak 2025'ten bu yana yürürlüktedir; 28-44. maddeler kapsamındaki CTPP tanımlama rejimi 2025-2026 boyunca açılmaktadır; AWS, Microsoft (Azure), Google (GCP) ve Salesforce tanımlama perimetresinin içinde ya da yakınındadır; ECB'nin [2026-28 denetim öncelikleri ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28") bulut kesintisi hazırlığı ve tehdit-odaklı sızma testi konularında açık programlara sahiptir. Önemli olan mühendislik çalışması, DORA Madde 8 sicil kanıtını dağıtım boru hattının hızında üreten platform mühendisliği primitifleridir — Kubernetes üzerinde asfaltlanmış yollar artı Backstage artı OPA artı OpenTelemetry — ve güvenilir ikame edilebilirliği belge tiyatrosundan ayıran test edilmiş çıkış uygulama kanıtıdır.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> 2026'da bulut-yerel bankacılık hazırlık aşamasında değil, DORA denetim aşamasındadır. Rejim 17 Ocak 2025'ten bu yana yürürlüktedir; 28-44. maddeler kapsamındaki CTPP tanımlama rejimi 2025-2026 boyunca açılmaktadır; AWS, Microsoft (Azure), Google (GCP) ve Salesforce tanımlama perimetresinin içinde ya da yakınındadır; ECB'nin [2026-28 denetim öncelikleri ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB Banking Supervision priorities 2026-28") bulut kesintisi hazırlığı ve tehdit-odaklı sızma testi konularında açık programlara sahiptir. Önemli olan mühendislik çalışması, DORA Madde 8 sicil kanıtını dağıtım boru hattının hızında üreten platform mühendisliği primitifleridir, Kubernetes üzerinde asfaltlanmış yollar artı Backstage artı OPA artı OpenTelemetry, ve güvenilir ikame edilebilirliği belge tiyatrosundan ayıran test edilmiş çıkış uygulama kanıtıdır.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>DORA bulut dayanıklılığı aktif yaptırım aşamasındadır.</strong> Madde 6 (BİT risk yönetimi çerçevesi), Madde 8 (bilgi sicili + ITS), Madde 18 (4 saatlik olay raporlaması), Madde 26 (TIBER-EU uyumlu TLPT), Madde 28-44 (CTPP rejimi) — tamamı 17 Ocak 2025'ten bu yana yürürlükte. "DORA'ya hazırlanıyoruz" çerçevelemesi iki düzenleyici döngü gerideki bir bakış açısıdır.</li>
+  <li><strong>DORA bulut dayanıklılığı aktif yaptırım aşamasındadır.</strong> Madde 6 (BİT risk yönetimi çerçevesi), Madde 8 (bilgi sicili + ITS), Madde 18 (4 saatlik olay raporlaması), Madde 26 (TIBER-EU uyumlu TLPT), Madde 28-44 (CTPP rejimi): tamamı 17 Ocak 2025'ten bu yana yürürlükte. "DORA'ya hazırlanıyoruz" çerçevelemesi iki düzenleyici döngü gerideki bir bakış açısıdır.</li>
   <li><strong>CTPP tanımlama rejimi açılmaktadır.</strong> AWS, Microsoft (Azure), Google (GCP) ve Salesforce tanımlama perimetresinin içinde veya yakınındadır. Tanımlama, Avrupa Denetim Otoritelerine doğrudan gözetim hakkı verir: bilgi talepleri, yerinde denetimler, denetim önerileri. Bulut sağlayıcı yoğunlaşması artık düzenlenmiş bir denetim metriğidir.</li>
   <li><strong>Platform mühendisliği işletim modeli teslimatıdır.</strong> Beş adlandırılmış çalışma zamanı primitifi: Kubernetes tabanlı asfaltlanmış yollar, Backstage (veya eşdeğeri) geliştirici portalı, ArgoCD veya Flux üzerinden GitOps, kabulde Open Policy Agent, uçtan uca OpenTelemetry. Boru hattının hızındaki kanıt, sınav zamanındaki belge paketlerini yener.</li>
   <li><strong>Egemen bulut mühendislik ürünüdür, marka değildir.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, Google Cloud egemen ortaklıkları (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud ve Gaia-X uyumlu seçenekler, her biri belirli bir Schrems II + DORA Madde 28 + EBA/GL/2019/02 dış kaynak boyutunu ele alır. Hiçbiri anahtar-teslim bir cevap değildir.</li>
-  <li><strong>Test edilmiş çıkış kanıtı farklılaştırıcıdır.</strong> EBA/GL/2019/02 paragraf 81 ve 113-117, ikame edilebilirlik değerlendirmesi ve çıkış stratejisi uygulama kanıtı gerektirir — sadece bir çıkış planı PDF'i değil. Üç aylık masaüstü tatbikat yetersizdir; denetçiler her kritik veya önemli işlev için yılda en az bir uçtan uca çıkış uygulama testi beklemektedir.</li>
-  <li><strong>RTO ve RPO rakamları CIF envanterinden gelir, mühendislik kolaylığından değil.</strong> Her kritik veya önemli işlev (CIF) kademe tabanlı bir RTO / RPO hedefi alır — tipik olarak Kademe 1 için 2sa / 15dk, Kademe 2 için 4sa / 1sa, Kademe 3 için 24sa / 4sa — kurumun iş etki analizinden türetilir, platform ekibinin sunabileceğinden değil.</li>
+  <li><strong>Test edilmiş çıkış kanıtı farklılaştırıcıdır.</strong> EBA/GL/2019/02 paragraf 81 ve 113-117, ikame edilebilirlik değerlendirmesi ve çıkış stratejisi uygulama kanıtı gerektirir: sadece bir çıkış planı PDF'i değil. Üç aylık masaüstü tatbikat yetersizdir; denetçiler her kritik veya önemli işlev için yılda en az bir uçtan uca çıkış uygulama testi beklemektedir.</li>
+  <li><strong>RTO ve RPO rakamları CIF envanterinden gelir, mühendislik kolaylığından değil.</strong> Her kritik veya önemli işlev (CIF) kademe tabanlı bir RTO / RPO hedefi alır (tipik olarak Kademe 1 için 2sa / 15dk, Kademe 2 için 4sa / 1sa, Kademe 3 için 24sa / 4sa) kurumun iş etki analizinden türetilir, platform ekibinin sunabileceğinden değil.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-2026'da bulut-yerel bankacılık DORA denetim aşamasındadır. [Tüzük (AB) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Dijital Operasyonel Dayanıklılık Yasası") 17 Ocak 2025'ten bu yana yürürlüktedir. Madde 28-44 kapsamındaki kritik üçüncü taraf sağlayıcı (CTPP) tanımlama rejimi 2025-2026 boyunca açılmıştır; AWS, Microsoft (Azure), Google (GCP) ve Salesforce tanımlama perimetresinin içinde veya yakınındadır. Avrupa Denetim Otoriteleri (EBA, EIOPA, ESMA), [Bilgi Sicili ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") üzerine nihai RTS ve ITS'leri 2024'te yayımladı. ECB Banking Supervision ekibinin [2026-28 denetim öncelikleri ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") belgesinde bulut kesintisi hazırlığı ve tehdit-odaklı sızma testi konularında açık programları vardır. Kurumsal soru, bulut stratejisinin DORA ile uyumlu olup olmayacağı değil — bu mesele kapanmıştır — kurumun platform mühendisliği primitiflerinin, sınavdan bir hafta önce derlenen PDF'lerde değil, dağıtım boru hattının hızında kanıt üretip üretmediğidir.
+2026'da bulut-yerel bankacılık DORA denetim aşamasındadır. [Tüzük (AB) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Dijital Operasyonel Dayanıklılık Yasası") 17 Ocak 2025'ten bu yana yürürlüktedir. Madde 28-44 kapsamındaki kritik üçüncü taraf sağlayıcı (CTPP) tanımlama rejimi 2025-2026 boyunca açılmıştır; AWS, Microsoft (Azure), Google (GCP) ve Salesforce tanımlama perimetresinin içinde veya yakınındadır. Avrupa Denetim Otoriteleri (EBA, EIOPA, ESMA), [Bilgi Sicili ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") üzerine nihai RTS ve ITS'leri 2024'te yayımladı. ECB Banking Supervision ekibinin [2026-28 denetim öncelikleri ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") belgesinde bulut kesintisi hazırlığı ve tehdit-odaklı sızma testi konularında açık programları vardır. Kurumsal soru, bulut stratejisinin DORA ile uyumlu olup olmayacağı değil, bu mesele kapanmıştır, kurumun platform mühendisliği primitiflerinin, sınavdan bir hafta önce derlenen PDF'lerde değil, dağıtım boru hattının hızında kanıt üretip üretmediğidir.
 
 ---
 
 > **Yönetici Özeti / Temel Çıkarımlar**
 >
 > - **DORA bulut dayanıklılığı 17 Ocak 2025'ten bu yana aktif yaptırımdadır.** Madde 6, 8, 18, 26 ve 28-44 tamamen yürürlüktedir. İlk sınav dalgasından denetim bulguları 2025 4. çeyrekte ulaştı. "Hazırlık" çerçevelemesi iki döngü gerideki bir bakış açısıdır.
-> - **CTPP tanımlama rejimi açılmaktadır.** AWS, Microsoft, Google, Salesforce — içinde veya yakınında. Tanımlama, ESA'lara bilgi talepleri, yerinde denetimler ve denetim önerileri dahil doğrudan gözetim hakları verir.
+> - **CTPP tanımlama rejimi açılmaktadır.** AWS, Microsoft, Google, Salesforce: içinde veya yakınında. Tanımlama, ESA'lara bilgi talepleri, yerinde denetimler ve denetim önerileri dahil doğrudan gözetim hakları verir.
 > - **Platform mühendisliği teslimattır.** Kubernetes asfaltlanmış yollar (EKS / AKS / GKE / OpenShift), Backstage tarzı geliştirici portalı, GitOps (ArgoCD veya Flux), kabulde Open Policy Agent, uçtan uca OpenTelemetry. Beş adlandırılmış primitif; eksik olan her şey bir bulgudur.
-> - **Egemen bulut mühendisliktir, markalama değildir.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — her biri belirli bir Schrems II + DORA Madde 28 boyutunu ele alır; hiçbiri anahtar-teslim bir cevap değildir.
+> - **Egemen bulut mühendisliktir, markalama değildir.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: her biri belirli bir Schrems II + DORA Madde 28 boyutunu ele alır; hiçbiri anahtar-teslim bir cevap değildir.
 > - **Test edilmiş çıkış kanıtı gereklidir.** EBA/GL/2019/02 paragraf 81 ve 113-117. Üç aylık masaüstü tatbikat yetersizdir; denetçiler her kritik veya önemli işlev için yıllık uçtan uca çıkış uygulama testi bekler.
 > - **CIF envanterinden RTO / RPO.** Kademe 1: 2sa / 15dk. Kademe 2: 4sa / 1sa. Kademe 3: 24sa / 4sa. İş etki analizinden türetilir, platform ekibi kapasitesinden değil.
 >
@@ -120,7 +120,7 @@ site_software: "Statik Site Üreticisi, Rust"
 
 2026'da "hazırlık" çerçevelemesinin yanlış olmasının üç nedeni.
 
-**Birincisi, takvim.** DORA Aralık 2022'de yayımlandı. 24 aylık uygulama dönemi 17 Ocak 2025'te kapandı. ESA'ların nihai RTS ve ITS'leri — CTPP tanımlaması için kullanılan Bilgi Sicili üzerine ITS dahil — 2024 boyunca yayımlandı. İlk denetim sınav dalgası 2025 boyunca yürütüldü; Madde 6 BİT risk yönetimi çerçevesi tamlığı ve Madde 8 sicil mutabakatı üzerine bulgular, 2025 4. çeyrekte birden fazla 1. kademe kurumda ortaya çıktı.
+**Birincisi, takvim.** DORA Aralık 2022'de yayımlandı. 24 aylık uygulama dönemi 17 Ocak 2025'te kapandı. ESA'ların nihai RTS ve ITS'leri, CTPP tanımlaması için kullanılan Bilgi Sicili üzerine ITS dahil, 2024 boyunca yayımlandı. İlk denetim sınav dalgası 2025 boyunca yürütüldü; Madde 6 BİT risk yönetimi çerçevesi tamlığı ve Madde 8 sicil mutabakatı üzerine bulgular, 2025 4. çeyrekte birden fazla 1. kademe kurumda ortaya çıktı.
 
 **İkincisi, CTPP tanımlama rejimi.** Madde 31, kritik üçüncü taraf sağlayıcı olarak tanımlanma kriterlerini belirler: arıza durumunda sistemik etki, sağlanan hizmetlerin kritikliği, hizmetlerin ölçeği ve karmaşıklığı, ikame edilebilirlik. ESA'lar sicili tutar ve tanımlama kararlarını yayımlar. AWS, Microsoft (Azure), Google (GCP) ve Salesforce, üye devlete göre finansal hizmetler pazar payına bağlı olarak tanımlama perimetresinin içinde veya yakınındadır. Tanımlama, baş gözetmene (her sağlayıcı için tahsis edilen ESA'lardan biri) doğrudan gözetim yetkisi verir: Madde 37 kapsamında bilgi talepleri, Madde 38 kapsamında yerinde denetimler, Madde 35 kapsamında öneriler ve Madde 41 kapsamında kamuya açıklama rejimi. Bu CTPP'ler üzerinden denetlenen bankalar, bu tanımlanmış bağımlılığı nasıl yönettiklerine ilişkin karşılık gelen denetim beklentilerine tabidir.
 
@@ -144,11 +144,11 @@ site_software: "Statik Site Üreticisi, Rust"
 | Sinyal | Bankalar İçin Anlamı | Kaynak |
 |---|---|---|
 | **DORA 17 Oca 2025'ten bu yana aktif yaptırımda** | İlk dalga denetim bulguları 2025 4. çeyrekte ulaştı; ikinci dalga bulguları 2026 2. yarısı boyunca bekleniyor | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **CTPP tanımlaması 2025-2026 boyunca açılıyor** | AWS, Microsoft, Google, Salesforce perimetrenin içinde veya yakınında; tanımlama ESA'lara doğrudan gözetim hakları verir | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight") |
+| **CTPP tanımlaması 2025-2026 boyunca açılıyor** | AWS, Microsoft, Google, Salesforce perimetrenin içinde veya yakınında; tanımlama ESA'lara doğrudan gözetim hakları verir | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight") |
 | **ECB 2026-28 denetim öncelikleri bulut kesintisini açıkça adlandırıyor** | Modellenmiş denetim senaryoları, sürekli tanımlanmış-CTPP kesintisini soğurma yeteneğini test eder | [ECB Banking Supervision ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") |
 | **TIBER-EU, DORA Madde 26 ile uyumlu** | TLPT kapsamı, bulutta barındırılan hizmetler dahil kritik / önemli işlevleri kapsar | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **EBA dış kaynak kullanımı kılavuzları (EBA/GL/2019/02), DORA Madde 28 ile birbirine kenetlenir** | Asli mevcudiyet (¶64), ikame edilebilirlik değerlendirmesi (¶81), çıkış stratejisi (¶113-117) — denetçilerin gerçekten test ettiği paragraflar | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
-| **AB Bulut Hizmetleri Şeması (EUCS) taslağı ilerliyor** | AB Siber Güvenlik Yasası kapsamındaki gelecekteki egemen-bulut sertifikasyon şeması; ENISA tarafından yayımlanan taslak | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Cybersecurity Scheme for Cloud Services") |
+| **EBA dış kaynak kullanımı kılavuzları (EBA/GL/2019/02), DORA Madde 28 ile birbirine kenetlenir** | Asli mevcudiyet (¶64), ikame edilebilirlik değerlendirmesi (¶81), çıkış stratejisi (¶113-117): denetçilerin gerçekten test ettiği paragraflar | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
+| **AB Bulut Hizmetleri Şeması (EUCS) taslağı ilerliyor** | AB Siber Güvenlik Yasası kapsamındaki gelecekteki egemen-bulut sertifikasyon şeması; ENISA tarafından yayımlanan taslak | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Cybersecurity Scheme for Cloud Services") |
 
 ## Platform Mühendisliği: Beş Adlandırılmış Primitif
 
@@ -156,15 +156,15 @@ site_software: "Statik Site Üreticisi, Rust"
 
 ### 1. Kubernetes Tabanlı Asfaltlanmış Yollar
 
-Her CIF yönetilen bir Kubernetes platformunda çalışır — tanımlanmış bir CTPP'de EKS, AKS, GKE veya OpenShift ya da satıcı tarafından yönetilen bir alternatif. Platform ekibi, kontrollü sapma ile tek bir altın küme deseni işletir: belgelenmiş bir temel görüntüden düğümler; takım başına ad alanı izolasyonu; pod-güvenlik-standartları-kısıtlanmış profil; ağ politikaları; hizmetler arası kimlik doğrulama ve gözlemlenebilirlik için hizmet ağı enjeksiyonu (Istio veya Linkerd). Yeni hizmetler, Madde 8 sicil girişini bir dağıtım yapıtı olarak üreten şablonlu bir dahil etme iş akışı aracılığıyla asfaltlanmış yola katılır.
+Her CIF yönetilen bir Kubernetes platformunda çalışır: tanımlanmış bir CTPP'de EKS, AKS, GKE veya OpenShift ya da satıcı tarafından yönetilen bir alternatif. Platform ekibi, kontrollü sapma ile tek bir altın küme deseni işletir: belgelenmiş bir temel görüntüden düğümler; takım başına ad alanı izolasyonu; pod-güvenlik-standartları-kısıtlanmış profil; ağ politikaları; hizmetler arası kimlik doğrulama ve gözlemlenebilirlik için hizmet ağı enjeksiyonu (Istio veya Linkerd). Yeni hizmetler, Madde 8 sicil girişini bir dağıtım yapıtı olarak üreten şablonlu bir dahil etme iş akışı aracılığıyla asfaltlanmış yola katılır.
 
 ### 2. Backstage Tarzı Geliştirici Portalı
 
-Merkezi bir geliştirici portalı — Spotify'ın açık kaynaklı [Backstage ⧉](https://backstage.io/ "Backstage developer portal") referans uygulamadır, çeşitli kurumsal alternatifleri vardır — neyin nerede çalıştığı için kayıt sistemi sağlar. Katalog her hizmeti, sahibini, bağımlılığını, kritiklik sınıflandırmasını, çalıştırma kılavuzunu, nöbet rotasyonunu listeler. Portal, Madde 8 sicili ile birbirine kenetlenir: her katalog girişi bir sicil girişine eşlenir; sicil referansları olmayan girişler CI arızasını tetikler; katalog mevcudiyeti olmayan sicil girişleri denetçiyi önceleyen uyarıları tetikler.
+Merkezi bir geliştirici portalı: Spotify'ın açık kaynaklı [Backstage ⧉](https://backstage.io/ "Backstage developer portal") referans uygulamadır, çeşitli kurumsal alternatifleri vardır: neyin nerede çalıştığı için kayıt sistemi sağlar. Katalog her hizmeti, sahibini, bağımlılığını, kritiklik sınıflandırmasını, çalıştırma kılavuzunu, nöbet rotasyonunu listeler. Portal, Madde 8 sicili ile birbirine kenetlenir: her katalog girişi bir sicil girişine eşlenir; sicil referansları olmayan girişler CI arızasını tetikler; katalog mevcudiyeti olmayan sicil girişleri denetçiyi önceleyen uyarıları tetikler.
 
 ### 3. ArgoCD veya Flux Üzerinden GitOps Dağıtımı
 
-Üretim dağıtımı bir GitOps denetleyicisi aracılığıyla yürür — 2026'da ArgoCD veya Flux üretim standardıdır — bu, Git-versiyonlu bildirimsel durumu çalışan kümeyle uzlaştırır. Manuel `kubectl apply` devre dışıdır; üretime tek yol birleştirilmiş bir çekme isteğidir. Git deposu denetim günlüğüdür; "X hizmetinin Y tarihindeki yapılandırmasını gösterin" diyen denetçiler bir ekran görüntüsü değil, bir Git etiketi alır.
+Üretim dağıtımı bir GitOps denetleyicisi aracılığıyla yürür, 2026'da ArgoCD veya Flux üretim standardıdır, bu, Git-versiyonlu bildirimsel durumu çalışan kümeyle uzlaştırır. Manuel `kubectl apply` devre dışıdır; üretime tek yol birleştirilmiş bir çekme isteğidir. Git deposu denetim günlüğüdür; "X hizmetinin Y tarihindeki yapılandırmasını gösterin" diyen denetçiler bir ekran görüntüsü değil, bir Git etiketi alır.
 
 ### 4. Kabulde Open Policy Agent
 
@@ -172,7 +172,7 @@ Open Policy Agent (OPA), platform politikasını uygulayan küme kabul zincirind
 
 ### 5. Uçtan Uca OpenTelemetry
 
-Her hizmet OpenTelemetry izleri, metrikleri ve günlükleri yayar. Platform ekibi merkezi bir gözlemlenebilirlik boru hattı işletir — tipik olarak izler için Tempo veya Jaeger, metrikler için Prometheus, günlükler için Loki veya OpenSearch — bu, uçtan uca CIF sağlığını, bağımlılık eşlemesini ve olay-sınıflandırma girdilerini ortaya çıkarır. 4 saatlik Madde 18 sınıflandırma penceresi tespitle başlar; OTel boru hattı, tespitten sınıflandırmaya giden yolu bir triyaj toplantısına değil, sorgulanabilir bir aramaya kısaltır.
+Her hizmet OpenTelemetry izleri, metrikleri ve günlükleri yayar. Platform ekibi merkezi bir gözlemlenebilirlik boru hattı işletir (tipik olarak izler için Tempo veya Jaeger, metrikler için Prometheus, günlükler için Loki veya OpenSearch) bu, uçtan uca CIF sağlığını, bağımlılık eşlemesini ve olay-sınıflandırma girdilerini ortaya çıkarır. 4 saatlik Madde 18 sınıflandırma penceresi tespitle başlar; OTel boru hattı, tespitten sınıflandırmaya giden yolu bir triyaj toplantısına değil, sorgulanabilir bir aramaya kısaltır.
 
 ## Markalama Değil, Mühendislik Olarak Egemen Bulut
 
@@ -217,21 +217,21 @@ Her kritik veya önemli işlev, kurumun iş etki analizinden türetilen bir kade
 | **Kademe 3 (önemli)** | Raporlama ve düzenleyici sunum, müşteriye yönelik bilgi tabanları, dahili işbirliği platformları | 24 saat | 4 saat |
 | **Kademe 4 (kritik-olmayan)** | Dahili İK sistemleri, pazarlama araçları, müşteriye-yönelik-olmayan raporlama | 72 saat | 24 saat |
 
-Bu rakamlar gösterge niteliğindedir — kurumun BIA'sı kendi rakamlarını üretir. Platform mühendisliği teslimatı, BIA türevli hedefleri karşılamak için regresyon-testli bir yetenektir, hizmet başına otomatik DR testi ile kanıtlanır ve CTPP'ye bağımlı CIF'ler için yıllık çıkış uygulama testi ile doğrulanır.
+Bu rakamlar gösterge niteliğindedir: kurumun BIA'sı kendi rakamlarını üretir. Platform mühendisliği teslimatı, BIA türevli hedefleri karşılamak için regresyon-testli bir yetenektir, hizmet başına otomatik DR testi ile kanıtlanır ve CTPP'ye bağımlı CIF'ler için yıllık çıkış uygulama testi ile doğrulanır.
 
 ## Bunun Banka Türüne Göre Anlamı
 
 ### Küresel Sistemik Önemde Bankalar
 
-Zor problem, iş kolları arasında ölçektir: binlerce hizmet, yüzlerce CIF, ürünler, yargı bölgeleri ve dayanıklılık profilleri arasında birden fazla tanımlanmış-CTPP maruziyeti. Yatırım, iş-kolu başına özel inşaat olmadan Madde 8 sicil mutabakatını, CTPP yoğunlaşma haritasını ve CIF-bazında çıkış-uygulama yeteneğini üreten merkezi platform mühendisliği yeteneğidir — Kubernetes asfaltlanmış yollar, Backstage portalı, GitOps, OPA, OTel.
+Zor problem, iş kolları arasında ölçektir: binlerce hizmet, yüzlerce CIF, ürünler, yargı bölgeleri ve dayanıklılık profilleri arasında birden fazla tanımlanmış-CTPP maruziyeti. Yatırım, iş-kolu başına özel inşaat olmadan Madde 8 sicil mutabakatını, CTPP yoğunlaşma haritasını ve CIF-bazında çıkış-uygulama yeteneğini üreten merkezi platform mühendisliği yeteneğidir: Kubernetes asfaltlanmış yollar, Backstage portalı, GitOps, OPA, OTel.
 
 ### Evrensel ve Orta Ölçekli Bankalar
 
-Platform mühendisliği yatırımı bu kademede haklıdır ancak kapsam kısıtlıdır: en yüksek-kritiklikteki iki veya üç CIF'i seçin, onların etrafında asfaltlanmış-yol desenini inşa edin, eski mülkün orta vade için mevcut kontrollerle devam etmesini kabul edin. Denetim konumlandırması, platform genişliğinden daha önemlidir — DORA Madde 8 sicil bütünlüğünü ve ilk üç CIF için test edilmiş çıkışı kanıtlayabilmek, denetçinin birincil endişelerini karşılar.
+Platform mühendisliği yatırımı bu kademede haklıdır ancak kapsam kısıtlıdır: en yüksek-kritiklikteki iki veya üç CIF'i seçin, onların etrafında asfaltlanmış-yol desenini inşa edin, eski mülkün orta vade için mevcut kontrollerle devam etmesini kabul edin. Denetim konumlandırması, platform genişliğinden daha önemlidir: DORA Madde 8 sicil bütünlüğünü ve ilk üç CIF için test edilmiş çıkışı kanıtlayabilmek, denetçinin birincil endişelerini karşılar.
 
 ### Bölgesel ve Daha Küçük Bankalar
 
-Dahili inşa yerine satıcı seçimi. Kubernetes-yerel mimarisi belgelenen, Madde 8 sicil entegrasyonu yerleşik olan ve DORA Madde 28 sözleşmesel içerik taahhütleri açık olan bir bankacılık-platform satıcısı seçin. Dahili mühendislik yeteneği yapılandırma, izleme ve olay müdahalesi etrafındadır — platform inşası değil.
+Dahili inşa yerine satıcı seçimi. Kubernetes-yerel mimarisi belgelenen, Madde 8 sicil entegrasyonu yerleşik olan ve DORA Madde 28 sözleşmesel içerik taahhütleri açık olan bir bankacılık-platform satıcısı seçin. Dahili mühendislik yeteneği yapılandırma, izleme ve olay müdahalesi etrafındadır: platform inşası değil.
 
 ### Bankalara Hizmet Veren Fintech'ler, PSP'ler ve SaaS Sağlayıcıları
 
@@ -239,7 +239,7 @@ Dahili inşa yerine satıcı seçimi. Kubernetes-yerel mimarisi belgelenen, Madd
 
 ## Sonuç
 
-DORA bulut dayanıklılığı denetim aşamasındadır. 2024-2025 boyunca alınan platform mühendisliği kararları, 2026 denetim döngüsünün incelediği şeydir. 2026-2028'de ECB ve EBA'ya inandırıcı görünen kurumlar, Backstage tarzı portallar ve Open Policy Agent kabulü altında GitOps dağıtımı ile uçtan uca OpenTelemetry altında Kubernetes asfaltlanmış yollar çalıştıranlardır — Madde 8 sicil kanıtını bir dağıtım yapıtı olarak ve test edilmiş çıkış-uygulama kanıtını yıllık bir döngü olarak üretirler, bir denetim talebi yanıtı olarak değil.
+DORA bulut dayanıklılığı denetim aşamasındadır. 2024-2025 boyunca alınan platform mühendisliği kararları, 2026 denetim döngüsünün incelediği şeydir. 2026-2028'de ECB ve EBA'ya inandırıcı görünen kurumlar, Backstage tarzı portallar ve Open Policy Agent kabulü altında GitOps dağıtımı ile uçtan uca OpenTelemetry altında Kubernetes asfaltlanmış yollar çalıştıranlardır: Madde 8 sicil kanıtını bir dağıtım yapıtı olarak ve test edilmiş çıkış-uygulama kanıtını yıllık bir döngü olarak üretirler, bir denetim talebi yanıtı olarak değil.
 
 Bu yatırımları yapmayan kurumlar, ikinci tur ulaşmadan önce ikinci hat uyum ekiplerinin ilk tur denetim bulgularını soğurup soğuramayacağını keşfedecek.
 
@@ -269,9 +269,9 @@ Tanımlanmış bir CTPP'ye bağımlı CIF başına yıllık uçtan uca çıkış
 
 ## Kaynaklar
 
-- Avrupa Birliği, (2022). [Tüzük (AB) 2022/2554 — Dijital Operasyonel Dayanıklılık Yasası (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- Avrupa Bankacılık Otoritesi, (2019). [EBA/GL/2019/02 — Dış kaynak düzenlemeleri kılavuzu ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
-- Avrupa Bankacılık Otoritesi, (2026). [Dijital Operasyonel Dayanıklılık Yasası ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight").
+- Avrupa Birliği, (2022). [Tüzük (AB) 2022/2554: Dijital Operasyonel Dayanıklılık Yasası (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- Avrupa Bankacılık Otoritesi, (2019). [EBA/GL/2019/02: Dış kaynak düzenlemeleri kılavuzu ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
+- Avrupa Bankacılık Otoritesi, (2026). [Dijital Operasyonel Dayanıklılık Yasası ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight").
 - Avrupa Denetim Otoriteleri, (2024). [DORA Kapsamında Bilgi Sicili Üzerine ITS Nihai Raporu ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Denetim öncelikleri 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB priorities 2026-28").
 - Avrupa Merkez Bankası, (2024). [TIBER-EU çerçevesi ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

@@ -12,7 +12,7 @@ gate failed `main` with
 
 while https://sebastienrousseau.com was serving exactly such a tag.
 
-Retrying turns the race into a real signal — a genuine regression fails every
+Retrying turns the race into a real signal: a genuine regression fails every
 attempt, a propagation lag resolves on a later one. These tests pin both
 directions, plus the property that a clean first attempt costs no delay.
 """

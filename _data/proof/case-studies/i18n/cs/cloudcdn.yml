@@ -1,5 +1,5 @@
-title: "CloudCDN — open-source plán pro edge nativně připravený na AI"
-banner_alt: "Edge infrastruktura nativně připravená na AI — symbolizuje zero-trust MCP bránu, atomické omezování rychlosti přes Durable Objects a perimetr s WebAuthn passkeys, který CloudCDN dodává jako referenční implementaci"
+title: "CloudCDN: open-source plán pro edge nativně připravený na AI"
+banner_alt: "Edge infrastruktura nativně připravená na AI: symbolizuje zero-trust MCP bránu, atomické omezování rychlosti přes Durable Objects a perimetr s WebAuthn passkeys, který CloudCDN dodává jako referenční implementaci"
 sector: "Open-source · Edge · AI infrastruktura"
 role: "Autor a správce projektu"
 status: "Produkční nasazení, aktivně udržováno"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "Open-source referenční implementace, kterou si bezpečnostní tým může
-  přečíst, forkovat a podepsat — místo marketingového PDF. Atomické
+  přečíst, forkovat a podepsat: místo marketingového PDF. Atomické
   omezování rychlosti přes Durable Objects, perimetr s WebAuthn, důkaz
   původu SLSA L3."
 
@@ -24,7 +24,7 @@ problem: >
   S tím, jak AI agenti a MCP nástroje začínají ve velkém volat edge API,
   potřebují banky perimetr, který přežije autonomní provoz, aniž by
   obětoval auditní důkazy úrovně DORA. Stávající CDN nabízejí buď
-  marketingová prohlášení, nebo neprůhledné plány — ani jedno nevytvoří
+  marketingová prohlášení, nebo neprůhledné plány: ani jedno nevytvoří
   referenční implementaci, kterou by si bezpečnostní tým mohl přečíst,
   forkovat a podepsat.
 
@@ -42,7 +42,7 @@ rigour:
   - metric: "Důkaz původu dodavatelského řetězce"
     value: "Důkaz původu sestavení SLSA Level 3 + podepsání Sigstore"
   - metric: "Dodané MCP nástroje"
-    value: "42 nástrojů — každé volání auditně logováno se strukturovanými důkazy"
+    value: "42 nástrojů: každé volání auditně logováno se strukturovanými důkazy"
   - metric: "Omezování rychlosti"
     value: "Atomické Durable Objects (žádné race conditions, žádné dvojí započtení)"
   - metric: "Autentizace"
@@ -51,5 +51,5 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "Představeno v článku z 11. 6. 2026: CloudCDN — An Open-Source Blueprint for the AI-Native Edge"
+  - "Představeno v článku z 11. 6. 2026: CloudCDN, An Open-Source Blueprint for the AI-Native Edge"
   - "Mapováno na DORA článek 5, BCBS 239, operační riziko Basel III"

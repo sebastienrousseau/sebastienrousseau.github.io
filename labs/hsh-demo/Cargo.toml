@@ -26,7 +26,7 @@ codegen-units = 1
 strip = true
 
 [package.metadata.wasm-pack.profile.release]
-# Skip wasm-opt — wasm-pack's bundled binary doesn't grok the bulk-memory
+# Skip wasm-opt: wasm-pack's bundled binary doesn't grok the bulk-memory
 # instructions modern rustc emits. The release profile above (opt-level=z,
 # lto, codegen-units=1, strip) already produces a compact bundle.
 wasm-opt = false

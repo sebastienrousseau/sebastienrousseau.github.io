@@ -84,7 +84,7 @@ ISO/IEC தொழில்நுட்பக் குழு 307 (TC 307) பர
 | **ISO/IEC TC 307 முன்னேற்றம்** | ISO/TR தொழில்நுட்ப அறிக்கைகளிலிருந்து முறையான சான்றளிப்பு திட்டங்களுக்கு மாற்றம் | பரவலாக்கப்பட்ட லெட்ஜர் இயந்திரங்களை சான்றளிப்பதற்கான முதல் தரப்படுத்தப்பட்ட கட்டமைப்பை நிறுவுகிறது | **ISO/IEC JTC 1 / SC 44** (பரவலாக்கப்பட்ட லெட்ஜர் தொழில்நுட்பங்கள்) |
 | **Project Agorá முன்மாதிரி கட்டம்** | 40+ பங்கேற்கும் வணிக வங்கிகள்; டோக்கனைஸ்டு வைப்புகளின் ஒருங்கிணைந்த லெட்ஜர் சோதனை | எல்லை-கடந்த அழிப்பை செய்தியனுப்பலிலிருந்து (SWIFT) அணு டோக்கனைஸ்டு தீர்வுக்கு மாற்றுகிறது | **சர்வதேச தீர்வுக்கான வங்கி (BIS) புதுமை மையம்** |
 | **DORA பிரிவு 30 மூன்றாம்-தரப்பு தணிக்கை** | 100% முனை வழங்குநர்கள் மற்றும் உள்கட்டமைப்பு புரவலர்கள் பாதுகாப்பு அளவுகோல்களுக்கு எதிராக தணிக்கை செய்யப்படுகின்றனர் | "நிழல் சரிபார்ப்பாளர் முனைகளை" அகற்றுகிறது; முழு விநியோகச்சங்கிலி வெளிப்படைத்தன்மையை கட்டாயப்படுத்துகிறது | **ஐரோப்பிய மேற்பார்வை அதிகாரிகள் (ESA)** |
-| **ISO/IEC 42001 (AI ஆளுகை)** | குறியாக்கவியல் ரீதியாக மாற்றமுடியாதாக்கப்பட்ட AI மாதிரி மற்றும் பயிற்சி பதிவுகள் செயின்-மீது | இயந்திர கற்றலுக்கான மாறாத சாட்சிய லெட்ஜராக ("தணிக்கை முதுகெலும்பு") பிளாக்செயினைப் பயன்படுத்துகிறது | **ISO/IEC 42001:2023** (தகவல் தொழில்நுட்பம் — செயற்கை நுண்ணறிவு) |
+| **ISO/IEC 42001 (AI ஆளுகை)** | குறியாக்கவியல் ரீதியாக மாற்றமுடியாதாக்கப்பட்ட AI மாதிரி மற்றும் பயிற்சி பதிவுகள் செயின்-மீது | இயந்திர கற்றலுக்கான மாறாத சாட்சிய லெட்ஜராக ("தணிக்கை முதுகெலும்பு") பிளாக்செயினைப் பயன்படுத்துகிறது | **ISO/IEC 42001:2023** (தகவல் தொழில்நுட்பம், செயற்கை நுண்ணறிவு) |
 | **Basel III மூலதன போதுமான தன்மை** | ஆவணப்படுத்தப்பட்ட சிக்கல் குறைப்பின் அடிப்படையில் செயல்பாட்டு அபாய மூலதன இடையகங்களில் குறைப்பு | தரப்படுத்தப்பட்ட செயல்பாட்டு அபாய கட்டமைப்புகள் சரிபார்க்கப்பட்ட லெட்ஜர் பின்னடைவுத் திறனை நேரடியாக வரவு வைக்கின்றன | **வங்கி மேற்பார்வை மீதான Basel குழு (BCBS)** |
 
 ## 05. AI "தணிக்கை முதுகெலும்பு": தீர்மானமான உள்கட்டமைப்பு மீது நிகழ்தகவு நுண்ணறிவு
@@ -114,17 +114,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -135,7 +135,7 @@ sequenceDiagram
 
 நிறுவன நம்பிக்கையிலிருந்து உள்கட்டமைப்பு நம்பிக்கைக்கான மாற்றத்தை வெற்றிகரமாக வழிநடத்த, வங்கி நிர்வாகிகள் மற்றும் மூத்த மேலாளர்கள் உடனடியாக நான்கு முக்கிய கட்டளைகளை நிறைவேற்ற வேண்டும்:
 
-1. **நிறுவன அபாய மேலாண்மையில் (ERM) லெட்ஜர் தணிக்கைகளை கட்டாயப்படுத்துங்கள்**: எந்த பரவலாக்கப்பட்ட லெட்ஜர் தளமும் — தனியார், பொது அல்லது கூட்டமைப்பு-அடிப்படையிலானது — 5-அடுக்கு **சான்றளிக்கப்பட்ட பிளாக்செயின் குறியீட்டு கட்டமைப்புக்கு** எதிராக தணிக்கை செய்யப்படாத வரை (குறைந்தபட்சம் CMM நிலை 3) முக்கிய அல்லது முக்கியமான செயல்பாடுகளுக்கு (CIFs) வரிசைப்படுத்தப்படக்கூடாது என்ற கொள்கையை அமல்படுத்துங்கள்.
+1. **நிறுவன அபாய மேலாண்மையில் (ERM) லெட்ஜர் தணிக்கைகளை கட்டாயப்படுத்துங்கள்**: எந்த பரவலாக்கப்பட்ட லெட்ஜர் தளமும் (தனியார், பொது அல்லது கூட்டமைப்பு-அடிப்படையிலானது) 5-அடுக்கு **சான்றளிக்கப்பட்ட பிளாக்செயின் குறியீட்டு கட்டமைப்புக்கு** எதிராக தணிக்கை செய்யப்படாத வரை (குறைந்தபட்சம் CMM நிலை 3) முக்கிய அல்லது முக்கியமான செயல்பாடுகளுக்கு (CIFs) வரிசைப்படுத்தப்படக்கூடாது என்ற கொள்கையை அமல்படுத்துங்கள்.
 2. **ISO 42001 AI சாட்சிய முதுகெலும்பாக பிளாக்செயின்களை ஒருங்கிணைக்கவும்**: அனைத்து அதிக-தாக்க இயந்திர கற்றல் மாதிரிகளையும் ஒரு சான்றளிக்கப்பட்ட பிளாக்செயினுடன் ஒருங்கிணைக்குமாறு தலைமை அபாய அதிகாரி மற்றும் முன்னணி AI கட்டிடக்கலைஞருக்கு அறிவுறுத்துங்கள், மாதிரி பதிப்புகள், எடைகள், உள்ளீடுகள் மற்றும் முடிவுகளின் சேதம்-தெளிவாகும் தணிக்கை லெட்ஜரை உருவாக்குங்கள்.
 3. **சரிபார்ப்பாளர் முனை விநியோகச்சங்கிலியை தணிக்கை செய்யுங்கள் (DORA பிரிவு 30)**: சரிபார்ப்பாளர் முனைகளை புரவலமிடும் அல்லது DLT வலைப்பின்னல்களுக்கு கிளவுட் புரவலமிடலை நிர்வகிக்கும் அனைத்து மூன்றாம்-தரப்பு நிறுவனங்களையும் தணிக்கை செய்யுமாறு கொள்முதல் பிரிவை கோருங்கள், வங்கியின் உள்ளக கிளவுட் முனைகளுக்கு பயன்படுத்தப்படும் அதே இணைய பாதுகாப்பு மற்றும் செயல்பாட்டு பின்னடைவுத் திறன் தரநிலைகளுக்கு இணக்கத்தை கட்டாயப்படுத்துங்கள்.
 4. **லெட்ஜர் கட்டமைப்புகளை CPMI-IOSCO மற்றும் BCBS 239-உடன் சீரமைக்கவும்**: லெட்ஜர் வெளியீட்டு டெலிமெட்ரியை **BCBS 239** தரவு அறிக்கையிடல் தேவைகளுடன் நேரடியாக சீரமைக்குமாறு தள பொறியியல் குழுவிற்கு அறிவுறுத்துங்கள், மேலும் ஒருமித்தல் மற்றும் தீர்வு இறுதிநிலை அளவுருக்கள் **CPMI-IOSCO கொள்கைகள் 8 மற்றும் 9**-க்கு கண்டிப்பாக இணங்குவதை உறுதிசெய்யுங்கள்.
@@ -158,8 +158,8 @@ DORA பிரிவு 5-இன் கீழ், வங்கி வாரி�
 
 * Basel Committee on Banking Supervision (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. கிடைக்குமிடம்: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).
 * Committee on Payments and Market Infrastructures and Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. கிடைக்குமிடம்: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).
-* European Banking Authority (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. கிடைக்குமிடம்: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
+* European Banking Authority (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. கிடைக்குமிடம்: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
 * European Parliament and Council of the European Union, 2022. *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Brussels: Official Journal of the European Union. கிடைக்குமிடம்: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. கிடைக்குமிடம்: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
-* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. கிடைக்குமிடம்: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: International Organization for Standardization. கிடைக்குமிடம்: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
+* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: International Organization for Standardization. கிடைக்குமிடம்: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. கிடைக்குமிடம்: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

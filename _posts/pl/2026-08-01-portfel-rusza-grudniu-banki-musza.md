@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Portfel rusza w grudniu. Banki muszą go przyjąć rok później.
 
-**Od dekady to banki są właścicielem logowania.** Instytucja wydawała poświadczenie, prowadziła uwierzytelnianie, trzymała ścieżkę audytu i decydowała, co znaczy „zweryfikowany”. Rozporządzenie o europejskich ramach tożsamości cyfrowej kończy ten układ, ani razu nie mówiąc tego wprost. Nakazuje każdemu państwu członkowskiemu udostępnić obywatelom portfel do grudnia 2026 r. i nakazuje bankom — wskazanym sektorowo, a nie przez domysł — przyjmować ten portfel na potrzeby silnego uwierzytelniania użytkownika do grudnia 2027 r. Między tymi dwiema datami leży rok, w którym poświadczenie istnieje, klienci je noszą, a obowiązek jeszcze nie gryzie. Większość instytucji traktuje ten rok jako zapas. To jest okno budowy.
+**Od dekady to banki są właścicielem logowania.** Instytucja wydawała poświadczenie, prowadziła uwierzytelnianie, trzymała ścieżkę audytu i decydowała, co znaczy „zweryfikowany”. Rozporządzenie o europejskich ramach tożsamości cyfrowej kończy ten układ, ani razu nie mówiąc tego wprost. Nakazuje każdemu państwu członkowskiemu udostępnić obywatelom portfel do grudnia 2026 r. i nakazuje bankom (wskazanym sektorowo, a nie przez domysł) przyjmować ten portfel na potrzeby silnego uwierzytelniania użytkownika do grudnia 2027 r. Między tymi dwiema datami leży rok, w którym poświadczenie istnieje, klienci je noszą, a obowiązek jeszcze nie gryzie. Większość instytucji traktuje ten rok jako zapas. To jest okno budowy.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>W skrócie.</strong> Regulation (EU) 2024/1183 przepisało eIDAS. Liczą się dwie daty: do <strong>24 grudnia 2026 r.</strong> każde państwo członkowskie musi udostępnić co najmniej jeden europejski portfel tożsamości cyfrowej, a do <strong>24 grudnia 2027 r.</strong> duże i średnie strony ufające z wymienionych sektorów — w tym bankowości i usług finansowych — muszą go przyjmować do silnego uwierzytelniania użytkownika, gdy użytkownik o to poprosi. Rola banku zmienia się z wystawcy poświadczeń w zarejestrowaną stronę ufającą, a rejestracja jest warunkiem prawnym, nie technicznym. Inżynieria jest tu bez fajerwerków. Konsekwencje w obszarze ładu korporacyjnego, odpowiedzialności i potwierdzania tożsamości — już nie.</p>
+<p class="post-lead-tldr"><strong>W skrócie.</strong> Regulation (EU) 2024/1183 przepisało eIDAS. Liczą się dwie daty: do <strong>24 grudnia 2026 r.</strong> każde państwo członkowskie musi udostępnić co najmniej jeden europejski portfel tożsamości cyfrowej, a do <strong>24 grudnia 2027 r.</strong> duże i średnie strony ufające z wymienionych sektorów, w tym bankowości i usług finansowych, muszą go przyjmować do silnego uwierzytelniania użytkownika, gdy użytkownik o to poprosi. Rola banku zmienia się z wystawcy poświadczeń w zarejestrowaną stronę ufającą, a rejestracja jest warunkiem prawnym, nie technicznym. Inżynieria jest tu bez fajerwerków. Konsekwencje w obszarze ładu korporacyjnego, odpowiedzialności i potwierdzania tożsamości: już nie.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Przyjęcie odbywa się na warunkach użytkownika.</strong> Obowiązek uruchamia dobrowolne żądanie użytkownika. Bank nie decyduje o tym, którzy klienci mogą okazać portfel, a jedynie o tym, czy będzie gotowy, gdy to zrobią.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **To jest prawo przesądzone, w odróżnieniu od większości teczki na 2026 rok.** Regulation (EU) 2024/1183 obowiązuje. Daty stoją w tekście, a nie czekają w trilogu, co czyni ten program jednym z niewielu, które można planować z pewnością.
 > - **Bank staje się stroną ufającą.** To zdefiniowana rola prawna z dołączonym obowiązkiem rejestracji. To pierwszy reżim tożsamościowy, w którym bank musi formalnie zadeklarować organowi rejestrowemu, o co zamierza pytać klientów.
-> - **Przyjmowanie portfela to nie strategia uwierzytelniania.** Obowiązek polega na przyjęciu prezentacji z portfela, gdy użytkownik ją oferuje. Co bank zrobi z uzyskaną pewnością — i jak pogodzi ją z własnym modelem ryzyka — pozostaje po stronie banku.
+> - **Przyjmowanie portfela to nie strategia uwierzytelniania.** Obowiązek polega na przyjęciu prezentacji z portfela, gdy użytkownik ją oferuje. Co bank zrobi z uzyskaną pewnością, i jak pogodzi ją z własnym modelem ryzyka, pozostaje po stronie banku.
 > - **Trudne zaczyna się po tym, jak poświadczenie się zweryfikuje.** Kryptograficznie poprawna prezentacja mówi, że okaziciel jest tym, kim mówi państwo. Nie mówi, czy jest osobą, która otworzyła rachunek w 2014 roku.
 
 ## Dwie daty, jedna luka
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 zmieniło pierwotne rozporządzenie eIDAS, czyli Regul
 
 Pierwszy spada na państwa członkowskie. Do **24 grudnia 2026 r.** każde musi udostępnić swoim obywatelom i rezydentom co najmniej jeden europejski portfel tożsamości cyfrowej. To obowiązek podażowy: państwo lub wskazany przez nie podmiot dostarcza portfel, a osoby fizyczne nie płacą za niego.
 
-Drugi spada na strony ufające. Do **24 grudnia 2027 r.**, na mocy Article 5f, duże i średnie strony ufające, które z mocy prawa lub umowy muszą stosować silne uwierzytelnianie użytkownika do identyfikacji — i które działają w jednym z wymienionych sektorów, obejmujących bankowość i usługi finansowe — muszą przyjmować portfel tam, gdzie użytkownik dobrowolnie poprosi o jego użycie.
+Drugi spada na strony ufające. Do **24 grudnia 2027 r.**, na mocy Article 5f, duże i średnie strony ufające, które z mocy prawa lub umowy muszą stosować silne uwierzytelnianie użytkownika do identyfikacji (i które działają w jednym z wymienionych sektorów, obejmujących bankowość i usługi finansowe) muszą przyjmować portfel tam, gdzie użytkownik dobrowolnie poprosi o jego użycie.
 
 Dzieli je dwanaście miesięcy, a kolejność ma znaczenie. Najpierw pojawia się poświadczenie. Obowiązek jego przyjmowania przychodzi rok później.
 
-Większość planów programowych, jakie widziałem, kotwiczy na dacie 2027 — to rozsądne odczytanie terminu zgodnościowego i słabe odczytanie faktycznego ryzyka. Od grudnia 2026 r. klienci banku mogą nosić wydane przez państwo poświadczenie tożsamości cyfrowej, którego bank jeszcze nie potrafi skonsumować. Konkurenci, którzy potrafią, wykorzystają je — do nawiązywania relacji z klientem liczonego w sekundach, a nie w dniach, i do ścieżek ponownego uwierzytelniania, które całkowicie pomijają wgrywanie dokumentu. Termin przypada w 2027 roku. Ekspozycja konkurencyjna zaczyna się w 2026.
+Większość planów programowych, jakie widziałem, kotwiczy na dacie 2027: to rozsądne odczytanie terminu zgodnościowego i słabe odczytanie faktycznego ryzyka. Od grudnia 2026 r. klienci banku mogą nosić wydane przez państwo poświadczenie tożsamości cyfrowej, którego bank jeszcze nie potrafi skonsumować. Konkurenci, którzy potrafią, wykorzystają je: do nawiązywania relacji z klientem liczonego w sekundach, a nie w dniach, i do ścieżek ponownego uwierzytelniania, które całkowicie pomijają wgrywanie dokumentu. Termin przypada w 2027 roku. Ekspozycja konkurencyjna zaczyna się w 2026.
 
 ## Strona ufająca to rola prawna, a nie wzorzec integracyjny
 
 To przepis najczęściej pomijany w lekturach technicznych i zarazem ten o najdłuższym czasie realizacji.
 
-Zgodnie z Article 5b podmiot zamierzający polegać na europejskich portfelach tożsamości cyfrowej musi zarejestrować się w państwie członkowskim, w którym ma siedzibę. Rejestracja to nie założenie konta na portalu dla deweloperów. Identyfikuje instytucję, odnotowuje państwo członkowskie siedziby i numer rejestrowy oraz — co kluczowe — obejmuje zamierzone zastosowanie, w tym atrybuty, o które strona ufająca będzie występować.
+Zgodnie z Article 5b podmiot zamierzający polegać na europejskich portfelach tożsamości cyfrowej musi zarejestrować się w państwie członkowskim, w którym ma siedzibę. Rejestracja to nie założenie konta na portalu dla deweloperów. Identyfikuje instytucję, odnotowuje państwo członkowskie siedziby i numer rejestrowy oraz, co kluczowe, obejmuje zamierzone zastosowanie, w tym atrybuty, o które strona ufająca będzie występować.
 
 Wynikają z tego trzy konsekwencje i żadna z nich nie jest problemem inżynierskim.
 
@@ -135,7 +135,7 @@ Wynikają z tego trzy konsekwencje i żadna z nich nie jest problemem inżyniers
 
 **Zmiany produktowe zyskują zależność od rejestracji.** Nowa ścieżka wymagająca atrybutu spoza zarejestrowanego zakresu nie jest pozycją w sprincie. Jakikolwiek okaże się czas obsługi administracyjnej w danym państwie członkowskim, nie jest to ten sam dzień.
 
-**Banki wielojurysdykcyjne rejestrują się w więcej niż jednym miejscu.** Instytucja z siedzibami w kilku państwach członkowskich ma do czynienia z kilkoma organami rejestrowymi. Portfel zaprojektowano jako transgraniczny — niemiecki portfel działa z francuską stroną ufającą — ale obowiązek rejestracji przypisany jest do siedziby, a struktura grupy przesądza, ile rozmów to oznacza.
+**Banki wielojurysdykcyjne rejestrują się w więcej niż jednym miejscu.** Instytucja z siedzibami w kilku państwach członkowskich ma do czynienia z kilkoma organami rejestrowymi. Portfel zaprojektowano jako transgraniczny, niemiecki portfel działa z francuską stroną ufającą, ale obowiązek rejestracji przypisany jest do siedziby, a struktura grupy przesądza, ile rozmów to oznacza.
 
 ### Tabela 1: Gdzie stoi bank przed zmianą i po niej
 
@@ -166,7 +166,7 @@ Prezentacja z portfela daje kryptograficzną pewność, że zestaw atrybutów zo
 
 Nie mówi, że ta osoba jest klientem, który otworzył rachunek.
 
-Przy nawiązywaniu relacji z klientem to rozróżnienie waży niewiele — portfel jest bliski ideału, a potwierdzanie tożsamości, które dziś wymaga skanu dokumentu, kontroli żywotności i ręcznego przeglądu, zwija się do jednej prezentacji. Dla istniejącego portfela klientów waży ogromnie. Powiązanie wydanej przez państwo tożsamości cyfrowej z rachunkiem otwartym w 2014 roku na podstawie paszportu, który od tego czasu stracił ważność, pod nazwiskiem, które mogło się zmienić, to problem łączenia rekordów. To ta sama praca nad rozstrzyganiem tożsamości podmiotów, którą programy otwartych finansów i danych klientowskich odkrywają wciąż na nowo, i nie robi się łatwiejsza dlatego, że przychodzące poświadczenie jest kryptograficznie znakomite.
+Przy nawiązywaniu relacji z klientem to rozróżnienie waży niewiele: portfel jest bliski ideału, a potwierdzanie tożsamości, które dziś wymaga skanu dokumentu, kontroli żywotności i ręcznego przeglądu, zwija się do jednej prezentacji. Dla istniejącego portfela klientów waży ogromnie. Powiązanie wydanej przez państwo tożsamości cyfrowej z rachunkiem otwartym w 2014 roku na podstawie paszportu, który od tego czasu stracił ważność, pod nazwiskiem, które mogło się zmienić, to problem łączenia rekordów. To ta sama praca nad rozstrzyganiem tożsamości podmiotów, którą programy otwartych finansów i danych klientowskich odkrywają wciąż na nowo, i nie robi się łatwiejsza dlatego, że przychodzące poświadczenie jest kryptograficznie znakomite.
 
 Instytucje traktujące integrację portfela jako projekt kanałowy zbudują działający przepływ prezentacji, a potem odkryją, że interesująca awaria to wskaźnik dopasowania do ich własnej centralnej bazy klientów. Ta praca ma długi czas realizacji i nie zależy od żadnego aktu wykonawczego. Można ją zacząć teraz.
 
@@ -176,7 +176,7 @@ Instytucje traktujące integrację portfela jako projekt kanałowy zbudują dzia
 |---|---|---|
 | Rejestracja strony ufającej w każdym państwie członkowskim siedziby | Gotowość organu rejestrowego | Ustalić zakres atrybutów, jaki zadeklarujesz |
 | Weryfikacja prezentacji, obsługa listy zaufania i unieważnień | Tak, do testów end-to-end | Wybór protokołu i projekt usługi |
-| Powiązanie zweryfikowanej tożsamości z istniejącym rekordem klienta | Nie | Tak — to najdłuższy element |
+| Powiązanie zweryfikowanej tożsamości z istniejącym rekordem klienta | Nie | Tak: to najdłuższy element |
 | Pogodzenie przyjmowania portfela z obowiązkami SCA | Nie | Tak |
 | Odpowiedzialność, obsługa incydentów i sporów dla poświadczenia, którego nie wydałeś | Nie | Tak |
 | Przegląd istniejących ścieżek pod kątem minimalizacji atrybutów | Nie | Tak |
@@ -199,7 +199,7 @@ Banki spędziły erę open bankingu, ucząc się, że narzucony interfejs rzadko
 ## Najczęściej zadawane pytania
 
 **Kiedy dokładnie bank musi przyjmować portfel?**  
-Do 24 grudnia 2027 r. — dotyczy to dużych i średnich stron ufających, które z mocy prawa lub umowy muszą stosować silne uwierzytelnianie użytkownika i działają w wymienionym sektorze, obejmującym bankowość i usługi finansowe. Odrębny obowiązek państw członkowskich, by udostępnić co najmniej jeden portfel, biegnie rok wcześniej, do 24 grudnia 2026 r.
+Do 24 grudnia 2027 r.: dotyczy to dużych i średnich stron ufających, które z mocy prawa lub umowy muszą stosować silne uwierzytelnianie użytkownika i działają w wymienionym sektorze, obejmującym bankowość i usługi finansowe. Odrębny obowiązek państw członkowskich, by udostępnić co najmniej jeden portfel, biegnie rok wcześniej, do 24 grudnia 2026 r.
 
 **Czy to przesądzone, czy daty mogą się przesunąć?**  
 Regulation (EU) 2024/1183 obowiązuje, a daty stoją w przyjętym tekście, nie w negocjowanym wniosku. To czyni je istotnie pewniejszymi niż większość tego, pod co banki obecnie planują, i jest jednym z powodów, dla których ta teczka nagradza wczesną pracę.
@@ -211,7 +211,7 @@ Nie. Obowiązek polega na przyjęciu prezentacji z portfela, gdy użytkownik dob
 Do rejestracji w państwie członkowskim siedziby, identyfikacji instytucji i zadeklarowania zamierzonego zastosowania, w tym atrybutów, o które zamierzasz występować. Praktyczny efekt jest taki, że twoje stanowisko w sprawie minimalizacji danych staje się elementem rejestru publicznego i ograniczeniem dla przyszłych zmian produktowych.
 
 **Nie mamy siedziby w UE. Czy to nas dosięga?**  
-Obowiązek przyjmowania z Article 5f przypisany jest stronom ufającym działającym w wymienionych sektorach w ramach unijnych, a obowiązek rejestracji — państwu członkowskiemu siedziby. Struktura grupy i to, gdzie ma siedzibę każdy regulowany podmiot, przesądzają o odpowiedzi, co jest pytaniem prawnym wartym wczesnego rozstrzygnięcia, a nie technicznym.
+Obowiązek przyjmowania z Article 5f przypisany jest stronom ufającym działającym w wymienionych sektorach w ramach unijnych, a obowiązek rejestracji: państwu członkowskiemu siedziby. Struktura grupy i to, gdzie ma siedzibę każdy regulowany podmiot, przesądzają o odpowiedzi, co jest pytaniem prawnym wartym wczesnego rozstrzygnięcia, a nie technicznym.
 
 **Co najbardziej opłaca się zacząć w tym kwartale?**  
 Rozstrzyganie tożsamości podmiotów między tożsamością wydaną przez państwo a twoją centralną bazą klientów. Nie zależy od portfeli, aktów wykonawczych ani organów rejestrowych, najprawdopodobniej przesądzi, czy przyjmowanie portfela zadziała w praktyce, i domyślnie nikt go nie ma na własność.

@@ -152,7 +152,7 @@ _ANSWER = "Because the switching charge disappears entirely on that date, egress
 
 
 def test_inline_br_shape_is_extracted() -> None:
-    """<p><strong>Q?</strong><br />A</p> — what dated articles actually ship."""
+    """<p><strong>Q?</strong><br />A</p>: what dated articles actually ship."""
     html = _page(body=f"{_FAQ_H2}<p><strong>Why January?</strong><br />{_ANSWER}</p>")
     faq = next(b for b in _blocks(inject_faq_schema(PAGE, html)) if b["@type"] == "FAQPage")
     assert faq["mainEntity"][0]["name"] == "Why January?"

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakt arkitekturfotografi som visuell nyckel för Banking Resilience Index 2026 — AI-risk, koncentrationsrisk i molnet, kvantsäkerhet, betalningskontinuitet och kritiska tredjepartsberoenden samlade i en tavla för operationell motståndskraft"
+banner_alt: "Abstrakt arkitekturfotografi som visuell nyckel för Banking Resilience Index 2026: AI-risk, koncentrationsrisk i molnet, kvantsäkerhet, betalningskontinuitet och kritiska tredjepartsberoenden samlade i en tavla för operationell motståndskraft"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Banking Resilience Index 2026: AI, moln, kvant, betalningar"
 short_name: "sebastienrousseau"
 subtitle: "Operationell motståndskraft 2026 omfattar AI-system, molnplattformar, kryptografiska beroenden, betalningsrails och tredjepartsleverantörer; bankerna behöver ett samlat index."
 tags: "operationell motståndskraft bank, DORA, AI-risk, koncentrationsrisk moln, kvantrisk, betalningskontinuitet"
-excerpt: "Ett bankindex 2026 för operationell motståndskraft — AI-risk, koncentrationsrisk i molnet, kvantsäker migration, betalningskontinuitet och kritisk tredjepartsrisk samlade i en tavla som både styrelse och tillsynsmyndighet kan läsa."
+excerpt: "Ett bankindex 2026 för operationell motståndskraft: AI-risk, koncentrationsrisk i molnet, kvantsäker migration, betalningskontinuitet och kritisk tredjepartsrisk samlade i en tavla som både styrelse och tillsynsmyndighet kan läsa."
 theme-color: "0, 83, 191"
 title: "Banking Resilience Index 2026: AI, moln, kvant, betalningar och tredjepartsrisk"
 url: "https://sebastienrousseau.com/sv/2026-06-08-banking-resilience-index-2026-ai-moln"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Ett bankindex 2026 för operationell motståndskraft — AI-risk, koncentrationsrisk i molnet, kvantsäker migration, betalningskontinuitet och kritisk tredjepartsrisk mätta tillsammans, inte som fem separata efterlevnadssilon.</p>
+<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Ett bankindex 2026 för operationell motståndskraft: AI-risk, koncentrationsrisk i molnet, kvantsäker migration, betalningskontinuitet och kritisk tredjepartsrisk mätta tillsammans, inte som fem separata efterlevnadssilon.</p>
 <p class="post-lead-heading"><strong>Viktiga slutsatser</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Motståndskraft är inte längre per domän.</strong> AI, moln, kryptografi, betalningar och tredje parter utgör en sammankopplad felyta — indexet mäter systemet, inte delarna.</li>
+  <li><strong>Motståndskraft är inte längre per domän.</strong> AI, moln, kryptografi, betalningar och tredje parter utgör en sammankopplad felyta: indexet mäter systemet, inte delarna.</li>
   <li><strong>Styrelsen behöver en tavla.</strong> RTO, RPO, bevis på återhämtning, hur färska utträdesplanerna är och koncentrationsmått samlade till en avläsning som revisionsutskottet kan läsa i ett svep.</li>
-  <li><strong>DORA är den bindande tillsynsramen.</strong> ICT-register, utträdesplaner, TLPT och koncentrationsgränser för tredje part definierar vad "redo" betyder i EU — och tillsynsmyndigheterna efterfrågar nu bevis, inte berättelser.</li>
+  <li><strong>DORA är den bindande tillsynsramen.</strong> ICT-register, utträdesplaner, TLPT och koncentrationsgränser för tredje part definierar vad "redo" betyder i EU: och tillsynsmyndigheterna efterfrågar nu bevis, inte berättelser.</li>
   <li><strong>Kvantsäker migration är ett mått på operationell motståndskraft, inte ett säkerhetsmått.</strong> Långlivad data som exponeras idag faller på morgondagens motståndskrafttest.</li>
   <li><strong>Tredjepartskoncentration är nu systemisk.</strong> Beroenden av en enda hyperscaler, en enda PSP, en enda LLM-leverantör motsvarar enskilda felpunkter på motståndskrafttavlan.</li>
 </ul>

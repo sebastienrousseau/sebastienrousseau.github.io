@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee di Produksi: Sembilan Bulan Kecocokan Sebagian, Berkas Massal, dan Liabilitas Tanpa Harga
 
-**Verifikasi penerima pembayaran berhenti menjadi produk sejak hari ia menjadi kewajiban.** Sejak 9 Oktober 2025, setiap penyedia jasa pembayaran di Negara Anggota kawasan euro wajib menawarkan Verification of Payee pada transfer kredit, tanpa biaya, berdasarkan Regulation (EU) 2024/886. Pemeriksaannya sendiri tidak sulit: bandingkan sebuah nama dengan nama yang tercatat pada rekening, lalu jawab. Yang terbukti sulit adalah segala hal di sekelilingnya — anggaran respons lima detik, jawaban tengah yang bukan ya dan bukan tidak, berkas korporat yang harus dibongkar sebelum dapat diperiksa, dan batas liabilitas yang enggan ditarik baik oleh regulasi maupun oleh rulebook skema.
+**Verifikasi penerima pembayaran berhenti menjadi produk sejak hari ia menjadi kewajiban.** Sejak 9 Oktober 2025, setiap penyedia jasa pembayaran di Negara Anggota kawasan euro wajib menawarkan Verification of Payee pada transfer kredit, tanpa biaya, berdasarkan Regulation (EU) 2024/886. Pemeriksaannya sendiri tidak sulit: bandingkan sebuah nama dengan nama yang tercatat pada rekening, lalu jawab. Yang terbukti sulit adalah segala hal di sekelilingnya: anggaran respons lima detik, jawaban tengah yang bukan ya dan bukan tidak, berkas korporat yang harus dibongkar sebelum dapat diperiksa, dan batas liabilitas yang enggan ditarik baik oleh regulasi maupun oleh rulebook skema.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Ini utilitas, bukan fitur.</strong> Article 5c dari Regulation (EU) 2024/886 mewajibkan layanan ini tanpa biaya, dan berlaku pada seluruh transfer kredit SEPA dalam cakupan, bukan hanya yang instan. Tidak ada tingkat premium yang bisa dijual.</li>
   <li><strong>Jawaban tengah adalah yang sulit.</strong> Cocok dan Tidak Cocok sederhana secara operasional. "Kecocokan sebagian" menyerahkan keputusan penilaian kepada pembayar, dan desain satu layar itu menentukan apakah kendali ini bekerja atau justru terlatih untuk diabaikan.</li>
-  <li><strong>Berkas massal merusak model.</strong> Satu berkas korporat bukan satu pembayaran. Ia harus dibongkar menjadi permintaan individual, masing-masing dijawab dalam batas atas lima detik yang ditetapkan skema. Itulah sebabnya regulasi memberi pengguna non-konsumen hak penolakan layanan — dan sebabnya penolakan layanan itu kini menjadi titik kendali yang sesungguhnya.</li>
+  <li><strong>Berkas massal merusak model.</strong> Satu berkas korporat bukan satu pembayaran. Ia harus dibongkar menjadi permintaan individual, masing-masing dijawab dalam batas atas lima detik yang ditetapkan skema. Itulah sebabnya regulasi memberi pengguna non-konsumen hak penolakan layanan: dan sebabnya penolakan layanan itu kini menjadi titik kendali yang sesungguhnya.</li>
   <li><strong>Liabilitas berpindah tanpa dihargai ulang.</strong> Rulebook mendefinisikan respons, bukan konsekuensi. Bank yang sudah memperingatkan dan pembayar yang tetap melanjutkan kini berdebat tentang batas yang tidak dinyatakan secara persis oleh kontrak maupun regulasi.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan terkait:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Pembayaran Agentik di Perbankan: Persetujuan, Liabilitas, dan UX Pembayaran Baru</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Bank Multi-Rail pada 2026</a>.</p>
@@ -118,26 +118,26 @@ Layanan ini **gratis bagi pembayar**. Article 5c tidak memberi ruang bagi tingka
 
 Layanan ini **tidak terbatas pada pembayaran instan**. Meskipun instrumen ini tiba di dalam Instant Payments Regulation, kewajiban verifikasi melekat pada transfer kredit dalam cakupan secara umum, termasuk transfer kredit SEPA standar. Institusi yang membatasi cakupan programnya hanya pada SCT Inst menemukan permukaan integrasi yang jauh lebih besar daripada rencana.
 
-Layanan ini **dibatasi waktu**. Skema European Payments Council menetapkan batas atas lima detik bagi PSP peminta untuk memperoleh respons, dengan target yang jauh lebih cepat pada operasi normal. Angka itu bukan sasaran tingkat layanan yang dinegosiasikan bank secara internal. Ia adalah ketentuan skema, dan segala hal di hulunya — UX inisiasi pembayaran, timeout kanal, kebijakan percobaan ulang, pemrosesan berkas — harus muat di dalamnya.
+Layanan ini **dibatasi waktu**. Skema European Payments Council menetapkan batas atas lima detik bagi PSP peminta untuk memperoleh respons, dengan target yang jauh lebih cepat pada operasi normal. Angka itu bukan sasaran tingkat layanan yang dinegosiasikan bank secara internal. Ia adalah ketentuan skema, dan segala hal di hulunya (UX inisiasi pembayaran, timeout kanal, kebijakan percobaan ulang, pemrosesan berkas) harus muat di dalamnya.
 
 Konsekuensinya bersifat struktural. Verifikasi menjadi utilitas bersama dengan anggaran latensi tetap dan tanpa lini pendapatan. Ia adalah biaya menjalankan sebuah rekening pembayaran.
 
 ## Apa yang Sebenarnya Diwajibkan Skema
 
-Skema EPC mendefinisikan pertukaran pesan dan, yang paling penting, kosakata jawabannya. PSP peminta bertanya; PSP penjawab — pihak yang memegang rekening di balik IBAN — membalas dengan sebuah klasifikasi, bukan dengan nama pemegang rekening secara utuh.
+Skema EPC mendefinisikan pertukaran pesan dan, yang paling penting, kosakata jawabannya. PSP peminta bertanya; PSP penjawab, pihak yang memegang rekening di balik IBAN, membalas dengan sebuah klasifikasi, bukan dengan nama pemegang rekening secara utuh.
 
 ### Tabel 1: Jenis respons dan kewajiban yang menyertainya
 
 | Respons | Artinya | Yang dilihat pembayar | Yang harus dapat dibuktikan PSP |
 | ---- | ---- | ---- | ---- |
 | **Cocok** | Nama yang diberikan sesuai dengan nama yang tercatat pada rekening | Lanjut tanpa hambatan | Bahwa pemeriksaan dilakukan dan responsnya tercatat |
-| **Kecocokan sebagian** | Nama-nama itu mirip tetapi tidak persis — singkatan, nama dagang, unsur yang tertukar | Sebuah peringatan, dan dalam desain skema juga nama yang benar-benar tercatat, sehingga pembayar dapat menilai sendiri | String persis yang ditampilkan, stempel waktu, dan pilihan pembayar sesudahnya |
+| **Kecocokan sebagian** | Nama-nama itu mirip tetapi tidak persis: singkatan, nama dagang, unsur yang tertukar | Sebuah peringatan, dan dalam desain skema juga nama yang benar-benar tercatat, sehingga pembayar dapat menilai sendiri | String persis yang ditampilkan, stempel waktu, dan pilihan pembayar sesudahnya |
 | **Tidak cocok** | Nama tidak sesuai dengan rekening | Peringatan eksplisit sebelum otorisasi | Isi peringatan dan pengabaian peringatan, bila ada |
 | **Verifikasi tidak dimungkinkan** | Tidak ada jawaban dalam jendela waktu, atau sisi penjawab tidak dapat melayani permintaan | Pernyataan netral bahwa pemeriksaan tidak dapat diselesaikan | Mengapa gagal, dan bahwa pembayar sudah diberi tahu |
 
-Baris keempat adalah yang paling kurang dirancang oleh sebagian besar program. Timeout bukan galat internal untuk ditelan diam-diam. Ia adalah hasil skema dengan kewajiban pengungkapan, dan ia pasti terjadi — saat insiden pada PSP penjawab, degradasi RVM, atau sekadar variasi jaringan di dekat batas atas.
+Baris keempat adalah yang paling kurang dirancang oleh sebagian besar program. Timeout bukan galat internal untuk ditelan diam-diam. Ia adalah hasil skema dengan kewajiban pengungkapan, dan ia pasti terjadi: saat insiden pada PSP penjawab, degradasi RVM, atau sekadar variasi jaringan di dekat batas atas.
 
-Interoperabilitas ditangani oleh **Routing and/or Verification Mechanisms**. Sebuah PSP dapat terhubung ke mitranya melalui RVM alih-alih membangun keterjangkauan bilateral ke setiap institusi di SEPA, dan RVM wajib menuntaskan proses kualifikasi EPC. Ini keputusan arsitektural yang benar — alternatifnya adalah jala yang mustahil dibangun — tetapi ia menyisipkan pihak ketiga terkonsentrasi ke dalam jalur otorisasi sebuah layanan pembayaran teregulasi. Hal itu masuk ke register informasi DORA dan ke analisis risiko konsentrasi, bukan hanya ke berkas vendor.
+Interoperabilitas ditangani oleh **Routing and/or Verification Mechanisms**. Sebuah PSP dapat terhubung ke mitranya melalui RVM alih-alih membangun keterjangkauan bilateral ke setiap institusi di SEPA, dan RVM wajib menuntaskan proses kualifikasi EPC. Ini keputusan arsitektural yang benar, alternatifnya adalah jala yang mustahil dibangun, tetapi ia menyisipkan pihak ketiga terkonsentrasi ke dalam jalur otorisasi sebuah layanan pembayaran teregulasi. Hal itu masuk ke register informasi DORA dan ke analisis risiko konsentrasi, bukan hanya ke berkas vendor.
 
 ## Kecocokan Sebagian Adalah Seluruh Masalahnya
 
@@ -153,19 +153,19 @@ Dua komitmen desain mengubah hasilnya secara nyata.
 
 **Buat tindakan mengabaikan peringatan menjadi disengaja dan tercatat.** Keputusan pembayar setelah sebuah peringatan adalah artefak terpenting yang dihasilkan interaksi itu. Ia menentukan siapa yang menanggung kerugian. Ia harus berupa tindakan eksplisit, terekam bersama string persis yang ditampilkan, bukan konsekuensi implisit dari menekan tombol yang sama seperti biasa.
 
-**Lalu ukur hal yang benar-benar penting.** Bukan jumlah peringatan yang dimunculkan, melainkan proporsi yang diabaikan — dan di antara itu, berapa banyak yang kemudian disengketakan. Tingkat pengabaian peringatan yang tinggi pada pembayaran asli berarti pencocokannya terlalu ketat. Tingkat sengketa yang tinggi di antara pengabaian peringatan berarti peringatannya tidak dibaca.
+**Lalu ukur hal yang benar-benar penting.** Bukan jumlah peringatan yang dimunculkan, melainkan proporsi yang diabaikan: dan di antara itu, berapa banyak yang kemudian disengketakan. Tingkat pengabaian peringatan yang tinggi pada pembayaran asli berarti pencocokannya terlalu ketat. Tingkat sengketa yang tinggi di antara pengabaian peringatan berarti peringatannya tidak dibaca.
 
 ## Berkas Massal Merusak Model, dan Penolakan Layanan Menjadi Kendalinya
 
 Pembayaran ritel tunggal tidak pernah menjadi kasus sulit. Berkas pembayaran korporatlah yang sulit.
 
-Seorang nasabah korporat mengirim berkas pembayaran — umumnya `pain.001` — yang memuat ratusan atau ribuan transfer kredit. Verifikasi tidak bekerja pada berkas. Ia bekerja pada penerima pembayaran. Karena itu bank harus membongkar berkas massal tersebut, memunculkan satu permintaan per baris, dan mengumpulkan jawaban, masing-masing tunduk pada batas atas lima detik yang sama, sebelum berkas dapat dilepas. Klarifikasi skema sendiri mengenai penyediaan layanan untuk berkas massal ada justru karena hal ini tidak jelas dari teks regulasi.
+Seorang nasabah korporat mengirim berkas pembayaran: umumnya `pain.001`: yang memuat ratusan atau ribuan transfer kredit. Verifikasi tidak bekerja pada berkas. Ia bekerja pada penerima pembayaran. Karena itu bank harus membongkar berkas massal tersebut, memunculkan satu permintaan per baris, dan mengumpulkan jawaban, masing-masing tunduk pada batas atas lima detik yang sama, sebelum berkas dapat dilepas. Klarifikasi skema sendiri mengenai penyediaan layanan untuk berkas massal ada justru karena hal ini tidak jelas dari teks regulasi.
 
 Regulasi mengantisipasi tekanan itu. Pengguna jasa pembayaran non-konsumen dapat menolak layanan verifikasi saat mengirim beberapa perintah pembayaran sebagai satu paket, dan dapat mengaktifkannya kembali. Ketentuan tunggal itu kini memikul porsi beban operasional yang tidak sebanding, dan ia layak diperlakukan sebagai kendali, bukan sebagai kemudahan.
 
 Dua konsekuensi mengikuti bagi tim perbankan korporat.
 
-Penolakan layanan adalah **keputusan risiko yang dibuat sekali dan diwariskan ribuan kali**. Seorang tresurer yang mengesampingkan verifikasi untuk pengiriman massal telah mencabut satu kendali penipuan dari setiap pembayaran di setiap berkas berikutnya sampai keputusan itu ditinjau ulang. Ia harus mengikuti irama peninjauan setara perubahan mandat, dengan pemilik bernama, masa berlaku, dan atestasi ulang berkala — bukan kotak centang yang diatur saat onboarding lalu tak pernah dilihat lagi.
+Penolakan layanan adalah **keputusan risiko yang dibuat sekali dan diwariskan ribuan kali**. Seorang tresurer yang mengesampingkan verifikasi untuk pengiriman massal telah mencabut satu kendali penipuan dari setiap pembayaran di setiap berkas berikutnya sampai keputusan itu ditinjau ulang. Ia harus mengikuti irama peninjauan setara perubahan mandat, dengan pemilik bernama, masa berlaku, dan atestasi ulang berkala: bukan kotak centang yang diatur saat onboarding lalu tak pernah dilihat lagi.
 
 **Jawaban yang lebih baik ada di hulu.** Verifikasi pada saat pengiriman berkas adalah titik yang keliru dalam siklus hidup: penerima manfaat sudah ditambahkan ke sistem ERP atau tresuri berminggu-minggu sebelumnya, dan di sanalah nomor rekening yang disubstitusi menimbulkan kerusakan. Menjalankan verifikasi pada saat onboarding penerima manfaat dan pada setiap perubahan rincian bank berikutnya memindahkan kendali ke momen perubahan itu, melepaskan tekanan latensi dari proses pembayaran sepenuhnya, dan menghasilkan volume pemeriksaan yang jauh lebih kecil terhadap keputusan yang jauh lebih bernilai. Bank yang menawarkan verifikasi tingkat penerima manfaat sebagai layanan tetap bagi nasabah korporat sedang menyelesaikan masalah yang sesungguhnya; bank yang hanya memverifikasi saat pengiriman sedang menyelesaikan tenggat waktu.
 
@@ -175,7 +175,7 @@ Skema mendefinisikan respons. Ia tidak mendefinisikan konsekuensi. Celah itulah 
 
 Perhatikan urutan yang kini menjadi rutin. Sebuah bank memunculkan peringatan kecocokan sebagian. Pembayar melanjutkan. Uangnya sampai ke penipu. Bank menjalankan kewajibannya secara persis dan dapat membuktikannya. Pembayar mengatakan peringatan itu ambigu dan bahwa ia tidak diberi tahu apa yang sebenarnya keliru.
 
-Kedua posisi itu dapat dipertahankan, dan di situlah masalahnya. Regulasi mewajibkan layanan tersebut dan, bila sebuah PSP gagal menyediakannya, mempertimbangkan konsekuensi atas kerugian yang timbul. Ia tidak menyelesaikan kasus di mana layanan bekerja, peringatan ditampilkan, dan manusia mengambil keputusan yang salah. Implementasi nasional, putusan ombudsman dan — seiring waktu — yurisprudensi akan menyelesaikannya secara tidak seragam di seluruh Negara Anggota.
+Kedua posisi itu dapat dipertahankan, dan di situlah masalahnya. Regulasi mewajibkan layanan tersebut dan, bila sebuah PSP gagal menyediakannya, mempertimbangkan konsekuensi atas kerugian yang timbul. Ia tidak menyelesaikan kasus di mana layanan bekerja, peringatan ditampilkan, dan manusia mengambil keputusan yang salah. Implementasi nasional, putusan ombudsman dan, seiring waktu, yurisprudensi akan menyelesaikannya secara tidak seragam di seluruh Negara Anggota.
 
 Tiga hal mengikuti bagi institusi yang lebih memilih membentuk hasil itu daripada menerimanya.
 
@@ -196,7 +196,7 @@ Bagi institusi yang sudah beroperasi, pekerjaan sekarang adalah konsolidasi, buk
 5. **Atestasi ulang setiap penolakan layanan massal.** Beri masa berlaku. Tunjuk pemiliknya. Jadikan perpanjangan sebuah keputusan, bukan ketiadaan keputusan.
 6. **Siapkan tahap non-euro.** Penyedia di luar kawasan euro masuk cakupan pada jadwal berikutnya yang berjalan hingga 2027. Institusi yang beroperasi di kedua wilayah sebaiknya membangun satu kapabilitas, bukan dua.
 
-Regulasi telah mencabut pilihan tentang apakah harus memverifikasi. Yang tersisa sepenuhnya adalah pertanyaan seberapa baik — dan perbedaan antara implementasi yang menurunkan penipuan dan implementasi yang sekadar memuaskan auditor terlihat di tiga tempat: layar kecocokan sebagian, register penolakan layanan massal, dan jejak bukti di balik sebuah pengabaian peringatan.
+Regulasi telah mencabut pilihan tentang apakah harus memverifikasi. Yang tersisa sepenuhnya adalah pertanyaan seberapa baik: dan perbedaan antara implementasi yang menurunkan penipuan dan implementasi yang sekadar memuaskan auditor terlihat di tiga tempat: layar kecocokan sebagian, register penolakan layanan massal, dan jejak bukti di balik sebuah pengabaian peringatan.
 
 ## Pertanyaan yang Sering Diajukan
 
@@ -204,7 +204,7 @@ Regulasi telah mencabut pilihan tentang apakah harus memverifikasi. Yang tersisa
 Tidak. Meskipun persyaratan ini diperkenalkan melalui Instant Payments Regulation, kewajiban verifikasi melekat pada transfer kredit dalam cakupan secara umum, termasuk transfer kredit SEPA standar, bukan hanya pada SCT Inst. Program yang dibatasi pada pembayaran instan saja meremehkan permukaan integrasinya.
 
 **Bolehkah bank mengenakan biaya untuk Verification of Payee?**  
-Tidak kepada pembayar untuk layanan yang diwajibkan Article 5c — regulasi mewajibkannya tanpa biaya. Layanan berdampingan yang melampaui kewajiban itu, seperti memverifikasi penerima manfaat saat onboarding atau saat perubahan rincian bank bagi nasabah korporat, berada di luar batasan tersebut dan di sanalah proposisi komersial secara sah tersedia.
+Tidak kepada pembayar untuk layanan yang diwajibkan Article 5c: regulasi mewajibkannya tanpa biaya. Layanan berdampingan yang melampaui kewajiban itu, seperti memverifikasi penerima manfaat saat onboarding atau saat perubahan rincian bank bagi nasabah korporat, berada di luar batasan tersebut dan di sanalah proposisi komersial secara sah tersedia.
 
 **Apa yang terjadi bila institusi penjawab tidak menjawab tepat waktu?**  
 Skema menetapkan maksimum lima detik bagi PSP peminta untuk memperoleh respons. Timeout menghasilkan hasil "verifikasi tidak dimungkinkan", sebuah hasil terdefinisi yang wajib diberitahukan kepada pembayar, bukan galat internal untuk ditekan. Setiap institusi harus memutuskan, per kanal, apakah hasil itu memblokir, memperingatkan, atau meneruskan.
@@ -221,6 +221,6 @@ Tidak otomatis, dan tidak seragam. Regulasi mewajibkan layanan tersebut; ia tida
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Tersedia di: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Tersedia di: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Tersedia di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Tersedia di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Tersedia di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Tersedia di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Tersedia di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

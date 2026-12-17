@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee en production : neuf mois de correspondances approchantes, de fichiers de masse et de responsabilité non tarifée
 
-**La vérification du bénéficiaire a cessé d'être un produit le jour où elle est devenue une obligation.** Depuis le 9 octobre 2025, tout prestataire de services de paiement établi dans un État membre de la zone euro doit proposer la Verification of Payee sur les virements, à titre gratuit, en vertu du Regulation (EU) 2024/886. Le contrôle lui-même n'a rien de difficile : comparer un nom au nom détenu sur un compte, puis répondre. Ce qui s'est révélé difficile, c'est tout ce qui l'entoure — un budget de réponse de cinq secondes, une réponse intermédiaire qui n'est ni oui ni non, des fichiers d'entreprise qu'il faut démonter avant de pouvoir les contrôler, et une frontière de responsabilité que ni le règlement ni le rulebook du scheme ne se résolvent à tracer.
+**La vérification du bénéficiaire a cessé d'être un produit le jour où elle est devenue une obligation.** Depuis le 9 octobre 2025, tout prestataire de services de paiement établi dans un État membre de la zone euro doit proposer la Verification of Payee sur les virements, à titre gratuit, en vertu du Regulation (EU) 2024/886. Le contrôle lui-même n'a rien de difficile : comparer un nom au nom détenu sur un compte, puis répondre. Ce qui s'est révélé difficile, c'est tout ce qui l'entoure : un budget de réponse de cinq secondes, une réponse intermédiaire qui n'est ni oui ni non, des fichiers d'entreprise qu'il faut démonter avant de pouvoir les contrôler, et une frontière de responsabilité que ni le règlement ni le rulebook du scheme ne se résolvent à tracer.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Résumé de l'article">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>C'est un service socle, pas une fonctionnalité.</strong> L'Article 5c du Regulation (EU) 2024/886 impose la gratuité du service, et celui-ci s'applique à tous les virements SEPA du périmètre, pas seulement aux virements instantanés. Il n'y a aucune offre premium à vendre.</li>
   <li><strong>La réponse intermédiaire est la difficile.</strong> Match et No match sont opérationnellement simples. La « correspondance approchante » renvoie le donneur d'ordre à son propre jugement, et la conception de cet unique écran détermine si le contrôle fonctionne ou s'il est désappris.</li>
-  <li><strong>Les fichiers de masse ont cassé le modèle.</strong> Un fichier d'entreprise n'est pas un paiement. Il doit être dégroupé en requêtes individuelles, chacune répondue sous le plafond de cinq secondes du scheme — d'où la renonciation que le règlement ouvre aux non-consommateurs, et d'où le fait que cette renonciation est désormais le véritable point de contrôle.</li>
+  <li><strong>Les fichiers de masse ont cassé le modèle.</strong> Un fichier d'entreprise n'est pas un paiement. Il doit être dégroupé en requêtes individuelles, chacune répondue sous le plafond de cinq secondes du scheme : d'où la renonciation que le règlement ouvre aux non-consommateurs, et d'où le fait que cette renonciation est désormais le véritable point de contrôle.</li>
   <li><strong>La responsabilité s'est déplacée sans être retarifée.</strong> Le rulebook définit des réponses, pas des conséquences. Une banque qui a averti et un donneur d'ordre qui a poursuivi se disputent désormais une frontière que ni le contrat ni la réglementation n'énoncent précisément.</li>
 </ul>
 <p class="post-lead-related"><strong>À lire également :</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Paiements agentiques dans la banque : consentement, responsabilité et nouvelle UX de paiement</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">La banque multi-rails en 2026</a>.</p>
@@ -118,26 +118,26 @@ Elle est **gratuite pour le donneur d'ordre**. L'Article 5c ne laisse aucune pla
 
 Elle **ne se limite pas aux paiements instantanés**. Bien que l'instrument soit arrivé par l'Instant Payments Regulation, l'obligation de vérification s'attache aux virements du périmètre en général, y compris aux virements SEPA standards. Les établissements qui ont cadré leur programme sur le seul SCT Inst ont découvert une surface d'intégration nettement plus large que prévu.
 
-Elle est **bornée dans le temps**. Le scheme du European Payments Council fixe un plafond de cinq secondes pour que le PSP demandeur obtienne une réponse, avec une cible sensiblement plus rapide en exploitation normale. Ce chiffre n'est pas un objectif de niveau de service qu'une banque négocie en interne. C'est une règle du scheme, et tout ce qui se trouve en amont — UX d'initiation du paiement, délais d'expiration des canaux, politique de réessai, traitement des fichiers — doit tenir dedans.
+Elle est **bornée dans le temps**. Le scheme du European Payments Council fixe un plafond de cinq secondes pour que le PSP demandeur obtienne une réponse, avec une cible sensiblement plus rapide en exploitation normale. Ce chiffre n'est pas un objectif de niveau de service qu'une banque négocie en interne. C'est une règle du scheme, et tout ce qui se trouve en amont (UX d'initiation du paiement, délais d'expiration des canaux, politique de réessai, traitement des fichiers) doit tenir dedans.
 
 La conséquence est structurelle. La vérification est devenue un service mutualisé, doté d'un budget de latence fixe et d'aucune ligne de revenu. C'est un coût d'exploitation d'un compte de paiement.
 
 ## Ce que le scheme exige réellement
 
-Le scheme de l'EPC définit l'échange de messages et, surtout, le vocabulaire de la réponse. Le PSP demandeur interroge ; le PSP répondant — celui qui détient le compte derrière l'IBAN — répond par une classification, et non par le nom complet du titulaire du compte.
+Le scheme de l'EPC définit l'échange de messages et, surtout, le vocabulaire de la réponse. Le PSP demandeur interroge ; le PSP répondant, celui qui détient le compte derrière l'IBAN, répond par une classification, et non par le nom complet du titulaire du compte.
 
 ### Tableau 1 : types de réponse et obligations associées
 
 | Réponse | Ce que cela signifie | Ce que voit le donneur d'ordre | Ce que le PSP doit pouvoir prouver |
 | ---- | ---- | ---- | ---- |
 | **Match** | Le nom fourni correspond au nom détenu sur le compte | Poursuite sans friction | Que le contrôle a été effectué et la réponse enregistrée |
-| **Correspondance approchante** | Les noms correspondent étroitement mais pas exactement — abréviation, nom commercial, éléments intervertis | Un avertissement et, dans la conception du scheme, le nom réellement détenu, afin que le donneur d'ordre puisse trancher | La chaîne exacte affichée, l'horodatage et le choix subséquent du donneur d'ordre |
+| **Correspondance approchante** | Les noms correspondent étroitement mais pas exactement : abréviation, nom commercial, éléments intervertis | Un avertissement et, dans la conception du scheme, le nom réellement détenu, afin que le donneur d'ordre puisse trancher | La chaîne exacte affichée, l'horodatage et le choix subséquent du donneur d'ordre |
 | **No match** | Le nom ne correspond pas au compte | Un avertissement explicite avant autorisation | Le contenu de l'avertissement et le passage outre, le cas échéant |
 | **Vérification impossible** | Aucune réponse dans la fenêtre, ou le côté répondant ne peut traiter la requête | Une mention neutre indiquant que le contrôle n'a pas pu être mené à son terme | Pourquoi il a échoué, et que le donneur d'ordre en a été informé |
 
-La quatrième ligne est celle que la plupart des programmes ont sous-conçue. Un dépassement de délai n'est pas une erreur interne à avaler. C'est un résultat prévu par le scheme, assorti d'une obligation d'information, et il se produira — lors d'incidents chez le PSP répondant, en cas de dégradation d'un RVM, ou par simple variance réseau au voisinage du plafond.
+La quatrième ligne est celle que la plupart des programmes ont sous-conçue. Un dépassement de délai n'est pas une erreur interne à avaler. C'est un résultat prévu par le scheme, assorti d'une obligation d'information, et il se produira : lors d'incidents chez le PSP répondant, en cas de dégradation d'un RVM, ou par simple variance réseau au voisinage du plafond.
 
-L'interopérabilité est assurée par des **Routing and/or Verification Mechanisms**. Un PSP peut se raccorder à ses contreparties via un RVM plutôt que de construire une joignabilité bilatérale avec chaque établissement de la zone SEPA, et les RVM doivent passer un processus de qualification de l'EPC. C'était le bon choix d'architecture — l'alternative est un maillage inconstructible — mais il introduit un tiers concentré dans le chemin d'autorisation d'un service de paiement réglementé. Cela relève du registre d'information DORA et de l'analyse du risque de concentration, pas seulement d'un dossier fournisseur.
+L'interopérabilité est assurée par des **Routing and/or Verification Mechanisms**. Un PSP peut se raccorder à ses contreparties via un RVM plutôt que de construire une joignabilité bilatérale avec chaque établissement de la zone SEPA, et les RVM doivent passer un processus de qualification de l'EPC. C'était le bon choix d'architecture, l'alternative est un maillage inconstructible, mais il introduit un tiers concentré dans le chemin d'autorisation d'un service de paiement réglementé. Cela relève du registre d'information DORA et de l'analyse du risque de concentration, pas seulement d'un dossier fournisseur.
 
 ## La correspondance approchante, c'est tout le problème
 
@@ -153,19 +153,19 @@ Deux engagements de conception changent nettement l'issue.
 
 **Rendre le passage outre délibéré et enregistré.** La décision du donneur d'ordre après un avertissement est l'artefact le plus important que produit l'interaction. Elle détermine qui supporte la perte. Elle doit être un acte explicite, capté avec la chaîne exacte affichée, et non la conséquence implicite d'un clic sur le même bouton que d'habitude.
 
-**Puis mesurer ce qui compte vraiment.** Non pas le nombre d'avertissements levés, mais la proportion de ceux qui sont outrepassés — et, parmi eux, combien ont ensuite fait l'objet d'une contestation. Un taux élevé de passages outre sur des paiements authentiques signifie que le rapprochement est trop strict. Un taux élevé de contestations parmi les passages outre signifie que l'avertissement n'est pas lu.
+**Puis mesurer ce qui compte vraiment.** Non pas le nombre d'avertissements levés, mais la proportion de ceux qui sont outrepassés, et, parmi eux, combien ont ensuite fait l'objet d'une contestation. Un taux élevé de passages outre sur des paiements authentiques signifie que le rapprochement est trop strict. Un taux élevé de contestations parmi les passages outre signifie que l'avertissement n'est pas lu.
 
 ## Les fichiers de masse ont cassé le modèle, et la renonciation est devenue le contrôle
 
 Les paiements unitaires de détail n'ont jamais été le cas difficile. Les fichiers de paiement d'entreprise, si.
 
-Un client entreprise soumet un fichier de paiement — le plus souvent un `pain.001` — contenant des centaines ou des milliers de virements. La vérification n'opère pas sur des fichiers. Elle opère sur des bénéficiaires. La banque doit donc dégrouper le fichier, lever une requête par ligne et collecter les réponses, chacune soumise au même plafond de cinq secondes, avant que le fichier puisse être libéré. Les clarifications du scheme sur la fourniture en masse existent parce que cela ne ressortait pas du texte réglementaire.
+Un client entreprise soumet un fichier de paiement : le plus souvent un `pain.001` : contenant des centaines ou des milliers de virements. La vérification n'opère pas sur des fichiers. Elle opère sur des bénéficiaires. La banque doit donc dégrouper le fichier, lever une requête par ligne et collecter les réponses, chacune soumise au même plafond de cinq secondes, avant que le fichier puisse être libéré. Les clarifications du scheme sur la fourniture en masse existent parce que cela ne ressortait pas du texte réglementaire.
 
 Le règlement a anticipé la pression. Les utilisateurs de services de paiement qui ne sont pas des consommateurs peuvent renoncer au service de vérification lorsqu'ils soumettent plusieurs ordres de paiement en lot, et peuvent y souscrire de nouveau. Cette seule disposition porte désormais une part disproportionnée de la charge opérationnelle, et elle mérite d'être traitée comme un contrôle, non comme une commodité.
 
 Deux conséquences en découlent pour les équipes de banque d'entreprise.
 
-La renonciation est une **décision de risque prise une fois et héritée des milliers de fois**. Un trésorier qui renonce à la vérification pour les soumissions de masse a retiré un contrôle antifraude de chaque paiement de chaque fichier à venir, jusqu'à ce que la décision soit revue. Elle devrait suivre la cadence de revue d'un changement de mandat, avec un responsable nommé, une date d'expiration et une réattestation périodique — pas une case cochée à l'entrée en relation et jamais revue.
+La renonciation est une **décision de risque prise une fois et héritée des milliers de fois**. Un trésorier qui renonce à la vérification pour les soumissions de masse a retiré un contrôle antifraude de chaque paiement de chaque fichier à venir, jusqu'à ce que la décision soit revue. Elle devrait suivre la cadence de revue d'un changement de mandat, avec un responsable nommé, une date d'expiration et une réattestation périodique, pas une case cochée à l'entrée en relation et jamais revue.
 
 La **meilleure réponse est en amont**. Vérifier à la soumission du fichier, c'est se placer au mauvais point du cycle de vie : le bénéficiaire a été créé dans l'ERP ou le système de trésorerie des semaines plus tôt, et c'est là qu'un numéro de compte substitué fait ses dégâts. Exécuter la vérification à la création du bénéficiaire et à chaque modification ultérieure de coordonnées bancaires déplace le contrôle au moment du changement, retire toute pression de latence sur la campagne de paiement et produit un volume de contrôles bien moindre pour une décision de bien plus grande valeur. Les banques qui offrent la vérification au niveau du bénéficiaire comme service permanent à leurs clients entreprises traitent le vrai problème ; celles qui ne vérifient qu'à la soumission traitent l'échéance.
 
@@ -175,7 +175,7 @@ Le scheme définit des réponses. Il ne définit pas de conséquences. C'est dan
 
 Prenez la séquence désormais banale. Une banque lève un avertissement de correspondance approchante. Le donneur d'ordre poursuit. L'argent part chez un fraudeur. La banque a exécuté son obligation à la lettre et peut le prouver. Le donneur d'ordre affirme que l'avertissement était ambigu et qu'on ne lui a pas dit ce qui n'allait pas.
 
-Les deux positions se défendent, et c'est là le problème. Le règlement impose le service et, lorsqu'un PSP ne le fournit pas, envisage des conséquences sur la perte qui en résulte. Il ne tranche pas le cas où le service a fonctionné, l'avertissement a été affiché, et l'humain a mal décidé. Les transpositions nationales, les décisions de médiateurs et — avec le temps — la jurisprudence trancheront de façon inégale d'un État membre à l'autre.
+Les deux positions se défendent, et c'est là le problème. Le règlement impose le service et, lorsqu'un PSP ne le fournit pas, envisage des conséquences sur la perte qui en résulte. Il ne tranche pas le cas où le service a fonctionné, l'avertissement a été affiché, et l'humain a mal décidé. Les transpositions nationales, les décisions de médiateurs et, avec le temps, la jurisprudence trancheront de façon inégale d'un État membre à l'autre.
 
 Trois conséquences pour les établissements qui préfèrent façonner cette issue plutôt que la subir.
 
@@ -196,7 +196,7 @@ Pour les établissements déjà en production, le travail relève désormais de 
 5. **Réattester chaque renonciation de masse.** Lui donner une date d'expiration. Lui nommer un responsable. Faire du renouvellement une décision, et non l'absence de décision.
 6. **Préparer la tranche hors zone euro.** Les prestataires établis hors de la zone euro entrent dans le périmètre selon un calendrier ultérieur courant jusqu'en 2027. Les établissements présents des deux côtés devraient construire une capacité, pas deux.
 
-Le règlement a supprimé le choix de vérifier ou non. Ce qui reste est entièrement une question de qualité d'exécution — et l'écart entre une implémentation qui réduit la fraude et une autre qui satisfait seulement un auditeur se voit à trois endroits : l'écran de correspondance approchante, le registre des renonciations en masse et la piste de preuve derrière un passage outre.
+Le règlement a supprimé le choix de vérifier ou non. Ce qui reste est entièrement une question de qualité d'exécution, et l'écart entre une implémentation qui réduit la fraude et une autre qui satisfait seulement un auditeur se voit à trois endroits : l'écran de correspondance approchante, le registre des renonciations en masse et la piste de preuve derrière un passage outre.
 
 ## Foire aux questions
 
@@ -204,7 +204,7 @@ Le règlement a supprimé le choix de vérifier ou non. Ce qui reste est entièr
 Non. Bien que l'exigence ait été introduite par l'Instant Payments Regulation, l'obligation de vérification s'attache aux virements du périmètre en général, y compris aux virements SEPA standards, et pas seulement au SCT Inst. Les programmes cadrés sur les seuls paiements instantanés ont sous-estimé la surface d'intégration.
 
 **Une banque peut-elle facturer la Verification of Payee ?**  
-Pas au donneur d'ordre pour le service exigé par l'Article 5c — le règlement impose la gratuité. Les services adjacents qui vont au-delà de l'obligation, comme la vérification des bénéficiaires à leur création ou lors d'un changement de coordonnées bancaires pour les clients entreprises, sortent de cette contrainte et c'est là qu'une proposition commerciale existe légitimement.
+Pas au donneur d'ordre pour le service exigé par l'Article 5c : le règlement impose la gratuité. Les services adjacents qui vont au-delà de l'obligation, comme la vérification des bénéficiaires à leur création ou lors d'un changement de coordonnées bancaires pour les clients entreprises, sortent de cette contrainte et c'est là qu'une proposition commerciale existe légitimement.
 
 **Que se passe-t-il si l'établissement répondant ne répond pas à temps ?**  
 Le scheme fixe un maximum de cinq secondes pour que le PSP demandeur obtienne une réponse. Un dépassement de délai produit un résultat « vérification impossible », qui est un résultat défini dont le donneur d'ordre doit être informé, et non une erreur interne à étouffer. Chaque établissement doit décider, canal par canal, si ce résultat bloque, avertit ou laisse passer.
@@ -221,6 +221,6 @@ Pas automatiquement, ni uniformément. Le règlement impose le service ; il ne r
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Available at: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Available at: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Available at: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Available at: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook : frequently asked questions*. Brussels: EPC. Available at: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Available at: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Available at: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

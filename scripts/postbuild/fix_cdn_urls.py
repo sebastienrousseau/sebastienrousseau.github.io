@@ -21,7 +21,7 @@ New CDN conventions (see /Users/seb/Code/Public/CDN/cloudcdn.pro):
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -44,7 +44,7 @@ SOURCE_GLOBS = (
 URL_RE = re.compile(r"https://(?:kura|cloudcdn)\.pro/[^\s\"'<>)\\]+")
 
 # Project codenames that historically used ``/<proj>/images/...`` and now live
-# under ``/clients/<proj>/v1/...`` — verified by listing the CDN tree.
+# under ``/clients/<proj>/v1/...``: verified by listing the CDN tree.
 PROJECT_PREFIXES = {
     "akande",
     "alienstudio",

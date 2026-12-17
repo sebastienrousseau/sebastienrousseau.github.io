@@ -25,7 +25,7 @@ keywords: "platform EXTC, ERC-223, kontrak pintar Ethereum, seni bina token, ber
 
 ## Masalah Reka Bentuk: Mengapa ERC-20 Tidak Mencukupi
 
-Piawaian ERC-20, yang dicadangkan pada 2015 dan diformalkan dalam Ethereum Improvement Proposal 20, mentakrifkan antara muka token boleh tukar ganti berkanun yang menggerakkan ledakan ICO pada 2017–2018. Enam fungsi terasnya — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, dan `allowance` — sudah mencukupi untuk penerbitan dan pertukaran token yang mudah.
+Piawaian ERC-20, yang dicadangkan pada 2015 dan diformalkan dalam Ethereum Improvement Proposal 20, mentakrifkan antara muka token boleh tukar ganti berkanun yang menggerakkan ledakan ICO pada 2017–2018. Enam fungsi terasnya (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, dan `allowance`) sudah mencukupi untuk penerbitan dan pertukaran token yang mudah.
 
 Namun, bagi sebuah platform pembayaran, ERC-20 mempunyai kecacatan kritikal untuk pengeluaran. Fungsi `transfer(address _to, uint256 _value)` memindahkan token ke mana-mana alamat, termasuk alamat kontrak, tanpa mencetuskan sebarang kod dalam kontrak penerima. Kontrak yang tidak diprogramkan secara khusus untuk menjejaki pindahan ERC-20 yang masuk tidak mempunyai cara untuk mengesannya. Token yang dihantar dengan cara ini terperangkap secara kekal, tanpa mekanisme untuk pemulihan.
 
@@ -35,12 +35,12 @@ Komuniti Ethereum menganggarkan bahawa berpuluh-puluh juta dolar token ERC-20 te
 
 ERC-223, yang dicadangkan pada penjejak isu GitHub Ethereum EIPs, menangani masalah kehilangan senyap dengan mengubah apa yang perlu dilakukan oleh sesuatu pindahan token. Di bawah ERC-223, `transfer(address _to, uint256 _value, bytes _data)` memeriksa sama ada alamat penerima mengandungi kod kontrak. Jika ya, pindahan itu memanggil `_to.tokenFallback(address _from, uint256 _value, bytes _data)`.
 
-Sifat kritikalnya: jika kontrak penerima tidak melaksanakan `tokenFallback`, keseluruhan transaksi pindahan akan berbalik. Tiada token meninggalkan baki penghantar. Tiada token terperangkap. Pindahan itu bersifat atomik — ia sama ada selesai dengan kod penerima dilaksanakan, atau ia gagal sepenuhnya dengan keadaan kekal tidak berubah.
+Sifat kritikalnya: jika kontrak penerima tidak melaksanakan `tokenFallback`, keseluruhan transaksi pindahan akan berbalik. Tiada token meninggalkan baki penghantar. Tiada token terperangkap. Pindahan itu bersifat atomik: ia sama ada selesai dengan kod penerima dilaksanakan, atau ia gagal sepenuhnya dengan keadaan kekal tidak berubah.
 
 Bagi EXTC, ini bermaksud:
 
 - **Pembayaran kepada kontrak pintar selamat secara reka bentuk.** Kontrak eskro, dompet berbilang tandatangan, dan kontrak pemberian pinjaman boleh menerima token EXTC tanpa sebarang risiko dana hilang secara tidak boleh balik.
-- **Medan `_data` membolehkan metadata pembayaran yang kaya.** Muatan bait boleh membawa rujukan invois, kod penghalaan, atau atestasi pematuhan — maklumat yang tidak dapat disampaikan oleh pindahan ERC-20 yang ringkas.
+- **Medan `_data` membolehkan metadata pembayaran yang kaya.** Muatan bait boleh membawa rujukan invois, kod penghalaan, atau atestasi pematuhan: maklumat yang tidak dapat disampaikan oleh pindahan ERC-20 yang ringkas.
 - **Kos gas sedikit lebih tinggi.** Memanggil `tokenFallback` menambah kira-kira 2,000–5,000 gas setiap pindahan, satu overhed kecil pada harga gas 2018.
 
 ## Seni Bina Kontrak EXTC
@@ -59,7 +59,7 @@ Lapan belas tempat perpuluhan memberikan EXTC ketepatan sub-sen, sepadan dengan 
 
 ### 2. Jumlah Bekalan Tetap
 
-Jumlah bekalan ditetapkan semasa penggunaan kontrak dan tidak boleh dikembang oleh cetakan seterusnya. Pilihan reka bentuk ini menjadikan EXTC deflasi: mana-mana token yang dikeluarkan secara kekal daripada peredaran — melalui operasi bakar yang tidak boleh balik — mengurangkan bekalan tanpa gantian. Model bekalan tetap adalah lazim dalam reka bentuk token pembayaran 2018, mencerminkan andaian berpengaruh Bitcoin bahawa tekanan deflasi adalah suatu ciri yang baik bagi medium pertukaran.
+Jumlah bekalan ditetapkan semasa penggunaan kontrak dan tidak boleh dikembang oleh cetakan seterusnya. Pilihan reka bentuk ini menjadikan EXTC deflasi: mana-mana token yang dikeluarkan secara kekal daripada peredaran, melalui operasi bakar yang tidak boleh balik, mengurangkan bekalan tanpa gantian. Model bekalan tetap adalah lazim dalam reka bentuk token pembayaran 2018, mencerminkan andaian berpengaruh Bitcoin bahawa tekanan deflasi adalah suatu ciri yang baik bagi medium pertukaran.
 
 ### 3. Baki dan Pindahan Patuh ERC-223
 
@@ -77,7 +77,7 @@ Ini menghapuskan risiko titik kegagalan tunggal bagi akaun korporat sambil menge
 
 ### 5. Arahan Tetap Berkunci Masa Mengikut Ketinggian Blok
 
-Pembayaran berulang — gaji, langganan, bayaran balik pinjaman berjadual — memerlukan primitif arahan tetap. EXTC melaksanakan ini sebagai kunci masa: satu rekod pindahan disimpan dalam kontrak dengan parameter `releaseBlock`. Pindahan itu tidak boleh dilaksanakan sehingga ketinggian blok Ethereum mencapai `releaseBlock`.
+Pembayaran berulang (gaji, langganan, bayaran balik pinjaman berjadual) memerlukan primitif arahan tetap. EXTC melaksanakan ini sebagai kunci masa: satu rekod pindahan disimpan dalam kontrak dengan parameter `releaseBlock`. Pindahan itu tidak boleh dilaksanakan sehingga ketinggian blok Ethereum mencapai `releaseBlock`.
 
 Ketinggian blok sebagai proksi masa merupakan pilihan pragmatik pada 2018. Ethereum menyasarkan selang blok 15 saat, menjadikan ketinggian blok sebagai proksi yang agak boleh dipercayai bagi masa jam dinding dalam julat beberapa minit. Cap masa mutlak (`block.timestamp`) tersedia tetapi terdedah kepada manipulasi pelombong dalam tetingkap ±900 saat, menjadikan ketinggian blok sebagai rujukan yang lebih selamat bagi kontrak kewangan.
 
@@ -88,7 +88,7 @@ Primitif pemberian pinjaman EXTC ialah komponen yang paling kompleks. Reka bentu
 1. **Peminjam mengunci cagaran.** Peminjam memanggil `lockCollateral(uint256 _collateralAmount)`, memindahkan token EXTC ke eskro kontrak pemberian pinjaman melalui `tokenFallback` ERC-223.
 2. **Pemeriksaan nisbah pinjaman-nilai.** Kontrak membaca nisbah LTV yang telah dikonfigurasikan terlebih dahulu (cth. 50%) dan mengira jumlah pinjaman maksimum terhadap cagaran yang dikunci.
 3. **Pengeluaran pinjaman atomik.** Jika cagaran memenuhi ambang minimum, kontrak segera memindahkan jumlah pinjaman ke alamat peminjam. Tiada barisan penajajaminan, tiada jawatankuasa kredit, tiada kelewatan penyelesaian.
-4. **Bayaran balik dan pelepasan.** Apabila bayaran balik dibuat — prinsipal ditambah kadar faedah tetap — kontrak melepaskan cagaran semula kepada peminjam. Kegagalan membayar balik menjelang `releaseBlock` mencetuskan pembubaran automatik: kontrak memindahkan cagaran ke alamat yang ditetapkan oleh pemberi pinjaman.
+4. **Bayaran balik dan pelepasan.** Apabila bayaran balik dibuat, prinsipal ditambah kadar faedah tetap, kontrak melepaskan cagaran semula kepada peminjam. Kegagalan membayar balik menjelang `releaseBlock` mencetuskan pembubaran automatik: kontrak memindahkan cagaran ke alamat yang ditetapkan oleh pemberi pinjaman.
 
 Keseluruhan aliran dikuatkuasakan oleh kod kontrak. Tiada pihak perlu mempercayai pihak yang satu lagi atau bergantung pada perantara untuk menguatkuasakan terma.
 
@@ -100,7 +100,7 @@ Dua kekangan mendedahkan diri dalam amalan:
 
 **Kos gas.** Pada kemuncak Januari 2018, harga gas Ethereum mencapai 50–100 gwei, menjadikan satu pindahan token ERC-223 berkos $0.50–$2.00. Bagi mikro-pembayaran atau remitans bernilai $10–$50, yuran tersebut adalah terlalu mahal.
 
-**Daya pemprosesan.** Had gas blok mainnet Ethereum pada awal 2018 adalah kira-kira 8 juta gas. Satu pindahan ERC-223 menggunakan kira-kira 50,000–80,000 gas. Oleh itu, rangkaian boleh memproses kira-kira 100–160 pindahan token EXTC setiap blok, atau sekitar 7–11 sesaat pada selang blok 15 saat. Skala rangkaian pembayaran — beratus atau beribu transaksi sesaat — tidak dapat dicapai di atas Ethereum awam tanpa infrastruktur Layer-2 yang belum wujud dalam bentuk pengeluaran ketika itu.
+**Daya pemprosesan.** Had gas blok mainnet Ethereum pada awal 2018 adalah kira-kira 8 juta gas. Satu pindahan ERC-223 menggunakan kira-kira 50,000–80,000 gas. Oleh itu, rangkaian boleh memproses kira-kira 100–160 pindahan token EXTC setiap blok, atau sekitar 7–11 sesaat pada selang blok 15 saat. Skala rangkaian pembayaran, beratus atau beribu transaksi sesaat, tidak dapat dicapai di atas Ethereum awam tanpa infrastruktur Layer-2 yang belum wujud dalam bentuk pengeluaran ketika itu.
 
 Ini merupakan kekangan infrastruktur, bukan kecacatan reka bentuk dalam EXTC. Logik kontrak adalah betul. Blockchain asas belum mampu menyokong jumlah pembayaran pada skala industri kewangan.
 
@@ -108,13 +108,13 @@ Ini merupakan kekangan infrastruktur, bukan kecacatan reka bentuk dalam EXTC. Lo
 
 Beberapa corak reka bentuk daripada EXTC disahkan oleh pembangunan seterusnya:
 
-**Pindahan token atomik dengan pemberitahuan penerima** — sifat teras ERC-223 — menjadi asas kepada ERC-777 (2019), yang melanjutkan model pemberitahuan dan kemudiannya digabungkan ke dalam protokol pemberian pinjaman DeFi. Corak `tokenFallback` muncul di seluruh seni bina DeFi moden.
+**Pindahan token atomik dengan pemberitahuan penerima**, sifat teras ERC-223, menjadi asas kepada ERC-777 (2019), yang melanjutkan model pemberitahuan dan kemudiannya digabungkan ke dalam protokol pemberian pinjaman DeFi. Corak `tokenFallback` muncul di seluruh seni bina DeFi moden.
 
-**Keizinan berbilang tandatangan untuk pengeluaran dana korporat** — corak mewajibkan berbilang tandatangan atas rantai sebelum pelaksanaan — menjadi model piawai bagi pengurusan perbendaharaan DAO dan penyelesaian kustodi institusi. Gnosis Safe, yang dilancarkan pada 2018, mempopularkan corak ini pada skala besar.
+**Keizinan berbilang tandatangan untuk pengeluaran dana korporat**, corak mewajibkan berbilang tandatangan atas rantai sebelum pelaksanaan, menjadi model piawai bagi pengurusan perbendaharaan DAO dan penyelesaian kustodi institusi. Gnosis Safe, yang dilancarkan pada 2018, mempopularkan corak ini pada skala besar.
 
-**Pinjaman segera bersandarkan cagaran tanpa perantara** — mekanisme mengunci cagaran dalam eskro dan melepaskan hasil pinjaman secara atomik — ialah reka bentuk asas protokol pemberian pinjaman DeFi seperti Compound (2018) dan Aave (2020).
+**Pinjaman segera bersandarkan cagaran tanpa perantara**, mekanisme mengunci cagaran dalam eskro dan melepaskan hasil pinjaman secara atomik, ialah reka bentuk asas protokol pemberian pinjaman DeFi seperti Compound (2018) dan Aave (2020).
 
-**Kunci masa mengikut ketinggian blok untuk pembayaran berjadual** — corak mengekod masa pelaksanaan masa hadapan dalam kontrak — muncul dalam kontrak peletakhakan token, cadangan tadbir urus tertangguh, dan reka bentuk orakel harga purata berwajaran masa (TWAP) di seluruh ekosistem DeFi.
+**Kunci masa mengikut ketinggian blok untuk pembayaran berjadual**, corak mengekod masa pelaksanaan masa hadapan dalam kontrak, muncul dalam kontrak peletakhakan token, cadangan tadbir urus tertangguh, dan reka bentuk orakel harga purata berwajaran masa (TWAP) di seluruh ekosistem DeFi.
 
 Eksperimen EXTC tidak mencapai skala pengeluaran. Infrastruktur yang diperlukan untuk menjadikan reka bentuk itu berdaya maju mengambil masa tiga hingga lima tahun lagi untuk matang. Persoalan reka bentuk yang diajukannya adalah persoalan yang tepat untuk 2018.
 
@@ -122,7 +122,7 @@ Eksperimen EXTC tidak mencapai skala pengeluaran. Infrastruktur yang diperlukan 
 
 **Mengapa ERC-223 tidak pernah diterima pakai sebagai piawaian token dominan walaupun ia menyelesaikan kecacatan ERC-20?**
 
-ERC-223 mewajibkan kontrak penerima melaksanakan `tokenFallback`, memutuskan keserasian ke belakang dengan ribuan kontrak yang sudah digunakan untuk token ERC-20. Ekosistem ERC-20 sedia ada terlalu besar untuk dipindahkan. Cadangan seterusnya — terutamanya ERC-777 dan ERC-1363 — menangani masalah yang sama dengan pertimbangan keserasian yang berbeza, tetapi ERC-20 kekal dominan menerusi gabungan kesan rangkaian dan pengenalan corak token berbalut yang mengelakkan senario kehilangan senyap.
+ERC-223 mewajibkan kontrak penerima melaksanakan `tokenFallback`, memutuskan keserasian ke belakang dengan ribuan kontrak yang sudah digunakan untuk token ERC-20. Ekosistem ERC-20 sedia ada terlalu besar untuk dipindahkan. Cadangan seterusnya, terutamanya ERC-777 dan ERC-1363, menangani masalah yang sama dengan pertimbangan keserasian yang berbeza, tetapi ERC-20 kekal dominan menerusi gabungan kesan rangkaian dan pengenalan corak token berbalut yang mengelakkan senario kehilangan senyap.
 
 **Apa yang berlaku kepada token dan platform EXTC?**
 
@@ -140,5 +140,5 @@ Kontrak EXTC ditulis untuk Solidity 0.4.x, versi dominan pada awal 2018. Solidit
 
 - Ethereum Foundation, (2015). [EIP-20: Token Standard ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, Ethereum GitHub, (2017). [ERC-223 Token Standard Proposal ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [OpenZeppelin Contracts — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [OpenZeppelin Contracts: SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Ethereum Foundation, (2014). [Ethereum Whitepaper ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").

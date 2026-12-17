@@ -23,7 +23,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "agentic payments 2026, AI agent payments, Mastercard Agent Pay, Rabobank AI payment, AP2, A2A, x402, MCP, machine payments protocol, payment consent, Regulation E, EFTA, payment liability, verifiable intent, tokenisation, passkeys, banking UX, AI commerce"
 language: "en-GB"
-excerpt: "Agentic payments crossed from concept to live transaction in 2026 — Mastercard and Rabobank executed a Netherlands AI-agent payment via Agent Pay, AP2-style cryptographic mandates are emerging, and HM Treasury says payment-services regulation must adapt. The banking architecture question is consent, identity, liability, and pre-settlement evidence."
+excerpt: "Agentic payments crossed from concept to live transaction in 2026: Mastercard and Rabobank executed a Netherlands AI-agent payment via Agent Pay, AP2-style cryptographic mandates are emerging, and HM Treasury says payment-services regulation must adapt. The banking architecture question is consent, identity, liability, and pre-settlement evidence."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "en_GB"
@@ -40,7 +40,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Agentic Payments in Banking 2026: Consent and Liability"
 short_name: "sebastienrousseau"
-subtitle: "Agentic payments are changing the payment UX from human-clicked transactions to delegated, bounded, auditable AI execution — forcing banks to redesign consent, authentication, dispute handling, and liability."
+subtitle: "Agentic payments are changing the payment UX from human-clicked transactions to delegated, bounded, auditable AI execution: forcing banks to redesign consent, authentication, dispute handling, and liability."
 tags: "agentic payments, AI payments, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, verifiable intent, consent, liability, Regulation E, EFTA, tokenisation, passkeys, payment UX, banking innovation, ISO 20022, DORA, post-quantum cryptography, quantum computing, AI, stablecoins, tokenised deposits, cross-border payments"
 theme-color: "0, 83, 191"
 title: "Agentic Payments in Banking: Consent, Liability, and the New Payment UX in 2026"
@@ -52,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "The 2026 agentic payments blueprint — consent mandates, verifiable intent, liability, card-token security, AI payment protocols, and the banking UX shift from click-to-pay to delegated execution."
+item_description: "The 2026 agentic payments blueprint: consent mandates, verifiable intent, liability, card-token security, AI payment protocols, and the banking UX shift from click-to-pay to delegated execution."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -81,7 +81,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "The 2026 agentic payments blueprint — consent mandates, verifiable intent, liability, card-token security, AI payment protocols, and the banking UX shift from click-to-pay to delegated execution."
+twitter_description: "The 2026 agentic payments blueprint: consent mandates, verifiable intent, liability, card-token security, AI payment protocols, and the banking UX shift from click-to-pay to delegated execution."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -280,7 +280,7 @@ Banks should start with low-risk, low-value, bounded use cases where mandates, s
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026" class="related-media" aria-label="Digital Assets in 2026: The Infrastructure Transition Banks Cannot Delay" tabindex="-1"><img alt="Digital asset infrastructure diagram showing tokenised real-world assets, stablecoins, tokenised deposits, custody, settlement, collateral mobility, and bank platform layers" src="https://cloudcdn.pro/stocks/images/corporate-finance.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026">Digital Assets in 2026: The Infrastructure Transition Banks Cannot Delay</a></h3><p><time datetime="2026-05-28">2026-05-28</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI as the Operating System of Payments: Fraud, Routing, Resilience, and Compliance in 2026" tabindex="-1"><img alt="AI payments operating system diagram showing fraud scoring, multi-rail routing, liquidity forecasting, ISO 20022 data, compliance screening, and exception repair" src="https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI as the Operating System of Payments: Fraud, Routing, Resilience, and Compliance in 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026" class="related-media" aria-label="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control" tabindex="-1"><img alt="Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index — measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control" src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026">The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control</a></h3><p><time datetime="2026-06-07">2026-06-07</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026" class="related-media" aria-label="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control" tabindex="-1"><img alt="Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index, measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control" src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026">The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control</a></h3><p><time datetime="2026-06-07">2026-06-07</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

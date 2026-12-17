@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract distributed-ledgerrooster dat uitkristalliseert tot een gecertificeerde auditruggengraat — de overgang van retrospectieve, op entiteiten gebaseerde audits naar continue, cryptografisch verifieerbare blockchainassurance voor wholesalebankieren"
+banner_alt: "Abstract distributed-ledgerrooster dat uitkristalliseert tot een gecertificeerde auditruggengraat: de overgang van retrospectieve, op entiteiten gebaseerde audits naar continue, cryptografisch verifieerbare blockchainassurance voor wholesalebankieren"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Van bewijs naar waarheid: gecertificeerde blockchains en bancair vertrouwen"
 short_name: "sebastienrousseau"
-subtitle: "Waarom certificeerbare ledgerassurance — en niet onveranderlijkheid alleen — het institutionele vertrouwen in 2026 bepaalt: het scoren van governance, consensusintegriteit, cryptografie, smart contracts en observeerbaarheid aan de hand van DORA, ISO/IEC TC 307 en CPMI-IOSCO PFMI."
+subtitle: "Waarom certificeerbare ledgerassurance, en niet onveranderlijkheid alleen, het institutionele vertrouwen in 2026 bepaalt: het scoren van governance, consensusintegriteit, cryptografie, smart contracts en observeerbaarheid aan de hand van DORA, ISO/IEC TC 307 en CPMI-IOSCO PFMI."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Van bewijs naar waarheid: waarom gecertificeerde blockchains het volgende tijdperk van bancair vertrouwen zullen bepalen"
@@ -156,7 +156,7 @@ Om het senior management in staat te stellen zijn ledgerplatforms te beoordelen 
 | **Voortgang ISO/IEC TC 307** | Overgang van ISO/TR technische rapporten naar formele certificeringsschema's | Vestigt het eerste gestandaardiseerde kader voor het certificeren van distributed-ledgermotoren | **ISO/IEC JTC 1 / SC 44** (Distributed-ledgertechnologieën) |
 | **Prototypefase van Project Agorá** | Meer dan 40 deelnemende commerciële banken; test van een geïntegreerde ledger voor getokeniseerde deposito's | Verschuift grensoverschrijdende clearing van messaging (SWIFT) naar atomaire getokeniseerde afwikkeling | **Innovation Hub van de Bank voor Internationale Betalingen (BIB)** |
 | **DORA artikel 30 externe audit** | 100 % van de knooppuntaanbieders en infrastructuurhosts geauditeerd aan de hand van beveiligingscriteria | Elimineert "schaduw-validatorknooppunten"; verplicht volledige transparantie van de toeleveringsketen | **Europese toezichthoudende autoriteiten (ETA's)** |
-| **ISO/IEC 42001 (AI-governance)** | AI-model- en trainingslogs cryptografisch onveranderlijk gemaakt on-chain | Zet blockchain in als het onveranderlijke bewijsregister ("auditruggengraat") voor machine learning | **ISO/IEC 42001:2023** (Informatietechnologie — Kunstmatige intelligentie) |
+| **ISO/IEC 42001 (AI-governance)** | AI-model- en trainingslogs cryptografisch onveranderlijk gemaakt on-chain | Zet blockchain in als het onveranderlijke bewijsregister ("auditruggengraat") voor machine learning | **ISO/IEC 42001:2023** (Informatietechnologie, Kunstmatige intelligentie) |
 | **Basel III kapitaaltoereikendheid** | Vermindering van operationeelrisicokapitaalbuffers op basis van gedocumenteerde complexiteitsreductie | Gestandaardiseerde operationeelrisicokaders crediteren de geverifieerde ledgerveerkracht rechtstreeks | **Bazels Comité voor Bankentoezicht (BCBS)** |
 
 ## 05. De "auditruggengraat" van AI: probabilistische intelligentie op deterministische infrastructuur
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Het kritieke pad van deze transactiesequentie vereist dat elke validatie-, uitvo
 
 Om de overgang van organisatorisch naar infrastructureel vertrouwen succesvol te maken, zouden bankbestuurders en senior managers onmiddellijk vier kerndirectieven moeten uitvoeren:
 
-1. **Verplicht ledgeraudits in enterprise risk management (ERM)**: handhaaf een beleid dat geen enkel distributed-ledgerplatform — privaat, publiek of consortium — mag worden ingezet voor kritieke of belangrijke functies (CIF's) zonder te zijn geauditeerd tegen de vijflagige **architectuur van de Index van Gecertificeerde Blockchains** (minimaal CMM-niveau 3).  
+1. **Verplicht ledgeraudits in enterprise risk management (ERM)**: handhaaf een beleid dat geen enkel distributed-ledgerplatform (privaat, publiek of consortium) mag worden ingezet voor kritieke of belangrijke functies (CIF's) zonder te zijn geauditeerd tegen de vijflagige **architectuur van de Index van Gecertificeerde Blockchains** (minimaal CMM-niveau 3).  
 2. **Integreer blockchains als de ISO 42001 AI-bewijsruggengraat**: geef de Chief Risk Officer en de leidende AI-architect opdracht alle hoog-impactmachine-learningmodellen te integreren met een gecertificeerde blockchain, waarmee een manipulatiebestendig auditregister van modelversies, gewichten, invoer en beslissingen ontstaat.  
 3. **Audit de toeleveringsketen van validatorknooppunten (DORA artikel 30)**: verplicht de inkoopafdeling alle externe entiteiten te auditeren die validatorknooppunten hosten of de cloudhosting voor DLT-netwerken beheren, met dezelfde cyberbeveiligings- en operationeleveerkrachtnormen als voor de interne cloudknooppunten van de bank.  
 4. **Stem ledgerarchitecturen af op CPMI-IOSCO en BCBS 239**: geef het platform-engineeringteam opdracht de ledger-uitvoertelemetrie rechtstreeks af te stemmen op de gegevensrapportagevereisten van **BCBS 239** en te waarborgen dat de consensus- en afwikkelingsfinaliteitsparameters strikt voldoen aan de **CPMI-IOSCO-beginselen 8 en 9**.
@@ -230,8 +230,8 @@ In de meeste jurisdicties voldoen zuiver permissionless publieke blockchains nie
 
 * Bazels Comité voor Bankentoezicht (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Bazel: Bank voor Internationale Betalingen. Beschikbaar op: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures en Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Bazel: Bank voor Internationale Betalingen. Beschikbaar op: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Europese Bankautoriteit (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Parijs: EBA. Beschikbaar op: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Europese Bankautoriteit (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Parijs: EBA. Beschikbaar op: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Europees Parlement en Raad van de Europese Unie, 2022. *Verordening (EU) 2022/2554 betreffende digitale operationele weerbaarheid voor de financiële sector (DORA)*. Brussel: Publicatieblad van de Europese Unie. Beschikbaar op: [https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Genève: Internationale Organisatie voor Standaardisatie. Beschikbaar op: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Technisch comité ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Genève: Internationale Organisatie voor Standaardisatie. Beschikbaar op: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Genève: Internationale Organisatie voor Standaardisatie. Beschikbaar op: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Technisch comité ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Genève: Internationale Organisatie voor Standaardisatie. Beschikbaar op: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Beschikbaar op: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

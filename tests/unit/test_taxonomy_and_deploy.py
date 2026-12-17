@@ -9,7 +9,7 @@ carrying it. verify_deploy runs against the live origin after a deploy and is
 the only check that the thing actually serving traffic matches what was built.
 
 Neither had its predicates tested. verify_deploy in particular cannot be
-smoke-tested — it needs a live origin — so every HTTP call here is stubbed and
+smoke-tested, it needs a live origin, so every HTTP call here is stubbed and
 no test opens a socket.
 """
 
@@ -56,7 +56,7 @@ def test_a_complete_entry_is_clean() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Alias collisions — the failure that silently reroutes posts
+# Alias collisions: the failure that silently reroutes posts
 # ---------------------------------------------------------------------------
 
 
@@ -169,7 +169,7 @@ def test_walk_posts_ignores_empty_tag_entries(tmp_path, monkeypatch: pytest.Monk
 
 
 # ---------------------------------------------------------------------------
-# verify_deploy — HTTP fetch
+# verify_deploy: HTTP fetch
 # ---------------------------------------------------------------------------
 
 
@@ -204,7 +204,7 @@ def test_fetch_returns_status_body_and_lowercased_headers(
 
 
 def test_fetch_returns_the_code_for_an_http_error(monkeypatch: pytest.MonkeyPatch) -> None:
-    """A 404 is data — the point of the check — not an exception."""
+    """A 404 is data, the point of the check, not an exception."""
 
     def raise_404(*_a, **_k):
         raise urllib.error.HTTPError("u", 404, "nf", {}, None)
@@ -225,7 +225,7 @@ def test_fetch_raises_failure_when_unreachable(monkeypatch: pytest.MonkeyPatch) 
 
 
 # ---------------------------------------------------------------------------
-# verify_deploy — advertised paths
+# verify_deploy: advertised paths
 # ---------------------------------------------------------------------------
 
 
@@ -296,7 +296,7 @@ def test_check_paths_reports_each_non_200(monkeypatch: pytest.MonkeyPatch) -> No
 
 
 # ---------------------------------------------------------------------------
-# verify_deploy — home description
+# verify_deploy: home description
 # ---------------------------------------------------------------------------
 
 
@@ -334,7 +334,7 @@ def test_home_description_non_200_is_reported(monkeypatch: pytest.MonkeyPatch) -
 
 
 # ---------------------------------------------------------------------------
-# verify_deploy — CSP at the edge
+# verify_deploy: CSP at the edge
 # ---------------------------------------------------------------------------
 
 
@@ -368,6 +368,6 @@ def test_a_hash_pinned_meta_csp_is_clean(monkeypatch: pytest.MonkeyPatch) -> Non
 
 
 def test_a_header_csp_alone_satisfies_the_check(monkeypatch: pytest.MonkeyPatch) -> None:
-    """Meta is absent but the edge sets one — that is a valid deployment."""
+    """Meta is absent but the edge sets one: that is a valid deployment."""
     _home(monkeypatch, "<html></html>", headers={"content-security-policy": "script-src 'self'"})
     assert vd.check_csp(BASE) == []

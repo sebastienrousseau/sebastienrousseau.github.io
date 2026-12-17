@@ -18,7 +18,7 @@ keywords: "Àkàndé, assistant vocal, compréhension du langage naturel, résum
 > - **Le cache SQLite** stocke les hachages SHA-256 de chaînes de requête normalisées, associées au texte brut des réponses de l'API ; les accès au cache ne coûtent aucun jeton et sont traités en moins de 10 ms, ce qui rend les requêtes répétées (telles que la consultation d'une décision prise plus tôt au cours d'une réunion) pratiquement gratuites.
 > - **La conversation à plusieurs tours** est maintenue grâce à la création en mémoire de la liste `messages`, qui est transmise à chaque appel de l'API « Chat Completions » : le modèle reçoit ainsi l'historique complet de la session, ce qui lui permet de se référer aux échanges précédents, au prix d'une augmentation progressive de la consommation de jetons par tour.
 > - **La génération d'un résumé au format PDF** convertit la liste des sessions `messages` en un document fpdf2 mis en forme : les tours de parole des utilisateurs et des assistants sont identifiés, des horodatages sont insérés et la pagination automatique prend en charge les sessions de n'importe quelle durée ; le fichier est enregistré sur le système de fichiers local et n'est pas mis en ligne.
-> - **Limites de confidentialité :** seule la requête en temps réel (ainsi que l'historique de la session jusqu'à la limite de la fenêtre de contexte) quitte l'appareil — aucun enregistrement audio, aucune transcription et aucune réponse mise en cache n'est envoyée à un service distant autre que l'API d'OpenAI.
+> - **Limites de confidentialité :** seule la requête en temps réel (ainsi que l'historique de la session jusqu'à la limite de la fenêtre de contexte) quitte l'appareil, aucun enregistrement audio, aucune transcription et aucune réponse mise en cache n'est envoyée à un service distant autre que l'API d'OpenAI.
 
 [**Àkàndé ⧉**][00] est un assistant vocal open source en Python articulé autour de trois composants modulaires : OpenAI Whisper pour la reconnaissance vocale, l'API GPT-4 Chat Completions pour la compréhension et la génération du langage, ainsi qu'une base de données SQLite locale pour la mise en cache des réponses et la persistance des sessions. Il en résulte un workflow piloté par la voix pouvant être exécuté sur un ordinateur portable sans poids de modèle locaux, sans infrastructure de stockage hors ligne ni pile de conteneurs.
 
@@ -28,12 +28,12 @@ Cet article décrit l'architecture technique de chaque composant, les choix de c
 
 Une interaction Àkàndé type se déroule selon la séquence suivante :
 
-1. **Capture audio** — l'utilisateur parle ; l'application enregistre le son dans un fichier WAV temporaire à l'aide de `sounddevice` ou d'une bibliothèque audio compatible.
-2. **Reconnaissance vocale** — le fichier WAV est envoyé à `openai.audio.transcriptions.create()` (API Whisper) ; la transcription est renvoyée sous forme de chaîne de caractères simple.
-3. **Recherche dans le cache** — la transcription est normalisée (mise en minuscules, espaces supprimés) puis soumise à un hachage SHA-256 ; le hachage est recherché dans la table SQLite locale `response_cache`.
-4. **Appel d'API ou accès au cache** — en cas d'échec, la transcription est ajoutée à la liste de la session `messages` et envoyée à `openai.chat.completions.create()` ; le texte de la réponse est stocké dans le cache.
-5. **Synthèse vocale** — le texte de la réponse est converti en fichier audio à l'aide du point de terminaison `openai.audio.speech.create()` (TTS) ou d'une bibliothèque TTS locale, puis lu.
-6. **Exportation au format PDF** (à la demande) — la liste complète `messages` est sérialisée dans un document fpdf2 formaté, puis enregistrée sur le disque.
+1. **Capture audio** : l'utilisateur parle ; l'application enregistre le son dans un fichier WAV temporaire à l'aide de `sounddevice` ou d'une bibliothèque audio compatible.
+2. **Reconnaissance vocale** : le fichier WAV est envoyé à `openai.audio.transcriptions.create()` (API Whisper) ; la transcription est renvoyée sous forme de chaîne de caractères simple.
+3. **Recherche dans le cache** : la transcription est normalisée (mise en minuscules, espaces supprimés) puis soumise à un hachage SHA-256 ; le hachage est recherché dans la table SQLite locale `response_cache`.
+4. **Appel d'API ou accès au cache** : en cas d'échec, la transcription est ajoutée à la liste de la session `messages` et envoyée à `openai.chat.completions.create()` ; le texte de la réponse est stocké dans le cache.
+5. **Synthèse vocale** : le texte de la réponse est converti en fichier audio à l'aide du point de terminaison `openai.audio.speech.create()` (TTS) ou d'une bibliothèque TTS locale, puis lu.
+6. **Exportation au format PDF** (à la demande) : la liste complète `messages` est sérialisée dans un document fpdf2 formaté, puis enregistrée sur le disque.
 
 ## Intégration d'OpenAI : complétions de conversation et Whisper
 
@@ -80,7 +80,7 @@ messages = [
 ]
 ```
 
-Le paramètre `temperature=0.2` privilégie le déterminisme au détriment de la variété créative — ce qui est important pour les requêtes factuelles, comme le rappel d'une décision prise plus tôt au cours de la session.
+Le paramètre `temperature=0.2` privilégie le déterminisme au détriment de la variété créative : ce qui est important pour les requêtes factuelles, comme le rappel d'une décision prise plus tôt au cours de la session.
 
 ## Cache de réponses SQLite
 
@@ -137,7 +137,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session : {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -163,7 +163,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 2. Les appels à l'API « Chat Completions » transmettent la liste des sessions `messages`, qui peut contenir l'historique complet des conversations pour les sessions à échanges multiples.
 3. La base de données SQLite et les fichiers PDF sont entièrement stockés sur le système de fichiers local ; aucune synchronisation en arrière-plan vers un service cloud n'a lieu.
 
-Pour les cas d'usage par les cadres supérieurs portant sur des sujets sensibles — négociations de fusions-acquisitions, questions relatives au personnel, stratégie réglementaire —, l'historique des sessions transmis à l'API doit être examiné à la lumière de la politique d'utilisation de l'IA de l'organisation avant tout déploiement. La limite `max_tokens` imposée à la ligne de commande du système peut être utilisée pour empêcher la transmission involontaire d'un contexte dépassant le champ de divulgation prévu.
+Pour les cas d'usage par les cadres supérieurs portant sur des sujets sensibles (négociations de fusions-acquisitions, questions relatives au personnel, stratégie réglementaire), l'historique des sessions transmis à l'API doit être examiné à la lumière de la politique d'utilisation de l'IA de l'organisation avant tout déploiement. La limite `max_tokens` imposée à la ligne de commande du système peut être utilisée pour empêcher la transmission involontaire d'un contexte dépassant le champ de divulgation prévu.
 
 ## Foire aux questions
 
@@ -177,7 +177,7 @@ Pour les cas d'usage par les cadres supérieurs portant sur des sujets sensibles
 
 ## Références
 
-1. OpenAI. *Transcriptions audio — API Whisper*. Documentation de la plateforme OpenAI, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Transcriptions audio : API Whisper*. Documentation de la plateforme OpenAI, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *API* *Chat Completions*. Documentation de la plateforme OpenAI, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2 : génération moderne de fichiers PDF pour Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. Consortium SQLite. *Documentation SQLite*. sqlite.org, 2024. https://www.sqlite.org/docs.html

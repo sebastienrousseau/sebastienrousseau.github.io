@@ -39,10 +39,10 @@ referrer: "no-referrer"
 revisit-after: "7 days"
 robots: "index, follow"
 short_name: "sebastienrousseau"
-subtitle: "Neo soul, jazz funk, boom bap, French touch, deep house and West African rhythms — 1,700+ tracks across 39 playlists, free on Spotify and Apple Music."
+subtitle: "Neo soul, jazz funk, boom bap, French touch, deep house and West African rhythms: 1,700+ tracks across 39 playlists, free on Spotify and Apple Music."
 tags: "best spotify playlists, jazz playlists, soul playlists, hip hop playlists, rap playlists, r&b playlists, neo soul playlists, house music playlists, indie rock playlists, pop music playlists"
 theme-color: "0, 67, 165"
-title: "39 Playlists for Focus and Deep Work — Soul, Jazz, Hip-Hop, House"
+title: "39 Playlists for Focus and Deep Work: Soul, Jazz, Hip-Hop, House"
 url: "https://sebastienrousseau.com/playlists"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
@@ -55,7 +55,7 @@ item_description: RSS feed for the site
 item_guid: "https://sebastienrousseau.com/playlists/rss.xml"
 item_link: "https://sebastienrousseau.com/playlists/rss.xml"
 item_pub_date: "Sun, 01 Oct 2023 06:06:06 +0000"
-item_title: "39 Curated Playlists for Work and Focus — Spotify & Apple Music"
+item_title: "39 Curated Playlists for Work and Focus: Spotify & Apple Music"
 last_build_date: "Sun, 01 Oct 2023 06:06:06 +0000"
 managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 pub_date: "Sun, 01 Oct 2023 06:06:06 +0000"
@@ -69,7 +69,7 @@ apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "39 Curated Playlists for Work and Focus — Spotify & Apple Music"
+apple-mobile-web-app-title: "39 Curated Playlists for Work and Focus: Spotify & Apple Music"
 apple-touch-fullscreen: "yes"
 
 # MS Application - The MS Application front matter (YAML).
@@ -84,7 +84,7 @@ twitter_description: "39 hand-built music playlists for focus and deep work: neo
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau, Senior Digital Financial Services Consultant"
 twitter_site: "@wwdseb"
-twitter_title: "39 Curated Playlists for Work and Focus — Spotify & Apple Music"
+twitter_title: "39 Curated Playlists for Work and Focus: Spotify & Apple Music"
 twitter_url: "https://sebastienrousseau.com/playlists"
 
 # Humans.txt - The Humans.txt front matter (YAML).
@@ -99,7 +99,7 @@ site_software: "Static Site Generator, Rust"
 
 ---
 
-Thirty-nine playlists and 1,763 tracks, built for the hours that need a soundtrack — deep work, long reads and late rewrites.
+Thirty-nine playlists and 1,763 tracks, built for the hours that need a soundtrack: deep work, long reads and late rewrites.
 
 Neo soul and nu jazz when the work needs patience. Boom bap and jazz rap when it needs momentum. French touch, deep house and disco house when it needs lift. Lo-fi for the head-down stretch, and West African rhythms running through it all.
 

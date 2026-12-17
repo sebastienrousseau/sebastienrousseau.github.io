@@ -7,13 +7,13 @@ date: "May 18, 2026"
 language: "fr"
 locale: "fr_FR"
 banner: "https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp"
-banner_alt: "Carte de migration vers une cryptographie résistante au quantique pour 2026 — normes NIST PQC, travail sur les protocoles hybrides, assurance QKD, crypto-agilité et niveaux de risque des données bancaires"
+banner_alt: "Carte de migration vers une cryptographie résistante au quantique pour 2026 : normes NIST PQC, travail sur les protocoles hybrides, assurance QKD, crypto-agilité et niveaux de risque des données bancaires"
 keywords: "cryptographie quantique 2026, cryptographie post-quantique, NIST FIPS 203, FIPS 204, FIPS 205, ML-KEM, ML-DSA, SLH-DSA, NCSC PQC, IETF TLS, IPsec, RFC 9794, échange de clés hybride, QKD, ETSI QKD, ISO IEC 23837, crypto-agilité, harvest now decrypt later, HNDL, cryptographie des services financiers, sécurité bancaire"
 tags: "cryptographie quantique, cryptographie post-quantique, PQC, NIST, FIPS 203, FIPS 204, FIPS 205, ML-KEM, ML-DSA, SLH-DSA, NCSC, IETF, TLS, IPsec, QKD, ETSI, crypto-agilité, HNDL, sécurité bancaire"
 item_title: "La réinitialisation de la cryptographie quantique en 2026 : normes PQC, assurance QKD et le chantier de migration que les banques ne peuvent plus différer"
-item_description: "La réinitialisation de la cryptographie quantique 2026 — normes NIST PQC, recommandations de migration du NCSC, maturité protocolaire de l'IETF, assurance QKD, crypto-agilité, et ce que les banques devraient prioriser cette semaine."
+item_description: "La réinitialisation de la cryptographie quantique 2026 : normes NIST PQC, recommandations de migration du NCSC, maturité protocolaire de l'IETF, assurance QKD, crypto-agilité, et ce que les banques devraient prioriser cette semaine."
 twitter_title: "Cryptographie quantique 2026 : normes PQC et migration bancaire"
-twitter_description: "La réinitialisation de la cryptographie quantique 2026 — normes NIST PQC, recommandations de migration du NCSC, maturité protocolaire de l'IETF, assurance QKD, crypto-agilité, et ce que les banques devraient prioriser cette semaine."
+twitter_description: "La réinitialisation de la cryptographie quantique 2026 : normes NIST PQC, recommandations de migration du NCSC, maturité protocolaire de l'IETF, assurance QKD, crypto-agilité, et ce que les banques devraient prioriser cette semaine."
 ---
 
 # La réinitialisation de la cryptographie quantique en 2026 : normes PQC, assurance QKD et le chantier de migration que les banques ne peuvent plus différer
@@ -47,7 +47,7 @@ Le calendrier compte aussi parce que les données financières ont une demi-vie 
 
 La première base est algorithmique. Le programme PQC du NIST donne désormais aux responsables technologiques des cibles nommées : ML-KEM pour l'établissement de clés, ML-DSA pour les signatures numériques générales, et SLH-DSA pour les signatures à base de fonctions de hachage ([NCSC](https://www.ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography "Prochaines étapes pour préparer la PQC")). L'impact pratique est que les équipes d'achats, d'architecture et de gestion des fournisseurs peuvent cesser de demander si des normes PQC existeront, et commencer à demander quand chaque système les supportera.
 
-Le point le plus délicat est la compatibilité. Le NCSC met en garde : les implémentations fondées sur des normes en projet peuvent ne pas être compatibles avec les normes finales — c'est exactement le genre de détail qui fait dérailler les migrations dans les grandes banques s'il est ignoré ([NCSC](https://www.ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography "Prochaines étapes pour préparer la PQC")). Les banques devraient donc séparer les pilotes expérimentaux des trajectoires de migration en production.
+Le point le plus délicat est la compatibilité. Le NCSC met en garde : les implémentations fondées sur des normes en projet peuvent ne pas être compatibles avec les normes finales, c'est exactement le genre de détail qui fait dérailler les migrations dans les grandes banques s'il est ignoré ([NCSC](https://www.ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography "Prochaines étapes pour préparer la PQC")). Les banques devraient donc séparer les pilotes expérimentaux des trajectoires de migration en production.
 
 ### 2. Les protocoles sont le goulot d'étranglement
 

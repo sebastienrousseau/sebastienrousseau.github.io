@@ -6,7 +6,7 @@
 Covers the canonical ``parse_frontmatter`` (now the single parser behind
 ``_core.parse_frontmatter``, ``read_fm`` and
 ``build_translations.parse_frontmatter``), the line-based API, and the
-specific bugs we've already shipped — multi-line YAML scalars, missing
+specific bugs we've already shipped: multi-line YAML scalars, missing
 terminators, etc.
 """
 
@@ -84,7 +84,7 @@ def test_fm_set_inserts_when_missing():
 
 
 # ---------------------------------------------------------------------------
-# Canonical parser — parse_frontmatter
+# Canonical parser: parse_frontmatter
 # ---------------------------------------------------------------------------
 
 
@@ -137,7 +137,7 @@ def test_parse_frontmatter_malformed_lines_are_skipped():
 def test_parse_frontmatter_malformed_quoted_value_is_dropped():
     # An unescaped quote inside a quoted value (real case: _posts/de/
     # 2026-05-17 subtitle with „Hochrisiko") must NOT fall through to
-    # the bare-value branch — the historical parsers dropped the key
+    # the bare-value branch: the historical parsers dropped the key
     # and downstream renderers rely on the absence to derive fallbacks.
     src = '---\nsubtitle: "the „high-risk" deadline"\ntitle: "ok"\n---\nbody'
     out, _ = fm.parse_frontmatter(src)

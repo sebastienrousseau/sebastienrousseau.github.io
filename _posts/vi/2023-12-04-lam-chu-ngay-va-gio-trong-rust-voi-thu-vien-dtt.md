@@ -1,7 +1,7 @@
 ---
 title: 'Làm chủ ngày và giờ trong Rust với thư viện DTT'
 subtitle: 'Một thư viện Rust toàn diện cho xử lý ngày, giờ và múi giờ'
-description: 'DTT — thư viện Rust cho ngày, giờ, múi giờ, định dạng và parsing. Được thiết kế cho các ứng dụng tài chính và backend nghiêm túc về dữ liệu thời gian.'
+description: 'DTT: thư viện Rust cho ngày, giờ, múi giờ, định dạng và parsing. Được thiết kế cho các ứng dụng tài chính và backend nghiêm túc về dữ liệu thời gian.'
 date: 'December 4, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'

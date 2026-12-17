@@ -1,5 +1,5 @@
 {
-  "_comment": "Spanish body-text labels — DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
+  "_comment": "Spanish body-text labels: DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
   "Published": "Publicado el",
   "Updated": "Actualizado el",
   "min read": "min de lectura",

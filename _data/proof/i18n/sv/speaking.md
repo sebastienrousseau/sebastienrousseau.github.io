@@ -149,7 +149,7 @@ faq:
   - q: Anpassar du föredraget till vår institution?
     a: Ja. Varje keynote klipps om för er arkitektur, era tillsynsmyndigheter och er färdplan. Vi pratar innan, och ni ser tråden i föredraget före dagen.
   - q: Är du leverantörsneutral, eller är det här produktförsäljning?
-    a: Leverantörsneutral. Jag säljer ingen plattform och går inte upp på scen för att lyfta en leverantör. När jag nämner ett verktyg är det för att det passar — och jag säger till när det är mitt eget.
+    a: Leverantörsneutral. Jag säljer ingen plattform och går inte upp på scen för att lyfta en leverantör. När jag nämner ett verktyg är det för att det passar, och jag säger till när det är mitt eget.
   - q: Kan du tala under sekretess eller om känsliga ämnen?
     a: Ja. Jag arbetar utan problem under sekretessavtal och kan informera om känsliga frågor. Säg vad som inte får lämna rummet.
   - q: Reser du, och hur lång framförhållning behöver du?

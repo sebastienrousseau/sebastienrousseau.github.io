@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Alacakaranlıkta City of London'ın havadan görünümü — bankaların NIST standartlarından incelenebilir kriptografik koda taşıması gereken kuantum sonrası geçişi simgeliyor"
+banner_alt: "Alacakaranlıkta City of London'ın havadan görünümü: bankaların NIST standartlarından incelenebilir kriptografik koda taşıması gereken kuantum sonrası geçişi simgeliyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib, kuantum sonrası bankacılık geçişini incelenebilir, bellek güvenli Rust koduna dönüştürür — FIPS 203 ML-KEM, hibrit el sıkışmalar, kripto-çeviklik."
+description: "KyberLib, kuantum sonrası bankacılık geçişini incelenebilir, bellek güvenli Rust koduna dönüştürür: FIPS 203 ML-KEM, hibrit el sıkışmalar, kripto-çeviklik."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib, kuantum sonrası bankacılık geçişini incelenebilir, bellek güvenli Rust koduna dönüştürür — FIPS 203 ML-KEM, hibrit el sıkışmalar, kripto-çeviklik."
+item_description: "KyberLib, kuantum sonrası bankacılık geçişini incelenebilir, bellek güvenli Rust koduna dönüştürür: FIPS 203 ML-KEM, hibrit el sıkışmalar, kripto-çeviklik."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib, kuantum sonrası bankacılık geçişini incelenebilir, bellek güvenli Rust koduna dönüştürür — FIPS 203 ML-KEM, hibrit el sıkışmalar, kripto-çeviklik."
+twitter_description: "KyberLib, kuantum sonrası bankacılık geçişini incelenebilir, bellek güvenli Rust koduna dönüştürür: FIPS 203 ML-KEM, hibrit el sıkışmalar, kripto-çeviklik."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau'nun logosu"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib ve Kuantum Sonrası Bankacılık Geçişi"
 twitter_url: "https://sebastienrousseau.com/tr/2026-06-12-kyberlib-ve-2026-da-kuantum-sonrasi"
-excerpt: "KyberLib, kuantum sonrası bankacılık geçişini politika belgesinden incelenebilir Rust koduna taşır — FIPS 203 ML-KEM anahtar kapsülleme, hibrit klasik artı kuantum el sıkışmaları, HSM'ler için no_std derleme, kripto-çevik soyutlama sınırları ve yönetim kurullarının DORA Madde 5 için gereksinim duyduğu yönetişim kanıtı."
+excerpt: "KyberLib, kuantum sonrası bankacılık geçişini politika belgesinden incelenebilir Rust koduna taşır: FIPS 203 ML-KEM anahtar kapsülleme, hibrit klasik artı kuantum el sıkışmaları, HSM'ler için no_std derleme, kripto-çevik soyutlama sınırları ve yönetim kurullarının DORA Madde 5 için gereksinim duyduğu yönetişim kanıtı."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,7 +90,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> 2026'da bankacılık altyapısı, sonu bilinen sistemik bir tehditle karşı karşıya: kuantum ölçekli hesaplama, bugünün aktarım trafiğini koruyan RSA ve ECC anahtar değişimini kıracak. Federal standartlar ve denetim otoritelerinin politika belgeleri farkındalığı artırdı; teknik yürütme ise hâlâ silolarda. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a>, kuantum sonrası anlatıyı somut, bellek güvenli Rust koduna taşıyan açık kaynaklı bir mühendislik şablonudur — NIST standardı ML-KEM'i (FIPS 203) kripto-çevik soyutlama sınırlarının arkasında uygulayarak kurumların, "Şimdi Sakla, Sonra Çöz" saldırıları arşivlerine ulaşmadan önce taşıma güvenliğini ve anahtar kapsüllemeyi yükseltmesine olanak tanır.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> 2026'da bankacılık altyapısı, sonu bilinen sistemik bir tehditle karşı karşıya: kuantum ölçekli hesaplama, bugünün aktarım trafiğini koruyan RSA ve ECC anahtar değişimini kıracak. Federal standartlar ve denetim otoritelerinin politika belgeleri farkındalığı artırdı; teknik yürütme ise hâlâ silolarda. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a>, kuantum sonrası anlatıyı somut, bellek güvenli Rust koduna taşıyan açık kaynaklı bir mühendislik şablonudur: NIST standardı ML-KEM'i (FIPS 203) kripto-çevik soyutlama sınırlarının arkasında uygulayarak kurumların, "Şimdi Sakla, Sonra Çöz" saldırıları arşivlerine ulaşmadan önce taşıma güvenliğini ve anahtar kapsüllemeyi yükseltmesine olanak tanır.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Politikadan incelenebilir koda.</strong> KyberLib, kuantum sonrası kriptografiyi soyut stratejik yol haritalarından somut, yüksek performanslı, denetlenebilir Rust uygulamalarına taşır.</li>
@@ -110,23 +110,23 @@ Kuantum sonrası geçiş bir planlama egzersizi olmaktan çıktı. 2026'da aktif
 > **Yönetici Özeti / Temel Çıkarımlar**
 >
 > - **Tehdit zaten operasyonel.** Saldırganlar bugün "Şimdi Sakla, Sonra Çöz" toplaması yürütüyor; kriptografik olarak anlamlı bir kuantum bilgisayar geldiği gün, veri gizliliği geriye dönük olarak çöker.
-> - **Standartlar nihaileşti.** NIST FIPS 203 (ML-KEM) ve FIPS 204 (ML-DSA), denetim komitelerine açık ve test edilebilir bir kıyas noktası sunar — artık "standartları bekliyoruz" savunması yoktur.
+> - **Standartlar nihaileşti.** NIST FIPS 203 (ML-KEM) ve FIPS 204 (ML-DSA), denetim komitelerine açık ve test edilebilir bir kıyas noktası sunar: artık "standartları bekliyoruz" savunması yoktur.
 > - **KyberLib mühendislik şablonudur.** Bellek güvenli Rust, HSM'ler ve akıllı kartlar için `no_std` derleme ve klasik birlikte çalışabilirliği koruyan hibrit el sıkışma desenleri.
-> - **Kripto-çeviklik kalıcı hedeftir.** Kararlı soyutlama sınırları, ilkellerin uygulama yeniden yazımı olmadan değişmesine olanak verir — tek bir algoritmayı aşan ders budur.
+> - **Kripto-çeviklik kalıcı hedeftir.** Kararlı soyutlama sınırları, ilkellerin uygulama yeniden yazımı olmadan değişmesine olanak verir: tek bir algoritmayı aşan ders budur.
 > - **Sorumluluğu yönetim kurulları taşır.** DORA Madde 5, yöneticilere kişisel sorumluluk yükler; incelenebilir, gözlemlenebilir geçiş kodu bu sorumluluğu karşılayan kanıttır.
 >
 ---
 
 ## Bu Açık Kaynak Projesi 2026'da Neden Önemli
 
-Asimetrik kriptografi geçersizliğe yaklaşırken tehdit, kriptografik olarak anlamlı bir kuantum bilgisayarın inşa edilmesini beklemiyor. Saldırganlar **"Şimdi Sakla, Sonra Çöz" (SNDL)** saldırılarını şimdi yürütüyor — kurumsal banka işlemlerinin, ticari sırların ve kurumsal iletişimlerin şifreli aktarım akışlarını, kuantum yetenekleri olgunlaştığında çözmek amacıyla topluyorlar. Bir banka için bugün hat üzerindeki her klasik el sıkışma, patlaması ertelenmiş bir gizlilik ihlalidir.
+Asimetrik kriptografi geçersizliğe yaklaşırken tehdit, kriptografik olarak anlamlı bir kuantum bilgisayarın inşa edilmesini beklemiyor. Saldırganlar **"Şimdi Sakla, Sonra Çöz" (SNDL)** saldırılarını şimdi yürütüyor: kurumsal banka işlemlerinin, ticari sırların ve kurumsal iletişimlerin şifreli aktarım akışlarını, kuantum yetenekleri olgunlaştığında çözmek amacıyla topluyorlar. Bir banka için bugün hat üzerindeki her klasik el sıkışma, patlaması ertelenmiş bir gizlilik ihlalidir.
 
 Düzenleyiciler somut yükümlülüklerle yanıt verdi:
 
-1. **DORA Madde 6 (BİT risk yönetimi)**, kurumların kriptografik varlık envanteri genelindeki zafiyetleri haritalamasını, tanımlamasını ve azaltmasını zorunlu kılar — kimsenin envantere almadığı ara katman yazılımına gömülü asimetrik anahtar değişimi dâhil.
+1. **DORA Madde 6 (BİT risk yönetimi)**, kurumların kriptografik varlık envanteri genelindeki zafiyetleri haritalamasını, tanımlamasını ve azaltmasını zorunlu kılar: kimsenin envantere almadığı ara katman yazılımına gömülü asimetrik anahtar değişimi dâhil.
 2. **NIST FIPS 203 ve 204**, anahtar kapsülleme (ML-KEM) ve dijital imzalar (ML-DSA) için resmî kuantum sonrası standartları belirleyerek denetim komitelerine geçiş ilerlemesinin ölçüleceği standartlaştırılmış bir kıyas noktası verir.
 
-Bu geçişi canlı operasyonları aksatmadan yürütmek, politika belgelerinin ötesine geçip **incelenebilir, açık kaynaklı kriptografik altyapıya** geçmeyi gerektirir. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") tam olarak bunu sunar: kuantum sonrası dönüşümü ölçülebilir, doğrulanabilir bir mühendislik hattına dönüştüren, FIPS 203 ile uyumlu, bellek güvenli bir Rust kütüphanesi — ve teknoloji yatırımı tartışmasını somut bir Dayanıklılık Getirisine yönlendirir.
+Bu geçişi canlı operasyonları aksatmadan yürütmek, politika belgelerinin ötesine geçip **incelenebilir, açık kaynaklı kriptografik altyapıya** geçmeyi gerektirir. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") tam olarak bunu sunar: kuantum sonrası dönüşümü ölçülebilir, doğrulanabilir bir mühendislik hattına dönüştüren, FIPS 203 ile uyumlu, bellek güvenli bir Rust kütüphanesi, ve teknoloji yatırımı tartışmasını somut bir Dayanıklılık Getirisine yönlendirir.
 
 ## Mimari Merceği
 
@@ -138,7 +138,7 @@ KyberLib kararlı API sınırlarının arkasında oturur ve bir bankanın çekir
 | **Dil** | Bellek güvenli Rust uygulaması | C/C++ için endemik bellek bozulması zafiyetlerini (arabellek taşmaları, use-after-free) ortadan kaldırır | Yapı zinciri bütünlüğünü tehlikeye atan bağımlılık yayılması |
 | **Soyutlama** | Kararlı kripto-çevik sınırlar | Standartlar evrildikçe uygulamalar, birleşik bir arayüzün arkasında algoritma değiştirir | Her gelecekteki geçişte elle yeniden yazım dayatan sabit kodlanmış ilkeller |
 | **Dağıtım** | Hibrit şifreleme el sıkışmaları | Kuantum sonrası KEM'leri klasik algoritmalarla çift sarmalı bir zarfta birleştirir | Eski sistemlerle birlikte çalışabilirliğin kaybı veya sessiz yapılandırma kayması |
-| **Güvence** | SLSA Level 3 menşe kanıtı ve incelenebilir testler | Kod kaynağını ve menşesini garanti eder; örnekler satır satır denetlenebilir | Güvenlik tiyatrosu — uygulama hataları üretimde ortaya çıkan kara kutu kütüphaneler |
+| **Güvence** | SLSA Level 3 menşe kanıtı ve incelenebilir testler | Kod kaynağını ve menşesini garanti eder; örnekler satır satır denetlenebilir | Güvenlik tiyatrosu: uygulama hataları üretimde ortaya çıkan kara kutu kütüphaneler |
 
 ## Takip Edilecek Operasyonel Sinyaller
 
@@ -154,17 +154,17 @@ Denetim kurullarına ve düzenleyicilere kuantum sonrası uyumu kanıtlamak, bel
 
 ## Kuantum Sonrası Kriptografi için Rust Neden Önemli
 
-ML-KEM gibi kuantum sonrası algoritmaları uygulamak, polinom halkaları üzerinde karmaşık, düşük seviyeli matematiksel işlemler gerektirir. Tarihsel olarak bu işlemleri üretim hızında çalıştırmak, elle yazılmış C/C++ veya assembly anlamına geliyordu — bir bankanın yanlış yapma lüksünün en az olduğu kodda, bellek bozulması için geniş bir saldırı yüzeyi.
+ML-KEM gibi kuantum sonrası algoritmaları uygulamak, polinom halkaları üzerinde karmaşık, düşük seviyeli matematiksel işlemler gerektirir. Tarihsel olarak bu işlemleri üretim hızında çalıştırmak, elle yazılmış C/C++ veya assembly anlamına geliyordu: bir bankanın yanlış yapma lüksünün en az olduğu kodda, bellek bozulması için geniş bir saldırı yüzeyi.
 
 Rust, kriptografik mühendisliğin güvenlik duruşunu üç somut şekilde değiştirir:
 
 1. **Derleme zamanı bellek güvenliği.** Rust'ın sahiplik modeli; arabellek taşmalarının, çift serbest bırakmaların ve use-after-free hatalarının derleme zamanında engellenmesini garanti eder. Anahtar boyutlarının ve şifreli metinlerin klasik karşılıklarından belirgin biçimde büyük olduğu kuantum sonrası kütüphanelerde bu özellikle kritiktir.
 2. **Deterministik, sıfır maliyetli soyutlamalar.** Rust, çöp toplayıcı olmadan yerel makine koduna derlenir; yürütme hızı ve bellek ayak izi, güvenliği korurken C tabanlı kütüphanelere eşit veya onlardan üstündür.
-3. **`no_std` uyumluluğu.** KyberLib, Rust'ın standart kütüphanesi olmadan derlenir; böylece kısıtlı, çıplak donanım ortamlarında — Donanım Güvenlik Modülleri (HSM) ve akıllı kartlar dâhil — çalışarak banka düzeyinde kriptografiyi fiziksel güvenlik sınırlarının içinde tutar.
+3. **`no_std` uyumluluğu.** KyberLib, Rust'ın standart kütüphanesi olmadan derlenir; böylece kısıtlı, çıplak donanım ortamlarında, Donanım Güvenlik Modülleri (HSM) ve akıllı kartlar dâhil, çalışarak banka düzeyinde kriptografiyi fiziksel güvenlik sınırlarının içinde tutar.
 
 ## Kripto-Çevik Bir Mimari Tasarlamak
 
-Kriptografik geçişlerin klasik başarısızlık modu sabit kodlamadır: uygulama mantığına doğrudan gömülmüş, her dönüşümde acı verici biçimde yeniden keşfedilen algoritmaya özgü varsayımlar. 2026 için kalıcı hedef **kripto-çevikliktir** — algoritmaları kararlı bir arayüzün arkasında değiştirilebilir modüller olarak ele alan bir soyutlama katmanı; böylece bir sonraki geçiş, varlık envanteri çapında bir yeniden yazım değil, bir yapılandırma değişikliği olur.
+Kriptografik geçişlerin klasik başarısızlık modu sabit kodlamadır: uygulama mantığına doğrudan gömülmüş, her dönüşümde acı verici biçimde yeniden keşfedilen algoritmaya özgü varsayımlar. 2026 için kalıcı hedef **kripto-çevikliktir**: algoritmaları kararlı bir arayüzün arkasında değiştirilebilir modüller olarak ele alan bir soyutlama katmanı; böylece bir sonraki geçiş, varlık envanteri çapında bir yeniden yazım değil, bir yapılandırma değişikliği olur.
 
 Aşağıdaki akış, KyberLib'in kripto-çevik sarmalayıcısının hibrit (klasik artı kuantum sonrası) bir anahtar değişimi el sıkışmasını nasıl koordine ettiğini gösterir:
 
@@ -213,7 +213,7 @@ Operasyonel açıdan önemli ayrıntı hibrit zarftır. Kuantum sonrası ilkelle
 
 Kuantum sonrası güvenlik bir arka ofis şifreleme meselesi değildir; kişisel sonuçları olan bir yönetim kurulu yönetişim konusudur. Üst düzey yöneticiler geçişi yediemin sorumluluğu çerçevesinden ele almalıdır:
 
-- **DORA Madde 5 (yönetişim ve organizasyon)**, BİT güvenliğinin kişisel sorumluluğunu yönetim kuruluna yükler. Açık kaynaklı, gözlemlenebilir testler, bir kişisel sorumluluk denetiminin talep ettiği doğrudan kanıttır — "incelenebilir bir FIPS 203 uygulaması seçtik ve işte uygunluk koşuları" savunulabilir bir yanıttır; "tedarikçimiz bizi temin etti" değildir.
+- **DORA Madde 5 (yönetişim ve organizasyon)**, BİT güvenliğinin kişisel sorumluluğunu yönetim kuruluna yükler. Açık kaynaklı, gözlemlenebilir testler, bir kişisel sorumluluk denetiminin talep ettiği doğrudan kanıttır: "incelenebilir bir FIPS 203 uygulaması seçtik ve işte uygunluk koşuları" savunulabilir bir yanıttır; "tedarikçimiz bizi temin etti" değildir.
 - **Model risk yönetimi (ABD Fed SR 11-7 / UK PRA SS1/23)**, fiyatlama modelleri kadar kriptografik sarmalayıcı mimarilerine de uygulanır. Soyutlama katmanları, aşırı kesinti senaryoları altındaki performans dâhil olmak üzere MRM doğrulamasından geçmelidir.
 - **Basel III operasyonel risk sermayesi**, kanıtlanmış kontrol olgunluğunu ödüllendirir. Test edilmiş hibrit el sıkışmalar, kurumun uzun vadeli operasyonel risk profilini düşürür; sermaye primini kırparak bilanço kapasitesini aktif hazine kullanımına açar.
 

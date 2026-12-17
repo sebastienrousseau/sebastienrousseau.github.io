@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ruang kerja keuangan modern di malam hari — melambangkan intelijen transaksi terpadu yang dibangun BankStatementParser dari CAMT, PAIN.001, MT940, OFX, CSV, dan PDF hasil pindai"
+banner_alt: "Ruang kerja keuangan modern di malam hari: melambangkan intelijen transaksi terpadu yang dibangun BankStatementParser dari CAMT, PAIN.001, MT940, OFX, CSV, dan PDF hasil pindai"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser dan Intelijen Transaksi Tresuri"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser adalah toolkit Python open source yang mengubah CAMT, PAIN.001, MT940, OFX/QFX, CSV, dan PDF pindai menjadi model transaksi terpadu yang dapat diaudit tresuri — parser deterministik, fallback LLM, OCR, verifikasi saldo, dan tinjauan."
+excerpt: "BankStatementParser adalah toolkit Python open source yang mengubah CAMT, PAIN.001, MT940, OFX/QFX, CSV, dan PDF pindai menjadi model transaksi terpadu yang dapat diaudit tresuri: parser deterministik, fallback LLM, OCR, verifikasi saldo, dan tinjauan."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Ringkasan singkat">
 
-**Ringkasan.** Laporan rekening bank adalah bukti operasional — namun datang dalam format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF asli, dan PDF hasil pindai, masing-masing dengan keanehannya sendiri. BankStatementParser adalah toolkit Python open source yang menyatukan semuanya ke dalam satu model transaksi yang dapat diaudit: parser ISO 20022 deterministik, fallback LLM untuk PDF berantakan, OCR untuk hasil pindai, verifikasi saldo, kategorisasi, dan mode tinjauan interaktif yang benar-benar dapat dipakai tresuri.
+**Ringkasan.** Laporan rekening bank adalah bukti operasional: namun datang dalam format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF asli, dan PDF hasil pindai, masing-masing dengan keanehannya sendiri. BankStatementParser adalah toolkit Python open source yang menyatukan semuanya ke dalam satu model transaksi yang dapat diaudit: parser ISO 20022 deterministik, fallback LLM untuk PDF berantakan, OCR untuk hasil pindai, verifikasi saldo, kategorisasi, dan mode tinjauan interaktif yang benar-benar dapat dipakai tresuri.
 
 **Poin utama:**
 
 - **Model transaksi terpadu adalah produknya.** Parsing adalah sarana; rekonsiliasi, peramalan, dan audit adalah tujuannya.
 - **Deterministik dulu, AI kemudian.** Format terstruktur diparsing secara deterministik; hanya PDF berantakan yang menjangkau fallback LLM/OCR.
-- **Verifikasi saldo adalah gerbang kepercayaan.** Saldo awal + sum(mutasi) = saldo akhir — atau berkas ditolak, bukan diimpor secara diam-diam.
+- **Verifikasi saldo adalah gerbang kepercayaan.** Saldo awal + sum(mutasi) = saldo akhir: atau berkas ditolak, bukan diimpor secara diam-diam.
 - **Kategorisasi adalah alur kerja, bukan model.** Aturan, saran, dan tinjauan manusia mengalahkan klasifikasi end-to-end yang opaque.
 - **Open source adalah jejak audit.** Tresuri dan risiko dapat menginspeksi setiap aturan parsing, setiap fallback, setiap prompt.
 

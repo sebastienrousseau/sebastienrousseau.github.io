@@ -62,7 +62,7 @@ def _page_lang(html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# SoftwareSourceCode — projects listing only.
+# SoftwareSourceCode: projects listing only.
 # ---------------------------------------------------------------------------
 
 _card_re = re.compile(
@@ -95,7 +95,7 @@ def _strip(s: str) -> str:
 
 def _category_label(section_title: str) -> str:
     """Coarse mapping from a /projects/ section heading to a Schema.org
-    applicationCategory value. Keep these short — they're consumed by
+    applicationCategory value. Keep these short: they're consumed by
     AI agents, not displayed to humans."""
     t = section_title.lower()
     if "payment" in t:
@@ -114,7 +114,7 @@ def _category_label(section_title: str) -> str:
 def _languages_from_eyebrow(eyebrow_text: str) -> list[str]:
     """The eyebrow has the shape ``Featured · Python · ISO 20022``. Split
     on '·' and pick tokens that match the language vocabulary. ``go`` is
-    too generic — only an exact match counts; other keys accept substring
+    too generic: only an exact match counts; other keys accept substring
     so eyebrow ``JS`` matches the canonical ``JavaScript`` label."""
     languages: list[str] = []
     for tok in (t.strip() for t in eyebrow_text.split("·")):
@@ -167,7 +167,7 @@ def _build_software_source_code(
     if "github.com/sebastienrousseau/" in href:
         record["codeRepository"] = href
     elif href.startswith("https://") and "github" not in href:
-        # Project sites (pain001.com, kyberlib.com, …) — link the
+        # Project sites (pain001.com, kyberlib.com, …): link the
         # canonical sebastienrousseau GitHub org as the repo holder.
         slug = name.lower().replace(" ", "-")
         record["codeRepository"] = f"https://github.com/sebastienrousseau/{slug}"
@@ -224,7 +224,7 @@ def build_projects_source_code(html: str) -> str | None:
                 "@type": "ListItem",
                 "position": rec["position"],
                 # `name` is required on ListItem itself by the Schema.org
-                # validator — we mirror the inner item's name on the
+                # validator: we mirror the inner item's name on the
                 # ListItem so both the wrapper and `item` carry it.
                 "name": rec["name"],
                 "item": {k: v for k, v in rec.items() if k != "position"},
@@ -239,7 +239,7 @@ def inject_software_source_code(page: Path, html: str) -> str:
     """Emit a SoftwareSourceCode-typed ItemList on /projects/index.html.
 
     Does NOT replace the existing plain ItemList that inject_itemlist
-    already emits — the two are complementary (one is generic page-card
+    already emits: the two are complementary (one is generic page-card
     enumeration, the other is the rich software graph). Search engines
     pick the more specific type.
     """
@@ -254,7 +254,7 @@ def inject_software_source_code(page: Path, html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Article identity — one page, one entity
+# Article identity: one page, one entity
 # ---------------------------------------------------------------------------
 #
 # A dated post carried two Article-family nodes that disagreed about which
@@ -316,7 +316,7 @@ def _align_main_entity(node: dict, canonical: str) -> bool:
 
 def _align_dates(node: dict) -> bool:
     """Give a date-only ``dateModified`` the same shape as ``datePublished``
-    so the two are comparable — it shipped as "2026-08-04" beside a full
+    so the two are comparable: it shipped as "2026-08-04" beside a full
     ISO-8601 ``datePublished``."""
     modified = node.get("dateModified")
     if not isinstance(modified, str) or not _DATE_ONLY_RE.match(modified):
@@ -388,7 +388,7 @@ def align_article_identity(html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# FAQPage — mark up the answers that are already written
+# FAQPage: mark up the answers that are already written
 # ---------------------------------------------------------------------------
 #
 # Articles carry a real "Frequently Asked Questions" section with genuine
@@ -401,11 +401,11 @@ def align_article_identity(html: str) -> str:
 #
 # Three renderings of the same section exist in the tree and all are handled:
 #
-#   1. <p><strong>Q?</strong><br />A</p>          — what dated articles ship
-#   2. <p><strong>Q?</strong></p><p>A</p>         — the shape _convert_faq_to_qa
+#   1. <p><strong>Q?</strong><br />A</p>: what dated articles ship
+#   2. <p><strong>Q?</strong></p><p>A</p>: the shape _convert_faq_to_qa
 #                                                   expects (it never matched 1)
 #   3. <details class="qa-item"><summary class="qa-q">Q</summary>
-#        <div class="qa-a">A</div></details>      — /projects/, /papers/
+#        <div class="qa-a">A</div></details>: /projects/, /papers/
 #
 # Only the FAQ section is read: matching starts at the FAQ <h2> and stops at
 # the next <h2> or the end of the article, so a bolded lead-in elsewhere in
@@ -496,7 +496,7 @@ def _extract_qa_pairs(section: str) -> list[tuple[str, str]]:
 def inject_faq_schema(page: Path, html: str) -> str:
     """Emit ``FAQPage`` JSON-LD for a page whose FAQ section has real Q&A.
 
-    Idempotent — a page that already carries a FAQPage node is left alone.
+    Idempotent: a page that already carries a FAQPage node is left alone.
     No-op when there is no FAQ section or no pair clears the minimum answer
     length, so listing and identity-only pages pass through untouched."""
     if "FAQPage" in html:
@@ -531,7 +531,7 @@ def inject_faq_schema(page: Path, html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Dataset — the index and scorecard articles carry the scoring framework that
+# Dataset: the index and scorecard articles carry the scoring framework that
 # earns the name, and it lived in HTML tables only. Dataset is the type Google
 # Dataset Search indexes and the one an answer engine can attribute, so
 # publishing it is what makes the index citable rather than merely readable.
@@ -591,7 +591,7 @@ def _dataset_graph(entry: dict) -> dict:
 def inject_dataset(page: Path, html: str) -> str:
     """Add a Dataset block to an article that declares an index table.
 
-    Idempotent — skipped when the page already carries one, or when the slug
+    Idempotent: skipped when the page already carries one, or when the slug
     is not in the manifest.
     """
     if '"@type":"Dataset"' in html or '"@type": "Dataset"' in html:

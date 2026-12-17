@@ -25,7 +25,7 @@ keywords: 'Đạo luật AI EU, quy định AI, AI có trách nhiệm, GDPR, tu�
 
 ### Tại sao quy định AI
 
-Khi AI trở nên mạnh mẽ và phổ biến hơn, các rủi ro — thiên kiến, mất an toàn, vi phạm quyền riêng tư — cũng tăng theo. Đạo luật AI EU đặt ra các quy tắc rõ ràng về những gì các hệ thống AI có thể và không thể làm.
+Khi AI trở nên mạnh mẽ và phổ biến hơn, các rủi ro (thiên kiến, mất an toàn, vi phạm quyền riêng tư) cũng tăng theo. Đạo luật AI EU đặt ra các quy tắc rõ ràng về những gì các hệ thống AI có thể và không thể làm.
 
 ## Cách tiếp cận theo rủi ro
 
@@ -91,4 +91,4 @@ Vương quốc Anh, Mỹ, Canada và các quốc gia khác đang phát triển c
 
 ## Kết luận
 
-Đạo luật AI EU là khung quản lý AI toàn diện đầu tiên trên thế giới. Các tổ chức hoạt động với AI ngày nay nên bắt đầu kiểm kê các hệ thống của họ, phân loại theo rủi ro và xây dựng các năng lực quản trị. Việc tuân thủ không chỉ là một bài tập pháp lý — đó là một lợi thế cạnh tranh trong một thế giới ngày càng coi trọng AI có trách nhiệm.
+Đạo luật AI EU là khung quản lý AI toàn diện đầu tiên trên thế giới. Các tổ chức hoạt động với AI ngày nay nên bắt đầu kiểm kê các hệ thống của họ, phân loại theo rủi ro và xây dựng các năng lực quản trị. Việc tuân thủ không chỉ là một bài tập pháp lý: đó là một lợi thế cạnh tranh trong một thế giới ngày càng coi trọng AI có trách nhiệm.

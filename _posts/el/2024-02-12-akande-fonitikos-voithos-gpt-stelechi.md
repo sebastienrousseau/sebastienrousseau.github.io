@@ -27,12 +27,12 @@ keywords: "Àkàndé, OpenAI GPT-4, Whisper STT, SQLite caching, fpdf2, φωνη
 
 Μια μεμονωμένη αλληλεπίδραση με το Àkàndé ακολουθεί αυτή τη σειρά:
 
-1. **Λήψη ήχου** — ο χρήστης μιλά· η εφαρμογή ηχογραφεί τον ήχο σε ένα προσωρινό αρχείο WAV χρησιμοποιώντας το `sounddevice` ή μια συμβατή βιβλιοθήκη ήχου.
-2. **Μετατροπή ομιλίας σε κείμενο** — το αρχείο WAV υποβάλλεται στο `openai.audio.transcriptions.create()` (Whisper API)· το απομαγνητοφωνημένο κείμενο επιστρέφεται ως απλή συμβολοσειρά.
-3. **Αναζήτηση στην cache** — το κείμενο κανονικοποιείται (πεζά, σύμπτυξη κενών) και κατακερματίζεται με SHA-256· ο κατακερματισμός αναζητείται στον τοπικό πίνακα SQLite `response_cache`.
-4. **Κλήση API ή εύρεση στην cache** — σε περίπτωση αστοχίας (miss), το κείμενο προσαρτάται στη λίστα `messages` της συνεδρίας και αποστέλλεται στο `openai.chat.completions.create()`· το κείμενο της απάντησης αποθηκεύεται στην cache.
-5. **Μετατροπή κειμένου σε ομιλία** — το κείμενο της απάντησης μετατρέπεται σε ήχο χρησιμοποιώντας το τελικό σημείο `openai.audio.speech.create()` (TTS) ή μια τοπική βιβλιοθήκη TTS, και αναπαράγεται.
-6. **Εξαγωγή PDF** (κατ' απαίτηση) — ολόκληρη η λίστα `messages` μετατρέπεται σε σειρά σε ένα μορφοποιημένο έγγραφο fpdf2 και εγγράφεται στον δίσκο.
+1. **Λήψη ήχου**: ο χρήστης μιλά· η εφαρμογή ηχογραφεί τον ήχο σε ένα προσωρινό αρχείο WAV χρησιμοποιώντας το `sounddevice` ή μια συμβατή βιβλιοθήκη ήχου.
+2. **Μετατροπή ομιλίας σε κείμενο**: το αρχείο WAV υποβάλλεται στο `openai.audio.transcriptions.create()` (Whisper API)· το απομαγνητοφωνημένο κείμενο επιστρέφεται ως απλή συμβολοσειρά.
+3. **Αναζήτηση στην cache**: το κείμενο κανονικοποιείται (πεζά, σύμπτυξη κενών) και κατακερματίζεται με SHA-256· ο κατακερματισμός αναζητείται στον τοπικό πίνακα SQLite `response_cache`.
+4. **Κλήση API ή εύρεση στην cache**: σε περίπτωση αστοχίας (miss), το κείμενο προσαρτάται στη λίστα `messages` της συνεδρίας και αποστέλλεται στο `openai.chat.completions.create()`· το κείμενο της απάντησης αποθηκεύεται στην cache.
+5. **Μετατροπή κειμένου σε ομιλία**: το κείμενο της απάντησης μετατρέπεται σε ήχο χρησιμοποιώντας το τελικό σημείο `openai.audio.speech.create()` (TTS) ή μια τοπική βιβλιοθήκη TTS, και αναπαράγεται.
+6. **Εξαγωγή PDF** (κατ' απαίτηση): ολόκληρη η λίστα `messages` μετατρέπεται σε σειρά σε ένα μορφοποιημένο έγγραφο fpdf2 και εγγράφεται στον δίσκο.
 
 ## Ενσωμάτωση OpenAI: Chat Completions και Whisper
 
@@ -136,7 +136,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -180,7 +180,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 
 ## Αναφορές
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

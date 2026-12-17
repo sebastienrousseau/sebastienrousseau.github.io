@@ -1,5 +1,5 @@
 {
-  "_comment": "Dutch static-page chrome patches — DRAFT pending native-speaker review. Each [regex, replacement] pair: regex matches EN content in the static-page shells, replacement is Dutch. Mirrors STATIC_BODY_PATCHES in build_translations.py; entry count + ordering byte-identical to _data/i18n/de/static_patches.json so test_i18n_render_data passes.",
+  "_comment": "Dutch static-page chrome patches: DRAFT pending native-speaker review. Each [regex, replacement] pair: regex matches EN content in the static-page shells, replacement is Dutch. Mirrors STATIC_BODY_PATCHES in build_translations.py; entry count + ordering byte-identical to _data/i18n/de/static_patches.json so test_i18n_render_data passes.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Generatieve AI, multimodale LLM's, spraak- en stemmodellen — en hoe ze bankoperaties, klantenservice en productontwikkeling bij toonaangevende instellingen opnieuw vormgeven.</p>"
+      "<p class=\"newsroom-excerpt\">Generatieve AI, multimodale LLM's, spraak- en stemmodellen: en hoe ze bankoperaties, klantenservice en productontwikkeling bij toonaangevende instellingen opnieuw vormgeven.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Hoe volledig homomorfe versleuteling de databeveiliging in banken en financiële dienstverlening revolutioneert en de privacy beschermt tegen dreigingen uit het kwantumtijdperk.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Een analyse van Apple's MM1-paper over multimodale grote taalmodellen — architectuur, pretraining-strategieën en opkomende mogelijkheden.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Een analyse van Apple's MM1-paper over multimodale grote taalmodellen: architectuur, pretraining-strategieën en opkomende mogelijkheden.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Welk soort onderzoek en publicaties publiceert u\\s*\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Twee zwaartepunten lopen naast elkaar. <strong>Branche-whitepapers</strong> die ontstaan voor organisaties zoals de Emerging Payments Association Asia (EPAA), onderzoeken structurele verschuivingen in de betaalinfrastructuur — recent de gevolgen van cryptografisch relevante kwantumcomputing voor wholesale- en real-time-settlement-kanalen. <strong>Toegepaste onderzoeksrapporten</strong> richten zich op concrete technische onderwerpen (zoals real-time spraakherkenning met Whisper + Metal Performance Shaders op Apple Silicon) en verschijnen als afzonderlijk te verwerven pdf's.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Twee zwaartepunten lopen naast elkaar. <strong>Branche-whitepapers</strong> die ontstaan voor organisaties zoals de Emerging Payments Association Asia (EPAA), onderzoeken structurele verschuivingen in de betaalinfrastructuur: recent de gevolgen van cryptografisch relevante kwantumcomputing voor wholesale- en real-time-settlement-kanalen. <strong>Toegepaste onderzoeksrapporten</strong> richten zich op concrete technische onderwerpen (zoals real-time spraakherkenning met Whisper + Metal Performance Shaders op Apple Silicon) en verschijnen als afzonderlijk te verwerven pdf's.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Kwantumcomputing bedreigt de cryptografische grondslagen van de financiële dienstverlening. Het betalingsverkeer — van real-time tot grensoverschrijdende settlement — steunt op bescherming die kwantumcomputing op termijn obsoleet zal maken. Deze EPAA-whitepaper zet uiteen waarom de sector nu moet handelen."
+      ">Kwantumcomputing bedreigt de cryptografische grondslagen van de financiële dienstverlening. Het betalingsverkeer, van real-time tot grensoverschrijdende settlement, steunt op bescherming die kwantumcomputing op termijn obsoleet zal maken. Deze EPAA-whitepaper zet uiteen waarom de sector nu moet handelen."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Kan ik een onderzoek laten uitvoeren of u uitnodigen voor een evenement\\s*\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ja — per geval, na selectie. Opdrachten betreffen wholesale-betalingsverkeer, ISO 20022-migratie, post-kwantumcryptografie voor financiële dienstverlening en toegepaste AI in banking. Spreekopdrachten op branchecongressen, in centrale-bankforums en in regelgevende rondes worden per geval beoordeeld. Gebruik het <a href=\"/nl/contact/\">contactformulier</a> en vermeld onderwerp, publiek en tijdpad.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ja: per geval, na selectie. Opdrachten betreffen wholesale-betalingsverkeer, ISO 20022-migratie, post-kwantumcryptografie voor financiële dienstverlening en toegepaste AI in banking. Spreekopdrachten op branchecongressen, in centrale-bankforums en in regelgevende rondes worden per geval beoordeeld. Gebruik het <a href=\"/nl/contact/\">contactformulier</a> en vermeld onderwerp, publiek en tijdpad.</p></section>"
     ],
     [
       "(<summary[^>]*>Hoe kan ik nieuwe publicaties volgen\\s*\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Nieuwe bijdragen en onderzoeksnotities worden bij voorrang aangekondigd via de <a href=\"/nl/rss.xml\">RSS-feed</a> van de site en de nieuwsbrief <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, die post-kwantumcryptografie, centrale-bankbeleid en de migratie-roadmap van de belangrijkste betaalschema's behandelt. Geen spam — alleen nieuws.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Nieuwe bijdragen en onderzoeksnotities worden bij voorrang aangekondigd via de <a href=\"/nl/rss.xml\">RSS-feed</a> van de site en de nieuwsbrief <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, die post-kwantumcryptografie, centrale-bankbeleid en de migratie-roadmap van de belangrijkste betaalschema's behandelt. Geen spam: alleen nieuws.</p></section>"
     ],
     [
       "(<summary[^>]*>Onder welke licentie worden deze projecten uitgebracht\\s*\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

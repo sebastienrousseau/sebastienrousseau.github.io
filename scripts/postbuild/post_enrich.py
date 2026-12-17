@@ -33,7 +33,7 @@ are missing.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -79,7 +79,7 @@ ENRICH_BLOCK_RE = re.compile(
     r"\n\n<!-- enrich-start -->[\s\S]*?<!-- enrich-end -->\s*",
 )
 
-# Hand-written ``> **Key Takeaways`` blockquote detector — used to opt-out
+# Hand-written ``> **Key Takeaways`` blockquote detector: used to opt-out
 # of auto lead injection on posts that already curate their own intro.
 HAS_HAND_LEAD = re.compile(r"^\s*>\s*\*\*Key Takeaways", re.MULTILINE)
 
@@ -121,11 +121,11 @@ def derive_excerpt(body: str) -> str:
     return ""
 
 
-def derive_key_takeaways(body: str, max_items: int = 4) -> list[str]:  # noqa: C901 — Markdown body walker; the branching IS the spec
+def derive_key_takeaways(body: str, max_items: int = 4) -> list[str]:  # noqa: C901, Markdown body walker; the branching IS the spec
     """Auto-derive Key Takeaway bullets from the body.
 
-    Walks the document looking for substantive headings — H2 first, then
-    H3 — that aren't structural ("Insight", "Introduction", etc.). For
+    Walks the document looking for substantive headings: H2 first, then
+    H3: that aren't structural ("Insight", "Introduction", etc.). For
     each match, pulls the first non-image sentence that follows. Stops
     at ``max_items`` to keep the lead block tight.
     """
@@ -133,7 +133,7 @@ def derive_key_takeaways(body: str, max_items: int = 4) -> list[str]:  # noqa: C
     lines = body.splitlines()
     n = len(lines)
 
-    def emit_for_heading(heading: str, start_idx: int) -> bool:  # noqa: C901 — nested paragraph-finder; structural complexity
+    def emit_for_heading(heading: str, start_idx: int) -> bool:  # noqa: C901, nested paragraph-finder; structural complexity
         if heading.lower() in GENERIC_H2:
             return False
         # Walk forward to the first paragraph (a run of one or more
@@ -155,7 +155,7 @@ def derive_key_takeaways(body: str, max_items: int = 4) -> list[str]:  # noqa: C
                 if paragraph_lines:
                     break
                 continue
-            # Reference-style link lines like `[01]: https://…` — skip when
+            # Reference-style link lines like `[01]: https://…`, skip when
             # at the start of search; treat as paragraph end after content.
             if re.match(r"^\[\d+\]:\s", stripped):
                 if paragraph_lines:
@@ -257,7 +257,7 @@ def build_lead(excerpt: str, takeaways: list[str], related: list[dict]) -> str:
     parts.append(LEAD_END)
     # Emit two trailing newlines so the lead block ends with a blank line.
     # CommonMark requires a blank line between a raw HTML block and the next
-    # markdown block — without it, a heading sitting right after the lead
+    # markdown block, without it, a heading sitting right after the lead
     # (e.g. `## Introduction` on the very next line) gets parsed as literal
     # text instead of <h2>, which breaks heading-order accessibility.
     parts.append("")
@@ -270,7 +270,7 @@ def md_inline_to_html(text: str) -> str:
     inline-code, links) to HTML. Lead is rendered as raw HTML now, so the
     markdown processor won't see it.
     """
-    # Links: [text](url) — do this first so the URL contents don't trip the
+    # Links: [text](url), do this first so the URL contents don't trip the
     # other patterns.
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', text)
     # Bold: **text**
@@ -401,7 +401,7 @@ def _related_posts(
 
 def _insert_lead(body_text: str, tldr: str, related: list[dict[str, object]]) -> tuple[str, bool]:
     """Stage 3: insert the top-of-body lead block. Returns (new_body,
-    inserted_flag). Idempotent — skip if a hand-curated lead opens
+    inserted_flag). Idempotent: skip if a hand-curated lead opens
     the body already."""
     if LEAD_MANUAL_MARKER in body_text[:2000]:
         return body_text, False
@@ -457,7 +457,7 @@ def _append_enrich_block(
     body_text: str, reviewed: str, related: list[dict[str, object]], post: dict[str, object]
 ) -> str:
     """Stage 4: append the bottom enrichment block (author card +
-    last-reviewed line + related grid). Idempotent — strips any prior
+    last-reviewed line + related grid). Idempotent: strips any prior
     enrich-start/enrich-end block before re-appending."""
     body_text = body_text.rstrip()
     body_text = ENRICH_BLOCK_RE.sub("", body_text)
@@ -499,7 +499,7 @@ def main() -> None:
     import argparse
 
     parser = argparse.ArgumentParser(description="Enrich dated blog posts.")
-    # `--dir` is REQUIRED, with no default — see ADR-0003. This enricher
+    # `--dir` is REQUIRED, with no default: see ADR-0003. This enricher
     # rewrites post bodies in place; defaulting to `_posts` meant a bare run
     # silently corrupted committed source. build.sh passes `--dir _posts_build`
     # (the build copy); an intentional source write must pass `--dir _posts`.

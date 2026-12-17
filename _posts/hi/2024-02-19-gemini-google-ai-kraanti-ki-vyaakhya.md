@@ -1,7 +1,7 @@
 ---
 title: "Gemini का अनावरण: Google AI क्रांति की व्याख्या"
 subtitle: "एक मल्टीमॉडल फाउंडेशन-मॉडल जो Pro, Ultra और Nano में फैला"
-description: "Gemini: Google का मल्टीमॉडल फाउंडेशन-मॉडल — क्षमताएँ, बेंचमार्क और उपयोग-मामले।"
+description: "Gemini: Google का मल्टीमॉडल फाउंडेशन-मॉडल, क्षमताएँ, बेंचमार्क और उपयोग-मामले।"
 date: "February 19, 2024"
 language: "hi-IN"
 locale: "hi_IN"
@@ -10,7 +10,7 @@ banner_alt: "Google Gemini लोगो की अमूर्त छवि"
 keywords: "Gemini, Google, AI, multimodal, फाउंडेशन मॉडल, LLM, बेंचमार्क, Pro, Ultra, Nano"
 ---
 
-> **TL;DR.** Gemini: Google का मल्टीमॉडल फाउंडेशन-मॉडल — क्षमताएँ, बेंचमार्क और उपयोग-मामले। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** Gemini: Google का मल्टीमॉडल फाउंडेशन-मॉडल (क्षमताएँ, बेंचमार्क और उपयोग-मामले। (DRAFT) मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -25,7 +25,7 @@ keywords: "Gemini, Google, AI, multimodal, फाउंडेशन मॉडल
 
 ## La evolución का Gemini: का 1.0 को 1.5
 
-Gemini 1.5 está निर्मित sobre एक नई versión का वह arquitectura Mixture of Experts (MoE), reforzando उसका capacidad के लिए activar selectivamente वे rutas अधिक pertinentes का उसका नेटवर्क neuronal. Este avance aumenta significativamente वह दक्षता और वह निष्पादन, permitiendo को Gemini 1.5 tratar hasta एक millón का टोकन. Esta funcionalidad अनुमति देता है को मॉडल tratar grandes conjuntos का डेटा —vídeos, audios और bases का कोड complejas— superando को Gemini 1.0.
+Gemini 1.5 está निर्मित sobre एक नई versión का वह arquitectura Mixture of Experts (MoE), reforzando उसका capacidad के लिए activar selectivamente वे rutas अधिक pertinentes का उसका नेटवर्क neuronal. Este avance aumenta significativamente वह दक्षता और वह निष्पादन, permitiendo को Gemini 1.5 tratar hasta एक millón का टोकन. Esta funcionalidad अनुमति देता है को मॉडल tratar grandes conjuntos का डेटा (vídeos, audios और bases का कोड complejas) superando को Gemini 1.0.
 
 ### Avance में दक्षता और calidad
 

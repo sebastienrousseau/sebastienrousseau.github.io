@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Modernong opisina ng pananalapi sa gabi — sumisimbolo sa unified transaction intelligence na itinatayo ng BankStatementParser mula sa CAMT, PAIN.001, MT940, OFX, CSV, at mga na-scan na PDF"
+banner_alt: "Modernong opisina ng pananalapi sa gabi: sumisimbolo sa unified transaction intelligence na itinatayo ng BankStatementParser mula sa CAMT, PAIN.001, MT940, OFX, CSV, at mga na-scan na PDF"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser at Transaction Intelligence sa Tresurya"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "Ang BankStatementParser ay isang open source na Python toolkit na nagiging unified transaction model na maaaring i-audit ng tresurya ang CAMT, PAIN.001, MT940, OFX/QFX, CSV, at mga na-scan na PDF — deterministic parsing, LLM fallback, OCR, balance verification, at interactive review."
+excerpt: "Ang BankStatementParser ay isang open source na Python toolkit na nagiging unified transaction model na maaaring i-audit ng tresurya ang CAMT, PAIN.001, MT940, OFX/QFX, CSV, at mga na-scan na PDF: deterministic parsing, LLM fallback, OCR, balance verification, at interactive review."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="At a glance">
 
-**TL;DR.** Ang mga bank statement ay operational evidence — ngunit dumarating ang mga ito sa CAMT, PAIN.001, MT940, OFX/QFX, CSV, native PDF, at na-scan na PDF, bawat isa ay may sariling pagkukulang. Ang BankStatementParser ang open source na Python toolkit na nagpapatumba sa mga ito sa iisang nasusubaybayang transaction model: deterministic ISO 20022 parsers, LLM fallback para sa magulong PDF, OCR para sa mga scan, balance verification, kategorisasyon, at isang interactive review mode na talagang magagamit ng tresurya.
+**TL;DR.** Ang mga bank statement ay operational evidence: ngunit dumarating ang mga ito sa CAMT, PAIN.001, MT940, OFX/QFX, CSV, native PDF, at na-scan na PDF, bawat isa ay may sariling pagkukulang. Ang BankStatementParser ang open source na Python toolkit na nagpapatumba sa mga ito sa iisang nasusubaybayang transaction model: deterministic ISO 20022 parsers, LLM fallback para sa magulong PDF, OCR para sa mga scan, balance verification, kategorisasyon, at isang interactive review mode na talagang magagamit ng tresurya.
 
 **Mga pangunahing tinik:**
 
 - **Ang unified transaction model ang produkto.** Pamamaraan ang pag-parse; layunin ang reconciliation, forecasting, at audit.
 - **Una ang deterministic, pangalawa ang AI.** Deterministic parsing ang mga istrukturadong format; mga magulong PDF lamang ang umaabot sa LLM/OCR fallback.
-- **Ang balance verification ang pinto ng tiwala.** Opening + sum(movements) = closing — o tinatanggihan ang file, hindi tahimik na ini-import.
+- **Ang balance verification ang pinto ng tiwala.** Opening + sum(movements) = closing: o tinatanggihan ang file, hindi tahimik na ini-import.
 - **Workflow ang kategorisasyon, hindi modelo.** Higit pa sa malabong end-to-end classification ang mga rule, suhestyon, at pagsusuri ng tao.
 - **Ang open source ang audit trail.** Maaaring suriin ng tresurya at risk ang bawat parsing rule, bawat fallback, bawat prompt.
 

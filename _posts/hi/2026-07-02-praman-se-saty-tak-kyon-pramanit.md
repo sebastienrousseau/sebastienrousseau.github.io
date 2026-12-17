@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "एक अमूर्त वितरित बही जालक जो एक प्रमाणित अंकेक्षण रीढ़ में क्रिस्टलीकृत हो रहा है — थोक बैंकिंग के लिए इकाई-आधारित पूर्वव्यापी अंकेक्षणों से सतत, क्रिप्टोग्राफिक रूप से सत्यापन योग्य ब्लॉकचेन आश्वासन की ओर संक्रमण को दर्शाता है"
+banner_alt: "एक अमूर्त वितरित बही जालक जो एक प्रमाणित अंकेक्षण रीढ़ में क्रिस्टलीकृत हो रहा है: थोक बैंकिंग के लिए इकाई-आधारित पूर्वव्यापी अंकेक्षणों से सतत, क्रिप्टोग्राफिक रूप से सत्यापन योग्य ब्लॉकचेन आश्वासन की ओर संक्रमण को दर्शाता है"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "प्रमाण से सत्य तक: प्रमाणित ब्लॉकचेन और बैंकिंग विश्वास"
 short_name: "sebastienrousseau"
-subtitle: "क्यों प्रमाणित करने योग्य बही आश्वासन — न कि केवल अपरिवर्तनीयता — 2026 में संस्थागत विश्वास को परिभाषित करेगा: DORA, ISO/IEC TC 307 और CPMI-IOSCO PFMI के विरुद्ध शासन, सर्वसम्मति अखंडता, क्रिप्टोग्राफी, स्मार्ट अनुबंध और अवलोकनीयता का अंकन।"
+subtitle: "क्यों प्रमाणित करने योग्य बही आश्वासन, न कि केवल अपरिवर्तनीयता, 2026 में संस्थागत विश्वास को परिभाषित करेगा: DORA, ISO/IEC TC 307 और CPMI-IOSCO PFMI के विरुद्ध शासन, सर्वसम्मति अखंडता, क्रिप्टोग्राफी, स्मार्ट अनुबंध और अवलोकनीयता का अंकन।"
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "प्रमाण से सत्य तक: क्यों प्रमाणित ब्लॉकचेन बैंकिंग विश्वास के अगले युग को परिभाषित करेंगे"
@@ -156,7 +156,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 | **ISO/IEC TC 307 प्रगति** | ISO/TR तकनीकी रिपोर्टों से औपचारिक प्रमाणन योजनाओं में संक्रमण | वितरित बही इंजनों के प्रमाणन के लिए पहला मानकीकृत ढाँचा स्थापित करता है | **ISO/IEC JTC 1 / SC 44** (वितरित बहीखाता प्रौद्योगिकियाँ) |
 | **Agorá परियोजना प्रोटोटाइप चरण** | 40+ भागीदार वाणिज्यिक बैंक; टोकनीकृत जमाओं का एकीकृत बही परीक्षण | सीमा-पार क्लियरिंग को संदेशन (SWIFT) से परमाण्विक टोकनीकृत निपटान की ओर स्थानांतरित करता है | **अंतर्राष्ट्रीय निपटान बैंक (BIS) नवाचार केंद्र** |
 | **DORA अनुच्छेद 30 तृतीय-पक्ष अंकेक्षण** | नोड प्रदाताओं एवं अवसंरचना होस्टों का 100% सुरक्षा मानदंडों पर अंकेक्षित | "छाया सत्यापनकर्ता नोडों" को समाप्त करता है; पूर्ण आपूर्ति-शृंखला पारदर्शिता अनिवार्य करता है | **यूरोपीय पर्यवेक्षी प्राधिकरण (ESA)** |
-| **ISO/IEC 42001 (एआई शासन)** | एआई मॉडल एवं प्रशिक्षण लॉग शृंखला पर क्रिप्टोग्राफिक रूप से अपरिवर्तनीय बनाए गए | ब्लॉकचेन को मशीन लर्निंग के लिए अपरिवर्तनीय साक्ष्य रजिस्टर ("अंकेक्षण रीढ़") के रूप में नियोजित करता है | **ISO/IEC 42001:2023** (सूचना प्रौद्योगिकी — कृत्रिम बुद्धिमत्ता) |
+| **ISO/IEC 42001 (एआई शासन)** | एआई मॉडल एवं प्रशिक्षण लॉग शृंखला पर क्रिप्टोग्राफिक रूप से अपरिवर्तनीय बनाए गए | ब्लॉकचेन को मशीन लर्निंग के लिए अपरिवर्तनीय साक्ष्य रजिस्टर ("अंकेक्षण रीढ़") के रूप में नियोजित करता है | **ISO/IEC 42001:2023** (सूचना प्रौद्योगिकी, कृत्रिम बुद्धिमत्ता) |
 | **Basel III पूँजी पर्याप्तता** | प्रलेखित जटिलता न्यूनीकरण के आधार पर परिचालन जोखिम पूँजी बफ़रों में कमी | मानकीकृत परिचालन जोखिम ढाँचे सत्यापित बही प्रत्यास्थता को सीधे श्रेय देते हैं | **बैंकिंग पर्यवेक्षण पर बासेल समिति (BCBS)** |
 
 ## 05. एआई की "अंकेक्षण रीढ़": नियतात्मक अवसंरचना पर प्रायिकतावादी बुद्धिमत्ता
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 संगठनात्मक विश्वास से अवसंरचनात्मक विश्वास तक के संक्रमण को सफलतापूर्वक पार करने के लिए, बैंक अधिकारियों और वरिष्ठ प्रबंधकों को तत्काल चार प्रमुख निर्देश निष्पादित करने चाहिए:
 
-1. **उद्यम जोखिम प्रबंधन (ERM) में बही अंकेक्षण अनिवार्य करें**: एक नीति लागू करें जिसके अनुसार कोई भी वितरित बही प्लेटफ़ॉर्म — निजी, सार्वजनिक या कंसोर्टियम — पाँच-परत **प्रमाणित ब्लॉकचेन सूचकांक स्थापत्य** (न्यूनतम CMM स्तर 3) के विरुद्ध अंकेक्षित हुए बिना महत्वपूर्ण या आवश्यक कार्यों (CIF) के लिए तैनात न किया जाए।  
+1. **उद्यम जोखिम प्रबंधन (ERM) में बही अंकेक्षण अनिवार्य करें**: एक नीति लागू करें जिसके अनुसार कोई भी वितरित बही प्लेटफ़ॉर्म (निजी, सार्वजनिक या कंसोर्टियम) पाँच-परत **प्रमाणित ब्लॉकचेन सूचकांक स्थापत्य** (न्यूनतम CMM स्तर 3) के विरुद्ध अंकेक्षित हुए बिना महत्वपूर्ण या आवश्यक कार्यों (CIF) के लिए तैनात न किया जाए।  
 2. **ब्लॉकचेन को ISO 42001 एआई साक्ष्य रीढ़ के रूप में एकीकृत करें**: मुख्य जोखिम अधिकारी और प्रमुख एआई वास्तुकार को निर्देश दें कि वे सभी उच्च-प्रभाव मशीन लर्निंग मॉडलों को एक प्रमाणित ब्लॉकचेन के साथ एकीकृत करें, और मॉडल संस्करणों, भारों, इनपुट और निर्णयों का छेड़छाड़-प्रतिरोधी अंकेक्षण रजिस्टर बनाएँ।  
 3. **सत्यापनकर्ता नोड आपूर्ति शृंखला का अंकेक्षण करें (DORA अनुच्छेद 30)**: क्रय प्रभाग से अपेक्षा करें कि वह सत्यापनकर्ता नोडों को होस्ट करने या DLT नेटवर्कों के लिए क्लाउड होस्टिंग प्रबंधित करने वाली सभी तृतीय-पक्ष संस्थाओं का अंकेक्षण करे, और बैंक के आंतरिक क्लाउड नोडों पर लागू समान साइबर सुरक्षा एवं परिचालन प्रत्यास्थता मानकों को अनिवार्य करे।  
 4. **बही स्थापत्यों को CPMI-IOSCO एवं BCBS 239 के साथ संरेखित करें**: प्लेटफ़ॉर्म अभियांत्रिकी दल को निर्देश दें कि वह बही आउटपुट टेलीमेट्री को सीधे **BCBS 239** डेटा रिपोर्टिंग आवश्यकताओं के साथ संरेखित करे, और सुनिश्चित करे कि सर्वसम्मति एवं निपटान अंतिमता मापदंड **CPMI-IOSCO सिद्धांत 8 एवं 9** का कठोरता से अनुपालन करें।
@@ -230,8 +230,8 @@ DORA के अनुच्छेद 5 के तहत, बैंक बोर�
 
 * बैंकिंग पर्यवेक्षण पर बासेल समिति (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. बासेल: अंतर्राष्ट्रीय निपटान बैंक। यहाँ उपलब्ध: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf)।  
 * Committee on Payments and Market Infrastructures एवं Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. बासेल: अंतर्राष्ट्रीय निपटान बैंक। यहाँ उपलब्ध: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm)।  
-* यूरोपीय बैंकिंग प्राधिकरण (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. पेरिस: EBA। यहाँ उपलब्ध: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements)।  
+* यूरोपीय बैंकिंग प्राधिकरण (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. पेरिस: EBA। यहाँ उपलब्ध: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements)।  
 * यूरोपीय संसद एवं यूरोपीय संघ परिषद, 2022. *वित्तीय क्षेत्र के लिए डिजिटल परिचालन प्रत्यास्थता पर विनियमन (EU) 2022/2554 (DORA)*. ब्रुसेल्स: यूरोपीय संघ का आधिकारिक जर्नल। यहाँ उपलब्ध: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554)।  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. जिनेवा: अंतर्राष्ट्रीय मानकीकरण संगठन। यहाँ उपलब्ध: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)।  
-* तकनीकी समिति ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. जिनेवा: अंतर्राष्ट्रीय मानकीकरण संगठन। यहाँ उपलब्ध: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html)।  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. जिनेवा: अंतर्राष्ट्रीय मानकीकरण संगठन। यहाँ उपलब्ध: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)।  
+* तकनीकी समिति ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. जिनेवा: अंतर्राष्ट्रीय मानकीकरण संगठन। यहाँ उपलब्ध: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html)।  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. गैदर्सबर्ग: U.S. Department of Commerce। यहाँ उपलब्ध: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)।

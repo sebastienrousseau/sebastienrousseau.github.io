@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Fotografia de longa exposição de trilhos de luz cruzando uma grande interconexão ferroviária à noite — chave visual para o artigo sobre o banco multi-trilho: cartões, A2A, RTP, FedNow, ACH, stablecoins, APIs de Open Banking, ISO 20022 e o motor de orquestração que roteia entre eles"
+banner_alt: "Fotografia de longa exposição de trilhos de luz cruzando uma grande interconexão ferroviária à noite: chave visual para o artigo sobre o banco multi-trilho: cartões, A2A, RTP, FedNow, ACH, stablecoins, APIs de Open Banking, ISO 20022 e o motor de orquestração que roteia entre eles"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/joe-gardner-4xv3lqnanYc.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 1, 2026"
-description: "FedNow exige liquidez pré-financiada 24/7. ACH é barato, mas T+1. USDC liquida atomicamente, mas precisa de carteira. O banco multi-trilho de 2026 roteia cada pagamento por custo, finalidade e custo de liquidez — guiado por motor de orquestração que lê ISO 20022 pacs.008."
+description: "FedNow exige liquidez pré-financiada 24/7. ACH é barato, mas T+1. USDC liquida atomicamente, mas precisa de carteira. O banco multi-trilho de 2026 roteia cada pagamento por custo, finalidade e custo de liquidez: guiado por motor de orquestração que lê ISO 20022 pacs.008."
 format-detection: "telephone=no"
 hreflang: "pt-br"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -38,7 +38,7 @@ seo_title: "Banco Multi-Trilho 2026: FedNow vs RTP vs ACH vs USDC"
 short_name: "sebastienrousseau"
 subtitle: "Estratégia multi-trilho é motor de roteamento, livro de liquidez e tradutor ISO 20022 sobre o core legado. Arquitetos que a tratam como lançamento de produto financiam três trilhos e operam nenhum bem."
 tags: "payments, FedNow, RTP, ACH, liquidação em stablecoin, USDC, ISO 20022, pagamentos A2A, APIs de Open Banking, liquidez pré-financiada, banco multi-trilho, criptografia pós-quântica, AI, stablecoins, depósitos tokenizados, engenharia de plataforma, pagamentos transfronteiriços, DORA, cloud native banking"
-excerpt: "FedNow exige liquidez pré-financiada 24/7. ACH é barato, mas T+1. USDC liquida atomicamente, mas precisa de carteira. O banco multi-trilho de 2026 roteia cada pagamento por custo, finalidade e custo de liquidez — guiado por motor de orquestração que lê ISO 20022 pacs.008."
+excerpt: "FedNow exige liquidez pré-financiada 24/7. ACH é barato, mas T+1. USDC liquida atomicamente, mas precisa de carteira. O banco multi-trilho de 2026 roteia cada pagamento por custo, finalidade e custo de liquidez: guiado por motor de orquestração que lê ISO 20022 pacs.008."
 theme-color: "0, 83, 191"
 title: "O Banco Multi-Trilho em 2026: Cartões, A2A, Stablecoins, RTP, FedNow e Open Banking em uma única estratégia"
 url: "https://sebastienrousseau.com/pt-br/2026-06-01-banco-multi-trilho-em-2026-cartoes"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-s
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Um manual de engenharia para o banco multi-trilho de 2026 — a matriz de roteamento entre FedNow, RTP, ACH, cartões e USDC; a armadilha de liquidez pré-financiada 24/7; e a ponte ISO 20022 pacs.008 dos cores legados para A2A e APIs de Open Banking."
+item_description: "Um manual de engenharia para o banco multi-trilho de 2026: a matriz de roteamento entre FedNow, RTP, ACH, cartões e USDC; a armadilha de liquidez pré-financiada 24/7; e a ponte ISO 20022 pacs.008 dos cores legados para A2A e APIs de Open Banking."
 item_guid: "https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026/rss.xml"
 item_pub_date: "Mon, 01 Jun 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Multi-trilho não é lançamento de produto — é motor de roteamento, livro de liquidez e tradutor pacs.008 sobre o core legado. FedNow vs RTP vs ACH vs USDC, por custo e finalidade."
+twitter_description: "Multi-trilho não é lançamento de produto: é motor de roteamento, livro de liquidez e tradutor pacs.008 sobre o core legado. FedNow vs RTP vs ACH vs USDC, por custo e finalidade."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotipo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -94,7 +94,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>A decisão de roteamento é o produto.</strong> Um pagamento B2B de USD 500 vai para FedNow se a liquidez for barata e a finalidade importar, ACH se a contraparte aceita T+1, USDC se o corredor é denominado em dólar e o receptor tem infraestrutura de carteira. O orquestrador decide com base nesses fatos, não no trilho que o banco prefere.</li>
   <li><strong>Liquidez pré-financiada é o custo silencioso dos trilhos instantâneos.</strong> FedNow e RTP exigem saldos pré-financiados em conta conjunta 24/7/365. Um banco que opera os dois sem estratégia de compensação estaciona duas piscinas de caixa ocioso e não ganha nada em nenhuma.</li>
-  <li><strong>ISO 20022 pacs.008 é a ponte, não um projeto de migração.</strong> O payload XML estruturado — BICs de agentes devedor/credor, informação de remessa estruturada, blocos de reporte regulatório, códigos de finalidade — é o que torna os dados do core bancário digeríveis por APIs A2A e de Open Banking sem tradução com perda.</li>
+  <li><strong>ISO 20022 pacs.008 é a ponte, não um projeto de migração.</strong> O payload XML estruturado (BICs de agentes devedor/credor, informação de remessa estruturada, blocos de reporte regulatório, códigos de finalidade) é o que torna os dados do core bancário digeríveis por APIs A2A e de Open Banking sem tradução com perda.</li>
   <li><strong>Stablecoins são ativo de liquidação, não trilho.</strong> USDC e depósitos tokenizados liquidam atomicamente contra liquidez on-chain. Deslocam o banco correspondente nos corredores em dólar. Não deslocam cartões no ponto de venda nem ACH na folha de pagamento.</li>
   <li><strong>A camada de orquestração é agnóstica por design.</strong> Se o motor de roteamento se prender ao SDK de um único fornecedor de trilho, o banco herda o poder de precificação desse fornecedor. Construa o motor como abstração fina sobre drivers específicos por trilho, não como uma API de fornecedor reembalada.</li>
 </ul>
@@ -112,11 +112,11 @@ Este artigo trata de como a orquestração efetivamente funciona.
 
 > **Sumário Executivo / Pontos centrais**
 >
-> - **O motor de orquestração é o produto.** A lógica de roteamento que escolhe FedNow sobre RTP sobre ACH sobre USDC por transação — em função de custo, finalidade, capacidade da contraparte e disponibilidade de liquidez pré-financiada — é o que define o banco multi-trilho. Todo o resto é detalhe de implementação.
+> - **O motor de orquestração é o produto.** A lógica de roteamento que escolhe FedNow sobre RTP sobre ACH sobre USDC por transação (em função de custo, finalidade, capacidade da contraparte e disponibilidade de liquidez pré-financiada) é o que define o banco multi-trilho. Todo o resto é detalhe de implementação.
 > - **Liquidez é o custo operacional que ninguém menciona.** FedNow e RTP exigem saldos pré-financiados 24/7/365 em contas conjuntas no banco central. Um rollout multi-trilho ingênuo dobra essa armadilha de capital. Um orquestrador consciente de compensação a reduz de volta na direção de um único pool.
 > - **ISO 20022 pacs.008 é a única ponte viável.** Sistemas de core bancário emitem MT103 ou campos proprietários. APIs A2A e endpoints de Open Banking consomem dados estruturados pacs.008. A camada de tradução no orquestrador é o que carrega BICs de agentes devedor/credor, informação de remessa estruturada e códigos de finalidade sem mapeamento com perda.
 > - **A liquidação atômica em trilhos de stablecoin reformata o banco correspondente.** Uma transferência USDC entre duas carteiras liquida em segundos sem conciliação Nostro/Vostro. Isso é uma ameaça estrutural à linha de receita do banco correspondente, não um detalhe de fintech.
-> - **APIs de Open Banking são o espelho do lado do consumidor para o A2A.** O mesmo motor de orquestração que decide FedNow vs ACH em um pagamento B2B decide PIS (Payment Initiation Service) vs cartão salvo em um checkout de consumidor — guiado pelos mesmos fatos de roteamento.
+> - **APIs de Open Banking são o espelho do lado do consumidor para o A2A.** O mesmo motor de orquestração que decide FedNow vs ACH em um pagamento B2B decide PIS (Payment Initiation Service) vs cartão salvo em um checkout de consumidor: guiado pelos mesmos fatos de roteamento.
 > - **O banco que controla a lógica de roteamento controla a margem.** Se o motor de roteamento for alugado de um fornecedor, é o fornecedor que define o take rate em cada transação que o banco contabiliza.
 >
 ---
@@ -129,18 +129,18 @@ O motor lê quatro fatos da mensagem e do estado atual do banco:
 
 1. **Capacidade de trilho da contraparte.** O banco do fornecedor é participante do TCH RTP. Também é endereçável no FedNow. Aceita créditos ACH. Não tem carteira USDC cadastrada.
 2. **Custo por trilho.** O FedNow cobra uma tarifa fixa de USD 0,045 do remetente. O RTP cobra USD 0,045 mais o custo interno de liquidez do banco sobre o saldo da conta conjunta no TCH. O ACH custa USD 0,0029 por crédito, liquidado T+1. USDC: gas + custo interno de manter inventário de stablecoin, irrelevante aqui porque o receptor não tem carteira.
-3. **Disponibilidade de liquidez pré-financiada.** São 23h, horário do leste. A conta conjunta FedNow do banco no Fed tem hoje USD 42 milhões. A conta conjunta TCH tem USD 61 milhões. Ambas estão acima de qualquer limite plausível de pagamento individual. O custo marginal de usar qualquer um dos trilhos agora é o ganho overnight perdido sobre os USD 500 utilizados — medido em frações de centavo.
+3. **Disponibilidade de liquidez pré-financiada.** São 23h, horário do leste. A conta conjunta FedNow do banco no Fed tem hoje USD 42 milhões. A conta conjunta TCH tem USD 61 milhões. Ambas estão acima de qualquer limite plausível de pagamento individual. O custo marginal de usar qualquer um dos trilhos agora é o ganho overnight perdido sobre os USD 500 utilizados: medido em frações de centavo.
 4. **Valor da janela de liquidação para o pagador.** O pacs.008 declarou "próximo dia útil é aceitável". Esse é o sinal de roteamento que decide a balança.
 
 O orquestrador roteia para ACH. A tolerância do pagador a T+1 significa que não há razão comercial para gastar 4,2 centavos adicionais (tarifa FedNow menos tarifa ACH) por uma finalidade que o pagador disse explicitamente ser opcional. A instrução pacs.008 é reescrita como entrada CCD no formato NACHA, a informação de remessa estruturada é preservada em registro de adenda e a transação entra na fila da próxima janela ACH.
 
-Se o mesmo pagamento chegar às 9h do horário do leste com "liquidar hoje" no bloco de janela de liquidação do pacs.008, o roteamento pende para FedNow. Se chegar marcado como "liquidação atômica em dólar, carteira anexada", o roteamento pende para USDC. O motor não tem opinião sobre qual trilho é "moderno". Tem opinião sobre qual trilho minimiza o custo total — tarifa mais custo de oportunidade da liquidez — na finalidade que o pagador pediu.
+Se o mesmo pagamento chegar às 9h do horário do leste com "liquidar hoje" no bloco de janela de liquidação do pacs.008, o roteamento pende para FedNow. Se chegar marcado como "liquidação atômica em dólar, carteira anexada", o roteamento pende para USDC. O motor não tem opinião sobre qual trilho é "moderno". Tem opinião sobre qual trilho minimiza o custo total, tarifa mais custo de oportunidade da liquidez, na finalidade que o pagador pediu.
 
 Essa lógica de decisão é o motor de orquestração. Construí-la é o produto.
 
 ## A armadilha da liquidez pré-financiada 24/7
 
-Todo trilho instantâneo em produção hoje opera sob modelo pré-financiado. O Fed não concede crédito intradia aos participantes do FedNow. O The Clearing House não o concede aos participantes do RTP. A liquidação em ambos os trilhos ocorre contra um saldo pré-financiado em conta conjunta que o banco participante estaciona no operador correspondente — no Fed para FedNow, no TCH para RTP — e reabastece 24/7/365.
+Todo trilho instantâneo em produção hoje opera sob modelo pré-financiado. O Fed não concede crédito intradia aos participantes do FedNow. O The Clearing House não o concede aos participantes do RTP. A liquidação em ambos os trilhos ocorre contra um saldo pré-financiado em conta conjunta que o banco participante estaciona no operador correspondente (no Fed para FedNow, no TCH para RTP) e reabastece 24/7/365.
 
 A consequência operacional é severa. Um banco que opera FedNow para um pico diário de pagamentos instantâneos de USD 100 milhões mantém dezenas de milhões em saldo ocioso só para cobrir os picos intradia. Operar o RTP em paralelo adiciona um segundo pool ocioso. Os dois pools não podem se compensar mutuamente porque estão em operadores diferentes. Cada pool rende a taxa relevante de juros sobre reservas (FedNow) ou zero (conta operacional TCH) e abre mão do que o banco poderia ganhar com o mesmo saldo em repo, fundos de money market ou Treasuries de curta duração.
 
@@ -158,15 +158,15 @@ Sem o orquestrador, o banco financia a demanda de pico-do-pico. Com o orquestrad
 
 Sistemas de core bancário construídos nos anos 1980 e 1990 emitem campos MT103 ou formatos internos proprietários. APIs A2A (PIS de Open Banking, endpoints FedLine do FedNow, mensageria RTP do TCH) consomem ISO 20022 pacs.008. A camada de tradução no orquestrador é o que carrega o payload estruturado adiante sem perder os campos dos quais os consumidores A2A dependem.
 
-Uma mensagem pacs.008 carrega — no mínimo:
+Uma mensagem pacs.008 carrega: no mínimo:
 
 - **Identificação do devedor e do credor** com nome estruturado, endereço (BIC + LEI quando disponível) e números de conta em formato IBAN ou BBAN.
 - **Identificação dos agentes devedor e credor** (o BIC de cada banco participante) e a cadeia de liquidação.
-- **Informação de remessa estruturada** — campos tipados para números de fatura, códigos de motivo de pagamento (ISO 20022 ExternalPurposeCode) e fallback em texto livre.
+- **Informação de remessa estruturada**: campos tipados para números de fatura, códigos de motivo de pagamento (ISO 20022 ExternalPurposeCode) e fallback em texto livre.
 - **Blocos de reporte regulatório** para jurisdições que exigem códigos estruturados de motivo AML embutidos.
-- **Prioridade de liquidação e instrução para o agente credor** — campos que as regras de esquema A2A leem diretamente.
+- **Prioridade de liquidação e instrução para o agente credor**: campos que as regras de esquema A2A leem diretamente.
 
-Uma tradução ingênua de um payload MT103 plano para pacs.008 perde ou deturpa a maior parte desses campos estruturados. A remessa em texto livre cai no bloco errado. Os códigos de finalidade são reconstruídos por correspondências de substrings e chegam como `OTHR` (a categoria genérica). O reporte regulatório é descartado por completo porque o MT103 de origem não tinha slot estruturado para ele. O banco receptor — e o ERP do tesoureiro receptor — recebe a confirmação de pagamento sem metadados parseáveis por máquina. A conciliação volta para revisão manual.
+Uma tradução ingênua de um payload MT103 plano para pacs.008 perde ou deturpa a maior parte desses campos estruturados. A remessa em texto livre cai no bloco errado. Os códigos de finalidade são reconstruídos por correspondências de substrings e chegam como `OTHR` (a categoria genérica). O reporte regulatório é descartado por completo porque o MT103 de origem não tinha slot estruturado para ele. O banco receptor, e o ERP do tesoureiro receptor, recebe a confirmação de pagamento sem metadados parseáveis por máquina. A conciliação volta para revisão manual.
 
 A camada de tradução do orquestrador precisa fazer três coisas que os conversores MT-para-MX de prateleira não fazem:
 
@@ -201,7 +201,7 @@ O argumento econômico vai bater na mesa do CFO. Um único orquestrador global c
 
 ### Bancos regionais
 
-Bancos regionais enfrentam um problema distinto. Têm menos trilhos a integrar, mas proporcionalmente menos capital para estacionar em contas conjuntas pré-financiadas. Um banco regional com um livro diário de pagamentos instantâneos de USD 500 milhões estaciona, de forma conservadora, USD 30-50 milhões no Fed para FedNow mais USD 20-30 milhões no TCH para RTP — fatia relevante do balanço discricionário rendendo zero ou perto disso.
+Bancos regionais enfrentam um problema distinto. Têm menos trilhos a integrar, mas proporcionalmente menos capital para estacionar em contas conjuntas pré-financiadas. Um banco regional com um livro diário de pagamentos instantâneos de USD 500 milhões estaciona, de forma conservadora, USD 30-50 milhões no Fed para FedNow mais USD 20-30 milhões no TCH para RTP: fatia relevante do balanço discricionário rendendo zero ou perto disso.
 
 A diretiva: construir um orquestrador consciente de liquidez antes de adicionar o segundo trilho instantâneo. Um regional que entra em FedNow e RTP simultaneamente sem estratégia de compensação dobra a armadilha do saldo pré-financiado sem aumento proporcional de volume. A sequência certa é FedNow primeiro, instrumentar o perfil de demanda, financiar a conta conjunta até o pico observado e só então adicionar RTP, quando o orquestrador puder rotear o pagamento marginal para o pool que estiver mais bem financiado.
 
@@ -227,7 +227,7 @@ Como contexto comparativo, o mercado brasileiro já viveu essa lição com o PIX
 
 Os marcos visíveis de 2026 são em nível de esquema: cruzamento de volume entre FedNow e RTP, a cobertura PIS de Open Banking ultrapassando 60% dos checkouts de consumidor no Reino Unido, o primeiro banco sediado nos EUA operando uma stablecoin emitida pelo banco em produção para B2B cross-border. Esses são os fatos de release de imprensa.
 
-O trabalho invisível de 2026 é o orquestrador. Os bancos que o financiarem em 2026 serão os bancos que rotearão 80% dos pagamentos B2B dos EUA em 2028. Os bancos que financiarem mais uma integração de trilho sem o orquestrador gastarão os mesmos dólares e terminarão onde começaram — operando três ou quatro produtos de trilho em paralelo sem captura de margem.
+O trabalho invisível de 2026 é o orquestrador. Os bancos que o financiarem em 2026 serão os bancos que rotearão 80% dos pagamentos B2B dos EUA em 2028. Os bancos que financiarem mais uma integração de trilho sem o orquestrador gastarão os mesmos dólares e terminarão onde começaram: operando três ou quatro produtos de trilho em paralelo sem captura de margem.
 
 O banco multi-trilho em 2026 não é um banco que opera mais trilhos. É um banco que construiu o motor de roteamento, o livro de liquidez e o tradutor pacs.008 sobre os quais os trilhos se assentam.
 
@@ -235,7 +235,7 @@ O banco multi-trilho em 2026 não é um banco que opera mais trilhos. É um banc
 
 **FedNow ou RTP vai vencer?**
 
-Nenhum dos dois. Os dois trilhos vão rodar em paralelo no horizonte previsível. As listas de participantes se sobrepõem significativamente, mas não por completo — há bancos no FedNow que não estão no RTP e vice-versa. Enquanto a sobreposição de participantes não for quase total, o orquestrador roteia para o trilho que alcança a contraparte.
+Nenhum dos dois. Os dois trilhos vão rodar em paralelo no horizonte previsível. As listas de participantes se sobrepõem significativamente, mas não por completo: há bancos no FedNow que não estão no RTP e vice-versa. Enquanto a sobreposição de participantes não for quase total, o orquestrador roteia para o trilho que alcança a contraparte.
 
 **Um banco médio deve construir o próprio motor de orquestração ou comprar?**
 
@@ -247,17 +247,17 @@ Uma transferência USDC entre duas carteiras de custódia liquida on-chain em 15
 
 **Qual é o ponto de partida correto para a camada de tradução ISO 20022?**
 
-Começar com pacs.008 de saída, pain.001 de entrada (a iniciação de transferência de crédito do cliente) e pacs.002 de reporte de status. Essas três mensagens cobrem 80% do fluxo de pagamento de atacado. Adicionar conciliação camt.053 e retornos pacs.004 na segunda onda. Não começar pela biblioteca de mensagens — começar pelo perfil de esquema que cada trilho receptor exige e trabalhar de trás para frente.
+Começar com pacs.008 de saída, pain.001 de entrada (a iniciação de transferência de crédito do cliente) e pacs.002 de reporte de status. Essas três mensagens cobrem 80% do fluxo de pagamento de atacado. Adicionar conciliação camt.053 e retornos pacs.004 na segunda onda. Não começar pela biblioteca de mensagens: começar pelo perfil de esquema que cada trilho receptor exige e trabalhar de trás para frente.
 
 **Quanto saldo pré-financiado o FedNow efetivamente exige?**
 
-Depende do volume do participante. Um banco com pico horário de saída de pagamentos instantâneos de USD 50 milhões precisa aproximadamente dessa ordem de grandeza em sua conta conjunta FedNow no Fed, dimensionada para a hora seguinte. Com automação de varredura atrelada à demanda prevista, o saldo de regime pode rodar mais perto da mediana do que do pico — mas o pico ainda precisa ser coberto com poucos minutos de aviso.
+Depende do volume do participante. Um banco com pico horário de saída de pagamentos instantâneos de USD 50 milhões precisa aproximadamente dessa ordem de grandeza em sua conta conjunta FedNow no Fed, dimensionada para a hora seguinte. Com automação de varredura atrelada à demanda prevista, o saldo de regime pode rodar mais perto da mediana do que do pico: mas o pico ainda precisa ser coberto com poucos minutos de aviso.
 
 ## Referências
 
 - The Clearing House, (2026). [RTP Network ⧉](https://www.theclearinghouse.org/payment-systems/rtp "TCH RTP").
 - Federal Reserve Financial Services, (2026). [The FedNow Service ⧉](https://www.frbservices.org/financial-services/fednow "FedNow Service").
-- ISO 20022, (2024). [pacs.008.001.10 — FIToFI Customer Credit Transfer message definition ⧉](https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive "ISO 20022 message catalogue").
+- ISO 20022, (2024). [pacs.008.001.10: FIToFI Customer Credit Transfer message definition ⧉](https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive "ISO 20022 message catalogue").
 - NACHA, (2026). [ACH Operating Rules and Guidelines ⧉](https://www.nacha.org/rules "NACHA Operating Rules").
 - BIS Committee on Payments and Market Infrastructures, (2025). [Fast payments and the future of the financial system ⧉](https://www.bis.org/cpmi/publ/d228.htm "CPMI fast payments report").
 - Open Banking Limited, (2026). [Variable Recurring Payments ⧉](https://www.openbanking.org.uk/glossary/variable-recurring-payment/ "Open Banking VRP").

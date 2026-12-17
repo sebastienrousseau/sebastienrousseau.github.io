@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for build_changelog — Phase 5 (changelog + what's-new + status).
+"""Unit coverage for build_changelog: Phase 5 (changelog + what's-new + status).
 
 Exercises the pure, deterministic core: entry collection, month grouping,
 stable ordering, HTML escaping, the homepage-strip injection, and the
 timestamp-free status JSON. Git-derived PR links are intentionally not
-covered here — they are an optional, environment-dependent enrichment.
+covered here: they are an optional, environment-dependent enrichment.
 """
 
 from __future__ import annotations

@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK acid jazz 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, obnova britského jazzu, jazz funk, soul jazz, jazzové koncerty v Londýně"
 language: "cs"
-excerpt: "Britský acid jazz revival v roce 2026 není nostalgií — je to živý ekosystém, v němž jsou Acid Jazz Records, kapely první vlny, jazz-funkové festivaly a mladší groove-orientovaní hudebníci souběžně aktivní."
+excerpt: "Britský acid jazz revival v roce 2026 není nostalgií: je to živý ekosystém, v němž jsou Acid Jazz Records, kapely první vlny, jazz-funkové festivaly a mladší groove-orientovaní hudebníci souběžně aktivní."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "cs_CZ"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Obnova UK acid jazzu v roce 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, festival Mostly Jazz Funk & Soul a groove-orientovaný britský jazz."
+item_description: "Obnova UK acid jazzu v roce 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, festival Mostly Jazz Funk & Soul a groove-orientovaný britský jazz."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Obnova UK acid jazzu v roce 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, festival Mostly Jazz Funk & Soul a groove-orientovaný britský jazz."
+twitter_description: "Obnova UK acid jazzu v roce 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, festival Mostly Jazz Funk & Soul a groove-orientovaný britský jazz."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Britský acid jazz revival v roce 2026 není nostalgií — je to živý ekosystém, v němž jsou Acid Jazz Records, kapely první vlny, jazz-funkové festivaly a mladší groove-orientovaní hudebníci souběžně aktivní.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Britský acid jazz revival v roce 2026 není nostalgií: je to živý ekosystém, v němž jsou Acid Jazz Records, kapely první vlny, jazz-funkové festivaly a mladší groove-orientovaní hudebníci souběžně aktivní.</p>
 <p class="post-lead-heading"><strong>Klíčová zjištění</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Label.</strong> Kompilace Acid Jazz Records na Bandcampu pro rok 2026 zahrnuje Matta Berryho, Kevina Fingiera, The Brand New Heavies, Billyho Valentina a Mamu Terru.</li>
@@ -100,14 +100,14 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Obnova UK acid jazzu v roce 2026 není muzejním exponátem nostalgické záliby. Je to živý ekosystém, v němž se legendarní kapely, nezávislé labely, jazz-funkové festivaly, kultura Hammondových varhan, soul-jazzové zpěváky, sběratelé vinylů a mladší britští jazzoví hudebníci opět sbíhají kolem groovu. Kompilace Acid Jazz Records pro rok 2026 na Bandcampu uvádí Matta Berryho, Kevina Fingiera, The Brand New Heavies, Billyho Valentina a Mamu Terru — signál, že label stále buduje most mezi katalogovou pamětí a současným vkusem ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
+Obnova UK acid jazzu v roce 2026 není muzejním exponátem nostalgické záliby. Je to živý ekosystém, v němž se legendarní kapely, nezávislé labely, jazz-funkové festivaly, kultura Hammondových varhan, soul-jazzové zpěváky, sběratelé vinylů a mladší britští jazzoví hudebníci opět sbíhají kolem groovu. Kompilace Acid Jazz Records pro rok 2026 na Bandcampu uvádí Matta Berryho, Kevina Fingiera, The Brand New Heavies, Billyho Valentina a Mamu Terru: signál, že label stále buduje most mezi katalogovou pamětí a současným vkusem ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
 
 ---
 
 > **Shrnutí / Klíčová zjištění**
 >
 > - **Acid Jazz Records zůstává aktivní kulturní oporou.** Kompilace pro rok 2026 zahrnuje Matta Berryho, Kevina Fingiera, The Brand New Heavies, Billyho Valentina a Mamu Terru ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot vrátili původní jazyk labelu do vydavatelské kultury.** Presto Music uvádí *Smokin' Aces* od Bangs & Talbot jako vydání Acid Jazz z 23. ledna 2026, které znovu spojuje pionýra acid jazzu Chrise Bangse a klávesistu Micka Talbota s groove, funkem, soulem a zvuky globální fúze ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání — 2. ledna 2026")).
+> - **Bangs & Talbot vrátili původní jazyk labelu do vydavatelské kultury.** Presto Music uvádí *Smokin' Aces* od Bangs & Talbot jako vydání Acid Jazz z 23. ledna 2026, které znovu spojuje pionýra acid jazzu Chrise Bangse a klávesistu Micka Talbota s groove, funkem, soulem a zvuky globální fúze ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání: 2. ledna 2026")).
 > - **The Brand New Heavies a Galliano jsou zpět před britským publikem.** The Glasshouse uvádí The Brand New Heavies se speciálními hosty Galliano v Sage One dne 18. března 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies v The Glasshouse")).
 > - **The James Taylor Quartet zůstává živým referenčním bodem s Hammondovými varhanami.** Songkick uvádí JTQ v Ronnie Scott's 30. května 2026 a popisuje kapelu jako ústřední pro funky acid jazz a znovuzrození Hammondu B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet v Ronnie Scott's")).
 > - **Festivalové programování udržuje jazz-funk a soul ve veřejném prostoru.** Mostly Jazz Funk & Soul Festival se koná 10.–12. července 2026 v Moseley Parku a jeho lineup zahrnuje Soul II Soul, Cymande, Jordana Rakeiho, Jalena Ngondu, Thee Sacred Souls a Sampu The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -125,13 +125,13 @@ Obnova proto není přímočarým revivalem. Je to znovuaktivace metody: brát j
 
 ### 1. Paměť labelu je živá
 
-Kompilace Acid Jazz Records pro rok 2026 na Bandcampu, *Totally Wired... A New Collection From Acid Jazz*, zahrnuje umělce z celého současného záběru labelu — mj. Matta Berryho, Kevina Fingiera, The Brand New Heavies, Billyho Valentina a Mamu Terru ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")). Samotný název nese historický signál labelu: *Totally Wired* je součástí slovníku acid jazzu.
+Kompilace Acid Jazz Records pro rok 2026 na Bandcampu, *Totally Wired... A New Collection From Acid Jazz*, zahrnuje umělce z celého současného záběru labelu: mj. Matta Berryho, Kevina Fingiera, The Brand New Heavies, Billyho Valentina a Mamu Terru ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")). Samotný název nese historický signál labelu: *Totally Wired* je součástí slovníku acid jazzu.
 
-Úloha labelu není čistě archivní. Poskytuje kontinuitu mezi první vlnou a přítomností — novým posluchačům nabízí mapu ke zvuku, zatímco stávajícím fandům přináší důkaz, že katalog stále dýchá.
+Úloha labelu není čistě archivní. Poskytuje kontinuitu mezi první vlnou a přítomností: novým posluchačům nabízí mapu ke zvuku, zatímco stávajícím fandům přináší důkaz, že katalog stále dýchá.
 
 ### 2. Bangs & Talbot obhajují případ studia
 
-Presto Music vyzdvihuje *Smokin' Aces* od Bangs & Talbot jako vydání Acid Jazz z 23. ledna 2026 a popisuje album jako setkání Chrise Bangse a Micka Talbota s groove, funkem, soulem a fúzními barvami z Evropy, Afriky, Asie a Ameriky ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání — 2. ledna 2026")).
+Presto Music vyzdvihuje *Smokin' Aces* od Bangs & Talbot jako vydání Acid Jazz z 23. ledna 2026 a popisuje album jako setkání Chrise Bangse a Micka Talbota s groove, funkem, soulem a fúzními barvami z Evropy, Afriky, Asie a Ameriky ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání: 2. ledna 2026")).
 
 To je podstatné, protože obnova acid jazzu potřebuje nové studiové artefakty, nejen výroční turné. Album jako *Smokin' Aces* sděluje publiku, že tento zvuk lze stále skládat, aranžovat, nahrávat a kurátorovat v přítomnosti.
 
@@ -155,7 +155,7 @@ The Brand New Heavies zůstávají klíčovým referenčním bodem, protože př
 
 ### Galliano
 
-Přítomnost Gallianu je důležitá, protože kapela reprezentuje acid jazz jako londýnskou klubovou kulturu — ne pouze instrumentální jazz-funk. V kontextu roku 2026 se tato strana příběhu přirozeně propojuje se spoken word, broken beatem, neo-soulem a živým programováním vedeným DJi.
+Přítomnost Gallianu je důležitá, protože kapela reprezentuje acid jazz jako londýnskou klubovou kulturu: ne pouze instrumentální jazz-funk. V kontextu roku 2026 se tato strana příběhu přirozeně propojuje se spoken word, broken beatem, neo-soulem a živým programováním vedeným DJi.
 
 ### The James Taylor Quartet
 
@@ -163,7 +163,7 @@ Jazyk Hammondových varhan v podání JTQ zůstává jedním z nejokamžitěji r
 
 ### Bangs & Talbot
 
-Chris Bangs a Mick Talbot nesou hluboký rodokmen. *Smokin' Aces* je důležité, protože rámuje acid jazz jako kompoziční a produkční jazyk, jenž je stále schopen vstřebávat mezinárodní vlivy ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání — 2. ledna 2026")).
+Chris Bangs a Mick Talbot nesou hluboký rodokmen. *Smokin' Aces* je důležité, protože rámuje acid jazz jako kompoziční a produkční jazyk, jenž je stále schopen vstřebávat mezinárodní vlivy ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání: 2. ledna 2026")).
 
 ### Mama Terra a mladší orbit labelu
 
@@ -219,12 +219,12 @@ The Brand New Heavies s Gallianem v The Glasshouse a The James Taylor Quartet v 
 
 **Jak se propojuje širší britská jazzová scéna?**
 
-Pojítkem je groove, nikoli striktní žánrové nálepkování. Festivaly jako Mostly Jazz Funk & Soul programují jazz, funk, soul, dub a clubově sousedící kapely společně — což zrcadlí původní hybridní logiku acid jazzu ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival")).
+Pojítkem je groove, nikoli striktní žánrové nálepkování. Festivaly jako Mostly Jazz Funk & Soul programují jazz, funk, soul, dub a clubově sousedící kapely společně: což zrcadlí původní hybridní logiku acid jazzu ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival")).
 
 ## Reference
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Připravovaná jazzová vydání").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ v Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

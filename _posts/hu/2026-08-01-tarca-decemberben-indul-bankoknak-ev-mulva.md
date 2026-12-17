@@ -85,15 +85,15 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A tárca decemberben indul. A bankoknak egy év múlva kell elfogadniuk.
 
-**Egy évtizede a bankoké a bejelentkezés.** Az intézmény bocsátotta ki az azonosító igazolást, futtatta a hitelesítést, vezette az auditnaplót, és eldöntötte, mit jelent a „hitelesített". Az európai digitális személyazonosságról szóló rendelet úgy zárja le ezt a felállást, hogy sehol nem mondja ki nyíltan. Előírja minden tagállamnak, hogy 2026 decemberéig tegyen elérhetővé tárcát a polgárai számára, és előírja a bankoknak — ágazati megnevezéssel, nem következtetés útján —, hogy 2027 decemberéig fogadják el ezt a tárcát az erős felhasználó-hitelesítéshez. A két dátum között eltelik egy év, amelyben az azonosító igazolás létezik, az ügyfelek a kezükben tartják, a kötelezettség viszont még nem harap. A legtöbb intézmény tartaléknak tekinti ezt az évet. Valójában ez az építési ablak.
+**Egy évtizede a bankoké a bejelentkezés.** Az intézmény bocsátotta ki az azonosító igazolást, futtatta a hitelesítést, vezette az auditnaplót, és eldöntötte, mit jelent a „hitelesített". Az európai digitális személyazonosságról szóló rendelet úgy zárja le ezt a felállást, hogy sehol nem mondja ki nyíltan. Előírja minden tagállamnak, hogy 2026 decemberéig tegyen elérhetővé tárcát a polgárai számára, és előírja a bankoknak (ágazati megnevezéssel, nem következtetés útján), hogy 2027 decemberéig fogadják el ezt a tárcát az erős felhasználó-hitelesítéshez. A két dátum között eltelik egy év, amelyben az azonosító igazolás létezik, az ügyfelek a kezükben tartják, a kötelezettség viszont még nem harap. A legtöbb intézmény tartaléknak tekinti ezt az évet. Valójában ez az építési ablak.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
-<p class="post-lead-tldr"><strong>Röviden.</strong> A Regulation (EU) 2024/1183 újraírta az eIDAS-t. Két dátum számít: <strong>2026. december 24-ig</strong> minden tagállamnak biztosítania kell legalább egy európai digitális személyazonossági tárcát, <strong>2027. december 24-ig</strong> pedig a felsorolt ágazatok nagy- és középméretű támaszkodó feleinek — köztük a bankoknak és a pénzügyi szolgáltatóknak — el kell fogadniuk azt erős felhasználó-hitelesítésre, ha a felhasználó ezt kéri. A bank szerepe az azonosító igazolás kibocsátójából nyilvántartásba vett támaszkodó féllé válik, a regisztráció pedig jogi előfeltétel, nem technikai. A mérnöki munka nem különösebben érdekes. A kormányzási, felelősségi és személyazonosság-ellenőrzési következmények annál inkább.</p>
+<p class="post-lead-tldr"><strong>Röviden.</strong> A Regulation (EU) 2024/1183 újraírta az eIDAS-t. Két dátum számít: <strong>2026. december 24-ig</strong> minden tagállamnak biztosítania kell legalább egy európai digitális személyazonossági tárcát, <strong>2027. december 24-ig</strong> pedig a felsorolt ágazatok nagy- és középméretű támaszkodó feleinek, köztük a bankoknak és a pénzügyi szolgáltatóknak, el kell fogadniuk azt erős felhasználó-hitelesítésre, ha a felhasználó ezt kéri. A bank szerepe az azonosító igazolás kibocsátójából nyilvántartásba vett támaszkodó féllé válik, a regisztráció pedig jogi előfeltétel, nem technikai. A mérnöki munka nem különösebben érdekes. A kormányzási, felelősségi és személyazonosság-ellenőrzési következmények annál inkább.</p>
 <p class="post-lead-heading"><strong>Fő tanulságok</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Az elfogadás a felhasználó feltételei szerint történik.</strong> A kötelezettséget a felhasználó önkéntes kérése váltja ki. A bank nem döntheti el, mely ügyfelei mutathatnak be tárcát — csak azt, hogy készen áll-e, amikor megteszik.</li>
+  <li><strong>Az elfogadás a felhasználó feltételei szerint történik.</strong> A kötelezettséget a felhasználó önkéntes kérése váltja ki. A bank nem döntheti el, mely ügyfelei mutathatnak be tárcát: csak azt, hogy készen áll-e, amikor megteszik.</li>
   <li><strong>Kérdezni csak regisztráció után lehet.</strong> Az Article 5b szerint a támaszkodó fél a letelepedése szerinti tagállamban regisztrál, és bejelenti, mely attribútumokat szándékozik kérni. A bejelentettnél többet kérni nem terméktervezési döntés.</li>
   <li><strong>A tárca nem helyezi hatályon kívül az SCA-t.</strong> A PSD2 erős ügyfél-hitelesítési szabályai továbbra is a fizetési hitelesítést szabályozzák. A tárca elfogadása egy meglévő rezsimre rétegzett többletkötelezettség, nem annak leváltása.</li>
   <li><strong>A tizenkét hónapos rés maga a terv.</strong> A tárcák 2026 decemberétől léteznek; a kötelezettség 2027 decemberében csap le. Aki a határidőre vár, egy élő azonosító igazoláshoz fog integrálni, amelyet az ügyfelei már a zsebükben hordanak.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Ez lezárt jog, szemben a 2026-os dosszié java részével.** A Regulation (EU) 2024/1183 hatályban van. A dátumok a szövegben rögzítettek, nem trilógusban függőben, így ez azon kevés programok egyike, amelyre magabiztosan lehet tervezni.
 > - **A bankból támaszkodó fél lesz.** Ez meghatározott jogi szerep, regisztrációs kötelezettséggel. Ez az első azonossági rezsim, amelyben a banknak formálisan, egy közhiteles nyilvántartó szerv felé kell bejelentenie, mit szándékozik kérni az ügyfeleitől.
-> - **Az elfogadás nem hitelesítési stratégia.** A kötelezettség annyi, hogy a bank elfogadja a tárcabemutatást, ha a felhasználó felkínálja. Hogy mit kezd a kapott bizonyossággal — és hogyan hangolja össze a saját kockázati modelljével —, az a bankra marad.
+> - **Az elfogadás nem hitelesítési stratégia.** A kötelezettség annyi, hogy a bank elfogadja a tárcabemutatást, ha a felhasználó felkínálja. Hogy mit kezd a kapott bizonyossággal, és hogyan hangolja össze a saját kockázati modelljével, az a bankra marad.
 > - **A nehéz rész az azonosító igazolás ellenőrzése után kezdődik.** A kriptográfiailag érvényes bemutatás elárulja, hogy a birtokos az, akinek az állam mondja. Azt nem árulja el, hogy ő-e az a személy, aki 2014-ben megnyitotta a számlát.
 
 ## Két dátum, egy rés
@@ -117,17 +117,17 @@ A Regulation (EU) 2024/1183 módosította az eredeti eIDAS-rendeletet, a Regulat
 
 Az első a tagállamokra hárul. **2026. december 24-ig** mindegyiküknek elérhetővé kell tennie legalább egy európai digitális személyazonossági tárcát a polgárai és lakosai számára. Ez kínálati kötelezettség: az állam vagy az általa kijelölt fél biztosítja a tárcát, és természetes személyeknek nem számítható fel érte díj.
 
-A második a támaszkodó felekre hárul. **2027. december 24-ig** az Article 5f alapján azoknak a nagy- és középméretű támaszkodó feleknek, amelyek jogszabály vagy szerződés alapján kötelesek erős felhasználó-hitelesítést alkalmazni az azonosításhoz — és a felsorolt ágazatok egyikében működnek, ideértve a bankokat és a pénzügyi szolgáltatásokat —, el kell fogadniuk a tárcát ott, ahol a felhasználó önkéntesen kéri a használatát.
+A második a támaszkodó felekre hárul. **2027. december 24-ig** az Article 5f alapján azoknak a nagy- és középméretű támaszkodó feleknek, amelyek jogszabály vagy szerződés alapján kötelesek erős felhasználó-hitelesítést alkalmazni az azonosításhoz (és a felsorolt ágazatok egyikében működnek, ideértve a bankokat és a pénzügyi szolgáltatásokat), el kell fogadniuk a tárcát ott, ahol a felhasználó önkéntesen kéri a használatát.
 
 A kettő között tizenkét hónap van, és a sorrend számít. Előbb érkezik az azonosító igazolás. Az elfogadási kötelezettség egy évvel később.
 
-A legtöbb programterv, amit láttam, a 2027-es dátumra horgonyoz. Ez a megfelelési határidő ésszerű olvasata és a tényleges kockázat rossz olvasata. 2026 decemberétől a bank ügyfelei olyan állami kibocsátású digitális azonosító igazolást tarthatnak a kezükben, amelyet a bank még nem tud feldolgozni. Az a versenytárs, amelyik tudja, használni fogja — napok helyett másodpercekben mért ügyfélbefogadásra és olyan újrahitelesítési útvonalakra, amelyek teljesen kihagyják a dokumentumfeltöltést. A határidő 2027. A versenykitettség 2026-ban indul.
+A legtöbb programterv, amit láttam, a 2027-es dátumra horgonyoz. Ez a megfelelési határidő ésszerű olvasata és a tényleges kockázat rossz olvasata. 2026 decemberétől a bank ügyfelei olyan állami kibocsátású digitális azonosító igazolást tarthatnak a kezükben, amelyet a bank még nem tud feldolgozni. Az a versenytárs, amelyik tudja, használni fogja: napok helyett másodpercekben mért ügyfélbefogadásra és olyan újrahitelesítési útvonalakra, amelyek teljesen kihagyják a dokumentumfeltöltést. A határidő 2027. A versenykitettség 2026-ban indul.
 
 ## A támaszkodó fél jogi szerep, nem integrációs minta
 
 Ez az a rendelkezés, amelyet a technikai olvasatok a leggyakrabban átugranak, és ennek a legnagyobb az átfutási ideje.
 
-Az Article 5b szerint annak a félnek, amely európai digitális személyazonossági tárcákra kíván támaszkodni, regisztrálnia kell a letelepedése szerinti tagállamban. A regisztráció nem fejlesztői portálos feliratkozás. Azonosítja az intézményt, rögzíti a letelepedés szerinti tagállamot és a nyilvántartási számot, és — döntő módon — kiterjed a tervezett felhasználásra, beleértve azokat az attribútumokat, amelyeket a támaszkodó fél kérni fog.
+Az Article 5b szerint annak a félnek, amely európai digitális személyazonossági tárcákra kíván támaszkodni, regisztrálnia kell a letelepedése szerinti tagállamban. A regisztráció nem fejlesztői portálos feliratkozás. Azonosítja az intézményt, rögzíti a letelepedés szerinti tagállamot és a nyilvántartási számot, és, döntő módon, kiterjed a tervezett felhasználásra, beleértve azokat az attribútumokat, amelyeket a támaszkodó fél kérni fog.
 
 Ebből három következmény adódik, és egyik sem mérnöki probléma.
 
@@ -135,7 +135,7 @@ Ebből három következmény adódik, és egyik sem mérnöki probléma.
 
 **A termékváltozások regisztrációs függőséget kapnak.** Egy új útvonal, amely a bejelentett körön kívüli attribútumot igényel, nem sprintfeladat. Bármilyen adminisztratív átfutásról derüljön is ki, hogy az egyes tagállamokban jellemző, aznapi biztosan nem lesz.
 
-**A több joghatóságban működő bankok több helyen regisztrálnak.** A több tagállamban letelepedett intézmény több nyilvántartó szervvel áll szemben. A tárcát határon átnyúlóra tervezték — egy német tárca működik egy francia támaszkodó félnél —, de a regisztrációs kötelezettség a letelepedéshez tapad, és a csoportstruktúra dönti el, hány párbeszédet jelent ez.
+**A több joghatóságban működő bankok több helyen regisztrálnak.** A több tagállamban letelepedett intézmény több nyilvántartó szervvel áll szemben. A tárcát határon átnyúlóra tervezték, egy német tárca működik egy francia támaszkodó félnél, de a regisztrációs kötelezettség a letelepedéshez tapad, és a csoportstruktúra dönti el, hány párbeszédet jelent ez.
 
 ### 1. táblázat: Hol áll a bank előtte és utána
 
@@ -166,7 +166,7 @@ A tárcabemutatás kriptográfiai bizonyosságot ad arról, hogy egy attribútum
 
 Azt nem árulja el, hogy ez a személy az az ügyfél, aki megnyitotta a számlát.
 
-Az ügyfélbefogadásnál ez a különbség alig számít — a tárca csaknem ideális, és az a személyazonosság-ellenőrzés, amely ma dokumentumszkennelésből, élőségvizsgálatból és manuális felülvizsgálatból áll, egyetlen bemutatássá zsugorodik. A meglévő állománynál viszont óriási jelentősége van. Egy állami kibocsátású digitális azonosság hozzákötése egy 2014-ben, azóta lejárt útlevél alapján, esetleg azóta megváltozott néven megnyitott számlához rekordösszekapcsolási feladat. Ugyanaz az entitásfeloldási munka, amelyet a nyílt pénzügyi és ügyféladat-programok újra meg újra felfedeznek, és nem lesz könnyebb attól, hogy a beérkező azonosító igazolás kriptográfiailag kiváló.
+Az ügyfélbefogadásnál ez a különbség alig számít: a tárca csaknem ideális, és az a személyazonosság-ellenőrzés, amely ma dokumentumszkennelésből, élőségvizsgálatból és manuális felülvizsgálatból áll, egyetlen bemutatássá zsugorodik. A meglévő állománynál viszont óriási jelentősége van. Egy állami kibocsátású digitális azonosság hozzákötése egy 2014-ben, azóta lejárt útlevél alapján, esetleg azóta megváltozott néven megnyitott számlához rekordösszekapcsolási feladat. Ugyanaz az entitásfeloldási munka, amelyet a nyílt pénzügyi és ügyféladat-programok újra meg újra felfedeznek, és nem lesz könnyebb attól, hogy a beérkező azonosító igazolás kriptográfiailag kiváló.
 
 Az az intézmény, amely a tárcaintegrációt csatornaprojektként kezeli, felépít egy működő bemutatási folyamatot, majd rájön, hogy az érdekes hiba a saját ügyféltörzse elleni találati arány. Ennek a munkának hosszú az átfutása, és semmilyen végrehajtási aktustól nem függ. Most el lehet kezdeni.
 
@@ -176,7 +176,7 @@ Az az intézmény, amely a tárcaintegrációt csatornaprojektként kezeli, fel�
 |---|---|---|
 | Támaszkodó féli regisztráció minden letelepedési tagállamban | A nyilvántartó szerv működésétől | Eldönteni a bejelentendő attribútumkört |
 | Bemutatás-ellenőrzés, bizalmi lista és visszavonáskezelés | Igen, a végponttól végpontig teszteléshez | Protokollválasztás és szolgáltatástervezés |
-| Ellenőrzött azonosság hozzákötése meglévő ügyfélrekordhoz | Nem | Igen — ez a leghosszabb rúd |
+| Ellenőrzött azonosság hozzákötése meglévő ügyfélrekordhoz | Nem | Igen: ez a leghosszabb rúd |
 | A tárcaelfogadás összehangolása az SCA-kötelezettségekkel | Nem | Igen |
 | Felelősség-, incidens- és panaszkezelés egy általad ki nem bocsátott azonosító igazolásra | Nem | Igen |
 | A meglévő útvonalak attribútum-takarékossági felülvizsgálata | Nem | Igen |

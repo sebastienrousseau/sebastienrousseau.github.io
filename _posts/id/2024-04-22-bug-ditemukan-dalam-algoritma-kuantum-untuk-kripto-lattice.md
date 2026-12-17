@@ -6,11 +6,11 @@ date: "Apr 22, 2024"
 language: "id-ID"
 locale: "id_ID"
 banner: "https://cloudcdn.pro/stocks/images/digital-nodes.webp"
-banner_alt: "Gambar yang dihasilkan menggunakan MidJourney — jaringan simpul digital dalam nuansa merah dan biru."
+banner_alt: "Gambar yang dihasilkan menggunakan MidJourney: jaringan simpul digital dalam nuansa merah dan biru."
 keywords: "kriptografi pasca-kuantum, NIST, standardisasi PQC, Yilei Chen, algoritma kuantum, kriptografi berbasis kisi, masalah LWE, CRYSTALS-KYBER, CRYSTALS-Dilithium, kriptografi tahan kuantum"
 ---
 
-![Gambar yang dihasilkan menggunakan MidJourney — jaringan simpul digital dalam nuansa merah dan biru.](https://cloudcdn.pro/stocks/images/digital-nodes.webp).class=\"img-fluid clearfix\"
+![Gambar yang dihasilkan menggunakan MidJourney: jaringan simpul digital dalam nuansa merah dan biru.](https://cloudcdn.pro/stocks/images/digital-nodes.webp).class=\"img-fluid clearfix\"
 
 > **TL;DR.** Bug dalam algoritma quantum LWE milik Yilei Chen memberi jeda sementara bagi kriptografi berbasis lattice. Apa artinya bagi CRYSTALS-Kyber, Dilithium, dan roadmap PQC.
 >

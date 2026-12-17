@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoins 2026, getokeniseerde deposito's, bankdeposito's, GENIUS Act, JPM Coin, deposit tokens, stablecoin-reserves, bankfinanciering, digitaal geld"
 language: "nl"
-excerpt: "Stablecoins en getokeniseerde deposito's convergeren rond programmeerbare afwikkeling, maar verschillen in balans, juridische claim, liquiditeit en vertrouwen. De strategische vraag voor banken in 2026 is ontwerpdiscipline — welk geldmodel draagt welke klantworkflow — en hoe verdedig je depositofranchise, afwikkelingsrol en gereguleerd merk tegen private uitgevers."
+excerpt: "Stablecoins en getokeniseerde deposito's convergeren rond programmeerbare afwikkeling, maar verschillen in balans, juridische claim, liquiditeit en vertrouwen. De strategische vraag voor banken in 2026 is ontwerpdiscipline, welk geldmodel draagt welke klantworkflow, en hoe verdedig je depositofranchise, afwikkelingsrol en gereguleerd merk tegen private uitgevers."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "nl_NL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "De strategie stablecoins versus getokeniseerde deposito's in 2026 — bankfinanciering, reserve-effecten, deposit tokens, programmeerbare afwikkeling en wat banken moeten verdedigen."
+item_description: "De strategie stablecoins versus getokeniseerde deposito's in 2026: bankfinanciering, reserve-effecten, deposit tokens, programmeerbare afwikkeling en wat banken moeten verdedigen."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "De strategie stablecoins versus getokeniseerde deposito's in 2026 — bankfinanciering, reserve-effecten, deposit tokens, programmeerbare afwikkeling en wat banken moeten verdedigen."
+twitter_description: "De strategie stablecoins versus getokeniseerde deposito's in 2026: bankfinanciering, reserve-effecten, deposit tokens, programmeerbare afwikkeling en wat banken moeten verdedigen."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>Samenvatting.</strong> Stablecoins en getokeniseerde deposito's leveren in 2026 beide programmeerbare afwikkeling, maar staan op verschillende balansen, dragen verschillende juridische claims, kennen verschillende liquiditeitsprofielen en steunen op verschillende vertrouwensmodellen. Banken staan op een keerpunt waarop de depositofranchise, de afwikkelingsrol en het gereguleerde merk gelijktijdig onder druk staan van private uitgevers en van door toezichthouders gesteunde alternatieven. De verdedigbare positie is niet "bouw het ene en negeer het andere", maar ontwerpdiscipline: een heldere geldmodel-architectuur die vastlegt welk tokentype welke klantworkflow draagt, welke controles op workflowsnelheid draaien en welk bewijs wordt geproduceerd voordat toezichthouders erom vragen.</p>
 <p class="post-lead-heading"><strong>Kernpunten</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>De twee activa zijn niet hetzelfde geld.</strong> Stablecoins zijn verplichtingen van de uitgever, gedekt door reserves; getokeniseerde deposito's zijn directe verplichtingen van een commerciële bank — andere claims, andere toezichtperimeters, andere faalscenario's.</li>
-  <li><strong>Het verdedigbare model is hybride van ontwerp.</strong> Banken hebben beide nodig — stablecoins voor externe interoperabiliteit en 24×7-bereik, getokeniseerde deposito's om de depositofranchise op de balans te houden en intraday liquiditeit programmeerbaar te maken.</li>
-  <li><strong>Het controlemodel moet realtime zijn.</strong> AML-, sanctie-, liquiditeits-, afwikkelings- en operationeel-risicobeslissingen moeten draaien op de snelheid van programmeerbaar geld — niet achteraf tegen batchbestanden.</li>
+  <li><strong>De twee activa zijn niet hetzelfde geld.</strong> Stablecoins zijn verplichtingen van de uitgever, gedekt door reserves; getokeniseerde deposito's zijn directe verplichtingen van een commerciële bank: andere claims, andere toezichtperimeters, andere faalscenario's.</li>
+  <li><strong>Het verdedigbare model is hybride van ontwerp.</strong> Banken hebben beide nodig: stablecoins voor externe interoperabiliteit en 24×7-bereik, getokeniseerde deposito's om de depositofranchise op de balans te houden en intraday liquiditeit programmeerbaar te maken.</li>
+  <li><strong>Het controlemodel moet realtime zijn.</strong> AML-, sanctie-, liquiditeits-, afwikkelings- en operationeel-risicobeslissingen moeten draaien op de snelheid van programmeerbaar geld: niet achteraf tegen batchbestanden.</li>
   <li><strong>Datakwaliteit wordt commercieel voordeel.</strong> Gestructureerde transactiecontext, identiteitssignalen, auditlogs en ISO 20022-verrijking vormen het substraat waarvoor corporates een premie willen betalen.</li>
-  <li><strong>Fragmentatie is de vijand.</strong> Geïsoleerde pilots per geldtype, toezichthouder of markt vormen het operationele risico voor het volgende decennium — alleen één orkestratielaag met meetbare economie wint.</li>
+  <li><strong>Fragmentatie is de vijand.</strong> Geïsoleerde pilots per geldtype, toezichthouder of markt vormen het operationele risico voor het volgende decennium: alleen één orkestratielaag met meetbare economie wint.</li>
 </ul>
 </aside>
 <!-- lead-end -->

@@ -88,18 +88,18 @@ site_last_updated: "2024-01-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Audio Analyser kayan aikin Python ne na buɗe tushe wanda ke haɗa Azure Cognitive Services speech-to-text, Text Analytics NLP, da Translator a cikin aikace-aikacen CherryPy guda ɗaya — yana mai da rikodin sauti zuwa fassarar da aka tsara, kimantawar ji, da fassara zuwa yarurruka da yawa ba tare da kulle ga girgije ba fiye da Azure SDK."
+excerpt: "Audio Analyser kayan aikin Python ne na buɗe tushe wanda ke haɗa Azure Cognitive Services speech-to-text, Text Analytics NLP, da Translator a cikin aikace-aikacen CherryPy guda ɗaya: yana mai da rikodin sauti zuwa fassarar da aka tsara, kimantawar ji, da fassara zuwa yarurruka da yawa ba tare da kulle ga girgije ba fiye da Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Audio Analyser wani aikace-aikace na Python na buɗe tushe wanda ke haɗa Azure Cognitive Services — batch speech-to-text, Text Analytics NLP, da Translator — ta hanyar sauƙaƙen CherryPy web interface, yana samar da rubuce-rubuce masu tsari, maki na ji, da fassarori daga fayilolin audio a tsarin WAV, MP3, OGG, ko FLAC.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Audio Analyser wani aikace-aikace na Python na buɗe tushe wanda ke haɗa Azure Cognitive Services (batch speech-to-text, Text Analytics NLP, da Translator) ta hanyar sauƙaƙen CherryPy web interface, yana samar da rubuce-rubuce masu tsari, maki na ji, da fassarori daga fayilolin audio a tsarin WAV, MP3, OGG, ko FLAC.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwa</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Neural ASR engine.</strong> Azure Batch Transcription API yana amfani da samfurin acoustic na haɗe na CTC/attention wanda ya cimma ƙimar kuskuren kalma ƙasa da 6% akan maganar watsa shirye-shirye kuma yana goyan bayan diarisation (lakabi mai magana) ta hanyar tutocin JSON guda ɗaya.</li>
   <li><strong>NLP kiran guda ɗaya.</strong> Azure Text Analytics API yana mayar da jimlolin mahimmai, abubuwan da ake kira, maki na ji (tabbatacce / mara kyau / tsaka-tsaki / gauraye tare da amincewa ga kowane lakabi), da gano harshe a cikin buƙata ɗaya na HTTP.</li>
-  <li><strong>Mai masaukin haske.</strong> CherryPy's ~3 MB yana sarrafa loda fayil, polling na rubuta asynchronous, da bayyana ƙirar a kan tsarin Python guda ɗaya — ba a buƙata aiwatar da tashar kwantena.</li>
+  <li><strong>Mai masaukin haske.</strong> CherryPy's ~3 MB yana sarrafa loda fayil, polling na rubuta asynchronous, da bayyana ƙirar a kan tsarin Python guda ɗaya: ba a buƙata aiwatar da tashar kwantena.</li>
   <li><strong>Fassara yaruka 135.</strong> Azure Translator Neural Machine Translation yana rufe yaruka 135 da yaruka na gida, ana amfani da shi bayan rubuta tare da gano harshe ta atomatik don babu buƙata duka tutocin harshen tushe.</li>
 </ul>
 <p class="post-lead-related"><strong>Karatu mai alaƙa:</strong> <a href="https://sebastienrousseau.com/2024-02-08-revolutionising-advertising-how-ai-shapes-the-future/">Generative AI a cikin Talla: Amazon Rufus & Meta</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation/">Dokar AI ta EU: Jagora a Daidaita AI na Ɗabi'a a Duk Duniya</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">Injiniyan Prompt AI 2024: Dabarun da ke Aiki</a>.</p>
@@ -108,9 +108,9 @@ last_reviewed: "2026-05-24"
 
 > **Taƙaitaccen Gudanarwa / Manyan Abubuwa**
 >
-> - **Azure Batch Transcription API** yana karɓar fayilolin audio har zuwa awanni 2.5 (WAV/MP3/OGG/FLAC), yana aiwatar da su ba tare da jiran ba, kuma yana mayar da `recognizedPhrases` JSON array tare da `nBest` 'yan takarar kowace jimloli, maki na amincewa, fitarwa mai daidaita rubutu baya (ITN), da zaɓi diarisation na mai magana — ba a buƙata haɗin streaming (Microsoft Azure, 2024).
+> - **Azure Batch Transcription API** yana karɓar fayilolin audio har zuwa awanni 2.5 (WAV/MP3/OGG/FLAC), yana aiwatar da su ba tare da jiran ba, kuma yana mayar da `recognizedPhrases` JSON array tare da `nBest` 'yan takarar kowace jimloli, maki na amincewa, fitarwa mai daidaita rubutu baya (ITN), da zaɓi diarisation na mai magana: ba a buƙata haɗin streaming (Microsoft Azure, 2024).
 > - **Samfuran acoustic na neural na Microsoft** sun rage ƙimar kuskuren kalma da kusan kashi 50% idan aka kwatanta da ainihin ƙirar da ta gabata na hidden Markov model (HMM) akan gwajin tattaunawa na Switchboard, suna kaiwa daidaituwa da masu rubuta wakilin ɗan adam a kan wannan bayanan a ~5.1% WER (Xiong et al., Microsoft Research, 2016/sabuntawa na 2021).
-> - **Azure Text Analytics** (yanzu wani ɓangare na Azure AI Language) yana aiki da rubutun transcript ta hanyar fitar da jimlolin mahimmai, gane abubuwa masu suna (NER), binciken ji tare da hakar ra'ayi, da gano harshe — duka a cikin kiran `analyze_sentiment` ko `begin_analyze_actions` guda ɗaya ta amfani da Python SDK.
+> - **Azure Text Analytics** (yanzu wani ɓangare na Azure AI Language) yana aiki da rubutun transcript ta hanyar fitar da jimlolin mahimmai, gane abubuwa masu suna (NER), binciken ji tare da hakar ra'ayi, da gano harshe: duka a cikin kiran `analyze_sentiment` ko `begin_analyze_actions` guda ɗaya ta amfani da Python SDK.
 > - **CherryPy** yana samar da yanar gizo: karkatar da URL, sarrafa loda multipart, sarrafa zama, da bayyana ƙirar Jinja2 a cikin tsarin Python na mafi ƙarancin yarda wanda zai iya gudana a kan VM mai rahusa guda ɗaya ba tare da ɗaukar nauyin tsarawa ba.
 > - **Azure Translator NMT** yana gano harshen tushe ta atomatik kuma yana fassara rubuce-rubuce zuwa kowane daga cikin yaruka 135 na manufa, yana ba da damar binciken NLP na ƙasa a kan rubutun asali da na fassara a cikin gudu ɗaya na pipeline.
 
@@ -122,11 +122,11 @@ Wannan labarin yana bayyana ginin fasaha na kowane matakin pipeline, kwantiragin
 
 Pipeline yana da matakai biyar mabambanta:
 
-1. **Loda** — mai amfani yana mika fayil ɗin audio ta hanyar CherryPy web interface. CherryPy yana adana fayil a cikin kundin adireshi na wucin gadi kuma yana mayar da ID na aiki.
-2. **Rubuta** — Audio Analyser yana mika fayil zuwa Azure Batch Transcription REST API. Saboda rubuta a tarin ba tare da jiran ba, aikace-aikacen yana haɓaka matakin ƙarshen halin aiki a wurare kuma yana jiran halin `Succeeded` kafin ci gaba.
-3. **NLP** — ana wuce rubutun transcript ɗin ɗan daji zuwa Azure AI Language don fitar da jimlolin mahimmai, NER, binciken ji, da gano harshe.
-4. **Fassara** (zaɓi) — idan an ƙayyade harshe na manufa, ana aika transcript zuwa Azure Translator, kuma ana sake gudanar da binciken NLP akan rubutun da aka fassara.
-5. **Fitarwa** — ana rubuta sakamakon zuwa tsarin fitarwa da aka zaɓa (JSON, TXT, ko SQLite) kuma ana bayyana a cikin CherryPy web UI.
+1. **Loda**: mai amfani yana mika fayil ɗin audio ta hanyar CherryPy web interface. CherryPy yana adana fayil a cikin kundin adireshi na wucin gadi kuma yana mayar da ID na aiki.
+2. **Rubuta**: Audio Analyser yana mika fayil zuwa Azure Batch Transcription REST API. Saboda rubuta a tarin ba tare da jiran ba, aikace-aikacen yana haɓaka matakin ƙarshen halin aiki a wurare kuma yana jiran halin `Succeeded` kafin ci gaba.
+3. **NLP**: ana wuce rubutun transcript ɗin ɗan daji zuwa Azure AI Language don fitar da jimlolin mahimmai, NER, binciken ji, da gano harshe.
+4. **Fassara** (zaɓi): idan an ƙayyade harshe na manufa, ana aika transcript zuwa Azure Translator, kuma ana sake gudanar da binciken NLP akan rubutun da aka fassara.
+5. **Fitarwa**: ana rubuta sakamakon zuwa tsarin fitarwa da aka zaɓa (JSON, TXT, ko SQLite) kuma ana bayyana a cikin CherryPy web UI.
 
 Kawai dogayen waje da ke waje da laburaren ma'aunin Python sune `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, da `cherrypy`. Ana karanta duk sharuɗɗan Azure daga masu canji na muhalli.
 
@@ -152,11 +152,11 @@ Azure Speech service batch transcription API (`/speechtotext/v3.0/transcriptions
 
 Array ɗin `recognizedPhrases` a cikin amsa yana ɗauke da abu ɗaya a kowace magana da aka gane. Kowane shigarwa yana ɗauke da:
 
-- `nBest[0].confidence` — float tsakanin 0 da 1
-- `nBest[0].lexical` — kalmomi masu ɗan daji kamar yadda aka faɗa
-- `nBest[0].itn` — tsari mai daidaita rubutu baya (lambobi, kwanakin, kuɗi da aka fadada)
-- `nBest[0].display` — an tsara don karantawa, tare da alamar rubutu
-- `speaker` — ID mai magana na lamba ta lissafi lokacin da aka kunna diarisation
+- `nBest[0].confidence`: float tsakanin 0 da 1
+- `nBest[0].lexical`: kalmomi masu ɗan daji kamar yadda aka faɗa
+- `nBest[0].itn`: tsari mai daidaita rubutu baya (lambobi, kwanakin, kuɗi da aka fadada)
+- `nBest[0].display`: an tsara don karantawa, tare da alamar rubutu
+- `speaker`: ID mai magana na lamba ta lissafi lokacin da aka kunna diarisation
 
 Fine-tuning ɗin **Custom Speech** yana samuwa don kalmomin ƙamus na ɓangare. Loda kamus na furta ko corpus na daidaitawa (saitin jimlolin rubutu masu wakiltar ɓangare) yana daidaita samfurin harshe kuma zai iya rage WER sosai akan abubuwan da ke da ɗanɗano irin su sharuɗɗa na kuɗi ko kalmomi na likitanci.
 
@@ -217,7 +217,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 Bayan fassara, Audio Analyser zaɓi yana sake gudanar da Text Analytics NLP akan rubutun da aka fassara don fitarwa ta jimlolin mahimmai da ji su samu a cikin harshen tushe da harshe na manufa.
 
-Ana saita zaɓin tsarin fitarwa (JSON, TXT, SQLite) a lokacin fara. Fitarwar SQLite tana adana kowane zaman bincike a matsayin jeri tare da ginshiƙai don ID na aiki, lokaci, harshen tushe, transcript, transcript da aka fassara, maki na ji, da jimlolin mahimmai a matsayin blob JSON — yana ba da damar tambayoyin SQL a duk zaman.
+Ana saita zaɓin tsarin fitarwa (JSON, TXT, SQLite) a lokacin fara. Fitarwar SQLite tana adana kowane zaman bincike a matsayin jeri tare da ginshiƙai don ID na aiki, lokaci, harshen tushe, transcript, transcript da aka fassara, maki na ji, da jimlolin mahimmai a matsayin blob JSON: yana ba da damar tambayoyin SQL a duk zaman.
 
 ## CherryPy a matsayin Yaduddukan Gidan Yanar Gizo
 
@@ -261,12 +261,12 @@ Eh. Fassara wani matakin pipeline ne na zaɓi da aka sarrafa ta tutocin CLI na `
 
 ## Nassoshi
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Kayan aikin bincike na magana wanda Azure ke tallafawa"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Kayan aikin bincike na magana wanda Azure ke tallafawa"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Game da marubucin"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

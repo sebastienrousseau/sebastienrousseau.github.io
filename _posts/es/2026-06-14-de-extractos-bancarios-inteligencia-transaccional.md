@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Espacio de trabajo financiero moderno de noche — símbolo de la inteligencia transaccional unificada que BankStatementParser construye a partir de CAMT, PAIN.001, MT940, OFX, CSV y PDF escaneados"
+banner_alt: "Espacio de trabajo financiero moderno de noche: símbolo de la inteligencia transaccional unificada que BankStatementParser construye a partir de CAMT, PAIN.001, MT940, OFX, CSV y PDF escaneados"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"

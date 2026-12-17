@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Meja ruang dewan digital abstrak yang larut menjadi kisi-kisi kuantum — memvisualisasikan tata kelola strategis yang dibutuhkan untuk memigrasikan infrastruktur perbankan inti ke FIPS 203 dan 204"
+banner_alt: "Meja ruang dewan digital abstrak yang larut menjadi kisi-kisi kuantum: memvisualisasikan tata kelola strategis yang dibutuhkan untuk memigrasikan infrastruktur perbankan inti ke FIPS 203 dan 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Kesimpulan
 
-Estat kriptografis bank Tier-1 bukan lagi urusan CISO. Ia adalah infrastruktur fidusia. NIST FIPS 203 dan 204 menetapkan algoritma; DORA Pasal 5 menetapkan permukaan akuntabilitas; SM&CR menyematkannya pada seorang manajer senior bernama. Scorecard di atas — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — memberi dewan empat angka yang dibutuhkan untuk menata kelola estat tersebut tanpa harus membaca kode kriptografis.
+Estat kriptografis bank Tier-1 bukan lagi urusan CISO. Ia adalah infrastruktur fidusia. NIST FIPS 203 dan 204 menetapkan algoritma; DORA Pasal 5 menetapkan permukaan akuntabilitas; SM&CR menyematkannya pada seorang manajer senior bernama. Scorecard di atas (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) memberi dewan empat angka yang dibutuhkan untuk menata kelola estat tersebut tanpa harus membaca kode kriptografis.
 
 Angka yang paling penting adalah HNDL Exposure. Setiap catatan terenkripsi-warisan yang tersimpan dalam arsip pembayaran grosir hari ini akan dapat dibaca pada hari pertama cryptographically relevant quantum computer dikirim. Hitung mundurnya senyap dan asimetris: pembela hanya dapat bertindak atas data yang mereka pegang, adversari dapat bertindak atas data yang telah mereka eksfiltrasi bertahun-tahun lalu. Kontrak obligasi korporat 30 tahun yang dienkripsi dengan RSA-2048 pada 2024 adalah kontrak yang kehilangan jaminan kerahasiaannya pada hari CRQC mulai beroperasi.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) dan sejawatnya mengubah ini dari penulisan ulang platform multi-tahun menjadi perubahan konfigurasi. Tugas dewan bukanlah menulis kode. Tugas dewan adalah menuntut agar Crypto-Agility Readiness Index — porsi aplikasi inti di balik antarmuka kriptografis terabstraksi — bergerak melewati 85% dalam dua belas bulan, dan membaca scorecard kuartalan.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) dan sejawatnya mengubah ini dari penulisan ulang platform multi-tahun menjadi perubahan konfigurasi. Tugas dewan bukanlah menulis kode. Tugas dewan adalah menuntut agar Crypto-Agility Readiness Index, porsi aplikasi inti di balik antarmuka kriptografis terabstraksi, bergerak melewati 85% dalam dua belas bulan, dan membaca scorecard kuartalan.
 
 <aside class="author-card" aria-label="Tentang penulis"><img alt="Potret Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Teknolog perbankan senior yang menulis tentang AI terapan, migrasi ISO 20022, kriptografi pasca-kuantum untuk layanan keuangan, dan transformasi struktural pembayaran grosir.</span><span class="author-credentials">20+ tahun di HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Terakhir ditinjau <time datetime="2026-06-29">2026-06-29</time>.</p>

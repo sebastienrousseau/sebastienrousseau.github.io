@@ -1,5 +1,5 @@
 {
-  "_comment": "Hausa (ha) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Hausa (ha) home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">Bincike da rubuce-rubuce na baya-bayan nan kan kiriftografi mai jure wa kwantum, ƙaura zuwa ISO 20022 da makomar biyan kuɗi na manyan cibiyoyi.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoin ba za su iya biyan riba ba a ƙarƙashin GENIUS Act. Takardun BRSRV da BSTBL na BlackRock sun nuna hanyar kauce wa hakan: asusun kasuwar kuɗi da aka mayar token wanda ke aiki tare da stablecoin mai lasisi, don isar da riba ta wata hanya maƙwabciya mai bin doka.</p>"
     ],
     [

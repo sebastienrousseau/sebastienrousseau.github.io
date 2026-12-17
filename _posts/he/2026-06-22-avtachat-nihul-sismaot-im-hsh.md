@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "תקריב של טרמינל מפתח המגלגל פלט מהדר Rust — המשמעת הגלויה של תשתית קריפטוגרפית בטוחת-זיכרון וניתנת-לביקורת מתחת לנחלת אימות בנקאית ארגונית"
+banner_alt: "תקריב של טרמינל מפתח המגלגל פלט מהדר Rust: המשמעת הגלויה של תשתית קריפטוגרפית בטוחת-זיכרון וניתנת-לביקורת מתחת לנחלת אימות בנקאית ארגונית"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: ניהול קריפטוגרפי ללא השבתה ב-Rust לבנקאות"
 short_name: "sebastienrousseau"
-subtitle: "כיצד מסגרת קריפטוגרפית בטהור-Rust מאפשרת לבנקים לשדרג חלקית סיסמאות מורשתיות ל-Argon2id עם נעילות HSM — ומה המשמעות לתאימות DORA ו-Basel III."
+subtitle: "כיצד מסגרת קריפטוגרפית בטהור-Rust מאפשרת לבנקים לשדרג חלקית סיסמאות מורשתיות ל-Argon2id עם נעילות HSM: ומה המשמעות לתאימות DORA ו-Basel III."
 tags: "hsh, Rust, בנקאות, קריפטוגרפיה, Argon2id, HSM, DORA, Basel-III, אבטחה, קוד פתוח, חוסן תפעולי"
 theme-color: "0, 83, 191"
 title: "אבטחת ניהול סיסמאות בבנקאות ארגונית: Hashing רב-אלגוריתמי ושדרוגים עם hsh"
@@ -108,13 +108,13 @@ twitter_image_alt: "Black and White Portrait of Sebastien Rousseau"
 </aside>
 <!-- lead-end -->
 
-> **תקציר מנהלים.** אימות בנקאי שנבנה מול מודל איום של 2018 אינו עוד מתאים לתכליתו תחת המשטר הרגולטורי של 2026. פיצוח מואץ-GPU, צפיפות ASIC, ואופק הפוסט-קוונטי המתקרב קרסו את שולי הבטיחות של PBKDF2 ושל scrypt עם פרמטרים מוקדמים; DORA סעיף 5 הפך את הריקבון הזה לאחריות שניתן לתבוע ממנה את הדירקטוריון. hsh, מסגרת בקוד פתוח בטהור-Rust, מטפלת בבעיה בשלוש שכבות במקביל: dispatcher של `verify_and_upgrade` שמבצע rehash לאישור מאוחסן לפרמטרים נוכחיים של Argon2id בכל כניסה מוצלחת ללא חלון תחזוקה; שכבת peppering נעולה-HSM או KMS שמבטיחה שפריצה למסד נתונים לבדה לא תניב דבר הניתן-לפיצוח; ושרשרת אספקה בטוחת-זיכרון שמסלקת את משטח התקיפה של FFI הטבוע בספריות קריפטוגרפיות מגובות-C. התוצאה היא תשתית העונה על DORA, על משמעת הסיכון התפעולי של Basel III, על אחריות המנהל הבכיר של SM&CR, ועל אופק ההגירה הפוסט-קוונטי של NIST IR 8547 — ללא תוכנית האיפוס ההמוני שנדרשה היסטורית כדי לשדרג נחלת אימות.
+> **תקציר מנהלים.** אימות בנקאי שנבנה מול מודל איום של 2018 אינו עוד מתאים לתכליתו תחת המשטר הרגולטורי של 2026. פיצוח מואץ-GPU, צפיפות ASIC, ואופק הפוסט-קוונטי המתקרב קרסו את שולי הבטיחות של PBKDF2 ושל scrypt עם פרמטרים מוקדמים; DORA סעיף 5 הפך את הריקבון הזה לאחריות שניתן לתבוע ממנה את הדירקטוריון. hsh, מסגרת בקוד פתוח בטהור-Rust, מטפלת בבעיה בשלוש שכבות במקביל: dispatcher של `verify_and_upgrade` שמבצע rehash לאישור מאוחסן לפרמטרים נוכחיים של Argon2id בכל כניסה מוצלחת ללא חלון תחזוקה; שכבת peppering נעולה-HSM או KMS שמבטיחה שפריצה למסד נתונים לבדה לא תניב דבר הניתן-לפיצוח; ושרשרת אספקה בטוחת-זיכרון שמסלקת את משטח התקיפה של FFI הטבוע בספריות קריפטוגרפיות מגובות-C. התוצאה היא תשתית העונה על DORA, על משמעת הסיכון התפעולי של Basel III, על אחריות המנהל הבכיר של SM&CR, ועל אופק ההגירה הפוסט-קוונטי של NIST IR 8547: ללא תוכנית האיפוס ההמוני שנדרשה היסטורית כדי לשדרג נחלת אימות.
 
-מרבית האימות בבנקאות הארגונית עדיין נשען על שכבת סיסמה שהוקשחה למודל איום של 2018. החומרה השוברת אותה התקדמה. ככל שחוות GPU מתרחבות ומחשבים קוונטיים רלוונטיים קריפטוגרפית (CRQCs) מתקרבים, hashing מורשתי — PBKDF2, scrypt מוקדם — מתפורר עם כל שעת חישוב שהתוקפים מוציאים על תור הפיצוח האופליין. הריקבון שקט: שום דבר במסד הנתונים הייצורי לא מספר לך שה-hash שהיה חזק אתמול אינו כזה היום.
+מרבית האימות בבנקאות הארגונית עדיין נשען על שכבת סיסמה שהוקשחה למודל איום של 2018. החומרה השוברת אותה התקדמה. ככל שחוות GPU מתרחבות ומחשבים קוונטיים רלוונטיים קריפטוגרפית (CRQCs) מתקרבים, hashing מורשתי (PBKDF2, scrypt מוקדם) מתפורר עם כל שעת חישוב שהתוקפים מוציאים על תור הפיצוח האופליין. הריקבון שקט: שום דבר במסד הנתונים הייצורי לא מספר לך שה-hash שהיה חזק אתמול אינו כזה היום.
 
-תחת [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "תקנה (EU) 2022/2554 — חוק החוסן התפעולי הדיגיטלי"), השארת נכסים קריפטוגרפיים מורשתיים, שלא הוחלפו, בייצור אינה עוד חוב טכני. זוהי אחריות רגולטורית מוגדרת.
+תחת [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "תקנה (EU) 2022/2554: חוק החוסן התפעולי הדיגיטלי"), השארת נכסים קריפטוגרפיים מורשתיים, שלא הוחלפו, בייצור אינה עוד חוב טכני. זוהי אחריות רגולטורית מוגדרת.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — מסגרת hashing של סיסמאות בטהור-Rust") סוגרת את הפער. מסגרת בטהור-Rust, היא מנהלת מספר פורמטי hash זה לצד זה ומשדרגת אישורים חלשים תוך כדי תנועה במהלך מפגשי כניסה פעילים. תשתית האימות מתיישרת עם דרישות החוסן של 2026 ללא חלון תחזוקה, ללא איפוס כפוי וללא שנייה אחת של השבתה.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: מסגרת hashing של סיסמאות בטהור-Rust") סוגרת את הפער. מסגרת בטהור-Rust, היא מנהלת מספר פורמטי hash זה לצד זה ומשדרגת אישורים חלשים תוך כדי תנועה במהלך מפגשי כניסה פעילים. תשתית האימות מתיישרת עם דרישות החוסן של 2026 ללא חלון תחזוקה, ללא איפוס כפוי וללא שנייה אחת של השבתה.
 
 ## 01. בעיית הריקבון הקריפטוגרפי בבנקאות
 
@@ -122,19 +122,19 @@ twitter_image_alt: "Black and White Portrait of Sebastien Rousseau"
 
 **פער ההאצה של ASIC/GPU.** אלגוריתמים כמו PBKDF2 תוכננו להיות יקרים חישובית עבור CPUs. כיום, תוקפים משתמשים ב-GPUs מקביליים במידה רבה לביצוע מתקפות מילון אופליין. hash מורשתי שנוצר ב-2018 חלש בהרבה כנגד יריב של 2026.
 
-**סיכון הגירת ה-big-bang.** כאשר CISO מחליט לשדרג מ-PBKDF2 לאלגוריתם קשה-זיכרון כמו Argon2id, הוא אינו יכול להפוך את ה-hashes כדי להצפינם מחדש. פתרונות מסורתיים — אכיפת איפוס סיסמה למיליוני משתמשים — גורמים לחיכוך עצום עם הלקוחות ולסיכון תפעולי.
+**סיכון הגירת ה-big-bang.** כאשר CISO מחליט לשדרג מ-PBKDF2 לאלגוריתם קשה-זיכרון כמו Argon2id, הוא אינו יכול להפוך את ה-hashes כדי להצפינם מחדש. פתרונות מסורתיים, אכיפת איפוס סיסמה למיליוני משתמשים, גורמים לחיכוך עצום עם הלקוחות ולסיכון תפעולי.
 
 **שרשרת האספקה של ספריות C.** היסטורית, middleware בנקאי הסתמך על ספריות כמו `argonautica` או כריכות C גולמיות עבור hashing. ספריות אלה נושאות סיכון נסתר של שרשרת אספקה: גלישת חוצץ-זיכרון יחידה במודול האימות עלולה להוביל לביצוע קוד מרחוק (RCE) בשכבה המורשתית ביותר של הערימה הבנקאית.
 
-### השוואת אלגוריתמים — עמידות חומרה ומשטח כוונון
+### השוואת אלגוריתמים: עמידות חומרה ומשטח כוונון
 
 שלושת האלגוריתמים שבנק נתקל בהם באופן מציאותי בקורפוס הגירה נבדלים פחות בבחירת הפרימיטיב הקריפטוגרפי ויותר באופן שבו הם מתיישנים תחת לחץ חומרה. הטבלה שלהלן מסכמת את התנוחה המעשית.
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | No | Low — vectorises on GPU; sub-millisecond per guess on commodity hardware. | Iteration count only. | Legacy. Acceptable only as a verify-side fallback during migration. |
-| **scrypt** | Yes (modest) | Medium — memory cost defeats simple GPU farms; ASIC-amortisable at scale. | `N` (CPU/memory), `r` (block size), `p` (parallelism). | Deprecated for greenfield. Active in migration corpora. |
-| **Argon2id** | Yes (high) | High — memory- and time-hard; resists side-channel and TMTO attacks. | Memory cost (`m`), time cost (`t`), parallelism (`p`), secret (pepper). | Recommended default. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
+| **PBKDF2** | No | Low: vectorises on GPU; sub-millisecond per guess on commodity hardware. | Iteration count only. | Legacy. Acceptable only as a verify-side fallback during migration. |
+| **scrypt** | Yes (modest) | Medium: memory cost defeats simple GPU farms; ASIC-amortisable at scale. | `N` (CPU/memory), `r` (block size), `p` (parallelism). | Deprecated for greenfield. Active in migration corpora. |
+| **Argon2id** | Yes (high) | High: memory- and time-hard; resists side-channel and TMTO attacks. | Memory cost (`m`), time cost (`t`), parallelism (`p`), secret (pepper). | Recommended default. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
 
 המסקנה לתוכנית ההגירה צרה: PBKDF2 הוא מצב *צד-אימות*, לא יעד *צד-כתיבה*. כל כניסה מוצלחת על רשומת PBKDF2 צריכה להפיק רשומת Argon2id ביציאה.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### תבנית מימוש — שיגור `verify_and_upgrade`
+### תבנית מימוש: שיגור `verify_and_upgrade`
 
 משטח האינטגרציה בתוך שירות אימות הוא קטן. נתיב הקוד המורשתי נשאר כ-fallback; נתיב הקוד החדש הוא ה-dispatcher.
 
@@ -214,9 +214,9 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 - **מודעות-מצב.** `verify_and_upgrade` בוחנת את תחילית מחרוזת ה-PHC. אם סמן האלגוריתם הוא מורשתי, המסגרת מפעילה את ה-rehash אוטומטית מול מדיניות ה-Argon2id המוגדרת. אין הסתעפויות בקוד הקורא.
 - **אטומיות.** Rehashing מתרחש רק לאחר שאימות מורשתי מצליח, בתוך אותו אירוע אימות עצמו. אין משימת batch נפרדת, אין חלון הגירה מתוזמן, ואין הגירה הרסנית בכמות גדולה לשחזר ממנה.
-- **התמדה.** הווריאנט `UpgradeResult::Upgraded` נושא את מחרוזת ה-PHC החדשה. היישום מקיים אותה דרך אותו נתיב נתונים שכבר קיים עבור הרשומה המורשתית — אין משטח כתיבה מקבילי, אין פרוטוקול כתיבה דו-שלבי.
+- **התמדה.** הווריאנט `UpgradeResult::Upgraded` נושא את מחרוזת ה-PHC החדשה. היישום מקיים אותה דרך אותו נתיב נתונים שכבר קיים עבור הרשומה המורשתית: אין משטח כתיבה מקבילי, אין פרוטוקול כתיבה דו-שלבי.
 
-**מצבי כשל.** אם כתיבת מסד הנתונים נכשלת או ה-KMS אינו זמין לרגע במהלך כתיבת השדרוג, המפגש עדיין מצליח מול ה-hash המורשתי והרשומה נשארת על האלגוריתם הישן. הכניסה המוצלחת הבאה תנסה את השדרוג שוב. אין מצב מהגר-חלקית ואין כשל הנראה למשתמש — ההגירה מונוטונית על פני אירועי כניסה, והעלות לרשומה של שדרוג שנכשל היא בדיוק ניסיון נוסף אחד בכניסה הבאה.
+**מצבי כשל.** אם כתיבת מסד הנתונים נכשלת או ה-KMS אינו זמין לרגע במהלך כתיבת השדרוג, המפגש עדיין מצליח מול ה-hash המורשתי והרשומה נשארת על האלגוריתם הישן. הכניסה המוצלחת הבאה תנסה את השדרוג שוב. אין מצב מהגר-חלקית ואין כשל הנראה למשתמש: ההגירה מונוטונית על פני אירועי כניסה, והעלות לרשומה של שדרוג שנכשל היא בדיוק ניסיון נוסף אחד בכניסה הבאה.
 
 ## 04. Hashes מותבלים-Pepper דרך נעילת HSM / KMS
 
@@ -224,7 +224,7 @@ hashing סטנדרטי של סיסמאות מגן מפני דליפות ישיר
 
 hsh מציגה שכבת אבטחה חזקה של "peppered". על ידי שילוב עם Hardware Security Modules (HSMs) או Key Management Services (KMS) ענן-ילידיים, פלט ה-Argon2id הסופי נעטף קריפטוגרפית באמצעות מפתח בעל אנטרופיה גבוהה שלעולם אינו עוזב את גבול החומרה המאובטחת. אם מסד נתוני המשתמשים מוחלץ, התוקף מחזיק רק blobs מוצפנים. הוא אינו יכול להתחיל לפצח סיסמאות מבלי לפרוץ גם לתשתית ה-HSM המבודדת פיזית של הבנק.
 
-תרשים הארכיטקטורה שלהלן מתחקה אחר נתיב הסוד. ה-pepper לעולם אינו נוחת במסד הנתונים; מסד הנתונים לעולם אינו מחזיק דבר הניתן לפיצוח בפני עצמו. שני המאגרים יכולים להיכשל באופן עצמאי — המערכת מאבדת חיסיון רק אם שניהם נכשלים יחד.
+תרשים הארכיטקטורה שלהלן מתחקה אחר נתיב הסוד. ה-pepper לעולם אינו נוחת במסד הנתונים; מסד הנתונים לעולם אינו מחזיק דבר הניתן לפיצוח בפני עצמו. שני המאגרים יכולים להיכשל באופן עצמאי: המערכת מאבדת חיסיון רק אם שניהם נכשלים יחד.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### תבנית מימוש — Argon2id מותבל-pepper מגובה-HSM
+### תבנית מימוש: Argon2id מותבל-pepper מגובה-HSM
 
 ה-pepper נשלף מה-HSM בזמן הבקשה, לא מקובץ תצורה. `Argon2::new_with_secret` צורך אותו דרך פרמטר הסוד של האלגוריתם, ולא באמצעות שרשור מחרוזות.
 
@@ -289,7 +289,7 @@ async fn authenticate_with_hsm(
 
 - **רוטציית מפתח כבעיית ניהול-מפתחות.** ה-pepper שוכן מאחורי גבול ה-HSM/KMS, לא במסד הנתונים. רוטציה הופכת לשינוי ניהול-מפתחות, לא לקמפיין rehashing על פני נחלת המשתמשים. Hashes חדשים נקשרים לגרסת ה-pepper הנוכחית; hashes ישנים מאומתים תחת הגרסה הקשורה שלהם עד שישודרגו באופן טבעי.
 - **הפרדת תפקידים.** זהות השירות הקוראת את ה-pepper חייבת להיות ניתנת-לביקורת ובעלת הרשאות מינימליות. חילוץ מלא של מסד הנתונים ללא ה-grant המתאים של ה-HSM אינו מניב דבר הניתן-לפיצוח. חיווט HSM שנפרץ ללא מסד הנתונים אינו מניב דבר הניתן-לטיפול. רדיוס ההדף של כל כשל יחיד תחום.
-- **הימנעות מבאגי הרחבת אורך ושרשור.** השימוש בפרמטר הסוד של Argon2 במקום בשרשור מחרוזות מסיר מחלקה שלמה של מלכודות קריפטוגרפיות — הרחבת-אורך, שרשור UTF-8 שגוי-טיפוס, באגי סדר salt/pepper — ממשטח המימוש.
+- **הימנעות מבאגי הרחבת אורך ושרשור.** השימוש בפרמטר הסוד של Argon2 במקום בשרשור מחרוזות מסיר מחלקה שלמה של מלכודות קריפטוגרפיות (הרחבת-אורך, שרשור UTF-8 שגוי-טיפוס, באגי סדר salt/pepper) ממשטח המימוש.
 
 ## 05. התאמה רגולטורית: DORA, Basel III ו-SM&CR
 
@@ -303,7 +303,7 @@ async fn authenticate_with_hsm(
 הספרייה היא קוד פתוח, מתועדת, ומפעילה Argon2id דרך אותו crate של `argon2` שמהווה את הבסיס למערכת ה-hashing של סיסמאות של RustCrypto. אימוץ בדרג-1 עוקב אחר בדיקת הנאותות של הבנק עצמו: סקירת קוד עצמאית, אישור בנייה הניתנת-לשחזור, נעיצת עץ תלויות, בדיקת אינטגרציה עם ספק HSM, ואישור סיכון תפעולי. hsh מספקת את התשתית; הבנק מאשר את הפריסה.
 
 **כיצד `verify_and_upgrade` נמנע מסיכון ההגירה ההמונית?**
-המאמת בוחן את מחרוזת ה-PHC בזמן הניתוח, מריץ את האלגוריתם המורשתי כדי לאמת את הסיסמה, ו — אם האלגוריתם המאוחסן או סט הפרמטרים מתחת לרצפה הנוכחית — מבצע rehash לטקסט הגלוי תחת Argon2id עם ה-pepper המקושר של ה-HSM וכותב את מחרוזת ה-PHC החדשה בחזרה אטומית. המשתמש חווה כניסה רגילה. הנחלה מתחזקת ברשומה אחת לכל אימות מוצלח. ללא קמפיין איפוס, ללא חלון תחזוקה, ללא אירוע סיכון תפעולי.
+המאמת בוחן את מחרוזת ה-PHC בזמן הניתוח, מריץ את האלגוריתם המורשתי כדי לאמת את הסיסמה, ו, אם האלגוריתם המאוחסן או סט הפרמטרים מתחת לרצפה הנוכחית, מבצע rehash לטקסט הגלוי תחת Argon2id עם ה-pepper המקושר של ה-HSM וכותב את מחרוזת ה-PHC החדשה בחזרה אטומית. המשתמש חווה כניסה רגילה. הנחלה מתחזקת ברשומה אחת לכל אימות מוצלח. ללא קמפיין איפוס, ללא חלון תחזוקה, ללא אירוע סיכון תפעולי.
 
 **מה קורה לחשבונות רדומים שלעולם אינם מתחברים?**
 רשומות שלעולם אינן מתאמתות לעולם אינן עוברות rehash. בנקים מטפלים בכך באמצעות שתי מדיניויות משלימות: סף רדמות מתועד (לעיתים קרובות 18–24 חודשים) שלאחריו החשבון מסובב באופן מנהלי תחת קמפיין איפוס מבוקר, וריצת rehash סינתטית במהלך תחזוקה מתוזמנת עבור חשבונות בקבוצות מוגדרות (ערך גבוה, הרשאה גבוהה, מפוקח). שתיהן הן מדיניויות, לא התנהגויות ספרייה; hsh מתעד את החלטת השיגור בטלמטריית ביקורת כך שהבעלים התפעולי יוכל להוכיח כיסוי.
@@ -312,25 +312,25 @@ async fn authenticate_with_hsm(
 אותו HSM שחותם על הודעות תשלום ומסובב מפתחות מגובי-KMS נמצא בנתיב. הסיכון זהה לתנוחה הקיימת של הבנק; hsh יורש אותו ולא מציג אותו. מיתון הוא סטנדרטי: זוגות HSM ב-HA, אזורי KMS חמים-חלופיים, שליפת pepper מוגבלת-בקשה עם חוזר מעגלי לנפילה למצב קריאה-בלבד, וספר ריצה תפעולי מפורש לאי-זמינות HSM. ה-pepper הוא פרמטר הסוד של `argon2`, נצרך בתהליך ונופל מהזיכרון לאחר השימוש.
 
 **היכן יושבת hsh ביחס להגירה הפוסט-קוונטית?**
-hsh היא מסגרת hashing של סיסמאות וסודות, לא פרימיטיב לאינקפסולציית מפתחות או חתימה. מעבר ה-PQC המתועד ב-[NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "מעבר לתקני קריפטוגרפיה פוסט-קוונטית") מכוון לכינון מפתחות (ML-KEM, FIPS 203) ולחתימות (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). שכבת ה-hashing שעליה hsh מכסה היא במידה רבה אורתוגונלית להגירה זו. השניים מתכנסים ברמת התשתית — שניהם רוצים שרשרת אספקה קריפטוגרפית בטוחת-זיכרון, ניתנת-לביקורת, ובניה הניתנת-לשחזור — וזו בדיוק התנוחה ש-hsh מאפשרת היום.
+hsh היא מסגרת hashing של סיסמאות וסודות, לא פרימיטיב לאינקפסולציית מפתחות או חתימה. מעבר ה-PQC המתועד ב-[NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "מעבר לתקני קריפטוגרפיה פוסט-קוונטית") מכוון לכינון מפתחות (ML-KEM, FIPS 203) ולחתימות (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). שכבת ה-hashing שעליה hsh מכסה היא במידה רבה אורתוגונלית להגירה זו. השניים מתכנסים ברמת התשתית (שניהם רוצים שרשרת אספקה קריפטוגרפית בטוחת-זיכרון, ניתנת-לביקורת, ובניה הניתנת-לשחזור) וזו בדיוק התנוחה ש-hsh מאפשרת היום.
 
 ## סיכום
 
-hashing של סיסמאות בשיטת deploy-and-forget הסתיים. DORA העבירה את הפסיביות הקריפטוגרפית מחוב טכני לאחריות רגולטורית מוגדרת, ועקומת החומרה נעשית תלולה יותר מדי שנה. תרומתה של hsh אינה אלגוריתם חזק יותר — Argon2id זמין כבר שנים. התרומה היא המכניזציה התפעולית להגירה אליו ללא תזמון השבתה, ללא אכיפת איפוסי משתמשים וללא מתן אמון בעטיפות FFI מבוססות-C בנתיב האימות של הבנק.
+hashing של סיסמאות בשיטת deploy-and-forget הסתיים. DORA העבירה את הפסיביות הקריפטוגרפית מחוב טכני לאחריות רגולטורית מוגדרת, ועקומת החומרה נעשית תלולה יותר מדי שנה. תרומתה של hsh אינה אלגוריתם חזק יותר: Argon2id זמין כבר שנים. התרומה היא המכניזציה התפעולית להגירה אליו ללא תזמון השבתה, ללא אכיפת איפוסי משתמשים וללא מתן אמון בעטיפות FFI מבוססות-C בנתיב האימות של הבנק.
 
-[קוד המקור של hsh](https://github.com/sebastienrousseau/hsh "hsh — מסגרת hashing של סיסמאות בטהור-Rust, רישיון כפול MIT ו-Apache 2.0") זמין תחת רישיון כפול MIT ו-Apache 2.0.
+[קוד המקור של hsh](https://github.com/sebastienrousseau/hsh "hsh: מסגרת hashing של סיסמאות בטהור-Rust, רישיון כפול MIT ו-Apache 2.0") זמין תחת רישיון כפול MIT ו-Apache 2.0.
 
 ## הפניות
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. זמין בכתובת: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. זמין בכתובת: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. זמין בכתובת: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. זמין בכתובת: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. זמין בכתובת: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. זמין בכתובת: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. זמין בכתובת: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. זמין בכתובת: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. זמין בכתובת: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

@@ -12,6 +12,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.84] - 2026-12-17
+
 ### Added
 
 - **An /insights/ hub in every indexed and preview language** (`_posts/insights.md`; `/fr/analyses/`, `/de/analysen/`, `/es/analisis/`, `/ja/insaito/`): one page that leads to articles, research, case studies and talks, with sections for the two checklists (`#checklists`) and the newsletter signup (`#newsletter`). Existing URLs are unchanged (ADR-0015).
@@ -20,7 +22,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - **A culture pillar** (`_data/taxonomy.yml`, `_data/i18n/*/listings.json`): arts and culture articles, such as the UK acid jazz renewal, get their own topic hub instead of sitting under an unrelated pillar. Its label is translated in every locale.
 - **A Reader View gate** (`.github/ci-tools/visual/reader-view.mjs`, CI): Mozilla Readability 0.6.0 (pinned) runs on 18 pages in English, French, Arabic and Japanese. Each page must count as readerable (except the contact and search tools), keep its visible H1, start with it on profile pages, and keep at least 75 % of its main text.
+- **A sitemap index** (`scripts/postbuild/postbuild_lib/sitemap_index.py`): `/sitemap.xml` keeps its URL but becomes a `<sitemapindex>` listing one child per indexed language and content type (`/sitemaps/en-articles.xml`, `/sitemaps/en-pages.xml`, `/sitemaps/fr-articles.xml`, `/sitemaps/fr-pages.xml`) and the news sitemaps, each with the newest `<lastmod>` of its child. The children hold exactly the 399 URLs of the old flat sitemap, every `<url>` block byte for byte. Noindex locales stay out, as before. The lastmod, prune and redirect-purge passes, the sitemap gates, `validate_jsonld.py`, the Pages-shadowing alarm and the visual CI tools follow the index into its children.
 - **A language-purity test** (`tests/unit/test_i18n_language_purity.py`): flags locale strings that are in another language. It found 182 values in sv, cs, th, id and uk; all are corrected.
+- **A translation reviewer** (`scripts/editorial/review_translations.py`): compares each translated article with its English source (figures, ISO 20022 message ids, sources, links, headings, tables, code, leftover English, front matter, length). French, German, Spanish and Japanese all pass 139 of 139 articles.
+- **DeepL retranslation** (`scripts/editorial/retranslate.py`): only prose reaches DeepL; code, URLs and Markdown become placeholders. It keeps a character budget, uses the French glossary, and reads its key from the keyring without logging it.
+- **A Mermaid diagram for every new article** (`WEBSITE-STANDARD.md` section 4): `check_voice.py` fails a draft without one, and `test_article_diagrams.py` fails the build on any locale of an article dated 2026-12-17 or later without one.
+- **An em dash gate** (`tests/unit/test_no_em_dashes.py`, `scripts/editorial/strip_em_dashes.py`): fails on any U+2014 or U+2015 in a tracked file or in the built site. The strip tool replaces each dash by reading its context.
+- **A featured white paper on /insights/**: the hub opens with a photo card for the EPAA white paper, as /suite/ does, in all five languages.
 
 ### Changed
 
@@ -37,6 +45,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **Every middle column is as wide as the header**: article bodies, summaries, tables, forms and the newsletter form span the header's content width on every page, with no narrower reading measure. `column-width.mjs` checks 15 pages at 5 widths, and the design-system gate's prose rule now requires both header edges.
 - **The home page reads correctly in Reader View**: the hero is inside `<main>` and opens it with the H1, and the audience selector is marked as complementary. Readability keeps 86 % to 87 % of the home page text in English, French and Arabic.
 - **Home page copy is translated in every locale** (`_data/i18n/*/home_patches.json`): the headline, credentials, captions, video labels, publication blurbs and sidebar no longer fall back to English.
+- **Five languages, thirty retired** (ADR-0015): English, French, German, Spanish and Japanese stay. Every URL under the thirty retired prefixes answers `410 Gone` with `X-Robots-Tag: noindex`. English and French are indexed; German, Spanish and Japanese stay `noindex` until a native reader has checked them.
+- **/library/ moves to /topics/** with a 301 in every language; `check_url_freeze.py` reports a pure slug swap as a notice, not a URL move.
+- **French is reviewed end to end**: 12 articles retranslated and 8 fixed by hand, then every static page (contact form restored, terms, about, accessibility, suite and tags retranslated) and the chrome around them.
+- **German, Spanish and Japanese pass the review**: 11, 12 and 44 articles retranslated, plus hand fixes; the crossed 2026-06-20 and 2026-06-25 slug pairs are uncrossed with no URL change.
+- **No em dash anywhere**: 3,800 files and every page of the built site, in every language, including the Japanese horizontal bar. Sigstore bundles keep theirs, because their signed format requires it.
+- **Research PDFs say they are in English** on every locale page, and the proof-rail date is written in the page's language.
 
 ### Fixed
 
@@ -45,6 +59,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - **Topic hub spacing is on the 4 px grid**: the fluid paddings of the topic hub resolved to fractional pixels.
 - **The design-system gate checks the current home markup**: its intro, frame and heading rules selected a class the home layout no longer has, so they had stopped running.
 - **`make coverage` no longer rewrites committed source** (`tests/validation/coverage-build.sh`): it ran `gen_layouts`, `gen_articles` and `gen_papers` against the working tree, and they replaced `_layouts/`, `_posts/articles.md` and the home page's publication cards with their own stale templates (an e-mail form sent by GET, among others). They now run only inside the unit suite's disposable clone, and the script fails if any tracked file outside `public/` changes during the run. It also reads the coverage config from `pyproject.toml`: the `.coveragerc` it wrote shadowed it, dropped the `__main__` exclusion and reported 59 false misses.
+- **Mermaid diagrams render under the strict CSP** in light and dark, with no black shapes or clipped labels, and diagram pages no longer widen `style-src`.
+- **Every redirect page is `noindex`**, including the `/fr/<english-slug>/` stubs.
+- **The case-study breadcrumb names Insights**, as the menu does.
+- **Dependencies**: `semver` is pinned past GHSA-rfgr-cjwv-66j6 (ReDoS) in the Lighthouse tooling, and two CodeQL findings are cleared.
 
 ## [0.0.83] - 2026-12-12
 

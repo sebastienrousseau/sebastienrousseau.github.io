@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "인증된 감사 백본으로 결정화되는 추상적 분산원장 격자 — 도매 뱅킹을 위한, 실체 기반의 회고적 감사에서 지속적이고 암호적으로 검증 가능한 블록체인 보증으로의 전환을 시각화"
+banner_alt: "인증된 감사 백본으로 결정화되는 추상적 분산원장 격자: 도매 뱅킹을 위한, 실체 기반의 회고적 감사에서 지속적이고 암호적으로 검증 가능한 블록체인 보증으로의 전환을 시각화"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "증거에서 진실로: 인증된 블록체인과 은행 신뢰"
 short_name: "sebastienrousseau"
-subtitle: "왜 인증 가능한 원장 보증이 — 불변성만이 아니라 — 2026년 기관 신뢰를 정의할 것인가: 거버넌스, 합의 무결성, 암호, 스마트 컨트랙트, 관측 가능성을 DORA, ISO/IEC TC 307, CPMI-IOSCO PFMI에 비추어 채점."
+subtitle: "왜 인증 가능한 원장 보증이, 불변성만이 아니라, 2026년 기관 신뢰를 정의할 것인가: 거버넌스, 합의 무결성, 암호, 스마트 컨트랙트, 관측 가능성을 DORA, ISO/IEC TC 307, CPMI-IOSCO PFMI에 비추어 채점."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "증거에서 진실로: 왜 인증된 블록체인이 은행 신뢰의 다음 시대를 정의할 것인가"
@@ -156,7 +156,7 @@ ISO/IEC 기술위원회 TC 307은 분산원장 기술을 위한 표준화된 기
 | **ISO/IEC TC 307 진전** | ISO/TR 기술 보고서에서 공식 인증 스킴으로의 전환 | 분산원장 엔진을 인증하는 최초의 표준화된 프레임워크 확립 | **ISO/IEC JTC 1 / SC 44**(분산원장 기술) |
 | **Agorá 프로젝트 프로토타입 단계** | 40개 이상의 참여 상업은행; 토큰화 예금의 통합 원장 테스트 | 국경 간 청산을 메시징(SWIFT)에서 원자적 토큰화 결제로 이동 | **국제결제은행(BIS) 혁신 허브** |
 | **DORA 제30조 제3자 감사** | 노드 제공자와 인프라 호스트의 100%가 보안 기준에 따라 감사됨 | "그림자 검증자 노드" 제거; 완전한 공급망 투명성 의무화 | **유럽 감독 당국(ESA)** |
-| **ISO/IEC 42001(AI 거버넌스)** | AI 모델 및 학습 로그를 온체인에서 암호적으로 불변화 | 블록체인을 머신러닝의 불변 증거 등록부("감사 백본")로 활용 | **ISO/IEC 42001:2023**(정보기술 — 인공지능) |
+| **ISO/IEC 42001(AI 거버넌스)** | AI 모델 및 학습 로그를 온체인에서 암호적으로 불변화 | 블록체인을 머신러닝의 불변 증거 등록부("감사 백본")로 활용 | **ISO/IEC 42001:2023**(정보기술, 인공지능) |
 | **Basel III 자본 적정성** | 문서화된 복잡성 감소에 기반한 운영 리스크 자본 버퍼 축소 | 표준화된 운영 리스크 프레임워크가 검증된 원장 회복력을 직접 인정 | **바젤 은행감독위원회(BCBS)** |
 
 ## 05. AI의 "감사 백본": 결정론적 인프라 위의 확률적 지능
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -230,8 +230,8 @@ DORA 제5조에 따라 은행 이사회는 기술 회복력에 대해 직접적 
 
 * 바젤 은행감독위원회(BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. 바젤: 국제결제은행. 이용 가능: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures 및 Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. 바젤: 국제결제은행. 이용 가능: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* 유럽은행감독청(EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. 파리: EBA. 이용 가능: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* 유럽은행감독청(EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. 파리: EBA. 이용 가능: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * 유럽의회 및 유럽연합이사회, 2022. *금융 부문의 디지털 운영 회복력에 관한 규정 (EU) 2022/2554 (DORA)*. 브뤼셀: 유럽연합 관보. 이용 가능: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. 제네바: 국제표준화기구. 이용 가능: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* 기술위원회 ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. 제네바: 국제표준화기구. 이용 가능: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. 제네바: 국제표준화기구. 이용 가능: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* 기술위원회 ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. 제네바: 국제표준화기구. 이용 가능: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. 게이더스버그: U.S. Department of Commerce. 이용 가능: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

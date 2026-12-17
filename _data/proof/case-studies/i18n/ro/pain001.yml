@@ -1,5 +1,5 @@
-title: "pain001 — automatizarea fișierelor de plată ISO 20022"
-banner_alt: "Peisaj urban aerian în amurg — simbolizând automatizarea fișierelor de plată structurate sub ISO 20022 în rețelele globale de compensare"
+title: "pain001: automatizarea fișierelor de plată ISO 20022"
+banner_alt: "Peisaj urban aerian în amurg: simbolizând automatizarea fișierelor de plată structurate sub ISO 20022 în rețelele globale de compensare"
 sector: "Open-source · Trezorerie corporativă · ISO 20022"
 role: "Autor și mentenant"
 status: "În producție, întreținut activ"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   „Citat în documentul EPAA Quantum-Safe Payments (septembrie 2025).
-  Open-source, auditat din prima zi — fără translator proprietar între
+  Open-source, auditat din prima zi: fără translator proprietar între
   ERP-ul dumneavoastră și rețeaua de compensare.”
 
 problem: >
@@ -31,7 +31,7 @@ what_i_built: >
   pain.001 (Customer Credit Transfer Initiation) validate, din CSV /
   SQLite / Parquet. Validare XSD pre-flight, sume de control IBAN /
   BIC, mascare a datelor cu caracter personal și conformitate completă
-  cu schema XSD — toate într-un flux Python care se integrează în
+  cu schema XSD: toate într-un flux Python care se integrează în
   pipeline-urile ERP și de trezorerie existente.
 
 rigour:
@@ -42,7 +42,7 @@ rigour:
   - metric: "Validatoare livrate"
     value: "Cifră de control IBAN + sumă de control BIC + LEI (ISO 7064 Modulo 97-10)"
   - metric: "Licență"
-    value: "Apache-2.0 / MIT — liber de utilizat, de modificat, de auditat"
+    value: "Apache-2.0 / MIT: liber de utilizat, de modificat, de auditat"
 
 validation:
   - "Citat în documentul EPAA Quantum-Safe Payments (septembrie 2025)"

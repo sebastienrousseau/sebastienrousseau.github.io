@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee sa Produksyon: Siyam na Buwan ng Close Match, Bulk File, at Hindi Napepresyong Pananagutan
 
-**Tumigil ang beripikasyon ng payee bilang produkto nang araw na ito ay naging obligasyon.** Mula 9 Oktubre 2025, obligadong mag-alok ang bawat payment service provider sa isang euro-area Member State ng Verification of Payee sa mga credit transfer, nang walang bayad, sa ilalim ng Regulation (EU) 2024/886. Hindi mahirap ang tseke mismo: ihambing ang isang pangalan sa pangalang nakatala sa account, saka sumagot. Ang napatunayang mahirap ay lahat ng nakapaligid dito — isang limang-segundong response budget, isang gitnang sagot na hindi oo at hindi hindi, mga corporate file na kailangang buwagin bago masuri, at isang hangganan ng pananagutan na kapwa ayaw iguhit ng regulasyon at ng scheme rulebook.
+**Tumigil ang beripikasyon ng payee bilang produkto nang araw na ito ay naging obligasyon.** Mula 9 Oktubre 2025, obligadong mag-alok ang bawat payment service provider sa isang euro-area Member State ng Verification of Payee sa mga credit transfer, nang walang bayad, sa ilalim ng Regulation (EU) 2024/886. Hindi mahirap ang tseke mismo: ihambing ang isang pangalan sa pangalang nakatala sa account, saka sumagot. Ang napatunayang mahirap ay lahat ng nakapaligid dito: isang limang-segundong response budget, isang gitnang sagot na hindi oo at hindi hindi, mga corporate file na kailangang buwagin bago masuri, at isang hangganan ng pananagutan na kapwa ayaw iguhit ng regulasyon at ng scheme rulebook.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Utility ito, hindi feature.</strong> Iniaatas ng Article 5c ng Regulation (EU) 2024/886 na libre ang serbisyo, at saklaw nito ang lahat ng SEPA credit transfer na nasa scope, hindi lamang ang instant. Walang premium tier na maibebenta.</li>
   <li><strong>Ang gitnang sagot ang mahirap.</strong> Simple sa operasyon ang Match at No Match. Ibinibigay ng "close match" sa payer ang pagpapasya, at ang disenyo ng isang screen na iyon ang nagtatakda kung gumagana ang kontrol o naisasanay itong balewalain.</li>
-  <li><strong>Sinira ng bulk file ang modelo.</strong> Hindi iisang bayad ang isang corporate file. Kailangan itong buwagin tungong indibidwal na request, bawat isa'y sinasagot sa loob ng limang-segundong ceiling ng scheme — kaya nga binigyan ng regulasyon ng opt-out ang mga hindi konsyumer, at kaya ang opt-out na iyon ang tunay na control point ngayon.</li>
+  <li><strong>Sinira ng bulk file ang modelo.</strong> Hindi iisang bayad ang isang corporate file. Kailangan itong buwagin tungong indibidwal na request, bawat isa'y sinasagot sa loob ng limang-segundong ceiling ng scheme: kaya nga binigyan ng regulasyon ng opt-out ang mga hindi konsyumer, at kaya ang opt-out na iyon ang tunay na control point ngayon.</li>
   <li><strong>Lumipat ang pananagutan nang hindi napepresyo.</strong> Tumutukoy ang rulebook ng mga sagot, hindi ng mga bunga. Ang bangkong nagbabala at ang payer na nagpatuloy ay nagtatalo ngayon tungkol sa hangganang hindi tiyak na binibigkas ng kontrata o ng regulasyon.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na babasahin:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentikong Pagbabayad sa Pagbabangko: Pahintulot, Pananagutan, at ang Bagong Payment UX</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Ang Multi-Rail Bank sa 2026</a>.</p>
@@ -118,26 +118,26 @@ Ito ay **libre para sa payer**. Walang iniiwang puwang ang Article 5c para sa is
 
 Ito ay **hindi limitado sa instant payments**. Bagaman dumating ang instrumento sa loob ng Instant Payments Regulation, nakakabit ang tungkuling magberipika sa mga credit transfer na nasa scope sa pangkalahatan, kabilang ang standard na SEPA credit transfer. Natuklasan ng mga institusyong isinaklaw ang kanilang programa sa SCT Inst lamang ang isang materyal na mas malaking integration surface kaysa sa plano.
 
-Ito ay **may takdang oras**. Nagtatakda ang scheme ng European Payments Council ng ceiling na limang segundo para makakuha ng sagot ang requesting PSP, na may malaki-laking mas mabilis na target sa normal na operasyon. Hindi ang bilang na iyon ay service-level objective na pinagkakasunduan ng bangko sa loob. Termino ito ng scheme, at ang lahat ng nasa itaas ng agos — UX ng payment initiation, timeout ng channel, retry policy, pagproseso ng file — ay kailangang kasya rito.
+Ito ay **may takdang oras**. Nagtatakda ang scheme ng European Payments Council ng ceiling na limang segundo para makakuha ng sagot ang requesting PSP, na may malaki-laking mas mabilis na target sa normal na operasyon. Hindi ang bilang na iyon ay service-level objective na pinagkakasunduan ng bangko sa loob. Termino ito ng scheme, at ang lahat ng nasa itaas ng agos (UX ng payment initiation, timeout ng channel, retry policy, pagproseso ng file) ay kailangang kasya rito.
 
 Estruktural ang bunga. Naging shared utility ang beripikasyon na may nakapirming latency budget at walang linya ng kita. Gastos ito sa pagpapatakbo ng isang payment account.
 
 ## Ano ang Talagang Hinihingi ng Scheme
 
-Tumutukoy ang scheme ng EPC ng palitan ng mensahe at, higit sa lahat, ng bokabularyo ng sagot. Nagtatanong ang requesting PSP; sumasagot ang responding PSP — ang humahawak sa account sa likod ng IBAN — ng isang klasipikasyon sa halip na ng buong pangalan ng may-ari ng account.
+Tumutukoy ang scheme ng EPC ng palitan ng mensahe at, higit sa lahat, ng bokabularyo ng sagot. Nagtatanong ang requesting PSP; sumasagot ang responding PSP, ang humahawak sa account sa likod ng IBAN, ng isang klasipikasyon sa halip na ng buong pangalan ng may-ari ng account.
 
 ### Talahanayan 1: Mga uri ng sagot at kung ano ang iniaatas ng bawat isa
 
 | Sagot | Ang ibig sabihin | Ang nakikita ng payer | Ang dapat mapatunayan ng PSP |
 | ---- | ---- | ---- | ---- |
 | **Match** | Tugma ang ibinigay na pangalan sa pangalang nakatala sa account | Magpatuloy nang walang alitan | Na naisagawa ang tseke at naitala ang sagot |
-| **Close match** | Malapit ngunit hindi eksaktong tugma ang mga pangalan — daglat, trading name, nagpalitang bahagi | Isang babala, at sa disenyo ng scheme ang pangalang aktwal na nakatala, para makapaghusga ang payer | Ang eksaktong string na ipinakita, ang timestamp, at ang sumunod na pinili ng payer |
+| **Close match** | Malapit ngunit hindi eksaktong tugma ang mga pangalan: daglat, trading name, nagpalitang bahagi | Isang babala, at sa disenyo ng scheme ang pangalang aktwal na nakatala, para makapaghusga ang payer | Ang eksaktong string na ipinakita, ang timestamp, at ang sumunod na pinili ng payer |
 | **No match** | Hindi tugma ang pangalan sa account | Isang tahasang babala bago ang awtorisasyon | Ang nilalaman ng babala at ang override, kung mayroon |
 | **Verification not possible** | Walang sagot sa loob ng window, o hindi masilbihan ng responding side ang request | Isang neutral na pahayag na hindi nakumpleto ang tseke | Kung bakit ito nabigo, at na nasabihan ang payer |
 
-Ang ikaapat na hilera ang hindi sapat na dinisenyo ng karamihan sa mga programa. Hindi ang timeout ay internal na error na lulunukin. Isa itong kalabasan ng scheme na may kinakailangang pagsisiwalat, at mangyayari ito — sa mga insidente ng responding PSP, sa pagbaba ng RVM, o sa simpleng pagbabago-bago ng network malapit sa ceiling.
+Ang ikaapat na hilera ang hindi sapat na dinisenyo ng karamihan sa mga programa. Hindi ang timeout ay internal na error na lulunukin. Isa itong kalabasan ng scheme na may kinakailangang pagsisiwalat, at mangyayari ito: sa mga insidente ng responding PSP, sa pagbaba ng RVM, o sa simpleng pagbabago-bago ng network malapit sa ceiling.
 
-Hinahawakan ang interoperability ng **Routing and/or Verification Mechanisms**. Maaaring kumonekta ang isang PSP sa mga counterparty sa pamamagitan ng RVM sa halip na magtayo ng bilateral na reachability sa bawat institusyon sa SEPA, at kailangang makumpleto ng mga RVM ang proseso ng kwalipikasyon ng EPC. Tamang desisyong panarkitektura ito — ang alternatibo ay isang mesh na hindi maitatayo — ngunit nagpapasok ito ng isang konsentradong third party sa authorisation path ng isang reguladong serbisyo ng pagbabayad. Nararapat iyon nasa DORA register of information at sa pagsusuri ng concentration risk, hindi lamang sa isang vendor file.
+Hinahawakan ang interoperability ng **Routing and/or Verification Mechanisms**. Maaaring kumonekta ang isang PSP sa mga counterparty sa pamamagitan ng RVM sa halip na magtayo ng bilateral na reachability sa bawat institusyon sa SEPA, at kailangang makumpleto ng mga RVM ang proseso ng kwalipikasyon ng EPC. Tamang desisyong panarkitektura ito, ang alternatibo ay isang mesh na hindi maitatayo, ngunit nagpapasok ito ng isang konsentradong third party sa authorisation path ng isang reguladong serbisyo ng pagbabayad. Nararapat iyon nasa DORA register of information at sa pagsusuri ng concentration risk, hindi lamang sa isang vendor file.
 
 ## Ang Close Match ang Buong Problema
 
@@ -153,19 +153,19 @@ May dalawang pangakong pandisenyo na materyal na nagpapabago sa kalabasan.
 
 **Gawing sadya at naitatala ang override.** Ang pasya ng payer matapos ang babala ang pinakamahalagang artefact na nalilikha ng interaksyon. Nagtatakda ito kung sino ang magpapasan ng lugi. Dapat itong tahasang akto, nakuhanan kasama ang eksaktong string na ipinakita, hindi implisitong bunga ng pagpindot sa parehong pindutang lagi namang pinipindot.
 
-**Saka sukatin ang bagay na talagang mahalaga.** Hindi ang bilang ng babalang inilabas, kundi ang proporsyong na-override — at sa mga iyon, kung ilan ang kalaunan ay pinagtalunan. Ang mataas na override rate sa tunay na bayad ay nangangahulugang masyadong mahigpit ang matching. Ang mataas na dispute rate sa mga override ay nangangahulugang hindi binabasa ang babala.
+**Saka sukatin ang bagay na talagang mahalaga.** Hindi ang bilang ng babalang inilabas, kundi ang proporsyong na-override: at sa mga iyon, kung ilan ang kalaunan ay pinagtalunan. Ang mataas na override rate sa tunay na bayad ay nangangahulugang masyadong mahigpit ang matching. Ang mataas na dispute rate sa mga override ay nangangahulugang hindi binabasa ang babala.
 
 ## Sinira ng Bulk File ang Modelo, at ang Opt-Out ang Naging Kontrol
 
 Hindi kailanman ang retail na iisahang bayad ang mahirap na kaso. Ang corporate payment file ang mahirap.
 
-Nagsusumite ang isang corporate na kliyente ng payment file — karaniwang isang `pain.001` — na naglalaman ng daan-daan o libo-libong credit transfer. Hindi gumagana sa file ang beripikasyon. Gumagana ito sa payee. Kailangan kung gayon ng bangkong buwagin ang file, maglabas ng isang request bawat linya, at mangolekta ng sagot, bawat isa'y sakop ng parehong limang-segundong ceiling, bago mailabas ang file. Umiiral ang sariling clarification ng scheme sa probisyon ng bulk dahil hindi ito halata mula sa teksto ng regulasyon.
+Nagsusumite ang isang corporate na kliyente ng payment file: karaniwang isang `pain.001`: na naglalaman ng daan-daan o libo-libong credit transfer. Hindi gumagana sa file ang beripikasyon. Gumagana ito sa payee. Kailangan kung gayon ng bangkong buwagin ang file, maglabas ng isang request bawat linya, at mangolekta ng sagot, bawat isa'y sakop ng parehong limang-segundong ceiling, bago mailabas ang file. Umiiral ang sariling clarification ng scheme sa probisyon ng bulk dahil hindi ito halata mula sa teksto ng regulasyon.
 
 Inasahan ng regulasyon ang presyon. Maaaring mag-opt out ang mga payment service user na hindi konsyumer sa pagtanggap ng serbisyo ng beripikasyon kapag nagsusumite ng maramihang payment order bilang isang pakete, at maaaring mag-opt in muli. Ang iisang probisyong iyon ang nagdadala ngayon ng labis-labis na bahagi ng operational load, at nararapat itong tratuhin bilang kontrol at hindi bilang kaginhawahan.
 
 May dalawang bunga para sa mga koponan sa corporate banking.
 
-Ang opt-out ay **pasya sa panganib na ginagawa nang minsan at minamana nang libo-libong beses**. Ang treasurer na nagsusuko ng beripikasyon para sa bulk submission ay nag-alis ng isang kontrol laban sa panloloko sa bawat bayad sa bawat file sa hinaharap hanggang sa muling suriin ang pasya. Dapat itong magdala ng ritmo ng pagsusuri ng isang pagbabago sa mandato, na may nakapangalang may-ari, isang pag-expire, at pana-panahong muling pagpapatunay — hindi isang checkbox na tinatakan sa onboarding at hindi na muling nakikita.
+Ang opt-out ay **pasya sa panganib na ginagawa nang minsan at minamana nang libo-libong beses**. Ang treasurer na nagsusuko ng beripikasyon para sa bulk submission ay nag-alis ng isang kontrol laban sa panloloko sa bawat bayad sa bawat file sa hinaharap hanggang sa muling suriin ang pasya. Dapat itong magdala ng ritmo ng pagsusuri ng isang pagbabago sa mandato, na may nakapangalang may-ari, isang pag-expire, at pana-panahong muling pagpapatunay: hindi isang checkbox na tinatakan sa onboarding at hindi na muling nakikita.
 
 **Nasa itaas ng agos ang mas mahusay na sagot.** Maling punto sa lifecycle ang beripikasyon sa pagsusumite ng file: idinagdag ang beneficiary sa ERP o treasury system ilang linggo bago noon, at doon nagdudulot ng pinsala ang pinalitang account number. Ang pagpapatakbo ng beripikasyon sa onboarding ng beneficiary at sa bawat sumunod na pagbabago ng bank detail ay naglilipat ng kontrol sa sandali ng pagbabago, ganap na nag-aalis ng presyon ng latency sa payment run, at nagbubunga ng higit na maliit na dami ng tseke laban sa higit na mataas ang halagang pasya. Nilulutas ng mga bangkong nag-aalok ng beneficiary-level na beripikasyon bilang nakatayong serbisyo sa corporate na kliyente ang tunay na problema; nilulutas ng mga bangkong nagbeberipika lamang sa pagsusumite ang deadline.
 
@@ -175,7 +175,7 @@ Tumutukoy ang scheme ng mga sagot. Hindi ito tumutukoy ng mga bunga. Sa puwang n
 
 Isaalang-alang ang pagkakasunod-sunod na rutina na ngayon. Naglalabas ng close-match na babala ang isang bangko. Nagpapatuloy ang payer. Napupunta ang pera sa isang manloloko. Tiyak na naisagawa ng bangko ang obligasyon nito at napapatunayan ito. Sinasabi ng payer na malabo ang babala at hindi siya sinabihan kung ano ang talagang mali.
 
-Kapwa maipagtatanggol ang dalawang posisyon, at iyan ang problema. Iniaatas ng regulasyon ang serbisyo at, kung saan nabigo ang isang PSP na ibigay ito, isinasaalang-alang ang mga bunga para sa nagreresultang lugi. Hindi nito inaayos ang kasong gumana ang serbisyo, naipakita ang babala, at maling pasya ang ginawa ng tao. Aayusin ito nang hindi pantay-pantay sa mga Member State ng pambansang implementasyon, mga pasya ng ombudsman at — sa paglipas ng panahon — ng case law.
+Kapwa maipagtatanggol ang dalawang posisyon, at iyan ang problema. Iniaatas ng regulasyon ang serbisyo at, kung saan nabigo ang isang PSP na ibigay ito, isinasaalang-alang ang mga bunga para sa nagreresultang lugi. Hindi nito inaayos ang kasong gumana ang serbisyo, naipakita ang babala, at maling pasya ang ginawa ng tao. Aayusin ito nang hindi pantay-pantay sa mga Member State ng pambansang implementasyon, mga pasya ng ombudsman at, sa paglipas ng panahon, ng case law.
 
 May tatlong bagay na sumusunod para sa mga institusyong mas nanaisin nilang hubugin ang kalabasang iyon kaysa tanggapin ito.
 
@@ -196,7 +196,7 @@ Para sa mga institusyong live na, konsolidasyon at hindi paghahatid ang gawain n
 5. **Muling patunayan ang bawat bulk opt-out.** Lagyan ito ng pag-expire. Pangalanan ang may-ari. Gawing pasya ang pag-renew sa halip na kawalan ng pasya.
 6. **Maghanda para sa non-euro na tranche.** Papasok sa scope ang mga provider sa labas ng euro area sa mas huling talaang aabot hanggang 2027. Ang mga institusyong tumatakbo sa magkabila ay dapat magtayo ng iisang kakayahan, hindi dalawa.
 
-Inalis ng regulasyon ang pagpipilian kung magbeberipika. Ang natira ay ganap na tanong ng kung gaano kahusay — at ang pagkakaiba ng implementasyong nagpapababa ng panloloko at ng isang nakapagpapasaya lamang ng auditor ay nakikita sa tatlong lugar: ang close-match na screen, ang rehistro ng bulk opt-out, at ang landas ng ebidensya sa likod ng isang override.
+Inalis ng regulasyon ang pagpipilian kung magbeberipika. Ang natira ay ganap na tanong ng kung gaano kahusay: at ang pagkakaiba ng implementasyong nagpapababa ng panloloko at ng isang nakapagpapasaya lamang ng auditor ay nakikita sa tatlong lugar: ang close-match na screen, ang rehistro ng bulk opt-out, at ang landas ng ebidensya sa likod ng isang override.
 
 ## Mga Madalas Itanong
 
@@ -204,7 +204,7 @@ Inalis ng regulasyon ang pagpipilian kung magbeberipika. Ang natira ay ganap na 
 Hindi. Bagaman ipinasok ang kinakailangan sa pamamagitan ng Instant Payments Regulation, nakakabit ang tungkuling magberipika sa mga credit transfer na nasa scope sa pangkalahatan, kabilang ang standard na SEPA credit transfer, hindi lamang sa SCT Inst. Minaliit ng mga programang isinaklaw sa instant payments lamang ang integration surface.
 
 **Puwede bang maningil ang bangko para sa Verification of Payee?**  
-Hindi sa payer para sa serbisyong iniaatas ng Article 5c — iniaatas ng regulasyon na libre ito. Ang mga karatig na serbisyong lumalampas sa obligasyon, gaya ng pagberipika sa beneficiary sa onboarding o sa pagbabago ng bank detail para sa corporate na kliyente, ay nasa labas ng hadlang na iyon at doon lehitimong umiiral ang komersyal na alok.
+Hindi sa payer para sa serbisyong iniaatas ng Article 5c: iniaatas ng regulasyon na libre ito. Ang mga karatig na serbisyong lumalampas sa obligasyon, gaya ng pagberipika sa beneficiary sa onboarding o sa pagbabago ng bank detail para sa corporate na kliyente, ay nasa labas ng hadlang na iyon at doon lehitimong umiiral ang komersyal na alok.
 
 **Ano ang mangyayari kung hindi sumagot sa oras ang responding na institusyon?**  
 Nagtatakda ang scheme ng maksimum na limang segundo para makakuha ng sagot ang requesting PSP. Ang timeout ay nagbubunga ng kalabasang "verification not possible", isang tinukoy na resultang dapat sabihin sa payer, hindi isang internal na error na susupilin. Dapat magpasya ang bawat institusyon, bawat channel, kung ang kalabasang iyon ay humaharang, nagbababala, o nagpapatuloy.
@@ -221,6 +221,6 @@ Hindi awtomatiko, at hindi pantay-pantay. Iniaatas ng regulasyon ang serbisyo; h
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Makukuha sa: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Makukuha sa: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Makukuha sa: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Makukuha sa: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Makukuha sa: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Makukuha sa: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Makukuha sa: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

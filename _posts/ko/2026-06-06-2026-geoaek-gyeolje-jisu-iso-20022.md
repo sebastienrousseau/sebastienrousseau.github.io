@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026년 거액 결제 전환의 시각적 기록 — 메시지 이행에서 ISO 20022, 토큰화 예금, 실시간 레일, 국경 간 원자성에 걸친 프로그래머블 결제로의 이동."
+banner_alt: "2026년 거액 결제 전환의 시각적 기록: 메시지 이행에서 ISO 20022, 토큰화 예금, 실시간 레일, 국경 간 원자성에 걸친 프로그래머블 결제로의 이동."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 6, 2026"
 description: "ISO 20022 데이터 품질, 토큰화 예금, 실시간 레일, 국경 간 결제, 유동성 효율을 측정하는 2026년 거액 결제 준비도 지수."
-excerpt: "2026년 거액 결제 준비도를 측정하는 지수 프레임워크: SWIFT 2026년 11월 마일스톤을 앞둔 ISO 20022 구조화 주소 준수, 토큰화 예금 결제, BIS Project Agorá 국경 간 원자성, 실시간 레일 오케스트레이션, 유동성 효율. 네 개의 백분율 — 구조화 데이터 완전성, 레일 라우팅 최적성, 결제 종결성 지연, Agorá 회랑 커버리지 — 가 결제 운영 태세를 감독 대응 가능한 증거로 전환합니다."
+excerpt: "2026년 거액 결제 준비도를 측정하는 지수 프레임워크: SWIFT 2026년 11월 마일스톤을 앞둔 ISO 20022 구조화 주소 준수, 토큰화 예금 결제, BIS Project Agorá 국경 간 원자성, 실시간 레일 오케스트레이션, 유동성 효율. 네 개의 백분율 (구조화 데이터 완전성, 레일 라우팅 최적성, 결제 종결성 지연, Agorá 회랑 커버리지) 가 결제 운영 태세를 감독 대응 가능한 증거로 전환합니다."
 format-detection: "telephone=no"
 hreflang: "ko"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,21 +86,21 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="기사 요약">
-<p class="post-lead-tldr"><strong>요약.</strong> 2026년 거액 결제는 두 가지 구조적 전환의 교차점에 있습니다. ISO 20022가 구조화된 결제 데이터를 운영 모델에 강제하고, 토큰화 예금과 BIS Project Agorá가 국경 간 결제를 원자적·프로그래머블·상시 가동 레일로 이동시키고 있습니다. 2026년 은행이 답해야 할 질문은 더 이상 "메시지를 이행했는가"가 아니라 "결제 운영이 측정 가능하고 라우팅되며 감독 대응 가능한가"이며, 본 지수는 이를 네 개의 정밀한 백분율 — 구조화 데이터 완전성, 레일 라우팅 최적성, 결제 종결성 지연, Agorá 회랑 커버리지 — 로 분해합니다.</p>
+<p class="post-lead-tldr"><strong>요약.</strong> 2026년 거액 결제는 두 가지 구조적 전환의 교차점에 있습니다. ISO 20022가 구조화된 결제 데이터를 운영 모델에 강제하고, 토큰화 예금과 BIS Project Agorá가 국경 간 결제를 원자적·프로그래머블·상시 가동 레일로 이동시키고 있습니다. 2026년 은행이 답해야 할 질문은 더 이상 "메시지를 이행했는가"가 아니라 "결제 운영이 측정 가능하고 라우팅되며 감독 대응 가능한가"이며, 본 지수는 이를 네 개의 정밀한 백분율 (구조화 데이터 완전성, 레일 라우팅 최적성, 결제 종결성 지연, Agorá 회랑 커버리지) 로 분해합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>2026년 11월은 권고가 아니라 확정 시한입니다.</strong> SWIFT는 SR 2026에서 비구조화 주소 지원을 종료합니다. 도시와 국가가 지정 필드에 들어가지 않은 결제는 청산되지 않습니다. 수리 비용, 거부율, 운영 역량은 모두 "지표"에서 "감독 가시 태세"로 이동합니다.</li>
   <li><strong>규제 거액 결제에서는 토큰화 예금이 스테이블코인을 압도합니다.</strong> 은행·예금자 관계와 중앙은행 결제자산을 보존하면서 프로그래머빌리티를 노출합니다. 스테이블코인은 주변부에서 역할을 유지하고, 토큰화 예금이 핵심을 고정합니다.</li>
   <li><strong>BIS Project Agorá가 회랑 기준입니다.</strong> 2027년까지 Agorá 회랑 안에서 운용할 수 없는 은행의 국경 간 상품은, 시장이 이미 떠나고 있는 레일에서 경쟁하는 셈입니다.</li>
   <li><strong>실시간 레일 오케스트레이션이 운영 모델입니다.</strong> 2026년 멀티 레일 의사결정(FedNow / RTP / TIPS / SEPA Inst / 온체인)은 "어느 레일"이 아니라, 결제별로 레일을 선택하는 정책 레지스트리, 유동성 프로파일, 라우팅 엔진의 문제입니다.</li>
-  <li><strong>측정하라, 아니면 측정 당할 것입니다.</strong> 네 개의 백분율 — 구조화 데이터 완전성, 레일 라우팅 최적성, 결제 종결성 지연, Agorá 회랑 커버리지 — 가 2026/27년 감사 창을 앞두고 결제 태세를 감독 대응 가능한 증거로 전환합니다.</li>
+  <li><strong>측정하라, 아니면 측정 당할 것입니다.</strong> 네 개의 백분율 (구조화 데이터 완전성, 레일 라우팅 최적성, 결제 종결성 지연, Agorá 회랑 커버리지) 가 2026/27년 감사 창을 앞두고 결제 태세를 감독 대응 가능한 증거로 전환합니다.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
 # 2026 거액 결제 지수: ISO 20022, 토큰화 예금, 실시간 레일, 국경 간 결제
 
-2026년 거액 결제는 두 가지 동시 전환 — 구조화된 결제 데이터와 프로그래머블 결제 — 에 의해 재편되고 있습니다. SWIFT의 2026년 11월 구조화 주소 마일스톤이 데이터 품질을 운영 모델 안으로 강제하며, BIS Project Agorá와 토큰화 예금은 국경 간 결제가 보다 원자적이고 투명하며 상시 가동 가능한지를 시험하고 있습니다.
+2026년 거액 결제는 두 가지 동시 전환, 구조화된 결제 데이터와 프로그래머블 결제, 에 의해 재편되고 있습니다. SWIFT의 2026년 11월 구조화 주소 마일스톤이 데이터 품질을 운영 모델 안으로 강제하며, BIS Project Agorá와 토큰화 예금은 국경 간 결제가 보다 원자적이고 투명하며 상시 가동 가능한지를 시험하고 있습니다.
 
 ---
 
@@ -136,11 +136,11 @@ Stanford AI Index가 유용한 이유는 빠르게 움직이는 기술 분야를
 
 | 신호 | G20 / SWIFT / BIS 참조 | 기술 플랫폼 구현 |
 |---|---|---|
-| **결제 메시지의 65 %가 여전히 비구조화 주소 포함** | [SWIFT SR 2026 — 2026년 11월 구조화 주소 마일스톤 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | SWIFTNet 어댑터에 메시지가 도달하기 전 결제 미들웨어에서 스키마 검증; 기업 채널 및 코레스폰던트 뱅크 인그레스에서 자동화된 주소 파싱. |
+| **결제 메시지의 65 %가 여전히 비구조화 주소 포함** | [SWIFT SR 2026: 2026년 11월 구조화 주소 마일스톤 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | SWIFTNet 어댑터에 메시지가 도달하기 전 결제 미들웨어에서 스키마 검증; 기업 채널 및 코레스폰던트 뱅크 인그레스에서 자동화된 주소 파싱. |
 | **FSB G20 목표: 2027년까지 국경 간 결제의 75 %가 1시간 이내 완료** | [FSB 국경 간 결제 로드맵 2026년 이행 단계 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | 사전 합의된 유동성 창과 결합된 실시간 FX 환전 게이트웨이; 고객 포털로 T+0 확정 후크; 1시간 봉투를 충족할 수 없는 회랑을 배제하는 레일 라우팅 엔진. |
 | **FSB G20 목표: 평균 국경 간 거래 비용 1 % 미만, 소매 3 % 미만** | [FSB G20 정량 목표 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | 모든 회랑에 대한 비용 귀속 텔레메트리(FX 스프레드, 코레스폰던트 수수료, 리프팅 비용); 견적 이전에 비준수 가격을 노출하는 마진 정책 레지스트리. |
 | **BIS Project Agorá가 7개 중앙은행 + 41개 상업은행에 걸쳐 프로토타입 단계 진입** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | 단일 원장 통합 규격: 토큰화 예금 원장 노드 + 거액 CBDC 결제 평면 + KYC/AML 후크; 은행의 회랑 점유율에 맞춰 사이즈된 온체인 유동성 풀. |
-| **Deutsche Bank "디지털 자금" 프레임워크가 고객 아키텍처로 결정화** | [Deutsche Bank — Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | 결제별로 스테이블코인 / 토큰화 예금 / CBDC 선택을 추상화하는 지갑 중립 결제 API; 고객이 아닌 은행의 정책 레지스트리에 대해 평가되는 프로그래머블 조건. |
+| **Deutsche Bank "디지털 자금" 프레임워크가 고객 아키텍처로 결정화** | [Deutsche Bank: Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | 결제별로 스테이블코인 / 토큰화 예금 / CBDC 선택을 추상화하는 지갑 중립 결제 API; 고객이 아닌 은행의 정책 레지스트리에 대해 평가되는 프로그래머블 조건. |
 
 ## 결제 데이터의 변곡점
 

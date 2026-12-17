@@ -1,5 +1,5 @@
-title: "pain001 — ISO 20022-betalingsbestanden automatiseren"
-banner_alt: "Stadsgezicht vanuit de lucht bij schemering — symbool voor geautomatiseerde gestructureerde betalingsbestanden onder ISO 20022 over wereldwijde clearingnetwerken"
+title: "pain001: ISO 20022-betalingsbestanden automatiseren"
+banner_alt: "Stadsgezicht vanuit de lucht bij schemering: symbool voor geautomatiseerde gestructureerde betalingsbestanden onder ISO 20022 over wereldwijde clearingnetwerken"
 sector: "Open source · Corporate treasury · ISO 20022"
 role: "Auteur en beheerder"
 status: "In productie, actief onderhouden"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "Geciteerd in de EPAA Quantum-Safe Payments-whitepaper (september
-  2025). Open source en vanaf dag één geaudit — geen propriëtaire
+  2025). Open source en vanaf dag één geaudit: geen propriëtaire
   vertaler tussen uw ERP en het clearingnetwerk."
 
 problem: >
@@ -32,7 +32,7 @@ what_i_built: >
   pain.001-berichten (Customer Credit Transfer Initiation) genereert
   vanuit CSV / SQLite / Parquet. Pre-flight XSD-validatie, IBAN-/BIC-
   checksums, PII-maskering en volledige conformiteit aan het
-  XSD-schema — alles binnen een Python-workflow die direct aansluit
+  XSD-schema: alles binnen een Python-workflow die direct aansluit
   op bestaande ERP- en treasury-pipelines.
 
 rigour:
@@ -43,7 +43,7 @@ rigour:
   - metric: "Geleverde validators"
     value: "IBAN-controlecijfer + BIC- + LEI-checksum (ISO 7064 Modulo 97-10)"
   - metric: "Licentie"
-    value: "Apache-2.0 / MIT — vrij te gebruiken, te forken en te auditen"
+    value: "Apache-2.0 / MIT: vrij te gebruiken, te forken en te auditen"
 
 validation:
   - "Geciteerd in de EPAA Quantum-Safe Payments-whitepaper (september 2025)"

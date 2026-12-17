@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Derin mavi suya sürüklenen kriptografik anahtar malzemesi — RSA ve ECC zarfları kriptanaliz açısından önemli kuantum bilgisayara dayanamayacak ödeme mesajlarının şimdi topla-sonra çöz yakalamasını simgeliyor"
+banner_alt: "Derin mavi suya sürüklenen kriptografik anahtar malzemesi: RSA ve ECC zarfları kriptanaliz açısından önemli kuantum bilgisayara dayanamayacak ödeme mesajlarının şimdi topla-sonra çöz yakalamasını simgeliyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "kuantum sonrası kriptografi, PQC ödemeler, kripto-çeviklik, şimdi topla sonra çöz, HNDL, NIST kuantum sonrası standartlar, ML-KEM, ML-DSA, FIPS 203, FIPS 204, ödeme rayı göçü, ISO 20022 PQC, SWIFT MT değiştirme, HSM, PKI çöküşü, operasyonel dayanıklılık, Quantum Computing Cybersecurity Preparedness Act"
 language: "tr"
-excerpt: "Şimdi topla-sonra çöz, bugünün TLS korumalı ödeme mesajlarını yarının çözülmüş ifşasına dönüştürür. ML-KEM ve ML-DSA, eski rayların boyutlandırıldığı RSA ve ECC anahtarlarından bir kat daha büyüktür — uyarlama parçalanmayı, gecikmeyi ve HSM tükenmesini tetikler. 2026'nın mimari kararı, düzenleyici saat dolmadan yamamak mı yoksa değiştirmek mi olduğudur."
+excerpt: "Şimdi topla-sonra çöz, bugünün TLS korumalı ödeme mesajlarını yarının çözülmüş ifşasına dönüştürür. ML-KEM ve ML-DSA, eski rayların boyutlandırıldığı RSA ve ECC anahtarlarından bir kat daha büyüktür: uyarlama parçalanmayı, gecikmeyi ve HSM tükenmesini tetikler. 2026'nın mimari kararı, düzenleyici saat dolmadan yamamak mı yoksa değiştirmek mi olduğudur."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "tr_TR"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> SWIFT MT ve ISO 20022 ödemelerini taşıyan kriptografik zarflar RSA-2048 ve ECC için boyutlandırıldı. NIST'in standartlaştırdığı kuantum sonrası algoritmalar — ML-KEM (FIPS 203) ve ML-DSA (FIPS 204) — yirmi kata kadar daha büyük açık anahtarlar ve imzalar üretir. Bu yükleri eski raylara uyarlamak paket parçalanmasına, HSM tükenmesine ve operasyon ekiplerinin emecemeyeceği gecikme kuyruklarına yol açar. Şimdi topla-sonra çöz, bekleme seçeneğini ortadan kaldırır. 2026'da savunulabilir mimari tercih yamamak değil, kripto-çevik raylarda değiştirmektir.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> SWIFT MT ve ISO 20022 ödemelerini taşıyan kriptografik zarflar RSA-2048 ve ECC için boyutlandırıldı. NIST'in standartlaştırdığı kuantum sonrası algoritmalar, ML-KEM (FIPS 203) ve ML-DSA (FIPS 204), yirmi kata kadar daha büyük açık anahtarlar ve imzalar üretir. Bu yükleri eski raylara uyarlamak paket parçalanmasına, HSM tükenmesine ve operasyon ekiplerinin emecemeyeceği gecikme kuyruklarına yol açar. Şimdi topla-sonra çöz, bekleme seçeneğini ortadan kaldırır. 2026'da savunulabilir mimari tercih yamamak değil, kripto-çevik raylarda değiştirmektir.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL 2035 riski değil, 2026 kaybıdır.</strong> Bugün yakalanan şifreli ödeme trafiği, kriptanaliz açısından önemli kuantum bilgisayar geldiği gün çözülür — ve düzenleyici saat çoktan işlemekte.</li>
+  <li><strong>HNDL 2035 riski değil, 2026 kaybıdır.</strong> Bugün yakalanan şifreli ödeme trafiği, kriptanaliz açısından önemli kuantum bilgisayar geldiği gün çözülür: ve düzenleyici saat çoktan işlemekte.</li>
   <li><strong>Boyut sorunu eski rayları kırar.</strong> ML-KEM-768 açık anahtarları 1.184 bayttır; ML-DSA-65 imzaları 3.309 bayttır. SWIFT MT ve pek çok ISO 20022 uygulaması bu boyut için hiç tasarlanmadı.</li>
-  <li><strong>Uyarlamanın raf ömrü yıllarla değil, aylarla ölçülür.</strong> Çalışan raylardaki RSA'yı yamamak değiştirme programına zaman kazandırır — değiştirmenin kendisi değildir.</li>
+  <li><strong>Uyarlamanın raf ömrü yıllarla değil, aylarla ölçülür.</strong> Çalışan raylardaki RSA'yı yamamak değiştirme programına zaman kazandırır: değiştirmenin kendisi değildir.</li>
   <li><strong>Kripto-çeviklik kalıcı tek tasarım özelliğidir.</strong> Algoritma seçimi yapısal bir varsayım değil, bir yapılandırma parametresi olmalıdır.</li>
-  <li><strong>PKI çöküşü sistemik arıza biçimidir.</strong> Bir CA'nın imza algoritması kırıldığında altındaki her sertifika kanıt olmaktan çıkar — yönetilmesi gereken kurumsal maruziyet budur.</li>
+  <li><strong>PKI çöküşü sistemik arıza biçimidir.</strong> Bir CA'nın imza algoritması kırıldığında altındaki her sertifika kanıt olmaktan çıkar: yönetilmesi gereken kurumsal maruziyet budur.</li>
 </ul>
 <p class="post-lead-related"><strong>İlgili okumalar:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">2026'da Kuantum Kriptografi Sıfırlaması: PQC Standartları, QKD Güvencesi ve Bankaların Erteleyemeyeceği Göç İşi</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Defteri Güvene Almak: Kurumsal Finans için Yönetim Kurulu Düzeyinde Kuantum Sonrası Göç Rehberi</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">2026'da En İyi Bulut Altyapı Mimarisi: Finansal Hizmetler için Yapay Zeka Yerli, Çoklu Bulut, Kuantum Farkındalıklı Plan</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Bugün üretimdeki her toptan ödemeyi kimlik doğrulayan kriptografik ilkellerin — RSA, ECDSA, ECDH — bir son kullanma tarihi vardır. ABD'nin [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") yasası bu tarihi 2022 sonunda federal tedarik mevzuatına yazdı. [BIS Çalışma Tebliği No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Finansal sistemi kuantuma karşı koruma") aynı son tarihi merkez bankaları için denetim çerçevesine yerleştirdi. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Modül-Kafes Tabanlı Anahtar Kapsülleme Mekanizması Standardı") ve [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Modül-Kafes Tabanlı Dijital İmza Standardı") Ağustos 2024'te yedekleri yayımladı.
+Bugün üretimdeki her toptan ödemeyi kimlik doğrulayan kriptografik ilkellerin (RSA, ECDSA, ECDH) bir son kullanma tarihi vardır. ABD'nin [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") yasası bu tarihi 2022 sonunda federal tedarik mevzuatına yazdı. [BIS Çalışma Tebliği No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Finansal sistemi kuantuma karşı koruma") aynı son tarihi merkez bankaları için denetim çerçevesine yerleştirdi. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Modül-Kafes Tabanlı Anahtar Kapsülleme Mekanizması Standardı") ve [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Modül-Kafes Tabanlı Dijital İmza Standardı") Ağustos 2024'te yedekleri yayımladı.
 
 Ödeme altyapısı bunun anlamını henüz özümsemedi.
 
@@ -123,9 +123,9 @@ Bu makale, uyarlama yerine değiştirme lehine mühendislik gerekçesidir. Algor
 
 ## Şimdi Topla, Sonra Çöz: Bekleme Seçeneğini Ortadan Kaldıran Tehdit Modeli
 
-HNDL, alışılmış kriptografik takvimi tersine çevirir. Geleneksel risk değerlendirmesi tehdidin ne zaman gerçekleşeceğini sorar. HNDL, bugün yakalanan verinin bir düşman için ne zaman yararlı hale geleceğini sorar. Ödeme mesajları için — lehdar kimlikleri, hesap numaraları, yapılandırılmış havale verileri, yaptırım tarama yükleri, banka içi mutabakat talimatları — hassasiyet penceresi yıllarla onyıllar arasındadır. Bu trafiğin büyük çoğunluğu şu anda bir yerlerde kaydedilmektedir.
+HNDL, alışılmış kriptografik takvimi tersine çevirir. Geleneksel risk değerlendirmesi tehdidin ne zaman gerçekleşeceğini sorar. HNDL, bugün yakalanan verinin bir düşman için ne zaman yararlı hale geleceğini sorar. Ödeme mesajları için (lehdar kimlikleri, hesap numaraları, yapılandırılmış havale verileri, yaptırım tarama yükleri, banka içi mutabakat talimatları) hassasiyet penceresi yıllarla onyıllar arasındadır. Bu trafiğin büyük çoğunluğu şu anda bir yerlerde kaydedilmektedir.
 
-[NSA'nın CNSA 2.0 takvimi ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") ulusal güvenlik sistemlerine geçişi tamamlamak için 2035'e kadar süre verir. Finansal denetçiler daha hızlı bir programla ilerliyor — [PRA'nın operasyonel dayanıklılık beklentileri ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") kriptografik çevikliği üçüncü taraf yoğunlaşma riski olarak ele alır. 2026'daki beklenti, sistemik önemli ödeme raylarının PQC göç planını dayanıklılık öz beyanlarında yayımlamasıdır.
+[NSA'nın CNSA 2.0 takvimi ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") ulusal güvenlik sistemlerine geçişi tamamlamak için 2035'e kadar süre verir. Finansal denetçiler daha hızlı bir programla ilerliyor: [PRA'nın operasyonel dayanıklılık beklentileri ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") kriptografik çevikliği üçüncü taraf yoğunlaşma riski olarak ele alır. 2026'daki beklenti, sistemik önemli ödeme raylarının PQC göç planını dayanıklılık öz beyanlarında yayımlamasıdır.
 
 HNDL düşmanı bugün bir CRQC'ye ihtiyaç duymaz. Düşmanın ihtiyacı şudur:
 
@@ -154,7 +154,7 @@ Bu rakamlar, eski ödeme altyapısının hiç tasarlanmadığı arıza biçimler
 - **HSM verim.** Kurulu bir HSM filosunda ML-DSA imzalama, ECDSA'dan işlem başına 3–10× daha yavaştır; üstelik saniye başına anahtar bütçesi gün sonu toplu işlem pencerelerinde zaten yüksek seyreden donanım üzerinde.
 - **Sertifika zinciri ağırlığı.** ML-DSA imzalarıyla yeniden düzenlenen dört seviyeli bir CA hiyerarşisi yaklaşık 6 KB'den yaklaşık 60 KB'ye büyür. Raya yapılan her TLS el sıkışması bunu öder.
 
-Uyarlama yolu bu kısıtları tek tek ele almaktır — burada daha büyük tamponlar, orada daha hızlı HSM'ler, ara kutularda parçalanma toleransı. Savunulabilir altı aylık bir köprüdür. Mimari değildir.
+Uyarlama yolu bu kısıtları tek tek ele almaktır: burada daha büyük tamponlar, orada daha hızlı HSM'ler, ara kutularda parçalanma toleransı. Savunulabilir altı aylık bir köprüdür. Mimari değildir.
 
 ## Uyarlama mı, Değiştirme mi: Programı Tanımlayan Karar
 
@@ -167,7 +167,7 @@ Uyarlama şu anlama gelir:
 - Ödeme VPN'lerinde daha büyük MT tamponları ve daha sıkı MTU politikası.
 - Satıcıların PQC ilkellerini desteklediği yerlerde HSM bellenim güncellemeleri; desteklemedikleri yerlerde tam HSM değiştirme.
 
-Bu iş yapılabilir. Altta yatan sorunu çözmez: SWIFT MT ve pek çok ISO 20022 uygulaması, kriptografik zarfı algoritmayı sabitleyen bir mesaj biçiminin içinde kodlar. Bir sonraki algoritma geçişi — ki ML-KEM nihayet zayıflık gösterdiğinde veya yeni bir standart onun yerine geçtiğinde olacaktır — aynı raylar üzerinde aynı göçü tekrar çalıştırır.
+Bu iş yapılabilir. Altta yatan sorunu çözmez: SWIFT MT ve pek çok ISO 20022 uygulaması, kriptografik zarfı algoritmayı sabitleyen bir mesaj biçiminin içinde kodlar. Bir sonraki algoritma geçişi, ki ML-KEM nihayet zayıflık gösterdiğinde veya yeni bir standart onun yerine geçtiğinde olacaktır, aynı raylar üzerinde aynı göçü tekrar çalıştırır.
 
 Değiştirme, kriptografik katmanın mesaj biçiminin bir özelliği olmadığını kabul etmek demektir. O, mesaj biçiminin çağırdığı, ayrılabilir bir zarf hizmetinin özelliğidir. Somut olarak:
 
@@ -198,7 +198,7 @@ Maruziyet profili kuruma göre farklılaşır. Direktifler buna göre farklıla�
 
 ### Küresel Bankalar
 
-Küresel bankalar en büyük kurulu HSM filolarını, en uzun sertifika zincirlerini ve karşı taraflar arasındaki en karmaşık ağ yollarını işletir. Baskın risk algoritma seçimi değildir — yüzlerce iç hizmet ve düzinelerce dış karşı taraf arasında algoritmaları eş zamanlı değiştirmenin koordinasyon maliyetidir.
+Küresel bankalar en büyük kurulu HSM filolarını, en uzun sertifika zincirlerini ve karşı taraflar arasındaki en karmaşık ağ yollarını işletir. Baskın risk algoritma seçimi değildir: yüzlerce iç hizmet ve düzinelerce dış karşı taraf arasında algoritmaları eş zamanlı değiştirmenin koordinasyon maliyetidir.
 
 Direktif, herhangi bir ray uyarlanmadan önce PQC yetenekli CA'yı, kripto-çevik taşıma sınırını ve algoritma parametreli imzalama hizmetini 2026 işi olarak finanse etmektir. Uyarlama o zaman bilinen bir çerçeve içinde rutin bir üretim değişikliğine dönüşür. Çerçeve olmadan, her ray uyarlaması aynı mimari kararları yeniden tartışır.
 
@@ -206,17 +206,17 @@ Direktif, herhangi bir ray uyarlanmadan önce PQC yetenekli CA'yı, kripto-çevi
 
 Bölgesel bankalar daha az algoritmik yüzey alanına sahiptir ancak orantısal olarak daha az uzman personeli vardır. Baskın risk, satıcının destekleme taahhüdü vermediği algoritmalara HSM satıcı bağımlılığıdır.
 
-Direktif, PQC desteğini — özellikle ML-KEM ve ML-DSA'yı, test edilmiş bir bellenim yükseltme yoluyla — 2026'dan itibaren her HSM sözleşme yenilemesine yazmaktır. Bu maddeden yoksun bankalar, kendi takvimlerine göre değil, satıcının takvimine göre zorunlu bir donanım değiştirmeyi miras alır.
+Direktif, PQC desteğini (özellikle ML-KEM ve ML-DSA'yı, test edilmiş bir bellenim yükseltme yoluyla) 2026'dan itibaren her HSM sözleşme yenilemesine yazmaktır. Bu maddeden yoksun bankalar, kendi takvimlerine göre değil, satıcının takvimine göre zorunlu bir donanım değiştirmeyi miras alır.
 
 ### Fintech'ler ve PSP'ler
 
 Ödeme hizmeti sağlayıcıları ve fintech'ler genellikle bir banka karşı tarafı ile bir tüccar veya son kullanıcı sistemi arasında konumlanır. Kriptografik maruziyetleri her iki taraftaki API sınırıdır.
 
-Direktif, banka tarafında hibrit bir TLS arabirimini — klasik artı ML-KEM — 2026'daki ticari görüşmelerin temel koşulu olarak yayımlamaktır. PQC birlikte çalışabilirliğini önceden gösteren fintech, henüz başlamamış fintech'e karşı entegrasyon döngülerini kazanır.
+Direktif, banka tarafında hibrit bir TLS arabirimini, klasik artı ML-KEM, 2026'daki ticari görüşmelerin temel koşulu olarak yayımlamaktır. PQC birlikte çalışabilirliğini önceden gösteren fintech, henüz başlamamış fintech'e karşı entegrasyon döngülerini kazanır.
 
 ### Kurumsal Hazinedarlar
 
-Hazinedarlar kriptografik altyapıyı doğrudan işletmez. Onu tüketirler — her banka API'si, her güvenli dosya transferi, her imzalı teyit bankanın PKI'sine bağlıdır.
+Hazinedarlar kriptografik altyapıyı doğrudan işletmez. Onu tüketirler: her banka API'si, her güvenli dosya transferi, her imzalı teyit bankanın PKI'sine bağlıdır.
 
 Direktif, 2026'da her banka RFP'sine üç soru eklemektir: banka bugün müşteriye dönük TLS'de hangi PQC algoritmalarını kullanıyor, ML-DSA imzalı ödeme teyitleri için bankanın planı nedir ve banka RSA kullanımdan kaldırıldıktan sonra geçmiş imzalı kayıtların doğrulanabilirliğini nasıl koruyacak. Bu sorulara yanıt veremeyen bankalar, altta yatan mühendislik hazırlıkları hakkında bir şey sinyallemektedir.
 
@@ -250,17 +250,17 @@ Bekleyen banka, kendi iç değişim döngüsünden daha kısa olan rayın yayım
 
 **Önce finanse edilecek tek en yüksek kaldıraçlı şey nedir?**
 
-PQC yetenekli, mevcut PKI'ye entegre, üretim güvenini bozmadan çift algoritmalı sertifikalar (RSA artı ML-DSA) düzenleyebilen bir alt sertifika otoritesi. Bu, döndürme ilkelini kurar. Geri kalan her şey — taşıma yükseltmeleri, HSM bölüm planlaması, mesaj zarf değişiklikleri — bunun etrafında programlanabilir.
+PQC yetenekli, mevcut PKI'ye entegre, üretim güvenini bozmadan çift algoritmalı sertifikalar (RSA artı ML-DSA) düzenleyebilen bir alt sertifika otoritesi. Bu, döndürme ilkelini kurar. Geri kalan her şey (taşıma yükseltmeleri, HSM bölüm planlaması, mesaj zarf değişiklikleri) bunun etrafında programlanabilir.
 
 ## Referanslar
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Modül-Kafes Tabanlı Anahtar Kapsülleme Mekanizması Standardı ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Modül-Kafes Tabanlı Dijital İmza Standardı ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Durumsuz Hash Tabanlı Dijital İmza Standardı ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Modül-Kafes Tabanlı Anahtar Kapsülleme Mekanizması Standardı ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Modül-Kafes Tabanlı Dijital İmza Standardı ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Durumsuz Hash Tabanlı Dijital İmza Standardı ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Çalışma Tebliği No. 1208 — Project Leap: Finansal sistemi kuantuma karşı koruma ⧉](https://www.bis.org/publ/work1208.htm "BIS Çalışma Tebliği 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operasyonel dayanıklılık: Önemli iş hizmetleri için etki toleransları ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Çalışma Tebliği No. 1208: Project Leap: Finansal sistemi kuantuma karşı koruma ⧉](https://www.bis.org/publ/work1208.htm "BIS Çalışma Tebliği 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operasyonel dayanıklılık: Önemli iş hizmetleri için etki toleransları ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Yazar hakkında"><img alt="Sebastien Rousseau'nun portresi" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Uygulamalı yapay zeka, ISO 20022 göçü, finansal hizmetler için post-kuantum kriptografi ve toptan ödemelerin yapısal dönüşümü üzerine yazan kıdemli bankacılık teknoloğu.</span><span class="author-credentials">HSBC Ticari ve Yatırım Bankası, PayPal, Barclays, Shazam, AKQA ve Virgin Group'ta 20+ yıl. <a href="/about/index.html">Tam profil</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -268,9 +268,9 @@ PQC yetenekli, mevcut PKI'ye entegre, üretim güvenini bozmadan çift algoritma
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">İlgili okumalar</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026'da Kuantum Kriptografi Sıfırlaması: PQC Standartları, QKD Güvencesi ve Bankaların Erteleyemeyeceği Göç İşi" tabindex="-1"><img alt="2026 için kuantum güvenli kriptografi göç haritası — NIST PQC standartları, hibrit protokol çalışması, QKD güvencesi, kripto-çeviklik ve banka veri risk katmanlarını gösteriyor" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026'da Kuantum Kriptografi Sıfırlaması: PQC Standartları, QKD Güvencesi ve Bankaların Erteleyemeyeceği Göç İşi</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Defteri Güvene Almak: Kurumsal Finans için Yönetim Kurulu Düzeyinde Kuantum Sonrası Göç Rehberi" tabindex="-1"><img alt="Kuantum sonrası kriptografi göç yol haritası şeması — RSA'dan ML-KEM ve ML-DSA'ya geçen kurumsal bankacılık altyapısı" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Defteri Güvene Almak: Kurumsal Finans için Yönetim Kurulu Düzeyinde Kuantum Sonrası Göç Rehberi</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026'da En İyi Bulut Altyapı Mimarisi: Finansal Hizmetler için Yapay Zeka Yerli, Çoklu Bulut, Kuantum Farkındalıklı Plan" tabindex="-1"><img alt="2026 için altı sütunlu bulut mimarisi şeması — yapay zeka yerli, çoklu bulut, sunucusuz, kenar, DevSecOps ve sürdürülebilir tasarım" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026'da En İyi Bulut Altyapı Mimarisi: Finansal Hizmetler için Yapay Zeka Yerli, Çoklu Bulut, Kuantum Farkındalıklı Plan</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026'da Kuantum Kriptografi Sıfırlaması: PQC Standartları, QKD Güvencesi ve Bankaların Erteleyemeyeceği Göç İşi" tabindex="-1"><img alt="2026 için kuantum güvenli kriptografi göç haritası, NIST PQC standartları, hibrit protokol çalışması, QKD güvencesi, kripto-çeviklik ve banka veri risk katmanlarını gösteriyor" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026'da Kuantum Kriptografi Sıfırlaması: PQC Standartları, QKD Güvencesi ve Bankaların Erteleyemeyeceği Göç İşi</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Defteri Güvene Almak: Kurumsal Finans için Yönetim Kurulu Düzeyinde Kuantum Sonrası Göç Rehberi" tabindex="-1"><img alt="Kuantum sonrası kriptografi göç yol haritası şeması, RSA'dan ML-KEM ve ML-DSA'ya geçen kurumsal bankacılık altyapısı" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Defteri Güvene Almak: Kurumsal Finans için Yönetim Kurulu Düzeyinde Kuantum Sonrası Göç Rehberi</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026'da En İyi Bulut Altyapı Mimarisi: Finansal Hizmetler için Yapay Zeka Yerli, Çoklu Bulut, Kuantum Farkındalıklı Plan" tabindex="-1"><img alt="2026 için altı sütunlu bulut mimarisi şeması, yapay zeka yerli, çoklu bulut, sunucusuz, kenar, DevSecOps ve sürdürülebilir tasarım" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026'da En İyi Bulut Altyapı Mimarisi: Finansal Hizmetler için Yapay Zeka Yerli, Çoklu Bulut, Kuantum Farkındalıklı Plan</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

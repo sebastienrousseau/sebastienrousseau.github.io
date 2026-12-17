@@ -12,7 +12,7 @@ keywords: "जनरेटिव AI, LLM, GPT, Stable Diffusion, MidJourney, उ
 
 ![AI, Artificial Intelligence concept,3d rendering,conceptual image](https://cloudcdn.pro/stocks/images/fabio-oyXis2kALVg.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** जनरेटिव AI का परिचय: LLM, प्रसार-मॉडल, उद्यम-स्तरीय उपयोग के मामले और नैतिक विचार। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** जनरेटिव AI का परिचय: LLM, प्रसार-मॉडल, उद्यम-स्तरीय उपयोग के मामले और नैतिक विचार। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -71,7 +71,7 @@ El contraste बीच वह IA generativa और उसके predecesoras ह
 
 #### Influencia में diversos sectores
 
-La IA generativa नहीं है solo एक curiosidad académica; है एक fuerza परिवर्तनकारी के माध्यम से múltiples industrias. En वे sectores creativos —música, literatura— वह IA है comenzado को difuminar वह frontera बीच creatividad humana और máquina.
+La IA generativa नहीं है solo एक curiosidad académica; है एक fuerza परिवर्तनकारी के माध्यम से múltiples industrias. En वे sectores creativos (música, literatura) वह IA है comenzado को difuminar वह frontera बीच creatividad humana और máquina.
 
 La IA भी है mejorado वह servicio को cliente में वे उद्यम, dando respuestas humanas को वे preguntas का वे ग्राहक. En sanidad, वे मॉडल generativos sirven के लिए predecir वे estructuras moleculares.
 

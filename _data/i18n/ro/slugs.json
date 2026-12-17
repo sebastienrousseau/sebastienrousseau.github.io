@@ -1,5 +1,5 @@
 {
-  "_comment": "Română (ro) slug map — DRAFT pending native review. EN → ro slugs use ASCII-only transliteration to keep URLs safe. Used by scripts/_lang_registry.py and scripts/build_translations.py.",
+  "_comment": "Română (ro) slug map: DRAFT pending native review. EN → ro slugs use ASCII-only transliteration to keep URLs safe. Used by scripts/_lang_registry.py and scripts/build_translations.py.",
   "static": {
     "about": "despre",
     "papers": "publicatii",

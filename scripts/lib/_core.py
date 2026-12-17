@@ -11,7 +11,7 @@ implementation now lives in ``scripts/lib/_frontmatter.py``;
 import sites (``from _core import parse_frontmatter``).
 
 This module is intentionally tiny and has zero external dependencies
-beyond stdlib — it's imported very early in every pipeline step.
+beyond stdlib: it's imported very early in every pipeline step.
 """
 
 from __future__ import annotations
@@ -35,7 +35,7 @@ DATED_SLUG_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
 
 def read_frontmatter(path: Path) -> dict[str, str]:
     """Convenience wrapper: open a file and return only its frontmatter
-    dict. Returns ``{}`` for missing files / unparseable headers — the
+    dict. Returns ``{}`` for missing files / unparseable headers: the
     same fail-soft contract every caller in this repo expects."""
     try:
         text = path.read_text(encoding="utf-8")

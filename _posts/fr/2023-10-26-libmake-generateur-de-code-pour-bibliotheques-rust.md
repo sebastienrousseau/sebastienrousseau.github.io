@@ -115,7 +115,7 @@ La tâche nocturne comporte un `continue-on-error: true` ; ainsi, une régressio
 
 ## Création de modèles avec Tera
 
-LibMake utilise le moteur de modèles [Tera](https://keats.github.io/tera/) — dont la syntaxe, similaire à celle de Jinja2, est adaptée à Rust — pour générer tous les fichiers créés. Chaque modèle reçoit la structure de configuration complète en tant que contexte :
+LibMake utilise le moteur de modèles [Tera](https://keats.github.io/tera/) (dont la syntaxe, similaire à celle de Jinja2, est adaptée à Rust) pour générer tous les fichiers créés. Chaque modèle reçoit la structure de configuration complète en tant que contexte :
 
 ```
 {{ name }}            → my_library
@@ -130,11 +130,11 @@ Les répertoires de modèles personnalisés sont pris en charge via l'option `--
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-Le répertoire personnalisé doit reproduire la structure du modèle par défaut (avec les mêmes noms de fichiers). Tout fichier présent dans le répertoire personnalisé remplace le modèle intégré correspondant ; les fichiers absents du répertoire personnalisé utilisent par défaut la version intégrée. Cela permet des remplacements partiels — par exemple, remplacer uniquement le modèle de workflow CI tout en conservant les modèles par défaut src/lib.rs et Cargo.toml.
+Le répertoire personnalisé doit reproduire la structure du modèle par défaut (avec les mêmes noms de fichiers). Tout fichier présent dans le répertoire personnalisé remplace le modèle intégré correspondant ; les fichiers absents du répertoire personnalisé utilisent par défaut la version intégrée. Cela permet des remplacements partiels : par exemple, remplacer uniquement le modèle de workflow CI tout en conservant les modèles par défaut src/lib.rs et Cargo.toml.
 
 ## Foire aux questions
 
-**En quoi LibMake diffère-t-il de `cargo new --lib` ?** `cargo new --lib` crée un projet minimal comprenant uniquement `Cargo.toml` et `src/lib.rs` (contenant un seul bloc `#[cfg(test)]`). LibMake génère la structure complète — tests d'intégration, benchmarks, CI, CONTRIBUTING.md, fichiers de double licence et un fichier src/lib.rs correctement documenté — configurée avec les métadonnées réelles du projet plutôt qu'avec des espaces réservés.
+**En quoi LibMake diffère-t-il de `cargo new --lib` ?** `cargo new --lib` crée un projet minimal comprenant uniquement `Cargo.toml` et `src/lib.rs` (contenant un seul bloc `#[cfg(test)]`). LibMake génère la structure complète : tests d'intégration, benchmarks, CI, CONTRIBUTING.md, fichiers de double licence et un fichier src/lib.rs correctement documenté : configurée avec les métadonnées réelles du projet plutôt qu'avec des espaces réservés.
 
 **LibMake peut-il être utilisé avec un espace de travail Cargo existant ?** LibMake génère un répertoire de crate autonome. Pour ajouter la crate générée à un espace de travail existant, ajoutez le chemin de sortie au tableau `members` de l'espace de travail situé à la racine `Cargo.toml`. LibMake ne modifie pas les fichiers existants de l'espace de travail.
 
@@ -144,9 +144,9 @@ Le répertoire personnalisé doit reproduire la structure du modèle par défaut
 
 ## Références
 
-1. Rousseau, S. *LibMake — Un générateur de code permettant de réduire les tâches répétitives et de créer des bibliothèques Rust de haute qualité*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake : Un générateur de code permettant de réduire les tâches répétitives et de créer des bibliothèques Rust de haute qualité*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. Le langage de programmation Rust. *Directives relatives à l'API Rust*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Structure des paquets*. Le langage de programmation Rust, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — Un moteur de modèles inspiré de Jinja2 et des modèles Django*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera : Un moteur de modèles inspiré de Jinja2 et des modèles Django*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake : Rust library scaffold generator"

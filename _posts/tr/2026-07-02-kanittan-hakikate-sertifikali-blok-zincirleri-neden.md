@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Sertifikalı bir denetim omurgasına kristalleşen soyut dağıtık defter kafesi — toptan bankacılık için geriye dönük, kuruluş temelli denetimlerden sürekli, kriptografik olarak doğrulanabilir blok zinciri güvencesine geçişi görselleştiriyor"
+banner_alt: "Sertifikalı bir denetim omurgasına kristalleşen soyut dağıtık defter kafesi: toptan bankacılık için geriye dönük, kuruluş temelli denetimlerden sürekli, kriptografik olarak doğrulanabilir blok zinciri güvencesine geçişi görselleştiriyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Kanıttan hakikate: sertifikalı blok zincirleri ve bankacılık güveni"
 short_name: "sebastienrousseau"
-subtitle: "Sertifikalanabilir defter güvencesinin — yalnızca değiştirilemezliğin değil — 2026'da kurumsal güveni neden tanımlayacağı: yönetişimin, mutabakat bütünlüğünün, kriptografinin, akıllı sözleşmelerin ve gözlemlenebilirliğin DORA, ISO/IEC TC 307 ve CPMI-IOSCO PFMI'ye göre puanlanması."
+subtitle: "Sertifikalanabilir defter güvencesinin, yalnızca değiştirilemezliğin değil, 2026'da kurumsal güveni neden tanımlayacağı: yönetişimin, mutabakat bütünlüğünün, kriptografinin, akıllı sözleşmelerin ve gözlemlenebilirliğin DORA, ISO/IEC TC 307 ve CPMI-IOSCO PFMI'ye göre puanlanması."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Kanıttan hakikate: sertifikalı blok zincirleri neden bankacılık güveninin bir sonraki çağını tanımlayacak"
@@ -156,7 +156,7 @@ Bu boşluğu kapatmak için 2026 Sertifikalı Blok Zincirleri Endeksi, bu gereks
 | **ISO/IEC TC 307 ilerlemesi** | ISO/TR teknik raporlarından resmî sertifikasyon şemalarına geçiş | Dağıtık defter motorlarını sertifikalamak için ilk standartlaştırılmış çerçeveyi kurar | **ISO/IEC JTC 1 / SC 44** (Dağıtık defter teknolojileri) |
 | **Agorá Projesi prototip aşaması** | 40'tan fazla katılımcı ticari banka; tokenleştirilmiş mevduatların birleşik defter testi | Sınır ötesi takası mesajlaşmadan (SWIFT) atomik tokenleştirilmiş mutabakata taşır | **Uluslararası Ödemeler Bankası (BIS) İnovasyon Merkezi** |
 | **DORA Madde 30 üçüncü taraf denetimi** | Düğüm sağlayıcıları ve altyapı barındırıcılarının %100'ü güvenlik ölçütlerine göre denetlendi | "Gölge doğrulayıcı düğümleri" ortadan kaldırır; tam tedarik zinciri şeffaflığını zorunlu kılar | **Avrupa Denetim Otoriteleri (ESA)** |
-| **ISO/IEC 42001 (YZ yönetişimi)** | YZ model ve eğitim logları zincir üzerinde kriptografik olarak değiştirilemez kılındı | Blok zincirini makine öğrenimi için değiştirilemez kanıt sicili ("denetim omurgası") olarak kullanır | **ISO/IEC 42001:2023** (Bilgi teknolojisi — Yapay zekâ) |
+| **ISO/IEC 42001 (YZ yönetişimi)** | YZ model ve eğitim logları zincir üzerinde kriptografik olarak değiştirilemez kılındı | Blok zincirini makine öğrenimi için değiştirilemez kanıt sicili ("denetim omurgası") olarak kullanır | **ISO/IEC 42001:2023** (Bilgi teknolojisi, Yapay zekâ) |
 | **Basel III sermaye yeterliliği** | Belgelenmiş karmaşıklık azaltımına dayalı operasyonel risk sermaye tamponlarının azaltılması | Standartlaştırılmış operasyonel risk çerçeveleri doğrulanmış defter dayanıklılığını doğrudan hesaba katar | **Basel Bankacılık Denetim Komitesi (BCBS)** |
 
 ## 05. Yapay zekânın "denetim omurgası": deterministik altyapı üzerinde olasılıksal zekâ
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Bu işlem sırasının kritik yolu, her doğrulama, yürütme ve mutabakat adım
 
 Örgütsel güvenden altyapısal güvene geçişi başarıyla yönetmek için banka yöneticileri ve üst düzey yönetim dört temel direktifi hemen uygulamalıdır:
 
-1. **Defter denetimlerini kurumsal risk yönetiminde (ERM) zorunlu kılmak**: hiçbir dağıtık defter platformunun — özel, kamusal veya konsorsiyum temelli — beş katmanlı **Sertifikalı Blok Zincirleri Endeksi mimarisine** göre denetlenmeden (asgari CMM Seviye 3) kritik veya önemli işlevler (CIF) için dağıtılamayacağı bir politikayı uygulamak.  
+1. **Defter denetimlerini kurumsal risk yönetiminde (ERM) zorunlu kılmak**: hiçbir dağıtık defter platformunun (özel, kamusal veya konsorsiyum temelli) beş katmanlı **Sertifikalı Blok Zincirleri Endeksi mimarisine** göre denetlenmeden (asgari CMM Seviye 3) kritik veya önemli işlevler (CIF) için dağıtılamayacağı bir politikayı uygulamak.  
 2. **Blok zincirlerini ISO 42001 YZ kanıt omurgası olarak entegre etmek**: Risk Yönetiminden Sorumlu Direktör ve Baş YZ Mimarı'nı, tüm yüksek etkili makine öğrenimi modellerini sertifikalı bir blok zinciriyle entegre etmekle görevlendirmek ve model sürümleri, ağırlıklar, girdiler ve kararlardan oluşan kurcalamaya dayanıklı bir denetim sicili oluşturmak.  
 3. **Doğrulayıcı düğüm tedarik zincirini denetlemek (DORA Madde 30)**: satın alma biriminin, doğrulayıcı düğümleri barındıran veya DLT ağları için bulut barındırma yöneten tüm üçüncü tarafları denetlemesini şart koşmak ve bankanın dâhilî bulut düğümlerine uygulanan aynı siber güvenlik ve operasyonel dayanıklılık standartlarını dayatmak.  
 4. **Defter mimarilerini CPMI-IOSCO ve BCBS 239 ile hizalamak**: platform mühendisliği ekibini, defter çıktı telemetrisini doğrudan **BCBS 239** veri raporlama gereksinimleriyle hizalamakla görevlendirmek ve mutabakat ile mutabakat kesinliği parametrelerinin **CPMI-IOSCO İlke 8 ve 9'a** kesinlikle uymasını sağlamak.
@@ -230,8 +230,8 @@ Kamusal blok zincirleri bankacılık kullanımı için sertifikalanabilir mi?
 
 * Basel Bankacılık Denetim Komitesi (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Uluslararası Ödemeler Bankası. Şu adreste mevcuttur: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures ve Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Uluslararası Ödemeler Bankası. Şu adreste mevcuttur: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Avrupa Bankacılık Otoritesi (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Şu adreste mevcuttur: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Avrupa Bankacılık Otoritesi (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Şu adreste mevcuttur: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Avrupa Parlamentosu ve Avrupa Birliği Konseyi, 2022. *Finansal sektör için dijital operasyonel dayanıklılığa ilişkin (AB) 2022/2554 Tüzüğü (DORA)*. Brüksel: Avrupa Birliği Resmî Gazetesi. Şu adreste mevcuttur: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Cenevre: Uluslararası Standardizasyon Örgütü. Şu adreste mevcuttur: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* ISO/IEC Teknik Komitesi 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Cenevre: Uluslararası Standardizasyon Örgütü. Şu adreste mevcuttur: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Cenevre: Uluslararası Standardizasyon Örgütü. Şu adreste mevcuttur: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* ISO/IEC Teknik Komitesi 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Cenevre: Uluslararası Standardizasyon Örgütü. Şu adreste mevcuttur: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Şu adreste mevcuttur: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

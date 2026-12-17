@@ -17,7 +17,7 @@ last_reviewed: "2026-05-16"
 
 ### 격자 기반 암호에 대한 새로운 양자 공격
 
-Yilei Chen의 새 논문은 Learning With Errors (LWE) 문제에 대한 새로운 양자 알고리즘을 제시합니다 — 이는 CRYSTALS-Kyber와 CRYSTALS-Dilithium 등 대부분의 포스트 양자 암호 방식의 기반입니다.
+Yilei Chen의 새 논문은 Learning With Errors (LWE) 문제에 대한 새로운 양자 알고리즘을 제시합니다: 이는 CRYSTALS-Kyber와 CRYSTALS-Dilithium 등 대부분의 포스트 양자 암호 방식의 기반입니다.
 
 ## 아이디어
 
@@ -53,4 +53,4 @@ NIST는 PQC 표준의 보안 마진을 계속 평가합니다. 이는 복수의 
 
 ### 진화하는 암호 환경
 
-Chen의 논문 — 추후 부분적으로 버그가 발견되었습니다 — 은 양자 안전 암호가 진화 중임을 상기시킵니다. 암호 민첩성과 계층 방어가 장기 보안의 열쇠입니다.
+Chen의 논문, 추후 부분적으로 버그가 발견되었습니다, 은 양자 안전 암호가 진화 중임을 상기시킵니다. 암호 민첩성과 계층 방어가 장기 보안의 열쇠입니다.

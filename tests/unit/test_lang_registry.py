@@ -143,7 +143,7 @@ class TestSlugResolution:
 
 
 class TestParityShapes:
-    """These complement the CI gates — every parity gate's reference is EN."""
+    """These complement the CI gates: every parity gate's reference is EN."""
 
     @pytest.mark.parametrize(
         "loader,active_only",

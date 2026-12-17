@@ -18,7 +18,7 @@ Nakatayo ang tanawing pinansiyal sa bingit ng mapanguna na pagbabagong itinutula
 
 ### Ang quantum computing para sa pinansiya: pagbubunyag ng mga makinarya ng inobasyon
 
-Nakatayo sa kaibuturan ng rebolusyong pinansiyal na ito ang dalawang algoritmong kuwantum, na ang bawat isa ay tumutugon sa tiyak na hamon sa pinansiya: ang quantum na transpormasyong Fourier (QFT — Quantum Fourier Transform) at ang algoritmo ni Grover. Kapag pinagsama sa AI, naghahandog ang dalawang algoritmong ito ng walang katulad na lakas-pangkalkulasyon sa pagsusuri ng masalimuot na datos na pinansiyal, kaya pinahihintulutan nila ang mas tumpak na pagtatasa ng panganib, ang pinatatatag na pagtuklas ng pandaraya, at ang nakahihigit na estratehiya sa pamumuhunan.
+Nakatayo sa kaibuturan ng rebolusyong pinansiyal na ito ang dalawang algoritmong kuwantum, na ang bawat isa ay tumutugon sa tiyak na hamon sa pinansiya: ang quantum na transpormasyong Fourier (QFT, Quantum Fourier Transform) at ang algoritmo ni Grover. Kapag pinagsama sa AI, naghahandog ang dalawang algoritmong ito ng walang katulad na lakas-pangkalkulasyon sa pagsusuri ng masalimuot na datos na pinansiyal, kaya pinahihintulutan nila ang mas tumpak na pagtatasa ng panganib, ang pinatatatag na pagtuklas ng pandaraya, at ang nakahihigit na estratehiya sa pamumuhunan.
 
 #### Ang quantum na transpormasyong Fourier (QFT)
 
@@ -32,7 +32,7 @@ Sa praktikal na dako, ginagamit ang QFT upang suriin ang datos na pinansiyal nan
 
 #### Ang algoritmo ni Grover
 
-Naghahandog ang algoritmo ni Grover, na kilala sa kakayahan nito sa quantum na paghahanap, ng malaking bentahe sa bilis kaysa sa klasikong algoritmo sa paghahanap sa loob ng di-nakaayos na base ng datos — isang karaniwang hamon sa pinansiya. At nagpapamalas ito ng natatanging bisa sa mga senaryong mapagpasya ang mabilis na paghahanap at pagkuha ng impormasyon mula sa malalaking hanay ng datos, tulad ng sa pagtuklas ng pandaraya at sa pagsusuri ng pamilihan.
+Naghahandog ang algoritmo ni Grover, na kilala sa kakayahan nito sa quantum na paghahanap, ng malaking bentahe sa bilis kaysa sa klasikong algoritmo sa paghahanap sa loob ng di-nakaayos na base ng datos: isang karaniwang hamon sa pinansiya. At nagpapamalas ito ng natatanging bisa sa mga senaryong mapagpasya ang mabilis na paghahanap at pagkuha ng impormasyon mula sa malalaking hanay ng datos, tulad ng sa pagtuklas ng pandaraya at sa pagsusuri ng pamilihan.
 
 Gumagana ang algoritmo sa pamamagitan ng paulit-ulit na paggamit ng halo ng operator ng pagpapalaganap ni Grover at ng operator na orakulo. Sa matematika, ipinapahayag ang prosesong ito sa anyong `(2|ψ⟩⟨ψ|−I)O|x⟩` kung saan ang `O` ang operator na orakulo at ang `|ψ⟩` ang kumakatawan sa pantay na superposisyon ng lahat ng kalagayan. At nagbubunga ang paulit-ulit na pagpapalakas na ito ng kuwadratikong pagbilis sa paghanap ng ninanais na elemento, isang kapansin-pansing pagbuti sa klasikong pamamaraan ng paghahanap.
 

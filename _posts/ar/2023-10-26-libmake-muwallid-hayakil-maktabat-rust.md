@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Oct 26, 2023"
-description: "LibMake is a Rust CLI tool that generates a complete library scaffold — Cargo.toml, src/lib.rs with doc templates, test and benchmark harnesses, and GitHub Actions CI — from a single command or a versioned TOML/YAML config file."
+description: "LibMake is a Rust CLI tool that generates a complete library scaffold: Cargo.toml, src/lib.rs with doc templates, test and benchmark harnesses, and GitHub Actions CI: from a single command or a versioned TOML/YAML config file."
 format-detection: "telephone=no"
 hreflang: "ar"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -53,7 +53,7 @@ atom_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to
 category: "Open Source"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "LibMake is a Rust CLI tool that generates a complete library scaffold — Cargo.toml, src/lib.rs with doc templates, test and benchmark harnesses, and GitHub Actions CI — from a single command or a versioned TOML/YAML config file."
+item_description: "LibMake is a Rust CLI tool that generates a complete library scaffold: Cargo.toml, src/lib.rs with doc templates, test and benchmark harnesses, and GitHub Actions CI: from a single command or a versioned TOML/YAML config file."
 item_guid: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_pub_date: "Thu, 26 Oct 2023 11:21:00 +0000"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "LibMake is a Rust CLI tool that generates a complete library scaffold — Cargo.toml, src/lib.rs with doc templates, test and benchmark harnesses, and GitHub Actions CI — from a single command or a versioned TOML/YAML config file."
+twitter_description: "LibMake is a Rust CLI tool that generates a complete library scaffold: Cargo.toml, src/lib.rs with doc templates, test and benchmark harnesses, and GitHub Actions CI: from a single command or a versioned TOML/YAML config file."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_last_updated: "2023-10-26"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "LibMake is an open-source Rust CLI tool that generates a complete library scaffold from a single command or a TOML/YAML config file — producing Cargo.toml, a doc-commented src/lib.rs, integration test and benchmark harnesses, and a GitHub Actions CI workflow covering stable/beta/nightly Rust, clippy, rustfmt, and cargo-audit."
+excerpt: "LibMake is an open-source Rust CLI tool that generates a complete library scaffold from a single command or a TOML/YAML config file: producing Cargo.toml, a doc-commented src/lib.rs, integration test and benchmark harnesses, and a GitHub Actions CI workflow covering stable/beta/nightly Rust, clippy, rustfmt, and cargo-audit."
 last_reviewed: "2026-05-24"
 ---
 
@@ -110,7 +110,7 @@ last_reviewed: "2026-05-24"
 >
 > - **[LibMake ⧉][00]** هي أداة Rust CLI مفتوحة المصدر تُثبَّت عبر `cargo install libmake`، وتُنشئ هيكلاً متكاملاً لمكتبة من علامات CLI أو ملف إعداد (TOML أو YAML أو JSON أو CSV)، يشمل المخرجات Cargo.toml والمصدر والاختبارات والقياسات والتوثيق وCI في استدعاء واحد.
 > - **المشروع المُنشأ يتبع اصطلاحات Rust API Guidelines**: تعليقات التوثيق على مستوى الوحدة والعناصر في src/lib.rs، و`#![deny(missing_docs)]` في جذر الحزمة، وربط README بتوثيق الحزمة عبر `#![doc = include_str!("../README.md")]`.
-> - **وضع ملف الإعداد** (`--config libmake.toml`) يُتيح للفرق إيداع ملف واحد يُحدد قالب المكتبة بالكامل—المؤلف والترخيص والتصنيفات وإصدار Rust وMSRV وعنوان URL للمستودع—مما يجعل إنشاء الهيكل قابلاً للتكرار والمقارنة في Git.
+> - **وضع ملف الإعداد** (`--config libmake.toml`) يُتيح للفرق إيداع ملف واحد يُحدد قالب المكتبة بالكامل، المؤلف والترخيص والتصنيفات وإصدار Rust وMSRV وعنوان URL للمستودع، مما يجعل إنشاء الهيكل قابلاً للتكرار والمقارنة في Git.
 > - **سير عمل GitHub Actions** المُنشأ بواسطة LibMake يختبر على سلاسل أدوات Rust stable وbeta وnightly، ويُطبّق `clippy -D warnings`، ويفحص `rustfmt`، ويُشغّل `cargo-audit` للثغرات المعروفة في شجرة الاعتماديات.
 > - **قوالب Tera** تُشغّل توليد الكود: تشحن LibMake بمجموعة قوالب افتراضية لكنها تقبل دليل قوالب مخصصاً عبر `--template`، فلا حاجة لإنشاء نسخة من الأداة لدعم تخطيطات المشاريع غير القياسية والملفات المُنشأة الإضافية.
 
@@ -214,7 +214,7 @@ my_library/
 
 ## القوالب باستخدام Tera
 
-تستخدم LibMake محرك قوالب [Tera](https://keats.github.io/tera/)—بنية صياغة شبيهة بـ Jinja2 لـ Rust—لتصيير جميع الملفات المُنشأة. يستقبل كل قالب بنية الإعداد الكاملة كسياق:
+تستخدم LibMake محرك قوالب [Tera](https://keats.github.io/tera/)، بنية صياغة شبيهة بـ Jinja2 لـ Rust، لتصيير جميع الملفات المُنشأة. يستقبل كل قالب بنية الإعداد الكاملة كسياق:
 
 ```
 {{ name }}            → my_library
@@ -229,12 +229,12 @@ my_library/
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-يجب أن يعكس الدليل المخصص بنية القالب الافتراضية (نفس أسماء الملفات). يتجاوز أي ملف موجود في الدليل المخصص القالب المدمج المقابل؛ والملفات غير الموجودة في الدليل المخصص تعود إلى الإصدار المدمج. يُتيح هذا التجاوزات الجزئية—على سبيل المثال، استبدال قالب سير عمل CI فقط مع الإبقاء على قوالب src/lib.rs وCargo.toml الافتراضية.
+يجب أن يعكس الدليل المخصص بنية القالب الافتراضية (نفس أسماء الملفات). يتجاوز أي ملف موجود في الدليل المخصص القالب المدمج المقابل؛ والملفات غير الموجودة في الدليل المخصص تعود إلى الإصدار المدمج. يُتيح هذا التجاوزات الجزئية: على سبيل المثال، استبدال قالب سير عمل CI فقط مع الإبقاء على قوالب src/lib.rs وCargo.toml الافتراضية.
 
 ## الأسئلة الشائعة
 
 **كيف تختلف LibMake عن `cargo new --lib`؟**
-ينشئ `cargo new --lib` مشروعاً أدنى يحتوي فقط على `Cargo.toml` و`src/lib.rs` (يحمل كتلة `#[cfg(test)]` واحدة). تُنشئ LibMake البنية الكاملة—اختبارات تكامل وقياسات أداء وCI وCONTRIBUTING.md وملفات ترخيص مزدوجة وsrc/lib.rs موثقاً توثيقاً صحيحاً—مُهيَّأةً ببيانات المشروع الفعلية لا بعناصر نائبة.
+ينشئ `cargo new --lib` مشروعاً أدنى يحتوي فقط على `Cargo.toml` و`src/lib.rs` (يحمل كتلة `#[cfg(test)]` واحدة). تُنشئ LibMake البنية الكاملة: اختبارات تكامل وقياسات أداء وCI وCONTRIBUTING.md وملفات ترخيص مزدوجة وsrc/lib.rs موثقاً توثيقاً صحيحاً: مُهيَّأةً ببيانات المشروع الفعلية لا بعناصر نائبة.
 
 **هل يمكن استخدام LibMake مع فضاء عمل Cargo موجود؟**
 تُنشئ LibMake دليل حزمة مستقلة. لإضافة الحزمة المُنشأة إلى فضاء عمل موجود، أضف مسار المخرجات إلى مصفوفة `members` في `Cargo.toml` الجذرية. لا تُعدّل LibMake ملفات فضاء العمل الموجودة.
@@ -247,12 +247,12 @@ libmake --config libmake.toml --template ./my_templates/
 
 ## المراجع
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — مُولِّد هيكل مكتبة Rust"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: مُولِّد هيكل مكتبة Rust"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="نبذة عن الكاتب"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

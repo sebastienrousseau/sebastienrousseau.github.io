@@ -262,12 +262,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## منابع
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [بازنویس HTML جریانی و بدون کپی که برای جایگزینی دستکاری شکنندهٔ رشته در فاز 0.1.0 پیشنهاد شده است.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [معیارهای موفقیت سطح AA که توسط حفاظ دسترس‌پذیری در زمان کامپایل اجرا می‌شوند.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [مواد مدیریت ریسک ICT و تاب‌آوری که وضعیت امنیتی به آن‌ها نگاشته می‌شود.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [چارچوب منشأ ساخت که برای گواهی قابل‌تأیید سطح ۳ در نسخه 1.0 هدف‌گذاری شده است.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [موتور کم‌وابستگی که جایگزین Tera شد و درخت گذرا را کوتاه کرد.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [قالب SBOM که در هر ساخت برای حسابرسی زنجیرهٔ تأمین تولید می‌شود.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [الزام دسترس‌پذیری که حفاظ WCAG در زمان ساخت برای برآوردن آن طراحی شده است.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [بازنویس HTML جریانی و بدون کپی که برای جایگزینی دستکاری شکنندهٔ رشته در فاز 0.1.0 پیشنهاد شده است.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [معیارهای موفقیت سطح AA که توسط حفاظ دسترس‌پذیری در زمان کامپایل اجرا می‌شوند.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [مواد مدیریت ریسک ICT و تاب‌آوری که وضعیت امنیتی به آن‌ها نگاشته می‌شود.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [چارچوب منشأ ساخت که برای گواهی قابل‌تأیید سطح ۳ در نسخه 1.0 هدف‌گذاری شده است.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [موتور کم‌وابستگی که جایگزین Tera شد و درخت گذرا را کوتاه کرد.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [قالب SBOM که در هر ساخت برای حسابرسی زنجیرهٔ تأمین تولید می‌شود.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [الزام دسترس‌پذیری که حفاظ WCAG در زمان ساخت برای برآوردن آن طراحی شده است.]
 
 *آخرین بازبینی: ژوئیه ۲۰۲۶. تحلیل اصلی بر پایهٔ بازرسی کدپایهٔ `static-site-generator` در نسخه 0.0.41 است؛ منابع ذکر شده‌اند، نه بازتولید. شماره‌های نسخه و وضعیت ویژگی‌ها به‌سرعت تغییر می‌کنند؛ پیش از بازانتشار در برابر مخزن راستی‌آزمایی کنید. تحت مجوز CC-BY-4.0.*

@@ -15,12 +15,12 @@ keywords: "ISO 20022, pain.001, Pain001, Python, paiements, automatisation, CBPR
 > **Résumé / Points clés à retenir**
 >
 > - **La norme ISO 20022 pain.001** (CustomerCreditTransferInitiation) désigne le format de message XML structuré utilisé pour initier des virements dans le cadre du SEPA (règlement EPC SCT) et du CBPR+ (norme de messagerie transfrontalière de SWIFT, obligatoire pour les banques correspondantes à compter de novembre 2025).
-> - **[pain001 ⧉][00]** lit les données de paiement à partir d'un fichier CSV ou d'une base de données SQLite, mappe les lignes à la hiérarchie de messages pain.001.001.09 (GrpHdr → PmtInf → CdtTrfTxInf), puis génère un fichier XML conforme à l'aide d'un générateur basé sur des modèles — trois lignes de code Python suffisent pour passer des données à un fichier XML validé.
+> - **[pain001 ⧉][00]** lit les données de paiement à partir d'un fichier CSV ou d'une base de données SQLite, mappe les lignes à la hiérarchie de messages pain.001.001.09 (GrpHdr → PmtInf → CdtTrfTxInf), puis génère un fichier XML conforme à l'aide d'un générateur basé sur des modèles : trois lignes de code Python suffisent pour passer des données à un fichier XML validé.
 > - **La validation XSD** est effectuée sur chaque fichier généré avant l'écriture de la sortie ; la bibliothèque déclenche une exception descriptive identifiant l'élément non conforme, la cardinalité ou l'incompatibilité de type, ce qui permet de détecter les erreurs au moment de la génération plutôt qu'au moment de la soumission à la banque.
 > - **Les valeurs CtrlSum et NbOfTxs** sont calculées à partir de l'ensemble des transactions et ne sont pas saisies manuellement, ce qui élimine la cause la plus fréquente de rejet des fichiers de paiement au niveau des passerelles de traitement SEPA et CBPR+.
 > - Les variantes de message **Virement SEPA** (en euros, au sein de la zone SEPA) et **CBPR+** (transfrontalier, multidevises) sont toutes deux prises en charge via le paramètre `message_type`, les différences de validation au niveau des champs étant gérées en interne.
 
-[**pain001 ⧉**][00] est une bibliothèque Python open source permettant de générer des fichiers d'initiation de paiement conformes à la norme ISO 20022. Elle lit les données de paiement à partir d'un fichier d'entrée structuré (CSV ou SQLite), valide ces données, génère un document XML « pain.001.001.09 » conforme et vérifie la conformité de la sortie par rapport au schéma XSD de la norme ISO 20022 — le tout en un seul appel de fonction.
+[**pain001 ⧉**][00] est une bibliothèque Python open source permettant de générer des fichiers d'initiation de paiement conformes à la norme ISO 20022. Elle lit les données de paiement à partir d'un fichier d'entrée structuré (CSV ou SQLite), valide ces données, génère un document XML « pain.001.001.09 » conforme et vérifie la conformité de la sortie par rapport au schéma XSD de la norme ISO 20022 : le tout en un seul appel de fonction.
 
 Cet article décrit la structure du message ISO 20022 « pain.001 », la manière dont « pain001 » met en correspondance les données d'entrée avec les éléments du message, le processus de validation, ainsi que les options de configuration SEPA et CBPR+.
 
@@ -28,7 +28,7 @@ Cet article décrit la structure du message ISO 20022 « pain.001 », la manièr
 
 Le message ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) comporte trois niveaux :
 
-**GrpHdr** (en-tête de groupe) — un par fichier :
+**GrpHdr** (en-tête de groupe) : un par fichier :
 
 | Élément | Description | Exemple |
 |---|---|---|
@@ -38,18 +38,18 @@ Le message ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) comporte
 | `CtrlSum` | Somme de tous les montants indiqués | `15000.00` |
 | `InitgPty/Nm` | Nom de la partie à l'origine de la procédure | `Acme Corp` |
 
-**PmtInf** (Informations de paiement) — un ou plusieurs par fichier, regroupe les opérations par compte débiteur et par date de paiement :
+**PmtInf** (Informations de paiement) : un ou plusieurs par fichier, regroupe les opérations par compte débiteur et par date de paiement :
 
 | Élément | Description |
 |---|---|
 | `PmtInfId` | Identifiant des informations de paiement |
-| `PmtMtd` | Mode de paiement — toujours `TRF` pour le virement bancaire |
+| `PmtMtd` | Mode de paiement : toujours `TRF` pour le virement bancaire |
 | `ReqdExctnDt/Dt` | Date d'exécution demandée |
 | `Dbtr/Nm` | Nom du débiteur (expéditeur) |
 | `DbtrAcct/Id/IBAN` | IBAN du débiteur |
 | `DbtrAgt/FinInstnId/BICFI` | Code BIC de la banque du débiteur |
 
-**CdtTrfTxInf** (Informations relatives à la transaction de virement) — un ou plusieurs par bloc PmtInf :
+**CdtTrfTxInf** (Informations relatives à la transaction de virement) : un ou plusieurs par bloc PmtInf :
 
 | Élément | Description |
 |---|---|
@@ -168,9 +168,9 @@ La conformité à la norme CBPR+ est devenue obligatoire pour les relations de c
 ## Références
 
 1. Conseil européen des paiements. *Lignes directrices de mise en œuvre du système de virement SEPA client-banque (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *Directives d'utilisation du CBPR+ — Lancement d'un virement par le client (pain.001)*. Normes SWIFT, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Services financiers — Schéma universel de messages pour le secteur financier*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — Générateur de fichiers de paiement ISO 20022*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *Directives d'utilisation du CBPR+ : Lancement d'un virement par le client (pain.001)*. Normes SWIFT, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Services financiers, Schéma universel de messages pour le secteur financier*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001 : Générateur de fichiers de paiement ISO 20022*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

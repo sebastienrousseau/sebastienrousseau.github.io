@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ibi iṣẹ́ olùdàgbàsókè nínú ìmọ́lẹ̀ kékeré — àmì dotfiles tó mọ AI, ìbára-mu, ààbò fún àwọn olùṣiṣẹ́ MCP, ìfọwọ́sí SLSA, àṣírí age/SOPS, àti ìbámu shells púpọ̀"
+banner_alt: "Ibi iṣẹ́ olùdàgbàsókè nínú ìmọ́lẹ̀ kékeré: àmì dotfiles tó mọ AI, ìbára-mu, ààbò fún àwọn olùṣiṣẹ́ MCP, ìfọwọ́sí SLSA, àṣírí age/SOPS, àti ìbámu shells púpọ̀"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Dotfiles tó mọ AI jẹ́ àpẹẹrẹ ibi iṣẹ́ tó ní ààbò àti tí a lè dá padà fún àkókò MCP — ètò ìpolówó nípasẹ̀ Chezmoi, àṣírí SOPS/age, ẹ̀rí orísun SLSA Ìpele 3, ìbámu shells púpọ̀, àti ààlà sandbox fún àwọn aṣojú AI àdúgbò."
+description: "Dotfiles tó mọ AI jẹ́ àpẹẹrẹ ibi iṣẹ́ tó ní ààbò àti tí a lè dá padà fún àkókò MCP: ètò ìpolówó nípasẹ̀ Chezmoi, àṣírí SOPS/age, ẹ̀rí orísun SLSA Ìpele 3, ìbámu shells púpọ̀, àti ààlà sandbox fún àwọn aṣojú AI àdúgbò."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles Tó Mọ AI fún Ibi Iṣẹ́ Olùdàgbàsókè Tó Ní Ààbò"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles tó mọ AI ní 2026 ń mú ibi iṣẹ́ olùdàgbàsókè gẹ́gẹ́ bí ìpìlẹ̀ ìjẹun ìpèsè — ètò ìpolówó tí chezmoi ń ṣàkóso pẹ̀lú ìmọ̀ MCP, àwọn ìtújáde tí SLSA fọwọ́sí, àṣírí age/SOPS, ìbẹ̀rẹ̀ tó kéré sí ìṣẹ́jú àáyá, àti ìbámu macOS/Linux/WSL."
+excerpt: "Dotfiles tó mọ AI ní 2026 ń mú ibi iṣẹ́ olùdàgbàsókè gẹ́gẹ́ bí ìpìlẹ̀ ìjẹun ìpèsè: ètò ìpolówó tí chezmoi ń ṣàkóso pẹ̀lú ìmọ̀ MCP, àwọn ìtújáde tí SLSA fọwọ́sí, àṣírí age/SOPS, ìbẹ̀rẹ̀ tó kéré sí ìṣẹ́jú àáyá, àti ìbámu macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ibi iṣẹ́ olùdàgbàsókè kìí ṣe ojú-ìpàdé ẹ̀gbẹ́ mọ́; ó ti di alábàákẹ́gbẹ́ tó ń ṣiṣẹ́ nínú ìjẹun ìpèsè software, ó sì ti di ojú-ìpàdé tààrà fún pẹpẹ ìṣàkóso AI àdúgbò. Àwọn olùrànlọ́wọ́ AI tó dá lórí terminal àti àwọn olùṣiṣẹ́ <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> ń pe àṣẹ shell àdúgbò, ń ṣàyẹ̀wò ibi ìpamọ́ kóòdù, wọ́n sì ń kà àwọn fáìlì ètò tó ní àṣírí tààrà. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastien Rousseau</a> jẹ́ àwòkọ́ṣe orisun ṣiṣi, ìpolówó tí ń kọ́ àwọn ibi iṣẹ́ tó ní ààbò, tí a lè dá padà lórí macOS, Linux, àti Windows Subsystem for Linux (WSL) — ó ń da <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, àti ẹ̀rí orísun SLSA Ìpele 3 pọ̀ fún ìpinyà àṣírí tó ní ààbò ìrántí àti ọ̀nà ìṣe tó ní ààlà fún àwọn àwòkọ́ṣe AI àdúgbò.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ibi iṣẹ́ olùdàgbàsókè kìí ṣe ojú-ìpàdé ẹ̀gbẹ́ mọ́; ó ti di alábàákẹ́gbẹ́ tó ń ṣiṣẹ́ nínú ìjẹun ìpèsè software, ó sì ti di ojú-ìpàdé tààrà fún pẹpẹ ìṣàkóso AI àdúgbò. Àwọn olùrànlọ́wọ́ AI tó dá lórí terminal àti àwọn olùṣiṣẹ́ <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> ń pe àṣẹ shell àdúgbò, ń ṣàyẹ̀wò ibi ìpamọ́ kóòdù, wọ́n sì ń kà àwọn fáìlì ètò tó ní àṣírí tààrà. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastien Rousseau</a> jẹ́ àwòkọ́ṣe orisun ṣiṣi, ìpolówó tí ń kọ́ àwọn ibi iṣẹ́ tó ní ààbò, tí a lè dá padà lórí macOS, Linux, àti Windows Subsystem for Linux (WSL): ó ń da <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, àti ẹ̀rí orísun SLSA Ìpele 3 pọ̀ fún ìpinyà àṣírí tó ní ààbò ìrántí àti ọ̀nà ìṣe tó ní ààlà fún àwọn àwòkọ́ṣe AI àdúgbò.</p>
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ibi iṣẹ́ jẹ́ ìpìlẹ̀ ìjẹun ìpèsè.</strong> A gbọ́dọ̀ ṣe ìtọ́jú àwọn ètò àyíká olùdàgbàsókè pẹ̀lú ìbáwí ìpolówó kan náà bí ìfilọ́lẹ̀ olùṣiṣẹ́ ìṣelọ́jà, kí a sì pa ìṣíkiri ètò tí a fi ọwọ́ ṣe rẹ́.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Ìsopọ̀ àlàfo láàárín ètò ibi iṣẹ́ ìpolówó àti àwọn ìjẹun ìpèsè software tó ní ààbò ní àkókò àwọn àwòkọ́ṣe AI àdúgbò àti àwọn irinṣẹ́ olùdàgbàsókè aṣojú.
 
-Ibi ìtọ́kasí orisun ṣiṣi fún àpilẹ̀kọ yìí ni [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — ètò ibi iṣẹ́ ìpolówó"). A gbé ibi ìpamọ́ náà kalẹ̀ bí: dotfiles ìpolówó fún macOS, Linux, àti WSL, tí ó ń pèsè ìbámu shells púpọ̀, ìbẹ̀rẹ̀ tó kéré sí ìṣẹ́jú àáyá, àwọn ìtújáde tí SLSA fọwọ́sí, àti ètò tó mọ AI/MCP.
+Ibi ìtọ́kasí orisun ṣiṣi fún àpilẹ̀kọ yìí ni [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: ètò ibi iṣẹ́ ìpolówó"). A gbé ibi ìpamọ́ náà kalẹ̀ bí: dotfiles ìpolówó fún macOS, Linux, àti WSL, tí ó ń pèsè ìbámu shells púpọ̀, ìbẹ̀rẹ̀ tó kéré sí ìṣẹ́jú àáyá, àwọn ìtújáde tí SLSA fọwọ́sí, àti ètò tó mọ AI/MCP.
 
 ## Ìdí Tí Iṣẹ́ Orisun Ṣiṣi Yìí Fi Ṣe Pàtàkì ní 2026
 
@@ -135,13 +135,13 @@ Ojú ààbò àyíká ìdàgbàsókè ti yí padà ní kíkún pẹ̀lú ìdàgb
 
 Bí àyíká àdúgbò olùdàgbàsókè kò bá ní ààlà tó muna, àwọn irinṣẹ́ AI tó ń ṣiṣẹ́ fúnra wọn lè kà dátà ti ara ẹni tó ní àṣírí láìmọ̀, kí wọ́n jọ àwọn ìjẹrìí cloud sí àwọn API LLM gbangba, tàbí kí wọ́n ṣiṣẹ́ àwọn package tó léwu lákòókò àwọn ìkọ́lé alaifọwọsi.
 
-Lábẹ́ Digital Operational Resilience Act (DORA) àti NIST Cybersecurity Framework (CSF) 2.0, òfin ń béèrè lọ́wọ́ àwọn ilé-iṣẹ́ ìnáwó láti fọwọ́sí orísun àti ìṣiṣẹ́ ààbò gbogbo ohun èlò tó ń wọ ìjẹun ìpèsè software. "Àwọn kọ̀ǹpútà snowflake" — àwọn ètò tí a fi ọwọ́ ṣe, tí a kò ṣàyẹ̀wò, tí ó ń ṣíkiri — kò sí ní ìbámu mọ́ pẹ̀lú àwọn àpẹẹrẹ báńkì àgbáyé.
+Lábẹ́ Digital Operational Resilience Act (DORA) àti NIST Cybersecurity Framework (CSF) 2.0, òfin ń béèrè lọ́wọ́ àwọn ilé-iṣẹ́ ìnáwó láti fọwọ́sí orísun àti ìṣiṣẹ́ ààbò gbogbo ohun èlò tó ń wọ ìjẹun ìpèsè software. "Àwọn kọ̀ǹpútà snowflake" (àwọn ètò tí a fi ọwọ́ ṣe, tí a kò ṣàyẹ̀wò, tí ó ń ṣíkiri) kò sí ní ìbámu mọ́ pẹ̀lú àwọn àpẹẹrẹ báńkì àgbáyé.
 
 [Dotfiles Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) ń yanjú ìṣòro yìí. Ó jẹ́ àwòkọ́ṣe ìṣàkóso ibi iṣẹ́ ìpolówó tó jẹ́ orisun ṣiṣi tí ó ń gbé àwọn ibi iṣẹ́ olùdàgbàsókè tó ní ààbò, tí a lè dá padà kalẹ̀. Nípa fífi ìpìlẹ̀ ètò tó dán wò, tí a lè ṣàyẹ̀wò múlẹ̀, iṣẹ́ náà ń pèsè Return on Resilience (RoR) gíga, ó ń dín àkókò ìbẹ̀rẹ̀ olùdàgbàsókè kù láti ọ̀sẹ̀ sí wákàtí, ó sì ń dáàbò bo àwọn ìjẹun ìpèsè ìnáwó tó ní àṣírí lọ́wọ́ àìlera ojú-ìpàdé.
 
 ## Ojú Ìkọ́lé Ibi Iṣẹ́ Tó Mọ AI ní 2026
 
-Àwòkọ́ṣe dotfiles ń ṣiṣẹ́ gẹ́gẹ́ bí olùṣàkóso àyíká ìpolówó tó ní ààbò — gbogbo shells àdúgbò, irinṣẹ́, àti àṣírí ni a ń ṣàkóso, ṣàyẹ̀wò, àti yà sọ́tọ̀:
+Àwòkọ́ṣe dotfiles ń ṣiṣẹ́ gẹ́gẹ́ bí olùṣàkóso àyíká ìpolówó tó ní ààbò: gbogbo shells àdúgbò, irinṣẹ́, àti àṣírí ni a ń ṣàkóso, ṣàyẹ̀wò, àti yà sọ́tọ̀:
 
 | Ìpele | Ìpinnu Ìkọ́lé | Ìdí Tó Fi Ṣe Pàtàkì | Ewu Bí Kò Bá Tọ́jú |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Láti tọ́jú ààbò ní kíkún kọjá àwọn àyíká ìdàgbàsókè, à
 
 ## Ìdí Tí Ètò Ìpolówó Fi Jẹ́ Ipò Ààbò Ibi Iṣẹ́
 
-Àwọn ọ̀nà ìṣe ìpilẹ̀ṣẹ̀ sí ìmúrasílẹ̀ ibi iṣẹ́ olùdàgbàsókè jẹ́ ti ọwọ́, ó sì ń yọrí sí "àwọn kọ̀ǹpútà snowflake" — àwọn àyíká níbi tí àwọn ètò ti ń ṣíkiri ní ìgbà tí àwọn olùdàgbàsókè bá ń fi àwọn irinṣẹ́ aláyàtọ̀ sí i, tí wọ́n ń yí àwọn ìyípadà padà, tí wọ́n sì ń ṣàtúnṣe àwọn script àdúgbò. Ìṣíkiri yìí ń dá àwọn àìlera pàtàkì púpọ̀ sílẹ̀:
+Àwọn ọ̀nà ìṣe ìpilẹ̀ṣẹ̀ sí ìmúrasílẹ̀ ibi iṣẹ́ olùdàgbàsókè jẹ́ ti ọwọ́, ó sì ń yọrí sí "àwọn kọ̀ǹpútà snowflake": àwọn àyíká níbi tí àwọn ètò ti ń ṣíkiri ní ìgbà tí àwọn olùdàgbàsókè bá ń fi àwọn irinṣẹ́ aláyàtọ̀ sí i, tí wọ́n ń yí àwọn ìyípadà padà, tí wọ́n sì ń ṣàtúnṣe àwọn script àdúgbò. Ìṣíkiri yìí ń dá àwọn àìlera pàtàkì púpọ̀ sílẹ̀:
 
 1. **Àwọn ètò òjìji tí kò ní àtẹ̀lé.** Àwọn kọ̀ǹpútà tó ń ṣíkiri máa ń ṣiṣẹ́ àwọn package software tí ó ti darúgbó, tó sì ní àìlera, tàbí àwọn script àdúgbò tó ń yẹ àwọn irinṣẹ́ ààbò ilé-iṣẹ́ jáde.
 2. **Jíjò àṣírí.** Àwọn olùdàgbàsókè máa ń tì àwọn kọ́kọ́rọ́ API, token GitHub, tàbí àwọn ìjẹrìí AWS sí inú àwọn script ọ̀rọ̀ kedere tàbí profaìlì shell, tí ó sì ń mú wọn ní àìlera gíga sí jíjì.
@@ -250,7 +250,7 @@ MCP jẹ́ àpẹẹrẹ ṣiṣi tó ń jẹ́ kí àwọn àwòkọ́ṣe AI l
 
 **Àwọn shells wo ni àwòkọ́ṣe ń ṣe ìtìlẹ́yìn fún?**
 
-Bash, Zsh, Fish, Nushell, àti PowerShell — pẹ̀lú ìbámu kọjá macOS, Linux, àti WSL kí ìwà àṣẹ lè dúró bákan náà láìka iru terminal tí olùdàgbàsókè bá ṣíi sí.
+Bash, Zsh, Fish, Nushell, àti PowerShell: pẹ̀lú ìbámu kọjá macOS, Linux, àti WSL kí ìwà àṣẹ lè dúró bákan náà láìka iru terminal tí olùdàgbàsókè bá ṣíi sí.
 
 ## Àwọn Ìtọ́kasí
 

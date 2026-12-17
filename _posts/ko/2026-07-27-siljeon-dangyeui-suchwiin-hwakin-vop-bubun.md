@@ -131,7 +131,7 @@ EPC 스킴은 메시지 교환을 정의하며, 무엇보다 답변의 어휘를
 | 응답 | 의미 | 지급인이 보는 것 | PSP가 입증할 수 있어야 하는 것 |
 | ---- | ---- | ---- | ---- |
 | **일치(Match)** | 입력된 이름이 계좌에 등록된 이름과 부합함 | 마찰 없이 진행 | 확인이 수행되었고 응답이 기록되었다는 사실 |
-| **부분 일치(Close match)** | 이름이 근접하나 정확히 일치하지는 않음 — 약칭, 상호명, 요소 순서 뒤바뀜 | 경고, 그리고 스킴 설계상 실제 등록된 이름까지 제시되어 지급인이 판단 가능 | 표시된 정확한 문자열, 타임스탬프, 그리고 지급인의 이후 선택 |
+| **부분 일치(Close match)** | 이름이 근접하나 정확히 일치하지는 않음: 약칭, 상호명, 요소 순서 뒤바뀜 | 경고, 그리고 스킴 설계상 실제 등록된 이름까지 제시되어 지급인이 판단 가능 | 표시된 정확한 문자열, 타임스탬프, 그리고 지급인의 이후 선택 |
 | **불일치(No match)** | 이름이 계좌와 부합하지 않음 | 승인 전 명시적 경고 | 경고 내용과, 있었다면 경고 무시 후 진행 사실 |
 | **확인 불가(Verification not possible)** | 제한 시간 내 응답이 없거나, 응답 측이 요청을 처리할 수 없음 | 확인을 완료하지 못했다는 중립적 안내 | 실패 사유와, 지급인에게 고지했다는 사실 |
 
@@ -221,6 +221,6 @@ Article 5c가 요구하는 서비스에 대해 지급인에게 과금할 수는 
 * 유럽중앙은행, 2026\. *Instant Payments Regulation*. 프랑크푸르트암마인: 유럽중앙은행. 다음에서 확인할 수 있습니다: [유럽중앙은행, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "유럽중앙은행, 2026.").  
 * 유럽집행위원회, 2025\. *Clarification of requirements of the Instant Payments Regulation*. 브뤼셀: 금융안정·금융서비스·자본시장동맹 총국. 다음에서 확인할 수 있습니다: [유럽집행위원회, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "유럽집행위원회, 2025.").  
 * 유럽지급위원회(EPC), 2025\. *Verification of Payee scheme*. 브뤼셀: EPC. 다음에서 확인할 수 있습니다: [유럽지급위원회, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "유럽지급위원회, 2025.").  
-* 유럽지급위원회(EPC), 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. 브뤼셀: EPC. 다음에서 확인할 수 있습니다: [유럽지급위원회, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "유럽지급위원회, 2025.").  
+* 유럽지급위원회(EPC), 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. 브뤼셀: EPC. 다음에서 확인할 수 있습니다: [유럽지급위원회, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "유럽지급위원회, 2025.").  
 * 유럽지급위원회(EPC), 2025\. *Clarifications about the provision of VOP services for bulk files*. 브뤼셀: EPC. 다음에서 확인할 수 있습니다: [유럽지급위원회, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "유럽지급위원회, 2025.").  
 * 유럽지급위원회(EPC), 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. 브뤼셀: EPC. 다음에서 확인할 수 있습니다: [유럽지급위원회, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "유럽지급위원회, 2025.").

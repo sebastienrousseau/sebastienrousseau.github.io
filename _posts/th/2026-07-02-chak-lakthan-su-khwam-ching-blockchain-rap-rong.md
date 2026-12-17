@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "โครงตาข่ายบัญชีแยกประเภทแบบกระจายเชิงนามธรรมที่ตกผลึกเป็นกระดูกสันหลังการตรวจสอบที่ได้รับการรับรอง — แสดงภาพการเปลี่ยนผ่านจากการตรวจสอบย้อนหลังที่อิงนิติบุคคลสู่การประกันบล็อกเชนแบบต่อเนื่องที่ตรวจสอบได้เชิงวิทยาการเข้ารหัสสำหรับธนาคารขายส่ง"
+banner_alt: "โครงตาข่ายบัญชีแยกประเภทแบบกระจายเชิงนามธรรมที่ตกผลึกเป็นกระดูกสันหลังการตรวจสอบที่ได้รับการรับรอง: แสดงภาพการเปลี่ยนผ่านจากการตรวจสอบย้อนหลังที่อิงนิติบุคคลสู่การประกันบล็อกเชนแบบต่อเนื่องที่ตรวจสอบได้เชิงวิทยาการเข้ารหัสสำหรับธนาคารขายส่ง"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "จากหลักฐานสู่ความจริง: บล็อกเชนที่ได้รับการรับรองและความไว้วางใจทางการธนาคาร"
 short_name: "sebastienrousseau"
-subtitle: "เหตุใดการประกันบัญชีแยกประเภทที่รับรองได้ — ไม่ใช่เพียงความเปลี่ยนแปลงไม่ได้ — จะนิยามความไว้วางใจเชิงสถาบันในปี 2026: การให้คะแนนธรรมาภิบาล ความสมบูรณ์ของฉันทามติ วิทยาการเข้ารหัส สัญญาอัจฉริยะ และความสามารถในการสังเกต เทียบกับ DORA, ISO/IEC TC 307 และ PFMI ของ CPMI-IOSCO"
+subtitle: "เหตุใดการประกันบัญชีแยกประเภทที่รับรองได้, ไม่ใช่เพียงความเปลี่ยนแปลงไม่ได้, จะนิยามความไว้วางใจเชิงสถาบันในปี 2026: การให้คะแนนธรรมาภิบาล ความสมบูรณ์ของฉันทามติ วิทยาการเข้ารหัส สัญญาอัจฉริยะ และความสามารถในการสังเกต เทียบกับ DORA, ISO/IEC TC 307 และ PFMI ของ CPMI-IOSCO"
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "จากหลักฐานสู่ความจริง: เหตุใดบล็อกเชนที่ได้รับการรับรองจะนิยามยุคใหม่ของความไว้วางใจทางการธนาคาร"
@@ -156,7 +156,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 | **ความคืบหน้า ISO/IEC TC 307** | การเปลี่ยนจากรายงานทางเทคนิค ISO/TR ไปสู่โครงการรับรองที่เป็นทางการ | สร้างกรอบมาตรฐานแรกในการรับรองเครื่องยนต์บัญชีแยกประเภทแบบกระจาย | **ISO/IEC JTC 1 / SC 44** (เทคโนโลยีบัญชีแยกประเภทแบบกระจาย) |
 | **ระยะต้นแบบของโครงการ Agorá** | ธนาคารพาณิชย์เข้าร่วมกว่า 40 แห่ง; การทดสอบบัญชีแยกประเภทรวมสำหรับเงินฝากที่แปลงเป็นโทเคน | ย้ายการหักบัญชีข้ามพรมแดนจากการส่งข้อความ (SWIFT) ไปสู่การชำระบัญชีแบบอะตอมที่แปลงเป็นโทเคน | **ศูนย์นวัตกรรมของธนาคารเพื่อการชำระหนี้ระหว่างประเทศ (BIS)** |
 | **การตรวจสอบบุคคลที่สาม DORA มาตรา 30** | 100% ของผู้ให้บริการโหนดและโฮสต์โครงสร้างพื้นฐานได้รับการตรวจสอบเทียบกับเกณฑ์ความปลอดภัย | กำจัด "โหนดตรวจสอบเงา"; บังคับความโปร่งใสของห่วงโซ่อุปทานอย่างเต็มที่ | **หน่วยงานกำกับดูแลยุโรป (ESA)** |
-| **ISO/IEC 42001 (ธรรมาภิบาล AI)** | บันทึกแบบจำลองและการฝึกอบรม AI ถูกทำให้เปลี่ยนแปลงไม่ได้เชิงวิทยาการเข้ารหัสบนเชน | ใช้บล็อกเชนเป็นทะเบียนหลักฐานที่เปลี่ยนแปลงไม่ได้ ("กระดูกสันหลังการตรวจสอบ") สำหรับการเรียนรู้ของเครื่อง | **ISO/IEC 42001:2023** (เทคโนโลยีสารสนเทศ — ปัญญาประดิษฐ์) |
+| **ISO/IEC 42001 (ธรรมาภิบาล AI)** | บันทึกแบบจำลองและการฝึกอบรม AI ถูกทำให้เปลี่ยนแปลงไม่ได้เชิงวิทยาการเข้ารหัสบนเชน | ใช้บล็อกเชนเป็นทะเบียนหลักฐานที่เปลี่ยนแปลงไม่ได้ ("กระดูกสันหลังการตรวจสอบ") สำหรับการเรียนรู้ของเครื่อง | **ISO/IEC 42001:2023** (เทคโนโลยีสารสนเทศ, ปัญญาประดิษฐ์) |
 | **ความเพียงพอของเงินกองทุน Basel III** | การลดบัฟเฟอร์เงินกองทุนความเสี่ยงเชิงปฏิบัติการตามการลดความซับซ้อนที่มีเอกสาร | กรอบความเสี่ยงเชิงปฏิบัติการที่เป็นมาตรฐานให้เครดิตโดยตรงต่อความยืดหยุ่นของบัญชีแยกประเภทที่ยืนยันแล้ว | **คณะกรรมการบาเซิลว่าด้วยการกำกับดูแลธนาคาร (BCBS)** |
 
 ## 05. "กระดูกสันหลังการตรวจสอบ" ของ AI: ปัญญาเชิงความน่าจะเป็นบนโครงสร้างพื้นฐานแบบกำหนดได้
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 เพื่อนำทางการเปลี่ยนผ่านจากความไว้วางใจเชิงองค์กรสู่ความไว้วางใจเชิงโครงสร้างพื้นฐานอย่างประสบความสำเร็จ ผู้บริหารธนาคารและผู้จัดการอาวุโสควรดำเนินคำสั่งสำคัญสี่ประการทันที:
 
-1. **บังคับการตรวจสอบบัญชีแยกประเภทในการบริหารความเสี่ยงองค์กร (ERM)**: บังคับใช้นโยบายที่ว่าไม่มีแพลตฟอร์มบัญชีแยกประเภทแบบกระจายใด — ส่วนตัว สาธารณะ หรือกลุ่มพันธมิตร — จะถูกปรับใช้สำหรับฟังก์ชันที่สำคัญหรือจำเป็น (CIF) โดยไม่ได้รับการตรวจสอบเทียบกับ **สถาปัตยกรรมดัชนีบล็อกเชนที่ได้รับการรับรอง** ห้าชั้น (ขั้นต่ำ CMM ระดับ 3)  
+1. **บังคับการตรวจสอบบัญชีแยกประเภทในการบริหารความเสี่ยงองค์กร (ERM)**: บังคับใช้นโยบายที่ว่าไม่มีแพลตฟอร์มบัญชีแยกประเภทแบบกระจายใด, ส่วนตัว สาธารณะ หรือกลุ่มพันธมิตร, จะถูกปรับใช้สำหรับฟังก์ชันที่สำคัญหรือจำเป็น (CIF) โดยไม่ได้รับการตรวจสอบเทียบกับ **สถาปัตยกรรมดัชนีบล็อกเชนที่ได้รับการรับรอง** ห้าชั้น (ขั้นต่ำ CMM ระดับ 3)  
 2. **บูรณาการบล็อกเชนเป็นกระดูกสันหลังหลักฐาน AI ตาม ISO 42001**: สั่งการ Chief Risk Officer และสถาปนิก AI หลักให้บูรณาการแบบจำลองการเรียนรู้ของเครื่องที่มีผลกระทบสูงทั้งหมดกับบล็อกเชนที่ได้รับการรับรอง สร้างทะเบียนการตรวจสอบที่ทนต่อการปลอมแปลงของเวอร์ชันแบบจำลอง น้ำหนัก อินพุต และการตัดสินใจ  
 3. **ตรวจสอบห่วงโซ่อุปทานของโหนดตรวจสอบ (DORA มาตรา 30)**: กำหนดให้ฝ่ายจัดซื้อตรวจสอบนิติบุคคลบุคคลที่สามทั้งหมดที่โฮสต์โหนดตรวจสอบหรือจัดการโฮสติ้งคลาวด์สำหรับเครือข่าย DLT บังคับมาตรฐานความปลอดภัยไซเบอร์และความยืดหยุ่นเชิงปฏิบัติการเดียวกันกับที่ใช้กับโหนดคลาวด์ภายในของธนาคาร  
 4. **จัดแนวสถาปัตยกรรมบัญชีแยกประเภทกับ CPMI-IOSCO และ BCBS 239**: สั่งการทีมวิศวกรรมแพลตฟอร์มให้จัดแนวเทเลเมทรีเอาต์พุตของบัญชีแยกประเภทโดยตรงกับข้อกำหนดการรายงานข้อมูล **BCBS 239** และรับประกันว่าพารามิเตอร์ฉันทามติและความเป็นที่สุดของการชำระบัญชีสอดคล้องอย่างเคร่งครัดกับ **หลักการ 8 และ 9 ของ CPMI-IOSCO**
@@ -230,8 +230,8 @@ sequenceDiagram
 
 * คณะกรรมการบาเซิลว่าด้วยการกำกับดูแลธนาคาร (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. บาเซิล: ธนาคารเพื่อการชำระหนี้ระหว่างประเทศ. มีที่: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures และ Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. บาเซิล: ธนาคารเพื่อการชำระหนี้ระหว่างประเทศ. มีที่: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* หน่วยงานธนาคารยุโรป (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. ปารีส: EBA. มีที่: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* หน่วยงานธนาคารยุโรป (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. ปารีส: EBA. มีที่: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * รัฐสภายุโรปและคณะมนตรีแห่งสหภาพยุโรป, 2022. *ระเบียบ (EU) 2022/2554 ว่าด้วยความยืดหยุ่นเชิงปฏิบัติการดิจิทัลสำหรับภาคการเงิน (DORA)*. บรัสเซลส์: ราชกิจจานุเบกษาของสหภาพยุโรป. มีที่: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. เจนีวา: องค์การระหว่างประเทศว่าด้วยการมาตรฐาน. มีที่: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* คณะกรรมการวิชาการ ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. เจนีวา: องค์การระหว่างประเทศว่าด้วยการมาตรฐาน. มีที่: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. เจนีวา: องค์การระหว่างประเทศว่าด้วยการมาตรฐาน. มีที่: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* คณะกรรมการวิชาการ ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. เจนีวา: องค์การระหว่างประเทศว่าด้วยการมาตรฐาน. มีที่: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. เกเธอส์เบิร์ก: U.S. Department of Commerce. มีที่: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

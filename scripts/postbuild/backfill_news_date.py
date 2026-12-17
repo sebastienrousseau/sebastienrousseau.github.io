@@ -5,16 +5,16 @@
 """Backfill ``news_publication_date:`` into build-copy posts that lack one.
 
 Why: ssg's news-sitemap generator reads ``news_publication_date`` and, when
-the field is blank, falls back to **the current time** — stamping a build
+the field is blank, falls back to **the current time**: stamping a build
 timestamp onto an article as its publication date, which for a news sitemap
 is precisely the wrong thing to get wrong (issue #433).
 
 Measured on this corpus: 3,640 dated posts, of which only 141 declare the
-field. The remaining 3,499 produced one warning each per build —
+field. The remaining 3,499 produced one warning each per build:
 
     news_sitemap: field 'news_publication_date' could not parse date ""
 
-— 3,556 lines in a 6.3 MB log, which is enough noise to bury a real warning.
+3,556 lines in a 6.3 MB log, which is enough noise to bury a real warning.
 
 It causes no bad output *today* only because the sitemaps are recency-filtered
 and currently empty; the moment anything publishes inside the 48-hour window
@@ -28,7 +28,7 @@ stays untouched (ADR-0003).
 Deterministic by construction: the value is a pure function of the post's own
 ``date:``, never of the clock. Two builds of one commit therefore produce
 identical output, which the byte-identical rebuild gate requires. The time of
-day is fixed at 00:00:00 +0000 because a long-form date carries none — an
+day is fixed at 00:00:00 +0000 because a long-form date carries none, an
 honest floor rather than a fabricated hour.
 
 Idempotent: a post that already declares the field is left exactly as-is.
@@ -44,7 +44,7 @@ from pathlib import Path
 
 # The corpus uses BOTH "July 1, 2026" and "Jul 01, 2026". They look alike
 # enough that a survey regex counts them as one shape, and a parser accepting
-# only the full name silently skips 539 posts — every one of which then keeps
+# only the full name silently skips 539 posts: every one of which then keeps
 # the build-time fallback this script exists to remove. The same full/short
 # split is documented in fix_locale_date_frontmatter's MONTHS set.
 # ISO and RFC 2822 are accepted too so a post that adopts either still works.

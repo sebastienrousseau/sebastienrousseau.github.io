@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Empleada de oficina con asistente de voz y portátil — símbolo de los mensajes interbancarios estructurados y legibles por máquina que la automatización de pacs.008 vuelve programables"
+banner_alt: "Empleada de oficina con asistente de voz y portátil: símbolo de los mensajes interbancarios estructurados y legibles por máquina que la automatización de pacs.008 vuelve programables"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Cerrar la brecha entre los datos financieros heredados y la mensajería interbancaria estructurada mediante un pipeline Python auditable y validado contra esquema.
 
-La referencia de código abierto de este artículo es [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — librería Python de código abierto"). El repositorio se posiciona como una librería Python para automatizar los mensajes XML ISO 20022 pacs.008 FI-to-FI de transferencia de crédito de cliente.
+La referencia de código abierto de este artículo es [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: librería Python de código abierto"). El repositorio se posiciona como una librería Python para automatizar los mensajes XML ISO 20022 pacs.008 FI-to-FI de transferencia de crédito de cliente.
 
 ## Por qué este proyecto de código abierto importa en 2026
 
@@ -305,7 +305,7 @@ Pacs008 incluye validadores integrados para Bank Identifier Codes (BIC) e Identi
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Pagos mayoristas globales en 2026: ISO 20022, renovación RTGS y la economía de la interoperabilidad" tabindex="-1"><img alt="Mapa de la arquitectura mundial de pagos mayoristas en 2026 con ISO 20022, renovación RTGS, corredores transfronterizos, ventanas de liquidez y pilotos de liquidación DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Pagos mayoristas globales en 2026: ISO 20022, renovación RTGS y la economía de la interoperabilidad</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="La IA como sistema operativo de los pagos: fraude, enrutamiento, resiliencia y cumplimiento en 2026" tabindex="-1"><img alt="Diagrama del sistema operativo de IA para pagos con scoring de fraude, enrutamiento multi-vía, previsión de liquidez, dato ISO 20022, cribado de cumplimiento y reparación de excepciones" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">La IA como sistema operativo de los pagos: fraude, enrutamiento, resiliencia y cumplimiento en 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="La fecha límite de pacs.008 de noviembre de 2026 sobre dirección estructurada: una vista a seis meses" tabindex="-1"><img alt="Diagrama de dirección estructurada ISO 20022 pacs.008 — campos del mensaje de pago transfronterizo con TwnNm y Ctry destacados" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">La fecha límite de pacs.008 de noviembre de 2026 sobre dirección estructurada: una vista a seis meses</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="La fecha límite de pacs.008 de noviembre de 2026 sobre dirección estructurada: una vista a seis meses" tabindex="-1"><img alt="Diagrama de dirección estructurada ISO 20022 pacs.008: campos del mensaje de pago transfronterizo con TwnNm y Ctry destacados" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">La fecha límite de pacs.008 de noviembre de 2026 sobre dirección estructurada: una vista a seis meses</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

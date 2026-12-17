@@ -12,7 +12,7 @@ keywords: "distribución quântica de claves, QKD, segurança quântica, banca, 
 
 ![HSBC From the Docks][00].class=\"img-fluid clearfix fade-in\"
 
-La industria bancária e financeira atraviesa uma transformação revolucionária em segurança de dados, impulsionada por a emergencia de a distribución quântica de claves (QKD — Quantum Key Distribution). Esta innovación revolucionária, fundada em os principios de a mecánica quântica, oferece uma segurança sem parangón para a transmissão de dados, lo que a convierte em um game-changer para o sector.
+La industria bancária e financeira atraviesa uma transformação revolucionária em segurança de dados, impulsionada por a emergencia de a distribución quântica de claves (QKD: Quantum Key Distribution). Esta innovación revolucionária, fundada em os principios de a mecánica quântica, oferece uma segurança sem parangón para a transmissão de dados, lo que a convierte em um game-changer para o sector.
 
 A medida que as soluções digitais se generalizan em o sector financeiro, são esenciales medidas de segurança robustas para proteger os dados sensibles do acceso no autorizado e a manipulación. Los métodos de criptografia tradicionais ya no bastan, pues o advenimiento de os computadores quânticos amenaza com volverlos obsoletos.
 

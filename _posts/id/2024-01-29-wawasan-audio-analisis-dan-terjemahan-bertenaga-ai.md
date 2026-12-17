@@ -37,11 +37,11 @@ Artikel ini menjelaskan arsitektur teknis tiap tahap pipeline, kontrak API Azure
 
 Pipeline memiliki lima tahap terpisah:
 
-1. **Upload** — pengguna mengirim file audio melalui antarmuka web CherryPy. CherryPy menyimpan file di direktori sementara dan mengembalikan job ID.
-2. **Transkripsi** — Audio Analyser mengirim file ke Azure Batch Transcription REST API. Karena batch transcription bersifat asinkron, aplikasi melakukan polling endpoint status job pada interval tertentu dan menunggu state `Succeeded` sebelum melanjutkan.
-3. **NLP** — teks transkrip mentah diteruskan ke Azure AI Language untuk ekstraksi key phrase, NER, analisis sentimen, dan deteksi bahasa.
-4. **Terjemahan** (opsional) — jika bahasa target ditentukan, transkrip dikirim ke Azure Translator, lalu analisis NLP dijalankan ulang pada teks terjemahan.
-5. **Output** — hasil ditulis ke format output yang dipilih (JSON, TXT, atau SQLite) dan ditampilkan di UI web CherryPy.
+1. **Upload**: pengguna mengirim file audio melalui antarmuka web CherryPy. CherryPy menyimpan file di direktori sementara dan mengembalikan job ID.
+2. **Transkripsi**: Audio Analyser mengirim file ke Azure Batch Transcription REST API. Karena batch transcription bersifat asinkron, aplikasi melakukan polling endpoint status job pada interval tertentu dan menunggu state `Succeeded` sebelum melanjutkan.
+3. **NLP**: teks transkrip mentah diteruskan ke Azure AI Language untuk ekstraksi key phrase, NER, analisis sentimen, dan deteksi bahasa.
+4. **Terjemahan** (opsional): jika bahasa target ditentukan, transkrip dikirim ke Azure Translator, lalu analisis NLP dijalankan ulang pada teks terjemahan.
+5. **Output**: hasil ditulis ke format output yang dipilih (JSON, TXT, atau SQLite) dan ditampilkan di UI web CherryPy.
 
 Satu-satunya dependensi runtime di luar Python standard library adalah `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, dan `cherrypy`. Semua kredensial Azure dibaca dari environment variables.
 
@@ -67,11 +67,11 @@ Payload minimal untuk pengiriman job:
 
 Array respons `recognizedPhrases` berisi satu objek untuk tiap ujaran yang dikenali. Setiap entri mencakup:
 
-- `nBest[0].confidence` — float antara 0 dan 1
-- `nBest[0].lexical` — kata mentah sebagaimana diucapkan
-- `nBest[0].itn` — bentuk inverse-text-normalised, dengan angka, tanggal, dan mata uang diperluas
-- `nBest[0].display` — format untuk dibaca, dengan tanda baca
-- `speaker` — ID pembicara berupa integer ketika diarization diaktifkan
+- `nBest[0].confidence`: float antara 0 dan 1
+- `nBest[0].lexical`: kata mentah sebagaimana diucapkan
+- `nBest[0].itn`: bentuk inverse-text-normalised, dengan angka, tanggal, dan mata uang diperluas
+- `nBest[0].display`: format untuk dibaca, dengan tanda baca
+- `speaker`: ID pembicara berupa integer ketika diarization diaktifkan
 
 Fine-tuning **Custom Speech** tersedia untuk kosakata khusus domain. Mengunggah pronunciation lexicon atau adaptation corpus, yaitu kumpulan kalimat teks yang mewakili domain, menyesuaikan model bahasa dan dapat secara substansial mengurangi WER pada konten khusus seperti istilah finansial atau jargon medis.
 
@@ -176,9 +176,9 @@ Ya. Terjemahan adalah tahap pipeline opsional yang dikendalikan oleh flag CLI `-
 
 ## Referensi
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — alat analitik ucapan berbasis Azure"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: alat analitik ucapan berbasis Azure"

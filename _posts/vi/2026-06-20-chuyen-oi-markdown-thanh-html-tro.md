@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hình học kiến trúc dưới ánh sáng cấu trúc — biểu trưng cho vai trò của HTML Generator như một pipeline biên dịch Markdown sang HTML được kiểm soát tại giai đoạn biên dịch, phục vụ hạ tầng xuất bản an toàn, tuân thủ chuẩn trợ năng và tối ưu SEO"
+banner_alt: "Hình học kiến trúc dưới ánh sáng cấu trúc: biểu trưng cho vai trò của HTML Generator như một pipeline biên dịch Markdown sang HTML được kiểm soát tại giai đoạn biên dịch, phục vụ hạ tầng xuất bản an toàn, tuân thủ chuẩn trợ năng và tối ưu SEO"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator là thư viện Rust thuần túy chuyển đổi Markdown thành HTML tuân thủ WCAG, tối ưu SEO và nhúng JSON-LD — trợ năng-như-mã, hỗ trợ MathML và Mermaid, thực thi trong sandbox WebAssembly để xuất bản doanh nghiệp an toàn."
+description: "HTML Generator là thư viện Rust thuần túy chuyển đổi Markdown thành HTML tuân thủ WCAG, tối ưu SEO và nhúng JSON-LD: trợ năng-như-mã, hỗ trợ MathML và Mermaid, thực thi trong sandbox WebAssembly để xuất bản doanh nghiệp an toàn."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator là thư viện Rust thuần túy chuyển đổi Markdown thành HTML tuân thủ WCAG, tối ưu SEO và nhúng JSON-LD — trợ năng-như-mã, hỗ trợ MathML và Mermaid, thực thi trong sandbox WebAssembly để xuất bản doanh nghiệp an toàn."
+item_description: "HTML Generator là thư viện Rust thuần túy chuyển đổi Markdown thành HTML tuân thủ WCAG, tối ưu SEO và nhúng JSON-LD: trợ năng-như-mã, hỗ trợ MathML và Mermaid, thực thi trong sandbox WebAssembly để xuất bản doanh nghiệp an toàn."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator là thư viện Rust thuần túy chuyển đổi Markdown thành HTML tuân thủ WCAG, tối ưu SEO và nhúng JSON-LD — trợ năng-như-mã, hỗ trợ MathML và Mermaid, thực thi trong sandbox WebAssembly để xuất bản doanh nghiệp an toàn."
+twitter_description: "HTML Generator là thư viện Rust thuần túy chuyển đổi Markdown thành HTML tuân thủ WCAG, tối ưu SEO và nhúng JSON-LD: trợ năng-như-mã, hỗ trợ MathML và Mermaid, thực thi trong sandbox WebAssembly để xuất bản doanh nghiệp an toàn."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo của Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator là trình biên dịch Markdown sang HTML thuần Rust, thực thi chuẩn WCAG 2.1 AA tại thời điểm biên dịch, tự động nhúng JSON-LD tuân thủ schema, kết xuất MathML và Mermaid SVG nguyên bản, đồng thời cô lập quá trình phân tích cú pháp trong sandbox WebAssembly — biến xuất bản tài liệu thành một mặt phẳng kiểm soát được kiểm định tại biên dịch, đạt chuẩn nghĩa vụ ủy thác về trợ năng, SEO và bảo mật ICT.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator là trình biên dịch Markdown sang HTML thuần Rust, thực thi chuẩn WCAG 2.1 AA tại thời điểm biên dịch, tự động nhúng JSON-LD tuân thủ schema, kết xuất MathML và Mermaid SVG nguyên bản, đồng thời cô lập quá trình phân tích cú pháp trong sandbox WebAssembly: biến xuất bản tài liệu thành một mặt phẳng kiểm soát được kiểm định tại biên dịch, đạt chuẩn nghĩa vụ ủy thác về trợ năng, SEO và bảo mật ICT.</p>
 <p class="post-lead-heading"><strong>Điểm cốt yếu</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Câu trả lời nhanh.</strong> HTML Generator là gì trong một câu?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Năm 2026, nội dung web được tiêu thụ không kém bởi các trình thu thập tìm kiếm AI, công cụ tìm kiếm hỗ trợ LLM và pipeline Retrieval-Augmented Generation (RAG) so với người đọc thông thường. HTML phẳng hoặc bị lỗi cấu trúc cản trở khả năng nhận diện của máy, trong khi việc không tuân thủ các quy định toàn cầu nghiêm ngặt như [Đạo luật Trợ năng Châu Âu (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) và [ADA Title III của Hoa Kỳ](https://www.ada.gov/topics/title-iii/) hiện đã là trách nhiệm dân sự rõ ràng. [HTML Generator](https://github.com/sebastienrousseau/html-generator) là thư viện Rust hiệu năng cao được thiết kế để lấp những lỗ hổng đó — tại trình biên dịch, không phải bằng bản vá sau triển khai.
+Năm 2026, nội dung web được tiêu thụ không kém bởi các trình thu thập tìm kiếm AI, công cụ tìm kiếm hỗ trợ LLM và pipeline Retrieval-Augmented Generation (RAG) so với người đọc thông thường. HTML phẳng hoặc bị lỗi cấu trúc cản trở khả năng nhận diện của máy, trong khi việc không tuân thủ các quy định toàn cầu nghiêm ngặt như [Đạo luật Trợ năng Châu Âu (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) và [ADA Title III của Hoa Kỳ](https://www.ada.gov/topics/title-iii/) hiện đã là trách nhiệm dân sự rõ ràng. [HTML Generator](https://github.com/sebastienrousseau/html-generator) là thư viện Rust hiệu năng cao được thiết kế để lấp những lỗ hổng đó: tại trình biên dịch, không phải bằng bản vá sau triển khai.
 
 ## Câu trả lời nhanh
 
-**HTML Generator là gì trong một câu?** HTML Generator là trình biên dịch Markdown sang HTML thuần Rust, mã nguồn mở, thực thi chuẩn [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) tại thời điểm biên dịch, tự động tạo các mốc ngữ nghĩa và thuộc tính ARIA, nhúng metadata [JSON-LD](https://json-ld.org/) tuân thủ schema từ YAML front matter, kết xuất sơ đồ Mermaid và toán học sang SVG trợ năng và MathML, đồng thời chạy trong sandbox [WebAssembly](https://webassembly.org/) — biến xuất bản doanh nghiệp thành mặt phẳng kiểm soát được kiểm định tại biên dịch, đạt chuẩn nghĩa vụ ủy thác.
+**HTML Generator là gì trong một câu?** HTML Generator là trình biên dịch Markdown sang HTML thuần Rust, mã nguồn mở, thực thi chuẩn [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) tại thời điểm biên dịch, tự động tạo các mốc ngữ nghĩa và thuộc tính ARIA, nhúng metadata [JSON-LD](https://json-ld.org/) tuân thủ schema từ YAML front matter, kết xuất sơ đồ Mermaid và toán học sang SVG trợ năng và MathML, đồng thời chạy trong sandbox [WebAssembly](https://webassembly.org/): biến xuất bản doanh nghiệp thành mặt phẳng kiểm soát được kiểm định tại biên dịch, đạt chuẩn nghĩa vụ ủy thác.
 
 ## Tóm tắt điều hành
 
-Kết xuất Markdown trông có vẻ đơn giản. HTML đạt chuẩn xuất bản doanh nghiệp là bài toán tuân thủ. Tháng 6 năm 2026, mọi điểm tiếp xúc doanh nghiệp — cổng quan hệ nhà đầu tư, hồ sơ quy định, tài liệu khách hàng, tài liệu tham chiếu API, kho marketing — đều được phân tích bởi cả người và máy. Hai áp lực va chạm trên mỗi trang: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) và [ADA Title III](https://www.ada.gov/topics/title-iii/) biến trợ năng thành rủi ro pháp lý cấp hội đồng quản trị, trong khi ingestion AI và pipeline RAG ưu tiên đầu ra có cấu trúc, có thể đọc bằng máy. Các thư viện Markdown tiêu chuẩn tạo ra HTML phẳng, không vượt qua được cả hai cổng kiểm soát này. HTML Generator xử lý việc tạo tài liệu như một pipeline được kiểm định tại biên dịch: xác thực WCAG là lỗi biên dịch, JSON-LD đến từ YAML front matter mà không cần đánh dấu thủ công, MathML và Mermaid kết xuất có trợ năng, và toàn bộ engine được phát hành dưới dạng đích WebAssembly để phân tích tài liệu không tin cậy luôn được sandbox khỏi máy chủ.
+Kết xuất Markdown trông có vẻ đơn giản. HTML đạt chuẩn xuất bản doanh nghiệp là bài toán tuân thủ. Tháng 6 năm 2026, mọi điểm tiếp xúc doanh nghiệp (cổng quan hệ nhà đầu tư, hồ sơ quy định, tài liệu khách hàng, tài liệu tham chiếu API, kho marketing) đều được phân tích bởi cả người và máy. Hai áp lực va chạm trên mỗi trang: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) và [ADA Title III](https://www.ada.gov/topics/title-iii/) biến trợ năng thành rủi ro pháp lý cấp hội đồng quản trị, trong khi ingestion AI và pipeline RAG ưu tiên đầu ra có cấu trúc, có thể đọc bằng máy. Các thư viện Markdown tiêu chuẩn tạo ra HTML phẳng, không vượt qua được cả hai cổng kiểm soát này. HTML Generator xử lý việc tạo tài liệu như một pipeline được kiểm định tại biên dịch: xác thực WCAG là lỗi biên dịch, JSON-LD đến từ YAML front matter mà không cần đánh dấu thủ công, MathML và Mermaid kết xuất có trợ năng, và toàn bộ engine được phát hành dưới dạng đích WebAssembly để phân tích tài liệu không tin cậy luôn được sandbox khỏi máy chủ.
 
 ## Điểm cốt yếu
 
-- **Trợ năng-như-mã là tiêu chuẩn mới.** EAA bắt buộc trợ năng cho các dịch vụ kỹ thuật số tiêu dùng. HTML Generator đánh giá cây tài liệu tại thời điểm biên dịch, tự động tạo các mốc ngữ nghĩa và thuộc tính ARIA — ít sửa lỗi sau triển khai hơn, ít ngân sách khắc phục hơn, không có alt-text thiếu nào xuất hiện trên môi trường production.
+- **Trợ năng-như-mã là tiêu chuẩn mới.** EAA bắt buộc trợ năng cho các dịch vụ kỹ thuật số tiêu dùng. HTML Generator đánh giá cây tài liệu tại thời điểm biên dịch, tự động tạo các mốc ngữ nghĩa và thuộc tính ARIA: ít sửa lỗi sau triển khai hơn, ít ngân sách khắc phục hơn, không có alt-text thiếu nào xuất hiện trên môi trường production.
 - **Dữ liệu có cấu trúc cho khám phá AI.** Tìm kiếm hiện đại và RAG phụ thuộc vào metadata có thể đọc bằng máy. Trình biên dịch phân tích YAML front matter và nhúng [JSON-LD tuân thủ Schema.org](https://schema.org/) trực tiếp vào phần head tài liệu, giúp nội dung được diễn giải đầy đủ bởi [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) và các trình thu thập hỗ trợ LLM.
-- **Xuất sắc trong nội dung kỹ thuật.** Xuất bản kỹ thuật không phải văn bản phẳng. HTML Generator biên dịch phần mở rộng toán học Markdown thô thành [MathML](https://www.w3.org/Math/) trợ năng, và kết xuất sơ đồ [Mermaid.js](https://mermaid.js.org/) sang SVG responsive — cả hai đều bảo toàn cấu trúc tuân thủ WCAG thay vì giảm xuống hình ảnh mờ đục.
-- **Sandbox WebAssembly.** Phân tích cú pháp Markdown không tin cậy là rủi ro bảo mật. Bằng cách nhắm đích [WASM](https://webassembly.org/), HTML Generator thực thi trong sandbox cô lập, ngăn chặn việc thực thi mã tùy ý và bảo vệ hệ thống máy chủ — đáp ứng trực tiếp nghĩa vụ bảo mật ICT theo [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
+- **Xuất sắc trong nội dung kỹ thuật.** Xuất bản kỹ thuật không phải văn bản phẳng. HTML Generator biên dịch phần mở rộng toán học Markdown thô thành [MathML](https://www.w3.org/Math/) trợ năng, và kết xuất sơ đồ [Mermaid.js](https://mermaid.js.org/) sang SVG responsive: cả hai đều bảo toàn cấu trúc tuân thủ WCAG thay vì giảm xuống hình ảnh mờ đục.
+- **Sandbox WebAssembly.** Phân tích cú pháp Markdown không tin cậy là rủi ro bảo mật. Bằng cách nhắm đích [WASM](https://webassembly.org/), HTML Generator thực thi trong sandbox cô lập, ngăn chặn việc thực thi mã tùy ý và bảo vệ hệ thống máy chủ: đáp ứng trực tiếp nghĩa vụ bảo mật ICT theo [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
 - **Bảo vệ nghĩa vụ ủy thác cho hội đồng quản trị.** Vi phạm kỹ thuật đã leo thang vào phòng họp hội đồng. Chuẩn hóa trên engine HTML được kiểm định tại biên dịch bảo vệ giám đốc và ban lãnh đạo cấp cao khỏi trách nhiệm dân sự và pháp lý cá nhân theo DORA, EAA và ADA Title III.
 
 **Đọc thêm:** [Tại Sao YAML Cần Stack Rust An Toàn Hơn Cho AI, MCP và Hạ Tầng Tài Chính Năm 2026](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), Static Site Generator Bảo Mật Mặc Định Cho Xuất Bản Trong Kỷ Nguyên AI Năm 2026, [CloudCDN: Thiết Kế Mã Nguồn Mở Cho Edge AI-Native Năm 2026](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ Kết xuất Markdown trông có vẻ đơn giản. HTML đạt chuẩn xuất b
 
 Kho web doanh nghiệp, thư viện tài liệu và trung tâm hỗ trợ sản phẩm là các điểm tiếp xúc kỹ thuật số cốt yếu. Hiện chúng chịu hai áp lực cường độ cao, giao nhau.
 
-Áp lực thứ nhất là **ingestion AI và khả năng khám phá**. Nội dung ngày càng được xử lý bởi các mô hình ngôn ngữ lớn và pipeline Retrieval-Augmented Generation. HTML phẳng hoặc bị lỗi cấu trúc gây nhầm lẫn cho trình thu thập, khiến nghiên cứu và tài liệu doanh nghiệp trở nên vô hình với các mô hình tìm kiếm hiện đại — bao gồm [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), duyệt web [ChatGPT](https://chat.openai.com/) và các agent RAG doanh nghiệp.
+Áp lực thứ nhất là **ingestion AI và khả năng khám phá**. Nội dung ngày càng được xử lý bởi các mô hình ngôn ngữ lớn và pipeline Retrieval-Augmented Generation. HTML phẳng hoặc bị lỗi cấu trúc gây nhầm lẫn cho trình thu thập, khiến nghiên cứu và tài liệu doanh nghiệp trở nên vô hình với các mô hình tìm kiếm hiện đại: bao gồm [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), duyệt web [ChatGPT](https://chat.openai.com/) và các agent RAG doanh nghiệp.
 
 Áp lực thứ hai là **luật trợ năng toàn cầu nghiêm ngặt**. Theo [Đạo luật Trợ năng Châu Âu](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (áp dụng đầy đủ từ tháng 6 năm 2025) và [ADA Title III của Hoa Kỳ](https://www.ada.gov/topics/title-iii/), các nền tảng xuất bản doanh nghiệp phải đảm bảo trợ năng kỹ thuật số hoàn chỉnh. Không đáp ứng [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) không còn là lỗi kỹ thuật; đó là trách nhiệm dân sự và pháp lý đã tạo ra các khoản giải quyết hàng triệu đô la.
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) giải quyết cả hai áp lực trực tiếp. Đây là thư viện Rust thread-safe được thiết kế để chuyển đổi Markdown thành HTML trợ năng, tối ưu SEO và có cấu trúc. Bằng cách xử lý việc tạo tài liệu như một pipeline được kiểm định tại biên dịch, engine mang lại **Return on Resilience (RoR)** cao — bảo vệ bảng cân đối kế toán khỏi kiện tụng về trợ năng trong khi tối đa hóa khả năng đọc bằng máy cho khám phá AI.
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) giải quyết cả hai áp lực trực tiếp. Đây là thư viện Rust thread-safe được thiết kế để chuyển đổi Markdown thành HTML trợ năng, tối ưu SEO và có cấu trúc. Bằng cách xử lý việc tạo tài liệu như một pipeline được kiểm định tại biên dịch, engine mang lại **Return on Resilience (RoR)** cao: bảo vệ bảng cân đối kế toán khỏi kiện tụng về trợ năng trong khi tối đa hóa khả năng đọc bằng máy cho khám phá AI.
 
 ## 02. Góc Nhìn Kiến Trúc HTML Generator 2026
 
@@ -183,7 +183,7 @@ HTML phẳng thường thiếu ba điều.
 2. **Ngữ nghĩa bảng rõ ràng.** Bảng Markdown tiêu chuẩn hiếm khi được kết xuất với phạm vi `<th>` và thuộc tính `<tbody>` đúng theo yêu cầu phân tích trợ năng.
 3. **Metadata có thể đọc bằng máy.** HTML tiêu chuẩn thiếu các hook JSON-LD mà các nền tảng tìm kiếm AI hiện đại và hệ thống ingestion RAG phụ thuộc vào.
 
-HTML Generator giải quyết điều này bằng cách phân tích Markdown thành **Abstract Syntax Tree (AST)**. Engine đánh giá cấu trúc tài liệu trước khi phát ra HTML, xác thực lồng ghép tiêu đề, nhúng các thuộc tính ARIA phù hợp và khẳng định rằng mọi tài sản phương tiện đều mang văn bản thay thế — biến trợ năng từ kiểm tra thủ công thành bất biến được đảm bảo tại thời điểm biên dịch.
+HTML Generator giải quyết điều này bằng cách phân tích Markdown thành **Abstract Syntax Tree (AST)**. Engine đánh giá cấu trúc tài liệu trước khi phát ra HTML, xác thực lồng ghép tiêu đề, nhúng các thuộc tính ARIA phù hợp và khẳng định rằng mọi tài sản phương tiện đều mang văn bản thay thế: biến trợ năng từ kiểm tra thủ công thành bất biến được đảm bảo tại thời điểm biên dịch.
 
 ## 05. Thiết Kế Pipeline Biên Dịch Trợ Năng Như Mã
 
@@ -223,19 +223,19 @@ graph TD
 
 Tuân thủ trợ năng và bảo mật web hiện đại là các vấn đề phòng họp hội đồng không thể thương lượng. Ban lãnh đạo cấp cao phải tiếp cận hạ tầng xuất bản qua lăng kính rủi ro pháp lý, bảo toàn tài chính và mức độ phơi nhiễm quy định.
 
-- **Đạo luật Trợ năng Châu Âu (EAA).** Áp đặt các nghĩa vụ tuân thủ ràng buộc pháp lý trực tiếp lên các cổng thông tin kỹ thuật số công cộng và tư nhân. Không tuân thủ có thể dẫn đến hình phạt tài chính nghiêm trọng, kiện tụng dân sự và thu hồi ngay lập tức tài sản khỏi thị trường EU. Bằng cách tích hợp trợ năng-như-mã, hội đồng có thể chứng nhận rằng mã không tuân thủ không thể xuất bản — chuyển khắc phục phản ứng thành lá chắn pháp lý cấu trúc.
+- **Đạo luật Trợ năng Châu Âu (EAA).** Áp đặt các nghĩa vụ tuân thủ ràng buộc pháp lý trực tiếp lên các cổng thông tin kỹ thuật số công cộng và tư nhân. Không tuân thủ có thể dẫn đến hình phạt tài chính nghiêm trọng, kiện tụng dân sự và thu hồi ngay lập tức tài sản khỏi thị trường EU. Bằng cách tích hợp trợ năng-như-mã, hội đồng có thể chứng nhận rằng mã không tuân thủ không thể xuất bản: chuyển khắc phục phản ứng thành lá chắn pháp lý cấu trúc.
 - **DORA Article 6 (Môi trường ICT An toàn).** Thiết lập các quy tắc nghiêm ngặt cho bảo mật môi trường ICT. Bằng cách cô lập biên dịch Markdown trong sandbox WebAssembly, các tổ chức đảm bảo rằng phân tích tài liệu do khách hàng tải lên hoặc luồng từ đối tác không thể phơi bày máy chủ với thực thi mã tùy ý, bảo vệ các cổng ngân hàng quan trọng.
-- **Giảm chi phí kiểm tra tuân thủ.** Tuân thủ trợ năng truyền thống dựa vào các cuộc kiểm tra sau triển khai tốn kém, hồi tố — hàng chục nghìn đô la hàng năm mỗi site. Triển khai xác thực WCAG như một khối tại thời điểm biên dịch loại bỏ các chi phí hồi tố đó, chuyển ngân sách tuân thủ từ phòng thủ sang đổi mới.
+- **Giảm chi phí kiểm tra tuân thủ.** Tuân thủ trợ năng truyền thống dựa vào các cuộc kiểm tra sau triển khai tốn kém, hồi tố: hàng chục nghìn đô la hàng năm mỗi site. Triển khai xác thực WCAG như một khối tại thời điểm biên dịch loại bỏ các chi phí hồi tố đó, chuyển ngân sách tuân thủ từ phòng thủ sang đổi mới.
 
 ## 07. Ý Nghĩa Theo Loại Ngân Hàng / Doanh Nghiệp
 
 ### Ngân hàng Có Tầm Quan Trọng Hệ Thống Toàn Cầu (G-SIB)
 
-Các G-SIB vận hành kho web công cộng đa ngôn ngữ khổng lồ, xuất bản hàng nghìn báo cáo nghiên cứu, công bố quy định và tài liệu quan hệ nhà đầu tư trên nhiều khu vực pháp lý. Thách thức của họ là quy mô và tương đương đa ngôn ngữ. Đích WebAssembly và engine Rust thông lượng cao của HTML Generator cho phép các thư viện nghiên cứu được bản địa hóa quy mô lớn được cập nhật, biên dịch và triển khai toàn cầu trong vài giây — không có độ trễ kết xuất hay hồi quy trợ năng.
+Các G-SIB vận hành kho web công cộng đa ngôn ngữ khổng lồ, xuất bản hàng nghìn báo cáo nghiên cứu, công bố quy định và tài liệu quan hệ nhà đầu tư trên nhiều khu vực pháp lý. Thách thức của họ là quy mô và tương đương đa ngôn ngữ. Đích WebAssembly và engine Rust thông lượng cao của HTML Generator cho phép các thư viện nghiên cứu được bản địa hóa quy mô lớn được cập nhật, biên dịch và triển khai toàn cầu trong vài giây: không có độ trễ kết xuất hay hồi quy trợ năng.
 
 ### Ngân hàng Giao dịch và Doanh nghiệp
 
-Đối với ngân hàng giao dịch, các cổng khách hàng, trung tâm tài liệu và hướng dẫn API cho nhà phát triển là các điểm tiếp xúc kỹ thuật số quan trọng. Biên dịch các tài sản đó qua HTML Generator có nghĩa là các kênh hướng đến khách hàng không có phơi nhiễm XSS, không có vector chiếm quyền phụ thuộc và không có thiếu hụt trợ năng — bảo toàn niềm tin tổ chức và giảm bề mặt kiện tụng.
+Đối với ngân hàng giao dịch, các cổng khách hàng, trung tâm tài liệu và hướng dẫn API cho nhà phát triển là các điểm tiếp xúc kỹ thuật số quan trọng. Biên dịch các tài sản đó qua HTML Generator có nghĩa là các kênh hướng đến khách hàng không có phơi nhiễm XSS, không có vector chiếm quyền phụ thuộc và không có thiếu hụt trợ năng: bảo toàn niềm tin tổ chức và giảm bề mặt kiện tụng.
 
 ### Ngân hàng Khu vực và Fintech
 
@@ -243,7 +243,7 @@ Ngân hàng khu vực và fintech linh hoạt cạnh tranh về trải nghiệm 
 
 ## 08. Lộ Trình Hạ Tầng Xuất Bản
 
-Kho web hướng đến công chúng của doanh nghiệp là thành phần cốt lõi của khả năng phục hồi hoạt động. Dựa vào các engine web dựa trên cơ sở dữ liệu động, chậm, dễ bị tấn công — hoặc tài sản tĩnh chưa ký — là rủi ro kinh doanh không thể chấp nhận được.
+Kho web hướng đến công chúng của doanh nghiệp là thành phần cốt lõi của khả năng phục hồi hoạt động. Dựa vào các engine web dựa trên cơ sở dữ liệu động, chậm, dễ bị tấn công, hoặc tài sản tĩnh chưa ký, là rủi ro kinh doanh không thể chấp nhận được.
 
 Để bảo mật các điểm tiếp xúc kỹ thuật số công cộng và bảo vệ bảng cân đối kế toán khỏi kiện tụng về trợ năng, các giám đốc công nghệ và bảo mật cấp cao nên thực hiện lộ trình rõ ràng.
 
@@ -256,15 +256,15 @@ Kho web hướng đến công chúng của doanh nghiệp là thành phần cố
 
 **HTML Generator thực thi trợ năng như thế nào?**
 
-Engine phân tích HTML Abstract Syntax Tree được tạo ra tại thời điểm biên dịch, đánh giá tài liệu theo quy tắc [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Nếu một quy tắc bị vi phạm — thiếu thuộc tính alt, bỏ qua tiêu đề, điều khiển form không có nhãn — trình biên dịch dừng build, xử lý trợ năng như một bất biến tại thời điểm biên dịch thay vì nhiệm vụ kiểm tra sau triển khai.
+Engine phân tích HTML Abstract Syntax Tree được tạo ra tại thời điểm biên dịch, đánh giá tài liệu theo quy tắc [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Nếu một quy tắc bị vi phạm (thiếu thuộc tính alt, bỏ qua tiêu đề, điều khiển form không có nhãn) trình biên dịch dừng build, xử lý trợ năng như một bất biến tại thời điểm biên dịch thay vì nhiệm vụ kiểm tra sau triển khai.
 
 **Tại sao cô lập WebAssembly quan trọng?**
 
-[WebAssembly](https://webassembly.org/) cho phép engine phân tích Markdown thực thi trong sandbox cô lập, tách biệt khỏi máy chủ. Ngay cả khi một tác nhân thù địch tải lên tài liệu Markdown được chế tạo để khai thác lỗ hổng bộ phân tích, quá trình thực thi bị bẫy — bảo vệ hệ thống máy chủ và thỏa mãn nghĩa vụ bảo mật ICT theo DORA Article 6.
+[WebAssembly](https://webassembly.org/) cho phép engine phân tích Markdown thực thi trong sandbox cô lập, tách biệt khỏi máy chủ. Ngay cả khi một tác nhân thù địch tải lên tài liệu Markdown được chế tạo để khai thác lỗ hổng bộ phân tích, quá trình thực thi bị bẫy: bảo vệ hệ thống máy chủ và thỏa mãn nghĩa vụ bảo mật ICT theo DORA Article 6.
 
 **JSON-LD mang lại lợi ích gì cho khả năng khám phá tìm kiếm năm 2026?**
 
-[JSON-LD](https://json-ld.org/) cung cấp metadata có cấu trúc, có thể đọc bằng máy trong phần head tài liệu. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), trình thu thập Bing và các agent tìm kiếm hỗ trợ LLM xác định tác giả, giấy phép, ngày xuất bản và ngữ cảnh ngữ nghĩa ngay lập tức — bỏ qua sự mơ hồ của HTML tiêu chuẩn và tăng diện tích bề mặt trong khám phá dựa trên AI.
+[JSON-LD](https://json-ld.org/) cung cấp metadata có cấu trúc, có thể đọc bằng máy trong phần head tài liệu. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), trình thu thập Bing và các agent tìm kiếm hỗ trợ LLM xác định tác giả, giấy phép, ngày xuất bản và ngữ cảnh ngữ nghĩa ngay lập tức: bỏ qua sự mơ hồ của HTML tiêu chuẩn và tăng diện tích bề mặt trong khám phá dựa trên AI.
 
 **Đối tượng mục tiêu của HTML Generator là ai?**
 

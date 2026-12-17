@@ -1,7 +1,7 @@
 ---
 title: "BlackRock BRSRV/BSTBL: GENIUS Act i tokenizowany fundusz rynku pieniężnego"
 subtitle: "Jak BlackRock obchodzi zakaz wypłaty zysków przez stablecoiny"
-description: "Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie — tokenizowany fundusz rynku pieniężnego."
+description: "Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie: tokenizowany fundusz rynku pieniężnego."
 date: "May 15, 2026"
 language: "pl-PL"
 locale: "pl_PL"
@@ -12,11 +12,11 @@ keywords: "BlackRock, BRSRV, BSTBL, GENIUS Act, stablecoin, tokenizacja, MMF, fu
 
 ![Schemat struktury BRSRV i BSTBL BlackRock](https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp).class=\"img-fluid clearfix\"
 
-Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie — tokenizowany fundusz rynku pieniężnego.
+Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie: tokenizowany fundusz rynku pieniężnego.
 
 ---
 
-> **TL;DR.** Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie — tokenizowany fundusz rynku pieniężnego.
+> **TL;DR.** Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie: tokenizowany fundusz rynku pieniężnego.
 >
 > **Kluczowe wnioski**
 >
@@ -28,7 +28,7 @@ Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV 
 
 ## Streszczenie
 
-Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie — tokenizowany fundusz rynku pieniężnego.
+Stablecoiny nie mogą wypłacać zysków zgodnie z GENIUS Act. Złożenia BRSRV i BSTBL BlackRock pokazują rozwiązanie: tokenizowany fundusz rynku pieniężnego.
 
 Jak BlackRock obchodzi zakaz wypłaty zysków przez stablecoiny.
 

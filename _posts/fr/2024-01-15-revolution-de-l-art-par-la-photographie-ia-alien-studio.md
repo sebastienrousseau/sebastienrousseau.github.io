@@ -2,7 +2,7 @@
 title: "Alien Studio : mon voyage de la tech à l'art photographique"
 seo_title: "Alien Studio : de la technologie à la photographie d'art"
 subtitle: "Les débuts d'une odyssée technologique"
-description: "Rejoignez-moi sur mon parcours personnel — de Rust, l'IA et le calcul quantique vers la redéfinition de l'art et de la photographie via Alien Studio."
+description: "Rejoignez-moi sur mon parcours personnel : de Rust, l'IA et le calcul quantique vers la redéfinition de l'art et de la photographie via Alien Studio."
 date: "January 15, 2024"
 language: "fr"
 locale: "fr_FR"
@@ -13,13 +13,13 @@ keywords: "parcours tech personnel, découverte Rust, exploration IA, calcul qua
 
 ## Libérer l'innovation artistique via une technologie de pointe
 
-2023 a été une année de transformation et de prise de conscience profondes. Motivé par la curiosité et le désir d'innover, j'ai plongé dans la technologie de pointe — [**Rust ⧉**][06], l'[**IA ⧉**][07] et le [**calcul quantique ⧉**][08]. Mon but n'était pas seulement de comprendre ces domaines complexes, mais d'explorer leur potentiel à façonner des stratégies innovantes.
+2023 a été une année de transformation et de prise de conscience profondes. Motivé par la curiosité et le désir d'innover, j'ai plongé dans la technologie de pointe : [**Rust ⧉**][06], l'[**IA ⧉**][07] et le [**calcul quantique ⧉**][08]. Mon but n'était pas seulement de comprendre ces domaines complexes, mais d'explorer leur potentiel à façonner des stratégies innovantes.
 
 À mesure que j'explorais les rouages du code, des algorithmes et des théories quantiques, mon horizon professionnel s'est élargi exponentiellement. Rust, l'IA et le calcul quantique ont tous apporté de nouvelles idées et élargi ma créativité.
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## Le trio tech — Rust, IA et calcul quantique
+## Le trio tech : Rust, IA et calcul quantique
 
 ### Rust : les fondations d'une ère nouvelle
 

@@ -5,7 +5,7 @@
 
 Leaf render module split from build_case_studies (Phase 4.1). Imports the URL +
 JSON-LD helpers from case_studies_schema, share glyphs from _svg_icons, and
-stdlib only — build_case_studies imports the render entry points back with no
+stdlib only: build_case_studies imports the render entry points back with no
 cycle.
 """
 
@@ -48,7 +48,7 @@ def _render_hero_stage(
     lang: str,
     url_segment: str,
 ) -> str:
-    """FT customer-stories hero — full-bleed photo with overlay text + CTA."""
+    """FT customer-stories hero: full-bleed photo with overlay text + CTA."""
     title = study.get("title", study.get("slug", ""))
     kicker = study.get("kicker", lbl["eyebrow"])
     deck = study.get("pull_quote", "").strip()
@@ -99,7 +99,7 @@ def _render_outcomes_stage(outcomes: list[dict], lbl: dict[str, str]) -> str:
         '<section class="cs-stage cs-outcomes" data-stage '
         f'aria-label="{_esc(lbl["By the numbers"])}">'
         '<div class="cs-stage-row">'
-        + _stage_no(0, lbl["By the numbers"]).replace('<span aria-hidden="true">00 — </span>', "")
+        + _stage_no(0, lbl["By the numbers"]).replace('<span aria-hidden="true">00 · </span>', "")
         + f"<dl>{items}</dl>"
         "</div></section>"
     )
@@ -114,7 +114,7 @@ def _render_quote_stage(quote: str) -> str:
         '<section class="cs-stage cs-quote" data-stage>'
         '<div class="cs-stage-row">'
         f"<blockquote><p>{_esc(q)}</p>"
-        "<cite>— from the case-study brief</cite></blockquote>"
+        "<cite>from the case-study brief</cite></blockquote>"
         "</div></section>"
     )
 
@@ -234,7 +234,7 @@ def _render_cta_stage(lbl: dict[str, str], lang: str) -> str:
         '<div class="cs-stage-row">'
         f'<p class="cs-stage-no">{_esc(lbl.get("Next", "Next")).upper()}</p>'
         f"<h2>{_esc(lbl.get('CTA headline', 'Want this kind of evidence in your bank?'))}</h2>"
-        f"<p>{_esc(lbl.get('CTA body', 'Architecture reviews, post-quantum migration plans, treasury-API programmes — all signed, all verifiable.'))}</p>"
+        f"<p>{_esc(lbl.get('CTA body', 'Architecture reviews, post-quantum migration plans, treasury-API programmes: all signed, all verifiable.'))}</p>"
         f'<a class="cs-cta-btn" href="{contact}">'
         f"{_esc(lbl.get('Get in touch', 'Get in touch'))}"
         "</a>"
@@ -340,7 +340,7 @@ def _render_body(
     article_slug_map: dict[str, str],
     all_studies: list[dict],
 ) -> str:
-    """Per-study page — FT customer-stories pattern:
+    """Per-study page: FT customer-stories pattern:
     hero (full-bleed photo) → 2-col body (sticky meta rail + prose) →
     CTA closer → more case studies → JSON-LD."""
 
@@ -375,7 +375,7 @@ def _render_index_body(
     lang: str,
     url_segment: str,
 ) -> str:
-    """Hub page — full-bleed hero (uses first study's banner as bg),
+    """Hub page: full-bleed hero (uses first study's banner as bg),
     metrics-bar stage, filter-bar stage, banner-card grid stage, CTA."""
     breadcrumb = _render_breadcrumb(lbl, lang, url_segment)
 
@@ -403,7 +403,7 @@ def _render_index_body(
             (str(len(studies)), lbl["Case studies"]),
             (str(len(categories)), lbl["Categories"]),
             ("19 yrs", lbl.get("Years banking", "Banking + payments")),
-            ("100%", lbl.get("No fabrication", "Verifiable — no fabrication")),
+            ("100%", lbl.get("No fabrication", "Verifiable: no fabrication")),
         )
     )
 
@@ -441,7 +441,7 @@ def _render_index_body(
     filter_bar = (
         '<section class="cs-stage cs-hub-filter" data-stage id="hub-grid">'
         '<div class="cs-stage-row">'
-        # Filter is CSS-only via radio inputs + :has() — no form submission.
+        # Filter is CSS-only via radio inputs + :has(), no form submission.
         # Using <form> here trips pa11y's H32.2 (no submit button); a
         # <div role="search"> carries the same semantics for AT users.
         '<div class="cs-filter-bar" role="search">'

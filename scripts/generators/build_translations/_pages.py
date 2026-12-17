@@ -43,7 +43,7 @@ from ._tags_hub import localise_tags_hub
 # ---------------------------------------------------------------------------
 
 
-def render_home() -> str | None:  # noqa: C901 — orchestrates the FR home fork end-to-end
+def render_home() -> str | None:  # noqa: C901, orchestrates the FR home fork end-to-end
     """Fork ``public/index.html`` (the EN home) to produce
     ``public/fr/index.html`` so the FR landing page mirrors the EN
     structure (hero + projects + quote + paper + latest + experience).
@@ -351,7 +351,7 @@ def render_home() -> str | None:  # noqa: C901 — orchestrates the FR home fork
     # 35-locale reciprocal set is emitted for the home by the postbuild
     # hreflang pass. (Previously this function also appended a 3-entry
     # en/self/x-default block, which the postbuild pass does NOT strip on
-    # the home — unlike the hubs — so the block duplicated en/self/x-default
+    # the home, unlike the hubs, so the block duplicated en/self/x-default
     # on every localized home. Dropping it leaves the postbuild set as the
     # single source of truth.)
     shell = re.sub(
@@ -367,6 +367,9 @@ def render_home() -> str | None:  # noqa: C901 — orchestrates the FR home fork
 # ---------------------------------------------------------------------------
 # Static-page translations (about, papers, projects, topics, tags, …)
 # ---------------------------------------------------------------------------
+
+# A page title's brand suffix, which the breadcrumb leaf leaves out.
+_BRAND_SUFFIX_RE = re.compile(r"\s+[\u00b7\u2014|]\s+Sebastien Rousseau$")
 
 _STATIC_WRAP_RE = re.compile(
     r'(<main\b[^>]*>\s*<div class="wrap[^"]*"[^>]*>)([\s\S]*?)(</div>\s*</main>)',
@@ -430,7 +433,7 @@ def _retitle_static_shell(shell: str, slug: str, cfg: dict[str, str], url_fr: st
     shell = _TW_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
     shell = _TW_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
     shell = _CANONICAL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)
-    # Hero subtitle (<p class="sub">…</p>) is per-page — replace it.
+    # Hero subtitle (<p class="sub">…</p>) is per-page: replace it.
     shell = re.sub(
         r'<p class="sub">[^<]*</p>',
         f'<p class="sub">{_html.escape(subtitle)}</p>',
@@ -473,23 +476,23 @@ def _retitle_app_title(shell: str, cfg: dict[str, str]) -> str:
 def _localise_generated_bodies(shell: str, slug: str) -> str:
     """Swap the generated body copy of /playlists/, /projects/ and /tags/."""
     # /playlists/ carries 39 generated cards, a featured band, five lane
-    # heads, a 7-question FAQ and a device aside — far more body copy
+    # heads, a 7-question FAQ and a device aside: far more body copy
     # than the chrome pass or a curated body can cover. Swap it from the
     # page's own catalogue first, while the EN anchors are still intact.
     if slug == "playlists":
         shell, missed = localize_playlists_page(shell, st.LANG_CODE)
         if missed:
             print(
-                f"build_translations: playlists[{st.LANG_CODE}] — "
+                f"build_translations: playlists[{st.LANG_CODE}]: "
                 f"{len(missed)} anchor(s) not found; first: {missed[0]!r}"
             )
 
     # /projects/ is 1,583 words of page copy in a generated 29-card
-    # layout. Swap the text and keep the markup — see _projects.py.
+    # layout. Swap the text and keep the markup: see _projects.py.
     if slug == "projects":
         shell, problems = localize_projects_page(shell, st.LANG_CODE)
         for problem in problems:
-            print(f"build_translations: projects[{st.LANG_CODE}] — {problem}")
+            print(f"build_translations: projects[{st.LANG_CODE}]: {problem}")
 
     # /tags/ is generated from the taxonomy: swap its names, descriptions
     # and counts from the locale's tags.json (see _tags_hub.py).
@@ -515,7 +518,7 @@ def _patch_breadcrumb_node(node: dict, title: str, url_fr: str) -> bool:
     """Point a two-level BreadcrumbList at the localised home and page."""
     targets: dict[object, tuple[str, str]] = {
         1: (st.I18N_FR.get("Home", "Home"), f"{st.BASE}/"),
-        2: (title.split(" — ")[0], url_fr),
+        2: (_BRAND_SUFFIX_RE.sub("", title), url_fr),
     }
     local = False
     for item in node.get("itemListElement", []):
@@ -646,7 +649,7 @@ def render_static_translation(slug: str) -> str | None:
         # own links to EN articles are rewritten here.
         shell = _replace_static_main_body(shell, rewrite_en_urls(fr_body))
 
-    # EN title + description substitutions FIRST — before chrome runs
+    # EN title + description substitutions FIRST: before chrome runs
     # localize_en_dates() (which would otherwise rewrite "August 2026" →
     # "août 2026" inside an EN description and break the verbatim match).
     shell = rewrite_en_titles_in_text(shell)
@@ -672,7 +675,7 @@ def render_static_translation(slug: str) -> str | None:
         shell, lambda node: _patch_static_node(node, title, description, url_fr)
     )
 
-    # Reciprocal hreflang — strip stale links and emit fresh ones so the
+    # Reciprocal hreflang: strip stale links and emit fresh ones so the
     # language selector's JS resolves 🇬🇧 English to the EN counterpart.
     # Must run AFTER translate_chrome (which calls rewrite_static_links
     # and would rewrite an EN absolute URL → /fr/<slug>/).
@@ -699,7 +702,7 @@ def write_static_translations() -> int:
     for slug in st.STATIC_PAGES_FR:
         page = render_static_translation(slug)
         if page is None:
-            print(f"build_translations: skip static '{slug}' — EN shell missing")
+            print(f"build_translations: skip static '{slug}', EN shell missing")
             continue
         fr_slug_str = st.STATIC_SLUG_FR.get(slug, slug)
         dst = st.OUT / fr_slug_str / "index.html"
@@ -707,7 +710,7 @@ def write_static_translations() -> int:
         dst.write_text(page, encoding="utf-8")
         n += 1
 
-    # Topic sub-pages — clone each /topics/<topic>/ as /<lang>/<topics_slug>/<topic>/.
+    # Topic sub-pages: clone each /topics/<topic>/ as /<lang>/<topics_slug>/<topic>/.
     # build_topics.py emits the EN versions before us; we fork + translate.
     topics_dir = st.PUBLIC / "topics"
     if topics_dir.is_dir():
@@ -727,7 +730,7 @@ def write_static_translations() -> int:
     return n
 
 
-def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901 — topic-page chrome patches
+def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901, topic-page chrome patches
     """Fork an EN /topics/<slug>/ page into /fr/sujets/<slug>/."""
     cfg = st.TOPIC_FR_LABELS.get(
         topic_slug,
@@ -832,7 +835,7 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901 
         1,
     )
 
-    # EN title/description substitutions FIRST — before chrome runs
+    # EN title/description substitutions FIRST: before chrome runs
     # localize_en_dates() which would otherwise break verbatim matches.
     shell = rewrite_en_titles_in_text(shell)
     shell = rewrite_en_descs_in_text(shell)

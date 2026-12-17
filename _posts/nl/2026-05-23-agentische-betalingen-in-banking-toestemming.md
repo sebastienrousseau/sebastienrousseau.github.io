@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "agentische betalingen 2026, AI-agent betalingen, Mastercard Agent Pay, Rabobank AI-betaling, AP2, A2A, x402, MCP, machine payments protocol, betalingsconsent, Regulation E, EFTA, betalingsaansprakelijkheid, verifieerbare intentie, tokenisatie, passkeys, bank-UX, AI-commerce"
 language: "nl"
-excerpt: "Agentische betalingen (agentic payments) zijn in 2026 geen concept meer: Mastercard en Rabobank voerden in Nederland een live-transactie uit waarbij een AI-agent (AI agent) een betaling initieerde via Mastercard Agent Pay zonder ooit kaartdata aan te raken. Cryptografische mandaten in AP2-stijl, x402, A2A, MCP en MPP komen op als protocollaag, terwijl EFTA, Regulation E en het Britse betalingsrecht nog niet zijn aangepast op autonome agenttransacties. Banken hebben nu een architectuur voor toestemming, identiteit en aansprakelijkheid nodig die bewijs vóór afwikkeling produceert — geen retrospectieve geschilverdediging."
+excerpt: "Agentische betalingen (agentic payments) zijn in 2026 geen concept meer: Mastercard en Rabobank voerden in Nederland een live-transactie uit waarbij een AI-agent (AI agent) een betaling initieerde via Mastercard Agent Pay zonder ooit kaartdata aan te raken. Cryptografische mandaten in AP2-stijl, x402, A2A, MCP en MPP komen op als protocollaag, terwijl EFTA, Regulation E en het Britse betalingsrecht nog niet zijn aangepast op autonome agenttransacties. Banken hebben nu een architectuur voor toestemming, identiteit en aansprakelijkheid nodig die bewijs vóór afwikkeling produceert: geen retrospectieve geschilverdediging."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "nl_NL"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Agentische betalingen in banking 2026: toestemming en aansprakelijkheid"
 short_name: "sebastienrousseau"
-subtitle: "Agentische betalingen verschuiven de betalings-UX van menselijke kliks naar gedelegeerde, begrensde en auditeerbare AI-uitvoering — banken moeten toestemming, authenticatie, geschilafhandeling en aansprakelijkheid herontwerpen."
+subtitle: "Agentische betalingen verschuiven de betalings-UX van menselijke kliks naar gedelegeerde, begrensde en auditeerbare AI-uitvoering: banken moeten toestemming, authenticatie, geschilafhandeling en aansprakelijkheid herontwerpen."
 tags: "agentische betalingen, AI betalingen, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, verifieerbare intentie, toestemming, aansprakelijkheid, Regulation E, EFTA, tokenisatie, passkeys, bank-UX, banking-innovatie, ISO 20022, DORA, post-kwantumcryptografie, quantum computing, AI, stablecoins, getokeniseerde deposito's, grensoverschrijdende betalingen"
 theme-color: "0, 83, 191"
 title: "Agentische betalingen in banking: toestemming en aansprakelijkheid 2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "De blauwdruk voor agentische betalingen in 2026 — toestemmingsmandaten, verifieerbare intentie, aansprakelijkheid, kaarttokenbeveiliging, AI-betalingsprotocollen en de UX-verschuiving van click-to-pay naar gedelegeerde uitvoering."
+item_description: "De blauwdruk voor agentische betalingen in 2026: toestemmingsmandaten, verifieerbare intentie, aansprakelijkheid, kaarttokenbeveiliging, AI-betalingsprotocollen en de UX-verschuiving van click-to-pay naar gedelegeerde uitvoering."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "De blauwdruk voor agentische betalingen in 2026 — toestemmingsmandaten, verifieerbare intentie, aansprakelijkheid, kaarttokenbeveiliging, AI-betalingsprotocollen en de UX-verschuiving van click-to-pay naar gedelegeerde uitvoering."
+twitter_description: "De blauwdruk voor agentische betalingen in 2026: toestemmingsmandaten, verifieerbare intentie, aansprakelijkheid, kaarttokenbeveiliging, AI-betalingsprotocollen en de UX-verschuiving van click-to-pay naar gedelegeerde uitvoering."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Agentische betalingen (agentic payments) zijn in 2026 geen concept meer: Mastercard en Rabobank voerden in Nederland een live-transactie uit waarbij een AI-agent (AI agent) een betaling initieerde via Mastercard Agent Pay zonder ooit kaartdata aan te raken. Cryptografische mandaten in AP2-stijl, x402, A2A, MCP en MPP komen op als protocollaag, terwijl EFTA, Regulation E en het Britse betalingsrecht nog niet zijn aangepast op autonome agenttransacties. Banken hebben nu een architectuur voor toestemming, identiteit en aansprakelijkheid nodig die bewijs vóór afwikkeling produceert — geen retrospectieve geschilverdediging.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Agentische betalingen (agentic payments) zijn in 2026 geen concept meer: Mastercard en Rabobank voerden in Nederland een live-transactie uit waarbij een AI-agent (AI agent) een betaling initieerde via Mastercard Agent Pay zonder ooit kaartdata aan te raken. Cryptografische mandaten in AP2-stijl, x402, A2A, MCP en MPP komen op als protocollaag, terwijl EFTA, Regulation E en het Britse betalingsrecht nog niet zijn aangepast op autonome agenttransacties. Banken hebben nu een architectuur voor toestemming, identiteit en aansprakelijkheid nodig die bewijs vóór afwikkeling produceert: geen retrospectieve geschilverdediging.</p>
 <p class="post-lead-heading"><strong>Belangrijkste conclusies</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>De eerste marktsignalen zijn live.</strong> Mastercard en Rabobank rondden een AI-agentbetaling in Nederland af; de agent kreeg geen directe toegang tot kaartdata en de toestemming van de consument werd vóór uitvoering vastgelegd.</li>
-  <li><strong>Toestemming wordt het kernprimitief van banken.</strong> Inloggegevens, tokens en account-toegangsrechten bewijzen geen intentie meer — cryptografische mandaten in AP2-stijl leggen een afgebakende instructie en eindgoedkeuring vast als auditeerbaar bewijs.</li>
+  <li><strong>Toestemming wordt het kernprimitief van banken.</strong> Inloggegevens, tokens en account-toegangsrechten bewijzen geen intentie meer: cryptografische mandaten in AP2-stijl leggen een afgebakende instructie en eindgoedkeuring vast als auditeerbaar bewijs.</li>
   <li><strong>Aansprakelijkheid is nog onbeslist.</strong> Bestaand EFTA-, Regulation E- en Brits betalingsrecht gaat uit van een menselijke beslisser; de vraag of het verlenen van accounttoegang aan een agent een werkelijke bevoegdheid vormt, ligt nog open.</li>
-  <li><strong>Het Britse beleid komt in beweging.</strong> HM Treasury consulteert over veilige adoptie van AI-agents die betalingen uitvoeren namens consumenten en ondernemingen — agentische betalingen schuiven door naar de mainstream betalingsregulering, niet naar de AI-sandbox.</li>
-  <li><strong>De nieuwe UX is gedelegeerd, niet click-to-pay.</strong> Agent-handelaar-onderhandeling, begrensde bevoegdheid, getokeniseerde inloggegevens, passkeys, bestedingslimieten en geschilbewijs dat ontstaat vóór het geld beweegt — de bank die agentidentiteit en mandaatomvang niet kan verifiëren, mag de betaling niet laten afwikkelen.</li>
+  <li><strong>Het Britse beleid komt in beweging.</strong> HM Treasury consulteert over veilige adoptie van AI-agents die betalingen uitvoeren namens consumenten en ondernemingen: agentische betalingen schuiven door naar de mainstream betalingsregulering, niet naar de AI-sandbox.</li>
+  <li><strong>De nieuwe UX is gedelegeerd, niet click-to-pay.</strong> Agent-handelaar-onderhandeling, begrensde bevoegdheid, getokeniseerde inloggegevens, passkeys, bestedingslimieten en geschilbewijs dat ontstaat vóór het geld beweegt: de bank die agentidentiteit en mandaatomvang niet kan verifiëren, mag de betaling niet laten afwikkelen.</li>
 </ul>
 </aside>
 <!-- lead-end -->

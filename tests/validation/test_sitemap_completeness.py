@@ -9,9 +9,9 @@ and asserts each is present in ``public/sitemap.xml`` (or any
 per-language sitemap referenced from a sitemap index). Excludes
 URLs that don't belong in a sitemap by convention:
 
-  - ``/404/`` and per-language equivalents — error pages
-  - ``/offline/`` and per-language equivalents — service-worker fallbacks
-  - ``/thanks/`` and per-language equivalents — post-submit pages
+  - ``/404/`` and per-language equivalents: error pages
+  - ``/offline/`` and per-language equivalents: service-worker fallbacks
+  - ``/thanks/`` and per-language equivalents: post-submit pages
 
 Normalises URLs both ways: ``/foo/`` and ``/foo/index.html`` compare
 equal, so the gate doesn't false-fail on canonical-form variation.
@@ -22,7 +22,7 @@ Exits non-zero on any rendered page that is missing.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -47,7 +47,7 @@ _EXCLUDE_TAILS = (
 )
 
 # Prefixes excluded from sitemap by convention. WASM lab demos are
-# `<meta name="robots" content="noindex,nofollow">` by design — they're
+# `<meta name="robots" content="noindex,nofollow">` by design: they're
 # experimental playgrounds linked from articles, not canonical content
 # that should rank in search.
 _EXCLUDE_PREFIXES = ("/labs/",)
@@ -81,7 +81,7 @@ def collect_sitemap_urls() -> set[str]:
 
     Deliberately *not* a tree-wide ``rglob``. ssg emits a full copy of the
     sitemap into every output directory, and each copy prefixes its URLs
-    with the containing directory — yielding malformed double-slash
+    with the containing directory: yielding malformed double-slash
     entries like ``/made-with-static-site-generator//2018-01-01-…``. On
     this site that is 3,635 files, 13.5 GB and ~49.8 M ``<loc>`` entries,
     of which ~1.8 M are that junk. Reading them turned a one-second gate
@@ -110,9 +110,9 @@ def collect_sitemap_urls() -> set[str]:
 def _is_redirect_page(page: Path) -> bool:
     """Redirect pages (legacy URLs converted by postbuild_lib.redirects,
     e.g. /papers/ -> /research/) canonicalise to their target and are
-    deliberately purged from the sitemap — a non-canonical URL does not
+    deliberately purged from the sitemap: a non-canonical URL does not
     belong there. The meta refresh lives in <head>, so sniffing the first
-    few KB is sufficient — read just that, instead of pulling whole pages
+    few KB is sufficient: read just that, instead of pulling whole pages
     into memory only to slice the front off them."""
     with page.open("r", encoding="utf-8", errors="ignore") as fh:
         head = fh.read(4096)
@@ -155,7 +155,7 @@ def collect_rendered_pages() -> set[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
     sitemap = collect_sitemap_urls()
     rendered = collect_rendered_pages()
@@ -173,7 +173,7 @@ def main() -> int:
         return 1
 
     print(
-        f"ok: sitemap completeness — {len(rendered)} non-excluded rendered pages, "
+        f"ok: sitemap completeness, {len(rendered)} non-excluded rendered pages, "
         f"all present in sitemap ({len(sitemap)} total entries)"
     )
     return 0

@@ -6,7 +6,7 @@
 Reads ``_data/gh-stats.json`` (refreshed nightly by the
 ``refresh-gh-stats`` workflow) and injects star / fork / licence /
 last-commit pill badges into every project + newsroom card that
-resolves to a tracked repo. Build-time injection — zero JS, zero
+resolves to a tracked repo. Build-time injection: zero JS, zero
 CLS, no rate-limit risk.
 
 Lookup heuristics (in order):
@@ -114,7 +114,7 @@ def gh_stats_index() -> dict[str, dict]:
 
 
 # Bucket table for ``_bucket_delta``. Each tuple is
-# ``(upper_bound_seconds, divisor_seconds, format_key)`` — the first
+# ``(upper_bound_seconds, divisor_seconds, format_key)``: the first
 # entry whose upper bound is greater than ``delta`` wins. The final
 # entry uses ``inf`` to catch the years tail.
 _DELTA_BUCKETS: tuple[tuple[float, int, str], ...] = (

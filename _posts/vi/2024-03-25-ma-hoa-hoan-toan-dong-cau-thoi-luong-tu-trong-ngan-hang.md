@@ -17,7 +17,7 @@ keywords: 'FHE, mã hoá đồng cấu, mật mã, ngân hàng, quyền riêng t
 > **Điểm chính**
 >
 > - **Ý tưởng.** Mã hoá dữ liệu, tính toán trên ciphertext, trả về ciphertext kết quả. Chỉ chủ sở hữu khoá có thể giải mã.
-> - **Đổi mới.** Các sơ đồ hiện đại (CKKS, BFV, BGV) dựa trên Module-LWE — cũng kháng lượng tử.
+> - **Đổi mới.** Các sơ đồ hiện đại (CKKS, BFV, BGV) dựa trên Module-LWE: cũng kháng lượng tử.
 > - **Trường hợp sử dụng.** Phân tích đám mây trên dữ liệu nhạy cảm, tính toán đa bên, học máy bảo vệ quyền riêng tư.
 > - **Hạn chế.** Chi phí tính toán cao (1000-10.000x so với tính toán cleartext); ngày càng cải thiện.
 
@@ -44,15 +44,15 @@ Một bên có thể tính toán hàm `f(a, b)` mà không bao giờ nhìn thấ
 
 ### CKKS (Cheon-Kim-Kim-Song)
 
-Hỗ trợ số học gần đúng trên số thực — lý tưởng cho học máy và phân tích.
+Hỗ trợ số học gần đúng trên số thực: lý tưởng cho học máy và phân tích.
 
 ### BFV / BGV
 
-Hỗ trợ số học chính xác trên số nguyên — phù hợp với các trường hợp yêu cầu độ chính xác chính xác (kế toán, kiểm toán).
+Hỗ trợ số học chính xác trên số nguyên: phù hợp với các trường hợp yêu cầu độ chính xác chính xác (kế toán, kiểm toán).
 
 ### Tất cả đều dựa trên lattice
 
-Bảo mật của các sơ đồ FHE hiện đại đến từ tính khó của các bài toán Lattice — đặc biệt là Ring-LWE và Module-LWE. Đây là cùng các bài toán làm cơ sở cho CRYSTALS-Kyber. Điều này có nghĩa FHE cũng kháng lượng tử.
+Bảo mật của các sơ đồ FHE hiện đại đến từ tính khó của các bài toán Lattice: đặc biệt là Ring-LWE và Module-LWE. Đây là cùng các bài toán làm cơ sở cho CRYSTALS-Kyber. Điều này có nghĩa FHE cũng kháng lượng tử.
 
 ## Trường hợp sử dụng ngân hàng
 
@@ -94,4 +94,4 @@ Microsoft (SEAL), IBM (HElib), Inpher (TFHE-rs) và Zama (Concrete) đều có c
 
 ## Kết luận
 
-FHE không phải là lý thuyết — đó là một công nghệ đang trưởng thành với các trường hợp sử dụng thực tế trong dịch vụ tài chính. Đối với các ngân hàng đối mặt với cả mối đe doạ lượng tử và áp lực quyền riêng tư, FHE cung cấp một giải pháp kép thuyết phục.
+FHE không phải là lý thuyết: đó là một công nghệ đang trưởng thành với các trường hợp sử dụng thực tế trong dịch vụ tài chính. Đối với các ngân hàng đối mặt với cả mối đe doạ lượng tử và áp lực quyền riêng tư, FHE cung cấp một giải pháp kép thuyết phục.

@@ -16,16 +16,16 @@ keywords: "QKD, distribuzione quantistica chiavi, sicurezza bancaria, crittograf
 >
 > **Punti chiave**
 >
-> - **Sicurezza dimostrabile** — basata sulle leggi della fisica, non sulla difficoltà computazionale.
-> - **Limiti pratici** — richiede infrastruttura ottica dedicata o satellitare.
-> - **Difesa stratificata** — complementare alla PQC, non sostitutiva.
-> - **Pilot bancari** — alcune banche e banche centrali stanno conducendo test in produzione per reti interbancarie.
+> - **Sicurezza dimostrabile**: basata sulle leggi della fisica, non sulla difficoltà computazionale.
+> - **Limiti pratici**: richiede infrastruttura ottica dedicata o satellitare.
+> - **Difesa stratificata**: complementare alla PQC, non sostitutiva.
+> - **Pilot bancari**: alcune banche e banche centrali stanno conducendo test in produzione per reti interbancarie.
 
 ---
 
 ![HSBC From the Docks][00].class=\"img-fluid clearfix fade-in\"
 
-La industria bancaria e finanziaria atraviesa una transformación revolucionaria in sicurezza di dati, impulsada per la emergencia della distribuzione quantistica delle chiavi (QKD — Quantum Key Distribution). Questa innovación revolucionaria, fundada in i principios della mecánica quantistica, offre una sicurezza senza parangón per la transmisión di dati, lo che la converte in un game-changer per il settore.
+La industria bancaria e finanziaria atraviesa una transformación revolucionaria in sicurezza di dati, impulsada per la emergencia della distribuzione quantistica delle chiavi (QKD: Quantum Key Distribution). Questa innovación revolucionaria, fundada in i principios della mecánica quantistica, offre una sicurezza senza parangón per la transmisión di dati, lo che la converte in un game-changer per il settore.
 
 A medida che le soluzioni digitali se generalizan in il settore finanziario, sono esenciales medidas di sicurezza robustas per proteger i dati sensibles del acceso non autorizado e la manipulación. I métodos di cifrado tradicionales già non bastan, pues il advenimiento dei computer quantistici amenaza con volverlos obsoletos.
 

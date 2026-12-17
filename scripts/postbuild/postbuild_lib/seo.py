@@ -6,18 +6,18 @@
 This module owns the section-4-through-6 helpers that postbuild
 applies to every rendered HTML page:
 
-* fix_social_image — rebuild og:image / twitter:image from the
+* fix_social_image: rebuild og:image / twitter:image from the
   BlogPosting JSON-LD's image[0] when SSG picked a body inline.
-* build_about_graph + inject_about — link articles to canonical
+* build_about_graph + inject_about: link articles to canonical
   entities so AI engines can ground them in Wikidata / their KGs.
-* compute_word_count + inject_word_count — set wordCount inside
+* compute_word_count + inject_word_count: set wordCount inside
   every BlogPosting block.
-* _build_howto_jsonld + inject_howto — emit HowTo schema for
+* _build_howto_jsonld + inject_howto: emit HowTo schema for
   step-by-step posts.
-* stamp_image_dimensions — width + height attributes for every img.
-* _lang_to_og_locale + inject_og_completeness — fill og:url /
+* stamp_image_dimensions: width + height attributes for every img.
+* _lang_to_og_locale + inject_og_completeness: fill og:url /
   og:locale / og:site_name when SSG omits them.
-* _current_stem — small helper used by inject_about + inject_howto.
+* _current_stem: small helper used by inject_about + inject_howto.
 
 Each entry point is a pure function over HTML text; module-level
 state is regex constants only.
@@ -56,7 +56,7 @@ _blogposting_image_re = re.compile(
 
 
 # ---------------------------------------------------------------------------
-# 4b. about / mentions — link the post to canonical entities so AI engines
+# 4b. about / mentions: link the post to canonical entities so AI engines
 #     can ground the article inside their knowledge graphs.
 # ---------------------------------------------------------------------------
 
@@ -66,7 +66,7 @@ _blogposting_image_re = re.compile(
 # sameAs entry so engines that reconcile on the Wikidata knowledge graph
 # (Google KG, SPARQL, AI agents) can pin the entity precisely. Canonical
 # post stem points at the post on this site that is the authoritative
-# write-up — also added to sameAs so the site is treated as a co-authority.
+# write-up: also added to sameAs so the site is treated as a co-authority.
 # A page never self-anchors.
 ENTITY_AUTHORITY: dict[str, tuple[str, str | None, str | None]] = {
     "CRYSTALS-Kyber": (
@@ -280,7 +280,7 @@ def compute_word_count(html: str) -> int | None:
     if not main_m:
         return None
     content = main_m.group(1)
-    # Drop asides (lead block, related-cards, etc.) — they're already
+    # Drop asides (lead block, related-cards, etc.): they're already
     # represented by speakable + isPartOf and aren't the article body.
     content = _aside_re.sub("", content)
     text = _html_tag_re.sub(" ", content)
@@ -291,7 +291,7 @@ def compute_word_count(html: str) -> int | None:
 
 
 # One or more ``"wordCount":N,`` keys sitting immediately before
-# ``"headline":`` — the shape a previous run of this pass leaves behind.
+# ``"headline":``: the shape a previous run of this pass leaves behind.
 _EXISTING_WORDCOUNT_RUN_RE = re.compile(r'(?:"wordCount":\d+,)+(?="headline":)')
 
 
@@ -302,7 +302,7 @@ def inject_word_count(html: str) -> str:
     already present"; nothing checked. Postbuild is re-run over built
     pages, so each run inserted another copy directly after the
     ``@type`` and the object accumulated duplicate keys:
-    ``"wordCount":2127,"wordCount":2656,"wordCount":2656,…`` — 17 bytes
+    ``"wordCount":2127,"wordCount":2656,"wordCount":2656,…``: 17 bytes
     a run, on ~1,600 dated pages, with no fixed point.
 
     Stripping the existing run before inserting makes the pass
@@ -323,7 +323,7 @@ def inject_word_count(html: str) -> str:
 
 # Non-BlogPosting pages (About, hub/landing pages such as /articles, /papers,
 # /research) get their twitter:card from the Static Site Generator, which emits
-# `summary` even when a real banner is set — losing the large preview on share.
+# `summary` even when a real banner is set: losing the large preview on share.
 # Promote to summary_large_image when the og:image is a genuine raster banner
 # (webp/png/jpg), never for a logo/portrait/divider (a large card needs a large
 # image, and X cannot render an SVG in one).
@@ -333,7 +333,7 @@ _SMALL_OG_MARKERS = ("divider", "/logos/", "sebastienrousseau.webp")
 
 
 def _is_raster_banner(url: str) -> bool:
-    """A genuine large raster image — not an SVG, logo, portrait, or divider."""
+    """A genuine large raster image, not an SVG, logo, portrait, or divider."""
     u = url.lower()
     return u.endswith((".webp", ".png", ".jpg", ".jpeg")) and not any(
         marker in u for marker in _SMALL_OG_MARKERS
@@ -353,7 +353,7 @@ def _promote_card_for_raster_og(html: str) -> str:
 
 def _fix_nonblogposting_social(html: str) -> str:
     # The page/about layouts emit <meta name="banner-src" content="{{banner}}">
-    # so we can rebuild og:image/twitter:image from the real banner — ssg
+    # so we can rebuild og:image/twitter:image from the real banner, ssg
     # otherwise scrapes the first body <img> (a share-button icon) as og:image.
     # Strip the private marker either way; promote only for a genuine raster
     # banner (a large card needs a large image).
@@ -414,7 +414,7 @@ def fix_social_image(html: str) -> str:
 #
 # Articles that walk through a procedure (CLI usage, migration steps,
 # governance checklist) get a HowTo schema so Google can render them
-# as a numbered rich result. The data is curated per-article — the
+# as a numbered rich result. The data is curated per-article: the
 # steps are explicit, in the right order, and decoupled from heading
 # styling so we can refactor the article without breaking the schema.
 
@@ -524,13 +524,13 @@ def inject_howto(page: Path, html: str) -> str:
     if not spec:
         return html
     if '"@type":"HowTo"' in html or '"@type": "HowTo"' in html:
-        return html  # Already injected — idempotent.
+        return html  # Already injected: idempotent.
     block = _build_howto_jsonld(spec)
     return re.sub(r"</body>", block + "</body>", html, count=1)
 
 
 # ---------------------------------------------------------------------------
-# 4c. Image width/height — eliminate CLS
+# 4c. Image width/height: eliminate CLS
 # ---------------------------------------------------------------------------
 #
 # Browser allocates a placeholder of size width×height before the
@@ -539,7 +539,7 @@ def inject_howto(page: Path, html: str) -> str:
 # pipeline doesn't probe remote dimensions, so every Markdown img
 # ships unsized. Stamp them at postbuild time.
 #
-# We don't need exact dimensions — the browser uses the ratio. A
+# We don't need exact dimensions: the browser uses the ratio. A
 # manifest pins the common assets to their real size; everything
 # else gets a 16:9 (1200×675) default which matches the dominant
 # banner shape used across the site.
@@ -547,7 +547,7 @@ def inject_howto(page: Path, html: str) -> str:
 _IMG_TAG_RE = re.compile(r"<img\b([^>]*?)/?>", re.IGNORECASE)
 _IMG_SRC_RE = re.compile(r"""\bsrc=["']?([^"'\s>]+)""", re.IGNORECASE)
 
-# Known dimensions for high-frequency assets. Keep this short — the
+# Known dimensions for high-frequency assets. Keep this short: the
 # default below catches everything else.
 _IMG_DIMS: dict[str, tuple[int, int]] = {
     "https://cloudcdn.pro/clients/common/images/elements/divider.svg": (40, 6),
@@ -556,7 +556,7 @@ _IMG_DIMS: dict[str, tuple[int, int]] = {
         1200,
         675,
     ),
-    # Personal portrait — 162×162 native, used at small sizes everywhere.
+    # Personal portrait: 162×162 native, used at small sizes everywhere.
     "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp": (162, 162),
 }
 
@@ -569,15 +569,15 @@ _IMG_DIMS_PREFIX: tuple[tuple[str, tuple[int, int]], ...] = (
     ("https://cloudcdn.pro/clients/common/images/buttons/", (18, 18)),
     ("https://cloudcdn.pro/stocks/diagrams/", (1200, 800)),
 )
-_IMG_DEFAULT = (1200, 675)  # 16:9 — matches the dominant banner ratio.
+_IMG_DEFAULT = (1200, 675)  # 16:9, matches the dominant banner ratio.
 
 
-def stamp_image_dimensions(html: str) -> tuple[str, int]:  # noqa: C901 — per-attr conditional ladder
+def stamp_image_dimensions(html: str) -> tuple[str, int]:  # noqa: C901, per-attr conditional ladder
     """Add width/height + LCP/lazy hints to every <img>. Returns (html, n_patched).
 
     First image on the page is treated as the LCP candidate and gets
     ``fetchpriority="high"``. Everything after gets ``loading="lazy"`` +
-    ``decoding="async"`` (the divider/icon SVGs included — being decorative,
+    ``decoding="async"`` (the divider/icon SVGs included: being decorative,
     deferring them is harmless and saves main-thread work)."""
     n = 0
     seen_first = False
@@ -631,7 +631,7 @@ def stamp_image_dimensions(html: str) -> tuple[str, int]:  # noqa: C901 — per-
 # ---------------------------------------------------------------------------
 #
 # Static Site Generator emits `og:title`, `og:description`, `og:type` but skips
-# `og:image`, `og:url`, `og:locale`, `og:site_name` — every social
+# `og:image`, `og:url`, `og:locale`, `og:site_name`, every social
 # share renders without a preview image and without locale routing.
 # Back-fill them from data the page already carries: the BlogPosting
 # image (where present), the page's own URL, and the <html lang>.
@@ -708,7 +708,7 @@ def inject_og_completeness(page: Path, html: str) -> str:
 # The SSG derives <meta name="description">, og:description and
 # twitter:description by scraping the rendered <body>, which leaves
 # double-escaped markup ("&amp;lt;div lang=&quot;en&quot; …") in the social
-# preview card — the string that renders when someone shares the URL. The
+# preview card: the string that renders when someone shares the URL. The
 # clean summary already exists on the page: the Article-family JSON-LD
 # `description` (authored from front matter). Reuse it. For the EN home page,
 # whose graph carries only the identity block (no description), fall back to
@@ -744,7 +744,7 @@ def _iter_jsonld_nodes(data: object) -> list[dict]:
     return out
 
 
-# Markers of leaked markup — literal tags, single-escaped, and the
+# Markers of leaked markup: literal tags, single-escaped, and the
 # double-escaped form the SSG body-scrape produces (``&amp;lt;div``, whose
 # substring is NOT ``&lt;``). A legitimate ampersand (``R&amp;D``) is fine;
 # only the escaped tag-open/close/quote sequences signal corruption.
@@ -806,7 +806,7 @@ def _home_front_matter(page: Path) -> str | None:
 
 
 def _desc_from_source(page: Path) -> str | None:
-    """Front-matter description for the EN home page — the only page whose
+    """Front-matter description for the EN home page: the only page whose
     JSON-LD carries no description."""
     fm = _home_front_matter(page)
     if fm is None:
@@ -900,7 +900,7 @@ _METRICS_JSON = POSTS.parent / "_data" / "proof" / "metrics.json"
 # inline tags (`<span>` -> `&lt;span>`, `</span>` -> `&lt;/span>`) before
 # postbuild runs, so a `<span`-anchored pattern silently misses it and the
 # KPI values never fill (they show the stale hardcoded source numbers until
-# a later entity-decode pass restores the tags — too late). Tolerate both
+# a later entity-decode pass restores the tags: too late). Tolerate both
 # the raw and the escaped tag delimiters so the fill lands either way.
 #
 # The homepage is *also* emitted minified by the ssg release CI pins, which
@@ -980,7 +980,7 @@ def _kpi_metrics() -> dict[str, str]:
 # Classes that opt a `data-kpi` span into the fill. `kpi-cell-value` is the
 # big number in a KPI rail cell; `kpi-inline` is the same figure quoted mid
 # sentence, which needs no rail styling but must not drift from the rail.
-# /about/ said "73 signed, dated pieces" while the rail beside it said 105 —
+# /about/ said "73 signed, dated pieces" while the rail beside it said 105:
 # the prose was a hand-maintained copy of a number that already had a live
 # source. An opt-in class keeps `data-kpi` alone from being the contract.
 _KPI_FILL_CLASSES = frozenset({"kpi-cell-value", "kpi-inline"})
@@ -990,7 +990,7 @@ def inject_kpi_metrics(html_text: str) -> str:
     """Fill every ``data-kpi``-tagged KPI cell from metrics.json. Pages
     without such cells are untouched. Idempotent."""
     metrics = _kpi_metrics()
-    # Bare `data-kpi` — the minified homepage has no quote after the `=`.
+    # Bare `data-kpi`: the minified homepage has no quote after the `=`.
     if not metrics or "data-kpi" not in html_text:
         return html_text
 
@@ -1121,14 +1121,14 @@ def inject_kpi_stamp(html_text: str) -> str:
 # the generators emit internal hrefs as `/about/index.html`. Both URLs return
 # 200, so Googlebot follows the `index.html` variant out of the page body,
 # reads the canonical pointing at the pretty form, and files the crawl under
-# "Alternate page with proper canonical tag" — the not-indexed bucket in
+# "Alternate page with proper canonical tag": the not-indexed bucket in
 # Search Console. Measured on production: 117 distinct `/…/index.html` URLs
 # reachable from the English pages alone (74 dated articles, 43 landing
 # pages), none of them present in the 6,410-URL sitemap.
 #
-# Rewriting at the output layer fixes every generator at once — including
+# Rewriting at the output layer fixes every generator at once, including
 # topic_link.py, which actively emits the `index.html` form into the source
-# markdown — without touching 1,866 source files.
+# markdown, without touching 1,866 source files.
 #
 # The pattern has to tolerate unquoted attribute values, because the ssg
 # release CI pins minifies pages and strips attribute quotes; that is the
@@ -1192,7 +1192,7 @@ def align_jsonld_inlanguage(html_text: str) -> str:
     The translation-time localiser walks each page's JSON-LD, but a handful of
     content items (a non-dated whitepaper, some late-added articles) slip
     through with the EN identity graph's ``inLanguage="en-GB"`` on their
-    WebSite / ProfilePage nodes while ``<html lang>`` is the locale — which
+    WebSite / ProfilePage nodes while ``<html lang>`` is the locale, which
     ``test_jsonld_localized`` flags. This postbuild belt-and-suspenders pass
     runs on every page and only touches mismatched values, so correctly
     localised pages (and all EN pages) are left byte-for-byte unchanged.
@@ -1219,9 +1219,9 @@ def fix_article_og_type(html_text: str) -> str:
 
     Dated posts carry an Article-family node but the SSG may set
     ``og:type=website``; promote those to ``article`` so social + news
-    crawlers classify them correctly. The reverse also happens — the home
+    crawlers classify them correctly. The reverse also happens: the home
     page has no Article node yet shipped ``og:type=article``, which
-    mistypes the site's most-shared URL — so demote a page with no
+    mistypes the site's most-shared URL, so demote a page with no
     Article-family node back to ``website``. Idempotent."""
     if _ARTICLE_TYPE_RE.search(html_text):
         return _OGTYPE_WEBSITE_RE.sub(r"\1article\2", html_text, count=1)
@@ -1286,15 +1286,15 @@ def clean_meta_description(page: Path, html_text: str) -> str:
     (so a topic/category page keeps its real description rather than the
     generic identity-graph one), else the Article-family JSON-LD description,
     else the front-matter description (home page), else a sanitised scrape.
-    Each tag is checked independently — clean tags (including generator-set
+    Each tag is checked independently: clean tags (including generator-set
     ones) are left byte-for-byte unchanged, and any single corrupted tag
     (e.g. only ``twitter:description``) is repaired. Idempotent."""
     current = _current_meta_description(html_text)
     # An authored front-matter description outranks anything the generator
     # scraped, however clean the scrape looks. The home page shipped
-    # og:/twitter:description scraped from its own nav chrome — "Read as…
+    # og:/twitter:description scraped from its own nav chrome, "Read as…
     # Everyone Boards Engineers Regulators What I build …" truncated
-    # mid-sentence on a comma — which passed _is_clean_desc (no markup
+    # mid-sentence on a comma, which passed _is_clean_desc (no markup
     # markers) and so was never repaired. Authored copy always wins.
     authored = _desc_from_source(page)
     raw: str | None
@@ -1325,7 +1325,7 @@ def clean_meta_description(page: Path, html_text: str) -> str:
     out = _DESC_META_RE.sub(_fix_tag, html_text)
 
     # A page can reach here with og:/twitter:description present but no
-    # <meta name="description"> at all — the home page did, so Google
+    # <meta name="description"> at all: the home page did, so Google
     # composed its own snippet for every branded query. Insert it.
     if _current_meta_description(out) is None:
         out = _HEAD_END_RE.sub(f'<meta name="description" content="{esc}">\n</head>', out, count=1)

@@ -1,5 +1,5 @@
 {
-  "_comment": "Japanese topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Japanese topic-cluster titles + ledes：DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "ポスト量子暗号",
     "lede": "格子ベース暗号、NIST PQC 標準、量子耐性決済、そして「Harvest Now, Decrypt Later」の脅威。金融サービスのセキュリティチーム向けのリサーチノート、オープンソースライブラリ、移行ガイド。"

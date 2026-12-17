@@ -2,7 +2,7 @@ name: ssg version drift check
 
 # Policy is that CI runs the latest published ssg. The version is still pinned
 # per ADR-0002, because an unpinned `cargo install ssg` would let an upstream
-# release change build output in the middle of an unrelated PR — 0.0.48 did
+# release change build output in the middle of an unrelated PR: 0.0.48 did
 # exactly that by altering the emitted CSP, breaking the build gate until
 # normalise_csp() landed.
 #
@@ -34,7 +34,7 @@ jobs:
 
           # Read the pin from the workflow that actually builds the site, so
           # this check cannot drift from what CI installs. SSG_VERSION is the
-          # single source of truth there — the cache key and the install both
+          # single source of truth there: the cache key and the install both
           # read it, and the install asserts the running binary matches.
           PINNED="$(sed -n 's/^  SSG_VERSION: "\([^"]*\)".*/\1/p' \
             .github/workflows/ci.yml | head -1)"
@@ -111,7 +111,7 @@ jobs:
           crates.io publishes \`ssg\` **${LATEST}**; CI installs **${PINNED}**.
 
           CI tracks the latest ssg, so this pin should move. Bump it deliberately
-          rather than unpinning — a floating install would change build output in
+          rather than unpinning: a floating install would change build output in
           the middle of unrelated PRs, which is how 0.0.48's CSP change broke the
           build gate.
 
@@ -125,7 +125,7 @@ jobs:
           - \`README.md\` (setup snippet and the \`make verify\` note)
           - \`mise.toml\` (documented install line)
 
-          Before merging, run \`make verify\` locally against ${LATEST} — the
+          Before merging, run \`make verify\` locally against ${LATEST}: the
           build gates catch output changes, but only if the local toolchain is
           on the new version too.
           EOF

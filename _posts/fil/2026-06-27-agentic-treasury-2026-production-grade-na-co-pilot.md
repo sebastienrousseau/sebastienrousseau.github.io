@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Liwanag ng trading floor sa atrium ng modernong bangko — sumisimbolo sa agentic treasury co-pilot na nagre-rebalance ng intraday liquidity sa loob ng policy band, sa ilalim ng SR 11-7 at EU AI Act control"
+banner_alt: "Liwanag ng trading floor sa atrium ng modernong bangko: sumisimbolo sa agentic treasury co-pilot na nagre-rebalance ng intraday liquidity sa loob ng policy band, sa ilalim ng SR 11-7 at EU AI Act control"
 banner_height: "1597"
 banner_width: "2850"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 27, 2026"
-description: "Lumilipat ang agentic treasury co-pilot mula pilot tungong production sa 2026 — ISO 20022 data at tool-call, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
+description: "Lumilipat ang agentic treasury co-pilot mula pilot tungong production sa 2026: ISO 20022 data at tool-call, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Agentic Treasury 2026: Co-Pilot sa Production"
 short_name: "sebastienrousseau"
-subtitle: "Mula sa Autonomous Treasury Index tungong production-grade na co-pilot — kung paano ino-operationalise ng CIB treasury ang agentic AI sa ISO 20022 data, MCP tool-call, at SR 11-7-shaped governance sa 2026."
+subtitle: "Mula sa Autonomous Treasury Index tungong production-grade na co-pilot: kung paano ino-operationalise ng CIB treasury ang agentic AI sa ISO 20022 data, MCP tool-call, at SR 11-7-shaped governance sa 2026."
 tags: "agentic AI, treasury co-pilot, autonomous treasury, cash forecasting, liquidity, agentic banking, governance, SR 11-7, DORA, EU AI Act, CIB, ISO 20022, MCP"
 theme-color: "0, 83, 191"
 title: "Agentic Treasury 2026: Mula Autonomous Treasury Index Tungong Production-Grade na Co-Pilot"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-27-agentic-treasury-co-pilots-
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Lumilipat ang agentic treasury co-pilot mula pilot tungong production sa 2026 — ISO 20022 data at tool-call, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
+item_description: "Lumilipat ang agentic treasury co-pilot mula pilot tungong production sa 2026: ISO 20022 data at tool-call, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
 item_guid: "https://sebastienrousseau.com/2026-06-27-agentic-treasury-co-pilots-autonomous-treasury-production-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-27-agentic-treasury-co-pilots-autonomous-treasury-production-2026/rss.xml"
 item_pub_date: "Sat, 27 Jun 2026 07:07:07 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Lumilipat ang agentic treasury co-pilot mula pilot tungong production sa 2026 — ISO 20022 data at tool-call, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
+twitter_description: "Lumilipat ang agentic treasury co-pilot mula pilot tungong production sa 2026: ISO 20022 data at tool-call, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "Agentic Treasury 2026: Co-Pilot sa Production"
 twitter_url: "https://sebastienrousseau.com/2026-06-27-agentic-treasury-co-pilots-autonomous-treasury-production-2026"
 
-excerpt: "Lumilipat ang agentic treasury co-pilot mula sa kontroladong pilot tungong production sa 2026. Pareho ang pattern sa mga CIB treasury: binabasa ng agent ang ISO 20022 cash data, tumatawag sa mga bounded tool, at nagre-rebalance ng liquidity sa loob ng policy band — sa ilalim ng SR 11-7, DORA, at EU AI Act control."
+excerpt: "Lumilipat ang agentic treasury co-pilot mula sa kontroladong pilot tungong production sa 2026. Pareho ang pattern sa mga CIB treasury: binabasa ng agent ang ISO 20022 cash data, tumatawag sa mga bounded tool, at nagre-rebalance ng liquidity sa loob ng policy band, sa ilalim ng SR 11-7, DORA, at EU AI Act control."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -105,27 +105,27 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Lumilipat ang agentic treasury co-pilot mula sa kontroladong pilot tungong production sa 2026. Pareho ang pattern sa mga CIB treasury: binabasa ng agent ang ISO 20022 cash data, tumatawag sa mga bounded tool, at nagre-rebalance ng liquidity sa loob ng policy band — sa ilalim ng SR 11-7, DORA, at EU AI Act control.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Lumilipat ang agentic treasury co-pilot mula sa kontroladong pilot tungong production sa 2026. Pareho ang pattern sa mga CIB treasury: binabasa ng agent ang ISO 20022 cash data, tumatawag sa mga bounded tool, at nagre-rebalance ng liquidity sa loob ng policy band, sa ilalim ng SR 11-7, DORA, at EU AI Act control.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing takeaway</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Production pattern.</strong> Umaandar ang co-pilot bilang bounded MCP tool-caller sa ISO 20022 data, at nag-a-approve ang tao sa anumang nakakaapekto sa RTGS settlement.</li>
   <li><strong>Sinusukat na epekto.</strong> Iniuulat ng mga CIB treasury ang 30-50% pagbaba sa manual na workload sa cash positioning, forecasting, at exception handling.</li>
   <li><strong>Governance ang moat.</strong> Hinuhubog ng SR 11-7 model risk, DORA Article 5 board accountability, at EU AI Act high-risk classification ang control plane.</li>
-  <li><strong>Part II.</strong> Nakaupo ang piyesang ito sa ibaba ng Autonomous Treasury Index — itinatakda ng index ang destinasyon, ang co-pilot ang production unit.</li>
+  <li><strong>Part II.</strong> Nakaupo ang piyesang ito sa ibaba ng Autonomous Treasury Index: itinatakda ng index ang destinasyon, ang co-pilot ang production unit.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na babasahin:</strong> <a href="https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026">The Autonomous Treasury Index: Programmable Liquidity and Tokenised Deposits in 2026</a>, <a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026">The Agentic AI Index for Banks in 2026: Autonomy, Governance, and Auditability</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Hindi chatbot na nakadikit sa cash position screen ang isang treasury co-pilot sa 2026. Ito ay isang bounded agent na nagbabasa ng mga ISO 20022 statement, nagpo-project ng intraday liquidity, at nagmumungkahi — o, sa loob ng mahigpit na policy envelope, nag-eexecute — ng mga sweep, FX hedge, at intraday repo. Pareho ang pattern sa mga treasury ng Corporate and Investment Banking (CIB): patuloy na nagre-rebalance ng liquidity ang mga agent sa loob ng mga policy band, at umaakyat lamang sa tao kapag malapit nang masira ang isang band o malapit nang maabot ang counterparty limit. Inilalagay ng mga pag-aaral ng practitioner ang pagbaba sa manual na workload sa [30-50% sa cash positioning, forecasting, at exception handling](https://assistents.ai/blogs/ai-agent-use-cases-in-banking-2026 "AI agent use cases in banking — 2026 assessment"), at pinangalanan ng [2026 banking outlook ng Capgemini](https://www.capgemini.com/insights/research-library/banking-top-trends-2026/ "Capgemini — Top trends in banking 2026") ang agentic AI sa treasury bilang isa sa mga ilang use case kung saan ang 2026 spend ay nagbubunga ng masusukat na cost-to-serve compression.
+Hindi chatbot na nakadikit sa cash position screen ang isang treasury co-pilot sa 2026. Ito ay isang bounded agent na nagbabasa ng mga ISO 20022 statement, nagpo-project ng intraday liquidity, at nagmumungkahi (o, sa loob ng mahigpit na policy envelope, nag-eexecute) ng mga sweep, FX hedge, at intraday repo. Pareho ang pattern sa mga treasury ng Corporate and Investment Banking (CIB): patuloy na nagre-rebalance ng liquidity ang mga agent sa loob ng mga policy band, at umaakyat lamang sa tao kapag malapit nang masira ang isang band o malapit nang maabot ang counterparty limit. Inilalagay ng mga pag-aaral ng practitioner ang pagbaba sa manual na workload sa [30-50% sa cash positioning, forecasting, at exception handling](https://assistents.ai/blogs/ai-agent-use-cases-in-banking-2026 "AI agent use cases in banking: 2026 assessment"), at pinangalanan ng [2026 banking outlook ng Capgemini](https://www.capgemini.com/insights/research-library/banking-top-trends-2026/ "Capgemini: Top trends in banking 2026") ang agentic AI sa treasury bilang isa sa mga ilang use case kung saan ang 2026 spend ay nagbubunga ng masusukat na cost-to-serve compression.
 
-Natural na Part II ang artikulong ito ng [Autonomous Treasury Index](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/). Itinatakda ng index ang destinasyon — programmable liquidity, tokenised deposits, machine-readable policy. Ang co-pilot ang production unit na naghahatid sa isang CIB treasury doon nang hindi nasisira ang SR 11-7, DORA, o EU AI Act.
+Natural na Part II ang artikulong ito ng [Autonomous Treasury Index](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/). Itinatakda ng index ang destinasyon: programmable liquidity, tokenised deposits, machine-readable policy. Ang co-pilot ang production unit na naghahatid sa isang CIB treasury doon nang hindi nasisira ang SR 11-7, DORA, o EU AI Act.
 
 ## 01. Mula eksperimento tungong production
 
 Pilot ang treasury noong 2024–2025. Production na ang treasury sa 2026.
 
-Diretso ang [Forrester Predictions 2026: Banking and Investing](https://www.forrester.com/report/predictions-2026-banking-and-investing/RES185001 "Forrester — Predictions 2026: Banking and Investing"): sa 2026, ililipat ng mayorya ng mga Tier-1 bank ang kahit isang agentic use case mula sandbox tungong live at sinusukat na production environment, at isa ang treasury sa unang tatlong nakakalampas sa bar na iyon. Pareho ang punto ng [2026 banking top-trends report ng Capgemini](https://www.capgemini.com/insights/research-library/banking-top-trends-2026/ "Capgemini — Banking top trends 2026") mula sa kabilang anggulo — lumilipat ang agentic AI investment mula sa mga horizontal productivity experiment tungo sa mga vertical at function-specific deployment, na ang corporate treasury, payments operations, at KYC remediation ang kumukuha ng karamihan sa bagong 2026 budget.
+Diretso ang [Forrester Predictions 2026: Banking and Investing](https://www.forrester.com/report/predictions-2026-banking-and-investing/RES185001 "Forrester: Predictions 2026: Banking and Investing"): sa 2026, ililipat ng mayorya ng mga Tier-1 bank ang kahit isang agentic use case mula sandbox tungong live at sinusukat na production environment, at isa ang treasury sa unang tatlong nakakalampas sa bar na iyon. Pareho ang punto ng [2026 banking top-trends report ng Capgemini](https://www.capgemini.com/insights/research-library/banking-top-trends-2026/ "Capgemini, Banking top trends 2026") mula sa kabilang anggulo, lumilipat ang agentic AI investment mula sa mga horizontal productivity experiment tungo sa mga vertical at function-specific deployment, na ang corporate treasury, payments operations, at KYC remediation ang kumukuha ng karamihan sa bagong 2026 budget.
 
 Ano ang nagbago? Tatlong bagay.
 
@@ -139,9 +139,9 @@ Pangatlo, hindi na hipotetiko ang mga regulator. Pinalawak ang SR 11-7 superviso
 
 May tatlong layer ang isang production treasury co-pilot sa 2026, sa ganitong pagkakasunod-sunod.
 
-**Data.** Binabasa ng agent ang mga ISO 20022 message — `camt.052` (intraday statement), `camt.053` (end-of-day), `camt.054` (debit/credit notification) — at ang pacs.008 customer credit transfer habang dumadaloy sa payment rail ng bangko. Binabasa ng agent ang structured message at nire-reconcile sa general ledger. Itinatampok ng [2026 treasury AI playbook ng Elire](https://web.archive.org/web/20260124183820/https://elire.com/treasurys-ai-playbook-ete-2025/ "Elire — Treasury's AI playbook 2025-2026") ito bilang precondition: kung hindi mababasa ng agent ang structured ISO 20022 data, marketing lamang ang bawat downstream na pag-angkin sa forecast accuracy.
+**Data.** Binabasa ng agent ang mga ISO 20022 message: `camt.052` (intraday statement), `camt.053` (end-of-day), `camt.054` (debit/credit notification): at ang pacs.008 customer credit transfer habang dumadaloy sa payment rail ng bangko. Binabasa ng agent ang structured message at nire-reconcile sa general ledger. Itinatampok ng [2026 treasury AI playbook ng Elire](https://web.archive.org/web/20260124183820/https://elire.com/treasurys-ai-playbook-ete-2025/ "Elire: Treasury's AI playbook 2025-2026") ito bilang precondition: kung hindi mababasa ng agent ang structured ISO 20022 data, marketing lamang ang bawat downstream na pag-angkin sa forecast accuracy.
 
-**Reasoning.** Isang constrained foundation model — karaniwan ay isang internal frontier model na may fine-tuned treasury policy adapter — ang nagpapalit ng realidad ng ISO 20022 sa isang iminumungkahing aksyon. Hindi tumutugma ang reasoning step sa anumang payment rail. Gumagawa ito ng structured tool-call request: "i-sweep ang £180m mula EUR nostro sa BoE-tier counterparty X tungo sa GBP RTGS account Y sa 14:30 upang mapanatili ang GBP intraday buffer sa itaas ng policy floor."
+**Reasoning.** Isang constrained foundation model, karaniwan ay isang internal frontier model na may fine-tuned treasury policy adapter, ang nagpapalit ng realidad ng ISO 20022 sa isang iminumungkahing aksyon. Hindi tumutugma ang reasoning step sa anumang payment rail. Gumagawa ito ng structured tool-call request: "i-sweep ang £180m mula EUR nostro sa BoE-tier counterparty X tungo sa GBP RTGS account Y sa 14:30 upang mapanatili ang GBP intraday buffer sa itaas ng policy floor."
 
 **Tool call.** Tumatawag ang agent sa mga MCP-registered tool. Ang bawat tool ay typed at audited function: `propose_sweep`, `simulate_fx_hedge`, `query_limit`, `submit_pacs008_for_human_approval`. Ang MCP tool lang ang daan tungo sa epekto sa totoong mundo. Ang SWIFT submission sa itaas ng configured threshold ay nagru-route sa isang treasurer na tao para sa sign-off; sa ibaba ng threshold, maaaring magsumite ang agent sa loob ng daylight policy band at lumalapag ang aksyon sa WORM audit log sa loob ng parehong segundo.
 
@@ -155,7 +155,7 @@ Tatlong use case ng treasury co-pilot ang nasa production sa CIB scale sa 2026.
 
 **Cash forecasting.** Ini-ingest ng agent ang historical na ISO 20022 flow, mga client behavioural signal, at mga kilalang calendar event (tax dates, dividend dates, bond coupons) at gumagawa ng 1-day, 5-day, at 30-day cash forecast na may confidence interval. Bumaba ang mean absolute percentage error sa 5-day forecast mula ~7-9% (regression baseline) tungong ~3-4% sa mga mas instrumented na CIB treasury, na materyal na nagpapabuti sa funding plan ng CFO.
 
-**Exception handling.** Tina-triage ng agent ang mga payment exception — failed pacs.008 message, sanctioned-counterparty hit, mismatched remittance — at nagmumungkahi ng disposition (repair, return, escalate). Bumaba ang triage time mula ~7 minuto (tao lamang) tungong ~90 segundo (human-in-the-loop), at lumilipat ang papel ng tao mula data-gathering tungong pagdedesisyon.
+**Exception handling.** Tina-triage ng agent ang mga payment exception: failed pacs.008 message, sanctioned-counterparty hit, mismatched remittance: at nagmumungkahi ng disposition (repair, return, escalate). Bumaba ang triage time mula ~7 minuto (tao lamang) tungong ~90 segundo (human-in-the-loop), at lumilipat ang papel ng tao mula data-gathering tungong pagdedesisyon.
 
 Ang totoong metric ay hindi "mga task na automated"; ito ay "atensyon ng treasurer na inilipat mula data assembly tungo sa paghuhusga." Iyan ang numero na kayang ipagtanggol ng CFO sa board at ng CRO sa regulator.
 
@@ -163,19 +163,19 @@ Ang totoong metric ay hindi "mga task na automated"; ito ay "atensyon ng treasur
 
 Isang model risk problem ang agentic treasury bago ito maging productivity story.
 
-**SR 11-7 at MRM.** Sa ilalim ng [SR 11-7 model risk management guidance ng Federal Reserve](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Federal Reserve — SR 11-7 model risk management"), ang anumang model na materyal na nakakaapekto sa mga desisyong pinansyal ay nangangailangan ng documented development, independent validation, at patuloy na performance monitoring. Isang model ang treasury co-pilot sa ilalim ng SR 11-7. Pagmamay-ari ng MRM ang inventory entry, pagmamay-ari ng validation ang challenger testing (natatalo ba ng forecast ng agent ang regression baseline sa isang held-out window?), at pagmamay-ari ng production ang drift monitoring. Mali ang pag-classify ng risk ng mga bangko na itinuturing ang co-pilot bilang "tooling lamang."
+**SR 11-7 at MRM.** Sa ilalim ng [SR 11-7 model risk management guidance ng Federal Reserve](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Federal Reserve: SR 11-7 model risk management"), ang anumang model na materyal na nakakaapekto sa mga desisyong pinansyal ay nangangailangan ng documented development, independent validation, at patuloy na performance monitoring. Isang model ang treasury co-pilot sa ilalim ng SR 11-7. Pagmamay-ari ng MRM ang inventory entry, pagmamay-ari ng validation ang challenger testing (natatalo ba ng forecast ng agent ang regression baseline sa isang held-out window?), at pagmamay-ari ng production ang drift monitoring. Mali ang pag-classify ng risk ng mga bangko na itinuturing ang co-pilot bilang "tooling lamang."
 
-**DORA.** Ginagawang ultimate accountable ang board sa ICT risk ang Article 5 ng [Regulation (EU) 2022/2554 (DORA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Digital Operational Resilience Act"). Mga sistemang ICT ang treasury co-pilot na sumusuporta sa kritikal na function — dapat pumirma ang board sa risk framework, sa third-party provider concentration, at sa exit plan. Ang kill switch (bawiin ang MCP tool access at i-roll back tungo sa human-only operation sa loob ng minuto) ay isang DORA control, hindi nice-to-have.
+**DORA.** Ginagawang ultimate accountable ang board sa ICT risk ang Article 5 ng [Regulation (EU) 2022/2554 (DORA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Digital Operational Resilience Act"). Mga sistemang ICT ang treasury co-pilot na sumusuporta sa kritikal na function: dapat pumirma ang board sa risk framework, sa third-party provider concentration, at sa exit plan. Ang kill switch (bawiin ang MCP tool access at i-roll back tungo sa human-only operation sa loob ng minuto) ay isang DORA control, hindi nice-to-have.
 
 **EU AI Act.** Ang isang treasury co-pilot na nakakaimpluwensya sa mga materyal na desisyong pinansyal ay nahuhulog sa high-risk classification, na nag-oobliga sa bangko na magpanatili ng risk-management system, mag-log ng lahat ng operasyon sa OTLP-compliant telemetry, magpatakbo ng human oversight, at gumawa ng conformity documentation kapag hiniling. Ang realistic na implementasyon ay full OTLP trace sa bawat reasoning step ng agent kasama ang WORM-stored tool-call audit log, at isang human reviewer para sa anumang aksyon na tumatawid sa policy band.
 
 **Supervisory dialogue.** Naging tahasan ang Bank of England (BoE) at ang Financial Conduct Authority (FCA) sa buong 2025-2026 na inaasahan nilang makita ang inventory, ang validation evidence, at ang kill switch, sa ganoong pagkakasunod-sunod. Maganda ang takbo ng usapan kapag kayang ipakita ng CRO ang tatlong iyon sa loob ng iisang silid.
 
-Moat ang control plane. Ang isang bangko na kayang ipakita sa supervisor nito ang MCP registry, ang OPA policy file, ang WORM audit log, ang OTLP trace stream, at ang SR 11-7 validation pack — sa iisang upuan — ay handa nang magpatakbo ng treasury co-pilot sa production. Ang isang bangko na hindi kaya ay nagpapatakbo ng hindi awtorisadong pilot.
+Moat ang control plane. Ang isang bangko na kayang ipakita sa supervisor nito ang MCP registry, ang OPA policy file, ang WORM audit log, ang OTLP trace stream, at ang SR 11-7 validation pack, sa iisang upuan, ay handa nang magpatakbo ng treasury co-pilot sa production. Ang isang bangko na hindi kaya ay nagpapatakbo ng hindi awtorisadong pilot.
 
 ## Konklusyon
 
-Itinakda ng Autonomous Treasury Index ang destinasyon: programmable liquidity, tokenised deposits, machine-readable policy. Part II ang piyesang ito — ang production unit na naghahatid sa isang CIB treasury doon. Matatag ang pattern: ISO 20022 data, MCP-bounded tool call, SR 11-7 governance, DORA accountability, EU AI Act audit. Pareho ang hugis ng mga 2026 treasury co-pilot na nakakaligtas sa kanilang unang supervisor review; pareho rin ang tatlong bagay na kulang sa mga hindi nakaligtas — ang MRM validation pack, ang kill switch, at ang WORM audit log.
+Itinakda ng Autonomous Treasury Index ang destinasyon: programmable liquidity, tokenised deposits, machine-readable policy. Part II ang piyesang ito: ang production unit na naghahatid sa isang CIB treasury doon. Matatag ang pattern: ISO 20022 data, MCP-bounded tool call, SR 11-7 governance, DORA accountability, EU AI Act audit. Pareho ang hugis ng mga 2026 treasury co-pilot na nakakaligtas sa kanilang unang supervisor review; pareho rin ang tatlong bagay na kulang sa mga hindi nakaligtas: ang MRM validation pack, ang kill switch, at ang WORM audit log.
 
 Hindi ang model ang kawili-wiling gawain sa 2026. Ito ay ang control plane sa palibot ng model, at ang CFO conversation na nagpapalit sa 30-50% pagbaba sa manual na workload tungo sa isang depensableng cost-to-serve number.
 

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstracte architectuurfoto als visuele sleutel voor de Banking Resilience Index 2026 — AI-risico, concentratierisico cloud, kwantumveilige beveiliging, betalingscontinuïteit en kritieke derdenafhankelijkheid samengevat in één scorebord voor operationele veerkracht"
+banner_alt: "Abstracte architectuurfoto als visuele sleutel voor de Banking Resilience Index 2026: AI-risico, concentratierisico cloud, kwantumveilige beveiliging, betalingscontinuïteit en kritieke derdenafhankelijkheid samengevat in één scorebord voor operationele veerkracht"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Banking Resilience Index 2026: AI, cloud, kwantum en derden"
 short_name: "sebastienrousseau"
 subtitle: "Operationele veerkracht omvat in 2026 AI-systemen, cloudplatforms, cryptografische afhankelijkheden, betalingsrails en derde partijen; banken hebben één gecombineerde index nodig."
 tags: "operationele veerkracht, DORA, AI-risico, concentratierisico cloud, kwantumrisico, betalingsveerkracht, derdenrisico"
-excerpt: "Een Banking Resilience Index 2026 — AI-risico, concentratierisico cloud, kwantumveilige migratie, betalingscontinuïteit en kritieke derdenafhankelijkheid samengevoegd tot één scorebord voor operationele veerkracht dat zowel de raad als de toezichthouder kan lezen."
+excerpt: "Een Banking Resilience Index 2026: AI-risico, concentratierisico cloud, kwantumveilige migratie, betalingscontinuïteit en kritieke derdenafhankelijkheid samengevoegd tot één scorebord voor operationele veerkracht dat zowel de raad als de toezichthouder kan lezen."
 theme-color: "0, 83, 191"
 title: "Banking Resilience Index 2026: AI, cloud, kwantum, betalingen en derdenrisico"
 url: "https://sebastienrousseau.com/nl/2026-06-08-banking-resilience-index-2026-ai-cloud"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Een Banking Resilience Index 2026 — AI-risico, concentratierisico cloud, kwantumveilige migratie, betalingscontinuïteit en kritieke derdenafhankelijkheid samen gemeten, niet als vijf gescheiden compliance-silo's.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Een Banking Resilience Index 2026: AI-risico, concentratierisico cloud, kwantumveilige migratie, betalingscontinuïteit en kritieke derdenafhankelijkheid samen gemeten, niet als vijf gescheiden compliance-silo's.</p>
 <p class="post-lead-heading"><strong>Belangrijkste punten</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Veerkracht is niet langer domeinspecifiek.</strong> AI, cloud, cryptografie, betalingen en derde partijen vormen één onderling verweven faaloppervlak — de index meet het systeem, niet de onderdelen.</li>
+  <li><strong>Veerkracht is niet langer domeinspecifiek.</strong> AI, cloud, cryptografie, betalingen en derde partijen vormen één onderling verweven faaloppervlak: de index meet het systeem, niet de onderdelen.</li>
   <li><strong>De raad heeft één scorebord nodig.</strong> RTO's, RPO's, herstelbewijs, recentheid van exit-tests en concentratiemetrieken samengebracht in één overzicht dat de auditcommissie in één zitting kan lezen.</li>
-  <li><strong>DORA is het bindende regelgevingskader.</strong> ICT-register, exitplannen, TLPT en concentratielimieten voor derde partijen bepalen wat "klaar" betekent in de EU — en toezichthouders vragen nu om bewijs, niet om verhaal.</li>
+  <li><strong>DORA is het bindende regelgevingskader.</strong> ICT-register, exitplannen, TLPT en concentratielimieten voor derde partijen bepalen wat "klaar" betekent in de EU: en toezichthouders vragen nu om bewijs, niet om verhaal.</li>
   <li><strong>Kwantumveilige migratie is een metriek voor operationele veerkracht, geen beveiligingsmetriek.</strong> Langlevende data die vandaag wordt blootgesteld, valt morgen door de veerkrachttest.</li>
   <li><strong>Concentratie van derde partijen is nu systemisch.</strong> Single-hyperscaler-, single-PSP- en single-LLM-leveranciersafhankelijkheden vertalen zich op het scorebord rechtstreeks naar single points of failure.</li>
 </ul>
@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-end -->
 
 
-Bankveerkracht is in 2026 niet langer alleen bedrijfscontinuïteit of disaster recovery. Het is het vermogen om verstoring te voorkomen, te weerstaan, te herstellen, uit te leggen en te bewijzen — over AI-systemen, cloudplatforms, cryptografie, betalingsrails, data en kritieke derde partijen heen. De index moet laten zien waar een bank operationeel sterk is en waar veerkracht alleen wordt aangenomen.
+Bankveerkracht is in 2026 niet langer alleen bedrijfscontinuïteit of disaster recovery. Het is het vermogen om verstoring te voorkomen, te weerstaan, te herstellen, uit te leggen en te bewijzen: over AI-systemen, cloudplatforms, cryptografie, betalingsrails, data en kritieke derde partijen heen. De index moet laten zien waar een bank operationeel sterk is en waar veerkracht alleen wordt aangenomen.
 
 ---
 

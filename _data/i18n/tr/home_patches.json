@@ -1,5 +1,5 @@
 {
-  "_comment": "Turkish home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Turkish home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">Kuantum güvenli kriptografi, ISO 20022 geçişi ve toptan ödemelerin geleceği üzerine güncel araştırma ve yazılar.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoin'ler GENIUS Act kapsamında getiri ödeyemiyor. BlackRock'un BRSRV ve BSTBL başvuruları çıkış yolunu gösteriyor: düzenlenmiş bir stablecoin ile yan yana çalışan tokenize edilmiş bir para piyasası fonu, getirinin bitişik ve uyumlu bir ray üzerinden sunulmasını sağlıyor.</p>"
     ],
     [

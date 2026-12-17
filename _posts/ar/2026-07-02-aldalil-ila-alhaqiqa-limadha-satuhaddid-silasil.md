@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "شبكة تجريدية لدفتر أستاذ موزع تتبلور إلى عمود فقري معتمد للتدقيق — تجسد الانتقال من عمليات التدقيق بأثر رجعي القائمة على الكيان إلى ضمان سلسلة كتل مستمر وقابل للتحقق تشفيريًا للصيرفة بالجملة"
+banner_alt: "شبكة تجريدية لدفتر أستاذ موزع تتبلور إلى عمود فقري معتمد للتدقيق: تجسد الانتقال من عمليات التدقيق بأثر رجعي القائمة على الكيان إلى ضمان سلسلة كتل مستمر وقابل للتحقق تشفيريًا للصيرفة بالجملة"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "من الدليل إلى الحقيقة: سلاسل الكتل المعتمدة والثقة المصرفية"
 short_name: "sebastienrousseau"
-subtitle: "لماذا سيحدد ضمان دفتر الأستاذ القابل للاعتماد — لا عدم القابلية للتغيير وحدها — الثقة المؤسسية في 2026: تقييم الحوكمة وسلامة التوافق والتشفير والعقود الذكية وقابلية الملاحظة وفق DORA و ISO/IEC TC 307 و PFMI الخاصة بـ CPMI-IOSCO."
+subtitle: "لماذا سيحدد ضمان دفتر الأستاذ القابل للاعتماد، لا عدم القابلية للتغيير وحدها، الثقة المؤسسية في 2026: تقييم الحوكمة وسلامة التوافق والتشفير والعقود الذكية وقابلية الملاحظة وفق DORA و ISO/IEC TC 307 و PFMI الخاصة بـ CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "من الدليل إلى الحقيقة: لماذا ستحدد سلاسل الكتل المعتمدة الحقبة القادمة للثقة المصرفية"
@@ -156,7 +156,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 | **تقدم ISO/IEC TC 307** | الانتقال من التقارير الفنية ISO/TR إلى مخططات اعتماد رسمية | يرسي أول إطار موحد لاعتماد محركات دفتر الأستاذ الموزع | **ISO/IEC JTC 1 / SC 44** (تقنيات دفتر الأستاذ الموزع) |
 | **مرحلة النموذج الأولي لمشروع Agorá** | أكثر من 40 مصرفًا تجاريًا مشاركًا؛ اختبار دفتر أستاذ موحد للودائع المُرمَّزة | ينقل المقاصة عبر الحدود من المراسلة (SWIFT) إلى التسوية الذرية المُرمَّزة | **مركز الابتكار في بنك التسويات الدولية (BIS)** |
 | **تدقيق الطرف الثالث DORA المادة 30** | تدقيق 100% من مزودي العقد ومضيفي البنية التحتية وفق معايير الأمان | يقضي على "عقد التحقق الخفية"؛ يفرض شفافية كاملة لسلسلة التوريد | **الهيئات الرقابية الأوروبية (ESA)** |
-| **ISO/IEC 42001 (حوكمة الذكاء الاصطناعي)** | جعل سجلات نماذج وتدريب الذكاء الاصطناعي غير قابلة للتغيير تشفيريًا على السلسلة | يستخدم سلسلة الكتل كسجل إثبات غير قابل للتغيير ("العمود الفقري للتدقيق") للتعلم الآلي | **ISO/IEC 42001:2023** (تكنولوجيا المعلومات — الذكاء الاصطناعي) |
+| **ISO/IEC 42001 (حوكمة الذكاء الاصطناعي)** | جعل سجلات نماذج وتدريب الذكاء الاصطناعي غير قابلة للتغيير تشفيريًا على السلسلة | يستخدم سلسلة الكتل كسجل إثبات غير قابل للتغيير ("العمود الفقري للتدقيق") للتعلم الآلي | **ISO/IEC 42001:2023** (تكنولوجيا المعلومات، الذكاء الاصطناعي) |
 | **كفاية رأس المال بازل III** | خفض احتياطيات رأس المال للمخاطر التشغيلية بناءً على خفض موثق للتعقيد | تحتسب أطر المخاطر التشغيلية الموحدة مباشرةً مرونة دفتر الأستاذ المتحقق منها | **لجنة بازل للرقابة المصرفية (BCBS)** |
 
 ## 05. "العمود الفقري للتدقيق" في الذكاء الاصطناعي: ذكاء احتمالي على بنية تحتية حتمية
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1، Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2، Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3، Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4، Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 للتنقل بنجاح في الانتقال من الثقة التنظيمية إلى الثقة البنيوية، ينبغي على مديري البنوك وكبار الإداريين تنفيذ أربعة توجيهات رئيسية فورًا:
 
-1. **جعل عمليات تدقيق دفتر الأستاذ إلزامية في إدارة مخاطر المؤسسة (ERM)**: فرض سياسة بألا تُنشر أي منصة دفتر أستاذ موزع — خاصة أو عامة أو اتحادية — للوظائف الحرجة أو المهمة (CIF) دون تدقيقها وفق **بنية مؤشر سلاسل الكتل المعتمدة** ذات الطبقات الخمس (الحد الأدنى CMM المستوى 3).  
+1. **جعل عمليات تدقيق دفتر الأستاذ إلزامية في إدارة مخاطر المؤسسة (ERM)**: فرض سياسة بألا تُنشر أي منصة دفتر أستاذ موزع، خاصة أو عامة أو اتحادية، للوظائف الحرجة أو المهمة (CIF) دون تدقيقها وفق **بنية مؤشر سلاسل الكتل المعتمدة** ذات الطبقات الخمس (الحد الأدنى CMM المستوى 3).  
 2. **دمج سلاسل الكتل كعمود فقري للإثبات في الذكاء الاصطناعي وفق ISO 42001**: تكليف مدير المخاطر وكبير مهندسي الذكاء الاصطناعي بدمج جميع نماذج التعلم الآلي عالية التأثير مع سلسلة كتل معتمدة، مُنشئين سجل تدقيق مقاومًا للعبث لإصدارات النماذج والأوزان والمدخلات والقرارات.  
 3. **تدقيق سلسلة توريد عقد التحقق (DORA المادة 30)**: مطالبة قسم المشتريات بتدقيق جميع الأطراف الثالثة التي تستضيف عقد تحقق أو تدير الاستضافة السحابية لشبكات DLT، مع فرض نفس معايير الأمن السيبراني والمرونة التشغيلية المطبقة على عقد البنك السحابية الداخلية.  
 4. **مواءمة بنى دفتر الأستاذ مع CPMI-IOSCO و BCBS 239**: تكليف فريق هندسة المنصة بمواءمة القياس عن بُعد لمخرجات دفتر الأستاذ مباشرةً مع متطلبات إبلاغ البيانات في **BCBS 239**، وضمان امتثال معلمات التوافق ونهائية التسوية بدقة لـ**المبدأين 8 و9 من CPMI-IOSCO**.
@@ -230,8 +230,8 @@ sequenceDiagram
 
 * لجنة بازل للرقابة المصرفية (BCBS)، 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. بازل: بنك التسويات الدولية. متاح على: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures وTechnical Committee of the International Organization of Securities Commissions (CPMI-IOSCO)، 2012. *Principles for financial market infrastructures*. بازل: بنك التسويات الدولية. متاح على: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* الهيئة المصرفية الأوروبية (EBA)، 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. باريس: EBA. متاح على: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* الهيئة المصرفية الأوروبية (EBA)، 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. باريس: EBA. متاح على: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * البرلمان الأوروبي ومجلس الاتحاد الأوروبي، 2022. *اللائحة (الاتحاد الأوروبي) 2022/2554 بشأن المرونة التشغيلية الرقمية للقطاع المالي (DORA)*. بروكسل: الجريدة الرسمية للاتحاد الأوروبي. متاح على: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42، 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. جنيف: المنظمة الدولية للتوحيد القياسي. متاح على: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* اللجنة الفنية ISO/IEC 307، 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. جنيف: المنظمة الدولية للتوحيد القياسي. متاح على: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42، 2023. *ISO/IEC 42001:2023، Information technology، Artificial intelligence، Management system*. جنيف: المنظمة الدولية للتوحيد القياسي. متاح على: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* اللجنة الفنية ISO/IEC 307، 2020. *ISO/IEC 22739:2020، Blockchain and distributed ledger technologies، Vocabulary*. جنيف: المنظمة الدولية للتوحيد القياسي. متاح على: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST)، 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. غايثرسبرغ: U.S. Department of Commerce. متاح على: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

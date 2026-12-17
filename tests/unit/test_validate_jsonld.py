@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for scripts/validate_jsonld.py — structured-data + feed validator.
+"""Tests for scripts/validate_jsonld.py: structured-data + feed validator.
 
 We exercise the specific regression classes the validator was built to
 catch, so any future change that loosens the gate breaks a test.
@@ -176,7 +176,7 @@ def test_feed_rss_catches_duplicate_guid(tmp_path):
 
 
 def test_feed_rss_invalid_xml_caught(tmp_path):
-    # Bare `&` in title — the exact regression Static Site Generator shipped.
+    # Bare `&` in title: the exact regression Static Site Generator shipped.
     bad = RSS_GOOD.replace("<title>A Post</title>", "<title>A & Post</title>")
     p = write(tmp_path, "rss.xml", bad)
     errors, _ = v.validate_feed(p)
@@ -338,11 +338,11 @@ def test_validate_page_passes_when_csp_and_jsonld_both_correct(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# @id uniqueness — a node may carry several @types without colliding with
+# @id uniqueness: a node may carry several @types without colliding with
 # itself. iter_typed_nodes yields one node once per @type, which is what the
 # required-field checks want; applying it to @id uniqueness made every
 # ["Organization", "Brand"] node a duplicate of itself, 10051 warnings across
-# the site — enough noise to bury a real collision.
+# the site: enough noise to bury a real collision.
 # ---------------------------------------------------------------------------
 
 

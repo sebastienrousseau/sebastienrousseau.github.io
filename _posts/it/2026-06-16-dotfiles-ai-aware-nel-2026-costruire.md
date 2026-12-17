@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Postazione sviluppatore in penombra — emblema di dotfiles AI-aware, riproducibili e sicuri per server MCP, firma SLSA, segreti age/SOPS e parità multi-shell"
+banner_alt: "Postazione sviluppatore in penombra: emblema di dotfiles AI-aware, riproducibili e sicuri per server MCP, firma SLSA, segreti age/SOPS e parità multi-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Colmare lo scarto tra configurazione dichiarativa della postazione e catene di fornitura software sicure nell'era dei modelli AI locali e degli strumenti sviluppatore agentici.
 
-Il riferimento open source di questo articolo è [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — configurazione dichiarativa della postazione"). Il repository si presenta così: dotfiles dichiarativi per macOS, Linux e WSL, con parità multi-shell, avvio sub-secondo, release firmate SLSA e configurazione AI/MCP-aware.
+Il riferimento open source di questo articolo è [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: configurazione dichiarativa della postazione"). Il repository si presenta così: dotfiles dichiarativi per macOS, Linux e WSL, con parità multi-shell, avvio sub-secondo, release firmate SLSA e configurazione AI/MCP-aware.
 
 ## Perché questo progetto open source conta nel 2026
 
@@ -135,7 +135,7 @@ Il quadro di sicurezza dell'ambiente di sviluppo è cambiato radicalmente con la
 
 Se l'ambiente locale dello sviluppatore non ha confini rigorosi, questi strumenti AI autonomi possono leggere inavvertitamente dati personali sensibili, esfiltrare credenziali cloud verso API LLM pubbliche o eseguire pacchetti malevoli durante le build automatizzate.
 
-In base al Digital Operational Resilience Act (DORA) e al NIST Cybersecurity Framework (CSF) 2.0, le istituzioni finanziarie sono giuridicamente obbligate a verificare provenienza e integrità di sicurezza di ogni dispositivo che accede alla catena di fornitura software. I "laptop fiocco di neve" — configurazioni manuali, non auditate, alla deriva — non sono più conformi agli standard bancari globali.
+In base al Digital Operational Resilience Act (DORA) e al NIST Cybersecurity Framework (CSF) 2.0, le istituzioni finanziarie sono giuridicamente obbligate a verificare provenienza e integrità di sicurezza di ogni dispositivo che accede alla catena di fornitura software. I "laptop fiocco di neve" (configurazioni manuali, non auditate, alla deriva) non sono più conformi agli standard bancari globali.
 
 [I Dotfiles di Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) risolvono il problema. Sono un framework open source dichiarativo di gestione delle postazioni che stabilisce ambienti sviluppatore sicuri e riproducibili. Imponendo una baseline di configurazione standardizzata e auditabile, il progetto produce un alto Return on Resilience (RoR), riducendo l'onboarding sviluppatore da settimane a ore e proteggendo le catene di fornitura finanziarie sensibili dalle vulnerabilità degli endpoint.
 

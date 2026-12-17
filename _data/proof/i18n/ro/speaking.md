@@ -149,7 +149,7 @@ faq:
   - q: Adaptați prezentarea la instituția noastră?
     a: Da. Fiecare conferință este remontată pentru arhitectura, autoritățile și foaia dumneavoastră de parcurs. Vorbim înainte, iar firul prezentării îl vedeți înainte de ziua respectivă.
   - q: Sunteți neutru față de furnizori sau este o prezentare de produs?
-    a: Neutru. Nu vând o platformă și nu urc pe scenă ca să promovez un furnizor. Când pomenesc un instrument, este fiindcă se potrivește — și spun când este al meu.
+    a: Neutru. Nu vând o platformă și nu urc pe scenă ca să promovez un furnizor. Când pomenesc un instrument, este fiindcă se potrivește, și spun când este al meu.
   - q: Puteți vorbi sub acord de confidențialitate sau despre subiecte sensibile?
     a: Da. Lucrez fără probleme sub acord de confidențialitate și pot discuta chestiuni confidențiale. Spuneți-mi ce nu trebuie să iasă din sală.
   - q: Călătoriți și de cât timp aveți nevoie în avans?

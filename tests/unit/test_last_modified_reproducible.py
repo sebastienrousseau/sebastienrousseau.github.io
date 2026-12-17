@@ -4,7 +4,7 @@
 """`update_last_modified_date` is what made the rebuild non-identical.
 
 A page with a `last_reviewed` date in frontmatter gets that date. A page
-without one — the category, topic, case-study and speaking listings — fell
+without one (the category, topic, case-study and speaking listings) fell
 back to `date.today()`, so two builds either side of midnight UTC stamped
 different days and the byte-identical diff failed (CI run 33281416595).
 
@@ -56,7 +56,7 @@ def test_two_builds_at_different_times_agree_when_pinned(
 ) -> None:
     """The failure shape, reproduced and then fixed.
 
-    Unpinned, a listing page stamped either side of midnight differs — that
+    Unpinned, a listing page stamped either side of midnight differs: that
     is exactly what broke the byte-identical diff. Pinned, it does not.
     """
     before = dt.datetime(2026, 8, 29, 23, 37, 39, tzinfo=dt.UTC)
@@ -76,7 +76,7 @@ def test_two_builds_at_different_times_agree_when_pinned(
     first = _stamp(META, "categories/index.html", _Ctx())
     _Clock.moment = after
     second = _stamp(META, "categories/index.html", _Ctx())
-    assert first != second, "unpinned, the two builds disagree — the original bug"
+    assert first != second, "unpinned, the two builds disagree: the original bug"
     assert 'content="2026-08-29"' in first
     assert 'content="2026-08-30"' in second
 

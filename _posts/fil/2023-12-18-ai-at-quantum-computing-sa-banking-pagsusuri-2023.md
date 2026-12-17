@@ -2,7 +2,7 @@
 title: "Ang kalagayan ng AI at ng quantum computing sa banking: pagsusuri sa 2023"
 tags: "AI in banking, quantum computing, open-source LLMs, AI regulation, AI governance, post-quantum cryptography, risk management, 2023 review, banking innovation, serbisyong pinansyal, ISO 20022, AI, open source"
 subtitle: "Mga modelong AI na bukas ang pinagmulan, ang quantum na proteksiyon ng HSBC sa kalakalan, at ang tanawin ng pamamahala sa AI noong 2023."
-description: "Pagsusuri sa 2023: ang epekto ng AI at ng quantum computing sa banking — ang pag-angat ng malalaking modelo ng wikang bukas ang pinagmulan, ang paggamit ng HSBC ng QKD sa kalakalang FX, at ang umuusbong na tanawin ng pamamahala sa AI."
+description: "Pagsusuri sa 2023: ang epekto ng AI at ng quantum computing sa banking, ang pag-angat ng malalaking modelo ng wikang bukas ang pinagmulan, ang paggamit ng HSBC ng QKD sa kalakalang FX, at ang umuusbong na tanawin ng pamamahala sa AI."
 date: "Dec 18, 2023"
 language: "fil-PH"
 locale: "fil_PH"

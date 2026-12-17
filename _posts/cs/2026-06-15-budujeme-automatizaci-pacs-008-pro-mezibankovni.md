@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Pracovník v kanceláři s hlasovým asistentem a notebookem — symbol strukturovaných, strojově čitelných mezibankovních platebních zpráv, které automatizace pacs.008 zpřístupňuje programátorsky"
+banner_alt: "Pracovník v kanceláři s hlasovým asistentem a notebookem: symbol strukturovaných, strojově čitelných mezibankovních platebních zpráv, které automatizace pacs.008 zpřístupňuje programátorsky"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Pacs008 je open source Python knihovna, která automatizuje generování a validaci ISO 20022 pacs.008 FI-to-FI klientských úvěrových převodů — strukturované adresy, BAH head.001 obálka, kontrolní součty BIC/LEI/IBAN, OpenTelemetry sledování UETR — připravená na SWIFT cutover v listopadu 2026."
+description: "Pacs008 je open source Python knihovna, která automatizuje generování a validaci ISO 20022 pacs.008 FI-to-FI klientských úvěrových převodů: strukturované adresy, BAH head.001 obálka, kontrolní součty BIC/LEI/IBAN, OpenTelemetry sledování UETR: připravená na SWIFT cutover v listopadu 2026."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Automatizace pacs.008 pro éru ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 je open source Python toolkit, který zpřístupňuje ISO 20022 FI-to-FI klientské úvěrové převody programátorsky — strukturované adresy, validace, směrování, compliance háčky a termín SWIFT z listopadu 2026 zabudované jako výchozí nastavení."
+excerpt: "pacs008 je open source Python toolkit, který zpřístupňuje ISO 20022 FI-to-FI klientské úvěrové převody programátorsky: strukturované adresy, validace, směrování, compliance háčky a termín SWIFT z listopadu 2026 zabudované jako výchozí nastavení."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Přemostění mezery mezi legacy finančními daty a strukturovaným mezibankovním zasíláním zpráv prostřednictvím auditovatelné Python pipeline validované proti schématu.
 
-Open source referenčním bodem tohoto článku je [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — open source Python knihovna"). Repozitář je pozicován jako Python knihovna pro automatizaci ISO 20022 pacs.008 FI-to-FI XML zpráv klientského úvěrového převodu.
+Open source referenčním bodem tohoto článku je [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: open source Python knihovna"). Repozitář je pozicován jako Python knihovna pro automatizaci ISO 20022 pacs.008 FI-to-FI XML zpráv klientského úvěrového převodu.
 
 ## Proč na tomto open source projektu v roce 2026 záleží
 
@@ -146,7 +146,7 @@ místo abych je nechal skryté v kódu.
 **Validace běží před generováním, ne po něm.** Instinkt většiny platebních
 prostředí je vygenerovat zprávu a teprve pak ji zkontrolovat, protože tak je
 tvarován kontrolní proces: vznikne soubor, někdo jej prohlédne, výjimky putují do
-fronty. Toto pořadí zaručuje, že se vady najdou v místě nejmenší páky — až když
+fronty. Toto pořadí zaručuje, že se vady najdou v místě nejmenší páky: až když
 je práce na sestavení zprávy hotová, a často až když zpráva opustila instituci.
 Validovat nejdřív znamená, že nevyhovující adresa nebo chybný IBAN je selháním
 buildu, nikoli odmítnutím v síti.
@@ -162,7 +162,7 @@ skutečné smlouvy sítě, jakmile se kterákoli strana změní. Schémata jsou 
 smlouva; cokoli jiného je druhý zdroj pravdy čekající, až si budou odporovat.
 
 **Míří na CI, ne na krok revize.** Validátor, na jehož spuštění si musí někdo
-vzpomenout, je validátor, který se pod tlakem termínů přestane spouštět — tedy
+vzpomenout, je validátor, který se pod tlakem termínů přestane spouštět: tedy
 přesně tehdy, kdy je nejdůležitější.
 
 Co knihovna záměrně nedělá, je stejně záměrné. Je to nástroj vrstvy zpráv.
@@ -206,7 +206,7 @@ Využitím open source Python knihovny získávají instituce zásadní výhody:
 
 ## Návrh ohraničené mezibankovní pipeline
 
-Hlavní zranitelností mezibankovního zúčtování je „neřízené dávkové generování" — generování souborů bez jasné, ohraničené verifikační smyčky. Pacs008 je navržen tak, aby fungoval jako jádrový validační engine uvnitř striktně řízené, vícestupňové transakční pipeline.
+Hlavní zranitelností mezibankovního zúčtování je „neřízené dávkové generování": generování souborů bez jasné, ohraničené verifikační smyčky. Pacs008 je navržen tak, aby fungoval jako jádrový validační engine uvnitř striktně řízené, vícestupňové transakční pipeline.
 
 Provozní tok níže ukazuje, jak surová transakční data procházejí pipeline pacs008 a generují kryptograficky zabezpečený pacs.008 soubor odpovídající schématu obalený v BAH obálce:
 
@@ -301,7 +301,7 @@ Pacs008 přichází s vestavěnými validátory pro Bank Identifier Codes (BIC) 
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Globální velkoobchodní platby v roce 2026: ISO 20022, obnova RTGS a ekonomika interoperability" tabindex="-1"><img alt="Mapa architektury globálních velkoobchodních plateb pro rok 2026 zobrazující ISO 20022, obnovu RTGS, přeshraniční koridory, likviditní okna a DLT pilotní projekty zúčtování" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Globální velkoobchodní platby v roce 2026: ISO 20022, obnova RTGS a ekonomika interoperability</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI jako operační systém plateb: podvody, směrování, odolnost a compliance v roce 2026" tabindex="-1"><img alt="Diagram AI operačního systému plateb zobrazující skórování podvodů, multi-rail směrování, předpovídání likvidity, data ISO 20022, compliance screening a opravu výjimek" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI jako operační systém plateb: podvody, směrování, odolnost a compliance v roce 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Termín pacs.008 pro strukturované adresy v listopadu 2026: šestiměsíční pohled" tabindex="-1"><img alt="Diagram strukturované adresy ISO 20022 pacs.008 — pole zpráv přeshraničních plateb se zvýrazněnými TwnNm a Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Termín pacs.008 pro strukturované adresy v listopadu 2026: šestiměsíční pohled</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Termín pacs.008 pro strukturované adresy v listopadu 2026: šestiměsíční pohled" tabindex="-1"><img alt="Diagram strukturované adresy ISO 20022 pacs.008: pole zpráv přeshraničních plateb se zvýrazněnými TwnNm a Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Termín pacs.008 pro strukturované adresy v listopadu 2026: šestiměsíční pohled</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

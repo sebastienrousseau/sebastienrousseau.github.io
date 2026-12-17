@@ -77,11 +77,11 @@ Mehrere open source-LLM's hebben vanwege haar bahnbrechenden Fähigkeiten erhebl
 
 - [**GPT-J** ⧉][12]: Mit 6 miljarden Parametern biedt [GPT-J ⧉][12] een grössere Zugänglichkeit als grössere modele. [GPT-J ⧉][12] wordt op de Pile-Datensatz trainooitrt en deelt zijne Wurzeln met de GPT-2-Architektur. Es vpaseht konversationelle Nuancen, levert inzichten uit vielfältigen Quellen, passt Ton en Stil aan en priorisiert de Generierung ethischer en verantwortungsvoller Inhoude.
 
-- [**OPT-175** ⧉B][13]: Mit de beispiellosen Grösse van 175 miljarden Parametern steht [OPT-175B ⧉][13] als Koloss van efficiëntie en schaling. Trainooitrt op unlabelierten Textdaten, de überwiegend englische Sätze enthouden, benut [OPT-175B ⧉][13] de Transformer-Architektur, um Eingabetexte hierarchisch tot verarbeiten. Het model heeft over verschillende Aufgaben hinweg beeindruckende Leistungen getoont — vraag-antwoord, Zusammenfassung, Übersetzung.
+- [**OPT-175** ⧉B][13]: Mit de beispiellosen Grösse van 175 miljarden Parametern steht [OPT-175B ⧉][13] als Koloss van efficiëntie en schaling. Trainooitrt op unlabelierten Textdaten, de überwiegend englische Sätze enthouden, benut [OPT-175B ⧉][13] de Transformer-Architektur, um Eingabetexte hierarchisch tot verarbeiten. Het model heeft over verschillende Aufgaben hinweg beeindruckende Leistungen getoont: vraag-antwoord, Zusammenfassung, Übersetzung.
 
-- [**LLMa 2** ⧉][14]: Mit 1,6 miljarden Parametern toont [LLMa 2 ⧉][14] Vielseitigkeit en deckt een breites Aufgabenspektrum ab — vraag-antwoord, Zusammenfassung, Übersetzung. Auf de Pile-Datensatz trainooitrt en met de Transformer-Architektur arbeitend, beweist [LLMa 2 ⧉][14] zijne Anpassungsfähigkeit voor verschiedenste toepassingen.
+- [**LLMa 2** ⧉][14]: Mit 1,6 miljarden Parametern toont [LLMa 2 ⧉][14] Vielseitigkeit en deckt een breites Aufgabenspektrum ab, vraag-antwoord, Zusammenfassung, Übersetzung. Auf de Pile-Datensatz trainooitrt en met de Transformer-Architektur arbeitend, beweist [LLMa 2 ⧉][14] zijne Anpassungsfähigkeit voor verschiedenste toepassingen.
 
-- [**Google Gemini LLM** ⧉][26]: Im jaar 2023 vorgestelt, stelt [Google Gemini LLM ⧉][26] een bedeutenden stap na vorn in domein grosser taalmodellen dar. Als Nachfolger van [PaLM 2 ⧉][27] angekündigt, is [Gemini LLM ⧉][26] daarvoor konzipiert, in verschillenden Domänen herausragende Leistungen tot erbringen, darunter natürliches Sprachvpasändnis, het Erzeugen unterschiedlicher kreativer Textformate en de toepassing van kennis tot probleemlösung. Dank zijner Fähigkeit tot Verarbeitung multimodaale Daten birgt [Google Gemini LLM ⧉][26] grosses Potenzial voor toepassingen in domeinen zoals Computer Vision, wissenschaftlicher onderzoek en in Gesundheitswesen. Het model is momenteel in drei Grössen verfügbar: **Ultra**, **Pro** en **Nano** — abgestimmt op unterschiedliche Rechenanforderungen.
+- [**Google Gemini LLM** ⧉][26]: Im jaar 2023 vorgestelt, stelt [Google Gemini LLM ⧉][26] een bedeutenden stap na vorn in domein grosser taalmodellen dar. Als Nachfolger van [PaLM 2 ⧉][27] angekündigt, is [Gemini LLM ⧉][26] daarvoor konzipiert, in verschillenden Domänen herausragende Leistungen tot erbringen, darunter natürliches Sprachvpasändnis, het Erzeugen unterschiedlicher kreativer Textformate en de toepassing van kennis tot probleemlösung. Dank zijner Fähigkeit tot Verarbeitung multimodaale Daten birgt [Google Gemini LLM ⧉][26] grosses Potenzial voor toepassingen in domeinen zoals Computer Vision, wissenschaftlicher onderzoek en in Gesundheitswesen. Het model is momenteel in drei Grössen verfügbar: **Ultra**, **Pro** en **Nano**, abgestimmt op unterschiedliche Rechenanforderungen.
 
 ### De open source-AI-revolutie: de toekomst de AI gestouden
 
@@ -107,7 +107,7 @@ In de Vereinigten Staaten erliess Präsident Joe Biden een [**Executive Order to
 
 Het Vereinigte Königreich was Gastgeber des allerpasen [**AI Safety Summit** ⧉][16], de weltweit regeringsvertreterinnen en -vertreter samenbrachte, um over de [**risico's de AI en internationaal koordinooitrtes Handeln** ⧉][17] tot diskutieren.
 
-De [**Bletchley-Erklärung** ⧉][18] sah, dat sich 28 landen zuzüglich de EU verpflichteten, gezamenlijk aan de Bewältigung de van AI ausgehenden risico's tot arbeiten — bij pasen AI Safety Summit in Vereinigten Königreich.
+De [**Bletchley-Erklärung** ⧉][18] sah, dat sich 28 landen zuzüglich de EU verpflichteten, gezamenlijk aan de Bewältigung de van AI ausgehenden risico's tot arbeiten: bij pasen AI Safety Summit in Vereinigten Königreich.
 
 Führende Köpfe en kennisschaftlerinnen en kennisschaftler am MIT hebben een Reihe politieker Kurzpapiere tot AI-Governance veröffentlicht, um politieke beslissingsträger bij de Schaffung beterer toezicht tot untpasützen. [**A Framework for U.S. AI Governance: Creating a Safe and Thriving AI Sector** ⧉][20] schlägt vóór, dat bestaande regeringsstellen AI-tools regulieren.
 
@@ -119,7 +119,7 @@ Deze initiatiefn en ontwikkelingen tonen de wachsenden Bedarf aan koordinooitrte
 
 ## Fazit
 
-Im jaar 2023 werden bedeutende Fortschritte in de domeinen AI en kwantumcomputing erzielt — besonders in de bankenbranche. HSBCs wegweisender inzet van kwantumschutz voor AI-gestuurdes Trading markiert een bedeutenden Meilenstein bij de toepassing deze Technologien in bankensektor. open source-modele hebben de rijpheid de AI beschleunigt, terwijl de White Papers des MIT tot AI-Governance een Fahrplan voor de regelgeving bieden. Deze ontwikkelingen worden de toekomst van AI en QC prägen — met weitreichenden impact op banking en financiën.
+Im jaar 2023 werden bedeutende Fortschritte in de domeinen AI en kwantumcomputing erzielt: besonders in de bankenbranche. HSBCs wegweisender inzet van kwantumschutz voor AI-gestuurdes Trading markiert een bedeutenden Meilenstein bij de toepassing deze Technologien in bankensektor. open source-modele hebben de rijpheid de AI beschleunigt, terwijl de White Papers des MIT tot AI-Governance een Fahrplan voor de regelgeving bieden. Deze ontwikkelingen worden de toekomst van AI en QC prägen: met weitreichenden impact op banking en financiën.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -133,7 +133,7 @@ Im jaar 2023 werden bedeutende Fortschritte in de domeinen AI en kwantumcomputin
 
 *[**Abonnooitren Sie banking on Quantum nog heute en bleiben Sie in deze sich rasch ontwikkelenden Feld stets een stap voraus!** ⧉][25]*
 
-Vielen Dank nochmals voor uw Zeit — ich freue mich darauf, van u tot hören!
+Vielen Dank nochmals voor uw Zeit: ich freue mich darauf, van u tot hören!
 
 ![divider][divider].class=\"m-10 w-100\"
 

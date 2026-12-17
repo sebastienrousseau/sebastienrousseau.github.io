@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoin 2026, deposito tertokenisasi, deposito bank, GENIUS Act, JPM Coin, token deposito, cadangan stablecoin, pendanaan bank, uang digital"
 language: "id"
-excerpt: "Stablecoin dan deposito tertokenisasi menyatu pada penyelesaian yang dapat diprogram namun berbeda pada model neraca, hukum, likuiditas, dan kepercayaan. Pertanyaan strategis 2026 bagi bank adalah disiplin desain — model uang mana yang membawa alur kerja klien mana — serta cara membela waralaba deposito, peran penyelesaian, dan merek teregulasi terhadap persaingan penerbit swasta."
+excerpt: "Stablecoin dan deposito tertokenisasi menyatu pada penyelesaian yang dapat diprogram namun berbeda pada model neraca, hukum, likuiditas, dan kepercayaan. Pertanyaan strategis 2026 bagi bank adalah disiplin desain, model uang mana yang membawa alur kerja klien mana, serta cara membela waralaba deposito, peran penyelesaian, dan merek teregulasi terhadap persaingan penerbit swasta."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "id_ID"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Strategi stablecoin versus deposito tertokenisasi 2026 — pendanaan bank, efek cadangan, token deposito, penyelesaian yang dapat diprogram, dan apa yang harus dibela bank."
+item_description: "Strategi stablecoin versus deposito tertokenisasi 2026: pendanaan bank, efek cadangan, token deposito, penyelesaian yang dapat diprogram, dan apa yang harus dibela bank."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Strategi stablecoin versus deposito tertokenisasi 2026 — pendanaan bank, efek cadangan, token deposito, penyelesaian yang dapat diprogram, dan apa yang harus dibela bank."
+twitter_description: "Strategi stablecoin versus deposito tertokenisasi 2026: pendanaan bank, efek cadangan, token deposito, penyelesaian yang dapat diprogram, dan apa yang harus dibela bank."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Stablecoin dan deposito tertokenisasi sama-sama menghadirkan penyelesaian yang dapat diprogram pada 2026, namun keduanya berada di neraca yang berbeda, klaim hukum yang berbeda, profil likuiditas yang berbeda, dan model kepercayaan yang berbeda. Bank berada pada titik balik di mana waralaba deposito, peran penyelesaian, dan merek teregulasi sekaligus berada di bawah tekanan dari penerbit swasta serta alternatif yang direstui regulator. Posisi yang dapat dipertahankan bukanlah "bangun salah satu dan abaikan yang lain", melainkan disiplin desain: arsitektur model uang yang jelas menyatakan jenis token mana membawa alur kerja klien mana, kendali mana berjalan pada kecepatan alur kerja, dan bukti mana dihasilkan sebelum regulator memintanya.</p>
 <p class="post-lead-heading"><strong>Poin penting</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Kedua aset bukanlah uang yang sama.</strong> Stablecoin adalah liabilitas penerbit yang didukung cadangan; deposito tertokenisasi adalah liabilitas bank umum langsung — klaim berbeda, perimeter regulasi berbeda, mode kegagalan berbeda.</li>
-  <li><strong>Model yang dapat dipertahankan bersifat hibrida secara desain.</strong> Bank memerlukan keduanya — stablecoin untuk interoperabilitas eksternal dan jangkauan 24×7, deposito tertokenisasi untuk menjaga waralaba deposito tetap di neraca dan likuiditas intraday tetap dapat diprogram.</li>
-  <li><strong>Model kendali harus berjalan real-time.</strong> Keputusan AML, sanksi, likuiditas, penyelesaian, dan risiko operasional harus berjalan pada kecepatan uang yang dapat diprogram — bukan secara retrospektif terhadap berkas batch.</li>
+  <li><strong>Kedua aset bukanlah uang yang sama.</strong> Stablecoin adalah liabilitas penerbit yang didukung cadangan; deposito tertokenisasi adalah liabilitas bank umum langsung: klaim berbeda, perimeter regulasi berbeda, mode kegagalan berbeda.</li>
+  <li><strong>Model yang dapat dipertahankan bersifat hibrida secara desain.</strong> Bank memerlukan keduanya: stablecoin untuk interoperabilitas eksternal dan jangkauan 24×7, deposito tertokenisasi untuk menjaga waralaba deposito tetap di neraca dan likuiditas intraday tetap dapat diprogram.</li>
+  <li><strong>Model kendali harus berjalan real-time.</strong> Keputusan AML, sanksi, likuiditas, penyelesaian, dan risiko operasional harus berjalan pada kecepatan uang yang dapat diprogram: bukan secara retrospektif terhadap berkas batch.</li>
   <li><strong>Kualitas data menjadi keunggulan komersial.</strong> Konteks transaksi terstruktur, sinyal identitas, log audit, dan pengayaan ISO 20022 menjadi substrat yang siap dibayar premium oleh korporasi.</li>
-  <li><strong>Fragmentasi adalah musuhnya.</strong> Uji coba terisolasi per jenis uang / regulator / pasar menciptakan risiko operasional dekade berikutnya — hanya satu lapis orkestrasi dengan ekonomi terukur yang menang.</li>
+  <li><strong>Fragmentasi adalah musuhnya.</strong> Uji coba terisolasi per jenis uang / regulator / pasar menciptakan risiko operasional dekade berikutnya: hanya satu lapis orkestrasi dengan ekonomi terukur yang menang.</li>
 </ul>
 </aside>
 <!-- lead-end -->

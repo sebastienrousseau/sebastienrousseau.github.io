@@ -1,5 +1,5 @@
 {
-  "_comment": "Italian home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Italian home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">Ricerche e scritti recenti su crittografia resistente al quantum, migrazione a ISO 20022 e futuro dei pagamenti wholesale.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Le stablecoin non possono pagare rendimento ai sensi del GENIUS Act. I depositi BRSRV e BSTBL di BlackRock mostrano l'aggiramento: un fondo monetario tokenizzato che corre in parallelo a una stablecoin regolamentata per offrire rendimento attraverso un rail adiacente e conforme.</p>"
     ],
     [

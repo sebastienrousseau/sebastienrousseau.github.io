@@ -16,10 +16,10 @@ keywords: "DTT, DateTime, Rust, data, ora, fuso orario, parsing, libreria"
 >
 > **Punti chiave**
 >
-> - **API espressiva** — costruttori e operatori intuitivi per data, ora e intervalli.
-> - **Fusi orari** — supporto IANA TZ con conversioni sicure e prevedibili.
-> - **Parsing flessibile** — formati ISO 8601, RFC 3339 e formati personalizzati.
-> - **Adatto alla finanza** — precisione per calcoli di valore-tempo e regolamento in mercati 24/5.
+> - **API espressiva**: costruttori e operatori intuitivi per data, ora e intervalli.
+> - **Fusi orari**: supporto IANA TZ con conversioni sicure e prevedibili.
+> - **Parsing flessibile**: formati ISO 8601, RFC 3339 e formati personalizzati.
+> - **Adatto alla finanza**: precisione per calcoli di valore-tempo e regolamento in mercati 24/5.
 
 ---
 

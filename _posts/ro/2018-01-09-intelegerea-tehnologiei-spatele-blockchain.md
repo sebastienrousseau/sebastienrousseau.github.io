@@ -80,19 +80,19 @@ site_last_updated: "2023-07-05"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Blockchain este un registru doar pentru adăugare, securizat prin lanțuri de hash criptografice și consens distribuit — un design care face manipularea costisitoare din punct de vedere computațional și auditabilă de oricine. Ethereum a extins această bază cu un strat de execuție programabil, transformând un simplu registru de plăți într-o platformă pentru smart contracts, tokenuri și finanțe descentralizate."
+excerpt: "Blockchain este un registru doar pentru adăugare, securizat prin lanțuri de hash criptografice și consens distribuit: un design care face manipularea costisitoare din punct de vedere computațional și auditabilă de oricine. Ethereum a extins această bază cu un strat de execuție programabil, transformând un simplu registru de plăți într-o platformă pentru smart contracts, tokenuri și finanțe descentralizate."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Blockchain este un registru distribuit în care fiecare înregistrare (bloc) este legată criptografic de cea anterioară. Modificarea oricărei înregistrări istorice invalidează fiecare bloc următor — o proprietate impusă nu de o autoritate centrală, ci de o rețea de validatori independenți care respectă aceleași reguli. Ethereum a extins acest design cu un strat de execuție Turing-complet, făcând registrul programabil și deschizând calea spre contracte inteligente, tokenuri digitale și finanțe descentralizate.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Blockchain este un registru distribuit în care fiecare înregistrare (bloc) este legată criptografic de cea anterioară. Modificarea oricărei înregistrări istorice invalidează fiecare bloc următor: o proprietate impusă nu de o autoritate centrală, ci de o rețea de validatori independenți care respectă aceleași reguli. Ethereum a extins acest design cu un strat de execuție Turing-complet, făcând registrul programabil și deschizând calea spre contracte inteligente, tokenuri digitale și finanțe descentralizate.</p>
 <p class="post-lead-heading"><strong>Concluzii cheie</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Problema de bază rezolvată.</strong> Blockchain-ul Bitcoin a abordat problema dublei cheltuieli fără o terță parte de încredere, făcând istoricul tranzacțiilor rezistent la falsificare și menținut colectiv. Soluția s-a bazat pe 30 de ani de lucrări anterioare în domeniul funcțiilor hash criptografice și al sistemelor distribuite.</li>
-  <li><strong>Cum se leagă blocurile.</strong> Fiecare bloc conține un hash SHA-256 al antetului blocului anterior. Modificarea unui bloc strică fiecare hash următor, obligând un atacator să refacă tot proof-of-work ulterior — computațional imposibil după primele câteva blocuri dintr-un lanț matur.</li>
-  <li><strong>Stratul programabil Ethereum.</strong> Ethereum a adăugat Ethereum Virtual Machine (EVM), un mediu de execuție determinist care rulează bytecode Solidity pe fiecare nod complet simultan. Contractele inteligente — cod implementat în lanț — se execută atomic: fie se finalizează complet, fie revin, fără stare parțială.</li>
-  <li><strong>De la registru la platformă.</strong> Standardul de token ERC-20, definit în 2015, a arătat cum EVM poate găzdui tokenuri fungibile fără a modifica protocolul de bază. Sute de tokenuri de plată, stablecoins și tokenuri de guvernanță au fost construite pe acesta între 2017 și 2020 — inclusiv tokenul EXTC descris în articolele însoțitoare de pe acest site.</li>
+  <li><strong>Cum se leagă blocurile.</strong> Fiecare bloc conține un hash SHA-256 al antetului blocului anterior. Modificarea unui bloc strică fiecare hash următor, obligând un atacator să refacă tot proof-of-work ulterior: computațional imposibil după primele câteva blocuri dintr-un lanț matur.</li>
+  <li><strong>Stratul programabil Ethereum.</strong> Ethereum a adăugat Ethereum Virtual Machine (EVM), un mediu de execuție determinist care rulează bytecode Solidity pe fiecare nod complet simultan. Contractele inteligente, cod implementat în lanț, se execută atomic: fie se finalizează complet, fie revin, fără stare parțială.</li>
+  <li><strong>De la registru la platformă.</strong> Standardul de token ERC-20, definit în 2015, a arătat cum EVM poate găzdui tokenuri fungibile fără a modifica protocolul de bază. Sute de tokenuri de plată, stablecoins și tokenuri de guvernanță au fost construite pe acesta între 2017 și 2020: inclusiv tokenul EXTC descris în articolele însoțitoare de pe acest site.</li>
 </ul>
 <p class="post-lead-related"><strong>Lectură suplimentară:</strong> <a href="https://sebastienrousseau.com/2018-01-24-the-erc-20-token-standard">ERC-20: The Ethereum Token Interface That Changed the World</a>, <a href="https://sebastienrousseau.com/2018-02-04-unveiling-a-new-cryptocurrency-and-offering-future-faster-payment-solution">Unveiling a New Cryptocurrency and Faster Payment Solution</a>, <a href="https://sebastienrousseau.com/2018-02-15-the-making-of-the-express-transaction-credits-platform">The Making of the Express Transaction Credits Platform</a>.</p>
 </aside>
@@ -104,21 +104,21 @@ last_reviewed: "2026-05-24"
 >
 > - **Problema.** Banii digitali necesită rezolvarea problemei dublei cheltuieli: prevenirea cheltuirii aceleiași unități de două ori fără o casă de compensare de încredere. Documentul tehnic Bitcoin din 2008 a rezolvat aceasta prin înlocuirea intermediarilor de încredere cu dovadă criptografică și consens distribuit ([Nakamoto, 2008](https://bitcoin.org/bitcoin.pdf "Bitcoin: A Peer-to-Peer Electronic Cash System")).
 > - **Structura datelor.** Un blockchain este o listă înlănțuită de blocuri unde fiecare antet de bloc conține hash-ul SHA-256 al antetului anterior. Lanțul hash face istoricul doar-append: modificarea oricărui bloc anterior invalidează fiecare hash următor, obligând un atacator să refacă tot proof-of-work ulterior.
-> - **Merkle trees.** Tranzacțiile dintr-un bloc sunt hash-ate într-un arbore binar Merkle. Hash-ul rădăcină, stocat în antetul blocului, permite verificarea eficientă a oricărei tranzacții individuale fără a descărca blocul complet — baza pentru clienți SPV ușori.
-> - **Extensia Ethereum.** Yellow Paper Ethereum (2014) a introdus EVM — o mașină stivă deterministă care rulează pe fiecare nod complet. Contractele inteligente sunt bytecode implementat în lanț; se execută identic pe toate nodurile și se decontează atomic, înlocuind intermediarii de încredere cu cod auto-aplicabil ([Wood, 2014](https://ethereum.github.io/yellowpaper/paper.pdf "Ethereum Yellow Paper")).
+> - **Merkle trees.** Tranzacțiile dintr-un bloc sunt hash-ate într-un arbore binar Merkle. Hash-ul rădăcină, stocat în antetul blocului, permite verificarea eficientă a oricărei tranzacții individuale fără a descărca blocul complet: baza pentru clienți SPV ușori.
+> - **Extensia Ethereum.** Yellow Paper Ethereum (2014) a introdus EVM: o mașină stivă deterministă care rulează pe fiecare nod complet. Contractele inteligente sunt bytecode implementat în lanț; se execută identic pe toate nodurile și se decontează atomic, înlocuind intermediarii de încredere cu cod auto-aplicabil ([Wood, 2014](https://ethereum.github.io/yellowpaper/paper.pdf "Ethereum Yellow Paper")).
 > - **Semnificație practică.** Fiecare activ tokenizat, stablecoin și protocol DeFi implementat din 2017 rulează pe aceste fundamente. Înțelegerea lanțului hash, a arborelui Merkle și a modelului de execuție EVM este condiția prealabilă pentru a lucra cu orice sistem bazat pe Ethereum.
 
 ---
 
 ## Problema pe care Blockchain a rezolvat-o
 
-Înainte de Bitcoin, plățile digitale necesitau un intermediar de încredere — o bancă, un procesor de plăți sau o casă de compensare — pentru a preveni dubla cheltuire. Dacă Alice trimitea un fișier digital reprezentând £10 lui Bob, nimic din fișierul în sine nu o împiedica să trimită o copie identică lui Carol. Soluția în fiecare sistem existent era evidența centralizată: registrul băncii spunea că banii au fost cheltuiți, deci nu puteau fi cheltuiți din nou.
+Înainte de Bitcoin, plățile digitale necesitau un intermediar de încredere (o bancă, un procesor de plăți sau o casă de compensare) pentru a preveni dubla cheltuire. Dacă Alice trimitea un fișier digital reprezentând £10 lui Bob, nimic din fișierul în sine nu o împiedica să trimită o copie identică lui Carol. Soluția în fiecare sistem existent era evidența centralizată: registrul băncii spunea că banii au fost cheltuiți, deci nu puteau fi cheltuiți din nou.
 
 Contribuția Bitcoin a fost să înlocuiască acel registru de încredere cu unul distribuit în care înregistrarea tuturor tranzacțiilor este replicată pe mii de noduri independente. Neîncrederea reciprocă dintre noduri a fost convertită în securitate prin două mecanisme:
 
 1. **Legătură criptografică.** Fiecare bloc de tranzacții conține hash-ul blocului anterior. O funcție hash este o mapare deterministă unidirecțională: pentru orice intrare, funcția produce o ieșire de lungime fixă, iar schimbarea chiar și a unui singur bit al intrării produce o ieșire complet diferită. Aceasta înseamnă că orice modificare a unui bloc istoric invalidează fiecare bloc de după.
 
-2. **Consens proof-of-work.** Adăugarea unui nou bloc necesită găsirea unei valori nonce astfel încât hash-ul blocului să cadă sub un prag țintă — computațional scump de găsit, trivial ieftin de verificat. Aceasta face rescrierea istoriei proporțional de costisitoare cu adâncimea blocului modificat, deoarece un atacator trebuie să refacă tot proof-of-work de la acel bloc până la vârful lanțului.
+2. **Consens proof-of-work.** Adăugarea unui nou bloc necesită găsirea unei valori nonce astfel încât hash-ul blocului să cadă sub un prag țintă: computațional scump de găsit, trivial ieftin de verificat. Aceasta face rescrierea istoriei proporțional de costisitoare cu adâncimea blocului modificat, deoarece un atacator trebuie să refacă tot proof-of-work de la acel bloc până la vârful lanțului.
 
 Combinația înseamnă că cel mai lung lanț cu cel mai mult proof-of-work cumulat este, prin construcție, cel menținut de participanți onești care cheltuiesc resurse reale.
 
@@ -139,25 +139,25 @@ Bitcoin aplică SHA-256 de două ori (SHA-256d) pentru securitate suplimentară 
 
 ### Merkle Trees
 
-Un arbore Merkle este un arbore binar de hash-uri. Fiecare nod frunză este hash-ul unei tranzacții. Fiecare nod intern este hash-ul celor doi copii ai săi. Rădăcina — rădăcina Merkle — rezumă toate tranzacțiile din bloc într-o singură valoare de 32 de octeți stocată în antetul blocului.
+Un arbore Merkle este un arbore binar de hash-uri. Fiecare nod frunză este hash-ul unei tranzacții. Fiecare nod intern este hash-ul celor doi copii ai săi. Rădăcina, rădăcina Merkle, rezumă toate tranzacțiile din bloc într-o singură valoare de 32 de octeți stocată în antetul blocului.
 
-Consecința practică: pentru a verifica că o anumită tranzacție este inclusă într-un bloc, aveți nevoie doar de `log₂(n)` hash-uri, nu de toate `n` tranzacțiile. Pentru un bloc cu 2.000 de tranzacții, verificarea necesită 11 hash-uri în loc de 2.000 — baza pentru Verificarea Simplificată a Plăților (SPV) în clienți ușori.
+Consecința practică: pentru a verifica că o anumită tranzacție este inclusă într-un bloc, aveți nevoie doar de `log₂(n)` hash-uri, nu de toate `n` tranzacțiile. Pentru un bloc cu 2.000 de tranzacții, verificarea necesită 11 hash-uri în loc de 2.000: baza pentru Verificarea Simplificată a Plăților (SPV) în clienți ușori.
 
 ### Semnături digitale (ECDSA)
 
 Autorizarea tranzacțiilor în Bitcoin și Ethereum folosește Algoritmul de Semnătură Digitală pe Curbă Eliptică (ECDSA) pe curba secp256k1. O cheie privată semnează o tranzacție; orice nod poate verifica semnătura folosind cheia publică corespunzătoare fără a cunoaște cheia privată. Aceasta asigură că doar deținătorul cheii private poate autoriza o cheltuire dintr-o adresă.
 
-Adresele Ethereum sunt ultimii 20 de octeți ai hash-ului Keccak-256 al cheii publice — o derivare care face adresele compacte și portabile, rămânând în același timp legate criptografic de perechea de chei.
+Adresele Ethereum sunt ultimii 20 de octeți ai hash-ului Keccak-256 al cheii publice: o derivare care face adresele compacte și portabile, rămânând în același timp legate criptografic de perechea de chei.
 
 ## Cum funcționează Blockchain Bitcoin
 
 Un bloc Bitcoin conține trei componente logice:
 
-**Antetul blocului** — 80 de octeți cuprinzând: versiunea protocolului, hash-ul antetului blocului anterior, rădăcina Merkle a tranzacțiilor, un timestamp Unix, ținta de dificultate curentă și nonce-ul. Minerii iterează nonce-ul (și uneori timestamp-ul sau extra-nonce-ul din tranzacția coinbase) până când hash-ul dublu-SHA-256 al antetului cade sub ținta de dificultate.
+**Antetul blocului**: 80 de octeți cuprinzând: versiunea protocolului, hash-ul antetului blocului anterior, rădăcina Merkle a tranzacțiilor, un timestamp Unix, ținta de dificultate curentă și nonce-ul. Minerii iterează nonce-ul (și uneori timestamp-ul sau extra-nonce-ul din tranzacția coinbase) până când hash-ul dublu-SHA-256 al antetului cade sub ținta de dificultate.
 
-**Lista de tranzacții** — setul ordonat de tranzacții incluse în bloc. Tranzacția coinbase (prima) atribuie recompensa blocului și taxele de tranzacție adresei minerului.
+**Lista de tranzacții**: setul ordonat de tranzacții incluse în bloc. Tranzacția coinbase (prima) atribuie recompensa blocului și taxele de tranzacție adresei minerului.
 
-**Lanțul** — legătura antetelor. Proof-of-work cumulat în lanț (suma tuturor lucrărilor efectuate pentru a produce fiecare bloc) determină care fork este lanțul canonic. Nodurile urmează întotdeauna lanțul cu cea mai mare lucrare cumulată.
+**Lanțul**: legătura antetelor. Proof-of-work cumulat în lanț (suma tuturor lucrărilor efectuate pentru a produce fiecare bloc) determină care fork este lanțul canonic. Nodurile urmează întotdeauna lanțul cu cea mai mare lucrare cumulată.
 
 Timpul de bloc vizat este de 10 minute pentru Bitcoin. Dificultatea se ajustează la fiecare 2.016 blocuri (aproximativ două săptămâni) pentru a menține acea țintă pe măsură ce rata hash totală a rețelei se schimbă.
 
@@ -165,11 +165,11 @@ Timpul de bloc vizat este de 10 minute pentru Bitcoin. Dificultatea se ajusteaz�
 
 Ethereum a generalizat modelul de tranzacție al Bitcoin de la „transfer de valoare" la „executare de cod". Adăugirile cheie:
 
-**Ethereum Virtual Machine (EVM).** O mașină virtuală bazată pe stivă, cu cuvinte de 256 de biți, care se execută determinist pe toate nodurile complete. Fiecare opcode are un cost explicit de gas. Calculul este limitat de limita de gas a blocului, prevenind buclele infinite să oprească rețeaua. Toate nodurile care execută același bytecode pe același stat trebuie să producă același rezultat — acest consens privind execuția este ceea ce face contractele inteligente lipsite de încredere.
+**Ethereum Virtual Machine (EVM).** O mașină virtuală bazată pe stivă, cu cuvinte de 256 de biți, care se execută determinist pe toate nodurile complete. Fiecare opcode are un cost explicit de gas. Calculul este limitat de limita de gas a blocului, prevenind buclele infinite să oprească rețeaua. Toate nodurile care execută același bytecode pe același stat trebuie să producă același rezultat: acest consens privind execuția este ceea ce face contractele inteligente lipsite de încredere.
 
 **Conturi.** Ethereum are două tipuri de conturi: Externally Owned Accounts (EOA) controlate de chei private și Contract Accounts al căror cod este stocat on-chain. O tranzacție trimisă la o adresă de contract declanșează execuția bytecode-ului contractului.
 
-**Stare.** Starea globală Ethereum este o mapare a adreselor la stările conturilor (nonce, sold, stocare, hash cod). Rădăcina de stare — un trie Patricia Merkle al tuturor stărilor conturilor — este inclusă în fiecare antet de bloc, permițând dovada eficientă a stării oricărui cont la orice înălțime de bloc.
+**Stare.** Starea globală Ethereum este o mapare a adreselor la stările conturilor (nonce, sold, stocare, hash cod). Rădăcina de stare, un trie Patricia Merkle al tuturor stărilor conturilor, este inclusă în fiecare antet de bloc, permițând dovada eficientă a stării oricărui cont la orice înălțime de bloc.
 
 **Gas.** Utilizatorii plătesc gas (în ETH) pentru fiecare operație EVM. Gas îndeplinește două funcții: compensează minerii/validatorii pentru calcul și limitează resursele pe care orice tranzacție singulară le poate consuma, prevenind atacurile de refuz al serviciului prin operații costisitoare.
 
@@ -212,17 +212,17 @@ contract MyToken {
 }
 ```
 
-Observații cheie: `mapping(address => uint256)` este un layout de stocare EVM, nu o structură de date în memorie — citirile și scrierile costă gas. `require` revine întreaga tranzacție la eșec, returnând gas-ul nefolosit. `event Transfer` emite un jurnal pe care indexatorii off-chain îl folosesc pentru a urmări transferurile fără a reciti starea completă. `constructor` rulează o singură dată la implementare; apelurile ulterioare merg la funcțiile denumite.
+Observații cheie: `mapping(address => uint256)` este un layout de stocare EVM, nu o structură de date în memorie, citirile și scrierile costă gas. `require` revine întreaga tranzacție la eșec, returnând gas-ul nefolosit. `event Transfer` emite un jurnal pe care indexatorii off-chain îl folosesc pentru a urmări transferurile fără a reciti starea completă. `constructor` rulează o singură dată la implementare; apelurile ulterioare merg la funcțiile denumite.
 
-Standardul ERC-20 a formalizat o interfață comună pentru tokenuri fungibile — `transfer`, `transferFrom`, `approve`, `allowance`, `balanceOf`, `totalSupply` — permițând oricărui token conform ERC-20 să funcționeze cu orice schimb sau portofel ERC-20-aware fără integrare personalizată.
+Standardul ERC-20 a formalizat o interfață comună pentru tokenuri fungibile (`transfer`, `transferFrom`, `approve`, `allowance`, `balanceOf`, `totalSupply`) permițând oricărui token conform ERC-20 să funcționeze cu orice schimb sau portofel ERC-20-aware fără integrare personalizată.
 
 ## De la registru la infrastructură financiară
 
-Primitivele blockchain descrise aici — lanțuri hash, arbori Merkle, EVM și ERC-20 — au devenit fundamentul pentru un set mai larg de aplicații financiare între 2018 și 2026:
+Primitivele blockchain descrise aici (lanțuri hash, arbori Merkle, EVM și ERC-20) au devenit fundamentul pentru un set mai larg de aplicații financiare între 2018 și 2026:
 
 **Finanțe descentralizate (DeFi).** Protocoalele de creditare (Compound, Aave), creatorii de piață automatizați (Uniswap) și agregatorii de randament rulează toate ca contracte inteligente EVM. Ele înlocuiesc funcțiile de compensare, custodie și decontare ale intermediarilor financiari tradiționali cu cod auto-executabil și pool-uri de lichiditate on-chain.
 
-**Active tokenizate.** Băncile centrale și băncile comerciale pilotează depozite tokenizate, obligațiuni tokenizate și fonduri de piață monetară tokenizate pe variante cu permisiuni ale lanțurilor compatibile EVM. Mecanica de bază — tranziții de stare securizate prin hash, decontare atomică, reguli de transfer programabile — sunt descendenți direcți ai arhitecturii Ethereum din 2014.
+**Active tokenizate.** Băncile centrale și băncile comerciale pilotează depozite tokenizate, obligațiuni tokenizate și fonduri de piață monetară tokenizate pe variante cu permisiuni ale lanțurilor compatibile EVM. Mecanica de bază (tranziții de stare securizate prin hash, decontare atomică, reguli de transfer programabile) sunt descendenți direcți ai arhitecturii Ethereum din 2014.
 
 **Monede digitale ale băncilor centrale.** Cercetarea CBDC en-gros a Băncii Angliei, programul euro digital al BCE și Proiectul Agorá explorează toate arhitecturi DLT derivate din sau compatibile cu proiectele fundamentale din Bitcoin și Ethereum. Structurile de consens și lanț hash rămân relevante chiar și acolo unde modelul de permisiuni și guvernanță diferă complet de blockchain-urile publice.
 
@@ -232,7 +232,7 @@ Călătoria de la documentul tehnic Bitcoin din 2008 la finanțele tokenizate di
 
 **Care este diferența dintre un blockchain și o bază de date distribuită?**
 
-O bază de date distribuită tradițională replică datele pe noduri pentru disponibilitate și performanță, dar încrederea este centralizată — un administrator poate modifica înregistrările. Un blockchain face falsificarea computațional costisitoare prin înlănțuire hash și consens: modificarea oricărei înregistrări istorice necesită refacerea tuturor proof-of-work sau proof-of-stake ulterioare și convingerea rețelei să accepte fork-ul modificat. Proprietatea distinctivă este dovada de falsificare aplicată de criptografie și design de stimulente, nu de controale de acces.
+O bază de date distribuită tradițională replică datele pe noduri pentru disponibilitate și performanță, dar încrederea este centralizată: un administrator poate modifica înregistrările. Un blockchain face falsificarea computațional costisitoare prin înlănțuire hash și consens: modificarea oricărei înregistrări istorice necesită refacerea tuturor proof-of-work sau proof-of-stake ulterioare și convingerea rețelei să accepte fork-ul modificat. Proprietatea distinctivă este dovada de falsificare aplicată de criptografie și design de stimulente, nu de controale de acces.
 
 **De ce Ethereum folosește Keccak-256 în loc de SHA-256?**
 
@@ -244,7 +244,7 @@ Gas previne două categorii de atacuri. În primul rând, previne refuzul servic
 
 **Cum schimbă proof-of-stake modelul de securitate față de proof-of-work?**
 
-În proof-of-work, securitatea este asigurată de cheltuielile energetice: atacarea lanțului necesită controlul a mai mult de 50% din rata hash a rețelei, ceea ce înseamnă controlul a mai mult de 50% din hardware-ul fizic și puterea sa. În proof-of-stake (folosit de Ethereum de la Merge în 2022), securitatea este asigurată de miza economică: validatorii blochează ETH ca garanție, care este tăiată dacă semnează blocuri conflictuale. Un atac de 51% necesită achiziționarea și riscarea a mai mult de 50% din tot ETH-ul mizat — un cost de capital mai degrabă decât un cost de hardware și energie. Modelul de securitate este diferit, dar comparabil matematic în termeni economici sub ipoteza că validatorii raționali preferă veniturile din taxe față de distrugerea capitalului.
+În proof-of-work, securitatea este asigurată de cheltuielile energetice: atacarea lanțului necesită controlul a mai mult de 50% din rata hash a rețelei, ceea ce înseamnă controlul a mai mult de 50% din hardware-ul fizic și puterea sa. În proof-of-stake (folosit de Ethereum de la Merge în 2022), securitatea este asigurată de miza economică: validatorii blochează ETH ca garanție, care este tăiată dacă semnează blocuri conflictuale. Un atac de 51% necesită achiziționarea și riscarea a mai mult de 50% din tot ETH-ul mizat: un cost de capital mai degrabă decât un cost de hardware și energie. Modelul de securitate este diferit, dar comparabil matematic în termeni economici sub ipoteza că validatorii raționali preferă veniturile din taxe față de distrugerea capitalului.
 
 ## Referințe
 

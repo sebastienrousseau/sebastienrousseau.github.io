@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Er högrisktidsfrist flyttades till december 2027. Chattbotens gjorde det inte.
 
-**För nio dagar sedan trädde AI-omnibusen i kraft och gav bankerna sexton månader tillbaka.** Högriskskyldigheterna för system i bilaga III — de som täcker kreditvärdighetsbedömning och försäkringsprissättning, bestämmelserna som varje banks AI-program byggts kring — flyttades från i dag till den 2 december 2027. System inbäddade i reglerade produkter enligt bilaga I gick till den 2 augusti 2028. Det är verklig lättnad i ärendets dyraste del. Det är samtidigt den farligaste sortens goda nyhet, eftersom ett uppskov som meddelas i ett stycke läses som ett uppskov av allt. Article 50 flyttades inte. Dess transparenskrav gäller från i dag, och de landar inte på kreditmotorn. De landar på chattboten i mobilappen, på brevet som AI:n skrivit och på den syntetiska rösten i kundtjänsten.
+**För nio dagar sedan trädde AI-omnibusen i kraft och gav bankerna sexton månader tillbaka.** Högriskskyldigheterna för system i bilaga III (de som täcker kreditvärdighetsbedömning och försäkringsprissättning, bestämmelserna som varje banks AI-program byggts kring) flyttades från i dag till den 2 december 2027. System inbäddade i reglerade produkter enligt bilaga I gick till den 2 augusti 2028. Det är verklig lättnad i ärendets dyraste del. Det är samtidigt den farligaste sortens goda nyhet, eftersom ett uppskov som meddelas i ett stycke läses som ett uppskov av allt. Article 50 flyttades inte. Dess transparenskrav gäller från i dag, och de landar inte på kreditmotorn. De landar på chattboten i mobilappen, på brevet som AI:n skrivit och på den syntetiska rösten i kundtjänsten.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Lättnaden är verklig och smal.** Sexton månader på bilaga III förändrar programmets ekonomi väsentligt. Den gäller klassificeringsarbetet för högrisk, inte transparens.
 > - **I dag är ett aktivt efterlevnadsdatum.** Article 50 gäller sedan 2 augusti 2026. Texten ger ingen respitperiod för system som släppts på marknaden efter omnibusöverenskommelsen.
 > - **Övergångsbestämmelsen är smalare än den låter.** Generativa system som redan fanns på marknaden före omnibusöverenskommelsen har till 2 december 2026 på sig för den maskinläsbara märkningen. Nya driftsättningar ärver inte detta.
-> - **Detta är ett kanalproblem med modellriskbricka.** Nästan varje berörd yta tillhör digitalt, marknad eller kundtjänst — funktioner utan plats i styrgruppen för AI Act.
+> - **Detta är ett kanalproblem med modellriskbricka.** Nästan varje berörd yta tillhör digitalt, marknad eller kundtjänst: funktioner utan plats i styrgruppen för AI Act.
 
 ## Vad som flyttades och vad som inte gjorde det
 
 Precision väger tyngre här än vanligt, eftersom rubriken och den operativa texten går isär.
 
-Själva AI Act är Regulation (EU) 2024/1689. Förenklingspaketet som kallas AI-omnibusen föreslogs i november 2025, nådde politisk överenskommelse i maj 2026 och trädde i kraft den 27 juli 2026 — nio dagar före det datum denna artikel bär.
+Själva AI Act är Regulation (EU) 2024/1689. Förenklingspaketet som kallas AI-omnibusen föreslogs i november 2025, nådde politisk överenskommelse i maj 2026 och trädde i kraft den 27 juli 2026: nio dagar före det datum denna artikel bär.
 
 Vad den sköt upp:
 
 - **Högriskskyldigheterna i bilaga III** går till **2 december 2027**. Det är blocket som innehåller kreditvärdighetsbedömning och kreditscoring av fysiska personer, samt riskbedömning och prissättning inom liv- och sjukförsäkring. För de flesta banker var detta hela programmet.
-- **Högrisk enligt bilaga I** — system inbäddade som säkerhetskomponenter i produkter som redan omfattas av EU:s produktlagstiftning — går till **2 augusti 2028**.
+- **Högrisk enligt bilaga I**, system inbäddade som säkerhetskomponenter i produkter som redan omfattas av EU:s produktlagstiftning, går till **2 augusti 2028**.
 
 Vad den inte sköt upp:
 
 - **Transparenskraven i Article 50** gäller sedan **2 augusti 2026**.
 
-Avståndet mellan dessa två fakta är hela ämnet för denna text. En bank som lagt arton månader på att bygga bedömning av överensstämmelse, teknisk dokumentation och registreringsförmåga för en scoringmodell har just fått sexton månaders marginal för det arbetet. Samma bank har med stor sannolikhet en kundvänd assistent i sin mobilapp som i dag fick en rättslig skyldighet — under en annan direktör, finansierad ur en annan budget och helt frånvarande i AI Act-programplanen.
+Avståndet mellan dessa två fakta är hela ämnet för denna text. En bank som lagt arton månader på att bygga bedömning av överensstämmelse, teknisk dokumentation och registreringsförmåga för en scoringmodell har just fått sexton månaders marginal för det arbetet. Samma bank har med stor sannolikhet en kundvänd assistent i sin mobilapp som i dag fick en rättslig skyldighet: under en annan direktör, finansierad ur en annan budget och helt frånvarande i AI Act-programplanen.
 
 Felläget är inte trots. Det är ett organisationsschema.
 
@@ -138,7 +138,7 @@ Article 50 är kort, och det lönar sig att vara konkret om vad den faktiskt kr�
 
 **Känsloigenkänning och biometrisk kategorisering.** Tillhandahållare ska informera de personer som utsätts för systemet. Sentimentanalys i kundtjänsten är den uppenbara kandidaten, och den upphandlas ofta som ett kvalitetssäkringsverktyg snarare än som ett AI-system.
 
-**Deepfakes och texter av allmänt intresse.** Tillhandahållare som genererar eller manipulerar bild, ljud eller video som utgör en deepfake ska upplysa om detta. Även text som publiceras för att informera allmänheten i frågor av allmänt intresse bär en upplysningsskyldighet — och den når in i företagskommunikation och forskningspublicering djupare än de flesta banker har modellerat.
+**Deepfakes och texter av allmänt intresse.** Tillhandahållare som genererar eller manipulerar bild, ljud eller video som utgör en deepfake ska upplysa om detta. Även text som publiceras för att informera allmänheten i frågor av allmänt intresse bär en upplysningsskyldighet: och den når in i företagskommunikation och forskningspublicering djupare än de flesta banker har modellerat.
 
 ### Tabell 1: Var varje skyldighet faktiskt landar
 
@@ -148,7 +148,7 @@ Article 50 är kort, och det lönar sig att vara konkret om vad den faktiskt kr�
 | Maskinläsbar märkning | Marknadsinnehåll, AI-skriven korrespondens | Marknad, drift | Nästan aldrig |
 | Information om känsloigenkänning | Sentimentanalys i kundtjänst | Kunddrift | Nej |
 | Deepfakes och texter av allmänt intresse | Företagskommunikation, forskning | Kommunikation | Nej |
-| Högriskefterlevnad (uppskjuten) | Kreditscoring, försäkringsprissättning | Modellrisk | Ja — och den flyttades just |
+| Högriskefterlevnad (uppskjuten) | Kreditscoring, försäkringsprissättning | Modellrisk | Ja: och den flyttades just |
 
 Mönstret i högerkolumnen är slutsatsen. Den enda skyldighet som lever i dag är den ingen bemannat.
 
@@ -156,11 +156,11 @@ Mönstret i högerkolumnen är slutsatsen. Den enda skyldighet som lever i dag �
 
 Av de fyra skyldigheterna är märkningskravet det som utgör ett ingenjörsprogram snarare än en textändring.
 
-En synlig text «skapad med AI» är en rimlig åtgärd och uppfyller inte en skyldighet byggd kring maskinläsbarhet. Poängen med kravet är att ett nedströms system — en plattform, en webbläsare, ett verifieringsverktyg — ska kunna avgöra härkomst utan att en människa läser sidan. Vattenstämpling, inbäddade metadata, kryptografisk härkomst och fingeravtryck är alla namngivna tekniker, och de beter sig olika under de förhållanden innehåll faktiskt möter: omkodning, beskärning, skärmdump, formatkonvertering och passage genom tredjepartsplattformar som tar bort metadata som princip.
+En synlig text «skapad med AI» är en rimlig åtgärd och uppfyller inte en skyldighet byggd kring maskinläsbarhet. Poängen med kravet är att ett nedströms system (en plattform, en webbläsare, ett verifieringsverktyg) ska kunna avgöra härkomst utan att en människa läser sidan. Vattenstämpling, inbäddade metadata, kryptografisk härkomst och fingeravtryck är alla namngivna tekniker, och de beter sig olika under de förhållanden innehåll faktiskt möter: omkodning, beskärning, skärmdump, formatkonvertering och passage genom tredjepartsplattformar som tar bort metadata som princip.
 
 Det ställer tre frågor till en bank, och ingen av dem är juridisk.
 
-Vilka innehållskedjor producerar över huvud taget syntetiska utdata — inklusive de som uppstått utanför styrningen, som AI-skriven kundkorrespondens och generering av marknadsbilder. Vilken märkningsteknik överlever den distributionsväg varje kedja använder. Och om verktygen i stacken stöder den, eftersom en märkningsskyldighet bara är så stark som det svagaste systemet i kedjan som rör tillgången efter att den skapats.
+Vilka innehållskedjor producerar över huvud taget syntetiska utdata: inklusive de som uppstått utanför styrningen, som AI-skriven kundkorrespondens och generering av marknadsbilder. Vilken märkningsteknik överlever den distributionsväg varje kedja använder. Och om verktygen i stacken stöder den, eftersom en märkningsskyldighet bara är så stark som det svagaste systemet i kedjan som rör tillgången efter att den skapats.
 
 Det finns en övergångsbestämmelse som bör läsas noggrant snarare än optimistiskt. Generativa system som redan fanns på marknaden före omnibusöverenskommelsen i maj 2026 har till **2 december 2026** på sig att uppfylla den maskinläsbara märkningsskyldigheten i Article 50(2). För en befintlig driftsättning är det verkligt andrum. Det är ingen allmän respitperiod och sträcker sig inte till det en bank sätter upp nästa månad.
 
@@ -168,13 +168,13 @@ Det finns en övergångsbestämmelse som bör läsas noggrant snarare än optimi
 
 Skyldigheterna delas efter roll, och den delningen är där inköpsantaganden vanligen brister.
 
-Grovt sett faller märkning av syntetiska utdata vid genereringspunkten på **leverantören** — den part som utvecklar systemet och släpper det på marknaden. Upplysning till berörda personer faller i regel på **tillhandahållaren** — banken som använder systemet under eget ansvar. En bank som licensierar en samtalsassistent är tillhandahållare. Den kan också bli leverantör om den sätter sitt namn på systemet eller ändrar det väsentligt, vilket är precis vad som sker när en institution lindar in en grundmodell i en assistent under eget varumärke.
+Grovt sett faller märkning av syntetiska utdata vid genereringspunkten på **leverantören**: den part som utvecklar systemet och släpper det på marknaden. Upplysning till berörda personer faller i regel på **tillhandahållaren**: banken som använder systemet under eget ansvar. En bank som licensierar en samtalsassistent är tillhandahållare. Den kan också bli leverantör om den sätter sitt namn på systemet eller ändrar det väsentligt, vilket är precis vad som sker när en institution lindar in en grundmodell i en assistent under eget varumärke.
 
 Två konsekvenser följer.
 
 Ett leverantörsintyg upphäver inte en tillhandahållares skyldighet. «Vår plattform följer AI Act» är ett uttalande om leverantörens skyldigheter, inte om bankens upplysning till sina egna kunder i sitt eget gränssnitt.
 
-Och white label kan föra banken över gränsen. Ju grundligare en institution gör ett tredjepartssystem till sitt eget — namn, tonfall, finjustering — desto troligare bär den leverantörsskyldigheter den aldrig avtalat om.
+Och white label kan föra banken över gränsen. Ju grundligare en institution gör ett tredjepartssystem till sitt eget (namn, tonfall, finjustering) desto troligare bär den leverantörsskyldigheter den aldrig avtalat om.
 
 ### Tabell 2: Vad som ska vara fastställt före nästa release
 
@@ -199,7 +199,7 @@ Fem steg, och det första är inte en juridisk granskning.
 
 1. **Inventera ytorna, inte modellerna.** Fråga varje kundvänd funktion vilken AI som rör en kund. AI Act-registret som modellrisk byggt innehåller varken marknadsavdelningens bildgenerator eller skrivassistenten i kundtjänsten.
 2. **Klassificera leverantör mot tillhandahållare per system.** Gör det per system och inte per leverantör, eftersom samma leverantör kan lämna er i olika roller beroende på hur långt ni varumärkt och finjusterat det de sålde.
-3. **Testa om er märkning överlever.** Skicka en märkt tillgång genom den verkliga distributionsvägen — CMS, e-postplattform, social kanal — och kontrollera att härkomstsignalen finns kvar i slutet. De flesta metadata överlever inte den resan.
+3. **Testa om er märkning överlever.** Skicka en märkt tillgång genom den verkliga distributionsvägen (CMS, e-postplattform, social kanal) och kontrollera att härkomstsignalen finns kvar i slutet. De flesta metadata överlever inte den resan.
 4. **Utse en ansvarig för releaseporten.** Efterlevnad av Article 50 är en egenskap per release av en kanal, inte en engångscertifiering. Utan en utsedd godkännare faller den tillbaka första gången ett team levererar under tidspress.
 5. **Håll det uppskjutna programmet varmt.** Sexton månader är ingen inställelse. Team som upplöses i augusti 2026 byggs upp dyrare 2027, och klassificeringsarbetet som avgör om ett system över huvud taget faller under bilaga III har inte blivit lättare.
 
@@ -211,19 +211,19 @@ Regellättnad är sällan enhetlig, och nästan aldrig enhetlig på det sätt en
 Delvis. AI-omnibusen, i kraft sedan 27 juli 2026, sköt upp högriskskyldigheterna i bilaga III till 2 december 2027 och bilaga I till 2 augusti 2028. Den sköt inte upp Article 50, vars transparenskrav gäller sedan 2 augusti 2026.
 
 **Vi använder bara en chattbot från tredje part. Omfattas vi?**  
-Nästan säkert ja, som tillhandahållare. Tillhandahållarens skyldigheter — inklusive att upplysa personer om att de interagerar med ett AI-system — faller på banken som driver systemet under eget ansvar och upphävs inte av en leverantörs försäkran om överensstämmelse. Har ni varumärkt assistenten som er egen eller ändrat den väsentligt kan ni även bära leverantörsskyldigheter.
+Nästan säkert ja, som tillhandahållare. Tillhandahållarens skyldigheter, inklusive att upplysa personer om att de interagerar med ett AI-system, faller på banken som driver systemet under eget ansvar och upphävs inte av en leverantörs försäkran om överensstämmelse. Har ni varumärkt assistenten som er egen eller ändrat den väsentligt kan ni även bära leverantörsskyldigheter.
 
 **Räcker en synlig etikett «AI-genererat»?**  
-Inte för märkningsskyldigheten. Article 50(2) är byggd kring maskinläsbar märkning så att nedströms system upptäcker syntetisk härkomst utan mänsklig läsning — vattenstämplar, metadata, kryptografiska härkomstindikatorer, fingeravtryck. En synlig text är god praxis ovanpå, inte en ersättning.
+Inte för märkningsskyldigheten. Article 50(2) är byggd kring maskinläsbar märkning så att nedströms system upptäcker syntetisk härkomst utan mänsklig läsning: vattenstämplar, metadata, kryptografiska härkomstindikatorer, fingeravtryck. En synlig text är god praxis ovanpå, inte en ersättning.
 
 **Vad innebär övergångsbestämmelsen för innehållsmärkning?**  
 Generativa system som redan fanns på marknaden före omnibusöverenskommelsen i maj 2026 har till 2 december 2026 på sig att uppfylla kravet på maskinläsbar märkning. Den är specifik för den gruppen; ett system som driftsätts därefter ärver inte den extra tiden.
 
 **Ska vi avveckla högriskprogrammet nu när det flyttades?**  
-Nej. Sexton månaders lättnad är ett tillfälle att göra klassificeringsarbetet ordentligt, inte ett skäl att sluta. Att avgöra om ett givet system över huvud taget faller under bilaga III är den del institutioner konsekvent underskattar, och den har inte skjutits upp i svårighetsgrad — bara i tidsfrist.
+Nej. Sexton månaders lättnad är ett tillfälle att göra klassificeringsarbetet ordentligt, inte ett skäl att sluta. Att avgöra om ett givet system över huvud taget faller under bilaga III är den del institutioner konsekvent underskattar, och den har inte skjutits upp i svårighetsgrad: bara i tidsfrist.
 
 **Vad kostar det om vi har fel?**  
-Överträdelser av Article 50 hamnar i det skikt som medför administrativa sanktionsavgifter på upp till 15 miljoner euro eller 3 % av den totala globala årsomsättningen, beroende på vilket som är högre. Ställt mot åtgärdsinsatsen — upplysningstexter och en kedja för innehållsmärkning — är just det förhållandet skälet att röra sig detta kvartal.
+Överträdelser av Article 50 hamnar i det skikt som medför administrativa sanktionsavgifter på upp till 15 miljoner euro eller 3 % av den totala globala årsomsättningen, beroende på vilket som är högre. Ställt mot åtgärdsinsatsen, upplysningstexter och en kedja för innehållsmärkning, är just det förhållandet skälet att röra sig detta kvartal.
 
 ## Källor
 

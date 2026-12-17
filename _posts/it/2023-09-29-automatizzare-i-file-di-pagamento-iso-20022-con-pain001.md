@@ -18,10 +18,10 @@ keywords: "ISO 20022, pain.001, pagamenti, SWIFT, SEPA, Python, automazione, ope
 >
 > **Punti chiave**
 >
-> - **Generazione automatica** — costruisce messaggi pain.001 conformi a ISO 20022 da fonti dati eterogenee.
-> - **Validazione XSD** — convalida XML contro gli schemi ufficiali ISO 20022 prima della trasmissione.
-> - **Multi-schema** — supporta SWIFT CBPR+, SEPA SCT e altri schemi locali tramite configurazione.
-> - **Riduzione del time-to-market** — i corporate possono produrre file pain.001 conformi in ore anziché settimane di integrazione.
+> - **Generazione automatica**: costruisce messaggi pain.001 conformi a ISO 20022 da fonti dati eterogenee.
+> - **Validazione XSD**: convalida XML contro gli schemi ufficiali ISO 20022 prima della trasmissione.
+> - **Multi-schema**: supporta SWIFT CBPR+, SEPA SCT e altri schemi locali tramite configurazione.
+> - **Riduzione del time-to-market**: i corporate possono produrre file pain.001 conformi in ore anziché settimane di integrazione.
 
 ---
 

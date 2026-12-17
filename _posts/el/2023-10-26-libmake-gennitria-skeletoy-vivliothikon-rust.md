@@ -112,7 +112,7 @@ my_library/
 
 ## Δημιουργία προτύπων με Tera
 
-Το LibMake χρησιμοποιεί τη μηχανή προτύπων [Tera](https://keats.github.io/tera/) — μια σύνταξη τύπου Jinja2 για τη Rust — για την απόδοση όλων των παραγόμενων αρχείων. Κάθε πρότυπο λαμβάνει ολόκληρη τη δομή ρυθμίσεων ως πλαίσιο (context):
+Το LibMake χρησιμοποιεί τη μηχανή προτύπων [Tera](https://keats.github.io/tera/), μια σύνταξη τύπου Jinja2 για τη Rust, για την απόδοση όλων των παραγόμενων αρχείων. Κάθε πρότυπο λαμβάνει ολόκληρη τη δομή ρυθμίσεων ως πλαίσιο (context):
 
 ```
 {{ name }}            → my_library
@@ -127,12 +127,12 @@ my_library/
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-Ο προσαρμοσμένος κατάλογος πρέπει να αντικατοπτρίζει την προεπιλεγμένη δομή προτύπων (τα ίδια ονόματα αρχείων). Οποιοδήποτε αρχείο υπάρχει στον προσαρμοσμένο κατάλογο υπερισχύει του αντίστοιχου ενσωματωμένου προτύπου· τα αρχεία που δεν υπάρχουν στον προσαρμοσμένο κατάλογο επανέρχονται στην ενσωματωμένη έκδοση. Αυτό επιτρέπει μερικές αντικαταστάσεις — για παράδειγμα, την αντικατάσταση μόνο του προτύπου της ροής εργασίας CI, διατηρώντας παράλληλα τα προεπιλεγμένα πρότυπα src/lib.rs και Cargo.toml.
+Ο προσαρμοσμένος κατάλογος πρέπει να αντικατοπτρίζει την προεπιλεγμένη δομή προτύπων (τα ίδια ονόματα αρχείων). Οποιοδήποτε αρχείο υπάρχει στον προσαρμοσμένο κατάλογο υπερισχύει του αντίστοιχου ενσωματωμένου προτύπου· τα αρχεία που δεν υπάρχουν στον προσαρμοσμένο κατάλογο επανέρχονται στην ενσωματωμένη έκδοση. Αυτό επιτρέπει μερικές αντικαταστάσεις: για παράδειγμα, την αντικατάσταση μόνο του προτύπου της ροής εργασίας CI, διατηρώντας παράλληλα τα προεπιλεγμένα πρότυπα src/lib.rs και Cargo.toml.
 
 ## Συχνές ερωτήσεις
 
 **Σε τι διαφέρει το LibMake από το `cargo new --lib`;**
-Το `cargo new --lib` δημιουργεί ένα ελάχιστο έργο με μόνο `Cargo.toml` και `src/lib.rs` (που περιέχει ένα μόνο μπλοκ `#[cfg(test)]`). Το LibMake παράγει την πλήρη δομή — δοκιμές ολοκλήρωσης, συγκριτικές μετρήσεις, CI, CONTRIBUTING.md, αρχεία διπλής άδειας χρήσης και ένα σωστά τεκμηριωμένο src/lib.rs — διαμορφωμένη με τα πραγματικά μεταδεδομένα του έργου αντί για δεσμευτικά κείμενα (placeholders).
+Το `cargo new --lib` δημιουργεί ένα ελάχιστο έργο με μόνο `Cargo.toml` και `src/lib.rs` (που περιέχει ένα μόνο μπλοκ `#[cfg(test)]`). Το LibMake παράγει την πλήρη δομή: δοκιμές ολοκλήρωσης, συγκριτικές μετρήσεις, CI, CONTRIBUTING.md, αρχεία διπλής άδειας χρήσης και ένα σωστά τεκμηριωμένο src/lib.rs: διαμορφωμένη με τα πραγματικά μεταδεδομένα του έργου αντί για δεσμευτικά κείμενα (placeholders).
 
 **Μπορεί το LibMake να χρησιμοποιηθεί με έναν υπάρχοντα χώρο εργασίας Cargo;**
 Το LibMake παράγει έναν αυτόνομο κατάλογο crate. Για να προσθέσετε το παραγόμενο crate σε έναν υπάρχοντα χώρο εργασίας, προσθέστε τη διαδρομή εξόδου στον πίνακα `members` του χώρου εργασίας στο ριζικό `Cargo.toml`. Το LibMake δεν τροποποιεί υπάρχοντα αρχεία χώρου εργασίας.
@@ -145,9 +145,9 @@ libmake --config libmake.toml --template ./my_templates/
 
 ## Αναφορές
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

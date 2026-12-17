@@ -88,7 +88,7 @@ site_last_updated: "2023-09-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "pain001 jẹ́ ilé-ìkàwé Python open-source tó ń dá ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML láti CSV tàbí SQLite input, tó ń validate output sí XSD schema, tí ó sì ń ṣe iṣiro CtrlSum àti NbOfTxs laifọwọyi — pẹ̀lú support fún SEPA SCT àti CBPR+."
+excerpt: "pain001 jẹ́ ilé-ìkàwé Python open-source tó ń dá ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) XML láti CSV tàbí SQLite input, tó ń validate output sí XSD schema, tí ó sì ń ṣe iṣiro CtrlSum àti NbOfTxs laifọwọyi: pẹ̀lú support fún SEPA SCT àti CBPR+."
 last_reviewed: "2026-05-24"
 ---
 
@@ -109,12 +109,12 @@ last_reviewed: "2026-05-24"
 > **Àkótán alákóso / àwọn kókó pàtàkì**
 >
 > - **ISO 20022 pain.001** (CustomerCreditTransferInitiation) ni structured XML message format tí a fi ń bẹ̀rẹ̀ credit transfers labẹ SEPA (EPC SCT rulebook) àti CBPR+ (SWIFT cross-border messaging standard, dandan fún correspondent banks láti November 2025).
-> - **[pain001 ⧉][00]** ń ka payment data láti CSV tàbí SQLite, ó ń map rows sí hierarchy pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf), ó sì ń render conformant XML file nípasẹ̀ templated generator — laini Python mẹ́ta láti data sí validated XML.
+> - **[pain001 ⧉][00]** ń ka payment data láti CSV tàbí SQLite, ó ń map rows sí hierarchy pain.001.001.09 (GrpHdr -> PmtInf -> CdtTrfTxInf), ó sì ń render conformant XML file nípasẹ̀ templated generator: laini Python mẹ́ta láti data sí validated XML.
 > - **XSD validation** ń ṣiṣẹ́ lórí gbogbo generated file kí output tó di pípa mọ́; library náà ń raise descriptive exception tó tọ́ka sí failing element, cardinality tàbí type mismatch, kí errors lè jẹ́ mímú ní generation time dípò bank submission.
-> - **CtrlSum àti NbOfTxs** ni a ń ṣirò láti transaction set, kì í ṣe kí a tẹ̀ wọ́n manually — ó yọ́ ìdí rejection payment file tó wọ́pọ̀ jù lọ ní SEPA àti CBPR+ processing gateways.
+> - **CtrlSum àti NbOfTxs** ni a ń ṣirò láti transaction set, kì í ṣe kí a tẹ̀ wọ́n manually: ó yọ́ ìdí rejection payment file tó wọ́pọ̀ jù lọ ní SEPA àti CBPR+ processing gateways.
 > - **SEPA Credit Transfer** (EUR, nínú SEPA zone) àti **CBPR+** (cross-border, multi-currency) message variants méjèèjì ni support nípasẹ̀ `message_type` parameter, pẹ̀lú field-level validation differences tí a ń ṣàkóso internally.
 
-[**pain001 ⧉**][00] jẹ́ ilé-ìkàwé Python open-source fún dídá ISO 20022 payment initiation files. Ó ń ka payment data láti structured input (CSV tàbí SQLite), ó ń validate data, ó ń render conformant pain.001.001.09 XML document, ó sì ń validate output sí ISO 20022 XSD schema — gbogbo rẹ̀ nínú function call kan.
+[**pain001 ⧉**][00] jẹ́ ilé-ìkàwé Python open-source fún dídá ISO 20022 payment initiation files. Ó ń ka payment data láti structured input (CSV tàbí SQLite), ó ń validate data, ó ń render conformant pain.001.001.09 XML document, ó sì ń validate output sí ISO 20022 XSD schema: gbogbo rẹ̀ nínú function call kan.
 
 Àpilẹ̀kọ yìí ṣàlàyé ISO 20022 pain.001 message structure, bí pain001 ṣe ń map input data sí message elements, validation pipeline, àti SEPA vs CBPR+ configuration options.
 
@@ -122,7 +122,7 @@ last_reviewed: "2026-05-24"
 
 ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) message ní ipele mẹ́ta:
 
-**GrpHdr** (Group Header) — ọkan fún fáìlì kọọkan:
+**GrpHdr** (Group Header): ọkan fún fáìlì kọọkan:
 
 | Element | Àlàyé | Àpẹẹrẹ |
 |---|---|---|
@@ -132,18 +132,18 @@ ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) message ní ipele m
 | `CtrlSum` | Àpapọ̀ gbogbo instructed amounts | `15000.00` |
 | `InitgPty/Nm` | Orúkọ initiating party | `Acme Corp` |
 
-**PmtInf** (Payment Information) — ọkan tàbí ju bẹ́ẹ̀ lọ fún fáìlì kọọkan; ó ń group transactions nípa debtor account àti payment date:
+**PmtInf** (Payment Information): ọkan tàbí ju bẹ́ẹ̀ lọ fún fáìlì kọọkan; ó ń group transactions nípa debtor account àti payment date:
 
 | Element | Àlàyé |
 |---|---|
 | `PmtInfId` | Payment information identifier |
-| `PmtMtd` | Payment method — `TRF` nigbagbogbo fún credit transfer |
+| `PmtMtd` | Payment method: `TRF` nigbagbogbo fún credit transfer |
 | `ReqdExctnDt/Dt` | Requested execution date |
 | `Dbtr/Nm` | Orúkọ debtor (sender) |
 | `DbtrAcct/Id/IBAN` | Debtor IBAN |
 | `DbtrAgt/FinInstnId/BICFI` | Debtor bank BIC |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — ọkan tàbí ju bẹ́ẹ̀ lọ fún PmtInf block kọọkan:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): ọkan tàbí ju bẹ́ẹ̀ lọ fún PmtInf block kọọkan:
 
 | Element | Àlàyé |
 |---|---|
@@ -252,7 +252,7 @@ CBPR+ compliance di dandan fún SWIFT correspondent banking ní November 2023 f�
 ## Ìbéèrè tí a máa ń béèrè
 
 **Kí ni ìyàtọ̀ láàárín pain.001 àti pain.008?**
-pain.001 (CustomerCreditTransferInitiation) ń bẹ̀rẹ̀ credit transfer — banki sender ń debit account sender, ó sì ń credit receiver. pain.008 (CustomerDirectDebitInitiation) ń bẹ̀rẹ̀ direct debit — banki creditor ń gba owó láti debtor. Library pain001 ń generate pain.001 files nìkan.
+pain.001 (CustomerCreditTransferInitiation) ń bẹ̀rẹ̀ credit transfer: banki sender ń debit account sender, ó sì ń credit receiver. pain.008 (CustomerDirectDebitInitiation) ń bẹ̀rẹ̀ direct debit: banki creditor ń gba owó láti debtor. Library pain001 ń generate pain.001 files nìkan.
 
 **ISO 20022 version wo ni pain001 ń target?**
 Primary target ni pain.001.001.09, version tí CBPR+ ń fẹ́ àti tí EPC fi dandan fún new SEPA implementations. Library náà tún support pain.001.001.03 (legacy SEPA version) nípasẹ̀ `payment_initiation_message_type` parameter fún organisations tó ṣi ń lo older bank interfaces.
@@ -266,9 +266,9 @@ pain001 ń raise `pain001.exceptions.ValidationError` pẹ̀lú lxml validation 
 ## Àwọn ìtọ́kasí
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

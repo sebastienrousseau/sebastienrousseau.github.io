@@ -1,5 +1,5 @@
 {
-  "_comment": "Hausa (ha) body-text labels — DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
+  "_comment": "Hausa (ha) body-text labels: DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
   "Published": "An buga",
   "Updated": "An sabunta",
   "min read": "minti karatu",

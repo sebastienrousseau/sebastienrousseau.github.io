@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Tests for workers/write-coalescer.js — Durable Object that absorbs
+ * Tests for workers/write-coalescer.js: Durable Object that absorbs
  * KV write bursts into one PUT per logical key per flush window.
  *
  * Run from repo root:
@@ -24,7 +24,7 @@ import {
 } from './write-coalescer.js';
 
 // ---------------------------------------------------------------------------
-// In-memory DurableObjectState mock — list/get/put/delete + alarm.
+// In-memory DurableObjectState mock: list/get/put/delete + alarm.
 // ---------------------------------------------------------------------------
 
 function makeState() {
@@ -148,7 +148,7 @@ test('alarm: cooldown skips writes within COOLDOWN_MS', async () => {
   await postWrite(co, 'a', { v: 1 });
   await co.alarm();
   assert.equal(env._puts.length, 1);
-  // Queue 'a' again and re-run alarm — within cooldown so it's dropped.
+  // Queue 'a' again and re-run alarm: within cooldown so it's dropped.
   await postWrite(co, 'a', { v: 2 });
   await co.alarm();
   assert.equal(env._puts.length, 1, 'cooldown should skip second write');
@@ -209,7 +209,7 @@ test('alarm: budget counter advances with each successful write', async () => {
 });
 
 // ---------------------------------------------------------------------------
-// constants — make sure they match the policy doc
+// constants: make sure they match the policy doc
 // ---------------------------------------------------------------------------
 
 test('constants align with the Free-tier policy', () => {

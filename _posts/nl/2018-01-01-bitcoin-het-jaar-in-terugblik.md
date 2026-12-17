@@ -57,7 +57,7 @@ Ondanks zijns groeis steht Bitcoin vóór mehreren uitdagingen: volatiliteit, sc
 
 De gedecentraliseerde Natur van Bitcoin erschwert een umfassende regelgeving, en het Fehlen duidelijker rechtlicher Rahmenbedingungen behindert de institutionelle adoptie in veel landenn. Darüber uit bleiben Benutzerfreundlichkeit en sleutelverwoudung voor Privatanwender horden in Alltag.
 
-inspanningen, deze uitdagingen anzugehen — ongeveer door de Erkundung van Alternativen zoals Proof-of-Stake — zijn doorslaggevend voor het anhoudende groei en de langetermijn-e Bedeutung van Bitcoin.
+inspanningen, deze uitdagingen anzugehen, ongeveer door de Erkundung van Alternativen zoals Proof-of-Stake, zijn doorslaggevend voor het anhoudende groei en de langetermijn-e Bedeutung van Bitcoin.
 
 ## regelgeving
 

@@ -13,9 +13,9 @@ keywords: "Azure Cognitive Services, pertuturan-ke-teks, model akustik neural, A
 
 > **Ringkasan Eksekutif / Intipati Utama**
 >
-> - **API Transkripsi Kelompok Azure** menerima fail audio sehingga 2.5 jam (WAV/MP3/OGG/FLAC), memprosesnya secara tak segerak, dan mengembalikan tatasusunan JSON `recognizedPhrases` dengan calon `nBest` setiap frasa, skor keyakinan, output ternormal-teks-songsang (ITN), dan diarisasi penutur pilihan — tanpa memerlukan sambungan penstriman (Microsoft Azure, 2024).
+> - **API Transkripsi Kelompok Azure** menerima fail audio sehingga 2.5 jam (WAV/MP3/OGG/FLAC), memprosesnya secara tak segerak, dan mengembalikan tatasusunan JSON `recognizedPhrases` dengan calon `nBest` setiap frasa, skor keyakinan, output ternormal-teks-songsang (ITN), dan diarisasi penutur pilihan: tanpa memerlukan sambungan penstriman (Microsoft Azure, 2024).
 > - **Model akustik neural Microsoft** mengurangkan kadar ralat perkataan sebanyak kira-kira 50% berbanding garis dasar model Markov tersembunyi (HMM) terdahulu pada penanda aras perbualan Switchboard, mencapai kesetaraan dengan penyalin manusia profesional pada set data itu pada ~5.1% WER (Xiong et al., Microsoft Research, kemas kini 2016/2021).
-> - **Azure Text Analytics** (kini sebahagian daripada Azure AI Language) memproses teks transkrip melalui pengekstrakan frasa utama, pengecaman entiti bernama (NER), analisis sentimen dengan perlombongan pendapat, dan pengesanan bahasa — kesemuanya dalam satu panggilan `analyze_sentiment` atau `begin_analyze_actions` menggunakan SDK Python.
+> - **Azure Text Analytics** (kini sebahagian daripada Azure AI Language) memproses teks transkrip melalui pengekstrakan frasa utama, pengecaman entiti bernama (NER), analisis sentimen dengan perlombongan pendapat, dan pengesanan bahasa: kesemuanya dalam satu panggilan `analyze_sentiment` atau `begin_analyze_actions` menggunakan SDK Python.
 > - **CherryPy** menyediakan lapisan web: penghalaan URL, pengendalian muat naik berbilang bahagian, pengurusan sesi, dan pemaparan templat Jinja2 dalam proses Python yang minimal yang boleh dijalankan pada satu VM kos rendah tanpa overhed orkestrasi.
 > - **Azure Translator NMT** mengesan bahasa sumber secara automatik dan menterjemah transkrip ke dalam mana-mana daripada 135 bahasa sasaran, membolehkan analisis NLP hiliran ke atas kedua-dua teks asal dan terjemahan dalam larian saluran paip yang sama.
 
@@ -27,11 +27,11 @@ Artikel ini menerangkan seni bina teknikal setiap peringkat saluran paip, kontra
 
 Saluran paip ini mempunyai lima peringkat berasingan:
 
-1. **Muat naik** — pengguna menyerahkan fail audio melalui antara muka web CherryPy. CherryPy menyimpan fail dalam direktori sementara dan mengembalikan ID kerja.
-2. **Transkripsi** — Audio Analyser menyerahkan fail kepada REST API Azure Batch Transcription. Oleh sebab transkripsi kelompok bersifat tak segerak, aplikasi menyaring titik akhir status kerja pada selang waktu dan menunggu keadaan `Succeeded` sebelum meneruskan.
-3. **NLP** — teks transkrip mentah dihantar kepada Azure AI Language untuk pengekstrakan frasa utama, NER, analisis sentimen, dan pengesanan bahasa.
-4. **Terjemahan** (pilihan) — jika bahasa sasaran ditentukan, transkrip dihantar kepada Azure Translator, dan analisis NLP dijalankan semula ke atas teks yang diterjemah.
-5. **Output** — hasil ditulis ke format output terpilih (JSON, TXT, atau SQLite) dan dipaparkan dalam UI web CherryPy.
+1. **Muat naik**: pengguna menyerahkan fail audio melalui antara muka web CherryPy. CherryPy menyimpan fail dalam direktori sementara dan mengembalikan ID kerja.
+2. **Transkripsi**: Audio Analyser menyerahkan fail kepada REST API Azure Batch Transcription. Oleh sebab transkripsi kelompok bersifat tak segerak, aplikasi menyaring titik akhir status kerja pada selang waktu dan menunggu keadaan `Succeeded` sebelum meneruskan.
+3. **NLP**: teks transkrip mentah dihantar kepada Azure AI Language untuk pengekstrakan frasa utama, NER, analisis sentimen, dan pengesanan bahasa.
+4. **Terjemahan** (pilihan): jika bahasa sasaran ditentukan, transkrip dihantar kepada Azure Translator, dan analisis NLP dijalankan semula ke atas teks yang diterjemah.
+5. **Output**: hasil ditulis ke format output terpilih (JSON, TXT, atau SQLite) dan dipaparkan dalam UI web CherryPy.
 
 Satu-satunya kebergantungan masa jalan di luar pustaka standard Python ialah `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, dan `cherrypy`. Semua kelayakan Azure dibaca daripada pemboleh ubah persekitaran.
 
@@ -57,11 +57,11 @@ Muatan penyerahan kerja yang minimal:
 
 Tatasusunan `recognizedPhrases` dalam respons mengandungi satu objek bagi setiap ujaran yang dikenali. Setiap entri termasuk:
 
-- `nBest[0].confidence` — nilai apungan antara 0 dan 1
-- `nBest[0].lexical` — perkataan mentah seperti yang dituturkan
-- `nBest[0].itn` — bentuk ternormal-teks-songsang (nombor, tarikh, mata wang dikembangkan)
-- `nBest[0].display` — diformat untuk dibaca, dengan tanda baca
-- `speaker` — ID penutur integer apabila diarisasi didayakan
+- `nBest[0].confidence`: nilai apungan antara 0 dan 1
+- `nBest[0].lexical`: perkataan mentah seperti yang dituturkan
+- `nBest[0].itn`: bentuk ternormal-teks-songsang (nombor, tarikh, mata wang dikembangkan)
+- `nBest[0].display`: diformat untuk dibaca, dengan tanda baca
+- `speaker`: ID penutur integer apabila diarisasi didayakan
 
 Penalaan halus **Custom Speech** tersedia untuk perbendaharaan kata khusus domain. Memuat naik leksikon sebutan atau korpus penyesuaian (satu set ayat teks yang mewakili domain) melaraskan model bahasa dan boleh mengurangkan WER dengan ketara pada kandungan khusus seperti istilah kewangan atau jargon perubatan.
 
@@ -122,7 +122,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 Selepas terjemahan, Audio Analyser secara pilihan menjalankan semula laluan NLP Text Analytics ke atas teks yang diterjemah supaya output frasa utama dan sentimen tersedia dalam kedua-dua bahasa sumber dan sasaran.
 
-Pemilihan format output (JSON, TXT, SQLite) ditetapkan semasa permulaan. Output SQLite menyimpan setiap sesi analisis sebagai satu baris dengan lajur bagi ID kerja, cap masa, bahasa sumber, transkrip, transkrip terjemah, skor sentimen, dan frasa utama sebagai blob JSON — membolehkan pertanyaan SQL merentas sesi.
+Pemilihan format output (JSON, TXT, SQLite) ditetapkan semasa permulaan. Output SQLite menyimpan setiap sesi analisis sebagai satu baris dengan lajur bagi ID kerja, cap masa, bahasa sumber, transkrip, transkrip terjemah, skor sentimen, dan frasa utama sebagai blob JSON: membolehkan pertanyaan SQL merentas sesi.
 
 ## CherryPy sebagai Lapisan Web
 
@@ -166,9 +166,9 @@ Ya. Terjemahan ialah peringkat saluran paip pilihan yang dikawal oleh bendera CL
 
 ## Rujukan
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; dikemas kini 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — alat analitik pertuturan yang disokong Azure"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: alat analitik pertuturan yang disokong Azure"

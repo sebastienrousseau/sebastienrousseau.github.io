@@ -3,7 +3,7 @@
 
 """Traffic beacon: inert unless configured, and correct when it is (F-07).
 
-The site carried no analytics at all — the only occurrence of
+The site carried no analytics at all: the only occurrence of
 ``cloudflareinsights`` anywhere was in the CSP allowlist, permitting a script
 that was never included. These tests pin both halves of the contract: nothing
 ships without a token, and what ships with one is right.
@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "postbuild"))
 
 from postbuild_lib.analytics import BEACON_SRC, beacon_token, inject_analytics_beacon
 
-# Not a credential — a Cloudflare Web Analytics beacon token is public,
+# Not a credential: a Cloudflare Web Analytics beacon token is public,
 # it ships in the page markup. Shape-valid dummy for the format check.
 TOKEN = "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6"  # noqa: S105
 PAGE = "<html><body><p>Body.</p></body></html>"

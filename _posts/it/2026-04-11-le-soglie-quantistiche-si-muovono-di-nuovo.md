@@ -18,10 +18,10 @@ Un nuovo artículo sugiere che il algoritmo di Shor potrebbe ejecutarse con solo
 >
 > **Punti chiave**
 >
-> - **Stime in calo** — i requisiti hardware per Shor sono scesi di un ordine di grandezza in pochi anni.
-> - **Pressione su PQC** — accelera l'urgenza della migrazione crittografica nei servizi finanziari.
-> - **Harvest now, decrypt later** — gli attacchi di raccolta dati sono già in corso.
-> - **Implicazioni** — i piani di migrazione devono essere accorciati, non solo prolungati.
+> - **Stime in calo**: i requisiti hardware per Shor sono scesi di un ordine di grandezza in pochi anni.
+> - **Pressione su PQC**: accelera l'urgenza della migrazione crittografica nei servizi finanziari.
+> - **Harvest now, decrypt later**: gli attacchi di raccolta dati sono già in corso.
+> - **Implicazioni**: i piani di migrazione devono essere accorciati, non solo prolungati.
 
 ## Una hipótesis familiar, ora sotto presión
 
@@ -33,7 +33,7 @@ Un artículo reciente, ["Shor's algorithm is possible with as few as 10,000 reco
 
 Il resultado non emerge di un descubrimiento único. Refleja una convergencia di mejoras in diverse capas della pila della calcolo quantistico che, tomadas juntas, desplazan la frontera di lo che parece factible.
 
-La primera mejora se riferisce alla corrección di errores. I approcci tradicionales exigían grandi sobrecostes —spesso cientos di qubits físicos per representar un solo qubit lógico—. Il artículo se apoya in cambiamento in códigos di corrección di errores quantistici di alto prestazioni, che reducen significativamente quello sobrecoste ([Emergent Mind ⧉](https://www.emergentmind.com/papers/2603.28627 "Shor's Algorithm with 10000 Atomic Qubits")). La segunda se riferisce alla arquitectura. Il sistema è costruito su retículos reconfigurables di átomos neutros, che possono reorganizarse durante il cálculo per consentire una conectividad più flexible e una ejecución più eficiente ([The Quantum Insider ⧉](https://thequantuminsider.com/2026/03/31/oratomic-launches-to-build-utility-scale-quantum-computers/ "Oratomic Launches to Build Utility-scale Quantum Computers")). La tercera è il paralelismo: aumentar il número di qubits consente ejecutar più operazioni simultáneamente, reduciendo il tiempo di ejecución globale.
+La primera mejora se riferisce alla corrección di errores. I approcci tradicionales exigían grandi sobrecostes, spesso cientos di qubits físicos per representar un solo qubit lógico. Il artículo se apoya in cambiamento in códigos di corrección di errores quantistici di alto prestazioni, che reducen significativamente quello sobrecoste ([Emergent Mind ⧉](https://www.emergentmind.com/papers/2603.28627 "Shor's Algorithm with 10000 Atomic Qubits")). La segunda se riferisce alla arquitectura. Il sistema è costruito su retículos reconfigurables di átomos neutros, che possono reorganizarse durante il cálculo per consentire una conectividad più flexible e una ejecución più eficiente ([The Quantum Insider ⧉](https://thequantuminsider.com/2026/03/31/oratomic-launches-to-build-utility-scale-quantum-computers/ "Oratomic Launches to Build Utility-scale Quantum Computers")). La tercera è il paralelismo: aumentar il número di qubits consente ejecutar più operazioni simultáneamente, reduciendo il tiempo di ejecución globale.
 
 Ninguna di queste idee è nuova aisladamente. Combinadas, tuttavia, redefinen lo che prima se trattaba come un límite duro.
 
@@ -87,7 +87,7 @@ Le istituzioni finanziarie afrontan un rischio compuesto: poseen dati sensibles 
 
 ### Sector público e defensa
 
-I actores estatales hanno la motivación più fuerte —e, in molti casos, i recursos— per acelerar il desarrollo di hardware quantistico più allá di lo che è noto públicamente. I governi che custodian comunicaciones sensibles, dati di inteligencia o chiavi di infraestructura crítica devono suponer che i adversarios cosechan già dati cifrados con vistas a un descifrado futuro, una estrategia comúnmente llamada "harvest now, decrypt later". Per le organizaciones del settore público, il conformità dei mandatos nazionali di preparación quantistica se torna ogni volta più ineludible, e la ventana di migración proactiva se estrecha.
+I actores estatales hanno la motivación più fuerte (e, in molti casos, i recursos) per acelerar il desarrollo di hardware quantistico più allá di lo che è noto públicamente. I governi che custodian comunicaciones sensibles, dati di inteligencia o chiavi di infraestructura crítica devono suponer che i adversarios cosechan già dati cifrados con vistas a un descifrado futuro, una estrategia comúnmente llamada "harvest now, decrypt later". Per le organizaciones del settore público, il conformità dei mandatos nazionali di preparación quantistica se torna ogni volta più ineludible, e la ventana di migración proactiva se estrecha.
 
 ### Sanidad e infraestructuras críticas
 
@@ -107,15 +107,15 @@ Teóricamente, sí, con matices importanti. Sebbene le estimaciones anteriores s
 
 **Qué cifrado è più in rischio rispetto alla calcolo quantistico?**
 
-La criptografía di curva elíptica (ECC) è generalmente più vulnerable a bajos números di qubits che RSA-2048. Il artículo estima che romper ECC potrebbe llevar alcuni días utilizando alrededor di 26.000 qubits reconfigurables in condiciones favorables. RSA-2048 richiede un tiempo di ejecución significativamente più largo con números di qubits comparables. Questa asimetría significa che i sistemi dependientes di ECC —comunes in TLS, autenticación móvil e blockchain— possono affrontare il rischio in un calendario più corto che le infraestructuras basate in RSA.
+La criptografía di curva elíptica (ECC) è generalmente più vulnerable a bajos números di qubits che RSA-2048. Il artículo estima che romper ECC potrebbe llevar alcuni días utilizando alrededor di 26.000 qubits reconfigurables in condiciones favorables. RSA-2048 richiede un tiempo di ejecución significativamente più largo con números di qubits comparables. Questa asimetría significa che i sistemi dependientes di ECC (comunes in TLS, autenticación móvil e blockchain) possono affrontare il rischio in un calendario più corto che le infraestructuras basate in RSA.
 
 **Qué è un qubit di átomo neutro reconfigurable?**
 
-I qubits di átomos neutros sono átomos individuales —típicamente rubidio o cesio— atrapados e manipulados mediante luz láser in una cámara di vacío. "Reconfigurable" significa che la disposición dei átomos può modificarse dinámicamente durante il cálculo, permitiendo una ejecución più eficiente di circuitos quantistici complejos. Questa flexibilidad reduce il número di qubits físicos necesarios per implementar operazioni lógicas tolerantes a fallos, e è una razón chiave per la che il nuovo artículo alcanza estimaciones di qubits più bajas che i trabajos anteriores basati in le arquitecturas di qubits superconductores.
+I qubits di átomos neutros sono átomos individuales, típicamente rubidio o cesio, atrapados e manipulados mediante luz láser in una cámara di vacío. "Reconfigurable" significa che la disposición dei átomos può modificarse dinámicamente durante il cálculo, permitiendo una ejecución più eficiente di circuitos quantistici complejos. Questa flexibilidad reduce il número di qubits físicos necesarios per implementar operazioni lógicas tolerantes a fallos, e è una razón chiave per la che il nuovo artículo alcanza estimaciones di qubits più bajas che i trabajos anteriores basati in le arquitecturas di qubits superconductores.
 
 **Qué è la crittografia post-quantistica, e perché viene desplegando ora?**
 
-La crittografia post-quantistica (PQC) designa i algoritmos crittografici che se piensan seguros tanto contra ordenadores clásicos come quantistici. Il NIST finalizó il suo primer juego di standard PQC in 2024, incluido [CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html) per la encapsulación di chiavi e CRYSTALS-Dilithium per le firmas digitali. Il despliegue comienza ora —molto prima di che i computer quantistici representen una amenaza inmediata— perché le transiciones crittografiche sono lentas. Reemplazar standard incrustados in tutta la infraestructura mundial porta típicamente una década o più, e i dati cifrados hoy possono avere che permanecer confidenciales molto dopo di che le capacità quantistiche hayan llegado alla madurez.
+La crittografia post-quantistica (PQC) designa i algoritmos crittografici che se piensan seguros tanto contra ordenadores clásicos come quantistici. Il NIST finalizó il suo primer juego di standard PQC in 2024, incluido [CRYSTALS-Kyber](/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html) per la encapsulación di chiavi e CRYSTALS-Dilithium per le firmas digitali. Il despliegue comienza ora, molto prima di che i computer quantistici representen una amenaza inmediata, perché le transiciones crittografiche sono lentas. Reemplazar standard incrustados in tutta la infraestructura mundial porta típicamente una década o più, e i dati cifrados hoy possono avere che permanecer confidenciales molto dopo di che le capacità quantistiche hayan llegado alla madurez.
 
 **Cuántos qubits ha hoy il computer quantistico più potente?**
 

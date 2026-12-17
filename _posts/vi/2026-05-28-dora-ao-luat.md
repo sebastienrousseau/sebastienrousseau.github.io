@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 28, 2026"
-description: "DORA, EU AI Act, GDPR, rủi ro tập trung cloud và chủ quyền dữ liệu hội tụ thành một ngăn xếp tuân thủ 2026 cho ngân hàng — kiến trúc, không phải tủ hồ sơ chính sách."
+description: "DORA, EU AI Act, GDPR, rủi ro tập trung cloud và chủ quyền dữ liệu hội tụ thành một ngăn xếp tuân thủ 2026 cho ngân hàng: kiến trúc, không phải tủ hồ sơ chính sách."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, Đạo luật AI EU 2026, chủ quyền dữ liệu ngân hàng, khả năng phục hồi vận hành, rủi ro tập trung cloud, tuân thủ AI dịch vụ tài chính, AI rủi ro cao"
 language: "vi"
-excerpt: "DORA, EU AI Act, GDPR, rủi ro tập trung cloud và chủ quyền dữ liệu hội tụ thành một ngăn xếp tuân thủ 2026 cho ngân hàng. Câu hỏi chiến lược là kỷ luật thiết kế — vận hành tuân thủ, quản trị AI, bằng chứng khả năng phục hồi ICT và lựa chọn dữ liệu chủ quyền như một kiến trúc duy nhất, không phải năm chương trình song song."
+excerpt: "DORA, EU AI Act, GDPR, rủi ro tập trung cloud và chủ quyền dữ liệu hội tụ thành một ngăn xếp tuân thủ 2026 cho ngân hàng. Câu hỏi chiến lược là kỷ luật thiết kế: vận hành tuân thủ, quản trị AI, bằng chứng khả năng phục hồi ICT và lựa chọn dữ liệu chủ quyền như một kiến trúc duy nhất, không phải năm chương trình song song."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "vi_VN"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ngăn xếp tuân thủ ngân hàng 2026 — khả năng phục hồi DORA, minh bạch theo Đạo luật AI EU, kiểm soát dữ liệu chủ quyền, nhật ký AI, tập trung cloud và bằng chứng nhà cung cấp bên thứ ba."
+item_description: "Ngăn xếp tuân thủ ngân hàng 2026: khả năng phục hồi DORA, minh bạch theo Đạo luật AI EU, kiểm soát dữ liệu chủ quyền, nhật ký AI, tập trung cloud và bằng chứng nhà cung cấp bên thứ ba."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ngăn xếp tuân thủ ngân hàng 2026 — khả năng phục hồi DORA, minh bạch theo Đạo luật AI EU, kiểm soát dữ liệu chủ quyền, nhật ký AI, tập trung cloud và bằng chứng nhà cung cấp bên thứ ba."
+twitter_description: "Ngăn xếp tuân thủ ngân hàng 2026: khả năng phục hồi DORA, minh bạch theo Đạo luật AI EU, kiểm soát dữ liệu chủ quyền, nhật ký AI, tập trung cloud và bằng chứng nhà cung cấp bên thứ ba."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>Tóm lược.</strong> DORA, Đạo luật AI EU, GDPR, rủi ro tập trung cloud và các quy tắc về chủ quyền dữ liệu hội tụ trong năm 2026 thành một ngăn xếp tuân thủ duy nhất cho ngân hàng. Câu hỏi chiến lược đã chuyển từ "khung pháp lý nào cần triển khai" sang "kiến trúc nào điều phối cả năm" — vận hành bằng chứng khả năng phục hồi ICT, phân loại rủi ro AI, hồ sơ cơ sở pháp lý, hạn mức tập trung bên thứ ba và lựa chọn dữ liệu chủ quyền thông qua một mô hình vận hành duy nhất mà cơ quan giám sát có thể kiểm toán. Năm chương trình song song tạo nên thập kỷ rủi ro vận hành kế tiếp; một lớp điều phối có bằng chứng đo lường được sẽ thắng.</p>
+<p class="post-lead-tldr"><strong>Tóm lược.</strong> DORA, Đạo luật AI EU, GDPR, rủi ro tập trung cloud và các quy tắc về chủ quyền dữ liệu hội tụ trong năm 2026 thành một ngăn xếp tuân thủ duy nhất cho ngân hàng. Câu hỏi chiến lược đã chuyển từ "khung pháp lý nào cần triển khai" sang "kiến trúc nào điều phối cả năm": vận hành bằng chứng khả năng phục hồi ICT, phân loại rủi ro AI, hồ sơ cơ sở pháp lý, hạn mức tập trung bên thứ ba và lựa chọn dữ liệu chủ quyền thông qua một mô hình vận hành duy nhất mà cơ quan giám sát có thể kiểm toán. Năm chương trình song song tạo nên thập kỷ rủi ro vận hành kế tiếp; một lớp điều phối có bằng chứng đo lường được sẽ thắng.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Năm chế độ pháp lý là một bài toán kiến trúc.</strong> DORA (khả năng phục hồi ICT) + Đạo luật AI (rủi ro mô hình) + GDPR (dữ liệu) + tập trung cloud + chủ quyền là các góc nhìn khác nhau của cùng một câu hỏi giám sát: bạn có thể chứng minh quyền kiểm soát đầu cuối hay không?</li>
-  <li><strong>Bằng chứng là sản phẩm bàn giao, không phải chính sách.</strong> Cơ quan quản lý muốn các tạo phẩm kiểm toán được — phân loại rủi ro, nhật ký sự cố, tài liệu mô hình, sơ đồ nhà thầu phụ — được tạo ra như một sản phẩm phụ của vận hành, không phải lắp ghép vội vàng trước một cuộc thanh tra.</li>
+  <li><strong>Bằng chứng là sản phẩm bàn giao, không phải chính sách.</strong> Cơ quan quản lý muốn các tạo phẩm kiểm toán được (phân loại rủi ro, nhật ký sự cố, tài liệu mô hình, sơ đồ nhà thầu phụ) được tạo ra như một sản phẩm phụ của vận hành, không phải lắp ghép vội vàng trước một cuộc thanh tra.</li>
   <li><strong>Chủ quyền nay là ràng buộc thiết kế.</strong> Các quyết định về vị trí lưu trú dữ liệu, chiến lược thoát và định tuyến theo thẩm quyền tài phán đáp xuống kiến trúc nền tảng năm 2026, không phải các chú thích pháp lý.</li>
-  <li><strong>Quản trị AI là thời gian thực.</strong> Phân loại rủi ro cao theo Đạo luật AI, giám sát hậu thị trường và báo cáo sự cố cần bằng chứng ở tốc độ quy trình — báo cáo theo lô không theo kịp.</li>
+  <li><strong>Quản trị AI là thời gian thực.</strong> Phân loại rủi ro cao theo Đạo luật AI, giám sát hậu thị trường và báo cáo sự cố cần bằng chứng ở tốc độ quy trình: báo cáo theo lô không theo kịp.</li>
   <li><strong>Phân mảnh là kẻ thù.</strong> Năm đội tuân thủ, năm công cụ, năm kho bằng chứng = thất bại kiểm toán trong tương lai. Một lớp điều phối với kinh tế đo lường được sẽ thắng.</li>
 </ul>
 </aside>

@@ -14,9 +14,9 @@ keywords: "audio analyser, azure ai, speech-to-text, analyse de données audio, 
 
 > **Résumé / Points clés à retenir**
 >
-> - **L'API Azure Batch Transcription** accepte des fichiers audio d'une durée maximale de 2,5 heures (WAV/MP3/OGG/FLAC), les traite de manière asynchrone et renvoie un tableau JSON `recognizedPhrases` contenant, pour chaque phrase, des `nBest` candidats, des scores de confiance, une sortie normalisée par texte inverse (ITN) et une diarisation des locuteurs en option — aucune connexion en streaming n'est requise (Microsoft Azure, 2024).
+> - **L'API Azure Batch Transcription** accepte des fichiers audio d'une durée maximale de 2,5 heures (WAV/MP3/OGG/FLAC), les traite de manière asynchrone et renvoie un tableau JSON `recognizedPhrases` contenant, pour chaque phrase, des `nBest` candidats, des scores de confiance, une sortie normalisée par texte inverse (ITN) et une diarisation des locuteurs en option : aucune connexion en streaming n'est requise (Microsoft Azure, 2024).
 > - **Les modèles acoustiques neuronaux de Microsoft** ont permis de réduire le taux d'erreur sur les mots (WER) d'environ 50 % par rapport aux modèles de référence antérieurs basés sur les modèles de Markov cachés (HMM) sur le benchmark conversationnel Switchboard, atteignant ainsi le niveau des transcripteurs humains professionnels sur cet ensemble de données, avec un WER d'environ 5,1 % (Xiong et al., Microsoft Research, mise à jour 2016/2021).
-> - **Azure Text Analytics** (qui fait désormais partie d'Azure AI Language) traite le texte des transcriptions grâce à l'extraction d'expressions clés, à la reconnaissance d'entités nommées (NER), à l'analyse des sentiments avec extraction d'opinions et à la détection de la langue — le tout via un seul appel `analyze_sentiment` ou `begin_analyze_actions` à l'aide du SDK Python.
+> - **Azure Text Analytics** (qui fait désormais partie d'Azure AI Language) traite le texte des transcriptions grâce à l'extraction d'expressions clés, à la reconnaissance d'entités nommées (NER), à l'analyse des sentiments avec extraction d'opinions et à la détection de la langue : le tout via un seul appel `analyze_sentiment` ou `begin_analyze_actions` à l'aide du SDK Python.
 > - **CherryPy** fournit la couche web : routage d'URL, gestion des téléchargements en plusieurs parties, gestion des sessions et rendu des modèles Jinja2, le tout au sein d'un processus Python minimaliste pouvant s'exécuter sur une seule machine virtuelle à faible coût, sans surcoût lié à l'orchestration.
 > - **Azure Translator NMT** détecte automatiquement la langue source et traduit les transcriptions dans l'une des 135 langues cibles, ce qui permet d'effectuer une analyse NLP en aval tant sur le texte original que sur le texte traduit au cours d'une même exécution du pipeline.
 
@@ -28,11 +28,11 @@ Cet article décrit l'architecture technique de chaque étape du pipeline, les c
 
 Le processus comprend cinq étapes distinctes :
 
-1. **Téléchargement** — l'utilisateur envoie un fichier audio via l'interface Web de CherryPy. CherryPy stocke le fichier dans un répertoire temporaire et renvoie un identifiant de tâche.
-2. **Transcription** — Audio Analyser envoie le fichier à l'API REST de transcription par lots d'Azure. La transcription par lots étant asynchrone, l'application interroge régulièrement le point de terminaison de l'état de la tâche et attend que l'état `Succeeded` soit atteint avant de poursuivre.
-3. **PNL** — le texte brut de la transcription est transmis à Azure AI Language pour l'extraction d'expressions clés, la reconnaissance des entités nommées (NER), l'analyse des sentiments et la détection de la langue.
-4. **Traduction** (facultative) — si une langue cible est spécifiée, la transcription est envoyée à Azure Translator, et l'analyse NLP est réexécutée sur le texte traduit.
-5. **Sortie** — les résultats sont enregistrés dans le format de sortie sélectionné (JSON, TXT ou SQLite) et affichés dans l'interface utilisateur Web de CherryPy.
+1. **Téléchargement** : l'utilisateur envoie un fichier audio via l'interface Web de CherryPy. CherryPy stocke le fichier dans un répertoire temporaire et renvoie un identifiant de tâche.
+2. **Transcription** : Audio Analyser envoie le fichier à l'API REST de transcription par lots d'Azure. La transcription par lots étant asynchrone, l'application interroge régulièrement le point de terminaison de l'état de la tâche et attend que l'état `Succeeded` soit atteint avant de poursuivre.
+3. **PNL** : le texte brut de la transcription est transmis à Azure AI Language pour l'extraction d'expressions clés, la reconnaissance des entités nommées (NER), l'analyse des sentiments et la détection de la langue.
+4. **Traduction** (facultative), si une langue cible est spécifiée, la transcription est envoyée à Azure Translator, et l'analyse NLP est réexécutée sur le texte traduit.
+5. **Sortie** : les résultats sont enregistrés dans le format de sortie sélectionné (JSON, TXT ou SQLite) et affichés dans l'interface utilisateur Web de CherryPy.
 
 Les seules dépendances d'exécution ne faisant pas partie de la bibliothèque standard de Python sont `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` et `cherrypy`. Toutes les informations d'identification Azure sont lues à partir des variables d'environnement.
 
@@ -58,11 +58,11 @@ Une charge utile minimale pour la soumission d'une tâche :
 
 Le tableau de réponse `recognizedPhrases` contient un objet par énoncé reconnu. Chaque entrée comprend :
 
-- `nBest[0].confidence` — nombre à virgule flottante compris entre 0 et 1
-- `nBest[0].lexical` — les mots tels qu'ils ont été prononcés
-- `nBest[0].itn` — forme normalisée avec texte inversé (nombres, dates et devises écrits en toutes lettres)
-- `nBest[0].display` — mis en forme pour faciliter la lecture, avec ponctuation
-- `speaker` — identifiant entier de l'intervenant lorsque la diarisation est activée
+- `nBest[0].confidence` : nombre à virgule flottante compris entre 0 et 1
+- `nBest[0].lexical` : les mots tels qu'ils ont été prononcés
+- `nBest[0].itn` : forme normalisée avec texte inversé (nombres, dates et devises écrits en toutes lettres)
+- `nBest[0].display` : mis en forme pour faciliter la lecture, avec ponctuation
+- `speaker` : identifiant entier de l'intervenant lorsque la diarisation est activée
 
 L'ajustement **personnalisé de la synthèse vocale** est disponible pour le vocabulaire spécifique à un domaine. Le téléchargement d'un lexique de prononciation ou d'un corpus d'adaptation (un ensemble de phrases représentatives du domaine) permet d'ajuster le modèle linguistique et peut réduire considérablement le taux d'erreur de reconnaissance (WER) sur des contenus spécialisés, tels que les termes financiers ou le jargon médical.
 
@@ -163,9 +163,9 @@ L'état de session contient l'identifiant de la tâche en cours, le format de so
 
 ## Références
 
-1. Microsoft. *Présentation de la transcription par lots — Services Azure AI*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Présentation de la transcription par lots : Services Azure AI*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. « Achieving Human Parity in Conversational Speech Recognition ». *Rapport technique de Microsoft Research*, 2016 ; mis à jour en 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *Qu'est-ce qu'Azure AI Language ?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Langues prises en charge*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator : Langues prises en charge*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Azure-backed speech analytics tool"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser : Azure-backed speech analytics tool"

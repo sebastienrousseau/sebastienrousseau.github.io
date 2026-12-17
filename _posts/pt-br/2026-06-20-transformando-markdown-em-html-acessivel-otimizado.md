@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometria arquitetônica sob luz estruturada — simbolizando o papel do HTML Generator como pipeline Markdown-para-HTML com controle em tempo de compilação para infraestrutura de publicação acessível, otimizada para SEO e com sandbox"
+banner_alt: "Geometria arquitetônica sob luz estruturada: simbolizando o papel do HTML Generator como pipeline Markdown-para-HTML com controle em tempo de compilação para infraestrutura de publicação acessível, otimizada para SEO e com sandbox"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator é uma biblioteca Rust que transforma Markdown em HTML acessível conforme WCAG, otimizado para SEO e enriquecido com JSON-LD — acessibilidade como código, suporte a MathML e Mermaid, e execução em sandbox WebAssembly para publicação corporativa segura."
+description: "HTML Generator é uma biblioteca Rust que transforma Markdown em HTML acessível conforme WCAG, otimizado para SEO e enriquecido com JSON-LD: acessibilidade como código, suporte a MathML e Mermaid, e execução em sandbox WebAssembly para publicação corporativa segura."
 format-detection: "telephone=no"
 hreflang: "pt-br"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator é uma biblioteca Rust que transforma Markdown em HTML acessível conforme WCAG, otimizado para SEO e enriquecido com JSON-LD — acessibilidade como código, suporte a MathML e Mermaid, e execução em sandbox WebAssembly para publicação corporativa segura."
+item_description: "HTML Generator é uma biblioteca Rust que transforma Markdown em HTML acessível conforme WCAG, otimizado para SEO e enriquecido com JSON-LD: acessibilidade como código, suporte a MathML e Mermaid, e execução em sandbox WebAssembly para publicação corporativa segura."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator é uma biblioteca Rust que transforma Markdown em HTML acessível conforme WCAG, otimizado para SEO e enriquecido com JSON-LD — acessibilidade como código, suporte a MathML e Mermaid, e execução em sandbox WebAssembly para publicação corporativa segura."
+twitter_description: "HTML Generator é uma biblioteca Rust que transforma Markdown em HTML acessível conforme WCAG, otimizado para SEO e enriquecido com JSON-LD: acessibilidade como código, suporte a MathML e Mermaid, e execução em sandbox WebAssembly para publicação corporativa segura."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotipo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator é um compilador Markdown-para-HTML em Rust puro que impõe WCAG 2.1 AA em tempo de compilação, injeta JSON-LD conforme Schema.org, renderiza MathML e SVG Mermaid nativamente, e isola o parsing dentro de um sandbox WebAssembly — transformando a publicação em um plano de controle com gate de compilação para acessibilidade, SEO e segurança de TIC.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator é um compilador Markdown-para-HTML em Rust puro que impõe WCAG 2.1 AA em tempo de compilação, injeta JSON-LD conforme Schema.org, renderiza MathML e SVG Mermaid nativamente, e isola o parsing dentro de um sandbox WebAssembly: transformando a publicação em um plano de controle com gate de compilação para acessibilidade, SEO e segurança de TIC.</p>
 <p class="post-lead-heading"><strong>Principais conclusões</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Resposta direta.</strong> O que é o HTML Generator em uma frase?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Em 2026, o conteúdo web é consumido tanto por crawlers de busca com IA, mecanismos de busca baseados em LLM e pipelines de Retrieval-Augmented Generation (RAG) quanto por leitores humanos. HTML plano ou malformado compromete a descoberta por máquinas, enquanto o não cumprimento de regulamentações globais rigorosas como o [Ato Europeu de Acessibilidade (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) e o [ADA Title III dos EUA](https://www.ada.gov/topics/title-iii/) é hoje uma responsabilidade civil inequívoca. O [HTML Generator](https://github.com/sebastienrousseau/html-generator) é uma biblioteca Rust de alto desempenho projetada para fechar essas lacunas — no compilador, não em correções pós-implantação.
+Em 2026, o conteúdo web é consumido tanto por crawlers de busca com IA, mecanismos de busca baseados em LLM e pipelines de Retrieval-Augmented Generation (RAG) quanto por leitores humanos. HTML plano ou malformado compromete a descoberta por máquinas, enquanto o não cumprimento de regulamentações globais rigorosas como o [Ato Europeu de Acessibilidade (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) e o [ADA Title III dos EUA](https://www.ada.gov/topics/title-iii/) é hoje uma responsabilidade civil inequívoca. O [HTML Generator](https://github.com/sebastienrousseau/html-generator) é uma biblioteca Rust de alto desempenho projetada para fechar essas lacunas: no compilador, não em correções pós-implantação.
 
 ## Resposta direta
 
-**O que é o HTML Generator em uma frase?** HTML Generator é um compilador open source Markdown-para-HTML em Rust puro que impõe [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) em tempo de compilação, gera marcos semânticos e atributos ARIA automaticamente, injeta metadados [JSON-LD](https://json-ld.org/) conformes ao Schema.org a partir do front matter YAML, renderiza diagramas Mermaid e fórmulas matemáticas em SVG acessível e MathML, e executa dentro de um sandbox [WebAssembly](https://webassembly.org/) — transformando a publicação corporativa em um plano de controle com gate de compilação, de nível fiduciário.
+**O que é o HTML Generator em uma frase?** HTML Generator é um compilador open source Markdown-para-HTML em Rust puro que impõe [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) em tempo de compilação, gera marcos semânticos e atributos ARIA automaticamente, injeta metadados [JSON-LD](https://json-ld.org/) conformes ao Schema.org a partir do front matter YAML, renderiza diagramas Mermaid e fórmulas matemáticas em SVG acessível e MathML, e executa dentro de um sandbox [WebAssembly](https://webassembly.org/): transformando a publicação corporativa em um plano de controle com gate de compilação, de nível fiduciário.
 
 ## Sumário executivo
 
-Renderizar Markdown parece trivial. HTML de qualidade para publicação é um problema de conformidade. Em junho de 2026, cada ponto de contato corporativo — portais de relações com investidores, arquivamentos regulatórios, documentação de clientes, referências de API, ativos de marketing — é processado por humanos e máquinas. Duas pressões colidem em cada página: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) e [ADA Title III](https://www.ada.gov/topics/title-iii/) tornam acessibilidade uma exposição legal de nível de conselho, enquanto a ingestão por IA e pipelines RAG recompensam saídas estruturadas e legíveis por máquinas. Bibliotecas Markdown padrão produzem HTML plano que falha nos dois requisitos. O HTML Generator trata a geração de documentos como um pipeline com gate de compilação: a validação WCAG é um erro de build, JSON-LD vem do front matter YAML sem marcação manual, MathML e Mermaid renderizam de forma acessível, e todo o motor é entregue como alvo WebAssembly para que o parsing de documentos não confiáveis permaneça isolado do host.
+Renderizar Markdown parece trivial. HTML de qualidade para publicação é um problema de conformidade. Em junho de 2026, cada ponto de contato corporativo (portais de relações com investidores, arquivamentos regulatórios, documentação de clientes, referências de API, ativos de marketing) é processado por humanos e máquinas. Duas pressões colidem em cada página: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) e [ADA Title III](https://www.ada.gov/topics/title-iii/) tornam acessibilidade uma exposição legal de nível de conselho, enquanto a ingestão por IA e pipelines RAG recompensam saídas estruturadas e legíveis por máquinas. Bibliotecas Markdown padrão produzem HTML plano que falha nos dois requisitos. O HTML Generator trata a geração de documentos como um pipeline com gate de compilação: a validação WCAG é um erro de build, JSON-LD vem do front matter YAML sem marcação manual, MathML e Mermaid renderizam de forma acessível, e todo o motor é entregue como alvo WebAssembly para que o parsing de documentos não confiáveis permaneça isolado do host.
 
 ## Principais conclusões
 
-- **Acessibilidade como código é o novo padrão.** A EAA exige acessibilidade para serviços digitais ao consumidor. O HTML Generator avalia a árvore do documento em tempo de compilação, gerando marcos semânticos e atributos ARIA automaticamente — menos correções pós-implantação, menos orçamentos de remediação, nenhum alt-text ausente chegando à produção.
+- **Acessibilidade como código é o novo padrão.** A EAA exige acessibilidade para serviços digitais ao consumidor. O HTML Generator avalia a árvore do documento em tempo de compilação, gerando marcos semânticos e atributos ARIA automaticamente: menos correções pós-implantação, menos orçamentos de remediação, nenhum alt-text ausente chegando à produção.
 - **Dados estruturados para descoberta por IA.** Busca moderna e RAG dependem de metadados legíveis por máquinas. O compilador analisa o front matter YAML e injeta [JSON-LD conforme Schema.org](https://schema.org/) diretamente no cabeçalho do documento, tornando o conteúdo totalmente interpretável por [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) e crawlers baseados em LLM.
-- **Excelência em conteúdo técnico.** Publicação técnica não é texto plano. O HTML Generator compila extensões matemáticas do Markdown bruto em [MathML](https://www.w3.org/Math/) acessível e renderiza diagramas [Mermaid.js](https://mermaid.js.org/) em SVG responsivo — ambos preservando a estrutura conforme WCAG em vez de recorrer a imagens opacas.
-- **Sandboxing WebAssembly.** Analisar Markdown não confiável é um risco de segurança. Ao ter [WASM](https://webassembly.org/) como alvo, o HTML Generator executa dentro de um sandbox isolado que impede a execução arbitrária de código e protege o sistema host — atendendo diretamente às obrigações de segurança de TIC do [DORA Artigo 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
+- **Excelência em conteúdo técnico.** Publicação técnica não é texto plano. O HTML Generator compila extensões matemáticas do Markdown bruto em [MathML](https://www.w3.org/Math/) acessível e renderiza diagramas [Mermaid.js](https://mermaid.js.org/) em SVG responsivo: ambos preservando a estrutura conforme WCAG em vez de recorrer a imagens opacas.
+- **Sandboxing WebAssembly.** Analisar Markdown não confiável é um risco de segurança. Ao ter [WASM](https://webassembly.org/) como alvo, o HTML Generator executa dentro de um sandbox isolado que impede a execução arbitrária de código e protege o sistema host: atendendo diretamente às obrigações de segurança de TIC do [DORA Artigo 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
 - **Proteção fiduciária para conselhos.** A não conformidade técnica chegou à sala do conselho. Padronizar em um motor HTML com gate de compilação protege diretores e alta administração de exposição civil e regulatória pessoal sob DORA, EAA e ADA Title III.
 
 **Leitura relacionada:** [Por que o YAML Precisa de uma Stack Rust mais Segura para IA, MCP e Infraestrutura Financeira em 2026](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), Um Static Site Generator Seguro por Padrão para Publicação na Era da IA em 2026, [CloudCDN: Um Blueprint Open Source para o Edge cloud-native com IA em 2026](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ Renderizar Markdown parece trivial. HTML de qualidade para publicação é um pr
 
 Os ativos web corporativos, bibliotecas de documentação e centrais de ajuda de produtos são pontos de contato digitais críticos. Estão agora sujeitos a duas pressões intensas e convergentes.
 
-A primeira é a **ingestão e descoberta por IA**. O conteúdo é cada vez mais processado por grandes modelos de linguagem e pipelines de Retrieval-Augmented Generation. HTML plano ou malformado confunde o parsing dos crawlers, deixando pesquisas e documentações corporativas invisíveis para os paradigmas de busca modernos — incluindo o [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), a navegação do [ChatGPT](https://chat.openai.com/) e agentes RAG corporativos.
+A primeira é a **ingestão e descoberta por IA**. O conteúdo é cada vez mais processado por grandes modelos de linguagem e pipelines de Retrieval-Augmented Generation. HTML plano ou malformado confunde o parsing dos crawlers, deixando pesquisas e documentações corporativas invisíveis para os paradigmas de busca modernos: incluindo o [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), a navegação do [ChatGPT](https://chat.openai.com/) e agentes RAG corporativos.
 
 A segunda é a **legislação global rigorosa de acessibilidade**. Sob o [Ato Europeu de Acessibilidade](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (plenamente aplicável desde junho de 2025) e o [ADA Title III dos EUA](https://www.ada.gov/topics/title-iii/), as plataformas de publicação corporativa devem garantir acessibilidade digital completa. O não cumprimento de [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) não é mais um descuido de engenharia; é uma responsabilidade civil e regulatória que produziu acordos de vários milhões de dólares.
 
-O [HTML Generator](https://github.com/sebastienrousseau/html-generator) aborda ambas as pressões diretamente. É uma biblioteca Rust thread-safe projetada para transformar Markdown em HTML acessível, otimizado para SEO e estruturado. Ao tratar a geração de documentos como um pipeline com gate de compilação, o motor entrega um alto **Return on Resilience (RoR)** — protegendo balanços patrimoniais de litígios de acessibilidade enquanto maximiza a legibilidade por máquinas para descoberta por IA.
+O [HTML Generator](https://github.com/sebastienrousseau/html-generator) aborda ambas as pressões diretamente. É uma biblioteca Rust thread-safe projetada para transformar Markdown em HTML acessível, otimizado para SEO e estruturado. Ao tratar a geração de documentos como um pipeline com gate de compilação, o motor entrega um alto **Return on Resilience (RoR)**: protegendo balanços patrimoniais de litígios de acessibilidade enquanto maximiza a legibilidade por máquinas para descoberta por IA.
 
 ## 02. A Arquitetura do HTML Generator em 2026
 
@@ -183,7 +183,7 @@ O HTML plano tipicamente carece de três coisas.
 2. **Semântica explícita de tabelas.** As tabelas Markdown padrão raramente são renderizadas com os atributos corretos de escopo `<th>` e `<tbody>` necessários para parsing acessível.
 3. **Metadados legíveis por máquinas.** O HTML padrão carece dos ganchos JSON-LD dos quais as plataformas de busca modernas com IA e os sistemas de ingestão RAG dependem.
 
-O HTML Generator resolve isso analisando Markdown em uma **Abstract Syntax Tree (AST)**. O motor avalia a estrutura do documento antes de emitir HTML, validando o aninhamento de cabeçalhos, injetando atributos ARIA apropriados e verificando que cada ativo de mídia carrega texto alternativo — transformando acessibilidade de uma auditoria manual em um invariante garantido em tempo de compilação.
+O HTML Generator resolve isso analisando Markdown em uma **Abstract Syntax Tree (AST)**. O motor avalia a estrutura do documento antes de emitir HTML, validando o aninhamento de cabeçalhos, injetando atributos ARIA apropriados e verificando que cada ativo de mídia carrega texto alternativo: transformando acessibilidade de uma auditoria manual em um invariante garantido em tempo de compilação.
 
 ## 05. Projetando um Pipeline de Build com Acessibilidade como Código
 
@@ -223,19 +223,19 @@ graph TD
 
 Conformidade moderna de acessibilidade e segurança web são questões inegociáveis para o conselho. A alta administração deve abordar a infraestrutura de publicação pela ótica do risco jurídico, preservação financeira e exposição regulatória.
 
-- **O Ato Europeu de Acessibilidade (EAA).** Impõe mandatos de conformidade diretamente vinculantes a portais digitais públicos e privados. O não cumprimento pode gerar penalidades financeiras severas, litígios civis e retirada imediata do ativo do mercado europeu. Ao integrar acessibilidade como código, os conselhos podem certificar que código não conforme não pode ser entregue — convertendo remediação reativa em um escudo legal estrutural.
+- **O Ato Europeu de Acessibilidade (EAA).** Impõe mandatos de conformidade diretamente vinculantes a portais digitais públicos e privados. O não cumprimento pode gerar penalidades financeiras severas, litígios civis e retirada imediata do ativo do mercado europeu. Ao integrar acessibilidade como código, os conselhos podem certificar que código não conforme não pode ser entregue: convertendo remediação reativa em um escudo legal estrutural.
 - **DORA Artigo 6 (Ambientes de TIC Seguros).** Estabelece regras rigorosas para segurança de ambientes de TIC. Ao isolar a compilação de Markdown dentro de um sandbox WebAssembly, as organizações garantem que o parsing de documentação enviada por clientes ou feeds de parceiros não possa expor servidores host à execução arbitrária de código, protegendo portais bancários críticos.
-- **Redução de custos em auditorias de conformidade.** A conformidade de acessibilidade tradicional depende de auditorias retrospectivas pós-implantação caras — dezenas de milhares de dólares anualmente por site. Implementar validação WCAG como um bloqueio em tempo de compilação elimina esses custos retrospectivos, deslocando o orçamento de conformidade da defesa para a inovação.
+- **Redução de custos em auditorias de conformidade.** A conformidade de acessibilidade tradicional depende de auditorias retrospectivas pós-implantação caras: dezenas de milhares de dólares anualmente por site. Implementar validação WCAG como um bloqueio em tempo de compilação elimina esses custos retrospectivos, deslocando o orçamento de conformidade da defesa para a inovação.
 
 ## 07. O que Isso Significa por Tipo de Banco / Empresa
 
 ### Bancos Globais Sistemicamente Importantes (G-SIBs)
 
-Os G-SIBs operam extensos ativos públicos multilíngues que publicam milhares de artigos de pesquisa, divulgações regulatórias e documentos de relações com investidores em múltiplas jurisdições. Seu desafio é escala e paridade multilíngue. O alvo WebAssembly do HTML Generator e o motor Rust de alto throughput permitem que bibliotecas de pesquisa localizadas em grande escala sejam atualizadas, compiladas e implantadas globalmente em segundos — sem atraso de renderização ou regressão de acessibilidade.
+Os G-SIBs operam extensos ativos públicos multilíngues que publicam milhares de artigos de pesquisa, divulgações regulatórias e documentos de relações com investidores em múltiplas jurisdições. Seu desafio é escala e paridade multilíngue. O alvo WebAssembly do HTML Generator e o motor Rust de alto throughput permitem que bibliotecas de pesquisa localizadas em grande escala sejam atualizadas, compiladas e implantadas globalmente em segundos: sem atraso de renderização ou regressão de acessibilidade.
 
 ### Bancos de Transações e Corporativos
 
-Para bancos de transações, portais de clientes, hubs de documentação e guias de API de desenvolvedores são pontos de contato digitais críticos. Compilar esses ativos através do HTML Generator significa que os canais voltados ao cliente não carregam exposição a XSS, nenhum vetor de sequestro de dependência e nenhum déficit de acessibilidade — preservando a confiança institucional e reduzindo a superfície de litígios.
+Para bancos de transações, portais de clientes, hubs de documentação e guias de API de desenvolvedores são pontos de contato digitais críticos. Compilar esses ativos através do HTML Generator significa que os canais voltados ao cliente não carregam exposição a XSS, nenhum vetor de sequestro de dependência e nenhum déficit de acessibilidade: preservando a confiança institucional e reduzindo a superfície de litígios.
 
 ### Bancos Regionais e Fintechs
 
@@ -243,7 +243,7 @@ Bancos regionais e fintechs ágeis competem em experiência digital sem os orça
 
 ## 08. O Roadmap de Infraestrutura de Publicação
 
-Os ativos web públicos corporativos são um componente central da resiliência operacional. Depender de motores web dinâmicos lentos e vulneráveis baseados em banco de dados — ou de ativos estáticos não assinados — é um risco de negócio inaceitável.
+Os ativos web públicos corporativos são um componente central da resiliência operacional. Depender de motores web dinâmicos lentos e vulneráveis baseados em banco de dados, ou de ativos estáticos não assinados, é um risco de negócio inaceitável.
 
 Para proteger os pontos de contato digitais públicos e resguardar os balanços patrimoniais de litígios de acessibilidade, os gestores sêniors de tecnologia e segurança devem executar um roadmap claro.
 
@@ -256,15 +256,15 @@ Para proteger os pontos de contato digitais públicos e resguardar os balanços 
 
 **Como o HTML Generator impõe acessibilidade?**
 
-Ele analisa a Abstract Syntax Tree HTML gerada em tempo de build, avaliando o documento contra as regras [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Se uma regra for violada — um atributo alt ausente, um salto de cabeçalho, um controle de formulário sem rótulo — o compilador interrompe o build, tratando acessibilidade como um invariante em tempo de compilação e não como uma tarefa de auditoria pós-implantação.
+Ele analisa a Abstract Syntax Tree HTML gerada em tempo de build, avaliando o documento contra as regras [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). Se uma regra for violada (um atributo alt ausente, um salto de cabeçalho, um controle de formulário sem rótulo) o compilador interrompe o build, tratando acessibilidade como um invariante em tempo de compilação e não como uma tarefa de auditoria pós-implantação.
 
 **Por que o isolamento WebAssembly é importante?**
 
-O [WebAssembly](https://webassembly.org/) permite que o motor de parsing de Markdown execute dentro de um sandbox isolado, segregado do servidor host. Mesmo quando um agente hostil envia um documento Markdown elaborado para explorar vulnerabilidades do parser, a execução fica contida — protegendo os sistemas host e atendendo às obrigações de segurança de TIC do DORA Artigo 6.
+O [WebAssembly](https://webassembly.org/) permite que o motor de parsing de Markdown execute dentro de um sandbox isolado, segregado do servidor host. Mesmo quando um agente hostil envia um documento Markdown elaborado para explorar vulnerabilidades do parser, a execução fica contida: protegendo os sistemas host e atendendo às obrigações de segurança de TIC do DORA Artigo 6.
 
 **Como o JSON-LD beneficia a descoberta por busca em 2026?**
 
-O [JSON-LD](https://json-ld.org/) fornece metadados estruturados e legíveis por máquinas no cabeçalho do documento. O [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), crawlers do Bing e agentes de busca baseados em LLM identificam autor, licença, data de publicação e contexto semântico imediatamente — contornando a ambiguidade do HTML padrão e aumentando a superfície na descoberta orientada por IA.
+O [JSON-LD](https://json-ld.org/) fornece metadados estruturados e legíveis por máquinas no cabeçalho do documento. O [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), crawlers do Bing e agentes de busca baseados em LLM identificam autor, licença, data de publicação e contexto semântico imediatamente: contornando a ambiguidade do HTML padrão e aumentando a superfície na descoberta orientada por IA.
 
 **Qual é o público-alvo do HTML Generator?**
 

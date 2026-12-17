@@ -1,5 +1,5 @@
-title: "KyberLib — Rust'ta üretim seviyesinde ML-KEM"
-banner_alt: "Kuantum güvenli kriptografik anahtar değişimi — bankacılıkta FIPS 203 ML-KEM göçünü simgeliyor"
+title: "KyberLib: Rust'ta üretim seviyesinde ML-KEM"
+banner_alt: "Kuantum güvenli kriptografik anahtar değişimi: bankacılıkta FIPS 203 ML-KEM göçünü simgeliyor"
 sector: "Açık kaynak · Bankacılık · Standartlar"
 role: "Yazar ve sürdürücü"
 status: "Üretimde, etkin biçimde bakımı sürüyor"
@@ -20,7 +20,7 @@ problem: >
   Bankalar, 14 Kasım 2026 tarihli SWIFT yapılandırılmış adres geçişi
   ile daha uzun bir NIST kuantum sonrası göç penceresiyle karşı
   karşıya. Mevcut PQC uygulamaları politika belgesi, laboratuvar
-  kodu ya da tescilli HSM kara kutusu olarak geliyor — hiçbirini bir
+  kodu ya da tescilli HSM kara kutusu olarak geliyor: hiçbirini bir
   ödeme mimarı okuyup test edip imzalayamaz.
 
 what_i_built: >
@@ -37,7 +37,7 @@ rigour:
   - metric: "Hibrit el sıkışma desteği"
     value: "Klasik TLS + ML-KEM-768 X25519MLKEM768 modu"
   - metric: "Derleme"
-    value: "no_std — HSM'lere, güvenli enklavlara ve gömülü hedeflere yerleşir"
+    value: "no_std: HSM'lere, güvenli enklavlara ve gömülü hedeflere yerleşir"
   - metric: "Kripto-çeviklik"
     value: "Soyutlama sınırları, API değişikliği olmadan algoritma değişimine olanak tanır"
   - metric: "Lisans"
@@ -48,4 +48,4 @@ validation:
   - "2026-06-12 tarihli makalede yer aldı: KyberLib ve Bankacılığın Kuantum Sonrası Göçü"
   - "NIST FIPS 203 / 204 / 205 yayın hattıyla hizalandı"
   - "Bağımsız kuantum sonrası kriptografi değerlendirme kayıt sistemi Qtonic Quantum Lab tarafından değerlendirildi; yaklaşık 182 PQC kütüphanesi incelendi (ilk %44, satıcıdan ücret karşılığı listeleme yok)"
-  - "QGram (Quantum2pi) tarafından benimsendi — mesaj şifrelemesi için KyberLib kullanan kuantum sonrası, uçtan uca şifreli, eşler arası bir mesajlaşma uygulaması (f6s.com/software/qgram üzerinden doğrulanabilir)"
+  - "QGram (Quantum2pi) tarafından benimsendi: mesaj şifrelemesi için KyberLib kullanan kuantum sonrası, uçtan uca şifreli, eşler arası bir mesajlaşma uygulaması (f6s.com/software/qgram üzerinden doğrulanabilir)"

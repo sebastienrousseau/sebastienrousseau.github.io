@@ -108,7 +108,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **发布如今已是运营风险边界。** 在 DORA、欧洲无障碍法案与 GDPR 之下,每一项面向公众的资产都是供应链攻陷、页面篡改与监管暴露的潜在入口。编译期模型通过在不合规产物发布之前将其拒之门外,收窄了这一边界。
 > - **该引擎的差异化优势由编译器强制保证,而非文档中的设想。** 工作区级的 `forbid(unsafe_code)`、真正的 SHA-256/384 SRI、自动 CSP 提取,以及构建期 WCAG 2.2 AA 门禁,将安全与无障碍从事后审计转变为硬性的构建失败。
 > - **版本 0.0.41 存在文档与代码之间的差距。** 原生压缩、经由依赖图的增量重建,以及 AVIF 支持虽有文档描述,却尚不可用;本文针对每一处差距都指明了确切的源码位置。
-> - **通往 1.0 的路径是一个序列,而非一张愿望清单。** 先是健壮性(0.0.42),再是增量的正确性(0.1.0),然后才是受监管买家所要求的企业级能力——WASM 沙箱、本地语义搜索与可验证的 SLSA 溯源(1.0.0)。
+> - **通往 1.0 的路径是一个序列,而非一张愿望清单。** 先是健壮性(0.0.42),再是增量的正确性(0.1.0),然后才是受监管买家所要求的企业级能力：WASM 沙箱、本地语义搜索与可验证的 SLSA 溯源(1.0.0)。
 
 ## 当前优势
 
@@ -131,7 +131,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 - **空白折叠 vs. 原生压缩:** 尽管 README 承诺“原生 JS/CSS 压缩”,`MinifyPlugin`(`src/plugins/plugins.rs:96-116`)实际上仅是一个粗糙的空白折叠器。它在遇到 `<pre>` 元素时短路,并折叠 HTML 中连续的空白,却并不执行语法感知的原生 CSS 或 JS 压缩。此外,它仅处理顶层页面,不会递归遍历子目录(例如 `/blog/` 或 `/tags/`),使得深层页面未被压缩。  
 - **闲置的增量基础设施:** 依赖跟踪图(`src/core/depgraph.rs` 中的 `DepGraph`)会被编译并加载进 `PluginContext.dep_graph`,却从未在生产代码中被真正填充。方法 `add_dep()` 仅在单元测试中被调用,使得 README 所称的“经由依赖图的增量重建”目前仍停留在设想阶段。  
 - **分批编译 vs. 流式编译:** `streaming::compile_batch` 模块(`src/core/streaming.rs`)并非真正的流式处理。相反,它将页面分批编译至临时目录,对每一批次从头执行 `staticdatagen::compile`,再合并输出。这带来了可观的磁盘 I/O 开销与冗余解析,偏离了真正的流式架构。  
-- **插件生命周期阶段违规:** 在构建过程中生成新 HTML 页面的插件——例如 `TaxonomyPlugin`、`PaginationPlugin` 与 `I18nPlugin`——在 `after_compile` 阶段直接写入磁盘,而非使用 `transform_html` 生命周期。因此,若关键的后处理插件(如 `CanonicalPlugin`、`JsonLdPlugin`、`RobotsPlugin` 与 `AccessibilityPlugin`)注册得更早,由这些插件生成的页面便会绕过它们。这使得标签页、分类页与分页页面缺少正确的规范链接、JSON-LD 结构化数据或无障碍校验。  
+- **插件生命周期阶段违规:** 在构建过程中生成新 HTML 页面的插件（例如 `TaxonomyPlugin`、`PaginationPlugin` 与 `I18nPlugin`）在 `after_compile` 阶段直接写入磁盘,而非使用 `transform_html` 生命周期。因此,若关键的后处理插件(如 `CanonicalPlugin`、`JsonLdPlugin`、`RobotsPlugin` 与 `AccessibilityPlugin`)注册得更早,由这些插件生成的页面便会绕过它们。这使得标签页、分类页与分页页面缺少正确的规范链接、JSON-LD 结构化数据或无障碍校验。  
 - **在 `LlmPlugin` 中外壳调用 `curl`:** 本地 LLM 内容流水线(`src/plugins/llm.rs`)直接外壳调用宿主机的 `curl` 二进制来查询本地端点。这引入了严重的跨平台缺陷(例如在 PATH 中没有 curl 的 Windows 宿主机上),带来安全风险(shell 注入向量),并在受限或网络隔离的 CI 环境中失效。  
 - **HTML 重写中的粗陋字符串操作:** `image_plugin.rs` 与 `search.rs` 的提取器使用脆弱的 `str::find` 与 `str::rfind` 操作来重写 HTML 字符串。这一做法在遇到损坏的 HTML 标签、注释内的 `<img>` 标签、alt 文本中的字符实体,或已存在的 `srcset` 属性时极易出错,可能导致输出损坏。  
 - **未实现的 AVIF 支持:** 尽管 AVIF 图像编码有大量文档描述,`image_plugin.rs` 中的实现却只是一个桩,其 `avif_variants` 仅返回 `Vec::new()`,使该特性无法使用。  
@@ -231,7 +231,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## 1.0 时的定位
 
-在 1.0 时,预期的定位是一款作为默认安全软件基础设施来打造的静态站点生成器:由本地优先的 AI 流水线支撑内容创作;经由并行流式流水线编译逾 100,000 个页面;将 WCAG 2.2 AA 以及严格的 CSP 与 SRI 作为构建门禁强制执行;以及沙箱化的动态岛屿——这一切都收纳于单一、内存安全的 Rust 二进制之中。该表述中的每一分句,都对应上文路线图中的一个具体条目,而非一句营销口号。
+在 1.0 时,预期的定位是一款作为默认安全软件基础设施来打造的静态站点生成器:由本地优先的 AI 流水线支撑内容创作;经由并行流式流水线编译逾 100,000 个页面;将 WCAG 2.2 AA 以及严格的 CSP 与 SRI 作为构建门禁强制执行;以及沙箱化的动态岛屿：这一切都收纳于单一、内存安全的 Rust 二进制之中。该表述中的每一分句,都对应上文路线图中的一个具体条目,而非一句营销口号。
 
 ---
 
@@ -262,12 +262,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## 参考资料
 
-- [Cloudflare,*lol-html:低输出延迟的流式 HTML 重写器*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — 流式 HTML 重写器") ⧉。[提议在 0.1.0 阶段用以替换脆弱字符串操作的流式、零拷贝 HTML 重写器。]
-- [W3C,*网页内容无障碍指南(WCAG)2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 推荐标准") ⧉。[由编译期无障碍门禁强制执行的 AA 级成功标准。]
-- [欧盟,*法规(EU)2022/2554(DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — 数字运营韧性法案") ⧉。[该安全态势所对应的 ICT 风险管理与韧性条款。]
-- [OpenSSF,*软件制品供应链等级(SLSA)v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 规范") ⧉。[在 1.0 时以可验证的 Level 3 证明为目标的构建溯源框架。]
-- [Armin Ronacher,*MiniJinja 模板引擎*](https://github.com/mitsuhiko/minijinja "MiniJinja — 面向 Rust 的极简 Jinja2 引擎") ⧉。[取代 Tera 并精简了传递依赖树的轻依赖引擎。]
-- [CycloneDX,*软件物料清单规范 v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM 规范 v1.5") ⧉。[每次构建为供应链审计而输出的 SBOM 格式。]
-- [欧盟,*指令(EU)2019/882(欧洲无障碍法案)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — 欧洲无障碍法案") ⧉。[构建期 WCAG 门禁旨在满足的无障碍义务。]
+- [Cloudflare,*lol-html:低输出延迟的流式 HTML 重写器*](https://github.com/cloudflare/lol-html "Cloudflare lol-html：流式 HTML 重写器") ⧉。[提议在 0.1.0 阶段用以替换脆弱字符串操作的流式、零拷贝 HTML 重写器。]
+- [W3C,*网页内容无障碍指南(WCAG)2.2*](https://www.w3.org/TR/WCAG22/ "W3C：WCAG 2.2 推荐标准") ⧉。[由编译期无障碍门禁强制执行的 AA 级成功标准。]
+- [欧盟,*法规(EU)2022/2554(DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex：数字运营韧性法案") ⧉。[该安全态势所对应的 ICT 风险管理与韧性条款。]
+- [OpenSSF,*软件制品供应链等级(SLSA)v1.0*](https://slsa.dev/spec/v1.0/ "SLSA：v1.0 规范") ⧉。[在 1.0 时以可验证的 Level 3 证明为目标的构建溯源框架。]
+- [Armin Ronacher,*MiniJinja 模板引擎*](https://github.com/mitsuhiko/minijinja "MiniJinja：面向 Rust 的极简 Jinja2 引擎") ⧉。[取代 Tera 并精简了传递依赖树的轻依赖引擎。]
+- [CycloneDX,*软件物料清单规范 v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX：SBOM 规范 v1.5") ⧉。[每次构建为供应链审计而输出的 SBOM 格式。]
+- [欧盟,*指令(EU)2019/882(欧洲无障碍法案)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex：欧洲无障碍法案") ⧉。[构建期 WCAG 门禁旨在满足的无障碍义务。]
 
 *最后审阅于 2026 年 7 月。原始分析基于对 `static-site-generator` v0.0.41 代码库的审查;来源均为引用,而非转载。版本号与特性状态变动迅速,再次发布前请对照代码仓库核实。依据 CC-BY-4.0 许可。*

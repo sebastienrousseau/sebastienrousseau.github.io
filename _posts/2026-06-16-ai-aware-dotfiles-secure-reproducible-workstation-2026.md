@@ -4,7 +4,7 @@ topic_clusters: "rust-open-source, cybersecurity-secure-engineering"
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Developer workstation in low light — symbolising AI-aware, reproducible, secure dotfiles for MCP servers, SLSA signing, age/SOPS secrets, and multi-shell parity"
+banner_alt: "Developer workstation in low light: symbolising AI-aware, reproducible, secure dotfiles for MCP servers, SLSA signing, age/SOPS secrets, and multi-shell parity"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -88,7 +88,7 @@ twitter_site: "@wwdseb"
 twitter_title: "AI-Aware Dotfiles for a Secure Developer Workstation"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "AI-aware dotfiles in 2026 treat the developer workstation as supply-chain infrastructure — declarative chezmoi-managed configuration with MCP awareness, SLSA-signed releases, age/SOPS secrets, sub-second startup, and macOS/Linux/WSL parity."
+excerpt: "AI-aware dotfiles in 2026 treat the developer workstation as supply-chain infrastructure: declarative chezmoi-managed configuration with MCP awareness, SLSA-signed releases, age/SOPS secrets, sub-second startup, and macOS/Linux/WSL parity."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -117,13 +117,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> AI-aware dotfiles are a secure, reproducible workstation pattern for the MCP era — declarative configuration via Chezmoi, SOPS/age secrets, SLSA Level 3 provenance, multi-shell parity, and bounded sandbox boundaries for local AI agents.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> AI-aware dotfiles are a secure, reproducible workstation pattern for the MCP era: declarative configuration via Chezmoi, SOPS/age secrets, SLSA Level 3 provenance, multi-shell parity, and bounded sandbox boundaries for local AI agents.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Why This Open-Source Project Matters in 2026.</strong> In June 2026, the developer workstation is the weakest link in the software supply chain and a high-value target for sophisticated state-sponsored and criminal cyber syndicates.</li>
-  <li><strong>The AI-Aware Workstation 2026 Architecture Lens.</strong> The dotfiles framework operates as a secure, declarative environment manager — all local shells, tools, and secrets systematically managed, audited, and isolated:.</li>
+  <li><strong>The AI-Aware Workstation 2026 Architecture Lens.</strong> The dotfiles framework operates as a secure, declarative environment manager: all local shells, tools, and secrets systematically managed, audited, and isolated:.</li>
   <li><strong>Key Workstation Security and Automation Signals.</strong> To maintain absolute security across the development estate, Chief Information Security Officers (CISOs) and technology managers must track specific, quantifiable operational indicators:.</li>
-  <li><strong>Why Declarative Configuration is the Core of Workstation Security.</strong> Traditional approaches to developer workstation setup are highly manual, resulting in "snowflake laptops" — environments where configurations drift over time as developers install custom tools, adjust variables, and…</li>
+  <li><strong>Why Declarative Configuration is the Core of Workstation Security.</strong> Traditional approaches to developer workstation setup are highly manual, resulting in "snowflake laptops": environments where configurations drift over time as developers install custom tools, adjust variables, and…</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a>, <a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026">Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentic Payments in Banking: Consent, Liability, and the New Payment UX in 2026</a>.</p>
 </aside>
@@ -131,7 +131,7 @@ site_software: "Static Site Generator, Rust"
 
 Bridging the gap between declarative workstation configuration and secure software supply chains in an age of local AI models and agentic developer tools.
 
-The open-source reference point for this article is [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — declarative workstation configuration"). The repository is positioned as: declarative dotfiles for macOS, Linux, and WSL, offering multi-shell parity, sub-second startup, SLSA-signed releases, and AI/MCP-aware configuration.
+The open-source reference point for this article is [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: declarative workstation configuration"). The repository is positioned as: declarative dotfiles for macOS, Linux, and WSL, offering multi-shell parity, sub-second startup, SLSA-signed releases, and AI/MCP-aware configuration.
 
 ## Why This Open-Source Project Matters in 2026
 
@@ -145,13 +145,13 @@ The security landscape of the development environment has shifted radically with
 
 If the developer's local environment lacks strict boundaries, these autonomous AI tools can inadvertently read sensitive personal data, leak cloud credentials to public LLM APIs, or execute malicious packages during automated builds.
 
-Under the Digital Operational Resilience Act (DORA) and the NIST Cybersecurity Framework (CSF) 2.0, financial institutions are legally required to verify the provenance and security integrity of every device accessing the software supply chain. "Snowflake laptops" — manually configured, un-audited, drifting configurations — are no longer compliant with global banking standards.
+Under the Digital Operational Resilience Act (DORA) and the NIST Cybersecurity Framework (CSF) 2.0, financial institutions are legally required to verify the provenance and security integrity of every device accessing the software supply chain. "Snowflake laptops" (manually configured, un-audited, drifting configurations) are no longer compliant with global banking standards.
 
 [Sebastien Rousseau's Dotfiles](https://github.com/sebastienrousseau/dotfiles) solves this problem. It is an open-source, declarative workstation management framework that establishes secure, reproducible developer workstations. By enforcing a standardised, auditable configuration baseline, the project delivers a high Return on Resilience (RoR), reducing developer onboarding time from weeks to hours and protecting sensitive financial supply chains from endpoint vulnerabilities.
 
 ## The AI-Aware Workstation 2026 Architecture Lens
 
-The dotfiles framework operates as a secure, declarative environment manager — all local shells, tools, and secrets systematically managed, audited, and isolated:
+The dotfiles framework operates as a secure, declarative environment manager: all local shells, tools, and secrets systematically managed, audited, and isolated:
 
 | Layer | Design Decision | Why It Matters | Risk if Mishandled |
 |---|---|---|---|
@@ -175,7 +175,7 @@ To maintain absolute security across the development estate, Chief Information S
 
 ## Why Declarative Configuration is the Core of Workstation Security
 
-Traditional approaches to developer workstation setup are highly manual, resulting in "snowflake laptops" — environments where configurations drift over time as developers install custom tools, adjust variables, and modify local scripts. This drift creates several critical vulnerabilities:
+Traditional approaches to developer workstation setup are highly manual, resulting in "snowflake laptops": environments where configurations drift over time as developers install custom tools, adjust variables, and modify local scripts. This drift creates several critical vulnerabilities:
 
 1. **Untracked shadow configurations.** Drifting laptops often run outdated, vulnerable software packages or local scripts that bypass corporate security tools.
 2. **Secrets leakage.** Developers frequently hardcode API keys, GitHub tokens, or AWS credentials directly into plain-text scripts or shell profiles, making them highly vulnerable to theft.
@@ -260,7 +260,7 @@ MCP is an open standard that allows AI models to safely execute local tools and 
 
 **Which shells does the framework support?**
 
-Bash, Zsh, Fish, Nushell, and PowerShell — with parity across macOS, Linux, and WSL so command behaviour stays identical no matter which terminal a developer opens.
+Bash, Zsh, Fish, Nushell, and PowerShell, with parity across macOS, Linux, and WSL so command behaviour stays identical no matter which terminal a developer opens.
 
 ## References
 
@@ -275,8 +275,8 @@ Bash, Zsh, Fish, Nushell, and PowerShell — with parity across macOS, Linux, an
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026" class="related-media" aria-label="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026" tabindex="-1"><img alt="Glowing data-centre rack stack at night — symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on" src="https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a></h3><p><time datetime="2026-06-11">2026-06-11</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026" class="related-media" aria-label="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026" tabindex="-1"><img alt="Architectural geometry under dramatic light — symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration" src="https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026">Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026</a></h3><p><time datetime="2026-06-18">2026-06-18</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026" class="related-media" aria-label="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026" tabindex="-1"><img alt="Glowing data-centre rack stack at night, symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on" src="https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a></h3><p><time datetime="2026-06-11">2026-06-11</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026" class="related-media" aria-label="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026" tabindex="-1"><img alt="Architectural geometry under dramatic light: symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration" src="https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026">Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026</a></h3><p><time datetime="2026-06-18">2026-06-18</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026" class="related-media" aria-label="Agentic Payments in Banking: Consent, Liability, and the New Payment UX in 2026" tabindex="-1"><img alt="Agentic payments architecture diagram showing AI agents, consent mandates, tokenised credentials, card networks, banks, merchants, and audit trails" src="https://cloudcdn.pro/stocks/images/ai-robot-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentic Payments in Banking: Consent, Liability, and the New Payment UX in 2026</a></h3><p><time datetime="2026-05-23">2026-05-23</time></p></footer></article>
 </div>
 </aside>

@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Detailní záběr vývojářského terminálu rolujícího výstup Rust kompilátoru — viditelná disciplína paměťově bezpečného, auditovatelného kryptografického podloží pod podnikovou bankovní autentizační infrastrukturou"
+banner_alt: "Detailní záběr vývojářského terminálu rolujícího výstup Rust kompilátoru: viditelná disciplína paměťově bezpečného, auditovatelného kryptografického podloží pod podnikovou bankovní autentizační infrastrukturou"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 22, 2026"
-description: "hsh je čistě rustový kryptografický rámec, který umožňuje tier-1 bankám migrovat starší hashe hesel na Argon2id bez výpadku, integrovat HSM peppering a odstranit paměťové zranitelnosti C-based FFI — vše v souladu s DORA."
+description: "hsh je čistě rustový kryptografický rámec, který umožňuje tier-1 bankám migrovat starší hashe hesel na Argon2id bez výpadku, integrovat HSM peppering a odstranit paměťové zranitelnosti C-based FFI: vše v souladu s DORA."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Kryptografická správa hesel v Rustu bez výpadku pro banky"
 short_name: "sebastienrousseau"
-subtitle: "Jak čistě rustový kryptografický rámec umožňuje bankám plynule povýšit starší hesla na Argon2id s HSM interlockem — a co to znamená pro soulad s DORA a Basel III."
+subtitle: "Jak čistě rustový kryptografický rámec umožňuje bankám plynule povýšit starší hesla na Argon2id s HSM interlockem: a co to znamená pro soulad s DORA a Basel III."
 tags: "hsh, Rust, bankovnictví, kryptografie, Argon2id, HSM, DORA, Basel-III, bezpečnost, open-source, provozní odolnost"
 theme-color: "0, 83, 191"
 title: "Zabezpečení správy hesel v podnikovém bankovnictví: vícealgoritmické hashování a upgrady s hsh"
@@ -47,7 +47,7 @@ viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 atom_link: "https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026/rss.xml"
 category: "Technology"
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "hsh je čistě rustový kryptografický rámec, který umožňuje tier-1 bankám migrovat starší hashe hesel na Argon2id bez výpadku, integrovat HSM peppering a odstranit paměťové zranitelnosti C-based FFI — vše v souladu s DORA."
+item_description: "hsh je čistě rustový kryptografický rámec, který umožňuje tier-1 bankám migrovat starší hashe hesel na Argon2id bez výpadku, integrovat HSM peppering a odstranit paměťové zranitelnosti C-based FFI: vše v souladu s DORA."
 item_pub_date: "Mon, 22 Jun 2026 07:07:07 +0000"
 item_title: "Zabezpečení správy hesel v podnikovém bankovnictví: vícealgoritmické hashování a upgrady s hsh"
 pub_date: "Mon, 22 Jun 2026 07:07:07 +0000"
@@ -61,7 +61,7 @@ twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastie
 twitter_title: "hsh: Kryptografická správa hesel v Rustu bez výpadku"
 twitter_url: "https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026"
 
-excerpt: "V éře GPU-akcelerovaného prolamování a mandátů DORA je kryptografický rozklad systémovým rizikem. Každý starší PBKDF2 nebo scrypt hash uložený v bankovní databázi je odpočtem do kompromitace. hsh mění pravidla hry — migrace bez výpadku, paměťově bezpečné upgrady..."
+excerpt: "V éře GPU-akcelerovaného prolamování a mandátů DORA je kryptografický rozklad systémovým rizikem. Každý starší PBKDF2 nebo scrypt hash uložený v bankovní databázi je odpočtem do kompromitace. hsh mění pravidla hry: migrace bez výpadku, paměťově bezpečné upgrady..."
 
 # Added by fix_hsh_frontmatter.py (template completeness)
 apple_mobile_web_app_orientations: "portrait"
@@ -108,13 +108,13 @@ twitter_image_alt: "Černobílý portrét Sebastiena Rousseaua"
 </aside>
 <!-- lead-end -->
 
-> **Manažerské shrnutí.** Bankovní autentizace postavená proti modelu hrozeb z roku 2018 už není pod regulatorním režimem roku 2026 vhodná k účelu. GPU-akcelerované prolamování, hustota ASIC a blížící se postkvantový horizont zhroutily bezpečnostní rezervu PBKDF2 a raných parametrů scryptu; článek 5 DORA proměnil tento rozklad v odpovědnost před představenstvem. hsh, open-source čistě rustový rámec, řeší problém paralelně ve třech vrstvách: dispatcher `verify_and_upgrade`, který při každém úspěšném přihlášení přehashuje uložený přihlašovací údaj na aktuální parametry Argon2id bez údržbového okna; vrstva pepperingu propojená s HSM nebo KMS, díky níž samotné prolomení databáze nevynese nic prolomitelného; a paměťově bezpečný dodavatelský řetězec, který eliminuje útočnou plochu rozhraní cizích funkcí (FFI) vlastní C-podporovaným kryptografickým knihovnám. Výsledkem je podloží, které uspokojuje DORA, disciplínu provozního rizika Basel III, odpovědnost vrcholového managementu SM&CR i horizont postkvantové migrace NIST IR 8547 — bez programu hromadného resetu, který byl historicky nutný pro upgrade autentizační infrastruktury.
+> **Manažerské shrnutí.** Bankovní autentizace postavená proti modelu hrozeb z roku 2018 už není pod regulatorním režimem roku 2026 vhodná k účelu. GPU-akcelerované prolamování, hustota ASIC a blížící se postkvantový horizont zhroutily bezpečnostní rezervu PBKDF2 a raných parametrů scryptu; článek 5 DORA proměnil tento rozklad v odpovědnost před představenstvem. hsh, open-source čistě rustový rámec, řeší problém paralelně ve třech vrstvách: dispatcher `verify_and_upgrade`, který při každém úspěšném přihlášení přehashuje uložený přihlašovací údaj na aktuální parametry Argon2id bez údržbového okna; vrstva pepperingu propojená s HSM nebo KMS, díky níž samotné prolomení databáze nevynese nic prolomitelného; a paměťově bezpečný dodavatelský řetězec, který eliminuje útočnou plochu rozhraní cizích funkcí (FFI) vlastní C-podporovaným kryptografickým knihovnám. Výsledkem je podloží, které uspokojuje DORA, disciplínu provozního rizika Basel III, odpovědnost vrcholového managementu SM&CR i horizont postkvantové migrace NIST IR 8547: bez programu hromadného resetu, který byl historicky nutný pro upgrade autentizační infrastruktury.
 
-Většina autentizace v podnikovém bankovnictví stále spočívá na heslové vrstvě vytvrzené proti modelu hrozeb z roku 2018. Hardware, který ji láme, se posunul dál. Jak rostou GPU farmy a kryptograficky relevantní kvantové počítače (CRQC) se přibližují, starší hashování — PBKDF2, raný scrypt — slábne s každou hodinou výpočtů, kterou útočníci stráví na offline crack queue. Rozklad je tichý: nic v produkční databázi vám neřekne, že hash, který byl včera silný, už silný není.
+Většina autentizace v podnikovém bankovnictví stále spočívá na heslové vrstvě vytvrzené proti modelu hrozeb z roku 2018. Hardware, který ji láme, se posunul dál. Jak rostou GPU farmy a kryptograficky relevantní kvantové počítače (CRQC) se přibližují, starší hashování (PBKDF2, raný scrypt) slábne s každou hodinou výpočtů, kterou útočníci stráví na offline crack queue. Rozklad je tichý: nic v produkční databázi vám neřekne, že hash, který byl včera silný, už silný není.
 
-Podle [Nařízení o digitální provozní odolnosti (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Nařízení (EU) 2022/2554 — Digital Operational Resilience Act") ponechání nerotovaných starších kryptografických aktiv v produkci už není technický dluh. Je to jmenovitě regulatorní odpovědnost.
+Podle [Nařízení o digitální provozní odolnosti (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Nařízení (EU) 2022/2554: Digital Operational Resilience Act") ponechání nerotovaných starších kryptografických aktiv v produkci už není technický dluh. Je to jmenovitě regulatorní odpovědnost.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — čistě rustový rámec pro hashování hesel") tuto mezeru uzavírá. Čistě rustový rámec spravuje více hash formátů vedle sebe a upgraduje slabé přihlašovací údaje za běhu během aktivních přihlašovacích relací. Autentizační infrastruktura odpovídá mandátům odolnosti roku 2026 bez údržbového okna, bez vynuceného resetu, bez jediné sekundy výpadku.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: čistě rustový rámec pro hashování hesel") tuto mezeru uzavírá. Čistě rustový rámec spravuje více hash formátů vedle sebe a upgraduje slabé přihlašovací údaje za běhu během aktivních přihlašovacích relací. Autentizační infrastruktura odpovídá mandátům odolnosti roku 2026 bez údržbového okna, bez vynuceného resetu, bez jediné sekundy výpadku.
 
 ## 01. Problém kryptografického rozkladu v bankovnictví
 
@@ -122,19 +122,19 @@ Pochopit nezbytnost rámce jako hsh znamená pochopit životní cyklus hashe hes
 
 **Mezera v ASIC/GPU akceleraci.** Algoritmy jako PBKDF2 byly navrženy jako výpočetně náročné pro CPU. Útočníci dnes používají vysoce paralelizované GPU k provádění offline slovníkových útoků. Starší hash vygenerovaný v roce 2018 je proti soupeři z roku 2026 výrazně slabší.
 
-**Riziko big-bang migrace.** Když se CISO rozhodne přejít z PBKDF2 na paměťově náročný algoritmus jako Argon2id, hashe nelze obrátit a znovu zašifrovat. Tradiční řešení — vynucené resety hesel u milionů uživatelů — způsobují masivní třenice se zákazníky a provozní riziko.
+**Riziko big-bang migrace.** Když se CISO rozhodne přejít z PBKDF2 na paměťově náročný algoritmus jako Argon2id, hashe nelze obrátit a znovu zašifrovat. Tradiční řešení, vynucené resety hesel u milionů uživatelů, způsobují masivní třenice se zákazníky a provozní riziko.
 
 **Dodavatelský řetězec C-knihoven.** Bankovní middleware se historicky spoléhal na knihovny jako `argonautica` nebo přímá C bindingy pro hashování. Tyto knihovny nesou skryté riziko dodavatelského řetězce: jediné přetečení paměťového bufferu v autentizačním modulu může vést ke vzdálenému spuštění kódu (RCE) v nejvíce privilegované vrstvě bankovního stacku.
 
-### Srovnání algoritmů — odolnost vůči hardwaru a prostor pro ladění
+### Srovnání algoritmů: odolnost vůči hardwaru a prostor pro ladění
 
 Tři algoritmy, na které banka v migračním korpusu reálně narazí, se liší méně volbou kryptografické primitivy a více tím, jak stárnou pod tlakem hardwaru. Tabulka níže shrnuje praktickou pozici.
 
 | Algoritmus | Memory-hard | Odolnost vůči GPU / ASIC | Prostor pro ladění | Stav v roce 2026 |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | Ne | Nízká — vektorizuje se na GPU; sub-milisekundový čas na odhad na běžném hardwaru. | Pouze počet iterací. | Legacy. Přípustný pouze jako verify-side fallback během migrace. |
-| **scrypt** | Ano (mírně) | Střední — paměťová náročnost poráží jednoduché GPU farmy; ve velkém měřítku amortizovatelný ASIC. | `N` (CPU/paměť), `r` (velikost bloku), `p` (paralelismus). | Pro nové nasazení zastaralý. Aktivní v migračních korpusech. |
-| **Argon2id** | Ano (silně) | Vysoká — paměťově i časově náročný; odolný vůči postranním kanálům a TMTO útokům. | Paměťová cena (`m`), časová cena (`t`), paralelismus (`p`), tajemství (pepper). | Doporučený výchozí stav. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
+| **PBKDF2** | Ne | Nízká: vektorizuje se na GPU; sub-milisekundový čas na odhad na běžném hardwaru. | Pouze počet iterací. | Legacy. Přípustný pouze jako verify-side fallback během migrace. |
+| **scrypt** | Ano (mírně) | Střední: paměťová náročnost poráží jednoduché GPU farmy; ve velkém měřítku amortizovatelný ASIC. | `N` (CPU/paměť), `r` (velikost bloku), `p` (paralelismus). | Pro nové nasazení zastaralý. Aktivní v migračních korpusech. |
+| **Argon2id** | Ano (silně) | Vysoká: paměťově i časově náročný; odolný vůči postranním kanálům a TMTO útokům. | Paměťová cena (`m`), časová cena (`t`), paralelismus (`p`), tajemství (pepper). | Doporučený výchozí stav. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
 
 Závěr pro migrační plán je úzký: PBKDF2 je stav *verify-side*, nikoli destinace *write-side*. Každé úspěšné přihlášení proti záznamu PBKDF2 by mělo na cestě ven vyprodukovat záznam Argon2id.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Implementační vzor — dispatch `verify_and_upgrade`
+### Implementační vzor: dispatch `verify_and_upgrade`
 
 Integrační plocha uvnitř autentizační služby je malá. Starší kódová cesta zůstává jako fallback; nová kódová cesta je dispatcher.
 
@@ -214,9 +214,9 @@ Záleží na třech vlastnostech:
 
 - **Stavová vědomost.** `verify_and_upgrade` zkoumá prefix PHC řetězce. Pokud je marker algoritmu starší, rámec automaticky spustí přehashování proti nakonfigurované politice Argon2id. Žádné větvení ve volajícím kódu.
 - **Atomicita.** Přehashování se odehrává teprve po úspěšné verifikaci starší verze, uvnitř stejné autentizační události. Žádná samostatná dávková úloha, žádné plánované migrační okno a žádná destruktivní hromadná migrace, kterou by bylo nutné vracet zpět.
-- **Persistence.** Varianta `UpgradeResult::Upgraded` nese nový PHC řetězec. Aplikace jej perzistuje stejnou datovou cestou, jaká už pro starší záznam existuje — žádná paralelní zápisová plocha, žádný dvoufázový zápisový protokol.
+- **Persistence.** Varianta `UpgradeResult::Upgraded` nese nový PHC řetězec. Aplikace jej perzistuje stejnou datovou cestou, jaká už pro starší záznam existuje: žádná paralelní zápisová plocha, žádný dvoufázový zápisový protokol.
 
-**Režimy selhání.** Pokud během upgrade zápisu selže databáze nebo je KMS krátkodobě nedostupné, relace stále uspěje proti staršímu hashi a záznam zůstane na starém algoritmu. Příští úspěšné přihlášení upgrade zopakuje. Neexistuje žádný napůl migrovaný stav a žádné selhání viditelné pro uživatele — migrace je napříč přihlašovacími událostmi monotónní a cena selhaného upgradu na jeden záznam je přesně jedno opakování při příštím přihlášení.
+**Režimy selhání.** Pokud během upgrade zápisu selže databáze nebo je KMS krátkodobě nedostupné, relace stále uspěje proti staršímu hashi a záznam zůstane na starém algoritmu. Příští úspěšné přihlášení upgrade zopakuje. Neexistuje žádný napůl migrovaný stav a žádné selhání viditelné pro uživatele: migrace je napříč přihlašovacími událostmi monotónní a cena selhaného upgradu na jeden záznam je přesně jedno opakování při příštím přihlášení.
 
 ## 04. Peppered hashe přes HSM / KMS interlock
 
@@ -224,7 +224,7 @@ Standardní hashování hesel chrání proti přímým únikům databáze. Pokud
 
 hsh zavádí robustní vrstvu „peppered" zabezpečení. Integrací s Hardware Security Moduly (HSM) nebo cloud-native Key Management Services (KMS) je výstup Argon2id kryptograficky zabalen vysoce entropickým klíčem, který nikdy neopouští hranici zabezpečeného hardwaru. Pokud je uživatelská databáze exfiltrována, útočník vlastní pouze zašifrované bloby. Bez prolomení fyzicky izolované HSM infrastruktury banky nemůže začít prolamovat hesla.
 
-Architektonický diagram níže sleduje cestu tajemství. Pepper se nikdy nedostane do databáze; databáze sama o sobě nedrží nic adresovatelného. Obě úložiště mohou selhat nezávisle — systém ztrácí důvěrnost pouze tehdy, selžou-li obě současně.
+Architektonický diagram níže sleduje cestu tajemství. Pepper se nikdy nedostane do databáze; databáze sama o sobě nedrží nic adresovatelného. Obě úložiště mohou selhat nezávisle: systém ztrácí důvěrnost pouze tehdy, selžou-li obě současně.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Implementační vzor — HSM-podporovaný peppered Argon2id
+### Implementační vzor: HSM-podporovaný peppered Argon2id
 
 Pepper je čerpán z HSM v okamžiku požadavku, nikoli z konfiguračního souboru. `Argon2::new_with_secret` jej konzumuje prostřednictvím parametru tajemství algoritmu, nikoli řetězcovou konkatenací.
 
@@ -289,7 +289,7 @@ Z tohoto tvaru vyplývají tři důsledky sladěné s DORA:
 
 - **Rotace klíčů jako problém správy klíčů.** Pepper žije za hranicí HSM/KMS, nikoli v databázi. Rotace se stává změnou ve správě klíčů, nikoli kampaní přehashování napříč uživatelskou základnou. Nové hashe se vážou na aktuální verzi pepperu; staré hashe se verifikují pod svou vázanou verzí, dokud přirozeně neproběhne jejich upgrade.
 - **Oddělení povinností.** Servisní identita, která pepper čte, musí být auditovatelná a s nejmenšími nutnými oprávněními. Plná exfiltrace databáze bez odpovídajícího HSM grantu nepřinese nic prolomitelného. Kompromitace HSM grantu bez databáze nepřinese nic adresovatelného. Dopadový rádius kteréhokoli jednotlivého selhání je ohraničený.
-- **Eliminace length-extension a konkatenačních chyb.** Použití parametru tajemství v Argon2 namísto řetězcové konkatenace odstraňuje z implementační plochy celou třídu kryptografických nástrah — length-extension, špatně typované UTF-8 konkatenace, chyby v pořadí salt/pepper.
+- **Eliminace length-extension a konkatenačních chyb.** Použití parametru tajemství v Argon2 namísto řetězcové konkatenace odstraňuje z implementační plochy celou třídu kryptografických nástrah: length-extension, špatně typované UTF-8 konkatenace, chyby v pořadí salt/pepper.
 
 ## 05. Regulatorní soulad: DORA, Basel III a SM&CR
 
@@ -303,7 +303,7 @@ Z tohoto tvaru vyplývají tři důsledky sladěné s DORA:
 Knihovna je open-source, dokumentovaná a používá Argon2id přes stejný `argon2` crate, který tvoří základ ekosystému hashování hesel RustCrypto. Nasazení v tier-1 prostředí následuje vlastní due-diligence banky: nezávislý code review, atestaci reprodukovatelného buildu, pinning stromu závislostí, integrační testování s dodavatelem HSM a schválení provozního rizika. hsh poskytuje podloží; banka certifikuje nasazení.
 
 **Jak `verify_and_upgrade` eliminuje riziko hromadné migrace?**
-Verifikátor zkoumá PHC řetězec při parsování, spustí starší algoritmus k validaci hesla a — pokud uložený algoritmus nebo sada parametrů jsou pod aktuální úrovní — atomicky přehashuje plaintext pod Argon2id s vázaným HSM pepperem a zapíše nový PHC řetězec zpět. Uživatel zažívá normální přihlášení. Infrastruktura se posiluje o jeden záznam za úspěšnou autentizaci. Žádná resetovací kampaň, žádné údržbové okno, žádná událost provozního rizika.
+Verifikátor zkoumá PHC řetězec při parsování, spustí starší algoritmus k validaci hesla a, pokud uložený algoritmus nebo sada parametrů jsou pod aktuální úrovní, atomicky přehashuje plaintext pod Argon2id s vázaným HSM pepperem a zapíše nový PHC řetězec zpět. Uživatel zažívá normální přihlášení. Infrastruktura se posiluje o jeden záznam za úspěšnou autentizaci. Žádná resetovací kampaň, žádné údržbové okno, žádná událost provozního rizika.
 
 **Co se stane s neaktivními účty, které se nikdy nepřihlásí?**
 Záznamy, které se neautentizují, se nikdy nepřehashují. Banky to řeší dvěma doplňujícími politikami: dokumentovaným prahem nečinnosti (často 18–24 měsíců), po kterém je účet administrativně rotován v rámci řízené resetovací kampaně, a syntetickým přehashováním během plánované údržby pro účty ve vymezených kohortách (vysoká hodnota, vysoké oprávnění, regulované). Obojí jsou politiky, nikoli chování knihovny; hsh zaznamenává rozhodnutí dispatche do auditní telemetrie, aby provozní vlastník mohl prokázat pokrytí.
@@ -312,25 +312,25 @@ Záznamy, které se neautentizují, se nikdy nepřehashují. Banky to řeší dv
 Stejné HSM, které podepisuje platební zprávy a rotuje klíče zálohované KMS, je na cestě. Riziko je shodné s existující pozicí banky; hsh ji dědí, nikoli zavádí. Mitigace jsou standardní: páry HSM v HA, KMS regiony hot-spare, načítání pepperu v rámci požadavku s circuit-breaker fall-back na režim read-only a explicitní provozní runbook pro nedostupnost HSM. Pepper je parametr tajemství `argon2`, konzumovaný v procesu a odhozený z paměti po použití.
 
 **Kde stojí hsh vzhledem k postkvantové migraci?**
-hsh je rámec pro hashování hesel a tajemství, nikoli primitiv pro key-encapsulation nebo podpis. Přechod PQC dokumentovaný v [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") cílí na ustavení klíčů (ML-KEM, FIPS 203) a podpisy (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Vrstva hashování, kterou hsh pokrývá, je s touto migrací z velké části ortogonální. Obě se sbíhají na úrovni podloží — obě chtějí paměťově bezpečný, auditovatelný, reprodukovatelný kryptografický dodavatelský řetězec — což je přesně pozice, kterou hsh dnes umožňuje.
+hsh je rámec pro hashování hesel a tajemství, nikoli primitiv pro key-encapsulation nebo podpis. Přechod PQC dokumentovaný v [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") cílí na ustavení klíčů (ML-KEM, FIPS 203) a podpisy (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Vrstva hashování, kterou hsh pokrývá, je s touto migrací z velké části ortogonální. Obě se sbíhají na úrovni podloží (obě chtějí paměťově bezpečný, auditovatelný, reprodukovatelný kryptografický dodavatelský řetězec) což je přesně pozice, kterou hsh dnes umožňuje.
 
 ## Závěr
 
-Deploy-and-forget hashování hesel je u konce. DORA posunula kryptografickou pasivitu z technického dluhu do jmenovité regulatorní odpovědnosti a hardwarová křivka je každý rok strmější. Příspěvkem hsh není silnější algoritmus — Argon2id je dostupný roky. Příspěvkem je provozní mechanika, která umožňuje na něj migrovat bez plánování výpadku, bez vynucených resetů uživatelů a bez svěření autentizační cesty banky C-based FFI shimům.
+Deploy-and-forget hashování hesel je u konce. DORA posunula kryptografickou pasivitu z technického dluhu do jmenovité regulatorní odpovědnosti a hardwarová křivka je každý rok strmější. Příspěvkem hsh není silnější algoritmus: Argon2id je dostupný roky. Příspěvkem je provozní mechanika, která umožňuje na něj migrovat bez plánování výpadku, bez vynucených resetů uživatelů a bez svěření autentizační cesty banky C-based FFI shimům.
 
-[Zdrojový kód hsh](https://github.com/sebastienrousseau/hsh "hsh — čistě rustový rámec pro hashování hesel, duální licence MIT a Apache 2.0") je dostupný pod duální licencí MIT a Apache 2.0.
+[Zdrojový kód hsh](https://github.com/sebastienrousseau/hsh "hsh: čistě rustový rámec pro hashování hesel, duální licence MIT a Apache 2.0") je dostupný pod duální licencí MIT a Apache 2.0.
 
 ## Reference
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Dostupné z: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., a Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Dostupné z: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., a Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Dostupné z: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-Evropský parlament a Rada (2022). *Nařízení (EU) 2022/2554 o digitální provozní odolnosti finančního sektoru (DORA)*. Dostupné z: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Nařízení (EU) 2022/2554 — DORA")
+Evropský parlament a Rada (2022). *Nařízení (EU) 2022/2554 o digitální provozní odolnosti finančního sektoru (DORA)*. Dostupné z: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Nařízení (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Dostupné z: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Dostupné z: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Dostupné z: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Dostupné z: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

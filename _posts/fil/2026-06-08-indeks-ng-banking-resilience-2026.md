@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract na arkitekturang larawan na ginagamit bilang visual key para sa 2026 Banking Resilience Index — pinagsasama ang panganib ng AI, panganib ng konsentrasyon sa cloud, quantum-safe na seguridad, pagpapatuloy ng pagbabayad, at kritikal na third-party dependency sa iisang scoreboard ng operational resilience"
+banner_alt: "Abstract na arkitekturang larawan na ginagamit bilang visual key para sa 2026 Banking Resilience Index: pinagsasama ang panganib ng AI, panganib ng konsentrasyon sa cloud, quantum-safe na seguridad, pagpapatuloy ng pagbabayad, at kritikal na third-party dependency sa iisang scoreboard ng operational resilience"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Indeks ng Banking Resilience 2026: AI, Cloud, Quantum, Bayad"
 short_name: "sebastienrousseau"
 subtitle: "Saklaw na ng operational resilience ang mga sistema ng AI, cloud platform, cryptographic dependency, payment rails, at third-party provider; kailangan ng mga bangko ng pinagsamang indeks."
 tags: "banking resilience, DORA, panganib ng AI, panganib ng konsentrasyon sa cloud, quantum risk, payment resilience"
-excerpt: "Isang indeks ng banking resilience sa 2026 — pinagsasama ang panganib ng AI, panganib ng konsentrasyon sa cloud, quantum-safe migration, pagpapatuloy ng pagbabayad, at kritikal na third-party dependency sa iisang scoreboard ng operational resilience na kayang basahin ng board at ng tagapamahala nang sabay."
+excerpt: "Isang indeks ng banking resilience sa 2026: pinagsasama ang panganib ng AI, panganib ng konsentrasyon sa cloud, quantum-safe migration, pagpapatuloy ng pagbabayad, at kritikal na third-party dependency sa iisang scoreboard ng operational resilience na kayang basahin ng board at ng tagapamahala nang sabay."
 theme-color: "0, 83, 191"
 title: "Indeks ng Banking Resilience sa 2026: AI, Cloud, Quantum, Bayad, at Third-Party Concentration Risk"
 url: "https://sebastienrousseau.com/fil/2026-06-08-indeks-ng-banking-resilience-2026"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Isang indeks ng banking resilience sa 2026 — panganib ng AI, panganib ng konsentrasyon sa cloud, quantum-safe migration, pagpapatuloy ng pagbabayad, at kritikal na third-party dependency na sinusukat nang magkakasama, hindi bilang limang magkahiwalay na compliance silo.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Isang indeks ng banking resilience sa 2026: panganib ng AI, panganib ng konsentrasyon sa cloud, quantum-safe migration, pagpapatuloy ng pagbabayad, at kritikal na third-party dependency na sinusukat nang magkakasama, hindi bilang limang magkahiwalay na compliance silo.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing tinik</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Hindi na per-domain ang resilience.</strong> Ang AI, cloud, kriptograpiya, bayad, at third party ay bumubuo ng iisang magkakaugnay na ibabaw ng pagkabigo — sinusukat ng indeks ang sistema, hindi ang mga piraso.</li>
+  <li><strong>Hindi na per-domain ang resilience.</strong> Ang AI, cloud, kriptograpiya, bayad, at third party ay bumubuo ng iisang magkakaugnay na ibabaw ng pagkabigo: sinusukat ng indeks ang sistema, hindi ang mga piraso.</li>
   <li><strong>Kailangan ng board ang isang scoreboard.</strong> Ang RTO, RPO, ebidensya ng recovery, recency ng exit-test, at metrics ng konsentrasyon ay pinagsama-sama sa iisang readout na kayang basahin ng audit committee sa isang upuan lamang.</li>
-  <li><strong>Ang DORA ang umiiral na balangkas ng regulasyon.</strong> Ang ICT register, exit plan, TLPT, at mga limitasyon sa third-party concentration ang tumutukoy sa kahulugan ng "handa" sa EU — at humihingi na ngayon ang mga tagapamahala ng ebidensya, hindi salaysay.</li>
+  <li><strong>Ang DORA ang umiiral na balangkas ng regulasyon.</strong> Ang ICT register, exit plan, TLPT, at mga limitasyon sa third-party concentration ang tumutukoy sa kahulugan ng "handa" sa EU: at humihingi na ngayon ang mga tagapamahala ng ebidensya, hindi salaysay.</li>
   <li><strong>Ang quantum-safe migration ay metric ng operational resilience, hindi metric ng seguridad.</strong> Ang long-lived data na nailantad ngayon ay babagsak sa pagsusuri ng resilience bukas.</li>
   <li><strong>Sistemiko na ngayon ang third-party concentration.</strong> Ang mga dependency sa iisang hyperscaler, iisang PSP, o iisang LLM provider ay umaabot bilang single point of failure sa scoreboard ng resilience.</li>
 </ul>

@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "开发者终端中 Rust 编译器输出的滚动特写——企业银行身份验证体系之下，那层内存安全、可审计的密码学基底所呈现的可视化纪律"
+banner_alt: "开发者终端中 Rust 编译器输出的滚动特写：企业银行身份验证体系之下，那层内存安全、可审计的密码学基底所呈现的可视化纪律"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh：面向银行业的纯 Rust 零停机密码学治理"
 short_name: "sebastienrousseau"
-subtitle: "一套纯 Rust 密码学框架如何让银行以 HSM 互锁无缝升级遗留口令至 Argon2id——以及这对 DORA 与 Basel III 合规的意义。"
+subtitle: "一套纯 Rust 密码学框架如何让银行以 HSM 互锁无缝升级遗留口令至 Argon2id：以及这对 DORA 与 Basel III 合规的意义。"
 tags: "hsh, Rust, 银行业, 密码学, Argon2id, HSM, DORA, Basel-III, 安全, 开源, 运营韧性"
 theme-color: "0, 83, 191"
 title: "企业银行口令管理的安全保障：基于 hsh 的多算法哈希与升级"
@@ -108,13 +108,13 @@ twitter_image_alt: "Sebastien Rousseau 黑白肖像"
 </aside>
 <!-- lead-end -->
 
-> **执行摘要.** 按 2018 年威胁模型搭建的银行身份验证已不再适配 2026 年监管体系。GPU 加速破解、ASIC 密度上升与逼近中的后量子地平线，已经压缩了 PBKDF2 与早期参数 scrypt 的安全裕度；DORA 第 5 条则把这种衰减转化为董事会层面的可问责负债。hsh，一套开源的纯 Rust 框架，从三个层面并行应对：一个 `verify_and_upgrade` 派发器，在每次成功登录时将已存凭据按当前 Argon2id 参数重新哈希，无需维护窗口；一个由 HSM 或 KMS 互锁的加椒层，使仅凭数据库泄露不足以得到任何可破解材料；以及一条内存安全的供应链，消除 C 后端密码学库固有的 FFI 攻击面。结果是一层基底，足以同时满足 DORA、Basel III 操作风险纪律、SM&CR 高管问责，以及 NIST IR 8547 后量子迁移地平线——而无需历史上升级身份验证体系所需的批量重置工程。
+> **执行摘要.** 按 2018 年威胁模型搭建的银行身份验证已不再适配 2026 年监管体系。GPU 加速破解、ASIC 密度上升与逼近中的后量子地平线，已经压缩了 PBKDF2 与早期参数 scrypt 的安全裕度；DORA 第 5 条则把这种衰减转化为董事会层面的可问责负债。hsh，一套开源的纯 Rust 框架，从三个层面并行应对：一个 `verify_and_upgrade` 派发器，在每次成功登录时将已存凭据按当前 Argon2id 参数重新哈希，无需维护窗口；一个由 HSM 或 KMS 互锁的加椒层，使仅凭数据库泄露不足以得到任何可破解材料；以及一条内存安全的供应链，消除 C 后端密码学库固有的 FFI 攻击面。结果是一层基底，足以同时满足 DORA、Basel III 操作风险纪律、SM&CR 高管问责，以及 NIST IR 8547 后量子迁移地平线：而无需历史上升级身份验证体系所需的批量重置工程。
 
-绝大多数企业银行身份验证仍然建立在按 2018 年威胁模型加固的口令层之上。攻破它的硬件早已进化。随着 GPU 集群规模化以及具备密码学威胁的量子计算机（CRQC）逼近，遗留哈希——PBKDF2、早期 scrypt——在攻击者投入到离线破解队列的每一小时算力下持续衰减。这种衰减是无声的：生产数据库中没有任何线索告诉你昨天还很强的哈希今天已不再可靠。
+绝大多数企业银行身份验证仍然建立在按 2018 年威胁模型加固的口令层之上。攻破它的硬件早已进化。随着 GPU 集群规模化以及具备密码学威胁的量子计算机（CRQC）逼近，遗留哈希（PBKDF2、早期 scrypt）在攻击者投入到离线破解队列的每一小时算力下持续衰减。这种衰减是无声的：生产数据库中没有任何线索告诉你昨天还很强的哈希今天已不再可靠。
 
-在《[数字运营韧性法案（DORA）](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "第（欧盟）2022/2554 号条例——《数字运营韧性法案》")》下，把未轮换的遗留密码学资产留在生产中，已不再是技术债务。它是被点名的监管责任。
+在《[数字运营韧性法案（DORA）](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "第（欧盟）2022/2554 号条例：《数字运营韧性法案》")》下，把未轮换的遗留密码学资产留在生产中，已不再是技术债务。它是被点名的监管责任。
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh——纯 Rust 口令哈希框架") 填补了这一缺口。作为一套纯 Rust 框架，它并行管理多种哈希格式，并在用户活跃登录会话中实时升级弱凭据。身份验证基础设施得以对齐 2026 年韧性要求——无需维护窗口、无需强制重置、零秒停机。
+[hsh](https://github.com/sebastienrousseau/hsh "hsh：纯 Rust 口令哈希框架") 填补了这一缺口。作为一套纯 Rust 框架，它并行管理多种哈希格式，并在用户活跃登录会话中实时升级弱凭据。身份验证基础设施得以对齐 2026 年韧性要求：无需维护窗口、无需强制重置、零秒停机。
 
 ## 01. 银行业的密码学陈腐问题
 
@@ -122,19 +122,19 @@ twitter_image_alt: "Sebastien Rousseau 黑白肖像"
 
 **ASIC/GPU 加速差距。**PBKDF2 等算法的设计目标是对 CPU 而言计算昂贵。如今，攻击者使用高度并行的 GPU 执行离线字典攻击。一个 2018 年生成的遗留哈希，面对 2026 年的对手已弱得多。
 
-**大爆炸式迁移风险。**当 CISO 决定从 PBKDF2 升级至 Argon2id 这样的内存困难算法时，无法逆转既有哈希以重新加密。传统方案——强迫数百万用户重置口令——会带来巨大的客户摩擦与运营风险。
+**大爆炸式迁移风险。**当 CISO 决定从 PBKDF2 升级至 Argon2id 这样的内存困难算法时，无法逆转既有哈希以重新加密。传统方案（强迫数百万用户重置口令）会带来巨大的客户摩擦与运营风险。
 
 **C 库供应链。**历史上，银行中间件依赖 `argonautica` 或原生 C 绑定来做哈希。这些库带有隐藏的供应链风险：身份验证模块中一次内存缓冲区溢出，就可能在银行栈最高权限层引发远程代码执行（RCE）。
 
-### 算法对照——硬件抗性与可调表面
+### 算法对照：硬件抗性与可调表面
 
 银行在迁移语料中实际遇到的三种算法，差异并不在密码学原语的选择，而在它们如何在硬件压力下老化。下表汇总了实际姿态。
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | 否 | 低——可在 GPU 上向量化；商用硬件每次猜测亚毫秒。 | 仅迭代次数。 | 遗留。仅可作为迁移期间的校验侧回退。 |
-| **scrypt** | 是（适中） | 中——内存成本可击退简单 GPU 集群；大规模下可被 ASIC 摊薄。 | `N`（CPU/内存）、`r`（块大小）、`p`（并行度）。 | 新建项目已弃用。仍活跃于迁移语料。 |
-| **Argon2id** | 是（高） | 高——内存与时间双重困难；抗侧信道与 TMTO 攻击。 | 内存成本（`m`）、时间成本（`t`）、并行度（`p`）、秘密值（pepper）。 | 推荐默认。OWASP、NIST SP 800-63B-4 草案、FedRAMP。 |
+| **PBKDF2** | 否 | 低：可在 GPU 上向量化；商用硬件每次猜测亚毫秒。 | 仅迭代次数。 | 遗留。仅可作为迁移期间的校验侧回退。 |
+| **scrypt** | 是（适中） | 中：内存成本可击退简单 GPU 集群；大规模下可被 ASIC 摊薄。 | `N`（CPU/内存）、`r`（块大小）、`p`（并行度）。 | 新建项目已弃用。仍活跃于迁移语料。 |
+| **Argon2id** | 是（高） | 高：内存与时间双重困难；抗侧信道与 TMTO 攻击。 | 内存成本（`m`）、时间成本（`t`）、并行度（`p`）、秘密值（pepper）。 | 推荐默认。OWASP、NIST SP 800-63B-4 草案、FedRAMP。 |
 
 迁移计划的结论收窄而明确：PBKDF2 是*校验侧*状态，而非*写入侧*目标。每一次成功登录到 PBKDF2 记录，都应在出口产出一条 Argon2id 记录。
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### 实现模式——`verify_and_upgrade` 派发
+### 实现模式：`verify_and_upgrade` 派发
 
 身份验证服务内的集成表面很小。遗留代码路径保留作为回退；新代码路径就是派发器。
 
@@ -214,9 +214,9 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 - **状态感知。**`verify_and_upgrade` 检查 PHC 字符串前缀。若算法标记为遗留，框架便自动按配置的 Argon2id 策略触发再哈希。调用方代码无需分支。
 - **原子性。**再哈希仅在遗留校验成功后、同一身份验证事件内发生。没有单独的批处理作业，没有调度迁移窗口，也没有需要回滚的破坏性批量迁移。
-- **持久化。**`UpgradeResult::Upgraded` 变体携带新的 PHC 字符串。应用通过原本就服务于遗留记录的同一数据路径持久化——无平行写入面，无两阶段写入协议。
+- **持久化。**`UpgradeResult::Upgraded` 变体携带新的 PHC 字符串。应用通过原本就服务于遗留记录的同一数据路径持久化：无平行写入面，无两阶段写入协议。
 
-**失败模式。**若数据库写入失败或 KMS 在升级写入期间短暂不可达，会话仍然凭遗留哈希成功，记录保持在旧算法上。下一次成功登录会重试升级。不存在半迁移状态，也没有用户可见的失败——迁移在登录事件之间单调推进，单条记录失败升级的代价恰好是下次登录多一次重试。
+**失败模式。**若数据库写入失败或 KMS 在升级写入期间短暂不可达，会话仍然凭遗留哈希成功，记录保持在旧算法上。下一次成功登录会重试升级。不存在半迁移状态，也没有用户可见的失败：迁移在登录事件之间单调推进，单条记录失败升级的代价恰好是下次登录多一次重试。
 
 ## 04. 通过 HSM / KMS 互锁实现加椒哈希
 
@@ -224,7 +224,7 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 hsh 引入了稳健的 "加椒" 安全层。通过与硬件安全模块（HSM）或云原生密钥管理服务（KMS）集成，最终的 Argon2id 输出会被一把永不离开安全硬件边界的高熵密钥以密码学方式封装。即便用户数据库被外泄，攻击者拿到的也只是加密斑点。在不同时攻破银行物理隔离的 HSM 基础设施前，他们无法开始破解口令。
 
-下方架构图描绘了秘密的流转路径。pepper 永远不会落到数据库里；数据库本身也不持有任何可单独取用的内容。两个存储可独立失效——只有当二者同时被攻破时，系统才会损失机密性。
+下方架构图描绘了秘密的流转路径。pepper 永远不会落到数据库里；数据库本身也不持有任何可单独取用的内容。两个存储可独立失效：只有当二者同时被攻破时，系统才会损失机密性。
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### 实现模式——HSM 支持的加椒 Argon2id
+### 实现模式：HSM 支持的加椒 Argon2id
 
 pepper 在请求时从 HSM 取得，而非来自配置文件。`Argon2::new_with_secret` 通过算法的秘密参数消费它，而非通过字符串拼接。
 
@@ -289,7 +289,7 @@ async fn authenticate_with_hsm(
 
 - **把密钥轮换变为密钥管理问题。**pepper 留在 HSM/KMS 边界之内，而非数据库中。轮换成为一次密钥管理变更，而不是对整个用户体量发起的再哈希运动。新哈希绑定到当前 pepper 版本；旧哈希在自然升级前以其绑定版本进行校验。
 - **职责分离。**读取 pepper 的服务身份必须可审计且最小权限。无对应 HSM 授权的完整数据库外泄一无所得，无可破解的内容。无数据库的 HSM 授权失陷一无所获，无可发起的对象。任一单点失败的爆炸半径都被限定。
-- **避免长度扩展与拼接缺陷。**使用 Argon2 的秘密参数而非字符串拼接，将一整类密码学陷阱——长度扩展、误类型 UTF-8 拼接、盐/椒次序缺陷——从实现表面移除。
+- **避免长度扩展与拼接缺陷。**使用 Argon2 的秘密参数而非字符串拼接，将一整类密码学陷阱（长度扩展、误类型 UTF-8 拼接、盐/椒次序缺陷）从实现表面移除。
 
 ## 05. 监管对齐：DORA、Basel III 与 SM&CR
 
@@ -303,7 +303,7 @@ async fn authenticate_with_hsm(
 该库开源、文档完备，并通过支撑 RustCrypto 口令哈希生态的同一 `argon2` crate 提供 Argon2id 能力。一级银行采纳遵循其自身尽职流程：独立代码审查、可复现构建证明、依赖树锁定、HSM 厂商集成测试以及操作风险条线签字。hsh 提供基底；部署由银行自身认证。
 
 **`verify_and_upgrade` 如何规避批量迁移风险？**
-校验器在解析阶段检查 PHC 字符串，运行遗留算法以校验口令，并且——若所存算法或参数集低于当前底线——使用绑定的 HSM pepper 在 Argon2id 下对明文重新哈希，并原子写回新的 PHC 字符串。用户感知到的是一次普通登录。每完成一次成功认证，整体口令资产就强化一条记录。无重置运动、无维护窗口、无运营风险事件。
+校验器在解析阶段检查 PHC 字符串，运行遗留算法以校验口令，并且（若所存算法或参数集低于当前底线）使用绑定的 HSM pepper 在 Argon2id 下对明文重新哈希，并原子写回新的 PHC 字符串。用户感知到的是一次普通登录。每完成一次成功认证，整体口令资产就强化一条记录。无重置运动、无维护窗口、无运营风险事件。
 
 **那些从不登录的休眠账户怎么办？**
 从不认证的记录就不会被重新哈希。银行通过两条互补策略加以应对：一是文档化的休眠阈值（通常为 18–24 个月），到期后在受控的重置运动下对账户进行管理性轮换；二是在计划维护期间，对既定客群（高价值、高权限、受监管账户）执行合成性再哈希。两者都是政策，而非库行为；hsh 将派发决策记录在审计遥测中，便于运营负责人证明覆盖度。
@@ -312,25 +312,25 @@ async fn authenticate_with_hsm(
 为支付报文签名并轮换 KMS 后端密钥的同一台 HSM 已经处于路径之上。其风险与银行既有姿态完全一致；hsh 是继承之，而非引入之。缓释措施是行业标准：高可用 HSM 对、KMS 热备区域、请求级 pepper 获取并配以可退化为只读模式的熔断机制，以及针对 HSM 不可用的明确运维手册。pepper 是 `argon2` 的秘密参数，进程内消费并在使用后从内存中清除。
 
 **hsh 相对于后量子迁移处于什么位置？**
-hsh 是口令与秘密哈希框架，并非密钥封装或签名原语。[NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "向后量子密码学标准迁移") 所记述的 PQC 过渡指向密钥建立（ML-KEM，FIPS 203）与签名（ML-DSA，FIPS 204；SLH-DSA，FIPS 205）。hsh 覆盖的哈希层在很大程度上与该迁移正交。二者在基底层面汇合——都需要一条内存安全、可审计、可复现构建的密码学供应链——这恰是 hsh 今天已经赋能的姿态。
+hsh 是口令与秘密哈希框架，并非密钥封装或签名原语。[NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "向后量子密码学标准迁移") 所记述的 PQC 过渡指向密钥建立（ML-KEM，FIPS 203）与签名（ML-DSA，FIPS 204；SLH-DSA，FIPS 205）。hsh 覆盖的哈希层在很大程度上与该迁移正交。二者在基底层面汇合（都需要一条内存安全、可审计、可复现构建的密码学供应链）这恰是 hsh 今天已经赋能的姿态。
 
 ## 结论
 
-部署后不管的口令哈希已成过去。DORA 已经把密码学惰性从技术债务推上了被点名的监管责任，硬件曲线每年都更陡。hsh 的贡献不是更强的算法——Argon2id 多年前就已可用。它的贡献是一套运营机制：在不安排停机、不强制用户重置、不让基于 C 的 FFI 垫片承担银行身份验证路径的前提下，完成迁移。
+部署后不管的口令哈希已成过去。DORA 已经把密码学惰性从技术债务推上了被点名的监管责任，硬件曲线每年都更陡。hsh 的贡献不是更强的算法：Argon2id 多年前就已可用。它的贡献是一套运营机制：在不安排停机、不强制用户重置、不让基于 C 的 FFI 垫片承担银行身份验证路径的前提下，完成迁移。
 
-[hsh 源代码](https://github.com/sebastienrousseau/hsh "hsh——纯 Rust 口令哈希框架，MIT 与 Apache 2.0 双许可证") 以 MIT 与 Apache 2.0 双许可证发布。
+[hsh 源代码](https://github.com/sebastienrousseau/hsh "hsh：纯 Rust 口令哈希框架，MIT 与 Apache 2.0 双许可证") 以 MIT 与 Apache 2.0 双许可证发布。
 
 ## 参考文献
 
 巴塞尔银行监管委员会（2011）。《Basel III: A global regulatory framework for more resilient banks and banking systems》。国际清算银行。可访问：[https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III：更具韧性银行与银行体系的全球监管框架")
 
-Biryukov, A.、Dinu, D.、Khovratovich, D. 与 Josefsson, S.（2021）。《RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications》。互联网工程任务组。可访问：[https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106——用于口令哈希的 Argon2 内存困难函数")
+Biryukov, A.、Dinu, D.、Khovratovich, D. 与 Josefsson, S.（2021）。《RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications》。互联网工程任务组。可访问：[https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106：用于口令哈希的 Argon2 内存困难函数")
 
-欧洲议会与欧盟理事会（2022）。《Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)》。可访问：[https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "第（欧盟）2022/2554 号条例——DORA")
+欧洲议会与欧盟理事会（2022）。《Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)》。可访问：[https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "第（欧盟）2022/2554 号条例：DORA")
 
 英国金融行为监管局（2015）。《Senior Managers and Certification Regime (SM&CR)》。可访问：[https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "高级管理人员与认证制度")
 
-美国国家标准与技术研究院（2024）。《Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)》。可访问：[https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547——向后量子密码学标准迁移")
+美国国家标准与技术研究院（2024）。《Initial Public Draft：Transition to Post-Quantum Cryptography Standards (NIST IR 8547)》。可访问：[https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547：向后量子密码学标准迁移")
 
 OWASP 基金会（2024）。《Password Storage Cheat Sheet》。可访问：[https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP 口令存储速查表")
 

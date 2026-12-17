@@ -21,7 +21,7 @@ L'Artificial Intelligence Act de l'Union européenne marque une étape significa
 
 ### Pratiques interdites et applications à haut risque
 
-Au cœur du dispositif, l'AI Act est conçu pour protéger les citoyens de l'UE contre les préjudices potentiels de l'IA, interdisant les pratiques jugées inacceptables — IA manipulative exploitant les vulnérabilités, ou systèmes autorisant le « social scoring » des individus. Les applications à haut risque, y compris dans les infrastructures critiques, l'éducation, l'emploi et l'application de la loi, feront face à des exigences strictes garantissant sécurité, transparence et redevabilité.
+Au cœur du dispositif, l'AI Act est conçu pour protéger les citoyens de l'UE contre les préjudices potentiels de l'IA, interdisant les pratiques jugées inacceptables : IA manipulative exploitant les vulnérabilités, ou systèmes autorisant le « social scoring » des individus. Les applications à haut risque, y compris dans les infrastructures critiques, l'éducation, l'emploi et l'application de la loi, feront face à des exigences strictes garantissant sécurité, transparence et redevabilité.
 
 ### Stimuler l'innovation et la culture IA
 

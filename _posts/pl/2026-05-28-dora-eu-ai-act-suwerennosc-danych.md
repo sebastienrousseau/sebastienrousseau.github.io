@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, suwerennosc danych banki, odpornosc operacyjna, ryzyko koncentracji chmury, zgodnosc AI w uslugach finansowych, AI wysokiego ryzyka"
 language: "pl"
-excerpt: "DORA, EU AI Act, RODO, ryzyko koncentracji chmury i suwerennosc danych laczy sie w 2026 roku w jeden stos zgodnosci dla bankow. Strategiczne pytanie to dyscyplina projektowania — prowadzenie zgodnosci, nadzoru nad AI, dowodow odpornosci ICT i decyzji o suwerennosci danych jako jedna architektura, a nie piec rownoleglych programow."
+excerpt: "DORA, EU AI Act, RODO, ryzyko koncentracji chmury i suwerennosc danych laczy sie w 2026 roku w jeden stos zgodnosci dla bankow. Strategiczne pytanie to dyscyplina projektowania: prowadzenie zgodnosci, nadzoru nad AI, dowodow odpornosci ICT i decyzji o suwerennosci danych jako jedna architektura, a nie piec rownoleglych programow."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "pl_PL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Stos zgodnosci banku na 2026 — odpornosc DORA, transparentnosc EU AI Act, suwerenna kontrola danych, logi AI, koncentracja chmury i dowody od dostawcow trzecich."
+item_description: "Stos zgodnosci banku na 2026: odpornosc DORA, transparentnosc EU AI Act, suwerenna kontrola danych, logi AI, koncentracja chmury i dowody od dostawcow trzecich."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Stos zgodnosci banku na 2026 — odpornosc DORA, transparentnosc EU AI Act, suwerenna kontrola danych, logi AI, koncentracja chmury i dowody od dostawcow trzecich."
+twitter_description: "Stos zgodnosci banku na 2026: odpornosc DORA, transparentnosc EU AI Act, suwerenna kontrola danych, logi AI, koncentracja chmury i dowody od dostawcow trzecich."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>W skrócie.</strong> DORA, EU AI Act, RODO, ryzyko koncentracji chmury oraz przepisy o suwerenności danych zbiegają się w 2026 roku w jeden stos zgodności banku. Pytanie strategiczne przesunęło się z „który framework wdrożyć” na „która architektura orkiestruje wszystkie pięć” — prowadzenie dowodów odporności ICT, klasyfikacji wysokiego ryzyka AI, ewidencji podstaw prawnych, limitów koncentracji stron trzecich oraz decyzji o suwerennych danych przez jeden model operacyjny, który nadzorca może zaudytować. Pięć równoległych programów generuje ryzyko operacyjne na kolejną dekadę; wygrywa jedna warstwa orkiestracji z mierzalnymi dowodami.</p>
+<p class="post-lead-tldr"><strong>W skrócie.</strong> DORA, EU AI Act, RODO, ryzyko koncentracji chmury oraz przepisy o suwerenności danych zbiegają się w 2026 roku w jeden stos zgodności banku. Pytanie strategiczne przesunęło się z „który framework wdrożyć” na „która architektura orkiestruje wszystkie pięć”: prowadzenie dowodów odporności ICT, klasyfikacji wysokiego ryzyka AI, ewidencji podstaw prawnych, limitów koncentracji stron trzecich oraz decyzji o suwerennych danych przez jeden model operacyjny, który nadzorca może zaudytować. Pięć równoległych programów generuje ryzyko operacyjne na kolejną dekadę; wygrywa jedna warstwa orkiestracji z mierzalnymi dowodami.</p>
 <p class="post-lead-heading"><strong>Wnioski kluczowe</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Pięć reżimów to jeden problem architektury.</strong> DORA (odporność ICT) + AI Act (ryzyko modeli) + RODO (dane) + koncentracja chmury + suwerenność to różne ujęcia tego samego pytania nadzorczego: czy potrafisz wykazać kontrolę od końca do końca?</li>
-  <li><strong>Dostarczasz dowody, nie politykę.</strong> Regulator chce audytowalnych artefaktów — klasyfikacji ryzyka, logów incydentów, dokumentacji modeli, map podpodmiotów przetwarzających — generowanych jako produkt uboczny operacji, a nie kompletowanych w panice przed inspekcją.</li>
+  <li><strong>Dostarczasz dowody, nie politykę.</strong> Regulator chce audytowalnych artefaktów (klasyfikacji ryzyka, logów incydentów, dokumentacji modeli, map podpodmiotów przetwarzających) generowanych jako produkt uboczny operacji, a nie kompletowanych w panice przed inspekcją.</li>
   <li><strong>Suwerenność jest dziś ograniczeniem projektowym.</strong> Decyzje o rezydencji danych, strategii wyjścia i routingu jurysdykcyjnym lądują w architekturze platformy 2026, a nie w przypisach prawnych.</li>
-  <li><strong>Nadzór nad AI działa w czasie rzeczywistym.</strong> Klasyfikacja wysokiego ryzyka, monitoring po wprowadzeniu na rynek i raportowanie incydentów wymagają dowodów w tempie procesu — raporty wsadowe nie nadążają.</li>
+  <li><strong>Nadzór nad AI działa w czasie rzeczywistym.</strong> Klasyfikacja wysokiego ryzyka, monitoring po wprowadzeniu na rynek i raportowanie incydentów wymagają dowodów w tempie procesu: raporty wsadowe nie nadążają.</li>
   <li><strong>Fragmentacja to wróg.</strong> Pięć zespołów zgodności, pięć narzędzi, pięć repozytoriów dowodów = przyszła porażka audytu. Wygrywa jedna warstwa orkiestracji z mierzalną ekonomiką.</li>
 </ul>
 </aside>
@@ -187,7 +187,7 @@ Największym ryzykiem jest fragmentacja: odrębne zespoły budują odrębne pilo
 
 **Co bank powinien zbudować jako pierwsze?**
 
-Bank powinien zacząć od procesu o mierzalnej wartości — szybszego rozrachunku, niższego kosztu uzgodnień, mniejszej liczby śledztw, lepszej prewencji fraudów lub lepszej widoczności płynności.
+Bank powinien zacząć od procesu o mierzalnej wartości: szybszego rozrachunku, niższego kosztu uzgodnień, mniejszej liczby śledztw, lepszej prewencji fraudów lub lepszej widoczności płynności.
 
 **Jak mierzyć sukces?**
 

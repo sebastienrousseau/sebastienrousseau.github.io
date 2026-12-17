@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Zicht op het podium van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top in Londen — symbool voor de overgang van kwantumtechnologie van fysica-onderzoek naar enterprise-werkstromen"
+banner_alt: "Zicht op het podium van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top in Londen: symbool voor de overgang van kwantumtechnologie van fysica-onderzoek naar enterprise-werkstromen"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Alle rechten voorbehouden."
 date: "June 17, 2026"
-description: "Bestuurskamerinzichten van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top — $1,3 mld aan financiering, no-regrets hybride stacks, urgente migratie naar post-kwantumcryptografie, commercialisering van kwantumsensing en de HSBC-richtlijn dat afwachten een onnodige fout is."
+description: "Bestuurskamerinzichten van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top: $1,3 mld aan financiering, no-regrets hybride stacks, urgente migratie naar post-kwantumcryptografie, commercialisering van kwantumsensing en de HSBC-richtlijn dat afwachten een onnodige fout is."
 format-detection: "telephone=no"
 hreflang: "nl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Bestuurskamerinzichten van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top — $1,3 mld aan financiering, no-regrets hybride stacks, urgente migratie naar post-kwantumcryptografie, commercialisering van kwantumsensing en de HSBC-richtlijn dat afwachten een onnodige fout is."
+item_description: "Bestuurskamerinzichten van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top: $1,3 mld aan financiering, no-regrets hybride stacks, urgente migratie naar post-kwantumcryptografie, commercialisering van kwantumsensing en de HSBC-richtlijn dat afwachten een onnodige fout is."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Bestuurskamerinzichten van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top — $1,3 mld aan financiering, no-regrets hybride stacks, urgente migratie naar post-kwantumcryptografie, commercialisering van kwantumsensing en de HSBC-richtlijn dat afwachten een onnodige fout is."
+twitter_description: "Bestuurskamerinzichten van de Economist Impact 5th Annual Commercialising Quantum Global 2026-top: $1,3 mld aan financiering, no-regrets hybride stacks, urgente migratie naar post-kwantumcryptografie, commercialisering van kwantumsensing en de HSBC-richtlijn dat afwachten een onnodige fout is."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -126,7 +126,7 @@ Historisch werd kwantumcomputing afgedaan als R&D-aangelegenheid en als wetensch
 1. **De convergentie van kwantum en AI.** Stacks voor high-performance computing (HPC) smelten klassieke nodes, versnelde AI en NISQ-nodes (Noisy Intermediate-Scale Quantum) samen tot één geïntegreerde compute-laag. Organisaties die het bouwen van kwantum-gerede applicaties uitstellen, zullen ontdekken dat het venster om strategisch voordeel te behalen sneller sluit dan verwacht.
 2. **Geopolitieke en fiduciaire urgentie.** Met het missie-gedreven kwantumprogramma van het Verenigd Koninkrijk en de aanstaande EU Quantum Act is kwantumcapaciteit een kwestie geworden van nationale soevereiniteit en bedrijfscontinuïteit.
 
-Bovendien is post-kwantumcybersecurity niet langer een toekomstige compliancevereiste. De dreiging van vijandige "store-now, decrypt-later"-aanvallen (SNDL) betekent dat bedrijfsgegevens die vandaag worden onderschept, worden ontsleuteld zodra commerciële kwantumsystemen opschalen — wat een directe aansprakelijkheid creëert onder wereldwijde mandaten voor operationele veerkracht zoals de Digital Operational Resilience Act (DORA).
+Bovendien is post-kwantumcybersecurity niet langer een toekomstige compliancevereiste. De dreiging van vijandige "store-now, decrypt-later"-aanvallen (SNDL) betekent dat bedrijfsgegevens die vandaag worden onderschept, worden ontsleuteld zodra commerciële kwantumsystemen opschalen: wat een directe aansprakelijkheid creëert onder wereldwijde mandaten voor operationele veerkracht zoals de Digital Operational Resilience Act (DORA).
 
 ## 02. De strategische bril van Commercialising Quantum 2026
 
@@ -189,7 +189,7 @@ Dr. Intallura betoogde dat de gebruikelijke "afwachten"-houding bij financiële 
 
 - **Korte-termijn-ROI is reëel.** In empirische tests heeft HSBC modellen overtroffen die momenteel in productie draaien, kwantumwerk verbonden met andere bedrijfsonderdelen, kwantum gebruikt om relaties met enkele van de grootste klanten te verdiepen en aanzienlijke nieuwe business aangetrokken naar **HSBC Innovation Banking**.
 - **Kwantum kent een steile adoptiecurve.** Het opbouwen van capability, het bepalen van strategie, het binnenhalen van financiering en het draaien van experimentcycli binnen een sterk gereguleerde organisatie is geen kortlopende onderneming. Processen moeten systematisch worden getest en aangepast aan de technologie.
-- **Kwantum is een ecosysteem.** Geen enkele speler komt er alleen. Elk onderzoekspaper, POC en pilot die HSBC heeft uitgevoerd, is tot stand gekomen in nauwe samenwerking met een kwantumleverancier — en in sommige gevallen strekt de samenwerking zich uit tot academia, toezichthouders en overheid.
+- **Kwantum is een ecosysteem.** Geen enkele speler komt er alleen. Elk onderzoekspaper, POC en pilot die HSBC heeft uitgevoerd, is tot stand gekomen in nauwe samenwerking met een kwantumleverancier: en in sommige gevallen strekt de samenwerking zich uit tot academia, toezichthouders en overheid.
 
 **Afsluitende bestuursrichtlijn:** *"De capability die u op dag één van fault tolerance nodig heeft, is de capability die u nu opbouwt."*
 
@@ -228,7 +228,7 @@ Om de inzichten van de Commercialising Quantum Global 2026-top om te zetten in o
 ## 07. Veelgestelde vragen
 
 **Wat is "harvest-now, decrypt-later" (SNDL) en waarom doet het er vandaag toe?**
-SNDL is de praktijk om versleutelde data vandaag te onderscheppen en op te slaan met de bedoeling deze later te ontsleutelen zodra cryptografisch relevante kwantumcomputers beschikbaar komen. Langlevende gevoelige datasets — intellectueel eigendom, klantgegevens, overheidscommunicatie — worden nu al doelwit. Migratie naar NIST ML-KEM is een fiduciair besluit dat het bestuur niet kan uitstellen.
+SNDL is de praktijk om versleutelde data vandaag te onderscheppen en op te slaan met de bedoeling deze later te ontsleutelen zodra cryptografisch relevante kwantumcomputers beschikbaar komen. Langlevende gevoelige datasets (intellectueel eigendom, klantgegevens, overheidscommunicatie) worden nu al doelwit. Migratie naar NIST ML-KEM is een fiduciair besluit dat het bestuur niet kan uitstellen.
 
 **Waarom is kwantumsensing de eerste commerciële golf in plaats van computing?**
 Kwantumsensoren meten fysische constanten met sub-atomaire precisie en vereisen niet de fout-tolerante hardware die kwantumcomputing wel nodig heeft. Kwantumklokken, gravimeters en inertiële sensoren bevinden zich al in pilot-uitrol voor GPS-onafhankelijke navigatie, ultrastabiele energienetwerken en deep-space-communicatie.

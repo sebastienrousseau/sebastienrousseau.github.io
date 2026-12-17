@@ -45,7 +45,7 @@ En résultent des sites entièrement responsives, conformes aux [**Web Content A
 
 ### Embrasser un nouveau paradigme demande courage et confiance
 
-[**Static Site Generator ⧉**][00] introduit une perspective neuve — une approche innovante pour appréhender le web. Avec un design méticuleusement conçu, il permet aux créateurs de contenu et aux professionnels de la création d'enrichir l'expérience centrée sur le client.
+[**Static Site Generator ⧉**][00] introduit une perspective neuve : une approche innovante pour appréhender le web. Avec un design méticuleusement conçu, il permet aux créateurs de contenu et aux professionnels de la création d'enrichir l'expérience centrée sur le client.
 
 **Fonctionnalités clés :**
 

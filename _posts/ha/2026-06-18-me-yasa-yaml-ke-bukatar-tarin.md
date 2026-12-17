@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometry na gine-gine a ƙarƙashin haske mai ban mamaki — alama ce ta matsayin NoyaLib a matsayin parser na YAML mai ɗauke da nauyi a ƙarƙashin CI, Kubernetes, MCP, da tsarin kuɗi"
+banner_alt: "Geometry na gine-gine a ƙarƙashin haske mai ban mamaki: alama ce ta matsayin NoyaLib a matsayin parser na YAML mai ɗauke da nauyi a ƙarƙashin CI, Kubernetes, MCP, da tsarin kuɗi"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Parser na Rust Mai Aminci na YAML don AI, MCP & Kuɗi"
 short_name: "sebastienrousseau"
-subtitle: "Tarin Rust mai aminci na YAML — NoyaLib — ya juya YAML 1.2 daga rubutun dacewa zuwa wani sashin sarrafa tsari mai amintacce a ƙirar cryptography don wakilan AI, MCP, Kubernetes, da tsarin kuɗi."
+subtitle: "Tarin Rust mai aminci na YAML, NoyaLib, ya juya YAML 1.2 daga rubutun dacewa zuwa wani sashin sarrafa tsari mai amintacce a ƙirar cryptography don wakilan AI, MCP, Kubernetes, da tsarin kuɗi."
 tags: "parser Rust mai aminci na YAML, NoyaLib, YAML 1.2, Rust mara unsafe, JSON Schema, MCP, WebAssembly, Kubernetes, DORA, BCBS 239, Basel III, tsarin kuɗi, tsaron jerin samar da kayayyaki"
 theme-color: "0, 83, 191"
 title: "Me Yasa YAML Ke Buƙatar Tarin Rust Mai Aminci don AI, MCP, da Tsarin Kuɗi a 2026"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Parser na Rust Mai Aminci na YAML don AI, MCP & Kuɗi"
 twitter_url: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026"
 
-excerpt: "NoyaLib tari ne na Rust mai aminci na YAML — sifili na unsafe blocks, 406/406 YAML 1.2 spec compliance, lossless Concrete Syntax Tree, JSON Schema (Draft 2020-12) validation, da MCP/WASM bindings — an ƙera shi don wakilan AI, Kubernetes, CI/CD, da sashin sarrafa tsari a bayan tsarin kuɗi."
+excerpt: "NoyaLib tari ne na Rust mai aminci na YAML: sifili na unsafe blocks, 406/406 YAML 1.2 spec compliance, lossless Concrete Syntax Tree, JSON Schema (Draft 2020-12) validation, da MCP/WASM bindings: an ƙera shi don wakilan AI, Kubernetes, CI/CD, da sashin sarrafa tsari a bayan tsarin kuɗi."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -103,20 +103,20 @@ site_software: "Static Site Generator, Rust"
 
 # Me Yasa YAML Ke Buƙatar Tarin Rust Mai Aminci don AI, MCP, da Tsarin Kuɗi a 2026
 
-Tarin Rust mai aminci na YAML yana da muhimmanci saboda YAML yanzu yana ɗauke da bututun CI/CD, manifests na Kubernetes, ƙa'idodin [Open Policy Agent](https://www.openpolicyagent.org/), da rajistun kayan aikin Model Context Protocol (MCP) — kuma karatu mai shubuha guda ɗaya zai iya karya tsarin tsabtacewa, ya saita ƙungiyar tsaro ba daidai ba, ko ya ba wakilin AI na cikin gida izinin da bai dace ba. [NoyaLib](https://github.com/sebastienrousseau/noyalib) yanayin halittu ne na pure-Rust, mara unsafe na YAML 1.2 parsing da validation wanda aka ƙera don sa tsarin ya zama mai aminci ta tsohuwa.
+Tarin Rust mai aminci na YAML yana da muhimmanci saboda YAML yanzu yana ɗauke da bututun CI/CD, manifests na Kubernetes, ƙa'idodin [Open Policy Agent](https://www.openpolicyagent.org/), da rajistun kayan aikin Model Context Protocol (MCP): kuma karatu mai shubuha guda ɗaya zai iya karya tsarin tsabtacewa, ya saita ƙungiyar tsaro ba daidai ba, ko ya ba wakilin AI na cikin gida izinin da bai dace ba. [NoyaLib](https://github.com/sebastienrousseau/noyalib) yanayin halittu ne na pure-Rust, mara unsafe na YAML 1.2 parsing da validation wanda aka ƙera don sa tsarin ya zama mai aminci ta tsohuwa.
 
 ## Amsa mai sauri
 
-**Menene NoyaLib a cikin jumla guda?** NoyaLib parser ne mai buɗewa, na pure-Rust na YAML 1.2 da yanayin halittu na validation tare da sifili na lambar `unsafe`, 100% spec compliance a fadin tsarin gwajin 406 na YAML, lossless Concrete Syntax Tree, da real-time validation na [JSON Schema](https://json-schema.org/) — an ƙera shi don sa tsarin wakilan AI, MCP, Kubernetes, da kuɗi ya zama mai aminci ta tsohuwa.
+**Menene NoyaLib a cikin jumla guda?** NoyaLib parser ne mai buɗewa, na pure-Rust na YAML 1.2 da yanayin halittu na validation tare da sifili na lambar `unsafe`, 100% spec compliance a fadin tsarin gwajin 406 na YAML, lossless Concrete Syntax Tree, da real-time validation na [JSON Schema](https://json-schema.org/): an ƙera shi don sa tsarin wakilan AI, MCP, Kubernetes, da kuɗi ya zama mai aminci ta tsohuwa.
 
 ## Taƙaitawar manyan manajoji
 
-YAML yana kama da mara muhimmanci har sai karatu mai shubuha ko keta schema ya karya tsarin tsabtacewa na samarwa na biliyoyin daloli. A 2026, YAML shi ne ma'aunin de-facto don bututun [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifests na [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), ƙa'idodin [Open Policy Agent](https://www.openpolicyagent.org/), da rajistun kayan aikin Model Context Protocol (MCP). Parsers na gado masu duhu — masu raunin ƙwaƙwalwa da parsing mai lalata — haɗari ne na tsaro wanda ba za a iya yarda da shi ba. NoyaLib yanayin halittu ne na pure-Rust, mara unsafe na YAML 1.2: 100% spec compliance a fadin dukan gwaje-gwajen 406 na hukuma, lossless Concrete Syntax Tree (CST) wanda ke kiyaye sharhin da sarari, da JSON Schema validation a ciki. Sakamakon shine YAML wanda aka sake fasalin a matsayin sashin sarrafa tsari mai amintacce, mai aminci, kuma mai isa ga wakilai.
+YAML yana kama da mara muhimmanci har sai karatu mai shubuha ko keta schema ya karya tsarin tsabtacewa na samarwa na biliyoyin daloli. A 2026, YAML shi ne ma'aunin de-facto don bututun [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifests na [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), ƙa'idodin [Open Policy Agent](https://www.openpolicyagent.org/), da rajistun kayan aikin Model Context Protocol (MCP). Parsers na gado masu duhu, masu raunin ƙwaƙwalwa da parsing mai lalata, haɗari ne na tsaro wanda ba za a iya yarda da shi ba. NoyaLib yanayin halittu ne na pure-Rust, mara unsafe na YAML 1.2: 100% spec compliance a fadin dukan gwaje-gwajen 406 na hukuma, lossless Concrete Syntax Tree (CST) wanda ke kiyaye sharhin da sarari, da JSON Schema validation a ciki. Sakamakon shine YAML wanda aka sake fasalin a matsayin sashin sarrafa tsari mai amintacce, mai aminci, kuma mai isa ga wakilai.
 
 ## Manyan abubuwan ɗauka
 
 - **Tsari shine lambar samarwa.** Fayil ɗin YAML guda ɗaya mai lalacewa zai iya saita ƙungiyoyin tsaro na cloud-native ko izinin wakilin AI ba daidai ba. NoyaLib yana ɗaukar YAML a matsayin tsari mai mahimmanci.
-- **Ƙirar mara unsafe.** An gina shi gaba ɗaya cikin safe Rust tare da sifili na `unsafe` blocks, NoyaLib yana kawar da raunin tsaron ƙwaƙwalwa — buffer overflows, remote code execution — a cikin laushin parsing na asali.
+- **Ƙirar mara unsafe.** An gina shi gaba ɗaya cikin safe Rust tare da sifili na `unsafe` blocks, NoyaLib yana kawar da raunin tsaron ƙwaƙwalwa (buffer overflows, remote code execution) a cikin laushin parsing na asali.
 - **Cikakken 406/406 spec compliance.** Yana tabbatar da tsarin tsarukan cikin lissafi, yana kawar da bambance-bambancen parsing da motsi tsakanin yanayin staging da samarwa.
 - **Lossless Concrete Syntax Tree.** Ba kamar parsers na gado waɗanda ke jefar da sharhi da tsari ba, NoyaLib yana kiyaye sarari da bayanan kula, yana ba da damar refactoring mai aminci, na atomatik ta wakilan AI.
 - **Darajar fiduciary a matakin hukumar.** Yana danganta amincin tsari da [DORA Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) da ma'aunin babban birnin haɗarin aiki na [Basel III](https://www.bis.org/bcbs/publ/d424.htm), kai tsaye yana kare manyan manajoji daga alhakin kansu.
@@ -129,12 +129,12 @@ A Yuni 2026, kayan aikin IT na kamfanoni sun rabu ƙwarai kuma sun fi karuwa ta 
 
 YAML ya zama, a hankali, harshen tsari mai ɗauke da nauyi don dukan tarin injiniyancin software. Yana ɗaukar bututun continuous-integration (CI) waɗanda ke tara abubuwan samarwa, manifests na [Kubernetes](https://kubernetes.io/docs/concepts/overview/) waɗanda ke daidaita clusters na duniya na cloud-native, da schemas na server na [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) waɗanda ke ba wakilan AI na cikin gida izinin aiwatar da ayyukan cikin gida.
 
-Parsers na gado na YAML — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — suna ɗauke da haɗari biyu na tsari:
+Parsers na gado na YAML: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): suna ɗauke da haɗari biyu na tsari:
 
-1. **Raunin tilastawa-nau'i (matsalar "Norway").** Parsers na gado akai-akai suna tilasta strings marasa quoted (lambar ƙasa `NO` zuwa boolean `false`, `yes`/`no` haka kuma) — duba [YAML 1.1 vs 1.2 boolean tag](https://yaml.org/type/bool.html) — yana haifar da gazawar tsarin mai mahimmanci ko saituna marasa daidai na tsaro na shiru.
+1. **Raunin tilastawa-nau'i (matsalar "Norway").** Parsers na gado akai-akai suna tilasta strings marasa quoted (lambar ƙasa `NO` zuwa boolean `false`, `yes`/`no` haka kuma): duba [YAML 1.1 vs 1.2 boolean tag](https://yaml.org/type/bool.html): yana haifar da gazawar tsarin mai mahimmanci ko saituna marasa daidai na tsaro na shiru.
 2. **Cin amfani na tsaron ƙwaƙwalwa.** Parsers masu duhu da aka rubuta a C/C++ suna fama da memory-leak da buffer-overflow exploits, waɗanda zasu iya haifar da remote code execution (RCE) akan servers na asali na ginawa.
 
-[NoyaLib](https://github.com/sebastienrousseau/noyalib) yana magance waɗannan ƙalubalen. Yanayin halittu ne na pure-Rust, mara unsafe na YAML 1.2 parsing da validation. Ta hanyar samun cikakken 406/406 spec compliance da aiwatar da JSON Schema validation kai tsaye yayin parse, NoyaLib yana ba da babban **Return on Resilience (RoR)** — yana hana lokacin sauke saboda tsari kuma yana tabbatar da jerin samar da software na matakin kuɗi.
+[NoyaLib](https://github.com/sebastienrousseau/noyalib) yana magance waɗannan ƙalubalen. Yanayin halittu ne na pure-Rust, mara unsafe na YAML 1.2 parsing da validation. Ta hanyar samun cikakken 406/406 spec compliance da aiwatar da JSON Schema validation kai tsaye yayin parse, NoyaLib yana ba da babban **Return on Resilience (RoR)**: yana hana lokacin sauke saboda tsari kuma yana tabbatar da jerin samar da software na matakin kuɗi.
 
 ## 02. Tabaron Gine-ginen NoyaLib na 2026
 
@@ -166,12 +166,12 @@ Don kiyaye cikakken tsaro a fadin haɓakawa da gidan ayyuka, Chief Information S
 
 ## 04. Karya na Parsing na Tsari mai Duhu
 
-Babban rauni a ayyukan cloud-native shine *parsing mai duhu* — amfani da parsers waɗanda ke jefar da metadata na tsari (sharhi, whitespace, tsarin takarda) ko cikin shiru suna tilasta nau'i yayin tarawa. Halayyar tana gabatar da haɗari biyu masu tsanani na tsaro:
+Babban rauni a ayyukan cloud-native shine *parsing mai duhu*: amfani da parsers waɗanda ke jefar da metadata na tsari (sharhi, whitespace, tsarin takarda) ko cikin shiru suna tilasta nau'i yayin tarawa. Halayyar tana gabatar da haɗari biyu masu tsanani na tsaro:
 
 1. **Refactoring mai lalata.** Lokacin da mataimakin lambar AI ko kayan aikin refactoring na atomatik ya sabunta manifest na turawa, parsers na gargajiya suna jefar da sharhin mai haɓakawa da tsari, suna lalata yanayin da ake buƙata don bita na mutum da kuma binciken bayan-lamarin.
 2. **Bambance-bambancen parsing.** Idan yanayin staging yana amfani da parser na Python kuma samarwa tana gudanar da parser na C, bambance-bambance masu ƙanƙanta a cikin YAML 1.2 spec compliance zasu iya haifar da manifest na staging mai inganci ya gaza ko ya nuna hali daban a cikin samarwa, yana ƙirƙirar raunin tsaro na ɓoye.
 
-NoyaLib's **lossless Concrete Syntax Tree (CST)** yana magance wannan. Yana kiyaye kowane sarari, sharhi, da layin takarda yayin madaurar parse-and-serialise. Mataimakan AI na atomatik zasu iya gyaggyara, refactor, da yin commit fayilolin tsari yayin da suke kiyaye 100% na bayanan kula da aka rubuta da hannu — cikakken alamar audit.
+NoyaLib's **lossless Concrete Syntax Tree (CST)** yana magance wannan. Yana kiyaye kowane sarari, sharhi, da layin takarda yayin madaurar parse-and-serialise. Mataimakan AI na atomatik zasu iya gyaggyara, refactor, da yin commit fayilolin tsari yayin da suke kiyaye 100% na bayanan kula da aka rubuta da hannu: cikakken alamar audit.
 
 ## 05. Ƙira Bututun Tsari na AI Mai Iyaka
 
@@ -212,11 +212,11 @@ Tsaron tsari da amincin jerin samar da software fifikon hukumar ne masu mahimman
 
 ### Banki masu Mahimmanci na Tsarin Duniya (G-SIBs)
 
-G-SIBs suna sarrafa dubban microservices da bututun turawa a cikin hukumomi da yawa. Babban ƙalubalensu shi ne kiyaye daidaiton tsari da hana motsin tsaro a fadin manyan ɗakunan cloud-native. Daidaitawa akan tarin Rust mai aminci na YAML kamar NoyaLib yana ba da garantin cewa duka manifests na Kubernetes, bututun CI/CD, da manufofin tsaro ana parse su kuma ana tabbatar da su a ƙarƙashin tsari guda mai aminci na ƙwaƙwalwa — yana kawar da haɗarin tsare-tsare "snowflake" marasa audited.
+G-SIBs suna sarrafa dubban microservices da bututun turawa a cikin hukumomi da yawa. Babban ƙalubalensu shi ne kiyaye daidaiton tsari da hana motsin tsaro a fadin manyan ɗakunan cloud-native. Daidaitawa akan tarin Rust mai aminci na YAML kamar NoyaLib yana ba da garantin cewa duka manifests na Kubernetes, bututun CI/CD, da manufofin tsaro ana parse su kuma ana tabbatar da su a ƙarƙashin tsari guda mai aminci na ƙwaƙwalwa: yana kawar da haɗarin tsare-tsare "snowflake" marasa audited.
 
 ### Banki na ma'amala da na kamfanoni
 
-Banki na ma'amala suna sarrafa ƙofofin biya masu mahimmanci da tsarin tsabtacewa na babba. Tabbatar da cikakken tsaro na lamba da tsari da aka turawa zuwa waɗannan yanayin samarwa buƙata ce ta doka da ba za a iya tattaunawa ba. Haɗa NoyaLib yana ba da garantin cewa jerin samar da software ya cika audited, lossless, kuma yana da kariya daga raunin parsing — sarrafawa wanda ke taswira cikakke zuwa DORA Article 6 da [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) section 6.
+Banki na ma'amala suna sarrafa ƙofofin biya masu mahimmanci da tsarin tsabtacewa na babba. Tabbatar da cikakken tsaro na lamba da tsari da aka turawa zuwa waɗannan yanayin samarwa buƙata ce ta doka da ba za a iya tattaunawa ba. Haɗa NoyaLib yana ba da garantin cewa jerin samar da software ya cika audited, lossless, kuma yana da kariya daga raunin parsing: sarrafawa wanda ke taswira cikakke zuwa DORA Article 6 da [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) section 6.
 
 ### Banki na yanki da na ƙanana
 
@@ -236,16 +236,16 @@ Don tabbatar da jerin samar da software da kare endpoints daga raunin tsari, man
 ## 09. Tambayoyin Akai-akai
 
 **Menene NoyaLib kuma me yasa ake amfani da shi don YAML parsing?**
-NoyaLib parser ne na YAML 1.2 mai buɗewa, pure-Rust, mara unsafe. Yana samun 100% spec compliance a fadin tsarin gwaji-406 na hukuma, yana tilasta tsauraran validation na [JSON Schema](https://json-schema.org/) yayin parsing, kuma yana fallasa WASM da [MCP](https://modelcontextprotocol.io/) bindings — yana sa shi ya zama tarin Rust mai aminci na YAML don wakilan AI, Kubernetes, da tsarin kuɗi.
+NoyaLib parser ne na YAML 1.2 mai buɗewa, pure-Rust, mara unsafe. Yana samun 100% spec compliance a fadin tsarin gwaji-406 na hukuma, yana tilasta tsauraran validation na [JSON Schema](https://json-schema.org/) yayin parsing, kuma yana fallasa WASM da [MCP](https://modelcontextprotocol.io/) bindings: yana sa shi ya zama tarin Rust mai aminci na YAML don wakilan AI, Kubernetes, da tsarin kuɗi.
 
 **Me yasa ƙirar mara unsafe ke da mahimmanci ga YAML parsing?**
-Raunin tsaron ƙwaƙwalwa — buffer overflows, use-after-free — a cikin parsers na gado da aka rubuta a C/C++ na iya haifar da remote code execution akan servers na asali na ginawa. Ƙirar pure-Rust ta NoyaLib tare da [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) tana kawar da waɗannan raunuka a cikin lissafi yayin tarawa.
+Raunin tsaron ƙwaƙwalwa (buffer overflows, use-after-free) a cikin parsers na gado da aka rubuta a C/C++ na iya haifar da remote code execution akan servers na asali na ginawa. Ƙirar pure-Rust ta NoyaLib tare da [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) tana kawar da waɗannan raunuka a cikin lissafi yayin tarawa.
 
 **Menene lossless Concrete Syntax Tree (CST) kuma me yasa yake da mahimmanci?**
-Parsers na gargajiya suna jefar da sharhi da tsari, suna sa gyare-gyare na atomatik ta wakilan AI su zama masu lalata. Lossless Concrete Syntax Tree na NoyaLib yana kiyaye kowane sharhi, sarari, da layin takarda — don haka mataimakan AI na iya gyaggyara da refactor fayilolin tsari cikin aminci yayin da suke kiyaye yanayin mai haɓakawa, binciken bayan-lamarin, da alamar audit gabaki ɗaya.
+Parsers na gargajiya suna jefar da sharhi da tsari, suna sa gyare-gyare na atomatik ta wakilan AI su zama masu lalata. Lossless Concrete Syntax Tree na NoyaLib yana kiyaye kowane sharhi, sarari, da layin takarda: don haka mataimakan AI na iya gyaggyara da refactor fayilolin tsari cikin aminci yayin da suke kiyaye yanayin mai haɓakawa, binciken bayan-lamarin, da alamar audit gabaki ɗaya.
 
 **Yaya NoyaLib ya yi taswira zuwa DORA, BCBS 239, da Basel III?**
-DORA Article 5 yana sanya alhakin haɗarin ICT akan hukumar; BCBS 239 yana buƙatar sarrafa ingancin bayanai akan bayar da rahoton haɗari; Basel III yana sanya haraji akan babban birnin haɗarin aiki. NoyaLib yana ba da laushin parse mai tabbatar da schema, mai aminci na ƙwaƙwalwa wanda waɗannan ƙa'idodi suka buƙata don tsari a matsayin lambar — yana sa taswirar doka ta zama mai sauƙi kuma cajin babban birnin haɗarin aiki ya zama ƙarami.
+DORA Article 5 yana sanya alhakin haɗarin ICT akan hukumar; BCBS 239 yana buƙatar sarrafa ingancin bayanai akan bayar da rahoton haɗari; Basel III yana sanya haraji akan babban birnin haɗarin aiki. NoyaLib yana ba da laushin parse mai tabbatar da schema, mai aminci na ƙwaƙwalwa wanda waɗannan ƙa'idodi suka buƙata don tsari a matsayin lambar: yana sa taswirar doka ta zama mai sauƙi kuma cajin babban birnin haɗarin aiki ya zama ƙarami.
 
 ## 10. Nassoshi
 

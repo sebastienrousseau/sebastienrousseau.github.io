@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, alamat terstruktur, CBPR+, produk data pembayaran, kode tujuan pembayaran, treasury korporat, rekonsiliasi, penyaringan sanksi, deteksi penipuan"
 language: "id"
-excerpt: "ISO 20022 pasca-migrasi bukan penutupan proyek — ini adalah awal peluang produk data. Alamat terstruktur, kode tujuan, detail faktur, dan peristiwa status yang kaya menjadi produk rekonsiliasi, penipuan, likuiditas, dan kepatuhan. Pertanyaan 2026 adalah disiplin desain: data pembayaran mana yang membawa alur kerja klien mana, dengan harga untuk korporat mana."
+excerpt: "ISO 20022 pasca-migrasi bukan penutupan proyek: ini adalah awal peluang produk data. Alamat terstruktur, kode tujuan, detail faktur, dan peristiwa status yang kaya menjadi produk rekonsiliasi, penipuan, likuiditas, dan kepatuhan. Pertanyaan 2026 adalah disiplin desain: data pembayaran mana yang membawa alur kerja klien mana, dengan harga untuk korporat mana."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "id_ID"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Cetak biru produk ISO 20022 2026 — alamat terstruktur, kode tujuan, informasi pengiriman yang diperkaya, rekonsiliasi, penyaringan sanksi, perbaikan pembayaran, dan analitik treasury."
+item_description: "Cetak biru produk ISO 20022 2026: alamat terstruktur, kode tujuan, informasi pengiriman yang diperkaya, rekonsiliasi, penyaringan sanksi, perbaikan pembayaran, dan analitik treasury."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Cetak biru produk ISO 20022 2026 — alamat terstruktur, kode tujuan, informasi pengiriman yang diperkaya, rekonsiliasi, penyaringan sanksi, perbaikan pembayaran, dan analitik treasury."
+twitter_description: "Cetak biru produk ISO 20022 2026: alamat terstruktur, kode tujuan, informasi pengiriman yang diperkaya, rekonsiliasi, penyaringan sanksi, perbaikan pembayaran, dan analitik treasury."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 pasca-migrasi bukan penutupan proyek — ini adalah awal peluang produk data. Alamat terstruktur, kode tujuan, detail faktur, pesan investigasi, dan peristiwa status yang kaya menjadi produk rekonsiliasi, penipuan, likuiditas, kepatuhan, dan analitik yang akan dibayar korporat dengan premium. Pertanyaan strategis 2026 bagi bank adalah disiplin desain: produk data pembayaran mana yang membawa alur kerja klien mana, kendali mana yang berjalan pada kecepatan alur kerja, dan bagaimana memberi harga pada orkestrasi tersebut. Bank yang memperlakukan ISO 20022 sebagai migrasi yang selesai kehilangan dividen data; bank yang memperlakukannya sebagai platform produk akan menggandakannya.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 pasca-migrasi bukan penutupan proyek: ini adalah awal peluang produk data. Alamat terstruktur, kode tujuan, detail faktur, pesan investigasi, dan peristiwa status yang kaya menjadi produk rekonsiliasi, penipuan, likuiditas, kepatuhan, dan analitik yang akan dibayar korporat dengan premium. Pertanyaan strategis 2026 bagi bank adalah disiplin desain: produk data pembayaran mana yang membawa alur kerja klien mana, kendali mana yang berjalan pada kecepatan alur kerja, dan bagaimana memberi harga pada orkestrasi tersebut. Bank yang memperlakukan ISO 20022 sebagai migrasi yang selesai kehilangan dividen data; bank yang memperlakukannya sebagai platform produk akan menggandakannya.</p>
 <p class="post-lead-heading"><strong>Poin-poin utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Dividen data itu nyata.</strong> Alamat terstruktur + kode tujuan + detail informasi pengiriman + peristiwa status yang kaya merupakan substrat komersial, bukan sekadar bidang kepatuhan.</li>
-  <li><strong>Produk di atas migrasi.</strong> Setelah 20022 berjalan, pertanyaan beralih dari "apakah kita sudah bermigrasi" menjadi "produk data apa yang sudah kita bangun" — rekonsiliasi, sinyal penipuan, perkiraan likuiditas, bukti kepatuhan.</li>
-  <li><strong>Waktu nyata adalah pembuka kunci.</strong> Data 20022 hanya memberikan nilai jika mengalir pada kecepatan alur kerja ke dalam pengambilan keputusan — laporan batch menyia-nyiakan investasi data terstruktur.</li>
+  <li><strong>Produk di atas migrasi.</strong> Setelah 20022 berjalan, pertanyaan beralih dari "apakah kita sudah bermigrasi" menjadi "produk data apa yang sudah kita bangun": rekonsiliasi, sinyal penipuan, perkiraan likuiditas, bukti kepatuhan.</li>
+  <li><strong>Waktu nyata adalah pembuka kunci.</strong> Data 20022 hanya memberikan nilai jika mengalir pada kecepatan alur kerja ke dalam pengambilan keputusan: laporan batch menyia-nyiakan investasi data terstruktur.</li>
   <li><strong>Premium ada pada orkestrasi.</strong> Bank yang merutekan data yang diperkaya 20022 melalui satu lapisan orkestrasi mengalahkan harga bank yang hanya mengirim CSV.</li>
   <li><strong>Fragmentasi adalah musuh.</strong> Silo per-rail / per-produk kehilangan kecerdasan lintas-rail yang dirancang 20022 untuk diaktifkan.</li>
 </ul>

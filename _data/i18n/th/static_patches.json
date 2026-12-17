@@ -1,5 +1,5 @@
 {
-  "_comment": "Thai static patches — DRAFT pending native review.",
+  "_comment": "Thai static patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, เสียง และโมเดลคำพูด — และวิธีที่กำลังออกแบบใหม่ของการดำเนินงานธนาคาร การดูแลลูกค้า และวิศวกรรมผลิตภัณฑ์ในสถาบันชั้นนำ</p>"
+      "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, เสียง และโมเดลคำพูด: และวิธีที่กำลังออกแบบใหม่ของการดำเนินงานธนาคาร การดูแลลูกค้า และวิศวกรรมผลิตภัณฑ์ในสถาบันชั้นนำ</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,7 +162,7 @@
       ">การเข้ารหัสแบบโฮโมมอร์ฟิกเต็มรูปแบบปฏิวัติความปลอดภัยของข้อมูลในธนาคารและบริการการเงินอย่างไร พร้อมปกป้องความเป็นส่วนตัวจากภัยคุกคามในยุคควอนตัม<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">บทวิเคราะห์งานวิจัย MM1 ของ Apple ว่าด้วยโมเดลภาษาขนาดใหญ่แบบมัลติโมดัล: สถาปัตยกรรม กลยุทธ์การฝึกล่วงหน้า และความสามารถที่เกิดขึ้นใหม่<"
     ],
     [
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>มีสองแนวทางที่ดำเนินไปพร้อมกัน <strong>เอกสารเชิงนโยบายสำหรับอุตสาหกรรม</strong> ซึ่งจัดทำให้องค์กรอย่าง Emerging Payments Association Asia (EPAA) ศึกษาการเปลี่ยนแปลงเชิงโครงสร้างในโครงสร้างพื้นฐานการชำระเงิน — ล่าสุดคือผลกระทบของการประมวลผลควอนตัมที่มีนัยสำคัญทางการเข้ารหัสต่อรางการชำระดุลรายใหญ่และแบบทันที ส่วน <strong>รายงานการวิจัยประยุกต์</strong> มุ่งไปที่หัวข้อทางเทคนิคที่เฉพาะเจาะจง (เช่น การรู้จำเสียงพูดแบบเรียลไทม์ผ่าน Whisper + Metal Performance Shaders บน Apple Silicon) และเผยแพร่เป็นไฟล์ PDF ที่ซื้อแยกได้</p></section>"
+      "\\1<section class=\"qa-a\"><p>มีสองแนวทางที่ดำเนินไปพร้อมกัน <strong>เอกสารเชิงนโยบายสำหรับอุตสาหกรรม</strong> ซึ่งจัดทำให้องค์กรอย่าง Emerging Payments Association Asia (EPAA) ศึกษาการเปลี่ยนแปลงเชิงโครงสร้างในโครงสร้างพื้นฐานการชำระเงิน: ล่าสุดคือผลกระทบของการประมวลผลควอนตัมที่มีนัยสำคัญทางการเข้ารหัสต่อรางการชำระดุลรายใหญ่และแบบทันที ส่วน <strong>รายงานการวิจัยประยุกต์</strong> มุ่งไปที่หัวข้อทางเทคนิคที่เฉพาะเจาะจง (เช่น การรู้จำเสียงพูดแบบเรียลไทม์ผ่าน Whisper + Metal Performance Shaders บน Apple Silicon) และเผยแพร่เป็นไฟล์ PDF ที่ซื้อแยกได้</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>ได้ — พิจารณาเป็นราย ๆ ไปและคัดเลือก งานที่รับจ้างจัดทำครอบคลุมการชำระเงินรายใหญ่ การย้ายสู่ ISO 20022 การเข้ารหัสหลังควอนตัมสำหรับบริการทางการเงิน และปัญญาประดิษฐ์ประยุกต์ในธนาคาร การเข้าร่วมการประชุมอุตสาหกรรม เวทีธนาคารกลาง และการหารือกับผู้กำกับดูแลจะพิจารณาเป็นราย ๆ ไป กรุณาใช้ <a href=\"/th/tit-to/\">แบบฟอร์มติดต่อ</a> โดยระบุหัวข้อ กลุ่มผู้ฟัง และกรอบเวลา</p></section>"
+      "\\1<section class=\"qa-a\"><p>ได้: พิจารณาเป็นราย ๆ ไปและคัดเลือก งานที่รับจ้างจัดทำครอบคลุมการชำระเงินรายใหญ่ การย้ายสู่ ISO 20022 การเข้ารหัสหลังควอนตัมสำหรับบริการทางการเงิน และปัญญาประดิษฐ์ประยุกต์ในธนาคาร การเข้าร่วมการประชุมอุตสาหกรรม เวทีธนาคารกลาง และการหารือกับผู้กำกับดูแลจะพิจารณาเป็นราย ๆ ไป กรุณาใช้ <a href=\"/th/tit-to/\">แบบฟอร์มติดต่อ</a> โดยระบุหัวข้อ กลุ่มผู้ฟัง และกรอบเวลา</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>บทความและบันทึกการวิจัยใหม่จะประกาศครั้งแรกผ่าน <a href=\"/th/rss.xml\">ฟีด RSS</a> ของเว็บไซต์และจดหมายข่าว <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> ซึ่งครอบคลุมการเข้ารหัสหลังควอนตัม นโยบายธนาคารกลาง และแผนการย้ายของสคีมการชำระเงินหลัก ไม่มีสแปม — มีแต่สิ่งใหม่</p></section>"
+      "\\1<section class=\"qa-a\"><p>บทความและบันทึกการวิจัยใหม่จะประกาศครั้งแรกผ่าน <a href=\"/th/rss.xml\">ฟีด RSS</a> ของเว็บไซต์และจดหมายข่าว <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a> ซึ่งครอบคลุมการเข้ารหัสหลังควอนตัม นโยบายธนาคารกลาง และแผนการย้ายของสคีมการชำระเงินหลัก ไม่มีสแปม: มีแต่สิ่งใหม่</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>ได้ โดยใช้ความระมัดระวังตามปกติ ไลบรารีเหล่านี้เป็นงานโอเพนซอร์สอิสระ ไม่ใช่ผลิตภัณฑ์ที่อยู่ภายใต้การกำกับดูแล กรุณาใช้กระบวนการตามปกติของคุณสำหรับห่วงโซ่อุปทาน ความมั่นคง และการทบทวนการพึ่งพา — vendoring ผ่านมิเรอร์ภายในองค์กร การตรวจ SBOM การตรึงที่ Git SHA หรือลายนิ้วมือเชิงการเข้ารหัส — ก่อนนำไปใช้งานจริงบนโครงสร้างพื้นฐานการชำระเงิน</p></section>"
+      "\\1<section class=\"qa-a\"><p>ได้ โดยใช้ความระมัดระวังตามปกติ ไลบรารีเหล่านี้เป็นงานโอเพนซอร์สอิสระ ไม่ใช่ผลิตภัณฑ์ที่อยู่ภายใต้การกำกับดูแล กรุณาใช้กระบวนการตามปกติของคุณสำหรับห่วงโซ่อุปทาน ความมั่นคง และการทบทวนการพึ่งพา, vendoring ผ่านมิเรอร์ภายในองค์กร การตรวจ SBOM การตรึงที่ Git SHA หรือลายนิ้วมือเชิงการเข้ารหัส, ก่อนนำไปใช้งานจริงบนโครงสร้างพื้นฐานการชำระเงิน</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

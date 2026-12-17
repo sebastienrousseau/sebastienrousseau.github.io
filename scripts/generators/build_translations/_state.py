@@ -25,9 +25,9 @@ import _site_nav
 PUBLIC = Path("public")
 BASE = "https://sebastienrousseau.com"
 
-_DATED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-")
+DATED_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-")
 
-# Lang-parametric globals — rebound per-language by ``bind_lang()``
+# Lang-parametric globals: rebound per-language by ``bind_lang()``
 # before the render functions are called.
 LANG_CODE = "fr"
 LANG_BCP47 = "fr-FR"
@@ -47,7 +47,7 @@ def fr_slug(en_slug: str) -> str:
     return EN_TO_FR.get(en_slug, en_slug)
 
 
-# French UI strings — body-text labels for inline article chrome,
+# French UI strings: body-text labels for inline article chrome,
 # sourced from _data/i18n/<lang>/labels.json. Kept as a frozen alias so
 # any external code that imported I18N_FR keeps working through Phase
 # 6a; Phase 6b will move the consumers to read by lang_code directly.
@@ -57,7 +57,7 @@ I18N_FR: dict[str, str] = _lang_registry.load_labels("fr")
 @functools.cache
 def _is_rtl(code: str) -> bool:
     """Return True if ``code`` is an RTL language (per
-    ``_lang_registry.LANGUAGES``). Cached — the registry is immutable
+    ``_lang_registry.LANGUAGES``). Cached: the registry is immutable
     for the lifetime of a build, and this is called for every page."""
     return any(lg.code == code and lg.rtl for lg in _lang_registry.LANGUAGES)
 
@@ -69,7 +69,7 @@ def _is_current_rtl() -> bool:
 
 # Comprehensive chrome-string translations. Applied to every French page
 # after the rendered English shell is forked. Each entry is a (regex,
-# replacement) pair — anchored to its HTML context so it can't match
+# replacement) pair: anchored to its HTML context so it can't match
 # the same English word inside article body content.
 CHROME_PATCHES: list[tuple[str, str]] = [
     *_site_nav.chrome_patches("fr"),
@@ -145,7 +145,7 @@ _EN_MONTH_TO_FR: dict[str, str] = dict(_LANG_MONTHS["fr"])  # rebound per-lang
 STATIC_SLUG_FR: dict[str, str] = _lang_registry.load_slugs("fr")["static"]
 STATIC_SLUG_EN: dict[str, str] = {v: k for k, v in STATIC_SLUG_FR.items()}
 
-# Takeaway-aside labels — sourced from
+# Takeaway-aside labels: sourced from
 # _data/i18n/<lang>/takeaway_labels.json. Kept as a frozen alias so
 # legacy consumers keep working through Phase 6b.
 TAKEAWAY_LABELS_EN_TO_FR: dict[str, str] = _lang_registry.load_takeaway_labels("fr")
@@ -246,7 +246,7 @@ def bind_lang(code: str) -> None:
     _EN_TITLE_TO_FR_MAP_CACHE = None
     # Swap month-name map to the current language so localize_en_dates
     # emits the right month form (FR "novembre", DE "November", …).
-    # Languages without a month glossary get an EMPTY map — that makes
+    # Languages without a month glossary get an EMPTY map: that makes
     # localize_en_dates() a no-op for them, keeping the English month
     # names. Falling back to the FR table here is what stamped French
     # dates ("4 juin 2026") onto every other locale's topic pages.

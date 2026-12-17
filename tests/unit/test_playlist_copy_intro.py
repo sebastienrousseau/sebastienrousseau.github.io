@@ -4,14 +4,14 @@
 """``_playlist_copy.INTRO_PARAGRAPHS`` must mirror ``_posts/playlists.md``.
 
 The /playlists/ intro is authored as the markdown body of
-``_posts/playlists.md`` — that is what the generator renders. The same
+``_posts/playlists.md``: that is what the generator renders. The same
 three paragraphs are mirrored in ``scripts/lib/_playlist_copy.py`` so
 the translation pipeline knows the exact strings to swap out of the
 forked English page.
 
 Two copies of the same prose drift. When they do, the swap silently
 misses and every localized /playlists/ page keeps the English intro
-while the rest of the body is translated — the exact failure this
+while the rest of the body is translated: the exact failure this
 mirror exists to prevent. This test fails first instead.
 """
 

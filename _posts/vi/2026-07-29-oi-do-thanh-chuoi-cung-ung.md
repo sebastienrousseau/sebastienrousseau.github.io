@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Chỉ định, không phải tự đánh giá.</strong> Cơ quan có thẩm quyền xác định tổ chức nào phải thực hiện TLPT, dựa trên tầm quan trọng hệ thống, quy mô và hồ sơ rủi ro ICT. Doanh nghiệp siêu nhỏ nằm ngoài. Bạn không tự đăng ký tham gia, và cũng không thể lặng lẽ rút lui.</li>
   <li><strong>Thị trường nhà cung cấp mới là ràng buộc.</strong> Article 27 đặt ra yêu cầu về công nhận hoặc bộ quy tắc ứng xử chính thức, một báo cáo đảm bảo độc lập, và bảo hiểm trách nhiệm nghề nghiệp bao gồm cả hành vi sai trái và sơ suất. Đó là một nhóm nhỏ, còn mọi tổ chức được chỉ định trong Liên minh đều chạy trên cùng một đồng hồ ba năm.</li>
-  <li><strong>Đội đỏ nội bộ không gánh nổi chương trình.</strong> Họ được phép thực hiện tối đa hai trong mỗi ba bài kiểm thử, với điều kiện được cơ quan giám sát chấp thuận và kiểm soát xung đột lợi ích — và tình báo mối đe dọa vẫn phải đến từ bên ngoài tổ chức.</li>
+  <li><strong>Đội đỏ nội bộ không gánh nổi chương trình.</strong> Họ được phép thực hiện tối đa hai trong mỗi ba bài kiểm thử, với điều kiện được cơ quan giám sát chấp thuận và kiểm soát xung đột lợi ích: và tình báo mối đe dọa vẫn phải đến từ bên ngoài tổ chức.</li>
   <li><strong>Chức năng trọng yếu thuê ngoài của bạn nằm trong phạm vi kiểm thử.</strong> Khi một chức năng trọng yếu hoặc quan trọng phụ thuộc vào nhà cung cấp ICT bên thứ ba, nhà cung cấp đó có thể bị kéo vào bài kiểm thử. Hợp đồng phải cho phép điều đó trước cuộc thảo luận xác định phạm vi kiểm thử, chứ không phải sau.</li>
 </ul>
 <p class="post-lead-related"><strong>Đọc thêm:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Chỉ số Chống chịu Ngân hàng năm 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, Đạo luật AI của EU và chủ quyền dữ liệu</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Tóm lược điều hành**
 >
 > - **Chế độ này nay đã được quy định chi tiết, không còn là phác thảo.** Commission Delegated Regulation (EU) 2025/1190, công bố trên Công báo ngày 18 tháng 6 năm 2025, bổ sung cho Article 26 của DORA bằng các tiêu chuẩn kỹ thuật quản lý bao trùm phạm vi kiểm thử, phương pháp, kết quả, việc sử dụng đơn vị kiểm thử nội bộ, và hợp tác giám sát bao gồm công nhận lẫn nhau giữa các Quốc gia Thành viên.
-> - **TIBER-EU là nền tảng.** Chế độ này được xây trên khung châu Âu về kiểm thử đội đỏ có đạo đức dựa trên tình báo mối đe dọa, nên tổ chức từng làm TIBER không bắt đầu từ con số không — nhưng tham gia TIBER là tự nguyện, còn đây thì không.
+> - **TIBER-EU là nền tảng.** Chế độ này được xây trên khung châu Âu về kiểm thử đội đỏ có đạo đức dựa trên tình báo mối đe dọa, nên tổ chức từng làm TIBER không bắt đầu từ con số không: nhưng tham gia TIBER là tự nguyện, còn đây thì không.
 > - **Ba năm là mức sàn, không phải kế hoạch.** Tổ chức được chỉ định kiểm thử ít nhất ba năm một lần trên các chức năng trọng yếu, và cơ quan có thẩm quyền có thể nâng hoặc hạ tần suất đó theo hồ sơ rủi ro của tổ chức.
-> - **Kiểm thử mới chỉ là một nửa sản phẩm bàn giao.** Một TLPT tạo ra bằng chứng phục vụ giám sát. Các hồ sơ — lập luận xác định phạm vi kiểm thử, tình báo mối đe dọa, tường thuật tấn công, khắc phục và kiểm thử lại — mới là đầu ra có giá trị, và chúng cần được dựng lên trong lúc diễn tập chứ không phải chắp vá về sau.
+> - **Kiểm thử mới chỉ là một nửa sản phẩm bàn giao.** Một TLPT tạo ra bằng chứng phục vụ giám sát. Các hồ sơ (lập luận xác định phạm vi kiểm thử, tình báo mối đe dọa, tường thuật tấn công, khắc phục và kiểm thử lại) mới là đầu ra có giá trị, và chúng cần được dựng lên trong lúc diễn tập chứ không phải chắp vá về sau.
 
 ## Điều gì thực sự thay đổi khi một bài kiểm thử trở thành TLPT
 
@@ -158,9 +158,9 @@ Tổ chức nào coi việc mua sắm đơn vị kiểm thử như một hoạt 
 
 Ngân hàng có năng lực tấn công trưởng thành đặt câu hỏi hợp lý rằng đội nội bộ có hấp thụ được việc này không. Một phần thôi.
 
-Đơn vị kiểm thử nội bộ được phép, với điều kiện cơ quan giám sát chấp thuận, nguồn lực đầy đủ và quản lý xung đột lợi ích — nhưng kèm hai giới hạn cứng. Cứ ba bài kiểm thử phải ký hợp đồng với đơn vị kiểm thử bên ngoài một lần, nên đội nội bộ chỉ bao được tối đa hai trong ba chu kỳ. Và nhà cung cấp tình báo mối đe dọa phải nằm ngoài tổ chức **trong mọi bài kiểm thử**, kể cả những bài do đội nội bộ thực hiện.
+Đơn vị kiểm thử nội bộ được phép, với điều kiện cơ quan giám sát chấp thuận, nguồn lực đầy đủ và quản lý xung đột lợi ích: nhưng kèm hai giới hạn cứng. Cứ ba bài kiểm thử phải ký hợp đồng với đơn vị kiểm thử bên ngoài một lần, nên đội nội bộ chỉ bao được tối đa hai trong ba chu kỳ. Và nhà cung cấp tình báo mối đe dọa phải nằm ngoài tổ chức **trong mọi bài kiểm thử**, kể cả những bài do đội nội bộ thực hiện.
 
-Quy tắc thứ hai mới là quy tắc đáng chú ý hơn, vì nó không thực sự nói về năng lực. Một bộ phận tình báo nội bộ biết kết luận nào sẽ gây bất tiện. Buộc tình báo phải đến từ bên ngoài là hàng phòng thủ mang tính cấu trúc trước một đội đỏ lặng lẽ chỉ kiểm thử những gì tổ chức vốn đã thoải mái để bị kiểm thử — chính là kiểu thất bại khiến một bài diễn tập trở nên trấn an thay vì cung cấp thông tin.
+Quy tắc thứ hai mới là quy tắc đáng chú ý hơn, vì nó không thực sự nói về năng lực. Một bộ phận tình báo nội bộ biết kết luận nào sẽ gây bất tiện. Buộc tình báo phải đến từ bên ngoài là hàng phòng thủ mang tính cấu trúc trước một đội đỏ lặng lẽ chỉ kiểm thử những gì tổ chức vốn đã thoải mái để bị kiểm thử: chính là kiểu thất bại khiến một bài diễn tập trở nên trấn an thay vì cung cấp thông tin.
 
 Hệ quả lập kế hoạch trên thực tế: xây năng lực nội bộ cho những chu kỳ nó phục vụ được, nhưng coi tình báo bên ngoài là một khoản chi thường trực chứ không phải khoản chi định kỳ.
 
@@ -172,7 +172,7 @@ Với một ngân hàng bán buôn, đó không phải chú thích cuối trang.
 
 1. **Hợp đồng có cho phép không?** Các điều khoản quyền kiểm thử viết cho đánh giá thông thường thường không tính đến một đội đỏ dẫn dắt bằng tình báo hoạt động trên môi trường sản xuất mà nhân sự vận hành của nhà cung cấp không được báo trước.
 2. **Ai gánh rủi ro nếu bài kiểm thử gây ra sự cố?** Giữa ngân hàng, đơn vị kiểm thử và nhà cung cấp, việc này cần được chốt bằng văn bản trước khi xác định phạm vi kiểm thử, chứ không phải đàm phán dưới sức ép thời gian khi cửa sổ kiểm thử đã đặt xong.
-3. **Nhà cung cấp có phục vụ được tất cả cùng lúc không?** Một nhà cung cấp tập trung phục vụ nhiều tổ chức được chỉ định sẽ đối mặt với chính nhu cầu đồng bộ mà thị trường đơn vị kiểm thử đang gặp — và họ không có nghĩa vụ ưu tiên bạn.
+3. **Nhà cung cấp có phục vụ được tất cả cùng lúc không?** Một nhà cung cấp tập trung phục vụ nhiều tổ chức được chỉ định sẽ đối mặt với chính nhu cầu đồng bộ mà thị trường đơn vị kiểm thử đang gặp: và họ không có nghĩa vụ ưu tiên bạn.
 
 Công việc soạn điều khoản có thời gian chuẩn bị dài hơn bản thân bài kiểm thử. Nó thuộc về mẫu hợp đồng gia hạn ngay từ bây giờ, vì cùng lý do và theo cùng logic như bất kỳ quyền tiếp cận phục vụ giám sát nào khác.
 
@@ -191,7 +191,7 @@ Ba cam kết tạo nên khác biệt giữa một bài diễn tập tạo ra b�
 ## Sổ tay vận hành
 
 1. **Xác định xem bạn có khả năng bị chỉ định hay không, và lập kế hoạch như thể bạn sẽ bị.** Thời gian chuẩn bị mua sắm đủ dài để việc chờ thông báo chính thức trở thành lựa chọn đắt đỏ.
-2. **Đưa việc mua sắm đơn vị kiểm thử vào kế hoạch ba năm, không phải lịch dự án.** Sàng lọc một danh sách nhà cung cấp theo các điều kiện tại Article 27 — công nhận hoặc tuân thủ bộ quy tắc, báo cáo đảm bảo, bảo hiểm trách nhiệm — từ rất lâu trước khi cần đến một cửa sổ kiểm thử.
+2. **Đưa việc mua sắm đơn vị kiểm thử vào kế hoạch ba năm, không phải lịch dự án.** Sàng lọc một danh sách nhà cung cấp theo các điều kiện tại Article 27 (công nhận hoặc tuân thủ bộ quy tắc, báo cáo đảm bảo, bảo hiểm trách nhiệm) từ rất lâu trước khi cần đến một cửa sổ kiểm thử.
 3. **Ký hợp đồng tình báo mối đe dọa bên ngoài như một thỏa thuận thường trực.** Nó bắt buộc trong mọi chu kỳ bất kể ai thực hiện bài kiểm thử, nên đây không phải chi phí biến đổi.
 4. **Sửa các điều khoản với bên thứ ba ngay trong quý này.** Quyền kiểm thử, nghĩa vụ tham gia, phân bổ rủi ro sự cố. Đây là hạng mục có thời gian chuẩn bị dài nhất trong tất cả những gì nêu ở đây, và nó không phải việc kỹ thuật.
 5. **Nâng độ chi tiết của dữ liệu đo từ xa phục vụ phát hiện trước bài diễn tập đầu tiên.** Hồ sơ bằng chứng chỉ tốt bằng đúng những gì đã được ghi lại trong lúc đội đỏ hoạt động.
@@ -202,7 +202,7 @@ Những tổ chức xử lý việc này một cách thoải mái không phải 
 ## Câu hỏi thường gặp
 
 **Mọi tổ chức chịu điều chỉnh của DORA đều phải thực hiện TLPT?**  
-Không. Cơ quan có thẩm quyền xác định các tổ chức buộc phải thực hiện, dựa trên tầm quan trọng hệ thống, quy mô và hồ sơ rủi ro ICT, và doanh nghiệp siêu nhỏ được loại trừ. Tổ chức không bị chỉ định vẫn chịu các yêu cầu kiểm thử khả năng chống chịu vận hành số nói chung của DORA — kỳ vọng không biến mất, chỉ có chế độ chính thức là không áp dụng.
+Không. Cơ quan có thẩm quyền xác định các tổ chức buộc phải thực hiện, dựa trên tầm quan trọng hệ thống, quy mô và hồ sơ rủi ro ICT, và doanh nghiệp siêu nhỏ được loại trừ. Tổ chức không bị chỉ định vẫn chịu các yêu cầu kiểm thử khả năng chống chịu vận hành số nói chung của DORA: kỳ vọng không biến mất, chỉ có chế độ chính thức là không áp dụng.
 
 **Tổ chức được chỉ định phải kiểm thử bao lâu một lần?**  
 Ít nhất ba năm một lần, bao trùm các chức năng trọng yếu hoặc quan trọng. Cơ quan có thẩm quyền có thể yêu cầu tần suất cao hơn hoặc thấp hơn tùy hồ sơ rủi ro và hoàn cảnh vận hành của tổ chức.
@@ -211,7 +211,7 @@ Không. Cơ quan có thẩm quyền xác định các tổ chức buộc phải 
 Được, tối đa hai trong mỗi ba bài kiểm thử, với điều kiện cơ quan giám sát chấp thuận, nguồn lực đầy đủ và quản lý xung đột lợi ích; cứ ba bài kiểm thử thì phải ký hợp đồng với đơn vị kiểm thử bên ngoài một lần. Tách biệt với điều đó, và trong mọi chu kỳ, nhà cung cấp tình báo mối đe dọa phải nằm ngoài tổ chức.
 
 **Nhà cung cấp thuê ngoài của chúng tôi có phải tham gia không?**  
-Họ có thể bị yêu cầu tham gia. Khi một chức năng trọng yếu hoặc quan trọng phụ thuộc vào nhà cung cấp ICT bên thứ ba, hệ thống của nhà cung cấp đó có thể rơi vào phạm vi kiểm thử và nhà cung cấp có thể bị yêu cầu tham gia — đó là lý do quyền kiểm thử và việc phân bổ rủi ro sự cố cần được chốt bằng hợp đồng từ trước.
+Họ có thể bị yêu cầu tham gia. Khi một chức năng trọng yếu hoặc quan trọng phụ thuộc vào nhà cung cấp ICT bên thứ ba, hệ thống của nhà cung cấp đó có thể rơi vào phạm vi kiểm thử và nhà cung cấp có thể bị yêu cầu tham gia: đó là lý do quyền kiểm thử và việc phân bổ rủi ro sự cố cần được chốt bằng hợp đồng từ trước.
 
 **Chúng tôi đã chạy các bài diễn tập TIBER-EU. Vậy có phải là đã tuân thủ?**  
 Bạn ở vị thế tốt, vì chế độ này được xây trên cùng một khung, nhưng hai thứ đó không tương đương. Tham gia TIBER là tự nguyện; nghĩa vụ theo DORA chịu giám sát, mang chu kỳ bắt buộc, và đi kèm các điều kiện cụ thể về đơn vị kiểm thử cùng cơ chế công nhận xuyên biên giới nêu trong các tiêu chuẩn kỹ thuật quản lý.

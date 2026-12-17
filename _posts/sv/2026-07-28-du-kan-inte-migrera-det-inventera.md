@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Du kan inte migrera det du inte kan inventera: CBOM-luckan i bankerna
 
-**Varje kvantsäker färdplan i banksektorn förutsätter en inventering som inte finns.** Planerna är skrivna, styrgrupperna sammanträder, styrkorten står på gult. Under alltihop ligger ett antagande om att någon, någonstans, kan ta fram en lista över varje ställe där banken utför en kryptografisk operation — vilken algoritm, vilken nyckellängd, vilket bibliotek, vilket certifikat, som löper ut när. Nästan inget institut kan det. NCSC:s första milstolpe är ingen migreringsmilstolpe: det är en milstolpe för **kartläggning och inventering**, med 2028 som slutdatum, och den är den enda ingen har kostnadsberäknat.
+**Varje kvantsäker färdplan i banksektorn förutsätter en inventering som inte finns.** Planerna är skrivna, styrgrupperna sammanträder, styrkorten står på gult. Under alltihop ligger ett antagande om att någon, någonstans, kan ta fram en lista över varje ställe där banken utför en kryptografisk operation: vilken algoritm, vilken nyckellängd, vilket bibliotek, vilket certifikat, som löper ut när. Nästan inget institut kan det. NCSC:s första milstolpe är ingen migreringsmilstolpe: det är en milstolpe för **kartläggning och inventering**, med 2028 som slutdatum, och den är den enda ingen har kostnadsberäknat.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Den första kvantsäkra deadlinen gäller kartläggning och inventering, inte migrering — NCSC förväntar sig en fullständig bild av de kryptografiska beroendena till 2028, före migreringsmilstolparna 2031 och 2035. Bankerna kan inte ta fram den ur det tillgångsregister som DORA redan tvingar dem att föra, eftersom registret redovisar servern, ägaren och kritikaliteten men inte algoritmen, nyckellängden, biblioteket eller certifikatets utgångsdatum. Cryptography Bill of Materials, numera en del av CycloneDX och standardiserad som ECMA-424, är den datamodell som saknas. Att behandla den som ett engångskalkylark för PQC i stället för som en löpande kontroll är misstaget som kommer att kosta 2031-milstolpen.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Den första kvantsäkra deadlinen gäller kartläggning och inventering, inte migrering: NCSC förväntar sig en fullständig bild av de kryptografiska beroendena till 2028, före migreringsmilstolparna 2031 och 2035. Bankerna kan inte ta fram den ur det tillgångsregister som DORA redan tvingar dem att föra, eftersom registret redovisar servern, ägaren och kritikaliteten men inte algoritmen, nyckellängden, biblioteket eller certifikatets utgångsdatum. Cryptography Bill of Materials, numera en del av CycloneDX och standardiserad som ECMA-424, är den datamodell som saknas. Att behandla den som ett engångskalkylark för PQC i stället för som en löpande kontroll är misstaget som kommer att kosta 2031-milstolpen.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Kartläggningen är den bindande restriktionen.</strong> NCSC:s vägledning lägger en fullständig bild av de kryptografiska beroendena till 2028, migrering av högsta prioritet till 2031 och färdigställande till 2035. NIST IR 8547 avvecklar RSA och ECC efter 2030 och förbjuder dem efter 2035. Den tekniska startsträckan är kortare än rubrikdatumet antyder.</li>
@@ -106,16 +106,16 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Ordningen är kartläggning, sedan agilitet, sedan migrering.** NCSC:s vägledning sätter en definierad kartläggningsmilstolpe 2028, migrering av högsta prioritet 2031 och färdigställande till 2035. Ett institut som börjar migrera innan det har inventerat kommer att migrera de system det råkar känna till.
 > - **Registret du har svarar inte på frågan du nu står inför.** DORA artikel 8 kräver att finansiella entiteter identifierar, klassificerar och dokumenterar IKT-tillgångar och kartlägger deras inbördes beroenden. Den kräver inte en enda kryptografisk egenskap, så ett register som uppfyller artikel 8 kan vara komplett och ändå oanvändbart för planering av kryptoagilitet.
-> - **Standarden finns redan.** Kryptografiska tillgångar — algoritmer med nyckelstorlek, läge och kurva; nycklar; certifikat; protokoll — kan representeras i CycloneDX, som är publicerad som ECMA-424. Det här är en schemafråga, inte en inköpsfråga.
+> - **Standarden finns redan.** Kryptografiska tillgångar: algoritmer med nyckelstorlek, läge och kurva; nycklar; certifikat; protokoll: kan representeras i CycloneDX, som är publicerad som ECMA-424. Det här är en schemafråga, inte en inköpsfråga.
 > - **Den svåraste fjärdedelen är inte din att skanna.** Hårdvarusäkerhetsmoduler, betalningsapparater, leverantörsinbäddade bibliotek och SaaS-leverantörer kan inte inventeras genom att rikta en skanner mot dem. Den delen av inventeringen byggs på avtalsreglerat intygande, och klausulen måste finnas innan färdplanen kan finnas.
 
 ## Deadlinen ingen har kostnadsberäknat
 
-Läs de publicerade migreringstidplanerna noga och ordningsföljden är entydig. National Cyber Security Centres färdplan placerar **kartläggning och inventering — en fullständig bild av vilka system och tjänster som är beroende av kryptografi — 2028**, migreringsarbetet med högsta prioritet **2031** och färdigställande i alla system, tjänster och produkter **2035**. NIST:s övergångsrapport, IR 8547, går på ett förenligt spår: kvantsårbara algoritmer för publik nyckel, däribland RSA och ECC, avvecklas efter **2030** och förbjuds efter **2035**.
+Läs de publicerade migreringstidplanerna noga och ordningsföljden är entydig. National Cyber Security Centres färdplan placerar **kartläggning och inventering, en fullständig bild av vilka system och tjänster som är beroende av kryptografi, 2028**, migreringsarbetet med högsta prioritet **2031** och färdigställande i alla system, tjänster och produkter **2035**. NIST:s övergångsrapport, IR 8547, går på ett förenligt spår: kvantsårbara algoritmer för publik nyckel, däribland RSA och ECC, avvecklas efter **2030** och förbjuds efter **2035**.
 
 De flesta bankprogram har tagit till sig 2035 som datumet. Det är fel ände av tidplanen att planera från.
 
-Två datum betyder långt mer. Det första är 2028, eftersom kartläggningen är indata till allt som ligger nedströms — du kan inte omfångsbestämma, kostnadsberäkna eller sekvensera en migrering mot en okänd nämnare. Det andra är 2030, eftersom "avvecklad" inte är ett mjukt ord i ett reglerat institut: det är punkten där fortsatt tillit till en algoritm blir ett beslut som någon måste skriva under.
+Två datum betyder långt mer. Det första är 2028, eftersom kartläggningen är indata till allt som ligger nedströms: du kan inte omfångsbestämma, kostnadsberäkna eller sekvensera en migrering mot en okänd nämnare. Det andra är 2030, eftersom "avvecklad" inte är ett mjukt ord i ett reglerat institut: det är punkten där fortsatt tillit till en algoritm blir ett beslut som någon måste skriva under.
 
 Mellan nu och 2028 ligger färre än trettio månader. Det är en, kanske två, budgetcykler för att bygga en förmåga de flesta institut inte har påbörjat.
 
@@ -123,7 +123,7 @@ Mellan nu och 2028 ligger färre än trettio månader. Det är en, kanske två, 
 
 Här kommer den del som överraskar folk. De flesta stora europeiska banker för redan en detaljerad, regelbundet granskad inventering av IKT-tillgångar, eftersom DORA tvingar dem till det.
 
-Artikel 8 i Regulation (EU) 2022/2554 kräver att finansiella entiteter identifierar, klassificerar och tillräckligt dokumenterar alla IKT-understödda affärsfunktioner, informationen och de IKT-tillgångar som stöder dem samt deras roller och beroenden i förhållande till IKT-risk — och kartlägger konfigurationen av dessa tillgångar och kopplingarna mellan dem, under löpande översyn.
+Artikel 8 i Regulation (EU) 2022/2554 kräver att finansiella entiteter identifierar, klassificerar och tillräckligt dokumenterar alla IKT-understödda affärsfunktioner, informationen och de IKT-tillgångar som stöder dem samt deras roller och beroenden i förhållande till IKT-risk: och kartlägger konfigurationen av dessa tillgångar och kopplingarna mellan dem, under löpande översyn.
 
 Det är en seriös inventering. Den har också fel form för det här problemet.
 
@@ -131,12 +131,12 @@ Det är en seriös inventering. Den har också fel form för det här problemet.
 
 | Fråga | IKT-tillgångsregister (DORA artikel 8) | Kryptografisk inventering (CBOM) |
 | ---- | ---- | ---- |
-| Vad är den här tillgången och vem äger den? | Ja — det är registrets kärna | Inte dess syfte |
-| Hur kritisk är den, och vad är den beroende av? | Ja — klassificering och kartläggning av inbördes beroenden | Ärvs från tillgångsregistret |
-| Vilka algoritmer använder den, och var? | **Nej** | Ja — per komponent, med nyckelstorlek, läge och kurva |
+| Vad är den här tillgången och vem äger den? | Ja: det är registrets kärna | Inte dess syfte |
+| Hur kritisk är den, och vad är den beroende av? | Ja: klassificering och kartläggning av inbördes beroenden | Ärvs från tillgångsregistret |
+| Vilka algoritmer använder den, och var? | **Nej** | Ja: per komponent, med nyckelstorlek, läge och kurva |
 | Vilket bibliotek implementerar dem, i vilken version? | Delvis, via SBOM:en om en sådan finns | Ja, som en uttrycklig relation |
 | Vilka certifikat presenterar den, och när löper de ut? | Sällan, och oftast i ett separat PKI-verktyg | Ja |
-| Var finns nycklarna, och hur skyddas de? | Nej | Ja — inklusive om en HSM ligger i vägen |
+| Var finns nycklarna, och hur skyddas de? | Nej | Ja: inklusive om en HSM ligger i vägen |
 | Är den här tillgången kvantsårbar? | Går inte att härleda | **Direkt besvarbar** |
 
 Den sista raden är hela argumentet. Ett institut kan vara fullt förenligt med artikel 8, klara sin granskning och ändå vara oförmöget att svara på "hur många av våra system går sönder 2030" utan att beställa ett kartläggningsprojekt från grunden.
@@ -145,7 +145,7 @@ Det här är ingen kritik mot DORA. Artikel 8 skrevs för att besvara frågor om
 
 ## Vad en CBOM faktiskt innehåller
 
-En Cryptography Bill of Materials är en formell inventering av de kryptografiska tillgångarna i ett system — algoritmerna, nycklarna, certifikaten och protokollen, och deras relationer till de programvarukomponenter som använder dem.
+En Cryptography Bill of Materials är en formell inventering av de kryptografiska tillgångarna i ett system: algoritmerna, nycklarna, certifikaten och protokollen, och deras relationer till de programvarukomponenter som använder dem.
 
 Den viktiga strukturella poängen är att det inte är ett nytt filformat. Stödet för kryptografiska tillgångar bidrogs in i **CycloneDX**, den OWASP-stödda specifikationen för materialförteckningar, som är publicerad som en Ecma International-standard, **ECMA-424**. En CBOM är därmed ett CycloneDX-dokument med kryptografifälten ifyllda. Den valideras med samma schema, rör sig genom samma pipelines och landar i samma artefaktregister som de SBOM:er ett institut redan producerar för leveranskedjan.
 
@@ -161,25 +161,25 @@ Det betyder mer än det låter. Skillnaden mellan en standard som levererar och 
 | **Protokoll** | Protokoll och version, med de chiffersviter som erbjuds | Vad förhandlas faktiskt på nätet, till skillnad från vad konfigurationsfilen påstår? |
 | **Relaterad komponent** | Biblioteket, versionen och kodplatsen som implementerar ovanstående | Om det här biblioteket byts ut, vad följer med? |
 
-Den sista raden är den som gör en inventering till en plan. En lista över algoritmer talar om problemets storlek. En lista över algoritmer **kopplad till de komponenter som implementerar dem** talar om arbetets form — och det är det en migreringssekvens faktiskt byggs av.
+Den sista raden är den som gör en inventering till en plan. En lista över algoritmer talar om problemets storlek. En lista över algoritmer **kopplad till de komponenter som implementerar dem** talar om arbetets form: och det är det en migreringssekvens faktiskt byggs av.
 
 ## Kartläggning är fyra problem, inte ett
 
 Att behandla kartläggningen som ett enda arbetsspår är det vanligaste sättet dessa program misslyckas på. Det är fyra distinkta problem med fyra olika verktyg, fyra olika ägare och mycket olika konfidensnivåer.
 
-**1. Källkod — vad koden begär.** Statisk analys över dina egna kodförråd hittar kryptografiska anrop, hårdkodade parametrar och de bibliotek som anropas. Öppen verktygskedja finns: projektet CBOMkit och dess SonarQube-plugin upptäcker kryptografiska tillgångar i källkod och genererar CycloneDX. Högst konfidens, smalast täckning — den ser bara kod du själv skrev och fortfarande bygger.
+**1. Källkod: vad koden begär.** Statisk analys över dina egna kodförråd hittar kryptografiska anrop, hårdkodade parametrar och de bibliotek som anropas. Öppen verktygskedja finns: projektet CBOMkit och dess SonarQube-plugin upptäcker kryptografiska tillgångar i källkod och genererar CycloneDX. Högst konfidens, smalast täckning: den ser bara kod du själv skrev och fortfarande bygger.
 
-**2. Binärer och containrar — vad som faktiskt levereras.** Källkodsanalys missar allt som dras in som ett kompilerat beroende eller bakas in i en basavbildning. Skanning av containrar och filsystem täpper till en del av den luckan. Räkna med att de två vyerna motsäger varandra; motsägelsen är i sig ett fynd.
+**2. Binärer och containrar: vad som faktiskt levereras.** Källkodsanalys missar allt som dras in som ett kompilerat beroende eller bakas in i en basavbildning. Skanning av containrar och filsystem täpper till en del av den luckan. Räkna med att de två vyerna motsäger varandra; motsägelsen är i sig ett fynd.
 
-**3. Nätet — vad som verkligen förhandlas.** Konfiguration är en avsikt, inte en observation. Passiv observation av TLS-förhandling i drift över hela beståndet är enda sättet att få veta att en tjänst som dokumenterar TLS 1.3 fortfarande accepterar något äldre mot en intern motpart som aldrig uppgraderade. I ett betalningsbestånd är den motparten ofta den som betyder något.
+**3. Nätet: vad som verkligen förhandlas.** Konfiguration är en avsikt, inte en observation. Passiv observation av TLS-förhandling i drift över hela beståndet är enda sättet att få veta att en tjänst som dokumenterar TLS 1.3 fortfarande accepterar något äldre mot en intern motpart som aldrig uppgraderade. I ett betalningsbestånd är den motparten ofta den som betyder något.
 
-**4. Leverantörs- och hårdvarubeståndet — det du inte kan skanna alls.** Hårdvarusäkerhetsmoduler, betalterminaler, nätverksapparater, stordatorsubsystem och varje SaaS-leverantör i kedjan. Ingen skanner når dessa. Den här fjärdedelen inventeras genom att fråga, under avtal, och det är där storbankernas verkliga exponering koncentreras, eftersom de system som clearar och avvecklar oproportionerligt ofta är levererade av tredje part.
+**4. Leverantörs- och hårdvarubeståndet: det du inte kan skanna alls.** Hårdvarusäkerhetsmoduler, betalterminaler, nätverksapparater, stordatorsubsystem och varje SaaS-leverantör i kedjan. Ingen skanner når dessa. Den här fjärdedelen inventeras genom att fråga, under avtal, och det är där storbankernas verkliga exponering koncentreras, eftersom de system som clearar och avvecklar oproportionerligt ofta är levererade av tredje part.
 
 Den fjärde är den att börja med nu, eftersom den har längst ledtid och inte är en teknisk uppgift. Det är en inköpsuppgift: att få in en klausul om kryptografiskt röjande och kryptoagilitet i avtalet, och i förnyelsemallen, så att svaret 2028 kommer som en leverantörsförpliktelse i stället för som en tjänst. Varje kvartal den klausulen saknas i mallen är ett kvartal av förnyelser som måste öppnas igen senare.
 
 ## Gör det till en kontroll snarare än ett projekt
 
-Felläget jag skulle satsa på är inte att bankerna hoppar över inventeringen. Det är att de beställer den som en engångsinsats, levererar en försvarbar ögonblicksbild 2028 och låter den förfalla — därför att den finansierades som en leverans i ett kvantsäkerhetsprojekt i stället för att byggas som en löpande kontroll.
+Felläget jag skulle satsa på är inte att bankerna hoppar över inventeringen. Det är att de beställer den som en engångsinsats, levererar en försvarbar ögonblicksbild 2028 och låter den förfalla: därför att den finansierades som en leverans i ett kvantsäkerhetsprojekt i stället för att byggas som en löpande kontroll.
 
 En kryptografisk inventering förfaller snabbare än ett tillgångsregister. Certifikat roteras. Bibliotek uppdateras av automatiserad beroendehantering. En basavbildning ändras och en hel tjänst får tyst en annan TLS-stack. En ögonblicksbild tagen 2028 är väsentligt fel 2029, vilket är precis när prioriteringsarbetet inför 2031 är beroende av den.
 
@@ -187,7 +187,7 @@ Tre åtaganden hindrar det.
 
 **Generera den i pipelinen, inte i en enkät.** En CBOM ska produceras av bygget, jämsides med SBOM:en, och lagras som en versionshanterad artefakt kopplad till releasen. En inventering som sätts ihop genom att mejla ett frågeformulär till applikationsägarna är inaktuell vid ankomsten och går inte att diffa.
 
-**Diffa den, och larma på diffen.** Den värdefulla signalen är inte inventeringen; det är förändringen i inventeringen. En tjänst som fick ett nytt kryptografiskt beroende, ett certifikat som förkortades, en algoritm som dök upp där den inte fanns förut — det är händelserna värda en kontroll. Det är samma resonemang som gör diffning av SBOM:er mer användbart än arkivering av dem.
+**Diffa den, och larma på diffen.** Den värdefulla signalen är inte inventeringen; det är förändringen i inventeringen. En tjänst som fick ett nytt kryptografiskt beroende, ett certifikat som förkortades, en algoritm som dök upp där den inte fanns förut: det är händelserna värda en kontroll. Det är samma resonemang som gör diffning av SBOM:er mer användbart än arkivering av dem.
 
 **Koppla den till registret du redan för.** CBOM:en besvarar "vilken kryptografi"; artikel 8-registret besvarar "hur kritiskt, vems, och vad som hänger på det". Ingen av dem är en prioritering på egen hand. Ihopkopplade producerar de den enda rangordning som betyder något: kvantsårbara operationer sorterade efter kritikaliteten hos den affärsfunktion som vilar på dem. Den kopplingen är den faktiska leveransen i ett kartläggningsprogram, och den förtjänar att namnges som sådan i planen.
 

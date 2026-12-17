@@ -1,7 +1,7 @@
 ---
 title: "Progressi nell'ingegneria dei prompt IA"
 subtitle: "Tecniche, pattern e best practice per portare gli LLM in produzione"
-description: "Una rassegna delle tecniche di ingegneria dei prompt: chain-of-thought, few-shot, RAG, agenti, function calling — e il loro impatto sui deployment produttivi."
+description: "Una rassegna delle tecniche di ingegneria dei prompt: chain-of-thought, few-shot, RAG, agenti, function calling, e il loro impatto sui deployment produttivi."
 date: "January 23, 2024"
 language: "it-IT"
 locale: "it_IT"
@@ -16,10 +16,10 @@ keywords: "prompt engineering, LLM, chain-of-thought, RAG, agenti, function call
 >
 > **Punti chiave**
 >
-> - **Chain-of-thought** — forzare il ragionamento esplicito migliora l'accuratezza in compiti complessi.
-> - **RAG** — il retrieval-augmented generation ancora la generazione a fonti dati controllate.
-> - **Function calling** — gli LLM invocano strumenti esterni, espandendo le loro capacità in modo verificabile.
-> - **Agenti** — pattern composti che orchestrano più step con minimo intervento umano.
+> - **Chain-of-thought**: forzare il ragionamento esplicito migliora l'accuratezza in compiti complessi.
+> - **RAG**: il retrieval-augmented generation ancora la generazione a fonti dati controllate.
+> - **Function calling**: gli LLM invocano strumenti esterni, espandendo le loro capacità in modo verificabile.
+> - **Agenti**: pattern composti che orchestrano più step con minimo intervento umano.
 
 ---
 

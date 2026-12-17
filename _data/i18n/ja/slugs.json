@@ -1,5 +1,5 @@
 {
-  "_comment": "Japanese slugs — DRAFT pending native review. EN → JA slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only (Hepburn romaji), hyphenated.",
+  "_comment": "Japanese slugs：DRAFT pending native review. EN → JA slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only (Hepburn romaji), hyphenated.",
   "static": {
     "about": "nitsuite",
     "papers": "ronbun",
@@ -111,8 +111,8 @@
     "2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026": "2026-06-16-ai-ninshiki-dotfiles-2026",
     "2026-06-17-economist-commercialising-quantum-summit-2026": "2026-06-17-ryoushi-bit-kara-shueki-he-economist-summit",
     "2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026": "2026-06-18-naze-yaml-ni-anzen-na-rust-stack-ga-hitsuyou-ka",
-    "2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026": "2026-06-20-http-handle-izon-zero-ejji-ingress",
-    "2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026": "2026-06-20-markdown-kara-kouzouka-html-he-rust",
+    "2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026": "2026-06-20-markdown-kara-kouzouka-html-he-rust",
+    "2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026": "2026-06-20-http-handle-izon-zero-ejji-ingress",
     "2026-06-21-banking-architecture-whitepaper": "2026-06-21-ginkou-architecture-2026-resilience",
     "2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026": "2026-06-22-hsh-ni-yoru-password-kanri-hogo",
     "2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026": "2026-06-23-pain001-kara-puroguramaburu-ryudosei-he",

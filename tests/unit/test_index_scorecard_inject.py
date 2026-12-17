@@ -69,7 +69,7 @@ def test_no_marker_is_noop(data_dirs):
 
 def test_already_hydrated_is_idempotent(data_dirs):
     html = _page("<index-scorecard>already</index-scorecard>" + MARKER)
-    # The substring guard short-circuits — no second element is added.
+    # The substring guard short-circuits: no second element is added.
     assert isc.inject_index_scorecard(html) == html
 
 
@@ -124,7 +124,7 @@ def test_missing_lang_defaults_to_en(data_dirs):
 
 
 def test_strings_fall_back_to_en_when_locale_missing(data_dirs):
-    # 'de' has no strings.json — loader falls through to en.
+    # 'de' has no strings.json: loader falls through to en.
     assert isc._load_strings("de") == {
         "scorecard.heading": "Score it",
         "scorecard.fallback": "Enable JS to score interactively.",

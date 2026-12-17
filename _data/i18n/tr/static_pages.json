@@ -1,73 +1,73 @@
 {
   "suite": {
-    "title": "Bankacılık ve ödemeler için kurumsal yapay zekâ yazılım paketi — Sebastien Rousseau",
+    "title": "Bankacılık ve ödemeler için kurumsal yapay zekâ yazılım paketi · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseau'nun bankacılık ve ödemeler için kurumsal yapay zekâ yazılım paketi.",
     "description": "Sebastien Rousseau'nun bankacılık ve ödemeler için kurumsal yapay zekâ yazılım paketi. ISO 20022 MCP Suite'i keşfedin: kendi altyapınızda çalışan, doğrulanmış yapay zekâ ajan araçları.",
     "keywords": "yapay zekâ bankacılık yazılımı, ödeme yazılım paketi, ISO 20022 MCP, MCP sunucusu, bankacılık yapay zekâ ajanları"
   },
   "research": {
-    "title": "ISO 20022 araştırmaları, teknik raporlar ve teknik analizler — Sebastien Rousseau",
+    "title": "ISO 20022 araştırmaları, teknik raporlar ve teknik analizler · Sebastien Rousseau",
     "subtitle": "Bankacılıkta yapay zekâ, ödeme altyapısı ve kuantum sonrası kriptografi üzerine ISO 20022 araştırmaları, teknik raporlar ve teknik analizler, Sebastien Rousseau imzasıyla.",
     "description": "Bankacılıkta yapay zekâ, ödeme altyapısı ve kuantum sonrası kriptografi üzerine ISO 20022 araştırmaları, teknik raporlar ve teknik analizler, Sebastien Rousseau imzasıyla.",
     "keywords": "ISO 20022 araştırma, teknik raporlar, teknik analiz, bankacılık yapay zekâ araştırması, kuantum sonrası kriptografi"
   },
   "library": {
-    "title": "Geliştirici kütüphanesi: bankacılık konuları, açık kaynak ve çalma listeleri — Sebastien Rousseau",
+    "title": "Geliştirici kütüphanesi: bankacılık konuları, açık kaynak ve çalma listeleri · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseau'nun geliştirici kütüphanesi: seçilmiş bankacılık konuları, açık kaynak projeleri ve bankacılık yapay zekası, ISO 20022 ödemeleri ile kuantum sonrası güvenlik üzerine video çalma listeleri.",
     "description": "Sebastien Rousseau'nun geliştirici kütüphanesi: seçilmiş bankacılık konuları, açık kaynak projeleri ve bankacılık yapay zekası, ISO 20022 ödemeleri ile kuantum sonrası güvenlik üzerine video çalma listeleri.",
     "keywords": "geliştirici kütüphanesi, bankacılık konuları, çalma listeleri, açık kaynak, ISO 20022"
   },
-  "_comment": "Turkish static-page metadata — DRAFT pending native review. Mirrors EN/FR/DE/AR static_pages.json shape.",
+  "_comment": "Turkish static-page metadata: DRAFT pending native review. Mirrors EN/FR/DE/AR static_pages.json shape.",
   "404": {
-    "title": "Sayfa bulunamadı — Sebastien Rousseau",
+    "title": "Sayfa bulunamadı · Sebastien Rousseau",
     "subtitle": "Üzgünüz, bu sayfa mevcut değil.",
     "description": "Talep edilen sayfa bulunamadı. Ana sayfaya dönün veya arama özelliğini kullanın.",
     "keywords": "404, sayfa bulunamadı"
   },
   "about": {
-    "title": "Hakkımda — Sebastien Rousseau",
+    "title": "Hakkımda · Sebastien Rousseau",
     "subtitle": "Yapay zeka, post-kuantum kriptografi ve blockchain teknolojisinin stratejik entegrasyonu yoluyla bankacılığın ve finansal hizmetlerin geleceğini şekillendirmek.",
     "description": "Sebastien Rousseau, kıdemli ödemeler ve finansal hizmetler yöneticisi: uygulamalı yapay zeka, ISO 20022 geçişi, post-kuantum kriptografi, toptan ödemelerin yapısal dönüşümü.",
     "keywords": "Sebastien Rousseau, biyografi, bankacılık, ödemeler, yapay zeka, ISO 20022, post-kuantum kriptografi, HSBC, PayPal, Barclays"
   },
   "accessibility": {
-    "title": "Erişilebilirlik — Sebastien Rousseau",
+    "title": "Erişilebilirlik · Sebastien Rousseau",
     "subtitle": "Engelli kişiler için dijital erişilebilirliğe bağlıyız.",
     "description": "Erişilebilirlik beyanı: WCAG 2.2 AA uyumu, kapsayıcı ilkeler, geri bildirim ve sorun bildirimi için iletişim bilgileri.",
     "keywords": "erişilebilirlik, WCAG, uyum, dijital kapsayıcılık, denetim"
   },
   "contact": {
-    "title": "İletişim — Sebastien Rousseau",
+    "title": "İletişim · Sebastien Rousseau",
     "subtitle": "Bir sorunuz mu var ya da danışmanlık mı gerekiyor? Bana yazın.",
     "description": "Ödemelerin dönüşümü, ISO 20022 geçişi veya post-kuantum stratejisi konusunda danışmanlık için Sebastien Rousseau ile iletişime geçin.",
     "keywords": "iletişim, danışmanlık, ödemeler, ISO 20022, post-kuantum kriptografi"
   },
   "made-with-static-site-generator": {
-    "title": "Static Site Generator ile yapıldı — Sebastien Rousseau",
+    "title": "Static Site Generator ile yapıldı · Sebastien Rousseau",
     "subtitle": "Yeni nesil statik site jeneratörünü nasıl kullanacağınızı keşfedin.",
     "description": "Bu site, Rust ile yazılmış hızlı bir statik site jeneratörü olan Static Site Generator ile üretilmiştir.",
     "keywords": "Static Site Generator, statik site jeneratörü, Rust, performans"
   },
   "offline": {
-    "title": "Çevrimdışı — Sebastien Rousseau",
+    "title": "Çevrimdışı · Sebastien Rousseau",
     "subtitle": "Bağlantınızı kontrol edin ve tekrar deneyin.",
     "description": "Çevrimdışısınız. İçeriğe erişmek için yeniden bağlanın.",
     "keywords": "çevrimdışı, PWA"
   },
   "papers": {
-    "title": "Yayınlar — Sebastien Rousseau",
+    "title": "Yayınlar · Sebastien Rousseau",
     "subtitle": "Ödemeler ve güvenlik alanındaki kıdemli yöneticiler için sektörel beyaz kitaplar ve uygulamalı araştırmalar.",
     "description": "Sebastien Rousseau'nun yapay zeka, ISO 20022 ödemeleri ve post-kuantum kriptografi üzerine makaleleri, raporları ve yayınları.",
     "keywords": "yayınlar, makaleler, raporlar, araştırma, ISO 20022, yapay zeka, post-kuantum kriptografi"
   },
   "playlists": {
-    "title": "Odaklanma ve derin çalışma için 39 çalma listesi — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house ve Batı Afrika ritimleri — 39 çalma listesinde 1.700'den fazla parça, Spotify ve Apple Music'te ücretsiz.",
+    "title": "Odaklanma ve derin çalışma için 39 çalma listesi · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house ve Batı Afrika ritimleri: 39 çalma listesinde 1.700'den fazla parça, Spotify ve Apple Music'te ücretsiz.",
     "description": "Odaklanma ve derin çalışma için elle kurulmuş 39 müzik çalma listesi: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi ve afrobeat. 1.700'den fazla parça, Spotify ve Apple Music'te ücretsiz.",
     "keywords": "odaklanma çalma listeleri, derin çalışma müziği, çalışma çalma listeleri, ders çalışma listeleri, neo soul listesi, nu jazz listesi, jazz funk listesi, boom bap listesi, jazz rap listesi, French touch listesi, deep house listesi, ders için lo-fi, afrobeat listesi, disco house listesi, downtempo listesi, trip-hop listesi, Spotify çalma listeleri, Apple Music çalma listeleri, seçki listeler, kod yazarken dinlenecek müzik"
   },
   "privacy": {
-    "title": "Gizlilik politikası — Sebastien Rousseau",
+    "title": "Gizlilik politikası · Sebastien Rousseau",
     "subtitle": "Gizliliğiniz bizim için önemli.",
     "description": "Bu sitenin hangi kişisel verileri işlediği, neden işlediği, bizim adımıza kimin işlediği, ne kadar süre saklandığı ve ICO'ya şikâyet hakkı dahil UK GDPR kapsamındaki haklarınız.",
     "keywords": "gizlilik bildirimi, UK GDPR, PECR, iletişim formu, Formspree, reCAPTCHA, anonim sayımlar, çerezler, yerel depolama, veri hakları, Information Commissioner's Office"
@@ -79,25 +79,25 @@
     "keywords": "açık kaynak projeler, Python, Rust, ödemeler, ISO 20022, post-kuantum kriptografi"
   },
   "tags": {
-    "title": "Etiketler — Sebastien Rousseau",
+    "title": "Etiketler · Sebastien Rousseau",
     "subtitle": "Sitede konuya göre gezinin: yapay zeka, ödemeler, post-kuantum kriptografi, açık kaynak.",
     "description": "Makaleleri etikete göre tarayın: yapay zeka, ISO 20022, blockchain, post-kuantum kriptografi ve daha fazlası.",
     "keywords": "etiketler, tags, konuya göre gezinme"
   },
   "terms": {
-    "title": "Kullanım şartları — Sebastien Rousseau",
+    "title": "Kullanım şartları · Sebastien Rousseau",
     "subtitle": "Sitenin genel kullanım şartları.",
     "description": "sebastienrousseau.com sitesinin genel kullanım şartları: içerik lisansı, kısıtlamalar, markalar ve yargı yetkisi.",
     "keywords": "şartlar, yasal uyarı, lisans, telif hakkı"
   },
   "thanks": {
-    "title": "Teşekkürler — Sebastien Rousseau",
+    "title": "Teşekkürler · Sebastien Rousseau",
     "subtitle": "İletişime geçtiğiniz için teşekkürler!",
     "description": "Mesajınız için teşekkür ederim. En kısa sürede size dönüş yapacağım.",
     "keywords": "teşekkürler"
   },
   "topics": {
-    "title": "Konular — Sebastien Rousseau",
+    "title": "Konular · Sebastien Rousseau",
     "subtitle": "Yapay zeka, post-kuantum kriptografi, ISO 20022 ve ödemelerin geleceği üzerine makaleler.",
     "description": "Konuya göre analizleri keşfedin: uygulamalı yapay zeka, ISO 20022 ödemeleri, post-kuantum kriptografi ve toptan ödemelerin dönüşümü.",
     "keywords": "konular, başlıklar, yapay zeka, ödemeler, ISO 20022, post-kuantum kriptografi"

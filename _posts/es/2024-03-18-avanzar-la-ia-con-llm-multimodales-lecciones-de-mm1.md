@@ -68,13 +68,13 @@ Una de las fortalezas clave de MM1 reside en su capacidad para generar un texto 
 
 Las conclusiones del estudio MM1 tienen implicaciones de gran alcance para el futuro de la IA y del aprendizaje multimodal. Las lecciones extraídas de esta investigación proporcionan una base sólida para el desarrollo de arquitecturas MLLM más avanzadas y más capaces, abriendo la vía a sistemas de IA capaces de navegar e interpretar de manera fluida el mundo multimodal en el que vivimos.
 
-> Vamos a inventar el mañana en lugar de preocuparnos por lo que ocurrió ayer. — **Steve Jobs**
+> Vamos a inventar el mañana en lugar de preocuparnos por lo que ocurrió ayer.: **Steve Jobs**
 
 Una dirección de investigación futura emocionante es la exploración de nuevos enfoques para integrar información visual y textual dentro de los MLLM. El estudio MM1 ha subrayado la eficacia de los mecanismos de atención cruzada y de la atención multicabeza, pero queda un vasto potencial para innovaciones adicionales en este campo. Los investigadores podrán investigar nuevas arquitecturas que se adapten dinámicamente al contenido y la estructura de los datos de entrada, permitiendo interacciones multimodales aún más flexibles y conscientes del contexto.
 
 Otra dirección prometedora es la aplicación de los MLLM a escenarios reales, como los asistentes virtuales inteligentes, las herramientas educativas y la generación de contenido creativo. La capacidad de los MLLM para tratar y generar información a través de texto e imágenes abre un amplio abanico de posibilidades para mejorar la comunicación humano-máquina y crear experiencias más atractivas e inmersivas.
 
-> La próxima gran etapa de la IA serán máquinas que comprendan el mundo que las rodea mucho mejor, siendo capaces de comprender y razonar sobre datos que nunca antes han visto. — **Yann LeCun**
+> La próxima gran etapa de la IA serán máquinas que comprendan el mundo que las rodea mucho mejor, siendo capaces de comprender y razonar sobre datos que nunca antes han visto.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

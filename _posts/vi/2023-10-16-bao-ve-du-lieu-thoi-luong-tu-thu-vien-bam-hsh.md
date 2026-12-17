@@ -1,7 +1,7 @@
 ---
 title: 'Bảo vệ dữ liệu thời lượng tử: thư viện băm hsh'
 subtitle: 'Một thư viện Rust cho mã hoá và xác thực mật khẩu kháng lượng tử'
-description: 'hsh — thư viện Rust triển khai các thuật toán băm và digest an toàn, được thiết kế với tư thế kháng lượng tử cho kỷ nguyên xác thực hậu PQC.'
+description: 'hsh: thư viện Rust triển khai các thuật toán băm và digest an toàn, được thiết kế với tư thế kháng lượng tử cho kỷ nguyên xác thực hậu PQC.'
 date: 'October 16, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -25,7 +25,7 @@ keywords: 'hsh, Rust, băm, mật khẩu, mật mã, hậu lượng tử, Argon2
 
 ### Vì sao băm mật khẩu vẫn quan trọng
 
-Hàng chục triệu mật khẩu bị rò rỉ mỗi năm. Lưu trữ chúng dưới dạng băm an toàn là tuyến phòng thủ cuối cùng giữa các vi phạm cơ sở dữ liệu và tài khoản người dùng bị xâm phạm. Tuy nhiên, các SHA-256 cũ không đủ — các thuật toán đặc biệt cho mật khẩu là cần thiết.
+Hàng chục triệu mật khẩu bị rò rỉ mỗi năm. Lưu trữ chúng dưới dạng băm an toàn là tuyến phòng thủ cuối cùng giữa các vi phạm cơ sở dữ liệu và tài khoản người dùng bị xâm phạm. Tuy nhiên, các SHA-256 cũ không đủ: các thuật toán đặc biệt cho mật khẩu là cần thiết.
 
 ## API
 
@@ -47,7 +47,7 @@ let ok = Hash::verify("mat_khau_cua_toi", &hash)?;
 
 ## Tư thế kháng lượng tử
 
-Băm mật mã là một trong số ít các nguyên thuỷ vẫn an toàn trước máy tính lượng tử. Thuật toán Grover giảm độ mạnh hiệu quả của băm bằng một nửa — SHA-256 trở thành 128 bit kháng cự lượng tử, vẫn đủ. `hsh` ưu tiên các thuật toán có biên độ an toàn dư cho kỷ nguyên hậu lượng tử.
+Băm mật mã là một trong số ít các nguyên thuỷ vẫn an toàn trước máy tính lượng tử. Thuật toán Grover giảm độ mạnh hiệu quả của băm bằng một nửa: SHA-256 trở thành 128 bit kháng cự lượng tử, vẫn đủ. `hsh` ưu tiên các thuật toán có biên độ an toàn dư cho kỷ nguyên hậu lượng tử.
 
 ## Cài đặt
 

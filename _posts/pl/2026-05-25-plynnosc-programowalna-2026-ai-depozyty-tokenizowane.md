@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Płynność programowalna w 2026 spaja prognozowanie AI, depozyty tokenizowane, tory płatności w czasie rzeczywistym, rachunki wirtualne, stablecoiny i systemy zarządzania skarbcem (TMS) w jedną warstwę orkiestracji kapitału obrotowego korporacji. Strategiczne pytanie banków przesunęło się z „który produkt wprowadzić" na „którą architekturę orkiestrować" — łącząc politykę, produkt, dane, wybór toru, kontrole ryzyka oraz dowody w jeden model operacyjny, który nadzorcy mogą audytować, a dyrektorzy finansowi wykorzystywać. Bank, który potrafi kierować, zarządzać, wyceniać, dokumentować i wyjaśniać każdy proces skarbcowy, wyprzedza ten, który jedynie wdraża kolejne narzędzie.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Płynność programowalna w 2026 spaja prognozowanie AI, depozyty tokenizowane, tory płatności w czasie rzeczywistym, rachunki wirtualne, stablecoiny i systemy zarządzania skarbcem (TMS) w jedną warstwę orkiestracji kapitału obrotowego korporacji. Strategiczne pytanie banków przesunęło się z „który produkt wprowadzić" na „którą architekturę orkiestrować": łącząc politykę, produkt, dane, wybór toru, kontrole ryzyka oraz dowody w jeden model operacyjny, który nadzorcy mogą audytować, a dyrektorzy finansowi wykorzystywać. Bank, który potrafi kierować, zarządzać, wyceniać, dokumentować i wyjaśniać każdy proces skarbcowy, wyprzedza ten, który jedynie wdraża kolejne narzędzie.</p>
 <p class="post-lead-heading"><strong>Kluczowe wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Orkiestracja skarbca jest strategiczna, nie produktowa.</strong> Raporty Standard Chartered, J.P. Morgan i Oliver Wyman z 2026 zbieżnie wskazują na jeden obraz modelu operacyjnego.</li>
   <li><strong>Zasada projektowa to ciągła płynność.</strong> Bezczynne salda, opóźnienia rozliczeń, float FX oraz cykle końca dnia to tarcia, które warstwa orkiestracji ma eliminować.</li>
-  <li><strong>Model kontroli musi działać w czasie rzeczywistym.</strong> Decyzje dotyczące płynności, oszustw, zgodności i ryzyka operacyjnego muszą działać z prędkością procesu — nie retrospektywnie na plikach wsadowych.</li>
+  <li><strong>Model kontroli musi działać w czasie rzeczywistym.</strong> Decyzje dotyczące płynności, oszustw, zgodności i ryzyka operacyjnego muszą działać z prędkością procesu: nie retrospektywnie na plikach wsadowych.</li>
   <li><strong>Jakość danych staje się przewagą handlową.</strong> Ustrukturyzowane dane ISO 20022, kontekst transakcji, sygnały tożsamości i logi audytowe to substrat, za który korporacje płacą premię.</li>
-  <li><strong>Fragmentacja jest wrogiem.</strong> Odizolowane pilotaże dla każdego toru, tokenu czy zastosowania AI tworzą ryzyko operacyjne na następną dekadę — wygrywa tylko orkiestracja z mierzalną ekonomiką.</li>
+  <li><strong>Fragmentacja jest wrogiem.</strong> Odizolowane pilotaże dla każdego toru, tokenu czy zastosowania AI tworzą ryzyko operacyjne na następną dekadę: wygrywa tylko orkiestracja z mierzalną ekonomiką.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Płynność programowalna w 2026 łączy prognozowanie AI, depozyty tokenizowane, tory płatności w czasie rzeczywistym, rachunki wirtualne, stablecoiny i systemy zarządzania skarbcem w jedną warstwę orkiestracji kapitału obrotowego. Sygnał roku 2026 jest jasny: orkiestracja skarbca przeszła z teatru innowacji do modelu operacyjnego banku, a kluczowe pytanie dotyczy dyscypliny projektowej — które dane, tory, kontrole, zobowiązania i procesy klienta należą do siebie ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")).
+Płynność programowalna w 2026 łączy prognozowanie AI, depozyty tokenizowane, tory płatności w czasie rzeczywistym, rachunki wirtualne, stablecoiny i systemy zarządzania skarbcem w jedną warstwę orkiestracji kapitału obrotowego. Sygnał roku 2026 jest jasny: orkiestracja skarbca przeszła z teatru innowacji do modelu operacyjnego banku, a kluczowe pytanie dotyczy dyscypliny projektowej, które dane, tory, kontrole, zobowiązania i procesy klienta należą do siebie ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")).
 
 ---
 
@@ -119,7 +119,7 @@ Płynność programowalna w 2026 łączy prognozowanie AI, depozyty tokenizowane
 
 Sektor wyszedł poza fazę adopcji. Dołączenie do toru, migracja komunikatu, uruchomienie PoC z AI czy ogłoszenie pilotażu tokenizacji już nie wystarczają. W 2026 strategiczna przewaga rodzi się z orkiestracji tych zdolności wokół realnego procesu, a następnie z udowodnienia, że proces jest bezpieczniejszy, szybszy, tańszy, bardziej odporny lub bardziej użyteczny dla klientów.
 
-Dlatego orkiestracja skarbca jest tematem na poziomie zarządu. Te same presje powracają: bogatsze dane płatnicze, rozliczenie w czasie rzeczywistym, pieniądz tokenizowany, decyzje wspierane AI, Open Banking, odporność operacyjna, koncentracja chmury i mocniejsze dowody regulacyjne. Traktowane osobno tworzą rozrost programowy. Traktowane jako jedna architektura — generują dźwignię operacyjną ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026"), [J.P. Morgan](https://www.jpmorgan.com/insights/payments/trends-innovation/payments-outlook-trends-2026 "Payments Outlook: Five Trends Powering Payments in 2026")).
+Dlatego orkiestracja skarbca jest tematem na poziomie zarządu. Te same presje powracają: bogatsze dane płatnicze, rozliczenie w czasie rzeczywistym, pieniądz tokenizowany, decyzje wspierane AI, Open Banking, odporność operacyjna, koncentracja chmury i mocniejsze dowody regulacyjne. Traktowane osobno tworzą rozrost programowy. Traktowane jako jedna architektura: generują dźwignię operacyjną ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026"), [J.P. Morgan](https://www.jpmorgan.com/insights/payments/trends-innovation/payments-outlook-trends-2026 "Payments Outlook: Five Trends Powering Payments in 2026")).
 
 ## Bazowa architektura 2026
 
@@ -137,7 +137,7 @@ Architektura musi obsługiwać wiele torów, dostawców, schematów tożsamości
 
 ### 4. Wbudowana zgodność i dowody
 
-Model zgodności musi być natywny dla procesu. Polityka jako kod, automatyczne logi audytowe, dowody odporności operacyjnej, rejestry zgód i ład modeli muszą powstawać w trakcie wykonania — nie być rekonstruowane dla audytorów po czasie.
+Model zgodności musi być natywny dla procesu. Polityka jako kod, automatyczne logi audytowe, dowody odporności operacyjnej, rejestry zgód i ład modeli muszą powstawać w trakcie wykonania: nie być rekonstruowane dla audytorów po czasie.
 
 ### 5. Ekonomika jednostkowa i wartość dla klienta
 

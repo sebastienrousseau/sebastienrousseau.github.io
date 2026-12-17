@@ -18,9 +18,9 @@ Doce años después de su estreno, *Lucy* de Luc Besson se lee menos como pseudo
 >
 > **Conclusiones clave**
 >
-> - *Lucy* (2014) fue descartada en su tiempo como espectáculo pseudocientífico, pero su apuesta central —que el conocimiento es **independiente del sustrato** y migrará hacia el medio que mejor lo preserve y transmita— se aplica directamente al panorama 2026 de LLM, hardware cuántico de átomos neutros y emulación cerebral completa.
-> - El monólogo del Profesor Norman —«la única finalidad de la vida ha sido transmitir lo aprendido»— es una descripción casi literal de la manera en que los sistemas de IA punteros se entrenan hoy sobre la producción escrita acumulada de la civilización humana.
-> - La imagen más burlada del filme —una **memoria flash USB que contiene todo el conocimiento humano**— era una metáfora sobre el sustrato, no una predicción sobre el medio de almacenamiento. Esa metáfora ha envejecido mejor que la crítica.
+> - *Lucy* (2014) fue descartada en su tiempo como espectáculo pseudocientífico, pero su apuesta central, que el conocimiento es **independiente del sustrato** y migrará hacia el medio que mejor lo preserve y transmita, se aplica directamente al panorama 2026 de LLM, hardware cuántico de átomos neutros y emulación cerebral completa.
+> - El monólogo del Profesor Norman, «la única finalidad de la vida ha sido transmitir lo aprendido», es una descripción casi literal de la manera en que los sistemas de IA punteros se entrenan hoy sobre la producción escrita acumulada de la civilización humana.
+> - La imagen más burlada del filme, una **memoria flash USB que contiene todo el conocimiento humano**, era una metáfora sobre el sustrato, no una predicción sobre el medio de almacenamiento. Esa metáfora ha envejecido mejor que la crítica.
 > - La escena en la que el cuerpo de Lucy **se reorganiza en un ordenador orgánico oscuro** prefigura de manera turbadora la arquitectura cuántica dominante de hoy: los retículos de átomos neutros reconfigurables, ahora apuntados a la escala de los 10.000 qubits por Fujitsu y Riken.
 > - *Lucy* no es una profecía. Es una pregunta sobre el **tener frente al ser** en una época en la que las máquinas custodian cada vez más el conocimiento que antes portaban los humanos. Esta cuestión ya se plantea seriamente por investigadores, filósofos y laboratorios.
 

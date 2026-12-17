@@ -86,10 +86,10 @@ last_reviewed: "2026-05-24"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Wannan makala ta rubuta ginin fasaha na dandalin Express Transaction Credits (EXTC) a farkon shekara ta 2018 — musamman tsarin kwangilar token da aka gina a kan ERC-223, dabaru na biyan kuɗi da sa hannu da yawa, abubuwan tsufa na tsayi-tsayi, da kuma hanyar bashi na nan take tare da tabbacin kawaici. Shi ne rikodin abin da ƙira ta bukata, abin da ERC-223 ta warware wanda ERC-20 ba ta iya, da kuma inda hanyoyin biyan kuɗi a kan sarkar suka ci karo da ƙayyadaddun taƙaddama na Ethereum na jama'a a shekarar 2018.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Wannan makala ta rubuta ginin fasaha na dandalin Express Transaction Credits (EXTC) a farkon shekara ta 2018: musamman tsarin kwangilar token da aka gina a kan ERC-223, dabaru na biyan kuɗi da sa hannu da yawa, abubuwan tsufa na tsayi-tsayi, da kuma hanyar bashi na nan take tare da tabbacin kawaici. Shi ne rikodin abin da ƙira ta bukata, abin da ERC-223 ta warware wanda ERC-20 ba ta iya, da kuma inda hanyoyin biyan kuɗi a kan sarkar suka ci karo da ƙayyadaddun taƙaddama na Ethereum na jama'a a shekarar 2018.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan da aka koya</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Me ya sa musamman ERC-223.</strong> Lahani na asarar shiru ta ERC-20 — alamun da aka aika zuwa kwangiloli ba tare da aiki na <code>tokenFallback</code> ba sun halaka har abada — ya sa ta zama ba ta dace da dandalin biyan kuɗi na samarwa ba. ERC-223 ta sanya canjin kuɗi su zama na atomiki kuma za a iya juyawa idan an kasa.</li>
+  <li><strong>Me ya sa musamman ERC-223.</strong> Lahani na asarar shiru ta ERC-20, alamun da aka aika zuwa kwangiloli ba tare da aiki na <code>tokenFallback</code> ba sun halaka har abada, ya sa ta zama ba ta dace da dandalin biyan kuɗi na samarwa ba. ERC-223 ta sanya canjin kuɗi su zama na atomiki kuma za a iya juyawa idan an kasa.</li>
   <li><strong>Abubuwan farko biyar na kwangilar.</strong> Kwangilar Solidity ta EXTC ta aiwatar da asalin suna/alamar/ƙididdigewa, samar da jimlar da aka tsayar, daidaitaccen daidaitaccen ERC-223 na ma'aunin saura da canjin kuɗi, izini da sa hannu da yawa don biyan kuɗin kamfanoni, da kuma kulle lokaci bisa tsayin katako don umarni na tsayawa.</li>
   <li><strong>Iyakar girma.</strong> Ethereum mainnet a Q1 2018 ya yi matsakaicin ma'amaloli 15 a sakan daya a iyakar gas na katako na ~8 miliyan. Yawan biyan kuɗi a kowane ma'auni mai muhimmanci zai cika hanyar sadarwa.</li>
   <li><strong>Abin da ƙira ta yi tsammanin a gaba.</strong> Ƙirar alama mai ɗauke da daidaituwa, sulhuntawa na atomiki, da ƙa'idodin canjin kuɗi masu shirye-shirye a cikin EXTC sun yi hasashen yanke shawara na ƙira da daga baya aka karɓa a cikin yarjejeniyoyin lamuni na DeFi, alamun tsaro na ERC-1400, da tsarin gwajin CBDC.</li>
@@ -112,7 +112,7 @@ last_reviewed: "2026-05-24"
 
 ## Matsalar Ƙira: Me ya sa ERC-20 Ba ta Ishe Ba
 
-Ma'aunin ERC-20, wanda aka gabatar a cikin 2015 kuma aka ƙayyadaddun shi a cikin Ethereum Improvement Proposal 20, ya bayyana ingantaccen iyakar alama mai ƙima wanda ya tura haɓaka ICO na 2017–2018. Ayyuka shida na tsakiyar sa — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, da `allowance` — sun isa don bayar da alama mai sauƙi da musaya.
+Ma'aunin ERC-20, wanda aka gabatar a cikin 2015 kuma aka ƙayyadaddun shi a cikin Ethereum Improvement Proposal 20, ya bayyana ingantaccen iyakar alama mai ƙima wanda ya tura haɓaka ICO na 2017–2018. Ayyuka shida na tsakiyar sa (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, da `allowance`) sun isa don bayar da alama mai sauƙi da musaya.
 
 Duk da haka, ga dandalin biyan kuɗi, ERC-20 yana da lahanin muhimmi a cikin samarwa. Aikin `transfer(address _to, uint256 _value)` ya ƙaura da alamun zuwa kowane adireshi, gami da adreshin kwangilar, ba tare da kunna wani lambar kwangilar da ke karɓa ba. Kwangilar da ba a shirya ta musamman don bin diddigin canjin kuɗi na ERC-20 masu shigowa ba tana da hanyar gano su. Alamun da aka aika ta wannan hanyar sun makale har abada, ba tare da hanyar dawo ba.
 
@@ -122,12 +122,12 @@ Al'ummar Ethereum ta kiyasta cewa dubun miliyoyin daloli na alamun ERC-20 sun ɓ
 
 ERC-223, da aka gabatar a cikin Ethereum EIPs GitHub issue tracker, ya magance matsalar asarar shiru ta hanyar canza abin da canjin kuɗi na alama ake buƙata ya yi. A ƙarƙashin ERC-223, `transfer(address _to, uint256 _value, bytes _data)` ya duba ko adreshin mai karɓa ya ƙunshi lambar kwangilar. Idan ya yi, canjin kuɗi ya kira `_to.tokenFallback(address _from, uint256 _value, bytes _data)`.
 
-Halayen da suka fi muhimmanci: idan kwangilar mai karɓa ba ta aiwatar da `tokenFallback`, dukan ma'amalar canjin kuɗi ya koma baya. Babu wata alama da ta bar ma'aunin mai aika. Babu wata alama da ta makale. Canjin kuɗi yana atomiki — ko ta cika da lambar mai karɓa tana aiwatarwa, ko kuma ta gaza gaba ɗaya ba tare da canje-canje na jiha ba.
+Halayen da suka fi muhimmanci: idan kwangilar mai karɓa ba ta aiwatar da `tokenFallback`, dukan ma'amalar canjin kuɗi ya koma baya. Babu wata alama da ta bar ma'aunin mai aika. Babu wata alama da ta makale. Canjin kuɗi yana atomiki: ko ta cika da lambar mai karɓa tana aiwatarwa, ko kuma ta gaza gaba ɗaya ba tare da canje-canje na jiha ba.
 
 Don EXTC, wannan ya nufiya:
 
 - **Biyan kuɗi zuwa kwangilolin mai hankali ya yi aminci ta hanyar gini.** Kwangilolin escrow, jakar kuɗi da sa hannu da yawa, da kwangilolin lamuni za su iya karɓar alamun EXTC ba tare da wani haɗarin ɓatar da kuɗi ba da ba za a iya dawowa ba.
-- **Filin `_data` ya ba da damar bayanai mai arziki na biyan kuɗi.** Nauyin bytes na iya ɗauke da nassoshi na lissafin, lambobin hanyar, ko tabbacin daidaituwa — bayanai da sauƙaƙen canjin kuɗi na ERC-20 ba zai iya isar da su ba.
+- **Filin `_data` ya ba da damar bayanai mai arziki na biyan kuɗi.** Nauyin bytes na iya ɗauke da nassoshi na lissafin, lambobin hanyar, ko tabbacin daidaituwa: bayanai da sauƙaƙen canjin kuɗi na ERC-20 ba zai iya isar da su ba.
 - **Farashi na gas ya yi kaɗan mafi girma.** Kiran `tokenFallback` ya ƙara kusan 2,000–5,000 gas a kowane canjin kuɗi, ƙaramin ƙari a farashi na gas na 2018.
 
 ## Tsarin Kwangilar EXTC
@@ -146,7 +146,7 @@ Wurare goma sha takwas na ƙididdigewa sun ba EXTC daidaito ƙasa da centi, daid
 
 ### 2. Tsayayyar Jimlar Samarwa
 
-An tsara jimlar samarwa a lokacin shigar da kwangilar kuma ba za a iya ƙaruwa ta ba ta hanyar ƙirƙira na gaba. Wannan zaɓin ƙira ya sa EXTC ta kasance deflationary: duk wata alama da aka cire har abada daga zagayawa — ta hanyar ayyukan ƙone da ba za a iya juyawa ba — ta rage samarwa ba tare da maye gurbin ba. Ƙirar samarwa da aka tsayar ta kasance ma'auni a cikin ƙira na alama na biyan kuɗi na 2018, yana nuna hasashen da Bitcoin ya rinjayi cewa matsin lamba na deflationary hali ne na kyau don matsakaici na musaya.
+An tsara jimlar samarwa a lokacin shigar da kwangilar kuma ba za a iya ƙaruwa ta ba ta hanyar ƙirƙira na gaba. Wannan zaɓin ƙira ya sa EXTC ta kasance deflationary: duk wata alama da aka cire har abada daga zagayawa, ta hanyar ayyukan ƙone da ba za a iya juyawa ba, ta rage samarwa ba tare da maye gurbin ba. Ƙirar samarwa da aka tsayar ta kasance ma'auni a cikin ƙira na alama na biyan kuɗi na 2018, yana nuna hasashen da Bitcoin ya rinjayi cewa matsin lamba na deflationary hali ne na kyau don matsakaici na musaya.
 
 ### 3. Ma'aunin Saura da Canjin Kuɗi na Daidaici da ERC-223
 
@@ -164,7 +164,7 @@ Wannan ya kawar da haɗarin kuskure na wuri ɗaya don asusun kamfanoni yayin da 
 
 ### 5. Umarni na Tsayawa da aka Kulle bisa Tsayin Katako
 
-Biyan kuɗi masu maimaituwa — albashi, biyan farashi, biyan bashi da aka tsara — sun buƙata ƙirar asali na umarni na tsayawa. EXTC ta aiwatar da wannan a matsayin kulle-lokaci: an adana rikodin canjin kuɗi a cikin kwangilar tare da sigar `releaseBlock`. Canjin kuɗi ba zai iya aiwatarwa ba har sai tsayin katako na Ethereum ya kai `releaseBlock`.
+Biyan kuɗi masu maimaituwa (albashi, biyan farashi, biyan bashi da aka tsara) sun buƙata ƙirar asali na umarni na tsayawa. EXTC ta aiwatar da wannan a matsayin kulle-lokaci: an adana rikodin canjin kuɗi a cikin kwangilar tare da sigar `releaseBlock`. Canjin kuɗi ba zai iya aiwatarwa ba har sai tsayin katako na Ethereum ya kai `releaseBlock`.
 
 Tsayin katako a matsayin wakili na lokaci ya kasance zaɓi na aiki a cikin 2018. Ethereum ya nuna burin ɓangare na katako na dakika 15, wanda ya sa tsayin katako ya zama wakili mai aminci ƙwarai don lokacin agogo a cikin kewayon mintoci. Ana samun tampon cikakku (`block.timestamp`) amma mai saurin kutse ta hanyar masu haƙa a cikin taga ±900-daƙiƙa, wanda ya sa tsayin katako ya fi aminci don kwangilar kudi.
 
@@ -175,7 +175,7 @@ Tsayin katako a matsayin wakili na lokaci ya kasance zaɓi na aiki a cikin 2018.
 1. **Mai aro ya kulle kawaici.** Mai aro ya kira `lockCollateral(uint256 _collateralAmount)`, yana canja alamun EXTC zuwa escrow na kwangilar lamuni ta ERC-223 `tokenFallback`.
 2. **Duba rabo na lamuni zuwa ƙima.** Kwangilar ta karanta wani LTV ratio da aka tsara tun da farko (misali 50%) kuma ta lissafta adadin bashi mafi girma a kan kawaicin da aka kulle.
 3. **Rarraba bashi na atomiki.** Idan kawaici ya cika ƙarancin iyaka, kwangilar ta nan da nan ta canja adadin bashi zuwa adreshin mai aro. Babu jerin ba da tabbaci, babu kwamitin bashi, babu jinkirin sulhuntawa.
-4. **Biyan bashi da sakin.** A biyan bashi — babban kuɗi da kari da adadin riba da aka tsayar — kwangilar ta sake kawaici zuwa mai aro. Gazawar biyan bashi kafin `releaseBlock` ta kunna rugujewar atomatik: kwangilar ta canja kawaici zuwa adreshin da mai ba da bashi ya zaba.
+4. **Biyan bashi da sakin.** A biyan bashi, babban kuɗi da kari da adadin riba da aka tsayar, kwangilar ta sake kawaici zuwa mai aro. Gazawar biyan bashi kafin `releaseBlock` ta kunna rugujewar atomatik: kwangilar ta canja kawaici zuwa adreshin da mai ba da bashi ya zaba.
 
 An aiwatar da dukan gudanarwa ta lambar kwangilar. Babu wani bangare da ke buƙatar amincewa da ɗayan ko dogara ga tsaka-tsaki don aiwatar da sharuɗɗa.
 
@@ -187,7 +187,7 @@ An bayyana iyakoki biyu a aikace:
 
 **Farashi na gas.** A kololuwar Janairu 2018, farashin gas na Ethereum ya kai 50–100 gwei, wanda ya sa canjin alama ɗaya na ERC-223 ya kai farashin $0.50–$2.00. Don ƙananan biyan kuɗi ko canjin kuɗi na $10–$50, wadannan kuɗaɗe sun yi yawa.
 
-**Yawan aiki.** Iyakar gas na katako na Ethereum mainnet a farkon 2018 ya kasance kusan miliyan 8 gas. Canjin ERC-223 ya cinye kusan 50,000–80,000 gas. Saboda haka hanyar sadarwa na iya sarrafa kusan 100–160 na canjin alama EXTC a kowace katako, ko kusan 7–11 a sakan daya a lokacin ɓangare na katako na daƙiƙa 15. Girman hanyar biyan kuɗi — ɗaruruwa ko dubun ma'amaloli a sakan daya — ba za a iya cimma shi ba a kan Ethereum na jama'a ba tare da kayan aikin Layer-2 da ba su wanzu tukuna a cikin samarwa ba.
+**Yawan aiki.** Iyakar gas na katako na Ethereum mainnet a farkon 2018 ya kasance kusan miliyan 8 gas. Canjin ERC-223 ya cinye kusan 50,000–80,000 gas. Saboda haka hanyar sadarwa na iya sarrafa kusan 100–160 na canjin alama EXTC a kowace katako, ko kusan 7–11 a sakan daya a lokacin ɓangare na katako na daƙiƙa 15. Girman hanyar biyan kuɗi, ɗaruruwa ko dubun ma'amaloli a sakan daya, ba za a iya cimma shi ba a kan Ethereum na jama'a ba tare da kayan aikin Layer-2 da ba su wanzu tukuna a cikin samarwa ba.
 
 Waɗannan su ne iyakokin kayan aiki, ba lahanin ƙira a EXTC ba. Dabaru na kwangilar yana daidai. Blockchain da ke ƙarƙashin sa ba ta iya tallafawa yawan biyan kuɗi a ma'aunin masana'antar kuɗi tukuna.
 
@@ -195,13 +195,13 @@ Waɗannan su ne iyakokin kayan aiki, ba lahanin ƙira a EXTC ba. Dabaru na kwang
 
 An tabbatar da tsare-tsaren ƙira da yawa daga EXTC ta hanyar ci gaban da ya biyo baya:
 
-**Canjin alama na atomiki tare da sanarwar mai karɓa** — babban dukiyar ERC-223 — ya zama tushe don ERC-777 (2019), wanda ya faɗaɗa ƙirar sanarwa kuma daga baya aka haɗa shi a cikin yarjejeniyoyin lamuni na DeFi. Tsarin `tokenFallback` yana bayyana a duk cikin tsarin DeFi na zamani.
+**Canjin alama na atomiki tare da sanarwar mai karɓa**, babban dukiyar ERC-223, ya zama tushe don ERC-777 (2019), wanda ya faɗaɗa ƙirar sanarwa kuma daga baya aka haɗa shi a cikin yarjejeniyoyin lamuni na DeFi. Tsarin `tokenFallback` yana bayyana a duk cikin tsarin DeFi na zamani.
 
-**Izinin sa hannu da yawa don biyan kuɗin kamfanoni** — tsarin buƙatar sa hannun da yawa na on-chain kafin aiwatarwa — ya zama ƙirar ma'auni don gudanarwa ta ma'ajin DAO da mafita na kula da cibiyoyi. Gnosis Safe, wanda aka ƙaddamar a cikin 2018, ya yaɗa wannan tsarin a girman girma.
+**Izinin sa hannu da yawa don biyan kuɗin kamfanoni**, tsarin buƙatar sa hannun da yawa na on-chain kafin aiwatarwa, ya zama ƙirar ma'auni don gudanarwa ta ma'ajin DAO da mafita na kula da cibiyoyi. Gnosis Safe, wanda aka ƙaddamar a cikin 2018, ya yaɗa wannan tsarin a girman girma.
 
-**Bashin nan take da tabbacin kawaici ba tare da tsaka-tsaki ba** — hanyar kulle kawaici a cikin escrow da fitar da kuɗin bashi ba tare da wani lokaci ba — shine ƙirar asasi na yarjejeniyoyin lamuni na DeFi kamar Compound (2018) da Aave (2020).
+**Bashin nan take da tabbacin kawaici ba tare da tsaka-tsaki ba**, hanyar kulle kawaici a cikin escrow da fitar da kuɗin bashi ba tare da wani lokaci ba, shine ƙirar asasi na yarjejeniyoyin lamuni na DeFi kamar Compound (2018) da Aave (2020).
 
-**Kulla lokaci na tsayin katako don biyan kuɗi da aka tsara** — tsarin karɓa lokacin aiwatarwa na gaba a cikin kwangilar — yana bayyana a cikin kwangilolin vesting na alama, shawarwarin gudanarwa da aka jinkirta, da tsare-tsaren oracle na matsakaicin farashin da aka yi nauyi da lokaci (TWAP) a cikin yanayin DeFi.
+**Kulla lokaci na tsayin katako don biyan kuɗi da aka tsara**, tsarin karɓa lokacin aiwatarwa na gaba a cikin kwangilar, yana bayyana a cikin kwangilolin vesting na alama, shawarwarin gudanarwa da aka jinkirta, da tsare-tsaren oracle na matsakaicin farashin da aka yi nauyi da lokaci (TWAP) a cikin yanayin DeFi.
 
 Gwajin EXTC bai kai ma'aunin samarwa ba. Kayan aikin da ake buƙata don sanya ƙirar ta yiwu ta ɗauki ƙarin shekaru uku zuwa biyar su balaga. Tambayoyin ƙira da ta yi sun kasance daidai ga 2018.
 
@@ -209,7 +209,7 @@ Gwajin EXTC bai kai ma'aunin samarwa ba. Kayan aikin da ake buƙata don sanya ƙ
 
 **Me ya sa ERC-223 ba a taɓa karɓar ta a matsayin ma'aunin alama mafi mamaye duk da gyara lahani na ERC-20?**
 
-ERC-223 ta buƙata cewa kwangilolin masu karɓa su aiwatar da `tokenFallback`, ta karya daidaituwa baya tare da dubunnan kwangiloli da aka riga aka shigar don alamun ERC-20. Yanayin ERC-20 da ya wanzu ya yi girma sosai don ƙaura. Shawarwarin da suka biyo baya — musamman ERC-777 da ERC-1363 — sun magance matsala ɗaya da daban-daban na musanyar daidaituwa, amma ERC-20 ya ci gaba da mamaye ta hanyar haɗakar tasirin hanyar sadarwa da gabatar da tsare-tsare na alama da aka nannade wanda ya kauce yanayin asarar shiru.
+ERC-223 ta buƙata cewa kwangilolin masu karɓa su aiwatar da `tokenFallback`, ta karya daidaituwa baya tare da dubunnan kwangiloli da aka riga aka shigar don alamun ERC-20. Yanayin ERC-20 da ya wanzu ya yi girma sosai don ƙaura. Shawarwarin da suka biyo baya, musamman ERC-777 da ERC-1363, sun magance matsala ɗaya da daban-daban na musanyar daidaituwa, amma ERC-20 ya ci gaba da mamaye ta hanyar haɗakar tasirin hanyar sadarwa da gabatar da tsare-tsare na alama da aka nannade wanda ya kauce yanayin asarar shiru.
 
 **Me ya faru da alama ta EXTC da dandali?**
 
@@ -227,7 +227,7 @@ An rubuta kwangilar EXTC don Solidity 0.4.x, sigar mafi mamaye a farkon 2018. So
 
 - Ethereum Foundation, (2015). [EIP-20: Token Standard ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, Ethereum GitHub, (2017). [ERC-223 Token Standard Proposal ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [OpenZeppelin Contracts — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [OpenZeppelin Contracts: SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Ethereum Foundation, (2014). [Ethereum Whitepaper ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").
 
 <!-- enrich-start -->

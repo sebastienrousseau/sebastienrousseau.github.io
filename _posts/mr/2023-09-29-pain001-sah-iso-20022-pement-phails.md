@@ -14,12 +14,12 @@ keywords: "pain001, ISO 20022, pain.001.001.09, CustomerCreditTransferInitiation
 > **कार्यकारी सारांश / मुख्य मुद्दे**
 >
 > - **ISO 20022 pain.001** (CustomerCreditTransferInitiation) हे SEPA (EPC SCT रूलबुक) आणि CBPR+ (SWIFT चे सीमापार संदेशवहन मानक, जे नोव्हेंबर 2025 पासून कॉरस्पॉन्डंट बँकांसाठी अनिवार्य आहे) अंतर्गत क्रेडिट ट्रान्सफर सुरू करण्यासाठी वापरले जाणारे संरचित XML संदेश स्वरूप आहे.
-> - **[pain001 ⧉][00]** CSV किंवा SQLite वरून पेमेंट डेटा वाचते, ओळींना pain.001.001.09 संदेश श्रेणीक्रमाशी (GrpHdr → PmtInf → CdtTrfTxInf) मॅप करते, आणि टेम्प्लेट-आधारित जनरेटरद्वारे अनुरूप XML फाइल रेंडर करते — डेटापासून प्रमाणित XML पर्यंत तीन ओळींचे Python.
+> - **[pain001 ⧉][00]** CSV किंवा SQLite वरून पेमेंट डेटा वाचते, ओळींना pain.001.001.09 संदेश श्रेणीक्रमाशी (GrpHdr → PmtInf → CdtTrfTxInf) मॅप करते, आणि टेम्प्लेट-आधारित जनरेटरद्वारे अनुरूप XML फाइल रेंडर करते: डेटापासून प्रमाणित XML पर्यंत तीन ओळींचे Python.
 > - **XSD प्रमाणीकरण** आउटपुट लिहिण्यापूर्वी प्रत्येक निर्मित फाइलवर चालते; लायब्ररी अपयशी घटक, कार्डिनॅलिटी, किंवा प्रकार-विसंगती ओळखणारा वर्णनात्मक अपवाद उभा करते, जेणेकरून त्रुटी बँकेकडे सादरीकरणाच्या वेळेऐवजी निर्मितीच्या वेळीच पकडल्या जातात.
-> - **CtrlSum आणि NbOfTxs** व्यवहार-संचावरून मोजले जातात, हाताने प्रविष्ट केले जात नाहीत — SEPA आणि CBPR+ प्रक्रिया गेटवेवरील पेमेंट फाइल नाकारल्या जाण्याचे सर्वात सामान्य एकमेव कारण दूर करून.
+> - **CtrlSum आणि NbOfTxs** व्यवहार-संचावरून मोजले जातात, हाताने प्रविष्ट केले जात नाहीत: SEPA आणि CBPR+ प्रक्रिया गेटवेवरील पेमेंट फाइल नाकारल्या जाण्याचे सर्वात सामान्य एकमेव कारण दूर करून.
 > - **SEPA Credit Transfer** (EUR, SEPA क्षेत्रात) आणि **CBPR+** (सीमापार, बहु-चलन) या दोन्ही संदेश प्रकारांना `message_type` पॅरामीटरद्वारे समर्थन दिले जाते, आणि फील्ड-स्तरीय प्रमाणीकरणातील फरक अंतर्गतरित्या हाताळले जातात.
 
-[**pain001 ⧉**][00] ही ISO 20022 पेमेंट इनिशिएशन फाइल्स तयार करण्यासाठीची एक ओपन-सोर्स Python लायब्ररी आहे. ती एका संरचित इनपुट (CSV किंवा SQLite) वरून पेमेंट डेटा वाचते, डेटा प्रमाणित करते, एक अनुरूप pain.001.001.09 XML दस्तऐवज रेंडर करते, आणि आउटपुटला ISO 20022 XSD स्कीमाच्या विरुद्ध प्रमाणित करते — हे सर्व एकाच फंक्शन कॉलमध्ये.
+[**pain001 ⧉**][00] ही ISO 20022 पेमेंट इनिशिएशन फाइल्स तयार करण्यासाठीची एक ओपन-सोर्स Python लायब्ररी आहे. ती एका संरचित इनपुट (CSV किंवा SQLite) वरून पेमेंट डेटा वाचते, डेटा प्रमाणित करते, एक अनुरूप pain.001.001.09 XML दस्तऐवज रेंडर करते, आणि आउटपुटला ISO 20022 XSD स्कीमाच्या विरुद्ध प्रमाणित करते: हे सर्व एकाच फंक्शन कॉलमध्ये.
 
 हा लेख ISO 20022 pain.001 संदेश रचना, pain001 इनपुट डेटाला संदेश घटकांशी कशी मॅप करते, प्रमाणीकरण पाइपलाइन, आणि SEPA विरुद्ध CBPR+ कॉन्फिगरेशन पर्याय यांचे वर्णन करतो.
 
@@ -27,7 +27,7 @@ keywords: "pain001, ISO 20022, pain.001.001.09, CustomerCreditTransferInitiation
 
 ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) संदेशाला तीन स्तर असतात:
 
-**GrpHdr** (Group Header) — प्रति फाइल एक:
+**GrpHdr** (Group Header): प्रति फाइल एक:
 
 | घटक | वर्णन | उदाहरण |
 |---|---|---|
@@ -37,18 +37,18 @@ ISO 20022 pain.001.001.09 (CustomerCreditTransferInitiation) संदेशा�
 | `CtrlSum` | सर्व निर्देशित रकमांची बेरीज | `15000.00` |
 | `InitgPty/Nm` | सुरू करणाऱ्या पक्षाचे नाव | `Acme Corp` |
 
-**PmtInf** (Payment Information) — प्रति फाइल एक किंवा अधिक, व्यवहारांना डेबिटर खाते आणि पेमेंट दिनांकानुसार गटबद्ध करते:
+**PmtInf** (Payment Information): प्रति फाइल एक किंवा अधिक, व्यवहारांना डेबिटर खाते आणि पेमेंट दिनांकानुसार गटबद्ध करते:
 
 | घटक | वर्णन |
 |---|---|
 | `PmtInfId` | पेमेंट माहिती ओळखकर्ता |
-| `PmtMtd` | पेमेंट पद्धत — क्रेडिट ट्रान्सफरसाठी नेहमी `TRF` |
+| `PmtMtd` | पेमेंट पद्धत: क्रेडिट ट्रान्सफरसाठी नेहमी `TRF` |
 | `ReqdExctnDt/Dt` | विनंती केलेला अंमलबजावणी दिनांक |
 | `Dbtr/Nm` | डेबिटर (पाठवणारा) नाव |
 | `DbtrAcct/Id/IBAN` | डेबिटर IBAN |
 | `DbtrAgt/FinInstnId/BICFI` | डेबिटर बँकेचा BIC |
 
-**CdtTrfTxInf** (Credit Transfer Transaction Information) — प्रति PmtInf ब्लॉक एक किंवा अधिक:
+**CdtTrfTxInf** (Credit Transfer Transaction Information): प्रति PmtInf ब्लॉक एक किंवा अधिक:
 
 | घटक | वर्णन |
 |---|---|
@@ -157,7 +157,7 @@ CBPR+ अनुपालन SWIFT कॉरस्पॉन्डंट बँक
 ## वारंवार विचारले जाणारे प्रश्न
 
 **pain.001 आणि pain.008 यांच्यात काय फरक आहे?**
-pain.001 (CustomerCreditTransferInitiation) एक क्रेडिट ट्रान्सफर सुरू करते — पाठवणाऱ्याची बँक पाठवणाऱ्याच्या खात्यातून रक्कम डेबिट करते आणि प्राप्तकर्त्याला क्रेडिट करते. pain.008 (CustomerDirectDebitInitiation) एक डायरेक्ट डेबिट सुरू करते — क्रेडिटरची बँक डेबिटरकडून निधी वसूल करते. pain001 ही लायब्ररी फक्त pain.001 फाइल्स तयार करते.
+pain.001 (CustomerCreditTransferInitiation) एक क्रेडिट ट्रान्सफर सुरू करते: पाठवणाऱ्याची बँक पाठवणाऱ्याच्या खात्यातून रक्कम डेबिट करते आणि प्राप्तकर्त्याला क्रेडिट करते. pain.008 (CustomerDirectDebitInitiation) एक डायरेक्ट डेबिट सुरू करते: क्रेडिटरची बँक डेबिटरकडून निधी वसूल करते. pain001 ही लायब्ररी फक्त pain.001 फाइल्स तयार करते.
 
 **pain001 कोणत्या ISO 20022 आवृत्तीला लक्ष्य करते?**
 प्राथमिक लक्ष्य pain.001.001.09 आहे, जी CBPR+ साठी आवश्यक आणि EPC ने नवीन SEPA अंमलबजावणीसाठी अनिवार्य केलेली आवृत्ती आहे. जुन्या बँक इंटरफेसचा वापर करणाऱ्या संस्थांसाठी लायब्ररी `payment_initiation_message_type` पॅरामीटरद्वारे pain.001.001.03 (जुनी SEPA आवृत्ती) लाही समर्थन देते.
@@ -171,9 +171,9 @@ pain001 lxml प्रमाणीकरण संदेशासह एक `pai
 ## संदर्भ
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automate ISO 20022-Compliant Payment File Creation"
 [01]: https://www.iso20022.org/ "ISO 20022: Universal financial industry message scheme"

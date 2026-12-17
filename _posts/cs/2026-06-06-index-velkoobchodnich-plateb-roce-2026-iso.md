@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Vizuální registr posunu velkoobchodních plateb v roce 2026 — migrace zpráv ustupuje programovatelnému zúčtování napříč ISO 20022, tokenizovanými vklady, real-time kolejemi a přeshraniční atomicitou."
+banner_alt: "Vizuální registr posunu velkoobchodních plateb v roce 2026: migrace zpráv ustupuje programovatelnému zúčtování napříč ISO 20022, tokenizovanými vklady, real-time kolejemi a přeshraniční atomicitou."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Všechna práva vyhrazena."
 date: "June 6, 2026"
 description: "Index připravenosti velkoobchodních plateb pro rok 2026: kvalita dat ISO 20022, tokenizované vklady, real-time koleje, přeshraniční zúčtování a efektivita likvidity."
-excerpt: "Indexový rámec pro měření připravenosti velkoobchodních plateb v roce 2026: shoda strukturovaných adres ISO 20022 před listopadovým milníkem SWIFT 2026, zúčtování tokenizovanými vklady, přeshraniční atomicita BIS Project Agorá, orchestrace real-time kolejí a efektivita likvidity. Čtyři procenta — úplnost strukturovaných dat, optimalita směrování po kolejích, prodleva finality zúčtování a pokrytí koridorů Agorá — promění postavení platebních provozů v důkaz připravený pro dohled."
+excerpt: "Indexový rámec pro měření připravenosti velkoobchodních plateb v roce 2026: shoda strukturovaných adres ISO 20022 před listopadovým milníkem SWIFT 2026, zúčtování tokenizovanými vklady, přeshraniční atomicita BIS Project Agorá, orchestrace real-time kolejí a efektivita likvidity. Čtyři procenta (úplnost strukturovaných dat, optimalita směrování po kolejích, prodleva finality zúčtování a pokrytí koridorů Agorá) promění postavení platebních provozů v důkaz připravený pro dohled."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Velkoobchodní platby v roce 2026 leží na průsečíku dvou strukturálních posunů: ISO 20022 protlačuje strukturovaná platební data do provozního modelu a tokenizované vklady spolu s BIS Project Agorá posouvají přeshraniční zúčtování k atomickým, programovatelným a vždy dostupným kolejím. Otázka roku 2026 pro banku už nezní „dokončili jsme migraci zpráv", ale „jsou naše platební provozy měřitelné, směrovatelné a dozorovatelné" — a index ji rozkládá na čtyři přesná procenta: úplnost strukturovaných dat, optimalita směrování po kolejích, prodleva finality zúčtování a pokrytí koridorů Agorá.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Velkoobchodní platby v roce 2026 leží na průsečíku dvou strukturálních posunů: ISO 20022 protlačuje strukturovaná platební data do provozního modelu a tokenizované vklady spolu s BIS Project Agorá posouvají přeshraniční zúčtování k atomickým, programovatelným a vždy dostupným kolejím. Otázka roku 2026 pro banku už nezní „dokončili jsme migraci zpráv", ale „jsou naše platební provozy měřitelné, směrovatelné a dozorovatelné": a index ji rozkládá na čtyři přesná procenta: úplnost strukturovaných dat, optimalita směrování po kolejích, prodleva finality zúčtování a pokrytí koridorů Agorá.</p>
 <p class="post-lead-heading"><strong>Klíčová zjištění</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Listopad 2026 je tvrdý termín, nikoli doporučení.</strong> SWIFT v SR 2026 odstraňuje podporu nestrukturovaných adres; platby bez města a země v určených polích přestávají procházet. Náklady na repair, míra zamítnutí i kapacita provozu se posouvají z „metriky" do „postavení viditelného regulátorem".</li>
   <li><strong>Tokenizované vklady poráží stablecoiny v regulovaném velkoobchodu.</strong> Zachovávají vztah banka–vkladatel i zúčtovací aktivum centrální banky, ale otevírají programovatelnost. Stablecoiny si drží roli na okraji; tokenizované vklady kotví jádro.</li>
   <li><strong>BIS Project Agorá je referencí pro koridory.</strong> Pokud přeshraniční produkt banky neumí běžet uvnitř koridoru Agorá do roku 2027, soutěží na koleji, ze které zbytek trhu už odchází.</li>
-  <li><strong>Orchestrace real-time kolejí je provozním modelem.</strong> Rozhodnutí o vícekolejovém směrování v roce 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) není „která kolej" — je to registr politik, profil likvidity a směrovací motor, který kolej vybírá pro každou platbu.</li>
-  <li><strong>Měřit, nebo být změřen.</strong> Čtyři procenta — úplnost strukturovaných dat, optimalita směrování po kolejích, prodleva finality zúčtování a pokrytí koridorů Agorá — promění postavení plateb v důkaz připravený pro dohled před auditním oknem 2026/27.</li>
+  <li><strong>Orchestrace real-time kolejí je provozním modelem.</strong> Rozhodnutí o vícekolejovém směrování v roce 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) není „která kolej": je to registr politik, profil likvidity a směrovací motor, který kolej vybírá pro každou platbu.</li>
+  <li><strong>Měřit, nebo být změřen.</strong> Čtyři procenta (úplnost strukturovaných dat, optimalita směrování po kolejích, prodleva finality zúčtování a pokrytí koridorů Agorá) promění postavení plateb v důkaz připravený pro dohled před auditním oknem 2026/27.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ Sada signálů 2026 není výzkumnou agendou. Je to dodací checklist, na které
 
 | Signál | Reference G20 / SWIFT / BIS | Implementace na technické platformě |
 |---|---|---|
-| **65 % platebních zpráv stále obsahuje nestrukturované adresy** | [SWIFT SR 2026 — milník strukturovaných adres, listopad 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Validace schématu v middleware plateb dříve, než zpráva dorazí do adaptéru SWIFTNet; automatizovaný parsing adres na vstupu z korporátního kanálu i korespondentské banky. |
+| **65 % platebních zpráv stále obsahuje nestrukturované adresy** | [SWIFT SR 2026: milník strukturovaných adres, listopad 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Validace schématu v middleware plateb dříve, než zpráva dorazí do adaptéru SWIFTNet; automatizovaný parsing adres na vstupu z korporátního kanálu i korespondentské banky. |
 | **Cíl FSB G20: 75 % přeshraničních plateb dokončeno do 1 hodiny do roku 2027** | [Roadmapa přeshraničních plateb FSB, implementační fáze 2026 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Real-time brány pro FX konverzi s předem dohodnutými okny likvidity; háčky pro potvrzení T+0 v klientském portálu; směrovací motor kolejí, který vylučuje koridory neschopné dodržet hodinovou obálku. |
 | **Cíl FSB G20: průměrný náklad přeshraniční transakce pod 1 %, retail pod 3 %** | [Kvantitativní cíle FSB G20 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Telemetrie atribuce nákladů na každém koridoru (FX spread, korespondentský poplatek, lifting cost); registr maržových politik, který vynese non-compliant pricing nahoru ještě před kotací. |
 | **BIS Project Agorá vstupuje do prototypové fáze napříč sedmi centrálními bankami + 41 komerčními bankami** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Integrační specifikace jednotné knihy: uzel pro knihu tokenizovaných vkladů + zúčtovací rovina velkoobchodní CBDC + KYC/AML háčky; on-chain pooly likvidity dimenzované na podíl banky v koridoru. |
-| **Rámec „digitálních peněz" Deutsche Bank krystalizuje v klientské architektuře** | [Deutsche Bank — Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | Wallet-agnostické zúčtovací API, které abstrahuje výběr stablecoinu / tokenizovaného vkladu / CBDC pro každou platbu; programovatelné podmínky vyhodnocované proti registru politik banky, nikoli klienta. |
+| **Rámec „digitálních peněz" Deutsche Bank krystalizuje v klientské architektuře** | [Deutsche Bank: Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | Wallet-agnostické zúčtovací API, které abstrahuje výběr stablecoinu / tokenizovaného vkladu / CBDC pro každou platbu; programovatelné podmínky vyhodnocované proti registru politik banky, nikoli klienta. |
 
 ## Inflexní bod platebních dat
 
 ISO 20022 se posunulo z projektu formátu zpráv do provozního modelu kvality dat. Pokud jsou data o beneficientovi, dlužníkovi, věřiteli, agentovi, městu, zemi, účelu a stranách slabá, banka zažije zamítnutí, repairy, sankční tření, frustraci klientů a slabou analytiku.
 
-**SR 2026 mění tohle v tvrdou smlouvu, ne v doporučení.** SWIFT Standards Release 2026 (listopad 2026) vynucuje pravidlo strukturované adresy na úrovni sítě — zprávy, jejichž element `<PstlAdr>` neobsahuje `<TwnNm>` a `<Ctry>`, budou zamítnuty při příjmu validačním stackem SWIFTNet, nikoli označeny k opravě. Repair queue přestává být back-office nákladovou položkou a stává se událostí selhání zúčtování s prodlevou viditelnou pro klienta. Provozní týmy, které SR 2026 berou jako „přísnější pokyn", pracují podle špatného runbooku.
+**SR 2026 mění tohle v tvrdou smlouvu, ne v doporučení.** SWIFT Standards Release 2026 (listopad 2026) vynucuje pravidlo strukturované adresy na úrovni sítě: zprávy, jejichž element `<PstlAdr>` neobsahuje `<TwnNm>` a `<Ctry>`, budou zamítnuty při příjmu validačním stackem SWIFTNet, nikoli označeny k opravě. Repair queue přestává být back-office nákladovou položkou a stává se událostí selhání zúčtování s prodlevou viditelnou pro klienta. Provozní týmy, které SR 2026 berou jako „přísnější pokyn", pracují podle špatného runbooku.
 
 ### Shoda strukturovaných platebních dat v rámci ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: PvP zúčtování dokončeno
 ```
 
-Zúčtování je atomické konstrukčně: buď oba legy commitnou, nebo se oba vrátí zpět. Finalita zúčtování na legu velkoobchodní CBDC činí převod tokenizovaného vkladu komerční banky účinným bez korespondentského rizika. Jednotná kniha je koordinační rovinou, nikoli platebním systémem v pravém slova smyslu — zúčtovací aktivum nadále emituje centrální banka a vkladový závazek nadále knihuje komerční banka.
+Zúčtování je atomické konstrukčně: buď oba legy commitnou, nebo se oba vrátí zpět. Finalita zúčtování na legu velkoobchodní CBDC činí převod tokenizovaného vkladu komerční banky účinným bez korespondentského rizika. Jednotná kniha je koordinační rovinou, nikoli platebním systémem v pravém slova smyslu: zúčtovací aktivum nadále emituje centrální banka a vkladový závazek nadále knihuje komerční banka.
 
 ## Nový velkoobchodní platební produkt
 

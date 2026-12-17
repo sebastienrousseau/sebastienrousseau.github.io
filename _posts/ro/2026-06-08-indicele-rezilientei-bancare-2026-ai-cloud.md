@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Fotografie arhitecturală abstractă folosită ca element vizual cheie pentru Indicele rezilienței bancare 2026 — combină riscul AI, riscul de concentrare cloud, securitatea quantum-safe, continuitatea plăților și dependența critică de terți într-un singur tablou de bord al rezilienței operaționale"
+banner_alt: "Fotografie arhitecturală abstractă folosită ca element vizual cheie pentru Indicele rezilienței bancare 2026: combină riscul AI, riscul de concentrare cloud, securitatea quantum-safe, continuitatea plăților și dependența critică de terți într-un singur tablou de bord al rezilienței operaționale"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Indicele rezilienței bancare 2026"
 short_name: "sebastienrousseau"
 subtitle: "Reziliența operațională acoperă acum sistemele AI, platformele cloud, dependențele criptografice, șinele de plată și furnizorii terți; băncile au nevoie de un indice combinat."
 tags: "reziliență bancară, DORA, risc AI, concentrare cloud, risc cuantic, reziliența plăților"
-excerpt: "Un indice al rezilienței bancare pentru 2026 — combină riscul AI, concentrarea cloud, migrarea quantum-safe, continuitatea plăților și dependența critică de terți într-un singur tablou de bord al rezilienței operaționale pe care consiliul și autoritatea de supraveghere îl pot citi împreună."
+excerpt: "Un indice al rezilienței bancare pentru 2026: combină riscul AI, concentrarea cloud, migrarea quantum-safe, continuitatea plăților și dependența critică de terți într-un singur tablou de bord al rezilienței operaționale pe care consiliul și autoritatea de supraveghere îl pot citi împreună."
 theme-color: "0, 83, 191"
 title: "Indicele rezilienței bancare în 2026: AI, cloud, cuantic, plăți și risc de concentrare terț"
 url: "https://sebastienrousseau.com/ro/2026-06-08-indicele-rezilientei-bancare-2026-ai-cloud"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Un indice al rezilienței bancare pentru 2026 — riscul AI, concentrarea cloud, migrarea quantum-safe, continuitatea plăților și dependența critică de terți măsurate împreună, nu ca cinci silozuri de conformitate separate.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Un indice al rezilienței bancare pentru 2026: riscul AI, concentrarea cloud, migrarea quantum-safe, continuitatea plăților și dependența critică de terți măsurate împreună, nu ca cinci silozuri de conformitate separate.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Reziliența nu mai este per-domeniu.</strong> AI, cloud, criptografia, plățile și terții formează o singură suprafață interdependentă de eșec — indicele măsoară sistemul, nu părțile.</li>
+  <li><strong>Reziliența nu mai este per-domeniu.</strong> AI, cloud, criptografia, plățile și terții formează o singură suprafață interdependentă de eșec: indicele măsoară sistemul, nu părțile.</li>
   <li><strong>Consiliul are nevoie de un singur tablou de bord.</strong> RTO, RPO, dovezile de recuperare, recența testelor de ieșire și indicatorii de concentrare consolidate într-un singur raport pe care comitetul de audit îl poate parcurge dintr-o singură ședință.</li>
-  <li><strong>DORA este cadrul de reglementare obligatoriu.</strong> Registrul ICT, planurile de ieșire, TLPT și limitele de concentrare a terților definesc ce înseamnă „pregătit" în UE — iar autoritățile de supraveghere cer acum dovezi, nu narațiune.</li>
+  <li><strong>DORA este cadrul de reglementare obligatoriu.</strong> Registrul ICT, planurile de ieșire, TLPT și limitele de concentrare a terților definesc ce înseamnă „pregătit" în UE: iar autoritățile de supraveghere cer acum dovezi, nu narațiune.</li>
   <li><strong>Migrarea quantum-safe este un indicator al rezilienței operaționale, nu un indicator de securitate.</strong> Datele cu durată lungă de viață expuse astăzi pică testul de reziliență de mâine.</li>
   <li><strong>Concentrarea terților este acum sistemică.</strong> Dependențele de un singur hyperscaler, un singur PSP, un singur furnizor LLM se traduc în puncte unice de eșec pe tabloul de bord al rezilienței.</li>
 </ul>

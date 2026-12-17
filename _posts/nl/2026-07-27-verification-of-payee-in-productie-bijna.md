@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee in productie: negen maanden bijna-overeenkomsten, batchbestanden en onbeprijsde aansprakelijkheid
 
-**De controle op de begunstigde hield op een product te zijn op de dag dat het een verplichting werd.** Sinds 9 oktober 2025 moet elke betaaldienstverlener in een lidstaat van de eurozone Verification of Payee kosteloos aanbieden op overboekingen, op grond van Regulation (EU) 2024/886. De controle zelf is niet moeilijk: vergelijk een naam met de naam die op een rekening staat en geef antwoord. Moeilijk is alles eromheen — een responsbudget van vijf seconden, een middenantwoord dat noch ja noch nee is, zakelijke bestanden die uit elkaar moeten voordat ze gecontroleerd kunnen worden, en een aansprakelijkheidsgrens die zowel de verordening als het scheme rulebook weigert te trekken.
+**De controle op de begunstigde hield op een product te zijn op de dag dat het een verplichting werd.** Sinds 9 oktober 2025 moet elke betaaldienstverlener in een lidstaat van de eurozone Verification of Payee kosteloos aanbieden op overboekingen, op grond van Regulation (EU) 2024/886. De controle zelf is niet moeilijk: vergelijk een naam met de naam die op een rekening staat en geef antwoord. Moeilijk is alles eromheen: een responsbudget van vijf seconden, een middenantwoord dat noch ja noch nee is, zakelijke bestanden die uit elkaar moeten voordat ze gecontroleerd kunnen worden, en een aansprakelijkheidsgrens die zowel de verordening als het scheme rulebook weigert te trekken.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Het is een nutsvoorziening, geen functionaliteit.</strong> Article 5c van Regulation (EU) 2024/886 eist de dienst kosteloos, en die geldt voor alle SEPA-overboekingen binnen scope, niet alleen de instant variant. Er valt geen premiumlaag te verkopen.</li>
   <li><strong>Het middenantwoord is het lastige.</strong> Match en Geen match zijn operationeel simpel. "Bijna-overeenkomst" legt het oordeel bij de betaler, en het ontwerp van dat ene scherm bepaalt of de controle werkt of wordt weggetraind.</li>
-  <li><strong>Batchbestanden braken het model.</strong> Een zakelijk bestand is niet één betaling. Het moet worden ontrafeld in losse verzoeken, elk beantwoord binnen het plafond van vijf seconden uit het scheme. Daarom geeft de verordening niet-consumenten een afmelding — en daarom is die afmelding nu het echte controlepunt.</li>
+  <li><strong>Batchbestanden braken het model.</strong> Een zakelijk bestand is niet één betaling. Het moet worden ontrafeld in losse verzoeken, elk beantwoord binnen het plafond van vijf seconden uit het scheme. Daarom geeft de verordening niet-consumenten een afmelding: en daarom is die afmelding nu het echte controlepunt.</li>
   <li><strong>Aansprakelijkheid verschoof zonder herprijzing.</strong> Het rulebook definieert antwoorden, geen gevolgen. Een bank die waarschuwde en een betaler die doorging, twisten nu over een grens die contract noch verordening precies benoemt.</li>
 </ul>
 <p class="post-lead-related"><strong>Meer lezen:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentic betalingen in het bankwezen: toestemming, aansprakelijkheid en de nieuwe betaal-UX</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">De multi-rail bank in 2026</a>.</p>
@@ -118,26 +118,26 @@ Zij is **kosteloos voor de betaler**. Article 5c laat geen ruimte voor een premi
 
 Zij is **niet beperkt tot instant betalingen**. Het instrument kwam weliswaar binnen via de Instant Payments Regulation, maar de verificatieplicht hangt aan overboekingen binnen scope in het algemeen, inclusief gewone SEPA-overboekingen. Instellingen die hun programma alleen op SCT Inst afbakenden, troffen een fors groter integratieoppervlak aan dan gepland.
 
-Zij is **aan een tijdsvenster gebonden**. Het scheme van de European Payments Council stelt een plafond van vijf seconden waarbinnen de verzoekende PSP een antwoord moet krijgen, met in normale bedrijfsvoering een aanmerkelijk snellere norm. Dat getal is geen service-level objective waarover een bank intern onderhandelt. Het is een schemevoorwaarde, en alles bovenstrooms — de UX van de betaalinitiatie, kanaaltime-outs, retrybeleid, bestandsverwerking — moet erbinnen passen.
+Zij is **aan een tijdsvenster gebonden**. Het scheme van de European Payments Council stelt een plafond van vijf seconden waarbinnen de verzoekende PSP een antwoord moet krijgen, met in normale bedrijfsvoering een aanmerkelijk snellere norm. Dat getal is geen service-level objective waarover een bank intern onderhandelt. Het is een schemevoorwaarde, en alles bovenstrooms (de UX van de betaalinitiatie, kanaaltime-outs, retrybeleid, bestandsverwerking) moet erbinnen passen.
 
 Het gevolg is structureel. Verificatie werd een gedeelde nutsvoorziening met een vast latencybudget en zonder omzetregel. Het is een kostenpost van het aanhouden van een betaalrekening.
 
 ## Wat het scheme werkelijk eist
 
-Het EPC-scheme definieert de berichtuitwisseling en, cruciaal, het vocabulaire van het antwoord. De verzoekende PSP vraagt; de antwoordende PSP — die de rekening achter het IBAN houdt — antwoordt met een classificatie in plaats van met de volledige naam van de rekeninghouder.
+Het EPC-scheme definieert de berichtuitwisseling en, cruciaal, het vocabulaire van het antwoord. De verzoekende PSP vraagt; de antwoordende PSP, die de rekening achter het IBAN houdt, antwoordt met een classificatie in plaats van met de volledige naam van de rekeninghouder.
 
 ### Tabel 1: Antwoordtypen en wat elk daarvan verplicht
 
 | Antwoord | Wat het betekent | Wat de betaler ziet | Wat de PSP moet kunnen aantonen |
 | ---- | ---- | ---- | ---- |
 | **Match** | De opgegeven naam komt overeen met de naam op de rekening | Doorgaan zonder frictie | Dat de controle is uitgevoerd en het antwoord is vastgelegd |
-| **Bijna-overeenkomst** | De namen komen sterk maar niet exact overeen — afkorting, handelsnaam, verwisselde onderdelen | Een waarschuwing, en in het ontwerp van het scheme de daadwerkelijk gehouden naam, zodat de betaler kan oordelen | De exact getoonde tekst, het tijdstempel en de daaropvolgende keuze van de betaler |
+| **Bijna-overeenkomst** | De namen komen sterk maar niet exact overeen: afkorting, handelsnaam, verwisselde onderdelen | Een waarschuwing, en in het ontwerp van het scheme de daadwerkelijk gehouden naam, zodat de betaler kan oordelen | De exact getoonde tekst, het tijdstempel en de daaropvolgende keuze van de betaler |
 | **Geen match** | De naam komt niet overeen met de rekening | Een expliciete waarschuwing vóór autorisatie | De inhoud van de waarschuwing en het eventueel negeren daarvan |
 | **Verificatie niet mogelijk** | Geen antwoord binnen het venster, of de antwoordende partij kan het verzoek niet bedienen | Een neutrale mededeling dat de controle niet kon worden afgerond | Waarom het misging, en dat de betaler is geïnformeerd |
 
-De vierde regel is die welke de meeste programma's onvoldoende hebben ontworpen. Een time-out is geen interne fout om weg te slikken. Het is een schemeuitkomst met een verplichte mededeling, en die zal optreden — bij incidenten aan de antwoordende kant, bij degradatie van een RVM, of bij simpele netwerkvariatie dicht tegen het plafond.
+De vierde regel is die welke de meeste programma's onvoldoende hebben ontworpen. Een time-out is geen interne fout om weg te slikken. Het is een schemeuitkomst met een verplichte mededeling, en die zal optreden: bij incidenten aan de antwoordende kant, bij degradatie van een RVM, of bij simpele netwerkvariatie dicht tegen het plafond.
 
-Interoperabiliteit loopt via **Routing and/or Verification Mechanisms**. Een PSP mag tegenpartijen bereiken via een RVM in plaats van bilaterale bereikbaarheid te bouwen naar elke instelling in SEPA, en RVM's moeten een kwalificatieproces van de EPC doorlopen. Dat was de juiste architectuurkeuze — het alternatief is een onbouwbaar mesh — maar het zet een geconcentreerde derde partij in het autorisatiepad van een gereguleerde betaaldienst. Dat hoort in het DORA-informatieregister en in de concentratierisicoanalyse, niet alleen in een leveranciersdossier.
+Interoperabiliteit loopt via **Routing and/or Verification Mechanisms**. Een PSP mag tegenpartijen bereiken via een RVM in plaats van bilaterale bereikbaarheid te bouwen naar elke instelling in SEPA, en RVM's moeten een kwalificatieproces van de EPC doorlopen. Dat was de juiste architectuurkeuze, het alternatief is een onbouwbaar mesh, maar het zet een geconcentreerde derde partij in het autorisatiepad van een gereguleerde betaaldienst. Dat hoort in het DORA-informatieregister en in de concentratierisicoanalyse, niet alleen in een leveranciersdossier.
 
 ## De bijna-overeenkomst is het hele probleem
 
@@ -153,19 +153,19 @@ Twee ontwerpkeuzes veranderen de uitkomst wezenlijk.
 
 **Maak het negeren van de waarschuwing bewust en vastgelegd.** De beslissing van de betaler na een waarschuwing is het belangrijkste artefact dat de interactie oplevert. Zij bepaalt wie de schade draagt. Het hoort een expliciete handeling te zijn, vastgelegd met de exact getoonde tekst, niet een impliciet gevolg van het indrukken van dezelfde knop als altijd.
 
-**Meet vervolgens wat er werkelijk toe doet.** Niet het aantal opgeworpen waarschuwingen, maar het aandeel dat is genegeerd — en daarbinnen: hoeveel er later zijn betwist. Een hoog percentage genegeerde waarschuwingen bij echte betalingen betekent dat de matching te streng staat. Een hoog percentage geschillen binnen die groep betekent dat de waarschuwing niet wordt gelezen.
+**Meet vervolgens wat er werkelijk toe doet.** Niet het aantal opgeworpen waarschuwingen, maar het aandeel dat is genegeerd: en daarbinnen: hoeveel er later zijn betwist. Een hoog percentage genegeerde waarschuwingen bij echte betalingen betekent dat de matching te streng staat. Een hoog percentage geschillen binnen die groep betekent dat de waarschuwing niet wordt gelezen.
 
 ## Batchbestanden braken het model, en de afmelding werd de controle
 
 Losse particuliere betalingen waren nooit het lastige geval. Zakelijke betaalbestanden wel.
 
-Een zakelijke klant levert een betaalbestand aan — doorgaans een `pain.001` — met honderden of duizenden overboekingen. Verificatie werkt niet op bestanden. Zij werkt op begunstigden. De bank moet het bestand dus ontrafelen, per regel een verzoek opwerpen en antwoorden verzamelen, elk onder hetzelfde plafond van vijf seconden, voordat het bestand vrijgegeven kan worden. De eigen verduidelijkingen van het scheme over batchverwerking bestaan omdat dit niet uit de tekst van de verordening bleek.
+Een zakelijke klant levert een betaalbestand aan: doorgaans een `pain.001`: met honderden of duizenden overboekingen. Verificatie werkt niet op bestanden. Zij werkt op begunstigden. De bank moet het bestand dus ontrafelen, per regel een verzoek opwerpen en antwoorden verzamelen, elk onder hetzelfde plafond van vijf seconden, voordat het bestand vrijgegeven kan worden. De eigen verduidelijkingen van het scheme over batchverwerking bestaan omdat dit niet uit de tekst van de verordening bleek.
 
 De verordening zag de druk aankomen. Betaaldienstgebruikers die geen consument zijn, mogen zich afmelden voor de verificatiedienst bij het aanleveren van meerdere betaalopdrachten als pakket, en zich weer aanmelden. Die ene bepaling draagt nu een onevenredig deel van de operationele last, en verdient behandeling als beheersmaatregel in plaats van als gemak.
 
 Voor zakelijke bankteams volgen daaruit twee gevolgen.
 
-De afmelding is een **risicobeslissing die één keer wordt genomen en duizenden keren wordt geërfd**. Een treasurer die verificatie laat vervallen voor batchaanlevering, heeft een fraudecontrole verwijderd uit elke betaling in elk toekomstig bestand totdat het besluit opnieuw tegen het licht gaat. Zij hoort de beoordelingsfrequentie van een mandaatwijziging te dragen, met een benoemde eigenaar, een vervaldatum en een periodieke herbevestiging — geen vinkje dat bij onboarding is gezet en nooit meer is gezien.
+De afmelding is een **risicobeslissing die één keer wordt genomen en duizenden keren wordt geërfd**. Een treasurer die verificatie laat vervallen voor batchaanlevering, heeft een fraudecontrole verwijderd uit elke betaling in elk toekomstig bestand totdat het besluit opnieuw tegen het licht gaat. Zij hoort de beoordelingsfrequentie van een mandaatwijziging te dragen, met een benoemde eigenaar, een vervaldatum en een periodieke herbevestiging: geen vinkje dat bij onboarding is gezet en nooit meer is gezien.
 
 Het **betere antwoord ligt bovenstrooms**. Verificatie bij bestandsaanlevering zit op het verkeerde punt in de levenscyclus: de begunstigde is weken eerder in het ERP- of treasurysysteem gezet, en dáár richt een vervangen rekeningnummer zijn schade aan. Verificatie draaien bij het vastleggen van een begunstigde en bij elke latere wijziging van bankgegevens verplaatst de controle naar het moment van de wijziging, haalt de latencydruk volledig van de betaalrun af en levert een veel kleiner volume controles op bij een veel waardevoller besluit. Banken die verificatie op begunstigdeniveau als doorlopende dienst aanbieden aan zakelijke klanten, lossen het echte probleem op; banken die alleen bij aanlevering verifiëren, lossen de deadline op.
 
@@ -175,7 +175,7 @@ Het scheme definieert antwoorden. Het definieert geen gevolgen. In dat gat zit d
 
 Neem de reeks die nu routine is. Een bank werpt een waarschuwing voor een bijna-overeenkomst op. De betaler gaat door. Het geld gaat naar een fraudeur. De bank heeft haar verplichting exact uitgevoerd en kan dat aantonen. De betaler zegt dat de waarschuwing dubbelzinnig was en dat hem niet is verteld wat er werkelijk mis was.
 
-Beide posities zijn verdedigbaar, en dat is het probleem. De verordening verplicht de dienst en voorziet gevolgen voor de daaruit voortvloeiende schade wanneer een PSP haar niet levert. Zij beslecht niet het geval waarin de dienst werkte, de waarschuwing is getoond en de mens de verkeerde keuze maakte. Nationale implementaties, uitspraken van geschillenbeslechters en — na verloop van tijd — jurisprudentie zullen dit ongelijkmatig beslechten over de lidstaten heen.
+Beide posities zijn verdedigbaar, en dat is het probleem. De verordening verplicht de dienst en voorziet gevolgen voor de daaruit voortvloeiende schade wanneer een PSP haar niet levert. Zij beslecht niet het geval waarin de dienst werkte, de waarschuwing is getoond en de mens de verkeerde keuze maakte. Nationale implementaties, uitspraken van geschillenbeslechters en, na verloop van tijd, jurisprudentie zullen dit ongelijkmatig beslechten over de lidstaten heen.
 
 Voor instellingen die die uitkomst liever vormgeven dan ondergaan, volgen drie dingen.
 
@@ -196,7 +196,7 @@ Voor instellingen die al live zijn, is het werk nu consolidatie in plaats van op
 5. **Herbevestig elke batchafmelding.** Zet er een vervaldatum op. Benoem een eigenaar. Maak verlenging een beslissing in plaats van het uitblijven ervan.
 6. **Bereid u voor op de niet-euro-tranche.** Aanbieders buiten de eurozone komen op een later tijdpad in scope, doorlopend tot in 2027. Instellingen die in beide werken, horen één capaciteit te bouwen, geen twee.
 
-De verordening nam de keuze weg of er geverifieerd wordt. Wat rest is volledig een vraag van hoe goed — en het verschil tussen een implementatie die fraude terugdringt en een die slechts een auditor tevredenstelt, is op drie plekken zichtbaar: het scherm voor bijna-overeenkomsten, het register van batchafmeldingen en het bewijsspoor achter een genegeerde waarschuwing.
+De verordening nam de keuze weg of er geverifieerd wordt. Wat rest is volledig een vraag van hoe goed: en het verschil tussen een implementatie die fraude terugdringt en een die slechts een auditor tevredenstelt, is op drie plekken zichtbaar: het scherm voor bijna-overeenkomsten, het register van batchafmeldingen en het bewijsspoor achter een genegeerde waarschuwing.
 
 ## Veelgestelde vragen
 
@@ -204,7 +204,7 @@ De verordening nam de keuze weg of er geverifieerd wordt. Wat rest is volledig e
 Nee. De eis is weliswaar ingevoerd via de Instant Payments Regulation, maar de verificatieplicht hangt aan overboekingen binnen scope in het algemeen, inclusief gewone SEPA-overboekingen, niet alleen aan SCT Inst. Programma's die alleen op instant betalingen waren afgebakend, onderschatten het integratieoppervlak.
 
 **Mag een bank kosten rekenen voor Verification of Payee?**  
-Niet aan de betaler voor de dienst die Article 5c eist — de verordening verplicht die kosteloos. Aanpalende diensten die verder gaan dan de verplichting, zoals het verifiëren van begunstigden bij vastlegging of bij wijziging van bankgegevens voor zakelijke klanten, vallen buiten die beperking, en daar bestaat wel degelijk een commerciële propositie.
+Niet aan de betaler voor de dienst die Article 5c eist: de verordening verplicht die kosteloos. Aanpalende diensten die verder gaan dan de verplichting, zoals het verifiëren van begunstigden bij vastlegging of bij wijziging van bankgegevens voor zakelijke klanten, vallen buiten die beperking, en daar bestaat wel degelijk een commerciële propositie.
 
 **Wat gebeurt er als de antwoordende instelling niet op tijd antwoordt?**  
 Het scheme stelt een maximum van vijf seconden waarbinnen de verzoekende PSP een antwoord moet krijgen. Een time-out levert de uitkomst "verificatie niet mogelijk" op, een gedefinieerd resultaat waarover de betaler moet worden geïnformeerd, geen interne fout om te onderdrukken. Elke instelling moet per kanaal beslissen of die uitkomst blokkeert, waarschuwt of doorlaat.
@@ -221,6 +221,6 @@ Niet automatisch, en niet overal gelijk. De verordening verplicht de dienst; zij
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Beschikbaar op: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Beschikbaar op: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Beschikbaar op: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Beschikbaar op: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Beschikbaar op: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Beschikbaar op: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Beschikbaar op: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

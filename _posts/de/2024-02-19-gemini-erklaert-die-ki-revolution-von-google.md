@@ -1,12 +1,12 @@
 ---
 title: "Gemini 1.5 entschlüsselt: die KI-Revolution von Google erklärt"
 subtitle: "Eingehender Blick auf den jüngsten KI-Durchbruch von Google"
-description: "Googles Gemini 1.5 skaliert das Kontextfenster über die 1-Million-Token-Marke hinaus. Was das für retrieval-augmentierte Finanzanwendungen freischaltet — und welche Kompromisse zu kennen sind."
+description: "Googles Gemini 1.5 skaliert das Kontextfenster über die 1-Million-Token-Marke hinaus. Was das für retrieval-augmentierte Finanzanwendungen freischaltet, und welche Kompromisse zu kennen sind."
 date: "February 19, 2024"
 language: "de"
 locale: "de_DE"
 banner: "https://cloudcdn.pro/stocks/images/abstract-visualization-of-gemini.webp"
-banner_alt: "Abstrakte Visualisierung von KI-Netzwerken — als Sinnbild der Fähigkeiten von Gemini 1.5"
+banner_alt: "Abstrakte Visualisierung von KI-Netzwerken, als Sinnbild der Fähigkeiten von Gemini 1.5"
 keywords: "Gemini 1.5, Google AI, Mixture-of-Experts-Architektur, Recheneffizienz, Erweiterung des Kontextfensters, KI-Innovation, Transformation der Datenanalyse, In-Context-Learning, KI-Anwendungsfälle, Technologierevolution"
 ---
 
@@ -14,7 +14,7 @@ keywords: "Gemini 1.5, Google AI, Mixture-of-Experts-Architektur, Recheneffizien
 
 ## Die Entwicklung von Gemini: von 1.0 zu 1.5
 
-Gemini 1.5 baut auf einer neuen Version der Mixture-of-Experts-(MoE-)Architektur auf und stärkt seine Fähigkeit, die relevantesten Pfade in seinem neuronalen Netz selektiv zu aktivieren. Dieser Fortschritt steigert Effizienz und Leistung erheblich und erlaubt Gemini 1.5, bis zu einer Million Token zu verarbeiten. Diese Funktion ermöglicht es dem Modell, große Datensätze zu verarbeiten — Videos, Audios und komplexe Codebasen — und übertrifft damit Gemini 1.0.
+Gemini 1.5 baut auf einer neuen Version der Mixture-of-Experts-(MoE-)Architektur auf und stärkt seine Fähigkeit, die relevantesten Pfade in seinem neuronalen Netz selektiv zu aktivieren. Dieser Fortschritt steigert Effizienz und Leistung erheblich und erlaubt Gemini 1.5, bis zu einer Million Token zu verarbeiten. Diese Funktion ermöglicht es dem Modell, große Datensätze zu verarbeiten (Videos, Audios und komplexe Codebasen) und übertrifft damit Gemini 1.0.
 
 ### Durchbruch bei Effizienz und Qualität
 
@@ -38,7 +38,7 @@ Der rasche Fortschritt von Sprachmodellen wie Gemini 1.5 wirft wichtige Fragen z
 
 ## Fazit
 
-Gemini 1.5 markiert einen bedeutenden Fortschritt in der KI-Technologie. Er verbessert die Effizienz, erweitert den Kontext und führt innovative Anwendungen ein — und setzt damit neue Standards für die Technologie. Er wird unsere Interaktionen mit Technologie revolutionieren und die Zukunft der KI-Innovation prägen.
+Gemini 1.5 markiert einen bedeutenden Fortschritt in der KI-Technologie. Er verbessert die Effizienz, erweitert den Kontext und führt innovative Anwendungen ein, und setzt damit neue Standards für die Technologie. Er wird unsere Interaktionen mit Technologie revolutionieren und die Zukunft der KI-Innovation prägen.
 
 [00]: https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/ "Google's Gemini 1.5: The Next Generation of AI Models"
 [01]: https://deepmind.google/technologies/gemini/#introduction "Gemini - Google DeepMind"

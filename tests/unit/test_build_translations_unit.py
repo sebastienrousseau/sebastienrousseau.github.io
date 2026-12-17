@@ -39,7 +39,7 @@ def _fr_bound(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# _chrome — JSON-LD patch passes
+# _chrome: JSON-LD patch passes
 # ---------------------------------------------------------------------------
 
 BREADCRUMB = (
@@ -63,7 +63,7 @@ def test_swap_breadcrumb_localises_items():
 
 def test_swap_breadcrumb_home_label_follows_bound_language():
     """Regression: the Home crumb was hardcoded to French "Accueil" for
-    every locale — de/ja/ar pages shipped a French breadcrumb name."""
+    every locale: de/ja/ar pages shipped a French breadcrumb name."""
     st.bind_lang("de")
     out = _chrome._swap_breadcrumb(f"<html>{BREADCRUMB}</html>", "mein-slug", "Titel DE")
     assert '"name":"Startseite"' in out
@@ -73,7 +73,7 @@ def test_swap_breadcrumb_home_label_follows_bound_language():
 def test_swap_breadcrumb_malformed_json_warns_and_keeps_html(capsys):
     """Task-2 regression: a malformed BreadcrumbList block must leave
     the HTML byte-identical AND print a one-line stderr warning naming
-    the page — silent failure is how /he/ shipped a broken breadcrumb."""
+    the page: silent failure is how /he/ shipped a broken breadcrumb."""
     html = (
         '<html><script type="application/ld+json">'
         '{"@type":"BreadcrumbList","itemListElement":[{oops]}'
@@ -178,7 +178,7 @@ def test_localize_inlanguage_globally_skips_malformed_and_absent():
 
 
 # ---------------------------------------------------------------------------
-# _chrome — lang attribute, dates, links
+# _chrome: lang attribute, dates, links
 # ---------------------------------------------------------------------------
 
 
@@ -278,7 +278,7 @@ def test_date_today_is_iso():
 
 
 # ---------------------------------------------------------------------------
-# _state — bind_lang contract
+# _state: bind_lang contract
 # ---------------------------------------------------------------------------
 
 
@@ -297,7 +297,7 @@ def test_fr_slug_falls_back_to_en():
 
 
 # ---------------------------------------------------------------------------
-# _maps — EN URL canonicalisation + title/desc maps
+# _maps: EN URL canonicalisation + title/desc maps
 # ---------------------------------------------------------------------------
 
 
@@ -320,7 +320,7 @@ def test_rewrite_en_urls_absorbs_an_existing_locale_prefix():
     The origin group is optional and the pattern unanchored, so on
     "…com/fr/<slug>" the origin matched empty right after "/fr" and the
     replacement re-added the prefix, emitting "/fr/fr/…". 103 links across
-    the site 404'd on it — invisible to the internal audit, which treats an
+    the site 404'd on it: invisible to the internal audit, which treats an
     absolute self-link as external.
     """
     en = next(iter(st.EN_TO_FR))
@@ -379,7 +379,7 @@ def test_title_and_description_maps_cache_per_language():
 
 
 # ---------------------------------------------------------------------------
-# _search — text extraction
+# _search: text extraction
 # ---------------------------------------------------------------------------
 
 
@@ -406,7 +406,7 @@ def test_build_fr_search_index_missing_out_dir(monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# _run — driver edge cases
+# _run: driver edge cases
 # ---------------------------------------------------------------------------
 
 
@@ -452,6 +452,37 @@ def test_render_translation_title_falls_back_to_title_and_site(tmp_path, monkeyp
     assert _render_with_shell(tmp_path, monkeypatch, fm).startswith("Un titre ")
 
 
+REPORT_SHELL = (
+    '<!DOCTYPE html><html lang="en-GB"><head><title>T</title></head><body>'
+    '<main id="main" class="content ap-section"> <div class="wrap report-wrap">'
+    '<article class="report-article"><p>English body.</p></article></div></main>'
+    "</body></html>"
+)
+
+
+@pytest.mark.parametrize("wrapped", [True, False])
+def test_render_translation_keeps_the_report_article(tmp_path, monkeypatch, wrapped):
+    # The English report layout wraps the body in article.report-article, and
+    # the article spacing rules hang off it: a translation must keep it.
+    slug = "2026-01-01-report"
+    shell = (
+        REPORT_SHELL
+        if wrapped
+        else REPORT_SHELL.replace('<article class="report-article">', "").replace("</article>", "")
+    )
+    (tmp_path / slug).mkdir()
+    (tmp_path / slug / "index.html").write_text(shell, encoding="utf-8")
+    monkeypatch.setattr(st, "PUBLIC", tmp_path)
+    fm = {"title": "Titre", "description": "Description.", "date": "May 19, 2026"}
+    out = _article.render_translation(slug, fm, "Corps de l'article.")
+    assert out is not None
+    assert "English body." not in out
+    assert ('<article class="report-article">' in out) is wrapped
+    if wrapped:
+        start = out.index('<article class="report-article">')
+        assert out.index("Corps de l", start) < out.index("</article>", start)
+
+
 def test_render_one_lang_legacy_en_stem_and_unrenderable_post(tmp_path, monkeypatch):
     # A dated post whose stem is NOT in FR_TO_EN takes the legacy
     # EN-slug branch; render_translation returning None skips the page.
@@ -483,7 +514,7 @@ def test_render_static_translation_unknown_slug_returns_none():
 
 
 # ---------------------------------------------------------------------------
-# _article — lead / takeaway derivation edge cases
+# _article: lead / takeaway derivation edge cases
 # ---------------------------------------------------------------------------
 
 
@@ -502,6 +533,21 @@ def test_collect_paragraph_skips_and_breaks_on_link_definitions():
 
 def test_collect_paragraph_ends_at_a_list():
     lines = ["- intro bullet", "Première phrase.", "- puce", "Suite."]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+
+
+def test_collect_paragraph_breaks_on_a_list_item():
+    # A list item skipped before the paragraph, and one after it ends it.
+    lines = ["- intro bullet", "Première phrase.", "* puce", "Suite."]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+
+
+def test_collect_paragraph_breaks_on_a_heading_or_a_list_after_text():
+    # A heading or a list item right after text ends the paragraph; one
+    # before any text is skipped. Do not rely on a post happening to do so.
+    lines = ["## Titre", "Première phrase.", "## Suite"]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+    lines = ["- point", "Première phrase.", "- autre point"]
     assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
 
 
@@ -561,13 +607,13 @@ def test_strip_postbuild_furniture_removes_en_ws2_components():
     assert '<p class="sub">' in out  # deck demoted, not removed
     assert 'class="share-rail' not in out
     assert 'class="byline-strap"' not in out
-    # Idempotent — second pass produces the same byte stream.
+    # Idempotent: second pass produces the same byte stream.
     assert _article._strip_postbuild_furniture(out) == out
 
 
 def test_derive_fr_takeaways_h2_then_h3():
     md = (
-        "## Introduction\n\nGeneric — skipped.\n\n"
+        "## Introduction\n\nGeneric: skipped.\n\n"
         "## Vrai sujet\n\nPremière **phrase** du sujet. Deuxième.\n\n"
         "### Sous-sujet\n\nDétail [lien](https://x) ici.\n"
     )
@@ -577,7 +623,7 @@ def test_derive_fr_takeaways_h2_then_h3():
 
 
 # ---------------------------------------------------------------------------
-# _maps — empty-state and miss branches
+# _maps: empty-state and miss branches
 # ---------------------------------------------------------------------------
 
 
@@ -690,7 +736,7 @@ def test_rewrite_related_card_unknown_and_untitled_slugs():
 
 
 # ---------------------------------------------------------------------------
-# _pages — shell-missing and JSON-LD branches
+# _pages: shell-missing and JSON-LD branches
 # ---------------------------------------------------------------------------
 
 
@@ -774,7 +820,7 @@ def test_write_static_translations_topic_subpages(monkeypatch, tmp_path, capsys)
 
 
 # ---------------------------------------------------------------------------
-# _chrome — breadcrumb items not a list
+# _chrome: breadcrumb items not a list
 # ---------------------------------------------------------------------------
 
 
@@ -788,7 +834,7 @@ def test_swap_breadcrumb_item_list_not_a_list():
 
 
 # ---------------------------------------------------------------------------
-# _run — skip-no-title branch
+# _run: skip-no-title branch
 # ---------------------------------------------------------------------------
 
 
@@ -810,7 +856,7 @@ def test_render_one_lang_skips_posts_without_title(monkeypatch, tmp_path, capsys
     monkeypatch.setattr(st, "PUBLIC", tmp_path)
     written = _run._render_one_lang("fr")
     out = capsys.readouterr().out
-    assert "skip 2026-01-01-untitled — no title" in out
+    assert "skip 2026-01-01-untitled: no title" in out
     assert written == 0
     assert (tmp_path / "out" / "search-index.json").is_file()
 
@@ -823,7 +869,7 @@ def test_main_module_entrypoint_importable():
 
 
 # ---------------------------------------------------------------------------
-# Package surface — the smoke-test import contract
+# Package surface: the smoke-test import contract
 # ---------------------------------------------------------------------------
 
 
@@ -1029,3 +1075,14 @@ def test_insights_hub_is_localised_with_its_own_heading():
     cfg = st.STATIC_PAGES_FR["insights"]
     out = _pages._retitle_static_shell(shell, "insights", cfg, "https://x/fr/analyses/")
     assert "<h1>Analyses</h1>" in out
+
+
+def test_french_body_drops_a_legacy_lead_aside():
+    # Some translated sources still carry the old hand-written
+    # <aside class="lead"> summary; the page builds its own post-lead, so
+    # keeping the old one shows the summary twice.
+    body = '<aside class="lead" aria-label="En bref"><p>Ancien résumé.</p></aside><p>Corps.</p>'
+    out = _article._french_body(body, "Description.", "", "", body_md="")
+    assert "Ancien résumé" not in out
+    assert "<p>Corps.</p>" in out
+    assert out.count('class="post-lead"') == 1

@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK acid jazz 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, revenire jazz britanic, jazz funk, soul jazz, concerte jazz Londra"
 language: "ro"
-excerpt: "Revenirea acid jazz în Marea Britanie în 2026 nu este nostalgie — este un ecosistem live în care Acid Jazz Records, actele din primul val, festivalurile de jazz-funk și muzicienii mai tineri orientați spre groove sunt cu toții activi simultan."
+excerpt: "Revenirea acid jazz în Marea Britanie în 2026 nu este nostalgie: este un ecosistem live în care Acid Jazz Records, actele din primul val, festivalurile de jazz-funk și muzicienii mai tineri orientați spre groove sunt cu toții activi simultan."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "ro_RO"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Reînnoirea acid jazz în Marea Britanie în 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival și jazz britanic condus de groove."
+item_description: "Reînnoirea acid jazz în Marea Britanie în 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival și jazz britanic condus de groove."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Reînnoirea acid jazz în Marea Britanie în 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival și jazz britanic condus de groove."
+twitter_description: "Reînnoirea acid jazz în Marea Britanie în 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival și jazz britanic condus de groove."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo-ul lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Revenirea acid jazz în Marea Britanie în 2026 nu este nostalgie — este un ecosistem live în care Acid Jazz Records, actele din primul val, festivalurile de jazz-funk și muzicienii mai tineri orientați spre groove sunt cu toții activi simultan.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Revenirea acid jazz în Marea Britanie în 2026 nu este nostalgie: este un ecosistem live în care Acid Jazz Records, actele din primul val, festivalurile de jazz-funk și muzicienii mai tineri orientați spre groove sunt cu toții activi simultan.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Label.</strong> Compilația Bandcamp Acid Jazz Records din 2026 include Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine și Mama Terra.</li>
@@ -107,7 +107,7 @@ Reînnoirea acid jazz în Marea Britanie în 2026 nu este o piesă de muzeu nost
 > **Rezumat executiv / Concluzii principale**
 >
 > - **Acid Jazz Records rămâne o ancoră culturală activă.** Compilația sa din 2026 include Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine și Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot readuc limbajul original al labelului în cultura lansărilor.** Presto Music listează *Smokin' Aces* de Bangs & Talbot drept o lansare Acid Jazz din 23 ianuarie 2026, reunindu-i pe pionierul acid jazz Chris Bangs și claviaturistul Mick Talbot cu groove, funk, soul și sunete de fuziune globală ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor — 2 ianuarie 2026")).
+> - **Bangs & Talbot readuc limbajul original al labelului în cultura lansărilor.** Presto Music listează *Smokin' Aces* de Bangs & Talbot drept o lansare Acid Jazz din 23 ianuarie 2026, reunindu-i pe pionierul acid jazz Chris Bangs și claviaturistul Mick Talbot cu groove, funk, soul și sunete de fuziune globală ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor: 2 ianuarie 2026")).
 > - **The Brand New Heavies și Galliano sunt din nou în fața publicului britanic.** The Glasshouse anunță The Brand New Heavies cu invitații speciali Galliano la Sage One pe 18 martie 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies la The Glasshouse")).
 > - **The James Taylor Quartet rămâne reperul live alimentat de orgă Hammond.** Songkick listează JTQ la Ronnie Scott's pe 30 mai 2026 și descrie trupa ca fiind esențială pentru acid jazz-ul funky și revenirea orgii Hammond B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet la Ronnie Scott's Jazz Club")).
 > - **Programarea festivalurilor menține jazz-funk-ul și soul-ul în spațiul public.** Mostly Jazz Funk & Soul Festival se desfășoară între 10–12 iulie 2026 în Moseley Park, cu artiști precum Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls și Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -131,7 +131,7 @@ Rolul labelului nu este pur arhivistic. El asigură continuitatea între primul 
 
 ### 2. Bangs & Talbot argumentează în studio
 
-Presto Music evidențiază *Smokin' Aces* de Bangs & Talbot drept o lansare Acid Jazz din 23 ianuarie 2026, descriind-o ca pe o reunire a lui Chris Bangs și Mick Talbot cu groove, funk, soul și culori de fuziune din Europa, Africa, Asia și Americi ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor — 2 ianuarie 2026")).
+Presto Music evidențiază *Smokin' Aces* de Bangs & Talbot drept o lansare Acid Jazz din 23 ianuarie 2026, descriind-o ca pe o reunire a lui Chris Bangs și Mick Talbot cu groove, funk, soul și culori de fuziune din Europa, Africa, Asia și Americi ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor: 2 ianuarie 2026")).
 
 Acest lucru contează pentru că reînnoirea acid jazz are nevoie de artefacte noi de studio, nu doar de turneele aniversare. O lansare precum *Smokin' Aces* transmite publicului că sunetul poate fi compus, aranjat, înregistrat și curatoriat și astăzi.
 
@@ -163,7 +163,7 @@ Limbajul orgii Hammond al JTQ rămâne unul dintre cele mai imediat recognoscibi
 
 ### Bangs & Talbot
 
-Chris Bangs și Mick Talbot poartă o genealogie profundă. *Smokin' Aces* este important pentru că plasează acid jazz ca limbaj componistic și de producție, încă apt să absoarbă influențe internaționale ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor — 2 ianuarie 2026")).
+Chris Bangs și Mick Talbot poartă o genealogie profundă. *Smokin' Aces* este important pentru că plasează acid jazz ca limbaj componistic și de producție, încă apt să absoarbă influențe internaționale ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor: 2 ianuarie 2026")).
 
 ### Mama Terra și noua orbită a labelului
 
@@ -224,7 +224,7 @@ Conexiunea este groove-ul, nu etichetarea strictă pe gen. Festivaluri precum Mo
 ## Referințe
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Lansări de jazz în viitor — 2 ianuarie 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor").
+- Presto Music, (2026). [Lansări de jazz în viitor: 2 ianuarie 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Lansări de jazz în viitor").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet la Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ la Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

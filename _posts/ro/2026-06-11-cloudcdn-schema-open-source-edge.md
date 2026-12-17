@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Stivă de rack-uri de centru de date strălucind noaptea — simbolizând edge-ul open source, inspectabil și controlabil de agenți pe care este construit CloudCDN"
+banner_alt: "Stivă de rack-uri de centru de date strălucind noaptea: simbolizând edge-ul open source, inspectabil și controlabil de agenți pe care este construit CloudCDN"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN transformă CDN-ul într-un plan de control edge securizat criptografic și controlabil de agenți — gateway MCP zero-trust, Durable Objects, dovezi DORA."
+description: "CloudCDN transformă CDN-ul într-un plan de control edge securizat criptografic și controlabil de agenți: gateway MCP zero-trust, Durable Objects, dovezi DORA."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN transformă CDN-ul într-un plan de control edge securizat criptografic și controlabil de agenți — gateway MCP zero-trust, Durable Objects, dovezi DORA."
+item_description: "CloudCDN transformă CDN-ul într-un plan de control edge securizat criptografic și controlabil de agenți: gateway MCP zero-trust, Durable Objects, dovezi DORA."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN transformă CDN-ul într-un plan de control edge securizat criptografic și controlabil de agenți — gateway MCP zero-trust, Durable Objects, dovezi DORA."
+twitter_description: "CloudCDN transformă CDN-ul într-un plan de control edge securizat criptografic și controlabil de agenți: gateway MCP zero-trust, Durable Objects, dovezi DORA."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo al lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Schemă open source pentru edge AI-nativ"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN este o schemă open source pentru edge-ul AI-nativ — gateway MCP zero-trust cu 42 de instrumente, Durable Objects, SLSA Level 3 și 3.185 de teste."
+excerpt: "CloudCDN este o schemă open source pentru edge-ul AI-nativ: gateway MCP zero-trust cu 42 de instrumente, Durable Objects, SLSA Level 3 și 3.185 de teste."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -108,11 +108,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Tehnologia enterprise în 2026 este definită de convergența dintre execuția serverless distribuită global și AI-ul agentic. CDN-urile standard — construite pentru cache-ul fișierelor statice și rutarea de bază a traficului — sunt structural depășite într-o eră a orchestrării active a datelor în timp real. CloudCDN este o schemă open source care reconvertește edge-ul într-un plan de control activ: runtime-uri serverless, coordonare stateful prin Cloudflare Durable Objects și un gateway zero-trust Model Context Protocol (MCP) care permite agenților AI autonomi să opereze infrastructura web în interiorul unor anvelope operaționale delimitate și securizate criptografic.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Tehnologia enterprise în 2026 este definită de convergența dintre execuția serverless distribuită global și AI-ul agentic. CDN-urile standard, construite pentru cache-ul fișierelor statice și rutarea de bază a traficului, sunt structural depășite într-o eră a orchestrării active a datelor în timp real. CloudCDN este o schemă open source care reconvertește edge-ul într-un plan de control activ: runtime-uri serverless, coordonare stateful prin Cloudflare Durable Objects și un gateway zero-trust Model Context Protocol (MCP) care permite agenților AI autonomi să opereze infrastructura web în interiorul unor anvelope operaționale delimitate și securizate criptografic.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>De la cache static la plan de control delimitat.</strong> CloudCDN mută granița operațională la edge, transformând nodurile CDN în porți de politici active care execută decizii de securitate, rutare și control al accesului în sub o milisecundă.</li>
-  <li><strong>Coordonare stateful la edge.</strong> Cloudflare Durable Objects aplică limitarea atomică a ratei și coordonarea stării în timp real, la nivel global — fără condiții de cursă distribuite, fără abuz sistemic de cote între regiunile edge.</li>
+  <li><strong>Coordonare stateful la edge.</strong> Cloudflare Durable Objects aplică limitarea atomică a ratei și coordonarea stării în timp real, la nivel global: fără condiții de cursă distribuite, fără abuz sistemic de cote între regiunile edge.</li>
   <li><strong>Gestionare agentică sigură a infrastructurii prin MCP.</strong> Un gateway zero-trust expune 42 de instrumente MCP specializate, permițând agenților AI să inspecteze, să configureze și să opereze infrastructura în limite semnate criptografic.</li>
   <li><strong>Securitatea lanțului de aprovizionare ca livrabil al pipeline-ului.</strong> Proveniență de build SLSA Level 3 prin Sigstore/Cosign și 3.185 de teste unitare la 100% acoperire la fiecare versiune.</li>
   <li><strong>Dovezi la nivel de consiliu, nu tablouri de bord.</strong> Telemetria edge se mapează direct pe responsabilitatea consiliului din articolul 5 DORA, pe raportarea riscurilor BCBS 239 și pe regulile de capital pentru risc operațional din Basel III.</li>
@@ -133,7 +133,7 @@ Punctul de referință open source al acestui articol este [cloudcdn.pro ⧉](ht
 > - **Durable Objects fac limitarea ratei atomică.** Aplicarea cotelor în timp real, consistentă la nivel global, închide fereastra condițiilor de cursă pe care limitatoarele cu consistență eventuală o lasă deschisă atacatorilor și agenților defecți.
 > - **Agenții operează infrastructura prin 42 de instrumente MCP delimitate.** Fiecare invocare este validată față de passkeys WebAuthn, payload-uri semnate și politici OPA înainte ca orice să se execute.
 > - **Lanțul de aprovizionare face parte din produs.** Proveniența SLSA Level 3 prin Sigstore/Cosign leagă criptografic fiecare versiune de sursa sa auditată.
-> - **Telemetria este dovadă de conformitate.** Operațiunile edge se mapează pe articolul 5 DORA, BCBS 239 și capitalul pentru risc operațional din Basel III — direct, nu prin raportare retroactivă.
+> - **Telemetria este dovadă de conformitate.** Operațiunile edge se mapează pe articolul 5 DORA, BCBS 239 și capitalul pentru risc operațional din Basel III: direct, nu prin raportare retroactivă.
 >
 ---
 
@@ -141,7 +141,7 @@ Punctul de referință open source al acestui articol este [cloudcdn.pro ⧉](ht
 
 IT-ul enterprise în 2026 a trecut de la provizionarea statică a infrastructurii la orchestrarea datelor în timp real, bazată pe evenimente. Două forțe de piață determină această schimbare.
 
-Prima este proliferarea AI-ului agentic. Modelele autonome și agenții software execută acum sarcini operaționale complexe — atenuare automată a amenințărilor, decizii de rutare, echilibrare a registrelor în timp real. Nu folosesc tablouri de bord. Apelează instrumente.
+Prima este proliferarea AI-ului agentic. Modelele autonome și agenții software execută acum sarcini operaționale complexe: atenuare automată a amenințărilor, decizii de rutare, echilibrare a registrelor în timp real. Nu folosesc tablouri de bord. Apelează instrumente.
 
 A doua este aplicarea activă a [Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulamentul (UE) 2022/2554 privind reziliența operațională digitală a sectorului financiar"). Instituțiile bancare nu se mai pot baza pe CDN-uri terțe opace și proprietare. Autoritățile de reglementare cer vizibilitate completă asupra lanțului de aprovizionare software, capacitate de ieșire verificabilă și trasee de audit criptografice inalterabile.
 
@@ -215,28 +215,28 @@ Pentru directorii de securitate informațională (CISO), CDN-urile proprietare o
 
 CloudCDN înlocuiește această asimetrie cu un model de încredere open source, complet auditabil, construit pe trei mecanisme:
 
-1. **Proveniență matematică a build-urilor.** Sub SLSA Level 3, fiecare versiune este legată criptografic de repozitoriul său open source de pe GitHub. Un CISO poate verifica — matematic, nu contractual — că binarul care rulează pe nodurile edge globale ale Cloudflare conține exact codul sursă auditat.
+1. **Proveniență matematică a build-urilor.** Sub SLSA Level 3, fiecare versiune este legată criptografic de repozitoriul său open source de pe GitHub. Un CISO poate verifica (matematic, nu contractual) că binarul care rulează pe nodurile edge globale ale Cloudflare conține exact codul sursă auditat.
 2. **Audituri de securitate continue și publice.** Baza de cod este supusă scanărilor automate, divulgării publice a vulnerabilităților și auditurilor de cod evaluate inter pares. Obscuritatea nu este un control; revizuirea este.
-3. **Fără dependență de furnizor (DORA, articolul 28).** DORA cere băncilor să demonstreze o strategie de ieșire clară și testată de la furnizorii terți critici. Deoarece CloudCDN este open source și construit pe primitive serverless standard, instituțiile pot migra configurațiile edge de la Cloudflare către alte runtime-uri serverless sau clustere Kubernetes private — și pot documenta această capacitate în fața autorității de reglementare.
+3. **Fără dependență de furnizor (DORA, articolul 28).** DORA cere băncilor să demonstreze o strategie de ieșire clară și testată de la furnizorii terți critici. Deoarece CloudCDN este open source și construit pe primitive serverless standard, instituțiile pot migra configurațiile edge de la Cloudflare către alte runtime-uri serverless sau clustere Kubernetes private: și pot documenta această capacitate în fața autorității de reglementare.
 
 ## Tiparul edge la nivel bancar
 
 CloudCDN este proiectat pentru a îndeplini standardele de conformitate ale sectorului financiar global, mapând operațiunile tehnice de la edge direct pe cadrele pe care supraveghetorii le examinează efectiv:
 
 - **Gestionarea riscului de model ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Supervisory Guidance on Model Risk Management") / UK PRA SS1/23).** Modelele autonome care execută sarcini operaționale intră sub guvernanța riscului de model. Gateway-ul MCP al CloudCDN tratează instrumentele agentice ca pe modele cantitative: limite stricte de politici, jurnalizare în timp real și intervenție umană obligatorie (human-in-the-loop) pentru acțiunile cu impact ridicat.
-- **BCBS 239 (agregarea datelor de risc).** Prin capturarea, etichetarea și structurarea datelor de tranzacție la edge, metricile operaționale sunt generate în timp real — corespunzând cerințelor BCBS 239 privind integritatea datelor, actualitatea și trasabilitatea de reglementare.
+- **BCBS 239 (agregarea datelor de risc).** Prin capturarea, etichetarea și structurarea datelor de tranzacție la edge, metricile operaționale sunt generate în timp real: corespunzând cerințelor BCBS 239 privind integritatea datelor, actualitatea și trasabilitatea de reglementare.
 - **DORA, articolul 5 (responsabilitatea consiliului).** Consiliul de administrație poartă răspunderea personală finală pentru reziliența operațională. CloudCDN traduce telemetria edge în dovezi cuantificate și verificabile pe care directorii non-tehnici le pot prezenta într-un audit cu răspundere personală.
-- **Capitalul pentru risc operațional din Basel III.** Băncile dețin capital de reglementare pentru riscul operațional. Failover-ul DR automatizat și proveniența SLSA Level 3 reduc profilul de risc operațional al instituției — prezervând capital în bilanț, nu doar satisfăcând un audit.
+- **Capitalul pentru risc operațional din Basel III.** Băncile dețin capital de reglementare pentru riscul operațional. Failover-ul DR automatizat și proveniența SLSA Level 3 reduc profilul de risc operațional al instituției: prezervând capital în bilanț, nu doar satisfăcând un audit.
 
 ## Ce înseamnă acest lucru în funcție de tipul de bancă
 
 ### Bănci globale de importanță sistemică (G-SIB)
 
-Băncile G-SIB rulează volume masive de tranzacții în mai multe jurisdicții. Prioritatea este înlocuirea controalelor de perimetru moștenite și fragmentate cu un plan edge unic și unificat. Desfășurarea tiparului CloudCDN permite unei bănci G-SIB să standardizeze politicile de securitate, gateway-urile API și guvernanța agentică la nivel global — și să genereze pipeline-uri de dovezi conforme cu DORA ca produs secundar al operării, nu ca o cursă contracronometru trimestrială.
+Băncile G-SIB rulează volume masive de tranzacții în mai multe jurisdicții. Prioritatea este înlocuirea controalelor de perimetru moștenite și fragmentate cu un plan edge unic și unificat. Desfășurarea tiparului CloudCDN permite unei bănci G-SIB să standardizeze politicile de securitate, gateway-urile API și guvernanța agentică la nivel global: și să genereze pipeline-uri de dovezi conforme cu DORA ca produs secundar al operării, nu ca o cursă contracronometru trimestrială.
 
 ### Bănci de tranzacții și bănci corporative
 
-Pentru băncile de tranzacții, produsul orientat către client este un pachet de viteză de execuție, securitate și transparență a datelor. Tiparul CloudCDN permite acestor bănci să expună trezorierilor corporativi tablouri de bord API securizate și servicii de urmărire a numerarului în timp real — o postură edge rezilientă care apără depozitele enterprise.
+Pentru băncile de tranzacții, produsul orientat către client este un pachet de viteză de execuție, securitate și transparență a datelor. Tiparul CloudCDN permite acestor bănci să expună trezorierilor corporativi tablouri de bord API securizate și servicii de urmărire a numerarului în timp real: o postură edge rezilientă care apără depozitele enterprise.
 
 ### Bănci regionale și bănci mai mici
 
@@ -248,7 +248,7 @@ Reziliența operațională nu mai este o metrică IT invizibilă de back-office;
 
 Foaia de parcurs pentru liderii tehnologici seniori este scurtă:
 
-1. **Impuneți dovezile ca produs.** Bugetați pipeline-uri automatizate și auto-documentate la edge — dovezi generate prin operare, nu asamblate pentru auditor.
+1. **Impuneți dovezile ca produs.** Bugetați pipeline-uri automatizate și auto-documentate la edge: dovezi generate prin operare, nu asamblate pentru auditor.
 2. **Treceți la control stateful la edge.** Mutați limitarea ratei, WAF-ul și verificarea identității de pe serverele centralizate pe primitive edge atomice.
 3. **Stabiliți limite agentice criptografice.** Aplicați gateway-uri MCP zero-trust cu validare prin passkey și OPA pentru fiecare invocare automatizată de instrument.
 4. **Cereți audituri open source ale build-urilor.** Faceți din proveniența de build SLSA Level 3 o condiție de desfășurare, nu o aspirație.
@@ -265,11 +265,11 @@ Limitatoarele de rată distribuite tradiționale se bazează pe consistență ev
 
 **Ce face CloudCDN să fie AI-nativ?**
 
-Operațiunile sale controlate prin MCP și modelul de control conștient de agenți. Infrastructura este operată prin 42 de instrumente guvernate, cu identitate criptografică și limite de politici — proiectate pentru fluxuri de lucru autonome, nu doar pentru tablouri de bord destinate oamenilor.
+Operațiunile sale controlate prin MCP și modelul de control conștient de agenți. Infrastructura este operată prin 42 de instrumente guvernate, cu identitate criptografică și limite de politici: proiectate pentru fluxuri de lucru autonome, nu doar pentru tablouri de bord destinate oamenilor.
 
 **Codul open source crește riscul exploit-urilor zero-day?**
 
-Nu. CDN-urile proprietare, cu sursă închisă, se bazează pe securitate prin obscuritate. Baza de cod a CloudCDN este supusă continuu testării automate, evaluării publice inter pares și validării SLSA Level 3 — un prag de încredere verificabil mai ridicat.
+Nu. CDN-urile proprietare, cu sursă închisă, se bazează pe securitate prin obscuritate. Baza de cod a CloudCDN este supusă continuu testării automate, evaluării publice inter pares și validării SLSA Level 3: un prag de încredere verificabil mai ridicat.
 
 ## Referințe
 

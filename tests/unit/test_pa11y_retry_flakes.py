@@ -3,7 +3,7 @@
 
 """Unit tests for scripts/seo_and_audit/pa11y_retry_flakes.py.
 
-We don't actually exercise the subprocess retry here — that needs the
+We don't actually exercise the subprocess retry here: that needs the
 pa11y-ci binary, which only exists in CI. We do exercise the partition
 between flaky and real failures, plus the exit-code semantics for the
 edge cases the workflow depends on.
@@ -111,7 +111,7 @@ def test_mixed_flake_and_real_fails_without_retry(tmp_path: Path) -> None:
 
 
 def test_no_failures_with_nonzero_pa11y_exit(tmp_path: Path) -> None:
-    """pa11y-ci exited nonzero but reported no failed URLs — bail
+    """pa11y-ci exited nonzero but reported no failed URLs: bail
     rather than spuriously passing."""
     report = _write_report(tmp_path, {"results": {}})
     assert prf.main(["pa11y_retry_flakes.py", str(report)]) == 1

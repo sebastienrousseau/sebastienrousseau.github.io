@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "একটি বিমূর্ত বিতরণকৃত খতিয়ান জালি যা একটি প্রত্যয়িত নিরীক্ষা মেরুদণ্ডে স্ফটিকীভূত হচ্ছে — পাইকারি ব্যাংকিংয়ের জন্য সত্তা-ভিত্তিক পশ্চাদমুখী নিরীক্ষা থেকে অবিচ্ছিন্ন, ক্রিপ্টোগ্রাফিকভাবে যাচাইযোগ্য ব্লকচেইন নিশ্চয়তায় উত্তরণ দৃশ্যায়িত করছে"
+banner_alt: "একটি বিমূর্ত বিতরণকৃত খতিয়ান জালি যা একটি প্রত্যয়িত নিরীক্ষা মেরুদণ্ডে স্ফটিকীভূত হচ্ছে: পাইকারি ব্যাংকিংয়ের জন্য সত্তা-ভিত্তিক পশ্চাদমুখী নিরীক্ষা থেকে অবিচ্ছিন্ন, ক্রিপ্টোগ্রাফিকভাবে যাচাইযোগ্য ব্লকচেইন নিশ্চয়তায় উত্তরণ দৃশ্যায়িত করছে"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "প্রমাণ থেকে সত্যে: প্রত্যয়িত ব্লকচেইন ও ব্যাংকিং আস্থা"
 short_name: "sebastienrousseau"
-subtitle: "কেন প্রত্যয়নযোগ্য খতিয়ান নিশ্চয়তা — কেবল অপরিবর্তনীয়তা নয় — ২০২৬ সালে প্রাতিষ্ঠানিক আস্থা সংজ্ঞায়িত করবে: DORA, ISO/IEC TC 307 ও CPMI-IOSCO PFMI-এর বিপরীতে শাসন, ঐকমত্য অখণ্ডতা, ক্রিপ্টোগ্রাফি, স্মার্ট চুক্তি ও পর্যবেক্ষণযোগ্যতার স্কোরিং।"
+subtitle: "কেন প্রত্যয়নযোগ্য খতিয়ান নিশ্চয়তা, কেবল অপরিবর্তনীয়তা নয়, ২০২৬ সালে প্রাতিষ্ঠানিক আস্থা সংজ্ঞায়িত করবে: DORA, ISO/IEC TC 307 ও CPMI-IOSCO PFMI-এর বিপরীতে শাসন, ঐকমত্য অখণ্ডতা, ক্রিপ্টোগ্রাফি, স্মার্ট চুক্তি ও পর্যবেক্ষণযোগ্যতার স্কোরিং।"
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "প্রমাণ থেকে সত্যে: কেন প্রত্যয়িত ব্লকচেইন ব্যাংকিং আস্থার পরবর্তী যুগকে সংজ্ঞায়িত করবে"
@@ -156,7 +156,7 @@ ISO/IEC কারিগরি কমিটি TC 307 বিতরণকৃত �
 | **ISO/IEC TC 307 অগ্রগতি** | ISO/TR কারিগরি প্রতিবেদন থেকে আনুষ্ঠানিক প্রত্যয়ন স্কিমে উত্তরণ | বিতরণকৃত খতিয়ান ইঞ্জিন প্রত্যয়নে প্রথম মানকীকৃত কাঠামো প্রতিষ্ঠা করে | **ISO/IEC JTC 1 / SC 44** (বিতরণকৃত খতিয়ান প্রযুক্তি) |
 | **Agorá প্রকল্প প্রোটোটাইপ পর্যায়** | ৪০+ অংশগ্রহণকারী বাণিজ্যিক ব্যাংক; টোকেনকৃত আমানতের একীভূত খতিয়ান পরীক্ষা | সীমান্ত-পার ক্লিয়ারিংকে বার্তা প্রেরণ (SWIFT) থেকে পারমাণবিক টোকেনকৃত নিষ্পত্তিতে স্থানান্তরিত করে | **আন্তর্জাতিক নিষ্পত্তি ব্যাংক (BIS) উদ্ভাবন কেন্দ্র** |
 | **DORA অনুচ্ছেদ ৩০ তৃতীয়-পক্ষ নিরীক্ষা** | নোড সরবরাহকারী ও অবকাঠামো হোস্টের ১০০% নিরাপত্তা মানদণ্ডে নিরীক্ষিত | "ছায়া যাচাইকারী নোড" নির্মূল করে; সম্পূর্ণ সরবরাহ শৃঙ্খল স্বচ্ছতা বাধ্যতামূলক করে | **ইউরোপীয় তত্ত্বাবধায়ক কর্তৃপক্ষ (ESA)** |
-| **ISO/IEC 42001 (এআই শাসন)** | এআই মডেল ও প্রশিক্ষণ লগ চেইনে ক্রিপ্টোগ্রাফিকভাবে অপরিবর্তনীয় করা | ব্লকচেইনকে মেশিন লার্নিংয়ের জন্য অপরিবর্তনীয় প্রমাণ রেজিস্টার ("নিরীক্ষা মেরুদণ্ড") হিসেবে ব্যবহার করে | **ISO/IEC 42001:2023** (তথ্য প্রযুক্তি — কৃত্রিম বুদ্ধিমত্তা) |
+| **ISO/IEC 42001 (এআই শাসন)** | এআই মডেল ও প্রশিক্ষণ লগ চেইনে ক্রিপ্টোগ্রাফিকভাবে অপরিবর্তনীয় করা | ব্লকচেইনকে মেশিন লার্নিংয়ের জন্য অপরিবর্তনীয় প্রমাণ রেজিস্টার ("নিরীক্ষা মেরুদণ্ড") হিসেবে ব্যবহার করে | **ISO/IEC 42001:2023** (তথ্য প্রযুক্তি, কৃত্রিম বুদ্ধিমত্তা) |
 | **Basel III মূলধন পর্যাপ্ততা** | নথিভুক্ত জটিলতা হ্রাসের ভিত্তিতে পরিচালনগত ঝুঁকি মূলধন বাফার হ্রাস | মানকীকৃত পরিচালনগত ঝুঁকি কাঠামো যাচাইকৃত খতিয়ান সহনশীলতাকে সরাসরি স্বীকৃতি দেয় | **ব্যাংকিং তত্ত্বাবধান সংক্রান্ত বাসেল কমিটি (BCBS)** |
 
 ## ০৫. এআই-এর "নিরীক্ষা মেরুদণ্ড": নির্ধারণবাদী অবকাঠামোর উপর সম্ভাব্যতাভিত্তিক বুদ্ধিমত্তা
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 সাংগঠনিক আস্থা থেকে অবকাঠামোগত আস্থায় উত্তরণ সফলভাবে নেভিগেট করতে, ব্যাংক নির্বাহী ও জ্যেষ্ঠ ব্যবস্থাপকদের অবিলম্বে চারটি মূল নির্দেশ কার্যকর করা উচিত:
 
-1. **এন্টারপ্রাইজ ঝুঁকি ব্যবস্থাপনায় (ERM) খতিয়ান নিরীক্ষা বাধ্যতামূলক করুন**: একটি নীতি প্রয়োগ করুন যাতে কোনো বিতরণকৃত খতিয়ান প্ল্যাটফর্ম — ব্যক্তিগত, সর্বজনীন বা কনসোর্টিয়াম — পাঁচ-স্তরের **প্রত্যয়িত ব্লকচেইন সূচক স্থাপত্যের** (ন্যূনতম CMM স্তর ৩) বিপরীতে নিরীক্ষা ছাড়া গুরুত্বপূর্ণ বা প্রয়োজনীয় কার্যাবলির (CIF) জন্য স্থাপন করা না যায়।  
+1. **এন্টারপ্রাইজ ঝুঁকি ব্যবস্থাপনায় (ERM) খতিয়ান নিরীক্ষা বাধ্যতামূলক করুন**: একটি নীতি প্রয়োগ করুন যাতে কোনো বিতরণকৃত খতিয়ান প্ল্যাটফর্ম (ব্যক্তিগত, সর্বজনীন বা কনসোর্টিয়াম) পাঁচ-স্তরের **প্রত্যয়িত ব্লকচেইন সূচক স্থাপত্যের** (ন্যূনতম CMM স্তর ৩) বিপরীতে নিরীক্ষা ছাড়া গুরুত্বপূর্ণ বা প্রয়োজনীয় কার্যাবলির (CIF) জন্য স্থাপন করা না যায়।  
 2. **ব্লকচেইনকে ISO 42001 এআই প্রমাণ মেরুদণ্ড হিসেবে একীভূত করুন**: প্রধান ঝুঁকি কর্মকর্তা ও প্রধান এআই স্থপতিকে সকল উচ্চ-প্রভাব মেশিন লার্নিং মডেল একটি প্রত্যয়িত ব্লকচেইনের সাথে একীভূত করতে নির্দেশ দিন, মডেল সংস্করণ, ওজন, ইনপুট ও সিদ্ধান্তের একটি টেম্পার-প্রতিরোধী নিরীক্ষা রেজিস্টার তৈরি করুন।  
 3. **যাচাইকারী নোড সরবরাহ শৃঙ্খল নিরীক্ষা করুন (DORA অনুচ্ছেদ ৩০)**: ক্রয় বিভাগকে যাচাইকারী নোড হোস্টিং বা DLT নেটওয়ার্কের জন্য ক্লাউড হোস্টিং পরিচালনাকারী সকল তৃতীয়-পক্ষ সত্তা নিরীক্ষা করতে বলুন, এবং ব্যাংকের অভ্যন্তরীণ ক্লাউড নোডে প্রযোজ্য একই সাইবার নিরাপত্তা ও পরিচালনগত সহনশীলতা মান বাধ্যতামূলক করুন।  
 4. **খতিয়ান স্থাপত্যকে CPMI-IOSCO ও BCBS 239-এর সাথে সারিবদ্ধ করুন**: প্ল্যাটফর্ম প্রকৌশল দলকে খতিয়ান আউটপুট টেলিমেট্রি সরাসরি **BCBS 239** ডেটা রিপোর্টিং প্রয়োজনীয়তার সাথে সারিবদ্ধ করতে এবং ঐকমত্য ও নিষ্পত্তি চূড়ান্ততা প্যারামিটার **CPMI-IOSCO নীতি ৮ ও ৯** কঠোরভাবে মেনে চলে তা নিশ্চিত করতে নির্দেশ দিন।
@@ -230,8 +230,8 @@ DORA-র ৫ অনুচ্ছেদের অধীনে, ব্যাংক 
 
 * ব্যাংকিং তত্ত্বাবধান সংক্রান্ত বাসেল কমিটি (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. বাসেল: আন্তর্জাতিক নিষ্পত্তি ব্যাংক। উপলব্ধ: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf)।  
 * Committee on Payments and Market Infrastructures ও Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. বাসেল: আন্তর্জাতিক নিষ্পত্তি ব্যাংক। উপলব্ধ: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm)।  
-* ইউরোপীয় ব্যাংকিং কর্তৃপক্ষ (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. প্যারিস: EBA। উপলব্ধ: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements)।  
+* ইউরোপীয় ব্যাংকিং কর্তৃপক্ষ (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. প্যারিস: EBA। উপলব্ধ: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements)।  
 * ইউরোপীয় সংসদ ও ইউরোপীয় ইউনিয়ন পরিষদ, 2022. *আর্থিক খাতের ডিজিটাল পরিচালনগত সহনশীলতা সংক্রান্ত প্রবিধান (EU) 2022/2554 (DORA)*. ব্রাসেলস: ইউরোপীয় ইউনিয়নের অফিসিয়াল জার্নাল। উপলব্ধ: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554)।  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. জেনেভা: আন্তর্জাতিক মান সংস্থা। উপলব্ধ: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)।  
-* কারিগরি কমিটি ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. জেনেভা: আন্তর্জাতিক মান সংস্থা। উপলব্ধ: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html)।  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. জেনেভা: আন্তর্জাতিক মান সংস্থা। উপলব্ধ: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)।  
+* কারিগরি কমিটি ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. জেনেভা: আন্তর্জাতিক মান সংস্থা। উপলব্ধ: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html)।  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. গেইদার্সবার্গ: U.S. Department of Commerce। উপলব্ধ: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)।

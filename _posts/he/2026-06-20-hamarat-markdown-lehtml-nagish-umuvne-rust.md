@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "גאומטריה אדריכלית תחת אור מובנה — מסמל את תפקידו של HTML Generator כצינור Markdown-ל-HTML מבוקר-קומפילציה לתשתית פרסום נגישה, מוכנה ל-SEO ומבודדת"
+banner_alt: "גאומטריה אדריכלית תחת אור מובנה: מסמל את תפקידו של HTML Generator כצינור Markdown-ל-HTML מבוקר-קומפילציה לתשתית פרסום נגישה, מוכנה ל-SEO ומבודדת"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator היא ספריית Rust טהורה המתרגמת Markdown ל-HTML תואם WCAG, מוכן ל-SEO ומועשר ב-JSON-LD — נגישות-כ-קוד, תמיכה ב-MathML ו-Mermaid, וביצוע בסביבת WebAssembly מבודדת לפרסום ארגוני בטוח."
+description: "HTML Generator היא ספריית Rust טהורה המתרגמת Markdown ל-HTML תואם WCAG, מוכן ל-SEO ומועשר ב-JSON-LD: נגישות-כ-קוד, תמיכה ב-MathML ו-Mermaid, וביצוע בסביבת WebAssembly מבודדת לפרסום ארגוני בטוח."
 format-detection: "telephone=no"
 hreflang: "he"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator היא ספריית Rust טהורה המתרגמת Markdown ל-HTML תואם WCAG, מוכן ל-SEO ומועשר ב-JSON-LD — נגישות-כ-קוד, תמיכה ב-MathML ו-Mermaid, וביצוע בסביבת WebAssembly מבודדת לפרסום ארגוני בטוח."
+item_description: "HTML Generator היא ספריית Rust טהורה המתרגמת Markdown ל-HTML תואם WCAG, מוכן ל-SEO ומועשר ב-JSON-LD: נגישות-כ-קוד, תמיכה ב-MathML ו-Mermaid, וביצוע בסביבת WebAssembly מבודדת לפרסום ארגוני בטוח."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator היא ספריית Rust טהורה המתרגמת Markdown ל-HTML תואם WCAG, מוכן ל-SEO ומועשר ב-JSON-LD — נגישות-כ-קוד, תמיכה ב-MathML ו-Mermaid, וביצוע בסביבת WebAssembly מבודדת לפרסום ארגוני בטוח."
+twitter_description: "HTML Generator היא ספריית Rust טהורה המתרגמת Markdown ל-HTML תואם WCAG, מוכן ל-SEO ומועשר ב-JSON-LD: נגישות-כ-קוד, תמיכה ב-MathML ו-Mermaid, וביצוע בסביבת WebAssembly מבודדת לפרסום ארגוני בטוח."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "לוגו של סבסטיין רוסו"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר">
-<p class="post-lead-tldr"><strong>בקצרה.</strong> HTML Generator הוא קומפיילר Markdown-ל-HTML בסביבת Rust טהורה, המאכף WCAG 2.1 AA בזמן בנייה, מחדיר JSON-LD תואם-סכמה, מרנדר MathML ו-Mermaid SVG באופן נטיבי, ומבצע ניתוח בתוך סביבת WebAssembly מבודדת — והופך את הפרסום למישור שליטה מבוקר-קומפילציה לנגישות, SEO ואבטחת ICT.</p>
+<p class="post-lead-tldr"><strong>בקצרה.</strong> HTML Generator הוא קומפיילר Markdown-ל-HTML בסביבת Rust טהורה, המאכף WCAG 2.1 AA בזמן בנייה, מחדיר JSON-LD תואם-סכמה, מרנדר MathML ו-Mermaid SVG באופן נטיבי, ומבצע ניתוח בתוך סביבת WebAssembly מבודדת: והופך את הפרסום למישור שליטה מבוקר-קומפילציה לנגישות, SEO ואבטחת ICT.</p>
 <p class="post-lead-heading"><strong>נקודות מפתח</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>תשובה מהירה.</strong> מהו HTML Generator במשפט אחד?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-ב-2026, תוכן אינטרנטי נצרך לא פחות על-ידי סורקי חיפוש המבוססים על AI, מנועי חיפוש מגובי LLM וצינורות Retrieval-Augmented Generation (RAG) — מאשר על-ידי קוראים אנושיים. HTML שטוח או בלתי-תקני פוגע ביכולת הגילוי המכאני, בעוד שאי-עמידה בתקנות גלובליות מחמירות כגון [חוק הנגישות האירופי (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ו-[ADA Title III האמריקאי](https://www.ada.gov/topics/title-iii/) היא כיום חבות אזרחית חד-משמעית. [HTML Generator](https://github.com/sebastienrousseau/html-generator) היא ספריית Rust בעלת ביצועים גבוהים, שנועדה לסגור פערים אלה — ברמת הקומפיילר, לא בתיקונים שלאחר הפריסה.
+ב-2026, תוכן אינטרנטי נצרך לא פחות על-ידי סורקי חיפוש המבוססים על AI, מנועי חיפוש מגובי LLM וצינורות Retrieval-Augmented Generation (RAG): מאשר על-ידי קוראים אנושיים. HTML שטוח או בלתי-תקני פוגע ביכולת הגילוי המכאני, בעוד שאי-עמידה בתקנות גלובליות מחמירות כגון [חוק הנגישות האירופי (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ו-[ADA Title III האמריקאי](https://www.ada.gov/topics/title-iii/) היא כיום חבות אזרחית חד-משמעית. [HTML Generator](https://github.com/sebastienrousseau/html-generator) היא ספריית Rust בעלת ביצועים גבוהים, שנועדה לסגור פערים אלה: ברמת הקומפיילר, לא בתיקונים שלאחר הפריסה.
 
 ## תשובה מהירה
 
-**מהו HTML Generator במשפט אחד?** HTML Generator הוא קומפיילר Markdown-ל-HTML בקוד פתוח, בסביבת Rust טהורה, המאכף [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) בזמן בנייה, מייצר ציוני דרך סמנטיים ותכונות ARIA באופן אוטומטי, מחדיר מטא-נתוני [JSON-LD](https://json-ld.org/) תואמי-סכמה מתוך חזית YAML, מרנדר דיאגרמות Mermaid ומתמטיקה ל-SVG נגיש ו-MathML, ומריץ הכול בתוך סביבת [WebAssembly](https://webassembly.org/) מבודדת — והופך את הפרסום הארגוני למישור שליטה מבוקר-קומפילציה ברמה נאמנותית.
+**מהו HTML Generator במשפט אחד?** HTML Generator הוא קומפיילר Markdown-ל-HTML בקוד פתוח, בסביבת Rust טהורה, המאכף [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) בזמן בנייה, מייצר ציוני דרך סמנטיים ותכונות ARIA באופן אוטומטי, מחדיר מטא-נתוני [JSON-LD](https://json-ld.org/) תואמי-סכמה מתוך חזית YAML, מרנדר דיאגרמות Mermaid ומתמטיקה ל-SVG נגיש ו-MathML, ומריץ הכול בתוך סביבת [WebAssembly](https://webassembly.org/) מבודדת: והופך את הפרסום הארגוני למישור שליטה מבוקר-קומפילציה ברמה נאמנותית.
 
 ## סיכום מנהלים
 
-רינדור Markdown נראה טריוויאלי. HTML ברמת פרסום הוא בעיית תאימות. ביוני 2026, כל נקודת מגע ארגונית — פורטלי יחסי משקיעים, הגשות רגולטוריות, תיעוד לקוחות, תיעוד API, נכסי שיווק — מנותחת הן על-ידי בני אדם והן על-ידי מכונות. שתי לחצים מתנגשים בכל עמוד: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ו-[ADA Title III](https://www.ada.gov/topics/title-iii/) הופכים את הנגישות לחשיפה משפטית ברמת הדירקטוריון, בעוד שעיבוד AI וצינורות RAG מתגמלים פלט מובנה וקריא-מכונה. ספריות Markdown סטנדרטיות מייצרות HTML שטוח שנכשל בשני השערים. HTML Generator מתייחס לייצור מסמכים כצינור קומפילציה מבוקר: אימות WCAG הוא שגיאת בנייה, JSON-LD מגיע מחזית YAML ללא חותמת ידנית, MathML ו-Mermaid מרונדרים בצורה נגישה, והמנוע כולו נשלח כיעד WebAssembly כך שניתוח מסמכים לא מהימנים נשאר מבודד מהמארח.
+רינדור Markdown נראה טריוויאלי. HTML ברמת פרסום הוא בעיית תאימות. ביוני 2026, כל נקודת מגע ארגונית (פורטלי יחסי משקיעים, הגשות רגולטוריות, תיעוד לקוחות, תיעוד API, נכסי שיווק) מנותחת הן על-ידי בני אדם והן על-ידי מכונות. שתי לחצים מתנגשים בכל עמוד: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) ו-[ADA Title III](https://www.ada.gov/topics/title-iii/) הופכים את הנגישות לחשיפה משפטית ברמת הדירקטוריון, בעוד שעיבוד AI וצינורות RAG מתגמלים פלט מובנה וקריא-מכונה. ספריות Markdown סטנדרטיות מייצרות HTML שטוח שנכשל בשני השערים. HTML Generator מתייחס לייצור מסמכים כצינור קומפילציה מבוקר: אימות WCAG הוא שגיאת בנייה, JSON-LD מגיע מחזית YAML ללא חותמת ידנית, MathML ו-Mermaid מרונדרים בצורה נגישה, והמנוע כולו נשלח כיעד WebAssembly כך שניתוח מסמכים לא מהימנים נשאר מבודד מהמארח.
 
 ## נקודות מפתח
 
-- **נגישות-כ-קוד היא הבסיס החדש.** ה-EAA מחייב נגישות לשירותים דיגיטליים לצרכנים. HTML Generator מעריך את עץ המסמך בזמן קומפילציה, מייצר ציוני דרך סמנטיים ותכונות ARIA באופן אוטומטי — תיקונים פחותים לאחר הפריסה, תקציבי תיקון מופחתים, ואין טקסט חלופי חסר שמגיע לסביבת ייצור.
+- **נגישות-כ-קוד היא הבסיס החדש.** ה-EAA מחייב נגישות לשירותים דיגיטליים לצרכנים. HTML Generator מעריך את עץ המסמך בזמן קומפילציה, מייצר ציוני דרך סמנטיים ותכונות ARIA באופן אוטומטי: תיקונים פחותים לאחר הפריסה, תקציבי תיקון מופחתים, ואין טקסט חלופי חסר שמגיע לסביבת ייצור.
 - **נתונים מובנים לגילוי AI.** חיפוש מודרני ו-RAG תלויים במטא-נתונים הקריאים-מכונה. הקומפיילר מנתח חזית YAML ומחדיר [JSON-LD תואם Schema.org](https://schema.org/) ישירות לכותרת המסמך, מה שהופך את התוכן לפרשני לחלוטין על-ידי [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) וסורקים מגובי LLM.
-- **מצוינות בתוכן טכני.** פרסום טכני אינו טקסט שטוח. HTML Generator מקמפל הרחבות מתמטיות גולמיות של Markdown ל-[MathML](https://www.w3.org/Math/) נגיש, ומרנדר דיאגרמות [Mermaid.js](https://mermaid.js.org/) ל-SVG רספונסיבי — שניהם שומרים על מבנה תואם WCAG במקום לרדת לתמונות אטומות.
-- **בידוד WebAssembly.** ניתוח Markdown לא מהימן הוא סיכון אבטחה. על-ידי מיקוד ל-[WASM](https://webassembly.org/), HTML Generator מבצע בתוך סביבה מבודדת המונעת ביצוע קוד שרירותי ומגינה על מערכת המארח — ומספק ישירות את חובות אבטחת ICT לפי [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
+- **מצוינות בתוכן טכני.** פרסום טכני אינו טקסט שטוח. HTML Generator מקמפל הרחבות מתמטיות גולמיות של Markdown ל-[MathML](https://www.w3.org/Math/) נגיש, ומרנדר דיאגרמות [Mermaid.js](https://mermaid.js.org/) ל-SVG רספונסיבי: שניהם שומרים על מבנה תואם WCAG במקום לרדת לתמונות אטומות.
+- **בידוד WebAssembly.** ניתוח Markdown לא מהימן הוא סיכון אבטחה. על-ידי מיקוד ל-[WASM](https://webassembly.org/), HTML Generator מבצע בתוך סביבה מבודדת המונעת ביצוע קוד שרירותי ומגינה על מערכת המארח: ומספק ישירות את חובות אבטחת ICT לפי [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
 - **הגנה נאמנותית לדירקטוריונים.** אי-תאימות טכנית עברה לחדר הדירקטורים. אימוץ מנוע HTML מבוקר-קומפילציה כמניין מגן על דירקטורים ועל ההנהלה הבכירה מחשיפה אישית אזרחית ורגולטורית תחת DORA, EAA ו-ADA Title III.
 
 **קריאה נוספת:** [מדוע YAML זקוק לסטק Rust בטוח יותר עבור AI, MCP ותשתיות פיננסיות ב-2026](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), Static Site Generator מאובטח-כברירת-מחדל לפרסום בעידן ה-AI ב-2026, [CloudCDN: תכנית פתוחה לקצה AI-נטיב ב-2026](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ site_software: "Static Site Generator, Rust"
 
 נכסי האינטרנט הארגוניים, ספריות תיעוד ומרכזי עזרה למוצרים הם נקודות מגע דיגיטליות קריטיות. הם נתונים כיום לשני לחצים עצימים ומצטלבים.
 
-הראשון הוא **עיבוד וגילוי על-ידי AI**. תוכן מעובד יותר ויותר על-ידי מודלים של שפה גדולים וצינורות Retrieval-Augmented Generation. HTML שטוח או בלתי-תקני מבלבל את ניתוח הסורקים, והופך מחקר ותיעוד ארגוני לבלתי-נראה לפרדיגמות חיפוש מודרניות — כולל [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), גלישה של [ChatGPT](https://chat.openai.com/) וסוכני RAG ארגוניים.
+הראשון הוא **עיבוד וגילוי על-ידי AI**. תוכן מעובד יותר ויותר על-ידי מודלים של שפה גדולים וצינורות Retrieval-Augmented Generation. HTML שטוח או בלתי-תקני מבלבל את ניתוח הסורקים, והופך מחקר ותיעוד ארגוני לבלתי-נראה לפרדיגמות חיפוש מודרניות: כולל [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), גלישה של [ChatGPT](https://chat.openai.com/) וסוכני RAG ארגוניים.
 
 השני הוא **חוקי נגישות גלובליים מחמירים**. תחת [חוק הנגישות האירופי](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (שחל במלואו מיוני 2025) ו-[ADA Title III האמריקאי](https://www.ada.gov/topics/title-iii/), פלטפורמות פרסום ארגוניות חייבות להבטיח נגישות דיגיטלית מלאה. אי-עמידה ב-[WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) אינה עוד רשלנות הנדסית; היא חבות אזרחית ורגולטורית שהניבה פסקי דין בסך מיליוני דולרים.
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) מתמודד עם שני הלחצים ישירות. זוהי ספריית Rust בטוחה לתהליכים מרובים, שנועדה להמיר Markdown ל-HTML נגיש, מוכן ל-SEO ומובנה. על-ידי התייחסות לייצור מסמכים כצינור קומפילציה מבוקר, המנוע מספק **החזר גבוה על עמידות (RoR)** — מגן על מאזנים מתביעות נגישות תוך מיקסום קריאות-מכונה לגילוי AI.
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) מתמודד עם שני הלחצים ישירות. זוהי ספריית Rust בטוחה לתהליכים מרובים, שנועדה להמיר Markdown ל-HTML נגיש, מוכן ל-SEO ומובנה. על-ידי התייחסות לייצור מסמכים כצינור קומפילציה מבוקר, המנוע מספק **החזר גבוה על עמידות (RoR)**: מגן על מאזנים מתביעות נגישות תוך מיקסום קריאות-מכונה לגילוי AI.
 
 ## 02. עדשת הארכיטקטורה של HTML Generator 2026
 
@@ -183,7 +183,7 @@ site_software: "Static Site Generator, Rust"
 2. **סמנטיקת טבלה מפורשת.** טבלאות Markdown סטנדרטיות לרוב לא מרונדרות עם תכונות `<th>` scope ו-`<tbody>` הנדרשות לניתוח נגיש.
 3. **מטא-נתונים קריאי-מכונה.** ב-HTML סטנדרטי חסרים ווי JSON-LD שעליהם תלויים פלטפורמות חיפוש AI ומערכות עיבוד RAG.
 
-HTML Generator פותר זאת על-ידי ניתוח Markdown ל-**Abstract Syntax Tree (AST)**. המנוע מעריך את מבנה המסמך לפני פליטת HTML, מאמת קינון כותרות, מחדיר תכונות ARIA מתאימות, וקובע שכל נכס מדיה נושא טקסט חלופי — והופך את הנגישות מביקורת ידנית לאינווריאנט מובטח בזמן קומפילציה.
+HTML Generator פותר זאת על-ידי ניתוח Markdown ל-**Abstract Syntax Tree (AST)**. המנוע מעריך את מבנה המסמך לפני פליטת HTML, מאמת קינון כותרות, מחדיר תכונות ARIA מתאימות, וקובע שכל נכס מדיה נושא טקסט חלופי: והופך את הנגישות מביקורת ידנית לאינווריאנט מובטח בזמן קומפילציה.
 
 ## 05. עיצוב צינור בנייה של נגישות-כ-קוד
 
@@ -223,19 +223,19 @@ graph TD
 
 תאימות לנגישות ואבטחת אינטרנט מודרנית הן נושאים שאינם ניתנים לפשרה בדירקטוריון. ההנהלה הבכירה חייבת לגשת לתשתית פרסום דרך עדשת סיכון משפטי, שימור פיננסי וחשיפה רגולטורית.
 
-- **חוק הנגישות האירופי (EAA).** מטיל מנדטי תאימות מחייבים משפטית ישירות על פורטלים דיגיטליים ציבוריים ופרטיים. אי-תאימות עשויה לגרור קנסות כספיים חמורים, תביעות אזרחיות ונסיגה מיידית של הנכס מהשוק האירופי. על-ידי שילוב נגישות-כ-קוד, הדירקטוריונים יכולים לאשר שקוד לא-תואם לא יכול להישלח — והופכים תיקון תגובתי למגן משפטי מובני.
+- **חוק הנגישות האירופי (EAA).** מטיל מנדטי תאימות מחייבים משפטית ישירות על פורטלים דיגיטליים ציבוריים ופרטיים. אי-תאימות עשויה לגרור קנסות כספיים חמורים, תביעות אזרחיות ונסיגה מיידית של הנכס מהשוק האירופי. על-ידי שילוב נגישות-כ-קוד, הדירקטוריונים יכולים לאשר שקוד לא-תואם לא יכול להישלח: והופכים תיקון תגובתי למגן משפטי מובני.
 - **DORA Article 6 (סביבות ICT מאובטחות).** קובע כללים מחמירים לאבטחת סביבת ICT. על-ידי בידוד קומפילציית Markdown בתוך סביבת WebAssembly מבודדת, ארגונים מבטיחים שניתוח תיעוד שהועלה על-ידי לקוח או הזנות שותפים לא יכול לחשוף שרתי מארח לביצוע קוד שרירותי, ומגן על פורטלים בנקאיים קריטיים.
-- **הפחתת עלויות בביקורות תאימות.** תאימות נגישות מסורתית מסתמכת על ביקורות יקרות ורטרוספקטיביות לאחר הפריסה — עשרות אלפי דולרים מדי שנה לאתר. יישום אימות WCAG כחסימת זמן קומפילציה מבטל את אותם עלויות רטרוספקטיביות, ומעביר תקציב תאימות מהגנה לחדשנות.
+- **הפחתת עלויות בביקורות תאימות.** תאימות נגישות מסורתית מסתמכת על ביקורות יקרות ורטרוספקטיביות לאחר הפריסה: עשרות אלפי דולרים מדי שנה לאתר. יישום אימות WCAG כחסימת זמן קומפילציה מבטל את אותם עלויות רטרוספקטיביות, ומעביר תקציב תאימות מהגנה לחדשנות.
 
 ## 07. המשמעות לפי סוג בנק / ארגון
 
 ### בנקים בעלי חשיבות מערכתית גלובלית (G-SIBs)
 
-G-SIBs מפעילים נכסי ציבור רב-לשוניים עצומים המפרסמים אלפי מאמרי מחקר, גילויים רגולטוריים ומסמכי יחסי משקיעים על-פני תחומי שיפוט מרובים. האתגר שלהם הוא קנה-מידה ושוויון רב-לשוני. יעד ה-WebAssembly של HTML Generator ומנוע Rust בתפוקה גבוהה מאפשרים לספריות מחקר מקומיות בקנה-מידה גדול להתעדכן, להתקמפל ולהיפרס גלובלית בתוך שניות — ללא פיגור רינדור או נסיגה בנגישות.
+G-SIBs מפעילים נכסי ציבור רב-לשוניים עצומים המפרסמים אלפי מאמרי מחקר, גילויים רגולטוריים ומסמכי יחסי משקיעים על-פני תחומי שיפוט מרובים. האתגר שלהם הוא קנה-מידה ושוויון רב-לשוני. יעד ה-WebAssembly של HTML Generator ומנוע Rust בתפוקה גבוהה מאפשרים לספריות מחקר מקומיות בקנה-מידה גדול להתעדכן, להתקמפל ולהיפרס גלובלית בתוך שניות: ללא פיגור רינדור או נסיגה בנגישות.
 
 ### בנקים לעסקאות ובנקים ארגוניים
 
-עבור בנקי עסקאות, פורטלי לקוחות, מרכזי תיעוד ומדריכי API למפתחים הם נקודות מגע דיגיטליות קריטיות. קומפילציה של אותם נכסים דרך HTML Generator מבטיחה שלערוצים הפונים ללקוח אין חשיפת XSS, אין וקטורי חטיפת תלות ואין פגמי נגישות — ושומר על האמון המוסדי ומצמצם את שטח תביעות.
+עבור בנקי עסקאות, פורטלי לקוחות, מרכזי תיעוד ומדריכי API למפתחים הם נקודות מגע דיגיטליות קריטיות. קומפילציה של אותם נכסים דרך HTML Generator מבטיחה שלערוצים הפונים ללקוח אין חשיפת XSS, אין וקטורי חטיפת תלות ואין פגמי נגישות: ושומר על האמון המוסדי ומצמצם את שטח תביעות.
 
 ### בנקים אזוריים ופינטקים
 
@@ -243,7 +243,7 @@ G-SIBs מפעילים נכסי ציבור רב-לשוניים עצומים המ�
 
 ## 08. מפת הדרכים לתשתית פרסום
 
-נכסי האינטרנט הציבוריים הפונים לארגון הם מרכיב ליבה של עמידות תפעולית. הסתמכות על מנועי אינטרנט דינמיים, פגיעים ומבוססי-מסד-נתונים — או נכסים סטטיים לא-חתומים — היא סיכון עסקי בלתי-מקובל.
+נכסי האינטרנט הציבוריים הפונים לארגון הם מרכיב ליבה של עמידות תפעולית. הסתמכות על מנועי אינטרנט דינמיים, פגיעים ומבוססי-מסד-נתונים, או נכסים סטטיים לא-חתומים, היא סיכון עסקי בלתי-מקובל.
 
 כדי לאבטח נקודות מגע דיגיטליות ציבוריות ולהגן על מאזנים מתביעות נגישות, מנהלי טכנולוגיה ואבטחה בכירים צריכים לבצע מפת דרכים ברורה.
 
@@ -256,15 +256,15 @@ G-SIBs מפעילים נכסי ציבור רב-לשוניים עצומים המ�
 
 **כיצד HTML Generator מאכף נגישות?**
 
-הוא מנתח את Abstract Syntax Tree של ה-HTML שנוצר בזמן בנייה, ומעריך את המסמך מול כללי [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). אם כלל מופר — תכונת alt חסרה, קפיצת כותרת, פקד טופס ללא תווית — הקומפיילר עוצר את הבנייה, ומטפל בנגישות כאינווריאנט זמן-קומפילציה ולא כמשימת ביקורת לאחר הפריסה.
+הוא מנתח את Abstract Syntax Tree של ה-HTML שנוצר בזמן בנייה, ומעריך את המסמך מול כללי [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/). אם כלל מופר (תכונת alt חסרה, קפיצת כותרת, פקד טופס ללא תווית) הקומפיילר עוצר את הבנייה, ומטפל בנגישות כאינווריאנט זמן-קומפילציה ולא כמשימת ביקורת לאחר הפריסה.
 
 **מדוע בידוד WebAssembly חשוב?**
 
-[WebAssembly](https://webassembly.org/) מאפשר למנוע ניתוח ה-Markdown לפעול בתוך סביבה מבודדת, מופרדת משרת המארח. אפילו כאשר גורם עוין מעלה מסמך Markdown מעוצב לניצול פגיעויות מנתח, הביצוע נלכד — מגן על מערכות מארח ומספק את חובות אבטחת ICT לפי DORA Article 6.
+[WebAssembly](https://webassembly.org/) מאפשר למנוע ניתוח ה-Markdown לפעול בתוך סביבה מבודדת, מופרדת משרת המארח. אפילו כאשר גורם עוין מעלה מסמך Markdown מעוצב לניצול פגיעויות מנתח, הביצוע נלכד: מגן על מערכות מארח ומספק את חובות אבטחת ICT לפי DORA Article 6.
 
 **כיצד JSON-LD מועיל לגילוי חיפוש ב-2026?**
 
-[JSON-LD](https://json-ld.org/) מספק מטא-נתונים מובנים וקריאי-מכונה בכותרת המסמך. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), סורקי Bing וסוכני חיפוש מגובי LLM מזהים מחבר, רישיון, תאריך פרסום והקשר סמנטי מיד — עוקפים את האמביגויות של HTML סטנדרטי ומגדילים את שטח הפנים בגילוי מונחה AI.
+[JSON-LD](https://json-ld.org/) מספק מטא-נתונים מובנים וקריאי-מכונה בכותרת המסמך. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), סורקי Bing וסוכני חיפוש מגובי LLM מזהים מחבר, רישיון, תאריך פרסום והקשר סמנטי מיד: עוקפים את האמביגויות של HTML סטנדרטי ומגדילים את שטח הפנים בגילוי מונחה AI.
 
 **מי הוא הקהל של HTML Generator?**
 

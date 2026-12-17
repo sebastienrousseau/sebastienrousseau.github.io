@@ -12,7 +12,7 @@ import puppeteer from 'puppeteer-core';
 const base = process.argv[2] || 'http://127.0.0.1:8200';
 const paths = [
   '/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/',
-  '/ar/2026-05-22-tajaddud-alacid-jazz-fi-almamlaka-almuttahida/',
+  '/ja/2026-05-22-eikoku-acid-jazz-no-sasshin-2026/',
   '/',
   '/fr/',
   '/about/',

@@ -149,7 +149,7 @@ faq:
   - q: Ông có may đo bài nói cho tổ chức của chúng tôi không?
     a: Có. Mọi bài phát biểu chính đều được dựng lại cho kiến trúc, cơ quan quản lý và lộ trình của bạn. Chúng ta trao đổi trước, và bạn thấy mạch bài trước ngày diễn ra.
   - q: Ông trung lập với nhà cung cấp, hay đây là chào bán sản phẩm?
-    a: Trung lập. Tôi không bán nền tảng và không lên sân khấu để đẩy một nhà cung cấp nào. Khi tôi nhắc đến một công cụ là vì nó hợp chỗ đó — và nếu là của tôi thì tôi nói rõ.
+    a: Trung lập. Tôi không bán nền tảng và không lên sân khấu để đẩy một nhà cung cấp nào. Khi tôi nhắc đến một công cụ là vì nó hợp chỗ đó, và nếu là của tôi thì tôi nói rõ.
   - q: Ông có thể nói dưới thỏa thuận bảo mật hoặc về chủ đề nhạy cảm không?
     a: Có. Tôi làm việc thoải mái dưới thỏa thuận bảo mật và có thể trình bày về những vấn đề mật. Hãy cho tôi biết điều gì không được ra khỏi phòng.
   - q: Ông có đi lại không, và cần báo trước bao lâu?

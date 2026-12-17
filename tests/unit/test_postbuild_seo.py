@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for the postbuild SEO passes — feeds, sitemaps, hreflang,
+"""Tests for the postbuild SEO passes: feeds, sitemaps, hreflang,
 OG/social images, robots.txt, and localhost scrubbing.
 
 Split out of test_postbuild.py; tests are verbatim copies.
@@ -29,7 +29,7 @@ def test_escape_xml_preserves_existing_amp_entity():
 
 
 def test_escape_xml_undoes_double_escape():
-    # Static Site Generator's bug — &amp;amp; should collapse back to &amp;.
+    # Static Site Generator's bug: &amp;amp; should collapse back to &amp;.
     assert pb.escape_xml_ampersands("AI &amp;amp; Payments") == "AI &amp; Payments"
 
 
@@ -39,15 +39,15 @@ def test_escape_xml_preserves_apos_quot_lt_gt():
 
 
 def test_escape_xml_numeric_entities_preserved():
-    assert pb.escape_xml_ampersands("&#169; &#x2014;") == "&#169; &#x2014;"
+    assert pb.escape_xml_ampersands("&#169; &#x2013;") == "&#169; &#x2013;"
 
 
 # ---------------------------------------------------------------------------
-# XML feed URL repair — `_patch_block` lookup-by-title path
+# XML feed URL repair: `_patch_block` lookup-by-title path
 # Regression guard for #32: an earlier refactor (#31) rewrote _patch_block
 # to slug-extract from the URL itself. Static Site Generator emits ``.../.meta/`` for
 # every per-item link, so the regex fell back to the home URL on every
-# match — producing 50 duplicate <guid>/<link> values per feed.
+# match: producing 50 duplicate <guid>/<link> values per feed.
 # ---------------------------------------------------------------------------
 
 
@@ -72,7 +72,7 @@ def test_patch_block_rewrites_localhost_url_using_title():
 
 
 def test_patch_block_no_op_when_title_not_in_index():
-    """If we can't resolve the title, leave the block untouched —
+    """If we can't resolve the title, leave the block untouched:
     don't fall back to the home URL."""
     from postbuild_lib import feeds as out
 
@@ -142,7 +142,7 @@ def test_fix_social_image_promotes_non_blogposting_raster_banner():
 
 
 def test_fix_social_image_keeps_summary_for_svg_logo_og():
-    """A logo/SVG og:image cannot fill a large card — stays summary."""
+    """A logo/SVG og:image cannot fill a large card, stays summary."""
     html = (
         '<meta property="og:image" content="https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg">'
         '<meta name="twitter:card" content="summary">'
@@ -152,7 +152,7 @@ def test_fix_social_image_keeps_summary_for_svg_logo_og():
 
 
 def test_fix_social_image_keeps_summary_for_small_portrait_og():
-    """The 162x162 portrait raster is too small for a large card — stays summary."""
+    """The 162x162 portrait raster is too small for a large card: stays summary."""
     html = (
         '<meta property="og:image" content="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp">'
         '<meta name="twitter:card" content="summary">'
@@ -162,7 +162,7 @@ def test_fix_social_image_keeps_summary_for_small_portrait_og():
 
 
 def test_fix_social_image_no_op_when_no_og_image():
-    """No og:image and no BlogPosting graph — nothing to promote."""
+    """No og:image and no BlogPosting graph, nothing to promote."""
     html = '<meta name="twitter:card" content="summary">'
     out = pb.fix_social_image(html)
     assert out == html  # untouched
@@ -248,7 +248,7 @@ def test_write_robots_idempotent(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# News-sitemap shrink — Google News recommendations
+# News-sitemap shrink: Google News recommendations
 # ---------------------------------------------------------------------------
 
 
@@ -301,7 +301,7 @@ def test_fix_social_image_no_op_when_no_blogposting_image_field():
 
 
 # ---------------------------------------------------------------------------
-# Lang helpers — _resolve_en_slug, _alternates_for_en_slug
+# Lang helpers: _resolve_en_slug, _alternates_for_en_slug
 # ---------------------------------------------------------------------------
 
 
@@ -320,14 +320,14 @@ def test_resolve_en_slug_returns_none_for_unknown_slug():
 
 
 def test_all_active_non_en_langs_are_the_four_kept_locales():
-    from postbuild_lib.article_furniture import _all_active_non_en_langs
+    from postbuild_lib._i18n import _all_active_non_en_langs
 
     # ADR-0015, amendment of 17 December 2026: Arabic and 29 others retired.
     assert sorted(_all_active_non_en_langs()) == ["de", "es", "fr", "ja"]
 
 
 # ---------------------------------------------------------------------------
-# hreflang helpers — _alternates_for_en_slug + inject_hreflang
+# hreflang helpers: _alternates_for_en_slug + inject_hreflang
 # ---------------------------------------------------------------------------
 
 
@@ -507,7 +507,7 @@ def test_translated_slugs_legacy_returns_two_empty_sets_without_fr_dir(tmp_path,
 
 def test_slug_maps_for_known_lang_returns_four_maps():
     """``_slug_maps_for`` returns the four lookup tables for a registered lang."""
-    from postbuild_lib.article_furniture import _slug_maps_for
+    from postbuild_lib._i18n import _slug_maps_for
 
     out = _slug_maps_for("fr")
     assert set(out) == {
@@ -555,7 +555,7 @@ def test_resolve_en_slug_static_path():
     """A static EN slug (registered in slugs.json) resolves via the static map."""
     from postbuild_lib.hreflang import _resolve_en_slug
 
-    # "a-propos" is FR for "about" — static page
+    # "a-propos" is FR for "about": static page
     assert _resolve_en_slug("a-propos", "fr") == "about"
 
 
@@ -584,7 +584,7 @@ def test_alternates_for_en_slug_skips_lang_without_translation():
     is skipped (covers the ``if not lang_slug: continue`` branch at line 970)."""
     from postbuild_lib.hreflang import _alternates_for_en_slug
 
-    # A slug that exists in *no* registered slug map — both the articles
+    # A slug that exists in *no* registered slug map: both the articles
     # and statics maps return None for it, so each non-EN lang hits the
     # ``continue`` branch.
     alts = _alternates_for_en_slug("totally-fake-slug-zzz", {"fr": {"x"}, "ar": {"y"}})
@@ -782,7 +782,7 @@ def test_write_json_feed_skips_untitled_and_refuses_bad_date(tmp_path, monkeypat
 
 
 # ---------------------------------------------------------------------------
-# _build_title_index + fix_xml_feed_urls — happy paths
+# _build_title_index + fix_xml_feed_urls: happy paths
 # ---------------------------------------------------------------------------
 
 
@@ -810,7 +810,7 @@ def test_build_title_index_walks_per_language_posts(tmp_path, monkeypatch):
     posts = tmp_path / "_posts"
     (posts / "fr").mkdir(parents=True)
     (posts / "fr" / "2026-05-21-mon-article.md").write_text(
-        # Frontmatter `url:` is the EN URL — translator copied it. The
+        # Frontmatter `url:` is the EN URL, translator copied it. The
         # synthesised URL should win, derived from the post path.
         "---\n"
         'title: "Mon article test"\n'
@@ -832,7 +832,7 @@ def test_build_title_index_skips_per_lang_post_without_title(tmp_path, monkeypat
     posts = tmp_path / "_posts"
     (posts / "de").mkdir(parents=True)
     (posts / "de" / "stub.md").write_text(
-        # No title in frontmatter — gets skipped before the synthesised URL
+        # No title in frontmatter: gets skipped before the synthesised URL
         # is computed.
         '---\nurl: "https://example.com/"\n---\n',
         encoding="utf-8",
@@ -943,7 +943,7 @@ def test_fix_xml_feeds_rewrites_bare_amp(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# dedupe_xml_feeds — strip duplicate <item>/<entry>/<url> blocks emitted
+# dedupe_xml_feeds: strip duplicate <item>/<entry>/<url> blocks emitted
 # by the upstream SSG when multiple locale files share a publication date
 # ---------------------------------------------------------------------------
 
@@ -1021,7 +1021,7 @@ def test_dedupe_xml_feeds_handles_sitemap_url_dups_by_loc(tmp_path):
 def test_dedupe_xml_feeds_returns_zero_when_no_files(tmp_path):
     from postbuild_lib.feeds import dedupe_xml_feeds
 
-    # Empty directory — none of the target files exist
+    # Empty directory: none of the target files exist
     assert dedupe_xml_feeds(tmp_path) == 0
 
 
@@ -1033,7 +1033,7 @@ def test_dedupe_xml_feeds_preserves_blocks_without_key(tmp_path):
     rss.write_text(
         "<rss><channel>"
         "<item><title>orphan</title></item>"  # no <link>
-        "<item><title>orphan</title></item>"  # also no <link> — kept
+        "<item><title>orphan</title></item>"  # also no <link>: kept
         "<item><link>https://x/a</link></item>"
         "</channel></rss>",
         encoding="utf-8",
@@ -1045,7 +1045,7 @@ def test_dedupe_xml_feeds_preserves_blocks_without_key(tmp_path):
 
 
 def test_dedupe_xml_feeds_atom_entry_without_href_passes_through(tmp_path):
-    """An <entry> with no `<link href=>` has no key — kept verbatim."""
+    """An <entry> with no `<link href=>` has no key: kept verbatim."""
     from postbuild_lib.feeds import dedupe_xml_feeds
 
     atom = tmp_path / "atom.xml"
@@ -1060,7 +1060,7 @@ def test_dedupe_xml_feeds_atom_entry_without_href_passes_through(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# augment_sitemap_with_rendered_pages — append topic / post-hoc pages
+# augment_sitemap_with_rendered_pages: append topic / post-hoc pages
 # that the SSG didn't know about when it generated the initial sitemap
 # ---------------------------------------------------------------------------
 
@@ -1169,7 +1169,7 @@ def test_augment_sitemap_handles_sitemap_without_lastmod(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# dedupe_sitemap_index_html — drop/rewrite stale /<slug>/index.html entries
+# dedupe_sitemap_index_html: drop/rewrite stale /<slug>/index.html entries
 
 
 def _sitemap_with_blocks(*blocks: str) -> str:
@@ -1269,7 +1269,7 @@ def test_dedupe_sitemap_tolerates_malformed_url_block_without_loc(tmp_path):
     sm.write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        # First block has no <loc> — must not crash the patcher.
+        # First block has no <loc>: must not crash the patcher.
         "<url>\n  <lastmod>2026-05-30</lastmod>\n</url>\n"
         # Second block is a normal twin pair so the pass has real work to do.
         + _url_block("https://sebastienrousseau.com/foo/")
@@ -1463,7 +1463,7 @@ def test_splice_fr_urls_no_op_when_all_candidates_already_present(tmp_path, monk
     )
     locs.extend(f"<url><loc>https://sebastienrousseau.com/topics/{t}/</loc></url>" for t in topics)
     # Pre-fill the non-EN-lang URLs too so all candidates are present.
-    from postbuild_lib.article_furniture import _all_active_non_en_langs
+    from postbuild_lib._i18n import _all_active_non_en_langs
     from postbuild_lib.feeds import _lang_sitemap_urls, _splice_fr_urls
 
     # Build all candidate URLs explicitly + pre-populate the sitemap.
@@ -1546,7 +1546,7 @@ def test_shrink_news_sitemap_rewrites_long_title(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# Localhost URL scrub — `scrub_localhost_urls`
+# Localhost URL scrub: `scrub_localhost_urls`
 # Guards the SEO/canonical regression: Static Site Generator bakes the dev-server URL
 # into <link rel="canonical"> and the Atom-feed alternate; if it ships,
 # Lighthouse SEO fails ("Document does not have a valid rel=canonical").

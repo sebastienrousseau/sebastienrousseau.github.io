@@ -1,7 +1,7 @@
 ---
 title: 'Akande: trợ lý giọng nói cách mạng hoá hỗ trợ cá nhân và điều hành'
 subtitle: 'Một trợ lý AI dùng GPT cho tương tác tự nhiên và tóm tắt PDF'
-description: 'Akande — trợ lý giọng nói tiên tiến sử dụng GPT của OpenAI cho tương tác tự nhiên, tóm tắt PDF và bộ nhớ đệm hiệu quả. Được xây dựng cho cả mục đích cá nhân và điều hành.'
+description: 'Akande: trợ lý giọng nói tiên tiến sử dụng GPT của OpenAI cho tương tác tự nhiên, tóm tắt PDF và bộ nhớ đệm hiệu quả. Được xây dựng cho cả mục đích cá nhân và điều hành.'
 date: 'February 12, 2024'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -12,7 +12,7 @@ keywords: 'Akande, trợ lý giọng nói, AI, GPT, OpenAI, tóm tắt PDF, năn
 
 ![Akande trợ lý AI](https://cloudcdn.pro/stocks/images/rustlogs.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Akande là một trợ lý giọng nói mã nguồn mở sử dụng GPT của OpenAI cho tương tác ngôn ngữ tự nhiên, tóm tắt PDF và quản lý lịch — được thiết kế đặc biệt cho lãnh đạo cấp cao và các nhà điều hành.
+> **TL;DR.** Akande là một trợ lý giọng nói mã nguồn mở sử dụng GPT của OpenAI cho tương tác ngôn ngữ tự nhiên, tóm tắt PDF và quản lý lịch: được thiết kế đặc biệt cho lãnh đạo cấp cao và các nhà điều hành.
 >
 > **Điểm chính**
 >
@@ -25,7 +25,7 @@ keywords: 'Akande, trợ lý giọng nói, AI, GPT, OpenAI, tóm tắt PDF, năn
 
 ### Vì sao một trợ lý điều hành
 
-Các nhà điều hành nhận hàng trăm email, hàng chục báo cáo và nhiều cuộc gọi mỗi ngày. Các trợ lý con người là vô giá nhưng không thể có sẵn 24/7. Akande là một trợ lý AI bổ sung — không thay thế con người, nhưng xử lý các tác vụ lặp đi lặp lại.
+Các nhà điều hành nhận hàng trăm email, hàng chục báo cáo và nhiều cuộc gọi mỗi ngày. Các trợ lý con người là vô giá nhưng không thể có sẵn 24/7. Akande là một trợ lý AI bổ sung: không thay thế con người, nhưng xử lý các tác vụ lặp đi lặp lại.
 
 ## Tính năng
 

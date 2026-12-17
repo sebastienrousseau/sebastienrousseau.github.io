@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àkójọ ojú-ìran fún ìyípadà ìsanwó ńlá ní 2026 — ìṣípò ìfọwọ́sí ń fún ààyè ìpinnu ìṣèlú-ètò kọjá ISO 20022, tokenised deposits, ọ̀nà àkókò-gangan, àti àtòpọ̀ kọjá-ààlà."
+banner_alt: "Àkójọ ojú-ìran fún ìyípadà ìsanwó ńlá ní 2026: ìṣípò ìfọwọ́sí ń fún ààyè ìpinnu ìṣèlú-ètò kọjá ISO 20022, tokenised deposits, ọ̀nà àkókò-gangan, àti àtòpọ̀ kọjá-ààlà."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Gbogbo ẹ̀tọ́ ni a fi pamọ́."
 date: "June 6, 2026"
 description: "Àkójọ-ìwọ̀n 2026 fún ìmúrasílẹ̀ ìsanwó ńlá, tí ń wọn ìmúrasílẹ̀ data ISO 20022, tokenised deposits, ọ̀nà àkókò-gangan, ìpinnu kọjá-ààlà, àti ìmúdára owó-rírọ̀."
-excerpt: "Àkójọ-ìwọ̀n láti wọn ìmúrasílẹ̀ ìsanwó ńlá ní 2026: ìbámu àdírẹ́sì-ìṣèlú ISO 20022 ṣáájú àkókò November 2026 ti SWIFT, ìpinnu tokenised-deposit, àtòpọ̀ BIS Project Agorá kọjá-ààlà, ìṣàkóso ọ̀nà àkókò-gangan, àti ìmúdára owó-rírọ̀. Ìpín mẹ́rin gangan — ìpé data-ìṣèlú, ìṣàṣèyọrí ìṣàkóso ọ̀nà, àkókò-ìpari ìpinnu, àti ìbo ọ̀nà-Agorá — yí ipò ìṣiṣẹ́-ìsanwó padà sí ẹ̀rí tó ṣetán fún àbójútó."
+excerpt: "Àkójọ-ìwọ̀n láti wọn ìmúrasílẹ̀ ìsanwó ńlá ní 2026: ìbámu àdírẹ́sì-ìṣèlú ISO 20022 ṣáájú àkókò November 2026 ti SWIFT, ìpinnu tokenised-deposit, àtòpọ̀ BIS Project Agorá kọjá-ààlà, ìṣàkóso ọ̀nà àkókò-gangan, àti ìmúdára owó-rírọ̀. Ìpín mẹ́rin gangan (ìpé data-ìṣèlú, ìṣàṣèyọrí ìṣàkóso ọ̀nà, àkókò-ìpari ìpinnu, àti ìbo ọ̀nà-Agorá) yí ipò ìṣiṣẹ́-ìsanwó padà sí ẹ̀rí tó ṣetán fún àbójútó."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìsanwó ńlá ní 2026 dúró ní àárín ìyípadà ìṣèlú méjì: ISO 20022 ń fipá mú data ìsanwó tí ó ní ìṣèlú láti wọ àpẹẹrẹ-iṣẹ́, tokenised deposits àti BIS Project Agorá sì ń mú ìpinnu kọjá-ààlà sún sí ọ̀nà tí ó jẹ́ atomic, ìṣèlú-ètò, àti tí ó ṣí ní gbogbo ìgbà. Ìbéèrè 2026 fún bánkì kì í ṣe "ṣé a ti ṣípò àwọn ìfọwọ́sí" mọ́, ṣùgbọ́n "ṣé ìṣiṣẹ́ ìsanwó wa lè ṣe wíwọn, ìṣàkóso, àti àbójútó" — àkójọ náà sì pin èyí sí ìpín gangan mẹ́rin: ìpé data-ìṣèlú, ìṣàṣèyọrí ìṣàkóso ọ̀nà, àkókò-ìpari ìpinnu, àti ìbo ọ̀nà-Agorá.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìsanwó ńlá ní 2026 dúró ní àárín ìyípadà ìṣèlú méjì: ISO 20022 ń fipá mú data ìsanwó tí ó ní ìṣèlú láti wọ àpẹẹrẹ-iṣẹ́, tokenised deposits àti BIS Project Agorá sì ń mú ìpinnu kọjá-ààlà sún sí ọ̀nà tí ó jẹ́ atomic, ìṣèlú-ètò, àti tí ó ṣí ní gbogbo ìgbà. Ìbéèrè 2026 fún bánkì kì í ṣe "ṣé a ti ṣípò àwọn ìfọwọ́sí" mọ́, ṣùgbọ́n "ṣé ìṣiṣẹ́ ìsanwó wa lè ṣe wíwọn, ìṣàkóso, àti àbójútó": àkójọ náà sì pin èyí sí ìpín gangan mẹ́rin: ìpé data-ìṣèlú, ìṣàṣèyọrí ìṣàkóso ọ̀nà, àkókò-ìpari ìpinnu, àti ìbo ọ̀nà-Agorá.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó tó ṣe pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>November 2026 ni ọjọ́-ààlà tó le, kì í ṣe ìtọ́sọ́nà.</strong> SWIFT yóò yọ ìfọwọ́sí àdírẹ́sì tí kò ní ìṣèlú kúrò ní SR 2026; ìsanwó tí kò ní ìlú àti orílẹ̀-èdè ní àwọn pápá tí a yàn yóò dáwọ́ ìparí dúró. Ìnáwó àtúnṣe, ìwọ̀n ìkọsílẹ̀, àti agbára ìṣiṣẹ́ gbogbo ń ṣípò láti "ìwọ̀n" sí "ipò tí ó hàn fún olùṣàkóso".</li>
   <li><strong>Tokenised deposits ṣẹ́gun stablecoins fún ìsanwó ńlá tí a ṣàkóso.</strong> Wọ́n ń pa ìbátan bánkì-olùgbé-owó mọ́ pẹ̀lú àlùmọ́ọ́nì ìpinnu bánkì-àárín gbùngbùn, nígbà tí wọ́n ń ṣí ìṣèlú-ètò. Stablecoins kò ní pàdánù ipò ní ẹ̀gbẹ́; tokenised deposits ni a fi ìdí mú nínú ipò àkọ́kọ́.</li>
   <li><strong>BIS Project Agorá ni ìtọ́kasí ọ̀nà.</strong> Bí ọjà kọjá-ààlà ti bánkì kò bá lè ṣiṣẹ́ nínú ọ̀nà-Agorá nígbà 2027, ó ń dije lórí ọ̀nà tí àwọn ìyókù ọjà ti ń fi sílẹ̀ tẹ́lẹ̀.</li>
-  <li><strong>Ìṣàkóso ọ̀nà àkókò-gangan ni àpẹẹrẹ-iṣẹ́.</strong> Ìpinnu ọ̀nà-púpọ̀ ti 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) kì í ṣe "ọ̀nà wo" — ó jẹ́ ìforúkọsílẹ̀ ìlànà, àpẹẹrẹ owó-rírọ̀, àti ẹ̀rọ ìṣàkóso tí ó ń yan ọ̀nà fún ìsanwó kọ̀ọ̀kan.</li>
-  <li><strong>Wọn, tàbí kí a wọ́n.</strong> Ìpín mẹ́rin — ìpé data-ìṣèlú, ìṣàṣèyọrí ìṣàkóso ọ̀nà, àkókò-ìpari ìpinnu, ìbo ọ̀nà-Agorá — yí ipò ìsanwó padà sí ẹ̀rí tó ṣetán fún àbójútó ṣáájú fèrèsé ìṣàyẹ̀wò 2026/27.</li>
+  <li><strong>Ìṣàkóso ọ̀nà àkókò-gangan ni àpẹẹrẹ-iṣẹ́.</strong> Ìpinnu ọ̀nà-púpọ̀ ti 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) kì í ṣe "ọ̀nà wo": ó jẹ́ ìforúkọsílẹ̀ ìlànà, àpẹẹrẹ owó-rírọ̀, àti ẹ̀rọ ìṣàkóso tí ó ń yan ọ̀nà fún ìsanwó kọ̀ọ̀kan.</li>
+  <li><strong>Wọn, tàbí kí a wọ́n.</strong> Ìpín mẹ́rin (ìpé data-ìṣèlú, ìṣàṣèyọrí ìṣàkóso ọ̀nà, àkókò-ìpari ìpinnu, ìbo ọ̀nà-Agorá) yí ipò ìsanwó padà sí ẹ̀rí tó ṣetán fún àbójútó ṣáájú fèrèsé ìṣàyẹ̀wò 2026/27.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ Stanford AI Index ṣe àǹfààní nítorí pé ó ń tọ́jú pápá ìmọ̀
 
 | Àmì | Ìtọ́kasí G20 / SWIFT / BIS | Ìmúṣẹ Pẹpẹ Ìmọ̀-ẹ̀rọ |
 |---|---|---|
-| **65% àwọn ìfọwọ́sí ìsanwó ṣì ní àdírẹ́sì tí kò ní ìṣèlú** | [SWIFT SR 2026 — àkókò àdírẹ́sì-ìṣèlú, Nov 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Ìfọwọ́sí schema nínú middleware ìsanwó kí ìfọwọ́sí tó dé adapter SWIFTNet; àyẹ̀wò àdírẹ́sì aládàáṣe ní ẹnu-ọ̀nà oníkànnà-corporate + bánkì-correspondent. |
+| **65% àwọn ìfọwọ́sí ìsanwó ṣì ní àdírẹ́sì tí kò ní ìṣèlú** | [SWIFT SR 2026: àkókò àdírẹ́sì-ìṣèlú, Nov 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Ìfọwọ́sí schema nínú middleware ìsanwó kí ìfọwọ́sí tó dé adapter SWIFTNet; àyẹ̀wò àdírẹ́sì aládàáṣe ní ẹnu-ọ̀nà oníkànnà-corporate + bánkì-correspondent. |
 | **Àfojúsùn FSB G20: 75% àwọn ìsanwó kọjá-ààlà yóò parí láàrin wákàtí 1 nígbà 2027** | [Ọ̀nà-iṣẹ́ ìsanwó kọjá-ààlà FSB, ìpele ìmúṣẹ 2026 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Ẹnu-ọ̀nà ìyípadà-FX àkókò-gangan pẹ̀lú fèrèsé owó-rírọ̀ tí a ti gbà tẹ́lẹ̀; ìjẹ́rìí T+0 sí inú portal oníbàárà; ẹ̀rọ ìṣàkóso ọ̀nà tí ó yọ ọ̀nà èyíkéyìí tí kò lè pàdé fèrèsé wákàtí 1 kúrò. |
 | **Àfojúsùn FSB G20: ìnáwó ìsanwó kọjá-ààlà àpapọ̀ kò gbọdọ̀ ju 1%, ti retail kò ju 3%** | [Àwọn àfojúsùn iye FSB G20 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Telemetry ìpín-ìnáwó lórí ọ̀nà kọ̀ọ̀kan (ààlà FX, owó correspondent, ìnáwó lifting); ìforúkọsílẹ̀ ìlànà ààlà tí ó fi iye tí kò bá òfin mu hàn ṣáájú quote. |
 | **BIS Project Agorá wọ ìpele prototype kọjá bánkì-àárín gbùngbùn meje + bánkì-òwò 41** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Ìtumọ̀ ìṣàpapọ̀ ìwé-ìkọsílẹ̀-àpapọ̀: node ìwé-tokenised-deposit + ìpele ìpinnu wholesale-CBDC + ìhàn-jáde KYC/AML; àdágún owó-rírọ̀ on-chain tí ó báa ìpín ọ̀nà bánkì mu. |
-| **Ètò "digital money" ti Deutsche Bank ń di àpẹẹrẹ oníbàárà** | [Deutsche Bank — Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | API ìpinnu tí kò sọ wallet-pàtó tí ó yọ ìyàn stablecoin / tokenised-deposit / CBDC kọjá fún ìsanwó kọ̀ọ̀kan; àwọn ipò ìṣèlú-ètò tí a wọn lòdì sí ìforúkọsílẹ̀ ìlànà bánkì, kì í ṣe ti oníbàárà. |
+| **Ètò "digital money" ti Deutsche Bank ń di àpẹẹrẹ oníbàárà** | [Deutsche Bank: Digital Money: stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | API ìpinnu tí kò sọ wallet-pàtó tí ó yọ ìyàn stablecoin / tokenised-deposit / CBDC kọjá fún ìsanwó kọ̀ọ̀kan; àwọn ipò ìṣèlú-ètò tí a wọn lòdì sí ìforúkọsílẹ̀ ìlànà bánkì, kì í ṣe ti oníbàárà. |
 
 ## Ibi-Ìyípadà Data Ìsanwó
 
 ISO 20022 ti ṣípò láti iṣẹ́ àpẹẹrẹ-ìfọwọ́sí sí àpẹẹrẹ-iṣẹ́ ìpé-data. Bí data beneficiary, debtor, creditor, agent, ìlú, orílẹ̀-èdè, ète, àti party bá jẹ́ aláìlera, bánkì yóò ní ìkọsílẹ̀, àtúnṣe, àìrọ̀rùn sanctions, ìbínú oníbàárà, àti analytics aláìlera.
 
-**SR 2026 yí èyí padà sí àdéhùn tó le, kì í ṣe ìmọ̀ràn.** SWIFT Standards Release 2026 (November 2026) yóò fipá mú òfin àdírẹ́sì-ìṣèlú ní ìpele nẹ́twọ́ọ̀kì — àwọn ìfọwọ́sí tí ó jẹ́ pé èròjà `<PstlAdr>` wọn kò ní `<TwnNm>` àti `<Ctry>` yóò di ìkọsílẹ̀ ní ìgbà gbígbà nípasẹ̀ stack ìfọwọ́sí SWIFTNet, kì í ṣe àmì fún àtúnṣe. Ọ̀wọ̀-àtúnṣe yóò dáwọ́ jíjẹ́ ìlà-ìnáwó ẹ̀yìn-iṣẹ́ dúró, ó sì di ìṣẹ̀lẹ̀ ìkùnà-ìpinnu pẹ̀lú ìdádúró tí ó hàn fún oníbàárà. Àwọn ẹgbẹ́ ìṣiṣẹ́ tí wọ́n ti ń tọ́jú SR 2026 gẹ́gẹ́ bí "ìtọ́sọ́nà tó muna sí i" ń ṣiṣẹ́ láti runbook tí kò tọ́.
+**SR 2026 yí èyí padà sí àdéhùn tó le, kì í ṣe ìmọ̀ràn.** SWIFT Standards Release 2026 (November 2026) yóò fipá mú òfin àdírẹ́sì-ìṣèlú ní ìpele nẹ́twọ́ọ̀kì: àwọn ìfọwọ́sí tí ó jẹ́ pé èròjà `<PstlAdr>` wọn kò ní `<TwnNm>` àti `<Ctry>` yóò di ìkọsílẹ̀ ní ìgbà gbígbà nípasẹ̀ stack ìfọwọ́sí SWIFTNet, kì í ṣe àmì fún àtúnṣe. Ọ̀wọ̀-àtúnṣe yóò dáwọ́ jíjẹ́ ìlà-ìnáwó ẹ̀yìn-iṣẹ́ dúró, ó sì di ìṣẹ̀lẹ̀ ìkùnà-ìpinnu pẹ̀lú ìdádúró tí ó hàn fún oníbàárà. Àwọn ẹgbẹ́ ìṣiṣẹ́ tí wọ́n ti ń tọ́jú SR 2026 gẹ́gẹ́ bí "ìtọ́sọ́nà tó muna sí i" ń ṣiṣẹ́ láti runbook tí kò tọ́.
 
 ### Ìbámu Data Ìsanwó Ìṣèlú lábẹ́ ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: Ìpinnu PvP ti parí
 ```
 
-Ìpinnu náà jẹ́ atomic nípasẹ̀ ìṣètò: àwọn ẹsẹ̀ méjèèjì parí tàbí àwọn méjèèjì padà sẹ́yìn. Àkókò-ìpari ìpinnu lórí ẹsẹ̀ wholesale-CBDC mú ìṣípò tokenised-deposit commercial-bank ní agbára láìní ewu correspondent. Ìwé-ìkọsílẹ̀-àpapọ̀ ni ìpele ìṣàkóso, kì í ṣe ètò ìsanwó nínú ara rẹ̀ — bánkì-àárín gbùngbùn ṣì ń pèsè àlùmọ́ọ́nì ìpinnu, bánkì commercial sì ń ṣe ìwé gbèsè deposit.
+Ìpinnu náà jẹ́ atomic nípasẹ̀ ìṣètò: àwọn ẹsẹ̀ méjèèjì parí tàbí àwọn méjèèjì padà sẹ́yìn. Àkókò-ìpari ìpinnu lórí ẹsẹ̀ wholesale-CBDC mú ìṣípò tokenised-deposit commercial-bank ní agbára láìní ewu correspondent. Ìwé-ìkọsílẹ̀-àpapọ̀ ni ìpele ìṣàkóso, kì í ṣe ètò ìsanwó nínú ara rẹ̀: bánkì-àárín gbùngbùn ṣì ń pèsè àlùmọ́ọ́nì ìpinnu, bánkì commercial sì ń ṣe ìwé gbèsè deposit.
 
 ## Ọjà Ìsanwó Ńlá Tuntun
 

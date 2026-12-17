@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Nagliliwanag na rack stack ng data centre sa gabi — sumisimbolo sa masusuri, agent-controllable, open-source edge kung saan itinayo ang CloudCDN"
+banner_alt: "Nagliliwanag na rack stack ng data centre sa gabi: sumisimbolo sa masusuri, agent-controllable, open-source edge kung saan itinayo ang CloudCDN"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "Ginagawa ng CloudCDN ang CDN na agent-controllable na edge control plane — zero-trust MCP gateway, Durable Objects, SLSA Level 3, ebidensyang handa sa DORA."
+description: "Ginagawa ng CloudCDN ang CDN na agent-controllable na edge control plane: zero-trust MCP gateway, Durable Objects, SLSA Level 3, ebidensyang handa sa DORA."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ginagawa ng CloudCDN ang CDN na agent-controllable na edge control plane — zero-trust MCP gateway, Durable Objects, SLSA Level 3, ebidensyang handa sa DORA."
+item_description: "Ginagawa ng CloudCDN ang CDN na agent-controllable na edge control plane: zero-trust MCP gateway, Durable Objects, SLSA Level 3, ebidensyang handa sa DORA."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -67,13 +67,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ginagawa ng CloudCDN ang CDN na agent-controllable na edge control plane — zero-trust MCP gateway, Durable Objects, SLSA Level 3, ebidensyang handa sa DORA."
+twitter_description: "Ginagawa ng CloudCDN ang CDN na agent-controllable na edge control plane: zero-trust MCP gateway, Durable Objects, SLSA Level 3, ebidensyang handa sa DORA."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo ni Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Open-Source Blueprint para sa AI-Native Edge"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
-excerpt: "Ang CloudCDN ay open-source na blueprint para sa AI-native edge — zero-trust MCP gateway na may 42 na tool, atomic na rate limiting ng Durable Objects, WebAuthn passkeys, signed URLs, SLSA Level 3 provenance, at 3,185 na pagsubok sa 100% na coverage, naka-map sa DORA, BCBS 239, at Basel III."
+excerpt: "Ang CloudCDN ay open-source na blueprint para sa AI-native edge: zero-trust MCP gateway na may 42 na tool, atomic na rate limiting ng Durable Objects, WebAuthn passkeys, signed URLs, SLSA Level 3 provenance, at 3,185 na pagsubok sa 100% na coverage, naka-map sa DORA, BCBS 239, at Basel III."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang enterprise technology sa 2026 ay binubuo ng pagtatagpo ng globally distributed na serverless execution at agentic AI. Ang mga karaniwang CDN — na itinayo para sa static file caching at payak na traffic routing — ay structurally obsolete na sa panahon ng aktibo at real-time na orkestrasyon ng datos. Ang CloudCDN ay open-source na blueprint na ginagawang aktibong control plane ang edge: mga serverless runtime, stateful na coordination sa pamamagitan ng Cloudflare Durable Objects, at zero-trust na Model Context Protocol (MCP) gateway na nagpapahintulot sa mga autonomous na AI agent na patakbuhin ang web infrastructure sa loob ng mga bounded at cryptographically secured na operational envelope.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ang enterprise technology sa 2026 ay binubuo ng pagtatagpo ng globally distributed na serverless execution at agentic AI. Ang mga karaniwang CDN, na itinayo para sa static file caching at payak na traffic routing, ay structurally obsolete na sa panahon ng aktibo at real-time na orkestrasyon ng datos. Ang CloudCDN ay open-source na blueprint na ginagawang aktibong control plane ang edge: mga serverless runtime, stateful na coordination sa pamamagitan ng Cloudflare Durable Objects, at zero-trust na Model Context Protocol (MCP) gateway na nagpapahintulot sa mga autonomous na AI agent na patakbuhin ang web infrastructure sa loob ng mga bounded at cryptographically secured na operational envelope.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing tinik</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Mula sa static cache tungo sa bounded na control plane.</strong> Inililipat ng CloudCDN ang operational boundary sa edge, at ginagawang aktibong policy gate ang mga CDN node na nagpapatupad ng sub-millisecond na mga desisyon sa seguridad, routing, at access control.</li>
-  <li><strong>Stateful na coordination sa edge.</strong> Ipinatutupad ng Cloudflare Durable Objects ang atomic at real-time na rate limiting at state coordination sa buong mundo — walang distributed race conditions, walang systemic na pang-aabuso ng quota sa pagitan ng mga edge region.</li>
+  <li><strong>Stateful na coordination sa edge.</strong> Ipinatutupad ng Cloudflare Durable Objects ang atomic at real-time na rate limiting at state coordination sa buong mundo: walang distributed race conditions, walang systemic na pang-aabuso ng quota sa pagitan ng mga edge region.</li>
   <li><strong>Ligtas na agentic na pamamahala ng imprastraktura sa pamamagitan ng MCP.</strong> Inilalantad ng isang zero-trust gateway ang 42 na specialised na MCP tool, na nagpapahintulot sa mga AI agent na suriin, i-configure, at patakbuhin ang imprastraktura sa ilalim ng mga cryptographically signed na hangganan.</li>
   <li><strong>Supply-chain security bilang deliverable ng pipeline.</strong> SLSA Level 3 na build provenance sa pamamagitan ng Sigstore/Cosign at 3,185 na unit test sa 100% na coverage sa bawat release.</li>
   <li><strong>Ebidensya para sa board, hindi mga dashboard.</strong> Direktang naka-map ang edge telemetry sa accountability ng board sa ilalim ng DORA Article 5, sa risk reporting ng BCBS 239, at sa mga panuntunan ng Basel III sa operational-risk capital.</li>
@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Tapos na ang debate sa CDN. Hindi na cache ang edge; ito na ang control plane para sa AI-native na software. Habang tumatawag ng mga tool ang mga agent, naglilipat ng datos, nagpa-purge ng cache, humihingi ng signed URLs, at nagko-coordinate ng mga workflow, ang lumang modelo ng mga opaque na dashboard at proprietary na control plane ay hindi na lamang abala — nagiging pananagutan ito sa regulasyon. Iginigiit ng CloudCDN ang ibang modelo: isang bukás, masusuri, at agent-controllable na edge platform na itinuturing ang seguridad, accessibility, performance, at kakayahang i-audit bilang mga maipatutupad na default sa halip na mga pangako ng vendor.
+Tapos na ang debate sa CDN. Hindi na cache ang edge; ito na ang control plane para sa AI-native na software. Habang tumatawag ng mga tool ang mga agent, naglilipat ng datos, nagpa-purge ng cache, humihingi ng signed URLs, at nagko-coordinate ng mga workflow, ang lumang modelo ng mga opaque na dashboard at proprietary na control plane ay hindi na lamang abala: nagiging pananagutan ito sa regulasyon. Iginigiit ng CloudCDN ang ibang modelo: isang bukás, masusuri, at agent-controllable na edge platform na itinuturing ang seguridad, accessibility, performance, at kakayahang i-audit bilang mga maipatutupad na default sa halip na mga pangako ng vendor.
 
 Ang open-source na reference para sa artikulong ito ay [cloudcdn.pro ⧉](https://github.com/sebastienrousseau/cloudcdn.pro "cloudcdn.pro"). Ang repository ay multi-tenant, AI-native na CDN na maaaring basahin mula simula hanggang katapusan at i-deploy nang nakapag-iisa: sub-100ms TTFB sa mga Cloudflare PoP, kontrol ng MCP, rate limiting ng Durable Objects, WCAG-AA na accessibility, signed URLs, passkeys, SLSA Level 3, at 3,185 na pagsubok sa 100% na coverage.
 
@@ -116,7 +116,7 @@ Ang open-source na reference para sa artikulong ito ay [cloudcdn.pro ⧉](https:
 > - **Ginagawa ng Durable Objects na atomic ang rate limiting.** Ang real-time at globally consistent na pagpapatupad ng quota ang nagsasara ng race-condition window na iniiwang bukas ng mga eventually consistent na limiter sa mga attacker at sirang agent.
 > - **Pinatatakbo ng mga agent ang imprastraktura sa pamamagitan ng 42 na bounded na MCP tool.** Bawat invocation ay vina-validate laban sa WebAuthn passkeys, signed payloads, at OPA policy bago ang anumang pagpapatupad.
 > - **Bahagi ng produkto ang supply chain.** Ang SLSA Level 3 na provenance sa pamamagitan ng Sigstore/Cosign ay cryptographically na nag-uugnay sa bawat release sa na-audit nitong source.
-> - **Ebidensya ng compliance ang telemetry.** Naka-map ang mga operasyon sa edge sa DORA Article 5, BCBS 239, at Basel III operational-risk capital — nang direkta, hindi sa pamamagitan ng after-the-fact na reporting.
+> - **Ebidensya ng compliance ang telemetry.** Naka-map ang mga operasyon sa edge sa DORA Article 5, BCBS 239, at Basel III operational-risk capital: nang direkta, hindi sa pamamagitan ng after-the-fact na reporting.
 >
 ---
 
@@ -124,7 +124,7 @@ Ang open-source na reference para sa artikulong ito ay [cloudcdn.pro ⧉](https:
 
 Ang enterprise IT sa 2026 ay lumipat na mula sa static na infrastructure provisioning tungo sa real-time at event-driven na orkestrasyon ng datos. Dalawang puwersa ng merkado ang nagtutulak ng pagbabago.
 
-Ang una ay ang paglaganap ng agentic AI. Ang mga autonomous na modelo at software agent ay nagsasagawa na ngayon ng mga kumplikadong operational na gawain — automated na threat mitigation, mga desisyon sa routing, real-time na pagbabalanse ng ledger. Hindi sila gumagamit ng mga dashboard. Tumatawag sila ng mga tool.
+Ang una ay ang paglaganap ng agentic AI. Ang mga autonomous na modelo at software agent ay nagsasagawa na ngayon ng mga kumplikadong operational na gawain: automated na threat mitigation, mga desisyon sa routing, real-time na pagbabalanse ng ledger. Hindi sila gumagamit ng mga dashboard. Tumatawag sila ng mga tool.
 
 Ang ikalawa ay ang aktibong pagpapatupad ng [Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554 tungkol sa digital operational resilience para sa sektor ng pananalapi"). Hindi na maaaring umasa ang mga institusyong pampagbabangko sa mga opaque at proprietary na third-party CDN. Hinihingi ng mga regulator ang kumpletong visibility sa software supply chain, mapatutunayang exit capability, at mga hindi mababagong cryptographic na audit trail.
 
@@ -198,28 +198,28 @@ Para sa mga Chief Information Security Officer, ang mga opaque at proprietary na
 
 Pinapalitan ng CloudCDN ang asymmetry na iyon ng isang ganap na maa-audit at open-source na modelo ng tiwala na nakatayo sa tatlong mekanismo:
 
-1. **Mathematical na build provenance.** Sa ilalim ng SLSA Level 3, bawat release ay cryptographically na nakaugnay sa open-source nitong GitHub repository. Mabeberipika ng isang CISO — sa matematika, hindi sa kontrata — na ang binary na tumatakbo sa mga pandaigdigang edge node ng Cloudflare ay naglalaman nang eksakto ng na-audit na source code.
+1. **Mathematical na build provenance.** Sa ilalim ng SLSA Level 3, bawat release ay cryptographically na nakaugnay sa open-source nitong GitHub repository. Mabeberipika ng isang CISO (sa matematika, hindi sa kontrata) na ang binary na tumatakbo sa mga pandaigdigang edge node ng Cloudflare ay naglalaman nang eksakto ng na-audit na source code.
 2. **Tuloy-tuloy at pampublikong security audits.** Ang codebase ay dumadaan sa mga automated scan, pampublikong vulnerability disclosure, at peer-reviewed na code audit. Hindi kontrol ang obscurity; ang pagsusuri ang kontrol.
-3. **Walang vendor lock-in (DORA Article 28).** Hinihingi ng DORA na patunayan ng mga bangko ang malinaw at nasubok na exit strategy mula sa mga kritikal na third-party provider. Dahil open source ang CloudCDN at nakatayo sa mga standard na serverless primitive, maaaring ilipat ng mga institusyon ang mga edge configuration mula sa Cloudflare patungo sa ibang serverless runtimes o sa mga pribadong Kubernetes cluster — at maipakita ang kakayahang iyon sa regulator.
+3. **Walang vendor lock-in (DORA Article 28).** Hinihingi ng DORA na patunayan ng mga bangko ang malinaw at nasubok na exit strategy mula sa mga kritikal na third-party provider. Dahil open source ang CloudCDN at nakatayo sa mga standard na serverless primitive, maaaring ilipat ng mga institusyon ang mga edge configuration mula sa Cloudflare patungo sa ibang serverless runtimes o sa mga pribadong Kubernetes cluster: at maipakita ang kakayahang iyon sa regulator.
 
 ## Ang Pattern ng Bank-Grade na Edge
 
 Ang CloudCDN ay ininhinyero upang matugunan ang mga pamantayan ng compliance ng pandaigdigang sektor ng pananalapi, na direktang nagma-map ng mga teknikal na operasyon sa edge sa mga framework na talagang sinusuri ng mga supervisor:
 
 - **Model risk management ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Supervisory Guidance on Model Risk Management") / UK PRA SS1/23).** Ang mga autonomous na modelo na nagsasagawa ng mga operational na gawain ay sakop ng model-risk governance. Itinuturing ng MCP gateway ng CloudCDN ang mga agentic tool bilang mga quantitative model: mahigpit na hangganan ng patakaran, real-time na logging, at mandatoryong human-in-the-loop overrides para sa mga aksyong may mataas na epekto.
-- **BCBS 239 (risk data aggregation).** Sa pagkuha, pag-tag, at pagbubuo ng transaction data sa edge, nalilikha ang mga operational metric sa real time — tugma sa mga kinakailangan ng BCBS 239 sa integridad ng datos, pagiging napapanahon, at regulatory traceability.
+- **BCBS 239 (risk data aggregation).** Sa pagkuha, pag-tag, at pagbubuo ng transaction data sa edge, nalilikha ang mga operational metric sa real time: tugma sa mga kinakailangan ng BCBS 239 sa integridad ng datos, pagiging napapanahon, at regulatory traceability.
 - **DORA Article 5 (accountability ng board).** Ang board ang may panghuling personal na pananagutan sa operational resilience. Isinasalin ng CloudCDN ang edge telemetry sa quantified at mapatutunayang ebidensya na maaaring dalhin ng mga non-technical na director sa isang personal-liability audit.
-- **Basel III operational-risk capital.** Nagtatabi ang mga bangko ng regulatory capital laban sa operational risk. Binabawasan ng automated na DR failover at SLSA Level 3 na provenance ang operational risk profile ng institusyon — napangangalagaan ang kapital sa balance sheet, hindi lamang napapasa ang audit.
+- **Basel III operational-risk capital.** Nagtatabi ang mga bangko ng regulatory capital laban sa operational risk. Binabawasan ng automated na DR failover at SLSA Level 3 na provenance ang operational risk profile ng institusyon: napangangalagaan ang kapital sa balance sheet, hindi lamang napapasa ang audit.
 
 ## Ano ang Ibig Sabihin Nito Ayon sa Uri ng Bangko
 
 ### Global Systemically Important Banks (G-SIBs)
 
-Pinatatakbo ng mga G-SIB ang napakalaking dami ng transaksyon sa maraming hurisdiksyon. Ang prayoridad ay palitan ang mga pira-pirasong legacy na kontrol ng perimeter ng iisang pinag-isang edge plane. Sa pag-deploy ng CloudCDN pattern, maaaring i-standardise ng isang G-SIB ang mga security policy, API gateway, at agentic governance sa buong mundo — at lumikha ng mga ebidensyang pipeline na sumusunod sa DORA bilang by-product ng operasyon sa halip na quarterly na pagmamadali.
+Pinatatakbo ng mga G-SIB ang napakalaking dami ng transaksyon sa maraming hurisdiksyon. Ang prayoridad ay palitan ang mga pira-pirasong legacy na kontrol ng perimeter ng iisang pinag-isang edge plane. Sa pag-deploy ng CloudCDN pattern, maaaring i-standardise ng isang G-SIB ang mga security policy, API gateway, at agentic governance sa buong mundo: at lumikha ng mga ebidensyang pipeline na sumusunod sa DORA bilang by-product ng operasyon sa halip na quarterly na pagmamadali.
 
 ### Mga Transaction at Corporate Bank
 
-Para sa mga transaction bank, ang produktong nakaharap sa kliyente ay isang bundle ng bilis ng pagpapatupad, seguridad, at transparency ng datos. Pinapayagan ng CloudCDN pattern ang mga bangkong ito na maglantad ng mga secure na API dashboard at real-time na cash-tracking na serbisyo sa mga corporate treasurer — isang matatag na edge posture na nagtatanggol sa mga enterprise deposit.
+Para sa mga transaction bank, ang produktong nakaharap sa kliyente ay isang bundle ng bilis ng pagpapatupad, seguridad, at transparency ng datos. Pinapayagan ng CloudCDN pattern ang mga bangkong ito na maglantad ng mga secure na API dashboard at real-time na cash-tracking na serbisyo sa mga corporate treasurer: isang matatag na edge posture na nagtatanggol sa mga enterprise deposit.
 
 ### Mga Rehiyonal at Mas Maliliit na Bangko
 
@@ -231,7 +231,7 @@ Ang operational resilience ay hindi na isang hindi nakikitang back-office na IT 
 
 Maikli ang roadmap para sa mga senior na lider ng teknolohiya:
 
-1. **Iatas ang ebidensya bilang produkto.** Maglaan ng badyet para sa mga automated at self-documenting na pipeline sa edge — ebidensyang nalilikha ng operasyon, hindi binubuo para sa auditor.
+1. **Iatas ang ebidensya bilang produkto.** Maglaan ng badyet para sa mga automated at self-documenting na pipeline sa edge: ebidensyang nalilikha ng operasyon, hindi binubuo para sa auditor.
 2. **Lumipat sa stateful na kontrol sa edge.** Ilipat ang rate limiting, WAF, at identity verification mula sa mga sentralisadong server tungo sa mga atomic na edge primitive.
 3. **Magtatag ng cryptographic na agentic na hangganan.** Ipatupad ang mga zero-trust na MCP gateway na may passkey at OPA validation para sa bawat automated na tool invocation.
 4. **Hingin ang open-source na build audits.** Gawing kondisyon ng deployment ang SLSA Level 3 na build provenance, hindi isang adhikain lamang.
@@ -248,11 +248,11 @@ Ang mga tradisyonal na distributed rate limiter ay umaasa sa eventual consistenc
 
 **Ano ang gumagawa sa CloudCDN na AI-native?**
 
-Ang MCP-controlled na mga operasyon nito at ang agent-aware na modelo ng kontrol. Pinatatakbo ang imprastraktura sa pamamagitan ng 42 na pinamamahalaang tool na may cryptographic na pagkakakilanlan at hangganan ng patakaran — idinisenyo para sa mga autonomous na workflow, hindi lamang para sa mga human dashboard.
+Ang MCP-controlled na mga operasyon nito at ang agent-aware na modelo ng kontrol. Pinatatakbo ang imprastraktura sa pamamagitan ng 42 na pinamamahalaang tool na may cryptographic na pagkakakilanlan at hangganan ng patakaran: idinisenyo para sa mga autonomous na workflow, hindi lamang para sa mga human dashboard.
 
 **Pinapataas ba ng open-source na code ang panganib ng mga zero-day exploit?**
 
-Hindi. Ang mga proprietary at closed-source na CDN ay umaasa sa security through obscurity. Ang codebase ng CloudCDN ay tuloy-tuloy na dumadaan sa automated testing, pampublikong peer review, at SLSA Level 3 na validation — isang mapatutunayang mas mataas na threshold ng tiwala.
+Hindi. Ang mga proprietary at closed-source na CDN ay umaasa sa security through obscurity. Ang codebase ng CloudCDN ay tuloy-tuloy na dumadaan sa automated testing, pampublikong peer review, at SLSA Level 3 na validation: isang mapatutunayang mas mataas na threshold ng tiwala.
 
 ## Mga Reference
 

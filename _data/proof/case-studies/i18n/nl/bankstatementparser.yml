@@ -1,5 +1,5 @@
-title: "BankStatementParser — uniforme transactie-intelligentie voor treasury"
-banner_alt: "Modern financieel kantoor bij nacht — symbool voor uniforme transactie-intelligentie over CAMT-, MT940-, OFX- en CSV-bankafschriftformaten heen"
+title: "BankStatementParser: uniforme transactie-intelligentie voor treasury"
+banner_alt: "Modern financieel kantoor bij nacht: symbool voor uniforme transactie-intelligentie over CAMT-, MT940-, OFX- en CSV-bankafschriftformaten heen"
 sector: "Open source · Corporate treasury · Aggregatie van risicogegevens"
 role: "Auteur en beheerder"
 status: "In productie, actief onderhouden"
@@ -17,7 +17,7 @@ outcome_highlights:
 pull_quote: >
   "Schema-gevalideerde CAMT-/MT940-/PAIN-parsers, OCR-terugval voor
   gescande PDF's, deterministische veldmapping en auditbewijs op
-  SR 11-7-niveau — elke transformatiestap geregistreerd en
+  SR 11-7-niveau: elke transformatiestap geregistreerd en
   reproduceerbaar."
 
 problem: >
@@ -41,7 +41,7 @@ rigour:
   - metric: "Normalisatiedoel"
     value: "Eén uniform schema voor transactierecords"
   - metric: "Audittrail"
-    value: "Herkomst per veld — bronformaat + parserversie per regel vastgelegd"
+    value: "Herkomst per veld: bronformaat + parserversie per regel vastgelegd"
   - metric: "Licentie"
     value: "Apache-2.0 / MIT"
 

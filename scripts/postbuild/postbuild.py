@@ -5,11 +5,11 @@
 """Post-build pass on Static Site Generator's ``public/`` output.
 
 Tasks performed:
-1. **Real SRI** — replace every ``integrity="sha256-<short-hex>"`` placeholder
+1. **Real SRI**: replace every ``integrity="sha256-<short-hex>"`` placeholder
    that Static Site Generator emits on its ``/_csp/*`` assets with a real base64-encoded
    SHA-256 of the asset's actual byte content. Browsers will now enforce SRI.
 
-2. **CSP for inline JSON-LD** — compute the SHA-256 of every
+2. **CSP for inline JSON-LD**: compute the SHA-256 of every
    ``<script type="application/ld+json">`` block inside each HTML page and
    inject those hashes into that page's ``script-src`` directive. The previous
    ``'unsafe-inline'`` carve-out is removed.
@@ -17,7 +17,7 @@ Tasks performed:
 
 from __future__ import annotations
 
-import sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
@@ -56,7 +56,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 
 
 # ---------------------------------------------------------------------------
-# LCP preload — auto-inject `<link rel="preload" as="image">` for the
+# LCP preload: auto-inject `<link rel="preload" as="image">` for the
 # first image on each page (the LCP candidate) when the page doesn't
 # already have one. The homepage uses an explicit ``{{image}}`` slot;
 # every other listing/article page would otherwise wait for HTML parse
@@ -64,7 +64,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 # on simulated slow 4G. This closes that gap.
 # ---------------------------------------------------------------------------
 
-# Match a preload image link regardless of attribute order — SSG's
+# Match a preload image link regardless of attribute order: SSG's
 # minifier alphabetises ``as=image`` before ``rel=preload``, so the
 # straightforward ``rel=preload[…]as=image`` regex misses the
 # layout-emitted form. Walk every <link> tag and check both attrs are
@@ -72,20 +72,20 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 
 
 # ---------------------------------------------------------------------------
-# CDN image transform — wrap every raster <img src="https://cloudcdn.pro/...">
+# CDN image transform: wrap every raster <img src="https://cloudcdn.pro/...">
 # in CloudCDN's /api/transform endpoint so Cloudflare Image Resizing serves
 # a width-appropriate WebP at q=80 (q=85 for LCP/hero). Slashes Lighthouse's
 # ``uses-responsive-images`` saving on the listing pages (~370 KiB on /
 # articles/) and drops the about-page portrait from 360 KiB → ~3 KiB.
 #
 # CDN contract (functions/api/transform.js in cloudcdn.pro):
-#   - GET only — HEAD returns 404.
+#   - GET only: HEAD returns 404.
 #   - `url` must be a relative path starting with `/`; absolute URLs and
 #     paths containing `..`, `//`, or NUL are rejected with 400.
 #   - `w` is 1–8192, `q` is 1–100; SVG sources pass through unchanged.
 #   - Response is cached `public, max-age=31536000, immutable` and varies on
 #     Accept + Save-Data + Sec-CH-Effective-Connection-Type, so we don't
-#     need to thread bandwidth hints in the URL — the CDN downgrades to
+#     need to thread bandwidth hints in the URL: the CDN downgrades to
 #     q≤60 + WebP automatically for slow-2g/2g/3g clients.
 #   - Rate limit: 50,000 transforms / calendar month. Even with multiple
 #     widths per asset, real-world fresh-cache hits stay well under that.
@@ -98,7 +98,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 # (named `<original-stem>-<width>.webp` next to the original).
 # Paths under these prefixes have pre-generated variants. Paths
 # elsewhere (logos, client artwork, ad-hoc uploads) pass through as
-# the bare CDN URL — no variant swap, no transform call.
+# the bare CDN URL: no variant swap, no transform call.
 
 
 # Match an already-suffixed variant filename:
@@ -114,7 +114,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 
 
 # ---------------------------------------------------------------------------
-# 1c. Redundant link title strip — WAVE alert remediation.
+# 1c. Redundant link title strip: WAVE alert remediation.
 #
 # Markdown citations frequently come in as ``[Article Title](url "Article Title")``,
 # which markdown-it renders as ``<a href="url" title="Article Title">Article
@@ -125,7 +125,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 # Strip ``title=`` when (and only when) it matches the inner text verbatim
 # after whitespace + trailing-period normalisation. Non-matching titles
 # (e.g. "Article Title · sebastienrousseau.com" or "Read on at IBM")
-# stay — they're carrying signal.
+# stay: they're carrying signal.
 # ---------------------------------------------------------------------------
 
 
@@ -140,7 +140,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 # `'inline-speculation-rules'` keyword in script-src, but adding the
 # block's actual sha256 hash gives belt-and-braces coverage for older
 # browsers / unusual configs.
-# Bare inline <script> blocks (no src, no type) — used for the inlined
+# Bare inline <script> blocks (no src, no type): used for the inlined
 # theme bootstrap. Each one needs its own sha256 in CSP script-src.
 
 # ---------------------------------------------------------------------------
@@ -166,20 +166,18 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 # <a href="..."> with text content matching the card's H2/H3 title.
 
 
-# SEO + Schema.org injection — moved to postbuild_lib.seo
-# Article UI furniture — moved to postbuild_lib.article_furniture
+# SEO + Schema.org injection: moved to postbuild_lib.seo
+# Article UI furniture: moved to postbuild_lib.article_furniture
+from postbuild_lib._i18n import _all_active_non_en_langs, _labels, _slug_maps_for
 from postbuild_lib.analytics import beacon_token, inject_analytics_beacon
-from postbuild_lib.article_furniture import (  # noqa: F401 — re-exports
+from postbuild_lib.article_furniture import (
     AUTHOR_AVATAR,
     AUTHOR_NAME,
     AUTHOR_URL,
-    _all_active_non_en_langs,
     _detect_page_lang,
     _is_french,
-    _labels,
     _labels_for_lang,
     _slug_maps,
-    _slug_maps_for,
     inject_article_cta,
     inject_article_furniture,
     inject_deck,
@@ -207,7 +205,7 @@ from postbuild_lib.content_blocks import (
     inject_speculation_rules,
 )
 from postbuild_lib.en_feeds import write_en_feeds
-from postbuild_lib.feeds import (  # noqa: F401 — re-exports (split from output)
+from postbuild_lib.feeds import (
     augment_sitemap_with_rendered_pages,
     build_lastmod_index,
     dedupe_sitemap_index_html,
@@ -219,10 +217,10 @@ from postbuild_lib.feeds import (  # noqa: F401 — re-exports (split from outpu
     shrink_news_sitemap,
 )
 
-# Live GitHub repo stats — moved to postbuild_lib.github_stats
+# Live GitHub repo stats: moved to postbuild_lib.github_stats
 from postbuild_lib.github_stats import gh_stats_index as _gh_stats_index
 from postbuild_lib.github_stats import inject_github_stats
-from postbuild_lib.hreflang import (  # noqa: F401 — re-exports (split from article_furniture)
+from postbuild_lib.hreflang import (
     _alternates_for_en_slug,
     _resolve_en_slug,
     _translated_slugs,
@@ -259,9 +257,9 @@ from postbuild_lib.navigation import (
     inject_prev_next_nav,
 )
 
-# Output emitters — moved to postbuild_lib.output. Re-exported so
+# Output emitters: moved to postbuild_lib.output. Re-exported so
 # tests/test_postbuild.py + any external probe keeps working.
-from postbuild_lib.output import (  # noqa: F401 — re-exports
+from postbuild_lib.output import (
     build_llms_ctx_txt,
     build_llms_full_txt,
     build_llms_txt,
@@ -285,7 +283,7 @@ from postbuild_lib.schemas import (
     inject_software_source_code,
 )
 from postbuild_lib.sections import sectionise_breadcrumbs
-from postbuild_lib.seo import (  # noqa: F401 — re-exports for back-compat
+from postbuild_lib.seo import (
     _keywords_re,
     align_jsonld_inlanguage,
     build_about_graph,
@@ -414,7 +412,7 @@ class _PostbuildContext:
         self.counters = _PostbuildCounters()
         self.last_reviewed_index = build_comprehensive_lastmod_index()
         # Article corpus + tag taxonomy for contextual internal linking.
-        # Read once here (not per page) — the alias patterns are ~200
+        # Read once here (not per page): the alias patterns are ~200
         # compiled regexes and the corpus is a full front-matter scan.
         self.taxonomy = load_taxonomy()
         self.corpus = load_corpus(taxonomy=self.taxonomy)
@@ -557,14 +555,14 @@ def _apply_article_passes(html: str, page: Path, ctr: _PostbuildCounters) -> str
     out = _bump(inject_sources_list, out, ctr, "sources_patched")
     out = _bump(inject_mermaid, out, ctr, "mermaid_patched")
     out = _bump(inject_footnotes, out, ctr, "footnotes_set")
-    # Interactive index scorecard — upgrade the authored mount marker into the
+    # Interactive index scorecard: upgrade the authored mount marker into the
     # inert <index-scorecard> element + data island + module script. Runs after
     # fix_sri (in _apply_seo_passes), so the module script's SRI is stamped by
     # the pass itself. Idempotent + a no-op on pages without the marker.
     out = inject_index_scorecard(out)
     out = _bump(inject_share_rail, out, ctr, "share_rails_set")
     out = _bump(inject_action_rail, out, ctr, "action_rails_set")
-    # Wrap-foot stack — order matters: each WRAP_CLOSE_RE.sub inserts
+    # Wrap-foot stack, where order matters: each WRAP_CLOSE_RE.sub inserts
     # BEFORE </div></main>, so the LAST pass ends up closest to it.
     # We want: syndicate (top) → cite → reuse → byline (bottom).
     out = _bump(inject_oembed_link, out, ctr, "oembed_links_set")
@@ -639,7 +637,7 @@ def _apply_hreflang_pass(html: str, page: Path, ctx: _PostbuildContext) -> str:
     # ``/<slug>/index.html`` or locale ``/<lang>/<slug>/index.html``.
     # Deeper surfaces (tag landings ``/tags/<tag>/`` and their locale
     # forks, paged listings, case-study details) manage their own
-    # hreflang chains — and their LEAF directory name can collide with a
+    # hreflang chains, and their LEAF directory name can collide with a
     # top-level slug. Concretely: the "research" TAG page
     # ``/tags/research/`` must never inherit the ``/research/`` static
     # hub's alternate cluster (5-item nav re-architecture); before that
@@ -702,7 +700,7 @@ def _apply_final_schema_passes(html: str, page: Path, ctr: _PostbuildCounters) -
 
     * ``inject_faq_schema`` reads the FAQ section, which it locates by the
       heading's ``id``. That ``id`` is added by ``inject_anchor_links_and_toc``
-      in the article passes — running earlier found no heading and silently
+      in the article passes: running earlier found no heading and silently
       emitted nothing.
     * ``align_article_identity`` binds every Article node to the canonical
       URL, so it has to run after ``normalize_canonical`` has settled what
@@ -732,7 +730,7 @@ def _process_page(page: Path, ctx: _PostbuildContext) -> None:
     patched_about = _apply_seo_passes(original, page, ctx.counters)
     patched_about = _apply_internal_link_passes(patched_about, page, ctx)
     patched_src = _apply_article_passes(patched_about, page, ctx.counters)
-    # Per-article inline language switcher — runs after article furniture
+    # Per-article inline language switcher: runs after article furniture
     # because it inserts between the hero <section> and <main>, which
     # furniture has already populated. Needs ctx for translated_per_lang.
     slug = page.parent.name
@@ -752,7 +750,7 @@ def _process_page(page: Path, ctx: _PostbuildContext) -> None:
     patched_hl = _apply_hreflang_pass(patched_nav, page, ctx)
     if patched_hl != prev_hl:
         ctx.counters.hreflang_patched += 1
-    # Speculation Rules — hover-prerender every internal link.
+    # Speculation Rules: hover-prerender every internal link.
     patched_hl = inject_speculation_rules(patched_hl)
     # Live GitHub stats on project / home cards.
     patched_hl = inject_github_stats(patched_hl, ctx.gh_stats)
@@ -770,7 +768,7 @@ def _process_page(page: Path, ctx: _PostbuildContext) -> None:
     patched_hl, n_cdn_late = wrap_cdn_images_in_transform(patched_hl)
     ctx.counters.cdn_wrapped += n_cdn_late
     # Responsive WebP srcset on large /stocks/images/ content images (after
-    # the wrap, so src is already a width-matched variant). WebP-only — the
+    # the wrap, so src is already a width-matched variant). WebP-only: the
     # CDN has no AVIF variants.
     patched_hl, n_srcset = add_responsive_srcset(patched_hl)
     ctx.counters.srcset_added += n_srcset
@@ -791,7 +789,7 @@ def _process_page(page: Path, ctx: _PostbuildContext) -> None:
     # writer. Idempotent.
     patched_hl = normalize_canonical(page, patched_hl)
     patched_hl = _apply_final_schema_passes(patched_hl, page, ctx.counters)
-    # Traffic beacon — inert unless a token is configured. Deferred and
+    # Traffic beacon: inert unless a token is configured. Deferred and
     # appended last so measurement can never sit on the LCP path.
     prev_beacon = patched_hl
     patched_hl = inject_analytics_beacon(patched_hl, ctx.analytics_token)
@@ -878,8 +876,8 @@ def _apply_url_hygiene() -> None:
     redirect_pages, redirect_purged = apply_redirect_pages(PUBLIC)
 
     # Retired article URLs (_data/redirects/articles.json). Unlike the
-    # static move above there is no rendered source page to convert — the
-    # build stopped emitting the old path — so each is materialised from
+    # static move above there is no rendered source page to convert, the
+    # build stopped emitting the old path, so each is materialised from
     # its target. Runs here for the same reason: after _finalize_build, so
     # the sitemap augment cannot re-add them and normalize_canonical
     # cannot rewrite the target canonical back to self.
@@ -887,7 +885,7 @@ def _apply_url_hygiene() -> None:
     # Every stub now exists, so links that land on one can be repointed.
     stub_links = repair_stub_links(PUBLIC)
     print(
-        f"postbuild: redirects — {redirect_pages} legacy page(s) converted, "
+        f"postbuild: redirects, {redirect_pages} legacy page(s) converted, "
         f"{redirect_purged} sitemap entrie(s) purged, {article_redirects} retired article "
         f"URL(s) materialised, {stub_links} page(s) had links to a stub repointed"
     )
@@ -1022,3 +1020,68 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# The names this module re-exports from the modules it was split into.
+# Tests and other scripts import them from here, so they are declared as
+# the module's exports rather than left as unused imports. Nothing
+# star-imports this module, so the list exposes nothing new.
+__all__ = [
+    "AUTHOR_AVATAR",
+    "AUTHOR_NAME",
+    "AUTHOR_URL",
+    "_all_active_non_en_langs",
+    "_alternates_for_en_slug",
+    "_detect_page_lang",
+    "_is_french",
+    "_keywords_re",
+    "_labels",
+    "_labels_for_lang",
+    "_resolve_en_slug",
+    "_slug_maps",
+    "_slug_maps_for",
+    "_translated_slugs",
+    "_translated_slugs_per_lang",
+    "align_jsonld_inlanguage",
+    "augment_sitemap_with_rendered_pages",
+    "build_about_graph",
+    "build_fr_title_index",
+    "build_lastmod_index",
+    "build_llms_ctx_txt",
+    "build_llms_full_txt",
+    "build_llms_txt",
+    "canonicalise_internal_links",
+    "clean_meta_description",
+    "compute_word_count",
+    "dedupe_sitemap_index_html",
+    "dedupe_xml_feeds",
+    "escape_xml_ampersands",
+    "fix_article_og_type",
+    "fix_home_social_image",
+    "fix_social_image",
+    "fix_xml_feed_urls",
+    "fix_xml_feeds",
+    "inject_about",
+    "inject_article_cta",
+    "inject_article_furniture",
+    "inject_deck",
+    "inject_eyebrow",
+    "inject_howto",
+    "inject_hreflang",
+    "inject_kpi_metrics",
+    "inject_lang_switcher",
+    "inject_og_completeness",
+    "inject_word_count",
+    "normalise_cname",
+    "normalize_canonical",
+    "refresh_sitemap_lastmod",
+    "shrink_news_sitemap",
+    "slugify",
+    "stamp_image_dimensions",
+    "write_ai_txt",
+    "write_humans",
+    "write_llms_ctx_txt",
+    "write_llms_full_txt",
+    "write_llms_txt",
+    "write_robots",
+    "write_security_txt",
+]

@@ -33,14 +33,14 @@ Aujourd'hui, Alice et Bob peuvent communiquer de manière sécurisée à l'aide 
 
 ##### Légende
 
-* *Alice vers Eve — Alice envoie un message chiffré*
-* *Eve intercepte — Eve intercepte le message d'Alice*
-* *Eve tente de déchiffrer — Eve essaie mais échoue à déchiffrer*
-* *Eve vers Bob — Eve envoie un message chiffré à Bob*
-* *Bob vers Eve — Bob envoie une réponse chiffrée à Eve*
-* *Eve intercepte — Eve intercepte la réponse de Bob*
-* *Eve tente de déchiffrer — Eve échoue à nouveau à déchiffrer*
-* *Eve vers Alice — Eve envoie un message chiffré à Alice*
+* *Alice vers Eve : Alice envoie un message chiffré*
+* *Eve intercepte : Eve intercepte le message d'Alice*
+* *Eve tente de déchiffrer : Eve essaie mais échoue à déchiffrer*
+* *Eve vers Bob : Eve envoie un message chiffré à Bob*
+* *Bob vers Eve : Bob envoie une réponse chiffrée à Eve*
+* *Eve intercepte : Eve intercepte la réponse de Bob*
+* *Eve tente de déchiffrer : Eve échoue à nouveau à déchiffrer*
+* *Eve vers Alice : Eve envoie un message chiffré à Alice*
 
 ##### Explication
 

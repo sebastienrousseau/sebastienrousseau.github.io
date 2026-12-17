@@ -115,7 +115,7 @@ last_reviewed: "2026-05-11"
 <p class="post-lead-heading"><strong>Ключові тези</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Розкриття художніх інновацій за допомогою передових технологій.</strong> 2023 рік став роком глибокої трансформації та усвідомлення.</li>
-  <li><strong>Технологічне тріо — Rust, AI та Quantum Computing.</strong> Моя подорож почалася з Rust ⧉, мови, відомої своєю безпекою та продуктивністю.</li>
+  <li><strong>Технологічне тріо: Rust, AI та Quantum Computing.</strong> Моя подорож почалася з Rust ⧉, мови, відомої своєю безпекою та продуктивністю.</li>
   <li><strong>Художнє пробудження.</strong> Я нехтував своєю пристрастю до мистецтва та фотографії, будучи повністю поглиненим роботою та технологіями.</li>
   <li><strong>Народження Alien Studio.</strong> Ідея Alien Studio виникла на цьому унікальному стику технологій та мистецтва.</li>
 </ul>
@@ -131,7 +131,7 @@ last_reviewed: "2026-05-11"
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## Технологічне тріо — Rust, AI та Quantum Computing
+## Технологічне тріо: Rust, AI та Quantum Computing
 
 ### Rust: Основи нової ери
 
@@ -139,7 +139,7 @@ last_reviewed: "2026-05-11"
 
 ### AI: Нові рубежі
 
-Наступним був [**AI ⧉**][07], напрямок, що рясніє можливостями. Від розуміння моделей машинного навчання до експериментів з нейронними мережами — AI відкрив цілий світ інноваційного потенціалу.
+Наступним був [**AI ⧉**][07], напрямок, що рясніє можливостями. Від розуміння моделей машинного навчання до експериментів з нейронними мережами: AI відкрив цілий світ інноваційного потенціалу.
 
 ### Quantum Computing: Загадка
 
@@ -169,7 +169,7 @@ last_reviewed: "2026-05-11"
 
 ### Alien Studio: Цифровий ренесанс
 
-В Alien Studio кожна фотографія — це не просто зображення, а історія, розказана крізь призму технологій та мистецтва. Саме тут точність Rust, інтелект [**AI ⧉**][07] та складність Quantum Computing зливаються з плинністю та емоційністю фотографії.
+В Alien Studio кожна фотографія: це не просто зображення, а історія, розказана крізь призму технологій та мистецтва. Саме тут точність Rust, інтелект [**AI ⧉**][07] та складність Quantum Computing зливаються з плинністю та емоційністю фотографії.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -209,7 +209,7 @@ last_reviewed: "2026-05-11"
 
 ### Відчуйте зближення технологій та мистецтва
 
-Я запрошую вас відвідати [**Alien Studio ⧉**][00], щоб на власні очі побачити на фотографіях, як технології можуть не просто доповнювати, а й підносити мистецтво. Кожен твір — це розділ моєї подорожі, злиття технологій та мистецтва, що чекає на дослідження.
+Я запрошую вас відвідати [**Alien Studio ⧉**][00], щоб на власні очі побачити на фотографіях, як технології можуть не просто доповнювати, а й підносити мистецтво. Кожен твір: це розділ моєї подорожі, злиття технологій та мистецтва, що чекає на дослідження.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -233,7 +233,7 @@ last_reviewed: "2026-05-11"
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2024-01-01-ai-trends-2024-insights-and-predictions-for-the-future/index.html" class="related-media" aria-label="Тренди AI 2024: Інсайти та прогнози на майбутнє" tabindex="-1"><img alt="Вид на Лондон з дрона" src="https://cloudcdn.pro/stocks/images/drone-view-of-london.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2024-01-01-ai-trends-2024-insights-and-predictions-for-the-future/index.html">Тренди AI 2024: Інсайти та прогнози на майбутнє</a></h3><p><time datetime="2024-01-01">2024-01-01</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2023-12-25-revolutionising-finance-with-ai-enhanced-quantum-algorithms/index.html" class="related-media" aria-label="Революція у фінансах за допомогою квантових алгоритмів, покращених AI" tabindex="-1"><img alt="Революція у фінансах за допомогою квантових алгоритмів, покращених AI" src="https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2023-12-25-revolutionising-finance-with-ai-enhanced-quantum-algorithms/index.html">Революція у фінансах за допомогою квантових алгоритмів, покращених AI</a></h3><p><time datetime="2023-12-25">2023-12-25</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026" class="related-media" aria-label="Агентна інженерія для банків: План на 2026 рік для керівництва та інженерів, які її будуватимуть" tabindex="-1"><img alt="Схема архітектури агентної інженерії для банків — спеціалізовані AI-агенти, площина контролю управління (governance control plane), квантово-безпечний субстрат та потоки модернізації застарілих мейнфреймів" src="https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026">Агентна інженерія для банків: План на 2026 рік для керівництва та інженерів, які її будуватимуть</a></h3><p><time datetime="2026-05-17">2026-05-17</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026" class="related-media" aria-label="Агентна інженерія для банків: План на 2026 рік для керівництва та інженерів, які її будуватимуть" tabindex="-1"><img alt="Схема архітектури агентної інженерії для банків, спеціалізовані AI-агенти, площина контролю управління (governance control plane), квантово-безпечний субстрат та потоки модернізації застарілих мейнфреймів" src="https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026">Агентна інженерія для банків: План на 2026 рік для керівництва та інженерів, які її будуватимуть</a></h3><p><time datetime="2026-05-17">2026-05-17</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

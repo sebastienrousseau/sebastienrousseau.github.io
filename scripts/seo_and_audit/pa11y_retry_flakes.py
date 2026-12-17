@@ -19,7 +19,7 @@ This script reads pa11y-ci's JSON output, partitions failures into
 "flake" (Execution context was destroyed only) versus "real" (any other
 error), and:
 
-* If any URL has a real failure, exits 1 — pa11y-ci's original output
+* If any URL has a real failure, exits 1: pa11y-ci's original output
   has already been printed by the workflow, so the violation context is
   available.
 * Otherwise, re-runs pa11y-ci against only the flaky URLs once with a
@@ -94,7 +94,7 @@ def main(argv: list[str]) -> int:
         # pa11y-ci returned nonzero but the JSON report shows no
         # failures. That can happen if the pa11y-ci process itself
         # exited early. Treat as a real failure.
-        print("pa11y: nonzero exit with no recorded failures — bailing.")
+        print("pa11y: nonzero exit with no recorded failures, bailing.")
         return 1
 
     print(f"pa11y: {len(flaky)} URL(s) hit the navigation flake; retrying:")
@@ -104,7 +104,7 @@ def main(argv: list[str]) -> int:
     rc = _retry_urls(flaky)
     if rc == 0:
         print(
-            f"pa11y: all {len(flaky)} flaky URL(s) passed on retry — "
+            f"pa11y: all {len(flaky)} flaky URL(s) passed on retry, "
             "treating overall run as passing.",
         )
         _clear_recovered_flakes(report, flaky, Path(argv[1]))

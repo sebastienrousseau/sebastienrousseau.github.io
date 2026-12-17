@@ -21,17 +21,17 @@ def _render_one_lang(code: str) -> int:
     """Render every page for one language. Returns total page count."""
     st.bind_lang(code)
     if not st.SRC.is_dir():
-        print(f"build_translations: _posts/{code} not found — nothing to do for {code}")
+        print(f"build_translations: _posts/{code} not found, nothing to do for {code}")
         return 0
     entries: list[dict[str, str]] = []
     written = 0
     for md in sorted(st.SRC.glob("*.md")):
-        if not st._DATED_RE.match(md.stem):
+        if not st.DATED_RE.match(md.stem):
             continue
         text = md.read_text(encoding="utf-8")
         fm, body = parse_frontmatter(text)
         if not fm.get("title"):
-            print(f"build_translations: skip {md.stem} — no title in frontmatter")
+            print(f"build_translations: skip {md.stem}: no title in frontmatter")
             continue
         # File stem may be either the EN slug (legacy) or the FR slug.
         # Resolve both directions so we can find the matching English shell.
@@ -67,11 +67,11 @@ def _render_one_lang(code: str) -> int:
     # emits the paged listing with locale-translated cards and (since the
     # listing-body catalogue landed) localised filter chrome. This pass used
     # to overwrite that page with its own hub, whose substitution targeted a
-    # `<section class="newsroom">` the listing no longer emits — so the
+    # `<section class="newsroom">` the listing no longer emits, so the
     # substitution silently no-opped and wrote the ENGLISH listing body back
     # over a correctly localised page, on all 34 locales.
 
-    # /fr/index.html — the French home page, forked from the EN /index.html
+    # /fr/index.html: the French home page, forked from the EN /index.html
     # so the structure (hero + projects + quote + paper + latest + experience)
     # is identical to / for visual parity.
     home = render_home()
@@ -80,12 +80,12 @@ def _render_one_lang(code: str) -> int:
         written += 1
 
     # Static-page mirrors (about, papers, projects, topics, tags,
-    # contact, accessibility, privacy, terms, …) — keep FR visitors
+    # contact, accessibility, privacy, terms, …): keep FR visitors
     # inside /fr/ when they click any nav or footer link.
     static_written = write_static_translations()
     written += static_written
 
-    # Per-language search index — visible text of every rendered page,
+    # Per-language search index: visible text of every rendered page,
     # loaded by the Static Site Generator search palette when the visitor is in
     # /<code>/.
     search_entries = _build_fr_search_index()
@@ -105,7 +105,7 @@ def _render_one_lang(code: str) -> int:
 def main() -> None:
     """Render every active non-EN language. Each language is independent;
     a failure in one shouldn't block the others, but a structural error
-    (missing data file) should still surface — we don't swallow
+    (missing data file) should still surface: we don't swallow
     exceptions, so the build fails fast.
     """
     targets = [lg.code for lg in _lang_registry.LANGUAGES if lg.active and lg.code != "en"]

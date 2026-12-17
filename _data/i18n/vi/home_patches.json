@@ -1,5 +1,5 @@
 {
-  "_comment": "VI home-page chrome patches — Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "VI home-page chrome patches: Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán — từ thời gian thực đến quyết toán xuyên biên giới — dựa vào các biện pháp bảo vệ mà lượng tử sẽ làm lỗi thời."
+      "Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán, từ thời gian thực đến quyết toán xuyên biên giới, dựa vào các biện pháp bảo vệ mà lượng tử sẽ làm lỗi thời."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,8 +138,8 @@
       ">Nghiên cứu và bài viết gần đây về mật mã an toàn lượng tử, chuyển đổi ISO 20022 và tương lai của thanh toán bán buôn.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>Stablecoin không thể trả lợi suất theo GENIUS Act. Hồ sơ BRSRV và BSTBL của BlackRock hé lộ giải pháp — một quỹ thị trường tiền tệ token hoá chạy song song với một stablecoin được quản lý để mang lại lợi suất qua một đường ray tuân thủ kế bên.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoin không thể trả lợi suất theo GENIUS Act. Hồ sơ BRSRV và BSTBL của BlackRock hé lộ giải pháp: một quỹ thị trường tiền tệ token hoá chạy song song với một stablecoin được quản lý để mang lại lợi suất qua một đường ray tuân thủ kế bên.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",

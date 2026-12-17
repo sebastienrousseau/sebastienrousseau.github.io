@@ -14,14 +14,14 @@ keywords: "Libmake, Rust, generatore di codice, scaffolding, automazione, open s
 
 ---
 
-> **TL;DR.** Libmake riduce la frizione del giorno-zero per le nuove librerie Rust generando una struttura standardizzata: CI, documentazione, test, licenza e badge — tutto pronto al primo commit.
+> **TL;DR.** Libmake riduce la frizione del giorno-zero per le nuove librerie Rust generando una struttura standardizzata: CI, documentazione, test, licenza e badge, tutto pronto al primo commit.
 >
 > **Punti chiave**
 >
-> - **Scaffolding completo** — repository pronto con CI, badge, license e configurazione di test.
-> - **Conformità best-practice** — segue le convenzioni della community Rust per la struttura di una libreria pubblica.
-> - **Produttività** — accelera il time-to-first-release di una nuova libreria di un ordine di grandezza.
-> - **Personalizzabile** — template configurabili per adattarsi a stile e convenzioni interne.
+> - **Scaffolding completo**: repository pronto con CI, badge, license e configurazione di test.
+> - **Conformità best-practice**: segue le convenzioni della community Rust per la struttura di una libreria pubblica.
+> - **Produttività**: accelera il time-to-first-release di una nuova libreria di un ordine di grandezza.
+> - **Personalizzabile**: template configurabili per adattarsi a stile e convenzioni interne.
 
 ---
 

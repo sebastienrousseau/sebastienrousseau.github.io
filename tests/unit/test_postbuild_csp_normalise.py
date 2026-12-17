@@ -4,7 +4,7 @@
 """Unit tests for postbuild_assets.normalise_csp.
 
 ssg generates its own listing pages (tag indexes) without going through our
-_layouts/, and ships them a weaker default policy — `style-src` carrying
+_layouts/, and ships them a weaker default policy: `style-src` carrying
 'unsafe-inline', and `base-uri 'none'` where the CSP gate requires 'self'.
 postbuild only ever *patched* an existing policy (adding JSON-LD hashes), so
 those pages sailed through with the generator's policy intact and failed the
@@ -12,7 +12,7 @@ gate on every one.
 
 The subtle part is that the generated page computes a sha256 for its own
 inline bootstrap. Overwriting the policy wholesale would strip that hash and
-block the script at runtime — the page would pass the gate and break in the
+block the script at runtime: the page would pass the gate and break in the
 browser, which is strictly worse than failing.
 """
 

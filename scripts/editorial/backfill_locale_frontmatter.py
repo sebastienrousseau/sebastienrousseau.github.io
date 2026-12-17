@@ -17,7 +17,7 @@ rule landed later in the routine.
 
 That mismatch was invisible until ``rewrite_newsroom_card_titles``
 started reading ``excerpt:`` and ``tags:`` from those frontmatter
-fields (PR #123) — at which point the cards on every locale home
+fields (PR #123): at which point the cards on every locale home
 suddenly render in English for the affected articles even though the
 *article page* opens in the correct language.
 
@@ -34,22 +34,22 @@ extract from the already-translated body:
 Crucially, before writing, the script confirms the **extracted text is
 in the target locale**, not English. Detection uses two passes:
 
-  1. **Non-Latin scripts** (ZH, JA, KO, AR, HE, HI, BN, TH) — require
+  1. **Non-Latin scripts** (ZH, JA, KO, AR, HE, HI, BN, TH): require
      at least one character from the locale's Unicode range. If the
      body H1 contains zero CJK / Arabic / Devanagari / Thai / etc.
      characters for those locales, it's still English in the body too
      and we leave the frontmatter alone.
 
   2. **Latin-script locales** (FR, ES, DE, IT, PT-BR, NL, PL, CS, UK,
-     RO, TR, FIL, HA, YO, SV, VI, ID) — use a per-locale stop-word
+     RO, TR, FIL, HA, YO, SV, VI, ID): use a per-locale stop-word
      dictionary to flag text as belonging to that locale, and a richer
      English-word dictionary to flag text as English. Heuristic:
      locale score > 0 **and** locale score > english score → accept.
 
-The script is idempotent — re-running on a previously-fixed file is a
+The script is idempotent: re-running on a previously-fixed file is a
 no-op because the existing frontmatter no longer looks English.
 
-Older locale files (pre-2026) often have ENGLISH body text too —
+Older locale files (pre-2026) often have ENGLISH body text too:
 those articles were never actually translated, just had locale URLs
 allocated. The language-detection guard catches that and leaves them
 alone rather than baking English text into the frontmatter.
@@ -139,7 +139,7 @@ _LATIN_DIACRITICS: dict[str, re.Pattern[str]] = {
     "ha": re.compile(r"[ɓɗƙƴ]"),  # implosive consonants
 }
 
-# Stop-words per locale — short common words that English doesn't share.
+# Stop-words per locale: short common words that English doesn't share.
 # Used as a secondary signal for Latin-script locales where diacritics
 # might not appear in a short title.
 # Per-locale stop-word sets live in _data/i18n/locale-stopwords.json (extracted
@@ -152,7 +152,7 @@ _LOCALE_STOPWORDS: dict[str, frozenset[str]] = {
     ).items()
 }
 
-# Distinctly English stop-words / phrases — strong signal text is EN.
+# Distinctly English stop-words / phrases: strong signal text is EN.
 _EN_STOPWORDS: frozenset[str] = frozenset(
     [
         "the",
@@ -307,7 +307,7 @@ _EN_TITLE_MARKERS = (
 
 
 def _looks_english_field(text: str | None) -> bool:
-    """Lightweight EN heuristic for the *existing* frontmatter value —
+    """Lightweight EN heuristic for the *existing* frontmatter value:
     decides whether we *want* to overwrite. Different from
     ``_is_in_target_locale`` which checks whether the *replacement* is OK."""
     if not text:
@@ -408,7 +408,7 @@ def _locale_candidates(fm: str, body: str, locale: str) -> tuple[str | None, str
     """Body-derived title/excerpt worth writing back, or ``None`` per field.
 
     A field is a candidate only when the existing frontmatter looks English
-    *and* the body's replacement is confidently in ``locale`` — otherwise
+    *and* the body's replacement is confidently in ``locale``: otherwise
     we would be swapping English for English, which defeats the point.
     """
     existing_title = _read_field(fm, "title")

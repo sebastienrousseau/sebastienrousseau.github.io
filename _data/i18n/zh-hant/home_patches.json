@@ -1,5 +1,5 @@
 {
-  "_comment": "Traditional Chinese (zh-hant) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Traditional Chinese (zh-hant) home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,8 +138,8 @@
       ">關於抗量子密碼學、ISO 20022 遷移與批發支付未來的近期研究與寫作。<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>根據 GENIUS Act，穩定幣不能支付收益。貝萊德 BRSRV 與 BSTBL 的備案展示了變通之道——一隻代幣化貨幣市場基金與受監管的穩定幣並行執行，透過相鄰的合規通道提供收益。</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>根據 GENIUS Act，穩定幣不能支付收益。貝萊德 BRSRV 與 BSTBL 的備案展示了變通之道：一隻代幣化貨幣市場基金與受監管的穩定幣並行執行，透過相鄰的合規通道提供收益。</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",

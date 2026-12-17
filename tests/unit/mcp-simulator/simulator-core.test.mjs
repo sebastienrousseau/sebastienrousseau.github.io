@@ -425,11 +425,11 @@ test("dataProblems: every rejection path", () => {
 test("no em dashes anywhere in reader-visible baked strings", () => {
   for (const s of SIMULATOR_DATA.scenarios) {
     for (const text of [s.label, s.sentence, s.note]) {
-      assert.ok(!text.includes("—"), `${s.id}: ${text}`);
+      assert.ok(!text.includes("\u2014"), `${s.id}: ${text}`);
     }
     for (const m of s.mappings) {
-      assert.ok(!m.label.includes("—"), `${s.id}/${m.id}`);
+      assert.ok(!m.label.includes("\u2014"), `${s.id}/${m.id}`);
     }
   }
-  assert.ok(!captureNote(SIMULATOR_DATA).includes("—"));
+  assert.ok(!captureNote(SIMULATOR_DATA).includes("\u2014"));
 });

@@ -126,7 +126,7 @@ def test_sign_one_invokes_cosign_and_returns_true_on_success(
     ok = ss._sign_one(html, out, {"password_env_var": "MY_PASS"})
     assert ok is True
     assert captured["cmd"][0] == "cosign"
-    assert captured["env"]["COSIGN_PASSWORD"] == "secret"  # noqa: S105 — fake test value
+    assert captured["env"]["COSIGN_PASSWORD"] == "secret"  # noqa: S105, fake test value
 
 
 def test_sign_one_returns_false_on_nonzero_exit(tmp_path, monkeypatch, capsys):

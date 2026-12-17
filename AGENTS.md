@@ -57,7 +57,8 @@ An agent MUST NOT start new feature, content, or enhancement work on a repositor
    - Agents MUST NOT publish releases or perform actions outside the local system.
    - Commits generated with agent assistance carry attribution in git trailers: `Assisted-by: <agent>:<model> [<tools>]`.
 9. **Zero em dashes**:
-   - NEVER use the em dash character (`—`) anywhere in commit messages, pull requests, documentation, or release notes. Use commas, colons, parentheses, or spaced hyphens.
+   - NEVER use the em dash character (U+2014) anywhere in commit messages, pull requests, documentation, release notes, content or code. Use commas, colons, parentheses, or spaced hyphens; code that must match the character writes it as the escape `\u2014`.
+   - `tests/unit/test_no_em_dashes.py` fails on any in a tracked file or the built site; `python3 scripts/editorial/strip_em_dashes.py PATH...` replaces them in context. Sigstore bundles are exempt: their signed Rekor checkpoint requires the character.
 10. **A diagram in every article**:
    - Every article dated 2026-12-17 or later carries at least one Mermaid diagram that supports its argument (WEBSITE-STANDARD.md section 4): a fenced `mermaid` block beside the section it illustrates, with its labels translated in every locale. The prose still states what the diagram shows.
    - `scripts/editorial/check_voice.py` fails an article without one before publishing, and `tests/unit/test_article_diagrams.py` fails the build on any locale missing it. Check the rendered diagram in light and dark mode: no clipped or overflowing label.

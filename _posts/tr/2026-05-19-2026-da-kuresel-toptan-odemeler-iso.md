@@ -3,7 +3,7 @@ title: "2026'da Küresel Toptan Ödemeler: ISO 20022, RTGS Yenileme ve Birlikte 
 subtitle: "Toptan ödemeler bir ekonomi politikası kaldıracı haline gelmiştir: ISO 20022, RTGS işletim saatleri, banka dışı erişim, birbirine bağlama, DLT mutabakat pilotları ve G20 yol haritası, küresel likidite hareketinin maliyeti etrafında yakınsıyor."
 description: "2026'da küresel toptan ödemeler; ISO 20022 uyumlaştırması, RTGS yenilemesi, genişletilmiş mutabakat pencereleri, banka dışı erişim, API yönetişimi, DLT pilotları ve sınır ötesi ödeme parçalanması tarafından yeniden şekillendirilmektedir. Ekonomik mesele yalnızca mesajlaşma değil, birlikte çalışabilirliktir."
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026 için küresel toptan ödemeler mimari haritası — ISO 20022, RTGS yenilemesi, sınır ötesi koridorlar, likidite pencereleri ve DLT mutabakat pilotları"
+banner_alt: "2026 için küresel toptan ödemeler mimari haritası: ISO 20022, RTGS yenilemesi, sınır ötesi koridorlar, likidite pencereleri ve DLT mutabakat pilotları"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/tr/2026-05-19-global-wholesale-payment
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 toptan ödemeler hikayesi — ISO 20022 uyumlaştırması, RTGS yenilemesi, işletim saatlerinin genişletilmesi, birbirine bağlama ve sınır ötesi likiditenin ekonomisi."
+item_description: "2026 toptan ödemeler hikayesi: ISO 20022 uyumlaştırması, RTGS yenilemesi, işletim saatlerinin genişletilmesi, birbirine bağlama ve sınır ötesi likiditenin ekonomisi."
 item_guid: "https://sebastienrousseau.com/tr/2026-05-19-global-wholesale-payments-economics-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/tr/2026-05-19-global-wholesale-payments-economics-2026/rss.xml"
 item_pub_date: "Tue, 19 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 toptan ödemeler hikayesi — ISO 20022 uyumlaştırması, RTGS yenilemesi, işletim saatlerinin genişletilmesi, birbirine bağlama ve sınır ötesi likiditenin ekonomisi."
+twitter_description: "2026 toptan ödemeler hikayesi: ISO 20022 uyumlaştırması, RTGS yenilemesi, işletim saatlerinin genişletilmesi, birbirine bağlama ve sınır ötesi likiditenin ekonomisi."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau Logosu"
 twitter_site: "@wwdseb"
@@ -95,7 +95,7 @@ excerpt: "2026'da toptan ödemeler artık yalnızca banka tesisatı değildir. M
 > - **ISO 20022 artık toptan ödeme modernizasyonunun ortak dilidir.** BIS CPMI, standardın parçalanmış mesajlaşmayı, veri kesintilerini, zayıf doğrudan işlemeyi ve uyum sürtünmesini ele aldığını belirtmektedir ([BIS CPMI](https://www.bis.org/cpmi/publ/brief11.htm "Finansal mesajlaşmanın geleceği: ISO 20022 göçü yolculuğunda yön bulmak")).
 > - **G20 yol haritası hâlâ hedefin gerisindedir.** FSB'nin (Finansal İstikrar Kurulu) Mart 2026 güncellemesi, ilerlemenin gerçek olduğunu ancak 2027 hedeflerinin henüz yolunda olmadığını ifade etmektedir ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "Sınır ötesi ödemelerin reformu")).
 > - **RTGS işletim saatleri ve erişim ekonomik kaldıraçlardır.** FSB, yargı bölgelerinin yarısından fazlasının RTGS saatlerini genişlettiğini veya genişletmeyi planladığını, banka dışı sağlayıcılara doğrudan erişimin ödeme sistemleri genelinde arttığını belirtmektedir ([FSB](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "Sınır ötesi ödemelerin reformu")).
-> - **İngiltere Merkez Bankası'nın yenilenen RTGS hizmeti, dayanıklılığı ve birlikte çalışabilirliği açıkça ortaya koymaktadır.** Yenilenen hizmet; dayanıklılık, erişim, birlikte çalışabilirlik ve işlevsellik yoluyla parasal ve finansal istikrarı desteklemek üzere tasarlanmıştır ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Yenilenen RTGS hizmeti — temel faydalar")).
+> - **İngiltere Merkez Bankası'nın yenilenen RTGS hizmeti, dayanıklılığı ve birlikte çalışabilirliği açıkça ortaya koymaktadır.** Yenilenen hizmet; dayanıklılık, erişim, birlikte çalışabilirlik ve işlevsellik yoluyla parasal ve finansal istikrarı desteklemek üzere tasarlanmıştır ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Yenilenen RTGS hizmeti: temel faydalar")).
 > - **Parçalanma makro risktir.** Atlantic Council, ödeme sistemi parçalanmasının maliyetleri artırabileceği, mutabakatı yavaşlatabileceği, şeffaflığı azaltabileceği ve küresel finansal entegrasyonu zayıflatabileceği konusunda uyarmaktadır ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Küresel ödeme sistemleri parçalanıyor")).
 > - **DLT pilotları artık kripto gösterisi değil, altyapı deneyleridir.** Project Agorá gibi BIS bağlantılı çalışmalar ve Avrupa toptan mutabakat pilotları, tokenleştirilmiş ticari banka parası ile merkez bankası parasının yüksek tutarlı sınır ötesi mutabakatı iyileştirip iyileştiremeyeceğini test etmektedir ([Atlantic Council](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Küresel ödeme sistemleri parçalanıyor")).
 > - **Ekonomi operasyoneldir.** Sınır ötesi bir ödeme; zengin veri kaybedildiğinde, uyum kontrolleri manuel hale geldiğinde, likidite zaman dilimleri tarafından sıkıştırıldığında ve incelemeler insan müdahalesi gerektirdiğinde ekonomik olarak başarısız olur.
@@ -120,7 +120,7 @@ Zor olan kısım, ISO 20022'nin yine de parçalanabileceğidir; yargı bölgeler
 
 Mutabakat penceresi önemlidir çünkü küresel toptan ödemeler zaman dilimlerini aşar. Fabio Panetta'nın Mayıs 2026 BIS konuşması, ulusal ödeme altyapısını; daha geniş mutabakat pencereleri ve tam ISO 20022 benimsenmesi dahil reformun bir koordinatı olarak çerçevelemektedir ([BIS](https://www.bis.org/cpmi/speeches/sp260505.pdf "İstikrar için birbirine bağlanma: parçalanan bir dünyada sınır ötesi ödemeler")).
 
-İngiltere Merkez Bankası'nın yenilenen RTGS (Gerçek Zamanlı Brüt Mutabakat) hizmeti aynı yöne işaret etmektedir. Dayanıklılığı, daha geniş erişimi, birlikte çalışabilirliği ve diğer defterlerle birlikte çalışabilen, mutabakat riskini ve likidite maliyetlerini azaltabilen senkronize bir mutabakat arayüzünü vurgulamaktadır ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Yenilenen RTGS hizmeti — temel faydalar")).
+İngiltere Merkez Bankası'nın yenilenen RTGS (Gerçek Zamanlı Brüt Mutabakat) hizmeti aynı yöne işaret etmektedir. Dayanıklılığı, daha geniş erişimi, birlikte çalışabilirliği ve diğer defterlerle birlikte çalışabilen, mutabakat riskini ve likidite maliyetlerini azaltabilen senkronize bir mutabakat arayüzünü vurgulamaktadır ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Yenilenen RTGS hizmeti: temel faydalar")).
 
 ### 3. Banka Dışı Erişim Rekabet Yapısını Değiştiriyor
 
@@ -201,7 +201,7 @@ FSB, ilerleme kaydedildiğini ancak 2027 hedeflerinin henüz yolunda olmadığı
 
 **RTGS yenilemesinin rolü nedir?**
 
-RTGS yenilemesi; dayanıklılığı, erişimi, birlikte çalışabilirliği ve mutabakat işlevselliğini iyileştirir. İngiltere Merkez Bankası ayrıca senkronize mutabakat arayüzlerini ve ISO 20022'yi mutabakat riskini ve likidite maliyetlerini azaltmanın mekanizmaları olarak öne çıkarmaktadır ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Yenilenen RTGS hizmeti — temel faydalar")).
+RTGS yenilemesi; dayanıklılığı, erişimi, birlikte çalışabilirliği ve mutabakat işlevselliğini iyileştirir. İngiltere Merkez Bankası ayrıca senkronize mutabakat arayüzlerini ve ISO 20022'yi mutabakat riskini ve likidite maliyetlerini azaltmanın mekanizmaları olarak öne çıkarmaktadır ([Bank of England](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Yenilenen RTGS hizmeti: temel faydalar")).
 
 **Stablecoinler toptan ödemelerin yerini alıyor mu?**
 
@@ -210,7 +210,7 @@ Hayır. Stablecoinler sınır ötesi ödeme tasarımını etkileyebilir, ancak t
 ## Kaynaklar
 
 - BIS CPMI, (2026). [Finansal mesajlaşmanın geleceği: ISO 20022 göçü yolculuğunda yön bulmak ⧉](https://www.bis.org/cpmi/publ/brief11.htm "BIS CPMI Brief No 11").
-- FSB, (2026). [Sınır ötesi ödemelerin reformu — FSB Payments Summit açılış konuşması ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
+- FSB, (2026). [Sınır ötesi ödemelerin reformu: FSB Payments Summit açılış konuşması ⧉](https://www.fsb.org/2026/03/reforming-cross-border-payments-keynote-speech-at-the-fsb-payments-summit/ "FSB").
 - BIS, (2026). [İstikrar için birbirine bağlanma: parçalanan bir dünyada sınır ötesi ödemeler ⧉](https://www.bis.org/cpmi/speeches/sp260505.pdf "Fabio Panetta konuşması").
-- Bank of England, (2026). [Yenilenen RTGS hizmeti — temel faydalar ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
-- Atlantic Council, (2026). [Küresel ödeme sistemleri parçalanıyor — G20 ne yapabilir ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").
+- Bank of England, (2026). [Yenilenen RTGS hizmeti: temel faydalar ⧉](https://web.archive.org/web/20260610190607/https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/the-renewed-rtgs-service-key-benefits "Bank of England").
+- Atlantic Council, (2026). [Küresel ödeme sistemleri parçalanıyor: G20 ne yapabilir ⧉](https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/global-payment-systems-are-fragmenting-heres-what-the-g20-can-do/ "Atlantic Council").

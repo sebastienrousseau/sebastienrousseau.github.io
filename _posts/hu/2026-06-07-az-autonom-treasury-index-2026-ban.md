@@ -68,18 +68,18 @@ sequenceDiagram
     participant Treasurer as Human Treasurer
     participant Rails as Payment Rails
     Banks->>Agent: camt.052 intraday balance stream
-    Agent->>Agent: Observe — refresh real-time position
-    Agent->>Agent: Detect — entity X breaches liquidity floor
+    Agent->>Agent: Observe, refresh real-time position
+    Agent->>Agent: Detect, entity X breaches liquidity floor
     Agent->>Forecast: Request EOD projection
     Forecast-->>Agent: Shortfall confirmed (USD 12.4m)
-    Agent->>Agent: Prepare — draft pain.001 (repo / sweep) under mandate limits
+    Agent->>Agent: Prepare, draft pain.001 (repo / sweep) under mandate limits
     Agent->>Treasurer: Push secure approval request (prepared payload + evidence)
     Note over Treasurer: Cryptographic MFA on hardware-bound key
     Treasurer-->>Agent: Signed authorisation
     Agent->>Rails: Submit signed pain.001
     Rails-->>Agent: pain.002 ACK + finality
     Banks->>Agent: camt.053 end-of-day statement
-    Agent->>Agent: Evidence — bind action to camt.053 record
+    Agent->>Agent: Evidence, bind action to camt.053 record
 ```
 
 A határ a lényeg: minden művelet, amely valódi pénzt mozgat, egy olyan kriptográfiai kapu mögött van, amelyet az ügynök önállóan nem tud teljesíteni.

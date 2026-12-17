@@ -1,7 +1,7 @@
 ---
 title: 'Tiến bộ trong kỹ thuật prompt AI'
 subtitle: 'Khoa học của việc giao tiếp với các mô hình ngôn ngữ lớn'
-description: 'Kỹ thuật prompt đã trưởng thành thành một ngành kỹ thuật riêng. Các kỹ thuật mới — CoT, ReAct, RAG — giúp tối đa hoá giá trị từ các LLM.'
+description: 'Kỹ thuật prompt đã trưởng thành thành một ngành kỹ thuật riêng. Các kỹ thuật mới (CoT, ReAct, RAG) giúp tối đa hoá giá trị từ các LLM.'
 date: 'January 23, 2024'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -12,12 +12,12 @@ keywords: 'kỹ thuật prompt, LLM, chain of thought, ReAct, RAG, few-shot, GPT
 
 ![Kỹ thuật prompt](https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Kỹ thuật prompt đã chuyển từ thử-và-sai sang một ngành kỹ thuật có phương pháp. Các kỹ thuật mới — Chain-of-Thought, ReAct, Retrieval-Augmented Generation — cải thiện đáng kể hiệu quả của LLM cho các tác vụ phức tạp.
+> **TL;DR.** Kỹ thuật prompt đã chuyển từ thử-và-sai sang một ngành kỹ thuật có phương pháp. Các kỹ thuật mới (Chain-of-Thought, ReAct, Retrieval-Augmented Generation) cải thiện đáng kể hiệu quả của LLM cho các tác vụ phức tạp.
 >
 > **Điểm chính**
 >
 > - **Chain-of-Thought (CoT).** Yêu cầu mô hình "suy nghĩ từng bước" cải thiện độ chính xác trên các bài toán nhiều bước.
-> - **ReAct.** Kết hợp lý luận và hành động — gọi công cụ, tra cứu thông tin.
+> - **ReAct.** Kết hợp lý luận và hành động: gọi công cụ, tra cứu thông tin.
 > - **RAG.** Tăng cường LLM bằng tài liệu cụ thể của miền để giảm hallucination.
 > - **Few-shot.** Cung cấp ví dụ trong prompt cho mô hình học mô hình.
 
@@ -100,4 +100,4 @@ Phân chia một tác vụ phức tạp thành nhiều prompt nhỏ, đầu ra c
 
 ## Kết luận
 
-Kỹ thuật prompt là một kỹ năng quan trọng cho năm 2024 và xa hơn. Cùng một LLM có thể là một công cụ tầm thường hoặc một đối tác mạnh mẽ tuỳ thuộc vào cách bạn giao tiếp với nó. Đầu tư vào năng lực này — qua đào tạo, công cụ và quy trình — sẽ phân biệt các tổ chức áp dụng AI thành công với những tổ chức thất bại.
+Kỹ thuật prompt là một kỹ năng quan trọng cho năm 2024 và xa hơn. Cùng một LLM có thể là một công cụ tầm thường hoặc một đối tác mạnh mẽ tuỳ thuộc vào cách bạn giao tiếp với nó. Đầu tư vào năng lực này (qua đào tạo, công cụ và quy trình) sẽ phân biệt các tổ chức áp dụng AI thành công với những tổ chức thất bại.

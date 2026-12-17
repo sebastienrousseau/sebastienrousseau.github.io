@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Yönetici Özeti**
 >
-> - **2011 uzlaşısı emekliye ayrıldı.** Her ikisi de 17 Nisan 2026 tarihli SR 26-2 ve OCC Bulletin 2026-13, uzun süredir yürürlükte olan 2011 denetim rehberinin ve onun 2021 tarihli tamamlayıcısının yerini alıyor. Üç sütunlu mimari — sağlam geliştirme, etkin sorgulama, sürekli izleme — devam ediyor.
+> - **2011 uzlaşısı emekliye ayrıldı.** Her ikisi de 17 Nisan 2026 tarihli SR 26-2 ve OCC Bulletin 2026-13, uzun süredir yürürlükte olan 2011 denetim rehberinin ve onun 2021 tarihli tamamlayıcısının yerini alıyor. Üç sütunlu mimari (sağlam geliştirme, etkin sorgulama, sürekli izleme) devam ediyor.
 > - **Orantılılık artık açıkça yazılı.** Otoriteler, denetim rehberinin toplam aktifleri 30 milyar doların üzerindeki bankacılık kuruluşları için en fazla anlam taşımasının beklendiğini, önemli model riski taşıyan daha küçük kurumlar için de geçerliliğini koruduğunu söylüyor. Bu, bir muafiyet değil, vurguda kayda değer bir değişiklik.
 > - **Yapay zekâ sorusu cevaplanmadı, ertelendi.** Üretken ve ajanlı yapay zekâ bu denetim rehberinin dışında bırakıldı; genel olarak model riski yönetimini ve özel olarak bankaların yapay zekâ kullanımını ele alacak bir görüş çağrısı gelecek.
-> - **Erteleme izin değildir.** Doğru okuma şu: otoriteler bu modelleri nasıl denetleyeceklerine henüz karar vermediler — bu, onların yönetişime ihtiyaç duymadığına karar vermekten esaslı biçimde farklıdır.
+> - **Erteleme izin değildir.** Doğru okuma şu: otoriteler bu modelleri nasıl denetleyeceklerine henüz karar vermediler, bu, onların yönetişime ihtiyaç duymadığına karar vermekten esaslı biçimde farklıdır.
 
 ## Otoriteler Fiilen Neyi Değiştirdi
 
@@ -117,7 +117,7 @@ Yorumları bir kenara bırakın; Nisan revizyonu üç şey yapıyor.
 
 **Orantılılığı açık hâle getiriyor.** Denetim rehberinin, toplam aktifleri 30 milyar doların üzerindeki bankacılık kuruluşları için en fazla anlam taşıması bekleniyor; modellerinin veya geleneksel yerel bankacılık dışındaki faaliyetlerinin yaygınlığı ve karmaşıklığı nedeniyle model riskine önemli ölçüde maruz kalan daha küçük kuruluşlar için de geçerliliğini koruyor. Yaklaşımın gelişmişliği büyüklüğü, karmaşıklığı ve risk profilini izlemeli.
 
-**Mimariyi koruyor.** Geliştirmede kavramsal sağlamlık, bağımsız gözden geçirme yoluyla etkin sorgulama ve belgelenmiş eşiklere karşı sürekli izleme — hepsi ayakta. 2011 çerçevesine göre iyi kurgu yapmış kurumlar sıfırdan başlamıyor.
+**Mimariyi koruyor.** Geliştirmede kavramsal sağlamlık, bağımsız gözden geçirme yoluyla etkin sorgulama ve belgelenmiş eşiklere karşı sürekli izleme: hepsi ayakta. 2011 çerçevesine göre iyi kurgu yapmış kurumlar sıfırdan başlamıyor.
 
 ### Tablo 1: Ne değişti, ne devam etti
 
@@ -153,7 +153,7 @@ Bu, savunulabilir bir düzenleme zanaati. Aynı zamanda, üretken yapay zekâyı
 | Bir kredi veya fiyatlama kararına dokunuyorsa | Tüketicinin korunması ve adil kredilendirme | Sonucun ayrımcı olmadığını gösterip ona nasıl varıldığını yeniden kurabiliyor musunuz? |
 | Müşteriye dönük veya operasyonel bir süreçte yer alıyorsa | Operasyonel risk ve dayanıklılık | Performansı bozulduğunda ne olur ve bunu kim fark eder? |
 | Personelin güvendiği çıktı üretiyorsa | Yönetişim ve üst düzey hesap verebilirlik | Bu sistemin sahibi kim ve sınırları hakkında kendisine ne söylendi? |
-| AB'de veya Birleşik Krallık'ta devreye alınmışsa | AB Yapay Zekâ Yasası; PRA SS1/23 | Buradaki kapsam cevabı farklı — aşağıya bakın |
+| AB'de veya Birleşik Krallık'ta devreye alınmışsa | AB Yapay Zekâ Yasası; PRA SS1/23 | Buradaki kapsam cevabı farklı: aşağıya bakın |
 
 Bunların hiçbiri yeni yükümlülük değil. Mesele tam olarak bu: Nisan rehberi *kendi* kapsamını daralttı ve başka hiçbir şeyin dışına hiçbir şey taşımadı.
 
@@ -163,7 +163,7 @@ Açıkça adı konması gereken bir denetim beklentisi asimetrisi de var. Bir ç
 
 Atlantik'in iki yakasında birden faaliyet gösteren bir kurum için Nisan kararı canlı bir ayrışma yaratıyor.
 
-Birleşik Krallık'ın bankalara yönelik model riski yönetimi ilkeleri denetim beyanı SS1/23, 17 Mayıs 2024'te yürürlüğe girdi. Beş ilke üzerine kurulu — tanımlama ve model envanteri, yönetişim, geliştirme ile uygulama ve kullanım, bağımsız doğrulama, eksikliği olan modeller için azaltıcı önlemler — ve bilinçli olarak teknolojiden bağımsız. Yapay zekâ ve makine öğrenimi dışarıda bırakılmıyor; aksine öngörülüyor.
+Birleşik Krallık'ın bankalara yönelik model riski yönetimi ilkeleri denetim beyanı SS1/23, 17 Mayıs 2024'te yürürlüğe girdi. Beş ilke üzerine kurulu (tanımlama ve model envanteri, yönetişim, geliştirme ile uygulama ve kullanım, bağımsız doğrulama, eksikliği olan modeller için azaltıcı önlemler) ve bilinçli olarak teknolojiden bağımsız. Yapay zekâ ve makine öğrenimi dışarıda bırakılmıyor; aksine öngörülüyor.
 
 Yani aynı üretken model, aynı grupta, aynı iş kolunda devreye alındığında Birleşik Krallık model riski çevresinin içinde, yeni revize edilen ABD çevresinin dışında kalıyor. Bir Avrupa uygulaması için AB Yapay Zekâ Yasası'nın yükümlülüklerini de ekleyin; cevap sayısı ikiden üçe çıkıyor.
 
@@ -171,7 +171,7 @@ Kurumların elinde tam olarak iki tutarlı karşılık var.
 
 **Tek bir çerçeveyi en katı standartta işletin.** Üretken yapay zekâyı her yerde kapsam içindeymiş gibi yönetin; çünkü bir yerde zaten kapsam içinde ve görüş çağrısı sonuçlandığında daha geniş biçimde kapsam içinde olacak. Bu, şimdi daha pahalıya mal olur ve her yargı alanında savunulabilir.
 
-**Gerçekten ayrı çevreler işletin.** Hukuken mümkün, operasyonel olarak eziyet. İki envanter, iki doğrulama standardı ve tek bir model için iki ayrı kanıt seti demek — üstelik bir olay sonrasında, olayı yakalayabilecek kontrol sürümünün diğer yargı alanında uygulanan sürüm olduğunu açıklamanın itibar maliyeti de cabası.
+**Gerçekten ayrı çevreler işletin.** Hukuken mümkün, operasyonel olarak eziyet. İki envanter, iki doğrulama standardı ve tek bir model için iki ayrı kanıt seti demek: üstelik bir olay sonrasında, olayı yakalayabilecek kontrol sürümünün diğer yargı alanında uygulanan sürüm olduğunu açıklamanın itibar maliyeti de cabası.
 
 Birincisi, bunun bir soru hâline gelecek kadar büyük neredeyse her kurum için doğru cevap. İkincisi ise kimse karar vermediğinde varsayılan olarak gerçekleşen şey.
 
@@ -181,7 +181,7 @@ Görüş çağrısı geliyor. Bugün ile yerleşik bir çerçeve arasındaki pen
 
 Bu ara dönemi atlatılabilir kılan üç taahhüt var.
 
-**Önce envanterleyin, sonra sınıflandırın.** En değerli tek çıktı, üretken ve ajanlı sistemlerin fiilen nerede çalıştığını gösteren eksiksiz bir kayıttır — SaaS ürünlerinin içinde bir özellik olarak satın alınanlar dâhil, ki çoğu orada saklıdır. Her birinin gelecekteki bir tanıma göre resmen "model" sayılıp sayılmayacağı, varlıklarını bildikten sonra cevaplayabileceğiniz bir sorudur. Bulamadığınız şeyi sınıflandıramazsınız.
+**Önce envanterleyin, sonra sınıflandırın.** En değerli tek çıktı, üretken ve ajanlı sistemlerin fiilen nerede çalıştığını gösteren eksiksiz bir kayıttır: SaaS ürünlerinin içinde bir özellik olarak satın alınanlar dâhil, ki çoğu orada saklıdır. Her birinin gelecekteki bir tanıma göre resmen "model" sayılıp sayılmayacağı, varlıklarını bildikten sonra cevaplayabileceğiniz bir sorudur. Bulamadığınız şeyi sınıflandıramazsınız.
 
 **Savunabileceğiniz doğrulama yaklaşımını yazın.** Geleneksel geriye dönük test (backtesting), belirlenimci olmayan bir sisteme temiz biçimde aktarılmaz; otoritelerin ertelemesinin sebebi tam olarak budur. Bu, hiçbir yaklaşıma sahip olmamanın gerekçesi değildir. Ayrılmış test vakalarına karşı üretim testi, insan müdahalesinin (override) izlenmesi, mevcut sürece karşı paralel sonuç analizi ve belgelenmiş kabul eşikleri bugün de mevcut ve hepsi bir denetim uzmanı için okunabilir.
 
@@ -192,7 +192,7 @@ Bu ara dönemi atlatılabilir kılan üç taahhüt var.
 1. **Revize denetim rehberine göre hemen yeniden konumlanın.** Mevcut modellerinizden hangilerinin açık orantılılık ifadesi altında yer değiştirdiğini iki yönde de doğrulayın. Bazıları daha azını, bazıları daha fazlasını gerektirecek.
 2. **Yapay zekâ istisnası nedeniyle model envanterinden hiçbir şey çıkarmayın.** Çıkarma, geriye dönüp bakıldığında çok kötü okunacak bir karardır ve yeniden keşfetmek, elde tutmaktan pahalıdır.
 3. **Envanterdeki her üretken ve ajanlı sistemi "sınıflandırma bekliyor" olarak etiketleyin.** Ara dönemi kayıttan silmek yerine kayıtta görünür kılın.
-4. **Her birini fiilen hesap verdiği çerçevelerle eşleştirin** — üçüncü taraf, operasyonel, tüketicinin korunması, adil kredilendirme — ve her birinin bu çerçeveler altında adı belirli bir sahibi olduğunu doğrulayın.
+4. **Her birini fiilen hesap verdiği çerçevelerle eşleştirin** (üçüncü taraf, operasyonel, tüketicinin korunması, adil kredilendirme) ve her birinin bu çerçeveler altında adı belirli bir sahibi olduğunu doğrulayın.
 5. **Daha katı transatlantik standardı grup politikası olarak benimseyin.** Tek envanter, tek doğrulama çıtası, tek kanıt dosyası.
 6. **Bir görüş çağrısı yanıtı hazırlayın.** Kendisine göre denetleneceğiniz standart üzerinde elde edilebilecek en ucuz etkidir.
 
@@ -204,7 +204,7 @@ Otoriteler Nisan'da makul bir şey yaptı: sınırlarını çizecek kadar iyi an
 Hayır. Üretken ve ajanlı yapay zekâ modellerinin *o belirli denetim rehberinin* kapsamı dışında olduğu anlamına geliyor. Bu sistemler üçüncü taraf riski yönetimine, operasyonel riske, tüketicinin korunmasına, adil kredilendirmeye ve genel güvenlik ile sağlamlık beklentilerine tabi olmaya devam ediyor. Otoriteler ayrıca bankaların üretken ve ajanlı yapay zekâ dâhil yapay zekâ kullanımını ele alacak bir görüş çağrısı taahhüdünde bulundu.
 
 **Tam olarak neyin yerine yenisi geldi?**  
-Federal Reserve, OCC ve FDIC tarafından 17 Nisan 2026'da yayımlanan revize denetim rehberi, 2011 tarihli model riski yönetimi rehberinin ve onun 2021 tarihli tamamlayıcısının yerini alıyor. Temel mimari — sağlam geliştirme, etkin sorgulama, sürekli izleme — devam ediyor.
+Federal Reserve, OCC ve FDIC tarafından 17 Nisan 2026'da yayımlanan revize denetim rehberi, 2011 tarihli model riski yönetimi rehberinin ve onun 2021 tarihli tamamlayıcısının yerini alıyor. Temel mimari (sağlam geliştirme, etkin sorgulama, sürekli izleme) devam ediyor.
 
 **30 milyar dolarlık eşik, daha küçük bankaların bunu göz ardı edebileceği anlamına mı geliyor?**  
 Hayır. Denetim rehberi, bu büyüklüğün üzerindeki kuruluşlar için en fazla anlam taşımasının beklendiğini belirtiyor ve modellerinin veya geleneksel yerel bankacılık dışındaki faaliyetlerinin yaygınlığı ile karmaşıklığı nedeniyle model riskine önemli ölçüde maruz kalan daha küçük kuruluşlar için de geçerli olabileceğini ekliyor. Bu bir orantılılık beyanıdır, muafiyet sınırı değil.
@@ -213,7 +213,7 @@ Hayır. Denetim rehberi, bu büyüklüğün üzerindeki kuruluşlar için en faz
 Ondan ayrışıyor. 17 Mayıs 2024'te yürürlüğe giren SS1/23 teknolojiden bağımsızdır ve yapay zekâ ile makine öğrenimini dışarıda bırakmaz. Aynı modeli her iki yargı alanında çalıştıran bir grup bankası artık farklı kapsam cevaplarıyla karşı karşıya; daha katı standarda göre yönetmenin pratik yol olmasının nedeni budur.
 
 **Artık kapsam dışı oldukları için üretken yapay zekâ araçlarını model envanterimizden çıkarmalı mıyız?**  
-Hayır — ve bu, en çok pişmanlık duyulacak karardır. Envanter bütünlüğünü sürdürmek ucuz, yeniden inşa etmek pahalıdır. Bunun yerine o sistemleri sınıflandırma bekliyor olarak etiketleyin ki çerçeve geldiğinde kayıt, fiilen devrede olanı yansıtsın.
+Hayır: ve bu, en çok pişmanlık duyulacak karardır. Envanter bütünlüğünü sürdürmek ucuz, yeniden inşa etmek pahalıdır. Bunun yerine o sistemleri sınıflandırma bekliyor olarak etiketleyin ki çerçeve geldiğinde kayıt, fiilen devrede olanı yansıtsın.
 
 ## Kaynaklar
 

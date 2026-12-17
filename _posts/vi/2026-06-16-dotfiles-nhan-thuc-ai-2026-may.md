@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Máy trạm nhà phát triển trong ánh sáng dịu — biểu trưng cho dotfiles có nhận thức AI, có khả năng tái tạo và bảo mật cho máy chủ MCP, ký SLSA, bí mật age/SOPS và tương đương đa shell"
+banner_alt: "Máy trạm nhà phát triển trong ánh sáng dịu: biểu trưng cho dotfiles có nhận thức AI, có khả năng tái tạo và bảo mật cho máy chủ MCP, ký SLSA, bí mật age/SOPS và tương đương đa shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Dotfiles có nhận thức AI là mô hình máy trạm an toàn, có khả năng tái tạo cho kỷ nguyên MCP — cấu hình khai báo qua Chezmoi, bí mật SOPS/age, nguồn gốc SLSA Level 3, tương đương đa shell và ranh giới sandbox cho tác nhân AI cục bộ."
+description: "Dotfiles có nhận thức AI là mô hình máy trạm an toàn, có khả năng tái tạo cho kỷ nguyên MCP: cấu hình khai báo qua Chezmoi, bí mật SOPS/age, nguồn gốc SLSA Level 3, tương đương đa shell và ranh giới sandbox cho tác nhân AI cục bộ."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles nhận thức AI cho máy trạm nhà phát triển an toàn"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles có nhận thức AI trong năm 2026 coi máy trạm nhà phát triển là hạ tầng chuỗi cung ứng — cấu hình khai báo do chezmoi quản lý với nhận thức MCP, các bản phát hành ký SLSA, bí mật age/SOPS, khởi động dưới giây và tương đương macOS/Linux/WSL."
+excerpt: "Dotfiles có nhận thức AI trong năm 2026 coi máy trạm nhà phát triển là hạ tầng chuỗi cung ứng: cấu hình khai báo do chezmoi quản lý với nhận thức MCP, các bản phát hành ký SLSA, bí mật age/SOPS, khởi động dưới giây và tương đương macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>Tóm lược.</strong> Máy trạm nhà phát triển không còn là điểm cuối thuần tuý; nó là một thành phần chủ động trong chuỗi cung ứng phần mềm và là giao diện trực tiếp cho mặt phẳng điều khiển AI cục bộ. Các trợ lý AI trên terminal và các máy chủ <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> thực thi lệnh shell cục bộ, kiểm tra kho mã và đọc trực tiếp các tệp cấu hình nhạy cảm. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles của Sebastien Rousseau</a> là một khung mã nguồn mở, khai báo, xây dựng máy trạm an toàn và có khả năng tái tạo trên macOS, Linux và Windows Subsystem for Linux (WSL) — tích hợp <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> và nguồn gốc build SLSA Level 3 để cô lập bí mật an toàn về bộ nhớ và giới hạn các đường thực thi cho mô hình AI cục bộ.</p>
+<p class="post-lead-tldr"><strong>Tóm lược.</strong> Máy trạm nhà phát triển không còn là điểm cuối thuần tuý; nó là một thành phần chủ động trong chuỗi cung ứng phần mềm và là giao diện trực tiếp cho mặt phẳng điều khiển AI cục bộ. Các trợ lý AI trên terminal và các máy chủ <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> thực thi lệnh shell cục bộ, kiểm tra kho mã và đọc trực tiếp các tệp cấu hình nhạy cảm. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles của Sebastien Rousseau</a> là một khung mã nguồn mở, khai báo, xây dựng máy trạm an toàn và có khả năng tái tạo trên macOS, Linux và Windows Subsystem for Linux (WSL): tích hợp <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> và nguồn gốc build SLSA Level 3 để cô lập bí mật an toàn về bộ nhớ và giới hạn các đường thực thi cho mô hình AI cục bộ.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Máy trạm là hạ tầng chuỗi cung ứng.</strong> Cấu hình môi trường nhà phát triển phải được xử lý với cùng mức độ kỷ luật khai báo như triển khai máy chủ sản xuất, loại bỏ trôi dạt cấu hình thủ công.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Bắc cầu giữa cấu hình máy trạm khai báo và chuỗi cung ứng phần mềm an toàn trong thời đại của mô hình AI cục bộ và công cụ phát triển tác nhân.
 
-Điểm tham chiếu mã nguồn mở cho bài viết này là [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — cấu hình máy trạm khai báo"). Kho mã được định vị là: dotfiles khai báo cho macOS, Linux và WSL, cung cấp tương đương đa shell, khởi động dưới giây, các bản phát hành ký SLSA và cấu hình có nhận thức AI/MCP.
+Điểm tham chiếu mã nguồn mở cho bài viết này là [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: cấu hình máy trạm khai báo"). Kho mã được định vị là: dotfiles khai báo cho macOS, Linux và WSL, cung cấp tương đương đa shell, khởi động dưới giây, các bản phát hành ký SLSA và cấu hình có nhận thức AI/MCP.
 
 ## Tại sao dự án mã nguồn mở này có ý nghĩa trong năm 2026
 
@@ -135,13 +135,13 @@ Bối cảnh bảo mật của môi trường phát triển đã thay đổi că
 
 Nếu môi trường cục bộ của nhà phát triển thiếu ranh giới nghiêm ngặt, các công cụ AI tự trị này có thể vô tình đọc dữ liệu cá nhân nhạy cảm, rò rỉ thông tin xác thực cloud tới các API LLM công khai, hoặc thực thi gói độc hại trong các bản build tự động.
 
-Theo Đạo luật Khả năng chống chịu Vận hành Số (DORA) và Khung An ninh mạng NIST (CSF) 2.0, các định chế tài chính có nghĩa vụ pháp lý phải xác minh nguồn gốc và tính toàn vẹn bảo mật của mọi thiết bị truy cập chuỗi cung ứng phần mềm. "Máy tính xách tay bông tuyết" — cấu hình thủ công, không được kiểm toán, trôi dạt — không còn tuân thủ các chuẩn ngân hàng toàn cầu.
+Theo Đạo luật Khả năng chống chịu Vận hành Số (DORA) và Khung An ninh mạng NIST (CSF) 2.0, các định chế tài chính có nghĩa vụ pháp lý phải xác minh nguồn gốc và tính toàn vẹn bảo mật của mọi thiết bị truy cập chuỗi cung ứng phần mềm. "Máy tính xách tay bông tuyết" (cấu hình thủ công, không được kiểm toán, trôi dạt) không còn tuân thủ các chuẩn ngân hàng toàn cầu.
 
 [Dotfiles của Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) giải quyết vấn đề này. Đây là một khung quản lý máy trạm mã nguồn mở, khai báo, thiết lập máy trạm nhà phát triển an toàn và có khả năng tái tạo. Bằng việc áp đặt một đường cơ sở cấu hình chuẩn hoá, có thể kiểm toán, dự án mang lại Lợi tức Khả năng chống chịu (RoR) cao, rút thời gian onboarding nhà phát triển từ vài tuần xuống vài giờ và bảo vệ chuỗi cung ứng tài chính nhạy cảm khỏi lỗ hổng endpoint.
 
 ## Lăng kính kiến trúc máy trạm có nhận thức AI 2026
 
-Khung dotfiles vận hành như một trình quản lý môi trường khai báo, an toàn — toàn bộ shell, công cụ và bí mật cục bộ đều được quản lý, kiểm toán và cô lập một cách hệ thống:
+Khung dotfiles vận hành như một trình quản lý môi trường khai báo, an toàn: toàn bộ shell, công cụ và bí mật cục bộ đều được quản lý, kiểm toán và cô lập một cách hệ thống:
 
 | Lớp | Quyết định thiết kế | Tại sao quan trọng | Rủi ro nếu xử lý sai |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Khung dotfiles vận hành như một trình quản lý môi trường khai báo
 
 ## Tại sao cấu hình khai báo là cốt lõi của bảo mật máy trạm
 
-Cách tiếp cận truyền thống để thiết lập máy trạm nhà phát triển mang tính thủ công cao, sinh ra "máy tính xách tay bông tuyết" — môi trường mà cấu hình trôi dạt theo thời gian khi nhà phát triển cài công cụ tuỳ biến, điều chỉnh biến và sửa đổi script cục bộ. Sự trôi dạt này tạo ra nhiều lỗ hổng nghiêm trọng:
+Cách tiếp cận truyền thống để thiết lập máy trạm nhà phát triển mang tính thủ công cao, sinh ra "máy tính xách tay bông tuyết": môi trường mà cấu hình trôi dạt theo thời gian khi nhà phát triển cài công cụ tuỳ biến, điều chỉnh biến và sửa đổi script cục bộ. Sự trôi dạt này tạo ra nhiều lỗ hổng nghiêm trọng:
 
 1. **Cấu hình bóng không được theo dõi.** Máy tính xách tay trôi dạt thường chạy các gói phần mềm lỗi thời, dễ tổn thương hoặc script cục bộ né tránh công cụ bảo mật của doanh nghiệp.
 2. **Rò rỉ bí mật.** Nhà phát triển thường xuyên hardcode API key, GitHub token hoặc thông tin xác thực AWS trực tiếp vào script văn bản thuần hoặc shell profile, khiến chúng cực kỳ dễ bị đánh cắp.
@@ -250,7 +250,7 @@ MCP là một chuẩn mở cho phép mô hình AI thực thi an toàn các công
 
 **Khung hỗ trợ những shell nào?**
 
-Bash, Zsh, Fish, Nushell và PowerShell — với tương đương trên macOS, Linux và WSL để hành vi lệnh giữ nguyên dù nhà phát triển mở terminal nào.
+Bash, Zsh, Fish, Nushell và PowerShell: với tương đương trên macOS, Linux và WSL để hành vi lệnh giữ nguyên dù nhà phát triển mở terminal nào.
 
 ## Tham khảo
 

@@ -32,14 +32,14 @@ Hoy, Alice e Bob podem comunicarse de forma segura mediante claves criptográfic
 
 ##### Leyenda
 
-* *Alice rumo a Eve — Alice envia um mensaje criptografia*
-* *Eve intercepta — Eve intercepta o mensaje de Alice*
-* *Eve intenta descifrar — Eve lo intenta mas no alcança descifrar*
-* *Eve rumo a Bob — Eve envia um mensaje criptografia a Bob*
-* *Bob rumo a Eve — Bob envia uma resposta cifrada a Eve*
-* *Eve intercepta — Eve intercepta a resposta de Bob*
-* *Eve intenta descifrar — Eve no alcança descifrar de novo*
-* *Eve rumo a Alice — Eve envia um mensaje criptografia a Alice*
+* *Alice rumo a Eve: Alice envia um mensaje criptografia*
+* *Eve intercepta: Eve intercepta o mensaje de Alice*
+* *Eve intenta descifrar: Eve lo intenta mas no alcança descifrar*
+* *Eve rumo a Bob: Eve envia um mensaje criptografia a Bob*
+* *Bob rumo a Eve: Bob envia uma resposta cifrada a Eve*
+* *Eve intercepta: Eve intercepta a resposta de Bob*
+* *Eve intenta descifrar: Eve no alcança descifrar de novo*
+* *Eve rumo a Alice: Eve envia um mensaje criptografia a Alice*
 
 ##### Explicación
 

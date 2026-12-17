@@ -84,7 +84,7 @@ Untuk membolehkan pengurusan kanan menilai dan memperakui platform lejar mereka,
 | **Kemajuan ISO/IEC TC 307** | Peralihan daripada laporan teknikal ISO/TR kepada skim pensijilan rasmi | Menetapkan rangka kerja terpiawai pertama untuk memperakui enjin lejar teragih | **ISO/IEC JTC 1 / SC 44** (Teknologi Lejar Teragih) |
 | **Fasa Prototaip Projek Agorá** | 40+ bank komersial yang mengambil bahagian; pengujian lejar bersatu bagi deposit bertoken | Mengalihkan penjelasan rentas sempadan daripada pemesejan (SWIFT) kepada penyelesaian bertoken atomik | **Hab Inovasi Bank untuk Penyelesaian Antarabangsa (BIS)** |
 | **Audit Pihak Ketiga DORA Perkara 30** | 100% pembekal nod dan hos infrastruktur diaudit terhadap kriteria keselamatan | Menghapuskan "nod pengesah bayangan"; mewajibkan ketelusan rantaian bekalan sepenuhnya | **Pihak Berkuasa Penyeliaan Eropah (ESA)** |
-| **ISO/IEC 42001 (Tadbir Urus AI)** | Model AI dan log latihan yang dijadikan tidak boleh diubah secara kriptografi pada rantaian | Menggunakan blockchain sebagai lejar bukti yang tidak boleh diubah ("tulang belakang audit") untuk pembelajaran mesin | **ISO/IEC 42001:2023** (Teknologi maklumat — Kecerdasan buatan) |
+| **ISO/IEC 42001 (Tadbir Urus AI)** | Model AI dan log latihan yang dijadikan tidak boleh diubah secara kriptografi pada rantaian | Menggunakan blockchain sebagai lejar bukti yang tidak boleh diubah ("tulang belakang audit") untuk pembelajaran mesin | **ISO/IEC 42001:2023** (Teknologi maklumat, Kecerdasan buatan) |
 | **Kecukupan Modal Basel III** | Pengurangan penimbal modal risiko operasi berdasarkan pengurangan kerumitan yang didokumentasikan | Rangka kerja risiko operasi terpiawai secara langsung mengiktiraf daya tahan lejar yang disahkan | **Jawatankuasa Basel mengenai Penyeliaan Perbankan (BCBS)** |
 
 ## 05. "Tulang Belakang Audit" AI: Kecerdasan Probabilistik pada Infrastruktur Deterministik
@@ -114,17 +114,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -135,7 +135,7 @@ Laluan kritikal bagi jujukan transaksi ini menghendaki setiap langkah pengesahan
 
 Untuk berjaya menavigasi peralihan daripada kepercayaan organisasi kepada kepercayaan infrastruktur, eksekutif bank dan pengurus kanan harus segera melaksanakan empat arahan utama:
 
-1. **Wajibkan Audit Lejar dalam Pengurusan Risiko Perusahaan (ERM)**: Kuatkuasakan dasar bahawa tiada platform lejar teragih—sama ada persendirian, awam, atau berasaskan konsortium—boleh digunakan untuk fungsi kritikal atau penting (CIF) melainkan ia telah diaudit terhadap **Seni Bina Indeks Blockchain Bertauliah** 5 lapisan (minimum CMM Tahap 3).
+1. **Wajibkan Audit Lejar dalam Pengurusan Risiko Perusahaan (ERM)**: Kuatkuasakan dasar bahawa tiada platform lejar teragih (sama ada persendirian, awam, atau berasaskan konsortium) boleh digunakan untuk fungsi kritikal atau penting (CIF) melainkan ia telah diaudit terhadap **Seni Bina Indeks Blockchain Bertauliah** 5 lapisan (minimum CMM Tahap 3).
 2. **Sepadukan Blockchain sebagai Tulang Belakang Bukti AI ISO 42001**: Arahkan Ketua Pegawai Risiko dan Ketua Arkitek AI untuk menyepadukan semua model pembelajaran mesin berimpak tinggi dengan blockchain bertauliah, mewujudkan lejar audit yang menunjukkan bukti gangguan bagi versi, pemberat, input, dan keputusan model.
 3. **Audit Rantaian Bekalan Nod Pengesah (DORA Perkara 30)**: Kehendaki bahagian perolehan untuk mengaudit semua entiti pihak ketiga yang mengehos nod pengesah atau mengurus pengehosan awan untuk rangkaian DLT, mewajibkan pematuhan kepada piawaian keselamatan siber dan daya tahan operasi yang sama seperti yang digunakan pada nod awan dalaman bank.
 4. **Selaraskan Seni Bina Lejar dengan CPMI-IOSCO dan BCBS 239**: Arahkan pasukan kejuruteraan platform untuk menyelaraskan telemetri output lejar secara langsung dengan keperluan pelaporan data **BCBS 239**, dan pastikan parameter konsensus serta kemuktamadan penyelesaian mematuhi **CPMI-IOSCO Prinsip 8 dan 9** dengan ketat.
@@ -158,8 +158,8 @@ Dalam kebanyakan bidang kuasa, blockchain awam tanpa kebenaran yang tulen gagal 
 
 * Jawatankuasa Basel mengenai Penyeliaan Perbankan (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Tersedia di: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).
 * Jawatankuasa mengenai Pembayaran dan Infrastruktur Pasaran dan Jawatankuasa Teknikal Pertubuhan Antarabangsa Suruhanjaya Sekuriti (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Tersedia di: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).
-* Pihak Berkuasa Perbankan Eropah (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Tersedia di: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
+* Pihak Berkuasa Perbankan Eropah (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Tersedia di: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
 * Parlimen Eropah dan Majlis Kesatuan Eropah, 2022. *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Brussels: Official Journal of the European Union. Tersedia di: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. Tersedia di: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
-* Jawatankuasa Teknikal ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. Tersedia di: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: International Organization for Standardization. Tersedia di: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
+* Jawatankuasa Teknikal ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: International Organization for Standardization. Tersedia di: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
 * Institut Piawaian dan Teknologi Kebangsaan (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Tersedia di: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

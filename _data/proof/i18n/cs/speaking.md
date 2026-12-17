@@ -149,7 +149,7 @@ faq:
   - q: Přizpůsobíte vystoupení naší instituci?
     a: Ano. Každá přednáška se přestříhá pro vaši architekturu, vaše regulátory a váš plán. Mluvíme spolu předem a osu vystoupení vidíte ještě před samotným dnem.
   - q: Jste nezávislý na dodavatelích, nebo je to prodejní prezentace?
-    a: Nezávislý. Neprodávám platformu a nevystupuji, abych propagoval dodavatele. Když nějaký nástroj zmíním, je to proto, že se hodí — a řeknu, když je můj.
+    a: Nezávislý. Neprodávám platformu a nevystupuji, abych propagoval dodavatele. Když nějaký nástroj zmíním, je to proto, že se hodí, a řeknu, když je můj.
   - q: Můžete vystoupit pod dohodou o mlčenlivosti nebo k citlivým tématům?
     a: Ano. Bez potíží pracuji pod dohodou o mlčenlivosti a mohu informovat o důvěrných záležitostech. Řekněte mi, co nemá opustit sál.
   - q: Cestujete a jaký předstih potřebujete?

@@ -31,7 +31,7 @@ En termes pratiques, la QFT est utilisée pour l'analyse à grande vitesse de do
 
 #### Algorithme de Grover
 
-L'algorithme de Grover, réputé pour ses capacités de recherche quantique, offre un avantage de vitesse significatif sur les algorithmes classiques pour la recherche dans des bases de données non triées — un défi courant en finance. Il est particulièrement efficace dans les scénarios où une recherche et récupération rapides d'informations à partir de grands jeux de données sont cruciales, comme dans la détection de fraude et l'analyse de marché.
+L'algorithme de Grover, réputé pour ses capacités de recherche quantique, offre un avantage de vitesse significatif sur les algorithmes classiques pour la recherche dans des bases de données non triées : un défi courant en finance. Il est particulièrement efficace dans les scénarios où une recherche et récupération rapides d'informations à partir de grands jeux de données sont cruciales, comme dans la détection de fraude et l'analyse de marché.
 
 L'algorithme opère en appliquant itérativement une combinaison de l'opérateur de diffusion de Grover et d'un opérateur oracle. Mathématiquement, ce processus s'exprime par `(2|ψ⟩⟨ψ|−I)O|x⟩`, où `O` est l'opérateur oracle et `|ψ⟩` représente la superposition uniforme de tous les états. Cette amplification itérative conduit à une accélération quadratique dans la recherche de l'élément désiré, une amélioration remarquable sur les méthodes classiques.
 

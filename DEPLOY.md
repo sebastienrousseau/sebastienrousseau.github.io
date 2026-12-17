@@ -5,7 +5,7 @@ uploads the `public/` build output as a Pages artifact
 (`actions/upload-pages-artifact` → `actions/deploy-pages`) on every push to
 `main`. Nothing is served from a git-tracked directory. Cloudflare sits in
 front as the CDN. A handful of security headers and the post-quantum TLS
-key-exchange cannot be set from the static output — they have to be
+key-exchange cannot be set from the static output: they have to be
 configured in the Cloudflare dashboard. This file is the canonical
 record so the configuration can be reproduced.
 
@@ -27,11 +27,11 @@ echo | openssl s_client -connect sebastienrousseau.com:443 \
   -tls1_3 -curves X25519MLKEM768 2>/dev/null | grep -E 'Server (Temp|public) Key|TLS_'
 
 # Browser sanity check
-# Chrome → DevTools → Security tab → "Connection — secure connection settings"
+# Chrome → DevTools → Security tab → "Connection: secure connection settings"
 # should list "Key exchange group: X25519MLKEM768"
 ```
 
-Falls back to classical X25519 for clients that don't support PQ — no
+Falls back to classical X25519 for clients that don't support PQ: no
 risk of breaking legacy traffic.
 
 ### 2. HTTP response headers (Transform Rules)
@@ -55,7 +55,7 @@ X-Frame-Options: DENY
 Origin-Agent-Cluster: ?1
 ```
 
-`Cross-Origin-Embedder-Policy` is **not** set — would break the
+`Cross-Origin-Embedder-Policy` is **not** set: would break the
 Spotify iframes on `/playlists/`. If a future version drops those, add
 `Cross-Origin-Embedder-Policy: credentialless`.
 
@@ -77,13 +77,13 @@ production:
 After every Cloudflare change, run the audit:
 
 ```bash
-# Mozilla Observatory — target A+
+# Mozilla Observatory: target A+
 open "https://observatory.mozilla.org/analyze/sebastienrousseau.com"
 
-# Security Headers — target A+
+# Security Headers: target A+
 open "https://securityheaders.com/?q=sebastienrousseau.com"
 
-# SSL Labs — target A+ with PQ extras
+# SSL Labs: target A+ with PQ extras
 open "https://www.ssllabs.com/ssltest/analyze.html?d=sebastienrousseau.com"
 ```
 
@@ -99,7 +99,7 @@ required):
 | `X-Content-Type-Options: nosniff` | `<meta http-equiv>` |
 | `Referrer-Policy: strict-origin-when-cross-origin` | `<meta name="referrer">` |
 
-### ⚠️ The edge CSP header currently weakens this — action required
+### ⚠️ The edge CSP header currently weakens this: action required
 
 The table above describes the **meta** policy, which is genuinely strict.
 Cloudflare additionally sends a `Content-Security-Policy` *header* whose
@@ -111,19 +111,19 @@ script-src 'self' 'unsafe-inline' 'inline-speculation-rules' https://cdn.jsdeliv
 ```
 
 **This is not currently a vulnerability.** When a page is served more than one
-policy, each is enforced independently and *all* must allow — so the strict
+policy, each is enforced independently and *all* must allow, so the strict
 meta policy binds and the header's `'unsafe-inline'` is inert today.
 
 **It is still wrong, and it should be fixed**, because it inverts defence in
 depth: the strong policy lives in the document body and the weak one at the
-edge. If meta injection ever fails on a page — a new template, a generator
-change, an `ssg` upgrade that alters head emission — that page silently
+edge. If meta injection ever fails on a page (a new template, a generator
+change, an `ssg` upgrade that alters head emission) that page silently
 degrades to `'unsafe-inline'` with nothing to catch it. `ssg` 0.0.48 already
 changed CSP emission once and broke the gate (see `normalise_csp()`).
 
 **Do not simply delete `'unsafe-inline'` from the header.** The header carries
 no per-page hashes, so a header policy of `script-src 'self'` would block the
-inline JSON-LD and theme bootstrap that the meta policy allows by hash — both
+inline JSON-LD and theme bootstrap that the meta policy allows by hash: both
 policies must permit, and the header would not.
 
 **The correct change:** remove `script-src` and `style-src` from the edge
@@ -163,13 +163,13 @@ pages (don't prerender forms).
 The site ships a static subtree per active language (`/fr/`, `/ja/`,
 `/zh-hans/`, …). A Cloudflare Worker at `workers/lang-router.js`
 redirects page navigations to the visitor's chosen locale at the
-edge — sub-50ms, no origin fetch.
+edge: sub-50ms, no origin fetch.
 
-**Decision order (explicit opt-in only — Accept-Language is NOT sniffed):**
+**Decision order (explicit opt-in only: Accept-Language is NOT sniffed):**
 
 1. Honour an existing `pref-lang` cookie (visitor already chose via the
    in-page locale switcher); `pref-lang=en` opts out of redirects.
-2. Honour `?lang=xx` in the URL as a deep-link — 302 to `/<lang>/…` and
+2. Honour `?lang=xx` in the URL as a deep-link: 302 to `/<lang>/…` and
    set the cookie so it sticks.
 3. Fall through to the canonical EN tree otherwise.
 
@@ -184,10 +184,10 @@ directly.
 **Verify:**
 
 ```bash
-# EN-only client — no redirect:
+# EN-only client: no redirect:
 curl -sI -H 'Accept-Language: en-US,en;q=0.9' https://sebastienrousseau.com/ | head -1
 
-# FR-first client — expect 302 → /fr/:
+# FR-first client: expect 302 → /fr/:
 curl -sI -H 'Accept-Language: fr-FR,fr;q=0.9,en;q=0.5' https://sebastienrousseau.com/ \
   | grep -iE '(location|HTTP)'
 ```

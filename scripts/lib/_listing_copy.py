@@ -4,14 +4,14 @@
 """English source copy for generator-emitted listing bodies.
 
 ``build_listings`` and its siblings fork the English shell and run
-``_translate_chrome_for``, which — as its own docstring says — translates
+``_translate_chrome_for``, which, as its own docstring says, translates
 nav, footer, search and aria, and leaves "body content (which we emit
 ourselves)" alone. Nothing ever translated that body, so every locale's
 paged article listing shipped ``FEED``, ``Page 1 of 5``, ``24 visible``,
 ``Category``, ``All categories``, ``Year``, ``All years`` and the six
 pillar names in English.
 
-The catalogue is small and structural — labels and one count template —
+The catalogue is small and structural, labels and one count template,
 rather than prose, so it lives here as a single source of truth shared
 by the generator and by ``_data/i18n/<code>/listings.json``.
 
@@ -24,7 +24,7 @@ from __future__ import annotations
 # Section eyebrow above the listing title.
 EYEBROW = "FEED"
 
-# "Page 2 of 5" — both placeholders required.
+# "Page 2 of 5": both placeholders required.
 PAGE_LABEL = "Page {page} of {total}"
 
 # Follows the page label: "… · 24 visible".
@@ -36,7 +36,7 @@ YEAR_LABEL = "Year"
 ALL_CATEGORIES = "All categories"
 ALL_YEARS = "All years"
 
-# Landmark labels — announced by screen readers, never shown.
+# Landmark labels: announced by screen readers, never shown.
 FILTER_ARIA = "Filter articles"
 LIST_ARIA = "Article cards"
 PAGINATION_ARIA = "Pagination"
@@ -57,7 +57,7 @@ DESCRIPTION = (
 
 # Year archives (/articles/<year>/): heading, back link, card count,
 # landmark label and meta description.
-YEAR_HEADING = "Articles \u2014 {year}"
+YEAR_HEADING = "Articles: {year}"
 ALL_ARTICLES = "All articles"
 YEAR_COUNT = "{count} articles"
 YEAR_ARIA = "Articles published in {year}"

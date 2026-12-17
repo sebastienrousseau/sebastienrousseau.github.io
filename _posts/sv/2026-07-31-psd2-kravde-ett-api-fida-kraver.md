@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA är inte PSD2 med fler endpoints. Medlemskap i ett system, prissatt åtkomst och ett bredare tillämpningsområde gör öppna finanser till en marknad bankerna måste gå med i — och villkoren skrivs nu."
+twitter_description: "FiDA är inte PSD2 med fler endpoints. Medlemskap i ett system, prissatt åtkomst och ett bredare tillämpningsområde gör öppna finanser till en marknad bankerna måste gå med i: och villkoren skrivs nu."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseaus logotyp"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 krävde ett API. FiDA kräver medlemskap i en marknad.
 
-**Under PSD2 kunde en bank uppfylla kraven på egen hand.** Bygg endpointen, publicera specifikationen, nå tillgänglighetsmålet, klart. Europeiska kommissionens förslag om finansiell dataåtkomst tar bort det alternativet. Efterlevnaden går via ett system för delning av finansiella data (Financial Data Sharing Scheme, FDSS) — ett ramavtal som förhandlas fram mellan datainnehavare, dataanvändare och kundföreträdare — och ingen institution kan bilda ett sådant ensam. Det tekniska arbetet är den mindre halvan. Den större halvan är en kommersiell förhandling om tillämpningsområde, standarder, ansvar och pris, och den pågår nu, medan de flesta banker väntar på en slutlig text.
+**Under PSD2 kunde en bank uppfylla kraven på egen hand.** Bygg endpointen, publicera specifikationen, nå tillgänglighetsmålet, klart. Europeiska kommissionens förslag om finansiell dataåtkomst tar bort det alternativet. Efterlevnaden går via ett system för delning av finansiella data (Financial Data Sharing Scheme, FDSS) (ett ramavtal som förhandlas fram mellan datainnehavare, dataanvändare och kundföreträdare) och ingen institution kan bilda ett sådant ensam. Det tekniska arbetet är den mindre halvan. Den större halvan är en kommersiell förhandling om tillämpningsområde, standarder, ansvar och pris, och den pågår nu, medan de flesta banker väntar på en slutlig text.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA är inte PSD2 med fler endpoints. Tre strukturella brott ändrar vad efterlevnad betyder: åtkomsten styrs av ett system som du måste gå med i, inte av ett gränssnitt du bygger ensam; datainnehavare får begära rimlig ersättning, så åtkomst blir en prissatt produkt i stället för en gratis skyldighet; och tillämpningsområdet når bolån, sparande, investeringar, pensioner och skadeförsäkring — de produkter bankerna faktiskt tjänar pengar på. Texten ligger fortfarande i trilog, men de system som ska definiera standarderna utformas nu, och det är där hävstången finns.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA är inte PSD2 med fler endpoints. Tre strukturella brott ändrar vad efterlevnad betyder: åtkomsten styrs av ett system som du måste gå med i, inte av ett gränssnitt du bygger ensam; datainnehavare får begära rimlig ersättning, så åtkomst blir en prissatt produkt i stället för en gratis skyldighet; och tillämpningsområdet når bolån, sparande, investeringar, pensioner och skadeförsäkring: de produkter bankerna faktiskt tjänar pengar på. Texten ligger fortfarande i trilog, men de system som ska definiera standarderna utformas nu, och det är där hävstången finns.</p>
 <p class="post-lead-heading"><strong>Viktigaste slutsatserna</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Du kan inte uppfylla kraven ensidigt.</strong> Ett system för delning av finansiella data är ett ramavtal mellan flera parter som täcker standarder, gränssnittskrav, ansvarsfördelning och tvistlösning. Medlemskapet är vägen till efterlevnad.</li>
   <li><strong>Dataåtkomst får ett pris.</strong> Till skillnad från PSD2:s kostnadsfria åtkomst till betalkonton tillåter förslaget att datainnehavare tar ut rimlig ersättning kopplad till kostnaden för att tillgängliggöra data. Det är en prissättningsförmåga som de flesta banker saknar.</li>
-  <li><strong>Tillämpningsområdet når de lönsamma produkterna.</strong> Bolån, lån, sparande, investeringar, kryptotillgångar, pensioner och skadeförsäkring — inte bara lönekontot.</li>
+  <li><strong>Tillämpningsområdet når de lönsamma produkterna.</strong> Bolån, lån, sparande, investeringar, kryptotillgångar, pensioner och skadeförsäkring: inte bara lönekontot.</li>
   <li><strong>Texten är inte slutlig, och det är själva poängen.</strong> FiDA var nära att strykas i början av 2025 och överlevde. Förslaget ligger kvar i trilog, och systemens regelverk skrivs parallellt av dem som dyker upp.</li>
 </ul>
 <p class="post-lead-related"><strong>Relaterad läsning:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Storbritanniens Payments Forward Plan 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 efter migreringen: att förvandla betalningsdata till bankprodukter</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Varje strategi som bygger på FiDA måste börja med ett ärligt konstaterande av var ärendet faktiskt står.
 
-Kommissionen lade fram förslaget i **juni 2023**, tillsammans med betalningspaketet som bär PSD3 och betaltjänstförordningen. I början av 2025 antydde ett läckt utkast till kommissionens arbetsprogram att FiDA kunde komma att dras tillbaka — vid tillfället rapporterat som ett svar på oro för bördan på finansiella institut i EU. Det slutliga arbetsprogrammet behöll förslaget bland de vilande förslagen, och förhandlingen fortsatte. Det har varit genom trilog och institutionerna arbetar mot en politisk överenskommelse, med skyldigheter som väntas fasas in efter antagandet i takt med att systemen etableras.
+Kommissionen lade fram förslaget i **juni 2023**, tillsammans med betalningspaketet som bär PSD3 och betaltjänstförordningen. I början av 2025 antydde ett läckt utkast till kommissionens arbetsprogram att FiDA kunde komma att dras tillbaka: vid tillfället rapporterat som ett svar på oro för bördan på finansiella institut i EU. Det slutliga arbetsprogrammet behöll förslaget bland de vilande förslagen, och förhandlingen fortsatte. Det har varit genom trilog och institutionerna arbetar mot en politisk överenskommelse, med skyldigheter som väntas fasas in efter antagandet i takt med att systemen etableras.
 
 Två saker följer av den historien, och de drar åt motsatta håll.
 
 Förslaget är **politiskt överlevnadsdugligt men inte politiskt säkert**, så ett program som utgår från att den nuvarande texten kommer ut oförändrad är exponerat. Tillämpningsområde, tidsplan och ersättningsmekanismen är precis de bestämmelser som rör sig i trilog.
 
-Samtidigt är de delar som mest sannolikt överlever de **strukturella** — systembaserad styrning, paneler för samtyckeshantering, ersättning i princip — eftersom de utgör förslagets arkitektur snarare än dess parametrar. Det är också de delar som har längst ledtid att bygga.
+Samtidigt är de delar som mest sannolikt överlever de **strukturella** (systembaserad styrning, paneler för samtyckeshantering, ersättning i princip) eftersom de utgör förslagets arkitektur snarare än dess parametrar. Det är också de delar som har längst ledtid att bygga.
 
 Rätt hållning är därför varken ”vänta på den slutliga texten” eller ”bygg efter det nuvarande utkastet”. Den är att bygga de förmågor som varje trolig version kräver, och att vara närvarande där parametrarna avgörs.
 
@@ -154,7 +154,7 @@ Detta är den enskilt mest underbemannade delen av ett genomsnittligt FiDA-progr
 
 PSD2 tvingade bankerna att ge bort åtkomsten till betalkonton. FiDA-förslaget intar en annan position: datainnehavare får begära **rimlig ersättning** från dataanvändare, kopplad till kostnaden för att tillgängliggöra data, enligt en metod som är objektiv, transparent och icke-diskriminerande.
 
-Den enda förändringen omvandlar en skyldighet till något som ligger närmare en reglerad produktlinje — och den kräver en förmåga som de flesta banker aldrig har behövt.
+Den enda förändringen omvandlar en skyldighet till något som ligger närmare en reglerad produktlinje: och den kräver en förmåga som de flesta banker aldrig har behövt.
 
 ### Tabell 2: Vad en försvarbar ersättningsposition måste besvara
 
@@ -179,16 +179,16 @@ Tre förmågor bär ledtiden, och ingen av dem beror på den slutliga texten.
 
 **Normalisering av produktdata.** Ett system kommer att definiera gemensamma format. Vilka de än blir är arbetet med att mappa äldre produktdata mot *någon* extern standard samma arbete, och det är den största posten i planen.
 
-**Samtyckestillstånd som infrastruktur.** En panel är en vy. Under den måste ligga en beständig, reviderbar registrering av vilket samtycke som gavs, av vem, över vilka data, hur länge och när det återkallades — sökbar i realtid av varje system som besvarar en förfrågan. Institut som bygger panelen före samtyckesregistret bygger det de kommer att få bygga om.
+**Samtyckestillstånd som infrastruktur.** En panel är en vy. Under den måste ligga en beständig, reviderbar registrering av vilket samtycke som gavs, av vem, över vilka data, hur länge och när det återkallades: sökbar i realtid av varje system som besvarar en förfrågan. Institut som bygger panelen före samtyckesregistret bygger det de kommer att få bygga om.
 
 ## Den operativa spelboken
 
-1. **Sätt någon i systemsamtalet.** Inte en arkitekt — en kommersiell förhandlare med mandat om ansvar och prissättning. Det är den åtgärd med störst hävstång som finns och den som oftast skjuts upp.
+1. **Sätt någon i systemsamtalet.** Inte en arkitekt: en kommersiell förhandlare med mandat om ansvar och prissättning. Det är den åtgärd med störst hävstång som finns och den som oftast skjuts upp.
 2. **Kostnadsberäkna datatillhandahållandet nu.** Bygg fördelningsmodellen medan det är en intern fråga. En ersättningsmetod som uppfinns under förhandlingstryck håller inte för granskning.
 3. **Börja med kundidentitetsmatchning innan tillämpningsområdet är avgjort.** Varje version av FiDA kräver att du vet att din kund är en kund. Inget av det ändras i trilog.
 4. **Bygg samtyckesregistret, inte panelen.** Den synliga artefakten är en veckas frontend-arbete. Registret under den är den del som har en tvåårig svans.
 5. **Inventera silorna ärligt.** Identifiera vilka produkter inom tillämpningsområdet som i dag inte alls kan producera strukturerade, aktuella data. Den listan är den verkliga programplanen.
-6. **Följ tillämpningsområdet, inte rubrikerna.** De parametrar som mest sannolikt rör sig i trilog — vilka produkter, vilka data, vilken tidsplan — är exakt de som din plan ska kunna absorbera utan omdesign.
+6. **Följ tillämpningsområdet, inte rubrikerna.** De parametrar som mest sannolikt rör sig i trilog (vilka produkter, vilka data, vilken tidsplan) är exakt de som din plan ska kunna absorbera utan omdesign.
 
 PSD2 lärde bankerna att behandla öppna data som en efterlevnadskostnad att minimera. Den instinkten är fel utgångspunkt här. När åtkomsten är prissatt, avgränsad genom förhandling och täcker de produkter en bank faktiskt tjänar pengar på, kommer de institut som behandlar den som en marknad att sätta villkoren för dem som behandlar den som en börda.
 
@@ -207,7 +207,7 @@ Ett ramavtal mellan datainnehavare, dataanvändare och kund- eller konsumentför
 De delar varje version behöver: kundidentitetsmatchning över produktsilor, normalisering av äldre produktdata mot en extern standard och ett beständigt samtyckesregister under panelen. Inget av det beror på hur tillämpningsområdet eller tidsplanen landar, och alla tre har långa ledtider.
 
 **Ska vi motsätta oss FiDA eller omfamna det?**  
-Att motsätta sig ett förslag som redan har överlevt ett återkallelseförsök är dålig användning av det fönster som återstår. Den mer produktiva frågan är om ditt institut är en nettodatainnehavare eller en nettodataanvändare i de segment du bryr dig om — för det avgör om du vill att ersättningsmetoden ska ge högt eller lågt, och den striden avgörs i systemet, inte i Bryssel.
+Att motsätta sig ett förslag som redan har överlevt ett återkallelseförsök är dålig användning av det fönster som återstår. Den mer produktiva frågan är om ditt institut är en nettodatainnehavare eller en nettodataanvändare i de segment du bryr dig om: för det avgör om du vill att ersättningsmetoden ska ge högt eller lågt, och den striden avgörs i systemet, inte i Bryssel.
 
 ## Referenser
 

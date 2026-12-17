@@ -11,7 +11,7 @@ banner_alt: "పెద్ద తెల్లని స్తంభాలు"
 keywords: "LibMake, Rust కోడ్ జనరేటర్, cargo స్కాఫోల్డ్, Rust లైబ్రరీ టెంప్లేట్, Tera టెంప్లేటింగ్, GitHub Actions Rust, cargo-audit, Rust API మార్గదర్శకాలు, బాయిలర్‌ప్లేట్ జనరేటర్, Rust CI వర్క్‌ఫ్లో"
 ---
 
-[**LibMake ⧉**][00] అనేది ఒక ఓపెన్-సోర్స్ Rust CLI మరియు లైబ్రరీ, ఇది ఒకే ఆహ్వానం నుండి పూర్తి లైబ్రరీ ప్రాజెక్ట్ స్కాఫోల్డ్‌ను రూపొందిస్తుంది. ఇది `cargo new --lib` (ఇది కేవలం ఒక కనీస Cargo.toml మరియు src/lib.rs మాత్రమే సృష్టిస్తుంది) మరియు ఒక ఉత్పత్తికి-సిద్ధమైన లైబ్రరీ సెటప్ (దీనికి డాక్ వ్యాఖ్యలు, CI, పరీక్ష హార్నెస్‌లు, బెంచ్‌మార్క్ నిర్మాణం, CONTRIBUTING.md, మరియు లైసెన్స్ ఫైల్‌లను చేతితో జోడించాల్సి ఉంటుంది) — వీటి మధ్య ఉన్న అంతరాన్ని లక్ష్యంగా చేసుకుంటుంది.
+[**LibMake ⧉**][00] అనేది ఒక ఓపెన్-సోర్స్ Rust CLI మరియు లైబ్రరీ, ఇది ఒకే ఆహ్వానం నుండి పూర్తి లైబ్రరీ ప్రాజెక్ట్ స్కాఫోల్డ్‌ను రూపొందిస్తుంది. ఇది `cargo new --lib` (ఇది కేవలం ఒక కనీస Cargo.toml మరియు src/lib.rs మాత్రమే సృష్టిస్తుంది) మరియు ఒక ఉత్పత్తికి-సిద్ధమైన లైబ్రరీ సెటప్ (దీనికి డాక్ వ్యాఖ్యలు, CI, పరీక్ష హార్నెస్‌లు, బెంచ్‌మార్క్ నిర్మాణం, CONTRIBUTING.md, మరియు లైసెన్స్ ఫైల్‌లను చేతితో జోడించాల్సి ఉంటుంది): వీటి మధ్య ఉన్న అంతరాన్ని లక్ష్యంగా చేసుకుంటుంది.
 
 ఈ వ్యాసం LibMake ఏమి రూపొందిస్తుంది, కాన్ఫిగ్-ఫైల్ మరియు CLI మోడ్‌లు ఎలా పనిచేస్తాయి, రూపొందించబడిన CI నిర్మాణం, మరియు టెంప్లేటింగ్ వ్యవస్థ గురించి వివరిస్తుంది.
 
@@ -112,7 +112,7 @@ nightly జాబ్‌కు `continue-on-error: true` ఉంది, తద్�
 
 ## Tera తో టెంప్లేటింగ్
 
-LibMake అన్ని రూపొందించబడిన ఫైల్‌లను రెండర్ చేయడానికి [Tera](https://keats.github.io/tera/) టెంప్లేట్ ఇంజన్ — Rust కోసం Jinja2 వంటి సింటాక్స్ — ను ఉపయోగిస్తుంది. ప్రతి టెంప్లేట్ పూర్తి కాన్ఫిగ్ struct ను కాంటెక్స్ట్‌గా అందుకుంటుంది:
+LibMake అన్ని రూపొందించబడిన ఫైల్‌లను రెండర్ చేయడానికి [Tera](https://keats.github.io/tera/) టెంప్లేట్ ఇంజన్, Rust కోసం Jinja2 వంటి సింటాక్స్, ను ఉపయోగిస్తుంది. ప్రతి టెంప్లేట్ పూర్తి కాన్ఫిగ్ struct ను కాంటెక్స్ట్‌గా అందుకుంటుంది:
 
 ```
 {{ name }}            → my_library
@@ -127,12 +127,12 @@ LibMake అన్ని రూపొందించబడిన ఫైల్‌�
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-అనుకూల డైరెక్టరీ తప్పనిసరిగా డిఫాల్ట్ టెంప్లేట్ నిర్మాణాన్ని (అదే ఫైల్‌పేర్లు) ప్రతిబింబించాలి. అనుకూల డైరెక్టరీలో ఉన్న ఏ ఫైల్ అయినా సంబంధిత అంతర్నిర్మిత టెంప్లేట్‌ను అధిగమిస్తుంది; అనుకూల డైరెక్టరీలో లేని ఫైల్‌లు అంతర్నిర్మిత వెర్షన్‌కు తిరిగి వస్తాయి. ఇది పాక్షిక అధిగమనలను అనుమతిస్తుంది — ఉదాహరణకు, డిఫాల్ట్ src/lib.rs మరియు Cargo.toml టెంప్లేట్‌లను ఉంచుతూనే కేవలం CI వర్క్‌ఫ్లో టెంప్లేట్‌ను మాత్రమే భర్తీ చేయడం.
+అనుకూల డైరెక్టరీ తప్పనిసరిగా డిఫాల్ట్ టెంప్లేట్ నిర్మాణాన్ని (అదే ఫైల్‌పేర్లు) ప్రతిబింబించాలి. అనుకూల డైరెక్టరీలో ఉన్న ఏ ఫైల్ అయినా సంబంధిత అంతర్నిర్మిత టెంప్లేట్‌ను అధిగమిస్తుంది; అనుకూల డైరెక్టరీలో లేని ఫైల్‌లు అంతర్నిర్మిత వెర్షన్‌కు తిరిగి వస్తాయి. ఇది పాక్షిక అధిగమనలను అనుమతిస్తుంది: ఉదాహరణకు, డిఫాల్ట్ src/lib.rs మరియు Cargo.toml టెంప్లేట్‌లను ఉంచుతూనే కేవలం CI వర్క్‌ఫ్లో టెంప్లేట్‌ను మాత్రమే భర్తీ చేయడం.
 
 ## తరచుగా అడిగే ప్రశ్నలు
 
 **LibMake `cargo new --lib` నుండి ఎలా భిన్నంగా ఉంటుంది?**
-`cargo new --lib` కేవలం `Cargo.toml` మరియు `src/lib.rs` (ఒకే `#[cfg(test)]` బ్లాక్‌ను కలిగి ఉంటుంది) తో కూడిన కనీస ప్రాజెక్ట్‌ను సృష్టిస్తుంది. LibMake పూర్తి నిర్మాణాన్ని — ఇంటిగ్రేషన్ పరీక్షలు, బెంచ్‌మార్క్‌లు, CI, CONTRIBUTING.md, ద్వంద్వ-లైసెన్స్ ఫైల్‌లు, మరియు సరిగ్గా డాక్యుమెంట్ చేయబడిన src/lib.rs — ప్లేస్‌హోల్డర్‌ల బదులు ప్రాజెక్ట్ యొక్క వాస్తవ మెటాడేటాతో కాన్ఫిగర్ చేసి రూపొందిస్తుంది.
+`cargo new --lib` కేవలం `Cargo.toml` మరియు `src/lib.rs` (ఒకే `#[cfg(test)]` బ్లాక్‌ను కలిగి ఉంటుంది) తో కూడిన కనీస ప్రాజెక్ట్‌ను సృష్టిస్తుంది. LibMake పూర్తి నిర్మాణాన్ని: ఇంటిగ్రేషన్ పరీక్షలు, బెంచ్‌మార్క్‌లు, CI, CONTRIBUTING.md, ద్వంద్వ-లైసెన్స్ ఫైల్‌లు, మరియు సరిగ్గా డాక్యుమెంట్ చేయబడిన src/lib.rs: ప్లేస్‌హోల్డర్‌ల బదులు ప్రాజెక్ట్ యొక్క వాస్తవ మెటాడేటాతో కాన్ఫిగర్ చేసి రూపొందిస్తుంది.
 
 **LibMake ను ఇప్పటికే ఉన్న Cargo వర్క్‌స్పేస్‌తో ఉపయోగించవచ్చా?**
 LibMake ఒక స్వతంత్ర క్రేట్ డైరెక్టరీని రూపొందిస్తుంది. రూపొందించబడిన క్రేట్‌ను ఇప్పటికే ఉన్న వర్క్‌స్పేస్‌కు జోడించడానికి, మూల `Cargo.toml` లోని వర్క్‌స్పేస్ `members` శ్రేణికి అవుట్‌పుట్ మార్గాన్ని జోడించండి. LibMake ఇప్పటికే ఉన్న వర్క్‌స్పేస్ ఫైల్‌లను మార్చదు.
@@ -145,9 +145,9 @@ LibMake `--edition` మరియు `--rustversion` కోసం ఏ స్ట�
 
 ## సూచనలు
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

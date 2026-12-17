@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Su plazo de alto riesgo pasó a diciembre de 2027. El de su chatbot, no.
 
-**Hace nueve días el ómnibus de IA entró en vigor y devolvió dieciséis meses a los bancos.** Las obligaciones de alto riesgo para los sistemas del Anexo III — las que cubren la evaluación de solvencia y la tarificación de seguros, las disposiciones sobre las que se construyó todo programa de IA bancario — pasaron de hoy al 2 de diciembre de 2027. Los sistemas integrados en productos regulados del Anexo I pasaron al 2 de agosto de 2028. Es un alivio real en la parte más costosa del expediente. Es también la clase más peligrosa de buena noticia, porque un aplazamiento anunciado en un párrafo se lee como un aplazamiento de todo. El Article 50 no se movió. Sus obligaciones de transparencia se aplican desde hoy, y no recaen sobre el motor de crédito. Recaen sobre el asistente conversacional de la aplicación móvil, la carta redactada por IA y la voz sintética del centro de contacto.
+**Hace nueve días el ómnibus de IA entró en vigor y devolvió dieciséis meses a los bancos.** Las obligaciones de alto riesgo para los sistemas del Anexo III (las que cubren la evaluación de solvencia y la tarificación de seguros, las disposiciones sobre las que se construyó todo programa de IA bancario) pasaron de hoy al 2 de diciembre de 2027. Los sistemas integrados en productos regulados del Anexo I pasaron al 2 de agosto de 2028. Es un alivio real en la parte más costosa del expediente. Es también la clase más peligrosa de buena noticia, porque un aplazamiento anunciado en un párrafo se lee como un aplazamiento de todo. El Article 50 no se movió. Sus obligaciones de transparencia se aplican desde hoy, y no recaen sobre el motor de crédito. Recaen sobre el asistente conversacional de la aplicación móvil, la carta redactada por IA y la voz sintética del centro de contacto.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -118,7 +118,7 @@ La propia AI Act es el Regulation (EU) 2024/1689. El paquete de simplificación 
 Lo que aplazó:
 
 - **Las obligaciones de alto riesgo del Anexo III** pasan al **2 de diciembre de 2027**. Es el bloque que contiene la evaluación de solvencia y el scoring crediticio de personas físicas, y la evaluación de riesgos y tarificación en seguros de vida y salud. Para la mayoría de los bancos, era todo el programa.
-- **El alto riesgo del Anexo I** — sistemas integrados como componentes de seguridad en productos ya cubiertos por la legislación de productos de la UE — pasa al **2 de agosto de 2028**.
+- **El alto riesgo del Anexo I**, sistemas integrados como componentes de seguridad en productos ya cubiertos por la legislación de productos de la UE, pasa al **2 de agosto de 2028**.
 
 Lo que no aplazó:
 
@@ -156,7 +156,7 @@ El patrón de la columna derecha es el hallazgo. La única obligación viva hoy 
 
 De los cuatro deberes, el requisito de marcado es el que constituye un programa de ingeniería y no un cambio de redacción.
 
-Un rótulo visible que diga «generado con IA» es razonable y no satisface un deber construido en torno a la legibilidad por máquina. El sentido del requisito es que un sistema posterior — una plataforma, un navegador, una herramienta de verificación — pueda determinar la procedencia sin que un humano lea la página. Marcas de agua, metadatos incrustados, procedencia criptográfica y huellas digitales son todas técnicas nombradas, y se comportan de forma distinta en las condiciones que el contenido encuentra realmente: recodificación, recorte, captura de pantalla, conversión de formato y paso por plataformas de terceros que eliminan metadatos por norma.
+Un rótulo visible que diga «generado con IA» es razonable y no satisface un deber construido en torno a la legibilidad por máquina. El sentido del requisito es que un sistema posterior (una plataforma, un navegador, una herramienta de verificación) pueda determinar la procedencia sin que un humano lea la página. Marcas de agua, metadatos incrustados, procedencia criptográfica y huellas digitales son todas técnicas nombradas, y se comportan de forma distinta en las condiciones que el contenido encuentra realmente: recodificación, recorte, captura de pantalla, conversión de formato y paso por plataformas de terceros que eliminan metadatos por norma.
 
 Eso plantea tres preguntas al banco, y ninguna es jurídica.
 
@@ -174,7 +174,7 @@ De ahí se derivan dos consecuencias.
 
 Una certificación del proveedor no salda un deber del responsable del despliegue. «Nuestra plataforma cumple la AI Act» es una afirmación sobre las obligaciones del proveedor, no sobre la divulgación del banco a sus propios clientes en su propia interfaz.
 
-Y la marca blanca puede cruzar la línea. Cuanto más completamente hace suyo una entidad un sistema de terceros — su nombre, su tono, su ajuste fino —, más probable es que soporte obligaciones de proveedor que nunca contrató.
+Y la marca blanca puede cruzar la línea. Cuanto más completamente hace suyo una entidad un sistema de terceros (su nombre, su tono, su ajuste fino), más probable es que soporte obligaciones de proveedor que nunca contrató.
 
 ### Tabla 2: Qué establecer antes de la próxima entrega
 
@@ -199,7 +199,7 @@ Cinco movimientos, y el primero no es una revisión jurídica.
 
 1. **Inventaríe las superficies, no los modelos.** Pregunte a cada función de cara al cliente qué IA toca a un cliente. El registro AI Act construido por riesgo de modelo no contendrá el generador de imágenes de marketing ni el asistente de redacción del centro de contacto.
 2. **Clasifique proveedor frente a responsable del despliegue por sistema.** Hágalo por sistema y no por proveedor, porque el mismo suministrador puede dejarle en papeles distintos según cuánto haya marcado y ajustado lo que le vendió.
-3. **Compruebe si su marcado sobrevive.** Lleve un activo marcado por la ruta de distribución real — CMS, plataforma de correo, canal social — y verifique que la señal de procedencia sigue ahí al final. La mayoría de los metadatos no sobrevive a ese trayecto.
+3. **Compruebe si su marcado sobrevive.** Lleve un activo marcado por la ruta de distribución real (CMS, plataforma de correo, canal social) y verifique que la señal de procedencia sigue ahí al final. La mayoría de los metadatos no sobrevive a ese trayecto.
 4. **Nombre un responsable de la puerta de entrega.** El cumplimiento del Article 50 es una propiedad por entrega de un canal, no una certificación única. Sin aprobador nombrado, retrocederá la primera vez que un equipo entregue con el plazo encima.
 5. **Mantenga templado el programa aplazado.** Dieciséis meses no son una cancelación. Los equipos disueltos en agosto de 2026 se reconstruyen a mayor coste en 2027, y el trabajo de clasificación que determina si un sistema es del Anexo III no se ha vuelto más fácil.
 
@@ -211,7 +211,7 @@ El alivio regulatorio rara vez es uniforme, y casi nunca lo es del modo que sugi
 En parte. El ómnibus de IA, en vigor desde el 27 de julio de 2026, aplazó las obligaciones de alto riesgo del Anexo III al 2 de diciembre de 2027 y las del Anexo I al 2 de agosto de 2028. No aplazó el Article 50, cuyas obligaciones de transparencia se aplican desde el 2 de agosto de 2026.
 
 **Solo usamos un chatbot de un tercero. ¿Estamos en el alcance?**  
-Casi con certeza, como responsables del despliegue. Los deberes del responsable del despliegue — incluido informar a las personas de que interactúan con un sistema de IA — recaen sobre el banco que opera el sistema bajo su propia autoridad, y no se saldan con la declaración de conformidad de un proveedor. Si ha puesto su marca al asistente o lo ha modificado sustancialmente, también puede soportar deberes de proveedor.
+Casi con certeza, como responsables del despliegue. Los deberes del responsable del despliegue, incluido informar a las personas de que interactúan con un sistema de IA, recaen sobre el banco que opera el sistema bajo su propia autoridad, y no se saldan con la declaración de conformidad de un proveedor. Si ha puesto su marca al asistente o lo ha modificado sustancialmente, también puede soportar deberes de proveedor.
 
 **¿Basta con una etiqueta visible de «generado por IA»?**  
 Para el deber de marcado, no. El Article 50(2) se construye sobre el marcado legible por máquina para que los sistemas posteriores detecten la procedencia sintética sin lectura humana: marcas de agua, metadatos, indicadores criptográficos de procedencia, huellas digitales. Un rótulo visible es buena práctica añadida, no un sustituto.
@@ -223,7 +223,7 @@ Los sistemas generativos ya en el mercado antes del acuerdo ómnibus de mayo de 
 No. Dieciséis meses de alivio son una oportunidad para hacer bien el trabajo de clasificación, no una razón para parar. Determinar si un sistema concreto entra en el Anexo III es la parte que las entidades subestiman sistemáticamente, y no se ha aplazado en dificultad, solo en plazo.
 
 **¿Cuánto cuesta equivocarse?**  
-Los incumplimientos del Article 50 caen en el tramo con multas administrativas de hasta 15 millones de euros o el 3 % del volumen de negocios anual mundial total, la cifra que sea mayor. Frente al esfuerzo de subsanación — textos de divulgación y una cadena de marcado de contenido —, esa proporción es la razón para actuar este trimestre.
+Los incumplimientos del Article 50 caen en el tramo con multas administrativas de hasta 15 millones de euros o el 3 % del volumen de negocios anual mundial total, la cifra que sea mayor. Frente al esfuerzo de subsanación, textos de divulgación y una cadena de marcado de contenido, esa proporción es la razón para actuar este trimestre.
 
 ## Referencias
 

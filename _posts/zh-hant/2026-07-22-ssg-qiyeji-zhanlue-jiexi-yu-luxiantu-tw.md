@@ -262,12 +262,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## 參考資料
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — 串流式 HTML 改寫器") ⧉。[於 0.1.0 階段提出、用以取代脆弱字串操作的串流式、零複製 HTML 改寫器。]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 建議書") ⧉。[由編譯期無障礙門禁強制執行的 AA 級成功準則。]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — 數位營運韌性法案") ⧉。[安全姿態所對應的資通訊技術風險管理與韌性條款。]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 規格") ⧉。[於 1.0 版設定為可驗證第 3 級證明目標的建置來源證明框架。]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — 適用於 Rust 的極簡 Jinja2 引擎") ⧉。[取代 Tera 並精簡遞移相依樹的輕量相依引擎。]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM 規格 v1.5") ⧉。[每次建置皆產出、供供應鏈稽核使用的 SBOM 格式。]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — 歐洲無障礙法案") ⧉。[建置期 WCAG 門禁旨在滿足的無障礙義務。]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html：串流式 HTML 改寫器") ⧉。[於 0.1.0 階段提出、用以取代脆弱字串操作的串流式、零複製 HTML 改寫器。]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C：WCAG 2.2 建議書") ⧉。[由編譯期無障礙門禁強制執行的 AA 級成功準則。]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex：數位營運韌性法案") ⧉。[安全姿態所對應的資通訊技術風險管理與韌性條款。]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA：v1.0 規格") ⧉。[於 1.0 版設定為可驗證第 3 級證明目標的建置來源證明框架。]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja：適用於 Rust 的極簡 Jinja2 引擎") ⧉。[取代 Tera 並精簡遞移相依樹的輕量相依引擎。]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX：SBOM 規格 v1.5") ⧉。[每次建置皆產出、供供應鏈稽核使用的 SBOM 格式。]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex：歐洲無障礙法案") ⧉。[建置期 WCAG 門禁旨在滿足的無障礙義務。]
 
 *最後審閱於 2026 年 7 月。原始分析基於對 `static-site-generator` v0.0.41 程式碼的檢視；來源均已引用，未予重製。版本號與功能狀態變動迅速，重新發布前請對照儲存庫查證。以 CC-BY-4.0 授權。*

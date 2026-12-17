@@ -68,6 +68,7 @@ import _lang_registry as _lr
 from postbuild_lib._i18n import _all_active_non_en_langs
 from postbuild_lib.article_furniture import BASE_URL, PUBLIC
 from postbuild_lib.indexability import set_noindex
+from postbuild_lib.sitemap_index import child_paths
 
 # EN slug pairs: source page -> canonical target. Locale forks are derived
 # from the per-locale slug maps at run time.
@@ -76,7 +77,7 @@ REDIRECTS: dict[str, str] = {"papers": "research", "library": "topics"}
 # Article URLs that were published and no longer render. Unlike the static
 # pairs above, there is no source page left to convert: the build simply
 # stops emitting the old path, so the URL 404s. Each entry is materialised
-# from its target instead — see apply_article_redirects.
+# from its target instead: see apply_article_redirects.
 ARTICLE_REDIRECTS = Path(__file__).resolve().parents[3] / "_data" / "redirects" / "articles.json"
 
 _META_REFRESH_RE = re.compile(r'<meta\s+http-equiv="refresh"[^>]*>', re.IGNORECASE)
@@ -145,7 +146,8 @@ def _convert_page(page: Path, target: str) -> bool:
 
 def _purge_from_sitemaps(public: Path, redirect_urls: set[str]) -> int:
     """Remove ``<url>`` blocks whose ``<loc>`` is a redirect source from
-    every sitemap under ``public/``. Returns the number of entries
+    every root sitemap under ``public/`` and every child of the sitemap
+    index. Returns the number of entries
     removed."""
 
     def _norm(u: str) -> str:
@@ -156,7 +158,7 @@ def _purge_from_sitemaps(public: Path, redirect_urls: set[str]) -> int:
 
     wanted_gone = {_norm(u) for u in redirect_urls}
     removed = 0
-    for sm in public.glob("sitemap*.xml"):
+    for sm in [*public.glob("sitemap*.xml"), *child_paths(public)]:
         text = sm.read_text(encoding="utf-8")
 
         def repl(m: re.Match[str]) -> str:
@@ -203,8 +205,8 @@ def apply_article_redirects(public: Path = PUBLIC) -> int:
     The page is a copy of its target rather than a hand-rolled stub: nine
     validation gates walk every page in ``public/`` and only two exempt
     redirect pages, so a minimal stub would have to satisfy the other
-    seven on its own. Copying inherits the furniture they check —
-    ``inLanguage``, meta description, CSP hashes, WCAG landmarks — and
+    seven on its own. Copying inherits the furniture they check:
+    ``inLanguage``, meta description, CSP hashes, WCAG landmarks, and
     ``_convert_page`` then applies the redirect semantics on top.
 
     The copied JSON-LD keeps the target's ``url``/``@id``, which is what

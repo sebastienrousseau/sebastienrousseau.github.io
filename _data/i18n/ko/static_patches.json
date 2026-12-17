@@ -1,5 +1,5 @@
 {
-  "_comment": "Korean static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Korean static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -162,8 +162,8 @@
       ">완전 동형 암호가 은행·금융 서비스의 데이터 보안을 어떻게 혁신하며, 양자 시대의 위협으로부터 프라이버시를 보호하는지에 관한 분석.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">멀티모달 대규모 언어 모델에 관한 Apple MM1 논문의 분석 — 아키텍처, 사전 학습 전략, 신생 능력.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">멀티모달 대규모 언어 모델에 관한 Apple MM1 논문의 분석: 아키텍처, 사전 학습 전략, 신생 능력.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">양자 컴퓨팅은 금융 서비스의 암호 기반을 위협합니다. 결제 — 실시간부터 국경 간 정산까지 — 는 양자 컴퓨팅이 결국 무력화시킬 보호 수단에 의존하고 있습니다. 본 EPAA 백서는 산업이 지금 행동하여야 하는 이유를 제시합니다."
+      ">양자 컴퓨팅은 금융 서비스의 암호 기반을 위협합니다. 결제, 실시간부터 국경 간 정산까지, 는 양자 컴퓨팅이 결국 무력화시킬 보호 수단에 의존하고 있습니다. 본 EPAA 백서는 산업이 지금 행동하여야 하는 이유를 제시합니다."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>논문을 의뢰하거나 행사에서 강연을 요청할 수 있습니까\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>가능합니다 — 사전 선별을 거쳐 사안별로 검토합니다. 의뢰는 도매 결제, ISO 20022 이행, 금융 서비스용 포스트 양자 암호, 은행 업무 응용 AI를 다룹니다. 산업 컨퍼런스, 중앙은행 포럼, 규제 당국 라운드테이블 강연은 사안별로 검토합니다. <a href=\"/ko/munui/\">문의하기 양식</a>에 주제, 청중, 일정을 명확히 기재하여 주십시오.</p></section>"
+      "\\1<section class=\"qa-a\"><p>가능합니다: 사전 선별을 거쳐 사안별로 검토합니다. 의뢰는 도매 결제, ISO 20022 이행, 금융 서비스용 포스트 양자 암호, 은행 업무 응용 AI를 다룹니다. 산업 컨퍼런스, 중앙은행 포럼, 규제 당국 라운드테이블 강연은 사안별로 검토합니다. <a href=\"/ko/munui/\">문의하기 양식</a>에 주제, 청중, 일정을 명확히 기재하여 주십시오.</p></section>"
     ],
     [
       "(<summary[^>]*>새 간행물을 어떻게 구독합니까\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>새 기사와 연구 노트는 사이트의 <a href=\"/ko/rss.xml\">RSS 피드</a>와 뉴스레터 <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>를 통하여 우선적으로 안내드립니다. 포스트 양자 암호, 중앙은행 정책, 주요 결제망의 이행 로드맵을 다룹니다. 스팸은 발송하지 않습니다 — 새 소식만 전합니다.</p></section>"
+      "\\1<section class=\"qa-a\"><p>새 기사와 연구 노트는 사이트의 <a href=\"/ko/rss.xml\">RSS 피드</a>와 뉴스레터 <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>를 통하여 우선적으로 안내드립니다. 포스트 양자 암호, 중앙은행 정책, 주요 결제망의 이행 로드맵을 다룹니다. 스팸은 발송하지 않습니다: 새 소식만 전합니다.</p></section>"
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",

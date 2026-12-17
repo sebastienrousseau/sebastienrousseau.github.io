@@ -10,7 +10,7 @@ to the English article, a share URL whose title truncates at the first
 ampersand, or a section that renders an empty shell instead of nothing.
 
 The empty-input contract is tested for every component, because an empty
-<section> with a heading and no content is worse than an absent section — it
+<section> with a heading and no content is worse than an absent section: it
 looks like missing data rather than data that does not apply.
 """
 
@@ -57,7 +57,7 @@ def test_esc_escapes_quotes_because_output_lands_in_attributes() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Related-article hrefs — the locale trap
+# Related-article hrefs: the locale trap
 # ---------------------------------------------------------------------------
 
 
@@ -200,7 +200,7 @@ def test_list_section_renders_one_item_per_entry() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Rail links — ordering and safety
+# Rail links: ordering and safety
 # ---------------------------------------------------------------------------
 
 
@@ -321,7 +321,7 @@ def test_share_rail_and_side_panel_take_their_labels_from_the_locale() -> None:
 
 
 def test_stage_no_pads_to_two_digits() -> None:
-    assert "01 — " in csc._stage_no(1, "The problem")
+    assert "01 · " in csc._stage_no(1, "The problem")
 
 
 def test_stage_no_uppercases_the_label() -> None:

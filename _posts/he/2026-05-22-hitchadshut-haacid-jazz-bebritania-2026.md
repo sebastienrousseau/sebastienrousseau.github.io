@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 22, 2026"
-description: "האסיד ג'אז הבריטי מתחדש ב-2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet ופסטיבל Mostly Jazz Funk & Soul פעילים בו-זמנית."
+description: "האסיד ג'אז הבריטי מתחדש ב-2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet ופסטיבל Mostly Jazz Funk & Soul פעילים בו-זמנית."
 format-detection: "telephone=no"
 hreflang: "he"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "אסיד ג'אז בריטי 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, רוני סקוט'ס, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, תחייה של ג'אז בריטי, ג'אז-פאנק, סול-ג'אז, קונצרטי ג'אז בלונדון"
 language: "he"
-excerpt: "תחיית האסיד ג'אז הבריטי ב-2026 אינה נוסטלגיה — מדובר במערכת אקולוגית חיה שבה Acid Jazz Records, אמני הגל הראשון, פסטיבלי ג'אז-פאנק ומוזיקאים צעירים מוכווני גרוב פעילים בו-זמנית."
+excerpt: "תחיית האסיד ג'אז הבריטי ב-2026 אינה נוסטלגיה: מדובר במערכת אקולוגית חיה שבה Acid Jazz Records, אמני הגל הראשון, פסטיבלי ג'אז-פאנק ומוזיקאים צעירים מוכווני גרוב פעילים בו-זמנית."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "he_IL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "התחדשות האסיד ג'אז הבריטי של 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, פסטיבל Mostly Jazz Funk & Soul וג'אז בריטי בהנעת גרוב."
+item_description: "התחדשות האסיד ג'אז הבריטי של 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, פסטיבל Mostly Jazz Funk & Soul וג'אז בריטי בהנעת גרוב."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "התחדשות האסיד ג'אז הבריטי של 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, פסטיבל Mostly Jazz Funk & Soul וג'אז בריטי בהנעת גרוב."
+twitter_description: "התחדשות האסיד ג'אז הבריטי של 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, פסטיבל Mostly Jazz Funk & Soul וג'אז בריטי בהנעת גרוב."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "לוגו של סבסטיאן רוסו"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר">
-<p class="post-lead-tldr"><strong>בקצרה.</strong> תחיית האסיד ג'אז הבריטי ב-2026 אינה נוסטלגיה — מדובר במערכת אקולוגית חיה שבה Acid Jazz Records, אמני הגל הראשון, פסטיבלי ג'אז-פאנק ומוזיקאים צעירים מוכווני גרוב פעילים בו-זמנית.</p>
+<p class="post-lead-tldr"><strong>בקצרה.</strong> תחיית האסיד ג'אז הבריטי ב-2026 אינה נוסטלגיה: מדובר במערכת אקולוגית חיה שבה Acid Jazz Records, אמני הגל הראשון, פסטיבלי ג'אז-פאנק ומוזיקאים צעירים מוכווני גרוב פעילים בו-זמנית.</p>
 <p class="post-lead-heading"><strong>נקודות מפתח</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>לייבל.</strong> קומפילציית Bandcamp של Acid Jazz Records לשנת 2026 כוללת את Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine ו-Mama Terra.</li>
@@ -100,14 +100,14 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-התחדשות האסיד ג'אז הבריטי ב-2026 אינה פריט מוזיאוני נוסטלגי. מדובר במערכת אקולוגית חיה שבה אמני מורשת, לייבלים עצמאיים, פסטיבלי ג'אז-פאנק, תרבות עוגב המונד, זמרי סול-ג'אז, אספני ויניל ומוזיקאי ג'אז בריטים צעירים יותר מתכנסים שוב סביב הגרוב. קומפילציית Bandcamp של Acid Jazz Records לשנת 2026 מציגה את Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine ו-Mama Terra — אות לכך שהלייבל ממשיך לאצור את הגשר בין זיכרון הקטלוג לבין הטעם העכשווי ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
+התחדשות האסיד ג'אז הבריטי ב-2026 אינה פריט מוזיאוני נוסטלגי. מדובר במערכת אקולוגית חיה שבה אמני מורשת, לייבלים עצמאיים, פסטיבלי ג'אז-פאנק, תרבות עוגב המונד, זמרי סול-ג'אז, אספני ויניל ומוזיקאי ג'אז בריטים צעירים יותר מתכנסים שוב סביב הגרוב. קומפילציית Bandcamp של Acid Jazz Records לשנת 2026 מציגה את Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine ו-Mama Terra: אות לכך שהלייבל ממשיך לאצור את הגשר בין זיכרון הקטלוג לבין הטעם העכשווי ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
 
 ---
 
 > **סיכום מנהלים / נקודות מפתח**
 >
 > - **Acid Jazz Records נותר עוגן תרבותי פעיל.** קומפילציית 2026 שלו כוללת את Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine ו-Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot מחזירים את השפה המקורית של הלייבל לתרבות ההוצאות.** Presto Music מציינת את *Smokin' Aces* של Bangs & Talbot כהוצאת Acid Jazz מ-23 בינואר 2026, המאחדת מחדש את חלוץ האסיד ג'אז Chris Bangs ואת הקלידן Mick Talbot עם גרוב, פאנק, סול וצלילי פיוז'ן גלובלי ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+> - **Bangs & Talbot מחזירים את השפה המקורית של הלייבל לתרבות ההוצאות.** Presto Music מציינת את *Smokin' Aces* של Bangs & Talbot כהוצאת Acid Jazz מ-23 בינואר 2026, המאחדת מחדש את חלוץ האסיד ג'אז Chris Bangs ואת הקלידן Mick Talbot עם גרוב, פאנק, סול וצלילי פיוז'ן גלובלי ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 > - **The Brand New Heavies ו-Galliano חזרו לפני קהל בריטי.** The Glasshouse מציין את The Brand New Heavies עם האורחים המיוחדים Galliano ב-Sage One ב-18 במרץ 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")).
 > - **The James Taylor Quartet נותר נקודת הייחוס החיה בהנעת עוגב המונד.** Songkick מציינת את JTQ ברוני סקוט'ס ב-30 במאי 2026 ומתארת את הלהקה כמרכזית לאסיד ג'אז הפאנקי ולתחייה של Hammond B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott's")).
 > - **תכנות פסטיבלים שומר על ג'אז-פאנק וסול במרחב הציבורי.** פסטיבל Mostly Jazz Funk & Soul מתקיים ב-10–12 ביולי 2026 בפארק מוזלי עם אמנים כולל Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls ו-Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -117,7 +117,7 @@ site_software: "Static Site Generator, Rust"
 
 ## מדוע האסיד ג'אז מרגיש עכשווי שוב
 
-האסיד ג'אז היה תמיד צורה היברידית. הוא נשא בתוכו הרמוניה ג'אזית, ריתמוס פאנקי, ווקאלי סול, תרבות דגימה היפ-הופית, סגנון מוד, לוגיקת DJ מועדוני, חום עוגב המונד ופרגמטיות של רחבת הריקוד. זה הופך אותו לתואם במיוחד לאקלים ההופעות החיות של 2026, שבו הקהל רוצה שליטה מוזיקלית — אך גם רוצה תנועה.
+האסיד ג'אז היה תמיד צורה היברידית. הוא נשא בתוכו הרמוניה ג'אזית, ריתמוס פאנקי, ווקאלי סול, תרבות דגימה היפ-הופית, סגנון מוד, לוגיקת DJ מועדוני, חום עוגב המונד ופרגמטיות של רחבת הריקוד. זה הופך אותו לתואם במיוחד לאקלים ההופעות החיות של 2026, שבו הקהל רוצה שליטה מוזיקלית: אך גם רוצה תנועה.
 
 ההתחדשות, אם כן, אינה תחייה נקייה. היא הפעלה מחדש של שיטה: לקחת ג'אז ברצינות מבלי להפוך אותו לסטטי, לקחת גרוב ברצינות מבלי לדלל אותו, ולתת לתרבות המועדונים ולשליטה המוזיקלית האינסטרומנטלית לדבר אחד עם השני.
 
@@ -131,9 +131,9 @@ site_software: "Static Site Generator, Rust"
 
 ### 2. Bangs & Talbot מציגים את הטיעון האולפני
 
-Presto Music מדגישה את *Smokin' Aces* של Bangs & Talbot כהוצאת Acid Jazz מ-23 בינואר 2026, ומתארת אותה כאיחוד מחדש של Chris Bangs ו-Mick Talbot עם גרוב, פאנק, סול וצבעי פיוז'ן מאירופה, אפריקה, אסיה ואמריקה ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Presto Music מדגישה את *Smokin' Aces* של Bangs & Talbot כהוצאת Acid Jazz מ-23 בינואר 2026, ומתארת אותה כאיחוד מחדש של Chris Bangs ו-Mick Talbot עם גרוב, פאנק, סול וצבעי פיוז'ן מאירופה, אפריקה, אסיה ואמריקה ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
-זה משמעותי מפני שהתחדשות האסיד ג'אז זקוקה לתוצרי אולפן חדשים — לא רק לסיבובי יובל. הוצאה כמו *Smokin' Aces* מספרת לקהל שהצליל עדיין ניתן לחיבור, עיבוד, הקלטה וניהול קולקטיב כיום.
+זה משמעותי מפני שהתחדשות האסיד ג'אז זקוקה לתוצרי אולפן חדשים: לא רק לסיבובי יובל. הוצאה כמו *Smokin' Aces* מספרת לקהל שהצליל עדיין ניתן לחיבור, עיבוד, הקלטה וניהול קולקטיב כיום.
 
 ### 3. מעגל ההופעות החיות נושא את הסיפור
 
@@ -155,7 +155,7 @@ The Brand New Heavies נותרים נקודת ייחוס מרכזית מפני �
 
 ### Galliano
 
-נוכחותו של Galliano חשובה מפני שהלהקה מייצגת את האסיד ג'אז כתרבות מועדונים לונדונית — לא רק ג'אז-פאנק אינסטרומנטלי. בהקשר של 2026, הצד הזה בסיפור מתחבר באופן טבעי למילה המדוברת, ברוקן ביט, ניאו-סול ותכנות הופעות בהובלת DJ.
+נוכחותו של Galliano חשובה מפני שהלהקה מייצגת את האסיד ג'אז כתרבות מועדונים לונדונית: לא רק ג'אז-פאנק אינסטרומנטלי. בהקשר של 2026, הצד הזה בסיפור מתחבר באופן טבעי למילה המדוברת, ברוקן ביט, ניאו-סול ותכנות הופעות בהובלת DJ.
 
 ### The James Taylor Quartet
 
@@ -163,7 +163,7 @@ The Brand New Heavies נותרים נקודת ייחוס מרכזית מפני �
 
 ### Bangs & Talbot
 
-Chris Bangs ו-Mick Talbot נושאים שושלת עמוקה. *Smokin' Aces* חשובה מפני שהיא ממסגרת את האסיד ג'אז כשפה קומפוזיציונית ועיבודית שעדיין מסוגלת לספוג השפעות בינלאומיות ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Chris Bangs ו-Mick Talbot נושאים שושלת עמוקה. *Smokin' Aces* חשובה מפני שהיא ממסגרת את האסיד ג'אז כשפה קומפוזיציונית ועיבודית שעדיין מסוגלת לספוג השפעות בינלאומיות ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 ### Mama Terra ומסלול הלייבל החדש
 
@@ -191,7 +191,7 @@ Chris Bangs ו-Mick Talbot נושאים שושלת עמוקה. *Smokin' Aces* ח
 
 ### מפיקים ומקומות הופעות
 
-ההזדמנות היא תכנות בין-דורי. שלבו אמני מורשת עם מוזיקאי ג'אז-סול, ברוקן ביט ופאנק חדשים יותר. החזירו DJים לחדר. תנו לקהל לשמוע את הרצף — לא מחווה.
+ההזדמנות היא תכנות בין-דורי. שלבו אמני מורשת עם מוזיקאי ג'אז-סול, ברוקן ביט ופאנק חדשים יותר. החזירו DJים לחדר. תנו לקהל לשמוע את הרצף: לא מחווה.
 
 ### אספנים וכותבים
 
@@ -219,12 +219,12 @@ The Brand New Heavies עם Galliano ב-The Glasshouse ו-The James Taylor Quarte
 
 **כיצד מתחברת סצנת הג'אז הבריטי הרחבה יותר?**
 
-הקשר הוא הגרוב — לא תיוג ז'אנרי מדויק. פסטיבלים כמו Mostly Jazz Funk & Soul מתכנתים ג'אז, פאנק, סול, דאב ואמנים סמוכי-מועדונים יחד, דבר המשקף את ההיגיון ההיברידי המקורי של האסיד ג'אז ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival")).
+הקשר הוא הגרוב: לא תיוג ז'אנרי מדויק. פסטיבלים כמו Mostly Jazz Funk & Soul מתכנתים ג'אז, פאנק, סול, דאב ואמנים סמוכי-מועדונים יחד, דבר המשקף את ההיגיון ההיברידי המקורי של האסיד ג'אז ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival")).
 
 ## מקורות
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [הוצאות ג'אז קרובות — 2 בינואר 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
+- Presto Music, (2026). [הוצאות ג'אז קרובות: 2 בינואר 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet במועדון הג'אז של רוני סקוט'ס ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [פסטיבל Mostly Jazz Funk & Soul 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "음성 비서와 노트북을 사용하는 사무직 직원 — pacs.008 자동화가 프로그램으로 다룰 수 있게 만드는 구조화된 기계 판독 가능 은행 간 결제 메시지를 상징"
+banner_alt: "음성 비서와 노트북을 사용하는 사무직 직원: pacs.008 자동화가 프로그램으로 다룰 수 있게 만드는 구조화된 기계 판독 가능 은행 간 결제 메시지를 상징"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 감사 가능하고 스키마 검증된 Python 파이프라인을 통해 레거시 금융 데이터와 구조화된 은행 간 메시징 사이의 간극을 메웁니다.
 
-이 글의 오픈 소스 기준점은 [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — 오픈 소스 Python 라이브러리")입니다. 이 저장소는 ISO 20022 pacs.008 FI-to-FI 고객 신용 이체 XML 메시지를 자동화하는 Python 라이브러리로 자리 잡고 있습니다.
+이 글의 오픈 소스 기준점은 [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: 오픈 소스 Python 라이브러리")입니다. 이 저장소는 ISO 20022 pacs.008 FI-to-FI 고객 신용 이체 XML 메시지를 자동화하는 Python 라이브러리로 자리 잡고 있습니다.
 
 ## 왜 이 오픈 소스 프로젝트가 2026년에 중요한가
 
@@ -204,7 +204,7 @@ pacs008 라이브러리는 절연된 검증 및 생성 엔진으로 설계되어
 
 ## 경계가 명확한 은행 간 파이프라인 설계
 
-은행 간 청산에서 주요 취약점은 "통제되지 않은 일괄 생성" — 명확한 경계의 검증 루프 없이 파일을 만들어 내는 것입니다. pacs008은 엄격히 통제된 다단계 거래 파이프라인 내부의 핵심 검증 엔진으로 동작하도록 설계되었습니다.
+은행 간 청산에서 주요 취약점은 "통제되지 않은 일괄 생성": 명확한 경계의 검증 루프 없이 파일을 만들어 내는 것입니다. pacs008은 엄격히 통제된 다단계 거래 파이프라인 내부의 핵심 검증 엔진으로 동작하도록 설계되었습니다.
 
 아래 운영 흐름은 원시 거래 데이터가 pacs008 파이프라인을 통과해 BAH 봉투로 래핑된 암호학적으로 안전하고 스키마 컴플라이언트한 pacs.008 파일을 생성하는 과정을 보여 줍니다.
 
@@ -297,9 +297,9 @@ pacs008은 ISO 7064 Modulo 97-10 체크섬 계산을 사용한 Bank Identifier C
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">관련 읽을거리</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="2026년 글로벌 대규모 결제: ISO 20022, RTGS 재편, 상호운용성의 경제학" tabindex="-1"><img alt="2026년 글로벌 대규모 결제 아키텍처 지도 — ISO 20022, RTGS 재편, 국경 간 결제 통로, 유동성 윈도, DLT 결제 시범 사업을 보여 줌" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">2026년 글로벌 대규모 결제: ISO 20022, RTGS 재편, 상호운용성의 경제학</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="결제의 운영체제로서의 AI: 2026년 사기 탐지, 라우팅, 회복력, 컴플라이언스" tabindex="-1"><img alt="AI 결제 운영체제 다이어그램 — 사기 스코어링, 멀티 레일 라우팅, 유동성 예측, ISO 20022 데이터, 컴플라이언스 스크리닝, 예외 수리를 보여 줌" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">결제의 운영체제로서의 AI: 2026년 사기 탐지, 라우팅, 회복력, 컴플라이언스</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="2026년 11월 pacs.008 구조화 주소 마감일: 6개월 관점" tabindex="-1"><img alt="ISO 20022 pacs.008 구조화 주소 다이어그램 — 국경 간 결제 메시지 필드, TwnNm과 Ctry 강조" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">2026년 11월 pacs.008 구조화 주소 마감일: 6개월 관점</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="2026년 글로벌 대규모 결제: ISO 20022, RTGS 재편, 상호운용성의 경제학" tabindex="-1"><img alt="2026년 글로벌 대규모 결제 아키텍처 지도, ISO 20022, RTGS 재편, 국경 간 결제 통로, 유동성 윈도, DLT 결제 시범 사업을 보여 줌" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">2026년 글로벌 대규모 결제: ISO 20022, RTGS 재편, 상호운용성의 경제학</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="결제의 운영체제로서의 AI: 2026년 사기 탐지, 라우팅, 회복력, 컴플라이언스" tabindex="-1"><img alt="AI 결제 운영체제 다이어그램, 사기 스코어링, 멀티 레일 라우팅, 유동성 예측, ISO 20022 데이터, 컴플라이언스 스크리닝, 예외 수리를 보여 줌" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">결제의 운영체제로서의 AI: 2026년 사기 탐지, 라우팅, 회복력, 컴플라이언스</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="2026년 11월 pacs.008 구조화 주소 마감일: 6개월 관점" tabindex="-1"><img alt="ISO 20022 pacs.008 구조화 주소 다이어그램: 국경 간 결제 메시지 필드, TwnNm과 Ctry 강조" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">2026년 11월 pacs.008 구조화 주소 마감일: 6개월 관점</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

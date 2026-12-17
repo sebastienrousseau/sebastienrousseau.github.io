@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "夜间的现代金融办公场景——象征 BankStatementParser 从 CAMT、pain.001、MT940、OFX、CSV 与扫描 PDF 中构建的统一交易智能"
+banner_alt: "夜间的现代金融办公场景：象征 BankStatementParser 从 CAMT、pain.001、MT940、OFX、CSV 与扫描 PDF 中构建的统一交易智能"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Sebastien Rousseau 标志"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser 与交易智能"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser 是一套开源 Python 工具包，把 CAMT、pain.001、MT940、OFX/QFX、CSV 与扫描 PDF 整合为财资可审计的统一交易模型——确定性解析、LLM回退、OCR、余额验证与审查。"
+excerpt: "BankStatementParser 是一套开源 Python 工具包，把 CAMT、pain.001、MT940、OFX/QFX、CSV 与扫描 PDF 整合为财资可审计的统一交易模型：确定性解析、LLM回退、OCR、余额验证与审查。"
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>银行对账单是运营证据——但它们以 CAMT、pain.001、MT940、OFX/QFX、CSV、原生 PDF 与扫描 PDF 抵达，每种格式都有自身的特殊性。BankStatementParser 是一套开源 Python 工具包，把这些来源汇聚为单一可审计的交易模型：确定性 ISO 20022 解析器、面向杂乱 PDF 的 LLM回退、面向扫描件的 OCR、余额验证、分类，以及财资真正能用的交互式审查模式。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>银行对账单是运营证据：但它们以 CAMT、pain.001、MT940、OFX/QFX、CSV、原生 PDF 与扫描 PDF 抵达，每种格式都有自身的特殊性。BankStatementParser 是一套开源 Python 工具包，把这些来源汇聚为单一可审计的交易模型：确定性 ISO 20022 解析器、面向杂乱 PDF 的 LLM回退、面向扫描件的 OCR、余额验证、分类，以及财资真正能用的交互式审查模式。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>统一交易模型才是产品。</strong>解析是手段；对账、预测与审计才是目的。</li>
   <li><strong>确定性优先，AI 居次。</strong>结构化格式以规则解析；只有杂乱 PDF 才走 LLM/OCR 回退。</li>
-  <li><strong>余额验证是信任门。</strong>期初 + sum(变动) = 期末——否则文件被拒收，而不是悄然入账。</li>
+  <li><strong>余额验证是信任门。</strong>期初 + sum(变动) = 期末：否则文件被拒收，而不是悄然入账。</li>
   <li><strong>分类是工作流，不是模型。</strong>规则、建议与人工审查胜过不透明的端到端分类。</li>
   <li><strong>开源即审计链路。</strong>财资与风险可以查验每一条解析规则、每一次回退、每一段提示。</li>
 </ul>
@@ -159,7 +159,7 @@ bankstatementparser 应在这一视角下被理解。它不仅是一个仓库，
 
 ### 对银行技术负责人
 
-问题在于该项目能否把战略压力转化为可执行的架构。当仓库为团队提供可检视的具体内容——接口、配置、测试、安全边界、部署假设与失败模式——价值最为突出。
+问题在于该项目能否把战略压力转化为可执行的架构。当仓库为团队提供可检视的具体内容（接口、配置、测试、安全边界、部署假设与失败模式）价值最为突出。
 
 ### 对安全与风险团队
 
@@ -171,7 +171,7 @@ bankstatementparser 应在这一视角下被理解。它不仅是一个仓库，
 
 ### 对贡献者
 
-机会在于：在真正机构需要保证的地方加固项目——文档、示例、一致性测试、CI 加固、威胁模型、性能画像、可访问性检查与集成指南。
+机会在于：在真正机构需要保证的地方加固项目：文档、示例、一致性测试、CI 加固、威胁模型、性能画像、可访问性检查与集成指南。
 
 ## 结论
 

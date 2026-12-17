@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "พนักงานออฟฟิศพร้อมผู้ช่วยเสียงและแล็ปท็อป — สื่อถึงข้อความการชำระเงินระหว่างธนาคารที่มีโครงสร้างและเครื่องอ่านได้ ซึ่งระบบอัตโนมัติ pacs.008 ทำให้เขียนโปรแกรมได้"
+banner_alt: "พนักงานออฟฟิศพร้อมผู้ช่วยเสียงและแล็ปท็อป: สื่อถึงข้อความการชำระเงินระหว่างธนาคารที่มีโครงสร้างและเครื่องอ่านได้ ซึ่งระบบอัตโนมัติ pacs.008 ทำให้เขียนโปรแกรมได้"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© ลิขสิทธิ์ 2025 - 2026 - Sebastien Rousseau สงวนลิขสิทธิ์"
 date: "June 15, 2026"
-description: "Pacs008 คือไลบรารี Python โอเพนซอร์สที่อัตโนมัติการสร้างและตรวจสอบข้อความ ISO 20022 pacs.008 FI-to-FI การโอนเครดิตลูกค้า — ที่อยู่แบบมีโครงสร้าง การห่อ BAH head.001 ตรวจสอบเช็คซัม BIC/LEI/IBAN ติดตาม UETR ผ่าน OpenTelemetry — สร้างขึ้นเพื่อรองรับ SWIFT cutover พฤศจิกายน 2569"
+description: "Pacs008 คือไลบรารี Python โอเพนซอร์สที่อัตโนมัติการสร้างและตรวจสอบข้อความ ISO 20022 pacs.008 FI-to-FI การโอนเครดิตลูกค้า: ที่อยู่แบบมีโครงสร้าง การห่อ BAH head.001 ตรวจสอบเช็คซัม BIC/LEI/IBAN ติดตาม UETR ผ่าน OpenTelemetry: สร้างขึ้นเพื่อรองรับ SWIFT cutover พฤศจิกายน 2569"
 format-detection: "telephone=no"
 hreflang: "th"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "ระบบอัตโนมัติ pacs.008 สำหรับยุค ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 คือชุดเครื่องมือ Python โอเพนซอร์สที่ทำให้ข้อความ ISO 20022 FI-to-FI การโอนเครดิตลูกค้าสามารถเขียนโปรแกรมได้ — ที่อยู่แบบมีโครงสร้าง การตรวจสอบ การจัดเส้นทาง ฮุกการปฏิบัติตามกฎ และกำหนดเวลา SWIFT พฤศจิกายน 2569 ถูกฝังเป็นค่าตั้งต้น"
+excerpt: "pacs008 คือชุดเครื่องมือ Python โอเพนซอร์สที่ทำให้ข้อความ ISO 20022 FI-to-FI การโอนเครดิตลูกค้าสามารถเขียนโปรแกรมได้: ที่อยู่แบบมีโครงสร้าง การตรวจสอบ การจัดเส้นทาง ฮุกการปฏิบัติตามกฎ และกำหนดเวลา SWIFT พฤศจิกายน 2569 ถูกฝังเป็นค่าตั้งต้น"
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 เชื่อมช่องว่างระหว่างข้อมูลทางการเงินเดิมกับข้อความระหว่างธนาคารแบบมีโครงสร้าง ผ่านท่อส่ง Python ที่ตรวจสอบสคีมาได้และมีร่องรอยการตรวจสอบ
 
-จุดอ้างอิงโอเพนซอร์สของบทความนี้คือ [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — ไลบรารี Python โอเพนซอร์ส") ที่เก็บโค้ดถูกวางตำแหน่งเป็นไลบรารี Python สำหรับอัตโนมัติข้อความ XML ISO 20022 pacs.008 FI-to-FI การโอนเครดิตลูกค้า
+จุดอ้างอิงโอเพนซอร์สของบทความนี้คือ [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: ไลบรารี Python โอเพนซอร์ส") ที่เก็บโค้ดถูกวางตำแหน่งเป็นไลบรารี Python สำหรับอัตโนมัติข้อความ XML ISO 20022 pacs.008 FI-to-FI การโอนเครดิตลูกค้า
 
 ## ทำไมโครงการโอเพนซอร์สนี้ถึงสำคัญในปี 2569
 
@@ -202,7 +202,7 @@ ISO 20022 ด้วยมือจะเบี่ยงออกจากสั�
 
 ## การออกแบบท่อส่งระหว่างธนาคารแบบมีขอบเขต
 
-จุดอ่อนสำคัญในการชำระบัญชีระหว่างธนาคารคือ "การสร้าง batch ที่ไม่ควบคุม" — การสร้างไฟล์โดยไม่มีลูปการตรวจสอบที่ชัดเจนและมีขอบเขต Pacs008 ถูกออกแบบให้ทำงานเป็นเครื่องยนต์การตรวจสอบหลักภายในท่อส่งธุรกรรมหลายขั้นตอนที่ควบคุมอย่างเข้มงวด
+จุดอ่อนสำคัญในการชำระบัญชีระหว่างธนาคารคือ "การสร้าง batch ที่ไม่ควบคุม": การสร้างไฟล์โดยไม่มีลูปการตรวจสอบที่ชัดเจนและมีขอบเขต Pacs008 ถูกออกแบบให้ทำงานเป็นเครื่องยนต์การตรวจสอบหลักภายในท่อส่งธุรกรรมหลายขั้นตอนที่ควบคุมอย่างเข้มงวด
 
 ขั้นตอนการดำเนินงานด้านล่างแสดงวิธีที่ข้อมูลธุรกรรมดิบส่งผ่านท่อ pacs008 เพื่อสร้างไฟล์ pacs.008 ที่ปลอดภัยเชิงรหัสลับและสอดคล้องกับสคีมา ห่อใน envelope BAH:
 
@@ -297,7 +297,7 @@ Pacs008 มาพร้อมตัวตรวจสอบในตัวสำ
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="การชำระเงินขายส่งระดับโลกในปี 2569: ISO 20022, การฟื้นฟู RTGS และเศรษฐศาสตร์ของการทำงานร่วมกัน" tabindex="-1"><img alt="แผนผังสถาปัตยกรรมการชำระเงินขายส่งระดับโลกสำหรับปี 2569 แสดง ISO 20022 การฟื้นฟู RTGS คอร์ริดอร์ข้ามพรมแดน หน้าต่างสภาพคล่อง และโครงการนำร่องการชำระบัญชี DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">การชำระเงินขายส่งระดับโลกในปี 2569: ISO 20022, การฟื้นฟู RTGS และเศรษฐศาสตร์ของการทำงานร่วมกัน</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI ในฐานะระบบปฏิบัติการของการชำระเงิน: การทุจริต การจัดเส้นทาง ความยืดหยุ่น และการปฏิบัติตามกฎในปี 2569" tabindex="-1"><img alt="แผนภาพระบบปฏิบัติการการชำระเงิน AI แสดงการให้คะแนนการทุจริต การจัดเส้นทางหลายราง การคาดการณ์สภาพคล่อง ข้อมูล ISO 20022 การคัดกรองการปฏิบัติตามกฎ และการซ่อมแซมข้อยกเว้น" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI ในฐานะระบบปฏิบัติการของการชำระเงิน: การทุจริต การจัดเส้นทาง ความยืดหยุ่น และการปฏิบัติตามกฎในปี 2569</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="กำหนดเวลาที่อยู่แบบมีโครงสร้างของ pacs.008 พฤศจิกายน 2569: มุมมองหกเดือน" tabindex="-1"><img alt="แผนภาพที่อยู่แบบมีโครงสร้างของ ISO 20022 pacs.008 — ฟิลด์ข้อความการชำระเงินข้ามพรมแดนพร้อม TwnNm และ Ctry ที่ถูกเน้น" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">กำหนดเวลาที่อยู่แบบมีโครงสร้างของ pacs.008 พฤศจิกายน 2569: มุมมองหกเดือน</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="กำหนดเวลาที่อยู่แบบมีโครงสร้างของ pacs.008 พฤศจิกายน 2569: มุมมองหกเดือน" tabindex="-1"><img alt="แผนภาพที่อยู่แบบมีโครงสร้างของ ISO 20022 pacs.008: ฟิลด์ข้อความการชำระเงินข้ามพรมแดนพร้อม TwnNm และ Ctry ที่ถูกเน้น" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">กำหนดเวลาที่อยู่แบบมีโครงสร้างของ pacs.008 พฤศจิกายน 2569: มุมมองหกเดือน</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

@@ -33,7 +33,7 @@ _HREF_RE = re.compile(r'href=["\']?([^"\'\s>]+)', re.IGNORECASE)
 _CONTENT_RE = re.compile(r'content=["\']?([^"\'\s>]+)', re.IGNORECASE)
 # Redirect pages (legacy URLs converted by postbuild_lib.redirects, e.g.
 # /papers/ -> /research/) carry an instant meta refresh and canonicalise to
-# their TARGET, not to themselves — that is the whole point of the page.
+# their TARGET, not to themselves: that is the whole point of the page.
 _META_REFRESH_RE = re.compile(
     r'<meta\s+http-equiv=["\']?refresh["\']?[^>]*content=["\']?\s*0;\s*url=([^"\'>\s]+)',
     re.IGNORECASE,
@@ -50,7 +50,7 @@ def _expected(page: Path) -> str:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
 
     bad: list[str] = []
@@ -91,7 +91,7 @@ def main() -> int:
             print(f"  …and {len(bad) - 30} more", file=sys.stderr)
         return 1
 
-    print(f"ok: canonical / og:url consistent — {scanned} pages checked")
+    print(f"ok: canonical / og:url consistent, {scanned} pages checked")
     return 0
 
 

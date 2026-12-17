@@ -12,7 +12,7 @@ keywords: "CRYSTALS-Kyber, post-quantum, NIST, lattice, KEM, क्रिप्�
 
 ![क्वांटम कंप्यूटर की डिजिटल कल्पना](https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** CRYSTALS-Kyber: NIST द्वारा मानकीकरण के लिए चयनित लैटिस-आधारित पोस्ट-क्वांटम कुंजी-समायोजन-तंत्र। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** CRYSTALS-Kyber: NIST द्वारा मानकीकरण के लिए चयनित लैटिस-आधारित पोस्ट-क्वांटम कुंजी-समायोजन-तंत्र। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -145,7 +145,7 @@ En एक panorama जहाँ वह ciberseguridad नहीं है solo �
 
 - **Eficiencia operativa और rentabilidad**: वे tamaños का कुंजी compactos और वे algoritmos eficientes का `CRYSTALS-Kyber` conducen को ahorros sustanciales का coste. Comparado के साथ वे algoritmos tradicionales, `CRYSTALS-Kyber` reduce वे necesidades का almacenamiento hasta में एक 50 % और वह consumo का ancho का banda hasta में एक 30 %, generando ahorros significativos के लिए वे वित्तीय संस्थान के साथ grandes volúmenes का डेटा.
 
-- **Alineación normativa और gestión का जोखिम**: के साथ कई organismos reguladores —बीच ellos वह NIST और वह European Union Agency for Cybersecurity (ENISA)— recomendando activamente वह adopción का समाधान क्रिप्टोग्राफिक resistentes को lo क्वांटम, वे adoptantes tempranos का `CRYSTALS-Kyber` estarán bien posicionados के लिए cumplir वे futuras exigencias normativas और mitigar वे जोखिम jurídicos potenciales.
+- **Alineación normativa और gestión का जोखिम**: के साथ कई organismos reguladores, बीच ellos वह NIST और वह European Union Agency for Cybersecurity (ENISA), recomendando activamente वह adopción का समाधान क्रिप्टोग्राफिक resistentes को lo क्वांटम, वे adoptantes tempranos का `CRYSTALS-Kyber` estarán bien posicionados के लिए cumplir वे futuras exigencias normativas और mitigar वे जोखिम jurídicos potenciales.
 
 - **Reforzar वह विश्वास के cliente और वह reputación institucional**: वित्तीय संस्थान का पहला nivel जैसे Barclays और Deutsche Bank हैं adoptado `CRYSTALS-Kyber` के लिए proteger वे डेटा का ग्राहक और asegurar लेनदेन वित्तीय críticas. Este compromiso के साथ एक सुरक्षा avanzada नहीं solo है protegido को ये instituciones का potenciales ciberataques, sino जो भी है reforzado उसका reputación जैसे guardianes का विश्वास का वह जानकारी sensible.
 

@@ -166,7 +166,7 @@ keywords: "لایهٔ هماهنگ‌سازی پرداخت، FedNow در برا�
 
 - The Clearing House، (۲۰۲۶). [شبکهٔ RTP ⧉](https://www.theclearinghouse.org/payment-systems/rtp "TCH RTP").
 - Federal Reserve Financial Services، (۲۰۲۶). [سرویس FedNow ⧉](https://www.frbservices.org/financial-services/fednow "سرویس FedNow").
-- ISO 20022، (۲۰۲۴). [pacs.008.001.10 — تعریف پیام انتقال اعتباری مشتری FIToFI ⧉](https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive "کاتالوگ پیام‌های ISO 20022").
+- ISO 20022، (۲۰۲۴). [pacs.008.001.10: تعریف پیام انتقال اعتباری مشتری FIToFI ⧉](https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive "کاتالوگ پیام‌های ISO 20022").
 - NACHA، (۲۰۲۶). [قواعد و رهنمودهای عملیاتی ACH ⧉](https://www.nacha.org/rules "قواعد عملیاتی NACHA").
 - کمیتهٔ پرداخت‌ها و زیرساخت‌های بازار BIS، (۲۰۲۵). [پرداخت‌های سریع و آیندهٔ نظام مالی ⧉](https://www.bis.org/cpmi/publ/d228.htm "گزارش پرداخت‌های سریع CPMI").
 - Open Banking Limited، (۲۰۲۶). [مشخصات پرداخت‌های مکرر متغیر ⧉](https://www.openbanking.org.uk/glossary/variable-recurring-payment/ "Open Banking VRP").

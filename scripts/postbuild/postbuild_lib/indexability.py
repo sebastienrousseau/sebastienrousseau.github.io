@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 import _lang_registry as _lr
 from postbuild_lib._i18n import _all_active_non_en_langs
 from postbuild_lib.article_furniture import BASE_URL, PUBLIC
+from postbuild_lib.sitemap_index import child_paths
 
 # Static-page keys that are utility pages, not content. Locale slugs come
 # from each locale's slug map (``static`` section).
@@ -126,9 +127,10 @@ def is_indexable(loc: str, public: Path = PUBLIC) -> bool:
 
 
 def _sitemaps(public: Path) -> list[Path]:
-    """Root sitemaps plus the per-locale news sitemaps."""
+    """Root sitemaps, the per-locale news sitemaps, and the children of
+    the sitemap index (``sitemap_index.CHILD_DIR``)."""
     roots = sorted(public.glob("*sitemap*.xml"))
-    return roots + sorted(public.glob("*/news-sitemap.xml"))
+    return roots + sorted(public.glob("*/news-sitemap.xml")) + child_paths(public)
 
 
 def prune_sitemaps(public: Path = PUBLIC) -> int:

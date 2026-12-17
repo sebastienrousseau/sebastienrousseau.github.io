@@ -1,5 +1,5 @@
 {
-  "_comment": "Vietnamese takeaway-aside labels — Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
+  "_comment": "Vietnamese takeaway-aside labels: Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
   "Idea": "Ý tưởng",
   "Impact": "Tác động",
   "Incentives": "Khuyến khích",

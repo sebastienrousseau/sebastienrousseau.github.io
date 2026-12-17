@@ -1,7 +1,7 @@
 ---
 title: "ERC-20 टोकन-मानक"
 subtitle: "Ethereum पर इंटरऑपरेबल टोकन का साझा फ्रेमवर्क"
-description: "ERC-20: Ethereum पर टोकन के लिए मानक — टोकन कैसे जारी, अंतरित और परस्पर-संचालित होते हैं।"
+description: "ERC-20: Ethereum पर टोकन के लिए मानक, टोकन कैसे जारी, अंतरित और परस्पर-संचालित होते हैं।"
 date: "January 24, 2018"
 language: "hi-IN"
 locale: "hi_IN"
@@ -12,7 +12,7 @@ keywords: "ERC-20, Ethereum, token, ICO, smart contract, क्रिप्ट�
 
 ![Ethereum और टोकन की कलात्मक प्रस्तुति](https://cloudcdn.pro/stocks/images/m-ZzOa5G8hSPI.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** ERC-20: Ethereum पर टोकन के लिए मानक — टोकन कैसे जारी, अंतरित और परस्पर-संचालित होते हैं। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** ERC-20: Ethereum पर टोकन के लिए मानक (टोकन कैसे जारी, अंतरित और परस्पर-संचालित होते हैं। (DRAFT) मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

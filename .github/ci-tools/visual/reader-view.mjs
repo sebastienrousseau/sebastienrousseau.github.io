@@ -21,13 +21,13 @@ const base = process.argv[2] || 'http://127.0.0.1:8200';
 const MIN_RATIO = 0.75;
 // Forms, not prose: Reader View cannot run them, and does not offer to.
 const TOOLS = new Set(['/contact/', '/search/']);
-const PROFILE = new Set(['/', '/fr/', '/ar/', '/ja/']);
+const PROFILE = new Set(['/', '/fr/', '/ja/']);
 const paths = [
-  '/', '/fr/', '/ar/', '/ja/',
+  '/', '/fr/', '/ja/',
   '/about/', '/contact/', '/articles/', '/research/', '/projects/', '/speaking/',
   '/case-studies/', '/categories/culture/', '/tags/arts-culture/', '/topics/', '/privacy/', '/search/',
   '/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/',
-  '/ar/2026-05-22-tajaddud-alacid-jazz-fi-almamlaka-almuttahida/',
+  '/ja/2026-05-22-eikoku-acid-jazz-no-sasshin-2026/',
 ];
 
 function extract() {

@@ -19,7 +19,7 @@ keywords: "calcul quantique, cryptographie quantique-résistante, CRYSTALS-Kyber
 
 Dans mon article précédent, [Protéger les données à l'ère quantique ⧉][03], j'ai plongé dans la menace imminente du calcul quantique pour la sécurité numérique et examiné comment la cryptographie quantique-résistante (QRC) peut y répondre. Je vais maintenant explorer `CRYSTALS-Kyber`, un algorithme QRC révolutionnaire qui transforme le paysage de la sécurité.
 
-Les ordinateurs quantiques, avec leur capacité à effectuer certains calculs bien plus vite que les ordinateurs classiques, posent un risque significatif aux algorithmes de chiffrement actuels. Cela soulève des préoccupations sur la sécurité des informations sensibles — transactions financières, dossiers médicaux et communications personnelles.
+Les ordinateurs quantiques, avec leur capacité à effectuer certains calculs bien plus vite que les ordinateurs classiques, posent un risque significatif aux algorithmes de chiffrement actuels. Cela soulève des préoccupations sur la sécurité des informations sensibles : transactions financières, dossiers médicaux et communications personnelles.
 
 Pour atténuer cette menace, les cryptographes ont développé des algorithmes QRC, tels que `CRYSTALS-Kyber`. Cet algorithme est un mécanisme d'encapsulation de clés (KEM) conçu pour échanger de manière sécurisée des clés secrètes entre parties.
 
@@ -97,7 +97,7 @@ L'une des caractéristiques phares de `CRYSTALS-Kyber` est la taille de ses clé
 - **Kyber768** : niveau de sécurité de 192 bits, avec des tailles de clés de 2 400 octets pour les clés secrètes, 1 184 octets pour les clés publiques et 1 088 octets pour les cryptogrammes.
 - **Kyber1024** : niveau de sécurité de 256 bits, avec des tailles de clés de 3 168 octets pour les clés secrètes, 1 568 octets pour les clés publiques et 1 568 octets pour les cryptogrammes.
 
-Ces tailles relativement petites rendent `CRYSTALS-Kyber` attractif pour les appareils à ressources limitées — smartphones et appareils IoT. Elles réduisent aussi la bande passante requise pour transmettre les clés, ce qui peut être bénéfique pour les applications à connectivité réseau limitée.
+Ces tailles relativement petites rendent `CRYSTALS-Kyber` attractif pour les appareils à ressources limitées : smartphones et appareils IoT. Elles réduisent aussi la bande passante requise pour transmettre les clés, ce qui peut être bénéfique pour les applications à connectivité réseau limitée.
 
 #### Vitesse inébranlable : un phare dans le paysage financier rapide
 
@@ -135,7 +135,7 @@ Dans un paysage où la cybersécurité n'est pas seulement une nécessité mais 
 
 - **Efficacité opérationnelle et rentabilité** : les tailles de clé compactes et les algorithmes efficaces de `CRYSTALS-Kyber` conduisent à des économies de coûts substantielles. Comparé aux algorithmes traditionnels, `CRYSTALS-Kyber` réduit les besoins de stockage jusqu'à 50 % et la consommation de bande passante jusqu'à 30 %, produisant des économies significatives pour les institutions financières aux grands volumes de données.
 
-- **Alignement réglementaire et gestion des risques** : avec plusieurs organismes de régulation — dont le NIST et l'European Union Agency for Cybersecurity (ENISA) — recommandant activement l'adoption de solutions cryptographiques quantique-résistantes, les adopteurs précoces de `CRYSTALS-Kyber` seront bien positionnés pour se conformer aux futures exigences réglementaires et atténuer les risques juridiques potentiels.
+- **Alignement réglementaire et gestion des risques** : avec plusieurs organismes de régulation, dont le NIST et l'European Union Agency for Cybersecurity (ENISA), recommandant activement l'adoption de solutions cryptographiques quantique-résistantes, les adopteurs précoces de `CRYSTALS-Kyber` seront bien positionnés pour se conformer aux futures exigences réglementaires et atténuer les risques juridiques potentiels.
 
 - **Renforcer la confiance client et la réputation institutionnelle** : des institutions financières de premier plan comme Barclays et Deutsche Bank ont adopté `CRYSTALS-Kyber` pour protéger les données client et sécuriser les transactions financières critiques. Cet engagement envers une sécurité avancée non seulement a protégé ces institutions des cyberattaques potentielles, mais a aussi renforcé leur réputation de gardiens de confiance des informations sensibles.
 

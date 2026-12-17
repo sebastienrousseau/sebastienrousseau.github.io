@@ -11,7 +11,7 @@ banner_alt: "Bannière du chiffrement entièrement homomorphe"
 keywords: "chiffrement entièrement homomorphe, sécurité bancaire, calcul quantique, chiffrement de données financières, FHE, RGPD, CCPA, conformité, calcul cloud, IA et confidentialité, LLM chiffré, Zama, Gentry"
 ---
 
-Le **chiffrement entièrement homomorphe (FHE — Fully Homomorphic Encryption)** promet de redéfinir la sécurité des données dans la banque et la finance. En permettant des calculs sur des données chiffrées, le FHE protège la confidentialité face aux menaces conventionnelles et quantiques.
+Le **chiffrement entièrement homomorphe (FHE : Fully Homomorphic Encryption)** promet de redéfinir la sécurité des données dans la banque et la finance. En permettant des calculs sur des données chiffrées, le FHE protège la confidentialité face aux menaces conventionnelles et quantiques.
 
 ## Introduction
 
@@ -25,7 +25,7 @@ Le chiffrement est une méthode de transformation de données lisibles (clair) e
 
 ### Méthodes de chiffrement traditionnelles
 
-Les méthodes de chiffrement traditionnelles peuvent être largement catégorisées en deux types : symétrique et asymétrique. Le chiffrement symétrique utilise une seule clé à la fois pour le chiffrement et le déchiffrement. Cette efficacité a un coût en sécurité, en particulier lorsque la distribution des clés pose problème. Le chiffrement asymétrique, aussi appelé cryptographie à clé publique, utilise deux clés — une pour le chiffrement et une autre pour le déchiffrement. Cette méthode est plus sûre mais plus lente que le chiffrement symétrique.
+Les méthodes de chiffrement traditionnelles peuvent être largement catégorisées en deux types : symétrique et asymétrique. Le chiffrement symétrique utilise une seule clé à la fois pour le chiffrement et le déchiffrement. Cette efficacité a un coût en sécurité, en particulier lorsque la distribution des clés pose problème. Le chiffrement asymétrique, aussi appelé cryptographie à clé publique, utilise deux clés : une pour le chiffrement et une autre pour le déchiffrement. Cette méthode est plus sûre mais plus lente que le chiffrement symétrique.
 
 ### Les limites du chiffrement conventionnel pour le calcul
 

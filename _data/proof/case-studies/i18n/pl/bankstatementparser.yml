@@ -1,5 +1,5 @@
-title: "BankStatementParser — zunifikowana analityka transakcji dla skarbu"
-banner_alt: "Nowoczesne biuro finansowe nocą — symbolizuje zunifikowaną analitykę transakcji w formatach wyciągów bankowych CAMT, MT940, OFX i CSV"
+title: "BankStatementParser: zunifikowana analityka transakcji dla skarbu"
+banner_alt: "Nowoczesne biuro finansowe nocą: symbolizuje zunifikowaną analitykę transakcji w formatach wyciągów bankowych CAMT, MT940, OFX i CSV"
 sector: "Open source · Skarb korporacyjny · Agregacja danych ryzyka"
 role: "Autor i opiekun projektu"
 status: "Produkcja, aktywnie utrzymywane"
@@ -13,7 +13,7 @@ outcome_highlights:
 pull_quote: >
   "Parsery CAMT / MT940 / PAIN walidowane względem schematu, awaryjna ścieżka
   OCR dla skanowanych PDF, deterministyczne mapowanie pól oraz dowody
-  audytowe klasy SR 11-7 — każdy krok transformacji zapisany i odtwarzalny."
+  audytowe klasy SR 11-7: każdy krok transformacji zapisany i odtwarzalny."
 
 problem: >
   Zespoły skarbu korporacyjnego otrzymują wyciągi bankowe w formatach CAMT,
@@ -36,7 +36,7 @@ rigour:
   - metric: "Cel normalizacji"
     value: "Jednolity schemat rekordu transakcji"
   - metric: "Ślad audytowy"
-    value: "Proweniencja per pole — format źródłowy i wersja parsera rejestrowane na każdy wiersz"
+    value: "Proweniencja per pole: format źródłowy i wersja parsera rejestrowane na każdy wiersz"
   - metric: "Licencja"
     value: "Apache-2.0 / MIT"
 

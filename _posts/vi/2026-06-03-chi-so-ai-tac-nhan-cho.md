@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "Chỉ số AI Tác nhân cho Ngân hàng 2026"
 short_name: "sebastienrousseau"
 subtitle: "AI tác nhân trong ngân hàng là một bài toán kỹ thuật đội lốt bài toán AI. Mô hình có thể thay thế; điều không thể thay thế là các tài khoản dịch vụ gắn phạm vi OAuth, bộ định tuyến ngữ nghĩa tất định, các cổng Open Policy Agent, nhật ký kiểm toán WORM và công tắc dừng khẩn cấp đã được kiểm thử."
-excerpt: "Bản thiết kế kỹ thuật cho AI tác nhân tại các ngân hàng tier-1: phân loại theo quyền chứ không theo độ thông minh, đối xử với mọi tác nhân chạy production như một mô hình thuộc phạm vi SR 11-7 / SS1/23 ngay từ ngày đầu, và dựng mặt phẳng kiểm soát gồm năm thành phần — tài khoản dịch vụ gắn phạm vi OAuth, định tuyến ngữ nghĩa tất định, cổng chính sách OPA, nhật ký kiểm toán WORM bất biến và công tắc dừng khẩn cấp đã kiểm thử — biến quy trình tự chủ thành bằng chứng có thể kiểm toán."
+excerpt: "Bản thiết kế kỹ thuật cho AI tác nhân tại các ngân hàng tier-1: phân loại theo quyền chứ không theo độ thông minh, đối xử với mọi tác nhân chạy production như một mô hình thuộc phạm vi SR 11-7 / SS1/23 ngay từ ngày đầu, và dựng mặt phẳng kiểm soát gồm năm thành phần (tài khoản dịch vụ gắn phạm vi OAuth, định tuyến ngữ nghĩa tất định, cổng chính sách OPA, nhật ký kiểm toán WORM bất biến và công tắc dừng khẩn cấp đã kiểm thử) biến quy trình tự chủ thành bằng chứng có thể kiểm toán."
 tags: "AI tác nhân, AI ngân hàng, quản trị AI, quy trình tự chủ, rủi ro mô hình, khả năng kiểm toán, ISO 20022, DORA, mật mã hậu lượng tử, AI, open source, cloud native banking, kỹ thuật nền tảng, cloud chủ quyền"
 theme-color: "0, 83, 191"
 title: "Chỉ số AI Tác nhân cho Ngân hàng năm 2026: Đo lường Quyền Tự chủ, Quản trị, Khả năng Kiểm toán và Tác động Kinh doanh"
@@ -93,14 +93,14 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Đừng gọi chúng là chatbot nữa.</strong> Đơn vị chạy production là một quy trình giới hạn với quyền lệnh gọi công cụ nghiêm ngặt. Công việc xảy ra bên trong quy trình, không phải bên trong LLM.</li>
   <li><strong>OSWorld ở mức 66,3% là trần độ tin cậy.</strong> Benchmark gần nhất của Stanford HAI cho việc dùng công cụ trong doanh nghiệp vẫn thất bại một trong ba tác vụ có cấu trúc. Triển khai con người trong vòng lặp ở mức tích cực thì chấp nhận được; thực thi không giám sát đối với các API chạm vào tiền của khách hàng thì không.</li>
-  <li><strong>Thang Tự chủ chạy từ Cấp 0 đến Cấp 4.</strong> Cấp 5 — tự điều phối không có chốt kiểm tra — không nên tồn tại trong ngân hàng production năm 2026. Tỷ lệ thất bại tích lũy qua chuỗi lệnh gọi công cụ liên kết đã chặn cửa.</li>
+  <li><strong>Thang Tự chủ chạy từ Cấp 0 đến Cấp 4.</strong> Cấp 5, tự điều phối không có chốt kiểm tra, không nên tồn tại trong ngân hàng production năm 2026. Tỷ lệ thất bại tích lũy qua chuỗi lệnh gọi công cụ liên kết đã chặn cửa.</li>
   <li><strong>Mặt phẳng Kiểm soát Tác nhân gồm năm thành phần kỹ thuật.</strong> Tài khoản dịch vụ gắn phạm vi OAuth, định tuyến ngữ nghĩa tất định (NeMo Guardrails hoặc tương đương), cổng Open Policy Agent, nhật ký kiểm toán WORM và công tắc dừng khẩn cấp đã kiểm thử. Thiếu bất cứ thành phần nào đều là một phát hiện kiểm toán.</li>
   <li><strong>SR 11-7 và PRA SS1/23 đã áp dụng.</strong> Các ngân hàng tranh luận rằng LLM không phải là mô hình đã thua cuộc tranh cãi quy định trước khi mở miệng.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-AI tác nhân trong ngân hàng giờ đây là một bài toán kỹ thuật đội lốt bài toán AI. Mô hình có thể thay thế; mặt phẳng kiểm soát thì không. Thách thức cho năm 2026 không phải là việc áp dụng — Cambridge CCAF đã ghi nhận con số đó ở mức 52% — mà là liệu các hệ thống tự chủ ngân hàng bạn đang vận hành hôm nay có vượt qua kỳ kiểm tra SR 11-7 quý sau hay không. Phần lớn không vượt qua.
+AI tác nhân trong ngân hàng giờ đây là một bài toán kỹ thuật đội lốt bài toán AI. Mô hình có thể thay thế; mặt phẳng kiểm soát thì không. Thách thức cho năm 2026 không phải là việc áp dụng, Cambridge CCAF đã ghi nhận con số đó ở mức 52%, mà là liệu các hệ thống tự chủ ngân hàng bạn đang vận hành hôm nay có vượt qua kỳ kiểm tra SR 11-7 quý sau hay không. Phần lớn không vượt qua.
 
 ---
 
@@ -108,7 +108,7 @@ AI tác nhân trong ngân hàng giờ đây là một bài toán kỹ thuật đ
 >
 > - **Đừng gọi chúng là chatbot nữa.** Đơn vị chạy production là một quy trình giới hạn với quyền lệnh gọi công cụ nghiêm ngặt. Công việc xảy ra bên trong quy trình, không phải bên trong LLM.
 > - **OSWorld ở mức 66,3% là trần độ tin cậy.** Benchmark gần nhất của Stanford HAI cho việc dùng công cụ trong doanh nghiệp vẫn thất bại một trong ba tác vụ có cấu trúc. Đó là con số biện minh cho triển khai con người trong vòng lặp ở mức tích cực; nó không biện minh cho việc thực thi không giám sát trên bất cứ thứ gì chạm vào tiền của khách hàng.
-> - **Phân loại theo quyền, không theo độ thông minh.** Thang Tự chủ chạy từ Cấp 0 (trích xuất điều khoản ISDA chỉ đọc) đến Cấp 4 (sửa chữa thanh toán đa công cụ với chốt kiểm tra bắt buộc). Cấp 5 — thực thi tự điều phối không có chốt kiểm tra — không nên tồn tại trong ngân hàng production năm 2026.
+> - **Phân loại theo quyền, không theo độ thông minh.** Thang Tự chủ chạy từ Cấp 0 (trích xuất điều khoản ISDA chỉ đọc) đến Cấp 4 (sửa chữa thanh toán đa công cụ với chốt kiểm tra bắt buộc). Cấp 5, thực thi tự điều phối không có chốt kiểm tra, không nên tồn tại trong ngân hàng production năm 2026.
 > - **Mặt phẳng Kiểm soát Tác nhân gồm năm thành phần kỹ thuật, không phải một tài liệu chính sách.** Tài khoản dịch vụ gắn phạm vi OAuth, định tuyến ngữ nghĩa tất định, cổng Open Policy Agent, nhật ký kiểm toán WORM và công tắc dừng khẩn cấp đã kiểm thử. Thiếu bất cứ thành phần nào đều là một phát hiện.
 > - **SR 11-7 và PRA SS1/23 đã áp dụng.** Fed đã nhiều lần làm rõ rằng bất kỳ hệ thống ra quyết định từ đầu vào đến đầu ra nào cũng nằm trong phạm vi. Các ngân hàng tranh luận rằng LLM không phải là mô hình đã thua cuộc tranh cãi quy định trước khi mở miệng.
 >
@@ -122,7 +122,7 @@ Hai điều đã dịch chuyển song song với việc áp dụng.
 
 Thứ nhất, các cơ quan quản lý ngừng đối xử với LLM như một thứ mới lạ. Cục Dự trữ Liên bang đã làm rõ rằng [SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Hướng dẫn về Quản lý Rủi ro Mô hình") áp dụng cho việc ra quyết định dựa trên LLM bất kể LLM có được phân loại nội bộ là mô hình hay không. [SS1/23 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "Tuyên bố Giám sát SS1/23") của PRA luôn đủ rộng để bao trùm chúng. Phân loại rủi ro cao của EU AI Act bao phủ phần lớn việc sử dụng LLM trong dịch vụ tài chính. Không còn lập luận "chúng tôi chưa chắc liệu cái này có tính" nào nữa.
 
-Thứ hai, thực tế benchmark đã bắt kịp. AI Index 2026 của Stanford HAI báo cáo OSWorld — benchmark sẵn có gần nhất với việc dùng công cụ thực tế trong doanh nghiệp — ở độ chính xác 66,3% ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Chương Hiệu năng Kỹ thuật")). Một trong ba tác vụ có cấu trúc vẫn thất bại. Con số đó đặt trần kỹ thuật cho quyền tự chủ trong năm 2026. Đủ cao để biện minh cho triển khai Cấp-3 giới hạn dưới giám sát HITL; chưa đủ cao để biện minh cho thực thi không giám sát đối với bất kỳ API nào chạm vào tiền của khách hàng.
+Thứ hai, thực tế benchmark đã bắt kịp. AI Index 2026 của Stanford HAI báo cáo OSWorld, benchmark sẵn có gần nhất với việc dùng công cụ thực tế trong doanh nghiệp, ở độ chính xác 66,3% ([Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Chương Hiệu năng Kỹ thuật")). Một trong ba tác vụ có cấu trúc vẫn thất bại. Con số đó đặt trần kỹ thuật cho quyền tự chủ trong năm 2026. Đủ cao để biện minh cho triển khai Cấp-3 giới hạn dưới giám sát HITL; chưa đủ cao để biện minh cho thực thi không giám sát đối với bất kỳ API nào chạm vào tiền của khách hàng.
 
 Chỉ số AI Tác nhân cho ngân hàng cần làm cho việc ra quyết định dựa trên LLM điều mà khung Basel đã làm cho vốn: chuyển các tuyên bố "chúng tôi có kiểm soát" thành bằng chứng có thể đo lường, có thể kiểm toán theo từng quy trình.
 
@@ -151,12 +151,12 @@ Chỉ số AI Tác nhân cho ngân hàng cần làm cho việc ra quyết địn
 
 Phân loại tác nhân theo những gì chúng được phép làm, không theo độ thông minh của mô hình bên dưới. Cùng một phiên bản GPT-5 / Claude 4 / Gemini 3 có thể ngồi ở mọi cấp; chỉ có lớp bao bọc là khác nhau.
 
-- **Cấp 0 — Quan sát.** Truy cập chỉ đọc vào nhật ký, vết hoặc giao dịch. Tác nhân làm lộ ra các mẫu hoặc bất thường; không ghi ở bất cứ đâu. Ví dụ: phát hiện trôi dạt trong tỷ lệ từ chối `pacs.008` theo hành lang và cảnh báo cho đội vận hành.
-- **Cấp 1 — Truy xuất chỉ đọc.** Đọc từ các hệ thống vận hành; phát đầu ra có cấu trúc cho con người tiêu thụ. Ví dụ: trích xuất các biến thể điều khoản CSA từ Hợp đồng Khung ISDA của đối tác và đánh dấu các điểm lệch khỏi mẫu chuẩn của ngân hàng. Tác nhân không bao giờ ghi ngược lại kho hợp đồng.
-- **Cấp 2 — Soạn thảo cho con người nộp.** Sinh nội dung con người rà soát và nộp. Ví dụ: soạn thảo một Báo cáo Hoạt động Đáng ngờ từ cảnh báo hệ thống chống gian lận cộng với hồ sơ KYC cộng với vết giao dịch; cán bộ BSA đọc, sửa nếu cần và nộp. Hệ thống ghi sổ chỉ thấy phiên bản đã được con người phê duyệt.
-- **Cấp 3 — Thực thi giới hạn.** Gọi một API production với giới hạn cứng, tất định do lớp bao bọc thi hành. Ví dụ: lệnh gọi API đóng băng thẻ với `max-amount-at-risk: 5000 USD` được thi hành bởi chính sách danh sách cho phép; tác nhân không thể đóng băng một thẻ liên kết tới số dư trên ngưỡng đó nếu không có leo thang Cấp-2. Giới hạn nằm trong chính sách dưới dạng mã, không nằm trong prompt — prompt không phải là biên giới an ninh.
-- **Cấp 4 — Điều phối đa công cụ với chốt kiểm tra bắt buộc.** Chạy một chuỗi qua các hệ thống; mọi chuyển trạng thái được ghi nhật ký; chốt kiểm tra yêu cầu phê duyệt của con người trước lệnh gọi công cụ kế tiếp. Ví dụ: quy trình sửa chữa thanh toán — trích `pacs.008` thất bại từ hàng đợi dead-letter → tra cứu người thụ hưởng đúng qua SWIFT KYC Registry → sinh thông điệp đã sửa → ghi vào hàng đợi đầu ra → con người phê duyệt việc gửi lại. Nếu bất kỳ bước nào không vượt qua bộ xác thực schema, quy trình dừng lại và tạo một ca ngoại lệ.
-- **Cấp 5 — Tự điều phối.** Tác nhân lập kế hoạch và thực thi mà không cần phê duyệt tại chốt kiểm tra. **Không quy trình ngân hàng production nào nên ở Cấp 5 trong năm 2026.** Đây không phải là tuyên bố về độ trưởng thành; đó là tuyên bố về độ tin cậy. OSWorld ở 66,3% tích lũy qua các lệnh gọi API liên kết. Ba lệnh gọi công cụ ở mức 66% mỗi cái cho 29% thành công từ đầu đến cuối. Năm cái là 13%. Đừng làm.
+- **Cấp 0: Quan sát.** Truy cập chỉ đọc vào nhật ký, vết hoặc giao dịch. Tác nhân làm lộ ra các mẫu hoặc bất thường; không ghi ở bất cứ đâu. Ví dụ: phát hiện trôi dạt trong tỷ lệ từ chối `pacs.008` theo hành lang và cảnh báo cho đội vận hành.
+- **Cấp 1: Truy xuất chỉ đọc.** Đọc từ các hệ thống vận hành; phát đầu ra có cấu trúc cho con người tiêu thụ. Ví dụ: trích xuất các biến thể điều khoản CSA từ Hợp đồng Khung ISDA của đối tác và đánh dấu các điểm lệch khỏi mẫu chuẩn của ngân hàng. Tác nhân không bao giờ ghi ngược lại kho hợp đồng.
+- **Cấp 2: Soạn thảo cho con người nộp.** Sinh nội dung con người rà soát và nộp. Ví dụ: soạn thảo một Báo cáo Hoạt động Đáng ngờ từ cảnh báo hệ thống chống gian lận cộng với hồ sơ KYC cộng với vết giao dịch; cán bộ BSA đọc, sửa nếu cần và nộp. Hệ thống ghi sổ chỉ thấy phiên bản đã được con người phê duyệt.
+- **Cấp 3: Thực thi giới hạn.** Gọi một API production với giới hạn cứng, tất định do lớp bao bọc thi hành. Ví dụ: lệnh gọi API đóng băng thẻ với `max-amount-at-risk: 5000 USD` được thi hành bởi chính sách danh sách cho phép; tác nhân không thể đóng băng một thẻ liên kết tới số dư trên ngưỡng đó nếu không có leo thang Cấp-2. Giới hạn nằm trong chính sách dưới dạng mã, không nằm trong prompt: prompt không phải là biên giới an ninh.
+- **Cấp 4: Điều phối đa công cụ với chốt kiểm tra bắt buộc.** Chạy một chuỗi qua các hệ thống; mọi chuyển trạng thái được ghi nhật ký; chốt kiểm tra yêu cầu phê duyệt của con người trước lệnh gọi công cụ kế tiếp. Ví dụ: quy trình sửa chữa thanh toán, trích `pacs.008` thất bại từ hàng đợi dead-letter → tra cứu người thụ hưởng đúng qua SWIFT KYC Registry → sinh thông điệp đã sửa → ghi vào hàng đợi đầu ra → con người phê duyệt việc gửi lại. Nếu bất kỳ bước nào không vượt qua bộ xác thực schema, quy trình dừng lại và tạo một ca ngoại lệ.
+- **Cấp 5: Tự điều phối.** Tác nhân lập kế hoạch và thực thi mà không cần phê duyệt tại chốt kiểm tra. **Không quy trình ngân hàng production nào nên ở Cấp 5 trong năm 2026.** Đây không phải là tuyên bố về độ trưởng thành; đó là tuyên bố về độ tin cậy. OSWorld ở 66,3% tích lũy qua các lệnh gọi API liên kết. Ba lệnh gọi công cụ ở mức 66% mỗi cái cho 29% thành công từ đầu đến cuối. Năm cái là 13%. Đừng làm.
 
 ## Mặt phẳng Kiểm soát Tác nhân
 
@@ -168,7 +168,7 @@ Mỗi tác nhân ánh xạ tới đúng một tài khoản dịch vụ. Tài kho
 
 ### 2. Rào chắn an toàn tất định cho lệnh gọi công cụ
 
-Mọi lệnh gọi công cụ của LLM đi qua một bộ định tuyến ngữ nghĩa tất định (NeMo Guardrails, LangChain Guardrails hoặc tương đương) **trước khi** lệnh gọi chạm vào API production. Bộ định tuyến phân loại ý định theo một danh sách cho phép hữu hạn; các lệnh gọi nằm ngoài danh sách bị từ chối và ghi nhật ký. Sau đó một bộ xác thực JSON-schema kiểm tra payload — các trường bắt buộc có mặt, số tiền nằm trong giới hạn, mã quốc gia ISO hợp lệ, mã BIC người thụ hưởng nằm trong danh sách đối tác đã được ngân hàng phê duyệt trước. Bộ xác thực phải hoang tưởng: một `pacs.008` với `amount: 0` là thất bại của mô hình, không phải giao dịch hợp lệ. Một lệnh chuyển khoản đến quốc gia mà bộ lọc trừng phạt của bạn chưa phê duyệt trước cho phân khúc khách hàng khởi tạo cũng vậy.
+Mọi lệnh gọi công cụ của LLM đi qua một bộ định tuyến ngữ nghĩa tất định (NeMo Guardrails, LangChain Guardrails hoặc tương đương) **trước khi** lệnh gọi chạm vào API production. Bộ định tuyến phân loại ý định theo một danh sách cho phép hữu hạn; các lệnh gọi nằm ngoài danh sách bị từ chối và ghi nhật ký. Sau đó một bộ xác thực JSON-schema kiểm tra payload: các trường bắt buộc có mặt, số tiền nằm trong giới hạn, mã quốc gia ISO hợp lệ, mã BIC người thụ hưởng nằm trong danh sách đối tác đã được ngân hàng phê duyệt trước. Bộ xác thực phải hoang tưởng: một `pacs.008` với `amount: 0` là thất bại của mô hình, không phải giao dịch hợp lệ. Một lệnh chuyển khoản đến quốc gia mà bộ lọc trừng phạt của bạn chưa phê duyệt trước cho phân khúc khách hàng khởi tạo cũng vậy.
 
 ### 3. Chính sách dưới dạng mã
 
@@ -176,7 +176,7 @@ Open Policy Agent (hoặc tương đương) đứng giữa bộ xác thực và 
 
 ### 4. Nhật ký kiểm toán
 
-Lưu trữ WORM bất biến — S3 Object Lock, Azure Blob immutability hoặc một cơ sở dữ liệu có sổ cái. Mỗi lượt gọi lưu lại: dấu thời gian, ID tác nhân, ID tài khoản dịch vụ, hash system prompt, ngữ cảnh truy xuất, nhà cung cấp LLM cộng mô hình cộng phiên bản, đầu ra LLM thô, lệnh gọi công cụ đã phân tích, quyết định OPA, phản hồi API, hiệu ứng hạ nguồn và UID người phê duyệt khi áp dụng. Các bản ghi được ký mật mã tại thời điểm ghi. Đây là nhật ký mà các giám sát viên SR 11-7 và SS1/23 sẽ yêu cầu. Nếu bạn không thể tạo ra vết đầy đủ cho bất kỳ quyết định nào, bạn không có một tác nhân được quản lý rủi ro mô hình.
+Lưu trữ WORM bất biến: S3 Object Lock, Azure Blob immutability hoặc một cơ sở dữ liệu có sổ cái. Mỗi lượt gọi lưu lại: dấu thời gian, ID tác nhân, ID tài khoản dịch vụ, hash system prompt, ngữ cảnh truy xuất, nhà cung cấp LLM cộng mô hình cộng phiên bản, đầu ra LLM thô, lệnh gọi công cụ đã phân tích, quyết định OPA, phản hồi API, hiệu ứng hạ nguồn và UID người phê duyệt khi áp dụng. Các bản ghi được ký mật mã tại thời điểm ghi. Đây là nhật ký mà các giám sát viên SR 11-7 và SS1/23 sẽ yêu cầu. Nếu bạn không thể tạo ra vết đầy đủ cho bất kỳ quyết định nào, bạn không có một tác nhân được quản lý rủi ro mô hình.
 
 ### 5. Công tắc dừng khẩn cấp
 
@@ -189,7 +189,7 @@ Các ngân hàng tranh luận "LLM không phải là mô hình theo SR 11-7" đ�
 Ba tuyến phòng thủ, áp dụng cho tác nhân:
 
 - **Tuyến một (chủ mô hình).** Ghi chép mục đích sử dụng dự kiến của tác nhân, nguồn gốc dữ liệu huấn luyện và đánh giá, schema system prompt, danh sách cho phép lệnh gọi công cụ, kết quả kiểm thử công tắc dừng khẩn cấp. Sở hữu việc giám sát trôi dạt trong production.
-- **Tuyến hai (đội MRM).** Xác thực tác nhân trước khi vào production. Báo cáo xác thực bao gồm điểm đánh giá do nhà cung cấp công bố (MMLU, HumanEval, HellaSwag hữu ích nhưng chưa đủ), điểm đánh giá riêng của ngân hàng (tập đánh giá giữ lại của riêng bạn được xây từ ví dụ vận hành — đây là công việc mà phần lớn ngân hàng đầu tư dưới mức), kết quả red-team tiêm prompt, phân tích thiên kiến và công bằng khi quy trình tác động đến khách hàng, và tuyên bố rủi ro tồn dư được định lượng.
+- **Tuyến hai (đội MRM).** Xác thực tác nhân trước khi vào production. Báo cáo xác thực bao gồm điểm đánh giá do nhà cung cấp công bố (MMLU, HumanEval, HellaSwag hữu ích nhưng chưa đủ), điểm đánh giá riêng của ngân hàng (tập đánh giá giữ lại của riêng bạn được xây từ ví dụ vận hành: đây là công việc mà phần lớn ngân hàng đầu tư dưới mức), kết quả red-team tiêm prompt, phân tích thiên kiến và công bằng khi quy trình tác động đến khách hàng, và tuyên bố rủi ro tồn dư được định lượng.
 - **Tuyến ba (kiểm toán nội bộ).** Kiểm thử các cổng mặt phẳng kiểm soát và độ đầy đủ nhật ký kiểm toán dựa trên mẫu các quyết định production. Chu kỳ kiểm toán 2027 sẽ rất khác với chu kỳ 2025; hãy lập ngân sách cho nó ngay bây giờ.
 
 Giám sát liên tục quan trọng hơn xác thực tại thời điểm. Bộ đánh giá riêng của ngân hàng chạy lại hàng tuần bắt được các thoái lui từ cập nhật mô hình mà benchmark của nhà cung cấp sẽ không làm lộ ra. Nhịp phát hành của OpenAI, Anthropic và Google nhanh hơn nhịp xác thực của bạn; hoặc khoảng cách thu hẹp do bạn chạy đánh giá liên tục, hoặc nó thu hẹp do một phát hiện từ giám sát viên thay bạn.
@@ -200,8 +200,8 @@ Các tuyên bố năng suất chung chung không sống sót qua cuộc trò chu
 
 - **Chi phí mỗi quyết định hoàn thành**, bao gồm chi phí đảo ngược và sửa chữa các quyết định thất bại. Một tác nhân soạn SAR cắt giảm thời gian cán bộ BSA 40% nhưng tạo ra 12% các hồ sơ dương tính giả đã hủy hoại giá trị, không tạo ra nó.
 - **Số chạm tay thủ công tránh được**, đếm trên cơ sở ròng sau khi trừ các chạm tay mới phát sinh do giám sát mặt phẳng kiểm soát và xử lý ngoại lệ. Mục đích không phải là tối thiểu hóa sự chú ý của con người; mà là định hướng lại nó vào các quyết định có đòn bẩy cao hơn.
-- **Tỷ lệ đảo ngược** — phần trăm hành động do tác nhân thực thi được hoàn lại trong vòng 24 giờ. Tỷ lệ đảo ngược trên 2% trên một quy trình Cấp-3 là vấn đề độ tin cậy. Trên 5% là vấn đề mặt phẳng kiểm soát.
-- **Độ đầy đủ vết kiểm toán** — phần trăm quyết định có thể tái dựng nguồn gốc đầy đủ từ nhật ký WORM. Phải là 100% trên các quy trình Cấp-3 và Cấp-4. Bất cứ con số nào thấp hơn đều là thất bại chính sách sẽ lộ ra trong kiểm toán.
+- **Tỷ lệ đảo ngược**: phần trăm hành động do tác nhân thực thi được hoàn lại trong vòng 24 giờ. Tỷ lệ đảo ngược trên 2% trên một quy trình Cấp-3 là vấn đề độ tin cậy. Trên 5% là vấn đề mặt phẳng kiểm soát.
+- **Độ đầy đủ vết kiểm toán**: phần trăm quyết định có thể tái dựng nguồn gốc đầy đủ từ nhật ký WORM. Phải là 100% trên các quy trình Cấp-3 và Cấp-4. Bất cứ con số nào thấp hơn đều là thất bại chính sách sẽ lộ ra trong kiểm toán.
 
 Nếu một quy trình trở nên nhanh hơn nhưng kém giải thích hơn, chỉ số cần phạt nó. Cách rẻ nhất để trượt kỳ kiểm tra của cơ quan quản lý là tối ưu cho thông lượng và đánh mất vết.
 
@@ -217,7 +217,7 @@ Các quy trình ROI cao nhất là sửa chữa thanh toán, trích xuất tài 
 
 ### Các Ngân hàng Khu vực
 
-Mua, đừng tự xây. Chọn một nhà cung cấp có nền tảng tác nhân đã có sẵn các nguyên thủy mặt phẳng kiểm soát — gắn phạm vi OAuth, tích hợp OPA, nhật ký kiểm toán WORM, công tắc dừng khẩn cấp đã kiểm thử — và xác thực nền tảng đó theo khung MRM của bạn. Xây một mặt phẳng kiểm soát riêng là khoản đầu tư nhiều năm không tạo khác biệt ở quy mô khu vực. Thay vào đó hãy dùng năng lực kỹ thuật cho thiết kế quy trình và UX cho cán bộ vận hành.
+Mua, đừng tự xây. Chọn một nhà cung cấp có nền tảng tác nhân đã có sẵn các nguyên thủy mặt phẳng kiểm soát (gắn phạm vi OAuth, tích hợp OPA, nhật ký kiểm toán WORM, công tắc dừng khẩn cấp đã kiểm thử) và xác thực nền tảng đó theo khung MRM của bạn. Xây một mặt phẳng kiểm soát riêng là khoản đầu tư nhiều năm không tạo khác biệt ở quy mô khu vực. Thay vào đó hãy dùng năng lực kỹ thuật cho thiết kế quy trình và UX cho cán bộ vận hành.
 
 ### Fintech, PSP và Nhà cung cấp Hạ tầng
 
@@ -260,9 +260,9 @@ Bốn con số cho mỗi quy trình: cấp tự chủ, độ đầy đủ vết 
 - Cambridge Centre for Alternative Finance, (2026). [Báo cáo Toàn cầu 2026 về AI trong Dịch vụ Tài chính ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Báo cáo Toàn cầu 2026 về AI trong Dịch vụ Tài chính").
 - Federal Reserve, (2011). [SR 11-7: Hướng dẫn về Quản lý Rủi ro Mô hình ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7: Hướng dẫn về Quản lý Rủi ro Mô hình").
 - Prudential Regulation Authority, (2023). [Tuyên bố Giám sát SS1/23: Nguyên tắc quản lý rủi ro mô hình cho ngân hàng ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss "SS1/23: Nguyên tắc quản lý rủi ro mô hình cho ngân hàng").
-- European Commission, (2024). [Quy định (EU) 2024/1689 — Đạo luật AI ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Quy định (EU) 2024/1689 — Đạo luật AI của EU").
-- NVIDIA, (2024). [Khung NeMo Guardrails ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails — bộ công cụ mã nguồn mở để thêm rào chắn lập trình được cho các hệ thống hội thoại dựa trên LLM").
-- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent — kiểm soát dựa trên chính sách cho môi trường cloud native").
+- European Commission, (2024). [Quy định (EU) 2024/1689: Đạo luật AI ⧉](https://eur-lex.europa.eu/eli/reg/2024/1689/oj "Quy định (EU) 2024/1689: Đạo luật AI của EU").
+- NVIDIA, (2024). [Khung NeMo Guardrails ⧉](https://github.com/NVIDIA/NeMo-Guardrails "NeMo Guardrails: bộ công cụ mã nguồn mở để thêm rào chắn lập trình được cho các hệ thống hội thoại dựa trên LLM").
+- Cloud Native Computing Foundation, (2018). [Open Policy Agent (OPA) ⧉](https://www.openpolicyagent.org/ "Open Policy Agent: kiểm soát dựa trên chính sách cho môi trường cloud native").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Về tác giả"><img alt="Chân dung Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Chuyên gia công nghệ ngân hàng cấp cao, viết về AI ứng dụng, hạ tầng thanh toán, tiền token hoá, ISO 20022, an ninh hậu lượng tử, dịch vụ tài chính cloud-native và thị trường số được quản lý.</span><span class="author-credentials">Hơn 20 năm kinh nghiệm tại HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Hồ sơ đầy đủ</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

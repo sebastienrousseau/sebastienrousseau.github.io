@@ -1,21 +1,21 @@
 {
-  "_comment": "Hindi (hi) inline chrome patches — DRAFT pending native review. Inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
+  "_comment": "Hindi (hi) inline chrome patches: DRAFT pending native review. Inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"न्यूज़लेटर सदस्यता\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — भुगतान, AI और पोस्ट-क्वांटम क्रिप्टोग्राफी पर शोध-नोट्स। कोई स्पैम नहीं।"
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: भुगतान, AI और पोस्ट-क्वांटम क्रिप्टोग्राफी पर शोध-नोट्स। कोई स्पैम नहीं।"
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"aap@bank.in\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"न्यूज़लेटर सदस्यता — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"न्यूज़लेटर सदस्यता · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

@@ -86,13 +86,13 @@ DTT werd met Schlichtheit en Benutzerfreundlichkeit in Sinn konzipiert. De intui
 
 De inzet van DateTime (DTT) tot Verwoudung van Datums- en Zeitangaben in uw Rust-Projekten biedt een Vielzahl van voordelenn:
 
-- **Präzision bij zeitkritischen toepassingen**: De hoge nauwkeurigheid van DTT bij Zeitberechnungen macht ze ideal voor toepassingen, bij denen Zeitpräzision doorslaggevend is — bijvoorbeeld in Transaktionssystemen in financiën, wo de nauwkeurigheid van Zeitstempeln de Reihenfolge de Transaktionen beeinflussen kan.
+- **Präzision bij zeitkritischen toepassingen**: De hoge nauwkeurigheid van DTT bij Zeitberechnungen macht ze ideal voor toepassingen, bij denen Zeitpräzision doorslaggevend is, bijvoorbeeld in Transaktionssystemen in financiën, wo de nauwkeurigheid van Zeitstempeln de Reihenfolge de Transaktionen beeinflussen kan.
 - **Reduzierte ontwikkelingszeit en reduzierter Aufwand**: De API en [Dokumentation ⧉][02] van DTT machen de gebruik en Integration in uw Code einfach. Dies minimiert de Zeit- en Arbeitsaufwand, de tot gebruik van Datums- en Zeitfunktionen vereist is.
 - **Verbeterte nauwkeurigheid en betrouwbaarheid**: De robusten Validierungsfunktionen van DTT waarborgen de nauwkeurigheid uw Datums- en Zeitdaten en beugen vaaken Fehlern en Inkonsistenzen vóór. Dies führt tot betrouwbaareren en vertrauenswürdigeren toepassingen.
 - **Optimierte Datums- en Zeitoperationen**: DTT biedt tools tot Parsen, Validieren, Manipulieren en Formatieren van Datums- en Zeitdaten, was de Arbeit met ihnen erleichtert en de Code-efficiëntie verbeterd.
 - **Vereinfachte Integration**: DTT is so konzipiert, dat es sich naadloos in bestaande Rust-Projekte integriert, Störungen minimiert en u maakt mogelijk, zijne Funktionalitäten problemlos in uw Codebasis tot übernehmen.
 - **Gesteigerte ontwikkelaarsproduktivität**: Durch de Reduzierung de Komplexität en des Zeitaufwands bij de Verwoudung van Datums- en Zeitangaben befähigt DTT ontwikkelaarsinnen en ontwikkelaars, sich op strategischere Aufgaben tot konzentrieren, en steigert so de Gesamtproduktivität.
-- **Einfacher Umgang met Zeitzonen**: Mit haar robusten Zeitzonenuntpasützung vereenvoudigd DTT de Komplexität bij Aufbau wereldwijder toepassingen, de mehrere Zeitzonen verwouden moeten — ongeveer planungssvaakware voor internationaale Teams.
+- **Einfacher Umgang met Zeitzonen**: Mit haar robusten Zeitzonenuntpasützung vereenvoudigd DTT de Komplexität bij Aufbau wereldwijder toepassingen, de mehrere Zeitzonen verwouden moeten, ongeveer planungssvaakware voor internationaale Teams.
 
 ![divider][divider].class=\"m-10 w-100\"
 

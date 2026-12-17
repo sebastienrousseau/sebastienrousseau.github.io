@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * WriteCoalescer — single-instance Durable Object that collapses bursty
+ * WriteCoalescer: single-instance Durable Object that collapses bursty
  * write traffic into one Cloudflare KV PUT per logical key per flush
  * window. The canonical 2026 primitive for staying under the 1,000
  * writes/day Free-tier budget when a feature needs runtime mutation.
@@ -24,7 +24,7 @@
  *   - SQLite-backed (the KV-backed DO storage class is paid-only).
  *   - Bind with class_name = "WriteCoalescer" + new_sqlite_classes
  *     migration; see workers/wrangler.toml.
- *   - No caller is wired today — this primitive sits dormant until the
+ *   - No caller is wired today: this primitive sits dormant until the
  *     first runtime-mutation feature opts in.
  *
  * Failure modes:
@@ -39,7 +39,7 @@
 
 export const FLUSH_INTERVAL_MS = 60_000;          // 1 minute
 export const COOLDOWN_MS = 5 * 60 * 1000;         // 5 minutes per logical key
-export const DAILY_BUDGET = 700;                  // 70 % of 1,000 — soft cap
+export const DAILY_BUDGET = 700;                  // 70 % of 1,000: soft cap
 
 function todayUtc(now = Date.now()) {
   return new Date(now).toISOString().slice(0, 10);
@@ -78,7 +78,7 @@ export class WriteCoalescer {
     const budgetKey = `budget:${todayUtc(now)}`;
     const spent = (await this.state.storage.get(budgetKey)) || 0;
     if (spent >= DAILY_BUDGET) {
-      // Soft cap reached — re-arm and protect the write quota.
+      // Soft cap reached: re-arm and protect the write quota.
       await this.state.storage.setAlarm(now + FLUSH_INTERVAL_MS);
       return;
     }
@@ -90,14 +90,14 @@ export class WriteCoalescer {
       const logicalKey = storageKey.slice('pending:'.length);
       const lastWrite = cooldown[logicalKey] || 0;
       if (now - lastWrite < COOLDOWN_MS) {
-        // Within cooldown — drop the buffered write.
+        // Within cooldown: drop the buffered write.
         await this.state.storage.delete(storageKey);
         continue;
       }
       if (spent + writes >= DAILY_BUDGET) break;
       if (this.env && this.env.KV && typeof this.env.KV.put === 'function') {
         try {
-          // adr: 0001 — WriteCoalescer flush; one PUT per logical key per flush window
+          // adr: 0001, WriteCoalescer flush; one PUT per logical key per flush window
           await this.env.KV.put(logicalKey, JSON.stringify(payload.v));
           cooldown[logicalKey] = now;
           writes += 1;

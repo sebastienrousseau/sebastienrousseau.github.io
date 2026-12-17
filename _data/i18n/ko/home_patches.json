@@ -1,5 +1,5 @@
 {
-  "_comment": "Korean home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Korean home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,8 +138,8 @@
       ">양자 안전 암호, ISO 20022 이행, 그리고 도매 결제의 미래에 관한 최신 연구와 집필.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>GENIUS Act 하에서 스테이블코인은 수익을 지급할 수 없습니다. BlackRock의 BRSRV 및 BSTBL 출원은 우회로를 보여줍니다 — 규제 대상 스테이블코인과 병행 운용되는 토큰화 머니마켓펀드가 인접한 준수 레일을 통하여 수익을 제공합니다.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>GENIUS Act 하에서 스테이블코인은 수익을 지급할 수 없습니다. BlackRock의 BRSRV 및 BSTBL 출원은 우회로를 보여줍니다: 규제 대상 스테이블코인과 병행 운용되는 토큰화 머니마켓펀드가 인접한 준수 레일을 통하여 수익을 제공합니다.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",

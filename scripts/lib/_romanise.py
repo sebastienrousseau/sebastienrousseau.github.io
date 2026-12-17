@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Romanisation and slug derivation for locale article slugs — ADR-0012.
+"""Romanisation and slug derivation for locale article slugs: ADR-0012.
 
 Every locale localises its article slug, following the translated title
 (``tests/validation/test_slug_policy.py``). Deriving that slug from a
@@ -13,7 +13,7 @@ that a character table can do:
   mapping, "th" for a single aspirate is indistinguishable from t + h.
 * Korean hangul decomposes arithmetically from the syllable block.
 * Arabic and Hebrew are abjads: the short vowels are not written, so a
-  table can only produce a consonant skeleton — ``altqnya`` where the house
+  table can only produce a consonant skeleton: ``altqnya`` where the house
   style is ``altiqniya``.
 * Thai writes no word boundaries, so a table returns one unsegmented token.
 * Japanese and Chinese need readings a table cannot hold at all.
@@ -877,7 +877,7 @@ def romanise(text: str, code: str) -> str:
     text = _apply_lexicon(text, code)
     if code in TABLES:
         # Tables are keyed on lowercase. Without folding, capitals fall
-        # through the map and the ASCII filter eats them — silently, and
+        # through the map and the ASCII filter eats them: silently, and
         # only on words that happen to start a sentence or a proper noun.
         # Greek lost "Μια" -> "ia"; Cyrillic lost "Від" -> "id" and
         # dropped "От" entirely. Scripts without case are unaffected.
@@ -917,7 +917,7 @@ def _shorten(kept: list[str], stop: set[str], min_words: int) -> str:
         # Dropping words cannot go below min_words, and the survivors can
         # exceed the bound on their own: a long unbroken hangul or CJK run
         # romanises to one enormous token with no word boundary to cut at.
-        # Found by fuzzing — 60 repeated hangul syllables produced a
+        # Found by fuzzing: 60 repeated hangul syllables produced a
         # 180-character slug. The slug becomes a filename and a URL, so the
         # bound is hard rather than best-effort.
         out = out[:_MAX_SLUG].rstrip("-")
@@ -1035,7 +1035,7 @@ _FINAL_SCHWA_DROP = {"hi", "bn", "mr"}
 def _has_inherent_vowel(nxt: str, code: str, vir: str, matra: set[str]) -> bool:
     """Whether a consonant carries its implicit 'a'.
 
-    It does unless a vowel sign or the virama follows — except word-finally in
+    It does unless a vowel sign or the virama follows: except word-finally in
     the languages that drop the final schwa (hi/bn/mr say "pratham", not
     "prathama").
     """

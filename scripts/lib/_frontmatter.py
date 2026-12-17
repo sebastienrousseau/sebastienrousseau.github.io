@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Shared frontmatter helpers — the ONE canonical parser for the repo.
+"""Shared frontmatter helpers: the ONE canonical parser for the repo.
 
 Posts in ``_posts/`` carry a YAML frontmatter block delimited by ``---``
 lines. We parse the subset of YAML we actually use (``key: "value"``,
@@ -9,13 +9,13 @@ lines. We parse the subset of YAML we actually use (``key: "value"``,
 
 Three complementary APIs:
 
-* ``parse_frontmatter`` — the canonical dict-based parser. Returns
+* ``parse_frontmatter``: the canonical dict-based parser. Returns
   ``(frontmatter_dict, body)``. ``_core.parse_frontmatter`` and
   ``build_translations.parse_frontmatter`` are thin re-exports of it.
-* ``split_frontmatter`` / ``fm_get`` / ``fm_set`` — line-based, preserves
+* ``split_frontmatter`` / ``fm_get`` / ``fm_set``: line-based, preserves
   the original frontmatter ordering and formatting (used by
   post_enrich.py to rewrite single fields without churning the rest).
-* ``read_fm`` — dict-based file wrapper, useful when you only want to
+* ``read_fm``: dict-based file wrapper, useful when you only want to
   *read* fields (used by postbuild.py to look up titles, urls,
   last_reviewed dates).
 """
@@ -33,13 +33,13 @@ from pathlib import Path
 # the original read_fm below):
 #
 # * the block must open with a ``---`` line at the very start and close
-#   with another ``---`` line — otherwise ``({}, text)`` is returned
+#   with another ``---`` line: otherwise ``({}, text)`` is returned
 #   unchanged (the _core / gen_articles contract);
 # * values may be double-quoted (with escapes), single-quoted (with
-#   escapes — the build_translations extension), or bare (the read_fm
+#   escapes: the build_translations extension), or bare (the read_fm
 #   extension); bare values are whitespace-trimmed. A value that *opens*
 #   with a quote but isn't a well-formed quoted string (e.g. an
-#   unescaped quote inside) is dropped — the historical _core /
+#   unescaped quote inside) is dropped: the historical _core /
 #   build_translations behaviour, which downstream renderers rely on to
 #   fall back to derived values instead of ingesting mangled text;
 # * keys match ``[A-Za-z][A-Za-z0-9_-]*`` (union of the three key
@@ -79,7 +79,7 @@ def parse_frontmatter(text: str, *, first_wins: bool = False) -> tuple[dict[str,
     line or the closing ``---`` delimiter is missing. Otherwise returns
     a flat ``key -> value`` dict and the body after the delimiter.
 
-    Deliberately *not* full PyYAML — that would pull in a dependency,
+    Deliberately *not* full PyYAML: that would pull in a dependency,
     and the pipeline only emits single-line frontmatter anyway.
     Multi-line blocks aren't supported.
     """
@@ -153,7 +153,7 @@ def fm_set(fm_lines: list[str], key: str, value: str) -> list[str]:
 def read_fm(path: Path) -> dict[str, str]:
     """Parse the first frontmatter block from ``path`` into a flat dict.
     Repeated keys are kept as the first occurrence. Returns ``{}`` for
-    missing/unreadable files — the fail-soft contract every caller
+    missing/unreadable files: the fail-soft contract every caller
     expects."""
     try:
         src = path.read_text(encoding="utf-8", errors="ignore")

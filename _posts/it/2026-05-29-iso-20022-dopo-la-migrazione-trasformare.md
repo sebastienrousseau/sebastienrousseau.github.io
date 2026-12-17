@@ -92,7 +92,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Il dividendo dei dati è reale.</strong> Indirizzi strutturati + codici scopo + informazioni di rimessa + status di pagamento ricchi sono substrato commerciale, non solo campi di conformità.</li>
-  <li><strong>Prodotto, non migrazione.</strong> Una volta che ISO 20022 è operativo, la domanda passa da "abbiamo migrato" a "quali prodotti di dati abbiamo costruito" — riconciliazione, segnali di frode, previsioni di liquidità, prove di conformità.</li>
+  <li><strong>Prodotto, non migrazione.</strong> Una volta che ISO 20022 è operativo, la domanda passa da "abbiamo migrato" a "quali prodotti di dati abbiamo costruito": riconciliazione, segnali di frode, previsioni di liquidità, prove di conformità.</li>
   <li><strong>Il tempo reale è la chiave di volta.</strong> I dati 20022 generano valore solo se fluiscono alla velocità del workflow nelle decisioni: i report batch sprecano l'investimento sui dati strutturati.</li>
   <li><strong>Il premium sta nell'orchestrazione.</strong> Le banche che instradano i dati 20022 arricchiti attraverso un unico strato di orchestrazione battono sul prezzo le banche che spediscono un CSV.</li>
   <li><strong>La frammentazione è il nemico.</strong> Silos per-rail / per-prodotto perdono l'intelligenza cross-rail che ISO 20022 è stato progettato per abilitare.</li>

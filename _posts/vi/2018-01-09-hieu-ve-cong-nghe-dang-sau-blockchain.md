@@ -1,6 +1,6 @@
 ---
 title: 'Hiểu về công nghệ đằng sau blockchain'
-subtitle: 'Mật mã, đồng thuận và sổ cái phân tán — các khối xây dựng của tin cậy số'
+subtitle: 'Mật mã, đồng thuận và sổ cái phân tán: các khối xây dựng của tin cậy số'
 description: 'Cách blockchain hoạt động: băm mật mã, cây Merkle, cơ chế đồng thuận và mô hình kinh tế đảm bảo tính bất biến.'
 date: 'January 9, 2018'
 language: 'vi-VN'
@@ -53,14 +53,14 @@ Trong một khối có hàng nghìn giao dịch, không thực tế khi băm t�
 
 - **Proof-of-Work (PoW).** Thợ đào cạnh tranh giải một câu đố tính toán đắt đỏ. Người thắng đề xuất khối tiếp theo và nhận phần thưởng. Bitcoin sử dụng PoW.
 - **Proof-of-Stake (PoS).** Các trình xác thực được chọn ngẫu nhiên dựa trên lượng cổ phần họ nắm giữ. Tiết kiệm năng lượng hơn nhiều so với PoW. Ethereum đã chuyển sang PoS năm 2022.
-- **Các biến thể.** Practical Byzantine Fault Tolerance (PBFT), Proof-of-Authority (PoA), Delegated Proof-of-Stake (DPoS) — mỗi cái cân nhắc khác nhau giữa phi tập trung, hiệu suất và bảo mật.
+- **Các biến thể.** Practical Byzantine Fault Tolerance (PBFT), Proof-of-Authority (PoA), Delegated Proof-of-Stake (DPoS): mỗi cái cân nhắc khác nhau giữa phi tập trung, hiệu suất và bảo mật.
 
 ## Mật mã khoá công khai
 
 ### Sở hữu và uỷ quyền
 
-Mỗi người dùng sở hữu một cặp khoá: khoá công khai (địa chỉ ví) và khoá riêng (chữ ký). Khoá riêng được dùng để ký giao dịch; khoá công khai xác minh chữ ký mà không tiết lộ khoá riêng. Mất khoá riêng đồng nghĩa với mất tài sản — không có cơ chế khôi phục trung tâm.
+Mỗi người dùng sở hữu một cặp khoá: khoá công khai (địa chỉ ví) và khoá riêng (chữ ký). Khoá riêng được dùng để ký giao dịch; khoá công khai xác minh chữ ký mà không tiết lộ khoá riêng. Mất khoá riêng đồng nghĩa với mất tài sản: không có cơ chế khôi phục trung tâm.
 
 ## Kết luận
 
-Blockchain không phải là phép màu. Đó là sự kết hợp tinh tế của các nguyên thuỷ mật mã đã biết, được kết nối theo cách tạo ra một sổ cái không thể sửa đổi mà không cần bên trung gian tin cậy. Hiểu các thành phần này giúp đánh giá các thiết kế mới một cách có hiểu biết — và phân biệt sự đổi mới thực sự với tiếp thị.
+Blockchain không phải là phép màu. Đó là sự kết hợp tinh tế của các nguyên thuỷ mật mã đã biết, được kết nối theo cách tạo ra một sổ cái không thể sửa đổi mà không cần bên trung gian tin cậy. Hiểu các thành phần này giúp đánh giá các thiết kế mới một cách có hiểu biết: và phân biệt sự đổi mới thực sự với tiếp thị.

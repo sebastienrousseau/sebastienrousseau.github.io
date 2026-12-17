@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ìfojúsùn-súnmọ́ terminal olùdàgbà tó ń yí àbájáde compiler Rust — ìbáwí àfojúrí ti ìpilẹ̀ cryptographic aláìléwu ní ìrántí, tó ṣeé yẹ̀wò, lábẹ́ ohun-ìní ìmúdájú báńkì ilé-iṣẹ́"
+banner_alt: "Ìfojúsùn-súnmọ́ terminal olùdàgbà tó ń yí àbájáde compiler Rust: ìbáwí àfojúrí ti ìpilẹ̀ cryptographic aláìléwu ní ìrántí, tó ṣeé yẹ̀wò, lábẹ́ ohun-ìní ìmúdájú báńkì ilé-iṣẹ́"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Ìṣàkóso Cryptographic Láìní Àkókò Ìdúró ní Rust fún Báńkì"
 short_name: "sebastienrousseau"
-subtitle: "Bí ìpilẹ̀ cryptographic Rust mímọ́ ṣe ń jẹ́ kí àwọn báńkì gbé àwọn ọ̀rọ̀-ìgbàláàyè ìbílẹ̀ sí Argon2id pẹ̀lú àwọn ìlọ́pọ̀ HSM — àti ohun tí ó túmọ̀ sí fún ìtẹ́lọ́rùn DORA àti Basel III."
+subtitle: "Bí ìpilẹ̀ cryptographic Rust mímọ́ ṣe ń jẹ́ kí àwọn báńkì gbé àwọn ọ̀rọ̀-ìgbàláàyè ìbílẹ̀ sí Argon2id pẹ̀lú àwọn ìlọ́pọ̀ HSM: àti ohun tí ó túmọ̀ sí fún ìtẹ́lọ́rùn DORA àti Basel III."
 tags: "hsh, Rust, báńkì, cryptography, Argon2id, HSM, DORA, Basel-III, ààbò, open-source, resilience-ìṣiṣẹ́"
 theme-color: "0, 83, 191"
 title: "Dída Ìṣàkóso Ọ̀rọ̀-ìgbàláàyè Bo ní Báńkì Ilé-iṣẹ́: Hashing Aláwọ̀n-méjì àti Àwọn Ìgbéga pẹ̀lú hsh"
@@ -108,13 +108,13 @@ twitter_image_alt: "Àwòrán Aláwọ̀ Dúdú àti Funfun ti Sebastien Roussea
 </aside>
 <!-- lead-end -->
 
-> **Àkótán fún olùgbéjọ́.** Ìmúdájú báńkì tí a kọ́ lòdì sí àpẹẹrẹ ewu 2018 kò bámu mọ́ ìjọba ìlànà 2026. Ìfọ́ tí GPU ń yára, ìpọ̀nlé ASIC, àti ojú ọ̀run lẹ́yìn-quantum tó ń sún mọ́ ti rọ ààlà ààbò PBKDF2 àti scrypt parameter-àkọ́kọ́; Àpilẹ̀kọ 5 DORA ti yí ìbàjẹ́ yẹn padà sí ojúṣe tó ní àkáǹtì fún ìgbìmọ̀ olórí. hsh, ìpilẹ̀ open-source Rust mímọ́, ń yanjú ìṣòro náà ní àwọn ìpele mẹ́ta papọ̀: dispatcher `verify_and_upgrade` tí ń tún hash ẹrí tí a fi pamọ́ ṣe sí àwọn parameter Argon2id lọ́wọ́lọ́wọ́ ní gbogbo login tó ṣaṣeyọrí láìní ferese ìtọ́jú; ìpele peppering tí HSM- tàbí KMS- ń ti lẹ́yìn mọ́ tí ń ṣe pé ìfọwọ́rọ́gba dátábáàsì kan ṣoṣo kò mú ohun aláàrá kankan jáde; àti ẹ̀wọ̀n ìpèsè aláìléwu ní ìrántí tó ń yọ ojú ìkọlù foreign-function-interface tó wà nínú àwọn ilé-ìkàwé cryptographic tí C ń ti lẹ́yìn kúrò. Àbájáde jẹ́ ìpilẹ̀ tó ń tẹ́ DORA, ìbáwí ewu-ìṣiṣẹ́ Basel III, ojúṣe olùṣàkóso àgbà SM&CR, àti ojú-ọ̀run ìṣíkiri lẹ́yìn-quantum NIST IR 8547 lọ́rùn — láìní ìpolówó ìpadàbẹ̀rẹ̀ bulky tí ó ti pọn dandan ní ìtàn láti gbé ohun-ìní ìmúdájú sókè.
+> **Àkótán fún olùgbéjọ́.** Ìmúdájú báńkì tí a kọ́ lòdì sí àpẹẹrẹ ewu 2018 kò bámu mọ́ ìjọba ìlànà 2026. Ìfọ́ tí GPU ń yára, ìpọ̀nlé ASIC, àti ojú ọ̀run lẹ́yìn-quantum tó ń sún mọ́ ti rọ ààlà ààbò PBKDF2 àti scrypt parameter-àkọ́kọ́; Àpilẹ̀kọ 5 DORA ti yí ìbàjẹ́ yẹn padà sí ojúṣe tó ní àkáǹtì fún ìgbìmọ̀ olórí. hsh, ìpilẹ̀ open-source Rust mímọ́, ń yanjú ìṣòro náà ní àwọn ìpele mẹ́ta papọ̀: dispatcher `verify_and_upgrade` tí ń tún hash ẹrí tí a fi pamọ́ ṣe sí àwọn parameter Argon2id lọ́wọ́lọ́wọ́ ní gbogbo login tó ṣaṣeyọrí láìní ferese ìtọ́jú; ìpele peppering tí HSM- tàbí KMS- ń ti lẹ́yìn mọ́ tí ń ṣe pé ìfọwọ́rọ́gba dátábáàsì kan ṣoṣo kò mú ohun aláàrá kankan jáde; àti ẹ̀wọ̀n ìpèsè aláìléwu ní ìrántí tó ń yọ ojú ìkọlù foreign-function-interface tó wà nínú àwọn ilé-ìkàwé cryptographic tí C ń ti lẹ́yìn kúrò. Àbájáde jẹ́ ìpilẹ̀ tó ń tẹ́ DORA, ìbáwí ewu-ìṣiṣẹ́ Basel III, ojúṣe olùṣàkóso àgbà SM&CR, àti ojú-ọ̀run ìṣíkiri lẹ́yìn-quantum NIST IR 8547 lọ́rùn: láìní ìpolówó ìpadàbẹ̀rẹ̀ bulky tí ó ti pọn dandan ní ìtàn láti gbé ohun-ìní ìmúdájú sókè.
 
-Ọ̀pọ̀ ìmúdájú báńkì ilé-iṣẹ́ ṣì ń dúró lórí ìpele ọ̀rọ̀-ìgbàláàyè tí a fikun fún àpẹẹrẹ ewu 2018. Ohun-èlò tó ń fọ́ ọ ti ré e kọjá. Bí àwọn oko GPU ṣe ń tóbi sí àti bí àwọn kọ̀ǹpútà quantum aláyé-cryptography (CRQC) ṣe ń sún mọ́, hashing ìbílẹ̀ — PBKDF2, scrypt àkọ́kọ́ — ń bàjẹ́ lábẹ́ gbogbo wákàtí compute tí àwọn akolù ń lò lórí ìpolówó crack aláìlí-ayélujára. Ìbàjẹ́ náà jẹ́ ìparọ́rọ́: kò sí ohun tó wà nínú dátábáàsì ìṣelọ́jà tó ń sọ fún ọ pé hash tó lágbára àná kò sí mọ́.
+Ọ̀pọ̀ ìmúdájú báńkì ilé-iṣẹ́ ṣì ń dúró lórí ìpele ọ̀rọ̀-ìgbàláàyè tí a fikun fún àpẹẹrẹ ewu 2018. Ohun-èlò tó ń fọ́ ọ ti ré e kọjá. Bí àwọn oko GPU ṣe ń tóbi sí àti bí àwọn kọ̀ǹpútà quantum aláyé-cryptography (CRQC) ṣe ń sún mọ́, hashing ìbílẹ̀ (PBKDF2, scrypt àkọ́kọ́) ń bàjẹ́ lábẹ́ gbogbo wákàtí compute tí àwọn akolù ń lò lórí ìpolówó crack aláìlí-ayélujára. Ìbàjẹ́ náà jẹ́ ìparọ́rọ́: kò sí ohun tó wà nínú dátábáàsì ìṣelọ́jà tó ń sọ fún ọ pé hash tó lágbára àná kò sí mọ́.
 
-Lábẹ́ [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — Digital Operational Resilience Act"), fífi àwọn dúkìá cryptographic ìbílẹ̀, aláìyípadà sílẹ̀ ní ìṣelọ́jà kì í ṣe gbèsè ìmọ̀-ẹ̀rọ mọ́. Ó jẹ́ ojúṣe ìlànà tí a fún ní orúkọ.
+Lábẹ́ [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: Digital Operational Resilience Act"), fífi àwọn dúkìá cryptographic ìbílẹ̀, aláìyípadà sílẹ̀ ní ìṣelọ́jà kì í ṣe gbèsè ìmọ̀-ẹ̀rọ mọ́. Ó jẹ́ ojúṣe ìlànà tí a fún ní orúkọ.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — ìpilẹ̀ hashing ọ̀rọ̀-ìgbàláàyè Rust mímọ́") ń tí ààlà náà mọ́. Ìpilẹ̀ Rust mímọ́, ó ń ṣàkóso ọ̀pọ̀ ọ̀nà hash ní ẹ̀gbẹ́-ẹ̀gbẹ́, ó sì ń gbé àwọn ẹrí aláìlera dìde ní afẹ́fẹ́ nígbà àwọn ìpàdé login tó ń ṣiṣẹ́. Apẹrẹ ìmúdájú ń bámu pẹ̀lú àwọn àṣẹ resilience 2026 láìní àkókò ìṣiṣẹ́ ìtọ́jú, láìní àtúntò tó fipá-mu, láìní ìṣẹ́jú àáyá kan ṣoṣo ti àkókò ìdúró.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: ìpilẹ̀ hashing ọ̀rọ̀-ìgbàláàyè Rust mímọ́") ń tí ààlà náà mọ́. Ìpilẹ̀ Rust mímọ́, ó ń ṣàkóso ọ̀pọ̀ ọ̀nà hash ní ẹ̀gbẹ́-ẹ̀gbẹ́, ó sì ń gbé àwọn ẹrí aláìlera dìde ní afẹ́fẹ́ nígbà àwọn ìpàdé login tó ń ṣiṣẹ́. Apẹrẹ ìmúdájú ń bámu pẹ̀lú àwọn àṣẹ resilience 2026 láìní àkókò ìṣiṣẹ́ ìtọ́jú, láìní àtúntò tó fipá-mu, láìní ìṣẹ́jú àáyá kan ṣoṣo ti àkókò ìdúró.
 
 ## 01. Ìṣòro Ìbàjẹ́ Cryptographic ní Báńkì
 
@@ -122,19 +122,19 @@ Láti ní òye ìnílò ìpilẹ̀ bíi hsh, ẹnìkan gbọ́dọ̀ ní òye ì
 
 **Ààlà ìyára ASIC/GPU.** Àwọn algorithm bíi PBKDF2 ni a ṣe láti jẹ́ àpọ́nlé compute fún àwọn CPU. Lónìí, àwọn akolù ń lo àwọn GPU tó ní parallel gíga láti ṣe àwọn ìkọlù ìwé-ìtumọ̀ aláìlí-ayélujára. Hash ìbílẹ̀ tí a ṣẹ̀dá ní 2018 jẹ́ aláìlera púpọ̀ lòdì sí ọ̀tá 2026.
 
-**Ewu ìṣíkiri big-bang.** Nígbà tí CISO bá pinnu láti gbé sókè láti PBKDF2 sí algorithm aláṣèfun-ìrántí bíi Argon2id, wọn kò lè yí àwọn hash padà láti tún wọn ṣe encrypt. Àwọn ojútùú ìbílẹ̀ — fífipá-mu àtúntò ọ̀rọ̀-ìgbàláàyè olùlò mílíọ̀nù-pupọ̀ — ń fa ìdààmú oníbàárà ńlá àti ewu ìṣiṣẹ́.
+**Ewu ìṣíkiri big-bang.** Nígbà tí CISO bá pinnu láti gbé sókè láti PBKDF2 sí algorithm aláṣèfun-ìrántí bíi Argon2id, wọn kò lè yí àwọn hash padà láti tún wọn ṣe encrypt. Àwọn ojútùú ìbílẹ̀, fífipá-mu àtúntò ọ̀rọ̀-ìgbàláàyè olùlò mílíọ̀nù-pupọ̀, ń fa ìdààmú oníbàárà ńlá àti ewu ìṣiṣẹ́.
 
 **Ẹ̀wọ̀n ìpèsè ilé-ìkàwé C.** Ní ìtàn, middleware báńkì ti gbáralé àwọn ilé-ìkàwé bíi `argonautica` tàbí àwọn ìsopọ̀ C aláìmọ́ fún hashing. Àwọn ilé-ìkàwé wọ̀nyí ń gbé ewu ẹ̀wọ̀n-ìpèsè ìparọ́rọ́: buffer-overflow ìrántí kan ṣoṣo nínú module ìmúdájú lè yọrí sí remote code execution (RCE) ní ìpele aládájú jùlọ ti stack báńkì.
 
-### Ìfiwéra algorithm — ìdúró ohun-èlò àti ipò àtúntò
+### Ìfiwéra algorithm: ìdúró ohun-èlò àti ipò àtúntò
 
 Àwọn algorithm mẹ́ta tí báńkì máa ń pàdé ní ojúlówó nínú corpus ìṣíkiri yàtọ̀ síra díẹ̀ ní yíyàn primitive cryptographic, ṣùgbọ́n wọ́n yàtọ̀ gan-an ní bí wọ́n ṣe ń dàgbà lábẹ́ ìfipá ohun-èlò. Tábìlì tó wà nísàlẹ̀ ń ṣe ìsọnísókí ipò ojúlówó.
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | Rárá | Kéré — ó ń vectorise lórí GPU; kéré sí millisecond fún àbámu lórí ohun-èlò commodity. | Iye iteration nìkan. | Ìbílẹ̀. Ó tẹ́wọ́gbà gẹ́gẹ́ bí fallback ẹgbẹ́-verify nígbà ìṣíkiri nìkan. |
-| **scrypt** | Bẹ́ẹ̀ni (níwọ̀nba) | Àárín — iye owó ìrántí ń ṣẹ́gun àwọn oko GPU rírọrùn; ó ṣeé fún ASIC ní àpapọ̀. | `N` (CPU/ìrántí), `r` (iye block), `p` (parallelism). | A ti fẹ̀yìntì fún greenfield. Ó ṣì ń ṣiṣẹ́ nínú àwọn corpus ìṣíkiri. |
-| **Argon2id** | Bẹ́ẹ̀ni (gíga) | Gíga — ó le ní ìrántí àti àkókò; ó ń kọjú àwọn ìkọlù side-channel àti TMTO. | Iye owó ìrántí (`m`), iye owó àkókò (`t`), parallelism (`p`), aṣírí (pepper). | Aláyípadà tó tọ́ ṣe ìṣèdá. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
+| **PBKDF2** | Rárá | Kéré: ó ń vectorise lórí GPU; kéré sí millisecond fún àbámu lórí ohun-èlò commodity. | Iye iteration nìkan. | Ìbílẹ̀. Ó tẹ́wọ́gbà gẹ́gẹ́ bí fallback ẹgbẹ́-verify nígbà ìṣíkiri nìkan. |
+| **scrypt** | Bẹ́ẹ̀ni (níwọ̀nba) | Àárín: iye owó ìrántí ń ṣẹ́gun àwọn oko GPU rírọrùn; ó ṣeé fún ASIC ní àpapọ̀. | `N` (CPU/ìrántí), `r` (iye block), `p` (parallelism). | A ti fẹ̀yìntì fún greenfield. Ó ṣì ń ṣiṣẹ́ nínú àwọn corpus ìṣíkiri. |
+| **Argon2id** | Bẹ́ẹ̀ni (gíga) | Gíga: ó le ní ìrántí àti àkókò; ó ń kọjú àwọn ìkọlù side-channel àti TMTO. | Iye owó ìrántí (`m`), iye owó àkókò (`t`), parallelism (`p`), aṣírí (pepper). | Aláyípadà tó tọ́ ṣe ìṣèdá. OWASP, NIST SP 800-63B-4 draft, FedRAMP. |
 
 Àyọkà fún ètò ìṣíkiri kéré: PBKDF2 jẹ́ ipò *ẹgbẹ́-verify*, kì í ṣe ojú-ọ̀nà *ẹgbẹ́-write*. Login tó ṣaṣeyọrí kọ̀ọ̀kan lórí àkọsílẹ̀ PBKDF2 gbọ́dọ̀ ṣe àkọsílẹ̀ Argon2id ní jíjáde.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Àpẹẹrẹ ìṣèdá — dispatch `verify_and_upgrade`
+### Àpẹẹrẹ ìṣèdá: dispatch `verify_and_upgrade`
 
 Ojú ìṣopọ̀ inú iṣẹ́ ìmúdájú kéré. Ọ̀nà kóòdù ìbílẹ̀ ṣì wà gẹ́gẹ́ bí fallback; ọ̀nà kóòdù tuntun ni dispatcher.
 
@@ -214,9 +214,9 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 - **Ìmọ̀-ipò.** `verify_and_upgrade` ń yẹ ìbẹ̀rẹ̀ string PHC wò. Tí àmì algorithm bá jẹ́ ìbílẹ̀, ìpilẹ̀ náà ń mú re-hash dìde lórí lódì sí ìlànà Argon2id tí a ṣètò. Kò sí branching nínú kóòdù tó ń pè ní.
 - **Atomicity.** Re-hashing ń ṣẹlẹ̀ nìkan lẹ́yìn tí ìmúdájú ìbílẹ̀ bá ṣaṣeyọrí, nínú ìṣẹ̀lẹ̀ ìmúdájú kan-náà. Kò sí iṣẹ́ batch tó yà sọ́tọ̀, kò sí ferese ìṣíkiri tí a ṣètò, àti kò sí ìṣíkiri bulky tí ń ba run láti yí padà.
-- **Ìfimúró.** Variant `UpgradeResult::Upgraded` ń gbé string PHC tuntun. Ohun-èlò ń pa á mọ́ nípasẹ̀ ọ̀nà dátà kan-náà tó ti wà tẹ́lẹ̀ fún àkọsílẹ̀ ìbílẹ̀ — kò sí ojú-ọ̀nà write parallel, kò sí ètò write àpá-méjì.
+- **Ìfimúró.** Variant `UpgradeResult::Upgraded` ń gbé string PHC tuntun. Ohun-èlò ń pa á mọ́ nípasẹ̀ ọ̀nà dátà kan-náà tó ti wà tẹ́lẹ̀ fún àkọsílẹ̀ ìbílẹ̀: kò sí ojú-ọ̀nà write parallel, kò sí ètò write àpá-méjì.
 
-**Àwọn ipò àìṣàṣeyọrí.** Tí write dátábáàsì bá kùnà tàbí KMS kò ṣeé dé fún àkókò díẹ̀ nígbà write ìgbéga, ìpàdé ṣì ń ṣaṣeyọrí lòdì sí hash ìbílẹ̀, àkọsílẹ̀ sì ṣì ń wà lórí algorithm àtijọ́. Login tó ṣaṣeyọrí tó tẹ̀lé e ń gbìyànjú ìgbéga lẹ́ẹ̀kansí. Kò sí ipò tí a ti ṣíkiri níwọ̀nba àti kò sí àìṣàṣeyọrí tí olùlò lè rí — ìṣíkiri jẹ́ monotonic kọjá àwọn ìṣẹ̀lẹ̀ login, iye owó fún àkọsílẹ̀ kọ̀ọ̀kan fún ìgbéga tó kùnà sì jẹ́ àtúngbìyànjú kan ṣoṣo lórí login tó tẹ̀lé e.
+**Àwọn ipò àìṣàṣeyọrí.** Tí write dátábáàsì bá kùnà tàbí KMS kò ṣeé dé fún àkókò díẹ̀ nígbà write ìgbéga, ìpàdé ṣì ń ṣaṣeyọrí lòdì sí hash ìbílẹ̀, àkọsílẹ̀ sì ṣì ń wà lórí algorithm àtijọ́. Login tó ṣaṣeyọrí tó tẹ̀lé e ń gbìyànjú ìgbéga lẹ́ẹ̀kansí. Kò sí ipò tí a ti ṣíkiri níwọ̀nba àti kò sí àìṣàṣeyọrí tí olùlò lè rí: ìṣíkiri jẹ́ monotonic kọjá àwọn ìṣẹ̀lẹ̀ login, iye owó fún àkọsílẹ̀ kọ̀ọ̀kan fún ìgbéga tó kùnà sì jẹ́ àtúngbìyànjú kan ṣoṣo lórí login tó tẹ̀lé e.
 
 ## 04. Hash Peppered nípasẹ̀ Ìlọ́pọ̀ HSM / KMS
 
@@ -224,7 +224,7 @@ Hashing ọ̀rọ̀-ìgbàláàyè àpẹẹrẹ ń dáàbò bo lòdì sí ìjò
 
 hsh ń mú ìpele ààbò "peppered" tó lágbára wá. Nípa dída pọ̀ pẹ̀lú Hardware Security Modules (HSM) tàbí àwọn Iṣẹ́ Ìṣàkóso Bọtìnnì (KMS) cloud-native, a ń di àbájáde Argon2id ìparí pẹ̀lú kọ́kọ́rọ́ àpọ́nlé tó gíga tí kò fi ààlà ohun-èlò aláìléwu sílẹ̀. Tí a bá yọ dátábáàsì olùlò jáde, akolù ní àwọn blob ìpamọ́ nìkan. Wọn kò lè bẹ̀rẹ̀ sí ní fọ́ àwọn ọ̀rọ̀-ìgbàláàyè láìsí pé wọ́n tún wọlé sí apẹrẹ HSM tí a fi sí ààlà ti ara báńkì.
 
-Àwòrán ìṣètò tó wà nísàlẹ̀ ń tọ́ ọ̀nà aṣírí náà. Pepper kì í dé inú dátábáàsì rárá; dátábáàsì kì í gbé ohunkóhun tó ṣeé dé fún ara rẹ̀. Àwọn ìpamọ́ méjèèjì lè kùnà ní ọ̀tọ̀ọ̀tọ̀ — ètò náà ń pàdánù ìkọ̀kọ̀ nìkan tí àwọn méjèèjì bá kùnà papọ̀.
+Àwòrán ìṣètò tó wà nísàlẹ̀ ń tọ́ ọ̀nà aṣírí náà. Pepper kì í dé inú dátábáàsì rárá; dátábáàsì kì í gbé ohunkóhun tó ṣeé dé fún ara rẹ̀. Àwọn ìpamọ́ méjèèjì lè kùnà ní ọ̀tọ̀ọ̀tọ̀: ètò náà ń pàdánù ìkọ̀kọ̀ nìkan tí àwọn méjèèjì bá kùnà papọ̀.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Àpẹẹrẹ ìṣèdá — Argon2id peppered tí HSM ń tì lẹ́yìn
+### Àpẹẹrẹ ìṣèdá: Argon2id peppered tí HSM ń tì lẹ́yìn
 
 A ń rí pepper láti HSM ní àkókò ìbéèrè, kì í ṣe láti inú fáìlì ìṣètò. `Argon2::new_with_secret` ń jẹ ẹ́ nípasẹ̀ parameter aṣírí algorithm, kì í ṣe nípasẹ̀ ìjùmọ̀sọ̀rọ̀ string.
 
@@ -289,7 +289,7 @@ async fn authenticate_with_hsm(
 
 - **Yíyí kọ́kọ́rọ́ padà gẹ́gẹ́ bí ìṣòro ìṣàkóso-kọ́kọ́rọ́.** Pepper ń gbé lẹ́yìn ààlà HSM/KMS, kì í ṣe nínú dátábáàsì. Yíyípadà di ìyípadà ìṣàkóso-kọ́kọ́rọ́, kì í ṣe ìpolówó re-hashing kọjá ohun-ìní olùlò. Àwọn hash tuntun ń di mọ́ ìpele pepper lọ́wọ́lọ́wọ́; àwọn hash àtijọ́ ń verify lábẹ́ ìpele tí wọ́n dìmọ́ títí tí wọ́n ó fi gòkè ní ọ̀nà aládàṣe.
 - **Pípín àwọn iṣẹ́.** Idanimọ̀ iṣẹ́ tó ń ka pepper gbọ́dọ̀ jẹ́ aṣèyẹ̀wò àti aláṣẹ kéréjùlọ. Ìyọ dátábáàsì jáde pẹ̀lú láìsí grant HSM tó bámu kò mú ohun aláàrá kankan wá. Ìfọwọ́rọ́gba grant-HSM láìsí dátábáàsì kò mú ohun tó ṣeé dé kankan wá. Ààlà ìbúgbàù àìṣàṣeyọrí ẹnì kọ̀ọ̀kan ní bound.
-- **Yẹra fún àwọn àìlera length-extension àti concat.** Lílo parameter aṣírí Argon2 dípò ìjùmọ̀sọ̀rọ̀ string ń yọ ẹ̀yà àwọn àìlera cryptographic gbogbo — length-extension, ìjùmọ̀sọ̀rọ̀ UTF-8 tí ó wà ní àìtọ́, àwọn àìlera ìtò salt/pepper — kúrò ní ojú ìṣèdá.
+- **Yẹra fún àwọn àìlera length-extension àti concat.** Lílo parameter aṣírí Argon2 dípò ìjùmọ̀sọ̀rọ̀ string ń yọ ẹ̀yà àwọn àìlera cryptographic gbogbo (length-extension, ìjùmọ̀sọ̀rọ̀ UTF-8 tí ó wà ní àìtọ́, àwọn àìlera ìtò salt/pepper) kúrò ní ojú ìṣèdá.
 
 ## 05. Ìbámu Ìlànà: DORA, Basel III, àti SM&CR
 
@@ -303,7 +303,7 @@ async fn authenticate_with_hsm(
 Ilé-ìkàwé náà jẹ́ open-source, ó ti kọ̀wé, ó sì ń lo Argon2id nípasẹ̀ crate `argon2` kan-náà tí ó ń ti ètò hashing-ọ̀rọ̀-ìgbàláàyè RustCrypto lẹ́yìn. Gbígbà-tier-1 ń tẹ̀lé ìṣàwárí dáadáa ti báńkì funra rẹ̀: àyẹ̀wò kóòdù aládàrúpọ̀, ẹ̀rí kíkọ́ tó ṣeé tún ṣe, pinning igi ìgbáralé, ìdánwò ìṣopọ̀ pẹ̀lú olùpèsè HSM, àti ìfọwọ́sí Ewu Ìṣiṣẹ́. hsh ń pèsè ìpilẹ̀; báńkì ń ṣe ìfọwọ́sí gbígbé deploy náà.
 
 **Báwo ni `verify_and_upgrade` ṣe ń yẹra fún ewu ìṣíkiri bulky?**
-Olùverify ń yẹ string PHC wò ní àkókò parse, ó ń sá algorithm ìbílẹ̀ láti fọwọ́sí ọ̀rọ̀-ìgbàláàyè, ó sì — tí algorithm tí a fi pamọ́ tàbí ipele parameter bá wà nísàlẹ̀ ipele lọ́wọ́lọ́wọ́ — ń tún plaintext hash lábẹ́ Argon2id pẹ̀lú pepper HSM tí a dìmọ́, ó sì ń kọ string PHC tuntun padà ní atomic. Olùlò ń ní ìrírí login àpẹẹrẹ. Ohun-ìní ń lágbára sí i ní àkọsílẹ̀ kan fún ìmúdájú tó ṣaṣeyọrí kọ̀ọ̀kan. Kò sí ìpolówó àtúntò, kò sí ferese ìtọ́jú, kò sí ìṣẹ̀lẹ̀ ewu ìṣiṣẹ́.
+Olùverify ń yẹ string PHC wò ní àkókò parse, ó ń sá algorithm ìbílẹ̀ láti fọwọ́sí ọ̀rọ̀-ìgbàláàyè, ó sì, tí algorithm tí a fi pamọ́ tàbí ipele parameter bá wà nísàlẹ̀ ipele lọ́wọ́lọ́wọ́, ń tún plaintext hash lábẹ́ Argon2id pẹ̀lú pepper HSM tí a dìmọ́, ó sì ń kọ string PHC tuntun padà ní atomic. Olùlò ń ní ìrírí login àpẹẹrẹ. Ohun-ìní ń lágbára sí i ní àkọsílẹ̀ kan fún ìmúdájú tó ṣaṣeyọrí kọ̀ọ̀kan. Kò sí ìpolówó àtúntò, kò sí ferese ìtọ́jú, kò sí ìṣẹ̀lẹ̀ ewu ìṣiṣẹ́.
 
 **Kí ló ṣẹlẹ̀ sí àwọn àkáǹtì dormant tí kò ní login rárá?**
 Àwọn àkọsílẹ̀ tí kò ní authenticate kò ní re-hash. Àwọn báńkì ń yanjú èyí pẹ̀lú àwọn ìlànà afikún méjì: ipele dormancy tí a kọ̀wé (sábà 18–24 oṣù) lẹ́yìn èyí tí a fi àkáǹtì sí àtúntò aládájú lábẹ́ ìpolówó tí a ṣàkóso, àti ṣíṣe re-hash synthetic nígbà ìtọ́jú tí a ṣètò fún àwọn àkáǹtì nínú àwọn ẹgbẹ́ ìtàn (iye-gíga, aládájú-gíga, aṣàkóso). Méjèèjì jẹ́ ìlànà, kì í ṣe ìṣe ilé-ìkàwé; hsh ń kọ ìpinnu dispatch sílẹ̀ nínú audit telemetry kí olùní ìṣiṣẹ́ lè fihan agbára.
@@ -312,25 +312,25 @@ Olùverify ń yẹ string PHC wò ní àkókò parse, ó ń sá algorithm ìbíl
 HSM kan-náà tó ń fọwọ́sí àwọn iṣẹ́ ìsanwó tó sì ń yí àwọn kọ́kọ́rọ́ KMS padà ni ó wà lórí ọ̀nà. Ewu jẹ́ kan-náà sí ipò báńkì tó ti wà tẹ́lẹ̀; hsh ń jogún rẹ̀ dípò ìmú u wá. Àwọn ìdín-kù jẹ́ àpẹẹrẹ: àwọn HSM pair HA, àwọn agbègbè KMS hot-spare, ìrí pepper olùmọ̀-ìbéèrè pẹ̀lú àtúntò circuit-breaker sí ipò ka-nìkan, àti runbook ìṣiṣẹ́ tí ó dájú fún àìsí HSM. Pepper jẹ́ parameter aṣírí `argon2`, a ń jẹ ẹ́ ní ojú-iṣẹ́ a sì ń jù ú síta láti inú ìrántí lẹ́yìn lílò.
 
 **Níbo ni hsh dúró sí lóri ìṣíkiri lẹ́yìn-quantum?**
-hsh jẹ́ ìpilẹ̀ hashing ọ̀rọ̀-ìgbàláàyè-àti-aṣírí, kì í ṣe primitive key-encapsulation tàbí signature. Ìyípadà PQC tí a kọ̀wé nínú [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") ń lépa ìṣètò kọ́kọ́rọ́ (ML-KEM, FIPS 203) àti àwọn signature (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Ìpele hashing tí hsh ń bo jẹ́ orthogonal ní gbogbogbò sí ìṣíkiri yẹn. Méjèèjì ń pàdé ní ìpele ìpilẹ̀ — méjèèjì fẹ́ ẹ̀wọ̀n ìpèsè cryptographic aláìléwu ní ìrántí, tó ṣeé yẹ̀wò, tó ṣeé tún ṣe — eyi ti jẹ́ ipo tí hsh ń jẹ́ kí ó ṣeé ṣe lónìí.
+hsh jẹ́ ìpilẹ̀ hashing ọ̀rọ̀-ìgbàláàyè-àti-aṣírí, kì í ṣe primitive key-encapsulation tàbí signature. Ìyípadà PQC tí a kọ̀wé nínú [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transition to Post-Quantum Cryptography Standards") ń lépa ìṣètò kọ́kọ́rọ́ (ML-KEM, FIPS 203) àti àwọn signature (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Ìpele hashing tí hsh ń bo jẹ́ orthogonal ní gbogbogbò sí ìṣíkiri yẹn. Méjèèjì ń pàdé ní ìpele ìpilẹ̀ (méjèèjì fẹ́ ẹ̀wọ̀n ìpèsè cryptographic aláìléwu ní ìrántí, tó ṣeé yẹ̀wò, tó ṣeé tún ṣe) eyi ti jẹ́ ipo tí hsh ń jẹ́ kí ó ṣeé ṣe lónìí.
 
 ## Ìparí
 
-Deploy-and-forget fún hashing ọ̀rọ̀-ìgbàláàyè ti parí. DORA ti gbé ìparọ́rọ́ cryptographic láti inú gbèsè ìmọ̀-ẹ̀rọ sí inú ojúṣe ìlànà tí a fún ní orúkọ, ìbẹ̀rù ohun-èlò sì ń ga sí i ní ọdún kọ̀ọ̀kan. Ìfikún hsh kì í ṣe algorithm tó lágbára sí i — Argon2id ti wà fún ọ̀pọ̀ ọdún. Ìfikún náà ni ohun èlò ìṣiṣẹ́ láti ṣíkiri sí i láìní ṣíṣe ètò àkókò ìdúró, láìní fífipá-mu àtúntò olùlò, àti láìní fífi ìgbẹ́kẹ̀lé sí shim FFI ti C pẹ̀lú ọ̀nà ìmúdájú báńkì.
+Deploy-and-forget fún hashing ọ̀rọ̀-ìgbàláàyè ti parí. DORA ti gbé ìparọ́rọ́ cryptographic láti inú gbèsè ìmọ̀-ẹ̀rọ sí inú ojúṣe ìlànà tí a fún ní orúkọ, ìbẹ̀rù ohun-èlò sì ń ga sí i ní ọdún kọ̀ọ̀kan. Ìfikún hsh kì í ṣe algorithm tó lágbára sí i: Argon2id ti wà fún ọ̀pọ̀ ọdún. Ìfikún náà ni ohun èlò ìṣiṣẹ́ láti ṣíkiri sí i láìní ṣíṣe ètò àkókò ìdúró, láìní fífipá-mu àtúntò olùlò, àti láìní fífi ìgbẹ́kẹ̀lé sí shim FFI ti C pẹ̀lú ọ̀nà ìmúdájú báńkì.
 
-[Kóòdù orísun hsh](https://github.com/sebastienrousseau/hsh "hsh — ìpilẹ̀ hashing ọ̀rọ̀-ìgbàláàyè Rust mímọ́, ìwé-àṣẹ MIT àti Apache 2.0 méjèèjì") wà lábẹ́ ìwé-àṣẹ MIT àti Apache 2.0 méjèèjì.
+[Kóòdù orísun hsh](https://github.com/sebastienrousseau/hsh "hsh: ìpilẹ̀ hashing ọ̀rọ̀-ìgbàláàyè Rust mímọ́, ìwé-àṣẹ MIT àti Apache 2.0 méjèèjì") wà lábẹ́ ìwé-àṣẹ MIT àti Apache 2.0 méjèèjì.
 
 ## Àwọn ìtọ́kasí
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Wà ní: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Wà ní: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Wà ní: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Wà ní: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Wà ní: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Wà ní: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Wà ní: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Wà ní: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Wà ní: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

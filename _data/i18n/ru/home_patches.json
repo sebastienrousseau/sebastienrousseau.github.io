@@ -1,5 +1,5 @@
 {
-  "_comment": "RU home-page chrome patches — DRAFT pending native review. Mirrors FR/ES/AR/DE home_patches.json shape. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "RU home-page chrome patches: DRAFT pending native review. Mirrors FR/ES/AR/DE home_patches.json shape. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "Квантовые вычисления угрожают криптографическим основам финансовых услуг. Платежи — от расчётов в реальном времени до трансграничных — опираются на защиту, которую квантовые вычисления в конечном счёте сделают устаревшей."
+      "Квантовые вычисления угрожают криптографическим основам финансовых услуг. Платежи, от расчётов в реальном времени до трансграничных, опираются на защиту, которую квантовые вычисления в конечном счёте сделают устаревшей."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,12 +138,12 @@
       ">Свежие исследования и статьи по квантово-устойчивой криптографии, миграции на ISO 20022 и будущему оптовых платежей.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>В рамках GENIUS Act стейблкоины не могут выплачивать доходность. Заявки BlackRock BRSRV и BSTBL раскрывают обходной путь: токенизированный фонд денежного рынка, работающий параллельно с регулируемым стейблкоином и обеспечивающий доходность через соответствующий смежный рельс.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",
-      "<p class=newsroom-excerpt>Квантовый риск перешёл из области исследовательского любопытства в активный регуляторный мандат. С публикацией дорожной карты G7 в январе 2026 года и подтверждением жизнеспособности проектом BIS Project Leap в действующих платёжных системах вопрос для совета директоров — уже не о том, стоит ли мигрировать.</p>"
+      "<p class=newsroom-excerpt>Квантовый риск перешёл из области исследовательского любопытства в активный регуляторный мандат. С публикацией дорожной карты G7 в январе 2026 года и подтверждением жизнеспособности проектом BIS Project Leap в действующих платёжных системах вопрос для совета директоров: уже не о том, стоит ли мигрировать.</p>"
     ],
     [
       "<p class=newsroom-excerpt>From November 2026, SWIFT CBPR\\+ rejects unstructured postal addresses in cross-border payment messages\\. Six months out, 65% of pacs\\.008 messages still ship non-compliant addresses and 44% of banks remain behind on the remediation programme\\.</p>",

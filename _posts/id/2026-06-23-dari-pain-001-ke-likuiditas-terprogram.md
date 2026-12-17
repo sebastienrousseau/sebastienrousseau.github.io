@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Arteri baja pusat kliring modern saat fajar — melambangkan ISO 20022 pain.001 dan pacs.008 sebagai sistem saraf otonom yang membawa likuiditas terprogram di seluruh treasury global, SWIFT MX, dan rel CBPR+"
+banner_alt: "Arteri baja pusat kliring modern saat fajar: melambangkan ISO 20022 pain.001 dan pacs.008 sebagai sistem saraf otonom yang membawa likuiditas terprogram di seluruh treasury global, SWIFT MX, dan rel CBPR+"
 banner_height: "1597"
 banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Hak Cipta 2025 - 2026 - Sebastien Rousseau. Seluruh hak cipta dilindungi."
 date: "June 23, 2026"
-description: "ISO 20022 pain.001 dan pacs.008 pada 2026 — bagaimana API treasury MX-native, alamat terstruktur, dan likuiditas terprogram membangun ulang sistem saraf otonom treasury CIB."
+description: "ISO 20022 pain.001 dan pacs.008 pada 2026: bagaimana API treasury MX-native, alamat terstruktur, dan likuiditas terprogram membangun ulang sistem saraf otonom treasury CIB."
 format-detection: "telephone=no"
 hreflang: "id"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programma
 category: "Teknologi"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "ISO 20022 pain.001 dan pacs.008 pada 2026 — bagaimana API treasury MX-native, alamat terstruktur, dan likuiditas terprogram membangun ulang sistem saraf otonom treasury CIB."
+item_description: "ISO 20022 pain.001 dan pacs.008 pada 2026: bagaimana API treasury MX-native, alamat terstruktur, dan likuiditas terprogram membangun ulang sistem saraf otonom treasury CIB."
 item_guid: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_pub_date: "Tue, 23 Jun 2026 07:07:07 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "ISO 20022 pain.001 dan pacs.008 pada 2026 — bagaimana API treasury MX-native, alamat terstruktur, dan likuiditas terprogram membangun ulang sistem saraf otonom treasury CIB."
+twitter_description: "ISO 20022 pain.001 dan pacs.008 pada 2026: bagaimana API treasury MX-native, alamat terstruktur, dan likuiditas terprogram membangun ulang sistem saraf otonom treasury CIB."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -109,7 +109,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Poin Utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Tenggat waktu itu nyata.</strong> SWIFT memensiunkan standar MT lintas-batas pada 22 November 2026. Koeksistensi berakhir. Alamat terstruktur menjadi wajib.</li>
-  <li><strong>MX adalah substrat data, bukan format kawat.</strong> pain.001 dan pacs.008 membawa data remitansi, tujuan, regulasi, dan pihak yang tidak pernah bisa dibawa MT103 — dan agen membutuhkan setiap field.</li>
+  <li><strong>MX adalah substrat data, bukan format kawat.</strong> pain.001 dan pacs.008 membawa data remitansi, tujuan, regulasi, dan pihak yang tidak pernah bisa dibawa MT103: dan agen membutuhkan setiap field.</li>
   <li><strong>Model surcharge akan mendisiplinkan yang tertinggal.</strong> Bank koresponden sudah mematok harga terjemahan MT-ke-MX sebagai pajak transaksi. Pada Q4 2026 ia menjadi hambatan struktural terhadap margin.</li>
   <li><strong>API treasury harus ISO-first.</strong> Bungkus pain.001 dalam JSON jika perlu, tetapi skema, alamat terstruktur, dan kode tujuan tetap kanonik dari ujung ke ujung.</li>
 </ul>
@@ -117,17 +117,17 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-> **Ringkasan eksekutif.** Lima bulan sebelum cut-over SWIFT MT/MX 22 November 2026, ISO 20022 telah berhenti menjadi proyek migrasi dan menjadi substrat data untuk treasury Corporate and Investment Banking. 44% bank yang dilaporkan tertinggal dalam survei kesiapan RedCompass Labs tidak tertinggal dalam pertukaran format kawat; mereka tertinggal dalam kewajiban yang dapat dipertanggungjawabkan dewan untuk menyampaikan kode tujuan terstruktur, alamat `<PstlAdr>` terstruktur, dan data remitansi patuh-CBPR+ ke setiap pembayaran lintas-batas yang mereka prakarsai atau terima. Artikel ini membingkai pain.001 sebagai detak jantung tumpukan likuiditas terprogram — seperti apa skema kanonik ISO-first, ingres validasi-saat-parse, dan bidang kendali yang mengonsumsi pacs.008 secara langsung terlihat dalam produksi — dan seperti apa penalti regulasi bagi bank yang tiba pada 22 November masih memperlakukannya sebagai masalah terjemahan.
+> **Ringkasan eksekutif.** Lima bulan sebelum cut-over SWIFT MT/MX 22 November 2026, ISO 20022 telah berhenti menjadi proyek migrasi dan menjadi substrat data untuk treasury Corporate and Investment Banking. 44% bank yang dilaporkan tertinggal dalam survei kesiapan RedCompass Labs tidak tertinggal dalam pertukaran format kawat; mereka tertinggal dalam kewajiban yang dapat dipertanggungjawabkan dewan untuk menyampaikan kode tujuan terstruktur, alamat `<PstlAdr>` terstruktur, dan data remitansi patuh-CBPR+ ke setiap pembayaran lintas-batas yang mereka prakarsai atau terima. Artikel ini membingkai pain.001 sebagai detak jantung tumpukan likuiditas terprogram: seperti apa skema kanonik ISO-first, ingres validasi-saat-parse, dan bidang kendali yang mengonsumsi pacs.008 secara langsung terlihat dalam produksi: dan seperti apa penalti regulasi bagi bank yang tiba pada 22 November masih memperlakukannya sebagai masalah terjemahan.
 
 Pada Juni 2026, ISO 20022 berhenti menjadi kisah migrasi. Ia adalah substrat. Setiap bank korporasi dan investasi serius kini memperlakukan `pain.001`, `pacs.008`, dan `camt.053` sebagai model data utama untuk treasury, bukan format kawat untuk diterjemahkan di tepi. Namun, dengan lima bulan menuju [cut-over SWIFT MT/MX 22 November 2026](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: tenggat ISO 20022 pada 2026 dan seterusnya"), [hampir setengah bank dunia tetap tertinggal](https://financialit.net/news/banking/nearly-half-banks-are-behind-iso-20022 "Financial IT: hampir setengah bank tertinggal dalam ISO 20022") untuk memenuhi kewajiban data terstruktur, alamat terstruktur, dan CBPR+ yang dituntut jaringan.
 
-Angka itu — 44% menurut survei industri terbaru — adalah fakta tunggal terpenting dalam pembayaran lintas-batas tahun ini. Ini bukan cerita teknologi. Ini cerita akuntabilitas dewan. Bank yang sampai pada 22 November masih mengeluarkan pesan MT103 atau pain.001 dengan blok alamat tidak terstruktur akan terputus dari koresponden MX-only, dikenakan surcharge oleh sisanya, dan tidak dapat memberi makan mesin treasury agentik mana pun yang bergantung pada data tujuan, remitansi, dan regulasi yang dapat dibaca mesin.
+Angka itu, 44% menurut survei industri terbaru, adalah fakta tunggal terpenting dalam pembayaran lintas-batas tahun ini. Ini bukan cerita teknologi. Ini cerita akuntabilitas dewan. Bank yang sampai pada 22 November masih mengeluarkan pesan MT103 atau pain.001 dengan blok alamat tidak terstruktur akan terputus dari koresponden MX-only, dikenakan surcharge oleh sisanya, dan tidak dapat memberi makan mesin treasury agentik mana pun yang bergantung pada data tujuan, remitansi, dan regulasi yang dapat dibaca mesin.
 
-Artikel 2023 di situs ini, [Mengotomatisasi Pembuatan Berkas Pembayaran yang Patuh ISO 20022 dengan pain.001](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001), membingkai pain.001 sebagai masalah pembuatan. Pada 2026 bingkai itu berbeda. pain.001 kini adalah detak jantung tumpukan likuiditas terprogram — yang oleh [Indeks Treasury Otonom 2026](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026) disebut sistem saraf otonom treasury CIB. Pesan adalah sinyal. Skema adalah pengkabelan.
+Artikel 2023 di situs ini, [Mengotomatisasi Pembuatan Berkas Pembayaran yang Patuh ISO 20022 dengan pain.001](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001), membingkai pain.001 sebagai masalah pembuatan. Pada 2026 bingkai itu berbeda. pain.001 kini adalah detak jantung tumpukan likuiditas terprogram: yang oleh [Indeks Treasury Otonom 2026](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026) disebut sistem saraf otonom treasury CIB. Pesan adalah sinyal. Skema adalah pengkabelan.
 
 ## 01. Akhir koeksistensi
 
-Periode koeksistensi MT/MX SWIFT berakhir pada 22 November 2026. Setelah tanggal itu, kategori FIN MT lintas-batas — MT103, MT202, MT202COV, dan pesan pelaporan MT9xx terkait — dipensiunkan dari penggunaan lintas-batas. [Briefing "bab terakhir" Banking Vision](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022 — bab terakhir dimulai") menggambarkannya dengan tepat: ini bukan perpanjangan lain. Gerbang terjemahan jaringan akan terus beroperasi, tetapi setiap bank yang mengirim atau menerima pesan terjemahan membayar dua kali untuk hak itu — sekali dalam biaya, sekali dalam kehilangan fidelitas data.
+Periode koeksistensi MT/MX SWIFT berakhir pada 22 November 2026. Setelah tanggal itu, kategori FIN MT lintas-batas (MT103, MT202, MT202COV, dan pesan pelaporan MT9xx terkait) dipensiunkan dari penggunaan lintas-batas. [Briefing "bab terakhir" Banking Vision](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022, bab terakhir dimulai") menggambarkannya dengan tepat: ini bukan perpanjangan lain. Gerbang terjemahan jaringan akan terus beroperasi, tetapi setiap bank yang mengirim atau menerima pesan terjemahan membayar dua kali untuk hak itu: sekali dalam biaya, sekali dalam kehilangan fidelitas data.
 
 Masalah strukturalnya adalah data. MT103 membawa 35 karakter remitansi tidak terstruktur dalam field 70 dan alamat teks bebas dalam field 50K. pacs.008 membawa `<RmtInf>` dengan referensi kreditor terstruktur, `<PstlAdr>` dengan jalan, kode pos, kota, dan kode negara sebagai elemen diskrit, dan `<RgltryRptg>` untuk kewajiban spesifik-yurisdiksi. Penguatan CBPR+ 2024 mengubah apa yang dulu adalah field "boleh" menjadi field "harus". Bank yang menerjemahkan turun ke MT103 kehilangan data yang mereka butuhkan untuk memenuhi [Rekomendasi FATF 16](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "Rekomendasi FATF") tentang informasi pemrakarsa dan penerima.
 
@@ -135,7 +135,7 @@ Koeksistensi adalah kesopanan. Itu sudah berakhir.
 
 ## 02. ISO sebagai substrat data untuk agen
 
-Pekerjaan menarik dalam treasury 2026 berada di atas skema. Mesin likuiditas terprogram, pengoptimal kredit intraday, dan alur kerja treasury agentik semuanya bergantung pada data pembayaran yang dapat dibaca mesin dan tervalidasi skema. Secara praktis, treasury agentik secara otomatis mengoptimalkan pemosisian likuiditas intraday dengan merekonsiliasi kode `<Purp>` terstruktur dan data remitansi terhadap kebutuhan pendanaan real-time — memindahkan kas, menarik dari lini kredit, atau menahan eksekusi tanpa campur tangan manusia. MT103 tidak dapat memasoknya. pacs.008 bisa.
+Pekerjaan menarik dalam treasury 2026 berada di atas skema. Mesin likuiditas terprogram, pengoptimal kredit intraday, dan alur kerja treasury agentik semuanya bergantung pada data pembayaran yang dapat dibaca mesin dan tervalidasi skema. Secara praktis, treasury agentik secara otomatis mengoptimalkan pemosisian likuiditas intraday dengan merekonsiliasi kode `<Purp>` terstruktur dan data remitansi terhadap kebutuhan pendanaan real-time: memindahkan kas, menarik dari lini kredit, atau menahan eksekusi tanpa campur tangan manusia. MT103 tidak dapat memasoknya. pacs.008 bisa.
 
 [Laporan BIS CPMI tentang harmonisasi ISO 20022 untuk pembayaran lintas-batas](https://www.bis.org/cpmi/publ/d230.pdf "BIS CPMI: persyaratan data ISO 20022 yang diharmonisasi") menerbitkan set persyaratan pesan-dan-data kanonik pada 2023. Suplemen 2026 menyampaikan poin yang sama dengan gigi yang lebih tajam: harmonisasi bukan lagi rekomendasi, ia adalah prasyarat untuk target [peta jalan pembayaran lintas-batas G20](https://www.bis.org/cpmi/publ/d193.htm "BIS CPMI: peta jalan pembayaran lintas-batas G20") tentang biaya, kecepatan, transparansi, dan akses. Tanpa kode `<Purp>` terstruktur, alamat terstruktur, dan remitansi terstruktur, agen tidak memiliki apa pun untuk dipikirkan. Ia hanya memiliki prosa.
 
@@ -145,11 +145,11 @@ Lepaskan MX dan agen menjadi buta.
 
 ## 03. MX native atau warga kelas dua
 
-Dua realitas operasional membentuk ulang ekonomi kuartal ini. Pertama, bank koresponden besar telah menerbitkan jadwal surcharge untuk counterparty MT-only efektif Q4 2026 — biasanya kenaikan per pesan pada lalu lintas terjemahan, ditambah biaya penolakan untuk pesan yang gagal validasi alamat-terstruktur CBPR+. Kedua, saluran SWIFT FINplus menolak pacs.008 yang salah bentuk secara langsung, tanpa fallback MT untuk aliran lintas-batas baru.
+Dua realitas operasional membentuk ulang ekonomi kuartal ini. Pertama, bank koresponden besar telah menerbitkan jadwal surcharge untuk counterparty MT-only efektif Q4 2026: biasanya kenaikan per pesan pada lalu lintas terjemahan, ditambah biaya penolakan untuk pesan yang gagal validasi alamat-terstruktur CBPR+. Kedua, saluran SWIFT FINplus menolak pacs.008 yang salah bentuk secara langsung, tanpa fallback MT untuk aliran lintas-batas baru.
 
 Itu mengubah biaya perilaku tertinggal dari pembengkakan proyek menjadi hambatan berulang terhadap margin. Bank transaksi tingkat menengah yang memproses dua juta pembayaran lintas-batas per bulan dengan kenaikan per pesan bahkan beberapa sen menghadapi biaya tambahan tujuh angka per tahun, sebelum biaya pengalaman pelanggan dari pembayaran gagal dan biaya reputasi sebagai pembayar pajak terjemahan.
 
-Aturan validasi CBPR+ itu sendiri tidak dapat dinegosiasikan. `<PstlAdr>` terstruktur dengan `<Ctry>` dan setidaknya satu dari `<StrtNm>`/`<TwnNm>`/`<PstCd>` terisi. LEI dalam `<OrgId>/<LEI>` di mana pemrakarsa atau kreditor akhir adalah entitas hukum. Kode mata uang ISO 4217. Tanggal ISO 8601 dengan zona waktu. Apa pun selain itu gagal di gerbang jaringan, bukan di bank tujuan — yang berarti bank pengirim membayar biaya penolakan dan pelanggan melihat pembayaran yang gagal terlebih dahulu.
+Aturan validasi CBPR+ itu sendiri tidak dapat dinegosiasikan. `<PstlAdr>` terstruktur dengan `<Ctry>` dan setidaknya satu dari `<StrtNm>`/`<TwnNm>`/`<PstCd>` terisi. LEI dalam `<OrgId>/<LEI>` di mana pemrakarsa atau kreditor akhir adalah entitas hukum. Kode mata uang ISO 4217. Tanggal ISO 8601 dengan zona waktu. Apa pun selain itu gagal di gerbang jaringan, bukan di bank tujuan: yang berarti bank pengirim membayar biaya penolakan dan pelanggan melihat pembayaran yang gagal terlebih dahulu.
 
 Tidak ada pendaratan mulus.
 
@@ -211,7 +211,7 @@ Itulah ISO-first dalam produksi.
 November 2025 adalah awal pengurangan koeksistensi FIN MT/MX untuk kategori lintas-batas. November 2026 adalah akhirnya. Setelah tanggal itu, FIN MT103, MT202, MT202COV dan seri pelaporan MT9xx dipensiunkan dari penggunaan lintas-batas. Gerbang terjemahan jaringan akan terus beroperasi, tetapi setiap pesan terjemahan membayar dalam biaya dan kehilangan fidelitas data. Field alamat terstruktur dan remitansi terstruktur CBPR+ berhenti menjadi opsional.
 
 **Apakah pain.001 sama dengan pacs.008?**
-Tidak. pain.001 adalah pesan inisiasi transfer kredit pelanggan — ERP korporasi ke bank. pacs.008 adalah transfer kredit antar bank — bank ke bank, melalui SWIFT atau rel setara. Keduanya berbagi tata bahasa ISO 20022 dan sebagian besar elemen struktural (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`) tetapi keduanya adalah pesan berbeda pada kaki yang berbeda. Platform treasury 2026 memvalidasi pain.001 korporasi pada ingres dan memancarkan pacs.008 pada hop antar bank tanpa pemetaan ulang.
+Tidak. pain.001 adalah pesan inisiasi transfer kredit pelanggan: ERP korporasi ke bank. pacs.008 adalah transfer kredit antar bank: bank ke bank, melalui SWIFT atau rel setara. Keduanya berbagi tata bahasa ISO 20022 dan sebagian besar elemen struktural (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`) tetapi keduanya adalah pesan berbeda pada kaki yang berbeda. Platform treasury 2026 memvalidasi pain.001 korporasi pada ingres dan memancarkan pacs.008 pada hop antar bank tanpa pemetaan ulang.
 
 **Mengapa blok `<PstlAdr>` terstruktur begitu penting?**
 Karena Rekomendasi FATF 16 dan CBPR+ fase 3 keduanya memerlukan data alamat terstruktur pada field pemrakarsa dan penerima lintas-batas. Baris alamat teks bebas tidak dapat divalidasi, disaring, atau direkonsiliasi secara skala. Elemen `StrtNm` / `PstCd` / `TwnNm` / `Ctry` terstruktur bisa. Mulai November 2026, bank yang memancarkan alamat tidak terstruktur ditolak saat parse oleh koresponden MX-only dan dikenakan surcharge oleh yang masih toleran terjemahan.
@@ -226,25 +226,25 @@ Lima bulan cukup untuk mengirimkan profil pesan lebih ketat dari CBPR+ dan ingre
 
 Tenggat November 2026 adalah bagian yang mudah. Bagian sulit adalah apa yang dipaksakan tenggat itu. Bank yang tiba tepat waktu masih memperlakukan pain.001 sebagai masalah terjemahan akan menghabiskan dekade berikutnya membangun ulang model data treasury mereka dari kawat ke dalam. Bank yang tiba dengan skema kanonik ISO-first, alamat terstruktur secara default, dan bidang kendali likuiditas terprogram yang mengonsumsi pacs.008 secara langsung akan menjalankan treasury agentik di bawah akuntabilitas dewan DORA Pasal 5, disiplin risiko operasional [Basel III](https://www.bis.org/bcbs/publ/d424.htm "Basel III: finalisasi reformasi pasca-krisis"), dan tata kelola model [SR 11-7](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Panduan SR 11-7 tentang Manajemen Risiko Model").
 
-Bingkai sistem saraf otonom bukanlah dekoratif. Treasury tidak dapat memikirkan likuiditas yang tidak dapat dilihatnya. Agen tidak dapat bertindak pada data yang tidak dapat diurai. ISO 20022 adalah pengkabelan treasury CIB pada 2026 — pesan terstruktur adalah potensi aksi, skema adalah jejak audit yang akan dituntut regulator pada pagi setelah insiden berikutnya.
+Bingkai sistem saraf otonom bukanlah dekoratif. Treasury tidak dapat memikirkan likuiditas yang tidak dapat dilihatnya. Agen tidak dapat bertindak pada data yang tidak dapat diurai. ISO 20022 adalah pengkabelan treasury CIB pada 2026: pesan terstruktur adalah potensi aksi, skema adalah jejak audit yang akan dituntut regulator pada pagi setelah insiden berikutnya.
 
 Lima bulan. Bangun skema, bukan solusi sementara.
 
 ## Referensi
 
-Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). Tersedia di: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230 — Persyaratan data ISO 20022 yang diharmonisasi")
+Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). Tersedia di: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230: Persyaratan data ISO 20022 yang diharmonisasi")
 
 Basel Committee on Banking Supervision (2017). *Basel III: Finalising post-crisis reforms*. Bank for International Settlements. Tersedia di: [https://www.bis.org/bcbs/publ/d424.htm](https://www.bis.org/bcbs/publ/d424.htm "Basel III: Finalisasi reformasi pasca-krisis")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Tersedia di: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Tersedia di: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
-Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism — Recommendation 16 on wire transfers*. Tersedia di: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "Rekomendasi FATF")
+Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism: Recommendation 16 on wire transfers*. Tersedia di: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "Rekomendasi FATF")
 
 Federal Reserve (2011). *SR 11-7 Guidance on Model Risk Management*. Tersedia di: [https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Panduan SR 11-7 tentang Manajemen Risiko Model")
 
-International Organization for Standardization (2022). *ISO 20022 Financial services — Universal financial industry message scheme*. Tersedia di: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022 — Skema pesan industri keuangan universal")
+International Organization for Standardization (2022). *ISO 20022 Financial services: Universal financial industry message scheme*. Tersedia di: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022: Skema pesan industri keuangan universal")
 
-RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Tersedia di: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs — Tenggat ISO 20022 pada 2026 dan seterusnya")
+RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Tersedia di: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: Tenggat ISO 20022 pada 2026 dan seterusnya")
 
 SWIFT (2024). *Cross-Border Payments and Reporting Plus (CBPR+) usage guidelines*. Tersedia di: [https://www.swift.com/standards/iso-20022/iso-20022-programme](https://www.swift.com/standards/iso-20022/iso-20022-programme "Panduan penggunaan SWIFT CBPR+")
 

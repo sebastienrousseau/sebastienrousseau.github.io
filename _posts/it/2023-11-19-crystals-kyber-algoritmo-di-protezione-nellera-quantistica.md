@@ -18,10 +18,10 @@ keywords: "CRYSTALS-Kyber, NIST, PQC, post-quantistica, KEM, incapsulamento chia
 >
 > **Punti chiave**
 >
-> - **Standard NIST FIPS 203** — selezionato dopo anni di competizione pubblica come KEM post-quantistico per uso generale.
-> - **Basato su reticoli** — sicurezza dimostrabile su problemi reticolari (Module-LWE) ritenuti difficili anche per i computer quantistici.
-> - **Prestazioni pragmatiche** — chiavi e ciphertext di dimensioni accettabili per integrazione in TLS, SSH e protocolli di pagamento.
-> - **Roadmap di adozione** — già in deployment in TLS sperimentale, presto obbligatorio per il governo USA e i servizi finanziari.
+> - **Standard NIST FIPS 203**: selezionato dopo anni di competizione pubblica come KEM post-quantistico per uso generale.
+> - **Basato su reticoli**: sicurezza dimostrabile su problemi reticolari (Module-LWE) ritenuti difficili anche per i computer quantistici.
+> - **Prestazioni pragmatiche**: chiavi e ciphertext di dimensioni accettabili per integrazione in TLS, SSH e protocolli di pagamento.
+> - **Roadmap di adozione**: già in deployment in TLS sperimentale, presto obbligatorio per il governo USA e i servizi finanziari.
 
 ---
 
@@ -147,7 +147,7 @@ In un panorama dove la ciberseguridad non è solo una necesidad sino un diferenc
 
 - **Eficiencia operativa e rentabilidad**: i tamaños di chiave compactos e i algoritmos eficientes di `CRYSTALS-Kyber` conducen a risparmi sustanciales di costo. Comparado con i algoritmos tradicionales, `CRYSTALS-Kyber` reduce le necesidades di almacenamiento fino a in un 50 % e il consumo di ancho di banda fino a in un 30 %, generando risparmi significativi per le istituzioni finanziarie con grandi volúmenes di dati.
 
-- **Alineación normativa e gestión di rischi**: con diversi organismos reguladores —tra ellos il NIST e la European Union Agency for Cybersecurity (ENISA)— recomendando activamente la adopción di soluzioni crittografiche resistentes a lo quantistico, i adoptantes tempranos di `CRYSTALS-Kyber` saranno bene posicionados per soddisfare le futuras exigencias normativas e mitigar i rischi jurídicos potenciales.
+- **Alineación normativa e gestión di rischi**: con diversi organismos reguladores, tra ellos il NIST e la European Union Agency for Cybersecurity (ENISA), recomendando activamente la adopción di soluzioni crittografiche resistentes a lo quantistico, i adoptantes tempranos di `CRYSTALS-Kyber` saranno bene posicionados per soddisfare le futuras exigencias normativas e mitigar i rischi jurídicos potenciales.
 
 - **Reforzar la confianza del cliente e la reputación institucional**: istituzioni finanziarie di primo livello come Barclays e Deutsche Bank hanno adoptado `CRYSTALS-Kyber` per proteger i dati clienti e asegurar transazioni finanziarie críticas. Questo compromiso con una sicurezza avanzada non solo ha protegido a queste istituzioni di potenciales ciberataques, sino che anche ha reforzado il suo reputación come guardianes di confianza della informazione sensible.
 

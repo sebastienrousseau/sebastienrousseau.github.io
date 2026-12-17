@@ -7,7 +7,7 @@ post-nav index it walks).
 
 Split from article_furniture (Phase 4.1). Imports shared constants + slugify
 from article_furniture, _DATED_SLUG_RE from _core, and _labels from _i18n
-(one-directional — article_furniture does not import this module).
+(one-directional: article_furniture does not import this module).
 """
 
 from __future__ import annotations
@@ -132,7 +132,7 @@ def inject_anchor_links_and_toc(html: str) -> str:
     any ``.heading-anchor`` link inside <main>, the function no-ops.
     Without this guard, re-running the pass (e.g. when a stale ``public/``
     tree carries last build's HTML) compounds anchors on each H2 and
-    stacks N copies of the TOC — and because each rerun strips tags
+    stacks N copies of the TOC, and because each rerun strips tags
     rather than the prior anchor's "#" text content, the TOC labels
     accumulate trailing " # # # #" tokens that contaminate every entry.
     """
@@ -142,7 +142,7 @@ def inject_anchor_links_and_toc(html: str) -> str:
     if not m:
         return html
     pre, body, post = m.group(1), m.group(2), m.group(3)
-    # Idempotency guard — either marker means a previous run already
+    # Idempotency guard: either marker means a previous run already
     # owned this <main>. Skipping returns the HTML untouched.
     if 'class="article-toc"' in body or 'class="heading-anchor"' in body:
         return html
@@ -151,7 +151,7 @@ def inject_anchor_links_and_toc(html: str) -> str:
     # Track slugs already emitted on this page; append -2, -3… on
     # collision. Non-ASCII scripts (Arabic, Cyrillic, CJK) often
     # slugify to the same Latin fragment (e.g. "FHE", "2026") for
-    # multiple headings — without dedup, pa11y fails on duplicate ids.
+    # multiple headings, without dedup, pa11y fails on duplicate ids.
     # Every emitted id is recorded, suffixed ones included, so a suffix
     # never repeats a slug another heading produced on its own (a
     # Korean title slugifying to "ai-3" next to a third "ai").
@@ -178,7 +178,7 @@ def inject_anchor_links_and_toc(html: str) -> str:
         inner = hm.group(2)
         # Drop any prior anchor-link markup from the inner content
         # before computing the heading text. The top-level idempotency
-        # guard makes this defensive rather than hot-path — kept so
+        # guard makes this defensive rather than hot-path: kept so
         # narrow regression cases (e.g. tests that hand-craft a partial
         # state) still degrade safely.
         clean_inner = _HEADING_ANCHOR_RE.sub("", inner)
@@ -221,7 +221,7 @@ def build_post_nav_index(
         slug = p.parent.name
         if not _DATED_SLUG_RE.match(slug):
             continue
-        # Skip non-EN translations — they share the (EN-)slug with the English
+        # Skip non-EN translations: they share the (EN-)slug with the English
         # original at the data level, but live under /<lang>/<lang-slug>/.
         # Including them would double-count and yield wrong nav.
         if p.parent.parent.name in _all_active_non_en_langs():

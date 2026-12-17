@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Reticolo astratto di registro distribuito che si cristallizza in una spina dorsale di audit certificata — visualizza il passaggio dagli audit retrospettivi per entità a un'assurance blockchain continua e verificabile crittograficamente per il banking all'ingrosso"
+banner_alt: "Reticolo astratto di registro distribuito che si cristallizza in una spina dorsale di audit certificata: visualizza il passaggio dagli audit retrospettivi per entità a un'assurance blockchain continua e verificabile crittograficamente per il banking all'ingrosso"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Dalla prova alla verità: blockchain certificate e fiducia bancaria"
 short_name: "sebastienrousseau"
-subtitle: "Perché l'assurance certificabile del registro — e non la sola immutabilità — definirà la fiducia istituzionale nel 2026: valutare governance, integrità del consenso, crittografia, smart contract e osservabilità rispetto a DORA, ISO/IEC TC 307 e PFMI CPMI-IOSCO."
+subtitle: "Perché l'assurance certificabile del registro, e non la sola immutabilità, definirà la fiducia istituzionale nel 2026: valutare governance, integrità del consenso, crittografia, smart contract e osservabilità rispetto a DORA, ISO/IEC TC 307 e PFMI CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Dalla prova alla verità: perché le blockchain certificate definiranno la prossima era della fiducia bancaria"
@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## Sintesi strategica (in breve)
 
-Il banking all'ingrosso e le transazioni globali si trovano, nel 2026, a un punto di svolta storico. Mentre i servizi finanziari migrano verso reti di compensazione nativamente digitali e in tempo reale, e mentre l'intelligenza artificiale introduce un non determinismo probabilistico, i modelli di assurance tradizionali — analogici e retrospettivi (come gli audit statici basati sull'entità) — non soddisfano più le moderne esigenze di gestione del rischio e di responsabilità fiduciaria.
+Il banking all'ingrosso e le transazioni globali si trovano, nel 2026, a un punto di svolta storico. Mentre i servizi finanziari migrano verso reti di compensazione nativamente digitali e in tempo reale, e mentre l'intelligenza artificiale introduce un non determinismo probabilistico, i modelli di assurance tradizionali, analogici e retrospettivi (come gli audit statici basati sull'entità), non soddisfano più le moderne esigenze di gestione del rischio e di responsabilità fiduciaria.
 
 Il Comitato Tecnico ISO/IEC TC 307 ha stabilito una base normalizzata per le tecnologie di registro distribuito. Tuttavia, una vera adozione istituzionale richiede il passaggio da un orientamento descrittivo a un'assurance della blockchain prescrittiva e certificabile in modo indipendente. Valutando la governance del registro, l'integrità del consenso, la sicurezza degli smart contract e l'agilità crittografica rispetto a un rigoroso Modello di Maturità delle Capacità (CMM) a cinque livelli, le banche possono passare da ipotesi disomogenee e specifiche di ciascun fornitore a una verità finanziaria certificabile e verificabile dal consiglio.
 
@@ -156,7 +156,7 @@ Per consentire all'alta dirigenza di valutare e certificare le proprie piattafor
 | **Progressi ISO/IEC TC 307** | Passaggio dai rapporti tecnici ISO/TR a schemi di certificazione formali | Stabilisce il primo framework normalizzato per certificare i motori di registro distribuito | **ISO/IEC JTC 1 / SC 44** (Tecnologie di registro distribuito) |
 | **Fase prototipo del Progetto Agorá** | Oltre 40 banche commerciali partecipanti; test di un registro unificato di depositi tokenizzati | Sposta la compensazione transfrontaliera dalla messaggistica (SWIFT) al regolamento atomico tokenizzato | **Innovation Hub della Banca dei Regolamenti Internazionali (BRI)** |
 | **Audit di terze parti DORA articolo 30** | 100 % dei fornitori di nodi e degli host di infrastruttura verificati secondo criteri di sicurezza | Elimina i "nodi validatori ombra"; impone la totale trasparenza della catena di fornitura | **Autorità europee di vigilanza (AEV)** |
-| **ISO/IEC 42001 (governance dell'IA)** | Log dei modelli e dell'addestramento dell'IA resi immutabili crittograficamente on-chain | Impiega la blockchain come registro probatorio immutabile ("spina dorsale di audit") per il machine learning | **ISO/IEC 42001:2023** (Tecnologia dell'informazione — Intelligenza artificiale) |
+| **ISO/IEC 42001 (governance dell'IA)** | Log dei modelli e dell'addestramento dell'IA resi immutabili crittograficamente on-chain | Impiega la blockchain come registro probatorio immutabile ("spina dorsale di audit") per il machine learning | **ISO/IEC 42001:2023** (Tecnologia dell'informazione, Intelligenza artificiale) |
 | **Adeguatezza patrimoniale Basilea III** | Riduzione dei buffer di capitale per rischio operativo basata su una riduzione documentata della complessità | I framework normalizzati di rischio operativo riconoscono direttamente la resilienza verificata del registro | **Comitato di Basilea per la vigilanza bancaria (BCBS)** |
 
 ## 05. La "spina dorsale di audit" dell'IA: intelligenza probabilistica su infrastruttura deterministica
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Il percorso critico di questa sequenza transazionale richiede che ogni fase di v
 
 Per gestire con successo la transizione dalla fiducia organizzativa alla fiducia infrastrutturale, i dirigenti e l'alta direzione delle banche dovrebbero eseguire immediatamente quattro direttive chiave:
 
-1. **Rendere obbligatori gli audit del registro nella gestione del rischio d'impresa (ERM)**: imporre una politica secondo cui nessuna piattaforma di registro distribuito — privata, pubblica o consortile — possa essere distribuita per funzioni critiche o importanti (CIF) senza essere stata verificata rispetto all'**architettura dell'Indice delle Blockchain Certificate** a cinque strati (CMM Livello 3 minimo).  
+1. **Rendere obbligatori gli audit del registro nella gestione del rischio d'impresa (ERM)**: imporre una politica secondo cui nessuna piattaforma di registro distribuito (privata, pubblica o consortile) possa essere distribuita per funzioni critiche o importanti (CIF) senza essere stata verificata rispetto all'**architettura dell'Indice delle Blockchain Certificate** a cinque strati (CMM Livello 3 minimo).  
 2. **Integrare le blockchain come spina dorsale probatoria dell'IA ISO 42001**: incaricare il Chief Risk Officer e l'architetto capo dell'IA di integrare tutti i modelli di machine learning ad alto impatto con una blockchain certificata, creando un registro di audit a prova di manomissione di versioni dei modelli, pesi, input e decisioni.  
 3. **Verificare la catena di fornitura dei nodi validatori (DORA articolo 30)**: richiedere alla divisione acquisti di verificare tutte le entità terze che ospitano nodi validatori o gestiscono l'hosting cloud per le reti DLT, imponendo gli stessi standard di cybersicurezza e resilienza operativa applicati ai nodi cloud interni della banca.  
 4. **Allineare le architetture di registro a CPMI-IOSCO e BCBS 239**: incaricare il team di ingegneria della piattaforma di allineare la telemetria di output del registro direttamente ai requisiti di reporting dei dati **BCBS 239** e di garantire che i parametri di consenso e di finalità del regolamento rispettino rigorosamente i **Principi 8 e 9 di CPMI-IOSCO**.
@@ -230,8 +230,8 @@ Nella maggior parte delle giurisdizioni, le blockchain pubbliche puramente permi
 
 * Comitato di Basilea per la vigilanza bancaria (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basilea: Banca dei Regolamenti Internazionali. Disponibile su: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures e Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basilea: Banca dei Regolamenti Internazionali. Disponibile su: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Autorità bancaria europea (ABE), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Parigi: ABE. Disponibile su: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Autorità bancaria europea (ABE), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Parigi: ABE. Disponibile su: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Parlamento europeo e Consiglio dell'Unione europea, 2022. *Regolamento (UE) 2022/2554 sulla resilienza operativa digitale del settore finanziario (DORA)*. Bruxelles: Gazzetta ufficiale dell'Unione europea. Disponibile su: [https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Ginevra: Organizzazione internazionale per la normazione. Disponibile su: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Comitato Tecnico ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Ginevra: Organizzazione internazionale per la normazione. Disponibile su: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Ginevra: Organizzazione internazionale per la normazione. Disponibile su: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Comitato Tecnico ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Ginevra: Organizzazione internazionale per la normazione. Disponibile su: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Disponibile su: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Mesa de consejo digital abstracta disolviéndose en retículos cuánticos — visualiza la gobernanza estratégica necesaria para migrar la infraestructura bancaria principal a FIPS 203 y 204"
+banner_alt: "Mesa de consejo digital abstracta disolviéndose en retículos cuánticos: visualiza la gobernanza estratégica necesaria para migrar la infraestructura bancaria principal a FIPS 203 y 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,13 @@ graph TD
 
 ## Conclusión
 
-El patrimonio criptográfico de un banco de primer nivel ya no es asunto del CISO. Es infraestructura fiduciaria. NIST FIPS 203 y 204 fijan los algoritmos; el artículo 5 de DORA fija la superficie de responsabilidad; SM&CR la ancla a un directivo con nombre y apellidos. El cuadro de mando anterior — Integridad del Inventario, Exposición HNDL, Avance de Migración, Agilidad Criptográfica — entrega al consejo las cuatro cifras que necesita para gobernar ese patrimonio sin tener que leer el código criptográfico.
+El patrimonio criptográfico de un banco de primer nivel ya no es asunto del CISO. Es infraestructura fiduciaria. NIST FIPS 203 y 204 fijan los algoritmos; el artículo 5 de DORA fija la superficie de responsabilidad; SM&CR la ancla a un directivo con nombre y apellidos. El cuadro de mando anterior (Integridad del Inventario, Exposición HNDL, Avance de Migración, Agilidad Criptográfica) entrega al consejo las cuatro cifras que necesita para gobernar ese patrimonio sin tener que leer el código criptográfico.
 
 La cifra que más importa es la Exposición HNDL. Cada registro cifrado con tecnología heredada que hoy reposa en un archivo de pagos mayoristas será legible el día en que se entregue el primer ordenador cuántico criptográficamente relevante. La cuenta atrás es silenciosa y asimétrica: los defensores solo pueden actuar sobre los datos que custodian, mientras que los adversarios pueden actuar sobre datos que ya exfiltraron hace años. Un contrato de bono corporativo a 30 años cifrado con RSA-2048 en 2024 es un contrato que pierde su garantía de confidencialidad el día que un CRQC entre en servicio.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) y sus pares convierten lo que sería una reescritura de plataforma plurianual en un cambio de configuración. El consejo no tiene que escribir el código. El consejo tiene que exigir que el Índice de Preparación para la Agilidad Criptográfica — la proporción de aplicaciones centrales tras una interfaz criptográfica abstracta — supere el 85 % en doce meses, y leer el cuadro de mando trimestral.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) y sus pares convierten lo que sería una reescritura de plataforma plurianual en un cambio de configuración. El consejo no tiene que escribir el código. El consejo tiene que exigir que el Índice de Preparación para la Agilidad Criptográfica, la proporción de aplicaciones centrales tras una interfaz criptográfica abstracta, supere el 85 % en doce meses, y leer el cuadro de mando trimestral.
 
+<!-- enrich-start -->
 <aside class="author-card" aria-label="Sobre el autor"><img alt="Retrato de Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Tecnólogo bancario sénior que escribe sobre IA aplicada, migración a ISO 20022, criptografía poscuántica para servicios financieros y la transformación estructural de los pagos mayoristas.</span><span class="author-credentials">Más de 20 años en HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Última revisión <time datetime="2026-06-29">2026-06-29</time>.</p>
+<!-- enrich-end -->

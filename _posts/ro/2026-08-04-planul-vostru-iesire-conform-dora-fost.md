@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Planul vostru de ieșire conform DORA a fost evaluat, nu planificat. În ianuarie, prețul dispare.
 
-**Peste cinci luni, factura care făcea ieșirea din cloud de neconceput este redusă prin lege la zero, iar odată cu ea dispare cea mai durabilă scuză din gestionarea riscului părților terțe.** DORA impune strategii de ieșire pentru serviciile TIC care susțin funcții critice sau importante încă de când a început să se aplice. Majoritatea băncilor le-au redactat. Mult mai puține le-au evaluat financiar, și încă mai puține le-au exersat, pentru că răspunsul onest la întrebarea „ce ar fi necesar ca să plecăm?” includea o factură de transfer al datelor pe care nimeni nu voia să o pună în fața unui comitet de costuri. De la **12 ianuarie 2027**, Regulamentul european privind datele elimină complet taxele de schimbare a furnizorului, inclusiv pe cele de extragere a datelor. Asta nu face migrarea ușoară. Înlătură singurul obstacol care putea fi descris drept insurmontabil fără ca cineva să fi verificat vreodată dacă era — iar odată dispărută bariera comercială, rămâne o problemă de inginerie la care un supraveghetor are dreptul să vadă un răspuns.
+**Peste cinci luni, factura care făcea ieșirea din cloud de neconceput este redusă prin lege la zero, iar odată cu ea dispare cea mai durabilă scuză din gestionarea riscului părților terțe.** DORA impune strategii de ieșire pentru serviciile TIC care susțin funcții critice sau importante încă de când a început să se aplice. Majoritatea băncilor le-au redactat. Mult mai puține le-au evaluat financiar, și încă mai puține le-au exersat, pentru că răspunsul onest la întrebarea „ce ar fi necesar ca să plecăm?” includea o factură de transfer al datelor pe care nimeni nu voia să o pună în fața unui comitet de costuri. De la **12 ianuarie 2027**, Regulamentul european privind datele elimină complet taxele de schimbare a furnizorului, inclusiv pe cele de extragere a datelor. Asta nu face migrarea ușoară. Înlătură singurul obstacol care putea fi descris drept insurmontabil fără ca cineva să fi verificat vreodată dacă era: iar odată dispărută bariera comercială, rămâne o problemă de inginerie la care un supraveghetor are dreptul să vadă un răspuns.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Gratuit nu înseamnă ușor.</strong> Regulamentul elimină taxa, nu rearhitecturarea. Dependențele de servicii gestionate nu devin portabile pentru că transferul a devenit gratuit.</li>
   <li><strong>„Testate în mod suficient” este sintagma care doare.</strong> DORA a cerut planuri de ieșire testate, nu scrise, iar scuza comercială pentru această lipsă se retrage la o dată cunoscută.</li>
   <li><strong>Contractele sunt lucrarea imediată.</strong> Clauzele redactate în jurul unui regim de taxare care încetează să existe trebuie rescrise înainte de ciclul de reînnoire, nu după.</li>
-  <li><strong>Întrebarea incomodă este concentrarea.</strong> Dacă ieșirea este acum ieftină și tot nu este credibilă, motivul este arhitectural — și exact despre asta au întrebat supraveghetorii.</li>
+  <li><strong>Întrebarea incomodă este concentrarea.</strong> Dacă ieșirea este acum ieftină și tot nu este credibilă, motivul este arhitectural: și exact despre asta au întrebat supraveghetorii.</li>
 </ul>
 <p class="post-lead-related"><strong>Lecturi conexe:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA v-a scutit de NIS2. Nu vă va scuti de CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Echipa roșie a devenit un lanț de aprovizionare supravegheat: ce cere de fapt regimul TLPT al DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **O dată, nu o direcție.** Taxele de schimbare încetează la 12 ianuarie 2027. Dreptul legal de a schimba furnizorul și de a primi asistență tehnică este în vigoare din 12 septembrie 2025.
 > - **Se retrage scuza, nu dificultatea.** Prețul extragerii datelor nu a fost niciodată singurul motiv pentru care planurile de ieșire au rămas teoretice. A fost motivul care nu obliga pe nimeni să recunoască o problemă de arhitectură.
 > - **DORA cerea deja mai mult decât un document.** Articolul 28 alineatul (8) impune strategii de ieșire cuprinzătoare, documentate și testate în mod suficient, revizuite periodic.
-> - **Întrebarea de supraveghere își schimbă forma.** Nu „aveți un plan de ieșire?”, ci „ne-ați spus că restricția era costul — a dispărut, deci arătați-ne exercițiul.”
+> - **Întrebarea de supraveghere își schimbă forma.** Nu „aveți un plan de ieșire?”, ci „ne-ați spus că restricția era costul: a dispărut, deci arătați-ne exercițiul.”
 
 ## Ce se schimbă efectiv la 12 ianuarie 2027
 
@@ -117,7 +117,7 @@ Din **12 septembrie 2025**, clienții serviciilor de prelucrare a datelor vizate
 
 De la intrarea în vigoare a regulamentului, un regim tranzitoriu a plafonat ce pot factura furnizorii. În acea fereastră, taxele de schimbare și de extragere nu puteau depăși costurile suportate efectiv de furnizor și legate direct de procesul de schimbare în cauză. Fără marjă, fără prețuri strategice.
 
-De la **12 ianuarie 2027**, în temeiul dispoziției privind retragerea graduală din articolul 29, taxele de schimbare sunt interzise complet. Aceasta include taxele pentru extragerea datelor — prețul pe gigabyte care a făcut cea mai mare parte din munca de a face modelarea ieșirii să pară prohibitivă.
+De la **12 ianuarie 2027**, în temeiul dispoziției privind retragerea graduală din articolul 29, taxele de schimbare sunt interzise complet. Aceasta include taxele pentru extragerea datelor: prețul pe gigabyte care a făcut cea mai mare parte din munca de a face modelarea ieșirii să pară prohibitivă.
 
 Trei consecințe decurg imediat, iar doar una dintre ele ține de bani.
 
@@ -141,11 +141,11 @@ Sub ea, trei constrângeri mai dure făceau munca adevărată, iar niciuna nu es
 
 | Obstacol în calea ieșirii | Eliminat la 12 ianuarie 2027? |
 |---|---|
-| Taxele de extragere și de schimbare | **Da** — interzise complet |
-| Clauzele contractuale construite în jurul acestor taxe | Nu — necesită renegociere |
-| Cuplarea cu serviciile gestionate | Nu — rearhitecturare, nu transfer |
+| Taxele de extragere și de schimbare | **Da**: interzise complet |
+| Clauzele contractuale construite în jurul acestor taxe | Nu: necesită renegociere |
+| Cuplarea cu serviciile gestionate | Nu: rearhitecturare, nu transfer |
 | Gravitația datelor în infrastructura analitică | Nu |
-| Absența unei tranziții exersate | Nu — aceasta este lucrarea |
+| Absența unei tranziții exersate | Nu: aceasta este lucrarea |
 
 Coloana din dreapta este esența. Un singur rând se schimbă, și este rândul care a ținut locul tuturor celorlalte.
 
@@ -153,7 +153,7 @@ Coloana din dreapta este esența. Un singur rând se schimbă, și este rândul 
 
 Obligația scoasă aici la lumină nu este nouă și este mai exigentă decât este tratată de obicei.
 
-Articolul 28 alineatul (8) impune entităților financiare să instituie strategii de ieșire pentru serviciile TIC care susțin funcții critice sau importante. Aceste strategii trebuie să ia în calcul falimentul furnizorului, deteriorarea calității serviciului, perturbarea activității din cauza furnizării necorespunzătoare și riscurile semnificative pentru desfășurarea continuă a serviciului. Planurile trebuie să fie cuprinzătoare, documentate și — sintagma care contează — **testate în mod suficient și revizuite periodic**.
+Articolul 28 alineatul (8) impune entităților financiare să instituie strategii de ieșire pentru serviciile TIC care susțin funcții critice sau importante. Aceste strategii trebuie să ia în calcul falimentul furnizorului, deteriorarea calității serviciului, perturbarea activității din cauza furnizării necorespunzătoare și riscurile semnificative pentru desfășurarea continuă a serviciului. Planurile trebuie să fie cuprinzătoare, documentate și, sintagma care contează, **testate în mod suficient și revizuite periodic**.
 
 „Testate în mod suficient” a fost întotdeauna clauza dificilă. Un document care descrie o migrare nu este dovada că migrarea este posibilă într-un interval tolerabil. Așteptarea de supraveghere vizează capacitatea, nu artefactul.
 
@@ -182,7 +182,7 @@ Rezultă o lucrare distinctă cu un termen natural: identificați contractele af
 
 Există o posibilitate incomodă care merită numită, pentru că data din ianuarie o va aduce în discuție.
 
-Dacă schimbarea este gratuită și ieșirea tot nu este credibilă, atunci costul nu a fost niciodată constrângerea determinantă. Constrângerea determinantă era concentrarea — o funcție critică găzduită la un furnizor pe care nu îl poate părăsi practic, exact condiția pe care regimul DORA privind părțile terțe există ca să o scoată la suprafață, și motivul pentru care furnizorii terți critici de servicii TIC sunt desemnați și supravegheați.
+Dacă schimbarea este gratuită și ieșirea tot nu este credibilă, atunci costul nu a fost niciodată constrângerea determinantă. Constrângerea determinantă era concentrarea: o funcție critică găzduită la un furnizor pe care nu îl poate părăsi practic, exact condiția pe care regimul DORA privind părțile terțe există ca să o scoată la suprafață, și motivul pentru care furnizorii terți critici de servicii TIC sunt desemnați și supravegheați.
 
 Acesta nu este un argument pentru repatrierea sarcinilor de lucru. Cloudul rămâne răspunsul corect pentru majoritatea a ceea ce rulează băncile, iar o ieșire prost executată este mai rea decât o dependență bine gestionată. Este un argument pentru a ști în care dintre cele două situații vă aflați și pentru a putea demonstra asta. Instituția care poate spune „am testat o ieșire parțială a acestui serviciu, a durat unsprezece săptămâni, iată ce s-a stricat” poartă o discuție de supraveghere fundamental diferită de cea care produce un document de patruzeci de pagini și o estimare.
 
@@ -192,13 +192,13 @@ Reglementarea a înlăturat scuza. Nu a înlăturat problema și nici nu avea cu
 
 Cinci mișcări, iar prima nu este o analiză de contracte.
 
-1. **Alegeți o funcție critică sau importantă și evaluați onest costul ieșirii — acum, la prețurile vechi.** Vreți cifra cât timp extragerea încă are un preț, pentru că vă spune cât din reticența voastră a fost vreodată financiară. Deseori răspunsul este: mai puțin decât presupuneau toți.
+1. **Alegeți o funcție critică sau importantă și evaluați onest costul ieșirii: acum, la prețurile vechi.** Vreți cifra cât timp extragerea încă are un preț, pentru că vă spune cât din reticența voastră a fost vreodată financiară. Deseori răspunsul este: mai puțin decât presupuneau toți.
 2. **Exersați o ieșire parțială.** Nu întreaga infrastructură. Un serviciu, o dependență, o restaurare la un al doilea furnizor sau într-un centru propriu, cu ceasul pornit. Rezultatul este o durată și o listă de defecte, adică exact ce cere „testat în mod suficient”.
 3. **Inventariați clauzele care mor în ianuarie.** Taxe de schimbare, prețuri de extragere, obligații de asistență calibrate după ele. Integrați corecțiile în ciclul de reînnoire, în loc să lăsați din inerție clauze inaplicabile în vigoare.
 4. **Separați transferul de rescriere, pentru fiecare sarcină de lucru.** Două coloane. Ce s-ar putea muta cu extragere gratuită și ce ar trebui reconstruit. A doua coloană este orizontul vostru real de ieșire și este cifra pe care consiliul nu a primit-o niciodată.
 5. **Atribuiți capacității un responsabil între teste.** Pregătirea pentru ieșire este o proprietate a arhitecturii actuale, nu un document cu o dată de revizuire. Fără un responsabil desemnat, se degradează discret cu fiecare iterație care adaugă o dependență gestionată.
 
-Relaxarea de reglementare vine de obicei sub forma a ceva eliminat. Aceasta elimină o cifră care a ținut locul unui argument. Instituțiile care vor arăta cel mai rău în 2027 nu sunt cele rămase la un singur furnizor — majoritatea vor fi. Sunt cele care au petrecut doi ani spunând supraveghetorilor că obstacolul era costul și nu au ce să spună în ianuarie, când nu mai este.
+Relaxarea de reglementare vine de obicei sub forma a ceva eliminat. Aceasta elimină o cifră care a ținut locul unui argument. Instituțiile care vor arăta cel mai rău în 2027 nu sunt cele rămase la un singur furnizor: majoritatea vor fi. Sunt cele care au petrecut doi ani spunând supraveghetorilor că obstacolul era costul și nu au ce să spună în ianuarie, când nu mai este.
 
 ## Întrebări frecvente
 

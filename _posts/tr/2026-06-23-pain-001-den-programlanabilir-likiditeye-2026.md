@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Şafak vaktinde modern bir takas merkezinin çelik damarları — ISO 20022 pain.001 ve pacs.008'i programlanabilir likiditeyi küresel hazine, SWIFT MX ve CBPR+ rayları boyunca taşıyan otonom sinir sistemi olarak simgeliyor"
+banner_alt: "Şafak vaktinde modern bir takas merkezinin çelik damarları: ISO 20022 pain.001 ve pacs.008'i programlanabilir likiditeyi küresel hazine, SWIFT MX ve CBPR+ rayları boyunca taşıyan otonom sinir sistemi olarak simgeliyor"
 banner_height: "1597"
 banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 23, 2026"
-description: "2026'da ISO 20022 pain.001 ve pacs.008 — MX-yerel hazine API'leri, yapılandırılmış adresler ve programlanabilir likidite CIB hazinesinin otonom sinir sistemini nasıl yeniden inşa ediyor."
+description: "2026'da ISO 20022 pain.001 ve pacs.008: MX-yerel hazine API'leri, yapılandırılmış adresler ve programlanabilir likidite CIB hazinesinin otonom sinir sistemini nasıl yeniden inşa ediyor."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programma
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026'da ISO 20022 pain.001 ve pacs.008 — MX-yerel hazine API'leri, yapılandırılmış adresler ve programlanabilir likidite CIB hazinesinin otonom sinir sistemini nasıl yeniden inşa ediyor."
+item_description: "2026'da ISO 20022 pain.001 ve pacs.008: MX-yerel hazine API'leri, yapılandırılmış adresler ve programlanabilir likidite CIB hazinesinin otonom sinir sistemini nasıl yeniden inşa ediyor."
 item_guid: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_pub_date: "Tue, 23 Jun 2026 07:07:07 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026'da ISO 20022 pain.001 ve pacs.008 — MX-yerel hazine API'leri, yapılandırılmış adresler ve programlanabilir likidite CIB hazinesinin otonom sinir sistemini nasıl yeniden inşa ediyor."
+twitter_description: "2026'da ISO 20022 pain.001 ve pacs.008: MX-yerel hazine API'leri, yapılandırılmış adresler ve programlanabilir likidite CIB hazinesinin otonom sinir sistemini nasıl yeniden inşa ediyor."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau logosu"
 twitter_site: "@wwdseb"
@@ -109,7 +109,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Son tarih gerçektir.</strong> SWIFT, 22 Kasım 2026'da MT sınır ötesi standardını emekliye ayırıyor. Birlikte yaşam sona eriyor. Yapılandırılmış adresler zorunlu hâle geliyor.</li>
-  <li><strong>MX bir veri tabanıdır, bir tel formatı değil.</strong> pain.001 ve pacs.008, MT103'ün asla taşıyamadığı havale, amaç, düzenleyici ve taraf verisini taşır — ve ajanlar her alana ihtiyaç duyar.</li>
+  <li><strong>MX bir veri tabanıdır, bir tel formatı değil.</strong> pain.001 ve pacs.008, MT103'ün asla taşıyamadığı havale, amaç, düzenleyici ve taraf verisini taşır: ve ajanlar her alana ihtiyaç duyar.</li>
   <li><strong>Ek ücret modelleri geride kalanları disipline edecek.</strong> Muhabir bankalar, MT'den MX'e çeviriyi şimdiden bir işlem vergisi olarak fiyatlandırıyor. 2026'nın 4. çeyreğinde bu, marj üzerinde yapısal bir yük hâline gelecek.</li>
   <li><strong>Hazine API'leri ISO-öncelikli olmalıdır.</strong> Gerekirse pain.001'i JSON ile sarın, ancak şema, yapılandırılmış adres ve amaç kodu uçtan uca kanonik kalır.</li>
 </ul>
@@ -117,17 +117,17 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-> **Yönetici özeti.** 22 Kasım 2026 SWIFT MT/MX geçişine beş ay kala, ISO 20022 bir göç projesi olmaktan çıkmış, Kurumsal ve Yatırım Bankacılığı hazinesi için veri tabanı hâline gelmiştir. RedCompass Labs hazırlık anketinde geride kaldığı bildirilen bankaların %44'ü tel formatı değişimi konusunda geride değildir; başlattıkları veya aldıkları her sınır ötesi ödemeye yapılandırılmış amaç kodları, yapılandırılmış `<PstlAdr>` adresleri ve CBPR+ uyumlu havale verisi sağlama yönündeki yönetim kurulu hesap verebilirliği taşıyan yükümlülükte geridedirler. Bu makale, pain.001'i programlanabilir bir likidite yığınının kalp atışı olarak çerçeveler — üretimde ISO-öncelikli kanonik bir şemanın, ayrıştırmada doğrulayan giriş katmanının ve pacs.008'i doğrudan tüketen bir kontrol düzleminin neye benzediğini — ve 22 Kasım'a hâlâ bunu bir çeviri sorunu olarak ele alarak ulaşan bankalar için düzenleyici cezanın neye benzediğini ortaya koyar.
+> **Yönetici özeti.** 22 Kasım 2026 SWIFT MT/MX geçişine beş ay kala, ISO 20022 bir göç projesi olmaktan çıkmış, Kurumsal ve Yatırım Bankacılığı hazinesi için veri tabanı hâline gelmiştir. RedCompass Labs hazırlık anketinde geride kaldığı bildirilen bankaların %44'ü tel formatı değişimi konusunda geride değildir; başlattıkları veya aldıkları her sınır ötesi ödemeye yapılandırılmış amaç kodları, yapılandırılmış `<PstlAdr>` adresleri ve CBPR+ uyumlu havale verisi sağlama yönündeki yönetim kurulu hesap verebilirliği taşıyan yükümlülükte geridedirler. Bu makale, pain.001'i programlanabilir bir likidite yığınının kalp atışı olarak çerçeveler: üretimde ISO-öncelikli kanonik bir şemanın, ayrıştırmada doğrulayan giriş katmanının ve pacs.008'i doğrudan tüketen bir kontrol düzleminin neye benzediğini: ve 22 Kasım'a hâlâ bunu bir çeviri sorunu olarak ele alarak ulaşan bankalar için düzenleyici cezanın neye benzediğini ortaya koyar.
 
 Haziran 2026'da ISO 20022 artık bir göç hikâyesi değildir. Tabanın kendisidir. Her ciddi kurumsal ve yatırım bankası artık `pain.001`, `pacs.008` ve `camt.053`'ü kenarda çevrilecek bir tel formatı olarak değil, hazine için birincil veri modeli olarak ele alıyor. Yine de [22 Kasım 2026 SWIFT MT/MX geçişine](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: 2026 ve sonrasında ISO 20022 son tarihleri") beş ay kala, [dünya bankalarının neredeyse yarısı](https://financialit.net/news/banking/nearly-half-banks-are-behind-iso-20022 "Financial IT: bankaların neredeyse yarısı ISO 20022'de geride") ağın gerektirdiği yapılandırılmış veri, yapılandırılmış adres ve CBPR+ yükümlülüklerini karşılamak için hâlâ hazır değil.
 
-Bu rakam — en güncel sektör anketine göre %44 — bu yıl sınır ötesi ödemelerdeki tek en önemli olgudur. Bu bir teknoloji hikâyesi değildir. Bir yönetim kurulu hesap verebilirliği hikâyesidir. 22 Kasım'a hâlâ yapılandırılmamış adres blokları içeren MT103 veya pain.001 mesajları yayarak ulaşan bankalar, MX-yalnızca muhabirlerden kesilecek, geri kalanları tarafından ek ücretlendirilecek ve makine tarafından okunabilir amaç, havale ve düzenleyici veriye dayanan herhangi bir ajansal hazine motorunu besleyemeyecek.
+Bu rakam, en güncel sektör anketine göre %44, bu yıl sınır ötesi ödemelerdeki tek en önemli olgudur. Bu bir teknoloji hikâyesi değildir. Bir yönetim kurulu hesap verebilirliği hikâyesidir. 22 Kasım'a hâlâ yapılandırılmamış adres blokları içeren MT103 veya pain.001 mesajları yayarak ulaşan bankalar, MX-yalnızca muhabirlerden kesilecek, geri kalanları tarafından ek ücretlendirilecek ve makine tarafından okunabilir amaç, havale ve düzenleyici veriye dayanan herhangi bir ajansal hazine motorunu besleyemeyecek.
 
-Bu sitedeki 2023 makalesi, [pain.001 ile ISO 20022 Uyumlu Ödeme Dosyası Oluşturmayı Otomatikleştirmek](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001), pain.001'i bir üretim sorunu olarak çerçeveliyordu. 2026'da çerçeve farklıdır. pain.001 artık programlanabilir bir likidite yığınının kalp atışıdır — [2026 Otonom Hazine Endeksi](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026)'nin CIB hazinesinin otonom sinir sistemi olarak adlandırdığı şey. Mesajlar sinyaldir. Şema kablolamadır.
+Bu sitedeki 2023 makalesi, [pain.001 ile ISO 20022 Uyumlu Ödeme Dosyası Oluşturmayı Otomatikleştirmek](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001), pain.001'i bir üretim sorunu olarak çerçeveliyordu. 2026'da çerçeve farklıdır. pain.001 artık programlanabilir bir likidite yığınının kalp atışıdır: [2026 Otonom Hazine Endeksi](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026)'nin CIB hazinesinin otonom sinir sistemi olarak adlandırdığı şey. Mesajlar sinyaldir. Şema kablolamadır.
 
 ## 01. Birlikte yaşamın sonu
 
-SWIFT'in MT/MX birlikte yaşam dönemi 22 Kasım 2026'da sona eriyor. O tarihten sonra FIN MT sınır ötesi kategorileri — MT103, MT202, MT202COV ve ilgili MT9xx raporlama mesajları — sınır ötesi kullanımdan emekliye ayrılıyor. [Banking Vision'ın "son bölüm" brifingi](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022 — son bölüm başlıyor") bunu doğru biçimde tanımlıyor: bu başka bir uzatma değildir. Ağın çeviri ağ geçidi çalışmaya devam edecek, ancak çevrilmiş bir mesaj gönderen veya alan her banka, ayrıcalığın bedelini iki kez ödeyecek — bir kez ücretlerde, bir kez kaybedilen veri sadakatinde.
+SWIFT'in MT/MX birlikte yaşam dönemi 22 Kasım 2026'da sona eriyor. O tarihten sonra FIN MT sınır ötesi kategorileri (MT103, MT202, MT202COV ve ilgili MT9xx raporlama mesajları) sınır ötesi kullanımdan emekliye ayrılıyor. [Banking Vision'ın "son bölüm" brifingi](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022, son bölüm başlıyor") bunu doğru biçimde tanımlıyor: bu başka bir uzatma değildir. Ağın çeviri ağ geçidi çalışmaya devam edecek, ancak çevrilmiş bir mesaj gönderen veya alan her banka, ayrıcalığın bedelini iki kez ödeyecek: bir kez ücretlerde, bir kez kaybedilen veri sadakatinde.
 
 Yapısal sorun veridir. MT103, alan 70'te 35 karakterlik yapılandırılmamış havale ve alan 50K'da serbest metinli bir adres taşır. pacs.008 ise yapılandırılmış alacaklı referansıyla `<RmtInf>`, sokak, posta kodu, şehir ve ülke kodunu ayrık öğeler olarak içeren `<PstlAdr>` ve yargı bölgesine özgü yükümlülükler için `<RgltryRptg>` taşır. 2024 CBPR+ yükseltmesi, bir zamanlar "olabilir" alanları "olmalı" alanlarına dönüştürdü. MT103'e indirgeyen bankalar, originatör ve lehtar bilgisine ilişkin [FATF Tavsiye 16](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Tavsiyeleri")'yı karşılamak için ihtiyaç duydukları veriyi kaybeder.
 
@@ -135,7 +135,7 @@ Birlikte yaşam bir nezaketti. Sona erdi.
 
 ## 02. Ajanlar için veri tabanı olarak ISO
 
-2026 hazinesinde ilginç iş şemanın üzerinde yer alıyor. Programlanabilir likidite motorları, gün içi kredi optimize edicileri ve ajansal hazine iş akışlarının tümü makine tarafından okunabilir, şema-doğrulamalı ödeme verisine bağlıdır. Pratik anlamda, ajansal bir hazine, yapılandırılmış `<Purp>` kodlarını ve havale verisini gerçek zamanlı fonlama ihtiyaçlarıyla mutabakat ederek gün içi likidite konumlandırmasını otomatik olarak optimize eder — nakit aktararak, kredi limitlerine başvurarak veya insan müdahalesi olmaksızın yürütmeyi geri çekerek. MT103 bunu sağlayamaz. pacs.008 sağlayabilir.
+2026 hazinesinde ilginç iş şemanın üzerinde yer alıyor. Programlanabilir likidite motorları, gün içi kredi optimize edicileri ve ajansal hazine iş akışlarının tümü makine tarafından okunabilir, şema-doğrulamalı ödeme verisine bağlıdır. Pratik anlamda, ajansal bir hazine, yapılandırılmış `<Purp>` kodlarını ve havale verisini gerçek zamanlı fonlama ihtiyaçlarıyla mutabakat ederek gün içi likidite konumlandırmasını otomatik olarak optimize eder: nakit aktararak, kredi limitlerine başvurarak veya insan müdahalesi olmaksızın yürütmeyi geri çekerek. MT103 bunu sağlayamaz. pacs.008 sağlayabilir.
 
 [Sınır ötesi ödemeler için ISO 20022 uyumlaştırması üzerine BIS CPMI raporu](https://www.bis.org/cpmi/publ/d230.pdf "BIS CPMI: uyumlaştırılmış ISO 20022 veri gereksinimleri") 2023'te kanonik mesaj ve veri gereksinim setini yayımladı. 2026 eki aynı noktayı daha sert dişlerle vurguluyor: uyumlaştırma artık bir tavsiye değildir, [G20 sınır ötesi ödemeler yol haritası](https://www.bis.org/cpmi/publ/d193.htm "BIS CPMI: G20 sınır ötesi ödemeler yol haritası") hedeflerinin maliyet, hız, şeffaflık ve erişim üzerindeki önkoşuludur. Yapılandırılmış `<Purp>` kodları, yapılandırılmış adresler ve yapılandırılmış havale olmadan bir ajanın muhakeme edecek hiçbir şeyi olmaz. Düz metni olur.
 
@@ -145,11 +145,11 @@ MX'i çekip alın ve ajanlar görmez olur.
 
 ## 03. Yerel MX veya ikinci sınıf vatandaş
 
-Bu çeyrekte ekonomiyi iki operasyonel gerçeklik yeniden şekillendiriyor. Birincisi, büyük muhabir bankalar 2026'nın 4. çeyreğinden itibaren MT-yalnızca karşı taraflar için ek ücret çizelgeleri yayımladı — tipik olarak çevrilmiş trafik üzerinde mesaj başı bir zam, artı CBPR+ yapılandırılmış adres doğrulamasında başarısız olan mesajlar için ret ücretleri. İkincisi, SWIFT FINplus kanalı yeni sınır ötesi akışlar için MT geri dönüşü olmadan, hatalı biçimlendirilmiş pacs.008'i doğrudan reddediyor.
+Bu çeyrekte ekonomiyi iki operasyonel gerçeklik yeniden şekillendiriyor. Birincisi, büyük muhabir bankalar 2026'nın 4. çeyreğinden itibaren MT-yalnızca karşı taraflar için ek ücret çizelgeleri yayımladı: tipik olarak çevrilmiş trafik üzerinde mesaj başı bir zam, artı CBPR+ yapılandırılmış adres doğrulamasında başarısız olan mesajlar için ret ücretleri. İkincisi, SWIFT FINplus kanalı yeni sınır ötesi akışlar için MT geri dönüşü olmadan, hatalı biçimlendirilmiş pacs.008'i doğrudan reddediyor.
 
-Bu, geride kalan davranışının maliyetini bir proje aşımından marj üzerinde tekrarlayan bir yüke dönüştürür. Aylık iki milyon sınır ötesi ödeme işleyen orta ölçekli bir işlem bankası, mesaj başına birkaç sent zamla bile yedi haneli yıllık ek maliyete bakar — başarısız ödemelerin müşteri deneyimi maliyetinden ve çeviri vergisi mükellefi olmanın itibar maliyetinden önce.
+Bu, geride kalan davranışının maliyetini bir proje aşımından marj üzerinde tekrarlayan bir yüke dönüştürür. Aylık iki milyon sınır ötesi ödeme işleyen orta ölçekli bir işlem bankası, mesaj başına birkaç sent zamla bile yedi haneli yıllık ek maliyete bakar: başarısız ödemelerin müşteri deneyimi maliyetinden ve çeviri vergisi mükellefi olmanın itibar maliyetinden önce.
 
-CBPR+ doğrulama kurallarının kendisi pazarlık edilemez. `<Ctry>` ve `<StrtNm>`/`<TwnNm>`/`<PstCd>`'den en az biri doldurulmuş yapılandırılmış `<PstlAdr>`. Originatör veya nihai alacaklı bir tüzel kişi olduğunda `<OrgId>/<LEI>`'de LEI. ISO 4217 para birimi kodları. Saat dilimiyle ISO 8601 tarihleri. Başka her şey hedef bankada değil, ağ ağ geçidinde başarısız olur — bu da gönderen bankanın ret maliyetini ödemesi ve müşterinin başarısız ödemeyi önce görmesi anlamına gelir.
+CBPR+ doğrulama kurallarının kendisi pazarlık edilemez. `<Ctry>` ve `<StrtNm>`/`<TwnNm>`/`<PstCd>`'den en az biri doldurulmuş yapılandırılmış `<PstlAdr>`. Originatör veya nihai alacaklı bir tüzel kişi olduğunda `<OrgId>/<LEI>`'de LEI. ISO 4217 para birimi kodları. Saat dilimiyle ISO 8601 tarihleri. Başka her şey hedef bankada değil, ağ ağ geçidinde başarısız olur: bu da gönderen bankanın ret maliyetini ödemesi ve müşterinin başarısız ödemeyi önce görmesi anlamına gelir.
 
 Yumuşak iniş yoktur.
 
@@ -211,7 +211,7 @@ Buradan iki ilke çıkar. Birincisi, `<PstlAdr>` bloğu CBPR+ faz 3'ten itibaren
 Kasım 2025, sınır ötesi kategoriler için FIN MT/MX birlikte yaşam dönemini sona erdirme sürecinin başlangıcıydı. Kasım 2026 sondur. O tarihten sonra FIN MT103, MT202, MT202COV ve MT9xx raporlama serisi sınır ötesi kullanımdan emekliye ayrılır. Ağın çeviri ağ geçidi çalışmaya devam edecek, ancak çevrilmiş her mesaj ücretlerde ve kaybedilen veri sadakatinde bedel öder. CBPR+ yapılandırılmış adres ve yapılandırılmış havale alanları artık isteğe bağlı olmaktan çıkar.
 
 **pain.001 ile pacs.008 aynı şey midir?**
-Hayır. pain.001 müşteri-kredi-transferi başlatma mesajıdır — kurumsal ERP'den bankaya. pacs.008 bankalar arası kredi transferidir — SWIFT veya eşdeğer bir ray üzerinden bankadan bankaya. İkisi ISO 20022 dilbilgisini ve yapısal öğelerin çoğunu (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`) paylaşır, ancak farklı ayaklarda farklı mesajlardır. 2026 hazine platformu, kurumsal pain.001'i girişte doğrular ve yeniden eşleme olmadan bankalararası adımda pacs.008 yayar.
+Hayır. pain.001 müşteri-kredi-transferi başlatma mesajıdır: kurumsal ERP'den bankaya. pacs.008 bankalar arası kredi transferidir: SWIFT veya eşdeğer bir ray üzerinden bankadan bankaya. İkisi ISO 20022 dilbilgisini ve yapısal öğelerin çoğunu (`<PstlAdr>`, `<RmtInf>`, `<Purp>`, `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>`) paylaşır, ancak farklı ayaklarda farklı mesajlardır. 2026 hazine platformu, kurumsal pain.001'i girişte doğrular ve yeniden eşleme olmadan bankalararası adımda pacs.008 yayar.
 
 **Yapılandırılmış `<PstlAdr>` bloğu neden bu kadar önemlidir?**
 Çünkü FATF Tavsiye 16 ve CBPR+ faz 3 her ikisi de sınır ötesi originatör ve lehtar alanlarında yapılandırılmış adres verisi gerektirir. Serbest metinli bir adres satırı ölçekte doğrulanamaz, taranamaz veya mutabakat edilemez. Yapılandırılmış `StrtNm` / `PstCd` / `TwnNm` / `Ctry` öğeleri edilebilir. Kasım 2026'dan itibaren yapılandırılmamış adres yayan bankalar, MX-yalnızca muhabirler tarafından ayrıştırmada reddedilir ve çeviriye toleranslı olanlar tarafından ek ücretlendirilir.
@@ -226,25 +226,25 @@ Beş ay, CBPR+'tan daha katı bir mesaj profili ve ayrıştırmada-reddet giriş
 
 Kasım 2026 son tarihi kolay kısımdır. Zor kısım, son tarihin neyi zorladığıdır. Zamanında ulaşan ancak hâlâ pain.001'i bir çeviri sorunu olarak ele alan bankalar, önümüzdeki on yılı hazine veri modellerini telden içeri doğru yeniden inşa ederek geçirecek. ISO-öncelikli kanonik bir şema, varsayılan olarak yapılandırılmış adresler ve pacs.008'i doğrudan tüketen programlanabilir bir likidite kontrol düzlemiyle ulaşan bankalar, DORA Madde 5 yönetim kurulu hesap verebilirliği, [Basel III](https://www.bis.org/bcbs/publ/d424.htm "Basel III: kriz sonrası reformların tamamlanması") operasyonel risk disiplini ve [SR 11-7](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Model Risk Yönetimi Rehberi") model yönetişimi altında ajansal hazine yürütecek.
 
-Otonom sinir sistemi çerçevelemesi dekoratif değildir. Hazine, göremediği likidite üzerinde muhakeme edemez. Ajanlar, ayrıştıramadıkları veri üzerinde hareket edemez. ISO 20022, 2026'da CIB hazinesinin kablolamasıdır — yapılandırılmış mesaj aksiyon potansiyelidir, şema ise düzenleyicinin bir sonraki olayın ertesi sabahı talep edeceği denetim izidir.
+Otonom sinir sistemi çerçevelemesi dekoratif değildir. Hazine, göremediği likidite üzerinde muhakeme edemez. Ajanlar, ayrıştıramadıkları veri üzerinde hareket edemez. ISO 20022, 2026'da CIB hazinesinin kablolamasıdır: yapılandırılmış mesaj aksiyon potansiyelidir, şema ise düzenleyicinin bir sonraki olayın ertesi sabahı talep edeceği denetim izidir.
 
 Beş ay. Geçici çözümü değil, şemayı inşa edin.
 
 ## Kaynaklar
 
-Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). Erişim: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230 — Uyumlaştırılmış ISO 20022 veri gereksinimleri")
+Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). Erişim: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230: Uyumlaştırılmış ISO 20022 veri gereksinimleri")
 
 Basel Committee on Banking Supervision (2017). *Basel III: Finalising post-crisis reforms*. Bank for International Settlements. Erişim: [https://www.bis.org/bcbs/publ/d424.htm](https://www.bis.org/bcbs/publ/d424.htm "Basel III: Kriz sonrası reformların tamamlanması")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Erişim: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Yönetmelik (AB) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Erişim: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Yönetmelik (AB) 2022/2554: DORA")
 
-Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism — Recommendation 16 on wire transfers*. Erişim: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Tavsiyeleri")
+Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism: Recommendation 16 on wire transfers*. Erişim: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Tavsiyeleri")
 
 Federal Reserve (2011). *SR 11-7 Guidance on Model Risk Management*. Erişim: [https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Model Risk Yönetimi Rehberi")
 
-International Organization for Standardization (2022). *ISO 20022 Financial services — Universal financial industry message scheme*. Erişim: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022 — Evrensel finansal sektör mesaj şeması")
+International Organization for Standardization (2022). *ISO 20022 Financial services: Universal financial industry message scheme*. Erişim: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022: Evrensel finansal sektör mesaj şeması")
 
-RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Erişim: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs — 2026 ve sonrasında ISO 20022 son tarihleri")
+RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. Erişim: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: 2026 ve sonrasında ISO 20022 son tarihleri")
 
 SWIFT (2024). *Cross-Border Payments and Reporting Plus (CBPR+) usage guidelines*. Erişim: [https://www.swift.com/standards/iso-20022/iso-20022-programme](https://www.swift.com/standards/iso-20022/iso-20022-programme "SWIFT CBPR+ kullanım kılavuzları")
 

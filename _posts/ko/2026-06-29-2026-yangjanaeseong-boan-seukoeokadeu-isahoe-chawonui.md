@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "양자 격자로 흩어지는 추상적 디지털 이사회 테이블 — 핵심 뱅킹 인프라를 FIPS 203과 204로 이전하기 위해 필요한 전략적 거버넌스를 시각화"
+banner_alt: "양자 격자로 흩어지는 추상적 디지털 이사회 테이블: 핵심 뱅킹 인프라를 FIPS 203과 204로 이전하기 위해 필요한 전략적 거버넌스를 시각화"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## 결론
 
-Tier-1 은행의 암호 자산은 더 이상 CISO만의 관심사가 아닙니다. 그것은 수탁자 인프라입니다. NIST FIPS 203과 204가 알고리즘을 정하고, DORA 제5조가 책임의 면을 설정하며, SM&CR이 이를 지명된 고위 관리자에게 고정합니다. 위의 스코어카드 — 인벤토리 완성도, HNDL 노출, 이전 진행률, 암호 민첩성 — 는 이사회가 암호 코드를 읽지 않고도 그 자산을 통제하기 위해 필요한 네 개의 숫자를 제공합니다.
+Tier-1 은행의 암호 자산은 더 이상 CISO만의 관심사가 아닙니다. 그것은 수탁자 인프라입니다. NIST FIPS 203과 204가 알고리즘을 정하고, DORA 제5조가 책임의 면을 설정하며, SM&CR이 이를 지명된 고위 관리자에게 고정합니다. 위의 스코어카드 (인벤토리 완성도, HNDL 노출, 이전 진행률, 암호 민첩성) 는 이사회가 암호 코드를 읽지 않고도 그 자산을 통제하기 위해 필요한 네 개의 숫자를 제공합니다.
 
 가장 중요한 숫자는 HNDL 노출입니다. 오늘 도매 결제 아카이브에 보관된 레거시 암호 기록은 모두 최초의 암호학적으로 유의미한 양자 컴퓨터가 출하되는 날 판독 가능해집니다. 카운트다운은 조용하고 비대칭입니다. 방어자는 자신이 보유한 데이터에 대해서만 행동할 수 있지만, 적대 세력은 수년 전에 이미 유출한 데이터에 대해 행동할 수 있습니다. 2024년에 RSA-2048로 암호화된 30년 만기 회사채 계약은 CRQC가 가동되는 날 기밀성 보증을 잃게 됩니다.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026)과 그 동류는 이를 다년간의 플랫폼 재작성에서 구성 변경으로 바꿉니다. 이사회의 일은 코드를 작성하는 것이 아닙니다. 이사회의 일은 암호 민첩성 준비 지수 — 추상화된 암호 인터페이스 뒤에 있는 핵심 애플리케이션의 비율 — 가 12개월 내에 85 %를 통과하도록 요구하고, 분기별 스코어카드를 읽는 일입니다.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026)과 그 동류는 이를 다년간의 플랫폼 재작성에서 구성 변경으로 바꿉니다. 이사회의 일은 코드를 작성하는 것이 아닙니다. 이사회의 일은 암호 민첩성 준비 지수, 추상화된 암호 인터페이스 뒤에 있는 핵심 애플리케이션의 비율, 가 12개월 내에 85 %를 통과하도록 요구하고, 분기별 스코어카드를 읽는 일입니다.
 
 <aside class="author-card" aria-label="저자 소개"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">응용 AI, ISO 20022 이전, 금융 서비스용 양자내성 암호, 도매 결제의 구조적 전환을 다루는 시니어 뱅킹 기술자.</span><span class="author-credentials">HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam에서 20년 이상. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">최종 검토 <time datetime="2026-06-29">2026-06-29</time>.</p>

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tanawin ng entablado mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit sa London — sumisimbolo sa paglipat ng quantum technology mula sa physics research patungong enterprise-ready na mga workflow"
+banner_alt: "Tanawin ng entablado mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit sa London: sumisimbolo sa paglipat ng quantum technology mula sa physics research patungong enterprise-ready na mga workflow"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Mga boardroom takeaway mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stack, agarang post-quantum cryptography migration, komersyalisasyon ng quantum sensing, at ang direktiba ng HSBC na ang paghihintay ay isang unforced error."
+description: "Mga boardroom takeaway mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stack, agarang post-quantum cryptography migration, komersyalisasyon ng quantum sensing, at ang direktiba ng HSBC na ang paghihintay ay isang unforced error."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Mga boardroom takeaway mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stack, agarang post-quantum cryptography migration, komersyalisasyon ng quantum sensing, at ang direktiba ng HSBC na ang paghihintay ay isang unforced error."
+item_description: "Mga boardroom takeaway mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stack, agarang post-quantum cryptography migration, komersyalisasyon ng quantum sensing, at ang direktiba ng HSBC na ang paghihintay ay isang unforced error."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Mga boardroom takeaway mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit — $1.3B funding surge, no-regrets hybrid stack, agarang post-quantum cryptography migration, komersyalisasyon ng quantum sensing, at ang direktiba ng HSBC na ang paghihintay ay isang unforced error."
+twitter_description: "Mga boardroom takeaway mula sa Economist Impact 5th Annual Commercialising Quantum Global 2026 summit: $1.3B funding surge, no-regrets hybrid stack, agarang post-quantum cryptography migration, komersyalisasyon ng quantum sensing, at ang direktiba ng HSBC na ang paghihintay ay isang unforced error."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Iginiit ni Dr Intallura na ang karaniwang "wait-and-see" na approach sa mga inst
 
 - **Tunay ang near-term ROI.** Sa empirical testing, nahigitan ng HSBC ang mga modelong kasalukuyang tumatakbo sa production, ikinonekta ang quantum work sa ibang bahagi ng negosyo, ginamit ang quantum upang palalimin ang relasyon sa ilan sa kanilang pinakamalalaking kliyente, at nakatawag ng malaking bagong negosyo sa **HSBC Innovation Banking**.
 - **Matarik na adoption curve ang quantum.** Hindi maikling gawain ang pagbuo ng kakayahan, pagtatakda ng estratehiya, pag-secure ng pondo, at pagpapatakbo ng experiment cycle sa loob ng isang heavily regulated na organisasyon. Dapat sistematikong subukan at iangkop ang mga proseso para sa teknolohiya.
-- **Isang ecosystem ang quantum.** Walang nag-iisang player ang nakakarating doon. Bawat research paper, POC, at pilot na isinagawa ng HSBC ay ginawa sa malapit na pakikipagtulungan sa isang quantum provider — at sa ilang kaso, umaabot ang collaboration sa akademya, mga regulator, at gobyerno.
+- **Isang ecosystem ang quantum.** Walang nag-iisang player ang nakakarating doon. Bawat research paper, POC, at pilot na isinagawa ng HSBC ay ginawa sa malapit na pakikipagtulungan sa isang quantum provider: at sa ilang kaso, umaabot ang collaboration sa akademya, mga regulator, at gobyerno.
 
 **Pangwakas na boardroom directive:** *"Ang kakayahang kakailanganin mo sa unang araw ng fault tolerance ay ang kakayahang itinatayo mo ngayon."*
 
@@ -228,7 +228,7 @@ Upang isalin ang mga insight ng Commercialising Quantum Global 2026 summit sa ag
 ## 07. Mga Madalas Itanong
 
 **Ano ang "harvest now, decrypt later" (SNDL) at bakit mahalaga ito ngayon?**
-Ang SNDL ay ang gawain ng pag-intercept at pag-iimbak ng encrypted data ngayon, na may layuning i-decrypt ito kapag naging available ang mga cryptographically relevant na quantum computer. Tinitingnan na ngayon ang matagalang sensitibong dataset — intellectual property, customer record, government communication. Ang paglipat sa NIST ML-KEM ay isang fiduciary decision na hindi maaaring ipagpaliban ng board.
+Ang SNDL ay ang gawain ng pag-intercept at pag-iimbak ng encrypted data ngayon, na may layuning i-decrypt ito kapag naging available ang mga cryptographically relevant na quantum computer. Tinitingnan na ngayon ang matagalang sensitibong dataset: intellectual property, customer record, government communication. Ang paglipat sa NIST ML-KEM ay isang fiduciary decision na hindi maaaring ipagpaliban ng board.
 
 **Bakit ang quantum sensing ang unang commercial wave sa halip na computing?**
 Sinusukat ng mga quantum sensor ang mga physical constant na may sub-atomic na katumpakan at hindi kailangan ang fault-tolerant hardware na kinakailangan ng quantum computing. Naka-pilot deployment na ang mga quantum clock, gravimeter, at inertial sensor para sa GPS-independent navigation, ultra-stable na mga energy grid, at deep-space communication.

@@ -30,11 +30,11 @@ En 2023, le NIST a retenu quatre algorithmes innovants :
 - [**FALCON** ⧉][03] (signatures numériques légères)
 - [**SPHINCS+** ⧉][04] (signatures numériques fondées sur le hachage)
 
-Ces algorithmes révolutionnaires reposent sur des principes mathématiques divers — cryptographie sur réseaux, fondée sur le hachage, fondée sur les codes — avec pour but de fournir une défense robuste contre les attaques quantiques.
+Ces algorithmes révolutionnaires reposent sur des principes mathématiques divers (cryptographie sur réseaux, fondée sur le hachage, fondée sur les codes) avec pour but de fournir une défense robuste contre les attaques quantiques.
 
 ## Explorer la cryptographie sur réseaux
 
-La cryptographie sur réseaux (LBC — Lattice-Based Cryptography) émerge comme un favori en QSC, offrant une solution prometteuse de cryptographie post-quantique (PQC). La LBC est polyvalente, avec des applications allant des mécanismes d'encapsulation de clés (KEM) aux signatures numériques et aux schémas de chiffrement à clé publique, ancrés dans les réseaux mathématiques.
+La cryptographie sur réseaux (LBC : Lattice-Based Cryptography) émerge comme un favori en QSC, offrant une solution prometteuse de cryptographie post-quantique (PQC). La LBC est polyvalente, avec des applications allant des mécanismes d'encapsulation de clés (KEM) aux signatures numériques et aux schémas de chiffrement à clé publique, ancrés dans les réseaux mathématiques.
 
 Les réseaux sont un concept fondamental des mathématiques qui ont trouvé des applications dans divers domaines, dont la cryptographie. En termes simples, un réseau est un arrangement régulier de points dans l'espace, formant une structure semblable à une grille. Ces points sont connectés par des lignes, formant un réseau de cellules interconnectées. L'arrangement spécifique des points et leur espacement définissent les caractéristiques uniques d'un réseau.
 

@@ -92,9 +92,9 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>I cinque regimi sono un unico problema di architettura.</strong> DORA (resilienza ICT) + AI Act (rischio modello) + GDPR (dati) + concentrazione cloud + sovranità sono angolazioni diverse della stessa domanda di vigilanza: si può dimostrare il controllo end-to-end?</li>
-  <li><strong>La prova è il deliverable, non la policy.</strong> Le autorità di vigilanza vogliono artefatti verificabili — classificazioni di rischio, log degli incidenti, documentazione dei modelli, mappe dei sub-responsabili — prodotti come sottoprodotto delle operazioni, non assemblati in fretta prima di un'ispezione.</li>
+  <li><strong>La prova è il deliverable, non la policy.</strong> Le autorità di vigilanza vogliono artefatti verificabili (classificazioni di rischio, log degli incidenti, documentazione dei modelli, mappe dei sub-responsabili) prodotti come sottoprodotto delle operazioni, non assemblati in fretta prima di un'ispezione.</li>
   <li><strong>La sovranità è ora un vincolo di progettazione.</strong> Le decisioni su residenza dei dati, strategia di uscita e instradamento giurisdizionale entrano nel 2026 nell'architettura di piattaforma, non nelle note legali a piè di pagina.</li>
-  <li><strong>La governance dell'AI è in tempo reale.</strong> Classificazione ad alto rischio dell'AI Act, monitoraggio post-immissione sul mercato e segnalazione degli incidenti richiedono prove alla velocità del workflow — i report batch non reggono il passo.</li>
+  <li><strong>La governance dell'AI è in tempo reale.</strong> Classificazione ad alto rischio dell'AI Act, monitoraggio post-immissione sul mercato e segnalazione degli incidenti richiedono prove alla velocità del workflow: i report batch non reggono il passo.</li>
   <li><strong>La frammentazione è il nemico.</strong> Cinque team di conformità, cinque strumenti, cinque repository di prove = fallimento di audit futuro. Vince un unico strato di orchestrazione con economia misurabile.</li>
 </ul>
 </aside>

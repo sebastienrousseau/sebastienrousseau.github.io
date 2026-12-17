@@ -44,7 +44,7 @@ jobs:
             esac
             author="$(git log -1 --format='%an <%ae>' "$sha")"
             if ! git log -1 --format='%B' "$sha" | grep -qiE '^Signed-off-by: .+ <.+@.+>'; then
-              echo "::error::missing Signed-off-by — $(git log -1 --format='%h %s' "$sha") by ${author}"
+              echo "::error::missing Signed-off-by, $(git log -1 --format='%h %s' "$sha") by ${author}"
               missing=1
             fi
           done < <(git rev-list "${BASE}..${HEAD}")

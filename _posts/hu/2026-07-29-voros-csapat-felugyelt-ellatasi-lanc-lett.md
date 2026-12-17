@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A vörös csapat felügyelt ellátási lánc lett: mit követel a DORA TLPT
 
-**A fenyegetésvezérelt behatolásvizsgálat nem egy több papírmunkával megtoldott behatolásvizsgálat.** Azzal, hogy a DORA Article 26 cikkéhez tartozó szabályozástechnikai standardok a Commission Delegated Regulation (EU) 2025/1190 révén hatályba léptek, a támadásszimuláció az európai pénzügyi szektorban felügyelt tevékenységgé vált: megnevezett vizsgálati hatókörrel, előírt ciklussal, akkreditált beszállítói piaccal és egy szabállyal, amely csendben átrendezi az egész gyakorlatot — a fenyegetésfelderítést szállító félnek mindig a vizsgált intézményen kívülinek kell lennie. A legtöbb bank beárazta a tesztet. Kevesebben árazták be az ellátási láncot, amelyre az mostantól épül.
+**A fenyegetésvezérelt behatolásvizsgálat nem egy több papírmunkával megtoldott behatolásvizsgálat.** Azzal, hogy a DORA Article 26 cikkéhez tartozó szabályozástechnikai standardok a Commission Delegated Regulation (EU) 2025/1190 révén hatályba léptek, a támadásszimuláció az európai pénzügyi szektorban felügyelt tevékenységgé vált: megnevezett vizsgálati hatókörrel, előírt ciklussal, akkreditált beszállítói piaccal és egy szabállyal, amely csendben átrendezi az egész gyakorlatot, a fenyegetésfelderítést szállító félnek mindig a vizsgált intézményen kívülinek kell lennie. A legtöbb bank beárazta a tesztet. Kevesebben árazták be az ellátási láncot, amelyre az mostantól épül.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Kijelölés, nem önértékelés.</strong> Az illetékes hatóságok azonosítják, mely szervezeteknek kell TLPT-t végezniük, a rendszerszintű jelentőség, a méret és az IKT-kockázati profil alapján. A mikrovállalkozások kimaradnak. Nem lehet önként belépni, és csendben kilépni sem.</li>
   <li><strong>A beszállítói piac a korlát.</strong> Az Article 27 cikk akkreditációs vagy formális magatartási kódexre vonatkozó követelményeket, független bizonyosságnyújtási jelentést és szakmai felelősségbiztosítást ír elő, amely a szándékos kötelezettségszegésre és a gondatlanságra is kiterjed. Ez szűk merítés, és az Unió minden kijelölt szervezete ugyanazt a hároméves órát nézi.</li>
-  <li><strong>A belső vörös csapat nem viheti el a programot.</strong> Minden három tesztből legfeljebb kettőben engedélyezett, felügyeleti jóváhagyás és összeférhetetlenségi kontroll mellett — a fenyegetésfelderítésnek pedig ettől függetlenül az intézményen kívülről kell érkeznie.</li>
+  <li><strong>A belső vörös csapat nem viheti el a programot.</strong> Minden három tesztből legfeljebb kettőben engedélyezett, felügyeleti jóváhagyás és összeférhetetlenségi kontroll mellett: a fenyegetésfelderítésnek pedig ettől függetlenül az intézményen kívülről kell érkeznie.</li>
   <li><strong>A kiszervezett kritikus funkciói is a hatókörben vannak.</strong> Ha egy kritikus vagy fontos funkció IKT harmadik feles szolgáltatótól függ, az a szolgáltató behúzható a tesztbe. A szerződésnek ezt már a hatókör-egyeztetés előtt engednie kell, nem utána.</li>
 </ul>
 <p class="post-lead-related"><strong>Kapcsolódó olvasmány:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">A banki ellenállóképességi index 2026-ban</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">A DORA, az EU AI Act és az adatszuverenitás</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Vezetői összefoglaló**
 >
 > - **A rendszer immár részletesen szabályozott, nem csak felvázolt.** A Commission Delegated Regulation (EU) 2025/1190, amelyet 2025. június 18-án hirdettek ki az Európai Unió Hivatalos Lapjában, a DORA Article 26 cikkét egészíti ki szabályozástechnikai standardokkal: kiterjed a hatókörre, a módszertanra, az eredményekre, a belső tesztszolgáltatók igénybevételére, valamint a felügyeleti együttműködésre, ideértve a tagállamok közötti kölcsönös elismerést is.
-> - **A TIBER-EU az alapréteg.** A rendszer a fenyegetésfelderítésen alapuló etikus vörös csapatos tesztelés európai keretrendszerére épül, így a TIBER-tapasztalattal rendelkező intézmények nem nulláról indulnak — a TIBER-ben való részvétel azonban önkéntes volt, ez pedig nem az.
+> - **A TIBER-EU az alapréteg.** A rendszer a fenyegetésfelderítésen alapuló etikus vörös csapatos tesztelés európai keretrendszerére épül, így a TIBER-tapasztalattal rendelkező intézmények nem nulláról indulnak: a TIBER-ben való részvétel azonban önkéntes volt, ez pedig nem az.
 > - **A három év a padló, nem a terv.** A kijelölt szervezetek legalább háromévente tesztelnek a kritikus funkciók mentén, és az illetékes hatóság a szervezet kockázati profilja alapján ezt a gyakoriságot megemelheti vagy csökkentheti.
-> - **A tesztelés csak a szállítandó fele.** A TLPT felügyeleti bizonyítékot állít elő. A tényleges kimenet az anyagok halmaza — a hatókör indoklása, a fenyegetésfelderítés, a támadási narratíva, a hibajavítás és az újratesztelés —, ezeket pedig a gyakorlat közben kell felépíteni, nem utólag összeollózni.
+> - **A tesztelés csak a szállítandó fele.** A TLPT felügyeleti bizonyítékot állít elő. A tényleges kimenet az anyagok halmaza (a hatókör indoklása, a fenyegetésfelderítés, a támadási narratíva, a hibajavítás és az újratesztelés), ezeket pedig a gyakorlat közben kell felépíteni, nem utólag összeollózni.
 
 ## Mi változik valójában, amikor egy tesztből TLPT lesz
 
@@ -158,9 +158,9 @@ Azok az intézmények, amelyek a tesztszolgáltatói beszerzést egy negyedévve
 
 Az érett offenzív képességgel rendelkező bankok jogosan kérdezik, elnyelheti-e ezt a belső csapat. Részben.
 
-A belső tesztszolgáltatók engedélyezettek, felügyeleti jóváhagyás, megfelelő erőforrás-ellátottság és összeférhetetlenség-kezelés mellett — de két kemény korláttal. Minden harmadik teszthez külső tesztszolgáltatót kell szerződtetni, így egy belső csapat három ciklusból legfeljebb kettőt fedhet le. A fenyegetésfelderítést szállító félnek pedig **minden tesztben** az intézményen kívülinek kell lennie, azokban is, amelyeket a belső csapat hajt végre.
+A belső tesztszolgáltatók engedélyezettek, felügyeleti jóváhagyás, megfelelő erőforrás-ellátottság és összeférhetetlenség-kezelés mellett: de két kemény korláttal. Minden harmadik teszthez külső tesztszolgáltatót kell szerződtetni, így egy belső csapat három ciklusból legfeljebb kettőt fedhet le. A fenyegetésfelderítést szállító félnek pedig **minden tesztben** az intézményen kívülinek kell lennie, azokban is, amelyeket a belső csapat hajt végre.
 
-A második szabály az érdekesebb, mert valójában nem a képességről szól. Egy belső felderítési funkció tudja, mely következtetések lennének kényelmetlenek. Az a követelmény, hogy a felderítés kívülről érkezzen, szerkezeti védelem az olyan vörös csapat ellen, amely csendben azt teszteli, amivel a szervezet már amúgy is kényelmesen megbirkózik — ez az a hibamód, amitől egy gyakorlat megnyugtató lesz ahelyett, hogy tanulságos lenne.
+A második szabály az érdekesebb, mert valójában nem a képességről szól. Egy belső felderítési funkció tudja, mely következtetések lennének kényelmetlenek. Az a követelmény, hogy a felderítés kívülről érkezzen, szerkezeti védelem az olyan vörös csapat ellen, amely csendben azt teszteli, amivel a szervezet már amúgy is kényelmesen megbirkózik: ez az a hibamód, amitől egy gyakorlat megnyugtató lesz ahelyett, hogy tanulságos lenne.
 
 A gyakorlati tervezési következmény: építse ki a belső képességet azokra a ciklusokra, amelyeket ki tud szolgálni, a külső felderítést viszont állandó, ne időszakos költségtételként kezelje.
 
@@ -172,7 +172,7 @@ Egy nagybank számára ez nem lábjegyzet. A fizetési, letétkezelési és kieg
 
 1. **Engedi-e a szerződés?** A hagyományos értékeléshez írt tesztelési jogi klauzulák gyakran nem számolnak azzal, hogy egy felderítésvezérelt vörös csapat éles környezet ellen dolgozik anélkül, hogy a szolgáltató üzemeltetői előre értesülnének róla.
 2. **Ki viseli a kockázatot, ha a teszt incidenst okoz?** A bank, a tesztszolgáltató és a szolgáltató között ezt írásban kell rendezni a hatókör meghatározása előtt, nem időnyomás alatt megtárgyalni, miután a tesztablak már le van foglalva.
-3. **Ki tudja-e szolgálni a szolgáltató mindenkit egyszerre?** Egy koncentrált, sok kijelölt szervezetet kiszolgáló szolgáltató ugyanazzal a szinkronizált kereslettel néz szembe, mint a tesztszolgáltatói piac — és semmi nem kötelezi arra, hogy önt vegye előre.
+3. **Ki tudja-e szolgálni a szolgáltató mindenkit egyszerre?** Egy koncentrált, sok kijelölt szervezetet kiszolgáló szolgáltató ugyanazzal a szinkronizált kereslettel néz szembe, mint a tesztszolgáltatói piac: és semmi nem kötelezi arra, hogy önt vegye előre.
 
 A klauzulamunka átfutási ideje hosszabb, mint a teszté. Már most a megújítási sablonba tartozik, ugyanazon okból és ugyanazon logika mentén, mint bármely más felügyeleti hozzáférési jog.
 
@@ -191,7 +191,7 @@ Három elköteleződés dönti el, hogy a gyakorlat bizonyítékot termel-e vagy
 ## A működési kézikönyv
 
 1. **Tisztázza, számít-e kijelölésre, és tervezzen úgy, mintha igen.** A beszerzés átfutási ideje elég hosszú ahhoz, hogy a formális értesítésre való várakozás legyen a drága opció.
-2. **A tesztszolgáltatói beszerzést hároméves előretekintő tervbe tegye, ne projektütemtervbe.** Minősítsen egy beszállítói kört az Article 27 cikk feltételei szerint — akkreditáció vagy kódexkövetés, bizonyosságnyújtási jelentés, felelősségbiztosítás —, jóval azelőtt, hogy időablakra lenne szüksége.
+2. **A tesztszolgáltatói beszerzést hároméves előretekintő tervbe tegye, ne projektütemtervbe.** Minősítsen egy beszállítói kört az Article 27 cikk feltételei szerint (akkreditáció vagy kódexkövetés, bizonyosságnyújtási jelentés, felelősségbiztosítás), jóval azelőtt, hogy időablakra lenne szüksége.
 3. **A külső fenyegetésfelderítést állandó megállapodásként szerződje le.** Minden ciklusban kötelező, függetlenül attól, ki hajtja végre a tesztet, tehát nem változó költség.
 4. **Rendezze a harmadik feles klauzulákat még ebben a negyedévben.** Tesztelési jog, részvételi kötelezettségek, incidenskockázat-megosztás. Ennek a leghosszabb az átfutási ideje mindenből, ami itt szerepel, és nem mérnöki feladat.
 5. **Emelje az észlelési telemetria részletességét az első gyakorlat előtt.** A bizonyítékcsomag csak annyit ér, amennyit rögzítettek, miközben a vörös csapat dolgozott.
@@ -202,7 +202,7 @@ Azok az intézmények, amelyek ezt higgadtan fogják kezelni, nem a leglátvány
 ## Gyakran ismételt kérdések
 
 **Minden DORA-szabályozott szervezetnek kell TLPT-t végeznie?**  
-Nem. Az illetékes hatóságok azonosítják azokat a szervezeteket, amelyeknek el kell végezniük, a rendszerszintű jelentőség, a méret és az IKT-kockázati profil alapján, a mikrovállalkozások pedig kimaradnak. A ki nem jelölt szervezetekre továbbra is vonatkoznak a DORA általános digitális működési ellenállóképességi tesztelési követelményei — az elvárás nem tűnik el, csak a formális rendszer.
+Nem. Az illetékes hatóságok azonosítják azokat a szervezeteket, amelyeknek el kell végezniük, a rendszerszintű jelentőség, a méret és az IKT-kockázati profil alapján, a mikrovállalkozások pedig kimaradnak. A ki nem jelölt szervezetekre továbbra is vonatkoznak a DORA általános digitális működési ellenállóképességi tesztelési követelményei: az elvárás nem tűnik el, csak a formális rendszer.
 
 **Milyen gyakran kell tesztelnie egy kijelölt szervezetnek?**  
 Legalább háromévente, a kritikus vagy fontos funkciókra kiterjedően. Az illetékes hatóság a szervezet kockázati profiljától és működési körülményeitől függően magasabb vagy alacsonyabb gyakoriságot is előírhat.
@@ -211,7 +211,7 @@ Legalább háromévente, a kritikus vagy fontos funkciókra kiterjedően. Az ill
 Minden három tesztből legfeljebb kettőben, felügyeleti jóváhagyás, megfelelő erőforrás-ellátottság és összeférhetetlenség-kezelés mellett; minden harmadik teszthez külső tesztszolgáltatót kell szerződtetni. Ettől elkülönülten, és minden ciklusban, a fenyegetésfelderítést szállító félnek az intézményen kívülinek kell lennie.
 
 **A kiszervezett szolgáltatóinknak részt kell venniük?**  
-Kötelezhetők rá. Ha egy kritikus vagy fontos funkció IKT harmadik feles szolgáltatótól függ, az adott szolgáltató rendszerei a teszt hatókörébe eshetnek, és a szolgáltató részvételre kötelezhető — ezért kell a tesztelési jogot és az incidenskockázat megosztását előre, szerződésben rendezni.
+Kötelezhetők rá. Ha egy kritikus vagy fontos funkció IKT harmadik feles szolgáltatótól függ, az adott szolgáltató rendszerei a teszt hatókörébe eshetnek, és a szolgáltató részvételre kötelezhető: ezért kell a tesztelési jogot és az incidenskockázat megosztását előre, szerződésben rendezni.
 
 **Már futtatunk TIBER-EU gyakorlatokat. Megfelelünk?**  
 Jó helyzetben van, mert a rendszer ugyanarra a keretrendszerre épül, de a kettő nem egyenértékű. A TIBER-ben való részvétel önkéntes volt; a DORA szerinti kötelezettség felügyelt, előírt ciklussal jár, és a szabályozástechnikai standardokban rögzített konkrét tesztszolgáltatói feltételekkel, valamint határon átnyúló elismerési megoldásokkal érkezik.

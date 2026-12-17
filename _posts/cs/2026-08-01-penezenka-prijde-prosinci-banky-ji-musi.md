@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Peněženka přijde v prosinci. Banky ji musí přijmout o rok později.
 
-**Deset let banky vlastnily přihlášení.** Instituce vydávala potvrzení totožnosti, prováděla ověření, držela auditní stopu a určovala, co znamená „ověřeno". Nařízení o evropské digitální identitě toto uspořádání ukončuje, aniž by to kdekoli řeklo přímo. Ukládá každému členskému státu zpřístupnit občanům peněženku do prosince 2026 a ukládá bankám — jmenovaným podle sektoru, nikoli odvozením — přijímat tuto peněženku pro silné ověření uživatele do prosince 2027. Mezi těmito dvěma daty leží rok, v němž potvrzení totožnosti existuje, zákazníci je drží a povinnost ještě nekouše. Většina institucí bere tento rok jako rezervu. Je to okno na stavbu.
+**Deset let banky vlastnily přihlášení.** Instituce vydávala potvrzení totožnosti, prováděla ověření, držela auditní stopu a určovala, co znamená „ověřeno". Nařízení o evropské digitální identitě toto uspořádání ukončuje, aniž by to kdekoli řeklo přímo. Ukládá každému členskému státu zpřístupnit občanům peněženku do prosince 2026 a ukládá bankám (jmenovaným podle sektoru, nikoli odvozením) přijímat tuto peněženku pro silné ověření uživatele do prosince 2027. Mezi těmito dvěma daty leží rok, v němž potvrzení totožnosti existuje, zákazníci je drží a povinnost ještě nekouše. Většina institucí bere tento rok jako rezervu. Je to okno na stavbu.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Ve zkratce.</strong> Regulation (EU) 2024/1183 přepsalo eIDAS. Rozhodují dvě data: do <strong>24. prosince 2026</strong> musí každý členský stát poskytnout alespoň jednu evropskou peněženku digitální identity a do <strong>24. prosince 2027</strong> ji velké a střední spoléhající se strany ve vyjmenovaných sektorech — mezi nimi bankovnictví a finanční služby — musí přijmout pro silné ověření uživatele, pokud o to uživatel požádá. Role banky se mění z vydavatele potvrzení totožnosti na registrovanou spoléhající se stranu a registrace je právní, nikoli technickou podmínkou. Inženýrská část je nezajímavá. Důsledky pro správu, odpovědnost a prokazování totožnosti nikoli.</p>
+<p class="post-lead-tldr"><strong>Ve zkratce.</strong> Regulation (EU) 2024/1183 přepsalo eIDAS. Rozhodují dvě data: do <strong>24. prosince 2026</strong> musí každý členský stát poskytnout alespoň jednu evropskou peněženku digitální identity a do <strong>24. prosince 2027</strong> ji velké a střední spoléhající se strany ve vyjmenovaných sektorech, mezi nimi bankovnictví a finanční služby, musí přijmout pro silné ověření uživatele, pokud o to uživatel požádá. Role banky se mění z vydavatele potvrzení totožnosti na registrovanou spoléhající se stranu a registrace je právní, nikoli technickou podmínkou. Inženýrská část je nezajímavá. Důsledky pro správu, odpovědnost a prokazování totožnosti nikoli.</p>
 <p class="post-lead-heading"><strong>Klíčové poznatky</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Přijetí je na podmínkách uživatele.</strong> Povinnost se spouští dobrovolnou žádostí uživatele. Banka nerozhoduje o tom, kteří zákazníci smějí peněženku předložit, pouze o tom, zda bude připravena, až to udělají.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Toto je hotové právo, na rozdíl od většiny spisu roku 2026.** Regulation (EU) 2024/1183 je účinné. Data jsou zakotvena v textu, nikoli podmíněna trialogem, což z tohoto programu dělá jeden z mála, které lze plánovat s jistotou.
 > - **Z banky se stává spoléhající se strana.** To je definovaná právní role s navázanou registrační povinností. Je to první režim identity, v němž banka musí formálně deklarovat registrujícímu orgánu, co hodlá po zákaznících požadovat.
-> - **Přijetí není strategie autentizace.** Povinností je přijmout předložení peněženky, když ho uživatel nabídne. Co banka s výslednou mírou jistoty udělá — a jak ji sladí s vlastním rizikovým modelem — zůstává na ní.
+> - **Přijetí není strategie autentizace.** Povinností je přijmout předložení peněženky, když ho uživatel nabídne. Co banka s výslednou mírou jistoty udělá, a jak ji sladí s vlastním rizikovým modelem, zůstává na ní.
 > - **Těžká část přichází až po ověření potvrzení totožnosti.** Kryptograficky platné předložení vám říká, že držitel je tím, kým ho stát prohlašuje. Neříká vám, zda je to člověk, který si účet otevřel v roce 2014.
 
 ## Dvě data, jedna mezera
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 novelizovalo původní nařízení eIDAS, Regulation (
 
 První dopadá na členské státy. Do **24. prosince 2026** musí každý zpřístupnit svým občanům a rezidentům alespoň jednu evropskou peněženku digitální identity. To je dodavatelská povinnost: stát nebo jím určená strana peněženku poskytuje a fyzickým osobám se za ni neúčtuje.
 
-Druhá dopadá na spoléhající se strany. Do **24. prosince 2027** musí podle Article 5f velké a střední spoléhající se strany, které jsou právně nebo smluvně povinny používat k identifikaci silné ověření uživatele — a které působí v některém z vyjmenovaných sektorů, mezi nimiž je bankovnictví a finanční služby — peněženku přijmout tam, kde o její použití uživatel dobrovolně požádá.
+Druhá dopadá na spoléhající se strany. Do **24. prosince 2027** musí podle Article 5f velké a střední spoléhající se strany, které jsou právně nebo smluvně povinny používat k identifikaci silné ověření uživatele (a které působí v některém z vyjmenovaných sektorů, mezi nimiž je bankovnictví a finanční služby) peněženku přijmout tam, kde o její použití uživatel dobrovolně požádá.
 
 Dělí je dvanáct měsíců a záleží na pořadí. Potvrzení totožnosti přichází první. Povinnost je přijmout přichází o rok později.
 
-Většina programových plánů, které jsem viděl, se ukotvuje k datu 2027. To je rozumné čtení termínu pro shodu s předpisy a špatné čtení skutečného rizika. Od prosince 2026 mohou zákazníci banky držet státem vydané potvrzení digitální totožnosti, které banka ještě neumí zpracovat. Konkurenti, kteří to umějí, ho využijí — na zahájení vztahu s klientem měřené v sekundách místo dnů a na opakované ověření, které zcela vynechá nahrávání dokladu. Termín je 2027. Konkurenční expozice začíná v roce 2026.
+Většina programových plánů, které jsem viděl, se ukotvuje k datu 2027. To je rozumné čtení termínu pro shodu s předpisy a špatné čtení skutečného rizika. Od prosince 2026 mohou zákazníci banky držet státem vydané potvrzení digitální totožnosti, které banka ještě neumí zpracovat. Konkurenti, kteří to umějí, ho využijí: na zahájení vztahu s klientem měřené v sekundách místo dnů a na opakované ověření, které zcela vynechá nahrávání dokladu. Termín je 2027. Konkurenční expozice začíná v roce 2026.
 
 ## Spoléhající se strana je právní role, ne integrační vzor
 
 Toto je ustanovení, které se v technických čteních přeskakuje nejčastěji, a zároveň to s nejdelší dobou přípravy.
 
-Podle Article 5b se strana, která hodlá spoléhat na evropské peněženky digitální identity, musí registrovat v členském státě, v němž je usazena. Registrace není přihlášení do vývojářského portálu. Identifikuje instituci, zaznamenává členský stát usazení a registrační číslo a — což je zásadní — pokrývá zamýšlené použití včetně atributů, které bude spoléhající se strana požadovat.
+Podle Article 5b se strana, která hodlá spoléhat na evropské peněženky digitální identity, musí registrovat v členském státě, v němž je usazena. Registrace není přihlášení do vývojářského portálu. Identifikuje instituci, zaznamenává členský stát usazení a registrační číslo a, což je zásadní, pokrývá zamýšlené použití včetně atributů, které bude spoléhající se strana požadovat.
 
 Plynou z toho tři důsledky a žádný z nich není inženýrský problém.
 
@@ -135,7 +135,7 @@ Plynou z toho tři důsledky a žádný z nich není inženýrský problém.
 
 **Změny produktu získávají závislost na registraci.** Nová cesta, která potřebuje atribut mimo registrovaný rozsah, není položka do sprintu. Ať už se administrativní doba obrátky v každém členském státě ukáže jakákoli, není to týž den.
 
-**Banky ve více jurisdikcích se registrují na více místech.** Instituce usazená v několika členských státech jedná s několika registrujícími orgány. Peněženka je navržena jako přeshraniční — německá peněženka funguje s francouzskou spoléhající se stranou — ale registrační povinnost se váže na usazení a struktura skupiny určuje, kolik jednání to znamená.
+**Banky ve více jurisdikcích se registrují na více místech.** Instituce usazená v několika členských státech jedná s několika registrujícími orgány. Peněženka je navržena jako přeshraniční, německá peněženka funguje s francouzskou spoléhající se stranou, ale registrační povinnost se váže na usazení a struktura skupiny určuje, kolik jednání to znamená.
 
 ### Tabulka 1: Kde banka stojí předtím a potom
 
@@ -166,7 +166,7 @@ Předložení peněženky poskytuje kryptografickou jistotu, že sadu atributů 
 
 Neříká vám, že tato osoba je zákazník, který si účet otevřel.
 
-Pro zahájení vztahu s klientem na tom rozdílu příliš nezáleží — peněženka je téměř ideální a prokazování totožnosti, které dnes zabere sken dokladu, kontrolu živosti a ruční posouzení, se smrští do jediného předložení. Pro existující portfolio na tom záleží nesmírně. Navázat státem vydanou digitální identitu na účet otevřený v roce 2014 proti pasu, který mezitím vypršel, pod jménem, které se mohlo změnit, je problém propojování záznamů. Je to táž práce na rozlišení entit, kterou programy otevřených financí a zákaznických dat znovu a znovu objevují, a nezjednoduší se tím, že příchozí potvrzení totožnosti je kryptograficky vynikající.
+Pro zahájení vztahu s klientem na tom rozdílu příliš nezáleží: peněženka je téměř ideální a prokazování totožnosti, které dnes zabere sken dokladu, kontrolu živosti a ruční posouzení, se smrští do jediného předložení. Pro existující portfolio na tom záleží nesmírně. Navázat státem vydanou digitální identitu na účet otevřený v roce 2014 proti pasu, který mezitím vypršel, pod jménem, které se mohlo změnit, je problém propojování záznamů. Je to táž práce na rozlišení entit, kterou programy otevřených financí a zákaznických dat znovu a znovu objevují, a nezjednoduší se tím, že příchozí potvrzení totožnosti je kryptograficky vynikající.
 
 Instituce, které berou integraci peněženky jako kanálový projekt, postaví funkční tok předložení a pak zjistí, že zajímavým selháním je míra shody proti jejich vlastnímu zákaznickému kmeni. Tato práce má dlouhou dobu přípravy a nezávisí na žádném prováděcím aktu. Může začít hned.
 
@@ -176,7 +176,7 @@ Instituce, které berou integraci peněženky jako kanálový projekt, postaví 
 |---|---|---|
 | Registrace spoléhající se strany v každém členském státě usazení | Funkční registrující orgán | Rozhodnout rozsah atributů, který budete deklarovat |
 | Ověření předložení, seznam důvěry a zpracování odvolání | Ano, pro koncové testování | Volba protokolu a návrh služby |
-| Navázání ověřené identity na existující zákaznický záznam | Ne | Ano — toto je nejdelší tyč |
+| Navázání ověřené identity na existující zákaznický záznam | Ne | Ano: toto je nejdelší tyč |
 | Sladění přijetí peněženky s povinnostmi SCA | Ne | Ano |
 | Odpovědnost, incidenty a spory u potvrzení, které jste nevydali | Ne | Ano |
 | Revize minimalizace atributů u stávajících cest | Ne | Ano |
@@ -211,7 +211,7 @@ Ne. Povinností je přijmout předložení peněženky, když o její použití 
 K registraci v členském státě, v němž jste usazeni, k identifikaci instituce a k deklaraci zamýšleného použití včetně atributů, které hodláte požadovat. Praktickým dopadem je, že vaše pozice v minimalizaci údajů se stává věcí veřejného záznamu a omezením budoucích produktových změn.
 
 **Nejsme usazeni v EU. Dosáhne to na nás?**  
-Povinnost přijetí podle Article 5f se váže na spoléhající se strany působící ve vyjmenovaných sektorech v rámci Unie a registrační povinnost se váže na členský stát usazení. Odpověď určuje struktura skupiny a to, kde je každý regulovaný subjekt usazen — je to právní otázka, kterou stojí za to vyřešit brzy, nikoli technická.
+Povinnost přijetí podle Article 5f se váže na spoléhající se strany působící ve vyjmenovaných sektorech v rámci Unie a registrační povinnost se váže na členský stát usazení. Odpověď určuje struktura skupiny a to, kde je každý regulovaný subjekt usazen: je to právní otázka, kterou stojí za to vyřešit brzy, nikoli technická.
 
 **Co je ta jediná nejužitečnější věc, se kterou začít v tomto čtvrtletí?**  
 Rozlišení entit mezi státem vydanou identitou a vaším stávajícím zákaznickým kmenem. Nezávisí na peněženkách, prováděcích aktech ani registrujících orgánech, je to pracovní proud, který nejspíš rozhodne, zda přijetí funguje v praxi, a je to ten, který ve výchozím stavu nikdo nevlastní.

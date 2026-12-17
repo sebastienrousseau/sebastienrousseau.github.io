@@ -1,5 +1,5 @@
 {
-  "_comment": "Traditional Chinese (zh-hant) topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Traditional Chinese (zh-hant) topic-cluster titles + ledes：DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "後量子密碼學",
     "lede": "基於格的密碼學、NIST PQC 標準、抗量子支付，以及「先收割、後解密」的威脅。面向金融服務安全團隊的研究筆記、開源庫與遷移手冊。",
@@ -12,8 +12,8 @@
   },
   "applied-ai-banking": {
     "title": "應用人工智慧於銀行業",
-    "lede": "生成式人工智慧、多模態大語言模型、語音與語音模型——以及它們如何重塑一流機構的銀行運營、客戶服務和產品工程。",
-    "description": "生成式人工智慧、多模態大語言模型、語音與語音模型——以及它們如何重塑一流機構的銀行運營、客戶服務和產品工程。"
+    "lede": "生成式人工智慧、多模態大語言模型、語音與語音模型：以及它們如何重塑一流機構的銀行運營、客戶服務和產品工程。",
+    "description": "生成式人工智慧、多模態大語言模型、語音與語音模型：以及它們如何重塑一流機構的銀行運營、客戶服務和產品工程。"
   },
   "rust-open-source": {
     "title": "開放原始碼與開發工具",

@@ -1,5 +1,5 @@
 {
-  "_comment": "Dutch home-page chrome patches — DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to the EN home-page shell to translate it into Dutch. Mirrors HOME_FR_PATCHES in build_translations.py.",
+  "_comment": "Dutch home-page chrome patches: DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to the EN home-page shell to translate it into Dutch. Mirrors HOME_FR_PATCHES in build_translations.py.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "Kwantumcomputing bedreigt de cryptografische grondslagen van de financiële dienstverlening. Het betalingsverkeer — van real-time tot grensoverschrijdende settlement — steunt op bescherming die kwantumcomputing op termijn obsoleet zal maken."
+      "Kwantumcomputing bedreigt de cryptografische grondslagen van de financiële dienstverlening. Het betalingsverkeer, van real-time tot grensoverschrijdende settlement, steunt op bescherming die kwantumcomputing op termijn obsoleet zal maken."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -107,7 +107,7 @@
     ],
     [
       ">Industry white paper for the Emerging Payments Association Asia\\.\\s*The structural threat quantum computing poses to payment infrastructure, and the case for coordinated action now\\.<",
-      ">Branche-whitepaper voor de Emerging Payments Association Asia. De structurele dreiging die kwantumcomputing vormt voor de betaalinfrastructuur, en de noodzaak van gecoördineerd handelen — nu.<"
+      ">Branche-whitepaper voor de Emerging Payments Association Asia. De structurele dreiging die kwantumcomputing vormt voor de betaalinfrastructuur, en de noodzaak van gecoördineerd handelen: nu.<"
     ],
     [
       ">Why the payments industry must act now\\.<",
@@ -138,7 +138,7 @@
       ">Recent onderzoek en publicaties over kwantumveilige cryptografie, ISO 20022-migratie en de toekomst van het wholesale-betalingsverkeer.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoins mogen onder de GENIUS Act geen rendement uitkeren. De BRSRV- en BSTBL-aanvragen van BlackRock laten de uitweg zien: een getokeniseerd geldmarktfonds dat naast een gereguleerde stablecoin draait om rendement te leveren via een aangrenzend, compliant kanaal.</p>"
     ],
     [

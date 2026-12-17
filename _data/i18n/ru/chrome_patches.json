@@ -1,21 +1,21 @@
 {
-  "_comment": "RU chrome patches (inline portion only — the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches). DRAFT pending native review. Mirrors FR/ES/AR/DE chrome_patches.json.",
+  "_comment": "RU chrome patches (inline portion only: the auto-generated portion comes from strings.json via _lang_registry.build_chrome_patches). DRAFT pending native review. Mirrors FR/ES/AR/DE chrome_patches.json.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Подписка на рассылку\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — аналитические заметки о платежах, ИИ и постквантовой криптографии. Без спама."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: аналитические заметки о платежах, ИИ и постквантовой криптографии. Без спама."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"vy@bank.ru\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Подписка на рассылку — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Подписка на рассылку · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

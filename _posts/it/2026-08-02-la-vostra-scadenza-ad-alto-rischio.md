@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # La vostra scadenza ad alto rischio è slittata a dicembre 2027. Quella del chatbot no.
 
-**Nove giorni fa l'omnibus IA è entrato in vigore e ha restituito sedici mesi alle banche.** Gli obblighi ad alto rischio per i sistemi dell'Allegato III — quelli che coprono la valutazione del merito creditizio e la tariffazione assicurativa, le disposizioni attorno a cui è stato costruito ogni programma IA bancario — sono passati da oggi al 2 dicembre 2027. I sistemi integrati in prodotti regolamentati ai sensi dell'Allegato I sono slittati al 2 agosto 2028. È un sollievo reale sulla parte più costosa del dossier. È anche il tipo più pericoloso di buona notizia, perché un rinvio annunciato in un paragrafo viene letto come un rinvio di tutto. L'Article 50 non si è spostato. I suoi obblighi di trasparenza si applicano da oggi, e non ricadono sul motore di credito. Ricadono sull'assistente conversazionale dell'app mobile, sulla lettera redatta dall'IA e sulla voce sintetica del centro di contatto.
+**Nove giorni fa l'omnibus IA è entrato in vigore e ha restituito sedici mesi alle banche.** Gli obblighi ad alto rischio per i sistemi dell'Allegato III (quelli che coprono la valutazione del merito creditizio e la tariffazione assicurativa, le disposizioni attorno a cui è stato costruito ogni programma IA bancario) sono passati da oggi al 2 dicembre 2027. I sistemi integrati in prodotti regolamentati ai sensi dell'Allegato I sono slittati al 2 agosto 2028. È un sollievo reale sulla parte più costosa del dossier. È anche il tipo più pericoloso di buona notizia, perché un rinvio annunciato in un paragrafo viene letto come un rinvio di tutto. L'Article 50 non si è spostato. I suoi obblighi di trasparenza si applicano da oggi, e non ricadono sul motore di credito. Ricadono sull'assistente conversazionale dell'app mobile, sulla lettera redatta dall'IA e sulla voce sintetica del centro di contatto.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -113,12 +113,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Qui la precisione conta più del solito, perché il titolo e il testo operativo divergono.
 
-L'AI Act stesso è il Regulation (EU) 2024/1689. Il pacchetto di semplificazione noto come omnibus IA è stato proposto a novembre 2025, ha raggiunto un accordo politico a maggio 2026 ed è entrato in vigore il 27 luglio 2026 — nove giorni prima della data che porta questo articolo.
+L'AI Act stesso è il Regulation (EU) 2024/1689. Il pacchetto di semplificazione noto come omnibus IA è stato proposto a novembre 2025, ha raggiunto un accordo politico a maggio 2026 ed è entrato in vigore il 27 luglio 2026: nove giorni prima della data che porta questo articolo.
 
 Ciò che ha rinviato:
 
 - **Gli obblighi ad alto rischio dell'Allegato III** passano al **2 dicembre 2027**. È il blocco che contiene la valutazione del merito creditizio e lo scoring del credito delle persone fisiche, e la valutazione dei rischi e la tariffazione nelle assicurazioni vita e malattia. Per la maggior parte delle banche era l'intero programma.
-- **L'alto rischio dell'Allegato I** — i sistemi integrati come componenti di sicurezza in prodotti già coperti dalla legislazione UE — passa al **2 agosto 2028**.
+- **L'alto rischio dell'Allegato I**, i sistemi integrati come componenti di sicurezza in prodotti già coperti dalla legislazione UE, passa al **2 agosto 2028**.
 
 Ciò che non ha rinviato:
 
@@ -138,7 +138,7 @@ L'Article 50 è breve, e vale la pena essere concreti su ciò che richiede davve
 
 **Riconoscimento delle emozioni e categorizzazione biometrica.** I deployer devono informare le persone esposte al sistema. L'analisi del sentiment nel centro di contatto è il candidato ovvio, ed è frequentemente acquistata come strumento di assicurazione qualità e non come sistema di IA.
 
-**Deepfake e testi di interesse pubblico.** I deployer che generano o manipolano immagini, audio o video costituenti un deepfake devono dichiararlo. Anche il testo pubblicato per informare il pubblico su temi di interesse pubblico comporta un dovere di dichiarazione — che raggiunge la comunicazione aziendale e la pubblicazione di ricerca più a fondo di quanto la maggior parte delle banche abbia modellato.
+**Deepfake e testi di interesse pubblico.** I deployer che generano o manipolano immagini, audio o video costituenti un deepfake devono dichiararlo. Anche il testo pubblicato per informare il pubblico su temi di interesse pubblico comporta un dovere di dichiarazione: che raggiunge la comunicazione aziendale e la pubblicazione di ricerca più a fondo di quanto la maggior parte delle banche abbia modellato.
 
 ### Tabella 1: Dove ciascun dovere ricade davvero
 
@@ -148,7 +148,7 @@ L'Article 50 è breve, e vale la pena essere concreti su ciò che richiede davve
 | Marcatura leggibile da macchina | Contenuti marketing, corrispondenza redatta dall'IA | Marketing, operations | Quasi mai |
 | Avviso di riconoscimento delle emozioni | Analisi del sentiment nel centro di contatto | Operations clienti | No |
 | Deepfake e testi di interesse pubblico | Comunicazione aziendale, ricerca | Comunicazione | No |
-| Conformità ad alto rischio (rinviata) | Scoring creditizio, tariffazione assicurativa | Rischio di modello | Sì — ed è appena slittata |
+| Conformità ad alto rischio (rinviata) | Scoring creditizio, tariffazione assicurativa | Rischio di modello | Sì: ed è appena slittata |
 
 Lo schema nella colonna di destra è il risultato. L'unico obbligo vivo oggi è quello per cui nessuno è assegnato.
 
@@ -156,11 +156,11 @@ Lo schema nella colonna di destra è il risultato. L'unico obbligo vivo oggi è 
 
 Dei quattro doveri, il requisito di marcatura è quello che costituisce un programma ingegneristico e non una modifica redazionale.
 
-Una dicitura visibile «generato con IA» è una cosa ragionevole da fare e non soddisfa un dovere costruito attorno alla leggibilità automatica. Il senso del requisito è che un sistema a valle — una piattaforma, un browser, uno strumento di verifica — possa determinare la provenienza senza che un umano legga la pagina. Filigranatura, metadati incorporati, provenienza crittografica e impronte sono tutte tecniche nominate, e si comportano diversamente nelle condizioni che i contenuti incontrano davvero: ricodifica, ritaglio, cattura schermo, conversione di formato e passaggio attraverso piattaforme terze che rimuovono i metadati per prassi.
+Una dicitura visibile «generato con IA» è una cosa ragionevole da fare e non soddisfa un dovere costruito attorno alla leggibilità automatica. Il senso del requisito è che un sistema a valle (una piattaforma, un browser, uno strumento di verifica) possa determinare la provenienza senza che un umano legga la pagina. Filigranatura, metadati incorporati, provenienza crittografica e impronte sono tutte tecniche nominate, e si comportano diversamente nelle condizioni che i contenuti incontrano davvero: ricodifica, ritaglio, cattura schermo, conversione di formato e passaggio attraverso piattaforme terze che rimuovono i metadati per prassi.
 
 Ciò impone tre domande a una banca, nessuna delle quali è giuridica.
 
-Quali catene di contenuti producono output sintetico — comprese quelle emerse senza governance, come la corrispondenza con i clienti redatta dall'IA e la generazione di immagini marketing. Quale tecnica di marcatura sopravvive al percorso di distribuzione che ciascuna catena utilizza. E se gli strumenti dello stack la supportano, perché un obbligo di marcatura vale quanto il sistema più debole della catena che tocca l'asset dopo la sua creazione.
+Quali catene di contenuti producono output sintetico: comprese quelle emerse senza governance, come la corrispondenza con i clienti redatta dall'IA e la generazione di immagini marketing. Quale tecnica di marcatura sopravvive al percorso di distribuzione che ciascuna catena utilizza. E se gli strumenti dello stack la supportano, perché un obbligo di marcatura vale quanto il sistema più debole della catena che tocca l'asset dopo la sua creazione.
 
 Esiste una disposizione transitoria da leggere con attenzione anziché con ottimismo. I sistemi generativi già sul mercato prima dell'accordo omnibus di maggio 2026 hanno tempo fino al **2 dicembre 2026** per soddisfare il dovere di marcatura leggibile da macchina dell'Article 50(2). È un respiro autentico per un rilascio già in essere. Non è un periodo di grazia generale e non si estende a ciò che una banca attiva il mese prossimo.
 
@@ -168,13 +168,13 @@ Esiste una disposizione transitoria da leggere con attenzione anziché con ottim
 
 Gli obblighi si ripartiscono per ruolo, e questa ripartizione è il punto in cui le assunzioni degli acquisti tipicamente falliscono.
 
-In linea di massima, marcare l'output sintetico nel punto di generazione spetta al **fornitore** — la parte che sviluppa il sistema e lo immette sul mercato. La dichiarazione alle persone interessate spetta in genere al **deployer** — la banca che usa il sistema sotto la propria autorità. Una banca che licenzia un assistente conversazionale è deployer. Può anche diventare fornitore se appone il proprio nome sul sistema o lo modifica sostanzialmente, che è esattamente ciò che accade quando un istituto avvolge un modello di base in un assistente a proprio marchio.
+In linea di massima, marcare l'output sintetico nel punto di generazione spetta al **fornitore**: la parte che sviluppa il sistema e lo immette sul mercato. La dichiarazione alle persone interessate spetta in genere al **deployer**: la banca che usa il sistema sotto la propria autorità. Una banca che licenzia un assistente conversazionale è deployer. Può anche diventare fornitore se appone il proprio nome sul sistema o lo modifica sostanzialmente, che è esattamente ciò che accade quando un istituto avvolge un modello di base in un assistente a proprio marchio.
 
 Ne discendono due conseguenze.
 
 Un'attestazione del fornitore non esaurisce un dovere del deployer. «La nostra piattaforma è conforme all'AI Act» è un'affermazione sugli obblighi del fornitore, non sulla dichiarazione della banca ai propri clienti nella propria interfaccia.
 
-E il white-labelling può far superare la linea. Più a fondo un istituto fa proprio un sistema di terzi — nome, tono, messa a punto —, più è probabile che stia portando obblighi da fornitore che non ha mai contrattato.
+E il white-labelling può far superare la linea. Più a fondo un istituto fa proprio un sistema di terzi (nome, tono, messa a punto), più è probabile che stia portando obblighi da fornitore che non ha mai contrattato.
 
 ### Tabella 2: Cosa stabilire prima del prossimo rilascio
 
@@ -199,7 +199,7 @@ Cinque mosse, e la prima non è una revisione legale.
 
 1. **Inventariate le superfici, non i modelli.** Chiedete a ogni funzione rivolta al cliente quale IA tocca un cliente. Il registro AI Act costruito dal rischio di modello non conterrà il generatore di immagini marketing né l'assistente di redazione del centro di contatto.
 2. **Classificate fornitore contro deployer per sistema.** Fatelo per sistema e non per fornitore, perché lo stesso fornitore può lasciarvi in ruoli diversi a seconda di quanto avete marchiato e messo a punto ciò che vi ha venduto.
-3. **Verificate se la vostra marcatura sopravvive.** Portate un asset marcato lungo il percorso di distribuzione reale — CMS, piattaforma email, canale social — e controllate che il segnale di provenienza sia ancora lì alla fine. La maggior parte dei metadati non sopravvive a quel viaggio.
+3. **Verificate se la vostra marcatura sopravvive.** Portate un asset marcato lungo il percorso di distribuzione reale (CMS, piattaforma email, canale social) e controllate che il segnale di provenienza sia ancora lì alla fine. La maggior parte dei metadati non sopravvive a quel viaggio.
 4. **Nominate un responsabile del gate di rilascio.** La conformità all'Article 50 è una proprietà per rilascio di un canale, non una certificazione una tantum. Senza un approvatore nominato regredirà la prima volta che un team rilascerà sotto scadenza.
 5. **Tenete caldo il programma rinviato.** Sedici mesi non sono un annullamento. I team sciolti ad agosto 2026 si ricostruiscono a costo maggiore nel 2027, e il lavoro di classificazione che determina se un sistema rientri nell'Allegato III non è diventato più facile.
 
@@ -211,7 +211,7 @@ Il sollievo regolamentare è raramente uniforme, e non lo è quasi mai nel modo 
 In parte. L'omnibus IA, in vigore dal 27 luglio 2026, ha rinviato gli obblighi ad alto rischio dell'Allegato III al 2 dicembre 2027 e quelli dell'Allegato I al 2 agosto 2028. Non ha rinviato l'Article 50, i cui obblighi di trasparenza si applicano dal 2 agosto 2026.
 
 **Usiamo solo un chatbot di terze parti. Rientriamo nel perimetro?**  
-Quasi certamente, come deployer. I doveri del deployer — incluso informare le persone che stanno interagendo con un sistema di IA — ricadono sulla banca che opera il sistema sotto la propria autorità e non si esauriscono con la dichiarazione di conformità di un fornitore. Se avete marchiato l'assistente come vostro o lo avete modificato sostanzialmente, potreste portare anche doveri da fornitore.
+Quasi certamente, come deployer. I doveri del deployer, incluso informare le persone che stanno interagendo con un sistema di IA, ricadono sulla banca che opera il sistema sotto la propria autorità e non si esauriscono con la dichiarazione di conformità di un fornitore. Se avete marchiato l'assistente come vostro o lo avete modificato sostanzialmente, potreste portare anche doveri da fornitore.
 
 **Basta un'etichetta visibile «generato dall'IA»?**  
 Non per il dovere di marcatura. L'Article 50(2) è costruito attorno alla marcatura leggibile da macchina affinché i sistemi a valle rilevino la provenienza sintetica senza lettura umana: filigrane, metadati, indicatori crittografici di provenienza, impronte. Una dicitura visibile è buona prassi in aggiunta, non un sostituto.
@@ -220,10 +220,10 @@ Non per il dovere di marcatura. L'Article 50(2) è costruito attorno alla marcat
 I sistemi generativi già sul mercato prima dell'accordo omnibus di maggio 2026 hanno tempo fino al 2 dicembre 2026 per soddisfare il requisito di marcatura leggibile da macchina. È specifico di quella coorte; un sistema rilasciato successivamente non eredita il tempo aggiuntivo.
 
 **Dobbiamo smobilitare il programma ad alto rischio ora che è slittato?**  
-No. Sedici mesi di sollievo sono un'occasione per fare bene il lavoro di classificazione, non un motivo per fermarsi. Determinare se un dato sistema rientri nell'Allegato III è la parte che gli istituti sottovalutano sistematicamente, e non è stata rinviata in difficoltà — solo nella scadenza.
+No. Sedici mesi di sollievo sono un'occasione per fare bene il lavoro di classificazione, non un motivo per fermarsi. Determinare se un dato sistema rientri nell'Allegato III è la parte che gli istituti sottovalutano sistematicamente, e non è stata rinviata in difficoltà: solo nella scadenza.
 
 **Quanto costa sbagliare?**  
-Le violazioni dell'Article 50 rientrano nella fascia che comporta sanzioni amministrative fino a 15 milioni di euro o al 3 % del fatturato mondiale annuo totale, se superiore. Rapportata allo sforzo di rimedio — testi di dichiarazione e una catena di marcatura dei contenuti —, quella proporzione è la ragione per muoversi in questo trimestre.
+Le violazioni dell'Article 50 rientrano nella fascia che comporta sanzioni amministrative fino a 15 milioni di euro o al 3 % del fatturato mondiale annuo totale, se superiore. Rapportata allo sforzo di rimedio, testi di dichiarazione e una catena di marcatura dei contenuti, quella proporzione è la ragione per muoversi in questo trimestre.
 
 ## Riferimenti
 

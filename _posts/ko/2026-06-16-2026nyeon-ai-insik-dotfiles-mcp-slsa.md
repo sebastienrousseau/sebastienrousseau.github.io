@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "어둑한 조명 속 개발자 워크스테이션 — MCP 서버, SLSA 서명, age/SOPS 시크릿, 멀티 셸 호환성을 갖춘 AI 인식·재현 가능·보안 dotfiles를 상징"
+banner_alt: "어둑한 조명 속 개발자 워크스테이션: MCP 서버, SLSA 서명, age/SOPS 시크릿, 멀티 셸 호환성을 갖춘 AI 인식·재현 가능·보안 dotfiles를 상징"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI 인식 dotfiles는 MCP 시대를 위한 안전하고 재현 가능한 워크스테이션 패턴입니다 — Chezmoi 기반 선언적 구성, SOPS/age 시크릿, SLSA Level 3 출처, 멀티 셸 호환성, 로컬 AI 에이전트를 위한 경계 샌드박스."
+description: "AI 인식 dotfiles는 MCP 시대를 위한 안전하고 재현 가능한 워크스테이션 패턴입니다: Chezmoi 기반 선언적 구성, SOPS/age 시크릿, SLSA Level 3 출처, 멀티 셸 호환성, 로컬 AI 에이전트를 위한 경계 샌드박스."
 format-detection: "telephone=no"
 hreflang: "ko"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-re
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "macOS, Linux, WSL 전반에서 안전하고 재현 가능한 개발자 워크스테이션을 위한 선언적 dotfiles — MCP 인식, SLSA, age, SOPS, 멀티 셸 호환성을 살펴봅니다."
+item_description: "macOS, Linux, WSL 전반에서 안전하고 재현 가능한 개발자 워크스테이션을 위한 선언적 dotfiles: MCP 인식, SLSA, age, SOPS, 멀티 셸 호환성을 살펴봅니다."
 item_guid: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_pub_date: "Tue, 16 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "macOS, Linux, WSL 전반에서 안전하고 재현 가능한 개발자 워크스테이션을 위한 선언적 dotfiles — MCP 인식, SLSA, age, SOPS, 멀티 셸 호환성을 살펴봅니다."
+twitter_description: "macOS, Linux, WSL 전반에서 안전하고 재현 가능한 개발자 워크스테이션을 위한 선언적 dotfiles: MCP 인식, SLSA, age, SOPS, 멀티 셸 호환성을 살펴봅니다."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "AI 인식 dotfiles: 안전한 개발자 워크스테이션"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "2026년의 AI 인식 dotfiles는 개발자 워크스테이션을 공급망 인프라로 다룹니다 — chezmoi가 관리하는 선언적 구성, MCP 인식, SLSA 서명 릴리스, age/SOPS 시크릿, 서브초 시작, macOS/Linux/WSL 호환성."
+excerpt: "2026년의 AI 인식 dotfiles는 개발자 워크스테이션을 공급망 인프라로 다룹니다: chezmoi가 관리하는 선언적 구성, MCP 인식, SLSA 서명 릴리스, age/SOPS 시크릿, 서브초 시작, macOS/Linux/WSL 호환성."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
-<p class="post-lead-tldr"><strong>요약.</strong> 개발자 워크스테이션은 더 이상 단순한 엔드포인트가 아닙니다. 소프트웨어 공급망의 능동적 참여자이자 로컬 AI 제어 평면의 직접 인터페이스입니다. 터미널 기반 AI 어시스턴트와 <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> 서버는 로컬 셸 명령을 실행하고, 리포지토리를 점검하며, 민감한 구성 파일을 직접 읽습니다. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau의 Dotfiles</a>는 macOS, Linux, Windows Subsystem for Linux (WSL) 전반에서 안전하고 재현 가능한 워크스테이션을 구축하는 선언적 오픈 소스 프레임워크입니다 — <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, SLSA Level 3 빌드 출처를 통합하여 메모리 안전 시크릿 격리와 로컬 AI 모델을 위한 경계 실행 경로를 제공합니다.</p>
+<p class="post-lead-tldr"><strong>요약.</strong> 개발자 워크스테이션은 더 이상 단순한 엔드포인트가 아닙니다. 소프트웨어 공급망의 능동적 참여자이자 로컬 AI 제어 평면의 직접 인터페이스입니다. 터미널 기반 AI 어시스턴트와 <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> 서버는 로컬 셸 명령을 실행하고, 리포지토리를 점검하며, 민감한 구성 파일을 직접 읽습니다. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau의 Dotfiles</a>는 macOS, Linux, Windows Subsystem for Linux (WSL) 전반에서 안전하고 재현 가능한 워크스테이션을 구축하는 선언적 오픈 소스 프레임워크입니다: <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, SLSA Level 3 빌드 출처를 통합하여 메모리 안전 시크릿 격리와 로컬 AI 모델을 위한 경계 실행 경로를 제공합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>워크스테이션은 공급망 인프라입니다.</strong> 개발 환경 구성은 운영 서버 배포와 동일한 선언적 엄격함으로 다뤄야 하며, 수동 구성 표류를 제거해야 합니다.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 로컬 AI 모델과 에이전트형 개발자 도구가 보편화된 시대에, 선언적 워크스테이션 구성과 안전한 소프트웨어 공급망 사이의 간극을 메웁니다.
 
-이 글의 오픈 소스 기준점은 [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — 선언적 워크스테이션 구성")입니다. 이 리포지토리는 macOS, Linux, WSL을 위한 선언적 dotfiles로 자리매김하며, 멀티 셸 호환성, 서브초 시작, SLSA 서명 릴리스, AI/MCP 인식 구성을 제공합니다.
+이 글의 오픈 소스 기준점은 [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: 선언적 워크스테이션 구성")입니다. 이 리포지토리는 macOS, Linux, WSL을 위한 선언적 dotfiles로 자리매김하며, 멀티 셸 호환성, 서브초 시작, SLSA 서명 릴리스, AI/MCP 인식 구성을 제공합니다.
 
 ## 이 오픈 소스 프로젝트가 2026년에 중요한 이유
 
@@ -135,13 +135,13 @@ site_software: "Static Site Generator, Rust"
 
 개발자의 로컬 환경에 엄격한 경계가 없다면, 이러한 자율 AI 도구는 의도치 않게 민감한 개인 데이터를 읽거나, 클라우드 자격 증명을 공개 LLM API로 유출하거나, 자동화된 빌드 과정에서 악성 패키지를 실행할 수 있습니다.
 
-Digital Operational Resilience Act (DORA)와 NIST Cybersecurity Framework (CSF) 2.0에 따라, 금융기관은 소프트웨어 공급망에 접근하는 모든 장치의 출처와 보안 무결성을 법적으로 검증해야 합니다. "눈송이 노트북" — 수동 구성되고 감사되지 않으며 표류하는 구성 — 은 더 이상 글로벌 뱅킹 표준을 만족하지 못합니다.
+Digital Operational Resilience Act (DORA)와 NIST Cybersecurity Framework (CSF) 2.0에 따라, 금융기관은 소프트웨어 공급망에 접근하는 모든 장치의 출처와 보안 무결성을 법적으로 검증해야 합니다. "눈송이 노트북", 수동 구성되고 감사되지 않으며 표류하는 구성, 은 더 이상 글로벌 뱅킹 표준을 만족하지 못합니다.
 
 [Sebastien Rousseau의 Dotfiles](https://github.com/sebastienrousseau/dotfiles)는 이 문제를 해결합니다. 안전하고 재현 가능한 개발자 워크스테이션을 구축하는 오픈 소스 선언적 워크스테이션 관리 프레임워크입니다. 표준화되고 감사 가능한 구성 기준선을 강제함으로써, 이 프로젝트는 높은 Return on Resilience (RoR)을 제공하며, 개발자 온보딩 시간을 몇 주에서 몇 시간으로 단축하고 민감한 금융 공급망을 엔드포인트 취약점으로부터 보호합니다.
 
 ## 2026년 AI 인식 워크스테이션 아키텍처 관점
 
-dotfiles 프레임워크는 안전한 선언적 환경 관리자로 작동합니다 — 모든 로컬 셸, 도구, 시크릿이 체계적으로 관리·감사·격리됩니다:
+dotfiles 프레임워크는 안전한 선언적 환경 관리자로 작동합니다: 모든 로컬 셸, 도구, 시크릿이 체계적으로 관리·감사·격리됩니다:
 
 | 계층 | 설계 결정 | 중요한 이유 | 잘못 다뤘을 때의 위험 |
 |---|---|---|---|
@@ -165,7 +165,7 @@ dotfiles 프레임워크는 안전한 선언적 환경 관리자로 작동합니
 
 ## 선언적 구성이 워크스테이션 보안의 핵심인 이유
 
-개발자 워크스테이션 설정에 대한 전통적 접근은 매우 수동적이며 그 결과 "눈송이 노트북"을 만듭니다 — 개발자가 사용자 정의 도구를 설치하고, 변수를 조정하고, 로컬 스크립트를 수정함에 따라 시간이 지나면서 구성이 표류하는 환경입니다. 이러한 표류는 몇 가지 치명적인 취약점을 낳습니다:
+개발자 워크스테이션 설정에 대한 전통적 접근은 매우 수동적이며 그 결과 "눈송이 노트북"을 만듭니다: 개발자가 사용자 정의 도구를 설치하고, 변수를 조정하고, 로컬 스크립트를 수정함에 따라 시간이 지나면서 구성이 표류하는 환경입니다. 이러한 표류는 몇 가지 치명적인 취약점을 낳습니다:
 
 1. **추적되지 않는 섀도 구성.** 표류하는 노트북은 종종 오래되고 취약한 소프트웨어 패키지나, 기업 보안 도구를 우회하는 로컬 스크립트를 실행합니다.
 2. **시크릿 유출.** 개발자는 종종 API 키, GitHub 토큰, AWS 자격 증명을 평문 스크립트나 셸 프로파일에 직접 하드코딩하여 도난에 매우 취약해집니다.
@@ -250,7 +250,7 @@ MCP는 AI 모델이 로컬 도구를 안전하게 실행하고 파일에 접근�
 
 **프레임워크가 지원하는 셸은 무엇인가요?**
 
-Bash, Zsh, Fish, Nushell, PowerShell — macOS, Linux, WSL 전반의 호환성을 갖춰 개발자가 어떤 터미널을 열든 명령 동작이 동일하게 유지됩니다.
+Bash, Zsh, Fish, Nushell, PowerShell: macOS, Linux, WSL 전반의 호환성을 갖춰 개발자가 어떤 터미널을 열든 명령 동작이 동일하게 유지됩니다.
 
 ## 참고문헌
 

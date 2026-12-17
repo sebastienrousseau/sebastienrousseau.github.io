@@ -6,7 +6,7 @@
 Two invariants, both aimed at stopping visual-system drift at review
 time instead of after deploy:
 
-1. **Hex-literal freeze** — ``_layouts/*.html`` ``<style>`` blocks may
+1. **Hex-literal freeze**: ``_layouts/*.html`` ``<style>`` blocks may
    not gain NEW raw hex colour literals. Colours belong in the token
    definition blocks (custom-property declarations such as
    ``--link-color: light-dark(#004caf, #8cc0ff)``); rule bodies must
@@ -18,7 +18,7 @@ time instead of after deploy:
    did not have, or more occurrences of one it did (i.e. new drift),
    listing the offenders. Removing literals never fails the gate.
 
-2. **``<details>`` accordion contract** — every ``<details>`` element
+2. **``<details>`` accordion contract**: every ``<details>`` element
    in the built site (``public/``, the generator-emitted pages) must
    carry ``class="qa-item"`` so it inherits the accordion styling and
    JS behaviour, except the known legit non-accordion uses:
@@ -65,11 +65,11 @@ BASELINE_PATH = Path(__file__).parent / "golden" / "design_tokens_hex_baseline.j
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not PUBLIC.is_dir() or not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built — run ./build.sh first",
+    reason="public/ not built: run ./build.sh first",
 )
 
 # ---------------------------------------------------------------------------
-# Part 1 — hex literals in _layouts/*.html <style> blocks
+# Part 1: hex literals in _layouts/*.html <style> blocks
 # ---------------------------------------------------------------------------
 
 _STYLE_BLOCK_RE = re.compile(r"<style\b[^>]*>(.*?)</style>", re.IGNORECASE | re.DOTALL)
@@ -171,7 +171,7 @@ def test_no_new_hex_literals_in_layout_styles() -> None:
             allowed = frozen.get(hexval, 0)
             if n > allowed:
                 offenders.append(
-                    f"_layouts/{name}: {hexval} x{n} (baseline allows {allowed}) — "
+                    f"_layouts/{name}: {hexval} x{n} (baseline allows {allowed}), "
                     "define it as a --token or consume an existing var(--…)"
                 )
     assert not offenders, (
@@ -201,7 +201,7 @@ def test_hex_baseline_is_current_format() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Part 2 — <details> accordion contract on generator-emitted pages
+# Part 2: <details> accordion contract on generator-emitted pages
 # ---------------------------------------------------------------------------
 
 _DETAILS_TAG_RE = re.compile(r"<details\b[^>]*>", re.IGNORECASE)
@@ -263,4 +263,4 @@ if __name__ == "__main__":
     }
     BASELINE_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     total = sum(sum(c.values()) for c in snap.values())
-    print(f"wrote {BASELINE_PATH} — {len(snap)} layout file(s), {total} frozen hex literal(s)")
+    print(f"wrote {BASELINE_PATH}: {len(snap)} layout file(s), {total} frozen hex literal(s)")

@@ -11,12 +11,16 @@ repository had Pages switched on with nothing deployed. The build and the
 deploy were both green; only the live path was gone.
 
 Inputs: a file of repository names that have Pages enabled (one per line,
-from ``gh api users/<owner>/repos``) and the site's sitemap as a file (the
-workflow fetches it with curl, so this script never touches the network).
+from ``gh api users/<owner>/repos``) and the site's sitemaps as files (the
+workflow fetches them with curl, so this script never touches the network).
+``/sitemap.xml`` is a sitemap index: pass it and each child it lists, one
+``--sitemap`` per file. An index contributes no paths of its own, so a run
+given only the index finds nothing and fails rather than passes.
 Exit 1 names every collision; exit 0 otherwise.
 
 Usage:
-    check_pages_shadowing.py --repos FILE --sitemap FILE [--self NAME]
+    check_pages_shadowing.py --repos FILE --sitemap FILE [--sitemap FILE ...]
+                             [--self NAME]
 """
 
 from __future__ import annotations
@@ -31,8 +35,11 @@ _LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>")
 
 
 def top_level_paths(sitemap_xml: str) -> set[str]:
-    """First path segment of every URL in a sitemap, lower-cased."""
+    """First path segment of every URL in a sitemap, lower-cased. A
+    sitemap index lists sitemaps, not pages: it yields nothing."""
     out: set[str] = set()
+    if "<sitemapindex" in sitemap_xml:
+        return out
     for loc in _LOC_RE.findall(sitemap_xml):
         segment = urlparse(loc).path.strip("/").split("/", 1)[0]
         if segment:
@@ -50,12 +57,14 @@ def shadowed(pages_repos: list[str], published: set[str], self_repo: str) -> lis
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("--repos", required=True, help="file: repo names with Pages enabled")
-    ap.add_argument("--sitemap", required=True, help="sitemap file")
+    ap.add_argument("--sitemap", required=True, action="append", help="sitemap file (repeatable)")
     ap.add_argument("--self", dest="self_repo", default="sebastienrousseau.github.io")
     args = ap.parse_args(argv)
 
     repos = Path(args.repos).read_text(encoding="utf-8").splitlines()
-    published = top_level_paths(Path(args.sitemap).read_text(encoding="utf-8"))
+    published: set[str] = set()
+    for sitemap in args.sitemap:
+        published |= top_level_paths(Path(sitemap).read_text(encoding="utf-8"))
     if not published:
         print("::error::the sitemap yielded no paths; refusing to report a pass")
         return 1

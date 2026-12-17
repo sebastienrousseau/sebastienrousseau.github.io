@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Londra'daki Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden sahne görüntüsü — kuantum teknolojisinin fizik araştırmasından kurumsal hazır iş akışlarına geçişini simgeliyor"
+banner_alt: "Londra'daki Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden sahne görüntüsü: kuantum teknolojisinin fizik araştırmasından kurumsal hazır iş akışlarına geçişini simgeliyor"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden yönetim kurulu çıkarımları — 1,3 milyar dolarlık finansman dalgası, pişman olunmayacak hibrit yığınlar, post-kuantum kriptografi göçünün aciliyeti, kuantum algılamanın ticarileştirilmesi ve HSBC'nin beklemenin zorlanmamış bir hata olduğu yönündeki direktifi."
+description: "Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden yönetim kurulu çıkarımları: 1,3 milyar dolarlık finansman dalgası, pişman olunmayacak hibrit yığınlar, post-kuantum kriptografi göçünün aciliyeti, kuantum algılamanın ticarileştirilmesi ve HSBC'nin beklemenin zorlanmamış bir hata olduğu yönündeki direktifi."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden yönetim kurulu çıkarımları — 1,3 milyar dolarlık finansman dalgası, pişman olunmayacak hibrit yığınlar, post-kuantum kriptografi göçünün aciliyeti, kuantum algılamanın ticarileştirilmesi ve HSBC'nin beklemenin zorlanmamış bir hata olduğu yönündeki direktifi."
+item_description: "Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden yönetim kurulu çıkarımları: 1,3 milyar dolarlık finansman dalgası, pişman olunmayacak hibrit yığınlar, post-kuantum kriptografi göçünün aciliyeti, kuantum algılamanın ticarileştirilmesi ve HSBC'nin beklemenin zorlanmamış bir hata olduğu yönündeki direktifi."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden yönetim kurulu çıkarımları — 1,3 milyar dolarlık finansman dalgası, pişman olunmayacak hibrit yığınlar, post-kuantum kriptografi göçünün aciliyeti, kuantum algılamanın ticarileştirilmesi ve HSBC'nin beklemenin zorlanmamış bir hata olduğu yönündeki direktifi."
+twitter_description: "Economist Impact 5. Yıllık Commercialising Quantum Global 2026 zirvesinden yönetim kurulu çıkarımları: 1,3 milyar dolarlık finansman dalgası, pişman olunmayacak hibrit yığınlar, post-kuantum kriptografi göçünün aciliyeti, kuantum algılamanın ticarileştirilmesi ve HSBC'nin beklemenin zorlanmamış bir hata olduğu yönündeki direktifi."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau logosu"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr Intallura, finansal kurumlar arasındaki yaygın "bekle ve gör" yaklaşımı
 
 - **Yakın vadeli yatırım getirisi gerçektir.** Ampirik testlerde HSBC, üretimde halihazırda çalışan modelleri geride bıraktı, kuantum çalışmasını işin diğer bölümlerine bağladı, en büyük müşterilerinden bazılarıyla ilişkileri derinleştirmek için kuantumu kullandı ve **HSBC Innovation Banking**'e önemli yeni iş çekti.
 - **Kuantum, dik bir benimseme eğrisidir.** Ağır şekilde düzenlenmiş bir kuruluş içinde yetenek inşa etmek, strateji belirlemek, finansman sağlamak ve deney döngüleri yürütmek kısa bir uğraş değildir. Süreçler sistematik olarak test edilmeli ve teknolojiye uyarlanmalıdır.
-- **Kuantum bir ekosistemdir.** Hiçbir oyuncu tek başına oraya ulaşamaz. HSBC'nin yürüttüğü her araştırma makalesi, POC ve pilot, bir kuantum sağlayıcısı ile yakın iş birliği içinde gerçekleşti — bazı durumlarda iş birliği akademiye, düzenleyicilere ve hükümete kadar uzandı.
+- **Kuantum bir ekosistemdir.** Hiçbir oyuncu tek başına oraya ulaşamaz. HSBC'nin yürüttüğü her araştırma makalesi, POC ve pilot, bir kuantum sağlayıcısı ile yakın iş birliği içinde gerçekleşti: bazı durumlarda iş birliği akademiye, düzenleyicilere ve hükümete kadar uzandı.
 
 **Kapanış yönetim kurulu direktifi:** *"Hata düzeltmenin birinci gününde ihtiyaç duyacağınız yetenek, şimdi inşa ettiğiniz yetenektir."*
 
@@ -228,7 +228,7 @@ Commercialising Quantum Global 2026 zirvesinin görüşlerini derhal işletme de
 ## 07. Sıkça Sorulan Sorular
 
 **"Şimdi topla, sonra çöz" (SNDL) nedir ve bugün neden önemli?**
-SNDL, kriptografik açıdan ilgili kuantum bilgisayarları kullanılabilir hale geldiğinde daha sonra çözmek niyetiyle bugün şifreli verilerin ele geçirilmesi ve saklanması uygulamasıdır. Uzun ömürlü hassas veri kümeleri — fikri mülkiyet, müşteri kayıtları, hükümet iletişimleri — halihazırda hedef alınıyor. NIST ML-KEM'e geçiş, yönetim kurulunun erteleyemeyeceği bir mali sorumluluk kararıdır.
+SNDL, kriptografik açıdan ilgili kuantum bilgisayarları kullanılabilir hale geldiğinde daha sonra çözmek niyetiyle bugün şifreli verilerin ele geçirilmesi ve saklanması uygulamasıdır. Uzun ömürlü hassas veri kümeleri (fikri mülkiyet, müşteri kayıtları, hükümet iletişimleri) halihazırda hedef alınıyor. NIST ML-KEM'e geçiş, yönetim kurulunun erteleyemeyeceği bir mali sorumluluk kararıdır.
 
 **Kuantum algılama neden hesaplama yerine ilk ticari dalga?**
 Kuantum sensörleri fiziksel sabitleri atom altı hassasiyetle ölçer ve kuantum hesaplamanın gerektirdiği hata düzeltmeli donanımı gerektirmez. Kuantum saatler, gravimetreler ve eylemsizlik sensörleri zaten GPS bağımsız navigasyon, ultra kararlı enerji şebekeleri ve derin uzay iletişimleri için pilot konuşlandırmadadır.

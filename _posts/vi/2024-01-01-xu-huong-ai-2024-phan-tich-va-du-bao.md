@@ -27,11 +27,11 @@ keywords: 'AI 2024, xu hướng, dự báo, đa phương thức, tác tử AI, q
 
 Năm 2023 là năm của các mô hình ngôn ngữ. Năm 2024 sẽ là năm của các mô hình đa phương thức xử lý đồng thời văn bản, hình ảnh, âm thanh và video.
 
-- **GPT-4o** (OpenAI) — kết hợp tất cả các phương thức trong một mô hình duy nhất.
-- **Gemini 1.5** (Google) — cửa sổ ngữ cảnh 1M+ token với hỗ trợ đa phương thức.
-- **Claude 3** (Anthropic) — khả năng hình ảnh mạnh mẽ.
+- **GPT-4o** (OpenAI): kết hợp tất cả các phương thức trong một mô hình duy nhất.
+- **Gemini 1.5** (Google): cửa sổ ngữ cảnh 1M+ token với hỗ trợ đa phương thức.
+- **Claude 3** (Anthropic): khả năng hình ảnh mạnh mẽ.
 
-Đối với ngân hàng: phân tích biểu đồ tài chính, tài liệu quét, ghi âm cuộc gọi khách hàng — tất cả với một mô hình duy nhất.
+Đối với ngân hàng: phân tích biểu đồ tài chính, tài liệu quét, ghi âm cuộc gọi khách hàng, tất cả với một mô hình duy nhất.
 
 ## Xu hướng 2: Tác tử AI
 
@@ -41,8 +41,8 @@ Các tác tử AI lập kế hoạch nhiều bước, sử dụng các công c�
 
 Các ví dụ:
 
-- **Devin** (Cognition) — kỹ sư phần mềm AI hoàn thành các nhiệm vụ lập trình từ đầu đến cuối.
-- **AutoGPT, BabyAGI** — các khung mã nguồn mở cho các tác tử AI.
+- **Devin** (Cognition): kỹ sư phần mềm AI hoàn thành các nhiệm vụ lập trình từ đầu đến cuối.
+- **AutoGPT, BabyAGI**: các khung mã nguồn mở cho các tác tử AI.
 
 Đối với ngân hàng: tự động hoá xử lý yêu cầu tín dụng, đối soát giao dịch, tổng hợp báo cáo tuân thủ.
 
@@ -62,9 +62,9 @@ Các ví dụ:
 
 Các mô hình ngày càng nhỏ với hiệu suất ngày càng tốt:
 
-- **Phi-3** (Microsoft) — 3,8B tham số nhưng cạnh tranh với các mô hình lớn hơn nhiều.
-- **Gemma** (Google) — biến thể mã nguồn mở của Gemini.
-- **Llama 3** (Meta) — bộ mô hình mã nguồn mở.
+- **Phi-3** (Microsoft): 3,8B tham số nhưng cạnh tranh với các mô hình lớn hơn nhiều.
+- **Gemma** (Google): biến thể mã nguồn mở của Gemini.
+- **Llama 3** (Meta): bộ mô hình mã nguồn mở.
 
 Đối với ngân hàng: suy luận trên thiết bị bảo vệ quyền riêng tư, giảm độ trễ.
 
@@ -72,7 +72,7 @@ Các mô hình ngày càng nhỏ với hiệu suất ngày càng tốt:
 
 ### Các thuật toán lai trưởng thành
 
-Năm 2024 sẽ chứng kiến nhiều thí điểm thực tế của các thuật toán lai AI-lượng tử trong tài chính — định giá phái sinh, tối ưu hoá danh mục.
+Năm 2024 sẽ chứng kiến nhiều thí điểm thực tế của các thuật toán lai AI-lượng tử trong tài chính: định giá phái sinh, tối ưu hoá danh mục.
 
 ## Kết luận
 

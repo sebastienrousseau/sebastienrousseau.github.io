@@ -7,14 +7,14 @@
 Per Google Search Central guidance, every JSON-LD block's
 ``inLanguage`` field should be a BCP-47 tag consistent with the
 page's declared ``<html lang>``. This gate enforces the *base
-language* match — ``inLanguage: "en"`` on a page with
+language* match: ``inLanguage: "en"`` on a page with
 ``<html lang="en-GB">`` is fine (en is the base of en-GB), but
 ``inLanguage: "fr"`` on the same page is an error.
 
 Strict tag-equality is **not** required. ``en`` and ``en-GB`` are
 both valid BCP-47 and Schema.org accepts the less-specific form.
 What matters is that we never claim a page is in a language it
-isn't — that misleads search engines and AI crawlers.
+isn't: that misleads search engines and AI crawlers.
 
 Run from repo root: ``python3 scripts/test_jsonld_localized.py``.
 Exits non-zero on any base-language mismatch.
@@ -22,7 +22,7 @@ Exits non-zero on any base-language mismatch.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -88,7 +88,7 @@ def check_page(path: Path) -> list[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
     pages = sorted(PUBLIC.rglob("index.html"))
     all_problems: list[str] = []

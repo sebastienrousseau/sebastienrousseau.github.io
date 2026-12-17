@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Il portafoglio arriva a dicembre. Le banche lo accettano un anno dopo.
 
-**Per un decennio le banche hanno controllato il login.** L'istituto emetteva la credenziale, gestiva l'autenticazione, deteneva la pista di controllo e decideva che cosa significasse «verificato». Il regolamento europeo sull'identità digitale chiude quell'assetto senza mai dirlo apertamente. Impone a ogni Stato membro di mettere un portafoglio a disposizione dei cittadini entro dicembre 2026 e impone alle banche — nominate per settore, non per deduzione — di accettare quel portafoglio per l'autenticazione forte dell'utente entro dicembre 2027. Fra le due date c'è un anno in cui la credenziale esiste, i clienti la detengono e l'obbligo non morde ancora. Quasi tutti gli istituti trattano quell'anno come margine. È la finestra di costruzione.
+**Per un decennio le banche hanno controllato il login.** L'istituto emetteva la credenziale, gestiva l'autenticazione, deteneva la pista di controllo e decideva che cosa significasse «verificato». Il regolamento europeo sull'identità digitale chiude quell'assetto senza mai dirlo apertamente. Impone a ogni Stato membro di mettere un portafoglio a disposizione dei cittadini entro dicembre 2026 e impone alle banche (nominate per settore, non per deduzione) di accettare quel portafoglio per l'autenticazione forte dell'utente entro dicembre 2027. Fra le due date c'è un anno in cui la credenziale esiste, i clienti la detengono e l'obbligo non morde ancora. Quasi tutti gli istituti trattano quell'anno come margine. È la finestra di costruzione.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Il Regulation (EU) 2024/1183 ha riscritto eIDAS. Contano due date: entro il <strong>24 dicembre 2026</strong> ogni Stato membro deve fornire almeno un European Digital Identity Wallet ed entro il <strong>24 dicembre 2027</strong> le parti facenti affidamento grandi e medie dei settori elencati — banche e servizi finanziari compresi — devono accettarlo per l'autenticazione forte dell'utente quando l'utente lo chiede. Il ruolo della banca passa da emittente di credenziali a parte facente affidamento registrata, e la registrazione è una precondizione giuridica, non tecnica. L'ingegneria non ha nulla di notevole. Le conseguenze su governance, responsabilità e verifica dell'identità sì.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Il Regulation (EU) 2024/1183 ha riscritto eIDAS. Contano due date: entro il <strong>24 dicembre 2026</strong> ogni Stato membro deve fornire almeno un European Digital Identity Wallet ed entro il <strong>24 dicembre 2027</strong> le parti facenti affidamento grandi e medie dei settori elencati, banche e servizi finanziari compresi, devono accettarlo per l'autenticazione forte dell'utente quando l'utente lo chiede. Il ruolo della banca passa da emittente di credenziali a parte facente affidamento registrata, e la registrazione è una precondizione giuridica, non tecnica. L'ingegneria non ha nulla di notevole. Le conseguenze su governance, responsabilità e verifica dell'identità sì.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>L'accettazione avviene alle condizioni dell'utente.</strong> L'obbligo scatta sulla richiesta volontaria dell'utente. La banca non decide quali clienti possano presentare un portafoglio, ma soltanto se è pronta quando lo fanno.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Questo è diritto consolidato, a differenza di quasi tutto il dossier 2026.** Il Regulation (EU) 2024/1183 è in vigore. Le date sono fissate nel testo anziché pendenti in trilogo, il che ne fa uno dei pochi programmi pianificabili con fiducia.
 > - **La banca diventa parte facente affidamento.** È un ruolo giuridico definito, con un obbligo di registrazione annesso. È il primo regime di identità in cui una banca deve dichiarare formalmente, a un registro pubblico, che cosa intende chiedere ai clienti.
-> - **Accettare non è una strategia di autenticazione.** L'obbligo è accettare una presentazione del portafoglio quando l'utente la offre. Che cosa la banca faccia della garanzia che ne deriva — e come la concili con il proprio modello di rischio — resta affare della banca.
+> - **Accettare non è una strategia di autenticazione.** L'obbligo è accettare una presentazione del portafoglio quando l'utente la offre. Che cosa la banca faccia della garanzia che ne deriva, e come la concili con il proprio modello di rischio, resta affare della banca.
 > - **La parte difficile viene dopo la verifica della credenziale.** Una presentazione crittograficamente valida dice che il titolare è chi lo Stato dice che sia. Non dice se è la persona che ha aperto il conto nel 2014.
 
 ## Due date, un solo divario
@@ -117,17 +117,17 @@ Il Regulation (EU) 2024/1183 ha modificato il regolamento eIDAS originario, il R
 
 Il primo ricade sugli Stati membri. Entro il **24 dicembre 2026** ciascuno deve rendere disponibile ai propri cittadini e residenti almeno un European Digital Identity Wallet. È un obbligo di fornitura: lo Stato, o un soggetto da esso designato, mette a disposizione il portafoglio, e le persone fisiche non pagano nulla.
 
-Il secondo ricade sulle parti facenti affidamento. Entro il **24 dicembre 2027**, in base all'Article 5f, le parti facenti affidamento grandi e medie tenute per legge o per contratto a usare l'autenticazione forte dell'utente per l'identificazione — e operanti in uno dei settori elencati, fra cui banche e servizi finanziari — devono accettare il portafoglio quando l'utente chiede volontariamente di usarlo.
+Il secondo ricade sulle parti facenti affidamento. Entro il **24 dicembre 2027**, in base all'Article 5f, le parti facenti affidamento grandi e medie tenute per legge o per contratto a usare l'autenticazione forte dell'utente per l'identificazione (e operanti in uno dei settori elencati, fra cui banche e servizi finanziari) devono accettare il portafoglio quando l'utente chiede volontariamente di usarlo.
 
 Fra le due corrono dodici mesi, e l'ordine conta. Prima arriva la credenziale. L'obbligo di accettarla arriva un anno dopo.
 
-Quasi tutti i piani di programma che ho visto si ancorano alla data del 2027: lettura ragionevole di una scadenza di conformità, lettura povera del rischio reale. Da dicembre 2026 in avanti i clienti di una banca possono detenere una credenziale di identità digitale emessa dallo Stato che la banca non è ancora in grado di consumare. I concorrenti che lo sono la useranno — per tempi di apertura del rapporto misurati in secondi anziché in giorni e per percorsi di ri-autenticazione che saltano del tutto il caricamento dei documenti. La scadenza è il 2027. L'esposizione competitiva comincia nel 2026.
+Quasi tutti i piani di programma che ho visto si ancorano alla data del 2027: lettura ragionevole di una scadenza di conformità, lettura povera del rischio reale. Da dicembre 2026 in avanti i clienti di una banca possono detenere una credenziale di identità digitale emessa dallo Stato che la banca non è ancora in grado di consumare. I concorrenti che lo sono la useranno: per tempi di apertura del rapporto misurati in secondi anziché in giorni e per percorsi di ri-autenticazione che saltano del tutto il caricamento dei documenti. La scadenza è il 2027. L'esposizione competitiva comincia nel 2026.
 
 ## La parte facente affidamento è un ruolo giuridico, non uno schema di integrazione
 
 È la disposizione più spesso saltata nelle letture tecniche ed è quella con il tempo di preparazione più lungo.
 
-In base all'Article 5b, chi intende fare affidamento sugli European Digital Identity Wallet deve registrarsi nello Stato membro in cui è stabilito. La registrazione non è un'iscrizione a un portale per sviluppatori. Identifica l'istituto, registra lo Stato membro di stabilimento e il numero di registrazione e — punto decisivo — copre l'uso previsto, inclusi gli attributi che la parte facente affidamento richiederà.
+In base all'Article 5b, chi intende fare affidamento sugli European Digital Identity Wallet deve registrarsi nello Stato membro in cui è stabilito. La registrazione non è un'iscrizione a un portale per sviluppatori. Identifica l'istituto, registra lo Stato membro di stabilimento e il numero di registrazione e, punto decisivo, copre l'uso previsto, inclusi gli attributi che la parte facente affidamento richiederà.
 
 Ne discendono tre conseguenze, e nessuna è un problema di ingegneria.
 
@@ -135,7 +135,7 @@ Ne discendono tre conseguenze, e nessuna è un problema di ingegneria.
 
 **Le modifiche di prodotto acquisiscono una dipendenza dalla registrazione.** Un nuovo percorso che richiede un attributo fuori dall'ambito registrato non è una voce di sprint. Qualunque siano i tempi amministrativi in ciascuno Stato membro, non sono in giornata.
 
-**Le banche multi-giurisdizione si registrano in più luoghi.** Un istituto stabilito in più Stati membri tratta con più registri. Il portafoglio è progettato per funzionare oltre frontiera — un portafoglio tedesco funziona con una parte facente affidamento francese — ma l'obbligo di registrazione si àncora allo stabilimento, e la struttura del gruppo determina quante interlocuzioni comporta.
+**Le banche multi-giurisdizione si registrano in più luoghi.** Un istituto stabilito in più Stati membri tratta con più registri. Il portafoglio è progettato per funzionare oltre frontiera, un portafoglio tedesco funziona con una parte facente affidamento francese, ma l'obbligo di registrazione si àncora allo stabilimento, e la struttura del gruppo determina quante interlocuzioni comporta.
 
 ### Tabella 1: la posizione della banca prima e dopo
 
@@ -166,7 +166,7 @@ Una presentazione del portafoglio dà garanzia crittografica che un insieme di a
 
 Non vi dice che questa persona è il cliente che ha aperto il conto.
 
-Per l'apertura del rapporto la distinzione conta poco — il portafoglio è quasi ideale, e una verifica dell'identità che oggi richiede scansione del documento, controllo di vitalità e revisione manuale si riduce a un'unica presentazione. Per il portafoglio clienti esistente conta enormemente. Legare un'identità digitale emessa dallo Stato a un conto aperto nel 2014 con un passaporto nel frattempo scaduto, sotto un nome che può essere cambiato, è un problema di collegamento di record. È lo stesso lavoro di risoluzione delle entità che i programmi di open finance e di dati cliente riscoprono di continuo, e non diventa più facile perché la credenziale in ingresso è crittograficamente eccellente.
+Per l'apertura del rapporto la distinzione conta poco: il portafoglio è quasi ideale, e una verifica dell'identità che oggi richiede scansione del documento, controllo di vitalità e revisione manuale si riduce a un'unica presentazione. Per il portafoglio clienti esistente conta enormemente. Legare un'identità digitale emessa dallo Stato a un conto aperto nel 2014 con un passaporto nel frattempo scaduto, sotto un nome che può essere cambiato, è un problema di collegamento di record. È lo stesso lavoro di risoluzione delle entità che i programmi di open finance e di dati cliente riscoprono di continuo, e non diventa più facile perché la credenziale in ingresso è crittograficamente eccellente.
 
 Gli istituti che trattano l'integrazione del portafoglio come un progetto di canale costruiranno un flusso di presentazione funzionante e poi scopriranno che il guasto interessante è il tasso di corrispondenza con la propria anagrafica clienti. Quel lavoro ha tempi lunghi e nessuna dipendenza da alcun atto di esecuzione. Può cominciare ora.
 
@@ -176,7 +176,7 @@ Gli istituti che trattano l'integrazione del portafoglio come un progetto di can
 |---|---|---|
 | Registrazione come parte facente affidamento in ogni Stato membro di stabilimento | Registro operativo | Definire l'ambito degli attributi da dichiarare |
 | Verifica della presentazione, elenco di fiducia e gestione della revoca | Sì, per i test end-to-end | Scelta del protocollo e progettazione del servizio |
-| Associazione di un'identità verificata a un'anagrafica cliente esistente | No | Sì — è il fronte più lungo |
+| Associazione di un'identità verificata a un'anagrafica cliente esistente | No | Sì: è il fronte più lungo |
 | Riconciliazione fra accettazione del portafoglio e obblighi SCA | No | Sì |
 | Responsabilità, gestione degli incidenti e delle controversie per una credenziale che non avete emesso | No | Sì |
 | Revisione di minimizzazione degli attributi sui percorsi esistenti | No | Sì |

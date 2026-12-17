@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Portofelul vine în decembrie. Băncile îl acceptă un an mai târziu.
 
-**Timp de un deceniu, băncile au deținut autentificarea.** Instituția emitea acreditarea, rula autentificarea, păstra pista de audit și decidea ce înseamnă „verificat". Regulamentul european privind identitatea digitală încheie acest aranjament fără să o spună vreodată direct. Obligă fiecare stat membru să pună un portofel la dispoziția cetățenilor până în decembrie 2026 și obligă băncile — numite pe sector, nu prin deducție — să accepte acel portofel pentru autentificarea puternică a utilizatorului până în decembrie 2027. Între cele două date stă un an în care acreditarea există, clienții o dețin, iar obligația încă nu mușcă. Majoritatea instituțiilor tratează anul acela ca pe o marjă. El este fereastra de construcție.
+**Timp de un deceniu, băncile au deținut autentificarea.** Instituția emitea acreditarea, rula autentificarea, păstra pista de audit și decidea ce înseamnă „verificat". Regulamentul european privind identitatea digitală încheie acest aranjament fără să o spună vreodată direct. Obligă fiecare stat membru să pună un portofel la dispoziția cetățenilor până în decembrie 2026 și obligă băncile (numite pe sector, nu prin deducție) să accepte acel portofel pentru autentificarea puternică a utilizatorului până în decembrie 2027. Între cele două date stă un an în care acreditarea există, clienții o dețin, iar obligația încă nu mușcă. Majoritatea instituțiilor tratează anul acela ca pe o marjă. El este fereastra de construcție.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Regulation (EU) 2024/1183 a rescris eIDAS. Două date contează: până la <strong>24 decembrie 2026</strong> fiecare stat membru trebuie să furnizeze cel puțin un portofel european de identitate digitală, iar până la <strong>24 decembrie 2027</strong> părțile utilizatoare mari și mijlocii din sectoarele listate — bănci și servicii financiare între ele — trebuie să îl accepte pentru autentificarea puternică a utilizatorului atunci când un utilizator cere acest lucru. Rolul băncii trece de la emitent de acreditări la parte utilizatoare înregistrată, iar înregistrarea este o precondiție juridică, nu una tehnică. Ingineria este banală. Consecințele de guvernanță, răspundere și verificare a identității nu sunt.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Regulation (EU) 2024/1183 a rescris eIDAS. Două date contează: până la <strong>24 decembrie 2026</strong> fiecare stat membru trebuie să furnizeze cel puțin un portofel european de identitate digitală, iar până la <strong>24 decembrie 2027</strong> părțile utilizatoare mari și mijlocii din sectoarele listate, bănci și servicii financiare între ele, trebuie să îl accepte pentru autentificarea puternică a utilizatorului atunci când un utilizator cere acest lucru. Rolul băncii trece de la emitent de acreditări la parte utilizatoare înregistrată, iar înregistrarea este o precondiție juridică, nu una tehnică. Ingineria este banală. Consecințele de guvernanță, răspundere și verificare a identității nu sunt.</p>
 <p class="post-lead-heading"><strong>Concluzii esențiale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Acceptarea se face în termenii utilizatorului.</strong> Obligația se declanșează la cererea voluntară a utilizatorului. O bancă nu decide care clienți pot prezenta un portofel, ci doar dacă este pregătită atunci când o fac.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Acesta este drept consolidat, spre deosebire de mare parte din dosarul 2026.** Regulation (EU) 2024/1183 este în vigoare. Datele sunt fixate în text, nu în așteptare în trilog, ceea ce face din acesta unul dintre puținele programe pentru care se poate planifica cu încredere.
 > - **Banca devine parte utilizatoare.** Este un rol juridic definit, cu o obligație de înregistrare atașată. Este primul regim de identitate în care o bancă trebuie să declare formal, către un organism public de înregistrare, ce intenționează să ceară clienților.
-> - **Acceptarea nu este strategie de autentificare.** Obligația este de a accepta prezentarea unui portofel atunci când un utilizator o oferă. Ce face banca cu asigurarea rezultată — și cum o reconciliază cu propriul model de risc — rămâne la latitudinea băncii.
+> - **Acceptarea nu este strategie de autentificare.** Obligația este de a accepta prezentarea unui portofel atunci când un utilizator o oferă. Ce face banca cu asigurarea rezultată, și cum o reconciliază cu propriul model de risc, rămâne la latitudinea băncii.
 > - **Partea grea este ce se întâmplă după ce acreditarea se verifică.** O prezentare validă criptografic vă spune că deținătorul este cine afirmă statul că este. Nu vă spune dacă este persoana care a deschis contul în 2014.
 
 ## Două date, un decalaj
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 a modificat regulamentul eIDAS original, Regulation (E
 
 Prima cade asupra statelor membre. Până la **24 decembrie 2026**, fiecare trebuie să pună cel puțin un portofel european de identitate digitală la dispoziția cetățenilor și rezidenților săi. Este o obligație de furnizare: statul, sau o parte pe care o desemnează, oferă portofelul, iar persoanele fizice nu sunt taxate pentru el.
 
-A doua cade asupra părților utilizatoare. Până la **24 decembrie 2027**, conform Article 5f, părțile utilizatoare mari și mijlocii care sunt obligate legal sau contractual să folosească autentificarea puternică a utilizatorului pentru identificare — și care operează într-unul dintre sectoarele listate, printre care bănci și servicii financiare — trebuie să accepte portofelul atunci când un utilizator cere în mod voluntar să îl folosească.
+A doua cade asupra părților utilizatoare. Până la **24 decembrie 2027**, conform Article 5f, părțile utilizatoare mari și mijlocii care sunt obligate legal sau contractual să folosească autentificarea puternică a utilizatorului pentru identificare (și care operează într-unul dintre sectoarele listate, printre care bănci și servicii financiare) trebuie să accepte portofelul atunci când un utilizator cere în mod voluntar să îl folosească.
 
 Sunt la douăsprezece luni distanță, iar ordinea contează. Acreditarea sosește prima. Obligația de a o accepta sosește un an mai târziu.
 
-Majoritatea planurilor de program pe care le-am văzut se ancorează în data 2027, ceea ce este o citire rezonabilă a unui termen de conformitate și o citire slabă a riscului real. Din decembrie 2026 înainte, clienții unei bănci pot deține o acreditare de identitate digitală emisă de stat pe care banca încă nu o poate consuma. Concurenții care pot o vor folosi — pentru durate de deschidere a relației cu clientul măsurate în secunde, nu în zile, și pentru parcursuri de reautentificare care sar complet peste încărcarea documentelor. Termenul-limită este 2027. Expunerea concurențială începe în 2026.
+Majoritatea planurilor de program pe care le-am văzut se ancorează în data 2027, ceea ce este o citire rezonabilă a unui termen de conformitate și o citire slabă a riscului real. Din decembrie 2026 înainte, clienții unei bănci pot deține o acreditare de identitate digitală emisă de stat pe care banca încă nu o poate consuma. Concurenții care pot o vor folosi: pentru durate de deschidere a relației cu clientul măsurate în secunde, nu în zile, și pentru parcursuri de reautentificare care sar complet peste încărcarea documentelor. Termenul-limită este 2027. Expunerea concurențială începe în 2026.
 
 ## Partea utilizatoare este un rol juridic, nu un tipar de integrare
 
 Aceasta este prevederea cel mai des sărită în lecturile tehnice și este cea cu cel mai lung termen de pregătire.
 
-Conform Article 5b, o parte care intenționează să se bazeze pe portofele europene de identitate digitală trebuie să se înregistreze în statul membru în care este stabilită. Înregistrarea nu este o înscriere pe un portal pentru dezvoltatori. Identifică instituția, consemnează statul membru de stabilire și numărul de înregistrare și — esențial — acoperă utilizarea prevăzută, inclusiv atributele pe care partea utilizatoare le va solicita.
+Conform Article 5b, o parte care intenționează să se bazeze pe portofele europene de identitate digitală trebuie să se înregistreze în statul membru în care este stabilită. Înregistrarea nu este o înscriere pe un portal pentru dezvoltatori. Identifică instituția, consemnează statul membru de stabilire și numărul de înregistrare și, esențial, acoperă utilizarea prevăzută, inclusiv atributele pe care partea utilizatoare le va solicita.
 
 Decurg trei consecințe, și niciuna nu este o problemă de inginerie.
 
@@ -135,7 +135,7 @@ Decurg trei consecințe, și niciuna nu este o problemă de inginerie.
 
 **Modificările de produs capătă o dependență de înregistrare.** Un parcurs nou care are nevoie de un atribut din afara domeniului înregistrat nu este un element de sprint. Oricare s-ar dovedi a fi durata administrativă în fiecare stat membru, nu este aceeași zi.
 
-**Băncile multijurisdicționale se înregistrează în mai multe locuri.** O instituție stabilită în mai multe state membre are de-a face cu mai multe organisme de înregistrare. Portofelul este proiectat să fie transfrontalier — un portofel german funcționează cu o parte utilizatoare franceză — dar obligația de înregistrare se atașează stabilirii, iar structura de grup determină câte discuții înseamnă asta.
+**Băncile multijurisdicționale se înregistrează în mai multe locuri.** O instituție stabilită în mai multe state membre are de-a face cu mai multe organisme de înregistrare. Portofelul este proiectat să fie transfrontalier, un portofel german funcționează cu o parte utilizatoare franceză, dar obligația de înregistrare se atașează stabilirii, iar structura de grup determină câte discuții înseamnă asta.
 
 ### Tabelul 1: Unde stă banca înainte și după
 
@@ -166,7 +166,7 @@ Prezentarea unui portofel oferă asigurarea criptografică că un set de atribut
 
 Nu vă spune că această persoană este clientul care a deschis contul.
 
-Pentru deschiderea relației cu clientul, distincția contează puțin — portofelul este aproape ideal, iar verificarea identității care astăzi cere o scanare de document, un control de vitalitate și o revizuire manuală se comprimă într-o singură prezentare. Pentru un portofoliu existent, contează enorm. Legarea unei identități digitale emise de stat de un cont deschis în 2014 pe baza unui pașaport care între timp a expirat, sub un nume care s-ar putea să se fi schimbat, este o problemă de corelare a înregistrărilor. Este aceeași muncă de rezolvare a entităților pe care programele de open finance și de date despre clienți o redescoperă mereu, și nu devine mai ușoară pentru că acreditarea primită este excelentă criptografic.
+Pentru deschiderea relației cu clientul, distincția contează puțin: portofelul este aproape ideal, iar verificarea identității care astăzi cere o scanare de document, un control de vitalitate și o revizuire manuală se comprimă într-o singură prezentare. Pentru un portofoliu existent, contează enorm. Legarea unei identități digitale emise de stat de un cont deschis în 2014 pe baza unui pașaport care între timp a expirat, sub un nume care s-ar putea să se fi schimbat, este o problemă de corelare a înregistrărilor. Este aceeași muncă de rezolvare a entităților pe care programele de open finance și de date despre clienți o redescoperă mereu, și nu devine mai ușoară pentru că acreditarea primită este excelentă criptografic.
 
 Instituțiile care tratează integrarea portofelului ca pe un proiect de canal vor construi un flux de prezentare funcțional și apoi vor descoperi că eșecul interesant este rata de potrivire față de propriul registru principal de clienți. Munca aceea are un termen lung de pregătire și nicio dependență de vreun act de punere în aplicare. Poate începe acum.
 
@@ -176,7 +176,7 @@ Instituțiile care tratează integrarea portofelului ca pe un proiect de canal v
 |---|---|---|
 | Înregistrarea ca parte utilizatoare în fiecare stat membru de stabilire | Organismul de înregistrare operațional | Decideți domeniul de atribute pe care îl veți declara |
 | Verificarea prezentării, gestionarea listei de încredere și a revocării | Da, pentru testarea cap la cap | Selecția protocolului și proiectarea serviciului |
-| Legarea unei identități verificate de o fișă de client existentă | Nu | Da — acesta este drumul critic |
+| Legarea unei identități verificate de o fișă de client existentă | Nu | Da: acesta este drumul critic |
 | Reconcilierea acceptării portofelului cu obligațiile SCA | Nu | Da |
 | Răspunderea, incidentele și litigiile pentru o acreditare pe care nu ați emis-o | Nu | Da |
 | Revizuirea minimizării atributelor în parcursurile existente | Nu | Da |

@@ -13,7 +13,7 @@ keywords: "OpenVoice, clonage vocal, synthèse vocale IA, clonage vocal open sou
 
 [**OpenVoice ⧉**][00] est une technologie innovante de clonage vocal développée par le [**MIT ⧉**][03], l'[**Université Tsinghua ⧉**][04] et [**MyShell ⧉**][01], une startup IA canadienne. Elle permet une synthèse vocale rapide et précise, avec un contrôle détaillé des caractéristiques vocales. MyShell a joué un rôle pivot dans le développement d'OpenVoice, utilisé des millions de fois comme moteur de clonage vocal pour leur plateforme. Elle se distingue par sa vitesse, sa précision et son adaptabilité.
 
-OpenVoice offre des avantages significatifs par rapport aux outils existants. Elle permet un contrôle flexible du style vocal au-delà du ton et du timbre. Elle dispose également de capacités multilingues en zero-shot sans données extensives par langue. Sa nature open source la rend précieuse dans divers secteurs — accessibilité, divertissement, service client. Elle promet des améliorations continues, consolidant sa position de leader en génération vocale synthétique.
+OpenVoice offre des avantages significatifs par rapport aux outils existants. Elle permet un contrôle flexible du style vocal au-delà du ton et du timbre. Elle dispose également de capacités multilingues en zero-shot sans données extensives par langue. Sa nature open source la rend précieuse dans divers secteurs : accessibilité, divertissement, service client. Elle promet des améliorations continues, consolidant sa position de leader en génération vocale synthétique.
 
 ## Introduction
 

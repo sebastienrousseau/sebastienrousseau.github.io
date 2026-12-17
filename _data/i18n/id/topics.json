@@ -1,5 +1,5 @@
 {
-  "_comment": "Topic-cluster titles + ledes for the Indonesian edition. DRAFT — pending native-speaker review.",
+  "_comment": "Topic-cluster titles + ledes for the Indonesian edition. DRAFT: pending native-speaker review.",
   "post-quantum-cryptography": {
     "title": "Kriptografi pasca-kuantum",
     "lede": "Kriptografi berbasis lattice, standar NIST PQC, pembayaran tahan-kuantum, dan ancaman «harvest now, decrypt later». Catatan riset, pustaka sumber terbuka, dan playbook migrasi untuk tim keamanan di layanan keuangan."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "AI terapan di perbankan",
-    "lede": "AI generatif, LLM multimodal, model suara dan ucapan — dan bagaimana semua ini menata ulang operasi perbankan, layanan pelanggan, dan rekayasa produk di institusi Tier-1."
+    "lede": "AI generatif, LLM multimodal, model suara dan ucapan: dan bagaimana semua ini menata ulang operasi perbankan, layanan pelanggan, dan rekayasa produk di institusi Tier-1."
   },
   "rust-open-source": {
     "title": "Sumber terbuka dan alat pengembang",

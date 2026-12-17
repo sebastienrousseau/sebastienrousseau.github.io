@@ -4,13 +4,13 @@
 // Zero-dependency static server for the Lighthouse CI fixture.
 //
 // The default lhci `staticDistDir` server (and a plain `http-server`) send
-// assets uncompressed and un-cached, so CI scores understate production —
+// assets uncompressed and un-cached, so CI scores understate production:
 // Cloudflare serves this site gzipped with a long immutable cache. This server
 // mirrors that: on-the-fly gzip for text assets + `Cache-Control: immutable`
 // for fingerprinted static files, so the Lighthouse "text compression" and
 // "efficient cache policy" audits reflect what a real visitor gets.
 //
-// Node built-ins only (http, fs, zlib, path) — no dependency to hash-pin.
+// Node built-ins only (http, fs, zlib, path): no dependency to hash-pin.
 // Usage: node serve.js [dir=public] [port=8000]
 //   Prints "lighthouse-fixture listening on <port>" once ready (lhci waits on
 //   this via startServerReadyPattern).

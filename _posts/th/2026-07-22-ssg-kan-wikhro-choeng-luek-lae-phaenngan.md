@@ -262,12 +262,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## เอกสารอ้างอิง
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — ตัวเขียน HTML ใหม่แบบสตรีมมิง") ⧉. [ตัวเขียน HTML ใหม่แบบสตรีมมิงชนิดซีโร่คอปีที่เสนอให้แทนที่การจัดการสตริงที่เปราะบางในเฟส 0.1.0]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — ข้อเสนอแนะ WCAG 2.2") ⧉. [เกณฑ์ความสำเร็จระดับ AA ที่บังคับใช้โดยรั้วกันชนการเข้าถึงได้ระดับคอมไพล์ไทม์]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — พระราชบัญญัติความยืดหยุ่นเชิงปฏิบัติการดิจิทัล") ⧉. [มาตราการจัดการความเสี่ยง ICT และความยืดหยุ่นที่ท่าทีด้านความปลอดภัยแมปเข้าด้วย]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — ข้อกำหนด v1.0") ⧉. [กรอบหลักฐานที่มาการบิลด์ที่ตั้งเป้าไว้สำหรับการรับรองระดับ 3 ที่ตรวจสอบยืนยันได้ที่ 1.0]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — เอนจิน Jinja2 ที่น้อยที่สุดสำหรับ Rust") ⧉. [เอนจินที่พึ่งพาน้อยซึ่งแทนที่ Tera และตัดต้นไม้การพึ่งพาแบบส่งผ่านให้เล็กลง]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — ข้อกำหนด SBOM v1.5") ⧉. [รูปแบบ SBOM ที่ถูกสร้างในทุกการบิลด์สำหรับการตรวจสอบห่วงโซ่อุปทาน]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — พระราชบัญญัติการเข้าถึงได้ของยุโรป") ⧉. [ภาระผูกพันด้านการเข้าถึงได้ที่รั้วกันชน WCAG ระดับบิลด์ไทม์ถูกออกแบบมาเพื่อตอบสนอง]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: ตัวเขียน HTML ใหม่แบบสตรีมมิง") ⧉. [ตัวเขียน HTML ใหม่แบบสตรีมมิงชนิดซีโร่คอปีที่เสนอให้แทนที่การจัดการสตริงที่เปราะบางในเฟส 0.1.0]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: ข้อเสนอแนะ WCAG 2.2") ⧉. [เกณฑ์ความสำเร็จระดับ AA ที่บังคับใช้โดยรั้วกันชนการเข้าถึงได้ระดับคอมไพล์ไทม์]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: พระราชบัญญัติความยืดหยุ่นเชิงปฏิบัติการดิจิทัล") ⧉. [มาตราการจัดการความเสี่ยง ICT และความยืดหยุ่นที่ท่าทีด้านความปลอดภัยแมปเข้าด้วย]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: ข้อกำหนด v1.0") ⧉. [กรอบหลักฐานที่มาการบิลด์ที่ตั้งเป้าไว้สำหรับการรับรองระดับ 3 ที่ตรวจสอบยืนยันได้ที่ 1.0]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: เอนจิน Jinja2 ที่น้อยที่สุดสำหรับ Rust") ⧉. [เอนจินที่พึ่งพาน้อยซึ่งแทนที่ Tera และตัดต้นไม้การพึ่งพาแบบส่งผ่านให้เล็กลง]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: ข้อกำหนด SBOM v1.5") ⧉. [รูปแบบ SBOM ที่ถูกสร้างในทุกการบิลด์สำหรับการตรวจสอบห่วงโซ่อุปทาน]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: พระราชบัญญัติการเข้าถึงได้ของยุโรป") ⧉. [ภาระผูกพันด้านการเข้าถึงได้ที่รั้วกันชน WCAG ระดับบิลด์ไทม์ถูกออกแบบมาเพื่อตอบสนอง]
 
 *ทบทวนล่าสุดเดือนกรกฎาคม 2026 บทวิเคราะห์ต้นฉบับอ้างอิงจากการตรวจสอบโค้ดเบส `static-site-generator` ที่เวอร์ชัน v0.0.41 แหล่งข้อมูลถูกอ้างอิง ไม่ได้ทำซ้ำ หมายเลขเวอร์ชันและสถานะฟีเจอร์เปลี่ยนแปลงอย่างรวดเร็ว โปรดตรวจสอบเทียบกับที่เก็บโค้ดก่อนการเผยแพร่ซ้ำ อนุญาตภายใต้ CC-BY-4.0*

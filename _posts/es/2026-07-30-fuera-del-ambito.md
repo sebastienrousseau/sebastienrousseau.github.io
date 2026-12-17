@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Fuera del ámbito no es fuera de riesgo: SR 26-2 e IA generativa"
 short_name: "sebastienrousseau"
-subtitle: "Una lectura de gobernanza para directores de riesgos y responsables de riesgo de modelo: las agencias estadounidenses reescribieron la gestión del riesgo de modelo en abril de 2026 y excluyeron expresamente la IA generativa y agéntica, mientras la declaración supervisora británica, neutral respecto a la tecnología, sigue atrayendo esos mismos modelos a su ámbito — y deja a los grupos bancarios con un solo modelo y dos respuestas."
+subtitle: "Una lectura de gobernanza para directores de riesgos y responsables de riesgo de modelo: las agencias estadounidenses reescribieron la gestión del riesgo de modelo en abril de 2026 y excluyeron expresamente la IA generativa y agéntica, mientras la declaración supervisora británica, neutral respecto a la tecnología, sigue atrayendo esos mismos modelos a su ámbito, y deja a los grupos bancarios con un solo modelo y dos respuestas."
 tags: "riesgo de modelo, IA generativa, gobernanza de IA, SR 26-2, PRA SS1/23, EU AI Act, supervisión bancaria, cumplimiento normativo, validación, riesgo de terceros, banca"
 theme-color: "0, 83, 191"
 title: "Fuera del ámbito no es fuera de riesgo: el riesgo de modelo en 2026"
@@ -104,7 +104,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Resumen ejecutivo**
 >
-> - **El acuerdo de 2011 se retira.** La SR 26-2 y el OCC Bulletin 2026-13, ambos con fecha de 17 de abril de 2026, sustituyen a la guía supervisora de 2011 y a su documento complementario de 2021. La arquitectura de tres pilares —desarrollo sólido, cuestionamiento efectivo, seguimiento continuo— se mantiene.
+> - **El acuerdo de 2011 se retira.** La SR 26-2 y el OCC Bulletin 2026-13, ambos con fecha de 17 de abril de 2026, sustituyen a la guía supervisora de 2011 y a su documento complementario de 2021. La arquitectura de tres pilares (desarrollo sólido, cuestionamiento efectivo, seguimiento continuo) se mantiene.
 > - **La proporcionalidad es ahora explícita.** Las agencias señalan que la guía será más relevante para organizaciones bancarias con más de 30.000 millones de dólares en activos totales, y que sigue siendo relevante para entidades menores con un riesgo de modelo significativo. Es un cambio real de énfasis, no una exención.
 > - **La cuestión de la IA se aplazó, no se resolvió.** La IA generativa y agéntica quedan excluidas de esta guía, con una consulta pública pendiente sobre la gestión del riesgo de modelo en general y el uso bancario de la IA en particular.
 > - **Aplazar no es autorizar.** La lectura correcta es que las agencias todavía no han decidido cómo supervisar estos modelos, lo cual es materialmente distinto de decidir que no necesitan gobernanza.
@@ -163,7 +163,7 @@ Conviene además nombrar con claridad una asimetría de expectativas supervisora
 
 Para una entidad que opera a ambos lados del Atlántico, la decisión de abril crea una divergencia viva.
 
-La declaración supervisora británica sobre principios de gestión del riesgo de modelo para bancos, la SS1/23, entró en vigor el 17 de mayo de 2024. Se apoya en cinco principios —identificación e inventario de modelos, gobernanza, desarrollo e implantación y uso, validación independiente, y mitigantes para modelos con deficiencias— y es deliberadamente neutral respecto a la tecnología. La inteligencia artificial y el aprendizaje automático no quedan excluidos; están contemplados.
+La declaración supervisora británica sobre principios de gestión del riesgo de modelo para bancos, la SS1/23, entró en vigor el 17 de mayo de 2024. Se apoya en cinco principios (identificación e inventario de modelos, gobernanza, desarrollo e implantación y uso, validación independiente, y mitigantes para modelos con deficiencias) y es deliberadamente neutral respecto a la tecnología. La inteligencia artificial y el aprendizaje automático no quedan excluidos; están contemplados.
 
 Así que el mismo modelo generativo, desplegado en el mismo grupo y en la misma línea de negocio, está dentro del perímetro británico de riesgo de modelo y fuera del estadounidense recién revisado. Añada las obligaciones del Reglamento de IA de la UE para un despliegue europeo y las respuestas son tres, no dos.
 
@@ -192,7 +192,7 @@ Tres compromisos hacen ese intervalo soportable.
 1. **Rebase su cartera contra la guía revisada ahora.** Confirme cuáles de sus modelos existentes se mueven bajo el lenguaje explícito de proporcionalidad, en ambas direcciones. Algunos necesitarán menos; otros, más.
 2. **No retire nada del inventario de modelos por la exclusión de la IA.** Retirar es una decisión que se leerá muy mal en retrospectiva, y redescubrir cuesta más que conservar.
 3. **Etiquete todo sistema generativo y agéntico del inventario como pendiente de clasificación.** Haga visible el intervalo en el registro, en lugar de ausentarlo de él.
-4. **Vincule cada uno a los marcos a los que sí responde** —terceros, operacional, protección del consumidor, concesión equitativa de crédito— y confirme que cada uno tiene un propietario nombrado bajo esos marcos.
+4. **Vincule cada uno a los marcos a los que sí responde** (terceros, operacional, protección del consumidor, concesión equitativa de crédito) y confirme que cada uno tiene un propietario nombrado bajo esos marcos.
 5. **Adopte el estándar transatlántico más estricto como política de grupo.** Un inventario, un listón de validación, un expediente de evidencia.
 6. **Prepare una respuesta a la consulta.** Es la influencia más barata disponible sobre el estándar contra el que le van a examinar.
 
@@ -204,7 +204,7 @@ Las agencias hicieron algo razonable en abril: se negaron a escribir una regla p
 No. Significa que los modelos de IA generativa y agéntica quedan fuera del ámbito de *esa guía concreta*. Esos sistemas siguen sujetos a la gestión del riesgo de terceros, al riesgo operacional, a la protección del consumidor, a la concesión equitativa de crédito y a las expectativas generales de solidez y seguridad. Las agencias también se han comprometido a una consulta pública sobre el uso bancario de la IA, incluidas la generativa y la agéntica.
 
 **¿Qué se sustituyó exactamente?**  
-La guía revisada, publicada el 17 de abril de 2026 por la Reserva Federal, la OCC y la FDIC, sustituye a la guía de gestión del riesgo de modelo de 2011 y a su complemento de 2021. La arquitectura central —desarrollo sólido, cuestionamiento efectivo, seguimiento continuo— se mantiene.
+La guía revisada, publicada el 17 de abril de 2026 por la Reserva Federal, la OCC y la FDIC, sustituye a la guía de gestión del riesgo de modelo de 2011 y a su complemento de 2021. La arquitectura central (desarrollo sólido, cuestionamiento efectivo, seguimiento continuo) se mantiene.
 
 **¿Significa el umbral de 30.000 millones de dólares que los bancos menores pueden ignorar esto?**  
 No. La guía afirma que se espera que sea más relevante para organizaciones por encima de ese tamaño, y añade que también puede ser relevante para organizaciones menores con una exposición significativa al riesgo de modelo por la abundancia y complejidad de sus modelos, o por actividades ajenas a la banca comunitaria tradicional. Es una declaración de proporcionalidad, no una línea de exención.

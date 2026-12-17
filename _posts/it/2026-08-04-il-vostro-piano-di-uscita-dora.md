@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Il vostro piano di uscita DORA è stato preventivato, non pianificato. Il prezzo sparisce a gennaio.
 
-**Fra cinque mesi la fattura che rendeva impensabile l'uscita dal cloud viene azzerata per legge, e con essa se ne va l'alibi più duraturo della gestione del rischio di terze parti.** DORA impone strategie di uscita per i servizi ICT che supportano funzioni essenziali o importanti fin dalla sua applicabilità. La maggior parte delle banche le ha scritte. Molte meno le hanno quantificate, e ancora meno le hanno provate, perché la risposta onesta a «cosa servirebbe per andarsene?» comportava una fattura di egress che nessuno voleva mettere davanti a un comitato costi. Dal **12 gennaio 2027** il Regolamento europeo sui dati abolisce del tutto i costi di cambio fornitore, egress dei dati compreso. Questo non rende facile la migrazione. Rimuove l'unico ostacolo che si poteva definire insormontabile senza che nessuno dovesse verificare se lo fosse — e una volta caduta la barriera commerciale, resta una questione di ingegneria alla quale un supervisore ha diritto di veder rispondere.
+**Fra cinque mesi la fattura che rendeva impensabile l'uscita dal cloud viene azzerata per legge, e con essa se ne va l'alibi più duraturo della gestione del rischio di terze parti.** DORA impone strategie di uscita per i servizi ICT che supportano funzioni essenziali o importanti fin dalla sua applicabilità. La maggior parte delle banche le ha scritte. Molte meno le hanno quantificate, e ancora meno le hanno provate, perché la risposta onesta a «cosa servirebbe per andarsene?» comportava una fattura di egress che nessuno voleva mettere davanti a un comitato costi. Dal **12 gennaio 2027** il Regolamento europeo sui dati abolisce del tutto i costi di cambio fornitore, egress dei dati compreso. Questo non rende facile la migrazione. Rimuove l'unico ostacolo che si poteva definire insormontabile senza che nessuno dovesse verificare se lo fosse: e una volta caduta la barriera commerciale, resta una questione di ingegneria alla quale un supervisore ha diritto di veder rispondere.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Gratuito non è sinonimo di facile.</strong> Il Regolamento rimuove il costo, non la riprogettazione. Le dipendenze dai servizi gestiti non diventano portabili perché il trasferimento è diventato gratuito.</li>
   <li><strong>«Sufficientemente testati» è la formula che morde.</strong> DORA chiedeva piani di uscita testati, non scritti, e l'alibi commerciale per quel divario viene ritirato a una data nota.</li>
   <li><strong>I contratti sono il lavoro immediato.</strong> Le clausole costruite attorno a un regime tariffario che cessa di esistere vanno riscritte prima del ciclo di rinnovo, non dopo.</li>
-  <li><strong>La domanda scomoda è la concentrazione.</strong> Se l'uscita ora è economica e resta poco credibile, la ragione è architetturale — ed è esattamente ciò su cui i supervisori interrogano.</li>
+  <li><strong>La domanda scomoda è la concentrazione.</strong> Se l'uscita ora è economica e resta poco credibile, la ragione è architetturale: ed è esattamente ciò su cui i supervisori interrogano.</li>
 </ul>
 <p class="post-lead-related"><strong>Letture correlate:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA vi ha risparmiato NIS2. Non vi risparmierà il CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Il red team è diventato una catena di fornitura vigilata: cosa impone davvero il regime TLPT di DORA</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Una data, non una tendenza.** I costi di cambio finiscono il 12 gennaio 2027. Il diritto di legge a cambiare fornitore, e a ricevere assistenza tecnica per farlo, è in vigore dal 12 settembre 2025.
 > - **Viene ritirato l'alibi, non la difficoltà.** La tariffazione dell'egress non è mai stata l'unica ragione per cui i piani di uscita restavano teorici. Era la ragione che non costringeva nessuno ad ammettere un problema di architettura.
 > - **DORA chiedeva già più di un documento.** L'articolo 28, paragrafo 8, impone strategie di uscita complete, documentate, sufficientemente testate e riesaminate periodicamente.
-> - **La domanda del supervisore cambia forma.** Non più «avete un piano di uscita?» ma «ci avete detto che il costo era il vincolo — è sparito, mostrateci la prova».
+> - **La domanda del supervisore cambia forma.** Non più «avete un piano di uscita?» ma «ci avete detto che il costo era il vincolo: è sparito, mostrateci la prova».
 
 ## Cosa cambia davvero il 12 gennaio 2027
 
@@ -117,7 +117,7 @@ Dal **12 settembre 2025** i clienti dei servizi di trattamento dati rientranti n
 
 Dall'entrata in vigore del Regolamento, un regime transitorio ha posto un tetto a ciò che i fornitori possono addebitare. In quella finestra i costi di cambio ed egress non potevano superare i costi effettivamente sostenuti dal fornitore e direttamente connessi al processo di cambio in questione. Nessun margine, nessuna tariffazione strategica.
 
-Dal **12 gennaio 2027**, in forza della disposizione di ritiro graduale dell'articolo 29, i costi di cambio sono vietati del tutto. Ciò include i costi di egress dei dati — la tariffazione al gigabyte che ha fatto quasi tutto il lavoro nel far apparire proibitiva la modellazione di un'uscita.
+Dal **12 gennaio 2027**, in forza della disposizione di ritiro graduale dell'articolo 29, i costi di cambio sono vietati del tutto. Ciò include i costi di egress dei dati: la tariffazione al gigabyte che ha fatto quasi tutto il lavoro nel far apparire proibitiva la modellazione di un'uscita.
 
 Ne discendono immediatamente tre conseguenze, e una sola riguarda il denaro.
 
@@ -141,11 +141,11 @@ Sotto, tre vincoli più duri facevano il lavoro vero, e nessuno è toccato dal R
 
 | Ostacolo all'uscita | Rimosso il 12 gennaio 2027? |
 |---|---|
-| Costi di egress e di cambio | **Sì** — vietati del tutto |
-| Clausole contrattuali costruite su quei costi | No — vanno rinegoziate |
-| Accoppiamento ai servizi gestiti | No — riprogettazione, non trasferimento |
+| Costi di egress e di cambio | **Sì**: vietati del tutto |
+| Clausole contrattuali costruite su quei costi | No: vanno rinegoziate |
+| Accoppiamento ai servizi gestiti | No: riprogettazione, non trasferimento |
 | Gravità dei dati nel parco analitico | No |
-| Assenza di un passaggio provato | No — è questo il lavoro |
+| Assenza di un passaggio provato | No: è questo il lavoro |
 
 La colonna di destra è il punto. Cambia una riga, ed è quella che faceva da sostituta di tutte le altre.
 
@@ -153,7 +153,7 @@ La colonna di destra è il punto. Cambia una riga, ed è quella che faceva da so
 
 L'obbligo qui messo a nudo non è nuovo, ed è più esigente di come venga di solito trattato.
 
-L'articolo 28, paragrafo 8, impone alle entità finanziarie di predisporre strategie di uscita per i servizi ICT che supportano funzioni essenziali o importanti. Tali strategie devono tenere conto del fallimento del fornitore, del deterioramento della qualità del servizio, delle interruzioni operative derivanti da una fornitura inadeguata e dei rischi rilevanti per il dispiegamento continuo del servizio. I piani devono essere completi, documentati e — la formula che conta — **sufficientemente testati e riesaminati periodicamente**.
+L'articolo 28, paragrafo 8, impone alle entità finanziarie di predisporre strategie di uscita per i servizi ICT che supportano funzioni essenziali o importanti. Tali strategie devono tenere conto del fallimento del fornitore, del deterioramento della qualità del servizio, delle interruzioni operative derivanti da una fornitura inadeguata e dei rischi rilevanti per il dispiegamento continuo del servizio. I piani devono essere completi, documentati e, la formula che conta, **sufficientemente testati e riesaminati periodicamente**.
 
 «Sufficientemente testati» è sempre stata la clausola dura. Un documento che descrive una migrazione non è prova che la migrazione sia possibile in una finestra tollerabile. L'aspettativa di vigilanza guarda alla capacità, non all'artefatto.
 
@@ -182,7 +182,7 @@ Ne nasce un lavoro discreto con una scadenza naturale: individuare i contratti i
 
 C'è una possibilità scomoda che va nominata, perché la data di gennaio la porterà alla luce.
 
-Se il cambio è gratuito e l'uscita resta poco credibile, allora il costo non è mai stato il vincolo determinante. Il vincolo determinante era la concentrazione — una funzione essenziale poggiata su un fornitore che non può praticamente lasciare, che è esattamente la condizione che il regime sulle terze parti di DORA esiste per far emergere, e la ragione per cui i fornitori terzi critici di servizi ICT vengono designati e vigilati.
+Se il cambio è gratuito e l'uscita resta poco credibile, allora il costo non è mai stato il vincolo determinante. Il vincolo determinante era la concentrazione: una funzione essenziale poggiata su un fornitore che non può praticamente lasciare, che è esattamente la condizione che il regime sulle terze parti di DORA esiste per far emergere, e la ragione per cui i fornitori terzi critici di servizi ICT vengono designati e vigilati.
 
 Non è un argomento per rimpatriare i carichi di lavoro. Il cloud resta la risposta giusta per gran parte di ciò che le banche eseguono, e un'uscita mal eseguita è peggio di una dipendenza ben gestita. È un argomento per sapere in quale delle due situazioni ci si trova, ed essere in grado di dimostrarlo. L'istituto che può dire «abbiamo testato un'uscita parziale di questo servizio, ci sono volute undici settimane, ecco cosa si è rotto» si trova in una conversazione di vigilanza sostanzialmente diversa da quello che produce un documento di quaranta pagine e una stima.
 
@@ -192,13 +192,13 @@ Il Regolamento ha rimosso l'alibi. Non ha rimosso il problema, e non lo avrebbe 
 
 Cinque mosse, e la prima non è una revisione contrattuale.
 
-1. **Scegliete una funzione essenziale o importante e quantificate l'uscita onestamente — ora, ai vecchi prezzi.** Volete il numero finché l'egress ha ancora un prezzo, perché vi dice quanta della vostra riluttanza sia mai stata finanziaria. Spesso la risposta è: meno di quanto tutti supponessero.
+1. **Scegliete una funzione essenziale o importante e quantificate l'uscita onestamente: ora, ai vecchi prezzi.** Volete il numero finché l'egress ha ancora un prezzo, perché vi dice quanta della vostra riluttanza sia mai stata finanziaria. Spesso la risposta è: meno di quanto tutti supponessero.
 2. **Provate un'uscita parziale.** Non tutto il parco. Un servizio, una dipendenza, un ripristino presso un secondo fornitore o su infrastruttura propria, con il cronometro in funzione. L'esito è una durata e un elenco di difetti, che è ciò che «sufficientemente testato» chiede.
 3. **Censite le clausole che muoiono a gennaio.** Costi di cambio, tariffazione dell'egress, obblighi di assistenza tarati su di essi. Inserite le correzioni nel ciclo di rinnovo anziché lasciare in vigore per inerzia pattuizioni inazionabili.
 4. **Separate trasferimento e riscrittura, carico per carico.** Due colonne. Ciò che potrebbe spostarsi con egress gratuito, e ciò che andrebbe ricostruito. La seconda colonna è il vostro vero orizzonte di uscita, ed è il numero che il consiglio non ha mai ricevuto.
 5. **Assegnate alla capacità un responsabile fra un test e l'altro.** La prontezza all'uscita è una proprietà dell'architettura attuale, non un documento con una data di revisione. Senza un responsabile nominato si degrada in sordina a ogni sprint che aggiunge una dipendenza gestita.
 
-Il sollievo regolamentare arriva di solito come qualcosa che viene tolto. Questo toglie un numero che faceva le veci di un argomento. Gli istituti che faranno la figura peggiore nel 2027 non sono quelli ancora su un unico fornitore — lo saranno quasi tutti. Sono quelli che hanno passato due anni a dire ai supervisori che il costo era l'ostacolo, e che a gennaio non avranno nulla da dire quando non lo sarà più.
+Il sollievo regolamentare arriva di solito come qualcosa che viene tolto. Questo toglie un numero che faceva le veci di un argomento. Gli istituti che faranno la figura peggiore nel 2027 non sono quelli ancora su un unico fornitore: lo saranno quasi tutti. Sono quelli che hanno passato due anni a dire ai supervisori che il costo era l'ostacolo, e che a gennaio non avranno nulla da dire quando non lo sarà più.
 
 ## Domande frequenti
 

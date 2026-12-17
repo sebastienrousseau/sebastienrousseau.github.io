@@ -364,7 +364,7 @@ def test_inject_itemlist_returns_html_when_payload_is_none(fake_public: Path):
 
 
 def test_apply_seo_passes_no_op_inputs(fake_public: Path):
-    """A page with already-canonical body — passes should run without
+    """A page with already-canonical body: passes should run without
     bumping counters, exercising the false branches."""
     page = fake_public / "index.html"
     page.write_text(
@@ -398,7 +398,7 @@ def test_apply_article_passes_no_op_inputs(fake_public: Path):
 
 
 def test_apply_nav_passes_no_op_inputs(fake_public: Path):
-    """Article that isn't in the nav index — _apply_nav_passes returns
+    """Article that isn't in the nav index: _apply_nav_passes returns
     unchanged input and skips the counter bump (line 746)."""
     page = fake_public / "unknown-slug" / "index.html"
     page.parent.mkdir()
@@ -425,7 +425,7 @@ def test_apply_hreflang_pass_for_regular_article(fake_public: Path):
     ctx = pb._PostbuildContext([page])
     out = pb._apply_hreflang_pass(page.read_text(encoding="utf-8"), page, ctx)
     assert out  # may or may not inject hreflang depending on translation
-    # registry — the important thing is the branch ran.
+    # registry: the important thing is the branch ran.
 
 
 # ---------------------------------------------------------------------------
@@ -441,7 +441,7 @@ _TRIGGER_HTML = (
     '<!doctype html><html lang="en"><head>'
     "<title>Trigger article</title>"
     '<meta name="description" content="x">'
-    # og:image is a placeholder (the summary card form) — fix_social_image
+    # og:image is a placeholder (the summary card form), fix_social_image
     # rewrites it to summary_large_image.
     '<meta name="twitter:card" content="summary">'
     '<meta property="og:image" content="https://example.com/x.webp">'
@@ -516,7 +516,7 @@ def test_apply_article_passes_against_a_real_built_page():
     ctr = pb._PostbuildCounters()
     pb._apply_article_passes(src, page, ctr)
     # On an already-postbuilt page each transform is idempotent, so
-    # counters may stay 0 — that's fine, the call sites still ran.
+    # counters may stay 0: that's fine, the call sites still ran.
     assert ctr is not None
 
 
@@ -542,7 +542,7 @@ def test_apply_seo_passes_against_a_real_listing_page(monkeypatch):
     ctr = pb._PostbuildCounters()
     pb._apply_seo_passes(src2, page, ctr)
     # If we successfully made the integrity stale, fix_sri should have
-    # rewritten it — bumping ctr.sri_patched.
+    # rewritten it: bumping ctr.sri_patched.
     if 'integrity="sha256-STALE"' in src2:
         assert ctr.sri_patched >= 1
 
@@ -579,20 +579,20 @@ def test_apply_nav_passes_increments_when_nav_index_has_match(
 
 
 def test_main_entry_guard(monkeypatch):
-    """L956 — the ``if __name__ == '__main__'`` block. Cover by
+    """L956: the ``if __name__ == '__main__'`` block. Cover by
     importing the module with __name__ patched."""
     # Read the module source and exec it with __name__ set to '__main__'
     # is fragile (re-runs all module init). Instead, just call the
     # documented entry point directly to ensure the guard line is
     # reachable. The `if __name__ == '__main__'` guard is unreachable
-    # under pytest by design — mark it as expected-uncovered via
+    # under pytest by design: mark it as expected-uncovered via
     # ``# pragma: no cover`` in source if you need 100%. For now we
     # just confirm main is callable.
     assert callable(pb.main)
 
 
 # ---------------------------------------------------------------------------
-# Targeted counter-bump exercise — drive each specific transform with
+# Targeted counter-bump exercise: drive each specific transform with
 # data we know it will change, so the orchestrator's ``ctr.X += 1`` lines
 # all fire at least once.
 # ---------------------------------------------------------------------------
@@ -806,7 +806,7 @@ def test_apply_article_passes_against_stripped_real_article():
     """Take a real built article, strip the postbuild-injected markers
     (article-tags, anchor IDs, mermaid wrapper, sources list) and re-run
     the orchestrator. Each transform should detect the missing marker
-    and re-inject it — bumping the corresponding counter."""
+    and re-inject it: bumping the corresponding counter."""
     page = _find_real_dated_article()
     if page is None:
         pytest.skip("no dated article built")
@@ -820,7 +820,7 @@ def test_apply_article_passes_against_stripped_real_article():
     src2 = re.sub(r'<section class="article-sources-list">[\s\S]*?</section>', "", src2)
     ctr = pb._PostbuildCounters()
     pb._apply_article_passes(src2, page, ctr)
-    # We don't assert specific counter values — any one of them ticking
+    # We don't assert specific counter values: any one of them ticking
     # covers the branch. Aggregate ≥1 means at least one true-branch ran.
     total = (
         ctr.furniture_patched
@@ -829,7 +829,7 @@ def test_apply_article_passes_against_stripped_real_article():
         + ctr.sources_patched
         + ctr.mermaid_patched
     )
-    # If the article has none of these triggers we accept it gracefully —
+    # If the article has none of these triggers we accept it gracefully:
     # the call sites in the orchestrator still ran (false branches).
     assert ctr is not None
     # On a well-formed article the furniture or anchor pass almost always
@@ -839,7 +839,7 @@ def test_apply_article_passes_against_stripped_real_article():
 
 
 def test_apply_nav_passes_bumps_counter_with_real_nav_index():
-    """Run nav pass against an actual built article — _PostbuildContext
+    """Run nav pass against an actual built article: _PostbuildContext
     builds the real nav index from public/, so prev/next will be present
     and the orchestrator's counter (L755) ticks."""
     page = _find_real_dated_article()
@@ -856,7 +856,7 @@ def test_apply_nav_passes_bumps_counter_with_real_nav_index():
 
 
 # ---------------------------------------------------------------------------
-# Article-furniture counter bumps — each transform with crafted HTML that
+# Article-furniture counter bumps: each transform with crafted HTML that
 # fires its specific trigger.
 # ---------------------------------------------------------------------------
 
@@ -1045,7 +1045,7 @@ def test_process_page_writes_back_to_disk(fake_public: Path):
 
 
 # ---------------------------------------------------------------------------
-# main() — exercise the top-level orchestrator + summary print
+# main(): exercise the top-level orchestrator + summary print
 # ---------------------------------------------------------------------------
 
 
@@ -1055,7 +1055,7 @@ def test_main_runs_against_synthetic_tree(fake_public: Path, capsys):
     printed summary line."""
     page = fake_public / "index.html"
     page.write_text(_minimal_page_html(with_jsonld=True), encoding="utf-8")
-    # Sitemap is a finaliser dependency — supply a minimal one.
+    # Sitemap is a finaliser dependency: supply a minimal one.
     (fake_public / "sitemap.xml").write_text(
         '<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         "<url><loc>https://sebastienrousseau.com/</loc></url>"

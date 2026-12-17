@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ìwò pẹpẹ láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026 ní London — àmì ìyípadà ìmọ̀-ẹ̀rọ quantum láti ìwádìí physics sí àwọn iṣẹ́ ilé-iṣẹ́ tó ti múra sílẹ̀"
+banner_alt: "Ìwò pẹpẹ láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026 ní London: àmì ìyípadà ìmọ̀-ẹ̀rọ quantum láti ìwádìí physics sí àwọn iṣẹ́ ilé-iṣẹ́ tó ti múra sílẹ̀"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Àwọn àyọkà ìgbìmọ̀ olórí láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026 — ìfowó $1.3B, àwọn ìtolẹ̀sẹẹsẹ híbíríìdì aláìní àbámọ̀, ìjẹ́pàtàkì ìṣíkiri cryptography post-quantum, ìṣòwò ìmọ̀ quantum sensing, àti ìtọ́sọ́nà HSBC pé dúró-jẹ́ jẹ́ àṣìṣe láìfipá."
+description: "Àwọn àyọkà ìgbìmọ̀ olórí láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026: ìfowó $1.3B, àwọn ìtolẹ̀sẹẹsẹ híbíríìdì aláìní àbámọ̀, ìjẹ́pàtàkì ìṣíkiri cryptography post-quantum, ìṣòwò ìmọ̀ quantum sensing, àti ìtọ́sọ́nà HSBC pé dúró-jẹ́ jẹ́ àṣìṣe láìfipá."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àwọn àyọkà ìgbìmọ̀ olórí láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026 — ìfowó $1.3B, àwọn ìtolẹ̀sẹẹsẹ híbíríìdì aláìní àbámọ̀, ìjẹ́pàtàkì ìṣíkiri cryptography post-quantum, ìṣòwò ìmọ̀ quantum sensing, àti ìtọ́sọ́nà HSBC pé dúró-jẹ́ jẹ́ àṣìṣe láìfipá."
+item_description: "Àwọn àyọkà ìgbìmọ̀ olórí láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026: ìfowó $1.3B, àwọn ìtolẹ̀sẹẹsẹ híbíríìdì aláìní àbámọ̀, ìjẹ́pàtàkì ìṣíkiri cryptography post-quantum, ìṣòwò ìmọ̀ quantum sensing, àti ìtọ́sọ́nà HSBC pé dúró-jẹ́ jẹ́ àṣìṣe láìfipá."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àwọn àyọkà ìgbìmọ̀ olórí láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026 — ìfowó $1.3B, àwọn ìtolẹ̀sẹẹsẹ híbíríìdì aláìní àbámọ̀, ìjẹ́pàtàkì ìṣíkiri cryptography post-quantum, ìṣòwò ìmọ̀ quantum sensing, àti ìtọ́sọ́nà HSBC pé dúró-jẹ́ jẹ́ àṣìṣe láìfipá."
+twitter_description: "Àwọn àyọkà ìgbìmọ̀ olórí láti ìpàdé Economist Impact 5th Annual Commercialising Quantum Global 2026: ìfowó $1.3B, àwọn ìtolẹ̀sẹẹsẹ híbíríìdì aláìní àbámọ̀, ìjẹ́pàtàkì ìṣíkiri cryptography post-quantum, ìṣòwò ìmọ̀ quantum sensing, àti ìtọ́sọ́nà HSBC pé dúró-jẹ́ jẹ́ àṣìṣe láìfipá."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr Intallura jiyàn pé ìlànà "dúró kí o sì wo" tó wọ́pọ̀ láàár
 
 - **ROI àkókò-kúkúrú jẹ́ òdodo.** Nínú ìdánwò empirical, HSBC ti ré ọ̀nà mọ́dẹ̀lì tó ń ṣiṣẹ́ báyìí ní ìṣelọ́jà kọjá, ó so iṣẹ́ quantum pọ̀ mọ́ àwọn apá mìíràn ti ilé-iṣẹ́ náà, ó lo quantum láti mú àwọn ìbáṣepọ̀ pẹ̀lú àwọn oníbàárà tó tóbi jùlọ rẹ̀ jíjìn sí i, ó sì fa iṣẹ́ tuntun pàtàkì wá sí **HSBC Innovation Banking**.
 - **Quantum jẹ́ ìbẹ̀rẹ̀ ìṣíkiri tó gùn.** Kíkọ́ agbára, ìṣètò ìlànà, mímú ìnáwó dìde, àti ṣíṣe àwọn yíká ìdánwò nínú àjọṣe tí a ń ṣàkóso ní lílá kìí ṣe iṣẹ́ kúkúrú. A gbọ́dọ̀ ṣe ìdánwò àti ṣàtúnṣe àwọn ìṣiṣẹ́ ní àtìnúdá fún ìmọ̀-ẹ̀rọ náà.
-- **Quantum jẹ́ ecosystem.** Kò sí ẹ̀rọ́ kan tó lè dé ibẹ̀ nìkan. Gbogbo ìwé ìwádìí, POC, àti pilot tí HSBC ti ṣe ti wà nínú ìfọwọ́sowọ́pọ̀ pẹ́kípẹ́kí pẹ̀lú olùpèsè quantum — ní àwọn ìṣẹ̀lẹ̀ kan, ìfọwọ́sowọ́pọ̀ ń lọ títí dé academia, àwọn olùṣàkóso, àti ìjọba.
+- **Quantum jẹ́ ecosystem.** Kò sí ẹ̀rọ́ kan tó lè dé ibẹ̀ nìkan. Gbogbo ìwé ìwádìí, POC, àti pilot tí HSBC ti ṣe ti wà nínú ìfọwọ́sowọ́pọ̀ pẹ́kípẹ́kí pẹ̀lú olùpèsè quantum: ní àwọn ìṣẹ̀lẹ̀ kan, ìfọwọ́sowọ́pọ̀ ń lọ títí dé academia, àwọn olùṣàkóso, àti ìjọba.
 
 **Ìtọ́sọ́nà ìgbìmọ̀ olórí ìkẹyìn:** *"Agbára tí ìwọ yóò nílò ní ọjọ́ àkọ́kọ́ ti fault tolerance ni agbára tí ìwọ ń kọ́ báyìí."*
 
@@ -228,7 +228,7 @@ Láti yí àwọn ìmọ̀ ìpàdé Commercialising Quantum Global 2026 padà s�
 ## 07. Àwọn Ìbéèrè Tí A Sábà Béèrè
 
 **Kí ni "harvest now, decrypt later" (SNDL), kí sì ni ìdí tí ó fi ṣe pàtàkì lónìí?**
-SNDL ni ìṣe ìmúmọ́ àti pípamọ́ dátà tí a fi ìpamọ́ ránṣẹ́ lónìí, pẹ̀lú èrò láti pa á lóhùn nígbà tí àwọn kọ̀ǹpútà quantum tó tó cryptographically bá wà lárọ̀ọ́wọ́tó. A ti ń fojú àwọn dátà oníṣẹ́jú-pípẹ́ tó dìmú — àwọn ohun-ìní amọ̀, àwọn àkọsílẹ̀ oníbàárà, àwọn ìbáraẹnusọ̀rọ̀ ìjọba — báyìí. Ìṣíkiri sí NIST ML-KEM jẹ́ ìpinnu fiduciary tí ìgbìmọ̀ olórí kò lè dáwọ́ dúró sí.
+SNDL ni ìṣe ìmúmọ́ àti pípamọ́ dátà tí a fi ìpamọ́ ránṣẹ́ lónìí, pẹ̀lú èrò láti pa á lóhùn nígbà tí àwọn kọ̀ǹpútà quantum tó tó cryptographically bá wà lárọ̀ọ́wọ́tó. A ti ń fojú àwọn dátà oníṣẹ́jú-pípẹ́ tó dìmú (àwọn ohun-ìní amọ̀, àwọn àkọsílẹ̀ oníbàárà, àwọn ìbáraẹnusọ̀rọ̀ ìjọba) báyìí. Ìṣíkiri sí NIST ML-KEM jẹ́ ìpinnu fiduciary tí ìgbìmọ̀ olórí kò lè dáwọ́ dúró sí.
 
 **Kí ló dé tí quantum sensing fi jẹ́ ìgbì ìṣòwò àkọ́kọ́ dípò ìṣirò?**
 Àwọn ohun èlò quantum sensing ń wọn àwọn dúró-ṣinṣin ti ara pẹ̀lú pípé sub-atomic, wọn kò sì nílò ohun èlò fault-tolerant tí ìṣirò quantum nílò. Àwọn agogo quantum, gravimeter, àti ohun èlò ìmọ̀ inertial ti wà ní pilot deployment fún ìrìnnà aláìní GPS, àwọn ètò agbára tó dúró ṣinṣin, àti àwọn ìbáraẹnusọ̀rọ̀ òfuurufú jíjìn.

@@ -11,13 +11,13 @@ keywords: "Kwantumalgoritme, rooster-gebaseerde cryptografie, post-kwantum, NIST
 ---
 ## Executive Summary
 
-Deze Artikel beleuchtet de Arbeit van [**Yilei Chen ⧉**][00], de een `kwantumalgoritme met polynomieller Laufzeit` ontwikkeld heeft, de de Härte des mathematischen probleems **Learning With Errors (LWE)** — een gongeveerleggenden uitdaging de rooster-gebaseerde cryptografie — erheblich beeinflussen könnte.
+Deze Artikel beleuchtet de Arbeit van [**Yilei Chen ⧉**][00], de een `kwantumalgoritme met polynomieller Laufzeit` ontwikkeld heeft, de de Härte des mathematischen probleems **Learning With Errors (LWE)**, een gongeveerleggenden uitdaging de rooster-gebaseerde cryptografie, erheblich beeinflussen könnte.
 
 Gitter zijn diskrete Untergruppen des n-dimensionalen euklidischen Raums, de in modernen kryptographischen procedure een doorslaggevende Rolle spielen. Het LWE-probleem bestaat darin, een geheimen Vektor anhand een Menge approximativer linearer Gleichungen tot finden, en vormt een Eckpfeiler vieler post-kwantum-cryptografieprotokolle.
 
 ## Chens kwantumalgoritme met polynomieller Laufzeit
 
-Chens Algorithmus biedt een oplossing voor het `decisional shortest vector problem (GapSVP)` en het `shortest independent vector problem (SIVP)` voor Gitter beliebiger Dimension. Hij erreicht dies met polynomieller Zeitkomplexität — een erhebliche Verbeterung gegenüber früheren oplossingen.
+Chens Algorithmus biedt een oplossing voor het `decisional shortest vector problem (GapSVP)` en het `shortest independent vector problem (SIVP)` voor Gitter beliebiger Dimension. Hij erreicht dies met polynomieller Zeitkomplexität: een erhebliche Verbeterung gegenüber früheren oplossingen.
 
 De centralen innovaties zijner Arbeit umfassen:
 
@@ -27,15 +27,15 @@ De centralen innovaties zijner Arbeit umfassen:
 
 ## Einführung in Gitterprobleme en haar Bedeutung in de cryptografie
 
-Gitterprobleme befassen sich met de Untersuchung mathematischer Strukturen — sogenannter Gitter —, de diskrete Untergruppen des n-dimensionalen euklidischen Raums zijn. Deze probleeme hebben in de cryptografie vanwege haar angenommenen Widpasandsfähigkeit tegen kwantumangriffe erhebliche Aufmerksamkeit erlangt.
+Gitterprobleme befassen sich met de Untersuchung mathematischer Strukturen, sogenannter Gitter, de diskrete Untergruppen des n-dimensionalen euklidischen Raums zijn. Deze probleeme hebben in de cryptografie vanwege haar angenommenen Widpasandsfähigkeit tegen kwantumangriffe erhebliche Aufmerksamkeit erlangt.
 
 Het bedeutendste Gitterproblem is het van Oded Regev ingevoerde [**Learning With Errors (LWE)-probleem ⧉**][01]. LWE is een berechenbares probleem, bij de een geheimer Vektor uit een Menge approximativer linearer Gleichungen ermittelt worden moet.
 
-Viele moderne kryptographische procedure — ongeveer Regevs Kryptosystem en de Frodo-sleutelaustausch — gründen haar beveiliging op de Schwierigkeit, het LWE-probleem tot lösen.
+Viele moderne kryptographische procedure, ongeveer Regevs Kryptosystem en de Frodo-sleutelaustausch, gründen haar beveiliging op de Schwierigkeit, het LWE-probleem tot lösen.
 
 ## Klassische Algorithmen voor Gitterprobleme en haar Grenzen
 
-Klassische Algorithmen tot oplossing van Gitterproblemen, zoals de **Lenstra-Lenstra-Lovász (LLL)-Algorithmus** en zijne Varianten, werden in de cryptografie umfassend untersucht. Deze Algorithmen stoßen echter hinsichtlich de Rechenkomplexität aan erhebliche Grenzen — insbesondere met zunehmender Gitterdimension.
+Klassische Algorithmen tot oplossing van Gitterproblemen, zoals de **Lenstra-Lenstra-Lovász (LLL)-Algorithmus** en zijne Varianten, werden in de cryptografie umfassend untersucht. Deze Algorithmen stoßen echter hinsichtlich de Rechenkomplexität aan erhebliche Grenzen: insbesondere met zunehmender Gitterdimension.
 
 Bekannte klassische Algorithmen tot oplossing des LWE-probleems hängen exponentiell van de Anzahl de Variablen ab, was ze voor hoogdimensionale Gitter unpraktikabel macht. Deze Komplexitätsbarriere is een centraler beveiligingsfaktor voor LWE-basierte kryptographische procedure.
 
@@ -43,7 +43,7 @@ Bekannte klassische Algorithmen tot oplossing des LWE-probleems hängen exponent
 
 Vor Chens Arbeit hebben mehrere Forscher het Potenzial van kwantumalgoritmen tot oplossing des LWE-probleems untersucht.
 
-Oded Regev heeft succesvol een kwantumreduktion van `GapSVP` op `LWE` ontwikkeld. Es is echter tot beachten, dat deze Reduktion een kwantumorakel tot oplossing van GapSVP vereist — dessen Existenz nog niet nachgewiesen is.
+Oded Regev heeft succesvol een kwantumreduktion van `GapSVP` op `LWE` ontwikkeld. Es is echter tot beachten, dat deze Reduktion een kwantumorakel tot oplossing van GapSVP vereist: dessen Existenz nog niet nachgewiesen is.
 
 Kuperberg ontwikkelde [**een kwantumalgoritme tot oplossing van LWE met subexponentiellem Approximationsfaktor ⧉**][02]. Deze algorithmischen Ansätze stützten sich echter ofwel op unbewiesene Annahmen of wiesen een geringere Rechengeschwindigkeit op. Im Gegensatz dazu biedt Chens Algorithmus een oplossing in polynomieller Zeit, zonder een kwantumorakel tot vereisen.
 

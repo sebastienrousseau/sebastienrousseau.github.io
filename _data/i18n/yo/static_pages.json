@@ -1,73 +1,73 @@
 {
   "suite": {
-    "title": "Àkójọ sọ́fítíwé AI ilé-iṣẹ́ fún ilé-ìfowópamọ́ àti sísan owó — Sebastien Rousseau",
+    "title": "Àkójọ sọ́fítíwé AI ilé-iṣẹ́ fún ilé-ìfowópamọ́ àti sísan owó · Sebastien Rousseau",
     "subtitle": "Àkójọ sọ́fítíwé AI ilé-iṣẹ́ fún ilé-ìfowópamọ́ àti sísan owó láti ọwọ́ Sebastien Rousseau.",
     "description": "Àkójọ sọ́fítíwé AI ilé-iṣẹ́ fún ilé-ìfowópamọ́ àti sísan owó láti ọwọ́ Sebastien Rousseau. Ṣàwárí ISO 20022 MCP Suite: àwọn irinṣẹ́ tí a ti fọwọ́ sí fún àwọn aṣojú AI lórí ètò tirẹ.",
     "keywords": "sọ́fítíwé banki AI, àkójọ sọ́fítíwé ìsanwó, ISO 20022 MCP, olupin MCP, aṣojú AI banki"
   },
   "research": {
-    "title": "Ìwádìí ISO 20022, àwọn ìwé funfun àti ìtúpalẹ̀ ìmọ̀-ẹ̀rọ — Sebastien Rousseau",
+    "title": "Ìwádìí ISO 20022, àwọn ìwé funfun àti ìtúpalẹ̀ ìmọ̀-ẹ̀rọ · Sebastien Rousseau",
     "subtitle": "Ìwádìí ISO 20022, àwọn ìwé funfun àti ìtúpalẹ̀ ìmọ̀-ẹ̀rọ lórí AI nínú banki, ètò ìsanwó àti cryptography lẹ́yìn kuatomu, láti ọwọ́ Sebastien Rousseau.",
     "description": "Ìwádìí ISO 20022, àwọn ìwé funfun àti ìtúpalẹ̀ ìmọ̀-ẹ̀rọ lórí AI nínú banki, ètò ìsanwó àti cryptography lẹ́yìn kuatomu, láti ọwọ́ Sebastien Rousseau.",
     "keywords": "ìwádìí ISO 20022, ìwé funfun, ìtúpalẹ̀ ìmọ̀-ẹ̀rọ, ìwádìí AI banki, cryptography lẹ́yìn kuatomu"
   },
   "library": {
-    "title": "Ilé ìkàwé olùdàgbàsókè: àwọn kókó báńkì, orísun ṣíṣí àti àkójọpọ̀ — Sebastien Rousseau",
+    "title": "Ilé ìkàwé olùdàgbàsókè: àwọn kókó báńkì, orísun ṣíṣí àti àkójọpọ̀ · Sebastien Rousseau",
     "subtitle": "Ilé ìkàwé olùdàgbàsókè ti Sebastien Rousseau: àwọn kókó báńkì tí a yàn, àwọn iṣẹ́ orísun ṣíṣí àti àwọn àkójọpọ̀ fídíò lórí AI báńkì, ìsanwó ISO 20022 àti ààbò post-quantum.",
     "description": "Ilé ìkàwé olùdàgbàsókè ti Sebastien Rousseau: àwọn kókó báńkì tí a yàn, àwọn iṣẹ́ orísun ṣíṣí àti àwọn àkójọpọ̀ fídíò lórí AI báńkì, ìsanwó ISO 20022 àti ààbò post-quantum.",
     "keywords": "ilé ìkàwé olùdàgbàsókè, àwọn kókó báńkì, àkójọpọ̀, orísun ṣíṣí, ISO 20022"
   },
-  "_comment": "Yorùbá (yo) static-page metadata — DRAFT pending native review.",
+  "_comment": "Yorùbá (yo) static-page metadata: DRAFT pending native review.",
   "404": {
-    "title": "404 — Sebastien Rousseau",
+    "title": "404 · Sebastien Rousseau",
     "subtitle": "A kò rí ojú-ìwé náà.",
     "description": "A kò rí ojú-ìwé tí o béèrè fún, tàbí kò sí mọ́.",
     "keywords": "404, a kò rí ojú-ìwé"
   },
   "about": {
-    "title": "Nípa mi — Sebastien Rousseau",
+    "title": "Nípa mi · Sebastien Rousseau",
     "subtitle": "Ń ṣe àgbékalẹ̀ ọjọ́ iwájú báńkì àti àwọn iṣẹ́ ìnáwó nípasẹ̀ ìsopọ̀ ọgbọ́n-ètò ti AI, kírípítógíráfì lẹ́yìn-kuántọ́mù àti ìmọ̀-ẹ̀rọ blockchain.",
     "description": "Sebastien Rousseau, olùdarí àgbà nínú ìsanwó àti iṣẹ́ ìnáwó: AI ìlò, ìṣílọ ISO 20022, kírípítógíráfì lẹ́yìn-kuántọ́mù, ìyípadà ìpìlẹ̀ àwọn ìsanwó ńlá.",
     "keywords": "Sebastien Rousseau, ìtàn ìgbésí ayé, báńkì, ìsanwó, AI, ISO 20022, kírípítógíráfì lẹ́yìn-kuántọ́mù, HSBC, PayPal, Barclays"
   },
   "accessibility": {
-    "title": "Ìráyèsí — Sebastien Rousseau",
+    "title": "Ìráyèsí · Sebastien Rousseau",
     "subtitle": "A pinnu láti rí i pé àwọn ènìyàn tí ó ní àìlera lè lo ojú-òpó yìí.",
     "description": "Ọ̀rọ̀ nípa ìráyèsí: ìbámu WCAG 2.2 AA, àwọn ìlànà ìfisínú, èsì àti àwọn ọ̀nà ìbánisọ̀rọ̀ láti ròyìn ìṣòro.",
     "keywords": "ìráyèsí, WCAG, ìbámu, ìfisínú oníńọ́mbà, àyẹ̀wò"
   },
   "contact": {
-    "title": "Ìbánisọ̀rọ̀ — Sebastien Rousseau",
+    "title": "Ìbánisọ̀rọ̀ · Sebastien Rousseau",
     "subtitle": "Ṣé o ní ìbéèrè tàbí o nílò ìmọ̀ràn? Kàn sí mi.",
     "description": "Kàn sí Sebastien Rousseau fún ìmọ̀ràn lórí ìyípadà ìsanwó, ìṣílọ ISO 20022 tàbí ètò lẹ́yìn-kuántọ́mù.",
     "keywords": "ìbánisọ̀rọ̀, ìmọ̀ràn, ìsanwó, ISO 20022, kírípítógíráfì lẹ́yìn-kuántọ́mù"
   },
   "made-with-static-site-generator": {
-    "title": "Tí a fi Static Site Generator ṣe — Sebastien Rousseau",
+    "title": "Tí a fi Static Site Generator ṣe · Sebastien Rousseau",
     "subtitle": "Ṣàwárí static site generator ìran tuntun.",
     "description": "A fi Static Site Generator ṣe ojú-òpó yìí, static site generator yíyára tí a kọ ní Rust.",
     "keywords": "Static Site Generator, static site generator, Rust, iṣẹ́ ṣíṣe"
   },
   "offline": {
-    "title": "Kò sí lórí ayélujára — Sebastien Rousseau",
+    "title": "Kò sí lórí ayélujára · Sebastien Rousseau",
     "subtitle": "Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì tún gbìyànjú.",
     "description": "O kò sí lórí ayélujára. Jọ̀wọ́ tún sopọ̀ láti wo àkóónú náà.",
     "keywords": "kò sí lórí ayélujára, PWA"
   },
   "papers": {
-    "title": "Àwọn ìwé — Sebastien Rousseau",
+    "title": "Àwọn ìwé · Sebastien Rousseau",
     "subtitle": "Àwọn ìwé funfun ilé-iṣẹ́ àti ìwádìí ìlò fún àwọn olórí àgbà nínú ìsanwó àti ààbò.",
     "description": "Àwọn àpilẹ̀kọ, ìròyìn àti ìtẹ̀jáde láti ọwọ́ Sebastien Rousseau lórí AI, ìsanwó ISO 20022 àti kírípítógíráfì lẹ́yìn-kuántọ́mù.",
     "keywords": "àwọn ìwé, ìtẹ̀jáde, ìròyìn, ìwádìí, ISO 20022, AI, kírípítógíráfì lẹ́yìn-kuántọ́mù"
   },
   "playlists": {
-    "title": "Àkójọ orin 39 fún ìdojúkọ àti iṣẹ́ jíjìn — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house àti àwọn ìlù Ìwọ̀ Oòrùn Áfíríkà — orin tí ó lé ní 1,700 nínú àkójọ orin 39, lọ́fẹ̀ẹ́ lórí Spotify àti Apple Music.",
+    "title": "Àkójọ orin 39 fún ìdojúkọ àti iṣẹ́ jíjìn · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house àti àwọn ìlù Ìwọ̀ Oòrùn Áfíríkà: orin tí ó lé ní 1,700 nínú àkójọ orin 39, lọ́fẹ̀ẹ́ lórí Spotify àti Apple Music.",
     "description": "Àkójọ orin 39 tí a kọ́ pẹ̀lú ọwọ́ fún ìdojúkọ àti iṣẹ́ jíjìn: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi àti afrobeat. Orin tí ó lé ní 1,700, lọ́fẹ̀ẹ́ lórí Spotify àti Apple Music.",
     "keywords": "àkójọ orin ìdojúkọ, orin iṣẹ́ jíjìn, àkójọ orin iṣẹ́, àkójọ orin ìkẹ́kọ̀ọ́, àkójọ neo soul, àkójọ nu jazz, àkójọ jazz funk, àkójọ boom bap, àkójọ jazz rap, àkójọ French touch, àkójọ deep house, lo-fi fún ìkẹ́kọ̀ọ́, àkójọ afrobeat, àkójọ disco house, àkójọ downtempo, àkójọ trip-hop, àkójọ orin Spotify, àkójọ orin Apple Music, àkójọ orin àyànfẹ́, orin fún kíkọ kóòdù"
   },
   "privacy": {
-    "title": "Ìlànà ìpamọ́ — Sebastien Rousseau",
+    "title": "Ìlànà ìpamọ́ · Sebastien Rousseau",
     "subtitle": "Ìpamọ́ rẹ ṣe pàtàkì.",
     "description": "Irú dátà ara ẹni tí ojú-òpó yìí ń ṣàkóso, ìdí rẹ̀, ẹni tó ń ṣàkóso rẹ̀ fún wa, bí ó ṣe pẹ́ tó tí a ń tọ́jú rẹ̀, àti ẹ̀tọ́ yín lábẹ́ UK GDPR, títí kan fífi ẹ̀sùn sùn sí ICO.",
     "keywords": "ìkéde ìpamọ́, UK GDPR, PECR, fọ́ọ̀mù ìkànsí, Formspree, reCAPTCHA, oǹkà aláìlórúkọ, kúkì, ibi ìpamọ́ aṣàwákiri, ẹ̀tọ́ dátà, Information Commissioner's Office"
@@ -79,25 +79,25 @@
     "keywords": "àwọn iṣẹ́ àkànṣe orísun ṣíṣí, Python, Rust, ìsanwó, ISO 20022, kírípítógíráfì lẹ́yìn-kuántọ́mù"
   },
   "tags": {
-    "title": "Àwọn àmì — Sebastien Rousseau",
+    "title": "Àwọn àmì · Sebastien Rousseau",
     "subtitle": "Ṣàwárí ojú-òpó nípa kókó: AI, ìsanwó, kírípítógíráfì lẹ́yìn-kuántọ́mù, orísun ṣíṣí.",
     "description": "Ṣàwárí àwọn àpilẹ̀kọ nípa àmì: AI, ISO 20022, blockchain, kírípítógíráfì lẹ́yìn-kuántọ́mù àti bẹ́ẹ̀ bẹ́ẹ̀ lọ.",
     "keywords": "àwọn àmì, ṣàwárí nípa kókó"
   },
   "terms": {
-    "title": "Àwọn òfin ìlò — Sebastien Rousseau",
+    "title": "Àwọn òfin ìlò · Sebastien Rousseau",
     "subtitle": "Àwọn òfin gbogbogbò fún lílo ojú-òpó yìí.",
     "description": "Àwọn òfin gbogbogbò fún lílo sebastienrousseau.com: ìwé-àṣẹ àkóónú, ìdíwọ́, àmì-òwò àti agbègbè òfin.",
     "keywords": "àwọn òfin, ìkìlọ̀ òfin, ìwé-àṣẹ, ẹ̀tọ́ àdàkọ"
   },
   "thanks": {
-    "title": "Ẹ ṣé — Sebastien Rousseau",
+    "title": "Ẹ ṣé · Sebastien Rousseau",
     "subtitle": "Ẹ ṣé fún kíkàn sí mi!",
     "description": "Ẹ ṣé fún ìránṣẹ́ rẹ. Èmi yóò dáhùn láìpẹ́.",
     "keywords": "ẹ ṣé"
   },
   "topics": {
-    "title": "Àwọn Kókó — Sebastien Rousseau",
+    "title": "Àwọn Kókó · Sebastien Rousseau",
     "subtitle": "Àwọn àpilẹ̀kọ lórí AI, cryptography lẹ́yìn-kúáńtọ̀mù, ISO 20022 àti ọjọ́ iwájú ìsanwó.",
     "description": "Ṣàwárí àwọn ìtúpalẹ̀ nípa àkòrí: AI tí a ń lò, ìsanwó ISO 20022, cryptography lẹ́yìn-kúáńtọ̀mù, àti ìyípadà àwọn ìsanwó ńláńlá.",
     "keywords": "àwọn kókó, àkòrí, AI, ìsanwó, ISO 20022, cryptography lẹ́yìn-kúáńtọ̀mù"

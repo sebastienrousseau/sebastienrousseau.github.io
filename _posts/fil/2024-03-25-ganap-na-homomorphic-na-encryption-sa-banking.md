@@ -12,7 +12,7 @@ keywords: "FHE, ganap na homomorphic na encryption, kriptograpiya, sala-sala, Cr
 ---
 ## Ang ganap na homomorphic na encryption (FHE) sa panahong quantum ng banking
 
-Nangangako ang **ganap na homomorphic na encryption (FHE — Fully Homomorphic Encryption)** na muling bigyang-kahulugan ang seguridad ng datos sa sektor ng banking at sa industriyang pinansiyal. At sa pagbibigay-kakayahan ng pagsasagawa ng kalkulasyon sa naka-encrypt na datos, pinagsasanggalang ng FHE ang pagkapribado laban sa tradisyunal at sa kuwantum na banta nang sabay.
+Nangangako ang **ganap na homomorphic na encryption (FHE: Fully Homomorphic Encryption)** na muling bigyang-kahulugan ang seguridad ng datos sa sektor ng banking at sa industriyang pinansiyal. At sa pagbibigay-kakayahan ng pagsasagawa ng kalkulasyon sa naka-encrypt na datos, pinagsasanggalang ng FHE ang pagkapribado laban sa tradisyunal at sa kuwantum na banta nang sabay.
 
 ## Panimula
 

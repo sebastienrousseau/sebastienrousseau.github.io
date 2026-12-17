@@ -61,3 +61,27 @@ def test_an_empty_sitemap_is_a_failure_not_a_pass(tmp_path) -> None:
     repos = tmp_path / "repos.txt"
     repos.write_text("x\n", encoding="utf-8")
     assert cps.main(["--repos", str(repos), "--sitemap", str(sitemap)]) == 1
+
+
+INDEX = """<sitemapindex>
+<sitemap><loc>https://sebastienrousseau.com/sitemaps/en-pages.xml</loc></sitemap>
+<sitemap><loc>https://sebastienrousseau.com/news-sitemap.xml</loc></sitemap>
+</sitemapindex>"""
+
+
+def test_a_sitemap_index_contributes_no_paths() -> None:
+    assert cps.top_level_paths(INDEX) == set()
+
+
+def test_main_reads_the_index_children(tmp_path) -> None:
+    index = tmp_path / "sitemap.xml"
+    index.write_text(INDEX, encoding="utf-8")
+    child = tmp_path / "en-pages.xml"
+    child.write_text(SITEMAP, encoding="utf-8")
+    repos = tmp_path / "repos.txt"
+    repos.write_text("iso20022-mcp\nsitemaps\n", encoding="utf-8")
+    assert cps.main(["--repos", str(repos), "--sitemap", str(index)]) == 1, "index alone: no paths"
+    args = ["--repos", str(repos), "--sitemap", str(index), "--sitemap", str(child)]
+    assert cps.main(args) == 1
+    repos.write_text("sitemaps\n", encoding="utf-8")
+    assert cps.main(args) == 0, "the index's own /sitemaps/ path is not a published page"

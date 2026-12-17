@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Con PSD2 bastava un'API. Con FiDA si entra in un mercato.
 
-**Con PSD2 una banca poteva conformarsi da sola.** Costruire l'endpoint, pubblicare le specifiche, rispettare l'obiettivo di disponibilità, fine. La proposta della Commissione europea sul Financial Data Access toglierebbe questa opzione. La conformità passerebbe attraverso un Financial Data Sharing Scheme — uno schema di condivisione dei dati finanziari, cioè un accordo quadro negoziato fra detentori dei dati, utenti dei dati e rappresentanti dei clienti — e nessun istituto può costituirne uno da solo. Il lavoro tecnico è la metà più piccola. La metà più grande è una negoziazione commerciale su ambito, standard, responsabilità e prezzo, ed è in corso adesso, mentre gran parte delle banche aspetta un testo definitivo.
+**Con PSD2 una banca poteva conformarsi da sola.** Costruire l'endpoint, pubblicare le specifiche, rispettare l'obiettivo di disponibilità, fine. La proposta della Commissione europea sul Financial Data Access toglierebbe questa opzione. La conformità passerebbe attraverso un Financial Data Sharing Scheme (uno schema di condivisione dei dati finanziari, cioè un accordo quadro negoziato fra detentori dei dati, utenti dei dati e rappresentanti dei clienti) e nessun istituto può costituirne uno da solo. Il lavoro tecnico è la metà più piccola. La metà più grande è una negoziazione commerciale su ambito, standard, responsabilità e prezzo, ed è in corso adesso, mentre gran parte delle banche aspetta un testo definitivo.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
-<p class="post-lead-tldr"><strong>In sintesi.</strong> FiDA non è PSD2 con più endpoint. Tre rotture strutturali cambierebbero il significato stesso della conformità: l'accesso sarebbe governato da uno schema a cui aderire, non da un'interfaccia costruita da soli; i detentori dei dati potrebbero chiedere un compenso ragionevole, quindi l'accesso diventerebbe un prodotto a pagamento invece di un obbligo gratuito; e l'ambito arriverebbe a mutui, risparmio, investimenti, pensioni e assicurazione danni — i prodotti su cui le banche guadagnano davvero. Il testo è ancora in trilogo, ma gli schemi che definiranno gli standard si stanno progettando adesso, ed è lì che sta la leva.</p>
+<p class="post-lead-tldr"><strong>In sintesi.</strong> FiDA non è PSD2 con più endpoint. Tre rotture strutturali cambierebbero il significato stesso della conformità: l'accesso sarebbe governato da uno schema a cui aderire, non da un'interfaccia costruita da soli; i detentori dei dati potrebbero chiedere un compenso ragionevole, quindi l'accesso diventerebbe un prodotto a pagamento invece di un obbligo gratuito; e l'ambito arriverebbe a mutui, risparmio, investimenti, pensioni e assicurazione danni: i prodotti su cui le banche guadagnano davvero. Il testo è ancora in trilogo, ma gli schemi che definiranno gli standard si stanno progettando adesso, ed è lì che sta la leva.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Non ci si può conformare unilateralmente.</strong> Uno schema di condivisione dei dati finanziari è un accordo quadro multilaterale che copre standard, requisiti di interfaccia, ripartizione della responsabilità e risoluzione delle controversie. L'adesione è la via della conformità.</li>
   <li><strong>L'accesso ai dati acquista un prezzo.</strong> A differenza dell'accesso gratuito ai conti di pagamento previsto da PSD2, la proposta consentirebbe ai detentori dei dati un compenso ragionevole legato al costo della messa a disposizione. È una capacità di pricing che gran parte delle banche non possiede.</li>
-  <li><strong>L'ambito arriva ai prodotti redditizi.</strong> Mutui, prestiti, risparmio, investimenti, cripto-attività, pensioni e assicurazione danni — non solo il conto corrente.</li>
+  <li><strong>L'ambito arriva ai prodotti redditizi.</strong> Mutui, prestiti, risparmio, investimenti, cripto-attività, pensioni e assicurazione danni: non solo il conto corrente.</li>
   <li><strong>Il testo non è definitivo, ed è proprio questo il punto.</strong> FiDA ha rischiato di essere ritirata all'inizio del 2025 ed è sopravvissuta. Resta in trilogo, e i rulebook degli schemi si stanno redigendo in parallelo da parte di chi si presenta al tavolo.</li>
 </ul>
 <p class="post-lead-related"><strong>Letture correlate:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Il Payments Forward Plan del Regno Unito nel 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 dopo la migrazione: trasformare i dati di pagamento in prodotti bancari</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Qualsiasi strategia costruita su FiDA deve partire da una dichiarazione onesta su dove si trovi davvero il dossier.
 
-La Commissione l'ha proposta nel **giugno 2023**, insieme al pacchetto sui pagamenti che porta PSD3 e il Payment Services Regulation. All'inizio del 2025 una bozza trapelata del programma di lavoro della Commissione lasciava intendere un possibile ritiro di FiDA — allora riportato come risposta alle preoccupazioni sull'onere per gli istituti finanziari dell'UE. Il programma di lavoro definitivo l'ha mantenuta fra le proposte pendenti e il negoziato è proseguito. È passata per il trilogo e le istituzioni lavorano verso un accordo politico, con obblighi che dovrebbero entrare in vigore per fasi dopo l'adozione, man mano che gli schemi vengono costituiti.
+La Commissione l'ha proposta nel **giugno 2023**, insieme al pacchetto sui pagamenti che porta PSD3 e il Payment Services Regulation. All'inizio del 2025 una bozza trapelata del programma di lavoro della Commissione lasciava intendere un possibile ritiro di FiDA: allora riportato come risposta alle preoccupazioni sull'onere per gli istituti finanziari dell'UE. Il programma di lavoro definitivo l'ha mantenuta fra le proposte pendenti e il negoziato è proseguito. È passata per il trilogo e le istituzioni lavorano verso un accordo politico, con obblighi che dovrebbero entrare in vigore per fasi dopo l'adozione, man mano che gli schemi vengono costituiti.
 
 Da questa storia discendono due conseguenze, e tirano in direzioni opposte.
 
 La proposta è **politicamente sopravvissuta ma non politicamente sicura**: un programma che dia per scontato che il testo attuale arrivi immutato è esposto. Ambito, tempistiche e meccanismo del compenso sono esattamente le disposizioni che si muovono in trilogo.
 
-Allo stesso tempo, le parti con maggiori probabilità di sopravvivere sono quelle **strutturali** — governance basata sugli schemi, cruscotti delle autorizzazioni, compenso in linea di principio — perché sono l'architettura della proposta e non i suoi parametri. Sono anche le parti con i tempi di realizzazione più lunghi.
+Allo stesso tempo, le parti con maggiori probabilità di sopravvivere sono quelle **strutturali** (governance basata sugli schemi, cruscotti delle autorizzazioni, compenso in linea di principio) perché sono l'architettura della proposta e non i suoi parametri. Sono anche le parti con i tempi di realizzazione più lunghi.
 
 La postura corretta non è quindi né "aspettare il testo definitivo" né "costruire sulla bozza attuale". È costruire le capacità che ogni versione plausibile richiederebbe, ed essere presenti dove si decidono i parametri.
 
@@ -154,7 +154,7 @@ Leggete quell'elenco come un registro dei rischi e l'implicazione è scomoda. Qu
 
 PSD2 obbliga le banche a cedere gratuitamente l'accesso ai conti di pagamento. La proposta FiDA assume una posizione diversa: i detentori dei dati potrebbero chiedere agli utenti dei dati un **compenso ragionevole**, legato al costo della messa a disposizione dei dati, secondo una metodologia obiettiva, trasparente e non discriminatoria.
 
-Quel solo cambiamento convertirebbe un obbligo in qualcosa di più vicino a una linea di prodotto regolamentata — e richiede una capacità che quasi nessuna banca ha mai dovuto sviluppare.
+Quel solo cambiamento convertirebbe un obbligo in qualcosa di più vicino a una linea di prodotto regolamentata: e richiede una capacità che quasi nessuna banca ha mai dovuto sviluppare.
 
 ### Tabella 2: a che cosa deve rispondere una posizione difendibile sul compenso
 
@@ -179,7 +179,7 @@ Tre capacità concentrano i tempi di realizzazione, e nessuna dipende dal testo 
 
 **Normalizzazione dei dati di prodotto.** Uno schema definirà formati comuni. Quali che siano, il lavoro di mappare i dati di prodotto legacy verso *un qualsiasi* standard esterno è lo stesso lavoro, ed è la voce più pesante del piano.
 
-**Lo stato delle autorizzazioni come infrastruttura.** Un cruscotto è una vista. Sotto deve stare una registrazione durevole e verificabile di quale autorizzazione è stata concessa, da chi, su quali dati, per quanto tempo e quando è stata revocata — interrogabile in tempo reale da ogni sistema che serve una richiesta. Gli istituti che costruiscono il cruscotto prima del registro delle autorizzazioni costruiscono la cosa che dovranno rifare.
+**Lo stato delle autorizzazioni come infrastruttura.** Un cruscotto è una vista. Sotto deve stare una registrazione durevole e verificabile di quale autorizzazione è stata concessa, da chi, su quali dati, per quanto tempo e quando è stata revocata: interrogabile in tempo reale da ogni sistema che serve una richiesta. Gli istituti che costruiscono il cruscotto prima del registro delle autorizzazioni costruiscono la cosa che dovranno rifare.
 
 ## Il manuale operativo
 
@@ -188,7 +188,7 @@ Tre capacità concentrano i tempi di realizzazione, e nessuna dipende dal testo 
 3. **Avviate la risoluzione dell'identità prima che l'ambito sia deciso.** Ogni versione di FiDA richiederebbe di sapere che il vostro cliente è un solo cliente. Su questo il trilogo non cambia nulla.
 4. **Costruite il registro delle autorizzazioni, non il cruscotto.** L'artefatto visibile è una settimana di lavoro front-end. La registrazione sottostante è la parte con una coda di due anni.
 5. **Inventariate i silos con onestà.** Individuate quali prodotti nell'ambito oggi non sono in grado di produrre dati strutturati e aggiornati. Quell'elenco è il vero piano di programma.
-6. **Seguite l'ambito, non i titoli.** I parametri che più probabilmente si muoveranno in trilogo — quali prodotti, quali dati, quali tempistiche — sono esattamente quelli che il vostro piano deve poter assorbire senza riprogettazione.
+6. **Seguite l'ambito, non i titoli.** I parametri che più probabilmente si muoveranno in trilogo (quali prodotti, quali dati, quali tempistiche) sono esattamente quelli che il vostro piano deve poter assorbire senza riprogettazione.
 
 PSD2 ha insegnato alle banche a trattare i dati aperti come un costo di conformità da minimizzare. Qui quell'istinto è il punto di partenza sbagliato. Quando l'accesso ha un prezzo, un ambito definito per negoziazione e copre i prodotti su cui una banca guadagna davvero, gli istituti che lo trattano come un mercato detteranno le condizioni a quelli che lo trattano come un onere.
 
@@ -207,7 +207,7 @@ Un accordo quadro fra detentori dei dati, utenti dei dati e rappresentanti dei c
 Le parti che servono a ogni versione: risoluzione dell'identità del cliente attraverso i silos di prodotto, normalizzazione dei dati di prodotto legacy verso uno standard esterno e un registro durevole delle autorizzazioni sotto il cruscotto. Nessuna di queste dipende da come si assesteranno ambito e tempistiche, e tutte e tre hanno tempi di realizzazione lunghi.
 
 **Conviene resistere a FiDA o assecondarla?**  
-Resistere a una proposta che è già sopravvissuta a un tentativo di ritiro è un cattivo uso della finestra rimasta. La domanda più produttiva è se il vostro istituto sia un detentore dei dati netto o un utente dei dati netto nei segmenti che vi interessano — perché è questo a determinare se volete la metodologia del compenso alta o bassa, e quella discussione si chiude nello schema, non a Bruxelles.
+Resistere a una proposta che è già sopravvissuta a un tentativo di ritiro è un cattivo uso della finestra rimasta. La domanda più produttiva è se il vostro istituto sia un detentore dei dati netto o un utente dei dati netto nei segmenti che vi interessano: perché è questo a determinare se volete la metodologia del compenso alta o bassa, e quella discussione si chiude nello schema, non a Bruxelles.
 
 ## Riferimenti
 

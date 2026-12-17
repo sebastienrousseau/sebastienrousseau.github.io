@@ -109,7 +109,7 @@ site_software: "Static Site Generator, Rust"
 <h2 class="book-title"><a href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf" rel="external noopener" title="Quantum-Safe Payments: Why the Payments Industry Must Act Now">Quantum-Safe Payments: Why the Payments Industry Must Act Now</a></h2>
 <p class="book-meta"><time datetime="2025-09-01">September 2025</time> &middot; <a href="https://emergingpaymentsasia.org/" rel="external noopener">Emerging Payments Association Asia (EPAA)</a></p>
 <p class="book-meta book-meta-faint">English · PDF · 18.7 MB · Free download</p>
-<p class="book-excerpt">Quantum computing threatens the cryptographic foundations of financial services. Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete, and regulators are already treating harvest-now-decrypt-later as a credible present risk. This paper, produced for the Emerging Payments Association Asia, outlines the structural threat post-quantum cryptography poses to payment infrastructure across SWIFT, real-time gross settlement (RTGS) rails and instant payment schemes, and argues for coordinated industry action — starting with cryptographic-asset inventories, PQC migration roadmaps aligned to the NIST FIPS 203/204/205 standards, and crypto-agility built into wholesale payment authentication.</p>
+<p class="book-excerpt">Quantum computing threatens the cryptographic foundations of financial services. Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete, and regulators are already treating harvest-now-decrypt-later as a credible present risk. This paper, produced for the Emerging Payments Association Asia, outlines the structural threat post-quantum cryptography poses to payment infrastructure across SWIFT, real-time gross settlement (RTGS) rails and instant payment schemes, and argues for coordinated industry action: starting with cryptographic-asset inventories, PQC migration roadmaps aligned to the NIST FIPS 203/204/205 standards, and crypto-agility built into wholesale payment authentication.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf" rel="external noopener" title="Read the white paper (PDF)">Read the white paper</a> <a class="pill ghost no-chev" href="https://emergingpaymentsasia.org/" rel="external noopener" title="Visit the Emerging Payments Association Asia">About EPAA</a></p>
 </div>
 </article>
@@ -187,7 +187,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">RESEARCH · AI</span>
 <h3><a href="/2024-03-18-advancing-ai-with-multimodal-llms-insights-from-mm1/index.html" title="Advancing AI with Multimodal LLMs: Insights from MM1">Advancing AI with Multimodal LLMs: Insights from MM1</a></h3>
 <p class="newsroom-meta"><time datetime="2024-03-18">March 18, 2024</time> &middot; Sebastien Rousseau</p>
-<p class="newsroom-excerpt">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities.</p>
+<p class="newsroom-excerpt">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities.</p>
 </div>
 </article>
 
@@ -248,7 +248,7 @@ site_software: "Static Site Generator, Rust"
 <section class="qa-list">
 <details class="qa-item">
 <summary class="qa-q">What kind of research and papers do you publish?</summary>
-<section class="qa-a"><p>Two strands sit side-by-side. <strong>Industry white papers</strong>, produced for organisations such as the <a href="https://emergingpaymentsasia.org/" rel="external noopener">Emerging Payments Association Asia</a> (EPAA), examine structural shifts to payment infrastructure — most recently the impact of cryptographically-relevant quantum computing on wholesale and real-time settlement rails. <strong>Applied research papers</strong>, published independently, share reproducible engineering work — for example, real-time speech recognition on macOS using OpenAI Whisper and Metal Performance Shaders.</p></section>
+<section class="qa-a"><p>Two strands sit side-by-side. <strong>Industry white papers</strong>, produced for organisations such as the <a href="https://emergingpaymentsasia.org/" rel="external noopener">Emerging Payments Association Asia</a> (EPAA), examine structural shifts to payment infrastructure: most recently the impact of cryptographically-relevant quantum computing on wholesale and real-time settlement rails. <strong>Applied research papers</strong>, published independently, share reproducible engineering work: for example, real-time speech recognition on macOS using OpenAI Whisper and Metal Performance Shaders.</p></section>
 </details>
 <details class="qa-item">
 <summary class="qa-q">Who is the intended audience?</summary>
@@ -264,11 +264,11 @@ site_software: "Static Site Generator, Rust"
 </details>
 <details class="qa-item">
 <summary class="qa-q">Can I commission a paper or speak at an event?</summary>
-<section class="qa-a"><p>Yes — limited, by selection. Commissioned work focuses on wholesale payments, ISO 20022 migration, post-quantum cryptography for financial services, and applied AI in banking. Speaking engagements at industry conferences, central-bank fora, and regulator round-tables are considered case-by-case. Use the <a href="/contact/index.html">contact form</a> with the brief, the audience and the timeline.</p></section>
+<section class="qa-a"><p>Yes: limited, by selection. Commissioned work focuses on wholesale payments, ISO 20022 migration, post-quantum cryptography for financial services, and applied AI in banking. Speaking engagements at industry conferences, central-bank fora, and regulator round-tables are considered case-by-case. Use the <a href="/contact/index.html">contact form</a> with the brief, the audience and the timeline.</p></section>
 </details>
 <details class="qa-item">
 <summary class="qa-q">How do I follow new publications?</summary>
-<section class="qa-a"><p>New papers and research notes are announced first through the site's <a href="/rss.xml">RSS feed</a> and the <a href="https://news.bankingonquantum.com" rel="external noopener">Banking On Quantum</a> newsletter, which covers post-quantum cryptography, central-bank policy, and the migration roadmap across major payment schemes. There is no spam — only new work.</p></section>
+<section class="qa-a"><p>New papers and research notes are announced first through the site's <a href="/rss.xml">RSS feed</a> and the <a href="https://news.bankingonquantum.com" rel="external noopener">Banking On Quantum</a> newsletter, which covers post-quantum cryptography, central-bank policy, and the migration roadmap across major payment schemes. There is no spam: only new work.</p></section>
 </details>
 </section>
 </section>

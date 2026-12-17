@@ -22,6 +22,7 @@
 
 import { existsSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
+import { sitemapPaths } from './sitemap-paths.mjs';
 
 const PATHS = [
   '/',
@@ -295,13 +296,31 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
           }
         }
         // Bands and the video's painted media run edge to edge; the video
-        // keeps its box, so its media is what must reach both edges.
-        for (const selector of ['.profile-home-story .read-as', '.profile-home-story .feat.offer', '.profile-home-story .feat-card-visual > :is(img, video)']) {
+        // keeps its box, so its media is what must reach both edges. The
+        // still and the video are checked apart: when only the still
+        // widened, it showed around a column-wide video.
+        for (const selector of ['.profile-home-story .read-as', '.profile-home-story .feat.offer', '.profile-home-story .feat-card-visual > img']) {
           const el = document.querySelector(selector);
           if (!el || !isVisible(el)) continue;
           const rect = el.getBoundingClientRect();
           if (Math.abs(rect.left) > 2.2 || Math.abs(rect.right - cw) > 2.2) {
             errs.push({ kind: 'full-bleed', selector, detail: `section=${rect.left.toFixed(1)}–${rect.right.toFixed(1)}px vs viewport=0–${cw}px` });
+          }
+        }
+        // main.js adds the video only when motion is allowed, and this gate
+        // forces reduced motion, so a probe built the way main.js builds it
+        // is laid out for one measurement and removed.
+        const videoFrame = document.querySelector('.profile-home-story .feat-card-visual[data-feature-video]');
+        if (videoFrame && isVisible(videoFrame) && getComputedStyle(videoFrame.querySelector(':scope > img') || videoFrame).display !== 'none') {
+          const probe = document.createElement('video');
+          probe.className = 'feature-video is-playing';
+          probe.style.display = 'block';
+          videoFrame.insertBefore(probe, videoFrame.querySelector('.feat-card-overlay'));
+          const rect = probe.getBoundingClientRect();
+          const still = videoFrame.querySelector(':scope > img')?.getBoundingClientRect();
+          probe.remove();
+          if (Math.abs(rect.left) > 2.2 || Math.abs(rect.right - cw) > 2.2 || (still && Math.abs(rect.height - still.height) > 2.2)) {
+            errs.push({ kind: 'full-bleed', selector: '.feat-card-visual > video.feature-video', detail: `video=${rect.left.toFixed(1)}–${rect.right.toFixed(1)}px h=${rect.height.toFixed(1)} vs viewport=0–${cw}px` });
           }
         }
         // The latest-stories rail scrolls inside the column: its box keeps
@@ -362,8 +381,13 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
           const hero = hubHero.getBoundingClientRect();
           const nav = document.querySelector('.ap-nav .wrap');
           const content = hubSelector.querySelector('.read-as-inner');
-          if (nav && hero.top - nav.getBoundingClientRect().bottom > 48) {
-            errs.push({ kind: 'hub-hero-gap', selector: '.spk-hero', detail: `space below navigation=${(hero.top - nav.getBoundingClientRect().bottom).toFixed(1)}px` });
+          // The breadcrumb trail, when the page has one, is the last thing
+          // above the hero; the gap is measured from it, not from the menu.
+          const crumbs = document.querySelector('nav.crumbs');
+          const above = crumbs && isVisible(crumbs) ? crumbs : nav;
+          const gap = above ? hero.top - above.getBoundingClientRect().bottom : 0;
+          if (above && gap > 48) {
+            errs.push({ kind: 'hub-hero-gap', selector: '.spk-hero', detail: `space below ${above === nav ? 'navigation' : 'breadcrumb'}=${gap.toFixed(1)}px` });
           }
           if (Math.abs(band.left) > 2 || Math.abs(band.right - cw) > 2 || Math.abs(band.top - hero.bottom) > 2) {
             errs.push({ kind: 'hub-selector-band', selector: '.iso20022-mcp-page .read-as', detail: `band=${band.left.toFixed(1)}–${band.right.toFixed(1)}, gap=${(band.top - hero.bottom).toFixed(1)}px` });
@@ -609,11 +633,11 @@ async function main() {
   const requestedPaths = arg('paths', '');
   let paths = requestedPaths ? requestedPaths.split(',') : PATHS;
   if (process.argv.includes('--all')) {
-    const response = await fetch(`${base}/sitemap.xml`);
-    if (!response.ok) throw new Error(`Cannot load sitemap: ${response.status}`);
-    const sitemap = await response.text();
-    const mappedPaths = [...sitemap.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/g)]
-      .map((match) => new URL(match[1].trim()).pathname);
+    const mappedPaths = await sitemapPaths(async (pathname) => {
+      const response = await fetch(`${base}${pathname}`);
+      if (!response.ok) throw new Error(`Cannot load sitemap ${pathname}: ${response.status}`);
+      return response.text();
+    });
     if (!mappedPaths.length) throw new Error('Sitemap contains no pages');
     paths = [...new Set([...PATHS, ...mappedPaths])];
   }

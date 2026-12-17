@@ -99,7 +99,7 @@ def test_missing_root_sitemap_yields_empty_set(tmp_path, monkeypatch):
 
 
 # ---------------------------------------------------------------------------
-# _is_redirect_page — bounded read
+# _is_redirect_page: bounded read
 # ---------------------------------------------------------------------------
 
 
@@ -117,7 +117,7 @@ def test_non_redirect_page_not_detected(tmp_path):
 
 def test_redirect_sniff_reads_only_the_head(tmp_path):
     """Only the first 4 KB is consulted, so a refresh buried past that
-    boundary is deliberately not treated as a redirect — and, more to the
+    boundary is deliberately not treated as a redirect, and, more to the
     point, whole pages are never pulled into memory."""
     p = tmp_path / "index.html"
     p.write_text(

@@ -8,7 +8,7 @@ entity inside it reaches structured-data consumers literally: a page named
 ``A &amp; B`` is read as those six characters, not as ``A & B``.
 
 The layouts embed ``"name":"{{title}}"`` inside the JSON block and the
-template layer fills variables HTML-escaped — right for the page, wrong here.
+template layer fills variables HTML-escaped: right for the page, wrong here.
 """
 
 from __future__ import annotations
@@ -37,7 +37,7 @@ def test_quote_entity_does_not_break_the_json() -> None:
     """The naive version of this pass is worse than the bug.
 
     Unescaping the raw block would turn ``&quot;`` into a bare quote and
-    produce ``{"n":"say "hi""}`` — invalid JSON, in the name of fixing JSON.
+    produce ``{"n":"say "hi""}``: invalid JSON, in the name of fixing JSON.
     """
     out = decode_entities_in_jsonld(WRAP.format('{"n":"say &quot;hi&quot;"}'))
     assert json.loads(_body(out))["n"] == 'say "hi"'
@@ -71,8 +71,8 @@ def test_non_jsonld_script_is_not_touched() -> None:
 # and that it decodes parsed string values only. Each early return below is
 # one of those promises. They are also the lines a happy-path test cannot
 # reach: CI runs the coverage gate pre-build, so nothing else exercises them
-# there, and the gate reported 96% on this module while a local run — where
-# a built public/ lets the smoke suite walk the same code — showed 100%.
+# there, and the gate reported 96% on this module while a local run, where
+# a built public/ lets the smoke suite walk the same code, showed 100%.
 
 
 def test_non_string_scalars_survive_unchanged():
@@ -104,7 +104,7 @@ def test_non_string_scalars_survive_unchanged():
 
 
 def test_block_without_an_ampersand_is_untouched():
-    """No `&` means nothing to decode — the block is returned byte-identical
+    """No `&` means nothing to decode: the block is returned byte-identical
     rather than re-serialised, so key order and spacing are preserved."""
     original = '{\n  "@type": "Article",\n  "name": "Plain title"\n}'
     html = WRAP.format(original)

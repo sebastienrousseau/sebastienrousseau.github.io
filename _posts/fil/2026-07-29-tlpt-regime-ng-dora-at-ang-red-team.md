@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Naging Superbisadong Supply Chain ang Red Team: Ang Tunay na Hinihingi ng TLPT Regime ng DORA
 
-**Hindi penetration testing na may dagdag na papeles ang threat-led penetration testing.** Sa pagkakabisa na ngayon ng regulatory technical standards sa ilalim ng Article 26 ng DORA sa pamamagitan ng Commission Delegated Regulation (EU) 2025/1190, naging superbisadong gawain na ang adversary simulation sa pananalapi ng Europa: may pinangalanang scope, iniaatas na cadence, akreditadong merkado ng suplay, at isang tuntuning tahimik na muling humuhubog sa buong ehersisyo — kailangang laging panlabas sa institusyong sinusubok ang threat intelligence provider. Napresyuhan na ng karamihan sa mga bangko ang test. Mas kakaunti ang nagpresyo sa supply chain na inaasahan nito ngayon.
+**Hindi penetration testing na may dagdag na papeles ang threat-led penetration testing.** Sa pagkakabisa na ngayon ng regulatory technical standards sa ilalim ng Article 26 ng DORA sa pamamagitan ng Commission Delegated Regulation (EU) 2025/1190, naging superbisadong gawain na ang adversary simulation sa pananalapi ng Europa: may pinangalanang scope, iniaatas na cadence, akreditadong merkado ng suplay, at isang tuntuning tahimik na muling humuhubog sa buong ehersisyo, kailangang laging panlabas sa institusyong sinusubok ang threat intelligence provider. Napresyuhan na ng karamihan sa mga bangko ang test. Mas kakaunti ang nagpresyo sa supply chain na inaasahan nito ngayon.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Pagtatalaga, hindi self-assessment.</strong> Kinikilala ng mga competent authority kung aling mga entidad ang dapat magsagawa ng TLPT, batay sa systemic na kahalagahan, laki at ICT risk profile. Wala rito ang mga microenterprise. Hindi ka nag-o-opt in, at hindi ka rin puwedeng tahimik na mag-opt out.</li>
   <li><strong>Ang merkado ng suplay ang hadlang.</strong> Nagtatakda ang Article 27 ng mga kinakailangan sa accreditation o pormal na code of conduct, ng independiyenteng assurance report, at ng professional indemnity insurance na sumasaklaw sa maling asal at kapabayaan. Maliit na pool iyon, at magkakasabay sa iisang tatlong-taong orasan ang bawat itinalagang entidad sa buong Unyon.</li>
-  <li><strong>Hindi kayang buhatin ng internal red team ang programa.</strong> Pinapayagan sila sa hanggang dalawa sa bawat tatlong test, batay sa pag-apruba ng superbisor at kontrol sa conflict of interest — at kailangan pa ring manggaling sa labas ng institusyon ang threat intelligence.</li>
+  <li><strong>Hindi kayang buhatin ng internal red team ang programa.</strong> Pinapayagan sila sa hanggang dalawa sa bawat tatlong test, batay sa pag-apruba ng superbisor at kontrol sa conflict of interest: at kailangan pa ring manggaling sa labas ng institusyon ang threat intelligence.</li>
   <li><strong>Nasa scope ang mga naka-outsource mong kritikal na function.</strong> Kung nakasalalay ang isang kritikal o mahalagang function sa isang ICT third-party provider, puwedeng hilahin ang provider na iyon papasok sa test. Kailangang pahintulutan ito ng kontrata bago ang usapan sa scope, hindi pagkatapos.</li>
 </ul>
 <p class="post-lead-related"><strong>Kaugnay na babasahin:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Ang Banking Resilience Index sa 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">Ang DORA, ang EU AI Act, at ang Data Sovereignty</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Buod para sa Pamunuan**
 >
 > - **Tiyak na ang regime, hindi na balangkas lamang.** Dinadagdagan ng Commission Delegated Regulation (EU) 2025/1190, na inilathala sa Official Journal noong 18 Hunyo 2025, ang DORA Article 26 ng regulatory technical standards na sumasaklaw sa scope, metodolohiya, resulta, paggamit ng panloob na tester, at kooperasyon sa superbisyon kabilang ang mutual recognition sa mga Member State.
-> - **Ang TIBER-EU ang pundasyon.** Nakatayo ang regime sa European framework para sa threat intelligence-based ethical red-teaming, kaya hindi nagsisimula sa wala ang mga institusyong may karanasan sa TIBER — ngunit boluntaryo ang paglahok sa TIBER at hindi boluntaryo ito.
+> - **Ang TIBER-EU ang pundasyon.** Nakatayo ang regime sa European framework para sa threat intelligence-based ethical red-teaming, kaya hindi nagsisimula sa wala ang mga institusyong may karanasan sa TIBER: ngunit boluntaryo ang paglahok sa TIBER at hindi boluntaryo ito.
 > - **Sahig ang tatlong taon, hindi ito ang plano.** Nagte-test ang mga itinalagang entidad nang hindi bababa sa bawat tatlong taon sa buong kritikal na function, at maaaring itaas o ibaba ng isang competent authority ang dalas na iyon batay sa risk profile ng entidad.
-> - **Kalahati lamang ng deliverable ang pag-test.** Naglalabas ng ebidensiyang pang-superbisyon ang isang TLPT. Ang mga artefact — ang katwiran sa scope, ang threat intelligence, ang salaysay ng pag-atake, ang remediation at ang retest — ang output na mahalaga, at kailangan itong itayo habang isinasagawa ang ehersisyo sa halip na tipunin pagkatapos.
+> - **Kalahati lamang ng deliverable ang pag-test.** Naglalabas ng ebidensiyang pang-superbisyon ang isang TLPT. Ang mga artefact (ang katwiran sa scope, ang threat intelligence, ang salaysay ng pag-atake, ang remediation at ang retest) ang output na mahalaga, at kailangan itong itayo habang isinasagawa ang ehersisyo sa halip na tipunin pagkatapos.
 
 ## Ano ang Talagang Nagbabago Kapag Naging TLPT ang Isang Test
 
@@ -158,9 +158,9 @@ Matutuklasan ng mga institusyong tumuturing sa pagbili ng tester bilang pangkara
 
 Makatwirang itanong ng mga bangkong may hustong offensive na kakayahan kung kaya itong sipsipin ng panloob na koponan. Bahagya.
 
-Pinapayagan ang mga panloob na tester, batay sa pag-apruba ng superbisor, sapat na resources, at pamamahala sa conflict of interest — ngunit may dalawang matigas na limitasyon. Kailangang kumontrata ng panlabas na tester sa bawat tatlong test, kaya masasaklaw ng isang panloob na koponan ang dalawa lamang sa tatlong siklo. At kailangang panlabas sa institusyon ang threat intelligence provider **sa bawat test**, kabilang ang mga isinasagawa mismo ng panloob na koponan.
+Pinapayagan ang mga panloob na tester, batay sa pag-apruba ng superbisor, sapat na resources, at pamamahala sa conflict of interest: ngunit may dalawang matigas na limitasyon. Kailangang kumontrata ng panlabas na tester sa bawat tatlong test, kaya masasaklaw ng isang panloob na koponan ang dalawa lamang sa tatlong siklo. At kailangang panlabas sa institusyon ang threat intelligence provider **sa bawat test**, kabilang ang mga isinasagawa mismo ng panloob na koponan.
 
-Mas kawili-wili ang ikalawang tuntuning iyon, dahil hindi talaga ito tungkol sa kakayahan. Alam ng isang panloob na intelligence function kung aling mga konklusyon ang magiging abala. Ang paghingi na manggaling sa labas ang intelligence ay isang estruktural na depensa laban sa isang red team na tahimik na sinusubok ang bagay na komportable nang subukin ng organisasyon — ang uri ng kabiguang nagpapaging nakaaaliw sa halip na nagbibigay-kaalaman ang isang ehersisyo.
+Mas kawili-wili ang ikalawang tuntuning iyon, dahil hindi talaga ito tungkol sa kakayahan. Alam ng isang panloob na intelligence function kung aling mga konklusyon ang magiging abala. Ang paghingi na manggaling sa labas ang intelligence ay isang estruktural na depensa laban sa isang red team na tahimik na sinusubok ang bagay na komportable nang subukin ng organisasyon: ang uri ng kabiguang nagpapaging nakaaaliw sa halip na nagbibigay-kaalaman ang isang ehersisyo.
 
 Ang praktikal na bunga sa pagpaplano: itayo ang panloob na kakayahan para sa mga siklong kaya nitong pagsilbihan, ngunit ituring ang panlabas na intelligence bilang permanenteng line item sa halip na pana-panahong gastos.
 
@@ -172,7 +172,7 @@ Para sa isang wholesale bank, hindi ito talababa. Nakapatong nang higit sa narar
 
 1. **Pinapahintulutan ba ito ng kontrata?** Madalas na hindi isinasaalang-alang ng mga right-to-test clause na isinulat para sa karaniwang pagtatasa ang isang intelligence-led na red team na kumikilos laban sa produksiyon nang hindi pinaaalam nang maaga sa mga tauhan sa operasyon ng provider.
 2. **Sino ang magdadala ng panganib kung magdulot ng insidente ang test?** Sa pagitan ng bangko, ng tester at ng provider, kailangan itong maisulat bago ang scoping, hindi ipagkasundo sa ilalim ng presyon ng oras kapag nakabook na ang bintana ng test.
-3. **Kayang pagsilbihan ba ng provider ang lahat nang sabay-sabay?** Humaharap ang isang konsentradong provider na nagsisilbi sa maraming itinalagang entidad sa parehong magkakasabay na demand na kinakaharap ng tester market — at walang obligasyon itong unahin ka.
+3. **Kayang pagsilbihan ba ng provider ang lahat nang sabay-sabay?** Humaharap ang isang konsentradong provider na nagsisilbi sa maraming itinalagang entidad sa parehong magkakasabay na demand na kinakaharap ng tester market: at walang obligasyon itong unahin ka.
 
 Mas mahaba ang lead time ng gawain sa clause kaysa sa mismong test. Nararapat itong nasa renewal template ngayon, sa parehong dahilan at parehong lohika ng anumang ibang karapatan sa pag-access na pang-superbisyon.
 
@@ -191,7 +191,7 @@ Tatlong pangako ang nagtatakda ng pagkakaiba sa pagitan ng isang ehersisyong nag
 ## Ang Playbook sa Pagpapatakbo
 
 1. **Alamin kung inaasahan mo ang pagtatalaga, at magplano na para bang ikaw nga.** Sapat ang haba ng lead time sa pagbili upang ang paghihintay sa pormal na abiso ang maging magastos na pagpipilian.
-2. **Ilagay ang pagbili ng tester sa tatlong-taong pasulong na plano, hindi sa iskedyul ng proyekto.** Kuwalipikahin ang isang panel laban sa mga kondisyon ng Article 27 — accreditation o pagsunod sa code, assurance report, indemnity cover — bago pa man kailanganin ang isang bintana.
+2. **Ilagay ang pagbili ng tester sa tatlong-taong pasulong na plano, hindi sa iskedyul ng proyekto.** Kuwalipikahin ang isang panel laban sa mga kondisyon ng Article 27 (accreditation o pagsunod sa code, assurance report, indemnity cover) bago pa man kailanganin ang isang bintana.
 3. **Kontratahin ang panlabas na threat intelligence bilang nakatayong kaayusan.** Kailangan ito sa bawat siklo anuman ang magsagawa ng test, kaya hindi ito variable cost.
 4. **Ayusin ang mga third-party clause ngayong quarter.** Karapatang mag-test, obligasyon sa paglahok, paghahati ng panganib sa insidente. Ito ang may pinakamahabang lead time sa lahat ng nandito at hindi ito gawaing pang-engineering.
 5. **Itaas ang fidelity ng detection telemetry bago ang unang ehersisyo.** Kasinghusay lamang ang pakete ng ebidensiya ng naitala habang kumikilos ang red team.
@@ -202,7 +202,7 @@ Hindi ang mga institusyong may pinakakahanga-hangang panloob na red team ang kom
 ## Mga Madalas Itanong
 
 **Kailangan bang magsagawa ng TLPT ang bawat entidad na saklaw ng DORA?**  
-Hindi. Kinikilala ng mga competent authority ang mga entidad na kailangang magsagawa nito, batay sa systemic na kahalagahan, laki at ICT risk profile, at hindi kasama ang mga microenterprise. Nananatiling saklaw ng pangkalahatang kinakailangan ng DORA sa pag-test ng digital operational resilience ang mga entidad na hindi itinalaga — hindi nawawala ang inaasahan, ang pormal na regime lamang.
+Hindi. Kinikilala ng mga competent authority ang mga entidad na kailangang magsagawa nito, batay sa systemic na kahalagahan, laki at ICT risk profile, at hindi kasama ang mga microenterprise. Nananatiling saklaw ng pangkalahatang kinakailangan ng DORA sa pag-test ng digital operational resilience ang mga entidad na hindi itinalaga: hindi nawawala ang inaasahan, ang pormal na regime lamang.
 
 **Gaano kadalas dapat mag-test ang isang itinalagang entidad?**  
 Hindi bababa sa bawat tatlong taon, sumasaklaw sa mga kritikal o mahalagang function. Maaaring hingin ng isang competent authority ang mas mataas o mas mababang dalas depende sa risk profile at operasyonal na kalagayan ng entidad.
@@ -211,7 +211,7 @@ Hindi bababa sa bawat tatlong taon, sumasaklaw sa mga kritikal o mahalagang func
 Sa hanggang dalawa sa bawat tatlong test, batay sa pag-apruba ng superbisor, sapat na resources at pamamahala sa conflict of interest; kailangang kumontrata ng panlabas na tester sa bawat ikatlong test. Hiwalay dito, at sa bawat siklo, kailangang panlabas sa institusyon ang threat intelligence provider.
 
 **Kailangan bang lumahok ng mga naka-outsource naming provider?**  
-Maaari silang atasan. Kung nakasalalay ang isang kritikal o mahalagang function sa isang ICT third-party provider, maaaring mapasailalim sa scope ng test ang mga sistema ng provider na iyon at maaaring atasan ang provider na lumahok — kaya kailangang maisaayos nang kontraktwal at nang maaga ang karapatang mag-test at ang paghahati ng panganib sa insidente.
+Maaari silang atasan. Kung nakasalalay ang isang kritikal o mahalagang function sa isang ICT third-party provider, maaaring mapasailalim sa scope ng test ang mga sistema ng provider na iyon at maaaring atasan ang provider na lumahok: kaya kailangang maisaayos nang kontraktwal at nang maaga ang karapatang mag-test at ang paghahati ng panganib sa insidente.
 
 **Nagpapatakbo na kami ng mga ehersisyong TIBER-EU. Sumusunod na ba kami?**  
 Nasa mabuting posisyon kayo, dahil nakatayo ang regime sa parehong framework, ngunit hindi magkatumbas ang dalawa. Boluntaryo ang paglahok sa TIBER; superbisado ang obligasyon sa ilalim ng DORA, may iniaatas na cadence, at may kasamang tiyak na kondisyon sa tester at kaayusan sa cross-border recognition na nakatakda sa regulatory technical standards.

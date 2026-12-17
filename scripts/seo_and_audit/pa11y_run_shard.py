@@ -8,7 +8,7 @@ A headless-Chrome process that stops responding hangs pa11y-ci on the URL it
 is holding. pa11y's own ``timeout`` is a page-load timeout inside the
 browser, so it never fires when the browser itself is the thing that wedged.
 
-The shard step used to bound the whole shard — 35 minutes, retried once. That
+The shard step used to bound the whole shard: 35 minutes, retried once. That
 turned one stuck URL into 70 minutes of CI, no results at all for the other
 URLs in the shard, and no clue which URL was responsible. It happened in 3 of
 the 15 CI runs before this change, and one such hang on 2026-07-30 kept three
@@ -18,7 +18,7 @@ This runs the shard in chunks instead. Each chunk is bounded, so a wedge
 costs one chunk rather than the whole shard, the URLs in it are named, and
 every other chunk still reports. A wedged chunk is retried once with Chrome
 killed first, because the hang is transient; if it wedges again its URLs are
-reported as unchecked and the shard fails — visibly, and in minutes.
+reported as unchecked and the shard fails: visibly, and in minutes.
 
 Output is pa11y-ci's own JSON shape, so pa11y_retry_flakes.py and the
 finalise merge consume it unchanged:
@@ -58,7 +58,7 @@ def _run_chunk(config: Path, timeout_s: int) -> tuple[int, dict]:
     The timeout is Python's rather than ``timeout(1)``: that is GNU coreutils,
     present on the CI runner but not on macOS, so shelling out to it left the
     real subprocess path untestable anywhere but CI. The child gets its own
-    process group so the kill reaches the Chrome processes pa11y spawned —
+    process group so the kill reaches the Chrome processes pa11y spawned:
     terminating only pa11y-ci would leave the wedged browser behind, which is
     the thing that poisons the retry.
     """
@@ -121,7 +121,7 @@ def _isolate_chunk(cfg: Path, chunk: list, timeout_s: int) -> tuple[dict, list[s
             crashed = crashed or (not report and rc not in (0, 1, 2))
             results.update(report.get("results", {}))
     if unchecked:
-        print(f"pa11y: chunk wedged again — unchecked: {', '.join(unchecked)}")
+        print(f"pa11y: chunk wedged again, unchecked: {', '.join(unchecked)}")
     return results, unchecked, crashed
 
 
@@ -139,7 +139,7 @@ def _attempt_chunk(cfg: Path, chunk: list, timeout_s: int) -> tuple[dict, list[s
             if len(chunk) > 1:
                 return _isolate_chunk(cfg, chunk, timeout_s)
             names = _url_names(chunk)
-            print(f"pa11y: chunk wedged again — unchecked: {', '.join(names)}")
+            print(f"pa11y: chunk wedged again, unchecked: {', '.join(names)}")
             _kill_chrome()
             return {}, names, False
     # pa11y-ci exits 2 when a page has issues; only an unparseable report with
@@ -151,8 +151,8 @@ def _attempt_chunk(cfg: Path, chunk: list, timeout_s: int) -> tuple[dict, list[s
 def run(config: Path, out: Path, chunk_size: int, timeout_s: int, budget_s: int = 3300) -> int:
     """Check the shard in bounded chunks.
 
-    ``budget_s`` caps the whole shard so the pathological case — every chunk
-    wedging twice — still lands inside the job's own timeout-minutes rather
+    ``budget_s`` caps the whole shard so the pathological case: every chunk
+    wedging twice: still lands inside the job's own timeout-minutes rather
     than being killed by it, which would lose the results already gathered.
     """
     base, urls = _load_urls(config)

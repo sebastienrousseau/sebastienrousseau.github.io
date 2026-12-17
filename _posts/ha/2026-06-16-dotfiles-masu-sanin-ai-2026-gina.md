@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Wurin aikin mai haɓakawa cikin ƙarancin haske — alama ce ta dotfiles masu sanin AI, masu sake samarwa, masu aminci don sabar MCP, sa hannun SLSA, asirai na age/SOPS, da daidaita shells da yawa"
+banner_alt: "Wurin aikin mai haɓakawa cikin ƙarancin haske: alama ce ta dotfiles masu sanin AI, masu sake samarwa, masu aminci don sabar MCP, sa hannun SLSA, asirai na age/SOPS, da daidaita shells da yawa"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Dotfiles masu sanin AI sun zama tsari mai aminci, mai ikon sake samarwa na wurin aiki don zamanin MCP — saiti bayyananne ta Chezmoi, asirai na SOPS/age, asalin SLSA Level 3, daidaita shells da yawa, da iyakokin sandbox don wakilan AI na gida."
+description: "Dotfiles masu sanin AI sun zama tsari mai aminci, mai ikon sake samarwa na wurin aiki don zamanin MCP: saiti bayyananne ta Chezmoi, asirai na SOPS/age, asalin SLSA Level 3, daidaita shells da yawa, da iyakokin sandbox don wakilan AI na gida."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles Masu Sanin AI don Wurin Aikin Mai Haɓakawa Mai Aminci"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles masu sanin AI a 2026 suna ɗaukar wurin aikin mai haɓakawa a matsayin abubuwan more rayuwa na sarkar samar da kayayyaki — saiti bayyananne wanda chezmoi ke gudanarwa tare da sanin MCP, fitarwa da SLSA ya sa hannu, asirai na age/SOPS, farawa ƙasa da sakan ɗaya, da daidaita macOS/Linux/WSL."
+excerpt: "Dotfiles masu sanin AI a 2026 suna ɗaukar wurin aikin mai haɓakawa a matsayin abubuwan more rayuwa na sarkar samar da kayayyaki: saiti bayyananne wanda chezmoi ke gudanarwa tare da sanin MCP, fitarwa da SLSA ya sa hannu, asirai na age/SOPS, farawa ƙasa da sakan ɗaya, da daidaita macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Wurin aikin mai haɓakawa ba ƙarshen layi kawai ba ne; mai shiga ne mai aiki cikin sarkar samar da software kuma fuska kai tsaye ga sashin sarrafawa na AI na gida. Mataimakan AI da ke aiki cikin terminal da sabar <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> suna gudanar da umarnin shell na gida, suna bincika ma'ajiyoyi, suna karanta fayilolin saiti masu mahimmanci kai tsaye. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles na Sebastien Rousseau</a> tsari ne bayyananne, na buɗaɗɗen tushe wanda yake gina wuraren aiki masu aminci, masu ikon sake samarwa a macOS, Linux, da Windows Subsystem for Linux (WSL) — yana haɗa <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, da asalin SLSA Level 3 don keɓance asirai mai aminci ga ƙwaƙwalwa da hanyoyin aiwatarwa iyakantattu ga samfuran AI na gida.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Wurin aikin mai haɓakawa ba ƙarshen layi kawai ba ne; mai shiga ne mai aiki cikin sarkar samar da software kuma fuska kai tsaye ga sashin sarrafawa na AI na gida. Mataimakan AI da ke aiki cikin terminal da sabar <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> suna gudanar da umarnin shell na gida, suna bincika ma'ajiyoyi, suna karanta fayilolin saiti masu mahimmanci kai tsaye. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles na Sebastien Rousseau</a> tsari ne bayyananne, na buɗaɗɗen tushe wanda yake gina wuraren aiki masu aminci, masu ikon sake samarwa a macOS, Linux, da Windows Subsystem for Linux (WSL): yana haɗa <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, da asalin SLSA Level 3 don keɓance asirai mai aminci ga ƙwaƙwalwa da hanyoyin aiwatarwa iyakantattu ga samfuran AI na gida.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan ɗauka</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Wuraren aiki abubuwan more rayuwa ne na sarkar samar da kayayyaki.</strong> Saitin muhallin mai haɓakawa dole ne a yi masa daidai da tsanani na saiti bayyananne kamar yadda ake yi wa turawar sabar samarwa, ana kawar da ɓarkewar saiti da hannu.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Haɗa giɓi tsakanin saitin wurin aiki bayyananne da sarƙoƙin samar da software masu aminci a zamanin samfuran AI na gida da kayan aikin masu haɓakawa masu wakilci.
 
-Nuni na buɗaɗɗen tushe ga wannan labari shi ne [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — saitin wurin aiki bayyananne"). An gabatar da ma'ajiyar a matsayin: dotfiles bayyananne don macOS, Linux, da WSL, suna ba da daidaita shells da yawa, farawa ƙasa da sakan ɗaya, fitarwa da SLSA ya sa hannu, da saiti masu sanin AI/MCP.
+Nuni na buɗaɗɗen tushe ga wannan labari shi ne [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: saitin wurin aiki bayyananne"). An gabatar da ma'ajiyar a matsayin: dotfiles bayyananne don macOS, Linux, da WSL, suna ba da daidaita shells da yawa, farawa ƙasa da sakan ɗaya, fitarwa da SLSA ya sa hannu, da saiti masu sanin AI/MCP.
 
 ## Me Yasa Wannan Aikin Buɗaɗɗen Tushe Yake Da Mahimmanci a 2026
 
@@ -135,13 +135,13 @@ Halin tsaro na muhallin haɓakawa ya canza sosai tare da ƙaruwar mataimakan AI 
 
 Idan muhallin mai haɓakawa na gida ba shi da iyakoki masu tsauri, waɗannan kayan aikin AI masu sarrafa kai na iya karanta bayanan sirri masu mahimmanci ba da gangan ba, yaye takardun shaida na cloud zuwa APIs na LLM na jama'a, ko aiwatar da kunshin masu cutarwa yayin gini ta atomatik.
 
-A ƙarƙashin Digital Operational Resilience Act (DORA) da NIST Cybersecurity Framework (CSF) 2.0, hukumomin kuɗi suna da wajibcin doka don tabbatar da asalin da amincin tsaro na kowace na'ura da ke samun damar shiga sarkar samar da software. "Laptops na musamman" — saitunan da aka yi da hannu, ba a binciko su ba, masu ɓarkewa — ba sa cikin bin ka'idodin banki na duniya.
+A ƙarƙashin Digital Operational Resilience Act (DORA) da NIST Cybersecurity Framework (CSF) 2.0, hukumomin kuɗi suna da wajibcin doka don tabbatar da asalin da amincin tsaro na kowace na'ura da ke samun damar shiga sarkar samar da software. "Laptops na musamman" (saitunan da aka yi da hannu, ba a binciko su ba, masu ɓarkewa) ba sa cikin bin ka'idodin banki na duniya.
 
 [Dotfiles na Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) yana magance wannan matsala. Tsari ne na gudanar da wurin aiki bayyananne, buɗaɗɗen tushe wanda yake kafa wuraren aiki na masu haɓakawa masu aminci, masu ikon sake samarwa. Ta hanyar tilasta tushen saiti mai daidaituwa, mai bincikuwa, aikin yana ba da Return on Resilience (RoR) babba, yana rage lokacin shigar da mai haɓakawa daga makonni zuwa awanni kuma yana kare sarƙoƙin samar da kuɗi masu mahimmanci daga raunin ƙarshen layi.
 
 ## Ruwan Gine-gine na Wurin Aiki Mai Sanin AI a 2026
 
-Tsarin dotfiles yana aiki a matsayin manajan muhalli bayyananne, mai aminci — duk shells, kayan aiki, da asirai na gida ana gudanar da su, binciko su, kuma a keɓe su a tsarrace:
+Tsarin dotfiles yana aiki a matsayin manajan muhalli bayyananne, mai aminci: duk shells, kayan aiki, da asirai na gida ana gudanar da su, binciko su, kuma a keɓe su a tsarrace:
 
 | Laushi | Yanke Shawara na Ƙira | Me Yasa Yake Da Mahimmanci | Haɗari Idan Aka Yi Rashin Daidai |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Don kiyaye cikakken tsaro a fadin yankin haɓakawa, Chief Information Security O
 
 ## Me Yasa Saiti Bayyananne Shine Ginshikin Tsaro na Wurin Aiki
 
-Hanyoyin gargajiya na saitin wurin aikin mai haɓakawa suna da hannu sosai, suna haifar da "laptops na musamman" — muhallai inda saiti suke ɓarkewa a kan lokaci yayin da masu haɓakawa ke shigar da kayan aiki na musamman, suna gyara canjin yanayi, kuma suna canza rubutun na gida. Wannan ɓarkewa yana haifar da raunuka masu mahimmanci da yawa:
+Hanyoyin gargajiya na saitin wurin aikin mai haɓakawa suna da hannu sosai, suna haifar da "laptops na musamman": muhallai inda saiti suke ɓarkewa a kan lokaci yayin da masu haɓakawa ke shigar da kayan aiki na musamman, suna gyara canjin yanayi, kuma suna canza rubutun na gida. Wannan ɓarkewa yana haifar da raunuka masu mahimmanci da yawa:
 
 1. **Saitin inuwa da ba a bi ba.** Laptops masu ɓarkewa galibi suna aiki da kunshin software masu rauni, masu tsufa ko rubutun na gida da ke ɓatar da kayan aikin tsaro na kamfani.
 2. **Yaye asirai.** Masu haɓakawa akai-akai suna sanya maɓallan API, alamomin GitHub, ko takardun shaida na AWS kai tsaye cikin rubutun rubutu na gargajiya ko bayanan shell, suna sa su zama masu rauni ga sata.
@@ -250,7 +250,7 @@ MCP ka'ida ce buɗaɗɗen tushe da ke ba da damar samfuran AI su aiwatar da kaya
 
 **Wadanne shells tsarin yake tallafawa?**
 
-Bash, Zsh, Fish, Nushell, da PowerShell — tare da daidaituwa a macOS, Linux, da WSL don haka halayyar umarni ta kasance daidai ko da wane terminal mai haɓakawa ya buɗe.
+Bash, Zsh, Fish, Nushell, da PowerShell: tare da daidaituwa a macOS, Linux, da WSL don haka halayyar umarni ta kasance daidai ko da wane terminal mai haɓakawa ya buɗe.
 
 ## Nassoshi
 

@@ -2,20 +2,20 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Generate /api/agents/ — a structured, robots-friendly JSON API for AI
+"""Generate /api/agents/: a structured, robots-friendly JSON API for AI
 crawlers and downstream agent toolchains.
 
 The site already publishes JSON-LD on every page, an RSS feed, and an
 llms.txt. The agent API complements those by exposing the *post + topic
 graph* as plain JSON over a stable URL surface, with no rate limit and
-no auth — pure static files served from the CDN.
+no auth: pure static files served from the CDN.
 
 Outputs (all under public/api/agents/):
-    index.json        — entry point: links to other endpoints + meta
-    posts.json        — every dated post with title, url, date, topics,
+    index.json: entry point: links to other endpoints + meta
+    posts.json: every dated post with title, url, date, topics,
                         keywords, description, wordCount when known
-    topics.json       — every curated topic cluster + its post slugs
-    person.json       — author profile (Person + Organization)
+    topics.json: every curated topic cluster + its post slugs
+    person.json: author profile (Person + Organization)
 
 Inputs:
     _posts/*.md       - post frontmatter (read directly)
@@ -28,7 +28,7 @@ BlogPosting JSON-LD is populated on clean builds.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -62,7 +62,7 @@ def _topic_index() -> dict[str, list[str]]:
 
 
 def _word_count(stem: str) -> int | None:
-    """Word count is added by postbuild — peek at the rendered page if
+    """Word count is added by postbuild: peek at the rendered page if
     it exists at this point in the pipeline."""
     rendered = PUBLIC / stem / "index.html"
     if not rendered.is_file():
@@ -126,7 +126,7 @@ def collect_posts() -> list[dict[str, object]]:
 
 def build_index() -> dict[str, object]:
     return {
-        "name": "Sebastien Rousseau — Agent API",
+        "name": "Sebastien Rousseau · Agent API",
         "description": (
             "Structured JSON access to the post + topic graph. Designed for AI "
             "crawlers, RAG indexers, and downstream agent toolchains. No auth, "

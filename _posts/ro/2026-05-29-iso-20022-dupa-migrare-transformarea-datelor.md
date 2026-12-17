@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, adresă structurată, CBPR+, produse de date de plată, coduri de scop, trezorerie corporativă, reconciliere, screening de sancțiuni, detectarea fraudei, pacs.008, pain.001, SWIFT gpi, SEPA Instant, FedNow"
 language: "ro"
-excerpt: "ISO 20022 după migrare nu este închiderea unui proiect — este începutul unei oportunități de produs de date. Adresele structurate, codurile de scop, detaliile de factură și evenimentele bogate de stare devin produse de reconciliere, fraudă, lichiditate și conformitate. Întrebarea decisivă a anului 2026 este disciplina de design: care date de plată susțin care flux de lucru al clientului, tarifate pentru care corporație."
+excerpt: "ISO 20022 după migrare nu este închiderea unui proiect: este începutul unei oportunități de produs de date. Adresele structurate, codurile de scop, detaliile de factură și evenimentele bogate de stare devin produse de reconciliere, fraudă, lichiditate și conformitate. Întrebarea decisivă a anului 2026 este disciplina de design: care date de plată susțin care flux de lucru al clientului, tarifate pentru care corporație."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "ro_RO"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finanțe"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Schema produsului ISO 20022 pentru 2026 — adrese structurate, coduri de scop, informații de remitere îmbogățite, reconciliere, screening de sancțiuni, repararea plăților și analize de trezorerie."
+item_description: "Schema produsului ISO 20022 pentru 2026: adrese structurate, coduri de scop, informații de remitere îmbogățite, reconciliere, screening de sancțiuni, repararea plăților și analize de trezorerie."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Schema produsului ISO 20022 pentru 2026 — adrese structurate, coduri de scop, informații de remitere îmbogățite, reconciliere, screening de sancțiuni, repararea plăților și analize de trezorerie."
+twitter_description: "Schema produsului ISO 20022 pentru 2026: adrese structurate, coduri de scop, informații de remitere îmbogățite, reconciliere, screening de sancțiuni, repararea plăților și analize de trezorerie."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> ISO 20022 după migrare nu este închiderea unui proiect — este începutul unei oportunități de produs de date. Adresele structurate, codurile de scop, detaliile de factură, mesajele de investigație și evenimentele bogate de stare devin produse de reconciliere, fraudă, lichiditate, conformitate și analitică, pentru care corporațiile vor plăti o primă. Întrebarea strategică a anului 2026 pentru bănci este disciplina de design: care produs de date de plată susține care flux de lucru al clientului, care controale rulează la viteza fluxului și cum se tarifează orchestrarea. Băncile care tratează ISO 20022 ca o migrare încheiată pierd dividendul de date; cele care îl tratează ca o platformă de produs îl compun.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> ISO 20022 după migrare nu este închiderea unui proiect: este începutul unei oportunități de produs de date. Adresele structurate, codurile de scop, detaliile de factură, mesajele de investigație și evenimentele bogate de stare devin produse de reconciliere, fraudă, lichiditate, conformitate și analitică, pentru care corporațiile vor plăti o primă. Întrebarea strategică a anului 2026 pentru bănci este disciplina de design: care produs de date de plată susține care flux de lucru al clientului, care controale rulează la viteza fluxului și cum se tarifează orchestrarea. Băncile care tratează ISO 20022 ca o migrare încheiată pierd dividendul de date; cele care îl tratează ca o platformă de produs îl compun.</p>
 <p class="post-lead-heading"><strong>Concluzii-cheie</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Dividendul de date este real.</strong> Adrese structurate + coduri de scop + informații de remitere + evenimente bogate de stare sunt substrat comercial, nu doar câmpuri de conformitate.</li>
-  <li><strong>Produs, nu migrare.</strong> Odată ce ISO 20022 funcționează, întrebarea trece de la „am migrat?" la „ce produse de date am construit?" — reconciliere, semnale de fraudă, prognoze de lichiditate, dovezi de conformitate.</li>
-  <li><strong>Timpul real este declanșatorul.</strong> Datele ISO 20022 oferă valoare doar dacă circulă la viteza fluxului de lucru spre deciziile operaționale — rapoartele batch irosesc investiția în datele structurate.</li>
+  <li><strong>Produs, nu migrare.</strong> Odată ce ISO 20022 funcționează, întrebarea trece de la „am migrat?" la „ce produse de date am construit?": reconciliere, semnale de fraudă, prognoze de lichiditate, dovezi de conformitate.</li>
+  <li><strong>Timpul real este declanșatorul.</strong> Datele ISO 20022 oferă valoare doar dacă circulă la viteza fluxului de lucru spre deciziile operaționale: rapoartele batch irosesc investiția în datele structurate.</li>
   <li><strong>Prima de preț stă în orchestrare.</strong> Băncile care rutează date îmbogățite ISO 20022 printr-un singur strat de orchestrare depășesc băncile care livrează un CSV.</li>
   <li><strong>Fragmentarea este inamicul.</strong> Siloz per-șină / per-produs pierde inteligența transversală pe care ISO 20022 a fost concepută să o permită.</li>
 </ul>

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Una composición aérea editorial de Miguel Sousa que sugiere sistemas entrelazados — el registro visual elegido para una vista de panel ejecutivo del Banking Infrastructure Index 2026"
+banner_alt: "Una composición aérea editorial de Miguel Sousa que sugiere sistemas entrelazados: el registro visual elegido para una vista de panel ejecutivo del Banking Infrastructure Index 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumen del artículo">
-  <p class="post-lead-tldr"><strong>De qué trata este artículo:</strong> un marco de evaluación al estilo del Stanford AI Index para medir la madurez de los bancos en los cuatro dominios de infraestructura que en 2026 ya se mueven al unísono —IA agéntica, criptografía poscuántica (PQC), resiliencia nativa en la nube y pagos mayoristas— junto a las cinco métricas de consejo que convierten ese marco en una capacidad operativa.</p>
+  <p class="post-lead-tldr"><strong>De qué trata este artículo:</strong> un marco de evaluación al estilo del Stanford AI Index para medir la madurez de los bancos en los cuatro dominios de infraestructura que en 2026 ya se mueven al unísono (IA agéntica, criptografía poscuántica (PQC), resiliencia nativa en la nube y pagos mayoristas) junto a las cinco métricas de consejo que convierten ese marco en una capacidad operativa.</p>
   <p class="post-lead-takeaways"><strong>A quién va dirigido:</strong> CTOs bancarios, responsables de Ingeniería, Chief Risk and Resilience Officers, responsables de Pagos, responsables de Ingeniería Criptográfica, consejeros con supervisión tecnológica y los reguladores (PRA, BCE, FCA, OCC) que los supervisan.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ La infraestructura bancaria de 2026 ha llegado al punto en que necesita un índi
 >
 ---
 
-![Cuadro de mando de nivel consejo del Índice de infraestructura bancaria 2026 que muestra los cuatro dominios de madurez —IA agéntica, criptografía poscuántica, resiliencia nativa en la nube y pagos mayoristas— evaluados en paralelo contra un único modelo operativo](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Cuadro de mando de nivel consejo del Índice de infraestructura bancaria 2026 que muestra los cuatro dominios de madurez (IA agéntica, criptografía poscuántica, resiliencia nativa en la nube y pagos mayoristas) evaluados en paralelo contra un único modelo operativo](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Por qué 2026 es el año en que este índice importa
 

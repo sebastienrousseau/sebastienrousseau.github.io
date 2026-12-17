@@ -1,5 +1,5 @@
-title: "CloudCDN — AI 네이티브 엣지를 위한 오픈소스 청사진"
-banner_alt: "AI 네이티브 엣지 인프라 — CloudCDN이 참조 구현으로 제공하는 제로 트러스트 MCP 게이트웨이, 원자적 Durable Objects 속도 제한, WebAuthn 패스키 경계를 상징"
+title: "CloudCDN: AI 네이티브 엣지를 위한 오픈소스 청사진"
+banner_alt: "AI 네이티브 엣지 인프라: CloudCDN이 참조 구현으로 제공하는 제로 트러스트 MCP 게이트웨이, 원자적 Durable Objects 속도 제한, WebAuthn 패스키 경계를 상징"
 sector: "오픈소스 · 엣지 · AI 인프라"
 role: "저자 및 메인테이너"
 status: "프로덕션, 적극적으로 유지 관리 중"
@@ -23,7 +23,7 @@ problem: >
   AI 에이전트와 MCP 도구가 엣지 API를 대규모로 호출하기 시작함에 따라,
   은행은 DORA 수준의 감사 증거를 포기하지 않으면서 자율 트래픽을
   견뎌낼 수 있는 경계를 필요로 합니다. 기존 CDN은 마케팅 문구나
-  불투명한 요금제만을 제공할 뿐 — 보안 팀이 읽고, 포크하고,
+  불투명한 요금제만을 제공할 뿐: 보안 팀이 읽고, 포크하고,
   서명할 수 있는 참조 구현은 제공하지 못합니다.
 
 what_i_built: >
@@ -39,7 +39,7 @@ rigour:
   - metric: "공급망 출처 증명"
     value: "SLSA Level 3 빌드 출처 증명 + Sigstore 서명"
   - metric: "제공되는 MCP 도구"
-    value: "42개 도구 — 모든 호출이 구조화된 증거와 함께 감사 로깅됨"
+    value: "42개 도구: 모든 호출이 구조화된 증거와 함께 감사 로깅됨"
   - metric: "속도 제한"
     value: "원자적 Durable Objects (경쟁 조건 없음, 중복 카운트 없음)"
   - metric: "인증"
@@ -48,5 +48,5 @@ rigour:
     value: "Apache-2.0 / MIT"
 
 validation:
-  - "2026년 6월 11일 기사 게재: CloudCDN — AI 네이티브 엣지를 위한 오픈소스 청사진"
+  - "2026년 6월 11일 기사 게재: CloudCDN, AI 네이티브 엣지를 위한 오픈소스 청사진"
   - "DORA Article 5, BCBS 239, Basel III 운영 리스크에 매핑"

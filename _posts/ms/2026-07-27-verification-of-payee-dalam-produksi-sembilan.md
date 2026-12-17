@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee dalam Produksi: Sembilan Bulan Padanan Hampir, Fail Pukal dan Liabiliti Tanpa Harga
 
-**Pengesahan penerima bayaran berhenti menjadi produk pada hari ia menjadi kewajipan.** Sejak 9 Oktober 2025, setiap penyedia perkhidmatan pembayaran di Negara Anggota zon euro wajib menawarkan Verification of Payee ke atas pindahan kredit, tanpa caj, di bawah Regulation (EU) 2024/886. Semakan itu sendiri tidak sukar: bandingkan satu nama dengan nama yang tercatat pada akaun, kemudian jawab. Yang terbukti sukar ialah segala-galanya di sekelilingnya — bajet respons lima saat, satu jawapan tengah yang bukan ya dan bukan tidak, fail korporat yang mesti dileraikan sebelum boleh disemak, dan sempadan liabiliti yang enggan ditetapkan oleh peraturan mahupun buku peraturan skim.
+**Pengesahan penerima bayaran berhenti menjadi produk pada hari ia menjadi kewajipan.** Sejak 9 Oktober 2025, setiap penyedia perkhidmatan pembayaran di Negara Anggota zon euro wajib menawarkan Verification of Payee ke atas pindahan kredit, tanpa caj, di bawah Regulation (EU) 2024/886. Semakan itu sendiri tidak sukar: bandingkan satu nama dengan nama yang tercatat pada akaun, kemudian jawab. Yang terbukti sukar ialah segala-galanya di sekelilingnya: bajet respons lima saat, satu jawapan tengah yang bukan ya dan bukan tidak, fail korporat yang mesti dileraikan sebelum boleh disemak, dan sempadan liabiliti yang enggan ditetapkan oleh peraturan mahupun buku peraturan skim.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Ia utiliti, bukan ciri.</strong> Article 5c Regulation (EU) 2024/886 mewajibkan perkhidmatan ini tanpa caj, dan ia terpakai pada semua pindahan kredit SEPA dalam skop, bukan hanya yang segera. Tiada peringkat premium untuk dijual.</li>
   <li><strong>Jawapan tengah itulah yang sukar.</strong> Match dan No Match mudah dari segi operasi. "Close match" menyerahkan pertimbangan kepada pembayar, dan reka bentuk satu skrin itu menentukan sama ada kawalan ini berfungsi atau dilatih sehingga hilang.</li>
-  <li><strong>Fail pukal merosakkan model.</strong> Fail korporat bukan satu pembayaran. Ia mesti dinyahpukal menjadi permintaan individu, setiap satu dijawab dalam siling lima saat skim, dan itulah sebabnya peraturan memberi pengguna bukan individu hak penarikan diri daripada perkhidmatan — serta sebabnya penarikan diri itu kini menjadi titik kawalan sebenar.</li>
+  <li><strong>Fail pukal merosakkan model.</strong> Fail korporat bukan satu pembayaran. Ia mesti dinyahpukal menjadi permintaan individu, setiap satu dijawab dalam siling lima saat skim, dan itulah sebabnya peraturan memberi pengguna bukan individu hak penarikan diri daripada perkhidmatan: serta sebabnya penarikan diri itu kini menjadi titik kawalan sebenar.</li>
   <li><strong>Liabiliti berpindah tanpa dinilai semula.</strong> Buku peraturan mentakrifkan respons, bukan akibat. Bank yang memberi amaran, dan pembayar yang tetap meneruskan, kini bertikai tentang sempadan yang tidak dinyatakan dengan tepat oleh kontrak mahupun peraturan.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan berkaitan:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Pembayaran Ejen dalam Perbankan: Persetujuan, Liabiliti dan UX Pembayaran Baharu</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Bank Berbilang Landasan pada 2026</a>.</p>
@@ -118,26 +118,26 @@ Ia **tanpa caj kepada pembayar**. Article 5c tidak memberi ruang untuk peringkat
 
 Ia **tidak terhad kepada pembayaran segera**. Walaupun instrumen ini tiba di dalam Instant Payments Regulation, kewajipan pengesahan melekat pada pindahan kredit dalam skop secara umum, termasuk pindahan kredit SEPA standard. Institusi yang menskopkan programnya kepada SCT Inst sahaja mendapati permukaan integrasi yang jauh lebih besar daripada yang dirancang.
 
-Ia **terikat masa**. Skim European Payments Council menetapkan siling lima saat untuk PSP yang meminta memperoleh respons, dengan sasaran yang jauh lebih pantas dalam operasi biasa. Angka itu bukan objektif tahap perkhidmatan yang dirundingkan bank secara dalaman. Ia terma skim, dan segala-galanya di hulu — UX permulaan pembayaran, tamat masa saluran, dasar cuba semula, pemprosesan fail — mesti muat di dalamnya.
+Ia **terikat masa**. Skim European Payments Council menetapkan siling lima saat untuk PSP yang meminta memperoleh respons, dengan sasaran yang jauh lebih pantas dalam operasi biasa. Angka itu bukan objektif tahap perkhidmatan yang dirundingkan bank secara dalaman. Ia terma skim, dan segala-galanya di hulu (UX permulaan pembayaran, tamat masa saluran, dasar cuba semula, pemprosesan fail) mesti muat di dalamnya.
 
 Akibatnya bersifat struktur. Pengesahan menjadi utiliti bersama dengan bajet kependaman tetap dan tanpa baris hasil. Ia kos mengendalikan sebuah akaun pembayaran.
 
 ## Apa yang Sebenarnya Dituntut Skim
 
-Skim EPC mentakrifkan pertukaran mesej dan, yang paling penting, perbendaharaan kata jawapan. PSP yang meminta bertanya; PSP yang menjawab — pihak yang memegang akaun di sebalik IBAN — membalas dengan satu pengelasan, bukan dengan nama penuh pemegang akaun.
+Skim EPC mentakrifkan pertukaran mesej dan, yang paling penting, perbendaharaan kata jawapan. PSP yang meminta bertanya; PSP yang menjawab, pihak yang memegang akaun di sebalik IBAN, membalas dengan satu pengelasan, bukan dengan nama penuh pemegang akaun.
 
 ### Jadual 1: Jenis respons dan kewajipan setiap satu
 
 | Respons | Maksudnya | Apa yang dilihat pembayar | Apa yang PSP mesti mampu buktikan |
 | ---- | ---- | ---- | ---- |
 | **Match** | Nama yang diberikan sepadan dengan nama yang tercatat pada akaun | Teruskan tanpa geseran | Bahawa semakan telah dijalankan dan respons direkodkan |
-| **Close match** | Nama sepadan secara hampir tetapi tidak tepat — singkatan, nama dagangan, elemen bertukar susunan | Satu amaran, dan dalam reka bentuk skim, nama yang sebenarnya tercatat, supaya pembayar boleh menilai | Rentetan tepat yang dipaparkan, cap masa, dan pilihan pembayar selepas itu |
+| **Close match** | Nama sepadan secara hampir tetapi tidak tepat: singkatan, nama dagangan, elemen bertukar susunan | Satu amaran, dan dalam reka bentuk skim, nama yang sebenarnya tercatat, supaya pembayar boleh menilai | Rentetan tepat yang dipaparkan, cap masa, dan pilihan pembayar selepas itu |
 | **No match** | Nama tidak sepadan dengan akaun | Amaran jelas sebelum kebenaran diberikan | Kandungan amaran dan tindakan mengabaikan amaran, jika ada |
 | **Verification not possible** | Tiada jawapan dalam tempoh yang ditetapkan, atau pihak yang menjawab tidak dapat melayan permintaan | Pernyataan neutral bahawa semakan tidak dapat diselesaikan | Sebab ia gagal, dan bahawa pembayar telah diberitahu |
 
-Baris keempat itulah yang paling kurang direka oleh kebanyakan program. Tamat masa bukan ralat dalaman untuk ditelan. Ia hasil skim yang membawa kewajipan pendedahan, dan ia akan berlaku — semasa insiden PSP yang menjawab, kemerosotan RVM, atau sekadar variasi rangkaian yang menghampiri siling.
+Baris keempat itulah yang paling kurang direka oleh kebanyakan program. Tamat masa bukan ralat dalaman untuk ditelan. Ia hasil skim yang membawa kewajipan pendedahan, dan ia akan berlaku: semasa insiden PSP yang menjawab, kemerosotan RVM, atau sekadar variasi rangkaian yang menghampiri siling.
 
-Kesalingoperasian dikendalikan oleh **Routing and/or Verification Mechanisms**. Sebuah PSP boleh bersambung dengan pihak lawan melalui RVM dan bukannya membina kebolehcapaian dua hala kepada setiap institusi dalam SEPA, dan RVM mesti melengkapkan proses kelayakan EPC. Ini keputusan seni bina yang betul — alternatifnya jejaring yang mustahil dibina — tetapi ia memasukkan pihak ketiga yang tertumpu ke dalam laluan kebenaran bagi perkhidmatan pembayaran yang dikawal selia. Itu tempatnya dalam daftar maklumat DORA dan dalam analisis risiko ketumpuan, bukan sekadar dalam fail vendor.
+Kesalingoperasian dikendalikan oleh **Routing and/or Verification Mechanisms**. Sebuah PSP boleh bersambung dengan pihak lawan melalui RVM dan bukannya membina kebolehcapaian dua hala kepada setiap institusi dalam SEPA, dan RVM mesti melengkapkan proses kelayakan EPC. Ini keputusan seni bina yang betul, alternatifnya jejaring yang mustahil dibina, tetapi ia memasukkan pihak ketiga yang tertumpu ke dalam laluan kebenaran bagi perkhidmatan pembayaran yang dikawal selia. Itu tempatnya dalam daftar maklumat DORA dan dalam analisis risiko ketumpuan, bukan sekadar dalam fail vendor.
 
 ## Padanan Hampir Itulah Seluruh Masalahnya
 
@@ -153,19 +153,19 @@ Dua komitmen reka bentuk mengubah hasilnya dengan ketara.
 
 **Jadikan tindakan mengabaikan amaran itu sengaja dan terakam.** Keputusan pembayar selepas amaran ialah artifak terpenting yang dihasilkan interaksi tersebut. Ia menentukan siapa menanggung kerugian. Ia sepatutnya satu perbuatan yang nyata, dirakam bersama rentetan tepat yang dipaparkan, bukan akibat tersirat daripada menekan butang yang sama seperti biasa.
 
-**Kemudian ukur perkara yang benar-benar penting.** Bukan bilangan amaran yang dibangkitkan, tetapi kadar amaran yang diabaikan — dan antara itu, berapa banyak yang kemudiannya dipertikaikan. Kadar pengabaian yang tinggi pada pembayaran tulen bermakna padanan terlalu ketat. Kadar pertikaian yang tinggi dalam kalangan amaran yang diabaikan bermakna amaran itu tidak dibaca.
+**Kemudian ukur perkara yang benar-benar penting.** Bukan bilangan amaran yang dibangkitkan, tetapi kadar amaran yang diabaikan: dan antara itu, berapa banyak yang kemudiannya dipertikaikan. Kadar pengabaian yang tinggi pada pembayaran tulen bermakna padanan terlalu ketat. Kadar pertikaian yang tinggi dalam kalangan amaran yang diabaikan bermakna amaran itu tidak dibaca.
 
 ## Fail Pukal Merosakkan Model, dan Penarikan Diri Menjadi Kawalan
 
 Pembayaran tunggal runcit tidak pernah menjadi kes yang sukar. Fail pembayaran korporat yang sukar.
 
-Pelanggan korporat menghantar satu fail pembayaran — lazimnya `pain.001` — yang mengandungi ratusan atau ribuan pindahan kredit. Pengesahan tidak beroperasi pada fail. Ia beroperasi pada penerima bayaran. Bank oleh itu mesti menyahpukal fail tersebut, membangkitkan satu permintaan bagi setiap baris, dan mengumpul jawapan, setiap satu tertakluk kepada siling lima saat yang sama, sebelum fail boleh dilepaskan. Penjelasan skim sendiri tentang penyediaan pukal wujud kerana perkara ini tidak jelas daripada teks peraturan.
+Pelanggan korporat menghantar satu fail pembayaran: lazimnya `pain.001`: yang mengandungi ratusan atau ribuan pindahan kredit. Pengesahan tidak beroperasi pada fail. Ia beroperasi pada penerima bayaran. Bank oleh itu mesti menyahpukal fail tersebut, membangkitkan satu permintaan bagi setiap baris, dan mengumpul jawapan, setiap satu tertakluk kepada siling lima saat yang sama, sebelum fail boleh dilepaskan. Penjelasan skim sendiri tentang penyediaan pukal wujud kerana perkara ini tidak jelas daripada teks peraturan.
 
 Peraturan menjangka tekanan itu. Pengguna perkhidmatan pembayaran yang bukan pengguna individu boleh menarik diri daripada perkhidmatan pengesahan apabila menghantar berbilang arahan pembayaran sebagai satu pakej, dan boleh menyertainya semula. Peruntukan tunggal itu kini memikul bahagian beban operasi yang jauh melebihi saiznya, dan ia wajar dilayan sebagai kawalan, bukan kemudahan.
 
 Dua akibat menyusul bagi pasukan perbankan korporat.
 
-Penarikan diri ialah **keputusan risiko yang dibuat sekali dan diwarisi ribuan kali**. Bendahari yang mengetepikan pengesahan bagi penghantaran pukal telah membuang satu kawalan penipuan daripada setiap pembayaran dalam setiap fail masa hadapan sehingga keputusan itu dikaji semula. Ia sepatutnya membawa kadens kajian semula setara perubahan mandat, dengan pemilik yang dinamakan, tarikh luput, dan pengesahan semula berkala — bukan kotak semak yang ditetapkan semasa pendaftaran pelanggan lalu tidak pernah dilihat lagi.
+Penarikan diri ialah **keputusan risiko yang dibuat sekali dan diwarisi ribuan kali**. Bendahari yang mengetepikan pengesahan bagi penghantaran pukal telah membuang satu kawalan penipuan daripada setiap pembayaran dalam setiap fail masa hadapan sehingga keputusan itu dikaji semula. Ia sepatutnya membawa kadens kajian semula setara perubahan mandat, dengan pemilik yang dinamakan, tarikh luput, dan pengesahan semula berkala: bukan kotak semak yang ditetapkan semasa pendaftaran pelanggan lalu tidak pernah dilihat lagi.
 
 **Jawapan yang lebih baik terletak di hulu**. Pengesahan pada masa penghantaran fail ialah titik yang salah dalam kitaran hayat: benefisiari telah ditambah ke dalam sistem ERP atau perbendaharaan beberapa minggu lebih awal, dan di situlah nombor akaun yang diganti melakukan kerosakannya. Menjalankan pengesahan semasa pendaftaran benefisiari dan pada setiap perubahan butiran bank berikutnya memindahkan kawalan ke saat perubahan itu berlaku, melegakan tekanan kependaman daripada larian pembayaran sepenuhnya, dan menghasilkan jumlah semakan yang jauh lebih kecil terhadap keputusan yang jauh lebih bernilai. Bank yang menawarkan pengesahan peringkat benefisiari sebagai perkhidmatan tetap kepada pelanggan korporat sedang menyelesaikan masalah sebenar; bank yang hanya mengesahkan semasa penghantaran sedang menyelesaikan tarikh akhir.
 
@@ -175,7 +175,7 @@ Skim mentakrifkan respons. Ia tidak mentakrifkan akibat. Jurang itulah tempat pe
 
 Pertimbangkan urutan yang kini menjadi rutin. Bank membangkitkan amaran padanan hampir. Pembayar meneruskan. Wang masuk ke tangan penipu. Bank melaksanakan kewajipannya dengan tepat dan boleh membuktikannya. Pembayar berkata amaran itu kabur dan dia tidak diberitahu apa sebenarnya yang tidak kena.
 
-Kedua-dua pendirian boleh dipertahankan, dan itulah masalahnya. Peraturan mewajibkan perkhidmatan tersebut dan, apabila sebuah PSP gagal menyediakannya, mempertimbangkan akibat bagi kerugian yang terhasil. Ia tidak menyelesaikan kes apabila perkhidmatan berfungsi, amaran ditunjukkan, dan manusia membuat pilihan yang salah. Pelaksanaan kebangsaan, keputusan ombudsman dan — dari masa ke masa — undang-undang kes akan menyelesaikannya secara tidak sekata di seluruh Negara Anggota.
+Kedua-dua pendirian boleh dipertahankan, dan itulah masalahnya. Peraturan mewajibkan perkhidmatan tersebut dan, apabila sebuah PSP gagal menyediakannya, mempertimbangkan akibat bagi kerugian yang terhasil. Ia tidak menyelesaikan kes apabila perkhidmatan berfungsi, amaran ditunjukkan, dan manusia membuat pilihan yang salah. Pelaksanaan kebangsaan, keputusan ombudsman dan, dari masa ke masa, undang-undang kes akan menyelesaikannya secara tidak sekata di seluruh Negara Anggota.
 
 Tiga perkara menyusul bagi institusi yang lebih rela membentuk hasil itu daripada menerimanya.
 
@@ -196,7 +196,7 @@ Bagi institusi yang sudah beroperasi, kerja sekarang ialah pengukuhan, bukan pen
 5. **Sahkan semula setiap penarikan diri pukal.** Letakkan tarikh luput padanya. Namakan pemiliknya. Jadikan pembaharuan satu keputusan, bukan ketiadaan keputusan.
 6. **Bersedia untuk kelompok bukan euro.** Penyedia di luar zon euro masuk ke dalam skop mengikut jadual kemudian yang berjalan sehingga 2027. Institusi yang beroperasi merentas kedua-duanya sepatutnya membina satu keupayaan, bukan dua.
 
-Peraturan menghapuskan pilihan sama ada hendak mengesahkan atau tidak. Yang tinggal sepenuhnya soal sebaik mana — dan perbezaan antara pelaksanaan yang mengurangkan penipuan dan pelaksanaan yang sekadar memuaskan juruaudit kelihatan pada tiga tempat: skrin padanan hampir, daftar penarikan diri pukal, dan jejak bukti di sebalik satu tindakan mengabaikan amaran.
+Peraturan menghapuskan pilihan sama ada hendak mengesahkan atau tidak. Yang tinggal sepenuhnya soal sebaik mana: dan perbezaan antara pelaksanaan yang mengurangkan penipuan dan pelaksanaan yang sekadar memuaskan juruaudit kelihatan pada tiga tempat: skrin padanan hampir, daftar penarikan diri pukal, dan jejak bukti di sebalik satu tindakan mengabaikan amaran.
 
 ## Soalan Lazim
 
@@ -204,7 +204,7 @@ Peraturan menghapuskan pilihan sama ada hendak mengesahkan atau tidak. Yang ting
 Tidak. Walaupun keperluan ini diperkenalkan melalui Instant Payments Regulation, kewajipan pengesahan melekat pada pindahan kredit dalam skop secara umum, termasuk pindahan kredit SEPA standard, bukan hanya pada SCT Inst. Program yang diskopkan kepada pembayaran segera sahaja telah memandang rendah permukaan integrasinya.
 
 **Bolehkah bank mengenakan caj bagi Verification of Payee?**  
-Tidak kepada pembayar bagi perkhidmatan yang dituntut Article 5c — peraturan mewajibkannya tanpa caj. Perkhidmatan bersebelahan yang melangkaui kewajipan itu, seperti mengesahkan benefisiari semasa pendaftaran atau pada perubahan butiran bank bagi pelanggan korporat, berada di luar kekangan tersebut dan di situlah cadangan komersial wujud secara sah.
+Tidak kepada pembayar bagi perkhidmatan yang dituntut Article 5c: peraturan mewajibkannya tanpa caj. Perkhidmatan bersebelahan yang melangkaui kewajipan itu, seperti mengesahkan benefisiari semasa pendaftaran atau pada perubahan butiran bank bagi pelanggan korporat, berada di luar kekangan tersebut dan di situlah cadangan komersial wujud secara sah.
 
 **Apa yang berlaku jika institusi yang menjawab tidak membalas tepat pada masanya?**  
 Skim menetapkan maksimum lima saat untuk PSP yang meminta memperoleh respons. Tamat masa menghasilkan hasil "verification not possible", iaitu keputusan yang ditakrifkan dan mesti diberitahu kepada pembayar, bukan ralat dalaman untuk disembunyikan. Setiap institusi mesti menentukan, mengikut saluran, sama ada hasil itu menyekat, memberi amaran, atau meneruskan.
@@ -221,6 +221,6 @@ Tidak secara automatik, dan tidak secara seragam. Peraturan mewajibkan perkhidma
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Boleh didapati di: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brussels: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Boleh didapati di: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brussels: EPC. Boleh didapati di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brussels: EPC. Boleh didapati di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brussels: EPC. Boleh didapati di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brussels: EPC. Boleh didapati di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brussels: EPC. Boleh didapati di: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").
