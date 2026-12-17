@@ -152,6 +152,24 @@ def test_dropped_sources_fail_and_internal_drift_warns() -> None:
     assert ("links", "warn") in _kinds(_review(EN, extra))
 
 
+def test_an_eu_source_may_link_the_translation_s_own_language_edition() -> None:
+    law = "https://eur-lex.europa.eu/legal-content/{}/TXT/?uri=CELEX%3A32022R2554"
+    en = EN.replace("## What changes", f"See [DORA]({law.format('EN')}).\n\n## What changes")
+    fr = FR.replace("## Ce qui change", f"Voir [DORA]({law.format('FR')}).\n\n## Ce qui change")
+    assert len(md.parse(en).links) == len(md.parse(EN).links) + 1
+    assert ("links", "fail") not in _kinds(_review(en, fr))
+
+
+def test_an_image_tag_named_in_code_is_not_an_image() -> None:
+    fr = FR.replace("## Ce qui change", "Les balises `<img>` sont réécrites.\n\n## Ce qui change")
+    assert ("structure", "fail") not in _kinds(_review(EN, fr))
+
+
+def test_a_reference_definition_title_is_not_prose() -> None:
+    post = md.parse('Read the paper.\n\n[00]: /research/ "ISO 20022 Research"\n')
+    assert "ISO 20022" not in post.prose
+
+
 @pytest.mark.parametrize(
     "mutation",
     [

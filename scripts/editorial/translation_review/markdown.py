@@ -32,6 +32,7 @@ _ENRICH_RE = re.compile(r"<!-- (enrich|lead)-start -->.*?<!-- \1-end -->", re.DO
 _SIGNOFF_RE = re.compile(r"^!\[divider\]\(.*\Z", re.MULTILINE | re.DOTALL)
 _REF_DEF_RE = re.compile(r"^\[([^\]]+)\]:\s*(\S+)", re.MULTILINE)
 _REF_USE_RE = re.compile(r"\]\[([^\]]+)\]")
+_REF_DEF_LINE_RE = re.compile(r"^\s*\[[^\]]+\]:.*$", re.MULTILINE)
 # Bibliography entries keep the cited source's own title, in its language.
 _REFERENCE_ENTRY_RE = re.compile(r"^\s*[-*]\s.*\(\d{4}\)\..*$", re.MULTILINE)
 # A references section, in any of the five languages, runs to the next
@@ -56,8 +57,8 @@ class Post:
     sentences_text: str = ""
 
     def count(self, pattern: re.Pattern[str]) -> int:
-        """Occurrences of ``pattern`` in the body outside code blocks."""
-        return len(pattern.findall(_FENCE_RE.sub("", self.body)))
+        """Occurrences of ``pattern`` in the body outside code."""
+        return len(pattern.findall(_INLINE_CODE_RE.sub("", _FENCE_RE.sub("", self.body))))
 
     @property
     def headings(self) -> int:
@@ -99,7 +100,7 @@ def _links(body: str) -> list[str]:
 def _prose(body: str) -> str:
     """Body text with code, links' targets, HTML tags and markup removed."""
     text = _FENCE_RE.sub(" ", body)
-    text = _REF_DEF_RE.sub(" ", text)
+    text = _REF_DEF_LINE_RE.sub(" ", text)
     text = _INLINE_CODE_RE.sub(" ", text)
     text = _LINK_RE.sub("]", text)
     text = _REF_USE_RE.sub("]", text)

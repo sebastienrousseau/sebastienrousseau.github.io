@@ -153,10 +153,15 @@ def check_acronyms(en: Post, tr: Post, lang: str) -> list[Finding]:
 _SITE = "https://sebastienrousseau.com"
 
 
+# Sources published in every EU language: the translation may rightly link
+# its own language's edition, so the language segment is not compared.
+_EU_LANG_RE = re.compile(r"(eur-lex\.europa\.eu/legal-content/)[A-Z]{2}/")
+
+
 def _external(links: list[str]) -> set[str]:
     """Off-site sources; the site's own absolute URLs count as internal."""
     return {
-        link.split("#")[0]
+        _EU_LANG_RE.sub(r"\1xx/", link.split("#")[0])
         for link in links
         if link.startswith("http") and not link.startswith(_SITE)
     }

@@ -26,6 +26,7 @@ import json
 import sys
 from collections import Counter
 from pathlib import Path
+from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -55,7 +56,7 @@ def review_pair(en_file: Path, tr_file: Path, lang: str) -> list[checks.Finding]
     return checks.review(en, tr, lang)
 
 
-def review_lang(lang: str, root: Path = ROOT) -> list[dict[str, object]]:
+def review_lang(lang: str, root: Path = ROOT) -> list[dict[str, Any]]:
     """One record per article: slug, file, verdict, findings, prose size."""
     records = []
     for en_slug, en_file, tr_file in pairs(lang, root):
@@ -74,7 +75,7 @@ def review_lang(lang: str, root: Path = ROOT) -> list[dict[str, object]]:
     return records
 
 
-def summary(records: list[dict[str, object]]) -> str:
+def summary(records: list[dict[str, Any]]) -> str:
     """Markdown: per-language totals, failing checks, then failing pages."""
     lines = [
         "# Translation review",
@@ -89,7 +90,7 @@ def summary(records: list[dict[str, object]]) -> str:
     checks_failed = Counter(
         (r["lang"], f["check"])
         for r in records
-        for f in r["findings"]  # type: ignore[attr-defined]
+        for f in r["findings"]
         if f["severity"] == checks.FAIL
     )
     lines += ["", "## Failing checks", "", "| Language | Check | Pages |", "|---|---|---:|"]
@@ -107,14 +108,14 @@ def _parser() -> argparse.ArgumentParser:
     return parser
 
 
-def _write(records: list[dict[str, object]], json_path: Path | None, md_path: Path | None) -> None:
+def _write(records: list[dict[str, Any]], json_path: Path | None, md_path: Path | None) -> None:
     if json_path:
         json_path.write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", "utf-8")
     if md_path:
         md_path.write_text(summary(records), "utf-8")
 
 
-def _print_totals(records: list[dict[str, object]], langs: tuple[str, ...]) -> None:
+def _print_totals(records: list[dict[str, Any]], langs: tuple[str, ...]) -> None:
     for lang in langs:
         mine = [r for r in records if r["lang"] == lang]
         failed = sum(r["verdict"] == "fail" for r in mine)
