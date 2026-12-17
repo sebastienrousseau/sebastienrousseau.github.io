@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Quantum-Safe-Banking 2026 ist ein Lieferprogramm mit einer Deadline, die durch den Schnittpunkt zweier Kurven bestimmt wird: die Vertraulichkeits-Lebensdauer der Daten, die das Institut heute hält, und den Eintrittshorizont eines kryptografisch relevanten Quantencomputers (CRQC). NIST FIPS 203 / 204 / 205 sind seit August 2024 final; CNSA 2.0 legt den US-Bundesendzustand auf 2033 fest; Harvest-now-decrypt-later trifft langlebige Daten bereits heute. Die Quantum-Scorecard auf Vorstandsebene verfolgt vier exakte Prozentsätze: Inventarvollständigkeit, HNDL-Exposition, NIST-Migrationsfortschritt, Krypto-Agilitäts-Reife.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Quantum-Safe-Banking 2026 ist ein Lieferprogramm mit einer Deadline, die durch den Schnittpunkt zweier Kurven bestimmt wird, die Vertraulichkeits-Lebensdauer der Daten, die das Institut heute hält, und den Eintrittshorizont eines kryptografisch relevanten Quantencomputers (CRQC). NIST FIPS 203 / 204 / 205 sind seit August 2024 final; CNSA 2.0 legt den US-Bundesendzustand auf 2033 fest; Harvest-now-decrypt-later trifft langlebige Daten bereits heute. Die Quantum-Scorecard auf Vorstandsebene verfolgt vier exakte Prozentsätze: Inventarvollständigkeit, HNDL-Exposition, NIST-Migrationsfortschritt, Krypto-Agilitäts-Reife.</p>
 <p class="post-lead-heading"><strong>Wichtigste Erkenntnisse</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Die Algorithmusdebatte endete am 13. August 2024.</strong> ML-KEM (FIPS 203), ML-DSA (FIPS 204), SLH-DSA (FIPS 205) sind die Antworten. Banken, die 2026 noch interne Bewertungen fahren, um „den Sieger zu küren", sind 18 Monate im Rückstand.</li>
@@ -201,7 +201,7 @@ Das harte Problem ist die Skalierung: Zehntausende TLS-Endpunkte, Hunderte HSM-P
 
 ### Transaktions- und Firmenkundenbanken
 
-Der Migrationsumfang ist enger als auf G-SIB-Niveau, aber die HNDL-Exposition ist akut: grenzüberschreitende SWIFT-Nachrichten, strukturierte Zahlungsdaten mit PII von Firmenkundenkontrahenten, Dokumentenaustausch-Plattformen mit Handelsfinanzierungs-Dokumentation und Reporting-Archive mit langer Aufbewahrung. Priorisieren Sie hybrides TLS auf jedem kundenseitigen Endpunkt und PQC at rest für Aufbewahrungsarchive. Drängen Sie HSM-Lieferanten in die Verantwortung: das Plattformteam des Firmenkundengeschäfts hat direkte Beschaffungs-Hebel, die dem Wholesale-Technologie-Team oft fehlen.
+Der Migrationsumfang ist enger als auf G-SIB-Niveau, aber die HNDL-Exposition ist akut: grenzüberschreitende SWIFT-Nachrichten, strukturierte Zahlungsdaten mit PII von Firmenkundenkontrahenten, Dokumentenaustausch-Plattformen mit Handelsfinanzierungs-Dokumentation und Reporting-Archive mit langer Aufbewahrung. Priorisieren Sie hybrides TLS auf jedem kundenseitigen Endpunkt und PQC at rest für Aufbewahrungsarchive. Drängen Sie HSM-Lieferanten in die Verantwortung, das Plattformteam des Firmenkundengeschäfts hat direkte Beschaffungs-Hebel, die dem Wholesale-Technologie-Team oft fehlen.
 
 ### Regionalbanken
 

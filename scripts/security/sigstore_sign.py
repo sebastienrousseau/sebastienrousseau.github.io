@@ -30,7 +30,7 @@ says "Signed" but isn't is worse than no footer at all). To activate:
   5. CI/runtime sets the env vars from secrets.
   6. Push and watch the build sign every dated article.
 
-Until then this script prints a one-line status and exits 0: so the
+Until then this script prints a one-line status and exits 0, so the
 build stays green; just no signatures are emitted.
 
 See ``DEPLOY.md`` for the runbook.

@@ -8,7 +8,7 @@ Pins the contract between the search runtime and the rest of the build so a
 future edit can't silently break it:
 
   1. Every strings.json key the search-ui generator projects (``FIELDS``) exists
-     in the EN reference: and therefore, via the parity gate, in all 28 locales.
+     in the EN reference, and therefore, via the parity gate, in all 28 locales.
   2. The locale manifest the client fetches covers every active locale and points
      each at the right ``search-index.json`` shard (EN at root, others under
      ``/<code>/``).

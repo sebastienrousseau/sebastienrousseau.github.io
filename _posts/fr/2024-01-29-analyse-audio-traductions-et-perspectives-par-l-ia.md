@@ -30,7 +30,7 @@ Le processus comprend cinq étapes distinctes :
 1. **Téléchargement** : l'utilisateur envoie un fichier audio via l'interface Web de CherryPy. CherryPy stocke le fichier dans un répertoire temporaire et renvoie un identifiant de tâche.
 2. **Transcription** : Audio Analyser envoie le fichier à l'API REST de transcription par lots d'Azure. La transcription par lots étant asynchrone, l'application interroge régulièrement le point de terminaison de l'état de la tâche et attend que l'état `Succeeded` soit atteint avant de poursuivre.
 3. **PNL** : le texte brut de la transcription est transmis à Azure AI Language pour l'extraction d'expressions clés, la reconnaissance des entités nommées (NER), l'analyse des sentiments et la détection de la langue.
-4. **Traduction** (facultative) : si une langue cible est spécifiée, la transcription est envoyée à Azure Translator, et l'analyse NLP est réexécutée sur le texte traduit.
+4. **Traduction** (facultative), si une langue cible est spécifiée, la transcription est envoyée à Azure Translator, et l'analyse NLP est réexécutée sur le texte traduit.
 5. **Sortie** : les résultats sont enregistrés dans le format de sortie sélectionné (JSON, TXT ou SQLite) et affichés dans l'interface utilisateur Web de CherryPy.
 
 Les seules dépendances d'exécution ne faisant pas partie de la bibliothèque standard de Python sont `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` et `cherrypy`. Toutes les informations d'identification Azure sont lues à partir des variables d'environnement.

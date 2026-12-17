@@ -117,7 +117,7 @@ Die Acid-Jazz-Erneuerung in Großbritannien 2026 ist kein museales Nostalgiestü
 
 ## Warum Acid Jazz heute wieder aktuell wirkt
 
-Acid Jazz war von Beginn an eine Hybridform. Er trug Jazz-Harmonik, Funk-Rhythmik, Soul-Gesang, Hip-Hop-Samplingkultur, Mod-Ästhetik, Club-DJ-Logik, Hammond-Orgel-Wärme und Tanzflächen-Pragmatismus in sich. Das macht ihn ungewöhnlich kompatibel mit dem Livemusikklima 2026, in dem das Publikum Musikalität will: aber auch Bewegung.
+Acid Jazz war von Beginn an eine Hybridform. Er trug Jazz-Harmonik, Funk-Rhythmik, Soul-Gesang, Hip-Hop-Samplingkultur, Mod-Ästhetik, Club-DJ-Logik, Hammond-Orgel-Wärme und Tanzflächen-Pragmatismus in sich. Das macht ihn ungewöhnlich kompatibel mit dem Livemusikklima 2026, in dem das Publikum Musikalität will, aber auch Bewegung.
 
 Die Erneuerung ist daher keine saubere Wiedergeburt. Sie ist die Reaktivierung einer Methode: Jazz ernst nehmen, ohne ihn statisch werden zu lassen; Groove ernst nehmen, ohne ihn zu verflachen; und Clubkultur mit instrumentaler Musikalität in einen Dialog treten lassen.
 
@@ -133,7 +133,7 @@ Die Rolle des Labels ist nicht rein archivarisch. Es stiftet Kontinuität zwisch
 
 Presto Music hebt *Smokin’ Aces* von Bangs & Talbot als Acid-Jazz-Veröffentlichung vom 23. Januar 2026 hervor und beschreibt das Album als Reunion von Chris Bangs und Mick Talbot mit Groove, Funk, Soul und Fusion-Klangfarben aus Europa, Afrika, Asien und den Amerikas ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
-Das ist deshalb bedeutsam, weil eine Acid-Jazz-Erneuerung neue Studioarbeiten braucht: nicht nur Jubiläumstourneen. Eine Veröffentlichung wie *Smokin’ Aces* signalisiert dem Publikum, dass dieser Sound heute noch komponiert, arrangiert, aufgenommen und kuratiert werden kann.
+Das ist deshalb bedeutsam, weil eine Acid-Jazz-Erneuerung neue Studioarbeiten braucht, nicht nur Jubiläumstourneen. Eine Veröffentlichung wie *Smokin’ Aces* signalisiert dem Publikum, dass dieser Sound heute noch komponiert, arrangiert, aufgenommen und kuratiert werden kann.
 
 ### 3. Der Livekreis trägt die Geschichte weiter
 
@@ -155,7 +155,7 @@ The Brand New Heavies bleiben ein zentraler Referenzpunkt, weil sie Acid Jazz in
 
 ### Galliano
 
-Die Präsenz von Galliano ist bedeutsam, weil die Band Acid Jazz als Londoner Clubkultur repräsentiert: nicht nur als instrumentalen Jazz-Funk. Im Kontext 2026 verbindet sich diese Seite der Geschichte auf natürliche Weise mit Spoken Word, Broken Beat, Neo-Soul und DJ-gesteuertem Live-Programm.
+Die Präsenz von Galliano ist bedeutsam, weil die Band Acid Jazz als Londoner Clubkultur repräsentiert, nicht nur als instrumentalen Jazz-Funk. Im Kontext 2026 verbindet sich diese Seite der Geschichte auf natürliche Weise mit Spoken Word, Broken Beat, Neo-Soul und DJ-gesteuertem Live-Programm.
 
 ### The James Taylor Quartet
 

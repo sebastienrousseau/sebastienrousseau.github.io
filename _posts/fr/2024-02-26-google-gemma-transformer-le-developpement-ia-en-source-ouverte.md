@@ -186,7 +186,7 @@ Gemma peut renforcer la productivité des développeurs en fournissant des inter
 
 ### 7. Applications multimodales
 
-Avec sa capacité à traiter des informations à travers texte, voix et vision, Gemma est polyvalent pour les cas d'usage multimodaux. Cette fonctionnalité est particulièrement bénéfique pour les applications nécessitant une interaction avec les utilisateurs de manière plus naturelle et intuitive : comme les expériences VR et AR.
+Avec sa capacité à traiter des informations à travers texte, voix et vision, Gemma est polyvalent pour les cas d'usage multimodaux. Cette fonctionnalité est particulièrement bénéfique pour les applications nécessitant une interaction avec les utilisateurs de manière plus naturelle et intuitive, comme les expériences VR et AR.
 
 La nature open source de Gemma et sa polyvalence technique en font un outil précieux pour les entreprises cherchant à exploiter l'IA dans leurs besoins opérationnels. Gemma est habile à créer des assistants virtuels et chatbots qui améliorent l'expérience client et peut gérer de grandes quantités d'analyse de données. Son modèle open source encourage également l'innovation et la collaboration, permettant aux entreprises de personnaliser Gemma pour répondre à leurs besoins.
 

@@ -9,11 +9,11 @@ name: kv-burndown
 # Policy: docs/adr/0001-kv-free-tier-policy.md
 #
 # Required repository secrets:
-#   CLOUDFLARE_API_TOKEN, token with "Account › Account Analytics › Read"
-#   CLOUDFLARE_ACCOUNT_ID, the account tag (32-hex)
+#   CLOUDFLARE_API_TOKEN: token with "Account › Account Analytics › Read"
+#   CLOUDFLARE_ACCOUNT_ID: the account tag (32-hex)
 #
 # Required repository variable (optional):
-#   KV_BURNDOWN_ISSUE, issue number for the sticky comment (defaults to none;
+#   KV_BURNDOWN_ISSUE: issue number for the sticky comment (defaults to none;
 #                       missing variable just prints to the run log).
 on:
   schedule:

@@ -36,7 +36,7 @@ L'ingénierie des prompts intervient à ces trois niveaux. Le prompt système co
 1. **Formulation de la tâche** : la manière dont l'instruction décrit l'objectif
 2. **Format d'entrée** : texte brut, JSON structuré, listes numérotées, tableaux Markdown
 3. **Exemples** : combien et sous quelle forme (« zero-shot » ou « few-shot »)
-4. **Structure de raisonnement** : si le modèle reçoit pour instruction de raisonner avant de répondre
+4. **Structure de raisonnement**, si le modèle reçoit pour instruction de raisonner avant de répondre
 5. **Contraintes de sortie** : format, longueur, langue, schéma JSON
 
 Il est tout aussi important de comprendre ce que la consigne du système ne peut pas faire. Dans la plupart des déploiements de LLM en 2024, une entrée utilisateur ou un document récupéré, s'il est suffisamment bien conçu, peut partiellement passer outre les instructions du système : c'est ce qu'on appelle la « surface d'injection de consigne ».
@@ -51,7 +51,7 @@ Classify the sentiment of this sentence as positive, negative, or neutral:
 Sentiment:
 ```
 
-**La technique du few-shot prompting** fournit k exemples avant l'entrée cible. Brown et al. (2020) ont montré que les performances de GPT-3 sur les benchmarks de TALN s'amélioraient avec k, pour atteindre un plateau autour de 10 à 32 exemples pour la plupart des tâches. La conclusion contre-intuitive de Min et al. (2022) est contre-intuitif : les exemples n'ont pas besoin d'être *correctement* étiquetés. Le modèle les utilise principalement pour déduire le format de sortie et la structure de la tâche : et non pour apprendre la correspondance sous-jacente. La fourniture d'exemples mal étiquetés n'a entraîné qu'une baisse de précision d'environ 2 % par rapport aux exemples correctement étiquetés sur plusieurs benchmarks.
+**La technique du few-shot prompting** fournit k exemples avant l'entrée cible. Brown et al. (2020) ont montré que les performances de GPT-3 sur les benchmarks de TALN s'amélioraient avec k, pour atteindre un plateau autour de 10 à 32 exemples pour la plupart des tâches. La conclusion contre-intuitive de Min et al. (2022) est contre-intuitif : les exemples n'ont pas besoin d'être *correctement* étiquetés. Le modèle les utilise principalement pour déduire le format de sortie et la structure de la tâche, et non pour apprendre la correspondance sous-jacente. La fourniture d'exemples mal étiquetés n'a entraîné qu'une baisse de précision d'environ 2 % par rapport aux exemples correctement étiquetés sur plusieurs benchmarks.
 
 Limite majeure : Wei et al. (2022) ont constaté que la technique de « few-shot prompting » ne produit des gains émergents constants que dans les modèles comptant plus d'environ 100 milliards de paramètres. Les modèles plus petits ne parviennent pas à généraliser de manière fiable à partir d'exemples fournis en contexte et peuvent produire avec certitude des résultats erronés qui, à première vue, correspondent au format de l'exemple.
 

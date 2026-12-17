@@ -112,7 +112,7 @@ site_software: "Static Site Generator, Rust"
   <li><strong>The CTPP designation regime is opening.</strong> AWS, Microsoft (Azure), Google (GCP), and Salesforce sit inside or near the designation perimeter. Designation gives the European Supervisory Authorities direct oversight: information requests, on-site inspections, supervisory recommendations. Cloud-provider concentration is now a regulated supervisory metric.</li>
   <li><strong>Platform engineering is the operating-model deliverable.</strong> Five named runtime primitives: Kubernetes-based paved roads, Backstage (or equivalent) developer portal, GitOps via ArgoCD or Flux, Open Policy Agent at admission, OpenTelemetry end-to-end. Evidence at the speed of the pipeline beats documentation packets at exam time.</li>
   <li><strong>Sovereign cloud is engineered, not branded.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, Google Cloud sovereign partnerships (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud, and the Gaia-X-aligned options each address a specific Schrems II + DORA Article 28 + EBA/GL/2019/02 outsourcing dimension. None is a turnkey answer.</li>
-  <li><strong>Tested exit evidence is the differentiator.</strong> EBA/GL/2019/02 paragraphs 81 and 113-117 require substitutability assessment and exit-strategy execution evidence: not just an exit plan PDF. Quarterly tabletop is insufficient; supervisors expect at least one annual end-to-end exit-execution test for any critical or important function.</li>
+  <li><strong>Tested exit evidence is the differentiator.</strong> EBA/GL/2019/02 paragraphs 81 and 113-117 require substitutability assessment and exit-strategy execution evidence, not just an exit plan PDF. Quarterly tabletop is insufficient; supervisors expect at least one annual end-to-end exit-execution test for any critical or important function.</li>
   <li><strong>RTO and RPO numbers come from CIF inventory, not engineering convenience.</strong> Each critical or important function (CIF) gets a tier-based RTO / RPO target (typically 2h / 15min for Tier 1, 4h / 1h for Tier 2, 24h / 4h for Tier 3) derived from the institution's business-impact analysis, not from what the platform team can deliver.</li>
 </ul>
 </aside>
@@ -248,7 +248,7 @@ The platform-engineering investment is justified at this tier but the scope is c
 
 ### Regional and Smaller Banks
 
-Vendor selection over internal build. Pick a banking-platform vendor whose Kubernetes-native architecture is documented, whose Article 8 register integration is built in, and whose DORA Article 28 contractual content commitments are clear. The internal engineering capability is around configuration, monitoring, and incident response: not platform construction.
+Vendor selection over internal build. Pick a banking-platform vendor whose Kubernetes-native architecture is documented, whose Article 8 register integration is built in, and whose DORA Article 28 contractual content commitments are clear. The internal engineering capability is around configuration, monitoring, and incident response, not platform construction.
 
 ### Fintechs, PSPs, and SaaS Providers Serving Banks
 

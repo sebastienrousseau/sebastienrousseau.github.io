@@ -102,7 +102,7 @@ Pour l'instant, les réponses demeurent incertaines. Mais la marge pour différe
 
 **10 000 qubits peuvent-ils réellement casser le chiffrement RSA ?**
 
-Théoriquement, oui : avec des nuances importantes. Alors que les estimations précédentes suggéraient des millions de qubits physiques requis, de nouvelles recherches sur les codes de correction d'erreurs à haut rendement et les réseaux d'atomes neutres reconfigurables suggèrent que le seuil est significativement plus bas. Cependant, à 10 000 qubits, le temps d'exécution estimé pour factoriser RSA-2048 reste extrêmement long : potentiellement des années de fonctionnement continu. Des attaques plus rapides demandent plus de qubits, vraisemblablement dans la fourchette des dizaines de milliers. L'article représente une projection fondée sur des hypothèses modélisées, non une démonstration sur un système opérationnel.
+Théoriquement, oui, avec des nuances importantes. Alors que les estimations précédentes suggéraient des millions de qubits physiques requis, de nouvelles recherches sur les codes de correction d'erreurs à haut rendement et les réseaux d'atomes neutres reconfigurables suggèrent que le seuil est significativement plus bas. Cependant, à 10 000 qubits, le temps d'exécution estimé pour factoriser RSA-2048 reste extrêmement long : potentiellement des années de fonctionnement continu. Des attaques plus rapides demandent plus de qubits, vraisemblablement dans la fourchette des dizaines de milliers. L'article représente une projection fondée sur des hypothèses modélisées, non une démonstration sur un système opérationnel.
 
 **Quel chiffrement est le plus à risque face au calcul quantique ?**
 

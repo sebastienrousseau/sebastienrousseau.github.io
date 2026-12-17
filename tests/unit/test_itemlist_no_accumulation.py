@@ -6,7 +6,7 @@
 Postbuild is re-run over built pages. This pass inserted a fresh
 ``<script type="application/ld+json">`` before ``</body>`` every time,
 with nothing checking for one already there, so /projects/ gained a full
-29-item ItemList graph on each run: about 18.7 KB: and never reached a
+29-item ItemList graph on each run: about 18.7 KB, and never reached a
 fixed point.
 
 The strip is scoped to this pass's own signature *including the page

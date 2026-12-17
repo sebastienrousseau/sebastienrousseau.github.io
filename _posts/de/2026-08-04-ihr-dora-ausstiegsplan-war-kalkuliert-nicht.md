@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Ihr DORA-Ausstiegsplan war kalkuliert, nicht geplant. Der Preis verschwindet im Januar.
 
-**In fünf Monaten wird die Rechnung, die den Cloud-Ausstieg undenkbar machte, per Gesetz auf null gesetzt: und mit ihr verschwindet die haltbarste Ausrede im Drittparteienrisikomanagement.** DORA verlangt Ausstiegsstrategien für IKT-Dienstleistungen, die kritische oder wichtige Funktionen unterstützen, seit dem Tag seiner Anwendbarkeit. Die meisten Banken haben sie geschrieben. Deutlich weniger haben sie kalkuliert, und noch weniger haben sie geprobt, denn die ehrliche Antwort auf „Was bräuchte es, um zu gehen?" enthielt eine Egress-Rechnung, die niemand einem Kostenausschuss vorlegen wollte. Ab dem **12. Januar 2027** schafft die EU-Datenverordnung Wechselentgelte vollständig ab, Datenegress eingeschlossen. Das macht die Migration nicht leicht. Es entfernt das eine Hindernis, das sich als unüberwindbar bezeichnen ließ, ohne dass jemand prüfen musste, ob es das war: und ist die kommerzielle Schranke erst weg, bleibt eine technische Frage, deren Beantwortung eine Aufsicht verlangen darf.
+**In fünf Monaten wird die Rechnung, die den Cloud-Ausstieg undenkbar machte, per Gesetz auf null gesetzt, und mit ihr verschwindet die haltbarste Ausrede im Drittparteienrisikomanagement.** DORA verlangt Ausstiegsstrategien für IKT-Dienstleistungen, die kritische oder wichtige Funktionen unterstützen, seit dem Tag seiner Anwendbarkeit. Die meisten Banken haben sie geschrieben. Deutlich weniger haben sie kalkuliert, und noch weniger haben sie geprobt, denn die ehrliche Antwort auf „Was bräuchte es, um zu gehen?" enthielt eine Egress-Rechnung, die niemand einem Kostenausschuss vorlegen wollte. Ab dem **12. Januar 2027** schafft die EU-Datenverordnung Wechselentgelte vollständig ab, Datenegress eingeschlossen. Das macht die Migration nicht leicht. Es entfernt das eine Hindernis, das sich als unüberwindbar bezeichnen ließ, ohne dass jemand prüfen musste, ob es das war, und ist die kommerzielle Schranke erst weg, bleibt eine technische Frage, deren Beantwortung eine Aufsicht verlangen darf.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -94,9 +94,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Kostenlos ist nicht dasselbe wie einfach.</strong> Die Verordnung entfernt das Entgelt, nicht die Neuarchitektur. Abhängigkeiten von Managed Services werden nicht portabel, weil der Transfer gratis wurde.</li>
-  <li><strong>„Hinreichend getestet" ist die Formulierung, die beißt.</strong> DORA verlangte getestete Ausstiegspläne, nicht geschriebene: und die kommerzielle Ausrede für die Lücke wird zu einem bekannten Datum zurückgezogen.</li>
+  <li><strong>„Hinreichend getestet" ist die Formulierung, die beißt.</strong> DORA verlangte getestete Ausstiegspläne, nicht geschriebene, und die kommerzielle Ausrede für die Lücke wird zu einem bekannten Datum zurückgezogen.</li>
   <li><strong>Die Verträge sind die kurzfristige Arbeit.</strong> Klauseln rund um ein Entgeltregime, das aufhört zu existieren, müssen vor dem Verlängerungszyklus neu geschrieben werden, nicht danach.</li>
-  <li><strong>Die unbequeme Frage ist Konzentration.</strong> Ist der Ausstieg nun billig und trotzdem nicht glaubhaft, liegt der Grund in der Architektur: und genau danach fragen Aufseher.</li>
+  <li><strong>Die unbequeme Frage ist Konzentration.</strong> Ist der Ausstieg nun billig und trotzdem nicht glaubhaft, liegt der Grund in der Architektur, und genau danach fragen Aufseher.</li>
 </ul>
 <p class="post-lead-related"><strong>Weiterführende Lektüre:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA hat Sie von NIS2 befreit. Vom CRA befreit es Sie nicht.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Aus dem Red Team wurde eine beaufsichtigte Lieferkette: was DORAs TLPT-Regime wirklich verlangt</a>.</p>
 </aside>
@@ -113,11 +113,11 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Die EU-Datenverordnung ist die Verordnung (EU) 2023/2854. Ihre Wechselbestimmungen kamen in Stufen, und es lohnt, diese Stufen präzise zu benennen, weil der Endzustand ungewöhnlich unmissverständlich ist.
 
-Seit dem **12. September 2025** haben Kunden erfasster Datenverarbeitungsdienste einen gesetzlichen Anspruch auf Anbieterwechsel, und Anbieter schulden technische Mitwirkung, damit die Portierung funktioniert: nicht bloß deren grundsätzliche Duldung.
+Seit dem **12. September 2025** haben Kunden erfasster Datenverarbeitungsdienste einen gesetzlichen Anspruch auf Anbieterwechsel, und Anbieter schulden technische Mitwirkung, damit die Portierung funktioniert, nicht bloß deren grundsätzliche Duldung.
 
 Seit Inkrafttreten der Verordnung hat eine Übergangsregelung gedeckelt, was Anbieter verlangen dürfen. In diesem Fenster durften Wechsel- und Egress-Entgelte die dem Anbieter tatsächlich entstandenen und unmittelbar mit dem betreffenden Wechselvorgang verbundenen Kosten nicht übersteigen. Keine Marge, keine strategische Bepreisung.
 
-Ab dem **12. Januar 2027** sind Wechselentgelte nach der Regelung zum schrittweisen Wegfall in Artikel 29 vollständig untersagt. Das schließt Entgelte für Datenegress ein: die Bepreisung pro Gigabyte, die den größten Anteil daran hatte, dass die Modellierung eines Ausstiegs prohibitiv wirkte.
+Ab dem **12. Januar 2027** sind Wechselentgelte nach der Regelung zum schrittweisen Wegfall in Artikel 29 vollständig untersagt. Das schließt Entgelte für Datenegress ein, die Bepreisung pro Gigabyte, die den größten Anteil daran hatte, dass die Modellierung eines Ausstiegs prohibitiv wirkte.
 
 Daraus folgen unmittelbar drei Konsequenzen, und nur eine davon handelt von Geld.
 
@@ -145,7 +145,7 @@ Darunter leisteten drei härtere Beschränkungen die eigentliche Arbeit, und kei
 | Vertragsklauseln rund um diese Entgelte | Nein: sie müssen neu verhandelt werden |
 | Kopplung an Managed Services | Nein: Neuarchitektur, kein Transfer |
 | Datengravitation im analytischen Bestand | Nein |
-| Fehlen einer geprobten Umschaltung | Nein: das ist die Arbeit |
+| Fehlen einer geprobten Umschaltung | Nein, das ist die Arbeit |
 
 Die rechte Spalte ist der Punkt. Eine Zeile ändert sich, und es ist die, die stellvertretend für alle anderen stand.
 
@@ -184,7 +184,7 @@ Es gibt eine unbequeme Möglichkeit, die benannt gehört, weil das Januar-Datum 
 
 Ist der Wechsel kostenlos und der Ausstieg dennoch nicht glaubhaft, dann waren die Kosten nie die bindende Beschränkung. Die bindende Beschränkung war Konzentration: eine kritische Funktion auf einem Anbieter, den sie praktisch nicht verlassen kann. Genau diesen Zustand soll das Drittparteienregime von DORA sichtbar machen, und genau deshalb werden kritische IKT-Drittdienstleister benannt und beaufsichtigt.
 
-Das ist kein Argument, Lasten zurückzuholen. Die Cloud bleibt für das meiste, was Banken betreiben, die richtige Antwort, und ein schlecht ausgeführter Ausstieg ist schlimmer als eine gut gesteuerte Abhängigkeit. Es ist ein Argument dafür, zu wissen, in welcher der beiden Lagen man ist: und es belegen zu können. Das Institut, das sagen kann „wir haben einen Teilausstieg dieses Dienstes getestet, er dauerte elf Wochen, das ist kaputtgegangen", führt ein grundlegend anderes Aufsichtsgespräch als jenes, das ein vierzigseitiges Dokument und eine Schätzung vorlegt.
+Das ist kein Argument, Lasten zurückzuholen. Die Cloud bleibt für das meiste, was Banken betreiben, die richtige Antwort, und ein schlecht ausgeführter Ausstieg ist schlimmer als eine gut gesteuerte Abhängigkeit. Es ist ein Argument dafür, zu wissen, in welcher der beiden Lagen man ist, und es belegen zu können. Das Institut, das sagen kann „wir haben einen Teilausstieg dieses Dienstes getestet, er dauerte elf Wochen, das ist kaputtgegangen", führt ein grundlegend anderes Aufsichtsgespräch als jenes, das ein vierzigseitiges Dokument und eine Schätzung vorlegt.
 
 Die Verordnung hat die Ausrede entfernt. Das Problem hat sie nicht entfernt, und das war nie zu erwarten.
 
@@ -195,10 +195,10 @@ Fünf Schritte, und der erste ist keine Vertragsprüfung.
 1. **Wählen Sie eine kritische oder wichtige Funktion und kalkulieren Sie den Ausstieg ehrlich: jetzt, zu den alten Preisen.** Sie wollen die Zahl, solange Egress noch einen Preis hat, denn sie sagt Ihnen, wie viel Ihrer Zurückhaltung je finanziell war. Häufig lautet die Antwort: weniger, als alle annahmen.
 2. **Proben Sie einen Teilausstieg.** Nicht den gesamten Bestand. Ein Dienst, eine Abhängigkeit, eine Wiederherstellung bei einem zweiten Anbieter oder auf eigener Infrastruktur, mit laufender Uhr. Das Ergebnis ist eine Dauer und eine Mängelliste: genau das, worum „hinreichend getestet" bittet.
 3. **Inventarisieren Sie die Klauseln, die im Januar sterben.** Wechselentgelte, Egress-Bepreisung, darauf zugeschnittene Unterstützungspflichten. Arbeiten Sie Korrekturen in den Verlängerungszyklus ein, statt undurchsetzbare Bestimmungen aus Trägheit in Kraft zu lassen.
-4. **Trennen Sie Transfer und Neuschreiben, je Last.** Zwei Spalten. Was sich bei kostenlosem Egress bewegen ließe, und was neu gebaut werden müsste. Die zweite Spalte ist Ihr wirklicher Ausstiegshorizont: und die Zahl, die der Vorstand nie bekommen hat.
+4. **Trennen Sie Transfer und Neuschreiben, je Last.** Zwei Spalten. Was sich bei kostenlosem Egress bewegen ließe, und was neu gebaut werden müsste. Die zweite Spalte ist Ihr wirklicher Ausstiegshorizont, und die Zahl, die der Vorstand nie bekommen hat.
 5. **Geben Sie der Fähigkeit zwischen den Tests einen Verantwortlichen.** Ausstiegsbereitschaft ist eine Eigenschaft der aktuellen Architektur, kein Dokument mit Überprüfungsdatum. Ohne benannten Verantwortlichen verfällt sie leise mit jedem Sprint, der eine Managed-Abhängigkeit hinzufügt.
 
-Regulatorische Entlastung kommt meist als etwas, das entfernt wird. Diese entfernt eine Zahl, die stellvertretend für ein Argument stand. Am schlechtesten werden 2027 nicht die Institute dastehen, die weiterhin bei einem einzigen Anbieter sind: das werden die meisten sein. Sondern jene, die zwei Jahre lang der Aufsicht sagten, die Kosten seien das Hindernis, und im Januar nichts zu sagen haben, wenn sie es nicht mehr sind.
+Regulatorische Entlastung kommt meist als etwas, das entfernt wird. Diese entfernt eine Zahl, die stellvertretend für ein Argument stand. Am schlechtesten werden 2027 nicht die Institute dastehen, die weiterhin bei einem einzigen Anbieter sind, das werden die meisten sein. Sondern jene, die zwei Jahre lang der Aufsicht sagten, die Kosten seien das Hindernis, und im Januar nichts zu sagen haben, wenn sie es nicht mehr sind.
 
 ## Häufig gestellte Fragen
 
@@ -215,7 +215,7 @@ Ja. Seit dem 12. September 2025 haben Kunden einen gesetzlichen Anspruch auf Anb
 Artikel 28 Absatz 8 verlangt Ausstiegsstrategien für IKT-Dienstleistungen, die kritische oder wichtige Funktionen unterstützen, und fordert, dass sie umfassend, dokumentiert, hinreichend getestet und regelmäßig überprüft sind. Die Kosten waren der praktische Grund, warum der Testteil unerfüllt blieb. Dieser Grund entfällt.
 
 **Wir sind bei einem Hyperscaler und bleiben dort. Betrifft uns das?**  
-Ja, und wohl stärker. Die Pflicht ist, eine getestete Ausstiegsfähigkeit zu haben, nicht sie auszuüben. Bleiben ist eine Entscheidung; nicht gehen zu können ist ein Konzentrationsrisiko: und nach Januar lässt sich Letzteres nicht mehr dem Egress-Preis zuschreiben.
+Ja, und wohl stärker. Die Pflicht ist, eine getestete Ausstiegsfähigkeit zu haben, nicht sie auszuüben. Bleiben ist eine Entscheidung; nicht gehen zu können ist ein Konzentrationsrisiko, und nach Januar lässt sich Letzteres nicht mehr dem Egress-Preis zuschreiben.
 
 **Was ist in diesem Quartal am nützlichsten?**  
 Einen Teilausstieg einer kritischen oder wichtigen Funktion proben und festhalten, wie lange er dauerte und was scheiterte. Dieses Artefakt beantwortet die Aufsichtsfrage, bemisst das echte Problem und ist mehr wert als beliebig viel weitere Planung.

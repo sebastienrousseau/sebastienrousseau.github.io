@@ -96,7 +96,7 @@ site_software: "Static Site Generator, Rust"
   <li><strong>La liquidité préfinancée est le coût caché des rails instantanés.</strong> FedNow et RTP exigent l'un comme l'autre des soldes de compte joint préfinancés 24/7/365. Une banque qui exploite les deux sans stratégie de compensation immobilise deux poches de cash inactif et n'en rémunère aucune.</li>
   <li><strong>ISO 20022 pacs.008 est le pont, pas un projet de migration.</strong> La charge XML structurée (BIC des agents débiteur/créancier, information de remise structurée, blocs de reporting réglementaire, codes de motif) est ce qui rend les données du core bancaire exploitables par les API A2A et Open Banking sans traduction avec perte.</li>
   <li><strong>Les stablecoins sont un actif de règlement, pas un rail.</strong> USDC et dépôts tokenisés règlent en atomique contre une liquidité on-chain. Ils délogent la banque correspondante sur les corridors dollar. Ils ne délogent ni la carte au point de vente ni l'ACH sur la paie.</li>
-  <li><strong>La couche d'orchestration est agnostique par construction.</strong> Si le moteur de routage s'arrime au SDK d'un fournisseur de rail unique, la banque hérite du pouvoir de fixation des prix de ce fournisseur. Construire le moteur comme une abstraction fine au-dessus de drivers spécifiques à chaque rail : pas comme un wrapper d'API fournisseur.</li>
+  <li><strong>La couche d'orchestration est agnostique par construction.</strong> Si le moteur de routage s'arrime au SDK d'un fournisseur de rail unique, la banque hérite du pouvoir de fixation des prix de ce fournisseur. Construire le moteur comme une abstraction fine au-dessus de drivers spécifiques à chaque rail, pas comme un wrapper d'API fournisseur.</li>
 </ul>
 <p class="post-lead-related"><strong>À lire ensuite :</strong> <a href="/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026/">Le UK Payments Forward Plan en 2026 : stablecoins, Open Banking, dépôts tokenisés et paiements agentiques</a>, <a href="/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/">Stablecoins vs dépôts tokenisés en 2026 : ce que les banques doivent réellement défendre</a>, <a href="/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/">Liquidité programmable en 2026 : IA, dépôts tokenisés et orchestration de trésorerie temps réel</a>.</p>
 </aside>
@@ -249,7 +249,7 @@ Commencer par pacs.008 en sortie, pain.001 en entrée (l'initiation de virement 
 
 **Quelle taille de solde préfinancé FedNow exige-t-il réellement ?**
 
-Cela dépend du volume du participant. Une banque voyant un pic horaire de sortie de paiements instantanés à 50 M$ a besoin d'environ cet ordre de grandeur sur son compte joint FedNow à la Fed, dimensionné pour l'heure à venir. Avec une automatisation des balayages indexée sur la demande prévue, le solde en régime peut s'établir plus près de la médiane que du pic : mais le pic doit rester couvrable en quelques minutes.
+Cela dépend du volume du participant. Une banque voyant un pic horaire de sortie de paiements instantanés à 50 M$ a besoin d'environ cet ordre de grandeur sur son compte joint FedNow à la Fed, dimensionné pour l'heure à venir. Avec une automatisation des balayages indexée sur la demande prévue, le solde en régime peut s'établir plus près de la médiane que du pic, mais le pic doit rester couvrable en quelques minutes.
 
 ## Références
 

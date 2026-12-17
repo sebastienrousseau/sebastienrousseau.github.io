@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Les deux actifs ne sont pas la même monnaie.</strong> Les stablecoins sont des passifs d'émetteur adossés à des réserves ; les dépôts tokenisés sont des passifs directs de banque commerciale : créances différentes, périmètres réglementaires différents, modes de défaillance différents.</li>
   <li><strong>Le modèle défendable est hybride par conception.</strong> Les banques ont besoin des deux : stablecoins pour l'interopérabilité externe et la couverture 24×7, dépôts tokenisés pour maintenir la franchise de dépôts au bilan et rendre la liquidité intra-journalière programmable.</li>
-  <li><strong>Le modèle de contrôle doit être en temps réel.</strong> Les décisions AML, sanctions, liquidité, règlement et risque opérationnel doivent s'exécuter à la vitesse de la monnaie programmable : pas rétrospectivement sur des fichiers batch.</li>
+  <li><strong>Le modèle de contrôle doit être en temps réel.</strong> Les décisions AML, sanctions, liquidité, règlement et risque opérationnel doivent s'exécuter à la vitesse de la monnaie programmable, pas rétrospectivement sur des fichiers batch.</li>
   <li><strong>La qualité des données devient un avantage commercial.</strong> Contexte transactionnel structuré, signaux d'identité, journaux d'audit et enrichissement ISO 20022 constituent le substrat que les corporates paieront au prix fort.</li>
   <li><strong>La fragmentation est l'ennemie.</strong> Des pilotes isolés par type de monnaie / régulateur / marché créent la prochaine décennie de risque opérationnel : seule une couche d'orchestration unique à l'économie mesurable l'emporte.</li>
 </ul>

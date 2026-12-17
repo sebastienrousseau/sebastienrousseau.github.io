@@ -99,7 +99,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Du cache statique au plan de contrôle borné.</strong> CloudCDN déplace la frontière opérationnelle vers l'edge et convertit les nœuds CDN en portes de politique actives qui exécutent des décisions de sécurité, de routage et de contrôle d'accès en moins d'une milliseconde.</li>
-  <li><strong>Coordination d'état à l'edge.</strong> Les Durable Objects de Cloudflare appliquent une limitation de débit atomique en temps réel et une coordination d'état à l'échelle mondiale : pas de conditions de course distribuées, pas d'abus systémique de quotas entre régions edge.</li>
+  <li><strong>Coordination d'état à l'edge.</strong> Les Durable Objects de Cloudflare appliquent une limitation de débit atomique en temps réel et une coordination d'état à l'échelle mondiale, pas de conditions de course distribuées, pas d'abus systémique de quotas entre régions edge.</li>
   <li><strong>Gestion agentique sûre de l'infrastructure via MCP.</strong> Une passerelle zéro confiance expose 42 outils MCP spécialisés et permet aux agents IA d'inspecter, de configurer et d'opérer l'infrastructure sous des bornes signées cryptographiquement.</li>
   <li><strong>La sécurité de la chaîne d'approvisionnement comme livrable du pipeline.</strong> Provenance de build SLSA Level 3 via Sigstore/Cosign et 3 185 tests unitaires à 100 % de couverture à chaque version.</li>
   <li><strong>Des preuves pour le conseil, pas des tableaux de bord.</strong> La télémétrie edge se mappe directement sur la responsabilité du conseil au titre de l'article 5 de DORA, le reporting des risques BCBS 239 et les règles de capital pour risque opérationnel de Basel III.</li>
@@ -204,7 +204,7 @@ CloudCDN remplace cette asymétrie par un modèle de confiance open source enti�
 
 1. **Provenance de build mathématique.** Sous SLSA Level 3, chaque version est cryptographiquement reliée à son dépôt GitHub open source. Un RSSI peut vérifier (mathématiquement, pas contractuellement) que le binaire exécuté sur les nœuds edge mondiaux de Cloudflare contient exactement le code source audité.
 2. **Audits de sécurité publics et continus.** La base de code est soumise à des analyses automatisées, à une divulgation publique des vulnérabilités et à des revues de code par les pairs. L'obscurité n'est pas un contrôle ; la revue, si.
-3. **Pas de dépendance fournisseur (article 28 de DORA).** DORA impose aux banques de prouver une stratégie de sortie claire et testée vis-à-vis des prestataires tiers critiques. Parce que CloudCDN est open source et bâti sur des primitives serverless standard, les institutions peuvent migrer leurs configurations edge de Cloudflare vers d'autres runtimes serverless ou des clusters Kubernetes privés : et en apporter la preuve au régulateur.
+3. **Pas de dépendance fournisseur (article 28 de DORA).** DORA impose aux banques de prouver une stratégie de sortie claire et testée vis-à-vis des prestataires tiers critiques. Parce que CloudCDN est open source et bâti sur des primitives serverless standard, les institutions peuvent migrer leurs configurations edge de Cloudflare vers d'autres runtimes serverless ou des clusters Kubernetes privés, et en apporter la preuve au régulateur.
 
 ## Le motif de l'edge de qualité bancaire
 
@@ -213,13 +213,13 @@ CloudCDN est conçu pour satisfaire les standards de conformité du secteur fina
 - **Gestion du risque de modèle ([SR 11-7 de la Fed américaine ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Supervisory Guidance on Model Risk Management") / SS1/23 de la PRA britannique).** Les modèles autonomes qui exécutent des tâches opérationnelles relèvent de la gouvernance du risque de modèle. La passerelle MCP de CloudCDN traite les outils agentiques comme des modèles quantitatifs : bornes de politique strictes, journalisation en temps réel et dérogations obligatoires avec humain dans la boucle pour les actions à fort impact.
 - **BCBS 239 (agrégation des données de risque).** Capturer, étiqueter et structurer les données de transaction à l'edge génère les métriques opérationnelles en temps réel : en ligne avec les exigences BCBS 239 d'intégrité des données, de fraîcheur et de traçabilité réglementaire.
 - **Article 5 de DORA (responsabilité du conseil).** Le conseil porte la responsabilité personnelle ultime de la résilience opérationnelle. CloudCDN traduit la télémétrie edge en preuves quantifiées et vérifiables que des administrateurs non techniques peuvent présenter lors d'un audit engageant leur responsabilité personnelle.
-- **Capital pour risque opérationnel Basel III.** Les banques détiennent du capital réglementaire en regard du risque opérationnel. Le basculement automatisé de reprise après sinistre et la provenance SLSA Level 3 réduisent le profil de risque opérationnel de l'institution : et préservent du capital au bilan, au lieu de seulement satisfaire un audit.
+- **Capital pour risque opérationnel Basel III.** Les banques détiennent du capital réglementaire en regard du risque opérationnel. Le basculement automatisé de reprise après sinistre et la provenance SLSA Level 3 réduisent le profil de risque opérationnel de l'institution, et préservent du capital au bilan, au lieu de seulement satisfaire un audit.
 
 ## Ce que cela signifie selon le type de banque
 
 ### Banques d'importance systémique mondiale (G-SIB)
 
-Les G-SIB traitent des volumes massifs de transactions à travers plusieurs juridictions. La priorité est de remplacer des contrôles de périmètre hérités et fragmentés par un plan edge unique et unifié. Déployer le motif CloudCDN permet à une G-SIB de standardiser mondialement politiques de sécurité, passerelles API et gouvernance agentique : et de générer des pipelines de preuves conformes à DORA comme sous-produit de l'exploitation plutôt que comme une course trimestrielle.
+Les G-SIB traitent des volumes massifs de transactions à travers plusieurs juridictions. La priorité est de remplacer des contrôles de périmètre hérités et fragmentés par un plan edge unique et unifié. Déployer le motif CloudCDN permet à une G-SIB de standardiser mondialement politiques de sécurité, passerelles API et gouvernance agentique, et de générer des pipelines de preuves conformes à DORA comme sous-produit de l'exploitation plutôt que comme une course trimestrielle.
 
 ### Banques de transaction et banques d'entreprise
 

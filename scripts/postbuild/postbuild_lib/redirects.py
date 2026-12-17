@@ -198,7 +198,7 @@ def apply_article_redirects(public: Path = PUBLIC) -> int:
     validation gates walk every page in ``public/`` and only two exempt
     redirect pages, so a minimal stub would have to satisfy the other
     seven on its own. Copying inherits the furniture they check:
-    ``inLanguage``, meta description, CSP hashes, WCAG landmarks: and
+    ``inLanguage``, meta description, CSP hashes, WCAG landmarks, and
     ``_convert_page`` then applies the redirect semantics on top.
 
     The copied JSON-LD keeps the target's ``url``/``@id``, which is what

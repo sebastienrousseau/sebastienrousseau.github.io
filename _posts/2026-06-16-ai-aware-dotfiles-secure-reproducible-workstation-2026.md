@@ -260,7 +260,7 @@ MCP is an open standard that allows AI models to safely execute local tools and 
 
 **Which shells does the framework support?**
 
-Bash, Zsh, Fish, Nushell, and PowerShell: with parity across macOS, Linux, and WSL so command behaviour stays identical no matter which terminal a developer opens.
+Bash, Zsh, Fish, Nushell, and PowerShell, with parity across macOS, Linux, and WSL so command behaviour stays identical no matter which terminal a developer opens.
 
 ## References
 

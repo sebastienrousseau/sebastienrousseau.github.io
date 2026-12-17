@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Los dos activos no son el mismo dinero.</strong> Las stablecoins son pasivos del emisor respaldados por reservas; los depósitos tokenizados son pasivos directos de banco comercial: claims distintos, perímetros regulatorios distintos, modos de fallo distintos.</li>
   <li><strong>El modelo defendible es híbrido por diseño.</strong> La banca necesita ambos: stablecoins para interoperabilidad externa y alcance 24×7, depósitos tokenizados para mantener la franquicia de depósitos en balance y la liquidez intradía programable.</li>
-  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de AML, sanciones, liquidez, liquidación y riesgo operativo deben ejecutarse a la velocidad del dinero programable: no a posteriori contra ficheros batch.</li>
+  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de AML, sanciones, liquidez, liquidación y riesgo operativo deben ejecutarse a la velocidad del dinero programable, no a posteriori contra ficheros batch.</li>
   <li><strong>La calidad del dato se convierte en ventaja comercial.</strong> Contexto estructurado de transacción, señales de identidad, registros de auditoría y enriquecimiento ISO 20022 son el sustrato por el que los corporates pagarán prima.</li>
   <li><strong>La fragmentación es el enemigo.</strong> Pilotos aislados por tipo de dinero / regulador / mercado crean la próxima década de riesgo operativo: solo gana una capa de orquestación con economía medible.</li>
 </ul>

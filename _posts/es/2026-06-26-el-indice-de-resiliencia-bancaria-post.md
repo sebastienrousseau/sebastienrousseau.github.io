@@ -169,7 +169,7 @@ Eso convierte el índice en un instrumento de gobernanza, no solo de ingeniería
 
 Cada capa del índice se puntúa contra la misma escala de madurez, de modo que el compuesto es comparable entre capas y entre trimestres.
 
-- **0: No conforme.** Sin inventario; sistemas vulnerables a lo cuántico sin supervisar.
+- **0, No conforme.** Sin inventario; sistemas vulnerables a lo cuántico sin supervisar.
 - **1: Inicial.** Descubrimiento manual en marcha.
 - **2: Fundacional.** Inventario automatizado (SBOM/CBOM) en producción.
 - **3: Avanzado.** Pilotos PQC híbridos fuera de producción.

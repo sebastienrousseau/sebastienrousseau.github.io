@@ -114,7 +114,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>It is a utility, not a feature.</strong> Article 5c of Regulation (EU) 2024/886 requires the service free of charge, and it applies to all SEPA credit transfers in scope, not only instant ones. There is no premium tier to sell.</li>
   <li><strong>The middle answer is the hard one.</strong> Match and No Match are operationally simple. "Close match" hands the payer a judgement call, and the design of that one screen determines whether the control works or is trained away.</li>
-  <li><strong>Bulk files broke the model.</strong> A corporate file is not one payment. It must be de-bulked into individual requests, each answered inside the scheme's five-second ceiling, which is why the regulation gives non-consumers an opt-out: and why that opt-out is now the real control point.</li>
+  <li><strong>Bulk files broke the model.</strong> A corporate file is not one payment. It must be de-bulked into individual requests, each answered inside the scheme's five-second ceiling, which is why the regulation gives non-consumers an opt-out, and why that opt-out is now the real control point.</li>
   <li><strong>Liability moved without being repriced.</strong> The rulebook defines responses, not consequences. A bank that warned, and a payer who proceeded, are now arguing about a boundary neither contract nor regulation states precisely.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Agentic Payments in Banking: Consent, Liability, and the New Payment UX</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">The Multi-Rail Bank in 2026</a>.</p>
@@ -173,7 +173,7 @@ Two design commitments materially change the outcome.
 
 **Make the override deliberate and recorded.** The payer's decision after a warning is the most important artefact the interaction produces. It determines who bears a loss. It should be an explicit act, captured with the exact string that was displayed, not an implicit consequence of clicking the same button as always.
 
-**Then measure the thing that actually matters.** Not the count of warnings raised, but the proportion overridden: and among those, how many were later disputed. A high override rate on genuine payments means the matching is too strict. A high dispute rate among overrides means the warning is not being read.
+**Then measure the thing that actually matters.** Not the count of warnings raised, but the proportion overridden, and among those, how many were later disputed. A high override rate on genuine payments means the matching is too strict. A high dispute rate among overrides means the warning is not being read.
 
 ## Bulk Files Broke the Model, and the Opt-Out Became the Control
 
@@ -185,7 +185,7 @@ The regulation anticipated the pressure. Non-consumer payment service users may 
 
 Two consequences follow for corporate banking teams.
 
-The opt-out is a **risk decision made once and inherited thousands of times**. A treasurer who waives verification for bulk submission has removed a fraud control from every payment in every future file until the decision is revisited. It should carry the review cadence of a mandate change, with a named owner, an expiry, and a periodic re-attestation: not a checkbox set during onboarding and never seen again.
+The opt-out is a **risk decision made once and inherited thousands of times**. A treasurer who waives verification for bulk submission has removed a fraud control from every payment in every future file until the decision is revisited. It should carry the review cadence of a mandate change, with a named owner, an expiry, and a periodic re-attestation, not a checkbox set during onboarding and never seen again.
 
 The **better answer is upstream**. Verification at file submission is the wrong point in the lifecycle: the beneficiary was added to the ERP or treasury system weeks earlier, and that is where a substituted account number does its damage. Running verification at beneficiary onboarding and on any subsequent bank-detail change moves the control to the moment of the change, takes the latency pressure off the payment run entirely, and produces a far smaller volume of checks against a far higher-value decision. Banks that offer beneficiary-level verification as a standing service to corporate clients are solving the actual problem; banks that only verify at submission are solving the deadline.
 
@@ -216,7 +216,7 @@ For institutions already live, the work now is consolidation rather than deliver
 5. **Re-attest every bulk opt-out.** Put an expiry on it. Name an owner. Make renewal a decision rather than an absence of one.
 6. **Prepare for the non-euro tranche.** Providers outside the euro area come into scope on a later timetable running into 2027. Institutions operating across both should be building one capability, not two.
 
-The regulation removed the choice about whether to verify. What remains is entirely a question of how well: and the difference between an implementation that reduces fraud and one that merely satisfies an auditor is visible in three places: the close-match screen, the bulk opt-out register, and the evidence trail behind an override.
+The regulation removed the choice about whether to verify. What remains is entirely a question of how well, and the difference between an implementation that reduces fraud and one that merely satisfies an auditor is visible in three places: the close-match screen, the bulk opt-out register, and the evidence trail behind an override.
 
 ## Frequently Asked Questions
 

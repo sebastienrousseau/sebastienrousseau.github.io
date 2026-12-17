@@ -6,7 +6,7 @@
 and the root (English) index must hold English pages only.
 
 Regression we are guarding: the search widget reads
-``e.headings.length``: if any entry is missing the ``headings``
+``e.headings.length``, if any entry is missing the ``headings``
 array, the widget silently aborts and returns zero results. This
 test catches that before the build ships.
 

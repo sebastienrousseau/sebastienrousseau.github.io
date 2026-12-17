@@ -12,7 +12,7 @@
 - [Why local, not cloud](#why-local-not-cloud): secrets + signing stay on-device
 - [What it does](#what-it-does): the publish steps
 - [Install](#install): register the scheduler
-- [Schedule](#schedule): when it runs
+- [Schedule](#schedule), when it runs
 - [Cron alternative](#cron-alternative): fixed-time UTC
 - [Test / verify](#test--verify)
 - [Uninstall](#uninstall)

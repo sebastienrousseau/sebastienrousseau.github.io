@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Die US-Behörden haben das Modellrisikomanagement im April 2026 neu gefasst und generative sowie agentische KI ausdrücklich ausgenommen. Außerhalb des Anwendungsbereichs heißt nicht außerhalb des Risikos: die technologieneutrale britische Erklärung sieht es anders."
+twitter_description: "Die US-Behörden haben das Modellrisikomanagement im April 2026 neu gefasst und generative sowie agentische KI ausdrücklich ausgenommen. Außerhalb des Anwendungsbereichs heißt nicht außerhalb des Risikos, die technologieneutrale britische Erklärung sieht es anders."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo von Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -169,7 +169,7 @@ Dasselbe generative Modell, in derselben Gruppe, in derselben Geschäftssparte e
 
 Institute haben genau zwei stimmige Reaktionen.
 
-**Einen Rahmen nach dem strengsten Standard betreiben.** Generative KI so steuern, als fiele sie überall in den Anwendungsbereich: weil sie irgendwo darunterfällt und nach Abschluss des Konsultationsaufrufs breiter darunterfallen wird. Das kostet jetzt mehr und ist in jeder Jurisdiktion vertretbar.
+**Einen Rahmen nach dem strengsten Standard betreiben.** Generative KI so steuern, als fiele sie überall in den Anwendungsbereich, weil sie irgendwo darunterfällt und nach Abschluss des Konsultationsaufrufs breiter darunterfallen wird. Das kostet jetzt mehr und ist in jeder Jurisdiktion vertretbar.
 
 **Wirklich getrennte Perimeter betreiben.** Rechtlich möglich, operativ eine Zumutung. Es bedeutet zwei Inventare, zwei Validierungsstandards und zwei Nachweispakete für ein Modell: dazu das Reputationsrisiko, nach einem Vorfall erklären zu müssen, dass die Fassung der Kontrolle, die ihn verhindert hätte, in der anderen Jurisdiktion galt.
 
@@ -213,7 +213,7 @@ Nein. Die Leitlinien halten fest, dass sie voraussichtlich für Organisationen o
 Es weicht von ihr ab. SS1/23, in Kraft seit dem 17. Mai 2024, ist technologieneutral und nimmt KI oder maschinelles Lernen nicht aus. Eine Gruppenbank, die dasselbe Modell in beiden Jurisdiktionen betreibt, steht nun vor unterschiedlichen Antworten zum Anwendungsbereich: weshalb die Steuerung nach dem strengeren Standard der praktikable Weg ist.
 
 **Sollten wir generative KI-Werkzeuge jetzt aus dem Modellinventar nehmen, da sie außerhalb des Anwendungsbereichs liegen?**  
-Nein: und das ist die Entscheidung, die man am ehesten bereuen wird. Ein vollständiges Inventar ist billig zu pflegen und teuer wieder aufzubauen. Kennzeichnen Sie diese Systeme stattdessen als klassifizierungspflichtig, damit das Register beim Inkrafttreten des Rahmens abbildet, was tatsächlich im Einsatz ist.
+Nein, und das ist die Entscheidung, die man am ehesten bereuen wird. Ein vollständiges Inventar ist billig zu pflegen und teuer wieder aufzubauen. Kennzeichnen Sie diese Systeme stattdessen als klassifizierungspflichtig, damit das Register beim Inkrafttreten des Rahmens abbildet, was tatsächlich im Einsatz ist.
 
 ## Quellen
 

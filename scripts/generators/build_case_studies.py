@@ -6,7 +6,7 @@
 
 Phase 1 of the Authority Playbook (see plan §1). Each case study is a
 data file in ``_data/proof/case-studies/<slug>.yml`` rendered into a
-standalone HTML document sharing the FT-tier ``/articles/`` shell: so
+standalone HTML document sharing the FT-tier ``/articles/`` shell, so
 the typography, accessibility, and CSP profile stay identical to the
 rest of the site.
 

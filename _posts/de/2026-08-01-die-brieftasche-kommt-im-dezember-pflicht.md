@@ -166,7 +166,7 @@ Eine Brieftaschen-Präsentation liefert die kryptografische Sicherheit, dass ein
 
 Sie sagt Ihnen nicht, dass diese Person der Kunde ist, der das Konto eröffnet hat.
 
-Für die Kundenanlage macht dieser Unterschied wenig aus: die Brieftasche kommt dem Ideal nahe, und eine Identitätsprüfung, die heute einen Dokumentenscan, eine Lebendprüfung und eine manuelle Sichtung erfordert, schrumpft auf eine einzige Präsentation. Für den Bestand macht er enorm viel aus. Eine staatlich ausgestellte digitale Identität an ein Konto zu binden, das 2014 gegen einen inzwischen abgelaufenen Reisepass unter einem möglicherweise geänderten Namen eröffnet wurde, ist ein Datensatz-Verknüpfungsproblem. Es ist dieselbe Entitätsauflösung, die Open-Finance- und Kundendatenprogramme immer wieder neu entdecken, und sie wird nicht leichter, nur weil der eingehende Nachweis kryptografisch exzellent ist.
+Für die Kundenanlage macht dieser Unterschied wenig aus, die Brieftasche kommt dem Ideal nahe, und eine Identitätsprüfung, die heute einen Dokumentenscan, eine Lebendprüfung und eine manuelle Sichtung erfordert, schrumpft auf eine einzige Präsentation. Für den Bestand macht er enorm viel aus. Eine staatlich ausgestellte digitale Identität an ein Konto zu binden, das 2014 gegen einen inzwischen abgelaufenen Reisepass unter einem möglicherweise geänderten Namen eröffnet wurde, ist ein Datensatz-Verknüpfungsproblem. Es ist dieselbe Entitätsauflösung, die Open-Finance- und Kundendatenprogramme immer wieder neu entdecken, und sie wird nicht leichter, nur weil der eingehende Nachweis kryptografisch exzellent ist.
 
 Institute, die die Brieftaschen-Integration als Kanalprojekt behandeln, bauen eine funktionierende Präsentationsstrecke und stellen dann fest, dass der interessante Fehler die Trefferquote gegen ihren eigenen Kundenstamm ist. Diese Arbeit hat eine lange Vorlaufzeit und keine Abhängigkeit von irgendeinem Durchführungsrechtsakt. Sie kann jetzt beginnen.
 
@@ -176,7 +176,7 @@ Institute, die die Brieftaschen-Integration als Kanalprojekt behandeln, bauen ei
 |---|---|---|
 | Registrierung als vertrauender Beteiligter in jedem Mitgliedstaat der Niederlassung | Registrierungsstelle betriebsbereit | Den Attributumfang festlegen, den Sie erklären werden |
 | Präsentationsprüfung, Vertrauensliste und Widerruf | Ja, für Ende-zu-Ende-Tests | Protokollwahl und Servicedesign |
-| Bindung einer geprüften Identität an einen bestehenden Kundendatensatz | Nein | Ja: das ist der längste Balken |
+| Bindung einer geprüften Identität an einen bestehenden Kundendatensatz | Nein | Ja, das ist der längste Balken |
 | Abgleich der Brieftaschen-Annahme mit den SCA-Pflichten | Nein | Ja |
 | Haftung, Vorfall- und Streitbearbeitung für einen Nachweis, den Sie nicht ausgestellt haben | Nein | Ja |
 | Prüfung bestehender Strecken auf Attributminimierung | Nein | Ja |

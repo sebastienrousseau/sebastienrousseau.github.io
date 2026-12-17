@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Por qué YAML necesita un stack Rust más seguro para IA, MCP e infraestructura financiera en 2026
 
-Un stack YAML más seguro en Rust importa porque YAML hoy transporta los pipelines CI/CD, los manifiestos de Kubernetes, las reglas de [Open Policy Agent](https://www.openpolicyagent.org/) y los registros de herramientas de Model Context Protocol (MCP): y un único parseo ambiguo puede romper un sistema de compensación, configurar mal un security group o entregar a un agente de IA local los permisos equivocados. [NoyaLib](https://github.com/sebastienrousseau/noyalib) es un ecosistema de parseo y validación de [YAML 1.2](https://yaml.org/spec/1.2.2/) en Rust puro y sin `unsafe`, diseñado para que esa infraestructura sea segura por defecto.
+Un stack YAML más seguro en Rust importa porque YAML hoy transporta los pipelines CI/CD, los manifiestos de Kubernetes, las reglas de [Open Policy Agent](https://www.openpolicyagent.org/) y los registros de herramientas de Model Context Protocol (MCP), y un único parseo ambiguo puede romper un sistema de compensación, configurar mal un security group o entregar a un agente de IA local los permisos equivocados. [NoyaLib](https://github.com/sebastienrousseau/noyalib) es un ecosistema de parseo y validación de [YAML 1.2](https://yaml.org/spec/1.2.2/) en Rust puro y sin `unsafe`, diseñado para que esa infraestructura sea segura por defecto.
 
 ## Respuesta rápida
 

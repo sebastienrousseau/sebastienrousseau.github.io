@@ -266,7 +266,7 @@ Start with pacs.008 outbound, pain.001 inbound (the customer credit transfer ini
 
 **How much pre-funded balance does FedNow actually demand?**
 
-It depends on participant volume. A bank seeing a $50m peak hourly instant-payment outflow needs roughly that order of magnitude in its FedNow joint account at the Fed, sized for the hour ahead. With sweep automation tied to forecasted demand, the steady-state balance can run closer to the median rather than the peak: but the peak still needs to be coverable on a few minutes' notice.
+It depends on participant volume. A bank seeing a $50m peak hourly instant-payment outflow needs roughly that order of magnitude in its FedNow joint account at the Fed, sized for the hour ahead. With sweep automation tied to forecasted demand, the steady-state balance can run closer to the median rather than the peak, but the peak still needs to be coverable on a few minutes' notice.
 
 ## References
 

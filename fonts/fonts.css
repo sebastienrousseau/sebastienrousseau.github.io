@@ -188,9 +188,9 @@ html:lang(te) {
 /* --- Non-Latin scripts without a bundled webfont ---------------------------
  *
  * Tamil and Telugu above ship a subsetted Noto face because no platform can
- * be relied on to have one. The other non-Latin locales the site publishes:
+ * be relied on to have one. The other non-Latin locales the site publishes (
  * Arabic, Hebrew, Devanagari (hi, mr), Bengali, Thai, Greek, Japanese,
- * Korean and both Chinese scripts: deliberately do NOT get a webfont: the
+ * Korean and both Chinese scripts) deliberately do NOT get a webfont: the
  * system faces are excellent, and a CJK subset is megabytes.
  *
  * They were, however, left on the Latin stack, whose first entries (Inter,

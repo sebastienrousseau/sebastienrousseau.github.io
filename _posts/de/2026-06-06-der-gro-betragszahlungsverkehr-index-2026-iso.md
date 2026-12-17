@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Visuelles Register für den Großbetragszahlungsverkehr-Wandel 2026: die Messaging-Migration weicht der programmierbaren Abwicklung über ISO 20022, tokenisierte Einlagen, Echtzeit-Rails und grenzüberschreitende Atomarität."
+banner_alt: "Visuelles Register für den Großbetragszahlungsverkehr-Wandel 2026, die Messaging-Migration weicht der programmierbaren Abwicklung über ISO 20022, tokenisierte Einlagen, Echtzeit-Rails und grenzüberschreitende Atomarität."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -86,7 +86,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Der Großbetragszahlungsverkehr steht 2026 im Schnittpunkt zweier struktureller Verschiebungen: ISO 20022 zwingt strukturierte Zahlungsdaten in das Betriebsmodell, während tokenisierte Einlagen und BIS Project Agorá die grenzüberschreitende Abwicklung in Richtung atomarer, programmierbarer und stets verfügbarer Rails verlagern. Die Frage 2026 für eine Bank lautet nicht mehr „haben wir die Nachrichten migriert", sondern „sind unsere Zahlungsoperationen messbar, geroutet und beaufsichtigbar": und der Index zerlegt das in vier exakte Prozentwerte: Vollständigkeit strukturierter Daten, Optimalität des Rail-Routings, Verzögerung der Abrechnungsendgültigkeit und Abdeckung der Agorá-Korridore.</p>
+<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Der Großbetragszahlungsverkehr steht 2026 im Schnittpunkt zweier struktureller Verschiebungen: ISO 20022 zwingt strukturierte Zahlungsdaten in das Betriebsmodell, während tokenisierte Einlagen und BIS Project Agorá die grenzüberschreitende Abwicklung in Richtung atomarer, programmierbarer und stets verfügbarer Rails verlagern. Die Frage 2026 für eine Bank lautet nicht mehr „haben wir die Nachrichten migriert", sondern „sind unsere Zahlungsoperationen messbar, geroutet und beaufsichtigbar", und der Index zerlegt das in vier exakte Prozentwerte: Vollständigkeit strukturierter Daten, Optimalität des Rail-Routings, Verzögerung der Abrechnungsendgültigkeit und Abdeckung der Agorá-Korridore.</p>
 <p class="post-lead-heading"><strong>Wesentliche Erkenntnisse</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>November 2026 ist eine harte Frist, keine Empfehlung.</strong> SWIFT entfernt die Unterstützung für unstrukturierte Adressen in SR 2026; Zahlungen ohne Ort und Land in den vorgesehenen Feldern werden nicht mehr geclearet. Reparaturkosten, Reject-Quote und Operations-Kapazität wechseln allesamt von „Kennzahl" zu „aufsichtssichtbarer Aufstellung".</li>
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: PvP-Abwicklung abgeschlossen
 ```
 
-Die Abwicklung ist konstruktionsbedingt atomar: beide Legs committen oder beide rollen zurück. Die Abrechnungsendgültigkeit auf dem Wholesale-CBDC-Leg macht den Transfer der tokenisierten Geschäftsbank-Einlage wirksam, ohne Korrespondenzbank-Risiko. Der einheitliche Ledger ist die Koordinationsplane, kein Zahlungssystem für sich: die Zentralbank emittiert weiterhin das Abrechnungsasset und die Geschäftsbank bucht weiterhin die Einlagenverbindlichkeit.
+Die Abwicklung ist konstruktionsbedingt atomar: beide Legs committen oder beide rollen zurück. Die Abrechnungsendgültigkeit auf dem Wholesale-CBDC-Leg macht den Transfer der tokenisierten Geschäftsbank-Einlage wirksam, ohne Korrespondenzbank-Risiko. Der einheitliche Ledger ist die Koordinationsplane, kein Zahlungssystem für sich, die Zentralbank emittiert weiterhin das Abrechnungsasset und die Geschäftsbank bucht weiterhin die Einlagenverbindlichkeit.
 
 ## Das neue Großbetrags-Zahlungsprodukt
 

@@ -103,7 +103,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # You Cannot Migrate What You Cannot Enumerate: The Cryptographic Bill of Materials Banks Still Do Not Have
 
-**Every post-quantum roadmap in banking assumes an inventory that does not exist.** The plans are written, the steering committees meet, the scorecards are amber. Underneath all of it sits an assumption that someone, somewhere, can produce a list of every place the bank performs a cryptographic operation: which algorithm, which key length, which library, which certificate, expiring when. Almost no institution can. The NCSC's first milestone is not a migration milestone: it is a **discovery** milestone, due 2028, and it is the one nobody costed.
+**Every post-quantum roadmap in banking assumes an inventory that does not exist.** The plans are written, the steering committees meet, the scorecards are amber. Underneath all of it sits an assumption that someone, somewhere, can produce a list of every place the bank performs a cryptographic operation, which algorithm, which key length, which library, which certificate, expiring when. Almost no institution can. The NCSC's first milestone is not a migration milestone: it is a **discovery** milestone, due 2028, and it is the one nobody costed.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -141,7 +141,7 @@ Between now and 2028 there are fewer than thirty months. That is one, perhaps tw
 
 Here is the part that surprises people. Most large European banks already maintain a detailed, regularly reviewed inventory of ICT assets, because DORA obliges them to.
 
-Article 8 of Regulation (EU) 2022/2554 requires financial entities to identify, classify and adequately document all ICT-supported business functions, the information and ICT assets supporting them, and their roles and dependencies in relation to ICT risk: and to map the configuration of those assets and the links between them, kept under review.
+Article 8 of Regulation (EU) 2022/2554 requires financial entities to identify, classify and adequately document all ICT-supported business functions, the information and ICT assets supporting them, and their roles and dependencies in relation to ICT risk, and to map the configuration of those assets and the links between them, kept under review.
 
 That is a serious inventory. It is also the wrong shape for this problem.
 
@@ -154,7 +154,7 @@ That is a serious inventory. It is also the wrong shape for this problem.
 | Which algorithms does it use, and where? | **No** | Yes: per component, with key size, mode and curve |
 | Which library implements them, at which version? | Partially, via the SBOM if one exists | Yes, as an explicit relationship |
 | Which certificates does it present, expiring when? | Rarely, and usually in a separate PKI tool | Yes |
-| Where do the keys live, and how are they protected? | No | Yes: including whether an HSM is in the path |
+| Where do the keys live, and how are they protected? | No | Yes, including whether an HSM is in the path |
 | Is this asset quantum-vulnerable? | Cannot be derived | **Directly answerable** |
 
 The last row is the whole argument. An institution can be fully compliant with Article 8, pass its examination, and still be unable to answer "how many of our systems will break in 2030" without commissioning a discovery project from scratch.
@@ -179,7 +179,7 @@ That matters more than it sounds. The difference between a standard that ships a
 | **Protocol** | Protocol and version, with the cipher suites offered | What is actually negotiated on the wire, as opposed to what the configuration file claims? |
 | **Related component** | The library, version and code location implementing the above | If this library is replaced, what else moves with it? |
 
-The last row is the one that turns an inventory into a plan. A list of algorithms tells you the size of the problem. A list of algorithms **joined to the components that implement them** tells you the shape of the work: which is what a migration sequence is actually built from.
+The last row is the one that turns an inventory into a plan. A list of algorithms tells you the size of the problem. A list of algorithms **joined to the components that implement them** tells you the shape of the work, which is what a migration sequence is actually built from.
 
 ## Discovery Is Four Problems, Not One
 
@@ -197,7 +197,7 @@ The fourth is the one to start now, because it has the longest lead time and it 
 
 ## Making It a Control Rather Than a Project
 
-The failure mode I would bet on is not that banks skip the inventory. It is that they commission it as a one-off, deliver a defensible snapshot in 2028, and let it decay: because it was funded as a post-quantum project deliverable rather than built as a maintained control.
+The failure mode I would bet on is not that banks skip the inventory. It is that they commission it as a one-off, deliver a defensible snapshot in 2028, and let it decay, because it was funded as a post-quantum project deliverable rather than built as a maintained control.
 
 A cryptographic inventory decays faster than an asset register. Certificates rotate. Libraries are bumped by dependency automation. A base image changes and a whole service silently acquires a different TLS stack. A snapshot taken in 2028 will be materially wrong by 2029, which is precisely when the 2031 prioritisation work depends on it.
 

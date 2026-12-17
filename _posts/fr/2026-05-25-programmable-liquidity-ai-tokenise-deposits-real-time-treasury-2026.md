@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>L'orchestration de la trésorerie est stratégique, pas une actualité produit.</strong> Les rapports 2026 de Standard Chartered, J.P. Morgan et Oliver Wyman convergent sur une même image du modèle opérationnel.</li>
   <li><strong>Le principe de conception est la liquidité continue.</strong> Soldes oisifs, délais de règlement, float de change et cycles de fin de journée sont les frictions que la couche d'orchestration vise à éliminer.</li>
-  <li><strong>Le modèle de contrôle doit être en temps réel.</strong> Décisions sur la liquidité, la fraude, la conformité et le risque opérationnel doivent s'exécuter à la vitesse du workflow : pas a posteriori sur des fichiers par lots.</li>
+  <li><strong>Le modèle de contrôle doit être en temps réel.</strong> Décisions sur la liquidité, la fraude, la conformité et le risque opérationnel doivent s'exécuter à la vitesse du workflow, pas a posteriori sur des fichiers par lots.</li>
   <li><strong>La qualité des données devient un avantage commercial.</strong> Données ISO 20022 structurées, contexte transactionnel, signaux d'identité et journaux d'audit constituent le substrat pour lequel les entreprises paient une prime.</li>
   <li><strong>La fragmentation est l'ennemi.</strong> Des pilotes isolés par rail, par token ou par cas d'usage IA construisent le risque opérationnel de la décennie à venir : seule l'orchestration aux économies mesurables l'emporte.</li>
 </ul>
@@ -106,7 +106,7 @@ La liquidité programmable en 2026 relie prévision IA, dépôts tokenisés, rai
 
 > **Synthèse exécutive / Points clés**
 >
-> - **L'orchestration de la trésorerie est désormais stratégique.** Le sujet est arrimé au modèle opérationnel, à la résilience, à la valeur client et aux preuves réglementaires : pas à un simple lancement produit ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")).
+> - **L'orchestration de la trésorerie est désormais stratégique.** Le sujet est arrimé au modèle opérationnel, à la résilience, à la valeur client et aux preuves réglementaires, pas à un simple lancement produit ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")).
 > - **Le principe de conception est la liquidité continue.** Les banques ont besoin d'une architecture reliant politique, produit, données, choix du rail, contrôles des risques et économie mesurable ([J.P. Morgan](https://www.jpmorgan.com/insights/payments/trends-innovation/payments-outlook-trends-2026 "Payments Outlook: Five Trends Powering Payments in 2026")).
 > - **Le modèle de contrôle doit être en temps réel.** Décisions sur la fraude, la liquidité, la conformité, le règlement et le risque opérationnel doivent s'exécuter à la vitesse du workflow, pas après l'événement.
 > - **La qualité des données devient un avantage commercial.** Données structurées, contexte transactionnel, journaux d'audit et signaux d'identité forment le substrat de l'automatisation et des produits orientés client.

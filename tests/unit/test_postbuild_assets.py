@@ -404,7 +404,7 @@ def test_inject_hero_banner_non_cdn_url_passes_through_unchanged():
 
 def test_inject_hero_banner_uses_og_alt_when_twitter_alt_absent():
     """If twitter:image:alt is missing but og:image:alt is present, prefer
-    twitter (the helper's default): and when neither, fall back to H1."""
+    twitter (the helper's default), and when neither, fall back to H1."""
     from postbuild_lib.content_blocks import inject_hero_banner
 
     html = (

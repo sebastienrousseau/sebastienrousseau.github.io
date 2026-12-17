@@ -214,7 +214,7 @@ Dr Intallura argued that the common "wait-and-see" approach among financial inst
 
 - **Near-term ROI is real.** In empirical testing, HSBC has outperformed models currently running in production, connected quantum work to other parts of the business, used quantum to deepen relationships with some of their largest clients, and attracted significant new business into **HSBC Innovation Banking**.
 - **Quantum is a steep adoption curve.** Building capability, setting strategy, securing funding, and running experiment cycles inside a heavily regulated organisation is no short undertaking. Processes must be systematically tested and adapted for the technology.
-- **Quantum is an ecosystem.** No single player gets there alone. Every research paper, POC, and pilot HSBC has executed has been in close collaboration with a quantum provider: and in some cases, collaboration extends to academia, regulators, and government.
+- **Quantum is an ecosystem.** No single player gets there alone. Every research paper, POC, and pilot HSBC has executed has been in close collaboration with a quantum provider, and in some cases, collaboration extends to academia, regulators, and government.
 
 **Closing boardroom directive:** *"The capability you'll need on day one of fault tolerance is the capability you build now."*
 

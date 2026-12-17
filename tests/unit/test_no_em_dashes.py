@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 sys.path.insert(0, str(ROOT / "scripts" / "editorial"))
 
-from strip_em_dashes import count
+from strip_em_dashes import count_in
 
 _SIGNED = ("sigstore-bundles/", "sigstore/")
 _FIX = "run python3 scripts/editorial/strip_em_dashes.py on them"
@@ -37,8 +37,8 @@ def _offenders(paths: list[Path], root: Path) -> list[str]:
             text = path.read_text("utf-8")
         except (UnicodeDecodeError, OSError):
             continue
-        if count(text):
-            found.append(f"{rel}: {count(text)}")
+        if count_in(path, text):
+            found.append(f"{rel}: {count_in(path, text)}")
     return found
 
 
@@ -72,6 +72,8 @@ def test_the_signed_bundles_are_the_only_exception(tmp_path: Path) -> None:
     bundle.write_text("\u2014 rekor.sigstore.dev\n", encoding="utf-8")
     page = tmp_path / "page.md"
     page.write_text("a \u2014 b\n", encoding="utf-8")
+    data = tmp_path / "data.json"
+    data.write_text('{"a": "x \\u2014 y"}\n', encoding="utf-8")
     blob = tmp_path / "blob.bin"
     blob.write_bytes(b"\xff\xfe")
-    assert _offenders([bundle, page, blob], tmp_path) == ["page.md: 1"]
+    assert _offenders([bundle, page, data, blob], tmp_path) == ["page.md: 1", "data.json: 1"]

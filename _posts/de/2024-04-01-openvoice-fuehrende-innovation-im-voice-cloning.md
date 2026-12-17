@@ -36,7 +36,7 @@ OpenVoice exzelliert darin, die einzigartigen Klangqualitäten und sprachlichen 
 
 ## Sprachübergreifendes Voice Cloning im Zero-Shot-Verfahren
 
-Eine herausragende Eigenschaft von OpenVoice ist die Fähigkeit, sprachübergreifendes Voice Cloning im Zero-Shot-Verfahren zu realisieren: ohne umfangreiche Trainingsdaten für jede Sprache. OpenVoice nutzt ein universelles Phonemsystem und eine sprachneutrale Repräsentation in ihrem Tone-Color-Converter. Sie kann Stimmen in neuen Sprachen reproduzieren, die nicht in ihren Trainingsdaten enthalten waren. Dies ist ein erheblicher Vorteil gegenüber früheren Methoden.
+Eine herausragende Eigenschaft von OpenVoice ist die Fähigkeit, sprachübergreifendes Voice Cloning im Zero-Shot-Verfahren zu realisieren, ohne umfangreiche Trainingsdaten für jede Sprache. OpenVoice nutzt ein universelles Phonemsystem und eine sprachneutrale Repräsentation in ihrem Tone-Color-Converter. Sie kann Stimmen in neuen Sprachen reproduzieren, die nicht in ihren Trainingsdaten enthalten waren. Dies ist ein erheblicher Vorteil gegenüber früheren Methoden.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -97,7 +97,7 @@ Die Open-Source-Entwicklung sichert, dass OpenVoice innovativ bleibt. Community-
 
 ## Fazit
 
-OpenVoice markiert einen wegweisenden Punkt in der Entwicklung der Voice-Cloning-Technologie. OpenVoice verbindet eine schnelle, präzise Sprachsynthese mit unübertroffener Kontrolle über stimmliche Merkmale. Sie übertrifft bestehende Werkzeuge und setzt neue Industriestandards. Als Open-Source-Projekt mit realen Einsatzgebieten ist OpenVoice der kontinuierlichen Verbesserung verpflichtet. Sie ist eine Schlüsseltechnologie, die die Art und Weise prägen wird, wie synthetische Sprache zukünftig produziert wird: mit Einsatzbereichen in zahlreichen Branchen und Anwendungen.
+OpenVoice markiert einen wegweisenden Punkt in der Entwicklung der Voice-Cloning-Technologie. OpenVoice verbindet eine schnelle, präzise Sprachsynthese mit unübertroffener Kontrolle über stimmliche Merkmale. Sie übertrifft bestehende Werkzeuge und setzt neue Industriestandards. Als Open-Source-Projekt mit realen Einsatzgebieten ist OpenVoice der kontinuierlichen Verbesserung verpflichtet. Sie ist eine Schlüsseltechnologie, die die Art und Weise prägen wird, wie synthetische Sprache zukünftig produziert wird, mit Einsatzbereichen in zahlreichen Branchen und Anwendungen.
 
 ## Referenzen
 

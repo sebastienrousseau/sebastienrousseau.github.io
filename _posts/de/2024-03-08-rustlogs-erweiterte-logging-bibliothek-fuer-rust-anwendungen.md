@@ -214,7 +214,7 @@ Die intuitive API, leistungsstarke Makros und robuste Fehlerbehandlungsmechanism
 
 Mit einer umfassenden Dokumentation und nahtloser Integration in das Rust-Ökosystem stellt sich RustLogs als zuverlässige und effektive Logging-Lösung für Rust-Entwickler dar. Durch die Nutzung der Fähigkeiten von RustLogs gewinnen Entwickler tiefere Einblicke in das Verhalten ihrer Anwendungen, vereinfachen Debugging-Prozesse und sichern die langfristige Wartbarkeit ihrer Codebasis.
 
-Während die Rust-Community weiterhin wächst und sich entwickelt, möchte RustLogs zu einem unverzichtbaren Werkzeug im Arsenal des Entwicklers werden: und ihn dazu befähigen, robuste, gut geloggte und wartbare Anwendungen mit Leichtigkeit zu erstellen.
+Während die Rust-Community weiterhin wächst und sich entwickelt, möchte RustLogs zu einem unverzichtbaren Werkzeug im Arsenal des Entwicklers werden, und ihn dazu befähigen, robuste, gut geloggte und wartbare Anwendungen mit Leichtigkeit zu erstellen.
 
 [**Jetzt loslegen →**][00]
 

@@ -217,7 +217,7 @@ CloudCDN sustituye esa asimetría por un modelo de confianza de código abierto,
 
 1. **Procedencia matemática del build.** Con SLSA Level 3, cada versión queda vinculada criptográficamente a su repositorio de código abierto en GitHub. Un CISO puede verificar (matemáticamente, no por contrato) que el binario que se ejecuta en los nodos edge globales de Cloudflare contiene exactamente el código fuente auditado.
 2. **Auditorías de seguridad continuas y públicas.** El código base se somete a escaneos automatizados, divulgación pública de vulnerabilidades y auditorías de código revisadas por pares. La oscuridad no es un control; la revisión, sí.
-3. **Sin dependencia del proveedor (artículo 28 de DORA).** DORA exige a los bancos demostrar una estrategia de salida clara y probada frente a los proveedores terceros críticos. Como CloudCDN es de código abierto y se construye sobre primitivas serverless estándar, las entidades pueden migrar las configuraciones edge de Cloudflare a otros runtimes serverless o a clústeres Kubernetes privados: y evidenciar esa capacidad ante el regulador.
+3. **Sin dependencia del proveedor (artículo 28 de DORA).** DORA exige a los bancos demostrar una estrategia de salida clara y probada frente a los proveedores terceros críticos. Como CloudCDN es de código abierto y se construye sobre primitivas serverless estándar, las entidades pueden migrar las configuraciones edge de Cloudflare a otros runtimes serverless o a clústeres Kubernetes privados, y evidenciar esa capacidad ante el regulador.
 
 ## El patrón edge de grado bancario
 
@@ -232,7 +232,7 @@ CloudCDN está diseñado para cumplir los estándares de conformidad del sector 
 
 ### Bancos de importancia sistémica global (G-SIB)
 
-Los G-SIB gestionan volúmenes masivos de transacciones en múltiples jurisdicciones. La prioridad es sustituir los controles perimetrales heredados y fragmentados por un único plano edge unificado. Desplegar el patrón CloudCDN permite a un G-SIB estandarizar globalmente las políticas de seguridad, las pasarelas de API y la gobernanza agéntica: y generar pipelines de evidencia conformes con DORA como subproducto de la operación, no como una carrera trimestral.
+Los G-SIB gestionan volúmenes masivos de transacciones en múltiples jurisdicciones. La prioridad es sustituir los controles perimetrales heredados y fragmentados por un único plano edge unificado. Desplegar el patrón CloudCDN permite a un G-SIB estandarizar globalmente las políticas de seguridad, las pasarelas de API y la gobernanza agéntica, y generar pipelines de evidencia conformes con DORA como subproducto de la operación, no como una carrera trimestral.
 
 ### Bancos transaccionales y corporativos
 

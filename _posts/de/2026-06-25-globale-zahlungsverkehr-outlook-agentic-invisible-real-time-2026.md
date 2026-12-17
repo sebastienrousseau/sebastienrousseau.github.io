@@ -114,7 +114,7 @@ Die finanziellen Einsätze sind erheblich. Betrug skaliert in Geschwindigkeit un
 
 ## Sicherheitsleiter: was datiert, was reguliert, was prognostiziert ist
 
-Nicht jeder Punkt in diesem Report trägt dieselbe Sicherheit. Die Frage auf Vorstandsebene lautet, welche Deltas Fristen sind, welche aufsichtliche Erwartungen und welche noch Marktprognosen: denn die Antwort verändert das Budgetgespräch.
+Nicht jeder Punkt in diesem Report trägt dieselbe Sicherheit. Die Frage auf Vorstandsebene lautet, welche Deltas Fristen sind, welche aufsichtliche Erwartungen und welche noch Marktprognosen, denn die Antwort verändert das Budgetgespräch.
 
 | Kategorie | Beispiele |
 | --- | --- |
@@ -124,7 +124,7 @@ Nicht jeder Punkt in diesem Report trägt dieselbe Sicherheit. Die Frage auf Vor
 | **Strategische Optionen** | Tokenisierte Einlagen, einheitliche Hauptbücher unter Project Agorá, Korridore für agentischen Handel, kontinuierliches FX (Wire 365) |
 | **Prognosen** | `$3-$5 trillion` jährlicher agentischer Handelsflüsse bis 2030 (McKinsey-Baseline) |
 
-Behandeln Sie die oberen zwei Zeilen als Compliance-Fakten, die unabhängig davon eine Budgetlinie treiben, ob die Bank das Upside abschöpft oder nicht. Behandeln Sie die unteren zwei Zeilen als strategische Optionen: mit hoher Überzeugung hinsichtlich der Richtung, doch deren Ausführungs-Timing eine Vorstandsentscheidung ist und nicht der Kalendereintrag einer Aufsichtsbehörde.
+Behandeln Sie die oberen zwei Zeilen als Compliance-Fakten, die unabhängig davon eine Budgetlinie treiben, ob die Bank das Upside abschöpft oder nicht. Behandeln Sie die unteren zwei Zeilen als strategische Optionen, mit hoher Überzeugung hinsichtlich der Richtung, doch deren Ausführungs-Timing eine Vorstandsentscheidung ist und nicht der Kalendereintrag einer Aufsichtsbehörde.
 
 ## Die Konvergenz globaler Zahlungsverkehrsstimmen
 
@@ -143,7 +143,7 @@ Jede Organisation betrachtet das Ökosystem aus einem anderen Marktwinkel, doch 
 | **HSBC Insights** | Multinational corporates | ERP integrations (SAP/Oracle), real-time cash | Treasury-as-a-Service, cash visibility | Monetise transactional API suites and embed real-time cash ledger reporting at source. |
 | **The Payments Association** | Fintechs, payment institutions | Stablecoins, tokenisation, global regulation | Regulated digital assets, policy compliance | Prepare balance sheets for tokenised deposits and navigate PSD3/PSR liability structures. |
 
-Die vier Ausblicke definieren faktisch den privatwirtschaftlichen Betriebsstapel, der auf der öffentlichen G20-Politikinfrastruktur aufsetzt: und übersetzen politische Absichten in konkrete Bankentscheidungen zu Liquidität, Tokenisierung, Daten und Betrugskontrolle.
+Die vier Ausblicke definieren faktisch den privatwirtschaftlichen Betriebsstapel, der auf der öffentlichen G20-Politikinfrastruktur aufsetzt, und übersetzen politische Absichten in konkrete Bankentscheidungen zu Liquidität, Tokenisierung, Daten und Betrugskontrolle.
 
 ## Säule 1: Agentischer Handel und unsichtbare Zahlungen
 
@@ -198,7 +198,7 @@ sequenceDiagram
 
 Um lokalisierte KI-Modelle an bankseitig gesteuerte Ausführungsschichten anzuschließen, standardisiert sich die Branche auf das [Model Context Protocol (MCP)](https://modelcontextprotocol.io "Model Context Protocol, open standard for LLM tool integration"), ein offenes Protokoll, das LLMs den Aufruf klar umrissener, prüfbarer Tools und APIs erlaubt, ohne Zugriff auf die Kernsysteme.
 
-Werden Bank-APIs (Zahlungsinitiierung, Saldoabfrage, Vertragspartner-Verifizierung) hinter einem MCP-Server gekapselt, bleiben LLMs von Datenbanktabellen und Root-Steuerungen ferngehalten. Das Modell interagiert mit dem Hauptbuch ausschließlich über strukturierte, auditierte, rate-limitierte Endpunkte: die Sicherheit wird an der Grenze der agentischen Tool-Ausführung erzwungen, nicht im Modell selbst vergraben.
+Werden Bank-APIs (Zahlungsinitiierung, Saldoabfrage, Vertragspartner-Verifizierung) hinter einem MCP-Server gekapselt, bleiben LLMs von Datenbanktabellen und Root-Steuerungen ferngehalten. Das Modell interagiert mit dem Hauptbuch ausschließlich über strukturierte, auditierte, rate-limitierte Endpunkte, die Sicherheit wird an der Grenze der agentischen Tool-Ausführung erzwungen, nicht im Modell selbst vergraben.
 
 ## Säule 2: Treasury-Transformation und neu gedachte Liquidität
 
@@ -223,7 +223,7 @@ Unter dem [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/
 
 ### Kontinuierliche FX und grenzüberschreitende Innovation
 
-Echtzeit-Treasury kann nicht in einer Einzelwährungsgrenze verharren. G-SIBs rollen kontinuierliche FX-Infrastruktur aus: die [Wire 365](https://www.jpmorgan.com/insights/payments/fx-cross-border/wire-365-global-clearing "J.P. Morgan: Wire 365 global clearing reinvented")-Plattform von J.P. Morgan verarbeitet grenzüberschreitende Zahlungen und FX-Konvertierungen an jedem Kalendertag, weit über die klassischen RTGS-Öffnungszeiten der Zentralbanken hinaus. Diese Schicht greift direkt in die in Säule 3 behandelten Systeme tokenisierter Einlagen und einheitlicher Hauptbücher.
+Echtzeit-Treasury kann nicht in einer Einzelwährungsgrenze verharren. G-SIBs rollen kontinuierliche FX-Infrastruktur aus, die [Wire 365](https://www.jpmorgan.com/insights/payments/fx-cross-border/wire-365-global-clearing "J.P. Morgan: Wire 365 global clearing reinvented")-Plattform von J.P. Morgan verarbeitet grenzüberschreitende Zahlungen und FX-Konvertierungen an jedem Kalendertag, weit über die klassischen RTGS-Öffnungszeiten der Zentralbanken hinaus. Diese Schicht greift direkt in die in Säule 3 behandelten Systeme tokenisierter Einlagen und einheitlicher Hauptbücher.
 
 ## Säule 3: Tokenisierte Einlagen und das einheitliche Hauptbuch
 
@@ -238,7 +238,7 @@ Für G-SIBs und große Regionalbanken ist Tokenisierung ein schrittweiser Weg vo
 1. **Interne Treasury-Liquidität**: Tokenisierung interner Konzern-Cash-Salden (z. B. JPM Coin oder vergleichbare hauseigene Bankhauptbücher), um sofortige, 24/7-grenzüberschreitende Transfers und Nettings über die Filialen der Bank zu ermöglichen.
 2. **Begrenzte Mehrbankkorridore**: geschlossene, regulierte Konsortien (der Project Agorá-Sandkasten), um Interbank-Settlement und gemeinsamen Hauptbuchzustand über verschiedene Institute hinweg zu erproben.
 3. **Kontinuierliche programmierbare FX**: Smart Contracts auf dem einheitlichen Hauptbuch führen sofortiges Payment-versus-Payment (PvP)-FX aus und beseitigen das Settlement-Risiko über Zeitzonen hinweg.
-4. **Tokenisierte Real-World Assets (RWA)**: die tokenisierte Cash-Seite integriert sich mit tokenisierten Wertpapier-, Schuld- oder Handelshauptbüchern für sofortige Delivery-versus-Payment (DvP)-Endgültigkeit und reduziert Kapitalbindung von Tagen auf Millisekunden.
+4. **Tokenisierte Real-World Assets (RWA)**, die tokenisierte Cash-Seite integriert sich mit tokenisierten Wertpapier-, Schuld- oder Handelshauptbüchern für sofortige Delivery-versus-Payment (DvP)-Endgültigkeit und reduziert Kapitalbindung von Tagen auf Millisekunden.
 5. **Regulierte öffentliche/hybride Interoperabilität**: sichere Gateway-Wrapper erlauben institutionellen Liquiditäten den geschützten Austausch mit offenen öffentlichen Netzen.
 
 ### Prudenzielle und bilanzielle Implikationen
@@ -330,7 +330,7 @@ Der Sinn der Liste ist nicht, dass irgendetwas davon neu wäre. Der Sinn ist, da
 ## FAQ
 
 **Wird agentischer Handel bis 2030 wirklich $3-$5 trillion erreichen?**
-Die McKinsey-Baseline weist auf $5 trillion an Umsätzen im agentischen Handel bis 2030 hin; unabhängige Prognosen liegen weitgehend zwischen $3 trillion und $5 trillion. Die Varianz hängt davon ab, wie aggressiv Händler maschinenlesbare Checkout-APIs ausliefern und wie schnell Banken Agenten unter SCA-Delegation transaktieren lassen: der Engpass liegt auf der Bank- und Händlerseite, nicht in der Agentenfähigkeit.
+Die McKinsey-Baseline weist auf $5 trillion an Umsätzen im agentischen Handel bis 2030 hin; unabhängige Prognosen liegen weitgehend zwischen $3 trillion und $5 trillion. Die Varianz hängt davon ab, wie aggressiv Händler maschinenlesbare Checkout-APIs ausliefern und wie schnell Banken Agenten unter SCA-Delegation transaktieren lassen, der Engpass liegt auf der Bank- und Händlerseite, nicht in der Agentenfähigkeit.
 
 **Gilt die SWIFT-Umstellung vom 14./15. November 2026 auch für inländische SEPA-Flows?**
 Ja. Die Anforderung an strukturierte Adressen gilt für CBPR+-Grenzüberschreitendes und für SEPA-Zahlungsnachrichten. Banken mit beiden Rails benötigen ein einziges kanonisches Adressschema vor der SWIFT-Schnittstelle, nicht zwei parallele Mappings.

@@ -8,7 +8,7 @@ scripts/generators/tag_landing_render.py had 113 uncovered statements.
 The property worth protecting most here is determinism. `_render_related_tags`
 carries a comment explaining that `Counter.most_common()` breaks ties by
 insertion order, the counter is built by iterating a set, and set order is
-randomised per process: so tied co-occurrence counts made the page differ
+randomised per process, so tied co-occurrence counts made the page differ
 between builds. The fix sorts by `(-count, slug)`. That is the same class of
 bug as the wall-clock stamping that broke the byte-identical rebuild, and it
 had no test.

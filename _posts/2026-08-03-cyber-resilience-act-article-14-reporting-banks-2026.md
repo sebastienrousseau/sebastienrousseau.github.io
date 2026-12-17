@@ -102,7 +102,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # DORA Spared You From NIS2. It Will Not Spare You From the CRA.
 
-**In thirty-nine days the Cyber Resilience Act starts a twenty-four-hour reporting clock, and the exemption every bank reaches for does not stop it.** Ask a financial institution whether NIS2 applies and you get a fluent answer: DORA is *lex specialis*, NIS2 Article 4 stands down where a sectoral act covers the same ground, and the bank reports ICT incidents to its competent authority rather than to a CSIRT. That answer is correct. It is also about to be given, wrongly, to a question about a different regulation. The CRA does not regulate entities. It regulates products, and it imposes its duties on whoever manufactures them. There is no financial-services carve-out in its scope article, because a carve-out drafted for entity law has nothing to attach to in product law. From 11 September 2026, a bank that makes software available on the market owes ENISA an early warning within twenty-four hours: and it owes that alongside DORA, not instead of it.
+**In thirty-nine days the Cyber Resilience Act starts a twenty-four-hour reporting clock, and the exemption every bank reaches for does not stop it.** Ask a financial institution whether NIS2 applies and you get a fluent answer: DORA is *lex specialis*, NIS2 Article 4 stands down where a sectoral act covers the same ground, and the bank reports ICT incidents to its competent authority rather than to a CSIRT. That answer is correct. It is also about to be given, wrongly, to a question about a different regulation. The CRA does not regulate entities. It regulates products, and it imposes its duties on whoever manufactures them. There is no financial-services carve-out in its scope article, because a carve-out drafted for entity law has nothing to attach to in product law. From 11 September 2026, a bank that makes software available on the market owes ENISA an early warning within twenty-four hours, and it owes that alongside DORA, not instead of it.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -178,7 +178,7 @@ The CRA reaches products with digital elements **made available on the market**:
 
 So the question is not whether a bank is in scope as an entity. It is which specific artefacts it supplies. Four categories are worth inventorying before anyone reaches a conclusion:
 
-- **The mobile banking application**, distributed through app stores to the general public. Whether a customer-facing app is a product supplied for use, or merely the interface to a service the bank provides, is the genuinely contested question: and it is contested, not resolved in the bank's favour.
+- **The mobile banking application**, distributed through app stores to the general public. Whether a customer-facing app is a product supplied for use, or merely the interface to a service the bank provides, is the genuinely contested question, and it is contested, not resolved in the bank's favour.
 - **Developer-facing artefacts**: SDKs, client libraries, API tooling and reference implementations published for corporate clients or partners. These look far more like supplied products and far less like a service interface.
 - **Open-source projects the institution publishes and maintains** as part of its commercial activity, where the steward provisions may also engage.
 - **White-labelled or embedded software** the bank ships onward to partners under its own name, which is the fastest route from deployer to manufacturer in any EU product regime.
@@ -222,7 +222,7 @@ Five moves, and the first one is not a legal opinion.
 4. **Split the trigger in triage.** Add one explicit question, *is a product we manufactured being actively exploited*, that is evaluated independently of DORA major-incident classification. Independence is the point; a nested check inherits the wrong threshold.
 5. **Start the SBOM work against the December 2027 date.** Annex I requires a software bill of materials in a commonly used machine-readable format covering at least top-level dependencies. That duty is sixteen months out, and it is the same enumeration problem institutions are already failing at on the cryptographic side.
 
-The pattern here is not new. A regime is drafted with a particular industry in mind, financial institutions read the industry name, and conclude the file belongs to somebody else. The CRA was written for device manufacturers and software vendors. It reaches the bank anyway, in the narrow place where the bank happens to be one: and the exemption everyone will reach for first was written into a different law, for a different purpose, and does not apply.
+The pattern here is not new. A regime is drafted with a particular industry in mind, financial institutions read the industry name, and conclude the file belongs to somebody else. The CRA was written for device manufacturers and software vendors. It reaches the bank anyway, in the narrow place where the bank happens to be one, and the exemption everyone will reach for first was written into a different law, for a different purpose, and does not apply.
 
 ## Frequently Asked Questions
 
@@ -233,7 +233,7 @@ No. DORA displaces the parallel NIS2 obligations through NIS2's own Article 4 de
 That is the genuinely open question, and it should be answered deliberately rather than assumed. The app is software with a data connection, supplied to the public in the course of a commercial activity, which is the statutory phrasing. The counter-argument is that it is the interface to a regulated service rather than a product supplied for use. Take a documented position; do not rely on the fact that it is free, because price is not the test.
 
 **What exactly triggers the 24-hour clock?**  
-Becoming aware of a vulnerability in your product that is being **actively exploited**, or of a severe incident having an impact on the security of the product. Exploitation is the trigger, not severity and not customer impact: which is why it does not map onto DORA's major-incident classification.
+Becoming aware of a vulnerability in your product that is being **actively exploited**, or of a severe incident having an impact on the security of the product. Exploitation is the trigger, not severity and not customer impact, which is why it does not map onto DORA's major-incident classification.
 
 **Who do we actually file with?**  
 Through the ENISA CRA Single Reporting Platform, addressed to the CSIRT designated as coordinator in the member state of your main establishment. ENISA receives it simultaneously, and the receiving CSIRT shares it with CSIRTs in other territories where the product is distributed. One submission, not several.

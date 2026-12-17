@@ -16,7 +16,7 @@ date: "May 2026"
 On **22 November 2026**, SWIFT's CBPR+ usage guidelines move pacs.008
 into a **structured-address-mandatory** regime for the cross-border
 payments corridor. Messages that still rely on `AdrLine` free-text
-fallback will be **rejected at the network layer**: not warned about,
+fallback will be **rejected at the network layer**, not warned about,
 not best-effort downgraded. Counterparty banks that haven't updated
 their pacs.008 generator by cutover stop being able to instruct
 correspondent payments.
@@ -24,8 +24,8 @@ correspondent payments.
 The migration is not technically difficult. It is operationally
 fiddly. The data lives in legacy customer-master systems that have
 modelled "address" as one free-text blob for thirty years. Pulling
-TwnNm, PostCode, Ctry, BldgNb, StrtNm out of that blob: reliably,
-with a fallback path for ambiguous records: is the work.
+TwnNm, PostCode, Ctry, BldgNb, StrtNm out of that blob (reliably,
+with a fallback path for ambiguous records) is the work.
 
 This checklist is what I'd hand a migration squad on day one.
 
@@ -61,8 +61,8 @@ that record class: it's the long-tail you'll spend Q3 on.
 ## Section B: Mapping rules
 
 **5. Decide your AdrLine fallback policy.**
-CBPR+ permits a *hybrid* model: structured fields + a single
-`AdrLine` for residue: until November 2026. Decide whether you
+CBPR+ permits a *hybrid* model, structured fields + a single
+`AdrLine` for residue, until November 2026. Decide whether you
 emit structured-only from day one (cleaner, slightly higher
 parse-failure rate) or hybrid until cutover (safer, more
 post-migration cleanup later).

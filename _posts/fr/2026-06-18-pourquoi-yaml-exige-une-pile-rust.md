@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 # Pourquoi YAML exige une pile Rust plus sûre pour l'IA, MCP et l'infrastructure financière en 2026
 
-Une pile YAML en Rust plus sûre s'impose parce que YAML porte désormais les pipelines CI/CD, les manifestes Kubernetes, les règles [Open Policy Agent](https://www.openpolicyagent.org/) et les registres d'outils Model Context Protocol (MCP) : et un seul parse ambigu peut casser un système de compensation, mal configurer un groupe de sécurité ou octroyer à un agent IA local les mauvaises permissions. [NoyaLib](https://github.com/sebastienrousseau/noyalib) est un écosystème de parsing et de validation [YAML 1.2](https://yaml.org/spec/1.2.2/), pur Rust et zéro-unsafe, conçu pour rendre cette infrastructure sûre par défaut.
+Une pile YAML en Rust plus sûre s'impose parce que YAML porte désormais les pipelines CI/CD, les manifestes Kubernetes, les règles [Open Policy Agent](https://www.openpolicyagent.org/) et les registres d'outils Model Context Protocol (MCP), et un seul parse ambigu peut casser un système de compensation, mal configurer un groupe de sécurité ou octroyer à un agent IA local les mauvaises permissions. [NoyaLib](https://github.com/sebastienrousseau/noyalib) est un écosystème de parsing et de validation [YAML 1.2](https://yaml.org/spec/1.2.2/), pur Rust et zéro-unsafe, conçu pour rendre cette infrastructure sûre par défaut.
 
 ## En bref
 

@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Les actifs numériques sont une question d'architecture de règlement, de conservation et de bilan. Stablecoins, dépôts tokenisés et tokenisation des RWA exigent une conception d'infrastructure : pas une prolifération de pilotes."
+item_description: "Les actifs numériques sont une question d'architecture de règlement, de conservation et de bilan. Stablecoins, dépôts tokenisés et tokenisation des RWA exigent une conception d'infrastructure, pas une prolifération de pilotes."
 item_guid: "https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -109,7 +109,7 @@ Les actifs numériques ne sont plus un pari d'innovation. C'est une question d'a
 
 > **Synthèse exécutive / Points clés à retenir**
 >
-> - **Les actifs numériques sont une transition d'infrastructure, pas un thème d'innovation.** La crypto est une classe d'actifs d'environ 3 000 milliards de dollars, les stablecoins ont atteint ~300 milliards de dollars, et les actifs réels tokenisés ont progressé d'environ 300 % en 2025. Le rapport phare BCG publié en mai 2026 présente cela comme une question stratégique, de gouvernance et de bilan pour tout conseil d'administration bancaire : et non comme une curiosité fintech ([BCG, The Future of Digital Assets, mai 2026](https://www.bcg.com "BCG")).
+> - **Les actifs numériques sont une transition d'infrastructure, pas un thème d'innovation.** La crypto est une classe d'actifs d'environ 3 000 milliards de dollars, les stablecoins ont atteint ~300 milliards de dollars, et les actifs réels tokenisés ont progressé d'environ 300 % en 2025. Le rapport phare BCG publié en mai 2026 présente cela comme une question stratégique, de gouvernance et de bilan pour tout conseil d'administration bancaire, et non comme une curiosité fintech ([BCG, The Future of Digital Assets, mai 2026](https://www.bcg.com "BCG")).
 > - **Le plus grand risque structurel n'est pas un produit isolé.** C'est la perte de l'interface client, de la pertinence du bilan et du contrôle de l'infrastructure de règlement critique au profit de plateformes non bancaires. Dans le scénario d'expansion numérique rapide de BCG, les banques pourraient subir des bilans ~10 % plus petits, des revenus ~14 % inférieurs et des profits ~30 % moindres d'ici 2035 par rapport à un scénario de référence sans actifs numériques.
 > - **La plus grande opportunité structurelle est tout aussi claire.** Les activités de trading pourraient gagner jusqu'à ~4 % de RoE, les gestionnaires d'actifs pourraient débloquer 15 %–30 % de croissance de revenus, et la banque de détail et d'entreprise pourraient capter chacune des centaines de millions de revenus annuels supplémentaires : à condition que les banques intègrent dès maintenant portefeuilles, conservation, fonds tokenisés et services de trésorerie programmable dans leurs modèles opérationnels.
 > - **Le modèle gagnant est l'orchestration.** L'établissement capable de router entre stablecoins, dépôts tokenisés, CBDC et rails hérités (avec une conservation de qualité bancaire, une conformité intégrée et une architecture multichaîne) façonnera la prochaine pile de règlement. L'établissement qui attend se connectera à celle de quelqu'un d'autre ([Sebastien Rousseau, Stablecoins vs dépôts tokenisés](https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026 "Stablecoins vs dépôts tokenisés en 2026")).
@@ -134,7 +134,7 @@ BCG sépare les actifs numériques en trois catégories qui se ressemblent de l'
 
 La monnaie numérique (stablecoins émis par le privé, dépôts tokenisés émis par les banques et monnaies numériques de banque centrale) se situe au plus près du cœur du système financier. La question architecturale est de savoir quelle forme de monnaie numérique sert quel cas d'usage de règlement, et comment une banque protège son franchise de dépôts tout en captant les bénéfices du règlement programmable.
 
-Les stablecoins sont aujourd'hui la forme dominante. Environ 65 % des ~300 milliards de dollars en circulation sont liés au trading crypto et à l'activité DeFi, environ 25 % servent de demande de réserve de valeur (principalement une exposition au dollar dans les marchés émergents), et seuls environ 10 % sont liés aux paiements de l'économie réelle : mais ce segment croît rapidement. L'analyse BCG estime que les paiements bilatéraux réels en stablecoins pour biens et services ont atteint 350 à 550 milliards de dollars en 2025, le B2B représentant le plus gros segment à environ 40 %.
+Les stablecoins sont aujourd'hui la forme dominante. Environ 65 % des ~300 milliards de dollars en circulation sont liés au trading crypto et à l'activité DeFi, environ 25 % servent de demande de réserve de valeur (principalement une exposition au dollar dans les marchés émergents), et seuls environ 10 % sont liés aux paiements de l'économie réelle, mais ce segment croît rapidement. L'analyse BCG estime que les paiements bilatéraux réels en stablecoins pour biens et services ont atteint 350 à 550 milliards de dollars en 2025, le B2B représentant le plus gros segment à environ 40 %.
 
 Le débat sur la fuite des dépôts est réel mais borné. BCG soutient qu'en l'absence d'un changement fondamental de régime monétaire (stablecoins devenant cours légal, rémunérés et assurés) environ 15 % de l'offre mondiale de monnaie M2 (soit environ 9 000 milliards de dollars aux niveaux de 2025) représente une limite naturelle supérieure à l'adoption des stablecoins, contrainte par la dynamique des rendements, la rétroaction du système de crédit et la structure institutionnelle.
 
@@ -193,7 +193,7 @@ Les règles évolueront. Contrôles paramétrables, auditabilité, chemins de mi
 
 ### Garder le plan de contrôle en interne
 
-Politique, gestion des clés, gouvernance des contrats, limites, preuves et réponse aux incidents appartiennent à la banque. S'associer pour les moteurs de production, la connectivité réseau et l'outillage standardisé là où les effets de réseau ou les capacités spécialisées comptent. Acheter de manière sélective lorsque rapidité, licences, talents ou distribution sont plus précieux qu'une construction interne : mais uniquement si l'intégration dans le modèle de contrôle de la banque est réaliste.
+Politique, gestion des clés, gouvernance des contrats, limites, preuves et réponse aux incidents appartiennent à la banque. S'associer pour les moteurs de production, la connectivité réseau et l'outillage standardisé là où les effets de réseau ou les capacités spécialisées comptent. Acheter de manière sélective lorsque rapidité, licences, talents ou distribution sont plus précieux qu'une construction interne, mais uniquement si l'intégration dans le modèle de contrôle de la banque est réaliste.
 
 C'est la même discipline construire-partenariat-acheter qui s'applique à l'orchestration des paiements, à l'infrastructure cloud et à la gouvernance des modèles IA. Le principe est constant : posséder ce qui différencie, s'associer pour ce qui se standardise, acheter pour ce qui accélère.
 
@@ -215,7 +215,7 @@ BCG soutient que la conservation doit être élevée au même niveau de scrutin 
 
 ### Les smart contracts doivent être gouvernés comme des modèles à haut risque
 
-Les smart contracts encodent des hypothèses, des seuils et des comportements qui déterminent automatiquement et à grande échelle des résultats. Erreurs de codage, mauvais calibrage de paramètres ou interactions imprévues entre contrats produisent des effets systématiques comparables au risque modèle : sans les amortisseurs traditionnellement fournis par la revue humaine. En 2025, les exploits malveillants d'approbation ont représenté environ 1,5 milliard de dollars de pertes. BCG recommande validation avant déploiement, surveillance continue, gestion contrôlée du changement, et autorité d'escalade et d'intervention techniquement opposable : intégrées au cadre de risque plus large.
+Les smart contracts encodent des hypothèses, des seuils et des comportements qui déterminent automatiquement et à grande échelle des résultats. Erreurs de codage, mauvais calibrage de paramètres ou interactions imprévues entre contrats produisent des effets systématiques comparables au risque modèle, sans les amortisseurs traditionnellement fournis par la revue humaine. En 2025, les exploits malveillants d'approbation ont représenté environ 1,5 milliard de dollars de pertes. BCG recommande validation avant déploiement, surveillance continue, gestion contrôlée du changement, et autorité d'escalade et d'intervention techniquement opposable : intégrées au cadre de risque plus large.
 
 ## Régulation : intention convergente, architecture divergente
 
@@ -283,7 +283,7 @@ Un portefeuille client sécurisé et un plan de contrôle agnostique au registre
 
 **Comment cela s'articule-t-il avec les obligations de conformité existantes ?**
 
-Les contrôles d'actifs numériques doivent être conçus comme une extension de la même architecture qui soutient la résilience opérationnelle DORA, la transparence EU AI Act et la souveraineté des données : pas comme un programme parallèle. Même discipline de production de preuves, même standard de préparation aux audits, même modèle de gouvernance.
+Les contrôles d'actifs numériques doivent être conçus comme une extension de la même architecture qui soutient la résilience opérationnelle DORA, la transparence EU AI Act et la souveraineté des données, pas comme un programme parallèle. Même discipline de production de preuves, même standard de préparation aux audits, même modèle de gouvernance.
 
 **Comment mesurer le succès ?**
 

@@ -37,7 +37,7 @@ def _all_active_non_en_langs() -> list[str]:
 # Default robots.txt that SSG emits is just "User-agent: *" + Sitemap. We
 # replace it with an explicit per-bot taxonomy so each crawler family
 # (search / social preview / AI retrieval / AI training / SEO audit) can
-# be addressed and reasoned about independently: and so the stance is
+# be addressed and reasoned about independently, and so the stance is
 # legible to humans, not just bots.
 #
 # Current stance: ALLOW everywhere. Goal is broad LLM citation under the
@@ -173,8 +173,8 @@ Allow: /
 # -- Machine-readable surfaces ---------------------------------------------
 # llms.txt: navigation index for LLM ingestion (llmstxt.org)
 # llms-ctx.txt: compact agent-context format (URLs + one-line context)
-# llms-full.txt: full article corpus, navigation-stripped
-# api/agents/: JSON API: posts, topics, person, organization
+# llms-full.txt (full article corpus, navigation-stripped
+# api/agents/) JSON API: posts, topics, person, organization
 # Bot policy: https://sebastienrousseau.com/about/#bot-policy
 
 # llms.txt:       https://sebastienrousseau.com/llms.txt
@@ -240,7 +240,7 @@ def write_robots(public: Path) -> bool:
 #     sebastienrousseau.com 3600 IN CNAME www.sebastienrousseau.com
 #
 # Pages currently tolerates that: it takes the first token, which is why
-# the API still reports cname=sebastienrousseau.com: but it re-reads the
+# the API still reports cname=sebastienrousseau.com, but it re-reads the
 # file on every deploy, and a malformed value is a bad thing to leave
 # sitting under a domain whose certificate is issued off that setting.
 # Normalise to the first token so what we publish says exactly what we
@@ -595,7 +595,7 @@ def build_llms_ctx_txt() -> str:
     Per the llmstxt.org convention, llms-ctx.txt strips marketing prose
     and groups the site's machine-readable surfaces into terse
     URL + one-line description pairs. The audience is a tool-using
-    agent that wants to know "where do I look?": not a human reader.
+    agent that wants to know "where do I look?", not a human reader.
 
     Structure: site identity → primary content URLs → feeds / JSON
     endpoints → author profile → bot policy. Every line is either a

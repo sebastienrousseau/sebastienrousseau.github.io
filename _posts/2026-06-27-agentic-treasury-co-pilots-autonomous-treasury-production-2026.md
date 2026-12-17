@@ -140,7 +140,7 @@ Third, the regulators stopped being hypothetical. SR 11-7 supervisory guidance w
 
 A production treasury co-pilot in 2026 has three layers, in this order.
 
-**Data.** The agent reads ISO 20022 messages: `camt.052` (intraday statement), `camt.053` (end-of-day), `camt.054` (debit/credit notification): and pacs.008 customer credit transfers as they flow through the bank's payment rails. The agent reads the structured message and reconciles to the general ledger. [Elire's 2026 treasury AI playbook](https://web.archive.org/web/20260124183820/https://elire.com/treasurys-ai-playbook-ete-2025/ "Elire: Treasury's AI playbook 2025-2026") frames this as the precondition: if the agent cannot read structured ISO 20022 data, every downstream claim about forecast accuracy is marketing.
+**Data.** The agent reads ISO 20022 messages: `camt.052` (intraday statement), `camt.053` (end-of-day), `camt.054` (debit/credit notification), and pacs.008 customer credit transfers as they flow through the bank's payment rails. The agent reads the structured message and reconciles to the general ledger. [Elire's 2026 treasury AI playbook](https://web.archive.org/web/20260124183820/https://elire.com/treasurys-ai-playbook-ete-2025/ "Elire: Treasury's AI playbook 2025-2026") frames this as the precondition: if the agent cannot read structured ISO 20022 data, every downstream claim about forecast accuracy is marketing.
 
 **Reasoning.** A constrained foundation model, typically an internal frontier model with a fine-tuned treasury policy adapter, turns the ISO 20022 reality into a proposed action. The reasoning step never touches a payment rail. It produces a structured tool-call request: "sweep £180m from EUR nostro at BoE-tier counterparty X to GBP RTGS account Y at 14:30 to keep the GBP intraday buffer above the policy floor."
 
@@ -156,7 +156,7 @@ Three treasury co-pilot use cases are in production at CIB scale in 2026.
 
 **Cash forecasting.** The agent ingests historical ISO 20022 flows, client behavioural signals, and known calendar events (tax dates, dividend dates, bond coupons) and produces a 1-day, 5-day, and 30-day cash forecast with a confidence interval. Mean absolute percentage error on 5-day forecasts has fallen from ~7-9% (regression baseline) to ~3-4% in the better-instrumented CIB treasuries, which materially improves the CFO's funding plan.
 
-**Exception handling.** The agent triages payment exceptions: failed pacs.008 messages, sanctioned-counterparty hits, mismatched remittance: and proposes the disposition (repair, return, escalate). Triage time has dropped from ~7 minutes (human only) to ~90 seconds (human-in-the-loop), and the human's role moves from data-gathering to decision.
+**Exception handling.** The agent triages payment exceptions: failed pacs.008 messages, sanctioned-counterparty hits, mismatched remittance, and proposes the disposition (repair, return, escalate). Triage time has dropped from ~7 minutes (human only) to ~90 seconds (human-in-the-loop), and the human's role moves from data-gathering to decision.
 
 The honest metric is not "tasks automated"; it is "treasurer attention reallocated from data assembly to judgment." That is the number a CFO can defend to the board and a CRO can defend to the regulator.
 

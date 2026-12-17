@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-re
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ein Blick auf deklarative dotfiles für sichere, reproduzierbare Entwickler-Workstations unter macOS, Linux und WSL: mit MCP-Bewusstsein, SLSA, age, SOPS und Multi-Shell-Parität."
+item_description: "Ein Blick auf deklarative dotfiles für sichere, reproduzierbare Entwickler-Workstations unter macOS, Linux und WSL, mit MCP-Bewusstsein, SLSA, age, SOPS und Multi-Shell-Parität."
 item_guid: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_pub_date: "Tue, 16 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ein Blick auf deklarative dotfiles für sichere, reproduzierbare Entwickler-Workstations unter macOS, Linux und WSL: mit MCP-Bewusstsein, SLSA, age, SOPS und Multi-Shell-Parität."
+twitter_description: "Ein Blick auf deklarative dotfiles für sichere, reproduzierbare Entwickler-Workstations unter macOS, Linux und WSL, mit MCP-Bewusstsein, SLSA, age, SOPS und Multi-Shell-Parität."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo von Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Die Entwickler-Workstation ist kein Endpunkt mehr; sie ist ein aktiver Teilnehmer in der Software-Lieferkette und eine direkte Schnittstelle zur lokalen KI-Steuerungsebene. Terminal-basierte KI-Assistenten und <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-Server führen lokale Shell-Befehle aus, inspizieren Repositories und lesen sensible Konfigurationsdateien direkt. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseaus dotfiles</a> sind ein deklaratives Open-Source-Framework, das sichere, reproduzierbare Workstations über macOS, Linux und Windows Subsystem for Linux (WSL) hinweg aufbaut: mit Integration von <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> und SLSA-Level-3-Build-Provenienz für speichersichere Secret-Isolation und abgegrenzte Ausführungspfade für lokale KI-Modelle.</p>
+<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Die Entwickler-Workstation ist kein Endpunkt mehr; sie ist ein aktiver Teilnehmer in der Software-Lieferkette und eine direkte Schnittstelle zur lokalen KI-Steuerungsebene. Terminal-basierte KI-Assistenten und <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-Server führen lokale Shell-Befehle aus, inspizieren Repositories und lesen sensible Konfigurationsdateien direkt. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseaus dotfiles</a> sind ein deklaratives Open-Source-Framework, das sichere, reproduzierbare Workstations über macOS, Linux und Windows Subsystem for Linux (WSL) hinweg aufbaut, mit Integration von <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> und SLSA-Level-3-Build-Provenienz für speichersichere Secret-Isolation und abgegrenzte Ausführungspfade für lokale KI-Modelle.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Workstations sind Lieferketten-Infrastruktur.</strong> Konfigurationen der Entwicklungsumgebung müssen mit derselben deklarativen Strenge behandelt werden wie produktive Server-Deployments. Manuelle Konfigurations-Drift entfällt.</li>
@@ -206,7 +206,7 @@ graph TD
 Workstation-Sicherheit und Lieferketten-Integrität sind kritische Vorstandsthemen. Senior Manager müssen das Risiko der Entwicklungsumgebung durch die Brille treuhänderischer Verantwortung, regulatorischer Konformität und Erhalt des Geschäftswerts betrachten:
 
 - **DORA Artikel 5 (Vorstandsverantwortung).** Sieht vor, dass das Leitungsorgan (der Vorstand) die letztliche Verantwortung für das IKT-Risikomanagement des Instituts trägt. Weil Entwickler-Workstations das Tor zur Software-Lieferkette sind, müssen Vorstandsmitglieder sicherstellen, dass Endpunkte sicher, vollständig prüfbar und unter strikten, reproduzierbaren Konfigurations-Frameworks verwaltet sind: sonst halten Aufsichtsprüfungen nicht stand.
-- **NIST-CSF-2.0-Konformität (Endpunkt-Sicherheit).** Verlangt, dass nur autorisierte und validierte Geräte mit standardisierten, sicheren Konfigurationen auf Unternehmensnetzwerke und Repositories zugreifen. Deklarative dotfiles erlauben Security-Teams den mathematischen Nachweis, dass alle Entwicklungsumgebungen mit der Sicherheits-Baseline der Organisation konform sind: das Risiko ungeprüfter „Snowflake"-Setups entfällt.
+- **NIST-CSF-2.0-Konformität (Endpunkt-Sicherheit).** Verlangt, dass nur autorisierte und validierte Geräte mit standardisierten, sicheren Konfigurationen auf Unternehmensnetzwerke und Repositories zugreifen. Deklarative dotfiles erlauben Security-Teams den mathematischen Nachweis, dass alle Entwicklungsumgebungen mit der Sicherheits-Baseline der Organisation konform sind, das Risiko ungeprüfter „Snowflake"-Setups entfällt.
 - **Erhalt des Bilanzwerts.** Ein einziges kompromittiertes Entwickler-Credential oder ein Lieferketten-Vorfall kann ein Institut Millionen an Behebung, Bußgeldern und Reputationsschaden kosten. Der Wechsel zu einer sicheren, deklarativen Entwicklungsumgebung senkt dieses Risiko unmittelbar, schützt den Bilanzwert und das Vertrauen der Kunden.
 
 ## Was das je nach Banktyp bedeutet
@@ -238,7 +238,7 @@ Um die Software-Lieferkette zu sichern und Endpunkte vor Schwachstellen lokaler 
 
 **Was ist Chezmoi und warum wird es für dotfiles eingesetzt?**
 
-Chezmoi ist ein quelloffener, sicherer, deklarativer dotfile-Manager. Entwickler können ihre lokalen Konfigurationen als versioniertes Repository verwalten: und sichern damit absolute Konsistenz und Reproduzierbarkeit über verschiedene Betriebssysteme (macOS, Linux, WSL).
+Chezmoi ist ein quelloffener, sicherer, deklarativer dotfile-Manager. Entwickler können ihre lokalen Konfigurationen als versioniertes Repository verwalten, und sichern damit absolute Konsistenz und Reproduzierbarkeit über verschiedene Betriebssysteme (macOS, Linux, WSL).
 
 **Wie schützt das Framework Secrets?**
 
@@ -250,7 +250,7 @@ MCP ist ein offener Standard, der KI-Modellen die sichere Ausführung lokaler We
 
 **Welche Shells unterstützt das Framework?**
 
-Bash, Zsh, Fish, Nushell und PowerShell: mit Parität über macOS, Linux und WSL, sodass das Befehlsverhalten identisch bleibt, ganz gleich, welches Terminal ein Entwickler öffnet.
+Bash, Zsh, Fish, Nushell und PowerShell, mit Parität über macOS, Linux und WSL, sodass das Befehlsverhalten identisch bleibt, ganz gleich, welches Terminal ein Entwickler öffnet.
 
 ## Referenzen
 

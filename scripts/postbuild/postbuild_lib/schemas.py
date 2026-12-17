@@ -246,7 +246,7 @@ def _tech_article_graph(
       The citation array is duplicated into the new block so AI engines
       and academic-graph crawlers walking just the ScholarlyArticle node
       still see the full provenance chain.
-    * ``TechArticle`` otherwise: with ``programmingLanguage`` and
+    * ``TechArticle`` otherwise, with ``programmingLanguage`` and
       ``dependencies`` populated when the keyword set names them.
     """
     title_m = _title_re.search(html)

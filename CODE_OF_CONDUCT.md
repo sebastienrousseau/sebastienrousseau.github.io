@@ -51,8 +51,8 @@ appropriate.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces: the repository, its
-issues and pull requests, and any discussion of the project: and also applies
+This Code of Conduct applies within all community spaces (the repository, its
+issues and pull requests, and any discussion of the project) and also applies
 when an individual is officially representing the community in public spaces.
 
 ## Enforcement

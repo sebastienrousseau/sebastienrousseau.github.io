@@ -187,7 +187,7 @@ def test_a_drifted_catalogue_is_announced_during_the_build(
     ``localize_projects_page`` reports problems to its caller; it is
     ``render_static_translation`` that prints them. With all 34
     catalogues correct that branch never runs, so nothing would notice
-    if the reporting were dropped: and the first symptom of a copy
+    if the reporting were dropped, and the first symptom of a copy
     change would be 34 silently half-English pages.
     """
     from build_translations import _pages

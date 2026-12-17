@@ -40,7 +40,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "http-handle: Zero-Dependency Rust Ingress for Banking at 180k req/s"
 short_name: "sebastienrousseau"
-subtitle: "How a single statically linked Rust binary delivers 180,000 requests per second with mTLS, JWT, and ALPN at the banking edge: and what it means for DORA and Basel III compliance."
+subtitle: "How a single statically linked Rust binary delivers 180,000 requests per second with mTLS, JWT, and ALPN at the banking edge, and what it means for DORA and Basel III compliance."
 tags: "http-handle, Rust, banking, edge-ingress, mTLS, JWT, ALPN, HTTP3, DORA, Basel-III, zero-copy, sendfile, ARM64, zero-trust, OTLP, observability, open source, infrastructure"
 theme-color: "0, 83, 191"
 title: "http-handle: High-Performance, Zero-Dependency Edge Ingress for Banking in 2026"
@@ -125,7 +125,7 @@ The banking edge has a dependency problem. Every Nginx or Envoy instance that ro
 
 ## Quick answer
 
-**What is http-handle in one sentence?** http-handle is an open-source, statically linked Rust binary that replaces heavy proxy containers at the banking edge, delivering 180,000 req/s on ARM64 via Linux `sendfile(2)` zero-copy kernel transfers, enforcing mTLS, JWT, and RBAC at the socket layer before any backend resource is touched, and emitting native [OpenTelemetry](https://opentelemetry.io/) metrics: with zero runtime library dependencies beyond `libc`.
+**What is http-handle in one sentence?** http-handle is an open-source, statically linked Rust binary that replaces heavy proxy containers at the banking edge, delivering 180,000 req/s on ARM64 via Linux `sendfile(2)` zero-copy kernel transfers, enforcing mTLS, JWT, and RBAC at the socket layer before any backend resource is touched, and emitting native [OpenTelemetry](https://opentelemetry.io/) metrics, with zero runtime library dependencies beyond `libc`.
 
 ## Executive summary
 

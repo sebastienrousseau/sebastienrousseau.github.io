@@ -248,7 +248,7 @@ def _render_card(
     href = href_override or f"/{slug}/"
     safe_alt = banner_alt or title
     # The featured card is the first <img> on the listing, so postbuild's
-    # stamp_image_dimensions stamps it fetchpriority="high": which in turn
+    # stamp_image_dimensions stamps it fetchpriority="high", which in turn
     # makes add_responsive_srcset skip it (it assumes a width-matched
     # preload it must not fight). That leaves the LCP image on whatever
     # single variant `width` resolves to, so both attributes below matter:

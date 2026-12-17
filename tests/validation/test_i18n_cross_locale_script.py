@@ -83,8 +83,8 @@ _MARKERS: dict[str, tuple[re.Pattern[str], frozenset[str]]] = {
     "spanish": (re.compile(r"[¿¡]"), frozenset({"es"})),
 }
 
-# Runs shorter than this are single stray glyphs: a maths symbol, a
-# transliteration aid: not a sentence in the wrong language.
+# Runs shorter than this are single stray glyphs (a maths symbol, a
+# transliteration aid) not a sentence in the wrong language.
 MIN_RUN = 3
 
 _MAIN_RE = re.compile(r"<main\b[\s\S]*?</main\s*>", re.IGNORECASE)

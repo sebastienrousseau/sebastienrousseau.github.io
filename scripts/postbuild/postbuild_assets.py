@@ -50,7 +50,7 @@ def _minify_one(p: Path) -> tuple[int, int]:
         return 0, 0
     candidate = _ensure_trailing_newline(rjsmin.jsmin(src))
     # Pick the smaller of (minified+nl) and (original+nl). If neither
-    # is shorter than the source, keep the source: but still stamp the
+    # is shorter than the source, keep the source, but still stamp the
     # trailing newline so the on-disk hash matches on-the-wire.
     out = candidate if len(candidate) < len(src) else _ensure_trailing_newline(src)
     if out == src:
@@ -92,7 +92,7 @@ asset_path_re = re.compile(
 # Any SRI algorithm, not just sha256. ssg's default `sri_algorithm` is
 # SHA-384, so it emits `integrity="sha384-…"` on the stylesheet link it
 # writes. This regex used to match `sha256-` only, so fix_sri did not strip
-# it before stamping its own digest: and every page shipped TWO integrity
+# it before stamping its own digest, and every page shipped TWO integrity
 # attributes:
 #
 #   <link … integrity="sha384-2x89…" integrity="sha256-ObNF… sha256-ldKU…">
@@ -745,7 +745,7 @@ def _strip_script_hashes(policy: str) -> str:
     -> 13 on a dated article), because the freshly computed hash was
     prepended while its predecessor stayed put. Stripping first makes
     :func:`inject_jsonld_hashes` idempotent by construction, the token set
-    is replaced, not merged: and self-healing on a tree that already
+    is replaced, not merged, and self-healing on a tree that already
     accumulated stale entries.
     """
 

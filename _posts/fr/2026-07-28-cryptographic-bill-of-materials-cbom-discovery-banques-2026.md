@@ -123,7 +123,7 @@ D'ici 2028, il reste moins de trente mois. Soit un, peut-être deux cycles budg�
 
 Voici la partie qui surprend. La plupart des grandes banques européennes tiennent déjà un inventaire détaillé et régulièrement revu de leurs actifs TIC, parce que DORA les y oblige.
 
-L'article 8 du règlement (UE) 2022/2554 impose aux entités financières d'identifier, de classer et de documenter de manière adéquate toutes les fonctions métier soutenues par les TIC, les informations et actifs TIC qui les supportent, ainsi que leurs rôles et dépendances au regard du risque TIC : et de cartographier la configuration de ces actifs et les liens entre eux, le tout tenu à jour.
+L'article 8 du règlement (UE) 2022/2554 impose aux entités financières d'identifier, de classer et de documenter de manière adéquate toutes les fonctions métier soutenues par les TIC, les informations et actifs TIC qui les supportent, ainsi que leurs rôles et dépendances au regard du risque TIC, et de cartographier la configuration de ces actifs et les liens entre eux, le tout tenu à jour.
 
 C'est un inventaire sérieux. C'est aussi le mauvais format pour ce problème.
 
@@ -161,7 +161,7 @@ Cela pèse plus lourd qu'il n'y paraît. Ce qui sépare une norme qui s'installe
 | **Protocole** | Protocole et version, avec les suites de chiffrement proposées | Qu'est-ce qui est réellement négocié sur le lien, par opposition à ce qu'affirme le fichier de configuration ? |
 | **Composant associé** | La bibliothèque, la version et l'emplacement de code qui mettent en œuvre ce qui précède | Si cette bibliothèque est remplacée, qu'est-ce qui bouge avec elle ? |
 
-La dernière ligne est celle qui transforme un inventaire en plan. Une liste d'algorithmes vous donne la taille du problème. Une liste d'algorithmes **jointe aux composants qui les implémentent** vous donne la forme du travail : et c'est de cela qu'une séquence de migration est faite.
+La dernière ligne est celle qui transforme un inventaire en plan. Une liste d'algorithmes vous donne la taille du problème. Une liste d'algorithmes **jointe aux composants qui les implémentent** vous donne la forme du travail, et c'est de cela qu'une séquence de migration est faite.
 
 ## Le recensement, ce sont quatre problèmes, pas un
 

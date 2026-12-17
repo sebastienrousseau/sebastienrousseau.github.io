@@ -221,7 +221,7 @@ def test_replace_field_is_a_no_op_when_the_field_is_absent() -> None:
 
 
 # ---------------------------------------------------------------------------
-# translate_frontmatter: which locales need work
+# translate_frontmatter, which locales need work
 # ---------------------------------------------------------------------------
 
 

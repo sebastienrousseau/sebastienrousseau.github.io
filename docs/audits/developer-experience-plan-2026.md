@@ -14,7 +14,7 @@
 
 Benchmarked against HSBC's developer portal (`develop.hsbc.com` / `beta.developer.hsbc.com/web-hub`), this site already wins decisively on every *shared* dimension: 27-locale i18n with hreflang reciprocity, WCAG/axe/pa11y-gated accessibility, Lighthouse-gated performance, rich JSON-LD, hash-strict CSP + SRI + Sigstore attestation with **0 open code-scanning/Dependabot alerts**, and machine surfaces (`llms.txt`, `/api/agents/`, oEmbed, RSS/Atom/news-sitemap).
 
-What a bank portal has that a content site does not is **interactivity and a first-class machine-facing catalogue**: an API catalogue, in-doc "try it now", a sandbox, downloadable collections. The strategic move is to *convert static authority into usable tools*: because a reader who **uses a tool returns**; a reader who reads an article rarely does. No bank thought-piece ships an interactive index.
+What a bank portal has that a content site does not is **interactivity and a first-class machine-facing catalogue**: an API catalogue, in-doc "try it now", a sandbox, downloadable collections. The strategic move is to *convert static authority into usable tools*, because a reader who **uses a tool returns**; a reader who reads an article rarely does. No bank thought-piece ships an interactive index.
 
 **Guiding principles.** (1) Every feature ships as a focused, CI-green, admin-merged PR, same as the platform work. (2) Nothing regresses the a11y/perf/security gates: new interactivity must stay progressive-enhancement (works with JS off, degrades to the existing static content), CSP-hash-clean, and within the Lighthouse budget. (3) Prefer **no-backend, build-time** solutions (static JSON, WASM, client-side) so the site stays a deployable static artifact with no new attack surface.
 

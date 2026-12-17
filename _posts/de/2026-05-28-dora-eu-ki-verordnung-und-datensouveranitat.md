@@ -106,7 +106,7 @@ DORA, die EU-KI-Verordnung, DSGVO, Cloud-Konzentrationsrisiko und Datensouverän
 
 > **Executive Summary / Kernaussagen für den Vorstand**
 >
-> - **Compliance-Architektur ist heute strategisch.** Das Thema ist mit Betriebsmodell, Resilienz, Kundennutzen und aufsichtsrechtlichem Nachweis verbunden: nicht mit einem einzelnen Produktstart ([Europäische Kommission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai "KI-Verordnung")).
+> - **Compliance-Architektur ist heute strategisch.** Das Thema ist mit Betriebsmodell, Resilienz, Kundennutzen und aufsichtsrechtlichem Nachweis verbunden, nicht mit einem einzelnen Produktstart ([Europäische Kommission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai "KI-Verordnung")).
 > - **Das Designprinzip lautet Nachweis der Kontrolle.** Banken benötigen eine Architektur, die Richtlinie, Produkt, Daten, Rail-Wahl, Risikokontrollen und messbare Ökonomie verbindet ([IOMETE](https://iomete.com/resources/blog/data-sovereignty-compliance-2026-dora-ai-act "Datensouveränitäts-Compliance 2026")).
 > - **Das Kontrollmodell muss in Echtzeit laufen.** Entscheidungen zu Betrug, Liquidität, Compliance, Settlement und operationellem Risiko müssen in Workflow-Geschwindigkeit ablaufen, nicht im Nachgang.
 > - **Datenqualität wird zum kommerziellen Vorteil.** Strukturierte Daten, Transaktionskontext, Audit-Logs und Identitätssignale werden zum Substrat für Automatisierung und kundenseitige Produkte.

@@ -1909,7 +1909,7 @@ def _lang_switcher_home(html: str) -> str:
     and scripts/postbuild/fix_lang_switcher.py rewires switcher items from a
     page's *own* hreflang links, returning early when there are none. Left
     alone, the switcher would keep the articles shell's misleading
-    ``/<lang>/articles-segment/`` links: so degrade it here to the locale
+    ``/<lang>/articles-segment/`` links, so degrade it here to the locale
     homepages (``/`` for EN).
     """
 

@@ -22,7 +22,7 @@ The component hydrates entirely client-side; nothing here executes.
 
 CSP/SRI notes:
 
-* The data island is ``type="application/json"``: not executable, and not
+* The data island is ``type="application/json"``, not executable, and not
   matched by any of postbuild's inline-script hash regexes, so it needs no CSP
   hash. Its content is unicode-escaped (``<``/``>``/``&``) so a stray
   ``</script>`` in the copy can never break out of the block.

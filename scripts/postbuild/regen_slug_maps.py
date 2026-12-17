@@ -82,7 +82,7 @@ def _articles_map_for_language(
          ``slugs.json`` wins if its source file still exists. Once a
          translator chose a slug, a later stub dropped in for the same
          date can't silently steal the mapping.
-      2. **Exact stem match**: if a locale stem matches the EN stem
+      2. **Exact stem match**, if a locale stem matches the EN stem
          exactly (the locale uses the EN-named filename, common in
          languages that haven't translated the URL yet), pair them.
       3. **Sorted residual pairing**: after sticky + exact have

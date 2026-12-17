@@ -238,7 +238,7 @@ def _validate_jsonld_block(
         errors.append(f"block#{i}: invalid JSON ({e.msg} at line {e.lineno} col {e.colno})")
         return
     # iter_typed_nodes yields a node once per entry in its @type, so the
-    # required-field and empty-url checks run per type: which is what they
+    # required-field and empty-url checks run per type, which is what they
     # want. The @id uniqueness check does not: a node typed
     # ["Organization", "Brand"] is one node with one @id, and visiting it
     # twice made it collide with itself. That single pattern produced 10051

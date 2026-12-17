@@ -53,7 +53,7 @@ def _build_title_index() -> dict[str, str]:
         if title and url:
             _index_title(idx, title, url.strip())
     # Per-language: _posts/<lang>/<slug>.md. Frontmatter `url:` is
-    # frequently the EN URL (translators copy from source): so we
+    # frequently the EN URL (translators copy from source), so we
     # synthesise the per-language URL from the post's filesystem path
     # instead of trusting frontmatter. That avoids feed-entry guid
     # collisions where multiple translations all point at the EN URL.

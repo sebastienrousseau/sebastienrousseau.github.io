@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "http-handle: Ingress Rust sin dependencias para banca a 180k req/s"
 short_name: "sebastienrousseau"
-subtitle: "Cómo un único binario Rust enlazado estáticamente entrega 180.000 solicitudes por segundo con mTLS, JWT y ALPN en el edge bancario: y qué significa para el cumplimiento de DORA y Basilea III."
+subtitle: "Cómo un único binario Rust enlazado estáticamente entrega 180.000 solicitudes por segundo con mTLS, JWT y ALPN en el edge bancario, y qué significa para el cumplimiento de DORA y Basilea III."
 tags: "http-handle, Rust, banking, edge-ingress, mTLS, JWT, ALPN, HTTP3, DORA, Basel-III, zero-copy, sendfile, ARM64, zero-trust, OTLP, observability, open-source, infrastructure"
 theme-color: "0, 83, 191"
 title: "http-handle: Edge Ingress de Alto Rendimiento sin Dependencias para Banca en 2026"
@@ -121,7 +121,7 @@ El edge bancario tiene un problema de dependencias. Cada instancia de Nginx o En
 
 ## Respuesta rápida
 
-**¿Qué es http-handle en una frase?** http-handle es un binario Rust de código abierto enlazado estáticamente que reemplaza los contenedores de proxy pesados en el edge bancario, entregando 180.000 req/s en ARM64 mediante transferencias de kernel zero-copy `sendfile(2)` de Linux, imponiendo mTLS, JWT y RBAC en la capa de socket antes de tocar cualquier recurso de backend, y emitiendo métricas nativas de [OpenTelemetry](https://opentelemetry.io/): sin dependencias de biblioteca en tiempo de ejecución más allá de `libc`.
+**¿Qué es http-handle en una frase?** http-handle es un binario Rust de código abierto enlazado estáticamente que reemplaza los contenedores de proxy pesados en el edge bancario, entregando 180.000 req/s en ARM64 mediante transferencias de kernel zero-copy `sendfile(2)` de Linux, imponiendo mTLS, JWT y RBAC en la capa de socket antes de tocar cualquier recurso de backend, y emitiendo métricas nativas de [OpenTelemetry](https://opentelemetry.io/), sin dependencias de biblioteca en tiempo de ejecución más allá de `libc`.
 
 ## Resumen ejecutivo
 
@@ -188,7 +188,7 @@ Los servidores HTTP convencionales leen el contenido del archivo en un búfer de
 
 http-handle elimina ambas copias.
 
-**Bloques de caché mapeados en memoria.** Cuando el servicio arranca, serializa el contenido de respuesta estático en regiones mapeadas en memoria usando `mmap(2)`. Estas regiones están ancladas en la caché de páginas del kernel. Cuando llega una solicitud para un recurso en caché, la respuesta ya está mapeada en la memoria del kernel: sin lectura de disco, sin asignación de búfer.
+**Bloques de caché mapeados en memoria.** Cuando el servicio arranca, serializa el contenido de respuesta estático en regiones mapeadas en memoria usando `mmap(2)`. Estas regiones están ancladas en la caché de páginas del kernel. Cuando llega una solicitud para un recurso en caché, la respuesta ya está mapeada en la memoria del kernel, sin lectura de disco, sin asignación de búfer.
 
 **Transferencia de kernel `sendfile(2)`.** La llamada al sistema `sendfile(2)` de Linux transfiere datos directamente desde un descriptor de archivo, o una región mapeada en memoria, a un descriptor de archivo de socket de red, completamente dentro del kernel. Ningún byte entra en el espacio de usuario. El papel de la CPU se reduce a emitir la llamada al sistema y manejar el evento de finalización. En nodos ARM64 con esta arquitectura, http-handle sostiene 180.000 req/s con sobrecarga de proxy inferior a un milisegundo bajo carga sostenida.
 
@@ -228,7 +228,7 @@ El siguiente diagrama muestra la ruta completa de solicitud desde la conexión d
 graph TD
     A[Client connection attempt] --> B{mTLS certificate verification}
     B -- Valid certificate --> C{JWT signature and claim validation}
-    B -- Missing or invalid certificate --> X[Connection terminated: no backend allocation]
+    B -- Missing or invalid certificate --> X[Connection terminated, no backend allocation]
     C -- Valid token, claims pass --> D{RBAC permission evaluation}
     C -- Invalid or expired token --> Y[403 Forbidden: socket-layer rejection]
     D -- Permitted --> E{Pre-serialised mmap cache lookup}

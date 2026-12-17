@@ -6,7 +6,7 @@
 http.client.InvalidURL derives from HTTPException, not from OSError or
 ValueError, so it escaped check_external's handler. The external audit died
 on the first malformed URL it met: a CDN path built from a front-matter
-field containing a space: and every link after it went unchecked.
+field containing a space, and every link after it went unchecked.
 """
 
 from __future__ import annotations

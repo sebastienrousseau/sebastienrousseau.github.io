@@ -16,7 +16,7 @@ posts in hi, it, pt-br and nl had been rewritten this way and shipped:
                             -> …-the-erc-20-टोकन-standard/   (a broken internal link)
 
 It went unnoticed because the external link audit is not part of CI: it
-needs RUN_NETWORK_TESTS=1: and when run it aborted on the first malformed
+needs RUN_NETWORK_TESTS=1, and when run it aborted on the first malformed
 URL rather than reporting it. On a site whose authority rests on its
 citations, a source link that 404s is a broken claim.
 

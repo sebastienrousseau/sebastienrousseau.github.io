@@ -4,8 +4,8 @@
 
 """Localized static pages must not ship the English ``<main>`` body.
 
-``test_lang_no_leakage`` deliberately scopes to chrome: everything
-*outside* ``<main>``: so that an article legitimately quoting English
+``test_lang_no_leakage`` deliberately scopes to chrome, everything
+*outside* ``<main>``, so that an article legitimately quoting English
 does not trip it. That carve-out is a blind spot: /playlists/ shipped its
 entire body in English on all 34 locales (39 cards, a featured band, five
 lane heads, a seven-question FAQ, a device aside) under a localized
@@ -23,7 +23,7 @@ body*. So this gate measures that directly: the share of the English
 page's word 5-grams that reappear verbatim in the localized page's
 ``<main>``. A translated page scores near zero; an untranslated one
 scores 1.0. The measured distribution is sharply bimodal: 398 of 680
-pages below 0.10, 78 at 1.0: so the threshold sits in a wide empty band
+pages below 0.10, 78 at 1.0, so the threshold sits in a wide empty band
 rather than being tuned.
 
 Some pages legitimately score in between: /topics/ and /tags/ are built
@@ -40,7 +40,7 @@ through.
 That backlog is now empty. /speaking/, /suite/, /articles/, /library/,
 /projects/, /topics/ and /case-studies/ all shipped an English ``<main>``
 when this gate was written: 1.000 on the worst locale for the first
-three: and all seven are now under 0.12, the worst page on the site
+three, and all seven are now under 0.12, the worst page on the site
 being /tags/ at 0.427 against a 0.60 threshold. So ``--strict`` is on in
 build.sh and the Makefile, which is what turns "no page ships an English
 body" from an observation that happens to hold into an invariant.

@@ -217,7 +217,7 @@ def test_read_field_does_not_unescape_and_that_is_safe_here() -> None:
 def test_replace_field_escapes_a_backslash() -> None:
     """re.sub processes escapes in a *string* replacement, which silently
     undid the doubling and wrote a lone backslash into a YAML double-quoted
-    scalar: where \\b means backspace. Fixed by using a callable
+    scalar, where \\b means backspace. Fixed by using a callable
     replacement; this pins it so the regression cannot come back."""
     out = bf._replace_field(FM, "title", r"a\b")
     assert r'title: "a\\b"' in out

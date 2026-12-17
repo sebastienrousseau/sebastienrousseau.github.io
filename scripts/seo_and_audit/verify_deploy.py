@@ -6,7 +6,7 @@
 
 Every gate in this repo runs against ``public/`` on a runner. Nothing checked
 the origin afterwards, so a defect introduced between "the build wrote the
-file" and "a browser can fetch it" was invisible: and one was, for months:
+file" and "a browser can fetch it" was invisible, and one was, for months:
 
 ``actions/upload-pages-artifact`` tars the directory with ``--exclude=.[^/]*``
 unless told otherwise, which silently dropped ``public/.well-known/`` from
@@ -47,7 +47,7 @@ TIMEOUT = 30
 
 # A post-deploy probe races the CDN. GitHub Pages answers 200 with the
 # PREVIOUS build for a short window after a deploy, so a single fetch can
-# assert against content that is already superseded: which is exactly how
+# assert against content that is already superseded, which is exactly how
 # this gate once reported `home page has no <meta name="description">` while
 # the live page carried a perfectly good one.
 #
@@ -69,8 +69,8 @@ REQUIRED_PATHS = (
 
 # The index and scorecard articles publish Dataset JSON-LD whose
 # distribution.contentUrl points at these files. A Dataset advertising a URL
-# that 404s is worse than publishing no Dataset at all: it is a broken
-# promise to the exact consumers the markup is for: and it is the same
+# that 404s is worse than publishing no Dataset at all, it is a broken
+# promise to the exact consumers the markup is for, and it is the same
 # present-in-the-build-missing-in-production failure this script was written
 # for. Derived from the manifest, so adding a dataset extends the check
 # without anyone remembering to.

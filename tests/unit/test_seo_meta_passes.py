@@ -415,7 +415,7 @@ def test_canonicalise_internal_links_preserves_fragment_and_query():
 
 def test_canonicalise_internal_links_leaves_everything_else_alone():
     for html in (
-        # External host: not ours to canonicalise.
+        # External host, not ours to canonicalise.
         '<a href="https://example.com/a/index.html">e</a>',
         # Not an href/action attribute.
         '<img src="/assets/index.html" />',

@@ -708,7 +708,7 @@ HEAD_END_RE = re.compile(r"</head>", re.IGNORECASE)
 # Match a <link rel="alternate" hreflang=…> tag with any attribute order
 # and either HTML5 (``>``) or XHTML (``/>``) self-close. The previous form
 # required ``[^/]*/>`` which can never match real URLs (every ``https://``
-# contains ``/``): so the strip never fired and duplicates accumulated.
+# contains ``/``), so the strip never fired and duplicates accumulated.
 
 
 # Speculation Rules API: prerender same-origin pages on hover so any
@@ -733,5 +733,5 @@ HEAD_END_RE = re.compile(r"</head>", re.IGNORECASE)
 
 # Match the closing </section> of the article hero followed by the opening
 # <main>. Insertion target is exactly between them so the rail sits as a
-# distinct band above the body: not competing with tag badges + meta bar
+# distinct band above the body, not competing with tag badges + meta bar
 # inside the hero, not buried below the lead aside.

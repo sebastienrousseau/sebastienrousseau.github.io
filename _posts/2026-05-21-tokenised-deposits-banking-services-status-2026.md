@@ -191,7 +191,7 @@ This piece is scoped to the wholesale, institutional, and corporate-treasury lay
 > - **Leading bank programmes.** JPMorgan's JPM Coin on Kinexys handles ~$2 billion in daily wholesale settlement and is the longest live deposit-token track record. HSBC has the most complete multi-track stack: TDS across HK, SG, UK, LU, US in USD/GBP/EUR/HKD/SGD; HSBC Orion underpins the UK Digital Gilt Instrument (DIGIT) pilot; HSBC Gold Token tokenises allocated bullion; cross-network atomic settlement trialled on Canton + Project Ensemble; PQC implemented with Quantinuum ([HSBC](https://www.business.hsbc.com/en-gb/products/tokenised-deposit-service "HSBC Tokenised Deposit Service")).
 > - **Design choices that decide everything.** Three ledger-and-legal patterns dominate: the token *is* the deposit (cleanest atomic settlement, hardest uptime), the token *represents* a conventional deposit (simpler legally, reconciliation overhead, what JPM Coin and HSBC TDS resemble), or the token is an *instruction layer* over conventional rails (weakest programmability claim).
 > - **Yield economics matter as much as regulation.** Whether tokenised deposits earn the same interest as the underlying deposit is a treasury-grade question. Designs that preserve deposit economics scale for cash management; non-yield-bearing payment-only tokens will lose corporate balances to whichever competitor pays.
-> - **The binding constraints are interoperability and legal finality.** Conflict-of-laws across jurisdictions, the mismatch between DLT immutability and legal reversibility, and fragmented platforms (Corda, Canton, Besu, Orion, ERC-20 vs Canton-native token formats) are now the binding constraints: not the technology itself.
+> - **The binding constraints are interoperability and legal finality.** Conflict-of-laws across jurisdictions, the mismatch between DLT immutability and legal reversibility, and fragmented platforms (Corda, Canton, Besu, Orion, ERC-20 vs Canton-native token formats) are now the binding constraints, not the technology itself.
 >
 ---
 
@@ -239,7 +239,7 @@ JPMorgan launched JPM Coin in 2019, four years before most of the industry was u
 
 That history matters for two reasons. First, JPMorgan has the longest production track record on the operational questions (reconciliation, dispute handling, intra-day liquidity behaviour, and outage modes) that other banks are still designing for. Second, the platform is multi-asset: Kinexys has expanded beyond the deposit token into tokenised repo, FX settlement, and collateral mobility, which positions JPMorgan to deliver delivery-versus-payment across a single ledger rather than via point-to-point integrations.
 
-The flip side is that JPM Coin is, by design, a closed-network proposition. It settles on JPMorgan rails, between JPMorgan clients, on a JPMorgan-operated chain. It is the strongest example in the industry of how a single-bank tokenised deposit can scale: and also the strongest illustration of the BIS critique that without interoperability, deposit tokens become walled gardens rather than wholesale infrastructure.
+The flip side is that JPM Coin is, by design, a closed-network proposition. It settles on JPMorgan rails, between JPMorgan clients, on a JPMorgan-operated chain. It is the strongest example in the industry of how a single-bank tokenised deposit can scale, and also the strongest illustration of the BIS critique that without interoperability, deposit tokens become walled gardens rather than wholesale infrastructure.
 
 ### HSBC: Multi-Track Stack from Deposit Token to Tokenised Gold
 
@@ -269,7 +269,7 @@ In parallel, HSBC partnered with Quantinuum to implement post-quantum cryptograp
 
 #### Regulated Stablecoins Alongside Deposit Tokens
 
-HSBC has not ignored the stablecoin track entirely. The bank has secured an HKMA licence to pilot regulated stablecoins for peer-to-peer and investment-transaction settlement: but as a supplement to the tokenised-deposit core, not a replacement. The strategic message is consistent across HSBC's stack: tokenised deposits anchor the bank's digital money offering; regulated stablecoins extend reach into use cases where a deposit-token claim is structurally awkward.
+HSBC has not ignored the stablecoin track entirely. The bank has secured an HKMA licence to pilot regulated stablecoins for peer-to-peer and investment-transaction settlement, but as a supplement to the tokenised-deposit core, not a replacement. The strategic message is consistent across HSBC's stack: tokenised deposits anchor the bank's digital money offering; regulated stablecoins extend reach into use cases where a deposit-token claim is structurally awkward.
 
 ### Other Active Programmes
 

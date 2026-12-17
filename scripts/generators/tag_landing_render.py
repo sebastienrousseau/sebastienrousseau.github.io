@@ -175,7 +175,7 @@ def _render_related_tags(
     those don't have a landing page, so linking to them would 404 and
     fail the strict-internal link audit."""
     # `most_common()` breaks ties by INSERTION order, and the counter is built
-    # by iterating a set: whose order Python randomises per process. Tied
+    # by iterating a set, whose order Python randomises per process. Tied
     # co-occurrence counts are the common case, so the chips came out in a
     # different order on every build and the page was not reproducible.
     # Sorting by (-count, slug) is a total order over distinct slugs, so the

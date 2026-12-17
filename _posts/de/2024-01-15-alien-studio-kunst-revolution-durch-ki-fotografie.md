@@ -86,7 +86,7 @@ Die Wirkung von Alien Studio liegt darin, das immense Potenzial der Technologie 
 
 ### Eine Verschmelzung von Leidenschaften
 
-Diese Reise war mehr als nur das Erlernen und Anwenden von Technologie. Es ging darum, meine Leidenschaften wiederzuentdecken und zu erkunden: und neue Wege zu finden, sie auszudrücken. Alien Studio steht als persönlicher Meilenstein, eine Verbindung meiner Liebe zu Technologie und Kunst, wobei sich beide gegenseitig bereichern.
+Diese Reise war mehr als nur das Erlernen und Anwenden von Technologie. Es ging darum, meine Leidenschaften wiederzuentdecken und zu erkunden, und neue Wege zu finden, sie auszudrücken. Alien Studio steht als persönlicher Meilenstein, eine Verbindung meiner Liebe zu Technologie und Kunst, wobei sich beide gegenseitig bereichern.
 
 ![divider][divider].class=\"m-10 w-100\"
 

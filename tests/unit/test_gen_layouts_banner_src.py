@@ -5,7 +5,7 @@
 
 PR #396 added `<meta name="banner-src" content="{{banner}}">` to the about
 and page layouts so postbuild_lib.seo can rebuild og:image from the real
-banner: without it ssg scrapes the first body <img>, a share-button icon,
+banner, without it ssg scrapes the first body <img>, a share-button icon,
 and the social card renders small.
 
 But those two layouts are *generated*. Hand-editing them meant the next

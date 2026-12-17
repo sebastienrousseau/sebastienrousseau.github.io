@@ -140,7 +140,7 @@ def test_discover_returns_empty_when_only_non_dated_posts_present(monkeypatch, t
 def test_discover_returns_all_missing_dated_posts_descending(monkeypatch, tmp_path):
     """The key regression test for the multi-day-gap bug. With three
     posts dated 2099-12-29, 2099-12-30, and 2099-12-31, all three should
-    surface in date-descending order: not just the latest."""
+    surface in date-descending order, not just the latest."""
     posts = tmp_path / "_posts"
     posts.mkdir()
     for date_iso, title in [

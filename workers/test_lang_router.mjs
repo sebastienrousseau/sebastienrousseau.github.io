@@ -886,8 +886,8 @@ test('handler: /actor delegates to ActivityPub handler, skips locale + CSP path'
   resetLog();
   const res = await callHandler(makeRequest('https://sebastienrousseau.com/actor'));
   // While PUBLIC_KEY_PEM is the placeholder, activitypub.js short-circuits to
-  // 503 + text/plain (see commit e9caa541cd). The router's responsibility:
-  // delegate to AP, never pass to origin: is still what we assert. When a
+  // 503 + text/plain (see commit e9caa541cd). The router's responsibility (
+  // delegate to AP, never pass to origin) is still what we assert. When a
   // real RSA-2048 key replaces the PEM, flip these back to 200 + /activity\+json/.
   assert.equal(res.status, 503);
   assert.match(res.headers.get('content-type'), /text\/plain/);

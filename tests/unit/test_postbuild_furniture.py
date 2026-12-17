@@ -1382,7 +1382,7 @@ def test_inject_article_furniture_no_fragment_when_no_meta_inputs():
 
     # Has BlogPosting but no <section class="ap-hero">, so _HERO_RE doesn't match.
     # And no keywords/dates/wordCount in the JSON-LD so the fragment is empty.
-    # _render_meta_bar still emits the author block on its own: so to truly
+    # _render_meta_bar still emits the author block on its own, so to truly
     # get an empty fragment we have to short-circuit _render_meta_bar by
     # passing the keywords + dates + wc as empty. The simplest path: assert
     # the call is idempotent (it doesn't raise) when meta is all empty.
@@ -2497,7 +2497,7 @@ def test_inject_byline_strap_renders_inside_wrap_div_above_closing_main():
     assert "SEBASTIEN ROUSSEAU" in out
     assert "FOUNDER · ENGINEER" in out
     # Sits INSIDE the wrap-div (immediately before </div></main>) so the
-    # later inject_prev_next_nav pass: which anchors on </div>\s*</main>
+    # later inject_prev_next_nav pass, which anchors on </div>\s*</main>
     # still matches and the pagination ends up below the byline.
     assert "</p></div></main>" in out
     assert out.index('class="byline-strap"') < out.rindex("</div>")

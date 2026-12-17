@@ -120,7 +120,7 @@ Diese Initiativen und Entwicklungen zeigen den wachsenden Bedarf an koordinierte
 
 ## Fazit
 
-Im Jahr 2023 wurden bedeutende Fortschritte in den Bereichen KI und Quantencomputing erzielt: besonders in der Bankenbranche. HSBCs wegweisender Einsatz von Quantenschutz für KI-gestütztes Trading markiert einen bedeutenden Meilenstein bei der Anwendung dieser Technologien im Bankensektor. Open-Source-Modelle haben die Reife der KI beschleunigt, während die White Papers des MIT zur KI-Governance einen Fahrplan für die Regulierung bieten. Diese Entwicklungen werden die Zukunft von KI und QC prägen: mit weitreichenden Auswirkungen auf Banking und Finanzwesen.
+Im Jahr 2023 wurden bedeutende Fortschritte in den Bereichen KI und Quantencomputing erzielt: besonders in der Bankenbranche. HSBCs wegweisender Einsatz von Quantenschutz für KI-gestütztes Trading markiert einen bedeutenden Meilenstein bei der Anwendung dieser Technologien im Bankensektor. Open-Source-Modelle haben die Reife der KI beschleunigt, während die White Papers des MIT zur KI-Governance einen Fahrplan für die Regulierung bieten. Diese Entwicklungen werden die Zukunft von KI und QC prägen, mit weitreichenden Auswirkungen auf Banking und Finanzwesen.
 
 ![divider][divider].class=\"m-10 w-100\"
 

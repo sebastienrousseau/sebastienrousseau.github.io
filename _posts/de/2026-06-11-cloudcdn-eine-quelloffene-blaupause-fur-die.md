@@ -217,7 +217,7 @@ CloudCDN ersetzt diese Asymmetrie durch ein vollständig prüfbares, quelloffene
 
 1. **Mathematische Build-Provenance.** Unter SLSA Level 3 ist jedes Release kryptografisch mit seinem quelloffenen GitHub-Repository verknüpft. Ein CISO kann verifizieren (mathematisch, nicht vertraglich), dass das Binary auf den globalen Edge-Knoten von Cloudflare exakt den auditierten Quellcode enthält.
 2. **Kontinuierliche, öffentliche Sicherheitsaudits.** Die Codebasis durchläuft automatisierte Scans, öffentliche Schwachstellen-Offenlegung und peer-reviewte Code-Audits. Verschleierung ist keine Kontrolle; Review ist es.
-3. **Kein Vendor-Lock-in (DORA Artikel 28).** DORA verlangt von Banken den Nachweis einer klaren, getesteten Exit-Strategie für kritische Drittanbieter. Weil CloudCDN quelloffen ist und auf Standard-Serverless-Primitiven aufbaut, können Institute Edge-Konfigurationen von Cloudflare auf andere Serverless-Laufzeiten oder private Kubernetes-Cluster migrieren: und diese Fähigkeit gegenüber der Aufsicht belegen.
+3. **Kein Vendor-Lock-in (DORA Artikel 28).** DORA verlangt von Banken den Nachweis einer klaren, getesteten Exit-Strategie für kritische Drittanbieter. Weil CloudCDN quelloffen ist und auf Standard-Serverless-Primitiven aufbaut, können Institute Edge-Konfigurationen von Cloudflare auf andere Serverless-Laufzeiten oder private Kubernetes-Cluster migrieren, und diese Fähigkeit gegenüber der Aufsicht belegen.
 
 ## Das bankfähige Edge-Muster
 
@@ -226,13 +226,13 @@ CloudCDN ist darauf ausgelegt, die Compliance-Standards des globalen Finanzsekto
 - **Modellrisikomanagement ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Supervisory Guidance on Model Risk Management") / UK PRA SS1/23).** Autonome Modelle, die operative Aufgaben ausführen, fallen unter die Modellrisiko-Governance. Das MCP-Gateway von CloudCDN behandelt agentische Werkzeuge wie quantitative Modelle: strikte Richtliniengrenzen, Echtzeit-Protokollierung und verpflichtende Human-in-the-Loop-Freigaben für Aktionen mit hoher Tragweite.
 - **BCBS 239 (Risikodatenaggregation).** Durch das Erfassen, Taggen und Strukturieren von Transaktionsdaten an der Edge entstehen operative Metriken in Echtzeit: passend zu den BCBS-239-Anforderungen an Datenintegrität, Aktualität und aufsichtsrechtliche Nachvollziehbarkeit.
 - **DORA Artikel 5 (Vorstandsverantwortung).** Der Vorstand trägt die letztliche persönliche Haftung für operationale Resilienz. CloudCDN übersetzt Edge-Telemetrie in quantifizierte, verifizierbare Nachweise, die auch nicht-technische Direktoren in ein Audit mit persönlicher Haftung mitnehmen können.
-- **Operationelles Risikokapital nach Basel III.** Banken halten regulatorisches Kapital gegen operationelle Risiken vor. Automatisiertes DR-Failover und SLSA Level 3 Provenance senken das operationelle Risikoprofil des Instituts: und erhalten Kapital in der Bilanz, statt nur ein Audit zu bestehen.
+- **Operationelles Risikokapital nach Basel III.** Banken halten regulatorisches Kapital gegen operationelle Risiken vor. Automatisiertes DR-Failover und SLSA Level 3 Provenance senken das operationelle Risikoprofil des Instituts, und erhalten Kapital in der Bilanz, statt nur ein Audit zu bestehen.
 
 ## Was das je Banktyp bedeutet
 
 ### Global systemrelevante Banken (G-SIBs)
 
-G-SIBs verarbeiten massive Transaktionsvolumina über mehrere Jurisdiktionen hinweg. Die Priorität liegt darin, fragmentierte Legacy-Perimeterkontrollen durch eine einzige, einheitliche Edge-Ebene zu ersetzen. Mit dem CloudCDN-Muster kann eine G-SIB Sicherheitsrichtlinien, API-Gateways und agentische Governance global standardisieren: und DORA-konforme Nachweis-Pipelines als Nebenprodukt des Betriebs erzeugen statt im vierteljährlichen Endspurt.
+G-SIBs verarbeiten massive Transaktionsvolumina über mehrere Jurisdiktionen hinweg. Die Priorität liegt darin, fragmentierte Legacy-Perimeterkontrollen durch eine einzige, einheitliche Edge-Ebene zu ersetzen. Mit dem CloudCDN-Muster kann eine G-SIB Sicherheitsrichtlinien, API-Gateways und agentische Governance global standardisieren, und DORA-konforme Nachweis-Pipelines als Nebenprodukt des Betriebs erzeugen statt im vierteljährlichen Endspurt.
 
 ### Transaktions- und Firmenkundenbanken
 

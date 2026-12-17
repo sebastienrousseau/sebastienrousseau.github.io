@@ -65,12 +65,12 @@ CSP compliance falls out of this shape:
 * Styling uses a **constructable stylesheet** (`new CSSStyleSheet()` +
   `replaceSync`, adopted via `adoptedStyleSheets`), which is governed by
   `script-src` (the script that creates it is already trusted), **not**
-  `style-src`: so the empty-hash `style-src` is untouched. No inline `<style>`,
+  `style-src`, so the empty-hash `style-src` is untouched. No inline `<style>`,
   no `style=""`, no inline event handlers; every listener is `addEventListener`.
 * The module script is same-origin (`script-src 'self'`) and is staged into
   `public/_csp/` so the existing asset pipeline minifies it, computes its SRI
   digest, and the injection pass stamps `integrity="sha256-…" crossorigin`.
-* The data island is `type="application/json"`: not executable, and not
+* The data island is `type="application/json"`, not executable, and not
   matched by any of postbuild's inline-script hash regexes, so it needs no CSP
   hash. Its content is unicode-escaped (`<`/`>`/`&`) so a stray `</script>` in
   the copy cannot break out.

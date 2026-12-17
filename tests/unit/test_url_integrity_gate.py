@@ -72,7 +72,7 @@ def test_the_en_form_on_those_hosts_passes():
 
 def test_the_rule_is_host_scoped():
     """A blanket /in/ rule proposed rewriting every LinkedIn profile link:
-    1798 correct URLs: so it only applies to the hosts known to be hit."""
+    1798 correct URLs, so it only applies to the hosts known to be hit."""
     assert gate.offences("https://www.linkedin.com/in/sebastienrousseau/") == []
     assert gate.offences("https://example.test/in/anything") == []
 

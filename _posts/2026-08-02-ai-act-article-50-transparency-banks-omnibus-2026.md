@@ -156,7 +156,7 @@ Article 50 is short, and it is worth being concrete about what it actually requi
 
 **Emotion recognition and biometric categorisation.** Deployers must inform the people exposed to the system. Contact-centre sentiment analytics is the obvious candidate, and it is frequently procured as a quality-assurance tool rather than as an AI system.
 
-**Deepfakes and public-interest text.** Deployers generating or manipulating image, audio or video constituting a deepfake must disclose it. Text published to inform the public on matters of public interest carries a disclosure duty too: which reaches further into corporate communications and research publication than most banks have modelled.
+**Deepfakes and public-interest text.** Deployers generating or manipulating image, audio or video constituting a deepfake must disclose it. Text published to inform the public on matters of public interest carries a disclosure duty too, which reaches further into corporate communications and research publication than most banks have modelled.
 
 ### Table 1: Where each duty actually lands
 
@@ -166,7 +166,7 @@ Article 50 is short, and it is worth being concrete about what it actually requi
 | Machine-readable marking | Marketing content, AI-drafted correspondence | Marketing, operations | Almost never |
 | Emotion recognition notice | Contact-centre sentiment analytics | Customer operations | No |
 | Deepfake and public-interest text | Corporate communications, research | Communications | No |
-| High-risk conformity (deferred) | Credit scoring, insurance pricing | Model risk | Yes: and it just moved |
+| High-risk conformity (deferred) | Credit scoring, insurance pricing | Model risk | Yes, and it just moved |
 
 The pattern in the right-hand column is the finding. The one obligation that is live today is the one nobody is staffed for.
 
@@ -178,7 +178,7 @@ A visible caption reading "generated with AI" is a reasonable thing to do and do
 
 That means three questions a bank has to answer, none of which is a legal question.
 
-Which content pipelines produce synthetic output at all: including the ones that emerged without governance, such as AI-drafted customer correspondence and marketing image generation. Which marking technique survives the distribution path each pipeline uses. And whether the tooling in the stack supports it, because a marking obligation is only as good as the weakest system in the chain that touches the asset after it is created.
+Which content pipelines produce synthetic output at all, including the ones that emerged without governance, such as AI-drafted customer correspondence and marketing image generation. Which marking technique survives the distribution path each pipeline uses. And whether the tooling in the stack supports it, because a marking obligation is only as good as the weakest system in the chain that touches the asset after it is created.
 
 There is a transitional provision worth reading carefully rather than optimistically. Generative systems already on the market before the Omnibus agreement in May 2026 have until **2 December 2026** to meet the machine-readable marking duty under Article 50(2). That is genuine breathing room for an incumbent deployment. It is not a general grace period, and it does not extend to something a bank stands up next month.
 

@@ -37,7 +37,7 @@ schema: "FAQPage, Article"
 seo_title: "KyberLib und die Post-Quanten-Migration der Banken 2026"
 short_name: "sebastienrousseau"
 slug: "2026-06-12-kyberlib-post-quanten-banken-migration-normen-code-2026"
-subtitle: "Bankenkryptografie von Alt-RSA und ECC zu NIST-standardisierten Post-Quanten-Primitiven überführen: mit inspizierbarem, speichersicherem, krypto-agilem Rust."
+subtitle: "Bankenkryptografie von Alt-RSA und ECC zu NIST-standardisierten Post-Quanten-Primitiven überführen, mit inspizierbarem, speichersicherem, krypto-agilem Rust."
 tags: "KyberLib, Post-Quanten-Kryptografie, quantensichere Banken, Rust, ML-KEM, FIPS 203, CRYSTALS-Kyber, Krypto-Agilität, hybrider Schlüsselaustausch, SNDL, DORA, SR 11-7, Basel III, Open Source"
 theme-color: "0, 83, 191"
 title: "KyberLib und die Post-Quanten-Migration der Banken 2026: Von Normen zu Code"
@@ -90,7 +90,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Die Bankeninfrastruktur steht 2026 vor einer systemischen Bedrohung mit bekanntem Endpunkt: Rechenleistung im Quantenmaßstab wird den RSA- und ECC-Schlüsselaustausch brechen, der den heutigen Transitverkehr schützt. Bundesnormen und aufsichtsrechtliche Positionspapiere haben das Bewusstsein geschärft; die technische Umsetzung bleibt fragmentiert. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> ist ein quelloffener Engineering-Bauplan, der das Post-Quanten-Narrativ in konkreten, speichersicheren Rust-Code überführt: mit dem NIST-standardisierten ML-KEM (FIPS 203) hinter krypto-agilen Abstraktionsgrenzen, damit Institute Transportsicherheit und Schlüsselkapselung aufrüsten, bevor „Store Now, Decrypt Later"-Angriffe ihre Archive erreichen.</p>
+<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Die Bankeninfrastruktur steht 2026 vor einer systemischen Bedrohung mit bekanntem Endpunkt: Rechenleistung im Quantenmaßstab wird den RSA- und ECC-Schlüsselaustausch brechen, der den heutigen Transitverkehr schützt. Bundesnormen und aufsichtsrechtliche Positionspapiere haben das Bewusstsein geschärft; die technische Umsetzung bleibt fragmentiert. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> ist ein quelloffener Engineering-Bauplan, der das Post-Quanten-Narrativ in konkreten, speichersicheren Rust-Code überführt, mit dem NIST-standardisierten ML-KEM (FIPS 203) hinter krypto-agilen Abstraktionsgrenzen, damit Institute Transportsicherheit und Schlüsselkapselung aufrüsten, bevor „Store Now, Decrypt Later"-Angriffe ihre Archive erreichen.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Von der Richtlinie zu inspizierbarem Code.</strong> KyberLib überführt Post-Quanten-Kryptografie aus abstrakten strategischen Roadmaps in konkrete, hochperformante, prüfbare Rust-Implementierungen.</li>
@@ -110,9 +110,9 @@ Die Post-Quanten-Migration ist keine Planungsübung mehr. 2026 ist sie eine akti
 > **Executive Summary / Kernaussagen für den Vorstand**
 >
 > - **Die Bedrohung ist bereits operativ.** Angreifer betreiben „Store Now, Decrypt Later"-Abschöpfung schon heute; die Vertraulichkeit von Daten fällt rückwirkend an dem Tag, an dem ein kryptografisch relevanter Quantencomputer eintrifft.
-> - **Die Normen sind finalisiert.** NIST FIPS 203 (ML-KEM) und FIPS 204 (ML-DSA) geben Prüfungsausschüssen einen klaren, testbaren Maßstab: die Verteidigungslinie „wir warten auf Normen" existiert nicht mehr.
+> - **Die Normen sind finalisiert.** NIST FIPS 203 (ML-KEM) und FIPS 204 (ML-DSA) geben Prüfungsausschüssen einen klaren, testbaren Maßstab, die Verteidigungslinie „wir warten auf Normen" existiert nicht mehr.
 > - **KyberLib ist der Engineering-Bauplan.** Speichersicheres Rust, `no_std`-Kompilierung für HSM und Smartcards sowie hybride Handshake-Muster, die klassische Interoperabilität bewahren.
-> - **Krypto-Agilität ist das dauerhafte Ziel.** Stabile Abstraktionsgrenzen erlauben den Wechsel von Primitiven ohne Anwendungs-Neuentwicklung: die Lektion, die jeden einzelnen Algorithmus überdauert.
+> - **Krypto-Agilität ist das dauerhafte Ziel.** Stabile Abstraktionsgrenzen erlauben den Wechsel von Primitiven ohne Anwendungs-Neuentwicklung, die Lektion, die jeden einzelnen Algorithmus überdauert.
 > - **Vorstände tragen die Haftung.** DORA Artikel 5 weist Direktoren persönliche Verantwortung zu; inspizierbarer, beobachtbarer Migrationscode ist der Nachweis, der sie erfüllt.
 >
 ---
@@ -225,11 +225,11 @@ G-SIBs betreiben transaktionale Bestände mit hohem Altsystemanteil; ihre binden
 
 ### Transaktions- und Firmenkundenbanken
 
-Vertraulichkeit über die Zahlungsschienen hinweg ist das Kerngeschäft. Weil KyberLib auf Bare-Metal-`no_std`-Ziele kompiliert, können Transaktionsbanken Post-Quanten-Handshakes direkt in der Hardware für Zahlungs-Routing und Liquiditätssteuerung am Netzrand ausbringen: nicht nur in der Anwendungsschicht.
+Vertraulichkeit über die Zahlungsschienen hinweg ist das Kerngeschäft. Weil KyberLib auf Bare-Metal-`no_std`-Ziele kompiliert, können Transaktionsbanken Post-Quanten-Handshakes direkt in der Hardware für Zahlungs-Routing und Liquiditätssteuerung am Netzrand ausbringen, nicht nur in der Anwendungsschicht.
 
 ### Regionale und kleinere Banken
 
-Regionale Institute stehen derselben staatlich gestützten Datenabschöpfung gegenüber: ohne die Forschungsbudgets der G-SIBs. Eine inspizierbare, quelloffene Rust-Implementierung gibt ihnen sofort einen schlüsselfertigen Pfad zur NIST FIPS 203-Konformität, ohne über Blackbox-Roadmaps von Anbietern verhandeln zu müssen.
+Regionale Institute stehen derselben staatlich gestützten Datenabschöpfung gegenüber, ohne die Forschungsbudgets der G-SIBs. Eine inspizierbare, quelloffene Rust-Implementierung gibt ihnen sofort einen schlüsselfertigen Pfad zur NIST FIPS 203-Konformität, ohne über Blackbox-Roadmaps von Anbietern verhandeln zu müssen.
 
 ## Von Roadmaps zu kompilierendem Code
 

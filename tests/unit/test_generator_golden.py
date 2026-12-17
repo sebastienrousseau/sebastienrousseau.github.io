@@ -33,7 +33,7 @@ import pytest
 GOLDEN_DIR = Path(__file__).parent / "golden"
 
 # Fixed, representative inputs. Deliberately boring values so the golden
-# captures structure, not data: and so an attribute/field regression shows
+# captures structure, not data, and so an attribute/field regression shows
 # up as a clear diff.
 _PROJECT_ITEM = (
     "Python · ISO 20022",

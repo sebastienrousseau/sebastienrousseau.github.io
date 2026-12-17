@@ -96,8 +96,8 @@ generative-ai:
   name: Generative AI
   plural: Generative AI
   description: >
-    Generative models for banking: code, content, search,
-    simulation: and the engineering required to ship them safely.
+    Generative models for banking (code, content, search,
+    simulation) and the engineering required to ship them safely.
   aliases:
     - generative AI
     - generative-ai
@@ -621,8 +621,8 @@ nist:
   name: NIST
   plural: NIST
   description: >
-    NIST standards relevant to banking: FIPS 203/204, AI RMF,
-    SP 800/1800 series: and the supervisory adoption patterns
+    NIST standards relevant to banking (FIPS 203/204, AI RMF,
+    SP 800/1800 series) and the supervisory adoption patterns
     around them.
   aliases:
     - NIST

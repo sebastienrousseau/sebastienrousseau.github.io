@@ -252,7 +252,7 @@ The pragmatic posture is rigorous Annex III inventory. Most universal banks have
 
 ### Smaller Banks and Building Societies
 
-The strategic answer is vendor diligence over internal build. Pick AI vendors who publish Annex III conformity assessment documentation, who commit to Articles 9-15 evidence support in their contracts, and whose third-party security accreditations align with DORA Article 28 requirements. Validate the vendors' claims through your MRM process. The internal scope is integration, configuration, and operational oversight: not framework construction.
+The strategic answer is vendor diligence over internal build. Pick AI vendors who publish Annex III conformity assessment documentation, who commit to Articles 9-15 evidence support in their contracts, and whose third-party security accreditations align with DORA Article 28 requirements. Validate the vendors' claims through your MRM process. The internal scope is integration, configuration, and operational oversight, not framework construction.
 
 ### Insurers and Bancassurance Arms
 

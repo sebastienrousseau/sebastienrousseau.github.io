@@ -75,7 +75,7 @@ def test_an_empty_translation_leaves_the_english_alone() -> None:
 
 
 def test_an_identical_translation_is_a_no_op() -> None:
-    """Genre names stay in English in most languages: not a gap."""
+    """Genre names stay in English in most languages, not a gap."""
     sw = _Swapper('<span class="pl-genre">Deep house</span>')
     sw.swap("Deep house", "Deep house")
     assert sw.html == '<span class="pl-genre">Deep house</span>'

@@ -406,7 +406,7 @@ def build_pa11yci_config(urls: list[str], hide_elements: str) -> dict[str, Any]:
 # ``prefers-color-scheme``), and ``#mode-toggle`` cycles system, light,
 # dark deterministically, so two clicks land on dark whatever the host
 # prefers. The ``wait for element html[data-theme="dark"]`` that follows
-# is the assertion: if the control or the cycle changes, the wait times
+# is the assertion, if the control or the cycle changes, the wait times
 # out and the shard fails loudly instead of silently auditing light mode. The ``#dark`` URL fragment is
 # a human-readable marker in reports/logs only: it does not affect
 # navigation.
@@ -600,7 +600,7 @@ def _checkpoint_swept(args: argparse.Namespace, manifest: dict) -> dict[str, str
     sound on a green run: pa11y exited 0, so every swept URL passed.
 
     With ``--audited-reports`` the run was NOT fully green: one shard hung
-    or failed: and only URLs some shard actually audited and found clean may
+    or failed, and only URLs some shard actually audited and found clean may
     be checkpointed. That keeps a transient hang in one shard from throwing
     away the other shards' work, which is what turns a single bad run into a
     compounding backlog: an unsaved cache means the next run re-sweeps

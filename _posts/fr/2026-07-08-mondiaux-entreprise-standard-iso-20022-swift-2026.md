@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Construire un standard d'entreprise mondial sur ISO 20022 et Swift"
 short_name: "sebastienrousseau"
-subtitle: "ISO 20022 et le CBPR+ de Swift ont harmonisé ce qu'un paiement transfrontalier doit dire. Ils n'ont pas standardisé la façon dont l'entreprise l'utilise. De la couche de données stabilisée aux couches interface et comportement manquantes : et comment les banques peuvent construire un standard d'entreprise mondial sur les rails qu'elles possèdent déjà, sans nouveau comité."
+subtitle: "ISO 20022 et le CBPR+ de Swift ont harmonisé ce qu'un paiement transfrontalier doit dire. Ils n'ont pas standardisé la façon dont l'entreprise l'utilise. De la couche de données stabilisée aux couches interface et comportement manquantes, et comment les banques peuvent construire un standard d'entreprise mondial sur les rails qu'elles possèdent déjà, sans nouveau comité."
 tags: "ISO 20022, Swift, CBPR+, banque d'entreprise, CPMI, CGI-MP, paiements transfrontaliers, API, OpenAPI, FAPI, adresse structurée, trésorerie, banque de transaction, standards, paiements G20"
 theme-color: "0, 83, 191"
 title: "Des messages à la carte : construire un standard d'entreprise mondial sur ISO 20022 et Swift"
@@ -132,12 +132,12 @@ Les briques de base existent donc. Les entreprises ont une vision claire des bé
 
 La distinction paraît subtile, mais c'est celle qui sépare un dictionnaire d'un système de transport. ISO 20022 et le CPMI vous indiquent les mots et la grammaire qui doivent voyager de bout en bout. Ils ne vous disent pas :
 
-- Si l'entreprise atteint ces messages via des fichiers, des portails, des liaisons host-to-host ou des API : ni lequel de ces canaux est traité comme un canal de premier rang.
+- Si l'entreprise atteint ces messages via des fichiers, des portails, des liaisons host-to-host ou des API, ni lequel de ces canaux est traité comme un canal de premier rang.
 - Comment ces canaux authentifient les clients : certificats propriétaires, listes blanches manuelles ou profils modernes OAuth2/mTLS.
 - Quel comportement non fonctionnel l'entreprise peut présumer : budgets de latence, disponibilité, application des heures limites et attentes de STP.
 - Comment les erreurs sont signalées et quels schémas de reprise sont sûrs : en particulier dès lors que l'automatisation et les agents agissent contre ces canaux.
 
-Cet écart importe davantage aujourd'hui qu'en 2015. À l'époque, l'intégrateur était un humain et l'horizon se limitait à une poignée de banques par entreprise. Aujourd'hui, les grandes entreprises et leurs plateformes attendent une visibilité en temps réel, une initiation en straight-through et un rapprochement piloté par les machines à travers des dizaines de contreparties : et, de plus en plus, via des API plutôt que des fichiers plats. ISO 20022 leur a donné des données plus riches. Il ne leur a pas, à lui seul, donné une interface prévisible.
+Cet écart importe davantage aujourd'hui qu'en 2015. À l'époque, l'intégrateur était un humain et l'horizon se limitait à une poignée de banques par entreprise. Aujourd'hui, les grandes entreprises et leurs plateformes attendent une visibilité en temps réel, une initiation en straight-through et un rapprochement piloté par les machines à travers des dizaines de contreparties, et, de plus en plus, via des API plutôt que des fichiers plats. ISO 20022 leur a donné des données plus riches. Il ne leur a pas, à lui seul, donné une interface prévisible.
 
 Un **standard d'entreprise mondial** crédible doit reposer explicitement sur la base ISO 20022 et CBPR+, en utilisant les mêmes messages harmonisés, et répondre à trois questions : par quelles interfaces, selon quels modèles de sécurité et avec quelles garanties comportementales une entreprise peut-elle utiliser ces messages de façon fiable d'une banque à l'autre ?
 
@@ -152,7 +152,7 @@ D'abord, banques et entreprises doivent s'engager à traiter les exigences de do
 Cela signifie :
 
 - Utiliser des messages ISO 20022 harmonisés (pain, pacs, camt) pour les paiements et le reporting de trésorerie transfrontaliers, avec des adresses structurées et hybrides alignées sur le CBPR+ et les exigences de novembre 2026.
-- Éviter les extensions sur mesure sauf en cas de nécessité absolue : et, lorsqu'elles le sont, les documenter dans MyStandards afin qu'elles puissent être découvertes et réutilisées plutôt que de proliférer dans l'ombre.
+- Éviter les extensions sur mesure sauf en cas de nécessité absolue, et, lorsqu'elles le sont, les documenter dans MyStandards afin qu'elles puissent être découvertes et réutilisées plutôt que de proliférer dans l'ombre.
 - Veiller à ce que les systèmes internes préservent réellement les données ISO 20022 enrichies, plutôt que de les aplatir vers des structures de type MT au cœur du système.
 
 C'est la couche « ce qu'il faut dire » : le CPMI définit le modèle de données harmonisé ; Swift l'opérationnalise dans le CBPR+ ; le CGI-MP fournit aux entreprises et aux banques des modèles concrets à suivre.

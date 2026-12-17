@@ -53,7 +53,7 @@ fi
 # Refuse to build with an ssg other than the pinned one.
 #
 # CI asserts the version in the workflow before building. Nothing asserted it
-# locally, so `./build.sh` used whatever `ssg` resolved to on PATH: and a
+# locally, so `./build.sh` used whatever `ssg` resolved to on PATH, and a
 # global mise entry (`cargo:ssg`) shadows ~/.cargo/bin, so a repo-local
 # `cargo install --version` can be silently overridden. That is not
 # hypothetical: it produced a 14,045-page tree with 7,240 /tags/ pages titled
@@ -62,8 +62,8 @@ fi
 # into one tag (see the SSG_VERSION comment in .github/workflows/ci.yml, #431).
 #
 # There is a second way local and CI diverge, and it is not a mistake anyone
-# made. mise withholds releases below `minimum_release_age`: a supply-chain
-# guard against adopting a freshly published version: so with SSG_VERSION
+# made. mise withholds releases below `minimum_release_age`, a supply-chain
+# guard against adopting a freshly published version, so with SSG_VERSION
 # tracking `latest`, CI installs a new ssg the moment it is published while
 # this machine keeps resolving the previous one for about a day. `mise
 # ls-remote cargo:ssg` says so explicitly: "N newer releases hidden by
@@ -174,8 +174,8 @@ cp -f _layouts/theme-init.js public/theme-init.js
 
 # On-site search runtime (DX plan Phase 2, ADR-0010). Same hands-off pattern as
 # theme-init.js: SSG doesn't manage these, so ship them verbatim to public/. Both
-# are lazy-loaded on first Cmd/Ctrl-K (or on /search) by main.js: never on the
-# initial LCP path: and are same-origin under script-src/style-src 'self', so
+# are lazy-loaded on first Cmd/Ctrl-K (or on /search) by main.js, never on the
+# initial LCP path, and are same-origin under script-src/style-src 'self', so
 # they need no CSP change and no SRI attribute. postbuild minifies them in place.
 cp -f _layouts/search.js public/search.js
 cp -f _layouts/search.css public/search.css
@@ -331,7 +331,7 @@ done
 # stamp_asset_fingerprints() rewrite.
 #
 # The consequence is not a cosmetic 404: cache.addAll() is atomic, so one
-# missing entry rejects the whole batch and NOTHING is precached: including
+# missing entry rejects the whole batch and NOTHING is precached, including
 # the offline page the worker exists to serve. The rejection is caught and
 # discarded, so it fails silently.
 #

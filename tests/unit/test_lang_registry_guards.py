@@ -10,7 +10,7 @@ guards were not exercised at all.
 They are the reason a corrupt or half-written data file stops the build
 instead of flowing onward. Without them a `labels.json` that parsed as a list
 would return a list, and the first generator to call `.get()` on it would
-fail somewhere unrelated: or worse, a loader returning an empty mapping
+fail somewhere unrelated, or worse, a loader returning an empty mapping
 would render 34 locales with silently missing chrome and no error anywhere.
 
 These tests are cheap: write a bad file to a tmp directory, assert the loader

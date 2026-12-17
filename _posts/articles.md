@@ -722,7 +722,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Corporate Banking Apis · Iso 20022 · Model Context Protocol</span>
 <h3><a href="/2026-07-07-corporate-banking-api-standard-agentic-mcp-2026/index.html" title="From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era">From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era</a></h3>
 <p class="newsroom-meta"><time datetime="2026-07-07">July 7, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Retail banking got its API standard a decade ago. Corporate banking never did: and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has stopped being a nuisance and become a fault line. A concrete failure mode, the strategic choice it forces, and what a corpora</p>
+<p class="newsroom-excerpt">Retail banking got its API standard a decade ago. Corporate banking never did, and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has stopped being a nuisance and become a fault line. A concrete failure mode, the strategic choice it forces, and what a corpora</p>
 </div>
 </article>
 
@@ -1118,7 +1118,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Digital Securities Sandbox · Tokenised Gilts · Atomic Dvp</span>
 <h3><a href="/2026-05-30-uk-wholesale-digital-markets-tokenised-gilts-settlement-2026/index.html" title="Wholesale Digital Markets in the UK: Tokenised Gilts, Settlement, and the New Champion Role">Wholesale Digital Markets in the UK: Tokenised Gilts, Settlement, and the New Champion Role</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-30">May 30, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The UK Wholesale Digital Markets Champion role makes tokenised gilts, DLT-based settlement, and digital wholesale finance a national competitiveness project. The 2026 strategic question for banks is design discipline: which tokenised assets sit on which platform, how settlement risk is evidenced, and how to defend the</p>
+<p class="newsroom-excerpt">The UK Wholesale Digital Markets Champion role makes tokenised gilts, DLT-based settlement, and digital wholesale finance a national competitiveness project. The 2026 strategic question for banks is design discipline, which tokenised assets sit on which platform, how settlement risk is evidenced, and how to defend the</p>
 </div>
 </article>
 

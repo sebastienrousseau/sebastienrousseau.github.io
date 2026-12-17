@@ -149,7 +149,7 @@ Markdown rendering looks trivial. Publishing-grade HTML is a compliance problem.
 
 Corporate web estates, documentation libraries, and product help centres are critical digital touchpoints. They are now subject to two intense, intersecting pressures.
 
-The first is **AI ingestion and discoverability**. Content is increasingly processed by large language models and Retrieval-Augmented Generation pipelines. Flat or malformed HTML confuses crawler parsing, leaving corporate research and documentation invisible to modern search paradigms: including the [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), [ChatGPT](https://chat.openai.com/) browsing, and enterprise RAG agents.
+The first is **AI ingestion and discoverability**. Content is increasingly processed by large language models and Retrieval-Augmented Generation pipelines. Flat or malformed HTML confuses crawler parsing, leaving corporate research and documentation invisible to modern search paradigms, including the [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), [ChatGPT](https://chat.openai.com/) browsing, and enterprise RAG agents.
 
 The second is **stringent global accessibility law**. Under the [European Accessibility Act](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (fully applicable from June 2025) and [US ADA Title III](https://www.ada.gov/topics/title-iii/), corporate publishing platforms must guarantee complete digital accessibility. Failure to meet [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) is no longer an engineering oversight; it is a civil and regulatory liability that has produced multimillion-dollar settlements.
 
@@ -241,7 +241,7 @@ Modern accessibility and web-security compliance are non-negotiable boardroom is
 
 ### Global Systemically Important Banks (G-SIBs)
 
-G-SIBs operate massive, multilingual public estates that publish thousands of research papers, regulatory disclosures, and investor-relations documents across multiple jurisdictions. Their challenge is scale and multi-language parity. HTML Generator's WebAssembly target and high-throughput Rust engine let large-scale, localised research libraries be updated, compiled, and deployed globally within seconds: without rendering lag or accessibility regression.
+G-SIBs operate massive, multilingual public estates that publish thousands of research papers, regulatory disclosures, and investor-relations documents across multiple jurisdictions. Their challenge is scale and multi-language parity. HTML Generator's WebAssembly target and high-throughput Rust engine let large-scale, localised research libraries be updated, compiled, and deployed globally within seconds, without rendering lag or accessibility regression.
 
 ### Transaction and Corporate Banks
 

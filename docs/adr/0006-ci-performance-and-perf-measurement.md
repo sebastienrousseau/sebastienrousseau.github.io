@@ -35,8 +35,8 @@ not fixing an already-fast site.
 
 **Parallelise static analysis.** Lint (ruff), type-check (mypy), naming, KV
 audit, complexity (radon), and duplication (jscpd) move out of the serial build
-job into a dedicated `static` job that runs concurrently. Source-only: no `ssg`
-or site build: so lint/type failures surface in ~2-3 min instead of ~18 min.
+job into a dedicated `static` job that runs concurrently. Source-only, no `ssg`
+or site build, so lint/type failures surface in ~2-3 min instead of ~18 min.
 
 **De-duplicate pre-build tests.** The build job ran `pytest` twice pre-build
 (once plain, once for the coverage gate); collapsed into one run with the

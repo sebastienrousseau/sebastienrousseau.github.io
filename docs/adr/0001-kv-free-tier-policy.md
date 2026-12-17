@@ -348,7 +348,7 @@ async function throttledPut(key, value, env, ctx) {
 }
 ```
 
-The `getWithMetadata` call adds to the read quota, not the write quota: and
+The `getWithMetadata` call adds to the read quota, not the write quota, and
 reads are 100× cheaper.
 
 ### 2.6 Probabilistic refresh (Cloudflare "Sometimes I cache" pattern)
@@ -625,7 +625,7 @@ Where `write_probability_post_dedup` is the product of all reduction factors:
 | DO coalescing | (writes_window / unique_keys_per_window) | one PUT per logical key per flush |
 
 Worked example: 10,000 unique daily visitors × 1 last-seen update each ×
-5-min-cooldown probability ≈ 7 writes/day. Within budget: but only if the
+5-min-cooldown probability ≈ 7 writes/day. Within budget, but only if the
 cooldown is actually enforced.
 
 Worked counterexample (anti-pattern): 10,000 visitors × 12 pageviews each ×

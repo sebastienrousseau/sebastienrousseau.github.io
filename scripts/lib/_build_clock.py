@@ -12,7 +12,7 @@ differed. The same branch had passed the same job twice earlier that day;
 nothing about the code had changed, only the hour it ran at.
 
 The affected pages are the ones with no `last_reviewed` in frontmatter:
-category, topic, case-study and speaking listings: which fall back to
+category, topic, case-study and speaking listings, which fall back to
 today's date. Articles carry a real reviewed date and were unaffected.
 
 `SOURCE_DATE_EPOCH` is the reproducible-builds.org convention for pinning

@@ -273,7 +273,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 The privacy boundary in Àkàndé is defined by three facts:
 
 1. Audio is submitted to the Whisper API over HTTPS and is not retained by OpenAI beyond the API call (per OpenAI's API data usage policy as of February 2024).
-2. Chat Completions API calls transmit the session `messages` list: which may contain the full conversation history for multi-turn sessions.
+2. Chat Completions API calls transmit the session `messages` list, which may contain the full conversation history for multi-turn sessions.
 3. The SQLite database and PDF files live entirely on the local filesystem; no background sync to any cloud service occurs.
 
 For executive use cases involving sensitive topics (M&A discussions, personnel matters, regulatory strategy) the session history transmitted to the API should be reviewed against the organisation's AI usage policy before deployment. The `max_tokens` limit on the system prompt can be used to prevent inadvertent transmission of context that exceeds the intended disclosure scope.

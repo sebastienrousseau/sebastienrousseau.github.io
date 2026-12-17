@@ -33,7 +33,7 @@ def _vowel_groups(word: str) -> int:
 
 def _silent_ending_adjustment(word: str) -> int:
     """English spelling adds vowels that are not pronounced. Trailing silent
-    'e' ("make"), and 'es'/'ed' ("makes", "walked"): but not '-le', where the
+    'e' ("make"), and 'es'/'ed' ("makes", "walked"), but not '-le', where the
     e carries the syllable ("table")."""
     adjust = 0
     voiced_le = len(word) > 2 and word.endswith("le") and word[-3] not in _VOWELS

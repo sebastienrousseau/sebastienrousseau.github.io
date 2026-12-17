@@ -5,7 +5,7 @@
 
 The corpus had a median of 2 unique internal links per article inside
 <main>, 65 % of articles below three, and zero contextual in-prose links on
-the pages sampled: while averaging 8 outbound links each.
+the pages sampled, while averaging 8 outbound links each.
 """
 
 from __future__ import annotations

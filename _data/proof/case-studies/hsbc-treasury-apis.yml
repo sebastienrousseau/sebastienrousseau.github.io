@@ -31,7 +31,7 @@ pull_quote: >
 # verifiable: public role / public LinkedIn record / public bank disclosures.
 problem: >
   Corporate treasury teams demand programmable access to cash management,
-  liquidity, and payments rails inside a Tier-1 bank: without giving up
+  liquidity, and payments rails inside a Tier-1 bank, without giving up
   the regulatory evidence layer the bank itself has to produce.
 
 what_i_built: >

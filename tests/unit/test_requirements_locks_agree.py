@@ -4,7 +4,7 @@
 """Every pinned requirement must equal what its lock actually installs.
 
 CI installs with `pip install --require-hashes -r requirements-dev.lock`, so
-the lock: not the `.txt`: decides which versions run. Nothing checked that
+the lock, not the `.txt`: decides which versions run. Nothing checked that
 the two agreed, and all four dev pins had drifted:
 
     ruff           .txt 0.16.2              lock 0.15.9
@@ -14,7 +14,7 @@ the two agreed, and all four dev pins had drifted:
 
 Every Dependabot bump had been landing in the `.txt` without anyone running
 `scripts/security/lock-deps.sh`, so CI kept running the old versions while the
-file advertised the new ones: and Dependabot kept reopening the same PRs.
+file advertised the new ones, and Dependabot kept reopening the same PRs.
 A lint or type gate that claims to run ruff 0.16 while running 0.15 is worse
 than no claim at all.
 

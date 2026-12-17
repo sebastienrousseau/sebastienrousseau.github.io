@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "August 2, 2026"
-description: "Der KI-Omnibus verschob die Hochrisiko-Frist auf Dezember 2027. Article 50 blieb unangetastet. Die Transparenzpflichten gelten ab heute: und treffen den Chatbot."
+description: "Der KI-Omnibus verschob die Hochrisiko-Frist auf Dezember 2027. Article 50 blieb unangetastet. Die Transparenzpflichten gelten ab heute, und treffen den Chatbot."
 format-detection: "telephone=no"
 hreflang: "de"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-08-02-ai-act-article-50-transpare
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Der KI-Omnibus verschob die Hochrisiko-Frist auf Dezember 2027. Article 50 blieb unangetastet. Die Transparenzpflichten gelten ab heute: und treffen den Chatbot."
+item_description: "Der KI-Omnibus verschob die Hochrisiko-Frist auf Dezember 2027. Article 50 blieb unangetastet. Die Transparenzpflichten gelten ab heute, und treffen den Chatbot."
 item_guid: "https://sebastienrousseau.com/2026-08-02-ai-act-article-50-transparency-banks-omnibus-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-08-02-ai-act-article-50-transparency-banks-omnibus-2026/rss.xml"
 item_pub_date: "Sun, 02 Aug 2026 07:07:07 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Der KI-Omnibus verschob die Hochrisiko-Frist auf Dezember 2027. Article 50 blieb unangetastet. Die Transparenzpflichten gelten ab heute: und treffen den Chatbot."
+twitter_description: "Der KI-Omnibus verschob die Hochrisiko-Frist auf Dezember 2027. Article 50 blieb unangetastet. Die Transparenzpflichten gelten ab heute, und treffen den Chatbot."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo von Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -138,7 +138,7 @@ Article 50 ist kurz, und es lohnt sich, konkret zu sein statt ihn ins Unbestimmt
 
 **Emotionserkennung und biometrische Kategorisierung.** Betreiber müssen die dem System ausgesetzten Personen informieren. Sentiment-Analytik im Kundenservice ist der naheliegende Kandidat und wird häufig als Qualitätssicherungswerkzeug beschafft, nicht als KI-System.
 
-**Deepfakes und Texte von öffentlichem Interesse.** Betreiber, die Bild, Ton oder Video erzeugen oder manipulieren, das einen Deepfake darstellt, müssen dies offenlegen. Auch Texte, die zur Information der Öffentlichkeit über Fragen von öffentlichem Interesse veröffentlicht werden, tragen eine Offenlegungspflicht: die weiter in Unternehmenskommunikation und Forschungspublikation hineinreicht, als die meisten Banken modelliert haben.
+**Deepfakes und Texte von öffentlichem Interesse.** Betreiber, die Bild, Ton oder Video erzeugen oder manipulieren, das einen Deepfake darstellt, müssen dies offenlegen. Auch Texte, die zur Information der Öffentlichkeit über Fragen von öffentlichem Interesse veröffentlicht werden, tragen eine Offenlegungspflicht, die weiter in Unternehmenskommunikation und Forschungspublikation hineinreicht, als die meisten Banken modelliert haben.
 
 ### Tabelle 1: Wo jede Pflicht tatsächlich landet
 
@@ -148,7 +148,7 @@ Article 50 ist kurz, und es lohnt sich, konkret zu sein statt ihn ins Unbestimmt
 | Maschinenlesbare Kennzeichnung | Marketinginhalte, KI-verfasste Korrespondenz | Marketing, Betrieb | Fast nie |
 | Hinweis auf Emotionserkennung | Sentiment-Analytik im Kundenservice | Kundenbetrieb | Nein |
 | Deepfakes und Texte von öffentlichem Interesse | Unternehmenskommunikation, Forschung | Kommunikation | Nein |
-| Hochrisiko-Konformität (verschoben) | Kreditscoring, Versicherungstarifierung | Modellrisiko | Ja: und sie rückte gerade |
+| Hochrisiko-Konformität (verschoben) | Kreditscoring, Versicherungstarifierung | Modellrisiko | Ja, und sie rückte gerade |
 
 Das Muster in der rechten Spalte ist der Befund. Die einzige heute geltende Pflicht ist jene, für die niemand aufgestellt ist.
 
@@ -168,7 +168,7 @@ Es gibt eine Übergangsbestimmung, die eher sorgfältig als optimistisch zu lese
 
 Die Pflichten teilen sich nach Rolle, und diese Teilung ist der Punkt, an dem Beschaffungsannahmen typischerweise scheitern.
 
-Grob gesagt trifft die Kennzeichnung synthetischer Ausgaben am Erzeugungspunkt den **Anbieter**: jene Partei, die das System entwickelt und in Verkehr bringt. Die Offenlegung gegenüber betroffenen Personen trifft in der Regel den **Betreiber**: die Bank, die das System in eigener Verantwortung nutzt. Eine Bank, die einen Konversationsassistenten lizenziert, ist Betreiber. Sie kann zugleich Anbieter werden, wenn sie ihren Namen auf das System setzt oder es wesentlich verändert: genau das geschieht, wenn ein Institut ein Basismodell in einen eigenen Marken-Assistenten hüllt.
+Grob gesagt trifft die Kennzeichnung synthetischer Ausgaben am Erzeugungspunkt den **Anbieter**: jene Partei, die das System entwickelt und in Verkehr bringt. Die Offenlegung gegenüber betroffenen Personen trifft in der Regel den **Betreiber**, die Bank, die das System in eigener Verantwortung nutzt. Eine Bank, die einen Konversationsassistenten lizenziert, ist Betreiber. Sie kann zugleich Anbieter werden, wenn sie ihren Namen auf das System setzt oder es wesentlich verändert: genau das geschieht, wenn ein Institut ein Basismodell in einen eigenen Marken-Assistenten hüllt.
 
 Zwei Folgen ergeben sich.
 
@@ -191,7 +191,7 @@ Und White-Labelling kann eine Bank über die Linie tragen. Je gründlicher ein I
 
 Verstöße gegen Article 50 fallen in die Stufe mit Geldbußen von bis zu **15 Millionen Euro oder 3 % des gesamten weltweiten Jahresumsatzes**, je nachdem, welcher Betrag höher ist.
 
-Diese Zahl verdient es, neben dem erforderlichen Aufwand gelesen zu werden. Offenzulegen, dass ein Chatbot ein Chatbot ist, ist ein kleines Stück Arbeit. Synthetische Inhalte maschinenlesbar zu kennzeichnen, ist ein reales, aber begrenztes Engineering-Programm. Keines ist kostenmäßig mit dem Konformitätsbewertungsregime vergleichbar, das gerade auf Dezember 2027 rückte. Die Asymmetrie zwischen Risiko und Behebungskosten ist das Argument, dies jetzt zu tun: und ein ungewöhnlich leichtes Argument für ein Aufsichtsgremium.
+Diese Zahl verdient es, neben dem erforderlichen Aufwand gelesen zu werden. Offenzulegen, dass ein Chatbot ein Chatbot ist, ist ein kleines Stück Arbeit. Synthetische Inhalte maschinenlesbar zu kennzeichnen, ist ein reales, aber begrenztes Engineering-Programm. Keines ist kostenmäßig mit dem Konformitätsbewertungsregime vergleichbar, das gerade auf Dezember 2027 rückte. Die Asymmetrie zwischen Risiko und Behebungskosten ist das Argument, dies jetzt zu tun, und ein ungewöhnlich leichtes Argument für ein Aufsichtsgremium.
 
 ## Das operative Handbuch
 

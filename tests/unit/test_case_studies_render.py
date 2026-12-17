@@ -10,7 +10,7 @@ number reads as missing content rather than content that does not apply, and
 it still consumes a numbered slot in the visible sequence.
 
 That contract is the bulk of what is tested here, alongside escaping: the
-inputs are hand-authored prose from a YAML brief: and the accessibility
+inputs are hand-authored prose from a YAML brief, and the accessibility
 affordances that are invisible when they break.
 """
 

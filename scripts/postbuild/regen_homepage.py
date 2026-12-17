@@ -65,7 +65,7 @@ def _display_date(y: int, m: int, d: int) -> str:
 
 def _parse_minimal_frontmatter(text: str) -> dict[str, str]:
     """Pick out only the fields we need for the card. Lightweight: no
-    YAML library: because the publish flow's check_voice.py already
+    YAML library, because the publish flow's check_voice.py already
     validates the frontmatter shape.
     """
     out: dict[str, str] = {}

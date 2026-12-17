@@ -10,7 +10,7 @@ not duplicates.
 ``inject_jsonld_hashes`` prepends the page's inline-script hashes into
 ``script-src``. Postbuild runs over a page more than once, and later passes
 rewrite inline JSON-LD (a counter, a date, an enriched graph). When a block
-changes, its new hash is prepended while the old one stays: so the
+changes, its new hash is prepended while the old one stays, so the
 directive grew by one token every pass. Measured on the real tree,
 re-running the builder smoke tests took a dated article from 11 hash tokens
 to 12 to 13, roughly 54 bytes per page per run across ~6,900 pages, with no

@@ -100,7 +100,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-La finance de gros tokenisée n'est plus une expérience de pensée. En 2026, c'est le socle opérationnel des marchés de capitaux en sterling. Le renouvellement du RTGS de la Bank of England, le Digital Securities Sandbox (DSS) conjoint FCA/BoE et la nomination d'un Champion des marchés numériques de gros figurent désormais sur le même schéma : et c'est tout le sujet. Les briques sont conçues pour s'imbriquer ([Bank of England](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox"), [GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "La fintech britannique soutenue pour adopter les technologies de paiement de demain")).
+La finance de gros tokenisée n'est plus une expérience de pensée. En 2026, c'est le socle opérationnel des marchés de capitaux en sterling. Le renouvellement du RTGS de la Bank of England, le Digital Securities Sandbox (DSS) conjoint FCA/BoE et la nomination d'un Champion des marchés numériques de gros figurent désormais sur le même schéma, et c'est tout le sujet. Les briques sont conçues pour s'imbriquer ([Bank of England](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox"), [GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "La fintech britannique soutenue pour adopter les technologies de paiement de demain")).
 
 Le Champion est le levier qui les y oblige.
 
@@ -131,7 +131,7 @@ Les gilts sont la fondation du système sterling. Ce sont les collatéraux que l
 
 Mettre les gilts sur DLT change trois choses à la fois.
 
-**Le repo intrajournalier devient atomique.** Un repo T+0 d'une obligation d'État britannique (gilt) tokenisée contre cash tokenisé se règle en secondes, pas en heures. Le coussin de liquidité institutionnel qui finance aujourd'hui les besoins de cash jour-même peut être réinjecté sur le marché. Pour une banque de premier rang qui tient un large livre de repo, ce sont des points de base de coût de financement : et des points de base de ROE.
+**Le repo intrajournalier devient atomique.** Un repo T+0 d'une obligation d'État britannique (gilt) tokenisée contre cash tokenisé se règle en secondes, pas en heures. Le coussin de liquidité institutionnel qui finance aujourd'hui les besoins de cash jour-même peut être réinjecté sur le marché. Pour une banque de premier rang qui tient un large livre de repo, ce sont des points de base de coût de financement, et des points de base de ROE.
 
 **La mobilité du collatéral cesse d'être un coup de téléphone.** Un gilt numérique peut être nanti ou rappelé entre juridictions instantanément pour répondre à un appel de marge. La chaîne lente des messages de conservation intermédiée (fax, SWIFT MT, rapprochement de fin de journée) cède la place à un mouvement par contrat intelligent (smart contract) avec preuve cryptographique du nantissement.
 
@@ -170,7 +170,7 @@ Toute initiative a besoin de chiffres durs. Points de base économisés sur le f
 | **Flux de travail** | La friction client dicte la conception produit | Cas d'affaires clair, libération de capital, adoption immédiate | Plateformes de tokenisation sans utilisateurs : théâtre d'innovation sur slide |
 | **Données** | Charges utiles ISO 20022 liées aux hashes de transactions on-chain | STP, preuve d'audit, analytique payante | Une mauvaise donnée circule plus vite : plus de ruptures de rapprochement, pas moins |
 | **Rail** | Routage entre RTGS, RLN, Canton, DLT privées, cash tokenisé | Efficience capital, finalité à la demande, coût de financement réduit | Prolifération de canaux, liquidité fragmentée, contrôles dupliqués cinq fois |
-| **Contrôle** | Politique en tant que code, identité à divulgation nulle, conformité atomique | Risque maîtrisé à l'instant de la transaction : pas de surprise à T+2 | Investigations manuelles plusieurs jours plus tard : et les amendes qui suivent |
+| **Contrôle** | Politique en tant que code, identité à divulgation nulle, conformité atomique | Risque maîtrisé à l'instant de la transaction, pas de surprise à T+2 | Investigations manuelles plusieurs jours plus tard, et les amendes qui suivent |
 | **Économie** | Réductions de coût unitaire vérifiables liées aux résultats client | Mise à l'échelle pilotée par les preuves, ROE qui tient à l'audit | Dépense d'innovation enterrée, pas de rendement durable, passage en perte |
 
 ## Ce que cela signifie par type d'institution
@@ -195,7 +195,7 @@ Cesser d'accepter le reporting de fin de journée. Exiger une banque programmabl
 
 ## La suite
 
-Le rôle de Champion est une fonction de forçage. Le DSS est un régime en production. Les gilts tokenisés se règlent en test, avec la production à courte échéance. Chaque pièce fonctionne seule. La question pour 2026 est de savoir quelles institutions les assemblent en un modèle opérationnel unique : et lesquelles passeront une année de plus à défendre la pile héritée lors de la conférence trimestrielle de résultats.
+Le rôle de Champion est une fonction de forçage. Le DSS est un régime en production. Les gilts tokenisés se règlent en test, avec la production à courte échéance. Chaque pièce fonctionne seule. La question pour 2026 est de savoir quelles institutions les assemblent en un modèle opérationnel unique, et lesquelles passeront une année de plus à défendre la pile héritée lors de la conférence trimestrielle de résultats.
 
 Les banques qui gagneront ne seront pas celles au marketing blockchain le plus tonitruant. Ce seront celles dont l'architecture est invisible : flux de travail, données, rail, contrôle et économie s'imbriquant si proprement que le client ne voit jamais les coutures. C'est le standard auquel la City se compare désormais. Singapour, la Suisse et Francfort observent. Ils ont remarqué.
 

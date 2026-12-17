@@ -9,7 +9,7 @@ detecting is worse than no check: the article ships and nobody looks again.
 
 fix_cdn_urls rewrites asset URLs to their current CDN locations. Its candidate
 ordering is load-bearing: the unmodified path is tried first so an
-already-correct URL is never rewritten: and that ordering had no test.
+already-correct URL is never rewritten, and that ordering had no test.
 """
 
 from __future__ import annotations

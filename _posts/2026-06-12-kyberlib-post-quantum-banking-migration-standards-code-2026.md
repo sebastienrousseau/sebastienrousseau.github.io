@@ -140,7 +140,7 @@ As asymmetric cryptography approaches obsolescence, the threat does not wait for
 
 Regulators have responded with concrete obligations:
 
-1. **DORA Article 6 (ICT risk management)** requires institutions to map, identify, and mitigate vulnerabilities across their cryptographic estate: including the asymmetric key exchange buried in middleware nobody has inventoried.
+1. **DORA Article 6 (ICT risk management)** requires institutions to map, identify, and mitigate vulnerabilities across their cryptographic estate, including the asymmetric key exchange buried in middleware nobody has inventoried.
 2. **NIST FIPS 203 and 204** establish the official post-quantum standards for key encapsulation (ML-KEM) and digital signatures (ML-DSA), giving audit committees a standardised benchmark against which migration progress is measured.
 
 Executing this migration without disrupting live operations requires moving beyond policy papers to **inspectable, open-source cryptographic infrastructure**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") delivers exactly that: a memory-safe Rust library conforming to FIPS 203 that turns the post-quantum transition into a measurable, verifiable engineering pipeline, and shifts the technology investment conversation towards a tangible Return on Resilience.
@@ -242,7 +242,7 @@ G-SIBs run legacy-heavy transactional estates, so their binding constraint is di
 
 ### Transaction and Corporate Banks
 
-Confidentiality across payment rails is the franchise. Because KyberLib compiles to bare-metal `no_std` targets, transaction banks can deploy post-quantum handshakes directly inside edge payment-routing and liquidity-management hardware: not just in the application tier.
+Confidentiality across payment rails is the franchise. Because KyberLib compiles to bare-metal `no_std` targets, transaction banks can deploy post-quantum handshakes directly inside edge payment-routing and liquidity-management hardware, not just in the application tier.
 
 ### Regional and Smaller Banks
 

@@ -102,7 +102,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Your DORA Exit Plan Was Priced, Not Planned. The Price Disappears in January.
 
-**In five months the invoice that made cloud exit unthinkable is legislated to zero, and the most durable excuse in third-party risk management goes with it.** DORA has required exit strategies for ICT services supporting critical or important functions since it applied. Most banks wrote them. Far fewer costed them, and fewer still rehearsed them, because the honest answer to "what would it take to leave?" involved an egress bill nobody wanted to put in front of a cost committee. From **12 January 2027** the EU Data Act abolishes switching charges outright, data egress included. That does not make migration easy. It removes the one obstacle that could be described as insurmountable without anybody having to test whether it was: and once the commercial barrier is gone, what is left is an engineering question a supervisor is entitled to see answered.
+**In five months the invoice that made cloud exit unthinkable is legislated to zero, and the most durable excuse in third-party risk management goes with it.** DORA has required exit strategies for ICT services supporting critical or important functions since it applied. Most banks wrote them. Far fewer costed them, and fewer still rehearsed them, because the honest answer to "what would it take to leave?" involved an egress bill nobody wanted to put in front of a cost committee. From **12 January 2027** the EU Data Act abolishes switching charges outright, data egress included. That does not make migration easy. It removes the one obstacle that could be described as insurmountable without anybody having to test whether it was, and once the commercial barrier is gone, what is left is an engineering question a supervisor is entitled to see answered.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -113,7 +113,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Free is not the same as easy.</strong> The Data Act removes the charge, not the re-architecture. Managed-service dependencies do not become portable because the transfer became free.</li>
   <li><strong>"Sufficiently tested" is the phrase that bites.</strong> DORA asked for tested exit plans, not written ones, and the commercial excuse for the gap is being withdrawn on a known date.</li>
   <li><strong>Contracts are the near-term work.</strong> Terms drafted around a charging regime that ceases to exist need rewriting before the renewal cycle, not after.</li>
-  <li><strong>The uncomfortable question is concentration.</strong> If exit is now cheap and still not credible, the reason is architectural: and that is precisely what supervisors have been asking about.</li>
+  <li><strong>The uncomfortable question is concentration.</strong> If exit is now cheap and still not credible, the reason is architectural, and that is precisely what supervisors have been asking about.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA Spared You From NIS2. It Will Not Spare You From the CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">The Red Team Became a Supervised Supply Chain: What DORA's TLPT Regime Actually Demands</a>.</p>
 </aside>

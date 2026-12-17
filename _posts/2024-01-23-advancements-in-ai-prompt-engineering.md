@@ -133,7 +133,7 @@ last_reviewed: "2026-05-24"
 > - **ReAct** (Yao et al., 2022) interleaves Thought–Action–Observation loops to enable tool use in LLM agents; it is the architectural basis of most 2024 agent frameworks but introduces indirect prompt injection risk whenever retrieved content enters the reasoning context (Greshake et al., 2023).
 > - **BloombergGPT** (Wu et al., 2023), a 50B-parameter model trained on a 700B-token financial corpus, outperformed general-purpose models of similar size on financial NLP tasks with simpler prompts: demonstrating that domain fine-tuning and prompt engineering are complementary rather than competing strategies.
 
-Prompt engineering is the practice of structuring the input text to a language model to elicit a specific, reliable output: without modifying the model's weights. What makes it distinct from other ML disciplines is that it operates entirely at inference time: no training data, no gradient updates, no model versioning. The same base model can behave as a document classifier, a reasoning engine, or a tool-using agent depending purely on how its input is framed.
+Prompt engineering is the practice of structuring the input text to a language model to elicit a specific, reliable output, without modifying the model's weights. What makes it distinct from other ML disciplines is that it operates entirely at inference time: no training data, no gradient updates, no model versioning. The same base model can behave as a document classifier, a reasoning engine, or a tool-using agent depending purely on how its input is framed.
 
 This article covers the techniques that have demonstrated measurable, reproducible improvements in 2024, the security risks that became apparent as these techniques moved into production, and the patterns that financial services firms applied to their deployments.
 
@@ -165,7 +165,7 @@ Classify the sentiment of this sentence as positive, negative, or neutral:
 Sentiment:
 ```
 
-**Few-shot prompting** provides k examples before the target input. Brown et al. (2020) showed that GPT-3's performance on NLP benchmarks improved with k, plateauing around 10–32 examples for most tasks. The counterintuitive finding from Min et al. (2022): the examples do not need to be *correctly* labeled. The model primarily uses them to infer the output format and task structure: not to learn the underlying mapping. Providing wrongly-labeled examples degraded accuracy by only ~2% versus correctly-labeled examples on several benchmarks.
+**Few-shot prompting** provides k examples before the target input. Brown et al. (2020) showed that GPT-3's performance on NLP benchmarks improved with k, plateauing around 10–32 examples for most tasks. The counterintuitive finding from Min et al. (2022): the examples do not need to be *correctly* labeled. The model primarily uses them to infer the output format and task structure, not to learn the underlying mapping. Providing wrongly-labeled examples degraded accuracy by only ~2% versus correctly-labeled examples on several benchmarks.
 
 Critical limitation: Wei et al. (2022) found that few-shot prompting only produces consistent emergent gains in models above ~100B parameters. Smaller models do not reliably generalise from in-context examples and may confidently produce wrong outputs that superficially match the example format.
 

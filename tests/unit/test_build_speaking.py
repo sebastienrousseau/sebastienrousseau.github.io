@@ -375,7 +375,7 @@ def test_patch_head_replaces_the_stale_web_app_title() -> None:
 
 
 def test_patch_head_tolerates_an_absent_web_app_title() -> None:
-    """Absence means nothing stale to fix: not a reason to fail the build."""
+    """Absence means nothing stale to fix, not a reason to fail the build."""
     shell = _SHELL_HEAD.replace('<meta name="apple-mobile-web-app-title" content="Articles">', "")
     assert bs._patch_head(shell, "T", "S", "D")
 

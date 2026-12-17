@@ -477,7 +477,7 @@
          black, and a hardcoded rgba(255,255,255,…) border would vanish).
          Selectors are double-classed (`.tag-landing-card .card-share-rail`)
          so they beat the page's `main.content a{color:var(--link-color)}`
-         (0,1,2) specificity: without this, the icons inherit the page
+         (0,1,2) specificity, without this, the icons inherit the page
          link color (light grey in dark mode → invisible on cream cards).
          AAA-contrast: icon at full --paper on var(--ink-deep) clears 12:1
          in both themes. */
@@ -871,7 +871,7 @@
       .cs-dropdown-menu input[type="radio"]:focus-visible + label{outline:2px solid var(--cs-ink);outline-offset:-2px}
       .visually-hidden{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
       .cs-filter-meta{margin-inline-start:auto;font-family:var(--type-body);font-size:var(--fs-micro);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cs-ink-mute);padding-block:14px}
-      /* CSS-only filter: when the matching radio is :checked, hide the
+      /* CSS-only filter, when the matching radio is :checked, hide the
          cards whose data-category mismatches. The radios live inside
          .cs-hub-filter; :has() lets us scope sibling-tree changes. */
       .cs-hub-filter:has(input[name="csfilter"][value="payments"]:checked) ~ .cs-grid-stage .cs-grid > article:not([data-category="payments"]),

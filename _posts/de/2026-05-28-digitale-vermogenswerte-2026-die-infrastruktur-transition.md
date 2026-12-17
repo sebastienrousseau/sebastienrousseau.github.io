@@ -193,7 +193,7 @@ Regeln werden sich weiterentwickeln. Konfigurierbare Kontrollen, Auditierbarkeit
 
 ### Die Control Plane im Haus behalten
 
-Policy, Schlüsselverwaltung, Vertrags-Governance, Limits, Nachweise und Incident Response gehören in die Bank. Partnerschaften für Produktions-Engines, Netzwerkkonnektivität und standardisiertes Tooling, wo Netzwerkeffekte oder Spezialfähigkeiten zählen. Selektiv kaufen, wenn Geschwindigkeit, Lizenzen, Talent oder Distribution wertvoller sind als Eigenbau: aber nur, wenn die Integration in das Kontrollmodell der Bank realistisch ist.
+Policy, Schlüsselverwaltung, Vertrags-Governance, Limits, Nachweise und Incident Response gehören in die Bank. Partnerschaften für Produktions-Engines, Netzwerkkonnektivität und standardisiertes Tooling, wo Netzwerkeffekte oder Spezialfähigkeiten zählen. Selektiv kaufen, wenn Geschwindigkeit, Lizenzen, Talent oder Distribution wertvoller sind als Eigenbau, aber nur, wenn die Integration in das Kontrollmodell der Bank realistisch ist.
 
 Dies ist dieselbe Build-Partner-Buy-Disziplin, die für Zahlungs-Orchestrierung, Cloud-Infrastruktur und KI-Modell-Governance gilt. Das Prinzip ist konsistent: besitzen, was differenziert; partnern, was standardisiert; kaufen, was beschleunigt.
 
@@ -209,13 +209,13 @@ Dies ist dieselbe Verschiebung, die im [KI-Betriebssystem für Zahlungen](https:
 
 ### Verwahrung ist ein erstrangiges Kontrollrisiko
 
-In Märkten digitaler Vermögenswerte bestimmt die Kontrolle über private Schlüssel die Kontrolle über Vermögenswerte: mit unmittelbaren rechtlichen und operativen Konsequenzen. Rechtliche Verwahrung, technische Kontrolle und Anweisungsbefugnis können auseinanderlaufen: ein Institut kann rechtlicher Verwahrer sein, während die technische Kontrolle bei einem Technologieanbieter oder Protokoll liegt. In der ersten Jahreshälfte 2025 wurden über 119 Krypto-Hacks mehr als 3 Milliarden US-Dollar gestohlen, wobei zentrale Börsen für mehr als die Hälfte der Verluste verantwortlich waren. Viele Vorfälle betrafen Kompromittierungen in Schlüsselverwaltung und Verwahrungskontrollen, nicht Blockchain-Protokollfehler.
+In Märkten digitaler Vermögenswerte bestimmt die Kontrolle über private Schlüssel die Kontrolle über Vermögenswerte, mit unmittelbaren rechtlichen und operativen Konsequenzen. Rechtliche Verwahrung, technische Kontrolle und Anweisungsbefugnis können auseinanderlaufen: ein Institut kann rechtlicher Verwahrer sein, während die technische Kontrolle bei einem Technologieanbieter oder Protokoll liegt. In der ersten Jahreshälfte 2025 wurden über 119 Krypto-Hacks mehr als 3 Milliarden US-Dollar gestohlen, wobei zentrale Börsen für mehr als die Hälfte der Verluste verantwortlich waren. Viele Vorfälle betrafen Kompromittierungen in Schlüsselverwaltung und Verwahrungskontrollen, nicht Blockchain-Protokollfehler.
 
 BCG argumentiert, dass Verwahrung auf das Niveau systemrelevanter Zahlungs- oder Abwicklungsinfrastruktur gehoben werden sollte. Die [Post-Quanten-Migration](https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance "Absicherung des Ledgers") fügt eine zeitliche Dimension hinzu: Kryptografisches Schlüsselmaterial, das heute die Verwahrung digitaler Vermögenswerte schützt, muss innerhalb eines Zeitrahmens auf Post-Quanten-Algorithmen migriert werden, der schneller schrumpft, als die meisten Institute geplant haben. Die G7 veröffentlichten ihre Migrations-Roadmap im Januar 2026, und BIS Project Leap hat die Machbarkeit in produktiven Zahlungssystemen demonstriert.
 
 ### Smart Contracts müssen wie hochriskante Modelle gesteuert werden
 
-Smart Contracts kodieren Annahmen, Schwellenwerte und Verhaltensweisen, die Ergebnisse automatisch und im Maßstab determinieren. Programmierfehler, Parameter-Fehlkalibrierung oder unerwartete Interaktionen zwischen Verträgen erzeugen systematische Effekte, vergleichbar mit Modellrisiko: ohne die Puffer, die traditionell durch menschliche Prüfung gegeben sind. 2025 verursachten bösartige Approval-Exploits Verluste von rund 1,5 Milliarden US-Dollar. BCG empfiehlt Validierung vor dem Deployment, kontinuierliche Überwachung, kontrolliertes Change-Management sowie technisch durchsetzbare Eskalations- und Interventionsbefugnis: eingebettet in den umfassenderen Risikorahmen.
+Smart Contracts kodieren Annahmen, Schwellenwerte und Verhaltensweisen, die Ergebnisse automatisch und im Maßstab determinieren. Programmierfehler, Parameter-Fehlkalibrierung oder unerwartete Interaktionen zwischen Verträgen erzeugen systematische Effekte, vergleichbar mit Modellrisiko, ohne die Puffer, die traditionell durch menschliche Prüfung gegeben sind. 2025 verursachten bösartige Approval-Exploits Verluste von rund 1,5 Milliarden US-Dollar. BCG empfiehlt Validierung vor dem Deployment, kontinuierliche Überwachung, kontrolliertes Change-Management sowie technisch durchsetzbare Eskalations- und Interventionsbefugnis: eingebettet in den umfassenderen Risikorahmen.
 
 ## Regulierung: konvergierender Wille, divergierende Architektur
 
@@ -283,7 +283,7 @@ Eine sichere Kunden-Wallet und eine ledger-agnostische Control Plane: Schlüssel
 
 **Wie verbindet sich das mit bestehenden Compliance-Pflichten?**
 
-Kontrollen für digitale Vermögenswerte sollten als Erweiterung derselben Architektur entworfen werden, die DORA-Resilienz, EU-AI-Act-Transparenz und Datensouveränität trägt: nicht als paralleles Programm. Dieselbe Nachweisdisziplin, derselbe Audit-Bereitschaftsstandard, dasselbe Governance-Modell.
+Kontrollen für digitale Vermögenswerte sollten als Erweiterung derselben Architektur entworfen werden, die DORA-Resilienz, EU-AI-Act-Transparenz und Datensouveränität trägt, nicht als paralleles Programm. Dieselbe Nachweisdisziplin, derselbe Audit-Bereitschaftsstandard, dasselbe Governance-Modell.
 
 **Wie sollte Erfolg gemessen werden?**
 

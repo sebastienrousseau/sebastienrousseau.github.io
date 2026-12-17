@@ -234,7 +234,7 @@ def render_atom(
 # hours (plus a little forward tolerance for timezone skew); anything older is
 # a spec violation Search Console reports as an error. The per-locale feeds
 # emitted every article ever published: /fr/news-sitemap.xml shipped 84 KB of
-# months-old entries: because this renderer reused the unfiltered feed entry
+# months-old entries, because this renderer reused the unfiltered feed entry
 # list. Mirror the window build_news_sitemap.py already applies to the root.
 _NEWS_WINDOW_PAST_S = 48 * 3600
 _NEWS_WINDOW_FUTURE_S = -7200  # 2 h of forward timezone skew
@@ -242,8 +242,8 @@ _NEWS_WINDOW_FUTURE_S = -7200  # 2 h of forward timezone skew
 # Fallback when a locale's strings.json carries no feeds.channelTitle. Same
 # constant as build_news_sitemap.py: a publication NAME, never a contact
 # address. Every locale news sitemap previously named the publication
-# "contact@sebastienrousseau.com (Sebastien Rousseau)": the author
-# front-matter string: which is what Google News would have displayed.
+# "contact@sebastienrousseau.com (Sebastien Rousseau)", the author
+# front-matter string, which is what Google News would have displayed.
 _DEFAULT_PUB_NAME = "Sebastien Rousseau Research"
 
 

@@ -139,7 +139,7 @@ The shift matters for three reasons:
 2. **Data quality.** A2A under ISO 20022 carries structured remittance data that cards never could. Auto-reconciliation rates above 95% are now table-stakes.
 3. **Risk model.** A2A is a credit transfer, not a card authorisation. The fraud surface, chargeback model, and dispute model are all different. Corporate treasury teams need to understand the customer protection layer is being rebuilt, not inherited.
 
-The CIB selling a multi-rail proposition in 2026 is selling orchestration: not access. Access is now regulated.
+The CIB selling a multi-rail proposition in 2026 is selling orchestration, not access. Access is now regulated.
 
 ## 02. ISO 20022 as the lingua franca across rails
 
@@ -149,7 +149,7 @@ The BIS Committee on Payments and Market Infrastructures (CPMI) made the archite
 
 The practical consequence for corporate treasury:
 
-- **Routing is data-driven.** The treasury workstation can read a pain.001 once and decide the rail per payment based on corridor, ticket size, cut-off, and counterparty relationship: without re-mapping the message.
+- **Routing is data-driven.** The treasury workstation can read a pain.001 once and decide the rail per payment based on corridor, ticket size, cut-off, and counterparty relationship, without re-mapping the message.
 - **Remittance data survives the hop.** Structured remittance fields (`<RmtInf><Strd>`) carry through correspondent legs without truncation. Auto-reconciliation rates climb because the data is no longer lost at the rail boundary.
 - **Sanctions screening becomes auditable.** Structured `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>` fields with LEI references replace free-text name screening. Hit rates fall. Investigation queues shrink.
 
@@ -168,7 +168,7 @@ flowchart LR
     Settle --> Recon[Auto-reconciliation<br/>structured RmtInf]
 ```
 
-The cost of this consistency is engineering discipline. ISO 20022 is permissive. Two banks can be fully CBPR+ compliant and still produce pacs.008 messages that differ in field usage, character set, and remittance-data structure. The CIB that wins on cross-border in 2026 enforces a stricter message profile than the standard requires: and rejects on parse, not on settlement.
+The cost of this consistency is engineering discipline. ISO 20022 is permissive. Two banks can be fully CBPR+ compliant and still produce pacs.008 messages that differ in field usage, character set, and remittance-data structure. The CIB that wins on cross-border in 2026 enforces a stricter message profile than the standard requires, and rejects on parse, not on settlement.
 
 ## 03. Tokenised deposits and stable rails
 
@@ -197,7 +197,7 @@ The stack is:
 3. **Agent layer.** Bounded treasury agents execute the orchestration policy with tool-call boundaries, audit logs, and kill switches. The agent does not pick the rail. The policy picks the rail. The agent runs the policy.
 4. **Reconciliation layer.** ISO 20022 pacs.008 / pacs.002 / camt.054 messages reconcile against the original pain.001 instruction, with structured remittance data closing the loop without manual intervention.
 
-The CIB selling this stack in 2026 is selling four things at once: and pricing them separately. The corporate buying it is buying optionality across rails, with one message standard, one policy layer, one reconciliation feed. That is the architectural shift. Everything else is implementation detail.
+The CIB selling this stack in 2026 is selling four things at once, and pricing them separately. The corporate buying it is buying optionality across rails, with one message standard, one policy layer, one reconciliation feed. That is the architectural shift. Everything else is implementation detail.
 
 ## FAQ
 
@@ -205,7 +205,7 @@ The CIB selling this stack in 2026 is selling four things at once: and pricing t
 No. Open banking under PSD2 covered payment accounts. PSD3 and the Financial Data Access (FiDA) regulation extend the data-sharing obligation into pensions, mortgages, savings, insurance, and corporate treasury data. The corporate-treasury implication is direct: a CIB relationship manager can now consume a corporate's full liquidity picture across multiple banks through one API contract, on the corporate's instruction, not just its payment-account history.
 
 **Why is the orchestration layer the architectural focus, not the rail?**
-Because rails are now commoditising. SWIFT CBPR+ pacs.008, A2A under PSD3, tokenised deposits, and regulated stablecoins all carry the same ISO 20022 grammar at the message level. What differentiates a 2026 CIB is the policy-as-code engine that selects the rail per payment based on corridor, ticket size, settlement-finality requirement, and counterparty relationship: and that records the choice in audit telemetry the supervisor will ask for. Without that engine, multi-rail is just optionality with no governance.
+Because rails are now commoditising. SWIFT CBPR+ pacs.008, A2A under PSD3, tokenised deposits, and regulated stablecoins all carry the same ISO 20022 grammar at the message level. What differentiates a 2026 CIB is the policy-as-code engine that selects the rail per payment based on corridor, ticket size, settlement-finality requirement, and counterparty relationship, and that records the choice in audit telemetry the supervisor will ask for. Without that engine, multi-rail is just optionality with no governance.
 
 **Where does the credit-exposure boundary fall on a tokenised-deposit leg?**
 Bank-issued tokenised deposits on a permissioned ledger are a direct claim on the issuing bank: credit exposure ends at burn. Regulated stablecoin rails (MiCA-supervised in the EU, the Bank of England's discussion-paper regime in the UK, analogues elsewhere) are a claim on the reserve, with the exposure window subject to the audit cycle and the redemption-guarantee terms. A treasury team that does not document the answer per rail per corridor is carrying unmeasured credit risk on its balance sheet.
@@ -214,13 +214,13 @@ Bank-issued tokenised deposits on a permissioned ledger are a direct claim on th
 SWIFT does not disappear: it anchors the long tail. Corridors where bank-issued tokenised deposits do not yet reach (most emerging-market sub-supplier relationships, most low-frequency / low-ticket cross-border flow), and corridors where the corporate or the bank requires the CBPR+ correspondent-banking audit trail, continue on SWIFT pacs.008. The 2026 architecture is "SWIFT + new rails", not "new rails instead of SWIFT".
 
 **What does the corporate buy when it buys this stack?**
-Optionality across rails, with one message standard (ISO 20022), one policy layer (the orchestration engine), and one reconciliation feed (pacs.002 status + camt.054 confirmation + structured camt.053 statements). The corporate is not paying for four separate rail connections. It is paying for the orchestration layer that makes four rails behave as one operationally: and the audit trail that lets it answer "which rail did that EUR 4.2 m payment ride, and why?" the morning after the next supervisory request.
+Optionality across rails, with one message standard (ISO 20022), one policy layer (the orchestration engine), and one reconciliation feed (pacs.002 status + camt.054 confirmation + structured camt.053 statements). The corporate is not paying for four separate rail connections. It is paying for the orchestration layer that makes four rails behave as one operationally, and the audit trail that lets it answer "which rail did that EUR 4.2 m payment ride, and why?" the morning after the next supervisory request.
 
 ## Conclusion
 
 Cross-border corporate treasury in 2026 is a multi-rail engineering problem. ISO 20022 is the grammar that makes multi-rail tractable. PSD3 and FiDA widen the data perimeter and force open finance into the corporate treasury workflow. Tokenised deposits and regulated stablecoins handle the wholesale settlement leg. SWIFT still anchors the long tail.
 
-The CIB that wins is the one that builds the orchestration layer: not the one that picks a single rail and bets the franchise on it. The corporate treasury team that wins is the one that documents the credit exposure per rail per corridor, enforces a stricter ISO 20022 profile than the regulator requires, and treats the rail decision as policy, not as a per-payment judgment call.
+The CIB that wins is the one that builds the orchestration layer, not the one that picks a single rail and bets the franchise on it. The corporate treasury team that wins is the one that documents the credit exposure per rail per corridor, enforces a stricter ISO 20022 profile than the regulator requires, and treats the rail decision as policy, not as a per-payment judgment call.
 
 The interesting work is in the orchestration layer. Build it carefully.
 

@@ -182,7 +182,7 @@ The practical question for a bank is not whether each domain is important. It is
 
 A treasury agent should not be designed as a general-purpose assistant. It needs a mandate: observe accounts, detect exceptions, forecast funding gaps, prepare actions, request approvals, execute within limits, and produce evidence. Each step should have a different authority model.
 
-The control loop runs Observe → Detect → Forecast → Prepare → Request Approval: and stops. The agent never crosses the cryptographic authorisation boundary on its own. The diagram below traces one full cycle: a multi-million-dollar intraday liquidity shortfall surfaces in `camt.052` telemetry, the agent forecasts the end-of-day position, prepares a repo or intercompany sweep as a fully-formed `pain.001`, and hands it to the human treasurer for multi-factor cryptographic sign-off on a hardware-bound key. The agent then submits the signed payload; finality lands as a `pain.002` ACK and the next `camt.053` of record.
+The control loop runs Observe → Detect → Forecast → Prepare → Request Approval, and stops. The agent never crosses the cryptographic authorisation boundary on its own. The diagram below traces one full cycle: a multi-million-dollar intraday liquidity shortfall surfaces in `camt.052` telemetry, the agent forecasts the end-of-day position, prepares a repo or intercompany sweep as a fully-formed `pain.001`, and hands it to the human treasurer for multi-factor cryptographic sign-off on a hardware-bound key. The agent then submits the signed payload; finality lands as a `pain.002` ACK and the next `camt.053` of record.
 
 ```mermaid
 sequenceDiagram

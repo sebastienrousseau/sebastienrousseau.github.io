@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Eine redaktionelle Luftaufnahme von Miguel Sousa, die ineinandergreifende Systeme andeutet: das Bildregister einer Vorstands-Dashboard-Ansicht für den Banking Infrastructure Index 2026"
+banner_alt: "Eine redaktionelle Luftaufnahme von Miguel Sousa, die ineinandergreifende Systeme andeutet, das Bildregister einer Vorstands-Dashboard-Ansicht für den Banking Infrastructure Index 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -99,7 +99,7 @@ Bankinfrastruktur ist 2026 an dem Punkt angekommen, an dem sie einen Index brauc
 
 > **Executive Summary / Kernaussagen**
 >
-> - **Die Index-Logik zählt.** Stanford HAI vermisst KI über Forschung, Performance, Verantwortung, Ökonomie, Politik und öffentliche Wahrnehmung; Banken brauchen denselben messbaren Ansatz für Infrastruktur: nicht isolierte Transformationsprogramme.
+> - **Die Index-Logik zählt.** Stanford HAI vermisst KI über Forschung, Performance, Verantwortung, Ökonomie, Politik und öffentliche Wahrnehmung; Banken brauchen denselben messbaren Ansatz für Infrastruktur, nicht isolierte Transformationsprogramme.
 > - **Agentische KI ist in der Bankrealität angekommen.** Das Cambridge CCAF meldet 52 % aktive agentische KI-Adoption unter den befragten Finanzdienstleistern, davon 23 % in den Phasen Skalierung oder Transformation.
 > - **Quantensichere Sicherheit ist nicht mehr theoretisch.** NIST hat FIPS 203, FIPS 204 und FIPS 205 finalisiert und damit benannte Standards für Key Encapsulation und digitale Signaturen geschaffen.
 > - **Cloud-nativ ist heute eine Resilienzpflicht.** Die EZB-Prioritäten 2026–28 nennen explizit operationelle Resilienz, ICT-Drittparteienrisiko (Informations- und Kommunikationstechnologie), Vorbereitung auf Cloud-Provider-Störungen und Threat-Led Penetration Testing.
@@ -154,7 +154,7 @@ Die zentrale Lehre aus dem AI Index lautet, dass Fähigkeit und Zuverlässigkeit
 
 ## Die Scorecard für den Vorstand
 
-Eine brauchbare Scorecard für den Vorstand sollte fünf konkrete Kennzahlen verfolgen: und damit die Technologie-Strategie von einer Initiativenliste in eine operative Fähigkeit überführen:
+Eine brauchbare Scorecard für den Vorstand sollte fünf konkrete Kennzahlen verfolgen, und damit die Technologie-Strategie von einer Initiativenliste in eine operative Fähigkeit überführen:
 
 1. **Abdeckung autonomer Arbeitsabläufe.** Der Anteil der Tier-1-Geschäftsprozesse, der von begrenzten KI-Agenten ohne menschliches Eingreifen ausgeführt wird.
 2. **Quantenanfällige Asset-Exposition.** Die Gesamtzahl kritischer kryptografischer Schlüssel, die auf Pre-NIST-Algorithmen (nicht-FIPS 203/204/205) laufen.

@@ -123,7 +123,7 @@ A medida que la criptografía asimétrica se acerca a la obsolescencia, la amena
 
 Los reguladores han respondido con obligaciones concretas:
 
-1. **El artículo 6 de DORA (gestión del riesgo TIC)** exige a las entidades mapear, identificar y mitigar las vulnerabilidades de todo su parque criptográfico: incluido el intercambio asimétrico de claves enterrado en middleware que nadie ha inventariado.
+1. **El artículo 6 de DORA (gestión del riesgo TIC)** exige a las entidades mapear, identificar y mitigar las vulnerabilidades de todo su parque criptográfico, incluido el intercambio asimétrico de claves enterrado en middleware que nadie ha inventariado.
 2. **NIST FIPS 203 y 204** establecen los estándares post-cuánticos oficiales para el encapsulamiento de claves (ML-KEM) y las firmas digitales (ML-DSA), y dan a los comités de auditoría un referente estandarizado contra el que medir el avance de la migración.
 
 Ejecutar esta migración sin interrumpir las operaciones en vivo exige ir más allá de los documentos de política hacia una **infraestructura criptográfica de código abierto e inspeccionable**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") ofrece exactamente eso: una biblioteca Rust segura en memoria y conforme a FIPS 203 que convierte la transición post-cuántica en un pipeline de ingeniería medible y verificable, y desplaza la conversación sobre inversión tecnológica hacia un retorno de resiliencia tangible.
@@ -225,7 +225,7 @@ Los G-SIB operan parques transaccionales cargados de sistemas heredados, así qu
 
 ### Banca transaccional y corporativa
 
-La confidencialidad en los raíles de pago es la franquicia. Como KyberLib compila para objetivos `no_std` bare-metal, los bancos transaccionales pueden desplegar handshakes post-cuánticos directamente dentro del hardware de enrutamiento de pagos y gestión de liquidez en el extremo de la red: no solo en la capa de aplicación.
+La confidencialidad en los raíles de pago es la franquicia. Como KyberLib compila para objetivos `no_std` bare-metal, los bancos transaccionales pueden desplegar handshakes post-cuánticos directamente dentro del hardware de enrutamiento de pagos y gestión de liquidez en el extremo de la red, no solo en la capa de aplicación.
 
 ### Bancos regionales y de menor tamaño
 

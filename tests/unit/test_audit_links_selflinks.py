@@ -4,7 +4,7 @@
 """Absolute self-links are internal links.
 
 Classifying them as external meant 113 of them could 404 while the internal
-audit reported "0 broken": and only a network run that is not part of CI
+audit reported "0 broken", and only a network run that is not part of CI
 would ever have noticed. Coverage went from 10770 links to 13417 when they
 were reclassified.
 """

@@ -250,7 +250,7 @@ MCP est un standard ouvert qui permet aux modèles IA d'exécuter en sécurité 
 
 **Quels shells le cadre prend-il en charge ?**
 
-Bash, Zsh, Fish, Nushell et PowerShell : avec parité sur macOS, Linux et WSL, de sorte que le comportement des commandes reste identique quel que soit le terminal ouvert par le développeur.
+Bash, Zsh, Fish, Nushell et PowerShell, avec parité sur macOS, Linux et WSL, de sorte que le comportement des commandes reste identique quel que soit le terminal ouvert par le développeur.
 
 ## Références
 

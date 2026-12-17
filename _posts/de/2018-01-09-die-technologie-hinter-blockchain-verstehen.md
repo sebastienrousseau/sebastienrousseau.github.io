@@ -128,7 +128,7 @@ Sie erwerben wertvolle Fähigkeiten, um Ihre Karriere in der Blockchain-Programm
 
 ## Fazit
 
-Im Bereich der Blockchain-Technologie wird Verständnis am besten durch praktische Umsetzung erreicht. Eine Kryptowährung auf der Ethereum-Plattform zu bauen, bietet eine einzigartige Gelegenheit, aus erster Hand Erfahrung mit den Möglichkeiten und Grenzen der Technologie zu sammeln. Dieser Leitfaden gibt Ihnen das Wissen und die Fähigkeiten an die Hand, um diese spannende Reise zu beginnen: und fördert Innovation und Entdeckergeist in der sich stetig weiterentwickelnden Welt der Blockchain- und Kryptowährungsentwicklung.
+Im Bereich der Blockchain-Technologie wird Verständnis am besten durch praktische Umsetzung erreicht. Eine Kryptowährung auf der Ethereum-Plattform zu bauen, bietet eine einzigartige Gelegenheit, aus erster Hand Erfahrung mit den Möglichkeiten und Grenzen der Technologie zu sammeln. Dieser Leitfaden gibt Ihnen das Wissen und die Fähigkeiten an die Hand, um diese spannende Reise zu beginnen, und fördert Innovation und Entdeckergeist in der sich stetig weiterentwickelnden Welt der Blockchain- und Kryptowährungsentwicklung.
 
 [00]: https://geth.ethereum.org/downloads/
 [01]: https://geth.ethereum.org/docs/getting-started/installing-geth

@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "http-handle : Ingress Rust sans dépendances pour la banque à 180k req/s"
 short_name: "sebastienrousseau"
-subtitle: "Comment un unique binaire Rust lié statiquement délivre 180 000 requêtes par seconde avec mTLS, JWT et ALPN à la frontière bancaire : et ce que cela signifie pour la conformité DORA et Bâle III."
+subtitle: "Comment un unique binaire Rust lié statiquement délivre 180 000 requêtes par seconde avec mTLS, JWT et ALPN à la frontière bancaire, et ce que cela signifie pour la conformité DORA et Bâle III."
 tags: "http-handle, Rust, banking, edge-ingress, mTLS, JWT, ALPN, HTTP3, DORA, Basel-III, zero-copy, sendfile, ARM64, zero-trust, OTLP, observability, open-source, infrastructure"
 theme-color: "0, 83, 191"
 title: "http-handle : Ingress Edge Haute Performance sans Dépendances pour la Banque en 2026"
@@ -121,7 +121,7 @@ La frontière bancaire souffre d'un problème de dépendances. Chaque instance N
 
 ## Réponse rapide
 
-**Qu'est-ce que http-handle en une phrase ?** http-handle est un binaire Rust open source lié statiquement qui remplace les conteneurs proxy lourds à la frontière bancaire, délivrant 180 000 req/s sur ARM64 via des transferts noyau zero-copy `sendfile(2)` de Linux, appliquant mTLS, JWT et RBAC au niveau du socket avant de toucher une ressource backend, et émettant des métriques [OpenTelemetry](https://opentelemetry.io/) natives : sans dépendances de bibliothèques d'exécution au-delà de `libc`.
+**Qu'est-ce que http-handle en une phrase ?** http-handle est un binaire Rust open source lié statiquement qui remplace les conteneurs proxy lourds à la frontière bancaire, délivrant 180 000 req/s sur ARM64 via des transferts noyau zero-copy `sendfile(2)` de Linux, appliquant mTLS, JWT et RBAC au niveau du socket avant de toucher une ressource backend, et émettant des métriques [OpenTelemetry](https://opentelemetry.io/) natives, sans dépendances de bibliothèques d'exécution au-delà de `libc`.
 
 ## Résumé exécutif
 

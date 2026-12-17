@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>La trésorerie devient un système d'exploitation en temps réel.</strong> Les prévisions de trésorerie statiques et les balayages par lots ne sont plus l'unité de mesure ; les flux de travail agentiques fondés sur des données temps réel le sont.</li>
   <li><strong>La liquidité programmable est désormais réalisable.</strong> Les dépôts tokenisés combinés aux rails temps réel font de l'allocation de liquidité par événement une primitive de flux de travail, pas une initiative trimestrielle.</li>
-  <li><strong>Les dépôts tokenisés sont la monnaie numérique préférée du trésorier.</strong> Économie de la monnaie de banque, programmabilité et certitude intraday : sans le risque émetteur ni les questions de réserves propres aux stablecoins.</li>
+  <li><strong>Les dépôts tokenisés sont la monnaie numérique préférée du trésorier.</strong> Économie de la monnaie de banque, programmabilité et certitude intraday, sans le risque émetteur ni les questions de réserves propres aux stablecoins.</li>
   <li><strong>Le plan de contrôle est la nouvelle surface d'audit.</strong> Mandats, limites, voies d'annulation manuelle et preuves de réversibilité doivent fonctionner comme des primitives de plateforme, pas comme des approbations manuelles par action.</li>
   <li><strong>Le tableau de bord du CFO se mesure par décision, pas par trimestre.</strong> Coût de la trésorerie, réduction du tampon de liquidité intraday, efficience FX et précision des prévisions se mesurent à la vitesse du flux de travail.</li>
 </ul>
@@ -146,7 +146,7 @@ La question pratique pour une banque n'est pas de savoir si chaque domaine est i
 
 Un agent de trésorerie ne doit pas être conçu comme un assistant généraliste. Il a besoin d'un mandat : observer les comptes, détecter les exceptions, prévoir les déficits de financement, préparer les actions, demander les approbations, exécuter dans les limites et produire la preuve. Chaque étape doit reposer sur un modèle d'autorité différent.
 
-La boucle de contrôle s'exécute Observer → Détecter → Prévoir → Préparer → Demander l'approbation : et s'arrête là. L'agent ne franchit jamais seul la frontière d'autorisation cryptographique. Le schéma ci-dessous trace un cycle complet : un découvert de liquidité intraday de plusieurs millions de dollars apparaît dans la télémétrie `camt.052`, l'agent prévoit la position de fin de journée, prépare un repo ou un sweep intragroupe sous la forme d'un `pain.001` entièrement formé et le transmet au trésorier humain pour signature cryptographique multi-facteurs sur une clé matérielle. L'agent soumet ensuite la charge utile signée ; la finalité revient sous forme d'ACK `pain.002` et alimente le `camt.053` de référence suivant.
+La boucle de contrôle s'exécute Observer → Détecter → Prévoir → Préparer → Demander l'approbation, et s'arrête là. L'agent ne franchit jamais seul la frontière d'autorisation cryptographique. Le schéma ci-dessous trace un cycle complet : un découvert de liquidité intraday de plusieurs millions de dollars apparaît dans la télémétrie `camt.052`, l'agent prévoit la position de fin de journée, prépare un repo ou un sweep intragroupe sous la forme d'un `pain.001` entièrement formé et le transmet au trésorier humain pour signature cryptographique multi-facteurs sur une clé matérielle. L'agent soumet ensuite la charge utile signée ; la finalité revient sous forme d'ACK `pain.002` et alimente le `camt.053` de référence suivant.
 
 ```mermaid
 sequenceDiagram

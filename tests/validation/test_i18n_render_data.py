@@ -56,7 +56,7 @@ I18N_DIR = ROOT / "_data" / "i18n"
 # Placeholder rows a draft translation used to pad its list up to the FR
 # count. They satisfy a count check while translating nothing, which is
 # exactly how bn/ha/ro/yo shipped 151 padded rows apiece and left their
-# static pages leaking English inside <main>: where the EN-leakage gate,
+# static pages leaking English inside <main>, where the EN-leakage gate,
 # scoped to chrome, could not see it.
 _PLACEHOLDER = "__draft_static_pad_"
 

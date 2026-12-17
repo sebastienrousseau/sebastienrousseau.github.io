@@ -95,7 +95,7 @@ site_software: "Static Site Generator, Rust"
   <li><strong>Einwilligung wird zum zentralen Banking-Primitiv.</strong> Credentials, Token und Kontozugriffsrechte belegen keine Absicht mehr: AP2-konforme kryptografische Mandate dokumentieren die abgegrenzte Instruktion und die finale Freigabe als prüfbaren Nachweis.</li>
   <li><strong>Die Haftung (liability) ist ungeklärt.</strong> EFTA, Regulation E und das britische Zahlungsrecht setzen einen menschlichen Entscheider voraus; ob die Vergabe von Kontozugriff an einen Agenten eine tatsächliche Vollmacht darstellt, ist offen.</li>
   <li><strong>Die britische Politik bewegt sich.</strong> HM Treasury startet eine Konsultation zur sicheren Adoption von AI-Agenten für Zahlungen im Namen von Konsumenten und Unternehmen: agentenbasierte Zahlungen rücken in die reguläre Zahlungsverkehrsregulierung, nicht in eine AI-Sandbox.</li>
-  <li><strong>Die neue UX ist delegiert, nicht Click-to-Pay.</strong> Agent-zu-Händler-Verhandlung, begrenzte Vollmacht, tokenisierte Credentials, Passkeys, Ausgabenlimits und Streitfall-Nachweis vor dem Geldfluss: die Bank, die Agenten-Identität und Mandatsumfang nicht verifizieren kann, sollte die Zahlung nicht abwickeln.</li>
+  <li><strong>Die neue UX ist delegiert, nicht Click-to-Pay.</strong> Agent-zu-Händler-Verhandlung, begrenzte Vollmacht, tokenisierte Credentials, Passkeys, Ausgabenlimits und Streitfall-Nachweis vor dem Geldfluss, die Bank, die Agenten-Identität und Mandatsumfang nicht verifizieren kann, sollte die Zahlung nicht abwickeln.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -106,7 +106,7 @@ Agentenbasierte Zahlungen haben den Sprung von der Präsentationsfolie in den Li
 
 > **Executive Summary / Kernaussagen**
 >
-> - **Die ersten Marktsignale sind live.** Mastercard und Rabobank haben in den Niederlanden eine AI-Agent-Transaktion über Mastercard Agent Pay abgewickelt: der Agent hatte keinen direkten Zugriff auf Kartendaten ([Association of Corporate Treasurers](https://web.archive.org/web/20260616184054/https://www.treasurers.org/hub/blog/Update-Payments-Landscape-May-2026 "Update on the Payments landscape – May 2026")).
+> - **Die ersten Marktsignale sind live.** Mastercard und Rabobank haben in den Niederlanden eine AI-Agent-Transaktion über Mastercard Agent Pay abgewickelt, der Agent hatte keinen direkten Zugriff auf Kartendaten ([Association of Corporate Treasurers](https://web.archive.org/web/20260616184054/https://www.treasurers.org/hub/blog/Update-Payments-Landscape-May-2026 "Update on the Payments landscape – May 2026")).
 > - **Protokolle für agentenbasierte Zahlungen entstehen, bevor das Recht steht.** Fenwick nennt AP2, A2A, x402, MCP und MPP als Protokollinitiativen für Agenten-Interoperabilität und Autorisierung ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")).
 > - **Einwilligung ist das zentrale Banking-Problem.** AP2-konforme kryptografische Mandate erfassen Nutzeranweisung und finale Freigabe als prüfbaren Absichtsnachweis ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")).
 > - **Die Haftung bleibt ungeklärt.** Das geltende Zahlungsrecht ist um menschlich entschiedene Transaktionen herum konstruiert, nicht um autonome AI-Systeme mit delegierter Vollmacht ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")).
@@ -120,7 +120,7 @@ Agentenbasierte Zahlungen haben den Sprung von der Präsentationsfolie in den Li
 
 Die Bankenbranche automatisiert Zahlungen seit Jahrzehnten: agentenbasierte Zahlungen sind jedoch qualitativ anders. Eine Dauerausführung setzt einen Auftrag um; ein agentenbasiertes Zahlungssystem wählt Händler, Zeitpunkt, Preis, Zahlungs-Rail (payment rail) und Finanzierungsquelle innerhalb eines vom Nutzer gesetzten Ziels. Fenwick definiert die Kategorie als Zahlungstransaktionen, die durch adaptive AI-Systeme mit delegierter Vollmacht initiiert, gesteuert und ausgeführt werden ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")).
 
-Das britische Politiksignal ist deshalb relevant, weil es agentenbasierte Zahlungen in die reguläre Zahlungsverkehrsregulierung einordnet: und nicht als AI-Spielerei. GOV.UK kündigt eine Konsultation zur sicheren Adoption von AI-Agenten für Zahlungen im Namen von Konsumenten und Unternehmen an ([GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "UK fintech backed to embrace future payments technology")).
+Das britische Politiksignal ist deshalb relevant, weil es agentenbasierte Zahlungen in die reguläre Zahlungsverkehrsregulierung einordnet, und nicht als AI-Spielerei. GOV.UK kündigt eine Konsultation zur sicheren Adoption von AI-Agenten für Zahlungen im Namen von Konsumenten und Unternehmen an ([GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "UK fintech backed to embrace future payments technology")).
 
 ## Die Architektur-Baseline 2026
 
@@ -158,7 +158,7 @@ J.P. Morgan erwartet, dass agentenbasierter Handel zunächst bei wiederkehrenden
 
 ### Retail-Banken
 
-Retail-Banken sollten mit risikoarmen agentenbasierten Zahlungs-Journeys starten: mit strikten Ausgabenlimits, Passkeys, tokenisierten Credentials und klaren Streitfall-Regeln. Ziel ist nicht maximale Autonomie, sondern begrenzte Autonomie, der Kunden vertrauen.
+Retail-Banken sollten mit risikoarmen agentenbasierten Zahlungs-Journeys starten, mit strikten Ausgabenlimits, Passkeys, tokenisierten Credentials und klaren Streitfall-Regeln. Ziel ist nicht maximale Autonomie, sondern begrenzte Autonomie, der Kunden vertrauen.
 
 ### Firmenkundenbanken
 
@@ -184,7 +184,7 @@ Eine agentenbasierte Zahlung ist eine Zahlung, die ein AI-System mit delegierter
 
 **Warum ist die Einwilligung schwierig?**
 
-Viele Zahlungsgesetze setzen eine konkrete, vom Menschen autorisierte Transaktion voraus. Ein AI-Agent kann die Transaktionsdetails innerhalb einer übergeordneten Instruktion erst später festlegen: das erzeugt Mehrdeutigkeit.
+Viele Zahlungsgesetze setzen eine konkrete, vom Menschen autorisierte Transaktion voraus. Ein AI-Agent kann die Transaktionsdetails innerhalb einer übergeordneten Instruktion erst später festlegen, das erzeugt Mehrdeutigkeit.
 
 **Kann Tokenisierung das Risiko agentenbasierter Zahlungen lösen?**
 

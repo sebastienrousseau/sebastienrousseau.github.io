@@ -128,7 +128,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-A safer Rust YAML stack matters because YAML now carries CI/CD pipelines, Kubernetes manifests, [Open Policy Agent](https://www.openpolicyagent.org/) rules, and Model Context Protocol (MCP) tool registries: and a single ambiguous parse can break a clearing system, misconfigure a security group, or hand a local AI agent the wrong permissions. [NoyaLib](https://github.com/sebastienrousseau/noyalib) is a pure-Rust, zero-unsafe [YAML 1.2](https://yaml.org/spec/1.2.2/) parsing and validation ecosystem engineered to make that infrastructure safe by default.
+A safer Rust YAML stack matters because YAML now carries CI/CD pipelines, Kubernetes manifests, [Open Policy Agent](https://www.openpolicyagent.org/) rules, and Model Context Protocol (MCP) tool registries, and a single ambiguous parse can break a clearing system, misconfigure a security group, or hand a local AI agent the wrong permissions. [NoyaLib](https://github.com/sebastienrousseau/noyalib) is a pure-Rust, zero-unsafe [YAML 1.2](https://yaml.org/spec/1.2.2/) parsing and validation ecosystem engineered to make that infrastructure safe by default.
 
 ## Quick answer
 
@@ -267,7 +267,7 @@ NoyaLib is an open-source, pure-Rust, zero-unsafe YAML 1.2 parser. It achieves 1
 Memory-safety vulnerabilities (buffer overflows, use-after-free) inside legacy parsers written in C/C++ can lead to remote code execution on core build servers. NoyaLib's pure-Rust design with [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) mathematically eliminates these vulnerabilities at compile time.
 
 **What is a lossless Concrete Syntax Tree (CST) and why does it matter?**
-Traditional parsers discard comments and formatting, making automated edits by AI agents destructive. NoyaLib's lossless Concrete Syntax Tree preserves every comment, space, and document line: so AI assistants can safely edit and refactor configuration files while keeping the developer context, post-incident forensics, and audit trail intact.
+Traditional parsers discard comments and formatting, making automated edits by AI agents destructive. NoyaLib's lossless Concrete Syntax Tree preserves every comment, space, and document line, so AI assistants can safely edit and refactor configuration files while keeping the developer context, post-incident forensics, and audit trail intact.
 
 **How does NoyaLib map to DORA, BCBS 239, and Basel III?**
 DORA Article 5 puts ICT-risk accountability on the board; BCBS 239 demands data-quality controls on risk reporting; Basel III taxes operational-risk capital. NoyaLib supplies the schema-validated, memory-safe parse layer those regulations require for configuration as code: making the regulatory mapping straightforward and the operational-risk capital charge smaller.

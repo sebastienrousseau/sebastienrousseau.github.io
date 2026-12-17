@@ -157,7 +157,7 @@ def _render_pillar_cards(
     by_pillar: dict[str, list[str]],
 ) -> str:
     """Pillar cards are NAVIGATION (anchors that jump to the matching
-    pillar section below): not section headings themselves. Using
+    pillar section below), not section headings themselves. Using
     <h3> in here would skip from the page <h1> to <h3> with no
     intervening <h2>, which is a WCAG hierarchy violation. The
     accessible name comes from the <a>'s aria-label."""

@@ -4,7 +4,7 @@
 """Every counter name used in postbuild must exist in `__slots__`.
 
 `_PostbuildCounters` declares `__slots__`, so assigning a name that is not
-declared raises `AttributeError`: and the counters are bumped per page,
+declared raises `AttributeError`, and the counters are bumped per page,
 deep inside `_process_page`. A missing declaration therefore does not fail
 fast: the build runs, every single page raises, and the error surfaces
 6,856 times as
@@ -56,7 +56,7 @@ def test_every_bumped_counter_is_declared() -> None:
 
 def test_counters_start_at_zero() -> None:
     """`__init__` zeroes every slot, so a newly declared counter needs no
-    other wiring: and a slot that somehow escapes initialisation would
+    other wiring, and a slot that somehow escapes initialisation would
     raise here rather than on the first bump."""
     ctr = postbuild._PostbuildCounters()
     for name in postbuild._PostbuildCounters.__slots__:

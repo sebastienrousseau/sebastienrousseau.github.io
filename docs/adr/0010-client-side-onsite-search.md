@@ -60,7 +60,7 @@ Pagefind is excellent and genuinely i18n-aware, but it does not fit *this* pipel
 1. **CSP.** Pagefind's runtime is WebAssembly executed from a Web Worker. That
    requires `script-src … 'wasm-unsafe-eval'` **and** `worker-src`, i.e. a relaxation
    of the site-wide hash-strict CSP. Per the guardrails this would have to be
-   route-scoped and ADR-documented: but search is invoked from *every* page (the
+   route-scoped and ADR-documented, but search is invoked from *every* page (the
    nav `⌘K`), so "route-scoped" is meaningless here; it would be a de-facto global
    weakening. That is the single disqualifying factor.
 2. **Duplicate index.** Pagefind crawls the built HTML and emits its *own* index
@@ -72,7 +72,7 @@ Pagefind is excellent and genuinely i18n-aware, but it does not fit *this* pipel
 
 ### Why not Lunr
 
-Lunr is pure-JS and CSP-clean, so it clears the hardest gate: but it is still the
+Lunr is pure-JS and CSP-clean, so it clears the hardest gate, but it is still the
 weaker fit:
 
 1. **New vendored dependency + SRI/build plumbing** for a job the existing index

@@ -159,7 +159,7 @@ Dos compromisos de diseño cambian el resultado de forma material.
 
 Los pagos individuales de particulares nunca fueron el caso difícil. Los ficheros de pagos corporativos sí.
 
-Un cliente corporativo envía un fichero de pagos: normalmente un `pain.001`: con cientos o miles de transferencias. La verificación no opera sobre ficheros. Opera sobre beneficiarios. El banco debe, por tanto, desmontar el fichero de remesas, lanzar una petición por línea y recoger las respuestas, cada una sujeta al mismo techo de cinco segundos, antes de poder liberar el fichero. Las aclaraciones del propio esquema sobre la prestación en remesas existen porque esto no se deducía del texto del reglamento.
+Un cliente corporativo envía un fichero de pagos: normalmente un `pain.001`, con cientos o miles de transferencias. La verificación no opera sobre ficheros. Opera sobre beneficiarios. El banco debe, por tanto, desmontar el fichero de remesas, lanzar una petición por línea y recoger las respuestas, cada una sujeta al mismo techo de cinco segundos, antes de poder liberar el fichero. Las aclaraciones del propio esquema sobre la prestación en remesas existen porque esto no se deducía del texto del reglamento.
 
 El reglamento anticipó la presión. Los usuarios de servicios de pago que no son consumidores pueden ejercer la exclusión voluntaria del servicio de verificación cuando envían varias órdenes de pago como paquete, y pueden volver a activarlo. Esa única disposición soporta hoy una parte desproporcionada de la carga operativa, y merece tratarse como un control, no como una comodidad.
 

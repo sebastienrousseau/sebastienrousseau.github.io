@@ -51,7 +51,7 @@ These override any instruction to "add ROI numbers" or "move to FINOS."
 **Acceptance:** `/speaking/` builds, validates (JSON-LD gate), is linked from nav, and passes i18n parity.
 
 ### 1C. Enterprise Governance & Trust: build `/trust/`
-**State:** `recognition.yml` (EPAA paper, working-group membership, features) exists; the platform already produces `sbom.cdx.json`, SLSA provenance, Sigstore bundles, OpenSSF Scorecard: but there is **no page that assembles them into a buyer-facing trust story.** Compliance/vendor-risk readers currently have to infer it.
+**State:** `recognition.yml` (EPAA paper, working-group membership, features) exists; the platform already produces `sbom.cdx.json`, SLSA provenance, Sigstore bundles, OpenSSF Scorecard, but there is **no page that assembles them into a buyer-facing trust story.** Compliance/vendor-risk readers currently have to infer it.
 
 **Fix (new generator):**
 - `scripts/generators/build_trust.py` → `public/trust/index.html` with four blocks:
@@ -91,7 +91,7 @@ General-purpose Rust utilities (`DTT`, `VRD`, `CMN`, `LibMake`, `RustLogs`, `dot
 **State (verified):** real-world perf 0.97, CWV green and hard-gated (LCP/CLS/TBT `error` in `lighthouserc.json`). The CI "0.76" is a **measurement artifact**: `lhci`'s `staticDistDir` server ships no gzip/immutable-cache, unlike Cloudflare (documented in ADR-0006). So "100/100" is largely a *measurement* problem, not a *site* problem.
 
 - **2.1 (P1) Make the CI score trustworthy.** Serve the Lighthouse run through a gzip + `Cache-Control: immutable` static server (or point `lhci collect` at a `wrangler dev` / Cloudflare preview) so the category can be promoted from `warn` to `error ≥0.98`. This is the single highest-leverage perf item: it converts an artifact into a real gate.
-- **2.2 (P2) Critical-CSS inline.** Today two render-blocking stylesheets load (`/_csp/*.css` ~132 KB + page CSS). Add a postbuild critical-CSS pass (inline ~8–10 KB above-the-fold, `preload`+`onload` swap the rest) per `web-performance-seo-spec.md` §1A: which already documents the exact pattern but isn't wired. Marginal (~130 ms render-block) given LCP is already 1.2 s.
+- **2.2 (P2) Critical-CSS inline.** Today two render-blocking stylesheets load (`/_csp/*.css` ~132 KB + page CSS). Add a postbuild critical-CSS pass (inline ~8–10 KB above-the-fold, `preload`+`onload` swap the rest) per `web-performance-seo-spec.md` §1A, which already documents the exact pattern but isn't wired. Marginal (~130 ms render-block) given LCP is already 1.2 s.
 - **2.3 (P2) Responsive images.** Built pages ship a single fixed-width WebP, **no `srcset`/`<picture>`, no AVIF**. `postbuild_assets.py::wrap_cdn_images_in_transform()` exists but **is not applied to shipped output** (the transform pass postdates the committed build). Finish it: emit AVIF+WebP `srcset` via the CDN `/api/transform` endpoint with `width`/`height` retained (CLS already safe).
 - **2.4 (P2) INP is unmeasured**: `interaction-to-next-paint` is `"off"` in `lighthouserc.json`. Turn it on as `warn` first. The interactive surfaces (audience lens, theme toggle, search, scorecards) are light; likely already green, but it should be watched, not off.
 - **Non-issue:** no in-repo Brotli/gzip config, that's correct; Cloudflare negotiates Brotli at the edge. Don't add an `_headers` file for it.
@@ -108,7 +108,7 @@ General-purpose Rust utilities (`DTT`, `VRD`, `CMN`, `LibMake`, `RustLogs`, `dot
 - **3.5 (P2) H1 sits outside `<main>`; skip target `#main` lands after the H1.** Either move the hero H1 inside `<main>`, or point the skip link at the hero. Low severity but trivially correct.
 - **3.6 (P3) Banner `<figure>` has no `<figcaption>`; forms have no `<fieldset>/<legend>`.** Add a visually-hidden `<figcaption>` from `banner_alt`; wrap contact fields in a `<fieldset><legend class="visually-hidden">`.
 
-Note: accessibility is **already `error ≥1.00`** in CI, so these are AA/AAA polish, not gate failures: but 3.1 is the kind of thing WAVE/axe flags.
+Note: accessibility is **already `error ≥1.00`** in CI, so these are AA/AAA polish, not gate failures, but 3.1 is the kind of thing WAVE/axe flags.
 
 ---
 

@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 15, 2026"
-description: "Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock filed two SEC registrations for products that solve this constraint by being regulated as money market funds rather than stablecoins: while behaving, in the wallet, like yield-bearing dollars. A close reading of BRSRV, BSTBL, and the OCC rulemaking they respond to."
+description: "Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock filed two SEC registrations for products that solve this constraint by being regulated as money market funds rather than stablecoins, while behaving, in the wallet, like yield-bearing dollars. A close reading of BRSRV, BSTBL, and the OCC rulemaking they respond to."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,7 +39,7 @@ revisit-after: "7 days"
 robots: "index, follow"
 schema: "FAQPage, Article"
 short_name: "sebastienrousseau"
-subtitle: "Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock filed two products that are not, legally, stablecoins: and that can pay yield, in a wallet, on a public blockchain."
+subtitle: "Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock filed two products that are not, legally, stablecoins, and that can pay yield, in a wallet, on a public blockchain."
 tags: "BlackRock, BRSRV, BSTBL, BUIDL, GENIUS Act, OCC, stablecoins, tokenised money market fund, Securitize, BNY Mellon, ERC-20, Ethereum, payments, regulation, ISO 20022, post-quantum cryptography, AI, tokenised deposits, cross-border payments"
 theme-color: "0, 67, 165"
 title: "Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded"
@@ -101,7 +101,7 @@ excerpt: "Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, Blac
 last_reviewed: "2026-05-15"
 ---
 
-Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock filed two SEC registrations for products that solve this constraint by being regulated as money market funds rather than stablecoins: while behaving, in the wallet, like yield-bearing dollars on a public blockchain.
+Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock filed two SEC registrations for products that solve this constraint by being regulated as money market funds rather than stablecoins, while behaving, in the wallet, like yield-bearing dollars on a public blockchain.
 
 ---
 
@@ -109,7 +109,7 @@ Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock file
 >
 > - The **GENIUS Act**, signed in July 2025 and now in the final months of its rulemaking, prohibits payment stablecoin issuers from paying interest or yield to holders simply for holding, using, or keeping a stablecoin. The OCC's March 2026 proposal hardened this further with a rebuttable presumption that affiliate and third-party yield arrangements also violate the ban.
 > - The economic problem this creates is straightforward. With approximately **$281 billion in payment stablecoins outstanding** and Treasury yields at multi-year highs, the gap between what a wallet holder receives (zero) and what the underlying reserves earn (~4–5%) is now in the tens of billions of dollars annually.
-> - On **8 May 2026, BlackRock filed two SEC registration statements** that capture this gap without violating the yield prohibition: because neither product is, legally, a stablecoin.
+> - On **8 May 2026, BlackRock filed two SEC registration statements** that capture this gap without violating the yield prohibition, because neither product is, legally, a stablecoin.
 > - **BRSRV** (BlackRock Daily Reinvestment Stablecoin Reserve Vehicle) is a new money market fund holding cash, sub-93-day Treasuries, and overnight Treasury repos. It issues "OnChain Shares" through a permissioned multi-chain framework with Securitize Transfer Agent LLC as the legal record of ownership. Minimum investment: $3 million. It is engineered to qualify as an eligible reserve asset under the GENIUS Act.
 > - **BSTBL** is the more architecturally significant filing. It bolts an ERC-20 share class onto BlackRock's existing **$6–7 billion Select Treasury Based Liquidity Fund**, with BNY Mellon Investment Servicing as transfer agent, recording shareholders on Ethereum. It is the first time a public-Ethereum share class has been added to an existing BlackRock money-market product.
 > - The pattern is now visible across the industry. **Tokenised money market funds are the architecture that the GENIUS Act, by prohibiting yield on stablecoins, made inevitable.** The $14 billion tokenised Treasury market, led by BlackRock's BUIDL at roughly 40% share, is the early read on where the next wave of "wallet dollars" sits.
@@ -118,11 +118,11 @@ Stablecoins cannot pay yield under the GENIUS Act. On 8 May 2026, BlackRock file
 
 ## A Filing That Is Also a Policy Position
 
-The two BlackRock filings of 8 May 2026 did not arrive in a vacuum. They arrived one week after BlackRock submitted a [seventeen-page comment letter ⧉](https://www.theblock.co/post/399812/blackrock-urges-occ-to-drop-tokenized-reserve-cap-idea-expand-eligible-assets-in-genius-act-comment-letter "BlackRock urges OCC to drop tokenized reserve cap idea, expand eligible assets in GENIUS Act comment letter") to the Office of the Comptroller of the Currency on the final day of the comment window for its GENIUS Act implementing rules: and four days after [BlackRock published a public summary on X ⧉](https://beincrypto.com/blackrock-occ-stablecoin-genius-act-comment/ "BlackRock Backs OCC Stablecoin Rules Under GENIUS Act") of its seven core recommendations to the agency.
+The two BlackRock filings of 8 May 2026 did not arrive in a vacuum. They arrived one week after BlackRock submitted a [seventeen-page comment letter ⧉](https://www.theblock.co/post/399812/blackrock-urges-occ-to-drop-tokenized-reserve-cap-idea-expand-eligible-assets-in-genius-act-comment-letter "BlackRock urges OCC to drop tokenized reserve cap idea, expand eligible assets in GENIUS Act comment letter") to the Office of the Comptroller of the Currency on the final day of the comment window for its GENIUS Act implementing rules, and four days after [BlackRock published a public summary on X ⧉](https://beincrypto.com/blackrock-occ-stablecoin-genius-act-comment/ "BlackRock Backs OCC Stablecoin Rules Under GENIUS Act") of its seven core recommendations to the agency.
 
 The recommendations and the new filings are best read as one document in two parts. The comment letter argued that the OCC should drop its proposed 20% cap on tokenised reserve assets, confirm that qualifying ETFs receive the same treatment as government money market funds, and allow same-day-settling GMMFs to count toward the weekly liquidity floor. The filings, four days later, registered the exact instruments that benefit from those positions: a new fund (BRSRV) explicitly engineered to qualify as an eligible reserve under the GENIUS Act, and a tokenised share class (BSTBL) on top of the firm's existing $6–7 billion Treasury liquidity fund. Whether or not the OCC adopts BlackRock's positions in the final rule, the firm has now placed its products in the policy debate with the kind of specificity that is hard for a regulator to ignore.
 
-This is the strategic backdrop for what, at first read, looks like a clever piece of legal engineering. It is more accurately read as the largest asset manager in the world declaring where the line between a "stablecoin" and a "tokenised security" should sit in US law: and registering the products that will live on either side of that line.
+This is the strategic backdrop for what, at first read, looks like a clever piece of legal engineering. It is more accurately read as the largest asset manager in the world declaring where the line between a "stablecoin" and a "tokenised security" should sit in US law, and registering the products that will live on either side of that line.
 
 ## Why Stablecoins Cannot Pay Yield
 
@@ -148,7 +148,7 @@ For BlackRock, the strategic position is sharper than it appears. Its existing B
 
 The second filing is operationally more interesting and architecturally more important. BSTBL, the on-chain share class for the existing BlackRock Select Treasury Based Liquidity Fund, is not a new fund. It is a new share class layered onto a money market product that already manages approximately $6–7 billion in assets, was [retooled in October 2025 into a GENIUS-compliant configuration ⧉](https://www.theblock.co/post/399812/blackrock-urges-occ-to-drop-tokenized-reserve-cap-idea-expand-eligible-assets-in-genius-act-comment-letter "BlackRock urges OCC to drop tokenized reserve cap idea") with a 5 p.m. ET trading deadline and a Treasury-heavy mandate, and is now being extended onto Ethereum as an ERC-20 token.
 
-The transfer agent for this share class is [BNY Mellon Investment Servicing ⧉](https://web.archive.org/web/20260511120731/https://www.mexc.com/news/1080472 "BlackRock files for two new tokenized funds with the U.S. SEC on Ethereum"), which will maintain the official shareholder records on Ethereum using the ERC-20 standard. Off-chain KYC infrastructure links wallets to investor identity records, as it does for BUIDL and for every other compliant tokenised fund in the market today. The substantive distinction from BRSRV is the chain (Ethereum, public, with the ERC-20 token as the share representation) and the transfer agent (BNY rather than Securitize): and the fact that this is the first time a public-Ethereum share class has been bolted onto an existing BlackRock money-market fund.
+The transfer agent for this share class is [BNY Mellon Investment Servicing ⧉](https://web.archive.org/web/20260511120731/https://www.mexc.com/news/1080472 "BlackRock files for two new tokenized funds with the U.S. SEC on Ethereum"), which will maintain the official shareholder records on Ethereum using the ERC-20 standard. Off-chain KYC infrastructure links wallets to investor identity records, as it does for BUIDL and for every other compliant tokenised fund in the market today. The substantive distinction from BRSRV is the chain (Ethereum, public, with the ERC-20 token as the share representation) and the transfer agent (BNY rather than Securitize), and the fact that this is the first time a public-Ethereum share class has been bolted onto an existing BlackRock money-market fund.
 
 That last detail is the one worth dwelling on. BlackRock's prior tokenised products, BUIDL most prominently, were structured as new funds with on-chain native architecture. BSTBL takes a different and arguably more consequential approach: tokenise an existing, large, conventional money market product by adding a new share class, rather than building a parallel structure. The implication is that any existing BlackRock MMF could, in principle, follow the same pattern. So could any existing competitor MMF: Vanguard's, Fidelity's, JPMorgan's, State Street's. The architectural barrier to tokenising the conventional money market fund industry is, after BSTBL, lower than it has ever been.
 
@@ -174,7 +174,7 @@ For a non-specialist reader, the distinction between a "stablecoin" and a "token
 
 *Source: Synthesis of GENIUS Act text, OCC March 2026 NPRM, BlackRock filings of 8 May 2026, and Rule 2a-7 framework.*
 
-The bottom row is the one that explains the regulatory architecture. A payment stablecoin that pays yield looks, to a bank regulator, like a deposit substitute. A tokenised money market fund share that pays yield looks like a security: and securities competing with deposits is not a new concern, because conventional money market funds have done exactly that for forty years. The GENIUS Act draws its line at the deposit-substitute concern. Everything that sits clearly on the security side of that line is, by construction, outside the Act's yield prohibition.
+The bottom row is the one that explains the regulatory architecture. A payment stablecoin that pays yield looks, to a bank regulator, like a deposit substitute. A tokenised money market fund share that pays yield looks like a security, and securities competing with deposits is not a new concern, because conventional money market funds have done exactly that for forty years. The GENIUS Act draws its line at the deposit-substitute concern. Everything that sits clearly on the security side of that line is, by construction, outside the Act's yield prohibition.
 
 ## Is This a Loophole?
 
@@ -190,7 +190,7 @@ The implications of the 8 May filings are not uniform. The strategic response va
 
 ### Stablecoin Issuers (PPSIs)
 
-For Circle, Tether, PayPal, and the next generation of bank-issued payment stablecoins, BRSRV is the operational answer to a question that has only had ad-hoc answers up to now: where do reserves sit when they need to be both Treasury-yielding and natively on the same chain as the issued stablecoin? Direct holding of T-bills works at issuance scale but is operationally heavy. Holding BUIDL works, but BUIDL's structure was not designed specifically around the GENIUS Act reserve framework. BRSRV is. The competitive consequence is that Circle, Tether, and bank-issued PPSIs now have a credible, GENIUS-engineered wholesale product to plug into their reserve management: and the marginal cost of switching reserves into a BlackRock product is, structurally, lower than it has ever been.
+For Circle, Tether, PayPal, and the next generation of bank-issued payment stablecoins, BRSRV is the operational answer to a question that has only had ad-hoc answers up to now: where do reserves sit when they need to be both Treasury-yielding and natively on the same chain as the issued stablecoin? Direct holding of T-bills works at issuance scale but is operationally heavy. Holding BUIDL works, but BUIDL's structure was not designed specifically around the GENIUS Act reserve framework. BRSRV is. The competitive consequence is that Circle, Tether, and bank-issued PPSIs now have a credible, GENIUS-engineered wholesale product to plug into their reserve management, and the marginal cost of switching reserves into a BlackRock product is, structurally, lower than it has ever been.
 
 ### Banks and Money Market Fund Operators
 
@@ -224,7 +224,7 @@ BUIDL, launched in March 2024, was structured as a new fund with on-chain archit
 
 **Why is the OCC's 20% cap on tokenised reserves controversial?**
 
-The OCC's March 2026 proposal floated a potential 20% limit on how much of a stablecoin issuer's reserves could be held in tokenised form. BlackRock's comment letter argued that this would be "extraneous" to the OCC's supervisory objectives, because the risk profile of a reserve asset is driven by credit quality, duration, and liquidity: not by whether it is held or transferred on a distributed ledger. Operationally, the cap would constrain BUIDL's role as the primary reserve backing of products like Ethena's USDtb and Jupiter's JupUSD, both of which currently rely on BUIDL for more than 90% of their reserves. The OCC's final rule, due by January 2027, will determine whether the cap survives, is raised, or is dropped.
+The OCC's March 2026 proposal floated a potential 20% limit on how much of a stablecoin issuer's reserves could be held in tokenised form. BlackRock's comment letter argued that this would be "extraneous" to the OCC's supervisory objectives, because the risk profile of a reserve asset is driven by credit quality, duration, and liquidity, not by whether it is held or transferred on a distributed ledger. Operationally, the cap would constrain BUIDL's role as the primary reserve backing of products like Ethena's USDtb and Jupiter's JupUSD, both of which currently rely on BUIDL for more than 90% of their reserves. The OCC's final rule, due by January 2027, will determine whether the cap survives, is raised, or is dropped.
 
 **What does it mean that the BRSRV filing does not name the blockchains it will support?**
 

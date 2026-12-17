@@ -89,7 +89,7 @@ def inject_breadcrumbs(html: str) -> str:
     """Render a visible breadcrumb trail mirroring the page's 3-level
     ``BreadcrumbList`` JSON-LD (Home > Articles > Title), inserted
     directly above the H1 hero. Names and URLs come from the JSON-LD:
-    already localized by build_translations: so the visible UI can
+    already localized by build_translations, so the visible UI can
     never drift from the structured-data markup. Every page's
     BreadcrumbList items take their pretty URL first, articles or not
     (the 404 page named ``/404/index.html``)."""
@@ -125,7 +125,7 @@ def inject_anchor_links_and_toc(html: str) -> str:
     any ``.heading-anchor`` link inside <main>, the function no-ops.
     Without this guard, re-running the pass (e.g. when a stale ``public/``
     tree carries last build's HTML) compounds anchors on each H2 and
-    stacks N copies of the TOC: and because each rerun strips tags
+    stacks N copies of the TOC, and because each rerun strips tags
     rather than the prior anchor's "#" text content, the TOC labels
     accumulate trailing " # # # #" tokens that contaminate every entry.
     """
@@ -144,7 +144,7 @@ def inject_anchor_links_and_toc(html: str) -> str:
     # Track slugs already emitted on this page; append -2, -3… on
     # collision. Non-ASCII scripts (Arabic, Cyrillic, CJK) often
     # slugify to the same Latin fragment (e.g. "FHE", "2026") for
-    # multiple headings: without dedup, pa11y fails on duplicate ids.
+    # multiple headings, without dedup, pa11y fails on duplicate ids.
     # Every emitted id is recorded, suffixed ones included, so a suffix
     # never repeats a slug another heading produced on its own (a
     # Korean title slugifying to "ai-3" next to a third "ai").

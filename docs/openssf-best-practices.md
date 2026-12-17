@@ -18,7 +18,7 @@ badge ID to `README.md`; Scorecard picks it up from the API on its next run.
 | Repository | <https://github.com/sebastienrousseau/sebastienrousseau.github.io> |
 | Description | Research and open-source tooling on applied AI, ISO 20022 payments and post-quantum cryptography for financial services, published as a statically generated multilingual site. |
 | Programming languages | Python, Rust, JavaScript |
-| CPE | not applicable: not distributed software |
+| CPE | not applicable, not distributed software |
 
 ## Basics
 

@@ -244,7 +244,7 @@ def _isolated_tree(tmp_path: Path) -> Path:
     The session sandbox in conftest is shared by every test, so a builder that
     writes into it leaves that state for whatever runs next. These builders
     emit pages carrying inline JSON-LD whose sha256 tokens are stamped into
-    each page's CSP by a *later* postbuild pass: so their raw output is
+    each page's CSP by a *later* postbuild pass, so their raw output is
     legitimately CSP-incoherent until that pass runs. Writing it into the
     shared sandbox made test_csp_strict_passes fail with 6,862 defects: the
     exact order-dependence the sandbox exists to prevent, reintroduced.
@@ -403,8 +403,8 @@ def test_build_changelog_main_runs(monkeypatch, tmp_path):
 
 # ---------------------------------------------------------------------------
 # Audit / maintenance entry points. Same contract and isolation as the block
-# above; every one of these reads and writes only local files: no network,
-# no subprocess: so a main() call is safe inside a private tree.
+# above; every one of these reads and writes only local files (no network,
+# no subprocess) so a main() call is safe inside a private tree.
 #
 # Their argparse mains read sys.argv, which under pytest holds pytest's own
 # arguments, so argv is blanked as well.

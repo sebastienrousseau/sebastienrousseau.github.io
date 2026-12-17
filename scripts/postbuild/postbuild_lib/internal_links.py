@@ -445,7 +445,7 @@ def cluster_heading(lang: str) -> str:
 def _cluster_picks(
     page: Path, html: str, corpus: list[dict], public: Path, target: int
 ) -> tuple[list[dict], str] | None:
-    """The siblings to link, plus the page language: or None if not eligible."""
+    """The siblings to link, plus the page language, or None if not eligible."""
     stem = _page_stem(page, public)
     if not stem:
         return None

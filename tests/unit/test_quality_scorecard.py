@@ -4,7 +4,7 @@
 """The scorecard reports quality, so a wrong number here is worse than none.
 
 scripts/seo_and_audit/quality_scorecard.py had no test at all: 305 statements
-at 0% coverage: while producing the figures the project quotes about itself.
+at 0% coverage, while producing the figures the project quotes about itself.
 Its own header says "every figure below is measured, not asserted"; nothing
 checked that the measuring worked.
 

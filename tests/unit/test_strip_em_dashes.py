@@ -92,6 +92,12 @@ def test_an_aside_stops_at_a_break(gap: str, second: str) -> None:
     assert fix(f"a ~ b{gap}c ~ d") == f"a: b{gap}c{second} d"
 
 
+def test_a_fenced_block_keeps_asides_on_one_line_without_brackets() -> None:
+    text = "```mermaid\nA ~ one, two ~ end\nB --> C[x ~ y]\nD[p ~ q]\n```\nAfter ~ a, b ~ c."
+    want = "```mermaid\nA, one, two, end\nB --> C[x: y]\nD[p: q]\n```\nAfter (a, b) c."
+    assert fix(text) == want
+
+
 def test_in_code_only_a_comment_continues_an_aside() -> None:
     assert fix("# one ~ here\n# goes on ~ then.", code=True) == "# one, here\n# goes on, then."
     assert fix("# a ~ b\nx = 1  # c ~ d", code=True) == "# a: b\nx = 1  # c: d"
@@ -227,6 +233,21 @@ def test_patches_rewrite_the_pattern_as_english() -> None:
     )
     out = json.loads(sed.fix_file(Path("_data/i18n/fr/chrome_patches.json"), text + "\n") or "")
     assert out == {"_comment": "inline: portion", "patches": [["News: notes", "Infos : notes"]]}
+
+
+def test_a_json_escape_is_a_dash_in_data_only() -> None:
+    escaped = json.dumps({"_comment": f"a {E} b", "n": [1, {"x": f"c {E} d"}]}, indent=2) + "\n"
+    assert sed.count_in(Path("x.json"), escaped) == 2
+    assert sed.count_in(Path("x.py"), escaped) == 0
+    out = sed.fix_file(Path("x.json"), escaped)
+    assert out == json.dumps({"_comment": "a: b", "n": [1, {"x": "c: d"}]}, indent=2) + "\n"
+    compact = json.dumps({"k": f"a {E} b"})
+    assert sed.fix_file(Path("x.json"), compact) == '{"k": "a: b"}'
+
+
+def test_a_json_file_that_does_not_round_trip_is_left() -> None:
+    text = '{"k":   "a \\u2014 b"}\n'
+    assert sed.fix_file(Path("x.json"), text) is None
 
 
 def test_a_file_a_colon_would_break_gets_commas() -> None:

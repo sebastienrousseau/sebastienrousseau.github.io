@@ -448,7 +448,7 @@ def load_playlists(code: str) -> dict:
     """Load the /playlists/ copy catalogue for ``code``.
 
     Mirrors the structure of :func:`playlist_reference`, the English
-    source: with every prose string translated. Cards are keyed by
+    source, with every prose string translated. Cards are keyed by
     Spotify playlist id and lanes by lane key, so re-ordering the page
     never invalidates a translation. Playlist *names* are proper nouns
     and stay in the catalogue's source module, not here.

@@ -138,7 +138,7 @@ L'Article 50 est court, et il vaut la peine d'être concret sur ce qu'il exige r
 
 **Reconnaissance des émotions et catégorisation biométrique.** Les déployeurs doivent informer les personnes exposées au système. L'analyse de sentiment en centre de contact est le candidat évident, et elle est fréquemment achetée comme outil d'assurance qualité plutôt que comme système d'IA.
 
-**Hypertrucages et textes d'intérêt public.** Les déployeurs générant ou manipulant des images, des sons ou des vidéos constituant un hypertrucage doivent le divulguer. Les textes publiés pour informer le public sur des sujets d'intérêt public portent également un devoir de divulgation : qui atteint la communication d'entreprise et la publication de recherche plus profondément que la plupart des banques ne l'ont modélisé.
+**Hypertrucages et textes d'intérêt public.** Les déployeurs générant ou manipulant des images, des sons ou des vidéos constituant un hypertrucage doivent le divulguer. Les textes publiés pour informer le public sur des sujets d'intérêt public portent également un devoir de divulgation, qui atteint la communication d'entreprise et la publication de recherche plus profondément que la plupart des banques ne l'ont modélisé.
 
 ### Tableau 1 : Où chaque devoir atterrit réellement
 
@@ -148,7 +148,7 @@ L'Article 50 est court, et il vaut la peine d'être concret sur ce qu'il exige r
 | Marquage lisible par machine | Contenus marketing, courriers rédigés par IA | Marketing, opérations | Presque jamais |
 | Avis de reconnaissance des émotions | Analyse de sentiment en centre de contact | Opérations clients | Non |
 | Hypertrucages et textes d'intérêt public | Communication d'entreprise, recherche | Communication | Non |
-| Conformité haut risque (reportée) | Scoring de crédit, tarification assurance | Risque de modèle | Oui : et elle vient de bouger |
+| Conformité haut risque (reportée) | Scoring de crédit, tarification assurance | Risque de modèle | Oui, et elle vient de bouger |
 
 Le motif dans la colonne de droite est le constat. La seule obligation active aujourd'hui est celle pour laquelle personne n'est staffé.
 

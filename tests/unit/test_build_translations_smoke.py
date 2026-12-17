@@ -61,7 +61,7 @@ def test_build_translations_main_renders_all_active_locales(capsys):
 
 @SKIP_IF_NO_BUILD
 def test_build_translations_main_no_op_when_no_active_languages(monkeypatch, capsys):
-    """Pure-control-flow check: if no non-EN active locales are
+    """Pure-control-flow check, if no non-EN active locales are
     registered, main() reports and exits cleanly."""
     import _lang_registry as lr
     import build_translations

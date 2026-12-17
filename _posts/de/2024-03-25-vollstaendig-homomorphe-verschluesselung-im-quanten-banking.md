@@ -94,7 +94,7 @@ FHE bietet eine beeindruckende Schutzschicht gegen Bedrohungen durch Quantencomp
 
 Die Quantenresistenz von FHE beruht auf komplexen zugrunde liegenden mathematischen Problemen wie dem Shortest Vector Problem (SVP) und dem Closest Vector Problem (CVP). Diese Probleme gelten selbst für Quantencomputer als unlösbar und machen gitterbasiertes FHE zu einem idealen Kandidaten für die Post-Quanten-Kryptographie.
 
-Der Einsatz quantenresistenter Verschlüsselung wie FHE ist entscheidend: nicht nur zum Schutz finanzieller Vermögenswerte, sondern auch zum Erhalt des Kundenvertrauens im digitalen Zeitalter. Mit dem Fortschritt des Quantencomputings werden Finanzinstitute, die robuste Verschlüsselung priorisieren, besser aufgestellt sein, um künftige Herausforderungen und Chancen zu meistern.
+Der Einsatz quantenresistenter Verschlüsselung wie FHE ist entscheidend, nicht nur zum Schutz finanzieller Vermögenswerte, sondern auch zum Erhalt des Kundenvertrauens im digitalen Zeitalter. Mit dem Fortschritt des Quantencomputings werden Finanzinstitute, die robuste Verschlüsselung priorisieren, besser aufgestellt sein, um künftige Herausforderungen und Chancen zu meistern.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -132,7 +132,7 @@ Der Weg zur breiten Einführung von FHE hängt von der Standardisierung der Prot
 
 ### Regulierung und Compliance
 
-Aufsichtsbehörden spielen eine entscheidende Rolle bei der Einführung von FHE: mit sich entwickelnden Datenschutzgesetzen, die dessen Einsatz vorschreiben. Ein regulatorischer Impuls könnte als Katalysator für die umfassende Einführung von FHE in der gesamten Bank- und Finanzbranche dienen und gleichzeitig die Einhaltung von Datenschutzbestimmungen sicherstellen.
+Aufsichtsbehörden spielen eine entscheidende Rolle bei der Einführung von FHE, mit sich entwickelnden Datenschutzgesetzen, die dessen Einsatz vorschreiben. Ein regulatorischer Impuls könnte als Katalysator für die umfassende Einführung von FHE in der gesamten Bank- und Finanzbranche dienen und gleichzeitig die Einhaltung von Datenschutzbestimmungen sicherstellen.
 
 Das regulatorische Umfeld rund um Datenschutz und Datensicherheit spielt eine bedeutende Rolle bei der Einführung von FHE im Bankensektor. Strenge Vorschriften wie die Datenschutz-Grundverordnung (DSGVO) und der California Consumer Privacy Act (CCPA) schreiben robuste Datenschutzmaßnahmen vor und betonen das individuelle Recht auf Privatsphäre. FHE (mit seiner Fähigkeit, verschlüsselte Daten ohne Entschlüsselung zu verarbeiten) passt gut zur datenschutzorientierten Ausrichtung dieser Vorschriften. Mit zunehmender Strenge der Datenschutzgesetze bietet FHE eine überzeugende Lösung, die es Banken ermöglicht, erforderliche Berechnungen und Analysen durchzuführen und gleichzeitig Compliance-Anforderungen zu erfüllen.
 

@@ -3,8 +3,8 @@
 
 // PQC key-size estimator: vanilla ES module, no framework, no network.
 // Sources:
-//   FIPS 203 §4: ML-KEM parameter sets
-//   FIPS 204 §4: ML-DSA parameter sets
+//   FIPS 203 §4, ML-KEM parameter sets
+//   FIPS 204 §4, ML-DSA parameter sets
 //   NIST SP 800-57 Pt 1: classical equivalent strengths
 //   RFC 8446 §4.2.8: TLS 1.3 key-share record framing
 //
@@ -90,7 +90,7 @@ function calloutFor(use, pqc, classical) {
   if (pqcWire > TLS_HANDSHAKE_BUDGET / 2) {
     return {
       warn: true,
-      text: `Heads-up: combined PQC bytes (${fmt(pqcWire)}) exceed half the TLS record budget (${fmt(TLS_HANDSHAKE_BUDGET)}). ClientHello fragmentation across IP packets becomes likely: test for middlebox interop before deployment.`,
+      text: `Heads-up: combined PQC bytes (${fmt(pqcWire)}) exceed half the TLS record budget (${fmt(TLS_HANDSHAKE_BUDGET)}). ClientHello fragmentation across IP packets becomes likely, test for middlebox interop before deployment.`,
     };
   }
   if (pqcWire > classicalWire * 8) {

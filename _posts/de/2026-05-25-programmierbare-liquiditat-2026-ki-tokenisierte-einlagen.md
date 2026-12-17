@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>Treasury-Orchestrierung ist strategisch, keine Produktmeldung.</strong> Die Berichte von Standard Chartered, J.P. Morgan und Oliver Wyman aus 2026 konvergieren zu einem einheitlichen Bild des Betriebsmodells.</li>
   <li><strong>Das Designprinzip ist kontinuierliche Liquidität.</strong> Brachliegende Salden, Abwicklungsverzögerungen, FX-Float und Tagesendzyklen sind die Reibung, die die Orchestrierungsschicht eliminieren soll.</li>
-  <li><strong>Das Kontrollmodell muss in Echtzeit laufen.</strong> Entscheidungen zu Liquidität, Betrug, Compliance und operationellem Risiko müssen mit Workflow-Geschwindigkeit erfolgen: nicht retrospektiv anhand von Batch-Dateien.</li>
+  <li><strong>Das Kontrollmodell muss in Echtzeit laufen.</strong> Entscheidungen zu Liquidität, Betrug, Compliance und operationellem Risiko müssen mit Workflow-Geschwindigkeit erfolgen, nicht retrospektiv anhand von Batch-Dateien.</li>
   <li><strong>Datenqualität wird zum kommerziellen Vorteil.</strong> Strukturierte ISO-20022-Daten, Transaktionskontext, Identitätssignale und Audit-Logs sind das Substrat, für das Unternehmen einen Aufpreis zahlen.</li>
   <li><strong>Fragmentierung ist der Feind.</strong> Isolierte Pilotprojekte je Rail / Token / KI-Anwendungsfall schaffen das operationelle Risiko des kommenden Jahrzehnts: nur Orchestrierung mit messbarer Ökonomie gewinnt.</li>
 </ul>
@@ -106,7 +106,7 @@ Programmierbare Liquidität verbindet 2026 KI-Prognose, tokenisierte Einlagen, E
 
 > **Executive Summary / Kernpunkte**
 >
-> - **Treasury-Orchestrierung ist jetzt strategisch.** Das Thema ist an Betriebsmodell, Resilienz, Kundennutzen und regulatorischen Nachweis gebunden: nicht an einen einzelnen Produkt-Launch ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")).
+> - **Treasury-Orchestrierung ist jetzt strategisch.** Das Thema ist an Betriebsmodell, Resilienz, Kundennutzen und regulatorischen Nachweis gebunden, nicht an einen einzelnen Produkt-Launch ([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")).
 > - **Das Designprinzip ist kontinuierliche Liquidität.** Banken brauchen eine Architektur, die Policy, Produkt, Daten, Rail-Auswahl, Risikokontrollen und messbare Ökonomie verbindet ([J.P. Morgan](https://www.jpmorgan.com/insights/payments/trends-innovation/payments-outlook-trends-2026 "Payments Outlook: Five Trends Powering Payments in 2026")).
 > - **Das Kontrollmodell muss in Echtzeit laufen.** Entscheidungen zu Betrug, Liquidität, Compliance, Abwicklung und operationellem Risiko müssen mit Workflow-Geschwindigkeit erfolgen, nicht nach dem Ereignis.
 > - **Datenqualität wird zum kommerziellen Vorteil.** Strukturierte Daten, Transaktionskontext, Audit-Logs und Identitätssignale werden zum Substrat für Automatisierung und kundenseitige Produkte.

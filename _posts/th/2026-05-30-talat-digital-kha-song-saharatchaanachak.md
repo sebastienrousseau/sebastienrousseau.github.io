@@ -96,8 +96,8 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>ผู้ประสานงานคือผู้ประสานงาน ไม่ใช่ผู้ทำหน้าที่เชิงพิธี</strong> ภารกิจคือการจัดวาง HM Treasury, FCA, Bank of England และซิตี้ของลอนดอนให้อยู่บนโมเดลการดำเนินงานตลาดดิจิทัลเดียวกัน: การฟื้นฟู RTGS และ DSS อยู่บนแผนภูมิเดียวกัน</li>
   <li><strong>gilt มาก่อนเพราะเป็นสินทรัพย์ที่ยากที่สุดในการทำให้ถูกต้อง</strong> HQLA บน DLT ที่ชำระแบบอะตอมเทียบกับเงินสดแบบโทเคน พิสูจน์สแต็คทั้งหมดบนกองหลักประกันที่ลึกที่สุดในสกุลปอนด์สเตอร์ลิง</li>
-  <li><strong>repo ภายในวันคือผลตอบแทนทันที</strong> repo อะตอม T+0 ของ gilt ที่ถูกโทเคนปลดปล่อยทุนที่ปัจจุบันแช่อยู่นิ่งเป็นบัฟเฟอร์สภาพคล่องในวันเดียวกัน: จุดเบสิสที่เข้าสู่ ROE โดยตรง</li>
-  <li><strong>สถาปัตยกรรมเหนือกว่าโครงการนำร่อง</strong> RLN, Canton, DLT ของธนาคารเอกชน, RTGS และเงินธนาคารพาณิชย์แบบโทเคน: ธนาคารต้องการชั้นการประสานงานที่กำหนดเส้นทางข้ามทุกระบบเหล่านั้น ไม่ใช่เครือข่ายแบบยืนเดี่ยวอีกหนึ่งเครือข่าย</li>
+  <li><strong>repo ภายในวันคือผลตอบแทนทันที</strong> repo อะตอม T+0 ของ gilt ที่ถูกโทเคนปลดปล่อยทุนที่ปัจจุบันแช่อยู่นิ่งเป็นบัฟเฟอร์สภาพคล่องในวันเดียวกัน (จุดเบสิสที่เข้าสู่ ROE โดยตรง</li>
+  <li><strong>สถาปัตยกรรมเหนือกว่าโครงการนำร่อง</strong> RLN, Canton, DLT ของธนาคารเอกชน, RTGS และเงินธนาคารพาณิชย์แบบโทเคน) ธนาคารต้องการชั้นการประสานงานที่กำหนดเส้นทางข้ามทุกระบบเหล่านั้น ไม่ใช่เครือข่ายแบบยืนเดี่ยวอีกหนึ่งเครือข่าย</li>
 </ul>
 <p class="post-lead-related"><strong>อ่านเพิ่มเติม:</strong> <a href="https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026">สินทรัพย์ดิจิทัลในปี 2026: การเปลี่ยนผ่านโครงสร้างพื้นฐานที่ธนาคารชะลอไม่ได้</a>, <a href="https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026">สภาพคล่องที่โปรแกรมได้ในปี 2026: AI, เงินฝากแบบโทเคน และการประสานงานคลังแบบเรียลไทม์</a>, <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">แผน UK Payments Forward Plan ปี 2026: สเตเบิลคอยน์ open banking เงินฝากแบบโทเคน และการชำระเงินแบบเอเจนต์</a>.</p>
 </aside>

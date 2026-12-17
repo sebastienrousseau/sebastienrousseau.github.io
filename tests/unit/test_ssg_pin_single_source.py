@@ -60,7 +60,7 @@ def test_every_workflow_builds_with_the_ci_pin() -> None:
 
 def test_mise_tracks_the_same_policy_as_ci() -> None:
     """mise.toml decides which ssg a *developer* build uses. When it and CI
-    disagree, local output silently stops matching CI: which is exactly how
+    disagree, local output silently stops matching CI, which is exactly how
     a 14,045-page tree got measured as if it were production's 6,856."""
     mise = (ROOT / "mise.toml").read_text(encoding="utf-8")
     m = re.search(r'^"cargo:ssg"\s*=\s*"([^"]+)"', mise, re.MULTILINE)

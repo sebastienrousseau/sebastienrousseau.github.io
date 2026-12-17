@@ -105,7 +105,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>En bref.</strong> En 2026, la banque de financement et d'investissement se juge à son comportement always-on pendant un événement cyber. Coffres de reprise cyber, rails de repli ISO 20022 sur RTGS, instantanés et tokenisés, et contrôles de trésorerie quantum-safe figurent désormais sur un seul schéma opérationnel : et le conseil le signe.</p>
+<p class="post-lead-tldr"><strong>En bref.</strong> En 2026, la banque de financement et d'investissement se juge à son comportement always-on pendant un événement cyber. Coffres de reprise cyber, rails de repli ISO 20022 sur RTGS, instantanés et tokenisés, et contrôles de trésorerie quantum-safe figurent désormais sur un seul schéma opérationnel, et le conseil le signe.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Le plan de reprise est retiré.</strong> Les articles 5 et 6 de DORA exigent un service continu, pas des fenêtres de restauration.</li>
@@ -127,7 +127,7 @@ Le plan de reprise n'organise plus la pensée. L'[article 5 de DORA](https://eur
 
 Le glissement de vocabulaire compte. « Restaurer le service » suppose que le service s'est arrêté. L'always-on suppose que la dégradation est détectée, contenue et contournée sans que le flux client ne s'arrête. C'est le standard qu'imposent conjointement les [attentes de la PRA britannique SS1/21 « Operational Resilience »](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21 Operational resilience") et DORA, et c'est le seul qu'une trésorerie CIB en 2026 peut crédiblement présenter à un client corporate Fortune 100.
 
-## 02. FHE, QKD et PQC comme primitives de résilience : pas seulement des contrôles de confidentialité
+## 02. FHE, QKD et PQC comme primitives de résilience, pas seulement des contrôles de confidentialité
 
 La cryptographie fait désormais partie de la pile de résilience, pas d'un projet de sécurité parallèle. Trois primitives comptent.
 

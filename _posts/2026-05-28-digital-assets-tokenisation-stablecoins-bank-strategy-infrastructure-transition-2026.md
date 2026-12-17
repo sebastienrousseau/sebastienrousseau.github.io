@@ -52,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Digital assets are a settlement, custody, and balance-sheet architecture question. Stablecoins, tokenised deposits, and RWA tokenisation demand infrastructure design: not pilot proliferation."
+item_description: "Digital assets are a settlement, custody, and balance-sheet architecture question. Stablecoins, tokenised deposits, and RWA tokenisation demand infrastructure design, not pilot proliferation."
 item_guid: "https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-digital-assets-tokenisation-stablecoins-bank-strategy-infrastructure-transition-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -174,9 +174,9 @@ Digital assets are no longer an innovation bet. They are a settlement, custody, 
 
 > **Executive Summary / Key Takeaways**
 >
-> - **Digital assets are an infrastructure transition, not an innovation theme.** Crypto is a ~$3 trillion asset class, stablecoins have reached ~$300 billion, and tokenised real-world assets grew roughly 300% in 2025. The BCG flagship report published in May 2026 frames this as a strategic, governance, and balance-sheet question for every bank board: not a fintech curiosity ([BCG, The Future of Digital Assets, May 2026](https://www.bcg.com "BCG")).
+> - **Digital assets are an infrastructure transition, not an innovation theme.** Crypto is a ~$3 trillion asset class, stablecoins have reached ~$300 billion, and tokenised real-world assets grew roughly 300% in 2025. The BCG flagship report published in May 2026 frames this as a strategic, governance, and balance-sheet question for every bank board, not a fintech curiosity ([BCG, The Future of Digital Assets, May 2026](https://www.bcg.com "BCG")).
 > - **The biggest structural risk is not a single product.** It is losing the client interface, balance-sheet relevance, and control of critical settlement infrastructure to non-bank platforms. In BCG's rapid digital expansion scenario, banks could face ~10% smaller balance sheets, ~14% lower revenues, and ~30% lower profits by 2035 versus a no-digital-asset baseline.
-> - **The biggest structural opportunity is equally clear.** Trading businesses could see up to ~4% RoE uplift, asset managers could unlock 15%–30% revenue growth, and retail and corporate banking could each capture hundreds of millions in annual incremental revenue: if banks design wallets, custody, tokenised funds, and programmable treasury services into their operating models now.
+> - **The biggest structural opportunity is equally clear.** Trading businesses could see up to ~4% RoE uplift, asset managers could unlock 15%–30% revenue growth, and retail and corporate banking could each capture hundreds of millions in annual incremental revenue, if banks design wallets, custody, tokenised funds, and programmable treasury services into their operating models now.
 > - **The winning model is orchestration.** The institution that can route across stablecoins, tokenised deposits, CBDCs, and legacy rails (with bank-grade custody, embedded compliance, and multi-chain architecture) will shape the next settlement stack. The institution that waits will connect to someone else's ([Sebastien Rousseau, Stablecoins vs Tokenised Deposits](https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026 "Stablecoins vs Tokenised Deposits in 2026")).
 >
 ---
@@ -199,7 +199,7 @@ BCG separates digital assets into three categories that look similar from the ou
 
 Digital money (privately issued stablecoins, bank-issued tokenised deposits, and central bank digital currencies) sits closest to the core of the financial system. The architecture question is which form of digital money serves which settlement use case, and how a bank protects its deposit franchise while capturing the benefits of programmable settlement.
 
-Stablecoins are the dominant form today. Roughly 65% of the ~$300 billion outstanding is tied to crypto trading and DeFi activity, about 25% serves as store-of-value demand (primarily dollar exposure in emerging markets), and only around 10% is linked to real-economy payments: but that segment is growing fast. The BCG analysis estimates that real bilateral stablecoin payments for goods and services reached $350–550 billion in 2025, with B2B the largest segment at roughly 40%.
+Stablecoins are the dominant form today. Roughly 65% of the ~$300 billion outstanding is tied to crypto trading and DeFi activity, about 25% serves as store-of-value demand (primarily dollar exposure in emerging markets), and only around 10% is linked to real-economy payments, but that segment is growing fast. The BCG analysis estimates that real bilateral stablecoin payments for goods and services reached $350–550 billion in 2025, with B2B the largest segment at roughly 40%.
 
 The deposit-flight discussion is real but bounded. BCG argues that absent a fundamental monetary regime change (stablecoins becoming legal tender, paying interest, and being insured) roughly 15% of global M2 money supply (about $9 trillion at 2025 levels) represents a natural upper limit for stablecoin adoption, constrained by yield dynamics, credit-system feedback, and institutional structure.
 
@@ -258,7 +258,7 @@ Rules will evolve. Configurable controls, auditability, clean migration paths, a
 
 ### Keep the Control Plane In-House
 
-Policy, key management, contract governance, limits, evidence, and incident response belong inside the bank. Partner for production engines, network connectivity, and standardised tooling where network effects or specialist capabilities matter. Buy selectively when speed, licenses, talent, or distribution are more valuable than building from scratch: but only if integration into the bank's control model is realistic.
+Policy, key management, contract governance, limits, evidence, and incident response belong inside the bank. Partner for production engines, network connectivity, and standardised tooling where network effects or specialist capabilities matter. Buy selectively when speed, licenses, talent, or distribution are more valuable than building from scratch, but only if integration into the bank's control model is realistic.
 
 This is the same build-partner-buy discipline that applies to payments orchestration, cloud infrastructure, and AI model governance. The principle is consistent: own what differentiates, partner for what standardises, buy for what accelerates.
 
@@ -280,7 +280,7 @@ BCG argues that custody should be elevated to the same level of scrutiny as syst
 
 ### Smart Contracts Must Be Governed Like High-Risk Models
 
-Smart contracts encode assumptions, thresholds, and behaviours that determine outcomes automatically and at scale. Coding errors, parameter miscalibration, or unanticipated interactions between contracts produce systematic effects comparable to model risk: without the buffers traditionally provided by human review. In 2025, malicious approval exploits accounted for approximately $1.5 billion in losses. BCG recommends pre-deployment validation, continuous monitoring, controlled change management, and technically enforceable escalation and intervention authority: integrated into the broader risk framework.
+Smart contracts encode assumptions, thresholds, and behaviours that determine outcomes automatically and at scale. Coding errors, parameter miscalibration, or unanticipated interactions between contracts produce systematic effects comparable to model risk, without the buffers traditionally provided by human review. In 2025, malicious approval exploits accounted for approximately $1.5 billion in losses. BCG recommends pre-deployment validation, continuous monitoring, controlled change management, and technically enforceable escalation and intervention authority: integrated into the broader risk framework.
 
 ## Regulation: Converging Intent, Diverging Architecture
 
@@ -348,7 +348,7 @@ A secure client wallet and a ledger-agnostic control plane: key management, poli
 
 **How does this connect to existing compliance obligations?**
 
-Digital asset controls should be designed as an extension of the same architecture that supports DORA operational resilience, EU AI Act transparency, and data sovereignty: not as a parallel programme. The same evidence-production discipline, the same audit-readiness standard, the same governance model.
+Digital asset controls should be designed as an extension of the same architecture that supports DORA operational resilience, EU AI Act transparency, and data sovereignty, not as a parallel programme. The same evidence-production discipline, the same audit-readiness standard, the same governance model.
 
 **How should success be measured?**
 

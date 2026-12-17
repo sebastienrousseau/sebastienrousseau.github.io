@@ -108,7 +108,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> The cryptographic envelopes that carry SWIFT MT and ISO 20022 payments were sized for RSA-2048 and ECC. NIST's standardised post-quantum algorithms, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), produce public keys and signatures up to twenty times larger. Retrofitting those payloads into legacy rails causes packet fragmentation, HSM exhaustion, and latency tails that operations teams cannot absorb. Harvest-now-decrypt-later removes the option to wait. The defensible architectural choice in 2026 is replacement on crypto-agile rails, not patching.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL is a 2026 loss, not a 2035 risk.</strong> Encrypted payment traffic captured today decrypts the day a cryptanalytically relevant quantum computer arrives: and the regulatory clock is already running.</li>
+  <li><strong>HNDL is a 2026 loss, not a 2035 risk.</strong> Encrypted payment traffic captured today decrypts the day a cryptanalytically relevant quantum computer arrives, and the regulatory clock is already running.</li>
   <li><strong>The size problem breaks legacy rails.</strong> ML-KEM-768 public keys are 1,184 bytes; ML-DSA-65 signatures are 3,309 bytes. SWIFT MT and many ISO 20022 implementations were never sized for that.</li>
   <li><strong>Retrofit has a shelf life of months, not years.</strong> Patching RSA out of in-flight rails buys time for a replacement programme: it is not the replacement.</li>
   <li><strong>Crypto-agility is the only durable design property.</strong> Algorithm choice must be a configuration parameter, not a load-bearing assumption.</li>

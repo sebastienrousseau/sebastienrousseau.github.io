@@ -829,7 +829,7 @@ def page_layout() -> str:
 
 
 # /projects/ hero: the rotating animated title IS the page H1 (no duplicate
-# block in the body). Static layout markup: not a {{var}}, so unaffected by
+# block in the body). Static layout markup, not a {{var}}, so unaffected by
 # template escaping. The last word repeats so the CSS loop resets seamlessly.
 PROJECT_HERO_MAIN = """    <section class="ap-hero">
       <h1 class="rotating-title" aria-label="Open source for banks, financial institutions, enterprise and small business.">

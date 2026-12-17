@@ -189,7 +189,7 @@ Le Dr Intallura a soutenu que l'approche attentiste répandue parmi les institut
 
 - **Le ROI à court terme est réel.** Lors de tests empiriques, HSBC a surpassé des modèles actuellement en production, raccordé les travaux quantiques à d'autres pans du métier, utilisé le quantique pour approfondir ses relations avec certains de ses plus grands clients, et attiré de nouvelles affaires significatives au sein de **HSBC Innovation Banking**.
 - **Le quantique est une courbe d'adoption abrupte.** Bâtir les capacités, fixer la stratégie, sécuriser le financement et conduire des cycles d'expérimentation au sein d'une organisation lourdement régulée n'est pas un court chantier. Les processus doivent être systématiquement testés et adaptés à la technologie.
-- **Le quantique est un écosystème.** Aucun acteur seul n'y parvient. Chaque article de recherche, POC et pilote exécuté par HSBC l'a été en étroite collaboration avec un fournisseur quantique : et, dans certains cas, la collaboration s'étend au monde académique, aux régulateurs et aux pouvoirs publics.
+- **Le quantique est un écosystème.** Aucun acteur seul n'y parvient. Chaque article de recherche, POC et pilote exécuté par HSBC l'a été en étroite collaboration avec un fournisseur quantique, et, dans certains cas, la collaboration s'étend au monde académique, aux régulateurs et aux pouvoirs publics.
 
 **Directive de clôture au conseil :** *« La capacité dont vous aurez besoin au jour 1 de la tolérance aux fautes est la capacité que vous bâtissez maintenant. »*
 

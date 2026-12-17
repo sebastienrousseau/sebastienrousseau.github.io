@@ -119,9 +119,9 @@ C'est la thèse silencieuse au cœur de chaque balayage d'horizon : **l'anticipa
 On ne peut prévoir quel scénario se réalisera. On *peut* s'instrumenter pour les signaux précoces que chaque vecteur émet et pré-autoriser la réponse. Quatre mesures transforment un balayage d'horizon d'un exercice de lecture en une capacité opérationnelle.
 
 1. **Nommer les signaux, par vecteur.** Pour chaque vecteur, définir les indicateurs avancés concrets que vous surveillerez : une hausse des transactions authentifiées mais anormales ((in)sécurité synthétique), des sessions agentiques agissant hors des paramètres attendus (intelligence personnalisée), ou une finalité de règlement dépendant du code de contrat d'un tiers (finance programmable). Un signal que vous n'avez pas nommé à l'avance est un signal que vous rationaliserez sur le moment.
-2. **Fixer le déclencheur d'escalade avant l'événement.** Décidez, dès maintenant, quel mouvement de chaque signal force une décision : et qui en est propriétaire. Le mode de défaillance n'est pas de manquer le signal ; c'est de le voir sans seuil pré-convenu qui contraigne à l'action.
+2. **Fixer le déclencheur d'escalade avant l'événement.** Décidez, dès maintenant, quel mouvement de chaque signal force une décision, et qui en est propriétaire. Le mode de défaillance n'est pas de manquer le signal ; c'est de le voir sans seuil pré-convenu qui contraigne à l'action.
 3. **Pré-autoriser le confinement.** La réponse à un risque émergent à évolution rapide ne peut attendre la réunion d'un comité. Répétez les disjoncteurs (suspendre un canal agentique, resserrer une porte d'authentification, arrêter le règlement sur un rail suspect) et pré-autorisez-les pour qu'ils se déclenchent à la vitesse machine.
-4. **Documenter la lecture.** Consignez ce que vous avez surveillé, ce qui a bougé, ce que vous avez décidé et pourquoi. Lorsqu'un superviseur demande comment vous avez anticipé un risque, la réponse défendable est une piste de lecture documentée : pas un récit rétrospectif. C'est là que le balayage d'horizon devient une gouvernance auditable.
+4. **Documenter la lecture.** Consignez ce que vous avez surveillé, ce qui a bougé, ce que vous avez décidé et pourquoi. Lorsqu'un superviseur demande comment vous avez anticipé un risque, la réponse défendable est une piste de lecture documentée, pas un récit rétrospectif. C'est là que le balayage d'horizon devient une gouvernance auditable.
 
 Le fil conducteur : le risque technologique émergent ne se gère pas en adoptant moins de technologie, ni en prédisant l'avenir. Il se gère en rendant l'anticipation *reproductible et prouvée*.
 
@@ -142,7 +142,7 @@ La technologie émergente a toujours été cadrée comme une question d'adoption
 ## Foire aux questions
 
 **Est-ce une prédiction de ce qui va se passer ?**
-Non. Comme les balayages d'horizon dont il s'inspire, ceci est une lecture de combinaisons *plausibles* et des signaux précoces qu'elles émettent : pas une prévision. Sa valeur est la préparation, pas la prophétie : nommer les signaux et pré-autoriser la réponse pour qu'une banque n'improvise pas quand l'un d'eux bouge.
+Non. Comme les balayages d'horizon dont il s'inspire, ceci est une lecture de combinaisons *plausibles* et des signaux précoces qu'elles émettent, pas une prévision. Sa valeur est la préparation, pas la prophétie : nommer les signaux et pré-autoriser la réponse pour qu'une banque n'improvise pas quand l'un d'eux bouge.
 
 **Pourquoi traiter les trois vecteurs ensemble plutôt que séparément ?**
 Parce que leur risque réside dans la combinaison. L'intelligence personnalisée aiguise les attaques synthétiques ; l'identité synthétique abuse des rails programmables ; les rails programmables donnent aux systèmes agentiques une portée autonome et irréversible. Les gérer en silos manque l'amplification qui les rend systémiques.

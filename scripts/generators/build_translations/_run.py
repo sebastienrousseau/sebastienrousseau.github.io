@@ -67,7 +67,7 @@ def _render_one_lang(code: str) -> int:
     # emits the paged listing with locale-translated cards and (since the
     # listing-body catalogue landed) localised filter chrome. This pass used
     # to overwrite that page with its own hub, whose substitution targeted a
-    # `<section class="newsroom">` the listing no longer emits: so the
+    # `<section class="newsroom">` the listing no longer emits, so the
     # substitution silently no-opped and wrote the ENGLISH listing body back
     # over a correctly localised page, on all 34 locales.
 

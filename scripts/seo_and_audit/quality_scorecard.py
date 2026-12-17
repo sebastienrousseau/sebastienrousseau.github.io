@@ -201,7 +201,7 @@ def _internal_link_counts(ps: list[Path]) -> tuple[list[int], list[int]]:
 
     Reported separately on purpose. A single median over all dated pages hides
     the shape completely: English articles sit at 16, locale copies at 0, and
-    the combined median is 0: which reads as "no internal linking anywhere"
+    the combined median is 0, which reads as "no internal linking anywhere"
     when the truth is "internal linking on 2.9% of them".
     """
     english: list[int] = []
@@ -320,7 +320,7 @@ def _unverified_wcag_criteria(crit: list[dict]) -> tuple[int, str]:
     by the Pa11y sweep: a real browser with axe-core across 3,697 pages in
     light and forced-dark. `not-applicable` ones have nothing to apply to. The
     two genuinely manual criteria are decided by
-    tests/validation/test_wcag_manual_criteria.py, which is a build gate: if
+    tests/validation/test_wcag_manual_criteria.py, which is a build gate, if
     it fails they revert to unverified and this count rises.
     """
     runtime_ok = (PUBLIC / "accessibility-report.json").is_file()
@@ -413,7 +413,7 @@ def measure_ops(cat: Category) -> None:
         cat.metrics[1].value = "verify_deploy.py" in text
         cat.metrics[2].value = "include-hidden-files: true" in text
         # Coverage, not a count. This used to be `text.count("timeout-minutes:")`
-        # scored against a threshold of 8: with 7 jobs in the workflow, all
+        # scored against a threshold of 8, with 7 jobs in the workflow, all
         # 7 of them bounded, a perfect result could never reach full marks.
         # That is a defect in the measurement, not in the repo: the property
         # worth having is "no job can hang indefinitely", which is a ratio.

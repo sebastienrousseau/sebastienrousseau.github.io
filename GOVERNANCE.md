@@ -22,7 +22,7 @@ Decisions are made in the open:
   push. Branch protection enforces this.
 - Design decisions with long-term consequences are recorded as numbered
   Architecture Decision Records under [`docs/adr/`](docs/adr/).
-  An ADR states the context, the decision, and the consequences: including the
+  An ADR states the context, the decision, and the consequences, including the
   ones that turned out badly.
 - Disagreement is resolved in the pull request or issue thread. If consensus is
   not reached, the maintainer decides and records why.
@@ -81,9 +81,9 @@ What reduces the damage if that person disappears:
   commit history record *why* things are the way they are, not just what they
   are. A successor does not have to reverse-engineer intent.
 - **The gates encode the standards.** Someone taking over does not need to know
-  the maintainer's preferences: the CI gate set, linting, a `mypy --strict`
+  the maintainer's preferences: the CI gate set (linting, a `mypy --strict`
   tier, a complexity ceiling, 100% coverage on the core library packages, and
-  the build-time validation gates: will reject a change that violates them.
+  the build-time validation gates) will reject a change that violates them.
 
 What is *not* mitigated: only the maintainer can currently merge to `main`,
 publish a release, or receive a private vulnerability report. Recruiting a

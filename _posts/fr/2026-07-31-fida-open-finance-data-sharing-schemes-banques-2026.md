@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Aucune conformité unilatérale n'est possible.</strong> Un dispositif de partage de données financières est un accord-cadre multipartite couvrant les normes, les exigences d'interface, la répartition de la responsabilité et le règlement des différends. L'adhésion est la voie de conformité.</li>
   <li><strong>L'accès aux données acquiert un prix.</strong> Contrairement à l'accès gratuit aux comptes de paiement sous PSD2, la proposition autorise les détenteurs de données à percevoir une rémunération raisonnable liée au coût de mise à disposition des données. C'est une capacité de tarification dont la plupart des banques ne disposent pas.</li>
-  <li><strong>Le périmètre atteint les produits rentables.</strong> Crédits immobiliers, prêts, épargne, investissements, crypto-actifs, retraites et assurance non-vie : pas seulement le compte courant.</li>
+  <li><strong>Le périmètre atteint les produits rentables.</strong> Crédits immobiliers, prêts, épargne, investissements, crypto-actifs, retraites et assurance non-vie, pas seulement le compte courant.</li>
   <li><strong>Le texte n'est pas définitif, et c'est précisément l'enjeu.</strong> FiDA a failli être abandonné début 2025 et a survécu. Le texte reste en trilogue, et les règlements intérieurs des dispositifs se rédigent en parallèle, par ceux qui se présentent.</li>
 </ul>
 <p class="post-lead-related"><strong>À lire également :</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">The UK Payments Forward Plan in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 After Migration: Turning Payment Data into Banking Products</a>.</p>
@@ -154,7 +154,7 @@ C'est le volet le plus sous-doté du programme FiDA moyen. Les établissements o
 
 PSD2 obligeait les banques à céder gratuitement l'accès aux comptes de paiement. La proposition FiDA adopte une position différente : les détenteurs de données pourraient demander une **rémunération raisonnable** aux utilisateurs de données, liée au coût de mise à disposition, selon une méthodologie objective, transparente et non discriminatoire.
 
-Ce seul changement convertit une obligation en quelque chose qui se rapproche d'une ligne de produits régulée : et il exige une capacité dont la plupart des banques n'ont jamais eu besoin.
+Ce seul changement convertit une obligation en quelque chose qui se rapproche d'une ligne de produits régulée, et il exige une capacité dont la plupart des banques n'ont jamais eu besoin.
 
 ### Tableau 2 : ce à quoi une position de rémunération défendable doit répondre
 
@@ -207,7 +207,7 @@ Un accord-cadre entre détenteurs de données, utilisateurs de données et repr�
 Les éléments dont toute version aura besoin : la résolution d'identité client à travers les silos produits, la normalisation des données produits historiques vers une norme externe, et un registre durable des autorisations sous le tableau de bord. Aucun ne dépend de l'issue du périmètre ou du calendrier, et tous trois ont de longs délais de construction.
 
 **Faut-il résister à FiDA ou s'y engager ?**  
-Résister à une proposition qui a déjà survécu à une tentative de retrait est un mauvais emploi de la fenêtre restante. La question plus productive est de savoir si votre établissement est un détenteur net ou un utilisateur net de données sur les segments qui vous intéressent : car cela détermine si vous voulez une méthodologie de rémunération haute ou basse, et cet arbitrage se règle dans le dispositif, pas à Bruxelles.
+Résister à une proposition qui a déjà survécu à une tentative de retrait est un mauvais emploi de la fenêtre restante. La question plus productive est de savoir si votre établissement est un détenteur net ou un utilisateur net de données sur les segments qui vous intéressent, car cela détermine si vous voulez une méthodologie de rémunération haute ou basse, et cet arbitrage se règle dans le dispositif, pas à Bruxelles.
 
 ## Références
 

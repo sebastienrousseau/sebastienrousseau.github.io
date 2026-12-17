@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "July 8, 2026"
-description: "ISO 20022 and Swift's CBPR+ gave cross-border payments a harmonised global language: but not a global map for how corporates use it. How to extend harmonisation from what a payment says to how a corporate uses it, on the rails that already exist."
+description: "ISO 20022 and Swift's CBPR+ gave cross-border payments a harmonised global language, but not a global map for how corporates use it. How to extend harmonisation from what a payment says to how a corporate uses it, on the rails that already exist."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Building a Global Corporate Standard on ISO 20022 and Swift"
 short_name: "sebastienrousseau"
-subtitle: "ISO 20022 and Swift's CBPR+ have harmonised what a cross-border payment must say. They have not standardised how a corporate uses it. From the settled data layer to the missing interface and behaviour layers: and how banks can build a global corporate standard on the rails they already have, without a new committee."
+subtitle: "ISO 20022 and Swift's CBPR+ have harmonised what a cross-border payment must say. They have not standardised how a corporate uses it. From the settled data layer to the missing interface and behaviour layers, and how banks can build a global corporate standard on the rails they already have, without a new committee."
 tags: "ISO 20022, SWIFT, CBPR+, corporate banking, CPMI, CGI-MP, cross-border payments, APIs, OpenAPI, FAPI, structured address, treasury, transaction banking, standards, G20 payments"
 theme-color: "0, 83, 191"
 title: "From Messages to Map: Building a Global Corporate Standard on ISO 20022 and Swift"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-07-08-global-corporate-standard-i
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "ISO 20022 and Swift's CBPR+ gave cross-border payments a harmonised global language: but not a global map for how corporates use it. How to extend harmonisation from what a payment says to how a corporate uses it."
+item_description: "ISO 20022 and Swift's CBPR+ gave cross-border payments a harmonised global language, but not a global map for how corporates use it. How to extend harmonisation from what a payment says to how a corporate uses it."
 item_guid: "https://sebastienrousseau.com/2026-07-08-global-corporate-standard-iso-20022-swift-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-07-08-global-corporate-standard-iso-20022-swift-2026/rss.xml"
 item_pub_date: "Wed, 08 Jul 2026 07:07:07 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "ISO 20022 and Swift harmonised what a payment must say: not how a corporate uses it. Building a global corporate standard on the rails that already exist."
+twitter_description: "ISO 20022 and Swift harmonised what a payment must say, not how a corporate uses it. Building a global corporate standard on the rails that already exist."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -149,12 +149,12 @@ So the building blocks exist. Corporates have a clear view of the benefits; bank
 
 The distinction sounds subtle, but it is the difference between a dictionary and a transport system. ISO 20022 and CPMI tell you the words and grammar that must travel end-to-end. They do not tell you:
 
-- Whether the corporate reaches those messages via files, portals, host-to-host pipes, or APIs: or which of those is treated as first class.
+- Whether the corporate reaches those messages via files, portals, host-to-host pipes, or APIs, or which of those is treated as first class.
 - How those channels authenticate clients: proprietary certificates, manual whitelists, or modern OAuth2/mTLS profiles.
 - What non-functional behaviour the corporate can assume: latency budgets, availability, cut-off enforcement, and STP expectations.
 - How errors are signalled and what retry patterns are safe: especially once automation and agents are acting against those channels.
 
-That gap matters more now than it did in 2015. Then, the integrator was a human and the horizon was a handful of banks per corporate. Today, large corporates and their platforms expect real-time visibility, straight-through initiation, and machine-driven reconciliation across dozens of counterparties: and, increasingly, across APIs rather than flat files. ISO 20022 has given them richer data. It has not, by itself, given them a predictable interface.
+That gap matters more now than it did in 2015. Then, the integrator was a human and the horizon was a handful of banks per corporate. Today, large corporates and their platforms expect real-time visibility, straight-through initiation, and machine-driven reconciliation across dozens of counterparties, and, increasingly, across APIs rather than flat files. ISO 20022 has given them richer data. It has not, by itself, given them a predictable interface.
 
 A credible **global corporate standard** needs to sit explicitly on top of the ISO 20022 and CBPR+ baseline, using the same harmonised messages, and answer three questions: through which interfaces, under which security patterns, and with what behavioural guarantees can a corporate reliably use those messages across banks?
 
@@ -169,7 +169,7 @@ First, banks and corporates should commit to treating the CPMI harmonised data r
 That means:
 
 - Using harmonised ISO 20022 messages (pain, pacs, camt) for cross-border payments and cash reporting, with structured and hybrid addresses aligned to CBPR+ and the November 2026 requirements.
-- Avoiding bespoke extensions unless absolutely necessary: and, when they are, documenting them in MyStandards so they can be discovered and reused rather than proliferated in the dark.
+- Avoiding bespoke extensions unless absolutely necessary, and, when they are, documenting them in MyStandards so they can be discovered and reused rather than proliferated in the dark.
 - Ensuring internal systems actually preserve the enriched ISO 20022 data, rather than flattening it back into MT-like structures at the core.
 
 This is the “what to say” layer: CPMI defines the harmonised data model; Swift operationalises it in CBPR+; CGI-MP gives corporates and banks concrete templates to follow.

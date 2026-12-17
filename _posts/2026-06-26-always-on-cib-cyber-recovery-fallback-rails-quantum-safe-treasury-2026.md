@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Corporate and investment banking in 2026 is judged on always-on behaviour during a cyber event. Cyber recovery vaults, ISO 20022 fallback rails across RTGS, instant and tokenised networks, and quantum-safe treasury controls now sit on one operating diagram: and the board signs it.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Corporate and investment banking in 2026 is judged on always-on behaviour during a cyber event. Cyber recovery vaults, ISO 20022 fallback rails across RTGS, instant and tokenised networks, and quantum-safe treasury controls now sit on one operating diagram, and the board signs it.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Disaster recovery is retired.</strong> DORA Articles 5 and 6 require continuous service, not restoration windows.</li>
@@ -128,7 +128,7 @@ Disaster recovery is over as the organising idea. [DORA Article 5](https://eur-l
 
 The shift in language matters. "Restore the service" assumes the service stopped. Always-on assumes degradation is detected, contained and routed around without the client-facing flow stopping. That is the standard the [UK PRA SS1/21 "Operational Resilience" expectations](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21 Operational resilience") and DORA jointly enforce, and it is the only standard a 2026 CIB treasury can plausibly market to a Fortune 100 corporate client.
 
-## 02. FHE, QKD and PQC as resilience primitives: not just confidentiality controls
+## 02. FHE, QKD and PQC as resilience primitives, not just confidentiality controls
 
 Cryptography is now part of the resilience stack, not a parallel security project. Three primitives matter.
 

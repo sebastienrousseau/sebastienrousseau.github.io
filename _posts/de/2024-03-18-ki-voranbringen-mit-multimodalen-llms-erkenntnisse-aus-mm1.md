@@ -26,7 +26,7 @@ MLLMs repräsentieren die nächste Grenze der KI, indem sie die Stärken von NLP
 
 ## Die MM1-Studie: Ein Meilenstein der multimodalen KI-Forschung
 
-Die Studie [**MM1: Methods Analysis & Insights from Multimodal LLM Pre-training ⧉**][00] markiert einen Wendepunkt in der Evolution der MLLMs. Geleitet von einem Team renommierter Forscher zielte sie darauf ab, die wesentlichen Komponenten und Strategien für ein effektives MLLM-Pre-Training aufzudecken: mit Fokus auf dem MM1-Modell als Referenz für multimodale KI.
+Die Studie [**MM1: Methods Analysis & Insights from Multimodal LLM Pre-training ⧉**][00] markiert einen Wendepunkt in der Evolution der MLLMs. Geleitet von einem Team renommierter Forscher zielte sie darauf ab, die wesentlichen Komponenten und Strategien für ein effektives MLLM-Pre-Training aufzudecken, mit Fokus auf dem MM1-Modell als Referenz für multimodale KI.
 
 ### Methodik und Zielsetzung
 
@@ -52,7 +52,7 @@ Die MM1-Studie beleuchtet zudem die Bedeutung des Vision-Language-Connectors, de
 
 ![Architektur des MM1-Modells][architecture].class=\"m-10 w-100\"
 
-Das Diagramm veranschaulicht die Architektur und den Lernprozess des MM1-Modells. Die Pre-Training-Daten bestehen aus einer Bildeingabe und einer Texteingabe: die Bildeingabe wird vom Image Encoder verarbeitet, die Texteingabe fließt direkt in den vortrainierten LLM-Transformer ein. Der Image Encoder extrahiert visuelle Merkmale aus den Eingabebildern, die anschließend an den VL Connector (Vision-Language-Connector) übergeben werden. Der VL Connector integriert die visuellen Merkmale mit den textuellen Informationen aus dem vortrainierten LLM-Transformer. Diese multimodale Fusion ermöglicht es dem Modell, durch überwachtes Fine-Tuning VQA-Captioning-Ausgaben (Visual Question Answering) zu erzeugen.
+Das Diagramm veranschaulicht die Architektur und den Lernprozess des MM1-Modells. Die Pre-Training-Daten bestehen aus einer Bildeingabe und einer Texteingabe, die Bildeingabe wird vom Image Encoder verarbeitet, die Texteingabe fließt direkt in den vortrainierten LLM-Transformer ein. Der Image Encoder extrahiert visuelle Merkmale aus den Eingabebildern, die anschließend an den VL Connector (Vision-Language-Connector) übergeben werden. Der VL Connector integriert die visuellen Merkmale mit den textuellen Informationen aus dem vortrainierten LLM-Transformer. Diese multimodale Fusion ermöglicht es dem Modell, durch überwachtes Fine-Tuning VQA-Captioning-Ausgaben (Visual Question Answering) zu erzeugen.
 
 Die Zusammensetzung der Pre-Training-Daten umfasst 45 % verschachtelte Daten, 45 % Bildunterschriften und 10 % reine Textdaten und unterstreicht die Bedeutung vielfältiger Datentypen für das Training des MM1-Modells.
 
@@ -84,7 +84,7 @@ Die MM1-Studie markiert einen bedeutenden Meilenstein in der Entwicklung multimo
 
 Die aus der MM1-Studie gewonnenen Lehren werden zweifellos die Entwicklung anspruchsvollerer und leistungsfähigerer MLLMs prägen. Diese Modelle haben das Potenzial, die Art und Weise, wie wir mit Maschinen interagieren, zu revolutionieren und eine natürlichere, intuitivere sowie kontextbewusstere Kommunikation über textuelle und visuelle Modalitäten hinweg zu ermöglichen.
 
-Das MM1-Modell selbst belegt das beeindruckende Potenzial von MLLMs durch außergewöhnliche Leistung über ein breites Aufgabenspektrum hinweg und setzt einen neuen Maßstab für multimodale KI. Während Forscher weiter auf den Erkenntnissen dieser Studie aufbauen, können wir eine Zukunft erwarten, in der KI-Systeme die komplexe, multimodale Welt, in der wir leben, nahtlos navigieren und interpretieren: und damit der Vision wahrhaft intelligenter Maschinen näher kommen.
+Das MM1-Modell selbst belegt das beeindruckende Potenzial von MLLMs durch außergewöhnliche Leistung über ein breites Aufgabenspektrum hinweg und setzt einen neuen Maßstab für multimodale KI. Während Forscher weiter auf den Erkenntnissen dieser Studie aufbauen, können wir eine Zukunft erwarten, in der KI-Systeme die komplexe, multimodale Welt, in der wir leben, nahtlos navigieren und interpretieren, und damit der Vision wahrhaft intelligenter Maschinen näher kommen.
 
 Um mehr über die bahnbrechende MM1-Studie zu erfahren und die Welt multimodaler großer Sprachmodelle zu erkunden, empfehle ich die Lektüre der Originalveröffentlichung: [**MM1: Methods Analysis & Insights from Multimodal LLM Pre-training ⧉**][00]
 

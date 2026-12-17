@@ -536,8 +536,8 @@ def _apply_schema_subtype_passes(
     out = inject_software_source_code(page, out)
     if out != prev:
         ctr.softwaresourcecode_patched += 1
-    # Last, so every Article node that exists on the page: ssg's BlogPosting
-    # and whichever subtype was just injected: agrees with <link rel=
+    # Last, so every Article node that exists on the page, ssg's BlogPosting
+    # and whichever subtype was just injected, agrees with <link rel=
     # canonical> and with itself. Runs before inject_jsonld_hashes so the CSP
     # hash covers the aligned bytes.
     return out
@@ -651,7 +651,7 @@ def _apply_hreflang_pass(html: str, page: Path, ctx: _PostbuildContext) -> str:
     # ``/<slug>/index.html`` or locale ``/<lang>/<slug>/index.html``.
     # Deeper surfaces (tag landings ``/tags/<tag>/`` and their locale
     # forks, paged listings, case-study details) manage their own
-    # hreflang chains: and their LEAF directory name can collide with a
+    # hreflang chains, and their LEAF directory name can collide with a
     # top-level slug. Concretely: the "research" TAG page
     # ``/tags/research/`` must never inherit the ``/research/`` static
     # hub's alternate cluster (5-item nav re-architecture); before that
@@ -883,8 +883,8 @@ def _apply_url_hygiene() -> None:
     redirect_pages, redirect_purged = apply_redirect_pages(PUBLIC)
 
     # Retired article URLs (_data/redirects/articles.json). Unlike the
-    # static move above there is no rendered source page to convert: the
-    # build stopped emitting the old path: so each is materialised from
+    # static move above there is no rendered source page to convert, the
+    # build stopped emitting the old path, so each is materialised from
     # its target. Runs here for the same reason: after _finalize_build, so
     # the sitemap augment cannot re-add them and normalize_canonical
     # cannot rewrite the target canonical back to self.

@@ -114,7 +114,7 @@ La apuesta financiera es material. El fraude escala en velocidad y sofisticació
 
 ## Escalera de certeza: qué está datado, regulado o previsto
 
-No todos los elementos de este informe tienen la misma certeza. La pregunta de consejo es cuáles deltas son fechas límite, cuáles son expectativas supervisoras y cuáles siguen siendo proyecciones de mercado: porque la respuesta cambia la conversación presupuestaria.
+No todos los elementos de este informe tienen la misma certeza. La pregunta de consejo es cuáles deltas son fechas límite, cuáles son expectativas supervisoras y cuáles siguen siendo proyecciones de mercado, porque la respuesta cambia la conversación presupuestaria.
 
 | Categoría | Ejemplos |
 | --- | --- |
@@ -217,7 +217,7 @@ Para capturar ese valor, los bancos lanzan **productos de API Treasury-as-a-Serv
 
 ### Resiliencia operativa y DORA
 
-Ofrecer liquidez continua transforma el perfil de riesgo del banco. Para las API de tesorería en tiempo real de importancia sistémica, la disponibilidad de **cinco nueves (99,999 %)** se está convirtiendo en el objetivo de ingeniería interno que los bancos se fijan para demostrar resiliencia a la altura de DORA ante los supervisores. DORA en sí no prescribe un umbral universal de cinco nueves; cubre gestión del riesgo TIC, notificación de incidentes, pruebas de resiliencia, riesgo de terceros y supervisión de proveedores TIC críticos: pero una plataforma de API de tesorería que cae de forma intermitente bajo carga continua no defenderá de manera creíble su inventario de escenarios graves pero plausibles.
+Ofrecer liquidez continua transforma el perfil de riesgo del banco. Para las API de tesorería en tiempo real de importancia sistémica, la disponibilidad de **cinco nueves (99,999 %)** se está convirtiendo en el objetivo de ingeniería interno que los bancos se fijan para demostrar resiliencia a la altura de DORA ante los supervisores. DORA en sí no prescribe un umbral universal de cinco nueves; cubre gestión del riesgo TIC, notificación de incidentes, pruebas de resiliencia, riesgo de terceros y supervisión de proveedores TIC críticos, pero una plataforma de API de tesorería que cae de forma intermitente bajo carga continua no defenderá de manera creíble su inventario de escenarios graves pero plausibles.
 
 Bajo el [Reglamento de Resiliencia Operativa Digital (DORA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554 (Digital Operational Resilience Act"), eso no es un KPI de TI) es un requisito regulatorio estricto. Los supervisores esperan que los bancos demuestren que la superficie de API de tesorería en tiempo real y la base de datos del libro mayor pueden absorber ciberataques graves pero plausibles, cortes de red e interrupciones de hyperscaler sin interrumpir pagos críticos ni comprometer la liquidez sistémica. Ello exige arquitecturas de base de datos multinube geo-redundantes y activo-activo, capas de detección de amenazas en tiempo real y conmutación automática: visibles en la línea de coste de cambio, no solo en el dossier de auditoría.
 

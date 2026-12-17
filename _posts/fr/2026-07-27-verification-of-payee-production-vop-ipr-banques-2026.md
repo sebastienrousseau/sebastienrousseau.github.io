@@ -153,7 +153,7 @@ Deux engagements de conception changent nettement l'issue.
 
 **Rendre le passage outre délibéré et enregistré.** La décision du donneur d'ordre après un avertissement est l'artefact le plus important que produit l'interaction. Elle détermine qui supporte la perte. Elle doit être un acte explicite, capté avec la chaîne exacte affichée, et non la conséquence implicite d'un clic sur le même bouton que d'habitude.
 
-**Puis mesurer ce qui compte vraiment.** Non pas le nombre d'avertissements levés, mais la proportion de ceux qui sont outrepassés : et, parmi eux, combien ont ensuite fait l'objet d'une contestation. Un taux élevé de passages outre sur des paiements authentiques signifie que le rapprochement est trop strict. Un taux élevé de contestations parmi les passages outre signifie que l'avertissement n'est pas lu.
+**Puis mesurer ce qui compte vraiment.** Non pas le nombre d'avertissements levés, mais la proportion de ceux qui sont outrepassés, et, parmi eux, combien ont ensuite fait l'objet d'une contestation. Un taux élevé de passages outre sur des paiements authentiques signifie que le rapprochement est trop strict. Un taux élevé de contestations parmi les passages outre signifie que l'avertissement n'est pas lu.
 
 ## Les fichiers de masse ont cassé le modèle, et la renonciation est devenue le contrôle
 
@@ -165,7 +165,7 @@ Le règlement a anticipé la pression. Les utilisateurs de services de paiement 
 
 Deux conséquences en découlent pour les équipes de banque d'entreprise.
 
-La renonciation est une **décision de risque prise une fois et héritée des milliers de fois**. Un trésorier qui renonce à la vérification pour les soumissions de masse a retiré un contrôle antifraude de chaque paiement de chaque fichier à venir, jusqu'à ce que la décision soit revue. Elle devrait suivre la cadence de revue d'un changement de mandat, avec un responsable nommé, une date d'expiration et une réattestation périodique : pas une case cochée à l'entrée en relation et jamais revue.
+La renonciation est une **décision de risque prise une fois et héritée des milliers de fois**. Un trésorier qui renonce à la vérification pour les soumissions de masse a retiré un contrôle antifraude de chaque paiement de chaque fichier à venir, jusqu'à ce que la décision soit revue. Elle devrait suivre la cadence de revue d'un changement de mandat, avec un responsable nommé, une date d'expiration et une réattestation périodique, pas une case cochée à l'entrée en relation et jamais revue.
 
 La **meilleure réponse est en amont**. Vérifier à la soumission du fichier, c'est se placer au mauvais point du cycle de vie : le bénéficiaire a été créé dans l'ERP ou le système de trésorerie des semaines plus tôt, et c'est là qu'un numéro de compte substitué fait ses dégâts. Exécuter la vérification à la création du bénéficiaire et à chaque modification ultérieure de coordonnées bancaires déplace le contrôle au moment du changement, retire toute pression de latence sur la campagne de paiement et produit un volume de contrôles bien moindre pour une décision de bien plus grande valeur. Les banques qui offrent la vérification au niveau du bénéficiaire comme service permanent à leurs clients entreprises traitent le vrai problème ; celles qui ne vérifient qu'à la soumission traitent l'échéance.
 
@@ -196,7 +196,7 @@ Pour les établissements déjà en production, le travail relève désormais de 
 5. **Réattester chaque renonciation de masse.** Lui donner une date d'expiration. Lui nommer un responsable. Faire du renouvellement une décision, et non l'absence de décision.
 6. **Préparer la tranche hors zone euro.** Les prestataires établis hors de la zone euro entrent dans le périmètre selon un calendrier ultérieur courant jusqu'en 2027. Les établissements présents des deux côtés devraient construire une capacité, pas deux.
 
-Le règlement a supprimé le choix de vérifier ou non. Ce qui reste est entièrement une question de qualité d'exécution : et l'écart entre une implémentation qui réduit la fraude et une autre qui satisfait seulement un auditeur se voit à trois endroits : l'écran de correspondance approchante, le registre des renonciations en masse et la piste de preuve derrière un passage outre.
+Le règlement a supprimé le choix de vérifier ou non. Ce qui reste est entièrement une question de qualité d'exécution, et l'écart entre une implémentation qui réduit la fraude et une autre qui satisfait seulement un auditeur se voit à trois endroits : l'écran de correspondance approchante, le registre des renonciations en masse et la piste de preuve derrière un passage outre.
 
 ## Foire aux questions
 

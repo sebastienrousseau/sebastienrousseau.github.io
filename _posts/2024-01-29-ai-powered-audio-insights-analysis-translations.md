@@ -144,7 +144,7 @@ The pipeline has five discrete stages:
 1. **Upload**: the user submits an audio file through the CherryPy web interface. CherryPy stores the file in a temporary directory and returns a job ID.
 2. **Transcription**: Audio Analyser submits the file to the Azure Batch Transcription REST API. Because batch transcription is asynchronous, the application polls the job status endpoint at intervals and waits for the `Succeeded` state before proceeding.
 3. **NLP**: the raw transcript text is passed to Azure AI Language for key phrase extraction, NER, sentiment analysis, and language detection.
-4. **Translation** (optional): if a target language is specified, the transcript is sent to Azure Translator, and NLP analysis is re-run on the translated text.
+4. **Translation** (optional), if a target language is specified, the transcript is sent to Azure Translator, and NLP analysis is re-run on the translated text.
 5. **Output**: results are written to the selected output format (JSON, TXT, or SQLite) and rendered in the CherryPy web UI.
 
 The only runtime dependencies outside the Python standard library are `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, and `cherrypy`. All Azure credentials are read from environment variables.

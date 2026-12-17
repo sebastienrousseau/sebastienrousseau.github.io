@@ -8,7 +8,7 @@ more than once over a page as later passes add content. Each run re-prepended
 the same tokens: a shipped article carried 19 tokens for 11 distinct scripts,
 a local build 31 for 15. Duplicates are inert to a browser but they are a
 redundant kilobyte in the head of every page and they mean the pass is not
-idempotent: which a byte-identical-rebuild gate cares about.
+idempotent, which a byte-identical-rebuild gate cares about.
 """
 
 from __future__ import annotations

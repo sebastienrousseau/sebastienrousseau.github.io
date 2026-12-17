@@ -22,7 +22,7 @@ You are publishing today's article on `sebastienrousseau.com`. Your job is to sh
 
 - **NEVER** put `ANTHROPIC_API_KEY` in repo secrets, env files, or CI workflows. All translation work happens here in conversation, using Sebastien's Claude subscription.
 - **NEVER** force-push, **NEVER** push to `main`. Always open a PR: Sebastien merges from mobile.
-- **Never stage `docs/` or `public/`.** The `docs/` snapshot is retired (2026-06-10); CI builds `public/` fresh from source and deploys it via `actions/upload-pages-artifact`. Commit source only: plus `sigstore-bundles/` when a local signed build refreshed it.
+- **Never stage `docs/` or `public/`.** The `docs/` snapshot is retired (2026-06-10); CI builds `public/` fresh from source and deploys it via `actions/upload-pages-artifact`. Commit source only, plus `sigstore-bundles/` when a local signed build refreshed it.
 - **NEVER** invent statistics, sources, or claims the EN source doesn't make.
 - **NEVER** skip a build gate: fix the root cause.
 
@@ -222,7 +222,7 @@ python3 -m pytest tests/test_build_translations_smoke.py::test_parse_frontmatter
 
 Branch convention: **`feat/<slug>`** where `<slug>` is the full filename stem (already prefixed with the ISO date, e.g. `feat/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026`). One branch per article: never reuse.
 
-The PR title is `feat(content): <YYYY-MM-DD> - <title>`. The PR body is an activity log of every step this routine ran tonight (banner picked, voice gate result, locales translated, listings refreshed, build outcome, commit SHA). Sebastien reads this in the morning before merging from GitHub, so it has to be specific: not boilerplate. Fill in the placeholders below with the actual values you observed, don't leave them as `<…>`.
+The PR title is `feat(content): <YYYY-MM-DD> - <title>`. The PR body is an activity log of every step this routine ran tonight (banner picked, voice gate result, locales translated, listings refreshed, build outcome, commit SHA). Sebastien reads this in the morning before merging from GitHub, so it has to be specific, not boilerplate. Fill in the placeholders below with the actual values you observed, don't leave them as `<…>`.
 
 ```bash
 today=$(date -u +%F)

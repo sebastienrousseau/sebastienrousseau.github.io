@@ -17,7 +17,7 @@ The backlog is now closed: all 34 locales are at 0 % English slugs, the
 baseline records 0 for every locale, and `build.sh` runs this gate with
 `--strict`, so a single English slug fails the build rather than being
 absorbed as backlog. The ratchet remains: each locale's rate is recorded as a
-baseline and the gate FAILS if a locale goes backwards: but with a zero
+baseline and the gate FAILS if a locale goes backwards, but with a zero
 baseline and `--strict` the two conditions coincide.
 
 The last 71 files were English-slugged because their `title:` frontmatter had

@@ -139,7 +139,7 @@ El renderizado de Markdown parece trivial. El HTML de calidad de publicación es
 
 Los activos web corporativos, las bibliotecas de documentación y los centros de ayuda de productos son puntos de contacto digitales críticos. Están sujetos ahora a dos presiones intensas que se entrecruzan.
 
-La primera es la **ingesta y descubribilidad por IA**. El contenido es procesado cada vez más por grandes modelos de lenguaje y pipelines de Generación Aumentada por Recuperación. El HTML plano o malformado confunde el análisis de los rastreadores, dejando la investigación corporativa y la documentación invisible para los paradigmas de búsqueda modernos: incluida la [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), la navegación de [ChatGPT](https://chat.openai.com/) y los agentes RAG empresariales.
+La primera es la **ingesta y descubribilidad por IA**. El contenido es procesado cada vez más por grandes modelos de lenguaje y pipelines de Generación Aumentada por Recuperación. El HTML plano o malformado confunde el análisis de los rastreadores, dejando la investigación corporativa y la documentación invisible para los paradigmas de búsqueda modernos, incluida la [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), la navegación de [ChatGPT](https://chat.openai.com/) y los agentes RAG empresariales.
 
 La segunda es la **estricta legislación global de accesibilidad**. Bajo la [Ley Europea de Accesibilidad](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (plenamente aplicable desde junio de 2025) y el [ADA Title III de EE. UU.](https://www.ada.gov/topics/title-iii/), las plataformas de publicación corporativa deben garantizar la accesibilidad digital completa. No cumplir con [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) ya no es un descuido de ingeniería; es una responsabilidad civil y regulatoria que ha generado acuerdos de varios millones de dólares.
 
@@ -231,7 +231,7 @@ El cumplimiento moderno de la accesibilidad y la seguridad web son cuestiones no
 
 ### Bancos Globales de Importancia Sistémica (G-SIBs)
 
-Los G-SIBs operan activos públicos masivos y multilingües que publican miles de informes de investigación, divulgaciones regulatorias y documentos de relaciones con inversores en múltiples jurisdicciones. Su reto es la escala y la paridad multilingüe. El objetivo WebAssembly de HTML Generator y el motor Rust de alto rendimiento permiten que las bibliotecas de investigación localizadas a gran escala se actualicen, compilen y desplieguen globalmente en segundos: sin retraso de renderizado ni regresión de accesibilidad.
+Los G-SIBs operan activos públicos masivos y multilingües que publican miles de informes de investigación, divulgaciones regulatorias y documentos de relaciones con inversores en múltiples jurisdicciones. Su reto es la escala y la paridad multilingüe. El objetivo WebAssembly de HTML Generator y el motor Rust de alto rendimiento permiten que las bibliotecas de investigación localizadas a gran escala se actualicen, compilen y desplieguen globalmente en segundos, sin retraso de renderizado ni regresión de accesibilidad.
 
 ### Bancos de Transacciones y Corporativos
 

@@ -113,7 +113,7 @@ async function newConfiguredPage(context, baseHost) {
   // Hermetic rendering: block every request that does not target the
   // local fixture server. Remote CDN images (cloudcdn.pro banners,
   // card art) load non-deterministically: measured 8.6% pixel churn
-  // between two back-to-back local runs: and a CI runner's network
+  // between two back-to-back local runs, and a CI runner's network
   // must never decide whether the gate passes. The trade-off is that
   // remote image CONTENT is not regression-tested; layout, chrome,
   // typography and every locally-served asset are.

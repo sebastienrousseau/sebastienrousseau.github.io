@@ -172,7 +172,7 @@
       "short": "Readiness",
       "weight": 0.1,
       "default": 0,
-      "desc": "Whether the institution has the talent, cross-functional governance, board-level reporting and culture to deploy and sustain agentic AI at scale: not just to pilot it.",
+      "desc": "Whether the institution has the talent, cross-functional governance, board-level reporting and culture to deploy and sustain agentic AI at scale, not just to pilot it.",
       "levels": [
         {
           "value": 1,
@@ -210,7 +210,7 @@
       "short": "Alignment",
       "weight": 0.15,
       "default": 0,
-      "desc": "Whether the operating model is aligned to the four major regulatory frameworks (US, UK, EU, APAC) and the FSB: and whether that alignment is evidenced, not asserted.",
+      "desc": "Whether the operating model is aligned to the four major regulatory frameworks (US, UK, EU, APAC) and the FSB, and whether that alignment is evidenced, not asserted.",
       "levels": [
         {
           "value": 1,

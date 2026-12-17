@@ -137,7 +137,7 @@ Ce basculement compte pour trois raisons :
 2. **Qualité des données.** L'A2A sous ISO 20022 porte des données de remise structurées que la carte n'a jamais su porter. Des taux d'auto-rapprochement supérieurs à 95 % sont désormais la norme.
 3. **Modèle de risque.** L'A2A est un virement, pas une autorisation carte. La surface de fraude, le modèle de chargeback et le modèle de litige sont tous différents. Les équipes de trésorerie corporate doivent comprendre que la couche de protection du client est en cours de reconstruction, pas d'héritage.
 
-Le CIB qui vend une proposition multi-rails en 2026 vend de l'orchestration : pas de l'accès. L'accès est désormais réglementé.
+Le CIB qui vend une proposition multi-rails en 2026 vend de l'orchestration, pas de l'accès. L'accès est désormais réglementé.
 
 ## 02. ISO 20022 comme lingua franca à travers les rails
 
@@ -147,7 +147,7 @@ Le Comité des paiements et des infrastructures de marché (CPMI) de la BRI a po
 
 La conséquence pratique pour la trésorerie corporate :
 
-- **Le routage est piloté par la donnée.** La station de travail de trésorerie peut lire un pain.001 une seule fois et choisir le rail par paiement selon le corridor, le calibre de ticket, le cut-off et la relation contrepartie : sans remapper le message.
+- **Le routage est piloté par la donnée.** La station de travail de trésorerie peut lire un pain.001 une seule fois et choisir le rail par paiement selon le corridor, le calibre de ticket, le cut-off et la relation contrepartie, sans remapper le message.
 - **Les données de remise survivent au saut.** Les champs de remise structurés (`<RmtInf><Strd>`) traversent les jambes correspondantes sans troncature. Les taux d'auto-rapprochement grimpent parce que la donnée n'est plus perdue à la frontière du rail.
 - **Le filtrage sanctions devient auditable.** Les champs structurés `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>` avec références LEI remplacent le filtrage de noms en texte libre. Les taux de touche baissent. Les files d'investigation se réduisent.
 
@@ -166,7 +166,7 @@ flowchart LR
     Settle --> Recon[Auto-reconciliation<br/>structured RmtInf]
 ```
 
-Le coût de cette cohérence est la discipline d'ingénierie. ISO 20022 est permissif. Deux banques peuvent être pleinement conformes CBPR+ et produire pourtant des messages pacs.008 différant sur l'usage des champs, le jeu de caractères et la structure des données de remise. Le CIB qui l'emporte sur le transfrontalier en 2026 impose un profil de message plus strict que ce que la norme exige : et rejette au parse, pas au règlement.
+Le coût de cette cohérence est la discipline d'ingénierie. ISO 20022 est permissif. Deux banques peuvent être pleinement conformes CBPR+ et produire pourtant des messages pacs.008 différant sur l'usage des champs, le jeu de caractères et la structure des données de remise. Le CIB qui l'emporte sur le transfrontalier en 2026 impose un profil de message plus strict que ce que la norme exige, et rejette au parse, pas au règlement.
 
 ## 03. Dépôts tokenisés et rails stables
 
@@ -195,7 +195,7 @@ La pile est :
 3. **Couche d'agents.** Des agents de trésorerie délimités exécutent la politique d'orchestration avec des bornes d'appel d'outil, des journaux d'audit et des coupures d'urgence. L'agent ne choisit pas le rail. La politique choisit le rail. L'agent fait tourner la politique.
 4. **Couche de rapprochement.** Les messages ISO 20022 pacs.008 / pacs.002 / camt.054 se rapprochent de l'instruction pain.001 d'origine, avec des données de remise structurées qui bouclent la boucle sans intervention manuelle.
 
-Le CIB qui vend cette pile en 2026 vend quatre choses à la fois : et les tarife séparément. Le corporate qui l'achète achète de l'optionalité à travers les rails, avec un seul standard de message, une seule couche de politique, un seul flux de rapprochement. C'est cela, le basculement architectural. Tout le reste est détail d'implémentation.
+Le CIB qui vend cette pile en 2026 vend quatre choses à la fois, et les tarife séparément. Le corporate qui l'achète achète de l'optionalité à travers les rails, avec un seul standard de message, une seule couche de politique, un seul flux de rapprochement. C'est cela, le basculement architectural. Tout le reste est détail d'implémentation.
 
 ## Questions fréquentes
 
@@ -203,7 +203,7 @@ Le CIB qui vend cette pile en 2026 vend quatre choses à la fois : et les tarife
 Non. L'open banking sous PSD2 couvrait les comptes de paiement. PSD3 et le règlement Financial Data Access (FiDA) étendent l'obligation de partage de données aux retraites, crédits immobiliers, épargne, assurance et données de trésorerie corporate. L'implication pour la trésorerie corporate est directe : un relationship manager CIB peut désormais consommer, sur instruction du corporate, l'image complète de sa liquidité chez plusieurs banques via un seul contrat d'API, et non plus seulement l'historique du compte de paiement.
 
 **Pourquoi la couche d'orchestration est-elle le foyer architectural, et non le rail ?**
-Parce que les rails se banalisent. SWIFT CBPR+ pacs.008, A2A sous PSD3, dépôts tokenisés et stablecoins réglementés portent tous la même grammaire ISO 20022 au niveau du message. Ce qui différencie un CIB en 2026, c'est le moteur policy-as-code qui sélectionne le rail par paiement selon le corridor, le calibre de ticket, l'exigence de finalité de règlement et la relation contrepartie : et qui consigne le choix dans la télémétrie d'audit que le superviseur viendra réclamer. Sans ce moteur, le multi-rails n'est qu'une optionalité sans gouvernance.
+Parce que les rails se banalisent. SWIFT CBPR+ pacs.008, A2A sous PSD3, dépôts tokenisés et stablecoins réglementés portent tous la même grammaire ISO 20022 au niveau du message. Ce qui différencie un CIB en 2026, c'est le moteur policy-as-code qui sélectionne le rail par paiement selon le corridor, le calibre de ticket, l'exigence de finalité de règlement et la relation contrepartie, et qui consigne le choix dans la télémétrie d'audit que le superviseur viendra réclamer. Sans ce moteur, le multi-rails n'est qu'une optionalité sans gouvernance.
 
 **Où tombe la frontière d'exposition crédit sur une jambe en dépôt tokenisé ?**
 Les dépôts tokenisés émis par les banques sur un registre permissionné sont une créance directe sur la banque émettrice : l'exposition crédit s'achève au burn. Les rails de stablecoins réglementés (supervisés sous MiCA dans l'UE, sous le régime du document de discussion de la Bank of England au Royaume-Uni, et leurs analogues ailleurs) sont une créance sur la réserve, avec une fenêtre d'exposition tributaire du cycle d'audit et des termes de la garantie de rédemption. Une équipe de trésorerie qui ne documente pas la réponse par rail et par corridor porte un risque crédit non mesuré à son bilan.
@@ -212,13 +212,13 @@ Les dépôts tokenisés émis par les banques sur un registre permissionné sont
 SWIFT ne disparaît pas : il ancre la longue traîne. Les corridors que les dépôts tokenisés émis par les banques n'atteignent pas encore (la plupart des relations sous-fournisseurs sur les marchés émergents, la plupart des flux transfrontaliers basse fréquence / petit ticket), et les corridors où le corporate ou la banque exige la piste d'audit correspondant-bancaire CBPR+, continuent sur SWIFT pacs.008. L'architecture 2026 est « SWIFT + nouveaux rails », pas « nouveaux rails au lieu de SWIFT ».
 
 **Qu'achète le corporate quand il achète cette pile ?**
-De l'optionalité à travers les rails, avec un seul standard de message (ISO 20022), une seule couche de politique (le moteur d'orchestration) et un seul flux de rapprochement (statut pacs.002 + confirmation camt.054 + relevés structurés camt.053). Le corporate ne paie pas pour quatre connexions de rails séparées. Il paie pour la couche d'orchestration qui fait que quatre rails se comportent comme un seul opérationnellement : et la piste d'audit qui lui permet de répondre à « quel rail a porté ce paiement de 4,2 M EUR, et pourquoi ? » le lendemain matin de la prochaine demande prudentielle.
+De l'optionalité à travers les rails, avec un seul standard de message (ISO 20022), une seule couche de politique (le moteur d'orchestration) et un seul flux de rapprochement (statut pacs.002 + confirmation camt.054 + relevés structurés camt.053). Le corporate ne paie pas pour quatre connexions de rails séparées. Il paie pour la couche d'orchestration qui fait que quatre rails se comportent comme un seul opérationnellement, et la piste d'audit qui lui permet de répondre à « quel rail a porté ce paiement de 4,2 M EUR, et pourquoi ? » le lendemain matin de la prochaine demande prudentielle.
 
 ## Conclusion
 
 La trésorerie corporate transfrontalière en 2026 est un problème d'ingénierie multi-rails. ISO 20022 est la grammaire qui rend le multi-rails traitable. PSD3 et FiDA élargissent le périmètre de données et imposent l'open finance dans le flux de travail de trésorerie corporate. Les dépôts tokenisés et les stablecoins réglementés portent la jambe de règlement de gros. SWIFT continue d'ancrer la longue traîne.
 
-Le CIB qui l'emporte est celui qui bâtit la couche d'orchestration : pas celui qui choisit un rail unique et y joue la franchise. L'équipe de trésorerie corporate qui l'emporte est celle qui documente l'exposition crédit par rail et par corridor, impose un profil ISO 20022 plus strict que ce que le régulateur exige, et traite la décision de rail comme une politique, pas comme un arbitrage paiement par paiement.
+Le CIB qui l'emporte est celui qui bâtit la couche d'orchestration, pas celui qui choisit un rail unique et y joue la franchise. L'équipe de trésorerie corporate qui l'emporte est celle qui documente l'exposition crédit par rail et par corridor, impose un profil ISO 20022 plus strict que ce que le régulateur exige, et traite la décision de rail comme une politique, pas comme un arbitrage paiement par paiement.
 
 Le travail intéressant se situe dans la couche d'orchestration. Bâtissez-la avec soin.
 

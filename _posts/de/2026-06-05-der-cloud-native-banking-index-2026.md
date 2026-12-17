@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Leiterplattenmuster, das sich zu einer Stadtsilhouette auflöst: das visuelle Register für Cloud-natives Banking: Plattform-Engineering-Primitive, eingewebt in das operative Gefüge der Bank."
+banner_alt: "Leiterplattenmuster, das sich zu einer Stadtsilhouette auflöst, das visuelle Register für Cloud-natives Banking: Plattform-Engineering-Primitive, eingewebt in das operative Gefüge der Bank."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -95,7 +95,7 @@ site_software: "Static Site Generator, Rust"
   <li><strong>Das CTPP-Designationsregime öffnet sich.</strong> AWS, Microsoft (Azure), Google (GCP) und Salesforce sitzen innerhalb oder am Rand des Designationsperimeters. Die Designation gibt den Europäischen Aufsichtsbehörden direkte Aufsichtsrechte: Auskunftsersuchen, Vor-Ort-Inspektionen, aufsichtliche Empfehlungen. Cloud-Anbieter-Konzentration ist nun eine regulierte Aufsichtsmetrik.</li>
   <li><strong>Plattform-Engineering ist das Betriebsmodell-Ergebnis.</strong> Fünf konkret benannte Laufzeit-Primitive: Kubernetes-basierte Paved Roads, Backstage-Entwicklerportal (oder Äquivalent), GitOps via ArgoCD oder Flux, Open Policy Agent am Admission, OpenTelemetry End-to-End. Nachweise im Takt der Pipeline schlagen Dokumentationspakete zum Prüfungstermin.</li>
   <li><strong>Souveräne Cloud ist konstruiert, nicht gebrandet.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, sovereign-cloud-Partnerschaften von Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud und die Gaia-X-konformen Optionen adressieren jeweils eine spezifische Dimension von Schrems II plus DORA-Artikel 28 plus EBA/GL/2019/02-Auslagerung. Keine davon ist eine schlüsselfertige Antwort.</li>
-  <li><strong>Getestete Exit-Nachweise sind der Unterscheider.</strong> EBA/GL/2019/02 Randnummern 81 und 113-117 verlangen Substituierbarkeitsanalyse und Nachweise der Exit-Strategie-Ausführung: nicht nur ein Exit-Plan-PDF. Vierteljährliches Tabletop reicht nicht; die Aufsicht erwartet mindestens einen jährlichen End-to-End-Exit-Ausführungstest für jede kritische oder wichtige Funktion.</li>
+  <li><strong>Getestete Exit-Nachweise sind der Unterscheider.</strong> EBA/GL/2019/02 Randnummern 81 und 113-117 verlangen Substituierbarkeitsanalyse und Nachweise der Exit-Strategie-Ausführung, nicht nur ein Exit-Plan-PDF. Vierteljährliches Tabletop reicht nicht; die Aufsicht erwartet mindestens einen jährlichen End-to-End-Exit-Ausführungstest für jede kritische oder wichtige Funktion.</li>
   <li><strong>RTO- und RPO-Zahlen kommen aus dem CIF-Inventar, nicht aus Engineering-Bequemlichkeit.</strong> Jede kritische oder wichtige Funktion (CIF) erhält ein stufenbasiertes RTO/RPO-Ziel (typischerweise 2 h / 15 min für Tier 1, 4 h / 1 h für Tier 2, 24 h / 4 h für Tier 3) abgeleitet aus der Business-Impact-Analyse des Instituts, nicht aus dem, was das Plattformteam liefern kann.</li>
 </ul>
 </aside>
@@ -217,7 +217,7 @@ Jede kritische oder wichtige Funktion wird einer Stufenklassifikation zugeordnet
 | **Tier 3 (wichtig)** | Reporting und regulatorische Einreichung, kundengerichtete Wissensdatenbanken, interne Kollaborationsplattformen | 24 Stunden | 4 Stunden |
 | **Tier 4 (nicht kritisch)** | Interne HR-Systeme, Marketing-Werkzeuge, nicht-kundengerichtetes Reporting | 72 Stunden | 24 Stunden |
 
-Diese Werte sind illustrativ: die BIA des Instituts erzeugt die eigenen. Das Plattform-Engineering-Ergebnis ist eine regressionsgetestete Fähigkeit, die BIA-abgeleiteten Ziele zu erfüllen, nachgewiesen durch automatisierte DR-Tests je Dienst und validiert durch den jährlichen Exit-Ausführungstest für CTPP-abhängige CIFs.
+Diese Werte sind illustrativ, die BIA des Instituts erzeugt die eigenen. Das Plattform-Engineering-Ergebnis ist eine regressionsgetestete Fähigkeit, die BIA-abgeleiteten Ziele zu erfüllen, nachgewiesen durch automatisierte DR-Tests je Dienst und validiert durch den jährlichen Exit-Ausführungstest für CTPP-abhängige CIFs.
 
 ## Was das je nach Banktyp bedeutet
 
@@ -227,11 +227,11 @@ Das harte Problem ist die Skalierung über Geschäftsbereiche hinweg: Tausende v
 
 ### Universal- und mittelgroße Banken
 
-Die Plattform-Engineering-Investition ist auf dieser Stufe gerechtfertigt, aber im Scope eingeschränkt: die zwei oder drei kritikalitätshöchsten CIFs auswählen, das Paved-Road-Muster darum herum aufbauen, akzeptieren, dass der Legacy-Bestand mittelfristig auf den bestehenden Kontrollen weiterläuft. Die aufsichtliche Positionierung ist wichtiger als die Plattformbreite: die Fähigkeit nachzuweisen, dass die Integrität des DORA-Artikel-8-Registers und der getestete Exit für die Top-3-CIFs gegeben sind, deckt die Primäranliegen der Aufsicht ab.
+Die Plattform-Engineering-Investition ist auf dieser Stufe gerechtfertigt, aber im Scope eingeschränkt: die zwei oder drei kritikalitätshöchsten CIFs auswählen, das Paved-Road-Muster darum herum aufbauen, akzeptieren, dass der Legacy-Bestand mittelfristig auf den bestehenden Kontrollen weiterläuft. Die aufsichtliche Positionierung ist wichtiger als die Plattformbreite, die Fähigkeit nachzuweisen, dass die Integrität des DORA-Artikel-8-Registers und der getestete Exit für die Top-3-CIFs gegeben sind, deckt die Primäranliegen der Aufsicht ab.
 
 ### Regional- und kleinere Banken
 
-Anbieterauswahl statt interner Eigenbau. Einen Banking-Plattform-Anbieter wählen, dessen Kubernetes-native Architektur dokumentiert ist, dessen Integration in das Artikel-8-Register eingebaut ist und dessen vertragliche Inhaltszusagen zu DORA-Artikel 28 klar sind. Die interne Engineering-Fähigkeit liegt rund um Konfiguration, Monitoring und Vorfallreaktion: nicht im Plattformbau.
+Anbieterauswahl statt interner Eigenbau. Einen Banking-Plattform-Anbieter wählen, dessen Kubernetes-native Architektur dokumentiert ist, dessen Integration in das Artikel-8-Register eingebaut ist und dessen vertragliche Inhaltszusagen zu DORA-Artikel 28 klar sind. Die interne Engineering-Fähigkeit liegt rund um Konfiguration, Monitoring und Vorfallreaktion, nicht im Plattformbau.
 
 ### Fintechs, PSPs und SaaS-Anbieter für Banken
 
@@ -239,7 +239,7 @@ Die Produktfrage für Anbieter, die 2026 an EU-Banken verkaufen, ist, ob die Pla
 
 ## Fazit
 
-DORA-Cloud-Resilienz ist in der Prüfungsphase. Was der Aufsichtszyklus 2026 untersucht, sind die Plattform-Engineering-Entscheidungen aus 2024-2025. Die Institute, die EZB und EBA 2026-2028 als glaubwürdig erscheinen, sind jene, die Kubernetes-Paved-Roads mit Backstage-artigen Portalen und GitOps-Deployment unter Open Policy Agent am Admission mit OpenTelemetry End-to-End fahren: die Artikel-8-Registernachweise als Deployment-Artefakt und getestete Exit-Ausführungsnachweise als jährlichen Zyklus produzieren, nicht als Antwort auf eine aufsichtliche Anfrage.
+DORA-Cloud-Resilienz ist in der Prüfungsphase. Was der Aufsichtszyklus 2026 untersucht, sind die Plattform-Engineering-Entscheidungen aus 2024-2025. Die Institute, die EZB und EBA 2026-2028 als glaubwürdig erscheinen, sind jene, die Kubernetes-Paved-Roads mit Backstage-artigen Portalen und GitOps-Deployment unter Open Policy Agent am Admission mit OpenTelemetry End-to-End fahren, die Artikel-8-Registernachweise als Deployment-Artefakt und getestete Exit-Ausführungsnachweise als jährlichen Zyklus produzieren, nicht als Antwort auf eine aufsichtliche Anfrage.
 
 Die Institute, die diese Investitionen nicht getätigt haben, werden herausfinden, ob ihr Second-Line-Compliance-Team die erste Runde aufsichtlicher Feststellungen absorbieren kann, bevor die zweite Runde eintrifft.
 

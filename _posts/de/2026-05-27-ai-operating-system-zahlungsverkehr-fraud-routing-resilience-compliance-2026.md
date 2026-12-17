@@ -137,7 +137,7 @@ Die Architektur muss mehrere Rails, Anbieter, Identitätsschemata, Risikosignale
 
 ### 4. Eingebettete Compliance und Nachweis
 
-Das Compliance-Modell muss nativ in den Workflow eingebettet sein. Policy-as-Code, automatisierte Audit-Logs, Resilienz-Nachweise, Einwilligungsprotokolle und Modell-Governance müssen als Teil der Ausführung entstehen: nicht nachträglich für Prüfer rekonstruiert werden.
+Das Compliance-Modell muss nativ in den Workflow eingebettet sein. Policy-as-Code, automatisierte Audit-Logs, Resilienz-Nachweise, Einwilligungsprotokolle und Modell-Governance müssen als Teil der Ausführung entstehen, nicht nachträglich für Prüfer rekonstruiert werden.
 
 ### 5. Stückkostenökonomie und Kundennutzen
 

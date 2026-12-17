@@ -32,7 +32,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
@@ -53,6 +53,8 @@ _ARABIC_COMMA = {"ar", "fa", "ur"}
 # table row, a data key or a quoted string.
 _BREAK_RE = re.compile(r"[ \t]*(?:$|[-*+>#|\"']|\d+\.|[\w.-]+[ \t]*:(?:\s|$))")
 _COMMENT_RE = re.compile(r"[ \t]*(?://|#|\*(?!/)|--)[ \t]*\w")
+_JSON_ESCAPE_RE = re.compile(r"\\u2014", re.IGNORECASE)
+_FENCE_RE = re.compile(r"^([ \t]*)(`{3,}|~{3,}).*?^\1\2[ \t]*$", re.M | re.S)
 _STRING_EDGE_RE = re.compile(r'"\s*[,:]\s*"')
 _KEY_RE = re.compile(
     r"""^[ \t]*(?:-[ \t]+)?["']?[a-z_][\w.-]*["']?[ \t]*:[ \t]|"[\w.-]+"[ \t]*:[ \t]*""", re.M
@@ -169,6 +171,14 @@ class Doc:
     lang: str = ""
     code: bool = False
     colons: bool = True
+    fences: list[tuple[int, int]] = field(default_factory=list)
+
+    def __post_init__(self) -> None:
+        self.fences = [m.span() for m in _FENCE_RE.finditer(self.text)]
+
+    def fenced(self, pos: int) -> bool:
+        """True inside a fenced code block (a diagram, a shell session)."""
+        return any(a <= pos < b for a, b in self.fences)
 
 
 @dataclass
@@ -201,8 +211,10 @@ def _pairs(doc: Doc, matches: list[re.Match[str]]) -> list[Role]:
     i = 0
     while i + 1 < len(matches):
         between = doc.text[matches[i].end() : matches[i + 1].start()]
-        if _is_aside(between, doc.code):
-            paren = "," in between or "\uff0c" in between
+        fenced = doc.fenced(matches[i].start())
+        if _is_aside(between, doc.code) and not (fenced and "\n" in between):
+            # A bracket in a fenced block could change a diagram's syntax.
+            paren = not fenced and ("," in between or "\uff0c" in between)
             roles[i], roles[i + 1] = Role("open", paren), Role("close", paren)
             i += 2
         else:
@@ -395,6 +407,13 @@ def count(text: str) -> int:
     return len(DASH_RE.findall(text))
 
 
+def count_in(path: Path, text: str) -> int:
+    """How many em dashes a file holds; in JSON a ``\\u2014`` escape is data
+    and counts too (in code it is how code matches the character)."""
+    escaped = len(_JSON_ESCAPE_RE.findall(text)) if path.suffix == ".json" else 0
+    return count(text) + escaped
+
+
 def structured(path: Path, text: str) -> object:
     """The data a YAML or JSON file, or a page's front matter, parses to;
     None for other text. Raises when it does not parse."""
@@ -420,14 +439,41 @@ def _patch_pair(pair: list[str], lang: str) -> list[str]:
     return [rewrite(Doc(pattern)), *(rewrite(Doc(v, lang)) for v in rest)]
 
 
+def _dump(data: object, like: str) -> str:
+    """``data`` as JSON in the layout of ``like``: its indent, its line end,
+    and escapes if it is pure ASCII."""
+    indent = len(like[2:]) - len(like[2:].lstrip(" "))
+    end = "\n" if like.endswith("\n") else ""
+    return json.dumps(data, indent=indent or None, ensure_ascii=like.isascii()) + end
+
+
+def _walk(value: object, lang: str) -> object:
+    if isinstance(value, str):
+        return rewrite(Doc(value, lang))
+    if isinstance(value, list):
+        return [_walk(v, lang) for v in value]
+    if isinstance(value, dict):
+        return {k: _walk(v, lang) for k, v in value.items()}
+    return value
+
+
+def fix_json(text: str, lang: str) -> str | None:
+    """A JSON file whose dashes may be ``\\u2014`` escapes: its strings are
+    rewritten through the parser. Only a file that round-trips byte for
+    byte is touched, so no other formatting changes; None otherwise."""
+    data = json.loads(text)
+    if _dump(data, text) != text:
+        return None
+    return _dump(_walk(data, lang), text)
+
+
 def fix_patches(text: str, lang: str) -> str:
     """A locale's ``*_patches.json``: each pair's pattern matches English
     output, so it is rewritten as English; its replacement as ``lang``."""
     data = json.loads(text)
     data["patches"] = [_patch_pair(pair, lang) for pair in data.get("patches", [])]
     data = {k: rewrite(Doc(v)) if isinstance(v, str) else v for k, v in data.items()}
-    indent = len(text[2:]) - len(text[2:].lstrip(" "))
-    return json.dumps(data, indent=indent, ensure_ascii=False) + "\n"
+    return _dump(data, text)
 
 
 def fix_file(path: Path, text: str) -> str | None:
@@ -435,6 +481,8 @@ def fix_file(path: Path, text: str) -> str | None:
     parsing (the file is then left for a person)."""
     if path.name.endswith("_patches.json"):
         return fix_patches(text, lang_of(str(path)))
+    if path.suffix == ".json" and _JSON_ESCAPE_RE.search(text):
+        return fix_json(text, lang_of(str(path)))
     doc = Doc(text, lang_of(str(path)), is_code(str(path)))
     new = rewrite(doc)
     if _parses(path, new) or not _parses(path, text):
@@ -467,21 +515,26 @@ def _apply(path: Path, text: str) -> bool:
     return True
 
 
+def _one(path: Path, check: bool) -> tuple[int, bool]:
+    """(em dashes found, whether the file could not be fixed) for one file."""
+    text = _read(path)
+    found = 0 if text is None else count_in(path, text)
+    if not found or text is None:
+        return 0, False
+    if check:
+        print(f"{path}: {found} em dash(es)")
+        return found, False
+    return found, not _apply(path, text)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("paths", nargs="+", type=Path)
     parser.add_argument("--check", action="store_true", help="report only; exit 1 if any")
     args = parser.parse_args(argv)
-    found, failed = 0, 0
-    for path in _files(args.paths):
-        text = _read(path)
-        if text is None or not count(text):
-            continue
-        found += count(text)
-        if args.check:
-            print(f"{path}: {count(text)} em dash(es)")
-        elif not _apply(path, text):
-            failed += 1
+    results = [_one(path, args.check) for path in _files(args.paths)]
+    found = sum(n for n, _ in results)
+    failed = any(bad for _, bad in results)
     print(f"strip_em_dashes: {found} em dash(es) {'found' if args.check else 'replaced'}")
     return 1 if (args.check and found) or failed else 0
 

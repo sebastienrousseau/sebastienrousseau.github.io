@@ -183,7 +183,7 @@ Moving from demo to production in financial services surfaced a set of risks tha
 
 ## Governance Requirements Before Deployment
 
-Financial services practitioners operating in 2023 were not waiting for regulatory certainty before deploying: but leading institutions adopted model risk management (MRM) frameworks adapted from SR 11-7 and SS3/18 guidance:
+Financial services practitioners operating in 2023 were not waiting for regulatory certainty before deploying, but leading institutions adopted model risk management (MRM) frameworks adapted from SR 11-7 and SS3/18 guidance:
 
 **Model inventory and documentation.** LLMs deployed for business functions require documentation of training data provenance, fine-tuning methodology, known failure modes, and performance on domain-specific validation sets.
 
@@ -197,7 +197,7 @@ Financial services practitioners operating in 2023 were not waiting for regulato
 
 **What is the difference between a large language model and a foundation model?**
 
-A large language model (LLM) is a model trained on text data at scale to predict and generate language. A foundation model is a broader term for any large pre-trained model that can be adapted (fine-tuned or prompted) for multiple downstream tasks: including LLMs but also vision models, code models, and multimodal models. GPT-4 is both an LLM and a foundation model. DALL-E 3 is a foundation model but not an LLM. In practice, the terms are often used interchangeably when referring to text-generation systems.
+A large language model (LLM) is a model trained on text data at scale to predict and generate language. A foundation model is a broader term for any large pre-trained model that can be adapted (fine-tuned or prompted) for multiple downstream tasks, including LLMs but also vision models, code models, and multimodal models. GPT-4 is both an LLM and a foundation model. DALL-E 3 is a foundation model but not an LLM. In practice, the terms are often used interchangeably when referring to text-generation systems.
 
 **What is retrieval-augmented generation and why does it matter for financial services?**
 

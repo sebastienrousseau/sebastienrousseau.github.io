@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Nahaufnahme eines Entwickler-Terminals, das Rust-Compiler-Output durchläuft: die sichtbare Disziplin eines speichersicheren, auditierbaren kryptografischen Substrats unter dem Authentifizierungsbestand einer Enterprise-Bank"
+banner_alt: "Nahaufnahme eines Entwickler-Terminals, das Rust-Compiler-Output durchläuft, die sichtbare Disziplin eines speichersicheren, auditierbaren kryptografischen Substrats unter dem Authentifizierungsbestand einer Enterprise-Bank"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Alle Rechte vorbehalten."
 date: "June 22, 2026"
-description: "hsh ist ein reines Rust-Kryptografie-Framework, das Tier-1-Banken die Migration von Legacy-Passwort-Hashes auf Argon2id ohne Ausfallzeit ermöglicht: mit HSM-Peppering und ohne C-FFI-Speicherrisiken, für DORA-Resilienz."
+description: "hsh ist ein reines Rust-Kryptografie-Framework, das Tier-1-Banken die Migration von Legacy-Passwort-Hashes auf Argon2id ohne Ausfallzeit ermöglicht, mit HSM-Peppering und ohne C-FFI-Speicherrisiken, für DORA-Resilienz."
 format-detection: "telephone=no"
 hreflang: "de"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Zero-Downtime-Kryptografie-Stewardship in Rust für Banken"
 short_name: "sebastienrousseau"
-subtitle: "Wie ein reines Rust-Kryptografie-Framework Banken erlaubt, Legacy-Passwörter nahtlos auf Argon2id mit HSM-Interlocks zu aktualisieren: und was das für DORA- und Basel-III-Konformität bedeutet."
+subtitle: "Wie ein reines Rust-Kryptografie-Framework Banken erlaubt, Legacy-Passwörter nahtlos auf Argon2id mit HSM-Interlocks zu aktualisieren, und was das für DORA- und Basel-III-Konformität bedeutet."
 tags: "hsh, Rust, Banking, Kryptografie, Argon2id, HSM, DORA, Basel-III, Sicherheit, Open-Source, operative Resilienz"
 theme-color: "0, 83, 191"
 title: "Passwortmanagement im Enterprise-Banking sichern: Multi-Algorithmus-Hashing und Upgrades mit hsh"
@@ -47,7 +47,7 @@ viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 atom_link: "https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026/rss.xml"
 category: "Technology"
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "hsh ist ein reines Rust-Kryptografie-Framework, das Tier-1-Banken die Migration von Legacy-Passwort-Hashes auf Argon2id ohne Ausfallzeit ermöglicht: mit HSM-Peppering und ohne C-FFI-Speicherrisiken, für DORA-Resilienz."
+item_description: "hsh ist ein reines Rust-Kryptografie-Framework, das Tier-1-Banken die Migration von Legacy-Passwort-Hashes auf Argon2id ohne Ausfallzeit ermöglicht, mit HSM-Peppering und ohne C-FFI-Speicherrisiken, für DORA-Resilienz."
 item_pub_date: "Mon, 22 Jun 2026 07:07:07 +0000"
 item_title: "Passwortmanagement im Enterprise-Banking sichern: Multi-Algorithmus-Hashing und Upgrades mit hsh"
 pub_date: "Mon, 22 Jun 2026 07:07:07 +0000"
@@ -56,7 +56,7 @@ type: "article"
 # Twitter Card
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "hsh ermöglicht Tier-1-Banken die Migration von Legacy-Passwort-Hashes auf Argon2id: ohne Ausfallzeit, mit HSM-Interlocks und speichersicherem Rust."
+twitter_description: "hsh ermöglicht Tier-1-Banken die Migration von Legacy-Passwort-Hashes auf Argon2id, ohne Ausfallzeit, mit HSM-Interlocks und speichersicherem Rust."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_title: "hsh: Zero-Downtime-Kryptografie-Stewardship in Rust"
 twitter_url: "https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026"
@@ -108,13 +108,13 @@ twitter_image_alt: "Schwarz-Weiß-Porträt von Sebastien Rousseau"
 </aside>
 <!-- lead-end -->
 
-> **Zusammenfassung.** Banking-Authentifizierung, die gegen ein Bedrohungsmodell von 2018 gebaut wurde, ist unter dem Regulierungsregime von 2026 nicht mehr zweckdienlich. GPU-beschleunigtes Cracken, ASIC-Dichte und der näher rückende Post-Quanten-Horizont haben die Sicherheitsreserve von PBKDF2 und scrypt mit frühen Parametern zusammenbrechen lassen; DORA Artikel 5 hat diesen Zerfall in eine vorstandsverantwortliche Haftung verwandelt. hsh, ein quelloffenes, reines Rust-Framework, adressiert das Problem parallel auf drei Ebenen: ein `verify_and_upgrade`-Dispatcher, der einen gespeicherten Credential bei jedem erfolgreichen Login ohne Wartungsfenster auf die aktuellen Argon2id-Parameter rehasht; eine über HSM oder KMS interlockte Peppering-Schicht, die ein Datenbank-Leak allein wertlos macht; und eine speichersichere Lieferkette, die die Angriffsfläche der Foreign-Function-Interface-Schicht klassischer C-gestützter Kryptografiebibliotheken eliminiert. Das Ergebnis ist ein Substrat, das DORA, die operationelle Risikodisziplin nach Basel III, die SM&CR-Verantwortlichkeit der Senior Manager und den Post-Quanten-Migrationshorizont nach NIST IR 8547 (FIPS 203/204/205) erfüllt: ohne das historische Massen-Reset-Programm, das früher zum Upgrade eines Authentifizierungsbestands nötig war.
+> **Zusammenfassung.** Banking-Authentifizierung, die gegen ein Bedrohungsmodell von 2018 gebaut wurde, ist unter dem Regulierungsregime von 2026 nicht mehr zweckdienlich. GPU-beschleunigtes Cracken, ASIC-Dichte und der näher rückende Post-Quanten-Horizont haben die Sicherheitsreserve von PBKDF2 und scrypt mit frühen Parametern zusammenbrechen lassen; DORA Artikel 5 hat diesen Zerfall in eine vorstandsverantwortliche Haftung verwandelt. hsh, ein quelloffenes, reines Rust-Framework, adressiert das Problem parallel auf drei Ebenen: ein `verify_and_upgrade`-Dispatcher, der einen gespeicherten Credential bei jedem erfolgreichen Login ohne Wartungsfenster auf die aktuellen Argon2id-Parameter rehasht; eine über HSM oder KMS interlockte Peppering-Schicht, die ein Datenbank-Leak allein wertlos macht; und eine speichersichere Lieferkette, die die Angriffsfläche der Foreign-Function-Interface-Schicht klassischer C-gestützter Kryptografiebibliotheken eliminiert. Das Ergebnis ist ein Substrat, das DORA, die operationelle Risikodisziplin nach Basel III, die SM&CR-Verantwortlichkeit der Senior Manager und den Post-Quanten-Migrationshorizont nach NIST IR 8547 (FIPS 203/204/205) erfüllt, ohne das historische Massen-Reset-Programm, das früher zum Upgrade eines Authentifizierungsbestands nötig war.
 
 Die meisten Authentifizierungssysteme im Enterprise-Banking ruhen noch auf einer Passwortschicht, die für ein Bedrohungsmodell von 2018 gehärtet wurde. Die Hardware, die sie bricht, ist weitergezogen. Während GPU-Farmen skalieren und kryptografisch relevante Quantencomputer (CRQCs) näher rücken, zerfällt Legacy-Hashing (PBKDF2, frühes scrypt) mit jeder Stunde, die Angreifer in der Offline-Crack-Queue verbringen. Der Zerfall verläuft lautlos: Nichts in der Produktionsdatenbank signalisiert, dass der gestern starke Hash es heute nicht mehr ist.
 
 Unter dem [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Verordnung (EU) 2022/2554: Digital Operational Resilience Act (DORA)") sind nicht rotierte, veraltete kryptografische Assets in der Produktion keine technische Schuld mehr. Sie sind namentlich benannte regulatorische Haftung.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh: reines Rust-Framework für Passwort-Hashing") schließt die Lücke. Als reines Rust-Framework verwaltet es mehrere Hash-Formate parallel und aktualisiert schwache Credentials während aktiver Login-Sitzungen im laufenden Betrieb. Die Authentifizierungsinfrastruktur richtet sich an den Resilienz-Vorgaben für 2026 aus: ohne Wartungsfenster, ohne erzwungenen Reset, ohne eine einzige Sekunde Ausfallzeit.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: reines Rust-Framework für Passwort-Hashing") schließt die Lücke. Als reines Rust-Framework verwaltet es mehrere Hash-Formate parallel und aktualisiert schwache Credentials während aktiver Login-Sitzungen im laufenden Betrieb. Die Authentifizierungsinfrastruktur richtet sich an den Resilienz-Vorgaben für 2026 aus, ohne Wartungsfenster, ohne erzwungenen Reset, ohne eine einzige Sekunde Ausfallzeit.
 
 ## 01. Das Problem der kryptografischen Erosion im Banking
 
@@ -216,7 +216,7 @@ Drei Eigenschaften sind entscheidend:
 - **Atomarität.** Re-Hashing geschieht erst nach erfolgreicher Legacy-Verifikation, innerhalb desselben Authentifizierungsereignisses. Es gibt keinen separaten Batch-Job, kein geplantes Migrationsfenster und keine destruktive Massendaten-Migration, die zurückgerollt werden müsste.
 - **Persistenz.** Die Variante `UpgradeResult::Upgraded` trägt den neuen PHC-String. Die Anwendung persistiert ihn über denselben Datenpfad, der für den Legacy-Datensatz bereits besteht: keine parallele Schreibfläche, kein Zwei-Phasen-Schreibprotokoll.
 
-**Fehlermodi.** Schlägt der Datenbankschreibvorgang fehl oder ist das KMS während des Upgrade-Schreibens kurzzeitig nicht erreichbar, gelingt die Sitzung weiterhin gegen den Legacy-Hash und der Datensatz verbleibt auf dem alten Algorithmus. Der nächste erfolgreiche Login wiederholt das Upgrade. Es gibt keinen halbmigrierten Zustand und keinen für Nutzer sichtbaren Ausfall: die Migration ist über Login-Ereignisse hinweg monoton, und die Kosten pro Datensatz für ein gescheitertes Upgrade betragen genau einen zusätzlichen Versuch beim nächsten Login.
+**Fehlermodi.** Schlägt der Datenbankschreibvorgang fehl oder ist das KMS während des Upgrade-Schreibens kurzzeitig nicht erreichbar, gelingt die Sitzung weiterhin gegen den Legacy-Hash und der Datensatz verbleibt auf dem alten Algorithmus. Der nächste erfolgreiche Login wiederholt das Upgrade. Es gibt keinen halbmigrierten Zustand und keinen für Nutzer sichtbaren Ausfall, die Migration ist über Login-Ereignisse hinweg monoton, und die Kosten pro Datensatz für ein gescheitertes Upgrade betragen genau einen zusätzlichen Versuch beim nächsten Login.
 
 ## 04. Gepepperte Hashes über HSM-/KMS-Interlock
 
@@ -224,7 +224,7 @@ Standard-Passwort-Hashing schützt gegen direkte Datenbank-Leaks; gewinnt ein An
 
 hsh führt eine robuste „Pepper"-Sicherheitsschicht ein. Durch Integration mit Hardware Security Modules (HSMs) oder Cloud-nativen Key-Management-Services (KMS) wird die finale Argon2id-Ausgabe kryptografisch mit einem hochentropischen Schlüssel umhüllt, der die sichere Hardware-Grenze nie verlässt. Wird die Nutzerdatenbank exfiltriert, besitzt der Angreifer nur verschlüsselte Blobs. Er kann mit dem Cracken der Passwörter nicht beginnen, ohne zugleich die physisch isolierte HSM-Infrastruktur der Bank zu brechen.
 
-Das folgende Architekturdiagramm verfolgt den Pfad des Geheimnisses. Der Pepper landet nie in der Datenbank; die Datenbank hält nie etwas, das eigenständig adressierbar wäre. Beide Speicher können unabhängig voneinander ausfallen: das System verliert seine Vertraulichkeit nur dann, wenn beide gemeinsam fallen.
+Das folgende Architekturdiagramm verfolgt den Pfad des Geheimnisses. Der Pepper landet nie in der Datenbank; die Datenbank hält nie etwas, das eigenständig adressierbar wäre. Beide Speicher können unabhängig voneinander ausfallen, das System verliert seine Vertraulichkeit nur dann, wenn beide gemeinsam fallen.
 
 ```mermaid
 sequenceDiagram
@@ -316,7 +316,7 @@ hsh ist ein Framework für Passwort- und Geheimnis-Hashing, keine Primitive für
 
 ## Fazit
 
-Deploy-and-forget-Passwort-Hashing ist vorbei. DORA hat kryptografische Passivität von technischer Schuld in namentlich benannte regulatorische Haftung verschoben, und die Hardware-Kurve wird jedes Jahr steiler. Der Beitrag von hsh ist kein stärkerer Algorithmus: Argon2id ist seit Jahren verfügbar. Der Beitrag ist die operative Maschinerie, um darauf zu migrieren: ohne Wartungsfenster zu planen, ohne Nutzer-Resets zu erzwingen und ohne dem Authentifizierungspfad der Bank C-basierte FFI-Shims zuzumuten.
+Deploy-and-forget-Passwort-Hashing ist vorbei. DORA hat kryptografische Passivität von technischer Schuld in namentlich benannte regulatorische Haftung verschoben, und die Hardware-Kurve wird jedes Jahr steiler. Der Beitrag von hsh ist kein stärkerer Algorithmus: Argon2id ist seit Jahren verfügbar. Der Beitrag ist die operative Maschinerie, um darauf zu migrieren, ohne Wartungsfenster zu planen, ohne Nutzer-Resets zu erzwingen und ohne dem Authentifizierungspfad der Bank C-basierte FFI-Shims zuzumuten.
 
 Der [hsh-Quellcode](https://github.com/sebastienrousseau/hsh "hsh: reines Rust-Framework für Passwort-Hashing, duale MIT-/Apache-2.0-Lizenz") ist unter dualer MIT-/Apache-2.0-Lizenz verfügbar.
 

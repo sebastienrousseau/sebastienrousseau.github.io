@@ -161,7 +161,7 @@ Eso importa más de lo que parece. La diferencia entre una norma que se desplieg
 | **Protocolo** | Protocolo y versión, con los conjuntos de cifrado ofrecidos | ¿Qué se negocia realmente en el cable, frente a lo que afirma el fichero de configuración? |
 | **Componente relacionado** | La biblioteca, la versión y la ubicación en el código que implementan lo anterior | Si se sustituye esta biblioteca, ¿qué más se mueve con ella? |
 
-La última fila es la que convierte un inventario en un plan. Una lista de algoritmos indica el tamaño del problema. Una lista de algoritmos **unida a los componentes que los implementan** indica la forma del trabajo: que es de lo que se construye realmente una secuencia de migración.
+La última fila es la que convierte un inventario en un plan. Una lista de algoritmos indica el tamaño del problema. Una lista de algoritmos **unida a los componentes que los implementan** indica la forma del trabajo, que es de lo que se construye realmente una secuencia de migración.
 
 ## El descubrimiento son cuatro problemas, no uno
 
@@ -179,7 +179,7 @@ El cuarto es el que hay que empezar ahora, porque tiene el plazo de entrega más
 
 ## Convertirlo en un control y no en un proyecto
 
-El modo de fallo por el que yo apostaría no es que los bancos se salten el inventario. Es que lo encarguen de una sola vez, entreguen una instantánea defendible en 2028 y dejen que se degrade: porque se financió como entregable de un proyecto poscuántico en lugar de construirse como un control mantenido.
+El modo de fallo por el que yo apostaría no es que los bancos se salten el inventario. Es que lo encarguen de una sola vez, entreguen una instantánea defendible en 2028 y dejen que se degrade, porque se financió como entregable de un proyecto poscuántico en lugar de construirse como un control mantenido.
 
 Un inventario criptográfico se degrada más deprisa que un registro de activos. Los certificados rotan. Las bibliotecas suben de versión por automatización de dependencias. Cambia una imagen base y un servicio entero adquiere en silencio una pila TLS distinta. Una instantánea tomada en 2028 será materialmente errónea en 2029, que es precisamente cuando el trabajo de priorización de 2031 depende de ella.
 

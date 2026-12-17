@@ -6,7 +6,7 @@
 
 `wcag-compliance.json` classifies each criterion as automated / runtime /
 manual / not-applicable. That classification describes **ssg's static
-analyser**, not this site's conformance: and treating it as a conformance
+analyser**, not this site's conformance, and treating it as a conformance
 score is a category error:
 
 * `runtime` criteria (1.4.3 contrast, 1.4.10 reflow, 1.4.11, 1.4.12, 2.4.11,

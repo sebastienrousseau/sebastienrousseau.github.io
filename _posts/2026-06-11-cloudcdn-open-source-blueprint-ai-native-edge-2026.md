@@ -218,7 +218,7 @@ CloudCDN replaces that asymmetry with a fully auditable, open-source trust model
 
 1. **Mathematical build provenance.** Under SLSA Level 3, every release is cryptographically linked to its open-source GitHub repository. A CISO can verify (mathematically, not contractually) that the binary running on Cloudflare's global edge nodes contains exactly the audited source code.
 2. **Continuous, public security audits.** The codebase is subjected to automated scans, public vulnerability disclosure, and peer-reviewed code audits. Obscurity is not a control; review is.
-3. **No vendor lock-in (DORA Article 28).** DORA requires banks to prove a clear, tested exit strategy from critical third-party providers. Because CloudCDN is open source and built on standard serverless primitives, institutions can migrate edge configurations from Cloudflare to other serverless runtimes or private Kubernetes clusters: and evidence that capability to the regulator.
+3. **No vendor lock-in (DORA Article 28).** DORA requires banks to prove a clear, tested exit strategy from critical third-party providers. Because CloudCDN is open source and built on standard serverless primitives, institutions can migrate edge configurations from Cloudflare to other serverless runtimes or private Kubernetes clusters, and evidence that capability to the regulator.
 
 ## The Bank-Grade Edge Pattern
 
@@ -233,7 +233,7 @@ CloudCDN is engineered to meet the compliance standards of the global financial 
 
 ### Global Systemically Important Banks (G-SIBs)
 
-G-SIBs run massive transaction volumes across multiple jurisdictions. The priority is replacing fragmented legacy perimeter controls with a single, unified edge plane. Deploying the CloudCDN pattern lets a G-SIB standardise security policies, API gateways, and agentic governance globally: and generate DORA-compliant evidence pipelines as a by-product of operation rather than a quarterly scramble.
+G-SIBs run massive transaction volumes across multiple jurisdictions. The priority is replacing fragmented legacy perimeter controls with a single, unified edge plane. Deploying the CloudCDN pattern lets a G-SIB standardise security policies, API gateways, and agentic governance globally, and generate DORA-compliant evidence pipelines as a by-product of operation rather than a quarterly scramble.
 
 ### Transaction and Corporate Banks
 

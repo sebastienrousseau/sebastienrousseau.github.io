@@ -38,7 +38,7 @@ let mut comrak_options = ComrakOptions::default();
 comrak_options.render.unsafe_ = true;   // raw HTML allowed
 comrak_options.render.escape  = false;
 ```
-So the *code* asks comrak to pass raw HTML through: and Linux honours it.
+So the *code* asks comrak to pass raw HTML through, and Linux honours it.
 On macOS the compiled `comrak 0.28.0` / `mdx-gen 0.0.1` path escapes it
 anyway. This is a platform-divergent defect in the pinned markdown stack,
 **not** a config error and **not** fixable downstream in site content.

@@ -333,7 +333,7 @@ _SMALL_OG_MARKERS = ("divider", "/logos/", "sebastienrousseau.webp")
 
 
 def _is_raster_banner(url: str) -> bool:
-    """A genuine large raster image: not an SVG, logo, portrait, or divider."""
+    """A genuine large raster image, not an SVG, logo, portrait, or divider."""
     u = url.lower()
     return u.endswith((".webp", ".png", ".jpg", ".jpeg")) and not any(
         marker in u for marker in _SMALL_OG_MARKERS
@@ -1077,9 +1077,9 @@ def inject_kpi_stamp(html_text: str) -> str:
 # reachable from the English pages alone (74 dated articles, 43 landing
 # pages), none of them present in the 6,410-URL sitemap.
 #
-# Rewriting at the output layer fixes every generator at once: including
+# Rewriting at the output layer fixes every generator at once, including
 # topic_link.py, which actively emits the `index.html` form into the source
-# markdown: without touching 1,866 source files.
+# markdown, without touching 1,866 source files.
 #
 # The pattern has to tolerate unquoted attribute values, because the ssg
 # release CI pins minifies pages and strips attribute quotes; that is the
@@ -1143,7 +1143,7 @@ def align_jsonld_inlanguage(html_text: str) -> str:
     The translation-time localiser walks each page's JSON-LD, but a handful of
     content items (a non-dated whitepaper, some late-added articles) slip
     through with the EN identity graph's ``inLanguage="en-GB"`` on their
-    WebSite / ProfilePage nodes while ``<html lang>`` is the locale: which
+    WebSite / ProfilePage nodes while ``<html lang>`` is the locale, which
     ``test_jsonld_localized`` flags. This postbuild belt-and-suspenders pass
     runs on every page and only touches mismatched values, so correctly
     localised pages (and all EN pages) are left byte-for-byte unchanged.
@@ -1172,7 +1172,7 @@ def fix_article_og_type(html_text: str) -> str:
     ``og:type=website``; promote those to ``article`` so social + news
     crawlers classify them correctly. The reverse also happens: the home
     page has no Article node yet shipped ``og:type=article``, which
-    mistypes the site's most-shared URL: so demote a page with no
+    mistypes the site's most-shared URL, so demote a page with no
     Article-family node back to ``website``. Idempotent."""
     if _ARTICLE_TYPE_RE.search(html_text):
         return _OGTYPE_WEBSITE_RE.sub(r"\1article\2", html_text, count=1)
@@ -1245,7 +1245,7 @@ def clean_meta_description(page: Path, html_text: str) -> str:
     # scraped, however clean the scrape looks. The home page shipped
     # og:/twitter:description scraped from its own nav chrome, "Read as…
     # Everyone Boards Engineers Regulators What I build …" truncated
-    # mid-sentence on a comma: which passed _is_clean_desc (no markup
+    # mid-sentence on a comma, which passed _is_clean_desc (no markup
     # markers) and so was never repaired. Authored copy always wins.
     authored = _desc_from_source(page)
     raw: str | None

@@ -212,7 +212,7 @@ Durch den Einsatz einer Open-Source-Python-Bibliothek erzielen Institute deutlic
 
 ## Eine eingegrenzte Interbank-Pipeline entwerfen
 
-Eine zentrale Schwachstelle im Interbank-Clearing ist die „unkontrollierte Batch-Erzeugung": das Generieren von Dateien ohne klar abgegrenzte Verifikationsschleife. pacs008 ist so konzipiert, dass es als zentrale Validierungs-Engine innerhalb einer streng gesteuerten, mehrstufigen Transaktionspipeline arbeitet.
+Eine zentrale Schwachstelle im Interbank-Clearing ist die „unkontrollierte Batch-Erzeugung", das Generieren von Dateien ohne klar abgegrenzte Verifikationsschleife. pacs008 ist so konzipiert, dass es als zentrale Validierungs-Engine innerhalb einer streng gesteuerten, mehrstufigen Transaktionspipeline arbeitet.
 
 Der nachstehende operative Ablauf zeigt, wie rohe Transaktionsdaten die pacs008-Pipeline durchlaufen, um eine kryptografisch gesicherte, schemakonforme pacs.008-Datei zu erzeugen, die in einer BAH-Hülle eingebettet ist:
 
@@ -245,7 +245,7 @@ graph TD
 Die Automatisierung von Interbankzahlungen ist eine Frage von Risikomanagement und Corporate Governance auf Vorstandsebene. Senior Manager müssen die Qualität der Transaktionsdaten unter dem Blickwinkel treuhänderischer Verantwortung und Reduktion des operationellen Risikos behandeln:
 
 - **DORA Artikel 5 (Vorstandsverantwortung).** Begründet eine direkte, persönliche Haftung der Vorstandsmitglieder für Resilienz und Sicherheit der IKT-Operationen des Instituts. Da Interbank-Clearing eine kritische Unternehmensfunktion ist, müssen Vorstände nachweisen, dass sie robuste, validierte und automatisierte Transaktionskontrollen eingeführt haben, um Betriebsstörungen oder Zahlungsverzögerungen zu verhindern.
-- **BCBS 239 (Risikodaten-Aggregation und Berichterstattung).** Fordert, dass die Berichterstattung über Finanztransaktionen genau, vollständig und in Echtzeit erfolgt. pacs008 unterstützt Institute dabei, BCBS 239-Konformität zu erreichen, indem es sicherstellt, dass Zahlungsdaten bereits an der Quelle sauber strukturiert und validiert sind: und damit die Datenlücken und manuellen Abstimmungsfehler beseitigt werden, die Legacy-Tabellenkalkulationen plagen.
+- **BCBS 239 (Risikodaten-Aggregation und Berichterstattung).** Fordert, dass die Berichterstattung über Finanztransaktionen genau, vollständig und in Echtzeit erfolgt. pacs008 unterstützt Institute dabei, BCBS 239-Konformität zu erreichen, indem es sicherstellt, dass Zahlungsdaten bereits an der Quelle sauber strukturiert und validiert sind, und damit die Datenlücken und manuellen Abstimmungsfehler beseitigt werden, die Legacy-Tabellenkalkulationen plagen.
 - **Minderung der Eigenmittelanforderung für operationelles Risiko (Basel III).** Unter den Basel-III-Vorgaben erhöhen hohe Fehlerquoten im Zahlungsverkehr und der Aufwand für manuelle Eingriffe die Kapitalanforderungen für das operationelle Risiko der Bank: Kapital, das ansonsten für Kreditvergabe oder Investitionen eingesetzt werden könnte. Die Automatisierung der Zahlungspipeline senkt diese Kapitalaufschläge direkt und erhält den Bilanzwert.
 
 ## Was das je Bankentyp bedeutet
@@ -260,7 +260,7 @@ Für Transaction Banks ist die Qualität der Zahlungsdaten ein Wettbewerbsmerkma
 
 ### Regionalbanken und kleinere Institute
 
-Regionalbanken müssen internationale Zahlungsverkehrsstandards einhalten, ohne über die massiven Technologiebudgets der G-SIBs zu verfügen. pacs008 bietet eine schlanke, kostengünstige und vollständig konforme Python-basierte Lösung, mit der kleinere Institute moderne, strukturierte Zahlungsinitiierung anbieten können: ohne teure proprietäre Middleware-Lizenzen.
+Regionalbanken müssen internationale Zahlungsverkehrsstandards einhalten, ohne über die massiven Technologiebudgets der G-SIBs zu verfügen. pacs008 bietet eine schlanke, kostengünstige und vollständig konforme Python-basierte Lösung, mit der kleinere Institute moderne, strukturierte Zahlungsinitiierung anbieten können, ohne teure proprietäre Middleware-Lizenzen.
 
 ## Fazit: Die Clearing-Roadmap für den Interbankzahlungsverkehr
 

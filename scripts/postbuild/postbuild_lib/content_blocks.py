@@ -59,7 +59,7 @@ def inject_section_rules(html: str) -> str:
     """Insert ``<hr class="section-rule" aria-hidden="true">`` BEFORE
     every prose ``<h2 id="...">`` after the first, on long-read
     articles with at least 6 such headings. Targets the anchored body
-    headings stamped by ``inject_anchor_links_and_toc``: so the
+    headings stamped by ``inject_anchor_links_and_toc``, so the
     aside-only headings (Contents, Lead, Sources) are skipped, and
     short pieces don't get visually overloaded with rules. Skipping
     the first H2 preserves the natural break from the hero section.

@@ -71,8 +71,8 @@ def test_non_jsonld_script_is_not_touched() -> None:
 # and that it decodes parsed string values only. Each early return below is
 # one of those promises. They are also the lines a happy-path test cannot
 # reach: CI runs the coverage gate pre-build, so nothing else exercises them
-# there, and the gate reported 96% on this module while a local run: where
-# a built public/ lets the smoke suite walk the same code: showed 100%.
+# there, and the gate reported 96% on this module while a local run, where
+# a built public/ lets the smoke suite walk the same code, showed 100%.
 
 
 def test_non_string_scalars_survive_unchanged():

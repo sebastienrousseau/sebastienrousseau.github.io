@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "July 7, 2026"
-description: "Retail banking got its API standard a decade ago. Corporate banking never did: and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has become a fault line."
+description: "Retail banking got its API standard a decade ago. Corporate banking never did, and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has become a fault line."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -52,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-07-07-corporate-banking-api-stand
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Retail banking got its API standard a decade ago. Corporate banking never did: and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has become a fault line."
+item_description: "Retail banking got its API standard a decade ago. Corporate banking never did, and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has become a fault line."
 item_guid: "https://sebastienrousseau.com/2026-07-07-corporate-banking-api-standard-agentic-mcp-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-07-07-corporate-banking-api-standard-agentic-mcp-2026/rss.xml"
 item_pub_date: "Tue, 07 Jul 2026 07:07:07 +0000"
@@ -81,14 +81,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Corporate banking never got the API standard retail did. Now AI agents and MCP have made integration a runtime decision: and the gap is a fault line."
+twitter_description: "Corporate banking never got the API standard retail did. Now AI agents and MCP have made integration a runtime decision, and the gap is a fault line."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "Corporate Banking's Missing API Standard in the Agentic Era"
 twitter_url: "https://sebastienrousseau.com/2026-07-07-corporate-banking-api-standard-agentic-mcp-2026"
 
-excerpt: "Retail banking got its API standard a decade ago. Corporate banking never did: and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has stopped being a nuisance and become a fault line. A concrete failure mode, the strategic choice it forces, and what a corporate banking API standard has to mandate."
+excerpt: "Retail banking got its API standard a decade ago. Corporate banking never did, and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has stopped being a nuisance and become a fault line. A concrete failure mode, the strategic choice it forces, and what a corporate banking API standard has to mandate."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -103,11 +103,11 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era
 
-**Retail banking got its API standard a decade ago. Corporate banking never did: and in 2026 that omission has stopped being a nuisance and become a fault line.** [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) gave the industry a common grammar; it never gave it a common, agent-ready surface. Now the caller has changed. It is no longer a developer with a quarter to burn on integration, but a model discovering tools at runtime and moving money inside policy bands. The ambiguity that corporate treasurers have quietly absorbed for twenty years is about to be handed to software that cannot absorb it: while the data layer beneath is being forced structured whether banks like it or not. This is what the missing direction costs, why agents make today's fragmentation unsafe rather than merely inefficient, and what a corporate banking API standard has to mandate before autonomous treasury can scale.
+**Retail banking got its API standard a decade ago. Corporate banking never did, and in 2026 that omission has stopped being a nuisance and become a fault line.** [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) gave the industry a common grammar; it never gave it a common, agent-ready surface. Now the caller has changed. It is no longer a developer with a quarter to burn on integration, but a model discovering tools at runtime and moving money inside policy bands. The ambiguity that corporate treasurers have quietly absorbed for twenty years is about to be handed to software that cannot absorb it, while the data layer beneath is being forced structured whether banks like it or not. This is what the missing direction costs, why agents make today's fragmentation unsafe rather than merely inefficient, and what a corporate banking API standard has to mandate before autonomous treasury can scale.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 gave corporate banking a common grammar; it never gave it a common, agent-ready surface. That was survivable while a human integrator absorbed the ambiguity. Now the caller is a model discovering tools at runtime and moving money inside policy bands: and it cannot absorb it. This is what the missing direction costs, why agents make today's fragmentation unsafe rather than merely inefficient, and what a corporate banking API standard has to mandate before autonomous treasury can scale.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 gave corporate banking a common grammar; it never gave it a common, agent-ready surface. That was survivable while a human integrator absorbed the ambiguity. Now the caller is a model discovering tools at runtime and moving money inside policy bands, and it cannot absorb it. This is what the missing direction costs, why agents make today's fragmentation unsafe rather than merely inefficient, and what a corporate banking API standard has to mandate before autonomous treasury can scale.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>The grammar is standardised; the surface is not.</strong> ISO 20022 standardised the data. Nobody standardised the interface: the last unstandardised layer, and the one agents cannot work around.</li>
@@ -124,22 +124,22 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Corporate banking has the grammar, not the surface.** ISO 20022 standardised the data; nobody standardised the API. That was survivable while a human integrator absorbed the ambiguity: a model at runtime cannot.
 > - **The caller changed.** MCP made tool discovery a runtime decision. An agent that was meant to abolish the M×N integration problem meets it again at the bank boundary, where each institution is a bespoke server with its own semantics.
 > - **Fragmentation now moves money wrongly, at machine speed.** One timeout, three banks, three contradictory truths: a duplicate at A, a stuck instruction at B, a silent failure at C. Idempotency and a deterministic error grammar become load-bearing.
-> - **Wrapping each bank in an MCP server relocates the swamp.** Forty servers, forty semantics, no shared non-functional floor: and a non-deterministic model with write access to payment rails, squarely a SR 11-7 / DORA / EU AI Act problem.
+> - **Wrapping each bank in an MCP server relocates the swamp.** Forty servers, forty semantics, no shared non-functional floor, and a non-deterministic model with write access to payment rails, squarely a SR 11-7 / DORA / EU AI Act problem.
 > - **Standardise your own surface, or become the commodity.** The banks that publish an ISO 20022-native, agent-ready API now become the default counterparties for autonomous treasury; the rest rent their client relationship to whoever owns the adapter.
 
 ## Two banking worlds, one of them standardised
 
-Look at retail and the picture is messy but navigable. Europe has UK Open Banking and the Berlin Group's NextGenPSD2, the latter adopted by more than three-quarters of European banks and treated in practice as a de facto standard. The United States has the Financial Data Exchange, now spanning more than sixty million consumer accounts. Australia has the Consumer Data Right. None of these is global, and none is likely to become global: but each is a real, versioned, machine-testable contract, and where the contracts run out, the aggregators (Plaid, Tink, TrueLayer, Salt Edge) absorb the difference behind a single interface. Retail fragmentation is a tax. It is not a wall.
+Look at retail and the picture is messy but navigable. Europe has UK Open Banking and the Berlin Group's NextGenPSD2, the latter adopted by more than three-quarters of European banks and treated in practice as a de facto standard. The United States has the Financial Data Exchange, now spanning more than sixty million consumer accounts. Australia has the Consumer Data Right. None of these is global, and none is likely to become global, but each is a real, versioned, machine-testable contract, and where the contracts run out, the aggregators (Plaid, Tink, TrueLayer, Salt Edge) absorb the difference behind a single interface. Retail fragmentation is a tax. It is not a wall.
 
 Corporate and wholesale banking has no equivalent. A multinational treasury reaches its banks through host-to-host file pipes, a dozen bespoke portals, a treasury-management system, or an aggregator: usually all four at once. This is not a straw man: McKinsey's own transaction-banking research has catalogued the same legacy for years, describing how banks lean on host-to-host and SFTP file transfer, listing the well-known failure modes of file-based integration (bulky ERP formats that must be customised per corporate, an inability to handle conditional routing) and reporting that upwards of 85% of transaction-banking executives intend to invest in cash-management APIs. The appetite for APIs is not in doubt. What is missing is the common contract they point at.
 
 Because the usual candidates are not it. ISO 20022 is regularly mistaken for the missing standard, but it is a data grammar, not an API contract: pain.001 tells you how to *phrase* a credit transfer, not which endpoint creates one, how it authenticates, how it paginates, or how it tells you it failed. BIAN gives the industry a shared semantic reference model, not an enforced interface. Swift's Payment Initiation and Instant Cash Reporting APIs are a genuine move towards standardisation, but they are network-centric and still emerging, not a universal surface. The Berlin Group's openFinance framework is reaching towards corporate use cases (account opening, trade finance, dynamic recurring payments) but it is European, early, and premium-by-agreement. Assemble all of it and you still do not have a binding, global corporate banking API standard. You have building materials and no blueprint.
 
-## Why the fragmentation survived: and why that is ending
+## Why the fragmentation survived, and why that is ending
 
 For twenty years this was tolerable, because the integrator was human and patient. A corporate onboarded a handful of banking connections over months, sometimes quarters. Each was a project: certificates exchanged, a penny test run, a mapping document argued over. The cost was real but paid once per relationship and amortised across years of subsequent payments. When a bank's API was under-specified (when a standard "left the rest to the implementing institution", as banks themselves complain it does) a human engineer read the portal, inferred the intent, and papered over the gap. Ambiguity was survivable because a person was there to resolve it.
 
-It also survived for reasons less often said aloud. The plumbing underneath is genuinely hard to change: batch-settlement windows, overnight cycles and mainframe cores that were never designed to answer a real-time question. And fragmentation is not only an accident: it is, quietly, a form of lock-in. Every bespoke host-to-host pipe a treasurer builds is a switching cost that accrues to the incumbent. A bank that is difficult to integrate is, at the margin, a bank that is difficult to leave. None of this is conspiratorial; it is ordinary incentive. But it explains why an industry that has agreed on a data grammar has never agreed on a surface: and why the surface is the last unstandardised layer left. The reason it can no longer hold is that the layer beneath it is being forced structured on a deadline, and the layer above it has just acquired a new, impatient user.
+It also survived for reasons less often said aloud. The plumbing underneath is genuinely hard to change: batch-settlement windows, overnight cycles and mainframe cores that were never designed to answer a real-time question. And fragmentation is not only an accident: it is, quietly, a form of lock-in. Every bespoke host-to-host pipe a treasurer builds is a switching cost that accrues to the incumbent. A bank that is difficult to integrate is, at the margin, a bank that is difficult to leave. None of this is conspiratorial; it is ordinary incentive. But it explains why an industry that has agreed on a data grammar has never agreed on a surface, and why the surface is the last unstandardised layer left. The reason it can no longer hold is that the layer beneath it is being forced structured on a deadline, and the layer above it has just acquired a new, impatient user.
 
 ## The caller has changed
 
@@ -155,7 +155,7 @@ Strip the agent down to what it actually needs from a banking counterparty and t
 2. **One authentication model**: a financial-grade OAuth2/mTLS profile (FAPI is the obvious anchor), not a different handshake per bank.
 3. **Idempotency as a guarantee**: a unique instruction reference that makes a retried payment a no-op, because an agent *will* retry.
 4. **A deterministic error grammar**: the same failure meaning the same thing everywhere, so the model can reason about it.
-5. **Semantic versioning and capability discovery**: so an agent can tell what a counterparty can do this quarter without a human release note.
+5. **Semantic versioning and capability discovery**, so an agent can tell what a counterparty can do this quarter without a human release note.
 6. **Structured ISO 20022 payloads, consent and entitlements, and a tamper-evident audit trail**: the substance, the permission, and the evidence.
 
 Set that against corporate banking as it exists and every line fractures into *N* dialects: one per bank. The agent that was supposed to abolish the M×N problem meets it again at the bank boundary, because each institution is, in effect, a bespoke server with its own grammar for "balance", its own notion of "payment status", its own auth dance and its own idea of what an error is. The protocol standardised the agent's side of the wire. Nobody standardised the bank's.
@@ -170,7 +170,7 @@ Three banks, one condition, three contradictory truths: duplicate funds out the 
 
 ## Why "wrap every bank in an MCP server" is not the fix
 
-The reflexive answer is to give each bank an MCP server and be done. It does not hold, because it relocates the fragmentation rather than removing it. Forty banks become forty servers with forty semantics, forty auth flows and no shared meaning: and, critically, no shared non-functional floor: no common latency budget, no agreed availability tier, no comparable idempotency guarantee. The failure mode above survives the wrapper intact. Worse, the caller is now a non-deterministic model with write access to payment rails, which is not merely an integration question but a model-risk and operational-resilience one that lands squarely on SR 11-7, DORA and the EU AI Act. MCP's human-in-the-loop primitives (elicitation for confirmation, sampling for reasoning) are necessary and welcome, but a confirmation dialog is not a substitute for a counterparty that behaves predictably. You cannot govern at scale what you cannot describe uniformly. A thousand bespoke servers is not a standard; it is the same swamp with a JSON-RPC veneer.
+The reflexive answer is to give each bank an MCP server and be done. It does not hold, because it relocates the fragmentation rather than removing it. Forty banks become forty servers with forty semantics, forty auth flows and no shared meaning, and, critically, no shared non-functional floor: no common latency budget, no agreed availability tier, no comparable idempotency guarantee. The failure mode above survives the wrapper intact. Worse, the caller is now a non-deterministic model with write access to payment rails, which is not merely an integration question but a model-risk and operational-resilience one that lands squarely on SR 11-7, DORA and the EU AI Act. MCP's human-in-the-loop primitives (elicitation for confirmation, sampling for reasoning) are necessary and welcome, but a confirmation dialog is not a substitute for a counterparty that behaves predictably. You cannot govern at scale what you cannot describe uniformly. A thousand bespoke servers is not a standard; it is the same swamp with a JSON-RPC veneer.
 
 ## Two futures, and a strategic choice
 
@@ -182,11 +182,11 @@ The strategic content of the choice is blunt. A bank that becomes an endpoint be
 
 ## What the standard has to mandate
 
-The direction that is missing is not exotic. Every component exists in the open already: ISO 20022 for data, Swift's Payment Initiation and Instant Cash Reporting APIs for reference operations, BIAN for semantics, the Berlin Group's openFinance for the consent-and-catalogue pattern, FAPI for financial-grade auth, MCP for tool exposure, A2A for agent-to-agent orchestration. What is absent is the act of assembling them into a binding contract for the corporate space: and the discipline to specify two floors, not one. The existing B2B-API literature, McKinsey's included, treats APIs largely as a growth and experience opportunity. It says little about determinism, runtime capability discovery, or standardised non-functionals: exactly the omission agents cannot tolerate. So the standard must be explicit about both what the interface *is* and how it *behaves under governance*.
+The direction that is missing is not exotic. Every component exists in the open already: ISO 20022 for data, Swift's Payment Initiation and Instant Cash Reporting APIs for reference operations, BIAN for semantics, the Berlin Group's openFinance for the consent-and-catalogue pattern, FAPI for financial-grade auth, MCP for tool exposure, A2A for agent-to-agent orchestration. What is absent is the act of assembling them into a binding contract for the corporate space, and the discipline to specify two floors, not one. The existing B2B-API literature, McKinsey's included, treats APIs largely as a growth and experience opportunity. It says little about determinism, runtime capability discovery, or standardised non-functionals: exactly the omission agents cannot tolerate. So the standard must be explicit about both what the interface *is* and how it *behaves under governance*.
 
 ### The technical floor
 
-- **An OpenAPI-first contract with a canonical MCP tool manifest generated from it**: not hand-written beside it, so the tools an agent sees can never drift from the API the bank runs.
+- **An OpenAPI-first contract with a canonical MCP tool manifest generated from it**, not hand-written beside it, so the tools an agent sees can never drift from the API the bank runs.
 - **FAPI-grade authentication and consent** as the single handshake across the surface.
 - **Idempotency and a deterministic error taxonomy**: stable codes, one meaning per failure, documented in the contract itself.
 - **ISO 20022-native payloads**, structured and hybrid-address ready.
@@ -216,11 +216,11 @@ If you accept that the caller has changed, the work is concrete and breaks into 
 
 ## The forcing function
 
-The industry has just proved it can move when something forces it. Swift's structured-address cut-over of November 2026 (after which unstructured addresses in cross-border payments are simply rejected, with no contingency conversion) has dragged a reluctant market towards structured ISO 20022 data on a fixed date, reinforced by the CPMI's end-2027 push for harmonised data requirements across the G20 payments programme. Notice what both efforts standardise: the data, not the interface. The grammar is being forced clean. The surface has been left to each bank's discretion: which is precisely the discretion agents cannot work with. For an agent, that means the payloads will finally be consistent while the behaviour behind them remains divergent: an inversion of what a machine actually needs, which is predictable behaviour first and clean data second.
+The industry has just proved it can move when something forces it. Swift's structured-address cut-over of November 2026 (after which unstructured addresses in cross-border payments are simply rejected, with no contingency conversion) has dragged a reluctant market towards structured ISO 20022 data on a fixed date, reinforced by the CPMI's end-2027 push for harmonised data requirements across the G20 payments programme. Notice what both efforts standardise: the data, not the interface. The grammar is being forced clean. The surface has been left to each bank's discretion, which is precisely the discretion agents cannot work with. For an agent, that means the payloads will finally be consistent while the behaviour behind them remains divergent: an inversion of what a machine actually needs, which is predictable behaviour first and clean data second.
 
 So this is the unforced error to avoid: waiting for a global committee to bless a corporate banking API standard before acting. The banks that publish an ISO 20022-native, agent-ready surface now (an OpenAPI contract, an MCP manifest generated from it, financial-grade auth, and non-functional floors they will actually stand behind) will become the default counterparties for autonomous treasury. Their tools will be the ones the agents can discover, trust and call without a human in the middle. The banks that wait will be reachable only through an aggregator's abstraction, renting their own client relationship to whoever owns the adapter.
 
-Grammar without direction is not a standard. ISO 20022 told corporate banking how to speak. It never told it where to go. The agents have arrived, fluent and impatient, and the map still is not there. Drawing it is now the most consequential piece of infrastructure work in transaction banking: and, for once, the deadline is being set not by a regulator but by the machines already waiting at the interface.
+Grammar without direction is not a standard. ISO 20022 told corporate banking how to speak. It never told it where to go. The agents have arrived, fluent and impatient, and the map still is not there. Drawing it is now the most consequential piece of infrastructure work in transaction banking, and, for once, the deadline is being set not by a regulator but by the machines already waiting at the interface.
 
 ## Frequently Asked Questions
 

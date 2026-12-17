@@ -213,7 +213,7 @@ Non. Les orientations indiquent qu'elles sont censées concerner au premier chef
 Cela en diverge. La SS1/23, en vigueur depuis le 17 mai 2024, est neutre sur le plan technologique et n'exclut ni l'IA ni l'apprentissage automatique. Un groupe bancaire exploitant le même modèle dans les deux juridictions fait désormais face à des réponses de périmètre différentes, raison pour laquelle gouverner selon la norme la plus stricte est la voie pratique.
 
 **Faut-il retirer les outils d'IA générative de notre inventaire des modèles maintenant qu'ils sont hors périmètre ?**  
-Non : et c'est la décision la plus susceptible d'être regrettée. L'exhaustivité de l'inventaire coûte peu à entretenir et cher à reconstituer. Marquez plutôt ces systèmes comme en attente de classement, afin que le registre reflète ce qui est réellement déployé quand le cadre arrivera.
+Non, et c'est la décision la plus susceptible d'être regrettée. L'exhaustivité de l'inventaire coûte peu à entretenir et cher à reconstituer. Marquez plutôt ces systèmes comme en attente de classement, afin que le registre reflète ce qui est réellement déployé quand le cadre arrivera.
 
 ## Références
 

@@ -189,7 +189,7 @@ El Dr. Intallura argumentó que el enfoque habitual de «esperar y ver» entre l
 
 - **El ROI a corto plazo es real.** En pruebas empíricas, HSBC ha superado a los modelos que están actualmente en producción, ha conectado el trabajo cuántico con otras áreas del negocio, ha utilizado la cuántica para profundizar las relaciones con algunos de sus mayores clientes y ha atraído nuevo negocio significativo hacia **HSBC Innovation Banking**.
 - **La cuántica tiene una curva de adopción pronunciada.** Construir capacidad, fijar estrategia, asegurar financiación y ejecutar ciclos de experimentación dentro de una organización fuertemente regulada no es tarea corta. Los procesos deben probarse y adaptarse de forma sistemática a la tecnología.
-- **La cuántica es un ecosistema.** Ningún actor llega solo. Cada paper de investigación, POC y piloto que HSBC ha ejecutado se ha hecho en estrecha colaboración con un proveedor cuántico: y, en algunos casos, la colaboración se extiende a la academia, los reguladores y el Gobierno.
+- **La cuántica es un ecosistema.** Ningún actor llega solo. Cada paper de investigación, POC y piloto que HSBC ha ejecutado se ha hecho en estrecha colaboración con un proveedor cuántico, y, en algunos casos, la colaboración se extiende a la academia, los reguladores y el Gobierno.
 
 **Directriz de cierre para el consejo:** *«La capacidad que necesitarán el primer día de la tolerancia a fallos es la capacidad que construyan ahora».*
 

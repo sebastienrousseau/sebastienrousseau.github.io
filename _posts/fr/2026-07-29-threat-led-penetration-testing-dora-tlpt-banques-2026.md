@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Une désignation, pas une auto-évaluation.</strong> Les autorités compétentes identifient les entités tenues de réaliser un TLPT, selon l'importance systémique, la taille et le profil de risque TIC. Les microentreprises sont exclues. On n'y entre pas de son plein gré, et on n'en sort pas discrètement.</li>
   <li><strong>Le marché des fournisseurs est la contrainte.</strong> L'Article 27 fixe des exigences d'accréditation ou d'adhésion à un code de conduite formel, un rapport d'assurance indépendant et une assurance responsabilité civile professionnelle couvrant notamment la faute et la négligence. Le vivier est étroit, et toutes les entités désignées de l'Union sont calées sur la même horloge triennale.</li>
-  <li><strong>Les équipes rouges internes ne peuvent pas porter le programme.</strong> Elles sont autorisées pour deux tests sur trois au maximum, sous réserve d'approbation prudentielle et de maîtrise des conflits d'intérêts : et le renseignement sur les menaces doit venir de l'extérieur de l'établissement dans tous les cas.</li>
+  <li><strong>Les équipes rouges internes ne peuvent pas porter le programme.</strong> Elles sont autorisées pour deux tests sur trois au maximum, sous réserve d'approbation prudentielle et de maîtrise des conflits d'intérêts, et le renseignement sur les menaces doit venir de l'extérieur de l'établissement dans tous les cas.</li>
   <li><strong>Vos fonctions critiques externalisées sont dans le périmètre.</strong> Lorsqu'une fonction critique ou importante dépend d'un prestataire tiers de services TIC, ce prestataire peut être entraîné dans le test. Le contrat doit l'autoriser avant la discussion de cadrage, pas après.</li>
 </ul>
 <p class="post-lead-related"><strong>À lire également :</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">L'indice de résilience bancaire en 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, le règlement européen sur l'IA et la souveraineté des données</a>.</p>
@@ -158,7 +158,7 @@ Les établissements qui traitent l'achat de prestations de tests comme un sourci
 
 Les banques dotées d'une capacité offensive mature demandent, à juste titre, si l'équipe interne peut absorber cette charge. En partie.
 
-Les prestataires de tests internes sont autorisés, sous réserve d'approbation prudentielle, de moyens suffisants et de gestion des conflits d'intérêts : mais avec deux limites dures. Des prestataires externes doivent être mandatés un test sur trois, si bien qu'une équipe interne couvre au mieux deux cycles sur trois. Et le fournisseur de renseignement sur les menaces doit être extérieur à l'établissement **pour chaque test**, y compris ceux que l'équipe interne exécute.
+Les prestataires de tests internes sont autorisés, sous réserve d'approbation prudentielle, de moyens suffisants et de gestion des conflits d'intérêts, mais avec deux limites dures. Des prestataires externes doivent être mandatés un test sur trois, si bien qu'une équipe interne couvre au mieux deux cycles sur trois. Et le fournisseur de renseignement sur les menaces doit être extérieur à l'établissement **pour chaque test**, y compris ceux que l'équipe interne exécute.
 
 Cette seconde règle est la plus intéressante, car elle ne porte pas vraiment sur la capacité. Une fonction de renseignement interne sait quelles conclusions seraient gênantes. Exiger que le renseignement vienne de l'extérieur constitue une défense structurelle contre une équipe rouge qui testerait discrètement ce que l'organisation est déjà à l'aise de voir testé : le mode de défaillance qui rend un exercice rassurant plutôt qu'instructif.
 
@@ -172,7 +172,7 @@ Pour une banque de financement et d'investissement, ce n'est pas une note de bas
 
 1. **Le contrat l'autorise-t-il ?** Les clauses de droit d'audit et de test rédigées pour une évaluation conventionnelle n'envisagent souvent pas une équipe rouge guidée par le renseignement opérant contre la production sans que les équipes d'exploitation du prestataire soient prévenues.
 2. **Qui porte le risque si le test provoque un incident ?** Entre la banque, le prestataire de tests et le fournisseur, cela doit être réglé par écrit avant le cadrage, et non négocié sous pression une fois le créneau de test réservé.
-3. **Le fournisseur peut-il servir tout le monde en même temps ?** Un prestataire concentré qui sert de nombreuses entités désignées fait face à la même demande synchronisée que le marché des prestataires de tests : et il n'a aucune obligation de vous prioriser.
+3. **Le fournisseur peut-il servir tout le monde en même temps ?** Un prestataire concentré qui sert de nombreuses entités désignées fait face à la même demande synchronisée que le marché des prestataires de tests, et il n'a aucune obligation de vous prioriser.
 
 Le travail contractuel a un délai de réalisation plus long que le test. Il a sa place dès maintenant dans le modèle de renouvellement, pour la même raison et selon la même logique que tout autre droit d'accès prudentiel.
 

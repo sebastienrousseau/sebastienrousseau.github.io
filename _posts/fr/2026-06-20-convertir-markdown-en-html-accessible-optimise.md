@@ -139,7 +139,7 @@ Le rendu Markdown paraît trivial. Un HTML de qualité éditoriale est un probl�
 
 Les propriétés web d'entreprise, les bibliothèques de documentation et les centres d'aide aux produits constituent des points de contact numériques critiques. Ils sont désormais soumis à deux pressions intenses et convergentes.
 
-La première est l'**ingestion et la découvrabilité IA**. Le contenu est de plus en plus traité par des grands modèles de langage et des pipelines de Retrieval-Augmented Generation. Un HTML plat ou malformé perturbe l'analyse des robots d'exploration, rendant la recherche et la documentation d'entreprise invisibles aux nouveaux paradigmes de recherche : notamment le [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), la navigation [ChatGPT](https://chat.openai.com/) et les agents RAG d'entreprise.
+La première est l'**ingestion et la découvrabilité IA**. Le contenu est de plus en plus traité par des grands modèles de langage et des pipelines de Retrieval-Augmented Generation. Un HTML plat ou malformé perturbe l'analyse des robots d'exploration, rendant la recherche et la documentation d'entreprise invisibles aux nouveaux paradigmes de recherche, notamment le [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), la navigation [ChatGPT](https://chat.openai.com/) et les agents RAG d'entreprise.
 
 La seconde est la **législation mondiale stricte sur l'accessibilité**. Au titre de l'[European Accessibility Act](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (pleinement applicable depuis juin 2025) et de l'[ADA Title III](https://www.ada.gov/topics/title-iii/) américaine, les plateformes de publication d'entreprise doivent garantir une accessibilité numérique complète. Le non-respect de [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) n'est plus une négligence d'ingénierie ; c'est une responsabilité civile et réglementaire qui a produit des règlements de plusieurs dizaines de millions de dollars.
 
@@ -231,7 +231,7 @@ La conformité en matière d'accessibilité et de sécurité web est désormais 
 
 ### Banques d'importance systémique mondiale (G-SIBs)
 
-Les G-SIBs gèrent d'immenses propriétés multilingues qui publient des milliers d'études, de divulgations réglementaires et de documents de relations investisseurs dans de multiples juridictions. Leur défi est celui de l'échelle et de la parité multilingue. La cible WebAssembly de HTML Generator et son moteur Rust à haut débit permettent à des bibliothèques de recherche localisées et à grande échelle d'être mises à jour, compilées et déployées mondialement en quelques secondes : sans latence de rendu ni régression d'accessibilité.
+Les G-SIBs gèrent d'immenses propriétés multilingues qui publient des milliers d'études, de divulgations réglementaires et de documents de relations investisseurs dans de multiples juridictions. Leur défi est celui de l'échelle et de la parité multilingue. La cible WebAssembly de HTML Generator et son moteur Rust à haut débit permettent à des bibliothèques de recherche localisées et à grande échelle d'être mises à jour, compilées et déployées mondialement en quelques secondes, sans latence de rendu ni régression d'accessibilité.
 
 ### Banques de transaction et corporate
 

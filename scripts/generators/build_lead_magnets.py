@@ -30,7 +30,7 @@ pure function of its input: xelatex stamps a build timestamp inside a
 *compressed* object stream, so two runs over identical markdown differ in
 45,270 of 57,408 bytes. ``SOURCE_DATE_EPOCH`` pins the trailer ``/ID`` but
 not that stream, and the one engine that does honour it (pdflatex) emits a
-4x larger file: so neither is a fix.
+4x larger file, so neither is a fix.
 
 Re-rendering unconditionally therefore made ``./build.sh`` non-idempotent
 and left ``_data/lead-magnets/pdf/`` dirty after every build and every test
@@ -64,7 +64,7 @@ COMMITTED = Path("_data/lead-magnets/pdf")
 
 # Content-affecting pandoc arguments, kept in one place so the freshness
 # stamp can hash them: changing a layout flag must invalidate every PDF.
-# The engine is deliberately NOT part of the fingerprint: which LaTeX is
+# The engine is deliberately NOT part of the fingerprint, which LaTeX is
 # installed is a property of the developer's machine, not of the repo, and
 # the committed PDF is the canonical artefact either way.
 PANDOC_OPTIONS = (

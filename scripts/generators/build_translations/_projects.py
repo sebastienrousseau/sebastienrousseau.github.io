@@ -18,7 +18,7 @@ So this pass keeps the generated markup and swaps the text, the same way
 The English reference is read from the built page rather than duplicated
 in a source module, so it cannot drift. Catalogues are positional arrays:
 repeating 29 long English excerpts in 34 files would add 200 KB of
-duplication: and ``tests/validation/test_i18n_projects`` pins the counts
+duplication, and ``tests/validation/test_i18n_projects`` pins the counts
 so a copy change on the English page fails loudly instead of silently
 shifting every translation by one.
 """

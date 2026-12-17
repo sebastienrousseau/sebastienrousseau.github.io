@@ -119,9 +119,9 @@ Esa es la tesis silenciosa en el corazón de cada escaneo de horizonte: **la ant
 No se puede pronosticar qué escenario se materializará. Sí se *puede* instrumentar para las señales tempranas que cada vector emite y preautorizar la respuesta. Cuatro movimientos convierten un escaneo de horizonte de un ejercicio de lectura en una capacidad operativa.
 
 1. **Nombrar las señales, por vector.** Para cada vector, definir los indicadores adelantados concretos que vigilará: un aumento de transacciones autenticadas pero anómalas ((in)seguridad sintética), sesiones agénticas actuando fuera de los parámetros esperados (inteligencia personalizada), o una firmeza de liquidación dependiente del código de contrato de un tercero (finanzas programables). Una señal que no ha nombrado por adelantado es una señal que racionalizará en el momento.
-2. **Fijar el disparador de escalada antes del evento.** Decida, ahora, qué movimiento de cada señal fuerza una decisión: y quién es su responsable. El modo de fallo no es perder la señal; es verla sin un umbral preacordado que obligue a actuar.
+2. **Fijar el disparador de escalada antes del evento.** Decida, ahora, qué movimiento de cada señal fuerza una decisión, y quién es su responsable. El modo de fallo no es perder la señal; es verla sin un umbral preacordado que obligue a actuar.
 3. **Preautorizar la contención.** La respuesta a un riesgo emergente de rápida evolución no puede esperar a que se reúna un comité. Ensaye los cortacircuitos (pausar un canal agéntico, endurecer una puerta de autenticación, detener la liquidación en un raíl sospechoso) y preautorícelos para que se disparen a velocidad de máquina.
-4. **Documentar la lectura.** Registre lo que vigiló, lo que se movió, lo que decidió y por qué. Cuando un supervisor pregunte cómo anticipó un riesgo, la respuesta defendible es un rastro de lectura documentado: no un relato retrospectivo. Ahí es donde el escaneo de horizonte se convierte en gobernanza auditable.
+4. **Documentar la lectura.** Registre lo que vigiló, lo que se movió, lo que decidió y por qué. Cuando un supervisor pregunte cómo anticipó un riesgo, la respuesta defendible es un rastro de lectura documentado, no un relato retrospectivo. Ahí es donde el escaneo de horizonte se convierte en gobernanza auditable.
 
 El hilo conductor: el riesgo tecnológico emergente no se gestiona adoptando menos tecnología, ni prediciendo el futuro. Se gestiona haciendo la anticipación *reproducible y probada*.
 
@@ -142,7 +142,7 @@ La tecnología emergente siempre se ha enmarcado como una cuestión de adopción
 ## Preguntas frecuentes
 
 **¿Es una predicción de lo que ocurrirá?**
-No. Como los escaneos de horizonte en los que se basa, esto es una lectura de combinaciones *plausibles* y de las señales tempranas que emiten: no un pronóstico. Su valor es la preparación, no la profecía: nombrar las señales y preautorizar la respuesta para que un banco no improvise cuando una de ellas se mueva.
+No. Como los escaneos de horizonte en los que se basa, esto es una lectura de combinaciones *plausibles* y de las señales tempranas que emiten, no un pronóstico. Su valor es la preparación, no la profecía: nombrar las señales y preautorizar la respuesta para que un banco no improvise cuando una de ellas se mueva.
 
 **¿Por qué tratar los tres vectores juntos en lugar de por separado?**
 Porque su riesgo reside en la combinación. La inteligencia personalizada afina los ataques sintéticos; la identidad sintética abusa de los raíles programables; los raíles programables dan a los sistemas agénticos un alcance autónomo e irreversible. Gestionarlos en silos pierde la amplificación que los hace sistémicos.

@@ -111,13 +111,13 @@ script-src 'self' 'unsafe-inline' 'inline-speculation-rules' https://cdn.jsdeliv
 ```
 
 **This is not currently a vulnerability.** When a page is served more than one
-policy, each is enforced independently and *all* must allow: so the strict
+policy, each is enforced independently and *all* must allow, so the strict
 meta policy binds and the header's `'unsafe-inline'` is inert today.
 
 **It is still wrong, and it should be fixed**, because it inverts defence in
 depth: the strong policy lives in the document body and the weak one at the
-edge. If meta injection ever fails on a page: a new template, a generator
-change, an `ssg` upgrade that alters head emission: that page silently
+edge. If meta injection ever fails on a page (a new template, a generator
+change, an `ssg` upgrade that alters head emission) that page silently
 degrades to `'unsafe-inline'` with nothing to catch it. `ssg` 0.0.48 already
 changed CSP emission once and broke the gate (see `normalise_csp()`).
 

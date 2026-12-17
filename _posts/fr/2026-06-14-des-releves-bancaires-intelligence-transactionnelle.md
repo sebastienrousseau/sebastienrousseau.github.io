@@ -89,7 +89,7 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="En bref">
 
-**En bref.** Les relevés bancaires sont une preuve opérationnelle : mais ils arrivent au format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF natif ou PDF scanné, chacun avec ses particularités. BankStatementParser est la boîte à outils Python open source qui les ramène à un seul modèle de transaction auditable : analyseurs ISO 20022 déterministes, repli LLM pour les PDF désordonnés, OCR pour les scans, vérification du solde, catégorisation et un mode de révision interactive que la trésorerie peut réellement utiliser.
+**En bref.** Les relevés bancaires sont une preuve opérationnelle, mais ils arrivent au format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF natif ou PDF scanné, chacun avec ses particularités. BankStatementParser est la boîte à outils Python open source qui les ramène à un seul modèle de transaction auditable : analyseurs ISO 20022 déterministes, repli LLM pour les PDF désordonnés, OCR pour les scans, vérification du solde, catégorisation et un mode de révision interactive que la trésorerie peut réellement utiliser.
 
 **Points clés à retenir :**
 

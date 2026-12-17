@@ -175,7 +175,7 @@ Fix the root cause of a gate failure; never skip a gate.
 
 ## Security
 
-Report vulnerabilities per [`SECURITY.md`](SECURITY.md). The security posture:
-hash-strict CSP, SRI, sigstore-signed builds, SBOMs, and the scanning suite: is
+Report vulnerabilities per [`SECURITY.md`](SECURITY.md). The security posture (
+hash-strict CSP, SRI, sigstore-signed builds, SBOMs, and the scanning suite) is
 described in [`docs/security.md`](docs/security.md) and
 [`docs/threat-model.md`](docs/threat-model.md).

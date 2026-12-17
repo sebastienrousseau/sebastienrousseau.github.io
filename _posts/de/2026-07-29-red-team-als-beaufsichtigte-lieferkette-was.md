@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Benennung, keine Selbsteinschätzung.</strong> Die zuständigen Behörden bestimmen, welche Unternehmen TLPT durchführen müssen: nach systemischer Bedeutung, Größe und IKT-Risikoprofil. Kleinstunternehmen sind ausgenommen. Sie melden sich nicht freiwillig an, und Sie können sich auch nicht still abmelden.</li>
   <li><strong>Der Anbietermarkt ist die Engstelle.</strong> Article 27 verlangt Akkreditierung oder die Bindung an einen förmlichen Verhaltenskodex, einen unabhängigen Prüfbericht und eine Berufshaftpflichtversicherung, die Fehlverhalten und Fahrlässigkeit einschließt. Das ist ein kleiner Kreis, und jedes benannte Unternehmen in der Union läuft nach derselben Dreijahresuhr.</li>
-  <li><strong>Interne Red Teams können das Programm nicht tragen.</strong> Sie sind für bis zu zwei von drei Tests zulässig, vorbehaltlich aufsichtlicher Zustimmung und Kontrolle von Interessenkonflikten: und die Bedrohungsaufklärung muss ohnehin von außerhalb des Instituts kommen.</li>
+  <li><strong>Interne Red Teams können das Programm nicht tragen.</strong> Sie sind für bis zu zwei von drei Tests zulässig, vorbehaltlich aufsichtlicher Zustimmung und Kontrolle von Interessenkonflikten, und die Bedrohungsaufklärung muss ohnehin von außerhalb des Instituts kommen.</li>
   <li><strong>Ihre ausgelagerten kritischen Funktionen liegen im Prüfumfang.</strong> Hängt eine kritische oder wichtige Funktion von einem IKT-Drittdienstleister ab, kann dieser in den Test hineingezogen werden. Der Vertrag muss das vor dem Scoping-Gespräch erlauben, nicht danach.</li>
 </ul>
 <p class="post-lead-related"><strong>Weiterführende Lektüre:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Der Banking Resilience Index 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, der EU AI Act und Datensouveränität</a>.</p>
@@ -105,7 +105,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Zusammenfassung für die Geschäftsleitung**
 >
 > - **Das Regime ist jetzt ausformuliert, nicht skizziert.** Die Commission Delegated Regulation (EU) 2025/1190, am 18. Juni 2025 im Amtsblatt veröffentlicht, ergänzt Article 26 der DORA um technische Regulierungsstandards zu Prüfumfang, Methodik, Ergebnissen, dem Einsatz interner Testdienstleister und der aufsichtlichen Zusammenarbeit einschließlich der gegenseitigen Anerkennung zwischen den Mitgliedstaaten.
-> - **TIBER-EU ist der Unterbau.** Das Regime baut auf dem europäischen Rahmenwerk für bedrohungsaufklärungsbasiertes ethisches Red Teaming auf. Institute mit TIBER-Erfahrung starten also nicht bei null: aber die Teilnahme an TIBER war freiwillig, diese Pflicht ist es nicht.
+> - **TIBER-EU ist der Unterbau.** Das Regime baut auf dem europäischen Rahmenwerk für bedrohungsaufklärungsbasiertes ethisches Red Teaming auf. Institute mit TIBER-Erfahrung starten also nicht bei null, aber die Teilnahme an TIBER war freiwillig, diese Pflicht ist es nicht.
 > - **Drei Jahre sind die Untergrenze, nicht der Plan.** Benannte Unternehmen testen mindestens alle drei Jahre über ihre kritischen Funktionen hinweg, und eine zuständige Behörde kann diese Frequenz nach dem Risikoprofil des Unternehmens anheben oder senken.
 > - **Der Test ist nur die halbe Lieferung.** Ein TLPT erzeugt aufsichtliche Nachweise. Die Artefakte (Begründung des Prüfumfangs, Bedrohungsaufklärung, Angriffsnarrativ, Behebung und Nachtest) sind das Ergebnis, auf das es ankommt, und sie müssen während der Übung entstehen statt hinterher zusammengetragen zu werden.
 
@@ -158,9 +158,9 @@ Institute, die die Beschaffung von Testdienstleistern als Routineeinkauf mit ein
 
 Banken mit reifer offensiver Fähigkeit fragen zu Recht, ob das interne Team das auffangen kann. Teilweise.
 
-Interne Testdienstleister sind zulässig, vorbehaltlich aufsichtlicher Zustimmung, ausreichender Ressourcen und der Steuerung von Interessenkonflikten: aber mit zwei harten Grenzen. Bei jedem dritten Test müssen externe Testdienstleister beauftragt werden, ein internes Team deckt also höchstens zwei von drei Zyklen ab. Und der Anbieter der Bedrohungsaufklärung muss **in jedem Test** außerhalb des Instituts stehen, auch in denen, die das interne Team ausführt.
+Interne Testdienstleister sind zulässig, vorbehaltlich aufsichtlicher Zustimmung, ausreichender Ressourcen und der Steuerung von Interessenkonflikten, aber mit zwei harten Grenzen. Bei jedem dritten Test müssen externe Testdienstleister beauftragt werden, ein internes Team deckt also höchstens zwei von drei Zyklen ab. Und der Anbieter der Bedrohungsaufklärung muss **in jedem Test** außerhalb des Instituts stehen, auch in denen, die das interne Team ausführt.
 
-Die zweite Regel ist die interessantere, denn es geht dabei nicht wirklich um Fähigkeit. Eine interne Aufklärungsfunktion weiß, welche Schlussfolgerungen unbequem wären. Die Aufklärung von außen zu verlangen ist eine strukturelle Absicherung gegen ein Red Team, das leise genau das prüft, womit die Organisation ohnehin einverstanden ist: der Fehlermodus, der eine Übung beruhigend statt aufschlussreich macht.
+Die zweite Regel ist die interessantere, denn es geht dabei nicht wirklich um Fähigkeit. Eine interne Aufklärungsfunktion weiß, welche Schlussfolgerungen unbequem wären. Die Aufklärung von außen zu verlangen ist eine strukturelle Absicherung gegen ein Red Team, das leise genau das prüft, womit die Organisation ohnehin einverstanden ist, der Fehlermodus, der eine Übung beruhigend statt aufschlussreich macht.
 
 Die praktische Planungsfolge: Bauen Sie die interne Fähigkeit für die Zyklen auf, die sie bedienen kann, behandeln Sie externe Aufklärung aber als dauerhafte Budgetposition statt als periodische.
 
@@ -172,7 +172,7 @@ Für eine Wholesale-Bank ist das keine Fußnote. Kritische Funktionen im Zahlung
 
 1. **Erlaubt der Vertrag das?** Prüfrechtsklauseln, die für konventionelle Bewertungen geschrieben wurden, sehen häufig kein aufklärungsgeleitetes Red Team vor, das gegen die Produktion arbeitet, ohne dass der Betrieb des Dienstleisters vorgewarnt ist.
 2. **Wer trägt das Risiko, wenn der Test einen Vorfall auslöst?** Zwischen Bank, Testdienstleister und Anbieter muss das vor dem Scoping schriftlich geklärt sein, nicht unter Zeitdruck verhandelt werden, sobald ein Testfenster gebucht ist.
-3. **Kann der Anbieter alle gleichzeitig bedienen?** Ein konzentrierter Anbieter, der viele benannte Unternehmen betreut, sieht sich derselben synchronisierten Nachfrage gegenüber wie der Markt für Testdienstleister: und er ist nicht verpflichtet, Sie zu bevorzugen.
+3. **Kann der Anbieter alle gleichzeitig bedienen?** Ein konzentrierter Anbieter, der viele benannte Unternehmen betreut, sieht sich derselben synchronisierten Nachfrage gegenüber wie der Markt für Testdienstleister, und er ist nicht verpflichtet, Sie zu bevorzugen.
 
 Die Klauselarbeit hat eine längere Vorlaufzeit als der Test. Sie gehört jetzt in die Verlängerungsvorlage, aus demselben Grund und nach derselben Logik wie jedes andere aufsichtliche Zugangsrecht.
 
@@ -202,7 +202,7 @@ Die Institute, die damit gelassen umgehen werden, sind nicht die mit dem beeindr
 ## Häufig gestellte Fragen
 
 **Muss jedes DORA-regulierte Unternehmen TLPT durchführen?**  
-Nein. Die zuständigen Behörden bestimmen die Unternehmen, die es durchführen müssen, auf Basis von systemischer Bedeutung, Größe und IKT-Risikoprofil, und Kleinstunternehmen sind ausgenommen. Nicht benannte Unternehmen unterliegen weiterhin den allgemeinen Anforderungen der DORA an Tests der digitalen operationalen Resilienz: die Erwartung verschwindet nicht, nur das förmliche Regime.
+Nein. Die zuständigen Behörden bestimmen die Unternehmen, die es durchführen müssen, auf Basis von systemischer Bedeutung, Größe und IKT-Risikoprofil, und Kleinstunternehmen sind ausgenommen. Nicht benannte Unternehmen unterliegen weiterhin den allgemeinen Anforderungen der DORA an Tests der digitalen operationalen Resilienz, die Erwartung verschwindet nicht, nur das förmliche Regime.
 
 **Wie oft muss ein benanntes Unternehmen testen?**  
 Mindestens alle drei Jahre, über kritische oder wichtige Funktionen. Eine zuständige Behörde kann je nach Risikoprofil und betrieblichen Umständen des Unternehmens eine höhere oder niedrigere Frequenz verlangen.

@@ -362,8 +362,8 @@ test('search returns query echo for both q and tag', async () => {
 });
 
 test('search + list tolerate records missing optional fields', async () => {
-  // Stub a manifest where one record is bare-minimum: no tags, no
-  // pillars, no lang, no license, no summary, no title: exercises the
+  // Stub a manifest where one record is bare-minimum (no tags, no
+  // pillars, no lang, no license, no summary, no title) exercises the
   // `|| 'en'` / `|| []` / `|| ''` fallbacks in resourceToMcp +
   // handleSearch's `(rec.tags || []).map(...)` and the empty-haystack
   // string concat.

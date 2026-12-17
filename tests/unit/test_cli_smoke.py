@@ -6,7 +6,7 @@
 Each test imports the module and invokes its ``main()`` function against
 the actual built ``public/`` tree. The scripts are idempotent on the
 post-build state (they're re-run in CI on every push), so calling them
-from pytest doesn't mutate anything that matters: but it does light up
+from pytest doesn't mutate anything that matters, but it does light up
 all the code paths for coverage measurement.
 
 Scripts with network side-effects (audit_links, fetch_github_stats),

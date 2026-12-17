@@ -100,7 +100,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Las finanzas mayoristas tokenizadas ya no son un experimento mental. En 2026 son la línea base operativa de los mercados de capitales en libras esterlinas. La renovación del RTGS del Bank of England, el Digital Securities Sandbox (DSS) conjunto FCA/BoE y el nombramiento de un Campeón de Mercados Digitales Mayoristas figuran ahora en el mismo cuadro: y ese es el punto. Las piezas están diseñadas para encajar ([Bank of England](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox"), [GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "Apoyo a la fintech del Reino Unido para abrazar la tecnología de pagos del futuro")).
+Las finanzas mayoristas tokenizadas ya no son un experimento mental. En 2026 son la línea base operativa de los mercados de capitales en libras esterlinas. La renovación del RTGS del Bank of England, el Digital Securities Sandbox (DSS) conjunto FCA/BoE y el nombramiento de un Campeón de Mercados Digitales Mayoristas figuran ahora en el mismo cuadro, y ese es el punto. Las piezas están diseñadas para encajar ([Bank of England](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox"), [GOV.UK](https://www.gov.uk/government/news/uk-fintech-backed-to-embrace-future-payments-technology "Apoyo a la fintech del Reino Unido para abrazar la tecnología de pagos del futuro")).
 
 El Campeón es la palanca que las obliga a encajar.
 
@@ -131,7 +131,7 @@ Los gilts son el cimiento del sistema en libras esterlinas. Son el colateral que
 
 Poner los gilts sobre DLT cambia tres cosas a la vez.
 
-**El repo intradía se vuelve atómico.** Un repo T+0 de un gilt tokenizado contra efectivo tokenizado liquida en segundos, no en horas. El colchón institucional de liquidez que hoy financia las necesidades de efectivo del mismo día puede devolverse al mercado. Para un banco tier-one con un libro de repo grande, eso son puntos básicos de coste de financiación: y puntos básicos de ROE.
+**El repo intradía se vuelve atómico.** Un repo T+0 de un gilt tokenizado contra efectivo tokenizado liquida en segundos, no en horas. El colchón institucional de liquidez que hoy financia las necesidades de efectivo del mismo día puede devolverse al mercado. Para un banco tier-one con un libro de repo grande, eso son puntos básicos de coste de financiación, y puntos básicos de ROE.
 
 **La movilidad del colateral deja de ser una llamada de teléfono.** Un gilt digital puede pignorarse o recuperarse al instante entre jurisdicciones para atender una llamada de margen. La cadena lenta de mensajes de custodia intermediada (fax, SWIFT MT, conciliación a cierre de día) cede ante un movimiento por contrato inteligente (smart contract) con prueba criptográfica de la pignoración.
 
@@ -170,7 +170,7 @@ Toda iniciativa exige números duros. Puntos básicos ahorrados en financiación
 | **Flujo de trabajo** | La fricción del cliente dicta el diseño de producto | Caso de negocio claro, liberación de capital, adopción inmediata | Plataformas de tokenización sin usuarios: teatro de innovación sobre una diapositiva del consejo |
 | **Datos** | Payloads ISO 20022 atados a hashes de transacción on-chain | STP, evidencia con grado de auditoría, analítica monetizable | El dato malo viaja más rápido: más rupturas de conciliación, no menos |
 | **Rail** | Enrutamiento entre RTGS, RLN, Canton, DLT privadas y efectivo tokenizado | Eficiencia de capital, finalidad bajo demanda, menor coste de financiación | Dispersión de canales, liquidez fragmentada, controles duplicados cinco veces |
-| **Control** | Política como código, identidad con conocimiento cero, cumplimiento atómico | Riesgo mitigado en el momento de la operación: sin sorpresas en T+2 | Investigaciones manuales días después: y las multas que las siguen |
+| **Control** | Política como código, identidad con conocimiento cero, cumplimiento atómico | Riesgo mitigado en el momento de la operación, sin sorpresas en T+2 | Investigaciones manuales días después, y las multas que las siguen |
 | **Economía** | Reducciones verificables de coste unitario ligadas a resultados de cliente | Escalado guiado por evidencia, ROE que sobrevive a la auditoría | Gasto en innovación hundido, sin retorno duradero, el consejo lo amortiza |
 
 ## Qué significa por tipo de entidad
@@ -195,7 +195,7 @@ Dejad de aceptar el reporting a cierre de día. Exigid banca programable: barrid
 
 ## Qué pasa a continuación
 
-El rol de Campeón es una función forzadora. El DSS es un régimen vivo. Los gilts tokenizados están liquidando en pruebas, con producción en el horizonte cercano. Cada pieza funciona por separado. La pregunta para 2026 es qué instituciones las ensamblan en un único modelo operativo: y cuáles pasan otro año defendiendo la pila legacy en una llamada trimestral de resultados.
+El rol de Campeón es una función forzadora. El DSS es un régimen vivo. Los gilts tokenizados están liquidando en pruebas, con producción en el horizonte cercano. Cada pieza funciona por separado. La pregunta para 2026 es qué instituciones las ensamblan en un único modelo operativo, y cuáles pasan otro año defendiendo la pila legacy en una llamada trimestral de resultados.
 
 Los bancos que ganen no serán los del marketing blockchain más ruidoso. Serán aquellos cuya arquitectura sea invisible: flujo de trabajo, datos, rail, control y economía entretejidos con tal limpieza que el cliente no vea las costuras. Ese es el listón contra el que la City compite ahora. Singapur, Suiza y Fráncfort están mirando. Ya se han dado cuenta.
 
@@ -215,7 +215,7 @@ La Regulated Liability Network es un modelo de libro mayor compartido para diner
 
 **¿Cómo elimina el DvP atómico el riesgo principal?**
 
-Una ventana de liquidación no DvP tiene una pata de la operación liquidando antes que la otra. La entrega contra pago atómica (DvP) usa un contrato inteligente para que ambas patas se ejecuten como una operación indivisible: o liquidan las dos o ninguna. Un impago de contraparte a mitad de ventana ya no puede dejar a una parte expuesta porque la ventana no existe.
+Una ventana de liquidación no DvP tiene una pata de la operación liquidando antes que la otra. La entrega contra pago atómica (DvP) usa un contrato inteligente para que ambas patas se ejecuten como una operación indivisible, o liquidan las dos o ninguna. Un impago de contraparte a mitad de ventana ya no puede dejar a una parte expuesta porque la ventana no existe.
 
 **¿Qué significa «política como código» en la práctica?**
 

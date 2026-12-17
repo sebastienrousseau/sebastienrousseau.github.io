@@ -288,8 +288,8 @@ re-resolving the tag → SHA (ADR-0002 philosophy).
 
 **Batch 4: unused module-private constants (done):** of the 52
 `py/unused-global-variable` notes, a repo-wide reference scan split them into
-two sets. **13 genuinely dead** module-level constants: whose only repo
-reference was their own definition: were deleted (`_QUOTED_RE`,
+two sets. **13 genuinely dead** module-level constants, whose only repo
+reference was their own definition, were deleted (`_QUOTED_RE`,
 `_DATE_FM_RE`, the four `_BLOGPOSTING_*_RE` regexes, `_CDN_TRANSFORM_PREFIX`,
 `_NAV_LINK_RE`, `_STATIC_EN_TO_FR`, `_SVG_HEADPHONES/_MASTODON/_MEDIUM`, and a
 test-only `_CRUMB_BASE`). The remaining **26 are false positives**: they are

@@ -137,9 +137,9 @@ That is the quiet thesis inside every horizon scan: **anticipation is now a cont
 You cannot forecast which scenario lands. You *can* instrument for the early signals each vector emits and pre-authorise the response. Four moves turn a horizon scan from a reading exercise into an operating capability.
 
 1. **Name the signals, per vector.** For each vector, define the concrete leading indicators you will watch: a rise in authenticated-but-anomalous transactions (synthetic security), agentic sessions acting outside expected parameters (personalised intelligence), or settlement finality dependent on third-party contract code (programmable finance). A signal you have not named in advance is a signal you will rationalise away in the moment.
-2. **Set the escalation trigger before the event.** Decide, now, what movement in each signal forces a decision: and who owns it. The failure mode is not missing the signal; it is seeing it and having no pre-agreed threshold that compels action.
+2. **Set the escalation trigger before the event.** Decide, now, what movement in each signal forces a decision, and who owns it. The failure mode is not missing the signal; it is seeing it and having no pre-agreed threshold that compels action.
 3. **Pre-authorise the containment.** The response to a fast-moving emerging risk cannot wait for a committee to convene. Rehearse the circuit-breakers (pausing an agentic channel, tightening an authentication gate, halting settlement on a suspect rail) and pre-authorise them so they can fire at machine speed.
-4. **Evidence the reading.** Record what you watched, what moved, what you decided, and why. When a supervisor asks how you anticipated a risk, the defensible answer is a documented reading trail: not a retrospective story. This is where the horizon scan becomes auditable governance.
+4. **Evidence the reading.** Record what you watched, what moved, what you decided, and why. When a supervisor asks how you anticipated a risk, the defensible answer is a documented reading trail, not a retrospective story. This is where the horizon scan becomes auditable governance.
 
 The through-line: emerging-technology risk is not managed by adopting less technology, and it is not managed by predicting the future. It is managed by making anticipation *repeatable and evidenced*.
 
@@ -160,7 +160,7 @@ Emerging technology has always been framed as an adoption question. In 2026 it i
 ## Frequently asked questions
 
 **Is this a prediction of what will happen?**
-No. Like the horizon scans it draws on, this is a reading of *plausible* combinations and the early signals they emit: not a forecast. Its value is preparation, not prophecy: naming the signals and pre-authorising the response so a bank is not improvising when one of them moves.
+No. Like the horizon scans it draws on, this is a reading of *plausible* combinations and the early signals they emit, not a forecast. Its value is preparation, not prophecy: naming the signals and pre-authorising the response so a bank is not improvising when one of them moves.
 
 **Why treat the three vectors together rather than separately?**
 Because their risk lives in combination. Personalised intelligence sharpens synthetic attacks; synthetic identity abuses programmable rails; programmable rails give agentic systems autonomous, irreversible reach. Managing them in silos misses the amplification that makes them systemic.

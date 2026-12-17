@@ -82,7 +82,7 @@ Few-Shot-Prompting ermöglicht es KI-Modellen, sich mit nur wenigen Beispielen r
 
 ## Zero-Shot- und Few-Shot-Prompting
 
-ZSL (Zero Shot Learning) ermöglicht es KI-Assistenten, hilfreiche Antworten auf neuartige Kundenfragen über Domänen hinweg zu liefern und reduziert die Abhängigkeit von vortrainierten Fähigkeiten. FSL (Few Shot Learning) versetzt die KI in die Lage, sich mit nur einer Handvoll Beispiele an neue Aufgaben anzupassen: und schafft so einen Ausgleich zwischen umfassendem Training und Flexibilität. Diese Techniken sind in Nischenforschungen und maßgeschneiderter Sprachübersetzung von unschätzbarem Wert.
+ZSL (Zero Shot Learning) ermöglicht es KI-Assistenten, hilfreiche Antworten auf neuartige Kundenfragen über Domänen hinweg zu liefern und reduziert die Abhängigkeit von vortrainierten Fähigkeiten. FSL (Few Shot Learning) versetzt die KI in die Lage, sich mit nur einer Handvoll Beispiele an neue Aufgaben anzupassen, und schafft so einen Ausgleich zwischen umfassendem Training und Flexibilität. Diese Techniken sind in Nischenforschungen und maßgeschneiderter Sprachübersetzung von unschätzbarem Wert.
 
 Zero-Shot- und Few-Shot-Prompting-Techniken helfen der KI, Aufgaben ohne vorheriges Training zu bewältigen. Dies zeigt, dass KI sich problemlos anpassen und Neues lernen kann. Diese Vielseitigkeit ist in Bereichen mit eingeschränkter Datenlage, etwa in der Nischenforschung, entscheidend und ermöglicht es der KI, wertvolle Einblicke zu verschiedenen Themen zu liefern.
 
@@ -102,7 +102,7 @@ Im Kern stärken durchdachte Transparenz und Zusammenarbeit zwischen Mensch und 
 
 Self-Consistency in der KI stärkt die Zuverlässigkeit, indem Modelle dazu angehalten werden, ihre Antworten gegenzuprüfen. Diese Methode ist entscheidend in dynamischen Umgebungen, in denen aktuelle und konsistente Informationen erforderlich sind: etwa in der Nachrichtenerstattung oder Marktanalyse.
 
-Darüber hinaus spielt Self-Consistency eine kritische Rolle beim Training und der Verfeinerung von KI-Modellen. Durch iterative Selbstbewertung und -verfeinerung kann KI ihr Verständnis und die Genauigkeit ihrer Antworten verbessern: und wird so zu einem wertvollen Werkzeug für kontinuierliches Lernen und Entwicklung. Self-Consistency ist in Bereichen wie Sprachübersetzung und Kulturanalyse besonders wichtig, weil kleine Details und der Kontext die Genauigkeit und Angemessenheit der Antworten stark beeinflussen können.
+Darüber hinaus spielt Self-Consistency eine kritische Rolle beim Training und der Verfeinerung von KI-Modellen. Durch iterative Selbstbewertung und -verfeinerung kann KI ihr Verständnis und die Genauigkeit ihrer Antworten verbessern, und wird so zu einem wertvollen Werkzeug für kontinuierliches Lernen und Entwicklung. Self-Consistency ist in Bereichen wie Sprachübersetzung und Kulturanalyse besonders wichtig, weil kleine Details und der Kontext die Genauigkeit und Angemessenheit der Antworten stark beeinflussen können.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -116,7 +116,7 @@ Sie dient als unschätzbares Werkzeug für Lehrkräfte, Studierende und neugieri
 
 ## ReAct
 
-ReAct ermöglicht es der KI, ihre Ausgaben kritisch zu bewerten und auf ihnen aufzubauen: und fördert so ein dynamisches, interaktives Gespräch. Diese Funktion ist in kreativen Aufgaben und beim Problemlösen von Vorteil, da sie der KI erlaubt, alternative Perspektiven zu erkunden und neuartige Lösungen zu generieren.
+ReAct ermöglicht es der KI, ihre Ausgaben kritisch zu bewerten und auf ihnen aufzubauen, und fördert so ein dynamisches, interaktives Gespräch. Diese Funktion ist in kreativen Aufgaben und beim Problemlösen von Vorteil, da sie der KI erlaubt, alternative Perspektiven zu erkunden und neuartige Lösungen zu generieren.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -152,7 +152,7 @@ Mit der weiteren Entwicklung der KI werden neue **ethische Herausforderungen** e
 
 Abschließend sind ethische Erwägungen im KI-Prompt-Engineering nicht nur eine technische Notwendigkeit, sondern eine gesellschaftliche Verantwortung. Indem Prompt-Ingenieure Leitlinien und ethischen Rahmenwerken folgen, können sie einen nutzbringenden, fairen und ausgerichteten Einsatz von KI-Technologien sicherstellen.
 
-KI-Prompt-Engineering entwickelt sich rasant weiter: mit erheblichen Implikationen für Technologie und Finanzwesen. Die Beherrschung dieser Disziplin ist entscheidend, um das volle Potenzial der KI auszuschöpfen: von der Datenanalyse bis zur Sprachübersetzung. Das Feld wird voraussichtlich anspruchsvollere Werkzeuge und Technologien hervorbringen, die die Effizienz und Wirksamkeit des Prompt Engineerings erhöhen.
+KI-Prompt-Engineering entwickelt sich rasant weiter, mit erheblichen Implikationen für Technologie und Finanzwesen. Die Beherrschung dieser Disziplin ist entscheidend, um das volle Potenzial der KI auszuschöpfen: von der Datenanalyse bis zur Sprachübersetzung. Das Feld wird voraussichtlich anspruchsvollere Werkzeuge und Technologien hervorbringen, die die Effizienz und Wirksamkeit des Prompt Engineerings erhöhen.
 
 ![divider][divider].class=\"m-10 w-100\"
 

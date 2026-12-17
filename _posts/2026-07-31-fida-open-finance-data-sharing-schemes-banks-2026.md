@@ -81,7 +81,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA is not PSD2 with more endpoints. Scheme membership, priced access and a far wider scope turn open finance into a market banks have to join: and the terms are being written now."
+twitter_description: "FiDA is not PSD2 with more endpoints. Scheme membership, priced access and a far wider scope turn open finance into a market banks have to join, and the terms are being written now."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -113,7 +113,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>You cannot comply unilaterally.</strong> A Financial Data Sharing Scheme is a multi-party framework agreement covering standards, interface requirements, liability allocation and dispute resolution. Membership is the compliance route.</li>
   <li><strong>Data access acquires a price.</strong> Unlike PSD2's free payment-account access, the proposal allows data holders reasonable compensation tied to the cost of making data available. That is a pricing capability most banks do not have.</li>
-  <li><strong>The scope reaches the profitable products.</strong> Mortgages, loans, savings, investments, crypto-assets, pensions and non-life insurance: not just the current account.</li>
+  <li><strong>The scope reaches the profitable products.</strong> Mortgages, loans, savings, investments, crypto-assets, pensions and non-life insurance, not just the current account.</li>
   <li><strong>The text is not final, and that is the point.</strong> FiDA was nearly dropped in early 2025 and survived. It remains in trilogue, and the scheme rulebooks are being drafted in parallel by whoever turns up.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">The UK Payments Forward Plan in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 After Migration: Turning Payment Data into Banking Products</a>.</p>
@@ -172,7 +172,7 @@ This is the single most under-resourced part of the average FiDA programme. Inst
 
 PSD2 obliged banks to give payment-account access away. The FiDA proposal takes a different position: data holders may seek **reasonable compensation** from data users, tied to the cost of making the data available, on a methodology that is objective, transparent and non-discriminatory.
 
-That single change converts an obligation into something closer to a regulated product line: and it demands a capability most banks have never needed.
+That single change converts an obligation into something closer to a regulated product line, and it demands a capability most banks have never needed.
 
 ### Table 2: What a defensible compensation position has to answer
 
@@ -225,7 +225,7 @@ A framework agreement among data holders, data users and customer or consumer re
 The parts every version needs: customer entity resolution across product silos, normalisation of legacy product data toward an external standard, and a durable permission ledger beneath the dashboard. None of those depend on how scope or timing settle, and all three have long lead times.
 
 **Should we resist FiDA or lean into it?**  
-Resisting a proposal that has already survived a withdrawal attempt is a poor use of the remaining window. The more productive question is whether your institution is a net data holder or a net data user in the segments you care about: because that determines whether you want the compensation methodology high or low, and that argument is settled in the scheme, not in Brussels.
+Resisting a proposal that has already survived a withdrawal attempt is a poor use of the remaining window. The more productive question is whether your institution is a net data holder or a net data user in the segments you care about, because that determines whether you want the compensation methodology high or low, and that argument is settled in the scheme, not in Brussels.
 
 ## References
 

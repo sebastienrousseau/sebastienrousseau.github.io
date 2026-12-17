@@ -26,7 +26,7 @@ Banken, Unternehmen und Finanzinstitute rund um den Globus haben ISO 20022 über
 
 Aus dem Bewusstsein für die Komplexität von ISO 20022 heraus habe ich [**Pain001 ⧉**][00] entwickelt und veröffentlicht: ein quelloffenes Toolset zum Erstellen, Übersetzen und Validieren von Payment-Initiation- und Payment-Advice-Nachrichten. Es entspricht den Standards High Value Payments Plus (HVPS+) und Cross-Border Payments and Reporting Plus (CBPR+).
 
-Pain001 ermöglicht die direkte Erstellung von Nachrichten aus CSV-Dateien oder SQLite-Datenbanken: das senkt die Verarbeitungskosten, steigert die Effizienz und erhöht die Genauigkeit.
+Pain001 ermöglicht die direkte Erstellung von Nachrichten aus CSV-Dateien oder SQLite-Datenbanken, das senkt die Verarbeitungskosten, steigert die Effizienz und erhöht die Genauigkeit.
 
 ## Auswirkungen
 

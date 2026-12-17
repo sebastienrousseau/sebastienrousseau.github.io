@@ -93,9 +93,9 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>Kurzfassung.</strong> Ein Banking Resilience Index 2026: KI-Risiko, Cloud-Konzentration, quantensichere Migration, Zahlungs-Kontinuität und kritisches Drittparteienrisiko gemeinsam gemessen, nicht in fünf getrennten Compliance-Silos.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Resilienz ist nicht mehr pro Domäne zu denken.</strong> KI, Cloud, Kryptografie, Zahlungen und Dritte bilden eine zusammenhängende Ausfallfläche: der Index misst das System, nicht die Einzelteile.</li>
+  <li><strong>Resilienz ist nicht mehr pro Domäne zu denken.</strong> KI, Cloud, Kryptografie, Zahlungen und Dritte bilden eine zusammenhängende Ausfallfläche, der Index misst das System, nicht die Einzelteile.</li>
   <li><strong>Der Vorstand braucht ein einziges Scoreboard.</strong> RTOs, RPOs, Wiederherstellungsnachweise, Aktualität der Ausstiegstests und Konzentrationskennzahlen, gebündelt in einem Readout, das der Prüfungsausschuss in einer Sitzung lesen kann.</li>
-  <li><strong>DORA ist der verbindliche regulatorische Rahmen.</strong> IKT-Register, Ausstiegspläne, TLPT und Konzentrationsgrenzen bei Drittparteien definieren in der EU, was „bereit" bedeutet: und die Aufsicht verlangt heute Nachweise, keine Narrative.</li>
+  <li><strong>DORA ist der verbindliche regulatorische Rahmen.</strong> IKT-Register, Ausstiegspläne, TLPT und Konzentrationsgrenzen bei Drittparteien definieren in der EU, was „bereit" bedeutet, und die Aufsicht verlangt heute Nachweise, keine Narrative.</li>
   <li><strong>Quantensichere Migration ist eine Kennzahl der operationellen Resilienz, nicht der Sicherheit.</strong> Heute exponierte langlebige Daten bestehen den Resilienztest von morgen nicht.</li>
   <li><strong>Drittparteien-Konzentration ist heute systemisch.</strong> Abhängigkeiten von einem einzigen Hyperscaler, einem einzigen PSP oder einem einzigen LLM-Anbieter bilden auf dem Resilienz-Scoreboard Single-Points-of-Failure ab.</li>
 </ul>

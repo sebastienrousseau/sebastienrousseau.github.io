@@ -61,8 +61,8 @@ _META_NAME_RE = re.compile(r'name=["\']?([A-Za-z0-9_.:-]+)')
 
 # The escaped head run is always this fixed set. Only these names are
 # deduped (keep-first, matching the single copy CI produces) so
-# legitimately repeating metas: the light/dark theme-color pair,
-# og:*/twitter:* property metas, are never touched.
+# legitimately repeating metas (the light/dark theme-color pair,
+# og:*/twitter:* property metas) are never touched.
 _LEAKED_NAMES = frozenset(
     {
         "author",
@@ -133,7 +133,7 @@ def _repair_body(body: str) -> str:
 
     The escaped blob was escaped exactly once by ssg, so a single
     ``html.unescape`` over the whole region restores the authored bytes
-    byte-for-byte: including text entities like the ``&quot;`` JSON inside
+    byte-for-byte, including text entities like the ``&quot;`` JSON inside
     the embedded JSON-LD script some enrich blocks carry (editorial,
     glossary). Tag-by-tag unescaping is NOT enough there: it revives the
     ``<script>`` shell while leaving the escaped JSON inside, producing a

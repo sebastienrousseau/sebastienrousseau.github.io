@@ -34,7 +34,7 @@ import _playlist_copy as _pl
 from . import _state as st
 
 # Playlist names are proper nouns ("ETERNAL GROOVE 🪩", "Lōkahi 🌺") and
-# are never translated: but they are interpolated into strings that
+# are never translated, but they are interpolated into strings that
 # are ("Cover artwork for the {title} playlist"), so the renderer needs
 # them alongside the catalogue.
 _CARD_TITLES: dict[str, str] = {
@@ -64,7 +64,7 @@ class _Swapper:
         if old not in self.html:
             # Already swapped by an earlier, broader pass (the featured
             # playlist also appears as a card, so its iframe title is
-            # replaced twice): not a gap.
+            # replaced twice), not a gap.
             if new not in self.html:
                 self.missed.append(old[:80])
             return

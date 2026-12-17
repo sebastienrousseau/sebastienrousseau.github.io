@@ -225,7 +225,7 @@ Les G-SIB exploitent des parcs transactionnels lourds en systèmes hérités ; l
 
 ### Banques de transaction et banques d'entreprise
 
-La confidentialité des rails de paiement est le fonds de commerce. KyberLib compilant vers des cibles `no_std` au plus près du matériel, les banques de transaction peuvent déployer des handshakes post-quantiques directement dans les équipements de routage des paiements et de gestion de liquidité en périphérie : pas seulement dans la couche applicative.
+La confidentialité des rails de paiement est le fonds de commerce. KyberLib compilant vers des cibles `no_std` au plus près du matériel, les banques de transaction peuvent déployer des handshakes post-quantiques directement dans les équipements de routage des paiements et de gestion de liquidité en périphérie, pas seulement dans la couche applicative.
 
 ### Banques régionales et de plus petite taille
 

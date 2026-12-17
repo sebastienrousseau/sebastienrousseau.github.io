@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Always-on-CIB: Cyber Recovery und quantensichere Treasury"
 twitter_url: "https://sebastienrousseau.com/2026-06-26-always-on-cib-cyber-recovery-fallback-rails-quantum-safe-treasury-2026"
 
-excerpt: "Corporate- und Investment-Banken behandeln Cyber Recovery, ISO-20022-Fallback-Rails über RTGS, Instant- und tokenisierte Netze sowie quantensichere Treasury-Kontrollen nun als ein einziges Always-on-Betriebsmodell: die Antwort auf Vorstandsniveau auf DORA Artikel 5 und 6, FHE-, QKD- und PQC-Primitive sowie ICT-Drittparteien-Konzentrationsrisiko."
+excerpt: "Corporate- und Investment-Banken behandeln Cyber Recovery, ISO-20022-Fallback-Rails über RTGS, Instant- und tokenisierte Netze sowie quantensichere Treasury-Kontrollen nun als ein einziges Always-on-Betriebsmodell, die Antwort auf Vorstandsniveau auf DORA Artikel 5 und 6, FHE-, QKD- und PQC-Primitive sowie ICT-Drittparteien-Konzentrationsrisiko."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -105,7 +105,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Corporate- und Investment-Banking 2026 wird am Always-on-Verhalten während eines Cyber-Vorfalls gemessen. Cyber-Recovery-Vaults, ISO-20022-Fallback-Rails über RTGS, Instant- und tokenisierte Netze sowie quantensichere Treasury-Kontrollen sitzen jetzt auf einem einzigen Betriebsdiagramm: und der Vorstand unterzeichnet es.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Corporate- und Investment-Banking 2026 wird am Always-on-Verhalten während eines Cyber-Vorfalls gemessen. Cyber-Recovery-Vaults, ISO-20022-Fallback-Rails über RTGS, Instant- und tokenisierte Netze sowie quantensichere Treasury-Kontrollen sitzen jetzt auf einem einzigen Betriebsdiagramm, und der Vorstand unterzeichnet es.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Disaster Recovery ist ausgemustert.</strong> DORA Artikel 5 und 6 verlangen durchgängigen Service, keine Wiederherstellungsfenster.</li>
@@ -121,13 +121,13 @@ Um 03:14 UTC an einem Dienstag verliert eine Tier-One-CIB ihre primäre RTGS-Kon
 
 Der Punkt ist einfach. Always-on-CIB ist keine Marketingphrase mehr. Es ist ein reguliertes, messbares, kryptografisch durchgesetztes Betriebsmodell.
 
-## 01. Von DR zu „Always on": der Rahmen DORA Artikel 5/6
+## 01. Von DR zu „Always on", der Rahmen DORA Artikel 5/6
 
 Disaster Recovery ist als ordnende Idee vorbei. [DORA Artikel 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Verordnung (EU) 2022/2554: Digital Operational Resilience Act") legt die ICT-Risiko-Governance als nicht delegierbare Pflicht in die Hand des Leitungsorgans. [DORA Artikel 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Verordnung (EU) 2022/2554: Artikel 6 ICT-Risikomanagement-Rahmen") fordert anschließend einen dokumentierten ICT-Risikomanagement-Rahmen, der Erkennung, Reaktion, Wiederherstellung und Lernen abdeckt. Zusammen gelesen mit dem operationellen Risikokapital nach [Basel III](https://www.bis.org/bcbs/publ/d424.htm "Basel III: finalising post-crisis reforms") und dem britischen [SM&CR](https://www.bankofengland.co.uk/prudential-regulation/authorisations/senior-managers-regime-approvals "Senior Managers and Certification Regime")-Regime ist die Botschaft an CIB-Vorstände direkt. Recovery Time Objectives und Recovery Point Objectives müssen in Minuten ausgedrückt, im Live-Test belegt und an namentlich benannte Senior Manager geknüpft werden.
 
 Die Sprachverschiebung zählt. „Den Service wiederherstellen" setzt voraus, dass der Service gestoppt hat. Always-on setzt voraus, dass Degradation erkannt, eingegrenzt und umfahren wird, ohne dass der kundenseitige Flow stoppt. Das ist der Standard, den die [UK PRA SS1/21 „Operational Resilience"-Erwartungen](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21 Operational resilience") und DORA gemeinsam durchsetzen, und es ist der einzige Standard, den eine CIB-Treasury 2026 plausibel an einen Fortune-100-Firmenkunden vermarkten kann.
 
-## 02. FHE, QKD und PQC als Resilienz-Primitive: nicht nur als Vertraulichkeitskontrollen
+## 02. FHE, QKD und PQC als Resilienz-Primitive, nicht nur als Vertraulichkeitskontrollen
 
 Kryptografie gehört jetzt zum Resilienz-Stack, nicht zu einem parallelen Sicherheitsprojekt. Drei Primitive zählen.
 
@@ -135,7 +135,7 @@ Kryptografie gehört jetzt zum Resilienz-Stack, nicht zu einem parallelen Sicher
 
 **QKD** liefert informationstheoretische Schlüsselverteilung zwischen Rechenzentren, die Always-on-Workloads tragen. Es ist kein Ersatz für PQC. Es ist eine komplementäre Schicht für die wenigen Verbindungen, bei denen die physikalische Zusicherung eines Schlüsselaustauschs die Kosten wert ist. Der frühere Beitrag des Autors: [QKD im Wholesale-Banking: wo Schlüssel auf Physikniveau sich tatsächlich auszahlen](https://sebastienrousseau.com/2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026): steckt die Grenze ab.
 
-**PQC**, konkret [FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism") und [FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204: Module-Lattice-Based Digital Signature Standard"), signiert nun die Fallback-Rail-Manifeste, die Cyber-Recovery-Vault-Snapshots und die domänenübergreifenden Vertrauensketten zwischen Primär- und Kontingenzteilnehmern. Eine CIB, die 2026 Failover-Artefakte mit klassischem RSA signiert, meldet ihrem Regulator einen Befund. Der Beitrag [FHE in der Banking-Analytik](https://sebastienrousseau.com/2024-03-25-fully-homomorphic-encryption-in-a-banking-quantum-era) hat das gleiche im Analytik-Bereich argumentiert: das Resilienzargument überträgt es sauber auf die Wiederherstellung.
+**PQC**, konkret [FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism") und [FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204: Module-Lattice-Based Digital Signature Standard"), signiert nun die Fallback-Rail-Manifeste, die Cyber-Recovery-Vault-Snapshots und die domänenübergreifenden Vertrauensketten zwischen Primär- und Kontingenzteilnehmern. Eine CIB, die 2026 Failover-Artefakte mit klassischem RSA signiert, meldet ihrem Regulator einen Befund. Der Beitrag [FHE in der Banking-Analytik](https://sebastienrousseau.com/2024-03-25-fully-homomorphic-encryption-in-a-banking-quantum-era) hat das gleiche im Analytik-Bereich argumentiert, das Resilienzargument überträgt es sauber auf die Wiederherstellung.
 
 ## 03. Designmuster für Fallback-Rails: ISO 20022 über RTGS, Instant-, tokenisierte und externe Netze
 

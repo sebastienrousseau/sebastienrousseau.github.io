@@ -15,7 +15,7 @@ into a small static JSON the browser can fetch (``connect-src 'self'``).
 It also stamps each file with the reader's locale metadata (code, bcp47, rtl) and
 the full active-locale manifest, so the "search all languages" toggle and the
 ``/search`` page language selector know which ``/<lang>/search-index.json`` shards
-exist: without hard-coding the locale list in JS.
+exist, without hard-coding the locale list in JS.
 
 Inputs : ``_data/i18n/<lang>/strings.json`` + :mod:`_lang_registry`.
 Outputs (per active locale):

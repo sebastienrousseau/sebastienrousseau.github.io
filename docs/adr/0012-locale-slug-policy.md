@@ -41,14 +41,14 @@ Three separate things were tangled together:
 
 The 100 % column is not one thing either. It mixes locales that never localised
 (`ro`, `hu`, `ms`, `fil`, `ha`, `yo`) with `ar`, `he`, `bn`, `ta`, `te`, `mr`,
-`fa`: where an argument could be made that the English slug is *better*.
+`fa`, where an argument could be made that the English slug is *better*.
 
 That argument does not survive contact with what the site already does.
 `ja`, `ko`, `zh-hans`, `zh-hant`, `th`, `hi`, `ru` and `uk` already localise
 about 43 % of their slugs, in native script, and have for months. A policy of
 "non-Latin scripts keep English" would declare almost half of eight locales'
-live URLs to be violations, and would have to explain why Cyrillic and Greek:
-perfectly ordinary URL scripts: are grouped with CJK. It would be a rule
+live URLs to be violations, and would have to explain why Cyrillic and Greek, 
+perfectly ordinary URL scripts, are grouped with CJK. It would be a rule
 invented to fit a table rather than the site.
 
 ## Decision

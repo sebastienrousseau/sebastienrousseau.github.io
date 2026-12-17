@@ -11,7 +11,7 @@ copy change on /projects/ silently changes the reference while all 34
 catalogues still hold the old counts.
 
 The catalogues are positional arrays: repeating 29 long English
-excerpts in 34 files would add 200 KB of duplication: so a length
+excerpts in 34 files would add 200 KB of duplication, so a length
 mismatch is not a small problem. Add one project card to the English
 page and, without this gate, every catalogue from that point on would
 describe the wrong project: 28 confidently mislabelled cards per locale.

@@ -132,7 +132,7 @@ The financial stakes are material. Fraud scales in speed and sophistication; reg
 
 ## Certainty ladder: what is dated, what is regulated, what is forecast
 
-Not every item in this report carries the same certainty. The board-level question is which deltas are deadlines, which are supervisory expectations, and which are still market projections: because the answer changes the budget conversation.
+Not every item in this report carries the same certainty. The board-level question is which deltas are deadlines, which are supervisory expectations, and which are still market projections, because the answer changes the budget conversation.
 
 | Category | Examples |
 | --- | --- |
@@ -235,7 +235,7 @@ To capture that value, banks ship **Treasury-as-a-Service (TaaS) API products** 
 
 ### Operational resilience and DORA
 
-Offering always-on liquidity transforms the bank's risk profile. For systemically important real-time treasury APIs, **five-nines (99.999 %) availability** is becoming the internal engineering target banks set themselves to demonstrate DORA-grade resilience to supervisors. DORA itself does not prescribe a universal five-nines number; it covers ICT risk management, incident reporting, resilience testing, third-party risk, and oversight of critical ICT providers: but a treasury-API platform that intermittently drops under continuous load will not credibly defend its severe-but-plausible scenario inventory.
+Offering always-on liquidity transforms the bank's risk profile. For systemically important real-time treasury APIs, **five-nines (99.999 %) availability** is becoming the internal engineering target banks set themselves to demonstrate DORA-grade resilience to supervisors. DORA itself does not prescribe a universal five-nines number; it covers ICT risk management, incident reporting, resilience testing, third-party risk, and oversight of critical ICT providers, but a treasury-API platform that intermittently drops under continuous load will not credibly defend its severe-but-plausible scenario inventory.
 
 Under the [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554 (Digital Operational Resilience Act"), that is not an IT KPI) it is a strict regulatory requirement. Regulators expect banks to prove that the real-time treasury API surface and ledger database can absorb severe-but-plausible cyberattacks, network outages, and hyperscaler disruptions without interrupting critical payments or compromising systemic liquidity. That requires geo-redundant, active-active multi-cloud database architectures, real-time threat-detection layers, and automated failover: visible in the change cost line, not just the audit dossier.
 

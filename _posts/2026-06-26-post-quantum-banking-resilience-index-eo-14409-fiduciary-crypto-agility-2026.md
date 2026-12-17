@@ -180,7 +180,7 @@ Hybrid is the right call. It is not free. A hybrid TLS 1.3 handshake carries rou
 
 ## 05. Fiduciary Duty & Capital Adequacy
 
-Under [DORA Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554: Digital Operational Resilience Act, Article 5 on the ICT risk management framework"), the board carries direct, non-delegable responsibility for ICT risk management. "Reasonable steps" require a documented, auditable migration plan: not an intention. Maintaining un-inventoried, classically encrypted infrastructure is an unmitigated operational risk, and supervisors can read it straight into the [Basel III](https://www.bis.org/bcbs/basel3.htm "Basel III: international regulatory framework for banks") operational-risk capital framework as a higher multiplier.
+Under [DORA Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554: Digital Operational Resilience Act, Article 5 on the ICT risk management framework"), the board carries direct, non-delegable responsibility for ICT risk management. "Reasonable steps" require a documented, auditable migration plan, not an intention. Maintaining un-inventoried, classically encrypted infrastructure is an unmitigated operational risk, and supervisors can read it straight into the [Basel III](https://www.bis.org/bcbs/basel3.htm "Basel III: international regulatory framework for banks") operational-risk capital framework as a higher multiplier.
 
 That makes the index a governance instrument, not just an engineering one. The composite score is the artefact a senior independent director can interrogate: is the cryptographic inventory complete or sampled; is the migration plan dated against a five-year CRQC horizon; are long-dated signed instruments covered by a dual-signature scheme today; and whose name sits next to the programme on the statement of responsibilities. A bank that can answer those four questions from a single quarterly score has turned a regulatory mandate into a managed risk.
 
@@ -197,7 +197,7 @@ Each index layer is scored against the same maturity ladder, so the composite is
 
 ## Conclusion
 
-The primitives exist. FIPS 203, 204 and 205 are published; libraries are in production; the deadlines are now law on two continents. The open question is whether a bank can run a multi-year, crypto-agile, CBOM-driven programme under DORA, EO 14409 and ANSSI's certification cut-off: and prove it with a number a board can defend. Banks that adopt the index in 2026 and start hybrid rollout in 2027 will explain a clean migration in 2030. The ones that treat EO 14409 as someone else's deadline will explain something else.
+The primitives exist. FIPS 203, 204 and 205 are published; libraries are in production; the deadlines are now law on two continents. The open question is whether a bank can run a multi-year, crypto-agile, CBOM-driven programme under DORA, EO 14409 and ANSSI's certification cut-off, and prove it with a number a board can defend. Banks that adopt the index in 2026 and start hybrid rollout in 2027 will explain a clean migration in 2030. The ones that treat EO 14409 as someone else's deadline will explain something else.
 
 Start with the inventory. Weight the transport layer. Score it quarterly. Sign your name to it.
 

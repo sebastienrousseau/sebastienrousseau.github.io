@@ -249,7 +249,7 @@ Empezar con pacs.008 saliente, pain.001 entrante (la iniciación de transferenci
 
 **¿Cuánto saldo prefinanciado exige realmente FedNow?**
 
-Depende del volumen del participante. Un banco con un pico horario de 50 millones de USD en pagos instantáneos salientes necesita aproximadamente ese orden de magnitud en su cuenta conjunta FedNow en la Fed, dimensionado para la hora siguiente. Con barridos automatizados ligados a la demanda prevista, el saldo en régimen estacionario puede aproximarse a la mediana en vez del pico: pero el pico debe seguir siendo cubrible con unos minutos de aviso.
+Depende del volumen del participante. Un banco con un pico horario de 50 millones de USD en pagos instantáneos salientes necesita aproximadamente ese orden de magnitud en su cuenta conjunta FedNow en la Fed, dimensionado para la hora siguiente. Con barridos automatizados ligados a la demanda prevista, el saldo en régimen estacionario puede aproximarse a la mediana en vez del pico, pero el pico debe seguir siendo cubrible con unos minutos de aviso.
 
 ## Referencias
 

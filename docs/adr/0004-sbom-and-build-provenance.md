@@ -21,7 +21,7 @@ gap against 2026 supply-chain norms (SLSA, `gh attestation verify`).
 **SBOM.** CI generates a CycloneDX 1.6 SBOM of the *resolved runtime build
 dependencies* on every deploy, via `scripts/security/gen-sbom.sh`:
 
-1. Install `requirements.txt` into a clean throwaway venv: so dev/test tooling
+1. Install `requirements.txt` into a clean throwaway venv, so dev/test tooling
    (ruff, mypy, pytest, pip-audit) never appears as a "project dependency".
 2. `cyclonedx-py environment` over that venv → `public/sbom.cdx.json`.
 3. Validate before it ships: well-formed CycloneDX, every declared runtime

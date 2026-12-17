@@ -93,7 +93,7 @@ site_software: "Static Site Generator, Rust"
 <ul class="post-lead-takeaways">
   <li><strong>La orquestación de tesorería es estratégica, no novedad de producto.</strong> Los informes 2026 de Standard Chartered, J.P. Morgan y Oliver Wyman convergen en una misma imagen de modelo operativo.</li>
   <li><strong>El principio de diseño es la liquidez continua.</strong> Saldos ociosos, retrasos de liquidación, float de FX y ciclos de cierre del día son la fricción que la capa de orquestación viene a eliminar.</li>
-  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de liquidez, fraude, cumplimiento y riesgo operativo han de ejecutarse a la velocidad del flujo: no a posteriori contra ficheros por lotes.</li>
+  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de liquidez, fraude, cumplimiento y riesgo operativo han de ejecutarse a la velocidad del flujo, no a posteriori contra ficheros por lotes.</li>
   <li><strong>La calidad del dato se convierte en ventaja comercial.</strong> Datos estructurados ISO 20022, contexto transaccional, señales de identidad y registros de auditoría son el sustrato por el que los corporates pagan prima.</li>
   <li><strong>La fragmentación es el enemigo.</strong> Pilotos aislados por rail, token o caso de uso de IA construyen el riesgo operativo de la próxima década: solo gana la orquestación con economía medible.</li>
 </ul>

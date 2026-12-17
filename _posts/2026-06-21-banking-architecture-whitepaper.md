@@ -142,9 +142,9 @@ We propose a three-pillar framework for modernising the core banking stack: **ha
 
 ### Pillar III: Multi-rail orchestration
 
-**The execution.** Treasury in 2026 is no longer about picking a bank: it is about picking a rail. SWIFT CBPR+, PSD3 / A2A, and tokenised deposits are commodity execution venues. Success lies in the orchestration layer that binds them: and in keeping that layer outside the agent so model risk, audit, and DORA accountability remain enforceable.
+**The execution.** Treasury in 2026 is no longer about picking a bank: it is about picking a rail. SWIFT CBPR+, PSD3 / A2A, and tokenised deposits are commodity execution venues. Success lies in the orchestration layer that binds them, and in keeping that layer outside the agent so model risk, audit, and DORA accountability remain enforceable.
 
-**The thesis.** Move orchestration out of the model and into a policy-as-code engine that routes payments based on corridor, ticket size, settlement risk, and counterparty relationship: with the agent acting only within the bounds the policy defines.
+**The thesis.** Move orchestration out of the model and into a policy-as-code engine that routes payments based on corridor, ticket size, settlement risk, and counterparty relationship, with the agent acting only within the bounds the policy defines.
 
 **Key read.** [Cross-Border 2026: ISO 20022, Open Finance and Tokenised Deposits in Corporate Treasury](https://sebastienrousseau.com/2026-06-24-cross-border-iso-20022-open-finance-tokenised-deposits-treasury-2026 "Cross-Border 2026: Open Finance, Tokenised Deposits, and Multi-Rail Treasury")
 
@@ -165,7 +165,7 @@ Three sequential phases. Each is independently valuable; together they compose t
 
 ### Phase 1: Audit and secure
 
-Remediate cryptographic rot using memory-safe primitives to meet DORA resilience mandates. Inventory every password store, KDF parameter set, and cryptographic library: including indirect C dependencies behind FFI layers. Migrate to a pure-Rust cryptographic framework with `verify_and_upgrade` dispatch, HSM-interlocked peppering, and audit-grade key-rotation telemetry. Document the migration as a DORA Article 5 board-accountable change.
+Remediate cryptographic rot using memory-safe primitives to meet DORA resilience mandates. Inventory every password store, KDF parameter set, and cryptographic library, including indirect C dependencies behind FFI layers. Migrate to a pure-Rust cryptographic framework with `verify_and_upgrade` dispatch, HSM-interlocked peppering, and audit-grade key-rotation telemetry. Document the migration as a DORA Article 5 board-accountable change.
 
 ### Phase 2: Standardise
 
@@ -181,7 +181,7 @@ The three pillars converge in one operational pattern: a treasury agent that can
 
 Pillar I makes the credentials, signing keys, and HSM-interlocked secrets defensible: a precondition for any non-human principal in the payment chain. Pillar II gives the agent something to reason over: structured `<PstlAdr>`, `<Purp>`, `<RmtInf>`, and LEI-anchored counterparty references, not unstructured remittance prose that an LLM has to guess at. Pillar III draws the line: the agent can request a payment; the policy-as-code engine decides which rail, what limit, what hedging tail, and what audit attribution applies.
 
-This separation is not a UX choice. It is the SR 11-7 model-risk boundary and the DORA Article 5 accountability line, drawn at the place where governance can actually inspect the decision. A bank that gets this right ships agents that pass model-risk review on day one because the agent's authority is scoped, the policy is versioned, and the trace is replayable. A bank that doesn't ships an agent that selects rails, sets its own limits, and writes its own audit log: and ships it directly into a regulatory finding.
+This separation is not a UX choice. It is the SR 11-7 model-risk boundary and the DORA Article 5 accountability line, drawn at the place where governance can actually inspect the decision. A bank that gets this right ships agents that pass model-risk review on day one because the agent's authority is scoped, the policy is versioned, and the trace is replayable. A bank that doesn't ships an agent that selects rails, sets its own limits, and writes its own audit log, and ships it directly into a regulatory finding.
 
 The 2027 conversation will not be about "do we deploy AI in treasury". It will be about "where did we draw the line, who signed the policy, and how do we prove it to the regulator". The architecture above is the line.
 
@@ -200,7 +200,7 @@ Need to share this framework with internal security, treasury, or architecture-r
 The PDF's 10-item programme risk register is calibrated to the explicit deltas boards have flagged versus the 2024 / 2025 cycles. Three deserve naming here:
 
 1. **Vendor concentration in the policy-as-code stack.** The orchestration layer is the new single point of leverage. Concentration on one vendor for policy expression, decision logging, and rail abstraction creates a DORA Article 28 critical-ICT-third-party exposure that risk committees are now actively questioning. The mitigation is a two-vendor strategy with policy portability tested annually, not the cheaper single-vendor track.
-2. **Silent MT-to-MX data loss.** Banks emitting MT103 with truncated address or remittance data ingest cleanly into MX channels: but the structured fields stay empty. The downstream consequence (failed sanctions screening, missed AML triggers, reconciliation breaks) surfaces 30–90 days post cut-over, well past the change-window forensics. The register quantifies the expected back-book remediation cost per €1 bn of payment flow.
+2. **Silent MT-to-MX data loss.** Banks emitting MT103 with truncated address or remittance data ingest cleanly into MX channels, but the structured fields stay empty. The downstream consequence (failed sanctions screening, missed AML triggers, reconciliation breaks) surfaces 30–90 days post cut-over, well past the change-window forensics. The register quantifies the expected back-book remediation cost per €1 bn of payment flow.
 3. **Agent action attribution.** When an LLM-backed treasury agent triggers a payment chain, three principals can claim ownership: the model owner, the rail provider, the policy author. Without an explicit attribution decision baked into the orchestration layer, the bank inherits all three liabilities. The register defines the attribution tree and the SR 11-7 evidence chain required to defend it.
 
 <p class="cta-actions"><a class="pill primary no-chev" href="https://cloudcdn.pro/stocks/documents/2026-banking-architecture-whitepaper.pdf" rel="noopener" title="Download the 2026 Banking Architecture Whitepaper (PDF)">Download the PDF briefing</a> <a class="pill ghost no-chev" href="/research" title="See all published white papers and research">All white papers</a></p>

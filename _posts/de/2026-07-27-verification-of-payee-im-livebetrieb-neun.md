@@ -141,7 +141,7 @@ Die Interoperabilität übernehmen **Routing and/or Verification Mechanisms**. E
 
 ## Der Close Match ist das eigentliche Problem
 
-Match und No Match sind leicht. Sie bedeuten „weiter" und „stopp". Close Match bedeutet „entscheiden Sie selbst": und genau dort wirkt die Kontrolle oder stirbt leise.
+Match und No Match sind leicht. Sie bedeuten „weiter" und „stopp". Close Match bedeutet „entscheiden Sie selbst", und genau dort wirkt die Kontrolle oder stirbt leise.
 
 Echte Empfängernamen sind auf Weisen unsauber, die mit Betrug nichts zu tun haben. Ein Unternehmen tritt unter einer Marke auf und führt sein Konto unter der eingetragenen Gesellschaft. Das Konto eines Einzelunternehmers läuft auf eine Privatperson. Namen tragen diakritische Zeichen, die die Tastatur des Zahlers nicht hergibt, oder Rechtsformzusätze, die der Zahler weglässt. Lange Namen kürzen vorgelagerte Systeme ab. Zwei legitime Parteien unterscheiden sich mitunter um ein Komma.
 
@@ -151,21 +151,21 @@ Zwei Design-Festlegungen verändern das Ergebnis spürbar.
 
 **Zeigen Sie den Namen, nicht nur das Urteil.** Eine Warnung mit dem Text „die Angaben stimmen nicht exakt überein" gibt dem Zahler nichts an die Hand. Das Design des Scheme sieht vor, bei nahezu übereinstimmenden Treffern den auf dem Konto hinterlegten Namen zurückzugeben: genau damit der Zahler erkennt, dass „ACME Trading Ltd" und „Acme Trading Limited" dieselbe Gegenpartei sind und „A. Trading Services" eben nicht.
 
-**Machen Sie das Übergehen der Warnung bewusst und protokollpflichtig.** Die Entscheidung des Zahlers nach einer Warnung ist das wichtigste Artefakt der gesamten Interaktion. Sie bestimmt, wer den Schaden trägt. Sie gehört als ausdrücklicher Akt erfasst, zusammen mit der exakt angezeigten Zeichenkette: nicht als stille Folge davon, dieselbe Schaltfläche wie immer zu drücken.
+**Machen Sie das Übergehen der Warnung bewusst und protokollpflichtig.** Die Entscheidung des Zahlers nach einer Warnung ist das wichtigste Artefakt der gesamten Interaktion. Sie bestimmt, wer den Schaden trägt. Sie gehört als ausdrücklicher Akt erfasst, zusammen mit der exakt angezeigten Zeichenkette, nicht als stille Folge davon, dieselbe Schaltfläche wie immer zu drücken.
 
-**Messen Sie dann, worauf es wirklich ankommt.** Nicht die Zahl der ausgelösten Warnungen, sondern den Anteil der übergangenen: und darunter, wie viele später bestritten wurden. Eine hohe Quote übergangener Warnungen bei echten Zahlungen heißt: Das Matching ist zu streng. Eine hohe Streitquote unter den übergangenen Warnungen heißt: Die Warnung wird nicht gelesen.
+**Messen Sie dann, worauf es wirklich ankommt.** Nicht die Zahl der ausgelösten Warnungen, sondern den Anteil der übergangenen, und darunter, wie viele später bestritten wurden. Eine hohe Quote übergangener Warnungen bei echten Zahlungen heißt: Das Matching ist zu streng. Eine hohe Streitquote unter den übergangenen Warnungen heißt: Die Warnung wird nicht gelesen.
 
 ## Sammeldateien haben das Modell gesprengt, und die Abwahl wurde zur Kontrolle
 
 Einzelzahlungen im Privatkundengeschäft waren nie der schwierige Fall. Firmen-Zahlungsdateien schon.
 
-Ein Firmenkunde reicht eine Zahlungsdatei ein: üblicherweise eine `pain.001`: mit Hunderten oder Tausenden Überweisungen. Die Prüfung arbeitet nicht auf Dateien. Sie arbeitet auf Zahlungsempfängern. Die Bank muss die Sammeldatei also zerlegen, pro Zeile eine Anfrage stellen und die Antworten einsammeln, jede unter derselben Fünf-Sekunden-Obergrenze, bevor sie die Datei freigeben kann. Die eigenen Klarstellungen des Scheme zur Bereitstellung bei Sammeldateien existieren, weil sich das aus dem Verordnungstext nicht erschloss.
+Ein Firmenkunde reicht eine Zahlungsdatei ein: üblicherweise eine `pain.001`, mit Hunderten oder Tausenden Überweisungen. Die Prüfung arbeitet nicht auf Dateien. Sie arbeitet auf Zahlungsempfängern. Die Bank muss die Sammeldatei also zerlegen, pro Zeile eine Anfrage stellen und die Antworten einsammeln, jede unter derselben Fünf-Sekunden-Obergrenze, bevor sie die Datei freigeben kann. Die eigenen Klarstellungen des Scheme zur Bereitstellung bei Sammeldateien existieren, weil sich das aus dem Verordnungstext nicht erschloss.
 
 Die Verordnung hat den Druck vorweggenommen. Zahlungsdienstnutzer, die keine Verbraucher sind, können die Prüfung abwählen, wenn sie mehrere Zahlungsaufträge als Paket einreichen, und sie wieder anwählen. Diese eine Bestimmung trägt heute einen überproportionalen Anteil der operativen Last, und sie verdient Behandlung als Kontrolle, nicht als Bequemlichkeit.
 
 Für Firmenkundenteams folgen daraus zwei Konsequenzen.
 
-Die Abwahl ist eine **einmal getroffene Risikoentscheidung, die tausendfach weitervererbt wird**. Ein Treasurer, der die Prüfung für Sammeleinreichungen abwählt, hat eine Betrugskontrolle aus jeder Zahlung jeder künftigen Datei entfernt, bis jemand die Entscheidung erneut aufruft. Sie gehört auf denselben Überprüfungsrhythmus wie eine Mandatsänderung, mit benanntem Verantwortlichen, Ablaufdatum und regelmäßiger Neubestätigung: nicht als Häkchen, das beim Onboarding gesetzt und nie wieder gesehen wird.
+Die Abwahl ist eine **einmal getroffene Risikoentscheidung, die tausendfach weitervererbt wird**. Ein Treasurer, der die Prüfung für Sammeleinreichungen abwählt, hat eine Betrugskontrolle aus jeder Zahlung jeder künftigen Datei entfernt, bis jemand die Entscheidung erneut aufruft. Sie gehört auf denselben Überprüfungsrhythmus wie eine Mandatsänderung, mit benanntem Verantwortlichen, Ablaufdatum und regelmäßiger Neubestätigung, nicht als Häkchen, das beim Onboarding gesetzt und nie wieder gesehen wird.
 
 Die **bessere Antwort liegt weiter vorn im Prozess**. Die Prüfung bei Dateieinreichung ist der falsche Punkt im Lebenszyklus: Der Begünstigte kam Wochen zuvor ins ERP- oder Treasury-System, und dort richtet eine ausgetauschte Kontonummer ihren Schaden an. Wer bei der Anlage des Begünstigten und bei jeder späteren Änderung der Bankverbindung prüft, verschiebt die Kontrolle auf den Moment der Änderung, nimmt den Zahlungslauf vollständig aus dem Latenzdruck und erzeugt weit weniger Prüfungen bei einer weit wertvolleren Entscheidung. Banken, die Firmenkunden die Prüfung auf Begünstigtenebene als dauerhaften Dienst anbieten, lösen das eigentliche Problem; Banken, die nur bei Einreichung prüfen, lösen die Frist.
 
@@ -175,7 +175,7 @@ Das Scheme definiert Antworten. Es definiert keine Folgen. In dieser Lücke wird
 
 Nehmen Sie den inzwischen alltäglichen Ablauf. Eine Bank löst eine Close-Match-Warnung aus. Der Zahler fährt fort. Das Geld geht an einen Betrüger. Die Bank hat ihre Pflicht exakt erfüllt und kann es belegen. Der Zahler sagt, die Warnung sei mehrdeutig gewesen und man habe ihm nicht gesagt, was tatsächlich nicht stimmte.
 
-Beide Positionen sind vertretbar: das ist das Problem. Die Verordnung verpflichtet zum Dienst und sieht Folgen für den entstandenen Schaden vor, wenn ein PSP ihn nicht erbringt. Sie entscheidet den Fall nicht, in dem der Dienst funktionierte, die Warnung erschien und der Mensch falsch entschied. Nationale Umsetzungen, Schlichtungsentscheidungen und mit der Zeit die Rechtsprechung werden das über die Mitgliedstaaten hinweg uneinheitlich klären.
+Beide Positionen sind vertretbar, das ist das Problem. Die Verordnung verpflichtet zum Dienst und sieht Folgen für den entstandenen Schaden vor, wenn ein PSP ihn nicht erbringt. Sie entscheidet den Fall nicht, in dem der Dienst funktionierte, die Warnung erschien und der Mensch falsch entschied. Nationale Umsetzungen, Schlichtungsentscheidungen und mit der Zeit die Rechtsprechung werden das über die Mitgliedstaaten hinweg uneinheitlich klären.
 
 Für Institute, die dieses Ergebnis lieber gestalten als hinnehmen, folgt daraus dreierlei.
 
@@ -196,7 +196,7 @@ Für Institute, die bereits live sind, geht es jetzt um Konsolidierung, nicht um
 5. **Bestätigen Sie jede Abwahl bei Sammeldateien neu.** Setzen Sie ein Ablaufdatum. Benennen Sie einen Verantwortlichen. Machen Sie die Verlängerung zu einer Entscheidung statt zum Ausbleiben einer solchen.
 6. **Bereiten Sie die Nicht-Euro-Tranche vor.** Anbieter außerhalb des Euroraums fallen nach einem späteren Zeitplan bis ins Jahr 2027 in den Anwendungsbereich. Wer in beiden Räumen tätig ist, sollte eine Fähigkeit bauen, nicht zwei.
 
-Die Verordnung hat die Wahl genommen, ob geprüft wird. Was bleibt, ist ausschließlich die Frage, wie gut: und der Unterschied zwischen einer Umsetzung, die Betrug senkt, und einer, die nur einen Prüfer zufriedenstellt, zeigt sich an drei Stellen: am Close-Match-Bildschirm, im Register der Abwahlen bei Sammeldateien und in der Beweisspur hinter einer übergangenen Warnung.
+Die Verordnung hat die Wahl genommen, ob geprüft wird. Was bleibt, ist ausschließlich die Frage, wie gut, und der Unterschied zwischen einer Umsetzung, die Betrug senkt, und einer, die nur einen Prüfer zufriedenstellt, zeigt sich an drei Stellen: am Close-Match-Bildschirm, im Register der Abwahlen bei Sammeldateien und in der Beweisspur hinter einer übergangenen Warnung.
 
 ## Häufig gestellte Fragen
 
@@ -204,13 +204,13 @@ Die Verordnung hat die Wahl genommen, ob geprüft wird. Was bleibt, ist ausschli
 Nein. Die Anforderung kam zwar über die Instant Payments Regulation, doch die Prüfpflicht hängt an den Überweisungen im Anwendungsbereich insgesamt, einschließlich klassischer SEPA-Überweisungen, nicht nur an SCT Inst. Programme, die allein auf Echtzeitzahlungen zugeschnitten waren, haben die Integrationsfläche unterschätzt.
 
 **Darf eine Bank Verification of Payee bepreisen?**  
-Gegenüber dem Zahler nicht für den nach Article 5c geforderten Dienst: die Verordnung verlangt ihn kostenlos. Angrenzende Leistungen jenseits der Pflicht, etwa die Prüfung von Begünstigten bei der Anlage oder bei Änderung der Bankverbindung für Firmenkunden, fallen nicht unter diese Beschränkung; dort besteht legitimer Raum für ein kommerzielles Angebot.
+Gegenüber dem Zahler nicht für den nach Article 5c geforderten Dienst, die Verordnung verlangt ihn kostenlos. Angrenzende Leistungen jenseits der Pflicht, etwa die Prüfung von Begünstigten bei der Anlage oder bei Änderung der Bankverbindung für Firmenkunden, fallen nicht unter diese Beschränkung; dort besteht legitimer Raum für ein kommerzielles Angebot.
 
 **Was passiert, wenn das antwortende Institut nicht rechtzeitig antwortet?**  
 Das Scheme setzt maximal fünf Sekunden, in denen der anfragende PSP eine Antwort erhalten muss. Ein Timeout erzeugt das Ergebnis „Verification not possible": ein definiertes Resultat, über das der Zahler informiert werden muss, kein interner Fehler zum Unterdrücken. Jedes Institut muss je Kanal entscheiden, ob dieses Ergebnis blockiert, warnt oder durchläuft.
 
 **Können Firmenkunden die Prüfung für Sammeldateien abschalten?**  
-Ja. Die Verordnung erlaubt Zahlungsdienstnutzern, die keine Verbraucher sind, die Abwahl des Dienstes bei Einreichung mehrerer Zahlungsaufträge als Paket sowie die spätere Wiederanwahl. Weil dieser Verzicht dann für jede Zahlung in jeder folgenden Datei gilt, gehört er als dauerhafte Risikoentscheidung geführt: mit Verantwortlichem, Ablaufdatum und regelmäßiger Neubestätigung.
+Ja. Die Verordnung erlaubt Zahlungsdienstnutzern, die keine Verbraucher sind, die Abwahl des Dienstes bei Einreichung mehrerer Zahlungsaufträge als Paket sowie die spätere Wiederanwahl. Weil dieser Verzicht dann für jede Zahlung in jeder folgenden Datei gilt, gehört er als dauerhafte Risikoentscheidung geführt, mit Verantwortlichem, Ablaufdatum und regelmäßiger Neubestätigung.
 
 **Überträgt eine Close-Match-Warnung die Haftung auf den Zahler?**  
 Nicht automatisch und nicht einheitlich. Die Verordnung verpflichtet zum Dienst; sie löst den Fall nicht, in dem die Warnung erschien und der Zahler dennoch fortfuhr. Die Ergebnisse werden nationale Umsetzung, Schlichtungspraxis und Rechtsprechung bestimmen. Am stärksten stehen die Institute da, die den exakt angezeigten Warntext, den erhaltenen Antworttyp und die protokollierte Handlung des Zahlers vorlegen können.
