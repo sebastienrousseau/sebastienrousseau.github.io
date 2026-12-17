@@ -494,8 +494,11 @@ function fallbackCopy(text, done) {
         var state = document.getElementById("mode-state");
         var label = labelFor(mode, btn, state);
         if (state) state.textContent = label;
-        btn.setAttribute("aria-label", "Colour scheme: " + label);
-        if (announceIt) announce(label + " on.");
+        // Localised pages carry their own templates; English is the fallback.
+        var ariaTpl = btn.getAttribute("data-aria-template") || "Colour scheme: {label}";
+        var onTpl = btn.getAttribute("data-announce-template") || "{label} on.";
+        btn.setAttribute("aria-label", ariaTpl.replace("{label}", label));
+        if (announceIt) announce(onTpl.replace("{label}", label));
     }
 
     setMode(currentMode(), false);
