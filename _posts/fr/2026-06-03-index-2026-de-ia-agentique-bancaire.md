@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "The Agentic AI Index for Banks 2026 index diagram for banks and financial institutions in 2026"
+banner_alt: "Schéma de l'Index 2026 de l'IA agentique pour les banques et les institutions financières"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-1200.webp"

@@ -10,135 +10,161 @@ banner_alt: "Bureau d'entreprise moderne et minimaliste"
 keywords: "audio analyser, azure ai, speech-to-text, analyse de données audio, analyse de texte, traductions IA, insights audio, transcription automatisée, traitement de données audio, apprentissage automatique"
 ---
 
-[**Audio Analyser ⧉**][00], s'appuyant sur Microsoft Azure AI Platform, redéfinit le paysage de l'analyse des données audio. Cet outil offre une conversion speech-to-text avancée, une analyse de texte exhaustive, des insights exploitables et des traductions fluides, fournissant efficacement des analytiques détaillées à partir des données audio. C'est un actif essentiel pour des secteurs comme l'étude de marché, les centres de contact, le service client, la santé, la banque et la finance, transformant la manière dont nous interprétons et utilisons l'information audio.
 
-Dans le marché actuel piloté par l'expérience, la capacité d'analyser rapidement les données audio client — appels, chats, messageries vocales — est devenue essentielle pour fournir un support exceptionnel. Avec des attentes croissantes, l'analytique vocale native comme **Audio Analyser** fait la différence pour les entreprises souhaitant retenir leurs clients et entretenir des relations durables.
+> **Résumé / Points clés à retenir**
+>
+> - **L'API Azure Batch Transcription** accepte des fichiers audio d'une durée maximale de 2,5 heures (WAV/MP3/OGG/FLAC), les traite de manière asynchrone et renvoie un tableau JSON `recognizedPhrases` contenant, pour chaque phrase, des `nBest` candidats, des scores de confiance, une sortie normalisée par texte inverse (ITN) et une diarisation des locuteurs en option — aucune connexion en streaming n'est requise (Microsoft Azure, 2024).
+> - **Les modèles acoustiques neuronaux de Microsoft** ont permis de réduire le taux d'erreur sur les mots (WER) d'environ 50 % par rapport aux modèles de référence antérieurs basés sur les modèles de Markov cachés (HMM) sur le benchmark conversationnel Switchboard, atteignant ainsi le niveau des transcripteurs humains professionnels sur cet ensemble de données, avec un WER d'environ 5,1 % (Xiong et al., Microsoft Research, mise à jour 2016/2021).
+> - **Azure Text Analytics** (qui fait désormais partie d'Azure AI Language) traite le texte des transcriptions grâce à l'extraction d'expressions clés, à la reconnaissance d'entités nommées (NER), à l'analyse des sentiments avec extraction d'opinions et à la détection de la langue — le tout via un seul appel `analyze_sentiment` ou `begin_analyze_actions` à l'aide du SDK Python.
+> - **CherryPy** fournit la couche web : routage d'URL, gestion des téléchargements en plusieurs parties, gestion des sessions et rendu des modèles Jinja2, le tout au sein d'un processus Python minimaliste pouvant s'exécuter sur une seule machine virtuelle à faible coût, sans surcoût lié à l'orchestration.
+> - **Azure Translator NMT** détecte automatiquement la langue source et traduit les transcriptions dans l'une des 135 langues cibles, ce qui permet d'effectuer une analyse NLP en aval tant sur le texte original que sur le texte traduit au cours d'une même exécution du pipeline.
 
-Propulsé par Microsoft Azure AI, **Audio Analyser** va au-delà de la transcription de base pour révéler des insights exploitables de chaque interaction de service. Ses capacités de pointe en langage naturel traitent instantanément plus de 100 langues, analysent le texte pour les sentiments et intentions et génèrent des indicateurs percutants sur les points de contact critiques que les clients mentionnent le plus.
+[**Audio Analyser ⧉**][00] est une application Python open source qui relie trois services Azure Cognitive Services au sein d'un même flux de travail : Batch Transcription pour la reconnaissance vocale, Azure AI Language (Text Analytics) pour le traitement du langage naturel (NLP) et Azure Translator pour la sortie multilingue. L'interface web est gérée par CherryPy, et les résultats peuvent être enregistrés au format JSON, en texte brut ou dans une base de données SQLite locale.
 
-Les leaders de l'industrie utilisent déjà ce type d'analytique vocale proactive pour générer des améliorations tangibles. Temps de traitement plus courts, taux de résolution accrus, et surtout — scores de satisfaction client plus élevés. **Audio Analyser** permet aux entreprises non seulement de suivre le rythme, mais de fixer de nouveaux standards d'engagement client. En détectant les besoins plus vite, en résolvant les problèmes plus intelligemment et en élevant les interactions, il aide à forger des ambassadeurs de marque qui resteront sur le long terme.
+Cet article décrit l'architecture technique de chaque étape du pipeline, les contrats d'API Azure ainsi que les choix de conception opérés au niveau de la couche CherryPy.
 
-## Aperçu
+## Fonctionnement d'Audio Analyser : présentation de l'architecture
 
-### Le potentiel inexploité des données audio
+Le processus comprend cinq étapes distinctes :
 
-#### L'importance des données audio à l'ère numérique
+1. **Téléchargement** — l'utilisateur envoie un fichier audio via l'interface Web de CherryPy. CherryPy stocke le fichier dans un répertoire temporaire et renvoie un identifiant de tâche.
+2. **Transcription** — Audio Analyser envoie le fichier à l'API REST de transcription par lots d'Azure. La transcription par lots étant asynchrone, l'application interroge régulièrement le point de terminaison de l'état de la tâche et attend que l'état `Succeeded` soit atteint avant de poursuivre.
+3. **PNL** — le texte brut de la transcription est transmis à Azure AI Language pour l'extraction d'expressions clés, la reconnaissance des entités nommées (NER), l'analyse des sentiments et la détection de la langue.
+4. **Traduction** (facultative) — si une langue cible est spécifiée, la transcription est envoyée à Azure Translator, et l'analyse NLP est réexécutée sur le texte traduit.
+5. **Sortie** — les résultats sont enregistrés dans le format de sortie sélectionné (JSON, TXT ou SQLite) et affichés dans l'interface utilisateur Web de CherryPy.
 
-Les données audio imprègnent notre paysage numérique, et pourtant leur potentiel reste largement inexploité. Considérez qu'on estime à 93 % la part de la communication humaine non verbale, véhiculée par le ton, l'inflexion et autres indices audibles. À mesure que les capacités IA progressent, les données audio représentent un actif inestimable mais négligé. Le marché de la reconnaissance audio à lui seul est en pleine croissance, projeté pour passer de 4,1 milliards de dollars en 2021 à plus de 14,1 milliards d'ici 2030 selon la [dernière publication](https://www.meticulousresearch.com/product/speech-analytics-market-5364) de Meticulous Research®. Cela indique un basculement monumental vers l'exploitation enfin réelle des données audio.
+Les seules dépendances d'exécution ne faisant pas partie de la bibliothèque standard de Python sont `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` et `cherrypy`. Toutes les informations d'identification Azure sont lues à partir des variables d'environnement.
 
-Les capacités en reconnaissance vocale, analytique vocale, biométrie vocale et autres domaines pourraient transformer la manière dont les entreprises opèrent à travers les secteurs. Cependant, l'analyse de données audio reste complexe, exigeant souvent une revue manuelle chronophage. **Audio Analyser** représente un outil pionnier prêt à capitaliser sur cette couche de données sous-exploitée. En convertissant efficacement l'audio brut en insights exploitables, il promet de débloquer de nouveaux niveaux de vitesse et de précision.
+## Azure Cognitive Services : le moteur de transcription par lots
 
-#### Audio Analyser : un outil pionnier
+L'API de transcription par lots du service Azure Speech (`/speechtotext/v3.0/transcriptions`) accepte une référence à un fichier audio stocké dans Azure Blob Storage ainsi qu'un corps JSON de configuration. Audio Analyser télécharge le fichier local vers Blob Storage à l'aide d'une URL SAS pré-signée, puis soumet la tâche de transcription.
 
-Qu'est-ce qui élève **Audio Analyser** au-delà des logiciels de transcription standard ? L'intégration de l'IA de pointe de Microsoft Azure débloque des capacités d'analyse bien plus nuancées. En exploitant les derniers algorithmes d'apprentissage automatique, **Audio Analyser** plonge en profondeur dans les schémas de parole — non seulement en convertissant les mots, mais en explorant les subtilités comme le ton, l'émotion et les significations sous-jacentes.
+Une charge utile minimale pour la soumission d'une tâche :
 
-Son traitement avancé du langage naturel permet à Audio Analyser de reconnaître des connexions linguistiques et des références contextuelles que les humains pourraient manquer. En identifiant phrases-clés, sentiment, intention et plus, il génère des insights bien plus précieux que les seules transcriptions. De plus, ses capacités de reconnaissance et traduction multilingues ouvrent des possibilités d'application globale.
+```json
+{
+  "contentUrls": ["https://<account>.blob.core.windows.net/<container>/<file>.wav?<sas>"],
+  "locale": "en-US",
+  "displayName": "audio-analyser-job-001",
+  "properties": {
+    "diarizationEnabled": true,
+    "wordLevelTimestampsEnabled": true,
+    "punctuationMode": "DictatedAndAutomatic",
+    "profanityFilterMode": "Masked"
+  }
+}
+```
 
-#### Fonctionnalités clés d'Audio Analyser
+Le tableau de réponse `recognizedPhrases` contient un objet par énoncé reconnu. Chaque entrée comprend :
 
-- **Enregistrement audio** : enregistrez facilement des fichiers audio et des conversations.
-- **Transcription instantanée** : convertissez rapidement le langage parlé en texte à l'aide du service speech-to-text d'Azure.
-- **Analyse de texte approfondie** : plongez dans vos données avec le service d'analytique de texte d'Azure, en découvrant sentiment, informations clés et compréhension à multiples facettes.
-- **Recommandations exploitables** : recevez des suggestions adaptées sur la base de vos résultats d'analyse.
-- **Support multilingue** : prise en charge d'une large gamme de langues, offrant une applicabilité globale.
-- **Options de sortie flexibles** : choisissez parmi divers formats — JSON, TXT, SQLite — pour vos résultats d'analyse.
+- `nBest[0].confidence` — nombre à virgule flottante compris entre 0 et 1
+- `nBest[0].lexical` — les mots tels qu'ils ont été prononcés
+- `nBest[0].itn` — forme normalisée avec texte inversé (nombres, dates et devises écrits en toutes lettres)
+- `nBest[0].display` — mis en forme pour faciliter la lecture, avec ponctuation
+- `speaker` — identifiant entier de l'intervenant lorsque la diarisation est activée
 
-À mesure que le monde devient plus dépendant de la recherche vocale, des données audio et des échanges verbaux, des outils comme **Audio Analyser** capables de traiter et décoder efficacement cette information sont de plus en plus vitaux. Les organisations privées comme publiques ne font que commencer à exploiter ce potentiel analytique.
+L'ajustement **personnalisé de la synthèse vocale** est disponible pour le vocabulaire spécifique à un domaine. Le téléchargement d'un lexique de prononciation ou d'un corpus d'adaptation (un ensemble de phrases représentatives du domaine) permet d'ajuster le modèle linguistique et peut réduire considérablement le taux d'erreur de reconnaissance (WER) sur des contenus spécialisés, tels que les termes financiers ou le jargon médical.
 
-![divider][divider].class=\"m-10 w-100\"
+## Traitement du langage naturel avec Azure AI Language
 
-## Idée
+Une fois la transcription effectuée, Audio Analyser envoie la transcription au format d'affichage à Azure AI Language via le SDK Python `azure-ai-textanalytics` :
 
-### Enrichir le traitement des données audio
+```python
+from azure.ai.textanalytics import TextAnalyticsClient
+from azure.core.credentials import AzureKeyCredential
 
-#### Traditionnel contre piloté par l'IA
+client = TextAnalyticsClient(
+    endpoint=os.environ["AZURE_LANGUAGE_ENDPOINT"],
+    credential=AzureKeyCredential(os.environ["AZURE_LANGUAGE_KEY"])
+)
 
-Les méthodes traditionnelles d'analyse audio ont des limites sévères. La transcription manuelle est chronophage, prenant jusqu'à 10 heures pour traiter une seule heure d'audio. Elle est aussi sujette aux erreurs et imprécisions qui peuvent altérer le sens. Même les logiciels speech-to-text répandus échouent souvent à capter le contexte, les émotions subtiles, le sarcasme et l'intention.
+documents = [{"id": "1", "language": detected_lang, "text": transcript}]
 
-Par contraste, **Audio Analyser** illustre un nouveau paradigme — utiliser la puissance de l'intelligence artificielle pour un traitement audio renforcé. Son approche pilotée par l'IA applique la reconnaissance vocale avancée, la compréhension du langage naturel et des algorithmes d'apprentissage automatique pour garantir une analyse plus précise avec moins d'effort manuel.
+sentiment_result = client.analyze_sentiment(documents, show_opinion_mining=True)
+for doc in sentiment_result:
+    print(f"Sentiment: {doc.sentiment}")
+    print(f"Scores: pos={doc.confidence_scores.positive:.2f} "
+          f"neg={doc.confidence_scores.negative:.2f} "
+          f"neu={doc.confidence_scores.neutral:.2f}")
+    for sentence in doc.sentences:
+        for opinion in sentence.mined_opinions:
+            print(f"  Target: {opinion.target.text}, "
+                  f"Assessment: {[a.text for a in opinion.assessments]}")
 
-Si la revue humaine garde sa valeur, une technologie comme **Audio Analyser** donne aux organisations la capacité de traiter rapidement de gros volumes audio. Les transcriptions automatisées qu'elle produit ont non seulement une précision globale supérieure pouvant atteindre 99 %, mais — plus important — captent des aperçus linguistiques plus profonds. Avec des gains d'efficacité dépassant 10 fois les efforts manuels, elle permet une analytique audio véritablement scalable.
+keyphrases_result = client.extract_key_phrases(documents)
+entities_result  = client.recognize_entities(documents)
+```
 
-#### Le rôle de Microsoft Azure AI Platform
+`show_opinion_mining=True` permet d'analyser le sentiment au niveau des aspects : l'API renvoie non seulement la polarité au niveau du document, mais également des paires cibles-évaluations spécifiques (par exemple, target="qualité audio", assessment="médiocre"). Cela rend les résultats utiles pour identifier des problèmes concrets lors de l'analyse des appels du service client.
 
-Derrière les capacités d'**Audio Analyser** se trouve l'IA de pointe de Microsoft Azure, tirant parti des dernières innovations en apprentissage automatique. Azure AI Platform équipe la solution de modèles vocaux hautement sophistiqués qui apprennent et s'optimisent continuellement pour refléter les nuances du langage réel.
+La reconnaissance d'entités nommées classe les segments dans l'une des catégories suivantes : `Person`, `Organization`, `Location`, `Event`, `Product`, `DateTime`, `Quantity`, `IP`, `URL`, `Email`, `PersonType`, `Skill`, `Address`, `PhoneNumber`.
 
-Les services clés Azure qui propulsent **Audio Analyser** incluent la fonctionnalité speech-to-text utilisant des réseaux neuronaux, le traitement du langage naturel pour décoder le texte et des algorithmes qui identifient le sentiment émotionnel ou l'intention. Des milliers d'heures de données d'entraînement garantissent une reconnaissance précise du jargon industriel, des dialectes régionaux et de la voix conversationnelle.
+## Prise en charge multilingue via Azure Translator
 
-Ces briques Azure AI Platform flexibles et de niveau entreprise permettent à **Audio Analyser** d'offrir une analyse audio sûre et fiable adaptée aux besoins de chaque client. Qu'il s'agisse de créer des comptes-rendus de réunion, de réviser des appels ou d'indexer des archives de podcasts — les algorithmes évolutifs de la plateforme manipulent habilement contexte, subjectivité et subtilités pour révéler des insights cachés dans les données audio.
+Azure Translator est appelé après la détection de la langue, lorsque l'utilisateur demande une langue cible. Le service prend en charge 135 langues et dialectes grâce à la traduction automatique neuronale (NMT). Audio Analyser utilise le point de terminaison REST `/translate` avec `autodetect` comme paramètre `from` ; il n'est donc pas nécessaire de spécifier la langue source :
 
-![divider][divider].class=\"m-10 w-100\"
+```python
+import requests, uuid
 
-## Impact
+url = "https://api.cognitive.microsofttranslator.com/translate"
+params = {"api-version": "3.0", "to": target_lang}
+headers = {
+    "Ocp-Apim-Subscription-Key": os.environ["AZURE_TRANSLATOR_KEY"],
+    "Ocp-Apim-Subscription-Region": os.environ["AZURE_TRANSLATOR_REGION"],
+    "Content-type": "application/json",
+    "X-ClientTraceId": str(uuid.uuid4())
+}
+body = [{"text": transcript}]
+response = requests.post(url, params=params, headers=headers, json=body)
+translated_text = response.json()[0]["translations"][0]["text"]
+detected_language = response.json()[0]["detectedLanguage"]["language"]
+```
 
-### Transformer les industries grâce à une analyse avancée
+Une fois la traduction effectuée, Audio Analyser peut, s'il le souhaite, relancer le traitement NLP d'analyse de texte sur le texte traduit, afin que les résultats relatifs aux expressions clés et au sentiment soient disponibles à la fois dans la langue source et dans la langue cible.
 
-#### Études de cas dans divers secteurs
+Le choix du format de sortie (JSON, TXT, SQLite) est défini au démarrage. La sortie SQLite stocke chaque session d'analyse sous la forme d'une ligne comportant des colonnes pour l'identifiant de la tâche, l'horodatage, la langue source, la transcription, la transcription traduite, les scores de sentiment et les expressions clés sous forme de blob JSON, ce qui permet d'effectuer des requêtes SQL sur l'ensemble des sessions.
 
-- **Étude de marché** : Audio Analyser offre une approche transformatrice à l'étude de marché en délivrant une analyse avancée pour des insights exploitables.
-- **Service client** : il s'avère précieux pour le service client, fournissant des insights lors de l'analyse de données audio d'appels de service.
-- **Santé** : dans les consultations médicales, Audio Analyser sert les professionnels de santé en offrant des aperçus précieux.
-- **Éducation** : il peut analyser les données audio de cours et réunions, au bénéfice des étudiants et professionnels.
-- **Finance** : de même, il peut être appliqué aux transactions financières, offrant des aperçus précieux aux institutions financières.
+## CherryPy en tant que couche Web
 
-#### Bénéfices quantitatifs
+CherryPy associe les routes URL à des méthodes Python à l'aide de contrôleurs basés sur des classes. Audio Analyser utilise trois routes :
 
-Les entreprises utilisant **Audio Analyser** ont constaté une réduction de 50 % du temps passé sur le traitement des données audio. Ce gain d'efficacité se traduit par des économies de coûts significatives et une prise de décision plus rapide.
+| Itinéraire | Méthode | Description |
+|---|---|---|
+| `GET /` | `index()` | Affiche le formulaire de téléchargement |
+| `POST /analyse` | `analyse()` | Accepte les téléchargements en plusieurs parties, déclenche le pipeline et renvoie l'identifiant de la tâche |
+| `GET /results/<job_id>` | `results()` | Vérifie l'état de la tâche ; affiche la page de résultats une fois l'opération terminée |
 
-![divider][divider].class=\"m-10 w-100\"
+La configuration minimale permet de réduire l'encombrement du serveur :
 
-## Incitations
+```python
+import cherrypy
 
-### Pourquoi choisir Audio Analyser
+cherrypy.config.update({
+    "server.socket_host": "0.0.0.0",
+    "server.socket_port": 8080,
+    "tools.sessions.on": True,
+    "tools.sessions.timeout": 60
+})
+cherrypy.quickstart(AudioAnalyserApp(), "/", conf)
+```
 
-#### Efficacité et gain de temps
+L'état de session contient l'identifiant de la tâche en cours, le format de sortie sélectionné et la langue de traduction cible. Le stockage de session intégré à CherryPy s'appuie par défaut sur des fichiers, ce qui ne nécessite aucune couche de cache externe.
 
-**Audio Analyser** délivre des efficacités inégalées dans le traitement des données audio. Sa reconnaissance vocale automatisée et ses capacités en langage naturel analysent l'audio brut jusqu'à 10 fois plus vite que les méthodes manuelles. Cela réduit significativement le temps et l'effort nécessaires pour extraire des insights utilisables.
+## Foire aux questions
 
-Considérez ce que cela signifie pour les besoins courants en analyse audio :
+**Quels formats audio et quelles tailles de fichiers Audio Analyser accepte-t-il ?** L'API Azure Batch Transcription prend en charge les fichiers WAV, MP3, OGG et FLAC d'une durée maximale de 2,5 heures. Les fichiers dépassant cette limite doivent être fractionnés avant leur téléchargement. Les fichiers stéréo sont acceptés ; aucune conversion en mono n'est nécessaire.
 
-- La transcription de réunion qui demandait autrefois 6 heures de travail se termine désormais en moins de 30 minutes.
-- Des journées passées à examiner les journaux d'appels clients se réduisent à seulement quelques heures grâce à la reconnaissance de schémas larges.
-- Des archives entières de podcasts peuvent être rapidement indexées et recherchées sur la base du contenu parlé.
-- En prenant en charge les charges chronophages de transcription et d'analyse, **Audio Analyser** restitue du temps précieux pour se concentrer sur des initiatives à plus forte priorité. Son automatisation permet aux organisations de mettre à l'échelle le traitement audio à un rythme et un volume autrement impossibles.
+**Comment fonctionne la diarisation des locuteurs ?** La définition de `diarizationEnabled: true` dans la requête de transcription par lots active le modèle de séparation des locuteurs d'Azure. Chaque `recognizedPhrase` de la réponse comprend un champ entier `speaker`. Le modèle identifie les locuteurs grâce à leurs caractéristiques acoustiques et leur attribue des identifiants cohérents au sein d'une même session, mais il ne permet pas d'identifier l'identité des locuteurs sans une étape distincte d'enregistrement de profil vocal.
 
-#### Profondeur d'analyse et convivialité
+**Les fichiers audio sont-ils conservés après la transcription ?** Les fichiers audio sont téléchargés vers Azure Blob Storage via une URL SAS à durée de vie limitée, puis supprimés du répertoire local temporaire une fois le téléchargement terminé. La conservation des blobs dans Azure Blob Storage dépend de la stratégie de cycle de vie du conteneur ; par défaut, Audio Analyser ne définit pas de stratégie de suppression explicite. Il est donc recommandé, pour les déploiements en production, de configurer une règle de durée de vie (TTL) courte (par exemple, supprimer les blobs datant de plus d'un jour) dans le portail Azure.
 
-**Audio Analyser** se démarque non seulement par l'efficacité de sa conversion audio, mais par les insights significatifs qu'il génère. L'apprentissage automatique intégré va au-delà du speech-to-text pour considérer le ton, le sentiment, les mots-clés dans le contenu et les relations entre eux.
+**L'analyse NLP peut-elle être exécutée sans traduction ?** Oui. La traduction est une étape facultative du pipeline, contrôlée par l'option de ligne de commande `--target-lang` ou par le menu déroulant de la langue cible dans l'interface utilisateur Web. Lorsqu'aucune langue cible n'est sélectionnée, le pipeline n'exécute que la reconnaissance vocale et l'analyse de texte.
 
-La solution produit des rapports analytiques organisés et digestibles, disponibles via une interface web intuitive. Ce format aisément consommable, couplé à des tableaux de bord personnalisables, réduit un autre point de douleur que les organisations rencontrent pour exploiter les données audio. Les dirigeants peuvent zoomer sur les tendances, surveiller les métriques et partager les résultats à travers les équipes.
+## Références
 
-En somme, **Audio Analyser** réinvente ce qui est possible pour l'utilisation des données audio. Son backend Azure sécurisé combiné à une analyse simplifiée donne aux entreprises un moyen plus facile de capitaliser sur cet actif sous-utilisé. Il transforme le contenu audio jusque-là inactif en enregistrements recherchables et en données exploitables — permettant des décisions plus intelligentes et plus rapides.
+1. Microsoft. *Présentation de la transcription par lots — Services Azure AI*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+2. Xiong, W. et al. « Achieving Human Parity in Conversational Speech Recognition ». *Rapport technique de Microsoft Research*, 2016 ; mis à jour en 2021. <https://arxiv.org/abs/1610.05256>
+3. Microsoft. *Qu'est-ce qu'Azure AI Language ?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
+4. Microsoft. *Azure AI Translator — Langues prises en charge*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-![divider][divider].class=\"m-10 w-100\"
-
-## Fondation technique — bâtie sur du solide
-
-### Le rôle de l'IA Azure dans une analyse précise
-
-L'intelligence artificielle avancée au sein de Microsoft Azure est la force motrice derrière les capacités d'**Audio Analyser**. Les services vocaux Azure et le traitement du langage naturel intègrent des modèles d'apprentissage automatique entraînés sur des milliers d'heures de données.
-
-![The Audio Analyser Architecture](https://cloudcdn.pro/stocks/diagrams/audio-analyser-architecture-topaz.webp).class=\"m-10 w-100\"
-
-Cette technologie de niveau industriel garantit les plus hauts niveaux de précision en transcription et analyse. Adossée à des standards solides de confidentialité des données, Azure fournit une fondation sûre, prête pour l'entreprise.
-
-Plus précisément, **Audio Analyser** s'appuie sur les principaux services cognitifs Azure pour :
-
-- La conversion speech-to-text utilisant des algorithmes de réseaux neuronaux
-- La compréhension du langage naturel pour interpréter le texte
-- L'analyse de sentiment déterminant le ton émotionnel
-- La détection d'anomalies trouvant les abnormalités
-- La reconnaissance vocale personnalisée adaptée aux mots/phrases uniques
-
-En plus des capacités d'Azure, **Audio Analyser** ajoute une logique propre autour de la génération d'insights audio. Le framework web CherryPy ajoute une présentation structurée de ces données significatives. Tableaux, filtres et vues personnalisées rendent simple, pour les utilisateurs non techniques, la navigation dans l'intelligence audio.
-
-![divider][divider].class=\"m-10 w-100\"
-
-[**Audio Analyser ⧉**][00] débloque une approche intégrée pour exploiter la valeur des données audio. Adossé à Microsoft Azure AI Platform de niveau industriel pour la sécurité et la précision, il rend les insights vocaux plus accessibles par l'automatisation et la livraison simplifiée.
-
-Qu'il s'agisse de générer des comptes-rendus de réunion, d'examiner des appels, de chercher dans des archives de podcasts ou autrement d'exploiter le contenu audio, cet outil pionnier ouvre de nouvelles possibilités. La profondeur d'analyse et l'intuitivité qu'il offre aident les organisations leaders à optimiser l'utilité audio à un degré sans précédent.
-
-![divider][divider].class=\"m-10 w-100\"
-
-[divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Unlock Actionable Insights from Audio Data to Enhance CX/EX"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Azure-backed speech analytics tool"

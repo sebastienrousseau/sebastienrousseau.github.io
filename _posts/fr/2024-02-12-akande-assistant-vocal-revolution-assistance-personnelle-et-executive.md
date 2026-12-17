@@ -10,85 +10,175 @@ banner_alt: "Un appareil sphérique blanc, moderne"
 keywords: "Àkàndé, assistant vocal, compréhension du langage naturel, résumés PDF, cache efficace, OpenAI GPT, assistance exécutive, assistance personnelle, assistants numériques, innovation technologique"
 ---
 
-## Àkàndé Voice Assistant, un game-changer pour l'assistance personnelle et exécutive
 
-[**Àkàndé Voice Assistant ⧉**][00] représente une intégration révolutionnaire des modèles GPT d'OpenAI avec la polyvalence de Python, offrant une compréhension du langage naturel sans précédent, un cache de données efficace et la capacité unique de générer des résumés PDF. Cet assistant vocal innovant répond à la fois aux besoins personnels et exécutifs, fournissant une expérience utilisateur fluide pilotée à la voix qui renforce la productivité et la gestion de l'information. Les fonctionnalités sophistiquées d'Àkàndé, dont son mécanisme de cache avancé et son engagement envers la confidentialité, le positionnent comme un outil indispensable pour les professionnels et étudiants, promettant un futur où l'assistance numérique est plus intuitive, réactive et adaptée aux exigences individuelles.
+> **Résumé / Points clés à retenir**
+>
+> - **[Àkàndé ⧉][00]** est un assistant vocal open source en Python qui combine la reconnaissance vocale OpenAI Whisper, les suggestions de conversation GPT-4, un cache de réponses SQLite local et l'exportation au format PDF via fpdf2 au sein d'un flux de travail unique piloté par la voix, ne nécessitant ni stockage dans le cloud ni poids de modèles d'IA locaux.
+> - **Le cache SQLite** stocke les hachages SHA-256 de chaînes de requête normalisées, associées au texte brut des réponses de l'API ; les accès au cache ne coûtent aucun jeton et sont traités en moins de 10 ms, ce qui rend les requêtes répétées (telles que la consultation d'une décision prise plus tôt au cours d'une réunion) pratiquement gratuites.
+> - **La conversation à plusieurs tours** est maintenue grâce à la création en mémoire de la liste `messages`, qui est transmise à chaque appel de l'API « Chat Completions » : le modèle reçoit ainsi l'historique complet de la session, ce qui lui permet de se référer aux échanges précédents, au prix d'une augmentation progressive de la consommation de jetons par tour.
+> - **La génération d'un résumé au format PDF** convertit la liste des sessions `messages` en un document fpdf2 mis en forme : les tours de parole des utilisateurs et des assistants sont identifiés, des horodatages sont insérés et la pagination automatique prend en charge les sessions de n'importe quelle durée ; le fichier est enregistré sur le système de fichiers local et n'est pas mis en ligne.
+> - **Limites de confidentialité :** seule la requête en temps réel (ainsi que l'historique de la session jusqu'à la limite de la fenêtre de contexte) quitte l'appareil — aucun enregistrement audio, aucune transcription et aucune réponse mise en cache n'est envoyée à un service distant autre que l'API d'OpenAI.
 
-![divider][divider].class=\"m-10 w-100\"
+[**Àkàndé ⧉**][00] est un assistant vocal open source en Python articulé autour de trois composants modulaires : OpenAI Whisper pour la reconnaissance vocale, l'API GPT-4 Chat Completions pour la compréhension et la génération du langage, ainsi qu'une base de données SQLite locale pour la mise en cache des réponses et la persistance des sessions. Il en résulte un workflow piloté par la voix pouvant être exécuté sur un ordinateur portable sans poids de modèle locaux, sans infrastructure de stockage hors ligne ni pile de conteneurs.
 
-![A red and green stylised helmet](https://cloudcdn.pro/clients/akande/v1/logos/akande.svg).class=\"fade-in w-50 p-3 float-end\"
+Cet article décrit l'architecture technique de chaque composant, les choix de conception relatifs à la mise en cache et au contexte multi-tours, ainsi que le processus d'exportation au format PDF.
 
-## Àkàndé : le sommet de l'innovation en assistant vocal
+## Présentation du pipeline
 
-Dans le paysage technologique en perpétuelle évolution, les assistants vocaux ont émergé des marges de la nouveauté pour devenir des figures centrales de nos interactions numériques quotidiennes. Au cœur de cette vague transformatrice, Àkàndé se distingue comme un parangon d'innovation, mélangeant de manière fluide la technologie GPT de pointe d'OpenAI avec la robustesse de Python pour redéfinir ce qu'on peut attendre des assistants numériques. Àkàndé n'est pas seulement un assistant vocal ; c'est une solution complète conçue pour renforcer à la fois les workflows personnels et exécutifs grâce à une compréhension supérieure du langage naturel (NLU), une récupération d'information efficace et la génération de résumés PDF pertinents. Cet article explore les fonctionnalités uniques d'Àkàndé, ses fondations technologiques et la myriade de manières dont il s'apprête à révolutionner le paysage de l'assistance personnelle et exécutive.
+Une interaction Àkàndé type se déroule selon la séquence suivante :
 
-![divider][divider].class=\"m-10 w-100\"
+1. **Capture audio** — l'utilisateur parle ; l'application enregistre le son dans un fichier WAV temporaire à l'aide de `sounddevice` ou d'une bibliothèque audio compatible.
+2. **Reconnaissance vocale** — le fichier WAV est envoyé à `openai.audio.transcriptions.create()` (API Whisper) ; la transcription est renvoyée sous forme de chaîne de caractères simple.
+3. **Recherche dans le cache** — la transcription est normalisée (mise en minuscules, espaces supprimés) puis soumise à un hachage SHA-256 ; le hachage est recherché dans la table SQLite locale `response_cache`.
+4. **Appel d'API ou accès au cache** — en cas d'échec, la transcription est ajoutée à la liste de la session `messages` et envoyée à `openai.chat.completions.create()` ; le texte de la réponse est stocké dans le cache.
+5. **Synthèse vocale** — le texte de la réponse est converti en fichier audio à l'aide du point de terminaison `openai.audio.speech.create()` (TTS) ou d'une bibliothèque TTS locale, puis lu.
+6. **Exportation au format PDF** (à la demande) — la liste complète `messages` est sérialisée dans un document fpdf2 formaté, puis enregistrée sur le disque.
 
-## L'évolution des assistants vocaux
+## Intégration d'OpenAI : complétions de conversation et Whisper
 
-### L'essor des assistants propulsés par l'IA
+Àkàndé utilise le SDK Python `openai` tant pour la reconnaissance vocale que pour la génération de texte. L'appel de transcription Whisper :
 
-Les assistants vocaux sont devenus omniprésents dans nos vies, facilitant une myriade de tâches via de simples commandes vocales. Cependant, le chemin des systèmes simples commande-réponse à des assistants sophistiqués comme Àkàndé a été marqué par des avancées significatives en IA et apprentissage automatique. Àkàndé représente l'apogée de cette évolution, offrant un assistant vocal qui non seulement comprend et répond aux commandes, mais le fait avec un niveau de nuance et de conscience contextuelle sans précédent.
+```python
+with open(audio_file_path, "rb") as f:
+    transcript = openai.audio.transcriptions.create(
+        model="whisper-1",
+        file=f,
+        language=None  # auto-detect
+    )
+user_text = transcript.text
+```
 
-![divider][divider].class=\"m-10 w-100\"
+L'appel « Chat Completions » gère une liste `messages` dont la portée est limitée à la session :
 
-## L'avantage GPT en compréhension du langage naturel
+```python
+messages.append({"role": "user", "content": user_text})
 
-Au cœur des capacités révolutionnaires d'Àkàndé se trouve son usage des modèles GPT d'OpenAI, à l'avant-garde de la technologie de traitement du langage naturel. Ces modèles permettent à Àkàndé de comprendre et traiter des requêtes complexes avec un degré de précision et d'humanité jusque-là inaccessible. Cette maîtrise du NLU permet à Àkàndé de servir d'assistant efficace et fiable, dans les contextes personnels comme professionnels, en comprenant les nuances et l'intention derrière les requêtes utilisateur.
+response = openai.chat.completions.create(
+    model="gpt-4-turbo-preview",
+    messages=messages,
+    temperature=0.2,
+    max_tokens=1024
+)
 
-![divider][divider].class=\"m-10 w-100\"
+assistant_text = response.choices[0].message.content
+messages.append({"role": "assistant", "content": assistant_text})
+```
 
-## Améliorer l'expérience utilisateur : résumés PDF et cache efficace
+L'invite du système est affichée une seule fois au début de la session et définit la personnalité d'Àkàndé, le format de sortie et toutes les contraintes spécifiques au domaine :
 
-### Résumés PDF pour une meilleure rétention d'information
+```python
+messages = [
+    {
+        "role": "system",
+        "content": (
+            "You are Àkàndé, a concise executive assistant. "
+            "Respond in plain prose. Do not use markdown. "
+            "If asked to summarise, produce three bullet points maximum."
+        )
+    }
+]
+```
 
-L'une des fonctionnalités phares d'Àkàndé est sa capacité à générer des résumés PDF à partir d'interactions vocales, fournissant aux utilisateurs des enregistrements concis et tangibles des informations importantes. Cette fonctionnalité est précieuse pour les professionnels qui ont besoin de digérer et rappeler des points critiques de réunions ou de recherches.
+Le paramètre `temperature=0.2` privilégie le déterminisme au détriment de la variété créative — ce qui est important pour les requêtes factuelles, comme le rappel d'une décision prise plus tôt au cours de la session.
 
-### Cache optimisé pour une réactivité renforcée
+## Cache de réponses SQLite
 
-De plus, le mécanisme de cache sophistiqué d'Àkàndé fondé sur SQLite garantit que les réponses sont non seulement précises mais livrées avec une vitesse remarquable, améliorant significativement l'expérience utilisateur en réduisant les temps d'attente et en améliorant l'efficacité de la récupération d'information.
+Le schéma du cache est très simple :
 
-![divider][divider].class=\"m-10 w-100\"
+```sql
+CREATE TABLE IF NOT EXISTS response_cache (
+    query_hash  TEXT PRIMARY KEY,
+    response    TEXT NOT NULL,
+    created_at  INTEGER NOT NULL  -- Unix timestamp
+);
+```
 
-## Le bord distinctif d'Àkàndé
+Le chemin de consultation et d'écriture :
 
-Ce qui distingue véritablement Àkàndé est son approche holistique de l'expérience utilisateur. En intégrant des technologies avancées de reconnaissance vocale et de synthèse vocale, Àkàndé offre une interface fluide et intuitive qui accommode une large gamme de tâches. De la mise en place de rappels et la planification de réunions au résumé des points clés d'un document, Àkàndé gère les tâches avec aisance, en faisant un outil indispensable pour les professionnels et étudiants occupés.
+```python
+import hashlib, sqlite3, time
 
-![divider][divider].class=\"m-10 w-100\"
+def _normalise(text: str) -> str:
+    return " ".join(text.lower().split())
 
-## Élargir les horizons : applications polyvalentes
+def cache_get(conn: sqlite3.Connection, query: str) -> str | None:
+    h = hashlib.sha256(_normalise(query).encode()).hexdigest()
+    row = conn.execute(
+        "SELECT response FROM response_cache WHERE query_hash = ?", (h,)
+    ).fetchone()
+    return row[0] if row else None
 
-La polyvalence d'Àkàndé s'étend au-delà de la productivité personnelle dans le domaine de l'assistance exécutive, où ses fonctionnalités peuvent être exploitées pour gérer des plannings, résumer des réunions et même préparer des briefings exécutifs.
+def cache_set(conn: sqlite3.Connection, query: str, response: str) -> None:
+    h = hashlib.sha256(_normalise(query).encode()).hexdigest()
+    conn.execute(
+        "INSERT OR REPLACE INTO response_cache VALUES (?, ?, ?)",
+        (h, response, int(time.time()))
+    )
+    conn.commit()
+```
 
-Pour les étudiants, Àkàndé sert d'outil de recherche puissant, capable de résumer des articles académiques et du contenu en PDF facilement digestibles. Son système de cache et ses capacités de résumé en font aussi un outil essentiel pour les dirigeants qui exigent un accès rapide à des données résumées et à l'historique des interactions, permettant une prise de décision informée et une gestion efficace de l'information.
+L'`INSERT OR REPLACE` garantit la mise à jour d'une réponse mise en cache si la même requête est envoyée après une mise à niveau du modèle. Une requête d'éviction basée sur le TTL (`DELETE WHERE created_at < ?`) peut être planifiée au démarrage afin de limiter la taille du cache.
 
-![divider][divider].class=\"m-10 w-100\"
+Performances en cas d'accès au cache : une requête SQLite sur un SSD local s'effectue en moins d'1 ms pour des tables comptant jusqu'à environ 100 000 lignes. La latence aller-retour pour un appel à l'API GPT-4 en temps réel est généralement comprise entre 600 et 900 ms pour les réponses courtes. Pour un briefing quotidien comportant quelques requêtes répétitives, le cache élimine la plupart des appels à l'API dès la première session.
 
-## Aperçus techniques et considérations de confidentialité
+## Génération d'un résumé au format PDF
 
-En plongeant dans l'architecture technique, le mécanisme de cache d'Àkàndé fondé sur SQLite illustre un engagement envers la récupération efficace de données et la fiabilité. Ce système garantit que les utilisateurs reçoivent des réponses rapides aux requêtes, améliorant l'expérience globale en minimisant la latence. De plus, l'approche d'Àkàndé pour la génération de résumés PDF utilise des algorithmes avancés pour distiller conversations et contenus en informations essentielles et facilement accessibles. Cela aide non seulement à une meilleure gestion de l'information, mais aussi à garantir que les aperçus critiques ne soient pas perdus dans le volume des interactions numériques.
+L'exportation au format PDF utilise [fpdf2](https://py-pdf.github.io/fpdf2/), une bibliothèque Python dédiée au format PDF, régulièrement mise à jour et ne présentant aucune dépendance binaire :
 
-### Standards robustes de sécurité et confidentialité
+```python
+from fpdf import FPDF
+from datetime import datetime
 
-Une pierre angulaire de la philosophie de conception d'Àkàndé est son engagement inébranlable envers la confidentialité et la sécurité. Reconnaissant la sensibilité des informations qu'il manipule, en particulier dans des contextes exécutifs, Àkàndé emploie des techniques de chiffrement robustes et des contrôles d'accès stricts pour protéger les données utilisateur. Cela aligne Àkàndé sur les standards globaux de confidentialité, garantissant que les utilisateurs peuvent confier à leur assistant numérique des tâches et informations sensibles.
+def export_session_pdf(messages: list[dict], output_path: str) -> None:
+    pdf = FPDF()
+    pdf.add_page()
+    pdf.set_font("Helvetica", size=11)
+    pdf.set_margins(20, 20, 20)
 
-![divider][divider].class=\"m-10 w-100\"
+    pdf.set_font("Helvetica", "B", 14)
+    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.ln(4)
 
-## Àkàndé : une vision du futur
+    for msg in messages:
+        if msg["role"] == "system":
+            continue
+        label = "You" if msg["role"] == "user" else "Àkàndé"
+        pdf.set_font("Helvetica", "B", 10)
+        pdf.cell(0, 6, label, ln=True)
+        pdf.set_font("Helvetica", size=10)
+        pdf.multi_cell(0, 5, msg["content"])
+        pdf.ln(3)
 
-### Permettre la productivité personnelle
+    pdf.output(output_path)
+```
 
-Àkàndé n'est pas qu'un simple assistant vocal ; c'est une vision du futur où les assistants numériques jouent un rôle central dans le renforcement de notre productivité et de nos processus de décision. À travers son usage innovant des modèles GPT, ses fonctionnalités uniques comme la génération de résumés PDF, et son engagement envers l'efficacité et la confidentialité, Àkàndé fixe de nouveaux repères pour ce que peuvent accomplir les assistants numériques. Son développement est piloté par les retours utilisateurs et une feuille de route claire, promettant une amélioration continue et une adaptation aux besoins évolutifs de ses utilisateurs.
+`multi_cell()` gère les retours à la ligne et les sauts de page automatiques ; ainsi, quelle que soit la longueur des sessions, vous obtenez un document bien mis en page sans avoir à recourir à une logique de pagination manuelle. Le fichier de sortie est compatible PDF/A et ne contient aucune police intégrée autre que les métriques standard de Helvetica.
 
-### Renforcer les activités académiques
+## Modèle de confidentialité
 
-Les applications potentielles d'Àkàndé sont vastes et variées. Dans le monde corporate, il peut transformer la manière dont les dirigeants interagissent avec les données, facilitant la capture et le rappel de discussions ou décisions importantes. En milieu académique, il peut rationaliser les processus de recherche et d'étude, rendant l'apprentissage plus efficace. Pour un usage personnel, Àkàndé peut simplifier les routines quotidiennes — de la gestion d'agenda à la capture et l'organisation de pensées et rappels personnels.
+Àkàndé, la limite de la vie privée est définie par trois éléments :
 
-### Simplifier les workflows métier
+1. Les données audio sont transmises à l'API Whisper via HTTPS et ne sont pas conservées par OpenAI au-delà de l'appel de l'API (conformément à la politique d'utilisation des données de l'API d'OpenAI en vigueur en février 2024).
+2. Les appels à l'API « Chat Completions » transmettent la liste des sessions `messages`, qui peut contenir l'historique complet des conversations pour les sessions à échanges multiples.
+3. La base de données SQLite et les fichiers PDF sont entièrement stockés sur le système de fichiers local ; aucune synchronisation en arrière-plan vers un service cloud n'a lieu.
 
-Les implications de la technologie d'Àkàndé s'étendent au-delà de la productivité individuelle. À mesure que les entreprises et institutions éducatives cherchent des moyens d'améliorer l'efficacité et la gestion de l'information, Àkàndé offre une solution scalable qui peut être intégrée aux systèmes et workflows existants. Sa capacité à fournir un accès rapide à des informations résumées, couplée à son interface utilisateur intuitive, en fait une option attrayante pour les organisations cherchant à tirer parti des dernières avancées de l'IA.
+Pour les cas d'usage par les cadres supérieurs portant sur des sujets sensibles — négociations de fusions-acquisitions, questions relatives au personnel, stratégie réglementaire —, l'historique des sessions transmis à l'API doit être examiné à la lumière de la politique d'utilisation de l'IA de l'organisation avant tout déploiement. La limite `max_tokens` imposée à la ligne de commande du système peut être utilisée pour empêcher la transmission involontaire d'un contexte dépassant le champ de divulgation prévu.
 
-Àkàndé représente le sommet de l'innovation en assistant vocal, offrant un mélange de compréhension sophistiquée du langage naturel, de gestion efficace des données et de fonctionnalités centrées utilisateur. Son intégration des modèles GPT d'OpenAI à la robustesse de Python crée un outil puissant qui transcende les capacités traditionnelles des assistants numériques. À l'aube d'un futur de plus en plus dominé par les interactions numériques, Àkàndé s'érige en phare d'innovation, promettant une nouvelle ère d'assistance personnelle et exécutive plus intuitive, réactive et adaptée à nos besoins. Avec Àkàndé, le futur de l'assistance numérique n'est pas qu'un concept ; c'est une réalité qui est ici pour améliorer nos vies numériques de mille façons.
+## Foire aux questions
 
-[divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"
+**Àkàndé conserve-t-il l'historique des conversations une fois la session terminée ?** La liste en mémoire `messages` est supprimée à la fermeture du processus. L'historique des conversations n'est conservé que si l'utilisateur lance une exportation au format PDF ou si une couche de persistance personnalisée est ajoutée. Le cache SQLite stocke les hachages des requêtes et le texte des réponses, mais pas le contexte complet de la conversation.
+
+**Comment le cache gère-t-il les requêtes similaires mais non identiques ?** Le cache utilise un hachage par correspondance exacte sur la chaîne de requête normalisée. Deux requêtes qui ne diffèrent que par un seul mot produiront des hachages différents et donneront lieu à des appels d'API distincts. La mise en cache sémantique (qui utilise la similarité des représentations vectorielles pour faire correspondre des requêtes quasi-dupliquées) nécessiterait une étape supplémentaire de recherche vectorielle et ne fait pas partie de l'implémentation de base.
+
+**Quel modèle GPT Àkàndé utilise-t-il par défaut ?** Par défaut, il s'agit de `gpt-4-turbo-preview` depuis février 2024. Le nom du modèle étant un paramètre de configuration, il est possible de le remplacer par n'importe quel modèle de génération de texte d'OpenAI. Le passage à `gpt-3.5-turbo` réduit le coût de l'API d'environ 20 fois par token, mais diminue la qualité du raisonnement pour les requêtes complexes en plusieurs étapes.
+
+**Le format d'exportation PDF peut-il être personnalisé ?** Oui. La fonction d'exportation fpdf2 accepte la liste `messages` comme seule entrée obligatoire ; ainsi, la police, les marges, le format de page, le contenu de l'en-tête et l'étiquetage peuvent tous être modifiés en éditant la fonction d'exportation. fpdf2 prend également en charge l'ajout d'images, de tableaux et de polices Unicode, ce qui permet des mises en page de documents plus riches pour les organisations ayant des exigences spécifiques en matière d'identité visuelle.
+
+## Références
+
+1. OpenAI. *Transcriptions audio — API Whisper*. Documentation de la plateforme OpenAI, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+2. OpenAI. *API* *Chat Completions*. Documentation de la plateforme OpenAI, 2024. https://platform.openai.com/docs/api-reference/chat/create
+3. Voss, J. et al. *fpdf2 : génération moderne de fichiers PDF pour Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
+4. Consortium SQLite. *Documentation SQLite*. sqlite.org, 2024. https://www.sqlite.org/docs.html
+
 [00]: https://akande.co "Àkàndé Voice Assistant"
