@@ -461,7 +461,7 @@ def test_render_meta_bar_english_links_the_pretty_about_url():
 def test_inject_sigstore_no_op_without_blogposting():
     from postbuild_lib.html_passes import inject_sigstore_attestation
 
-    html = "<p>plain page, no BlogPosting graph</p>"
+    html = "<p>plain page, no BreadcrumbList</p>"
     assert inject_sigstore_attestation(html, "post-slug") == html
 
 
@@ -1489,15 +1489,6 @@ def test_inject_sources_list_idempotent_when_aside_present():
     assert inject_sources_list(html) == html
 
 
-def test_nav_target_for_lang_page_uses_localised_articles_slug():
-    """Dated article under ``/fr/`` resolves to the localised articles-hub slug
-    (whatever the FR slug map currently says it is)."""
-    from postbuild_lib.navigation import _nav_target_for_lang_page, _slug_maps
-
-    expected_slug = _slug_maps("fr")["statics_en_to_lang"].get("articles", "articles")
-    assert _nav_target_for_lang_page("fr", "2026-05-12-x") == f"/fr/{expected_slug}/index.html"
-
-
 def test_inject_nav_active_no_op_when_no_header():
     """A page without a ``<header>`` tag is left untouched."""
     from pathlib import Path as _P
@@ -1622,17 +1613,6 @@ def test_inject_article_furniture_returns_unchanged_when_fragment_is_empty():
     assert out == html
 
 
-def test_nav_active_target_three_part_lang_path_resolves():
-    """``/fr/<top>/index.html`` for an active lang resolves via the lang helper
-    (covers line 577 ``return _nav_target_for_lang_page(...)``)."""
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    target = _nav_active_target(_P("public/fr/a-propos/index.html"))
-    assert target == "/fr/a-propos/index.html"
-
-
 def test_inject_sigstore_no_op_when_no_blogposting_jsonld(tmp_path):
     """``_SIGSTORE_CONFIG_PRESENT`` True but page has no BlogPosting → no-op."""
     from unittest.mock import patch
@@ -1739,29 +1719,12 @@ def test_build_post_nav_index_skips_non_blogposting_pages(tmp_path):
     assert idx == {}
 
 
-def test_nav_target_for_lang_page_top_static_path():
-    """A non-dated top-level page under ``/<lang>/`` resolves to the bare lang path."""
-    from postbuild_lib.navigation import _nav_target_for_lang_page
-
-    assert _nav_target_for_lang_page("fr", "a-propos") == "/fr/a-propos/index.html"
-
-
-def test_nav_active_target_three_part_path_unknown_lang_is_none():
-    """``/zz/x/index.html`` with zz not active → ``None`` (line 577-578)."""
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    assert _nav_active_target(_P("public/zz/x/index.html")) is None
-
-
-def test_inject_nav_active_no_op_when_target_is_none():
-    """A page whose ``_nav_active_target`` returns ``None`` is left unchanged."""
+def test_inject_nav_active_no_op_when_page_is_under_no_menu():
+    """A page outside every menu is left unchanged."""
     from pathlib import Path as _P
 
     from postbuild_lib.navigation import inject_nav_active
 
-    # 4-part rel path → _nav_active_target returns None
     html = '<header><a href="/about/">About</a></header>'
     assert inject_nav_active(html, _P("public/a/b/c/index.html")) == html
 
@@ -1818,43 +1781,8 @@ def test_inject_article_furniture_no_hero_no_rewrite():
 
 
 # ---------------------------------------------------------------------------
-# inject_nav_active + _nav_active_target dispatch
+# inject_nav_active
 # ---------------------------------------------------------------------------
-
-
-def test_nav_active_target_home_en():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    assert _nav_active_target(_P("public/index.html")) == "/index.html"
-
-
-def test_nav_active_target_top_static_en():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    assert _nav_active_target(_P("public/about/index.html")) == "/about/index.html"
-
-
-def test_nav_active_target_dated_article_maps_to_articles_hub():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    p = _P("public/2026-05-12-some-article/index.html")
-    assert _nav_active_target(p) == "/articles/index.html"
-
-
-def test_nav_active_target_returns_none_for_unknown_lang():
-    from pathlib import Path as _P
-
-    from postbuild_lib.navigation import _nav_active_target
-
-    # /xx/foo/ — xx is not a registered language
-    p = _P("public/xx/foo/index.html")
-    assert _nav_active_target(p) is None
 
 
 def test_inject_nav_active_marks_match_and_clears_others():
@@ -2081,10 +2009,10 @@ def _crumb_page(ld: str = _CRUMB_LD, lang: str = "en-GB") -> str:
     return f'<html lang="{lang}"><head>{ld}</head><body>{_CRUMB_HERO}<main></main></body></html>'
 
 
-def test_inject_breadcrumbs_no_op_without_blogposting():
+def test_inject_breadcrumbs_no_op_without_a_trail():
     from postbuild_lib.navigation import inject_breadcrumbs
 
-    html = "<p>plain page, no BlogPosting graph</p>"
+    html = "<p>plain page, no BreadcrumbList</p>"
     assert inject_breadcrumbs(html) == html
 
 

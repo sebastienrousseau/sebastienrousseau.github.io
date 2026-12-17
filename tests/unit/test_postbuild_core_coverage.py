@@ -24,11 +24,11 @@ def fake_public(tmp_path: Path, monkeypatch) -> Path:
     pub = tmp_path / "public"
     pub.mkdir()
     import postbuild_lib.article_furniture as af
-    import postbuild_lib.navigation as navigation
     import postbuild_lib.schemas as schemas
+    import postbuild_lib.sections as sections
     import postbuild_lib.seo as seo
 
-    for mod in (pb, _pa, _pt, af, navigation, schemas, seo):
+    for mod in (pb, _pa, _pt, af, schemas, sections, seo):
         monkeypatch.setattr(mod, "PUBLIC", pub)
     return pub
 

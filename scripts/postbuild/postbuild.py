@@ -285,6 +285,7 @@ from postbuild_lib.schemas import (
     inject_software_source_code,
     inject_tech_article,
 )
+from postbuild_lib.sections import sectionise_breadcrumbs
 from postbuild_lib.seo import (  # noqa: F401 — re-exports for back-compat
     _keywords_re,
     align_jsonld_inlanguage,
@@ -548,6 +549,7 @@ def _apply_article_passes(html: str, page: Path, ctr: _PostbuildCounters) -> str
     out = _bump(inject_eyebrow, html, ctr, "eyebrows_set")
     out = _bump(inject_deck, out, ctr, "decks_set")
     out = _bump(inject_article_furniture, out, ctr, "furniture_patched")
+    out = sectionise_breadcrumbs(out, page)  # trail follows the menus
     out = _bump(inject_breadcrumbs, out, ctr, "crumbs_patched")
     out = _bump(inject_table_labels, out, ctr, "tables_carded")
     out = _bump(decode_entities_in_jsonld, out, ctr, "jsonld_entities_decoded")
