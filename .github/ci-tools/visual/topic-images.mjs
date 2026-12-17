@@ -33,7 +33,11 @@ try {
             inaccessible: cards.filter(card => {
               const link = card.querySelector('.newsroom-card-media');
               const image = link?.querySelector('img');
-              return !link?.getAttribute('aria-label') || image?.getAttribute('alt') !== '';
+              // The heading link names the card; the duplicate picture link
+              // stays out of the accessibility tree and the tab order.
+              const heading = card.querySelector('h3 a');
+              return link?.getAttribute('aria-hidden') !== 'true' || link?.getAttribute('tabindex') !== '-1' ||
+                image?.getAttribute('alt') !== '' || !heading?.textContent.trim();
             }).length,
             overflow: document.documentElement.scrollWidth > innerWidth,
           };
