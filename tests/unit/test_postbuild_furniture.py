@@ -10,6 +10,8 @@ Split out of test_postbuild.py; tests are verbatim copies.
 
 from __future__ import annotations
 
+import re
+
 from postbuild_lib import hreflang as hf
 from postbuild_lib import html_passes as hp
 
@@ -1103,6 +1105,31 @@ def test_build_post_nav_index_chronological_order(tmp_path, monkeypatch):
 # ---------------------------------------------------------------------------
 
 
+_JSDELIVR = "https://cdn.jsdelivr.net"
+
+
+def _script_src(html: str) -> list[str]:
+    """The script-src sources of the page's meta CSP, as a list of tokens."""
+    policy = re.search(r'Content-Security-Policy" content="([^"]*)"', html)
+    assert policy
+    for directive in policy.group(1).split(";"):
+        name, *sources = directive.split()
+        if name == "script-src":
+            return sources
+    return []
+
+
+def test_script_src_matches_whole_sources_only():
+    """A lookalike host is not the jsDelivr source, and no CSP is no source."""
+    html = (
+        '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; '
+        "script-src 'self' https://cdn.jsdelivr.net.example\">"
+    )
+    assert _script_src(html) == ["'self'", "https://cdn.jsdelivr.net.example"]
+    assert _JSDELIVR not in _script_src(html)
+    assert _script_src(html.replace("script-src", "style-src")) == []
+
+
 def test_inject_mermaid_no_op_when_no_mermaid_block():
     from postbuild_lib.content_blocks import inject_mermaid
 
@@ -1121,7 +1148,7 @@ def test_inject_mermaid_converts_fenced_block():
     assert '<pre class="mermaid">' in out
     assert "graph TD" in out
     # CSP widened to allow the Mermaid CDN import
-    assert "cdn.jsdelivr.net" in out
+    assert _JSDELIVR in _script_src(out)
 
 
 def test_inject_mermaid_keeps_style_src_strict():
@@ -1143,7 +1170,7 @@ def test_inject_mermaid_keeps_style_src_strict():
     assert "'unsafe-inline'" not in out
     assert "sha256-47DEQpj8HBSa" in out
     # script-src still widened by the original branch.
-    assert "cdn.jsdelivr.net" in out
+    assert _JSDELIVR in _script_src(out)
     # Raw `>` chars in mermaid block (not re-encoded as &gt;).
     assert "A->>B" in out
 
@@ -1160,7 +1187,7 @@ def test_inject_mermaid_no_re_widen_when_already_widened():
     )
     out = inject_mermaid(html)
     assert "style-src 'self'\"" in out
-    assert out.count("cdn.jsdelivr.net") == 1
+    assert _script_src(out).count(_JSDELIVR) == 1
 
 
 # ---------------------------------------------------------------------------
@@ -1572,7 +1599,7 @@ def test_inject_mermaid_strips_inner_span_wrappers():
     assert '<pre class="mermaid">' in out
     assert "graph TD" in out
     # CSP already had cdn.jsdelivr.net → not added a second time
-    assert out.count("cdn.jsdelivr.net") == 1
+    assert _script_src(out).count(_JSDELIVR) == 1
 
 
 def test_inject_mermaid_inner_span_stripped_from_code():
