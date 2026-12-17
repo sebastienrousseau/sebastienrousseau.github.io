@@ -735,7 +735,94 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Mermaid renderer — lazy-loads the Mermaid library from jsdelivr only
+ * Mermaid theme, written against the site's colour tokens so a diagram
+ * follows the light/dark toggle without being redrawn. The page CSP
+ * (style-src 'self') drops every <style> element and style attribute
+ * Mermaid writes, so these rules, and Mermaid's own per-diagram rules,
+ * are adopted as constructed stylesheets, which style-src does not cover.
+ */
+var MERMAID_CSS = [
+    // The layout's `main.content pre` rule paints a code-block card; a
+    // diagram sits flush on the page instead, centred in the column.
+    "pre.mermaid { background: transparent !important; border: 0 !important; padding: 0 !important; margin: 32px auto !important; width: 100% !important; overflow-x: auto; text-align: center; }",
+    "pre.mermaid svg { max-width: 100%; height: auto; fill: var(--ink) !important; color: var(--ink); }",
+    // Flowchart: nodes, labels, edges and subgraphs.
+    "pre.mermaid .node rect, pre.mermaid .node circle, pre.mermaid .node ellipse, pre.mermaid .node path { fill: var(--card) !important; stroke: var(--border) !important; stroke-width: 1px !important; }",
+    "pre.mermaid .node polygon { fill: var(--bg-alt) !important; stroke: var(--accent) !important; stroke-width: 1px !important; }",
+    "pre.mermaid .node [style*='--tone'] { fill: color-mix(in srgb, var(--tone) 18%, var(--card)) !important; stroke: color-mix(in srgb, var(--tone) 65%, var(--ink)) !important; }",
+    "pre.mermaid .node .label, pre.mermaid .nodeLabel, pre.mermaid .node text { color: var(--ink) !important; fill: var(--ink) !important; }",
+    "pre.mermaid .flowchart-link, pre.mermaid .edgePath .path { stroke: var(--ink-mute) !important; stroke-width: 1.5px !important; fill: none !important; }",
+    "pre.mermaid marker path, pre.mermaid .arrowheadPath, pre.mermaid .marker { fill: var(--ink-mute) !important; stroke: var(--ink-mute) !important; }",
+    "pre.mermaid .edgeLabel, pre.mermaid .edgeLabel p, pre.mermaid .edgeLabel span, pre.mermaid .edgeLabel div { color: var(--ink-soft) !important; background-color: var(--bg) !important; }",
+    "pre.mermaid .edgeLabel rect, pre.mermaid .labelBkg { fill: var(--bg) !important; background-color: var(--bg) !important; opacity: 1 !important; }",
+    "pre.mermaid .cluster rect { fill: none !important; stroke: var(--border) !important; stroke-dasharray: 4 3; }",
+    "pre.mermaid .cluster .nodeLabel, pre.mermaid .cluster-label span { color: var(--ink-mute) !important; }",
+    // Sequence diagrams.
+    "pre.mermaid .actor, pre.mermaid rect.actor { fill: var(--card) !important; stroke: var(--border) !important; }",
+    "pre.mermaid text.actor, pre.mermaid text.actor tspan, pre.mermaid .actor-man text { fill: var(--ink) !important; stroke: none !important; }",
+    "pre.mermaid .actor-line, pre.mermaid .actor-man line, pre.mermaid .actor-man circle { stroke: var(--border) !important; fill: none !important; }",
+    "pre.mermaid .messageLine0, pre.mermaid .messageLine1 { stroke: var(--ink-mute) !important; fill: none !important; }",
+    "pre.mermaid .messageText, pre.mermaid .loopText, pre.mermaid .loopText tspan, pre.mermaid .labelText, pre.mermaid .labelText tspan, pre.mermaid .noteText, pre.mermaid .noteText tspan { fill: var(--ink) !important; stroke: none !important; }",
+    "pre.mermaid .labelBox { fill: var(--bg-alt) !important; stroke: var(--border) !important; }",
+    "pre.mermaid .loopLine { stroke: var(--border) !important; fill: none !important; }",
+    "pre.mermaid .note { fill: var(--bg-alt) !important; stroke: var(--border) !important; }",
+    "pre.mermaid .activation0, pre.mermaid .activation1, pre.mermaid .activation2 { fill: var(--bg-alt) !important; stroke: var(--border) !important; }",
+    "pre.mermaid circle.sequenceNumber, pre.mermaid marker[id$='sequencenumber'] circle { fill: var(--accent) !important; stroke: none !important; }",
+    "pre.mermaid text.sequenceNumber { fill: var(--bg) !important; stroke: none !important; font-weight: 700; }",
+    "pre.mermaid rect.rect { fill: var(--bg-alt) !important; opacity: 0.6; }"
+].join("\n");
+
+/**
+ * Mermaid does not wrap a sequence note that already holds a <br/>, and
+ * draws it in a fixed-width box, so the lines run past the box. Drop the
+ * authored breaks in notes and let Mermaid wrap them to the box.
+ */
+function unbreakMermaidNotes(pre) {
+    pre.textContent = pre.textContent.replace(/^(\s*note\s[^:\n]*:)(.*)$/gim, function (_, head, body) {
+        return head + body.replace(/<br\s*\/?>/gi, " ");
+    });
+}
+
+/** Add CSS to the document as a constructed stylesheet; false if unsupported. */
+function adoptCss(text) {
+    if (!("adoptedStyleSheets" in document) || typeof CSSStyleSheet !== "function") return false;
+    var sheet = new CSSStyleSheet();
+    sheet.replaceSync(text);
+    document.adoptedStyleSheets = document.adoptedStyleSheets.concat([sheet]);
+    return true;
+}
+
+/**
+ * After Mermaid has drawn, put back what the CSP dropped: each diagram's
+ * own id-scoped rules, adopted as a sheet, and every style attribute
+ * (natural width, text anchors, unfilled paths), re-applied through
+ * CSSOM, which style-src permits.
+ */
+function settleMermaidSvgs() {
+    document.querySelectorAll("pre.mermaid svg").forEach(function (svg) {
+        var own = svg.querySelector("style");
+        if (own && !own.sheet) adoptCss(own.textContent);
+        [svg].concat(Array.prototype.slice.call(svg.querySelectorAll("[style]"))).forEach(function (el) {
+            var css = el.getAttribute("style");
+            if (css) el.style.cssText = css;
+            if (el.closest(".node")) toneNode(el);
+        });
+    });
+}
+
+/**
+ * A node an author coloured (`style A fill:#eff5ff,stroke:#0056b3`) keeps
+ * that colour as a tone, but its fill and stroke are mixed with the theme
+ * tokens, so a pale box does not glare on the dark page.
+ */
+function toneNode(el) {
+    var tone = el.style.getPropertyValue("stroke") || el.style.getPropertyValue("fill");
+    ["fill", "stroke", "color"].forEach(function (prop) { el.style.removeProperty(prop); });
+    if (tone && el.tagName.toLowerCase() !== "span") el.style.setProperty("--tone", tone);
+}
+
+/**
+ * Mermaid renderer: lazy-loads the Mermaid library from jsdelivr only
  * when the page actually contains <pre class="mermaid"> blocks. Pages
  * without Mermaid pay no JS / no network cost; pages with Mermaid widen
  * their meta-CSP to allow the import via the postbuild patch.
@@ -747,6 +834,14 @@ function fallbackCopy(text, done) {
         var mod = await import(
             "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs"
         );
+        // Mermaid measures label text with this exact string: a CSS
+        // variable there is measured in a fallback font and the label
+        // overflows its box, so pass the resolved body stack.
+        var font = getComputedStyle(document.body).fontFamily || "system-ui, sans-serif";
+        // Labels are measured inside the <pre> before Mermaid's own rules
+        // apply, so it must already carry the drawn font and size.
+        if (!adoptCss(MERMAID_CSS + "\npre.mermaid { font: 400 16px/1.5 " + font + "; }")) return;
+        if (document.fonts && document.fonts.ready) await document.fonts.ready;
         var isDark = document.documentElement.getAttribute("data-theme") === "dark";
         if (!document.documentElement.getAttribute("data-theme")) {
             isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
@@ -756,8 +851,8 @@ function fallbackCopy(text, done) {
             securityLevel: "antiscript",
             theme: isDark ? "dark" : "base",
             themeVariables: isDark ? {
-                fontFamily: "var(--type-mono), ui-monospace, monospace",
-                fontSize: "14px",
+                fontFamily: font,
+                fontSize: "16px",
                 primaryColor: "#161617",
                 primaryTextColor: "#f5f5f7",
                 primaryBorderColor: "#3a3a3c",
@@ -779,8 +874,8 @@ function fallbackCopy(text, done) {
                 activationBkgColor: "#1d1d1f",
                 sequenceNumberColor: "#f5f5f7",
             } : {
-                fontFamily: "var(--type-mono), ui-monospace, monospace",
-                fontSize: "14px",
+                fontFamily: font,
+                fontSize: "16px",
                 primaryColor: "#ffffff",
                 primaryTextColor: "#111111",
                 primaryBorderColor: "#d2d2d7",
@@ -802,71 +897,27 @@ function fallbackCopy(text, done) {
                 activationBkgColor: "#f1f1f3",
                 sequenceNumberColor: "#1d1d1f",
             },
-            flowchart: { htmlLabels: true, useMaxWidth: true, curve: "basis" },
+            fontFamily: font,
+            flowchart: { htmlLabels: true, useMaxWidth: true, curve: "basis", wrappingWidth: 220 },
+            // Sequence diagrams measure with their own font settings; give
+            // them the drawn font too, and wrap long messages so a diagram
+            // fits the column at a readable size instead of shrinking.
+            sequence: {
+                useMaxWidth: true,
+                wrap: true,
+                width: 170,
+                actorFontFamily: font,
+                noteFontFamily: font,
+                messageFontFamily: font,
+                actorFontSize: 16,
+                noteFontSize: 16,
+                messageFontSize: 16,
+            },
         });
 
-        // Inject dynamic CSS overrides using variables so SVGs update cleanly on theme toggles
-        var style = document.createElement("style");
-        style.textContent = [
-            // Container — the layout's generic `main.content pre` rule paints
-            // a grey card background + padding meant for code blocks. Override
-            // for Mermaid so the SVG sits flush on the page background, and
-            // widen to the banner / page max width so the diagram is legible.
-            // Match the site's existing wide-content pattern (used by tables
-            // and .article-banner) — max-width: var(--max-wide) with auto
-            // margins. The site's <main> doesn't actually constrain to a
-            // narrow column for everything; only paragraphs have max-width:65ch.
-            // pre.mermaid as block-level can therefore go to the full
-            // --max-wide alongside tables and banner figures.
-            "pre.mermaid { background: transparent !important; border: 0 !important; padding: 0 !important; margin: 24px auto !important; width: 100% !important; max-width: var(--max-wide, 1440px) !important; overflow-x: auto; text-align: center; }",
-            "pre.mermaid svg { max-width: 100%; height: auto; }",
-            // Dark mode: Mermaid's themeVariables are baked into the SVG at
-            // render time, so toggling the site theme post-render leaves the
-            // SVG with stale colors. CSS overrides using --ink / --bg-alt /
-            // --border / --card / --accent follow the theme variable
-            // switching at paint time and stay readable in either mode.
-            "[data-theme='dark'] pre.mermaid svg .actor rect { fill: #161617 !important; stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .actor text, [data-theme='dark'] pre.mermaid svg .actor tspan { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg .actor-line { stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .messageLine0, [data-theme='dark'] pre.mermaid svg .messageLine1 { stroke: #b0b0b8 !important; fill: none !important; }",
-            "[data-theme='dark'] pre.mermaid svg .messageText { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg .labelBox { fill: #161617 !important; stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .labelText, [data-theme='dark'] pre.mermaid svg .labelText tspan { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg .note rect { fill: #1d1d1f !important; stroke: #3a3a3c !important; }",
-            "[data-theme='dark'] pre.mermaid svg .note text, [data-theme='dark'] pre.mermaid svg .note tspan { fill: #f5f5f7 !important; }",
-            "[data-theme='dark'] pre.mermaid svg marker path, [data-theme='dark'] pre.mermaid svg marker polygon { fill: #b0b0b8 !important; stroke: #b0b0b8 !important; }",
-            "@media (prefers-color-scheme: dark) { html:not([data-theme='light']) pre.mermaid svg .actor rect { fill: #161617 !important; stroke: #3a3a3c !important; } html:not([data-theme='light']) pre.mermaid svg .actor text, html:not([data-theme='light']) pre.mermaid svg .actor tspan { fill: #f5f5f7 !important; } html:not([data-theme='light']) pre.mermaid svg .messageText { fill: #f5f5f7 !important; } html:not([data-theme='light']) pre.mermaid svg .note rect { fill: #1d1d1f !important; stroke: #3a3a3c !important; } html:not([data-theme='light']) pre.mermaid svg .note text, html:not([data-theme='light']) pre.mermaid svg .note tspan { fill: #f5f5f7 !important; } html:not([data-theme='light']) pre.mermaid svg marker path { fill: #b0b0b8 !important; stroke: #b0b0b8 !important; } html:not([data-theme='light']) pre.mermaid svg .messageLine0, html:not([data-theme='light']) pre.mermaid svg .messageLine1 { stroke: #b0b0b8 !important; fill: none !important; } }",
-            "pre.mermaid svg .actor rect { fill: var(--bg-alt, #fafafc) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .actor text, pre.mermaid svg .actor tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .actor-line { stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .messageLine0, pre.mermaid svg .messageLine1 { stroke: var(--ink-mute, #3a3a3e) !important; }",
-            "pre.mermaid svg .messageText { fill: var(--ink, #111111) !important; stroke: none !important; }",
-            "pre.mermaid svg .labelBox { fill: var(--card, #ffffff) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .labelText, pre.mermaid svg .labelText tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .note rect { fill: var(--bg-alt, #fafafc) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg .note text, pre.mermaid svg .note tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .loopText, pre.mermaid svg .loopText tspan { fill: var(--ink, #111111) !important; }",
-            "pre.mermaid svg .loopLine { stroke: var(--border, #3a3a3e) !important; fill: none !important; }",
-            "pre.mermaid svg .active { fill: var(--bg-alt, #fafafc) !important; stroke: var(--border, #3a3a3e) !important; }",
-            "pre.mermaid svg circle.sequenceNumber { fill: var(--accent, #0043a5) !important; stroke: var(--accent, #0043a5) !important; }",
-            "pre.mermaid svg text.sequenceNumber { fill: #ffffff !important; stroke: none !important; font-weight: bold !important; }",
-            "pre.mermaid svg .edgePath .path { stroke: var(--ink-mute, #3a3a3e) !important; }",
-            "pre.mermaid svg .edgeLabel rect { fill: var(--card, #ffffff) !important; }",
-            "pre.mermaid svg .edgeLabel text, pre.mermaid svg .edgeLabel tspan { fill: var(--ink, #111111) !important; }",
-            // Mermaid v10 renders edge labels through <foreignObject> with
-            // HTML <span>s that inherit a default mid-gray colour (≈ 6.5:1
-            // contrast vs the white edge-label rect). Force the same dark
-            // ink as the SVG-targeted rule so the labels clear WCAG 2.2
-            // AAA on every Mermaid diagram on the site. The ``\x20`` escape
-            // preserves the descendant-combinator space through the SSG's
-            // CSS-aware string minifier, which otherwise collapses spaces
-            // between selectors and class tokens.
-            ".edgeLabel\x20span,.edgeLabel\x20div,.edgeLabel\x20p,.edgeLabel{color:var(--ink,#111111)!important;background-color:var(--card,#ffffff)!important;}",
-            "pre.mermaid svg marker { fill: var(--ink-mute, #3a3a3e) !important; stroke: none !important; }"
-        ].join("\n");
-        document.head.appendChild(style);
-
+        document.querySelectorAll("pre.mermaid").forEach(unbreakMermaidNotes);
         await mod.default.run({ querySelector: "pre.mermaid" });
+        settleMermaidSvgs();
 
         // Dedupe duplicate id attributes across multiple Mermaid SVGs on
         // the same page. Mermaid 10 emits stable IDs (`arrowhead`,
