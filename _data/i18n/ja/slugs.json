@@ -32,7 +32,8 @@
     "projects-payments": "purojekuto-kessai",
     "projects-post-quantum": "purojekuto-tai-ryoushi",
     "resources-pacs008-checklist": "pacs008-kouzouka-jusho-chekkurisuto",
-    "resources-quantum-safe-readiness-checklist": "ryoushi-anzen-taiou-chekkurisuto"
+    "resources-quantum-safe-readiness-checklist": "ryoushi-anzen-taiou-chekkurisuto",
+    "insights": "insaito"
   },
   "articles": {
     "2018-01-01-bitcoin-the-year-in-review": "2018-01-01-bitcoin-nenkan-soukatsu",

@@ -536,6 +536,10 @@
     [
       ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
       ">Sprechen Sie uns an</a> <a class=\"pill ghost\" href=\"#catalog\">Alle Produkte ansehen</a>"
+    ],
+    [
+      "<p class=\"topic-glossary\">Unfamiliar term\\? The (<a [^>]*>)glossary(</a>) defines the payments, AI and cryptography terms used across the site\\.</p>",
+      "<p class=\"topic-glossary\">Ein Begriff ist unklar? Das \\g<1>Glossar\\g<2> erklärt die Begriffe aus Zahlungsverkehr, KI und Kryptografie, die auf der Website vorkommen.</p>"
     ]
   ]
 }

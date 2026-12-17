@@ -186,5 +186,12 @@
     "subtitle": "20 pasos de la concienciación a la acción, basados en el informe de preparación quantum-safe de la EPAA de noviembre de 2026.",
     "description": "PDF gratuito: 20 pasos para una primera evaluación de preparación quantum-safe, basados en el libro blanco de la EPAA de noviembre de 2026. Asigne un responsable.",
     "keywords": "pagos quantum-safe, criptografía poscuántica, inventario criptográfico, EPAA, HKMA, MAS, lista de preparación, pagos"
+  },
+  "insights": {
+    "title": "Análisis: artículos, investigación, casos de estudio y conferencias",
+    "h1": "Análisis",
+    "subtitle": "Artículos, investigación, casos de estudio, conferencias, listas de verificación y la newsletter, en un solo lugar.",
+    "description": "Análisis de Sebastien Rousseau: artículos, investigación, casos de estudio, conferencias, listas de verificación y newsletter sobre IA, pagos y poscuántica.",
+    "keywords": "análisis, artículos, investigación, whitepapers, casos de estudio, conferencias, listas de verificación, newsletter, ISO 20022, criptografía poscuántica, IA aplicada a la banca"
   }
 }

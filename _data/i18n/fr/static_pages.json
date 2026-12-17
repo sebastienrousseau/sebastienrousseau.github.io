@@ -186,5 +186,12 @@
     "subtitle": "20 étapes de la prise de conscience à l'action, d'après le livre blanc de l'EPAA de novembre 2026 sur la préparation quantique.",
     "description": "PDF gratuit : 20 étapes de première évaluation de la préparation quantique, d'après le livre blanc de l'EPAA de novembre 2026. Nommez un responsable, tracez un flux.",
     "keywords": "paiements résistants au quantique, cryptographie post-quantique, inventaire cryptographique, EPAA, HKMA, MAS, liste de contrôle de préparation, paiements"
+  },
+  "insights": {
+    "title": "Analyses : articles, recherche, études de cas et conférences",
+    "h1": "Analyses",
+    "subtitle": "Articles, recherche, études de cas, conférences, listes de contrôle et newsletter, réunis en un seul endroit.",
+    "description": "Analyses de Sebastien Rousseau : articles, recherche, études de cas, conférences, listes de contrôle et newsletter sur l'IA, les paiements et le post-quantique.",
+    "keywords": "analyses, articles, recherche, livres blancs, études de cas, conférences, listes de contrôle, newsletter, ISO 20022, cryptographie post-quantique, IA appliquée à la banque"
   }
 }

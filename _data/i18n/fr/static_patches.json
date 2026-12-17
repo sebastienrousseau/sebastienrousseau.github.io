@@ -544,6 +544,10 @@
     [
       ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
       ">Nous contacter</a> <a class=\"pill ghost\" href=\"#catalog\">Parcourir tous les produits</a>"
+    ],
+    [
+      "<p class=\"topic-glossary\">Unfamiliar term\\? The (<a [^>]*>)glossary(</a>) defines the payments, AI and cryptography terms used across the site\\.</p>",
+      "<p class=\"topic-glossary\">Un terme vous échappe ? Le \\g<1>glossaire\\g<2> définit les termes de paiement, d'IA et de cryptographie employés sur le site.</p>"
     ]
   ]
 }

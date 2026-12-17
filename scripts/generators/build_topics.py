@@ -845,6 +845,8 @@ def render_hub(shell: str) -> tuple[str, str]:
         "<h1>Topics</h1>"
         '<p class="topic-lede">Explore ideas across technology, finance, science and culture. '
         "Pick a subject and follow it through the archive.</p>"
+        '<p class="topic-glossary">Unfamiliar term? The <a href="/glossary/index.html">glossary</a> '
+        "defines the payments, AI and cryptography terms used across the site.</p>"
         f'<nav class="topic-chips" aria-label="Jump to pillar">{chips}</nav>'
         "</header>"
         '<section class="proof-rail topic-proof" aria-label="Topics at a glance">'

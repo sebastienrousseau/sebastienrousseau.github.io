@@ -161,3 +161,24 @@ def test_music_article_tags_do_not_include_unrelated_finance_terms() -> None:
         tags = bt._core_read_frontmatter(post).get("tags", "")
         assert "ISO 20022" not in tags, post
         assert "DORA" not in tags, post
+
+
+def test_hub_links_the_glossary() -> None:
+    _, hub = bt.render_hub('<html><main><div class="wrap report-wrap">OLD</div></main></html>')
+    assert '<p class="topic-glossary">' in hub
+    assert '<a href="/glossary/index.html">glossary</a>' in hub
+
+
+def test_hub_glossary_line_is_translated_in_every_active_locale() -> None:
+    import _lang_registry
+
+    _, hub = bt.render_hub('<html><main><div class="wrap report-wrap">OLD</div></main></html>')
+    line = re.search(r'<p class="topic-glossary">.*?</p>', hub).group(0)
+    for lang in _lang_registry.active():
+        if lang.code == "en":
+            continue
+        out = line
+        for pattern, repl in _lang_registry.load_static_patches(lang.code):
+            out = re.sub(pattern, repl, out)
+        assert "Unfamiliar term" not in out, lang.code
+        assert '<a href="/glossary/index.html">' in out, lang.code

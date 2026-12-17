@@ -186,5 +186,12 @@
     "subtitle": "20 Schritte vom Bewusstsein zum Handeln, auf Basis des EPAA-Papiers zur Quantensicherheit vom November 2026.",
     "description": "Kostenloses PDF: 20 Schritte zur ersten Bewertung der Quantensicherheit, auf Basis des EPAA-White-Papers vom November 2026. Verantwortliche benennen, Zahlungsfluss prüfen.",
     "keywords": "quantensichere Zahlungen, Post-Quanten-Kryptografie, kryptografisches Inventar, EPAA, HKMA, MAS, Bereitschafts-Checkliste, Zahlungsverkehr"
+  },
+  "insights": {
+    "title": "Analysen: Artikel, Forschung, Fallstudien und Vorträge",
+    "h1": "Analysen",
+    "subtitle": "Artikel, Forschung, Fallstudien, Vorträge, Checklisten und der Newsletter an einem Ort.",
+    "description": "Analysen von Sebastien Rousseau: Artikel, Forschung, Fallstudien, Vorträge, Checklisten und Newsletter zu KI, ISO-20022-Zahlungen und Post-Quanten-Sicherheit.",
+    "keywords": "Analysen, Artikel, Forschung, Whitepaper, Fallstudien, Vorträge, Checklisten, Newsletter, ISO 20022, Post-Quanten-Kryptografie, angewandte KI im Bankwesen"
   }
 }

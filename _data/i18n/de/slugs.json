@@ -32,7 +32,8 @@
     "projects-payments": "projekte-zahlungsverkehr",
     "projects-post-quantum": "projekte-post-quanten",
     "resources-pacs008-checklist": "pacs008-checkliste-strukturierte-adressen",
-    "resources-quantum-safe-readiness-checklist": "checkliste-quantensicherheit-zahlungsdienstleister"
+    "resources-quantum-safe-readiness-checklist": "checkliste-quantensicherheit-zahlungsdienstleister",
+    "insights": "analysen"
   },
   "articles": {
     "2018-01-01-bitcoin-the-year-in-review": "2018-01-01-bitcoin-das-jahr-im-rueckblick",

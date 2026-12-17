@@ -520,6 +520,10 @@
     [
       ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
       ">お問い合わせ</a> <a class=\"pill ghost\" href=\"#catalog\">すべての製品を見る</a>"
+    ],
+    [
+      "<p class=\"topic-glossary\">Unfamiliar term\\? The (<a [^>]*>)glossary(</a>) defines the payments, AI and cryptography terms used across the site\\.</p>",
+      "<p class=\"topic-glossary\">わからない用語があれば、\\g<1>用語集\\g<2>をご覧ください。サイトで使う決済、AI、暗号の用語を定義しています。</p>"
     ]
   ]
 }
