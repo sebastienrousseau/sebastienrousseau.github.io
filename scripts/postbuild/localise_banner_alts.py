@@ -46,7 +46,7 @@ I18N = ROOT / "_data" / "i18n"
 
 _BANNER_ALT_RE = re.compile(r'^banner_alt:\s*"((?:[^"\\]|\\.)*)"\s*$', re.MULTILINE)
 _ALT_RE = re.compile(r'(\balt=")([^"]*)(")')
-_CARD_RE = r'(<a\b[^>]*\bhref="/{lang}/([a-z0-9-]+)/"[^>]*>\s*<img\b[^>]*?\balt=")([^"]*)(")'
+_CARD_RE = r'(<a\b[^>]*\bhref="/{lang}/([a-z0-9-]+)/(?:index\.html)?"[^>]*>\s*<img\b[^>]*?\balt=")([^"]*)(")'
 
 
 def banner_alt(path: Path) -> str | None:

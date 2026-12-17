@@ -125,6 +125,6 @@ def test_card_alt_follows_the_linked_article(tree: Path) -> None:
 def test_process_also_fixes_hand_written_card_alts(tree: Path) -> None:
     page = tree / "public" / "fr" / "r" / "index.html"
     page.parent.mkdir(parents=True)
-    page.write_text('<a href="/fr/2026-01-01-tours/"><img alt="Towers">', "utf-8")
+    page.write_text('<a href="/fr/2026-01-01-tours/index.html"><img alt="Towers">', "utf-8")
     assert lba.process(tree / "public", ("fr",)) == (1, 1)
     assert 'alt="Tours de verre, vues depuis la rue"' in page.read_text("utf-8")
