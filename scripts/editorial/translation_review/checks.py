@@ -230,9 +230,12 @@ def check_leftover_english(en: Post, tr: Post, lang: str) -> list[Finding]:
 
 
 def check_anglicisms(en: Post, tr: Post, lang: str) -> list[Finding]:
-    """English loanwords a native editor would replace."""
-    lower = tr.prose.lower() + " " + tr.front.get("title", "").lower()
-    found = [w for w in ANGLICISMS[lang] if re.search(rf"\b{re.escape(w)}\b", lower)]
+    """English loanwords a native editor would replace, outside cited sources.
+
+    Matching is case-sensitive: a capitalised form is a name (Evident
+    Insights, HSBC Insights), not a loanword."""
+    text = tr.sentences_text + " " + tr.front.get("title", "")
+    found = [w for w in ANGLICISMS[lang] if re.search(rf"\b{re.escape(w)}\b", text)]
     return [Finding("style", WARN, f"anglicisms: {', '.join(found)}")] if found else []
 
 

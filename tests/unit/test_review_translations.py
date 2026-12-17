@@ -202,6 +202,13 @@ def test_anglicisms_warn() -> None:
     assert ("style", "warn") in _kinds(_review(EN, FR.replace("L'échéance", "La deadline")))
 
 
+def test_names_and_cited_titles_are_not_anglicisms() -> None:
+    named = FR.replace("## Ce qui change", "Selon Evident Insights.\n\n## Ce qui change")
+    cited = FR + "\n## Références\n\n- SWIFT, (2026). *The roadmap* ⧉.\n"
+    assert ("style", "warn") not in _kinds(_review(EN, named))
+    assert ("style", "warn") not in _kinds(_review(EN, cited))
+
+
 def test_front_matter_checks() -> None:
     kinds = _kinds(
         _review(EN, FR.replace('title: "L\'échéance pacs.008"', 'title: "The pacs.008 deadline"'))
