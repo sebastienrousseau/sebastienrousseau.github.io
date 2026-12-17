@@ -19,6 +19,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
+import _lang_registry as _lr
+import _site_nav as _nav
 from _svg_icons import _CARD_SVG_EMAIL, _CARD_SVG_FB, _CARD_SVG_LI, _CARD_SVG_X
 from case_studies_schema import (
     _BASE_URL,
@@ -44,8 +46,13 @@ def _render_breadcrumb(
     sep = '<span aria-hidden="true"> › </span>'
     home_href = "/" if lang == "en" else f"/{lang}/"
     hub_href = _hub_url(lang, url_segment)
+    # Case studies sit under Insights in the menu (_site_nav), and the
+    # BreadcrumbList JSON-LD says so; the visible trail names it too.
+    statics = {} if lang == "en" else _lr.load_slugs(lang).get("static", {})
+    insights_href = _nav.localise_path("/insights/", lang, statics)
     parts = [
         f'<a href="{home_href}">{_esc(lbl["Home"])}</a>{sep}',
+        f'<a href="{insights_href}">{_esc(_nav.labels(lang)["insights"])}</a>{sep}',
         f'<a href="{hub_href}">{_esc(lbl["Case studies"])}</a>',
     ]
     if current:

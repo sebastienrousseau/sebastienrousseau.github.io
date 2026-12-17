@@ -100,6 +100,16 @@ def test_breadcrumb_uses_the_locale_root_and_segment() -> None:
     assert 'href="/fr/etudes-de-cas/"' in out
 
 
+def test_breadcrumb_follows_the_insights_menu() -> None:
+    """Case studies sit under Insights in the menu, so the visible trail
+    names it, as the BreadcrumbList JSON-LD does, in the page language."""
+    en = csc._render_breadcrumb(LBL, "en", "case-studies", current="X")
+    assert en.index('href="/insights/"') < en.index('href="/case-studies/"')
+    assert ">Insights</a>" in en
+    fr = csc._render_breadcrumb(LBL, "fr", "etudes-de-cas", current="X")
+    assert 'href="/fr/analyses/">Analyses</a>' in fr
+
+
 def test_breadcrumb_marks_the_current_page_without_linking_it() -> None:
     out = csc._render_breadcrumb(LBL, "en", "x", current="This Study")
     assert 'aria-current="page"' in out
