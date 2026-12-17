@@ -12,6 +12,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- **A culture pillar** (`_data/taxonomy.yml`, `_data/i18n/*/listings.json`): arts and culture articles, such as the UK acid jazz renewal, get their own topic hub instead of sitting under an unrelated pillar. Its label is translated in every locale.
+- **A Reader View gate** (`.github/ci-tools/visual/reader-view.mjs`, CI): Mozilla Readability 0.6.0 (pinned) runs on 18 pages in English, French, Arabic and Japanese. Each page must count as readerable (except the contact and search tools), keep its visible H1, start with it on profile pages, and keep at least 75 % of its main text.
+- **A language-purity test** (`tests/unit/test_i18n_language_purity.py`): flags locale strings that are in another language. It found 182 values in sv, cs, th, id and uk; all are corrected.
+
+### Changed
+
+- **/projects/ is a shelf of product cards**: each area and category is a horizontally scrolling row of cards, with logo or image on top, title, summary and a "Learn more" link, under a two-part heading. Previous and next buttons appear only when a row overflows, and each row is a named, keyboard-scrollable region. The hero is left-aligned, and its headline, rotating words and buttons are translated in all 34 locales.
+- **/projects/ has a page title that matches its headline**: "Open Source for Banks: ISO 20022 & Post-Quantum Libraries", translated in every locale. The old title, "Innovative and Creative Solutions Built with Open Source", matched neither the headline nor any product keyword.
+- **Every middle column is as wide as the header**: article bodies, summaries, tables, forms and the newsletter form span the header's content width on every page, with no narrower reading measure. `column-width.mjs` checks 15 pages at 5 widths, and the design-system gate's prose rule now requires both header edges.
+- **The home page reads correctly in Reader View**: the hero is inside `<main>` and opens it with the H1, and the audience selector is marked as complementary. Readability keeps 86 % to 87 % of the home page text in English, French and Arabic.
+- **Home page copy is translated in every locale** (`_data/i18n/*/home_patches.json`): the headline, credentials, captions, video labels, publication blurbs and sidebar no longer fall back to English.
+
+### Fixed
+
+- **Home bands no longer scroll sideways**: the full-width bands were sized with `100vw`, which includes a classic scrollbar, so they overflowed by half its width on desktop browsers. They now use `100cqw` from the root container.
+- **The latest-stories rail stays in the column at 3840 px**: its end padding came from the viewport, so on very wide screens it exceeded the column and the rail spread past the header's right edge. The padding is now the column width minus one card.
+- **Topic hub spacing is on the 4 px grid**: the fluid paddings of the topic hub resolved to fractional pixels.
+- **The design-system gate checks the current home markup**: its intro, frame and heading rules selected a class the home layout no longer has, so they had stopped running.
+- **`make coverage` no longer rewrites committed source** (`tests/validation/coverage-build.sh`): it ran `gen_layouts`, `gen_articles` and `gen_papers` against the working tree, and they replaced `_layouts/`, `_posts/articles.md` and the home page's publication cards with their own stale templates (an e-mail form sent by GET, among others). They now run only inside the unit suite's disposable clone, and the script fails if any tracked file outside `public/` changes during the run. It also reads the coverage config from `pyproject.toml`: the `.coveragerc` it wrote shadowed it, dropped the `__main__` exclusion and reported 59 false misses.
+
 ## [0.0.83] - 2026-12-12
 
 ### Fixed
