@@ -1018,11 +1018,60 @@ _KPI_STAMP_RE = re.compile(
     r"((?:&lt;|<)/time>)",
     re.IGNORECASE,
 )
-_kpi_stamp_cache: tuple[str, str] | None = None
+_kpi_stamp_cache: tuple[str, tuple[int, int, int]] | None = None
+
+# Short month names for the stamp, by page language; any other language
+# keeps the English form.
+_STAMP_MONTHS = {
+    "en": ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"),
+    "fr": (
+        "janv.",
+        "févr.",
+        "mars",
+        "avr.",
+        "mai",
+        "juin",
+        "juill.",
+        "août",
+        "sept.",
+        "oct.",
+        "nov.",
+        "déc.",
+    ),
+    "de": (
+        "Jan.",
+        "Feb.",
+        "März",
+        "Apr.",
+        "Mai",
+        "Juni",
+        "Juli",
+        "Aug.",
+        "Sept.",
+        "Okt.",
+        "Nov.",
+        "Dez.",
+    ),
+    "es": (
+        "ene.",
+        "feb.",
+        "mar.",
+        "abr.",
+        "may.",
+        "jun.",
+        "jul.",
+        "ago.",
+        "sept.",
+        "oct.",
+        "nov.",
+        "dic.",
+    ),
+}
+_STAMP_LANG_RE = re.compile(r"<html\b[^>]*\blang=[\"']?([A-Za-z]{2})", re.IGNORECASE)
 
 
-def _kpi_stamp() -> tuple[str, str] | None:
-    """``(iso_date, '29 Oct 2026')`` from metrics.json, or None."""
+def _kpi_stamp() -> tuple[str, tuple[int, int, int]] | None:
+    """``(iso_date, (year, month, day))`` from metrics.json, or None."""
     global _kpi_stamp_cache
     if _kpi_stamp_cache is not None:
         return _kpi_stamp_cache
@@ -1032,33 +1081,33 @@ def _kpi_stamp() -> tuple[str, str] | None:
         y, mo, d = (int(p) for p in raw.split("-"))
     except (OSError, ValueError, AttributeError):
         return None
-    months = (
-        "Jan",
-        "Feb",
-        "Mar",
-        "Apr",
-        "May",
-        "Jun",
-        "Jul",
-        "Aug",
-        "Sep",
-        "Oct",
-        "Nov",
-        "Dec",
-    )
-    _kpi_stamp_cache = (raw, f"{d} {months[mo - 1]} {y}")
+    _kpi_stamp_cache = (raw, (y, mo, d))
     return _kpi_stamp_cache
+
+
+def _stamp_label(html_text: str, ymd: tuple[int, int, int]) -> str:
+    """The date as the page's language writes it: 17 Dec 2026,
+    17 déc. 2026, 17. Dez. 2026, 17 dic. 2026, 2026年12月17日."""
+    y, mo, d = ymd
+    m = _STAMP_LANG_RE.search(html_text)
+    lang = m.group(1).lower() if m else "en"
+    if lang == "ja":
+        return f"{y}年{mo}月{d}日"
+    month = _STAMP_MONTHS.get(lang, _STAMP_MONTHS["en"])[mo - 1]
+    return f"{d}. {month} {y}" if lang == "de" else f"{d} {month} {y}"
 
 
 def inject_kpi_stamp(html_text: str) -> str:
     """Point the proof rail's ``Updated <time>`` at metrics.json's
-    ``$generated_at``. Pages without the stamp are untouched. Idempotent."""
+    ``$generated_at``, written in the page's language. Pages without the
+    stamp are untouched. Idempotent."""
     if "proof-updated" not in html_text:
         return html_text
     stamp = _kpi_stamp()
     if stamp is None:
         return html_text
-    iso, label = stamp
+    iso, ymd = stamp
+    label = _stamp_label(html_text, ymd)
     return _KPI_STAMP_RE.sub(
         lambda m: f"{m.group(1)}{iso}{m.group(3)}{label}{m.group(5)}", html_text
     )
