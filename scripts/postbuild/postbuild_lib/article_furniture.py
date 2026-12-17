@@ -74,7 +74,7 @@ _BLOGPOSTING_DATES_RE = re.compile(
 _WORDCOUNT_RE = re.compile(r'"wordCount":(\d+)')
 HEADING_RE = re.compile(r'<(h[23])(?:\s+id="[^"]*")?>([\s\S]*?)</\1>', re.IGNORECASE)
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lib"))
-from postbuild_lib._i18n import (  # noqa: F401, i18n base; several are re-exports
+from postbuild_lib._i18n import (
     _HTML_LANG_DETECT_RE,
     _LABEL_CACHE,
     _SLUG_MAPS_CACHE,
@@ -735,3 +735,21 @@ HEAD_END_RE = re.compile(r"</head>", re.IGNORECASE)
 # <main>. Insertion target is exactly between them so the rail sits as a
 # distinct band above the body, not competing with tag badges + meta bar
 # inside the hero, not buried below the lead aside.
+
+# The names this module re-exports from the modules it was split into.
+# Tests and other scripts import them from here, so they are declared as
+# the module's exports rather than left as unused imports. Nothing
+# star-imports this module, so the list exposes nothing new.
+__all__ = [
+    "LABELS_EN",
+    "_HTML_LANG_DETECT_RE",
+    "_LABEL_CACHE",
+    "_SLUG_MAPS_CACHE",
+    "_all_active_non_en_langs",
+    "_detect_page_lang",
+    "_labels",
+    "_labels_for_lang",
+    "_slug_maps",
+    "_slug_maps_for",
+    "_strings_for_lang",
+]

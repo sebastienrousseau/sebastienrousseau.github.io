@@ -90,7 +90,7 @@ def _build_fr_title_map() -> dict[str, str]:
     if not st.SRC.is_dir():
         return out
     for md in st.SRC.glob("*.md"):
-        if not st._DATED_RE.match(md.stem):
+        if not st.DATED_RE.match(md.stem):
             continue
         en = st.FR_TO_EN.get(md.stem, md.stem)
         fm, _ = parse_frontmatter(md.read_text(encoding="utf-8"))
@@ -113,7 +113,7 @@ def _build_fr_description_map() -> dict[str, str]:
     if not st.SRC.is_dir():
         return out
     for md in st.SRC.glob("*.md"):
-        if not st._DATED_RE.match(md.stem):
+        if not st.DATED_RE.match(md.stem):
             continue
         en = st.FR_TO_EN.get(md.stem, md.stem)
         fm, _ = parse_frontmatter(md.read_text(encoding="utf-8"))
@@ -170,7 +170,7 @@ def _build_fr_excerpt_map() -> dict[str, str]:
     if not st.SRC.is_dir():
         return out
     for md in st.SRC.glob("*.md"):
-        if not st._DATED_RE.match(md.stem):
+        if not st.DATED_RE.match(md.stem):
             continue
         en = st.FR_TO_EN.get(md.stem, md.stem)
         fm, _ = parse_frontmatter(md.read_text(encoding="utf-8"))
@@ -305,7 +305,7 @@ def _build_fr_eyebrow_map() -> dict[str, str]:
     if not st.SRC.is_dir():
         return out
     for md in st.SRC.glob("*.md"):
-        if not st._DATED_RE.match(md.stem):
+        if not st.DATED_RE.match(md.stem):
             continue
         en = st.FR_TO_EN.get(md.stem, md.stem)
         fm, _ = parse_frontmatter(md.read_text(encoding="utf-8"))

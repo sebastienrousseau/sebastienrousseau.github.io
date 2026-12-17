@@ -169,7 +169,7 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 # SEO + Schema.org injection: moved to postbuild_lib.seo
 # Article UI furniture: moved to postbuild_lib.article_furniture
 from postbuild_lib.analytics import beacon_token, inject_analytics_beacon
-from postbuild_lib.article_furniture import (  # noqa: F401, re-exports
+from postbuild_lib.article_furniture import (
     AUTHOR_AVATAR,
     AUTHOR_NAME,
     AUTHOR_URL,
@@ -206,7 +206,7 @@ from postbuild_lib.content_blocks import (
     inject_speculation_rules,
 )
 from postbuild_lib.en_feeds import write_en_feeds
-from postbuild_lib.feeds import (  # noqa: F401, re-exports (split from output)
+from postbuild_lib.feeds import (
     augment_sitemap_with_rendered_pages,
     build_lastmod_index,
     dedupe_sitemap_index_html,
@@ -221,7 +221,7 @@ from postbuild_lib.feeds import (  # noqa: F401, re-exports (split from output)
 # Live GitHub repo stats: moved to postbuild_lib.github_stats
 from postbuild_lib.github_stats import gh_stats_index as _gh_stats_index
 from postbuild_lib.github_stats import inject_github_stats
-from postbuild_lib.hreflang import (  # noqa: F401, re-exports (split from article_furniture)
+from postbuild_lib.hreflang import (
     _alternates_for_en_slug,
     _resolve_en_slug,
     _translated_slugs,
@@ -260,7 +260,7 @@ from postbuild_lib.navigation import (
 
 # Output emitters: moved to postbuild_lib.output. Re-exported so
 # tests/test_postbuild.py + any external probe keeps working.
-from postbuild_lib.output import (  # noqa: F401, re-exports
+from postbuild_lib.output import (
     build_llms_ctx_txt,
     build_llms_full_txt,
     build_llms_txt,
@@ -286,7 +286,7 @@ from postbuild_lib.schemas import (
     inject_tech_article,
 )
 from postbuild_lib.sections import sectionise_breadcrumbs
-from postbuild_lib.seo import (  # noqa: F401, re-exports for back-compat
+from postbuild_lib.seo import (
     _keywords_re,
     align_jsonld_inlanguage,
     build_about_graph,
@@ -1030,3 +1030,68 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# The names this module re-exports from the modules it was split into.
+# Tests and other scripts import them from here, so they are declared as
+# the module's exports rather than left as unused imports. Nothing
+# star-imports this module, so the list exposes nothing new.
+__all__ = [
+    "AUTHOR_AVATAR",
+    "AUTHOR_NAME",
+    "AUTHOR_URL",
+    "_all_active_non_en_langs",
+    "_alternates_for_en_slug",
+    "_detect_page_lang",
+    "_is_french",
+    "_keywords_re",
+    "_labels",
+    "_labels_for_lang",
+    "_resolve_en_slug",
+    "_slug_maps",
+    "_slug_maps_for",
+    "_translated_slugs",
+    "_translated_slugs_per_lang",
+    "align_jsonld_inlanguage",
+    "augment_sitemap_with_rendered_pages",
+    "build_about_graph",
+    "build_fr_title_index",
+    "build_lastmod_index",
+    "build_llms_ctx_txt",
+    "build_llms_full_txt",
+    "build_llms_txt",
+    "canonicalise_internal_links",
+    "clean_meta_description",
+    "compute_word_count",
+    "dedupe_sitemap_index_html",
+    "dedupe_xml_feeds",
+    "escape_xml_ampersands",
+    "fix_article_og_type",
+    "fix_home_social_image",
+    "fix_social_image",
+    "fix_xml_feed_urls",
+    "fix_xml_feeds",
+    "inject_about",
+    "inject_article_cta",
+    "inject_article_furniture",
+    "inject_deck",
+    "inject_eyebrow",
+    "inject_howto",
+    "inject_hreflang",
+    "inject_kpi_metrics",
+    "inject_lang_switcher",
+    "inject_og_completeness",
+    "inject_word_count",
+    "normalise_cname",
+    "normalize_canonical",
+    "refresh_sitemap_lastmod",
+    "shrink_news_sitemap",
+    "slugify",
+    "stamp_image_dimensions",
+    "write_ai_txt",
+    "write_humans",
+    "write_llms_ctx_txt",
+    "write_llms_full_txt",
+    "write_llms_txt",
+    "write_robots",
+    "write_security_txt",
+]

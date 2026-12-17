@@ -52,7 +52,7 @@ _TERMINATORS = ".!?;\u3002\uff01\uff1f\n"
 _CLOSERS = "\"'\u201d\u00bb)]}"
 _PUNCT = ",.;:!?\u3001\u3002\uff0c"
 _OPENERS = "([\"'\u201c\u00ab"
-_MARKERS_RE = re.compile(r"(?:^|\n)[ \t]*(?:(?:[>#*+-]+|\d+\.)[ \t]*)*$")
+_MARKERS_RE = re.compile(r"(?:^|\n)[ \t]*(?:(?:[>#*+-]|\d+\.)[ \t]*)*$")
 _ARABIC_COMMA = {"ar", "fa", "ur"}
 # A line that starts something new: a blank line, a list, quote, heading or
 # table row, a data key or a quoted string.

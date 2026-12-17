@@ -32,7 +32,7 @@ from dataclasses import dataclass, field
 
 _FENCE_SPLIT_RE = re.compile(r"(^```[^\n]*\n.*?^```[^\n]*$)", re.MULTILINE | re.DOTALL)
 _BLOCK_SPLIT_RE = re.compile(r"(\n{2,})")
-_PREFIX_RE = re.compile(r"^(\s*(?:>\s?)*(?:#{1,6}\s+|[-*+](?:\s+|$)|\d+\.(?:\s+|$))?)(.*)$")
+_PREFIX_RE = re.compile(r"^(\s*(?:>\s?)*(?:#{1,6}\s+|[-*+](?:\s+|\Z)|\d+\.(?:\s+|\Z))?)(.*)$")
 _STARTS_UNIT_RE = re.compile(r"^\s*(?:>|#{1,6}\s|[-*+](?:\s|$)|\d+\.(?:\s|$)|\|)")
 _REF_DEF_RE = re.compile(r"^\s*\[[^\]]+\]:\s*\S+")
 _TABLE_SEP_RE = re.compile(r"^\|?\s*:?-{3,}")

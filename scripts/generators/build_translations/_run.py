@@ -26,7 +26,7 @@ def _render_one_lang(code: str) -> int:
     entries: list[dict[str, str]] = []
     written = 0
     for md in sorted(st.SRC.glob("*.md")):
-        if not st._DATED_RE.match(md.stem):
+        if not st.DATED_RE.match(md.stem):
             continue
         text = md.read_text(encoding="utf-8")
         fm, body = parse_frontmatter(text)
