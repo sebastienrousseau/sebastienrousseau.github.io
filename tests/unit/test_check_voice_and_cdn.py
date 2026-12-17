@@ -317,12 +317,15 @@ def test_resolve_returns_none_when_nothing_resolves(
 _CITE = '[source](https://example.com/a "Title")'
 
 
+_DIAGRAM = "```mermaid\nflowchart LR\n    A[Request] --> B[Policy]\n    B --> C[Ledger]\n```\n"
+
+
 def _en_article(**drop: bool) -> str:
     """A structurally complete EN article; pass e.g. faq=False to break one."""
     parts = ["<!-- lead-start -->\n"]
     if drop.get("summary", True):
         parts.append("> **Executive Summary** the summary.\n\n")
-    parts.append("## One\ntext\n\n## Two\ntext\n\n")
+    parts.append("## One\ntext\n\n" + _DIAGRAM + "\n## Two\ntext\n\n")
     if drop.get("faq", True):
         parts.append("## Frequently Asked Questions\n\n**A question?**\n\n")
     if drop.get("refs", True):
@@ -496,7 +499,7 @@ def test_check_article_picks_the_locale_from_frontmatter(tmp_path: Path) -> None
     """A German post must be judged by locale shape, not English headings."""
     body = (
         "> **Zusammenfassung** der Text.\n\n"
-        "## Einleitung\ntext\n\n"
+        "## Einleitung\ntext\n\n" + _DIAGRAM + "\n"
         "## Häufige Fragen\n\n**Eins?**\n\n**Zwei?**\n\n**Drei?**\n\n"
         "## Referenzen\n\n"
         f"{_CITE}\n{_CITE.replace('/a', '/b')}\n{_CITE.replace('/a', '/c')}\n"
