@@ -164,7 +164,7 @@ Le modèle plus petit, Gemma 2B, est optimisé pour l'efficacité sur appareil, 
 
 Bien que Gemma vienne tout juste d'être lancé, ses capacités s'alignent bien avec les applications existantes de chatbots IA et d'agents virtuels qui assistent les clients. À mesure que Gemma mûrit, nous nous attendons à voir des intégrations directes permettant des interfaces conversationnelles de nouvelle génération.
 
-### 2. Analyse de données et insights
+### 2. Analyse de données et enseignements
 
 Le modèle Gemma 7B plus grand, avec sa capacité supérieure pour les tâches complexes, est bien adapté à l'analyse de grands jeux de données et documents. Les entreprises peuvent tirer parti de ce modèle pour extraire aperçus, tendances et schémas à partir de grandes quantités de données, aidant à la prise de décision et à la planification stratégique.
 
