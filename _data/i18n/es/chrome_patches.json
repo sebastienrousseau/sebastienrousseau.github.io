@@ -284,6 +284,30 @@
     [
       "<a href=\"?/editorial/index\\.html\"?>Editorial policy</a>",
       "<a href=\"/editorial/index.html\">Política editorial</a>"
+    ],
+    [
+      "data-label-light=\"Light theme\" data-label-dark=\"Dark theme\" title=\"Colour scheme\">",
+      "data-label-light=\"Tema claro\" data-label-dark=\"Tema oscuro\" data-aria-template=\"Esquema de color: {label}\" data-announce-template=\"{label} activado.\" title=\"Esquema de color\">"
+    ],
+    [
+      "<span class=\"visually-hidden\">Colour scheme</span>",
+      "<span class=\"visually-hidden\">Esquema de color</span>"
+    ],
+    [
+      "data-label-system=\"System\">System</span>",
+      "data-label-system=\"Tema del sistema\">Tema del sistema</span>"
+    ],
+    [
+      "class=\"ap-newsletter-label\">Monthly insights on AI, ISO 20022 payments and quantum security\\. Unsubscribe anytime\\.</label>",
+      "class=\"ap-newsletter-label\">Análisis mensuales sobre IA, pagos ISO 20022 y seguridad cuántica. Puede darse de baja cuando quiera.</label>"
+    ],
+    [
+      "title=\"Hosted on 100% renewable energy \\(Cloudflare\\), estimated with the Sustainable Web Design v4 model\">Carbon: ~0\\.04 g/visit · green-hosted</a>",
+      "title=\"Alojado con un 100 % de energía renovable (Cloudflare), estimación según el modelo Sustainable Web Design v4\">Carbono: ~0,04 g por visita · alojamiento verde</a>"
+    ],
+    [
+      "title=\"Every dated article is signed with Sigstore\\. Verify the bytes match what was published\">Verify signatures</a>",
+      "title=\"Cada artículo fechado está firmado con Sigstore. Compruebe que los bytes coinciden con lo publicado\">Verificar firmas</a>"
     ]
   ]
 }

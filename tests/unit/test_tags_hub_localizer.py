@@ -91,7 +91,7 @@ def test_localises_every_generated_string(locale: str) -> None:
     assert '<strong>IA</strong> <span class="meta">· 5 articles</span>' in out
     assert "<p>IA appliquée &amp; co.</p>" in out
     assert (
-        '<strong>CBDC</strong> <span class="meta">— 1 article</span><p>Central bank money.</p>'
+        '<strong>CBDC</strong> <span class="meta">\u2014 1 article</span><p>Central bank money.</p>'
         in out
     )
     assert "<p>Rust crates.</p>" in out

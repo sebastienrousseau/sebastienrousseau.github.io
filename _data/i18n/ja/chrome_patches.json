@@ -284,6 +284,30 @@
     [
       "<a href=\"?/editorial/index\\.html\"?>Editorial policy</a>",
       "<a href=\"/editorial/index.html\">編集方針</a>"
+    ],
+    [
+      "data-label-light=\"Light theme\" data-label-dark=\"Dark theme\" title=\"Colour scheme\">",
+      "data-label-light=\"ライトテーマ\" data-label-dark=\"ダークテーマ\" data-aria-template=\"配色: {label}\" data-announce-template=\"{label}をオンにしました。\" title=\"配色\">"
+    ],
+    [
+      "<span class=\"visually-hidden\">Colour scheme</span>",
+      "<span class=\"visually-hidden\">配色</span>"
+    ],
+    [
+      "data-label-system=\"System\">System</span>",
+      "data-label-system=\"システム設定\">システム設定</span>"
+    ],
+    [
+      "class=\"ap-newsletter-label\">Monthly insights on AI, ISO 20022 payments and quantum security\\. Unsubscribe anytime\\.</label>",
+      "class=\"ap-newsletter-label\">AI、ISO 20022 決済、量子セキュリティに関する月次の考察。いつでも配信停止できます。</label>"
+    ],
+    [
+      "title=\"Hosted on 100% renewable energy \\(Cloudflare\\), estimated with the Sustainable Web Design v4 model\">Carbon: ~0\\.04 g/visit · green-hosted</a>",
+      "title=\"100% 再生可能エネルギーでホスティング（Cloudflare）、Sustainable Web Design v4 モデルによる推定\">炭素: 1 回の訪問あたり約 0.04 g · グリーンホスティング</a>"
+    ],
+    [
+      "title=\"Every dated article is signed with Sigstore\\. Verify the bytes match what was published\">Verify signatures</a>",
+      "title=\"日付のある記事はすべて Sigstore で署名されています。公開時と同じバイトであることを検証できます\">署名を検証</a>"
     ]
   ]
 }
