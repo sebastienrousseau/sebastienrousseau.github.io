@@ -23,6 +23,8 @@ Pass 2 — XML feeds (*.xml)
     title + updated
   - Sitemap: every <url> has a <loc>; every <loc> is a parseable URL
   - News sitemap: every <url> has a <news:news> child
+  - Sitemap index: every <sitemap> has an absolute <loc>; the children
+    under sitemaps/ are validated as sitemaps
 
 This is not a full spec validator — for that, Google's Rich Results
 Test and the W3C Feed Validation Service exist as web tools.
@@ -617,10 +619,33 @@ def _validate_sitemap(
         _validate_sitemap_url(url, i, is_news, seen_locs, errors, warnings)
 
 
+def _validate_sitemap_index(
+    root: ET.Element,
+    path: Path,
+    errors: list[str],
+    warnings: list[str],
+) -> None:
+    """A <sitemapindex>: at least one <sitemap>, each with an absolute
+    <loc>; an optional <lastmod> must be ISO 8601."""
+    entries = root.findall(f"{{{_SITEMAP_NS}}}sitemap")
+    if not entries:
+        errors.append("sitemapindex: no <sitemap> entries")
+    if len(entries) > 50000:
+        errors.append(f"sitemapindex: {len(entries)} entries exceeds Google's 50,000 limit")
+    for i, entry in enumerate(entries):
+        loc = (entry.findtext(f"{{{_SITEMAP_NS}}}loc") or "").strip()
+        if not loc.startswith(("http://", "https://")):
+            errors.append(f"sitemapindex: sitemap[{i}] <loc> is not an absolute URL: {loc!r}")
+        lastmod = (entry.findtext(f"{{{_SITEMAP_NS}}}lastmod") or "").strip()
+        if lastmod and not RFC3339_RE.match(lastmod):
+            warnings.append(f"sitemapindex: sitemap[{i}] <lastmod> not ISO 8601: {lastmod!r}")
+
+
 _FEED_HANDLERS = {
     "rss": lambda root, path, errs, warns: _validate_rss(root, errs, warns),
     "feed": lambda root, path, errs, warns: _validate_atom(root, errs, warns),
     "urlset": _validate_sitemap,
+    "sitemapindex": _validate_sitemap_index,
 }
 
 
@@ -701,7 +726,8 @@ def main() -> int:
         pages, base, validate_page, jobs=max(1, args.jobs)
     )
 
-    feeds = sorted(base.glob("*.xml"))
+    # Root feeds and sitemaps, plus the children of the sitemap index.
+    feeds = sorted(base.glob("*.xml")) + sorted(base.glob("sitemaps/*.xml"))
     failed_feeds, feed_errors, feed_warnings = _validate_all(
         feeds, base, validate_feed, jobs=max(1, args.jobs)
     )

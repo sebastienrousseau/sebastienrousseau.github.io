@@ -11,6 +11,10 @@ not carry ``noindex``, and must canonicalise to itself. It also asserts that
 every ``/404/`` page, EN and locale, carries ``noindex`` so a crawler that
 reaches one through a 200 response does not file it as a Soft 404.
 
+``sitemap.xml`` is a sitemap index: its children under ``sitemaps/`` are
+read too, and each child must be named for an indexed locale
+(``_data/seo/locale-indexing.json``).
+
 Run from repo root: ``python3 tests/validation/test_sitemap_indexable.py``.
 Exits non-zero listing the first offenders.
 """
@@ -23,6 +27,10 @@ from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts" / "lib"))
+
+import _locale_indexing as _li
+
 PUBLIC = ROOT / "public"
 SITE = "https://sebastienrousseau.com"
 
@@ -65,12 +73,32 @@ def loc_problem(loc: str) -> str | None:
     return None
 
 
+def _sitemaps() -> list[Path]:
+    """Root sitemaps (the index among them), per-locale news sitemaps and
+    the children of the index."""
+    return (
+        sorted(PUBLIC.glob("*sitemap*.xml"))
+        + sorted(PUBLIC.glob("*/news-sitemap.xml"))
+        + sorted(PUBLIC.glob("sitemaps/*.xml"))
+    )
+
+
+def child_problems() -> list[str]:
+    """Children named for a locale outside the indexed set."""
+    indexed = _li.indexed_codes()
+    return [
+        f"sitemaps/{child.name}: locale is not indexed"
+        for child in sorted(PUBLIC.glob("sitemaps/*.xml"))
+        if child.stem.split("-", 1)[0] not in indexed
+    ]
+
+
 def main() -> int:
     if not PUBLIC.is_dir():
         print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
-    sitemaps = sorted(PUBLIC.glob("*sitemap*.xml")) + sorted(PUBLIC.glob("*/news-sitemap.xml"))
-    bad: list[str] = []
+    sitemaps = _sitemaps()
+    bad: list[str] = child_problems()
     checked = 0
     for sm in sitemaps:
         for loc in _LOC_RE.findall(sm.read_text(encoding="utf-8", errors="ignore")):
