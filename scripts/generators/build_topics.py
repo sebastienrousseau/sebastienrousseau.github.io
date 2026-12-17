@@ -781,16 +781,18 @@ def _render_topic_card(topic_slug: str) -> str:
     banner = html.escape(str(spec.get("banner") or ""))
     count = len(spec["slugs"])  # type: ignore[arg-type]
     url = f"/topics/{topic_slug}/index.html"
+    # The heading link below names the card; the picture repeats it, so
+    # it stays out of the accessibility tree and the tab order.
     if banner:
         media = (
-            f'<a class="newsroom-card-media" href="{url}" aria-label="{title}">'
+            f'<a class="newsroom-card-media" href="{url}" aria-hidden="true" tabindex="-1">'
             f'<img src="{banner}" alt="" '
             f'loading="lazy" decoding="async" '
             f'width="800" height="800"></a>'
         )
     else:
         media = (
-            f'<a class="newsroom-card-media" href="{url}" aria-label="{title}" '
+            f'<a class="newsroom-card-media" href="{url}" aria-hidden="true" tabindex="-1" '
             'style="background:linear-gradient(135deg,var(--cl-grey-100,#f1f3f7),var(--cl-grey-200,#e3e6ed));aspect-ratio:1/1"></a>'
         )
     return (

@@ -9,6 +9,8 @@ largely untested. Cover the pure date/field/card-render/shell-surgery helpers.
 
 from __future__ import annotations
 
+import re
+
 import build_topics as bt
 
 # --- _field ----------------------------------------------------------------
@@ -124,10 +126,16 @@ def test_topic_photographs_are_distinct_cdn_images() -> None:
     assert len(originals) == len(set(originals))
 
 
-def test_topic_image_is_decorative_with_a_named_link() -> None:
+def test_topic_image_link_is_hidden_and_the_heading_names_the_card() -> None:
+    # HTML_CodeSniffer (pa11y H30.2) rejects a link whose only content is
+    # an image with empty alt, even when the link has an aria-label.
     card = bt._render_topic_card("quantum-computing-science")
-    assert 'aria-label="Quantum Computing &amp; Science"' in card
+    media = re.search(r'<a class="newsroom-card-media"[^>]*>', card).group(0)
+    assert 'aria-hidden="true"' in media
+    assert 'tabindex="-1"' in media
+    assert "aria-label" not in media
     assert 'alt=""' in card
+    assert re.search(r"<h3><a [^>]*>Quantum Computing &amp; Science</a></h3>", card)
 
 
 def test_corrected_topics_do_not_misclassify_science_and_culture() -> None:
