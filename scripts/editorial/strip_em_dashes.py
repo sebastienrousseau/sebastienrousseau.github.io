@@ -1,0 +1,376 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+"""Replace every em dash (U+2014) with the punctuation the house style uses.
+
+The writing standard forbids the em dash; it asks for commas, colons or
+parentheses. Which one depends on the dash's role, so each dash is read in
+context:
+
+* a pair around an aside ("A \u2014 B \u2014 C") becomes commas, or parentheses
+  when the aside already holds a comma;
+* a single dash introducing what follows becomes a colon (`` :`` in French),
+  or a comma when its sentence already has a colon;
+* a title suffix ("\u2014 Sebastien Rousseau") becomes the site's `` \u00b7 ``;
+* Chinese and Japanese text gets full-width colons and parentheses;
+* a number range becomes an en dash, an empty table cell a hyphen, a dash
+  before a parenthesis a space, and a leading or dangling dash is dropped.
+
+In source code a dash that is a whole string literal or sits in a regex
+character class is code matching the character: it is left for a person.
+A YAML file or front matter that a colon would break gets commas instead.
+
+    python3 scripts/editorial/strip_em_dashes.py [--check] PATH...
+
+``--check`` changes nothing and exits 1 if any file still holds an em dash.
+Its HTML entity forms (named, decimal and hex) count as em dashes.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+import yaml
+
+DASH_RE = re.compile(r"[ \t]*(?:\u2014\u2014|\u2014|&(?:mdash|#8212|#x2014);)[ \t]*")
+_BRAND_END_RE = re.compile(r"Sebastien Rousseau[ \t]*$")
+_LEADER_RE = re.compile(r"[ \t]*(?://+|\*+|--|;+)?[ \t]*")
+_OPEN_TAG_RE = re.compile(r"<[A-Za-z][^<>]*>$")
+_CJK_RE = re.compile(r"[\u3000-\u30ff\u3400-\u9fff\uf900-\ufaff\uff00-\uffef]")
+_BRAND_RE = re.compile(r"(?:Sebastien Rousseau|sebastienrousseau\\?\.com)")
+_TERMINATORS = ".!?;\u3002\uff01\uff1f\n"
+_CLOSERS = "\"'\u201d\u00bb)]}"
+_PUNCT = ",.;:!?\u3001\u3002\uff0c"
+_OPENERS = "([\"'\u201c\u00ab"
+_MARKERS_RE = re.compile(r"(?:^|\n)[ \t]*(?:(?:[>#*+-]+|\d+\.)[ \t]*)*$")
+_ARABIC_COMMA = {"ar", "fa", "ur"}
+_STRING_EDGE_RE = re.compile(r'"\s*[,:]\s*"')
+_KEY_RE = re.compile(
+    r"""^[ \t]*(?:-[ \t]+)?["']?[a-z_][\w.-]*["']?[ \t]*:[ \t]|"[\w.-]+"[ \t]*:[ \t]*""", re.M
+)
+_PLAIN_YAML_RE = re.compile(r"^[ \t]*(?:-[ \t]+)?[a-z_][\w.-]*:[ \t]+[^\s\"'|>\[{]")
+_CODE_SUFFIXES = {".py", ".js", ".mjs", ".cjs", ".ts", ".sh", ".rs", ".css", ".styl"}
+_YAML_SUFFIXES = {".yml", ".yaml"}
+_LANG_RE = re.compile(r"(?:^|/)(?:_posts|i18n)/([a-z]{2}(?:-[a-z]+)?)/")
+_LINE_MARKS = {",", ":", "\u060c", ")", "\u00b7", "\uff1a", "\uff09", "\uff0c"}
+_CJK_LANGS = {"ja", "zh-hans", "zh-hant"}
+
+
+@dataclass
+class Doc:
+    """The text being rewritten and how: its locale, whether it is source
+    code, and whether a single dash may become a colon."""
+
+    text: str
+    lang: str = ""
+    code: bool = False
+    colons: bool = True
+
+
+@dataclass
+class Role:
+    """A dash's part in its sentence: an aside's opening or closing, or alone."""
+
+    kind: str  # "open", "close" or "single"
+    paren: bool = False
+
+
+def lang_of(path: str) -> str:
+    """The locale a repository path belongs to, or '' for English and code."""
+    m = _LANG_RE.search(path.replace("\\", "/"))
+    return m.group(1) if m else ""
+
+
+def is_code(path: str) -> bool:
+    """True for a source file, whose dash-only literals are left for a person."""
+    return Path(path).suffix in _CODE_SUFFIXES
+
+
+def _neighbours(text: str, m: re.Match[str]) -> tuple[str, str]:
+    before = text[: m.start()].rstrip(" \t")
+    after = text[m.end() :].lstrip(" \t")
+    return before[-1:] if before else "", after[:1]
+
+
+def _pairs(text: str, matches: list[re.Match[str]]) -> list[Role]:
+    roles = [Role("single") for _ in matches]
+    i = 0
+    while i + 1 < len(matches):
+        between = text[matches[i].end() : matches[i + 1].start()]
+        if _is_aside(between):
+            paren = "," in between or "\uff0c" in between
+            roles[i], roles[i + 1] = Role("open", paren), Role("close", paren)
+            i += 2
+        else:
+            i += 1
+    return roles
+
+
+def _is_aside(between: str) -> bool:
+    if not between.strip() or len(between) > 200:
+        return False
+    if any(c in between for c in _TERMINATORS + "|"):
+        return False
+    return not _STRING_EDGE_RE.search(between)
+
+
+def _sentence_has_colon(text: str, start: int) -> bool:
+    head = text[:start]
+    cut = max(head.rfind(c) for c in _TERMINATORS)
+    clause = _KEY_RE.sub("", head[cut + 1 :].replace("://", ""))
+    return ":" in clause or "\uff1a" in clause
+
+
+def _plain_yaml(text: str, start: int) -> bool:
+    """True inside an unquoted YAML value, where ``: `` would start a key."""
+    return bool(_PLAIN_YAML_RE.match(text, text.rfind("\n", 0, start) + 1))
+
+
+def _comma(lang: str) -> str:
+    return "\u060c" if lang in _ARABIC_COMMA else ","
+
+
+def _special(doc: Doc, m: re.Match[str]) -> str | None:
+    """The replacement for a dash whose job its neighbours make plain."""
+    text = doc.text
+    prev, nxt = _neighbours(text, m)
+    token = m.group(0)
+    if prev.isdigit() and nxt.isdigit() and token.strip() == token:
+        return "\u2013"
+    if (prev, nxt) in {("|", "|"), (">", "<")}:
+        return DASH_RE.sub(lambda t: t.group(0).replace(t.group(0).strip(), "-"), token)
+    if _BRAND_RE.match(text, m.end()) or _BRAND_END_RE.search(text, 0, m.start()):
+        return " \u00b7 "
+    if nxt == "(" and not doc.code:
+        return " "
+    if _dangles(text, m, nxt):
+        return ""
+    return None
+
+
+def _dangles(text: str, m: re.Match[str], nxt: str) -> bool:
+    """True for a dash with nothing after it in its phrase: at the end of
+    the text, before a bracket, or hard against a closing quote or tag."""
+    if nxt == "" or nxt in ")]}\u00bb\u201d":
+        return True
+    tight = not m.group(0)[-1].isspace()
+    return tight and (nxt in _CLOSERS or text.startswith("</", m.end()))
+
+
+def _cjk(role: Role) -> str:
+    return {"open": "\uff08", "close": "\uff09"}.get(role.kind, "\uff1a")
+
+
+def _single(doc: Doc, m: re.Match[str], space: str) -> str:
+    text = doc.text
+    if not doc.colons or _sentence_has_colon(text, m.start()) or _plain_yaml(text, m.start()):
+        return _comma(doc.lang) + space
+    return (" :" if doc.lang == "fr" else ":") + space
+
+
+def _prose(doc: Doc, m: re.Match[str], role: Role) -> str:
+    _, nxt = _neighbours(doc.text, m)
+    space = "" if not nxt or nxt in _PUNCT + "\n" else " "
+    if role.kind == "open":
+        return " (" if role.paren else _comma(doc.lang) + " "
+    if role.kind == "close":
+        mark = ")" if role.paren else ("" if nxt in _PUNCT else _comma(doc.lang))
+        return mark + space
+    if nxt in _PUNCT:
+        return ""
+    return _single(doc, m, space)
+
+
+def _replacement(doc: Doc, m: re.Match[str], role: Role) -> str:
+    special = _special(doc, m)
+    if special is not None:
+        return special
+    prev, nxt = _neighbours(doc.text, m)
+    if doc.lang in _CJK_LANGS or _CJK_RE.match(prev) or _CJK_RE.match(nxt):
+        return _cjk(role)
+    tight = not m.group(0)[0].isspace()
+    if _leads(doc.text, m, prev, tight):
+        return _lead(doc.text, m)
+    return _prose(doc, m, role)
+
+
+def _leads(text: str, m: re.Match[str], prev: str, tight: bool) -> bool:
+    """True for a dash that opens its phrase: after nothing, an opening
+    quote, bracket or tag, a comma-like mark, or at a line's start."""
+    if not prev or prev in ",;:(" or (tight and prev in _OPENERS):
+        return True
+    return (tight and bool(_OPEN_TAG_RE.search(text, 0, m.start()))) or _opens_line(text, m)
+
+
+def _opens_line(text: str, m: re.Match[str]) -> bool:
+    """True for a dash after only list, quote or heading markers, or one
+    opening a paragraph (a dash continuing a wrapped line is prose)."""
+    head = text[: m.start()]
+    line = head[head.rfind("\n") + 1 :]
+    if line.strip():
+        return bool(_MARKERS_RE.search(line))
+    before = head[: head.rfind("\n")].rstrip(" \t")
+    return not before.strip() or before.endswith("\n")
+
+
+def _lead(text: str, m: re.Match[str]) -> str:
+    """A dash after an opener or at a paragraph's start: drop it."""
+    prev, _ = _neighbours(text, m)
+    if prev and prev in ",;:":
+        return " "
+    return _indent(m) if prev else ""
+
+
+def _indent(m: re.Match[str]) -> str:
+    token = m.group(0)
+    return token[: len(token) - len(token.lstrip(" \t"))]
+
+
+def code_literal(text: str, m: re.Match[str]) -> bool:
+    """True for a dash that is the whole of a string literal or sits in a
+    regex character class: code that matches the character."""
+    start, end = m.start(), m.end()
+    if start > 0 and end < len(text) and text[start - 1] in "\"'`" and text[end] == text[start - 1]:
+        return True
+    line = text[text.rfind("\n", 0, start) + 1 : start]
+    return m.group(0).strip() == m.group(0) and line.rfind("[") > line.rfind("]")
+
+
+def rewrite(doc: Doc) -> str:
+    """``doc.text`` with every em dash replaced (see the module docstring)."""
+    text = doc.text
+    matches = [m for m in DASH_RE.finditer(text) if not (doc.code and code_literal(text, m))]
+    roles = _pairs(text, matches)
+    out, pos = [], 0
+    for m, role in zip(matches, roles, strict=True):
+        out.append(text[pos : m.start()])
+        out.append(_place(out, text, m, _replacement(doc, m, role)))
+        pos = m.end()
+    out.append(text[pos:])
+    return "".join(out)
+
+
+def replace_dashes(text: str, lang: str = "", code: bool = False) -> str:
+    """``text`` with every em dash replaced; see :func:`rewrite`."""
+    return rewrite(Doc(text, lang, code))
+
+
+def _place(out: list[str], text: str, m: re.Match[str], rep: str) -> str:
+    """Punctuation that would open a line, after nothing but indentation or a
+    comment marker, goes to the end of the line before it instead."""
+    mark = rep.strip()
+    line = text[text.rfind("\n", 0, m.start()) + 1 : m.start()]
+    cut = out[-1].rfind("\n")
+    if mark not in _LINE_MARKS or cut < 0 or not _LEADER_RE.fullmatch(line):
+        return rep
+    before = out[-1][:cut].rstrip(" \t")
+    if not before.strip():
+        return _indent(m)  # the line before ends in a mark already
+    sep = " " if mark == "\u00b7" else ""
+    out[-1] = before + sep + mark + out[-1][cut:]
+    return " " if line.strip() else _indent(m)
+
+
+def count(text: str) -> int:
+    """How many em dashes ``text`` holds, entities included."""
+    return len(DASH_RE.findall(text))
+
+
+def structured(path: Path, text: str) -> object:
+    """The data a YAML or JSON file, or a page's front matter, parses to;
+    None for other text. Raises when it does not parse."""
+    if path.suffix == ".json":
+        return json.loads(text)
+    if path.suffix in _YAML_SUFFIXES:
+        return list(yaml.safe_load_all(text))
+    if text.startswith("---\n"):
+        return yaml.safe_load(text[4 : text.find("\n---", 4)])
+    return None
+
+
+def _parses(path: Path, text: str) -> bool:
+    try:
+        structured(path, text)
+    except (ValueError, yaml.YAMLError):
+        return False
+    return True
+
+
+def _patch_pair(pair: list[str], lang: str) -> list[str]:
+    pattern, *rest = pair
+    return [rewrite(Doc(pattern)), *(rewrite(Doc(v, lang)) for v in rest)]
+
+
+def fix_patches(text: str, lang: str) -> str:
+    """A locale's ``*_patches.json``: each pair's pattern matches English
+    output, so it is rewritten as English; its replacement as ``lang``."""
+    data = json.loads(text)
+    data["patches"] = [_patch_pair(pair, lang) for pair in data.get("patches", [])]
+    data = {k: rewrite(Doc(v)) if isinstance(v, str) else v for k, v in data.items()}
+    indent = len(text[2:]) - len(text[2:].lstrip(" "))
+    return json.dumps(data, indent=indent, ensure_ascii=False) + "\n"
+
+
+def fix_file(path: Path, text: str) -> str | None:
+    """The rewritten text, or None when no rewrite keeps a parsing file
+    parsing (the file is then left for a person)."""
+    if path.name.endswith("_patches.json"):
+        return fix_patches(text, lang_of(str(path)))
+    doc = Doc(text, lang_of(str(path)), is_code(str(path)))
+    new = rewrite(doc)
+    if _parses(path, new) or not _parses(path, text):
+        return new
+    doc.colons = False
+    new = rewrite(doc)
+    return new if _parses(path, new) else None
+
+
+def _files(paths: list[Path]) -> list[Path]:
+    out: list[Path] = []
+    for path in paths:
+        out.extend(sorted(p for p in path.rglob("*") if p.is_file()) if path.is_dir() else [path])
+    return out
+
+
+def _read(path: Path) -> str | None:
+    try:
+        return path.read_text("utf-8")
+    except (UnicodeDecodeError, OSError):
+        return None
+
+
+def _apply(path: Path, text: str) -> bool:
+    new = fix_file(path, text)
+    if new is None:
+        print(f"{path}: left as is, a rewrite would not parse")
+        return False
+    path.write_text(new, "utf-8")
+    return True
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("paths", nargs="+", type=Path)
+    parser.add_argument("--check", action="store_true", help="report only; exit 1 if any")
+    args = parser.parse_args(argv)
+    found, failed = 0, 0
+    for path in _files(args.paths):
+        text = _read(path)
+        if text is None or not count(text):
+            continue
+        found += count(text)
+        if args.check:
+            print(f"{path}: {count(text)} em dash(es)")
+        elif not _apply(path, text):
+            failed += 1
+    print(f"strip_em_dashes: {found} em dash(es) {'found' if args.check else 'replaced'}")
+    return 1 if (args.check and found) or failed else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
