@@ -164,3 +164,52 @@ has not recovered since then. The weekly Search Console report for
 
 The twelve locales brought one click in 28 days. Decisions 2 to 6 are
 unchanged.
+
+## Amendment, 17 December 2026: five languages, English and French first
+
+The author decided to keep five languages, publish English and French
+first, and bring the other three in one at a time. This amendment
+replaces decision 1 as amended on 12 December, and decision 5.
+
+1. **Five languages stay; thirty are retired.** English, French,
+   German, Spanish and Japanese stay published. The other thirty locales
+   are retired in `scripts/lib/_lang_registry.py`: the build no longer
+   renders them, the language switcher no longer offers them, and every
+   URL under their prefixes, PDFs included, answers `410 Gone` with
+   `X-Robots-Tag: noindex` from the Worker
+   (`workers/retired-locales.js`). A 410 tells Google the pages are gone
+   for good, which a long redirect chain or a soft 404 does not.
+2. **English and French are indexed first.** French joins `indexed` in
+   `_data/seo/locale-indexing.json` once every French article passes
+   `scripts/editorial/review_translations.py` with no failure. The
+   articles that failed were retranslated from English with DeepL and a
+   house glossary (`scripts/editorial/retranslate.py`) or fixed by hand,
+   then reviewed again. A native reader's spot check is recommended
+   before the switch, and the reviewer runs again on every change.
+3. **German, Spanish and Japanese follow, one at a time.** They stay
+   published and in the language switcher with `noindex, follow`, out of
+   the sitemaps and out of the hreflang clusters. Each is indexed the
+   same way as French, by adding its code to `indexed` once every one of
+   its articles passes the review. The order is the one in which they
+   pass. The staged checks of the 12 December amendment still gate each
+   step: at least 80 % of the step's pages indexed, under 10 % "Crawled,
+   currently not indexed", and English impressions not falling.
+4. **New posts are translated into the four active locales only.**
+   `translate_post.py` and the parity gates follow the registry's active
+   set, so the reason decision 5 gave for translating into all 34
+   locales no longer holds.
+5. **URL changes this amendment allows.** Under decision 2 a published
+   URL changes only with this ADR amended first. These change:
+   - the thirty retired locale prefixes, which answer 410 (decision 1
+     above);
+   - `/library/` and its locale forks (`/fr/bibliotheque/`,
+     `/de/bibliothek/`, `/es/biblioteca/`, `/ja/raiburari/`), which
+     become redirect pages to the matching Topics hub, as `/papers/`
+     did to `/research/`, because the Insights menu now leads to
+     articles and the library's topics live in Topics;
+   - the two articles of 25 June 2026 in the French, Spanish and
+     Japanese slug maps, which pointed at each other's translation. Each
+     slug now names the file that holds that article, as the titles
+     show, so hreflang and the language switcher reach the right page.
+
+Decisions 2, 3, 4 and 6 are unchanged.

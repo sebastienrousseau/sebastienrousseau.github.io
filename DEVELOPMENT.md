@@ -40,7 +40,7 @@ pre-commit install
 
 ### Build the Full Static Site
 
-The build pipeline generates 2,500+ pages across 34 languages, including feed outputs, search indices, and sitemaps:
+The build pipeline generates the site in five languages, including feed outputs, search indices, and sitemaps:
 
 ```bash
 # Build the entire site to public/
