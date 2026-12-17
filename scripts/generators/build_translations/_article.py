@@ -295,11 +295,12 @@ def _build_fr_lead(description: str, takeaways: list[tuple[str, str]]) -> str:
 
 
 _BODY_FURNITURE_RE = re.compile(
-    r'<aside\s+class="(?:author-card|related-posts|post-lead|article-cta)\b[^"]*"[\s\S]*?</aside>'
+    r'<aside\s+class="(?:author-card|related-posts|post-lead|lead|article-cta)\b[^"]*"[\s\S]*?</aside>'
     r'|<p\s+class="post-reviewed"\b[^>]*>[\s\S]*?</p>',
     re.IGNORECASE,
 )
 
+_REPORT_ARTICLE_OPEN = '<article class="report-article">'
 _CRUMBS_NAV_RE = re.compile(r'<nav class="crumbs"[\s\S]*?</nav>')
 _EYEBROW_RE = re.compile(r'<p class="eyebrow"[\s\S]*?</p>')
 # Hero tag-chip strip + author/date/read-time meta bar. Injected inside
@@ -430,6 +431,10 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     # main body: built fresh in French (lead + body + author-card + reviewed + related).
     # body_md is passed so we can re-derive the takeaways from the FR H2s.
     fr_body = _french_body(body_html, description, lead_aside, related_aside, body_md=body_md)
+    # The report layout wraps the body in article.report-article, which the
+    # article spacing and type rules select on; keep it, as English has it.
+    if _REPORT_ARTICLE_OPEN in shell:
+        fr_body = f"{_REPORT_ARTICLE_OPEN}{fr_body}</article>"
 
     def replace_main(m: re.Match[str]) -> str:
         return m.group(1) + fr_body + m.group(3)

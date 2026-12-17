@@ -426,6 +426,37 @@ def test_render_translation_returns_none_without_en_shell():
     assert _article.render_translation("9999-01-01-no-such-article", fm, "Body.") is None
 
 
+REPORT_SHELL = (
+    '<!DOCTYPE html><html lang="en-GB"><head><title>T</title></head><body>'
+    '<main id="main" class="content ap-section"> <div class="wrap report-wrap">'
+    '<article class="report-article"><p>English body.</p></article></div></main>'
+    "</body></html>"
+)
+
+
+@pytest.mark.parametrize("wrapped", [True, False])
+def test_render_translation_keeps_the_report_article(tmp_path, monkeypatch, wrapped):
+    # The English report layout wraps the body in article.report-article, and
+    # the article spacing rules hang off it: a translation must keep it.
+    slug = "2026-01-01-report"
+    shell = (
+        REPORT_SHELL
+        if wrapped
+        else REPORT_SHELL.replace('<article class="report-article">', "").replace("</article>", "")
+    )
+    (tmp_path / slug).mkdir()
+    (tmp_path / slug / "index.html").write_text(shell, encoding="utf-8")
+    monkeypatch.setattr(st, "PUBLIC", tmp_path)
+    fm = {"title": "Titre", "description": "Description.", "date": "May 19, 2026"}
+    out = _article.render_translation(slug, fm, "Corps de l'article.")
+    assert out is not None
+    assert "English body." not in out
+    assert ('<article class="report-article">' in out) is wrapped
+    if wrapped:
+        start = out.index('<article class="report-article">')
+        assert out.index("Corps de l", start) < out.index("</article>", start)
+
+
 def test_render_one_lang_legacy_en_stem_and_unrenderable_post(tmp_path, monkeypatch):
     # A dated post whose stem is NOT in FR_TO_EN takes the legacy
     # EN-slug branch; render_translation returning None skips the page.
@@ -1018,3 +1049,17 @@ def test_insights_hub_is_localised_with_its_own_heading():
     cfg = st.STATIC_PAGES_FR["insights"]
     out = _pages._retitle_static_shell(shell, "insights", cfg, "https://x/fr/analyses/")
     assert "<h1>Analyses</h1>" in out
+
+
+def test_french_body_drops_a_legacy_lead_aside():
+    # Some translated sources still carry the old hand-written
+    # <aside class="lead"> summary; the page builds its own post-lead, so
+    # keeping the old one shows the summary twice.
+    body = (
+        '<aside class="lead" aria-label="En bref"><p>Ancien résumé.</p></aside>'
+        "<p>Corps.</p>"
+    )
+    out = _article._french_body(body, "Description.", "", "", body_md="")
+    assert "Ancien résumé" not in out
+    assert "<p>Corps.</p>" in out
+    assert out.count('class="post-lead"') == 1
