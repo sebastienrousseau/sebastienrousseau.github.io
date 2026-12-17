@@ -27,7 +27,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts" / "generators"))
+sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 
+import _site_nav
 from build_case_studies import _swap_into_shell, _unescape_head_metas
 from build_speaking import _esc, _rich
 
@@ -1832,56 +1834,15 @@ def _render_body(d: dict) -> str:
 
 
 def _nav(shell: str) -> str:
-    """Rebuild the primary nav as the site-wide 5-item dropdown structure (Fix 2.7).
-    Idempotent, and robust to a stale shell that still carries a different
-    nav (the regex consumes everything up to the </ul> that closes
-    ap-menu, i.e. the one directly followed by </nav>, so nested ap-sub
-    lists are handled).
+    """Rebuild the primary nav from the site-wide table in
+    ``scripts/lib/_site_nav.py``, so this page carries the same four menus
+    as every layout. Idempotent, and robust to a stale shell that still
+    carries a different nav (the regex consumes everything up to the </ul>
+    that closes ap-menu, i.e. the one directly followed by </nav>, so
+    nested ap-sub lists are handled).
     """
-    chev = (
-        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-        '<path d="M6 9l6 6 6-6"/></svg>'
-    )
-
-    def _toggle(item_id: str, label: str) -> str:
-        return (
-            '<button type="button" class="ap-sub-toggle" aria-expanded="false" '
-            f'aria-controls="sub-{item_id}" aria-label="Toggle {label} submenu">'
-            f"{chev}</button>"
-        )
-
-    items = (
-        '<li class="has-sub"><a href="/library/index.html">Insights</a>'
-        + _toggle("insights", "Insights")
-        + '<ul id="sub-insights" class="ap-sub">'
-        '<li><a href="/articles/index.html">Articles</a></li>'
-        '<li><a href="/research/index.html">Whitepapers &amp; Reports</a></li>'
-        '<li><a href="/case-studies/index.html">Case Studies</a></li>'
-        '<li><a href="/topics/index.html">Browse by Topic</a></li>'
-        "</ul></li>"
-        '<li class="has-sub"><a href="/suite/index.html">Open source</a>'
-        + _toggle("suite", "Open source")
-        + '<ul id="sub-suite" class="ap-sub">'
-        '<li><a href="/iso20022-mcp/index.html">ISO 20022 MCP Suite</a></li>'
-        '<li><a href="/iso20022-mcp-docs/index.html">Documentation</a></li>'
-        '<li><a href="/iso20022-mcp-reference/index.html">API Reference</a></li>'
-        '<li><a href="/iso20022-mcp-recipes/index.html">Integration Recipes</a></li>'
-        '<li><a href="/projects/index.html">Open Source Projects</a></li>'
-        "</ul></li>"
-        '<li class="has-sub"><a href="/speaking/index.html">Speaking</a>'
-        + _toggle("speaking", "Speaking")
-        + '<ul id="sub-speaking" class="ap-sub">'
-        '<li><a href="/speaking/index.html#spk-topics">Public Speaking</a></li>'
-        '<li><a href="/playlists/index.html">Playlists</a></li>'
-        "</ul></li>"
-        '<li class="has-sub"><a href="/about/index.html">About</a>'
-        + _toggle("about", "About")
-        + '<ul id="sub-about" class="ap-sub">'
-        '<li><a href="/about/index.html#main">Biography</a></li>'
-        '<li><a href="/trust/index.html">Trust &amp; Compliance</a></li>'
-        '<li><a href="/contact/index.html">Contact</a></li>'
-        "</ul></li>"
-    )
+    menu = _site_nav.render_menu(_site_nav.labels("en"))
+    items = menu.split('<ul class="ap-menu">', 1)[1].rsplit("</ul>", 1)[0]
     out, n = re.subn(
         r'(<ul class="ap-menu">)[\s\S]*?(</ul>)(?=\s*</nav>)',
         lambda m: m.group(1) + items + m.group(2),

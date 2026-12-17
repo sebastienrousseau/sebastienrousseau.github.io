@@ -127,59 +127,20 @@ def test_full_build_swaps_hub_metadata_in() -> None:
     assert "x-black.svg" not in out.split("</head>")[0]  # no share icon in head
 
 
-def test_full_build_nav_has_five_top_items_with_dropdowns() -> None:
+def test_full_build_nav_is_the_site_wide_menu() -> None:
     out = _run_build(_fake_shell())
     # Nav ends at the </ul> directly before </nav> (nested ap-sub lists).
-    nav = out.split('<ul class="ap-menu">', 1)[1].split("</ul></nav>", 1)[0]
-    # 4 top-level dropdown items inside ap-menu (+ Get in touch CTA in .ap-nav-right).
+    site = mcp._site_nav.render_menu(mcp._site_nav.labels("en"))
+    items = site.split('<ul class="ap-menu">', 1)[1].rsplit("</ul>", 1)[0]
+    after = out.split('<ul class="ap-menu">', 1)[1]
+    assert after.startswith(items + "</ul>")
+    nav = after[: len(items)]
+    # The four menus of every layout, none of the retired labels.
     assert nav.count('<li class="has-sub">') == 4
-    assert nav.count('class="ap-sub"') == 4
-    for label in (
-        "Insights",
-        "Open source",
-        "Speaking",
-        "About",
-    ):
-        assert f">{label}</a>" in nav
-    # Each dropdown carries a disclosure button wired to its panel id.
-    for item_id, label in (
-        ("insights", "Insights"),
-        ("suite", "Open source"),
-        ("speaking", "Speaking"),
-        ("about", "About"),
-    ):
-        assert (
-            f'<button type="button" class="ap-sub-toggle" aria-expanded="false" '
-            f'aria-controls="sub-{item_id}" aria-label="Toggle {label} submenu">'
-        ) in nav
-        assert f'<ul id="sub-{item_id}" class="ap-sub">' in nav
-    # Sub-items present with their canonical hrefs.
-    for href, label in (
-        ("/articles/index.html", "Articles"),
-        ("/research/index.html", "Whitepapers &amp; Reports"),
-        ("/case-studies/index.html", "Case Studies"),
-        ("/topics/index.html", "Browse by Topic"),
-        ("/iso20022-mcp/index.html", "ISO 20022 MCP Suite"),
-        ("/iso20022-mcp-docs/index.html", "Documentation"),
-        ("/iso20022-mcp-reference/index.html", "API Reference"),
-        ("/iso20022-mcp-recipes/index.html", "Integration Recipes"),
-        ("/projects/index.html", "Open Source Projects"),
-        ("/speaking/index.html#spk-topics", "Public Speaking"),
-        ("/playlists/index.html", "Playlists"),
-        ("/about/index.html#main", "Biography"),
-        ("/trust/index.html", "Trust &amp; Compliance"),
-        ("/contact/index.html", "Contact"),
-    ):
-        assert f'<li><a href="{href}">{label}</a></li>' in nav
+    for retired in ("Whitepapers", "Browse by Topic", "Toggle Speaking", "Trust &amp; Compliance"):
+        assert retired not in nav
     # No nav link points at the /papers/ redirect page.
     assert "/papers/" not in nav
-    # Ordering: Insights -> Open source -> Speaking -> About.
-    assert (
-        nav.index(">Insights</a>")
-        < nav.index(">Open source</a>")
-        < nav.index(">Speaking</a>")
-        < nav.index(">About</a>")
-    )
     # The postbuild pass marks the active sub-item on the final page.
     assert "aria-current" not in nav
 
