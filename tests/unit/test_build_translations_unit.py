@@ -219,7 +219,7 @@ def test_concise_submenu_labels_translate_with_or_without_main_fragment():
     html = (
         '<li><a href="/about/index.html">Biography</a></li>'
         '<li><a href="/about/index.html#main">Biography</a></li>'
-        '<li><a href="/case-studies/index.html">Case Studies</a></li>'
+        '<li><a href="/case-studies/index.html">Case studies</a></li>'
     )
     out = _chrome.translate_chrome(html)
     assert out.count(">Biographie</a>") == 2
@@ -240,6 +240,29 @@ def test_rewrite_static_links_variants():
     assert out.count("confidentialite") == 2  # /privacy/ + legacy /fr/privacy/
     assert 'href="/fr/articles/"' in out
     assert 'href="/fr/sujets/payments/"' in out
+
+
+def test_rewrite_static_links_keeps_a_fragment():
+    out = _chrome.rewrite_static_links('<a href="/insights/index.html#checklists">c</a>')
+    slug = st.STATIC_SLUG_FR["insights"]
+    assert f'href="/fr/{slug}/index.html#checklists"' in out
+
+
+def test_menu_pillar_links_move_into_the_locale_but_hreflang_stays():
+    html = (
+        '<a href="/categories/ai/index.html">a</a> <a href=/categories/infra/>b</a>'
+        '<link rel="alternate" hreflang="en" href="/categories/ai/">'
+    )
+    out = _chrome.rewrite_static_links(html)
+    assert 'href="/fr/categories/ai/index.html"' in out
+    assert 'href="/fr/categories/infra/"' in out
+    assert '<link rel="alternate" hreflang="en" href="/categories/ai/">' in out
+
+
+def test_menu_labels_translate_through_translate_chrome():
+    html = '<li class="has-sub"><a href="/insights/index.html">Insights</a></li>'
+    out = _chrome.translate_chrome(html)
+    assert f'<a href="/fr/{st.STATIC_SLUG_FR["insights"]}/index.html">Analyses</a>' in out
 
 
 def test_localize_feed_links_absolute_and_relative():
@@ -446,6 +469,11 @@ def test_french_lead_fallback_empty_and_nonempty():
 def test_collect_paragraph_skips_and_breaks_on_link_definitions():
     # Leading link-definition is skipped; one inside a paragraph ends it.
     lines = ["[1]: https://example.com", "Première phrase.", "[2]: https://example.org", "Suite."]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+
+
+def test_collect_paragraph_ends_at_a_list():
+    lines = ["- intro bullet", "Première phrase.", "- puce", "Suite."]
     assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
 
 
@@ -911,3 +939,33 @@ def test_offer_link_labels_translate_in_every_locale():
         assert "Explore the ISO 20022 libraries" not in result, language.code
         assert "See the post-quantum primitives" not in result, language.code
         assert "View the tooling" not in result, language.code
+
+
+def test_mcp_docs_link_the_glossary_in_every_active_locale():
+    import _lang_registry
+
+    en = (Path(__file__).resolve().parents[2] / "_posts" / "iso20022-mcp-docs.md").read_text()
+    assert '<a href="/glossary/index.html">glossary</a>' in en
+    for lang in _lang_registry.active():
+        if lang.code != "en":
+            body = _lang_registry.load_static_bodies(lang.code)["iso20022-mcp-docs"]
+            assert '<p class="docs-glossary">' in body, lang.code
+            assert '<a href="/glossary/index.html">' in body, lang.code
+
+
+def test_insights_hub_is_localised_with_its_own_heading():
+    import _lang_registry
+
+    for lang in _lang_registry.active():
+        if lang.code == "en":
+            continue
+        cfg = _lang_registry.load_static_pages(lang.code)["insights"]
+        assert 140 <= len(cfg["description"]) <= 160 or lang.code == "ja", lang.code
+        body = _lang_registry.load_static_bodies(lang.code)["insights"]
+        for anchor in ('id="checklists"', 'id="newsletter"', 'id="insights-newsletter-email"'):
+            assert anchor in body, (lang.code, anchor)
+        assert _lang_registry.load_slugs(lang.code)["static"]["insights"]
+    shell = '<section class="ap-hero"><h1>Insights</h1></section><p class="sub">x</p>'
+    cfg = st.STATIC_PAGES_FR["insights"]
+    out = _pages._retitle_static_shell(shell, "insights", cfg, "https://x/fr/analyses/")
+    assert "<h1>Analyses</h1>" in out

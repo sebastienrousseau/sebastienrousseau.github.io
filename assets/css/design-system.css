@@ -2423,3 +2423,52 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   .article-sigstore, .feat-card-body, .cite-popover, .reuse, .pull-quote) {
   max-width: var(--max);
 }
+
+/* Site chrome (scripts/lib/_site_nav.py, written into every layout by
+   scripts/generators/sync_site_chrome.py). The announcement bar sits above
+   the sticky header and scrolls away; its text starts on the header's
+   content edge, as the footer's does. */
+.ap-announce {
+  background: var(--bg-alt);
+  border-bottom: 1px solid var(--border);
+  padding-inline: var(--pad-x);
+}
+.ap-announce .wrap { max-width: var(--max); margin-inline: auto; }
+.ap-announce-link {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-2);
+  min-height: 44px; font-size: var(--fs-small); line-height: 1.35; color: var(--ink);
+}
+.ap-announce-link:hover .ap-announce-text, .ap-announce-link:focus-visible .ap-announce-text {
+  text-decoration: underline; text-underline-offset: 0.2em;
+}
+.ap-announce-badge { font-weight: 600; color: var(--accent); }
+[dir="rtl"] .ap-announce-link span[aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
+
+/* Dropdown extras: a rule before a group, and the Open source featured card. */
+.ap-menu .ap-sub .ap-sub-divider { border-top: 1px solid var(--border); margin-block-start: var(--space-1); padding-block-start: var(--space-1); }
+.ap-menu #sub-open-source { min-width: min(20rem, calc(100vw - 2 * var(--pad-x))); }
+.ap-menu .ap-sub .ap-feat {
+  display: grid; justify-items: start; gap: var(--space-1);
+  margin: 0 var(--space-2) var(--space-2); padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border); border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+}
+.ap-feat-badge { font-size: var(--fs-micro); font-weight: 600; letter-spacing: 0.04em; color: var(--accent); }
+.ap-nav .ap-menu .ap-sub a.ap-feat-title { min-height: 44px; padding: 0; font-weight: 600; color: var(--ink); opacity: 1; }
+.ap-feat-desc { font-size: var(--fs-small); line-height: 1.35; color: var(--ink-mute); white-space: normal; }
+.ap-feat-links { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.ap-nav .ap-menu .ap-sub .ap-feat-links a {
+  min-height: 44px; padding: 0 var(--space-3); border: 1px solid var(--border); border-radius: 999px;
+  font-size: var(--fs-small); background: var(--card);
+}
+@media (width < 80em) {
+  .ap-menu .ap-sub .ap-feat { justify-items: center; text-align: center; margin-inline: 0; }
+  .ap-feat-links { justify-content: center; }
+  .ap-menu .ap-sub .ap-sub-divider { border-top: 0; }
+}
+
+/* Footer: four menu columns, then the social row, then the legal row. */
+.ap-foot-social { display: flex; justify-content: flex-start; padding-block: var(--space-2); border-bottom: 1px solid var(--border); }
+.ap-foot .social svg { width: 18px; height: 18px; color: var(--ink-mute); }
+.ap-foot .social a:hover svg { color: var(--ink); }
+@media (width < 30em) { .ap-foot .cols { grid-template-columns: 1fr; } }

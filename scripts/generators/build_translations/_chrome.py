@@ -139,7 +139,7 @@ _STATIC_FR_PAGES = tuple(st.STATIC_SLUG_FR.keys())
 _STATIC_LINK_RE = re.compile(
     r'(href=)(["\']?)(?:https?://sebastienrousseau\.com)?/('
     + "|".join(re.escape(s) for s in _STATIC_FR_PAGES)
-    + r")(/(?:index\.html)?)?\2(?=[\s>])",
+    + r")(/(?:index\.html)?(?:#[A-Za-z0-9_-]+)?)?\2(?=[\s>])",
 )
 # Also catch links to ALREADY-FR slugs like /fr/privacy/ that should be /fr/confidentialite/
 _LEGACY_FR_LINK_RE = re.compile(
@@ -149,6 +149,12 @@ _LEGACY_FR_LINK_RE = re.compile(
 )
 _TOPIC_SUBPAGE_RE = re.compile(
     r'(href=)(["\']?)(?:https?://sebastienrousseau\.com)?/(?:fr/)?topics/([a-z0-9-]+)(/(?:index\.html)?)\2(?=[\s>])',
+)
+# The menu's pillar links. Every locale publishes /<lang>/categories/<pillar>/
+# (build_tag_landings), under the English "categories" segment. Root-relative
+# anchors only: a category page's hreflang <link> to the English page stays.
+_CATEGORY_LINK_RE = re.compile(
+    r'(<a\b[^>]*?\shref=)(["\']?)/categories/([a-z0-9-]+)(/(?:index\.html)?)\2(?=[\s>])',
 )
 
 
@@ -181,7 +187,9 @@ def rewrite_static_links(html: str) -> str:
     html = _STATIC_LINK_RE.sub(repl_top_level, html)
     html = _LEGACY_FR_LINK_RE.sub(repl_legacy_fr, html)
     html = _TOPIC_SUBPAGE_RE.sub(repl_topic_sub, html)
-    return html
+    return _CATEGORY_LINK_RE.sub(
+        lambda m: f'{m.group(1)}"/{st.LANG_CODE}/categories/{m.group(3)}{m.group(4)}"', html
+    )
 
 
 def localize_feed_links(html: str) -> str:

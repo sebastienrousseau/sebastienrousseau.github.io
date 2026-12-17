@@ -191,7 +191,7 @@ def test_shared_layout_navigation_uses_the_same_concise_labels() -> None:
         shell = path.read_text(encoding="utf-8")
         if 'id="sub-insights"' not in shell:
             continue
-        assert '<a href="/case-studies/index.html">Case Studies</a>' in shell, path
+        assert '<a href="/case-studies/index.html">Case studies</a>' in shell, path
         assert '<a href="/about/index.html">Biography</a>' in shell, path
         checked += 1
     assert checked > 0

@@ -70,22 +70,6 @@
       "aria-label=\"Startseite von Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
-      "<li><a href=\"/de/uber-mich/index.html\">Über mich</a></li>"
-    ],
-    [
-      "<li><a href=\"?/papers/index\\.html\"?>Papers</a></li>",
-      "<li><a href=\"/de/forschung/index.html\">Publikationen</a></li>"
-    ],
-    [
-      "<li><a href=\"?/topics/index\\.html\"?>Topics</a></li>",
-      "<li><a href=\"/de/themen/index.html\">Themen</a></li>"
-    ],
-    [
-      "<li><a href=\"?/projects/index\\.html\"?>Projects</a></li>",
-      "<li><a href=\"/de/projekte/index.html\">Projekte</a></li>"
-    ],
-    [
       "<li><a href=\"?/articles/index\\.html\"?>Articles</a></li>",
       "<li><a href=\"/de/artikel/index.html\">Artikel</a></li>"
     ],
@@ -106,36 +90,8 @@
       "aria-label=\"Nach oben\""
     ],
     [
-      "<h2 class=\"?ap-foot-title\"?>Writing</h2>",
-      "<h2 class=\"ap-foot-title\">Texte</h2>"
-    ],
-    [
-      "<h2 class=\"?ap-foot-title\"?>Work</h2>",
-      "<h2 class=\"ap-foot-title\">Arbeit</h2>"
-    ],
-    [
-      "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
-      "<h2 class=\"ap-foot-title\">Netzwerke</h2>"
-    ],
-    [
-      "<a href=\"?/about/index\\.html\"?>About</a>",
-      "<a href=\"/de/uber-mich/index.html\">Über mich</a>"
-    ],
-    [
       "<a href=\"?/made-with-static-site-generator/index\\.html\"?>Made with Static Site Generator</a>",
       "<a href=\"/de/erstellt-mit-static-site-generator/index.html\">Erstellt mit Static Site Generator</a>"
-    ],
-    [
-      "<a href=\"?/papers/index\\.html\"?>Papers</a>",
-      "<a href=\"/de/forschung/index.html\">Publikationen</a>"
-    ],
-    [
-      "<a href=\"?/tags/index\\.html\"?>Tags</a>",
-      "<a href=\"/de/etiketten/index.html\">Etiketten</a>"
-    ],
-    [
-      "<a href=\"?/projects/index\\.html\"?>Projects</a>",
-      "<a href=\"/de/projekte/index.html\">Projekte</a>"
     ],
     [
       "<a href=\"?/playlists/index\\.html\"?>Playlists</a>",
@@ -286,18 +242,6 @@
       "<a href=\"/de/fallstudien/index.html\">Fallstudien</a>"
     ],
     [
-      "<li><a href=\"?/research/index\\.html\"?>Research</a></li>",
-      "<li><a href=\"/de/forschung/index.html\">Forschung</a></li>"
-    ],
-    [
-      "<a href=\"?/speaking/index\\.html\"?>Speaking</a>",
-      "<a href=\"/de/speaking/index.html\">Vorträge</a>"
-    ],
-    [
-      "<a href=\"?/suite/index\\.html\"?>(?:Suite|Open source)</a>",
-      "<a href=\"/de/suite/index.html\">Suite</a>"
-    ],
-    [
       "<a href=\"?/research/index\\.html\"?>Research</a>",
       "<a href=\"/de/forschung/index.html\">Forschung</a>"
     ],
@@ -306,64 +250,8 @@
       "<li><a href=\"/iso20022-mcp-docs/index.html\">Dokumentation</a></li>"
     ],
     [
-      "<li><a href=\"?/iso20022-mcp-reference/index\\.html\"?>API Reference</a></li>",
-      "<li><a href=\"/iso20022-mcp-reference/index.html\">API-Referenz</a></li>"
-    ],
-    [
-      "<li><a href=\"?/iso20022-mcp-recipes/index\\.html\"?>Integration Recipes</a></li>",
-      "<li><a href=\"/iso20022-mcp-recipes/index.html\">Integrationsrezepte</a></li>"
-    ],
-    [
-      "<li><a href=\"?/trust/index\\.html\"?>Trust</a></li>",
-      "<li><a href=\"/trust/index.html\">Vertrauen</a></li>"
-    ],
-    [
-      "aria-label=\"Toggle About submenu\"",
-      "aria-label=\"Untermenü Über mich umschalten\""
-    ],
-    [
-      "aria-label=\"Toggle (?:Library|Insights) submenu\"",
-      "aria-label=\"Untermenü Bibliothek umschalten\""
-    ],
-    [
-      "aria-label=\"Toggle (?:Research|Speaking) submenu\"",
-      "aria-label=\"Untermenü Forschung umschalten\""
-    ],
-    [
-      "aria-label=\"Toggle (?:Suite|Open source) submenu\"",
-      "aria-label=\"Untermenü Suite umschalten\""
-    ],
-    [
-      "<li><a href=\"?/trust/index\\.html\"?>Trust (?:&amp;|&) Compliance</a></li>",
-      "<li><a href=\"/trust/index.html\">Vertrauen und Compliance</a></li>"
-    ],
-    [
-      "<li><a href=\"?/speaking/index\\.html\"?>Public Speaking</a></li>",
-      "<li><a href=\"/de/speaking/index.html\">Öffentliche Vorträge</a></li>"
-    ],
-    [
-      "<a href=\"?/articles/index\\.html\"?>Insights</a>",
-      "<a href=\"/de/artikel/index.html\">Analysen</a>"
-    ],
-    [
-      "<li><a href=\"?/topics/index\\.html\"?>Browse by Topic</a></li>",
-      "<li><a href=\"/de/themen/index.html\">Nach Thema stöbern</a></li>"
-    ],
-    [
-      "<li><a href=\"?/projects/index\\.html\"?>Open Source Projects</a></li>",
-      "<li><a href=\"/de/projekte/index.html\">Open-Source-Projekte</a></li>"
-    ],
-    [
       "<li><a href=\"?/playlists/index\\.html\"?>Playlists</a></li>",
       "<li><a href=\"/de/playlists/index.html\">Playlists</a></li>"
-    ],
-    [
-      "<li><a href=\"?/research/index\\.html\"?>Whitepapers (?:&amp;|&) Reports</a></li>",
-      "<li><a href=\"/de/forschung/index.html\">Whitepaper und Berichte</a></li>"
-    ],
-    [
-      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
-      "<li><a href=\"/de/fallstudien/index.html\">Fallstudien aus der Praxis</a></li>"
     ],
     [
       "aria-label=\"Share on X\"",

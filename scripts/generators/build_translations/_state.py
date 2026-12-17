@@ -20,6 +20,7 @@ import re
 from pathlib import Path
 
 import _lang_registry
+import _site_nav
 
 PUBLIC = Path("public")
 BASE = "https://sebastienrousseau.com"
@@ -71,6 +72,7 @@ def _is_current_rtl() -> bool:
 # replacement) pair — anchored to its HTML context so it can't match
 # the same English word inside article body content.
 CHROME_PATCHES: list[tuple[str, str]] = [
+    *_site_nav.chrome_patches("fr"),
     *_lang_registry.build_chrome_patches("fr"),
     *_lang_registry.load_chrome_patches_inline("fr"),
 ]
@@ -222,6 +224,7 @@ def bind_lang(code: str) -> None:
     STATIC_BODIES_FR = dict(_lang_registry.load_static_bodies(code))
     STATIC_BODY_PATCHES = list(_lang_registry.load_static_patches(code))
     CHROME_PATCHES = [
+        *_site_nav.chrome_patches(code),
         *_lang_registry.build_chrome_patches(code),
         *_lang_registry.load_chrome_patches_inline(code),
     ]

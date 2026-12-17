@@ -4719,6 +4719,55 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   .article-sigstore, .feat-card-body, .cite-popover, .reuse, .pull-quote) {
   max-width: var(--max);
 }
+
+/* Site chrome (scripts/lib/_site_nav.py, written into every layout by
+   scripts/generators/sync_site_chrome.py). The announcement bar sits above
+   the sticky header and scrolls away; its text starts on the header's
+   content edge, as the footer's does. */
+.ap-announce {
+  background: var(--bg-alt);
+  border-bottom: 1px solid var(--border);
+  padding-inline: var(--pad-x);
+}
+.ap-announce .wrap { max-width: var(--max); margin-inline: auto; }
+.ap-announce-link {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-2);
+  min-height: 44px; font-size: var(--fs-small); line-height: 1.35; color: var(--ink);
+}
+.ap-announce-link:hover .ap-announce-text, .ap-announce-link:focus-visible .ap-announce-text {
+  text-decoration: underline; text-underline-offset: 0.2em;
+}
+.ap-announce-badge { font-weight: 600; color: var(--accent); }
+[dir="rtl"] .ap-announce-link span[aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
+
+/* Dropdown extras: a rule before a group, and the Open source featured card. */
+.ap-menu .ap-sub .ap-sub-divider { border-top: 1px solid var(--border); margin-block-start: var(--space-1); padding-block-start: var(--space-1); }
+.ap-menu #sub-open-source { min-width: min(20rem, calc(100vw - 2 * var(--pad-x))); }
+.ap-menu .ap-sub .ap-feat {
+  display: grid; justify-items: start; gap: var(--space-1);
+  margin: 0 var(--space-2) var(--space-2); padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border); border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--card));
+}
+.ap-feat-badge { font-size: var(--fs-micro); font-weight: 600; letter-spacing: 0.04em; color: var(--accent); }
+.ap-nav .ap-menu .ap-sub a.ap-feat-title { min-height: 44px; padding: 0; font-weight: 600; color: var(--ink); opacity: 1; }
+.ap-feat-desc { font-size: var(--fs-small); line-height: 1.35; color: var(--ink-mute); white-space: normal; }
+.ap-feat-links { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.ap-nav .ap-menu .ap-sub .ap-feat-links a {
+  min-height: 44px; padding: 0 var(--space-3); border: 1px solid var(--border); border-radius: 999px;
+  font-size: var(--fs-small); background: var(--card);
+}
+@media (width < 80em) {
+  .ap-menu .ap-sub .ap-feat { justify-items: center; text-align: center; margin-inline: 0; }
+  .ap-feat-links { justify-content: center; }
+  .ap-menu .ap-sub .ap-sub-divider { border-top: 0; }
+}
+
+/* Footer: four menu columns, then the social row, then the legal row. */
+.ap-foot-social { display: flex; justify-content: flex-start; padding-block: var(--space-2); border-bottom: 1px solid var(--border); }
+.ap-foot .social svg { width: 18px; height: 18px; color: var(--ink-mute); }
+.ap-foot .social a:hover svg { color: var(--ink); }
+@media (width < 30em) { .ap-foot .cols { grid-template-columns: 1fr; } }
 /* ds:end */
     </style>
     <style>:root{--accent-page:rgb({{theme-color}});--accent-page-rgb:{{theme-color}}}</style>
@@ -4727,6 +4776,7 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
     <a class="skip skip-link" href="#main">Skip to main content</a>
     <div class="ap-progress" aria-hidden="true"></div>
 
+    <aside class="ap-announce" aria-label="Announcement"><div class="wrap"><a class="ap-announce-link" href="/iso20022-mcp/index.html"><span class="ap-announce-badge">New:</span> <span class="ap-announce-text">Explore the ISO 20022 MCP server</span> <span aria-hidden="true">→</span></a></div></aside>
     <header class="ap-nav" itemscope itemtype="http://schema.org/SiteNavigationElement">
       <input class="ap-toggle" id="ap-menu-toggle" type="checkbox" aria-label="Toggle navigation" />
       <div class="wrap">
@@ -4735,37 +4785,52 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
         </a>
         <nav aria-label="Primary navigation">
           <ul class="ap-menu">
-            <li class="has-sub"><a href="/articles/index.html">Insights</a>
+            <li class="has-sub"><a href="/topics/index.html">Topics</a>
+              <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-topics" aria-label="Toggle Topics submenu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+              <ul id="sub-topics" class="ap-sub">
+                <li><a href="/categories/ai/index.html">Applied AI</a></li>
+                <li><a href="/categories/payments/index.html">Payments &amp; money</a></li>
+                <li><a href="/categories/infra/index.html">Infrastructure &amp; cryptography</a></li>
+                <li><a href="/categories/policy/index.html">Policy &amp; resilience</a></li>
+                <li><a href="/categories/open-source/index.html">Open source</a></li>
+                <li><a href="/categories/leadership/index.html">Banking leadership</a></li>
+                <li><a href="/categories/culture/index.html">Culture &amp; society</a></li>
+                <li class="ap-sub-divider"><a href="/playlists/index.html">Playlists</a></li>
+                <li><a href="/topics/index.html">All topics</a></li>
+              </ul>
+            </li>
+            <li class="has-sub"><a href="/insights/index.html">Insights</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Toggle Insights submenu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
               <ul id="sub-insights" class="ap-sub">
                 <li><a href="/articles/index.html">Articles</a></li>
-                <li><a href="/research/index.html">Whitepapers &amp; Reports</a></li>
-                <li><a href="/case-studies/index.html">Case Studies</a></li>
-                <li><a href="/topics/index.html">Browse by Topic</a></li>
+                <li><a href="/research/index.html">Research</a></li>
+                <li><a href="/case-studies/index.html">Case studies</a></li>
+                <li><a href="/speaking/index.html">Talks</a></li>
+                <li><a href="/insights/index.html#checklists">Checklists</a></li>
+                <li><a href="/insights/index.html#newsletter">Newsletter</a></li>
               </ul>
             </li>
             <li class="has-sub"><a href="/suite/index.html">Open source</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Toggle Open source submenu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
               <ul id="sub-open-source" class="ap-sub">
-                <li><a href="/iso20022-mcp/index.html">ISO 20022 MCP Suite</a></li>
-                <li><a href="/iso20022-mcp-docs/index.html">Documentation</a></li>
-                <li><a href="/iso20022-mcp-reference/index.html">API Reference</a></li>
-                <li><a href="/iso20022-mcp-recipes/index.html">Integration Recipes</a></li>
-                <li><a href="/projects/index.html">Open Source Projects</a></li>
-              </ul>
-            </li>
-            <li class="has-sub"><a href="/speaking/index.html">Speaking</a>
-              <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Toggle Speaking submenu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
-              <ul id="sub-speaking" class="ap-sub">
-                <li><a href="/speaking/index.html">Public Speaking</a></li>
-                <li><a href="/playlists/index.html">Playlists</a></li>
+                <li class="ap-feat">
+                  <span class="ap-feat-badge">Featured</span>
+                  <a class="ap-feat-title" href="/iso20022-mcp/index.html">ISO 20022 MCP</a>
+                  <span class="ap-feat-desc">The open ISO 20022 layer for AI agents.</span>
+                  <span class="ap-feat-links"><a href="/iso20022-mcp-docs/index.html">Docs</a> <a href="/iso20022-mcp-reference/index.html">API</a></span>
+                </li>
+                <li><a href="/projects-payments/index.html">Payments</a></li>
+                <li><a href="/projects-post-quantum/index.html">Post-quantum</a></li>
+                <li><a href="/projects-developer-platform/index.html">Developer platform</a></li>
+                <li><a href="/trust/index.html">Trust</a></li>
+                <li><a href="/projects/index.html">All projects</a></li>
               </ul>
             </li>
             <li class="has-sub"><a href="/about/index.html">About</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Toggle About submenu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
               <ul id="sub-about" class="ap-sub">
                 <li><a href="/about/index.html">Biography</a></li>
-                <li><a href="/trust/index.html">Trust &amp; Compliance</a></li>
+                <li><a href="/glossary/index.html">Glossary</a></li>
                 <li><a href="/contact/index.html">Contact</a></li>
               </ul>
             </li>
@@ -4816,39 +4881,49 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
       <div class="wrap">
         <div class="cols">
           <div>
-            <h2 class="ap-foot-title">Sebastien Rousseau</h2>
+            <h2 class="ap-foot-title">Topics</h2>
             <ul>
-              <li><a href="/about/index.html">About</a></li>
-              <li><a href="/contact/index.html">Contact</a></li>
-              <li><a href="/speaking/index.html">Speaking</a></li>
+              <li><a href="/categories/ai/index.html">Applied AI</a></li>
+              <li><a href="/categories/payments/index.html">Payments &amp; money</a></li>
+              <li><a href="/categories/infra/index.html">Infrastructure &amp; cryptography</a></li>
+              <li><a href="/categories/policy/index.html">Policy &amp; resilience</a></li>
+              <li><a href="/categories/open-source/index.html">Open source</a></li>
+              <li><a href="/categories/leadership/index.html">Banking leadership</a></li>
+              <li><a href="/categories/culture/index.html">Culture &amp; society</a></li>
+              <li><a href="/playlists/index.html">Playlists</a></li>
+              <li><a href="/topics/index.html">All topics</a></li>
             </ul>
           </div>
           <div>
-            <h2 class="ap-foot-title">Writing</h2>
+            <h2 class="ap-foot-title">Insights</h2>
             <ul>
               <li><a href="/articles/index.html">Articles</a></li>
               <li><a href="/research/index.html">Research</a></li>
-              <li><a href="/papers/index.html">Papers</a></li>
-              <li><a href="/topics/index.html">Topics</a></li>
-              <li><a href="/tags/index.html">Tags</a></li>
-              <li><a href="/rss.xml">RSS</a></li>
+              <li><a href="/case-studies/index.html">Case studies</a></li>
+              <li><a href="/speaking/index.html">Talks</a></li>
+              <li><a href="/insights/index.html#checklists">Checklists</a></li>
+              <li><a href="/insights/index.html#newsletter">Newsletter</a></li>
             </ul>
           </div>
           <div>
-            <h2 class="ap-foot-title">Work</h2>
+            <h2 class="ap-foot-title">Open source</h2>
             <ul>
-              <li><a href="/projects/index.html">Projects</a></li><li><a href="/iso20022-mcp/index.html">ISO 20022</a></li>
+              <li><a href="/iso20022-mcp/index.html">ISO 20022 MCP</a></li>
+              <li><a href="/iso20022-mcp-docs/index.html">Docs</a></li>
+              <li><a href="/iso20022-mcp-reference/index.html">API</a></li>
+              <li><a href="/projects-payments/index.html">Payments</a></li>
+              <li><a href="/projects-post-quantum/index.html">Post-quantum</a></li>
+              <li><a href="/projects-developer-platform/index.html">Developer platform</a></li>
               <li><a href="/trust/index.html">Trust</a></li>
+              <li><a href="/projects/index.html">All projects</a></li>
             </ul>
           </div>
           <div>
-            <h2 class="ap-foot-title">Reach</h2>
+            <h2 class="ap-foot-title">About</h2>
             <ul>
-              <li><a href="https://x.com/wwdseb" target="_blank" rel="noopener noreferrer">Twitter / X</a></li>
-              <li><a href="https://www.linkedin.com/in/sebastienrousseau/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-              <li><a href="https://medium.com/@BankingOnQuantum" target="_blank" rel="noopener noreferrer">Medium</a></li>
-              <li><a href="https://www.youtube.com/@BankingOnQuantum" target="_blank" rel="noopener noreferrer">YouTube</a></li>
-              <li><a href="/playlists/index.html">Playlists</a></li>
+              <li><a href="/about/index.html">Biography</a></li>
+              <li><a href="/glossary/index.html">Glossary</a></li>
+              <li><a href="/contact/index.html">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -4861,14 +4936,17 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
             <button type="submit">Subscribe</button>
           </div>
         </form>
-        <div class="legal">
-          <span>{{copyright}}</span>
+        <div class="ap-foot-social">
           <nav class="social" aria-label="Social links">
             <a href="https://x.com/wwdseb" target="_blank" rel="noopener noreferrer" aria-label="Sebastien Rousseau on Twitter / X"><img src="{{cdn}}/common/images/buttons/x-black.svg" alt="Sebastien Rousseau on Twitter X" width="18" height="18" /></a>
             <a href="https://www.linkedin.com/in/sebastienrousseau/" target="_blank" rel="noopener noreferrer" aria-label="Sebastien Rousseau on LinkedIn"><img src="{{cdn}}/common/images/buttons/linkedin-black.svg" alt="Sebastien Rousseau on LinkedIn" width="18" height="18" /></a>
             <a href="https://medium.com/@BankingOnQuantum" target="_blank" rel="noopener noreferrer" aria-label="Sebastien Rousseau on Medium"><img src="{{cdn}}/common/images/buttons/medium-black.svg" alt="Sebastien Rousseau on Medium" width="18" height="18" /></a>
             <a href="https://www.youtube.com/@BankingOnQuantum" target="_blank" rel="noopener noreferrer" aria-label="Sebastien Rousseau on YouTube"><img src="{{cdn}}/common/images/buttons/youtube-black.svg" alt="Sebastien Rousseau on YouTube" width="18" height="18" /></a>
+            <a href="/rss.xml" aria-label="RSS feed"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="currentColor"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg></a>
           </nav>
+        </div>
+        <div class="legal">
+          <span>{{copyright}}</span>
           <p class="ap-foot-disclosure">Personal site. Views are my own and do not represent HSBC. <a href="/editorial/index.html#conflicts">Disclosure policy</a></p>
           <p>
             <a href="/editorial/index.html">Editorial policy</a> ·

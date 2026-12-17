@@ -1288,7 +1288,7 @@ window.__srEmitTrack = emitTrack;
 
 // ---------------------------------------------------------------------------
 // Primary-nav submenu disclosure — drives the per-item .ap-sub-toggle
-// buttons (About / Library / Research / Suite Overview). Progressive
+// buttons (Topics / Insights / Open source / About). Progressive
 // enhancement on top of the CSS-only fallback:
 //   - With JS off, html has no .has-js class, so the stylesheet's
 //     :hover / :focus-within rules open the panels on their own.
