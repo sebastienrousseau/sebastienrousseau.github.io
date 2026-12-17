@@ -77,10 +77,17 @@ def test_main_noindexes_the_unindexed_locale(tmp_path: Path, monkeypatch, capsys
     assert "hreflang" not in de
     en = (public / "index.html").read_text(encoding="utf-8")
     assert "noindex" not in en
-    sitemap = (public / "sitemap.xml").read_text(encoding="utf-8")
+    index = (public / "sitemap.xml").read_text(encoding="utf-8")
+    assert f"<loc>{SITE}/sitemaps/en-pages.xml</loc>" in index
+    assert "de-pages" not in index
+    assert not (public / "sitemaps" / "de-pages.xml").exists()
+    sitemap = (public / "sitemaps" / "en-pages.xml").read_text(encoding="utf-8")
     assert f"<loc>{SITE}/</loc>" in sitemap
     assert f"{SITE}/de/" not in sitemap
+    assert out.rstrip().endswith("1 child sitemap(s) in the sitemap index")
 
-    # Idempotent: a second run sets nothing new.
+    # Idempotent: a second run sets nothing new and rewrites the same index.
     assert finalize_seo.main(public) == 0
     assert capsys.readouterr().out.startswith("finalize_seo: 0 page(s) set noindex")
+    assert (public / "sitemap.xml").read_text(encoding="utf-8") == index
+    assert (public / "sitemaps" / "en-pages.xml").read_text(encoding="utf-8") == sitemap

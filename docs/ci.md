@@ -116,7 +116,7 @@ The language key in the page schema must match the page language, and each page 
 
 ### 10: `test_sitemap_completeness`
 
-Each page must be present in the main sitemap XML file so that search engines can index the whole site structure.
+Each page must be present in the main sitemap so that search engines can index the whole site structure. `sitemap.xml` is a sitemap index; the gate follows it into its children under `sitemaps/` (one per indexed language and content type). `test_sitemap_indexable` reads the same children and fails on a child named for a locale outside `_data/seo/locale-indexing.json`.
 
 ### 11: `test_lang_no_leakage`
 

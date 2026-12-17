@@ -22,6 +22,7 @@
 
 import { existsSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
+import { sitemapPaths } from './sitemap-paths.mjs';
 
 const PATHS = [
   '/',
@@ -609,11 +610,11 @@ async function main() {
   const requestedPaths = arg('paths', '');
   let paths = requestedPaths ? requestedPaths.split(',') : PATHS;
   if (process.argv.includes('--all')) {
-    const response = await fetch(`${base}/sitemap.xml`);
-    if (!response.ok) throw new Error(`Cannot load sitemap: ${response.status}`);
-    const sitemap = await response.text();
-    const mappedPaths = [...sitemap.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/g)]
-      .map((match) => new URL(match[1].trim()).pathname);
+    const mappedPaths = await sitemapPaths(async (pathname) => {
+      const response = await fetch(`${base}${pathname}`);
+      if (!response.ok) throw new Error(`Cannot load sitemap ${pathname}: ${response.status}`);
+      return response.text();
+    });
     if (!mappedPaths.length) throw new Error('Sitemap contains no pages');
     paths = [...new Set([...PATHS, ...mappedPaths])];
   }

@@ -141,3 +141,56 @@ def test_atom_entry_link_is_checked_for_taint_and_scheme(tmp_path) -> None:
     errors, warnings = vj.validate_feed(p)
     assert any("entry[0] <link>[0] href contains dev artefact" in e for e in errors)
     assert any("entry[0] <link>[0] href uses http://" in w for w in warnings)
+
+
+def _index(tmp_path: Path, entries: str) -> Path:
+    p = tmp_path / "sitemap.xml"
+    p.write_text(f'<?xml version="1.0"?><sitemapindex xmlns="{SM}">{entries}</sitemapindex>')
+    return p
+
+
+def test_sitemap_index_clean(tmp_path) -> None:
+    p = _index(
+        tmp_path,
+        "<sitemap><loc>https://example.org/sitemaps/en-pages.xml</loc>"
+        "<lastmod>2026-12-09</lastmod></sitemap>"
+        "<sitemap><loc>https://example.org/news-sitemap.xml</loc></sitemap>",
+    )
+    assert vj.validate_feed(p) == ([], [])
+
+
+def test_sitemap_index_problems(tmp_path) -> None:
+    errors, _ = vj.validate_feed(_index(tmp_path, ""))
+    assert errors == ["sitemapindex: no <sitemap> entries"]
+    p = _index(
+        tmp_path,
+        "<sitemap><loc>/sitemaps/en-pages.xml</loc><lastmod>yesterday</lastmod></sitemap>",
+    )
+    errors, warnings = vj.validate_feed(p)
+    assert errors == [
+        "sitemapindex: sitemap[0] <loc> is not an absolute URL: '/sitemaps/en-pages.xml'"
+    ]
+    assert warnings == ["sitemapindex: sitemap[0] <lastmod> not ISO 8601: 'yesterday'"]
+
+
+def test_sitemap_index_entry_limit(tmp_path, monkeypatch) -> None:
+    entry = ET.Element(f"{{{SM}}}sitemap")
+    ET.SubElement(entry, f"{{{SM}}}loc").text = "https://example.org/s.xml"
+    root = SimpleNamespace(findall=lambda _tag: [entry] * 50001)
+    errors: list[str] = []
+    vj._validate_sitemap_index(root, tmp_path, errors, [])
+    assert errors == ["sitemapindex: 50001 entries exceeds Google's 50,000 limit"]
+
+
+def test_main_validates_the_index_children(monkeypatch, tmp_path, capsys) -> None:
+    base = tmp_path / "site"
+    (base / "sitemaps").mkdir(parents=True)
+    _index(base, "<sitemap><loc>https://example.org/sitemaps/en-pages.xml</loc></sitemap>")
+    (base / "sitemaps" / "en-pages.xml").write_text(
+        f'<urlset xmlns="{SM}"><url><loc>/relative/</loc></url></urlset>', encoding="utf-8"
+    )
+    monkeypatch.setattr(sys, "argv", ["validate_jsonld.py", "--base-dir", str(base), "-j", "1"])
+    assert vj.main() == 1
+    out = capsys.readouterr().out
+    assert "ERROR  sitemaps/en-pages.xml: sitemap: url[0] <loc> is not an absolute URL" in out
+    assert "2 XML feeds, 1 with errors" in out
