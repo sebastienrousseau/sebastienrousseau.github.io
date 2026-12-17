@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Penetapan, bukan penilaian mandiri.</strong> Otoritas yang berwenang mengidentifikasi entitas mana yang wajib melakukan TLPT, berdasarkan kepentingan sistemik, ukuran, dan profil risiko TIK. Usaha mikro dikecualikan. Anda tidak mendaftar sendiri, dan tidak bisa diam-diam menarik diri.</li>
   <li><strong>Pasar pemasok adalah kendalanya.</strong> Pasal 27 menetapkan persyaratan akreditasi atau kode etik formal, laporan jaminan independen, serta asuransi tanggung gugat profesional yang mencakup pelanggaran perilaku dan kelalaian. Kolamnya kecil, dan setiap entitas yang ditetapkan di seluruh Uni Eropa berada pada jam tiga tahunan yang sama.</li>
-  <li><strong>Tim merah internal tidak bisa memikul program ini.</strong> Mereka diizinkan untuk paling banyak dua dari setiap tiga pengujian, tunduk pada persetujuan pengawas dan pengendalian benturan kepentingan — dan intelijen ancaman tetap harus datang dari luar institusi.</li>
+  <li><strong>Tim merah internal tidak bisa memikul program ini.</strong> Mereka diizinkan untuk paling banyak dua dari setiap tiga pengujian, tunduk pada persetujuan pengawas dan pengendalian benturan kepentingan: dan intelijen ancaman tetap harus datang dari luar institusi.</li>
   <li><strong>Fungsi kritis yang Anda alihdayakan masuk cakupan pengujian.</strong> Bila fungsi kritis atau penting bergantung pada penyedia pihak ketiga TIK, penyedia itu dapat ditarik ke dalam pengujian. Kontraknya harus mengizinkan hal tersebut sebelum pembicaraan penetapan cakupan, bukan sesudahnya.</li>
 </ul>
 <p class="post-lead-related"><strong>Bacaan terkait:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Indeks Ketahanan Perbankan pada 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, EU AI Act, dan Kedaulatan Data</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Ringkasan Eksekutif**
 >
 > - **Rezim ini kini terperinci, bukan sekadar sketsa.** Commission Delegated Regulation (EU) 2025/1190, yang terbit di Official Journal pada 18 Juni 2025, melengkapi Pasal 26 DORA dengan standar teknis regulatoris yang mencakup cakupan pengujian, metodologi, hasil, penggunaan penyedia pengujian internal, dan kerja sama pengawasan termasuk pengakuan timbal balik antar Negara Anggota.
-> - **TIBER-EU adalah fondasinya.** Rezim ini dibangun di atas kerangka Eropa untuk red-teaming etis berbasis intelijen ancaman, sehingga institusi yang berpengalaman dengan TIBER tidak memulai dari nol — tetapi partisipasi TIBER bersifat sukarela dan yang ini tidak.
+> - **TIBER-EU adalah fondasinya.** Rezim ini dibangun di atas kerangka Eropa untuk red-teaming etis berbasis intelijen ancaman, sehingga institusi yang berpengalaman dengan TIBER tidak memulai dari nol: tetapi partisipasi TIBER bersifat sukarela dan yang ini tidak.
 > - **Tiga tahun adalah batas bawah, bukan rencana.** Entitas yang ditetapkan menguji sekurang-kurangnya setiap tiga tahun pada seluruh fungsi kritis, dan otoritas yang berwenang dapat menaikkan atau menurunkan frekuensi itu berdasarkan profil risiko entitas.
-> - **Pengujian hanya separuh dari hasil kerja.** TLPT menghasilkan bukti bagi pengawas. Artefaknya — dasar penetapan cakupan pengujian, intelijen ancaman, narasi serangan, perbaikan dan pengujian ulang — adalah keluaran yang menentukan, dan semuanya harus dibangun selama latihan berlangsung, bukan dirangkai belakangan.
+> - **Pengujian hanya separuh dari hasil kerja.** TLPT menghasilkan bukti bagi pengawas. Artefaknya (dasar penetapan cakupan pengujian, intelijen ancaman, narasi serangan, perbaikan dan pengujian ulang) adalah keluaran yang menentukan, dan semuanya harus dibangun selama latihan berlangsung, bukan dirangkai belakangan.
 
 ## Apa yang Benar-Benar Berubah Ketika Sebuah Pengujian Menjadi TLPT
 
@@ -158,9 +158,9 @@ Institusi yang memperlakukan pengadaan penyedia pengujian sebagai pengadaan ruti
 
 Bank dengan kapabilitas ofensif yang matang wajar bertanya apakah tim internal bisa menyerap beban ini. Sebagian bisa.
 
-Penyedia pengujian internal diizinkan, tunduk pada persetujuan pengawas, kecukupan sumber daya, dan pengelolaan benturan kepentingan — tetapi dengan dua batas keras. Penyedia pengujian eksternal harus dikontrak setiap tiga pengujian, sehingga tim internal paling banyak menangani dua dari tiga siklus. Dan penyedia intelijen ancaman harus berasal dari luar institusi **pada setiap pengujian**, termasuk pengujian yang dijalankan tim internal.
+Penyedia pengujian internal diizinkan, tunduk pada persetujuan pengawas, kecukupan sumber daya, dan pengelolaan benturan kepentingan: tetapi dengan dua batas keras. Penyedia pengujian eksternal harus dikontrak setiap tiga pengujian, sehingga tim internal paling banyak menangani dua dari tiga siklus. Dan penyedia intelijen ancaman harus berasal dari luar institusi **pada setiap pengujian**, termasuk pengujian yang dijalankan tim internal.
 
-Aturan kedua itu yang lebih menarik, karena persoalannya bukan kapabilitas. Fungsi intelijen internal tahu kesimpulan mana yang akan merepotkan. Mewajibkan intelijen datang dari luar adalah pertahanan struktural terhadap tim merah yang diam-diam menguji hal-hal yang memang sudah nyaman diuji oleh organisasi — mode kegagalan yang membuat sebuah latihan terasa menenangkan alih-alih memberi informasi.
+Aturan kedua itu yang lebih menarik, karena persoalannya bukan kapabilitas. Fungsi intelijen internal tahu kesimpulan mana yang akan merepotkan. Mewajibkan intelijen datang dari luar adalah pertahanan struktural terhadap tim merah yang diam-diam menguji hal-hal yang memang sudah nyaman diuji oleh organisasi: mode kegagalan yang membuat sebuah latihan terasa menenangkan alih-alih memberi informasi.
 
 Konsekuensi perencanaan praktisnya: bangun kapabilitas internal untuk siklus yang bisa dilayaninya, tetapi perlakukan intelijen eksternal sebagai pos anggaran permanen, bukan pos berkala.
 
@@ -172,7 +172,7 @@ Bagi bank wholesale, itu bukan catatan kaki. Fungsi kritis di pembayaran, kustod
 
 1. **Apakah kontrak mengizinkannya?** Klausul hak menguji yang ditulis untuk asesmen konvensional sering tidak membayangkan tim merah berbasis intelijen yang beroperasi terhadap sistem produksi tanpa staf operasional penyedia diberi tahu sebelumnya.
 2. **Siapa menanggung risiko jika pengujian menimbulkan insiden?** Antara bank, penyedia pengujian, dan penyedia layanan, hal ini perlu diselesaikan secara tertulis sebelum penetapan cakupan, bukan dinegosiasikan di bawah tekanan waktu setelah jendela pengujian dipesan.
-3. **Mampukah penyedia melayani semua pihak sekaligus?** Penyedia terkonsentrasi yang melayani banyak entitas yang ditetapkan menghadapi permintaan tersinkronisasi yang sama seperti pasar penyedia pengujian — dan ia tidak berkewajiban mendahulukan Anda.
+3. **Mampukah penyedia melayani semua pihak sekaligus?** Penyedia terkonsentrasi yang melayani banyak entitas yang ditetapkan menghadapi permintaan tersinkronisasi yang sama seperti pasar penyedia pengujian: dan ia tidak berkewajiban mendahulukan Anda.
 
 Pekerjaan klausul punya tenggat persiapan yang lebih panjang daripada pengujiannya. Tempatnya di templat perpanjangan kontrak sekarang juga, dengan alasan dan logika yang sama seperti hak akses pengawas lainnya.
 
@@ -191,7 +191,7 @@ Tiga komitmen membedakan latihan yang menghasilkan bukti dari latihan yang mengh
 ## Buku Panduan Operasional
 
 1. **Tetapkan apakah Anda memperkirakan akan ditunjuk, lalu rencanakan seolah-olah memang ditunjuk.** Tenggat pengadaan cukup panjang sehingga menunggu pemberitahuan formal adalah pilihan yang mahal.
-2. **Masukkan pengadaan penyedia pengujian ke rencana tiga tahunan ke depan, bukan jadwal proyek.** Kualifikasikan sebuah panel terhadap ketentuan Pasal 27 — akreditasi atau kepatuhan kode etik, laporan jaminan, perlindungan tanggung gugat — jauh sebelum jendela waktu dibutuhkan.
+2. **Masukkan pengadaan penyedia pengujian ke rencana tiga tahunan ke depan, bukan jadwal proyek.** Kualifikasikan sebuah panel terhadap ketentuan Pasal 27 (akreditasi atau kepatuhan kode etik, laporan jaminan, perlindungan tanggung gugat) jauh sebelum jendela waktu dibutuhkan.
 3. **Kontrak intelijen ancaman eksternal sebagai perikatan permanen.** Ia diwajibkan pada setiap siklus terlepas dari siapa yang melaksanakan pengujian, jadi ini bukan biaya variabel.
 4. **Perbaiki klausul pihak ketiga pada kuartal ini.** Hak menguji, kewajiban ikut serta, alokasi risiko insiden. Ini punya tenggat persiapan terpanjang di antara semua hal di sini dan bukan tugas rekayasa.
 5. **Tingkatkan kedetailan telemetri deteksi sebelum latihan pertama.** Paket bukti hanya sebaik apa yang terekam saat tim merah beroperasi.
@@ -202,7 +202,7 @@ Institusi yang akan menangani ini dengan tenang bukanlah yang punya tim merah in
 ## Pertanyaan yang Sering Diajukan
 
 **Apakah setiap entitas yang diatur DORA wajib melakukan TLPT?**  
-Tidak. Otoritas yang berwenang mengidentifikasi entitas yang wajib melaksanakannya, berdasarkan kepentingan sistemik, ukuran, dan profil risiko TIK, dan usaha mikro dikecualikan. Entitas yang tidak ditetapkan tetap tunduk pada persyaratan pengujian ketahanan operasional digital umum DORA — ekspektasinya tidak hilang, hanya rezim formalnya yang tidak berlaku.
+Tidak. Otoritas yang berwenang mengidentifikasi entitas yang wajib melaksanakannya, berdasarkan kepentingan sistemik, ukuran, dan profil risiko TIK, dan usaha mikro dikecualikan. Entitas yang tidak ditetapkan tetap tunduk pada persyaratan pengujian ketahanan operasional digital umum DORA: ekspektasinya tidak hilang, hanya rezim formalnya yang tidak berlaku.
 
 **Seberapa sering entitas yang ditetapkan harus menguji?**  
 Sekurang-kurangnya setiap tiga tahun, mencakup fungsi kritis atau penting. Otoritas yang berwenang dapat mewajibkan frekuensi yang lebih tinggi atau lebih rendah bergantung pada profil risiko dan keadaan operasional entitas.
@@ -211,7 +211,7 @@ Sekurang-kurangnya setiap tiga tahun, mencakup fungsi kritis atau penting. Otori
 Untuk paling banyak dua dari setiap tiga pengujian, tunduk pada persetujuan pengawas, kecukupan sumber daya, dan pengelolaan benturan kepentingan; penyedia pengujian eksternal harus dikontrak setiap pengujian ketiga. Terpisah dari itu, dan pada setiap siklus, penyedia intelijen ancaman harus berasal dari luar institusi.
 
 **Apakah penyedia alih daya kami harus ikut serta?**  
-Mereka dapat diwajibkan ikut. Bila fungsi kritis atau penting bergantung pada penyedia pihak ketiga TIK, sistem penyedia tersebut dapat masuk cakupan pengujian dan penyedia itu dapat diwajibkan ikut serta — karena itulah hak menguji dan alokasi risiko insiden perlu diselesaikan secara kontraktual sejak awal.
+Mereka dapat diwajibkan ikut. Bila fungsi kritis atau penting bergantung pada penyedia pihak ketiga TIK, sistem penyedia tersebut dapat masuk cakupan pengujian dan penyedia itu dapat diwajibkan ikut serta: karena itulah hak menguji dan alokasi risiko insiden perlu diselesaikan secara kontraktual sejak awal.
 
 **Kami sudah menjalankan latihan TIBER-EU. Apakah kami sudah patuh?**  
 Posisi Anda baik, karena rezim ini dibangun di atas kerangka yang sama, tetapi keduanya tidak setara. Partisipasi TIBER bersifat sukarela; kewajiban DORA diawasi, membawa siklus yang diwajibkan, dan disertai ketentuan penyedia pengujian yang spesifik serta pengaturan pengakuan lintas batas yang ditetapkan dalam standar teknis regulatoris.

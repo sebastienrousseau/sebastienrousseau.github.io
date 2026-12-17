@@ -1,5 +1,5 @@
 {
-  "_comment": "EN → PL slug map. ASCII-only, lowercase, hyphenated. Idiomatic, not transliterated. Article slugs preserve the YYYY-MM-DD date prefix for chronological sorting. Slug IS the URL forever — any change here breaks live links. Coordinate any edit with a 301 in Cloudflare.",
+  "_comment": "EN → PL slug map. ASCII-only, lowercase, hyphenated. Idiomatic, not transliterated. Article slugs preserve the YYYY-MM-DD date prefix for chronological sorting. Slug IS the URL forever: any change here breaks live links. Coordinate any edit with a 301 in Cloudflare.",
   "static": {
     "about": "o-mnie",
     "papers": "publikacje",

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Angajat de birou cu asistent vocal și laptop — simbolizând mesajele structurate, citibile de mașini, de plăți interbancare pe care le face programabile automatizarea pacs.008"
+banner_alt: "Angajat de birou cu asistent vocal și laptop: simbolizând mesajele structurate, citibile de mașini, de plăți interbancare pe care le face programabile automatizarea pacs.008"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008 este o bibliotecă Python open-source care automatizează generarea și validarea mesajelor ISO 20022 pacs.008 de transfer credit client FI-to-FI — adrese structurate, împachetare BAH head.001, sume de control BIC/LEI/IBAN, trasare UETR OpenTelemetry — construită pentru schimbarea SWIFT din noiembrie 2026."
+description: "pacs008 este o bibliotecă Python open-source care automatizează generarea și validarea mesajelor ISO 20022 pacs.008 de transfer credit client FI-to-FI: adrese structurate, împachetare BAH head.001, sume de control BIC/LEI/IBAN, trasare UETR OpenTelemetry: construită pentru schimbarea SWIFT din noiembrie 2026."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Automatizarea pacs.008 pentru era ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 este un set de instrumente Python open-source care face programabile mesajele ISO 20022 pacs.008 de transfer credit client FI-to-FI — adrese structurate, validare, rutare, cârlige de conformitate și termenul limită SWIFT din noiembrie 2026 încorporate ca valori implicite."
+excerpt: "pacs008 este un set de instrumente Python open-source care face programabile mesajele ISO 20022 pacs.008 de transfer credit client FI-to-FI: adrese structurate, validare, rutare, cârlige de conformitate și termenul limită SWIFT din noiembrie 2026 încorporate ca valori implicite."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Punte între datele financiare moștenite și mesageria interbancară structurată, printr-o conductă Python auditabilă, validată prin schemă.
 
-Punctul de referință open-source pentru acest articol este [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — bibliotecă Python open-source"). Depozitul este poziționat ca o bibliotecă Python pentru automatizarea mesajelor XML ISO 20022 pacs.008 de transfer credit client FI-to-FI.
+Punctul de referință open-source pentru acest articol este [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: bibliotecă Python open-source"). Depozitul este poziționat ca o bibliotecă Python pentru automatizarea mesajelor XML ISO 20022 pacs.008 de transfer credit client FI-to-FI.
 
 ## De ce contează acest proiect open-source în 2026
 
@@ -147,7 +147,7 @@ explicit, în loc să rămână implicite în cod.
 patrimoniilor de plăți, este să generezi mesajul și abia apoi să îl verifici,
 pentru că așa este croit procesul de revizuire: se produce un fișier, cineva îl
 inspectează, excepțiile ajung într-o coadă. Ordinea aceasta garantează că
-defectele apar în punctul cu cel mai mic efect de pârghie — după ce munca de
+defectele apar în punctul cu cel mai mic efect de pârghie: după ce munca de
 asamblare a mesajului este deja făcută și, adesea, după ce mesajul a părăsit
 instituția. A valida întâi înseamnă că o adresă neconformă sau un IBAN malformat
 devine o eroare de build, nu o respingere în rețea.
@@ -166,7 +166,7 @@ care așteaptă să îl contrazică.
 
 **Țintește integrarea continuă, nu un pas de revizuire.** Un validator pe care
 cineva trebuie să își amintească să îl ruleze este un validator care încetează să
-mai fie rulat sub presiunea termenelor — exact atunci când contează cel mai mult.
+mai fie rulat sub presiunea termenelor: exact atunci când contează cel mai mult.
 
 Ceea ce biblioteca nu face în mod deliberat este la fel de deliberat. Este un set
 de instrumente pentru stratul de mesaje. Nu înlocuiește un motor de plăți, un
@@ -210,7 +210,7 @@ Prin folosirea unei biblioteci Python open-source, instituțiile obțin avantaje
 
 ## Proiectarea unei conducte interbancare delimitate
 
-O vulnerabilitate majoră în compensarea interbancară este „generarea de loturi necontrolată" — generarea de fișiere fără o buclă de verificare clară, delimitată. pacs008 este proiectat să funcționeze ca motor central de validare în interiorul unei conducte tranzacționale strict controlate, în mai multe etape.
+O vulnerabilitate majoră în compensarea interbancară este „generarea de loturi necontrolată": generarea de fișiere fără o buclă de verificare clară, delimitată. pacs008 este proiectat să funcționeze ca motor central de validare în interiorul unei conducte tranzacționale strict controlate, în mai multe etape.
 
 Fluxul operațional de mai jos arată cum datele tranzacționale brute trec prin conducta pacs008 pentru a genera un fișier pacs.008 securizat criptografic, conform cu schema, împachetat într-un plic BAH:
 
@@ -305,7 +305,7 @@ pacs008 este livrat cu validatoare integrate pentru Bank Identifier Codes (BIC) 
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Plăți en gros globale în 2026: ISO 20022, reînnoirea RTGS și economia interoperabilității" tabindex="-1"><img alt="Harta arhitecturii globale a plăților en gros pentru 2026 arătând ISO 20022, reînnoirea RTGS, coridoarele transfrontaliere, ferestrele de lichiditate și pilotările de decontare DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Plăți en gros globale în 2026: ISO 20022, reînnoirea RTGS și economia interoperabilității</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI ca sistem de operare al plăților: fraudă, rutare, reziliență și conformitate în 2026" tabindex="-1"><img alt="Diagrama sistemului de operare AI pentru plăți arătând scorarea fraudei, rutarea multi-rețea, prognoza lichidității, datele ISO 20022, screening-ul de conformitate și repararea excepțiilor" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI ca sistem de operare al plăților: fraudă, rutare, reziliență și conformitate în 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Termenul limită pacs.008 pentru adresa structurată din noiembrie 2026: o perspectivă de șase luni" tabindex="-1"><img alt="Diagrama adresei structurate ISO 20022 pacs.008 — câmpuri de mesaj pentru plăți transfrontaliere cu TwnNm și Ctry evidențiate" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Termenul limită pacs.008 pentru adresa structurată din noiembrie 2026: o perspectivă de șase luni</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Termenul limită pacs.008 pentru adresa structurată din noiembrie 2026: o perspectivă de șase luni" tabindex="-1"><img alt="Diagrama adresei structurate ISO 20022 pacs.008: câmpuri de mesaj pentru plăți transfrontaliere cu TwnNm și Ctry evidențiate" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Termenul limită pacs.008 pentru adresa structurată din noiembrie 2026: o perspectivă de șase luni</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

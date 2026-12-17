@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Bố cục biên tập nhìn từ trên cao của Miguel Sousa gợi ý các hệ thống lồng vào nhau — phong cách hình ảnh được chọn cho góc nhìn bảng điều khiển cấp hội đồng về Chỉ số Hạ tầng Ngân hàng 2026"
+banner_alt: "Bố cục biên tập nhìn từ trên cao của Miguel Sousa gợi ý các hệ thống lồng vào nhau: phong cách hình ảnh được chọn cho góc nhìn bảng điều khiển cấp hội đồng về Chỉ số Hạ tầng Ngân hàng 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Cảm ơn quý vị đã đọc!"
-excerpt: "Hạ tầng ngân hàng năm 2026 đã đến điểm cần một chỉ số, không phải thêm một danh sách xu hướng. Một khung đo lường lấy cảm hứng từ Stanford AI Index để đánh giá mức độ sẵn sàng của ngân hàng về agentic AI, an ninh kháng lượng tử, khả năng phục hồi cloud-native và thanh toán bán buôn — đo lường như một mô hình vận hành duy nhất."
+excerpt: "Hạ tầng ngân hàng năm 2026 đã đến điểm cần một chỉ số, không phải thêm một danh sách xu hướng. Một khung đo lường lấy cảm hứng từ Stanford AI Index để đánh giá mức độ sẵn sàng của ngân hàng về agentic AI, an ninh kháng lượng tử, khả năng phục hồi cloud-native và thanh toán bán buôn: đo lường như một mô hình vận hành duy nhất."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-  <p class="post-lead-tldr"><strong>Bài viết này về điều gì:</strong> Một khung kiểu Stanford AI Index để đo lường mức độ sẵn sàng của ngân hàng trên bốn lĩnh vực hạ tầng năm 2026 hiện đang chuyển động cùng nhau — agentic AI, mật mã hậu lượng tử, khả năng phục hồi cloud-native và thanh toán bán buôn — cùng năm chỉ số cấp hội đồng biến khung này thành năng lực vận hành.</p>
+  <p class="post-lead-tldr"><strong>Bài viết này về điều gì:</strong> Một khung kiểu Stanford AI Index để đo lường mức độ sẵn sàng của ngân hàng trên bốn lĩnh vực hạ tầng năm 2026 hiện đang chuyển động cùng nhau (agentic AI, mật mã hậu lượng tử, khả năng phục hồi cloud-native và thanh toán bán buôn) cùng năm chỉ số cấp hội đồng biến khung này thành năng lực vận hành.</p>
   <p class="post-lead-takeaways"><strong>Ai nên đọc bài này:</strong> CTO ngân hàng, Trưởng Bộ phận Kỹ thuật, Giám đốc Rủi ro và Khả năng Phục hồi, Trưởng Bộ phận Thanh toán, Trưởng Bộ phận Kỹ thuật Mật mã, thành viên hội đồng quản trị giám sát công nghệ, và các cơ quan quản lý (PRA, ECB, FCA, OCC) giám sát họ.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Hạ tầng ngân hàng năm 2026 đã đến điểm cần một chỉ số, kh
 >
 ---
 
-![Bảng điều khiển cấp hội đồng về Chỉ số Hạ tầng Ngân hàng 2026 thể hiện bốn lĩnh vực sẵn sàng — agentic AI, mật mã hậu lượng tử, khả năng phục hồi cloud-native và thanh toán bán buôn — được đo song song so với một mô hình vận hành duy nhất](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Bảng điều khiển cấp hội đồng về Chỉ số Hạ tầng Ngân hàng 2026 thể hiện bốn lĩnh vực sẵn sàng (agentic AI, mật mã hậu lượng tử, khả năng phục hồi cloud-native và thanh toán bán buôn) được đo song song so với một mô hình vận hành duy nhất](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Vì sao 2026 là năm chỉ số này có ý nghĩa
 
@@ -144,7 +144,7 @@ Chỉ số cần chấm điểm ngân hàng trên bốn lĩnh vực. Agentic AI 
 
 Khả năng phục hồi cloud-native là lĩnh vực biến nghĩa vụ DORA trừu tượng thành bằng chứng vận hành: khả chuyển giữa các nhà cung cấp, khả năng quan sát trên mọi chức năng tới hạn, vật chứng từ kiểm tra exit chứng minh ngân hàng thực sự có thể di chuyển, và kiểm soát tập trung sống sót qua một sự cố mất nhà cung cấp duy nhất mà không lan sang thanh toán, ngân khố hay kênh khách hàng.
 
-[Chèn Cấu phần Tương tác: Trình mô phỏng Khả năng Phục hồi Cloud Native — minh hoạ các thất bại lan truyền và cơ chế cầu dao]
+[Chèn Cấu phần Tương tác: Trình mô phỏng Khả năng Phục hồi Cloud Native, minh hoạ các thất bại lan truyền và cơ chế cầu dao]
 
 > **Nhận định cốt lõi:** Khả năng phục hồi không chỉ còn là tránh thời gian ngừng hoạt động; mà là chứng minh với cơ quan quản lý (theo DORA) rằng thất bại được kiềm chế và việc khôi phục là có thể dự đoán.
 

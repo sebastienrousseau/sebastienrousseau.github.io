@@ -2,7 +2,7 @@
 title: "Ang flash memory ni Lucy, muling binisita: ang paglipat ng kaalaman tungo sa makina"
 tags: "Lucy, Luc Besson, Scarlett Johansson, AI, quantum computing, neutral atoms, LLM, transhumanism, mind uploading, brain-computer interfaces, posthumanism, film philosophy, ISO 20022, post-quantum cryptography"
 subtitle: "Labindalawang taon matapos, mas nababasa ang pelikula ni Besson bilang eksperimentong pang-isip hinggil sa kaalamang malaya sa pundasyon."
-description: "Muling pagbabasa sa Lucy (2014) ni Luc Besson sa panahon ng malalaking modelo ng wika, ng qubit na neutral na atomo, at ng paggaya sa buong utak — at kung bakit mas mahusay na gumulang ang metapora ng flash memory kaysa sa pagpuna."
+description: "Muling pagbabasa sa Lucy (2014) ni Luc Besson sa panahon ng malalaking modelo ng wika, ng qubit na neutral na atomo, at ng paggaya sa buong utak: at kung bakit mas mahusay na gumulang ang metapora ng flash memory kaysa sa pagpuna."
 date: "May 11, 2026"
 language: "fil-PH"
 locale: "fil_PH"
@@ -16,9 +16,9 @@ Labindalawang taon matapos ilabas, mas nababasa ang pelikulang *Lucy* ni Luc Bes
 
 > **Mga Pangunahing Punto**
 >
-> - Binalewala ang *Lucy* (2014) sa panahon nito bilang halos-siyentipikong tanawin, ngunit ang pangunahing pusta nito — na ang kaalaman ay **malaya sa pundasyon** at lilipat tungo sa daluyang pinakamahusay na nag-iingat at nagpapadala nito — ay tuwirang nalalapat sa tanawin ng 2026 ng mga LLM, ng kagamitang kuwantum na neutral na atomo, at ng paggaya sa buong utak.
-> - Ang talumpati ni Professor Norman — *ang tanging layunin ng buhay ay ipasa ang natutuhan natin* — ay halos literal na paglalarawan ng paraan ng pagsasanay ngayon sa mga sistemang AI sa hangganan batay sa naipong nakasulat na produksiyon ng sibilisasyong pantao.
-> - Ang pinakapinagtawanang imahen sa pelikula — ang **flash memory na USB na naglalaman ng lahat ng kaalamang pantao** — ay metapora hinggil sa pundasyon, hindi hula hinggil sa daluyan ng imbakan. At mas mahusay na gumulang ang metaporang iyon kaysa sa pagpuna.
+> - Binalewala ang *Lucy* (2014) sa panahon nito bilang halos-siyentipikong tanawin, ngunit ang pangunahing pusta nito, na ang kaalaman ay **malaya sa pundasyon** at lilipat tungo sa daluyang pinakamahusay na nag-iingat at nagpapadala nito, ay tuwirang nalalapat sa tanawin ng 2026 ng mga LLM, ng kagamitang kuwantum na neutral na atomo, at ng paggaya sa buong utak.
+> - Ang talumpati ni Professor Norman, *ang tanging layunin ng buhay ay ipasa ang natutuhan natin*, ay halos literal na paglalarawan ng paraan ng pagsasanay ngayon sa mga sistemang AI sa hangganan batay sa naipong nakasulat na produksiyon ng sibilisasyong pantao.
+> - Ang pinakapinagtawanang imahen sa pelikula, ang **flash memory na USB na naglalaman ng lahat ng kaalamang pantao**, ay metapora hinggil sa pundasyon, hindi hula hinggil sa daluyan ng imbakan. At mas mahusay na gumulang ang metaporang iyon kaysa sa pagpuna.
 > - Ang eksenang nagiging **madilim na organikong kompyuter** ang katawan ni Lucy ay nakalilitong nauna sa nangingibabaw na arkitekturang kuwantum ngayon: ang mga hanay ng neutral na atomo na maaaring muling ayusin, na tinatarget ngayon ng Fujitsu at Riken sa sukat na 10,000 qubit.
 > - Hindi hula ang *Lucy*. Kundi tanong ito hinggil sa **pagmamay-ari laban sa pagiging** sa panahong lalong pinananatili ng mga makina ang kaalamang dating dala ng tao. At seryosong itinatanong ngayon ang tanong na ito ng mga mananaliksik, pilosopo, at laboratoryo.
 

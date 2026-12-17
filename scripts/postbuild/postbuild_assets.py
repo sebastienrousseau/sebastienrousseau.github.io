@@ -41,7 +41,7 @@ def _minify_one(p: Path) -> tuple[int, int]:
     minification nor the newline-stamp changed the file.
 
     GitHub Pages / Fastly append a ``\\n`` to text assets in flight,
-    so we pin it here — otherwise SRI computed against the on-disk
+    so we pin it here: otherwise SRI computed against the on-disk
     bytes diverges from what the browser fetches and the script gets
     blocked."""
     try:
@@ -50,7 +50,7 @@ def _minify_one(p: Path) -> tuple[int, int]:
         return 0, 0
     candidate = _ensure_trailing_newline(rjsmin.jsmin(src))
     # Pick the smaller of (minified+nl) and (original+nl). If neither
-    # is shorter than the source, keep the source — but still stamp the
+    # is shorter than the source, keep the source: but still stamp the
     # trailing newline so the on-disk hash matches on-the-wire.
     out = candidate if len(candidate) < len(src) else _ensure_trailing_newline(src)
     if out == src:
@@ -76,7 +76,7 @@ def _gather_js_targets() -> list[Path]:
 
 
 def _gather_css_targets() -> list[Path]:
-    """All CSS under public/. /_csp/* is the main target — Lighthouse
+    """All CSS under public/. /_csp/* is the main target: Lighthouse
     flags it as 14 KiB unminified because SSG preserves the
     leading <style>-block indentation + a multi-line vendor comment."""
     if not PUBLIC.is_dir():
@@ -92,7 +92,7 @@ asset_path_re = re.compile(
 # Any SRI algorithm, not just sha256. ssg's default `sri_algorithm` is
 # SHA-384, so it emits `integrity="sha384-…"` on the stylesheet link it
 # writes. This regex used to match `sha256-` only, so fix_sri did not strip
-# it before stamping its own digest — and every page shipped TWO integrity
+# it before stamping its own digest: and every page shipped TWO integrity
 # attributes:
 #
 #   <link … integrity="sha384-2x89…" integrity="sha256-ObNF… sha256-ldKU…">
@@ -157,11 +157,11 @@ def fix_sri(html: str) -> str:
         stripped = _CROSSORIGIN_RE.sub("", stripped)
         close_m = _TAG_CLOSE_RE.search(stripped)
         if not close_m:
-            # Tag doesn't end how we expect — skip rather than corrupt.
+            # Tag doesn't end how we expect: skip rather than corrupt.
             continue
         body = stripped[: close_m.start()]
         closer = close_m.group(1)
-        # ``digest`` is the full integrity value — one or more
+        # ``digest`` is the full integrity value: one or more
         # whitespace-separated ``sha256-<b64>`` tokens (see
         # ``_candidate_digests``). The SRI spec accepts a list and
         # passes the resource if any token matches the computed hash.
@@ -241,7 +241,7 @@ def _drop_unused_preload(html: str) -> tuple[str, int]:
 
 def inject_lcp_preload(html: str) -> tuple[str, int]:
     """Ensure the page has a ``<link rel="preload" as="image">``
-    matching the URL the browser actually fetches for the LCP hero —
+    matching the URL the browser actually fetches for the LCP hero:
     i.e. the first non-lazy ``<img src>``.
 
     Three cases:
@@ -318,7 +318,7 @@ def _build_cdn_transform_url(path: str, width: int, quality: int) -> str:
 
     Was previously a thin wrapper over the CDN's /api/transform endpoint
     (``?url=…&w=…&format=webp&q=…``). The CDN's 2026-06-23 hardening
-    closed that endpoint to the public — every wrapped <img> on the
+    closed that endpoint to the public: every wrapped <img> on the
     public site began returning 404, with the API's own error message
     explicitly prescribing pre-gen variants as the fix:
 
@@ -329,14 +329,14 @@ def _build_cdn_transform_url(path: str, width: int, quality: int) -> str:
     the requested width up to the nearest available pre-gen and returns
     ``<CDN-host>/stocks/images/<stem>-<width>.webp``. For everything
     else (e.g. ``/clients/…`` logos that don't have variants), returns
-    the bare original URL — strictly better than a 404 and matches the
+    the bare original URL: strictly better than a 404 and matches the
     CDN's stated policy.
 
     Idempotent: if ``path`` is already a variant (``foo-1200.webp``)
     pass it through unchanged so the postbuild's multiple wrap passes
     don't compound the suffix (``foo-1200-1200.webp``).
 
-    ``quality`` is ignored — variant generation happened at ingestion
+    ``quality`` is ignored: variant generation happened at ingestion
     time with the CDN's policy-set quality and is no longer per-call
     tunable. Kept in the signature for callsite compatibility."""
     del quality  # variant quality is fixed at ingestion time
@@ -625,14 +625,14 @@ _LAYOUT_WITH_CSP = Path("_layouts/report.html")
 def canonical_csp() -> str:
     """The site's Content-Security-Policy, read from the report layout.
 
-    The layout is the single source of truth — duplicating the policy here
+    The layout is the single source of truth: duplicating the policy here
     would let the two drift silently, which is exactly the failure mode a
     CSP gate exists to catch.
     """
     html = _LAYOUT_WITH_CSP.read_text(encoding="utf-8", errors="ignore")
     meta = _CSP_META_RE.search(html)
     if not meta:
-        raise RuntimeError(f"no CSP meta in {_LAYOUT_WITH_CSP} — cannot normalise")
+        raise RuntimeError(f"no CSP meta in {_LAYOUT_WITH_CSP}: cannot normalise")
     content = _CSP_CONTENT_RE.search(meta.group(0))
     if not content:
         raise RuntimeError(f"CSP meta in {_LAYOUT_WITH_CSP} has no content attribute")
@@ -663,7 +663,7 @@ def _merge_script_hashes(policy: str, hashes: list[str]) -> str:
     """Carry inline-script hashes across into the canonical policy.
 
     A generated page computes a sha256 for its own inline bootstrap. Drop
-    that on the floor and the script is blocked at runtime — the page would
+    that on the floor and the script is blocked at runtime: the page would
     pass the gate and break in the browser, which is worse than failing.
     """
     if not hashes:
@@ -703,7 +703,7 @@ def _dedupe_script_hashes(policy: str) -> str:
     unconditionally, and it runs more than once over a page as later passes
     add content. Every run re-prepended the same tokens, so a shipped article
     carried 19 hash tokens for 11 distinct scripts and a local build 31 for
-    15 — a redundant kilobyte in the head of every page, ahead of the parser
+    15: a redundant kilobyte in the head of every page, ahead of the parser
     reaching anything that renders. Duplicates are inert to a browser, so
     this is about size and about the pass being genuinely idempotent.
 
@@ -744,8 +744,8 @@ def _strip_script_hashes(policy: str) -> str:
     over an already-built tree added one token per page per run (11 -> 12
     -> 13 on a dated article), because the freshly computed hash was
     prepended while its predecessor stayed put. Stripping first makes
-    :func:`inject_jsonld_hashes` idempotent by construction — the token set
-    is replaced, not merged — and self-healing on a tree that already
+    :func:`inject_jsonld_hashes` idempotent by construction, the token set
+    is replaced, not merged: and self-healing on a tree that already
     accumulated stale entries.
     """
 
@@ -770,7 +770,7 @@ def _hashable_scripts(html: str) -> str:
              are allowed *by hash only* … -->
 
     The block regexes are not comment-aware, so that quoted tag opened a
-    match which ran to the next real ``</script>`` — swallowing the rest of
+    match which ran to the next real ``</script>``: swallowing the rest of
     the comment *and the CSP meta that follows it*. Every page therefore
     hashed a phantom block whose content included the policy being written,
     so injecting the hash changed the block, which changed its hash. The
@@ -789,7 +789,7 @@ def inject_jsonld_hashes(html: str) -> str:
     scan = _hashable_scripts(html)
     bodies = [m.group(1) for m in jsonld_re.finditer(scan)]
     bodies.extend(m.group(1) for m in speculation_re.finditer(scan))
-    # Bare <script> blocks (no src, no type) — currently just the inlined
+    # Bare <script> blocks (no src, no type): currently just the inlined
     # theme-init bootstrap, but the rule is generic.
     bodies.extend(m.group(1) for m in _inline_script_re.finditer(scan))
     if not bodies:
@@ -803,7 +803,7 @@ def inject_jsonld_hashes(html: str) -> str:
         def patch_content(c: re.Match[str]) -> str:
             policy = c.group(3)
             new_policy = re.sub(r"(script-src[^;]*?)\s*'unsafe-inline'", r"\1", policy)
-            # Replace the hash set rather than merge into it — see
+            # Replace the hash set rather than merge into it: see
             # _strip_script_hashes for why merging never converges.
             new_policy = _strip_script_hashes(new_policy)
             new_policy = re.sub(
@@ -843,7 +843,7 @@ def stamp_asset_fingerprints(html: str) -> tuple[str, int]:
 
     The bare-name aliases are no longer written: they were referenced by
     no page, so ``build.sh`` stopped emitting them. Only ``sw.js`` still
-    names them, and because it is not HTML this rewrite never reaches it —
+    names them, and because it is not HTML this rewrite never reaches it:
     ``build.sh`` repoints its precache list separately and asserts the
     result resolves on disk. Every HTML page must reference the
     fingerprinted name so that an edge cache can serve it immutably.

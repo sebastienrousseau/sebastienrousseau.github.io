@@ -6,7 +6,7 @@
 
 Phase 1 of the Authority Playbook (see plan §1). Each case study is a
 data file in ``_data/proof/case-studies/<slug>.yml`` rendered into a
-standalone HTML document sharing the FT-tier ``/articles/`` shell — so
+standalone HTML document sharing the FT-tier ``/articles/`` shell: so
 the typography, accessibility, and CSP profile stay identical to the
 rest of the site.
 
@@ -68,7 +68,7 @@ _CS_LABELS_V3: dict[str, dict[str, str]] = _CS_I18N["v3"]
 
 
 def _lbl(lang: str) -> dict[str, str]:
-    """Merged label set for ``lang`` — V3 keys layered on V2 on V1, with
+    """Merged label set for ``lang``: V3 keys layered on V2 on V1, with
     EN as the fallback for any missing key across all dicts."""
     base = {**_CS_LABELS["en"], **_CS_LABELS_V2["en"], **_CS_LABELS_V3["en"]}
     v1 = _CS_LABELS.get(lang, _CS_LABELS["en"])
@@ -103,10 +103,10 @@ def _load_studies() -> list[dict]:
         try:
             data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         except yaml.YAMLError as exc:
-            print(f"build_case_studies: skip {path.name} — {exc}", file=sys.stderr)
+            print(f"build_case_studies: skip {path.name}: {exc}", file=sys.stderr)
             continue
         if not data.get("slug"):
-            print(f"build_case_studies: skip {path.name} — missing slug", file=sys.stderr)
+            print(f"build_case_studies: skip {path.name}: missing slug", file=sys.stderr)
             continue
         studies.append(data)
     return studies
@@ -114,7 +114,7 @@ def _load_studies() -> list[dict]:
 
 def _load_overlay(lang: str, slug: str) -> dict:
     """Load a per-locale overlay YAML if it exists. Returns {} if missing
-    or unreadable — caller falls back to EN content."""
+    or unreadable: caller falls back to EN content."""
     if lang == "en":
         return {}
     path = DATA_DIR / "i18n" / lang / f"{slug}.yml"
@@ -123,7 +123,7 @@ def _load_overlay(lang: str, slug: str) -> dict:
     try:
         return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     except yaml.YAMLError as exc:
-        print(f"build_case_studies: overlay parse failed {path} — {exc}", file=sys.stderr)
+        print(f"build_case_studies: overlay parse failed {path}, {exc}", file=sys.stderr)
         return {}
 
 
@@ -191,7 +191,7 @@ def _load_metrics() -> dict:
 
 def _hero_variant(slug: str) -> str:
     """Rotate hero composition across 5 studies so each feels distinct.
-    Stable per slug — same slug always gets the same variant."""
+    Stable per slug: same slug always gets the same variant."""
     return ("centre", "left", "split")[sum(ord(c) for c in slug) % 3]
 
 
@@ -199,7 +199,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "lib"))
 
 
 # Ordered (field, label-key, stage-number-or-zero, anchor) tuples driving
-# the right-column section render. Stage number 0 means "no NN — prefix".
+# the right-column section render. Stage number 0 means "no NN: prefix".
 
 
 def _unescape_head_metas(html_text: str) -> str:
@@ -208,7 +208,7 @@ def _unescape_head_metas(html_text: str) -> str:
     escaped markup quoted in body prose is never turned into live tags.
     No-op on CI (tags are already real there).
 
-    Shared helper — build_speaking.py and build_iso20022_mcp.py import this.
+    Shared helper: build_speaking.py and build_iso20022_mcp.py import this.
     """
     end = html_text.find("</head>")
     if end < 0:
@@ -225,7 +225,7 @@ def _unescape_head_metas(html_text: str) -> str:
 def _sub_verified(pattern: re.Pattern, repl, html: str, anchor: str) -> str:
     """``pattern.subn(..., count=1)`` that fails the build when the anchor is
     missing. A silent no-op here would ship a page wearing the shell's own
-    title / description / canonical — worse than failing loudly."""
+    title / description / canonical: worse than failing loudly."""
     out, n = pattern.subn(repl, html, count=1)
     if n == 0:
         raise SystemExit(f"_swap_into_shell: shell anchor not found: {anchor}")
@@ -314,7 +314,7 @@ def _write_index(
     hub_title = (
         "AI Banking & ISO 20022 Payment Case Studies"
         if lang == "en"
-        else f"{lbl['Case studies']} — Sebastien Rousseau"
+        else f"{lbl['Case studies']} · Sebastien Rousseau"
     )
     out = _swap_into_shell(
         shell,
@@ -372,7 +372,7 @@ def _emit_locale_forks(studies: list[dict]) -> tuple[int, int]:
         from build_translations import _chrome as _ch  # type: ignore[import-not-found]
         from build_translations import _state as _st  # type: ignore[import-not-found]
     except ImportError as exc:
-        print(f"build_case_studies: skip locale forks — {exc}", file=sys.stderr)
+        print(f"build_case_studies: skip locale forks, {exc}", file=sys.stderr)
         return 0, 0
 
     en_shell = SHELL_SRC.read_text(encoding="utf-8")
@@ -388,7 +388,7 @@ def _emit_locale_forks(studies: list[dict]) -> tuple[int, int]:
         _st.bind_lang(lang.code)
         # Render the case-study body in this locale (uses per-locale labels)
         # then run the same chrome translator the rest of the locale forks
-        # use — nav, footer, search aria, lang switcher all localise.
+        # use: nav, footer, search aria, lang switcher all localise.
         localised_shell = _ch._set_html_lang(en_shell)
         localised_shell = _ch.translate_chrome(localised_shell)
         # Rewrite every JSON-LD inLanguage="en"/"en-GB" → this locale's

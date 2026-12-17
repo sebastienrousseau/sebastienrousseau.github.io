@@ -56,7 +56,7 @@ done
 # pinned in mise.toml under the `npm:` backend. `mise install` provisions
 # them; this script doesn't need to install anything itself.
 if ! command -v pa11y-ci >/dev/null 2>&1 || ! command -v http-server >/dev/null 2>&1; then
-  echo "==> missing pa11y-ci or http-server on PATH — running 'mise install'"
+  echo "==> missing pa11y-ci or http-server on PATH: running 'mise install'"
   mise install
 fi
 
@@ -70,14 +70,14 @@ if [[ -z "${PUPPETEER_EXECUTABLE_PATH:-}" ]]; then
   if [[ -x "$CHROME_MAC" ]]; then
     export PUPPETEER_EXECUTABLE_PATH="$CHROME_MAC"
   else
-    echo "Chrome not found at $CHROME_MAC — set PUPPETEER_EXECUTABLE_PATH" >&2
+    echo "Chrome not found at $CHROME_MAC: set PUPPETEER_EXECUTABLE_PATH" >&2
     echo "to an installed Chromium/Chrome binary, or install Chrome." >&2
     exit 1
   fi
 fi
 
 # ── 2. Boot a static server ──────────────────────────────────────────────────
-[[ -d public ]] || { echo "public/ missing — run ./build.sh first" >&2; exit 1; }
+[[ -d public ]] || { echo "public/ missing: run ./build.sh first" >&2; exit 1; }
 
 port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("",0)); print(s.getsockname()[1]); s.close()')
 echo "==> serving public/ on http://127.0.0.1:$port"
@@ -87,7 +87,7 @@ server_pid=$!
 trap 'kill "$server_pid" 2>/dev/null || true' EXIT
 sleep 1
 
-# ── 3. Pre — partition pages against the cache ──────────────────────────────
+# ── 3. Pre: partition pages against the cache ──────────────────────────────
 cache=_data/pa11y-cache.json
 [[ "$mode" == "full" ]] && rm -f "$cache"
 
@@ -98,7 +98,7 @@ python3 scripts/seo_and_audit/pa11y_cache.py pre \
   --manifest-out .pa11y-cache-manifest.json \
   --base-url "http://127.0.0.1:$port"
 
-# Dark mode — swap in the representative dark subset the pre-pass wrote.
+# Dark mode: swap in the representative dark subset the pre-pass wrote.
 # Entries are {url, actions} objects that click .theme-toggle and wait
 # for html[data-theme="dark"] before auditing. The light cache is
 # neither consulted nor updated for this run.
@@ -107,7 +107,7 @@ if [[ "$mode" == "dark" ]]; then
   echo "==> dark-mode subset run (.pa11yci.dark)"
 fi
 
-# Optional scoping — filter the URL list to a slug / EN-only subtree.
+# Optional scoping: filter the URL list to a slug / EN-only subtree.
 # Entries may be strings (light) or {url, actions} objects (dark).
 if [[ -n "$scope" ]]; then
   python3 -c "
@@ -127,7 +127,7 @@ cfg = json.load(open('.pa11yci'))
 LOC = re.compile(r'http://[^/]+/(?:[a-z]{2}|fil|zh-hans|zh-hant|pt-br)/')
 cfg['urls'] = [u for u in cfg['urls'] if not LOC.match(u)]
 json.dump(cfg, open('.pa11yci', 'w'), indent=2)
-print(f'scoped to EN only — {len(cfg[\"urls\"])} URL(s)')
+print(f'scoped to EN only: {len(cfg[\"urls\"])} URL(s)')
 "
 fi
 
@@ -145,7 +145,7 @@ n=$(python3 -c "import json; print(len(json.load(open('.pa11yci'))['urls']))")
 echo "==> pa11y-ci will run on $n URL(s)"
 
 if [[ "$n" -eq 0 ]]; then
-  echo "Full cache hit — nothing to test. Run with --full to force re-sweep."
+  echo "Full cache hit: nothing to test. Run with --full to force re-sweep."
   exit 0
 fi
 

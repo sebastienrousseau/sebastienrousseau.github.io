@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Letecký pohled na londýnskou City za soumraku — symbol postkvantové migrace, kterou banky musí provést od NIST standardů ke zkontrolovatelnému kryptografickému kódu"
+banner_alt: "Letecký pohled na londýnskou City za soumraku: symbol postkvantové migrace, kterou banky musí provést od NIST standardů ke zkontrolovatelnému kryptografickému kódu"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib mění postkvantovou migraci bank ve zkontrolovatelný, paměťově bezpečný Rust — FIPS 203 ML-KEM, hybridní handshaky a krypto-agilní hranice."
+description: "KyberLib mění postkvantovou migraci bank ve zkontrolovatelný, paměťově bezpečný Rust: FIPS 203 ML-KEM, hybridní handshaky a krypto-agilní hranice."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib mění postkvantovou migraci bank ve zkontrolovatelný, paměťově bezpečný Rust — FIPS 203 ML-KEM, hybridní handshaky a krypto-agilní hranice."
+item_description: "KyberLib mění postkvantovou migraci bank ve zkontrolovatelný, paměťově bezpečný Rust: FIPS 203 ML-KEM, hybridní handshaky a krypto-agilní hranice."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib mění postkvantovou migraci bank ve zkontrolovatelný, paměťově bezpečný Rust — FIPS 203 ML-KEM, hybridní handshaky a krypto-agilní hranice."
+twitter_description: "KyberLib mění postkvantovou migraci bank ve zkontrolovatelný, paměťově bezpečný Rust: FIPS 203 ML-KEM, hybridní handshaky a krypto-agilní hranice."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib a postkvantová migrace bank 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib mění postkvantovou migraci bank z politického dokumentu ve zkontrolovatelný Rust — zapouzdření klíčů ML-KEM dle FIPS 203, hybridní klasicko-kvantové handshaky, kompilace no_std pro HSM, krypto-agilní abstrakční hranice a důkazy pro governance podle článku 5 DORA, které představenstva nyní potřebují."
+excerpt: "KyberLib mění postkvantovou migraci bank z politického dokumentu ve zkontrolovatelný Rust: zapouzdření klíčů ML-KEM dle FIPS 203, hybridní klasicko-kvantové handshaky, kompilace no_std pro HSM, krypto-agilní abstrakční hranice a důkazy pro governance podle článku 5 DORA, které představenstva nyní potřebují."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,11 +90,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Bankovní infrastruktura čelí v roce 2026 systémové hrozbě se známým koncem: výpočty kvantového rozsahu prolomí výměnu klíčů RSA a ECC, která dnes chrání provoz při přenosu. Federální standardy a dohledové politické dokumenty zvýšily povědomí; technické provedení zůstává roztříštěné. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> je open source inženýrský blueprint, který posouvá postkvantový příběh do konkrétního, paměťově bezpečného kódu v Rustu — implementuje ML-KEM standardizovaný NIST (FIPS 203) za krypto-agilními abstrakčními hranicemi, takže instituce mohou modernizovat transportní bezpečnost a zapouzdření klíčů dříve, než útoky typu „Store Now, Decrypt Later" dosáhnou jejich archivů.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Bankovní infrastruktura čelí v roce 2026 systémové hrozbě se známým koncem: výpočty kvantového rozsahu prolomí výměnu klíčů RSA a ECC, která dnes chrání provoz při přenosu. Federální standardy a dohledové politické dokumenty zvýšily povědomí; technické provedení zůstává roztříštěné. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> je open source inženýrský blueprint, který posouvá postkvantový příběh do konkrétního, paměťově bezpečného kódu v Rustu: implementuje ML-KEM standardizovaný NIST (FIPS 203) za krypto-agilními abstrakčními hranicemi, takže instituce mohou modernizovat transportní bezpečnost a zapouzdření klíčů dříve, než útoky typu „Store Now, Decrypt Later" dosáhnou jejich archivů.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Od politiky ke zkontrolovatelnému kódu.</strong> KyberLib posouvá postkvantovou kryptografii z abstraktních strategických plánů do konkrétních, vysoce výkonných a auditovatelných implementací v Rustu.</li>
-  <li><strong>Standardizované provedení FIPS 203 ML-KEM.</strong> Knihovna implementuje ML-KEM — algoritmus pro ustavení klíčů finalizovaný v NIST FIPS 203 — a udržuje konformitu v souladu s globálními regulatorními očekáváními.</li>
+  <li><strong>Standardizované provedení FIPS 203 ML-KEM.</strong> Knihovna implementuje ML-KEM, algoritmus pro ustavení klíčů finalizovaný v NIST FIPS 203, a udržuje konformitu v souladu s globálními regulatorními očekáváními.</li>
   <li><strong>Krypto-agilita už v návrhu.</strong> Stabilní abstrakční hranice umožňují bankovním aplikacím vyměňovat kryptografické primitivy bez nákladných a chybových přepisů aplikací.</li>
   <li><strong>Paměťová bezpečnost díky Rustu.</strong> Pravidla vlastnictví vynucovaná při kompilaci odstraňují přetečení bufferů a úniky paměti, které sužují starší kryptografické knihovny v C, a to při rychlosti abstrakcí s nulovými náklady.</li>
   <li><strong>Zmírnění fiduciární odpovědnosti.</strong> Pozorovatelné, testovatelné důkazy o migraci dávají členům představenstva záznam o „přiměřených krocích", který audity osobní odpovědnosti podle článku 5 DORA vyžadují.</li>
@@ -110,23 +110,23 @@ Postkvantová migrace přestala být plánovacím cvičením. V roce 2026 je akt
 > **Shrnutí pro představenstvo / klíčové body**
 >
 > - **Hrozba je už provozní.** Protivníci dnes provádějí sklizeň typu „Store Now, Decrypt Later"; důvěrnost dat selže zpětně v den, kdy dorazí kryptograficky relevantní kvantový počítač.
-> - **Standardy jsou finalizované.** NIST FIPS 203 (ML-KEM) a FIPS 204 (ML-DSA) dávají výborům pro audit jasné, testovatelné měřítko — obhajoba „čekáme na standardy" už neobstojí.
+> - **Standardy jsou finalizované.** NIST FIPS 203 (ML-KEM) a FIPS 204 (ML-DSA) dávají výborům pro audit jasné, testovatelné měřítko: obhajoba „čekáme na standardy" už neobstojí.
 > - **KyberLib je inženýrský blueprint.** Paměťově bezpečný Rust, kompilace `no_std` pro HSM a čipové karty a vzory hybridního handshaku, které zachovávají klasickou interoperabilitu.
-> - **Krypto-agilita je trvalý cíl.** Stabilní abstrakční hranice umožňují měnit primitivy bez přepisů aplikací — lekce, která přežije každý jednotlivý algoritmus.
+> - **Krypto-agilita je trvalý cíl.** Stabilní abstrakční hranice umožňují měnit primitivy bez přepisů aplikací: lekce, která přežije každý jednotlivý algoritmus.
 > - **Odpovědnost nesou představenstva.** Článek 5 DORA ukládá členům představenstva osobní odpovědnost; zkontrolovatelný, pozorovatelný migrační kód je důkaz, který ji naplňuje.
 >
 ---
 
 ## Proč na tomto open source projektu v roce 2026 záleží
 
-Jak se asymetrická kryptografie blíží zastarání, hrozba nečeká na sestrojení kryptograficky relevantního kvantového počítače. Protivníci provádějí útoky **„Store Now, Decrypt Later" (SNDL)** už nyní — sklízejí šifrované přenosové toky korporátních bankovních transakcí, obchodních tajemství a institucionální komunikace se záměrem dešifrovat je, jakmile kvantové schopnosti dozrají. Pro banku je každý dnešní klasický handshake na lince porušením důvěrnosti s odloženým datem detonace.
+Jak se asymetrická kryptografie blíží zastarání, hrozba nečeká na sestrojení kryptograficky relevantního kvantového počítače. Protivníci provádějí útoky **„Store Now, Decrypt Later" (SNDL)** už nyní: sklízejí šifrované přenosové toky korporátních bankovních transakcí, obchodních tajemství a institucionální komunikace se záměrem dešifrovat je, jakmile kvantové schopnosti dozrají. Pro banku je každý dnešní klasický handshake na lince porušením důvěrnosti s odloženým datem detonace.
 
 Regulátoři odpověděli konkrétními povinnostmi:
 
-1. **Článek 6 DORA (řízení rizik ICT)** vyžaduje, aby instituce zmapovaly, identifikovaly a zmírnily zranitelnosti napříč svým kryptografickým majetkem — včetně asymetrické výměny klíčů ukryté v middlewaru, který nikdo neinventarizoval.
+1. **Článek 6 DORA (řízení rizik ICT)** vyžaduje, aby instituce zmapovaly, identifikovaly a zmírnily zranitelnosti napříč svým kryptografickým majetkem: včetně asymetrické výměny klíčů ukryté v middlewaru, který nikdo neinventarizoval.
 2. **NIST FIPS 203 a 204** ustavují oficiální postkvantové standardy pro zapouzdření klíčů (ML-KEM) a digitální podpisy (ML-DSA) a dávají výborům pro audit standardizované měřítko, podle něhož se měří postup migrace.
 
-Provést tuto migraci bez narušení živého provozu vyžaduje posun od politických dokumentů ke **zkontrolovatelné open source kryptografické infrastruktuře**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") dodává přesně to: paměťově bezpečnou knihovnu v Rustu konformní s FIPS 203, která mění postkvantový přechod v měřitelný, ověřitelný inženýrský pipeline — a posouvá debatu o technologických investicích směrem k hmatatelné návratnosti odolnosti.
+Provést tuto migraci bez narušení živého provozu vyžaduje posun od politických dokumentů ke **zkontrolovatelné open source kryptografické infrastruktuře**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") dodává přesně to: paměťově bezpečnou knihovnu v Rustu konformní s FIPS 203, která mění postkvantový přechod v měřitelný, ověřitelný inženýrský pipeline, a posouvá debatu o technologických investicích směrem k hmatatelné návratnosti odolnosti.
 
 ## Architektonická optika
 
@@ -138,7 +138,7 @@ KyberLib sedí za stabilními hranicemi API a izoluje klíčové transakční ap
 | **Jazyk** | Paměťově bezpečná implementace v Rustu | Eliminuje zranitelnosti z poškození paměti (přetečení bufferů, use-after-free) endemické pro C/C++ | Bujení závislostí ohrožující integritu build řetězce |
 | **Abstrakce** | Stabilní krypto-agilní hranice | Aplikace přepínají algoritmy za jednotným rozhraním podle vývoje standardů | Napevno zakódované primitivy vynucující ruční přepisy při každé budoucí migraci |
 | **Nasazení** | Hybridní šifrovací handshaky | Kombinuje postkvantové KEM s klasickými algoritmy ve dvojitě zabalené obálce | Ztráta interoperability se staršími systémy nebo tichý drift konfigurace |
-| **Záruky** | Provenience SLSA Level 3 a zkontrolovatelné testy | Garantuje původ a provenienci kódu; příklady lze auditovat řádek po řádku | Bezpečnostní divadlo — black-box knihovny, jejichž implementační chyby se projeví až v produkci |
+| **Záruky** | Provenience SLSA Level 3 a zkontrolovatelné testy | Garantuje původ a provenienci kódu; příklady lze auditovat řádek po řádku | Bezpečnostní divadlo: black-box knihovny, jejichž implementační chyby se projeví až v produkci |
 
 ## Provozní signály, které sledovat
 
@@ -154,17 +154,17 @@ Prokazování postkvantové compliance dozorčím orgánům a regulátorům znam
 
 ## Proč na Rustu v postkvantové kryptografii záleží
 
-Implementace postkvantových algoritmů, jako je ML-KEM, vyžaduje složité nízkoúrovňové matematické operace nad polynomiálními okruhy. Historicky znamenalo provozování těchto operací produkční rychlostí ručně psané C/C++ nebo assembler — velkou útočnou plochu pro poškození paměti, a to přesně v kódu, kde si banka chybu může dovolit nejméně.
+Implementace postkvantových algoritmů, jako je ML-KEM, vyžaduje složité nízkoúrovňové matematické operace nad polynomiálními okruhy. Historicky znamenalo provozování těchto operací produkční rychlostí ručně psané C/C++ nebo assembler: velkou útočnou plochu pro poškození paměti, a to přesně v kódu, kde si banka chybu může dovolit nejméně.
 
 Rust mění bezpečnostní pozici kryptografického inženýrství třemi konkrétními způsoby:
 
 1. **Paměťová bezpečnost v době kompilace.** Model vlastnictví Rustu garantuje, že přetečení bufferů, dvojitá uvolnění a chyby use-after-free jsou zachyceny už při kompilaci. To je akutně důležité u postkvantových knihoven, kde jsou velikosti klíčů a šifrových textů výrazně větší než u jejich klasických protějšků.
 2. **Deterministické abstrakce s nulovými náklady.** Rust se kompiluje do nativního strojového kódu bez garbage collectoru, takže rychlost provádění a paměťová stopa odpovídají knihovnám v C nebo je překonávají, při zachování bezpečnosti.
-3. **Kompatibilita s `no_std`.** KyberLib se kompiluje bez standardní knihovny Rustu, takže běží v omezených, bare-metal prostředích — včetně hardwarových bezpečnostních modulů (HSM) a čipových karet — a udržuje kryptografii bankovní úrovně uvnitř fyzických bezpečnostních hranic.
+3. **Kompatibilita s `no_std`.** KyberLib se kompiluje bez standardní knihovny Rustu, takže běží v omezených, bare-metal prostředích, včetně hardwarových bezpečnostních modulů (HSM) a čipových karet, a udržuje kryptografii bankovní úrovně uvnitř fyzických bezpečnostních hranic.
 
 ## Návrh krypto-agilní architektury
 
-Klasickým režimem selhání kryptografických migrací je napevno zakódovaný kód: předpoklady specifické pro algoritmus vepsané přímo do aplikační logiky, bolestivě znovuobjevované při každém přechodu. Trvalým cílem pro rok 2026 je **krypto-agilita** — abstrakční vrstva, která zachází s algoritmy jako s vyměnitelnými moduly za stabilním rozhraním, takže příští migrace je změnou konfigurace, nikoli přepisem celého systémového majetku.
+Klasickým režimem selhání kryptografických migrací je napevno zakódovaný kód: předpoklady specifické pro algoritmus vepsané přímo do aplikační logiky, bolestivě znovuobjevované při každém přechodu. Trvalým cílem pro rok 2026 je **krypto-agilita**: abstrakční vrstva, která zachází s algoritmy jako s vyměnitelnými moduly za stabilním rozhraním, takže příští migrace je změnou konfigurace, nikoli přepisem celého systémového majetku.
 
 Sekvence níže ukazuje, jak krypto-agilní wrapper KyberLib koordinuje hybridní (klasický plus postkvantový) handshake výměny klíčů:
 
@@ -213,7 +213,7 @@ Hybridní obálka je provozně rozhodující detail. Dokud postkvantové primiti
 
 Postkvantová bezpečnost není šifrovací starost back office; je to otázka governance na úrovni představenstva s osobními sázkami. Vrcholoví manažeři by měli migraci rámovat skrze fiduciární odpovědnost:
 
-- **Článek 5 DORA (governance a organizace)** ukládá osobní odpovědnost za bezpečnost ICT představenstvu. Open source, pozorovatelné testy jsou přímým důkazem, který audit osobní odpovědnosti požaduje — „vybrali jsme zkontrolovatelnou implementaci FIPS 203 a zde jsou její konformitní běhy" je obhajitelná odpověď; „náš dodavatel nás ujistil" nikoli.
+- **Článek 5 DORA (governance a organizace)** ukládá osobní odpovědnost za bezpečnost ICT představenstvu. Open source, pozorovatelné testy jsou přímým důkazem, který audit osobní odpovědnosti požaduje: „vybrali jsme zkontrolovatelnou implementaci FIPS 203 a zde jsou její konformitní běhy" je obhajitelná odpověď; „náš dodavatel nás ujistil" nikoli.
 - **Řízení modelového rizika (US Fed SR 11-7 / UK PRA SS1/23)** se vztahuje na architektury kryptografických wrapperů stejně jako na oceňovací modely. Abstrakční vrstvy by měly projít validací MRM, včetně výkonu za scénářů extrémního narušení.
 - **Kapitál na operační riziko podle Basel III** odměňuje prokázanou zralost kontrol. Otestované hybridní handshaky snižují dlouhodobý profil operačního rizika instituce, krátí kapitálovou přirážku a uvolňují bilanční kapacitu pro aktivní nasazení treasury.
 
@@ -225,7 +225,7 @@ G-SIB provozují transakční systémy zatížené legacy technologiemi, takže 
 
 ### Transakční a korporátní banky
 
-Důvěrnost napříč platebními kolejemi je podstatou franšízy. Protože se KyberLib kompiluje pro bare-metal cíle `no_std`, mohou transakční banky nasadit postkvantové handshaky přímo do hardwaru pro směrování plateb a řízení likvidity na edge — nejen do aplikační vrstvy.
+Důvěrnost napříč platebními kolejemi je podstatou franšízy. Protože se KyberLib kompiluje pro bare-metal cíle `no_std`, mohou transakční banky nasadit postkvantové handshaky přímo do hardwaru pro směrování plateb a řízení likvidity na edge: nejen do aplikační vrstvy.
 
 ### Regionální a menší banky
 

@@ -5,7 +5,7 @@
 """Smoke test: no EN UI strings leak into non-EN page chrome.
 
 When a translation pipeline misses an edge case, English UI strings
-end up on translated pages — visitor sees ``Subscribe`` on the FR
+end up on translated pages: visitor sees ``Subscribe`` on the FR
 newsletter pill, ``Latest`` on the FR home eyebrow, or
 ``Get in touch`` in the FR footer. These are exactly the regressions
 that hit FR during early rollout (``1× Latest``, ``1× Get in touch``).
@@ -13,7 +13,7 @@ that hit FR during early rollout (``1× Latest``, ``1× Get in touch``).
 This gate cross-references ``_data/i18n/en/strings.json`` (the
 canonical EN UI strings) against every non-EN page's chrome content.
 A hit means a string the EN reference treats as UI chrome surfaced
-verbatim on a translated page — almost certainly a translation gap.
+verbatim on a translated page: almost certainly a translation gap.
 
 We scope the search to chrome content only (everything outside
 ``<main>``) so legitimate quoted English text in article bodies
@@ -27,7 +27,7 @@ fails if a future translation gap silently slips through.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -60,7 +60,7 @@ _H1_RE = re.compile(r"<h1\b[^>]*>[\s\S]*?</h1>", re.IGNORECASE)
 _BANNER_ALT_TITLE_RE = re.compile(r'(alt="Banner for:)[^"]*"', re.IGNORECASE)
 
 # Strings that legitimately appear in EN form in every language's
-# chrome — brand names, technical terms, proper nouns. These are
+# chrome: brand names, technical terms, proper nouns. These are
 # whitelisted so the gate doesn't flag them.
 _GLOBAL_WHITELIST = (
     "Sebastien Rousseau",
@@ -105,7 +105,7 @@ _OG_TITLE_RE = re.compile(
 
 def _strip_chrome_noise(html: str) -> str:
     """Remove <main>, <script>, <style>, the lang switcher menu, and
-    per-page content metadata (title, description, keywords) — these
+    per-page content metadata (title, description, keywords): these
     are content-driven and can legitimately contain EN technical
     terms ("Large Language Models", "Post-Quantum Cryptography", …)
     as substrings of phrases."""
@@ -144,7 +144,7 @@ def _en_chrome_strings() -> list[str]:
             continue
         v = v.strip()
         if len(v) < 6:
-            # Too short — risk of matching incidentally in unrelated copy.
+            # Too short: risk of matching incidentally in unrelated copy.
             continue
         if v in _GLOBAL_WHITELIST:
             continue
@@ -177,11 +177,11 @@ def check_page(path: Path, en_strings: list[str]) -> list[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
     en_strings = _en_chrome_strings()
     if not en_strings:
-        print("warn: no EN reference strings — skipping leakage check", file=sys.stderr)
+        print("warn: no EN reference strings, skipping leakage check", file=sys.stderr)
         return 0
 
     all_problems: list[str] = []

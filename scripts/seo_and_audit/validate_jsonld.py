@@ -7,14 +7,14 @@
 Two passes, both surfacing the exact failure modes we've already hit on
 this site (so the next regression fails CI instead of shipping).
 
-Pass 1 — Schema.org JSON-LD inside *.html
+Pass 1: Schema.org JSON-LD inside *.html
   - malformed JSON inside <script type="application/ld+json">
   - missing required fields on the @types we use
   - broken URLs (empty href="" / src="" leaking back in)
   - duplicate @id collisions across the graph
   - unresolved {{template}} placeholders that escaped the SSG pass
 
-Pass 2 — XML feeds (*.xml)
+Pass 2: XML feeds (*.xml)
   - XML well-formedness via xml.etree (catches bare `&` regressions, the
     Static Site Generator RSS double-escape, malformed nesting, etc.)
   - RSS feeds: every channel has title + link + description, every item
@@ -24,7 +24,7 @@ Pass 2 — XML feeds (*.xml)
   - Sitemap: every <url> has a <loc>; every <loc> is a parseable URL
   - News sitemap: every <url> has a <news:news> child
 
-This is not a full spec validator — for that, Google's Rich Results
+This is not a full spec validator: for that, Google's Rich Results
 Test and the W3C Feed Validation Service exist as web tools.
 
 Run:
@@ -36,7 +36,7 @@ reported but don't fail the build.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -87,12 +87,12 @@ def validate_meta_csp(html: str) -> list[str]:
     """Assert the per-page meta CSP exists, has a script-src directive,
     that directive has at least one sha256-* token (hash-pinned inline),
     and does NOT contain 'unsafe-inline' (which would defeat the
-    hash-pinning point). Returns a list of error strings — empty if OK."""
+    hash-pinning point). Returns a list of error strings: empty if OK."""
     errors: list[str] = []
     csp = _extract_meta_csp(html)
     if csp is None:
         errors.append(
-            "meta CSP missing — site relies on it for hash-pinned inline-script enforcement"
+            "meta CSP missing: site relies on it for hash-pinned inline-script enforcement"
         )
         return errors
     m = SCRIPT_SRC_RE.search(csp)
@@ -101,12 +101,10 @@ def validate_meta_csp(html: str) -> list[str]:
         return errors
     script_src = m.group(1)
     if "'unsafe-inline'" in script_src:
-        errors.append(
-            "meta CSP script-src contains 'unsafe-inline' — defeats hash-only enforcement"
-        )
+        errors.append("meta CSP script-src contains 'unsafe-inline': defeats hash-only enforcement")
     if "sha256-" not in script_src:
         errors.append(
-            "meta CSP script-src has no sha256-* hash tokens — inline JSON-LD would fail to load"
+            "meta CSP script-src has no sha256-* hash tokens: inline JSON-LD would fail to load"
         )
     return errors
 
@@ -124,17 +122,17 @@ def validate_article_furniture(html: str) -> list[str]:
     if '"@type":"BlogPosting"' not in html:
         return errors
     if 'class="article-tags"' not in html:
-        errors.append("missing .article-tags — tag badges not rendered after H1")
+        errors.append("missing .article-tags: tag badges not rendered after H1")
     if 'class="article-meta"' not in html:
-        errors.append("missing .article-meta — author/date/read-time bar not rendered")
+        errors.append("missing .article-meta: author/date/read-time bar not rendered")
     if 'class="author-card"' not in html:
-        errors.append("missing .author-card — author E-E-A-T bio not rendered at post end")
+        errors.append("missing .author-card: author E-E-A-T bio not rendered at post end")
     if 'class="post-pagination"' not in html:
-        errors.append("missing .post-pagination — prev/next article nav not rendered")
+        errors.append("missing .post-pagination: prev/next article nav not rendered")
     return errors
 
 
-# Required-property table per @type. Keep narrow — false positives are
+# Required-property table per @type. Keep narrow: false positives are
 # more expensive than missing a real issue, and the Rich Results Test
 # covers the wider spec.
 REQUIRED: dict[str, set[str]] = {
@@ -215,7 +213,7 @@ def _check_node_id_unique(
 
 def _check_node_empty_urls(type_str: str, node: dict, errors: list[str]) -> None:
     """Catch the empty-href / empty-src regression that bit us on the Lucy
-    post — Schema.org url-shaped fields must never be the literal empty
+    post: Schema.org url-shaped fields must never be the literal empty
     string."""
     for key in _EMPTYABLE_URL_FIELDS:
         val = node.get(key)
@@ -240,14 +238,14 @@ def _validate_jsonld_block(
         errors.append(f"block#{i}: invalid JSON ({e.msg} at line {e.lineno} col {e.colno})")
         return
     # iter_typed_nodes yields a node once per entry in its @type, so the
-    # required-field and empty-url checks run per type — which is what they
+    # required-field and empty-url checks run per type: which is what they
     # want. The @id uniqueness check does not: a node typed
     # ["Organization", "Brand"] is one node with one @id, and visiting it
     # twice made it collide with itself. That single pattern produced 10051
     # warnings across the site, enough to bury a real collision.
     visited: set[int] = set()
     for type_str, node in iter_typed_nodes(data):
-        # Skip pure @id references — pointers to nodes defined elsewhere,
+        # Skip pure @id references: pointers to nodes defined elsewhere,
         # not full node definitions.
         keys_no_at = {k.lstrip("@") for k in node}
         if keys_no_at <= {"type", "id"}:
@@ -263,11 +261,11 @@ def validate_page(path: Path) -> tuple[list[str], list[str]]:
     errors: list[str] = []
     warnings: list[str] = []
     raw_html = path.read_text(encoding="utf-8", errors="ignore")
-    # Meta-CSP defence check runs against the RAW html — comments shouldn't
+    # Meta-CSP defence check runs against the RAW html: comments shouldn't
     # affect attribute extraction, and the meta tag isn't inside one anyway.
     errors.extend(validate_meta_csp(raw_html))
     errors.extend(validate_article_furniture(raw_html))
-    # Strip HTML comments first — they can contain literal
+    # Strip HTML comments first: they can contain literal
     # <script type="application/ld+json"> text (documentation) that we
     # don't want the regex to match as a real script block.
     html = COMMENT_RE.sub("", raw_html)
@@ -281,7 +279,7 @@ def validate_page(path: Path) -> tuple[list[str], list[str]]:
 
 
 # ---------------------------------------------------------------------------
-# Pass 2 — XML feed validation
+# Pass 2: XML feed validation
 # ---------------------------------------------------------------------------
 
 # Atom namespace. RSS doesn't use a namespace; news-sitemap uses several.
@@ -296,7 +294,7 @@ def _localname(tag: str) -> str:
 
 # A URL is "tainted" if it's the kind of regression Static Site Generator keeps shipping:
 # localhost host, IPv4 loopback, or a `/.meta/` artefact path. These are the
-# exact patterns the postbuild URL-repair pass rewrites — this check is the
+# exact patterns the postbuild URL-repair pass rewrites: this check is the
 # loud failure surface for when that repair stops working.
 TAINTED_URL_RE = re.compile(
     r"(?:"
@@ -307,7 +305,7 @@ TAINTED_URL_RE = re.compile(
 )
 
 # RFC 822 date used by RSS 2.0 (e.g. "Mon, 11 May 2026 06:06:06 +0000").
-# We accept the "Day, DD Mon YYYY HH:MM:SS ±HHMM" shape — Google + most
+# We accept the "Day, DD Mon YYYY HH:MM:SS ±HHMM" shape, Google + most
 # feed readers reject anything looser.
 RFC822_RE = re.compile(
     r"^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), "
@@ -551,7 +549,7 @@ _CHANGEFREQ = frozenset({"always", "hourly", "daily", "weekly", "monthly", "year
 
 
 def _sitemap_url_optional_fields(url: ET.Element, i: int, warnings: list[str]) -> None:
-    """<lastmod>, <changefreq> and <priority> — all optional, all warn-only."""
+    """<lastmod>, <changefreq> and <priority>: all optional, all warn-only."""
     lastmod = url.find(f"{{{_SITEMAP_NS}}}lastmod")
     if lastmod is not None and lastmod.text and not RFC3339_RE.match(lastmod.text.strip()):
         warnings.append(f"sitemap: url[{i}] <lastmod> not ISO 8601: {lastmod.text!r}")
@@ -581,7 +579,7 @@ def _validate_sitemap_url(
     warnings: list[str],
 ) -> None:
     """One <url>: <loc> is mandatory and must be absolute; everything else is
-    advisory. A missing <loc> short-circuits — there is nothing to check."""
+    advisory. A missing <loc> short-circuits: there is nothing to check."""
     loc = url.find(f"{{{_SITEMAP_NS}}}loc")
     loc_text = (loc.text or "").strip() if (loc is not None and loc.text) else ""
     if not loc_text:

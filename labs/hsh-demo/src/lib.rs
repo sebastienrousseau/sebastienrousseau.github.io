@@ -1,4 +1,4 @@
-//! In-browser companion to the `hsh` crate — wraps the same algorithm
+//! In-browser companion to the `hsh` crate: wraps the same algorithm
 //! family (SHA-256, BLAKE3, Argon2id) for live interactive demos on the
 //! hsh project page. The published `hsh` crate cannot yet be linked
 //! against here because two of its transitive dependencies don't build

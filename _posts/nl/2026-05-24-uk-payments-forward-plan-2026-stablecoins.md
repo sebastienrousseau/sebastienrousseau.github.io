@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK Payments Forward Plan 2026, stablecoins VK, getokeniseerde deposito's VK, open banking FCA, PSR FCA consolidatie, AI-agentbetalingen VK, Wholesale Digital Markets Champion, Chris Woolard, regelgeving betalingsdiensten"
 language: "nl"
-excerpt: "Het UK Payments Forward Plan en het beleidspakket van april 2026 leggen één regelgevende perimeter vast voor traditionele betalingen, stablecoins, getokeniseerde deposito's, open banking en agentische betalingen. De strategische vraag voor Britse banken is verschoven van \"welk product lanceren we\" naar \"welke architectuur orchestreren we\" — beleid, product, data, railkeuze, risicocontroles en bewijs verbonden in één bedrijfsmodel dat toezichthouders kunnen superviseren en cliënten kunnen gebruiken. De instellingen die winnen zijn die welke realtime fraude-, liquiditeits-, compliance-, afwikkelings- en operationeel-risicobeslissingen behandelen als één ontwerpvraagstuk."
+excerpt: "Het UK Payments Forward Plan en het beleidspakket van april 2026 leggen één regelgevende perimeter vast voor traditionele betalingen, stablecoins, getokeniseerde deposito's, open banking en agentische betalingen. De strategische vraag voor Britse banken is verschoven van \"welk product lanceren we\" naar \"welke architectuur orchestreren we\": beleid, product, data, railkeuze, risicocontroles en bewijs verbonden in één bedrijfsmodel dat toezichthouders kunnen superviseren en cliënten kunnen gebruiken. De instellingen die winnen zijn die welke realtime fraude-, liquiditeits-, compliance-, afwikkelings- en operationeel-risicobeslissingen behandelen als één ontwerpvraagstuk."
 last_reviewed: "2026-05-24"
 layout: "report"
 locale: "nl_NL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-st
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "De Britse beleidsblauwdruk voor betalingsverkeer in 2026 — stablecoins, getokeniseerde deposito's, open banking, AI-agentbetalingen, PSR/FCA-consolidatie en de rol van Wholesale Digital Markets Champion."
+item_description: "De Britse beleidsblauwdruk voor betalingsverkeer in 2026: stablecoins, getokeniseerde deposito's, open banking, AI-agentbetalingen, PSR/FCA-consolidatie en de rol van Wholesale Digital Markets Champion."
 item_guid: "https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026/rss.xml"
 item_pub_date: "Sun, 24 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "De Britse beleidsblauwdruk voor betalingsverkeer in 2026 — stablecoins, getokeniseerde deposito's, open banking, AI-agentbetalingen, PSR/FCA-consolidatie en de rol van Wholesale Digital Markets Champion."
+twitter_description: "De Britse beleidsblauwdruk voor betalingsverkeer in 2026: stablecoins, getokeniseerde deposito's, open banking, AI-agentbetalingen, PSR/FCA-consolidatie en de rol van Wholesale Digital Markets Champion."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Het UK Payments Forward Plan en het beleidspakket van april 2026 leggen één regelgevende perimeter vast voor traditionele betalingen, stablecoins, getokeniseerde deposito's, open banking en agentische betalingen. De strategische vraag voor Britse banken is verschoven van "welk product lanceren we" naar "welke architectuur orchestreren we" — beleid, product, data, railkeuze, risicocontroles en bewijs verbonden in één bedrijfsmodel dat toezichthouders kunnen superviseren en cliënten kunnen gebruiken. De instellingen die winnen zijn die welke realtime fraude-, liquiditeits-, compliance-, afwikkelings- en operationeel-risicobeslissingen behandelen als één ontwerpvraagstuk.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Het UK Payments Forward Plan en het beleidspakket van april 2026 leggen één regelgevende perimeter vast voor traditionele betalingen, stablecoins, getokeniseerde deposito's, open banking en agentische betalingen. De strategische vraag voor Britse banken is verschoven van "welk product lanceren we" naar "welke architectuur orchestreren we": beleid, product, data, railkeuze, risicocontroles en bewijs verbonden in één bedrijfsmodel dat toezichthouders kunnen superviseren en cliënten kunnen gebruiken. De instellingen die winnen zijn die welke realtime fraude-, liquiditeits-, compliance-, afwikkelings- en operationeel-risicobeslissingen behandelen als één ontwerpvraagstuk.</p>
 <p class="post-lead-heading"><strong>Belangrijkste conclusies</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Betalingsbeleid is strategisch, geen productnieuws.</strong> Het Forward Plan koppelt betalingen aan bedrijfsmodel, weerbaarheid, klantwaarde en regelgevingsbewijs — geen smalle productlancering.</li>
-  <li><strong>Het ontwerpprincipe is één regelgevende perimeter.</strong> Stablecoins, getokeniseerde deposito's, agentische betalingen, open banking en traditionele rails horen binnen dezelfde controle-, audit- en aansprakelijkheidsarchitectuur — niet in afzonderlijke sandboxes.</li>
+  <li><strong>Betalingsbeleid is strategisch, geen productnieuws.</strong> Het Forward Plan koppelt betalingen aan bedrijfsmodel, weerbaarheid, klantwaarde en regelgevingsbewijs: geen smalle productlancering.</li>
+  <li><strong>Het ontwerpprincipe is één regelgevende perimeter.</strong> Stablecoins, getokeniseerde deposito's, agentische betalingen, open banking en traditionele rails horen binnen dezelfde controle-, audit- en aansprakelijkheidsarchitectuur: niet in afzonderlijke sandboxes.</li>
   <li><strong>Het controlemodel moet realtime zijn.</strong> Fraude-, liquiditeits-, compliance-, afwikkelings- en operationeel-risicobeslissingen moeten draaien op workflow-snelheid, niet achteraf.</li>
   <li><strong>Datakwaliteit wordt een commercieel voordeel.</strong> Gestructureerde data, transactiecontext, auditlogs en identiteitssignalen vormen het substraat voor automatisering en de basis waarop cliënten een premium betalen.</li>
-  <li><strong>Fragmentatie is de vijand.</strong> Geïsoleerde pilots per rail / token / AI-use-case bouwen het komende decennium aan operationeel risico op — het winnende model is orchestratie met meetbare economics.</li>
+  <li><strong>Fragmentatie is de vijand.</strong> Geïsoleerde pilots per rail / token / AI-use-case bouwen het komende decennium aan operationeel risico op: het winnende model is orchestratie met meetbare economics.</li>
 </ul>
 </aside>
 <!-- lead-end -->

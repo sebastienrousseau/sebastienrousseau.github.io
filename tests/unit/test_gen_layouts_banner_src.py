@@ -5,7 +5,7 @@
 
 PR #396 added `<meta name="banner-src" content="{{banner}}">` to the about
 and page layouts so postbuild_lib.seo can rebuild og:image from the real
-banner — without it ssg scrapes the first body <img>, a share-button icon,
+banner: without it ssg scrapes the first body <img>, a share-button icon,
 and the social card renders small.
 
 But those two layouts are *generated*. Hand-editing them meant the next
@@ -60,7 +60,7 @@ def test_main_writes_the_meta_into_about_and_page(monkeypatch):
     """The regression test that matters.
 
     Exercises main()'s own wiring rather than calling with_banner_src()
-    directly — otherwise the helper can be perfectly correct while nothing
+    directly: otherwise the helper can be perfectly correct while nothing
     calls it, which is precisely the bug: the meta existed in the committed
     layouts and the generator quietly dropped it on every run.
     """
@@ -72,7 +72,7 @@ def test_main_writes_the_meta_into_about_and_page(monkeypatch):
     for name in sorted(gl._NEEDS_BANNER_SRC):
         assert name in written, f"{name} was not generated"
         assert 'name="banner-src"' in written[name], (
-            f"{name} was generated without the banner-src meta — "
+            f"{name} was generated without the banner-src meta: "
             "og:image will fall back to a share-button icon"
         )
 

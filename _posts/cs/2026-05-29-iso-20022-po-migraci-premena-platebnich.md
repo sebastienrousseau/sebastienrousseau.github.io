@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, strukturovaná adresa, CBPR+, produkty platebních dat, kódy účelu platby, korporátní treasury, odsouhlasení, screening sankcí, detekce podvodů, pacs.008, pain.001"
 language: "cs"
-excerpt: "ISO 20022 po migraci není uzavření projektu — je to start příležitosti datového produktu. Strukturované adresy, kódy účelu, fakturační detaily a bohaté stavové události se stávají produkty odsouhlasení, podvodů, likvidity a compliance. Otázka pro rok 2026 je disciplína návrhu: která platební data nesou který klientský workflow, oceněný pro kterou korporaci."
+excerpt: "ISO 20022 po migraci není uzavření projektu: je to start příležitosti datového produktu. Strukturované adresy, kódy účelu, fakturační detaily a bohaté stavové události se stávají produkty odsouhlasení, podvodů, likvidity a compliance. Otázka pro rok 2026 je disciplína návrhu: která platební data nesou který klientský workflow, oceněný pro kterou korporaci."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "cs_CZ"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Produktový plán ISO 20022 pro rok 2026 — strukturované adresy, kódy účelu, obohacené informace o převodu, odsouhlasení, screening sankcí, oprava plateb a treasury analytika."
+item_description: "Produktový plán ISO 20022 pro rok 2026: strukturované adresy, kódy účelu, obohacené informace o převodu, odsouhlasení, screening sankcí, oprava plateb a treasury analytika."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Produktový plán ISO 20022 pro rok 2026 — strukturované adresy, kódy účelu, obohacené informace o převodu, odsouhlasení, screening sankcí, oprava plateb a treasury analytika."
+twitter_description: "Produktový plán ISO 20022 pro rok 2026: strukturované adresy, kódy účelu, obohacené informace o převodu, odsouhlasení, screening sankcí, oprava plateb a treasury analytika."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> ISO 20022 po migraci není uzavření projektu — je to start příležitosti datového produktu. Strukturované adresy, kódy účelu, fakturační detaily, vyšetřovací zprávy a bohaté stavové události se stávají produkty odsouhlasení, podvodů, likvidity, compliance a analytiky, za které budou korporace platit prémii. Strategická otázka představenstva pro rok 2026 je disciplína návrhu: který produkt platebních dat nese který klientský workflow, které kontroly běží rychlostí workflow a jak ocenit orchestraci. Banky, které berou ISO 20022 jako dokončenou migraci, ztrácí datovou dividendu; banky, které jej berou jako produktovou platformu, ji znásobují.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> ISO 20022 po migraci není uzavření projektu: je to start příležitosti datového produktu. Strukturované adresy, kódy účelu, fakturační detaily, vyšetřovací zprávy a bohaté stavové události se stávají produkty odsouhlasení, podvodů, likvidity, compliance a analytiky, za které budou korporace platit prémii. Strategická otázka představenstva pro rok 2026 je disciplína návrhu: který produkt platebních dat nese který klientský workflow, které kontroly běží rychlostí workflow a jak ocenit orchestraci. Banky, které berou ISO 20022 jako dokončenou migraci, ztrácí datovou dividendu; banky, které jej berou jako produktovou platformu, ji znásobují.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Datová dividenda je reálná.</strong> Strukturované adresy + kódy účelu + informace o převodu + bohaté stavové události jsou komerční substrát, nejen pole compliance.</li>
-  <li><strong>Produkt nad migrací.</strong> Jakmile je 20022 v provozu, otázka se posouvá z „migrovali jsme" na „které datové produkty jsme postavili" — odsouhlasení, signály podvodů, prognózy likvidity, důkazy compliance.</li>
-  <li><strong>Reálný čas je odemčením.</strong> Data 20022 přinesou hodnotu, jen když plynou rychlostí workflow do rozhodování — dávkové reporty plýtvají investicí do strukturovaných dat.</li>
+  <li><strong>Produkt nad migrací.</strong> Jakmile je 20022 v provozu, otázka se posouvá z „migrovali jsme" na „které datové produkty jsme postavili": odsouhlasení, signály podvodů, prognózy likvidity, důkazy compliance.</li>
+  <li><strong>Reálný čas je odemčením.</strong> Data 20022 přinesou hodnotu, jen když plynou rychlostí workflow do rozhodování: dávkové reporty plýtvají investicí do strukturovaných dat.</li>
   <li><strong>Prémie je v orchestraci.</strong> Banky, které směrují daty 20022 obohacený provoz přes jednu vrstvu orchestrace, převyšují cenou banky, které pošlou CSV.</li>
   <li><strong>Fragmentace je nepřítel.</strong> Sila podle rail / podle produktu ztrácí mezi-railovou inteligenci, kterou bylo ISO 20022 navrženo umožnit.</li>
 </ul>

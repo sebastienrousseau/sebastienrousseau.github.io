@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "AI payments 2026, jìbìtì ìsanwó, ìpinnu ọ̀nà ìsanwó, ìdènà jìbìtì gidi-àkókò, ISO 20022 AI, ìfaradà ìsanwó, àyẹ̀wò ìṣòwò, ìhùmọ̀ owó"
 language: "yo"
-excerpt: "Ètò ìṣiṣẹ́ AI ti ìsanwó ní 2026 so jìbìtì, ìpinnu ọ̀nà, ìfaradà, àti ìbámu pọ̀ sí ipele ìpinnu ẹyọ kan ní ìyára iṣẹ́. Ìbéèrè ìlànà fún àwọn bánkì ni ìbáwí ìpilẹ̀ṣẹ̀ — èwo ni ìṣàkóso AI ń ṣiṣẹ́ gidi-àkókò lórí iṣẹ́ wo — kì í ṣe irinṣẹ́ kékeré tí a ó dán wò."
+excerpt: "Ètò ìṣiṣẹ́ AI ti ìsanwó ní 2026 so jìbìtì, ìpinnu ọ̀nà, ìfaradà, àti ìbámu pọ̀ sí ipele ìpinnu ẹyọ kan ní ìyára iṣẹ́. Ìbéèrè ìlànà fún àwọn bánkì ni ìbáwí ìpilẹ̀ṣẹ̀, èwo ni ìṣàkóso AI ń ṣiṣẹ́ gidi-àkókò lórí iṣẹ́ wo, kì í ṣe irinṣẹ́ kékeré tí a ó dán wò."
 last_reviewed: "2026-05-27"
 layout: "report"
 locale: "yo_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-27-ai-operating-system-payment
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àwòṣe AI ìsanwó 2026 — jìbìtì, ìpinnu ọ̀nà, ìfaradà, ìbámu, ìhùmọ̀ owó, àyẹ̀wò ìṣòwò, agentic commerce, àti ìmọ̀ data ISO 20022."
+item_description: "Àwòṣe AI ìsanwó 2026: jìbìtì, ìpinnu ọ̀nà, ìfaradà, ìbámu, ìhùmọ̀ owó, àyẹ̀wò ìṣòwò, agentic commerce, àti ìmọ̀ data ISO 20022."
 item_guid: "https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026/rss.xml"
 item_pub_date: "Wed, 27 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àwòṣe AI ìsanwó 2026 — jìbìtì, ìpinnu ọ̀nà, ìfaradà, ìbámu, ìhùmọ̀ owó, àyẹ̀wò ìṣòwò, agentic commerce, àti ìmọ̀ data ISO 20022."
+twitter_description: "Àwòṣe AI ìsanwó 2026: jìbìtì, ìpinnu ọ̀nà, ìfaradà, ìbámu, ìhùmọ̀ owó, àyẹ̀wò ìṣòwò, agentic commerce, àti ìmọ̀ data ISO 20022."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> AI nínú ìsanwó ti kọjá láti àwọn dáṣíbọ̀ọ̀dù àyẹ̀wò sí ipò ètò ìṣiṣẹ́ AI ní 2026 — ó ń ṣiṣẹ́ àyẹ̀wò jìbìtì, àtúnṣe ìsanwó, ìpinnu ọ̀nà, ìhùmọ̀ owó tó ń sàn, ìbámu AML àti ìfòfindè, àti ìṣàkóso agentic commerce ní ìyára iṣẹ́. Ìbéèrè ìlànà fún àwọn bánkì kì í ṣe "irinṣẹ́ AI wo ni a ó dán wò" mọ́ bí kò ṣe ìbáwí ìpilẹ̀ṣẹ̀: èwo ni ìṣàkóso AI ń ṣiṣẹ́ gidi-àkókò lórí iṣẹ́ wo, ta ni ó ní ìṣàlàyé, àti bí a ṣe lè fún àwọn alábòójútó ní ẹ̀rí àwọn ìpinnu náà. Àwòṣe tó ń borí ni ìṣètò pẹ̀lú ọrọ̀-ajé tí a lè wọ̀nwọ́n — kì í ṣe àwọn ìdánwò tí a yà sọ́tọ̀ lórí àwọn legacy tí ó rọrùn láti ṣẹ̀.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> AI nínú ìsanwó ti kọjá láti àwọn dáṣíbọ̀ọ̀dù àyẹ̀wò sí ipò ètò ìṣiṣẹ́ AI ní 2026: ó ń ṣiṣẹ́ àyẹ̀wò jìbìtì, àtúnṣe ìsanwó, ìpinnu ọ̀nà, ìhùmọ̀ owó tó ń sàn, ìbámu AML àti ìfòfindè, àti ìṣàkóso agentic commerce ní ìyára iṣẹ́. Ìbéèrè ìlànà fún àwọn bánkì kì í ṣe "irinṣẹ́ AI wo ni a ó dán wò" mọ́ bí kò ṣe ìbáwí ìpilẹ̀ṣẹ̀: èwo ni ìṣàkóso AI ń ṣiṣẹ́ gidi-àkókò lórí iṣẹ́ wo, ta ni ó ní ìṣàlàyé, àti bí a ṣe lè fún àwọn alábòójútó ní ẹ̀rí àwọn ìpinnu náà. Àwòṣe tó ń borí ni ìṣètò pẹ̀lú ọrọ̀-ajé tí a lè wọ̀nwọ́n: kì í ṣe àwọn ìdánwò tí a yà sọ́tọ̀ lórí àwọn legacy tí ó rọrùn láti ṣẹ̀.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>AI ni OS ti ìsanwó, kì í ṣe ẹ̀yà.</strong> Jìbìtì, ìpinnu ọ̀nà, ìfaradà, àti ìbámu ń pín ipele ìpinnu kan kan náà — AI tí a yà sọ́tọ̀ fún iṣẹ́ kọ̀ọ̀kan ń tún kọ́ ìṣírò ìṣọ̀kan tí ó yẹ kí ó pa rẹ́.</li>
+  <li><strong>AI ni OS ti ìsanwó, kì í ṣe ẹ̀yà.</strong> Jìbìtì, ìpinnu ọ̀nà, ìfaradà, àti ìbámu ń pín ipele ìpinnu kan kan náà: AI tí a yà sọ́tọ̀ fún iṣẹ́ kọ̀ọ̀kan ń tún kọ́ ìṣírò ìṣọ̀kan tí ó yẹ kí ó pa rẹ́.</li>
   <li><strong>Gidi-àkókò kò sí ìfọ̀rọ̀wérọ̀.</strong> Àwọn ìpinnu AML, ìfòfindè, owó tó ń sàn, jìbìtì, àti ewu iṣẹ́ gbọ́dọ̀ ṣiṣẹ́ ní ìyára ìsanwó kíákíá, kì í ṣe ní batch.</li>
   <li><strong>Ìṣàlàyé ni odi.</strong> Àwọn bánkì tí ó lè mú àwọn ìdí tí a lè ṣàyẹ̀wò, tí ó tọ́ jáde fún ìpinnu kọ̀ọ̀kan dáàbò bo orúkọ tí a ṣàkóso lòdì sí ìyára fintech aṣaájú.</li>
   <li><strong>Ìpọ́n data jẹ́ àǹfààní ìṣòwò.</strong> Ìmúgbòòrò ISO 20022 tí a ṣètò + àwọn àmì ìdánimọ̀ + àwọn ìpìlẹ̀ ìwà ni ìpilẹ̀ tí àwọn ìṣàkóso AI ń ṣiṣẹ́ lórí.</li>
-  <li><strong>Ìpínyà ni ọ̀tá.</strong> Àwọn ìdánwò AI fún-ọ̀nà / fún-ọjà / fún-aṣẹ ń kọ́ ọdún mẹ́wàá tí ó tẹ̀lé ti ewu iṣẹ́ — ìṣètò pẹ̀lú ọrọ̀-ajé tí a lè wọ̀nwọ́n nìkan ló ń borí.</li>
+  <li><strong>Ìpínyà ni ọ̀tá.</strong> Àwọn ìdánwò AI fún-ọ̀nà / fún-ọjà / fún-aṣẹ ń kọ́ ọdún mẹ́wàá tí ó tẹ̀lé ti ewu iṣẹ́: ìṣètò pẹ̀lú ọrọ̀-ajé tí a lè wọ̀nwọ́n nìkan ló ń borí.</li>
 </ul>
 </aside>
 <!-- lead-end -->

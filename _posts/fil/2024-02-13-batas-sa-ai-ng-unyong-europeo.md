@@ -1,7 +1,7 @@
 ---
 title: "Ang batas sa AI ng Unyong Europeo: paghubog sa pandaigdigang regulasyon ng AI"
 tags: "EU, AI, Regulation, Ethics, Innovation, Transparency, Governance, Standards, Consumer Rights, Technology, ISO 20022, post-quantum cryptography"
-subtitle: "Isang paraang nakabatay sa panganib, ipinagbabawal na gawi, at multang umaabot sa 7% ng pandaigdigang kita — ang unang masaklaw na batas sa AI."
+subtitle: "Isang paraang nakabatay sa panganib, ipinagbabawal na gawi, at multang umaabot sa 7% ng pandaigdigang kita: ang unang masaklaw na batas sa AI."
 description: "Ang AI Act ng Unyong Europeo: ang paraang nakabatay sa panganib, ang ipinagbabawal na gawi, ang kahingian sa mga aplikasyong mataas ang panganib, ang karapatan ng mamimili, at ang multang umaabot sa 35 milyong euro o 7% ng pandaigdigang kita."
 date: "Feb 13, 2024"
 language: "fil-PH"

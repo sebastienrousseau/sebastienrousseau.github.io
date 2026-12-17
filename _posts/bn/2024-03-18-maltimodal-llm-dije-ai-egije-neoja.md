@@ -85,11 +85,11 @@ MM1-এর শক্তি হলো visual input থেকে coherent text ত
 
 MM1 উন্নত MLLM architecture তৈরির ভিত্তি দেয়। ভবিষ্যৎ কাজের বড় অংশ হবে আরও adaptive connector, efficient attention এবং বাস্তব জগতের জন্য আরও ভালো multimodal evaluation।
 
-> গতকালের চিন্তা না করে আগামীকাল তৈরি করি। — **Steve Jobs**
+> গতকালের চিন্তা না করে আগামীকাল তৈরি করি।: **Steve Jobs**
 
 বাস্তব প্রয়োগ বিস্তৃত: screen-aware assistant, শিক্ষা-টুল, document workflow, creative content generation এবং human-machine interface। তবে বেশি modality মানে বেশি validation burden। মডেল শক্তিশালী হয়, কিন্তু audit ও evaluation-ও কঠিন হয়।
 
-> AI-এর পরবর্তী বড় ধাপ হবে এমন machine, যা তার চারপাশের বিশ্বকে আরও ভালোভাবে বুঝবে এবং আগে না দেখা data নিয়েও reason করতে পারবে। — **Yann LeCun**
+> AI-এর পরবর্তী বড় ধাপ হবে এমন machine, যা তার চারপাশের বিশ্বকে আরও ভালোভাবে বুঝবে এবং আগে না দেখা data নিয়েও reason করতে পারবে।: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

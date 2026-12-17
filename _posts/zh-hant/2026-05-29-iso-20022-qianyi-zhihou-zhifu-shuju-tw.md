@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年 ISO 20022 產品藍圖 — 結構化地址、用途代碼、豐富匯款資訊、對帳、制裁篩查、支付修補與財資分析。"
+item_description: "2026 年 ISO 20022 產品藍圖：結構化地址、用途代碼、豐富匯款資訊、對帳、制裁篩查、支付修補與財資分析。"
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年 ISO 20022 產品藍圖 — 結構化地址、用途代碼、豐富匯款資訊、對帳、制裁篩查、支付修補與財資分析。"
+twitter_description: "2026 年 ISO 20022 產品藍圖：結構化地址、用途代碼、豐富匯款資訊、對帳、制裁篩查、支付修補與財資分析。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -92,7 +92,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>核心要點</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>資料紅利確實存在。</strong>結構化地址、用途代碼、匯款資訊明細與豐富狀態事件是商業基礎,而非單純的合規欄位。</li>
-  <li><strong>產品優先於遷移。</strong>當 ISO 20022 已在運轉,問題從「是否完成遷移」轉為「打造了哪些資料產品」 — 對帳、詐欺訊號、流動性預測與合規證據。</li>
+  <li><strong>產品優先於遷移。</strong>當 ISO 20022 已在運轉,問題從「是否完成遷移」轉為「打造了哪些資料產品」：對帳、詐欺訊號、流動性預測與合規證據。</li>
   <li><strong>即時化是關鍵突破。</strong>只有以工作流速度流入決策的 ISO 20022 資料才能創造價值;批次報表只會浪費這項結構化資料投資。</li>
   <li><strong>溢價來自編排。</strong>以單一編排層串接 ISO 20022 強化資料的銀行,定價優於僅輸出 CSV 的同業。</li>
   <li><strong>碎片化是大敵。</strong>各支付軌道、各產品的孤島會失去 ISO 20022 原本要啟動的跨軌道情報。</li>

@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "A CBOM, amivel a bankok nem rendelkeznek: feltárás 2028-ig"
 short_name: "sebastienrousseau"
-subtitle: "Mérnöki olvasat banki CTO-knak és biztonsági architektúra-vezetőknek: az első posztkvantum határidő nem migrációs, hanem feltárási határidő — a DORA által amúgy is előírt IKT-eszköznyilvántartás pedig mindent rögzít egy eszközről, kivéve a benne futó kriptográfiát."
+subtitle: "Mérnöki olvasat banki CTO-knak és biztonsági architektúra-vezetőknek: az első posztkvantum határidő nem migrációs, hanem feltárási határidő, a DORA által amúgy is előírt IKT-eszköznyilvántartás pedig mindent rögzít egy eszközről, kivéve a benne futó kriptográfiát."
 tags: "posztkvantum, kriptográfia, CBOM, CycloneDX, DORA, kriptográfiai agilitás, biztonsági architektúra, bankszektor, SBOM, NIST, NCSC, szabályozói megfelelés"
 theme-color: "0, 83, 191"
 title: "Nem migrálható, ami nincs leltárban: a bankok hiányzó CBOM-ja"
@@ -85,18 +85,18 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Nem migrálható, ami nincs leltárban: a kriptográfiai anyagjegyzék, amellyel a bankok máig nem rendelkeznek
 
-**A bankszektor minden posztkvantum ütemterve olyan leltárt feltételez, amely nem létezik.** A tervek megvannak, az irányítóbizottságok üléseznek, a mutatók sárgán állnak. Az egész alatt ott lapul a feltevés, hogy valaki, valahol elő tud állítani egy listát arról, hol végez a bank kriptográfiai műveletet — melyik algoritmussal, milyen kulcshosszal, melyik könyvtárral, melyik tanúsítvánnyal, milyen lejárattal. Szinte egyetlen intézmény sem tudja. Az NCSC első mérföldköve nem migrációs mérföldkő: **feltárási és leltározási** mérföldkő, 2028-as határidővel — és éppen ezt nem árazta be senki.
+**A bankszektor minden posztkvantum ütemterve olyan leltárt feltételez, amely nem létezik.** A tervek megvannak, az irányítóbizottságok üléseznek, a mutatók sárgán állnak. Az egész alatt ott lapul a feltevés, hogy valaki, valahol elő tud állítani egy listát arról, hol végez a bank kriptográfiai műveletet: melyik algoritmussal, milyen kulcshosszal, melyik könyvtárral, melyik tanúsítvánnyal, milyen lejárattal. Szinte egyetlen intézmény sem tudja. Az NCSC első mérföldköve nem migrációs mérföldkő: **feltárási és leltározási** mérföldkő, 2028-as határidővel, és éppen ezt nem árazta be senki.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="A cikk összefoglalója">
-<p class="post-lead-tldr"><strong>Röviden.</strong> Az első posztkvantum határidő a feltárás, nem a migráció — az NCSC 2028-ra várja a kriptográfiai függőségek teljes képét, a 2031-es és 2035-ös migrációs mérföldkövek előtt. A bankok ezt nem tudják előállítani abból az eszköznyilvántartásból, amelyet a DORA amúgy is előír, mert az a nyilvántartás a szervert, a gazdát és a kritikusságot rögzíti, nem az algoritmust, a kulcshosszt, a könyvtárat vagy a tanúsítvány lejáratát. A hiányzó adatmodell a kriptográfiai anyagjegyzék (CBOM), amely mára a CycloneDX része és ECMA-424 néven szabvány. Ha ezt egyszeri PQC-táblázatként kezelik, nem fenntartott kontrollként, az a hiba viszi el a 2031-es mérföldkövet.</p>
+<p class="post-lead-tldr"><strong>Röviden.</strong> Az első posztkvantum határidő a feltárás, nem a migráció: az NCSC 2028-ra várja a kriptográfiai függőségek teljes képét, a 2031-es és 2035-ös migrációs mérföldkövek előtt. A bankok ezt nem tudják előállítani abból az eszköznyilvántartásból, amelyet a DORA amúgy is előír, mert az a nyilvántartás a szervert, a gazdát és a kritikusságot rögzíti, nem az algoritmust, a kulcshosszt, a könyvtárat vagy a tanúsítvány lejáratát. A hiányzó adatmodell a kriptográfiai anyagjegyzék (CBOM), amely mára a CycloneDX része és ECMA-424 néven szabvány. Ha ezt egyszeri PQC-táblázatként kezelik, nem fenntartott kontrollként, az a hiba viszi el a 2031-es mérföldkövet.</p>
 <p class="post-lead-heading"><strong>Legfontosabb tanulságok</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>A feltárás a szűk keresztmetszet.</strong> Az NCSC iránymutatása a kriptográfiai függőségek teljes képét 2028-ra, a legmagasabb prioritású migrációt 2031-re, a befejezést 2035-re teszi. A NIST IR 8547 az RSA és az ECC használatát 2030 után elavultnak minősíti, 2035 után pedig tiltja. A mérnöki mozgástér rövidebb, mint amit a címlapdátum sugall.</li>
   <li><strong>A DORA-nyilvántartása rossz alakú.</strong> Az Article 8 az IKT-eszközök azonosítását, osztályozását és függőségi feltérképezését írja elő. Ehhez egyetlen algoritmust, kulcshosszt vagy titkosítási csomagot sem kell rögzíteni. Két nyilvántartás, egy rés.</li>
-  <li><strong>A CBOM adatmodell, nem eszköz.</strong> A kriptográfiai eszközök támogatása bekerült a CycloneDX-be, amelyet ECMA-424 néven ratifikáltak — a CBOM tehát olyan BOM-dokumentum, amely a bank által már üzemeltetett SBOM-eszközláncon halad át.</li>
-  <li><strong>A feltárás négy probléma, nem egy.</strong> Forráskód, bináris állományok és konténerek, élő hálózati egyeztetés, valamint a beszállítói és hardveres állomány. Az első három szkennelhető. A negyedik szerződéses tanúsítási kérdés — és a nagybanki működés valódi kitettsége itt ül.</li>
+  <li><strong>A CBOM adatmodell, nem eszköz.</strong> A kriptográfiai eszközök támogatása bekerült a CycloneDX-be, amelyet ECMA-424 néven ratifikáltak: a CBOM tehát olyan BOM-dokumentum, amely a bank által már üzemeltetett SBOM-eszközláncon halad át.</li>
+  <li><strong>A feltárás négy probléma, nem egy.</strong> Forráskód, bináris állományok és konténerek, élő hálózati egyeztetés, valamint a beszállítói és hardveres állomány. Az első három szkennelhető. A negyedik szerződéses tanúsítási kérdés: és a nagybanki működés valódi kitettsége itt ül.</li>
 </ul>
 <p class="post-lead-related"><strong>Kapcsolódó olvasnivaló:</strong> <a href="https://sebastienrousseau.com/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026">A 2026-os posztkvantum biztonsági eredménytábla</a>, <a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">A KyberLib és a banki posztkvantum migráció</a>.</p>
 </aside>
@@ -106,16 +106,16 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **A sorrend: feltárás, majd agilitás, majd migráció.** Az NCSC iránymutatása 2028-ra tűz ki meghatározott feltárási mérföldkövet, 2031-re a legmagasabb prioritású migrációt, 2035-re a befejezést. Az az intézmény, amely a leltározás előtt kezd migrálni, azokat a rendszereket fogja migrálni, amelyekről történetesen tud.
 > - **A meglévő nyilvántartás nem válaszol a mostani kérdésre.** A DORA Article 8 előírja, hogy a pénzügyi szervezetek azonosítsák, osztályozzák és dokumentálják IKT-eszközeiket, és térképezzék fel a köztük lévő függőségeket. Egyetlen kriptográfiai tulajdonságot sem követel meg, így egy Article 8-nak megfelelő nyilvántartás lehet hiánytalan, és a kriptográfiai agilitás tervezéséhez mégis használhatatlan.
-> - **A szabvány már megvan.** A kriptográfiai eszközök — algoritmusok kulcsmérettel, móddal és görbével; kulcsok; tanúsítványok; protokollok — leírhatók a CycloneDX-ben, amely ECMA-424 néven jelent meg. Ez sémakérdés, nem beszerzési kérdés.
+> - **A szabvány már megvan.** A kriptográfiai eszközök: algoritmusok kulcsmérettel, móddal és görbével; kulcsok; tanúsítványok; protokollok: leírhatók a CycloneDX-ben, amely ECMA-424 néven jelent meg. Ez sémakérdés, nem beszerzési kérdés.
 > - **A legnehezebb negyedet nem Ön szkenneli.** A hardveres biztonsági modulokat, fizetési eszközöket, beszállítói beágyazott könyvtárakat és SaaS-szolgáltatókat nem lehet leltározni azzal, hogy szkennert irányítunk rájuk. A leltárnak ez a része szerződéses tanúsításból épül fel, és a kikötésnek előbb kell léteznie, mint az ütemtervnek.
 
 ## A határidő, amit senki nem árazott be
 
-Olvassa el figyelmesen a publikált migrációs ütemezéseket, és a sorrend egyértelmű. A National Cyber Security Centre útiterve a **feltárást — vagyis annak teljes képét, mely rendszerek és szolgáltatások támaszkodnak kriptográfiára — 2028-ra** teszi, a legmagasabb prioritású migrációs munkát **2031-re**, az összes rendszerre, szolgáltatásra és termékre kiterjedő befejezést pedig **2035-re**. A NIST átállási jelentése, az IR 8547, ezzel összeegyeztethető pályán fut: a kvantumtámadásra sérülékeny nyilvános kulcsú algoritmusok, köztük az RSA és az ECC, **2030** után elavultak, **2035** után pedig tiltottak.
+Olvassa el figyelmesen a publikált migrációs ütemezéseket, és a sorrend egyértelmű. A National Cyber Security Centre útiterve a **feltárást (vagyis annak teljes képét, mely rendszerek és szolgáltatások támaszkodnak kriptográfiára) 2028-ra** teszi, a legmagasabb prioritású migrációs munkát **2031-re**, az összes rendszerre, szolgáltatásra és termékre kiterjedő befejezést pedig **2035-re**. A NIST átállási jelentése, az IR 8547, ezzel összeegyeztethető pályán fut: a kvantumtámadásra sérülékeny nyilvános kulcsú algoritmusok, köztük az RSA és az ECC, **2030** után elavultak, **2035** után pedig tiltottak.
 
 A banki programok többsége 2035-öt rögzítette magában dátumként. Az ütemterv rossz végéről tervezni.
 
-Két dátum sokkal fontosabb. Az első 2028, mert a feltárás minden későbbi lépés bemenete — ismeretlen nevező mellett nem lehet migrációt terjedelmezni, árazni vagy ütemezni. A második 2030, mert szabályozott intézményben az „elavult” nem lágy szó: az a pont, ahol egy algoritmusra való további támaszkodás olyan döntéssé válik, amelyet valakinek alá kell írnia.
+Két dátum sokkal fontosabb. Az első 2028, mert a feltárás minden későbbi lépés bemenete: ismeretlen nevező mellett nem lehet migrációt terjedelmezni, árazni vagy ütemezni. A második 2030, mert szabályozott intézményben az „elavult” nem lágy szó: az a pont, ahol egy algoritmusra való további támaszkodás olyan döntéssé válik, amelyet valakinek alá kell írnia.
 
 Innentől 2028-ig kevesebb mint harminc hónap van. Ez egy, legfeljebb két költségvetési ciklus egy olyan képesség felépítésére, amelybe az intézmények többsége bele sem kezdett.
 
@@ -123,7 +123,7 @@ Innentől 2028-ig kevesebb mint harminc hónap van. Ez egy, legfeljebb két köl
 
 Itt jön az a rész, amely meglepi az embereket. A nagy európai bankok többsége már ma is részletes, rendszeresen felülvizsgált IKT-eszközleltárt vezet, mert a DORA erre kötelezi.
 
-A Regulation (EU) 2022/2554 Article 8 előírja, hogy a pénzügyi szervezetek azonosítsák, osztályozzák és megfelelően dokumentálják valamennyi IKT-támogatott üzleti funkciójukat, az ezeket kiszolgáló információs és IKT-eszközöket, valamint azok szerepét és függőségeit az IKT-kockázathoz képest — és hogy térképezzék fel ezen eszközök konfigurációját és a köztük lévő kapcsolatokat, folyamatos felülvizsgálat mellett.
+A Regulation (EU) 2022/2554 Article 8 előírja, hogy a pénzügyi szervezetek azonosítsák, osztályozzák és megfelelően dokumentálják valamennyi IKT-támogatott üzleti funkciójukat, az ezeket kiszolgáló információs és IKT-eszközöket, valamint azok szerepét és függőségeit az IKT-kockázathoz képest: és hogy térképezzék fel ezen eszközök konfigurációját és a köztük lévő kapcsolatokat, folyamatos felülvizsgálat mellett.
 
 Ez komoly leltár. És rossz alakú ehhez a problémához.
 
@@ -131,21 +131,21 @@ Ez komoly leltár. És rossz alakú ehhez a problémához.
 
 | Kérdés | IKT-eszköznyilvántartás (DORA Article 8) | Kriptográfiai leltár (CBOM) |
 | ---- | ---- | ---- |
-| Mi ez az eszköz, és ki a gazdája? | Igen — ez a nyilvántartás magja | Nem ez a célja |
-| Mennyire kritikus, és mitől függ? | Igen — osztályozás és függőségi feltérképezés | Az eszköznyilvántartásból öröklődik |
-| Milyen algoritmusokat használ, és hol? | **Nem** | Igen — komponensenként, kulcsmérettel, móddal és görbével |
+| Mi ez az eszköz, és ki a gazdája? | Igen: ez a nyilvántartás magja | Nem ez a célja |
+| Mennyire kritikus, és mitől függ? | Igen: osztályozás és függőségi feltérképezés | Az eszköznyilvántartásból öröklődik |
+| Milyen algoritmusokat használ, és hol? | **Nem** | Igen: komponensenként, kulcsmérettel, móddal és görbével |
 | Melyik könyvtár valósítja meg őket, melyik verzióban? | Részben, az SBOM révén, ha van ilyen | Igen, explicit kapcsolatként |
 | Milyen tanúsítványokat mutat be, és mikor járnak le? | Ritkán, és rendszerint külön PKI-eszközben | Igen |
-| Hol vannak a kulcsok, és hogyan védettek? | Nem | Igen — beleértve azt is, hogy HSM van-e az útvonalon |
+| Hol vannak a kulcsok, és hogyan védettek? | Nem | Igen: beleértve azt is, hogy HSM van-e az útvonalon |
 | Kvantumtámadásra sérülékeny ez az eszköz? | Nem vezethető le | **Közvetlenül megválaszolható** |
 
 Az utolsó sor az egész érvelés. Egy intézmény lehet teljes mértékben Article 8-konform, átmehet a vizsgálaton, és mégsem tudja megválaszolni, hogy „hány rendszerünk törik el 2030-ban”, anélkül hogy nulláról indítana egy feltárási projektet.
 
-Ez nem a DORA kritikája. Az Article 8 az ellenállóképességi és koncentrációs kérdések megválaszolására készült, és ezekre jól válaszol. Egyszerűen nem kriptográfiai agilitási kérdésre írták — a két nyilvántartást pedig össze kell kapcsolni, nem külön csapatok által birtokolt, külön táblázatokként futtatni.
+Ez nem a DORA kritikája. Az Article 8 az ellenállóképességi és koncentrációs kérdések megválaszolására készült, és ezekre jól válaszol. Egyszerűen nem kriptográfiai agilitási kérdésre írták: a két nyilvántartást pedig össze kell kapcsolni, nem külön csapatok által birtokolt, külön táblázatokként futtatni.
 
 ## Mit tartalmaz valójában egy CBOM
 
-A kriptográfiai anyagjegyzék (CBOM) egy rendszer kriptográfiai eszközeinek formális leltára — az algoritmusok, kulcsok, tanúsítványok és protokollok, valamint az őket használó szoftverkomponensekhez fűződő kapcsolataik.
+A kriptográfiai anyagjegyzék (CBOM) egy rendszer kriptográfiai eszközeinek formális leltára: az algoritmusok, kulcsok, tanúsítványok és protokollok, valamint az őket használó szoftverkomponensekhez fűződő kapcsolataik.
 
 A lényeges szerkezeti pont az, hogy nem új fájlformátum. A kriptográfiai eszközök támogatását a **CycloneDX**-be vezették be, az OWASP által támogatott anyagjegyzék-specifikációba, amely **ECMA-424** néven Ecma International szabványként jelent meg. A CBOM tehát olyan CycloneDX-dokumentum, amelyben ki vannak töltve a kriptográfiai mezők. Ugyanazzal a sémával validálódik, ugyanazokon a futószalagokon halad át, és ugyanabba az artefaktum-nyilvántartásba kerül, mint az SBOM-ok, amelyeket az intézmény ellátásilánc-célból már ma is előállít.
 
@@ -161,39 +161,39 @@ Ez többet számít, mint amennyire hangzik. A megvalósuló és az elakadó sza
 | **Protokoll** | Protokoll és verzió, a felkínált titkosítási csomagokkal | Mi az, amit ténylegesen egyeztetnek a vonalon, szemben azzal, amit a konfigurációs fájl állít? |
 | **Kapcsolódó komponens** | A fentieket megvalósító könyvtár, verzió és kódhely | Ha ezt a könyvtárat lecserélik, mi mozdul még vele? |
 
-Az utolsó sor az, ami a leltárból tervet csinál. Az algoritmusok listája megmondja a probléma méretét. Az algoritmusok listája **az őket megvalósító komponensekhez kapcsolva** megmondja a munka alakját — és egy migrációs sorrend valójában ebből épül fel.
+Az utolsó sor az, ami a leltárból tervet csinál. Az algoritmusok listája megmondja a probléma méretét. Az algoritmusok listája **az őket megvalósító komponensekhez kapcsolva** megmondja a munka alakját: és egy migrációs sorrend valójában ebből épül fel.
 
 ## A feltárás négy probléma, nem egy
 
 A programok bukásának leggyakoribb módja, hogy a feltárást egyetlen munkafolyamként kezelik. Négy különálló probléma, négy különböző eszközzel, négy különböző gazdával és nagyon eltérő megbízhatósági szinttel.
 
-**1. Forráskód — amit a kód kér.** A saját repozitóriumok statikus elemzése megtalálja a kriptográfiai hívásokat, a beégetett paramétereket és a meghívott könyvtárakat. Nyílt eszközkészlet létezik: a CBOMkit projekt és annak SonarQube-bővítménye kriptográfiai eszközöket észlel a forrásban, és CycloneDX-et állít elő. A legnagyobb megbízhatóság, a legszűkebb lefedettség — csak azt a kódot látja, amelyet Ön írt, és amelyet még ma is fordít.
+**1. Forráskód: amit a kód kér.** A saját repozitóriumok statikus elemzése megtalálja a kriptográfiai hívásokat, a beégetett paramétereket és a meghívott könyvtárakat. Nyílt eszközkészlet létezik: a CBOMkit projekt és annak SonarQube-bővítménye kriptográfiai eszközöket észlel a forrásban, és CycloneDX-et állít elő. A legnagyobb megbízhatóság, a legszűkebb lefedettség: csak azt a kódot látja, amelyet Ön írt, és amelyet még ma is fordít.
 
-**2. Bináris állományok és konténerek — ami ténylegesen kiszállításra kerül.** A forráselemzés kihagy mindent, ami fordított függőségként érkezik vagy egy alapképbe van sütve. A konténer- és fájlrendszer-szkennelés részben zárja ezt a rést. Számítson rá, hogy a két nézet eltér; maga az eltérés is megállapítás.
+**2. Bináris állományok és konténerek: ami ténylegesen kiszállításra kerül.** A forráselemzés kihagy mindent, ami fordított függőségként érkezik vagy egy alapképbe van sütve. A konténer- és fájlrendszer-szkennelés részben zárja ezt a rést. Számítson rá, hogy a két nézet eltér; maga az eltérés is megállapítás.
 
-**3. A hálózat — amit ténylegesen egyeztetnek.** A konfiguráció szándék, nem megfigyelés. Az élő TLS-egyeztetés passzív megfigyelése az állomány egészén az egyetlen módja annak, hogy kiderüljön: egy szolgáltatás, amely papíron TLS 1.3-at használ, még mindig elfogad valami régebbit egy olyan belső partnerrel, amely soha nem frissített. Egy fizetési állományban gyakran éppen az a partner számít.
+**3. A hálózat: amit ténylegesen egyeztetnek.** A konfiguráció szándék, nem megfigyelés. Az élő TLS-egyeztetés passzív megfigyelése az állomány egészén az egyetlen módja annak, hogy kiderüljön: egy szolgáltatás, amely papíron TLS 1.3-at használ, még mindig elfogad valami régebbit egy olyan belső partnerrel, amely soha nem frissített. Egy fizetési állományban gyakran éppen az a partner számít.
 
-**4. A beszállítói és hardveres állomány — amit egyáltalán nem lehet szkennelni.** Hardveres biztonsági modulok, fizetési terminálok, hálózati eszközök, nagygépes alrendszerek és a lánc minden SaaS-szolgáltatója. Ezekhez egyetlen szkenner sem ér el. Ezt a negyedet kérdezéssel, szerződéses alapon lehet leltározni — és a nagybanki működés valódi kitettsége itt sűrűsödik, mert a klíringet és a kiegyenlítést végző rendszerek aránytalanul nagy részben beszállítói szállításúak.
+**4. A beszállítói és hardveres állomány: amit egyáltalán nem lehet szkennelni.** Hardveres biztonsági modulok, fizetési terminálok, hálózati eszközök, nagygépes alrendszerek és a lánc minden SaaS-szolgáltatója. Ezekhez egyetlen szkenner sem ér el. Ezt a negyedet kérdezéssel, szerződéses alapon lehet leltározni: és a nagybanki működés valódi kitettsége itt sűrűsödik, mert a klíringet és a kiegyenlítést végző rendszerek aránytalanul nagy részben beszállítói szállításúak.
 
 A negyedikkel érdemes most kezdeni, mert ennek a legnagyobb az átfutási ideje, és nem mérnöki feladat. Beszerzési feladat: kriptográfiai közzétételi és kriptográfiai agilitási kikötést kell beemelni a szerződésbe és a megújítási sablonba, hogy 2028-ra a válasz szállítói kötelezettségként érkezzen, ne szívességként. Minden negyedév, amelyben az a kikötés nincs benne a sablonban, egy negyedévnyi olyan megújítás, amelyet később újra fel kell nyitni.
 
 ## Kontroll legyen belőle, ne projekt
 
-Az a hibamód, amelyre fogadnék, nem az, hogy a bankok kihagyják a leltárt. Hanem hogy egyszeri munkaként rendelik meg, 2028-ban leszállítanak egy védhető pillanatképet, aztán hagyják elavulni — mert posztkvantum projekttermékként finanszírozták, nem fenntartott kontrollként építették.
+Az a hibamód, amelyre fogadnék, nem az, hogy a bankok kihagyják a leltárt. Hanem hogy egyszeri munkaként rendelik meg, 2028-ban leszállítanak egy védhető pillanatképet, aztán hagyják elavulni: mert posztkvantum projekttermékként finanszírozták, nem fenntartott kontrollként építették.
 
-A kriptográfiai leltár gyorsabban avul, mint egy eszköznyilvántartás. A tanúsítványok rotálódnak. A könyvtárakat a függőségi automatizálás emeli. Megváltozik egy alapkép, és egy egész szolgáltatás észrevétlenül más TLS-vermet kap. Egy 2028-ban készült pillanatkép 2029-re érdemben hibás lesz — pontosan akkor, amikor a 2031-es prioritizálási munka támaszkodna rá.
+A kriptográfiai leltár gyorsabban avul, mint egy eszköznyilvántartás. A tanúsítványok rotálódnak. A könyvtárakat a függőségi automatizálás emeli. Megváltozik egy alapkép, és egy egész szolgáltatás észrevétlenül más TLS-vermet kap. Egy 2028-ban készült pillanatkép 2029-re érdemben hibás lesz: pontosan akkor, amikor a 2031-es prioritizálási munka támaszkodna rá.
 
 Három elköteleződés akadályozza ezt meg.
 
 **A futószalagon készüljön, ne kérdőívből.** A CBOM-ot a build állítsa elő, az SBOM mellett, és verziózott artefaktumként tárolják a kiadáshoz kötve. Az a leltár, amely az alkalmazásgazdáknak kiküldött kérdőívekből áll össze, már érkezéskor elavult, és nem is diffelhető.
 
-**Diffelje, és riasszon a diffre.** Az értékes jelzés nem a leltár, hanem a leltár változása. Egy szolgáltatás, amely új kriptográfiai függőséget kapott; egy tanúsítvány, amelynek rövidült a futamideje; egy algoritmus, amely ott jelent meg, ahol korábban nem volt — ezek az események érnek egy kontrollt. Ugyanaz az érvelés, ami miatt az SBOM diffelése hasznosabb, mint az SBOM archiválása.
+**Diffelje, és riasszon a diffre.** Az értékes jelzés nem a leltár, hanem a leltár változása. Egy szolgáltatás, amely új kriptográfiai függőséget kapott; egy tanúsítvány, amelynek rövidült a futamideje; egy algoritmus, amely ott jelent meg, ahol korábban nem volt: ezek az események érnek egy kontrollt. Ugyanaz az érvelés, ami miatt az SBOM diffelése hasznosabb, mint az SBOM archiválása.
 
 **Kapcsolja össze a már meglévő nyilvántartással.** A CBOM arra válaszol, hogy „milyen kriptográfia”; az Article 8 szerinti nyilvántartás arra, hogy „mennyire kritikus, kié, és mi függ tőle”. Önmagában egyik sem prioritizálás. Összekapcsolva viszont az egyetlen olyan rangsort adják, amely számít: a kvantumtámadásra sérülékeny műveleteket a rájuk épülő üzleti funkció kritikussága szerint rendezve. Ez az összekapcsolás egy feltárási program tényleges terméke, és érdemes a tervben is így nevesíteni.
 
 ## Az operatív forgatókönyv
 
-1. **Fogalmazza újra a 2028-as mérföldkövet képességként, ne jelentésként.** A leszállítandó egy fenntartott, gépi olvasásra alkalmas leltár, amely magát újragenerálja — nem egy dokumentum, amely egyszer készül a felügyelet számára.
+1. **Fogalmazza újra a 2028-as mérföldkövet képességként, ne jelentésként.** A leszállítandó egy fenntartott, gépi olvasásra alkalmas leltár, amely magát újragenerálja: nem egy dokumentum, amely egyszer készül a felügyelet számára.
 2. **Már most állítson elő CBOM-ot a buildből, először az új szolgáltatásokon.** Ne próbálja meg az állományt egy menetben. Kösse be a futószalagba mindarra, ami idén épül vagy érdemben változik, hogy a lefedettség halmozódjon, ne kampányt igényeljen.
 3. **A szerződéses kikötést még ebben a negyedévben tegye be a megújítási sablonba.** Kriptográfiai közzététel és kriptográfiai agilitási vállalás. Ennek a legnagyobb az átfutási ideje a listán, és nem függ semmilyen eszközdöntéstől.
 4. **A hálózati megfigyelést először a fizetési és kiegyenlítési útvonalakon futtassa.** Itt okozza a legnagyobb kárt a konfiguráció és a valóság közti rés, és itt sűrűsödnek az örökölt partnerek.
@@ -208,7 +208,7 @@ Azok az intézmények, amelyek kényelmesen érnek 2031-be, nem azok, amelyek a 
 Ugyanaz a dokumentumtípus, más mezőkkel kitöltve. A kriptográfiai eszközök támogatása bekerült a CycloneDX-be, amely ECMA-424 néven jelent meg, így a CBOM ugyanazzal a sémával validálódik és ugyanazon az eszközláncon halad át, mint az SBOM. Azok az intézmények, amelyek már ma is generálnak SBOM-ot, közelebb vannak ehhez, mint általában feltételezik.
 
 **Előír a DORA kriptográfiai leltárt?**  
-Ilyen formában nem. A Regulation (EU) 2022/2554 Article 8 az IKT-eszközök azonosítását, osztályozását és dokumentálását, valamint konfigurációjuk és kölcsönös függőségeik feltérképezését írja elő. A kriptográfiai tulajdonságok nincsenek a rögzítendő attribútumok között — ezért nem tud egy Article 8-konform nyilvántartás kvantumsérülékenységi kérdésre válaszolni anélkül, hogy kibővítenék.
+Ilyen formában nem. A Regulation (EU) 2022/2554 Article 8 az IKT-eszközök azonosítását, osztályozását és dokumentálását, valamint konfigurációjuk és kölcsönös függőségeik feltérképezését írja elő. A kriptográfiai tulajdonságok nincsenek a rögzítendő attribútumok között: ezért nem tud egy Article 8-konform nyilvántartás kvantumsérülékenységi kérdésre válaszolni anélkül, hogy kibővítenék.
 
 **Miért kell a feltárásnak ennyivel a migráció előtt befejeződnie?**  
 Mert a prioritizálás bemenete. Az NCSC iránymutatása pontosan azért teszi a feltárást 2028-ra és a legmagasabb prioritású migrációt 2031-re, hogy legyen egy meghatározott intervallum az állomány rangsorolására és a munka ütemezésére. A kettő összenyomása azt jelenti, hogy nem a legfontosabbat, hanem a legjobban ismertet migrálják.

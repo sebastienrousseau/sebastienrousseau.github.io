@@ -1,4 +1,4 @@
-# Runbook — CI flake triage
+# Runbook: CI flake triage
 
 **When:** a PR or `main` check fails but you suspect the failure is
 infrastructure, not your change. Goal: distinguish a real defect from a
@@ -60,7 +60,7 @@ but the same commit's CI `build-audit` is green.
 
 **Cause:** the locally-installed `ssg` (0.0.45) escapes/over-scans in a way
 the pinned CI toolchain (0.0.44, ADR-0002) does not. This is a **local-only
-artifact** — trust CI, not the local 0.0.45 build, for this gate. Do not
+artifact**: trust CI, not the local 0.0.45 build, for this gate. Do not
 "fix" content for it.
 
 ---

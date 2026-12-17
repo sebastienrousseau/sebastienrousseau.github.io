@@ -12,7 +12,7 @@ keywords: 'AI, lượng tử, thuật toán, tài chính, ngân hàng, định g
 
 ![AI và lượng tử](https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Sự kết hợp giữa AI và tính toán lượng tử mở ra các phương pháp mới cho các bài toán tài chính cốt lõi — định giá phái sinh, tối ưu hoá danh mục, quản lý rủi ro — vượt xa khả năng của các cách tiếp cận cổ điển hoặc thuần lượng tử.
+> **TL;DR.** Sự kết hợp giữa AI và tính toán lượng tử mở ra các phương pháp mới cho các bài toán tài chính cốt lõi (định giá phái sinh, tối ưu hoá danh mục, quản lý rủi ro) vượt xa khả năng của các cách tiếp cận cổ điển hoặc thuần lượng tử.
 >
 > **Điểm chính**
 >
@@ -35,7 +35,7 @@ QAOA là một thuật toán lai cho các bài toán tối ưu hoá tổ hợp. 
 
 ### Variational Quantum Eigensolver (VQE)
 
-VQE tìm trạng thái cơ bản của một Hamiltonian — ứng dụng tài chính: tìm danh mục tối ưu khi rủi ro được mã hoá là một Hamiltonian.
+VQE tìm trạng thái cơ bản của một Hamiltonian: ứng dụng tài chính: tìm danh mục tối ưu khi rủi ro được mã hoá là một Hamiltonian.
 
 ### Quantum Monte Carlo với mạng nơ-ron
 
@@ -71,4 +71,4 @@ Các máy tính lượng tử hiện tại là NISQ (Noisy Intermediate-Scale Qu
 
 ## Kết luận
 
-Sự kết hợp AI-lượng tử không phải là tương lai xa của tài chính — đó là một chương trình nghiên cứu hiện tại với các kết quả ban đầu hứa hẹn. Các ngân hàng đầu tư vào năng lực này hôm nay sẽ ở vị thế dẫn đầu khi phần cứng trưởng thành.
+Sự kết hợp AI-lượng tử không phải là tương lai xa của tài chính: đó là một chương trình nghiên cứu hiện tại với các kết quả ban đầu hứa hẹn. Các ngân hàng đầu tư vào năng lực này hôm nay sẽ ở vị thế dẫn đầu khi phần cứng trưởng thành.

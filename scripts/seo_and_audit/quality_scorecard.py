@@ -5,8 +5,8 @@
 """Measure the repository against a fixed rubric and emit a scorecard.
 
 A rating is only worth having if it is *measured*. The failure this repo
-already lived through — `assert_eq!(default, "My SSG Site")` passing green
-while that placeholder shipped on 7,189 live pages — is the same shape as an
+already lived through: `assert_eq!(default, "My SSG Site")` passing green
+while that placeholder shipped on 7,189 live pages: is the same shape as an
 asserted score: confident, checkable, and never checked.
 
 So every metric here names the command that produces it, and any metric this
@@ -80,7 +80,7 @@ class Category:
 
 
 # ---------------------------------------------------------------------------
-# Scoring helpers — all monotonic and explicit, so a score can be argued with
+# Scoring helpers: all monotonic and explicit, so a score can be argued with
 # ---------------------------------------------------------------------------
 
 
@@ -201,7 +201,7 @@ def _internal_link_counts(ps: list[Path]) -> tuple[list[int], list[int]]:
 
     Reported separately on purpose. A single median over all dated pages hides
     the shape completely: English articles sit at 16, locale copies at 0, and
-    the combined median is 0 — which reads as "no internal linking anywhere"
+    the combined median is 0: which reads as "no internal linking anywhere"
     when the truth is "internal linking on 2.9% of them".
     """
     english: list[int] = []
@@ -264,7 +264,7 @@ def measure_ux(cat: Category, ps: list[Path]) -> None:
         return
     # TRANSFERRED bytes, not bytes on disk.
     #
-    # This measured `stat().st_size` — raw HTML — which is not a quantity any
+    # This measured `stat().st_size`, raw HTML, which is not a quantity any
     # reader experiences. Production serves `content-encoding: gzip` (verified
     # against the live origin), and the corpus compresses 5x: p50 86 KB on disk
     # is 20 KB over the wire.
@@ -314,13 +314,13 @@ def _read_json(path: Path) -> dict | None:
 def _unverified_wcag_criteria(crit: list[dict]) -> tuple[int, str]:
     """Criteria with NO verification route anywhere.
 
-    Not criteria ssg's static analyser happens to be unable to check — that is
+    Not criteria ssg's static analyser happens to be unable to check: that is
     a property of the analyser, not of the site. `runtime` criteria (contrast,
     reflow, text spacing, focus-not-obscured, status messages) ARE verified,
     by the Pa11y sweep: a real browser with axe-core across 3,697 pages in
     light and forced-dark. `not-applicable` ones have nothing to apply to. The
     two genuinely manual criteria are decided by
-    tests/validation/test_wcag_manual_criteria.py, which is a build gate — if
+    tests/validation/test_wcag_manual_criteria.py, which is a build gate: if
     it fails they revert to unverified and this count rises.
     """
     runtime_ok = (PUBLIC / "accessibility-report.json").is_file()
@@ -413,7 +413,7 @@ def measure_ops(cat: Category) -> None:
         cat.metrics[1].value = "verify_deploy.py" in text
         cat.metrics[2].value = "include-hidden-files: true" in text
         # Coverage, not a count. This used to be `text.count("timeout-minutes:")`
-        # scored against a threshold of 8 — with 7 jobs in the workflow, all
+        # scored against a threshold of 8: with 7 jobs in the workflow, all
         # 7 of them bounded, a perfect result could never reach full marks.
         # That is a defect in the measurement, not in the repo: the property
         # worth having is "no job can hang indefinitely", which is a ratio.
@@ -716,7 +716,7 @@ def _render_category(c: Category) -> list[str]:
     lines = [f"  {c.label:<26}{s:>7}{c.coverage:>8}  weight {c.weight:.0%}"]
     for m in c.metrics:
         val = m.value if m.value is not UNMEASURED else UNMEASURED
-        sc = f"{m.score:>4.1f}" if m.score is not None else "   —"
+        sc = f"{m.score:>4.1f}" if m.score is not None else "   -"
         extra = f"  ({m.detail})" if m.detail else ""
         lines.append(f"      {sc}  {m.label:<46} {val}{extra}")
     lines.append("")
@@ -726,7 +726,7 @@ def _render_category(c: Category) -> list[str]:
 def render(cats: list[Category]) -> str:
     lines = [
         "",
-        "  Quality scorecard — every figure below is measured, not asserted.",
+        "  Quality scorecard: every figure below is measured, not asserted.",
         "  'unmeasured' means exactly that; it never scores.",
         "",
         f"  {'CATEGORY':<26}{'SCORE':>7}{'COVER':>8}  METRICS",

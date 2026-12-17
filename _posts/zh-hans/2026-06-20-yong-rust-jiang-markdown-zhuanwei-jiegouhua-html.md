@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "结构化光线下的建筑几何造型——象征 HTML Generator 作为可访问、SEO 就绪、沙盒化发布基础设施的编译门控 Markdown 转 HTML 管道所扮演的角色"
+banner_alt: "结构化光线下的建筑几何造型：象征 HTML Generator 作为可访问、SEO 就绪、沙盒化发布基础设施的编译门控 Markdown 转 HTML 管道所扮演的角色"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 合规性，注入符合 Schema.org 的 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒中隔离解析——将企业发布转变为可访问性、SEO 与 ICT 安全的编译门控管理平面。"
+description: "HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 合规性，注入符合 Schema.org 的 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒中隔离解析：将企业发布转变为可访问性、SEO 与 ICT 安全的编译门控管理平面。"
 format-detection: "telephone=no"
 hreflang: "zh-hans"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 合规性，注入符合 Schema.org 的 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒中隔离解析——将企业发布转变为可访问性、SEO 与 ICT 安全的编译门控管理平面。"
+item_description: "HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 合规性，注入符合 Schema.org 的 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒中隔离解析：将企业发布转变为可访问性、SEO 与 ICT 安全的编译门控管理平面。"
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 合规性，注入 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒中隔离解析——企业级安全发布基础设施。"
+twitter_description: "HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 合规性，注入 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒中隔离解析：企业级安全发布基础设施。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau 的标志"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>TL;DR。</strong> HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 2.1 AA 合规性，注入符合 Schema.org 规范的 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒内隔离解析——将发布工作转变为可访问性、SEO 与 ICT 安全的编译门控管理平面。</p>
+<p class="post-lead-tldr"><strong>TL;DR。</strong> HTML Generator 是一个纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 WCAG 2.1 AA 合规性，注入符合 Schema.org 规范的 JSON-LD，原生渲染 MathML 和 Mermaid SVG，并在 WebAssembly 沙盒内隔离解析：将发布工作转变为可访问性、SEO 与 ICT 安全的编译门控管理平面。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>一句话解答。</strong> HTML Generator 是什么？</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-2026 年，网络内容被 AI 搜索爬虫、LLM 驱动的搜索引擎和检索增强生成（RAG）管道消费的频率与人类读者不相上下。扁平或格式错误的 HTML 会干扰机器解析，使企业研究和文档在现代搜索范式中不可见——包括 [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/)、[ChatGPT](https://chat.openai.com/) 浏览以及企业 RAG 智能体。与此同时，未能遵守 [《欧洲无障碍法案》（EAA）](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) 和 [美国 ADA Title III](https://www.ada.gov/topics/title-iii/) 等严格全球法规，现已构成明确的民事责任。[HTML Generator](https://github.com/sebastienrousseau/html-generator) 是一个高性能 Rust 库，专为在编译器层面弥合这两类差距而设计——而非依赖部署后补丁。
+2026 年，网络内容被 AI 搜索爬虫、LLM 驱动的搜索引擎和检索增强生成（RAG）管道消费的频率与人类读者不相上下。扁平或格式错误的 HTML 会干扰机器解析，使企业研究和文档在现代搜索范式中不可见：包括 [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/)、[ChatGPT](https://chat.openai.com/) 浏览以及企业 RAG 智能体。与此同时，未能遵守 [《欧洲无障碍法案》（EAA）](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) 和 [美国 ADA Title III](https://www.ada.gov/topics/title-iii/) 等严格全球法规，现已构成明确的民事责任。[HTML Generator](https://github.com/sebastienrousseau/html-generator) 是一个高性能 Rust 库，专为在编译器层面弥合这两类差距而设计：而非依赖部署后补丁。
 
 ## 一句话解答
 
-**HTML Generator 是什么？** HTML Generator 是一个开源纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/)，自动生成语义地标和 ARIA 属性，从 YAML 前置元数据注入符合 Schema.org 规范的 [JSON-LD](https://json-ld.org/) 元数据，将 Mermaid 图表和数学公式渲染为可访问的 SVG 和 MathML，并在 [WebAssembly](https://webassembly.org/) 沙盒内运行——将企业发布转变为编译门控、受托级管理平面。
+**HTML Generator 是什么？** HTML Generator 是一个开源纯 Rust Markdown 转 HTML 编译器，在构建时强制执行 [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/)，自动生成语义地标和 ARIA 属性，从 YAML 前置元数据注入符合 Schema.org 规范的 [JSON-LD](https://json-ld.org/) 元数据，将 Mermaid 图表和数学公式渲染为可访问的 SVG 和 MathML，并在 [WebAssembly](https://webassembly.org/) 沙盒内运行：将企业发布转变为编译门控、受托级管理平面。
 
 ## 执行摘要
 
-Markdown 渲染看似简单。生产级 HTML 是一个合规问题。2026 年 6 月，每个企业触点——投资者关系门户、监管文件、客户文档、API 参考、营销资产——都由人类和机器共同解析。每个页面都面临两重压力：[EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) 和 [ADA Title III](https://www.ada.gov/topics/title-iii/) 使可访问性成为董事会级法律风险，而 AI 摄取和 RAG 管道则青睐结构化、机器可读的输出。标准 Markdown 库生成扁平 HTML，两项标准均无法通过。HTML Generator 将文档生成视为编译门控管道：WCAG 验证是构建错误，JSON-LD 从 YAML 前置元数据自动注入无需手动标注，MathML 和 Mermaid 以可访问方式渲染，整个引擎支持 WebAssembly 目标，使不可信文档的解析与宿主环境完全隔离。
+Markdown 渲染看似简单。生产级 HTML 是一个合规问题。2026 年 6 月，每个企业触点（投资者关系门户、监管文件、客户文档、API 参考、营销资产）都由人类和机器共同解析。每个页面都面临两重压力：[EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) 和 [ADA Title III](https://www.ada.gov/topics/title-iii/) 使可访问性成为董事会级法律风险，而 AI 摄取和 RAG 管道则青睐结构化、机器可读的输出。标准 Markdown 库生成扁平 HTML，两项标准均无法通过。HTML Generator 将文档生成视为编译门控管道：WCAG 验证是构建错误，JSON-LD 从 YAML 前置元数据自动注入无需手动标注，MathML 和 Mermaid 以可访问方式渲染，整个引擎支持 WebAssembly 目标，使不可信文档的解析与宿主环境完全隔离。
 
 ## 核心要点
 
-- **可访问性即代码是新基线。** EAA 对消费者数字服务强制规定可访问性。HTML Generator 在编译时评估文档树，自动生成语义地标和 ARIA 属性——减少部署后修复，降低修复预算，防止缺失替代文本流入生产环境。
+- **可访问性即代码是新基线。** EAA 对消费者数字服务强制规定可访问性。HTML Generator 在编译时评估文档树，自动生成语义地标和 ARIA 属性：减少部署后修复，降低修复预算，防止缺失替代文本流入生产环境。
 - **结构化数据助力 AI 发现。** 现代搜索和 RAG 依赖机器可读元数据。编译器解析 YAML 前置元数据，将 [符合 Schema.org 规范的 JSON-LD](https://schema.org/) 直接注入文档头部，使内容完全可被 [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)、[Bing Webmaster](https://www.bing.com/webmasters) 和 LLM 驱动爬虫解读。
-- **技术内容卓越输出。** 技术发布不是纯文本。HTML Generator 将原始 Markdown 数学扩展编译为可访问的 [MathML](https://www.w3.org/Math/)，并将 [Mermaid.js](https://mermaid.js.org/) 图表渲染为响应式 SVG——两者均保留符合 WCAG 的结构，而非降级为不透明图片。
-- **WebAssembly 沙盒隔离。** 解析不可信 Markdown 是安全风险。通过支持 [WASM](https://webassembly.org/) 目标，HTML Generator 在与宿主服务器隔离的沙盒内执行，防止任意代码执行并保护宿主系统——直接满足 [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) ICT 安全义务。
+- **技术内容卓越输出。** 技术发布不是纯文本。HTML Generator 将原始 Markdown 数学扩展编译为可访问的 [MathML](https://www.w3.org/Math/)，并将 [Mermaid.js](https://mermaid.js.org/) 图表渲染为响应式 SVG：两者均保留符合 WCAG 的结构，而非降级为不透明图片。
+- **WebAssembly 沙盒隔离。** 解析不可信 Markdown 是安全风险。通过支持 [WASM](https://webassembly.org/) 目标，HTML Generator 在与宿主服务器隔离的沙盒内执行，防止任意代码执行并保护宿主系统：直接满足 [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) ICT 安全义务。
 - **为董事会提供受托保护。** 技术违规已进入董事会议程。采用编译门控 HTML 引擎作为标准，使董事和高级管理层免于承担 DORA、EAA 和 ADA Title III 下的个人民事及监管责任。
 
 **相关阅读：** [2026 年 AI、MCP 与金融基础设施为何需要更安全的 Rust YAML 栈](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/)，2026 年 AI 时代发布的安全默认 Static Site Generator，[CloudCDN：2026 年云原生边缘的开源蓝图](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/)。
@@ -139,11 +139,11 @@ Markdown 渲染看似简单。生产级 HTML 是一个合规问题。2026 年 6 
 
 企业网络资产、文档库和产品帮助中心是关键数字触点，当前正承受两股强烈且相互交织的压力。
 
-第一是 **AI 摄取与可发现性**。内容正越来越多地由大语言模型和检索增强生成管道处理。扁平或格式错误的 HTML 会干扰爬虫解析，使企业研究和文档在现代搜索范式中不可见——包括 [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/)、[ChatGPT](https://chat.openai.com/) 浏览以及企业 RAG 智能体。
+第一是 **AI 摄取与可发现性**。内容正越来越多地由大语言模型和检索增强生成管道处理。扁平或格式错误的 HTML 会干扰爬虫解析，使企业研究和文档在现代搜索范式中不可见：包括 [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/)、[ChatGPT](https://chat.openai.com/) 浏览以及企业 RAG 智能体。
 
 第二是 **严格的全球可访问性法规**。根据 [《欧洲无障碍法案》](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en)（自 2025 年 6 月起全面适用）和 [美国 ADA Title III](https://www.ada.gov/topics/title-iii/)，企业发布平台必须保证完整的数字可访问性。未能满足 [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) 不再是工程疏失，而是已产生数百万美元和解赔偿的民事和监管责任。
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) 直接应对这两重压力。它是一个线程安全的 Rust 库，专为将 Markdown 转换为可访问、SEO 就绪的结构化 HTML 而设计。通过将文档生成视为编译门控管道，该引擎提供高 **韧性回报（RoR）**——保护资产负债表免受可访问性诉讼冲击，同时最大化 AI 发现的机器可读性。
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) 直接应对这两重压力。它是一个线程安全的 Rust 库，专为将 Markdown 转换为可访问、SEO 就绪的结构化 HTML 而设计。通过将文档生成视为编译门控管道，该引擎提供高 **韧性回报（RoR）**：保护资产负债表免受可访问性诉讼冲击，同时最大化 AI 发现的机器可读性。
 
 ## 02. HTML Generator 2026 年架构视角
 
@@ -183,7 +183,7 @@ Markdown 渲染看似简单。生产级 HTML 是一个合规问题。2026 年 6 
 2. **明确的表格语义。** 标准 Markdown 表格很少以可访问解析所需的正确 `<th>` 范围和 `<tbody>` 属性渲染。
 3. **机器可读元数据。** 标准 HTML 缺少现代 AI 搜索平台和 RAG 摄取系统所依赖的 JSON-LD 钩子。
 
-HTML Generator 通过将 Markdown 解析为**抽象语法树（AST）** 解决这一问题。引擎在输出 HTML 之前评估文档结构，验证标题嵌套，注入适当的 ARIA 属性，并断言每个媒体资产都携带替代文本——将可访问性从手动审计转变为编译时保证的不变量。
+HTML Generator 通过将 Markdown 解析为**抽象语法树（AST）** 解决这一问题。引擎在输出 HTML 之前评估文档结构，验证标题嵌套，注入适当的 ARIA 属性，并断言每个媒体资产都携带替代文本：将可访问性从手动审计转变为编译时保证的不变量。
 
 ## 05. 设计可访问性即代码的构建管道
 
@@ -223,19 +223,19 @@ graph TD
 
 现代可访问性和网络安全合规是不可回避的董事会议题。高级管理层必须从法律风险、财务保护和监管暴露的视角审视发布基础设施。
 
-- **《欧洲无障碍法案》（EAA）。** 对公共和私有数字门户施加直接的法律约束合规义务。违规可导致严重财务罚款、民事诉讼，以及立即将相关资产撤出欧盟市场。通过集成可访问性即代码，董事会可以证明不合规代码无法进入生产环境——将被动补救转变为结构性法律防线。
+- **《欧洲无障碍法案》（EAA）。** 对公共和私有数字门户施加直接的法律约束合规义务。违规可导致严重财务罚款、民事诉讼，以及立即将相关资产撤出欧盟市场。通过集成可访问性即代码，董事会可以证明不合规代码无法进入生产环境：将被动补救转变为结构性法律防线。
 - **DORA Article 6（安全 ICT 环境）。** 为 ICT 环境安全建立严格规则。通过在 WebAssembly 沙盒内隔离 Markdown 编译，机构确保解析客户上传文档或合作伙伴数据源时不会将宿主服务器暴露于任意代码执行风险，保护关键银行门户。
-- **降低合规审计成本。** 传统可访问性合规依赖昂贵的事后部署审计——每个站点每年数万美元。将 WCAG 验证实施为编译时阻断，消除这些追溯成本，将合规预算从防御转向创新。
+- **降低合规审计成本。** 传统可访问性合规依赖昂贵的事后部署审计：每个站点每年数万美元。将 WCAG 验证实施为编译时阻断，消除这些追溯成本，将合规预算从防御转向创新。
 
 ## 07. 不同银行/企业类型的影响
 
 ### 全球系统重要性银行（G-SIBs）
 
-G-SIBs 运营着庞大的多语言公共资产，在多个司法管辖区发布数千份研究报告、监管披露和投资者关系文件。其挑战在于规模和多语言一致性。HTML Generator 的 WebAssembly 目标和高吞吐量 Rust 引擎，使大规模本地化研究库能够在数秒内完成全球更新、编译和部署——无渲染延迟，无可访问性回归。
+G-SIBs 运营着庞大的多语言公共资产，在多个司法管辖区发布数千份研究报告、监管披露和投资者关系文件。其挑战在于规模和多语言一致性。HTML Generator 的 WebAssembly 目标和高吞吐量 Rust 引擎，使大规模本地化研究库能够在数秒内完成全球更新、编译和部署：无渲染延迟，无可访问性回归。
 
 ### 交易银行与企业银行
 
-对交易银行而言，客户门户、文档中心和开发者 API 指南是关键数字触点。通过 HTML Generator 编译这些资产，面向客户的渠道不携带 XSS 暴露、无依赖劫持向量、无可访问性缺陷——维护机构信任并缩减诉讼敞口。
+对交易银行而言，客户门户、文档中心和开发者 API 指南是关键数字触点。通过 HTML Generator 编译这些资产，面向客户的渠道不携带 XSS 暴露、无依赖劫持向量、无可访问性缺陷：维护机构信任并缩减诉讼敞口。
 
 ### 区域银行与金融科技公司
 
@@ -243,7 +243,7 @@ G-SIBs 运营着庞大的多语言公共资产，在多个司法管辖区发布�
 
 ## 08. 发布基础设施路线图
 
-企业面向公众的网络资产是运营韧性的核心组成部分。依赖缓慢、动态漏洞驱动、数据库支撑的网络引擎——或未签名的静态资产——是不可接受的业务风险。
+企业面向公众的网络资产是运营韧性的核心组成部分。依赖缓慢、动态漏洞驱动、数据库支撑的网络引擎（或未签名的静态资产）是不可接受的业务风险。
 
 为保护公共数字触点并保护资产负债表免受可访问性诉讼，高级技术和安全管理人员应执行清晰的路线图。
 
@@ -256,15 +256,15 @@ G-SIBs 运营着庞大的多语言公共资产，在多个司法管辖区发布�
 
 **HTML Generator 如何强制执行可访问性？**
 
-它在构建时解析生成的 HTML 抽象语法树（AST），根据 [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) 规则评估文档。如果规则被违反——缺失替代属性、标题跳级、未标记表单控件——编译器停止构建，将可访问性视为编译时不变量而非部署后审计任务。
+它在构建时解析生成的 HTML 抽象语法树（AST），根据 [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) 规则评估文档。如果规则被违反（缺失替代属性、标题跳级、未标记表单控件）编译器停止构建，将可访问性视为编译时不变量而非部署后审计任务。
 
 **WebAssembly 隔离为何重要？**
 
-[WebAssembly](https://webassembly.org/) 允许 Markdown 解析引擎在与宿主服务器隔离的沙盒内执行。即便恶意行为者上传专为利用解析器漏洞设计的 Markdown 文档，执行也被限制在沙盒内——保护宿主系统并满足 DORA Article 6 ICT 安全义务。
+[WebAssembly](https://webassembly.org/) 允许 Markdown 解析引擎在与宿主服务器隔离的沙盒内执行。即便恶意行为者上传专为利用解析器漏洞设计的 Markdown 文档，执行也被限制在沙盒内：保护宿主系统并满足 DORA Article 6 ICT 安全义务。
 
 **JSON-LD 如何提升 2026 年的搜索可发现性？**
 
-[JSON-LD](https://json-ld.org/) 在文档头部提供结构化、机器可读的元数据。[Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)、Bing 爬虫和 LLM 驱动搜索智能体立即识别作者、许可、发布日期和语义上下文——绕过标准 HTML 的歧义，扩大 AI 驱动发现的曝光面。
+[JSON-LD](https://json-ld.org/) 在文档头部提供结构化、机器可读的元数据。[Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)、Bing 爬虫和 LLM 驱动搜索智能体立即识别作者、许可、发布日期和语义上下文：绕过标准 HTML 的歧义，扩大 AI 驱动发现的曝光面。
 
 **HTML Generator 的目标用户是谁？**
 

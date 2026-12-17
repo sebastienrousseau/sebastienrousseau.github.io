@@ -93,4 +93,4 @@ Cuộc cạnh tranh giữa Google và OpenAI mang lại lợi ích cho mọi ng�
 
 ## Kết luận
 
-Gemini không chỉ là một mô hình khác — đó là một tuyên bố rằng Google không bị bỏ lại phía sau trong cuộc đua AI. Đối với các tổ chức đánh giá các nền tảng AI, lợi thế đa phương thức và cửa sổ ngữ cảnh dài của Gemini đáng được xem xét nghiêm túc.
+Gemini không chỉ là một mô hình khác: đó là một tuyên bố rằng Google không bị bỏ lại phía sau trong cuộc đua AI. Đối với các tổ chức đánh giá các nền tảng AI, lợi thế đa phương thức và cửa sổ ngữ cảnh dài của Gemini đáng được xem xét nghiêm túc.

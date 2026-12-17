@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for build_case_studies — Phase 1.3 / de-risks Phase 4.1.
+"""Unit coverage for build_case_studies: Phase 1.3 / de-risks Phase 4.1.
 
 build_case_studies.py (1.5k LOC, a Phase 4.1 split target) generates the
 /case-studies/ hub + per-study pages across locales, with a per-locale
 overlay-merge system, and had no unit tests. Cover the pure overlay-merge
-logic and URL builders — the parts a split must preserve exactly.
+logic and URL builders: the parts a split must preserve exactly.
 """
 
 from __future__ import annotations

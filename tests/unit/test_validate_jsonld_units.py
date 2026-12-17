@@ -5,7 +5,7 @@
 
 validate_jsonld runs as a build gate over the whole site, and
 test_builder_main_smoke already runs its main(). What that does not do is
-exercise each predicate against the inputs it exists to reject — so a check
+exercise each predicate against the inputs it exists to reject: so a check
 that quietly stopped detecting would still report success on a clean site.
 
 Each test here feeds a predicate the exact shape it was written to catch. The
@@ -156,7 +156,7 @@ def test_unknown_type_has_no_requirements() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Empty URL fields — the Lucy-post regression
+# Empty URL fields: the Lucy-post regression
 # ---------------------------------------------------------------------------
 
 

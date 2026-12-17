@@ -30,12 +30,12 @@ flowchart TB
     PUSH --> LH
     PUSH --> PD
 
-    subgraph CI["ci.yml — build-audit"]
+    subgraph CI["ci.yml: build-audit"]
         direction TB
         L1["ruff"] --> L2["radon"] --> L3["pytest + 100% coverage"]
         L3 --> L4["build.sh + 14 in-repo gates"]
         L4 --> L5["validate_jsonld"]
-        L5 --> L6["pa11y AAA — 1850 pages"]
+        L5 --> L6["pa11y AAA: 1850 pages"]
         L6 --> L7["Lighthouse nested"]
     end
 
@@ -44,7 +44,7 @@ flowchart TB
     end
 
     subgraph LH["lighthouse.yml"]
-        H1["Lighthouse CI — 7 URLs × 3 runs"]
+        H1["Lighthouse CI: 7 URLs × 3 runs"]
     end
 
     subgraph PD["pages-deploy.yml"]
@@ -174,10 +174,10 @@ The tool checks key pages across multiple runs to verify performance, and a week
 
 | Category | Warn | Error |
 |---|---|---|
-| Performance | <0.90 | — |
-| Accessibility | — | <0.95 |
-| Best Practices | — | <0.95 |
-| SEO | — | <0.95 |
+| Performance | <0.90 | - |
+| Accessibility | - | <0.95 |
+| Best Practices | - | <0.95 |
+| SEO | - | <0.95 |
 
 ### `lighthouse.yml`
 

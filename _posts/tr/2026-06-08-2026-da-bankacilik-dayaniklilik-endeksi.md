@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026 Bankacılık Dayanıklılık Endeksi için görsel anahtar olarak kullanılan soyut mimari fotoğraf — AI riski, bulut yoğunlaşması, kuantum güvenli güvenlik, ödeme sürekliliği ve kritik üçüncü taraf bağımlılığını tek bir operasyonel dayanıklılık panosunda birleştiriyor"
+banner_alt: "2026 Bankacılık Dayanıklılık Endeksi için görsel anahtar olarak kullanılan soyut mimari fotoğraf: AI riski, bulut yoğunlaşması, kuantum güvenli güvenlik, ödeme sürekliliği ve kritik üçüncü taraf bağımlılığını tek bir operasyonel dayanıklılık panosunda birleştiriyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Bankacılık Dayanıklılık Endeksi 2026"
 short_name: "sebastienrousseau"
 subtitle: "Operasyonel dayanıklılık artık AI sistemlerini, bulut platformlarını, kriptografik bağımlılıkları, ödeme raylarını ve üçüncü taraf sağlayıcıları kapsıyor; bankaların birleşik bir endekse ihtiyacı var."
 tags: "bankacılık dayanıklılığı, DORA, AI riski, bulut yoğunlaşması, kuantum riski, ödeme dayanıklılığı"
-excerpt: "2026 bankacılık dayanıklılık endeksi — AI riskini, bulut yoğunlaşmasını, kuantum güvenli geçişi, ödeme sürekliliğini ve kritik üçüncü taraf bağımlılığını yönetim kurulunun ve denetim otoritesinin birlikte okuyabileceği tek bir operasyonel dayanıklılık panosunda birleştiriyor."
+excerpt: "2026 bankacılık dayanıklılık endeksi: AI riskini, bulut yoğunlaşmasını, kuantum güvenli geçişi, ödeme sürekliliğini ve kritik üçüncü taraf bağımlılığını yönetim kurulunun ve denetim otoritesinin birlikte okuyabileceği tek bir operasyonel dayanıklılık panosunda birleştiriyor."
 theme-color: "0, 83, 191"
 title: "2026'da Bankacılık Dayanıklılık Endeksi: AI, Bulut, Kuantum, Ödemeler ve Üçüncü Taraf Yoğunlaşma Riski"
 url: "https://sebastienrousseau.com/tr/2026-06-08-2026-da-bankacilik-dayaniklilik-endeksi"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> 2026 bankacılık dayanıklılık endeksi — AI riski, bulut yoğunlaşması, kuantum güvenli geçiş, ödeme sürekliliği ve kritik üçüncü taraf bağımlılığı beş ayrı uyum silosu olarak değil, birlikte ölçülür.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> 2026 bankacılık dayanıklılık endeksi: AI riski, bulut yoğunlaşması, kuantum güvenli geçiş, ödeme sürekliliği ve kritik üçüncü taraf bağımlılığı beş ayrı uyum silosu olarak değil, birlikte ölçülür.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Dayanıklılık artık tek bir alana özgü değildir.</strong> AI, bulut, kriptografi, ödemeler ve üçüncü taraflar birbirine bağlı tek bir arıza yüzeyi oluşturur — endeks parçaları değil, sistemi ölçer.</li>
+  <li><strong>Dayanıklılık artık tek bir alana özgü değildir.</strong> AI, bulut, kriptografi, ödemeler ve üçüncü taraflar birbirine bağlı tek bir arıza yüzeyi oluşturur: endeks parçaları değil, sistemi ölçer.</li>
   <li><strong>Yönetim kurulunun tek bir panoya ihtiyacı var.</strong> RTO'lar, RPO'lar, kurtarma kanıtı, çıkış testi güncelliği ve yoğunlaşma metrikleri, denetim komitesinin tek oturumda okuyabileceği tek bir özetin altında toplanır.</li>
-  <li><strong>DORA, bağlayıcı düzenleyici çerçevedir.</strong> ICT kaydı, çıkış planları, TLPT ve üçüncü taraf yoğunlaşma sınırları AB'de "hazır" olmanın ne anlama geldiğini tanımlar — denetim otoriteleri artık anlatı değil, kanıt istiyor.</li>
+  <li><strong>DORA, bağlayıcı düzenleyici çerçevedir.</strong> ICT kaydı, çıkış planları, TLPT ve üçüncü taraf yoğunlaşma sınırları AB'de "hazır" olmanın ne anlama geldiğini tanımlar: denetim otoriteleri artık anlatı değil, kanıt istiyor.</li>
   <li><strong>Kuantum güvenli geçiş bir güvenlik metriği değil, bir operasyonel dayanıklılık metriğidir.</strong> Bugün açığa çıkan uzun ömürlü veriler, yarının dayanıklılık testini geçemez.</li>
   <li><strong>Üçüncü taraf yoğunlaşması artık sistemiktir.</strong> Tek hyperscaler, tek PSP, tek LLM sağlayıcısı bağımlılıkları, dayanıklılık panosunda tek arıza noktalarına karşılık gelir.</li>
 </ul>

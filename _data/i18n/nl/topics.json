@@ -1,5 +1,5 @@
 {
-  "_comment": "Topic-cluster titles + ledes for the Dutch edition. DRAFT — pending native-speaker review. Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
+  "_comment": "Topic-cluster titles + ledes for the Dutch edition. DRAFT: pending native-speaker review. Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
   "post-quantum-cryptography": {
     "title": "Post-kwantumcryptografie",
     "lede": "Rooster-gebaseerde cryptografie, NIST-PQC-standaarden, kwantumveilige betalingen en de „nu verzamelen, later ontsleutelen\"-dreiging. Onderzoeksnotities, open-source-bibliotheken en migratie-playbooks voor security-teams in de financiële dienstverlening."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "Toegepaste AI in banking",
-    "lede": "Generatieve AI, multimodale LLM's, taal- en spraakmodellen — en hoe ze bankoperaties, klantenservice en productontwikkeling bij Tier-1-instellingen opnieuw vormgeven."
+    "lede": "Generatieve AI, multimodale LLM's, taal- en spraakmodellen: en hoe ze bankoperaties, klantenservice en productontwikkeling bij Tier-1-instellingen opnieuw vormgeven."
   },
   "rust-open-source": {
     "title": "Open source en ontwikkelaarstools",

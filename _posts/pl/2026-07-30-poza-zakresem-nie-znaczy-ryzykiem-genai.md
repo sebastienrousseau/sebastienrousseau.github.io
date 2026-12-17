@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Poza zakresem, ale nie poza ryzykiem: SR 26-2 i GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Odczyt nadzorczy dla dyrektorów ds. ryzyka i szefów ryzyka modeli: amerykańskie agencje przepisały w kwietniu 2026 roku zasady zarządzania ryzykiem modeli i wprost wyłączyły generatywną oraz agentową AI, podczas gdy brytyjskie, neutralne technologicznie wytyczne nadzorcze nadal wciągają te same modele w swój zakres — a banki grupowe prowadzą jeden model pod dwiema odpowiedziami."
+subtitle: "Odczyt nadzorczy dla dyrektorów ds. ryzyka i szefów ryzyka modeli: amerykańskie agencje przepisały w kwietniu 2026 roku zasady zarządzania ryzykiem modeli i wprost wyłączyły generatywną oraz agentową AI, podczas gdy brytyjskie, neutralne technologicznie wytyczne nadzorcze nadal wciągają te same modele w swój zakres, a banki grupowe prowadzą jeden model pod dwiema odpowiedziami."
 tags: "ryzyko modeli, generatywna AI, nadzór nad AI, SR 26-2, PRA SS1/23, EU AI Act, nadzór bankowy, zgodność regulacyjna, walidacja, ryzyko stron trzecich, bankowość"
 theme-color: "0, 83, 191"
 title: "Poza zakresem nie znaczy poza ryzykiem: GenAI a rewizja wytycznych"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Poza zakresem nie znaczy poza ryzykiem: GenAI a rewizja wytycznych
 
-**Piętnaście lat doktryny ryzyka modeli przepisano w kwietniu, a akapitem o największych konsekwencjach jest ten, który mówi, czego wytyczne nie obejmują.** 17 kwietnia 2026 roku Rezerwa Federalna, OCC i FDIC wydały zrewidowane wytyczne nadzorcze dotyczące zarządzania ryzykiem modeli, zastępując ramy z 2011 roku, wokół których branża organizowała się od półtorej dekady. Rewizja jest staranna, oparta na ryzyku i w większości pożądana. Stwierdza też wprost, że modele generatywnej i agentowej AI nie mieszczą się w jej zakresie stosowania — a konsultacje publiczne dopiero nadejdą. Banki znalazły się więc w okresie przejściowym: wdrażają modele wyłączone z tych ram, pod rządami ram, których jeszcze nie napisano.
+**Piętnaście lat doktryny ryzyka modeli przepisano w kwietniu, a akapitem o największych konsekwencjach jest ten, który mówi, czego wytyczne nie obejmują.** 17 kwietnia 2026 roku Rezerwa Federalna, OCC i FDIC wydały zrewidowane wytyczne nadzorcze dotyczące zarządzania ryzykiem modeli, zastępując ramy z 2011 roku, wokół których branża organizowała się od półtorej dekady. Rewizja jest staranna, oparta na ryzyku i w większości pożądana. Stwierdza też wprost, że modele generatywnej i agentowej AI nie mieszczą się w jej zakresie stosowania: a konsultacje publiczne dopiero nadejdą. Banki znalazły się więc w okresie przejściowym: wdrażają modele wyłączone z tych ram, pod rządami ram, których jeszcze nie napisano.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Streszczenie dla zarządu**
 >
-> - **Porozumienie z 2011 roku odchodzi.** SR 26-2 i OCC Bulletin 2026-13, oba datowane na 17 kwietnia 2026 roku, zastępują wieloletnie wytyczne z 2011 roku i ich uzupełnienie z 2021 roku. Architektura trzech filarów — solidny rozwój, skuteczne kwestionowanie, bieżące monitorowanie — zostaje utrzymana.
+> - **Porozumienie z 2011 roku odchodzi.** SR 26-2 i OCC Bulletin 2026-13, oba datowane na 17 kwietnia 2026 roku, zastępują wieloletnie wytyczne z 2011 roku i ich uzupełnienie z 2021 roku. Architektura trzech filarów (solidny rozwój, skuteczne kwestionowanie, bieżące monitorowanie) zostaje utrzymana.
 > - **Proporcjonalność jest teraz zapisana wprost.** Agencje wskazują, że wytyczne będą najbardziej istotne dla organizacji bankowych o aktywach ogółem przekraczających 30 mld dolarów, pozostając zarazem istotne dla mniejszych instytucji o znaczącym ryzyku modeli. To realna zmiana akcentu, a nie zwolnienie.
 > - **Pytanie o AI odroczono, a nie rozstrzygnięto.** Generatywna i agentowa AI zostają wyłączone z tych wytycznych, a zapowiedziane konsultacje publiczne obejmą zarządzanie ryzykiem modeli w ogóle oraz wykorzystanie AI przez banki w szczególności.
-> - **Odroczenie to nie zgoda.** Właściwy odczyt jest taki, że agencje nie zdecydowały jeszcze, jak nadzorować te modele — a to coś zupełnie innego niż uznanie, że nie potrzebują one nadzoru.
+> - **Odroczenie to nie zgoda.** Właściwy odczyt jest taki, że agencje nie zdecydowały jeszcze, jak nadzorować te modele: a to coś zupełnie innego niż uznanie, że nie potrzebują one nadzoru.
 
 ## Co agencje faktycznie zmieniły
 
@@ -117,7 +117,7 @@ Po odjęciu komentarza kwietniowa rewizja robi trzy rzeczy.
 
 **Zapisuje proporcjonalność wprost.** Wytyczne mają być najbardziej istotne dla organizacji bankowych o aktywach ogółem przekraczających 30 mld dolarów i pozostają istotne dla mniejszych organizacji o znaczącej ekspozycji na ryzyko modeli ze względu na liczbę i złożoność ich modeli albo na działalność wykraczającą poza tradycyjną bankowość lokalną. Zaawansowanie podejścia ma odpowiadać skali, złożoności i profilowi ryzyka.
 
-**Zachowuje architekturę.** Poprawność koncepcyjna na etapie budowy, skuteczne kwestionowanie poprzez niezależny przegląd oraz bieżące monitorowanie wobec udokumentowanych progów — wszystko to przetrwało. Instytucje, które dobrze zbudowały się pod ramy z 2011 roku, nie zaczynają od nowa.
+**Zachowuje architekturę.** Poprawność koncepcyjna na etapie budowy, skuteczne kwestionowanie poprzez niezależny przegląd oraz bieżące monitorowanie wobec udokumentowanych progów: wszystko to przetrwało. Instytucje, które dobrze zbudowały się pod ramy z 2011 roku, nie zaczynają od nowa.
 
 ### Tabela 1: Co się zmieniło, a co zostało
 
@@ -153,7 +153,7 @@ Najkosztowniejszy błąd interpretacyjny dostępny w 2026 roku to uznanie, że w
 | Dotyka decyzji kredytowej lub cenowej | Ochrona konsumenta i niedyskryminacyjne kredytowanie | Czy wykażecie, że wynik nie był dyskryminujący, i odtworzycie, dlaczego zapadł? |
 | Siedzi w procesie obsługi klienta lub operacyjnym | Ryzyko operacyjne i odporność | Co się dzieje, gdy jego jakość spada, i kto to zauważa? |
 | Wytwarza treści, na których polega personel | Ład i odpowiedzialność kierownictwa | Kto jest właścicielem tego systemu i co mu powiedziano o jego ograniczeniach? |
-| Jest wdrożony w UE lub w Wielkiej Brytanii | EU AI Act; PRA SS1/23 | Tutaj odpowiedź o zakresie stosowania jest inna — patrz niżej |
+| Jest wdrożony w UE lub w Wielkiej Brytanii | EU AI Act; PRA SS1/23 | Tutaj odpowiedź o zakresie stosowania jest inna: patrz niżej |
 
 Żaden z tych obowiązków nie jest nowy. I o to właśnie chodzi: kwietniowe wytyczne zawęziły to, co obejmują *one*, i nie wyjęły niczego spod czegokolwiek innego.
 
@@ -163,7 +163,7 @@ Warto też nazwać wprost asymetrię oczekiwań nadzorczych. Gdy ramy milczą, i
 
 Dla instytucji działającej po obu stronach Atlantyku kwietniowa decyzja tworzy rozbieżność w czasie rzeczywistym.
 
-Brytyjskie wytyczne nadzorcze o zasadach zarządzania ryzykiem modeli dla banków, SS1/23, weszły w życie 17 maja 2024 roku. Opierają się na pięciu zasadach — identyfikacja i rejestr modeli, ład, rozwój oraz wdrożenie i użycie, niezależna walidacja, a także środki ograniczające dla modeli z wadami — i są celowo neutralne technologicznie. Sztuczna inteligencja i uczenie maszynowe nie są z nich wykrojone; są w nich przewidziane.
+Brytyjskie wytyczne nadzorcze o zasadach zarządzania ryzykiem modeli dla banków, SS1/23, weszły w życie 17 maja 2024 roku. Opierają się na pięciu zasadach (identyfikacja i rejestr modeli, ład, rozwój oraz wdrożenie i użycie, niezależna walidacja, a także środki ograniczające dla modeli z wadami) i są celowo neutralne technologicznie. Sztuczna inteligencja i uczenie maszynowe nie są z nich wykrojone; są w nich przewidziane.
 
 Ten sam model generatywny, wdrożony w tej samej grupie, w tej samej linii biznesowej, jest więc wewnątrz brytyjskiego obwodu ryzyka modeli i poza świeżo zrewidowanym obwodem amerykańskim. Dołóżcie obowiązki z EU AI Act dla wdrożenia europejskiego, a odpowiedzi będą trzy, nie dwie.
 
@@ -171,7 +171,7 @@ Instytucje mają dokładnie dwie spójne reakcje.
 
 **Prowadzić jedne ramy według najsurowszego standardu.** Zarządzać generatywną AI tak, jakby wszędzie mieściła się w zakresie stosowania, bo gdzieś już się mieści i po rozstrzygnięciu konsultacji będzie się mieścić szerzej. Kosztuje to więcej teraz i daje się obronić w każdej jurysdykcji.
 
-**Prowadzić naprawdę odrębne obwody.** Prawnie możliwe, operacyjnie udręka. Oznacza dwa rejestry, dwa standardy walidacji i dwa komplety dowodów dla jednego modelu — plus ryzyko reputacyjne wynikające z tłumaczenia, po incydencie, że wersja kontroli, która by go wychwyciła, obowiązywała w tej drugiej jurysdykcji.
+**Prowadzić naprawdę odrębne obwody.** Prawnie możliwe, operacyjnie udręka. Oznacza dwa rejestry, dwa standardy walidacji i dwa komplety dowodów dla jednego modelu: plus ryzyko reputacyjne wynikające z tłumaczenia, po incydencie, że wersja kontroli, która by go wychwyciła, obowiązywała w tej drugiej jurysdykcji.
 
 Pierwsza reakcja jest właściwa dla niemal każdej instytucji dostatecznie dużej, by w ogóle stawiać sobie to pytanie. Druga dzieje się domyślnie, gdy nikt nie podejmie decyzji.
 
@@ -181,7 +181,7 @@ Konsultacje nadejdą. Okno między dniem dzisiejszym a ustalonymi ramami trzeba 
 
 Trzy zobowiązania pozwalają ten okres przetrwać.
 
-**Najpierw rejestr, klasyfikacja potem.** Najcenniejszym artefaktem jest kompletny rejestr tego, gdzie systemy generatywne i agentowe faktycznie działają — łącznie z tymi kupionymi jako funkcje wewnątrz produktów SaaS, bo tam kryje się ich większość. To, czy każdy z nich formalnie będzie „modelem” według jakiejś przyszłej definicji, to pytanie, na które odpowiecie, gdy już będziecie wiedzieć, że istnieją. Nie da się sklasyfikować tego, czego się nie znalazło.
+**Najpierw rejestr, klasyfikacja potem.** Najcenniejszym artefaktem jest kompletny rejestr tego, gdzie systemy generatywne i agentowe faktycznie działają: łącznie z tymi kupionymi jako funkcje wewnątrz produktów SaaS, bo tam kryje się ich większość. To, czy każdy z nich formalnie będzie „modelem” według jakiejś przyszłej definicji, to pytanie, na które odpowiecie, gdy już będziecie wiedzieć, że istnieją. Nie da się sklasyfikować tego, czego się nie znalazło.
 
 **Spiszcie podejście do walidacji, którego będziecie bronić.** Klasyczne testy wsteczne nie przenoszą się czysto na system niedeterministyczny i właśnie dlatego agencje odroczyły sprawę. To nie jest powód, by nie mieć żadnego podejścia. Testy generacji na zbiorze przypadków odłożonym z próby, śledzenie interwencji człowieka, równoległa analiza wyników wobec procesu dotychczasowego oraz udokumentowane progi akceptacji są dostępne już dziś i wszystkie są czytelne dla nadzorcy.
 
@@ -189,10 +189,10 @@ Trzy zobowiązania pozwalają ten okres przetrwać.
 
 ## Podręcznik operacyjny
 
-1. **Przeliczcie się na nowo wobec zrewidowanych wytycznych już teraz.** Ustalcie, które z waszych istniejących modeli przesuwają się pod wyraźnym zapisem o proporcjonalności — w obie strony. Część będzie wymagać mniej, część więcej.
+1. **Przeliczcie się na nowo wobec zrewidowanych wytycznych już teraz.** Ustalcie, które z waszych istniejących modeli przesuwają się pod wyraźnym zapisem o proporcjonalności: w obie strony. Część będzie wymagać mniej, część więcej.
 2. **Nie usuwajcie niczego z rejestru modeli z powodu wyłączenia AI.** Usunięcie to decyzja, która z perspektywy czasu wypadnie fatalnie, a ponowne odnalezienie kosztuje więcej niż utrzymanie.
 3. **Oznaczcie każdy system generatywny i agentowy w rejestrze jako oczekujący na klasyfikację.** Okres przejściowy ma być widoczny w rejestrze, a nie z niego nieobecny.
-4. **Przypiszcie każdy z nich do ram, którym faktycznie podlega** — ryzyko stron trzecich, ryzyko operacyjne, ochrona konsumenta, niedyskryminacyjne kredytowanie — i potwierdźcie, że każdy ma pod nimi wskazanego właściciela.
+4. **Przypiszcie każdy z nich do ram, którym faktycznie podlega** (ryzyko stron trzecich, ryzyko operacyjne, ochrona konsumenta, niedyskryminacyjne kredytowanie) i potwierdźcie, że każdy ma pod nimi wskazanego właściciela.
 5. **Przyjmijcie surowszy standard transatlantycki jako politykę grupy.** Jeden rejestr, jedna poprzeczka walidacyjna, jeden komplet dowodów.
 6. **Przygotujcie odpowiedź na konsultacje.** To najtańszy dostępny wpływ na standard, według którego będziecie kontrolowani.
 
@@ -204,7 +204,7 @@ Agencje zrobiły w kwietniu rzecz rozsądną: odmówiły napisania przepisu dla 
 Nie. Oznaczają, że modele generatywnej i agentowej AI są poza zakresem stosowania *tych konkretnych wytycznych*. Systemy te nadal podlegają zarządzaniu ryzykiem stron trzecich, ryzyku operacyjnemu, ochronie konsumenta, niedyskryminacyjnemu kredytowaniu oraz ogólnym oczekiwaniom bezpiecznego i ostrożnego prowadzenia działalności. Agencje zobowiązały się też do konsultacji publicznych dotyczących wykorzystania AI przez banki, w tym generatywnej i agentowej AI.
 
 **Co dokładnie zostało zastąpione?**  
-Zrewidowane wytyczne, wydane 17 kwietnia 2026 roku przez Rezerwę Federalną, OCC i FDIC, zastępują wytyczne o zarządzaniu ryzykiem modeli z 2011 roku i ich uzupełnienie z 2021 roku. Podstawowa architektura — solidny rozwój, skuteczne kwestionowanie, bieżące monitorowanie — zostaje utrzymana.
+Zrewidowane wytyczne, wydane 17 kwietnia 2026 roku przez Rezerwę Federalną, OCC i FDIC, zastępują wytyczne o zarządzaniu ryzykiem modeli z 2011 roku i ich uzupełnienie z 2021 roku. Podstawowa architektura (solidny rozwój, skuteczne kwestionowanie, bieżące monitorowanie) zostaje utrzymana.
 
 **Czy próg 30 mld dolarów oznacza, że mniejsze banki mogą to zignorować?**  
 Nie. Wytyczne stwierdzają, że będą najbardziej istotne dla organizacji powyżej tej wielkości, i dodają, że mogą być istotne również dla mniejszych organizacji o znaczącej ekspozycji na ryzyko modeli ze względu na liczbę i złożoność ich modeli albo na działalność wykraczającą poza tradycyjną bankowość lokalną. To deklaracja proporcjonalności, a nie granica zwolnienia.
@@ -213,7 +213,7 @@ Nie. Wytyczne stwierdzają, że będą najbardziej istotne dla organizacji powy�
 Rozchodzi się z nim. SS1/23, obowiązujące od 17 maja 2024 roku, jest neutralne technologicznie i nie wyłącza AI ani uczenia maszynowego. Bank grupowy prowadzący ten sam model w obu jurysdykcjach mierzy się teraz z różnymi odpowiedziami o zakres stosowania i dlatego zarządzanie według surowszego standardu jest drogą praktyczną.
 
 **Czy powinniśmy usunąć narzędzia generatywnej AI z rejestru modeli, skoro są poza zakresem?**  
-Nie — i jest to decyzja, której najpewniej będziecie żałować. Kompletność rejestru jest tania w utrzymaniu i droga w odbudowie. Oznaczcie te systemy jako oczekujące na klasyfikację, żeby rejestr odzwierciedlał to, co jest naprawdę wdrożone, gdy ramy się pojawią.
+Nie: i jest to decyzja, której najpewniej będziecie żałować. Kompletność rejestru jest tania w utrzymaniu i droga w odbudowie. Oznaczcie te systemy jako oczekujące na klasyfikację, żeby rejestr odzwierciedlał to, co jest naprawdę wdrożone, gdy ramy się pojawią.
 
 ## Bibliografia
 

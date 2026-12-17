@@ -1,5 +1,5 @@
 {
-  "_comment": "FR static-page chrome patches — extracted from build_translations.py for symmetry with _data/i18n/de/static_patches.json.",
+  "_comment": "FR static-page chrome patches: extracted from build_translations.py for symmetry with _data/i18n/de/static_patches.json.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">IA générative, LLM multimodaux, voix et modèles de parole — et comment ils redessinent les opérations bancaires, le service client et l'ingénierie produit dans les institutions de premier rang.</p>"
+      "<p class=\"newsroom-excerpt\">IA générative, LLM multimodaux, voix et modèles de parole : et comment ils redessinent les opérations bancaires, le service client et l'ingénierie produit dans les institutions de premier rang.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Comment le chiffrement entièrement homomorphe révolutionne la sécurité des données dans la banque et les services financiers, préservant la vie privée face aux menaces de l'ère quantique.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Une analyse de l'article MM1 d'Apple sur les grands modèles de langage multimodaux — architecture, stratégies de pré-entraînement et capacités émergentes.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Une analyse de l'article MM1 d'Apple sur les grands modèles de langage multimodaux : architecture, stratégies de pré-entraînement et capacités émergentes.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Deux axes coexistent. Les <strong>livres blancs industriels</strong>, produits pour des organisations comme l\\'Emerging Payments Association Asia (EPAA), examinent les transformations structurelles des infrastructures de paiement — récemment l\\'impact de l\\'informatique quantique cryptographiquement pertinente sur les rails de règlement wholesale et temps réel. Les <strong>rapports de recherche appliquée</strong> ciblent des sujets techniques précis (par exemple : reconnaissance vocale en temps réel avec Whisper + Metal Performance Shaders sur Apple Silicon) et sont publiés sous forme de PDF achetables individuellement.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Deux axes coexistent. Les <strong>livres blancs industriels</strong>, produits pour des organisations comme l\\'Emerging Payments Association Asia (EPAA), examinent les transformations structurelles des infrastructures de paiement : récemment l\\'impact de l\\'informatique quantique cryptographiquement pertinente sur les rails de règlement wholesale et temps réel. Les <strong>rapports de recherche appliquée</strong> ciblent des sujets techniques précis (par exemple : reconnaissance vocale en temps réel avec Whisper + Metal Performance Shaders sur Apple Silicon) et sont publiés sous forme de PDF achetables individuellement.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">L'informatique quantique menace les fondations cryptographiques des services financiers. Les paiements — du temps réel au règlement transfrontalier — reposent sur des protections que l'informatique quantique finira par rendre obsolètes. Ce livre blanc EPAA expose pourquoi le secteur doit agir dès maintenant."
+      ">L'informatique quantique menace les fondations cryptographiques des services financiers. Les paiements, du temps réel au règlement transfrontalier, reposent sur des protections que l'informatique quantique finira par rendre obsolètes. Ce livre blanc EPAA expose pourquoi le secteur doit agir dès maintenant."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oui — au cas par cas, sur sélection. Les missions commandées portent sur les paiements wholesale, la migration ISO 20022, la cryptographie post-quantique pour les services financiers et l\\'IA appliquée à la banque. Les interventions en conférences industrielles, forums de banques centrales et tables rondes de régulateurs sont étudiées au cas par cas. Utilisez le <a href=\"/fr/contact/\">formulaire de contact</a> en précisant le sujet, l\\'audience et le calendrier.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Oui : au cas par cas, sur sélection. Les missions commandées portent sur les paiements wholesale, la migration ISO 20022, la cryptographie post-quantique pour les services financiers et l\\'IA appliquée à la banque. Les interventions en conférences industrielles, forums de banques centrales et tables rondes de régulateurs sont étudiées au cas par cas. Utilisez le <a href=\"/fr/contact/\">formulaire de contact</a> en précisant le sujet, l\\'audience et le calendrier.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Les nouveaux articles et notes de recherche sont annoncés en priorité via le <a href=\"/fr/rss.xml\">flux RSS</a> du site et la newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, qui couvre la cryptographie post-quantique, la politique des banques centrales et la feuille de route de migration des principaux schémas de paiement. Pas de spam — uniquement les nouveautés.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Les nouveaux articles et notes de recherche sont annoncés en priorité via le <a href=\"/fr/rss.xml\">flux RSS</a> du site et la newsletter <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, qui couvre la cryptographie post-quantique, la politique des banques centrales et la feuille de route de migration des principaux schémas de paiement. Pas de spam : uniquement les nouveautés.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Oui, avec les précautions habituelles. Les bibliothèques sont des travaux open source indépendants, et non un produit régulé. Appliquez vos processus habituels de supply-chain, sécurité et revue de dépendances — vendoring via votre miroir interne, scan SBOM, pinning par Git SHA ou empreinte cryptographique — avant tout déploiement en production sur l\\'infrastructure de paiement.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Oui, avec les précautions habituelles. Les bibliothèques sont des travaux open source indépendants, et non un produit régulé. Appliquez vos processus habituels de supply-chain, sécurité et revue de dépendances (vendoring via votre miroir interne, scan SBOM, pinning par Git SHA ou empreinte cryptographique) avant tout déploiement en production sur l\\'infrastructure de paiement.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

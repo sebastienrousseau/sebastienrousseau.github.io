@@ -262,12 +262,12 @@ HTML பார்சிங் அடுக்கை ஒரு முழு ந�
 
 ## குறிப்புகள்
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [0.1.0 கட்டத்தில் நொறுங்கக்கூடிய ஸ்ட்ரிங் கையாளுதலை மாற்ற முன்மொழியப்பட்ட ஸ்ட்ரீமிங், ஜீரோ-காப்பி HTML ரீரைட்டர்.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [தொகுப்பு-நேர அணுகல்தன்மை வேலியால் அமல்படுத்தப்படும் நிலை AA வெற்றி அளவுகோல்கள்.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [பாதுகாப்பு நிலைப்பாடு வரைபடமாக்கும் ICT ஆபத்து-மேலாண்மை மற்றும் மீள்திறன் பிரிவுகள்.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [1.0-இல் சரிபார்க்கக்கூடிய நிலை 3 சான்றுக்காக இலக்காகக் கொள்ளப்பட்ட பில்ட்-மூலவரலாறு கட்டமைப்பு.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [Tera-வை மாற்றி இடைநிலை மரத்தைக் குறைத்த சார்பு-இலகுவான எஞ்சின்.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [விநியோகச் சங்கிலி தணிக்கைக்காக ஒவ்வொரு பில்டிலும் வெளியிடப்படும் SBOM வடிவம்.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [பில்ட்-நேர WCAG வேலி பூர்த்திசெய்ய வடிவமைக்கப்பட்ட அணுகல்தன்மை கடமை.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [0.1.0 கட்டத்தில் நொறுங்கக்கூடிய ஸ்ட்ரிங் கையாளுதலை மாற்ற முன்மொழியப்பட்ட ஸ்ட்ரீமிங், ஜீரோ-காப்பி HTML ரீரைட்டர்.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [தொகுப்பு-நேர அணுகல்தன்மை வேலியால் அமல்படுத்தப்படும் நிலை AA வெற்றி அளவுகோல்கள்.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [பாதுகாப்பு நிலைப்பாடு வரைபடமாக்கும் ICT ஆபத்து-மேலாண்மை மற்றும் மீள்திறன் பிரிவுகள்.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [1.0-இல் சரிபார்க்கக்கூடிய நிலை 3 சான்றுக்காக இலக்காகக் கொள்ளப்பட்ட பில்ட்-மூலவரலாறு கட்டமைப்பு.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [Tera-வை மாற்றி இடைநிலை மரத்தைக் குறைத்த சார்பு-இலகுவான எஞ்சின்.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [விநியோகச் சங்கிலி தணிக்கைக்காக ஒவ்வொரு பில்டிலும் வெளியிடப்படும் SBOM வடிவம்.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [பில்ட்-நேர WCAG வேலி பூர்த்திசெய்ய வடிவமைக்கப்பட்ட அணுகல்தன்மை கடமை.]
 
 *கடைசியாக ஜூலை 2026-இல் மதிப்பாய்வு செய்யப்பட்டது. அசல் பகுப்பாய்வு v0.0.41-இல் `static-site-generator` கோட்பேஸின் ஆய்வை அடிப்படையாகக் கொண்டது; மூலங்கள் மேற்கோள் காட்டப்படுகின்றன, மீள்உருவாக்கம் செய்யப்படவில்லை. பதிப்பு எண்கள் மற்றும் அம்ச நிலை விரைவாக மாறுகின்றன, மறுவெளியீட்டிற்கு முன் களஞ்சியத்திற்கு எதிராகச் சரிபார்க்கவும். CC-BY-4.0-இன் கீழ் உரிமம் பெற்றது.*

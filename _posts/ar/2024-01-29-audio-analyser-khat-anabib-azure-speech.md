@@ -88,18 +88,18 @@ site_last_updated: "2024-01-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Audio Analyser أداة Python مفتوحة المصدر تربط Azure Cognitive Services للتعرف على الكلام وText Analytics NLP وTranslator في تطبيق ويب CherryPy واحد — تحوّل التسجيلات الصوتية إلى نصوص منظمة ودرجات مشاعر وترجمات متعددة اللغات دون تقييد بالغيوم بما يتجاوز Azure SDK."
+excerpt: "Audio Analyser أداة Python مفتوحة المصدر تربط Azure Cognitive Services للتعرف على الكلام وText Analytics NLP وTranslator في تطبيق ويب CherryPy واحد: تحوّل التسجيلات الصوتية إلى نصوص منظمة ودرجات مشاعر وترجمات متعددة اللغات دون تقييد بالغيوم بما يتجاوز Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="ملخص المقال">
-<p class="post-lead-tldr"><strong>ملخص.</strong> Audio Analyser هو تطبيق Python مفتوح المصدر يربط خدمات Azure Cognitive Services — تحويل الكلام إلى نص بالدُفعات، وNLP من Text Analytics، والمترجم — عبر واجهة ويب خفيفة الوزن من CherryPy، مما ينتج نصوصًا مُهيكلة ودرجات المشاعر والترجمات من ملفات الصوت بصيغ WAV أو MP3 أو OGG أو FLAC.</p>
+<p class="post-lead-tldr"><strong>ملخص.</strong> Audio Analyser هو تطبيق Python مفتوح المصدر يربط خدمات Azure Cognitive Services، تحويل الكلام إلى نص بالدُفعات، وNLP من Text Analytics، والمترجم، عبر واجهة ويب خفيفة الوزن من CherryPy، مما ينتج نصوصًا مُهيكلة ودرجات المشاعر والترجمات من ملفات الصوت بصيغ WAV أو MP3 أو OGG أو FLAC.</p>
 <p class="post-lead-heading"><strong>أبرز النقاط</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>محرك ASR العصبي.</strong> تستخدم واجهة Azure Batch Transcription API نموذجًا صوتيًا هجينًا من CTC/انتباه يحقق معدلات خطأ في الكلمات أقل من 6% على الكلام البثي، ويدعم تمييز المتحدثين (وضع علامات على المتحدثين) عبر علامة JSON واحدة.</li>
   <li><strong>NLP بطلب واحد.</strong> ترجع واجهة Azure Text Analytics API العبارات الرئيسية والكيانات المُسمَّاة ودرجات المشاعر (إيجابية / سلبية / محايدة / مختلطة مع الثقة لكل تصنيف) واكتشاف اللغة في طلب HTTP واحد.</li>
-  <li><strong>مضيف خفيف الوزن.</strong> تعالج CherryPy ذات البصمة البالغة ~3 ميغابايت رفع الملفات واستطلاع النسخ غير المتزامن وعرض القوالب في عملية Python واحدة — دون الحاجة إلى تنسيق الحاويات.</li>
+  <li><strong>مضيف خفيف الوزن.</strong> تعالج CherryPy ذات البصمة البالغة ~3 ميغابايت رفع الملفات واستطلاع النسخ غير المتزامن وعرض القوالب في عملية Python واحدة: دون الحاجة إلى تنسيق الحاويات.</li>
   <li><strong>ترجمة بـ135 لغة.</strong> تغطي ترجمة Azure الآلية العصبية 135 لغة ولهجة، وتُطبَّق بعد النسخ مع الكشف التلقائي عن اللغة دون الحاجة إلى تحديد لغة المصدر.</li>
 </ul>
 <p class="post-lead-related"><strong>قراءة ذات صلة:</strong> <a href="https://sebastienrousseau.com/2024-02-08-revolutionising-advertising-how-ai-shapes-the-future/">الذكاء الاصطناعي التوليدي في الإعلانات: Amazon Rufus وMeta</a>، <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation/">قانون الذكاء الاصطناعي الأوروبي: رائد تنظيم الذكاء الاصطناعي الأخلاقي عالميًا</a>، <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">هندسة التوجيهات للذكاء الاصطناعي 2024: تقنيات فعّالة</a>.</p>
@@ -108,9 +108,9 @@ last_reviewed: "2026-05-24"
 
 > **الملخص التنفيذي / أبرز النقاط**
 >
-> - تقبل **واجهة Azure Batch Transcription API** ملفات صوتية تصل مدتها إلى 2.5 ساعة (WAV/MP3/OGG/FLAC)، وتعالجها بشكل غير متزامن، وترجع مصفوفة JSON من `recognizedPhrases` تحتوي على مرشحات `nBest` لكل عبارة ودرجات الثقة ومخرجات التطبيع العكسي للنص (ITN) وتمييز المتحدثين الاختياري — دون الحاجة إلى اتصال بثّ (Microsoft Azure، 2024).
+> - تقبل **واجهة Azure Batch Transcription API** ملفات صوتية تصل مدتها إلى 2.5 ساعة (WAV/MP3/OGG/FLAC)، وتعالجها بشكل غير متزامن، وترجع مصفوفة JSON من `recognizedPhrases` تحتوي على مرشحات `nBest` لكل عبارة ودرجات الثقة ومخرجات التطبيع العكسي للنص (ITN) وتمييز المتحدثين الاختياري: دون الحاجة إلى اتصال بثّ (Microsoft Azure، 2024).
 > - قلّلت **نماذج الصوتيات العصبية من Microsoft** معدل خطأ الكلمات بنسبة تقارب 50% مقارنةً بخطوط الأساس القديمة لنماذج ماركوف المخفية (HMM) على معيار Switchboard للمحادثة، لتصل إلى مستوى مساوٍ للمُنسِّخين البشريين المحترفين على تلك البيانات بمعدل WER يبلغ ~5.1% (Xiong وآخرون، Microsoft Research، تحديث 2016/2021).
-> - تعالج **Azure Text Analytics** (المدرجة الآن ضمن Azure AI Language) نص النسخة من خلال استخراج العبارات الرئيسية، والتعرف على الكيانات المُسمَّاة (NER)، وتحليل المشاعر مع استخراج الآراء، واكتشاف اللغة — كل ذلك في استدعاء واحد لـ `analyze_sentiment` أو `begin_analyze_actions` باستخدام Python SDK.
+> - تعالج **Azure Text Analytics** (المدرجة الآن ضمن Azure AI Language) نص النسخة من خلال استخراج العبارات الرئيسية، والتعرف على الكيانات المُسمَّاة (NER)، وتحليل المشاعر مع استخراج الآراء، واكتشاف اللغة: كل ذلك في استدعاء واحد لـ `analyze_sentiment` أو `begin_analyze_actions` باستخدام Python SDK.
 > - توفر **CherryPy** طبقة الويب: توجيه URL، ومعالجة رفع الملفات متعدد الأجزاء، وإدارة الجلسات، وعرض قوالب Jinja2 في عملية Python بسيطة تعمل على جهاز افتراضي واحد منخفض التكلفة دون أي عبء تنسيق.
 > - تكتشف **Azure Translator NMT** لغة المصدر تلقائيًا وتترجم النصوص إلى أي من 135 لغة هدف، مما يتيح إجراء تحليل NLP في المراحل اللاحقة على كل من النص الأصلي والمترجم ضمن نفس تشغيل خط الأنابيب.
 
@@ -122,11 +122,11 @@ last_reviewed: "2026-05-24"
 
 يتكون خط الأنابيب من خمس مراحل منفصلة:
 
-1. **الرفع** — يقدّم المستخدم ملف صوتي عبر واجهة ويب CherryPy. تخزّن CherryPy الملف في دليل مؤقت وترجع معرّف المهمة.
-2. **النسخ** — يرسل Audio Analyser الملف إلى Azure Batch Transcription REST API. نظرًا لأن النسخ الدفعي غير متزامن، تستطلع التطبيق نقطة نهاية حالة المهمة على فترات وتنتظر حالة `Succeeded` قبل المتابعة.
-3. **NLP** — يُمرَّر نص النسخة الخام إلى Azure AI Language لاستخراج العبارات الرئيسية وNER وتحليل المشاعر واكتشاف اللغة.
-4. **الترجمة** (اختياري) — إذا حُدِّدت لغة هدف، أُرسل النسخة إلى Azure Translator، وأُعيد تشغيل تحليل NLP على النص المترجم.
-5. **المخرجات** — تُكتب النتائج بالصيغة المختارة (JSON أو TXT أو SQLite) وتُعرض في واجهة ويب CherryPy.
+1. **الرفع**: يقدّم المستخدم ملف صوتي عبر واجهة ويب CherryPy. تخزّن CherryPy الملف في دليل مؤقت وترجع معرّف المهمة.
+2. **النسخ**: يرسل Audio Analyser الملف إلى Azure Batch Transcription REST API. نظرًا لأن النسخ الدفعي غير متزامن، تستطلع التطبيق نقطة نهاية حالة المهمة على فترات وتنتظر حالة `Succeeded` قبل المتابعة.
+3. **NLP**: يُمرَّر نص النسخة الخام إلى Azure AI Language لاستخراج العبارات الرئيسية وNER وتحليل المشاعر واكتشاف اللغة.
+4. **الترجمة** (اختياري): إذا حُدِّدت لغة هدف، أُرسل النسخة إلى Azure Translator، وأُعيد تشغيل تحليل NLP على النص المترجم.
+5. **المخرجات**: تُكتب النتائج بالصيغة المختارة (JSON أو TXT أو SQLite) وتُعرض في واجهة ويب CherryPy.
 
 التبعيات الوحيدة في وقت التشغيل خارج مكتبة Python القياسية هي `azure-cognitiveservices-speech` و`azure-ai-textanalytics` و`azure-ai-translation-text` و`cherrypy`. تُقرأ جميع بيانات اعتماد Azure من متغيرات البيئة.
 
@@ -152,11 +152,11 @@ last_reviewed: "2026-05-24"
 
 تحتوي مصفوفة `recognizedPhrases` في الاستجابة على كائن واحد لكل تعبير صوتي مُعترَف به. يتضمن كل إدخال:
 
-- `nBest[0].confidence` — رقم عائم بين 0 و1
-- `nBest[0].lexical` — الكلمات الخام كما نُطقت
-- `nBest[0].itn` — الصيغة المُطبَّعة عكسيًا (أرقام وتواريخ وعملات مُوسَّعة)
-- `nBest[0].display` — مُنسَّق للقراءة مع علامات الترقيم
-- `speaker` — معرّف المتحدث الصحيح عند تفعيل تمييز المتحدثين
+- `nBest[0].confidence`: رقم عائم بين 0 و1
+- `nBest[0].lexical`: الكلمات الخام كما نُطقت
+- `nBest[0].itn`: الصيغة المُطبَّعة عكسيًا (أرقام وتواريخ وعملات مُوسَّعة)
+- `nBest[0].display`: مُنسَّق للقراءة مع علامات الترقيم
+- `speaker`: معرّف المتحدث الصحيح عند تفعيل تمييز المتحدثين
 
 يتوفر الضبط الدقيق لـ **Custom Speech** للمفردات الخاصة بالمجال. يؤدي رفع معجم النطق أو مجموعة بيانات التكيّف (مجموعة من الجمل النصية تمثّل المجال) إلى ضبط نموذج اللغة ويمكنه تقليل معدل WER بشكل ملحوظ على المحتوى المتخصص مثل المصطلحات المالية أو المصطلحات الطبية.
 
@@ -217,7 +217,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 بعد الترجمة، يُعيد Audio Analyser اختياريًا تشغيل معالجة Text Analytics NLP على النص المترجم، لتتوفر مخرجات العبارات الرئيسية والمشاعر في كل من لغة المصدر واللغة الهدف.
 
-يُضبط اختيار صيغة المخرجات (JSON أو TXT أو SQLite) عند بدء التشغيل. تخزّن مخرجات SQLite كل جلسة تحليل صفًا بأعمدة لمعرّف المهمة والطابع الزمني ولغة المصدر والنسخة والنسخة المترجمة ودرجات المشاعر والعبارات الرئيسية بوصفها JSON blob — مما يتيح استعلامات SQL عبر الجلسات.
+يُضبط اختيار صيغة المخرجات (JSON أو TXT أو SQLite) عند بدء التشغيل. تخزّن مخرجات SQLite كل جلسة تحليل صفًا بأعمدة لمعرّف المهمة والطابع الزمني ولغة المصدر والنسخة والنسخة المترجمة ودرجات المشاعر والعبارات الرئيسية بوصفها JSON blob: مما يتيح استعلامات SQL عبر الجلسات.
 
 ## CherryPy كطبقة ويب
 
@@ -261,12 +261,12 @@ cherrypy.quickstart(AudioAnalyserApp(), "/", conf)
 
 ## المراجع
 
-1. Microsoft. *نظرة عامة على النسخ الدفعي — خدمات Azure AI*. Microsoft Learn، 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *نظرة عامة على النسخ الدفعي: خدمات Azure AI*. Microsoft Learn، 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. وآخرون. "Achieving Human Parity in Conversational Speech Recognition." *تقرير Microsoft Research التقني*، 2016؛ تحديث 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *ما هو Azure AI Language؟* Microsoft Learn، 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — اللغات المدعومة*. Microsoft Learn، 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: اللغات المدعومة*. Microsoft Learn، 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — أداة تحليل الكلام المدعومة بـ Azure"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: أداة تحليل الكلام المدعومة بـ Azure"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="نبذة عن الكاتب"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

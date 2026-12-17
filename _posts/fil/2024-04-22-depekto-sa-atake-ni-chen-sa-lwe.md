@@ -2,7 +2,7 @@
 title: "Kriptograpiyang nakabatay sa sala-sala: isang depekto sa atake ni Chen sa LWE"
 tags: "post-quantum cryptography, NIST, quantum algorithms, Lattice-Based Cryptography, LWE Problem, quantum computing, Cryptographic Security, Quantum Resistance, Cryptography Research, ISO 20022, AI, Rust"
 subtitle: "Natuklasan sa hakbang 9: nananatiling ligtas ang LWE, at hindi nailagay sa panganib ang Kyber, Dilithium, BGV at TFHE."
-description: "Isang depekto sa hakbang 9 ng algoritmong kuwantum ni Yilei Chen para sa LWE, na hiwalay na natuklasan nina Hongxun Wu at Thomas Vidick — at ang kahihinatnan nito sa pagsasapamantayan ng NIST para sa kriptograpiyang post-quantum."
+description: "Isang depekto sa hakbang 9 ng algoritmong kuwantum ni Yilei Chen para sa LWE, na hiwalay na natuklasan nina Hongxun Wu at Thomas Vidick: at ang kahihinatnan nito sa pagsasapamantayan ng NIST para sa kriptograpiyang post-quantum."
 date: "Apr 22, 2024"
 language: "fil-PH"
 locale: "fil_PH"

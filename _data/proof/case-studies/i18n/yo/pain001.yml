@@ -1,5 +1,5 @@
-title: "pain001 — ìṣe-aládàáṣe àwọn fáìlì ìsanwó ISO 20022"
-banner_alt: "Wíwo ìlú ńlá láti òkè ní alẹ́ — ó dúró fún ìṣe-aládàáṣe fáìlì ìsanwó tí a ṣètò lábẹ́ ISO 20022 kọjá àwọn nẹ́tíwọ́ọ̀kì ìkọsí àgbáyé"
+title: "pain001: ìṣe-aládàáṣe àwọn fáìlì ìsanwó ISO 20022"
+banner_alt: "Wíwo ìlú ńlá láti òkè ní alẹ́: ó dúró fún ìṣe-aládàáṣe fáìlì ìsanwó tí a ṣètò lábẹ́ ISO 20022 kọjá àwọn nẹ́tíwọ́ọ̀kì ìkọsí àgbáyé"
 sector: "Orísun ṣíṣí · Ìṣúra ilé-iṣẹ́ · ISO 20022"
 role: "Òǹkọ̀wé àti olùtọ́jú"
 status: "Ń ṣiṣẹ́ ní ìmújáde, ó ń gba ìtọ́jú lójoojúmọ́"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "A tọ́ka sí i nínú ìwé funfun EPAA Quantum-Safe Payments (oṣù
-  September 2025). Orísun-ṣíṣí, a ti ṣàyẹ̀wò rẹ̀ láti ọjọ́ kìíní —
+  September 2025). Orísun-ṣíṣí, a ti ṣàyẹ̀wò rẹ̀ láti ọjọ́ kìíní:
   kò sí olùtumọ̀ ohun-ìní láàárín ERP rẹ àti nẹ́tíwọ́ọ̀kì ìkọsí."
 
 problem: >
@@ -30,7 +30,7 @@ what_i_built: >
   Ilé-ìkàwé Python orísun-ṣíṣí tí ó ń pèsè àwọn ìránṣẹ́ ISO 20022
   pain.001 (Ìbẹ̀rẹ̀ Ìfìjímọ́ Ìwó Onibara) tí a ti fọwọ́sí láti CSV /
   SQLite / Parquet. Àyẹ̀wò XSD ṣáájú-ìfìjáde, àwọn àyẹ̀wò IBAN / BIC,
-  bíbo PII, àti ìbámu pípé pẹ̀lú schema XSD — gbogbo rẹ̀ nínú iṣẹ́ṣiṣẹ́
+  bíbo PII, àti ìbámu pípé pẹ̀lú schema XSD: gbogbo rẹ̀ nínú iṣẹ́ṣiṣẹ́
   Python tí ó wọ inú ERP àti àwọn ìpèsè ìṣúra tí ó ti wà.
 
 rigour:
@@ -41,7 +41,7 @@ rigour:
   - metric: "Àwọn olùfọwọ́sí tí a pèsè"
     value: "Nọ́mbà àyẹ̀wò IBAN + BIC + LEI (ISO 7064 Modulo 97-10)"
   - metric: "Iwé-àṣẹ"
-    value: "Apache-2.0 / MIT — òfẹ́ láti lò, fọ́ọ̀kì, àti ṣàyẹ̀wò"
+    value: "Apache-2.0 / MIT: òfẹ́ láti lò, fọ́ọ̀kì, àti ṣàyẹ̀wò"
 
 validation:
   - "A tọ́ka sí i nínú ìwé funfun EPAA Quantum-Safe Payments (oṣù September 2025)"

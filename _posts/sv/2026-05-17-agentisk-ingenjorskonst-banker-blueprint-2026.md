@@ -120,7 +120,7 @@ Vid sidan av AI Act:
 | Lämplig för banksektorn? | Nej, för produktion | Ja, med styrning | Ja, med mogen styrning |
 | Förmågetak | Begränsat av enstegsprompt | Begränsat av specifikationens kvalitet | Begränsat av orkestreringens kvalitet |
 
-*Källa: syntes av Karpathys kommentarer (2026), [Augment Codes SDD-analys ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"), [CGI:s analys av specifikationsdriven utveckling ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development — CGI") och den akademiska litteraturen om sårbarhetstakten i LLM-kodgenerering (Pearce m.fl., Yan m.fl., Fu m.fl., 2023–2025).*
+*Källa: syntes av Karpathys kommentarer (2026), [Augment Codes SDD-analys ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"), [CGI:s analys av specifikationsdriven utveckling ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development: CGI") och den akademiska litteraturen om sårbarhetstakten i LLM-kodgenerering (Pearce m.fl., Yan m.fl., Fu m.fl., 2023–2025).*
 
 ## Att bygga den agentiska banken: en arkitekturvy
 
@@ -259,7 +259,7 @@ Tre saker, i sekvens. För det första, ta fram AI Bill of Materials: den fullst
 - Sebastien Rousseau, (2026). [Kvanttrösklarna rör sig igen](https://sebastienrousseau.com/2026-04-11-quantum-thresholds-are-moving-again/index.html "Quantum Thresholds Are Moving Again").
 - Sebastien Rousseau, (2023). [CRYSTALS-Kyber: skyddsalgoritmen i kvantåldern](https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html "CRYSTALS-Kyber").
 - Mansurova, M. (2026). [From Vibe Coding to Spec-Driven Development ⧉](https://towardsdatascience.com/from-vibe-coding-to-spec-driven-development/ "From Vibe Coding to Spec-Driven Development"). Towards Data Science.
-- CGI, (2026). [Spec-driven development: From vibe coding to intent engineering ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development — CGI"). CGI.
+- CGI, (2026). [Spec-driven development: From vibe coding to intent engineering ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development: CGI"). CGI.
 - Augment Code, (2026). [What Is Spec-Driven Development? A Complete Guide ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"). Augment Code.
 - BCMS, (2026). [Spec-Driven Development: The Definitive 2026 Guide ⧉](https://thebcms.com/blog/spec-driven-development "Spec-Driven Development: The Definitive 2026 Guide"). BCMS.
 - Deloitte, (2026). [Managing the new wave of risks from AI agents in banking ⧉](https://www.deloitte.com/us/en/insights/industry/financial-services/agentic-ai-risks-banking.html "Managing the new wave of risks from AI agents in banking"). Deloitte Center for Financial Services.

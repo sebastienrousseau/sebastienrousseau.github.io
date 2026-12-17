@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Teburin hukumar dijital mara tabbas yana narkar zuwa cikin lattices na quantum — yana misalta gudanarwar dabarun da ake bukata don ƙaurar kayan aikin bankin core zuwa FIPS 203 da 204"
+banner_alt: "Teburin hukumar dijital mara tabbas yana narkar zuwa cikin lattices na quantum: yana misalta gudanarwar dabarun da ake bukata don ƙaurar kayan aikin bankin core zuwa FIPS 203 da 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Kammalawa
 
-Kayan aikin cryptographic na bankin Tier-1 ba damuwar CISO ba ne kuma. Kayan aikin fiduciary ne. NIST FIPS 203 da 204 sun saita algorithms; DORA Article 5 ya saita fuskar alhakin; SM&CR ya ɗaure shi ga babban manaja da aka ambata. Katin maki na sama — Cikar Inventory, Bayyanar HNDL, Ci Gaban Ƙaura, Crypto-Agility — yana ba hukumar lambobi huɗu da take buƙata don gudanar da wannan gidan ba tare da karanta lambar cryptographic ba.
+Kayan aikin cryptographic na bankin Tier-1 ba damuwar CISO ba ne kuma. Kayan aikin fiduciary ne. NIST FIPS 203 da 204 sun saita algorithms; DORA Article 5 ya saita fuskar alhakin; SM&CR ya ɗaure shi ga babban manaja da aka ambata. Katin maki na sama (Cikar Inventory, Bayyanar HNDL, Ci Gaban Ƙaura, Crypto-Agility) yana ba hukumar lambobi huɗu da take buƙata don gudanar da wannan gidan ba tare da karanta lambar cryptographic ba.
 
 Lambar da ta fi muhimmanci ita ce Bayyanar HNDL. Kowane rikodin da aka rufa da legacy a cikin rumbun adana biyan ma'amala a yau za a iya karanta shi a ranar da aka tura cryptographically relevant quantum computer na farko. Ƙirgawa yana shiru kuma ba daidaito ba ne: masu kare za su iya yin aiki kawai akan bayanan da suke da su, maƙiya za su iya yin aiki akan bayanan da suka rigaya suka fitar shekaru da suka gabata. Kwangilar bond na kamfani na shekaru 30 da aka rufa da RSA-2048 a 2024 kwangila ce wanda ke rasa garantin sirrinta a ranar da CRQC ya fara aiki.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) da takwarorinsa suna juya wannan daga sake rubuta dandali na shekaru da yawa zuwa canjin tsari. Aikin hukumar ba shine rubuta lambar ba. Aikin hukumar shi ne neman cewa Index na Shirye-shiryen Crypto-Agility — kashi na aikace-aikacen core a bayan interface na cryptographic da aka abstract — ya wuce 85 % a cikin watanni goma sha biyu, kuma a karanta katin maki na kwata-kwata.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) da takwarorinsa suna juya wannan daga sake rubuta dandali na shekaru da yawa zuwa canjin tsari. Aikin hukumar ba shine rubuta lambar ba. Aikin hukumar shi ne neman cewa Index na Shirye-shiryen Crypto-Agility, kashi na aikace-aikacen core a bayan interface na cryptographic da aka abstract, ya wuce 85 % a cikin watanni goma sha biyu, kuma a karanta katin maki na kwata-kwata.
 
 <aside class="author-card" aria-label="Game da marubucin"><img alt="Hoton Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Babban masanin fasahar banki yana rubutu akan AI da aka aiwatar, ƙaurar ISO 20022, cryptography na post-quantum don ayyukan kuɗi, da canjin tsari na biyan ma'amala.</span><span class="author-credentials">Shekaru 20+ a fadin HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">An sake duba shi a ƙarshe <time datetime="2026-06-29">2026-06-29</time>.</p>

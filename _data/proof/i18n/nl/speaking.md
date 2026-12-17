@@ -149,7 +149,7 @@ faq:
   - q: Stemt u de lezing af op onze instelling?
     a: Ja. Elke keynote wordt opnieuw gesneden voor uw architectuur, uw toezichthouders en uw routekaart. We spreken elkaar vooraf, en u ziet de lijn van het verhaal voor de dag zelf.
   - q: Bent u leveranciersneutraal, of is dit een productverhaal?
-    a: Leveranciersneutraal. Ik verkoop geen platform en ga niet het podium op om een leverancier aan te prijzen. Als ik een hulpmiddel noem, is dat omdat het past — en ik zeg het erbij als het van mij is.
+    a: Leveranciersneutraal. Ik verkoop geen platform en ga niet het podium op om een leverancier aan te prijzen. Als ik een hulpmiddel noem, is dat omdat het past, en ik zeg het erbij als het van mij is.
   - q: Kunt u onder geheimhouding of over gevoelige onderwerpen spreken?
     a: Ja. Ik werk zonder bezwaar onder een geheimhoudingsverklaring en kan over vertrouwelijke zaken bijpraten. Zeg me wat de zaal niet uit mag.
   - q: Reist u, en hoeveel voorbereidingstijd hebt u nodig?

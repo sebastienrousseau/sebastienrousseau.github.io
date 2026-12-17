@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index — measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control"
+banner_alt: "Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index: measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp"
@@ -42,7 +42,7 @@ seo_title: "The Autonomous Treasury Index 2026"
 short_name: "sebastienrousseau"
 subtitle: "Treasury is becoming a real-time operating system where agents, payment rails, tokenised deposits, liquidity forecasts, and controls must work together."
 tags: "treasury, agentic AI, programmable liquidity, tokenised deposits, cash management, wholesale payments, ISO 20022, DORA, post-quantum cryptography, AI, stablecoins, cloud native banking, cross-border payments"
-excerpt: "A 2026 autonomous treasury readiness index — measuring agentic treasury workflows, programmable liquidity coverage, tokenised deposit integration, real-time payment orchestration, and automated cash control as one operating-model fabric."
+excerpt: "A 2026 autonomous treasury readiness index: measuring agentic treasury workflows, programmable liquidity coverage, tokenised deposit integration, real-time payment orchestration, and automated cash control as one operating-model fabric."
 theme-color: "0, 83, 191"
 title: "The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control"
 url: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026"
@@ -174,7 +174,7 @@ The practical question for a bank is not whether each domain is important. It is
 |---|---|---|
 | **52% agentic AI adoption in financial services** | Treasury can now absorb agentic workflows through governed platforms | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 Global AI in Financial Services Report") |
 | **Project Agorá conditional payments** | Tokenisation may enable conditional and always-on payment capabilities | [BIS ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") |
-| **Bank of England Digital Securities Sandbox** | DLT-issued bonds and equities settle on a Delivery-versus-Payment (DvP) basis — the asset leg and the cash leg (wholesale CBDC or tokenised commercial-bank deposits) settle in the same atomic transaction, removing principal counterparty risk | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
+| **Bank of England Digital Securities Sandbox** | DLT-issued bonds and equities settle on a Delivery-versus-Payment (DvP) basis: the asset leg and the cash leg (wholesale CBDC or tokenised commercial-bank deposits) settle in the same atomic transaction, removing principal counterparty risk | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
 | **SWIFT structured address deadline** | Treasury data must be captured correctly at source | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") |
 | **Large FIs struggle to measure AI value** | Treasury automation needs hard economic metrics | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 Global AI in Financial Services Report") |
 
@@ -182,7 +182,7 @@ The practical question for a bank is not whether each domain is important. It is
 
 A treasury agent should not be designed as a general-purpose assistant. It needs a mandate: observe accounts, detect exceptions, forecast funding gaps, prepare actions, request approvals, execute within limits, and produce evidence. Each step should have a different authority model.
 
-The control loop runs Observe → Detect → Forecast → Prepare → Request Approval — and stops. The agent never crosses the cryptographic authorisation boundary on its own. The diagram below traces one full cycle: a multi-million-dollar intraday liquidity shortfall surfaces in `camt.052` telemetry, the agent forecasts the end-of-day position, prepares a repo or intercompany sweep as a fully-formed `pain.001`, and hands it to the human treasurer for multi-factor cryptographic sign-off on a hardware-bound key. The agent then submits the signed payload; finality lands as a `pain.002` ACK and the next `camt.053` of record.
+The control loop runs Observe → Detect → Forecast → Prepare → Request Approval: and stops. The agent never crosses the cryptographic authorisation boundary on its own. The diagram below traces one full cycle: a multi-million-dollar intraday liquidity shortfall surfaces in `camt.052` telemetry, the agent forecasts the end-of-day position, prepares a repo or intercompany sweep as a fully-formed `pain.001`, and hands it to the human treasurer for multi-factor cryptographic sign-off on a hardware-bound key. The agent then submits the signed payload; finality lands as a `pain.002` ACK and the next `camt.053` of record.
 
 ```mermaid
 sequenceDiagram
@@ -193,33 +193,33 @@ sequenceDiagram
     participant Treasurer as Human Treasurer
     participant Rails as Payment Rails
     Banks->>Agent: camt.052 intraday balance stream
-    Agent->>Agent: Observe — refresh real-time position
-    Agent->>Agent: Detect — entity X breaches liquidity floor
+    Agent->>Agent: Observe, refresh real-time position
+    Agent->>Agent: Detect, entity X breaches liquidity floor
     Agent->>Forecast: Request EOD projection
     Forecast-->>Agent: Shortfall confirmed (USD 12.4m)
-    Agent->>Agent: Prepare — draft pain.001 (repo / sweep) under mandate limits
+    Agent->>Agent: Prepare, draft pain.001 (repo / sweep) under mandate limits
     Agent->>Treasurer: Push secure approval request (prepared payload + evidence)
     Note over Treasurer: Cryptographic MFA on hardware-bound key
     Treasurer-->>Agent: Signed authorisation
     Agent->>Rails: Submit signed pain.001
     Rails-->>Agent: pain.002 ACK + finality
     Banks->>Agent: camt.053 end-of-day statement
-    Agent->>Agent: Evidence — bind action to camt.053 record
+    Agent->>Agent: Evidence, bind action to camt.053 record
 ```
 
-The boundary is the point — every action that moves real money sits behind a cryptographic gate the agent cannot satisfy on its own.
+The boundary is the point: every action that moves real money sits behind a cryptographic gate the agent cannot satisfy on its own.
 
 ## Programmable Liquidity
 
 Programmable liquidity is the ability to move value under conditions: if a threshold is breached, if collateral is eligible, if a counterparty passes screening, if settlement finality is available, or if an intraday liquidity buffer is too low. Tokenised deposits and wholesale settlement platforms make these patterns more practical.
 
-Programmable does not mean off-standard. The execution path is `pain.001` — [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) Customer Credit Transfer Initiation. The agent's prepared action is a fully-formed `pain.001` payload routed to the bank in the same channel a corporate ERP would use, validated against the same schema, scored by the same fraud and sanctions engines, and acknowledged on the same `pain.002` status reports. The conditionality layer (threshold, collateral eligibility, finality availability, buffer floor) lives above the message — it gates *whether* a `pain.001` is sent, not *what shape* it takes. Treasury platforms that invent bespoke payloads to express conditions will fall out of the bank-consumable path and back into bilateral integration.
+Programmable does not mean off-standard. The execution path is `pain.001`: [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) Customer Credit Transfer Initiation. The agent's prepared action is a fully-formed `pain.001` payload routed to the bank in the same channel a corporate ERP would use, validated against the same schema, scored by the same fraud and sanctions engines, and acknowledged on the same `pain.002` status reports. The conditionality layer (threshold, collateral eligibility, finality availability, buffer floor) lives above the message: it gates *whether* a `pain.001` is sent, not *what shape* it takes. Treasury platforms that invent bespoke payloads to express conditions will fall out of the bank-consumable path and back into bilateral integration.
 
 ## The Treasury Control Room
 
 The operating model should look like a control room: positions, forecasts, payment states, limit usage, exceptions, approvals, and evidence in one interface. The index should penalise treasury stacks that require teams to stitch together emails, spreadsheets, bank portals, and disconnected dashboards.
 
-The data plane behind that interface is ISO 20022 cash management. Intraday position is `camt.052` — Bank-to-Customer Account Report — streamed from every cash-management bank into the agent's observation layer at the frequency the bank publishes (minutes for tier-1 GTB providers, end-of-cycle for the long tail). End-of-day reconciliation is `camt.053` — Bank-to-Customer Statement — the auditable record the agent's forecast is graded against the next morning. Treasury platforms that read PDF statements or screen-scrape bank portals cannot meet Level 4 of the index; the intraday telemetry has to arrive as structured `camt.052` for the forecast loop to close in time to act.
+The data plane behind that interface is ISO 20022 cash management. Intraday position is `camt.052`, Bank-to-Customer Account Report, streamed from every cash-management bank into the agent's observation layer at the frequency the bank publishes (minutes for tier-1 GTB providers, end-of-cycle for the long tail). End-of-day reconciliation is `camt.053`, Bank-to-Customer Statement, the auditable record the agent's forecast is graded against the next morning. Treasury platforms that read PDF statements or screen-scrape bank portals cannot meet Level 4 of the index; the intraday telemetry has to arrive as structured `camt.052` for the forecast loop to close in time to act.
 
 ## What This Means by Bank Type
 
@@ -274,8 +274,8 @@ Build real-time visibility and data quality before granting autonomy. Agents can
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026" class="related-media" aria-label="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments" tabindex="-1"><img alt="An editorial aerial composition by Miguel Sousa suggesting interlocking systems — the visual register chosen for a board-level dashboard view of the 2026 Banking Infrastructure Index" src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026">The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments</a></h3><p><time datetime="2026-06-02">2026-06-02</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026" class="related-media" aria-label="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement" tabindex="-1"><img alt="Visual register for the wholesale-payments shift in 2026 — messaging migration giving way to programmable settlement across ISO 20022, tokenised deposits, real-time rails, and cross-border atomicity." src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026">The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement</a></h3><p><time datetime="2026-06-06">2026-06-06</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026" class="related-media" aria-label="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments" tabindex="-1"><img alt="An editorial aerial composition by Miguel Sousa suggesting interlocking systems, the visual register chosen for a board-level dashboard view of the 2026 Banking Infrastructure Index" src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026">The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments</a></h3><p><time datetime="2026-06-02">2026-06-02</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026" class="related-media" aria-label="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement" tabindex="-1"><img alt="Visual register for the wholesale-payments shift in 2026, messaging migration giving way to programmable settlement across ISO 20022, tokenised deposits, real-time rails, and cross-border atomicity." src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026">The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement</a></h3><p><time datetime="2026-06-06">2026-06-06</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI as the Operating System of Payments: Fraud, Routing, Resilience, and Compliance in 2026" tabindex="-1"><img alt="AI payments operating system diagram showing fraud scoring, multi-rail routing, liquidity forecasting, ISO 20022 data, compliance screening, and exception repair" src="https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI as the Operating System of Payments: Fraud, Routing, Resilience, and Compliance in 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
 </div>
 </aside>

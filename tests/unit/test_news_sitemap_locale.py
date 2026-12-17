@@ -4,7 +4,7 @@
 """Per-locale news sitemaps: 48-hour window and a real publication name.
 
 `/fr/news-sitemap.xml` shipped 84 KB of months-old entries naming the
-publication "contact@sebastienrousseau.com (Sebastien Rousseau)" — the author
+publication "contact@sebastienrousseau.com (Sebastien Rousseau)": the author
 front-matter string, hard-coded in the renderer. A Google News sitemap must
 carry only the last 48 hours, and <news:name> is the publication's name, not
 a contact address.
@@ -37,7 +37,7 @@ def _entry(hours_old: float, url: str = "/x", title: str = "T") -> dict[str, obj
         (0, True),  # published now
         (47.9, True),  # just inside the window
         (48.1, False),  # just outside
-        (360, False),  # 15 days — the real /fr/ regression
+        (360, False),  # 15 days: the real /fr/ regression
         (-1, True),  # 1 h in the future: tolerated timezone skew
         (-3, False),  # 3 h in the future: beyond tolerance
     ],
@@ -49,9 +49,9 @@ def test_only_the_last_48_hours_are_emitted(hours_old: float, expected: bool) ->
 
 def test_publication_name_is_a_brand_not_an_email() -> None:
     xml = feeds.render_news_sitemap(
-        [_entry(1)], "fr-FR", "Sebastien Rousseau — Édition française", now=NOW
+        [_entry(1)], "fr-FR", "Sebastien Rousseau · Édition française", now=NOW
     )
-    assert "<news:name>Sebastien Rousseau — Édition française</news:name>" in xml
+    assert "<news:name>Sebastien Rousseau · Édition française</news:name>" in xml
     assert "@" not in xml.split("<news:name>")[1].split("</news:name>")[0]
 
 

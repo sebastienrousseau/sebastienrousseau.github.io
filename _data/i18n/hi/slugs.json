@@ -1,5 +1,5 @@
 {
-  "_comment": "Hindi (hi) slug map — DRAFT pending native review. EN → hi slugs use Latin transliteration (Hunterian / IAST) — NOT Devanagari — to avoid URL-encoding issues. Used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Hindi (hi) slug map: DRAFT pending native review. EN → hi slugs use Latin transliteration (Hunterian / IAST), NOT Devanagari, to avoid URL-encoding issues. Used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "hamare-baare-mein",
     "papers": "prakashan",

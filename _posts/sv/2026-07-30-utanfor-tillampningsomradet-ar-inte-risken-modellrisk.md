@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Utanför tillämpningsområdet: SR 26-2 och generativ AI"
 short_name: "sebastienrousseau"
-subtitle: "En styrningsläsning för riskchefer och modellriskansvariga: de amerikanska myndigheterna skrev om modellriskhanteringen i april 2026 och undantog uttryckligen generativ och agentisk AI, medan Storbritanniens teknikneutrala tillsynspromemoria fortsätter att dra in samma modeller — vilket lämnar koncernbanker som kör en modell under två svar."
+subtitle: "En styrningsläsning för riskchefer och modellriskansvariga: de amerikanska myndigheterna skrev om modellriskhanteringen i april 2026 och undantog uttryckligen generativ och agentisk AI, medan Storbritanniens teknikneutrala tillsynspromemoria fortsätter att dra in samma modeller, vilket lämnar koncernbanker som kör en modell under två svar."
 tags: "modellrisk, generativ AI, AI-styrning, SR 26-2, PRA SS1/23, EU AI Act, banktillsyn, regelefterlevnad, validering, tredjepartsrisk, bankverksamhet"
 theme-color: "0, 83, 191"
 title: "Utanför tillämpningsområdet är inte utanför risken: modellrisk 2026"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Utanför tillämpningsområdet är inte utanför risken: 2026 års omskrivning av modellrisken utelämnade de modeller bankerna faktiskt driftsätter
 
-**Femton år av doktrin för modellrisk skrevs om i april, och det stycke som får störst konsekvenser är det som anger vad tillsynsvägledningen inte täcker.** Den 17 april 2026 utfärdade Federal Reserve, OCC och FDIC en reviderad tillsynsvägledning om modellriskhantering, som ersätter 2011 års ramverk som branschen har organiserat sig kring i femton år. Revideringen är omsorgsfull, riskbaserad och i huvudsak välkommen. Den slår också uttryckligen fast att modeller för generativ AI och agentisk AI inte omfattas av dess tillämpningsområde — med ett offentligt samråd att vänta. Bankerna befinner sig därmed i en mellantid: de driftsätter de modeller som ramverket undantar, under ett ramverk som ännu inte är skrivet.
+**Femton år av doktrin för modellrisk skrevs om i april, och det stycke som får störst konsekvenser är det som anger vad tillsynsvägledningen inte täcker.** Den 17 april 2026 utfärdade Federal Reserve, OCC och FDIC en reviderad tillsynsvägledning om modellriskhantering, som ersätter 2011 års ramverk som branschen har organiserat sig kring i femton år. Revideringen är omsorgsfull, riskbaserad och i huvudsak välkommen. Den slår också uttryckligen fast att modeller för generativ AI och agentisk AI inte omfattas av dess tillämpningsområde: med ett offentligt samråd att vänta. Bankerna befinner sig därmed i en mellantid: de driftsätter de modeller som ramverket undantar, under ett ramverk som ännu inte är skrivet.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Sammanfattning för ledningen**
 >
-> - **2011 års uppgörelse är avvecklad.** SR 26-2 och OCC Bulletin 2026-13, båda daterade 17 april 2026, ersätter den sedan länge gällande vägledningen från 2011 och dess kompletterande text från 2021. Arkitekturen med tre pelare — sund utveckling, effektivt ifrågasättande, löpande övervakning — förs vidare.
+> - **2011 års uppgörelse är avvecklad.** SR 26-2 och OCC Bulletin 2026-13, båda daterade 17 april 2026, ersätter den sedan länge gällande vägledningen från 2011 och dess kompletterande text från 2021. Arkitekturen med tre pelare (sund utveckling, effektivt ifrågasättande, löpande övervakning) förs vidare.
 > - **Proportionaliteten är nu uttrycklig.** Myndigheterna anger att vägledningen förväntas vara mest relevant för bankorganisationer med mer än 30 miljarder USD i totala tillgångar, samtidigt som den förblir relevant för mindre institut med betydande modellrisk. Det är en meningsfull tyngdpunktsförskjutning, inte ett undantag.
 > - **AI-frågan sköts upp, den besvarades inte.** Generativ och agentisk AI undantas från denna vägledning, med ett offentligt samråd att vänta som behandlar modellriskhantering generellt och bankernas användning av AI i synnerhet.
-> - **Att skjuta upp är inte att tillåta.** Den korrekta läsningen är att myndigheterna ännu inte har bestämt hur dessa modeller ska stå under tillsyn — vilket är väsentligt annorlunda än att bestämma att de inte behöver någon styrning.
+> - **Att skjuta upp är inte att tillåta.** Den korrekta läsningen är att myndigheterna ännu inte har bestämt hur dessa modeller ska stå under tillsyn: vilket är väsentligt annorlunda än att bestämma att de inte behöver någon styrning.
 
 ## Vad myndigheterna faktiskt ändrade
 
@@ -153,7 +153,7 @@ Den dyraste feltolkning som står till buds 2026 är att undantag från modellri
 | Berör ett kredit- eller prissättningsbeslut | Konsumentskydd och rättvis kreditgivning | Kan ni visa att utfallet inte var diskriminerande, och rekonstruera varför det nåddes? |
 | Sitter i en kundnära eller operativ process | Operativ risk och motståndskraft | Vad händer när den försämras, och vem märker det? |
 | Producerar utdata som personalen förlitar sig på | Styrning och ledningens ansvar | Vem äger detta system, och vad fick de veta om dess begränsningar? |
-| Driftsätts i EU eller Storbritannien | EU AI Act; PRA SS1/23 | Svaret om tillämpningsområdet är ett annat här — se nedan |
+| Driftsätts i EU eller Storbritannien | EU AI Act; PRA SS1/23 | Svaret om tillämpningsområdet är ett annat här: se nedan |
 
 Inget av detta är nya skyldigheter. Det är precis poängen: aprilvägledningen snävade in vad *den* täcker, och flyttade ingenting ut ur något annat.
 
@@ -163,7 +163,7 @@ Det finns också en asymmetri i tillsynsförväntningarna som förtjänar att s�
 
 För ett institut som verkar på båda sidor av Atlanten skapar aprilbeslutet en levande divergens.
 
-Den brittiska tillsynspromemorian om principer för modellriskhantering i banker, SS1/23, trädde i kraft den 17 maj 2024. Den vilar på fem principer — identifiering och modellförteckning, styrning, utveckling samt implementering och användning, oberoende validering, och riskbegränsande åtgärder för modeller med brister — och den är medvetet teknikneutral. Artificiell intelligens och maskininlärning är inte undantagna; de är inräknade.
+Den brittiska tillsynspromemorian om principer för modellriskhantering i banker, SS1/23, trädde i kraft den 17 maj 2024. Den vilar på fem principer (identifiering och modellförteckning, styrning, utveckling samt implementering och användning, oberoende validering, och riskbegränsande åtgärder för modeller med brister) och den är medvetet teknikneutral. Artificiell intelligens och maskininlärning är inte undantagna; de är inräknade.
 
 Så samma generativa modell, driftsatt i samma koncern, i samma affärsområde, ligger innanför den brittiska modellriskperimetern och utanför den nyligen reviderade amerikanska. Lägg till EU AI Act:s skyldigheter för en europeisk driftsättning och det finns tre svar, inte två.
 
@@ -171,7 +171,7 @@ Instituten har exakt två sammanhängande svar.
 
 **Kör ett ramverk på den strängaste nivån.** Styr generativ AI som om den omfattades överallt, eftersom den omfattas någonstans och kommer att omfattas bredare när samrådet är avgjort. Det kostar mer nu och är försvarbart i varje jurisdiktion.
 
-**Kör genuint separata perimetrar.** Juridiskt möjligt, operativt eländigt. Det innebär två förteckningar, två valideringsstandarder och två uppsättningar bevis för en modell — och den anseendeexponering som ligger i att efter en incident förklara att den version av kontrollen som skulle ha fångat den var den som tillämpades i den andra jurisdiktionen.
+**Kör genuint separata perimetrar.** Juridiskt möjligt, operativt eländigt. Det innebär två förteckningar, två valideringsstandarder och två uppsättningar bevis för en modell: och den anseendeexponering som ligger i att efter en incident förklara att den version av kontrollen som skulle ha fångat den var den som tillämpades i den andra jurisdiktionen.
 
 Det första är rätt svar för nästan varje institut som är stort nog för att frågan ska uppstå. Det andra är vad som sker som standard när ingen bestämmer.
 
@@ -181,7 +181,7 @@ Samrådet kommer. Fönstret mellan nu och ett fastställt ramverk är den del so
 
 Tre åtaganden gör den mellantiden överkomlig.
 
-**Förteckna nu, klassificera sedan.** Den enskilt mest värdefulla artefakten är ett fullständigt register över var generativa och agentiska system faktiskt körs — inklusive de som köpts in som funktioner inuti SaaS-produkter, vilket är där de flesta av dem gömmer sig. Om var och en formellt är en ”modell” enligt någon framtida definition är en fråga ni kan besvara när ni väl vet att de finns. Ni kan inte klassificera det ni inte har hittat.
+**Förteckna nu, klassificera sedan.** Den enskilt mest värdefulla artefakten är ett fullständigt register över var generativa och agentiska system faktiskt körs: inklusive de som köpts in som funktioner inuti SaaS-produkter, vilket är där de flesta av dem gömmer sig. Om var och en formellt är en ”modell” enligt någon framtida definition är en fråga ni kan besvara när ni väl vet att de finns. Ni kan inte klassificera det ni inte har hittat.
 
 **Skriv den valideringsansats ni skulle försvara.** Traditionell backtesting överförs inte rent till ett icke-deterministiskt system, vilket är exakt varför myndigheterna sköt upp frågan. Det är inget skäl att sakna ansats. Generationstester mot utelämnade fall, uppföljning av mänskliga överstyrningar, parallell utfallsanalys mot den befintliga processen och dokumenterade acceptanströsklar finns alla tillgängliga i dag och är alla läsbara för en tillsynsmyndighet.
 
@@ -192,7 +192,7 @@ Tre åtaganden gör den mellantiden överkomlig.
 1. **Sätt om er baslinje mot den reviderade vägledningen nu.** Bekräfta vilka av era befintliga modeller som flyttas av den uttryckliga proportionalitetsformuleringen, i båda riktningarna. Några kommer att behöva mindre; några kommer att behöva mer.
 2. **Ta inte bort något ur modellförteckningen på grund av AI-undantaget.** Borttagning är ett beslut som kommer att läsas mycket illa i efterhand, och att återupptäcka kostar mer än att behålla.
 3. **Märk varje generativt och agentiskt system i förteckningen som väntande klassificering.** Gör mellantiden synlig i registret i stället för frånvarande ur det.
-4. **Kartlägg vart och ett mot de ramverk det faktiskt svarar mot** — tredjepart, operativ risk, konsumentskydd, rättvis kreditgivning — och bekräfta att vart och ett har en namngiven ägare där.
+4. **Kartlägg vart och ett mot de ramverk det faktiskt svarar mot** (tredjepart, operativ risk, konsumentskydd, rättvis kreditgivning) och bekräfta att vart och ett har en namngiven ägare där.
 5. **Anta den strängare transatlantiska standarden som koncernpolicy.** En förteckning, en valideringsnivå, ett bevispaket.
 6. **Förbered ett svar på samrådet.** Det är det billigaste tillgängliga inflytandet över den standard ni kommer att granskas mot.
 
@@ -204,7 +204,7 @@ Myndigheterna gjorde något rimligt i april: de avstod från att skriva en regel
 Nej. Det betyder att modeller för generativ och agentisk AI ligger utanför tillämpningsområdet för *just den vägledningen*. Dessa system omfattas fortfarande av tredjepartsriskhantering, operativ risk, konsumentskydd, rättvis kreditgivning och allmänna förväntningar på stabilitet och sundhet. Myndigheterna har också åtagit sig att inleda ett offentligt samråd om bankernas användning av AI, inklusive generativ och agentisk AI.
 
 **Vad exakt ersattes?**  
-Den reviderade vägledningen, utfärdad den 17 april 2026 av Federal Reserve, OCC och FDIC, ersätter 2011 års vägledning om modellriskhantering och dess kompletterande text från 2021. Kärnarkitekturen — sund utveckling, effektivt ifrågasättande, löpande övervakning — förs vidare.
+Den reviderade vägledningen, utfärdad den 17 april 2026 av Federal Reserve, OCC och FDIC, ersätter 2011 års vägledning om modellriskhantering och dess kompletterande text från 2021. Kärnarkitekturen (sund utveckling, effektivt ifrågasättande, löpande övervakning) förs vidare.
 
 **Betyder tröskeln på 30 miljarder USD att mindre banker kan bortse från detta?**  
 Nej. Vägledningen anger att den förväntas vara mest relevant för organisationer över den storleken, och tillägger att den också kan vara relevant för mindre organisationer med betydande exponering mot modellrisk på grund av modellernas utbredning och komplexitet, eller verksamhet utanför traditionell lokal bankverksamhet. Det är ett uttalande om proportionalitet, inte en undantagsgräns.
@@ -213,7 +213,7 @@ Nej. Vägledningen anger att den förväntas vara mest relevant för organisatio
 Det avviker från den. SS1/23, i kraft sedan den 17 maj 2024, är teknikneutral och undantar inte AI eller maskininlärning. En koncernbank som kör samma modell i båda jurisdiktionerna möter nu olika svar om tillämpningsområdet, och därför är att styra efter den strängare standarden den praktiska vägen.
 
 **Ska vi ta bort generativa AI-verktyg ur vår modellförteckning nu när de är utanför tillämpningsområdet?**  
-Nej — och det är det beslut som mest sannolikt kommer att ångras. Fullständighet i förteckningen är billig att upprätthålla och dyr att bygga upp igen. Märk dessa system som väntande klassificering i stället, så att registret speglar vad som faktiskt är driftsatt när ramverket väl kommer.
+Nej: och det är det beslut som mest sannolikt kommer att ångras. Fullständighet i förteckningen är billig att upprätthålla och dyr att bygga upp igen. Märk dessa system som väntande klassificering i stället, så att registret speglar vad som faktiskt är driftsatt när ramverket väl kommer.
 
 ## Referenser
 

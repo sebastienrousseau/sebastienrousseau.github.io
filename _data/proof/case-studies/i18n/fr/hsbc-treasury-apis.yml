@@ -1,5 +1,5 @@
-title: "HSBC Treasury APIs — paiements et Banking-as-a-Service"
-banner_alt: "Skyline de la City de Londres — symbolisant la plateforme d'API de trésorerie livrée dans le cadre du programme Commercial & Investment Bank de HSBC"
+title: "HSBC Treasury APIs : paiements et Banking-as-a-Service"
+banner_alt: "Skyline de la City de Londres : symbolisant la plateforme d'API de trésorerie livrée dans le cadre du programme Commercial & Investment Bank de HSBC"
 sector: "Banque commerciale Tier-1 · Trésorerie d'entreprise · Paiements régulés"
 role: "Responsable senior produit / technologie"
 status: "En production dans une banque mondiale Tier-1"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   « Livraison en production d'API de paiement, de solde et de liquidité
-  conformes au périmètre réglementaire de la banque — couvrant
+  conformes au périmètre réglementaire de la banque : couvrant
   l'architecture, l'intégration des fournisseurs, les preuves de
   supervision et les contrôles de résilience opérationnelle désormais
   imposés par DORA et SR 11-7. »
@@ -24,7 +24,7 @@ pull_quote: >
 problem: >
   Les équipes de trésorerie d'entreprise exigent un accès programmable
   à la gestion de trésorerie, à la liquidité et aux rails de paiement
-  au sein d'une banque Tier-1 — sans renoncer à la couche de preuves
+  au sein d'une banque Tier-1 : sans renoncer à la couche de preuves
   réglementaires que la banque elle-même doit produire.
 
 what_i_built: >
@@ -48,5 +48,5 @@ rigour:
     value: "Trésoriers d'entreprise dans les multinationales et banques Tier-2"
 
 validation:
-  - "Rôle public chez HSBC Commercial & Investment Bank — vérifiable via LinkedIn"
+  - "Rôle public chez HSBC Commercial & Investment Bank : vérifiable via LinkedIn"
   - "Périmètre du programme référencé dans la section About / Expérience"

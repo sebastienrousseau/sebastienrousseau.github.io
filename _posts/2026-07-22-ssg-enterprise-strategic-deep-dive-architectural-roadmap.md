@@ -279,12 +279,12 @@ Populating the `DepGraph` and wiring the `--incremental` flag. Incremental rebui
 
 ## References
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [The streaming, zero-copy HTML rewriter proposed to replace fragile string manipulation in the 0.1.0 phase.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [The Level AA success criteria enforced by the compile-time accessibility gate.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [The ICT risk-management and resilience articles the security posture maps to.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [The build-provenance framework targeted for verifiable Level 3 attestation at 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [The dependency-light engine that replaced Tera and trimmed the transitive tree.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [The SBOM format emitted on every build for supply-chain audit.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [The accessibility obligation the build-time WCAG gate is designed to satisfy.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [The streaming, zero-copy HTML rewriter proposed to replace fragile string manipulation in the 0.1.0 phase.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [The Level AA success criteria enforced by the compile-time accessibility gate.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [The ICT risk-management and resilience articles the security posture maps to.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [The build-provenance framework targeted for verifiable Level 3 attestation at 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [The dependency-light engine that replaced Tera and trimmed the transitive tree.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [The SBOM format emitted on every build for supply-chain audit.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [The accessibility obligation the build-time WCAG gate is designed to satisfy.]
 
 *Last reviewed July 2026. Original analysis based on inspection of the `static-site-generator` codebase at v0.0.41; sources are cited, not reproduced. Version numbers and feature status move quickly, verify against the repository before republication. Licensed under CC-BY-4.0.*

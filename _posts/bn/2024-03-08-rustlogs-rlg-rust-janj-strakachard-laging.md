@@ -22,7 +22,7 @@ charset: "UTF-8"
 cname: ""
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Mar 08, 2024"
-description: "RustLogs (RLG) আবিষ্কার করুন — Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে।"
+description: "RustLogs (RLG) আবিষ্কার করুন: Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে।"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 excerpt: "সফটওয়্যার ডেভেলপমেন্টের জগতে, অ্যাপ্লিকেশনের আচরণ বোঝা, সমস্যা নির্ণয় করা এবং মসৃণ কার্যপরিচালনা নিশ্চিত করার ক্ষেত্রে লগিং একটি গুরুত্বপূর্ণ ভূমিকা পালন করে। Rust, একটি সিস্টেম প্রোগ্রামিং..."
 format-detection: "telephone=no"
@@ -34,7 +34,7 @@ image: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
 image_alt: "একটি বিড়ালের রঙিন, বিমূর্ত ডিজিটাল আর্ট"
 image_height: "1596"
 image_width: "2848"
-item_description: "RustLogs (RLG) আবিষ্কার করুন — Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে।"
+item_description: "RustLogs (RLG) আবিষ্কার করুন: Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে।"
 item_guid: "https://sebastienrousseau.com/2024-03-08-rustlogs-advanced-logging-library-for-rust-applications/rss.xml"
 item_link: "https://sebastienrousseau.com/2024-03-08-rustlogs-advanced-logging-library-for-rust-applications/rss.xml"
 item_pub_date: "Fri, 08 Mar 2024 06:06:06 +0100"
@@ -80,7 +80,7 @@ title: "RustLogs (RLG): Rust-এর জন্য স্ট্রাকচার�
 ttl: "60"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "RustLogs (RLG) আবিষ্কার করুন — Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে।"
+twitter_description: "RustLogs (RLG) আবিষ্কার করুন: Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে।"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "সেবাস্টিয়ান রুসো-এর লোগো"
 twitter_site: "@wwdseb"
@@ -94,7 +94,7 @@ webmaster: "contact@sebastienrousseau.com"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="নিবন্ধের সারসংক্ষেপ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> RustLogs (RLG) আবিষ্কার করুন — Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে। </p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> RustLogs (RLG) আবিষ্কার করুন: Rust-এর জন্য নমনীয় লগিং লাইব্রেরি, যা স্ট্রাকচার্ড লগ ফরম্যাট, অ্যাসিঙ্ক্রোনাস লগিং এবং ব্যাপক কাস্টমাইজেশন বিকল্প সরবরাহ করে। </p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>১. কার্যকর লগিংয়ের প্রয়োজনীয়তা বোঝা।</strong> RustLogs (RLG)-এর বিশদ বিবরণে যাওয়ার আগে, আসুন সফটওয়্যার ডেভেলপমেন্টে কার্যকর লগিং কেন অপরিহার্য তা বোঝার জন্য কিছু সময় নিই।</li>
@@ -323,8 +323,8 @@ RustLogs (RLG) হলো একটি শক্তিশালী, নমনী�
 <h2 id="related-heading" class="related-heading">সম্পর্কিত পঠন</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2024-02-26-google-gemma-ai-transforming-open-source-ai-development/index.html" class="related-media" aria-label="Google Gemma AI: ওপেন-সোর্স AI ডেভেলপমেন্টের রূপান্তর" tabindex="-1"><img alt="নিয়ন আলো সহ ভবিষ্যতমুখী নীল মহাকাশযান" src="https://cloudcdn.pro/stocks/images/ai-ship.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2024-02-26-google-gemma-ai-transforming-open-source-ai-development/index.html">Google Gemma AI: ওপেন-সোর্স AI ডেভেলপমেন্টের রূপান্তর</a></h3><p><time datetime="2024-02-26">2024-02-26</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026" class="related-media" aria-label="ব্যাংকগুলোর জন্য এজেন্টিক ইঞ্জিনিয়ারিং: সি-সুইট এবং যারা এটি তৈরি করবেন সেই প্রকৌশলীদের জন্য একটি ২০২৬ ব্লুপ্রিন্ট" tabindex="-1"><img alt="ব্যাংকগুলোর জন্য এজেন্টিক ইঞ্জিনিয়ারিং আর্কিটেকচার ডায়াগ্রাম — স্পেক-চালিত AI এজেন্ট, গভর্ন্যান্স কন্ট্রোল প্লেন, কোয়ান্টাম-নিরাপদ সাবস্ট্রেট এবং লেগ্যাসি মেইনফ্রেম আধুনিকীকরণ প্রবাহ" src="https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026">ব্যাংকগুলোর জন্য এজেন্টিক ইঞ্জিনিয়ারিং: সি-সুইট এবং যারা এটি তৈরি করবেন সেই প্রকৌশলীদের জন্য একটি ২০২৬ ব্লুপ্রিন্ট</a></h3><p><time datetime="2026-05-17">2026-05-17</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="লেজার সুরক্ষিত করা: কর্পোরেট ফাইন্যান্সের জন্য পোস্ট-কোয়ান্টাম মাইগ্রেশনের বোর্ড-স্তরের গাইড" tabindex="-1"><img alt="পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি মাইগ্রেশন রোডম্যাপ ডায়াগ্রাম — RSA থেকে ML-KEM এবং ML-DSA-তে স্থানান্তরিত কর্পোরেট ব্যাংকিং অবকাঠামো" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">লেজার সুরক্ষিত করা: কর্পোরেট ফাইন্যান্সের জন্য পোস্ট-কোয়ান্টাম মাইগ্রেশনের বোর্ড-স্তরের গাইড</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026" class="related-media" aria-label="ব্যাংকগুলোর জন্য এজেন্টিক ইঞ্জিনিয়ারিং: সি-সুইট এবং যারা এটি তৈরি করবেন সেই প্রকৌশলীদের জন্য একটি ২০২৬ ব্লুপ্রিন্ট" tabindex="-1"><img alt="ব্যাংকগুলোর জন্য এজেন্টিক ইঞ্জিনিয়ারিং আর্কিটেকচার ডায়াগ্রাম, স্পেক-চালিত AI এজেন্ট, গভর্ন্যান্স কন্ট্রোল প্লেন, কোয়ান্টাম-নিরাপদ সাবস্ট্রেট এবং লেগ্যাসি মেইনফ্রেম আধুনিকীকরণ প্রবাহ" src="https://cloudcdn.pro/stocks/images/hector-j-rivas-1FxMET2U5dU-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-17-agentic-engineering-banks-blueprint-2026">ব্যাংকগুলোর জন্য এজেন্টিক ইঞ্জিনিয়ারিং: সি-সুইট এবং যারা এটি তৈরি করবেন সেই প্রকৌশলীদের জন্য একটি ২০২৬ ব্লুপ্রিন্ট</a></h3><p><time datetime="2026-05-17">2026-05-17</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="লেজার সুরক্ষিত করা: কর্পোরেট ফাইন্যান্সের জন্য পোস্ট-কোয়ান্টাম মাইগ্রেশনের বোর্ড-স্তরের গাইড" tabindex="-1"><img alt="পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি মাইগ্রেশন রোডম্যাপ ডায়াগ্রাম, RSA থেকে ML-KEM এবং ML-DSA-তে স্থানান্তরিত কর্পোরেট ব্যাংকিং অবকাঠামো" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">লেজার সুরক্ষিত করা: কর্পোরেট ফাইন্যান্সের জন্য পোস্ট-কোয়ান্টাম মাইগ্রেশনের বোর্ড-স্তরের গাইড</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

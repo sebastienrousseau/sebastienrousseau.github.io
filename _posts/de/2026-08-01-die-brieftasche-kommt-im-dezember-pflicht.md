@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Die Brieftasche kommt im Dezember, die Pflicht ein Jahr später.
 
-**Ein Jahrzehnt lang gehörte den Banken der Login.** Das Institut stellte den Nachweis aus, führte die Authentifizierung durch, hielt den Prüfpfad und entschied, was „verifiziert" bedeutet. Die europäische Verordnung über die digitale Identität beendet diese Ordnung, ohne es je direkt auszusprechen. Sie verpflichtet jeden Mitgliedstaat, seinen Bürgern bis Dezember 2026 eine Brieftasche bereitzustellen, und sie verpflichtet Banken — sektoral benannt, nicht durch Auslegung —, diese Brieftasche bis Dezember 2027 für die starke Nutzerauthentifizierung zu akzeptieren. Zwischen diesen beiden Daten liegt ein Jahr, in dem der Nachweis existiert, Kunden ihn bei sich tragen und die Pflicht noch nicht greift. Die meisten Institute behandeln dieses Jahr als Puffer. Es ist das Bauzeitfenster.
+**Ein Jahrzehnt lang gehörte den Banken der Login.** Das Institut stellte den Nachweis aus, führte die Authentifizierung durch, hielt den Prüfpfad und entschied, was „verifiziert" bedeutet. Die europäische Verordnung über die digitale Identität beendet diese Ordnung, ohne es je direkt auszusprechen. Sie verpflichtet jeden Mitgliedstaat, seinen Bürgern bis Dezember 2026 eine Brieftasche bereitzustellen, und sie verpflichtet Banken (sektoral benannt, nicht durch Auslegung), diese Brieftasche bis Dezember 2027 für die starke Nutzerauthentifizierung zu akzeptieren. Zwischen diesen beiden Daten liegt ein Jahr, in dem der Nachweis existiert, Kunden ihn bei sich tragen und die Pflicht noch nicht greift. Die meisten Institute behandeln dieses Jahr als Puffer. Es ist das Bauzeitfenster.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 hat eIDAS neu geschrieben. Zwei Daten zählen: Bis zum <strong>24. Dezember 2026</strong> muss jeder Mitgliedstaat mindestens eine European Digital Identity Wallet bereitstellen, und bis zum <strong>24. Dezember 2027</strong> müssen große und mittlere vertrauende Beteiligte in den gelisteten Sektoren — darunter Banken und Finanzdienstleister — sie für die starke Nutzerauthentifizierung akzeptieren, sobald ein Nutzer darum bittet. Die Rolle der Bank wechselt vom Aussteller des Nachweises zum registrierten vertrauenden Beteiligten, und die Registrierung ist eine rechtliche Vorbedingung, keine technische. Die Technik ist unspektakulär. Die Folgen für Governance, Haftung und Identitätsprüfung sind es nicht.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 hat eIDAS neu geschrieben. Zwei Daten zählen: Bis zum <strong>24. Dezember 2026</strong> muss jeder Mitgliedstaat mindestens eine European Digital Identity Wallet bereitstellen, und bis zum <strong>24. Dezember 2027</strong> müssen große und mittlere vertrauende Beteiligte in den gelisteten Sektoren, darunter Banken und Finanzdienstleister, sie für die starke Nutzerauthentifizierung akzeptieren, sobald ein Nutzer darum bittet. Die Rolle der Bank wechselt vom Aussteller des Nachweises zum registrierten vertrauenden Beteiligten, und die Registrierung ist eine rechtliche Vorbedingung, keine technische. Die Technik ist unspektakulär. Die Folgen für Governance, Haftung und Identitätsprüfung sind es nicht.</p>
 <p class="post-lead-heading"><strong>Die wichtigsten Erkenntnisse</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Die Annahme erfolgt zu den Bedingungen des Nutzers.</strong> Die Pflicht wird durch die freiwillige Anfrage des Nutzers ausgelöst. Eine Bank entscheidet nicht, welche Kunden eine Brieftasche vorlegen dürfen, sondern nur, ob sie bereit ist, wenn es so weit ist.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Das ist geltendes Recht, anders als der Großteil der 2026er Akte.** Regulation (EU) 2024/1183 ist in Kraft. Die Daten stehen im Text fest, statt im Trilog zu hängen, was dieses Vorhaben zu einem der wenigen macht, gegen die sich verlässlich planen lässt.
 > - **Die Bank wird zum vertrauenden Beteiligten.** Das ist eine definierte Rechtsrolle mit angehängter Registrierungspflicht. Es ist das erste Identitätsregime, in dem eine Bank gegenüber einer öffentlichen Registrierungsstelle förmlich erklären muss, was sie von Kunden abzufragen gedenkt.
-> - **Annahme ist keine Authentifizierungsstrategie.** Die Pflicht besteht darin, eine Brieftaschen-Präsentation anzunehmen, wenn ein Nutzer sie anbietet. Was die Bank mit der daraus gewonnenen Sicherheit tut — und wie sie das mit ihrem eigenen Risikomodell in Einklang bringt —, bleibt ihr überlassen.
+> - **Annahme ist keine Authentifizierungsstrategie.** Die Pflicht besteht darin, eine Brieftaschen-Präsentation anzunehmen, wenn ein Nutzer sie anbietet. Was die Bank mit der daraus gewonnenen Sicherheit tut, und wie sie das mit ihrem eigenen Risikomodell in Einklang bringt, bleibt ihr überlassen.
 > - **Der schwierige Teil beginnt nach der erfolgreichen Prüfung.** Eine kryptografisch gültige Präsentation sagt Ihnen, dass der Inhaber die Person ist, für die der Staat ihn hält. Sie sagt Ihnen nicht, ob er die Person ist, die 2014 das Konto eröffnet hat.
 
 ## Zwei Daten, eine Lücke
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 hat die ursprüngliche eIDAS-Verordnung, Regulation (E
 
 Die erste trifft die Mitgliedstaaten. Bis zum **24. Dezember 2026** muss jeder mindestens eine European Digital Identity Wallet für seine Bürger und Einwohner bereitstellen. Das ist eine Bereitstellungspflicht: Der Staat oder eine von ihm benannte Stelle liefert die Brieftasche, und natürliche Personen zahlen dafür nichts.
 
-Die zweite trifft die vertrauenden Beteiligten. Bis zum **24. Dezember 2027** müssen nach Article 5f große und mittlere vertrauende Beteiligte, die rechtlich oder vertraglich zur starken Nutzerauthentifizierung bei der Identifizierung verpflichtet sind — und die in einem der gelisteten Sektoren tätig sind, zu denen Banken und Finanzdienstleistungen zählen —, die Brieftasche akzeptieren, wenn ein Nutzer freiwillig darum bittet, sie zu verwenden.
+Die zweite trifft die vertrauenden Beteiligten. Bis zum **24. Dezember 2027** müssen nach Article 5f große und mittlere vertrauende Beteiligte, die rechtlich oder vertraglich zur starken Nutzerauthentifizierung bei der Identifizierung verpflichtet sind (und die in einem der gelisteten Sektoren tätig sind, zu denen Banken und Finanzdienstleistungen zählen), die Brieftasche akzeptieren, wenn ein Nutzer freiwillig darum bittet, sie zu verwenden.
 
 Dazwischen liegen zwölf Monate, und die Reihenfolge zählt. Der Nachweis kommt zuerst. Die Pflicht, ihn anzunehmen, kommt ein Jahr später.
 
-Die meisten Programmpläne, die ich gesehen habe, verankern sich am Datum 2027. Das ist eine vertretbare Lesart einer Compliance-Frist und eine schwache Lesart des tatsächlichen Risikos. Ab Dezember 2026 können die Kunden einer Bank einen staatlich ausgestellten digitalen Identitätsnachweis halten, den die Bank noch nicht verarbeiten kann. Wettbewerber, die es können, werden ihn nutzen — für eine Kundenanlage in Sekunden statt in Tagen und für Re-Authentifizierungsstrecken, die den Dokumenten-Upload vollständig überspringen. Die Frist ist 2027. Die Wettbewerbsexposition beginnt 2026.
+Die meisten Programmpläne, die ich gesehen habe, verankern sich am Datum 2027. Das ist eine vertretbare Lesart einer Compliance-Frist und eine schwache Lesart des tatsächlichen Risikos. Ab Dezember 2026 können die Kunden einer Bank einen staatlich ausgestellten digitalen Identitätsnachweis halten, den die Bank noch nicht verarbeiten kann. Wettbewerber, die es können, werden ihn nutzen: für eine Kundenanlage in Sekunden statt in Tagen und für Re-Authentifizierungsstrecken, die den Dokumenten-Upload vollständig überspringen. Die Frist ist 2027. Die Wettbewerbsexposition beginnt 2026.
 
 ## Vertrauender Beteiligter ist eine Rechtsrolle, kein Integrationsmuster
 
 Das ist die Bestimmung, die in technischen Lesarten am häufigsten übersprungen wird, und sie hat die längste Vorlaufzeit.
 
-Nach Article 5b muss sich eine Partei, die sich auf European Digital Identity Wallets stützen will, in dem Mitgliedstaat registrieren, in dem sie niedergelassen ist. Die Registrierung ist keine Anmeldung im Entwicklerportal. Sie identifiziert das Institut, erfasst den Mitgliedstaat der Niederlassung und die Registernummer und deckt — entscheidend — den beabsichtigten Verwendungszweck ab, einschließlich der Attribute, die der vertrauende Beteiligte abfragen wird.
+Nach Article 5b muss sich eine Partei, die sich auf European Digital Identity Wallets stützen will, in dem Mitgliedstaat registrieren, in dem sie niedergelassen ist. Die Registrierung ist keine Anmeldung im Entwicklerportal. Sie identifiziert das Institut, erfasst den Mitgliedstaat der Niederlassung und die Registernummer und deckt, entscheidend, den beabsichtigten Verwendungszweck ab, einschließlich der Attribute, die der vertrauende Beteiligte abfragen wird.
 
 Daraus folgen drei Konsequenzen, und keine davon ist ein technisches Problem.
 
@@ -135,7 +135,7 @@ Daraus folgen drei Konsequenzen, und keine davon ist ein technisches Problem.
 
 **Produktänderungen erhalten eine Registrierungsabhängigkeit.** Eine neue Strecke, die ein Attribut außerhalb des registrierten Umfangs benötigt, ist kein Sprint-Element. Wie lange die Bearbeitung in jedem Mitgliedstaat auch dauern mag: am selben Tag ist sie nicht erledigt.
 
-**Banken in mehreren Rechtsordnungen registrieren sich an mehreren Stellen.** Ein Institut mit Niederlassungen in mehreren Mitgliedstaaten hat es mit mehreren Registrierungsstellen zu tun. Die Brieftasche ist grenzüberschreitend ausgelegt — eine deutsche Brieftasche funktioniert bei einem französischen vertrauenden Beteiligten —, doch die Registrierungspflicht knüpft an die Niederlassung an, und die Konzernstruktur bestimmt, wie viele Gespräche das bedeutet.
+**Banken in mehreren Rechtsordnungen registrieren sich an mehreren Stellen.** Ein Institut mit Niederlassungen in mehreren Mitgliedstaaten hat es mit mehreren Registrierungsstellen zu tun. Die Brieftasche ist grenzüberschreitend ausgelegt, eine deutsche Brieftasche funktioniert bei einem französischen vertrauenden Beteiligten, doch die Registrierungspflicht knüpft an die Niederlassung an, und die Konzernstruktur bestimmt, wie viele Gespräche das bedeutet.
 
 ### Tabelle 1: Wo die Bank vorher und nachher steht
 
@@ -166,7 +166,7 @@ Eine Brieftaschen-Präsentation liefert die kryptografische Sicherheit, dass ein
 
 Sie sagt Ihnen nicht, dass diese Person der Kunde ist, der das Konto eröffnet hat.
 
-Für die Kundenanlage macht dieser Unterschied wenig aus — die Brieftasche kommt dem Ideal nahe, und eine Identitätsprüfung, die heute einen Dokumentenscan, eine Lebendprüfung und eine manuelle Sichtung erfordert, schrumpft auf eine einzige Präsentation. Für den Bestand macht er enorm viel aus. Eine staatlich ausgestellte digitale Identität an ein Konto zu binden, das 2014 gegen einen inzwischen abgelaufenen Reisepass unter einem möglicherweise geänderten Namen eröffnet wurde, ist ein Datensatz-Verknüpfungsproblem. Es ist dieselbe Entitätsauflösung, die Open-Finance- und Kundendatenprogramme immer wieder neu entdecken, und sie wird nicht leichter, nur weil der eingehende Nachweis kryptografisch exzellent ist.
+Für die Kundenanlage macht dieser Unterschied wenig aus: die Brieftasche kommt dem Ideal nahe, und eine Identitätsprüfung, die heute einen Dokumentenscan, eine Lebendprüfung und eine manuelle Sichtung erfordert, schrumpft auf eine einzige Präsentation. Für den Bestand macht er enorm viel aus. Eine staatlich ausgestellte digitale Identität an ein Konto zu binden, das 2014 gegen einen inzwischen abgelaufenen Reisepass unter einem möglicherweise geänderten Namen eröffnet wurde, ist ein Datensatz-Verknüpfungsproblem. Es ist dieselbe Entitätsauflösung, die Open-Finance- und Kundendatenprogramme immer wieder neu entdecken, und sie wird nicht leichter, nur weil der eingehende Nachweis kryptografisch exzellent ist.
 
 Institute, die die Brieftaschen-Integration als Kanalprojekt behandeln, bauen eine funktionierende Präsentationsstrecke und stellen dann fest, dass der interessante Fehler die Trefferquote gegen ihren eigenen Kundenstamm ist. Diese Arbeit hat eine lange Vorlaufzeit und keine Abhängigkeit von irgendeinem Durchführungsrechtsakt. Sie kann jetzt beginnen.
 
@@ -176,7 +176,7 @@ Institute, die die Brieftaschen-Integration als Kanalprojekt behandeln, bauen ei
 |---|---|---|
 | Registrierung als vertrauender Beteiligter in jedem Mitgliedstaat der Niederlassung | Registrierungsstelle betriebsbereit | Den Attributumfang festlegen, den Sie erklären werden |
 | Präsentationsprüfung, Vertrauensliste und Widerruf | Ja, für Ende-zu-Ende-Tests | Protokollwahl und Servicedesign |
-| Bindung einer geprüften Identität an einen bestehenden Kundendatensatz | Nein | Ja — das ist der längste Balken |
+| Bindung einer geprüften Identität an einen bestehenden Kundendatensatz | Nein | Ja: das ist der längste Balken |
 | Abgleich der Brieftaschen-Annahme mit den SCA-Pflichten | Nein | Ja |
 | Haftung, Vorfall- und Streitbearbeitung für einen Nachweis, den Sie nicht ausgestellt haben | Nein | Ja |
 | Prüfung bestehender Strecken auf Attributminimierung | Nein | Ja |
@@ -211,7 +211,7 @@ Nein. Die Pflicht besteht darin, eine Brieftaschen-Präsentation anzunehmen, wen
 Auf eine Registrierung in dem Mitgliedstaat, in dem Sie niedergelassen sind, auf die Identifizierung des Instituts und auf die Erklärung des beabsichtigten Verwendungszwecks einschließlich der Attribute, die Sie abfragen wollen. Praktisch heißt das: Ihre Position zur Datenminimierung wird öffentlich aktenkundig und zu einer Beschränkung künftiger Produktänderungen.
 
 **Wir sind nicht in der EU niedergelassen. Erreicht uns das?**  
-Die Annahmepflicht aus Article 5f knüpft an vertrauende Beteiligte an, die in den gelisteten Sektoren innerhalb des Unionsrahmens tätig sind, und die Registrierungspflicht knüpft an den Mitgliedstaat der Niederlassung an. Konzernstruktur und der Ort, an dem jede regulierte Einheit niedergelassen ist, bestimmen die Antwort — eine Rechtsfrage, die früh geklärt gehört, keine technische.
+Die Annahmepflicht aus Article 5f knüpft an vertrauende Beteiligte an, die in den gelisteten Sektoren innerhalb des Unionsrahmens tätig sind, und die Registrierungspflicht knüpft an den Mitgliedstaat der Niederlassung an. Konzernstruktur und der Ort, an dem jede regulierte Einheit niedergelassen ist, bestimmen die Antwort: eine Rechtsfrage, die früh geklärt gehört, keine technische.
 
 **Was ist das Nützlichste, womit wir dieses Quartal beginnen können?**  
 Entitätsauflösung zwischen einer staatlich ausgestellten Identität und Ihrem bestehenden Kundenstamm. Sie hängt weder von Brieftaschen noch von Durchführungsrechtsakten oder Registrierungsstellen ab, sie ist das Arbeitspaket, das am ehesten darüber entscheidet, ob die Annahme in der Praxis funktioniert, und sie ist die eine Aufgabe, die standardmäßig niemand besitzt.

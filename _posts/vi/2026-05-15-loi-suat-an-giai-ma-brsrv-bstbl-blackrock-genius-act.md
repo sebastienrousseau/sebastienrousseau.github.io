@@ -12,7 +12,7 @@ keywords: 'BlackRock, GENIUS Act, BRSRV, BSTBL, stablecoin, lợi suất, MMF to
 
 ![BlackRock và GENIUS Act](https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Stablecoin không thể trả lợi suất theo GENIUS Act. Hồ sơ BRSRV và BSTBL của BlackRock năm 2026 hé lộ giải pháp: một quỹ thị trường tiền tệ token hoá chạy song song với một stablecoin được quản lý, cung cấp lợi suất qua một đường ray tuân thủ kế bên — không phải bên trong chính stablecoin.
+> **TL;DR.** Stablecoin không thể trả lợi suất theo GENIUS Act. Hồ sơ BRSRV và BSTBL của BlackRock năm 2026 hé lộ giải pháp: một quỹ thị trường tiền tệ token hoá chạy song song với một stablecoin được quản lý, cung cấp lợi suất qua một đường ray tuân thủ kế bên, không phải bên trong chính stablecoin.
 >
 > **Điểm chính**
 >
@@ -60,7 +60,7 @@ Vào tháng 4 năm 2026, BlackRock đã nộp hồ sơ cho hai sản phẩm liê
 3. BRSRV tích luỹ lợi suất hàng ngày.
 4. Khi cần thanh khoản, người dùng chuyển BRSRV → BSTBL.
 
-Đối với người dùng cuối, đó là trải nghiệm liền mạch — tương tự một tài khoản thanh toán + tiết kiệm liên kết.
+Đối với người dùng cuối, đó là trải nghiệm liền mạch: tương tự một tài khoản thanh toán + tiết kiệm liên kết.
 
 ## Tại sao điều này quan trọng
 
@@ -102,7 +102,7 @@ BRSRV và BSTBL đều có thể được tích hợp vào DeFi:
 
 ### Stablecoin 2026 và xa hơn
 
-Cấu trúc BSTBL/BRSRV không phải là cuối cùng — đó là sự thích nghi đầu tiên với một khung quy định cụ thể. Khi GENIUS Act và các quy định tương đương tiến hoá, chúng ta có thể mong đợi:
+Cấu trúc BSTBL/BRSRV không phải là cuối cùng: đó là sự thích nghi đầu tiên với một khung quy định cụ thể. Khi GENIUS Act và các quy định tương đương tiến hoá, chúng ta có thể mong đợi:
 
 - **Stablecoin lãi suất hỗn hợp** với các cấu trúc liên kết khác nhau.
 - **Cạnh tranh đa quốc gia** khi EU MiCA và quy định châu Á phát triển.
@@ -110,4 +110,4 @@ Cấu trúc BSTBL/BRSRV không phải là cuối cùng — đó là sự thích 
 
 ## Kết luận
 
-GENIUS Act không giết chết stablecoin với lợi suất — nó buộc một sự tách biệt cấu trúc. Hồ sơ BlackRock BSTBL/BRSRV hé lộ cách đường ray tuân thủ đầu tiên trông như thế nào: hai sản phẩm song song, mỗi sản phẩm được tối ưu hoá cho mục đích của riêng nó, được kết nối bởi sự chuyển đổi liền mạch. Điều này tốt cho người dùng — và rất, rất xấu cho các tài khoản séc lãi suất 0% của ngân hàng.
+GENIUS Act không giết chết stablecoin với lợi suất: nó buộc một sự tách biệt cấu trúc. Hồ sơ BlackRock BSTBL/BRSRV hé lộ cách đường ray tuân thủ đầu tiên trông như thế nào: hai sản phẩm song song, mỗi sản phẩm được tối ưu hoá cho mục đích của riêng nó, được kết nối bởi sự chuyển đổi liền mạch. Điều này tốt cho người dùng: và rất, rất xấu cho các tài khoản séc lãi suất 0% của ngân hàng.

@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Nicht im Anwendungsbereich: SR 26-2 und generative KI"
 short_name: "sebastienrousseau"
-subtitle: "Eine Governance-Lesart für Chief Risk Officers und Leiter Modellrisiko: Die US-Behörden haben das Modellrisikomanagement im April 2026 neu gefasst und generative sowie agentische KI ausdrücklich ausgenommen, während die technologieneutrale aufsichtliche Erklärung des Vereinigten Königreichs dieselben Modelle weiterhin erfasst — Gruppenbanken betreiben damit ein Modell unter zwei Antworten."
+subtitle: "Eine Governance-Lesart für Chief Risk Officers und Leiter Modellrisiko: Die US-Behörden haben das Modellrisikomanagement im April 2026 neu gefasst und generative sowie agentische KI ausdrücklich ausgenommen, während die technologieneutrale aufsichtliche Erklärung des Vereinigten Königreichs dieselben Modelle weiterhin erfasst, Gruppenbanken betreiben damit ein Modell unter zwei Antworten."
 tags: "Modellrisiko, generative KI, KI-Governance, SR 26-2, PRA SS1/23, EU AI Act, Bankenaufsicht, Regulatorik, Validierung, Drittparteirisiko, Banking"
 theme-color: "0, 83, 191"
 title: "Außerhalb des Anwendungsbereichs heißt nicht außerhalb des Risikos"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Die US-Behörden haben das Modellrisikomanagement im April 2026 neu gefasst und generative sowie agentische KI ausdrücklich ausgenommen. Außerhalb des Anwendungsbereichs heißt nicht außerhalb des Risikos — die technologieneutrale britische Erklärung sieht es anders."
+twitter_description: "Die US-Behörden haben das Modellrisikomanagement im April 2026 neu gefasst und generative sowie agentische KI ausdrücklich ausgenommen. Außerhalb des Anwendungsbereichs heißt nicht außerhalb des Risikos: die technologieneutrale britische Erklärung sieht es anders."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo von Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Außerhalb des Anwendungsbereichs heißt nicht außerhalb des Risikos: Die Modellrisiko-Novelle 2026 lässt genau die Modelle aus, die Banken tatsächlich einsetzen
 
-**Fünfzehn Jahre Modellrisiko-Doktrin wurden im April neu geschrieben, und der folgenreichste Absatz ist jener, der sagt, was die Leitlinien nicht abdecken.** Am 17. April 2026 veröffentlichten die Federal Reserve, das OCC und die FDIC überarbeitete aufsichtliche Leitlinien zum Modellrisikomanagement und lösten damit den Rahmen von 2011 ab, um den sich die Branche anderthalb Jahrzehnte lang organisiert hat. Die Überarbeitung ist sorgfältig, risikobasiert und weitgehend willkommen. Sie hält zugleich ausdrücklich fest, dass generative und agentische KI-Modelle nicht in ihren Anwendungsbereich fallen — ein Konsultationsaufruf soll folgen. Banken befinden sich damit in einer Übergangszeit: Sie setzen genau die Modelle ein, die der Rahmen ausnimmt, unter einem Rahmen, der noch nicht geschrieben ist.
+**Fünfzehn Jahre Modellrisiko-Doktrin wurden im April neu geschrieben, und der folgenreichste Absatz ist jener, der sagt, was die Leitlinien nicht abdecken.** Am 17. April 2026 veröffentlichten die Federal Reserve, das OCC und die FDIC überarbeitete aufsichtliche Leitlinien zum Modellrisikomanagement und lösten damit den Rahmen von 2011 ab, um den sich die Branche anderthalb Jahrzehnte lang organisiert hat. Die Überarbeitung ist sorgfältig, risikobasiert und weitgehend willkommen. Sie hält zugleich ausdrücklich fest, dass generative und agentische KI-Modelle nicht in ihren Anwendungsbereich fallen: ein Konsultationsaufruf soll folgen. Banken befinden sich damit in einer Übergangszeit: Sie setzen genau die Modelle ein, die der Rahmen ausnimmt, unter einem Rahmen, der noch nicht geschrieben ist.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Zusammenfassung für die Geschäftsleitung**
 >
-> - **Der Konsens von 2011 ist Geschichte.** SR 26-2 und OCC Bulletin 2026-13, beide vom 17. April 2026, lösen die langjährigen Leitlinien von 2011 und ihr Begleitdokument von 2021 ab. Die Drei-Säulen-Architektur — solide Entwicklung, wirksame Überprüfung, laufende Überwachung — bleibt erhalten.
+> - **Der Konsens von 2011 ist Geschichte.** SR 26-2 und OCC Bulletin 2026-13, beide vom 17. April 2026, lösen die langjährigen Leitlinien von 2011 und ihr Begleitdokument von 2021 ab. Die Drei-Säulen-Architektur (solide Entwicklung, wirksame Überprüfung, laufende Überwachung) bleibt erhalten.
 > - **Proportionalität ist nun ausdrücklich verankert.** Die Behörden erklären, die Leitlinien seien voraussichtlich für Bankorganisationen mit einer Bilanzsumme von über 30 Mrd. US-Dollar am relevantesten, blieben aber für kleinere Institute mit erheblichem Modellrisiko einschlägig. Das ist eine spürbare Schwerpunktverlagerung, keine Ausnahmeregelung.
 > - **Die KI-Frage wurde vertagt, nicht beantwortet.** Generative und agentische KI sind aus diesen Leitlinien ausgenommen; ein Konsultationsaufruf soll folgen, der das Modellrisikomanagement allgemein und den KI-Einsatz der Banken im Besonderen behandelt.
-> - **Vertagung ist keine Erlaubnis.** Richtig gelesen heißt das: Die Behörden haben noch nicht entschieden, wie sie diese Modelle beaufsichtigen — was etwas völlig anderes ist als die Entscheidung, sie bräuchten keine Governance.
+> - **Vertagung ist keine Erlaubnis.** Richtig gelesen heißt das: Die Behörden haben noch nicht entschieden, wie sie diese Modelle beaufsichtigen, was etwas völlig anderes ist als die Entscheidung, sie bräuchten keine Governance.
 
 ## Was die Behörden tatsächlich geändert haben
 
@@ -153,7 +153,7 @@ Der teuerste Lesefehler, der 2026 zur Verfügung steht, ist die Annahme, die Aus
 | Berührt eine Kredit- oder Preisentscheidung | Verbraucherschutz und diskriminierungsfreie Kreditvergabe | Können Sie zeigen, dass das Ergebnis nicht diskriminierend war, und nachvollziehen, wie es zustande kam? |
 | Sitzt in einem kundennahen oder operativen Prozess | Operationelles Risiko und Resilienz | Was passiert, wenn die Qualität nachlässt, und wer merkt es? |
 | Erzeugt Ergebnisse, auf die sich Mitarbeitende verlassen | Governance und Verantwortung der Geschäftsleitung | Wem gehört dieses System, und was hat man dieser Person über seine Grenzen gesagt? |
-| Wird in der EU oder im Vereinigten Königreich eingesetzt | EU AI Act; PRA SS1/23 | Hier fällt die Antwort zum Anwendungsbereich anders aus — siehe unten |
+| Wird in der EU oder im Vereinigten Königreich eingesetzt | EU AI Act; PRA SS1/23 | Hier fällt die Antwort zum Anwendungsbereich anders aus: siehe unten |
 
 Keine dieser Pflichten ist neu. Genau das ist der Punkt: Die April-Leitlinien haben verengt, was *sie* abdecken, und nichts aus irgendetwas anderem herausgenommen.
 
@@ -163,15 +163,15 @@ Es gibt zudem eine Asymmetrie bei den aufsichtlichen Erwartungen, die man klar b
 
 Für ein Institut, das auf beiden Seiten des Atlantiks tätig ist, schafft die April-Entscheidung eine reale Divergenz.
 
-Die britische aufsichtliche Erklärung zu den Grundsätzen des Modellrisikomanagements für Banken, SS1/23, trat am 17. Mai 2024 in Kraft. Sie ruht auf fünf Grundsätzen — Identifikation und Modellinventar, Governance, Entwicklung sowie Implementierung und Nutzung, unabhängige Validierung sowie Minderungsmaßnahmen für Modelle mit Mängeln — und sie ist bewusst technologieneutral. Künstliche Intelligenz und maschinelles Lernen sind nicht ausgenommen; sie sind mitgedacht.
+Die britische aufsichtliche Erklärung zu den Grundsätzen des Modellrisikomanagements für Banken, SS1/23, trat am 17. Mai 2024 in Kraft. Sie ruht auf fünf Grundsätzen (Identifikation und Modellinventar, Governance, Entwicklung sowie Implementierung und Nutzung, unabhängige Validierung sowie Minderungsmaßnahmen für Modelle mit Mängeln) und sie ist bewusst technologieneutral. Künstliche Intelligenz und maschinelles Lernen sind nicht ausgenommen; sie sind mitgedacht.
 
 Dasselbe generative Modell, in derselben Gruppe, in derselben Geschäftssparte eingesetzt, liegt damit innerhalb des britischen Modellrisiko-Perimeters und außerhalb des neu gefassten US-amerikanischen. Nimmt man für einen europäischen Einsatz die Pflichten des EU AI Act hinzu, sind es drei Antworten, nicht zwei.
 
 Institute haben genau zwei stimmige Reaktionen.
 
-**Einen Rahmen nach dem strengsten Standard betreiben.** Generative KI so steuern, als fiele sie überall in den Anwendungsbereich — weil sie irgendwo darunterfällt und nach Abschluss des Konsultationsaufrufs breiter darunterfallen wird. Das kostet jetzt mehr und ist in jeder Jurisdiktion vertretbar.
+**Einen Rahmen nach dem strengsten Standard betreiben.** Generative KI so steuern, als fiele sie überall in den Anwendungsbereich: weil sie irgendwo darunterfällt und nach Abschluss des Konsultationsaufrufs breiter darunterfallen wird. Das kostet jetzt mehr und ist in jeder Jurisdiktion vertretbar.
 
-**Wirklich getrennte Perimeter betreiben.** Rechtlich möglich, operativ eine Zumutung. Es bedeutet zwei Inventare, zwei Validierungsstandards und zwei Nachweispakete für ein Modell — dazu das Reputationsrisiko, nach einem Vorfall erklären zu müssen, dass die Fassung der Kontrolle, die ihn verhindert hätte, in der anderen Jurisdiktion galt.
+**Wirklich getrennte Perimeter betreiben.** Rechtlich möglich, operativ eine Zumutung. Es bedeutet zwei Inventare, zwei Validierungsstandards und zwei Nachweispakete für ein Modell: dazu das Reputationsrisiko, nach einem Vorfall erklären zu müssen, dass die Fassung der Kontrolle, die ihn verhindert hätte, in der anderen Jurisdiktion galt.
 
 Die erste ist für nahezu jedes Institut die richtige Antwort, das groß genug ist, damit sich die Frage stellt. Die zweite ist das, was standardmäßig passiert, wenn niemand entscheidet.
 
@@ -181,7 +181,7 @@ Der Konsultationsaufruf kommt. Das Fenster zwischen heute und einem gefestigten 
 
 Drei Festlegungen machen diese Übergangszeit überstehbar.
 
-**Jetzt inventarisieren, später klassifizieren.** Das wertvollste einzelne Artefakt ist ein vollständiges Register darüber, wo generative und agentische Systeme tatsächlich laufen — einschließlich jener, die als Funktion innerhalb von SaaS-Produkten eingekauft wurden, wo sich die meisten von ihnen verstecken. Ob jedes davon nach irgendeiner künftigen Definition formal ein "Modell" ist, lässt sich beantworten, sobald man weiß, dass es existiert. Was Sie nicht gefunden haben, können Sie nicht klassifizieren.
+**Jetzt inventarisieren, später klassifizieren.** Das wertvollste einzelne Artefakt ist ein vollständiges Register darüber, wo generative und agentische Systeme tatsächlich laufen: einschließlich jener, die als Funktion innerhalb von SaaS-Produkten eingekauft wurden, wo sich die meisten von ihnen verstecken. Ob jedes davon nach irgendeiner künftigen Definition formal ein "Modell" ist, lässt sich beantworten, sobald man weiß, dass es existiert. Was Sie nicht gefunden haben, können Sie nicht klassifizieren.
 
 **Den Validierungsansatz aufschreiben, den Sie verteidigen würden.** Klassisches Backtesting überträgt sich nicht sauber auf ein nicht-deterministisches System, und genau deshalb haben die Behörden vertagt. Das ist kein Grund, gar keinen Ansatz zu haben. Generierungstests gegen zurückgehaltene Fälle, Nachverfolgung menschlicher Übersteuerungen, parallele Ergebnisanalyse gegen den bestehenden Prozess und dokumentierte Akzeptanzschwellen sind heute verfügbar und für eine Aufsicht allesamt lesbar.
 
@@ -192,7 +192,7 @@ Drei Festlegungen machen diese Übergangszeit überstehbar.
 1. **Jetzt gegen die überarbeiteten Leitlinien neu justieren.** Prüfen Sie, welche Ihrer bestehenden Modelle sich durch die ausdrückliche Proportionalitätssprache verschieben, und zwar in beide Richtungen. Manche brauchen weniger, manche mehr.
 2. **Nehmen Sie wegen der KI-Ausnahme nichts aus dem Modellinventar.** Eine Streichung ist eine Entscheidung, die sich im Rückblick sehr schlecht liest, und Wiederentdeckung kostet mehr als Beibehaltung.
 3. **Kennzeichnen Sie jedes generative und agentische System im Inventar als klassifizierungspflichtig.** Machen Sie die Übergangszeit im Register sichtbar, statt sie daraus verschwinden zu lassen.
-4. **Ordnen Sie jedes System den Rahmen zu, denen es sehr wohl unterliegt** — Drittpartei, operationell, Verbraucherschutz, diskriminierungsfreie Kreditvergabe — und stellen Sie sicher, dass jedes dort einen benannten Eigentümer hat.
+4. **Ordnen Sie jedes System den Rahmen zu, denen es sehr wohl unterliegt** (Drittpartei, operationell, Verbraucherschutz, diskriminierungsfreie Kreditvergabe) und stellen Sie sicher, dass jedes dort einen benannten Eigentümer hat.
 5. **Machen Sie den strengeren transatlantischen Standard zur Gruppenrichtlinie.** Ein Inventar, eine Validierungslatte, ein Nachweispaket.
 6. **Bereiten Sie eine Antwort auf den Konsultationsaufruf vor.** Es ist der billigste verfügbare Einfluss auf den Standard, an dem Sie geprüft werden.
 
@@ -204,16 +204,16 @@ Die Behörden haben im April etwas Vernünftiges getan: Sie haben es abgelehnt, 
 Nein. Sie bedeuten, dass generative und agentische KI-Modelle außerhalb des Anwendungsbereichs *dieser konkreten Leitlinien* liegen. Diese Systeme unterliegen weiterhin dem Management von Drittparteirisiken, dem operationellen Risiko, dem Verbraucherschutz, der diskriminierungsfreien Kreditvergabe und den allgemeinen Erwartungen an Sicherheit und Solidität. Die Behörden haben zudem einen Konsultationsaufruf zum Einsatz von KI durch Banken zugesagt, einschließlich generativer und agentischer KI.
 
 **Was genau wurde abgelöst?**  
-Die überarbeiteten Leitlinien, veröffentlicht am 17. April 2026 von der Federal Reserve, dem OCC und der FDIC, lösen die Leitlinien zum Modellrisikomanagement von 2011 und ihr Begleitdokument von 2021 ab. Die Kernarchitektur — solide Entwicklung, wirksame Überprüfung, laufende Überwachung — bleibt bestehen.
+Die überarbeiteten Leitlinien, veröffentlicht am 17. April 2026 von der Federal Reserve, dem OCC und der FDIC, lösen die Leitlinien zum Modellrisikomanagement von 2011 und ihr Begleitdokument von 2021 ab. Die Kernarchitektur (solide Entwicklung, wirksame Überprüfung, laufende Überwachung) bleibt bestehen.
 
 **Bedeutet die Schwelle von 30 Mrd. US-Dollar, dass kleinere Banken dies ignorieren können?**  
 Nein. Die Leitlinien halten fest, dass sie voraussichtlich für Organisationen oberhalb dieser Größe am relevantesten sind, und ergänzen, dass sie auch für kleinere Organisationen mit erheblichem Modellrisiko einschlägig sein können, wenn deren Modelle zahlreich und komplex sind oder Aktivitäten außerhalb des klassischen Regionalbankgeschäfts vorliegen. Das ist eine Aussage zur Proportionalität, keine Freistellungsgrenze.
 
 **Wie verhält sich das zur britischen SS1/23?**  
-Es weicht von ihr ab. SS1/23, in Kraft seit dem 17. Mai 2024, ist technologieneutral und nimmt KI oder maschinelles Lernen nicht aus. Eine Gruppenbank, die dasselbe Modell in beiden Jurisdiktionen betreibt, steht nun vor unterschiedlichen Antworten zum Anwendungsbereich — weshalb die Steuerung nach dem strengeren Standard der praktikable Weg ist.
+Es weicht von ihr ab. SS1/23, in Kraft seit dem 17. Mai 2024, ist technologieneutral und nimmt KI oder maschinelles Lernen nicht aus. Eine Gruppenbank, die dasselbe Modell in beiden Jurisdiktionen betreibt, steht nun vor unterschiedlichen Antworten zum Anwendungsbereich: weshalb die Steuerung nach dem strengeren Standard der praktikable Weg ist.
 
 **Sollten wir generative KI-Werkzeuge jetzt aus dem Modellinventar nehmen, da sie außerhalb des Anwendungsbereichs liegen?**  
-Nein — und das ist die Entscheidung, die man am ehesten bereuen wird. Ein vollständiges Inventar ist billig zu pflegen und teuer wieder aufzubauen. Kennzeichnen Sie diese Systeme stattdessen als klassifizierungspflichtig, damit das Register beim Inkrafttreten des Rahmens abbildet, was tatsächlich im Einsatz ist.
+Nein: und das ist die Entscheidung, die man am ehesten bereuen wird. Ein vollständiges Inventar ist billig zu pflegen und teuer wieder aufzubauen. Kennzeichnen Sie diese Systeme stattdessen als klassifizierungspflichtig, damit das Register beim Inkrafttreten des Rahmens abbildet, was tatsächlich im Einsatz ist.
 
 ## Quellen
 

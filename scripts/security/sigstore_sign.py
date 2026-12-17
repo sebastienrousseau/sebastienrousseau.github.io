@@ -17,7 +17,7 @@ says "Signed" but isn't is worse than no footer at all). To activate:
 
   1. Install cosign: ``brew install cosign`` (or distro equivalent).
   2. Generate a keypair: ``cosign generate-key-pair``. Treat
-     ``cosign.key`` like an SSH private key — never commit.
+     ``cosign.key`` like an SSH private key: never commit.
   3. Publish ``cosign.pub`` to a stable URL (the site itself, GitHub,
      keys server, …).
   4. Author ``_data/sigstore/config.json`` with:
@@ -30,7 +30,7 @@ says "Signed" but isn't is worse than no footer at all). To activate:
   5. CI/runtime sets the env vars from secrets.
   6. Push and watch the build sign every dated article.
 
-Until then this script prints a one-line status and exits 0 — so the
+Until then this script prints a one-line status and exits 0: so the
 build stays green; just no signatures are emitted.
 
 See ``DEPLOY.md`` for the runbook.
@@ -38,7 +38,7 @@ See ``DEPLOY.md`` for the runbook.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -127,28 +127,28 @@ def _preflight() -> tuple[dict | None, int]:
     """Config plus the exit code to use when signing cannot run.
 
     Returns ``(cfg, 0)`` when signing should proceed. A missing config or
-    absent cosign is a deliberate skip (rc 0) — signing is opt-in — whereas
+    absent cosign is a deliberate skip (rc 0), signing is opt-in, whereas
     an unbuilt ``public/`` or a missing signing key is a real error (rc 1).
     """
     cfg = _load_config()
     if cfg is None:
         print(
-            "sigstore: no _data/sigstore/config.json — signing skipped "
+            "sigstore: no _data/sigstore/config.json: signing skipped "
             "(see scripts/sigstore_sign.py docstring for activation)"
         )
         return None, 0
     if not _cosign_available():
-        print("sigstore: cosign binary not on PATH — signing skipped", file=sys.stderr)
+        print("sigstore: cosign binary not on PATH, signing skipped", file=sys.stderr)
         return None, 0
     if not PUBLIC.is_dir():
-        print("sigstore: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("sigstore: public/ not built, run ./build.sh first", file=sys.stderr)
         return None, 1
     # The config opts in, so a missing key is an error, reported once
     # rather than as one failure per article.
     key_var = cfg.get("key_env_var", "COSIGN_KEY_PATH")
     key_path = os.environ.get(key_var)
     if not key_path or not Path(key_path).is_file():
-        print(f"sigstore: {key_var} does not name a key file — signing skipped", file=sys.stderr)
+        print(f"sigstore: {key_var} does not name a key file, signing skipped", file=sys.stderr)
         return None, 1
     return cfg, 0
 

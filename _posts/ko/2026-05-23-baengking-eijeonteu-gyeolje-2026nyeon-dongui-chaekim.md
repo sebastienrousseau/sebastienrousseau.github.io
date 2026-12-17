@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "에이전트 결제 2026, AI 에이전트 결제, Mastercard Agent Pay, Rabobank AI 결제, AP2, A2A, x402, MCP, 머신 결제 프로토콜, 결제 동의, Regulation E, EFTA, 결제 책임, 검증 가능한 의도, 토큰화, 패스키, 뱅킹 UX, AI 커머스"
 language: "ko"
-excerpt: "에이전트 결제는 2026년 개념에서 실거래로 넘어섰습니다 — Mastercard와 Rabobank가 Agent Pay로 네덜란드 AI 에이전트 결제를 실행했고, AP2 방식 암호학적 동의 위임이 부상하며, HM Treasury는 결제 서비스 규제의 적응을 예고했습니다. 뱅킹 아키텍처의 핵심 과제는 동의·신원·책임·결제 전 증거입니다."
+excerpt: "에이전트 결제는 2026년 개념에서 실거래로 넘어섰습니다: Mastercard와 Rabobank가 Agent Pay로 네덜란드 AI 에이전트 결제를 실행했고, AP2 방식 암호학적 동의 위임이 부상하며, HM Treasury는 결제 서비스 규제의 적응을 예고했습니다. 뱅킹 아키텍처의 핵심 과제는 동의·신원·책임·결제 전 증거입니다."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "ko_KR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026년 에이전트 결제 청사진 — 동의 위임, 검증 가능한 의도, 책임, 카드 토큰 보안, AI 결제 프로토콜, 그리고 클릭 결제에서 위임 실행으로의 뱅킹 UX 전환."
+item_description: "2026년 에이전트 결제 청사진: 동의 위임, 검증 가능한 의도, 책임, 카드 토큰 보안, AI 결제 프로토콜, 그리고 클릭 결제에서 위임 실행으로의 뱅킹 UX 전환."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026년 에이전트 결제 청사진 — 동의 위임, 검증 가능한 의도, 책임, 카드 토큰 보안, AI 결제 프로토콜, 그리고 클릭 결제에서 위임 실행으로의 뱅킹 UX 전환."
+twitter_description: "2026년 에이전트 결제 청사진: 동의 위임, 검증 가능한 의도, 책임, 카드 토큰 보안, AI 결제 프로토콜, 그리고 클릭 결제에서 위임 실행으로의 뱅킹 UX 전환."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -92,10 +92,10 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>핵심 요약</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>최초의 시장 신호가 실거래로 가시화되었습니다.</strong> Mastercard와 Rabobank가 네덜란드에서 AI 에이전트 결제를 완료하였으며, 에이전트는 카드 데이터에 직접 접근하지 못했고 소비자 동의는 실행 전에 기록되었습니다.</li>
-  <li><strong>동의가 뱅킹의 핵심 기본요소로 부상합니다.</strong> 자격증명·토큰·계좌 접근 권한은 더 이상 의도를 증명하지 않습니다 — AP2 방식 암호학적 동의 위임은 한정된 지시와 최종 승인을 감사 가능한 증거로 기록합니다.</li>
+  <li><strong>동의가 뱅킹의 핵심 기본요소로 부상합니다.</strong> 자격증명·토큰·계좌 접근 권한은 더 이상 의도를 증명하지 않습니다: AP2 방식 암호학적 동의 위임은 한정된 지시와 최종 승인을 감사 가능한 증거로 기록합니다.</li>
   <li><strong>책임(liability)은 미해결입니다.</strong> 기존 EFTA / Regulation E / 영국 결제법은 사람이 결정한다는 전제를 가정합니다. 에이전트에게 계좌 접근을 허용한 행위가 실제 권한 부여에 해당하는지의 문제는 여전히 열려 있습니다.</li>
-  <li><strong>영국의 정책이 움직이고 있습니다.</strong> HM Treasury는 소비자·기업을 대신하여 결제를 수행하는 AI 에이전트의 안전한 도입을 가능하게 하기 위한 협의를 예고했습니다 — 에이전트 결제는 AI 샌드박스가 아니라 주류 결제 규제로 진입하고 있습니다.</li>
-  <li><strong>새로운 UX는 클릭 결제가 아니라 위임입니다.</strong> 에이전트-가맹점 협상, 한정된 권한, 토큰화(tokenisation) 자격증명, 패스키(passkeys), 지출 한도, 자금 이동 전에 생성되는 분쟁 증거 — 에이전트 신원과 위임 범위를 검증하지 못하는 은행은 해당 결제를 정산해서는 안 됩니다.</li>
+  <li><strong>영국의 정책이 움직이고 있습니다.</strong> HM Treasury는 소비자·기업을 대신하여 결제를 수행하는 AI 에이전트의 안전한 도입을 가능하게 하기 위한 협의를 예고했습니다: 에이전트 결제는 AI 샌드박스가 아니라 주류 결제 규제로 진입하고 있습니다.</li>
+  <li><strong>새로운 UX는 클릭 결제가 아니라 위임입니다.</strong> 에이전트-가맹점 협상, 한정된 권한, 토큰화(tokenisation) 자격증명, 패스키(passkeys), 지출 한도, 자금 이동 전에 생성되는 분쟁 증거: 에이전트 신원과 위임 범위를 검증하지 못하는 은행은 해당 결제를 정산해서는 안 됩니다.</li>
 </ul>
 </aside>
 <!-- lead-end -->

@@ -12,7 +12,7 @@ keywords: "audio analyser, azure ai, speech-to-text, análisis de datos de audio
 
 [**Audio Analyser ⧉**][00], apoyándose en Microsoft Azure AI Platform, redefine el panorama del análisis de los datos de audio. Esta herramienta ofrece una conversión speech-to-text avanzada, un análisis de texto exhaustivo, insights accionables y traducciones fluidas, proporcionando eficientemente analíticas detalladas a partir de los datos de audio. Es un activo esencial para sectores como el estudio de mercado, los centros de contacto, el servicio al cliente, la sanidad, la banca y las finanzas, transformando la manera en que interpretamos y utilizamos la información de audio.
 
-En el mercado actual impulsado por la experiencia, la capacidad de analizar rápidamente los datos de audio del cliente —llamadas, chats, mensajes de voz— se ha vuelto esencial para proporcionar un soporte excepcional. Con expectativas crecientes, la analítica de voz nativa como **Audio Analyser** marca la diferencia para las empresas que desean retener a sus clientes y cultivar relaciones duraderas.
+En el mercado actual impulsado por la experiencia, la capacidad de analizar rápidamente los datos de audio del cliente (llamadas, chats, mensajes de voz) se ha vuelto esencial para proporcionar un soporte excepcional. Con expectativas crecientes, la analítica de voz nativa como **Audio Analyser** marca la diferencia para las empresas que desean retener a sus clientes y cultivar relaciones duraderas.
 
 Impulsado por Microsoft Azure AI, **Audio Analyser** va más allá de la transcripción básica para revelar insights accionables de cada interacción de servicio. Sus capacidades punteras en lenguaje natural tratan instantáneamente más de 100 lenguas, analizan el texto en busca de sentimientos e intenciones y generan indicadores impactantes sobre los puntos de contacto críticos que los clientes mencionan más.
 
@@ -112,7 +112,7 @@ En suma, **Audio Analyser** reinventa lo posible para la utilización de los dat
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## Fundamento técnico — construido sobre lo sólido
+## Fundamento técnico: construido sobre lo sólido
 
 ### El papel de la IA Azure en un análisis preciso
 

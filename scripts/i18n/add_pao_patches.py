@@ -58,7 +58,7 @@ CARDS = {
         "metric_en": "NIST FIPS 203",
     },
     "noyalib": {
-        "regex": r"<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\.2 across library, CLI, LSP, MCP and WASM — zero unsafe, full spec\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \/ 406 spec · 0 unsafe</p>",
+        "regex": r"<dl class=pao><div><dt>Problem</dt><dd>AI, MCP and config pipelines run on YAML parsers with C-backed UB and silent spec drift\.</dd></div><div><dt>Approach</dt><dd>Pure-Rust YAML 1\.2 across library, CLI, LSP, MCP and WASM: zero unsafe, full spec\.</dd></div><div><dt>Outcome</dt><dd>YAML pipelines that stop being the supply-chain weak link\.</dd></div></dl><p class=proj-metric><span class=proj-metric-label>Impact</span> 406 \/ 406 spec · 0 unsafe</p>",
         "metric_en": "406 / 406 spec · 0 unsafe",
     },
 }
@@ -114,7 +114,7 @@ def main() -> int:
     with home_patches_path.open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"OK {args.locale} — appended {appended} PAO patches")
+    print(f"OK {args.locale}: appended {appended} PAO patches")
     return 0
 
 

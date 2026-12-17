@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Developer workstation sa malabong ilaw — sumisimbolo sa AI-aware, reproducible, at ligtas na dotfiles para sa MCP servers, SLSA signing, mga sikretong age/SOPS, at multi-shell parity"
+banner_alt: "Developer workstation sa malabong ilaw: sumisimbolo sa AI-aware, reproducible, at ligtas na dotfiles para sa MCP servers, SLSA signing, mga sikretong age/SOPS, at multi-shell parity"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Ang AI-aware dotfiles ay isang ligtas, reproducible na pattern ng workstation para sa MCP era — declarative na configuration sa pamamagitan ng Chezmoi, SOPS/age na mga sikreto, SLSA Level 3 provenance, multi-shell parity, at bounded sandbox boundaries para sa mga lokal na AI agent."
+description: "Ang AI-aware dotfiles ay isang ligtas, reproducible na pattern ng workstation para sa MCP era: declarative na configuration sa pamamagitan ng Chezmoi, SOPS/age na mga sikreto, SLSA Level 3 provenance, multi-shell parity, at bounded sandbox boundaries para sa mga lokal na AI agent."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "AI-Aware Dotfiles para sa Ligtas na Developer Workstation"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Itinuturing ng AI-aware dotfiles sa 2026 ang developer workstation bilang supply-chain infrastructure — declarative na chezmoi-managed na configuration na may MCP awareness, SLSA-signed na mga release, age/SOPS na mga sikreto, sub-second na startup, at macOS/Linux/WSL parity."
+excerpt: "Itinuturing ng AI-aware dotfiles sa 2026 ang developer workstation bilang supply-chain infrastructure: declarative na chezmoi-managed na configuration na may MCP awareness, SLSA-signed na mga release, age/SOPS na mga sikreto, sub-second na startup, at macOS/Linux/WSL parity."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi na lamang endpoint ang developer workstation; aktibong kalahok na ito sa software supply chain at direktang interface para sa lokal na AI control plane. Direktang nag-eehekyusyon ng mga lokal na shell command, sumusuri ng mga repository, at nagbabasa ng mga sensitibong configuration file ang terminal-based na mga AI assistant at <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> servers. Ang <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> ay isang declarative, open-source na framework na bumubuo ng ligtas at reproducible na mga workstation sa macOS, Linux, at Windows Subsystem for Linux (WSL) — pinagsasama ang <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, at SLSA Level 3 build provenance para sa memory-safe na paghihiwalay ng mga sikreto at bounded execution pathways para sa mga lokal na AI model.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi na lamang endpoint ang developer workstation; aktibong kalahok na ito sa software supply chain at direktang interface para sa lokal na AI control plane. Direktang nag-eehekyusyon ng mga lokal na shell command, sumusuri ng mga repository, at nagbabasa ng mga sensitibong configuration file ang terminal-based na mga AI assistant at <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> servers. Ang <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseau's Dotfiles</a> ay isang declarative, open-source na framework na bumubuo ng ligtas at reproducible na mga workstation sa macOS, Linux, at Windows Subsystem for Linux (WSL): pinagsasama ang <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a>, at SLSA Level 3 build provenance para sa memory-safe na paghihiwalay ng mga sikreto at bounded execution pathways para sa mga lokal na AI model.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Supply-chain infrastructure ang mga workstation.</strong> Dapat tratuhin ang mga configuration ng developer environment na may parehong declarative na higpit gaya ng deployment ng production server, na inaalis ang manu-manong configuration drift.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Pinupunan ang puwang sa pagitan ng declarative na configuration ng workstation at ligtas na mga software supply chain sa panahon ng mga lokal na AI model at agentic na developer tool.
 
-Ang open-source na reperensiya para sa artikulong ito ay [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — declarative workstation configuration"). Ang repository ay itinatakda bilang: declarative na dotfiles para sa macOS, Linux, at WSL, na nag-aalok ng multi-shell parity, sub-second na startup, SLSA-signed na mga release, at AI/MCP-aware na configuration.
+Ang open-source na reperensiya para sa artikulong ito ay [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: declarative workstation configuration"). Ang repository ay itinatakda bilang: declarative na dotfiles para sa macOS, Linux, at WSL, na nag-aalok ng multi-shell parity, sub-second na startup, SLSA-signed na mga release, at AI/MCP-aware na configuration.
 
 ## Bakit Mahalaga ang Open-Source na Proyektong Ito sa 2026
 
@@ -135,13 +135,13 @@ Radikal na nagbago ang security profile ng development environment sa pag-akyat 
 
 Kung walang mahigpit na hangganan ang lokal na environment ng developer, maaaring hindi sinasadyang basahin ng mga autonomous na AI tool na ito ang sensitibong personal na data, pakawalan ang mga cloud credential sa mga public LLM API, o mag-execute ng mga malisyosong package sa mga awtomatikong build.
 
-Sa ilalim ng Digital Operational Resilience Act (DORA) at NIST Cybersecurity Framework (CSF) 2.0, legal na inaatasan ang mga institusyong pinansyal na patunayan ang provenance at integridad ng seguridad ng bawat aparato na nag-aaccess sa software supply chain. Hindi na sumusunod ang "snowflake laptops" — manu-manong naka-configure, hindi nasuri, drifting na mga configuration — sa mga pandaigdigang pamantayan sa pagbabangko.
+Sa ilalim ng Digital Operational Resilience Act (DORA) at NIST Cybersecurity Framework (CSF) 2.0, legal na inaatasan ang mga institusyong pinansyal na patunayan ang provenance at integridad ng seguridad ng bawat aparato na nag-aaccess sa software supply chain. Hindi na sumusunod ang "snowflake laptops" (manu-manong naka-configure, hindi nasuri, drifting na mga configuration) sa mga pandaigdigang pamantayan sa pagbabangko.
 
 Niresolba ng [Sebastien Rousseau's Dotfiles](https://github.com/sebastienrousseau/dotfiles) ang problemang ito. Isa itong open-source at declarative na framework sa pamamahala ng workstation na nagtatag ng ligtas at reproducible na mga developer workstation. Sa pamamagitan ng pagpapatupad ng standardisado at auditable na configuration baseline, naghahatid ang proyekto ng mataas na Return on Resilience (RoR), pinababawas ang oras ng onboarding ng developer mula linggo tungo sa oras at pinoprotektahan ang mga sensitibong financial supply chain mula sa mga endpoint vulnerability.
 
 ## Ang Lente ng Arkitektura ng AI-Aware na Workstation 2026
 
-Gumagana ang dotfiles framework bilang isang ligtas at declarative na manager ng environment — sistematikong pinamamahalaan, sinusuri, at hiwalay ang lahat ng lokal na shell, tool, at sikreto:
+Gumagana ang dotfiles framework bilang isang ligtas at declarative na manager ng environment: sistematikong pinamamahalaan, sinusuri, at hiwalay ang lahat ng lokal na shell, tool, at sikreto:
 
 | Layer | Desisyon sa Disenyo | Bakit Ito Mahalaga | Panganib Kung Hindi Tama ang Paghawak |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Upang mapanatili ang absolutong seguridad sa buong development estate, dapat sub
 
 ## Bakit Ang Declarative na Configuration ang Ubod ng Seguridad ng Workstation
 
-Lubhang manu-mano ang mga tradisyonal na paraan ng setup ng developer workstation, na nagreresulta sa "snowflake laptops" — mga environment kung saan dumadausdos ang mga configuration sa paglipas ng panahon habang nag-iinstall ang mga developer ng mga custom na tool, naka-adjust ang mga variable, at binabago ang mga lokal na script. Lumilikha ang drift na ito ng ilang kritikal na vulnerability:
+Lubhang manu-mano ang mga tradisyonal na paraan ng setup ng developer workstation, na nagreresulta sa "snowflake laptops": mga environment kung saan dumadausdos ang mga configuration sa paglipas ng panahon habang nag-iinstall ang mga developer ng mga custom na tool, naka-adjust ang mga variable, at binabago ang mga lokal na script. Lumilikha ang drift na ito ng ilang kritikal na vulnerability:
 
 1. **Hindi nasusubaybayang shadow configuration.** Madalas na nagpapatakbo ang mga drifting na laptop ng mga lumang at mahinang software package o lokal na script na lumalampas sa corporate security tool.
 2. **Pagtagas ng mga sikreto.** Madalas na hardcode ng mga developer ang mga API key, GitHub token, o AWS credential nang direkta sa plain-text na script o shell profile, na nagpapahinto sa kanila sa pagnanakaw.
@@ -250,7 +250,7 @@ Ang MCP ay isang open standard na nagpapahintulot sa mga AI model na ligtas na m
 
 **Aling mga shell ang sinusuportahan ng framework?**
 
-Bash, Zsh, Fish, Nushell, at PowerShell — na may parity sa macOS, Linux, at WSL upang manatiling magkapareho ang gawi ng command kahit aling terminal ang buksan ng developer.
+Bash, Zsh, Fish, Nushell, at PowerShell: na may parity sa macOS, Linux, at WSL upang manatiling magkapareho ang gawi ng command kahit aling terminal ang buksan ng developer.
 
 ## Mga Reperensiya
 

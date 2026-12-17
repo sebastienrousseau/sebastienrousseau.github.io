@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "DORA TLPT: Red Team a Matsayin Sarkar Samarwa Mai Kulawa"
 short_name: "sebastienrousseau"
-subtitle: "Karatun aiki ga CISO na bankuna da shugabannin juriya: ka'idojin fasaha na tsari a ƙarƙashin Article 26 na DORA sun mai da kwaikwayon maƙiyi wajibi mai kulawa da ke haifar da shaida, kuma matsalolin da ke ɗaure ba na fasaha ba ne — kasuwar testers masu accreditation ce, agogon shekara uku, da masu samarwa na waje da muhimman ayyukanka ke gudana a kansu."
+subtitle: "Karatun aiki ga CISO na bankuna da shugabannin juriya: ka'idojin fasaha na tsari a ƙarƙashin Article 26 na DORA sun mai da kwaikwayon maƙiyi wajibi mai kulawa da ke haifar da shaida, kuma matsalolin da ke ɗaure ba na fasaha ba ne, kasuwar testers masu accreditation ce, agogon shekara uku, da masu samarwa na waje da muhimman ayyukanka ke gudana a kansu."
 tags: "DORA, threat-led penetration testing, TLPT, TIBER-EU, red teaming, juriyar aiki, haɗarin masu samarwa na waje, gine-ginen tsaro, banki, bin ka'idojin tsari, detection engineering"
 theme-color: "0, 83, 191"
 title: "Red Team Ya Zama Sarkar Samarwa Mai Kulawa: Abin da TLPT ke Buƙata"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Red Team Ya Zama Sarkar Samarwa Mai Kulawa: Abin da Tsarin TLPT na DORA ke Buƙata da Gaske
 
-**Threat-led penetration testing ba gwajin shiga ba ne da aka ƙara wa takardu.** Tun da ka'idojin fasaha na tsari a ƙarƙashin Article 26 na DORA suka fara aiki ta Commission Delegated Regulation (EU) 2025/1190, kwaikwayon harin maƙiyi a fannin kuɗi na Turai ya koma aiki mai ƙarƙashin kulawa: yana da scope da aka ambata, yawan gwaji da doka ta ɗora, kasuwar masu samarwa da ke ɗauke da accreditation, da kuma ƙa'ida guda da ta sauya fasalin dukan aikin a hankali — dole ne mai ba da threat intelligence ya kasance daga wajen cibiyar da ake gwadawa. Yawancin bankuna sun ƙididdige kuɗin gwajin. Kaɗan ne suka ƙididdige kuɗin sarkar samarwa da gwajin ya dogara a kanta yanzu.
+**Threat-led penetration testing ba gwajin shiga ba ne da aka ƙara wa takardu.** Tun da ka'idojin fasaha na tsari a ƙarƙashin Article 26 na DORA suka fara aiki ta Commission Delegated Regulation (EU) 2025/1190, kwaikwayon harin maƙiyi a fannin kuɗi na Turai ya koma aiki mai ƙarƙashin kulawa: yana da scope da aka ambata, yawan gwaji da doka ta ɗora, kasuwar masu samarwa da ke ɗauke da accreditation, da kuma ƙa'ida guda da ta sauya fasalin dukan aikin a hankali, dole ne mai ba da threat intelligence ya kasance daga wajen cibiyar da ake gwadawa. Yawancin bankuna sun ƙididdige kuɗin gwajin. Kaɗan ne suka ƙididdige kuɗin sarkar samarwa da gwajin ya dogara a kanta yanzu.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Naɗi ne, ba kimanta kai ba.</strong> Hukumomi masu iko ne ke gano waɗanne cibiyoyi ne dole su gudanar da TLPT, bisa mahimmancinsu ga tsarin gaba ɗaya, girmansu da bayanin haɗarin ICT. An fitar da ƙananan kamfanoni. Ba ka shiga da son ranka, kuma ba ka iya fita a hankali.</li>
   <li><strong>Kasuwar masu samarwa ita ce matsalar.</strong> Article 27 ya sanya sharuɗɗan accreditation ko ƙa'idar ɗabi'a a hukumance, rahoton tabbaci mai zaman kansa, da professional indemnity insurance da ta haɗa da mugun hali da sakaci. Ƙaramin tafki ne, kuma kowace cibiyar da aka naɗa a cikin Tarayyar Turai tana kan agogon shekara uku ɗaya.</li>
-  <li><strong>Red team na ciki ba za su iya ɗaukar shirin ba.</strong> An yarda da su har zuwa gwaji biyu cikin kowane uku, bisa amincewar hukumar kulawa da sarrafa cin karo da muradu — kuma duk da haka dole threat intelligence ta fito daga wajen cibiyar.</li>
+  <li><strong>Red team na ciki ba za su iya ɗaukar shirin ba.</strong> An yarda da su har zuwa gwaji biyu cikin kowane uku, bisa amincewar hukumar kulawa da sarrafa cin karo da muradu: kuma duk da haka dole threat intelligence ta fito daga wajen cibiyar.</li>
   <li><strong>Muhimman ayyukan da ka fitar zuwa waje suna cikin scope.</strong> Idan muhimmin aiki ko aiki mai mahimmanci ya dogara ga mai ba da sabis na ICT na waje, ana iya jawo wannan mai samarwa cikin gwajin. Dole kwangilar ta ba da izini kafin tattaunawar scope, ba bayanta ba.</li>
 </ul>
 <p class="post-lead-related"><strong>Ƙarin karatu:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Ma'aunin Juriyar Banki a 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, Dokar AI ta EU, da Ikon Mallakar Bayanai</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Taƙaitawa ga Shugabanni**
 >
 > - **Yanzu an fayyace tsarin, ba zane-zane ba.** Commission Delegated Regulation (EU) 2025/1190, wanda aka wallafa a Jaridar Hukuma a 18 ga Yuni 2025, ya cika Article 26 na DORA da ka'idojin fasaha na tsari waɗanda suka shafi scope, hanyar aiki, sakamako, amfani da testers na ciki, da haɗin gwiwar hukumomin kulawa har da amincewa da juna tsakanin Ƙasashe Mambobi.
-> - **TIBER-EU ce harsashin.** An gina tsarin a kan tsarin Turai na ethical red-teaming da threat intelligence ke jagoranta, don haka cibiyoyin da suka taɓa TIBER ba sa farawa daga sifili — sai dai shiga TIBER na son rai ne, wannan kuwa ba haka ba ne.
+> - **TIBER-EU ce harsashin.** An gina tsarin a kan tsarin Turai na ethical red-teaming da threat intelligence ke jagoranta, don haka cibiyoyin da suka taɓa TIBER ba sa farawa daga sifili: sai dai shiga TIBER na son rai ne, wannan kuwa ba haka ba ne.
 > - **Shekara uku ita ce mafi ƙanƙanta, ba ita ce shirin ba.** Cibiyoyin da aka naɗa suna gwadawa aƙalla kowace shekara uku a kan muhimman ayyuka, kuma hukuma mai iko na iya ƙara ko rage wannan yawan bisa bayanin haɗarin cibiyar.
-> - **Gwaji rabin abin da ake bayarwa ne kawai.** TLPT na samar da shaida ga hukumar kulawa. Kayan aikin — dalilin zaɓen scope, threat intelligence, labarin harin, remediation da sake gwaji — su ne sakamakon da ke da muhimmanci, kuma ya kamata a gina su yayin aikin maimakon a haɗa su bayan an gama.
+> - **Gwaji rabin abin da ake bayarwa ne kawai.** TLPT na samar da shaida ga hukumar kulawa. Kayan aikin (dalilin zaɓen scope, threat intelligence, labarin harin, remediation da sake gwaji) su ne sakamakon da ke da muhimmanci, kuma ya kamata a gina su yayin aikin maimakon a haɗa su bayan an gama.
 
 ## Abin da Ke Sauyawa da Gaske Sa'ad da Gwaji Ya Zama TLPT
 
@@ -158,9 +158,9 @@ Cibiyoyin da suke ɗaukar sayen tester a matsayin aikin sayan sabis na yau da ku
 
 Bankuna masu balagagen iyawar hari suna tambaya cikin hikima ko ƙungiyar cikin gida za ta iya ɗaukar wannan. Wani ɓangare, e.
 
-An yarda da testers na ciki, bisa amincewar hukumar kulawa, isassun kayan aiki, da sarrafa cin karo da muradu — amma da iyaka biyu masu tsauri. Dole a yi kwangila da testers na waje duk gwaji uku, don haka ƙungiyar cikin gida za ta iya rufe gwaji biyu cikin uku a mafi yawa. Kuma dole mai ba da threat intelligence ya kasance daga wajen cibiyar **a kowane gwaji**, har da waɗanda ƙungiyar cikin gida ke aiwatarwa.
+An yarda da testers na ciki, bisa amincewar hukumar kulawa, isassun kayan aiki, da sarrafa cin karo da muradu: amma da iyaka biyu masu tsauri. Dole a yi kwangila da testers na waje duk gwaji uku, don haka ƙungiyar cikin gida za ta iya rufe gwaji biyu cikin uku a mafi yawa. Kuma dole mai ba da threat intelligence ya kasance daga wajen cibiyar **a kowane gwaji**, har da waɗanda ƙungiyar cikin gida ke aiwatarwa.
 
-Ƙa'ida ta biyu ita ce mafi ban sha'awa, domin ba game da iyawa ba ce da gaske. Sashen intelligence na cikin gida ya san waɗanne matsaya ne za su zama masu ban haushi. Buƙatar intelligence ta fito daga waje kariya ce ta tsari daga red team da take gwada abin da cibiyar ta riga ta gamsu a gwada ta a kai a hankali — wannan shi ne irin faɗuwar da ke sa aikin ya zama mai kwantar da hankali maimakon mai koyarwa.
+Ƙa'ida ta biyu ita ce mafi ban sha'awa, domin ba game da iyawa ba ce da gaske. Sashen intelligence na cikin gida ya san waɗanne matsaya ne za su zama masu ban haushi. Buƙatar intelligence ta fito daga waje kariya ce ta tsari daga red team da take gwada abin da cibiyar ta riga ta gamsu a gwada ta a kai a hankali: wannan shi ne irin faɗuwar da ke sa aikin ya zama mai kwantar da hankali maimakon mai koyarwa.
 
 Sakamakon a shirye-shiryen aiki: gina iyawar cikin gida don zagayen da za ta iya rufewa, amma ɗauki intelligence na waje a matsayin abin kashe kuɗi na dindindin maimakon na lokaci-lokaci.
 
@@ -172,7 +172,7 @@ Ga bankin jumla, wannan ba ƙaramin abu ba ne. Muhimman ayyuka a fannin biyan ku
 
 1. **Kwangilar ta ba da izini?** Sashe-sashen haƙƙin gwaji da aka rubuta don kimantawa ta yau da kullum sau da yawa ba sa tunanin red team da threat intelligence ke jagoranta tana aiki a kan production ba tare da an sanar da ma'aikatan aikin mai samarwa ba.
 2. **Wa zai ɗauki haɗarin idan gwajin ya haifar da matsala?** Tsakanin bankin, tester da mai samarwa, dole a sasanta wannan a rubuce kafin zana scope, ba a yi ciniki a kai ƙarƙashin matsin lokaci ba bayan an yi ajiyar lokacin gwaji.
-3. **Mai samarwa zai iya hidimar kowa a lokaci ɗaya?** Mai samarwa da aka mai da hankali a kansa yana hidimar cibiyoyi da yawa da aka naɗa, don haka yana fuskantar buƙatar lokaci ɗaya kamar yadda kasuwar testers take fuskanta — kuma ba shi da wani hakki ya ba ka fifiko.
+3. **Mai samarwa zai iya hidimar kowa a lokaci ɗaya?** Mai samarwa da aka mai da hankali a kansa yana hidimar cibiyoyi da yawa da aka naɗa, don haka yana fuskantar buƙatar lokaci ɗaya kamar yadda kasuwar testers take fuskanta: kuma ba shi da wani hakki ya ba ka fifiko.
 
 Aikin sashe-sashen kwangila yana da lokacin shiri fiye da na gwajin kansa. Ya dace a saka shi cikin samfurin sabunta kwangila yanzu, bisa dalili guda kuma bisa hujja guda kamar kowane haƙƙin shiga na hukumar kulawa.
 
@@ -191,7 +191,7 @@ Alƙawari uku ne ke bambance aikin da ke haifar da shaida da wanda ke haifar da 
 ## Littafin Aiki
 
 1. **Tabbatar ko kana sa ran naɗi, kuma ka shirya kamar an naɗa ka.** Lokacin shirin sayen sabis ya yi tsawo har jiran sanarwa a hukumance ya zama zaɓin mai tsada.
-2. **Sanya sayen tester a shirin shekara uku na gaba, ba jadawalin aiki guda ba.** Tantance ƙungiyar masu samarwa bisa sharuɗɗan Article 27 — accreditation ko bin ƙa'idar ɗabi'a, rahoton tabbaci, professional indemnity insurance — tun kafin a buƙaci lokacin gwaji.
+2. **Sanya sayen tester a shirin shekara uku na gaba, ba jadawalin aiki guda ba.** Tantance ƙungiyar masu samarwa bisa sharuɗɗan Article 27 (accreditation ko bin ƙa'idar ɗabi'a, rahoton tabbaci, professional indemnity insurance) tun kafin a buƙaci lokacin gwaji.
 3. **Yi kwangilar threat intelligence na waje a matsayin tsari mai ɗorewa.** Ana buƙatarsa a kowane zagaye ba tare da la'akari da wanda ke aiwatar da gwajin ba, don haka ba kuɗin da ke canjawa ba ne.
 4. **Gyara sashe-sashen kwangilar masu samarwa a wannan kwata.** Haƙƙin gwaji, wajibin shiga, rabon haɗarin matsala. Wannan yana da mafi tsawon lokacin shiri cikin kome a nan kuma ba aikin injiniya ba ne.
 5. **Ɗaga matakin detection telemetry kafin aikin farko.** Fakitin shaida yana da inganci gwargwadon abin da aka rubuta yayin da red team ke aiki.
@@ -202,7 +202,7 @@ Cibiyoyin da za su tafiyar da wannan cikin kwanciyar hankali ba su ne masu red t
 ## Tambayoyin da Ake Yawan Yi
 
 **Kowace cibiyar da DORA ke sarrafawa dole ta gudanar da TLPT?**  
-A'a. Hukumomi masu iko ne ke gano cibiyoyin da dole su aiwatar da shi, bisa mahimmanci ga tsarin gaba ɗaya, girma da bayanin haɗarin ICT, kuma an cire ƙananan kamfanoni. Cibiyoyin da ba a naɗa ba suna ci gaba da kasancewa ƙarƙashin buƙatun gwajin juriyar aiki na dijital na gama-gari na DORA — tsammanin bai ɓace ba, tsarin hukumance ne kawai ya ɓace.
+A'a. Hukumomi masu iko ne ke gano cibiyoyin da dole su aiwatar da shi, bisa mahimmanci ga tsarin gaba ɗaya, girma da bayanin haɗarin ICT, kuma an cire ƙananan kamfanoni. Cibiyoyin da ba a naɗa ba suna ci gaba da kasancewa ƙarƙashin buƙatun gwajin juriyar aiki na dijital na gama-gari na DORA: tsammanin bai ɓace ba, tsarin hukumance ne kawai ya ɓace.
 
 **Sau nawa cibiyar da aka naɗa dole ta gwada?**  
 Aƙalla kowace shekara uku, tana rufe muhimman ayyuka ko ayyuka masu mahimmanci. Hukuma mai iko na iya buƙatar yawa mafi girma ko mafi ƙanƙanta bisa bayanin haɗarin cibiyar da yanayin aikinta.
@@ -211,7 +211,7 @@ Aƙalla kowace shekara uku, tana rufe muhimman ayyuka ko ayyuka masu mahimmanci.
 Har zuwa gwaji biyu cikin kowane uku, bisa amincewar hukumar kulawa, isassun kayan aiki da sarrafa cin karo da muradu; dole a yi kwangila da testers na waje duk gwaji na uku. Daban da haka, kuma a kowane zagaye, dole mai ba da threat intelligence ya kasance daga wajen cibiyar.
 
 **Masu samarwa da muka fitar zuwa waje dole su shiga?**  
-Ana iya buƙatar su. Idan muhimmin aiki ko aiki mai mahimmanci ya dogara ga mai ba da sabis na ICT na waje, tsarin wannan mai samarwa na iya shiga cikin scope na gwajin kuma ana iya buƙatar mai samarwar ya shiga — shi ya sa dole a sasanta haƙƙin gwaji da rabon haɗarin matsala a cikin kwangila tun da wuri.
+Ana iya buƙatar su. Idan muhimmin aiki ko aiki mai mahimmanci ya dogara ga mai ba da sabis na ICT na waje, tsarin wannan mai samarwa na iya shiga cikin scope na gwajin kuma ana iya buƙatar mai samarwar ya shiga: shi ya sa dole a sasanta haƙƙin gwaji da rabon haɗarin matsala a cikin kwangila tun da wuri.
 
 **Muna gudanar da aikin TIBER-EU tuni. Mun bi ka'ida ke nan?**  
 Kana da kyakkyawan matsayi, domin an gina tsarin a kan tsari guda, amma su biyun ba iri ɗaya ba ne. Shiga TIBER na son rai ne; wajibin DORA yana ƙarƙashin kulawa, yana ɗauke da yawan gwaji da doka ta ɗora, kuma yana zuwa da takamaiman sharuɗɗan tester da tsarin amincewa tsakanin ƙasashe da ka'idojin fasaha na tsari suka gindaya.

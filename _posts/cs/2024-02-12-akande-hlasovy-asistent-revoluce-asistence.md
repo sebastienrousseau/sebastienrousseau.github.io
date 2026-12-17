@@ -136,7 +136,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -180,7 +180,7 @@ Ano. Exportní funkce fpdf2 přijímá jako jediný povinný vstup seznam `messa
 
 ## Zdroje
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

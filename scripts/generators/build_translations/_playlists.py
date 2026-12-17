@@ -13,7 +13,7 @@ in English on all 34 localized trees.
 
 This module closes that gap. It takes the English strings straight from
 the same source module the generator renders from, and swaps each one
-for the matching entry in ``_data/i18n/<code>/playlists.json`` — keyed
+for the matching entry in ``_data/i18n/<code>/playlists.json``: keyed
 by Spotify playlist id, lane key and FAQ index, so re-ordering the page
 never invalidates a translation.
 
@@ -34,7 +34,7 @@ import _playlist_copy as _pl
 from . import _state as st
 
 # Playlist names are proper nouns ("ETERNAL GROOVE 🪩", "Lōkahi 🌺") and
-# are never translated — but they are interpolated into strings that
+# are never translated: but they are interpolated into strings that
 # are ("Cover artwork for the {title} playlist"), so the renderer needs
 # them alongside the catalogue.
 _CARD_TITLES: dict[str, str] = {
@@ -58,13 +58,13 @@ class _Swapper:
     def swap(self, old: str, new: str, *, count: int = 1) -> None:
         """Replace ``old`` with ``new``. A no-op when the two are equal
         (a language that legitimately keeps the English wording) or when
-        ``new`` is empty (catalogue gap — leave the English in place)."""
+        ``new`` is empty (catalogue gap: leave the English in place)."""
         if not new or old == new:
             return
         if old not in self.html:
             # Already swapped by an earlier, broader pass (the featured
             # playlist also appears as a card, so its iframe title is
-            # replaced twice) — not a gap.
+            # replaced twice): not a gap.
             if new not in self.html:
                 self.missed.append(old[:80])
             return
@@ -107,7 +107,7 @@ def _localize_load_note(sw: _Swapper, ui: dict[str, str], code: str) -> None:
 
 
 def _lane_sub(sub: str, key: str, cat_ui: dict[str, str]) -> str:
-    """``"House, disco and French touch · 9 playlists"`` — the lane
+    """``"House, disco and French touch · 9 playlists"``: the lane
     subhead, whose count noun agrees with the number of cards."""
     n = _LANE_COUNTS[key]
     noun = cat_ui["countOne"] if n == 1 else cat_ui["countOther"]

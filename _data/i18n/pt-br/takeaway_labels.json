@@ -1,5 +1,5 @@
 {
-  "_comment": "Brazilian Portuguese takeaway-aside labels — DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
+  "_comment": "Brazilian Portuguese takeaway-aside labels: DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
   "Idea": "Ideia",
   "Impact": "Impacto",
   "Incentives": "Incentivos",

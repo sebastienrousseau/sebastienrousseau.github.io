@@ -10,7 +10,7 @@ Why this exists
 ---------------
 
 ``_layouts/report.html`` (and every other page layout that embeds the
-language switcher) hard-codes the switcher hrefs as ``/<lang>/`` — the
+language switcher) hard-codes the switcher hrefs as ``/<lang>/``: the
 locale **homepage**. A user reading
 ``/2026-05-23-agentic-payments-banking-...`` who clicks "🇫🇷 Français"
 in the switcher is therefore sent to ``/fr/`` instead of
@@ -36,7 +36,7 @@ links, and rewrite every ``.ap-lang-item`` element's ``href`` to match.
 After this script runs the SSR output is already correct; the JS
 becomes a redundant safety-net rather than the primary mechanism.
 
-The rewrite is idempotent — running this script twice on the same
+The rewrite is idempotent: running this script twice on the same
 output produces no further changes.
 """
 
@@ -77,7 +77,7 @@ def _alternates(html: str) -> dict[str, str]:
     """Return ``{hreflang: pathname-with-query-and-hash}`` from the
     page's ``<link rel="alternate" hreflang>`` head links. Absolute
     URLs get stripped down to their path component so the rewrite stays
-    origin-relative — a localhost preview shouldn't navigate to prod
+    origin-relative: a localhost preview shouldn't navigate to prod
     when JS-rewriting these in a browser, and the build output should
     match the JS contract."""
     out: dict[str, str] = {}
@@ -108,7 +108,7 @@ def _path_of(href: str) -> str:
 def _rewrite(html: str, alternates: dict[str, str]) -> tuple[str, int]:
     """Apply the per-page alternates to the switcher block. Returns
     ``(new_html, num_replaced)``. Items whose ``data-lang`` doesn't
-    appear in the page's alternates are left alone — those would be
+    appear in the page's alternates are left alone: those would be
     placeholder languages for which no live translation exists."""
     count = [0]
 

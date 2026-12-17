@@ -4,7 +4,7 @@
 **Author:** Sebastien Rousseau
 **Status:** Accepted
 **Date:** 2026-07-03
-**Supersedes:** —
+**Supersedes:**,
 **Related:** [Developer-Experience Plan 2026](../audits/developer-experience-plan-2026.md) Phase 2; [ADR-0002](0002-pin-build-toolchains.md) (toolchain pinning); [ADR-0003](0003-build-copy-pipeline.md) (build/copy pipeline)
 
 ---
@@ -60,7 +60,7 @@ Pagefind is excellent and genuinely i18n-aware, but it does not fit *this* pipel
 1. **CSP.** Pagefind's runtime is WebAssembly executed from a Web Worker. That
    requires `script-src … 'wasm-unsafe-eval'` **and** `worker-src`, i.e. a relaxation
    of the site-wide hash-strict CSP. Per the guardrails this would have to be
-   route-scoped and ADR-documented — but search is invoked from *every* page (the
+   route-scoped and ADR-documented: but search is invoked from *every* page (the
    nav `⌘K`), so "route-scoped" is meaningless here; it would be a de-facto global
    weakening. That is the single disqualifying factor.
 2. **Duplicate index.** Pagefind crawls the built HTML and emits its *own* index
@@ -72,7 +72,7 @@ Pagefind is excellent and genuinely i18n-aware, but it does not fit *this* pipel
 
 ### Why not Lunr
 
-Lunr is pure-JS and CSP-clean, so it clears the hardest gate — but it is still the
+Lunr is pure-JS and CSP-clean, so it clears the hardest gate: but it is still the
 weaker fit:
 
 1. **New vendored dependency + SRI/build plumbing** for a job the existing index
@@ -80,7 +80,7 @@ weaker fit:
 2. **Multilingual tokenization.** Lunr's default tokenizer splits on whitespace and
    applies an English stemmer. For the CJK/Thai portion of our 28 locales (no word
    boundaries) it degrades to whole-field tokens; correct handling needs
-   `lunr-languages` stemmer packs per locale — 20+ extra assets to load and pin, and
+   `lunr-languages` stemmer packs per locale: 20+ extra assets to load and pin, and
    still no segmenter for 中/日/ไทย.
 3. Our corpus is already trimmed (`content` capped at ~2200 chars/entry), so the
    ranking sophistication Lunr buys over a hand-rolled tf + field-boost scorer is
@@ -88,7 +88,7 @@ weaker fit:
 
 A ~4 KB hand-rolled index gives us: uniform behaviour across all 28 locales (word
 tokens **plus** a substring/bigram fallback so no-space and RTL scripts still match),
-zero new dependencies, zero CSP change, and trivial lazy-loading — the guardrail-optimal
+zero new dependencies, zero CSP change, and trivial lazy-loading: the guardrail-optimal
 outcome.
 
 ## Consequences

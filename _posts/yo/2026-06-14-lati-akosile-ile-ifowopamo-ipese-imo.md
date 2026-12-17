@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Yàrá iṣẹ́ ìnáwó òde òní ní alẹ́ — àpẹẹrẹ àwòṣe ìṣòwò ìṣọkan tí BankStatementParser ń kọ́ láti CAMT, pain.001, MT940, OFX, CSV, àti PDF tí a ti yà"
+banner_alt: "Yàrá iṣẹ́ ìnáwó òde òní ní alẹ́: àpẹẹrẹ àwòṣe ìṣòwò ìṣọkan tí BankStatementParser ń kọ́ láti CAMT, pain.001, MT940, OFX, CSV, àti PDF tí a ti yà"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser àti Ìpèsè Ìmọ̀ Ìṣòwò"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser jẹ́ ohun-èlò Python orisun ṣiṣi tó ń yí CAMT, pain.001, MT940, OFX/QFX, CSV, àti PDF tí a yà padà sí àwòṣe ìṣòwò ìṣọkan tí ìṣúra lè ṣàyẹ̀wò — àbarapọ̀ ìpinnu, ìṣòro LLM, OCR, ìmúdájú owó, àti àyẹ̀wò."
+excerpt: "BankStatementParser jẹ́ ohun-èlò Python orisun ṣiṣi tó ń yí CAMT, pain.001, MT940, OFX/QFX, CSV, àti PDF tí a yà padà sí àwòṣe ìṣòwò ìṣọkan tí ìṣúra lè ṣàyẹ̀wò: àbarapọ̀ ìpinnu, ìṣòro LLM, OCR, ìmúdájú owó, àti àyẹ̀wò."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Àkótán àpilẹ̀kọ">
 
-**TL;DR.** Àkọsílẹ̀ ilé-ìfowópamọ́ jẹ́ ẹ̀rí iṣẹ́ — ṣùgbọ́n wọ́n ń dé ní CAMT, pain.001, MT940, OFX/QFX, CSV, PDF abínibí, àti PDF tí a yà, ọ̀kọ̀ọ̀kan pẹ̀lú àbùdá tirẹ̀. BankStatementParser jẹ́ ohun-èlò Python orisun ṣiṣi tó ń kó wọn pọ̀ sí àwòṣe ìṣòwò ìṣọkan kan tí ó ṣe àyẹ̀wò: àbarapọ̀ ìpinnu ISO 20022, ìṣòro LLM fún PDF tó dìpọ̀, OCR fún ìyàwòrán, ìmúdájú owó, ìpíndá, àti ipò àyẹ̀wò àjùmọ̀ tí ìṣúra lè lò nítòótọ́.
+**TL;DR.** Àkọsílẹ̀ ilé-ìfowópamọ́ jẹ́ ẹ̀rí iṣẹ́: ṣùgbọ́n wọ́n ń dé ní CAMT, pain.001, MT940, OFX/QFX, CSV, PDF abínibí, àti PDF tí a yà, ọ̀kọ̀ọ̀kan pẹ̀lú àbùdá tirẹ̀. BankStatementParser jẹ́ ohun-èlò Python orisun ṣiṣi tó ń kó wọn pọ̀ sí àwòṣe ìṣòwò ìṣọkan kan tí ó ṣe àyẹ̀wò: àbarapọ̀ ìpinnu ISO 20022, ìṣòro LLM fún PDF tó dìpọ̀, OCR fún ìyàwòrán, ìmúdájú owó, ìpíndá, àti ipò àyẹ̀wò àjùmọ̀ tí ìṣúra lè lò nítòótọ́.
 
 **Àwọn àyọkà pàtàkì:**
 
 - **Àwòṣe ìṣòwò ìṣọkan ni ọjà náà.** Ìtúpalẹ̀ jẹ́ ọ̀nà; ìdúró, ìsọtẹ́lẹ̀, àti àyẹ̀wò ni ìparí.
 - **Àbarapọ̀ ìpinnu kọ́kọ́, AI lẹ́yìn náà.** Àwọn ọ̀nà tó ní ìṣètò ni a ń túpalẹ̀ pẹ̀lú àbarapọ̀ ìpinnu; PDF tó dìpọ̀ nìkan ló ń dé ọ̀dọ̀ ìṣòro LLM/OCR.
-- **Ìmúdájú owó ni ẹnu-ọ̀nà ìgbẹ́kẹ̀lé.** Owó ìbẹ̀rẹ̀ + àròpọ̀(ìṣòwò) = owó ìparí — bí bẹ́ẹ̀ kọ́, a kọ fáìlì sílẹ̀, kò sì wọlé ní ìpamọ́.
+- **Ìmúdájú owó ni ẹnu-ọ̀nà ìgbẹ́kẹ̀lé.** Owó ìbẹ̀rẹ̀ + àròpọ̀(ìṣòwò) = owó ìparí: bí bẹ́ẹ̀ kọ́, a kọ fáìlì sílẹ̀, kò sì wọlé ní ìpamọ́.
 - **Ìpíndá jẹ́ ìṣàn iṣẹ́, kìí ṣe àwòṣe.** Òfin, àbá, àti àyẹ̀wò ènìyàn ju ìpíndá òpin-sí-òpin tó ṣókùnkùn lọ.
 - **Orisun ṣiṣi ni àkọsílẹ̀ àyẹ̀wò.** Ìṣúra àti ewu lè ṣàyẹ̀wò gbogbo òfin ìtúpalẹ̀, gbogbo ìṣòro, gbogbo àṣẹ.
 

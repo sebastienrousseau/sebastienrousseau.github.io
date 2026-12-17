@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àkójọ rack ilé-iṣẹ́ dátà tó ń tàn ní alẹ́ — àmì ti eti orisun ṣiṣi tí a lè yẹ̀wò tí ó sì lè jẹ́ kíkó nípasẹ̀ aṣojú, èyí tí a kọ́ CloudCDN sí"
+banner_alt: "Àkójọ rack ilé-iṣẹ́ dátà tó ń tàn ní alẹ́: àmì ti eti orisun ṣiṣi tí a lè yẹ̀wò tí ó sì lè jẹ́ kíkó nípasẹ̀ aṣojú, èyí tí a kọ́ CloudCDN sí"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN yí CDN padà di ipele iṣakoso eti tí aṣojú lè kó, tó ní ààbò cryptography — ẹnu-ọ̀nà MCP zero-trust, Durable Objects, SLSA Level 3, ẹ̀rí DORA."
+description: "CloudCDN yí CDN padà di ipele iṣakoso eti tí aṣojú lè kó, tó ní ààbò cryptography: ẹnu-ọ̀nà MCP zero-trust, Durable Objects, SLSA Level 3, ẹ̀rí DORA."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN yí CDN padà di ipele iṣakoso eti tí aṣojú lè kó, tó ní ààbò cryptography — ẹnu-ọ̀nà MCP zero-trust, Durable Objects, SLSA Level 3, ẹ̀rí DORA."
+item_description: "CloudCDN yí CDN padà di ipele iṣakoso eti tí aṣojú lè kó, tó ní ààbò cryptography: ẹnu-ọ̀nà MCP zero-trust, Durable Objects, SLSA Level 3, ẹ̀rí DORA."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN yí CDN padà di ipele iṣakoso eti tí aṣojú lè kó, tó ní ààbò cryptography — ẹnu-ọ̀nà MCP zero-trust, Durable Objects, SLSA Level 3, ẹ̀rí DORA."
+twitter_description: "CloudCDN yí CDN padà di ipele iṣakoso eti tí aṣojú lè kó, tó ní ààbò cryptography: ẹnu-ọ̀nà MCP zero-trust, Durable Objects, SLSA Level 3, ẹ̀rí DORA."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo ti Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Ètò Ìpinnu Eti AI-Ìbílẹ̀ Orisun Ṣiṣi"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN jẹ́ ètò ìpinnu orisun ṣiṣi fún eti AI-ìbílẹ̀ — ẹnu-ọ̀nà MCP zero-trust pẹ̀lú irinṣẹ́ 42, ìdìnà ìwọ̀n Durable Objects atomiki, passkeys WebAuthn, signed URLs, orísun SLSA Level 3, àti ìdánwò 3,185 ní ìbòlẹ̀wò 100%, tí a so mọ́ DORA, BCBS 239, àti Basel III."
+excerpt: "CloudCDN jẹ́ ètò ìpinnu orisun ṣiṣi fún eti AI-ìbílẹ̀: ẹnu-ọ̀nà MCP zero-trust pẹ̀lú irinṣẹ́ 42, ìdìnà ìwọ̀n Durable Objects atomiki, passkeys WebAuthn, signed URLs, orísun SLSA Level 3, àti ìdánwò 3,185 ní ìbòlẹ̀wò 100%, tí a so mọ́ DORA, BCBS 239, àti Basel III."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -108,11 +108,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìmọ̀-ẹ̀rọ ilé-iṣẹ́ ní 2026 dúró lórí ìṣọ̀kan ìṣiṣẹ́ serverless tí a pín káàkiri àgbáyé àti AI aṣojú. Àwọn CDN ìbílẹ̀ — tí a kọ́ fún ìpamọ́ fáìlì aimi àti ìṣíkiri ìjábọ̀ ìpìlẹ̀ — ti di ohun ìgbàanì ní ti ìkọ́lé ní sáà ìṣètò dátà àkókò gangan tó ń ṣiṣẹ́ lọ́wọ́. CloudCDN jẹ́ ètò ìpinnu orisun ṣiṣi tí ó yí eti padà di ipele iṣakoso tó ń ṣiṣẹ́: àwọn runtime serverless, ìṣọ̀kan ipò nípasẹ̀ Cloudflare Durable Objects, àti ẹnu-ọ̀nà Model Context Protocol (MCP) zero-trust tí ó jẹ́ kí àwọn aṣojú AI adáṣiṣẹ́ lè ṣiṣẹ́ ìgbékalẹ̀ wẹ́ẹ̀bù nínú àwọn ààlà iṣẹ́ tó ní ààlà tí cryptography sì ń ṣọ́.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìmọ̀-ẹ̀rọ ilé-iṣẹ́ ní 2026 dúró lórí ìṣọ̀kan ìṣiṣẹ́ serverless tí a pín káàkiri àgbáyé àti AI aṣojú. Àwọn CDN ìbílẹ̀, tí a kọ́ fún ìpamọ́ fáìlì aimi àti ìṣíkiri ìjábọ̀ ìpìlẹ̀, ti di ohun ìgbàanì ní ti ìkọ́lé ní sáà ìṣètò dátà àkókò gangan tó ń ṣiṣẹ́ lọ́wọ́. CloudCDN jẹ́ ètò ìpinnu orisun ṣiṣi tí ó yí eti padà di ipele iṣakoso tó ń ṣiṣẹ́: àwọn runtime serverless, ìṣọ̀kan ipò nípasẹ̀ Cloudflare Durable Objects, àti ẹnu-ọ̀nà Model Context Protocol (MCP) zero-trust tí ó jẹ́ kí àwọn aṣojú AI adáṣiṣẹ́ lè ṣiṣẹ́ ìgbékalẹ̀ wẹ́ẹ̀bù nínú àwọn ààlà iṣẹ́ tó ní ààlà tí cryptography sì ń ṣọ́.</p>
 <p class="post-lead-heading"><strong>Àwọn àyọkà pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Láti ìpamọ́ aimi sí ipele iṣakoso tó ní ààlà.</strong> CloudCDN gbé ààlà iṣẹ́ lọ sí eti, ó sì yí àwọn nodu CDN padà di ẹnu-ọ̀nà ìlànà tó ń ṣiṣẹ́ tí ó ń mú àwọn ìpinnu ààbò, ìṣíkiri, àti ìṣàkóso ìráyé ṣẹ ní ìsàlẹ̀ millisecond kan.</li>
-  <li><strong>Ìṣọ̀kan eti tó ní ipò.</strong> Cloudflare Durable Objects ń fipá mú ìdìnà ìwọ̀n atomiki, àkókò gangan àti ìṣọ̀kan ipò káàkiri àgbáyé — kò sí ìjà eré-ìje tí a pín, kò sí ilòkulò quota ètò káàkiri àwọn agbègbè eti.</li>
+  <li><strong>Ìṣọ̀kan eti tó ní ipò.</strong> Cloudflare Durable Objects ń fipá mú ìdìnà ìwọ̀n atomiki, àkókò gangan àti ìṣọ̀kan ipò káàkiri àgbáyé: kò sí ìjà eré-ìje tí a pín, kò sí ilòkulò quota ètò káàkiri àwọn agbègbè eti.</li>
   <li><strong>Ìṣàkóso ìgbékalẹ̀ aṣojú aláìléwu nípasẹ̀ MCP.</strong> Ẹnu-ọ̀nà zero-trust ń fi irinṣẹ́ MCP pàtàkì 42 hàn, tí ó jẹ́ kí àwọn aṣojú AI lè yẹ̀wò, ṣètò, àti ṣiṣẹ́ ìgbékalẹ̀ lábẹ́ àwọn ààlà tí a fọwọsi pẹ̀lú cryptography.</li>
   <li><strong>Ààbò ẹ̀wọ̀n ìpèsè gẹ́gẹ́ bí èso pipeline.</strong> Orísun ìkọ́lé SLSA Level 3 nípasẹ̀ Sigstore/Cosign àti ìdánwò ẹ̀ka 3,185 ní ìbòlẹ̀wò 100% lórí ìfilọ́lẹ̀ kọ̀ọ̀kan.</li>
   <li><strong>Ẹ̀rí ipele ìgbìmọ̀, kìí ṣe pẹpẹ àfihàn.</strong> Telemetry eti ń bá ìjíhìn ìgbìmọ̀ Abala 5 DORA, ìjábọ̀ ewu BCBS 239, àti àwọn òfin olú ewu-iṣẹ́ Basel III mu tààrà.</li>
@@ -133,7 +133,7 @@ Ojúàmì ìtọ́kasí orisun ṣiṣi fún àpilẹ̀kọ yìí ni [cloudcdn.p
 > - **Durable Objects sọ ìdìnà ìwọ̀n di atomiki.** Ìfipámú quota àkókò gangan tó bá ara mu káàkiri àgbáyé ń dí fèrèsé ìjà eré-ìje tí àwọn adínwọ̀n tó ń bá ara mu níkẹyìn fi sílẹ̀ fún àwọn agbóguntini àti àwọn aṣojú tó ń ṣiṣẹ́ àṣìṣe.
 > - **Àwọn aṣojú ń ṣiṣẹ́ ìgbékalẹ̀ nípasẹ̀ irinṣẹ́ MCP 42 tó ní ààlà.** A ń ṣàyẹ̀wò ìpè kọ̀ọ̀kan lòdì sí passkeys WebAuthn, àwọn payload tí a fọwọsi, àti ìlànà OPA kí ohunkóhun tó ṣiṣẹ́.
 > - **Ẹ̀wọ̀n ìpèsè jẹ́ ara ọjà náà.** Orísun SLSA Level 3 nípasẹ̀ Sigstore/Cosign ń so ìfilọ́lẹ̀ kọ̀ọ̀kan pọ̀ mọ́ orísun rẹ̀ tí a ti yẹ̀wò pẹ̀lú cryptography.
-> - **Telemetry jẹ́ ẹ̀rí ìbámu.** Àwọn iṣẹ́ eti ń bá Abala 5 DORA, BCBS 239, àti olú ewu-iṣẹ́ Basel III mu — tààrà, kìí ṣe nípasẹ̀ ìjábọ̀ lẹ́yìn ìṣẹ̀lẹ̀.
+> - **Telemetry jẹ́ ẹ̀rí ìbámu.** Àwọn iṣẹ́ eti ń bá Abala 5 DORA, BCBS 239, àti olú ewu-iṣẹ́ Basel III mu: tààrà, kìí ṣe nípasẹ̀ ìjábọ̀ lẹ́yìn ìṣẹ̀lẹ̀.
 >
 ---
 
@@ -141,7 +141,7 @@ Ojúàmì ìtọ́kasí orisun ṣiṣi fún àpilẹ̀kọ yìí ni [cloudcdn.p
 
 IT ilé-iṣẹ́ ní 2026 ti kúrò ní ìpèsè ìgbékalẹ̀ aimi lọ sí ìṣètò dátà àkókò gangan tí ìṣẹ̀lẹ̀ ń darí. Agbára ọjà méjì ló ń darí ìyípadà náà.
 
-Èkíní ni gbígbilẹ̀ AI aṣojú. Àwọn àwòkọ́ṣe adáṣiṣẹ́ àti àwọn aṣojú sọ́fítíwà ń ṣe àwọn iṣẹ́ ìṣiṣẹ́ tó díjú báyìí — ìdènà ewu adáṣiṣẹ́, àwọn ìpinnu ìṣíkiri, ìdọ́gba ìwé-ìkàwé àkókò gangan. Wọn kìí lo pẹpẹ àfihàn. Wọ́n ń pe irinṣẹ́.
+Èkíní ni gbígbilẹ̀ AI aṣojú. Àwọn àwòkọ́ṣe adáṣiṣẹ́ àti àwọn aṣojú sọ́fítíwà ń ṣe àwọn iṣẹ́ ìṣiṣẹ́ tó díjú báyìí: ìdènà ewu adáṣiṣẹ́, àwọn ìpinnu ìṣíkiri, ìdọ́gba ìwé-ìkàwé àkókò gangan. Wọn kìí lo pẹpẹ àfihàn. Wọ́n ń pe irinṣẹ́.
 
 Èkejì ni ìfipámú tó ń lọ lọ́wọ́ ti [Òfin Ìfaradà Iṣẹ́ Díjítà (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Ìlànà (EU) 2022/2554 lórí ìfaradà iṣẹ́ díjítà fún ẹ̀ka ìnáwó"). Àwọn ilé-iṣẹ́ báńkì kò lè gbáralé àwọn CDN ẹgbẹ́-kẹta aládàáni tí kò ní àlàyé mọ́. Àwọn aṣòfin ń béèrè ìríran pípé sínú ẹ̀wọ̀n ìpèsè sọ́fítíwà, agbára ìjáde tí a lè fìdí rẹ̀ múlẹ̀, àti àwọn ipa àyẹ̀wò cryptography tí a kò lè yí padà.
 
@@ -215,28 +215,28 @@ Fún àwọn Olórí Aláṣẹ Ààbò Ìwífun (CISO), àwọn CDN aládàáni
 
 CloudCDN fi àwòkọ́ṣe ìgbẹ́kẹ̀lé orisun ṣiṣi tí a lè yẹ̀wò ní kíkún rọ́pò àìdọ́gba yẹn, èyí tí a kọ́ lórí ọ̀nà mẹ́ta:
 
-1. **Orísun ìkọ́lé ti ìṣirò.** Lábẹ́ SLSA Level 3, a so ìfilọ́lẹ̀ kọ̀ọ̀kan pọ̀ mọ́ ibi ìpamọ́ GitHub orisun ṣiṣi rẹ̀ pẹ̀lú cryptography. CISO lè fìdí rẹ̀ múlẹ̀ — ní ti ìṣirò, kìí ṣe ní ti àdéhùn — pé bainárì tó ń ṣiṣẹ́ lórí àwọn nodu eti àgbáyé Cloudflare ní gan-an kóòdù orísun tí a ti yẹ̀wò nínú.
+1. **Orísun ìkọ́lé ti ìṣirò.** Lábẹ́ SLSA Level 3, a so ìfilọ́lẹ̀ kọ̀ọ̀kan pọ̀ mọ́ ibi ìpamọ́ GitHub orisun ṣiṣi rẹ̀ pẹ̀lú cryptography. CISO lè fìdí rẹ̀ múlẹ̀ (ní ti ìṣirò, kìí ṣe ní ti àdéhùn) pé bainárì tó ń ṣiṣẹ́ lórí àwọn nodu eti àgbáyé Cloudflare ní gan-an kóòdù orísun tí a ti yẹ̀wò nínú.
 2. **Àyẹ̀wò ààbò gbangba tó ń lọ títí.** A ń fi ìpìlẹ̀ kóòdù náà sábẹ́ àwọn ìwádìí adáṣiṣẹ́, ìfihàn àìlera ní gbangba, àti àwọn àyẹ̀wò kóòdù tí àwọn ẹlẹgbẹ́ ṣe. Ìbòmọ́lẹ̀ kìí ṣe ìṣàkóso; àyẹ̀wò ni.
-3. **Kò sí ìdèkùn olùpèsè (Abala 28 DORA).** DORA ń béèrè kí àwọn báńkì fi ẹ̀rí ìlànà ìjáde tó ṣe kedere, tí a ti dánwò hàn kúrò lọ́dọ̀ àwọn olùpèsè ẹgbẹ́-kẹta pàtàkì. Nítorí pé CloudCDN jẹ́ orisun ṣiṣi tí a sì kọ́ lórí àwọn ìpilẹ̀ serverless ìdiwọ̀n, àwọn ilé-iṣẹ́ lè ṣí àwọn ìṣètò eti kúrò ní Cloudflare lọ sí àwọn runtime serverless mìíràn tàbí àwọn àkójọpọ̀ Kubernetes aládàáni — kí wọ́n sì fi agbára yẹn hàn fún aṣòfin pẹ̀lú ẹ̀rí.
+3. **Kò sí ìdèkùn olùpèsè (Abala 28 DORA).** DORA ń béèrè kí àwọn báńkì fi ẹ̀rí ìlànà ìjáde tó ṣe kedere, tí a ti dánwò hàn kúrò lọ́dọ̀ àwọn olùpèsè ẹgbẹ́-kẹta pàtàkì. Nítorí pé CloudCDN jẹ́ orisun ṣiṣi tí a sì kọ́ lórí àwọn ìpilẹ̀ serverless ìdiwọ̀n, àwọn ilé-iṣẹ́ lè ṣí àwọn ìṣètò eti kúrò ní Cloudflare lọ sí àwọn runtime serverless mìíràn tàbí àwọn àkójọpọ̀ Kubernetes aládàáni: kí wọ́n sì fi agbára yẹn hàn fún aṣòfin pẹ̀lú ẹ̀rí.
 
 ## Àwòkọ́ṣe Eti Tó Tó Ipele Báńkì
 
 A ṣe CloudCDN láti bá àwọn ìdiwọ̀n ìbámu ti ẹ̀ka ìnáwó àgbáyé mu, ó sì ń so àwọn iṣẹ́ eti ìmọ̀-ẹ̀rọ pọ̀ mọ́ àwọn ìlànà tí àwọn alábojútó ń ṣàyẹ̀wò ní ti gidi tààrà:
 
 - **Ìṣàkóso ewu àwòkọ́ṣe ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Ìtọ́sọ́nà Alábojútó lórí Ìṣàkóso Ewu Àwòkọ́ṣe") / UK PRA SS1/23).** Àwọn àwòkọ́ṣe adáṣiṣẹ́ tó ń ṣe àwọn iṣẹ́ ìṣiṣẹ́ wà lábẹ́ ìṣàkóso ewu-àwòkọ́ṣe. Ẹnu-ọ̀nà MCP CloudCDN ka àwọn irinṣẹ́ aṣojú sí gẹ́gẹ́ bí àwọn àwòkọ́ṣe oníye: àwọn ààlà ìlànà tó le, ìkọsílẹ̀ àkókò gangan, àti àwọn ìfagilé ènìyàn-nínú-àyíká tó pọn dandan fún àwọn iṣẹ́ tó ní ipa ńlá.
-- **BCBS 239 (ìkójọpọ̀ dátà ewu).** Nípa gbígbà, fífi àmì sí, àti ṣíṣètò dátà ìdúnàdúrà ní eti, a ń ṣẹ̀dá àwọn mẹ́tíríkì iṣẹ́ ní àkókò gangan — èyí tó bá àwọn ohun tí BCBS 239 nílò fún ìduróṣinṣin dátà, àsìkò, àti ìtọpinpin ìlànà mu.
+- **BCBS 239 (ìkójọpọ̀ dátà ewu).** Nípa gbígbà, fífi àmì sí, àti ṣíṣètò dátà ìdúnàdúrà ní eti, a ń ṣẹ̀dá àwọn mẹ́tíríkì iṣẹ́ ní àkókò gangan: èyí tó bá àwọn ohun tí BCBS 239 nílò fún ìduróṣinṣin dátà, àsìkò, àti ìtọpinpin ìlànà mu.
 - **Abala 5 DORA (ìjíhìn ìgbìmọ̀).** Ìgbìmọ̀ ni ó gbé gbèsè ti ara ẹni tó ga jùlọ fún ìfaradà iṣẹ́. CloudCDN ń túmọ̀ telemetry eti sí ẹ̀rí oníye tí a lè fìdí rẹ̀ múlẹ̀ tí àwọn olùdarí tí kìí ṣe ti ìmọ̀-ẹ̀rọ lè mú lọ sínú àyẹ̀wò gbèsè-ti-ara-ẹni.
-- **Olú ewu-iṣẹ́ Basel III.** Àwọn báńkì ń di olú ìlànà mú lòdì sí ewu iṣẹ́. Ìyípadà-ìkùnà DR adáṣiṣẹ́ àti orísun SLSA Level 3 ń dín profaìlì ewu iṣẹ́ ilé-iṣẹ́ náà kù — ó ń dáàbò bo olú lórí ìwé ìdọ́gba, kìí ṣe láti tẹ́ àyẹ̀wò lọ́rùn nìkan.
+- **Olú ewu-iṣẹ́ Basel III.** Àwọn báńkì ń di olú ìlànà mú lòdì sí ewu iṣẹ́. Ìyípadà-ìkùnà DR adáṣiṣẹ́ àti orísun SLSA Level 3 ń dín profaìlì ewu iṣẹ́ ilé-iṣẹ́ náà kù: ó ń dáàbò bo olú lórí ìwé ìdọ́gba, kìí ṣe láti tẹ́ àyẹ̀wò lọ́rùn nìkan.
 
 ## Ohun Tí Èyí Túmọ̀ Sí Nípa Irú Báńkì
 
 ### Àwọn Báńkì Pàtàkì fún Gbogbo Ètò Àgbáyé (G-SIBs)
 
-Àwọn G-SIB ń ṣiṣẹ́ iye ìdúnàdúrà ńlá káàkiri ọ̀pọ̀ àgbègbè-àṣẹ. Ohun pàtàkì jùlọ ni fífi ipele eti kan ṣoṣo tó ṣọ̀kan rọ́pò àwọn ìṣàkóso ààlà àtijọ́ tó ti pín yẹ́lẹyẹ̀lẹ. Gbígbé àwòkọ́ṣe CloudCDN kalẹ̀ jẹ́ kí G-SIB lè ṣe ìdiwọ̀n àwọn ìlànà ààbò, àwọn ẹnu-ọ̀nà API, àti ìṣàkóso aṣojú káàkiri àgbáyé — kí ó sì ṣẹ̀dá àwọn pipeline ẹ̀rí tó bá DORA mu gẹ́gẹ́ bí èso ìṣiṣẹ́ dípò ìsáré ìgbà-mẹ́rin-lọ́dún.
+Àwọn G-SIB ń ṣiṣẹ́ iye ìdúnàdúrà ńlá káàkiri ọ̀pọ̀ àgbègbè-àṣẹ. Ohun pàtàkì jùlọ ni fífi ipele eti kan ṣoṣo tó ṣọ̀kan rọ́pò àwọn ìṣàkóso ààlà àtijọ́ tó ti pín yẹ́lẹyẹ̀lẹ. Gbígbé àwòkọ́ṣe CloudCDN kalẹ̀ jẹ́ kí G-SIB lè ṣe ìdiwọ̀n àwọn ìlànà ààbò, àwọn ẹnu-ọ̀nà API, àti ìṣàkóso aṣojú káàkiri àgbáyé: kí ó sì ṣẹ̀dá àwọn pipeline ẹ̀rí tó bá DORA mu gẹ́gẹ́ bí èso ìṣiṣẹ́ dípò ìsáré ìgbà-mẹ́rin-lọ́dún.
 
 ### Àwọn Báńkì Ìdúnàdúrà àti Ti Ilé-iṣẹ́
 
-Fún àwọn báńkì ìdúnàdúrà, ọjà tó dojúkọ oníbàárà jẹ́ àkójọpọ̀ ìyára ìṣiṣẹ́, ààbò, àti àlàyé dátà. Àwòkọ́ṣe CloudCDN jẹ́ kí àwọn báńkì wọ̀nyí lè fi àwọn pẹpẹ API aláìléwu àti àwọn iṣẹ́ ìtọpinpin owó àkókò gangan hàn fún àwọn olùṣàkóso owó ilé-iṣẹ́ — ìdúró eti onífaradà tó ń dáàbò bo àwọn ìfowópamọ́ ilé-iṣẹ́.
+Fún àwọn báńkì ìdúnàdúrà, ọjà tó dojúkọ oníbàárà jẹ́ àkójọpọ̀ ìyára ìṣiṣẹ́, ààbò, àti àlàyé dátà. Àwòkọ́ṣe CloudCDN jẹ́ kí àwọn báńkì wọ̀nyí lè fi àwọn pẹpẹ API aláìléwu àti àwọn iṣẹ́ ìtọpinpin owó àkókò gangan hàn fún àwọn olùṣàkóso owó ilé-iṣẹ́: ìdúró eti onífaradà tó ń dáàbò bo àwọn ìfowópamọ́ ilé-iṣẹ́.
 
 ### Àwọn Báńkì Agbègbè àti Kéékèèké
 
@@ -248,7 +248,7 @@ Fún àwọn báńkì ìdúnàdúrà, ọjà tó dojúkọ oníbàárà jẹ́ �
 
 Ojú-ọ̀nà fún àwọn aṣáájú ìmọ̀-ẹ̀rọ àgbà kúrú:
 
-1. **Pàṣẹ ẹ̀rí gẹ́gẹ́ bí ọjà.** Ṣe ìnáwó fún àwọn pipeline adáṣiṣẹ́ tó ń kọ àkọsílẹ̀ ara wọn ní eti — ẹ̀rí tí ìṣiṣẹ́ ń ṣẹ̀dá, kìí ṣe èyí tí a kó jọ fún olùyẹ̀wò.
+1. **Pàṣẹ ẹ̀rí gẹ́gẹ́ bí ọjà.** Ṣe ìnáwó fún àwọn pipeline adáṣiṣẹ́ tó ń kọ àkọsílẹ̀ ara wọn ní eti: ẹ̀rí tí ìṣiṣẹ́ ń ṣẹ̀dá, kìí ṣe èyí tí a kó jọ fún olùyẹ̀wò.
 2. **Lọ sí ìṣàkóso eti onípò.** Gbé ìdìnà ìwọ̀n, WAF, àti ìmúdájú ìdánimọ̀ kúrò lórí àwọn sáfà àárín gbùngbùn lọ sí àwọn ìpilẹ̀ eti atomiki.
 3. **Gbé àwọn ààlà aṣojú cryptography kalẹ̀.** Fipá mú àwọn ẹnu-ọ̀nà MCP zero-trust pẹ̀lú ìṣàyẹ̀wò passkey àti OPA fún ìpè irinṣẹ́ adáṣiṣẹ́ kọ̀ọ̀kan.
 4. **Béèrè àwọn àyẹ̀wò ìkọ́lé orisun ṣiṣi.** Sọ orísun ìkọ́lé SLSA Level 3 di àdéhùn ìgbéjáde, kìí ṣe ìfẹ́-ọkàn.
@@ -265,11 +265,11 @@ Bẹ́ẹ̀ni. A ṣe CloudCDN láti mú ẹ̀rí ìbámu adáṣiṣẹ́ jáde
 
 **Kínni ó sọ CloudCDN di AI-ìbílẹ̀?**
 
-Àwọn iṣẹ́ rẹ̀ tí MCP ń ṣàkóso àti àwòkọ́ṣe ìṣàkóso tó mọ̀ nípa aṣojú. A ń ṣiṣẹ́ ìgbékalẹ̀ nípasẹ̀ irinṣẹ́ 42 tí a ṣàkóso pẹ̀lú ìdánimọ̀ cryptography àti àwọn ààlà ìlànà — tí a ṣe fún àwọn ìṣàn iṣẹ́ adáṣiṣẹ́, kìí ṣe fún àwọn pẹpẹ ènìyàn nìkan.
+Àwọn iṣẹ́ rẹ̀ tí MCP ń ṣàkóso àti àwòkọ́ṣe ìṣàkóso tó mọ̀ nípa aṣojú. A ń ṣiṣẹ́ ìgbékalẹ̀ nípasẹ̀ irinṣẹ́ 42 tí a ṣàkóso pẹ̀lú ìdánimọ̀ cryptography àti àwọn ààlà ìlànà: tí a ṣe fún àwọn ìṣàn iṣẹ́ adáṣiṣẹ́, kìí ṣe fún àwọn pẹpẹ ènìyàn nìkan.
 
 **Ǹjẹ́ kóòdù orisun ṣiṣi ń mú ewu àwọn ìlòkulò ọjọ́-òdo pọ̀ síi?**
 
-Bẹ́ẹ̀kọ́. Àwọn CDN aládàáni, orisun-pípadé ń gbáralé ààbò nípasẹ̀ ìbòmọ́lẹ̀. A ń fi ìpìlẹ̀ kóòdù CloudCDN sábẹ́ ìdánwò adáṣiṣẹ́, àyẹ̀wò ẹlẹgbẹ́ ní gbangba, àti ìṣàyẹ̀wò SLSA Level 3 nígbà gbogbo — ààlà ìgbẹ́kẹ̀lé tó ga jùlọ tí a lè fìdí rẹ̀ múlẹ̀.
+Bẹ́ẹ̀kọ́. Àwọn CDN aládàáni, orisun-pípadé ń gbáralé ààbò nípasẹ̀ ìbòmọ́lẹ̀. A ń fi ìpìlẹ̀ kóòdù CloudCDN sábẹ́ ìdánwò adáṣiṣẹ́, àyẹ̀wò ẹlẹgbẹ́ ní gbangba, àti ìṣàyẹ̀wò SLSA Level 3 nígbà gbogbo: ààlà ìgbẹ́kẹ̀lé tó ga jùlọ tí a lè fìdí rẹ̀ múlẹ̀.
 
 ## Àwọn Ìtọ́kasí
 

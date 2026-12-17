@@ -10,8 +10,8 @@ drift out of date. The cost of that choice is the opposite failure: a
 copy change on /projects/ silently changes the reference while all 34
 catalogues still hold the old counts.
 
-The catalogues are positional arrays — repeating 29 long English
-excerpts in 34 files would add 200 KB of duplication — so a length
+The catalogues are positional arrays: repeating 29 long English
+excerpts in 34 files would add 200 KB of duplication: so a length
 mismatch is not a small problem. Add one project card to the English
 page and, without this gate, every catalogue from that point on would
 describe the wrong project: 28 confidently mislabelled cards per locale.
@@ -73,14 +73,14 @@ def check(code: str, ref: dict[str, list[str]]) -> list[str]:
             if not tr.strip():
                 problems.append(f"{code}/{key}[{i}]: empty")
             elif tr == en and key not in NAME_LIKE and len(en.split()) > 2:
-                problems.append(f"{code}/{key}[{i}]: still English — {en[:60]!r}")
+                problems.append(f"{code}/{key}[{i}]: still English, {en[:60]!r}")
 
     template = cat.get("gh_pushed_template")
     if not template:
         problems.append(f"{code}: missing gh_pushed_template")
     elif "{age}" not in template:
         problems.append(
-            f"{code}: gh_pushed_template drops the {{age}} placeholder — "
+            f"{code}: gh_pushed_template drops the {{age}} placeholder, "
             f"every card would show the same commit age ({template!r})"
         )
     return problems
@@ -88,7 +88,7 @@ def check(code: str, ref: dict[str, list[str]]) -> list[str]:
 
 def main() -> int:
     if not EN_PAGE.is_file():
-        print("public/projects/index.html not built — run ./build.sh first", file=sys.stderr)
+        print("public/projects/index.html not built: run ./build.sh first", file=sys.stderr)
         return 0
 
     ref = reference(EN_PAGE.read_text(encoding="utf-8", errors="ignore"))

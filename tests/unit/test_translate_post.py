@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit tests for scripts/editorial/translate_post.py — the per-locale stub
+"""Unit tests for scripts/editorial/translate_post.py: the per-locale stub
 scaffolder used by the daily-publishing flow. Body translation itself
 runs in Claude Code; this script does the deterministic part
 (localised slug, frontmatter rewrite, slug-map update, marker-aware
@@ -139,7 +139,7 @@ def test_localized_slug_unknown_lang_falls_back_to_en_slug():
 
 
 def test_localized_slug_passes_unknown_tokens_through():
-    # 'sample' isn't in the FR dict — keeps its EN form alongside the
+    # 'sample' isn't in the FR dict: keeps its EN form alongside the
     # translated 'paiements' for 'payments'.
     out = tp.localized_slug("2026-05-19-sample-payments-thing", "fr")
     assert "sample" in out
@@ -148,7 +148,7 @@ def test_localized_slug_passes_unknown_tokens_through():
 
 
 # ---------------------------------------------------------------------------
-# scaffold_one — the core per-locale writer
+# scaffold_one: the core per-locale writer
 # ---------------------------------------------------------------------------
 
 
@@ -337,7 +337,7 @@ def test_find_stub_locales_excludes_translated(fake_repo):
     _seed_en(fake_repo)
     for lang in ("fr", "de", "es"):
         tp.scaffold_one("2026-05-19-sample", _EN_SAMPLE, lang, dry_run=False)
-    # Pretend FR got translated — strip the marker.
+    # Pretend FR got translated: strip the marker.
     fr_file = next(iter((fake_repo / "_posts" / "fr").glob("*.md")))
     fr_file.write_text(
         fr_file.read_text(encoding="utf-8").replace(tp.STUB_MARKER, ""),
@@ -349,7 +349,7 @@ def test_find_stub_locales_excludes_translated(fake_repo):
 
 def test_find_stub_locales_skips_missing_files(fake_repo):
     _seed_en(fake_repo)
-    # No scaffolds yet — nothing pending because the lang files don't
+    # No scaffolds yet: nothing pending because the lang files don't
     # exist (the loop's `p.is_file()` guards covers it).
     assert tp.find_stub_locales("2026-05-19-sample") == []
 
@@ -443,12 +443,12 @@ def test_main_list_stubs_reports_done_when_all_translated(fake_repo, capsys, mon
 
 
 # ---------------------------------------------------------------------------
-# active_non_en_locales — registry plumbing
+# active_non_en_locales: registry plumbing
 # ---------------------------------------------------------------------------
 
 
 def test_active_non_en_locales_excludes_en(monkeypatch):
-    """The function under test — verify it filters EN out."""
+    """The function under test: verify it filters EN out."""
     import _lang_registry as lr
 
     class _Stub:

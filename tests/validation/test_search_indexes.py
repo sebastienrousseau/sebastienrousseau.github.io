@@ -6,7 +6,7 @@
 and the root (English) index must hold English pages only.
 
 Regression we are guarding: the search widget reads
-``e.headings.length`` — if any entry is missing the ``headings``
+``e.headings.length``: if any entry is missing the ``headings``
 array, the widget silently aborts and returns zero results. This
 test catches that before the build ships.
 
@@ -17,7 +17,7 @@ build failure.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -41,7 +41,7 @@ def check(path: Path) -> list[str]:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as e:
-        return [f"{path}: JSON parse error — {e}"]
+        return [f"{path}: JSON parse error, {e}"]
     entries = data.get("entries")
     if not isinstance(entries, list) or not entries:
         return [f"{path}: no entries"]

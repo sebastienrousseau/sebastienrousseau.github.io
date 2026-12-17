@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Àkàndé wani open-source na Python voice assistant ne wanda ke haɗa OpenAI Whisper speech recognition, GPT-4 chat completions, da kuma SQLite response cache na gida cikin workflow mai amfani da murya — yana samar da takardun PDF daga tarihin tattaunawa tare da adana duk bayanan a gida."
+description: "Àkàndé wani open-source na Python voice assistant ne wanda ke haɗa OpenAI Whisper speech recognition, GPT-4 chat completions, da kuma SQLite response cache na gida cikin workflow mai amfani da murya: yana samar da takardun PDF daga tarihin tattaunawa tare da adana duk bayanan a gida."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -74,7 +74,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àkàndé wani open-source Python voice assistant ne wanda ke haɗa Whisper, GPT-4, da SQLite cache — yana samar da PDF summaries da ake adanawa a gida."
+twitter_description: "Àkàndé wani open-source Python voice assistant ne wanda ke haɗa Whisper, GPT-4, da SQLite cache: yana samar da PDF summaries da ake adanawa a gida."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_last_updated: "2024-02-12"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Àkàndé wani open-source Python voice assistant ne wanda ke haɗa OpenAI Whisper speech recognition, GPT-4 chat completions, da SQLite response cache na gida cikin workflow mai amfani da murya — yana samar da PDF summaries ta hanyar fpdf2 kuma yana adana duk bayanan a gida ba tare da cloud persistence ba."
+excerpt: "Àkàndé wani open-source Python voice assistant ne wanda ke haɗa OpenAI Whisper speech recognition, GPT-4 chat completions, da SQLite response cache na gida cikin workflow mai amfani da murya: yana samar da PDF summaries ta hanyar fpdf2 kuma yana adana duk bayanan a gida ba tare da cloud persistence ba."
 last_reviewed: "2026-05-24"
 ---
 
@@ -99,8 +99,8 @@ last_reviewed: "2026-05-24"
 <ul class="post-lead-takeaways">
   <li><strong>Ɓoyewar SQLite tana kawar da kiraye-kiraye masu raka'a na API.</strong> Ana adana amsoshin tambayoyi ƙarƙashin hash SHA-256 na ɗaruruwan tambayoyi masu daidaitawa; buɗaɗɗiyar ɓoyewa ta dawo a ƙasa da 10 ms idan aka kwatanta da ~600–900 ms na zagayen kiran GPT-4 API kai tsaye, kuma ba su cinye alamun ba.</li>
   <li><strong>Whisper yana kulawa da shigar harsuna da yawa ba tare da ƙirar gida ba.</strong> Ana aika sauti zuwa endpoint ɗin <code>openai.audio.transcriptions.create()</code>, wanda ke tallafawa harsuna 99; fassarar tana gudana gefen uwar garken don haka ba a buƙatar ƙirar ASR mai girma a kan na'urar mai masaukin baki.</li>
-  <li><strong>Ana sarrafa mahallin juzu'i-da-yawa a gefen abokin ciniki.</strong> Àkàndé yana kula da jerin <code>messages</code> a cikin ƙwaƙwalwa don tsawon zaman, yana wucewa da cikakken tarihin tattaunawar zuwa Chat Completions API a kowane juyawa — tsarin daidaitaccen kiyaye mahallin a cikin taga mahallin GPT.</li>
-  <li><strong>Fitarwa ta PDF tana amfani da fpdf2 tare da tsararren shafi kai tsaye.</strong> Ana tsarawa cikakken rubutun zaman ta amfani da hanyar <code>multi_cell()</code> na fpdf2, tana kiyaye lakabai na mai magana, alamomin lokaci, da rubutun da za a iya saita, sannan ana rubuta zuwa diski — ba a buƙatar loda zuwa gajimare.</li>
+  <li><strong>Ana sarrafa mahallin juzu'i-da-yawa a gefen abokin ciniki.</strong> Àkàndé yana kula da jerin <code>messages</code> a cikin ƙwaƙwalwa don tsawon zaman, yana wucewa da cikakken tarihin tattaunawar zuwa Chat Completions API a kowane juyawa: tsarin daidaitaccen kiyaye mahallin a cikin taga mahallin GPT.</li>
+  <li><strong>Fitarwa ta PDF tana amfani da fpdf2 tare da tsararren shafi kai tsaye.</strong> Ana tsarawa cikakken rubutun zaman ta amfani da hanyar <code>multi_cell()</code> na fpdf2, tana kiyaye lakabai na mai magana, alamomin lokaci, da rubutun da za a iya saita, sannan ana rubuta zuwa diski: ba a buƙatar loda zuwa gajimare.</li>
 </ul>
 <p class="post-lead-related"><strong>Karanta ƙari:</strong> <a href="https://sebastienrousseau.com/2024-03-12-revolutionising-real-time-speech-recognition-on-macos-with-openai-whisper/">Sauri Gaske-Lokaci Gane Maganar Kan macOS: OpenAI Whisper</a>, <a href="https://sebastienrousseau.com/2024-01-29-ai-powered-audio-insights-analysis-translations/">Audio Analyser: Azure Speech, NLP, da Bututun Fassara</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">Injiniyan Prompt AI 2024: Dabarun Da Ke Aiki</a>.</p>
 </aside>
@@ -110,9 +110,9 @@ last_reviewed: "2026-05-24"
 >
 > - **[Àkàndé ⧉][00]** wani taimakawa muryar Python mai buɗaɗɗen tushe ne da ke haɗa OpenAI Whisper maganar-zuwa-rubutu, GPT-4 chat completions, ɓoyewar amsoshin SQLite na gida, da fitarwa ta PDF na fpdf2 zuwa cikin tsarin aiki mai muryar ɗaya-ɗaya wanda bai buƙatar ajiyar gajimare ba da nauyin ƙirar AI na gida ba.
 > - **Ɓoyewar SQLite** tana adana hashes SHA-256 na ɗaruruwan tambayoyi masu daidaitawa da aka ɗaura da rubutu na amsar API; buɗaɗɗiyar ɓoyewa ba ta cinye alamun ba kuma ta dawo a ƙasa da 10 ms, wanda ke yin tambayoyi masu maimaitawa (kamar sake dubawa a yanke shawara daga farkon taron) a zahiri kyauta.
-> - **Tattaunawar juzu'i-da-yawa** ana kiyaye ta ta hanyar gina jerin `messages` a cikin ƙwaƙwalwa kuma ana wucewa da ita a kowane kiran Chat Completions API — ƙirar tana karɓar cikakken tarihin zaman don ta iya nufin musayoyin da suka gabata, da ƙarfin ƙaruwar amfani da alamun a kowane juyawa.
+> - **Tattaunawar juzu'i-da-yawa** ana kiyaye ta ta hanyar gina jerin `messages` a cikin ƙwaƙwalwa kuma ana wucewa da ita a kowane kiran Chat Completions API: ƙirar tana karɓar cikakken tarihin zaman don ta iya nufin musayoyin da suka gabata, da ƙarfin ƙaruwar amfani da alamun a kowane juyawa.
 > - **Ƙirƙirar taƙaitaccen PDF** tana jera jerin `messages` na zaman zuwa takarda fpdf2 mai tsari: an lakabta juzu'in mai amfani da juzu'in mai taimakawa, an saka alamomin lokaci, kuma tsararren shafi kai tsaye yana kulawa da zaman na tsawon kowa; an rubuta fayil ɗin zuwa tsarin fayil na gida, ba a loda shi.
-> - **Iyakar keɓantawa:** tambayar kai tsaye kawai (da tarihin zaman har zuwa iyakar taga mahallin) tana barin na'urar — ba a aika rikodojin sauti, fassarori, da amsoshi masu ɓoyewa zuwa wani sabis na nesa fiye da API na OpenAI.
+> - **Iyakar keɓantawa:** tambayar kai tsaye kawai (da tarihin zaman har zuwa iyakar taga mahallin) tana barin na'urar, ba a aika rikodojin sauti, fassarori, da amsoshi masu ɓoyewa zuwa wani sabis na nesa fiye da API na OpenAI.
 
 [**Àkàndé ⧉**][00] wani taimakawa muryar Python mai buɗaɗɗen tushe ne da aka gina shi a kusa da abubuwa uku masu haɗawa: OpenAI Whisper don gano magana, GPT-4 Chat Completions API don fahimtar harshe da ƙirƙirawa, da kuma keɓaɓɓen ɗakin bayanai na SQLite don ɓoyewa na amsoshi da dawwama ta zaman. Sakamakon haka tsarin aiki ne mai muryar da za a iya gudanar da shi a laptop ba tare da nauyin ƙira na gida, ababen more rayuwa na ajiyar layin kashe wuta, ko tarin kwantena ba.
 
@@ -122,12 +122,12 @@ Wannan labarin yana bayyana ginin fasaha na kowane sashi, yanke shawara na ƙira
 
 Mu'amala ɗaya ta Àkàndé tana bin wannan jeri:
 
-1. **Ɗaukar sauti** — mai amfani yana magana; aikace-aikacen yana rikodi sauti zuwa wani fayil ɗin WAV na ɗan lokaci ta amfani da `sounddevice` ko wata dakin karatu na sauti mai dacewa.
-2. **Magana-zuwa-rubutu** — ana aika fayil ɗin WAV zuwa `openai.audio.transcriptions.create()` (Whisper API); ana dawowar rubutun a matsayin kirtani mai sauƙi.
-3. **Binciken ɓoyewa** — an daidaita rubutun (an sanya haruffa ƙanana, an runtse farfajiya) kuma an hash SHA-256; an binciko hash ɗin a cikin tebur ɗin SQLite na gida na `response_cache`.
-4. **Kiran API ko buɗaɗɗiyar ɓoyewa** — a kan rashin, an ƙara rubutun zuwa jerin `messages` na zaman kuma an aika zuwa `openai.chat.completions.create()`; an adana rubutun amsar a cikin ɓoyewa.
-5. **Rubutu-zuwa-magana** — an canza rubutun amsar zuwa sauti ta amfani da endpoint ɗin `openai.audio.speech.create()` (TTS) ko dakin karatu na TTS na gida, kuma ana sake wasa.
-6. **Fitarwa ta PDF** (akan buƙata) — an jera cikakken jerin `messages` zuwa takarda fpdf2 mai tsari kuma an rubuta zuwa diski.
+1. **Ɗaukar sauti**: mai amfani yana magana; aikace-aikacen yana rikodi sauti zuwa wani fayil ɗin WAV na ɗan lokaci ta amfani da `sounddevice` ko wata dakin karatu na sauti mai dacewa.
+2. **Magana-zuwa-rubutu**: ana aika fayil ɗin WAV zuwa `openai.audio.transcriptions.create()` (Whisper API); ana dawowar rubutun a matsayin kirtani mai sauƙi.
+3. **Binciken ɓoyewa**: an daidaita rubutun (an sanya haruffa ƙanana, an runtse farfajiya) kuma an hash SHA-256; an binciko hash ɗin a cikin tebur ɗin SQLite na gida na `response_cache`.
+4. **Kiran API ko buɗaɗɗiyar ɓoyewa**: a kan rashin, an ƙara rubutun zuwa jerin `messages` na zaman kuma an aika zuwa `openai.chat.completions.create()`; an adana rubutun amsar a cikin ɓoyewa.
+5. **Rubutu-zuwa-magana**: an canza rubutun amsar zuwa sauti ta amfani da endpoint ɗin `openai.audio.speech.create()` (TTS) ko dakin karatu na TTS na gida, kuma ana sake wasa.
+6. **Fitarwa ta PDF** (akan buƙata): an jera cikakken jerin `messages` zuwa takarda fpdf2 mai tsari kuma an rubuta zuwa diski.
 
 ## Haɗakar OpenAI: Chat Completions da Whisper
 
@@ -174,7 +174,7 @@ messages = [
 ]
 ```
 
-Saita `temperature=0.2` yana musanya bambancin ƙirƙira don ƙaddamar da ƙaddamar — yana da mahimmanci don tambayoyin gaskiya kamar tuna yanke shawara daga farkon zaman.
+Saita `temperature=0.2` yana musanya bambancin ƙirƙira don ƙaddamar da ƙaddamar: yana da mahimmanci don tambayoyin gaskiya kamar tuna yanke shawara daga farkon zaman.
 
 ## Ɓoyewar Amsar SQLite
 
@@ -231,7 +231,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -254,10 +254,10 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 Iyakar keɓantawa a Àkàndé an bayyana ta da gaskiyoyi uku:
 
 1. Ana aika sauti zuwa Whisper API ta HTTPS kuma OpenAI ba ta adana shi bayan kiran API (bisa ga manufar amfani da bayanan API na OpenAI kamar na Fabrairu 2024).
-2. Kiraye-kiraye na Chat Completions API suna watsa jerin `messages` na zaman — wanda zai iya ƙunsar cikakken tarihin tattaunawar don zaman juzu'i-da-yawa.
+2. Kiraye-kiraye na Chat Completions API suna watsa jerin `messages` na zaman: wanda zai iya ƙunsar cikakken tarihin tattaunawar don zaman juzu'i-da-yawa.
 3. Ɗakin bayanai na SQLite da fayilolin PDF suna zaune gaba ɗaya a kan tsarin fayil na gida; babu haɗin kai na baya zuwa wani sabis na gajimare.
 
-Don shari'o'in amfani na muƙarrabi waɗanda ke ƙunshe da batutuwa masu hankali — tattaunawar M&A, al'amuran ma'aikata, dabarun ƙa'ida — ya kamata a duba tarihin zaman da aka watsa zuwa API akan manufar amfani da AI na ƙungiyar kafin tura. Ana iya amfani da iyakar `max_tokens` a kan umarnin tsarin don hana watsa mahallin da ba a da niyya wanda ya wuce iyakar bayyanar da aka nufa.
+Don shari'o'in amfani na muƙarrabi waɗanda ke ƙunshe da batutuwa masu hankali (tattaunawar M&A, al'amuran ma'aikata, dabarun ƙa'ida) ya kamata a duba tarihin zaman da aka watsa zuwa API akan manufar amfani da AI na ƙungiyar kafin tura. Ana iya amfani da iyakar `max_tokens` a kan umarnin tsarin don hana watsa mahallin da ba a da niyya wanda ya wuce iyakar bayyanar da aka nufa.
 
 ## Tambayoyin Da Ake Yawancin Tambaya
 
@@ -275,7 +275,7 @@ Eh. Aikin fitarwa na fpdf2 yana karɓar jerin `messages` a matsayin shigarwar da
 
 ## Nassoshi
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html

@@ -1,21 +1,21 @@
 {
-  "_comment": "Arabic inline chrome patches — DRAFT pending native review.",
+  "_comment": "Arabic inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"الاشتراك في النشرة الإخبارية\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — ملاحظات بحثية حول المدفوعات والذكاء الاصطناعي والتشفير ما بعد الكمي. بدون رسائل مزعجة."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: ملاحظات بحثية حول المدفوعات والذكاء الاصطناعي والتشفير ما بعد الكمي. بدون رسائل مزعجة."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"anta@bank.com\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"الاشتراك في النشرة الإخبارية — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"الاشتراك في النشرة الإخبارية · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

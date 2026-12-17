@@ -12,14 +12,14 @@ keywords: 'EPAA, sách trắng, thanh toán, lượng tử, an toàn lượng t�
 
 ![Sách trắng Quantum-Safe Payments](https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán — từ thời gian thực đến quyết toán xuyên biên giới — dựa vào các biện pháp bảo vệ mà lượng tử rốt cuộc sẽ làm lỗi thời. Sách trắng EPAA này nêu rõ lý do tại sao ngành phải hành động ngay bây giờ.
+> **TL;DR.** Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán, từ thời gian thực đến quyết toán xuyên biên giới, dựa vào các biện pháp bảo vệ mà lượng tử rốt cuộc sẽ làm lỗi thời. Sách trắng EPAA này nêu rõ lý do tại sao ngành phải hành động ngay bây giờ.
 >
 > **Điểm chính**
 >
 > - **Mối đe doạ.** Mật mã hiện hành (RSA, ECDH, ECDSA) sẽ bị phá vỡ bởi các máy tính lượng tử đủ lớn.
 > - **Thu thập ngay, giải mã sau.** Kẻ tấn công lưu trữ lưu lượng hôm nay để giải mã sau khi có máy tính lượng tử.
 > - **Lộ trình.** Bắt đầu kiểm kê mật mã năm 2025; thí điểm PQC 2026-2027; sản xuất 2028-2030.
-> - **Phối hợp.** Cần hành động ngành — không thể giải quyết riêng lẻ.
+> - **Phối hợp.** Cần hành động ngành: không thể giải quyết riêng lẻ.
 
 ## Bối cảnh
 
@@ -93,13 +93,13 @@ Thanh toán là một mạng. Một ngân hàng có thể triển khai PQC nội
 
 ### Hành động ngay
 
-1. **Bắt đầu kiểm kê mật mã** ngay bây giờ — không chờ tiêu chuẩn hoàn chỉnh.
+1. **Bắt đầu kiểm kê mật mã** ngay bây giờ: không chờ tiêu chuẩn hoàn chỉnh.
 2. **Tham gia các nhóm công tác** ngành (EPAA, ISO, X9).
 3. **Yêu cầu nhà cung cấp** cung cấp lộ trình PQC.
 4. **Tham gia thí điểm** với các nhà cung cấp đám mây hoặc fintech tiên tiến.
 
 ## Kết luận
 
-Mối đe doạ lượng tử không phải là khoa học viễn tưởng — đó là một mệnh lệnh kỹ thuật với một lộ trình rõ ràng. Các ngân hàng và các sơ đồ thanh toán không bắt đầu trong năm 2025 sẽ thấy mình mất an toàn vào năm 2035. Thời gian để hành động là bây giờ.
+Mối đe doạ lượng tử không phải là khoa học viễn tưởng: đó là một mệnh lệnh kỹ thuật với một lộ trình rõ ràng. Các ngân hàng và các sơ đồ thanh toán không bắt đầu trong năm 2025 sẽ thấy mình mất an toàn vào năm 2035. Thời gian để hành động là bây giờ.
 
 [Đọc sách trắng đầy đủ ⧉](https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf "Sách trắng EPAA")

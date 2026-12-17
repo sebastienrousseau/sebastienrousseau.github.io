@@ -35,7 +35,7 @@ Le Chat ra mắt tháng 2 năm 2024 như đối thủ trực tiếp của ChatGP
 
 - **Tốc độ.** Phản hồi nhanh hơn nhiều so với GPT-4.
 - **Lựa chọn mô hình.** Người dùng có thể chọn giữa Mistral Small, Large hoặc Next.
-- **Đa ngôn ngữ.** Mạnh trong tiếng Pháp, Đức, Tây Ban Nha — không chỉ tiếng Anh.
+- **Đa ngôn ngữ.** Mạnh trong tiếng Pháp, Đức, Tây Ban Nha: không chỉ tiếng Anh.
 - **Miễn phí.** Cấp truy cập miễn phí với các giới hạn hợp lý.
 
 ## Họ mô hình
@@ -88,4 +88,4 @@ Mistral đẩy mạnh áp lực cạnh tranh trên thị trường LLM. Các nh�
 
 ## Kết luận
 
-Le Chat không chỉ là một sản phẩm — đó là một tuyên bố. Châu Âu có thể xây dựng AI cấp thế giới trong khi tôn trọng các giá trị địa phương về quyền riêng tư, minh bạch và mở. Đối với các doanh nghiệp châu Âu, Mistral cung cấp một lựa chọn thay thế hấp dẫn cho việc phụ thuộc vào các nhà cung cấp ngoài EU.
+Le Chat không chỉ là một sản phẩm: đó là một tuyên bố. Châu Âu có thể xây dựng AI cấp thế giới trong khi tôn trọng các giá trị địa phương về quyền riêng tư, minh bạch và mở. Đối với các doanh nghiệp châu Âu, Mistral cung cấp một lựa chọn thay thế hấp dẫn cho việc phụ thuộc vào các nhà cung cấp ngoài EU.

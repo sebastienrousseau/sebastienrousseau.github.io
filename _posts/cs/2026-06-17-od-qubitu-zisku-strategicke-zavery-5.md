@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Pohled na pódium summitu Economist Impact 5th Annual Commercialising Quantum Global 2026 v Londýně — symbolizuje přechod kvantové technologie z fyzikálního výzkumu do firemních workflow připravených pro nasazení"
+banner_alt: "Pohled na pódium summitu Economist Impact 5th Annual Commercialising Quantum Global 2026 v Londýně: symbolizuje přechod kvantové technologie z fyzikálního výzkumu do firemních workflow připravených pro nasazení"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Závěry pro představenstvo ze summitu Economist Impact 5th Annual Commercialising Quantum Global 2026 — nárůst financování o 1,3 mld. USD, hybridní stacky bez lítosti, urgentní migrace na postkvantovou kryptografii, komercializace kvantového snímání a direktiva HSBC, že čekání je nevynucenou chybou."
+description: "Závěry pro představenstvo ze summitu Economist Impact 5th Annual Commercialising Quantum Global 2026: nárůst financování o 1,3 mld. USD, hybridní stacky bez lítosti, urgentní migrace na postkvantovou kryptografii, komercializace kvantového snímání a direktiva HSBC, že čekání je nevynucenou chybou."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Závěry pro představenstvo ze summitu Economist Impact 5th Annual Commercialising Quantum Global 2026 — nárůst financování o 1,3 mld. USD, hybridní stacky bez lítosti, urgentní migrace na postkvantovou kryptografii, komercializace kvantového snímání a direktiva HSBC, že čekání je nevynucenou chybou."
+item_description: "Závěry pro představenstvo ze summitu Economist Impact 5th Annual Commercialising Quantum Global 2026: nárůst financování o 1,3 mld. USD, hybridní stacky bez lítosti, urgentní migrace na postkvantovou kryptografii, komercializace kvantového snímání a direktiva HSBC, že čekání je nevynucenou chybou."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Závěry pro představenstvo ze summitu Economist Impact 5th Annual Commercialising Quantum Global 2026 — nárůst financování o 1,3 mld. USD, hybridní stacky bez lítosti, urgentní migrace na postkvantovou kryptografii, komercializace kvantového snímání a direktiva HSBC, že čekání je nevynucenou chybou."
+twitter_description: "Závěry pro představenstvo ze summitu Economist Impact 5th Annual Commercialising Quantum Global 2026: nárůst financování o 1,3 mld. USD, hybridní stacky bez lítosti, urgentní migrace na postkvantovou kryptografii, komercializace kvantového snímání a direktiva HSBC, že čekání je nevynucenou chybou."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr. Intallura argumentoval, že běžný přístup „počkáme a uvidíme" mezi
 
 - **Krátkodobá ROI je reálná.** V empirickém testování HSBC překonalo modely aktuálně běžící v produkci, propojilo kvantovou práci s dalšími částmi byznysu, využilo kvantové technologie k prohloubení vztahů s některými z největších klientů a přilákalo významný nový byznys do **HSBC Innovation Banking**.
 - **Kvantové technologie mají strmou křivku adopce.** Budování kapacit, nastavení strategie, zajištění financování a běh experimentálních cyklů uvnitř silně regulované organizace není krátké úsilí. Procesy musí být systematicky testovány a přizpůsobeny technologii.
-- **Kvantové technologie jsou ekosystém.** Žádný jediný hráč tam nedojde sám. Každý výzkumný článek, POC a pilot, který HSBC realizovala, vznikl v úzké spolupráci s kvantovým poskytovatelem — a v některých případech se spolupráce rozšiřuje na akademickou sféru, regulátory a vládu.
+- **Kvantové technologie jsou ekosystém.** Žádný jediný hráč tam nedojde sám. Každý výzkumný článek, POC a pilot, který HSBC realizovala, vznikl v úzké spolupráci s kvantovým poskytovatelem: a v některých případech se spolupráce rozšiřuje na akademickou sféru, regulátory a vládu.
 
 **Závěrečná direktiva pro představenstvo:** *„Schopnost, kterou budete potřebovat v den jedna odolnosti proti chybám, je schopnost, kterou budujete nyní."*
 
@@ -228,7 +228,7 @@ K převedení poznatků ze summitu Commercialising Quantum Global 2026 do okamž
 ## 07. Často kladené otázky
 
 **Co je „harvest now, decrypt later" (SNDL) a proč na tom záleží dnes?**
-SNDL je praxe zachycování a uchovávání šifrovaných dat dnes s úmyslem je dešifrovat později, jakmile budou k dispozici kryptograficky relevantní kvantové počítače. Dlouhodobě citlivé datové sady — duševní vlastnictví, zákaznické záznamy, vládní komunikace — jsou již cíleny. Migrace na NIST ML-KEM je fiduciární rozhodnutí, které představenstvo nemůže odkládat.
+SNDL je praxe zachycování a uchovávání šifrovaných dat dnes s úmyslem je dešifrovat později, jakmile budou k dispozici kryptograficky relevantní kvantové počítače. Dlouhodobě citlivé datové sady (duševní vlastnictví, zákaznické záznamy, vládní komunikace) jsou již cíleny. Migrace na NIST ML-KEM je fiduciární rozhodnutí, které představenstvo nemůže odkládat.
 
 **Proč je kvantové snímání první komerční vlnou místo výpočtů?**
 Kvantové senzory měří fyzikální konstanty se subatomární přesností a nevyžadují hardware odolný proti chybám, který kvantové výpočty potřebují. Kvantové hodiny, gravimetry a inerciální senzory jsou již v pilotním nasazení pro navigaci nezávislou na GPS, ultra-stabilní energetické sítě a komunikaci v hlubokém vesmíru.

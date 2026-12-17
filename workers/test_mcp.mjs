@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Tests for workers/mcp.js — pure-logic + integrated route dispatch.
+ * Tests for workers/mcp.js: pure-logic + integrated route dispatch.
  *
  * Run from repo root:
  *   node --test --experimental-test-coverage \
@@ -113,7 +113,7 @@ test('isMCPRoute matches /mcp/v1/* and rejects others', () => {
 });
 
 // ---------------------------------------------------------------------------
-// tryMCP — null pass-through
+// tryMCP: null pass-through
 // ---------------------------------------------------------------------------
 
 test('tryMCP returns null for non-MCP paths', async () => {
@@ -164,7 +164,7 @@ test('list_resources clamps limit to 100 max + 1 min', async () => {
 
 test('list/search/read tolerate manifest without resources key', async () => {
   // Hits the `manifest.resources || []` fallback in handleListResources,
-  // findBySlugOrUri, and handleSearch — three uncovered branches.
+  // findBySlugOrUri, and handleSearch: three uncovered branches.
   const realF = globalThis.fetch;
   globalThis.fetch = async (input) => {
     const url = typeof input === 'string' ? input : input.url;
@@ -362,8 +362,8 @@ test('search returns query echo for both q and tag', async () => {
 });
 
 test('search + list tolerate records missing optional fields', async () => {
-  // Stub a manifest where one record is bare-minimum — no tags, no
-  // pillars, no lang, no license, no summary, no title — exercises the
+  // Stub a manifest where one record is bare-minimum: no tags, no
+  // pillars, no lang, no license, no summary, no title: exercises the
   // `|| 'en'` / `|| []` / `|| ''` fallbacks in resourceToMcp +
   // handleSearch's `(rec.tags || []).map(...)` and the empty-haystack
   // string concat.
@@ -385,7 +385,7 @@ test('search + list tolerate records missing optional fields', async () => {
     assert.equal(body.resources[0].license, 'CC-BY-4.0');
     assert.deepEqual(body.resources[0].tags, []);
     assert.deepEqual(body.resources[0].pillars, []);
-    // Search by tag misses (no tags) — should return empty
+    // Search by tag misses (no tags): should return empty
     const s = await tryMCP(req('/mcp/v1/search?tag=anything'));
     assert.equal((await s.json()).total, 0);
     // Search by q misses too (no title/summary to match)
@@ -398,7 +398,7 @@ test('search + list tolerate records missing optional fields', async () => {
 
 test('read_resource metadata defaults when feed record is bare', async () => {
   // The manifest is fine, but the feed.jsonl record for the same slug
-  // is missing license + tags + pillars — exercise the `|| 'CC-BY-4.0'`
+  // is missing license + tags + pillars: exercise the `|| 'CC-BY-4.0'`
   // and `|| []` fallbacks in handleReadResource.
   const realF = globalThis.fetch;
   globalThis.fetch = async (input) => {
@@ -463,7 +463,7 @@ test('manifest fetch failure → 503 manifest-unavailable', async () => {
 });
 
 // ---------------------------------------------------------------------------
-// Cache headers — every successful response is Edge-cacheable for 24h
+// Cache headers: every successful response is Edge-cacheable for 24h
 // ---------------------------------------------------------------------------
 
 test('every 2xx response carries immutable cache headers', async () => {

@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Dompet Terbit Desember. Bank Wajib Menerimanya Setahun Kemudian.
 
-**Selama satu dekade, bank menguasai proses login.** Lembaga keuangan menerbitkan kredensial, menjalankan autentikasi, menyimpan jejak audit, dan menentukan apa arti kata "terverifikasi". Regulasi Identitas Digital Eropa mengakhiri tatanan itu tanpa pernah menyatakannya secara langsung. Regulasi ini mewajibkan setiap Negara Anggota menyediakan dompet bagi warganya pada Desember 2026, dan mewajibkan bank — disebut berdasarkan sektor, bukan lewat penafsiran — menerima dompet itu untuk autentikasi pengguna yang kuat pada Desember 2027. Di antara kedua tanggal itu terbentang satu tahun ketika kredensial sudah ada, nasabah sudah memegangnya, dan kewajiban belum menggigit. Sebagian besar lembaga memperlakukan tahun itu sebagai kelonggaran. Padahal itulah jendela pembangunan.
+**Selama satu dekade, bank menguasai proses login.** Lembaga keuangan menerbitkan kredensial, menjalankan autentikasi, menyimpan jejak audit, dan menentukan apa arti kata "terverifikasi". Regulasi Identitas Digital Eropa mengakhiri tatanan itu tanpa pernah menyatakannya secara langsung. Regulasi ini mewajibkan setiap Negara Anggota menyediakan dompet bagi warganya pada Desember 2026, dan mewajibkan bank (disebut berdasarkan sektor, bukan lewat penafsiran) menerima dompet itu untuk autentikasi pengguna yang kuat pada Desember 2027. Di antara kedua tanggal itu terbentang satu tahun ketika kredensial sudah ada, nasabah sudah memegangnya, dan kewajiban belum menggigit. Sebagian besar lembaga memperlakukan tahun itu sebagai kelonggaran. Padahal itulah jendela pembangunan.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>Ringkasan.</strong> Regulation (EU) 2024/1183 menulis ulang eIDAS. Dua tanggal menentukan: pada <strong>24 Desember 2026</strong> setiap Negara Anggota wajib menyediakan sekurang-kurangnya satu European Digital Identity Wallet, dan pada <strong>24 Desember 2027</strong> pihak pengandal berskala besar dan menengah di sektor-sektor yang terdaftar — perbankan dan jasa keuangan termasuk di dalamnya — wajib menerimanya untuk autentikasi pengguna yang kuat ketika pengguna memintanya. Peran bank bergeser dari penerbit kredensial menjadi pihak pengandal terdaftar, dan pendaftaran adalah prasyarat hukum, bukan prasyarat teknis. Rekayasanya biasa saja. Konsekuensi tata kelola, tanggung gugat, dan pembuktian identitasnya tidak.</p>
+<p class="post-lead-tldr"><strong>Ringkasan.</strong> Regulation (EU) 2024/1183 menulis ulang eIDAS. Dua tanggal menentukan: pada <strong>24 Desember 2026</strong> setiap Negara Anggota wajib menyediakan sekurang-kurangnya satu European Digital Identity Wallet, dan pada <strong>24 Desember 2027</strong> pihak pengandal berskala besar dan menengah di sektor-sektor yang terdaftar, perbankan dan jasa keuangan termasuk di dalamnya, wajib menerimanya untuk autentikasi pengguna yang kuat ketika pengguna memintanya. Peran bank bergeser dari penerbit kredensial menjadi pihak pengandal terdaftar, dan pendaftaran adalah prasyarat hukum, bukan prasyarat teknis. Rekayasanya biasa saja. Konsekuensi tata kelola, tanggung gugat, dan pembuktian identitasnya tidak.</p>
 <p class="post-lead-heading"><strong>Poin-poin utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Penerimaan berlangsung atas syarat pengguna.</strong> Kewajiban ini terpicu oleh permintaan sukarela pengguna. Bank tidak berhak memilih nasabah mana yang boleh menyodorkan dompet, hanya berhak menentukan apakah dirinya siap saat hal itu terjadi.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Ini hukum yang sudah pasti, tidak seperti sebagian besar berkas 2026.** Regulation (EU) 2024/1183 sudah berlaku. Tanggal-tanggalnya terkunci dalam teks, bukan menggantung di trilog, sehingga ini salah satu dari sedikit program yang bisa direncanakan dengan keyakinan penuh.
 > - **Bank menjadi pihak pengandal.** Itu peran hukum yang terdefinisi, lengkap dengan kewajiban pendaftaran. Inilah rezim identitas pertama yang menuntut bank menyatakan secara resmi, kepada lembaga pendaftaran publik, apa yang hendak dimintanya dari nasabah.
-> - **Penerimaan bukan strategi autentikasi.** Kewajibannya adalah menerima presentasi dompet ketika pengguna menawarkannya. Apa yang dilakukan bank dengan jaminan yang dihasilkan — dan bagaimana bank menyelaraskannya dengan model risikonya sendiri — diserahkan kepada bank.
+> - **Penerimaan bukan strategi autentikasi.** Kewajibannya adalah menerima presentasi dompet ketika pengguna menawarkannya. Apa yang dilakukan bank dengan jaminan yang dihasilkan, dan bagaimana bank menyelaraskannya dengan model risikonya sendiri, diserahkan kepada bank.
 > - **Bagian sulitnya terjadi setelah kredensial terverifikasi.** Presentasi yang sah secara kriptografis memberi tahu Anda bahwa pemegangnya adalah orang yang dinyatakan negara. Ia tidak memberi tahu Anda apakah dia orang yang membuka rekening pada 2014.
 
 ## Dua Tanggal, Satu Jeda
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183 mengubah Regulasi eIDAS yang asli, Regulation (EU) No 
 
 Yang pertama jatuh pada Negara Anggota. Pada **24 Desember 2026**, masing-masing wajib menyediakan sekurang-kurangnya satu European Digital Identity Wallet bagi warga negara dan penduduknya. Itu kewajiban pasokan: negara, atau pihak yang ditunjuknya, menyediakan dompet tersebut, dan orang perseorangan tidak dipungut biaya.
 
-Yang kedua jatuh pada pihak pengandal. Pada **24 Desember 2027**, berdasarkan Article 5f, pihak pengandal berskala besar dan menengah yang secara hukum atau kontraktual wajib menggunakan autentikasi pengguna yang kuat untuk identifikasi — dan yang beroperasi di salah satu sektor terdaftar, termasuk perbankan dan jasa keuangan — wajib menerima dompet tersebut bila pengguna secara sukarela meminta memakainya.
+Yang kedua jatuh pada pihak pengandal. Pada **24 Desember 2027**, berdasarkan Article 5f, pihak pengandal berskala besar dan menengah yang secara hukum atau kontraktual wajib menggunakan autentikasi pengguna yang kuat untuk identifikasi (dan yang beroperasi di salah satu sektor terdaftar, termasuk perbankan dan jasa keuangan) wajib menerima dompet tersebut bila pengguna secara sukarela meminta memakainya.
 
 Jarak keduanya dua belas bulan, dan urutannya penting. Kredensial datang lebih dulu. Kewajiban menerimanya datang setahun kemudian.
 
-Sebagian besar rencana program yang saya lihat berlabuh pada tanggal 2027, yang merupakan pembacaan wajar atas tenggat kepatuhan sekaligus pembacaan buruk atas risiko sesungguhnya. Sejak Desember 2026, nasabah sebuah bank dapat memegang kredensial identitas digital terbitan negara yang belum bisa dikonsumsi bank itu. Pesaing yang mampu akan memanfaatkannya — untuk waktu pembukaan hubungan nasabah yang diukur dalam hitungan detik alih-alih hari, dan untuk perjalanan autentikasi ulang yang melewatkan unggahan dokumen sepenuhnya. Tenggatnya 2027. Paparan kompetitifnya dimulai pada 2026.
+Sebagian besar rencana program yang saya lihat berlabuh pada tanggal 2027, yang merupakan pembacaan wajar atas tenggat kepatuhan sekaligus pembacaan buruk atas risiko sesungguhnya. Sejak Desember 2026, nasabah sebuah bank dapat memegang kredensial identitas digital terbitan negara yang belum bisa dikonsumsi bank itu. Pesaing yang mampu akan memanfaatkannya: untuk waktu pembukaan hubungan nasabah yang diukur dalam hitungan detik alih-alih hari, dan untuk perjalanan autentikasi ulang yang melewatkan unggahan dokumen sepenuhnya. Tenggatnya 2027. Paparan kompetitifnya dimulai pada 2026.
 
 ## Pihak Pengandal Adalah Peran Hukum, Bukan Pola Integrasi
 
 Inilah ketentuan yang paling sering dilewati dalam pembacaan teknis, dan inilah yang waktu persiapannya paling panjang.
 
-Berdasarkan Article 5b, pihak yang bermaksud mengandalkan European Digital Identity Wallets wajib mendaftar di Negara Anggota tempatnya didirikan. Pendaftaran ini bukan pendaftaran di portal pengembang. Pendaftaran mengidentifikasi lembaganya, mencatat Negara Anggota tempat pendirian dan nomor registrasinya, dan — yang paling menentukan — mencakup tujuan penggunaan, termasuk atribut yang akan diminta pihak pengandal.
+Berdasarkan Article 5b, pihak yang bermaksud mengandalkan European Digital Identity Wallets wajib mendaftar di Negara Anggota tempatnya didirikan. Pendaftaran ini bukan pendaftaran di portal pengembang. Pendaftaran mengidentifikasi lembaganya, mencatat Negara Anggota tempat pendirian dan nomor registrasinya, dan, yang paling menentukan, mencakup tujuan penggunaan, termasuk atribut yang akan diminta pihak pengandal.
 
 Tiga konsekuensi mengikuti, dan tidak satu pun merupakan masalah rekayasa.
 
@@ -135,7 +135,7 @@ Tiga konsekuensi mengikuti, dan tidak satu pun merupakan masalah rekayasa.
 
 **Perubahan produk memperoleh ketergantungan pada pendaftaran.** Perjalanan nasabah baru yang memerlukan atribut di luar cakupan terdaftar bukan item sprint. Berapa pun lamanya waktu penyelesaian administratif di tiap Negara Anggota, jelas bukan hari yang sama.
 
-**Bank lintas yurisdiksi mendaftar di lebih dari satu tempat.** Lembaga yang didirikan di beberapa Negara Anggota berurusan dengan beberapa lembaga pendaftaran. Dompet ini dirancang lintas batas — dompet Jerman bekerja dengan pihak pengandal Prancis — tetapi kewajiban pendaftaran melekat pada tempat pendirian, dan struktur grup menentukan berapa banyak percakapan yang harus dijalani.
+**Bank lintas yurisdiksi mendaftar di lebih dari satu tempat.** Lembaga yang didirikan di beberapa Negara Anggota berurusan dengan beberapa lembaga pendaftaran. Dompet ini dirancang lintas batas, dompet Jerman bekerja dengan pihak pengandal Prancis, tetapi kewajiban pendaftaran melekat pada tempat pendirian, dan struktur grup menentukan berapa banyak percakapan yang harus dijalani.
 
 ### Tabel 1: Posisi bank sebelum dan sesudah
 
@@ -166,7 +166,7 @@ Presentasi dompet memberi jaminan kriptografis bahwa sekumpulan atribut diterbit
 
 Ia tidak memberi tahu Anda bahwa orang ini adalah nasabah yang membuka rekening tersebut.
 
-Untuk pembukaan hubungan nasabah, perbedaan itu tidak banyak berarti — dompet nyaris ideal, dan pembuktian identitas yang kini menuntut pemindaian dokumen, pemeriksaan keaslian wajah, serta tinjauan manual menyusut menjadi satu presentasi. Untuk basis nasabah lama, perbedaan itu sangat berarti. Mengikat identitas digital terbitan negara ke rekening yang dibuka pada 2014 dengan paspor yang sejak itu kedaluwarsa, atas nama yang mungkin sudah berubah, adalah persoalan penautan rekaman. Itu pekerjaan resolusi entitas yang sama yang terus ditemukan ulang oleh program open finance dan data nasabah, dan ia tidak menjadi lebih mudah hanya karena kredensial yang masuk unggul secara kriptografis.
+Untuk pembukaan hubungan nasabah, perbedaan itu tidak banyak berarti: dompet nyaris ideal, dan pembuktian identitas yang kini menuntut pemindaian dokumen, pemeriksaan keaslian wajah, serta tinjauan manual menyusut menjadi satu presentasi. Untuk basis nasabah lama, perbedaan itu sangat berarti. Mengikat identitas digital terbitan negara ke rekening yang dibuka pada 2014 dengan paspor yang sejak itu kedaluwarsa, atas nama yang mungkin sudah berubah, adalah persoalan penautan rekaman. Itu pekerjaan resolusi entitas yang sama yang terus ditemukan ulang oleh program open finance dan data nasabah, dan ia tidak menjadi lebih mudah hanya karena kredensial yang masuk unggul secara kriptografis.
 
 Lembaga yang memperlakukan integrasi dompet sebagai proyek kanal akan membangun alur presentasi yang berfungsi, lalu menemukan bahwa kegagalan yang menarik justru terletak pada tingkat kecocokan terhadap basis data induk nasabahnya sendiri. Pekerjaan itu berwaktu persiapan panjang dan tidak bergantung pada tindakan pelaksana mana pun. Ia bisa dimulai sekarang.
 
@@ -176,7 +176,7 @@ Lembaga yang memperlakukan integrasi dompet sebagai proyek kanal akan membangun 
 |---|---|---|
 | Pendaftaran pihak pengandal di tiap Negara Anggota tempat pendirian | Lembaga pendaftaran harus beroperasi | Tetapkan cakupan atribut yang akan Anda deklarasikan |
 | Verifikasi presentasi, penanganan daftar kepercayaan dan pencabutan | Ya, untuk pengujian ujung ke ujung | Pemilihan protokol dan desain layanan |
-| Mengikat identitas terverifikasi ke rekaman nasabah yang ada | Tidak | Ya — inilah tiang terpanjangnya |
+| Mengikat identitas terverifikasi ke rekaman nasabah yang ada | Tidak | Ya: inilah tiang terpanjangnya |
 | Menyelaraskan penerimaan dompet dengan kewajiban SCA | Tidak | Ya |
 | Tanggung gugat, penanganan insiden dan sengketa atas kredensial yang bukan Anda terbitkan | Tidak | Ya |
 | Tinjauan minimalisasi atribut atas perjalanan nasabah yang ada | Tidak | Ya |

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Flygbild över City of London i skymningen — symbol för den postkvantum-migration banker måste driva från NIST-standarder till inspekterbar kryptografisk kod"
+banner_alt: "Flygbild över City of London i skymningen: symbol för den postkvantum-migration banker måste driva från NIST-standarder till inspekterbar kryptografisk kod"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib gör bankernas postkvantum-migration till inspekterbar, minnessäker Rust — FIPS 203 ML-KEM, hybrida handskakningar och krypto-agila gränser."
+description: "KyberLib gör bankernas postkvantum-migration till inspekterbar, minnessäker Rust: FIPS 203 ML-KEM, hybrida handskakningar och krypto-agila gränser."
 format-detection: "telephone=no"
 hreflang: "sv"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib gör bankernas postkvantum-migration till inspekterbar, minnessäker Rust — FIPS 203 ML-KEM, hybrida handskakningar och krypto-agila gränser."
+item_description: "KyberLib gör bankernas postkvantum-migration till inspekterbar, minnessäker Rust: FIPS 203 ML-KEM, hybrida handskakningar och krypto-agila gränser."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib gör bankernas postkvantum-migration till inspekterbar, minnessäker Rust — FIPS 203 ML-KEM, hybrida handskakningar och krypto-agila gränser."
+twitter_description: "KyberLib gör bankernas postkvantum-migration till inspekterbar, minnessäker Rust: FIPS 203 ML-KEM, hybrida handskakningar och krypto-agila gränser."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotyp för Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib och bankernas postkvantum-migration 2026"
 twitter_url: "https://sebastienrousseau.com/sv/2026-06-12-kyberlib-och-bankernas-postkvantum-migration-2026"
-excerpt: "KyberLib förvandlar bankernas postkvantum-migration från policydokument till inspekterbar Rust — ML-KEM-nyckelinkapsling enligt FIPS 203, hybrida klassisk-plus-kvant-handskakningar, no_std-kompilering för HSM:er, krypto-agila abstraktionsgränser och de styrningsbevis som DORA artikel 5 nu kräver av styrelser."
+excerpt: "KyberLib förvandlar bankernas postkvantum-migration från policydokument till inspekterbar Rust: ML-KEM-nyckelinkapsling enligt FIPS 203, hybrida klassisk-plus-kvant-handskakningar, no_std-kompilering för HSM:er, krypto-agila abstraktionsgränser och de styrningsbevis som DORA artikel 5 nu kräver av styrelser."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Bankinfrastrukturen står 2026 inför ett systemhot med en känd slutpunkt: beräkningar i kvantskala kommer att knäcka det RSA- och ECC-nyckelutbyte som skyddar dagens transittrafik. Federala standarder och tillsynsdokument har höjt medvetenheten; det tekniska genomförandet förblir uppdelat i silor. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> är en ingenjörsritning med öppen källkod som flyttar postkvantum-berättelsen in i konkret, minnessäker Rust-kod — med NIST-standardiserad ML-KEM (FIPS 203) bakom krypto-agila abstraktionsgränser, så att institutioner kan uppgradera transportsäkerhet och nyckelinkapsling innan "Store Now, Decrypt Later"-attacker når deras arkiv.</p>
+<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Bankinfrastrukturen står 2026 inför ett systemhot med en känd slutpunkt: beräkningar i kvantskala kommer att knäcka det RSA- och ECC-nyckelutbyte som skyddar dagens transittrafik. Federala standarder och tillsynsdokument har höjt medvetenheten; det tekniska genomförandet förblir uppdelat i silor. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> är en ingenjörsritning med öppen källkod som flyttar postkvantum-berättelsen in i konkret, minnessäker Rust-kod: med NIST-standardiserad ML-KEM (FIPS 203) bakom krypto-agila abstraktionsgränser, så att institutioner kan uppgradera transportsäkerhet och nyckelinkapsling innan "Store Now, Decrypt Later"-attacker når deras arkiv.</p>
 <p class="post-lead-heading"><strong>Viktiga slutsatser</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Från policy till inspekterbar kod.</strong> KyberLib flyttar postkvantum-kryptografin från abstrakta strategiska färdplaner till konkreta, högpresterande och granskningsbara Rust-implementationer.</li>
-  <li><strong>Standardiserat FIPS 203 ML-KEM-utförande.</strong> Biblioteket implementerar ML-KEM — nyckeletableringsalgoritmen som fastställts i NIST FIPS 203 — och håller konformiteten i linje med globala tillsynsförväntningar.</li>
+  <li><strong>Standardiserat FIPS 203 ML-KEM-utförande.</strong> Biblioteket implementerar ML-KEM, nyckeletableringsalgoritmen som fastställts i NIST FIPS 203, och håller konformiteten i linje med globala tillsynsförväntningar.</li>
   <li><strong>Krypto-agilitet i grunddesignen.</strong> Stabila abstraktionsgränser låter bankapplikationer byta kryptografiska primitiver utan dyra och felbenägna omskrivningar av applikationerna.</li>
-  <li><strong>Minnessäkerhet driven av Rust.</strong> Ägarskapsregler vid kompilering utrotar de buffertöverskridanden och minnesläckor som plågar äldre C-baserade kryptobibliotek — utan att ge avkall på hastighet, tack vare kostnadsfria abstraktioner.</li>
+  <li><strong>Minnessäkerhet driven av Rust.</strong> Ägarskapsregler vid kompilering utrotar de buffertöverskridanden och minnesläckor som plågar äldre C-baserade kryptobibliotek: utan att ge avkall på hastighet, tack vare kostnadsfria abstraktioner.</li>
   <li><strong>Begränsning av styrelsens fiduciariska ansvar.</strong> Observerbara, testbara migrationsbevis ger styrelseledamöter det underlag om "rimliga åtgärder" som granskningar av personligt ansvar enligt DORA artikel 5 kräver.</li>
 </ul>
 <p class="post-lead-related"><strong>Relaterad läsning:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Standarder för kvantkryptografi 2026: PQC, QKD-säkerställning och migrationsarbetet banker inte kan skjuta upp</a>, <a href="/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/">DORA + AI-förordningens efterlevnadsstack</a>, <a href="/2026-05-20-cloud-native-banking-financial-institutions-2026/">Molnbaserad bankverksamhet</a>.</p>
@@ -110,23 +110,23 @@ Postkvantum-migrationen har upphört att vara en planeringsövning. 2026 är den
 > **Executive sammanfattning / viktiga slutsatser**
 >
 > - **Hotet är redan operativt.** Angripare bedriver "Store Now, Decrypt Later"-insamling i dag; datakonfidentialiteten fallerar retroaktivt den dag en kryptografiskt relevant kvantdator anländer.
-> - **Standarderna är fastställda.** NIST FIPS 203 (ML-KEM) och FIPS 204 (ML-DSA) ger revisionsutskotten ett tydligt, testbart riktmärke — försvaret "vi väntar på standarder" existerar inte längre.
+> - **Standarderna är fastställda.** NIST FIPS 203 (ML-KEM) och FIPS 204 (ML-DSA) ger revisionsutskotten ett tydligt, testbart riktmärke: försvaret "vi väntar på standarder" existerar inte längre.
 > - **KyberLib är ingenjörsritningen.** Minnessäker Rust, `no_std`-kompilering för HSM:er och smarta kort, samt hybrida handskakningsmönster som bevarar klassisk interoperabilitet.
-> - **Krypto-agilitet är det hållbara målet.** Stabila abstraktionsgränser låter primitiver bytas utan applikationsomskrivningar — lärdomen som överlever varje enskild algoritm.
+> - **Krypto-agilitet är det hållbara målet.** Stabila abstraktionsgränser låter primitiver bytas utan applikationsomskrivningar: lärdomen som överlever varje enskild algoritm.
 > - **Styrelserna bär ansvaret.** DORA artikel 5 lägger personligt ansvar på styrelseledamöterna; inspekterbar, observerbar migrationskod är beviset som uppfyller det.
 >
 ---
 
 ## Varför detta projekt med öppen källkod betyder något 2026
 
-I takt med att asymmetrisk kryptografi närmar sig obsolescens väntar hotet inte på att en kryptografiskt relevant kvantdator ska byggas. Angripare genomför **"Store Now, Decrypt Later" (SNDL)**-attacker redan nu — de samlar in krypterade transitströmmar med företagsbankstransaktioner, affärshemligheter och institutionell kommunikation i avsikt att dekryptera dem när kvantkapaciteten mognat. För en bank är varje klassisk handskakning på linjen i dag ett konfidentialitetsbrott med fördröjd detonationstidpunkt.
+I takt med att asymmetrisk kryptografi närmar sig obsolescens väntar hotet inte på att en kryptografiskt relevant kvantdator ska byggas. Angripare genomför **"Store Now, Decrypt Later" (SNDL)**-attacker redan nu: de samlar in krypterade transitströmmar med företagsbankstransaktioner, affärshemligheter och institutionell kommunikation i avsikt att dekryptera dem när kvantkapaciteten mognat. För en bank är varje klassisk handskakning på linjen i dag ett konfidentialitetsbrott med fördröjd detonationstidpunkt.
 
 Tillsynsmyndigheterna har svarat med konkreta skyldigheter:
 
-1. **DORA artikel 6 (IKT-riskhantering)** kräver att institutioner kartlägger, identifierar och åtgärdar sårbarheter i hela sin kryptografiska miljö — inklusive det asymmetriska nyckelutbyte som ligger begravt i mellanprogramvara ingen har inventerat.
+1. **DORA artikel 6 (IKT-riskhantering)** kräver att institutioner kartlägger, identifierar och åtgärdar sårbarheter i hela sin kryptografiska miljö: inklusive det asymmetriska nyckelutbyte som ligger begravt i mellanprogramvara ingen har inventerat.
 2. **NIST FIPS 203 och 204** etablerar de officiella postkvantum-standarderna för nyckelinkapsling (ML-KEM) och digitala signaturer (ML-DSA), vilket ger revisionsutskotten ett standardiserat riktmärke mot vilket migrationens framsteg mäts.
 
-Att genomföra denna migration utan att störa den löpande verksamheten kräver att man rör sig bortom policydokument till **inspekterbar kryptografisk infrastruktur med öppen källkod**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") levererar exakt det: ett minnessäkert Rust-bibliotek som följer FIPS 203 och förvandlar postkvantum-övergången till en mätbar, verifierbar ingenjörskedja — och flyttar samtalet om teknikinvesteringar mot en påtaglig avkastning på motståndskraft.
+Att genomföra denna migration utan att störa den löpande verksamheten kräver att man rör sig bortom policydokument till **inspekterbar kryptografisk infrastruktur med öppen källkod**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") levererar exakt det: ett minnessäkert Rust-bibliotek som följer FIPS 203 och förvandlar postkvantum-övergången till en mätbar, verifierbar ingenjörskedja, och flyttar samtalet om teknikinvesteringar mot en påtaglig avkastning på motståndskraft.
 
 ## Arkitekturlinsen
 
@@ -138,7 +138,7 @@ KyberLib sitter bakom stabila API-gränser och isolerar en banks centrala transa
 | **Språk** | Minnessäker Rust-implementation | Eliminerar de minneskorruptionssårbarheter (buffertöverskridanden, use-after-free) som är endemiska i C/C++ | Beroendespridning som komprometterar byggkedjans integritet |
 | **Abstraktion** | Stabila krypto-agila gränser | Applikationer byter algoritm bakom ett enhetligt gränssnitt i takt med att standarder utvecklas | Hårdkodade primitiver som tvingar fram manuella omskrivningar i varje framtida migration |
 | **Distribution** | Hybrida krypteringshandskakningar | Kombinerar postkvantum-KEM:er med klassiska algoritmer i ett dubbelinkapslat kuvert | Förlorad interoperabilitet med äldre system eller tyst konfigurationsdrift |
-| **Säkerställning** | SLSA Level 3-proveniens och inspekterbara tester | Garanterar kodens ursprung och proveniens; exempel kan granskas rad för rad | Säkerhetsteater — svartlådebibliotek vars implementationsfel dyker upp i produktion |
+| **Säkerställning** | SLSA Level 3-proveniens och inspekterbara tester | Garanterar kodens ursprung och proveniens; exempel kan granskas rad för rad | Säkerhetsteater: svartlådebibliotek vars implementationsfel dyker upp i produktion |
 
 ## Operativa signaler att följa
 
@@ -154,17 +154,17 @@ Att visa postkvantum-efterlevnad för styrelser och tillsynsmyndigheter innebär
 
 ## Varför Rust spelar roll för postkvantum-kryptografi
 
-Att implementera postkvantum-algoritmer som ML-KEM kräver komplexa, lågnivåmatematiska operationer på polynomringar. Historiskt innebar produktionshastighet handskriven C/C++ eller assembler — en stor attackyta för minneskorruption, i exakt den kod en bank har minst råd att få fel.
+Att implementera postkvantum-algoritmer som ML-KEM kräver komplexa, lågnivåmatematiska operationer på polynomringar. Historiskt innebar produktionshastighet handskriven C/C++ eller assembler: en stor attackyta för minneskorruption, i exakt den kod en bank har minst råd att få fel.
 
 Rust förändrar säkerhetspositionen i kryptografiskt ingenjörsarbete på tre konkreta sätt:
 
 1. **Minnessäkerhet vid kompilering.** Rusts ägarskapsmodell garanterar att buffertöverskridanden, dubbla friställningar och use-after-free-fel förhindras vid kompilering. Det är akut viktigt för postkvantum-bibliotek, där nyckelstorlekar och chiffertexter är avsevärt större än sina klassiska motsvarigheter.
 2. **Deterministiska, kostnadsfria abstraktioner.** Rust kompilerar till maskinkod utan skräpsamlare, så exekveringshastighet och minnesavtryck matchar eller överträffar C-baserade bibliotek med bibehållen säkerhet.
-3. **`no_std`-kompatibilitet.** KyberLib kompilerar utan Rusts standardbibliotek och kan därmed köras i begränsade bare-metal-miljöer — inklusive hårdvarusäkerhetsmoduler och smarta kort — vilket håller kryptografi av bankklass innanför fysiska säkerhetsgränser.
+3. **`no_std`-kompatibilitet.** KyberLib kompilerar utan Rusts standardbibliotek och kan därmed köras i begränsade bare-metal-miljöer, inklusive hårdvarusäkerhetsmoduler och smarta kort, vilket håller kryptografi av bankklass innanför fysiska säkerhetsgränser.
 
 ## Att designa en krypto-agil arkitektur
 
-Det klassiska felmönstret i kryptografiska migrationer är hårdkodning: algoritmspecifika antaganden inbäddade direkt i applikationslogiken, smärtsamt återupptäckta vid varje övergång. Det hållbara målet för 2026 är **krypto-agilitet** — ett abstraktionslager som behandlar algoritmer som utbytbara moduler bakom ett stabilt gränssnitt, så att nästa migration blir en konfigurationsändring i stället för en omskrivning av hela miljön.
+Det klassiska felmönstret i kryptografiska migrationer är hårdkodning: algoritmspecifika antaganden inbäddade direkt i applikationslogiken, smärtsamt återupptäckta vid varje övergång. Det hållbara målet för 2026 är **krypto-agilitet**: ett abstraktionslager som behandlar algoritmer som utbytbara moduler bakom ett stabilt gränssnitt, så att nästa migration blir en konfigurationsändring i stället för en omskrivning av hela miljön.
 
 Sekvensen nedan visar hur KyberLibs krypto-agila omslag koordinerar en hybrid (klassisk plus postkvantum) nyckelutbyteshandskakning:
 
@@ -213,7 +213,7 @@ Hybridkuvertet är den operativt viktiga detaljen. Tills postkvantum-primitivern
 
 Postkvantum-säkerhet är inte en krypteringsfråga för backoffice; det är en styrningsfråga för styrelserummet med personliga insatser. Ledande befattningshavare bör rama in migrationen genom fiduciariskt ansvar:
 
-- **DORA artikel 5 (styrning och organisation)** lägger det personliga ansvaret för IKT-säkerhet på styrelsen. Öppna, observerbara tester är det direkta bevis en granskning av personligt ansvar efterfrågar — "vi valde en inspekterbar FIPS 203-implementation och här är dess konformitetskörningar" är ett försvarbart svar; "vår leverantör försäkrade oss" är det inte.
+- **DORA artikel 5 (styrning och organisation)** lägger det personliga ansvaret för IKT-säkerhet på styrelsen. Öppna, observerbara tester är det direkta bevis en granskning av personligt ansvar efterfrågar: "vi valde en inspekterbar FIPS 203-implementation och här är dess konformitetskörningar" är ett försvarbart svar; "vår leverantör försäkrade oss" är det inte.
 - **Modellriskhantering (US Fed SR 11-7 / UK PRA SS1/23)** gäller kryptografiska omslagsarkitekturer i lika hög grad som prissättningsmodeller. Abstraktionslager bör genomgå MRM-validering, inklusive prestanda under extrema störningsscenarier.
 - **Operativt riskkapital under Basel III** belönar dokumenterad kontrollmognad. Testade hybrida handskakningar sänker institutionens långsiktiga operativa riskprofil, minskar kapitalpremien och frigör balansräkningskapacitet för aktiv treasury-användning.
 
@@ -225,7 +225,7 @@ G-SIB:er driver transaktionsmiljöer tyngda av äldre system, så deras bindande
 
 ### Transaktions- och företagsbanker
 
-Konfidentialitet över betalningsrails är själva affären. Eftersom KyberLib kompilerar till bare-metal-mål med `no_std` kan transaktionsbanker driftsätta postkvantum-handskakningar direkt i hårdvaran för betalningsroutning och likviditetshantering i nätverkskanten — inte bara i applikationsskiktet.
+Konfidentialitet över betalningsrails är själva affären. Eftersom KyberLib kompilerar till bare-metal-mål med `no_std` kan transaktionsbanker driftsätta postkvantum-handskakningar direkt i hårdvaran för betalningsroutning och likviditetshantering i nätverkskanten: inte bara i applikationsskiktet.
 
 ### Regionala och mindre banker
 

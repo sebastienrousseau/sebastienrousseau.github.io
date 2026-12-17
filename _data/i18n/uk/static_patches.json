@@ -1,5 +1,5 @@
 {
-  "_comment": "Ukrainian static_patches.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
+  "_comment": "Ukrainian static_patches.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /uk/ + UK slug map).",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Генеративний ШІ, мультимодальні LLM, голосові й мовленнєві моделі — і як вони перебудовують банківські операції, обслуговування клієнтів та інженерію продуктів у провідних інституціях.</p>"
+      "<p class=\"newsroom-excerpt\">Генеративний ШІ, мультимодальні LLM, голосові й мовленнєві моделі: і як вони перебудовують банківські операції, обслуговування клієнтів та інженерію продуктів у провідних інституціях.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,7 +162,7 @@
       ">Як повністю гомоморфне шифрування змінює безпеку даних у банківській справі та фінансових послугах, захищаючи конфіденційність від загроз квантової ери.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">Аналіз статті Apple MM1 про мультимодальні великі мовні моделі: архітектура, стратегії попереднього навчання та нові можливості.<"
     ],
     [
@@ -275,7 +275,7 @@
     ],
     [
       "Static Site Generator is a Rust-based static site generator built for performance, accessibility and SEO\\. Lightning-fast builds with first-class JSON-LD\\.",
-      "Static Site Generator — це генератор статичних сайтів на Rust, розроблений для продуктивності, доступності та SEO. Надшвидкі збірки з вбудованою підтримкою JSON-LD."
+      "Static Site Generator: це генератор статичних сайтів на Rust, розроблений для продуктивності, доступності та SEO. Надшвидкі збірки з вбудованою підтримкою JSON-LD."
     ],
     [
       "Website created with Static Site Generator \\(SSG\\)",

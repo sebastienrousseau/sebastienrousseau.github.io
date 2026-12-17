@@ -1,5 +1,5 @@
-title: "pain001 — automatización de archivos de pago ISO 20022"
-banner_alt: "Vista aérea de la ciudad al atardecer — simboliza la automatización de archivos de pago estructurados bajo ISO 20022 en redes de compensación globales"
+title: "pain001: automatización de archivos de pago ISO 20022"
+banner_alt: "Vista aérea de la ciudad al atardecer: simboliza la automatización de archivos de pago estructurados bajo ISO 20022 en redes de compensación globales"
 sector: "Código abierto · Tesorería corporativa · ISO 20022"
 role: "Autor y mantenedor"
 status: "En producción, mantenido activamente"
@@ -42,7 +42,7 @@ rigour:
   - metric: "Validadores incluidos"
     value: "Dígito de control IBAN, BIC y suma de verificación LEI (ISO 7064 Módulo 97-10)"
   - metric: "Licencia"
-    value: "Apache-2.0 / MIT — de uso libre, bifurcable y auditable"
+    value: "Apache-2.0 / MIT: de uso libre, bifurcable y auditable"
 
 validation:
   - "Citada en el documento técnico EPAA Quantum-Safe Payments (septiembre de 2025)"

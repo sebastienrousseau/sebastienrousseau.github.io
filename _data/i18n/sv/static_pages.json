@@ -1,73 +1,73 @@
 {
   "suite": {
-    "title": "Programsvit med företags-AI för bank och betalningar — Sebastien Rousseau",
+    "title": "Programsvit med företags-AI för bank och betalningar · Sebastien Rousseau",
     "subtitle": "Programsviten med företags-AI för bank och betalningar från Sebastien Rousseau.",
     "description": "Programsviten med företags-AI för bank och betalningar från Sebastien Rousseau. Utforska ISO 20022 MCP Suite: validerade verktyg för AI-agenter på din egen infrastruktur.",
     "keywords": "AI-bankprogramvara, betalningsprogramsvit, ISO 20022 MCP, MCP-server, AI-agenter bank"
   },
   "research": {
-    "title": "ISO 20022-forskning, vitböcker och tekniska analyser — Sebastien Rousseau",
+    "title": "ISO 20022-forskning, vitböcker och tekniska analyser · Sebastien Rousseau",
     "subtitle": "ISO 20022-forskning, vitböcker och tekniska analyser om AI i bankvärlden, betalningsinfrastruktur och postkvantkryptografi, av Sebastien Rousseau.",
     "description": "ISO 20022-forskning, vitböcker och tekniska analyser om AI i bankvärlden, betalningsinfrastruktur och postkvantkryptografi, av Sebastien Rousseau.",
     "keywords": "ISO 20022-forskning, vitböcker, tekniska analyser, AI-bankforskning, postkvantkryptografi"
   },
   "library": {
-    "title": "Utvecklarbibliotek: bankämnen, öppen källkod och spellistor — Sebastien Rousseau",
+    "title": "Utvecklarbibliotek: bankämnen, öppen källkod och spellistor · Sebastien Rousseau",
     "subtitle": "Sebastien Rousseaus utvecklarbibliotek: utvalda bankämnen, projekt med öppen källkod och videospellistor om bank-AI, ISO 20022-betalningar och postkvantsäkerhet.",
     "description": "Sebastien Rousseaus utvecklarbibliotek: utvalda bankämnen, projekt med öppen källkod och videospellistor om bank-AI, ISO 20022-betalningar och postkvantsäkerhet.",
     "keywords": "utvecklarbibliotek, bankämnen, spellistor, öppen källkod, ISO 20022"
   },
-  "_comment": "Swedish static-page metadata — DRAFT pending native review. Mirrors EN/FR/DE/AR static_pages.json shape.",
+  "_comment": "Swedish static-page metadata: DRAFT pending native review. Mirrors EN/FR/DE/AR static_pages.json shape.",
   "404": {
-    "title": "Sidan hittades inte — Sebastien Rousseau",
+    "title": "Sidan hittades inte · Sebastien Rousseau",
     "subtitle": "Tyvärr, denna sida finns inte.",
     "description": "Den begärda sidan kunde inte hittas. Återvänd till startsidan eller använd sökfunktionen.",
     "keywords": "404, sidan hittades inte"
   },
   "about": {
-    "title": "Om mig — Sebastien Rousseau",
+    "title": "Om mig · Sebastien Rousseau",
     "subtitle": "Att forma framtiden för bank och finansiella tjänster genom strategisk integration av artificiell intelligens, postkvantkryptografi och blockchainteknik.",
     "description": "Sebastien Rousseau, senior ledare inom betalningar och finansiella tjänster: tillämpad AI, migrering till ISO 20022, postkvantkryptografi och strukturell transformation av grossistbetalningar.",
     "keywords": "Sebastien Rousseau, biografi, bank, betalningar, AI, ISO 20022, postkvantkryptografi, HSBC, PayPal, Barclays"
   },
   "accessibility": {
-    "title": "Tillgänglighet — Sebastien Rousseau",
+    "title": "Tillgänglighet · Sebastien Rousseau",
     "subtitle": "Engagerade i digital tillgänglighet för personer med funktionsnedsättning.",
     "description": "Tillgänglighetsdeklaration: efterlevnad av WCAG 2.2 AA, inkluderande principer, återkoppling och kontaktuppgifter för att rapportera problem.",
     "keywords": "tillgänglighet, WCAG, efterlevnad, digital inkludering, granskning"
   },
   "contact": {
-    "title": "Kontakt — Sebastien Rousseau",
+    "title": "Kontakt · Sebastien Rousseau",
     "subtitle": "Har du en fråga eller behöver rådgivning? Skriv till mig.",
     "description": "Kontakta Sebastien Rousseau för rådgivning kring betaltransformation, migrering till ISO 20022 eller postkvantstrategi.",
     "keywords": "kontakt, rådgivning, betalningar, ISO 20022, postkvantkryptografi"
   },
   "made-with-static-site-generator": {
-    "title": "Gjord med Static Site Generator — Sebastien Rousseau",
+    "title": "Gjord med Static Site Generator · Sebastien Rousseau",
     "subtitle": "Upptäck hur du använder nästa generations statiska sajtgenerator.",
     "description": "Den här sajten genereras med Static Site Generator, en blixtsnabb statisk sajtgenerator skriven i Rust.",
     "keywords": "Static Site Generator, statisk sajtgenerator, Rust, prestanda"
   },
   "offline": {
-    "title": "Offline — Sebastien Rousseau",
+    "title": "Offline · Sebastien Rousseau",
     "subtitle": "Kontrollera din anslutning och försök igen.",
     "description": "Du är offline. Anslut igen för att komma åt innehållet.",
     "keywords": "offline, PWA"
   },
   "papers": {
-    "title": "Publikationer — Sebastien Rousseau",
+    "title": "Publikationer · Sebastien Rousseau",
     "subtitle": "Branschvita böcker och tillämpad forskning för seniora beslutsfattare inom betalningar och säkerhet.",
     "description": "Artiklar, rapporter och publikationer av Sebastien Rousseau om AI, ISO 20022-betalningar och postkvantkryptografi.",
     "keywords": "publikationer, artiklar, rapporter, forskning, ISO 20022, AI, postkvantkryptografi"
   },
   "playlists": {
-    "title": "39 spellistor för fokus och deep work — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazzfunk, boom bap, French touch, deep house och västafrikanska rytmer — över 1 700 låtar i 39 spellistor, gratis på Spotify och Apple Music.",
+    "title": "39 spellistor för fokus och deep work · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazzfunk, boom bap, French touch, deep house och västafrikanska rytmer: över 1 700 låtar i 39 spellistor, gratis på Spotify och Apple Music.",
     "description": "39 handbyggda spellistor för fokus och deep work: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi och afrobeat. Över 1 700 låtar, gratis på Spotify och Apple Music.",
     "keywords": "fokusspellistor, musik för deep work, spellistor för arbete, spellistor för plugg, neo soul spellista, nu jazz spellista, jazzfunk spellista, boom bap spellista, jazz rap spellista, French touch spellista, deep house spellista, lo-fi beats för plugg, afrobeat spellista, disco house spellista, downtempo spellista, trip-hop spellista, Spotify-spellistor, Apple Music-spellistor, kurerade spellistor, musik för programmering"
   },
   "privacy": {
-    "title": "Integritetspolicy — Sebastien Rousseau",
+    "title": "Integritetspolicy · Sebastien Rousseau",
     "subtitle": "Din integritet är viktig för oss.",
     "description": "Vilka personuppgifter den här webbplatsen behandlar, varför, vem som behandlar dem åt oss, hur länge de sparas och dina rättigheter enligt UK GDPR, inklusive rätten att klaga hos ICO.",
     "keywords": "integritetspolicy, UK GDPR, PECR, kontaktformulär, Formspree, reCAPTCHA, anonyma räkningar, cookies, lokal lagring, rättigheter, Information Commissioner's Office"
@@ -79,25 +79,25 @@
     "keywords": "öppen källkod, Python, Rust, betalningar, ISO 20022, postkvantkryptografi"
   },
   "tags": {
-    "title": "Taggar — Sebastien Rousseau",
+    "title": "Taggar · Sebastien Rousseau",
     "subtitle": "Bläddra i sajten efter ämne: AI, betalningar, postkvantkryptografi, öppen källkod.",
     "description": "Bläddra i artiklar efter tagg: AI, ISO 20022, blockchain, postkvantkryptografi och mer.",
     "keywords": "taggar, ämnen, bläddra"
   },
   "terms": {
-    "title": "Användarvillkor — Sebastien Rousseau",
+    "title": "Användarvillkor · Sebastien Rousseau",
     "subtitle": "Allmänna villkor för användning av sajten.",
     "description": "Allmänna villkor för användning av sebastienrousseau.com: innehållslicens, restriktioner, varumärken och jurisdiktion.",
     "keywords": "villkor, juridiskt, licens, copyright"
   },
   "thanks": {
-    "title": "Tack — Sebastien Rousseau",
+    "title": "Tack · Sebastien Rousseau",
     "subtitle": "Tack för att du kontaktade mig!",
     "description": "Tack för ditt meddelande. Jag återkommer snart.",
     "keywords": "tack"
   },
   "topics": {
-    "title": "Ämnen — Sebastien Rousseau",
+    "title": "Ämnen · Sebastien Rousseau",
     "subtitle": "Artiklar om AI, postkvantkryptografi, ISO 20022 och framtidens betalningar.",
     "description": "Utforska analyser efter ämne: tillämpad AI, ISO 20022-betalningar, postkvantkryptografi och transformationen av grossistbetalningar.",
     "keywords": "ämnen, tema, AI, betalningar, ISO 20022, postkvantkryptografi"

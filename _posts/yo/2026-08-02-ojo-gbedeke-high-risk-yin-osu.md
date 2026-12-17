@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Ọjọ́ Gbèdéke High-Risk Yín Ti Ṣí Sí Oṣù Kejìlá 2027. Ti Chatbot Yín Kò Ṣí.
 
-**Ní ọjọ́ mẹ́sàn-án sẹ́yìn, AI omnibus bẹ̀rẹ̀ sí ní ipa ó sì dá oṣù mẹ́rìndínlógún padà fún àwọn báńkì.** Àwọn high-risk obligations fún àwọn ètò Annex III — àwọn tí ó bo ìdánwò agbára-gbèsè àti ìtọ́ka owó ìdánilójú, àwọn ìpèsè tí a kọ́ gbogbo ètò AI báńkì yí ká — ti ṣí láti òní sí 2 Oṣù Kejìlá 2027. Àwọn ètò tí a fi sínú àwọn ọjà tí a ń ṣàkóso lábẹ́ Annex I ti ṣí sí 2 Oṣù Kẹjọ 2028. Ìtura gidi ni ìyẹn ní apá tí ó ṣe olówó jù nínú fáìlì náà. Ó sì tún jẹ́ irú ìròyìn rere tí ó lewu jù, nítorí ìsúnsíwájú tí a kéde nínú ìpínrọ̀ kan ni a ń kà gẹ́gẹ́ bí ìsúnsíwájú ohun gbogbo. Article 50 kò ṣí. Àwọn transparency obligations rẹ̀ ń ṣiṣẹ́ láti òní, wọn kò sì bọ́ sórí credit engine. Wọ́n bọ́ sórí chatbot nínú ohun-èlò alágbèéká, sórí lẹ́tà tí AI kọ, àti sórí ohùn àtọwọ́dá nínú ilé-iṣẹ́ ìbánisọ̀rọ̀.
+**Ní ọjọ́ mẹ́sàn-án sẹ́yìn, AI omnibus bẹ̀rẹ̀ sí ní ipa ó sì dá oṣù mẹ́rìndínlógún padà fún àwọn báńkì.** Àwọn high-risk obligations fún àwọn ètò Annex III (àwọn tí ó bo ìdánwò agbára-gbèsè àti ìtọ́ka owó ìdánilójú, àwọn ìpèsè tí a kọ́ gbogbo ètò AI báńkì yí ká) ti ṣí láti òní sí 2 Oṣù Kejìlá 2027. Àwọn ètò tí a fi sínú àwọn ọjà tí a ń ṣàkóso lábẹ́ Annex I ti ṣí sí 2 Oṣù Kẹjọ 2028. Ìtura gidi ni ìyẹn ní apá tí ó ṣe olówó jù nínú fáìlì náà. Ó sì tún jẹ́ irú ìròyìn rere tí ó lewu jù, nítorí ìsúnsíwájú tí a kéde nínú ìpínrọ̀ kan ni a ń kà gẹ́gẹ́ bí ìsúnsíwájú ohun gbogbo. Article 50 kò ṣí. Àwọn transparency obligations rẹ̀ ń ṣiṣẹ́ láti òní, wọn kò sì bọ́ sórí credit engine. Wọ́n bọ́ sórí chatbot nínú ohun-èlò alágbèéká, sórí lẹ́tà tí AI kọ, àti sórí ohùn àtọwọ́dá nínú ilé-iṣẹ́ ìbánisọ̀rọ̀.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Ìtura náà jẹ́ gidi ó sì há.** Oṣù mẹ́rìndínlógún lórí Annex III yí ètò ọrọ̀-ajé ètò náà padà ní pàtàkì. Ó kan iṣẹ́ ìsọ̀rí high-risk, kì í ṣe transparency.
 > - **Òní jẹ́ ọjọ́ ìbámu tí ó ń ṣiṣẹ́.** Article 50 ń ṣiṣẹ́ láti 2 Oṣù Kẹjọ 2026. Ọ̀rọ̀ náà kò pèsè àkókò àánú fún àwọn ètò tí a mú wá sí ọjà lẹ́yìn àdéhùn omnibus.
 > - **Ìpèsè ìyípadà náà há ju bí ó ṣe ń dún lọ.** Àwọn ètò generative tí ó ti wà ní ọjà ṣáájú àdéhùn omnibus ní àkókò dé 2 Oṣù Kejìlá 2026 fún ojúṣe machine-readable marking. Àwọn ìfilọ́lẹ̀ tuntun kò jogún èyí.
-> - **Ìṣòro ọ̀nà ni èyí tí ó wọ àmì model risk.** Ó fẹ́rẹ̀ẹ́ jẹ́ pé gbogbo ojú tí ó kàn jẹ́ ti dígítà, títà tàbí ilé-iṣẹ́ ìbánisọ̀rọ̀ — àwọn ẹ̀ka tí kò ní ìjókòó nínú ìgbìmọ̀ ìdarí AI Act.
+> - **Ìṣòro ọ̀nà ni èyí tí ó wọ àmì model risk.** Ó fẹ́rẹ̀ẹ́ jẹ́ pé gbogbo ojú tí ó kàn jẹ́ ti dígítà, títà tàbí ilé-iṣẹ́ ìbánisọ̀rọ̀: àwọn ẹ̀ka tí kò ní ìjókòó nínú ìgbìmọ̀ ìdarí AI Act.
 
 ## Ohun tí ó ṣí àti ohun tí kò ṣí
 
 Pípé jẹ́ pàtàkì níbí ju ti àtẹ̀yìnwá lọ, nítorí àkọlé àti ọ̀rọ̀ tí ń ṣiṣẹ́ pínyà.
 
-AI Act fúnra rẹ̀ ni Regulation (EU) 2024/1689. Ìdìpọ̀ ìrọ̀rùn tí a mọ̀ sí AI omnibus ni a dábàá ní Oṣù Kọkànlá 2025, ó dé àdéhùn òṣèlú ní Oṣù Karùn-ún 2026, ó sì bẹ̀rẹ̀ sí ní ipa ní 27 Oṣù Keje 2026 — ọjọ́ mẹ́sàn-án ṣáájú ọjọ́ tí àpilẹ̀kọ yìí gbé.
+AI Act fúnra rẹ̀ ni Regulation (EU) 2024/1689. Ìdìpọ̀ ìrọ̀rùn tí a mọ̀ sí AI omnibus ni a dábàá ní Oṣù Kọkànlá 2025, ó dé àdéhùn òṣèlú ní Oṣù Karùn-ún 2026, ó sì bẹ̀rẹ̀ sí ní ipa ní 27 Oṣù Keje 2026: ọjọ́ mẹ́sàn-án ṣáájú ọjọ́ tí àpilẹ̀kọ yìí gbé.
 
 Ohun tí ó sún síwájú:
 
 - **Àwọn high-risk obligations ti Annex III** ń lọ sí **2 Oṣù Kejìlá 2027**. Èyí ni ìdìpọ̀ tí ó ní ìdánwò agbára-gbèsè àti credit scoring ti àwọn ènìyàn àdáyébá, àti ìdánwò ewu àti ìtọ́ka owó nínú ìdánilójú ẹ̀mí àti ìlera. Fún ọ̀pọ̀ báńkì, èyí ni gbogbo ètò náà.
-- **High-risk ti Annex I** — àwọn ètò tí a fi sínú àwọn ọjà tí òfin ọjà EU ti bò gẹ́gẹ́ bí ohun èlò ààbò — ń lọ sí **2 Oṣù Kẹjọ 2028**.
+- **High-risk ti Annex I**, àwọn ètò tí a fi sínú àwọn ọjà tí òfin ọjà EU ti bò gẹ́gẹ́ bí ohun èlò ààbò, ń lọ sí **2 Oṣù Kẹjọ 2028**.
 
 Ohun tí kò sún síwájú:
 
 - **Àwọn transparency obligations ti Article 50** ń ṣiṣẹ́ láti **2 Oṣù Kẹjọ 2026**.
 
-Àlàfo láàrin òtítọ́ méjì yẹn ni gbogbo àkòrí ọ̀rọ̀ yìí. Báńkì tí ó lo oṣù méjìdínlógún ní kíkọ́ conformity assessment, àkọsílẹ̀ ìmọ̀-ẹ̀rọ àti agbára ìforúkọsílẹ̀ fún àwòṣe scoring ṣẹ̀ṣẹ̀ gba oṣù mẹ́rìndínlógún àyè fún iṣẹ́ yẹn. Báńkì kan náà ó ṣeéṣe kí ó ní assistant tí ó dojú kọ oníbàárà nínú ohun-èlò alágbèéká rẹ̀ tí ó gba ojúṣe òfin lónìí — lábẹ́ olùdarí mìíràn, tí a ń fi owó ìnáwó mìíràn ṣe, tí kò sì sí rárá nínú ètò ìlànà AI Act.
+Àlàfo láàrin òtítọ́ méjì yẹn ni gbogbo àkòrí ọ̀rọ̀ yìí. Báńkì tí ó lo oṣù méjìdínlógún ní kíkọ́ conformity assessment, àkọsílẹ̀ ìmọ̀-ẹ̀rọ àti agbára ìforúkọsílẹ̀ fún àwòṣe scoring ṣẹ̀ṣẹ̀ gba oṣù mẹ́rìndínlógún àyè fún iṣẹ́ yẹn. Báńkì kan náà ó ṣeéṣe kí ó ní assistant tí ó dojú kọ oníbàárà nínú ohun-èlò alágbèéká rẹ̀ tí ó gba ojúṣe òfin lónìí: lábẹ́ olùdarí mìíràn, tí a ń fi owó ìnáwó mìíràn ṣe, tí kò sì sí rárá nínú ètò ìlànà AI Act.
 
 Ọ̀nà ìkùnà náà kì í ṣe ìtakò. Àtẹ ètò-àjọ ni.
 
@@ -138,7 +138,7 @@ Article 50 kúrú, ó sì tọ́ sí láti sọ ní pàtó ohun tí ó ń béèr
 
 **Emotion recognition àti biometric categorisation.** Àwọn deployer gbọ́dọ̀ sọ fún àwọn ènìyàn tí ètò náà kàn. Sentiment analytics nínú ilé-iṣẹ́ ìbánisọ̀rọ̀ ni olùdíje tí ó hàn jùlọ, wọ́n sì sábà máa ń rà á gẹ́gẹ́ bí ohun èlò ìdánilójú ìdára dípò ètò AI.
 
-**Deepfakes àti àkọsílẹ̀ ìdàníyàn gbogbogbò.** Àwọn deployer tí ń ṣẹ̀dá tàbí yí àwòrán, ohùn tàbí fídíò tí ó jẹ́ deepfake padà gbọ́dọ̀ fi hàn. Àkọsílẹ̀ tí a tẹ̀ jáde láti fi ìmọ̀ fún àwùjọ lórí ọ̀ràn ìdàníyàn gbogbogbò náà gbé ojúṣe ìfihàn — ó sì dé inú ìbánisọ̀rọ̀ ilé-iṣẹ́ àti ìtẹ̀jáde ìwádìí jinlẹ̀ ju bí ọ̀pọ̀ báńkì ṣe rò lọ.
+**Deepfakes àti àkọsílẹ̀ ìdàníyàn gbogbogbò.** Àwọn deployer tí ń ṣẹ̀dá tàbí yí àwòrán, ohùn tàbí fídíò tí ó jẹ́ deepfake padà gbọ́dọ̀ fi hàn. Àkọsílẹ̀ tí a tẹ̀ jáde láti fi ìmọ̀ fún àwùjọ lórí ọ̀ràn ìdàníyàn gbogbogbò náà gbé ojúṣe ìfihàn: ó sì dé inú ìbánisọ̀rọ̀ ilé-iṣẹ́ àti ìtẹ̀jáde ìwádìí jinlẹ̀ ju bí ọ̀pọ̀ báńkì ṣe rò lọ.
 
 ### Tábìlì 1: Ibi tí ojúṣe kọ̀ọ̀kan bọ́ sí ní tòótọ́
 
@@ -148,7 +148,7 @@ Article 50 kúrú, ó sì tọ́ sí láti sọ ní pàtó ohun tí ó ń béèr
 | Machine-readable marking | Àkóónú títà, ìwé tí AI kọ | Títà, iṣẹ́ ojoojúmọ́ | Ó fẹ́rẹ̀ẹ́ jẹ́ láéláé |
 | Ìkéde emotion recognition | Sentiment analytics ilé-iṣẹ́ ìbánisọ̀rọ̀ | Iṣẹ́ oníbàárà | Rárá |
 | Deepfakes àti àkọsílẹ̀ ìdàníyàn gbogbogbò | Ìbánisọ̀rọ̀ ilé-iṣẹ́, ìwádìí | Ìbánisọ̀rọ̀ | Rárá |
-| Ìbámu high-risk (a sún síwájú) | Credit scoring, ìtọ́ka owó ìdánilójú | Model risk | Bẹ́ẹ̀ ni — ó sì ṣẹ̀ṣẹ̀ ṣí |
+| Ìbámu high-risk (a sún síwájú) | Credit scoring, ìtọ́ka owó ìdánilójú | Model risk | Bẹ́ẹ̀ ni: ó sì ṣẹ̀ṣẹ̀ ṣí |
 
 Àpẹẹrẹ tí ó wà ní ọwọ́ ọ̀tún ni ohun tí a rí. Ojúṣe kan ṣoṣo tí ó wà láàyè lónìí ni èyí tí kò sí ẹni tí a yàn sí.
 
@@ -156,11 +156,11 @@ Article 50 kúrú, ó sì tọ́ sí láti sọ ní pàtó ohun tí ó ń béèr
 
 Nínú ojúṣe mẹ́rin náà, ìbéèrè fífi-àmì ni ó jẹ́ ètò iṣẹ́-ẹ̀rọ dípò àyípadà ọ̀rọ̀.
 
-Àkọlé tí a lè rí «a ṣẹ̀dá rẹ̀ pẹ̀lú AI» jẹ́ ìgbésẹ̀ tí ó bọ́gbọ́n mu kò sì tẹ́ ojúṣe tí a gbé ka orí agbára kíkà ẹ̀rọ lọ́rùn. Ète ìbéèrè náà ni pé kí ètò tí ó wà ní ìsàlẹ̀ — pẹpẹ, atẹ̀wé, ohun èlò ìjẹ́rìí — lè pinnu orísun láìjẹ́ pé ènìyàn ka ojú-ìwé náà. Watermarking, metadata tí a fi sínú, provenance cryptography àti fingerprinting gbogbo wọn jẹ́ ọ̀nà tí a dárúkọ, wọ́n sì hùwà lọ́tọ̀ọ̀tọ̀ nínú àwọn ipò tí àkóónú bá pàdé ní tòótọ́: àtúnkọ̀wé, gígé, ìyàwòrán ojú-ìwé, ìyípadà ọ̀nà, àti kíkọjá àwọn pẹpẹ ẹnìkẹta tí ń mú metadata kúrò gẹ́gẹ́ bí ìlànà.
+Àkọlé tí a lè rí «a ṣẹ̀dá rẹ̀ pẹ̀lú AI» jẹ́ ìgbésẹ̀ tí ó bọ́gbọ́n mu kò sì tẹ́ ojúṣe tí a gbé ka orí agbára kíkà ẹ̀rọ lọ́rùn. Ète ìbéèrè náà ni pé kí ètò tí ó wà ní ìsàlẹ̀ (pẹpẹ, atẹ̀wé, ohun èlò ìjẹ́rìí) lè pinnu orísun láìjẹ́ pé ènìyàn ka ojú-ìwé náà. Watermarking, metadata tí a fi sínú, provenance cryptography àti fingerprinting gbogbo wọn jẹ́ ọ̀nà tí a dárúkọ, wọ́n sì hùwà lọ́tọ̀ọ̀tọ̀ nínú àwọn ipò tí àkóónú bá pàdé ní tòótọ́: àtúnkọ̀wé, gígé, ìyàwòrán ojú-ìwé, ìyípadà ọ̀nà, àti kíkọjá àwọn pẹpẹ ẹnìkẹta tí ń mú metadata kúrò gẹ́gẹ́ bí ìlànà.
 
 Ìyẹn gbé ìbéèrè mẹ́ta wá fún báńkì, kò sì sí ọ̀kan nínú wọn tí ó jẹ́ ti òfin.
 
-Àwọn ẹ̀wọ̀n àkóónú wo ni ó ń ṣẹ̀dá ohun jáde àtọwọ́dá rárá — títí kan àwọn tí ó jáde lóde ìṣàkóso, bí ìwé oníbàárà tí AI kọ àti ṣíṣẹ̀dá àwòrán títà. Ọ̀nà fífi-àmì wo ni ó là ọ̀nà ìpínkiri tí ẹ̀wọ̀n kọ̀ọ̀kan ń lò já. Àti bóyá àwọn ohun èlò inú àkójọpọ̀ náà ń ti í lẹ́yìn, nítorí ojúṣe fífi-àmì lágbára gẹ́gẹ́ bí ètò tí ó lágbára jù lọ nínú ẹ̀wọ̀n tí ó fọwọ́ kan dúkìá náà lẹ́yìn tí a ti ṣẹ̀dá rẹ̀.
+Àwọn ẹ̀wọ̀n àkóónú wo ni ó ń ṣẹ̀dá ohun jáde àtọwọ́dá rárá: títí kan àwọn tí ó jáde lóde ìṣàkóso, bí ìwé oníbàárà tí AI kọ àti ṣíṣẹ̀dá àwòrán títà. Ọ̀nà fífi-àmì wo ni ó là ọ̀nà ìpínkiri tí ẹ̀wọ̀n kọ̀ọ̀kan ń lò já. Àti bóyá àwọn ohun èlò inú àkójọpọ̀ náà ń ti í lẹ́yìn, nítorí ojúṣe fífi-àmì lágbára gẹ́gẹ́ bí ètò tí ó lágbára jù lọ nínú ẹ̀wọ̀n tí ó fọwọ́ kan dúkìá náà lẹ́yìn tí a ti ṣẹ̀dá rẹ̀.
 
 Ìpèsè ìyípadà kan wà tí ó tọ́ sí láti kà ní ìṣọ́ra dípò ní ìrètí. Àwọn ètò generative tí ó ti wà ní ọjà ṣáájú àdéhùn omnibus ti Oṣù Karùn-ún 2026 ní àkókò dé **2 Oṣù Kejìlá 2026** láti tẹ́ ojúṣe machine-readable marking ti Article 50(2) lọ́rùn. Fún ìfilọ́lẹ̀ tí ó ti wà, ìsinmi gidi ni. Kì í ṣe àkókò àánú gbogbogbò, kò sì dé ohun tí báńkì yóò gbé kalẹ̀ ní oṣù tí ń bọ̀.
 
@@ -168,13 +168,13 @@ Nínú ojúṣe mẹ́rin náà, ìbéèrè fífi-àmì ni ó jẹ́ ètò iṣ�
 
 Àwọn ojúṣe pín gẹ́gẹ́ bí ipa, ìpín yẹn sì ni ibi tí àwọn èrò rírà sábà máa ń kùnà.
 
-Ní gbogbogbò, fífi àmì sí ohun jáde àtọwọ́dá ní ibi ìṣẹ̀dá rẹ̀ bọ́ sórí **provider** — ẹgbẹ́ tí ń ṣẹ̀dá ètò náà tí ó sì mú un wá sí ọjà. Fífi hàn fún àwọn ènìyàn tí ó kàn sábà máa ń bọ́ sórí **deployer** — báńkì tí ń lo ètò náà lábẹ́ àṣẹ tirẹ̀. Báńkì tí ó gba ìwé-àṣẹ conversational assistant jẹ́ deployer. Ó tún lè di provider bí ó bá fi orúkọ rẹ̀ sí ètò náà tàbí bí ó bá yí i padà ní pàtàkì, ìyẹn sì ni ohun tí ń ṣẹlẹ̀ gan-an nígbà tí ilé-iṣẹ́ bá fi assistant tí ó ní àmì-ìdánimọ̀ tirẹ̀ bo foundation model.
+Ní gbogbogbò, fífi àmì sí ohun jáde àtọwọ́dá ní ibi ìṣẹ̀dá rẹ̀ bọ́ sórí **provider**: ẹgbẹ́ tí ń ṣẹ̀dá ètò náà tí ó sì mú un wá sí ọjà. Fífi hàn fún àwọn ènìyàn tí ó kàn sábà máa ń bọ́ sórí **deployer**: báńkì tí ń lo ètò náà lábẹ́ àṣẹ tirẹ̀. Báńkì tí ó gba ìwé-àṣẹ conversational assistant jẹ́ deployer. Ó tún lè di provider bí ó bá fi orúkọ rẹ̀ sí ètò náà tàbí bí ó bá yí i padà ní pàtàkì, ìyẹn sì ni ohun tí ń ṣẹlẹ̀ gan-an nígbà tí ilé-iṣẹ́ bá fi assistant tí ó ní àmì-ìdánimọ̀ tirẹ̀ bo foundation model.
 
 Àbájáde méjì ló tẹ̀lé e.
 
 Ìjẹ́rìí olùtajà kò mú ojúṣe deployer kúrò. «Pẹpẹ wa bá AI Act mu» jẹ́ ọ̀rọ̀ nípa ojúṣe olùtajà, kì í ṣe nípa ìfihàn tí báńkì ń ṣe fún àwọn oníbàárà rẹ̀ nínú ojú-ìwé tirẹ̀.
 
-Àti pé white-labelling lè gbé báńkì kọjá ìlà náà. Bí ilé-iṣẹ́ ṣe ń mú ètò ẹnìkẹta di tirẹ̀ jinlẹ̀ tó — orúkọ, ohùn, ìtúnṣe kékeré — bẹ́ẹ̀ ni ó ṣe ń ṣeéṣe kí ó máa ru àwọn ojúṣe provider tí kò tíì ṣe àdéhùn lórí wọn rí.
+Àti pé white-labelling lè gbé báńkì kọjá ìlà náà. Bí ilé-iṣẹ́ ṣe ń mú ètò ẹnìkẹta di tirẹ̀ jinlẹ̀ tó (orúkọ, ohùn, ìtúnṣe kékeré) bẹ́ẹ̀ ni ó ṣe ń ṣeéṣe kí ó máa ru àwọn ojúṣe provider tí kò tíì ṣe àdéhùn lórí wọn rí.
 
 ### Tábìlì 2: Ohun tí ó gbọ́dọ̀ dájú ṣáájú ìtújáde tí ń bọ̀
 
@@ -199,7 +199,7 @@ Nọ́mbà yẹn tọ́ sí kíkà lẹ́gbẹ̀ẹ́ ìsapá tí a nílò. Sís
 
 1. **Ẹ ṣe àkọsílẹ̀ àwọn ojú, kì í ṣe àwọn àwòṣe.** Ẹ bi gbogbo ẹ̀ka tí ó dojú kọ oníbàárà pé AI wo ni ó ń fọwọ́ kan oníbàárà. Ìwé-ìforúkọsílẹ̀ AI Act tí model risk kọ́ kò ní ní ohun tí ń ṣẹ̀dá àwòrán títà tàbí assistant kíkọ ní ilé-iṣẹ́ ìbánisọ̀rọ̀.
 2. **Ẹ ṣe ìsọ̀rí provider sí deployer fún ètò kọ̀ọ̀kan.** Ẹ ṣe é fún ètò kọ̀ọ̀kan kì í ṣe fún olùtajà kọ̀ọ̀kan, nítorí olùtajà kan náà lè fi yín sílẹ̀ ní ipa ọ̀tọ̀ọ̀tọ̀ gẹ́gẹ́ bí ìwọ̀n tí ẹ ti fi àmì-ìdánimọ̀ àti ìtúnṣe sí ohun tí ó tà fún yín.
-3. **Ẹ dán an wò bóyá àmì yín là á já.** Ẹ gbé dúkìá tí a fi àmì sí kọjá ọ̀nà ìpínkiri gidi — CMS, pẹpẹ ìmẹ́lì, ọ̀nà àjọlò — kí ẹ sì yẹ̀ ẹ́ wò bóyá àmì provenance ṣì wà níbẹ̀ ní ìparí. Ọ̀pọ̀ metadata kì í là ìrìnàjò yẹn já.
+3. **Ẹ dán an wò bóyá àmì yín là á já.** Ẹ gbé dúkìá tí a fi àmì sí kọjá ọ̀nà ìpínkiri gidi (CMS, pẹpẹ ìmẹ́lì, ọ̀nà àjọlò) kí ẹ sì yẹ̀ ẹ́ wò bóyá àmì provenance ṣì wà níbẹ̀ ní ìparí. Ọ̀pọ̀ metadata kì í là ìrìnàjò yẹn já.
 4. **Ẹ yan olùdarí fún ẹnu-ọ̀nà ìtújáde.** Ìbámu Article 50 jẹ́ ànímọ́ ọ̀nà kan fún ìtújáde kọ̀ọ̀kan, kì í ṣe ìwé-ẹ̀rí ẹ̀ẹ̀kan ṣoṣo. Láìsí olùfọwọ́sí tí a dárúkọ, yóò padà sẹ́yìn ní ìgbà àkọ́kọ́ tí ẹgbẹ́ kan bá tú jáde lábẹ́ ìtẹ̀mọ́lẹ̀ àkókò.
 5. **Ẹ jẹ́ kí ètò tí a sún síwájú wà ní ìmúra.** Oṣù mẹ́rìndínlógún kì í ṣe ìfagilé. Àwọn ẹgbẹ́ tí a tú ká ní Oṣù Kẹjọ 2026 ni a ó tún kọ́ ní iye owó tí ó ga jù ní 2027, iṣẹ́ ìsọ̀rí tí ó ń pinnu bóyá ètò kan wà nínú Annex III rárá kò sì rọrùn rárá.
 
@@ -211,19 +211,19 @@ Nọ́mbà yẹn tọ́ sí kíkà lẹ́gbẹ̀ẹ́ ìsapá tí a nílò. Sís
 Ní apá kan. AI omnibus, tí ó ń ṣiṣẹ́ láti 27 Oṣù Keje 2026, sún àwọn high-risk obligations ti Annex III síwájú dé 2 Oṣù Kejìlá 2027 àti ti Annex I dé 2 Oṣù Kẹjọ 2028. Kò sún Article 50 síwájú, tí àwọn transparency obligations rẹ̀ ń ṣiṣẹ́ láti 2 Oṣù Kẹjọ 2026.
 
 **Chatbot ẹnìkẹta nìkan ni a ń lò. Ṣé a wà nínú ààlà?**  
-Ó fẹ́rẹ̀ẹ́ dájú pé bẹ́ẹ̀ ni, gẹ́gẹ́ bí deployer. Àwọn ojúṣe deployer — títí kan sísọ fún àwọn ènìyàn pé wọ́n ń bá ètò AI sọ̀rọ̀ — bọ́ sórí báńkì tí ń ṣàkóso ètò náà lábẹ́ àṣẹ tirẹ̀, wọn kò sì parẹ́ nípa ìkéde ìbámu ti olùtajà. Bí ẹ bá ti fi àmì-ìdánimọ̀ tiyín sí assistant náà tàbí tí ẹ yí i padà ní pàtàkì, ẹ lè ru àwọn ojúṣe provider náà.
+Ó fẹ́rẹ̀ẹ́ dájú pé bẹ́ẹ̀ ni, gẹ́gẹ́ bí deployer. Àwọn ojúṣe deployer, títí kan sísọ fún àwọn ènìyàn pé wọ́n ń bá ètò AI sọ̀rọ̀, bọ́ sórí báńkì tí ń ṣàkóso ètò náà lábẹ́ àṣẹ tirẹ̀, wọn kò sì parẹ́ nípa ìkéde ìbámu ti olùtajà. Bí ẹ bá ti fi àmì-ìdánimọ̀ tiyín sí assistant náà tàbí tí ẹ yí i padà ní pàtàkì, ẹ lè ru àwọn ojúṣe provider náà.
 
 **Ṣé àmì tí a lè rí «AI ṣẹ̀dá rẹ̀» tó?**  
-Fún ojúṣe fífi-àmì, bẹ́ẹ̀ kọ́. A gbé Article 50(2) ka orí machine-readable marking kí àwọn ètò tí ó wà ní ìsàlẹ̀ lè rí orísun àtọwọ́dá láìjẹ́ pé ènìyàn kà á — watermarks, metadata, àwọn àmì provenance cryptography, fingerprints. Àkọlé tí a lè rí jẹ́ àṣà rere tí a fi kún un, kì í ṣe àrọ́pò.
+Fún ojúṣe fífi-àmì, bẹ́ẹ̀ kọ́. A gbé Article 50(2) ka orí machine-readable marking kí àwọn ètò tí ó wà ní ìsàlẹ̀ lè rí orísun àtọwọ́dá láìjẹ́ pé ènìyàn kà á: watermarks, metadata, àwọn àmì provenance cryptography, fingerprints. Àkọlé tí a lè rí jẹ́ àṣà rere tí a fi kún un, kì í ṣe àrọ́pò.
 
 **Kí ni ìpèsè ìyípadà fún fífi àmì sí àkóónú?**  
 Àwọn ètò generative tí ó ti wà ní ọjà ṣáájú àdéhùn omnibus ti Oṣù Karùn-ún 2026 ní àkókò dé 2 Oṣù Kejìlá 2026 láti tẹ́ ìbéèrè machine-readable marking lọ́rùn. Ó jẹ́ pàtó fún ìdìpọ̀ yẹn; ètò tí a fi lọ́lẹ̀ lẹ́yìn náà kò jogún àkókò àfikún náà.
 
 **Ṣé kí a tú ètò high-risk ká nísinsìnyí tí ó ti ṣí?**  
-Bẹ́ẹ̀ kọ́. Oṣù mẹ́rìndínlógún ìtura jẹ́ àǹfààní láti ṣe iṣẹ́ ìsọ̀rí dáadáa, kì í ṣe ìdí láti dúró. Pípinnu bóyá ètò kan pàtó wà nínú Annex III rárá ni apá tí àwọn ilé-iṣẹ́ ń fojú kéré ní gbogbo ìgbà, a kò sì sún un síwájú ní ìṣòro — ní ọjọ́ gbèdéke nìkan.
+Bẹ́ẹ̀ kọ́. Oṣù mẹ́rìndínlógún ìtura jẹ́ àǹfààní láti ṣe iṣẹ́ ìsọ̀rí dáadáa, kì í ṣe ìdí láti dúró. Pípinnu bóyá ètò kan pàtó wà nínú Annex III rárá ni apá tí àwọn ilé-iṣẹ́ ń fojú kéré ní gbogbo ìgbà, a kò sì sún un síwájú ní ìṣòro: ní ọjọ́ gbèdéke nìkan.
 
 **Elòó ni ó ná bí a bá ṣàṣìṣe?**  
-Àwọn ìrúfin Article 50 wà nínú ìpele tí ó ń fa ìtanràn ìṣàkóso dé mílíọ̀nù yúrò 15 tàbí 3% ti gbogbo owó tí ó ń wọlé lọ́dọọdún kárí ayé, èyíkéyìí tí ó pọ̀ jù. Ní ìfiwéra pẹ̀lú ìsapá àtúnṣe — àwọn ọ̀rọ̀ ìfihàn àti ẹ̀wọ̀n fífi àmì sí àkóónú — ìwọ̀n yẹn ni ìdí láti ṣíwọ́ ní ìdámẹ́rin yìí.
+Àwọn ìrúfin Article 50 wà nínú ìpele tí ó ń fa ìtanràn ìṣàkóso dé mílíọ̀nù yúrò 15 tàbí 3% ti gbogbo owó tí ó ń wọlé lọ́dọọdún kárí ayé, èyíkéyìí tí ó pọ̀ jù. Ní ìfiwéra pẹ̀lú ìsapá àtúnṣe, àwọn ọ̀rọ̀ ìfihàn àti ẹ̀wọ̀n fífi àmì sí àkóónú, ìwọ̀n yẹn ni ìdí láti ṣíwọ́ ní ìdámẹ́rin yìí.
 
 ## Àwọn Ìtọ́kasí
 

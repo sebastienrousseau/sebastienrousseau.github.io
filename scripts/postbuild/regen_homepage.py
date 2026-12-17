@@ -6,7 +6,7 @@
 ``_posts/index.md`` from the top-6 most recent dated EN posts.
 
 Why: each article PR used to commit a hand-edited 6-card rotation in
-``_posts/index.md`` — every stacked PR collided on that file. By
+``_posts/index.md``: every stacked PR collided on that file. By
 deriving the cards from the actual ``_posts/YYYY-MM-DD-*.md`` files at
 build time, article PRs become additive-only and the rotation always
 reflects the on-disk truth.
@@ -64,8 +64,8 @@ def _display_date(y: int, m: int, d: int) -> str:
 
 
 def _parse_minimal_frontmatter(text: str) -> dict[str, str]:
-    """Pick out only the fields we need for the card. Lightweight — no
-    YAML library — because the publish flow's check_voice.py already
+    """Pick out only the fields we need for the card. Lightweight: no
+    YAML library: because the publish flow's check_voice.py already
     validates the frontmatter shape.
     """
     out: dict[str, str] = {}
@@ -281,7 +281,7 @@ def _tldr_for(fm: dict[str, str]) -> str:
     """TL;DR preference order: description → subtitle → excerpt → title.
 
     Description is the SEO-tuned 140-160 char punchline at the top of
-    the frontmatter — exactly the right shape for a homepage card's
+    the frontmatter: exactly the right shape for a homepage card's
     one-line summary. Falls back to subtitle (editorial) or excerpt
     (longer) if a post lacks a description."""
     return fm.get("description") or fm.get("subtitle") or fm.get("excerpt") or fm.get("title", "")
@@ -290,7 +290,7 @@ def _tldr_for(fm: dict[str, str]) -> str:
 def _esc(s: str) -> str:
     """Escape user text for HTML, idempotent w.r.t. already-escaped
     ampersands. Frontmatter is hand-authored Markdown and sometimes
-    already contains ``&amp;`` — naive ``html.escape`` would turn that
+    already contains ``&amp;``: naive ``html.escape`` would turn that
     into ``&amp;amp;``, which is wrong. Unescape first, then re-escape."""
     return html.escape(html.unescape(s), quote=False)
 

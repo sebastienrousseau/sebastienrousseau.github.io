@@ -1,4 +1,4 @@
-# mise (https://mise.jdx.dev) — codified toolchain for this repo.
+# mise (https://mise.jdx.dev): codified toolchain for this repo.
 #
 # Run `mise install` to provision the exact versions used in CI and on
 # Sebastien's Mac. Matches the toolchain at HEAD; bump alongside any
@@ -22,10 +22,10 @@ node   = "22"
 # fails on use, which broke `./build.sh` at the lead-magnet step.
 pandoc = "3.10"
 
-# JS CLI tools managed by mise's npm backend — pinned to the SAME exact
+# JS CLI tools managed by mise's npm backend: pinned to the SAME exact
 # versions CI uses (`.github/workflows/ci.yml`: `pa11y-ci@4.1.1`). See
 # ADR-0002. After `mise install`, `pa11y-ci` and `http-server` resolve on
-# PATH inside this repo's shell — no global npm pollution, no version drift.
+# PATH inside this repo's shell: no global npm pollution, no version drift.
 "npm:pa11y-ci"    = "4.1.1"
 "npm:http-server" = "14"
 

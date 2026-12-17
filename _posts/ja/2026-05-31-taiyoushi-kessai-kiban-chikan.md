@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "深い青色の水中に漂う暗号鍵素材 — RSAおよびECCエンベロープが暗号解析関連量子コンピュータに耐えられない決済メッセージの「ハーベスト・ナウ・デクリプト・レイター」捕捉を象徴"
+banner_alt: "深い青色の水中に漂う暗号鍵素材：RSAおよびECCエンベロープが暗号解析関連量子コンピュータに耐えられない決済メッセージの「ハーベスト・ナウ・デクリプト・レイター」捕捉を象徴"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -89,7 +89,7 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="記事の要約">
-<p class="post-lead-tldr"><strong>要点。</strong> SWIFT MT と ISO 20022 を運ぶ暗号封筒は、RSA-2048 と ECC を前提に設計されています。NIST が標準化した耐量子アルゴリズム — ML-KEM(FIPS 203)と ML-DSA(FIPS 204) — の公開鍵と署名は、最大で 20 倍大きくなります。これらを既存レールに後付けすると、パケット断片化、HSM スループットの枯渇、許容できないレイテンシ尾部が発生します。今収穫し後で復号(HNDL)は、待つという選択肢を奪いました。2026 年に防衛可能なアーキテクチャ選択は、パッチではなく暗号アジリティを備えたレールへの置換です。</p>
+<p class="post-lead-tldr"><strong>要点。</strong> SWIFT MT と ISO 20022 を運ぶ暗号封筒は、RSA-2048 と ECC を前提に設計されています。NIST が標準化した耐量子アルゴリズム（ML-KEM(FIPS 203)と ML-DSA(FIPS 204)）の公開鍵と署名は、最大で 20 倍大きくなります。これらを既存レールに後付けすると、パケット断片化、HSM スループットの枯渇、許容できないレイテンシ尾部が発生します。今収穫し後で復号(HNDL)は、待つという選択肢を奪いました。2026 年に防衛可能なアーキテクチャ選択は、パッチではなく暗号アジリティを備えたレールへの置換です。</p>
 <p class="post-lead-heading"><strong>主な論点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>HNDL は 2035 年のリスクではなく、2026 年の損失である。</strong> 本日捕捉された暗号化決済トラフィックは、暗号解析可能な量子コンピュータ(CRQC)が登場した日に復号されます。そして規制の時計はすでに動いています。</li>
@@ -102,7 +102,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-本番稼働中のすべてのホールセール決済を認証している暗号プリミティブ — RSA、ECDSA、ECDH — には、有効期限があります。米国の[量子コンピューティング・サイバーセキュリティ準備法 ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535")は、2022 年末にその期限を連邦調達法に書き込みました。[BIS ワーキングペーパー No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system")は、同じ期限を中央銀行の監督枠組みに据えました。[NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard")と [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard")は、2024 年 8 月に置き換え先を公表しました。
+本番稼働中のすべてのホールセール決済を認証している暗号プリミティブ（RSA、ECDSA、ECDH）には、有効期限があります。米国の[量子コンピューティング・サイバーセキュリティ準備法 ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535")は、2022 年末にその期限を連邦調達法に書き込みました。[BIS ワーキングペーパー No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system")は、同じ期限を中央銀行の監督枠組みに据えました。[NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard")と [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard")は、2024 年 8 月に置き換え先を公表しました。
 
 決済基盤は、その意味をまだ消化していません。
 
@@ -123,7 +123,7 @@ site_software: "Static Site Generator, Rust"
 
 ## 今収穫し後で復号:待つ選択肢を奪う脅威モデル
 
-HNDL は、通常の暗号タイムラインを反転させます。一般的なリスク評価は、脅威がいつ顕在化するかを問います。HNDL は、本日捕捉されたデータがいつ攻撃者にとって有用になるかを問います。決済メッセージ — 受益者の身元、口座番号、構造化された送金データ、制裁スクリーニングのペイロード、行内決済指示 — の機微性ウィンドウは数年から数十年に及びます。そのトラフィックの大半は、現時点でどこかに記録されています。
+HNDL は、通常の暗号タイムラインを反転させます。一般的なリスク評価は、脅威がいつ顕在化するかを問います。HNDL は、本日捕捉されたデータがいつ攻撃者にとって有用になるかを問います。決済メッセージ（受益者の身元、口座番号、構造化された送金データ、制裁スクリーニングのペイロード、行内決済指示）の機微性ウィンドウは数年から数十年に及びます。そのトラフィックの大半は、現時点でどこかに記録されています。
 
 [NSA の CNSA 2.0 タイムライン ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0")は、国家安全保障システムに対し 2035 年までの移行完了を求めています。金融監督当局はより速いスケジュールで動いています。[PRA の業務継続耐性に関する期待 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21")は、暗号アジリティをサードパーティ集中リスクとして扱っています。2026 年の期待は、主要決済レールが業務継続耐性の自己宣言の中で PQC 移行計画を公表することです。
 
@@ -154,7 +154,7 @@ PQC 移行に関する公的議論は、アルゴリズム選択に集中しが�
 - **HSM スループット。** 稼働中の HSM 群上での ML-DSA 署名は、同じハードウェア上で ECDSA より 1 件あたり 3〜10 倍遅くなります。これらのハードウェアの 1 秒あたり鍵操作予算は、すでに日次バッチ・ウィンドウで余裕がありません。
 - **証明書チェーンの重量。** 4 層 CA 階層を ML-DSA 署名で再発行すると、約 6 KB から約 60 KB に増加します。レールへの TLS ハンドシェイクごとにこのコストが発生します。
 
-後付け対応の道筋は、これらの制約を個別にトリアージすることです — ここではバッファを大きく、あそこではより高速な HSM、ミドルボックスには断片化耐性。それは防衛可能な 6 か月の橋渡しです。アーキテクチャではありません。
+後付け対応の道筋は、これらの制約を個別にトリアージすることです：ここではバッファを大きく、あそこではより高速な HSM、ミドルボックスには断片化耐性。それは防衛可能な 6 か月の橋渡しです。アーキテクチャではありません。
 
 ## 後付け対応か置換か:プログラムを規定する判断
 
@@ -167,7 +167,7 @@ PQC 移行に関する公的議論は、アルゴリズム選択に集中しが�
 - 決済 VPN 上でのより大きな MT バッファとより厳格な MTU ポリシー。
 - ベンダーが PQC プリミティブをサポートする場合は HSM ファームウェア更新、しない場合は HSM 全面入れ替え。
 
-これらの作業は実施可能です。しかし根本問題は解消されません。すなわち、SWIFT MT と多くの ISO 20022 実装は、メッセージ・フォーマットの内部にアルゴリズムを固定する形で暗号封筒を符号化しているという点です。次のアルゴリズム移行 — ML-KEM がいずれ弱点を示すか、新標準が後継となるとき、必ず到来します — は、同じレール上で同じ移行を再演することになります。
+これらの作業は実施可能です。しかし根本問題は解消されません。すなわち、SWIFT MT と多くの ISO 20022 実装は、メッセージ・フォーマットの内部にアルゴリズムを固定する形で暗号封筒を符号化しているという点です。次のアルゴリズム移行（ML-KEM がいずれ弱点を示すか、新標準が後継となるとき、必ず到来します）は、同じレール上で同じ移行を再演することになります。
 
 置換とは、暗号層がメッセージ・フォーマットの属性ではないと受け入れることです。それは、メッセージ・フォーマットから呼び出される、分離された封筒サービスの属性です。具体的には次のとおりです。
 
@@ -206,7 +206,7 @@ PQC 移行で問題となる基盤の層は、一般的な銀行ナラティブ�
 
 地域銀行は、アルゴリズムの表面積は小さい一方、専門人員も比例して少ない構造です。支配的なリスクは、ベンダーがサポートを約束していないアルゴリズムへの HSM ベンダー・ロックインです。
 
-指針は、2026 年以降のあらゆる HSM 契約更改に PQC サポート — 具体的には ML-KEM と ML-DSA、および試験済みのファームウェア・アップグレード経路 — を明記することです。この条項を欠く銀行は、自行のスケジュールではなくベンダーのスケジュールでハードウェア入れ替えを強いられます。
+指針は、2026 年以降のあらゆる HSM 契約更改に PQC サポート（具体的には ML-KEM と ML-DSA、および試験済みのファームウェア・アップグレード経路）を明記することです。この条項を欠く銀行は、自行のスケジュールではなくベンダーのスケジュールでハードウェア入れ替えを強いられます。
 
 ### フィンテックと PSP
 
@@ -250,17 +250,17 @@ SLH-DSA(SPHINCS+ の標準化版)はハッシュベースであり、利用で�
 
 **最も出資レバレッジが高い一点はどこですか?**
 
-既存 PKI に統合され、本番の信頼を損なわずに二重アルゴリズム証明書(RSA と ML-DSA)を発行できる、PQC 対応の下位認証局です。これがローテーション・プリミティブを確立します。それ以外 — 輸送のアップグレード、HSM パーティション計画、メッセージ封筒の変更 — は、これを軸に予定を立てることができます。
+既存 PKI に統合され、本番の信頼を損なわずに二重アルゴリズム証明書(RSA と ML-DSA)を発行できる、PQC 対応の下位認証局です。これがローテーション・プリミティブを確立します。それ以外（輸送のアップグレード、HSM パーティション計画、メッセージ封筒の変更）は、これを軸に予定を立てることができます。
 
 ## 参考文献
 
-- Congress.gov, (2022). [H.R. 7535 — 量子コンピューティング・サイバーセキュリティ準備法 ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — モジュール格子ベース鍵カプセル化メカニズム標準 ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — モジュール格子ベース・デジタル署名標準 ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — ステートレス・ハッシュベース・デジタル署名標準 ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535：量子コンピューティング・サイバーセキュリティ準備法 ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203：モジュール格子ベース鍵カプセル化メカニズム標準 ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204：モジュール格子ベース・デジタル署名標準 ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205：ステートレス・ハッシュベース・デジタル署名標準 ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [商用国家安全保障アルゴリズム・スイート 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [ワーキングペーパー No. 1208 — Project Leap: 金融システムの耐量子化 ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England(PRA), (2024). [SS1/21 — 業務継続耐性:重要業務サービスの影響許容度 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [ワーキングペーパー No. 1208：Project Leap: 金融システムの耐量子化 ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England(PRA), (2024). [SS1/21：業務継続耐性:重要業務サービスの影響許容度 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="著者について"><img alt="Sebastien Rousseau のポートレート" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">応用 AI、ISO 20022 移行、金融サービスにおけるポスト量子暗号、ホールセール決済の構造的変革について執筆するシニア銀行テクノロジスト。</span><span class="author-credentials">HSBC コマーシャル&amp;インベストメントバンク、PayPal、Barclays、Shazam、AKQA、Virgin Group を横断する 20 年以上の経験。<a href="/about/index.html">プロフィール全体</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -268,9 +268,9 @@ SLH-DSA(SPHINCS+ の標準化版)はハッシュベースであり、利用で�
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">関連記事</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026 年の量子暗号リセット:PQC 標準、QKD 保証、そして銀行が先送りできない移行作業" tabindex="-1"><img alt="2026 年の耐量子暗号移行マップ — NIST PQC 標準、ハイブリッド・プロトコル作業、QKD 保証、暗号アジリティ、銀行のデータ・リスク階層を示す図" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026 年の量子暗号リセット:PQC 標準、QKD 保証、そして銀行が先送りできない移行作業</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="台帳の防衛:法人金融のポスト量子移行に関する取締役会レベル・ガイド" tabindex="-1"><img alt="耐量子暗号移行ロードマップ図 — RSA から ML-KEM・ML-DSA へ移行する法人銀行基盤" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">台帳の防衛:法人金融のポスト量子移行に関する取締役会レベル・ガイド</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026 年の最良クラウド・インフラ・アーキテクチャ:金融サービス向け AI ネイティブ、マルチクラウド、量子対応の設計図" tabindex="-1"><img alt="2026 年向け 6 つの柱からなるクラウド・アーキテクチャ図 — AI ネイティブ、マルチクラウド、サーバーレス、エッジ、DevSecOps、持続可能設計" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026 年の最良クラウド・インフラ・アーキテクチャ:金融サービス向け AI ネイティブ、マルチクラウド、量子対応の設計図</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026 年の量子暗号リセット:PQC 標準、QKD 保証、そして銀行が先送りできない移行作業" tabindex="-1"><img alt="2026 年の耐量子暗号移行マップ：NIST PQC 標準、ハイブリッド・プロトコル作業、QKD 保証、暗号アジリティ、銀行のデータ・リスク階層を示す図" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026 年の量子暗号リセット:PQC 標準、QKD 保証、そして銀行が先送りできない移行作業</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="台帳の防衛:法人金融のポスト量子移行に関する取締役会レベル・ガイド" tabindex="-1"><img alt="耐量子暗号移行ロードマップ図：RSA から ML-KEM・ML-DSA へ移行する法人銀行基盤" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">台帳の防衛:法人金融のポスト量子移行に関する取締役会レベル・ガイド</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026 年の最良クラウド・インフラ・アーキテクチャ:金融サービス向け AI ネイティブ、マルチクラウド、量子対応の設計図" tabindex="-1"><img alt="2026 年向け 6 つの柱からなるクラウド・アーキテクチャ図：AI ネイティブ、マルチクラウド、サーバーレス、エッジ、DevSecOps、持続可能設計" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026 年の最良クラウド・インフラ・アーキテクチャ:金融サービス向け AI ネイティブ、マルチクラウド、量子対応の設計図</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

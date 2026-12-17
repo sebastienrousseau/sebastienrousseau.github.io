@@ -8,7 +8,7 @@ more than once over a page as later passes add content. Each run re-prepended
 the same tokens: a shipped article carried 19 tokens for 11 distinct scripts,
 a local build 31 for 15. Duplicates are inert to a browser but they are a
 redundant kilobyte in the head of every page and they mean the pass is not
-idempotent — which a byte-identical-rebuild gate cares about.
+idempotent: which a byte-identical-rebuild gate cares about.
 """
 
 from __future__ import annotations
@@ -83,7 +83,7 @@ def test_already_unique_policy_is_unchanged() -> None:
 
 
 def test_layouts_carry_no_empty_string_style_hash() -> None:
-    """47DEQpj8… is SHA-256 of "" — a hash for an inline <style></style> no
+    """47DEQpj8… is SHA-256 of "": a hash for an inline <style></style> no
     rendered page has. It shipped in every layout's style-src."""
     for layout in (ROOT / "_layouts").glob("*.html"):
         assert "47DEQpj8HBSa" not in layout.read_text(encoding="utf-8"), layout.name

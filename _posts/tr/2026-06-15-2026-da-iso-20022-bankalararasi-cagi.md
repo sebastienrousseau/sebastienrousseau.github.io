@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Sesli asistan ve dizüstü bilgisayarla çalışan bir ofis çalışanı — pacs.008 otomasyonunun programlanabilir kıldığı yapılandırılmış, makine tarafından okunabilen bankalararası ödeme mesajlarını simgeliyor"
+banner_alt: "Sesli asistan ve dizüstü bilgisayarla çalışan bir ofis çalışanı: pacs.008 otomasyonunun programlanabilir kıldığı yapılandırılmış, makine tarafından okunabilen bankalararası ödeme mesajlarını simgeliyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008, ISO 20022 pacs.008 FI-to-FI müşteri alacak transferlerinin üretimini ve doğrulamasını otomatikleştiren açık kaynaklı bir Python kütüphanesidir — yapılandırılmış adresler, BAH head.001 sarmalama, BIC/LEI/IBAN sağlamaları, OpenTelemetry UETR izleme — Kasım 2026 SWIFT geçişi için tasarlandı."
+description: "pacs008, ISO 20022 pacs.008 FI-to-FI müşteri alacak transferlerinin üretimini ve doğrulamasını otomatikleştiren açık kaynaklı bir Python kütüphanesidir: yapılandırılmış adresler, BAH head.001 sarmalama, BIC/LEI/IBAN sağlamaları, OpenTelemetry UETR izleme: Kasım 2026 SWIFT geçişi için tasarlandı."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "ISO 20022 Çağı için pacs.008 Otomasyonu"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008, ISO 20022 FI-to-FI müşteri alacak transferi mesajlarını programlanabilir kılan açık kaynaklı bir Python araç setidir — yapılandırılmış adresler, doğrulama, yönlendirme, uyum kancaları ve SWIFT Kasım 2026 son tarihi öntanımlı olarak gömülüdür."
+excerpt: "pacs008, ISO 20022 FI-to-FI müşteri alacak transferi mesajlarını programlanabilir kılan açık kaynaklı bir Python araç setidir: yapılandırılmış adresler, doğrulama, yönlendirme, uyum kancaları ve SWIFT Kasım 2026 son tarihi öntanımlı olarak gömülüdür."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Eski finansal verilerle yapılandırılmış bankalararası mesajlaşma arasındaki boşluğu, denetlenebilir ve şema doğrulamalı bir Python boru hattıyla kapatmak.
 
-Bu makalenin açık kaynaklı referans noktası [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — açık kaynaklı Python kütüphanesi"). Depo, ISO 20022 pacs.008 FI-to-FI müşteri alacak transferi XML mesajlarını otomatikleştirmek için bir Python kütüphanesi olarak konumlandırılmıştır.
+Bu makalenin açık kaynaklı referans noktası [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: açık kaynaklı Python kütüphanesi"). Depo, ISO 20022 pacs.008 FI-to-FI müşteri alacak transferi XML mesajlarını otomatikleştirmek için bir Python kütüphanesi olarak konumlandırılmıştır.
 
 ## Bu Açık Kaynaklı Proje 2026'da Neden Önemli
 
@@ -146,7 +146,7 @@ bırakmak yerine açıkça ortaya koymak yerinde olur.
 **Doğrulama, üretimden sonra değil önce çalışır.** Çoğu ödeme mirasında refleks,
 mesajı üretip sonra denetlemektir; çünkü inceleme süreci böyle biçimlenmiştir:
 dosya üretilir, biri bakar, istisnalar kuyruğa gider. Bu sıralama, kusurların en
-az kaldıraçlı noktada bulunmasını garanti eder — mesajı bir araya getirme işi
+az kaldıraçlı noktada bulunmasını garanti eder: mesajı bir araya getirme işi
 bittikten, çoğu zaman da mesaj kurumdan çıktıktan sonra. Önce doğrulamak,
 uyumsuz bir adresin ya da bozuk bir IBAN'ın ağ reddi yerine bir derleme hatası
 olması demektir.
@@ -164,7 +164,7 @@ değiştiği anda ağın gerçek sözleşmesinden ayrışır. Şemalar sözleşm
 
 **Bir inceleme adımını değil, CI'ı hedefler.** Çalıştırılması birinin aklında
 tutmasına bağlı olan bir doğrulayıcı, teslim baskısı altında çalıştırılmayı
-bırakan bir doğrulayıcıdır — yani tam da en çok önem taşıdığı anda.
+bırakan bir doğrulayıcıdır: yani tam da en çok önem taşıdığı anda.
 
 Kütüphanenin bilerek yapmadıkları da aynı ölçüde bilinçlidir. Bu bir mesaj
 katmanı araç takımıdır. Bir ödeme motorunun, yaptırım tarama sisteminin ya da
@@ -207,7 +207,7 @@ Açık kaynaklı bir Python kütüphanesinden yararlanarak kurumlar önemli avan
 
 ## Sınırları Belirlenmiş Bankalararası Boru Hattı Tasarlamak
 
-Bankalararası takastaki başlıca açıklardan biri "kontrolsüz toplu üretim"dir — net, sınırları belirlenmiş bir doğrulama döngüsü olmadan dosya üretmek. pacs008, sıkı kontrollü, çok aşamalı bir işlem boru hattının içinde temel doğrulama motoru olarak çalışmak üzere tasarlanmıştır.
+Bankalararası takastaki başlıca açıklardan biri "kontrolsüz toplu üretim"dir: net, sınırları belirlenmiş bir doğrulama döngüsü olmadan dosya üretmek. pacs008, sıkı kontrollü, çok aşamalı bir işlem boru hattının içinde temel doğrulama motoru olarak çalışmak üzere tasarlanmıştır.
 
 Aşağıdaki operasyonel akış, ham işlem verilerinin pacs008 boru hattından geçerek kriptografik olarak güvenli, şema uyumlu ve BAH zarfı içinde sarılmış bir pacs.008 dosyası üretmek üzere nasıl ilerlediğini gösterir:
 
@@ -302,7 +302,7 @@ pacs008; Banka Tanımlayıcı Kodları (BIC'ler) ve Yasal Kuruluş Tanımlayıc�
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="2026'da Küresel Toptan Ödemeler: ISO 20022, RTGS Yenileme ve Birlikte Çalışabilirlik Ekonomisi" tabindex="-1"><img alt="2026 için ISO 20022, RTGS yenileme, sınır ötesi koridorlar, likidite pencereleri ve DLT mutabakat pilotlarını gösteren küresel toptan ödemeler mimari haritası" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">2026'da Küresel Toptan Ödemeler: ISO 20022, RTGS Yenileme ve Birlikte Çalışabilirlik Ekonomisi</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="Ödemelerin İşletim Sistemi Olarak Yapay Zeka: 2026'da Dolandırıcılık, Yönlendirme, Dayanıklılık ve Uyum" tabindex="-1"><img alt="Dolandırıcılık skorlama, çoklu ray yönlendirme, likidite tahmini, ISO 20022 verisi, uyum taraması ve istisna onarımını gösteren yapay zeka ödemeler işletim sistemi şeması" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">Ödemelerin İşletim Sistemi Olarak Yapay Zeka: 2026'da Dolandırıcılık, Yönlendirme, Dayanıklılık ve Uyum</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Kasım 2026 pacs.008 Yapılandırılmış Adres Son Tarihi: Altı Aylık Görünüm" tabindex="-1"><img alt="ISO 20022 pacs.008 yapılandırılmış adres şeması — TwnNm ve Ctry vurgulanan sınır ötesi ödeme mesajı alanları" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Kasım 2026 pacs.008 Yapılandırılmış Adres Son Tarihi: Altı Aylık Görünüm</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Kasım 2026 pacs.008 Yapılandırılmış Adres Son Tarihi: Altı Aylık Görünüm" tabindex="-1"><img alt="ISO 20022 pacs.008 yapılandırılmış adres şeması: TwnNm ve Ctry vurgulanan sınır ötesi ödeme mesajı alanları" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Kasım 2026 pacs.008 Yapılandırılmış Adres Son Tarihi: Altı Aylık Görünüm</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

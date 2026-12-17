@@ -6,15 +6,15 @@
 Deliberately small. Most of build_lang_feeds' interesting behaviour is
 already tested and this file does not restate it:
 
-  * parse_date raising rather than stamping the build time — the 467-post
-    regression — is covered by tests/unit/test_locale_date_frontmatter.py
+  * parse_date raising rather than stamping the build time: the 467-post
+    regression: is covered by tests/unit/test_locale_date_frontmatter.py
   * _resolve_pub_name, in both the localised and fallback directions, is
     covered by tests/unit/test_news_sitemap_locale.py
   * main() is exercised by tests/unit/test_builder_main_smoke.py
 
 What was left untested is the serialisation layer: entity handling in
 xml_escape, the two date formats a feed reader parses, and the news-window
-predicate's type guard. A wrong RFC-822 string does not fail a build — the
+predicate's type guard. A wrong RFC-822 string does not fail a build: the
 feed just stops validating in readers.
 """
 
@@ -52,7 +52,7 @@ def test_xml_escape_uses_apos_not_rsquo() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Date serialisation — wrong here means the feed stops validating, silently
+# Date serialisation: wrong here means the feed stops validating, silently
 # ---------------------------------------------------------------------------
 
 

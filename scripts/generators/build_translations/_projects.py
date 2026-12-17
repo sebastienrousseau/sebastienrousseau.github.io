@@ -6,7 +6,7 @@
 /projects/ carries 1,583 visible words in its ``<main>``: a KPI rail, six
 section headings, five category ledes, 29 project cards (each an excerpt
 and a banner alt) and a six-question FAQ. All of it is page copy written
-for that page — none of it is article data — so the body-translation gate
+for that page, none of it is article data, so the body-translation gate
 scored it 0.848 on the worst locale with every locale above threshold.
 
 A curated ``static_bodies`` entry would mean hand-writing 4 KB of markup
@@ -16,9 +16,9 @@ So this pass keeps the generated markup and swaps the text, the same way
 :mod:`._playlists` does for /playlists/.
 
 The English reference is read from the built page rather than duplicated
-in a source module, so it cannot drift. Catalogues are positional arrays
-— repeating 29 long English excerpts in 34 files would add 200 KB of
-duplication — and ``tests/validation/test_i18n_projects`` pins the counts
+in a source module, so it cannot drift. Catalogues are positional arrays:
+repeating 29 long English excerpts in 34 files would add 200 KB of
+duplication: and ``tests/validation/test_i18n_projects`` pins the counts
 so a copy change on the English page fails loudly instead of silently
 shifting every translation by one.
 """

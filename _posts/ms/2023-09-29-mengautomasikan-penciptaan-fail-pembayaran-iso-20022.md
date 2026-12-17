@@ -171,9 +171,9 @@ pain001 menimbulkan `pain001.exceptions.ValidationError` dengan mesej pengesahan
 ## Rujukan
 
 1. European Payments Council. *SEPA Credit Transfer Scheme Customer-to-Bank Implementation Guidelines (v1.1)*. EPC, 2023. https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf
-2. SWIFT. *CBPR+ Usage Guidelines — Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
-3. ISO. *ISO 20022 — Financial services — Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
-4. Rousseau, S. *pain001 — ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
+2. SWIFT. *CBPR+ Usage Guidelines: Customer Credit Transfer Initiation (pain.001)*. SWIFT Standards, 2023. https://www.swift.com/standards/iso-20022/cbpr-plus-usage-guidelines
+3. ISO. *ISO 20022, Financial services, Universal financial industry message scheme*. ISO.org, 2023. https://www.iso20022.org/
+4. Rousseau, S. *pain001: ISO 20022 payment file generator*. GitHub, 2023. https://github.com/sebastienrousseau/pain001
 
 [00]: https://pain001.com/ "pain001: Automasikan Penciptaan Fail Pembayaran yang Mematuhi ISO 20022"
 [01]: https://www.iso20022.org/ "ISO 20022: Skema mesej industri kewangan sejagat"

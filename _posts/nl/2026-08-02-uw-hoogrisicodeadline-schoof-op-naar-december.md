@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Uw hoogrisicodeadline schoof op naar december 2027. Die van uw chatbot niet.
 
-**Negen dagen geleden trad de AI-omnibus in werking en gaf banken zestien maanden terug.** De hoogrisicoverplichtingen voor systemen uit Bijlage III — die voor kredietwaardigheidsbeoordeling en verzekeringstarifering, de bepalingen waaromheen elk AI-programma van een bank is gebouwd — verschoven van vandaag naar 2 december 2027. Systemen die zijn ingebed in gereguleerde producten onder Bijlage I gingen naar 2 augustus 2028. Dat is echte verlichting op het duurste deel van het dossier. Het is ook de gevaarlijkste soort goed nieuws, want uitstel dat in één alinea wordt aangekondigd, wordt gelezen als uitstel van alles. Article 50 verschoof niet. De transparantieplichten gelden vanaf vandaag, en zij raken niet de kredietmotor. Zij raken de chatbot in de mobiele app, de door AI opgestelde brief en de synthetische stem in het contactcentrum.
+**Negen dagen geleden trad de AI-omnibus in werking en gaf banken zestien maanden terug.** De hoogrisicoverplichtingen voor systemen uit Bijlage III (die voor kredietwaardigheidsbeoordeling en verzekeringstarifering, de bepalingen waaromheen elk AI-programma van een bank is gebouwd) verschoven van vandaag naar 2 december 2027. Systemen die zijn ingebed in gereguleerde producten onder Bijlage I gingen naar 2 augustus 2028. Dat is echte verlichting op het duurste deel van het dossier. Het is ook de gevaarlijkste soort goed nieuws, want uitstel dat in één alinea wordt aangekondigd, wordt gelezen als uitstel van alles. Article 50 verschoof niet. De transparantieplichten gelden vanaf vandaag, en zij raken niet de kredietmotor. Zij raken de chatbot in de mobiele app, de door AI opgestelde brief en de synthetische stem in het contactcentrum.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,18 +107,18 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **De verlichting is echt en smal.** Zestien maanden op Bijlage III verandert de programma-economie wezenlijk. Zij geldt voor het hoogrisicoclassificatiewerk, niet voor transparantie.
 > - **Vandaag is een actieve nalevingsdatum.** Article 50 geldt sinds 2 augustus 2026. De tekst kent geen respijtperiode voor systemen die na het omnibusakkoord in de handel zijn gebracht.
 > - **De overgangsregeling is smaller dan zij klinkt.** Generatieve systemen die vóór het omnibusakkoord al op de markt waren, hebben tot 2 december 2026 voor de machineleesbare markeringsplicht. Nieuwe uitrollen erven dat niet.
-> - **Dit is een kanaalprobleem met een modelrisicobadge.** Vrijwel elk geraakt oppervlak hoort bij digitaal, marketing of het contactcentrum — functies zonder zetel in de AI Act-stuurgroep.
+> - **Dit is een kanaalprobleem met een modelrisicobadge.** Vrijwel elk geraakt oppervlak hoort bij digitaal, marketing of het contactcentrum: functies zonder zetel in de AI Act-stuurgroep.
 
 ## Wat verschoof en wat niet
 
 Precisie telt hier zwaarder dan gewoonlijk, omdat de kop en de operatieve tekst uiteenlopen.
 
-De AI Act zelf is de Regulation (EU) 2024/1689. Het vereenvoudigingspakket dat bekendstaat als de AI-omnibus werd in november 2025 voorgesteld, bereikte in mei 2026 een politiek akkoord en trad op 27 juli 2026 in werking — negen dagen vóór de datum die dit artikel draagt.
+De AI Act zelf is de Regulation (EU) 2024/1689. Het vereenvoudigingspakket dat bekendstaat als de AI-omnibus werd in november 2025 voorgesteld, bereikte in mei 2026 een politiek akkoord en trad op 27 juli 2026 in werking: negen dagen vóór de datum die dit artikel draagt.
 
 Wat werd uitgesteld:
 
 - **De hoogrisicoverplichtingen van Bijlage III** gaan naar **2 december 2027**. Dat is het blok met de kredietwaardigheidsbeoordeling en kredietscoring van natuurlijke personen, en de risicobeoordeling en tarifering in levens- en ziektekostenverzekeringen. Voor de meeste banken was dat het hele programma.
-- **Hoogrisico onder Bijlage I** — systemen die als veiligheidscomponent zijn ingebed in producten die al onder EU-productwetgeving vallen — gaat naar **2 augustus 2028**.
+- **Hoogrisico onder Bijlage I**, systemen die als veiligheidscomponent zijn ingebed in producten die al onder EU-productwetgeving vallen, gaat naar **2 augustus 2028**.
 
 Wat niet werd uitgesteld:
 
@@ -138,7 +138,7 @@ Article 50 is kort, en het loont concreet te zijn over wat het werkelijk eist in
 
 **Emotieherkenning en biometrische categorisering.** Gebruiksverantwoordelijken moeten de aan het systeem blootgestelde personen informeren. Sentimentanalyse in het contactcentrum is de voor de hand liggende kandidaat, en wordt vaak ingekocht als kwaliteitsborgingsinstrument in plaats van als AI-systeem.
 
-**Deepfakes en teksten van openbaar belang.** Gebruiksverantwoordelijken die beeld, geluid of video genereren of manipuleren dat een deepfake vormt, moeten dat bekendmaken. Ook tekst die wordt gepubliceerd om het publiek te informeren over aangelegenheden van openbaar belang draagt een bekendmakingsplicht — die dieper in bedrijfscommunicatie en onderzoekspublicatie reikt dan de meeste banken hebben gemodelleerd.
+**Deepfakes en teksten van openbaar belang.** Gebruiksverantwoordelijken die beeld, geluid of video genereren of manipuleren dat een deepfake vormt, moeten dat bekendmaken. Ook tekst die wordt gepubliceerd om het publiek te informeren over aangelegenheden van openbaar belang draagt een bekendmakingsplicht: die dieper in bedrijfscommunicatie en onderzoekspublicatie reikt dan de meeste banken hebben gemodelleerd.
 
 ### Tabel 1: Waar elke plicht werkelijk landt
 
@@ -148,7 +148,7 @@ Article 50 is kort, en het loont concreet te zijn over wat het werkelijk eist in
 | Machineleesbare markering | Marketingcontent, door AI opgestelde correspondentie | Marketing, operations | Vrijwel nooit |
 | Melding emotieherkenning | Sentimentanalyse in het contactcentrum | Klantoperations | Nee |
 | Deepfakes en teksten van openbaar belang | Bedrijfscommunicatie, onderzoek | Communicatie | Nee |
-| Hoogrisicoconformiteit (uitgesteld) | Kredietscoring, verzekeringstarifering | Modelrisico | Ja — en die verschoof net |
+| Hoogrisicoconformiteit (uitgesteld) | Kredietscoring, verzekeringstarifering | Modelrisico | Ja: en die verschoof net |
 
 Het patroon in de rechterkolom is de bevinding. De enige verplichting die vandaag leeft, is die waarvoor niemand is ingeroosterd.
 
@@ -156,11 +156,11 @@ Het patroon in de rechterkolom is de bevinding. De enige verplichting die vandaa
 
 Van de vier plichten is de markeringseis degene die een engineeringprogramma is en geen tekstwijziging.
 
-Een zichtbaar bijschrift «met AI gegenereerd» is een redelijke handeling en voldoet niet aan een plicht die om machineleesbaarheid is opgebouwd. De strekking van de eis is dat een stroomafwaarts systeem — een platform, een browser, een verificatietool — de herkomst kan vaststellen zonder dat een mens de pagina leest. Watermerken, ingebedde metadata, cryptografische herkomst en vingerafdrukken zijn alle benoemde technieken, en zij gedragen zich verschillend onder de omstandigheden die inhoud werkelijk tegenkomt: hercodering, bijsnijden, schermafbeelding, formaatconversie en passage door platforms van derden die metadata standaard verwijderen.
+Een zichtbaar bijschrift «met AI gegenereerd» is een redelijke handeling en voldoet niet aan een plicht die om machineleesbaarheid is opgebouwd. De strekking van de eis is dat een stroomafwaarts systeem (een platform, een browser, een verificatietool) de herkomst kan vaststellen zonder dat een mens de pagina leest. Watermerken, ingebedde metadata, cryptografische herkomst en vingerafdrukken zijn alle benoemde technieken, en zij gedragen zich verschillend onder de omstandigheden die inhoud werkelijk tegenkomt: hercodering, bijsnijden, schermafbeelding, formaatconversie en passage door platforms van derden die metadata standaard verwijderen.
 
 Dat stelt een bank drie vragen, waarvan geen enkele juridisch is.
 
-Welke contentketens überhaupt synthetische uitvoer produceren — met inbegrip van die welke zonder governance zijn ontstaan, zoals door AI opgestelde klantcorrespondentie en de generatie van marketingbeelden. Welke markeringstechniek het distributiepad overleeft dat elke keten gebruikt. En of het gereedschap in de stack het ondersteunt, want een markeringsplicht is niet sterker dan het zwakste systeem in de keten dat het bestand na creatie aanraakt.
+Welke contentketens überhaupt synthetische uitvoer produceren: met inbegrip van die welke zonder governance zijn ontstaan, zoals door AI opgestelde klantcorrespondentie en de generatie van marketingbeelden. Welke markeringstechniek het distributiepad overleeft dat elke keten gebruikt. En of het gereedschap in de stack het ondersteunt, want een markeringsplicht is niet sterker dan het zwakste systeem in de keten dat het bestand na creatie aanraakt.
 
 Er is een overgangsbepaling die eerder zorgvuldig dan optimistisch gelezen moet worden. Generatieve systemen die vóór het omnibusakkoord van mei 2026 al op de markt waren, hebben tot **2 december 2026** om te voldoen aan de machineleesbare markeringsplicht van Article 50(2). Dat is werkelijke ademruimte voor een bestaande uitrol. Het is geen algemene respijtperiode en strekt zich niet uit tot wat een bank volgende maand opzet.
 
@@ -168,13 +168,13 @@ Er is een overgangsbepaling die eerder zorgvuldig dan optimistisch gelezen moet 
 
 De verplichtingen splitsen naar rol, en die splitsing is waar inkoopaannames doorgaans falen.
 
-Grofweg valt het markeren van synthetische uitvoer op het punt van generatie toe aan de **aanbieder** — de partij die het systeem ontwikkelt en in de handel brengt. Bekendmaking aan betrokken personen valt doorgaans toe aan de **gebruiksverantwoordelijke** — de bank die het systeem onder eigen gezag gebruikt. Een bank die een conversatie-assistent licentieert is gebruiksverantwoordelijke. Zij kan ook aanbieder worden als zij haar naam op het systeem zet of het substantieel wijzigt, wat precies gebeurt wanneer een instelling een basismodel in een eigen merkassistent verpakt.
+Grofweg valt het markeren van synthetische uitvoer op het punt van generatie toe aan de **aanbieder**: de partij die het systeem ontwikkelt en in de handel brengt. Bekendmaking aan betrokken personen valt doorgaans toe aan de **gebruiksverantwoordelijke**: de bank die het systeem onder eigen gezag gebruikt. Een bank die een conversatie-assistent licentieert is gebruiksverantwoordelijke. Zij kan ook aanbieder worden als zij haar naam op het systeem zet of het substantieel wijzigt, wat precies gebeurt wanneer een instelling een basismodel in een eigen merkassistent verpakt.
 
 Twee gevolgen volgen hieruit.
 
 Een leveranciersverklaring kwijt geen plicht van de gebruiksverantwoordelijke. «Ons platform is AI Act-conform» is een uitspraak over de verplichtingen van de leverancier, niet over de bekendmaking van de bank aan haar eigen klanten in haar eigen interface.
 
-En white-labelling kan een bank over de lijn tillen. Hoe grondiger een instelling een systeem van derden tot het hare maakt — naam, toon, fijnafstemming —, hoe waarschijnlijker het is dat zij aanbiedersverplichtingen draagt die zij nooit contractueel op zich nam.
+En white-labelling kan een bank over de lijn tillen. Hoe grondiger een instelling een systeem van derden tot het hare maakt (naam, toon, fijnafstemming), hoe waarschijnlijker het is dat zij aanbiedersverplichtingen draagt die zij nooit contractueel op zich nam.
 
 ### Tabel 2: Wat vast moet staan vóór de volgende release
 
@@ -199,7 +199,7 @@ Vijf stappen, en de eerste is geen juridische toets.
 
 1. **Inventariseer de oppervlakken, niet de modellen.** Vraag elke klantgerichte functie welke AI een klant raakt. Het door modelrisico opgebouwde AI Act-register bevat noch de marketingbeeldgenerator, noch de schrijfassistent in het contactcentrum.
 2. **Classificeer aanbieder tegenover gebruiksverantwoordelijke per systeem.** Doe het per systeem en niet per leverancier, want dezelfde leverancier kan u in verschillende rollen achterlaten afhankelijk van hoever u wat zij verkochten hebt gebrand en afgestemd.
-3. **Test of uw markering overleeft.** Stuur een gemarkeerd bestand door het werkelijke distributiepad — CMS, e-mailplatform, sociaal kanaal — en controleer of het herkomstsignaal er aan het eind nog is. De meeste metadata overleeft die reis niet.
+3. **Test of uw markering overleeft.** Stuur een gemarkeerd bestand door het werkelijke distributiepad (CMS, e-mailplatform, sociaal kanaal) en controleer of het herkomstsignaal er aan het eind nog is. De meeste metadata overleeft die reis niet.
 4. **Benoem een eigenaar van de releasepoort.** Naleving van Article 50 is een eigenschap per release van een kanaal, geen eenmalige certificering. Zonder benoemde goedkeurder valt zij terug zodra een team onder tijdsdruk uitlevert.
 5. **Houd het uitgestelde programma warm.** Zestien maanden is geen annulering. In augustus 2026 ontbonden teams worden in 2027 tegen hogere kosten heropgebouwd, en het classificatiewerk dat bepaalt of een systeem überhaupt onder Bijlage III valt, is er niet makkelijker op geworden.
 
@@ -211,19 +211,19 @@ Regelgevende verlichting is zelden uniform, en vrijwel nooit op de manier die ee
 Gedeeltelijk. De AI-omnibus, van kracht sinds 27 juli 2026, stelde de hoogrisicoverplichtingen van Bijlage III uit tot 2 december 2027 en die van Bijlage I tot 2 augustus 2028. Article 50 werd niet uitgesteld; de transparantieverplichtingen daarvan gelden sinds 2 augustus 2026.
 
 **Wij gebruiken alleen een chatbot van derden. Vallen wij eronder?**  
-Vrijwel zeker, als gebruiksverantwoordelijke. De plichten van de gebruiksverantwoordelijke — waaronder mensen melden dat zij met een AI-systeem interacteren — rusten op de bank die het systeem onder eigen gezag exploiteert, en worden niet gekweten door de conformiteitsverklaring van een leverancier. Hebt u de assistent als de uwe gebrand of substantieel gewijzigd, dan kunt u tevens aanbiedersplichten dragen.
+Vrijwel zeker, als gebruiksverantwoordelijke. De plichten van de gebruiksverantwoordelijke, waaronder mensen melden dat zij met een AI-systeem interacteren, rusten op de bank die het systeem onder eigen gezag exploiteert, en worden niet gekweten door de conformiteitsverklaring van een leverancier. Hebt u de assistent als de uwe gebrand of substantieel gewijzigd, dan kunt u tevens aanbiedersplichten dragen.
 
 **Is een zichtbaar label «door AI gegenereerd» voldoende?**  
-Voor de markeringsplicht niet. Article 50(2) is opgebouwd rond machineleesbare markering zodat stroomafwaartse systemen synthetische herkomst zonder menselijke lezing detecteren — watermerken, metadata, cryptografische herkomstindicatoren, vingerafdrukken. Een zichtbaar bijschrift is goede praktijk daarbovenop, geen vervanging.
+Voor de markeringsplicht niet. Article 50(2) is opgebouwd rond machineleesbare markering zodat stroomafwaartse systemen synthetische herkomst zonder menselijke lezing detecteren: watermerken, metadata, cryptografische herkomstindicatoren, vingerafdrukken. Een zichtbaar bijschrift is goede praktijk daarbovenop, geen vervanging.
 
 **Wat houdt de overgangsregeling voor contentmarkering in?**  
 Generatieve systemen die vóór het omnibusakkoord van mei 2026 al op de markt waren, hebben tot 2 december 2026 om aan de machineleesbare markeringseis te voldoen. Zij is specifiek voor die groep; een daarna uitgerold systeem erft de extra tijd niet.
 
 **Moeten wij het hoogrisicoprogramma nu afbouwen omdat het verschoof?**  
-Nee. Zestien maanden verlichting is een kans om het classificatiewerk goed te doen, geen reden om te stoppen. Bepalen of een gegeven systeem überhaupt onder Bijlage III valt is het onderdeel dat instellingen stelselmatig onderschatten, en dat is niet in moeilijkheid uitgesteld — alleen in deadline.
+Nee. Zestien maanden verlichting is een kans om het classificatiewerk goed te doen, geen reden om te stoppen. Bepalen of een gegeven systeem überhaupt onder Bijlage III valt is het onderdeel dat instellingen stelselmatig onderschatten, en dat is niet in moeilijkheid uitgesteld: alleen in deadline.
 
 **Wat kost het als wij het mis hebben?**  
-Overtredingen van Article 50 vallen in de categorie met administratieve geldboetes tot 15 miljoen euro of 3 % van de totale wereldwijde jaaromzet, afhankelijk van welk bedrag hoger is. Afgezet tegen de herstelinspanning — meldteksten en een contentmarkeringsketen — is die verhouding de reden om dit kwartaal te bewegen.
+Overtredingen van Article 50 vallen in de categorie met administratieve geldboetes tot 15 miljoen euro of 3 % van de totale wereldwijde jaaromzet, afhankelijk van welk bedrag hoger is. Afgezet tegen de herstelinspanning, meldteksten en een contentmarkeringsketen, is die verhouding de reden om dit kwartaal te bewegen.
 
 ## Bronnen
 

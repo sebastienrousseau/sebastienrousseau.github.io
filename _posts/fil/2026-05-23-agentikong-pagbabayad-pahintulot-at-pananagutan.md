@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "agentikong pagbabayad 2026, pagbabayad ng AI agent, Mastercard Agent Pay, Rabobank AI payment, AP2, A2A, x402, MCP, machine payments protocol, pahintulot sa pagbabayad, Regulation E, EFTA, pananagutan sa pagbabayad, napapatunayang layunin, tokenisasyon, passkeys, banking UX, AI commerce"
 language: "fil"
-excerpt: "Hindi na konsepto ang agentikong pagbabayad (agentic payments) sa 2026: nagpatakbo ang Mastercard at Rabobank ng live na transaksyon sa Netherlands kung saan nagsimula ng pagbabayad ang isang AI agent sa pamamagitan ng Mastercard Agent Pay nang hindi man hinawakan ang card data. Lumilitaw ang AP2-style cryptographic mandates, x402, A2A, MCP at MPP bilang protocol layer, samantalang hindi pa na-update ang EFTA, Regulation E at UK payment-services law para sa transaksyong mula sa autonomous agent. Kailangan na ng mga bangko ngayon ng arkitekturang pahintulot + identity + pananagutan na gumagawa ng ebidensya bago ang settlement — hindi retroactive na depensa sa dispute."
+excerpt: "Hindi na konsepto ang agentikong pagbabayad (agentic payments) sa 2026: nagpatakbo ang Mastercard at Rabobank ng live na transaksyon sa Netherlands kung saan nagsimula ng pagbabayad ang isang AI agent sa pamamagitan ng Mastercard Agent Pay nang hindi man hinawakan ang card data. Lumilitaw ang AP2-style cryptographic mandates, x402, A2A, MCP at MPP bilang protocol layer, samantalang hindi pa na-update ang EFTA, Regulation E at UK payment-services law para sa transaksyong mula sa autonomous agent. Kailangan na ng mga bangko ngayon ng arkitekturang pahintulot + identity + pananagutan na gumagawa ng ebidensya bago ang settlement: hindi retroactive na depensa sa dispute."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "fil_PH"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Agentikong Pagbabayad sa Pagbabangko 2026: Pahintulot at Pananagutan"
 short_name: "sebastienrousseau"
-subtitle: "Binabago ng agentikong pagbabayad ang payment UX mula sa human-clicked na transaksyon tungo sa delegado, may-hangganan, at auditable na pagpapatupad ng AI — pinipilit ang mga bangko na muling idisenyo ang pahintulot, authentication, paghawak ng dispute, at pananagutan."
+subtitle: "Binabago ng agentikong pagbabayad ang payment UX mula sa human-clicked na transaksyon tungo sa delegado, may-hangganan, at auditable na pagpapatupad ng AI: pinipilit ang mga bangko na muling idisenyo ang pahintulot, authentication, paghawak ng dispute, at pananagutan."
 tags: "agentikong pagbabayad, AI payments, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, napapatunayang layunin, pahintulot, pananagutan, Regulation E, EFTA, tokenisasyon, passkeys, payment UX, banking innovation, ISO 20022, DORA, post-quantum cryptography, quantum computing, AI, stablecoins, tokenised deposits, cross-border payments"
 theme-color: "0, 83, 191"
 title: "Agentikong Pagbabayad sa Pagbabangko 2026: Pahintulot at Pananagutan"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ang blueprint ng agentikong pagbabayad para sa 2026 — mga mandato ng pahintulot, napapatunayang layunin, pananagutan, seguridad ng card token, AI payment protocols, at ang pagbabago ng banking UX mula click-to-pay patungo sa delegadong pagpapatupad."
+item_description: "Ang blueprint ng agentikong pagbabayad para sa 2026: mga mandato ng pahintulot, napapatunayang layunin, pananagutan, seguridad ng card token, AI payment protocols, at ang pagbabago ng banking UX mula click-to-pay patungo sa delegadong pagpapatupad."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ang blueprint ng agentikong pagbabayad para sa 2026 — mga mandato ng pahintulot, napapatunayang layunin, pananagutan, seguridad ng card token, AI payment protocols, at ang pagbabago ng banking UX mula click-to-pay patungo sa delegadong pagpapatupad."
+twitter_description: "Ang blueprint ng agentikong pagbabayad para sa 2026: mga mandato ng pahintulot, napapatunayang layunin, pananagutan, seguridad ng card token, AI payment protocols, at ang pagbabago ng banking UX mula click-to-pay patungo sa delegadong pagpapatupad."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi na konsepto ang agentikong pagbabayad (agentic payments) sa 2026: nagpatakbo ang Mastercard at Rabobank ng live na transaksyon sa Netherlands kung saan nagsimula ng pagbabayad ang isang AI agent sa pamamagitan ng Mastercard Agent Pay nang hindi man hinawakan ang card data. Lumilitaw ang AP2-style cryptographic mandates, x402, A2A, MCP at MPP bilang protocol layer, samantalang hindi pa na-update ang EFTA, Regulation E at UK payment-services law para sa transaksyong mula sa autonomous agent. Kailangan na ng mga bangko ngayon ng arkitekturang pahintulot + identity + pananagutan na gumagawa ng ebidensya bago ang settlement — hindi retroactive na depensa sa dispute.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Hindi na konsepto ang agentikong pagbabayad (agentic payments) sa 2026: nagpatakbo ang Mastercard at Rabobank ng live na transaksyon sa Netherlands kung saan nagsimula ng pagbabayad ang isang AI agent sa pamamagitan ng Mastercard Agent Pay nang hindi man hinawakan ang card data. Lumilitaw ang AP2-style cryptographic mandates, x402, A2A, MCP at MPP bilang protocol layer, samantalang hindi pa na-update ang EFTA, Regulation E at UK payment-services law para sa transaksyong mula sa autonomous agent. Kailangan na ng mga bangko ngayon ng arkitekturang pahintulot + identity + pananagutan na gumagawa ng ebidensya bago ang settlement: hindi retroactive na depensa sa dispute.</p>
 <p class="post-lead-heading"><strong>Mga pangunahing punto</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Buhay na ang unang signal ng merkado.</strong> Tinapos ng Mastercard + Rabobank ang isang AI-agent payment sa Netherlands; pinigil ang agent sa direktang pag-access sa card data at naitala ang pahintulot ng konsumer bago ang execution.</li>
-  <li><strong>Nagiging core banking primitive ang pahintulot.</strong> Hindi na sapat ang mga kredensyal, token, at account-access permission upang patunayan ang layunin — itinatala ng AP2-style cryptographic mandates ang scoped instruction + final approval bilang auditable na ebidensya.</li>
+  <li><strong>Nagiging core banking primitive ang pahintulot.</strong> Hindi na sapat ang mga kredensyal, token, at account-access permission upang patunayan ang layunin: itinatala ng AP2-style cryptographic mandates ang scoped instruction + final approval bilang auditable na ebidensya.</li>
   <li><strong>Hindi pa naresolba ang pananagutan.</strong> Inaakala ng kasalukuyang EFTA / Regulation E / UK payment law na may human decision-maker; bukas pa rin ang tanong kung ang pagbibigay sa agent ng account access ay bumubuo ng actual authority.</li>
-  <li><strong>Gumagalaw ang patakaran ng UK.</strong> Magkokonsulta ang HM Treasury sa ligtas na pag-adopt ng AI agent upang magsagawa ng pagbabayad para sa mga konsumer at negosyo — pumapasok ang agentikong pagbabayad sa mainstream na regulasyon ng pagbabayad, hindi sa AI sandbox.</li>
-  <li><strong>Delegado ang bagong UX, hindi click-to-pay.</strong> Negosasyon sa pagitan ng agent at mangangalakal, may-hangganang awtoridad, tokenisadong kredensyal, passkeys, limitasyon sa paggastos, at ebidensya ng dispute na nabuo bago kumilos ang pera — hindi dapat payagang mag-settle ng pagbabayad ang bangkong hindi mapapatunayan ang identity at saklaw ng mandato ng agent.</li>
+  <li><strong>Gumagalaw ang patakaran ng UK.</strong> Magkokonsulta ang HM Treasury sa ligtas na pag-adopt ng AI agent upang magsagawa ng pagbabayad para sa mga konsumer at negosyo: pumapasok ang agentikong pagbabayad sa mainstream na regulasyon ng pagbabayad, hindi sa AI sandbox.</li>
+  <li><strong>Delegado ang bagong UX, hindi click-to-pay.</strong> Negosasyon sa pagitan ng agent at mangangalakal, may-hangganang awtoridad, tokenisadong kredensyal, passkeys, limitasyon sa paggastos, at ebidensya ng dispute na nabuo bago kumilos ang pera: hindi dapat payagang mag-settle ng pagbabayad ang bangkong hindi mapapatunayan ang identity at saklaw ng mandato ng agent.</li>
 </ul>
 </aside>
 <!-- lead-end -->

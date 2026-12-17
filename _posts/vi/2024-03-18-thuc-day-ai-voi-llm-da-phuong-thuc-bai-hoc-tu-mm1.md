@@ -1,7 +1,7 @@
 ---
 title: 'Thúc đẩy AI với LLM đa phương thức: bài học từ MM1'
 subtitle: 'Phân tích bài báo MM1 của Apple về các mô hình ngôn ngữ lớn đa phương thức'
-description: 'Phân tích bài báo MM1 của Apple — kiến trúc, chiến lược huấn luyện trước và các khả năng mới nổi của LLM đa phương thức.'
+description: 'Phân tích bài báo MM1 của Apple: kiến trúc, chiến lược huấn luyện trước và các khả năng mới nổi của LLM đa phương thức.'
 date: 'March 18, 2024'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -55,7 +55,7 @@ Trái với mong đợi, sử dụng bộ mã hoá hình ảnh lớn hơn không
 
 ### 3. Quy mô tạo ra các khả năng
 
-Ở quy mô 30B tham số, MM1 cho thấy khả năng nổi bật trong các tác vụ ít ví dụ — học các nhiệm vụ mới từ chỉ vài ví dụ trong prompt.
+Ở quy mô 30B tham số, MM1 cho thấy khả năng nổi bật trong các tác vụ ít ví dụ: học các nhiệm vụ mới từ chỉ vài ví dụ trong prompt.
 
 ## So sánh
 

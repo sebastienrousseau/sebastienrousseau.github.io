@@ -1,5 +1,5 @@
 {
-  "_comment": "Brazilian Portuguese topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Brazilian Portuguese topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "Criptografia pós-quântica",
     "lede": "Criptografia baseada em reticulados, padrões NIST PQC, pagamentos resistentes ao quântico e a ameaça «colher agora, decifrar depois». Notas de pesquisa, bibliotecas de código aberto e manuais de migração para as equipes de segurança dos serviços financeiros."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "IA aplicada ao setor bancário",
-    "lede": "IA generativa, LLMs multimodais, voz e modelos de fala — e como estão redesenhando as operações bancárias, o atendimento ao cliente e a engenharia de produto nas instituições de primeira linha."
+    "lede": "IA generativa, LLMs multimodais, voz e modelos de fala: e como estão redesenhando as operações bancárias, o atendimento ao cliente e a engenharia de produto nas instituições de primeira linha."
   },
   "rust-open-source": {
     "title": "Código aberto e ferramentas de desenvolvimento",

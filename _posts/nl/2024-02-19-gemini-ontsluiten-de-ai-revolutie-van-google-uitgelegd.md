@@ -13,7 +13,7 @@ keywords: "Gemini, Google, AI, multimodaal, LLM, machine learning"
 
 ## De ontwikkeling van Gemini: van 1.0 tot 1.5
 
-Gemini 1.5 bouwt op een nieuwen Version de Mixture-of-Experts-(MoE-)Architektur op en stärkt zijne Fähigkeit, de relevantesten Pfade in zijn nieuwronalen Netz selektiv tot aktivieren. Deze Fortschritt steigert efficiëntie en Leistung erheblich en erlaubt Gemini 1.5, bis tot een miljoen Token tot verarbeiten. Deze Funktion maakt mogelijk es de model, groote Datensätze tot verarbeiten — Videos, Audios en komplexe Codebasen — en übertrifft daarmee Gemini 1.0.
+Gemini 1.5 bouwt op een nieuwen Version de Mixture-of-Experts-(MoE-)Architektur op en stärkt zijne Fähigkeit, de relevantesten Pfade in zijn nieuwronalen Netz selektiv tot aktivieren. Deze Fortschritt steigert efficiëntie en Leistung erheblich en erlaubt Gemini 1.5, bis tot een miljoen Token tot verarbeiten. Deze Funktion maakt mogelijk es de model, groote Datensätze tot verarbeiten (Videos, Audios en komplexe Codebasen) en übertrifft daarmee Gemini 1.0.
 
 ### Durchbruch bij efficiëntie en Qualität
 
@@ -37,7 +37,7 @@ De rasche Fortschritt van taalmodellenn zoals Gemini 1.5 wirft belangrijke vraag
 
 ## Fazit
 
-Gemini 1.5 markiert een bedeutenden Fortschritt in de AI-Technologie. Hij verbeterd de efficiëntie, uitgebreid de Kontext en führt innovative toepassingen een — en zet daarmee nieuwe standaards voor de Technologie. Hij wordt onze Interaktionen met Technologie revolutieeren en de toekomst de AI-innovatie prägen.
+Gemini 1.5 markiert een bedeutenden Fortschritt in de AI-Technologie. Hij verbeterd de efficiëntie, uitgebreid de Kontext en führt innovative toepassingen een: en zet daarmee nieuwe standaards voor de Technologie. Hij wordt onze Interaktionen met Technologie revolutieeren en de toekomst de AI-innovatie prägen.
 
 [00]: https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/ "Google's Gemini 1.5: The Next Generation of AI Models"
 [01]: https://deepmind.google/technologies/gemini/#introduction "Gemini - Google DeepMind"

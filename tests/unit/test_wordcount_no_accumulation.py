@@ -4,14 +4,14 @@
 """``inject_word_count`` must set wordCount, not add another copy.
 
 The pass carried a comment saying the key was inserted "if not already
-present" — but nothing checked. Postbuild is re-run over built pages, so
+present": but nothing checked. Postbuild is re-run over built pages, so
 each run inserted another ``"wordCount":N,`` right after the ``@type``:
 
     "@type":"BlogPosting","wordCount":2127,"wordCount":2656,"wordCount":2656,…
 
 17 bytes a run across ~1,600 dated pages, duplicate keys inside one JSON
 object, and no fixed point. Sibling of
-``test_citations_no_accumulation`` — same defect, same shape, different
+``test_citations_no_accumulation``: same defect, same shape, different
 pass.
 """
 

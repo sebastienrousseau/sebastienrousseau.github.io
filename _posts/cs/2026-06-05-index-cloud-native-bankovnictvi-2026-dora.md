@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Vzor desky plošných spojů přecházející v městské panorama — vizuální rejstřík pro cloud-native bankovnictví: primitiva platformového inženýrství vetkaná do provozní tkáně banky."
+banner_alt: "Vzor desky plošných spojů přecházející v městské panorama: vizuální rejstřík pro cloud-native bankovnictví: primitiva platformového inženýrství vetkaná do provozní tkáně banky."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Index cloud-native bankovnictví 2026"
 short_name: "sebastienrousseau"
-subtitle: "Cloudová odolnost podle DORA je v auditní fázi. Rozhodnutí platformového inženýrství učiněná v letech 2024–2025 jsou tím, co dozorový cyklus 2026 zkoumá — paved roads na Kubernetes, portál Backstage, GitOps, Open Policy Agent při admission a OpenTelemetry napříč prostředím — produkující evidenci do registru podle článku 8 jako artefakt nasazení, nikoli ve chvíli kontroly."
-excerpt: "Inženýrský plán pro cloud-native bankovnictví v auditní fázi DORA. Pět primitiv platformového inženýrství — paved roads na Kubernetes, portál Backstage, GitOps přes ArgoCD, admission s Open Policy Agent a OpenTelemetry napříč prostředím — produkuje evidenci do registru podle článku 8 rychlostí pipeline. Roční ověřený exit pro CIF závislé na CTPP proti cílům RTO odvozeným z BIA. Možnosti suverénního cloudu (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) řešené jako inženýrské rozhodnutí, ne branding."
+subtitle: "Cloudová odolnost podle DORA je v auditní fázi. Rozhodnutí platformového inženýrství učiněná v letech 2024–2025 jsou tím, co dozorový cyklus 2026 zkoumá (paved roads na Kubernetes, portál Backstage, GitOps, Open Policy Agent při admission a OpenTelemetry napříč prostředím) produkující evidenci do registru podle článku 8 jako artefakt nasazení, nikoli ve chvíli kontroly."
+excerpt: "Inženýrský plán pro cloud-native bankovnictví v auditní fázi DORA. Pět primitiv platformového inženýrství (paved roads na Kubernetes, portál Backstage, GitOps přes ArgoCD, admission s Open Policy Agent a OpenTelemetry napříč prostředím) produkuje evidenci do registru podle článku 8 rychlostí pipeline. Roční ověřený exit pro CIF závislé na CTPP proti cílům RTO odvozeným z BIA. Možnosti suverénního cloudu (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) řešené jako inženýrské rozhodnutí, ne branding."
 tags: "cloud native bankovnictví, DORA, platformové inženýrství, cloudová odolnost, suverénní cloud, provozní odolnost, ISO 20022, postkvantová kryptografie, AI, open source"
 theme-color: "0, 83, 191"
 title: "Index cloud-native bankovnictví 2026: DORA, platformové inženýrství, suverénní cloud a provozní odolnost"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Cloud-native bankovnictví je v roce 2026 v auditní fázi DORA, nikoli ve fázi přípravy. Režim je v účinnosti od 17. ledna 2025; režim určování CTPP podle článků 28–44 se otevírá v průběhu let 2025–2026; AWS, Microsoft (Azure), Google (GCP) i Salesforce se nacházejí uvnitř nebo na hranici perimetru určení; [dozorové priority ECB 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priority bankovního dohledu ECB 2026–28") obsahují explicitní programy připravenosti na výpadek cloudu a penetračního testování řízeného hrozbami. Inženýrská práce, na které záleží, jsou primitiva platformového inženýrství — paved roads na Kubernetes plus Backstage plus OPA plus OpenTelemetry —, která produkují evidenci do registru podle článku 8 DORA rychlostí pipeline nasazení, plus ověřenou evidenci o provedení exitu, jež odlišuje věrohodnou nahraditelnost od dokumentačního divadla.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Cloud-native bankovnictví je v roce 2026 v auditní fázi DORA, nikoli ve fázi přípravy. Režim je v účinnosti od 17. ledna 2025; režim určování CTPP podle článků 28–44 se otevírá v průběhu let 2025–2026; AWS, Microsoft (Azure), Google (GCP) i Salesforce se nacházejí uvnitř nebo na hranici perimetru určení; [dozorové priority ECB 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priority bankovního dohledu ECB 2026–28") obsahují explicitní programy připravenosti na výpadek cloudu a penetračního testování řízeného hrozbami. Inženýrská práce, na které záleží, jsou primitiva platformového inženýrství, paved roads na Kubernetes plus Backstage plus OPA plus OpenTelemetry, která produkují evidenci do registru podle článku 8 DORA rychlostí pipeline nasazení, plus ověřenou evidenci o provedení exitu, jež odlišuje věrohodnou nahraditelnost od dokumentačního divadla.</p>
 <p class="post-lead-heading"><strong>Klíčové závěry</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Cloudová odolnost podle DORA je v aktivním vymáhání.</strong> Článek 6 (rámec řízení ICT rizik), článek 8 (registr informací + ITS), článek 18 (hlášení incidentů do 4 hodin), článek 26 (TLPT v souladu s TIBER-EU), články 28–44 (režim CTPP) — vše v účinnosti od 17. ledna 2025. Rámování „příprava na DORA" je o dva regulatorní cykly pozadu.</li>
+  <li><strong>Cloudová odolnost podle DORA je v aktivním vymáhání.</strong> Článek 6 (rámec řízení ICT rizik), článek 8 (registr informací + ITS), článek 18 (hlášení incidentů do 4 hodin), článek 26 (TLPT v souladu s TIBER-EU), články 28–44 (režim CTPP): vše v účinnosti od 17. ledna 2025. Rámování „příprava na DORA" je o dva regulatorní cykly pozadu.</li>
   <li><strong>Režim určování CTPP se otevírá.</strong> AWS, Microsoft (Azure), Google (GCP) a Salesforce sedí uvnitř nebo na hranici perimetru určení. Určení dává Evropským orgánům dohledu přímý dohled: informační žádosti, kontroly na místě, dozorová doporučení. Koncentrace cloudových poskytovatelů je nyní regulovanou dozorovou metrikou.</li>
   <li><strong>Platformové inženýrství je dodávkou provozního modelu.</strong> Pět pojmenovaných runtime primitiv: paved roads postavené na Kubernetes, vývojářský portál Backstage (nebo ekvivalent), GitOps přes ArgoCD nebo Flux, Open Policy Agent při admission a OpenTelemetry napříč prostředím. Evidence rychlostí pipeline poráží balíky dokumentace v okamžiku kontroly.</li>
-  <li><strong>Suverénní cloud je inženýrství, ne branding.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, suverénní partnerství Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud i možnosti sladěné s Gaia-X — každá řeší konkrétní rozměr Schrems II + článku 28 DORA + outsourcingu podle EBA/GL/2019/02. Žádná není odpovědí na klíč.</li>
-  <li><strong>Ověřená evidence o exitu je rozlišovacím prvkem.</strong> Paragrafy 81 a 113–117 EBA/GL/2019/02 vyžadují posouzení nahraditelnosti a evidenci o provedení exit strategie — ne pouhé PDF plánu exitu. Čtvrtletní stolní cvičení nestačí; dozorové orgány očekávají alespoň jeden roční end-to-end test provedení exitu pro každou kritickou nebo důležitou funkci.</li>
-  <li><strong>Čísla RTO a RPO pocházejí z inventáře CIF, ne z inženýrské pohodlnosti.</strong> Každá kritická nebo důležitá funkce (CIF) dostává cíl RTO / RPO podle vrstvy — typicky 2 h / 15 min pro Tier 1, 4 h / 1 h pro Tier 2, 24 h / 4 h pro Tier 3 —, odvozený z analýzy dopadu na podnikání instituce, ne z toho, co dokáže dodat platformový tým.</li>
+  <li><strong>Suverénní cloud je inženýrství, ne branding.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, suverénní partnerství Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud i možnosti sladěné s Gaia-X: každá řeší konkrétní rozměr Schrems II + článku 28 DORA + outsourcingu podle EBA/GL/2019/02. Žádná není odpovědí na klíč.</li>
+  <li><strong>Ověřená evidence o exitu je rozlišovacím prvkem.</strong> Paragrafy 81 a 113–117 EBA/GL/2019/02 vyžadují posouzení nahraditelnosti a evidenci o provedení exit strategie: ne pouhé PDF plánu exitu. Čtvrtletní stolní cvičení nestačí; dozorové orgány očekávají alespoň jeden roční end-to-end test provedení exitu pro každou kritickou nebo důležitou funkci.</li>
+  <li><strong>Čísla RTO a RPO pocházejí z inventáře CIF, ne z inženýrské pohodlnosti.</strong> Každá kritická nebo důležitá funkce (CIF) dostává cíl RTO / RPO podle vrstvy (typicky 2 h / 15 min pro Tier 1, 4 h / 1 h pro Tier 2, 24 h / 4 h pro Tier 3), odvozený z analýzy dopadu na podnikání instituce, ne z toho, co dokáže dodat platformový tým.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Cloud-native bankovnictví je v roce 2026 v auditní fázi DORA. [Nařízení (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Digital Operational Resilience Act") je v účinnosti od 17. ledna 2025. Režim určování kritických poskytovatelů třetích stran (CTPP) podle článků 28–44 se otevírá v průběhu let 2025–2026, přičemž AWS, Microsoft (Azure), Google (GCP) a Salesforce se nacházejí uvnitř nebo na hranici perimetru určení. Evropské orgány dohledu (EBA, EIOPA, ESMA) v roce 2024 zveřejnily finální RTS a ITS k [Registru informací ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ITS ESA k Registru informací"). Tým bankovního dohledu ECB má v [dozorových prioritách 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Dozorové priority 2026–28") explicitní programy připravenosti na výpadek cloudu a penetračního testování řízeného hrozbami. Institucionální otázkou není, zda sladit cloudovou strategii s DORA — to je vyřešeno —, ale zda primitiva platformového inženýrství instituce produkují evidenci rychlostí pipeline nasazení namísto PDF složených týden před kontrolou.
+Cloud-native bankovnictví je v roce 2026 v auditní fázi DORA. [Nařízení (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Digital Operational Resilience Act") je v účinnosti od 17. ledna 2025. Režim určování kritických poskytovatelů třetích stran (CTPP) podle článků 28–44 se otevírá v průběhu let 2025–2026, přičemž AWS, Microsoft (Azure), Google (GCP) a Salesforce se nacházejí uvnitř nebo na hranici perimetru určení. Evropské orgány dohledu (EBA, EIOPA, ESMA) v roce 2024 zveřejnily finální RTS a ITS k [Registru informací ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ITS ESA k Registru informací"). Tým bankovního dohledu ECB má v [dozorových prioritách 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Dozorové priority 2026–28") explicitní programy připravenosti na výpadek cloudu a penetračního testování řízeného hrozbami. Institucionální otázkou není, zda sladit cloudovou strategii s DORA, to je vyřešeno, ale zda primitiva platformového inženýrství instituce produkují evidenci rychlostí pipeline nasazení namísto PDF složených týden před kontrolou.
 
 ---
 
 > **Manažerské shrnutí / Klíčové závěry**
 >
 > - **Cloudová odolnost podle DORA je v aktivním vymáhání od 17. ledna 2025.** Články 6, 8, 18, 26 i 28–44 jsou v účinnosti. Dozorová zjištění z první vlny kontrol přišla ve 4. čtvrtletí 2025. Rámování „přípravy" je o dva cykly pozadu.
-> - **Režim určování CTPP se otevírá.** AWS, Microsoft, Google, Salesforce — uvnitř nebo na hranici. Určení dává ESA přímá oprávnění dohledu, včetně informačních žádostí, kontrol na místě a dozorových doporučení.
+> - **Režim určování CTPP se otevírá.** AWS, Microsoft, Google, Salesforce: uvnitř nebo na hranici. Určení dává ESA přímá oprávnění dohledu, včetně informačních žádostí, kontrol na místě a dozorových doporučení.
 > - **Platformové inženýrství je dodávkou.** Paved roads na Kubernetes (EKS / AKS / GKE / OpenShift), vývojářský portál ve stylu Backstage, GitOps (ArgoCD nebo Flux), Open Policy Agent při admission, OpenTelemetry napříč prostředím. Pět pojmenovaných primitiv; cokoli chybějícího je zjištění.
-> - **Suverénní cloud je inženýrství, ne branding.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — každý řeší konkrétní rozměr Schrems II + článku 28 DORA; žádný není odpovědí na klíč.
+> - **Suverénní cloud je inženýrství, ne branding.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: každý řeší konkrétní rozměr Schrems II + článku 28 DORA; žádný není odpovědí na klíč.
 > - **Ověřená evidence o exitu je vyžadována.** Paragrafy 81 a 113–117 EBA/GL/2019/02. Čtvrtletní stolní cvičení nestačí; dozorové orgány očekávají roční end-to-end test provedení exitu pro každou kritickou nebo důležitou funkci.
 > - **RTO / RPO z inventáře CIF.** Tier 1: 2 h / 15 min. Tier 2: 4 h / 1 h. Tier 3: 24 h / 4 h. Odvozeno z analýzy dopadu na podnikání, ne z kapacity platformového týmu.
 >
@@ -120,7 +120,7 @@ Cloud-native bankovnictví je v roce 2026 v auditní fázi DORA. [Nařízení (E
 
 Tři důvody, proč je rámování „přípravy" v roce 2026 chybné.
 
-**Zaprvé, časová osa.** DORA bylo vyhlášeno v prosinci 2022. 24měsíční aplikační lhůta skončila 17. ledna 2025. Finální RTS a ITS od ESA — včetně ITS k Registru informací používanému pro určování CTPP — byly zveřejňovány v průběhu roku 2024. První vlna dozorových kontrol probíhala v průběhu roku 2025; zjištění o úplnosti rámce řízení ICT rizik podle článku 6 a o sesouhlasení registru podle článku 8 přišla ve 4. čtvrtletí 2025 napříč více institucemi první úrovně.
+**Zaprvé, časová osa.** DORA bylo vyhlášeno v prosinci 2022. 24měsíční aplikační lhůta skončila 17. ledna 2025. Finální RTS a ITS od ESA, včetně ITS k Registru informací používanému pro určování CTPP, byly zveřejňovány v průběhu roku 2024. První vlna dozorových kontrol probíhala v průběhu roku 2025; zjištění o úplnosti rámce řízení ICT rizik podle článku 6 a o sesouhlasení registru podle článku 8 přišla ve 4. čtvrtletí 2025 napříč více institucemi první úrovně.
 
 **Zadruhé, režim určování CTPP.** Článek 31 stanoví kritéria pro určení za kritického poskytovatele třetí strany: systémový dopad v případě selhání, kritičnost poskytovaných služeb, rozsah a komplexita služeb, nahraditelnost. ESA vedou registr a zveřejňují rozhodnutí o určení. AWS, Microsoft (Azure), Google (GCP) a Salesforce se nacházejí uvnitř nebo na hranici perimetru určení v závislosti na podílu trhu finančních služeb podle členského státu. Určení dává hlavnímu dohlížiteli (jednomu z ESA, přiděleného podle poskytovatele) přímou dohledovou pravomoc: informační žádosti podle článku 37, kontroly na místě podle článku 38, doporučení podle článku 35 a režim veřejného zpřístupňování podle článku 41. Banky dohlížené nad těmito CTPP podléhají odpovídajícím dozorovým očekáváním ohledně toho, jak řídí onu určenou závislost.
 
@@ -144,11 +144,11 @@ Rámování pro rok 2026 není „DORA přichází"; je to „zjištění z kont
 | Signál | Co znamená pro banky | Zdroj |
 |---|---|---|
 | **DORA v aktivním vymáhání od 17. ledna 2025** | Zjištění z první vlny dohledu přišla ve 4. čtvrtletí 2025; zjištění z druhé vlny očekávána v průběhu 2. pololetí 2026 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Otevírání režimu určování CTPP v letech 2025–2026** | AWS, Microsoft, Google, Salesforce uvnitř nebo na hranici perimetru; určení dává ESA přímá oprávnění dohledu | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — přímý dohled a oversight nad DORA") |
+| **Otevírání režimu určování CTPP v letech 2025–2026** | AWS, Microsoft, Google, Salesforce uvnitř nebo na hranici perimetru; určení dává ESA přímá oprávnění dohledu | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: přímý dohled a oversight nad DORA") |
 | **Dozorové priority ECB 2026–28 explicitně jmenují cloudový výpadek** | Modelované dozorové scénáře testují schopnost absorbovat dlouhotrvající výpadek určeného CTPP | [Bankovní dohled ECB ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Dozorové priority 2026–28") |
 | **TIBER-EU sladěn s článkem 26 DORA** | Rozsah TLPT pokrývá kritické / důležité funkce včetně služeb hostovaných v cloudu | [TIBER-EU ECB ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Pokyny EBA k outsourcingu (EBA/GL/2019/02) se prolínají s článkem 28 DORA** | Podstatná přítomnost (¶64), posouzení nahraditelnosti (¶81), strategie exitu (¶113–117) — paragrafy, které dohlížitelé skutečně testují | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Pokyny EBA k outsourcingu") |
-| **Schéma EU Cloud Services Scheme (EUCS) postupuje** | Budoucí certifikační schéma pro suverénní cloud podle Aktu o kybernetické bezpečnosti EU; návrh zveřejněn ENISA | [EUCS ENISA ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — schéma kybernetické bezpečnosti pro cloudové služby") |
+| **Pokyny EBA k outsourcingu (EBA/GL/2019/02) se prolínají s článkem 28 DORA** | Podstatná přítomnost (¶64), posouzení nahraditelnosti (¶81), strategie exitu (¶113–117): paragrafy, které dohlížitelé skutečně testují | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Pokyny EBA k outsourcingu") |
+| **Schéma EU Cloud Services Scheme (EUCS) postupuje** | Budoucí certifikační schéma pro suverénní cloud podle Aktu o kybernetické bezpečnosti EU; návrh zveřejněn ENISA | [EUCS ENISA ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: schéma kybernetické bezpečnosti pro cloudové služby") |
 
 ## Platformové inženýrství: pět pojmenovaných primitiv
 
@@ -156,15 +156,15 @@ Cloud-native vyspělost se v roce 2026 redukuje na pět inženýrských primitiv
 
 ### 1. Paved roads postavené na Kubernetes
 
-Každý CIF běží na spravované Kubernetes platformě — EKS, AKS, GKE nebo OpenShift na určeném CTPP, nebo alternativa spravovaná dodavatelem. Platformový tým provozuje vzor jediného zlatého clusteru s řízenou odchylkou: uzly z dokumentovaného base image; izolace namespace na tým; restriktivní profil pod-security-standards; síťové politiky; injekce service mesh (Istio nebo Linkerd) pro autentizaci a pozorovatelnost mezi službami. Nové služby vstupují na paved road přes šablonovaný onboarding workflow, který produkuje záznam do registru podle článku 8 jako artefakt nasazení.
+Každý CIF běží na spravované Kubernetes platformě: EKS, AKS, GKE nebo OpenShift na určeném CTPP, nebo alternativa spravovaná dodavatelem. Platformový tým provozuje vzor jediného zlatého clusteru s řízenou odchylkou: uzly z dokumentovaného base image; izolace namespace na tým; restriktivní profil pod-security-standards; síťové politiky; injekce service mesh (Istio nebo Linkerd) pro autentizaci a pozorovatelnost mezi službami. Nové služby vstupují na paved road přes šablonovaný onboarding workflow, který produkuje záznam do registru podle článku 8 jako artefakt nasazení.
 
 ### 2. Vývojářský portál ve stylu Backstage
 
-Centrální vývojářský portál — open-source [Backstage ⧉](https://backstage.io/ "Vývojářský portál Backstage") od Spotify je referenční implementací, s různými enterprise alternativami — poskytuje system of record o tom, co kde běží. Katalog uvádí každou službu, vlastníka, závislost, klasifikaci kritičnosti, runbook a on-call rotaci. Portál se prolíná s registrem podle článku 8: každý záznam v katalogu mapuje na záznam v registru; záznamy bez referencí na registr spouštějí selhání CI; záznamy v registru bez přítomnosti v katalogu spouštějí výstrahy předbíhající dohlížitele.
+Centrální vývojářský portál: open-source [Backstage ⧉](https://backstage.io/ "Vývojářský portál Backstage") od Spotify je referenční implementací, s různými enterprise alternativami: poskytuje system of record o tom, co kde běží. Katalog uvádí každou službu, vlastníka, závislost, klasifikaci kritičnosti, runbook a on-call rotaci. Portál se prolíná s registrem podle článku 8: každý záznam v katalogu mapuje na záznam v registru; záznamy bez referencí na registr spouštějí selhání CI; záznamy v registru bez přítomnosti v katalogu spouštějí výstrahy předbíhající dohlížitele.
 
 ### 3. Nasazení přes GitOps s ArgoCD nebo Flux
 
-Produkční nasazení probíhá přes GitOps controller — ArgoCD nebo Flux je produkční standard v roce 2026 —, který sesouhlasuje verzovaný deklarativní stav v Gitu s běžícím clusterem. Ruční `kubectl apply` je deaktivován; jedinou cestou do produkce je sloučený pull request. Git repository je auditní stopou; dohlížitelé žádající „ukažte mi konfiguraci služby X k datu Y" dostanou Git tag, ne snímek obrazovky.
+Produkční nasazení probíhá přes GitOps controller, ArgoCD nebo Flux je produkční standard v roce 2026, který sesouhlasuje verzovaný deklarativní stav v Gitu s běžícím clusterem. Ruční `kubectl apply` je deaktivován; jedinou cestou do produkce je sloučený pull request. Git repository je auditní stopou; dohlížitelé žádající „ukažte mi konfiguraci služby X k datu Y" dostanou Git tag, ne snímek obrazovky.
 
 ### 4. Open Policy Agent při admission
 
@@ -172,7 +172,7 @@ Open Policy Agent (OPA) sedí v admission řetězci clusteru a vynucuje politiku
 
 ### 5. OpenTelemetry napříč prostředím
 
-Každá služba emituje OpenTelemetry traces, metriky a logy. Platformový tým provozuje centralizovanou observability pipeline — typicky Tempo nebo Jaeger pro traces, Prometheus pro metriky, Loki nebo OpenSearch pro logy —, která vynáší end-to-end zdraví CIF, mapování závislostí a vstupy pro klasifikaci incidentů. Čtyřhodinové klasifikační okno podle článku 18 začíná detekcí; OTel pipeline zkracuje cestu od detekce ke klasifikaci na dotazovatelné vyhledání, ne na triážní schůzku.
+Každá služba emituje OpenTelemetry traces, metriky a logy. Platformový tým provozuje centralizovanou observability pipeline (typicky Tempo nebo Jaeger pro traces, Prometheus pro metriky, Loki nebo OpenSearch pro logy), která vynáší end-to-end zdraví CIF, mapování závislostí a vstupy pro klasifikaci incidentů. Čtyřhodinové klasifikační okno podle článku 18 začíná detekcí; OTel pipeline zkracuje cestu od detekce ke klasifikaci na dotazovatelné vyhledání, ne na triážní schůzku.
 
 ## Suverénní cloud jako inženýrství, ne branding
 
@@ -217,21 +217,21 @@ Každá kritická nebo důležitá funkce mapuje na klasifikaci vrstvy odvozenou
 | **Tier 3 (důležité)** | Reporting a regulatorní výkaznictví, klientské znalostní báze, interní platformy spolupráce | 24 hodin | 4 hodiny |
 | **Tier 4 (nekritické)** | Interní HR systémy, marketingové nástroje, neklientský reporting | 72 hodin | 24 hodin |
 
-Tato čísla jsou ilustrativní — BIA instituce produkuje vlastní. Dodávkou platformového inženýrství je regresně testovaná schopnost splnit cíle odvozené z BIA, doložená automatizovaným testováním DR na službu a validovaná ročním testem provedení exitu pro CIF závislé na CTPP.
+Tato čísla jsou ilustrativní: BIA instituce produkuje vlastní. Dodávkou platformového inženýrství je regresně testovaná schopnost splnit cíle odvozené z BIA, doložená automatizovaným testováním DR na službu a validovaná ročním testem provedení exitu pro CIF závislé na CTPP.
 
 ## Co to znamená podle typu banky
 
 ### Globálně systémově významné banky
 
-Tvrdým problémem je rozsah napříč obchodními liniemi: tisíce služeb, stovky CIF, několik expozic vůči určeným CTPP napříč produkty, jurisdikcemi a profily odolnosti. Investicí je centrální schopnost platformového inženýrství — paved roads na Kubernetes, portál Backstage, GitOps, OPA, OTel —, která produkuje sesouhlasení registru podle článku 8, mapu koncentrace CTPP a schopnost provedení exitu po jednotlivých CIF bez šité konstrukce po obchodní linii.
+Tvrdým problémem je rozsah napříč obchodními liniemi: tisíce služeb, stovky CIF, několik expozic vůči určeným CTPP napříč produkty, jurisdikcemi a profily odolnosti. Investicí je centrální schopnost platformového inženýrství (paved roads na Kubernetes, portál Backstage, GitOps, OPA, OTel), která produkuje sesouhlasení registru podle článku 8, mapu koncentrace CTPP a schopnost provedení exitu po jednotlivých CIF bez šité konstrukce po obchodní linii.
 
 ### Univerzální a středně velké banky
 
-Investice do platformového inženýrství je na této úrovni odůvodněná, ale rozsah je omezený: vybrat dva nebo tři CIF s nejvyšší kritičností, postavit kolem nich vzor paved-road, akceptovat, že legacy estate pokračuje na stávajících kontrolách ve střednědobém horizontu. Dozorové pozicování je důležitější než šířka platformy — být schopen doložit integritu registru podle článku 8 DORA a otestovaný exit pro top tři CIF pokrývá primární obavy dohlížitele.
+Investice do platformového inženýrství je na této úrovni odůvodněná, ale rozsah je omezený: vybrat dva nebo tři CIF s nejvyšší kritičností, postavit kolem nich vzor paved-road, akceptovat, že legacy estate pokračuje na stávajících kontrolách ve střednědobém horizontu. Dozorové pozicování je důležitější než šířka platformy: být schopen doložit integritu registru podle článku 8 DORA a otestovaný exit pro top tři CIF pokrývá primární obavy dohlížitele.
 
 ### Regionální a menší banky
 
-Výběr dodavatele před interní stavbou. Vybrat dodavatele bankovní platformy, jehož Kubernetes-native architektura je zdokumentovaná, jehož integrace registru podle článku 8 je vestavěná a jehož závazky ke smluvnímu obsahu podle článku 28 DORA jsou jasné. Interní inženýrská schopnost se točí kolem konfigurace, monitoringu a odezvy na incidenty — ne kolem stavby platformy.
+Výběr dodavatele před interní stavbou. Vybrat dodavatele bankovní platformy, jehož Kubernetes-native architektura je zdokumentovaná, jehož integrace registru podle článku 8 je vestavěná a jehož závazky ke smluvnímu obsahu podle článku 28 DORA jsou jasné. Interní inženýrská schopnost se točí kolem konfigurace, monitoringu a odezvy na incidenty: ne kolem stavby platformy.
 
 ### Fintechy, PSP a SaaS poskytovatelé obsluhující banky
 
@@ -239,7 +239,7 @@ Produktovou otázkou pro dodavatele prodávající do bank EU v roce 2026 je, zd
 
 ## Závěr
 
-Cloudová odolnost podle DORA je v auditní fázi. Rozhodnutí platformového inženýrství učiněná v letech 2024–2025 jsou tím, co dozorový cyklus 2026 zkoumá. Instituce, které budou v letech 2026–2028 vypadat věrohodně před ECB a EBA, jsou ty, jež provozují paved roads na Kubernetes s portály ve stylu Backstage a nasazením přes GitOps pod admission Open Policy Agent s OpenTelemetry napříč prostředím — produkující evidenci do registru podle článku 8 jako artefakt nasazení a evidenci o provedení exitu jako roční cyklus, nikoli jako odpověď na dozorovou žádost.
+Cloudová odolnost podle DORA je v auditní fázi. Rozhodnutí platformového inženýrství učiněná v letech 2024–2025 jsou tím, co dozorový cyklus 2026 zkoumá. Instituce, které budou v letech 2026–2028 vypadat věrohodně před ECB a EBA, jsou ty, jež provozují paved roads na Kubernetes s portály ve stylu Backstage a nasazením přes GitOps pod admission Open Policy Agent s OpenTelemetry napříč prostředím: produkující evidenci do registru podle článku 8 jako artefakt nasazení a evidenci o provedení exitu jako roční cyklus, nikoli jako odpověď na dozorovou žádost.
 
 Instituce, které tyto investice neučinily, zjistí, zda jejich druholiniový compliance tým dokáže absorbovat první kolo dozorových zjištění dříve, než přijde druhé.
 
@@ -265,13 +265,13 @@ Pět prolínajících se primitiv platformového inženýrství: paved roads na 
 
 **Jak často je třeba testovat provedení exitu?**
 
-Roční end-to-end test provedení exitu na CIF závislý na určeném CTPP. Stolní cvičení a dokumentové přezkumy nestačí. Test musí produkovat čas do obnovy, evidenci přenositelnosti dat, funkční ekvivalenci a evidenci nákladů — měřené proti cílům RTO a RPO odvozeným z BIA.
+Roční end-to-end test provedení exitu na CIF závislý na určeném CTPP. Stolní cvičení a dokumentové přezkumy nestačí. Test musí produkovat čas do obnovy, evidenci přenositelnosti dat, funkční ekvivalenci a evidenci nákladů: měřené proti cílům RTO a RPO odvozeným z BIA.
 
 ## Reference
 
-- Evropská unie, (2022). [Nařízení (EU) 2022/2554 — Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- Evropský orgán pro bankovnictví, (2019). [EBA/GL/2019/02 — Pokyny k outsourcingovým ujednáním ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Pokyny EBA k outsourcingu").
-- Evropský orgán pro bankovnictví, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — přímý dohled a oversight nad DORA").
+- Evropská unie, (2022). [Nařízení (EU) 2022/2554: Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- Evropský orgán pro bankovnictví, (2019). [EBA/GL/2019/02: Pokyny k outsourcingovým ujednáním ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Pokyny EBA k outsourcingu").
+- Evropský orgán pro bankovnictví, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: přímý dohled a oversight nad DORA").
 - Evropské orgány dohledu, (2024). [Finální zpráva k ITS k Registru informací podle DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ITS ESA").
 - Bankovní dohled ECB, (2025). [Dozorové priority 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priority ECB 2026–28").
 - Evropská centrální banka, (2024). [Rámec TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Àkàndé — це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом — створюючи резюме PDF з історії розмов і зберігаючи всі дані локально."
+description: "Àkàndé: це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом: створюючи резюме PDF з історії розмов і зберігаючи всі дані локально."
 format-detection: "telephone=no"
 hreflang: "uk"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -59,7 +59,7 @@ atom_link: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revo
 category: "ШІ"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àkàndé — це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом — створюючи резюме PDF з історії розмов і зберігаючи всі дані локально."
+item_description: "Àkàndé: це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом: створюючи резюме PDF з історії розмов і зберігаючи всі дані локально."
 item_guid: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance/rss.xml"
 item_link: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance/rss.xml"
 item_pub_date: "Mon, 12 Feb 2024 11:12:12 +0000"
@@ -88,7 +88,7 @@ msapplication-navbutton-color: "0, 67, 165"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àkàndé — це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом — створюючи резюме PDF з історії розмов і зберігаючи всі дані локально."
+twitter_description: "Àkàndé: це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом: створюючи резюме PDF з історії розмов і зберігаючи всі дані локально."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Логотип Себастьяна Руссо"
 twitter_site: "@wwdseb"
@@ -105,19 +105,19 @@ site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
 
-excerpt: "Àkàndé — це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом — створюючи резюме PDF з історії розмов за допомогою fpdf2 та зберігаючи всі дані локально без хмарного збереження."
+excerpt: "Àkàndé: це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом: створюючи резюме PDF з історії розмов за допомогою fpdf2 та зберігаючи всі дані локально без хмарного збереження."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Стислий зміст статті">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Àkàndé — це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом — створюючи резюме PDF з історії розмов і зберігаючи всі дані локально.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Àkàndé: це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper, генерацію відповідей GPT-4 та локальний кеш відповідей SQLite у робочий процес, керований голосом: створюючи резюме PDF з історії розмов і зберігаючи всі дані локально.</p>
 <p class="post-lead-heading"><strong>Ключові висновки</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Огляд конвеєра.</strong> Кожна окрема взаємодія з Àkàndé виконується за такою послідовністю:.</li>
   <li><strong>Інтеграція з OpenAI: Chat Completions та Whisper.</strong> Àkàndé використовує openai Python SDK як для розпізнавання мовлення, так і для генерації тексту.</li>
   <li><strong>Кеш відповідей SQLite.</strong> Схема кешу є мінімальною:.</li>
-  <li><strong>Генерація резюме PDF.</strong> Для експорту в PDF використовується fpdf2 — підтримувана бібліотека PDF для Python без бінарних залежностей:.</li>
+  <li><strong>Генерація резюме PDF.</strong> Для експорту в PDF використовується fpdf2: підтримувана бібліотека PDF для Python без бінарних залежностей:.</li>
 </ul>
 <p class="post-lead-related"><strong>Пов'язані матеріали:</strong> <a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">Індекс хмарних банківських послуг у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість</a>, <a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026">Індекс агентного ШІ для банків у 2026 році: вимірювання автономності, управління, підзвітності та бізнес-впливу</a>, <a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Найкраща архітектура хмарної інфраструктури у 2026 році: орієнтований на ШІ, мультихмарний та квантово-орієнтований план для фінансових послуг</a>.</p>
 </aside>
@@ -125,13 +125,13 @@ last_reviewed: "2026-05-24"
 
 > **Основні висновки / Стислий звіт**
 >
-> - **[Àkàndé ⧉][00]** — це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper (speech-to-text), генерацію відповідей GPT-4 (chat completions), локальний кеш відповідей SQLite та експорт у PDF за допомогою fpdf2 в єдиний керований голосом робочий процес, що не потребує хмарного сховища та локальних ваг моделей ШІ.
+> - **[Àkàndé ⧉][00]**: це голосовий асистент Python із відкритим вихідним кодом, який об'єднує розпізнавання мовлення OpenAI Whisper (speech-to-text), генерацію відповідей GPT-4 (chat completions), локальний кеш відповідей SQLite та експорт у PDF за допомогою fpdf2 в єдиний керований голосом робочий процес, що не потребує хмарного сховища та локальних ваг моделей ШІ.
 > - **Кеш SQLite** зберігає хеші SHA-256 нормалізованих рядків запитів, зіставлені з необробленим текстом відповідей API; потрапляння в кеш (cache hits) коштують нуль токенів і повертаються менш ніж за 10 мс, що робить повторні запити (наприклад, перегляд рішення, прийнятого раніше під час зустрічі) фактично безкоштовними.
-> - **Багатокроковий діалог** підтримується шляхом побудови списку `messages` у пам'яті та його передачі під час кожного виклику Chat Completions API — модель отримує повну історію сесії, тому може посилатися на попередні репліки, ціною чого є поступове збільшення використання токенів із кожним кроком.
+> - **Багатокроковий діалог** підтримується шляхом побудови списку `messages` у пам'яті та його передачі під час кожного виклику Chat Completions API: модель отримує повну історію сесії, тому може посилатися на попередні репліки, ціною чого є поступове збільшення використання токенів із кожним кроком.
 > - **Генерація резюме PDF** серіалізує список `messages` сесії у відформатований документ fpdf2: репліки користувача та асистента маркуються, додаються мітки часу, а автоматичне розбиття на сторінки підтримує сесії будь-якої тривалості; файл записується у локальну файлову систему, а не завантажується у хмару.
-> - **Межа приватності:** пристрій залишає лише активний запит (і історія сесії в межах вікна контексту) — жодні аудіозаписи, транскрипти чи кешовані відповіді не надсилаються до жодних сторонніх сервісів, окрім API OpenAI.
+> - **Межа приватності:** пристрій залишає лише активний запит (і історія сесії в межах вікна контексту), жодні аудіозаписи, транскрипти чи кешовані відповіді не надсилаються до жодних сторонніх сервісів, окрім API OpenAI.
 
-[**Àkàndé ⧉**][00] — це голосовий асистент Python із відкритим вихідним кодом, побудований на базі трьох компонованих елементів: OpenAI Whisper для розпізнавання мовлення, GPT-4 Chat Completions API для розуміння та генерації мови, а також локальної бази даних SQLite для кешування відповідей і збереження сесій. Результатом є керований голосом робочий процес, який можна запустити на ноутбуці без локальних ваг моделей, інфраструктури автономного зберігання або стеку контейнерів.
+[**Àkàndé ⧉**][00]: це голосовий асистент Python із відкритим вихідним кодом, побудований на базі трьох компонованих елементів: OpenAI Whisper для розпізнавання мовлення, GPT-4 Chat Completions API для розуміння та генерації мови, а також локальної бази даних SQLite для кешування відповідей і збереження сесій. Результатом є керований голосом робочий процес, який можна запустити на ноутбуці без локальних ваг моделей, інфраструктури автономного зберігання або стеку контейнерів.
 
 У цій статті описано технічну архітектуру кожного компонента, конструктивні рішення щодо кешування та багатокрокового контексту, а також конвеєр експорту в PDF.
 
@@ -139,12 +139,12 @@ last_reviewed: "2026-05-24"
 
 Кожна окрема взаємодія з Àkàndé виконується за такою послідовністю:.
 
-1. **Захоплення аудіо** — користувач говорить; застосунок записує аудіо в тимчасовий файл WAV за допомогою `sounddevice` або сумісної аудіобібліотеки.
-2. **Перетворення мовлення на текст** — файл WAV надсилається до `openai.audio.transcriptions.create()` (Whisper API); транскрипт повертається у вигляді звичайного рядка.
-3. **Пошук у кеші** — транскрипт нормалізується (переводиться в нижній регістр, зайві пробіли видаляються) і хешується за алгоритмом SHA-256; отриманий хеш шукається в локальній таблиці SQLite `response_cache`.
-4. **Виклик API або потрапляння в кеш** — у разі промаху транскрипт додається до списку `messages` сесії та надсилається до `openai.chat.completions.create()`; текст відповіді зберігається в кеші.
-5. **Перетворення тексту на мовлення** — текст відповіді перетворюється на аудіо за допомогою кінцевої точки `openai.audio.speech.create()` (TTS) або локальної бібліотеки TTS і відтворюється.
-6. **Експорт у PDF** (за запитом) — повний список `messages` серіалізується у відформатований документ fpdf2 і записується на диск.
+1. **Захоплення аудіо**: користувач говорить; застосунок записує аудіо в тимчасовий файл WAV за допомогою `sounddevice` або сумісної аудіобібліотеки.
+2. **Перетворення мовлення на текст**: файл WAV надсилається до `openai.audio.transcriptions.create()` (Whisper API); транскрипт повертається у вигляді звичайного рядка.
+3. **Пошук у кеші**: транскрипт нормалізується (переводиться в нижній регістр, зайві пробіли видаляються) і хешується за алгоритмом SHA-256; отриманий хеш шукається в локальній таблиці SQLite `response_cache`.
+4. **Виклик API або потрапляння в кеш**: у разі промаху транскрипт додається до списку `messages` сесії та надсилається до `openai.chat.completions.create()`; текст відповіді зберігається в кеші.
+5. **Перетворення тексту на мовлення**: текст відповіді перетворюється на аудіо за допомогою кінцевої точки `openai.audio.speech.create()` (TTS) або локальної бібліотеки TTS і відтворюється.
+6. **Експорт у PDF** (за запитом): повний список `messages` серіалізується у відформатований документ fpdf2 і записується на диск.
 
 ## Інтеграція з OpenAI: Chat Completions та Whisper
 
@@ -191,7 +191,7 @@ messages = [
 ]
 ```
 
-Встановлення значення `temperature=0.2` зменшує творчу варіативність на користь детермінізму — це важливо для фактологічних запитів, наприклад, для згадування рішення, прийнятого раніше під час сесії.
+Встановлення значення `temperature=0.2` зменшує творчу варіативність на користь детермінізму: це важливо для фактологічних запитів, наприклад, для згадування рішення, прийнятого раніше під час сесії.
 
 ## Кеш відповідей SQLite
 
@@ -235,7 +235,7 @@ def cache_set(conn: sqlite3.Connection, query: str, response: str) -> None:
 
 ## Генерація резюме PDF
 
-Для експорту в PDF використовується [fpdf2](https://py-pdf.github.io/fpdf2/) — підтримувана бібліотека PDF для Python, яка не має бінарних залежностей:.
+Для експорту в PDF використовується [fpdf2](https://py-pdf.github.io/fpdf2/): підтримувана бібліотека PDF для Python, яка не має бінарних залежностей:.
 
 ```python
 from fpdf import FPDF
@@ -248,7 +248,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -274,7 +274,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 2. Виклики Chat Completions API передають список `messages` сесії, який може містити повну історію розмови для багатокрокових сесій.
 3. База даних SQLite та PDF-файли зберігаються виключно в локальній файловій системі; фонова синхронізація з будь-яким хмарним сервісом не виконується.
 
-Для бізнес-сценаріїв керівного рівня, які стосуються чутливих тем — обговорення злиттів та поглинань (M&A), кадрових питань, регуляторної стратегії — перед розгортанням слід перевірити історію сесії, що передається до API, на відповідність політиці використання ШІ в організації. Обмеження `max_tokens` у системній підказці можна використовувати для запобігання ненавмисній передачі контексту, що виходить за межі запланованого розкриття інформації.
+Для бізнес-сценаріїв керівного рівня, які стосуються чутливих тем (обговорення злиттів та поглинань (M&A), кадрових питань, регуляторної стратегії) перед розгортанням слід перевірити історію сесії, що передається до API, на відповідність політиці використання ШІ в організації. Обмеження `max_tokens` у системній підказці можна використовувати для запобігання ненавмисній передачі контексту, що виходить за межі запланованого розкриття інформації.
 
 ## Часті запитання
 
@@ -292,7 +292,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 
 ## Джерела
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. Документація платформи OpenAI, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. Документація платформи OpenAI, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. Документація платформи OpenAI, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. та ін. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html
@@ -305,9 +305,9 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Пов'язані матеріали</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="Індекс хмарних банківських послуг у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість" tabindex="-1"><img alt="Шаблон друкованої плати, що переходить у силует міста — візуальний образ, обраний для хмарних банківських послуг: примітиви інженерії платформ, інтегровані в операційну структуру банку." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">Індекс хмарних банківських послуг у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="Індекс хмарних банківських послуг у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість" tabindex="-1"><img alt="Шаблон друкованої плати, що переходить у силует міста, візуальний образ, обраний для хмарних банківських послуг: примітиви інженерії платформ, інтегровані в операційну структуру банку." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">Індекс хмарних банківських послуг у 2026 році: DORA, інженерія платформ, суверенна хмара та операційна стійкість</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026" class="related-media" aria-label="Індекс агентного ШІ для банків у 2026 році: вимірювання автономності, управління, підзвітності та бізнес-впливу" tabindex="-1"><img alt="Схема індексу агентного ШІ для банків та фінансових установ у 2026 році" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026">Індекс агентного ШІ для банків у 2026 році: вимірювання автономності, управління, підзвітності та бізнес-впливу</a></h3><p><time datetime="2026-06-03">2026-06-03</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Найкраща архітектура хмарної інфраструктури у 2026 році: орієнтований на ШІ, мультихмарний та квантово-орієнтований план для фінансових послуг" tabindex="-1"><img alt="Схема хмарної архітектури з шести стовпів для 2026 року — орієнтована на ШІ, мультихмарна, безсерверна, периферійна, DevSecOps та екологічний дизайн, з накладанням периферійних досліджень CloudCDN" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Найкраща архітектура хмарної інфраструктури у 2026 році: орієнтований на ШІ, мультихмарний та квантово-орієнтований план для фінансових послуг</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Найкраща архітектура хмарної інфраструктури у 2026 році: орієнтований на ШІ, мультихмарний та квантово-орієнтований план для фінансових послуг" tabindex="-1"><img alt="Схема хмарної архітектури з шести стовпів для 2026 року, орієнтована на ШІ, мультихмарна, безсерверна, периферійна, DevSecOps та екологічний дизайн, з накладанням периферійних досліджень CloudCDN" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Найкраща архітектура хмарної інфраструктури у 2026 році: орієнтований на ШІ, мультихмарний та квантово-орієнтований план для фінансових послуг</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

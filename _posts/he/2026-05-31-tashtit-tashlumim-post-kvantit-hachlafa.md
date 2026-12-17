@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "חומר מפתח קריפטוגרפי שוקע אל מים כחולים עמוקים — המחשה לאיסוף-עכשיו-פענוח-מאוחר-יותר של הודעות תשלום שמעטפות RSA ו-ECC שלהן לא ישרדו מחשב קוונטי רלוונטי קריפטוגרפית"
+banner_alt: "חומר מפתח קריפטוגרפי שוקע אל מים כחולים עמוקים: המחשה לאיסוף-עכשיו-פענוח-מאוחר-יותר של הודעות תשלום שמעטפות RSA ו-ECC שלהן לא ישרדו מחשב קוונטי רלוונטי קריפטוגרפית"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "קריפטוגרפיה פוסט-קוונטית, תשלומי PQC, גמישות קריפטוגרפית, איסוף-עכשיו-פענוח-מאוחר-יותר, HNDL, תקני NIST פוסט-קוונטיים, ML-KEM, ML-DSA, FIPS 203, FIPS 204, הגירת ערוצי תשלומים, ISO 20022 PQC, החלפת SWIFT MT, HSM, קריסת PKI, חוסן תפעולי, Quantum Computing Cybersecurity Preparedness Act"
 language: "he"
-excerpt: "איסוף-עכשיו-פענוח-מאוחר-יותר הופך הודעות תשלום מוגנות-TLS של היום לחשיפה מפוענחת של מחר. ML-KEM ו-ML-DSA גדולים בסדר גודל ממפתחות RSA ו-ECC שעבורם הוגדרו הערוצים המורשתיים — התאמה גוררת פיצול, השהיה ומיצוי HSM. ההחלטה הארכיטקטונית של 2026 היא אם לטלא או להחליף לפני שהשעון הרגולטורי יאזל."
+excerpt: "איסוף-עכשיו-פענוח-מאוחר-יותר הופך הודעות תשלום מוגנות-TLS של היום לחשיפה מפוענחת של מחר. ML-KEM ו-ML-DSA גדולים בסדר גודל ממפתחות RSA ו-ECC שעבורם הוגדרו הערוצים המורשתיים: התאמה גוררת פיצול, השהיה ומיצוי HSM. ההחלטה הארכיטקטונית של 2026 היא אם לטלא או להחליף לפני שהשעון הרגולטורי יאזל."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "he_IL"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="תקציר המאמר">
-<p class="post-lead-tldr"><strong>תקציר.</strong> המעטפות הקריפטוגרפיות הנושאות תשלומי SWIFT MT ו-ISO 20022 נמדדו עבור RSA-2048 ו-ECC. האלגוריתמים הפוסט-קוונטיים שתוקננו על ידי NIST — ML-KEM (FIPS 203) ו-ML-DSA (FIPS 204) — מייצרים מפתחות ציבוריים וחתימות גדולים פי עשרים. התאמה של עומסים אלה לתוך ערוצים מורשתיים גורמת לפיצול חבילות, מיצוי HSM וזנבות השהיה שצוותי תפעול אינם יכולים לספוג. איסוף-עכשיו-פענוח-מאוחר-יותר מסיר את האפשרות להמתין. הבחירה הארכיטקטונית הניתנת להגנה ב-2026 היא החלפה על גבי ערוצים גמישים קריפטוגרפית, לא טלאי.</p>
+<p class="post-lead-tldr"><strong>תקציר.</strong> המעטפות הקריפטוגרפיות הנושאות תשלומי SWIFT MT ו-ISO 20022 נמדדו עבור RSA-2048 ו-ECC. האלגוריתמים הפוסט-קוונטיים שתוקננו על ידי NIST, ML-KEM (FIPS 203) ו-ML-DSA (FIPS 204), מייצרים מפתחות ציבוריים וחתימות גדולים פי עשרים. התאמה של עומסים אלה לתוך ערוצים מורשתיים גורמת לפיצול חבילות, מיצוי HSM וזנבות השהיה שצוותי תפעול אינם יכולים לספוג. איסוף-עכשיו-פענוח-מאוחר-יותר מסיר את האפשרות להמתין. הבחירה הארכיטקטונית הניתנת להגנה ב-2026 היא החלפה על גבי ערוצים גמישים קריפטוגרפית, לא טלאי.</p>
 <p class="post-lead-heading"><strong>נקודות מפתח</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL הוא הפסד של 2026, לא סיכון של 2035.</strong> תעבורת תשלומים מוצפנת שנלכדת היום מפוענחת ביום שבו מגיע מחשב קוונטי רלוונטי קריפטוגרפית — והשעון הרגולטורי כבר רץ.</li>
+  <li><strong>HNDL הוא הפסד של 2026, לא סיכון של 2035.</strong> תעבורת תשלומים מוצפנת שנלכדת היום מפוענחת ביום שבו מגיע מחשב קוונטי רלוונטי קריפטוגרפית: והשעון הרגולטורי כבר רץ.</li>
   <li><strong>בעיית הגודל שוברת ערוצים מורשתיים.</strong> מפתחות ציבוריים של ML-KEM-768 הם 1,184 בתים; חתימות ML-DSA-65 הן 3,309 בתים. SWIFT MT ויישומי ISO 20022 רבים מעולם לא נמדדו לכך.</li>
-  <li><strong>חיי המדף של ההתאמה נמדדים בחודשים, לא בשנים.</strong> טלאי שמוציא RSA מערוצים פעילים קונה זמן לתוכנית החלפה — הוא איננו ההחלפה.</li>
+  <li><strong>חיי המדף של ההתאמה נמדדים בחודשים, לא בשנים.</strong> טלאי שמוציא RSA מערוצים פעילים קונה זמן לתוכנית החלפה: הוא איננו ההחלפה.</li>
   <li><strong>גמישות קריפטוגרפית היא תכונת התכן העמידה היחידה.</strong> בחירת אלגוריתם חייבת להיות פרמטר תצורה, לא הנחה נושאת.</li>
-  <li><strong>קריסת PKI היא מצב הכשל המערכתי.</strong> כאשר אלגוריתם החתימה של רשות אישורים נשבר, כל אישור שמתחתיה חדל להיות ראיה — זו החשיפה המוסדית שיש לנהל.</li>
+  <li><strong>קריסת PKI היא מצב הכשל המערכתי.</strong> כאשר אלגוריתם החתימה של רשות אישורים נשבר, כל אישור שמתחתיה חדל להיות ראיה: זו החשיפה המוסדית שיש לנהל.</li>
 </ul>
 <p class="post-lead-related"><strong>קריאה נוספת:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">איפוס הקריפטוגרפיה הקוונטית ב-2026: תקני PQC, ביטחון QKD ועבודת ההגירה שבנקים אינם יכולים לדחות</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">אבטחת הספר: מדריך ברמת דירקטוריון להגירה פוסט-קוונטית במימון תאגידי</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">ארכיטקטורת תשתית הענן הטובה ביותר ב-2026: שרטוט AI-נטיב, רב-ענני ומודע-קוונטית לשירותים פיננסיים</a>.</p>
 </aside>
 <!-- lead-end -->
 
-הפרימיטיבים הקריפטוגרפיים המאמתים כל תשלום סיטונאי בייצור היום — RSA, ECDSA, ECDH — הם בעלי תאריך תפוגה. ה-[Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") האמריקאי כתב תאריך תפוגה זה לתוך דיני הרכש הפדרליים בסוף 2022. [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") הכניס את אותה תפוגה למסגרת הפיקוחית של בנקים מרכזיים. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") ו-[FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") פרסמו את התחליפים באוגוסט 2024.
+הפרימיטיבים הקריפטוגרפיים המאמתים כל תשלום סיטונאי בייצור היום (RSA, ECDSA, ECDH) הם בעלי תאריך תפוגה. ה-[Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") האמריקאי כתב תאריך תפוגה זה לתוך דיני הרכש הפדרליים בסוף 2022. [BIS Working Paper No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") הכניס את אותה תפוגה למסגרת הפיקוחית של בנקים מרכזיים. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") ו-[FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") פרסמו את התחליפים באוגוסט 2024.
 
 תשתית התשלומים טרם הפנימה את משמעות הדבר.
 
@@ -123,13 +123,13 @@ site_software: "Static Site Generator, Rust"
 
 ## איסוף עכשיו, פענוח מאוחר יותר: מודל האיום שמסיר את האפשרות להמתין
 
-HNDL הופך את ציר הזמן הקריפטוגרפי הרגיל. הערכת סיכונים מסורתית שואלת מתי האיום מתממש. HNDL שואל מתי הנתונים שנלכדו היום הופכים שימושיים ליריב. עבור הודעות תשלום — זהויות מוטבים, מספרי חשבון, נתוני העברות מובנים, עומסי בדיקת סנקציות, הוראות סליקה תוך-בנקאיות — חלון הרגישות הוא שנים עד עשורים. רוב התעבורה הזו מוקלטת איפשהו כרגע.
+HNDL הופך את ציר הזמן הקריפטוגרפי הרגיל. הערכת סיכונים מסורתית שואלת מתי האיום מתממש. HNDL שואל מתי הנתונים שנלכדו היום הופכים שימושיים ליריב. עבור הודעות תשלום (זהויות מוטבים, מספרי חשבון, נתוני העברות מובנים, עומסי בדיקת סנקציות, הוראות סליקה תוך-בנקאיות) חלון הרגישות הוא שנים עד עשורים. רוב התעבורה הזו מוקלטת איפשהו כרגע.
 
-[לוח הזמנים של CNSA 2.0 של ה-NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") נותן למערכות ביטחון לאומי עד 2035 להשלים את המעבר. הפיקוח הפיננסי נע בלוחות זמנים מהירים יותר — [הציפיות של ה-PRA לחוסן תפעולי ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") מתייחסות לגמישות קריפטוגרפית כסיכון ריכוז של צד שלישי. הציפייה ב-2026 היא שערוצי תשלומים מהותיים יפרסמו את תוכנית ההגירה ל-PQC שלהם בדיווח החוסן העצמי שלהם.
+[לוח הזמנים של CNSA 2.0 של ה-NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") נותן למערכות ביטחון לאומי עד 2035 להשלים את המעבר. הפיקוח הפיננסי נע בלוחות זמנים מהירים יותר: [הציפיות של ה-PRA לחוסן תפעולי ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") מתייחסות לגמישות קריפטוגרפית כסיכון ריכוז של צד שלישי. הציפייה ב-2026 היא שערוצי תשלומים מהותיים יפרסמו את תוכנית ההגירה ל-PQC שלהם בדיווח החוסן העצמי שלהם.
 
 יריב ה-HNDL אינו זקוק ל-CRQC היום. היריב זקוק ל:
 
-1. **מיקום ברשת.** האזנות לכבלים תת-ימיים, לכידה ברמת ספק שירות וקופסאות ביניים שנפרצו — כולם בתחום. תעבורת תשלומים סיטונאית מתרכזת במספר קטן של נתיבי רשת.
+1. **מיקום ברשת.** האזנות לכבלים תת-ימיים, לכידה ברמת ספק שירות וקופסאות ביניים שנפרצו: כולם בתחום. תעבורת תשלומים סיטונאית מתרכזת במספר קטן של נתיבי רשת.
 2. **אחסון.** פטא-בייט של נתוני תשלומים מובנים הוא ארכיון בר-ניהול ב-2026.
 3. **סבלנות.** הלכידה אינה עולה דבר להודעה מיורטת. התשואה מגיעה מאוחר יותר.
 
@@ -154,7 +154,7 @@ HNDL הופך את ציר הזמן הקריפטוגרפי הרגיל. הערכת
 - **תפוקת HSM.** חתימת ML-DSA על מערך HSM מותקן איטית פי 3–10 מ-ECDSA לכל פעולה, על חומרה שתקציב המפתחות-לשנייה שלה כבר רץ חם במהלך חלונות אצווה של סוף יום.
 - **משקל שרשרת אישורים.** היררכיית CA בת ארבע רמות שהונפקה מחדש עם חתימות ML-DSA גדלה מ-6 KB בערך ל-60 KB בערך. כל handshake של TLS אל הערוץ משלם את זה.
 
-מסלול ההתאמה הוא טריאז' של אילוצים אלה בנפרד — מאגרים גדולים יותר כאן, HSMs מהירים יותר שם, סובלנות לפיצול בקופסאות הביניים. זהו גשר בר-הגנה של חצי שנה. זו אינה ארכיטקטורה.
+מסלול ההתאמה הוא טריאז' של אילוצים אלה בנפרד: מאגרים גדולים יותר כאן, HSMs מהירים יותר שם, סובלנות לפיצול בקופסאות הביניים. זהו גשר בר-הגנה של חצי שנה. זו אינה ארכיטקטורה.
 
 ## התאמה מול החלפה: ההחלטה המגדירה את התוכנית
 
@@ -167,7 +167,7 @@ HNDL הופך את ציר הזמן הקריפטוגרפי הרגיל. הערכת
 - מאגרי MT גדולים יותר ומדיניות MTU הדוקה יותר ב-VPN של תשלומים.
 - עדכוני קושחת HSM היכן שספקים תומכים בפרימיטיבים PQC; החלפת HSM מלאה היכן שאינם.
 
-עבודה זו ניתנת לביצוע. היא אינה מתקנת את הבעיה היסודית, שהיא ש-SWIFT MT ויישומי ISO 20022 רבים מקודדים את המעטפה הקריפטוגרפית בתוך פורמט הודעה המקבע את האלגוריתם. מעבר האלגוריתם הבא — וכזה יהיה, כש-ML-KEM יציג בסופו של דבר חולשה או כשתקן חדש יחליף אותו — מריץ את אותה הגירה שוב על אותם ערוצים.
+עבודה זו ניתנת לביצוע. היא אינה מתקנת את הבעיה היסודית, שהיא ש-SWIFT MT ויישומי ISO 20022 רבים מקודדים את המעטפה הקריפטוגרפית בתוך פורמט הודעה המקבע את האלגוריתם. מעבר האלגוריתם הבא (וכזה יהיה, כש-ML-KEM יציג בסופו של דבר חולשה או כשתקן חדש יחליף אותו) מריץ את אותה הגירה שוב על אותם ערוצים.
 
 החלפה משמעה לקבל שהשכבה הקריפטוגרפית אינה תכונה של פורמט ההודעה. היא תכונה של שירות מעטפה נפרד שפורמט ההודעה קורא לו. באופן קונקרטי:
 
@@ -198,7 +198,7 @@ HNDL הופך את ציר הזמן הקריפטוגרפי הרגיל. הערכת
 
 ### בנקים גלובליים
 
-בנקים גלובליים מפעילים את מערכי ה-HSM המותקנים הגדולים ביותר, את שרשראות האישורים הארוכות ביותר ואת נתיבי הרשת המורכבים ביותר בין צדדים נגדיים. הסיכון השולט אינו בחירת אלגוריתם — אלא עלות התיאום של החלפת אלגוריתמים על פני מאות שירותים פנימיים ועשרות צדדים נגדיים חיצוניים בו-זמנית.
+בנקים גלובליים מפעילים את מערכי ה-HSM המותקנים הגדולים ביותר, את שרשראות האישורים הארוכות ביותר ואת נתיבי הרשת המורכבים ביותר בין צדדים נגדיים. הסיכון השולט אינו בחירת אלגוריתם: אלא עלות התיאום של החלפת אלגוריתמים על פני מאות שירותים פנימיים ועשרות צדדים נגדיים חיצוניים בו-זמנית.
 
 ההנחיה היא לממן את ה-CA תומך-PQC, את גבול התעבורה הגמיש קריפטוגרפית ואת שירות החתימה המפורמטר-אלגוריתם כעבודת 2026, לפני שערוץ בודד מותאם. ההתאמה הופכת אז לשינוי ייצור שגרתי בתוך מסגרת מוכרת. ללא המסגרת, כל התאמת ערוץ מנהלת מחדש את אותן החלטות ארכיטקטוניות.
 
@@ -206,17 +206,17 @@ HNDL הופך את ציר הזמן הקריפטוגרפי הרגיל. הערכת
 
 לבנקים אזוריים יש פחות שטח אלגוריתמי אך באופן יחסי פחות אנשי מקצוע מתמחים. הסיכון השולט הוא תלות בספק HSM באלגוריתמים שהספק לא התחייב לתמוך בהם.
 
-ההנחיה היא לכתוב תמיכת PQC — במיוחד ML-KEM ו-ML-DSA, עם מסלול שדרוג קושחה נבדק — לכל חידוש חוזה HSM החל מ-2026. בנקים ללא סעיף זה יורשים החלפת חומרה כפויה בלוח הזמנים של הספק, לא בלוח הזמנים שלהם.
+ההנחיה היא לכתוב תמיכת PQC (במיוחד ML-KEM ו-ML-DSA, עם מסלול שדרוג קושחה נבדק) לכל חידוש חוזה HSM החל מ-2026. בנקים ללא סעיף זה יורשים החלפת חומרה כפויה בלוח הזמנים של הספק, לא בלוח הזמנים שלהם.
 
 ### Fintechs ו-PSPs
 
 ספקי שירותי תשלום ו-fintechs יושבים בדרך כלל בין צד נגדי בנקאי לבין סוחר או מערכת משתמש קצה. החשיפה הקריפטוגרפית שלהם היא גבול ה-API משני הצדדים.
 
-ההנחיה היא לפרסם ממשק TLS היברידי — קלאסי בתוספת ML-KEM — בצד הפונה לבנק כמינימום בשיחות מסחריות של 2026. ה-fintech המגיע עם יכולת פעולה הדדית PQC שכבר הודגמה זוכה במחזורי שילוב מול ה-fintech שעדיין לא התחיל.
+ההנחיה היא לפרסם ממשק TLS היברידי, קלאסי בתוספת ML-KEM, בצד הפונה לבנק כמינימום בשיחות מסחריות של 2026. ה-fintech המגיע עם יכולת פעולה הדדית PQC שכבר הודגמה זוכה במחזורי שילוב מול ה-fintech שעדיין לא התחיל.
 
 ### גזברים תאגידיים
 
-גזברים אינם מפעילים ישירות תשתית קריפטוגרפית. הם כן צורכים אותה — כל API בנקאי, כל העברת קובץ מאובטחת, כל אישור חתום תלוי ב-PKI של הבנק.
+גזברים אינם מפעילים ישירות תשתית קריפטוגרפית. הם כן צורכים אותה: כל API בנקאי, כל העברת קובץ מאובטחת, כל אישור חתום תלוי ב-PKI של הבנק.
 
 ההנחיה היא להוסיף שלוש שאלות לכל RFP בנקאי ב-2026: באילו אלגוריתמי PQC הבנק משתמש היום ב-TLS פונה-לקוח, מה תוכנית הבנק לאישורי תשלום חתומי ML-DSA, וכיצד הבנק מתכוון לשמר אפשרות אימות של רשומות חתומות היסטוריות ברגע ש-RSA יוצא מכלל שימוש. בנקים שאינם יכולים לענות על שאלות אלה מאותתים משהו על מוכנותם ההנדסית היסודית.
 
@@ -250,17 +250,17 @@ SLH-DSA (הגרסה המתוקננת של SPHINCS+) הוא מבוסס-Hash ול�
 
 **מהו הדבר היחיד בעל המינוף הגבוה ביותר למימון תחילה?**
 
-רשות אישורים כפופה תומכת-PQC, משולבת ב-PKI הקיים, היכולה להנפיק אישורים דו-אלגוריתמיים (RSA בתוספת ML-DSA) מבלי לשבש את אמון הייצור. הדבר מבסס את פרימיטיב הסיבוב. כל השאר — שדרוגי תעבורה, תכנון מחיצות HSM, שינויי מעטפת הודעה — ניתן לתזמן סביבו.
+רשות אישורים כפופה תומכת-PQC, משולבת ב-PKI הקיים, היכולה להנפיק אישורים דו-אלגוריתמיים (RSA בתוספת ML-DSA) מבלי לשבש את אמון הייצור. הדבר מבסס את פרימיטיב הסיבוב. כל השאר (שדרוגי תעבורה, תכנון מחיצות HSM, שינויי מעטפת הודעה) ניתן לתזמן סביבו.
 
 ## מקורות
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="אודות הכותב"><img alt="פורטרט של Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">טכנולוג בנקאות בכיר הכותב על AI יישומי, הגירת ISO 20022, קריפטוגרפיה פוסט-קוונטית לשירותים פיננסיים והשינוי המבני של תשלומים סיטונאיים.</span><span class="author-credentials">20+ שנים ב-HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">פרופיל מלא</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ SLH-DSA (הגרסה המתוקננת של SPHINCS+) הוא מבוסס-Hash ול�
 <h2 id="related-heading" class="related-heading">קריאה נוספת</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="איפוס הקריפטוגרפיה הקוונטית ב-2026: תקני PQC, ביטחון QKD ועבודת ההגירה שבנקים אינם יכולים לדחות" tabindex="-1"><img alt="מפת הגירה לקריפטוגרפיה קוונטית-בטוחה ל-2026 המציגה תקני NIST PQC, עבודת פרוטוקול היברידי, ביטחון QKD, גמישות קריפטוגרפית ושכבות סיכון נתוני בנקים" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">איפוס הקריפטוגרפיה הקוונטית ב-2026: תקני PQC, ביטחון QKD ועבודת ההגירה שבנקים אינם יכולים לדחות</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="אבטחת הספר: מדריך ברמת דירקטוריון להגירה פוסט-קוונטית במימון תאגידי" tabindex="-1"><img alt="תרשים מפת דרכים להגירה לקריפטוגרפיה פוסט-קוונטית — תשתית בנקאות תאגידית במעבר מ-RSA ל-ML-KEM ול-ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">אבטחת הספר: מדריך ברמת דירקטוריון להגירה פוסט-קוונטית במימון תאגידי</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="ארכיטקטורת תשתית הענן הטובה ביותר ב-2026: שרטוט AI-נטיב, רב-ענני ומודע-קוונטית לשירותים פיננסיים" tabindex="-1"><img alt="תרשים ארכיטקטורת ענן מבוסס שישה עמודים ל-2026 — AI-נטיב, רב-ענני, ללא שרת, קצה, DevSecOps ותכן בר-קיימא" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">ארכיטקטורת תשתית הענן הטובה ביותר ב-2026: שרטוט AI-נטיב, רב-ענני ומודע-קוונטית לשירותים פיננסיים</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="אבטחת הספר: מדריך ברמת דירקטוריון להגירה פוסט-קוונטית במימון תאגידי" tabindex="-1"><img alt="תרשים מפת דרכים להגירה לקריפטוגרפיה פוסט-קוונטית, תשתית בנקאות תאגידית במעבר מ-RSA ל-ML-KEM ול-ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">אבטחת הספר: מדריך ברמת דירקטוריון להגירה פוסט-קוונטית במימון תאגידי</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="ארכיטקטורת תשתית הענן הטובה ביותר ב-2026: שרטוט AI-נטיב, רב-ענני ומודע-קוונטית לשירותים פיננסיים" tabindex="-1"><img alt="תרשים ארכיטקטורת ענן מבוסס שישה עמודים ל-2026, AI-נטיב, רב-ענני, ללא שרת, קצה, DevSecOps ותכן בר-קיימא" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">ארכיטקטורת תשתית הענן הטובה ביותר ב-2026: שרטוט AI-נטיב, רב-ענני ומודע-קוונטית לשירותים פיננסיים</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

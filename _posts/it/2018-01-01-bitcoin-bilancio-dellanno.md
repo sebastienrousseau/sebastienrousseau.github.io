@@ -18,10 +18,10 @@ keywords: "Bitcoin, criptovaluta, blockchain, P2P, doppia spesa, mining, proof-o
 >
 > **Punti chiave**
 >
-> - **Contante elettronico decentralizzato** — Bitcoin ha introdotto un libro mastro pubblico distribuito (blockchain) capace di prevenire la doppia spesa senza un unico punto di controllo.
-> - **Scarsità programmata** — il tetto di 21 milioni di BTC conferisce al protocollo un valore economico intrinseco e una politica monetaria prevedibile.
-> - **Incentivi crittoeconomici** — la ricompensa di mining e le commissioni di transazione allineano i partecipanti verso la sicurezza della rete.
-> - **Catalizzatore di innovazione** — Bitcoin ha aperto la strada alla finanza decentralizzata, alle attività digitali e all'esplorazione delle valute digitali delle banche centrali (CBDC).
+> - **Contante elettronico decentralizzato**: Bitcoin ha introdotto un libro mastro pubblico distribuito (blockchain) capace di prevenire la doppia spesa senza un unico punto di controllo.
+> - **Scarsità programmata**: il tetto di 21 milioni di BTC conferisce al protocollo un valore economico intrinseco e una politica monetaria prevedibile.
+> - **Incentivi crittoeconomici**: la ricompensa di mining e le commissioni di transazione allineano i partecipanti verso la sicurezza della rete.
+> - **Catalizzatore di innovazione**: Bitcoin ha aperto la strada alla finanza decentralizzata, alle attività digitali e all'esplorazione delle valute digitali delle banche centrali (CBDC).
 
 ---
 

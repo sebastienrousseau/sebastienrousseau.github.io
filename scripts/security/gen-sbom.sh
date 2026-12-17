@@ -4,8 +4,8 @@
 # improvement-plan-2026.md Phase 2.1 / ADR-0004. The site is built by the
 # Python pipeline in requirements.txt (plus the ssg Rust toolchain, pinned in
 # ADR-0002). This emits a CycloneDX SBOM of the *resolved runtime* Python deps
-# — installed into a throwaway venv so dev/test tooling (ruff, mypy, pytest)
-# never pollutes the artifact — to public/sbom.cdx.json for downstream audits.
+# installed into a throwaway venv so dev/test tooling (ruff, mypy, pytest)
+# never pollutes the artifact: to public/sbom.cdx.json for downstream audits.
 #
 # Usage: scripts/security/gen-sbom.sh [output_path]   (default: public/sbom.cdx.json)
 set -euo pipefail

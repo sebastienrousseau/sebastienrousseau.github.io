@@ -31,7 +31,7 @@ jobs:
       # the same working tree by hard-resetting between builds. The old
       # multi-checkout pattern (head/ + base/ subdirectories) made the
       # SSG `extract metadata` phase fail with "No valid front matter
-      # found" — ssg only builds cleanly with CWD at the repo root, which
+      # found": ssg only builds cleanly with CWD at the repo root, which
       # is exactly the single-checkout pattern ci.yml uses successfully.
       - name: Checkout (full history)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7

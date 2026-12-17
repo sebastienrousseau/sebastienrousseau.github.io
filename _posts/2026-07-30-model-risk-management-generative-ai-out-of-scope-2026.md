@@ -40,7 +40,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Out of Scope Is Not Out of Risk: SR 26-2 and GenAI"
 short_name: "sebastienrousseau"
-subtitle: "A governance reading for chief risk officers and heads of model risk: the US agencies rewrote model risk management in April 2026 and expressly excluded generative and agentic AI, while the UK's technology-neutral supervisory statement continues to pull the same models in — leaving group banks running one model under two answers."
+subtitle: "A governance reading for chief risk officers and heads of model risk: the US agencies rewrote model risk management in April 2026 and expressly excluded generative and agentic AI, while the UK's technology-neutral supervisory statement continues to pull the same models in, leaving group banks running one model under two answers."
 tags: "model risk, generative AI, AI governance, SR 26-2, PRA SS1/23, EU AI Act, banking supervision, regulatory compliance, validation, third-party risk, banking"
 theme-color: "0, 83, 191"
 title: "Out of Scope Is Not Out of Risk: The 2026 Model-Risk Rewrite Left Out the Models Banks Are Actually Deploying"
@@ -81,7 +81,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "The US agencies rewrote model risk management in April 2026 and expressly excluded generative and agentic AI. Out of scope is not out of risk — and the UK's technology-neutral statement disagrees."
+twitter_description: "The US agencies rewrote model risk management in April 2026 and expressly excluded generative and agentic AI. Out of scope is not out of risk: and the UK's technology-neutral statement disagrees."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Out of Scope Is Not Out of Risk: The 2026 Model-Risk Rewrite Left Out the Models Banks Are Actually Deploying
 
-**Fifteen years of model risk doctrine was rewritten in April, and the most consequential paragraph is the one that says what the guidance does not cover.** On 17 April 2026 the Federal Reserve, the OCC and the FDIC issued revised guidance on model risk management, superseding the 2011 framework that the industry has organised itself around for a decade and a half. The revision is careful, risk-based and largely welcome. It also states, in terms, that generative AI and agentic AI models are not within its scope — with a request for information to follow. Banks are therefore in an interval: deploying the models the framework excludes, under a framework that has not yet been written.
+**Fifteen years of model risk doctrine was rewritten in April, and the most consequential paragraph is the one that says what the guidance does not cover.** On 17 April 2026 the Federal Reserve, the OCC and the FDIC issued revised guidance on model risk management, superseding the 2011 framework that the industry has organised itself around for a decade and a half. The revision is careful, risk-based and largely welcome. It also states, in terms, that generative AI and agentic AI models are not within its scope: with a request for information to follow. Banks are therefore in an interval: deploying the models the framework excludes, under a framework that has not yet been written.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -122,10 +122,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Executive Summary**
 >
-> - **The 2011 settlement is retired.** SR 26-2 and OCC Bulletin 2026-13, both dated 17 April 2026, supersede the long-standing 2011 guidance and its 2021 companion. The three-pillar architecture — sound development, effective challenge, ongoing monitoring — carries forward.
+> - **The 2011 settlement is retired.** SR 26-2 and OCC Bulletin 2026-13, both dated 17 April 2026, supersede the long-standing 2011 guidance and its 2021 companion. The three-pillar architecture (sound development, effective challenge, ongoing monitoring) carries forward.
 > - **Proportionality is now explicit.** The agencies say the guidance is expected to be most relevant to banking organisations with over $30 billion in total assets, while remaining relevant to smaller institutions with significant model risk. That is a meaningful change of emphasis, not a carve-out.
 > - **The AI question was deferred, not answered.** Generative and agentic AI are excluded from this guidance, with a request for information to follow addressing model risk management generally and banks' use of AI in particular.
-> - **Deferral is not permission.** The correct reading is that the agencies have not yet decided how to supervise these models — which is materially different from deciding they need no governance.
+> - **Deferral is not permission.** The correct reading is that the agencies have not yet decided how to supervise these models: which is materially different from deciding they need no governance.
 
 ## What the Agencies Actually Changed
 
@@ -171,7 +171,7 @@ The most expensive misreading available in 2026 is that exclusion from the model
 | Touches a credit or pricing decision | Consumer protection and fair lending | Can you demonstrate the outcome was not discriminatory, and reconstruct why it was reached? |
 | Sits in a customer-facing or operational process | Operational risk and resilience | What happens when it degrades, and who notices? |
 | Produces output staff rely on | Governance and senior accountability | Who owns this system, and what were they told about its limits? |
-| Is deployed in the EU or the UK | EU AI Act; PRA SS1/23 | The scoping answer here is different — see below |
+| Is deployed in the EU or the UK | EU AI Act; PRA SS1/23 | The scoping answer here is different: see below |
 
 None of those are new obligations. That is exactly the point: the April guidance narrowed what *it* covers, and moved nothing out of anything else.
 
@@ -181,7 +181,7 @@ There is also a supervisory-expectation asymmetry worth naming plainly. When a f
 
 For an institution operating on both sides of the Atlantic, the April decision creates a live divergence.
 
-The UK's supervisory statement on model risk management principles for banks, SS1/23, took effect on 17 May 2024. It is built on five principles — identification and model inventory, governance, development and implementation and use, independent validation, and mitigants for models with deficiencies — and it is deliberately technology-neutral. Artificial intelligence and machine learning are not carved out; they are contemplated.
+The UK's supervisory statement on model risk management principles for banks, SS1/23, took effect on 17 May 2024. It is built on five principles (identification and model inventory, governance, development and implementation and use, independent validation, and mitigants for models with deficiencies) and it is deliberately technology-neutral. Artificial intelligence and machine learning are not carved out; they are contemplated.
 
 So the same generative model, deployed in the same group, in the same business line, is inside the UK model-risk perimeter and outside the newly revised US one. Add the EU AI Act's obligations for a European deployment and there are three answers, not two.
 
@@ -189,7 +189,7 @@ Institutions have exactly two coherent responses.
 
 **Run one framework at the strictest standard.** Govern generative AI as though it were in scope everywhere, because it is in scope somewhere and will be in scope more broadly once the RFI resolves. This costs more now and is defensible in every jurisdiction.
 
-**Run genuinely separate perimeters.** Legally possible, operationally miserable. It means two inventories, two validation standards and two sets of evidence for one model — and the reputational exposure of explaining, after an incident, that the version of the control that would have caught it was the one applied in the other jurisdiction.
+**Run genuinely separate perimeters.** Legally possible, operationally miserable. It means two inventories, two validation standards and two sets of evidence for one model: and the reputational exposure of explaining, after an incident, that the version of the control that would have caught it was the one applied in the other jurisdiction.
 
 The first is the right answer for almost every institution large enough for this to be a question. The second is what happens by default when nobody decides.
 
@@ -199,7 +199,7 @@ The RFI is coming. The window between now and a settled framework is the part th
 
 Three commitments make that interval survivable.
 
-**Inventory now, classify later.** The single most valuable artefact is a complete register of where generative and agentic systems are actually running — including the ones procured as features inside SaaS products, which is where most of them hide. Whether each is formally a "model" under some future definition is a question you can answer once you know they exist. You cannot classify what you have not found.
+**Inventory now, classify later.** The single most valuable artefact is a complete register of where generative and agentic systems are actually running: including the ones procured as features inside SaaS products, which is where most of them hide. Whether each is formally a "model" under some future definition is a question you can answer once you know they exist. You cannot classify what you have not found.
 
 **Write the validation approach you would defend.** Traditional backtesting does not transfer cleanly to a non-deterministic system, which is precisely why the agencies deferred. That is not a reason to have no approach. Generation testing against held-out cases, human-override tracking, parallel outcome analysis against the incumbent process, and documented acceptance thresholds are all available today and all legible to a supervisor.
 
@@ -210,7 +210,7 @@ Three commitments make that interval survivable.
 1. **Re-baseline against the revised guidance now.** Confirm which of your existing models move under the explicit proportionality language, in both directions. Some will need less; some will need more.
 2. **Do not remove anything from the model inventory because of the AI exclusion.** Removal is a decision that will read very badly in hindsight, and re-discovery costs more than retention.
 3. **Tag every generative and agentic system in the inventory as pending-classification.** Make the interval visible in the register rather than absent from it.
-4. **Map each one to the frameworks it does answer to** — third-party, operational, consumer protection, fair lending — and confirm each has a named owner under those.
+4. **Map each one to the frameworks it does answer to** (third-party, operational, consumer protection, fair lending) and confirm each has a named owner under those.
 5. **Adopt the stricter transatlantic standard as group policy.** One inventory, one validation bar, one evidence pack.
 6. **Prepare an RFI response.** It is the cheapest available influence over the standard you will be examined against.
 
@@ -222,7 +222,7 @@ The agencies did something reasonable in April: they declined to write a rule fo
 No. It means generative and agentic AI models are outside the scope of *that specific guidance*. Those systems remain subject to third-party risk management, operational risk, consumer protection, fair lending and general safety-and-soundness expectations. The agencies have also committed to a request for information addressing banks' use of AI, including generative and agentic AI.
 
 **What exactly was superseded?**  
-The revised guidance, issued 17 April 2026 by the Federal Reserve, the OCC and the FDIC, supersedes the 2011 model risk management guidance and its 2021 companion. The core architecture — sound development, effective challenge, ongoing monitoring — carries forward.
+The revised guidance, issued 17 April 2026 by the Federal Reserve, the OCC and the FDIC, supersedes the 2011 model risk management guidance and its 2021 companion. The core architecture (sound development, effective challenge, ongoing monitoring) carries forward.
 
 **Does the $30 billion threshold mean smaller banks can ignore this?**  
 No. The guidance states it is expected to be most relevant to organisations above that size, and adds that it may also be relevant to smaller organisations with significant exposure to model risk because of the prevalence and complexity of their models, or activities outside traditional community banking. It is a statement of proportionality, not an exemption line.
@@ -231,7 +231,7 @@ No. The guidance states it is expected to be most relevant to organisations abov
 It diverges from it. SS1/23, effective 17 May 2024, is technology-neutral and does not exclude AI or machine learning. A group bank running the same model in both jurisdictions now faces different scoping answers, which is why governing to the stricter standard is the practical route.
 
 **Should we remove generative AI tools from our model inventory now that they are out of scope?**  
-No — and this is the decision most likely to be regretted. Inventory completeness is cheap to maintain and expensive to rebuild. Tag those systems as pending classification instead, so the register reflects what is actually deployed when the framework arrives.
+No: and this is the decision most likely to be regretted. Inventory completeness is cheap to maintain and expensive to rebuild. Tag those systems as pending classification instead, so the register reflects what is actually deployed when the framework arrives.
 
 ## References
 

@@ -25,20 +25,20 @@ def test_the_bare_listing_title_is_translated():
 
 
 def test_a_year_archive_keeps_its_year():
-    assert localised_listing_title("Articles — 2018", "ja", JA) == "記事 — 2018"
+    assert localised_listing_title("Articles: 2018", "ja", JA) == "記事：2018"
 
 
 def test_a_pillar_name_is_translated_with_its_frame():
     """The pillar name comes from listings.json, the frame from labels.json."""
-    got = localised_listing_title("Infrastructure &amp; cryptography — Editorial pillar", "ja", JA)
-    assert got == "インフラと暗号技術 — 編集の柱"
+    got = localised_listing_title("Infrastructure &amp; cryptography: Editorial pillar", "ja", JA)
+    assert got == "インフラと暗号技術：編集の柱"
 
 
 def test_a_tag_name_is_left_alone():
     """A tag is a canonical taxonomy label and appears in the URL; many are
     proper nouns (pain.001, ISO 20022, Rust)."""
-    assert localised_listing_title("Research — Articles by topic", "ja", JA) == (
-        "Research — トピック別の記事"
+    assert localised_listing_title("Research: Articles by topic", "ja", JA) == (
+        "Research：トピック別の記事"
     )
 
 
@@ -91,10 +91,10 @@ def test_a_page_with_no_title_is_untouched():
 
 def test_a_pillar_pages_h1_is_translated_too():
     """The H1 is the bare pillar name, not the full title, so the title-match
-    rewrite does not reach it — the page read Arabic in the title and English
+    rewrite does not reach it: the page read Arabic in the title and English
     in the visible heading."""
     html = (
-        "<html><head><title>Infrastructure &amp; cryptography — Editorial pillar</title>"
+        "<html><head><title>Infrastructure &amp; cryptography: Editorial pillar</title>"
         "</head><body><h1>Infrastructure &amp; cryptography</h1></body></html>"
     )
     out = localise_listing_titles(Path("ar/categories/infra/index.html"), html)
@@ -107,8 +107,8 @@ def test_a_locale_without_the_frames_is_left_alone():
     title; the page keeps the English one until the key is added."""
     assert localised_listing_title("Articles", "ja", {}) == "Articles"
     assert (
-        localised_listing_title("Research — Articles by topic", "ja", {"Articles": "記事"})
-        == "Research — Articles by topic"
+        localised_listing_title("Research: Articles by topic", "ja", {"Articles": "記事"})
+        == "Research: Articles by topic"
     )
 
 
@@ -125,8 +125,8 @@ def test_a_missing_labels_file_is_not_an_error(tmp_path, monkeypatch):
 
 def test_an_unknown_pillar_name_is_kept(tmp_path):
     """A pillar the EN map does not know stays as it is rather than vanishing."""
-    got = localised_listing_title("Some New Pillar — Editorial pillar", "ja", JA)
-    assert got == "Some New Pillar — 編集の柱"
+    got = localised_listing_title("Some New Pillar: Editorial pillar", "ja", JA)
+    assert got == "Some New Pillar：編集の柱"
 
 
 def test_a_missing_listings_file_leaves_the_pillar_name(tmp_path, monkeypatch):
@@ -136,5 +136,5 @@ def test_a_missing_listings_file_leaves_the_pillar_name(tmp_path, monkeypatch):
 
     monkeypatch.setattr(html_passes, "_LISTINGS_CACHE", {})
     monkeypatch.chdir(tmp_path)
-    got = localised_listing_title("Applied AI — Editorial pillar", "ja", JA)
-    assert got == "Applied AI — 編集の柱"
+    got = localised_listing_title("Applied AI: Editorial pillar", "ja", JA)
+    assert got == "Applied AI：編集の柱"

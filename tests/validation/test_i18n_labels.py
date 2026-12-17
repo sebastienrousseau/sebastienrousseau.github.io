@@ -21,7 +21,7 @@ can't drift silently between languages.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -38,7 +38,7 @@ I18N_DIR = ROOT / "_data" / "i18n"
 POSTS = ROOT / "_posts"
 
 # Article furniture whose accessible name comes from labels.json. These sit
-# inside <main>, so test_lang_no_leakage.py deliberately does not see them —
+# inside <main>, so test_lang_no_leakage.py deliberately does not see them:
 # it scopes to page chrome so quoted English in prose is not flagged. That
 # left 652 furniture labels across all 34 locales reading "Article summary"
 # or "About the author" to a screen reader on a translated page, plus variant

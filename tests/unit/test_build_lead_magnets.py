@@ -14,7 +14,7 @@ not a pure function of their input (see the module docstring), so an
 unconditional re-render made ./build.sh non-idempotent. The stamp tests below
 pin both directions: a matching stamp must reuse the committed PDF verbatim,
 and ANY change to the source or the pandoc options must re-render. A bug in
-either direction is silent — one leaves the tree permanently dirty, the other
+either direction is silent: one leaves the tree permanently dirty, the other
 ships a stale PDF forever.
 
 "Unusable" is the interesting case: a mise/asdf shim resolves on PATH but
@@ -40,7 +40,7 @@ import build_lead_magnets as blm
 
 
 class _Proc:
-    """Stand-in for subprocess.CompletedProcess — only returncode is read."""
+    """Stand-in for subprocess.CompletedProcess: only returncode is read."""
 
     def __init__(self, returncode: int) -> None:
         self.returncode = returncode
@@ -460,7 +460,7 @@ def test_main_force_rerenders_a_current_pdf(tmp_path, monkeypatch):
 
 def test_failed_render_leaves_no_stamp(tmp_path, monkeypatch, capsys):
     """A stamp written despite a failed render would mark a stale PDF current
-    forever — the one failure mode this scheme must never have."""
+    forever: the one failure mode this scheme must never have."""
     monkeypatch.chdir(tmp_path)
     src = tmp_path / "_data" / "lead-magnets"
     src.mkdir(parents=True)

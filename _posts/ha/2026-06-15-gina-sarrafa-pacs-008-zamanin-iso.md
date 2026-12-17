@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Ma'aikaciyar ofis tare da mataimakin murya da kwamfutar tafi-da-gidanka — alama ce ta saƙonnin biyan kuɗi tsakanin bankuna masu tsari, masu karatu da na'ura, waɗanda sarrafa pacs.008 ke sa su zama masu shirye-shirye"
+banner_alt: "Ma'aikaciyar ofis tare da mataimakin murya da kwamfutar tafi-da-gidanka: alama ce ta saƙonnin biyan kuɗi tsakanin bankuna masu tsari, masu karatu da na'ura, waɗanda sarrafa pacs.008 ke sa su zama masu shirye-shirye"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Pacs008 ɗakin karatu ne na Python na buɗaɗɗen tushe wanda ke sarrafa samar da tabbatar da saƙon canja wurin kuɗin abokin ciniki na ISO 20022 pacs.008 FI-to-FI — adireshi mai tsari, naɗaɗa BAH head.001, bincike na BIC/LEI/IBAN, gano UETR ta OpenTelemetry — an gina shi don yankan SWIFT na Nuwamba 2026."
+description: "Pacs008 ɗakin karatu ne na Python na buɗaɗɗen tushe wanda ke sarrafa samar da tabbatar da saƙon canja wurin kuɗin abokin ciniki na ISO 20022 pacs.008 FI-to-FI: adireshi mai tsari, naɗaɗa BAH head.001, bincike na BIC/LEI/IBAN, gano UETR ta OpenTelemetry: an gina shi don yankan SWIFT na Nuwamba 2026."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Sarrafa pacs.008 don Zamanin ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 kayan aikin Python ne na buɗaɗɗen tushe wanda ke sa saƙonnin canja wurin kuɗin abokin ciniki na ISO 20022 FI-to-FI su zama masu shirye-shirye — adireshi mai tsari, tabbatarwa, tafiyarwa, ƙugiyoyin bin doka, da wa'adin ƙarshe na SWIFT na Nuwamba 2026 a matsayin tsoffin saiti."
+excerpt: "pacs008 kayan aikin Python ne na buɗaɗɗen tushe wanda ke sa saƙonnin canja wurin kuɗin abokin ciniki na ISO 20022 FI-to-FI su zama masu shirye-shirye: adireshi mai tsari, tabbatarwa, tafiyarwa, ƙugiyoyin bin doka, da wa'adin ƙarshe na SWIFT na Nuwamba 2026 a matsayin tsoffin saiti."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Haɗa giɓi tsakanin bayanan kuɗi na gargajiya da saƙonnin tsakanin bankuna masu tsari ta hanyar bututun Python da aka tabbatar da schema, mai iya bincike.
 
-Mahangar buɗaɗɗen tushe na wannan labarin ita ce [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — ɗakin karatu na Python na buɗaɗɗen tushe"). An sanya wurin ajiya a matsayin ɗakin karatu na Python don sarrafa saƙonnin XML na canja wurin kuɗin abokin ciniki na ISO 20022 pacs.008 FI-to-FI.
+Mahangar buɗaɗɗen tushe na wannan labarin ita ce [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: ɗakin karatu na Python na buɗaɗɗen tushe"). An sanya wurin ajiya a matsayin ɗakin karatu na Python don sarrafa saƙonnin XML na canja wurin kuɗin abokin ciniki na ISO 20022 pacs.008 FI-to-FI.
 
 ## Me Yasa Wannan Aikin Buɗaɗɗen Tushe Yake da Mahimmanci a 2026
 
@@ -147,7 +147,7 @@ shawarwarin a fili maimakon barin su a ɓoye cikin lambar.
 yawancin tsarin biyan kuɗi ita ce a ƙirƙiri saƙo sannan a duba shi, domin haka
 aka tsara tsarin nazari: an ƙirƙiri fayil, wani ya duba shi, keɓancewa su shiga
 layi. Wannan tsari yana tabbatar da cewa ana samun kurakurai a wurin da ƙarfin
-gyara ya fi ƙaranci — bayan an gama aikin haɗa saƙon, kuma sau da yawa bayan ya
+gyara ya fi ƙaranci: bayan an gama aikin haɗa saƙon, kuma sau da yawa bayan ya
 bar cibiyar. Tabbatarwa da farko na nufin adireshi mara bin ƙa'ida ko IBAN mara
 kyau ya zama kuskuren gina shirin maimakon ƙin karɓa daga hanyar sadarwa.
 
@@ -164,7 +164,7 @@ duk sauran tushe ne na biyu na gaskiya wanda ke jira ya saɓa.
 
 **Tana nufin CI, ba mataki na nazari ba.** Mai tabbatarwa da mutum yake buƙatar
 tunawa don gudanar da shi shi ne mai tabbatarwa da ake dainawa gudanarwa a lokacin
-matsin lokaci — wato daidai lokacin da ya fi muhimmanci.
+matsin lokaci: wato daidai lokacin da ya fi muhimmanci.
 
 Abin da ɗakin karatu bai yi da gangan ba shi ma an yi shi da gangan. Kayan aiki
 ne na matakin saƙo. Ba ya maye gurbin injin biyan kuɗi, tsarin binciken takunkumi,
@@ -207,7 +207,7 @@ Ta hanyar amfani da ɗakin karatu na Python na buɗaɗɗen tushe, cibiyoyi suna 
 
 ## Tsara Bututun Tsakanin Bankuna Mai Iyakancewa
 
-Babbar rauni a tantance tsakanin bankuna ita ce "samar da bach mara sarrafawa" — samar da fayiloli ba tare da bayyananne, mai iya tabbatarwa na zagaye ba. An ƙirƙira pacs008 don aiki a matsayin injin tabbatarwa na tsakiya a cikin bututun ma'amala mai matakai da yawa wanda aka sarrafa shi sosai.
+Babbar rauni a tantance tsakanin bankuna ita ce "samar da bach mara sarrafawa": samar da fayiloli ba tare da bayyananne, mai iya tabbatarwa na zagaye ba. An ƙirƙira pacs008 don aiki a matsayin injin tabbatarwa na tsakiya a cikin bututun ma'amala mai matakai da yawa wanda aka sarrafa shi sosai.
 
 Hanyar aiki da ke ƙasa tana nuna yadda bayanan ma'amala danye ke wucewa ta bututun pacs008 don samar da fayil ɗin pacs.008 mai amintacciya ta cryptographic, mai bin schema, wanda aka naɗa cikin ambulafin BAH:
 
@@ -302,7 +302,7 @@ Pacs008 yana zuwa tare da masu tabbatarwa na cikin gida don Bank Identifier Code
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Biyan Kuɗi Mai Yawa na Duniya a 2026: ISO 20022, Sabunta RTGS, da Tattalin Arzikin Daidaituwa" tabindex="-1"><img alt="Taswirar gine-gine na biyan kuɗi mai yawa na duniya na 2026 yana nuna ISO 20022, sabunta RTGS, hanyoyin ƙetare, tagogin ruwa, da gwaje-gwajen daidaitawa na DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Biyan Kuɗi Mai Yawa na Duniya a 2026: ISO 20022, Sabunta RTGS, da Tattalin Arzikin Daidaituwa</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI a Matsayin Tsarin Aiki na Biyan Kuɗi: Zamba, Tafiyarwa, Juriya, da Bin Doka a 2026" tabindex="-1"><img alt="Zane na tsarin aiki na biyan kuɗi na AI yana nuna ƙididdigar zamba, tafiyarwa mai layuka da yawa, hasashe na ruwa, bayanan ISO 20022, binciken bin doka, da gyaran banbance-banbance" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI a Matsayin Tsarin Aiki na Biyan Kuɗi: Zamba, Tafiyarwa, Juriya, da Bin Doka a 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Wa'adin Ƙarshe na pacs.008 Adireshi Mai Tsari na Nuwamba 2026: Hangen Watanni Shida" tabindex="-1"><img alt="Zanen adireshi mai tsari na ISO 20022 pacs.008 — filayen saƙon biyan kuɗi na ƙetare tare da TwnNm da Ctry da aka haska" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Wa'adin Ƙarshe na pacs.008 Adireshi Mai Tsari na Nuwamba 2026: Hangen Watanni Shida</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Wa'adin Ƙarshe na pacs.008 Adireshi Mai Tsari na Nuwamba 2026: Hangen Watanni Shida" tabindex="-1"><img alt="Zanen adireshi mai tsari na ISO 20022 pacs.008: filayen saƙon biyan kuɗi na ƙetare tare da TwnNm da Ctry da aka haska" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Wa'adin Ƙarshe na pacs.008 Adireshi Mai Tsari na Nuwamba 2026: Hangen Watanni Shida</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

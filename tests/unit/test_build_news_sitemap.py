@@ -72,7 +72,7 @@ def test_main_generates_correct_sitemap(tmp_path, monkeypatch):
     )
 
     (i18n_dir / "strings.json").write_text(
-        '{\n  "feeds.channelTitle": "Sebastien Rousseau — Edition Francaise"\n}',
+        '{\n  "feeds.channelTitle": "Sebastien Rousseau · Edition Francaise"\n}',
         encoding="utf-8",
     )
 
@@ -116,7 +116,7 @@ def test_main_generates_correct_sitemap(tmp_path, monkeypatch):
     pub = news.find("{http://www.google.com/schemas/sitemap-news/0.9}publication")
     assert (
         pub.find("{http://www.google.com/schemas/sitemap-news/0.9}name").text
-        == "Sebastien Rousseau — Edition Francaise"
+        == "Sebastien Rousseau · Edition Francaise"
     )
     assert pub.find("{http://www.google.com/schemas/sitemap-news/0.9}language").text == "fr"
 

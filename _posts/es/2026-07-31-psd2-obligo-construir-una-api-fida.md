@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 obligó a los bancos a construir una API. FiDA les obliga a entrar en un mercado.
 
-**Con PSD2, un banco podía cumplir por su cuenta.** Construir el endpoint, publicar la especificación, alcanzar el objetivo de disponibilidad y listo. La propuesta de Acceso a Datos Financieros de la Comisión Europea elimina esa opción. El cumplimiento pasa por un esquema de intercambio de datos financieros —un acuerdo marco negociado entre titulares de los datos, usuarios de datos y representantes de los clientes— y ninguna entidad puede constituir uno en solitario. El trabajo técnico es la mitad pequeña. La mitad grande es una negociación comercial sobre ámbito, estándares, responsabilidad y precio, y está ocurriendo ahora, mientras la mayoría de los bancos espera un texto definitivo.
+**Con PSD2, un banco podía cumplir por su cuenta.** Construir el endpoint, publicar la especificación, alcanzar el objetivo de disponibilidad y listo. La propuesta de Acceso a Datos Financieros de la Comisión Europea elimina esa opción. El cumplimiento pasa por un esquema de intercambio de datos financieros (un acuerdo marco negociado entre titulares de los datos, usuarios de datos y representantes de los clientes) y ninguna entidad puede constituir uno en solitario. El trabajo técnico es la mitad pequeña. La mitad grande es una negociación comercial sobre ámbito, estándares, responsabilidad y precio, y está ocurriendo ahora, mientras la mayoría de los bancos espera un texto definitivo.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -119,7 +119,7 @@ De esa trayectoria se derivan dos cosas, y tiran en direcciones opuestas.
 
 La propuesta es **políticamente superviviente, pero no políticamente segura**, así que un programa que dé por hecho que el texto actual saldrá inalterado queda expuesto. El ámbito, el calendario y el mecanismo de compensación son precisamente las disposiciones que se mueven en el trílogo.
 
-Al mismo tiempo, las partes con más probabilidades de sobrevivir son las **estructurales** —la gobernanza basada en esquemas, los paneles de permisos, la compensación en principio— porque son la arquitectura de la propuesta y no sus parámetros. Son también las partes con el plazo de construcción más largo.
+Al mismo tiempo, las partes con más probabilidades de sobrevivir son las **estructurales** (la gobernanza basada en esquemas, los paneles de permisos, la compensación en principio) porque son la arquitectura de la propuesta y no sus parámetros. Son también las partes con el plazo de construcción más largo.
 
 La postura correcta no es, por tanto, ni «esperar al texto definitivo» ni «construir sobre el borrador actual». Es construir las capacidades que exige toda versión plausible y estar presente allí donde se deciden los parámetros.
 
@@ -188,7 +188,7 @@ Tres capacidades concentran el plazo de entrega, y ninguna depende del texto def
 3. **Empiece la resolución de identidad antes de que se cierre el ámbito.** Toda versión de FiDA exige saber que su cliente es un solo cliente. Nada de eso cambia en el trílogo.
 4. **Construya el libro de permisos, no el panel.** El artefacto visible son unos días de trabajo de front-end. El registro que hay debajo es la parte con dos años de cola.
 5. **Inventaríe los silos con honestidad.** Identifique qué productos incluidos en el ámbito no son capaces hoy de producir datos estructurados y actuales. Esa lista es el verdadero plan del programa.
-6. **Siga el ámbito, no los titulares.** Los parámetros con más probabilidades de moverse en el trílogo —qué productos, qué datos, qué calendario— son exactamente los que su plan debería poder absorber sin rediseño.
+6. **Siga el ámbito, no los titulares.** Los parámetros con más probabilidades de moverse en el trílogo (qué productos, qué datos, qué calendario) son exactamente los que su plan debería poder absorber sin rediseño.
 
 PSD2 enseñó a los bancos a tratar los datos abiertos como un coste de cumplimiento que hay que minimizar. Ese instinto es el punto de partida equivocado aquí. Cuando el acceso tiene precio, se delimita por negociación y cubre los productos con los que un banco gana dinero de verdad, las entidades que lo traten como un mercado fijarán los términos a las que lo traten como una carga.
 

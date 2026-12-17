@@ -4,7 +4,7 @@ topic_clusters: "post-quantum-cryptography, rust-open-source"
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Aerial view of the City of London at dusk — symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code"
+banner_alt: "Aerial view of the City of London at dusk: symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib turns post-quantum banking migration into inspectable, memory-safe Rust — FIPS 203 ML-KEM, hybrid handshakes, and crypto-agile boundaries."
+description: "KyberLib turns post-quantum banking migration into inspectable, memory-safe Rust: FIPS 203 ML-KEM, hybrid handshakes, and crypto-agile boundaries."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -52,7 +52,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib turns post-quantum banking migration into inspectable, memory-safe Rust — FIPS 203 ML-KEM, hybrid handshakes, and crypto-agile boundaries."
+item_description: "KyberLib turns post-quantum banking migration into inspectable, memory-safe Rust: FIPS 203 ML-KEM, hybrid handshakes, and crypto-agile boundaries."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -81,14 +81,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib turns post-quantum banking migration into inspectable, memory-safe Rust — FIPS 203 ML-KEM, hybrid handshakes, and crypto-agile boundaries."
+twitter_description: "KyberLib turns post-quantum banking migration into inspectable, memory-safe Rust: FIPS 203 ML-KEM, hybrid handshakes, and crypto-agile boundaries."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib and Post-Quantum Banking Migration"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
 
-excerpt: "KyberLib turns the post-quantum banking migration from policy paper into inspectable Rust — FIPS 203 ML-KEM key encapsulation, hybrid classical-plus-quantum handshakes, no_std compilation for HSMs, crypto-agile abstraction boundaries, and the DORA Article 5 governance evidence boards now need."
+excerpt: "KyberLib turns the post-quantum banking migration from policy paper into inspectable Rust: FIPS 203 ML-KEM key encapsulation, hybrid classical-plus-quantum handshakes, no_std compilation for HSMs, crypto-agile abstraction boundaries, and the DORA Article 5 governance evidence boards now need."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -107,11 +107,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Banking infrastructure in 2026 faces a systemic threat with a known endpoint: quantum-scale computation will break the RSA and ECC key exchange that protects today's transit traffic. Federal standards and supervisory policy papers have raised awareness; the technical execution remains siloed. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> is an open-source engineering blueprint that moves the post-quantum narrative into concrete, memory-safe Rust code — implementing NIST-standardised ML-KEM (FIPS 203) behind crypto-agile abstraction boundaries, so institutions can upgrade transport security and key encapsulation before "Store Now, Decrypt Later" attacks reach their archives.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Banking infrastructure in 2026 faces a systemic threat with a known endpoint: quantum-scale computation will break the RSA and ECC key exchange that protects today's transit traffic. Federal standards and supervisory policy papers have raised awareness; the technical execution remains siloed. <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> is an open-source engineering blueprint that moves the post-quantum narrative into concrete, memory-safe Rust code: implementing NIST-standardised ML-KEM (FIPS 203) behind crypto-agile abstraction boundaries, so institutions can upgrade transport security and key encapsulation before "Store Now, Decrypt Later" attacks reach their archives.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>From policy to inspectable code.</strong> KyberLib moves post-quantum cryptography from abstract strategic roadmaps into concrete, high-performance, auditable Rust implementations.</li>
-  <li><strong>Standardised FIPS 203 ML-KEM execution.</strong> The library implements ML-KEM — the key-establishment algorithm finalised under NIST FIPS 203 — keeping conformance aligned with global regulatory expectations.</li>
+  <li><strong>Standardised FIPS 203 ML-KEM execution.</strong> The library implements ML-KEM, the key-establishment algorithm finalised under NIST FIPS 203, keeping conformance aligned with global regulatory expectations.</li>
   <li><strong>Crypto-agility by design.</strong> Stable abstraction boundaries let banking applications swap cryptographic primitives without expensive, error-prone application rewrites.</li>
   <li><strong>Rust-powered memory safety.</strong> Compile-time ownership rules eradicate the buffer overflows and memory leaks that plague legacy C-based cryptographic libraries, at zero-cost-abstraction speed.</li>
   <li><strong>Fiduciary liability mitigation.</strong> Observable, testable migration evidence gives directors the "reasonable steps" record DORA Article 5 personal-accountability audits demand.</li>
@@ -127,23 +127,23 @@ The post-quantum migration stopped being a planning exercise. In 2026 it is an a
 > **Executive Summary / Key Takeaways**
 >
 > - **The threat is already operational.** Adversaries run "Store Now, Decrypt Later" harvesting today; data confidentiality fails retroactively the day a cryptographically relevant quantum computer arrives.
-> - **The standards are finalised.** NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) give audit committees a clear, testable benchmark — there is no longer a "waiting for standards" defence.
+> - **The standards are finalised.** NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) give audit committees a clear, testable benchmark: there is no longer a "waiting for standards" defence.
 > - **KyberLib is the engineering blueprint.** Memory-safe Rust, `no_std` compilation for HSMs and smart cards, and hybrid handshake patterns that preserve classical interoperability.
-> - **Crypto-agility is the durable objective.** Stable abstraction boundaries let primitives change without application rewrites — the lesson that outlives any single algorithm.
+> - **Crypto-agility is the durable objective.** Stable abstraction boundaries let primitives change without application rewrites: the lesson that outlives any single algorithm.
 > - **Boards carry the liability.** DORA Article 5 places personal responsibility on directors; inspectable, observable migration code is the evidence that satisfies it.
 >
 ---
 
 ## Why This Open-Source Project Matters in 2026
 
-As asymmetric cryptography approaches obsolescence, the threat does not wait for a cryptographically relevant quantum computer to be built. Adversaries are executing **"Store Now, Decrypt Later" (SNDL)** attacks now — harvesting encrypted transit streams of corporate bank transactions, trade secrets, and institutional communications with the intent to decrypt them once quantum capabilities mature. For a bank, every classical handshake on the wire today is a confidentiality breach with a delayed detonation date.
+As asymmetric cryptography approaches obsolescence, the threat does not wait for a cryptographically relevant quantum computer to be built. Adversaries are executing **"Store Now, Decrypt Later" (SNDL)** attacks now: harvesting encrypted transit streams of corporate bank transactions, trade secrets, and institutional communications with the intent to decrypt them once quantum capabilities mature. For a bank, every classical handshake on the wire today is a confidentiality breach with a delayed detonation date.
 
 Regulators have responded with concrete obligations:
 
-1. **DORA Article 6 (ICT risk management)** requires institutions to map, identify, and mitigate vulnerabilities across their cryptographic estate — including the asymmetric key exchange buried in middleware nobody has inventoried.
+1. **DORA Article 6 (ICT risk management)** requires institutions to map, identify, and mitigate vulnerabilities across their cryptographic estate: including the asymmetric key exchange buried in middleware nobody has inventoried.
 2. **NIST FIPS 203 and 204** establish the official post-quantum standards for key encapsulation (ML-KEM) and digital signatures (ML-DSA), giving audit committees a standardised benchmark against which migration progress is measured.
 
-Executing this migration without disrupting live operations requires moving beyond policy papers to **inspectable, open-source cryptographic infrastructure**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") delivers exactly that: a memory-safe Rust library conforming to FIPS 203 that turns the post-quantum transition into a measurable, verifiable engineering pipeline — and shifts the technology investment conversation towards a tangible Return on Resilience.
+Executing this migration without disrupting live operations requires moving beyond policy papers to **inspectable, open-source cryptographic infrastructure**. [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") delivers exactly that: a memory-safe Rust library conforming to FIPS 203 that turns the post-quantum transition into a measurable, verifiable engineering pipeline, and shifts the technology investment conversation towards a tangible Return on Resilience.
 
 ## The Architecture Lens
 
@@ -155,7 +155,7 @@ KyberLib sits behind stable API boundaries, insulating a bank's core transaction
 | **Language** | Memory-safe Rust implementation | Eliminates the memory-corruption vulnerabilities (buffer overflows, use-after-free) endemic to C/C++ | Dependency sprawl compromising build-chain integrity |
 | **Abstraction** | Stable crypto-agile boundaries | Applications switch algorithms behind a unified interface as standards evolve | Hard-coded primitives forcing manual rewrites in every future migration |
 | **Deployment** | Hybrid encryption handshakes | Combines post-quantum KEMs with classical algorithms in a dual-wrapped envelope | Loss of legacy interoperability or silent configuration drift |
-| **Assurance** | SLSA Level 3 provenance and inspectable tests | Guarantees code source and provenance; examples can be audited line by line | Security theatre — black-box libraries whose implementation errors surface in production |
+| **Assurance** | SLSA Level 3 provenance and inspectable tests | Guarantees code source and provenance; examples can be audited line by line | Security theatre: black-box libraries whose implementation errors surface in production |
 
 ## Operational Signals to Track
 
@@ -171,17 +171,17 @@ Demonstrating post-quantum compliance to supervisory boards and regulators means
 
 ## Why Rust Matters for Post-Quantum Cryptography
 
-Implementing post-quantum algorithms such as ML-KEM requires complex, low-level mathematical operations on polynomial rings. Historically, running those operations at production speed meant hand-written C/C++ or assembly — a large attack surface for memory corruption, in precisely the code a bank can least afford to get wrong.
+Implementing post-quantum algorithms such as ML-KEM requires complex, low-level mathematical operations on polynomial rings. Historically, running those operations at production speed meant hand-written C/C++ or assembly: a large attack surface for memory corruption, in precisely the code a bank can least afford to get wrong.
 
 Rust changes the security posture of cryptographic engineering in three concrete ways:
 
 1. **Compile-time memory safety.** Rust's ownership model guarantees that buffer overflows, double frees, and use-after-free errors are prevented at compile time. That matters acutely for post-quantum libraries, where key sizes and ciphertexts are significantly larger than their classical counterparts.
 2. **Deterministic, zero-cost abstractions.** Rust compiles to native machine code without a garbage collector, so execution speed and memory footprint match or exceed C-based libraries while preserving safety.
-3. **`no_std` compatibility.** KyberLib compiles without Rust's standard library, so it runs in constrained, bare-metal environments — Hardware Security Modules and smart cards included — keeping bank-grade cryptography inside physical security boundaries.
+3. **`no_std` compatibility.** KyberLib compiles without Rust's standard library, so it runs in constrained, bare-metal environments, Hardware Security Modules and smart cards included, keeping bank-grade cryptography inside physical security boundaries.
 
 ## Designing a Crypto-Agile Architecture
 
-The classic failure mode in cryptographic migrations is hard-coding: algorithm-specific assumptions embedded directly in application logic, rediscovered painfully at every transition. The durable objective for 2026 is **crypto-agility** — an abstraction layer that treats algorithms as swappable modules behind a stable interface, so the next migration is a configuration change rather than an estate-wide rewrite.
+The classic failure mode in cryptographic migrations is hard-coding: algorithm-specific assumptions embedded directly in application logic, rediscovered painfully at every transition. The durable objective for 2026 is **crypto-agility**: an abstraction layer that treats algorithms as swappable modules behind a stable interface, so the next migration is a configuration change rather than an estate-wide rewrite.
 
 The sequence below shows how KyberLib's crypto-agile wrapper coordinates a hybrid (classical plus post-quantum) key-exchange handshake:
 
@@ -230,7 +230,7 @@ The hybrid envelope is the operationally important detail. Until post-quantum pr
 
 Post-quantum security is not a back-office encryption concern; it is a boardroom governance issue with personal stakes. Senior managers should frame the migration through fiduciary responsibility:
 
-- **DORA Article 5 (governance and organisation)** places personal responsibility for ICT security on the board of directors. Open-source, observable tests are the direct evidence a personal-liability audit asks for — "we selected an inspectable FIPS 203 implementation and here are its conformance runs" is a defensible answer; "our vendor assured us" is not.
+- **DORA Article 5 (governance and organisation)** places personal responsibility for ICT security on the board of directors. Open-source, observable tests are the direct evidence a personal-liability audit asks for: "we selected an inspectable FIPS 203 implementation and here are its conformance runs" is a defensible answer; "our vendor assured us" is not.
 - **Model risk management (US Fed SR 11-7 / UK PRA SS1/23)** applies to cryptographic wrapper architectures as much as to pricing models. Abstraction layers should pass through MRM validation, including performance under extreme disruption scenarios.
 - **Basel III operational-risk capital** rewards demonstrated control maturity. Tested hybrid handshakes lower the institution's long-term operational risk profile, trimming the capital premium and releasing balance-sheet capacity for active treasury deployment.
 
@@ -242,7 +242,7 @@ G-SIBs run legacy-heavy transactional estates, so their binding constraint is di
 
 ### Transaction and Corporate Banks
 
-Confidentiality across payment rails is the franchise. Because KyberLib compiles to bare-metal `no_std` targets, transaction banks can deploy post-quantum handshakes directly inside edge payment-routing and liquidity-management hardware — not just in the application tier.
+Confidentiality across payment rails is the franchise. Because KyberLib compiles to bare-metal `no_std` targets, transaction banks can deploy post-quantum handshakes directly inside edge payment-routing and liquidity-management hardware: not just in the application tier.
 
 ### Regional and Smaller Banks
 
@@ -284,9 +284,9 @@ Hybrid envelopes derive the session key from both a classical and a post-quantum
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" tabindex="-1"><img alt="Post-quantum cryptography migration roadmap diagram — corporate banking infrastructure transitioning from RSA to ML-KEM and ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" tabindex="-1"><img alt="Post-quantum cryptography migration roadmap diagram, corporate banking infrastructure transitioning from RSA to ML-KEM and ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026" class="related-media" aria-label="The Quantum-Safe Banking Index in 2026: Post-Quantum Cryptography, QKD, Crypto-Agility, and Harvest-Now-Decrypt-Later Risk" tabindex="-1"><img alt="The Quantum-Safe Banking Index 2026 index diagram for banks and financial institutions in 2026" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-04-quantum-safe-banking-index-pqc-qkd-crypto-agility-2026">The Quantum-Safe Banking Index in 2026: Post-Quantum Cryptography, QKD, Crypto-Agility, and Harvest-Now-Decrypt-Later Risk</a></h3><p><time datetime="2026-06-04">2026-06-04</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026" class="related-media" aria-label="Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails" tabindex="-1"><img alt="Cryptographic key material drifting into deep blue water — symbolising harvest-now-decrypt-later capture of payment messages whose RSA and ECC envelopes will not survive a cryptanalytically relevant quantum computer" src="https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026">Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails</a></h3><p><time datetime="2026-05-31">2026-05-31</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026" class="related-media" aria-label="Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails" tabindex="-1"><img alt="Cryptographic key material drifting into deep blue water, symbolising harvest-now-decrypt-later capture of payment messages whose RSA and ECC envelopes will not survive a cryptanalytically relevant quantum computer" src="https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026">Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails</a></h3><p><time datetime="2026-05-31">2026-05-31</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

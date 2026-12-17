@@ -91,7 +91,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Napisany w Rust <code>static-site-generator</code> traktuje publikację w sieci jako audytowalny, domyślnie bezpieczny potok oprogramowania: obejmujący całą przestrzeń roboczą <code>forbid(unsafe_code)</code>, SHA-384 Subresource Integrity, ekstrakcję Content Security Policy, bramkę WCAG 2.2 AA w czasie kompilacji oraz lokalny potok LLM. Inspekcja kodu wersji 0.0.41 pokazuje, że kilka udokumentowanych funkcji pozostaje na etapie planów — wśród nich natywna minifikacja, kompilacje przyrostowe i AVIF. Oto rzetelna analiza luk i etapowa mapa drogowa do wersji 1.0 klasy enterprise.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Napisany w Rust <code>static-site-generator</code> traktuje publikację w sieci jako audytowalny, domyślnie bezpieczny potok oprogramowania: obejmujący całą przestrzeń roboczą <code>forbid(unsafe_code)</code>, SHA-384 Subresource Integrity, ekstrakcję Content Security Policy, bramkę WCAG 2.2 AA w czasie kompilacji oraz lokalny potok LLM. Inspekcja kodu wersji 0.0.41 pokazuje, że kilka udokumentowanych funkcji pozostaje na etapie planów: wśród nich natywna minifikacja, kompilacje przyrostowe i AVIF. Oto rzetelna analiza luk i etapowa mapa drogowa do wersji 1.0 klasy enterprise.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Model bezpieczeństwa i dostępności jest realny.</strong> SRI w czasie kompilacji, ekstrakcja CSP, podpisane wydania z atestacją Sigstore i pliki SBOM w formacie CycloneDX, a także zatrzymująca kompilację bramka WCAG 2.2 AA są zaimplementowane w kodzie, nie tylko udokumentowane.</li>
@@ -108,7 +108,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Publikowanie jest dziś perymetrem ryzyka operacyjnego.** W świetle DORA, europejskiego aktu o dostępności i RODO każdy publicznie dostępny zasób jest potencjalnym punktem wejścia dla naruszenia łańcucha dostaw, podmiany treści i ekspozycji regulacyjnej. Model działający w czasie kompilacji zawęża ten perymetr, odrzucając niezgodne wyniki, zanim trafią na produkcję.
 > - **Cechy wyróżniające silnik są egzekwowane przez kompilator, a nie tylko udokumentowanymi aspiracjami.** Obejmujący całą przestrzeń roboczą `forbid(unsafe_code)`, prawdziwe SRI SHA-256/384, automatyczna ekstrakcja CSP oraz bramka WCAG 2.2 AA w czasie kompilacji zamieniają bezpieczeństwo i dostępność z audytów przeprowadzanych po fakcie w twarde błędy kompilacji.
 > - **Wersja 0.0.41 ma rozbieżność między dokumentacją a kodem.** Natywna minifikacja, kompilacje przyrostowe oparte na grafie zależności oraz obsługa AVIF są opisane, lecz niefunkcjonalne; artykuł wskazuje każdą lukę wraz z dokładnym miejscem w kodzie źródłowym.
-> - **Droga do 1.0 to sekwencja, a nie lista życzeń.** Najpierw odporność (0.0.42), następnie poprawność przyrostowa (0.1.0), a na końcu funkcje klasy enterprise — piaskownica WASM, lokalne wyszukiwanie semantyczne i weryfikowalna proweniencja SLSA — których wymaga regulowany nabywca (1.0.0).
+> - **Droga do 1.0 to sekwencja, a nie lista życzeń.** Najpierw odporność (0.0.42), następnie poprawność przyrostowa (0.1.0), a na końcu funkcje klasy enterprise (piaskownica WASM, lokalne wyszukiwanie semantyczne i weryfikowalna proweniencja SLSA) których wymaga regulowany nabywca (1.0.0).
 
 ## Obecne mocne strony
 
@@ -231,7 +231,7 @@ Poniższa macierz porównuje `static-site-generator` (cel wersji 1.0) z wiodący
 
 ## Pozycjonowanie w wersji 1.0
 
-W wersji 1.0 zamierzone pozycjonowanie to generator stron statycznych zaprojektowany jako domyślnie bezpieczna infrastruktura oprogramowania: tworzenie treści wspierane lokalnymi potokami AI; kompilacja ponad 100 000 stron przez równoległy potok strumieniowy; WCAG 2.2 AA oraz rygorystyczne CSP i SRI egzekwowane jako bramki kompilacji; a także izolowane w piaskownicy dynamiczne wyspy — wszystko w obrębie jednego, bezpiecznego pamięciowo pliku binarnego w Rust. Każdy człon tego stwierdzenia odpowiada konkretnej pozycji z powyższej mapy drogowej, a nie marketingowej aspiracji.
+W wersji 1.0 zamierzone pozycjonowanie to generator stron statycznych zaprojektowany jako domyślnie bezpieczna infrastruktura oprogramowania: tworzenie treści wspierane lokalnymi potokami AI; kompilacja ponad 100 000 stron przez równoległy potok strumieniowy; WCAG 2.2 AA oraz rygorystyczne CSP i SRI egzekwowane jako bramki kompilacji; a także izolowane w piaskownicy dynamiczne wyspy: wszystko w obrębie jednego, bezpiecznego pamięciowo pliku binarnego w Rust. Każdy człon tego stwierdzenia odpowiada konkretnej pozycji z powyższej mapy drogowej, a nie marketingowej aspiracji.
 
 ---
 
@@ -262,12 +262,12 @@ Wypełnienie `DepGraph` i podłączenie flagi `--incremental`. Kompilacje przyro
 
 ## Źródła
 
-- [Cloudflare, *lol-html: strumieniowy mechanizm przepisywania HTML o niskim opóźnieniu wyjścia*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — strumieniowy mechanizm przepisywania HTML") ⧉. [Strumieniowy mechanizm przepisywania HTML bez kopiowania, proponowany jako zamiennik kruchej manipulacji łańcuchami znaków w fazie 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — rekomendacja WCAG 2.2") ⧉. [Kryteria sukcesu poziomu AA egzekwowane przez bramkę dostępności w czasie kompilacji.]
-- [Unia Europejska, *Rozporządzenie (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — akt o cyfrowej odporności operacyjnej") ⧉. [Artykuły dotyczące zarządzania ryzykiem ICT i odporności, którym odpowiada postawa bezpieczeństwa.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — specyfikacja v1.0") ⧉. [Ramy proweniencji kompilacji, których celem jest weryfikowalna atestacja poziomu 3 w wersji 1.0.]
-- [Armin Ronacher, *Silnik szablonów MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimalny silnik Jinja2 dla Rust") ⧉. [Ubogi w zależności silnik, który zastąpił Tera i ograniczył drzewo zależności przechodnich.]
-- [CycloneDX, *Specyfikacja Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — specyfikacja SBOM v1.5") ⧉. [Format SBOM emitowany przy każdej kompilacji na potrzeby audytu łańcucha dostaw.]
-- [Unia Europejska, *Dyrektywa (UE) 2019/882 (europejski akt o dostępności)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — europejski akt o dostępności") ⧉. [Obowiązek w zakresie dostępności, który ma spełniać bramka WCAG działająca w czasie kompilacji.]
+- [Cloudflare, *lol-html: strumieniowy mechanizm przepisywania HTML o niskim opóźnieniu wyjścia*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: strumieniowy mechanizm przepisywania HTML") ⧉. [Strumieniowy mechanizm przepisywania HTML bez kopiowania, proponowany jako zamiennik kruchej manipulacji łańcuchami znaków w fazie 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: rekomendacja WCAG 2.2") ⧉. [Kryteria sukcesu poziomu AA egzekwowane przez bramkę dostępności w czasie kompilacji.]
+- [Unia Europejska, *Rozporządzenie (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: akt o cyfrowej odporności operacyjnej") ⧉. [Artykuły dotyczące zarządzania ryzykiem ICT i odporności, którym odpowiada postawa bezpieczeństwa.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: specyfikacja v1.0") ⧉. [Ramy proweniencji kompilacji, których celem jest weryfikowalna atestacja poziomu 3 w wersji 1.0.]
+- [Armin Ronacher, *Silnik szablonów MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimalny silnik Jinja2 dla Rust") ⧉. [Ubogi w zależności silnik, który zastąpił Tera i ograniczył drzewo zależności przechodnich.]
+- [CycloneDX, *Specyfikacja Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: specyfikacja SBOM v1.5") ⧉. [Format SBOM emitowany przy każdej kompilacji na potrzeby audytu łańcucha dostaw.]
+- [Unia Europejska, *Dyrektywa (UE) 2019/882 (europejski akt o dostępności)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: europejski akt o dostępności") ⧉. [Obowiązek w zakresie dostępności, który ma spełniać bramka WCAG działająca w czasie kompilacji.]
 
-*Ostatni przegląd: lipiec 2026. Pierwotna analiza oparta na inspekcji bazy kodu `static-site-generator` w wersji 0.0.41; źródła są cytowane, a nie powielane. Numery wersji i status funkcji zmieniają się szybko — przed ponowną publikacją należy zweryfikować je względem repozytorium. Licencja CC-BY-4.0.*
+*Ostatni przegląd: lipiec 2026. Pierwotna analiza oparta na inspekcji bazy kodu `static-site-generator` w wersji 0.0.41; źródła są cytowane, a nie powielane. Numery wersji i status funkcji zmieniają się szybko: przed ponowną publikacją należy zweryfikować je względem repozytorium. Licencja CC-BY-4.0.*

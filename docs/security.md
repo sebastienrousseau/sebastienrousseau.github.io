@@ -82,7 +82,7 @@ The modern browser clients agree the quantum rules with ease without breaking ol
 | Chrome 124+ | [x] X25519MLKEM768 |.
 | Firefox 132+ | [x] X25519MLKEM768 |.
 | Safari 18+ | [x] X25519MLKEM768 |.
-| Older browsers | Falls back to X25519 — no breakage |.
+| Older browsers | Falls back to X25519: no breakage |.
 
 Verification curves:
 
@@ -146,7 +146,7 @@ Key design choices:
 
 ### Header CSP vs meta CSP: the dual-layer model
 
-The same CSP shape is set twice — once as a tag inside every page (with per-page sha256 hashes for inline JSON-LD), and once as an HTTP response header by the Worker.
+The same CSP shape is set twice: once as a tag inside every page (with per-page sha256 hashes for inline JSON-LD), and once as an HTTP response header by the Worker.
 The Worker header carries rules that only work at the response layer: HSTS, COOP, Referrer-Policy, X-Content-Type-Options.
 
 ### WASM-labs CSP carve-out
@@ -199,7 +199,7 @@ throwaway environment (so dev/test tooling never pollutes the artifact) and
 records every resolved runtime component with its exact version. CI validates
 the SBOM (well-formed CycloneDX, every declared runtime dependency present, all
 components versioned) before it ships, and attaches a SLSA build-provenance
-attestation to it — see ADR-0004. Verify with:
+attestation to it: see ADR-0004. Verify with:
 
 ```
 gh attestation verify public/sbom.cdx.json \
@@ -222,13 +222,13 @@ We secure the supply chain using signed git commits and branch protection rules.
 |---|---|
 | **Signed commits** | Every commit on `main` is signed, and unsigned commits cannot reach the branch due to protection rules |.
 | **Branch protection** | The branch requires a green CI run and reviewed PR, which blocks force-push actions |.
-| **CycloneDX SBOM** | Published on every CI deploy at `/sbom.cdx.json` (resolved runtime deps, validated in CI) — ADR-0004 |.
-| **SLSA build provenance** | `actions/attest-build-provenance` attests the deployed SBOM; verify with `gh attestation verify` — ADR-0004 |.
+| **CycloneDX SBOM** | Published on every CI deploy at `/sbom.cdx.json` (resolved runtime deps, validated in CI): ADR-0004 |.
+| **SLSA build provenance** | `actions/attest-build-provenance` attests the deployed SBOM; verify with `gh attestation verify`: ADR-0004 |.
 | **Sigstore attestation** | Optional pass at `scripts/security/sigstore_sign.py` to sign files |.
-| **Static analysis (CodeQL)** | `security-and-quality` queries over Python + JS on code-touching PRs and weekly — ADR-0005 |.
-| **Supply-chain score (OpenSSF Scorecard)** | Weekly + on push to `main`, published to the public Scorecard API — ADR-0005 |.
+| **Static analysis (CodeQL)** | `security-and-quality` queries over Python + JS on code-touching PRs and weekly: ADR-0005 |.
+| **Supply-chain score (OpenSSF Scorecard)** | Weekly + on push to `main`, published to the public Scorecard API: ADR-0005 |.
 | **Secret scanning + push protection** | Enabled repo-wide; push protection blocks commits containing detected secrets |.
-| **SRI correctness gate** | `tests/validation/test_sri_integrity.py` recomputes every integrity hash from file bytes — ADR-0005 |.
+| **SRI correctness gate** | `tests/validation/test_sri_integrity.py` recomputes every integrity hash from file bytes: ADR-0005 |.
 | **Dependency review** | Dependabot watches the requirements file for security warnings |.
 
 ---
@@ -261,7 +261,7 @@ CodeQL (`security-and-quality`, ADR-0005) runs on every push. The open
 alerts are being remediated in severity order; each fix is verified by the
 next scan and, where the code is in the main test scope, by a unit test.
 
-**Batch 1 — critical + regex (done):**
+**Batch 1: critical + regex (done):**
 
 | Alert | Where | Fix |
 |---|---|---|
@@ -270,7 +270,7 @@ next scan and, where the code is in the main test scope, by a unit test.
 | `py/uninitialized-local-variable` (error) | `fly/pdf-render/app.py` | The fetch error path now `raise`s a `werkzeug` `BadGateway` instead of `abort()`, so `res` is unambiguously bound on the success path. |
 | `py/regex/unmatchable-caret` / `-dollar` (error ×6) | `build_translations/_maps.py` | Replace the "match nothing" sentinel `r"$^"` with the canonical always-fails regex `r"(?!)"` (unit-locked in `tests/unit/test_maps_never_match.py`). |
 
-**Batch 2 — high (done):**
+**Batch 2: high (done):**
 
 | Alert | Where | Fix |
 |---|---|---|
@@ -280,27 +280,27 @@ next scan and, where the code is in the main test scope, by a unit test.
 | `js/xss-through-exception` (medium) | `labs/hsh-demo/web/demo.js` | The boot-error node is built with `textContent`, so an exception message can never be parsed as HTML. |
 | `py/incomplete-url-substring-sanitization` (high ×6) | `test_schemas.py`, `test_postbuild_furniture.py` (×4) | Test assertions tightened to full-URL prefixes (`https://…/`). The remaining instance in `pa11y_cache.py` is page-content detection, not a URL security boundary, and is dismissed in code-scanning as a false positive (documented inline). |
 
-**Batch 3 — OpenSSF Scorecard pinned dependencies (done):** every GitHub
+**Batch 3: OpenSSF Scorecard pinned dependencies (done):** every GitHub
 Action across the nine workflows is pinned to a full commit SHA with the
 version as a trailing comment (e.g. `actions/checkout@9c091bb… # v7`),
 clearing the 26 `PinnedDependenciesID` findings. Bump deliberately by
 re-resolving the tag → SHA (ADR-0002 philosophy).
 
-**Batch 4 — unused module-private constants (done):** of the 52
+**Batch 4: unused module-private constants (done):** of the 52
 `py/unused-global-variable` notes, a repo-wide reference scan split them into
-two sets. **13 genuinely dead** module-level constants — whose only repo
-reference was their own definition — were deleted (`_QUOTED_RE`,
+two sets. **13 genuinely dead** module-level constants: whose only repo
+reference was their own definition: were deleted (`_QUOTED_RE`,
 `_DATE_FM_RE`, the four `_BLOGPOSTING_*_RE` regexes, `_CDN_TRANSFORM_PREFIX`,
 `_NAV_LINK_RE`, `_STATIC_EN_TO_FR`, `_SVG_HEADPHONES/_MASTODON/_MEDIUM`, and a
 test-only `_CRUMB_BASE`). The remaining **26 are false positives**: they are
 shared `build_translations/_state.py` state and `_chrome.py` patch regexes
 read by sibling modules via attribute access (`st.FR_TO_EN`, …) or mutated
-through in-function `global` re-declarations — CodeQL's intra-module analysis
+through in-function `global` re-declarations: CodeQL's intra-module analysis
 cannot see the cross-module reads, so they are kept and dismissed in
 code-scanning with that rationale. The reference scan that proves the split is
 reproducible (`grep -rwn <name> scripts/ tests/`).
 
-**Batch 5 — import / definition / regex quality notes (done):**
+**Batch 5: import / definition / regex quality notes (done):**
 
 | Alert | Where | Disposition |
 |---|---|---|
@@ -308,17 +308,17 @@ reproducible (`grep -rwn <name> scripts/ tests/`).
 | `py/import-and-import-from` (×2) | `article_furniture.py` | Dropped the local `import html as _h` in `_html_unescape` and the Mermaid helper; both now call the module-level `from html import unescape as _unesc`. |
 | `py/constant-conditional-expression` | `test_schemas.py` | Removed a dead `... if False else ...` branch in the idempotence test; the assertion is unchanged. |
 | `py/regex/duplicate-in-character-class` (×2) | `backfill_locale_frontmatter.py` | De-duplicated the Yoruba (24→16) and Latin (118→93) detection character classes; identical code-point coverage, verified by an `ast`-extracted match test. |
-| `py/multiple-definition` (×2) | `build_case_studies.py`, `translate_stubs_gemini.py` | **Dismissed (false positive):** the "redefined" first assignment is the default kept when the wrapping `contextlib.suppress(...)` block raises — CodeQL does not model `suppress`. |
+| `py/multiple-definition` (×2) | `build_case_studies.py`, `translate_stubs_gemini.py` | **Dismissed (false positive):** the "redefined" first assignment is the default kept when the wrapping `contextlib.suppress(...)` block raises: CodeQL does not model `suppress`. |
 | `py/unused-import` (×3) | `postbuild.py` | **Dismissed (used in tests):** these are the documented `# noqa: F401` re-export surface (`from postbuild import slugify`, `pb.compute_word_count`, …) consumed by `tests/unit/test_postbuild_*`. |
 
-**Batch 6 — remaining high/medium CodeQL (done):**
+**Batch 6: remaining high/medium CodeQL (done):**
 
 | Alert | Where | Disposition |
 |---|---|---|
 | `js/xss-through-dom` (high) | `_layouts/main.js` | The navigate-mode handler now validates **both** DOM-sourced inputs before they reach `location.href`: the `data-navigate-base` attribute against `^/[a-z0-9/-]+$` and the option value against `^[a-z0-9-]+$`. Either failing falls back to `/articles`. (The earlier batch only guarded the option value; `base` was the live taint.) |
 | `py/log-injection` (medium ×2) | `fly/pdf-render/app.py` | **Dismissed (false positive):** the only logged user value is `slug`, validated against `^[a-z0-9][a-z0-9-]{0,127}$` at every entry sink (`render()` line 115, `_fetch_article_html` line 69) before reaching the `LOG.info` calls, so it provably contains no CR/LF/control characters. CodeQL's taint tracker does not model the regex `fullmatch` as a log-injection sanitizer. |
 
-**Batch 7 — Scorecard Pinned-Dependencies, Python (done):** every CI `pip
+**Batch 7: Scorecard Pinned-Dependencies, Python (done):** every CI `pip
 install` is now hash-pinned. Committed, uv-generated lock files carry a
 `--hash` for every distribution of every (transitive) dependency:
 `requirements.lock` (runtime, py3.12) and `requirements-dev.lock` (runtime + CI
@@ -330,16 +330,16 @@ Regenerate after editing any `requirements*.txt` with
 noted above. The `S104` bind-all in the Fly container is intentional and
 outside the linted `scripts/ tests/` scope.
 
-**Batch 8 — Scorecard Token-Permissions (done):** `refresh-gh-stats.yml` no
+**Batch 8: Scorecard Token-Permissions (done):** `refresh-gh-stats.yml` no
 longer grants `contents: write` at the workflow top level; the token is
 read-only by default and write is scoped to the single job that commits
 `gh-stats.json`. All other workflows already use minimal top-level
 `contents: read`.
 
-**Batch 9 — Scorecard Pinned-Dependencies, npm (done):** the CI Node tools
+**Batch 9: Scorecard Pinned-Dependencies, npm (done):** the CI Node tools
 that were installed with a floating `npm install -g <pkg>@<ver>` are now
-hash-pinned. Two scoped lockfiles — `.github/ci-tools/pa11y/` (pa11y-ci) and
-`.github/ci-tools/lighthouse/` (@lhci/cli) — are installed with
+hash-pinned. Two scoped lockfiles: `.github/ci-tools/pa11y/` (pa11y-ci) and
+`.github/ci-tools/lighthouse/` (@lhci/cli): are installed with
 `npm ci --prefix <dir>` (integrity-verified from `package-lock.json`), and the
 local `node_modules/.bin` is prepended to `$GITHUB_PATH` so the existing
 `pa11y-ci` / `lhci` invocations run unchanged. The tools are split per job so
@@ -349,9 +349,9 @@ regression to that pipeline). Versions stay ADR-0002.
 **Phantom finding (dismissed):** Scorecard `Vulnerabilities` reported four
 Pillow CVEs (PYSEC-2018-49 / 2021-142 / 2023-23 / 2023-24). Pillow is in **no**
 manifest, Dependabot reports zero open alerts, and the dependency-graph SBOM
-contains no Pillow — stale OSV data, not a present exposure.
+contains no Pillow: stale OSV data, not a present exposure.
 
-**Remaining (owner action — GitHub *settings* only the owner can toggle):**
+**Remaining (owner action: GitHub *settings* only the owner can toggle):**
 - **Branch protection** (`BranchProtectionID`, Phase 0.4): in
   *Settings → Branches → main*, require status checks to pass, require a PR
   before merging, and include administrators. See the step list below.

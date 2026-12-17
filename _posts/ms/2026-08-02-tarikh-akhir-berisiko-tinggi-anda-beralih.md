@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Tarikh Akhir Berisiko Tinggi Anda Beralih ke Disember 2027. Tarikh Chatbot Anda Tidak.
 
-**Sembilan hari lalu omnibus AI berkuat kuasa dan memulangkan enam belas bulan kepada bank.** Kewajipan berisiko tinggi bagi sistem Lampiran III — yang merangkumi penilaian kelayakan kredit dan penetapan harga insurans, iaitu peruntukan yang menjadi tunjang setiap program AI perbankan — beralih daripada hari ini kepada 2 Disember 2027. Sistem yang terbenam dalam produk terkawal di bawah Lampiran I beralih kepada 2 Ogos 2028. Itu kelegaan sebenar pada bahagian paling mahal dalam fail ini. Ia juga jenis berita baik yang paling berbahaya, kerana penangguhan yang diumumkan dalam satu perenggan dibaca sebagai penangguhan segala-galanya. Article 50 tidak beralih. Kewajipan ketelusannya berkuat kuasa mulai hari ini, dan ia tidak jatuh pada enjin kredit. Ia jatuh pada chatbot dalam aplikasi mudah alih, pada surat yang dikarang AI, dan pada suara sintetik di pusat panggilan.
+**Sembilan hari lalu omnibus AI berkuat kuasa dan memulangkan enam belas bulan kepada bank.** Kewajipan berisiko tinggi bagi sistem Lampiran III (yang merangkumi penilaian kelayakan kredit dan penetapan harga insurans, iaitu peruntukan yang menjadi tunjang setiap program AI perbankan) beralih daripada hari ini kepada 2 Disember 2027. Sistem yang terbenam dalam produk terkawal di bawah Lampiran I beralih kepada 2 Ogos 2028. Itu kelegaan sebenar pada bahagian paling mahal dalam fail ini. Ia juga jenis berita baik yang paling berbahaya, kerana penangguhan yang diumumkan dalam satu perenggan dibaca sebagai penangguhan segala-galanya. Article 50 tidak beralih. Kewajipan ketelusannya berkuat kuasa mulai hari ini, dan ia tidak jatuh pada enjin kredit. Ia jatuh pada chatbot dalam aplikasi mudah alih, pada surat yang dikarang AI, dan pada suara sintetik di pusat panggilan.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Kelegaannya nyata dan sempit.** Enam belas bulan pada Lampiran III mengubah ekonomi program secara material. Ia terpakai kepada kerja pengelasan berisiko tinggi, bukan kepada ketelusan.
 > - **Hari ini ialah tarikh pematuhan yang aktif.** Article 50 terpakai sejak 2 Ogos 2026. Teksnya tidak memperuntukkan tempoh tangguh bagi sistem yang dipasarkan selepas persetujuan omnibus.
 > - **Peruntukan peralihan lebih sempit daripada bunyinya.** Sistem generatif yang sudah berada di pasaran sebelum persetujuan omnibus mempunyai masa hingga 2 Disember 2026 untuk kewajipan penandaan boleh baca mesin. Pelaksanaan baharu tidak mewarisinya.
-> - **Ini masalah saluran yang memakai lencana risiko model.** Hampir setiap permukaan yang terjejas milik digital, pemasaran atau pusat panggilan — fungsi yang tiada kerusi dalam jawatankuasa pemandu AI Act.
+> - **Ini masalah saluran yang memakai lencana risiko model.** Hampir setiap permukaan yang terjejas milik digital, pemasaran atau pusat panggilan: fungsi yang tiada kerusi dalam jawatankuasa pemandu AI Act.
 
 ## Apa yang beralih dan apa yang tidak
 
 Ketepatan di sini lebih penting daripada biasa, kerana tajuk dan teks yang berkuat kuasa bercapah.
 
-AI Act itu sendiri ialah Regulation (EU) 2024/1689. Pakej pemudahan yang dikenali sebagai omnibus AI dicadangkan pada November 2025, mencapai persetujuan politik pada Mei 2026, dan berkuat kuasa pada 27 Julai 2026 — sembilan hari sebelum tarikh yang dibawa artikel ini.
+AI Act itu sendiri ialah Regulation (EU) 2024/1689. Pakej pemudahan yang dikenali sebagai omnibus AI dicadangkan pada November 2025, mencapai persetujuan politik pada Mei 2026, dan berkuat kuasa pada 27 Julai 2026: sembilan hari sebelum tarikh yang dibawa artikel ini.
 
 Apa yang ditangguhkannya:
 
 - **Kewajipan berisiko tinggi Lampiran III** beralih ke **2 Disember 2027**. Inilah blok yang mengandungi penilaian kelayakan kredit dan pemarkahan kredit orang perseorangan, serta penilaian risiko dan penetapan harga dalam insurans hayat dan kesihatan. Bagi kebanyakan bank, inilah keseluruhan program.
-- **Risiko tinggi Lampiran I** — sistem yang terbenam sebagai komponen keselamatan dalam produk yang sudah diliputi perundangan produk EU — beralih ke **2 Ogos 2028**.
+- **Risiko tinggi Lampiran I**, sistem yang terbenam sebagai komponen keselamatan dalam produk yang sudah diliputi perundangan produk EU, beralih ke **2 Ogos 2028**.
 
 Apa yang tidak ditangguhkannya:
 
 - **Kewajipan ketelusan Article 50** terpakai sejak **2 Ogos 2026**.
 
-Jurang antara dua fakta itu ialah keseluruhan tajuk tulisan ini. Bank yang menghabiskan lapan belas bulan membina penilaian pematuhan, dokumentasi teknikal dan keupayaan pendaftaran bagi model pemarkahan baru sahaja menerima enam belas bulan kelonggaran untuk kerja itu. Bank yang sama besar kemungkinan mempunyai pembantu berhadapan pelanggan dalam aplikasi mudah alihnya yang hari ini memperoleh kewajipan undang-undang — di bawah pengarah lain, dibiayai belanjawan lain, dan langsung tiada dalam pelan program AI Act.
+Jurang antara dua fakta itu ialah keseluruhan tajuk tulisan ini. Bank yang menghabiskan lapan belas bulan membina penilaian pematuhan, dokumentasi teknikal dan keupayaan pendaftaran bagi model pemarkahan baru sahaja menerima enam belas bulan kelonggaran untuk kerja itu. Bank yang sama besar kemungkinan mempunyai pembantu berhadapan pelanggan dalam aplikasi mudah alihnya yang hari ini memperoleh kewajipan undang-undang: di bawah pengarah lain, dibiayai belanjawan lain, dan langsung tiada dalam pelan program AI Act.
 
 Mod kegagalannya bukan keingkaran. Ia carta organisasi.
 
@@ -138,7 +138,7 @@ Article 50 pendek, dan berbaloi bersikap konkrit tentang apa yang sebenarnya dit
 
 **Pengecaman emosi dan pengkategorian biometrik.** Pelaksana mesti memaklumkan orang yang terdedah kepada sistem. Analitik sentimen di pusat panggilan ialah calon yang jelas, dan ia kerap dibeli sebagai alat jaminan kualiti dan bukan sebagai sistem AI.
 
-**Deepfake dan teks kepentingan awam.** Pelaksana yang menjana atau memanipulasi imej, audio atau video yang membentuk deepfake mesti mendedahkannya. Teks yang diterbitkan untuk memaklumkan orang ramai mengenai hal kepentingan awam turut membawa kewajipan pendedahan — dan ia menjangkau komunikasi korporat dan penerbitan penyelidikan lebih dalam daripada yang dimodelkan kebanyakan bank.
+**Deepfake dan teks kepentingan awam.** Pelaksana yang menjana atau memanipulasi imej, audio atau video yang membentuk deepfake mesti mendedahkannya. Teks yang diterbitkan untuk memaklumkan orang ramai mengenai hal kepentingan awam turut membawa kewajipan pendedahan: dan ia menjangkau komunikasi korporat dan penerbitan penyelidikan lebih dalam daripada yang dimodelkan kebanyakan bank.
 
 ### Jadual 1: Di mana setiap kewajipan sebenarnya jatuh
 
@@ -148,7 +148,7 @@ Article 50 pendek, dan berbaloi bersikap konkrit tentang apa yang sebenarnya dit
 | Penandaan boleh baca mesin | Kandungan pemasaran, surat-menyurat karangan AI | Pemasaran, operasi | Hampir tidak pernah |
 | Notis pengecaman emosi | Analitik sentimen pusat panggilan | Operasi pelanggan | Tidak |
 | Deepfake dan teks kepentingan awam | Komunikasi korporat, penyelidikan | Komunikasi | Tidak |
-| Pematuhan berisiko tinggi (ditangguhkan) | Pemarkahan kredit, harga insurans | Risiko model | Ya — dan baru sahaja beralih |
+| Pematuhan berisiko tinggi (ditangguhkan) | Pemarkahan kredit, harga insurans | Risiko model | Ya: dan baru sahaja beralih |
 
 Corak pada lajur kanan itulah penemuannya. Satu-satunya kewajipan yang hidup hari ini ialah kewajipan yang tiada sesiapa ditugaskan padanya.
 
@@ -156,11 +156,11 @@ Corak pada lajur kanan itulah penemuannya. Satu-satunya kewajipan yang hidup har
 
 Daripada empat kewajipan itu, syarat penandaan ialah satu-satunya yang merupakan program kejuruteraan dan bukan pindaan teks.
 
-Label yang kelihatan «dijana dengan AI» ialah tindakan munasabah dan tidak memenuhi kewajipan yang dibina sekitar kebolehbacaan mesin. Maksud syarat itu ialah supaya sistem di hilir — platform, pelayar, alat pengesahan — dapat menentukan asal usul tanpa manusia membaca halaman. Penteraan air, metadata terbenam, asal usul kriptografi dan cap jari semuanya teknik yang dinamakan, dan berkelakuan berbeza dalam keadaan yang benar-benar ditemui kandungan: pengekodan semula, pemangkasan, tangkapan skrin, penukaran format, dan perjalanan melalui platform pihak ketiga yang membuang metadata sebagai amalan biasa.
+Label yang kelihatan «dijana dengan AI» ialah tindakan munasabah dan tidak memenuhi kewajipan yang dibina sekitar kebolehbacaan mesin. Maksud syarat itu ialah supaya sistem di hilir (platform, pelayar, alat pengesahan) dapat menentukan asal usul tanpa manusia membaca halaman. Penteraan air, metadata terbenam, asal usul kriptografi dan cap jari semuanya teknik yang dinamakan, dan berkelakuan berbeza dalam keadaan yang benar-benar ditemui kandungan: pengekodan semula, pemangkasan, tangkapan skrin, penukaran format, dan perjalanan melalui platform pihak ketiga yang membuang metadata sebagai amalan biasa.
 
 Daripada itu timbul tiga soalan bagi bank, dan tiada satu pun bersifat undang-undang.
 
-Rantaian kandungan mana yang sebenarnya menghasilkan output sintetik — termasuk yang muncul di luar tadbir urus, seperti surat-menyurat pelanggan karangan AI dan penjanaan imej pemasaran. Teknik penandaan mana yang bertahan melalui laluan pengedaran yang digunakan setiap rantaian. Dan sama ada perkakas dalam tindanan menyokongnya, kerana kewajipan penandaan hanya sekuat sistem paling lemah dalam rantaian yang menyentuh aset selepas ia dicipta.
+Rantaian kandungan mana yang sebenarnya menghasilkan output sintetik: termasuk yang muncul di luar tadbir urus, seperti surat-menyurat pelanggan karangan AI dan penjanaan imej pemasaran. Teknik penandaan mana yang bertahan melalui laluan pengedaran yang digunakan setiap rantaian. Dan sama ada perkakas dalam tindanan menyokongnya, kerana kewajipan penandaan hanya sekuat sistem paling lemah dalam rantaian yang menyentuh aset selepas ia dicipta.
 
 Ada peruntukan peralihan yang wajar dibaca dengan teliti dan bukan dengan optimisme. Sistem generatif yang sudah berada di pasaran sebelum persetujuan omnibus pada Mei 2026 mempunyai masa hingga **2 Disember 2026** untuk memenuhi kewajipan penandaan boleh baca mesin di bawah Article 50(2). Bagi pelaksanaan sedia ada, itu ruang bernafas yang tulen. Ia bukan tempoh tangguh umum, dan tidak menjangkau apa yang bank dirikan bulan depan.
 
@@ -168,13 +168,13 @@ Ada peruntukan peralihan yang wajar dibaca dengan teliti dan bukan dengan optimi
 
 Kewajipan terbahagi mengikut peranan, dan pembahagian itulah tempat andaian perolehan lazimnya runtuh.
 
-Secara kasar, penandaan output sintetik pada titik penjanaan jatuh kepada **pembekal** — pihak yang membangunkan sistem dan memasarkannya. Pendedahan kepada orang yang terjejas umumnya jatuh kepada **pelaksana** — bank yang menggunakan sistem di bawah kuasanya sendiri. Bank yang melesenkan pembantu perbualan ialah pelaksana. Ia juga boleh menjadi pembekal jika meletakkan namanya pada sistem atau mengubahnya secara substansial, dan itulah tepatnya yang berlaku apabila sebuah institusi membalut model asas dalam pembantu berjenama sendiri.
+Secara kasar, penandaan output sintetik pada titik penjanaan jatuh kepada **pembekal**: pihak yang membangunkan sistem dan memasarkannya. Pendedahan kepada orang yang terjejas umumnya jatuh kepada **pelaksana**: bank yang menggunakan sistem di bawah kuasanya sendiri. Bank yang melesenkan pembantu perbualan ialah pelaksana. Ia juga boleh menjadi pembekal jika meletakkan namanya pada sistem atau mengubahnya secara substansial, dan itulah tepatnya yang berlaku apabila sebuah institusi membalut model asas dalam pembantu berjenama sendiri.
 
 Dua akibat menyusul.
 
 Perakuan vendor tidak menghapuskan kewajipan pelaksana. «Platform kami mematuhi AI Act» ialah pernyataan tentang kewajipan vendor, bukan tentang pendedahan yang bank buat kepada pelanggannya sendiri dalam antara mukanya sendiri.
 
-Dan pelabelan putih boleh membawa bank melepasi garisan. Semakin mendalam sesebuah institusi menjadikan sistem pihak ketiga miliknya — nama, nada, penalaan halus — semakin besar kemungkinan ia memikul kewajipan pembekal yang tidak pernah dikontraknya.
+Dan pelabelan putih boleh membawa bank melepasi garisan. Semakin mendalam sesebuah institusi menjadikan sistem pihak ketiga miliknya (nama, nada, penalaan halus) semakin besar kemungkinan ia memikul kewajipan pembekal yang tidak pernah dikontraknya.
 
 ### Jadual 2: Apa yang perlu dipastikan sebelum keluaran seterusnya
 
@@ -199,7 +199,7 @@ Lima langkah, dan yang pertama bukan semakan undang-undang.
 
 1. **Inventorikan permukaan, bukan model.** Tanya setiap fungsi berhadapan pelanggan: AI mana yang menyentuh pelanggan? Daftar AI Act yang dibina risiko model tidak akan mengandungi penjana imej pemasaran mahupun pembantu penulisan di pusat panggilan.
 2. **Kelaskan pembekal berbanding pelaksana bagi setiap sistem.** Lakukan mengikut sistem dan bukan mengikut vendor, kerana pembekal yang sama boleh meninggalkan anda dalam peranan berbeza bergantung sejauh mana anda menjenamakan dan menala apa yang dijualnya.
-3. **Uji sama ada penandaan anda bertahan.** Hantar satu aset bertanda melalui laluan pengedaran sebenar — CMS, platform e-mel, saluran sosial — dan periksa sama ada isyarat asal usul masih ada di hujungnya. Kebanyakan metadata tidak bertahan perjalanan itu.
+3. **Uji sama ada penandaan anda bertahan.** Hantar satu aset bertanda melalui laluan pengedaran sebenar (CMS, platform e-mel, saluran sosial) dan periksa sama ada isyarat asal usul masih ada di hujungnya. Kebanyakan metadata tidak bertahan perjalanan itu.
 4. **Namakan pemilik pintu keluaran.** Pematuhan Article 50 ialah sifat setiap keluaran sesuatu saluran, bukan pensijilan sekali sahaja. Tanpa pelulus yang dinamakan, ia akan berundur pada kali pertama sesebuah pasukan menghantar di bawah tekanan tarikh akhir.
 5. **Kekalkan program yang ditangguhkan tetap panas.** Enam belas bulan bukan pembatalan. Pasukan yang dibubarkan pada Ogos 2026 dibina semula dengan kos lebih tinggi pada 2027, dan kerja pengelasan yang menentukan sama ada sesuatu sistem termasuk dalam Lampiran III langsung tidak menjadi lebih mudah.
 
@@ -211,19 +211,19 @@ Kelegaan kawal selia jarang seragam, dan hampir tidak pernah seragam dengan cara
 Sebahagiannya. Omnibus AI, berkuat kuasa sejak 27 Julai 2026, menangguhkan kewajipan berisiko tinggi Lampiran III hingga 2 Disember 2027 dan Lampiran I hingga 2 Ogos 2028. Ia tidak menangguhkan Article 50, yang kewajipan ketelusannya terpakai sejak 2 Ogos 2026.
 
 **Kami hanya menggunakan chatbot pihak ketiga. Adakah kami dalam skop?**  
-Hampir pasti ya, sebagai pelaksana. Kewajipan pelaksana — termasuk memberitahu orang bahawa mereka berinteraksi dengan sistem AI — jatuh pada bank yang mengendalikan sistem di bawah kuasanya sendiri, dan tidak terhapus oleh pernyataan pematuhan vendor. Jika anda menjenamakan pembantu itu sebagai milik anda atau mengubahnya secara substansial, anda juga boleh memikul kewajipan pembekal.
+Hampir pasti ya, sebagai pelaksana. Kewajipan pelaksana, termasuk memberitahu orang bahawa mereka berinteraksi dengan sistem AI, jatuh pada bank yang mengendalikan sistem di bawah kuasanya sendiri, dan tidak terhapus oleh pernyataan pematuhan vendor. Jika anda menjenamakan pembantu itu sebagai milik anda atau mengubahnya secara substansial, anda juga boleh memikul kewajipan pembekal.
 
 **Adakah label kelihatan «dijana AI» memadai?**  
-Bagi kewajipan penandaan, tidak. Article 50(2) dibina sekitar penandaan boleh baca mesin supaya sistem di hilir mengesan asal usul sintetik tanpa bacaan manusia — tera air, metadata, penunjuk asal usul kriptografi, cap jari. Label yang kelihatan ialah amalan baik sebagai tambahan, bukan pengganti.
+Bagi kewajipan penandaan, tidak. Article 50(2) dibina sekitar penandaan boleh baca mesin supaya sistem di hilir mengesan asal usul sintetik tanpa bacaan manusia: tera air, metadata, penunjuk asal usul kriptografi, cap jari. Label yang kelihatan ialah amalan baik sebagai tambahan, bukan pengganti.
 
 **Apakah peruntukan peralihan bagi penandaan kandungan?**  
 Sistem generatif yang sudah berada di pasaran sebelum persetujuan omnibus pada Mei 2026 mempunyai masa hingga 2 Disember 2026 untuk memenuhi syarat penandaan boleh baca mesin. Ia khusus bagi kumpulan itu; sistem yang dilaksanakan selepas itu tidak mewarisi masa tambahan.
 
 **Patutkah kami membubarkan program berisiko tinggi memandangkan ia telah beralih?**  
-Tidak. Enam belas bulan kelegaan ialah peluang melakukan kerja pengelasan dengan betul, bukan alasan untuk berhenti. Menentukan sama ada sesuatu sistem termasuk dalam Lampiran III ialah bahagian yang secara konsisten dipandang ringan institusi, dan ia tidak ditangguhkan dari segi kesukaran — hanya dari segi tarikh akhir.
+Tidak. Enam belas bulan kelegaan ialah peluang melakukan kerja pengelasan dengan betul, bukan alasan untuk berhenti. Menentukan sama ada sesuatu sistem termasuk dalam Lampiran III ialah bahagian yang secara konsisten dipandang ringan institusi, dan ia tidak ditangguhkan dari segi kesukaran: hanya dari segi tarikh akhir.
 
 **Berapa kosnya jika kami tersilap?**  
-Pelanggaran Article 50 termasuk dalam lapisan yang menarik denda pentadbiran sehingga 15 juta euro atau 3% daripada jumlah perolehan tahunan global, mana yang lebih tinggi. Berbanding usaha pemulihan — teks pendedahan dan satu rantaian penandaan kandungan — nisbah itulah sebab untuk bergerak pada suku ini.
+Pelanggaran Article 50 termasuk dalam lapisan yang menarik denda pentadbiran sehingga 15 juta euro atau 3% daripada jumlah perolehan tahunan global, mana yang lebih tinggi. Berbanding usaha pemulihan, teks pendedahan dan satu rantaian penandaan kandungan, nisbah itulah sebab untuk bergerak pada suku ini.
 
 ## Rujukan
 

@@ -16,7 +16,7 @@ keywords: 'PQC, hậu lượng tử, treasury, tài chính doanh nghiệp, sổ 
 >
 > **Điểm chính**
 >
-> - **Cách tiếp cận.** Bốn giai đoạn — kiểm kê, ưu tiên, thí điểm, sản xuất.
+> - **Cách tiếp cận.** Bốn giai đoạn: kiểm kê, ưu tiên, thí điểm, sản xuất.
 > - **Phương pháp.** Sử dụng các sơ đồ hybrid (cổ điển + PQC) trong quá trình chuyển đổi.
 > - **Trường hợp sử dụng.** Sổ cái treasury, hợp đồng tài chính dài hạn, lưu trữ tài liệu.
 > - **Rủi ro.** Mối đe doạ thu thập-ngay-giải-mã-sau với dữ liệu tài chính dài hạn.
@@ -105,4 +105,4 @@ Các đội treasury không kiểm soát tất cả các điểm tiếp xúc. H�
 
 ## Kết luận
 
-Chuyển đổi PQC cho treasury doanh nghiệp không phải là một dự án CNTT đơn lẻ — đó là một chuyển đổi nhiều năm chạm vào mọi hệ thống sử dụng mật mã. Các đội bắt đầu năm 2026 sẽ ở vị thế tốt; những đội chờ đến 2028 có thể thiếu chuẩn bị nghiêm trọng.
+Chuyển đổi PQC cho treasury doanh nghiệp không phải là một dự án CNTT đơn lẻ: đó là một chuyển đổi nhiều năm chạm vào mọi hệ thống sử dụng mật mã. Các đội bắt đầu năm 2026 sẽ ở vị thế tốt; những đội chờ đến 2028 có thể thiếu chuẩn bị nghiêm trọng.

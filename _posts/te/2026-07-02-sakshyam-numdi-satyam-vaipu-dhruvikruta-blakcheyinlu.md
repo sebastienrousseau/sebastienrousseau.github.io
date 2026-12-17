@@ -84,7 +84,7 @@ ISO/IEC టెక్నికల్ కమిటీ 307 (TC 307) పంపిణ
 | **ISO/IEC TC 307 పురోగతి** | ISO/TR సాంకేతిక నివేదికల నుండి అధికారిక ధృవీకరణ పథకాలకు మార్పు | పంపిణీ లెడ్జర్ ఇంజన్లను ధృవీకరించడానికి మొదటి ప్రామాణిక చట్రాన్ని స్థాపిస్తుంది | **ISO/IEC JTC 1 / SC 44** (పంపిణీ లెడ్జర్ సాంకేతికతలు) |
 | **Project Agorá నమూనా దశ** | 40+ పాల్గొనే వాణిజ్య బ్యాంకులు; టోకనైజ్డ్ డిపాజిట్ల ఏకీకృత లెడ్జర్ పరీక్ష | సరిహద్దు-దాటి క్లియరింగ్‌ను సందేశ ప్రసారం (SWIFT) నుండి పరమాణు టోకనైజ్డ్ సెటిల్‌మెంట్‌కు మారుస్తుంది | **బ్యాంక్ ఫర్ ఇంటర్నేషనల్ సెటిల్‌మెంట్స్ (BIS) ఇన్నోవేషన్ హబ్** |
 | **DORA ఆర్టికల్ 30 మూడవ-పక్ష ఆడిట్** | భద్రతా ప్రమాణాలకు వ్యతిరేకంగా 100% నోడ్ ప్రొవైడర్లు మరియు మౌలిక సదుపాయ హోస్ట్‌లు ఆడిట్ చేయబడ్డాయి | "నీడ వాలిడేటర్ నోడ్‌లను" తొలగిస్తుంది; పూర్తి సరఫరా-గొలుసు పారదర్శకతను తప్పనిసరి చేస్తుంది | **యూరోపియన్ సూపర్‌వైజరీ అథారిటీస్ (ESA)** |
-| **ISO/IEC 42001 (AI పాలన)** | గూఢలిపిపరంగా మార్పులేని AI మోడల్ మరియు శిక్షణ లాగ్‌లు ఆన్-చెయిన్‌లో | మెషిన్ లెర్నింగ్ కోసం బ్లాక్‌చెయిన్‌ను మార్పులేని సాక్ష్య లెడ్జర్‌గా ("ఆడిట్ వెన్నెముక") ఉపయోగిస్తుంది | **ISO/IEC 42001:2023** (సమాచార సాంకేతికత — కృత్రిమ మేధ) |
+| **ISO/IEC 42001 (AI పాలన)** | గూఢలిపిపరంగా మార్పులేని AI మోడల్ మరియు శిక్షణ లాగ్‌లు ఆన్-చెయిన్‌లో | మెషిన్ లెర్నింగ్ కోసం బ్లాక్‌చెయిన్‌ను మార్పులేని సాక్ష్య లెడ్జర్‌గా ("ఆడిట్ వెన్నెముక") ఉపయోగిస్తుంది | **ISO/IEC 42001:2023** (సమాచార సాంకేతికత, కృత్రిమ మేధ) |
 | **Basel III మూలధన సమర్థత** | నమోదు చేయబడిన సంక్లిష్టత తగ్గింపు ఆధారంగా కార్యాచరణ రిస్క్ మూలధన బఫర్‌లలో తగ్గింపు | ప్రామాణిక కార్యాచరణ రిస్క్ చట్రాలు ధృవీకరించబడిన లెడ్జర్ స్థితిస్థాపకతను నేరుగా క్రెడిట్ చేస్తాయి | **బ్యాంకింగ్ పర్యవేక్షణపై బాసెల్ కమిటీ (BCBS)** |
 
 ## 05. AI "ఆడిట్ వెన్నెముక": నిర్ధారిత మౌలిక సదుపాయంపై సంభావ్యతా మేధ
@@ -114,17 +114,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -135,7 +135,7 @@ sequenceDiagram
 
 సంస్థాగత నమ్మకం నుండి మౌలిక సదుపాయ నమ్మకానికి పరివర్తనను విజయవంతంగా నావిగేట్ చేయడానికి, బ్యాంకు కార్యనిర్వాహకులు మరియు సీనియర్ మేనేజర్లు వెంటనే నాలుగు కీలక ఆదేశాలను అమలు చేయాలి:
 
-1. **ఎంటర్‌ప్రైజ్ రిస్క్ మేనేజ్‌మెంట్ (ERM) లో లెడ్జర్ ఆడిట్‌లను తప్పనిసరి చేయండి**: 5-పొర **సర్టిఫైడ్ బ్లాక్‌చెయిన్ ఇండెక్స్ నిర్మాణం** (CMM స్థాయి 3 కనిష్ఠం) కు వ్యతిరేకంగా ఆడిట్ చేయబడితే తప్ప, ఏ పంపిణీ లెడ్జర్ ప్లాట్‌ఫారమ్—ప్రైవేట్, పబ్లిక్, లేదా కన్సార్టియం-ఆధారితమైనా—క్లిష్టమైన లేదా ముఖ్యమైన విధులకు (CIFs) విస్తరించకూడదన్న విధానాన్ని అమలు చేయండి.
+1. **ఎంటర్‌ప్రైజ్ రిస్క్ మేనేజ్‌మెంట్ (ERM) లో లెడ్జర్ ఆడిట్‌లను తప్పనిసరి చేయండి**: 5-పొర **సర్టిఫైడ్ బ్లాక్‌చెయిన్ ఇండెక్స్ నిర్మాణం** (CMM స్థాయి 3 కనిష్ఠం) కు వ్యతిరేకంగా ఆడిట్ చేయబడితే తప్ప, ఏ పంపిణీ లెడ్జర్ ప్లాట్‌ఫారమ్ (ప్రైవేట్, పబ్లిక్, లేదా కన్సార్టియం-ఆధారితమైనా) క్లిష్టమైన లేదా ముఖ్యమైన విధులకు (CIFs) విస్తరించకూడదన్న విధానాన్ని అమలు చేయండి.
 2. **బ్లాక్‌చెయిన్‌లను ISO 42001 AI సాక్ష్య వెన్నెముకగా సమగ్రపరచండి**: మోడల్ వెర్షన్‌లు, బరువులు, ఇన్‌పుట్‌లు మరియు నిర్ణయాల యొక్క చెడ్డుబాటు-సాక్ష్య ఆడిట్ లెడ్జర్‌ను సృష్టిస్తూ, అన్ని అధిక-ప్రభావ మెషిన్ లెర్నింగ్ మోడల్‌లను ఒక ధృవీకృత బ్లాక్‌చెయిన్‌తో సమగ్రపరచమని చీఫ్ రిస్క్ ఆఫీసర్ మరియు లీడ్ AI ఆర్కిటెక్ట్‌ను నిర్దేశించండి.
 3. **వాలిడేటర్ నోడ్ సరఫరా గొలుసును ఆడిట్ చేయండి (DORA ఆర్టికల్ 30)**: వాలిడేటర్ నోడ్‌లను హోస్ట్ చేసే లేదా DLT నెట్‌వర్క్‌ల కోసం క్లౌడ్ హోస్టింగ్‌ను నిర్వహించే అన్ని మూడవ-పక్ష సంస్థలను ఆడిట్ చేయమని ప్రొక్యూర్‌మెంట్ విభాగాన్ని కోరండి, బ్యాంకు యొక్క అంతర్గత క్లౌడ్ నోడ్‌లకు వర్తించే అదే సైబర్‌భద్రత మరియు కార్యాచరణ స్థితిస్థాపకత ప్రమాణాలకు అనుగుణ్యతను తప్పనిసరి చేస్తూ.
 4. **లెడ్జర్ నిర్మాణాలను CPMI-IOSCO మరియు BCBS 239 తో సమలేఖనం చేయండి**: లెడ్జర్ అవుట్‌పుట్ టెలిమెట్రీని **BCBS 239** డేటా రిపోర్టింగ్ అవసరాలతో నేరుగా సమలేఖనం చేయమని ప్లాట్‌ఫారమ్ ఇంజనీరింగ్ బృందాన్ని నిర్దేశించండి, మరియు ఏకాభిప్రాయ మరియు సెటిల్‌మెంట్ తుది స్థితి పారామితులు **CPMI-IOSCO సూత్రాలు 8 మరియు 9** కు కఠినంగా అనుగుణంగా ఉన్నాయని నిర్ధారించండి.
@@ -158,8 +158,8 @@ DORA ఆర్టికల్ 5 కింద, బ్యాంకు బోర్
 
 * Basel Committee on Banking Supervision (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Available at: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).
 * Committee on Payments and Market Infrastructures and Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Available at: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).
-* European Banking Authority (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Available at: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
+* European Banking Authority (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Available at: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).
 * European Parliament and Council of the European Union, 2022. *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Brussels: Official Journal of the European Union. Available at: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
-* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).
+* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Available at: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

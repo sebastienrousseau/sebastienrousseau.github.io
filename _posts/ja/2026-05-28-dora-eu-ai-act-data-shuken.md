@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年銀行コンプライアンス・スタック — DORA レジリエンス、EU AI Act の透明性、主権データ統制、AI ログ、クラウド集中、サードパーティ・プロバイダーのエビデンス。"
+item_description: "2026 年銀行コンプライアンス・スタック：DORA レジリエンス、EU AI Act の透明性、主権データ統制、AI ログ、クラウド集中、サードパーティ・プロバイダーのエビデンス。"
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年銀行コンプライアンス・スタック — DORA レジリエンス、EU AI Act の透明性、主権データ統制、AI ログ、クラウド集中、サードパーティ・プロバイダーのエビデンス。"
+twitter_description: "2026 年銀行コンプライアンス・スタック：DORA レジリエンス、EU AI Act の透明性、主権データ統制、AI ログ、クラウド集中、サードパーティ・プロバイダーのエビデンス。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -92,7 +92,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>5 つの規制は 1 つのアーキテクチャ課題です。</strong>DORA(ICT レジリエンス)+ AI Act(モデルリスク)+ GDPR(データ)+ クラウド集中 + 主権は、同じ監督上の問い、すなわち「エンドツーエンドで統制をエビデンス化できるか」という問いを異なる角度から捉えたものです。</li>
-  <li><strong>成果物は方針ではなくエビデンスです。</strong>規制当局が求めるのは、監査可能なアーティファクト — リスク分類、インシデントログ、モデル文書、副処理者マップ — であり、検査前に慌てて組み立てるのではなく、業務の副産物として生成されるものです。</li>
+  <li><strong>成果物は方針ではなくエビデンスです。</strong>規制当局が求めるのは、監査可能なアーティファクト（リスク分類、インシデントログ、モデル文書、副処理者マップ）であり、検査前に慌てて組み立てるのではなく、業務の副産物として生成されるものです。</li>
   <li><strong>主権はいまや設計上の制約です。</strong>データレジデンシー、出口戦略、管轄ルーティングに関する意思決定は、2026 年のプラットフォーム・アーキテクチャに組み込まれるものであり、法的脚注ではありません。</li>
   <li><strong>AI ガバナンスはリアルタイムです。</strong>AI Act の高リスク分類、市販後モニタリング、インシデント報告には、ワークフロー速度のエビデンスが必要であり、バッチレポートでは追いつきません。</li>
   <li><strong>断片化が敵です。</strong>5 つのコンプライアンス・チーム、5 つのツール、5 つのエビデンス・リポジトリ = 将来の監査失敗です。測定可能な経済性を伴う 1 つのオーケストレーション層が勝ち残ります。</li>

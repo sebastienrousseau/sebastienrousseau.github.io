@@ -18,9 +18,9 @@ Mười hai năm sau khi ra mắt, *Lucy* của Luc Besson đọc kém hơn như
 >
 > **Điểm chính**
 >
-> - *Lucy* (2014) đã bị bác bỏ vào thời điểm đó như một cảnh tượng khoa học giả, nhưng đặt cược trung tâm của nó — rằng tri thức là **độc lập với cơ sở** và sẽ di cư đến phương tiện tốt nhất bảo tồn và truyền tải nó — áp dụng trực tiếp cho bối cảnh 2026 của LLM, phần cứng lượng tử nguyên tử trung tính và mô phỏng não đầy đủ.
-> - Độc thoại của Giáo sư Norman — "mục đích duy nhất của cuộc sống là truyền lại những gì đã học được" — là một mô tả gần như theo nghĩa đen về cách các hệ thống AI hàng đầu được huấn luyện hôm nay trên đầu ra văn bản tích luỹ của nền văn minh con người.
-> - Hình ảnh bị nhạo báng nhất của bộ phim — một **bộ nhớ flash USB chứa toàn bộ tri thức con người** — là một ẩn dụ về cơ sở, không phải là một dự đoán về phương tiện lưu trữ. Ẩn dụ đó đã già đi tốt hơn lời chỉ trích.
+> - *Lucy* (2014) đã bị bác bỏ vào thời điểm đó như một cảnh tượng khoa học giả, nhưng đặt cược trung tâm của nó, rằng tri thức là **độc lập với cơ sở** và sẽ di cư đến phương tiện tốt nhất bảo tồn và truyền tải nó, áp dụng trực tiếp cho bối cảnh 2026 của LLM, phần cứng lượng tử nguyên tử trung tính và mô phỏng não đầy đủ.
+> - Độc thoại của Giáo sư Norman, "mục đích duy nhất của cuộc sống là truyền lại những gì đã học được", là một mô tả gần như theo nghĩa đen về cách các hệ thống AI hàng đầu được huấn luyện hôm nay trên đầu ra văn bản tích luỹ của nền văn minh con người.
+> - Hình ảnh bị nhạo báng nhất của bộ phim, một **bộ nhớ flash USB chứa toàn bộ tri thức con người**, là một ẩn dụ về cơ sở, không phải là một dự đoán về phương tiện lưu trữ. Ẩn dụ đó đã già đi tốt hơn lời chỉ trích.
 > - Cảnh trong đó cơ thể Lucy **tự tổ chức lại thành một máy tính hữu cơ tối** dự báo một cách rùng rợn kiến trúc lượng tử thống trị hôm nay: các mạng nguyên tử trung tính có thể tái cấu hình, hiện đang được Fujitsu và Riken nhắm tới quy mô 10.000 qubit.
 > - *Lucy* không phải là một lời tiên tri. Đó là một câu hỏi về **có và là** trong một thời đại mà máy móc ngày càng giữ tri thức mà con người từng mang. Câu hỏi này đã được nêu ra một cách nghiêm túc bởi các nhà nghiên cứu, triết gia và phòng thí nghiệm.
 
@@ -54,4 +54,4 @@ Lời phê bình dai dẳng nhất của *Lucy* là bộ nhớ flash USB. Liệu
 
 ## Kết luận
 
-*Lucy* của Besson, khi xem lại vào năm 2026, không còn là khoa học giả. Đó là một thí nghiệm tư duy có cơ sở về sự độc lập cơ sở của tri thức. Trong một kỷ nguyên nơi LLM giữ một phần đáng kể của di sản trí tuệ con người, qubit nguyên tử trung tính tái cấu hình thành các máy tính được chuyên biệt cho các vấn đề cụ thể, và mô phỏng não đầy đủ là một chương trình nghiên cứu chủ động — câu hỏi Besson đặt ra không còn là kỳ ảo. Đó là câu hỏi của thập kỷ tới.
+*Lucy* của Besson, khi xem lại vào năm 2026, không còn là khoa học giả. Đó là một thí nghiệm tư duy có cơ sở về sự độc lập cơ sở của tri thức. Trong một kỷ nguyên nơi LLM giữ một phần đáng kể của di sản trí tuệ con người, qubit nguyên tử trung tính tái cấu hình thành các máy tính được chuyên biệt cho các vấn đề cụ thể, và mô phỏng não đầy đủ là một chương trình nghiên cứu chủ động: câu hỏi Besson đặt ra không còn là kỳ ảo. Đó là câu hỏi của thập kỷ tới.

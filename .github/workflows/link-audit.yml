@@ -77,12 +77,12 @@ jobs:
         run: |
           set -euo pipefail
           DATE=$(date -u +%Y-%m-%d)
-          TITLE="External link audit — ${DATE} — ${{ steps.audit.outputs.broken }} broken"
+          TITLE="External link audit, ${DATE}, ${{ steps.audit.outputs.broken }} broken"
           BODY=$(cat <<'EOF'
           Automated monthly run of `scripts/seo_and_audit/audit_links.py --check-external`.
 
           Triage rules:
-          - **404 / 526 / `URLError`** — almost always real link rot. Replace with a Wayback wildcard URL, an alternative source, or remove the link.
+          - **404 / 526 / `URLError`**: almost always real link rot. Replace with a Wayback wildcard URL, an alternative source, or remove the link.
           - **Unverifiable (`  ? [403]`, 401, 429, connection reset)**: bot-block on the target. Not counted in the title. Usually alive to humans; verify in a real browser before changing.
           - **bare `https://www.googletagmanager.com`** matches inside CSP directives, never as a clickable link → false positive, ignore.
 

@@ -262,12 +262,12 @@ Ang pagpuno sa `DepGraph` at pagkabit sa `--incremental` na flag. Ang incrementa
 
 ## Mga Sanggunian
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [Ang streaming, zero-copy na HTML rewriter na iminungkahing pumalit sa marupok na string manipulation sa yugtong 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [Ang mga Level AA success criteria na ipinapatupad ng compile-time accessibility gate.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [Ang mga artikulo ng ICT risk-management at resilience na tinutumbasan ng postura ng seguridad.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [Ang build-provenance framework na target para sa napapatunayang Level 3 attestation sa 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [Ang dependency-light na engine na pumalit sa Tera at nagbawas sa transitive tree.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [Ang SBOM format na inilalabas sa bawat build para sa supply-chain audit.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [Ang obligasyon sa aksesibilidad na dinisenyong tugunan ng build-time WCAG gate.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [Ang streaming, zero-copy na HTML rewriter na iminungkahing pumalit sa marupok na string manipulation sa yugtong 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [Ang mga Level AA success criteria na ipinapatupad ng compile-time accessibility gate.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [Ang mga artikulo ng ICT risk-management at resilience na tinutumbasan ng postura ng seguridad.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [Ang build-provenance framework na target para sa napapatunayang Level 3 attestation sa 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [Ang dependency-light na engine na pumalit sa Tera at nagbawas sa transitive tree.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [Ang SBOM format na inilalabas sa bawat build para sa supply-chain audit.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [Ang obligasyon sa aksesibilidad na dinisenyong tugunan ng build-time WCAG gate.]
 
 *Huling nirepaso noong Hulyo 2026. Ang orihinal na pagsusuri ay batay sa inspeksiyon ng codebase ng `static-site-generator` sa v0.0.41; ang mga pinagkunan ay sinipi, hindi kinopya. Mabilis magbago ang mga numero ng bersiyon at katayuan ng tampok, i-verify laban sa repository bago muling i-publish. Nakalisensiya sa ilalim ng CC-BY-4.0.*

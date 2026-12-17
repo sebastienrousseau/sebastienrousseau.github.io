@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "סריג פנקס מבוזר מופשט המתגבש לעמוד שדרה מוסמך של ביקורת — ממחיש את המעבר מביקורות רטרוספקטיביות מבוססות-ישות להבטחת בלוקצ'יין מתמשכת וניתנת לאימות קריפטוגרפי לבנקאות סיטונאית"
+banner_alt: "סריג פנקס מבוזר מופשט המתגבש לעמוד שדרה מוסמך של ביקורת: ממחיש את המעבר מביקורות רטרוספקטיביות מבוססות-ישות להבטחת בלוקצ'יין מתמשכת וניתנת לאימות קריפטוגרפי לבנקאות סיטונאית"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "מהראיה לאמת: בלוקצ'יינים מוסמכים ואמון בנקאי"
 short_name: "sebastienrousseau"
-subtitle: "מדוע הבטחת פנקס הניתנת להסמכה — ולא אי-שינויות בלבד — תגדיר את האמון המוסדי ב-2026: ניקוד ממשל, שלמות קונצנזוס, הצפנה, חוזים חכמים ותצפיתיות מול DORA, ISO/IEC TC 307 ו-PFMI של CPMI-IOSCO."
+subtitle: "מדוע הבטחת פנקס הניתנת להסמכה, ולא אי-שינויות בלבד, תגדיר את האמון המוסדי ב-2026: ניקוד ממשל, שלמות קונצנזוס, הצפנה, חוזים חכמים ותצפיתיות מול DORA, ISO/IEC TC 307 ו-PFMI של CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "מהראיה לאמת: מדוע בלוקצ'יינים מוסמכים יגדירו את העידן הבא של האמון הבנקאי"
@@ -87,7 +87,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 ## תקציר אסטרטגי (העיקר)
 
-הבנקאות הסיטונאית והעסקאות הגלובליות ניצבות ב-2026 בנקודת מפנה היסטורית. ככל שהשירותים הפיננסיים עוברים לרשתות סליקה דיגיטליות מלידה ובזמן אמת, והבינה המלאכותית מכניסה אי-דטרמיניזם הסתברותי, מודלי ההבטחה המסורתיים — האנלוגיים והרטרוספקטיביים (כגון ביקורות סטטיות מבוססות ישות) — כבר אינם עומדים בדרישות המודרניות של ניהול סיכונים וחובות נאמנות.
+הבנקאות הסיטונאית והעסקאות הגלובליות ניצבות ב-2026 בנקודת מפנה היסטורית. ככל שהשירותים הפיננסיים עוברים לרשתות סליקה דיגיטליות מלידה ובזמן אמת, והבינה המלאכותית מכניסה אי-דטרמיניזם הסתברותי, מודלי ההבטחה המסורתיים, האנלוגיים והרטרוספקטיביים (כגון ביקורות סטטיות מבוססות ישות), כבר אינם עומדים בדרישות המודרניות של ניהול סיכונים וחובות נאמנות.
 
 הוועדה הטכנית ISO/IEC TC 307 ביססה בסיס מתוקנן לטכנולוגיות פנקס מבוזר. אולם אימוץ מוסדי אמיתי מחייב מעבר מהנחיה תיאורית להבטחת בלוקצ'יין מנחה הניתנת להסמכה עצמאית. באמצעות ניקוד ממשל הפנקס, שלמות הקונצנזוס, בטיחות החוזים החכמים וזריזות ההצפנה מול מודל בגרות יכולות (CMM) קפדני בן חמש רמות, בנקים יכולים לעבור מהנחות מקוטעות ותלויות-ספק לאמת פיננסית ניתנת להסמכה ולביקורת בידי הדירקטוריון.
 
@@ -156,7 +156,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 | **התקדמות ISO/IEC TC 307** | מעבר מדוחות טכניים ISO/TR לסכמות הסמכה פורמליות | מבסס את המסגרת המתוקננת הראשונה להסמכת מנועי פנקס מבוזר | **ISO/IEC JTC 1 / SC 44** (טכנולוגיות פנקס מבוזר) |
 | **שלב אב-הטיפוס של פרויקט Agorá** | למעלה מ-40 בנקים מסחריים משתתפים; בדיקת פנקס מאוחד לפיקדונות מטוקנים | מעביר סליקה חוצת-גבולות מהעברת הודעות (SWIFT) לסליקה אטומית מטוקנת | **מרכז החדשנות של בנק ההסדרים הבינלאומיים (BIS)** |
 | **ביקורת צד שלישי DORA סעיף 30** | 100% מספקי הצמתים ומארחי התשתית מבוקרים לפי קריטריוני אבטחה | מבטל "צמתי אימות צל"; מחייב שקיפות מלאה של שרשרת האספקה | **רשויות הפיקוח האירופיות (ESA)** |
-| **ISO/IEC 42001 (ממשל בינה מלאכותית)** | לוגי מודל ואימון של בינה מלאכותית הפכו לבלתי ניתנים לשינוי קריפטוגרפית על השרשרת | מנצל את הבלוקצ'יין כמרשם ראיות בלתי ניתן לשינוי ("עמוד שדרה של ביקורת") ללמידת מכונה | **ISO/IEC 42001:2023** (טכנולוגיית מידע — בינה מלאכותית) |
+| **ISO/IEC 42001 (ממשל בינה מלאכותית)** | לוגי מודל ואימון של בינה מלאכותית הפכו לבלתי ניתנים לשינוי קריפטוגרפית על השרשרת | מנצל את הבלוקצ'יין כמרשם ראיות בלתי ניתן לשינוי ("עמוד שדרה של ביקורת") ללמידת מכונה | **ISO/IEC 42001:2023** (טכנולוגיית מידע, בינה מלאכותית) |
 | **הלימות הון Basel III** | הפחתת כריות הון לסיכון תפעולי בהתבסס על הפחתת מורכבות מתועדת | מסגרות סיכון תפעולי מתוקננות מזכות ישירות את חוסן הפנקס המאומת | **ועדת בזל לפיקוח בנקאי (BCBS)** |
 
 ## 05. "עמוד השדרה של הביקורת" של הבינה המלאכותית: אינטליגנציה הסתברותית על תשתית דטרמיניסטית
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 כדי לנווט בהצלחה את המעבר מאמון ארגוני לאמון תשתיתי, מנהלי בנקים והנהלה בכירה צריכים לבצע מיד ארבע הנחיות מפתח:
 
-1. **חייבו ביקורות פנקס בניהול סיכוני מיזם (ERM)**: אכפו מדיניות שלפיה אף פלטפורמת פנקס מבוזר — פרטית, ציבורית או קונסורציום — לא תיפרס לפונקציות קריטיות או חשובות (CIF) ללא ביקורת מול **ארכיטקטורת מדד הבלוקצ'יינים המוסמכים** בת חמש השכבות (CMM רמה 3 לכל הפחות).  
+1. **חייבו ביקורות פנקס בניהול סיכוני מיזם (ERM)**: אכפו מדיניות שלפיה אף פלטפורמת פנקס מבוזר (פרטית, ציבורית או קונסורציום) לא תיפרס לפונקציות קריטיות או חשובות (CIF) ללא ביקורת מול **ארכיטקטורת מדד הבלוקצ'יינים המוסמכים** בת חמש השכבות (CMM רמה 3 לכל הפחות).  
 2. **שלבו בלוקצ'יינים כעמוד שדרה ראייתי של בינה מלאכותית לפי ISO 42001**: הנחו את מנהל הסיכונים הראשי ואת ארכיטקט הבינה המלאכותית המוביל לשלב את כל מודלי למידת המכונה בעלי ההשפעה הגבוהה עם בלוקצ'יין מוסמך, וליצור מרשם ביקורת עמיד בפני חבלה של גרסאות מודלים, משקלים, קלטים והחלטות.  
 3. **בקרו את שרשרת האספקה של צמתי האימות (DORA סעיף 30)**: דרשו שאגף הרכש יבקר את כל הצדדים השלישיים המארחים צמתי אימות או מנהלים אחסון ענן לרשתות DLT, תוך אכיפת אותם תקני אבטחת סייבר וחוסן תפעולי החלים על צמתי הענן הפנימיים של הבנק.  
 4. **התאימו ארכיטקטורות פנקס ל-CPMI-IOSCO ול-BCBS 239**: הנחו את צוות הנדסת הפלטפורמה להתאים את טלמטריית הפלט של הפנקס ישירות לדרישות דיווח הנתונים של **BCBS 239**, ולהבטיח שפרמטרי הקונצנזוס וסופיות הסליקה יעמדו בקפדנות ב**עקרונות 8 ו-9 של CPMI-IOSCO**.
@@ -230,8 +230,8 @@ sequenceDiagram
 
 * ועדת בזל לפיקוח בנקאי (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. בזל: בנק ההסדרים הבינלאומיים. זמין ב: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures ו-Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. בזל: בנק ההסדרים הבינלאומיים. זמין ב: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* הרשות הבנקאית האירופית (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. פריז: EBA. זמין ב: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* הרשות הבנקאית האירופית (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. פריז: EBA. זמין ב: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * הפרלמנט האירופי ומועצת האיחוד האירופי, 2022. *תקנה (EU) 2022/2554 בדבר חוסן תפעולי דיגיטלי למגזר הפיננסי (DORA)*. בריסל: כתב העת הרשמי של האיחוד האירופי. זמין ב: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. ז'נבה: הארגון הבינלאומי לתקינה. זמין ב: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* הוועדה הטכנית ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. ז'נבה: הארגון הבינלאומי לתקינה. זמין ב: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. ז'נבה: הארגון הבינלאומי לתקינה. זמין ב: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* הוועדה הטכנית ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. ז'נבה: הארגון הבינלאומי לתקינה. זמין ב: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. גייתרסבורג: U.S. Department of Commerce. זמין ב: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

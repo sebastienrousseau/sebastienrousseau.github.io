@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Hindi Out of Risk ang Out of Scope: SR 26-2 at GenAI"
 short_name: "sebastienrousseau"
-subtitle: "Isang pagbasa sa governance para sa mga chief risk officer at pinuno ng model risk: muling isinulat ng mga ahensiya ng US ang model risk management noong Abril 2026 at tahasang ibinukod ang generative at agentic AI, samantalang patuloy na isinasama ng technology-neutral na supervisory statement ng UK ang parehong mga modelo — kaya't isang modelo sa ilalim ng dalawang sagot ang pinatatakbo ngayon ng mga group bank."
+subtitle: "Isang pagbasa sa governance para sa mga chief risk officer at pinuno ng model risk: muling isinulat ng mga ahensiya ng US ang model risk management noong Abril 2026 at tahasang ibinukod ang generative at agentic AI, samantalang patuloy na isinasama ng technology-neutral na supervisory statement ng UK ang parehong mga modelo, kaya't isang modelo sa ilalim ng dalawang sagot ang pinatatakbo ngayon ng mga group bank."
 tags: "model risk, generative AI, pamamahala sa AI, SR 26-2, PRA SS1/23, EU AI Act, superbisyon sa pagbabangko, pagsunod sa regulasyon, validation, third-party risk, pagbabangko"
 theme-color: "0, 83, 191"
 title: "Hindi Out of Risk ang Out of Scope: Iniwan ng 2026 na Rewrite ng Model Risk ang mga Modelong Talagang Ipinapatupad ng mga Bangko"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Muling isinulat ng mga ahensiya ng US ang model risk management noong Abril 2026 at tahasang ibinukod ang generative at agentic AI. Hindi out of risk ang out of scope — at hindi sang-ayon ang technology-neutral na pahayag ng UK."
+twitter_description: "Muling isinulat ng mga ahensiya ng US ang model risk management noong Abril 2026 at tahasang ibinukod ang generative at agentic AI. Hindi out of risk ang out of scope: at hindi sang-ayon ang technology-neutral na pahayag ng UK."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Hindi Out of Risk ang Out of Scope: Iniwan ng 2026 na Rewrite ng Model Risk ang mga Modelong Talagang Ipinapatupad ng mga Bangko
 
-**Muling isinulat noong Abril ang labinlimang taon ng doktrina sa model risk, at ang pinakamabigat na talata ay ang nagsasabi kung ano ang hindi saklaw ng guidance.** Noong 17 Abril 2026 naglabas ang Federal Reserve, ang OCC at ang FDIC ng binagong guidance sa model risk management, kapalit ng balangkas ng 2011 na pinag-ayusan ng industriya sa loob ng labinlimang taon. Maingat ang rebisyon, nakaangkla sa panganib, at malugod na tinatanggap sa kabuuan. Sinasabi rin nito nang tuwiran na wala sa scope nito ang generative AI at agentic AI models — at may susunod na request for information. Nasa loob ng isang agwat ang mga bangko: ipinapatupad ang mga modelong ibinukod ng balangkas, sa ilalim ng balangkas na hindi pa naisusulat.
+**Muling isinulat noong Abril ang labinlimang taon ng doktrina sa model risk, at ang pinakamabigat na talata ay ang nagsasabi kung ano ang hindi saklaw ng guidance.** Noong 17 Abril 2026 naglabas ang Federal Reserve, ang OCC at ang FDIC ng binagong guidance sa model risk management, kapalit ng balangkas ng 2011 na pinag-ayusan ng industriya sa loob ng labinlimang taon. Maingat ang rebisyon, nakaangkla sa panganib, at malugod na tinatanggap sa kabuuan. Sinasabi rin nito nang tuwiran na wala sa scope nito ang generative AI at agentic AI models: at may susunod na request for information. Nasa loob ng isang agwat ang mga bangko: ipinapatupad ang mga modelong ibinukod ng balangkas, sa ilalim ng balangkas na hindi pa naisusulat.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Buod para sa Pamunuan**
 >
-> - **Retirado na ang kaayusan ng 2011.** Pinapalitan ng SR 26-2 at OCC Bulletin 2026-13, kapwa may petsang 17 Abril 2026, ang matagal nang guidance ng 2011 at ang kasamang dokumento nito ng 2021. Nananatili ang tatlong-haliging arkitektura — matibay na development, effective challenge, ongoing monitoring.
+> - **Retirado na ang kaayusan ng 2011.** Pinapalitan ng SR 26-2 at OCC Bulletin 2026-13, kapwa may petsang 17 Abril 2026, ang matagal nang guidance ng 2011 at ang kasamang dokumento nito ng 2021. Nananatili ang tatlong-haliging arkitektura: matibay na development, effective challenge, ongoing monitoring.
 > - **Tahasan na ngayon ang proportionality.** Ayon sa mga ahensiya, inaasahang pinakamahalaga ang guidance sa mga banking organisation na mahigit $30 bilyon ang kabuuang assets, samantalang nananatili itong mahalaga sa mas maliliit na institusyong may malaking model risk. Makabuluhang pagbabago iyon ng diin, hindi eksempsiyon.
 > - **Ipinagpaliban ang tanong sa AI, hindi sinagot.** Ibinukod sa guidance na ito ang generative at agentic AI, at may susunod na request for information na tatalakay sa model risk management sa pangkalahatan at sa paggamit ng mga bangko ng AI sa partikular.
-> - **Hindi pahintulot ang pagpapaliban.** Ito ang tamang pagbasa: hindi pa naipapasya ng mga ahensiya kung paano susuperbisahan ang mga modelong ito — malayo iyon sa pagpapasyang hindi na kailangan ng governance ang mga ito.
+> - **Hindi pahintulot ang pagpapaliban.** Ito ang tamang pagbasa: hindi pa naipapasya ng mga ahensiya kung paano susuperbisahan ang mga modelong ito, malayo iyon sa pagpapasyang hindi na kailangan ng governance ang mga ito.
 
 ## Ano ang Talagang Binago ng mga Ahensiya
 
@@ -153,7 +153,7 @@ Ang pinakamahal na maling pagbasa na magagawa sa 2026 ay ang akalaing pagbubukod
 | Humahawak sa desisyon sa credit o pagpepresyo | Proteksyon ng consumer at fair lending | Maipapakita mo bang hindi diskriminatoryo ang resulta, at maibabalik mo ba kung paano ito narating? |
 | Nasa prosesong nakaharap sa customer o sa operasyon | Operational risk at katatagan | Ano ang mangyayari kapag bumaba ang kalidad nito, at sino ang makakapansin? |
 | Naglalabas ng output na inaasahan ng mga tauhan | Governance at pananagutan ng senior management | Sino ang may-ari ng sistemang ito, at ano ang sinabi sa kanila tungkol sa mga limitasyon nito? |
-| Ipinapatupad sa EU o sa UK | EU AI Act; PRA SS1/23 | Iba rito ang sagot sa scope — tingnan sa ibaba |
+| Ipinapatupad sa EU o sa UK | EU AI Act; PRA SS1/23 | Iba rito ang sagot sa scope: tingnan sa ibaba |
 
 Wala sa mga iyon ang bagong obligasyon. Iyon mismo ang punto: pinaliit ng guidance ng Abril ang saklaw *nito*, at walang inilipat palabas ng anupamang iba.
 
@@ -163,7 +163,7 @@ May asimetriya rin sa supervisory expectations na dapat sabihin nang tuwiran. Ka
 
 Para sa institusyong nag-ooperasyon sa magkabilang panig ng Atlantiko, lumilikha ng buhay na dibergensiya ang desisyon ng Abril.
 
-Nagkabisa noong 17 Mayo 2024 ang supervisory statement ng UK sa mga prinsipyo ng model risk management para sa mga bangko, ang SS1/23. Nakatayo ito sa limang prinsipyo — pagtukoy at model inventory, governance, development at implementasyon at paggamit, malayang validation, at mga mitigant para sa mga modelong may kakulangan — at sinadya itong technology-neutral. Hindi ibinukod ang artificial intelligence at machine learning; isinaalang-alang ang mga ito.
+Nagkabisa noong 17 Mayo 2024 ang supervisory statement ng UK sa mga prinsipyo ng model risk management para sa mga bangko, ang SS1/23. Nakatayo ito sa limang prinsipyo (pagtukoy at model inventory, governance, development at implementasyon at paggamit, malayang validation, at mga mitigant para sa mga modelong may kakulangan) at sinadya itong technology-neutral. Hindi ibinukod ang artificial intelligence at machine learning; isinaalang-alang ang mga ito.
 
 Kaya ang parehong generative model, ipinatupad sa parehong grupo, sa parehong linya ng negosyo, ay nasa loob ng perimetro ng model risk ng UK at nasa labas ng bagong binagong perimetro ng US. Idagdag ang obligasyon ng EU AI Act para sa deployment sa Europa at tatlo ang sagot, hindi dalawa.
 
@@ -171,7 +171,7 @@ Dalawa lamang ang magkakatugmang tugon ng mga institusyon.
 
 **Patakbuhin ang isang balangkas sa pinakamahigpit na pamantayan.** Pamahalaan ang generative AI na para bang nasa scope ito saanman, dahil nasa scope ito sa kung saan at mas malawak itong papasok sa scope kapag natapos ang RFI. Mas magastos ito ngayon at maipagtatanggol sa bawat hurisdiksiyon.
 
-**Patakbuhin ang tunay na magkahiwalay na mga perimetro.** Legal na posible, operasyonal na kalbaryo. Nangangahulugan iyon ng dalawang inventory, dalawang pamantayan sa validation at dalawang set ng ebidensiya para sa isang modelo — at ang panganib sa reputasyon ng pagpapaliwanag, matapos ang isang insidente, na ang bersiyon ng kontrol na sana ay nakahuli nito ay ang bersiyong ipinatupad sa kabilang hurisdiksiyon.
+**Patakbuhin ang tunay na magkahiwalay na mga perimetro.** Legal na posible, operasyonal na kalbaryo. Nangangahulugan iyon ng dalawang inventory, dalawang pamantayan sa validation at dalawang set ng ebidensiya para sa isang modelo: at ang panganib sa reputasyon ng pagpapaliwanag, matapos ang isang insidente, na ang bersiyon ng kontrol na sana ay nakahuli nito ay ang bersiyong ipinatupad sa kabilang hurisdiksiyon.
 
 Ang una ang tamang sagot para sa halos bawat institusyong sapat ang laki upang maging tanong ito. Ang pangalawa ang nangyayari bilang default kapag walang nagpapasya.
 
@@ -181,7 +181,7 @@ Paparating ang RFI. Ang bintana sa pagitan ngayon at ng natapos na balangkas ang
 
 Tatlong pangako ang magpapatawid sa agwat na iyon.
 
-**Mag-inventory ngayon, mag-classify mamaya.** Ang pinakamahalagang artefact ay ang kumpletong rehistro kung saan tumatakbo talaga ang mga generative at agentic system — kasama ang mga binili bilang feature sa loob ng mga produktong SaaS, kung saan nagtatago ang karamihan sa kanila. Kung "modelo" ba ang bawat isa sa ilalim ng ilang darating na kahulugan ay tanong na masasagot mo kapag alam mo nang umiiral sila. Hindi mo maiuuri ang hindi mo pa nahahanap.
+**Mag-inventory ngayon, mag-classify mamaya.** Ang pinakamahalagang artefact ay ang kumpletong rehistro kung saan tumatakbo talaga ang mga generative at agentic system: kasama ang mga binili bilang feature sa loob ng mga produktong SaaS, kung saan nagtatago ang karamihan sa kanila. Kung "modelo" ba ang bawat isa sa ilalim ng ilang darating na kahulugan ay tanong na masasagot mo kapag alam mo nang umiiral sila. Hindi mo maiuuri ang hindi mo pa nahahanap.
 
 **Isulat ang paraan ng validation na maipagtatanggol mo.** Hindi malinis na naisasalin ang tradisyonal na backtesting sa isang sistemang hindi deterministiko, at iyon mismo ang dahilan ng pagpapaliban ng mga ahensiya. Hindi iyon dahilan para walang paraan. Available na ngayon at nababasa ng superbisor ang generation testing laban sa mga inilaang kaso, ang pagsubaybay sa human override, ang paralelong pagsusuri ng resulta laban sa umiiral na proseso, at ang mga nadokumentong acceptance threshold.
 
@@ -192,7 +192,7 @@ Tatlong pangako ang magpapatawid sa agwat na iyon.
 1. **Mag-re-baseline laban sa binagong guidance ngayon.** Tiyakin kung alin sa iyong mga umiiral na modelo ang lilipat sa ilalim ng tahasang wika ng proportionality, sa magkabilang direksiyon. May mangangailangan ng mas kaunti; may mangangailangan ng mas marami.
 2. **Huwag mag-alis ng anuman sa model inventory dahil sa pagbubukod ng AI.** Desisyon ang pag-aalis na napakapangit basahin sa hinaharap, at mas magastos ang muling paghahanap kaysa sa pagpapanatili.
 3. **Tatakan ang bawat generative at agentic system sa inventory bilang pending-classification.** Gawing nakikita ang agwat sa rehistro sa halip na wala ito roon.
-4. **I-map ang bawat isa sa mga balangkas na sinasagot nito** — third-party, operational, proteksyon ng consumer, fair lending — at tiyaking may nakapangalang may-ari ang bawat isa sa ilalim ng mga iyon.
+4. **I-map ang bawat isa sa mga balangkas na sinasagot nito** (third-party, operational, proteksyon ng consumer, fair lending) at tiyaking may nakapangalang may-ari ang bawat isa sa ilalim ng mga iyon.
 5. **Gawing patakaran ng grupo ang mas mahigpit na transatlantikong pamantayan.** Isang inventory, isang bar sa validation, isang evidence pack.
 6. **Maghanda ng tugon sa RFI.** Ito ang pinakamurang impluwensiya sa pamantayang pagsusukatan sa iyo.
 
@@ -204,7 +204,7 @@ May makatwirang ginawa ang mga ahensiya noong Abril: tumanggi silang magsulat ng
 Hindi. Ang ibig sabihin nito ay nasa labas ng scope ng *partikular na guidance na iyon* ang generative at agentic AI models. Nananatiling sakop ang mga sistemang iyon ng third-party risk management, operational risk, proteksyon ng consumer, fair lending at ng pangkalahatang inaasahan sa safety and soundness. Nangako rin ang mga ahensiya ng request for information tungkol sa paggamit ng mga bangko ng AI, kabilang ang generative at agentic AI.
 
 **Ano nga ba ang pinalitan?**  
-Pinapalitan ng binagong guidance, na inilabas noong 17 Abril 2026 ng Federal Reserve, ng OCC at ng FDIC, ang model risk management guidance ng 2011 at ang kasamang dokumento nito ng 2021. Nananatili ang pangunahing arkitektura — matibay na development, effective challenge, ongoing monitoring.
+Pinapalitan ng binagong guidance, na inilabas noong 17 Abril 2026 ng Federal Reserve, ng OCC at ng FDIC, ang model risk management guidance ng 2011 at ang kasamang dokumento nito ng 2021. Nananatili ang pangunahing arkitektura: matibay na development, effective challenge, ongoing monitoring.
 
 **Ibig bang sabihin ng threshold na $30 bilyon ay puwedeng balewalain ito ng mas maliliit na bangko?**  
 Hindi. Sinasabi ng guidance na inaasahan itong pinakamahalaga sa mga organisasyong mas malaki sa sukat na iyon, at idinaragdag nitong maaari rin itong mahalaga sa mas maliliit na organisasyong may malaking exposure sa model risk dahil sa dami at komplikasyon ng kanilang mga modelo, o ng mga aktibidad na labas sa tradisyonal na community banking. Pahayag ito ng proportionality, hindi linya ng eksempsiyon.
@@ -213,7 +213,7 @@ Hindi. Sinasabi ng guidance na inaasahan itong pinakamahalaga sa mga organisasyo
 Naghihiwalay ito rito. Ang SS1/23, na nagkabisa noong 17 Mayo 2024, ay technology-neutral at hindi nagbubukod ng AI o machine learning. Ang group bank na nagpapatakbo ng parehong modelo sa dalawang hurisdiksiyon ay humaharap na ngayon sa magkaibang sagot sa scope, kaya't ang pamamahala ayon sa mas mahigpit na pamantayan ang praktikal na daan.
 
 **Dapat ba naming alisin ang mga generative AI tool sa aming model inventory ngayong out of scope na sila?**  
-Hindi — at ito ang desisyong pinakamalamang pagsisihan. Mura ang panatilihing kumpleto ang inventory at mahal ang muling itayo ito. Tatakan sa halip ang mga sistemang iyon bilang nakabinbin ang klasipikasyon, upang masalamin ng rehistro ang tunay na naipatupad pagdating ng balangkas.
+Hindi: at ito ang desisyong pinakamalamang pagsisihan. Mura ang panatilihing kumpleto ang inventory at mahal ang muling itayo ito. Tatakan sa halip ang mga sistemang iyon bilang nakabinbin ang klasipikasyon, upang masalamin ng rehistro ang tunay na naipatupad pagdating ng balangkas.
 
 ## Mga Sanggunian
 

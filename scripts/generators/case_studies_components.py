@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Case-study render components (leaf): reusable sub-renderers — breadcrumb,
+"""Case-study render components (leaf): reusable sub-renderers, breadcrumb,
 meta bars, side panels, share rail, inline outcome/rigour/validation blocks,
 pull-quotes, related-article links, and the _esc/_json_ld_block helpers.
 
@@ -127,8 +127,8 @@ _LINK_LABELS = {
     "crates": "crates.io",
     "docs": "Docs.rs",
     "stats": "PyPI download stats",
-    "qtonic_evaluation": "Qtonic Quantum Lab — independent evaluation",
-    "qgram_adopter": "QGram (Quantum2pi) — KyberLib adopter",
+    "qtonic_evaluation": "Qtonic Quantum Lab: independent evaluation",
+    "qgram_adopter": "QGram (Quantum2pi): KyberLib adopter",
     "bank": "HSBC",
     "linkedin": "LinkedIn",
 }
@@ -256,16 +256,16 @@ def _json_ld_block(payload: dict) -> str:
 
 
 def _stage_no(n: int, label: str) -> str:
-    """Numbered stage eyebrow — '01 — THE PROBLEM' style."""
+    """Numbered stage eyebrow, '01 · THE PROBLEM' style."""
     return (
         f'<p class="cs-stage-no">'
-        f'<span aria-hidden="true">{n:02d} — </span>'
+        f'<span aria-hidden="true">{n:02d} · </span>'
         f"{_esc(label.upper())}</p>"
     )
 
 
 def _render_meta_bar(study: dict, lbl: dict[str, str]) -> str:
-    """Compact meta strip below hero — role / period / status / sector."""
+    """Compact meta strip below hero: role / period / status / sector."""
     pieces: list[str] = []
     fields = [
         ("Role", study.get("role", "")),
@@ -331,7 +331,7 @@ def _render_side_meta(study: dict, lbl: dict[str, str]) -> str:
 
 
 def _render_side_links(links: dict, lbl: dict[str, str]) -> str:
-    """Verifiable-links block — _LINK_ORDER first, remainder appended."""
+    """Verifiable-links block: _LINK_ORDER first, remainder appended."""
     if not links:
         return ""
     link_rows: list[str] = []
@@ -423,7 +423,7 @@ def _render_inline_pull_quote(quote: str) -> str:
     return (
         '<aside class="cs-pull-inline">'
         f"<p>{_esc(q)}</p>"
-        f"<cite>— from the case-study brief</cite>"
+        f"<cite>from the case-study brief</cite>"
         "</aside>"
     )
 
@@ -497,7 +497,7 @@ def _prose_body_for(
 
 
 def _stage_n(n: int) -> str:
-    return f'<span aria-hidden="true">{n:02d} — </span>'
+    return f'<span aria-hidden="true">{n:02d} · </span>'
 
 
 def _collect_categories(studies: list[dict]) -> list[tuple[str, str]]:

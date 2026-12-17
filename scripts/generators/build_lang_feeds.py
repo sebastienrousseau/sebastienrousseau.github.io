@@ -32,7 +32,7 @@ treatment if needed and robots.txt picks them up).
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -60,7 +60,7 @@ def parse_frontmatter(text: str) -> dict[str, str]:
     This was a local reimplementation whose key pattern rejected hyphenated and
     mixed-case keys, so it silently dropped them. Differential-tested against
     the shared parser over all 240 posts before switching: zero value
-    mismatches on shared keys — the shared parser is a strict superset. This
+    mismatches on shared keys: the shared parser is a strict superset. This
     module reads specific known keys, so the extra ones are inert.
     """
     fm, _body = _shared_parse_frontmatter(text)
@@ -91,12 +91,12 @@ def parse_date(s: str) -> datetime:
         # published at build time, undetected: the <pubDate> was always
         # present and always plausible. A localised-date fallback existed but
         # its regex was month-first while the dates it targeted are day-first
-        # ("28 juin 2026"), so it never fired — a silent fallback behind a
+        # ("28 juin 2026"), so it never fired: a silent fallback behind a
         # silent fallback. Raise instead; the build should stop rather than
         # publish a date it had to invent.
         raise ValueError(
             f"unparseable frontmatter date {s!r}; expected ISO 8601 or an "
-            "English month name (locale posts inherit the English date — see "
+            "English month name (locale posts inherit the English date: see "
             "scripts/maintenance/fix_locale_date_frontmatter.py)"
         )
     return d.replace(hour=6, minute=6, second=6, tzinfo=UTC)
@@ -233,8 +233,8 @@ def render_atom(
 # A Google News sitemap must contain only articles published in the last 48
 # hours (plus a little forward tolerance for timezone skew); anything older is
 # a spec violation Search Console reports as an error. The per-locale feeds
-# emitted every article ever published — /fr/news-sitemap.xml shipped 84 KB of
-# months-old entries — because this renderer reused the unfiltered feed entry
+# emitted every article ever published: /fr/news-sitemap.xml shipped 84 KB of
+# months-old entries: because this renderer reused the unfiltered feed entry
 # list. Mirror the window build_news_sitemap.py already applies to the root.
 _NEWS_WINDOW_PAST_S = 48 * 3600
 _NEWS_WINDOW_FUTURE_S = -7200  # 2 h of forward timezone skew
@@ -242,15 +242,15 @@ _NEWS_WINDOW_FUTURE_S = -7200  # 2 h of forward timezone skew
 # Fallback when a locale's strings.json carries no feeds.channelTitle. Same
 # constant as build_news_sitemap.py: a publication NAME, never a contact
 # address. Every locale news sitemap previously named the publication
-# "contact@sebastienrousseau.com (Sebastien Rousseau)" — the author
-# front-matter string — which is what Google News would have displayed.
+# "contact@sebastienrousseau.com (Sebastien Rousseau)": the author
+# front-matter string: which is what Google News would have displayed.
 _DEFAULT_PUB_NAME = "Sebastien Rousseau Research"
 
 
 def _resolve_pub_name(lang_code: str) -> str:
     """Localised publication name from ``feeds.channelTitle`` if present, else
     the canonical English brand string. Tolerates a missing or partial
-    strings.json — a syndication surface must not fail the build."""
+    strings.json: a syndication surface must not fail the build."""
     with contextlib.suppress(Exception):
         strings = _lang_registry.load_strings(lang_code)
         if strings.get("feeds.channelTitle"):
@@ -378,7 +378,7 @@ def main() -> None:
             total_entries += n
             built.append(f"{lang.code}={n}")
     if not built:
-        print("build_lang_feeds: no non-EN active languages with posts — nothing to do")
+        print("build_lang_feeds: no non-EN active languages with posts, nothing to do")
         return
     print(
         f"build_lang_feeds: wrote feeds for {len(built)} language(s) "

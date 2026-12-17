@@ -1,7 +1,7 @@
 ---
 title: 'Tình hình AI và tính toán lượng tử trong ngân hàng: một bài đánh giá 2023'
 subtitle: 'Hai làn sóng công nghệ định hình lại dịch vụ tài chính'
-description: 'Đánh giá tình hình AI và tính toán lượng tử trong ngân hàng năm 2023 — các triển khai, đầu tư, thách thức và triển vọng cho 2024.'
+description: 'Đánh giá tình hình AI và tính toán lượng tử trong ngân hàng năm 2023: các triển khai, đầu tư, thách thức và triển vọng cho 2024.'
 date: 'December 18, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -19,13 +19,13 @@ keywords: 'AI, tính toán lượng tử, ngân hàng, 2023, đánh giá, LLM, G
 > - **Bối cảnh.** AI tạo sinh đã trở thành ưu tiên hội đồng quản trị; PQC đã trở thành mệnh lệnh từ cơ quan quản lý.
 > - **Kết quả.** Các ngân hàng lớn đã công bố triển khai LLM nội bộ; các thí điểm PQC đầu tiên trong thanh toán.
 > - **Thách thức.** Quản trị, quyền riêng tư dữ liệu, hiệu năng và chi phí.
-> - **Triển vọng.** 2024 sẽ chứng kiến sự hợp nhất của hai làn sóng — AI cho phân tích, PQC cho bảo mật cơ bản.
+> - **Triển vọng.** 2024 sẽ chứng kiến sự hợp nhất của hai làn sóng: AI cho phân tích, PQC cho bảo mật cơ bản.
 
 ## AI trong ngân hàng
 
 ### Sự chuyển dịch từ thí điểm sang sản xuất
 
-Năm 2023 chứng kiến các ngân hàng lớn — Goldman Sachs, JPMorgan, HSBC, BBVA — công bố các triển khai LLM nội bộ. Các trường hợp sử dụng:
+Năm 2023 chứng kiến các ngân hàng lớn (Goldman Sachs, JPMorgan, HSBC, BBVA) công bố các triển khai LLM nội bộ. Các trường hợp sử dụng:
 
 - **Hỗ trợ khách hàng.** Chatbot trả lời các câu hỏi cấp một, giảm gánh nặng cho nhân viên hỗ trợ con người.
 - **Phân tích tài liệu.** Trích xuất các điều khoản chính từ hợp đồng dài hàng trăm trang trong vài giây.
@@ -61,10 +61,10 @@ JPMorgan đã công bố hơn 2.000 trường hợp sử dụng AI đang đượ
 
 ### Các xu hướng chính
 
-1. **Tác tử AI** (AI agents) — các hệ thống tự chủ thực hiện hành động trong môi trường thực.
-2. **AI đa phương thức** — kết hợp văn bản, hình ảnh, âm thanh trong một mô hình duy nhất.
-3. **PQC trong thanh toán** — các thí điểm thực tế trong các sơ đồ thanh toán lớn.
-4. **Tính toán lượng tử lai** — kết hợp các thuật toán lượng tử và cổ điển cho các bài toán tài chính.
+1. **Tác tử AI** (AI agents): các hệ thống tự chủ thực hiện hành động trong môi trường thực.
+2. **AI đa phương thức**: kết hợp văn bản, hình ảnh, âm thanh trong một mô hình duy nhất.
+3. **PQC trong thanh toán**: các thí điểm thực tế trong các sơ đồ thanh toán lớn.
+4. **Tính toán lượng tử lai**: kết hợp các thuật toán lượng tử và cổ điển cho các bài toán tài chính.
 
 ## Kết luận
 

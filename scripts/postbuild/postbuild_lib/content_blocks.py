@@ -5,7 +5,7 @@
 footnotes, pull-quotes, section rules, speculation rules, and FAQ→Q&A.
 
 Split from article_furniture (Phase 4.1). Imports shared constants + _is_french
-from article_furniture and _labels from _i18n (one-directional — article_furniture
+from article_furniture and _labels from _i18n (one-directional: article_furniture
 does not import this module).
 """
 
@@ -43,7 +43,7 @@ def inject_pullquotes(html: str) -> str:
     """Promote ``<blockquote class="pull">…</blockquote>`` blocks to
     ``<aside class="pull-quote">…</aside>`` so the FT-style serif italic
     + oversized opening-quote CSS (WS1 commit 2) applies. The marker
-    class is opt-in — authors who don't want a pull-quote keep the
+    class is opt-in: authors who don't want a pull-quote keep the
     plain blockquote. BlogPosting pages only; idempotent."""
     if '"@type":"BlogPosting"' not in html:
         return html
@@ -59,7 +59,7 @@ def inject_section_rules(html: str) -> str:
     """Insert ``<hr class="section-rule" aria-hidden="true">`` BEFORE
     every prose ``<h2 id="...">`` after the first, on long-read
     articles with at least 6 such headings. Targets the anchored body
-    headings stamped by ``inject_anchor_links_and_toc`` — so the
+    headings stamped by ``inject_anchor_links_and_toc``: so the
     aside-only headings (Contents, Lead, Sources) are skipped, and
     short pieces don't get visually overloaded with rules. Skipping
     the first H2 preserves the natural break from the hero section.
@@ -108,7 +108,7 @@ def inject_footnotes(html: str) -> str:
     definitions = FOOTNOTE_DEF_RE.findall(html)
     if not definitions:
         return html
-    # Strip the literal "[^n]: definition" lines from the body — they're
+    # Strip the literal "[^n]: definition" lines from the body, they're
     # about to be moved into the <section class="footnotes"> block.
     body_no_defs = FOOTNOTE_DEF_RE.sub("", html)
 
@@ -159,7 +159,7 @@ def _banner_dimensions(html: str) -> tuple[int, int]:
     w_m = _OG_IMAGE_WIDTH_RE.search(html)
     h_m = _OG_IMAGE_HEIGHT_RE.search(html)
     # The og:image:width/height regexes only match \d+, so the int() cast
-    # cannot fail — validation is the regex shape, not a runtime check.
+    # cannot fail: validation is the regex shape, not a runtime check.
     if w_m and h_m:
         w = int(w_m.group(1))
         h = int(h_m.group(1))
@@ -205,7 +205,7 @@ def strip_legacy_inline_banner(html: str, banner_url: str) -> str:
         return html
     # Look at the first ~4 KB after </figure> for a `<p><img …></p>`
     # whose src contains the banner path. The langswitch + lead-start
-    # asides come in between but are easy to skip — they're `<aside>`
+    # asides come in between but are easy to skip: they're `<aside>`
     # tags that the regex skips over.
     start = anchor.end()
     window = html[start : start + 4000]
@@ -254,7 +254,7 @@ def inject_hero_banner(html: str) -> str:
     if alt_m:
         alt_text = alt_m.group(1)
     else:
-        # Fallback: derive from the H1 — better than nothing, screen-reader-safe.
+        # Fallback: derive from the H1, better than nothing, screen-reader-safe.
         h1 = H1_RE.search(html)
         alt_text = f"Banner for: {h1.group(1).strip()}" if h1 else ""
 
@@ -370,9 +370,9 @@ def inject_mermaid(html: str) -> str:
 
     def replace(m: re.Match[str]) -> str:
         # Strip <span> wrappers a syntax highlighter may have added,
-        # then unescape entities — Mermaid wants the raw source.
+        # then unescape entities: Mermaid wants the raw source.
         # Mermaid v10's run() reads via innerHTML, so emit `>` as a raw
-        # char (not `&gt;`) — otherwise `->>` arrows fail to parse.
+        # char (not `&gt;`): otherwise `->>` arrows fail to parse.
         # Still escape `<` and `&` to keep the surrounding HTML valid.
         inner = re.sub(r"<[^>]+>", "", m.group(1))
         raw = _unesc(inner)

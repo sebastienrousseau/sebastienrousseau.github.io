@@ -9,11 +9,11 @@ name: kv-burndown
 # Policy: docs/adr/0001-kv-free-tier-policy.md
 #
 # Required repository secrets:
-#   CLOUDFLARE_API_TOKEN — token with "Account › Account Analytics › Read"
-#   CLOUDFLARE_ACCOUNT_ID — the account tag (32-hex)
+#   CLOUDFLARE_API_TOKEN, token with "Account › Account Analytics › Read"
+#   CLOUDFLARE_ACCOUNT_ID, the account tag (32-hex)
 #
 # Required repository variable (optional):
-#   KV_BURNDOWN_ISSUE — issue number for the sticky comment (defaults to none;
+#   KV_BURNDOWN_ISSUE, issue number for the sticky comment (defaults to none;
 #                       missing variable just prints to the run log).
 on:
   schedule:
@@ -32,7 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - name: Query Cloudflare GraphQL — KV writes per day, 7 d
+      - name: Query Cloudflare GraphQL, KV writes per day, 7 d
         id: query
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -40,7 +40,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${CF_TOKEN:-}" ] || [ -z "${CF_ACCOUNT:-}" ]; then
-            echo "::warning::Cloudflare token/account not set — skipping burndown."
+            echo "::warning::Cloudflare token/account not set, skipping burndown."
             echo "skip=1" >> "$GITHUB_OUTPUT"
             exit 0
           fi

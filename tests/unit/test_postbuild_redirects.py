@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for postbuild_lib.redirects — the /papers -> /research
+"""Unit coverage for postbuild_lib.redirects: the /papers -> /research
 legacy-URL conversion (5-item nav re-architecture).
 
 Covers: meta-refresh injection, canonical/og:url retargeting, hreflang
@@ -214,7 +214,7 @@ def test_is_idempotent(tmp_path, _map):
 
     assert apply_article_redirects(public) == 1
     before = (public / "2024-01-01-old" / "index.html").read_text()
-    # A second pass must not rewrite the page — the byte-identical rebuild
+    # A second pass must not rewrite the page: the byte-identical rebuild
     # job diffs two consecutive builds.
     assert apply_article_redirects(public) == 0
     assert (public / "2024-01-01-old" / "index.html").read_text() == before

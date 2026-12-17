@@ -16,10 +16,10 @@ keywords: "Mistral, Le Chat, IA conversazionale, Francia, Europa, sovranità, LL
 >
 > **Punti chiave**
 >
-> - **Modelli Mistral** — combinazione di modelli aperti (Mistral 7B) e closed (Mistral Large).
-> - **Sovranità dati** — hosting europeo, conformità GDPR senza ambiguità.
-> - **Posizionamento competitivo** — qualità paragonabile ai top player USA in molti benchmark.
-> - **Ecosistema fintech** — partnership emergenti con banche e fintech europee.
+> - **Modelli Mistral**: combinazione di modelli aperti (Mistral 7B) e closed (Mistral Large).
+> - **Sovranità dati**: hosting europeo, conformità GDPR senza ambiguità.
+> - **Posizionamento competitivo**: qualità paragonabile ai top player USA in molti benchmark.
+> - **Ecosistema fintech**: partnership emergenti con banche e fintech europee.
 
 ---
 

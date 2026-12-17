@@ -63,7 +63,7 @@ def test_snapshot_without_tools_aborts(catalog: Path) -> None:
 
 
 def test_em_dash_in_curated_metadata_aborts(catalog: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setattr(ref, "SERVERS", [dict(_META, headline="Gateway — all")])
+    monkeypatch.setattr(ref, "SERVERS", [dict(_META, headline="Gateway \u2014 all")])
     with pytest.raises(SystemExit, match="em dash"):
         ref.render_catalog()
 

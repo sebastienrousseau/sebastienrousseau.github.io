@@ -1,5 +1,5 @@
 {
-  "_comment": "Swedish static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Swedish static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -162,7 +162,7 @@
       ">Hur fullständigt homomorf kryptering revolutionerar datasäkerheten inom bank och finansiella tjänster och skyddar integriteten mot hoten i kvantåldern.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">En analys av Apples MM1-artikel om multimodala stora språkmodeller: arkitektur, förträningsstrategier och framväxande förmågor.<"
     ],
     [
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Två spår löper parallellt. <strong>Branschvitböckerna</strong>, som tas fram för organisationer som Emerging Payments Association Asia (EPAA), undersöker strukturella skiften i betalningsinfrastrukturen — senast hur kryptografiskt relevant kvantberäkning påverkar grossist- och realtidsavvecklingens räls. <strong>Rapporterna från tillämpad forskning</strong> riktar in sig på ett avgränsat tekniskt ämne (till exempel taligenkänning i realtid via Whisper + Metal Performance Shaders på Apple Silicon) och ges ut som PDF-filer som köps styckvis.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Två spår löper parallellt. <strong>Branschvitböckerna</strong>, som tas fram för organisationer som Emerging Payments Association Asia (EPAA), undersöker strukturella skiften i betalningsinfrastrukturen: senast hur kryptografiskt relevant kvantberäkning påverkar grossist- och realtidsavvecklingens räls. <strong>Rapporterna från tillämpad forskning</strong> riktar in sig på ett avgränsat tekniskt ämne (till exempel taligenkänning i realtid via Whisper + Metal Performance Shaders på Apple Silicon) och ges ut som PDF-filer som köps styckvis.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ja — från fall till fall och efter urval. Beställda uppdrag omfattar grossistbetalningar, ISO 20022-migrering, postkvantkryptografi för finansiella tjänster och tillämpad AI inom bankvärlden. Medverkan vid branschkonferenser, centralbanksforum och regulatoriska möten bedöms individuellt. Använd <a href=\"/sv/kontakt/\">kontaktformuläret</a> och ange ämne, målgrupp och tidplan.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ja: från fall till fall och efter urval. Beställda uppdrag omfattar grossistbetalningar, ISO 20022-migrering, postkvantkryptografi för finansiella tjänster och tillämpad AI inom bankvärlden. Medverkan vid branschkonferenser, centralbanksforum och regulatoriska möten bedöms individuellt. Använd <a href=\"/sv/kontakt/\">kontaktformuläret</a> och ange ämne, målgrupp och tidplan.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Nya artiklar och forskningsnoteringar annonseras först i webbplatsens <a href=\"/sv/rss.xml\">RSS-flöde</a> och i nyhetsbrevet <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, som täcker postkvantkryptografi, centralbankspolitik och migreringsplanen för de stora betalningsschemana. Ingen spam — bara det som är nytt.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Nya artiklar och forskningsnoteringar annonseras först i webbplatsens <a href=\"/sv/rss.xml\">RSS-flöde</a> och i nyhetsbrevet <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, som täcker postkvantkryptografi, centralbankspolitik och migreringsplanen för de stora betalningsschemana. Ingen spam: bara det som är nytt.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ja, med sedvanlig försiktighet. Biblioteken är fristående verk med öppen källkod, inte en reglerad produkt. Tillämpa dina vanliga rutiner för leveranskedja, säkerhet och beroendegranskning — vendoring via din interna spegel, SBOM-kontroll, låsning till Git SHA eller kryptografiskt fingeravtryck — före varje produktionssättning på betalningsinfrastruktur.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ja, med sedvanlig försiktighet. Biblioteken är fristående verk med öppen källkod, inte en reglerad produkt. Tillämpa dina vanliga rutiner för leveranskedja, säkerhet och beroendegranskning (vendoring via din interna spegel, SBOM-kontroll, låsning till Git SHA eller kryptografiskt fingeravtryck) före varje produktionssättning på betalningsinfrastruktur.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

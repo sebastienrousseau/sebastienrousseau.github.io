@@ -7,10 +7,10 @@
 build_translations.py ingests four lang-keyed data files at module
 load:
 
-    * home_patches.json   — homepage chrome patches
-    * static_bodies.json  — static-page body HTML
-    * static_patches.json — static-page chrome patches
-    * chrome_patches.json — inline (non-strings-derived) chrome patches
+    * home_patches.json: homepage chrome patches
+    * static_bodies.json: static-page body HTML
+    * static_patches.json: static-page chrome patches
+    * chrome_patches.json: inline (non-strings-derived) chrome patches
 
 The French file is the canonical reference (extracted from the
 original inline literals in build_translations.py). Every other
@@ -37,7 +37,7 @@ Exits non-zero on any defect. Wired into ``build.sh``.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -56,7 +56,7 @@ I18N_DIR = ROOT / "_data" / "i18n"
 # Placeholder rows a draft translation used to pad its list up to the FR
 # count. They satisfy a count check while translating nothing, which is
 # exactly how bn/ha/ro/yo shipped 151 padded rows apiece and left their
-# static pages leaking English inside <main> — where the EN-leakage gate,
+# static pages leaking English inside <main>: where the EN-leakage gate,
 # scoped to chrome, could not see it.
 _PLACEHOLDER = "__draft_static_pad_"
 
@@ -72,7 +72,7 @@ def check_patches(code: str, name: str, loader, fr_count: int) -> list[str]:
     if pads:
         return [
             f"[{code}/{name}] {len(pads)} placeholder row(s) padding the count "
-            f"(first at index {pads[0]}) — translate them or shorten the FR reference"
+            f"(first at index {pads[0]}): translate them or shorten the FR reference"
         ]
     return []
 

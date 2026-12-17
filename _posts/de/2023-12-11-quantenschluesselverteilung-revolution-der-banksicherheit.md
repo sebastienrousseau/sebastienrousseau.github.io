@@ -12,17 +12,17 @@ keywords: "Quantenschlüsselverteilung, QKD, Quantensicherheit, Banking, Finanzi
 
 ![HSBC From the Docks][00].class=\"img-fluid clearfix fade-in\"
 
-Die Banken- und Finanzindustrie durchläuft einen revolutionären Wandel in der Datensicherheit, getragen vom Aufkommen der Quantenschlüsselverteilung (QKD — Quantum Key Distribution). Diese bahnbrechende Innovation, die auf den Prinzipien der Quantenmechanik beruht, bietet eine beispiellose Sicherheit für die Datenübertragung und stellt damit einen Game Changer für die Branche dar.
+Die Banken- und Finanzindustrie durchläuft einen revolutionären Wandel in der Datensicherheit, getragen vom Aufkommen der Quantenschlüsselverteilung (QKD: Quantum Key Distribution). Diese bahnbrechende Innovation, die auf den Prinzipien der Quantenmechanik beruht, bietet eine beispiellose Sicherheit für die Datenübertragung und stellt damit einen Game Changer für die Branche dar.
 
 In dem Masse, wie digitale Lösungen im Finanzsektor immer verbreiteter werden, sind robuste Sicherheitsmassnahmen unabdingbar, um sensible Daten vor unbefugtem Zugriff und Manipulation zu schützen. Klassische Verschlüsselungsverfahren reichen nicht mehr aus, da das Aufkommen von Quantencomputern droht, sie obsolet zu machen.
 
-Hier kommt QKD ins Spiel — eine transformative Technologie, die sichere Kommunikationskanäle schafft, die selbst Quantencomputer nicht durchdringen können. Damit wird sie zu einem kritischen Baustein der digitalen Finanzzukunft.
+Hier kommt QKD ins Spiel: eine transformative Technologie, die sichere Kommunikationskanäle schafft, die selbst Quantencomputer nicht durchdringen können. Damit wird sie zu einem kritischen Baustein der digitalen Finanzzukunft.
 
 ![divider][divider].class=\"m-10 w-100\"
 
 ## Quantenschlüsselverteilung (QKD) verstehen
 
-QKD ist eine Methode zur Erstellung eines sicheren Kommunikationskanals, die auf den Prinzipien der Quantenmechanik basiert. Sie bietet ein beispielloses Sicherheitsniveau, da sie — anders als reguläre Verschlüsselungsverfahren — gegen die Rechenleistung von Quantencomputern immun ist. Dadurch wird ein sicherer und vertraulicher Schlüsselaustausch zwischen den beiden Parteien ermöglicht. Erreicht wird dies, indem die Quanteneigenschaften von Teilchen genutzt werden, um einen sicheren Schlüssel zu erzeugen, mit dem Daten ver- und entschlüsselt werden können. Das Abhören der Kommunikation würde infolgedessen den Quantenzustand stören und die Parteien auf den Sicherheitsvorfall aufmerksam machen.
+QKD ist eine Methode zur Erstellung eines sicheren Kommunikationskanals, die auf den Prinzipien der Quantenmechanik basiert. Sie bietet ein beispielloses Sicherheitsniveau, da sie, anders als reguläre Verschlüsselungsverfahren, gegen die Rechenleistung von Quantencomputern immun ist. Dadurch wird ein sicherer und vertraulicher Schlüsselaustausch zwischen den beiden Parteien ermöglicht. Erreicht wird dies, indem die Quanteneigenschaften von Teilchen genutzt werden, um einen sicheren Schlüssel zu erzeugen, mit dem Daten ver- und entschlüsselt werden können. Das Abhören der Kommunikation würde infolgedessen den Quantenzustand stören und die Parteien auf den Sicherheitsvorfall aufmerksam machen.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -54,7 +54,7 @@ Die Anwendung von QKD in der Banken- und Finanzindustrie ist weitreichend. Sie k
 
 HSBC ist Vorreiter beim Einsatz der Quantenschlüsselverteilung (QKD), um den KI-gestützten Devisenhandel gegen Cyberbedrohungen einschliesslich Quantenangriffen abzusichern. Es ist das erste Mal, dass eine Bank QKD einsetzt, um sensible Handelsdaten zu schützen.
 
-Mithilfe von QKD führte HSBC ein 30 Millionen Euro schweres Handelsszenario, bei dem Euro gegen US-Dollar getauscht wurden, sicher aus. Diese Leistung — in Zusammenarbeit mit BT, Toshiba und AWS — zeigt das transformative Potenzial von QKD bei der Revolutionierung der Sicherheit von Handelsdaten.
+Mithilfe von QKD führte HSBC ein 30 Millionen Euro schweres Handelsszenario, bei dem Euro gegen US-Dollar getauscht wurden, sicher aus. Diese Leistung (in Zusammenarbeit mit BT, Toshiba und AWS) zeigt das transformative Potenzial von QKD bei der Revolutionierung der Sicherheit von Handelsdaten.
 
 ![divider][divider].class=\"m-10 w-100\"
 

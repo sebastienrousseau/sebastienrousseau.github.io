@@ -1,5 +1,5 @@
 {
-  "_comment": "German body-text labels — DRAFT pending native-speaker review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
+  "_comment": "German body-text labels: DRAFT pending native-speaker review. Key set MUST stay in sync with _data/i18n/en/labels.json; CI gate test_i18n_labels.py enforces parity.",
   "Published": "Veröffentlicht am",
   "Updated": "Aktualisiert am",
   "min read": "Min. Lesezeit",

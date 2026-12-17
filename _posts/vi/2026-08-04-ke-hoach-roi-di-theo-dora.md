@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Kế hoạch rời đi theo DORA của bạn được định giá, chứ không được lập kế hoạch. Tháng Một, mức giá ấy biến mất.
 
-**Trong năm tháng nữa, hóa đơn từng khiến việc rời khỏi đám mây trở nên không tưởng sẽ bị luật đưa về không, và cùng với nó là cái cớ bền bỉ nhất trong quản trị rủi ro bên thứ ba.** DORA đã yêu cầu chiến lược rời đi cho các dịch vụ CNTT-TT hỗ trợ chức năng trọng yếu hoặc quan trọng kể từ khi có hiệu lực áp dụng. Phần lớn ngân hàng đã viết ra chúng. Ít hơn nhiều đã tính chi phí, và còn ít hơn nữa đã diễn tập, bởi câu trả lời trung thực cho câu hỏi "cần những gì để rời đi?" bao gồm một hóa đơn truyền dữ liệu ra mà không ai muốn đặt trước hội đồng chi phí. Từ **12 tháng Một năm 2027**, Đạo luật Dữ liệu của Liên minh châu Âu xóa bỏ hoàn toàn phí chuyển đổi nhà cung cấp, bao gồm cả phí truyền dữ liệu ra. Điều đó không làm cho việc di chuyển trở nên dễ dàng. Nó gỡ bỏ trở ngại duy nhất có thể được mô tả là không thể vượt qua mà không ai phải kiểm chứng xem có đúng vậy không — và một khi rào cản thương mại biến mất, thứ còn lại là một câu hỏi kỹ thuật mà cơ quan giám sát có quyền được thấy lời giải.
+**Trong năm tháng nữa, hóa đơn từng khiến việc rời khỏi đám mây trở nên không tưởng sẽ bị luật đưa về không, và cùng với nó là cái cớ bền bỉ nhất trong quản trị rủi ro bên thứ ba.** DORA đã yêu cầu chiến lược rời đi cho các dịch vụ CNTT-TT hỗ trợ chức năng trọng yếu hoặc quan trọng kể từ khi có hiệu lực áp dụng. Phần lớn ngân hàng đã viết ra chúng. Ít hơn nhiều đã tính chi phí, và còn ít hơn nữa đã diễn tập, bởi câu trả lời trung thực cho câu hỏi "cần những gì để rời đi?" bao gồm một hóa đơn truyền dữ liệu ra mà không ai muốn đặt trước hội đồng chi phí. Từ **12 tháng Một năm 2027**, Đạo luật Dữ liệu của Liên minh châu Âu xóa bỏ hoàn toàn phí chuyển đổi nhà cung cấp, bao gồm cả phí truyền dữ liệu ra. Điều đó không làm cho việc di chuyển trở nên dễ dàng. Nó gỡ bỏ trở ngại duy nhất có thể được mô tả là không thể vượt qua mà không ai phải kiểm chứng xem có đúng vậy không: và một khi rào cản thương mại biến mất, thứ còn lại là một câu hỏi kỹ thuật mà cơ quan giám sát có quyền được thấy lời giải.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Miễn phí không đồng nghĩa với dễ dàng.</strong> Đạo luật gỡ bỏ khoản phí, chứ không gỡ bỏ việc thiết kế lại kiến trúc. Sự phụ thuộc vào dịch vụ được quản lý không trở nên khả chuyển chỉ vì việc truyền dữ liệu đã miễn phí.</li>
   <li><strong>"Được kiểm thử đầy đủ" mới là cụm từ cắn đau.</strong> DORA đòi hỏi kế hoạch rời đi đã được kiểm thử, không phải kế hoạch đã được viết ra, và cái cớ thương mại cho khoảng trống ấy đang bị rút lại vào một ngày đã biết.</li>
   <li><strong>Hợp đồng là phần việc trước mắt.</strong> Những điều khoản soạn quanh một cơ chế thu phí sắp không còn tồn tại cần được viết lại trước chu kỳ gia hạn, chứ không phải sau đó.</li>
-  <li><strong>Câu hỏi khó chịu là mức độ tập trung.</strong> Nếu rời đi giờ đã rẻ mà vẫn không đáng tin cậy, thì lý do nằm ở kiến trúc — và đó chính xác là điều các cơ quan giám sát đang hỏi.</li>
+  <li><strong>Câu hỏi khó chịu là mức độ tập trung.</strong> Nếu rời đi giờ đã rẻ mà vẫn không đáng tin cậy, thì lý do nằm ở kiến trúc: và đó chính xác là điều các cơ quan giám sát đang hỏi.</li>
 </ul>
 <p class="post-lead-related"><strong>Đọc thêm:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA đã miễn cho bạn khỏi NIS2. Nó sẽ không miễn cho bạn khỏi CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Đội đỏ đã trở thành một chuỗi cung ứng được giám sát: cơ chế TLPT của DORA thực sự đòi hỏi điều gì</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Một mốc thời gian, không phải một xu hướng.** Phí chuyển đổi chấm dứt vào 12 tháng Một năm 2027. Quyền theo luật định được chuyển đổi, và được hỗ trợ kỹ thuật để làm việc đó, đã có hiệu lực từ 12 tháng Chín năm 2025.
 > - **Thứ bị rút lại là cái cớ, không phải sự khó khăn.** Cách định giá truyền dữ liệu ra chưa bao giờ là lý do duy nhất khiến các kế hoạch rời đi chỉ nằm trên lý thuyết. Đó là lý do không buộc ai phải thừa nhận một vấn đề kiến trúc.
 > - **DORA vốn đã đòi hỏi hơn một tài liệu.** Điều 28(8) yêu cầu chiến lược rời đi toàn diện, được lập thành văn bản, được kiểm thử đầy đủ và rà soát định kỳ.
-> - **Câu hỏi giám sát đổi hình dạng.** Không phải "các anh có kế hoạch rời đi không?" mà là "các anh nói ràng buộc là chi phí — nó đã biến mất, vậy hãy cho chúng tôi xem buổi diễn tập."
+> - **Câu hỏi giám sát đổi hình dạng.** Không phải "các anh có kế hoạch rời đi không?" mà là "các anh nói ràng buộc là chi phí: nó đã biến mất, vậy hãy cho chúng tôi xem buổi diễn tập."
 
 ## Điều gì thực sự thay đổi vào 12 tháng Một năm 2027
 
@@ -117,7 +117,7 @@ Từ **12 tháng Chín năm 2025**, khách hàng của các dịch vụ xử lý
 
 Kể từ khi Đạo luật có hiệu lực, một cơ chế chuyển tiếp đã đặt trần cho mức nhà cung cấp được thu. Trong khoảng thời gian đó, phí chuyển đổi và phí truyền dữ liệu ra không được vượt quá chi phí mà nhà cung cấp thực sự gánh chịu và liên quan trực tiếp đến quá trình chuyển đổi cụ thể. Không biên lợi nhuận, không định giá chiến lược.
 
-Từ **12 tháng Một năm 2027**, theo quy định về xóa bỏ dần tại Điều 29, phí chuyển đổi bị cấm hoàn toàn. Điều đó bao gồm phí truyền dữ liệu ra — cách định giá theo mỗi gigabyte đã đóng vai trò lớn nhất khiến việc mô hình hóa hoạt động rời đi trông có vẻ bất khả thi.
+Từ **12 tháng Một năm 2027**, theo quy định về xóa bỏ dần tại Điều 29, phí chuyển đổi bị cấm hoàn toàn. Điều đó bao gồm phí truyền dữ liệu ra: cách định giá theo mỗi gigabyte đã đóng vai trò lớn nhất khiến việc mô hình hóa hoạt động rời đi trông có vẻ bất khả thi.
 
 Ba hệ quả xuất hiện ngay lập tức, và chỉ một trong số đó liên quan đến tiền.
 
@@ -141,11 +141,11 @@ Bên dưới nó, ba ràng buộc khó khăn hơn mới làm công việc thực
 
 | Trở ngại cho việc rời đi | Được gỡ bỏ vào 12 tháng Một năm 2027? |
 |---|---|
-| Phí truyền dữ liệu ra và phí chuyển đổi | **Có** — bị cấm hoàn toàn |
-| Các điều khoản hợp đồng dựng quanh những khoản phí đó | Không — cần đàm phán lại |
-| Sự gắn kết với dịch vụ được quản lý | Không — thiết kế lại kiến trúc, không phải truyền dữ liệu |
+| Phí truyền dữ liệu ra và phí chuyển đổi | **Có**: bị cấm hoàn toàn |
+| Các điều khoản hợp đồng dựng quanh những khoản phí đó | Không: cần đàm phán lại |
+| Sự gắn kết với dịch vụ được quản lý | Không: thiết kế lại kiến trúc, không phải truyền dữ liệu |
 | Lực hút dữ liệu trong hạ tầng phân tích | Không |
-| Việc thiếu một cuộc chuyển đổi đã diễn tập | Không — đó chính là phần việc |
+| Việc thiếu một cuộc chuyển đổi đã diễn tập | Không: đó chính là phần việc |
 
 Cột thứ hai mới là điều đáng nói. Một dòng thay đổi, và đó là dòng lâu nay vẫn đứng thay cho tất cả các dòng còn lại.
 
@@ -153,7 +153,7 @@ Cột thứ hai mới là điều đáng nói. Một dòng thay đổi, và đó
 
 Nghĩa vụ được phơi bày ở đây không mới, và nó đòi hỏi nhiều hơn cách nó thường được đối xử.
 
-Điều 28(8) yêu cầu các tổ chức tài chính thiết lập chiến lược rời đi cho các dịch vụ CNTT-TT hỗ trợ chức năng trọng yếu hoặc quan trọng. Các chiến lược đó phải tính đến việc nhà cung cấp đổ vỡ, chất lượng dịch vụ suy giảm, hoạt động kinh doanh bị gián đoạn do cung cấp không thỏa đáng, và các rủi ro trọng yếu đối với việc triển khai dịch vụ liên tục. Kế hoạch phải toàn diện, được lập thành văn bản, và — cụm từ đáng kể — **được kiểm thử đầy đủ và rà soát định kỳ**.
+Điều 28(8) yêu cầu các tổ chức tài chính thiết lập chiến lược rời đi cho các dịch vụ CNTT-TT hỗ trợ chức năng trọng yếu hoặc quan trọng. Các chiến lược đó phải tính đến việc nhà cung cấp đổ vỡ, chất lượng dịch vụ suy giảm, hoạt động kinh doanh bị gián đoạn do cung cấp không thỏa đáng, và các rủi ro trọng yếu đối với việc triển khai dịch vụ liên tục. Kế hoạch phải toàn diện, được lập thành văn bản, và, cụm từ đáng kể, **được kiểm thử đầy đủ và rà soát định kỳ**.
 
 "Được kiểm thử đầy đủ" luôn là điều khoản khó. Một tài liệu mô tả cuộc di chuyển không phải là bằng chứng rằng cuộc di chuyển đó khả thi trong một khung thời gian chấp nhận được. Kỳ vọng giám sát nhắm vào năng lực, không nhắm vào tài liệu.
 
@@ -182,7 +182,7 @@ Từ đó nảy ra một phần việc riêng biệt với một hạn chót t�
 
 Có một khả năng khó chịu đáng được gọi tên, vì mốc tháng Một sẽ đẩy nó ra ánh sáng.
 
-Nếu việc chuyển đổi là miễn phí mà việc rời đi vẫn không đáng tin cậy, thì chi phí chưa bao giờ là ràng buộc quyết định. Ràng buộc quyết định là mức độ tập trung — một chức năng trọng yếu đặt trên một nhà cung cấp mà trên thực tế không thể rời bỏ, đúng là tình trạng mà cơ chế bên thứ ba của DORA tồn tại để phơi bày, và là lý do các nhà cung cấp CNTT-TT bên thứ ba trọng yếu được chỉ định và giám sát ngay từ đầu.
+Nếu việc chuyển đổi là miễn phí mà việc rời đi vẫn không đáng tin cậy, thì chi phí chưa bao giờ là ràng buộc quyết định. Ràng buộc quyết định là mức độ tập trung: một chức năng trọng yếu đặt trên một nhà cung cấp mà trên thực tế không thể rời bỏ, đúng là tình trạng mà cơ chế bên thứ ba của DORA tồn tại để phơi bày, và là lý do các nhà cung cấp CNTT-TT bên thứ ba trọng yếu được chỉ định và giám sát ngay từ đầu.
 
 Đây không phải lập luận cho việc đưa khối lượng công việc về nội bộ. Đám mây vẫn là câu trả lời đúng cho phần lớn những gì ngân hàng vận hành, và một cuộc rời đi thực thi kém còn tệ hơn một sự phụ thuộc được quản trị tốt. Đây là lập luận cho việc biết mình đang ở tình huống nào trong hai tình huống ấy, và có thể chứng minh điều đó. Tổ chức có thể nói "chúng tôi đã kiểm thử việc rời đi một phần với dịch vụ này, mất mười một tuần, và đây là những gì đã hỏng" đang ở trong một cuộc đối thoại giám sát khác hẳn về bản chất so với tổ chức chỉ đưa ra một tài liệu bốn mươi trang và một ước tính.
 
@@ -192,13 +192,13 @@ Quy định đã gỡ bỏ cái cớ. Nó không gỡ bỏ vấn đề, và vố
 
 Năm bước, và bước đầu tiên không phải là rà soát hợp đồng.
 
-1. **Chọn một chức năng trọng yếu hoặc quan trọng và tính chi phí rời đi một cách trung thực — ngay bây giờ, theo giá cũ.** Bạn muốn có con số đó trong lúc việc truyền dữ liệu ra vẫn còn giá, vì nó cho biết bao nhiêu phần trong sự ngần ngại của bạn từng thực sự mang tính tài chính. Câu trả lời thường là: ít hơn mọi người vẫn tưởng.
+1. **Chọn một chức năng trọng yếu hoặc quan trọng và tính chi phí rời đi một cách trung thực: ngay bây giờ, theo giá cũ.** Bạn muốn có con số đó trong lúc việc truyền dữ liệu ra vẫn còn giá, vì nó cho biết bao nhiêu phần trong sự ngần ngại của bạn từng thực sự mang tính tài chính. Câu trả lời thường là: ít hơn mọi người vẫn tưởng.
 2. **Diễn tập một cuộc rời đi một phần.** Không phải toàn bộ hạ tầng. Một dịch vụ, một phụ thuộc, một lần khôi phục sang nhà cung cấp thứ hai hoặc hạ tầng tại chỗ, với đồng hồ đang chạy. Đầu ra là một khoảng thời gian và một danh sách lỗi, đúng thứ mà "được kiểm thử đầy đủ" đang đòi hỏi.
 3. **Kiểm kê những điều khoản sẽ chết vào tháng Một.** Phí chuyển đổi, cách định giá truyền dữ liệu ra, nghĩa vụ hỗ trợ được hiệu chỉnh theo chúng. Gộp phần chỉnh sửa vào chu kỳ gia hạn thay vì để những điều khoản không thể thi hành còn hiệu lực vì quán tính.
 4. **Tách việc truyền dữ liệu khỏi việc viết lại, theo từng khối lượng công việc.** Hai cột. Cái gì có thể di chuyển khi truyền dữ liệu ra miễn phí, và cái gì buộc phải dựng lại. Cột thứ hai mới là chân trời rời đi thực sự của bạn, và đó là con số hội đồng quản trị chưa từng được nhận.
 5. **Giao năng lực này cho một người chủ trì giữa các đợt kiểm thử.** Mức sẵn sàng rời đi là thuộc tính của kiến trúc hiện tại, không phải một tài liệu có ngày rà soát. Không có người chủ trì được nêu tên, nó xuống cấp lặng lẽ theo từng đợt phát triển bổ sung một phụ thuộc được quản lý.
 
-Sự nới lỏng quy định thường đến dưới dạng một thứ bị lấy đi. Lần này nó lấy đi một con số vốn đứng thay cho một lập luận. Những tổ chức trông tệ nhất vào năm 2027 không phải là những tổ chức vẫn dùng một nhà cung cấp duy nhất — phần lớn sẽ như vậy. Đó là những tổ chức đã dành hai năm nói với cơ quan giám sát rằng trở ngại là chi phí, và không có gì để nói vào tháng Một khi điều đó không còn đúng.
+Sự nới lỏng quy định thường đến dưới dạng một thứ bị lấy đi. Lần này nó lấy đi một con số vốn đứng thay cho một lập luận. Những tổ chức trông tệ nhất vào năm 2027 không phải là những tổ chức vẫn dùng một nhà cung cấp duy nhất: phần lớn sẽ như vậy. Đó là những tổ chức đã dành hai năm nói với cơ quan giám sát rằng trở ngại là chi phí, và không có gì để nói vào tháng Một khi điều đó không còn đúng.
 
 ## Câu hỏi thường gặp
 

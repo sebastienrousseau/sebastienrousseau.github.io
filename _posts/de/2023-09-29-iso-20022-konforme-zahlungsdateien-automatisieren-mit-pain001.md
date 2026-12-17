@@ -24,9 +24,9 @@ Banken, Unternehmen und Finanzinstitute rund um den Globus haben ISO 20022 über
 
 ### Pain001 ist eine Python-Bibliothek, die die Erstellung ISO-20022-konformer Zahlungsnachrichten vereinfacht
 
-Aus dem Bewusstsein für die Komplexität von ISO 20022 heraus habe ich [**Pain001 ⧉**][00] entwickelt und veröffentlicht — ein quelloffenes Toolset zum Erstellen, Übersetzen und Validieren von Payment-Initiation- und Payment-Advice-Nachrichten. Es entspricht den Standards High Value Payments Plus (HVPS+) und Cross-Border Payments and Reporting Plus (CBPR+).
+Aus dem Bewusstsein für die Komplexität von ISO 20022 heraus habe ich [**Pain001 ⧉**][00] entwickelt und veröffentlicht: ein quelloffenes Toolset zum Erstellen, Übersetzen und Validieren von Payment-Initiation- und Payment-Advice-Nachrichten. Es entspricht den Standards High Value Payments Plus (HVPS+) und Cross-Border Payments and Reporting Plus (CBPR+).
 
-Pain001 ermöglicht die direkte Erstellung von Nachrichten aus CSV-Dateien oder SQLite-Datenbanken — das senkt die Verarbeitungskosten, steigert die Effizienz und erhöht die Genauigkeit.
+Pain001 ermöglicht die direkte Erstellung von Nachrichten aus CSV-Dateien oder SQLite-Datenbanken: das senkt die Verarbeitungskosten, steigert die Effizienz und erhöht die Genauigkeit.
 
 ## Auswirkungen
 
@@ -47,18 +47,18 @@ Erleben Sie mit Pain001 einen tiefgreifenden Wandel in Ihrer Zahlungsautomatisie
 Hier die Gründe, warum Sie **Pain001** für Ihre Anforderungen an die Zahlungsautomatisierung in Betracht ziehen sollten:
 
 - **Einfach zu nutzen:** Pain001 ist eine benutzerfreundliche Bibliothek, konzipiert für Entwickler wie auch Nicht-Entwickler. Die intuitive Schnittstelle erfordert minimale Programmierkenntnisse und bietet eine reibungslose Erfahrung.
-- **Open-Source-Zugänglichkeit**: Pain001 steht allen offen — als Open-Source-Bibliothek. Ihre freie Verfügbarkeit erlaubt es Unternehmen jeder Größe, von den Vorteilen zu profitieren.
+- **Open-Source-Zugänglichkeit**: Pain001 steht allen offen, als Open-Source-Bibliothek. Ihre freie Verfügbarkeit erlaubt es Unternehmen jeder Größe, von den Vorteilen zu profitieren.
 - **Robuste Sicherheit**: Pain001 schützt die Vertraulichkeit der Daten und bietet eine sichere Lösung, indem keine sensiblen Daten gespeichert werden.
-- **Anpassbarkeit**: Pain001 gibt Entwicklern die Möglichkeit, die Ausgabe anzupassen — passgenau auf spezifische geschäftliche Anforderungen und Präferenzen abgestimmt — und verleiht Ihrer Automatisierung so eine persönliche Note.
+- **Anpassbarkeit**: Pain001 gibt Entwicklern die Möglichkeit, die Ausgabe anzupassen, passgenau auf spezifische geschäftliche Anforderungen und Präferenzen abgestimmt, und verleiht Ihrer Automatisierung so eine persönliche Note.
 - **Skalierbare Lösung**: Die Pain001-Bibliothek kann unterschiedliche Volumina an Zahlungsdateien bewältigen und eignet sich damit für Unternehmen verschiedener Größen und Transaktionsvolumina.
 - **Zeiteffizienz**: Verabschieden Sie sich von manueller Dateneingabe. Pain001 automatisiert die Dateierstellung, spart wertvolle Zeit und steigert die Produktivität insgesamt.
 - **Nahtlose Integration**: Als Python-Paket fügt sich Pain001 mühelos in jede Python-basierte Anwendung und in bestehende Workflows ein und macht den Übergang reibungslos.
-- **Grenzüberschreitende Kompatibilität**: Pain001 ist auf Vielseitigkeit ausgelegt und unterstützt sowohl SEPA- als auch Nicht-SEPA-Überweisungen — ideal für Unternehmen, die in verschiedenen Ländern und Regionen tätig sind.
+- **Grenzüberschreitende Kompatibilität**: Pain001 ist auf Vielseitigkeit ausgelegt und unterstützt sowohl SEPA- als auch Nicht-SEPA-Überweisungen, ideal für Unternehmen, die in verschiedenen Ländern und Regionen tätig sind.
 - **Genauigkeit und Effizienz**: Durch die Bereitstellung präziser Daten minimiert Pain001 Fehler bei der Erstellung und Verarbeitung von Zahlungsdateien. Dieser Effizienzgewinn verändert Ihre Zahlungsautomatisierung grundlegend.
 - **Konformität mit ISO-20022-Standards**: Pain001 garantiert höchste Qualität, indem alle Zahlungsdateien daraufhin validiert werden, ob sie die ISO-20022-Standards erfüllen. Sein standardisiertes Dateiformat vereinfacht die Erstellung ISO-20022-konformer Payment-Initiation-Nachrichten.
 - **Kostensenkung**: Pain001 senkt die Kosten, indem manuelle Eingaben und Dateigenerierung entfallen, Verarbeitungszeiten verkürzt und Fehler minimiert werden.
 
-[Begrüßen Sie die Zukunft der Zahlungsautomatisierung ⧉][02] mit Pain001 — einem Werkzeug, das Ihre Art, Zahlungen zu managen, neu gestaltet.
+[Begrüßen Sie die Zukunft der Zahlungsautomatisierung ⧉][02] mit Pain001: einem Werkzeug, das Ihre Art, Zahlungen zu managen, neu gestaltet.
 
 *Dieser Artikel ist auch auf [Medium ⧉][03] verfügbar.*
 

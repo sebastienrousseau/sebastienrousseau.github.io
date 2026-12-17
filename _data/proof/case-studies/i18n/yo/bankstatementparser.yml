@@ -1,5 +1,5 @@
-title: "BankStatementParser — ìmọ̀ ìbálò àpapọ̀ fún ìṣúra ilé-iṣẹ́"
-banner_alt: "Ọ́fíìsì ìṣúná òde-òní ní alẹ́ — ó dúró fún ìmọ̀ ìbálò àpapọ̀ kọjá àwọn fọ́máàtì ìwé ìròyìn báńkì CAMT, MT940, OFX àti CSV"
+title: "BankStatementParser: ìmọ̀ ìbálò àpapọ̀ fún ìṣúra ilé-iṣẹ́"
+banner_alt: "Ọ́fíìsì ìṣúná òde-òní ní alẹ́: ó dúró fún ìmọ̀ ìbálò àpapọ̀ kọjá àwọn fọ́máàtì ìwé ìròyìn báńkì CAMT, MT940, OFX àti CSV"
 sector: "Orísun ṣíṣí · Ìṣúra ilé-iṣẹ́ · Ìkójọ data ewu"
 role: "Òǹkọ̀wé àti olùtọ́jú"
 status: "Ń ṣiṣẹ́ ní ìmújáde, ó ń gba ìtọ́jú lójoojúmọ́"
@@ -17,7 +17,7 @@ outcome_highlights:
 pull_quote: >
   "Àwọn parser CAMT / MT940 / PAIN tí a fọwọ́sí pẹ̀lú schema, OCR gẹ́gẹ́
   bí àtìlẹ́yìn fún àwọn PDF tí a wòye, ìṣàkọsílẹ̀ pápá tó dájú, ẹ̀rí
-  ìṣàyẹ̀wò ti ìpele SR 11-7 — gbogbo ìgbésẹ̀ ìyípadà ni a kọ sílẹ̀ tí ó sì
+  ìṣàyẹ̀wò ti ìpele SR 11-7: gbogbo ìgbésẹ̀ ìyípadà ni a kọ sílẹ̀ tí ó sì
   lè tún ṣe."
 
 problem: >
@@ -41,7 +41,7 @@ rigour:
   - metric: "Àfojúsùn ìṣe-déédéé"
     value: "Schema ìgbasílẹ̀ ìbálò àpapọ̀ kan ṣoṣo"
   - metric: "Ipa-ọ̀nà ìṣàyẹ̀wò"
-    value: "Ìpilẹ̀ṣẹ̀ pápá kọ̀ọ̀kan — fọ́máàtì orísun + ẹ̀dà parser ni a kọ sílẹ̀ fún ọ̀wọ́ kọ̀ọ̀kan"
+    value: "Ìpilẹ̀ṣẹ̀ pápá kọ̀ọ̀kan: fọ́máàtì orísun + ẹ̀dà parser ni a kọ sílẹ̀ fún ọ̀wọ́ kọ̀ọ̀kan"
   - metric: "Iwé-àṣẹ"
     value: "Apache-2.0 / MIT"
 

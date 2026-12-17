@@ -100,7 +100,7 @@ def _metrics() -> dict[str, str]:
         raw = json.loads(METRICS_JSON.read_text(encoding="utf-8")).get("stats", [])
     except (OSError, ValueError) as exc:
         print(
-            f"build_speaking: warning — could not read {METRICS_JSON}: {exc}; "
+            f"build_speaking: warning, could not read {METRICS_JSON}: {exc}; "
             "stats band will be dropped",
             file=sys.stderr,
         )
@@ -133,7 +133,7 @@ def _mark_nav_active(html_text: str) -> str:
     Active-state policy (5-item dropdown nav, deliberate): Speaking left
     the top level and now lives as an About > Speaking sub-item (and in
     the footer + the "Speaking and events" section on /about/). No marker
-    is baked here — postbuild's inject_nav_active marks the
+    is baked here: postbuild's inject_nav_active marks the
     /speaking/index.html sub-item with aria-current="page" on the final
     page. The shell fork may carry a stale marker from the ssg /articles
     listing, so strip it. Fails loudly if the primary nav is missing
@@ -153,7 +153,7 @@ def _mark_nav_active(html_text: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Section renderers — each reads its slice of the parsed frontmatter (``d``)
+# Section renderers: each reads its slice of the parsed frontmatter (``d``)
 # ---------------------------------------------------------------------------
 
 
@@ -246,7 +246,7 @@ def _stats(d: dict) -> str:
         kpi = r.get("kpi")
         if kpi not in metrics:
             print(
-                f"build_speaking: warning — stats row dropped, unknown kpi "
+                f"build_speaking: warning, stats row dropped, unknown kpi "
                 f"{kpi!r} (label {r.get('label', '')!r}) not in metrics.json",
                 file=sys.stderr,
             )
@@ -600,7 +600,7 @@ def _parse_source() -> tuple[dict, str]:
     m = _FM_RE.match(raw)
     if not m:
         raise SystemExit(
-            f"build_speaking: cannot parse {SPEAKING_MD} — frontmatter "
+            f"build_speaking: cannot parse {SPEAKING_MD}, frontmatter "
             "delimiters ('---' lines) not found"
         )
     try:
@@ -611,7 +611,7 @@ def _parse_source() -> tuple[dict, str]:
     if not data or not body_md:
         raise SystemExit(
             f"build_speaking: {SPEAKING_MD} parsed to an empty "
-            f"{'frontmatter' if not data else 'markdown body'} — refusing to "
+            f"{'frontmatter' if not data else 'markdown body'}: refusing to "
             "ship a hollow page"
         )
     return data, render_markdown(body_md)
@@ -631,7 +631,7 @@ def _load_overlay(lang: str, data: dict, bio_html: str) -> tuple[dict, str]:
     m = _FM_RE.match(raw)
     if not m:
         print(
-            f"build_speaking: warning — malformed overlay {overlay} "
+            f"build_speaking: warning, malformed overlay {overlay} "
             "(frontmatter delimiters not found); shipping English content "
             f"for '{lang}'",
             file=sys.stderr,
@@ -641,7 +641,7 @@ def _load_overlay(lang: str, data: dict, bio_html: str) -> tuple[dict, str]:
         overlay_data = yaml.safe_load(m.group(1)) or {}
     except yaml.YAMLError as exc:
         print(
-            f"build_speaking: warning — invalid YAML in overlay {overlay} "
+            f"build_speaking: warning, invalid YAML in overlay {overlay} "
             f"({exc}); shipping English content for '{lang}'",
             file=sys.stderr,
         )
@@ -682,7 +682,7 @@ def _dedupe_named_meta(head: str, name: str, replacement: str | None) -> str:
     matches = list(re.finditer(rf'<meta name="{re.escape(name)}"[^>]*>', head))
     if not matches:
         raise SystemExit(
-            f'build_speaking: head patch failed — no <meta name="{name}"> in shell head'
+            f'build_speaking: head patch failed, no <meta name="{name}"> in shell head'
         )
     parts, last = [], 0
     for i, m in enumerate(matches):
@@ -701,7 +701,7 @@ def _patch_head(out: str, doc_title: str, seo_title: str, desc: str) -> str:
     web-app copy. Every mutation verifies it matched, raising SystemExit."""
     end = out.find("</head>")
     if end == -1:
-        raise SystemExit("build_speaking: head patch failed — no </head> in shell")
+        raise SystemExit("build_speaking: head patch failed, no </head> in shell")
     head, rest = out[:end], out[end:]
 
     head, n = re.subn(
@@ -712,7 +712,7 @@ def _patch_head(out: str, doc_title: str, seo_title: str, desc: str) -> str:
         flags=re.DOTALL,
     )
     if not n:
-        raise SystemExit("build_speaking: head patch failed — <title> not found")
+        raise SystemExit("build_speaking: head patch failed, <title> not found")
 
     # Exactly one description (the speaking one) and one viewport; the
     # theme-color light/dark pair is one *set*, deduped per media condition.
@@ -738,7 +738,7 @@ def _patch_head(out: str, doc_title: str, seo_title: str, desc: str) -> str:
         count=1,
     )
     if not n:
-        raise SystemExit("build_speaking: head patch failed — twitter:title not found")
+        raise SystemExit("build_speaking: head patch failed, twitter:title not found")
     head, n = re.subn(
         r'(<meta name="twitter:description" content=")[^"]*(")',
         lambda m: m.group(1) + _esc(desc) + m.group(2),
@@ -746,7 +746,7 @@ def _patch_head(out: str, doc_title: str, seo_title: str, desc: str) -> str:
         count=1,
     )
     if not n:
-        raise SystemExit("build_speaking: head patch failed — twitter:description not found")
+        raise SystemExit("build_speaking: head patch failed, twitter:description not found")
     # Stale articles-hub web-app title; tolerate absence (nothing stale then).
     head = re.sub(
         r'(<meta name="apple-mobile-web-app-title" content=")[^"]*(")',
@@ -755,7 +755,7 @@ def _patch_head(out: str, doc_title: str, seo_title: str, desc: str) -> str:
         count=1,
     )
     if "Discover How Technology" in head:
-        raise SystemExit("build_speaking: head patch failed — stale articles copy left in <head>")
+        raise SystemExit("build_speaking: head patch failed, stale articles copy left in <head>")
     return head + rest
 
 
@@ -775,7 +775,7 @@ def _strip_articles_jsonld(out: str) -> str:
     new, n = _ARTICLES_JSONLD_RE.subn("", out)
     if not n:
         raise SystemExit(
-            "build_speaking: articles CollectionPage JSON-LD not found — shell layout changed?"
+            "build_speaking: articles CollectionPage JSON-LD not found: shell layout changed?"
         )
     return new
 
@@ -806,7 +806,7 @@ def _emit_one_locale(
     out = _swap_into_shell(active_shell, body, seo_title, desc, url)
     if '<div class="speaking-page">' not in out:
         raise SystemExit(
-            f"build_speaking: body swap failed for '{lang}' — speaking body "
+            f"build_speaking: body swap failed for '{lang}', speaking body "
             "missing from output (shell <main> markup changed?)"
         )
     out = _unescape_head_metas(out)  # head-bounded by the shared helper
@@ -835,7 +835,7 @@ def _emit_locale_forks(active_shell: str, data: dict, bio_html: str) -> int:
         from build_translations import _chrome as _ch  # type: ignore[import-not-found]
         from build_translations import _state as _st  # type: ignore[import-not-found]
     except ImportError as exc:
-        print(f"build_speaking: skip locale forks — {exc}", file=sys.stderr)
+        print(f"build_speaking: skip locale forks, {exc}", file=sys.stderr)
         return 0
 
     total = 0

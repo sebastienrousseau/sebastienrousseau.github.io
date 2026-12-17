@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "DORA TLPT: červený tým jako dohlížený dodavatelský řetězec"
 short_name: "sebastienrousseau"
-subtitle: "Provozní čtení pro bankovní CISO a šéfy odolnosti: regulační technické normy k Article 26 nařízení DORA proměnily simulaci útočníka v dohlíženou povinnost produkující důkazy, a omezení, která skutečně vážou, nejsou technická — je to trh akreditovaných dodavatelů testování, tříletá kadence a třetí strany, na kterých vaše kritické funkce běží."
+subtitle: "Provozní čtení pro bankovní CISO a šéfy odolnosti: regulační technické normy k Article 26 nařízení DORA proměnily simulaci útočníka v dohlíženou povinnost produkující důkazy, a omezení, která skutečně vážou, nejsou technická, je to trh akreditovaných dodavatelů testování, tříletá kadence a třetí strany, na kterých vaše kritické funkce běží."
 tags: "DORA, penetrační testování řízené hrozbami, TLPT, TIBER-EU, red teaming, provozní odolnost, riziko třetích stran, bezpečnostní architektura, bankovnictví, regulatorní compliance, detection engineering"
 theme-color: "0, 83, 191"
 title: "Červený tým jako dohlížený řetězec: co DORA TLPT skutečně žádá"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Červený tým se stal dohlíženým dodavatelským řetězcem: co režim TLPT podle DORA skutečně vyžaduje
 
-**Penetrační testování řízené hrozbami není penetrační test s hromadou papírů navíc.** Regulační technické normy k Article 26 nařízení DORA jsou nyní účinné prostřednictvím Commission Delegated Regulation (EU) 2025/1190 a simulace útočníka se v evropských financích stala dohlíženou činností: s pojmenovaným rozsahem testu, předepsanou kadencí, akreditovaným trhem dodavatelů a jedním pravidlem, které celé cvičení tiše přestavuje — poskytovatel zpravodajství o hrozbách musí být vždy mimo testovanou instituci. Většina bank spočítala cenu testu. Málokterá spočítala dodavatelský řetězec, na kterém test nově stojí.
+**Penetrační testování řízené hrozbami není penetrační test s hromadou papírů navíc.** Regulační technické normy k Article 26 nařízení DORA jsou nyní účinné prostřednictvím Commission Delegated Regulation (EU) 2025/1190 a simulace útočníka se v evropských financích stala dohlíženou činností: s pojmenovaným rozsahem testu, předepsanou kadencí, akreditovaným trhem dodavatelů a jedním pravidlem, které celé cvičení tiše přestavuje, poskytovatel zpravodajství o hrozbách musí být vždy mimo testovanou instituci. Většina bank spočítala cenu testu. Málokterá spočítala dodavatelský řetězec, na kterém test nově stojí.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -95,7 +95,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Určení, nikoli sebehodnocení.</strong> Příslušné orgány určují, které subjekty musí TLPT provádět, podle systémového významu, velikosti a rizikového profilu ICT. Mikropodniky jsou mimo. Nepřihlašujete se dobrovolně a ani se tiše neodhlásíte.</li>
   <li><strong>Omezením je trh dodavatelů.</strong> Article 27 stanoví požadavky na akreditaci nebo formální kodex chování, nezávislou ověřovací zprávu a pojištění profesní odpovědnosti krytím pochybení a nedbalosti. To je malý okruh firem a každý určený subjekt v Unii běží na týchž tříletých hodinách.</li>
-  <li><strong>Interní červené týmy program neunesou.</strong> Jsou přípustné nejvýše ve dvou ze tří testů, s výhradou schválení orgánem dohledu a řízení střetu zájmů — a zpravodajství o hrozbách musí přesto pocházet zvenčí instituce.</li>
+  <li><strong>Interní červené týmy program neunesou.</strong> Jsou přípustné nejvýše ve dvou ze tří testů, s výhradou schválení orgánem dohledu a řízení střetu zájmů: a zpravodajství o hrozbách musí přesto pocházet zvenčí instituce.</li>
   <li><strong>Vaše outsourcované kritické funkce spadají do rozsahu testu.</strong> Závisí-li kritická nebo důležitá funkce na poskytovateli ICT služeb třetí strany, může být tento poskytovatel do testu vtažen. Smlouva to musí umožnit ještě před jednáním o rozsahu testu, ne až po něm.</li>
 </ul>
 <p class="post-lead-related"><strong>Související četba:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">Index odolnosti bankovnictví v roce 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, akt EU o umělé inteligenci a datová suverenita</a>.</p>
@@ -105,9 +105,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Shrnutí pro vedení**
 >
 > - **Režim je nyní specifikovaný, ne načrtnutý.** Commission Delegated Regulation (EU) 2025/1190, zveřejněné v Úředním věstníku 18. června 2025, doplňuje Article 26 nařízení DORA o regulační technické normy pro rozsah testu, metodiku, výsledky, využití interních dodavatelů testování a spolupráci orgánů dohledu včetně vzájemného uznávání mezi členskými státy.
-> - **TIBER-EU je podložím.** Režim staví na evropském rámci pro etický red teaming vedený zpravodajstvím o hrozbách, takže instituce se zkušeností s TIBER nezačínají od nuly — účast v TIBER však byla dobrovolná, tohle není.
+> - **TIBER-EU je podložím.** Režim staví na evropském rámci pro etický red teaming vedený zpravodajstvím o hrozbách, takže instituce se zkušeností s TIBER nezačínají od nuly: účast v TIBER však byla dobrovolná, tohle není.
 > - **Tři roky jsou spodní hranice, ne plán.** Určené subjekty testují kritické funkce nejméně jednou za tři roky a příslušný orgán může tuto frekvenci podle rizikového profilu subjektu zvýšit i snížit.
-> - **Test je jen polovina výstupu.** TLPT produkuje důkazy pro dohled. Artefakty — zdůvodnění rozsahu testu, zpravodajství o hrozbách, popis průběhu útoku, náprava a opakovaný test — jsou tím výstupem, na kterém záleží, a je třeba je vytvářet v průběhu cvičení, ne skládat dodatečně.
+> - **Test je jen polovina výstupu.** TLPT produkuje důkazy pro dohled. Artefakty (zdůvodnění rozsahu testu, zpravodajství o hrozbách, popis průběhu útoku, náprava a opakovaný test) jsou tím výstupem, na kterém záleží, a je třeba je vytvářet v průběhu cvičení, ne skládat dodatečně.
 
 ## Co se ve skutečnosti mění, když se z testu stane TLPT
 
@@ -158,9 +158,9 @@ Instituce, které nákup dodavatele testování berou jako běžnou sourcingovou
 
 Banky s vyspělou ofenzivní schopností se oprávněně ptají, zda to interní tým vstřebá. Zčásti.
 
-Interní dodavatelé testování jsou přípustní, s výhradou schválení orgánem dohledu, dostatečných zdrojů a řízení střetu zájmů — ale se dvěma tvrdými limity. Externí dodavatelé musí být najati na každý třetí test, takže interní tým pokryje nejvýše dva ze tří cyklů. A poskytovatel zpravodajství o hrozbách musí být mimo instituci **v každém testu**, včetně těch, které provádí interní tým.
+Interní dodavatelé testování jsou přípustní, s výhradou schválení orgánem dohledu, dostatečných zdrojů a řízení střetu zájmů: ale se dvěma tvrdými limity. Externí dodavatelé musí být najati na každý třetí test, takže interní tým pokryje nejvýše dva ze tří cyklů. A poskytovatel zpravodajství o hrozbách musí být mimo instituci **v každém testu**, včetně těch, které provádí interní tým.
 
-To druhé pravidlo je zajímavější, protože ve skutečnosti nejde o schopnosti. Interní zpravodajský útvar ví, které závěry by byly nepohodlné. Požadavek, aby zpravodajství přicházelo zvenčí, je strukturální obranou proti červenému týmu, který tiše testuje jen to, na co je organizace už zvyklá — selhání, které z cvičení dělá uklidnění místo poznání.
+To druhé pravidlo je zajímavější, protože ve skutečnosti nejde o schopnosti. Interní zpravodajský útvar ví, které závěry by byly nepohodlné. Požadavek, aby zpravodajství přicházelo zvenčí, je strukturální obranou proti červenému týmu, který tiše testuje jen to, na co je organizace už zvyklá: selhání, které z cvičení dělá uklidnění místo poznání.
 
 Praktický důsledek pro plánování: budujte interní schopnost pro cykly, které může obsloužit, ale s externím zpravodajstvím počítejte jako s trvalou položkou, ne s periodickou.
 
@@ -172,7 +172,7 @@ Pro wholesale banku to není poznámka pod čarou. Kritické funkce v platbách,
 
 1. **Umožňuje to smlouva?** Doložky o právu testovat, psané pro konvenční posouzení, často nepočítají s červeným týmem vedeným zpravodajstvím, který operuje proti produkci, aniž by byl provozní personál poskytovatele předem varován.
 2. **Kdo nese riziko, způsobí-li test incident?** Mezi bankou, dodavatelem testování a poskytovatelem je třeba to vyřešit písemně před vymezením rozsahu testu, ne vyjednávat pod časovým tlakem, jakmile je okno testu rezervováno.
-3. **Zvládne poskytovatel obsloužit všechny najednou?** Koncentrovaný poskytovatel obsluhující mnoho určených subjektů čelí téže synchronizované poptávce jako trh dodavatelů testování — a nemá žádnou povinnost dát přednost vám.
+3. **Zvládne poskytovatel obsloužit všechny najednou?** Koncentrovaný poskytovatel obsluhující mnoho určených subjektů čelí téže synchronizované poptávce jako trh dodavatelů testování: a nemá žádnou povinnost dát přednost vám.
 
 Práce na doložkách má delší náběh než samotný test. Patří do šablony pro obnovu smluv už teď, ze stejného důvodu a na stejné logice jako každé jiné dohledové právo na přístup.
 
@@ -191,7 +191,7 @@ Rozdíl mezi cvičením, které produkuje důkazy, a cvičením, které produkuj
 ## Provozní příručka
 
 1. **Ujasněte si, zda určení očekáváte, a plánujte, jako by nastalo.** Náběh nákupu je tak dlouhý, že čekat na formální oznámení je ta dražší varianta.
-2. **Zařaďte nákup dodavatelů testování do tříletého výhledu, ne do harmonogramu projektu.** Kvalifikujte panel dodavatelů proti podmínkám Article 27 — akreditace nebo vázanost kodexem, ověřovací zpráva, krytí odpovědnosti — dávno předtím, než okno budete potřebovat.
+2. **Zařaďte nákup dodavatelů testování do tříletého výhledu, ne do harmonogramu projektu.** Kvalifikujte panel dodavatelů proti podmínkám Article 27 (akreditace nebo vázanost kodexem, ověřovací zpráva, krytí odpovědnosti) dávno předtím, než okno budete potřebovat.
 3. **Nasmlouvejte externí zpravodajství o hrozbách jako trvalé ujednání.** Je vyžadováno v každém cyklu bez ohledu na to, kdo test provádí, takže to není variabilní náklad.
 4. **Opravte smluvní doložky s třetími stranami ještě toto čtvrtletí.** Právo testovat, povinnost účasti, rozdělení rizika incidentu. Tohle má ze všeho zde nejdelší náběh a není to inženýrská úloha.
 5. **Zvyšte věrnost detekční telemetrie před prvním cvičením.** Důkazní balík je jen tak dobrý, jak dobrý byl záznam pořízený v době, kdy červený tým operoval.
@@ -202,7 +202,7 @@ Instituce, které to zvládnou bez potíží, nejsou ty s nejpůsobivějším in
 ## Často kladené otázky
 
 **Musí TLPT provádět každý subjekt regulovaný podle DORA?**  
-Ne. Příslušné orgány určují subjekty, které jej musí provádět, podle systémového významu, velikosti a rizikového profilu ICT, a mikropodniky jsou vyloučeny. Subjekty, které určeny nejsou, nadále podléhají obecným požadavkům DORA na testování digitální provozní odolnosti — očekávání nemizí, mizí jen formální režim.
+Ne. Příslušné orgány určují subjekty, které jej musí provádět, podle systémového významu, velikosti a rizikového profilu ICT, a mikropodniky jsou vyloučeny. Subjekty, které určeny nejsou, nadále podléhají obecným požadavkům DORA na testování digitální provozní odolnosti: očekávání nemizí, mizí jen formální režim.
 
 **Jak často musí určený subjekt testovat?**  
 Nejméně jednou za tři roky, s pokrytím kritických nebo důležitých funkcí. Příslušný orgán může podle rizikového profilu subjektu a provozních okolností vyžadovat vyšší nebo nižší frekvenci.
@@ -211,7 +211,7 @@ Nejméně jednou za tři roky, s pokrytím kritických nebo důležitých funkc�
 Nejvýše ve dvou ze tří testů, s výhradou schválení orgánem dohledu, dostatečných zdrojů a řízení střetu zájmů; každý třetí test musí být zadán externím dodavatelům testování. Odděleně od toho a v každém cyklu platí, že poskytovatel zpravodajství o hrozbách musí být mimo instituci.
 
 **Musí se zúčastnit naši outsourcovaní poskytovatelé?**  
-Může jim to být uloženo. Závisí-li kritická nebo důležitá funkce na poskytovateli ICT služeb třetí strany, mohou systémy tohoto poskytovatele spadat do rozsahu testu a poskytovatel může mít povinnost se zúčastnit — právě proto je třeba právo testovat a rozdělení rizika incidentu vyřešit smluvně předem.
+Může jim to být uloženo. Závisí-li kritická nebo důležitá funkce na poskytovateli ICT služeb třetí strany, mohou systémy tohoto poskytovatele spadat do rozsahu testu a poskytovatel může mít povinnost se zúčastnit: právě proto je třeba právo testovat a rozdělení rizika incidentu vyřešit smluvně předem.
 
 **Už provádíme cvičení TIBER-EU. Jsme v souladu?**  
 Máte dobrou výchozí pozici, protože režim staví na témže rámci, ale rovnocenné to není. Účast v TIBER byla dobrovolná; povinnost podle DORA je dohlížená, nese předepsanou kadenci a přichází se specifickými podmínkami pro dodavatele testování a s přeshraničním uznáváním stanovenými v regulačních technických normách.

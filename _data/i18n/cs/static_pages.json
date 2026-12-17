@@ -1,73 +1,73 @@
 {
   "suite": {
-    "title": "Sada podnikového AI softwaru pro banky a platby — Sebastien Rousseau",
+    "title": "Sada podnikového AI softwaru pro banky a platby · Sebastien Rousseau",
     "subtitle": "Sada podnikového AI softwaru pro banky a platby od Sebastiena Rousseau.",
     "description": "Sada podnikového AI softwaru pro banky a platby od Sebastiena Rousseau. Prozkoumejte ISO 20022 MCP Suite: ověřené nástroje pro AI agenty na vlastní infrastruktuře.",
     "keywords": "AI bankovní software, sada platebního softwaru, ISO 20022 MCP, MCP server, AI agenti bankovnictví"
   },
   "research": {
-    "title": "Výzkum ISO 20022, bílé knihy a technické analýzy — Sebastien Rousseau",
+    "title": "Výzkum ISO 20022, bílé knihy a technické analýzy · Sebastien Rousseau",
     "subtitle": "Výzkum ISO 20022, bílé knihy a technické analýzy o AI v bankovnictví, platební infrastruktuře a postkvantové kryptografii, od Sebastiena Rousseau.",
     "description": "Výzkum ISO 20022, bílé knihy a technické analýzy o AI v bankovnictví, platební infrastruktuře a postkvantové kryptografii, od Sebastiena Rousseau.",
     "keywords": "výzkum ISO 20022, bílé knihy, technické analýzy, výzkum AI v bankovnictví, postkvantová kryptografie"
   },
   "library": {
-    "title": "Vývojářská knihovna: bankovní témata, open source projekty a playlisty — Sebastien Rousseau",
+    "title": "Vývojářská knihovna: bankovní témata, open source projekty a playlisty · Sebastien Rousseau",
     "subtitle": "Vývojářská knihovna Sebastiena Rousseaua: vybraná bankovní témata, open source projekty a video playlisty o bankovní AI, platbách ISO 20022 a postkvantové bezpečnosti.",
     "description": "Vývojářská knihovna Sebastiena Rousseaua: vybraná bankovní témata, open source projekty a video playlisty o bankovní AI, platbách ISO 20022 a postkvantové bezpečnosti.",
     "keywords": "vývojářská knihovna, bankovní témata, playlisty, open source projekty, ISO 20022"
   },
-  "_comment": "Czech static-page metadata — DRAFT pending native review.",
+  "_comment": "Czech static-page metadata: DRAFT pending native review.",
   "404": {
-    "title": "Stránka nenalezena — Sebastien Rousseau",
+    "title": "Stránka nenalezena · Sebastien Rousseau",
     "subtitle": "Omlouváme se, tato stránka neexistuje.",
     "description": "Požadovaná stránka nebyla nalezena. Vraťte se na domovskou stránku nebo použijte vyhledávání.",
     "keywords": "404, stránka nenalezena"
   },
   "about": {
-    "title": "O mně — Sebastien Rousseau",
+    "title": "O mně · Sebastien Rousseau",
     "subtitle": "Utvářím budoucnost bankovnictví a finančních služeb strategickou integrací AI, postkvantové kryptografie a blockchainu.",
     "description": "Sebastien Rousseau, zkušený vedoucí pracovník v oblasti plateb a finančních služeb: aplikovaná AI, migrace na ISO 20022, postkvantová kryptografie, strukturální transformace velkoobchodních plateb.",
     "keywords": "Sebastien Rousseau, biografie, bankovnictví, platby, AI, ISO 20022, postkvantová kryptografie"
   },
   "accessibility": {
-    "title": "Přístupnost — Sebastien Rousseau",
+    "title": "Přístupnost · Sebastien Rousseau",
     "subtitle": "Zavázáni k digitální přístupnosti pro osoby se zdravotním postižením.",
     "description": "Prohlášení o přístupnosti: soulad s WCAG 2.2 AA, inkluzivní principy, zpětná vazba a kontakt pro hlášení problémů.",
     "keywords": "přístupnost, WCAG, soulad, digitální inkluze"
   },
   "contact": {
-    "title": "Kontakt — Sebastien Rousseau",
+    "title": "Kontakt · Sebastien Rousseau",
     "subtitle": "Máte otázku nebo potřebujete poradit? Napište mi.",
     "description": "Kontaktujte Sebastiena Rousseaua ohledně konzultací o transformaci plateb, migraci ISO 20022 nebo postkvantové strategii.",
     "keywords": "kontakt, konzultace, platby, ISO 20022, postkvantová kryptografie"
   },
   "made-with-static-site-generator": {
-    "title": "Vytvořeno se Static Site Generator — Sebastien Rousseau",
+    "title": "Vytvořeno se Static Site Generator · Sebastien Rousseau",
     "subtitle": "Objevte, jak používat statický generátor nové generace.",
     "description": "Tento web je generován pomocí Static Site Generatora, rychlého statického generátoru psaného v Rustu.",
     "keywords": "Static Site Generator, statický generátor, Rust, výkon"
   },
   "offline": {
-    "title": "Offline — Sebastien Rousseau",
+    "title": "Offline · Sebastien Rousseau",
     "subtitle": "Zkontrolujte připojení a zkuste to znovu.",
     "description": "Jste offline. Připojte se znovu pro přístup k obsahu.",
     "keywords": "offline, PWA"
   },
   "papers": {
-    "title": "Publikace — Sebastien Rousseau",
+    "title": "Publikace · Sebastien Rousseau",
     "subtitle": "Oborové bílé knihy a aplikovaný výzkum pro vrcholový management v oblasti plateb a bezpečnosti.",
     "description": "Články, zprávy a publikace Sebastiena Rousseaua o AI, platbách ISO 20022 a postkvantové kryptografii.",
     "keywords": "publikace, články, zprávy, výzkum, ISO 20022, AI, postkvantová kryptografie"
   },
   "playlists": {
-    "title": "39 playlistů pro soustředění a deep work — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house a západoafrické rytmy — přes 1 700 skladeb ve 39 playlistech, zdarma na Spotify a Apple Music.",
+    "title": "39 playlistů pro soustředění a deep work · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house a západoafrické rytmy: přes 1 700 skladeb ve 39 playlistech, zdarma na Spotify a Apple Music.",
     "description": "39 ručně sestavených hudebních playlistů pro soustředění a deep work: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi a afrobeat. Přes 1 700 skladeb, zdarma na Spotify a Apple Music.",
     "keywords": "playlisty na soustředění, hudba na deep work, playlisty do práce, playlisty na učení, neo soul playlist, nu jazz playlist, jazz funk playlist, boom bap playlist, jazz rap playlist, French touch playlist, deep house playlist, lo-fi beaty na učení, afrobeat playlist, disco house playlist, downtempo playlist, trip-hop playlist, playlisty Spotify, playlisty Apple Music, kurátorské playlisty, hudba na programování"
   },
   "privacy": {
-    "title": "Zásady ochrany osobních údajů — Sebastien Rousseau",
+    "title": "Zásady ochrany osobních údajů · Sebastien Rousseau",
     "subtitle": "Vaše soukromí je pro nás důležité.",
     "description": "Jaké osobní údaje tento web zpracovává, proč, kdo je pro nás zpracovává, jak dlouho se uchovávají a vaše práva podle UK GDPR, včetně podání stížnosti u ICO.",
     "keywords": "oznámení o ochraně osobních údajů, UK GDPR, PECR, kontaktní formulář, Formspree, reCAPTCHA, anonymní počty, cookies, local storage, práva subjektu údajů, Information Commissioner's Office"
@@ -79,25 +79,25 @@
     "keywords": "open-source, projekty, Python, Rust, platby, ISO 20022, postkvantová kryptografie"
   },
   "tags": {
-    "title": "Štítky — Sebastien Rousseau",
+    "title": "Štítky · Sebastien Rousseau",
     "subtitle": "Procházejte web podle tématu: AI, platby, postkvantová kryptografie, open source.",
     "description": "Procházejte články podle štítku: AI, ISO 20022, blockchain, postkvantová kryptografie a další.",
     "keywords": "štítky, tagy, navigace podle tématu"
   },
   "terms": {
-    "title": "Podmínky použití — Sebastien Rousseau",
+    "title": "Podmínky použití · Sebastien Rousseau",
     "subtitle": "Všeobecné podmínky používání webu.",
     "description": "Všeobecné podmínky používání webu sebastienrousseau.com: licence obsahu, omezení, ochranné známky a jurisdikce.",
     "keywords": "podmínky, právní upozornění, licence, copyright"
   },
   "thanks": {
-    "title": "Děkuji — Sebastien Rousseau",
+    "title": "Děkuji · Sebastien Rousseau",
     "subtitle": "Děkujeme za kontaktování!",
     "description": "Děkujeme za vaši zprávu. Odpovím vám velmi brzy.",
     "keywords": "děkuji"
   },
   "topics": {
-    "title": "Témata — Sebastien Rousseau",
+    "title": "Témata · Sebastien Rousseau",
     "subtitle": "Články o AI, postkvantové kryptografii, ISO 20022 a budoucnosti plateb.",
     "description": "Prozkoumejte analýzy podle tématu: aplikovaná AI, platby ISO 20022, postkvantová kryptografie a transformace velkoobchodních plateb.",
     "keywords": "témata, AI, platby, ISO 20022, postkvantová kryptografie"

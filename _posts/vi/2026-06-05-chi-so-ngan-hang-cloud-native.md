@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hoạ tiết bo mạch tan dần thành đường chân trời đô thị — biểu tượng chọn cho ngân hàng cloud-native: các nguyên thuỷ kỹ thuật nền tảng được khâu vào hạ tầng vận hành của ngân hàng."
+banner_alt: "Hoạ tiết bo mạch tan dần thành đường chân trời đô thị: biểu tượng chọn cho ngân hàng cloud-native: các nguyên thuỷ kỹ thuật nền tảng được khâu vào hạ tầng vận hành của ngân hàng."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Chỉ số Ngân hàng Cloud-Native 2026"
 short_name: "sebastienrousseau"
-subtitle: "Khả năng phục hồi cloud DORA đang ở giai đoạn kiểm toán. Các quyết định kỹ thuật nền tảng đưa ra trong 2024-2025 là điều chu kỳ giám sát 2026 soi xét — paved road Kubernetes, cổng Backstage, GitOps, Open Policy Agent tại admission, OpenTelemetry đầu-cuối — sinh ra bằng chứng đăng ký Điều 8 như một sản phẩm triển khai, không phải tại thời điểm kiểm tra."
-excerpt: "Bản thiết kế kỹ thuật cho ngân hàng cloud-native ở giai đoạn kiểm toán DORA. Năm nguyên thuỷ kỹ thuật nền tảng — paved road Kubernetes, cổng Backstage, GitOps qua ArgoCD, admission Open Policy Agent, OpenTelemetry đầu-cuối — sinh ra bằng chứng đăng ký Điều 8 với tốc độ pipeline. Kiểm thử thoát ra đầu-cuối hằng năm cho CIF phụ thuộc CTPP theo mục tiêu RTO từ BIA. Lựa chọn cloud chủ quyền (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) xử lý như quyết định kỹ thuật, không phải thương hiệu."
+subtitle: "Khả năng phục hồi cloud DORA đang ở giai đoạn kiểm toán. Các quyết định kỹ thuật nền tảng đưa ra trong 2024-2025 là điều chu kỳ giám sát 2026 soi xét (paved road Kubernetes, cổng Backstage, GitOps, Open Policy Agent tại admission, OpenTelemetry đầu-cuối) sinh ra bằng chứng đăng ký Điều 8 như một sản phẩm triển khai, không phải tại thời điểm kiểm tra."
+excerpt: "Bản thiết kế kỹ thuật cho ngân hàng cloud-native ở giai đoạn kiểm toán DORA. Năm nguyên thuỷ kỹ thuật nền tảng (paved road Kubernetes, cổng Backstage, GitOps qua ArgoCD, admission Open Policy Agent, OpenTelemetry đầu-cuối) sinh ra bằng chứng đăng ký Điều 8 với tốc độ pipeline. Kiểm thử thoát ra đầu-cuối hằng năm cho CIF phụ thuộc CTPP theo mục tiêu RTO từ BIA. Lựa chọn cloud chủ quyền (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) xử lý như quyết định kỹ thuật, không phải thương hiệu."
 tags: "cloud native banking, DORA, kỹ thuật nền tảng, phục hồi cloud, cloud chủ quyền, khả năng phục hồi hoạt động, ISO 20022, mật mã hậu lượng tử, AI, open source"
 theme-color: "0, 83, 191"
 title: "Chỉ số Ngân hàng Cloud-Native 2026: DORA, Kỹ thuật Nền tảng, Cloud Chủ quyền và Phục hồi Vận hành"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>Tóm tắt.</strong> Ngân hàng cloud-native năm 2026 đang ở giai đoạn kiểm toán DORA, không còn ở giai đoạn chuẩn bị. Khung pháp lý có hiệu lực từ 17 tháng 1 năm 2025; chế độ chỉ định CTPP theo Điều 28-44 đang mở dần qua 2025-2026; AWS, Microsoft (Azure), Google (GCP) và Salesforce đều nằm bên trong hoặc sát chu vi chỉ định; [các ưu tiên giám sát 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Ưu tiên Giám sát Ngân hàng ECB 2026-28") của ECB có chương trình rõ ràng về sẵn sàng đối phó gián đoạn cloud và kiểm thử thâm nhập theo mối đe doạ. Phần kỹ thuật quan trọng là các nguyên thuỷ kỹ thuật nền tảng — paved road trên Kubernetes cộng Backstage cộng OPA cộng OpenTelemetry — sinh ra bằng chứng đăng ký Điều 8 DORA với tốc độ của pipeline triển khai, cộng bằng chứng kiểm thử thoát ra giúp phân biệt khả năng thay thế tin cậy khỏi sân khấu hồ sơ.</p>
+<p class="post-lead-tldr"><strong>Tóm tắt.</strong> Ngân hàng cloud-native năm 2026 đang ở giai đoạn kiểm toán DORA, không còn ở giai đoạn chuẩn bị. Khung pháp lý có hiệu lực từ 17 tháng 1 năm 2025; chế độ chỉ định CTPP theo Điều 28-44 đang mở dần qua 2025-2026; AWS, Microsoft (Azure), Google (GCP) và Salesforce đều nằm bên trong hoặc sát chu vi chỉ định; [các ưu tiên giám sát 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Ưu tiên Giám sát Ngân hàng ECB 2026-28") của ECB có chương trình rõ ràng về sẵn sàng đối phó gián đoạn cloud và kiểm thử thâm nhập theo mối đe doạ. Phần kỹ thuật quan trọng là các nguyên thuỷ kỹ thuật nền tảng, paved road trên Kubernetes cộng Backstage cộng OPA cộng OpenTelemetry, sinh ra bằng chứng đăng ký Điều 8 DORA với tốc độ của pipeline triển khai, cộng bằng chứng kiểm thử thoát ra giúp phân biệt khả năng thay thế tin cậy khỏi sân khấu hồ sơ.</p>
 <p class="post-lead-heading"><strong>Điểm chính</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Khả năng phục hồi cloud DORA đang được thực thi.</strong> Điều 6 (khung quản trị rủi ro ICT), Điều 8 (sổ đăng ký thông tin + ITS), Điều 18 (báo cáo sự cố 4 giờ), Điều 26 (TLPT theo TIBER-EU), Điều 28-44 (chế độ CTPP) — tất cả có hiệu lực từ 17 tháng 1 năm 2025. Cách diễn đạt "chuẩn bị cho DORA" đã lỗi thời hai chu kỳ pháp lý.</li>
+  <li><strong>Khả năng phục hồi cloud DORA đang được thực thi.</strong> Điều 6 (khung quản trị rủi ro ICT), Điều 8 (sổ đăng ký thông tin + ITS), Điều 18 (báo cáo sự cố 4 giờ), Điều 26 (TLPT theo TIBER-EU), Điều 28-44 (chế độ CTPP): tất cả có hiệu lực từ 17 tháng 1 năm 2025. Cách diễn đạt "chuẩn bị cho DORA" đã lỗi thời hai chu kỳ pháp lý.</li>
   <li><strong>Chế độ chỉ định CTPP đang mở.</strong> AWS, Microsoft (Azure), Google (GCP) và Salesforce nằm bên trong hoặc sát chu vi chỉ định. Chỉ định trao cho các Cơ quan Giám sát Châu Âu quyền giám sát trực tiếp: yêu cầu thông tin, kiểm tra tại chỗ, khuyến nghị giám sát. Mức tập trung nhà cung cấp cloud nay là chỉ số giám sát có quy định.</li>
   <li><strong>Kỹ thuật nền tảng là sản phẩm của mô hình vận hành.</strong> Năm nguyên thuỷ runtime có tên: paved road trên Kubernetes, cổng nhà phát triển Backstage (hoặc tương đương), GitOps qua ArgoCD hoặc Flux, Open Policy Agent tại admission, OpenTelemetry đầu-cuối. Bằng chứng với tốc độ pipeline hơn hẳn tài liệu đóng gói tại thời điểm kiểm tra.</li>
-  <li><strong>Cloud chủ quyền là vấn đề kỹ thuật, không phải thương hiệu.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, các quan hệ đối tác cloud chủ quyền của Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud và các tuỳ chọn theo Gaia-X — mỗi lựa chọn giải quyết một chiều cụ thể của Schrems II + Điều 28 DORA + outsourcing EBA/GL/2019/02. Không có lời đáp chìa khoá trao tay.</li>
-  <li><strong>Bằng chứng thoát ra đã kiểm thử là yếu tố tạo khác biệt.</strong> Đoạn 81 và 113-117 của EBA/GL/2019/02 yêu cầu đánh giá khả năng thay thế và bằng chứng thực thi chiến lược thoát — không chỉ là một PDF kế hoạch thoát. Diễn tập bàn giấy hằng quý là không đủ; cơ quan giám sát kỳ vọng ít nhất một kiểm thử thoát đầu-cuối hằng năm cho mọi chức năng quan trọng hoặc trọng yếu.</li>
-  <li><strong>Số liệu RTO và RPO xuất phát từ danh mục CIF, không phải tiện lợi kỹ thuật.</strong> Mỗi chức năng quan trọng hoặc trọng yếu (CIF) nhận mục tiêu RTO / RPO theo bậc — điển hình 2h / 15 phút cho Bậc 1, 4h / 1h cho Bậc 2, 24h / 4h cho Bậc 3 — suy ra từ phân tích tác động kinh doanh của ngân hàng, không phải từ năng lực đội nền tảng có thể đáp ứng.</li>
+  <li><strong>Cloud chủ quyền là vấn đề kỹ thuật, không phải thương hiệu.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, các quan hệ đối tác cloud chủ quyền của Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud và các tuỳ chọn theo Gaia-X: mỗi lựa chọn giải quyết một chiều cụ thể của Schrems II + Điều 28 DORA + outsourcing EBA/GL/2019/02. Không có lời đáp chìa khoá trao tay.</li>
+  <li><strong>Bằng chứng thoát ra đã kiểm thử là yếu tố tạo khác biệt.</strong> Đoạn 81 và 113-117 của EBA/GL/2019/02 yêu cầu đánh giá khả năng thay thế và bằng chứng thực thi chiến lược thoát: không chỉ là một PDF kế hoạch thoát. Diễn tập bàn giấy hằng quý là không đủ; cơ quan giám sát kỳ vọng ít nhất một kiểm thử thoát đầu-cuối hằng năm cho mọi chức năng quan trọng hoặc trọng yếu.</li>
+  <li><strong>Số liệu RTO và RPO xuất phát từ danh mục CIF, không phải tiện lợi kỹ thuật.</strong> Mỗi chức năng quan trọng hoặc trọng yếu (CIF) nhận mục tiêu RTO / RPO theo bậc (điển hình 2h / 15 phút cho Bậc 1, 4h / 1h cho Bậc 2, 24h / 4h cho Bậc 3) suy ra từ phân tích tác động kinh doanh của ngân hàng, không phải từ năng lực đội nền tảng có thể đáp ứng.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Ngân hàng cloud-native năm 2026 đang ở giai đoạn kiểm toán DORA. [Quy định (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Đạo luật Phục hồi Vận hành Số") đã có hiệu lực từ 17 tháng 1 năm 2025. Chế độ chỉ định nhà cung cấp bên thứ ba quan trọng (CTPP) theo Điều 28-44 đang mở dần qua 2025-2026, với AWS, Microsoft (Azure), Google (GCP) và Salesforce nằm bên trong hoặc sát chu vi chỉ định. Các Cơ quan Giám sát Châu Âu (EBA, EIOPA, ESMA) đã công bố bản RTS và ITS cuối cùng về [Sổ đăng ký Thông tin ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS về Sổ đăng ký Thông tin") trong năm 2024. Đội Giám sát Ngân hàng của ECB có chương trình rõ ràng về sẵn sàng đối phó gián đoạn cloud và kiểm thử thâm nhập theo mối đe doạ trong [các ưu tiên giám sát 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Ưu tiên giám sát 2026-28"). Câu hỏi của tổ chức không phải có nên gắn chiến lược cloud với DORA hay không — điều đó đã được giải quyết — mà là các nguyên thuỷ kỹ thuật nền tảng của ngân hàng có sinh ra bằng chứng với tốc độ của pipeline triển khai hay vẫn nằm trong các PDF tổng hợp vào tuần trước kỳ kiểm tra.
+Ngân hàng cloud-native năm 2026 đang ở giai đoạn kiểm toán DORA. [Quy định (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Đạo luật Phục hồi Vận hành Số") đã có hiệu lực từ 17 tháng 1 năm 2025. Chế độ chỉ định nhà cung cấp bên thứ ba quan trọng (CTPP) theo Điều 28-44 đang mở dần qua 2025-2026, với AWS, Microsoft (Azure), Google (GCP) và Salesforce nằm bên trong hoặc sát chu vi chỉ định. Các Cơ quan Giám sát Châu Âu (EBA, EIOPA, ESMA) đã công bố bản RTS và ITS cuối cùng về [Sổ đăng ký Thông tin ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS về Sổ đăng ký Thông tin") trong năm 2024. Đội Giám sát Ngân hàng của ECB có chương trình rõ ràng về sẵn sàng đối phó gián đoạn cloud và kiểm thử thâm nhập theo mối đe doạ trong [các ưu tiên giám sát 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Ưu tiên giám sát 2026-28"). Câu hỏi của tổ chức không phải có nên gắn chiến lược cloud với DORA hay không, điều đó đã được giải quyết, mà là các nguyên thuỷ kỹ thuật nền tảng của ngân hàng có sinh ra bằng chứng với tốc độ của pipeline triển khai hay vẫn nằm trong các PDF tổng hợp vào tuần trước kỳ kiểm tra.
 
 ---
 
 > **Tóm tắt điều hành / Điểm chính**
 >
 > - **Khả năng phục hồi cloud DORA được thực thi từ 17 tháng 1 năm 2025.** Điều 6, 8, 18, 26 và 28-44 đều có hiệu lực. Phát hiện giám sát từ làn sóng kiểm tra đầu tiên đến trong Q4 2025. Cách diễn đạt "chuẩn bị" đã lỗi thời hai chu kỳ.
-> - **Chế độ chỉ định CTPP đang mở.** AWS, Microsoft, Google, Salesforce — bên trong hoặc sát. Chỉ định trao cho các ESA quyền giám sát trực tiếp gồm yêu cầu thông tin, kiểm tra tại chỗ và khuyến nghị giám sát.
+> - **Chế độ chỉ định CTPP đang mở.** AWS, Microsoft, Google, Salesforce: bên trong hoặc sát. Chỉ định trao cho các ESA quyền giám sát trực tiếp gồm yêu cầu thông tin, kiểm tra tại chỗ và khuyến nghị giám sát.
 > - **Kỹ thuật nền tảng là sản phẩm bàn giao.** Paved road Kubernetes (EKS / AKS / GKE / OpenShift), cổng nhà phát triển kiểu Backstage, GitOps (ArgoCD hoặc Flux), Open Policy Agent tại admission, OpenTelemetry đầu-cuối. Năm nguyên thuỷ có tên; thiếu bất kỳ thứ nào là một phát hiện.
-> - **Cloud chủ quyền là kỹ thuật, không phải thương hiệu.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — mỗi lựa chọn xử lý một chiều cụ thể của Schrems II + Điều 28 DORA; không có lời đáp chìa khoá trao tay.
+> - **Cloud chủ quyền là kỹ thuật, không phải thương hiệu.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: mỗi lựa chọn xử lý một chiều cụ thể của Schrems II + Điều 28 DORA; không có lời đáp chìa khoá trao tay.
 > - **Bằng chứng thoát đã kiểm thử là bắt buộc.** Đoạn 81 và 113-117 của EBA/GL/2019/02. Diễn tập bàn giấy hằng quý là không đủ; cơ quan giám sát kỳ vọng kiểm thử thoát đầu-cuối hằng năm cho mọi chức năng quan trọng hoặc trọng yếu.
 > - **RTO / RPO từ danh mục CIF.** Bậc 1: 2h / 15 phút. Bậc 2: 4h / 1h. Bậc 3: 24h / 4h. Suy ra từ phân tích tác động kinh doanh, không phải năng lực đội nền tảng.
 >
@@ -120,7 +120,7 @@ Ngân hàng cloud-native năm 2026 đang ở giai đoạn kiểm toán DORA. [Qu
 
 Ba lý do cách diễn đạt "chuẩn bị" sai vào năm 2026.
 
-**Thứ nhất, dòng thời gian.** DORA được ban hành tháng 12 năm 2022. Thời hạn áp dụng 24 tháng kết thúc ngày 17 tháng 1 năm 2025. RTS và ITS cuối cùng của các ESA — bao gồm ITS về Sổ đăng ký Thông tin dùng cho chỉ định CTPP — đã được công bố trong năm 2024. Làn sóng kiểm tra giám sát đầu tiên diễn ra trong 2025; phát hiện về tính đầy đủ của khung quản trị rủi ro ICT theo Điều 6 và đối soát sổ đăng ký theo Điều 8 đã đến trong Q4 2025 tại nhiều tổ chức cấp một.
+**Thứ nhất, dòng thời gian.** DORA được ban hành tháng 12 năm 2022. Thời hạn áp dụng 24 tháng kết thúc ngày 17 tháng 1 năm 2025. RTS và ITS cuối cùng của các ESA, bao gồm ITS về Sổ đăng ký Thông tin dùng cho chỉ định CTPP, đã được công bố trong năm 2024. Làn sóng kiểm tra giám sát đầu tiên diễn ra trong 2025; phát hiện về tính đầy đủ của khung quản trị rủi ro ICT theo Điều 6 và đối soát sổ đăng ký theo Điều 8 đã đến trong Q4 2025 tại nhiều tổ chức cấp một.
 
 **Thứ hai, chế độ chỉ định CTPP.** Điều 31 đặt tiêu chí chỉ định một nhà cung cấp bên thứ ba là quan trọng: tác động hệ thống nếu xảy ra sự cố, mức độ trọng yếu của dịch vụ, quy mô và độ phức tạp của dịch vụ, khả năng thay thế. Các ESA duy trì sổ đăng ký và công bố các quyết định chỉ định. AWS, Microsoft (Azure), Google (GCP) và Salesforce nằm bên trong hoặc sát chu vi chỉ định, tuỳ thị phần dịch vụ tài chính theo từng quốc gia thành viên. Chỉ định trao cho cơ quan giám sát chính (một trong các ESA, phân bổ theo nhà cung cấp) quyền giám sát trực tiếp: yêu cầu thông tin theo Điều 37, kiểm tra tại chỗ theo Điều 38, khuyến nghị theo Điều 35 và chế độ công bố công khai theo Điều 41. Các ngân hàng giám sát qua những CTPP đó chịu kỳ vọng giám sát tương ứng về cách quản lý sự phụ thuộc được chỉ định ấy.
 
@@ -144,11 +144,11 @@ Cách diễn đạt cho 2026 không phải "DORA đang đến"; mà là "Phát h
 | Tín hiệu | Ý nghĩa với Ngân hàng | Nguồn |
 |---|---|---|
 | **DORA được thực thi từ 17/1/2025** | Phát hiện giám sát làn sóng đầu đến trong Q4 2025; làn sóng hai dự kiến qua H2 2026 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Chỉ định CTPP mở dần qua 2025-2026** | AWS, Microsoft, Google, Salesforce bên trong hoặc sát chu vi; chỉ định trao cho các ESA quyền giám sát trực tiếp | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — Giám sát và Trông coi Trực tiếp DORA") |
+| **Chỉ định CTPP mở dần qua 2025-2026** | AWS, Microsoft, Google, Salesforce bên trong hoặc sát chu vi; chỉ định trao cho các ESA quyền giám sát trực tiếp | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: Giám sát và Trông coi Trực tiếp DORA") |
 | **Ưu tiên giám sát 2026-28 của ECB nêu rõ gián đoạn cloud** | Kịch bản giám sát mô phỏng kiểm tra khả năng hấp thụ sự cố kéo dài của CTPP đã chỉ định | [ECB Banking Supervision ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Ưu tiên giám sát 2026-28") |
 | **TIBER-EU gắn với Điều 26 DORA** | Phạm vi TLPT phủ chức năng quan trọng / trọng yếu, gồm cả dịch vụ chạy trên cloud | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Hướng dẫn outsourcing EBA (EBA/GL/2019/02) khớp với Điều 28 DORA** | Hiện diện thực chất (¶64), đánh giá khả năng thay thế (¶81), chiến lược thoát (¶113-117) — những đoạn cơ quan giám sát thực sự kiểm tra | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Hướng dẫn Outsourcing EBA") |
-| **Dự thảo EU Cloud Services Scheme (EUCS) đang tiến triển** | Chương trình chứng nhận cloud chủ quyền tương lai theo Đạo luật An ninh mạng EU; dự thảo do ENISA công bố | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Chương trình An ninh mạng cho Dịch vụ Cloud") |
+| **Hướng dẫn outsourcing EBA (EBA/GL/2019/02) khớp với Điều 28 DORA** | Hiện diện thực chất (¶64), đánh giá khả năng thay thế (¶81), chiến lược thoát (¶113-117): những đoạn cơ quan giám sát thực sự kiểm tra | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Hướng dẫn Outsourcing EBA") |
+| **Dự thảo EU Cloud Services Scheme (EUCS) đang tiến triển** | Chương trình chứng nhận cloud chủ quyền tương lai theo Đạo luật An ninh mạng EU; dự thảo do ENISA công bố | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Chương trình An ninh mạng cho Dịch vụ Cloud") |
 
 ## Kỹ thuật Nền tảng: Năm Nguyên thuỷ có Tên
 
@@ -156,15 +156,15 @@ Cách diễn đạt cho 2026 không phải "DORA đang đến"; mà là "Phát h
 
 ### 1. Paved Road dựa trên Kubernetes
 
-Mỗi CIF chạy trên một nền tảng Kubernetes có quản lý — EKS, AKS, GKE hoặc OpenShift trên một CTPP đã chỉ định, hoặc một giải pháp do nhà cung cấp quản lý. Đội nền tảng vận hành một mẫu cluster vàng duy nhất với độ lệch được kiểm soát: node từ một image gốc được ghi chép; cách ly theo namespace mỗi đội; profile pod-security-standards-restricted; network policy; tiêm service mesh (Istio hoặc Linkerd) cho xác thực và quan sát liên dịch vụ. Dịch vụ mới gia nhập paved road qua một quy trình onboarding mẫu sinh ra bản ghi sổ đăng ký Điều 8 như một sản phẩm triển khai.
+Mỗi CIF chạy trên một nền tảng Kubernetes có quản lý: EKS, AKS, GKE hoặc OpenShift trên một CTPP đã chỉ định, hoặc một giải pháp do nhà cung cấp quản lý. Đội nền tảng vận hành một mẫu cluster vàng duy nhất với độ lệch được kiểm soát: node từ một image gốc được ghi chép; cách ly theo namespace mỗi đội; profile pod-security-standards-restricted; network policy; tiêm service mesh (Istio hoặc Linkerd) cho xác thực và quan sát liên dịch vụ. Dịch vụ mới gia nhập paved road qua một quy trình onboarding mẫu sinh ra bản ghi sổ đăng ký Điều 8 như một sản phẩm triển khai.
 
 ### 2. Cổng Nhà phát triển kiểu Backstage
 
-Một cổng nhà phát triển trung tâm — [Backstage ⧉](https://backstage.io/ "Cổng nhà phát triển Backstage") mã nguồn mở của Spotify là bản tham chiếu, với nhiều giải pháp thay thế cấp doanh nghiệp — cung cấp hệ thống ghi nhận về cái gì chạy ở đâu. Catalogue liệt kê mọi dịch vụ, chủ sở hữu, phụ thuộc, phân loại mức trọng yếu, runbook, lịch trực. Cổng khớp với sổ đăng ký Điều 8: mỗi mục catalogue ánh xạ về một bản ghi đăng ký; mục thiếu tham chiếu đăng ký kích hoạt lỗi CI; bản ghi đăng ký không xuất hiện trong catalogue kích hoạt cảnh báo đón đầu giám sát.
+Một cổng nhà phát triển trung tâm: [Backstage ⧉](https://backstage.io/ "Cổng nhà phát triển Backstage") mã nguồn mở của Spotify là bản tham chiếu, với nhiều giải pháp thay thế cấp doanh nghiệp: cung cấp hệ thống ghi nhận về cái gì chạy ở đâu. Catalogue liệt kê mọi dịch vụ, chủ sở hữu, phụ thuộc, phân loại mức trọng yếu, runbook, lịch trực. Cổng khớp với sổ đăng ký Điều 8: mỗi mục catalogue ánh xạ về một bản ghi đăng ký; mục thiếu tham chiếu đăng ký kích hoạt lỗi CI; bản ghi đăng ký không xuất hiện trong catalogue kích hoạt cảnh báo đón đầu giám sát.
 
 ### 3. Triển khai GitOps qua ArgoCD hoặc Flux
 
-Triển khai sản xuất chạy qua một controller GitOps — ArgoCD hoặc Flux là chuẩn sản xuất trong 2026 — để hoà giải trạng thái khai báo có phiên bản Git với cluster đang chạy. `kubectl apply` thủ công bị vô hiệu; con đường duy nhất tới sản xuất là một pull request đã merge. Kho Git là nhật ký kiểm toán; cơ quan giám sát hỏi "cho tôi xem cấu hình dịch vụ X tại ngày Y" nhận về một Git tag, không phải ảnh chụp màn hình.
+Triển khai sản xuất chạy qua một controller GitOps, ArgoCD hoặc Flux là chuẩn sản xuất trong 2026, để hoà giải trạng thái khai báo có phiên bản Git với cluster đang chạy. `kubectl apply` thủ công bị vô hiệu; con đường duy nhất tới sản xuất là một pull request đã merge. Kho Git là nhật ký kiểm toán; cơ quan giám sát hỏi "cho tôi xem cấu hình dịch vụ X tại ngày Y" nhận về một Git tag, không phải ảnh chụp màn hình.
 
 ### 4. Open Policy Agent tại Admission
 
@@ -172,7 +172,7 @@ Open Policy Agent (OPA) đặt trong chuỗi admission của cluster để thự
 
 ### 5. OpenTelemetry Đầu-Cuối
 
-Mỗi dịch vụ phát ra trace, metric và log OpenTelemetry. Đội nền tảng vận hành một pipeline quan sát tập trung — thường là Tempo hoặc Jaeger cho trace, Prometheus cho metric, Loki hoặc OpenSearch cho log — để hiện rõ tình trạng CIF đầu-cuối, bản đồ phụ thuộc và đầu vào phân loại sự cố. Cửa sổ phân loại 4 giờ theo Điều 18 bắt đầu khi phát hiện; pipeline OTel rút ngắn con đường từ phát hiện đến phân loại còn một truy vấn, không phải một cuộc họp triage.
+Mỗi dịch vụ phát ra trace, metric và log OpenTelemetry. Đội nền tảng vận hành một pipeline quan sát tập trung (thường là Tempo hoặc Jaeger cho trace, Prometheus cho metric, Loki hoặc OpenSearch cho log) để hiện rõ tình trạng CIF đầu-cuối, bản đồ phụ thuộc và đầu vào phân loại sự cố. Cửa sổ phân loại 4 giờ theo Điều 18 bắt đầu khi phát hiện; pipeline OTel rút ngắn con đường từ phát hiện đến phân loại còn một truy vấn, không phải một cuộc họp triage.
 
 ## Cloud Chủ quyền là Kỹ thuật, Không phải Thương hiệu
 
@@ -217,21 +217,21 @@ Mỗi chức năng quan trọng hoặc trọng yếu ánh xạ về một phân 
 | **Bậc 3 (trọng yếu)** | Báo cáo và gửi báo cáo pháp lý, cơ sở tri thức hướng khách hàng, nền tảng cộng tác nội bộ | 24 giờ | 4 giờ |
 | **Bậc 4 (không quan trọng)** | Hệ thống nhân sự nội bộ, công cụ tiếp thị, báo cáo không hướng khách hàng | 72 giờ | 24 giờ |
 
-Các số này mang tính minh hoạ — BIA của tổ chức sinh ra số riêng. Sản phẩm bàn giao của kỹ thuật nền tảng là khả năng đã được kiểm thử hồi quy để đáp ứng các mục tiêu suy ra từ BIA, chứng thực qua kiểm thử DR tự động theo dịch vụ và xác nhận qua kiểm thử thực thi thoát hằng năm cho các CIF phụ thuộc CTPP.
+Các số này mang tính minh hoạ: BIA của tổ chức sinh ra số riêng. Sản phẩm bàn giao của kỹ thuật nền tảng là khả năng đã được kiểm thử hồi quy để đáp ứng các mục tiêu suy ra từ BIA, chứng thực qua kiểm thử DR tự động theo dịch vụ và xác nhận qua kiểm thử thực thi thoát hằng năm cho các CIF phụ thuộc CTPP.
 
 ## Điều này có nghĩa gì theo Loại Ngân hàng
 
 ### Ngân hàng Quan trọng Có Hệ thống Toàn cầu
 
-Bài toán khó là quy mô qua các mảng kinh doanh: hàng nghìn dịch vụ, hàng trăm CIF, nhiều phơi nhiễm CTPP đã chỉ định trên các sản phẩm, khu vực pháp lý và hồ sơ phục hồi. Khoản đầu tư là năng lực kỹ thuật nền tảng trung tâm — paved road Kubernetes, cổng Backstage, GitOps, OPA, OTel — sinh ra việc đối soát sổ đăng ký Điều 8, bản đồ tập trung CTPP và năng lực thực thi thoát theo từng CIF mà không cần xây dựng riêng cho từng mảng kinh doanh.
+Bài toán khó là quy mô qua các mảng kinh doanh: hàng nghìn dịch vụ, hàng trăm CIF, nhiều phơi nhiễm CTPP đã chỉ định trên các sản phẩm, khu vực pháp lý và hồ sơ phục hồi. Khoản đầu tư là năng lực kỹ thuật nền tảng trung tâm (paved road Kubernetes, cổng Backstage, GitOps, OPA, OTel) sinh ra việc đối soát sổ đăng ký Điều 8, bản đồ tập trung CTPP và năng lực thực thi thoát theo từng CIF mà không cần xây dựng riêng cho từng mảng kinh doanh.
 
 ### Ngân hàng Đa năng và Cỡ vừa
 
-Khoản đầu tư kỹ thuật nền tảng được biện minh ở bậc này nhưng phạm vi bị ràng buộc: chọn hai hoặc ba CIF có độ trọng yếu cao nhất, dựng mẫu paved road quanh chúng, chấp nhận phần legacy tiếp tục dưới các kiểm soát hiện hành trong trung hạn. Định vị giám sát quan trọng hơn bề rộng nền tảng — chứng minh được tính toàn vẹn sổ đăng ký Điều 8 DORA và thoát đã kiểm thử cho ba CIF hàng đầu là phủ được mối lo chính của cơ quan giám sát.
+Khoản đầu tư kỹ thuật nền tảng được biện minh ở bậc này nhưng phạm vi bị ràng buộc: chọn hai hoặc ba CIF có độ trọng yếu cao nhất, dựng mẫu paved road quanh chúng, chấp nhận phần legacy tiếp tục dưới các kiểm soát hiện hành trong trung hạn. Định vị giám sát quan trọng hơn bề rộng nền tảng: chứng minh được tính toàn vẹn sổ đăng ký Điều 8 DORA và thoát đã kiểm thử cho ba CIF hàng đầu là phủ được mối lo chính của cơ quan giám sát.
 
 ### Ngân hàng Khu vực và Nhỏ hơn
 
-Lựa chọn nhà cung cấp hơn là tự xây. Chọn một nhà cung cấp nền tảng ngân hàng có kiến trúc Kubernetes-native được ghi chép, tích hợp sổ đăng ký Điều 8 sẵn có, cam kết nội dung hợp đồng Điều 28 DORA rõ ràng. Năng lực kỹ thuật nội bộ nằm ở cấu hình, giám sát và ứng phó sự cố — không phải xây nền tảng.
+Lựa chọn nhà cung cấp hơn là tự xây. Chọn một nhà cung cấp nền tảng ngân hàng có kiến trúc Kubernetes-native được ghi chép, tích hợp sổ đăng ký Điều 8 sẵn có, cam kết nội dung hợp đồng Điều 28 DORA rõ ràng. Năng lực kỹ thuật nội bộ nằm ở cấu hình, giám sát và ứng phó sự cố: không phải xây nền tảng.
 
 ### Fintech, PSP và Nhà cung cấp SaaS Phục vụ Ngân hàng
 
@@ -239,7 +239,7 @@ Câu hỏi sản phẩm cho nhà cung cấp bán vào ngân hàng EU năm 2026 l
 
 ## Kết luận
 
-Khả năng phục hồi cloud DORA đang ở giai đoạn kiểm toán. Các quyết định kỹ thuật nền tảng đưa ra trong 2024-2025 là điều chu kỳ giám sát 2026 soi xét. Các tổ chức trông đáng tin cậy với ECB và EBA trong 2026-2028 là những bên đang vận hành paved road Kubernetes với cổng kiểu Backstage và triển khai GitOps dưới admission của Open Policy Agent với OpenTelemetry đầu-cuối — sinh ra bằng chứng đăng ký Điều 8 như một sản phẩm triển khai và bằng chứng thực thi thoát đã kiểm thử như một chu kỳ hằng năm, không phải lời đáp cho một yêu cầu giám sát.
+Khả năng phục hồi cloud DORA đang ở giai đoạn kiểm toán. Các quyết định kỹ thuật nền tảng đưa ra trong 2024-2025 là điều chu kỳ giám sát 2026 soi xét. Các tổ chức trông đáng tin cậy với ECB và EBA trong 2026-2028 là những bên đang vận hành paved road Kubernetes với cổng kiểu Backstage và triển khai GitOps dưới admission của Open Policy Agent với OpenTelemetry đầu-cuối: sinh ra bằng chứng đăng ký Điều 8 như một sản phẩm triển khai và bằng chứng thực thi thoát đã kiểm thử như một chu kỳ hằng năm, không phải lời đáp cho một yêu cầu giám sát.
 
 Các tổ chức không thực hiện những khoản đầu tư đó sẽ phát hiện liệu đội tuân thủ tuyến hai có hấp thụ nổi vòng phát hiện giám sát đầu tiên trước khi vòng thứ hai đến hay không.
 
@@ -265,13 +265,13 @@ Năm nguyên thuỷ kỹ thuật nền tảng khớp với nhau: paved road Kube
 
 **Thực thi thoát cần được kiểm thử bao lâu một lần?**
 
-Kiểm thử thực thi thoát đầu-cuối hằng năm cho mỗi CIF phụ thuộc một CTPP đã chỉ định. Diễn tập bàn giấy và rà soát tài liệu là không đủ. Bài kiểm thử phải sinh ra thời gian khôi phục, bằng chứng khả chuyển dữ liệu, tương đương chức năng và bằng chứng chi phí — đo lường theo mục tiêu RTO và RPO suy ra từ BIA.
+Kiểm thử thực thi thoát đầu-cuối hằng năm cho mỗi CIF phụ thuộc một CTPP đã chỉ định. Diễn tập bàn giấy và rà soát tài liệu là không đủ. Bài kiểm thử phải sinh ra thời gian khôi phục, bằng chứng khả chuyển dữ liệu, tương đương chức năng và bằng chứng chi phí: đo lường theo mục tiêu RTO và RPO suy ra từ BIA.
 
 ## Tài liệu Tham khảo
 
-- Liên minh Châu Âu, (2022). [Quy định (EU) 2022/2554 — Đạo luật Phục hồi Vận hành Số (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- Cơ quan Ngân hàng Châu Âu, (2019). [EBA/GL/2019/02 — Hướng dẫn về thoả thuận thuê ngoài ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Hướng dẫn Outsourcing EBA").
-- Cơ quan Ngân hàng Châu Âu, (2026). [Đạo luật Phục hồi Vận hành Số ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — Giám sát và Trông coi Trực tiếp DORA").
+- Liên minh Châu Âu, (2022). [Quy định (EU) 2022/2554: Đạo luật Phục hồi Vận hành Số (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- Cơ quan Ngân hàng Châu Âu, (2019). [EBA/GL/2019/02: Hướng dẫn về thoả thuận thuê ngoài ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Hướng dẫn Outsourcing EBA").
+- Cơ quan Ngân hàng Châu Âu, (2026). [Đạo luật Phục hồi Vận hành Số ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: Giám sát và Trông coi Trực tiếp DORA").
 - Các Cơ quan Giám sát Châu Âu, (2024). [Báo cáo Cuối cùng về ITS Sổ đăng ký Thông tin theo DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Ưu tiên giám sát 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Ưu tiên ECB 2026-28").
 - Ngân hàng Trung ương Châu Âu, (2024). [Khung TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

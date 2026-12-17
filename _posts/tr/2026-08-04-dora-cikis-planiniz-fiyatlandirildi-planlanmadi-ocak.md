@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # DORA çıkış planınız fiyatlandırıldı, planlanmadı. Ocak ayında fiyat ortadan kalkıyor.
 
-**Beş ay içinde bulut çıkışını düşünülemez kılan fatura yasayla sıfırlanıyor ve üçüncü taraf risk yönetimindeki en dayanıklı bahane de onunla birlikte gidiyor.** DORA, uygulanmaya başladığından beri kritik veya önemli işlevleri destekleyen BİT hizmetleri için çıkış stratejileri şart koşuyor. Bankaların çoğu bunları yazdı. Çok daha azı maliyetlendirdi, daha da azı prova etti; çünkü “ayrılmak ne gerektirir?” sorusunun dürüst yanıtı, kimsenin bir maliyet komitesinin önüne koymak istemediği bir veri çıkışı faturası içeriyordu. **12 Ocak 2027** tarihinden itibaren AB Veri Yasası, veri çıkışı dahil olmak üzere sağlayıcı değiştirme ücretlerini tümüyle kaldırıyor. Bu, göçü kolaylaştırmıyor. Kimsenin gerçekten öyle olup olmadığını sınamasına gerek kalmadan aşılmaz diye tanımlanabilen tek engeli ortadan kaldırıyor — ticari bariyer gidince geriye, bir denetim otoritesinin yanıtını görmeye hakkı olan bir mühendislik sorusu kalıyor.
+**Beş ay içinde bulut çıkışını düşünülemez kılan fatura yasayla sıfırlanıyor ve üçüncü taraf risk yönetimindeki en dayanıklı bahane de onunla birlikte gidiyor.** DORA, uygulanmaya başladığından beri kritik veya önemli işlevleri destekleyen BİT hizmetleri için çıkış stratejileri şart koşuyor. Bankaların çoğu bunları yazdı. Çok daha azı maliyetlendirdi, daha da azı prova etti; çünkü “ayrılmak ne gerektirir?” sorusunun dürüst yanıtı, kimsenin bir maliyet komitesinin önüne koymak istemediği bir veri çıkışı faturası içeriyordu. **12 Ocak 2027** tarihinden itibaren AB Veri Yasası, veri çıkışı dahil olmak üzere sağlayıcı değiştirme ücretlerini tümüyle kaldırıyor. Bu, göçü kolaylaştırmıyor. Kimsenin gerçekten öyle olup olmadığını sınamasına gerek kalmadan aşılmaz diye tanımlanabilen tek engeli ortadan kaldırıyor: ticari bariyer gidince geriye, bir denetim otoritesinin yanıtını görmeye hakkı olan bir mühendislik sorusu kalıyor.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Ücretsiz olmak kolay olmakla aynı şey değil.</strong> Veri Yasası ücreti kaldırıyor, yeniden mimariyi değil. Yönetilen hizmet bağımlılıkları, aktarım ücretsizleşti diye taşınabilir hâle gelmiyor.</li>
   <li><strong>Isıran ifade “yeterince test edilmiş”.</strong> DORA yazılı değil test edilmiş çıkış planları istedi ve bu boşluğun ticari bahanesi bilinen bir tarihte geri çekiliyor.</li>
   <li><strong>Yakın vadeli iş sözleşmelerde.</strong> Var olmayacak bir ücretlendirme rejimi etrafında kaleme alınmış hükümlerin yenileme döngüsünden sonra değil önce yeniden yazılması gerekiyor.</li>
-  <li><strong>Rahatsız edici soru yoğunlaşma.</strong> Çıkış artık ucuzsa ve hâlâ inandırıcı değilse, sebep mimaridir — ki denetim otoritelerinin sorduğu tam olarak budur.</li>
+  <li><strong>Rahatsız edici soru yoğunlaşma.</strong> Çıkış artık ucuzsa ve hâlâ inandırıcı değilse, sebep mimaridir: ki denetim otoritelerinin sorduğu tam olarak budur.</li>
 </ul>
 <p class="post-lead-related"><strong>İlgili okumalar:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA sizi NIS2'den kurtardı. CRA'dan kurtarmayacak.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Kırmızı takım denetlenen bir tedarik zincirine dönüştü: DORA'nın TLPT rejimi gerçekte ne istiyor</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Bir yön değil, bir tarih.** Değiştirme ücretleri 12 Ocak 2027'de sona eriyor. Sağlayıcı değiştirme ve bu konuda teknik yardım alma yasal hakkı 12 Eylül 2025'ten beri yürürlükte.
 > - **Geri çekilen bahane, zorluk değil.** Veri çıkışı fiyatlandırması çıkış planlarının teoride kalmasının tek nedeni hiç olmadı. Kimseyi bir mimari sorunu kabul etmeye zorlamayan nedendi.
 > - **DORA zaten bir belgeden fazlasını istiyordu.** Madde 28(8) kapsamlı, belgelenmiş ve yeterince test edilmiş, düzenli olarak gözden geçirilen çıkış stratejileri şart koşuyor.
-> - **Denetim sorusu biçim değiştiriyor.** “Çıkış planınız var mı?” değil, “kısıtın maliyet olduğunu söylemiştiniz — ortadan kalktı, o hâlde provayı gösterin.”
+> - **Denetim sorusu biçim değiştiriyor.** “Çıkış planınız var mı?” değil, “kısıtın maliyet olduğunu söylemiştiniz: ortadan kalktı, o hâlde provayı gösterin.”
 
 ## 12 Ocak 2027'de gerçekte ne değişiyor
 
@@ -117,7 +117,7 @@ Veri Yasası, (AB) 2023/2854 sayılı Tüzük'tür. Sağlayıcı değiştirmeye 
 
 Yasa yürürlüğe girdiğinden beri bir geçiş rejimi sağlayıcıların tahsil edebileceklerine tavan koydu. Bu pencerede değiştirme ve veri çıkışı ücretleri, sağlayıcının fiilen katlandığı ve ilgili değiştirme süreciyle doğrudan bağlantılı maliyetleri aşamıyordu. Kâr payı yok, stratejik fiyatlandırma yok.
 
-**12 Ocak 2027** tarihinden itibaren, 29. maddedeki kademeli kaldırma hükmü uyarınca değiştirme ücretleri tümüyle yasaklanıyor. Buna veri çıkışı ücretleri de dahil — çıkış modellemesini engelleyici göstermekte en büyük payı olan gigabayt başına aktarım fiyatlandırması.
+**12 Ocak 2027** tarihinden itibaren, 29. maddedeki kademeli kaldırma hükmü uyarınca değiştirme ücretleri tümüyle yasaklanıyor. Buna veri çıkışı ücretleri de dahil: çıkış modellemesini engelleyici göstermekte en büyük payı olan gigabayt başına aktarım fiyatlandırması.
 
 Üç sonuç hemen ortaya çıkıyor ve bunlardan yalnızca biri parayla ilgili.
 
@@ -141,11 +141,11 @@ Bunun altında asıl işi üç daha çetin kısıt yapıyordu ve hiçbiri Veri Y
 
 | Çıkışın önündeki engel | 12 Ocak 2027'de kalkıyor mu? |
 |---|---|
-| Veri çıkışı ve değiştirme ücretleri | **Evet** — tümüyle yasak |
-| Bu ücretler üzerine kurulu sözleşme hükümleri | Hayır — yeniden müzakere gerekiyor |
-| Yönetilen hizmet bağlaşımı | Hayır — aktarım değil, yeniden mimari |
+| Veri çıkışı ve değiştirme ücretleri | **Evet**: tümüyle yasak |
+| Bu ücretler üzerine kurulu sözleşme hükümleri | Hayır: yeniden müzakere gerekiyor |
+| Yönetilen hizmet bağlaşımı | Hayır: aktarım değil, yeniden mimari |
 | Analitik ortamdaki veri çekimi | Hayır |
-| Prova edilmiş bir geçişin yokluğu | Hayır — asıl iş budur |
+| Prova edilmiş bir geçişin yokluğu | Hayır: asıl iş budur |
 
 Asıl mesele sağdaki sütun. Tek bir satır değişiyor ve o satır diğerlerinin hepsinin yerine geçiyordu.
 
@@ -153,7 +153,7 @@ Asıl mesele sağdaki sütun. Tek bir satır değişiyor ve o satır diğerlerin
 
 Burada açığa çıkan yükümlülük yeni değil ve genellikle muamele gördüğünden daha talepkâr.
 
-Madde 28(8), finansal kuruluşların kritik veya önemli işlevleri destekleyen BİT hizmetleri için çıkış stratejileri oluşturmasını şart koşuyor. Bu stratejilerin sağlayıcının iflasını, hizmet kalitesindeki bozulmayı, yetersiz tedarikten doğan iş kesintisini ve hizmetin sürekli sunumuna yönelik önemli riskleri hesaba katması gerekiyor. Planlar kapsamlı, belgelenmiş ve — önemli olan ifade — **yeterince test edilmiş ve düzenli olarak gözden geçirilmiş** olmalı.
+Madde 28(8), finansal kuruluşların kritik veya önemli işlevleri destekleyen BİT hizmetleri için çıkış stratejileri oluşturmasını şart koşuyor. Bu stratejilerin sağlayıcının iflasını, hizmet kalitesindeki bozulmayı, yetersiz tedarikten doğan iş kesintisini ve hizmetin sürekli sunumuna yönelik önemli riskleri hesaba katması gerekiyor. Planlar kapsamlı, belgelenmiş ve, önemli olan ifade, **yeterince test edilmiş ve düzenli olarak gözden geçirilmiş** olmalı.
 
 “Yeterince test edilmiş” her zaman zor hüküm oldu. Bir göçü anlatan belge, o göçün kabul edilebilir bir süre içinde mümkün olduğunun kanıtı değildir. Denetim beklentisi yetkinliğe bakar, belgeye değil.
 
@@ -182,7 +182,7 @@ Bu, doğal bir son tarihi olan ayrık bir iş doğuruyor: etkilenen sözleşmele
 
 Adını koymaya değer rahatsız edici bir olasılık var; çünkü ocak tarihi onu açığa çıkmaya zorlayacak.
 
-Sağlayıcı değiştirmek ücretsizse ve çıkış hâlâ inandırıcı değilse, bağlayıcı kısıt hiçbir zaman maliyet olmamıştır. Bağlayıcı kısıt yoğunlaşmaydı — pratikte terk edilemeyen bir sağlayıcının üzerinde duran kritik bir işlev; ki DORA'nın üçüncü taraf rejiminin açığa çıkarmak için var olduğu durum tam olarak budur ve kritik BİT üçüncü taraf sağlayıcılarının belirlenip gözetime alınmasının nedeni de budur.
+Sağlayıcı değiştirmek ücretsizse ve çıkış hâlâ inandırıcı değilse, bağlayıcı kısıt hiçbir zaman maliyet olmamıştır. Bağlayıcı kısıt yoğunlaşmaydı: pratikte terk edilemeyen bir sağlayıcının üzerinde duran kritik bir işlev; ki DORA'nın üçüncü taraf rejiminin açığa çıkarmak için var olduğu durum tam olarak budur ve kritik BİT üçüncü taraf sağlayıcılarının belirlenip gözetime alınmasının nedeni de budur.
 
 Bu, iş yüklerini geri taşımak için bir argüman değil. Bulut, bankaların çalıştırdığı işlerin çoğu için doğru yanıt olmayı sürdürüyor ve kötü yürütülmüş bir çıkış, iyi yönetilen bir bağımlılıktan daha kötüdür. Bu, iki durumdan hangisinde olduğunuzu bilmek ve bunu gösterebilmek için bir argümandır. “Bu hizmetin kısmi çıkışını test ettik, on bir hafta sürdü, bozulanlar şunlar” diyebilen kuruluş, kırk sayfalık bir belge ve bir tahmin üreten kuruluştan esasen farklı bir denetim konuşmasının içindedir.
 
@@ -192,13 +192,13 @@ Düzenleme bahaneyi kaldırdı. Sorunu kaldırmadı ve zaten kaldıracak da değ
 
 Beş hamle ve ilki bir sözleşme incelemesi değil.
 
-1. **Bir kritik veya önemli işlev seçin ve çıkışı dürüstçe maliyetlendirin — şimdi, eski fiyatlarla.** Veri çıkışının hâlâ bir fiyatı varken bu sayıyı istersiniz; çünkü isteksizliğinizin ne kadarının gerçekten mali olduğunu söyler. Yanıt sıklıkla şudur: herkesin varsaydığından azı.
+1. **Bir kritik veya önemli işlev seçin ve çıkışı dürüstçe maliyetlendirin: şimdi, eski fiyatlarla.** Veri çıkışının hâlâ bir fiyatı varken bu sayıyı istersiniz; çünkü isteksizliğinizin ne kadarının gerçekten mali olduğunu söyler. Yanıt sıklıkla şudur: herkesin varsaydığından azı.
 2. **Kısmi bir çıkış prova edin.** Tüm ortamı değil. Tek bir hizmet, tek bir bağımlılık, ikinci bir sağlayıcıya veya kendi altyapınıza tek bir geri yükleme; kronometre çalışırken. Çıktı bir süre ve bir kusur listesidir; “yeterince test edilmiş” tam da bunu istiyor.
 3. **Ocak ayında ölecek hükümlerin envanterini çıkarın.** Değiştirme ücretleri, veri çıkışı fiyatlandırması, bunlara göre ayarlanmış yardım yükümlülükleri. Uygulanamaz maddeleri atalet nedeniyle yürürlükte bırakmak yerine düzeltmeleri yenileme döngüsüne ekleyin.
 4. **İş yükü bazında aktarımı yeniden yazmadan ayırın.** İki sütun. Ücretsiz veri çıkışıyla neler taşınabilir ve neler yeniden inşa edilmek zorunda kalır. İkinci sütun gerçek çıkış ufkunuzdur ve yönetim kuruluna hiç verilmemiş sayı odur.
 5. **Testler arasında yetkinliğe bir sahip atayın.** Çıkış hazırlığı, gözden geçirme tarihi olan bir belge değil, mevcut mimarinin bir özelliğidir. Adı konmuş bir sahibi yoksa, yönetilen bir bağımlılık ekleyen her sprintle sessizce bozulur.
 
-Düzenleyici rahatlama genellikle kaldırılan bir şey olarak gelir. Bu, bir argümanın yerine geçen bir sayıyı kaldırıyor. 2027'de en kötü görünecek kuruluşlar hâlâ tek sağlayıcıda olanlar değil — çoğu öyle olacak. İki yıl boyunca denetim otoritelerine engelin maliyet olduğunu anlatan ve ocak ayında öyle olmadığında söyleyecek sözü kalmayanlar.
+Düzenleyici rahatlama genellikle kaldırılan bir şey olarak gelir. Bu, bir argümanın yerine geçen bir sayıyı kaldırıyor. 2027'de en kötü görünecek kuruluşlar hâlâ tek sağlayıcıda olanlar değil: çoğu öyle olacak. İki yıl boyunca denetim otoritelerine engelin maliyet olduğunu anlatan ve ocak ayında öyle olmadığında söyleyecek sözü kalmayanlar.
 
 ## Sıkça Sorulan Sorular
 

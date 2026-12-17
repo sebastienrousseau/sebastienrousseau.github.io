@@ -3,8 +3,8 @@
 
 """Fallback paths in the /playlists/ localizer.
 
-The happy path — 34 complete catalogues swapped into 34 forked English
-shells — is exercised end-to-end by the build and by
+The happy path: 34 complete catalogues swapped into 34 forked English
+shells: is exercised end-to-end by the build and by
 ``tests/validation/test_i18n_playlists.py``. What that leaves untested is
 everything the module does when the world is *not* in its expected state,
 which is exactly the code you want working when a copy change lands:
@@ -15,7 +15,7 @@ which is exactly the code you want working when a copy change lands:
   reported, so a reworded English string surfaces as a build warning
   instead of silently leaving that string in English on 34 trees;
 * an anchor already swapped by an earlier, broader pass must *not* be
-  reported — the featured playlist also appears as a card, so its iframe
+  reported: the featured playlist also appears as a card, so its iframe
   title is legitimately replaced twice.
 """
 
@@ -75,7 +75,7 @@ def test_an_empty_translation_leaves_the_english_alone() -> None:
 
 
 def test_an_identical_translation_is_a_no_op() -> None:
-    """Genre names stay in English in most languages — not a gap."""
+    """Genre names stay in English in most languages: not a gap."""
     sw = _Swapper('<span class="pl-genre">Deep house</span>')
     sw.swap("Deep house", "Deep house")
     assert sw.html == '<span class="pl-genre">Deep house</span>'
@@ -105,7 +105,7 @@ def test_unmatched_anchors_are_reported_as_a_build_warning(monkeypatch, capsys) 
     )
     # The EN shell must exist for the renderer to get as far as the hook.
     if not (st.PUBLIC / "playlists" / "index.html").is_file():
-        pytest.skip("public/playlists/ not built — run ./build.sh first")
+        pytest.skip("public/playlists/ not built: run ./build.sh first")
     _pages.render_static_translation("playlists")
     out = capsys.readouterr().out
     assert "playlists[fr]" in out

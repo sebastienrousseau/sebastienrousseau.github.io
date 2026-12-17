@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Architecturale geometrie onder gestructureerd licht — symboliseert de rol van HTML Generator als een compile-gated Markdown-naar-HTML-pipeline voor toegankelijke, SEO-gereed en sandbox-beveiligde publicatie-infrastructuur"
+banner_alt: "Architecturale geometrie onder gestructureerd licht: symboliseert de rol van HTML Generator als een compile-gated Markdown-naar-HTML-pipeline voor toegankelijke, SEO-gereed en sandbox-beveiligde publicatie-infrastructuur"
 banner_height: "742"
 banner_width: "1200"
 banner: "https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "HTML Generator is een pure-Rust bibliotheek die Markdown omzet naar WCAG-conforme, SEO-gereed, JSON-LD-verrijkte HTML — toegankelijkheid als code, MathML- en Mermaid-ondersteuning, en WebAssembly-sandbox voor veilige enterprise-publicatie."
+description: "HTML Generator is een pure-Rust bibliotheek die Markdown omzet naar WCAG-conforme, SEO-gereed, JSON-LD-verrijkte HTML: toegankelijkheid als code, MathML- en Mermaid-ondersteuning, en WebAssembly-sandbox voor veilige enterprise-publicatie."
 format-detection: "telephone=no"
 hreflang: "nl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-s
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "HTML Generator is een pure-Rust bibliotheek die Markdown omzet naar WCAG-conforme, SEO-gereed, JSON-LD-verrijkte HTML — toegankelijkheid als code, MathML- en Mermaid-ondersteuning, en WebAssembly-sandbox voor veilige enterprise-publicatie."
+item_description: "HTML Generator is een pure-Rust bibliotheek die Markdown omzet naar WCAG-conforme, SEO-gereed, JSON-LD-verrijkte HTML: toegankelijkheid als code, MathML- en Mermaid-ondersteuning, en WebAssembly-sandbox voor veilige enterprise-publicatie."
 item_guid: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "HTML Generator is een pure-Rust bibliotheek die Markdown omzet naar WCAG-conforme, SEO-gereed, JSON-LD-verrijkte HTML — toegankelijkheid als code, MathML- en Mermaid-ondersteuning, en WebAssembly-sandbox voor veilige enterprise-publicatie."
+twitter_description: "HTML Generator is een pure-Rust bibliotheek die Markdown omzet naar WCAG-conforme, SEO-gereed, JSON-LD-verrijkte HTML: toegankelijkheid als code, MathML- en Mermaid-ondersteuning, en WebAssembly-sandbox voor veilige enterprise-publicatie."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo van Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator is een pure-Rust Markdown-naar-HTML-compiler die WCAG 2.1 AA afdwingt tijdens het bouwen, schema-conforme JSON-LD injecteert, MathML en Mermaid SVG native rendert en het parseren isoleert binnen een WebAssembly-sandbox — waarmee publicatie een compile-gated controlevlak wordt voor toegankelijkheid, SEO en ICT-beveiliging.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> HTML Generator is een pure-Rust Markdown-naar-HTML-compiler die WCAG 2.1 AA afdwingt tijdens het bouwen, schema-conforme JSON-LD injecteert, MathML en Mermaid SVG native rendert en het parseren isoleert binnen een WebAssembly-sandbox: waarmee publicatie een compile-gated controlevlak wordt voor toegankelijkheid, SEO en ICT-beveiliging.</p>
 <p class="post-lead-heading"><strong>Kernpunten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Kort antwoord.</strong> Wat is HTML Generator in één zin?</li>
@@ -115,22 +115,22 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-In 2026 wordt webcontent in even grote mate verwerkt door AI-zoekcrawlers, LLM-aangedreven zoekmachines en Retrieval-Augmented Generation (RAG)-pipelines als door menselijke lezers. Platte of misvormde HTML verstoort machine-vindbaarheid, terwijl het niet naleven van strikte mondiale regelgeving zoals de [Europese Toegankelijkheidsrichtlijn (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) en [US ADA Title III](https://www.ada.gov/topics/title-iii/) inmiddels een ondubbelzinnige civielrechtelijke aansprakelijkheid vormt. [HTML Generator](https://github.com/sebastienrousseau/html-generator) is een hoogwaardige Rust-bibliotheek die is ontworpen om deze tekortkomingen te verhelpen — op compiler-niveau, niet via patches na implementatie.
+In 2026 wordt webcontent in even grote mate verwerkt door AI-zoekcrawlers, LLM-aangedreven zoekmachines en Retrieval-Augmented Generation (RAG)-pipelines als door menselijke lezers. Platte of misvormde HTML verstoort machine-vindbaarheid, terwijl het niet naleven van strikte mondiale regelgeving zoals de [Europese Toegankelijkheidsrichtlijn (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) en [US ADA Title III](https://www.ada.gov/topics/title-iii/) inmiddels een ondubbelzinnige civielrechtelijke aansprakelijkheid vormt. [HTML Generator](https://github.com/sebastienrousseau/html-generator) is een hoogwaardige Rust-bibliotheek die is ontworpen om deze tekortkomingen te verhelpen: op compiler-niveau, niet via patches na implementatie.
 
 ## Kort antwoord
 
-**Wat is HTML Generator in één zin?** HTML Generator is een open-source, pure-Rust Markdown-naar-HTML-compiler die [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) afdwingt tijdens het bouwen, automatisch semantische oriëntatiepunten en ARIA-attributen genereert, schema-conforme [JSON-LD](https://json-ld.org/)-metadata injecteert vanuit YAML front matter, Mermaid-diagrammen en wiskunde rendert naar toegankelijke SVG en MathML, en binnen een [WebAssembly](https://webassembly.org/)-sandbox draait — waarmee corporate publicatie een compile-gated, fiduciair-kwaliteitvlak wordt.
+**Wat is HTML Generator in één zin?** HTML Generator is een open-source, pure-Rust Markdown-naar-HTML-compiler die [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) afdwingt tijdens het bouwen, automatisch semantische oriëntatiepunten en ARIA-attributen genereert, schema-conforme [JSON-LD](https://json-ld.org/)-metadata injecteert vanuit YAML front matter, Mermaid-diagrammen en wiskunde rendert naar toegankelijke SVG en MathML, en binnen een [WebAssembly](https://webassembly.org/)-sandbox draait: waarmee corporate publicatie een compile-gated, fiduciair-kwaliteitvlak wordt.
 
 ## Managementsamenvatting
 
-Markdown-rendering lijkt triviaal. Publicatiewaardige HTML is een complianceprobleem. In juni 2026 wordt elk zakelijk contactpunt — investor relations-portalen, regelgevende meldingen, klantdocumentatie, API-referenties, marketingeigendommen — zowel door mensen als machines verwerkt. Op elke pagina botsen twee drukfactoren: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) en [ADA Title III](https://www.ada.gov/topics/title-iii/) maken toegankelijkheid een juridische blootstelling op bestuursniveau, terwijl AI-verwerking en RAG-pipelines gestructureerde, machineleesbare uitvoer belonen. Standaard Markdown-bibliotheken produceren platte HTML die beide drempels niet haalt. HTML Generator behandelt documentgeneratie als een compile-gated pipeline: WCAG-validatie is een bouwfout, JSON-LD komt uit YAML front matter zonder handmatige aanmaak, MathML en Mermaid renderen toegankelijk, en de volledige engine wordt als WebAssembly-doel geleverd zodat het parseren van niet-vertrouwde documenten in een sandbox van de host wordt geïsoleerd.
+Markdown-rendering lijkt triviaal. Publicatiewaardige HTML is een complianceprobleem. In juni 2026 wordt elk zakelijk contactpunt (investor relations-portalen, regelgevende meldingen, klantdocumentatie, API-referenties, marketingeigendommen) zowel door mensen als machines verwerkt. Op elke pagina botsen twee drukfactoren: [EAA](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) en [ADA Title III](https://www.ada.gov/topics/title-iii/) maken toegankelijkheid een juridische blootstelling op bestuursniveau, terwijl AI-verwerking en RAG-pipelines gestructureerde, machineleesbare uitvoer belonen. Standaard Markdown-bibliotheken produceren platte HTML die beide drempels niet haalt. HTML Generator behandelt documentgeneratie als een compile-gated pipeline: WCAG-validatie is een bouwfout, JSON-LD komt uit YAML front matter zonder handmatige aanmaak, MathML en Mermaid renderen toegankelijk, en de volledige engine wordt als WebAssembly-doel geleverd zodat het parseren van niet-vertrouwde documenten in een sandbox van de host wordt geïsoleerd.
 
 ## Kernpunten
 
-- **Toegankelijkheid als code is de nieuwe baseline.** De EAA verplicht toegankelijkheid voor digitale consumentendiensten. HTML Generator evalueert de documentboom tijdens het compileren, en genereert automatisch semantische oriëntatiepunten en ARIA-attributen — minder herstelwerk na implementatie, minder remediatiebudget, geen ontbrekende alt-tekst in productie.
+- **Toegankelijkheid als code is de nieuwe baseline.** De EAA verplicht toegankelijkheid voor digitale consumentendiensten. HTML Generator evalueert de documentboom tijdens het compileren, en genereert automatisch semantische oriëntatiepunten en ARIA-attributen: minder herstelwerk na implementatie, minder remediatiebudget, geen ontbrekende alt-tekst in productie.
 - **Gestructureerde data voor AI-vindbaarheid.** Moderne zoeksystemen en RAG zijn afhankelijk van machineleesbare metadata. De compiler parseert YAML front matter en injecteert [Schema.org-conforme JSON-LD](https://schema.org/) rechtstreeks in de documentkop, waardoor content volledig interpreteerbaar is voor [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), [Bing Webmaster](https://www.bing.com/webmasters) en LLM-aangedreven crawlers.
-- **Uitmuntendheid in technische content.** Technische publicaties zijn geen platte tekst. HTML Generator compileert ruwe Markdown-wiskundeuitbreidingen naar toegankelijke [MathML](https://www.w3.org/Math/), en rendert [Mermaid.js](https://mermaid.js.org/)-diagrammen naar responsieve SVG — beide met behoud van WCAG-conforme structuur in plaats van terug te vallen op ondoorzichtige afbeeldingen.
-- **WebAssembly-sandbox.** Het parseren van niet-vertrouwde Markdown is een beveiligingsrisico. Door [WASM](https://webassembly.org/) als doel te gebruiken, voert HTML Generator uit binnen een geïsoleerde sandbox die willekeurige code-uitvoering voorkomt en het hostsysteem beschermt — waarmee direct wordt voldaan aan de ICT-beveiligingsverplichtingen van [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
+- **Uitmuntendheid in technische content.** Technische publicaties zijn geen platte tekst. HTML Generator compileert ruwe Markdown-wiskundeuitbreidingen naar toegankelijke [MathML](https://www.w3.org/Math/), en rendert [Mermaid.js](https://mermaid.js.org/)-diagrammen naar responsieve SVG: beide met behoud van WCAG-conforme structuur in plaats van terug te vallen op ondoorzichtige afbeeldingen.
+- **WebAssembly-sandbox.** Het parseren van niet-vertrouwde Markdown is een beveiligingsrisico. Door [WASM](https://webassembly.org/) als doel te gebruiken, voert HTML Generator uit binnen een geïsoleerde sandbox die willekeurige code-uitvoering voorkomt en het hostsysteem beschermt: waarmee direct wordt voldaan aan de ICT-beveiligingsverplichtingen van [DORA Article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
 - **Fiduciaire bescherming voor bestuurders.** Technische niet-naleving heeft zijn intrede gedaan in de bestuurskamer. Standaardiseren op een compiler-gated HTML-engine beschermt directeuren en senior management tegen persoonlijke civielrechtelijke en regelgevende blootstelling onder DORA, de EAA en ADA Title III.
 
 **Gerelateerde lectuur:** [Waarom YAML in 2026 een veiligere Rust-stack nodig heeft voor AI, MCP en financiële infrastructuur](https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/), Een secure-by-default Static Site Generator voor publicatie in het AI-tijdperk van 2026, [CloudCDN: Een open-source blauwdruk voor de AI-native edge in 2026](https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/).
@@ -139,11 +139,11 @@ Markdown-rendering lijkt triviaal. Publicatiewaardige HTML is een complianceprob
 
 Corporate webeigendommen, documentatiebibliotheken en producthelpsites zijn kritieke digitale contactpunten. Ze staan nu bloot aan twee intensieve, kruisende drukfactoren.
 
-De eerste is **AI-verwerking en vindbaarheid**. Content wordt in toenemende mate verwerkt door grote taalmodellen en Retrieval-Augmented Generation-pipelines. Platte of misvormde HTML verstoort crawler-parsing en maakt corporate onderzoek en documentatie onzichtbaar voor moderne zoekparadigma's — inclusief [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), [ChatGPT](https://chat.openai.com/)-browsing en enterprise RAG-agenten.
+De eerste is **AI-verwerking en vindbaarheid**. Content wordt in toenemende mate verwerkt door grote taalmodellen en Retrieval-Augmented Generation-pipelines. Platte of misvormde HTML verstoort crawler-parsing en maakt corporate onderzoek en documentatie onzichtbaar voor moderne zoekparadigma's: inclusief [Google Search Generative Experience](https://blog.google/products/search/generative-ai-search/), [ChatGPT](https://chat.openai.com/)-browsing en enterprise RAG-agenten.
 
 De tweede is **stringente mondiale toegankelijkheidswetgeving**. Onder de [Europese Toegankelijkheidsrichtlijn](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en) (volledig van toepassing vanaf juni 2025) en [US ADA Title III](https://www.ada.gov/topics/title-iii/) moeten corporate publicatieplatforms volledige digitale toegankelijkheid garanderen. Het niet naleven van [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/) is niet langer een technisch verzuim; het is een civielrechtelijke en regelgevende aansprakelijkheid die tot schikkingen van meerdere miljoenen dollars heeft geleid.
 
-[HTML Generator](https://github.com/sebastienrousseau/html-generator) adresseert beide drukfactoren direct. Het is een thread-safe Rust-bibliotheek die is ontworpen om Markdown te transformeren naar toegankelijke, SEO-gereed, gestructureerde HTML. Door documentgeneratie als een compiler-gated pipeline te behandelen, levert de engine een hoog **Return on Resilience (RoR)** op — balansen worden beschermd tegen toegankelijkheidsgeschillen terwijl machineleesbaarhied voor AI-vindbaarheid wordt gemaximaliseerd.
+[HTML Generator](https://github.com/sebastienrousseau/html-generator) adresseert beide drukfactoren direct. Het is een thread-safe Rust-bibliotheek die is ontworpen om Markdown te transformeren naar toegankelijke, SEO-gereed, gestructureerde HTML. Door documentgeneratie als een compiler-gated pipeline te behandelen, levert de engine een hoog **Return on Resilience (RoR)** op: balansen worden beschermd tegen toegankelijkheidsgeschillen terwijl machineleesbaarhied voor AI-vindbaarheid wordt gemaximaliseerd.
 
 ## 02. De architectuurperspectief van HTML Generator 2026
 
@@ -183,7 +183,7 @@ Platte HTML mist doorgaans drie zaken.
 2. **Expliciete tabelsemantiek.** Standaard Markdown-tabellen worden zelden gerenderd met de juiste `<th>`-scope en `<tbody>`-attributen die vereist zijn voor toegankelijke parsing.
 3. **Machineleesbare metadata.** Standaard HTML mist de JSON-LD-hooks waarvan moderne AI-zoekplatforms en RAG-ingestsystemen afhankelijk zijn.
 
-HTML Generator lost dit op door Markdown te parseren naar een **Abstract Syntax Tree (AST)**. De engine evalueert de documentstructuur voordat HTML wordt gegenereerd, valideert kopnesting, injecteert passende ARIA-attributen en bevestigt dat elk media-asset alternatieve tekst draagt — waarmee toegankelijkheid van een handmatige audit wordt omgezet in een gegarandeerde compilatie-tijdinvariante.
+HTML Generator lost dit op door Markdown te parseren naar een **Abstract Syntax Tree (AST)**. De engine evalueert de documentstructuur voordat HTML wordt gegenereerd, valideert kopnesting, injecteert passende ARIA-attributen en bevestigt dat elk media-asset alternatieve tekst draagt: waarmee toegankelijkheid van een handmatige audit wordt omgezet in een gegarandeerde compilatie-tijdinvariante.
 
 ## 05. Het ontwerpen van een toegankelijkheid-als-code bouwpipeline
 
@@ -223,19 +223,19 @@ graph TD
 
 Moderne toegankelijkheids- en webbeveiliging-compliance zijn ononderhandelbare bestuursonderwerpen. Senior management moet de publicatie-infrastructuur benaderen vanuit het perspectief van juridisch risico, financiële bescherming en regelgevende blootstelling.
 
-- **De Europese Toegankelijkheidsrichtlijn (EAA).** Legt directe, wettelijk bindende nalevingsverplichtingen op aan publieke en private digitale portalen. Niet-naleving kan leiden tot zware financiële sancties, civiele procedures en onmiddellijke terugtrekking van het asset uit de EU-markt. Door toegankelijkheid als code te integreren, kunnen bestuurders certificeren dat niet-conforme code niet kan worden uitgeleverd — wat reactief herstel omzet in een structureel juridisch schild.
+- **De Europese Toegankelijkheidsrichtlijn (EAA).** Legt directe, wettelijk bindende nalevingsverplichtingen op aan publieke en private digitale portalen. Niet-naleving kan leiden tot zware financiële sancties, civiele procedures en onmiddellijke terugtrekking van het asset uit de EU-markt. Door toegankelijkheid als code te integreren, kunnen bestuurders certificeren dat niet-conforme code niet kan worden uitgeleverd: wat reactief herstel omzet in een structureel juridisch schild.
 - **DORA Article 6 (Veilige ICT-omgevingen).** Stelt strikte regels voor ICT-omgevingsbeveiliging. Door Markdown-compilatie te isoleren binnen een WebAssembly-sandbox, zorgen organisaties ervoor dat het parseren van door klanten geüploade documentatie of partnerfeeds host-servers niet kan blootstellen aan willekeurige code-uitvoering, waarmee kritieke bankportalen worden beschermd.
-- **Kostenreductie bij compliance-audits.** Traditionele toegankelijkheids-compliance berust op dure, retrospectieve post-implementatieaudits — tienduizenden dollars per jaar per site. Het implementeren van WCAG-validatie als compilatieblok elimineert deze retrospectieve kosten en verschuift het compliance-budget van verdediging naar innovatie.
+- **Kostenreductie bij compliance-audits.** Traditionele toegankelijkheids-compliance berust op dure, retrospectieve post-implementatieaudits: tienduizenden dollars per jaar per site. Het implementeren van WCAG-validatie als compilatieblok elimineert deze retrospectieve kosten en verschuift het compliance-budget van verdediging naar innovatie.
 
 ## 07. Wat dit betekent per bank- / enterprise-type
 
 ### Mondiaal systeemrelevante banken (G-SIB's)
 
-G-SIB's beheren enorme, meertalige publieke eigendommen die duizenden onderzoeksrapporten, regelgevende meldingen en investor relations-documenten publiceren in meerdere rechtsgebieden. Hun uitdaging is schaal en meertalige pariteit. Het WebAssembly-doel van HTML Generator en de hoge-doorvoer Rust-engine laten grootschalige, gelokaliseerde onderzoeksbibliotheken worden bijgewerkt, gecompileerd en wereldwijd geïmplementeerd binnen seconden — zonder rendervertraging of toegankelijkheidsregressie.
+G-SIB's beheren enorme, meertalige publieke eigendommen die duizenden onderzoeksrapporten, regelgevende meldingen en investor relations-documenten publiceren in meerdere rechtsgebieden. Hun uitdaging is schaal en meertalige pariteit. Het WebAssembly-doel van HTML Generator en de hoge-doorvoer Rust-engine laten grootschalige, gelokaliseerde onderzoeksbibliotheken worden bijgewerkt, gecompileerd en wereldwijd geïmplementeerd binnen seconden: zonder rendervertraging of toegankelijkheidsregressie.
 
 ### Transactie- en corporate banken
 
-Voor transactiebanken zijn klantportalen, documentatiehubs en ontwikkelaars-API-gidsen kritieke digitale contactpunten. Het compileren van deze assets via HTML Generator betekent dat klantgerichte kanalen geen XSS-blootstelling, geen dependency-hijack vectoren en geen toegankelijkheidstekorten dragen — waarmee institutioneel vertrouwen wordt behoud en het litigatieoppervlak wordt verminderd.
+Voor transactiebanken zijn klantportalen, documentatiehubs en ontwikkelaars-API-gidsen kritieke digitale contactpunten. Het compileren van deze assets via HTML Generator betekent dat klantgerichte kanalen geen XSS-blootstelling, geen dependency-hijack vectoren en geen toegankelijkheidstekorten dragen: waarmee institutioneel vertrouwen wordt behoud en het litigatieoppervlak wordt verminderd.
 
 ### Regionale banken en fintechs
 
@@ -243,7 +243,7 @@ Regionale banken en wendbare fintechs concurreren op digitale ervaring zonder G-
 
 ## 08. De publicatie-infrastructuur-routekaart
 
-Corporate publiekgerichte webeigendommen zijn een kerncomponent van operationele veerkracht. Vertrouwen op trage, dynamisch kwetsbare, database-gedreven webengines — of niet-ondertekende statische assets — is een onaanvaardbaar bedrijfsrisico.
+Corporate publiekgerichte webeigendommen zijn een kerncomponent van operationele veerkracht. Vertrouwen op trage, dynamisch kwetsbare, database-gedreven webengines, of niet-ondertekende statische assets, is een onaanvaardbaar bedrijfsrisico.
 
 Om publieke digitale contactpunten te beveiligen en balansen te beschermen tegen toegankelijkheidsgeschillen, moeten senior technologie- en beveiligingsmanagers een duidelijke routekaart uitvoeren.
 
@@ -256,15 +256,15 @@ Om publieke digitale contactpunten te beveiligen en balansen te beschermen tegen
 
 **Hoe dwingt HTML Generator toegankelijkheid af?**
 
-Het parseert de gegenereerde HTML Abstract Syntax Tree tijdens het bouwen en evalueert het document tegen [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/)-regels. Als een regel wordt geschonden — een ontbrekend alt-attribuut, een kopsprong, een ongelabeld formulierbesturingselement — stopt de compiler de bouw, waarbij toegankelijkheid als een compilatie-tijdinvariante wordt behandeld in plaats van een post-implementatie audittaak.
+Het parseert de gegenereerde HTML Abstract Syntax Tree tijdens het bouwen en evalueert het document tegen [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/)-regels. Als een regel wordt geschonden (een ontbrekend alt-attribuut, een kopsprong, een ongelabeld formulierbesturingselement) stopt de compiler de bouw, waarbij toegankelijkheid als een compilatie-tijdinvariante wordt behandeld in plaats van een post-implementatie audittaak.
 
 **Waarom is WebAssembly-isolatie belangrijk?**
 
-[WebAssembly](https://webassembly.org/) laat de Markdown-parseengine uitvoeren binnen een geïsoleerde sandbox, afgescheiden van de hostserver. Zelfs wanneer een kwaadwillende actor een bewerkt Markdown-document uploadt dat is ontworpen om parserkwetsbaarheden te exploiteren, wordt de uitvoering gestopt — waarmee hostsystemen worden beschermd en wordt voldaan aan de DORA Article 6 ICT-beveiligingsverplichtingen.
+[WebAssembly](https://webassembly.org/) laat de Markdown-parseengine uitvoeren binnen een geïsoleerde sandbox, afgescheiden van de hostserver. Zelfs wanneer een kwaadwillende actor een bewerkt Markdown-document uploadt dat is ontworpen om parserkwetsbaarheden te exploiteren, wordt de uitvoering gestopt: waarmee hostsystemen worden beschermd en wordt voldaan aan de DORA Article 6 ICT-beveiligingsverplichtingen.
 
 **Hoe komt JSON-LD de zoekvindbaarheid ten goede in 2026?**
 
-[JSON-LD](https://json-ld.org/) biedt gestructureerde, machineleesbare metadata in de documentkop. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), Bing-crawlers en LLM-aangedreven zoekagenten identificeren onmiddellijk auteur, licentie, publicatiedatum en semantische context — waarmee de ambiguïteit van standaard HTML wordt omzeild en het oppervlak in AI-aangedreven ontdekking wordt vergroot.
+[JSON-LD](https://json-ld.org/) biedt gestructureerde, machineleesbare metadata in de documentkop. [Google Rich Results](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data), Bing-crawlers en LLM-aangedreven zoekagenten identificeren onmiddellijk auteur, licentie, publicatiedatum en semantische context: waarmee de ambiguïteit van standaard HTML wordt omzeild en het oppervlak in AI-aangedreven ontdekking wordt vergroot.
 
 **Voor wie is HTML Generator bedoeld?**
 

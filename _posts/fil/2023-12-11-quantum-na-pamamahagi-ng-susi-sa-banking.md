@@ -14,7 +14,7 @@ keywords: "QKD, quantum na pamamahagi ng susi, quantum entanglement, mekanikang 
 
 ![HSBC From the Docks][00].class=\"img-fluid clearfix fade-in\"
 
-Nararanasan ng industriya ng banking at pinansiya ang isang mapanimulang pagbabago sa larangan ng seguridad ng datos, na itinutulak ng pagsulpot ng quantum na pamamahagi ng susi (QKD — Quantum Key Distribution). Naghahandog ang mapanguna at nakabatay-sa-mekanikang-kuwantum na inobasyong ito ng walang katulad na seguridad sa paglilipat ng datos, kaya nagiging isa itong malaking pagbabago sa sektor.
+Nararanasan ng industriya ng banking at pinansiya ang isang mapanimulang pagbabago sa larangan ng seguridad ng datos, na itinutulak ng pagsulpot ng quantum na pamamahagi ng susi (QKD: Quantum Key Distribution). Naghahandog ang mapanguna at nakabatay-sa-mekanikang-kuwantum na inobasyong ito ng walang katulad na seguridad sa paglilipat ng datos, kaya nagiging isa itong malaking pagbabago sa sektor.
 
 Habang lumalaganap ang mga digital na solusyon sa sektor na pinansiyal, naging kailangan na ang matatag na hakbang na pangseguridad upang ipagsanggalang ang sensitibong datos laban sa di-awtorisadong pag-abot at sa pandaraya. Hindi na sapat ang tradisyunal na pamamaraan ng encryption, sapagkat binabanta ng pagsulpot ng mga quantum na kompyuter na gawin itong lipas.
 

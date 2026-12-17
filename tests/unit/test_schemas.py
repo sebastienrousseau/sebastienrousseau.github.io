@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Tests for postbuild_lib.schemas — TechArticle + SoftwareSourceCode injectors.
+"""Tests for postbuild_lib.schemas: TechArticle + SoftwareSourceCode injectors.
 
 The coverage gate requires 100% of postbuild_lib/. These tests exercise
 the public functions and enough of the private helpers to exhaust every
@@ -67,7 +67,7 @@ def test_detect_languages_finds_python_and_rust():
 
 
 def test_detect_languages_dedupes():
-    # Two distinct tokens both map to WebAssembly — should appear once.
+    # Two distinct tokens both map to WebAssembly: should appear once.
     langs = sc._detect_languages("wasm, webassembly, payments")
     assert langs.count("WebAssembly") == 1
 
@@ -127,7 +127,7 @@ def test_page_lang_defaults_to_en_gb_when_no_lang_attr():
 
 def _article_html(
     keywords: str,
-    title: str = "Quantum-Safe Payments — Sebastien Rousseau",
+    title: str = "Quantum-Safe Payments · Sebastien Rousseau",
     canonical: str = "https://sebastienrousseau.com/2025-09-01-foo/index.html",
 ) -> str:
     return (
@@ -153,7 +153,7 @@ def test_inject_tech_article_emits_block_for_rust_post():
 
 
 def test_inject_tech_article_emits_block_for_non_technical_post():
-    """Non-technical dated posts now still earn a TechArticle block —
+    """Non-technical dated posts now still earn a TechArticle block:
     the Article-subtype signal is what AI Overview ranks on, not the
     dependencies list. The block just omits programmingLanguage /
     dependencies when the keyword set doesn't name them."""
@@ -168,11 +168,11 @@ def test_inject_tech_article_emits_block_for_non_technical_post():
 
 def test_inject_tech_article_emits_block_when_keywords_missing():
     """Dated post without <meta name=keywords> still earns a TechArticle
-    block — the title + canonical anchor is enough."""
+    block: the title + canonical anchor is enough."""
     page = sc.PUBLIC / "2025-09-01-foo" / "index.html"
     html = (
         '<html lang="en"><head>'
-        "<title>Foo — Sebastien Rousseau</title>"
+        "<title>Foo · Sebastien Rousseau</title>"
         '<link rel="canonical" href="https://example.com/x/">'
         "</head><body></body></html>"
     )
@@ -199,7 +199,7 @@ def test_inject_tech_article_skips_when_canonical_missing():
     page = sc.PUBLIC / "2025-09-01-foo" / "index.html"
     html = (
         '<html lang="en"><head>'
-        "<title>Foo — Sebastien Rousseau</title>"
+        "<title>Foo · Sebastien Rousseau</title>"
         '<meta name="keywords" content="rust">'
         "</head><body></body></html>"
     )
@@ -217,7 +217,7 @@ def test_inject_tech_article_is_idempotent():
     html = _article_html("rust")
     once = sc.inject_tech_article(page, html)
     twice = sc.inject_tech_article(page, once)
-    # Second pass returns the same string — the existing block prevents reinsertion.
+    # Second pass returns the same string: the existing block prevents reinsertion.
     assert once == twice
 
 
@@ -258,7 +258,7 @@ def test_inject_tech_article_without_blogposting_adds_no_dates():
 
 
 # ---------------------------------------------------------------------------
-# ScholarlyArticle upgrade — fires when citation-authority count
+# ScholarlyArticle upgrade: fires when citation-authority count
 # crosses sc.SCHOLARLY_CITATION_THRESHOLD.
 # ---------------------------------------------------------------------------
 
@@ -272,7 +272,7 @@ def _article_html_with_main_links(
     body_links = "".join(f'<a href="{u}">cite</a>' for u in links)
     return (
         '<html lang="en-GB"><head>'
-        "<title>Quantum-Safe Payments — Sebastien Rousseau</title>"
+        "<title>Quantum-Safe Payments · Sebastien Rousseau</title>"
         '<link rel="canonical" href="https://sebastienrousseau.com/2025-09-01-foo/">'
         f'<meta name="keywords" content="{keywords}">'
         '</head><body><main><div class="wrap-article">' + body_links + "</div></main></body></html>"
@@ -281,7 +281,7 @@ def _article_html_with_main_links(
 
 def test_inject_tech_article_upgrades_to_scholarly_when_six_citations():
     page = sc.PUBLIC / "2025-09-01-foo" / "index.html"
-    # Six distinct authority-domain links — meets the threshold.
+    # Six distinct authority-domain links: meets the threshold.
     html = _article_html_with_main_links(
         "rust, payments",
         [
@@ -305,7 +305,7 @@ def test_inject_tech_article_upgrades_to_scholarly_when_six_citations():
 
 def test_inject_tech_article_stays_tech_when_below_threshold():
     page = sc.PUBLIC / "2025-09-01-foo" / "index.html"
-    # Five authority-domain links — below threshold (6).
+    # Five authority-domain links: below threshold (6).
     html = _article_html_with_main_links(
         "rust, payments",
         [
@@ -528,7 +528,7 @@ def test_inject_software_source_code_skips_when_no_cards():
 
 
 # ---------------------------------------------------------------------------
-# NewsArticle — Google News Top Stories carousel signal.
+# NewsArticle: Google News Top Stories carousel signal.
 # ---------------------------------------------------------------------------
 
 import datetime as _dt
@@ -544,7 +544,7 @@ def _news_html(
     keywords: str = "banking, payments, PQC",
     section: str = "Payments",
     canonical: str = "https://sebastienrousseau.com/2026-06-02-x/",
-    title: str = "The Banking Infrastructure Index — Sebastien Rousseau",
+    title: str = "The Banking Infrastructure Index · Sebastien Rousseau",
     lang: str = "en-GB",
 ) -> str:
     """Synthesise a rendered post page with a BlogPosting graph the
@@ -603,7 +603,7 @@ def test_inject_news_article_skips_non_dated_page():
 
 def test_inject_news_article_skips_without_blogposting_dates():
     """Without datePublished/dateModified in BlogPosting we can't decide
-    freshness — bail rather than guess."""
+    freshness: bail rather than guess."""
     page = sc.PUBLIC / "2026-06-02-x" / "index.html"
     html = (
         '<html lang="en-GB"><head>'
@@ -672,7 +672,7 @@ def test_is_fresh_for_news_rejects_unparseable_date():
 
 def test_parse_iso_date_treats_naive_date_as_utc():
     """`YYYY-MM-DD` is the only parser branch that produces a naive
-    datetime — the parser stamps UTC so freshness comparisons don't
+    datetime: the parser stamps UTC so freshness comparisons don't
     raise."""
     parsed = sc._parse_iso_date("2026-06-02")
     assert parsed is not None
@@ -684,7 +684,7 @@ def test_inject_news_article_defaults_now_to_wallclock(monkeypatch):
     clock so production calls don't have to thread time through.
 
     The clock reads the wall clock unless SOURCE_DATE_EPOCH pins it, so
-    patch it there — a NewsArticle block that appears or disappears with
+    patch it there: a NewsArticle block that appears or disappears with
     the hour is the same class of non-determinism that broke the
     byte-identical rebuild. See scripts/lib/_build_clock.py."""
     page = sc.PUBLIC / "2026-06-02-x" / "index.html"

@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # DORA vi ha risparmiato NIS2. Non vi risparmierà il CRA.
 
-**Fra trentanove giorni il regolamento sulla ciberresilienza avvia un termine di segnalazione di ventiquattro ore, e l'esenzione a cui ogni banca si aggrappa non lo ferma.** Chiedete a un ente finanziario se si applica NIS2 e la risposta arriva senza esitazioni: DORA è *lex specialis*, l'articolo 4 di NIS2 arretra quando un atto settoriale copre lo stesso terreno, e la banca segnala gli incidenti ICT alla propria autorità competente anziché a un CSIRT. Quella risposta è corretta. Ed è anche sul punto di essere data, erroneamente, a una domanda che riguarda un altro regolamento. Il CRA non disciplina enti. Disciplina prodotti, e impone i suoi obblighi a chi li fabbrica. Nel suo articolo sull'ambito di applicazione non esiste alcuna esclusione per i servizi finanziari, perché un'esclusione redatta per il diritto degli enti non ha nulla a cui aggrapparsi nel diritto dei prodotti. Dall'11 settembre 2026, una banca che mette software a disposizione sul mercato deve all'ENISA un preallarme entro ventiquattro ore — e lo deve in aggiunta a DORA, non al suo posto.
+**Fra trentanove giorni il regolamento sulla ciberresilienza avvia un termine di segnalazione di ventiquattro ore, e l'esenzione a cui ogni banca si aggrappa non lo ferma.** Chiedete a un ente finanziario se si applica NIS2 e la risposta arriva senza esitazioni: DORA è *lex specialis*, l'articolo 4 di NIS2 arretra quando un atto settoriale copre lo stesso terreno, e la banca segnala gli incidenti ICT alla propria autorità competente anziché a un CSIRT. Quella risposta è corretta. Ed è anche sul punto di essere data, erroneamente, a una domanda che riguarda un altro regolamento. Il CRA non disciplina enti. Disciplina prodotti, e impone i suoi obblighi a chi li fabbrica. Nel suo articolo sull'ambito di applicazione non esiste alcuna esclusione per i servizi finanziari, perché un'esclusione redatta per il diritto degli enti non ha nulla a cui aggrapparsi nel diritto dei prodotti. Dall'11 settembre 2026, una banca che mette software a disposizione sul mercato deve all'ENISA un preallarme entro ventiquattro ore: e lo deve in aggiunta a DORA, non al suo posto.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Sintesi dell'articolo">
-<p class="post-lead-tldr"><strong>In sintesi.</strong> Il regolamento (UE) 2024/2847 — il regolamento sulla ciberresilienza — si applica integralmente dall'<strong>11 dicembre 2027</strong>, ma i suoi <strong>obblighi di segnalazione ai sensi dell'articolo 14 decorrono dall'11 settembre 2026</strong>. I fabbricanti devono trasmettere un <strong>preallarme entro 24 ore</strong> da quando vengono a conoscenza di una vulnerabilità attivamente sfruttata o di un incidente grave, una <strong>notifica completa entro 72 ore</strong> e una <strong>relazione finale entro 14 giorni</strong> (vulnerabilità) o <strong>un mese</strong> (incidenti), attraverso la piattaforma unica di segnalazione dell'ENISA, al CSIRT dello stabilimento principale del fabbricante. L'esposizione arriva a <strong>15 milioni di euro o al 2,5 % del fatturato annuo mondiale</strong>, se superiore. La regola della <em>lex specialis</em> che rinvia da NIS2 a DORA non opera, perché il CRA non è né NIS2 né diritto degli enti.</p>
+<p class="post-lead-tldr"><strong>In sintesi.</strong> Il regolamento (UE) 2024/2847, il regolamento sulla ciberresilienza, si applica integralmente dall'<strong>11 dicembre 2027</strong>, ma i suoi <strong>obblighi di segnalazione ai sensi dell'articolo 14 decorrono dall'11 settembre 2026</strong>. I fabbricanti devono trasmettere un <strong>preallarme entro 24 ore</strong> da quando vengono a conoscenza di una vulnerabilità attivamente sfruttata o di un incidente grave, una <strong>notifica completa entro 72 ore</strong> e una <strong>relazione finale entro 14 giorni</strong> (vulnerabilità) o <strong>un mese</strong> (incidenti), attraverso la piattaforma unica di segnalazione dell'ENISA, al CSIRT dello stabilimento principale del fabbricante. L'esposizione arriva a <strong>15 milioni di euro o al 2,5 % del fatturato annuo mondiale</strong>, se superiore. La regola della <em>lex specialis</em> che rinvia da NIS2 a DORA non opera, perché il CRA non è né NIS2 né diritto degli enti.</p>
 <p class="post-lead-heading"><strong>Punti chiave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>L'esenzione invocata è quella sbagliata.</strong> L'articolo 4 di NIS2 disapplica <em>NIS2</em>. Su un regolamento di prodotto non ha alcun effetto operativo.</li>
@@ -107,13 +107,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Una data viva, non un orizzonte.** L'articolo 14 si applica dall'11 settembre 2026. Il resto del CRA attende l'11 dicembre 2027, e l'errore di pianificazione abita nella distanza fra questi due fatti.
 > - **L'ambito lo decide ciò che consegnate, non ciò che siete.** Le esclusioni del CRA sono altri regimi di prodotto: dispositivi medici, veicoli, aviazione, equipaggiamento marittimo. Il settore bancario non figura, e non vi sarebbe mai figurato.
 > - **L'innesco è lo sfruttamento, non la gravità.** Una vulnerabilità attivamente sfruttata avvia il conteggio anche se nessun cliente è colpito e anche se nulla configurerebbe un incidente grave ai sensi di DORA.
-> - **Oggi non ne è titolare nessuno.** La segnalazione DORA vive nella resilienza operativa. La segnalazione CRA vive presso chi è considerato fabbricante — un ruolo che la maggior parte delle banche non ha mai assegnato.
+> - **Oggi non ne è titolare nessuno.** La segnalazione DORA vive nella resilienza operativa. La segnalazione CRA vive presso chi è considerato fabbricante: un ruolo che la maggior parte delle banche non ha mai assegnato.
 
 ## Cosa comincia davvero l'11 settembre
 
 Il CRA è entrato in vigore il 10 dicembre 2024 con un calendario di applicazione scaglionato, ed è proprio lo scaglionamento a perdersi per strada.
 
-L'applicazione piena — requisiti essenziali di cibersicurezza dell'allegato I, valutazione della conformità, marcatura CE, documentazione tecnica — cade l'**11 dicembre 2027**. La notifica degli organismi di valutazione della conformità è aperta dall'11 giugno 2026. In mezzo si colloca la data che conta in questo trimestre: l'**11 settembre 2026**, quando decorrono gli obblighi di segnalazione dell'articolo 14.
+L'applicazione piena (requisiti essenziali di cibersicurezza dell'allegato I, valutazione della conformità, marcatura CE, documentazione tecnica) cade l'**11 dicembre 2027**. La notifica degli organismi di valutazione della conformità è aperta dall'11 giugno 2026. In mezzo si colloca la data che conta in questo trimestre: l'**11 settembre 2026**, quando decorrono gli obblighi di segnalazione dell'articolo 14.
 
 La struttura di segnalazione è in tre fasi ed è più stretta di quanto sembri a prima lettura.
 
@@ -123,7 +123,7 @@ La struttura di segnalazione è in tre fasi ed è più stretta di quanto sembri 
 
 Le segnalazioni transitano dalla **piattaforma unica di segnalazione del CRA** gestita dall'ENISA. Il fabbricante deposita una sola volta, presso il CSIRT designato come coordinatore nello Stato membro del proprio stabilimento principale; la piattaforma rende la notifica disponibile all'ENISA simultaneamente, e il CSIRT ricevente la propaga agli altri CSIRT nei territori in cui il prodotto è distribuito. Questo deposito unico elimina un alibi amministrativo, ma non ammorbidisce il termine.
 
-Osservate l'innesco. Non la gravità, non l'impatto sul cliente — lo **sfruttamento**. Una vulnerabilità attivamente sfruttata apre un obbligo di 24 ore, che qualcuno sia stato danneggiato o meno, e a prescindere dal fatto che gli stessi fatti si qualifichino come incidente grave altrove.
+Osservate l'innesco. Non la gravità, non l'impatto sul cliente: lo **sfruttamento**. Una vulnerabilità attivamente sfruttata apre un obbligo di 24 ore, che qualcuno sia stato danneggiato o meno, e a prescindere dal fatto che gli stessi fatti si qualifichino come incidente grave altrove.
 
 ## Perché l'esenzione DORA non lo raggiunge
 
@@ -137,7 +137,7 @@ Tre cose spezzano l'analogia quando la si trasporta al CRA.
 
 **Il CRA disciplina prodotti, non enti.** DORA e NIS2 chiedono entrambi *che tipo di organizzazione siete*. Il CRA chiede *che cosa avete immesso sul mercato*. Sono domande diverse, e gli argomenti di equivalenza fra esse non reggono: il regime di segnalazione di DORA non è in alcun senso «equivalente negli effetti» al dovere di un fabbricante di avvertire un CSIRT che un artefatto consegnato è sotto sfruttamento, perché proteggono popolazioni diverse. DORA protegge il sistema finanziario tramite il supervisore. L'articolo 14 protegge chiunque faccia girare il prodotto, tramite la rete dei CSIRT.
 
-**Le esclusioni hanno la forma sbagliata.** L'articolo sull'ambito del CRA esclude i prodotti coperti da altra legislazione settoriale *di prodotto* — dispositivi medici ai sensi dei regolamenti (UE) 2017/745 e 2017/746, veicoli ai sensi del regolamento (UE) 2019/2144, aviazione civile ai sensi del regolamento (UE) 2018/1139, equipaggiamento marittimo ai sensi della direttiva 2014/90/UE — oltre ai pezzi di ricambio fabbricati secondo specifiche identiche e ai prodotti sviluppati esclusivamente per finalità di sicurezza nazionale o difesa. Non esiste un'esclusione per i servizi finanziari, né per i prodotti fabbricati da enti regolati da DORA. Non è una svista che gli orientamenti verranno a correggere. È ciò che accade quando un legislatore scrive diritto dei prodotti: non esclude settori industriali, esclude altri regimi di prodotto.
+**Le esclusioni hanno la forma sbagliata.** L'articolo sull'ambito del CRA esclude i prodotti coperti da altra legislazione settoriale *di prodotto*: dispositivi medici ai sensi dei regolamenti (UE) 2017/745 e 2017/746, veicoli ai sensi del regolamento (UE) 2019/2144, aviazione civile ai sensi del regolamento (UE) 2018/1139, equipaggiamento marittimo ai sensi della direttiva 2014/90/UE: oltre ai pezzi di ricambio fabbricati secondo specifiche identiche e ai prodotti sviluppati esclusivamente per finalità di sicurezza nazionale o difesa. Non esiste un'esclusione per i servizi finanziari, né per i prodotti fabbricati da enti regolati da DORA. Non è una svista che gli orientamenti verranno a correggere. È ciò che accade quando un legislatore scrive diritto dei prodotti: non esclude settori industriali, esclude altri regimi di prodotto.
 
 ### Tabella 1: tre regimi, e quale arretra
 
@@ -147,21 +147,21 @@ Tre cose spezzano l'analogia quando la si trasporta al CRA.
 | L'obbligo grava su | L'ente | L'ente | Il fabbricante |
 | Innesco della segnalazione | Incidente classificato come grave | Incidente significativo | Vulnerabilità attivamente sfruttata o incidente grave |
 | Destinatario | Autorità competente | CSIRT o autorità competente | CSIRT dello stabilimento principale, ed ENISA |
-| Neutralizzato per le banche? | No — è la *lex specialis* | Sì, via articolo 4 di NIS2 | **No** — nulla lo neutralizza |
+| Neutralizzato per le banche? | No: è la *lex specialis* | Sì, via articolo 4 di NIS2 | **No**: nulla lo neutralizza |
 
 ## Siete fabbricanti? Nessuno ha deciso al posto vostro
 
 Qui la posizione onesta è che la questione è aperta anziché risolta, e che una banca che aspetti la sua risoluzione aspetterà oltre la data.
 
-Il CRA raggiunge i prodotti con elementi digitali **messi a disposizione sul mercato** — forniti per la distribuzione o l'uso nell'ambito di un'attività commerciale. Da questa formulazione discendono immediatamente due conseguenze.
+Il CRA raggiunge i prodotti con elementi digitali **messi a disposizione sul mercato**: forniti per la distribuzione o l'uso nell'ambito di un'attività commerciale. Da questa formulazione discendono immediatamente due conseguenze.
 
 **Il prezzo non è il criterio.** Il software fornito gratuitamente rientra nell'ambito se è fornito nell'ambito di un'attività commerciale. L'impostazione della Commissione sull'open source ruota attorno all'attività commerciale e non al pagamento, e una banca che distribuisce un'applicazione per acquisire e servire clienti paganti non agisce fuori dall'ambito di un'attività commerciale. L'istinto secondo cui «regaliamo l'app, quindi non vendiamo un prodotto» è la ragione più frequente per cui questo fascicolo non è stato aperto, ed è il più debole degli argomenti disponibili.
 
-**Il software strettamente interno ne resta davvero fuori.** I prodotti non messi a disposizione sul mercato — la piattaforma di core banking, la strumentazione interna, tutto ciò che non viene mai fornito oltre l'ente — non sono raggiunti. È un'esclusione reale e sostanziale, ed è per questo che l'esposizione è più stretta di quanto suggerisca la versione allarmistica di questa analisi.
+**Il software strettamente interno ne resta davvero fuori.** I prodotti non messi a disposizione sul mercato (la piattaforma di core banking, la strumentazione interna, tutto ciò che non viene mai fornito oltre l'ente) non sono raggiunti. È un'esclusione reale e sostanziale, ed è per questo che l'esposizione è più stretta di quanto suggerisca la versione allarmistica di questa analisi.
 
 La domanda non è dunque se una banca rientri nell'ambito in quanto ente. È quali specifici artefatti essa fornisca. Quattro categorie meritano una ricognizione prima che chiunque giunga a una conclusione:
 
-- **L'applicazione di mobile banking**, distribuita al pubblico tramite gli app store. Se un'app rivolta al cliente sia un prodotto fornito per l'uso, o soltanto l'interfaccia di un servizio reso dalla banca, è la questione realmente controversa — ed è controversa, non risolta a favore della banca.
+- **L'applicazione di mobile banking**, distribuita al pubblico tramite gli app store. Se un'app rivolta al cliente sia un prodotto fornito per l'uso, o soltanto l'interfaccia di un servizio reso dalla banca, è la questione realmente controversa: ed è controversa, non risolta a favore della banca.
 - **Gli artefatti rivolti agli sviluppatori**: SDK, librerie client, strumentazione di API e implementazioni di riferimento pubblicate per clienti corporate o partner. Questi somigliano molto più a prodotti forniti e molto meno a un'interfaccia di servizio.
 - **I progetti open source che l'ente pubblica e mantiene** nell'ambito della propria attività commerciale, dove possono attivarsi anche le disposizioni sul curatore.
 - **Il software in white label o incorporato** che la banca riconsegna a partner sotto il proprio nome, la via più rapida per passare da utilizzatore a fabbricante in qualsiasi regime di prodotto dell'UE.
@@ -170,9 +170,9 @@ La postura di pianificazione onesta non consiste nell'affermare una conclusione.
 
 ## La collisione degli orologi
 
-Supponiamo per un momento che l'analisi concluda per l'inclusione di almeno un artefatto. Ciò che cambia sul piano operativo non è l'esistenza di un processo di incidente — le banche ce l'hanno — ma il fatto che ora due processi girano sullo stesso evento con parametri diversi.
+Supponiamo per un momento che l'analisi concluda per l'inclusione di almeno un artefatto. Ciò che cambia sul piano operativo non è l'esistenza di un processo di incidente, le banche ce l'hanno, ma il fatto che ora due processi girano sullo stesso evento con parametri diversi.
 
-Una vulnerabilità in un SDK pubblicato da una banca passa sotto sfruttamento attivo. DORA chiede se si tratti di un incidente grave connesso alle ICT che colpisce l'ente e, in caso affermativo, la notifica iniziale va all'autorità competente entro quattro ore da tale classificazione e comunque entro 24 ore dalla presa di conoscenza, con una relazione intermedia e una finale a seguire. L'articolo 14 pone una domanda del tutto diversa — è sotto sfruttamento un prodotto che questo ente ha fabbricato — e avvia il proprio preallarme di 24 ore verso un CSIRT e l'ENISA.
+Una vulnerabilità in un SDK pubblicato da una banca passa sotto sfruttamento attivo. DORA chiede se si tratti di un incidente grave connesso alle ICT che colpisce l'ente e, in caso affermativo, la notifica iniziale va all'autorità competente entro quattro ore da tale classificazione e comunque entro 24 ore dalla presa di conoscenza, con una relazione intermedia e una finale a seguire. L'articolo 14 pone una domanda del tutto diversa, è sotto sfruttamento un prodotto che questo ente ha fabbricato, e avvia il proprio preallarme di 24 ore verso un CSIRT e l'ENISA.
 
 I due possono divergere in entrambe le direzioni, ed è questo a rendere insicuro qualsiasi processo unificato.
 
@@ -199,13 +199,13 @@ Leggete il gradino più alto a fronte del lavoro cui è agganciato. Determinare 
 
 Cinque mosse, e la prima non è un parere legale.
 
-1. **Censite ciò che esce dall'edificio.** Non sistemi — artefatti. Tutto ciò che l'ente fornisce a chiunque all'esterno, comprese le applicazioni gratuite, le librerie pubblicate e i repository open source. La maggior parte delle banche non ha questo elenco, perché nessuna normativa precedente lo aveva chiesto.
+1. **Censite ciò che esce dall'edificio.** Non sistemi: artefatti. Tutto ciò che l'ente fornisce a chiunque all'esterno, comprese le applicazioni gratuite, le librerie pubblicate e i repository open source. La maggior parte delle banche non ha questo elenco, perché nessuna normativa precedente lo aveva chiesto.
 2. **Assumete una posizione per artefatto, per iscritto.** Fabbricante, o no, e perché. Il valore non sta nell'avere ragione su ogni riga; sta nell'avere un ragionamento che precede l'incidente anziché essere costruito dopo.
 3. **Accreditatevi ora sulla piattaforma unica di segnalazione.** Registrazione, credenziali e un depositante designato sono esattamente il tipo di prerequisito invisibile finché un orologio di 24 ore non sta già girando.
-4. **Sdoppiate l'innesco nel triage.** Aggiungete una domanda esplicita — *un prodotto che fabbrichiamo è attivamente sfruttato* — valutata indipendentemente dalla classificazione di incidente grave ai sensi di DORA. L'indipendenza è il punto: un controllo annidato eredita la soglia sbagliata.
+4. **Sdoppiate l'innesco nel triage.** Aggiungete una domanda esplicita, *un prodotto che fabbrichiamo è attivamente sfruttato*, valutata indipendentemente dalla classificazione di incidente grave ai sensi di DORA. L'indipendenza è il punto: un controllo annidato eredita la soglia sbagliata.
 5. **Avviate il lavoro sull'SBOM contro la data di dicembre 2027.** L'allegato I richiede una distinta base del software in un formato diffuso leggibile dalla macchina, che copra almeno le dipendenze di primo livello. Quell'obbligo è a sedici mesi, ed è lo stesso problema di enumerazione che gli enti stanno già fallendo sul versante crittografico.
 
-Lo schema non è nuovo. Un regime viene redatto pensando a un determinato settore, gli enti finanziari leggono il nome del settore e concludono che il fascicolo appartenga a qualcun altro. Il CRA è stato scritto per i fabbricanti di dispositivi e i fornitori di software. Raggiunge comunque la banca, nello spazio stretto in cui la banca si trova a esserne uno — e l'esenzione a cui tutti si aggrapperanno per prima è stata scritta in un'altra legge, per un altro scopo, e non si applica.
+Lo schema non è nuovo. Un regime viene redatto pensando a un determinato settore, gli enti finanziari leggono il nome del settore e concludono che il fascicolo appartenga a qualcun altro. Il CRA è stato scritto per i fabbricanti di dispositivi e i fornitori di software. Raggiunge comunque la banca, nello spazio stretto in cui la banca si trova a esserne uno: e l'esenzione a cui tutti si aggrapperanno per prima è stata scritta in un'altra legge, per un altro scopo, e non si applica.
 
 ## Domande frequenti
 
@@ -216,7 +216,7 @@ No. DORA neutralizza gli obblighi paralleli di NIS2 tramite il meccanismo di rin
 È la questione realmente aperta, e va risolta deliberatamente anziché presunta. L'app è software con connessione dati, fornito al pubblico nell'ambito di un'attività commerciale, che è la formulazione normativa. L'argomento contrario è che sia l'interfaccia di un servizio regolamentato anziché un prodotto fornito per l'uso. Documentate una posizione; non fate leva sul fatto che sia gratuita, perché il prezzo non è il criterio.
 
 **Che cosa innesca esattamente il termine di 24 ore?**  
-La conoscenza di una vulnerabilità del vostro prodotto **attivamente sfruttata**, o di un incidente grave con impatto sulla sicurezza del prodotto. L'innesco è lo sfruttamento, non la gravità né l'impatto sul cliente — ed è per questo che non si sovrappone alla classificazione di incidente grave di DORA.
+La conoscenza di una vulnerabilità del vostro prodotto **attivamente sfruttata**, o di un incidente grave con impatto sulla sicurezza del prodotto. L'innesco è lo sfruttamento, non la gravità né l'impatto sul cliente: ed è per questo che non si sovrappone alla classificazione di incidente grave di DORA.
 
 **A chi depositiamo concretamente?**  
 Attraverso la piattaforma unica di segnalazione del CRA dell'ENISA, indirizzata al CSIRT designato come coordinatore nello Stato membro del vostro stabilimento principale. L'ENISA la riceve simultaneamente, e il CSIRT ricevente la condivide con i CSIRT degli altri territori in cui il prodotto è distribuito. Un deposito, non più d'uno.
@@ -230,7 +230,7 @@ Le violazioni degli articoli 13 e 14 e dei requisiti essenziali dell'allegato I 
 ## Riferimenti
 
 * Parlamento europeo e Consiglio dell'Unione europea, 2024\. *Regolamento (UE) 2024/2847 relativo a requisiti orizzontali di cibersicurezza per i prodotti con elementi digitali (regolamento sulla ciberresilienza)*. Bruxelles: Gazzetta ufficiale dell'Unione europea. Disponibile all'indirizzo: [Parlamento europeo e Consiglio dell'Unione europea, 2024\.](https://eur-lex.europa.eu/eli/reg/2024/2847/oj "Parlamento europeo e Consiglio dell'Unione europea, 2024.").  
-* Commissione europea, 2026\. *Regolamento sulla ciberresilienza — Obblighi di segnalazione*. Bruxelles: Direzione generale delle Reti di comunicazione, dei contenuti e delle tecnologie. Disponibile all'indirizzo: [Commissione europea, 2026\.](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting "Commissione europea, 2026.").  
-* Commissione europea, 2026\. *Il regolamento sulla ciberresilienza — Sintesi del testo legislativo*. Bruxelles: Direzione generale delle Reti di comunicazione, dei contenuti e delle tecnologie. Disponibile all'indirizzo: [Commissione europea, 2026\.](https://digital-strategy.ec.europa.eu/en/policies/cra-summary "Commissione europea, 2026.").  
+* Commissione europea, 2026\. *Regolamento sulla ciberresilienza: Obblighi di segnalazione*. Bruxelles: Direzione generale delle Reti di comunicazione, dei contenuti e delle tecnologie. Disponibile all'indirizzo: [Commissione europea, 2026\.](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting "Commissione europea, 2026.").  
+* Commissione europea, 2026\. *Il regolamento sulla ciberresilienza: Sintesi del testo legislativo*. Bruxelles: Direzione generale delle Reti di comunicazione, dei contenuti e delle tecnologie. Disponibile all'indirizzo: [Commissione europea, 2026\.](https://digital-strategy.ec.europa.eu/en/policies/cra-summary "Commissione europea, 2026.").  
 * Parlamento europeo e Consiglio dell'Unione europea, 2022\. *Direttiva (UE) 2022/2555 relativa a misure per un livello comune elevato di cibersicurezza nell'Unione (direttiva NIS 2)*. Bruxelles: Gazzetta ufficiale dell'Unione europea. Disponibile all'indirizzo: [Parlamento europeo e Consiglio dell'Unione europea, 2022\.](https://eur-lex.europa.eu/eli/dir/2022/2555/oj "Parlamento europeo e Consiglio dell'Unione europea, 2022.").  
 * Parlamento europeo e Consiglio dell'Unione europea, 2022\. *Regolamento (UE) 2022/2554 relativo alla resilienza operativa digitale per il settore finanziario (DORA)*. Bruxelles: Gazzetta ufficiale dell'Unione europea. Disponibile all'indirizzo: [Parlamento europeo e Consiglio dell'Unione europea, 2022\.](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Parlamento europeo e Consiglio dell'Unione europea, 2022.").

@@ -1,21 +1,21 @@
 {
-  "_comment": "Thai chrome patches — DRAFT pending native review.",
+  "_comment": "Thai chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"สมัครรับจดหมายข่าว\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — บันทึกวิจัยเรื่องการชำระเงิน AI และการเข้ารหัสหลังควอนตัม ไม่มีสแปม"
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: บันทึกวิจัยเรื่องการชำระเงิน AI และการเข้ารหัสหลังควอนตัม ไม่มีสแปม"
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"khun@thanakhan.co.th\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"สมัครรับจดหมายข่าว — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"สมัครรับจดหมายข่าว · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

@@ -2,7 +2,7 @@
 title: "KyberLib: CRYSTALS-Kyber sa Rust para sa panahong post-quantum"
 tags: "KyberLib, Rust, CRYSTALS-Kyber, post-quantum cryptography, lattice-based cryptography, key encapsulation mechanism, NIST, libsignal, cryptography, ISO 20022, quantum computing, AI"
 subtitle: "Isang aklatang Rust na nagpapatupad ng CRYSTALS-Kyber, may suporta sa no_std at WebAssembly para sa mga nakapaloob na sistema at aplikasyong web."
-description: "Ang KyberLib: isang aklatang Rust na nagpapatupad ng CRYSTALS-Kyber — ang apat na algoritmong hinirang ng NIST, ang kriptograpiyang nakabatay sa sala-sala, at ang suporta sa no_std at WebAssembly para sa mga sistemang limitado ang mapagkukunan."
+description: "Ang KyberLib: isang aklatang Rust na nagpapatupad ng CRYSTALS-Kyber, ang apat na algoritmong hinirang ng NIST, ang kriptograpiyang nakabatay sa sala-sala, at ang suporta sa no_std at WebAssembly para sa mga sistemang limitado ang mapagkukunan."
 date: "Nov 28, 2023"
 language: "fil-PH"
 locale: "fil_PH"
@@ -35,7 +35,7 @@ Nakasalalay ang mga mapanimulang algoritmong ito sa iba't ibang prinsipyong mate
 
 ## Pagtuklas sa kriptograpiyang nakabatay sa sala-sala
 
-Namumukod ang kriptograpiyang nakabatay sa sala-sala (LBC — Lattice-Based Cryptography) bilang nangungunang kandidato sa QSC, at naghahandog ito ng maaasahang solusyon para sa kriptograpiyang post-quantum (PQC). Sari-sari ang gamit ng LBC, mula sa mekanismo ng pagbabalot ng susi (KEMs) hanggang sa mga digital na lagda at sa mga balangkas ng encryption sa pamamagitan ng pampublikong susi, na nakaugat sa matematikal na sala-sala.
+Namumukod ang kriptograpiyang nakabatay sa sala-sala (LBC: Lattice-Based Cryptography) bilang nangungunang kandidato sa QSC, at naghahandog ito ng maaasahang solusyon para sa kriptograpiyang post-quantum (PQC). Sari-sari ang gamit ng LBC, mula sa mekanismo ng pagbabalot ng susi (KEMs) hanggang sa mga digital na lagda at sa mga balangkas ng encryption sa pamamagitan ng pampublikong susi, na nakaugat sa matematikal na sala-sala.
 
 Ang sala-sala ay saligang konsepto sa matematika na nakahanap ng gamit sa iba't ibang larangan, kabilang na ang kriptograpiya. Sa pinakasimpleng pananalita, ang sala-sala ay regular na pagkakaayos ng mga punto sa espasyo, na bumubuo ng balangkas na parang lambat. Magkakaugnay ang mga puntong ito sa pamamagitan ng linya, kaya bumubuo sila ng lambat ng magkakadugtong na selda. At ang tiyak na pagkakaayos ng mga punto at ang agwat sa pagitan ng mga ito ang nagtatakda ng natatanging katangian ng sala-sala.
 

@@ -12,13 +12,13 @@ keywords: "paiements quantique-résistants, cryptographie post-quantique, SEPA, 
 
 ## La menace quantique sur les systèmes de paiement
 
-L'infrastructure de paiement moderne repose sur la cryptographie à clé publique — RSA, ECC et Diffie-Hellman — pour authentifier les transactions, protéger les données des porteurs de cartes et sécuriser la messagerie entre institutions financières. Ces algorithmes sous-tendent SWIFT, SEPA, les systèmes de règlement brut en temps réel et pratiquement chaque schéma de cartes en activité aujourd'hui.
+L'infrastructure de paiement moderne repose sur la cryptographie à clé publique (RSA, ECC et Diffie-Hellman) pour authentifier les transactions, protéger les données des porteurs de cartes et sécuriser la messagerie entre institutions financières. Ces algorithmes sous-tendent SWIFT, SEPA, les systèmes de règlement brut en temps réel et pratiquement chaque schéma de cartes en activité aujourd'hui.
 
-Les ordinateurs quantiques exécutant l'algorithme de Shor seront capables de casser ces primitives cryptographiques. Bien que les machines quantiques tolérantes aux pannes n'existent pas encore à l'échelle requise, la trajectoire du développement matériel — démontrée par IBM, Google et d'autres — fait de cela une question de calendrier d'ingénierie plutôt que de théorie. Le National Institute of Standards and Technology (NIST) a déjà finalisé son premier jeu de standards de cryptographie post-quantique (FIPS 203, 204 et 205) en réponse.
+Les ordinateurs quantiques exécutant l'algorithme de Shor seront capables de casser ces primitives cryptographiques. Bien que les machines quantiques tolérantes aux pannes n'existent pas encore à l'échelle requise, la trajectoire du développement matériel (démontrée par IBM, Google et d'autres) fait de cela une question de calendrier d'ingénierie plutôt que de théorie. Le National Institute of Standards and Technology (NIST) a déjà finalisé son premier jeu de standards de cryptographie post-quantique (FIPS 203, 204 et 205) en réponse.
 
 ## Le risque « moissonner maintenant, déchiffrer plus tard »
 
-La menace n'est pas confinée à une date future à laquelle les ordinateurs quantiques atteindront une capacité suffisante. Des acteurs étatiques et des adversaires sophistiqués interceptent et stockent déjà aujourd'hui des données chiffrées, avec l'intention de les déchiffrer une fois les ressources quantiques disponibles. Cette stratégie « harvest-now decrypt-later » (HNDL) signifie que toute donnée de paiement à sensibilité longue — registres réglementaires, archives de conformité, obligations contractuelles — est déjà à risque.
+La menace n'est pas confinée à une date future à laquelle les ordinateurs quantiques atteindront une capacité suffisante. Des acteurs étatiques et des adversaires sophistiqués interceptent et stockent déjà aujourd'hui des données chiffrées, avec l'intention de les déchiffrer une fois les ressources quantiques disponibles. Cette stratégie « harvest-now decrypt-later » (HNDL) signifie que toute donnée de paiement à sensibilité longue (registres réglementaires, archives de conformité, obligations contractuelles) est déjà à risque.
 
 Les régulateurs financiers ont commencé à réagir. La Monetary Authority of Singapore (MAS) a publié des orientations sur la préparation quantique. L'Australian Prudential Regulation Authority (APRA) a signalé le risque cryptographique dans son cadre de résilience technologique. Le Digital Operational Resilience Act (DORA) de l'Union européenne impose une gestion des risques ICT devant tenir compte des menaces émergentes, y compris le calcul quantique.
 
@@ -32,7 +32,7 @@ Les implications couvrent l'ensemble de l'infrastructure de paiement :
 
 **Systèmes de paiement en temps réel :** Faster Payments (UK), FedNow (US) et NPP (Australie) partagent tous la même dépendance aux primitives cryptographiques classiques pour l'authentification des messages et la vérification des participants.
 
-**Conformité et données à longue durée de vie :** Les enregistrements de paiement conservés à des fins réglementaires — souvent imposés pour cinq à dix ans ou plus — survivront aux garanties de sécurité de la cryptographie qui les protégeait au moment de leur création. Les programmes de migration [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) doivent prendre en compte la durée de conservation cryptographique des données qu'ils produisent.
+**Conformité et données à longue durée de vie :** Les enregistrements de paiement conservés à des fins réglementaires, souvent imposés pour cinq à dix ans ou plus, survivront aux garanties de sécurité de la cryptographie qui les protégeait au moment de leur création. Les programmes de migration [ISO 20022](/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001/index.html) doivent prendre en compte la durée de conservation cryptographique des données qu'ils produisent.
 
 **Blockchain et registres distribués :** Les plateformes d'actifs numériques et les instruments de paiement tokenisés qui dépendent de la cryptographie sur courbe elliptique font face à une menace directe et bien comprise des algorithmes quantiques.
 
@@ -44,7 +44,7 @@ La transition vers une cryptographie quantique-résistante n'est pas une mise à
 
 **Adoption d'algorithmes post-quantiques :** Le NIST a standardisé ML-KEM (FIPS 203) pour l'encapsulation de clés et ML-DSA (FIPS 204) pour les signatures numériques. Les organisations devraient commencer à tester ces algorithmes dans des environnements hors production et développer des feuilles de route de migration pour les systèmes critiques.
 
-**Agilité cryptographique :** Les systèmes doivent être conçus — ou refactorisés — de sorte que les algorithmes cryptographiques puissent être remplacés sans nécessiter de refonte applicative complète. Ce principe s'applique aussi bien aux passerelles de paiement, qu'à la messagerie intermédiaire et aux API clients.
+**Agilité cryptographique :** Les systèmes doivent être conçus, ou refactorisés, de sorte que les algorithmes cryptographiques puissent être remplacés sans nécessiter de refonte applicative complète. Ce principe s'applique aussi bien aux passerelles de paiement, qu'à la messagerie intermédiaire et aux API clients.
 
 **Approches hybrides :** Durant la période de transition, les schémas cryptographiques hybrides qui combinent algorithmes classiques et post-quantiques offrent une défense en profondeur. Cette approche préserve la rétrocompatibilité tout en introduisant la résistance quantique.
 
@@ -52,7 +52,7 @@ La transition vers une cryptographie quantique-résistante n'est pas une mise à
 
 L'Emerging Payments Association Asia (EPAA) a établi son Groupe de travail Quantum Safe Cryptography pour adresser ces défis par une action industrielle coordonnée. Le groupe de travail rassemble des participants de l'ensemble de l'écosystème des paiements, incluant IBM, HSBC, KPMG, JPMorgan Chase et PayPal, entre autres.
 
-Lors d'ateliers tenus à Sydney, Hong Kong et Singapour, le groupe de travail a développé un cadre partagé pour évaluer le risque quantique dans les systèmes de paiement et identifier des voies de migration pratiques. Le livre blanc qui en résulte — [Quantum-Safe Payments: Why the Payments Industry Must Act Now][epaa] — représente une position consensuelle sur l'urgence et l'ampleur du défi.
+Lors d'ateliers tenus à Sydney, Hong Kong et Singapour, le groupe de travail a développé un cadre partagé pour évaluer le risque quantique dans les systèmes de paiement et identifier des voies de migration pratiques. Le livre blanc qui en résulte, [Quantum-Safe Payments: Why the Payments Industry Must Act Now][epaa], représente une position consensuelle sur l'urgence et l'ampleur du défi.
 
 L'analyse du groupe de travail conclut que la préparation quantique-résistante est une décision d'infrastructure actuelle, et non future. Les organisations qui temporisent s'exposent à ne plus pouvoir satisfaire aux attentes réglementaires, à protéger les données à longue durée de vie, ou à maintenir l'interopérabilité avec des partenaires déjà migrés.
 

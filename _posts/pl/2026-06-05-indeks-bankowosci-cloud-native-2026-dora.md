@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Wzór płytki obwodu drukowanego przechodzący w panoramę miasta — wizualny rejestr wybrany dla bankowości cloud-native: prymitywy inżynierii platformy wpięte w operacyjną tkankę banku."
+banner_alt: "Wzór płytki obwodu drukowanego przechodzący w panoramę miasta: wizualny rejestr wybrany dla bankowości cloud-native: prymitywy inżynierii platformy wpięte w operacyjną tkankę banku."
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp"
@@ -36,8 +36,8 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Indeks bankowości cloud-native 2026"
 short_name: "sebastienrousseau"
-subtitle: "Odporność chmury w reżimie DORA weszła w fazę audytu. Decyzje z inżynierii platformy podjęte w latach 2024-2025 stanowią to, co cykl nadzorczy 2026 bierze pod lupę — Kubernetes paved roads, portal Backstage, GitOps, Open Policy Agent na admisji, OpenTelemetry end-to-end — produkując dowody do rejestru z Artykułu 8 jako artefakt wdrożeniowy, a nie podczas egzaminu."
-excerpt: "Inżynierski plan działania dla bankowości cloud-native w fazie audytu DORA. Pięć prymitywów inżynierii platformy — Kubernetes paved roads, portal Backstage, GitOps przez ArgoCD, admisja Open Policy Agent, OpenTelemetry end-to-end — produkuje dowody do rejestru z Artykułu 8 z prędkością pipeline'u. Coroczny test wykonania wyjścia dla CIF zależnych od CTPP wobec celów RTO z analizy BIA. Opcje suwerennej chmury (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) traktowane jako decyzje inżynierskie, nie marketingowe."
+subtitle: "Odporność chmury w reżimie DORA weszła w fazę audytu. Decyzje z inżynierii platformy podjęte w latach 2024-2025 stanowią to, co cykl nadzorczy 2026 bierze pod lupę (Kubernetes paved roads, portal Backstage, GitOps, Open Policy Agent na admisji, OpenTelemetry end-to-end) produkując dowody do rejestru z Artykułu 8 jako artefakt wdrożeniowy, a nie podczas egzaminu."
+excerpt: "Inżynierski plan działania dla bankowości cloud-native w fazie audytu DORA. Pięć prymitywów inżynierii platformy (Kubernetes paved roads, portal Backstage, GitOps przez ArgoCD, admisja Open Policy Agent, OpenTelemetry end-to-end) produkuje dowody do rejestru z Artykułu 8 z prędkością pipeline'u. Coroczny test wykonania wyjścia dla CIF zależnych od CTPP wobec celów RTO z analizy BIA. Opcje suwerennej chmury (AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu, Thales / S3NS) traktowane jako decyzje inżynierskie, nie marketingowe."
 tags: "cloud native banking, DORA, inżynieria platformy, odporność chmury, suwerenna chmura, odporność operacyjna, ISO 20022, kryptografia postkwantowa, AI, open source"
 theme-color: "0, 83, 191"
 title: "Indeks bankowości cloud-native w 2026: DORA, inżynieria platformy, suwerenna chmura i odporność operacyjna"
@@ -88,29 +88,29 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Bankowość cloud-native w 2026 weszła w fazę audytu DORA, nie w fazę przygotowań. Reżim obowiązuje od 17 stycznia 2025; reżim wyznaczania CTPP w trybie Artykułów 28-44 otwiera się przez lata 2025-2026; AWS, Microsoft (Azure), Google (GCP) i Salesforce — wszyscy znajdują się w obrębie lub blisko perymetru wyznaczania; [priorytety nadzorcze EBC 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety Nadzoru Bankowego EBC 2026-28") zawierają jednoznaczne programy dotyczące gotowości na zakłócenia w chmurze oraz testów penetracyjnych prowadzonych pod kątem zagrożeń. Praca inżynierska, która ma znaczenie, to prymitywy inżynierii platformy — paved roads na Kubernetes plus Backstage plus OPA plus OpenTelemetry — produkujące dowody do rejestru z Artykułu 8 DORA z prędkością pipeline'u wdrożeniowego, w połączeniu z przetestowanymi dowodami wykonania wyjścia, które odróżniają wiarygodną substytucyjność od teatru dokumentacyjnego.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Bankowość cloud-native w 2026 weszła w fazę audytu DORA, nie w fazę przygotowań. Reżim obowiązuje od 17 stycznia 2025; reżim wyznaczania CTPP w trybie Artykułów 28-44 otwiera się przez lata 2025-2026; AWS, Microsoft (Azure), Google (GCP) i Salesforce: wszyscy znajdują się w obrębie lub blisko perymetru wyznaczania; [priorytety nadzorcze EBC 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety Nadzoru Bankowego EBC 2026-28") zawierają jednoznaczne programy dotyczące gotowości na zakłócenia w chmurze oraz testów penetracyjnych prowadzonych pod kątem zagrożeń. Praca inżynierska, która ma znaczenie, to prymitywy inżynierii platformy, paved roads na Kubernetes plus Backstage plus OPA plus OpenTelemetry, produkujące dowody do rejestru z Artykułu 8 DORA z prędkością pipeline'u wdrożeniowego, w połączeniu z przetestowanymi dowodami wykonania wyjścia, które odróżniają wiarygodną substytucyjność od teatru dokumentacyjnego.</p>
 <p class="post-lead-heading"><strong>Kluczowe wnioski</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Odporność chmury w DORA jest w aktywnym egzekwowaniu.</strong> Artykuł 6 (ramy zarządzania ryzykiem ICT), Artykuł 8 (rejestr informacji + ITS), Artykuł 18 (raportowanie incydentów w 4 godziny), Artykuł 26 (TLPT zgodny z TIBER-EU), Artykuły 28-44 (reżim CTPP) — wszystkie obowiązują od 17 stycznia 2025. Narracja "przygotowujemy się do DORA" jest spóźniona o dwa cykle regulacyjne.</li>
+  <li><strong>Odporność chmury w DORA jest w aktywnym egzekwowaniu.</strong> Artykuł 6 (ramy zarządzania ryzykiem ICT), Artykuł 8 (rejestr informacji + ITS), Artykuł 18 (raportowanie incydentów w 4 godziny), Artykuł 26 (TLPT zgodny z TIBER-EU), Artykuły 28-44 (reżim CTPP): wszystkie obowiązują od 17 stycznia 2025. Narracja "przygotowujemy się do DORA" jest spóźniona o dwa cykle regulacyjne.</li>
   <li><strong>Reżim wyznaczania CTPP otwiera się.</strong> AWS, Microsoft (Azure), Google (GCP) i Salesforce znajdują się w obrębie lub blisko perymetru wyznaczania. Wyznaczenie daje Europejskim Urzędom Nadzoru bezpośrednie kompetencje nadzorcze: żądania informacji, inspekcje na miejscu, rekomendacje nadzorcze. Koncentracja dostawcy chmury jest dziś regulowanym wskaźnikiem nadzorczym.</li>
   <li><strong>Inżynieria platformy to produkt modelu operacyjnego.</strong> Pięć nazwanych prymitywów środowiska wykonawczego: paved roads na bazie Kubernetes, portal deweloperski Backstage (lub odpowiednik), GitOps przez ArgoCD lub Flux, Open Policy Agent na admisji, OpenTelemetry end-to-end. Dowody z prędkością pipeline'u biją pakiety dokumentacji składane pod egzamin.</li>
-  <li><strong>Suwerenna chmura to inżynieria, nie marketing.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, partnerstwa suwerenne Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud oraz opcje zgodne z Gaia-X — każda adresuje konkretny wymiar Schrems II + Artykuł 28 DORA + outsourcing EBA/GL/2019/02. Żadna nie jest rozwiązaniem pod klucz.</li>
-  <li><strong>Przetestowane dowody wyjścia to czynnik różnicujący.</strong> Paragrafy 81 oraz 113-117 EBA/GL/2019/02 wymagają oceny substytucyjności i dowodu wykonania strategii wyjścia — nie samego PDF-u z planem. Tabletop kwartalny nie wystarczy; nadzorcy oczekują co najmniej jednego rocznego, kompleksowego testu wykonania wyjścia dla każdej krytycznej lub istotnej funkcji.</li>
-  <li><strong>Wartości RTO i RPO pochodzą z inwentaryzacji CIF, a nie z wygody inżynierskiej.</strong> Każda krytyczna lub istotna funkcja (CIF) ma poziomowy cel RTO / RPO — typowo 2h / 15min dla Tier 1, 4h / 1h dla Tier 2, 24h / 4h dla Tier 3 — wyprowadzony z analizy wpływu biznesowego instytucji, a nie z tego, co może dostarczyć zespół platformy.</li>
+  <li><strong>Suwerenna chmura to inżynieria, nie marketing.</strong> AWS European Sovereign Cloud, Microsoft EU Data Boundary, partnerstwa suwerenne Google Cloud (Bleu, Thales / S3NS), Oracle EU Sovereign Cloud oraz opcje zgodne z Gaia-X: każda adresuje konkretny wymiar Schrems II + Artykuł 28 DORA + outsourcing EBA/GL/2019/02. Żadna nie jest rozwiązaniem pod klucz.</li>
+  <li><strong>Przetestowane dowody wyjścia to czynnik różnicujący.</strong> Paragrafy 81 oraz 113-117 EBA/GL/2019/02 wymagają oceny substytucyjności i dowodu wykonania strategii wyjścia: nie samego PDF-u z planem. Tabletop kwartalny nie wystarczy; nadzorcy oczekują co najmniej jednego rocznego, kompleksowego testu wykonania wyjścia dla każdej krytycznej lub istotnej funkcji.</li>
+  <li><strong>Wartości RTO i RPO pochodzą z inwentaryzacji CIF, a nie z wygody inżynierskiej.</strong> Każda krytyczna lub istotna funkcja (CIF) ma poziomowy cel RTO / RPO (typowo 2h / 15min dla Tier 1, 4h / 1h dla Tier 2, 24h / 4h dla Tier 3) wyprowadzony z analizy wpływu biznesowego instytucji, a nie z tego, co może dostarczyć zespół platformy.</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-Bankowość cloud-native w 2026 weszła w fazę audytu DORA. [Rozporządzenie (UE) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Rozporządzenie o operacyjnej odporności cyfrowej") obowiązuje od 17 stycznia 2025. Reżim wyznaczania krytycznego zewnętrznego dostawcy (CTPP) w trybie Artykułów 28-44 otwiera się przez lata 2025-2026, a AWS, Microsoft (Azure), Google (GCP) i Salesforce znajdują się w obrębie lub blisko perymetru wyznaczania. Europejskie Urzędy Nadzoru (EBA, EIOPA, ESMA) opublikowały finalne RTS i ITS dotyczące [Rejestru informacji ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ITS Europejskich Urzędów Nadzoru — Rejestr informacji") w 2024. Zespół Nadzoru Bankowego EBC ma jednoznaczne programy dotyczące gotowości na zakłócenia w chmurze oraz testów penetracyjnych prowadzonych pod kątem zagrożeń w [priorytetach nadzorczych 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety nadzorcze 2026-28"). Pytanie instytucjonalne nie brzmi już, czy dostosować strategię chmury do DORA — to jest rozstrzygnięte — lecz czy prymitywy inżynierii platformy danej instytucji produkują dowody z prędkością pipeline'u wdrożeniowego, czy raczej w plikach PDF składanych na tydzień przed egzaminem.
+Bankowość cloud-native w 2026 weszła w fazę audytu DORA. [Rozporządzenie (UE) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Rozporządzenie o operacyjnej odporności cyfrowej") obowiązuje od 17 stycznia 2025. Reżim wyznaczania krytycznego zewnętrznego dostawcy (CTPP) w trybie Artykułów 28-44 otwiera się przez lata 2025-2026, a AWS, Microsoft (Azure), Google (GCP) i Salesforce znajdują się w obrębie lub blisko perymetru wyznaczania. Europejskie Urzędy Nadzoru (EBA, EIOPA, ESMA) opublikowały finalne RTS i ITS dotyczące [Rejestru informacji ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ITS Europejskich Urzędów Nadzoru: Rejestr informacji") w 2024. Zespół Nadzoru Bankowego EBC ma jednoznaczne programy dotyczące gotowości na zakłócenia w chmurze oraz testów penetracyjnych prowadzonych pod kątem zagrożeń w [priorytetach nadzorczych 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety nadzorcze 2026-28"). Pytanie instytucjonalne nie brzmi już, czy dostosować strategię chmury do DORA, to jest rozstrzygnięte, lecz czy prymitywy inżynierii platformy danej instytucji produkują dowody z prędkością pipeline'u wdrożeniowego, czy raczej w plikach PDF składanych na tydzień przed egzaminem.
 
 ---
 
 > **Podsumowanie wykonawcze / Kluczowe wnioski**
 >
-> - **Odporność chmury w DORA w aktywnym egzekwowaniu od 17 stycznia 2025.** Artykuły 6, 8, 18, 26 oraz 28-44 — wszystkie obowiązują. Ustalenia nadzorcze z pierwszej fali egzaminów wpłynęły w IV kwartale 2025. Narracja "przygotowań" jest spóźniona o dwa cykle.
-> - **Reżim wyznaczania CTPP otwiera się.** AWS, Microsoft, Google, Salesforce — wewnątrz lub blisko. Wyznaczenie daje EUN bezpośrednie kompetencje nadzorcze, w tym żądania informacji, inspekcje na miejscu i rekomendacje nadzorcze.
+> - **Odporność chmury w DORA w aktywnym egzekwowaniu od 17 stycznia 2025.** Artykuły 6, 8, 18, 26 oraz 28-44: wszystkie obowiązują. Ustalenia nadzorcze z pierwszej fali egzaminów wpłynęły w IV kwartale 2025. Narracja "przygotowań" jest spóźniona o dwa cykle.
+> - **Reżim wyznaczania CTPP otwiera się.** AWS, Microsoft, Google, Salesforce: wewnątrz lub blisko. Wyznaczenie daje EUN bezpośrednie kompetencje nadzorcze, w tym żądania informacji, inspekcje na miejscu i rekomendacje nadzorcze.
 > - **Inżynieria platformy jest produktem do dostarczenia.** Paved roads na Kubernetes (EKS / AKS / GKE / OpenShift), portal deweloperski w stylu Backstage, GitOps (ArgoCD lub Flux), Open Policy Agent na admisji, OpenTelemetry end-to-end. Pięć nazwanych prymitywów; brak któregokolwiek to ustalenie nadzorcze.
-> - **Suwerenna chmura to inżynieria, nie marketing.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — każdy adresuje konkretny wymiar Schrems II + Artykuł 28 DORA; żaden nie jest rozwiązaniem pod klucz.
+> - **Suwerenna chmura to inżynieria, nie marketing.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: każdy adresuje konkretny wymiar Schrems II + Artykuł 28 DORA; żaden nie jest rozwiązaniem pod klucz.
 > - **Przetestowane dowody wyjścia są wymagane.** Paragrafy 81 oraz 113-117 EBA/GL/2019/02. Tabletop kwartalny nie wystarczy; nadzorcy oczekują rocznego, kompleksowego testu wykonania wyjścia dla każdej krytycznej lub istotnej funkcji.
 > - **RTO / RPO z inwentaryzacji CIF.** Tier 1: 2h / 15min. Tier 2: 4h / 1h. Tier 3: 24h / 4h. Wyprowadzone z analizy wpływu biznesowego, a nie z możliwości zespołu platformy.
 >
@@ -120,7 +120,7 @@ Bankowość cloud-native w 2026 weszła w fazę audytu DORA. [Rozporządzenie (U
 
 Trzy powody, dla których narracja "przygotowań" jest w 2026 błędna.
 
-**Po pierwsze, harmonogram.** DORA została opublikowana w grudniu 2022. Dwudziestoczteromiesięczny okres stosowania zakończył się 17 stycznia 2025. Finalne RTS i ITS Europejskich Urzędów Nadzoru — w tym ITS dotyczący Rejestru informacji wykorzystywany przy wyznaczaniu CTPP — zostały opublikowane w 2024. Pierwsza fala egzaminów nadzorczych przebiegła przez 2025; ustalenia dotyczące kompletności ram zarządzania ryzykiem ICT z Artykułu 6 oraz uzgodnienia rejestru z Artykułu 8 wpłynęły w IV kwartale 2025 do wielu instytucji pierwszego poziomu.
+**Po pierwsze, harmonogram.** DORA została opublikowana w grudniu 2022. Dwudziestoczteromiesięczny okres stosowania zakończył się 17 stycznia 2025. Finalne RTS i ITS Europejskich Urzędów Nadzoru, w tym ITS dotyczący Rejestru informacji wykorzystywany przy wyznaczaniu CTPP, zostały opublikowane w 2024. Pierwsza fala egzaminów nadzorczych przebiegła przez 2025; ustalenia dotyczące kompletności ram zarządzania ryzykiem ICT z Artykułu 6 oraz uzgodnienia rejestru z Artykułu 8 wpłynęły w IV kwartale 2025 do wielu instytucji pierwszego poziomu.
 
 **Po drugie, reżim wyznaczania CTPP.** Artykuł 31 określa kryteria wyznaczenia krytycznego zewnętrznego dostawcy: systemowy wpływ w przypadku awarii, krytyczność świadczonych usług, skala i złożoność usług, substytucyjność. EUN prowadzą rejestr i publikują decyzje o wyznaczeniu. AWS, Microsoft (Azure), Google (GCP) i Salesforce znajdują się w obrębie lub blisko perymetru wyznaczania, w zależności od udziału w rynku usług finansowych w poszczególnych państwach członkowskich. Wyznaczenie daje wiodącemu nadzorcy (jednemu z EUN, przydzielonemu na dostawcę) bezpośrednie uprawnienia nadzorcze: żądania informacji na podstawie Artykułu 37, inspekcje na miejscu na podstawie Artykułu 38, rekomendacje na podstawie Artykułu 35 oraz reżim publicznego ujawniania na podstawie Artykułu 41. Banki nadzorowane w zakresie tych CTPP podlegają odpowiadającym oczekiwaniom nadzorczym dotyczącym tego, jak zarządzają tą wyznaczoną zależnością.
 
@@ -144,11 +144,11 @@ Narracja na 2026 nie brzmi "DORA nadchodzi"; brzmi "ustalenia z egzaminów DORA 
 | Sygnał | Co oznacza dla banków | Źródło |
 |---|---|---|
 | **DORA w aktywnym egzekwowaniu od 17 stycznia 2025** | Ustalenia nadzorcze pierwszej fali wpłynęły w IV kw. 2025; ustalenia drugiej fali oczekiwane do II półrocza 2026 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Wyznaczanie CTPP otwiera się przez lata 2025-2026** | AWS, Microsoft, Google, Salesforce wewnątrz lub blisko perymetru; wyznaczenie daje EUN bezpośrednie kompetencje nadzorcze | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — Bezpośredni nadzór i nadzór nad DORA") |
+| **Wyznaczanie CTPP otwiera się przez lata 2025-2026** | AWS, Microsoft, Google, Salesforce wewnątrz lub blisko perymetru; wyznaczenie daje EUN bezpośrednie kompetencje nadzorcze | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: Bezpośredni nadzór i nadzór nad DORA") |
 | **Priorytety nadzorcze EBC 2026-28 wyraźnie nazywają zakłócenie chmury** | Modelowane scenariusze nadzorcze testują zdolność do zaabsorbowania długotrwałej awarii wyznaczonego CTPP | [Nadzór Bankowy EBC ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety nadzorcze 2026-28") |
 | **TIBER-EU dostosowany do Artykułu 26 DORA** | Zakres TLPT pokrywa krytyczne / istotne funkcje, w tym usługi hostowane w chmurze | [TIBER-EU EBC ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Wytyczne EBA dotyczące outsourcingu (EBA/GL/2019/02) sprzęgają się z Artykułem 28 DORA** | Faktyczna obecność (¶64), ocena substytucyjności (¶81), strategia wyjścia (¶113-117) — paragrafy, które nadzorcy realnie testują | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Wytyczne EBA dotyczące outsourcingu") |
-| **Projekt EU Cloud Services Scheme (EUCS) postępuje** | Przyszły schemat certyfikacji suwerennej chmury w ramach EU Cybersecurity Act; projekt opublikowany przez ENISA | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Schemat cyberbezpieczeństwa dla usług chmurowych") |
+| **Wytyczne EBA dotyczące outsourcingu (EBA/GL/2019/02) sprzęgają się z Artykułem 28 DORA** | Faktyczna obecność (¶64), ocena substytucyjności (¶81), strategia wyjścia (¶113-117): paragrafy, które nadzorcy realnie testują | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Wytyczne EBA dotyczące outsourcingu") |
+| **Projekt EU Cloud Services Scheme (EUCS) postępuje** | Przyszły schemat certyfikacji suwerennej chmury w ramach EU Cybersecurity Act; projekt opublikowany przez ENISA | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Schemat cyberbezpieczeństwa dla usług chmurowych") |
 
 ## Inżynieria platformy: pięć nazwanych prymitywów
 
@@ -156,15 +156,15 @@ Dojrzałość cloud-native w 2026 sprowadza się do pięciu prymitywów inżynie
 
 ### 1. Paved roads na bazie Kubernetes
 
-Każdy CIF działa na zarządzanej platformie Kubernetes — EKS, AKS, GKE lub OpenShift na wyznaczonym CTPP, ewentualnie alternatywa zarządzana przez dostawcę. Zespół platformy operuje pojedynczym wzorcem golden cluster z kontrolowanym odchyleniem: węzły z udokumentowanego obrazu bazowego; izolacja typu namespace-per-team; profil pod-security-standards-restricted; polityki sieciowe; iniekcja service mesh (Istio lub Linkerd) dla uwierzytelniania i obserwowalności między usługami. Nowe usługi wchodzą na paved road poprzez szablonowy proces onboardingowy, który produkuje wpis do rejestru z Artykułu 8 jako artefakt wdrożeniowy.
+Każdy CIF działa na zarządzanej platformie Kubernetes: EKS, AKS, GKE lub OpenShift na wyznaczonym CTPP, ewentualnie alternatywa zarządzana przez dostawcę. Zespół platformy operuje pojedynczym wzorcem golden cluster z kontrolowanym odchyleniem: węzły z udokumentowanego obrazu bazowego; izolacja typu namespace-per-team; profil pod-security-standards-restricted; polityki sieciowe; iniekcja service mesh (Istio lub Linkerd) dla uwierzytelniania i obserwowalności między usługami. Nowe usługi wchodzą na paved road poprzez szablonowy proces onboardingowy, który produkuje wpis do rejestru z Artykułu 8 jako artefakt wdrożeniowy.
 
 ### 2. Portal deweloperski w stylu Backstage
 
-Centralny portal deweloperski — referencyjną implementacją jest open-source'owy [Backstage ⧉](https://backstage.io/ "Portal deweloperski Backstage") Spotify, z różnymi alternatywami korporacyjnymi — stanowi system zapisu tego, co gdzie działa. Katalog wymienia każdą usługę, właściciela, zależności, klasyfikację krytyczności, runbook, rotację on-call. Portal sprzęga się z rejestrem z Artykułu 8: każdy wpis w katalogu mapuje się na wpis w rejestrze; wpisy bez referencji do rejestru powodują niepowodzenie CI; wpisy w rejestrze bez obecności w katalogu wyzwalają alerty wyprzedzające nadzorcę.
+Centralny portal deweloperski: referencyjną implementacją jest open-source'owy [Backstage ⧉](https://backstage.io/ "Portal deweloperski Backstage") Spotify, z różnymi alternatywami korporacyjnymi: stanowi system zapisu tego, co gdzie działa. Katalog wymienia każdą usługę, właściciela, zależności, klasyfikację krytyczności, runbook, rotację on-call. Portal sprzęga się z rejestrem z Artykułu 8: każdy wpis w katalogu mapuje się na wpis w rejestrze; wpisy bez referencji do rejestru powodują niepowodzenie CI; wpisy w rejestrze bez obecności w katalogu wyzwalają alerty wyprzedzające nadzorcę.
 
 ### 3. Wdrożenia GitOps przez ArgoCD lub Flux
 
-Wdrożenia produkcyjne idą przez kontroler GitOps — ArgoCD lub Flux to standard produkcyjny w 2026 — który uzgadnia deklaratywny stan wersjonowany w Git z działającym klastrem. Ręczne `kubectl apply` jest wyłączone; jedyną drogą na produkcję jest scalony pull request. Repozytorium Git to ślad audytowy; nadzorcy pytający "pokażcie konfigurację usługi X na datę Y" dostają tag Git, nie zrzut ekranu.
+Wdrożenia produkcyjne idą przez kontroler GitOps, ArgoCD lub Flux to standard produkcyjny w 2026, który uzgadnia deklaratywny stan wersjonowany w Git z działającym klastrem. Ręczne `kubectl apply` jest wyłączone; jedyną drogą na produkcję jest scalony pull request. Repozytorium Git to ślad audytowy; nadzorcy pytający "pokażcie konfigurację usługi X na datę Y" dostają tag Git, nie zrzut ekranu.
 
 ### 4. Open Policy Agent na admisji
 
@@ -172,7 +172,7 @@ Open Policy Agent (OPA) siedzi w łańcuchu admisji klastra, egzekwując polityk
 
 ### 5. OpenTelemetry end-to-end
 
-Każda usługa emituje ślady, metryki i logi OpenTelemetry. Zespół platformy operuje scentralizowanym pipeline'em obserwowalności — typowo Tempo lub Jaeger dla śladów, Prometheus dla metryk, Loki lub OpenSearch dla logów — który wystawia stan CIF end-to-end, mapowanie zależności i dane wejściowe do klasyfikacji incydentu. Okno 4-godzinne na klasyfikację z Artykułu 18 startuje od wykrycia; pipeline OTel skraca drogę od wykrycia do klasyfikacji do odpytania w bazie, a nie do spotkania triage.
+Każda usługa emituje ślady, metryki i logi OpenTelemetry. Zespół platformy operuje scentralizowanym pipeline'em obserwowalności (typowo Tempo lub Jaeger dla śladów, Prometheus dla metryk, Loki lub OpenSearch dla logów) który wystawia stan CIF end-to-end, mapowanie zależności i dane wejściowe do klasyfikacji incydentu. Okno 4-godzinne na klasyfikację z Artykułu 18 startuje od wykrycia; pipeline OTel skraca drogę od wykrycia do klasyfikacji do odpytania w bazie, a nie do spotkania triage.
 
 ## Suwerenna chmura jako inżynieria, nie marketing
 
@@ -217,21 +217,21 @@ Każda krytyczna lub istotna funkcja mapuje się na klasyfikację poziomu wyprow
 | **Tier 3 (important)** | Raportowanie i sprawozdawczość regulacyjna, bazy wiedzy dla klientów, wewnętrzne platformy do współpracy | 24 godziny | 4 godziny |
 | **Tier 4 (non-critical)** | Wewnętrzne systemy HR, narzędzia marketingowe, raportowanie bez kontaktu z klientem | 72 godziny | 24 godziny |
 
-Te liczby są ilustracyjne — własna BIA instytucji produkuje własne. Produkt inżynierii platformy do dostarczenia to przetestowana regresyjnie zdolność do osiągania celów z BIA, udowodniona poprzez zautomatyzowane testowanie DR na poziomie usługi i zwalidowana corocznym testem wykonania wyjścia dla CIF zależnych od CTPP.
+Te liczby są ilustracyjne: własna BIA instytucji produkuje własne. Produkt inżynierii platformy do dostarczenia to przetestowana regresyjnie zdolność do osiągania celów z BIA, udowodniona poprzez zautomatyzowane testowanie DR na poziomie usługi i zwalidowana corocznym testem wykonania wyjścia dla CIF zależnych od CTPP.
 
 ## Co to oznacza dla różnych typów banków
 
 ### Globalne banki o znaczeniu systemowym
 
-Trudnym problemem jest skala w wielu liniach biznesowych: tysiące usług, setki CIF, wielokrotne ekspozycje na wyznaczone CTPP w produktach, jurysdykcjach i profilach odporności. Inwestycja to centralna zdolność inżynierii platformy — Kubernetes paved roads, portal Backstage, GitOps, OPA, OTel — która produkuje uzgodnienie rejestru z Artykułu 8, mapę koncentracji CTPP oraz zdolność wykonania wyjścia CIF po CIF bez budowania na zamówienie w każdej linii biznesowej.
+Trudnym problemem jest skala w wielu liniach biznesowych: tysiące usług, setki CIF, wielokrotne ekspozycje na wyznaczone CTPP w produktach, jurysdykcjach i profilach odporności. Inwestycja to centralna zdolność inżynierii platformy (Kubernetes paved roads, portal Backstage, GitOps, OPA, OTel) która produkuje uzgodnienie rejestru z Artykułu 8, mapę koncentracji CTPP oraz zdolność wykonania wyjścia CIF po CIF bez budowania na zamówienie w każdej linii biznesowej.
 
 ### Banki uniwersalne i średniej wielkości
 
-Inwestycja w inżynierię platformy jest na tym poziomie uzasadniona, ale jej zakres jest ograniczony: wybierz dwa lub trzy CIF o najwyższej krytyczności, zbuduj wokół nich wzorzec paved road, zaakceptuj, że legacy estate kontynuuje pod istniejącymi kontrolami w średnim terminie. Pozycjonowanie nadzorcze jest ważniejsze niż szerokość platformy — możliwość przedstawienia dowodów integralności rejestru z Artykułu 8 DORA i przetestowanego wyjścia dla trzech najważniejszych CIF pokrywa główne obawy nadzorcy.
+Inwestycja w inżynierię platformy jest na tym poziomie uzasadniona, ale jej zakres jest ograniczony: wybierz dwa lub trzy CIF o najwyższej krytyczności, zbuduj wokół nich wzorzec paved road, zaakceptuj, że legacy estate kontynuuje pod istniejącymi kontrolami w średnim terminie. Pozycjonowanie nadzorcze jest ważniejsze niż szerokość platformy: możliwość przedstawienia dowodów integralności rejestru z Artykułu 8 DORA i przetestowanego wyjścia dla trzech najważniejszych CIF pokrywa główne obawy nadzorcy.
 
 ### Banki regionalne i mniejsze
 
-Wybór dostawcy zamiast budowy wewnętrznej. Wybierz dostawcę platformy bankowej, którego architektura natywna dla Kubernetes jest udokumentowana, którego integracja z rejestrem z Artykułu 8 jest wbudowana, a którego zobowiązania co do treści umownej z Artykułu 28 DORA są jasne. Wewnętrzna zdolność inżynierska dotyczy konfiguracji, monitoringu i reakcji na incydenty — nie budowy platformy.
+Wybór dostawcy zamiast budowy wewnętrznej. Wybierz dostawcę platformy bankowej, którego architektura natywna dla Kubernetes jest udokumentowana, którego integracja z rejestrem z Artykułu 8 jest wbudowana, a którego zobowiązania co do treści umownej z Artykułu 28 DORA są jasne. Wewnętrzna zdolność inżynierska dotyczy konfiguracji, monitoringu i reakcji na incydenty: nie budowy platformy.
 
 ### Fintechy, PSP oraz dostawcy SaaS obsługujący banki
 
@@ -239,7 +239,7 @@ Pytanie produktowe dla dostawców sprzedających do banków UE w 2026 brzmi, czy
 
 ## Wnioski
 
-Odporność chmury w DORA weszła w fazę audytu. Decyzje z inżynierii platformy podjęte w latach 2024-2025 stanowią to, co cykl nadzorczy 2026 bierze pod lupę. Instytucje, które będą wiarygodne dla EBC i EBA w latach 2026-2028, to te prowadzące Kubernetes paved roads z portalami w stylu Backstage oraz wdrożenia GitOps pod admisją Open Policy Agent, z OpenTelemetry end-to-end — produkujące dowody do rejestru z Artykułu 8 jako artefakt wdrożeniowy oraz przetestowane dowody wykonania wyjścia jako roczny cykl, a nie odpowiedź na żądanie nadzorcze.
+Odporność chmury w DORA weszła w fazę audytu. Decyzje z inżynierii platformy podjęte w latach 2024-2025 stanowią to, co cykl nadzorczy 2026 bierze pod lupę. Instytucje, które będą wiarygodne dla EBC i EBA w latach 2026-2028, to te prowadzące Kubernetes paved roads z portalami w stylu Backstage oraz wdrożenia GitOps pod admisją Open Policy Agent, z OpenTelemetry end-to-end: produkujące dowody do rejestru z Artykułu 8 jako artefakt wdrożeniowy oraz przetestowane dowody wykonania wyjścia jako roczny cykl, a nie odpowiedź na żądanie nadzorcze.
 
 Instytucje, które tych inwestycji nie poczyniły, dowiedzą się, czy ich druga linia compliance zaabsorbuje pierwszą rundę ustaleń nadzorczych, zanim nadejdzie druga.
 
@@ -265,13 +265,13 @@ Pięć sprzęgających się prymitywów inżynierii platformy: Kubernetes paved 
 
 **Jak często wykonanie wyjścia musi być testowane?**
 
-Coroczny kompleksowy test wykonania wyjścia na CIF zależny od wyznaczonego CTPP. Ćwiczenia tabletop i przeglądy dokumentów nie wystarczą. Test musi wyprodukować time-to-restore, dowód przenoszalności danych, równoważność funkcjonalną oraz dowód kosztowy — zmierzone wobec celów RTO i RPO z analizy BIA.
+Coroczny kompleksowy test wykonania wyjścia na CIF zależny od wyznaczonego CTPP. Ćwiczenia tabletop i przeglądy dokumentów nie wystarczą. Test musi wyprodukować time-to-restore, dowód przenoszalności danych, równoważność funkcjonalną oraz dowód kosztowy: zmierzone wobec celów RTO i RPO z analizy BIA.
 
 ## Bibliografia
 
-- Unia Europejska, (2022). [Rozporządzenie (UE) 2022/2554 — Rozporządzenie o operacyjnej odporności cyfrowej (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- Europejski Urząd Nadzoru Bankowego, (2019). [EBA/GL/2019/02 — Wytyczne dotyczące ustaleń outsourcingowych ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Wytyczne EBA dotyczące outsourcingu").
-- Europejski Urząd Nadzoru Bankowego, (2026). [Rozporządzenie o operacyjnej odporności cyfrowej ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — Bezpośredni nadzór i nadzór nad DORA").
+- Unia Europejska, (2022). [Rozporządzenie (UE) 2022/2554: Rozporządzenie o operacyjnej odporności cyfrowej (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- Europejski Urząd Nadzoru Bankowego, (2019). [EBA/GL/2019/02: Wytyczne dotyczące ustaleń outsourcingowych ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "Wytyczne EBA dotyczące outsourcingu").
+- Europejski Urząd Nadzoru Bankowego, (2026). [Rozporządzenie o operacyjnej odporności cyfrowej ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: Bezpośredni nadzór i nadzór nad DORA").
 - Europejskie Urzędy Nadzoru, (2024). [Raport końcowy w sprawie ITS dotyczącego Rejestru informacji w trybie DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ITS Europejskich Urzędów Nadzoru").
 - Nadzór Bankowy EBC, (2025). [Priorytety nadzorcze 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety EBC 2026-28").
 - Europejski Bank Centralny, (2024). [Ramy TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

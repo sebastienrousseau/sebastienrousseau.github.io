@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>摘要。</strong> 2026 年的可编程流动性把 AI 预测、代币化存款、实时支付通道、虚拟账户、稳定币与资金管理系统编织为一个统一编排层，服务企业营运资金。银行的战略议题已从"应推出哪款产品"转向"应编排哪套架构"——把政策、产品、数据、通道选择、风控与证据整合进一套既可供监管者审计、又可供 CFO 使用的运营模式。能够路由、治理、定价、举证并解释每条资金管理工作流的银行，将胜过仅仅再添置一件工具的银行。</p>
+<p class="post-lead-tldr"><strong>摘要。</strong> 2026 年的可编程流动性把 AI 预测、代币化存款、实时支付通道、虚拟账户、稳定币与资金管理系统编织为一个统一编排层，服务企业营运资金。银行的战略议题已从"应推出哪款产品"转向"应编排哪套架构"：把政策、产品、数据、通道选择、风控与证据整合进一套既可供监管者审计、又可供 CFO 使用的运营模式。能够路由、治理、定价、举证并解释每条资金管理工作流的银行，将胜过仅仅再添置一件工具的银行。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>资金管理编排已成战略议题，而非产品新闻。</strong>Standard Chartered、J.P. Morgan 与 Oliver Wyman 的 2026 年报告共同汇聚于同一幅运营模式图景。</li>
   <li><strong>设计原则是持续流动性。</strong>闲置余额、清算延迟、外汇浮动与日终周期，正是编排层意欲消除的摩擦。</li>
   <li><strong>控制模型必须实时运行。</strong>流动性、欺诈、合规与操作风险决策必须在工作流节奏上落地，而非事后对照批文件复核。</li>
   <li><strong>数据质量转化为商业优势。</strong>结构化的 ISO 20022 数据、交易上下文、身份信号与审计日志，是企业愿意支付溢价的底层资产。</li>
-  <li><strong>碎片化是最大敌人。</strong>按通道、代币或 AI 用例孤立试点，将为下一个十年埋下运营风险——只有具备可量化经济效益的编排才能胜出。</li>
+  <li><strong>碎片化是最大敌人。</strong>按通道、代币或 AI 用例孤立试点，将为下一个十年埋下运营风险：只有具备可量化经济效益的编排才能胜出。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-2026 年的可编程流动性把 AI 预测、代币化存款、实时支付通道、虚拟账户、稳定币与资金管理系统整合为一个面向营运资金的统一编排层。2026 年的信号是：资金管理编排已从创新表演转入银行运营模式，决定性议题是设计纪律——哪些数据、通道、控制、负债与客户工作流应当绑定在一起（[Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")）。
+2026 年的可编程流动性把 AI 预测、代币化存款、实时支付通道、虚拟账户、稳定币与资金管理系统整合为一个面向营运资金的统一编排层。2026 年的信号是：资金管理编排已从创新表演转入银行运营模式，决定性议题是设计纪律：哪些数据、通道、控制、负债与客户工作流应当绑定在一起（[Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026")）。
 
 ---
 

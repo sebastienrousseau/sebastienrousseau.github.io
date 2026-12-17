@@ -13,9 +13,9 @@ keywords: "μετακβαντική κρυπτογραφία, PQC, EO 14409, Exe
 
 ## Ο Δείκτης Μετακβαντικής Ανθεκτικότητας των Τραπεζών το 2026: EO 14409, Παγκόσμιες Προθεσμίες και Καταπιστευματική Κρυπτογραφική Ευελιξία
 
-> **Εκτελεστική Σύνοψη.** Η μετάβαση της τραπεζικής κρυπτογραφίας σε μετακβαντικά πρωτόγονα έπαψε να είναι μια διαφάνεια σε χάρτη πορείας και έγινε μια χρονολογημένη υποχρέωση. Δύο νομοθετήματα έκαναν τη δουλειά. Το [Εκτελεστικό Διάταγμα 14409](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "White House — Office of Management and Budget memoranda governing federal post-quantum migration"), που υπογράφηκε στις 22 Ιουνίου 2026, θέτει αυστηρές ημερομηνίες για τη μετάβαση των ομοσπονδιακών υπηρεσιών και των αναδόχων των ΗΠΑ. Η [ANSSI](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "ANSSI — views on the post-quantum cryptography transition") κλείνει το ευρωπαϊκό παράθυρο πιστοποίησης από το 2027. Κανένα από τα δύο δεν αφήνει σε ένα διοικητικό συμβούλιο την επιλογή να αντιμετωπίζει την PQC ως ερευνητικό κονδύλι. Το παρόν κείμενο μετατρέπει αυτή την πίεση σε έναν μετρήσιμο δείκτη, πέντε επίπεδα, καθένα βαθμολογημένο 0–5, σταθμισμένα σε μια ενιαία σύνθετη τιμή που ένα διοικητικό συμβούλιο μπορεί να παρακολουθεί τριμηνιαία και να υπερασπίζεται ενώπιον ενός εποπτικού φορέα.
+> **Εκτελεστική Σύνοψη.** Η μετάβαση της τραπεζικής κρυπτογραφίας σε μετακβαντικά πρωτόγονα έπαψε να είναι μια διαφάνεια σε χάρτη πορείας και έγινε μια χρονολογημένη υποχρέωση. Δύο νομοθετήματα έκαναν τη δουλειά. Το [Εκτελεστικό Διάταγμα 14409](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "White House: Office of Management and Budget memoranda governing federal post-quantum migration"), που υπογράφηκε στις 22 Ιουνίου 2026, θέτει αυστηρές ημερομηνίες για τη μετάβαση των ομοσπονδιακών υπηρεσιών και των αναδόχων των ΗΠΑ. Η [ANSSI](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "ANSSI: views on the post-quantum cryptography transition") κλείνει το ευρωπαϊκό παράθυρο πιστοποίησης από το 2027. Κανένα από τα δύο δεν αφήνει σε ένα διοικητικό συμβούλιο την επιλογή να αντιμετωπίζει την PQC ως ερευνητικό κονδύλι. Το παρόν κείμενο μετατρέπει αυτή την πίεση σε έναν μετρήσιμο δείκτη, πέντε επίπεδα, καθένα βαθμολογημένο 0–5, σταθμισμένα σε μια ενιαία σύνθετη τιμή που ένα διοικητικό συμβούλιο μπορεί να παρακολουθεί τριμηνιαία και να υπερασπίζεται ενώπιον ενός εποπτικού φορέα.
 
-Πριν από έναν χρόνο, μια τράπεζα μπορούσε να αναφέρει το [FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard") σε μια ανασκόπηση ασφαλείας και να το αποκαλέσει κβαντική στρατηγική. Το EO 14409 και η ANSSI άλλαξαν το ερώτημα από το *ποιος αλγόριθμος* στο *ποιες γραμμές, μέχρι ποια ημερομηνία, υπογεγραμμένες από ποιον*. Ο δείκτης παρακάτω είναι το εργαλείο που το απαντά, φτιαγμένο ώστε να τοποθετεί τα τεχνικά πρωτόγονα, την καταπιστευματική ευθύνη και τον κίνδυνο ισολογισμού στην ίδια σελίδα.
+Πριν από έναν χρόνο, μια τράπεζα μπορούσε να αναφέρει το [FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard") σε μια ανασκόπηση ασφαλείας και να το αποκαλέσει κβαντική στρατηγική. Το EO 14409 και η ANSSI άλλαξαν το ερώτημα από το *ποιος αλγόριθμος* στο *ποιες γραμμές, μέχρι ποια ημερομηνία, υπογεγραμμένες από ποιον*. Ο δείκτης παρακάτω είναι το εργαλείο που το απαντά, φτιαγμένο ώστε να τοποθετεί τα τεχνικά πρωτόγονα, την καταπιστευματική ευθύνη και τον κίνδυνο ισολογισμού στην ίδια σελίδα.
 
 ## 01. Η Κβαντική Απειλή για την Ακεραιότητα των Παγκόσμιων Καθολικών
 
@@ -47,9 +47,9 @@ keywords: "μετακβαντική κρυπτογραφία, PQC, EO 14409, Exe
 
 | Πρότυπο | Πρωτόγονο | Πρωταρχικός Ρόλος |
 | --- | --- | --- |
-| **ML-KEM ([FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard"))** | KEM βασισμένο σε πλέγμα | Ασφάλεια μεταφοράς (TLS 1.3) |
-| **ML-DSA ([FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204 — Module-Lattice-Based Digital Signature Standard"))** | Υπογραφή βασισμένη σε πλέγμα | Υπογραφή ταυτότητας & συναλλαγών |
-| **SLH-DSA ([FIPS 205](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205 — Stateless Hash-Based Digital Signature Standard"))** | Ανιθαγενής υπογραφή βασισμένη σε κατακερματισμό | Μακροπρόθεσμα πιστοποιητικά ρίζας |
+| **ML-KEM ([FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard"))** | KEM βασισμένο σε πλέγμα | Ασφάλεια μεταφοράς (TLS 1.3) |
+| **ML-DSA ([FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204: Module-Lattice-Based Digital Signature Standard"))** | Υπογραφή βασισμένη σε πλέγμα | Υπογραφή ταυτότητας & συναλλαγών |
+| **SLH-DSA ([FIPS 205](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205: Stateless Hash-Based Digital Signature Standard"))** | Ανιθαγενής υπογραφή βασισμένη σε κατακερματισμό | Μακροπρόθεσμα πιστοποιητικά ρίζας |
 
 Αυτά τα τρία [πρότυπα NIST PQC](https://csrc.nist.gov/projects/post-quantum-cryptography "NIST Post-Quantum Cryptography programme") είναι η ραχοκοκαλιά κάθε αξιόπιστου σχεδίου μετάβασης του 2026. Το ζεύγος πλέγματος φέρει την καθημερινή μεταφορά και υπογραφή· η συντηρητική, βασισμένη σε κατακερματισμό κατασκευή του SLH-DSA κερδίζει τη θέση της στη ρίζα της εμπιστοσύνης, όπου μια μεμονωμένη κρυπταναλυτική έκπληξη είναι λιγότερο ανεκτή.
 
@@ -74,7 +74,7 @@ keywords: "μετακβαντική κρυπτογραφία, PQC, EO 14409, Exe
 
 ## 05. Καταπιστευματικό Καθήκον & Κεφαλαιακή Επάρκεια
 
-Σύμφωνα με το [Άρθρο 5 του DORA](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554 — Digital Operational Resilience Act, Article 5 on the ICT risk management framework"), το διοικητικό συμβούλιο φέρει άμεση, μη μεταβιβάσιμη ευθύνη για τη διαχείριση κινδύνου ΤΠΕ. Τα «εύλογα μέτρα» απαιτούν ένα τεκμηριωμένο, ελέγξιμο σχέδιο μετάβασης, όχι μια πρόθεση. Η διατήρηση μη απογεγραμμένης, κλασικά κρυπτογραφημένης υποδομής είναι ένας ανεπαρκώς μετριασμένος λειτουργικός κίνδυνος, και οι εποπτικοί φορείς μπορούν να τον διαβάσουν απευθείας στο πλαίσιο κεφαλαίου λειτουργικού κινδύνου [Basel III](https://www.bis.org/bcbs/basel3.htm "Basel III — international regulatory framework for banks") ως υψηλότερο πολλαπλασιαστή.
+Σύμφωνα με το [Άρθρο 5 του DORA](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Regulation (EU) 2022/2554: Digital Operational Resilience Act, Article 5 on the ICT risk management framework"), το διοικητικό συμβούλιο φέρει άμεση, μη μεταβιβάσιμη ευθύνη για τη διαχείριση κινδύνου ΤΠΕ. Τα «εύλογα μέτρα» απαιτούν ένα τεκμηριωμένο, ελέγξιμο σχέδιο μετάβασης, όχι μια πρόθεση. Η διατήρηση μη απογεγραμμένης, κλασικά κρυπτογραφημένης υποδομής είναι ένας ανεπαρκώς μετριασμένος λειτουργικός κίνδυνος, και οι εποπτικοί φορείς μπορούν να τον διαβάσουν απευθείας στο πλαίσιο κεφαλαίου λειτουργικού κινδύνου [Basel III](https://www.bis.org/bcbs/basel3.htm "Basel III: international regulatory framework for banks") ως υψηλότερο πολλαπλασιαστή.
 
 Αυτό καθιστά τον δείκτη εργαλείο διακυβέρνησης, όχι απλώς μηχανικής. Η σύνθετη βαθμολογία είναι το τεκμήριο που μπορεί να ανακρίνει ένας ανώτερος ανεξάρτητος διευθυντής: είναι η κρυπτογραφική απογραφή πλήρης ή δειγματοληπτική· είναι το σχέδιο μετάβασης χρονολογημένο έναντι ενός πενταετούς ορίζοντα CRQC· καλύπτονται σήμερα τα μακροπρόθεσμα υπογεγραμμένα εργαλεία από ένα σχήμα διπλής υπογραφής· και ποιου το όνομα βρίσκεται δίπλα στο πρόγραμμα στη δήλωση αρμοδιοτήτων. Μια τράπεζα που μπορεί να απαντήσει σε αυτά τα τέσσερα ερωτήματα από μια ενιαία τριμηνιαία βαθμολογία έχει μετατρέψει μια κανονιστική υποχρέωση σε διαχειριζόμενο κίνδυνο.
 
@@ -82,12 +82,12 @@ keywords: "μετακβαντική κρυπτογραφία, PQC, EO 14409, Exe
 
 Κάθε επίπεδο του δείκτη βαθμολογείται έναντι της ίδιας κλίμακας ωριμότητας, ώστε η σύνθετη τιμή να είναι συγκρίσιμη μεταξύ επιπέδων και μεταξύ τριμήνων.
 
-- **0 — Μη Συμμορφούμενο.** Καμία απογραφή· κβαντικά ευάλωτα συστήματα χωρίς παρακολούθηση.
-- **1 — Αρχικό.** Χειροκίνητη ανακάλυψη σε εξέλιξη.
-- **2 — Θεμελιώδες.** Αυτοματοποιημένη απογραφή (SBOM/CBOM) ενεργή.
-- **3 — Προχωρημένο.** Υβριδικοί πιλότοι PQC εκτός παραγωγής.
-- **4 — Διαχειριζόμενο.** Υβριδικό PQC σε παραγωγή για εξωτερική κίνηση.
-- **5 — Βελτιστοποιημένο.** Πλήρης ενσωμάτωση· αυτοματοποιημένος έλεγχος· συνεχής αναφορά ευθυγραμμισμένη με το DORA.
+- **0: Μη Συμμορφούμενο.** Καμία απογραφή· κβαντικά ευάλωτα συστήματα χωρίς παρακολούθηση.
+- **1: Αρχικό.** Χειροκίνητη ανακάλυψη σε εξέλιξη.
+- **2: Θεμελιώδες.** Αυτοματοποιημένη απογραφή (SBOM/CBOM) ενεργή.
+- **3: Προχωρημένο.** Υβριδικοί πιλότοι PQC εκτός παραγωγής.
+- **4: Διαχειριζόμενο.** Υβριδικό PQC σε παραγωγή για εξωτερική κίνηση.
+- **5: Βελτιστοποιημένο.** Πλήρης ενσωμάτωση· αυτοματοποιημένος έλεγχος· συνεχής αναφορά ευθυγραμμισμένη με το DORA.
 
 ## Συμπέρασμα
 
@@ -114,10 +114,10 @@ keywords: "μετακβαντική κρυπτογραφία, PQC, EO 14409, Exe
 
 ## Αναφορές
 
-- [Εκτελεστικό Διάταγμα 14409 — ομοσπονδιακή μετακβαντική μετάβαση (υπομνήματα OMB)](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "White House — Office of Management and Budget memoranda governing federal post-quantum cryptography migration")
-- [ANSSI — απόψεις για τη μετάβαση στη μετακβαντική κρυπτογραφία](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "ANSSI position on the transition to post-quantum cryptography and certification timelines")
-- [NIST — τα πρώτα τρία οριστικοποιημένα πρότυπα μετακβαντικής κρυπτογράφησης](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "NIST releases the first three finalised post-quantum encryption standards (FIPS 203, 204, 205)")
-- [Πρόγραμμα Μετακβαντικής Κρυπτογραφίας του NIST](https://csrc.nist.gov/projects/post-quantum-cryptography "NIST Computer Security Resource Center — Post-Quantum Cryptography project")
-- [Άρθρο 5 του DORA — Κανονισμός (ΕΕ) 2022/2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Digital Operational Resilience Act, Article 5 on the ICT risk management framework and board accountability")
-- [Basel III — διεθνές κανονιστικό πλαίσιο για τις τράπεζες](https://www.bis.org/bcbs/basel3.htm "Bank for International Settlements — Basel III operational-risk capital framework")
-- [BIS Project Leap — κβαντική θωράκιση του χρηματοοικονομικού συστήματος](https://www.bis.org/about/bisih/topics/cyber_security/leap.htm "BIS Innovation Hub — Project Leap, quantum-proofing central-bank and interbank payment systems")
+- [Εκτελεστικό Διάταγμα 14409: ομοσπονδιακή μετακβαντική μετάβαση (υπομνήματα OMB)](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "White House: Office of Management and Budget memoranda governing federal post-quantum cryptography migration")
+- [ANSSI: απόψεις για τη μετάβαση στη μετακβαντική κρυπτογραφία](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "ANSSI position on the transition to post-quantum cryptography and certification timelines")
+- [NIST: τα πρώτα τρία οριστικοποιημένα πρότυπα μετακβαντικής κρυπτογράφησης](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "NIST releases the first three finalised post-quantum encryption standards (FIPS 203, 204, 205)")
+- [Πρόγραμμα Μετακβαντικής Κρυπτογραφίας του NIST](https://csrc.nist.gov/projects/post-quantum-cryptography "NIST Computer Security Resource Center: Post-Quantum Cryptography project")
+- [Άρθρο 5 του DORA: Κανονισμός (ΕΕ) 2022/2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Digital Operational Resilience Act, Article 5 on the ICT risk management framework and board accountability")
+- [Basel III: διεθνές κανονιστικό πλαίσιο για τις τράπεζες](https://www.bis.org/bcbs/basel3.htm "Bank for International Settlements: Basel III operational-risk capital framework")
+- [BIS Project Leap: κβαντική θωράκιση του χρηματοοικονομικού συστήματος](https://www.bis.org/about/bisih/topics/cyber_security/leap.htm "BIS Innovation Hub: Project Leap, quantum-proofing central-bank and interbank payment systems")

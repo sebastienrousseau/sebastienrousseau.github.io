@@ -60,7 +60,7 @@ El contraste entre la IA generativa y sus predecesoras es nítido. Allí donde l
 
 #### Influencia en diversos sectores
 
-La IA generativa no es solo una curiosidad académica; es una fuerza transformadora a través de múltiples industrias. En los sectores creativos —música, literatura— la IA ha comenzado a difuminar la frontera entre creatividad humana y máquina.
+La IA generativa no es solo una curiosidad académica; es una fuerza transformadora a través de múltiples industrias. En los sectores creativos (música, literatura) la IA ha comenzado a difuminar la frontera entre creatividad humana y máquina.
 
 La IA también ha mejorado el servicio al cliente en las empresas, dando respuestas humanas a las preguntas de los clientes. En sanidad, los modelos generativos sirven para predecir las estructuras moleculares.
 

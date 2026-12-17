@@ -18,7 +18,7 @@ across 27 locale feeds, and 17 build-stamped news-sitemap entries in fr
 
 Parse-don't-guess. The localised string is never parsed: a wrong-but-parseable
 date is worse than an unparseable one, because it stops triggering the
-fallback and starts looking correct. The English counterpart is the source —
+fallback and starts looking correct. The English counterpart is the source:
 every locale post was scaffolded from one, and `date` is not in the
 translation allow-list, so the English value is the original this field was
 copied from before being overwritten.
@@ -174,7 +174,7 @@ def _report(
     print(f"  MANUAL REVIEW               : {len(manual)}")
     for p, why in manual[:20]:
         print(f"    {p.parent.name}/{p.stem[:40]}  <- {why}")
-    print(f"  ({'APPLIED' if apply else 'dry run — no files written'})")
+    print(f"  ({'APPLIED' if apply else 'dry run: no files written'})")
 
 
 def main() -> int:

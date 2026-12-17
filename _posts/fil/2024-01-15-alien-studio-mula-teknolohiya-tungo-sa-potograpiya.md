@@ -18,7 +18,7 @@ At habang sumisid ako sa detalye ng kodigo, ng algoritmo, at ng teoriyang kuwant
 
 ![divider][divider].class=\"m-10 w-100\"
 
-## Ang tatlong teknolohiya — ang Rust, ang AI, at ang quantum computing
+## Ang tatlong teknolohiya: ang Rust, ang AI, at ang quantum computing
 
 ### Ang Rust: saligan ng bagong panahon
 

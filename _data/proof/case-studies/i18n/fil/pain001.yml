@@ -1,5 +1,5 @@
-title: "pain001 — pag-automate ng mga payment file na ISO 20022"
-banner_alt: "Aerial cityscape sa takipsilim — sumisimbolo sa structured payment file automation sa ilalim ng ISO 20022 sa mga global clearing network"
+title: "pain001: pag-automate ng mga payment file na ISO 20022"
+banner_alt: "Aerial cityscape sa takipsilim: sumisimbolo sa structured payment file automation sa ilalim ng ISO 20022 sa mga global clearing network"
 sector: "Open-source · Corporate treasury · ISO 20022"
 role: "May-akda at maintainer"
 status: "Produksiyon, aktibong pinapanatili"
@@ -12,7 +12,7 @@ outcome_highlights:
 
 pull_quote: >
   "Binanggit sa EPAA Quantum-Safe Payments white paper (Setyembre 2025).
-  Open-source, na-audit mula sa unang araw — walang proprietary
+  Open-source, na-audit mula sa unang araw: walang proprietary
   translator sa pagitan ng inyong ERP at ng clearing network."
 
 problem: >
@@ -27,7 +27,7 @@ what_i_built: >
   Isang open-source Python library na gumagawa ng validated ISO 20022
   pain.001 (Customer Credit Transfer Initiation) messages mula sa
   CSV / SQLite / Parquet. Pre-flight XSD validation, IBAN / BIC
-  checksums, PII masking, at buong XSD schema conformance — lahat
+  checksums, PII masking, at buong XSD schema conformance: lahat
   sa loob ng Python workflow na pumapasok nang diretso sa umiiral
   na ERP at treasury pipelines.
 
@@ -39,7 +39,7 @@ rigour:
   - metric: "Mga inihatid na validator"
     value: "IBAN check-digit + BIC + LEI checksum (ISO 7064 Modulo 97-10)"
   - metric: "Lisensya"
-    value: "Apache-2.0 / MIT — libreng gamitin, i-fork, at i-audit"
+    value: "Apache-2.0 / MIT: libreng gamitin, i-fork, at i-audit"
 
 validation:
   - "Binanggit sa EPAA Quantum-Safe Payments white paper (Setyembre 2025)"

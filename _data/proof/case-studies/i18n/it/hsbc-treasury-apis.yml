@@ -1,5 +1,5 @@
-title: "API di tesoreria HSBC — pagamenti e Banking-as-a-Service"
-banner_alt: "Skyline della City di Londra — a simboleggiare la piattaforma di API di tesoreria rilasciata nell'ambito del programma Commercial & Investment Bank di HSBC"
+title: "API di tesoreria HSBC: pagamenti e Banking-as-a-Service"
+banner_alt: "Skyline della City di Londra: a simboleggiare la piattaforma di API di tesoreria rilasciata nell'ambito del programma Commercial & Investment Bank di HSBC"
 sector: "Banca commerciale Tier-1 · Tesoreria aziendale · Pagamenti regolamentati"
 role: "Responsabile senior prodotto / tecnologia"
 status: "In produzione presso una banca globale Tier-1"
@@ -16,14 +16,14 @@ outcome_highlights:
 
 pull_quote: >
   «Rilasciate in produzione API di pagamento, saldo e liquidità sul
-  perimetro regolamentare della banca — coprendo architettura,
+  perimetro regolamentare della banca: coprendo architettura,
   integrazione fornitori, evidenze di vigilanza e i controlli di
   resilienza operativa che DORA e SR 11-7 oggi impongono.»
 
 problem: >
   I team di tesoreria aziendale richiedono accesso programmabile alla
   gestione della cassa, alla liquidità e ai binari di pagamento
-  all'interno di una banca Tier-1 — senza rinunciare al livello di
+  all'interno di una banca Tier-1: senza rinunciare al livello di
   evidenza regolamentare che la banca stessa deve produrre.
 
 what_i_built: >
@@ -46,5 +46,5 @@ rigour:
     value: "Tesorieri aziendali presso multinazionali e banche Tier-2"
 
 validation:
-  - "Ruolo pubblico presso HSBC Commercial & Investment Bank — verificabile tramite LinkedIn"
+  - "Ruolo pubblico presso HSBC Commercial & Investment Bank: verificabile tramite LinkedIn"
   - "Ambito del programma richiamato nella sezione Chi sono / Esperienza"

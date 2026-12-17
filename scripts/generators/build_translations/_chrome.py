@@ -50,7 +50,7 @@ def _set_html_lang(shell: str) -> str:
     """Patch the ``<html>`` element: set the lang attribute to the
     current BCP-47 tag, and add/strip ``dir="rtl"`` based on the
     language's RTL flag. Drops any existing dir before re-adding the
-    right one — idempotent across re-runs."""
+    right one: idempotent across re-runs."""
     shell = _HTML_LANG_RE.sub(rf'\g<1>"{st.LANG_BCP47}"', shell, count=1)
     shell = _HTML_DIR_RE.sub(r"\g<1>", shell, count=1)
     if st._is_current_rtl():
@@ -66,7 +66,7 @@ def _date_today() -> str:
 
 def translate_chrome(html: str) -> str:
     """Apply all CHROME_PATCHES to localize nav / footer / search / social
-    strings on a French page. Anchored regexes — no false positives in
+    strings on a French page. Anchored regexes: no false positives in
     article body."""
     for pat, repl in st._CHROME_PATCHES_COMPILED:
         html = pat.sub(repl, html)
@@ -96,13 +96,13 @@ def localize_en_dates(html: str) -> str:
     """Rewrite English `Month DD, YYYY` and `Mon DD, YYYY` to the French
     equivalent. Skips inside <time datetime="…"> attribute values."""
 
-    # Replace only inside visible text — protect <time datetime="…"> values.
+    # Replace only inside visible text: protect <time datetime="…"> values.
     # Substitutions inside attribute values are safe because we only swap
-    # the visible-month words — ISO datetime attributes use numbers
+    # the visible-month words: ISO datetime attributes use numbers
     # (YYYY-MM-DD), not month names.
     # Every lookup uses ``.get(month, month)`` so a locale with no month
     # glossary (empty map) leaves the English month word intact instead of
-    # raising KeyError — a clean no-op for those languages, which is what
+    # raising KeyError: a clean no-op for those languages, which is what
     # keeps un-glossaried locales from getting French month names stamped
     # on them. The active-language map is read once via the tracked
     # accessor (bind_lang has already run for this page's language).
@@ -222,7 +222,7 @@ def _patch_jsonld_scripts(
 
     ``require`` short-circuits blocks that don't contain the substring.
     ``warn_context`` names the page in the stderr warning emitted when
-    a block's JSON is malformed (the block is left untouched — a broken
+    a block's JSON is malformed (the block is left untouched: a broken
     breadcrumb must not break the build, but it must be visible in
     build logs)."""
 
@@ -235,7 +235,7 @@ def _patch_jsonld_scripts(
         except _json.JSONDecodeError:
             if warn_context:
                 print(
-                    f"build_translations: WARNING — malformed JSON-LD on {warn_context}; "
+                    f"build_translations: WARNING, malformed JSON-LD on {warn_context}; "
                     "block left untouched",
                     file=sys.stderr,
                 )
@@ -331,11 +331,11 @@ def _patch_blogposting_jsonld(
             mep["@id"] = url_fr
         elif isinstance(mep, str):
             node["mainEntityOfPage"] = url_fr
-        # isPartOf — point at the FR articles hub.
+        # isPartOf: point at the FR articles hub.
         ipo = node.get("isPartOf")
         if isinstance(ipo, dict):
             ipo["@id"] = "https://sebastienrousseau.com/fr/#blog"
-            ipo["name"] = "Sebastien Rousseau — Articles (français)"
+            ipo["name"] = "Sebastien Rousseau · Articles (français)"
             ipo["url"] = "https://sebastienrousseau.com/fr/"
             ipo["inLanguage"] = st.LANG_CODE
         return True
@@ -348,7 +348,7 @@ def _localize_inlanguage_globally(html: str, lang: str = "fr") -> str:
     ``lang`` on every node that has the field.
 
     The targeted patchers (BlogPosting, AboutPage, ContactPage, …) only
-    touch nodes they recognise — the secondary blocks that ship
+    touch nodes they recognise: the secondary blocks that ship
     ``WebSite`` and ``ProfilePage`` graphs from the EN layout get left
     behind, so the FR page ends up advertising ``inLanguage="en-GB"``
     on its WebSite node even though everything else is French. This
@@ -380,7 +380,7 @@ def _localize_inlanguage_globally(html: str, lang: str = "fr") -> str:
             + "</script>"
         )
 
-    # Quote-tolerant match — the minifier sometimes strips the quotes
+    # Quote-tolerant match: the minifier sometimes strips the quotes
     # around the type attribute (`<script type=application/ld+json>`).
     return re.sub(
         r'<script\b[^>]*type=["\']?application/ld\+json["\']?[^>]*>([\s\S]+?)</script>',

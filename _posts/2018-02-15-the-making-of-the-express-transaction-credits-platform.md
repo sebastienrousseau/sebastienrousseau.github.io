@@ -129,7 +129,7 @@ last_reviewed: "2026-05-24"
 
 ## The Design Problem: Why ERC-20 Was Insufficient
 
-The ERC-20 standard, proposed in 2015 and formalised in Ethereum Improvement Proposal 20, defined the canonical fungible token interface that powered the ICO boom of 2017–2018. Its six core functions — `totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, and `allowance` — were sufficient for simple token issuance and exchange.
+The ERC-20 standard, proposed in 2015 and formalised in Ethereum Improvement Proposal 20, defined the canonical fungible token interface that powered the ICO boom of 2017–2018. Its six core functions (`totalSupply`, `balanceOf`, `transfer`, `transferFrom`, `approve`, and `allowance`) were sufficient for simple token issuance and exchange.
 
 For a payment platform, however, ERC-20 had a production-critical flaw. The `transfer(address _to, uint256 _value)` function moved tokens to any address, including contract addresses, without triggering any code in the receiving contract. A contract that was not specifically programmed to track incoming ERC-20 transfers had no way to detect them. Tokens sent this way were trapped permanently, with no mechanism for recovery.
 
@@ -139,12 +139,12 @@ The Ethereum community estimated that tens of millions of dollars in ERC-20 toke
 
 ERC-223, proposed on the Ethereum EIPs GitHub issue tracker, addressed the silent-loss problem by changing what a token transfer was required to do. Under ERC-223, `transfer(address _to, uint256 _value, bytes _data)` checked whether the recipient address contained contract code. If it did, the transfer called `_to.tokenFallback(address _from, uint256 _value, bytes _data)`.
 
-The critical property: if the recipient contract did not implement `tokenFallback`, the entire transfer transaction reverted. No tokens left the sender's balance. No tokens were trapped. The transfer was atomic — it either completed with the recipient's code executing, or it failed entirely with the state unchanged.
+The critical property: if the recipient contract did not implement `tokenFallback`, the entire transfer transaction reverted. No tokens left the sender's balance. No tokens were trapped. The transfer was atomic: it either completed with the recipient's code executing, or it failed entirely with the state unchanged.
 
 For EXTC, this meant:
 
 - **Payment to smart contracts was safe by construction.** Escrow contracts, multi-sig wallets, and lending contracts could receive EXTC tokens without any risk of funds being irreversibly lost.
-- **The `_data` field enabled rich payment metadata.** The bytes payload could carry invoice references, routing codes, or compliance attestations — information a simple ERC-20 transfer could not convey.
+- **The `_data` field enabled rich payment metadata.** The bytes payload could carry invoice references, routing codes, or compliance attestations: information a simple ERC-20 transfer could not convey.
 - **Gas costs were marginally higher.** Calling `tokenFallback` added approximately 2,000–5,000 gas per transfer, a minor overhead at 2018 gas prices.
 
 ## The EXTC Contract Architecture
@@ -163,7 +163,7 @@ Eighteen decimal places gave EXTC sub-cent precision, matching the granularity r
 
 ### 2. Fixed Total Supply
 
-Total supply was set at contract deployment and could not be inflated by subsequent mints. This design choice made EXTC deflationary: any tokens permanently removed from circulation — through irreversible burn operations — reduced supply without replacement. The fixed-supply model was standard in 2018 payment token designs, reflecting the Bitcoin-influenced assumption that deflationary pressure was a feature for a medium of exchange.
+Total supply was set at contract deployment and could not be inflated by subsequent mints. This design choice made EXTC deflationary: any tokens permanently removed from circulation, through irreversible burn operations, reduced supply without replacement. The fixed-supply model was standard in 2018 payment token designs, reflecting the Bitcoin-influenced assumption that deflationary pressure was a feature for a medium of exchange.
 
 ### 3. ERC-223 Compliant Balance and Transfer
 
@@ -181,7 +181,7 @@ This eliminated single-point-of-failure risk for corporate accounts while keepin
 
 ### 5. Block-Height Time-Locked Standing Orders
 
-Recurring payments — salaries, subscriptions, scheduled loan repayments — required a standing-order primitive. EXTC implemented this as a time-lock: a transfer record was stored in the contract with a `releaseBlock` parameter. The transfer could not execute until the Ethereum block height reached `releaseBlock`.
+Recurring payments (salaries, subscriptions, scheduled loan repayments) required a standing-order primitive. EXTC implemented this as a time-lock: a transfer record was stored in the contract with a `releaseBlock` parameter. The transfer could not execute until the Ethereum block height reached `releaseBlock`.
 
 Block height as a time proxy was a pragmatic choice in 2018. Ethereum targeted a 15-second block interval, making block height a reasonably reliable proxy for wall-clock time within a range of minutes. Absolute timestamps (`block.timestamp`) were available but susceptible to miner manipulation within a ±900-second window, making block height the safer reference for financial contracts.
 
@@ -192,7 +192,7 @@ The EXTC lending primitive was the most complex component. The design:
 1. **Borrower locks collateral.** The borrower called `lockCollateral(uint256 _collateralAmount)`, transferring EXTC tokens to the lending contract escrow via an ERC-223 `tokenFallback`.
 2. **Loan-to-value ratio check.** The contract read a pre-configured LTV ratio (e.g. 50%) and calculated the maximum loan amount against the locked collateral.
 3. **Atomic loan disbursement.** If the collateral met the minimum threshold, the contract immediately transferred the loan amount to the borrower's address. No underwriting queue, no credit committee, no settlement delay.
-4. **Repayment and release.** On repayment — principal plus a fixed interest rate — the contract released the collateral back to the borrower. Failure to repay by `releaseBlock` triggered automatic liquidation: the contract transferred the collateral to the lender's designated address.
+4. **Repayment and release.** On repayment, principal plus a fixed interest rate, the contract released the collateral back to the borrower. Failure to repay by `releaseBlock` triggered automatic liquidation: the contract transferred the collateral to the lender's designated address.
 
 The entire flow was enforced by contract code. Neither party needed to trust the other or rely on an intermediary to enforce terms.
 
@@ -204,7 +204,7 @@ Two constraints revealed themselves in practice:
 
 **Gas costs.** At the January 2018 peak, Ethereum gas prices reached 50–100 gwei, making a single ERC-223 token transfer cost $0.50–$2.00. For micro-payments or remittances of $10–$50, those fees were prohibitive.
 
-**Throughput.** The Ethereum mainnet block gas limit in early 2018 was approximately 8 million gas. An ERC-223 transfer consumed roughly 50,000–80,000 gas. The network could therefore process approximately 100–160 EXTC token transfers per block, or roughly 7–11 per second at the 15-second block interval. Payment network scale — hundreds or thousands of transactions per second — was not achievable on public Ethereum without Layer-2 infrastructure that did not yet exist in production form.
+**Throughput.** The Ethereum mainnet block gas limit in early 2018 was approximately 8 million gas. An ERC-223 transfer consumed roughly 50,000–80,000 gas. The network could therefore process approximately 100–160 EXTC token transfers per block, or roughly 7–11 per second at the 15-second block interval. Payment network scale, hundreds or thousands of transactions per second, was not achievable on public Ethereum without Layer-2 infrastructure that did not yet exist in production form.
 
 These were infrastructure constraints, not design flaws in EXTC. The contract logic was correct. The underlying blockchain could not yet support payment volume at financial-industry scale.
 
@@ -212,13 +212,13 @@ These were infrastructure constraints, not design flaws in EXTC. The contract lo
 
 Several design patterns from EXTC were validated by subsequent development:
 
-**Atomic token transfer with receiver notification** — the core ERC-223 property — became the basis for ERC-777 (2019), which extended the notification model and was later incorporated into DeFi lending protocols. The `tokenFallback` pattern appears throughout modern DeFi architecture.
+**Atomic token transfer with receiver notification**, the core ERC-223 property, became the basis for ERC-777 (2019), which extended the notification model and was later incorporated into DeFi lending protocols. The `tokenFallback` pattern appears throughout modern DeFi architecture.
 
-**Multi-signature authorisation for corporate disbursements** — the pattern of requiring multiple on-chain signatures before execution — became the standard model for DAO treasury management and institutional custody solutions. Gnosis Safe, launched in 2018, popularised this pattern at scale.
+**Multi-signature authorisation for corporate disbursements**, the pattern of requiring multiple on-chain signatures before execution, became the standard model for DAO treasury management and institutional custody solutions. Gnosis Safe, launched in 2018, popularised this pattern at scale.
 
-**Collateral-backed instant loans without intermediaries** — the mechanism of locking collateral in escrow and releasing loan proceeds atomically — is the fundamental design of DeFi lending protocols such as Compound (2018) and Aave (2020).
+**Collateral-backed instant loans without intermediaries**, the mechanism of locking collateral in escrow and releasing loan proceeds atomically, is the fundamental design of DeFi lending protocols such as Compound (2018) and Aave (2020).
 
-**Block-height time locks for scheduled payments** — the pattern of encoding future execution timing in the contract — appears in token vesting contracts, delayed governance proposals, and time-weighted average price (TWAP) oracle designs across the DeFi ecosystem.
+**Block-height time locks for scheduled payments**, the pattern of encoding future execution timing in the contract, appears in token vesting contracts, delayed governance proposals, and time-weighted average price (TWAP) oracle designs across the DeFi ecosystem.
 
 The EXTC experiment did not reach production scale. The infrastructure required to make the design viable took three to five more years to mature. The design questions it asked were the right ones for 2018.
 
@@ -226,7 +226,7 @@ The EXTC experiment did not reach production scale. The infrastructure required 
 
 **Why was ERC-223 never adopted as the dominant token standard despite fixing ERC-20's flaw?**
 
-ERC-223 required recipient contracts to implement `tokenFallback`, breaking backwards compatibility with the thousands of contracts already deployed for ERC-20 tokens. The existing ERC-20 ecosystem was too large to migrate. Subsequent proposals — notably ERC-777 and ERC-1363 — addressed the same problem with different compatibility trade-offs, but ERC-20 remained dominant through a combination of network effects and the introduction of wrapped token patterns that avoided the silent-loss scenario.
+ERC-223 required recipient contracts to implement `tokenFallback`, breaking backwards compatibility with the thousands of contracts already deployed for ERC-20 tokens. The existing ERC-20 ecosystem was too large to migrate. Subsequent proposals, notably ERC-777 and ERC-1363, addressed the same problem with different compatibility trade-offs, but ERC-20 remained dominant through a combination of network effects and the introduction of wrapped token patterns that avoided the silent-loss scenario.
 
 **What happened to the EXTC token and platform?**
 
@@ -244,7 +244,7 @@ The EXTC contract was written for Solidity 0.4.x, the dominant version in early 
 
 - Ethereum Foundation, (2015). [EIP-20: Token Standard ⧉](https://eips.ethereum.org/EIPS/eip-20 "EIP-20 Token Standard").
 - Dexaran, Ethereum GitHub, (2017). [ERC-223 Token Standard Proposal ⧉](https://github.com/ethereum/EIPs/issues/223 "ERC-223 discussion").
-- OpenZeppelin, (2018). [OpenZeppelin Contracts — SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
+- OpenZeppelin, (2018). [OpenZeppelin Contracts: SafeMath ⧉](https://github.com/OpenZeppelin/openzeppelin-contracts "OpenZeppelin Contracts").
 - Ethereum Foundation, (2014). [Ethereum Whitepaper ⧉](https://ethereum.org/whitepaper "Ethereum Whitepaper").
 
 <!-- enrich-start -->

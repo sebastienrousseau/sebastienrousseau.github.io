@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Bàn họp hội đồng quản trị trừu tượng tan dần vào các mạng lưới lượng tử — minh hoạ quản trị chiến lược cần thiết để di trú hạ tầng ngân hàng lõi sang FIPS 203 và 204"
+banner_alt: "Bàn họp hội đồng quản trị trừu tượng tan dần vào các mạng lưới lượng tử: minh hoạ quản trị chiến lược cần thiết để di trú hạ tầng ngân hàng lõi sang FIPS 203 và 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Kết luận
 
-Điền sản mật mã của một ngân hàng Tier-1 không còn là mối bận tâm của CISO. Đó là hạ tầng fiduciary. NIST FIPS 203 và 204 ấn định thuật toán; Điều 5 DORA ấn định bề mặt trách nhiệm; SM&CR gắn nó vào một thành viên ban điều hành cấp cao có tên. Thẻ điểm ở trên — Tính đầy đủ kiểm kê, Phơi nhiễm HNDL, Tiến độ di trú, Crypto-Agility — cho hội đồng quản trị bốn con số cần để điều hành điền sản đó mà không phải đọc mã mật mã.
+Điền sản mật mã của một ngân hàng Tier-1 không còn là mối bận tâm của CISO. Đó là hạ tầng fiduciary. NIST FIPS 203 và 204 ấn định thuật toán; Điều 5 DORA ấn định bề mặt trách nhiệm; SM&CR gắn nó vào một thành viên ban điều hành cấp cao có tên. Thẻ điểm ở trên (Tính đầy đủ kiểm kê, Phơi nhiễm HNDL, Tiến độ di trú, Crypto-Agility) cho hội đồng quản trị bốn con số cần để điều hành điền sản đó mà không phải đọc mã mật mã.
 
 Con số quan trọng nhất là Phơi nhiễm HNDL. Mọi bản ghi mã hoá kế thừa nằm trong kho lưu trữ thanh toán bán buôn hôm nay sẽ đọc được vào ngày máy tính lượng tử có liên quan mật mã đầu tiên được xuất xưởng. Cuộc đếm ngược lặng lẽ và bất đối xứng: bên phòng thủ chỉ có thể hành động trên dữ liệu họ đang giữ, đối thủ có thể hành động trên dữ liệu đã ngoại trừ từ nhiều năm trước. Một hợp đồng trái phiếu doanh nghiệp 30 năm mã hoá bằng RSA-2048 năm 2024 là một hợp đồng đánh mất bảo đảm bảo mật vào ngày một CRQC đi vào hoạt động.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) và các thư viện cùng cấp biến điều này từ một đợt viết lại nền tảng nhiều năm thành một thay đổi cấu hình. Việc của hội đồng không phải là viết mã. Việc của hội đồng là yêu cầu Chỉ số sẵn sàng Crypto-Agility — tỷ lệ ứng dụng lõi đứng sau một giao diện mật mã trừu tượng hoá — vượt mốc 85 % trong vòng mười hai tháng, và đọc thẻ điểm hàng quý.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) và các thư viện cùng cấp biến điều này từ một đợt viết lại nền tảng nhiều năm thành một thay đổi cấu hình. Việc của hội đồng không phải là viết mã. Việc của hội đồng là yêu cầu Chỉ số sẵn sàng Crypto-Agility, tỷ lệ ứng dụng lõi đứng sau một giao diện mật mã trừu tượng hoá, vượt mốc 85 % trong vòng mười hai tháng, và đọc thẻ điểm hàng quý.
 
 <aside class="author-card" aria-label="Về tác giả"><img alt="Chân dung Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Chuyên gia công nghệ ngân hàng cấp cao viết về AI ứng dụng, di trú ISO 20022, mật mã hậu lượng tử cho dịch vụ tài chính và chuyển dịch cấu trúc của thanh toán bán buôn.</span><span class="author-credentials">20+ năm tại HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Rà soát lần cuối <time datetime="2026-06-29">2026-06-29</time>.</p>

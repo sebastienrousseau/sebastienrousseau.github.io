@@ -6,8 +6,8 @@
 
 Phase 2 of the Developer-Experience plan ships a lazy-loaded, dependency-free
 on-site search (see ADR-0010). The runtime (`/search.js`) needs localised UI
-microcopy — placeholder, "no results", the "search all languages" toggle, aria
-labels — for whichever locale the reader is on. Those strings already live in
+microcopy: placeholder, "no results", the "search all languages" toggle, aria
+labels: for whichever locale the reader is on. Those strings already live in
 ``_data/i18n/<lang>/strings.json`` under the ``search.*`` keys (parity-enforced by
 ``tests/validation/test_i18n_strings.py``); this generator projects that subset
 into a small static JSON the browser can fetch (``connect-src 'self'``).
@@ -15,21 +15,21 @@ into a small static JSON the browser can fetch (``connect-src 'self'``).
 It also stamps each file with the reader's locale metadata (code, bcp47, rtl) and
 the full active-locale manifest, so the "search all languages" toggle and the
 ``/search`` page language selector know which ``/<lang>/search-index.json`` shards
-exist — without hard-coding the locale list in JS.
+exist: without hard-coding the locale list in JS.
 
 Inputs : ``_data/i18n/<lang>/strings.json`` + :mod:`_lang_registry`.
 Outputs (per active locale):
   * ``public/search-ui.json``            (EN)
   * ``public/<lang>/search-ui.json``     (every active locale ≠ EN)
 
-Reads only ``_data`` and writes into ``public/<lang>/`` — safe to run any time
+Reads only ``_data`` and writes into ``public/<lang>/``: safe to run any time
 after ``ssg`` has created the locale directories (wired after
 ``build_translations`` in ``build.sh``). Idempotent.
 """
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -100,7 +100,7 @@ def build_one(lang: _lang_registry.Language, manifest: list[dict[str, object]]) 
     }
     out_dir = PUBLIC if lang.code == "en" else PUBLIC / lang.code
     if not out_dir.is_dir():
-        # Locale directory not built (e.g. partial local build) — skip quietly
+        # Locale directory not built (e.g. partial local build): skip quietly
         # rather than fabricating a stray tree; CI builds every locale.
         return None
     dest = out_dir / "search-ui.json"
@@ -113,7 +113,7 @@ def build_one(lang: _lang_registry.Language, manifest: list[dict[str, object]]) 
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("build_search_ui: public/ not found — run ssg first", file=sys.stderr)
+        print("build_search_ui: public/ not found, run ssg first", file=sys.stderr)
         return 1
     manifest = _locale_manifest()
     written = 0

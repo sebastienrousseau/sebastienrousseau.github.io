@@ -1,5 +1,5 @@
 {
-  "_comment": "Thai topic-cluster titles + ledes — DRAFT pending native review.",
+  "_comment": "Thai topic-cluster titles + ledes: DRAFT pending native review.",
   "post-quantum-cryptography": {
     "title": "การเข้ารหัสหลังควอนตัม",
     "lede": "การเข้ารหัสแบบ lattice, มาตรฐาน NIST PQC, การชำระเงินที่ทนต่อควอนตัม และภัยคุกคาม \"เก็บไว้ตอนนี้ ถอดรหัสภายหลัง\" บันทึกวิจัย ไลบรารีโอเพนซอร์ส และคู่มือการย้ายระบบสำหรับทีมความปลอดภัยในบริการการเงิน"
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "AI ประยุกต์ในธนาคาร",
-    "lede": "Generative AI, multimodal LLMs, เสียง และโมเดลคำพูด — และวิธีที่กำลังออกแบบใหม่ของการดำเนินงานธนาคาร การดูแลลูกค้า และวิศวกรรมผลิตภัณฑ์ในสถาบันชั้นนำ"
+    "lede": "Generative AI, multimodal LLMs, เสียง และโมเดลคำพูด: และวิธีที่กำลังออกแบบใหม่ของการดำเนินงานธนาคาร การดูแลลูกค้า และวิศวกรรมผลิตภัณฑ์ในสถาบันชั้นนำ"
   },
   "rust-open-source": {
     "title": "โอเพนซอร์สและเครื่องมือพัฒนา",

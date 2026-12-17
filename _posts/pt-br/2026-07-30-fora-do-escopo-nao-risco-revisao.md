@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Fora do escopo não é fora do risco: SR 26-2 e IA generativa"
 short_name: "sebastienrousseau"
-subtitle: "Uma leitura de governança para diretores de risco e responsáveis por risco de modelo: as agências dos EUA reescreveram a gestão de risco de modelo em abril de 2026 e excluíram expressamente a IA generativa e a IA agentic, enquanto a declaração supervisória tecnologicamente neutra do Reino Unido continua a trazer os mesmos modelos para dentro — deixando bancos de grupo operando um mesmo modelo sob duas respostas."
+subtitle: "Uma leitura de governança para diretores de risco e responsáveis por risco de modelo: as agências dos EUA reescreveram a gestão de risco de modelo em abril de 2026 e excluíram expressamente a IA generativa e a IA agentic, enquanto a declaração supervisória tecnologicamente neutra do Reino Unido continua a trazer os mesmos modelos para dentro, deixando bancos de grupo operando um mesmo modelo sob duas respostas."
 tags: "risco de modelo, IA generativa, governança de IA, SR 26-2, PRA SS1/23, EU AI Act, supervisão bancária, conformidade regulatória, validação, risco de terceiros, bancos"
 theme-color: "0, 83, 191"
 title: "Fora do escopo não é fora do risco: a revisão de 2026 e IA generativa"
@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Fora do escopo não é fora do risco: a revisão de 2026 do risco de modelo deixou de fora os modelos que os bancos realmente estão implantando
 
-**Quinze anos de doutrina de risco de modelo foram reescritos em abril, e o parágrafo mais consequente é o que diz o que a orientação supervisória não cobre.** Em 17 de abril de 2026, o Federal Reserve, o OCC e a FDIC emitiram orientação supervisória revisada sobre gestão de risco de modelo, substituindo o arcabouço de 2011 em torno do qual o setor se organizou por uma década e meia. A revisão é criteriosa, baseada em risco e, em larga medida, bem-vinda. Ela também afirma, com todas as letras, que modelos de IA generativa e de IA agentic não estão no seu escopo — com uma consulta pública a seguir. Os bancos estão, portanto, em um intervalo: implantando os modelos que o arcabouço exclui, sob um arcabouço que ainda não foi escrito.
+**Quinze anos de doutrina de risco de modelo foram reescritos em abril, e o parágrafo mais consequente é o que diz o que a orientação supervisória não cobre.** Em 17 de abril de 2026, o Federal Reserve, o OCC e a FDIC emitiram orientação supervisória revisada sobre gestão de risco de modelo, substituindo o arcabouço de 2011 em torno do qual o setor se organizou por uma década e meia. A revisão é criteriosa, baseada em risco e, em larga medida, bem-vinda. Ela também afirma, com todas as letras, que modelos de IA generativa e de IA agentic não estão no seu escopo: com uma consulta pública a seguir. Os bancos estão, portanto, em um intervalo: implantando os modelos que o arcabouço exclui, sob um arcabouço que ainda não foi escrito.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -104,10 +104,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 > **Resumo executivo**
 >
-> - **O acordo de 2011 foi aposentado.** O SR 26-2 e o OCC Bulletin 2026-13, ambos datados de 17 de abril de 2026, substituem a longeva orientação supervisória de 2011 e sua companheira de 2021. A arquitetura de três pilares — desenvolvimento sólido, questionamento efetivo, monitoramento contínuo — segue adiante.
+> - **O acordo de 2011 foi aposentado.** O SR 26-2 e o OCC Bulletin 2026-13, ambos datados de 17 de abril de 2026, substituem a longeva orientação supervisória de 2011 e sua companheira de 2021. A arquitetura de três pilares (desenvolvimento sólido, questionamento efetivo, monitoramento contínuo) segue adiante.
 > - **A proporcionalidade agora é explícita.** As agências dizem que a orientação supervisória deve ser mais relevante para organizações bancárias com mais de US$ 30 bilhões em ativos totais, mantendo-se relevante para instituições menores com risco de modelo significativo. É uma mudança de ênfase substantiva, não uma dispensa.
 > - **A questão da IA foi adiada, não respondida.** A IA generativa e a IA agentic estão excluídas desta orientação supervisória, com uma consulta pública a seguir tratando da gestão de risco de modelo em geral e do uso de IA pelos bancos em particular.
-> - **Adiamento não é permissão.** A leitura correta é que as agências ainda não decidiram como supervisionar esses modelos — o que é materialmente diferente de decidir que eles não precisam de governança.
+> - **Adiamento não é permissão.** A leitura correta é que as agências ainda não decidiram como supervisionar esses modelos: o que é materialmente diferente de decidir que eles não precisam de governança.
 
 ## O que as agências de fato mudaram
 
@@ -153,7 +153,7 @@ A leitura equivocada mais cara disponível em 2026 é a de que a exclusão da or
 | Toca uma decisão de crédito ou de precificação | Proteção ao consumidor e concessão equitativa de crédito | Você consegue demonstrar que o resultado não foi discriminatório e reconstruir por que se chegou a ele? |
 | Fica em um processo operacional ou voltado ao cliente | Risco operacional e resiliência | O que acontece quando ele degrada, e quem percebe? |
 | Produz saídas nas quais a equipe confia | Governança e responsabilização da alta administração | Quem é o dono deste sistema, e o que lhe foi dito sobre os limites dele? |
-| Está implantado na UE ou no Reino Unido | EU AI Act; PRA SS1/23 | A resposta de escopo aqui é outra — veja abaixo |
+| Está implantado na UE ou no Reino Unido | EU AI Act; PRA SS1/23 | A resposta de escopo aqui é outra: veja abaixo |
 
 Nenhuma dessas é obrigação nova. É exatamente esse o ponto: a orientação de abril estreitou o que *ela* cobre e não retirou nada de nenhum outro lugar.
 
@@ -163,7 +163,7 @@ Há também uma assimetria de expectativas supervisórias que vale nomear com cl
 
 Para uma instituição que opera nos dois lados do Atlântico, a decisão de abril cria uma divergência viva.
 
-A declaração supervisória do Reino Unido sobre princípios de gestão de risco de modelo para bancos, a SS1/23, entrou em vigor em 17 de maio de 2024. Ela se apoia em cinco princípios — identificação e inventário de modelos, governança, desenvolvimento e implementação e uso, validação independente e mitigantes para modelos com deficiências — e é deliberadamente neutra quanto à tecnologia. Inteligência artificial e aprendizado de máquina não ficam de fora; são contempladas.
+A declaração supervisória do Reino Unido sobre princípios de gestão de risco de modelo para bancos, a SS1/23, entrou em vigor em 17 de maio de 2024. Ela se apoia em cinco princípios (identificação e inventário de modelos, governança, desenvolvimento e implementação e uso, validação independente e mitigantes para modelos com deficiências) e é deliberadamente neutra quanto à tecnologia. Inteligência artificial e aprendizado de máquina não ficam de fora; são contempladas.
 
 Assim, o mesmo modelo generativo, implantado no mesmo grupo, na mesma linha de negócio, está dentro do perímetro de risco de modelo do Reino Unido e fora do perímetro norte-americano recém-revisado. Some as obrigações do EU AI Act para uma implantação europeia e são três respostas, não duas.
 
@@ -171,7 +171,7 @@ As instituições têm exatamente duas respostas coerentes.
 
 **Operar um único arcabouço no padrão mais rigoroso.** Governar a IA generativa como se estivesse no escopo em toda parte, porque ela está no escopo em algum lugar e estará no escopo de forma mais ampla assim que a consulta pública se resolver. Custa mais agora e é defensável em qualquer jurisdição.
 
-**Operar perímetros genuinamente separados.** Juridicamente possível, operacionalmente miserável. Significa dois inventários, dois padrões de validação e dois conjuntos de evidência para um mesmo modelo — e a exposição reputacional de explicar, depois de um incidente, que a versão do controle que o teria capturado era a aplicada na outra jurisdição.
+**Operar perímetros genuinamente separados.** Juridicamente possível, operacionalmente miserável. Significa dois inventários, dois padrões de validação e dois conjuntos de evidência para um mesmo modelo: e a exposição reputacional de explicar, depois de um incidente, que a versão do controle que o teria capturado era a aplicada na outra jurisdição.
 
 A primeira é a resposta certa para quase toda instituição grande o bastante para que isso seja uma questão. A segunda é o que acontece por padrão quando ninguém decide.
 
@@ -181,7 +181,7 @@ A consulta pública está a caminho. A janela entre agora e um arcabouço defini
 
 Três compromissos tornam esse intervalo sobrevivível.
 
-**Inventarie agora, classifique depois.** O artefato mais valioso é um registro completo de onde os sistemas generativos e agentic estão de fato rodando — incluindo os adquiridos como funcionalidades dentro de produtos SaaS, que é onde a maioria se esconde. Se cada um é formalmente um "modelo" sob alguma definição futura é uma pergunta que você pode responder depois de saber que eles existem. Não se classifica o que não se encontrou.
+**Inventarie agora, classifique depois.** O artefato mais valioso é um registro completo de onde os sistemas generativos e agentic estão de fato rodando: incluindo os adquiridos como funcionalidades dentro de produtos SaaS, que é onde a maioria se esconde. Se cada um é formalmente um "modelo" sob alguma definição futura é uma pergunta que você pode responder depois de saber que eles existem. Não se classifica o que não se encontrou.
 
 **Escreva a abordagem de validação que você defenderia.** O backtesting tradicional não se transfere de forma limpa para um sistema não determinístico, e é precisamente por isso que as agências adiaram. Isso não é razão para não ter abordagem alguma. Testes de geração contra casos reservados, rastreamento de overrides humanos, análise paralela de resultados contra o processo vigente e limiares de aceitação documentados estão todos disponíveis hoje e são todos legíveis para um supervisor.
 
@@ -192,7 +192,7 @@ Três compromissos tornam esse intervalo sobrevivível.
 1. **Refaça a linha de base contra a orientação revisada agora.** Confirme quais dos seus modelos existentes se deslocam sob a linguagem explícita de proporcionalidade, nas duas direções. Alguns exigirão menos; outros exigirão mais.
 2. **Não remova nada do inventário de modelos por causa da exclusão de IA.** A remoção é uma decisão que envelhecerá muito mal, e redescobrir custa mais do que reter.
 3. **Marque todo sistema generativo e agentic no inventário como pendente de classificação.** Torne o intervalo visível no registro em vez de ausente dele.
-4. **Mapeie cada um para os arcabouços aos quais ele de fato responde** — terceiros, operacional, proteção ao consumidor, concessão equitativa de crédito — e confirme que cada um tem um dono nomeado sob esses arcabouços.
+4. **Mapeie cada um para os arcabouços aos quais ele de fato responde** (terceiros, operacional, proteção ao consumidor, concessão equitativa de crédito) e confirme que cada um tem um dono nomeado sob esses arcabouços.
 5. **Adote o padrão transatlântico mais rigoroso como política do grupo.** Um inventário, uma régua de validação, um pacote de evidências.
 6. **Prepare uma resposta à consulta pública.** É a influência mais barata disponível sobre o padrão contra o qual você será examinado.
 
@@ -204,7 +204,7 @@ As agências fizeram algo razoável em abril: recusaram-se a escrever uma regra 
 Não. Significa que modelos de IA generativa e de IA agentic estão fora do escopo *daquela orientação específica*. Esses sistemas continuam sujeitos à gestão de risco de terceiros, ao risco operacional, à proteção ao consumidor, à concessão equitativa de crédito e às expectativas gerais de segurança e solidez. As agências também se comprometeram com uma consulta pública tratando do uso de IA pelos bancos, incluindo IA generativa e agentic.
 
 **O que exatamente foi substituído?**  
-A orientação revisada, emitida em 17 de abril de 2026 pelo Federal Reserve, pelo OCC e pela FDIC, substitui a orientação de gestão de risco de modelo de 2011 e sua companheira de 2021. A arquitetura central — desenvolvimento sólido, questionamento efetivo, monitoramento contínuo — segue adiante.
+A orientação revisada, emitida em 17 de abril de 2026 pelo Federal Reserve, pelo OCC e pela FDIC, substitui a orientação de gestão de risco de modelo de 2011 e sua companheira de 2021. A arquitetura central (desenvolvimento sólido, questionamento efetivo, monitoramento contínuo) segue adiante.
 
 **O limiar de US$ 30 bilhões significa que bancos menores podem ignorar isso?**  
 Não. A orientação afirma que deve ser mais relevante para organizações acima desse porte e acrescenta que também pode ser relevante para organizações menores com exposição significativa a risco de modelo em razão da prevalência e da complexidade de seus modelos, ou de atividades fora do banco comunitário tradicional. É uma declaração de proporcionalidade, não uma linha de isenção.
@@ -213,7 +213,7 @@ Não. A orientação afirma que deve ser mais relevante para organizações acim
 Diverge dela. A SS1/23, em vigor desde 17 de maio de 2024, é neutra quanto à tecnologia e não exclui IA nem aprendizado de máquina. Um banco de grupo que roda o mesmo modelo nas duas jurisdições enfrenta agora respostas de escopo diferentes, e é por isso que governar pelo padrão mais rigoroso é a rota prática.
 
 **Devemos remover as ferramentas de IA generativa do nosso inventário de modelos agora que estão fora do escopo?**  
-Não — e essa é a decisão com maior probabilidade de ser lamentada. A completude do inventário é barata de manter e cara de reconstruir. Marque esses sistemas como pendentes de classificação, para que o registro reflita o que está de fato implantado quando o arcabouço chegar.
+Não: e essa é a decisão com maior probabilidade de ser lamentada. A completude do inventário é barata de manter e cara de reconstruir. Marque esses sistemas como pendentes de classificação, para que o registro reflita o que está de fato implantado quando o arcabouço chegar.
 
 ## Referências
 

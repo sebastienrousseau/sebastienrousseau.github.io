@@ -13,17 +13,17 @@
 After SBOM + provenance (ADR-0004), the remaining Phase 2 gaps were the standard
 2026 security-automation baseline: no static analysis, no supply-chain posture
 score, secret scanning disabled, and SRI hashes checked only for *shape* (not
-*correctness*) — a stale hash would silently break asset loading without failing
+*correctness*): a stale hash would silently break asset loading without failing
 the build.
 
 ## Decision
 
-**Static analysis — CodeQL** (`.github/workflows/codeql.yml`): analyses the
+**Static analysis: CodeQL** (`.github/workflows/codeql.yml`): analyses the
 Python pipeline and Worker/layout JavaScript with the `security-and-quality`
 query suite. Path-filtered so markdown-only PRs skip it. Alerts surface in the
 Security tab; it does not fail content PRs.
 
-**Posture score — OpenSSF Scorecard** (`.github/workflows/scorecard.yml`):
+**Posture score: OpenSSF Scorecard** (`.github/workflows/scorecard.yml`):
 weekly + on push to `main`; publishes to the public Scorecard API and uploads
 SARIF to code scanning. Target ≥8.
 

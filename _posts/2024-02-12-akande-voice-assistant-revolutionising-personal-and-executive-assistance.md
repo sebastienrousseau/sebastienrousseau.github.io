@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Feb 12, 2024"
-description: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow — generating PDF summaries from conversation history and keeping all stored data local."
+description: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow: generating PDF summaries from conversation history and keeping all stored data local."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -60,7 +60,7 @@ atom_link: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revo
 category: "AI"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow — generating PDF summaries from conversation history and keeping all stored data local."
+item_description: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow: generating PDF summaries from conversation history and keeping all stored data local."
 item_guid: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance/rss.xml"
 item_link: "https://sebastienrousseau.com/2024-02-12-akande-voice-assistant-revolutionising-personal-and-executive-assistance/rss.xml"
 item_pub_date: "Mon, 12 Feb 2024 11:12:12 +0000"
@@ -89,7 +89,7 @@ msapplication-navbutton-color: "0, 67, 165"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow — generating PDF summaries from conversation history and keeping all stored data local."
+twitter_description: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow: generating PDF summaries from conversation history and keeping all stored data local."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -106,14 +106,14 @@ site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
 
-excerpt: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow — generating PDF summaries from conversation history via fpdf2 and keeping all stored data local with no cloud persistence."
+excerpt: "Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow: generating PDF summaries from conversation history via fpdf2 and keeping all stored data local with no cloud persistence."
 last_reviewed: "2026-05-24"
 ---
 
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Article summary">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow — generating PDF summaries from conversation history and keeping all stored data local.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Àkàndé is an open-source Python voice assistant that chains OpenAI Whisper speech recognition, GPT-4 chat completions, and a local SQLite response cache into a voice-driven workflow: generating PDF summaries from conversation history and keeping all stored data local.</p>
 <p class="post-lead-heading"><strong>Key takeaways</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Pipeline Overview.</strong> A single Àkàndé interaction follows this sequence:.</li>
@@ -129,9 +129,9 @@ last_reviewed: "2026-05-24"
 >
 > - **[Àkàndé ⧉][00]** is an open-source Python voice assistant that chains OpenAI Whisper speech-to-text, GPT-4 chat completions, a local SQLite response cache, and fpdf2 PDF export into a single voice-driven workflow requiring no cloud storage and no local AI model weights.
 > - **The SQLite cache** stores SHA-256 hashes of normalised query strings mapped to raw API response text; cache hits cost zero tokens and return in under 10 ms, making repeated queries (such as reviewing a decision from earlier in a meeting) essentially free.
-> - **Multi-turn conversation** is maintained by building the `messages` list in memory and passing it on every Chat Completions API call — the model receives full session history so it can refer to earlier exchanges, at the cost of incrementally increasing token usage per turn.
+> - **Multi-turn conversation** is maintained by building the `messages` list in memory and passing it on every Chat Completions API call: the model receives full session history so it can refer to earlier exchanges, at the cost of incrementally increasing token usage per turn.
 > - **PDF summary generation** serialises the session `messages` list to a formatted fpdf2 document: user turns and assistant turns are labelled, timestamps are inserted, and automatic pagination handles sessions of any length; the file is written to the local filesystem, not uploaded.
-> - **Privacy boundary:** only the live query (and session history up to the context window limit) leaves the device — no audio recordings, no transcripts, and no cached responses are sent to any remote service other than OpenAI's API.
+> - **Privacy boundary:** only the live query (and session history up to the context window limit) leaves the device, no audio recordings, no transcripts, and no cached responses are sent to any remote service other than OpenAI's API.
 
 [**Àkàndé ⧉**][00] is an open-source Python voice assistant built around three composable components: OpenAI Whisper for speech recognition, the GPT-4 Chat Completions API for language understanding and generation, and a local SQLite database for response caching and session persistence. The result is a voice-driven workflow that can be run on a laptop without local model weights, offline storage infrastructure, or a container stack.
 
@@ -141,12 +141,12 @@ This article describes the technical architecture of each component, the design 
 
 A single Àkàndé interaction follows this sequence:
 
-1. **Audio capture** — the user speaks; the application records audio to a temporary WAV file using `sounddevice` or a compatible audio library.
-2. **Speech-to-text** — the WAV file is submitted to `openai.audio.transcriptions.create()` (Whisper API); the transcript is returned as a plain string.
-3. **Cache lookup** — the transcript is normalised (lowercased, whitespace-collapsed) and SHA-256 hashed; the hash is looked up in the local SQLite `response_cache` table.
-4. **API call or cache hit** — on a miss, the transcript is appended to the session `messages` list and sent to `openai.chat.completions.create()`; the response text is stored in the cache.
-5. **Text-to-speech** — the response text is converted to audio using the `openai.audio.speech.create()` endpoint (TTS) or a local TTS library, and played back.
-6. **PDF export** (on demand) — the full `messages` list is serialised to a formatted fpdf2 document and written to disk.
+1. **Audio capture**: the user speaks; the application records audio to a temporary WAV file using `sounddevice` or a compatible audio library.
+2. **Speech-to-text**: the WAV file is submitted to `openai.audio.transcriptions.create()` (Whisper API); the transcript is returned as a plain string.
+3. **Cache lookup**: the transcript is normalised (lowercased, whitespace-collapsed) and SHA-256 hashed; the hash is looked up in the local SQLite `response_cache` table.
+4. **API call or cache hit**: on a miss, the transcript is appended to the session `messages` list and sent to `openai.chat.completions.create()`; the response text is stored in the cache.
+5. **Text-to-speech**: the response text is converted to audio using the `openai.audio.speech.create()` endpoint (TTS) or a local TTS library, and played back.
+6. **PDF export** (on demand): the full `messages` list is serialised to a formatted fpdf2 document and written to disk.
 
 ## OpenAI Integration: Chat Completions and Whisper
 
@@ -193,7 +193,7 @@ messages = [
 ]
 ```
 
-Setting `temperature=0.2` trades creative variation for determinism — important for factual queries like recalling a decision from earlier in the session.
+Setting `temperature=0.2` trades creative variation for determinism: important for factual queries like recalling a decision from earlier in the session.
 
 ## SQLite Response Cache
 
@@ -250,7 +250,7 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
     pdf.set_margins(20, 20, 20)
 
     pdf.set_font("Helvetica", "B", 14)
-    pdf.cell(0, 10, f"Àkàndé Session — {datetime.now():%Y-%m-%d %H:%M}", ln=True)
+    pdf.cell(0, 10, f"Àkàndé Session: {datetime.now():%Y-%m-%d %H:%M}", ln=True)
     pdf.ln(4)
 
     for msg in messages:
@@ -273,10 +273,10 @@ def export_session_pdf(messages: list[dict], output_path: str) -> None:
 The privacy boundary in Àkàndé is defined by three facts:
 
 1. Audio is submitted to the Whisper API over HTTPS and is not retained by OpenAI beyond the API call (per OpenAI's API data usage policy as of February 2024).
-2. Chat Completions API calls transmit the session `messages` list — which may contain the full conversation history for multi-turn sessions.
+2. Chat Completions API calls transmit the session `messages` list: which may contain the full conversation history for multi-turn sessions.
 3. The SQLite database and PDF files live entirely on the local filesystem; no background sync to any cloud service occurs.
 
-For executive use cases involving sensitive topics — M&A discussions, personnel matters, regulatory strategy — the session history transmitted to the API should be reviewed against the organisation's AI usage policy before deployment. The `max_tokens` limit on the system prompt can be used to prevent inadvertent transmission of context that exceeds the intended disclosure scope.
+For executive use cases involving sensitive topics (M&A discussions, personnel matters, regulatory strategy) the session history transmitted to the API should be reviewed against the organisation's AI usage policy before deployment. The `max_tokens` limit on the system prompt can be used to prevent inadvertent transmission of context that exceeds the intended disclosure scope.
 
 ## Frequently Asked Questions
 
@@ -294,7 +294,7 @@ Yes. The fpdf2 export function accepts the `messages` list as its only required 
 
 ## References
 
-1. OpenAI. *Audio Transcriptions — Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
+1. OpenAI. *Audio Transcriptions: Whisper API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/audio/createTranscription
 2. OpenAI. *Chat Completions API*. OpenAI Platform Documentation, 2024. https://platform.openai.com/docs/api-reference/chat/create
 3. Voss, J. et al. *fpdf2: Modern PDF generation for Python*. GitHub, 2024. https://github.com/py-pdf/fpdf2
 4. SQLite Consortium. *SQLite Documentation*. sqlite.org, 2024. https://www.sqlite.org/docs.html
@@ -307,9 +307,9 @@ Yes. The fpdf2 export function accepts the `messages` list as its only required 
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience" tabindex="-1"><img alt="Circuit-board pattern resolving into a cityscape skyline — the visual register chosen for cloud-native banking: platform-engineering primitives stitched into the bank's operational fabric." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience" tabindex="-1"><img alt="Circuit-board pattern resolving into a cityscape skyline, the visual register chosen for cloud-native banking: platform-engineering primitives stitched into the bank's operational fabric." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026" class="related-media" aria-label="The Agentic AI Index for Banks in 2026: Measuring Autonomy, Governance, Auditability, and Business Impact" tabindex="-1"><img alt="The Agentic AI Index for Banks 2026 index diagram for banks and financial institutions in 2026" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026">The Agentic AI Index for Banks in 2026: Measuring Autonomy, Governance, Auditability, and Business Impact</a></h3><p><time datetime="2026-06-03">2026-06-03</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026, AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

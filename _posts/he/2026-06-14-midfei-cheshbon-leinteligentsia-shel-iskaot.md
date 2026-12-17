@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "מרחב עבודה של משרד פיננסי מודרני בלילה — סמל לאינטליגנציה המאוחדת של עסקאות ש-BankStatementParser בונה מ-CAMT, PAIN.001, MT940, OFX, CSV ו-PDF סרוקים"
+banner_alt: "מרחב עבודה של משרד פיננסי מודרני בלילה: סמל לאינטליגנציה המאוחדת של עסקאות ש-BankStatementParser בונה מ-CAMT, PAIN.001, MT940, OFX, CSV ו-PDF סרוקים"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser: אינטליגנציה של עסקאות לגזברות"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser הוא ערכת Python בקוד פתוח שהופכת CAMT, PAIN.001, MT940, OFX/QFX, CSV ו-PDF סרוקים למודל עסקאות מאוחד שגזברות יכולה לבקר — ניתוח דטרמיניסטי, גיבוי LLM, OCR, אימות יתרה וסקירה."
+excerpt: "BankStatementParser הוא ערכת Python בקוד פתוח שהופכת CAMT, PAIN.001, MT940, OFX/QFX, CSV ו-PDF סרוקים למודל עסקאות מאוחד שגזברות יכולה לבקר: ניתוח דטרמיניסטי, גיבוי LLM, OCR, אימות יתרה וסקירה."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="תקציר המאמר" dir="rtl">
-<p class="post-lead-tldr"><strong>תקציר.</strong> דפי חשבון בנק הם ראיה תפעולית — אבל הם מגיעים ב-CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF מקורי ו-PDF סרוק, ולכל אחד מהם הקוויעות שלו. BankStatementParser הוא ערכת ה-Python בקוד פתוח שמצמצמת את כולם למודל עסקאות מאוחד אחד הניתן לביקורת: מנתחים דטרמיניסטיים ל-ISO 20022, גיבוי LLM ל-PDF מבולגנים, OCR לסריקות, אימות יתרה, קטגוריזציה ומצב סקירה אינטראקטיבית שגזברות באמת יכולה להשתמש בו.</p>
+<p class="post-lead-tldr"><strong>תקציר.</strong> דפי חשבון בנק הם ראיה תפעולית: אבל הם מגיעים ב-CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF מקורי ו-PDF סרוק, ולכל אחד מהם הקוויעות שלו. BankStatementParser הוא ערכת ה-Python בקוד פתוח שמצמצמת את כולם למודל עסקאות מאוחד אחד הניתן לביקורת: מנתחים דטרמיניסטיים ל-ISO 20022, גיבוי LLM ל-PDF מבולגנים, OCR לסריקות, אימות יתרה, קטגוריזציה ומצב סקירה אינטראקטיבית שגזברות באמת יכולה להשתמש בו.</p>
 <p class="post-lead-heading"><strong>נקודות מפתח</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>מודל העסקאות המאוחד הוא המוצר.</strong> הניתוח הוא האמצעי; ההתאמה, התחזית והביקורת הן המטרה.</li>
   <li><strong>דטרמיניסטי קודם, AI לאחר מכן.</strong> פורמטים מובְנים מנותחים דטרמיניסטית; רק PDF מבולגנים מגיעים לגיבוי ה-LLM/OCR.</li>
-  <li><strong>אימות יתרה הוא שער האמון.</strong> יתרת פתיחה + סכום(תנועות) = יתרת סגירה — או שהקובץ נדחה, ולא מיובא בשקט.</li>
+  <li><strong>אימות יתרה הוא שער האמון.</strong> יתרת פתיחה + סכום(תנועות) = יתרת סגירה: או שהקובץ נדחה, ולא מיובא בשקט.</li>
   <li><strong>קטגוריזציה היא תהליך עבודה, לא מודל.</strong> כללים, הצעות וסקירה אנושית עדיפים על סיווג עמום מקצה לקצה.</li>
   <li><strong>קוד פתוח הוא שביל הביקורת.</strong> גזברות וסיכון יכולים לבחון כל כלל ניתוח, כל גיבוי וכל פרומפט.</li>
 </ul>

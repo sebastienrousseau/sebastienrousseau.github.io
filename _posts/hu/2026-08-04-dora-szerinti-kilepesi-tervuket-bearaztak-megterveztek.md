@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A DORA szerinti kilépési tervüket beárazták, nem megtervezték. Januárban az ár eltűnik.
 
-**Öt hónap múlva a számlát, amely elgondolhatatlanná tette a felhőből való kilépést, jogszabály nullázza le, és vele együtt távozik a harmadik feles kockázatkezelés legszívósabb kifogása.** A DORA az alkalmazása kezdete óta megköveteli a kilépési stratégiákat a kritikus vagy fontos funkciókat támogató IKT-szolgáltatásokhoz. A bankok többsége meg is írta őket. Jóval kevesebben árazták be, és még kevesebben gyakorolták be, mert az „mi kellene ahhoz, hogy távozzunk?” kérdésre adott őszinte válasz olyan adatkiviteli számlát tartalmazott, amelyet senki sem akart egy költségbizottság elé tenni. **2027. január 12-étől** az uniós adatrendelet teljesen eltörli a szolgáltatóváltási díjakat, az adatkivitelt is beleértve. Ettől a migráció nem lesz könnyű. Azt az egyetlen akadályt szünteti meg, amelyet leküzdhetetlennek lehetett nevezni anélkül, hogy bárkinek ellenőriznie kellett volna, valóban az volt-e — és ha a kereskedelmi korlát eltűnik, marad egy mérnöki kérdés, amelyre a felügyeletnek joga van választ látni.
+**Öt hónap múlva a számlát, amely elgondolhatatlanná tette a felhőből való kilépést, jogszabály nullázza le, és vele együtt távozik a harmadik feles kockázatkezelés legszívósabb kifogása.** A DORA az alkalmazása kezdete óta megköveteli a kilépési stratégiákat a kritikus vagy fontos funkciókat támogató IKT-szolgáltatásokhoz. A bankok többsége meg is írta őket. Jóval kevesebben árazták be, és még kevesebben gyakorolták be, mert az „mi kellene ahhoz, hogy távozzunk?” kérdésre adott őszinte válasz olyan adatkiviteli számlát tartalmazott, amelyet senki sem akart egy költségbizottság elé tenni. **2027. január 12-étől** az uniós adatrendelet teljesen eltörli a szolgáltatóváltási díjakat, az adatkivitelt is beleértve. Ettől a migráció nem lesz könnyű. Azt az egyetlen akadályt szünteti meg, amelyet leküzdhetetlennek lehetett nevezni anélkül, hogy bárkinek ellenőriznie kellett volna, valóban az volt-e: és ha a kereskedelmi korlát eltűnik, marad egy mérnöki kérdés, amelyre a felügyeletnek joga van választ látni.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Az ingyenes nem ugyanaz, mint a könnyű.</strong> A rendelet a díjat szünteti meg, nem az újratervezést. A menedzselt szolgáltatásoktól való függés nem lesz hordozható attól, hogy az átvitel ingyenessé vált.</li>
   <li><strong>A „kellően tesztelt” az a kifejezés, amely fáj.</strong> A DORA tesztelt kilépési terveket kért, nem leírtakat, és a hiány kereskedelmi mentségét ismert napon vonják vissza.</li>
   <li><strong>A szerződések jelentik a közeli munkát.</strong> A megszűnő díjrendszer köré fogalmazott feltételeket a megújítási ciklus előtt kell átírni, nem utána.</li>
-  <li><strong>A kényelmetlen kérdés a koncentráció.</strong> Ha a kilépés immár olcsó, mégsem hiteles, az ok építészeti — és pontosan erre kérdeznek rá a felügyeletek.</li>
+  <li><strong>A kényelmetlen kérdés a koncentráció.</strong> Ha a kilépés immár olcsó, mégsem hiteles, az ok építészeti: és pontosan erre kérdeznek rá a felügyeletek.</li>
 </ul>
 <p class="post-lead-related"><strong>Kapcsolódó olvasmányok:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">A DORA megkímélte Önöket a NIS2-től. A CRA-tól nem fogja.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">A vörös csapatból felügyelt ellátási lánc lett: mit követel valójában a DORA TLPT-rendszere</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Dátum, nem irány.** A váltási díjak 2027. január 12-én megszűnnek. A váltáshoz és az ehhez nyújtott technikai segítséghez való törvényes jog 2025. szeptember 12-e óta hatályos.
 > - **A kifogást vonják vissza, nem a nehézséget.** Az adatkivitel árazása sosem volt az egyetlen ok, amiért a kilépési tervek elméletiek maradtak. Az az ok volt, amely senkitől sem követelte meg, hogy elismerjen egy építészeti problémát.
 > - **A DORA már eddig is többet kért egy dokumentumnál.** A 28. cikk (8) bekezdése átfogó, dokumentált és kellően tesztelt, rendszeresen felülvizsgált kilépési stratégiákat ír elő.
-> - **A felügyeleti kérdés alakot vált.** Nem az, hogy „van kilépési tervük?”, hanem az, hogy „azt mondták, a korlát a költség — az megszűnt, mutassák hát a gyakorlatot.”
+> - **A felügyeleti kérdés alakot vált.** Nem az, hogy „van kilépési tervük?”, hanem az, hogy „azt mondták, a korlát a költség: az megszűnt, mutassák hát a gyakorlatot.”
 
 ## Mi változik valójában 2027. január 12-én
 
@@ -117,11 +117,11 @@ Az adatrendelet az (EU) 2023/2854 rendelet. A szolgáltatóváltásra vonatkozó
 
 A rendelet hatálybalépése óta átmeneti szabályozás korlátozta, mit számíthatnak fel a szolgáltatók. Ebben az ablakban a váltási és adatkiviteli díjak nem haladhatták meg azokat a költségeket, amelyek a szolgáltatónál ténylegesen felmerültek, és amelyek közvetlenül kapcsolódtak az adott váltási folyamathoz. Semmi haszonkulcs, semmi stratégiai árazás.
 
-**2027. január 12-étől** a 29. cikk fokozatos kivezetésről szóló rendelkezése alapján a váltási díjak teljes egészében tilosak. Ez magában foglalja az adatkiviteli díjakat is — azt a gigabájtonkénti átviteli árazást, amely a legtöbbet tette azért, hogy a kilépés modellezése tiltónak tűnjön.
+**2027. január 12-étől** a 29. cikk fokozatos kivezetésről szóló rendelkezése alapján a váltási díjak teljes egészében tilosak. Ez magában foglalja az adatkiviteli díjakat is: azt a gigabájtonkénti átviteli árazást, amely a legtöbbet tette azért, hogy a kilépés modellezése tiltónak tűnjön.
 
 Három következmény azonnal adódik, és közülük csak egy szól a pénzről.
 
-A maradás melletti kereskedelmi érv elveszít egy tételt, amely gyakran jelentős retorikai terhet cipelt. A megszűnő díjrendszer köré fogalmazott szerződéses feltételeket felül kell vizsgálni. Az elemzési kérdés pedig arról, hogy *mennyibe kerülne ez*, arra tolódik, hogy *mit igényelne ez* — sokkal nehezebb kérdés megválaszolatlanul hagyni egy igazgatósági előterjesztésben.
+A maradás melletti kereskedelmi érv elveszít egy tételt, amely gyakran jelentős retorikai terhet cipelt. A megszűnő díjrendszer köré fogalmazott szerződéses feltételeket felül kell vizsgálni. Az elemzési kérdés pedig arról, hogy *mennyibe kerülne ez*, arra tolódik, hogy *mit igényelne ez*: sokkal nehezebb kérdés megválaszolatlanul hagyni egy igazgatósági előterjesztésben.
 
 ## Miért maradtak papíron a kilépési tervek
 
@@ -141,11 +141,11 @@ Alatta három keményebb korlát végezte a valódi munkát, és ezek egyikét s
 
 | A kilépés akadálya | Megszűnik 2027. január 12-én? |
 |---|---|
-| Adatkiviteli és váltási díjak | **Igen** — teljes egészében tilos |
-| E díjak köré épült szerződéses feltételek | Nem — újratárgyalást igényelnek |
-| A menedzselt szolgáltatásokhoz kötöttség | Nem — újratervezés, nem átvitel |
+| Adatkiviteli és váltási díjak | **Igen**: teljes egészében tilos |
+| E díjak köré épült szerződéses feltételek | Nem: újratárgyalást igényelnek |
+| A menedzselt szolgáltatásokhoz kötöttség | Nem: újratervezés, nem átvitel |
 | Adatgravitáció az elemzési környezetben | Nem |
-| A begyakorolt átállás hiánya | Nem — ez maga a munka |
+| A begyakorolt átállás hiánya | Nem: ez maga a munka |
 
 A jobb oldali oszlop a lényeg. Egyetlen sor változik, és éppen az a sor, amely az összes többit helyettesítette.
 
@@ -153,7 +153,7 @@ A jobb oldali oszlop a lényeg. Egyetlen sor változik, és éppen az a sor, ame
 
 Az itt lelepleződő kötelezettség nem új, és igényesebb annál, ahogyan általában kezelik.
 
-A 28. cikk (8) bekezdése előírja, hogy a pénzügyi szervezetek kilépési stratégiákat alakítsanak ki a kritikus vagy fontos funkciókat támogató IKT-szolgáltatásokhoz. E stratégiáknak számolniuk kell a szolgáltató csődjével, a szolgáltatásminőség romlásával, a nem megfelelő szolgáltatásnyújtásból eredő üzletmenet-megszakadással és a szolgáltatás folyamatos nyújtását fenyegető lényeges kockázatokkal. A terveknek átfogóaknak, dokumentáltaknak és — ez az a kifejezés, amely számít — **kellően teszteltnek és rendszeresen felülvizsgáltnak** kell lenniük.
+A 28. cikk (8) bekezdése előírja, hogy a pénzügyi szervezetek kilépési stratégiákat alakítsanak ki a kritikus vagy fontos funkciókat támogató IKT-szolgáltatásokhoz. E stratégiáknak számolniuk kell a szolgáltató csődjével, a szolgáltatásminőség romlásával, a nem megfelelő szolgáltatásnyújtásból eredő üzletmenet-megszakadással és a szolgáltatás folyamatos nyújtását fenyegető lényeges kockázatokkal. A terveknek átfogóaknak, dokumentáltaknak és (ez az a kifejezés, amely számít) **kellően teszteltnek és rendszeresen felülvizsgáltnak** kell lenniük.
 
 A „kellően tesztelt” mindig is a nehéz kikötés volt. Egy migrációt leíró dokumentum nem bizonyítja, hogy a migráció elviselhető időn belül lehetséges. A felügyeleti elvárás a képességre vonatkozik, nem a dokumentumra.
 
@@ -161,7 +161,7 @@ Két éven át a költség volt az ok, amiért a tesztelési kikötés a gyakorl
 
 ## A szerződéses munka, amelyet senki nem ütemezett
 
-A közeli szállítandó dísztelen és időhöz kötött — ritka párosítás ezen a területen.
+A közeli szállítandó dísztelen és időhöz kötött: ritka párosítás ezen a területen.
 
 Az elmúlt években írt felhőszerződések olyan váltási és adatkiviteli gazdasági feltételeket tartalmaznak, amelyek felszámítása jogellenes lesz. Egyesek olyan felmondási időket, segítségnyújtási kötelezettségeket és adatvisszaadási feltételeket tartalmaznak, amelyeket egy olyan világhoz kalibráltak, ahol az ügyféltől elvárták, hogy fizessen ezért a kiváltságért. Ezek a kikötések nem javítják ki magukat 2027. január 12-én; egyszerűen olyan feltételekké válnak, amelyek a megfogalmazott formában nem érvényesíthetők, miközben ott maradnak a szerződésekben, amelyek minden mást továbbra is szabályoznak.
 
@@ -182,7 +182,7 @@ Ebből egy elkülöníthető munka adódik, természetes határidővel: azonosí
 
 Van egy kényelmetlen lehetőség, amelyet érdemes néven nevezni, mert a januári dátum a felszínre fogja kényszeríteni.
 
-Ha a váltás ingyenes, a kilépés mégsem hiteles, akkor a költség sosem volt a szorító korlát. A szorító korlát a koncentráció volt — egy kritikus funkció olyan szolgáltatón, amelyet gyakorlatilag nem tud elhagyni; pontosan az az állapot, amelynek feltárására a DORA harmadik feles rendszere létezik, és az ok, amiért a kritikus IKT-harmadikfél-szolgáltatókat egyáltalán kijelölik és felügyelik.
+Ha a váltás ingyenes, a kilépés mégsem hiteles, akkor a költség sosem volt a szorító korlát. A szorító korlát a koncentráció volt: egy kritikus funkció olyan szolgáltatón, amelyet gyakorlatilag nem tud elhagyni; pontosan az az állapot, amelynek feltárására a DORA harmadik feles rendszere létezik, és az ok, amiért a kritikus IKT-harmadikfél-szolgáltatókat egyáltalán kijelölik és felügyelik.
 
 Ez nem érv a munkaterhelések hazatelepítése mellett. A felhő továbbra is a helyes válasz arra, amit a bankok többnyire futtatnak, és egy rosszul végrehajtott kilépés rosszabb egy jól kezelt függésnél. Ez amellett szóló érv, hogy tudják, a két helyzet közül melyikben vannak, és ezt bizonyítani is tudják. Az az intézmény, amely azt tudja mondani, hogy „teszteltük e szolgáltatás részleges kilépését, tizenegy hétig tartott, és íme, mi tört el”, lényegesen más felügyeleti beszélgetést folytat, mint az, amely negyvenoldalas dokumentumot és becslést állít elő.
 
@@ -192,13 +192,13 @@ A szabályozás megszüntette a kifogást. A problémát nem szüntette meg, és
 
 Öt lépés, és az első nem szerződés-átvilágítás.
 
-1. **Válasszanak ki egy kritikus vagy fontos funkciót, és árazzák be őszintén a kilépést — most, a régi árakon.** Akkor kell a szám, amíg az adatkivitelnek még van ára, mert megmutatja, mennyi volt a vonakodásukból valaha is pénzügyi. Gyakran ez a válasz: kevesebb, mint bárki feltételezte.
-2. **Gyakoroljanak be egy részleges kilépést.** Ne az egész környezetet. Egy szolgáltatás, egy függés, egy visszaállítás egy második szolgáltatóhoz vagy saját infrastruktúrára, futó órával. Az eredmény egy időtartam és egy hibalista — pontosan ezt kéri a „kellően tesztelt”.
+1. **Válasszanak ki egy kritikus vagy fontos funkciót, és árazzák be őszintén a kilépést: most, a régi árakon.** Akkor kell a szám, amíg az adatkivitelnek még van ára, mert megmutatja, mennyi volt a vonakodásukból valaha is pénzügyi. Gyakran ez a válasz: kevesebb, mint bárki feltételezte.
+2. **Gyakoroljanak be egy részleges kilépést.** Ne az egész környezetet. Egy szolgáltatás, egy függés, egy visszaállítás egy második szolgáltatóhoz vagy saját infrastruktúrára, futó órával. Az eredmény egy időtartam és egy hibalista: pontosan ezt kéri a „kellően tesztelt”.
 3. **Vegyék leltárba a januárban elhaló feltételeket.** Váltási díjak, adatkiviteli árazás, ezekhez kalibrált segítségnyújtási kötelezettségek. A javításokat építsék be a megújítási ciklusba, ahelyett hogy tehetetlenségből hatályban hagynának érvényesíthetetlen kikötéseket.
 4. **Válasszák szét az átvitelt az újraírástól, munkaterhelésenként.** Két oszlop. Mi mozdítható el ingyenes adatkivitel mellett, és mit kellene újraépíteni. A második oszlop a valódi kilépési horizontjuk, és ez az a szám, amelyet az igazgatóság soha nem kapott meg.
 5. **Rendeljenek felelőst a képességhez a tesztek közötti időre.** A kilépési készség a jelenlegi architektúra tulajdonsága, nem felülvizsgálati dátummal ellátott dokumentum. Megnevezett felelős nélkül csendben romlik minden sprinttel, amely újabb menedzselt függést ad hozzá.
 
-A szabályozói könnyítés rendszerint valami elvett dolog formájában érkezik. Ez egy számot vesz el, amely egy érvet helyettesített. Azok az intézmények fognak 2027-ben a legrosszabbul festeni, amelyek nem egyetlen szolgáltatónál maradtak — a többség ott lesz. Hanem azok, amelyek két évig azt mondták a felügyeleteknek, hogy az akadály a költség, és januárban nem lesz mit mondaniuk, amikor már nem az.
+A szabályozói könnyítés rendszerint valami elvett dolog formájában érkezik. Ez egy számot vesz el, amely egy érvet helyettesített. Azok az intézmények fognak 2027-ben a legrosszabbul festeni, amelyek nem egyetlen szolgáltatónál maradtak: a többség ott lesz. Hanem azok, amelyek két évig azt mondták a felügyeleteknek, hogy az akadály a költség, és januárban nem lesz mit mondaniuk, amikor már nem az.
 
 ## Gyakran ismételt kérdések
 

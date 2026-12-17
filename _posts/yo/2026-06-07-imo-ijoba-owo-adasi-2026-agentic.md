@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Fọ́tò ìṣètò abstract gẹ́gẹ́ bí àmì wíwò fún Ìmọ̀ Ìjọba Owó Adásí 2026 — ó ń wọ̀nwọ́n iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko"
+banner_alt: "Fọ́tò ìṣètò abstract gẹ́gẹ́ bí àmì wíwò fún Ìmọ̀ Ìjọba Owó Adásí 2026: ó ń wọ̀nwọ́n iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 7, 2026"
-description: "Ìmọ̀ 2026 fún ìmúrasílẹ̀ ìjọba owó adásí — iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe nínú bánkì."
+description: "Ìmọ̀ 2026 fún ìmúrasílẹ̀ ìjọba owó adásí: iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe nínú bánkì."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -38,7 +38,7 @@ seo_title: "Ìmọ̀ Ìjọba Owó Adásí 2026"
 short_name: "sebastienrousseau"
 subtitle: "Ìjọba owó ń di ètò ìṣiṣẹ́ akóko níbi tí àwọn agents, ọ̀nà ìsanwó, ifowopamọ́ tokens, ìfọkànbalẹ̀ owó, àti ìṣàkóso gbọ́dọ̀ ṣiṣẹ́ papọ̀."
 tags: "treasury, agentic AI, owó tó ń ṣàn nípasẹ̀ ètò, tokenised deposits, cash management, ìsanwó ńlá, ISO 20022, DORA, ìsirò ìpamọ́ lẹ́yìn quantum, AI, stablecoins, cloud native banking, ìsanwó kọjá-ààlà"
-excerpt: "Ìmọ̀ ìmúrasílẹ̀ ìjọba owó adásí 2026 — ó ń wọ̀nwọ́n iṣẹ́ ìjọba owó agentic, ìbojúwò ìṣàn-owó tó lè ṣètò, ìparapọ̀ ifowopamọ́ tokens, ìṣètò ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe gẹ́gẹ́ bí àwòṣe ìṣiṣẹ́ kan."
+excerpt: "Ìmọ̀ ìmúrasílẹ̀ ìjọba owó adásí 2026: ó ń wọ̀nwọ́n iṣẹ́ ìjọba owó agentic, ìbojúwò ìṣàn-owó tó lè ṣètò, ìparapọ̀ ifowopamọ́ tokens, ìṣètò ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe gẹ́gẹ́ bí àwòṣe ìṣiṣẹ́ kan."
 theme-color: "0, 83, 191"
 title: "Ìmọ̀ Ìjọba Owó Adásí 2026: Agentic, Ìṣàn-owó Tó Lè Ṣètò, Ifowopamọ́ Tokens, Ìṣàkóso Owó Akóko"
 url: "https://sebastienrousseau.com/yo/2026-06-07-imo-ijoba-owo-adasi-2026-agentic"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ìmọ̀ 2026 fún ìmúrasílẹ̀ ìjọba owó adásí — iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe."
+item_description: "Ìmọ̀ 2026 fún ìmúrasílẹ̀ ìjọba owó adásí: iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe."
 item_guid: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/rss.xml"
 item_pub_date: "Sun, 07 Jun 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ìmọ̀ 2026 fún ìmúrasílẹ̀ ìjọba owó adásí — iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe."
+twitter_description: "Ìmọ̀ 2026 fún ìmúrasílẹ̀ ìjọba owó adásí: iṣẹ́ ìjọba owó agentic, ìṣàn-owó tó lè ṣètò, ifowopamọ́ tokens, ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìmọ̀ ìjọba owó adásí 2026 — ó ń wọ̀nwọ́n iṣẹ́ agentic, ìbojúwò ìṣàn-owó tó lè ṣètò, ìparapọ̀ ifowopamọ́ tokens, ìṣètò ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe gẹ́gẹ́ bí àwòṣe ìṣiṣẹ́ kan.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ìmọ̀ ìjọba owó adásí 2026: ó ń wọ̀nwọ́n iṣẹ́ agentic, ìbojúwò ìṣàn-owó tó lè ṣètò, ìparapọ̀ ifowopamọ́ tokens, ìṣètò ìsanwó akóko, àti ìṣàkóso owó akóko aládàáṣe gẹ́gẹ́ bí àwòṣe ìṣiṣẹ́ kan.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ìjọba owó ń di ètò ìṣiṣẹ́ akóko.</strong> Ìfọkànbalẹ̀ owó tí kò yípadà àti ìkójọpọ̀ batch kì í ṣe ìwọ̀n wíwọ̀n mọ́; iṣẹ́ agentic tí ó ń ṣiṣẹ́ lórí data akóko ló jẹ́.</li>
   <li><strong>Ìṣàn-owó tó lè ṣètò ti ṣeéṣe nísinsìnyí.</strong> Ifowopamọ́ tokens + àwọn ọ̀nà akóko ń sọ ìpèsè ìṣàn-owó fún-ìṣẹ̀lẹ̀-kọ̀ọ̀kan di ìpilẹ̀ iṣẹ́, kì í ṣe ètò ìdámẹ́rin ọdún.</li>
-  <li><strong>Ifowopamọ́ tokens ni owó dijítà tí olùṣàkóso owó fẹ́.</strong> Ọrọ̀-ajé owó-bánkì, agbára ìṣètò, àti ìdánilójú lóòjọ́ — láìsí ewu olùpèsè àti àwọn ìbéèrè ìpamọ́ ti stablecoins.</li>
+  <li><strong>Ifowopamọ́ tokens ni owó dijítà tí olùṣàkóso owó fẹ́.</strong> Ọrọ̀-ajé owó-bánkì, agbára ìṣètò, àti ìdánilójú lóòjọ́: láìsí ewu olùpèsè àti àwọn ìbéèrè ìpamọ́ ti stablecoins.</li>
   <li><strong>Pẹpẹ ìṣàkóso ni ojú ìṣàyẹ̀wò titun.</strong> Àwọn àṣẹ, àwọn ààlà, àwọn ọ̀nà ìparẹ́ ọwọ́, àti ẹ̀rí ìyípadà gbọ́dọ̀ ṣiṣẹ́ gẹ́gẹ́ bí ìpilẹ̀ pèpéle, kì í ṣe ìfàṣẹsí ọwọ́ fún-ìṣe-kọ̀ọ̀kan.</li>
   <li><strong>Tábìlì ìdíwọ̀n CFO jẹ́ fún-ìpinnu-kọ̀ọ̀kan, kì í ṣe fún-ìdámẹ́rin-ọdún.</strong> Ìnáwó owó, ìdín kù ti owó tó ń mú lóòjọ́, ìmúdájú FX, àti ìtọ́ ìfọkànbalẹ̀ ni a ń wọ̀n ní ìyára iṣẹ́.</li>
 </ul>
@@ -138,7 +138,7 @@ Stanford AI Index wúlò nítorí pé ó ń tọ́jú ààyè ìmọ̀ ẹ̀rọ
 |---|---|---|
 | **52% gbígba agentic AI nínú iṣẹ́ ìnáwó** | Ìjọba owó lè gba iṣẹ́ agentic nísinsìnyí nípasẹ̀ pèpéle tí a ṣàkóso | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Ìròyìn AI Àgbáyé nínú Iṣẹ́ Ìnáwó 2026") |
 | **Àwọn ìsanwó pẹ̀lú ìbéèrè ti Project Agorá** | Tokenisation lè jẹ́ kí àwọn agbára ìsanwó pẹ̀lú ìbéèrè àti tí ó wà nígbà gbogbo ṣeéṣe | [BIS ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") |
-| **Bank of England — Digital Securities Sandbox** | Àwọn bondi àti equities tí DLT ti pín máa ń parí lórí ìpìlẹ̀ 「Delivery-versus-Payment (DvP)」 — ẹsẹ̀ ohun-ìní àti ẹsẹ̀ owó (wholesale CBDC tàbí àwọn tokenised commercial-bank deposits) máa ń parí nínú ìṣòwò atomic kan náà, ó ń mú ewu principal counterparty kúrò | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
+| **Bank of England: Digital Securities Sandbox** | Àwọn bondi àti equities tí DLT ti pín máa ń parí lórí ìpìlẹ̀ 「Delivery-versus-Payment (DvP)」：ẹsẹ̀ ohun-ìní àti ẹsẹ̀ owó (wholesale CBDC tàbí àwọn tokenised commercial-bank deposits) máa ń parí nínú ìṣòwò atomic kan náà, ó ń mú ewu principal counterparty kúrò | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
 | **Òpin ọjọ́ àdírẹ́sì tí a ṣètò ti SWIFT** | Data ìjọba owó gbọ́dọ̀ jẹ́ gbígbà dáadáa ní orísun | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 òpin ọjọ́ àdírẹ́sì tí a ṣètò Oṣù Kọkànlá 2026") |
 | **Àwọn FI ńlá ní ìṣòro láti wọn iye AI** | Adáṣe ìjọba owó nílò àwọn ìwọ̀n ọrọ̀-ajé tí ó lágbára | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Ìròyìn AI Àgbáyé nínú Iṣẹ́ Ìnáwó 2026") |
 
@@ -146,7 +146,7 @@ Stanford AI Index wúlò nítorí pé ó ń tọ́jú ààyè ìmọ̀ ẹ̀rọ
 
 Agent ìjọba owó kò gbọ́dọ̀ jẹ́ ṣíṣe gẹ́gẹ́ bí olùrànlọ́wọ́ ìdí-gbogbo. Ó nílò àṣẹ: bojúwò àwọn àkántì, mú àwọn àìbámu jáde, fọkànbalẹ̀ àwọn àlàfo ìpèsè-owó, múrasílẹ̀ àwọn ìṣe, béèrè àwọn ìfàṣẹsí, gbé jáde nínú àwọn ààlà, kí ó sì ṣe ẹ̀rí. Ìgbésẹ̀ kọ̀ọ̀kan gbọ́dọ̀ ní àwòṣe àṣẹ tí ó yàtọ̀.
 
-Control loop náà ń ṣiṣẹ́ Observe → Detect → Forecast → Prepare → Request Approval — ó sì dúró. Agent náà kì í kọjá ààlà cryptographic authorisation fúnra rẹ̀ rárá. Àpèjúwe tó wà nísàlẹ̀ ń tọpa kẹ́ṣẹ̀-kọ̀ọ̀kan kíkún kan: àìtó intraday liquidity tó tó owó mílíọ̀nù-dọ́là máa jáde wá nínú `camt.052` telemetry, agent náà ń fọkànbalẹ̀ ipò òpin-ọjọ́, ó ń múrasílẹ̀ repo tàbí intercompany sweep gẹ́gẹ́ bí `pain.001` tó tilẹ̀ pé, ó sì fi lé olùṣàkóso owó-bánkì ènìyàn lọ́wọ́ fún cryptographic sign-off pẹ̀lú multi-factor lórí kọ́kọ́rọ́ tó wà lórí hardware. Agent náà yóò sì fi payload tí a fọwọ́sí ránṣẹ́; ìparí máa dé gẹ́gẹ́ bí `pain.002` ACK àti `camt.053` ìkọ̀sílẹ̀ tó kàn.
+Control loop náà ń ṣiṣẹ́ Observe → Detect → Forecast → Prepare → Request Approval: ó sì dúró. Agent náà kì í kọjá ààlà cryptographic authorisation fúnra rẹ̀ rárá. Àpèjúwe tó wà nísàlẹ̀ ń tọpa kẹ́ṣẹ̀-kọ̀ọ̀kan kíkún kan: àìtó intraday liquidity tó tó owó mílíọ̀nù-dọ́là máa jáde wá nínú `camt.052` telemetry, agent náà ń fọkànbalẹ̀ ipò òpin-ọjọ́, ó ń múrasílẹ̀ repo tàbí intercompany sweep gẹ́gẹ́ bí `pain.001` tó tilẹ̀ pé, ó sì fi lé olùṣàkóso owó-bánkì ènìyàn lọ́wọ́ fún cryptographic sign-off pẹ̀lú multi-factor lórí kọ́kọ́rọ́ tó wà lórí hardware. Agent náà yóò sì fi payload tí a fọwọ́sí ránṣẹ́; ìparí máa dé gẹ́gẹ́ bí `pain.002` ACK àti `camt.053` ìkọ̀sílẹ̀ tó kàn.
 
 ```mermaid
 sequenceDiagram
@@ -157,33 +157,33 @@ sequenceDiagram
     participant Treasurer as Olùṣàkóso Ènìyàn
     participant Rails as Àwọn Ọ̀nà Ìsanwó
     Banks->>Agent: camt.052 ìṣàn ìwòntúnwòsì intraday
-    Agent->>Agent: Observe — sọ ipò akóko di tuntun
-    Agent->>Agent: Detect — entity X rékọjá ààlà ìṣàn-owó
+    Agent->>Agent: Observe, sọ ipò akóko di tuntun
+    Agent->>Agent: Detect, entity X rékọjá ààlà ìṣàn-owó
     Agent->>Forecast: Béèrè ìfojúsọ́nà EOD
     Forecast-->>Agent: A jẹ́rìí àìtó (USD 12.4m)
-    Agent->>Agent: Prepare — kọ pain.001 (repo / sweep) lábẹ́ àwọn ààlà àṣẹ
+    Agent->>Agent: Prepare, kọ pain.001 (repo / sweep) lábẹ́ àwọn ààlà àṣẹ
     Agent->>Treasurer: Tì ìbéèrè ìfàṣẹsí ààbò (payload tó tilẹ̀ + ẹ̀rí)
     Note over Treasurer: Cryptographic MFA lórí kọ́kọ́rọ́ hardware
     Treasurer-->>Agent: Ìfọwọ́sí tí a fọwọ́sí
     Agent->>Rails: Fi pain.001 tí a fọwọ́sí ránṣẹ́
     Rails-->>Agent: pain.002 ACK + ìparí
     Banks->>Agent: camt.053 ìròyìn òpin-ọjọ́
-    Agent->>Agent: Evidence — so ìṣe pọ̀ mọ́ ìkọ̀sílẹ̀ camt.053
+    Agent->>Agent: Evidence, so ìṣe pọ̀ mọ́ ìkọ̀sílẹ̀ camt.053
 ```
 
-Ààlà náà ni kókó — gbogbo ìṣe tó ń ṣíkiri owó gangan ń jókòó lẹ́yìn cryptographic gate tí agent kò lè ṣe tẹ́lọ́rùn fúnra rẹ̀.
+Ààlà náà ni kókó: gbogbo ìṣe tó ń ṣíkiri owó gangan ń jókòó lẹ́yìn cryptographic gate tí agent kò lè ṣe tẹ́lọ́rùn fúnra rẹ̀.
 
 ## Ìṣàn-owó Tó Lè Ṣètò
 
 Ìṣàn-owó tó lè ṣètò ni agbára láti ṣíkiri iye lábẹ́ àwọn ìbéèrè: bí a bá rékọjá ààlà kan, bí àbáwọlé bá yẹ, bí olùbáṣiṣẹ́ bá kọjá àyẹ̀wò, bí ìparí ìsanwó bá wà, tàbí bí owó tó ń mú lóòjọ́ bá lọ silẹ̀ jù. Ifowopamọ́ tokens àti àwọn pèpéle ìparí wholesale ń sọ àwọn àwòṣe wọ̀nyí di tí ó wúlò sí i.
 
-Programmable kò túmọ̀ sí off-standard. Ọ̀nà ìgbéjáde náà ni `pain.001` — ISO 20022 Customer Credit Transfer Initiation. Ìṣe tí agent ti múrasílẹ̀ jẹ́ `pain.001` payload tó tilẹ̀ pé, tí a rán lọ sí bánkì nínú ikanni kan náà tí corporate ERP yóò lò, tí a fọwọ́sí lódì sí schema kan náà, tí a fún ní àmì láti ọwọ́ àwọn ẹ̀rọ fraud àti sanctions kan náà, tí a sì jẹ́rìí lórí àwọn ìròyìn ipò `pain.002` kan náà. Ipele conditionality (ààlà, eligibility àbáwọlé, wíwà ìparí, ilẹ̀-ìṣẹ̀ buffer) ń gbé sókè lókè ìfiránṣẹ́ — ó ń ṣàkóso *bóyá* ni a fi `pain.001` ránṣẹ́, kì í ṣe *ìrísí* tí ó gbà. Àwọn pèpéle ìjọba owó tó ń dá payload àkànṣe sílẹ̀ láti sọ àwọn ìbéèrè jáde yóò ṣubú kúrò lójú ọ̀nà bank-consumable, kí wọ́n sì padà sí ìparapọ̀ bilateral.
+Programmable kò túmọ̀ sí off-standard. Ọ̀nà ìgbéjáde náà ni `pain.001`: ISO 20022 Customer Credit Transfer Initiation. Ìṣe tí agent ti múrasílẹ̀ jẹ́ `pain.001` payload tó tilẹ̀ pé, tí a rán lọ sí bánkì nínú ikanni kan náà tí corporate ERP yóò lò, tí a fọwọ́sí lódì sí schema kan náà, tí a fún ní àmì láti ọwọ́ àwọn ẹ̀rọ fraud àti sanctions kan náà, tí a sì jẹ́rìí lórí àwọn ìròyìn ipò `pain.002` kan náà. Ipele conditionality (ààlà, eligibility àbáwọlé, wíwà ìparí, ilẹ̀-ìṣẹ̀ buffer) ń gbé sókè lókè ìfiránṣẹ́: ó ń ṣàkóso *bóyá* ni a fi `pain.001` ránṣẹ́, kì í ṣe *ìrísí* tí ó gbà. Àwọn pèpéle ìjọba owó tó ń dá payload àkànṣe sílẹ̀ láti sọ àwọn ìbéèrè jáde yóò ṣubú kúrò lójú ọ̀nà bank-consumable, kí wọ́n sì padà sí ìparapọ̀ bilateral.
 
 ## Yàrá Ìṣàkóso Ìjọba Owó
 
 Àwòṣe ìṣiṣẹ́ gbọ́dọ̀ rí bíi yàrá ìṣàkóso: àwọn ipò, ìfọkànbalẹ̀, ipò ìsanwó, lílo ààlà, àwọn àìbámu, ìfàṣẹsí, àti ẹ̀rí nínú ojú kan. Ìmọ̀ gbọ́dọ̀ fi ìfìyàjẹ àwọn ìṣètò ìjọba owó tí ó béèrè kí àwọn ẹgbẹ́ ránpọ̀ àwọn imeèlì, àwọn ìwé ìṣirò, àwọn pọ́ọ̀tà bánkì, àti àwọn dáṣíbọ̀ọ̀dù tí ó já papọ̀.
 
-Pẹpẹ data tó wà lẹ́yìn ojú yẹn ni ISO 20022 cash management. Ipò intraday ni `camt.052` — Bank-to-Customer Account Report — tí a ń ṣàn láti gbogbo bánkì ìṣàkóso-owó sí inú ipele ìṣàkíyèsí agent ní ìgbà tí bánkì bá fi jáde (ìṣẹ́jú-àáyá fún àwọn olùpèsè tier-1 GTB, òpin-iyíkà fún àwọn ìṣẹ́kúlé). Ìbámu òpin-ọjọ́ ni `camt.053` — Bank-to-Customer Statement — ìkọ̀sílẹ̀ tí a lè ṣàyẹ̀wò tí a fi ń wọn ìfọkànbalẹ̀ agent ní owurọ̀ tó kàn. Àwọn pèpéle ìjọba owó tó ń ka àwọn ìròyìn PDF tàbí tó ń screen-scrape àwọn pọ́ọ̀tà bánkì kò lè dé 「Level 4」 ìmọ̀ náà; intraday telemetry gbọ́dọ̀ dé gẹ́gẹ́ bí `camt.052` tó tilẹ̀ pé kí ìṣàn ìfọkànbalẹ̀ lè parí ní àkókò láti ṣe ìṣe.
+Pẹpẹ data tó wà lẹ́yìn ojú yẹn ni ISO 20022 cash management. Ipò intraday ni `camt.052`, Bank-to-Customer Account Report, tí a ń ṣàn láti gbogbo bánkì ìṣàkóso-owó sí inú ipele ìṣàkíyèsí agent ní ìgbà tí bánkì bá fi jáde (ìṣẹ́jú-àáyá fún àwọn olùpèsè tier-1 GTB, òpin-iyíkà fún àwọn ìṣẹ́kúlé). Ìbámu òpin-ọjọ́ ni `camt.053`, Bank-to-Customer Statement, ìkọ̀sílẹ̀ tí a lè ṣàyẹ̀wò tí a fi ń wọn ìfọkànbalẹ̀ agent ní owurọ̀ tó kàn. Àwọn pèpéle ìjọba owó tó ń ka àwọn ìròyìn PDF tàbí tó ń screen-scrape àwọn pọ́ọ̀tà bánkì kò lè dé 「Level 4」 ìmọ̀ náà; intraday telemetry gbọ́dọ̀ dé gẹ́gẹ́ bí `camt.052` tó tilẹ̀ pé kí ìṣàn ìfọkànbalẹ̀ lè parí ní àkókò láti ṣe ìṣe.
 
 ## Kí Èyí Túmọ̀ Sí Nípa Irú Bánkì
 

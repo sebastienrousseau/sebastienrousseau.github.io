@@ -1,21 +1,21 @@
 {
-  "_comment": "Yorùbá (yo) inline chrome patches — DRAFT pending native review.",
+  "_comment": "Yorùbá (yo) inline chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Ìforúkọsílẹ̀ ìwé ìròyìn\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — àwọn àkíyèsí ìwádìí lórí ìsanwó, AI àti kírípító lẹ́yìn-kuántọ́mù. Kò sí spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: àwọn àkíyèsí ìwádìí lórí ìsanwó, AI àti kírípító lẹ́yìn-kuántọ́mù. Kò sí spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"iwo@banki.com.ng\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Ìforúkọsílẹ̀ ìwé ìròyìn — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Ìforúkọsílẹ̀ ìwé ìròyìn · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

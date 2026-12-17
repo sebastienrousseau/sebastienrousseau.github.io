@@ -1,10 +1,10 @@
-# Sigstore — Content Signing Runbook
+# Sigstore: Content Signing Runbook
 
 > Last Updated: June 4, 2026
 
 Every dated article on this Static Site Generator static site is signed using Sigstore, and this runbook explains how to setup, use, and check these signatures.
 
-The signing pass — `scripts/security/sigstore_sign.py` — is wired into the build script. It is a no-op until `_data/sigstore/config.json` exists, which means the build stays green for any writer without a key setup. Signatures only get made on the machine that holds the private key.
+The signing pass: `scripts/security/sigstore_sign.py`: is wired into the build script. It is a no-op until `_data/sigstore/config.json` exists, which means the build stays green for any writer without a key setup. Signatures only get made on the machine that holds the private key.
 
 ## Why sign content
 
@@ -31,7 +31,7 @@ cosign version
 ```sh
 cd _data/sigstore
 cosign generate-key-pair
-# Prompts for a passphrase. Use a strong one — this is your signing identity.
+# Prompts for a passphrase. Use a strong one: this is your signing identity.
 # Writes cosign.key (private) + cosign.pub (public) into the current dir.
 ```
 

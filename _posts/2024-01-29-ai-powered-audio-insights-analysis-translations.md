@@ -106,7 +106,7 @@ site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
 
-excerpt: "Audio Analyser is an open-source Python tool that chains Azure Cognitive Services speech-to-text, Text Analytics NLP, and Translator into a single CherryPy web application — turning audio recordings into structured transcripts, sentiment scores, and multilingual translations without cloud lock-in beyond the Azure SDK."
+excerpt: "Audio Analyser is an open-source Python tool that chains Azure Cognitive Services speech-to-text, Text Analytics NLP, and Translator into a single CherryPy web application: turning audio recordings into structured transcripts, sentiment scores, and multilingual translations without cloud lock-in beyond the Azure SDK."
 last_reviewed: "2026-05-24"
 ---
 
@@ -127,9 +127,9 @@ last_reviewed: "2026-05-24"
 
 > **Executive Summary / Key Takeaways**
 >
-> - **Azure Batch Transcription API** accepts audio files up to 2.5 hours (WAV/MP3/OGG/FLAC), processes them asynchronously, and returns a `recognizedPhrases` JSON array with per-phrase `nBest` candidates, confidence scores, inverse-text-normalised (ITN) output, and optional speaker diarisation — no streaming connection required (Microsoft Azure, 2024).
+> - **Azure Batch Transcription API** accepts audio files up to 2.5 hours (WAV/MP3/OGG/FLAC), processes them asynchronously, and returns a `recognizedPhrases` JSON array with per-phrase `nBest` candidates, confidence scores, inverse-text-normalised (ITN) output, and optional speaker diarisation: no streaming connection required (Microsoft Azure, 2024).
 > - **Microsoft's neural acoustic models** reduced word error rate by approximately 50% relative to earlier hidden Markov model (HMM) baselines on the Switchboard conversational benchmark, reaching parity with professional human transcribers on that dataset at ~5.1% WER (Xiong et al., Microsoft Research, 2016/2021 update).
-> - **Azure Text Analytics** (now part of Azure AI Language) processes transcript text through key phrase extraction, named entity recognition (NER), sentiment analysis with opinion mining, and language detection — all in a single `analyze_sentiment` or `begin_analyze_actions` call using the Python SDK.
+> - **Azure Text Analytics** (now part of Azure AI Language) processes transcript text through key phrase extraction, named entity recognition (NER), sentiment analysis with opinion mining, and language detection: all in a single `analyze_sentiment` or `begin_analyze_actions` call using the Python SDK.
 > - **CherryPy** provides the web layer: URL routing, multipart upload handling, session management, and Jinja2 template rendering in a minimal Python process that can run on a single low-cost VM without orchestration overhead.
 > - **Azure Translator NMT** auto-detects the source language and translates transcripts into any of 135 target languages, enabling downstream NLP analysis on both original and translated text within the same pipeline run.
 
@@ -141,11 +141,11 @@ This article describes the technical architecture of each pipeline stage, the Az
 
 The pipeline has five discrete stages:
 
-1. **Upload** — the user submits an audio file through the CherryPy web interface. CherryPy stores the file in a temporary directory and returns a job ID.
-2. **Transcription** — Audio Analyser submits the file to the Azure Batch Transcription REST API. Because batch transcription is asynchronous, the application polls the job status endpoint at intervals and waits for the `Succeeded` state before proceeding.
-3. **NLP** — the raw transcript text is passed to Azure AI Language for key phrase extraction, NER, sentiment analysis, and language detection.
-4. **Translation** (optional) — if a target language is specified, the transcript is sent to Azure Translator, and NLP analysis is re-run on the translated text.
-5. **Output** — results are written to the selected output format (JSON, TXT, or SQLite) and rendered in the CherryPy web UI.
+1. **Upload**: the user submits an audio file through the CherryPy web interface. CherryPy stores the file in a temporary directory and returns a job ID.
+2. **Transcription**: Audio Analyser submits the file to the Azure Batch Transcription REST API. Because batch transcription is asynchronous, the application polls the job status endpoint at intervals and waits for the `Succeeded` state before proceeding.
+3. **NLP**: the raw transcript text is passed to Azure AI Language for key phrase extraction, NER, sentiment analysis, and language detection.
+4. **Translation** (optional): if a target language is specified, the transcript is sent to Azure Translator, and NLP analysis is re-run on the translated text.
+5. **Output**: results are written to the selected output format (JSON, TXT, or SQLite) and rendered in the CherryPy web UI.
 
 The only runtime dependencies outside the Python standard library are `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text`, and `cherrypy`. All Azure credentials are read from environment variables.
 
@@ -171,11 +171,11 @@ A minimal job submission payload:
 
 The response `recognizedPhrases` array contains one object per recognised utterance. Each entry includes:
 
-- `nBest[0].confidence` — float between 0 and 1
-- `nBest[0].lexical` — raw words as spoken
-- `nBest[0].itn` — inverse-text-normalised form (numbers, dates, currencies expanded)
-- `nBest[0].display` — formatted for reading, with punctuation
-- `speaker` — integer speaker ID when diarisation is enabled
+- `nBest[0].confidence`: float between 0 and 1
+- `nBest[0].lexical`: raw words as spoken
+- `nBest[0].itn`: inverse-text-normalised form (numbers, dates, currencies expanded)
+- `nBest[0].display`: formatted for reading, with punctuation
+- `speaker`: integer speaker ID when diarisation is enabled
 
 **Custom Speech** fine-tuning is available for domain-specific vocabulary. Uploading a pronunciation lexicon or adaptation corpus (a set of text sentences representative of the domain) adjusts the language model and can substantially reduce WER on specialised content such as financial terms or medical jargon.
 
@@ -236,7 +236,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 After translation, Audio Analyser optionally re-runs the Text Analytics NLP pass on the translated text so that key phrase and sentiment outputs are available in both the source and target languages.
 
-Output format selection (JSON, TXT, SQLite) is set at startup. The SQLite output stores each analysis session as a row with columns for job ID, timestamp, source language, transcript, translated transcript, sentiment scores, and key phrases as a JSON blob — enabling SQL queries across sessions.
+Output format selection (JSON, TXT, SQLite) is set at startup. The SQLite output stores each analysis session as a row with columns for job ID, timestamp, source language, transcript, translated transcript, sentiment scores, and key phrases as a JSON blob: enabling SQL queries across sessions.
 
 ## CherryPy as the Web Layer
 
@@ -280,12 +280,12 @@ Yes. Translation is an optional pipeline stage controlled by the `--target-lang`
 
 ## References
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Azure-backed speech analytics tool"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Azure-backed speech analytics tool"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="About the author"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -293,9 +293,9 @@ Yes. Translation is an optional pipeline stage controlled by the `--target-lang`
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience" tabindex="-1"><img alt="Circuit-board pattern resolving into a cityscape skyline — the visual register chosen for cloud-native banking: platform-engineering primitives stitched into the bank's operational fabric." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026" class="related-media" aria-label="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience" tabindex="-1"><img alt="Circuit-board pattern resolving into a cityscape skyline, the visual register chosen for cloud-native banking: platform-engineering primitives stitched into the bank's operational fabric." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026">The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience</a></h3><p><time datetime="2026-06-05">2026-06-05</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026" class="related-media" aria-label="The Agentic AI Index for Banks in 2026: Measuring Autonomy, Governance, Auditability, and Business Impact" tabindex="-1"><img alt="The Agentic AI Index for Banks 2026 index diagram for banks and financial institutions in 2026" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026">The Agentic AI Index for Banks in 2026: Measuring Autonomy, Governance, Auditability, and Business Impact</a></h3><p><time datetime="2026-06-03">2026-06-03</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026, AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

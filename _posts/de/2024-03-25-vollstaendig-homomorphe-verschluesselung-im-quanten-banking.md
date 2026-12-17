@@ -10,11 +10,11 @@ banner_alt: "Banner zur vollständig homomorphen Verschlüsselung"
 keywords: "vollständig homomorphe Verschlüsselung, Banksicherheit, Quantencomputing, Verschlüsselung von Finanzdaten, FHE, DSGVO, CCPA, Compliance, Cloud Computing, KI und Datenschutz, verschlüsseltes LLM, Zama, Gentry"
 ---
 
-Die **vollständig homomorphe Verschlüsselung (FHE — Fully Homomorphic Encryption)** verspricht, die Datensicherheit in der Bank- und Finanzbranche neu zu definieren. Indem sie Berechnungen auf verschlüsselten Daten ermöglicht, schützt FHE die Privatsphäre sowohl vor konventionellen als auch vor quantenbasierten Bedrohungen.
+Die **vollständig homomorphe Verschlüsselung (FHE: Fully Homomorphic Encryption)** verspricht, die Datensicherheit in der Bank- und Finanzbranche neu zu definieren. Indem sie Berechnungen auf verschlüsselten Daten ermöglicht, schützt FHE die Privatsphäre sowohl vor konventionellen als auch vor quantenbasierten Bedrohungen.
 
 ## Einleitung
 
-Die Implementierung von FHE im Finanzsektor ist nicht mehr nur theoretisch — sie wird zur praktischen Realität und verändert die Standards der Datensicherheit und Privatsphäre. Dieser Artikel untersucht die praktischen Anwendungen, regulatorischen Aspekte, möglichen Nachteile und Forschungsfortschritte der vollständig homomorphen Verschlüsselung im Finanzwesen sowie in Anwendungen der künstlichen Intelligenz (KI).
+Die Implementierung von FHE im Finanzsektor ist nicht mehr nur theoretisch: sie wird zur praktischen Realität und verändert die Standards der Datensicherheit und Privatsphäre. Dieser Artikel untersucht die praktischen Anwendungen, regulatorischen Aspekte, möglichen Nachteile und Forschungsfortschritte der vollständig homomorphen Verschlüsselung im Finanzwesen sowie in Anwendungen der künstlichen Intelligenz (KI).
 
 ## Vollständig homomorphe Verschlüsselung verstehen
 
@@ -24,7 +24,7 @@ Verschlüsselung ist eine Methode, mit der lesbare Daten (Klartext) mithilfe ein
 
 ### Traditionelle Verschlüsselungsmethoden
 
-Traditionelle Verschlüsselungsmethoden lassen sich grob in zwei Typen unterteilen: symmetrische und asymmetrische Verschlüsselung. Die symmetrische Verschlüsselung verwendet einen einzigen Schlüssel sowohl für die Ver- als auch für die Entschlüsselung. Diese Effizienz geht mit einem Sicherheitsnachteil einher, insbesondere wenn die Schlüsselverteilung Herausforderungen mit sich bringt. Die asymmetrische Verschlüsselung — auch Public-Key-Kryptographie genannt — verwendet zwei Schlüssel: einen zum Verschlüsseln und einen zum Entschlüsseln. Diese Methode ist sicherer, aber langsamer als die symmetrische Verschlüsselung.
+Traditionelle Verschlüsselungsmethoden lassen sich grob in zwei Typen unterteilen: symmetrische und asymmetrische Verschlüsselung. Die symmetrische Verschlüsselung verwendet einen einzigen Schlüssel sowohl für die Ver- als auch für die Entschlüsselung. Diese Effizienz geht mit einem Sicherheitsnachteil einher, insbesondere wenn die Schlüsselverteilung Herausforderungen mit sich bringt. Die asymmetrische Verschlüsselung, auch Public-Key-Kryptographie genannt, verwendet zwei Schlüssel: einen zum Verschlüsseln und einen zum Entschlüsseln. Diese Methode ist sicherer, aber langsamer als die symmetrische Verschlüsselung.
 
 ### Die Grenzen konventioneller Verschlüsselung bei Berechnungen
 
@@ -42,7 +42,7 @@ Die **homomorphe Verschlüsselung (HE)** löst die Grenzen konventioneller Versc
 
 ### Die technische Genialität von FHE
 
-FHE basiert auf komplexen mathematischen Strukturen wie der gitterbasierten Kryptographie. Die gitterbasierte Kryptographie ist eine Form der Verschlüsselung, die mathematische Strukturen — sogenannte Gitter — verwendet.
+FHE basiert auf komplexen mathematischen Strukturen wie der gitterbasierten Kryptographie. Die gitterbasierte Kryptographie ist eine Form der Verschlüsselung, die mathematische Strukturen, sogenannte Gitter, verwendet.
 
 Ein Gitter ist eine regelmäßige Anordnung von Punkten im Raum, und die gitterbasierte Kryptographie stützt sich auf die Schwierigkeit, bestimmte mathematische Probleme zu lösen, die mit diesen Strukturen verbunden sind. Dies macht die gitterbasierte Kryptographie sicher und widerstandsfähig gegen Angriffe, einschließlich solcher durch Quantencomputer.
 
@@ -56,7 +56,7 @@ Das obige Diagramm veranschaulicht den operativen Ablauf eines Algorithmus zur v
 
 - Der Verschlüsselungsprozess beginnt mit den Klartextdaten, die mithilfe eines Verschlüsselungsschlüssels in ein Chiffrat überführt werden.
 
-- Diese verschlüsselten Daten können anschließend direkt auf dem Chiffrat verschiedenen Berechnungen unterzogen werden — über einen Prozess, der als Bootstrapping bekannt ist.
+- Diese verschlüsselten Daten können anschließend direkt auf dem Chiffrat verschiedenen Berechnungen unterzogen werden: über einen Prozess, der als Bootstrapping bekannt ist.
 
 - Diese einzigartige Fähigkeit von FHE ermöglicht es, dass die Daten während des gesamten Prozesses verschlüsselt bleiben. Sobald die erforderlichen Operationen ausgeführt wurden, kann der Entschlüsselungsprozess das veränderte Chiffrat mithilfe des FHE-Schemas zurück in Klartext überführen.
 
@@ -64,9 +64,9 @@ Der zentrale Vorteil von FHE liegt in der Fähigkeit, Berechnungen auf dem Chiff
 
 ### Die Quantenresistenz von FHE
 
-Traditionelle Verschlüsselungsmethoden sind häufig anfällig für Quantenalgorithmen. Solche Algorithmen können Probleme wie Ganzzahlfaktorisierung und diskrete Logarithmen — die Grundlage dieser Verschlüsselungsmethoden — rasch lösen. Im Gegensatz dazu nutzt FHE gitterbasierte Probleme, die für Quantencomputer als schwer lösbar gelten. Diese Quantenresistenz macht FHE zu einer vielversprechenden Verschlüsselungsmethode für die Post-Quanten-Ära.
+Traditionelle Verschlüsselungsmethoden sind häufig anfällig für Quantenalgorithmen. Solche Algorithmen können Probleme wie Ganzzahlfaktorisierung und diskrete Logarithmen, die Grundlage dieser Verschlüsselungsmethoden, rasch lösen. Im Gegensatz dazu nutzt FHE gitterbasierte Probleme, die für Quantencomputer als schwer lösbar gelten. Diese Quantenresistenz macht FHE zu einer vielversprechenden Verschlüsselungsmethode für die Post-Quanten-Ära.
 
-Gitterbasiertes FHE ist gegen Quantenangriffe widerstandsfähig, weil die zugrunde liegenden mathematischen Probleme — etwa das Shortest Vector Problem (SVP) und das Closest Vector Problem (CVP) — selbst für Quantencomputer als schwer lösbar gelten. Während Quantenalgorithmen wie Shors Algorithmus traditionelle Verschlüsselungsmethoden brechen können, die auf der Faktorisierung großer Zahlen oder der Berechnung diskreter Logarithmen beruhen, sind keine signifikanten Vorteile bei der Lösung gitterbasierter Probleme bekannt. Diese Eigenschaft macht gitterbasiertes FHE zu einem vielversprechenden Kandidaten für die Post-Quanten-Kryptographie.
+Gitterbasiertes FHE ist gegen Quantenangriffe widerstandsfähig, weil die zugrunde liegenden mathematischen Probleme, etwa das Shortest Vector Problem (SVP) und das Closest Vector Problem (CVP), selbst für Quantencomputer als schwer lösbar gelten. Während Quantenalgorithmen wie Shors Algorithmus traditionelle Verschlüsselungsmethoden brechen können, die auf der Faktorisierung großer Zahlen oder der Berechnung diskreter Logarithmen beruhen, sind keine signifikanten Vorteile bei der Lösung gitterbasierter Probleme bekannt. Diese Eigenschaft macht gitterbasiertes FHE zu einem vielversprechenden Kandidaten für die Post-Quanten-Kryptographie.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -94,7 +94,7 @@ FHE bietet eine beeindruckende Schutzschicht gegen Bedrohungen durch Quantencomp
 
 Die Quantenresistenz von FHE beruht auf komplexen zugrunde liegenden mathematischen Problemen wie dem Shortest Vector Problem (SVP) und dem Closest Vector Problem (CVP). Diese Probleme gelten selbst für Quantencomputer als unlösbar und machen gitterbasiertes FHE zu einem idealen Kandidaten für die Post-Quanten-Kryptographie.
 
-Der Einsatz quantenresistenter Verschlüsselung wie FHE ist entscheidend — nicht nur zum Schutz finanzieller Vermögenswerte, sondern auch zum Erhalt des Kundenvertrauens im digitalen Zeitalter. Mit dem Fortschritt des Quantencomputings werden Finanzinstitute, die robuste Verschlüsselung priorisieren, besser aufgestellt sein, um künftige Herausforderungen und Chancen zu meistern.
+Der Einsatz quantenresistenter Verschlüsselung wie FHE ist entscheidend: nicht nur zum Schutz finanzieller Vermögenswerte, sondern auch zum Erhalt des Kundenvertrauens im digitalen Zeitalter. Mit dem Fortschritt des Quantencomputings werden Finanzinstitute, die robuste Verschlüsselung priorisieren, besser aufgestellt sein, um künftige Herausforderungen und Chancen zu meistern.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -108,13 +108,13 @@ FHE lässt sich in verschiedenen Bank- und Finanzanwendungen einsetzen, darunter
 
 - **Datenschutzwahrendes maschinelles Lernen:** FHE erlaubt Banken, Machine-Learning-Modelle auf verschlüsselten Daten zu trainieren und zu betreiben, sodass sie KI für Betrugserkennung, Risikobewertung und Kundensegmentierung nutzen können, ohne die Vertraulichkeit der Daten zu gefährden.
 
-- **Sichere Mehrparteienberechnung:** FHE ermöglicht eine sichere Zusammenarbeit zwischen mehreren Finanzinstituten und erlaubt gemeinsame Berechnungen auf verschlüsselten Daten ohne Austausch sensibler Informationen — was sichere Interbankentransaktionen und Compliance erleichtert.
+- **Sichere Mehrparteienberechnung:** FHE ermöglicht eine sichere Zusammenarbeit zwischen mehreren Finanzinstituten und erlaubt gemeinsame Berechnungen auf verschlüsselten Daten ohne Austausch sensibler Informationen, was sichere Interbankentransaktionen und Compliance erleichtert.
 
 - **API-Sicherheit:** FHE kann APIs absichern, indem sensible Daten vor der Übertragung verschlüsselt werden, sodass Kundeninformationen beim Datenaustausch zwischen Banken und Drittanbietern vertraulich bleiben.
 
-- **Sicheres Cloud Computing:** FHE ermöglicht Banken, Berechnungen und Datenspeicherung sicher an Cloud-Plattformen auszulagern, ohne die Vertraulichkeit der Daten zu beeinträchtigen, da die Daten während des gesamten Prozesses verschlüsselt bleiben — und erweitert so den Einsatz kosteneffizienter, skalierbarer Cloud-Dienste.
+- **Sicheres Cloud Computing:** FHE ermöglicht Banken, Berechnungen und Datenspeicherung sicher an Cloud-Plattformen auszulagern, ohne die Vertraulichkeit der Daten zu beeinträchtigen, da die Daten während des gesamten Prozesses verschlüsselt bleiben, und erweitert so den Einsatz kosteneffizienter, skalierbarer Cloud-Dienste.
 
-- **Datenschutzwahrende regulatorische Compliance:** FHE erlaubt Banken, verschlüsselte Daten sicher mit Aufsichtsbehörden zu teilen und Meldepflichten zu erfüllen, ohne sensible Kundeninformationen preiszugeben — was den Compliance-Prozess vereinfacht und den Datenschutz wahrt.
+- **Datenschutzwahrende regulatorische Compliance:** FHE erlaubt Banken, verschlüsselte Daten sicher mit Aufsichtsbehörden zu teilen und Meldepflichten zu erfüllen, ohne sensible Kundeninformationen preiszugeben, was den Compliance-Prozess vereinfacht und den Datenschutz wahrt.
 
 Diese Anwendungen zeigen die transformative Kraft von FHE in der Bank- und Finanzbranche und unterstreichen sein Potenzial, die Standards für Datensicherheit und Datenschutz zu revolutionieren.
 
@@ -132,15 +132,15 @@ Der Weg zur breiten Einführung von FHE hängt von der Standardisierung der Prot
 
 ### Regulierung und Compliance
 
-Aufsichtsbehörden spielen eine entscheidende Rolle bei der Einführung von FHE — mit sich entwickelnden Datenschutzgesetzen, die dessen Einsatz vorschreiben. Ein regulatorischer Impuls könnte als Katalysator für die umfassende Einführung von FHE in der gesamten Bank- und Finanzbranche dienen und gleichzeitig die Einhaltung von Datenschutzbestimmungen sicherstellen.
+Aufsichtsbehörden spielen eine entscheidende Rolle bei der Einführung von FHE: mit sich entwickelnden Datenschutzgesetzen, die dessen Einsatz vorschreiben. Ein regulatorischer Impuls könnte als Katalysator für die umfassende Einführung von FHE in der gesamten Bank- und Finanzbranche dienen und gleichzeitig die Einhaltung von Datenschutzbestimmungen sicherstellen.
 
-Das regulatorische Umfeld rund um Datenschutz und Datensicherheit spielt eine bedeutende Rolle bei der Einführung von FHE im Bankensektor. Strenge Vorschriften wie die Datenschutz-Grundverordnung (DSGVO) und der California Consumer Privacy Act (CCPA) schreiben robuste Datenschutzmaßnahmen vor und betonen das individuelle Recht auf Privatsphäre. FHE — mit seiner Fähigkeit, verschlüsselte Daten ohne Entschlüsselung zu verarbeiten — passt gut zur datenschutzorientierten Ausrichtung dieser Vorschriften. Mit zunehmender Strenge der Datenschutzgesetze bietet FHE eine überzeugende Lösung, die es Banken ermöglicht, erforderliche Berechnungen und Analysen durchzuführen und gleichzeitig Compliance-Anforderungen zu erfüllen.
+Das regulatorische Umfeld rund um Datenschutz und Datensicherheit spielt eine bedeutende Rolle bei der Einführung von FHE im Bankensektor. Strenge Vorschriften wie die Datenschutz-Grundverordnung (DSGVO) und der California Consumer Privacy Act (CCPA) schreiben robuste Datenschutzmaßnahmen vor und betonen das individuelle Recht auf Privatsphäre. FHE (mit seiner Fähigkeit, verschlüsselte Daten ohne Entschlüsselung zu verarbeiten) passt gut zur datenschutzorientierten Ausrichtung dieser Vorschriften. Mit zunehmender Strenge der Datenschutzgesetze bietet FHE eine überzeugende Lösung, die es Banken ermöglicht, erforderliche Berechnungen und Analysen durchzuführen und gleichzeitig Compliance-Anforderungen zu erfüllen.
 
 ![divider][divider].class=\"m-10 w-100\"
 
 ## Large Language Models mit FHE absichern
 
-Large Language Models (LLMs) sind leistungsstarke KI-Werkzeuge. Doch ihr Einsatz wirft Datenschutzbedenken auf — insbesondere bei der Verarbeitung sensibler Nutzerdaten. FHE bietet eine Lösung, die die Privatsphäre der Nutzer schützt und gleichzeitig das geistige Eigentum der Modellbetreiber bewahrt, indem Berechnungen auf verschlüsselten Daten ermöglicht werden.
+Large Language Models (LLMs) sind leistungsstarke KI-Werkzeuge. Doch ihr Einsatz wirft Datenschutzbedenken auf: insbesondere bei der Verarbeitung sensibler Nutzerdaten. FHE bietet eine Lösung, die die Privatsphäre der Nutzer schützt und gleichzeitig das geistige Eigentum der Modellbetreiber bewahrt, indem Berechnungen auf verschlüsselten Daten ermöglicht werden.
 
 ### Datenschutzherausforderungen bei LLMs
 
@@ -148,11 +148,11 @@ Der Einsatz eines On-Premise-LLM zur Wahrung des Datenschutzes bringt Herausford
 
 ### Zamas Ansatz eines verschlüsselten LLM
 
-[**Zama ⧉**][01], ein Unternehmen für Datenschutztechnologie, hat die Machbarkeit eines mit FHE realisierten verschlüsselten LLM demonstriert. Sein Ansatz, der FHE mit weiteren Datenschutz-fördernden Technologien kombiniert, erreicht eine Leistung, die mit unverschlüsselten Modellen vergleichbar ist — bei lediglich einem moderaten Anstieg des Rechenaufwands.
+[**Zama ⧉**][01], ein Unternehmen für Datenschutztechnologie, hat die Machbarkeit eines mit FHE realisierten verschlüsselten LLM demonstriert. Sein Ansatz, der FHE mit weiteren Datenschutz-fördernden Technologien kombiniert, erreicht eine Leistung, die mit unverschlüsselten Modellen vergleichbar ist: bei lediglich einem moderaten Anstieg des Rechenaufwands.
 
 ### Verbesserung der Nutzerprivatsphäre durch verschlüsselte LLMs
 
-Die Integration von FHE in LLMs hat das Potenzial, die Privatsphäre der Nutzer zu transformieren — insbesondere in Anwendungen, die sensible persönliche oder geschäftliche Informationen verarbeiten. In dem Maße, wie sich KI stärker auf Datenschutz konzentriert, ist es wichtig, dass Entwickler, Nutzer und Regulierungsbehörden zusammenarbeiten. Diese Zusammenarbeit ist entscheidend, um ein KI-Ökosystem aufzubauen, das Sicherheit und Datenschutz an erste Stelle setzt.
+Die Integration von FHE in LLMs hat das Potenzial, die Privatsphäre der Nutzer zu transformieren: insbesondere in Anwendungen, die sensible persönliche oder geschäftliche Informationen verarbeiten. In dem Maße, wie sich KI stärker auf Datenschutz konzentriert, ist es wichtig, dass Entwickler, Nutzer und Regulierungsbehörden zusammenarbeiten. Diese Zusammenarbeit ist entscheidend, um ein KI-Ökosystem aufzubauen, das Sicherheit und Datenschutz an erste Stelle setzt.
 
 ![divider][divider].class=\"m-10 w-100\"
 

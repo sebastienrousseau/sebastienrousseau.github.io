@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Espace de travail moderne d'un service finance la nuit — symbolisant l'intelligence transactionnelle unifiée que BankStatementParser construit à partir de CAMT, PAIN.001, MT940, OFX, CSV et PDF scannés"
+banner_alt: "Espace de travail moderne d'un service finance la nuit : symbolisant l'intelligence transactionnelle unifiée que BankStatementParser construit à partir de CAMT, PAIN.001, MT940, OFX, CSV et PDF scannés"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser et intelligence transactionnelle pour la trésorerie"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser est une boîte à outils Python open source qui transforme CAMT, PAIN.001, MT940, OFX/QFX, CSV et PDF scannés en un modèle de transaction unifié que la trésorerie peut auditer — analyse déterministe, repli LLM, OCR, vérification du solde et révision."
+excerpt: "BankStatementParser est une boîte à outils Python open source qui transforme CAMT, PAIN.001, MT940, OFX/QFX, CSV et PDF scannés en un modèle de transaction unifié que la trésorerie peut auditer : analyse déterministe, repli LLM, OCR, vérification du solde et révision."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -89,13 +89,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="En bref">
 
-**En bref.** Les relevés bancaires sont une preuve opérationnelle — mais ils arrivent au format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF natif ou PDF scanné, chacun avec ses particularités. BankStatementParser est la boîte à outils Python open source qui les ramène à un seul modèle de transaction auditable : analyseurs ISO 20022 déterministes, repli LLM pour les PDF désordonnés, OCR pour les scans, vérification du solde, catégorisation et un mode de révision interactive que la trésorerie peut réellement utiliser.
+**En bref.** Les relevés bancaires sont une preuve opérationnelle : mais ils arrivent au format CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF natif ou PDF scanné, chacun avec ses particularités. BankStatementParser est la boîte à outils Python open source qui les ramène à un seul modèle de transaction auditable : analyseurs ISO 20022 déterministes, repli LLM pour les PDF désordonnés, OCR pour les scans, vérification du solde, catégorisation et un mode de révision interactive que la trésorerie peut réellement utiliser.
 
 **Points clés à retenir :**
 
 - **Le modèle de transaction unifié est le produit.** L'analyse est le moyen ; le rapprochement, la prévision et l'audit sont les finalités.
 - **Le déterministe d'abord, l'IA ensuite.** Les formats structurés s'analysent de manière déterministe ; seuls les PDF désordonnés atteignent le repli LLM/OCR.
-- **La vérification du solde est le verrou de confiance.** Solde d'ouverture + somme(mouvements) = solde de clôture — sinon le fichier est rejeté, pas importé silencieusement.
+- **La vérification du solde est le verrou de confiance.** Solde d'ouverture + somme(mouvements) = solde de clôture : sinon le fichier est rejeté, pas importé silencieusement.
 - **La catégorisation est un flux de travail, pas un modèle.** Règles, suggestions et révision humaine surpassent une classification end-to-end opaque.
 - **L'open source, c'est la piste d'audit.** La trésorerie et le risque peuvent inspecter chaque règle d'analyse, chaque repli, chaque prompt.
 

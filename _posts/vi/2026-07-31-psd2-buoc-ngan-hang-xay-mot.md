@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 buộc ngân hàng xây một API. FiDA buộc họ vào một thị trường.
 
-**Theo PSD2, một ngân hàng có thể tự mình tuân thủ.** Xây endpoint, công bố đặc tả, đạt chỉ tiêu về tính sẵn sàng, xong. Đề xuất Financial Data Access của Ủy ban châu Âu xóa bỏ lựa chọn đó. Việc tuân thủ đi qua một Cơ chế chia sẻ dữ liệu tài chính — một thỏa thuận khung được đàm phán giữa các bên nắm giữ dữ liệu, bên sử dụng dữ liệu và đại diện khách hàng — và không tổ chức nào tự mình lập nên một cơ chế được. Phần việc kỹ thuật là nửa nhỏ hơn. Nửa lớn hơn là một cuộc đàm phán thương mại về phạm vi áp dụng, tiêu chuẩn, trách nhiệm và giá, và nó đang diễn ra ngay lúc này, trong khi phần lớn ngân hàng vẫn chờ văn bản cuối cùng.
+**Theo PSD2, một ngân hàng có thể tự mình tuân thủ.** Xây endpoint, công bố đặc tả, đạt chỉ tiêu về tính sẵn sàng, xong. Đề xuất Financial Data Access của Ủy ban châu Âu xóa bỏ lựa chọn đó. Việc tuân thủ đi qua một Cơ chế chia sẻ dữ liệu tài chính (một thỏa thuận khung được đàm phán giữa các bên nắm giữ dữ liệu, bên sử dụng dữ liệu và đại diện khách hàng) và không tổ chức nào tự mình lập nên một cơ chế được. Phần việc kỹ thuật là nửa nhỏ hơn. Nửa lớn hơn là một cuộc đàm phán thương mại về phạm vi áp dụng, tiêu chuẩn, trách nhiệm và giá, và nó đang diễn ra ngay lúc này, trong khi phần lớn ngân hàng vẫn chờ văn bản cuối cùng.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>Tóm tắt.</strong> FiDA không phải PSD2 với nhiều endpoint hơn. Ba đứt gãy cấu trúc làm thay đổi ý nghĩa của việc tuân thủ: quyền truy cập do một cơ chế bạn buộc phải gia nhập điều chỉnh, chứ không phải một giao diện bạn tự xây; bên nắm giữ dữ liệu có thể yêu cầu khoản bù đắp chi phí hợp lý, nên truy cập trở thành một sản phẩm có giá thay vì một nghĩa vụ miễn phí; và phạm vi áp dụng vươn tới thế chấp, tiết kiệm, đầu tư, hưu trí và bảo hiểm phi nhân thọ — những sản phẩm ngân hàng thực sự kiếm được tiền. Văn bản vẫn đang trong đàm phán ba bên, nhưng các cơ chế sẽ định ra tiêu chuẩn thì đang được thiết kế ngay bây giờ, và đó là nơi đòn bẩy nằm.</p>
+<p class="post-lead-tldr"><strong>Tóm tắt.</strong> FiDA không phải PSD2 với nhiều endpoint hơn. Ba đứt gãy cấu trúc làm thay đổi ý nghĩa của việc tuân thủ: quyền truy cập do một cơ chế bạn buộc phải gia nhập điều chỉnh, chứ không phải một giao diện bạn tự xây; bên nắm giữ dữ liệu có thể yêu cầu khoản bù đắp chi phí hợp lý, nên truy cập trở thành một sản phẩm có giá thay vì một nghĩa vụ miễn phí; và phạm vi áp dụng vươn tới thế chấp, tiết kiệm, đầu tư, hưu trí và bảo hiểm phi nhân thọ: những sản phẩm ngân hàng thực sự kiếm được tiền. Văn bản vẫn đang trong đàm phán ba bên, nhưng các cơ chế sẽ định ra tiêu chuẩn thì đang được thiết kế ngay bây giờ, và đó là nơi đòn bẩy nằm.</p>
 <p class="post-lead-heading"><strong>Những điểm chính</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Bạn không thể tuân thủ đơn phương.</strong> Cơ chế chia sẻ dữ liệu tài chính là một thỏa thuận khung nhiều bên, bao trùm tiêu chuẩn, yêu cầu giao diện, phân bổ trách nhiệm và giải quyết tranh chấp. Tư cách thành viên chính là con đường tuân thủ.</li>
   <li><strong>Truy cập dữ liệu có giá.</strong> Khác với quyền truy cập tài khoản thanh toán miễn phí của PSD2, đề xuất cho phép bên nắm giữ dữ liệu nhận khoản bù đắp chi phí hợp lý gắn với chi phí cung cấp dữ liệu. Đó là năng lực định giá mà phần lớn ngân hàng chưa có.</li>
-  <li><strong>Phạm vi áp dụng chạm tới những sản phẩm sinh lời.</strong> Thế chấp, cho vay, tiết kiệm, đầu tư, tài sản mã hóa, hưu trí và bảo hiểm phi nhân thọ — không chỉ tài khoản vãng lai.</li>
+  <li><strong>Phạm vi áp dụng chạm tới những sản phẩm sinh lời.</strong> Thế chấp, cho vay, tiết kiệm, đầu tư, tài sản mã hóa, hưu trí và bảo hiểm phi nhân thọ: không chỉ tài khoản vãng lai.</li>
   <li><strong>Văn bản chưa chốt, và đó mới là vấn đề.</strong> FiDA suýt bị loại bỏ đầu năm 2025 nhưng đã trụ lại. Nó vẫn trong đàm phán ba bên, còn bộ quy tắc của các cơ chế đang được soạn song song bởi bất kỳ ai có mặt.</li>
 </ul>
 <p class="post-lead-related"><strong>Đọc thêm:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Kế hoạch Payments Forward Plan của Anh năm 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 sau chuyển đổi: Biến dữ liệu thanh toán thành sản phẩm ngân hàng</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Mọi chiến lược dựa trên FiDA đều phải bắt đầu bằng một phát biểu trung thực về vị trí thực tế của hồ sơ này.
 
-Ủy ban châu Âu đề xuất nó vào **tháng 6/2023**, cùng với gói thanh toán mang theo PSD3 và Quy định về dịch vụ thanh toán. Đầu năm 2025, một bản dự thảo bị rò rỉ của chương trình công tác của Ủy ban cho thấy FiDA có thể bị rút lại — khi đó được đưa tin là phản ứng trước lo ngại về gánh nặng đặt lên các định chế tài chính EU. Chương trình công tác cuối cùng vẫn giữ nó trong nhóm đề xuất đang chờ xử lý, và đàm phán tiếp tục. Hồ sơ đã đi qua đàm phán ba bên và các thể chế đang hướng tới thỏa thuận chính trị, với các nghĩa vụ dự kiến áp dụng theo lộ trình sau khi thông qua, khi các cơ chế được thiết lập.
+Ủy ban châu Âu đề xuất nó vào **tháng 6/2023**, cùng với gói thanh toán mang theo PSD3 và Quy định về dịch vụ thanh toán. Đầu năm 2025, một bản dự thảo bị rò rỉ của chương trình công tác của Ủy ban cho thấy FiDA có thể bị rút lại: khi đó được đưa tin là phản ứng trước lo ngại về gánh nặng đặt lên các định chế tài chính EU. Chương trình công tác cuối cùng vẫn giữ nó trong nhóm đề xuất đang chờ xử lý, và đàm phán tiếp tục. Hồ sơ đã đi qua đàm phán ba bên và các thể chế đang hướng tới thỏa thuận chính trị, với các nghĩa vụ dự kiến áp dụng theo lộ trình sau khi thông qua, khi các cơ chế được thiết lập.
 
 Hai điều rút ra từ lịch sử đó, và chúng kéo về hai hướng ngược nhau.
 
 Đề xuất **sống sót được về mặt chính trị nhưng chưa an toàn về mặt chính trị**, nên một chương trình giả định văn bản hiện tại sẽ giữ nguyên là một chương trình bị phơi rủi ro. Phạm vi áp dụng, thời điểm và cơ chế bù đắp chi phí chính xác là những điều khoản hay dịch chuyển trong đàm phán ba bên.
 
-Đồng thời, những phần nhiều khả năng trụ lại nhất là những phần **cấu trúc** — quản trị dựa trên cơ chế, bảng quản lý quyền truy cập, nguyên tắc bù đắp chi phí — vì đó là kiến trúc của đề xuất chứ không phải tham số của nó. Đó cũng là những phần có thời gian xây dựng dài nhất.
+Đồng thời, những phần nhiều khả năng trụ lại nhất là những phần **cấu trúc** (quản trị dựa trên cơ chế, bảng quản lý quyền truy cập, nguyên tắc bù đắp chi phí) vì đó là kiến trúc của đề xuất chứ không phải tham số của nó. Đó cũng là những phần có thời gian xây dựng dài nhất.
 
 Tư thế đúng vì vậy không phải là "chờ văn bản cuối cùng", cũng không phải "xây theo dự thảo hiện hành". Đó là xây những năng lực mà mọi phiên bản khả dĩ đều đòi hỏi, và có mặt ở nơi các tham số được quyết định.
 
@@ -154,7 +154,7 @@ Hãy đọc danh sách đó như một sổ đăng ký rủi ro và hàm ý sẽ
 
 PSD2 buộc ngân hàng cho không quyền truy cập tài khoản thanh toán. Đề xuất FiDA đứng ở vị trí khác: bên nắm giữ dữ liệu có thể yêu cầu **khoản bù đắp chi phí hợp lý** từ bên sử dụng dữ liệu, gắn với chi phí làm cho dữ liệu sẵn sàng, theo một phương pháp khách quan, minh bạch và không phân biệt đối xử.
 
-Riêng thay đổi đó biến một nghĩa vụ thành thứ gần với một dòng sản phẩm được quản lý — và nó đòi hỏi một năng lực mà phần lớn ngân hàng chưa bao giờ cần đến.
+Riêng thay đổi đó biến một nghĩa vụ thành thứ gần với một dòng sản phẩm được quản lý: và nó đòi hỏi một năng lực mà phần lớn ngân hàng chưa bao giờ cần đến.
 
 ### Bảng 2: Một lập trường bù đắp chi phí bảo vệ được phải trả lời điều gì
 
@@ -179,16 +179,16 @@ Ba năng lực chiếm hết thời gian chuẩn bị, và không năng lực n�
 
 **Chuẩn hóa dữ liệu sản phẩm.** Một cơ chế sẽ định ra các định dạng chung. Dù chúng hóa ra là gì, công việc ánh xạ dữ liệu sản phẩm cũ sang *bất kỳ* tiêu chuẩn bên ngoài nào cũng là cùng một công việc, và đó là hạng mục lớn nhất trong kế hoạch.
 
-**Trạng thái quyền truy cập như một hạ tầng.** Bảng quản lý chỉ là một khung nhìn. Bên dưới nó phải là một bản ghi bền vững, kiểm toán được về quyền nào đã được cấp, bởi ai, trên dữ liệu gì, trong bao lâu, và bị thu hồi khi nào — truy vấn được theo thời gian thực bởi mọi hệ thống phục vụ yêu cầu. Tổ chức nào xây bảng quản lý trước sổ cái quyền truy cập là đang xây đúng thứ họ sẽ phải xây lại.
+**Trạng thái quyền truy cập như một hạ tầng.** Bảng quản lý chỉ là một khung nhìn. Bên dưới nó phải là một bản ghi bền vững, kiểm toán được về quyền nào đã được cấp, bởi ai, trên dữ liệu gì, trong bao lâu, và bị thu hồi khi nào: truy vấn được theo thời gian thực bởi mọi hệ thống phục vụ yêu cầu. Tổ chức nào xây bảng quản lý trước sổ cái quyền truy cập là đang xây đúng thứ họ sẽ phải xây lại.
 
 ## Sổ tay vận hành
 
-1. **Đưa người vào cuộc đối thoại về cơ chế.** Không phải kiến trúc sư — một người đàm phán thương mại có ủy quyền về trách nhiệm và giá. Đây là hành động có đòn bẩy cao nhất hiện có và cũng là hành động hay bị hoãn nhất.
+1. **Đưa người vào cuộc đối thoại về cơ chế.** Không phải kiến trúc sư: một người đàm phán thương mại có ủy quyền về trách nhiệm và giá. Đây là hành động có đòn bẩy cao nhất hiện có và cũng là hành động hay bị hoãn nhất.
 2. **Tính chi phí cung cấp dữ liệu ngay bây giờ.** Dựng mô hình phân bổ khi nó còn là câu hỏi nội bộ. Một phương pháp bù đắp chi phí nghĩ ra dưới sức ép đàm phán sẽ không chịu nổi soi xét.
 3. **Bắt đầu hợp nhất định danh khách hàng trước khi phạm vi áp dụng được chốt.** Mọi phiên bản FiDA đều đòi hỏi bạn biết khách hàng của mình là một khách hàng. Đàm phán ba bên không thay đổi điều đó.
 4. **Xây sổ cái quyền truy cập, không phải bảng quản lý.** Hiện vật nhìn thấy được là một tuần làm front-end. Bản ghi nằm dưới nó mới là phần có đuôi kéo dài hai năm.
 5. **Kiểm kê các silo một cách trung thực.** Xác định những sản phẩm thuộc phạm vi áp dụng hiện chưa thể tạo ra dữ liệu có cấu trúc, cập nhật. Danh sách đó mới là kế hoạch chương trình thật sự.
-6. **Theo dõi phạm vi áp dụng, không phải tiêu đề báo.** Những tham số dễ dịch chuyển nhất trong đàm phán ba bên — sản phẩm nào, dữ liệu nào, thời điểm nào — chính là những thứ kế hoạch của bạn phải hấp thụ được mà không cần thiết kế lại.
+6. **Theo dõi phạm vi áp dụng, không phải tiêu đề báo.** Những tham số dễ dịch chuyển nhất trong đàm phán ba bên (sản phẩm nào, dữ liệu nào, thời điểm nào) chính là những thứ kế hoạch của bạn phải hấp thụ được mà không cần thiết kế lại.
 
 PSD2 dạy ngân hàng coi dữ liệu mở là một khoản chi phí tuân thủ cần tối thiểu hóa. Bản năng đó là điểm xuất phát sai ở đây. Khi truy cập có giá, phạm vi do đàm phán quyết định, và bao trùm những sản phẩm ngân hàng thực sự kiếm được tiền, thì các tổ chức coi đó là một thị trường sẽ đặt ra điều khoản cho những tổ chức coi đó là một gánh nặng.
 
@@ -207,7 +207,7 @@ Một thỏa thuận khung giữa các bên nắm giữ dữ liệu, bên sử d
 Những phần mọi phiên bản đều cần: hợp nhất định danh khách hàng xuyên các silo sản phẩm, chuẩn hóa dữ liệu sản phẩm cũ hướng tới một tiêu chuẩn bên ngoài, và một sổ cái quyền truy cập bền vững nằm dưới bảng quản lý. Không phần nào phụ thuộc vào việc phạm vi áp dụng hay thời điểm sẽ chốt ra sao, và cả ba đều cần thời gian chuẩn bị dài.
 
 **Chúng ta nên chống lại FiDA hay đón nhận nó?**  
-Chống lại một đề xuất đã sống sót qua một lần suýt bị rút lại là cách dùng tệ khoảng thời gian còn lại. Câu hỏi hữu ích hơn là tổ chức của bạn là bên nắm giữ dữ liệu ròng hay bên sử dụng dữ liệu ròng trong những phân khúc bạn quan tâm — vì điều đó quyết định bạn muốn phương pháp bù đắp chi phí cao hay thấp, và cuộc tranh luận ấy được phân định trong cơ chế, chứ không phải ở Brussels.
+Chống lại một đề xuất đã sống sót qua một lần suýt bị rút lại là cách dùng tệ khoảng thời gian còn lại. Câu hỏi hữu ích hơn là tổ chức của bạn là bên nắm giữ dữ liệu ròng hay bên sử dụng dữ liệu ròng trong những phân khúc bạn quan tâm: vì điều đó quyết định bạn muốn phương pháp bù đắp chi phí cao hay thấp, và cuộc tranh luận ấy được phân định trong cơ chế, chứ không phải ở Brussels.
 
 ## Tài liệu tham khảo
 

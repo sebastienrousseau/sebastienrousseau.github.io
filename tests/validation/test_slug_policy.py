@@ -2,22 +2,22 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Locale slug-policy conformance — ADR-0012.
+"""Locale slug-policy conformance: ADR-0012.
 
 Every locale localises the article slug, following its translated title. There
 is no script-based carve-out: `ja`, `ko`, `zh-*`, `th`, `hi`, `ru` and `uk`
 already localise roughly 43 % of theirs, so a "non-Latin keeps English" rule
 would declare live URLs violations to fit a table.
 
-Slugs were localised inconsistently and nothing recorded why — 14 locales at
+Slugs were localised inconsistently and nothing recorded why: 14 locales at
 100 % English, most of the rest near half, `fr` at 33 %. The ratchet below made
 that gap measurable and stopped it widening while it was worked through.
 
 The backlog is now closed: all 34 locales are at 0 % English slugs, the
 baseline records 0 for every locale, and `build.sh` runs this gate with
 `--strict`, so a single English slug fails the build rather than being
-absorbed as backlog. The ratchet remains — each locale's rate is recorded as a
-baseline and the gate FAILS if a locale goes backwards — but with a zero
+absorbed as backlog. The ratchet remains: each locale's rate is recorded as a
+baseline and the gate FAILS if a locale goes backwards: but with a zero
 baseline and `--strict` the two conditions coincide.
 
 The last 71 files were English-slugged because their `title:` frontmatter had
@@ -71,7 +71,7 @@ def evaluate(
         prior = baseline.get(lang)
         if prior is not None and pct_english > prior:
             failures.append(
-                f"{lang}: slug localisation went backwards — "
+                f"{lang}: slug localisation went backwards, "
                 f"{pct_english}% English now vs {prior}% at baseline (ADR-0012)"
             )
         elif pct_english > 0:
@@ -107,7 +107,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 1
     print(
-        f"slug-policy: OK — no locale regressed against ADR-0012 "
+        f"slug-policy: OK, no locale regressed against ADR-0012 "
         f"({len(backlog)} of {len(report)} locales still have English slugs to localise)"
     )
     return 0

@@ -16,7 +16,7 @@ keywords: "KyberLib, Rust, CRYSTALS-Kyber, post-quantum, KEM, एम्बेड
 
 ![divider][divider].class=\"m-10 w-100\"
 
-> **TL;DR.** KyberLib: CRYSTALS-Kyber पोस्ट-क्वांटम कुंजी-समायोजन का एक Rust कार्यान्वयन, जो एम्बेडेड और सर्वर दोनों के लिए तैयार है। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** KyberLib: CRYSTALS-Kyber पोस्ट-क्वांटम कुंजी-समायोजन का एक Rust कार्यान्वयन, जो एम्बेडेड और सर्वर दोनों के लिए तैयार है। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -44,7 +44,7 @@ Estos algoritmos revolucionarios se apoyan में principios matemáticos div
 
 ## Explorar वह क्रिप्टोग्राफी sobre retículos
 
-La क्रिप्टोग्राफी sobre retículos (LBC — Lattice-Based Cryptography) emerge जैसे favorita में QSC, ofreciendo एक समाधान prometedora का क्रिप्टोग्राफी पोस्ट-क्वांटम (PQC). La LBC है polivalente, के साथ अनुप्रयोग जो van desde वे mecanismos का encapsulación का कुंजियाँ (KEM) hasta वे firmas digitales और वे esquemas का cifrado का कुंजी सार्वजनिक, anclados में वे retículos matemáticos.
+La क्रिप्टोग्राफी sobre retículos (LBC: Lattice-Based Cryptography) emerge जैसे favorita में QSC, ofreciendo एक समाधान prometedora का क्रिप्टोग्राफी पोस्ट-क्वांटम (PQC). La LBC है polivalente, के साथ अनुप्रयोग जो van desde वे mecanismos का encapsulación का कुंजियाँ (KEM) hasta वे firmas digitales और वे esquemas का cifrado का कुंजी सार्वजनिक, anclados में वे retículos matemáticos.
 
 Los retículos हैं एक concepto मूलभूत का वे matemáticas जो हैं hallado अनुप्रयोग में diversos campos, बीच ellos वह क्रिप्टोग्राफी. En términos simples, एक retículo है एक arreglo regular का puntos में वह espacio, formando एक estructura semejante को एक cuadrícula. Estos puntos están conectados द्वारा líneas, formando एक नेटवर्क का celdas interconectadas. La disposición específica का वे puntos और उसका espaciado definen वे características únicas का एक retículo.
 

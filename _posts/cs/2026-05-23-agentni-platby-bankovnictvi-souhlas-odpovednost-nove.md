@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "agentní platby 2026, platby AI agentů, Mastercard Agent Pay, AI platba Rabobank, AP2, A2A, x402, MCP, protokol strojových plateb, souhlas s platbou, Regulation E, EFTA, odpovědnost za platby, ověřitelný úmysl, tokenizace, přístupové klíče, bankovní UX, AI commerce"
 language: "cs"
-excerpt: "Agentní platby (agentic payments) přestaly být v roce 2026 konceptem: Mastercard a Rabobank uskutečnily v Nizozemsku živou transakci, při níž AI agent inicioval platbu přes Mastercard Agent Pay, aniž by se kdy dotkl údajů karty. Kryptografické mandáty ve stylu AP2, dále x402, A2A, MCP a MPP vznikají jako protokolová vrstva, zatímco EFTA, Regulation E a britské právo platebních služeb pro transakce autonomních agentů aktualizovány dosud nebyly. Banky nyní potřebují architekturu souhlas + identita + odpovědnost, která produkuje důkaz před vypořádáním — nikoli retrospektivní obhajobu sporu."
+excerpt: "Agentní platby (agentic payments) přestaly být v roce 2026 konceptem: Mastercard a Rabobank uskutečnily v Nizozemsku živou transakci, při níž AI agent inicioval platbu přes Mastercard Agent Pay, aniž by se kdy dotkl údajů karty. Kryptografické mandáty ve stylu AP2, dále x402, A2A, MCP a MPP vznikají jako protokolová vrstva, zatímco EFTA, Regulation E a britské právo platebních služeb pro transakce autonomních agentů aktualizovány dosud nebyly. Banky nyní potřebují architekturu souhlas + identita + odpovědnost, která produkuje důkaz před vypořádáním: nikoli retrospektivní obhajobu sporu."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "cs_CZ"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Agentní platby v bankovnictví 2026: souhlas a odpovědnost"
 short_name: "sebastienrousseau"
-subtitle: "Agentní platby mění platební UX z lidsky odklikávaných transakcí na delegované, ohraničené a auditovatelné provádění AI — banky musí přepracovat souhlas, autentizaci, řešení sporů i odpovědnost."
+subtitle: "Agentní platby mění platební UX z lidsky odklikávaných transakcí na delegované, ohraničené a auditovatelné provádění AI: banky musí přepracovat souhlas, autentizaci, řešení sporů i odpovědnost."
 tags: "agentní platby, AI platby, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, ověřitelný úmysl, souhlas, odpovědnost, Regulation E, EFTA, tokenizace, přístupové klíče, platební UX, bankovní inovace, ISO 20022, DORA, postkvantová kryptografie, kvantové výpočty, AI, stablecoiny, tokenizované vklady, přeshraniční platby"
 theme-color: "0, 83, 191"
 title: "Agentní platby v bankovnictví: souhlas, odpovědnost a nové UX 2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Plán agentních plateb pro rok 2026 — mandáty souhlasu, ověřitelný úmysl, odpovědnost, bezpečnost kartových tokenů, AI platební protokoly a posun bankovního UX od click-to-pay k delegovanému provádění."
+item_description: "Plán agentních plateb pro rok 2026: mandáty souhlasu, ověřitelný úmysl, odpovědnost, bezpečnost kartových tokenů, AI platební protokoly a posun bankovního UX od click-to-pay k delegovanému provádění."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Plán agentních plateb pro rok 2026 — mandáty souhlasu, ověřitelný úmysl, odpovědnost, bezpečnost kartových tokenů, AI platební protokoly a posun bankovního UX od click-to-pay k delegovanému provádění."
+twitter_description: "Plán agentních plateb pro rok 2026: mandáty souhlasu, ověřitelný úmysl, odpovědnost, bezpečnost kartových tokenů, AI platební protokoly a posun bankovního UX od click-to-pay k delegovanému provádění."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Agentní platby (agentic payments) přestaly být v roce 2026 konceptem: Mastercard a Rabobank uskutečnily v Nizozemsku živou transakci, při níž AI agent inicioval platbu přes Mastercard Agent Pay, aniž by se kdy dotkl údajů karty. Kryptografické mandáty ve stylu AP2, dále x402, A2A, MCP a MPP vznikají jako protokolová vrstva, zatímco EFTA, Regulation E a britské právo platebních služeb pro transakce autonomních agentů aktualizovány dosud nebyly. Banky nyní potřebují architekturu souhlas + identita + odpovědnost, která produkuje důkaz před vypořádáním — nikoli retrospektivní obhajobu sporu.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Agentní platby (agentic payments) přestaly být v roce 2026 konceptem: Mastercard a Rabobank uskutečnily v Nizozemsku živou transakci, při níž AI agent inicioval platbu přes Mastercard Agent Pay, aniž by se kdy dotkl údajů karty. Kryptografické mandáty ve stylu AP2, dále x402, A2A, MCP a MPP vznikají jako protokolová vrstva, zatímco EFTA, Regulation E a britské právo platebních služeb pro transakce autonomních agentů aktualizovány dosud nebyly. Banky nyní potřebují architekturu souhlas + identita + odpovědnost, která produkuje důkaz před vypořádáním: nikoli retrospektivní obhajobu sporu.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>První tržní signály jsou živé.</strong> Mastercard a Rabobank dokončily v Nizozemsku platbu AI agenta; agent neměl přímý přístup k údajům karty a souhlas spotřebitele byl zaznamenán před provedením.</li>
-  <li><strong>Souhlas se stává základním bankovním primitivem.</strong> Přístupové údaje, tokeny a oprávnění k přístupu k účtu již neprokazují úmysl — kryptografické mandáty ve stylu AP2 zaznamenávají ohraničený pokyn i finální schválení jako auditovatelný důkaz.</li>
+  <li><strong>Souhlas se stává základním bankovním primitivem.</strong> Přístupové údaje, tokeny a oprávnění k přístupu k účtu již neprokazují úmysl: kryptografické mandáty ve stylu AP2 zaznamenávají ohraničený pokyn i finální schválení jako auditovatelný důkaz.</li>
   <li><strong>Odpovědnost zůstává nevyřešená.</strong> Stávající EFTA / Regulation E / britské platební právo předpokládá lidského rozhodovatele; otázka, zda udělení přístupu agentovi k účtu představuje skutečné oprávnění, zůstává otevřená.</li>
-  <li><strong>Britská politika se posouvá.</strong> HM Treasury povede konzultace o bezpečném zavedení AI agentů provádějících platby jménem spotřebitelů a firem — agentní platby vstupují do mainstreamové regulace plateb, nikoli do AI sandboxu.</li>
-  <li><strong>Nové UX je delegované, ne click-to-pay.</strong> Vyjednávání mezi agentem a obchodníkem, ohraničená pravomoc, tokenizované údaje, přístupové klíče (passkeys), výdajové limity a důkaz ke sporu vytvořený předtím, než se peníze pohnou — banka, která nedokáže ověřit identitu agenta a rozsah mandátu, by neměla platbu vůbec připustit k vypořádání.</li>
+  <li><strong>Britská politika se posouvá.</strong> HM Treasury povede konzultace o bezpečném zavedení AI agentů provádějících platby jménem spotřebitelů a firem: agentní platby vstupují do mainstreamové regulace plateb, nikoli do AI sandboxu.</li>
+  <li><strong>Nové UX je delegované, ne click-to-pay.</strong> Vyjednávání mezi agentem a obchodníkem, ohraničená pravomoc, tokenizované údaje, přístupové klíče (passkeys), výdajové limity a důkaz ke sporu vytvořený předtím, než se peníze pohnou: banka, která nedokáže ověřit identitu agenta a rozsah mandátu, by neměla platbu vůbec připustit k vypořádání.</li>
 </ul>
 </aside>
 <!-- lead-end -->

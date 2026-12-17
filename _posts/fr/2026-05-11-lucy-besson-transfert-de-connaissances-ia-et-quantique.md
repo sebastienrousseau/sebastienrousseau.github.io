@@ -16,9 +16,9 @@ Douze ans après sa sortie, *Lucy* de Luc Besson se lit moins comme de la pseudo
 
 > **Points clés**
 >
-> - *Lucy* (2014) a été écarté comme spectacle pseudo-scientifique en son temps, mais son pari central — selon lequel le savoir est **indépendant du support** et migrera vers le médium qui le préserve et le transmet le mieux — s'applique directement au paysage 2026 des LLM, du matériel quantique à atomes neutres et de l'émulation cérébrale complète.
-> - Le monologue du Professeur Norman — « la seule finalité de la vie a été de transmettre ce qui a été appris » — est une description quasi littérale de la manière dont les systèmes d'IA frontières sont aujourd'hui entraînés sur la production écrite accumulée de la civilisation humaine.
-> - L'image la plus moquée du film — une **clé USB contenant tout le savoir humain** — était une métaphore sur le support, et non une prédiction sur le médium de stockage. Cette métaphore a mieux vieilli que la critique.
+> - *Lucy* (2014) a été écarté comme spectacle pseudo-scientifique en son temps, mais son pari central, selon lequel le savoir est **indépendant du support** et migrera vers le médium qui le préserve et le transmet le mieux, s'applique directement au paysage 2026 des LLM, du matériel quantique à atomes neutres et de l'émulation cérébrale complète.
+> - Le monologue du Professeur Norman, « la seule finalité de la vie a été de transmettre ce qui a été appris », est une description quasi littérale de la manière dont les systèmes d'IA frontières sont aujourd'hui entraînés sur la production écrite accumulée de la civilisation humaine.
+> - L'image la plus moquée du film, une **clé USB contenant tout le savoir humain**, était une métaphore sur le support, et non une prédiction sur le médium de stockage. Cette métaphore a mieux vieilli que la critique.
 > - La scène où le corps de Lucy **se réorganise en un ordinateur organique sombre** préfigure de manière troublante l'architecture quantique dominante d'aujourd'hui : les réseaux d'atomes neutres reconfigurables, désormais visés à l'échelle des 10 000 qubits par Fujitsu et Riken.
 > - *Lucy* n'est pas une prophétie. C'est une question sur l'**avoir contre l'être** à une époque où les machines détiennent de plus en plus le savoir que portaient autrefois les humains. Cette question est désormais posée sérieusement par des chercheurs, des philosophes et des laboratoires.
 
@@ -80,7 +80,7 @@ Le secteur des neurosciences et des BCI est l'endroit où les métaphores de *Lu
 
 ### Industries créatives et médias
 
-Pour les industries créatives, *Lucy* a acquis une qualité récursive. En 2024, Scarlett Johansson a publiquement accusé OpenAI d'avoir imité sa voix pour son assistant Sky sans permission — un litige qui faisait écho, avec une précision particulière, à la préoccupation propre au film pour le transfert d'identité d'une personne biologique vers un système numérique.
+Pour les industries créatives, *Lucy* a acquis une qualité récursive. En 2024, Scarlett Johansson a publiquement accusé OpenAI d'avoir imité sa voix pour son assistant Sky sans permission : un litige qui faisait écho, avec une précision particulière, à la préoccupation propre au film pour le transfert d'identité d'une personne biologique vers un système numérique.
 
 ## Conclusion
 

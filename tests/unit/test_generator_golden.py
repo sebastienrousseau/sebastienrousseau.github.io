@@ -2,12 +2,12 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
 """Golden-file snapshot tests for the listing generators' pure render
-functions — improvement-plan-2026 Phase 1.4.
+functions: improvement-plan-2026 Phase 1.4.
 
 Each generator turns structured data into a fixed block of markup. A silent
 change to that markup (a dropped field, a renamed class, a reordered
 attribute) is the "gen_papers silently dropped an entry" class of bug: the
-build still succeeds and the page still renders, so nothing fails — the
+build still succeeds and the page still renders, so nothing fails: the
 output is just quietly wrong.
 
 These tests pin the exact bytes each render function emits for a fixed
@@ -33,7 +33,7 @@ import pytest
 GOLDEN_DIR = Path(__file__).parent / "golden"
 
 # Fixed, representative inputs. Deliberately boring values so the golden
-# captures structure, not data — and so an attribute/field regression shows
+# captures structure, not data: and so an attribute/field regression shows
 # up as a clear diff.
 _PROJECT_ITEM = (
     "Python · ISO 20022",
@@ -82,7 +82,7 @@ def _render_cases() -> dict[str, str]:
         "gen_articles._eyebrow_from_tags": gen_articles._eyebrow_from_tags(
             "agentic ai, banking, governance, extra, ignored"
         ),
-        # gen_papers — the two featured cards read module constants, so the
+        # gen_papers: the two featured cards read module constants, so the
         # golden also guards the committed featured-paper metadata.
         "gen_papers.epaa_card_block": gen_papers.epaa_card_block(),
         "gen_papers.whisper_card_block": gen_papers.whisper_card_block(),

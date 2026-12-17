@@ -4,7 +4,7 @@
 """The build clock is what makes a rebuild byte-identical.
 
 The `Reproducible build` CI job builds twice and diffs. It failed once, on
-run 33281416595, which built from 23:37:39Z to 00:09:41Z — across midnight.
+run 33281416595, which built from 23:37:39Z to 00:09:41Z, across midnight.
 Every page that stamps today's date differed. The same branch had passed the
 same job twice that day; only the hour had changed.
 
@@ -19,7 +19,7 @@ import datetime as dt
 import pytest
 from _build_clock import build_now, build_today, build_today_iso
 
-# 2025-06-15T15:06:40Z — an arbitrary fixed instant.
+# 2025-06-15T15:06:40Z, an arbitrary fixed instant.
 EPOCH = "1750000000"
 
 
@@ -36,7 +36,7 @@ def test_set_pins_the_date(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_empty_value_falls_back(monkeypatch: pytest.MonkeyPatch) -> None:
-    """An empty var is 'unset', not 'malformed' — CI can export a blank."""
+    """An empty var is 'unset', not 'malformed': CI can export a blank."""
     monkeypatch.setenv("SOURCE_DATE_EPOCH", "")
     assert build_today() == dt.datetime.now(dt.UTC).date()
 
@@ -52,8 +52,8 @@ def test_malformed_raises(monkeypatch: pytest.MonkeyPatch, bad: str) -> None:
 def test_pinned_date_survives_a_midnight_crossing(monkeypatch: pytest.MonkeyPatch) -> None:
     """The regression itself.
 
-    Two reads of the clock either side of midnight — the exact shape of the
-    CI failure — must agree when the epoch is pinned. Without the pin they
+    Two reads of the clock either side of midnight: the exact shape of the
+    CI failure: must agree when the epoch is pinned. Without the pin they
     are two different days, which is what broke the byte-identical diff.
     """
     before = dt.datetime(2026, 8, 29, 23, 37, 39, tzinfo=dt.UTC)

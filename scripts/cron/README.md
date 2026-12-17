@@ -1,7 +1,7 @@
 <h1 align="center">Local daily-publish automation</h1>
 
 <p align="center">
-  Promotes the day's draft, translates 27 locales, and opens a PR — run
+  Promotes the day's draft, translates 27 locales, and opens a PR: run
   locally each evening so the output is reviewed before it ships.
 </p>
 
@@ -9,11 +9,11 @@
 
 ## Contents
 
-- [Why local, not cloud](#why-local-not-cloud) — secrets + signing stay on-device
-- [What it does](#what-it-does) — the publish steps
-- [Install](#install) — register the scheduler
-- [Schedule](#schedule) — when it runs
-- [Cron alternative](#cron-alternative) — fixed-time UTC
+- [Why local, not cloud](#why-local-not-cloud): secrets + signing stay on-device
+- [What it does](#what-it-does): the publish steps
+- [Install](#install): register the scheduler
+- [Schedule](#schedule): when it runs
+- [Cron alternative](#cron-alternative): fixed-time UTC
 - [Test / verify](#test--verify)
 - [Uninstall](#uninstall)
 - [Troubleshooting](#troubleshooting)

@@ -47,7 +47,7 @@ Giải pháp của Bitcoin cho vấn đề chi tiêu hai lần đã mở đườ
 
 Bitcoin đã trao quyền cho cá nhân thực hiện chuyển tiền toàn cầu chi phí thấp mà không cần trung gian, thể hiện tiềm năng hợp tác của hàng nghìn nút ẩn danh bảo mật một mạng. Sự khan hiếm của nó đã biến nó thành vàng số, tạo ra một lớp tài sản mới để đa dạng hoá danh mục.
 
-Các khái niệm được Bitcoin phổ biến — như tiền lập trình và quản trị phi tập trung — thậm chí đã truyền cảm hứng cho các ngân hàng trung ương khám phá tiền tệ số. Bitcoin đã làm rõ rằng tương lai của tiền là số, châm ngòi một cuộc cách mạng tài chính vẫn đang diễn ra.
+Các khái niệm được Bitcoin phổ biến, như tiền lập trình và quản trị phi tập trung, thậm chí đã truyền cảm hứng cho các ngân hàng trung ương khám phá tiền tệ số. Bitcoin đã làm rõ rằng tương lai của tiền là số, châm ngòi một cuộc cách mạng tài chính vẫn đang diễn ra.
 
 ## Khuyến khích
 

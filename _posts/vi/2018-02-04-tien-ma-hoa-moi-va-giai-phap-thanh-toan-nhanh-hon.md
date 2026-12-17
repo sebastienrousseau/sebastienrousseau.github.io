@@ -1,7 +1,7 @@
 ---
 title: 'Hé lộ một đồng tiền mã hoá mới và giải pháp thanh toán nhanh hơn cho tương lai'
 subtitle: 'Tổng quan thiết kế của Express Transaction Credits (ETC)'
-description: 'Hé lộ Express Transaction Credits — một đồng tiền mã hoá mới được thiết kế để giải quyết các giới hạn tốc độ của Bitcoin và Ethereum.'
+description: 'Hé lộ Express Transaction Credits: một đồng tiền mã hoá mới được thiết kế để giải quyết các giới hạn tốc độ của Bitcoin và Ethereum.'
 date: 'February 4, 2018'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -67,4 +67,4 @@ Cho dù ETC có thành công hay không, đề xuất này phản ánh một xu 
 
 ## Kết luận
 
-Express Transaction Credits là một thử nghiệm trong việc tối ưu hoá blockchain cho thanh toán. Liệu nó có trở thành chuẩn mực hay không sẽ phụ thuộc vào việc thực thi và sự áp dụng — nhưng câu hỏi mà nó đặt ra (làm thế nào để tiền mã hoá trở thành phương tiện thanh toán thực tế) sẽ định hình thập kỷ tiếp theo của ngành.
+Express Transaction Credits là một thử nghiệm trong việc tối ưu hoá blockchain cho thanh toán. Liệu nó có trở thành chuẩn mực hay không sẽ phụ thuộc vào việc thực thi và sự áp dụng: nhưng câu hỏi mà nó đặt ra (làm thế nào để tiền mã hoá trở thành phương tiện thanh toán thực tế) sẽ định hình thập kỷ tiếp theo của ngành.

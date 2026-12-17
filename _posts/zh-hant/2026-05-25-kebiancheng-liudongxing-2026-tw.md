@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-t
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年可程式化流動性藍圖 — AI 預測、即時資金管理、多軌道資金移動、代幣化存款、穩定幣、虛擬帳戶與抵押品移動性。"
+item_description: "2026 年可程式化流動性藍圖：AI 預測、即時資金管理、多軌道資金移動、代幣化存款、穩定幣、虛擬帳戶與抵押品移動性。"
 item_guid: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_pub_date: "Mon, 25 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年可程式化流動性藍圖 — AI 預測、即時資金管理、多軌道資金移動、代幣化存款、穩定幣、虛擬帳戶與抵押品移動性。"
+twitter_description: "2026 年可程式化流動性藍圖：AI 預測、即時資金管理、多軌道資金移動、代幣化存款、穩定幣、虛擬帳戶與抵押品移動性。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,19 +88,19 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>重點摘要。</strong>2026 年的可程式化流動性,把 AI 預測、代幣化存款、即時支付軌道、虛擬帳戶、穩定幣與資金管理系統,縫合成單一編排層,服務企業營運資金。銀行的策略命題已從「要推出哪項產品」,轉為「要編排哪套架構」 — 把政策、產品、資料、軌道選擇、風險控制與證據,連成一套監管機構可審計、財務長可使用的營運模式。能路由、治理、定價、舉證並解釋每一條資金管理工作流的銀行,將勝過僅僅再採用一項工具的銀行。</p>
+<p class="post-lead-tldr"><strong>重點摘要。</strong>2026 年的可程式化流動性,把 AI 預測、代幣化存款、即時支付軌道、虛擬帳戶、穩定幣與資金管理系統,縫合成單一編排層,服務企業營運資金。銀行的策略命題已從「要推出哪項產品」,轉為「要編排哪套架構」：把政策、產品、資料、軌道選擇、風險控制與證據,連成一套監管機構可審計、財務長可使用的營運模式。能路由、治理、定價、舉證並解釋每一條資金管理工作流的銀行,將勝過僅僅再採用一項工具的銀行。</p>
 <p class="post-lead-heading"><strong>關鍵要點</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>資金管理編排是策略命題,不是產品新聞。</strong>Standard Chartered、J.P. Morgan 與 Oliver Wyman 的 2026 報告匯聚出同一張營運模式藍圖。</li>
   <li><strong>設計原則是連續流動性。</strong>閒置餘額、清算延遲、外匯浮存與日終循環,是編排層要消除的摩擦。</li>
   <li><strong>控制模型必須即時運作。</strong>流動性、詐欺、合規與營運風險的決策,必須以工作流速度執行,而非事後針對批次檔回溯處理。</li>
   <li><strong>資料品質就是商業優勢。</strong>結構化 ISO 20022 資料、交易情境、身分訊號與稽核日誌,是企業願意付溢價的底層。</li>
-  <li><strong>分散是大敵。</strong>各條軌道、各種代幣、各個 AI 用例各自為政的試點,堆出未來十年的營運風險 — 唯有具備可衡量經濟效益的編排會勝出。</li>
+  <li><strong>分散是大敵。</strong>各條軌道、各種代幣、各個 AI 用例各自為政的試點,堆出未來十年的營運風險：唯有具備可衡量經濟效益的編排會勝出。</li>
 </ul>
 </aside>
 <!-- lead-end -->
 
-2026 年的可程式化流動性,把 AI 預測、代幣化存款、即時支付軌道、虛擬帳戶、穩定幣與資金管理系統,連成單一營運資金編排層。2026 年的訊號是:資金管理編排已從創新劇場,進入銀行的營運模式,而決定性命題是設計紀律 — 哪些資料、軌道、控制、負債與客戶工作流屬於同一層([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026"))。
+2026 年的可程式化流動性,把 AI 預測、代幣化存款、即時支付軌道、虛擬帳戶、穩定幣與資金管理系統,連成單一營運資金編排層。2026 年的訊號是:資金管理編排已從創新劇場,進入銀行的營運模式,而決定性命題是設計紀律：哪些資料、軌道、控制、負債與客戶工作流屬於同一層([Standard Chartered](https://www.sc.com/en/news/corporate-investment-banking/six-forces-shaping-treasury-in-2026/ "Six forces shaping Treasury in 2026"))。
 
 ---
 

@@ -10,8 +10,8 @@ in English. This gate enforces the other half: that the slug was **derived**
 rather than typed, by recomputing it and comparing.
 
 ``scripts/lib/_romanise.py`` does the derivation. The scripts it covers vary
-in how much a character table can do — Arabic and Hebrew do not write short
-vowels, Thai writes no word boundaries, Japanese and Chinese need readings —
+in how much a character table can do: Arabic and Hebrew do not write short
+vowels, Thai writes no word boundaries, Japanese and Chinese need readings:
 so the table is backed by ``_data/i18n/romanisation-lexicon.json``, whose
 longest-match lookup supplies the missing vowels and the missing word
 boundaries in one mechanism.
@@ -19,13 +19,13 @@ boundaries in one mechanism.
 Most of the archive predates the deriver. Those slugs are readable and
 correct; renaming ~2540 live URLs so a test can regenerate their exact
 spelling would be the tail wagging the dog. So they are frozen as named
-exceptions rather than fixed, in ``slug-derivable-frozen.json`` — the same
+exceptions rather than fixed, in ``slug-derivable-frozen.json``: the same
 shape as the complexity allowlist and the mypy tier.
 
 This replaced a per-locale *count* baseline, which had a hole: a title edited
 in place could stop deriving and still pass, so long as some other post in
 that locale started deriving and kept the count level. Naming the exceptions
-closes that — the gate fails on any post outside the set — and makes the
+closes that, the gate fails on any post outside the set, and makes the
 backlog enumerable rather than a percentage. A frozen entry that starts
 deriving must be removed, so the set can only shrink.
 
@@ -106,7 +106,7 @@ def changed_posts(base: str) -> list[Path]:
 
     The ratchet compares a per-locale *count*, so a new post with a
     hand-typed slug slips through as long as some other post becomes
-    derivable — verified by seeding exactly that and watching the ratchet
+    derivable: verified by seeding exactly that and watching the ratchet
     pass. New work has no archive to excuse it, so it is held to the
     deriver exactly.
     """
@@ -142,7 +142,7 @@ def check_changed(paths: list[Path]) -> list[str]:
         want = f"{date}-{derive_slug(match.group(1), locale, date[:4])}"
         if post.stem != want:
             problems.append(
-                f"{post.relative_to(ROOT)}: slug is not derivable — expected {want!r}. "
+                f"{post.relative_to(ROOT)}: slug is not derivable, expected {want!r}. "
                 f"Rename it, or add the missing words to "
                 f"_data/i18n/romanisation-lexicon.json."
             )
@@ -187,7 +187,7 @@ def main(argv: list[str] | None = None) -> int:
                         "does not re-derive from its title. Frozen, not fixed: the slugs "
                         "are correct and renaming live URLs to satisfy a test is not a "
                         "trade worth making. The gate fails on any post outside this set, "
-                        "and on an entry that has started deriving — so it can only "
+                        "and on an entry that has started deriving: so it can only "
                         "shrink. Never add a new post here; new work is held to the "
                         "deriver exactly."
                     ),
@@ -214,7 +214,7 @@ def main(argv: list[str] | None = None) -> int:
 
     for line in stale:
         print(
-            f"FAIL {line}: now derives from its title — remove it from "
+            f"FAIL {line}: now derives from its title, remove it from "
             f"{FROZEN.name} (run --update-frozen)",
             file=sys.stderr,
         )
@@ -228,7 +228,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"slug-derivable: --strict and {frozen_total} frozen exception(s)", file=sys.stderr)
         return 1
     print(
-        f"slug-derivable: OK — every locale slug derives from its title, "
+        f"slug-derivable: OK, every locale slug derives from its title, "
         f"except {frozen_total} frozen exception(s)"
     )
     return 0

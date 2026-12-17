@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Vue depuis la scène du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 à Londres — symbolisant la transition du quantique de la recherche en physique vers des flux de travail d'entreprise opérationnels"
+banner_alt: "Vue depuis la scène du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 à Londres : symbolisant la transition du quantique de la recherche en physique vers des flux de travail d'entreprise opérationnels"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Enseignements pour le conseil d'administration tirés du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 — afflux de 1,3 Md$ de financement, piles hybrides « sans regret », urgence de la migration vers la cryptographie post-quantique, commercialisation des capteurs quantiques et directive de HSBC : attendre est une faute non provoquée."
+description: "Enseignements pour le conseil d'administration tirés du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 : afflux de 1,3 Md$ de financement, piles hybrides « sans regret », urgence de la migration vers la cryptographie post-quantique, commercialisation des capteurs quantiques et directive de HSBC : attendre est une faute non provoquée."
 format-detection: "telephone=no"
 hreflang: "fr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Enseignements pour le conseil d'administration tirés du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 — afflux de 1,3 Md$ de financement, piles hybrides « sans regret », urgence de la migration vers la cryptographie post-quantique, commercialisation des capteurs quantiques et directive de HSBC : attendre est une faute non provoquée."
+item_description: "Enseignements pour le conseil d'administration tirés du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 : afflux de 1,3 Md$ de financement, piles hybrides « sans regret », urgence de la migration vers la cryptographie post-quantique, commercialisation des capteurs quantiques et directive de HSBC : attendre est une faute non provoquée."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Enseignements pour le conseil d'administration tirés du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 — afflux de 1,3 Md$ de financement, piles hybrides « sans regret », urgence de la migration post-quantique, commercialisation des capteurs quantiques et directive de HSBC : attendre est une faute non provoquée."
+twitter_description: "Enseignements pour le conseil d'administration tirés du sommet Economist Impact 5th Annual Commercialising Quantum Global 2026 : afflux de 1,3 Md$ de financement, piles hybrides « sans regret », urgence de la migration post-quantique, commercialisation des capteurs quantiques et directive de HSBC : attendre est une faute non provoquée."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -144,7 +144,7 @@ Les dirigeants technologiques d'entreprise doivent cartographier la maturité qu
 
 ## 03. Signaux quantiques clés et déclencheurs pour le conseil
 
-Les responsables technologie doivent suivre des métriques précises et quantifiables — marché et réglementation — pour orienter leurs investissements quantiques.
+Les responsables technologie doivent suivre des métriques précises et quantifiables, marché et réglementation, pour orienter leurs investissements quantiques.
 
 ### Tableau 2 : signaux quantiques clés et déclencheurs pour le conseil
 
@@ -189,7 +189,7 @@ Le Dr Intallura a soutenu que l'approche attentiste répandue parmi les institut
 
 - **Le ROI à court terme est réel.** Lors de tests empiriques, HSBC a surpassé des modèles actuellement en production, raccordé les travaux quantiques à d'autres pans du métier, utilisé le quantique pour approfondir ses relations avec certains de ses plus grands clients, et attiré de nouvelles affaires significatives au sein de **HSBC Innovation Banking**.
 - **Le quantique est une courbe d'adoption abrupte.** Bâtir les capacités, fixer la stratégie, sécuriser le financement et conduire des cycles d'expérimentation au sein d'une organisation lourdement régulée n'est pas un court chantier. Les processus doivent être systématiquement testés et adaptés à la technologie.
-- **Le quantique est un écosystème.** Aucun acteur seul n'y parvient. Chaque article de recherche, POC et pilote exécuté par HSBC l'a été en étroite collaboration avec un fournisseur quantique — et, dans certains cas, la collaboration s'étend au monde académique, aux régulateurs et aux pouvoirs publics.
+- **Le quantique est un écosystème.** Aucun acteur seul n'y parvient. Chaque article de recherche, POC et pilote exécuté par HSBC l'a été en étroite collaboration avec un fournisseur quantique : et, dans certains cas, la collaboration s'étend au monde académique, aux régulateurs et aux pouvoirs publics.
 
 **Directive de clôture au conseil :** *« La capacité dont vous aurez besoin au jour 1 de la tolérance aux fautes est la capacité que vous bâtissez maintenant. »*
 
@@ -228,7 +228,7 @@ Pour traduire les enseignements du sommet Commercialising Quantum Global 2026 en
 ## 07. Foire aux questions
 
 **Qu'est-ce que le « harvest now, decrypt later » (SNDL) et pourquoi est-ce important dès aujourd'hui ?**
-Le SNDL consiste à intercepter et stocker dès aujourd'hui des données chiffrées, avec l'intention de les déchiffrer une fois disponibles des ordinateurs quantiques cryptographiquement pertinents. Les jeux de données sensibles à longue durée de vie — propriété intellectuelle, dossiers clients, communications gouvernementales — sont déjà ciblés. Migrer vers NIST ML-KEM est une décision fiduciaire que le conseil ne peut différer.
+Le SNDL consiste à intercepter et stocker dès aujourd'hui des données chiffrées, avec l'intention de les déchiffrer une fois disponibles des ordinateurs quantiques cryptographiquement pertinents. Les jeux de données sensibles à longue durée de vie (propriété intellectuelle, dossiers clients, communications gouvernementales) sont déjà ciblés. Migrer vers NIST ML-KEM est une décision fiduciaire que le conseil ne peut différer.
 
 **Pourquoi les capteurs quantiques constituent-ils la première vague commerciale, plutôt que le calcul ?**
 Les capteurs quantiques mesurent des constantes physiques avec une précision sub-atomique et n'exigent pas le matériel tolérant aux fautes requis par le calcul quantique. Horloges quantiques, gravimètres et capteurs inertiels sont déjà en déploiement pilote pour la navigation indépendante du GPS, les réseaux énergétiques ultra-stables et les communications dans l'espace lointain.
@@ -241,4 +241,4 @@ Selon Philip Intallura au sommet, HSBC a surpassé des modèles actuellement en 
 - **Economist Impact, (2026).** *5th Annual Commercialising Quantum Global 2026.* Actes de la conférence en direct, 16-17 juin 2026. Londres : Business Design Centre. Disponible sur : [Economist Impact](https://events.economist.com/commercialising-quantum/).
 - **National Institute of Standards and Technology (NIST), (2024).** *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205).* Gaithersburg : U.S. Department of Commerce. Disponible sur : [Standards NIST](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).
 - **Parlement européen et Conseil de l'Union européenne, (2022).** *Règlement (UE) 2022/2554 sur la résilience opérationnelle numérique du secteur financier (DORA).* Bruxelles : Journal officiel de l'Union européenne. Disponible sur : [Règlement DORA](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).
-- **SWIFT, (2024).** *Jalon ISO 20022 — adresses structurées de novembre 2026.* La Hulpe : SWIFT. Disponible sur : [Jalon SWIFT ISO 20022](https://www.swift.com/standards/iso-20022/iso-20022-bytes/call-action-november-2026).
+- **SWIFT, (2024).** *Jalon ISO 20022 : adresses structurées de novembre 2026.* La Hulpe : SWIFT. Disponible sur : [Jalon SWIFT ISO 20022](https://www.swift.com/standards/iso-20022/iso-20022-bytes/call-action-november-2026).

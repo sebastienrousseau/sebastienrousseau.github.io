@@ -6,15 +6,15 @@
 
 ``build_speaking._load_overlay`` merges ``_data/proof/i18n/<lang>/speaking.md``
 over the English frontmatter **one top-level key at a time**. That shallow
-merge is what makes progressive backfill possible — a locale with no overlay
-ships English — but it also means any key an overlay *does* supply replaces
+merge is what makes progressive backfill possible: a locale with no overlay
+ships English: but it also means any key an overlay *does* supply replaces
 the English one wholesale. Drop a sub-key and it does not fall back: it
 vanishes from the page.
 
 The generator is deliberately forgiving here: a malformed overlay warns and
 ships English rather than failing the build, because a half-finished
 translation should never take the site down. That forgiveness is exactly why
-this gate exists — without it, a broken overlay is a warning in a 50,000-line
+this gate exists: without it, a broken overlay is a warning in a 50,000-line
 build log and an English page in production.
 
 Three classes of defect are checked:
@@ -22,7 +22,7 @@ Three classes of defect are checked:
 * **Shape drift.** A supplied key whose nested shape no longer matches
   English, in either direction.
 * **Frozen fields.** Four values are resolved by identity, not read as
-  prose: ``stats[].kpi`` (looked up in metrics.json — a wrong id silently
+  prose: ``stats[].kpi`` (looked up in metrics.json: a wrong id silently
   drops the stat row), ``paths.items[].cta_target`` (an in-page anchor),
   ``keynotes.talks[].new`` (a boolean flag) and ``biography.portrait`` (an
   image URL). These are compared as *ordered pairs*, not as a mapping: the
@@ -121,7 +121,7 @@ def check(code: str, en: dict) -> list[str]:
     try:
         overlay = yaml.safe_load(m.group(1)) or {}
     except yaml.YAMLError as exc:
-        return [f"{code}: invalid YAML — {exc}"]
+        return [f"{code}: invalid YAML, {exc}"]
     if not isinstance(overlay, dict):
         return [f"{code}: frontmatter is not a mapping"]
 
@@ -130,7 +130,7 @@ def check(code: str, en: dict) -> list[str]:
         problems.append(f"{code}: empty biography body")
     if "booking_url" in overlay:
         problems.append(
-            f"{code}: sets booking_url — it must be inherited so "
+            f"{code}: sets booking_url, it must be inherited so "
             "_localize_static_hrefs can point it at this locale's contact slug"
         )
     problems.extend(_shape_problems(code, en, overlay))
@@ -167,7 +167,7 @@ def main() -> int:
 
     written = len(codes) - len(missing)
     if missing:
-        print(f"  backlog: speaking: {len(missing)} locale(s) ship English — {' '.join(missing)}")
+        print(f"  backlog: speaking: {len(missing)} locale(s) ship English, {' '.join(missing)}")
     if missing and args.strict:
         print(f"speaking: {len(missing)} locale(s) still without an overlay", file=sys.stderr)
         return 1

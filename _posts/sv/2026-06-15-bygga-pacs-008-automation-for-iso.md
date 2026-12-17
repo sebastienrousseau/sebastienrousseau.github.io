@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kontorsmedarbetare med röstassistent och bärbar dator — symboliserar de strukturerade, maskinläsbara interbankbetalningsmeddelanden som pacs.008-automation gör programmerbara"
+banner_alt: "Kontorsmedarbetare med röstassistent och bärbar dator: symboliserar de strukturerade, maskinläsbara interbankbetalningsmeddelanden som pacs.008-automation gör programmerbara"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "Pacs008 är ett Python-bibliotek i öppen källkod som automatiserar generering och validering av ISO 20022 pacs.008 FI-to-FI kundbetalningsöverföringar — strukturerade adresser, BAH head.001-inkapsling, BIC/LEI/IBAN-kontrollsiffror och OpenTelemetry UETR-spårning — byggt för SWIFTs övergång i november 2026."
+description: "Pacs008 är ett Python-bibliotek i öppen källkod som automatiserar generering och validering av ISO 20022 pacs.008 FI-to-FI kundbetalningsöverföringar: strukturerade adresser, BAH head.001-inkapsling, BIC/LEI/IBAN-kontrollsiffror och OpenTelemetry UETR-spårning: byggt för SWIFTs övergång i november 2026."
 format-detection: "telephone=no"
 hreflang: "sv"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "pacs.008-automation för ISO 20022-eran"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 är en Python-verktygslåda i öppen källkod som gör ISO 20022 FI-to-FI kundbetalningsöverföringsmeddelanden programmerbara — strukturerade adresser, validering, routing, krokar för regelefterlevnad och SWIFTs tidsfrist i november 2026 inbyggda som standard."
+excerpt: "pacs008 är en Python-verktygslåda i öppen källkod som gör ISO 20022 FI-to-FI kundbetalningsöverföringsmeddelanden programmerbara: strukturerade adresser, validering, routing, krokar för regelefterlevnad och SWIFTs tidsfrist i november 2026 inbyggda som standard."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Brygga gapet mellan legacydata och strukturerad interbankmeddelandetrafik genom en granskningsbar, schemavaliderad Python-pipeline.
 
-Referenspunkten i öppen källkod för denna artikel är [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — Python-bibliotek i öppen källkod"). Repositoryt är positionerat som ett Python-bibliotek för att automatisera ISO 20022 pacs.008 FI-to-FI XML-meddelanden för kundbetalningsöverföringar.
+Referenspunkten i öppen källkod för denna artikel är [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: Python-bibliotek i öppen källkod"). Repositoryt är positionerat som ett Python-bibliotek för att automatisera ISO 20022 pacs.008 FI-to-FI XML-meddelanden för kundbetalningsöverföringar.
 
 ## Därför är detta projekt i öppen källkod viktigt 2026
 
@@ -147,7 +147,7 @@ besluten uttryckligen i stället för att låta dem ligga underförstådda i kod
 betalningslandskap är att generera ett meddelande och sedan kontrollera det,
 eftersom granskningsprocessen är formad så: en fil produceras, någon inspekterar
 den, avvikelser går till en kö. Den ordningen garanterar att defekter hittas där
-hävstången är minst — efter att arbetet med att sätta ihop meddelandet redan är
+hävstången är minst: efter att arbetet med att sätta ihop meddelandet redan är
 gjort, och ofta efter att det lämnat huset. Att validera först innebär att en
 icke-konform adress eller ett felaktigt IBAN blir ett byggfel i stället för en
 avvisning i nätet.
@@ -165,7 +165,7 @@ kontraktet; allt annat är en andra sanningskälla som väntar på att säga emo
 
 **Den siktar på CI snarare än på ett granskningssteg.** En validator som en
 människa måste komma ihåg att köra är en validator som slutar köras under
-tidspress — vilket är precis då den betyder mest.
+tidspress: vilket är precis då den betyder mest.
 
 Det biblioteket medvetet inte gör är lika medvetet. Det är en verktygslåda för
 meddelandelagret. Det ersätter varken en betalmotor, ett sanktionsscreeningsystem
@@ -208,7 +208,7 @@ Genom att använda ett Python-bibliotek i öppen källkod uppnår institutioner 
 
 ## Designa en avgränsad interbankpipeline
 
-En central sårbarhet i interbank clearing är "okontrollerad batchgenerering" — generering av filer utan en tydlig, avgränsad verifieringsloop. Pacs008 är designat för att fungera som den centrala valideringsmotorn inuti en strikt kontrollerad transaktionspipeline i flera steg.
+En central sårbarhet i interbank clearing är "okontrollerad batchgenerering": generering av filer utan en tydlig, avgränsad verifieringsloop. Pacs008 är designat för att fungera som den centrala valideringsmotorn inuti en strikt kontrollerad transaktionspipeline i flera steg.
 
 Det operativa flödet nedan visar hur rå transaktionsdata passerar genom pacs008-pipelinen för att generera en kryptografiskt säker, schemakompatibel pacs.008-fil inkapslad i ett BAH-konvolut:
 
@@ -303,7 +303,7 @@ Pacs008 levereras med inbyggda validerare för Bank Identifier Codes (BIC) och L
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Globala grossistbetalningar 2026: ISO 20022, RTGS-förnyelse och ekonomin för interoperabilitet" tabindex="-1"><img alt="Arkitekturkarta för globala grossistbetalningar 2026 som visar ISO 20022, RTGS-förnyelse, gränsöverskridande korridorer, likviditetsfönster och DLT-avvecklingspiloter" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Globala grossistbetalningar 2026: ISO 20022, RTGS-förnyelse och ekonomin för interoperabilitet</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI som betalningarnas operativsystem: bedrägeri, routing, resiliens och regelefterlevnad 2026" tabindex="-1"><img alt="Diagram över AI-operativsystem för betalningar som visar bedrägeriscoring, routing över flera rails, likviditetsprognoser, ISO 20022-data, screening för regelefterlevnad och undantagsreparation" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI som betalningarnas operativsystem: bedrägeri, routing, resiliens och regelefterlevnad 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Tidsfristen i november 2026 för pacs.008 strukturerad adress: en sexmånaders översikt" tabindex="-1"><img alt="ISO 20022 pacs.008 diagram över strukturerad adress — fält i gränsöverskridande betalningsmeddelande med TwnNm och Ctry markerade" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Tidsfristen i november 2026 för pacs.008 strukturerad adress: en sexmånaders översikt</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Tidsfristen i november 2026 för pacs.008 strukturerad adress: en sexmånaders översikt" tabindex="-1"><img alt="ISO 20022 pacs.008 diagram över strukturerad adress: fält i gränsöverskridande betalningsmeddelande med TwnNm och Ctry markerade" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Tidsfristen i november 2026 för pacs.008 strukturerad adress: en sexmånaders översikt</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

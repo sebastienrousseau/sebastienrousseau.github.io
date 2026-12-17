@@ -74,7 +74,7 @@ _BLOGPOSTING_DATES_RE = re.compile(
 _WORDCOUNT_RE = re.compile(r'"wordCount":(\d+)')
 HEADING_RE = re.compile(r'<(h[23])(?:\s+id="[^"]*")?>([\s\S]*?)</\1>', re.IGNORECASE)
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lib"))
-from postbuild_lib._i18n import (  # noqa: F401 — i18n base; several are re-exports
+from postbuild_lib._i18n import (  # noqa: F401, i18n base; several are re-exports
     _HTML_LANG_DETECT_RE,
     _LABEL_CACHE,
     _SLUG_MAPS_CACHE,
@@ -99,7 +99,7 @@ def _is_french(html: str) -> bool:
     return bool(m and m.group(1).lower().startswith("fr"))
 
 
-# Furniture string tables — labels emitted in <main>'s reader-facing chrome.
+# Furniture string tables: labels emitted in <main>'s reader-facing chrome.
 # English defaults stay verbatim; the French dict mirrors I18N_FR in
 # build_translations.py.
 LABELS_FR: dict[str, str] = {
@@ -179,12 +179,12 @@ def _static_slug_for(lang: str, key: str) -> str:
     back to the EN slug for unknown languages or unmapped keys."""
     try:
         return _slug_maps(lang)["statics_en_to_lang"].get(key, key)
-    except Exception:  # missing/malformed slugs.json — EN slug is safe
+    except Exception:  # missing/malformed slugs.json: EN slug is safe
         return key
 
 
 def _tags_prefix(lang: str) -> str:
-    """URL prefix of the per-tag landing tree for ``lang`` — ``/tags``
+    """URL prefix of the per-tag landing tree for ``lang``: ``/tags``
     for EN, ``/<lang>/<localised-tags-slug>`` otherwise. Derived from
     ``_data/i18n/<lang>/slugs.json`` so new locales never fall back to
     the EN ``/tags`` tree by omission."""
@@ -334,7 +334,7 @@ def _render_meta_bar(
             f"{labels['Published']} {_fmt_date(date_pub, french)}</time>"
         )
     # Suppress "Updated" when the modification date is the same as or
-    # earlier than the publication date — otherwise a post scheduled into
+    # earlier than the publication date: otherwise a post scheduled into
     # the future shows a nonsensical "Updated before Published" stamp.
     if date_mod and date_mod[:10] > date_pub[:10]:
         parts.append(
@@ -485,7 +485,7 @@ def _fallback_tag_slugs(html: str, keywords: list[str], lang: str) -> list[str] 
 def inject_article_furniture(html: str) -> str:
     """Insert tag badges + meta bar between the H1 hero and the main body.
 
-    Only fires when the page carries a BlogPosting JSON-LD graph — listing /
+    Only fires when the page carries a BlogPosting JSON-LD graph: listing /
     static pages are left alone.
     """
     if '"@type":"BlogPosting"' not in html or 'class="article-tags"' in html:
@@ -555,9 +555,9 @@ TAG_STRIP_RE = re.compile(r"<[^>]+>")
 
 
 # ---------------------------------------------------------------------------
-# WS2 — FT-tier editorial composition
+# WS2: FT-tier editorial composition
 # ---------------------------------------------------------------------------
-# Pure additive HTML — no <script> or <style> tags, CSP-safe. Each pass is
+# Pure additive HTML: no <script> or <style> tags, CSP-safe. Each pass is
 # BlogPosting-gated, idempotent, and only reads from data already in the
 # built page (canonical URL, og:title, JSON-LD keywords). The translation
 # pipeline's _strip_postbuild_furniture in build_translations/_article.py
@@ -572,7 +572,7 @@ LI_CONTENT_RE = re.compile(r"<li>(.*?)</li>", re.IGNORECASE | re.DOTALL)
 _SUB_PARA_RE = re.compile(r'<p class="sub">', re.IGNORECASE)
 WRAP_CLOSE_RE = re.compile(r"(</div>\s*</main>)", re.IGNORECASE)
 
-# 16x16 monochrome SVG glyphs — currentColor so .share-rail can theme them.
+# 16x16 monochrome SVG glyphs: currentColor so .share-rail can theme them.
 SVG_WA = (
     '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">'
     '<path d="M8 1C4.13 1 1 4.13 1 8c0 1.27.34 2.46.93 3.5L1 15l3.6-.93C5.62 14.66 6.79 15 8 15c3'
@@ -597,7 +597,7 @@ SVG_BLUESKY = (
 def inject_eyebrow(html: str) -> str:
     """Render an FT-style eyebrow caption (``<p class="eyebrow">``)
     immediately above the H1 hero. The label is the article's first
-    keyword, upper-cased — mirroring how the FT promotes a single
+    keyword, upper-cased: mirroring how the FT promotes a single
     editorial section per article (FEATURES / OPINION / ANALYSIS).
     BlogPosting pages only; idempotent."""
     if '"@type":"BlogPosting"' not in html:
@@ -626,7 +626,7 @@ def inject_deck(html: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# WS2 — pull-quotes, section rules, footnotes
+# WS2: pull-quotes, section rules, footnotes
 # ---------------------------------------------------------------------------
 
 # inject_anchor_links_and_toc stamps id="h2-..." on every PROSE h2
@@ -637,7 +637,7 @@ FOOTNOTE_DEF_RE = re.compile(r"\[\^(\d+)\]:\s*([^\n<]+)")
 
 
 # ---------------------------------------------------------------------------
-# WS2 — action rail, cite popover, reuse / republish panel
+# WS2: action rail, cite popover, reuse / republish panel
 # ---------------------------------------------------------------------------
 
 LICENSE_DEFAULT = "CC-BY-4.0"
@@ -670,7 +670,7 @@ BANNER_ALT_FRONTMATTER_RE = re.compile(
 # Fallback dimensions when the page has no og:image:width / og:image:height
 # meta tags. Picked at 16:9 because that's the canonical hero aspect for
 # CDN-transform URLs that don't carry a height. Used only as a last resort
-# — every article since 2026-06-02 ships with explicit og:image dimensions.
+# every article since 2026-06-02 ships with explicit og:image dimensions.
 BANNER_FALLBACK_WIDTH = 1200
 BANNER_FALLBACK_HEIGHT = 675
 
@@ -696,7 +696,7 @@ BODY_H1_RE = re.compile(
 )
 
 
-# Local copies of the CSP-meta regexes (kept in postbuild.py too — both
+# Local copies of the CSP-meta regexes (kept in postbuild.py too: both
 # modules patch the same tag from different injection passes).
 CSP_TAG_RE = re.compile(
     r'<meta\b[^>]*?http-equiv=["\']?Content-Security-Policy["\']?[^>]*?>',
@@ -708,16 +708,16 @@ HEAD_END_RE = re.compile(r"</head>", re.IGNORECASE)
 # Match a <link rel="alternate" hreflang=…> tag with any attribute order
 # and either HTML5 (``>``) or XHTML (``/>``) self-close. The previous form
 # required ``[^/]*/>`` which can never match real URLs (every ``https://``
-# contains ``/``) — so the strip never fired and duplicates accumulated.
+# contains ``/``): so the strip never fired and duplicates accumulated.
 
 
-# Speculation Rules API — prerender same-origin pages on hover so any
+# Speculation Rules API: prerender same-origin pages on hover so any
 # navigation feels instant. The CSP allows it via 'inline-speculationrules'
 # in script-src; no per-page hash needed.
 
 
 # ---------------------------------------------------------------------------
-# 8. Lang / slug helpers — used by the hreflang pass + various injectors
+# 8. Lang / slug helpers: used by the hreflang pass + various injectors
 # ---------------------------------------------------------------------------
 
 
@@ -725,13 +725,13 @@ HEAD_END_RE = re.compile(r"</head>", re.IGNORECASE)
 # aria-label). Visible-lead reads naturally before a comma-separated list of
 # native-script language names; aria-label is the accessible name for the
 # <aside> wrapper. Translations match the editorial register used elsewhere
-# on the site — sub-agents that touch this file should not paraphrase.
+# on the site: sub-agents that touch this file should not paraphrase.
 
-# Curated rendering order — high-distribution markets first, then alphabetical
+# Curated rendering order: high-distribution markets first, then alphabetical
 # by code for the long tail. Matches the publish-today dispatch order so the
 # language rail visually mirrors the translation pipeline's priority.
 
 # Match the closing </section> of the article hero followed by the opening
 # <main>. Insertion target is exactly between them so the rail sits as a
-# distinct band above the body — not competing with tag badges + meta bar
+# distinct band above the body: not competing with tag badges + meta bar
 # inside the hero, not buried below the lead aside.

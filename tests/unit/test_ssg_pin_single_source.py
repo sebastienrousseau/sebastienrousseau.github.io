@@ -4,8 +4,8 @@
 """The ssg version policy must have exactly one value across the repo.
 
 `.github/workflows/ci.yml` is the single source of truth (ADR-0002): it is
-what actually builds the deployed site. Every other mention — the Makefile
-bootstrap target, the README quick-start, the mise.toml policy note — is
+what actually builds the deployed site. Every other mention: the Makefile
+bootstrap target, the README quick-start, the mise.toml policy note: is
 documentation of that value and must agree with it.
 
 This drifted in production. The Makefile installed 0.0.46 while CI built
@@ -30,7 +30,7 @@ _SSG_VERSION_LITERAL = re.compile(r"\bssg\b[^\n]{0,80}?(\d+\.\d+\.\d+)", re.IGNO
 def _ci_pin() -> str:
     text = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
     m = re.search(r'^\s*SSG_VERSION:\s*"([^"]+)"', text, re.MULTILINE)
-    assert m, "ci.yml must declare SSG_VERSION — it is the single source of truth"
+    assert m, "ci.yml must declare SSG_VERSION: it is the single source of truth"
     return m.group(1)
 
 
@@ -60,7 +60,7 @@ def test_every_workflow_builds_with_the_ci_pin() -> None:
 
 def test_mise_tracks_the_same_policy_as_ci() -> None:
     """mise.toml decides which ssg a *developer* build uses. When it and CI
-    disagree, local output silently stops matching CI — which is exactly how
+    disagree, local output silently stops matching CI: which is exactly how
     a 14,045-page tree got measured as if it were production's 6,856."""
     mise = (ROOT / "mise.toml").read_text(encoding="utf-8")
     m = re.search(r'^"cargo:ssg"\s*=\s*"([^"]+)"', mise, re.MULTILINE)

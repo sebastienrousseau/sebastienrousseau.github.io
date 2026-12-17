@@ -1,31 +1,31 @@
 {
   "suite": {
-    "title": "Suite perangkat lunak AI perusahaan untuk perbankan dan pembayaran — Sebastien Rousseau",
+    "title": "Suite perangkat lunak AI perusahaan untuk perbankan dan pembayaran · Sebastien Rousseau",
     "subtitle": "Suite perangkat lunak AI perusahaan untuk perbankan dan pembayaran dari Sebastien Rousseau.",
     "description": "Suite perangkat lunak AI perusahaan untuk perbankan dan pembayaran dari Sebastien Rousseau. Jelajahi ISO 20022 MCP Suite: alat tervalidasi untuk agen AI di infrastruktur Anda sendiri.",
     "keywords": "perangkat lunak perbankan AI, suite perangkat lunak pembayaran, ISO 20022 MCP, server MCP, agen AI perbankan"
   },
   "research": {
-    "title": "Riset ISO 20022, whitepaper, dan analisis teknis — Sebastien Rousseau",
+    "title": "Riset ISO 20022, whitepaper, dan analisis teknis · Sebastien Rousseau",
     "subtitle": "Riset ISO 20022, whitepaper, dan analisis teknis tentang AI di perbankan, infrastruktur pembayaran, dan kriptografi pasca-kuantum, oleh Sebastien Rousseau.",
     "description": "Riset ISO 20022, whitepaper, dan analisis teknis tentang AI di perbankan, infrastruktur pembayaran, dan kriptografi pasca-kuantum, oleh Sebastien Rousseau.",
     "keywords": "riset ISO 20022, whitepaper, analisis teknis, riset AI perbankan, kriptografi pasca-kuantum"
   },
   "library": {
-    "title": "Perpustakaan developer: topik perbankan, open source, dan playlist — Sebastien Rousseau",
+    "title": "Perpustakaan developer: topik perbankan, open source, dan playlist · Sebastien Rousseau",
     "subtitle": "Perpustakaan developer Sebastien Rousseau: topik perbankan pilihan, proyek open source, dan playlist video tentang AI perbankan, pembayaran ISO 20022, dan keamanan pasca-kuantum.",
     "description": "Perpustakaan developer Sebastien Rousseau: topik perbankan pilihan, proyek open source, dan playlist video tentang AI perbankan, pembayaran ISO 20022, dan keamanan pasca-kuantum.",
     "keywords": "perpustakaan developer, topik perbankan, playlist, open source, ISO 20022"
   },
-  "_comment": "Indonesian static_pages.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
+  "_comment": "Indonesian static_pages.json: DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
   "about": {
-    "title": "Tentang — Sebastien Rousseau",
+    "title": "Tentang · Sebastien Rousseau",
     "subtitle": "Membentuk masa depan perbankan dan layanan keuangan melalui integrasi strategis kecerdasan buatan, kriptografi pasca-kuantum, dan teknologi blockchain.",
     "description": "Sebastien Rousseau, pemimpin senior bidang pembayaran dan layanan keuangan: AI terapan, migrasi ISO 20022, kriptografi pasca-kuantum, transformasi struktural pembayaran wholesale.",
     "keywords": "Sebastien Rousseau, biografi, perbankan, pembayaran, AI, ISO 20022, kriptografi pasca-kuantum, HSBC, PayPal, Barclays"
   },
   "papers": {
-    "title": "Makalah — Sebastien Rousseau",
+    "title": "Makalah · Sebastien Rousseau",
     "subtitle": "Whitepaper industri dan riset terapan untuk para pemimpin senior di bidang pembayaran dan keamanan.",
     "description": "Artikel, laporan, dan publikasi Sebastien Rousseau tentang AI, pembayaran ISO 20022, dan kriptografi pasca-kuantum.",
     "keywords": "publikasi, artikel, laporan, riset, ISO 20022, AI, kriptografi pasca-kuantum"
@@ -37,67 +37,67 @@
     "keywords": "proyek open source, Python, Rust, pembayaran, ISO 20022, kriptografi pasca-kuantum"
   },
   "topics": {
-    "title": "Topik — Sebastien Rousseau",
+    "title": "Topik · Sebastien Rousseau",
     "subtitle": "Artikel tentang AI, kriptografi pasca-kuantum, ISO 20022, dan masa depan pembayaran.",
     "description": "Jelajahi analisis berdasarkan tema: AI terapan, pembayaran ISO 20022, kriptografi pasca-kuantum, dan transformasi pembayaran grosir.",
     "keywords": "topik, tema, AI, pembayaran, ISO 20022, kriptografi pasca-kuantum"
   },
   "tags": {
-    "title": "Label — Sebastien Rousseau",
+    "title": "Label · Sebastien Rousseau",
     "subtitle": "Jelajahi situs berdasarkan tema: AI, pembayaran, kriptografi pasca-kuantum, open source.",
     "description": "Jelajahi artikel berdasarkan label: AI, ISO 20022, blockchain, kriptografi pasca-kuantum, dan lainnya.",
     "keywords": "label, tag, navigasi berdasarkan topik"
   },
   "contact": {
-    "title": "Hubungi saya — Sebastien Rousseau",
+    "title": "Hubungi saya · Sebastien Rousseau",
     "subtitle": "Ada pertanyaan atau butuh saran? Hubungi saya.",
     "description": "Hubungi Sebastien Rousseau untuk konsultasi transformasi pembayaran, migrasi ISO 20022, atau strategi pasca-kuantum.",
     "keywords": "kontak, konsultasi, pembayaran, ISO 20022, kriptografi pasca-kuantum"
   },
   "accessibility": {
-    "title": "Aksesibilitas — Sebastien Rousseau",
+    "title": "Aksesibilitas · Sebastien Rousseau",
     "subtitle": "Berkomitmen pada aksesibilitas digital bagi penyandang disabilitas.",
     "description": "Pernyataan aksesibilitas: kesesuaian WCAG 2.2 AA, prinsip inklusif, masukan, dan informasi kontak untuk pelaporan.",
     "keywords": "aksesibilitas, WCAG, kesesuaian, inklusi digital, audit"
   },
   "privacy": {
-    "title": "Kebijakan privasi — Sebastien Rousseau",
+    "title": "Kebijakan privasi · Sebastien Rousseau",
     "subtitle": "Privasi Anda penting bagi kami.",
     "description": "Data pribadi apa yang diproses situs ini, mengapa, siapa yang memprosesnya atas nama kami, berapa lama data disimpan, dan hak Anda berdasarkan UK GDPR, termasuk mengajukan pengaduan kepada ICO.",
     "keywords": "pemberitahuan privasi, UK GDPR, PECR, formulir kontak, Formspree, reCAPTCHA, hitungan anonim, cookie, penyimpanan lokal, hak atas data, Information Commissioner's Office"
   },
   "terms": {
-    "title": "Syarat penggunaan — Sebastien Rousseau",
+    "title": "Syarat penggunaan · Sebastien Rousseau",
     "subtitle": "Syarat dan ketentuan umum penggunaan situs.",
     "description": "Syarat dan ketentuan umum penggunaan situs sebastienrousseau.com: lisensi konten, batasan, merek dagang, dan yurisdiksi.",
     "keywords": "syarat, ketentuan hukum, lisensi, hak cipta"
   },
   "made-with-static-site-generator": {
-    "title": "Dibuat dengan Static Site Generator — Sebastien Rousseau",
+    "title": "Dibuat dengan Static Site Generator · Sebastien Rousseau",
     "subtitle": "Pelajari cara menggunakan generator situs statis generasi baru.",
     "description": "Situs ini dibangun dengan Static Site Generator, generator situs statis berbasis Rust yang dioptimalkan untuk performa dan SEO.",
     "keywords": "Static Site Generator, SSG, Rust, performance, SEO"
   },
   "playlists": {
-    "title": "39 daftar putar untuk fokus dan kerja mendalam — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house, dan ritme Afrika Barat — lebih dari 1.700 lagu dalam 39 daftar putar, gratis di Spotify dan Apple Music.",
+    "title": "39 daftar putar untuk fokus dan kerja mendalam · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house, dan ritme Afrika Barat: lebih dari 1.700 lagu dalam 39 daftar putar, gratis di Spotify dan Apple Music.",
     "description": "39 daftar putar musik yang dirakit tangan untuk fokus dan kerja mendalam: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi, dan afrobeat. Lebih dari 1.700 lagu, gratis di Spotify dan Apple Music.",
     "keywords": "daftar putar fokus, musik kerja mendalam, daftar putar kerja, daftar putar belajar, daftar putar neo soul, daftar putar nu jazz, daftar putar jazz funk, daftar putar boom bap, daftar putar jazz rap, daftar putar French touch, daftar putar deep house, lo-fi untuk belajar, daftar putar afrobeat, daftar putar disco house, daftar putar downtempo, daftar putar trip-hop, daftar putar Spotify, daftar putar Apple Music, daftar putar kurasi, musik untuk ngoding"
   },
   "404": {
-    "title": "Halaman tidak ditemukan — Sebastien Rousseau",
+    "title": "Halaman tidak ditemukan · Sebastien Rousseau",
     "subtitle": "Maaf, halaman ini tidak dapat ditemukan.",
     "description": "Halaman yang diminta tidak ditemukan. Kembali ke beranda atau gunakan pencarian.",
     "keywords": "404, halaman tidak ditemukan"
   },
   "offline": {
-    "title": "Luring — Sebastien Rousseau",
+    "title": "Luring · Sebastien Rousseau",
     "subtitle": "Periksa koneksi Anda dan coba lagi.",
     "description": "Anda sedang luring. Sambungkan kembali untuk mengakses konten.",
     "keywords": "luring, PWA"
   },
   "thanks": {
-    "title": "Terima kasih — Sebastien Rousseau",
+    "title": "Terima kasih · Sebastien Rousseau",
     "subtitle": "Terima kasih telah menghubungi saya!",
     "description": "Terima kasih atas pesan Anda. Saya akan segera membalas.",
     "keywords": "terima kasih"

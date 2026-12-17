@@ -4,7 +4,7 @@
 **Author:** Sebastien Rousseau
 **Status:** Accepted
 **Date:** 2026-08-19
-**Supersedes:** —
+**Supersedes:**,
 **Related:** [i18n](../i18n.md), [ADR-0003](0003-build-copy-pipeline.md)
 
 ---
@@ -25,7 +25,7 @@ posts whose filename is byte-identical to the English one:
 
 The same article ships as
 `de/2026-08-01-eudi-wallet-eidas-2-banks-relying-party-2026` and
-`fr/2026-08-01-eudi-wallet-eidas-2-banques-relying-party-2026` — German keeps
+`fr/2026-08-01-eudi-wallet-eidas-2-banques-relying-party-2026`: German keeps
 the English noun, French translates it, and nothing explains the difference.
 
 Three separate things were tangled together:
@@ -41,14 +41,14 @@ Three separate things were tangled together:
 
 The 100 % column is not one thing either. It mixes locales that never localised
 (`ro`, `hu`, `ms`, `fil`, `ha`, `yo`) with `ar`, `he`, `bn`, `ta`, `te`, `mr`,
-`fa` — where an argument could be made that the English slug is *better*.
+`fa`: where an argument could be made that the English slug is *better*.
 
 That argument does not survive contact with what the site already does.
 `ja`, `ko`, `zh-hans`, `zh-hant`, `th`, `hi`, `ru` and `uk` already localise
 about 43 % of their slugs, in native script, and have for months. A policy of
 "non-Latin scripts keep English" would declare almost half of eight locales'
-live URLs to be violations, and would have to explain why Cyrillic and Greek —
-perfectly ordinary URL scripts — are grouped with CJK. It would be a rule
+live URLs to be violations, and would have to explain why Cyrillic and Greek:
+perfectly ordinary URL scripts: are grouped with CJK. It would be a rule
 invented to fit a table rather than the site.
 
 ## Decision
@@ -82,7 +82,7 @@ tier and the complexity allowlist.
 
 **Bad / accepted**
 
-* The backlog is large — 14 locales at 100 % English and most of the rest around
+* The backlog is large: 14 locales at 100 % English and most of the rest around
   half. This ADR makes it measurable; it does not clear it.
 * Percent-encoded slugs are uglier when pasted somewhere that escapes them.
   Accepted: it is cosmetic, and it is what the site already ships for `ja`,

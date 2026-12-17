@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK acid jazz 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, odrodzenie jazzu w UK, jazz funk, soul jazz, koncerty jazzowe Londyn"
 language: "pl"
-excerpt: "Odrodzenie UK acid jazz w 2026 roku obejmuje wydawnictwa wytwórniane, trasy pierwszej fali artystów i programowanie festiwalowe — Acid Jazz Records, Bangs & Talbot, The Brand New Heavies, Galliano, James Taylor Quartet i Mostly Jazz Funk & Soul Festival są aktywni jednocześnie."
+excerpt: "Odrodzenie UK acid jazz w 2026 roku obejmuje wydawnictwa wytwórniane, trasy pierwszej fali artystów i programowanie festiwalowe: Acid Jazz Records, Bangs & Talbot, The Brand New Heavies, Galliano, James Taylor Quartet i Mostly Jazz Funk & Soul Festival są aktywni jednocześnie."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "pl_PL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Odrodzenie UK acid jazz w 2026 roku — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival i groove-led jazz."
+item_description: "Odrodzenie UK acid jazz w 2026 roku: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival i groove-led jazz."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Odrodzenie UK acid jazz w 2026 roku — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival i groove-led jazz."
+twitter_description: "Odrodzenie UK acid jazz w 2026 roku: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival i groove-led jazz."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Odrodzenie UK acid jazz w 2026 roku to nie nostalgia — to żywy ekosystem, w którym Acid Jazz Records, artyści pierwszej fali, festiwale jazz-funk i młodsi muzycy zorientowani na groove działają jednocześnie.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Odrodzenie UK acid jazz w 2026 roku to nie nostalgia: to żywy ekosystem, w którym Acid Jazz Records, artyści pierwszej fali, festiwale jazz-funk i młodsi muzycy zorientowani na groove działają jednocześnie.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Wytwórnia.</strong> Kompilacja Acid Jazz Records z 2026 roku na Bandcampie zawiera utwory Matta Berry’ego, Kevina Fingiera, The Brand New Heavies, Billy’ego Valentine’a i Mama Terra.</li>
@@ -100,14 +100,14 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Odrodzenie UK acid jazz w 2026 roku nie jest muzealnym eksponatem nostalgii. To żywy ekosystem, w którym artyści z pierwszej fali, niezależne wytwórnie, festiwale jazz-funk, kultura organów Hammonda, wokaliści soul jazz, kolekcjonerzy winyli i młodsi brytyjscy muzycy jazzowi znów koncentrują się wokół groove. Kompilacja Acid Jazz Records z 2026 roku na Bandcampie obejmuje Matta Berry’ego, Kevina Fingiera, The Brand New Heavies, Billy’ego Valentine’a i Mama Terra — wyraźny sygnał, że wytwórnia wciąż buduje pomost między pamięcią katalogu a współczesnym gustem ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
+Odrodzenie UK acid jazz w 2026 roku nie jest muzealnym eksponatem nostalgii. To żywy ekosystem, w którym artyści z pierwszej fali, niezależne wytwórnie, festiwale jazz-funk, kultura organów Hammonda, wokaliści soul jazz, kolekcjonerzy winyli i młodsi brytyjscy muzycy jazzowi znów koncentrują się wokół groove. Kompilacja Acid Jazz Records z 2026 roku na Bandcampie obejmuje Matta Berry’ego, Kevina Fingiera, The Brand New Heavies, Billy’ego Valentine’a i Mama Terra: wyraźny sygnał, że wytwórnia wciąż buduje pomost między pamięcią katalogu a współczesnym gustem ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
 
 ---
 
 > **Podsumowanie / Najważniejsze wnioski**
 >
 > - **Acid Jazz Records pozostaje aktywną kulturową kotwicą.** Jej kompilacja z 2026 roku zawiera utwory Matta Berry’ego, Kevina Fingiera, The Brand New Heavies, Billy’ego Valentine’a i Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
-> - **Bangs & Talbot przywracają oryginalny język wytwórni na rynek wydawniczy.** Presto Music odnotowuje *Smokin’ Aces* Bangs & Talbot jako wydawnictwo Acid Jazz z 23 stycznia 2026 roku, ponownie łączące pioniera acid jazz Chrisa Bangsa i klawiszowca Micka Talbota z groove, funkiem, soulem i globalnymi brzmieniami fuzji ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+> - **Bangs & Talbot przywracają oryginalny język wytwórni na rynek wydawniczy.** Presto Music odnotowuje *Smokin’ Aces* Bangs & Talbot jako wydawnictwo Acid Jazz z 23 stycznia 2026 roku, ponownie łączące pioniera acid jazz Chrisa Bangsa i klawiszowca Micka Talbota z groove, funkiem, soulem i globalnymi brzmieniami fuzji ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 > - **The Brand New Heavies i Galliano powracają przed brytyjską publiczność.** The Glasshouse zapowiada The Brand New Heavies z gościnnym udziałem Galliano w Sage One 18 marca 2026 roku ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies at The Glasshouse")).
 > - **The James Taylor Quartet pozostaje żywym punktem odniesienia dla dźwięku organów Hammonda.** Songkick wymienia JTQ w Ronnie Scott’s 30 maja 2026 roku i opisuje zespół jako centralną postać funky acid jazz oraz renesansu Hammonda B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet at Ronnie Scott’s")).
 > - **Programowanie festiwalowe utrzymuje jazz-funk i soul w przestrzeni publicznej.** Mostly Jazz Funk & Soul Festival odbywa się 10–12 lipca 2026 roku w Moseley Park, z artystami takimi jak Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls i Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -127,11 +127,11 @@ Odrodzenie nie jest więc prostym powrotem. To reaktywacja metody: traktować ja
 
 Kompilacja Acid Jazz Records z 2026 roku na Bandcampie, *Totally Wired... A New Collection From Acid Jazz*, obejmuje artystów z całego współczesnego spektrum wytwórni: Matta Berry’ego, Kevina Fingiera, The Brand New Heavies, Billy’ego Valentine’a i Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")). Już sam tytuł niesie historyczny sygnał wytwórni: *Totally Wired* jest częścią słownika acid jazz.
 
-Rola wytwórni nie jest jedynie archiwalna. Zapewnia ciągłość między pierwszą falą a teraźniejszością — nowym słuchaczom daje mapę dźwięku, a starszym dowód, że katalog wciąż oddycha.
+Rola wytwórni nie jest jedynie archiwalna. Zapewnia ciągłość między pierwszą falą a teraźniejszością: nowym słuchaczom daje mapę dźwięku, a starszym dowód, że katalog wciąż oddycha.
 
 ### 2. Bangs & Talbot Uzasadniają Znaczenie Studia
 
-Presto Music wyróżnia *Smokin’ Aces* Bangs & Talbot jako wydawnictwo Acid Jazz z 23 stycznia 2026 roku, opisując je jako ponowne spotkanie Chrisa Bangsa i Micka Talbota z groove, funkiem, soulem i kolorami fuzji z Europy, Afryki, Azji i obu Ameryk ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Presto Music wyróżnia *Smokin’ Aces* Bangs & Talbot jako wydawnictwo Acid Jazz z 23 stycznia 2026 roku, opisując je jako ponowne spotkanie Chrisa Bangsa i Micka Talbota z groove, funkiem, soulem i kolorami fuzji z Europy, Afryki, Azji i obu Ameryk ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 To istotne, bo odrodzenie acid jazz potrzebuje nowych artefaktów studyjnych, nie tylko jubileuszowych tras. Takie wydawnictwo jak *Smokin’ Aces* mówi słuchaczom, że dźwięk można skomponować, zaaranżować, nagrać i skuratorować już dziś.
 
@@ -163,11 +163,11 @@ Język organów Hammonda JTQ pozostaje jednym z najbardziej natychmiast rozpozna
 
 ### Bangs & Talbot
 
-Chris Bangs i Mick Talbot wnoszą głęboki rodowód. *Smokin’ Aces* jest ważny, bo przedstawia acid jazz jako język kompozytorski i produkcyjny, wciąż zdolny wchłaniać wpływy międzynarodowe ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases — 2nd January 2026")).
+Chris Bangs i Mick Talbot wnoszą głęboki rodowód. *Smokin’ Aces* jest ważny, bo przedstawia acid jazz jako język kompozytorski i produkcyjny, wciąż zdolny wchłaniać wpływy międzynarodowe ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases: 2nd January 2026")).
 
 ### Mama Terra i Nowa Orbita Wytwórni
 
-Obecność Mama Terra na kompilacji Acid Jazz Records jest użytecznym sygnałem — kieruje słuchaczy ku młodszej, sąsiadującej z jazz-soulem orbicie wytwórni, a nie wyłącznie ku repertuarowi dziedzictwa ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
+Obecność Mama Terra na kompilacji Acid Jazz Records jest użytecznym sygnałem: kieruje słuchaczy ku młodszej, sąsiadującej z jazz-soulem orbicie wytwórni, a nie wyłącznie ku repertuarowi dziedzictwa ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... A New Collection From Acid Jazz")).
 
 ## Przewodnik po Płytach i Koncertach 2026
 
@@ -195,7 +195,7 @@ Szansa tkwi w programowaniu ponad pokoleniami. Łączyć artystów z pierwszej f
 
 ### Kolekcjonerzy i Krytycy
 
-Sposobność pisarska polega na łączeniu płyt, klubów, wytwórni i sal koncertowych. Acid jazz nigdy nie był tylko dźwiękiem — był siecią gustu. Wersja z 2026 roku zasługuje na takie samo potraktowanie.
+Sposobność pisarska polega na łączeniu płyt, klubów, wytwórni i sal koncertowych. Acid jazz nigdy nie był tylko dźwiękiem: był siecią gustu. Wersja z 2026 roku zasługuje na takie samo potraktowanie.
 
 ## Podsumowanie
 
@@ -211,7 +211,7 @@ Tak, ale trafniejszym słowem jest odrodzenie. Dowodami są: aktywność wytwór
 
 **Od której płyty z 2026 roku należy zacząć?**
 
-*Smokin’ Aces* Bangs & Talbot to najwyraźniejszy punkt wejścia w acid jazz 2026 roku — wydany na Acid Jazz, łączy Chrisa Bangsa i Micka Talbota ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases")).
+*Smokin’ Aces* Bangs & Talbot to najwyraźniejszy punkt wejścia w acid jazz 2026 roku: wydany na Acid Jazz, łączy Chrisa Bangsa i Micka Talbota ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases")).
 
 **Które koncerty są najważniejsze?**
 
@@ -224,7 +224,7 @@ Spoiwem jest groove, nie ścisłe etykiety gatunkowe. Festiwale takie jak Mostly
 ## Bibliografia
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Upcoming Jazz Releases").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott’s Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ at Ronnie Scott’s").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

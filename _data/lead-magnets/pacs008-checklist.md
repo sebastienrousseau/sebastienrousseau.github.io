@@ -16,7 +16,7 @@ date: "May 2026"
 On **22 November 2026**, SWIFT's CBPR+ usage guidelines move pacs.008
 into a **structured-address-mandatory** regime for the cross-border
 payments corridor. Messages that still rely on `AdrLine` free-text
-fallback will be **rejected at the network layer** — not warned about,
+fallback will be **rejected at the network layer**: not warned about,
 not best-effort downgraded. Counterparty banks that haven't updated
 their pacs.008 generator by cutover stop being able to instruct
 correspondent payments.
@@ -24,14 +24,14 @@ correspondent payments.
 The migration is not technically difficult. It is operationally
 fiddly. The data lives in legacy customer-master systems that have
 modelled "address" as one free-text blob for thirty years. Pulling
-TwnNm, PostCode, Ctry, BldgNb, StrtNm out of that blob — reliably,
-with a fallback path for ambiguous records — is the work.
+TwnNm, PostCode, Ctry, BldgNb, StrtNm out of that blob: reliably,
+with a fallback path for ambiguous records: is the work.
 
 This checklist is what I'd hand a migration squad on day one.
 
 ---
 
-## Section A — Inventory (do these first)
+## Section A: Inventory (do these first)
 
 **1. Pull last 90 days of outbound pacs.008.**
 Sample by corridor, by amount band, by counterparty class.
@@ -54,15 +54,15 @@ batch processor, mainframe payments hub). Identify them all.
 Document, source system by source system, which field in the
 customer-master maps to TwnNm, PostCode, Ctry, BldgNb, StrtNm,
 Dept, SubDept, CtrySubDvsn. Where a mapping doesn't exist, flag
-that record class — it's the long-tail you'll spend Q3 on.
+that record class: it's the long-tail you'll spend Q3 on.
 
 ---
 
-## Section B — Mapping rules
+## Section B: Mapping rules
 
 **5. Decide your AdrLine fallback policy.**
-CBPR+ permits a *hybrid* model — structured fields + a single
-`AdrLine` for residue — until November 2026. Decide whether you
+CBPR+ permits a *hybrid* model: structured fields + a single
+`AdrLine` for residue: until November 2026. Decide whether you
 emit structured-only from day one (cleaner, slightly higher
 parse-failure rate) or hybrid until cutover (safer, more
 post-migration cleanup later).
@@ -82,17 +82,17 @@ canonicalisation table once.
 
 **8. Truncation policy.**
 `TwnNm` is capped at 35 characters. `StrtNm` is capped at 70.
-Decide what happens when a real-world value exceeds the cap —
+Decide what happens when a real-world value exceeds the cap:
 truncate, shift overflow to `AdrLine`, or reject upstream. Write
 the policy down before engineering picks one.
 
 ---
 
-## Section C — Generator updates
+## Section C: Generator updates
 
 **9. Patch the pacs.008 templating layer.**
 Whatever produces your outbound pacs.008 XML (Volante, IBM
-Sterling, in-house Java/.NET, mainframe Cobol) — find the
+Sterling, in-house Java/.NET, mainframe Cobol): find the
 template that emits `PstlAdr` and add the structured-field
 branches. Every existing message path must call through it.
 
@@ -109,18 +109,18 @@ it green. The XSD is the only contract that matters at cutover.
 
 **12. Schedule generator deployment to all sending channels.**
 Corporate portal, host-to-host, file-driven, treasury workstation,
-correspondent gateway — every channel that emits pacs.008 needs
+correspondent gateway: every channel that emits pacs.008 needs
 the patched generator. Sequence the rollouts to keep the legacy
 path alive on at least one channel until you have field
 confirmation the new one is working.
 
 ---
 
-## Section D — Receiver fallback
+## Section D: Receiver fallback
 
 **13. Keep your inbound parser hybrid-tolerant until 2027.**
 Even after November 2026, you will receive pacs.008 from
-counterparties that haven't migrated — non-CBPR+ corridors,
+counterparties that haven't migrated: non-CBPR+ corridors,
 domestic schemes, slow movers. Your receiver pipeline must
 continue to parse `AdrLine`-only messages cleanly through 2027
 at least. Don't strip that code yet.
@@ -139,11 +139,11 @@ your remaining counterparty risk register.
 
 ---
 
-## Section E — End-to-end test harness
+## Section E: End-to-end test harness
 
 **16. Build a corridor-by-corridor test matrix.**
 SWIFT cross-border, SEPA SCT Inst, CHAPS RTGS, T2/T2S, FedNow,
-domestic ACH ISO 20022 corridors — each has slightly different
+domestic ACH ISO 20022 corridors: each has slightly different
 usage guidelines. One test case per (corridor × address-class)
 cell of the matrix. The matrix is your acceptance gate.
 
@@ -162,7 +162,7 @@ customer-master.
 
 ---
 
-## Section F — Cutover signalling
+## Section F: Cutover signalling
 
 **19. Coordinate with your scheme manager.**
 SWIFT publishes activation windows per CBPR+ phase. Confirm
@@ -187,7 +187,7 @@ cutover, not after.
 
 ---
 
-## Section G — Post-cutover
+## Section G: Post-cutover
 
 **22. KPI reporting, weekly, for at least six weeks.**
 Bytes-on-the-wire ratio of structured to unstructured per
@@ -217,9 +217,9 @@ The migration is a project, not a deploy. Treat it like one.
 SWIFT CBPR+ usage guidelines, and the RedCompass 308-bank
 ISO 20022 readiness survey. Errors are mine.*
 
-*If your bank is behind, [get in touch](https://sebastienrousseau.com/contact/) — I do selective ISO 20022
+*If your bank is behind, [get in touch](https://sebastienrousseau.com/contact/): I do selective ISO 20022
 transformation consulting and can typically shorten a residual
 programme by 4-6 weeks with the right intervention point.*
 
-*Sebastien Rousseau — May 2026*
+*Sebastien Rousseau · May 2026*
 *https://sebastienrousseau.com*

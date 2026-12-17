@@ -5,7 +5,7 @@
 
 The corpus had a median of 2 unique internal links per article inside
 <main>, 65 % of articles below three, and zero contextual in-prose links on
-the pages sampled — while averaging 8 outbound links each.
+the pages sampled: while averaging 8 outbound links each.
 """
 
 from __future__ import annotations
@@ -443,7 +443,7 @@ def test_cluster_block_skips_locale_pages() -> None:
 #
 # The linker is English-only for *contextual* links: locale prose is a
 # translation, so the English alias vocabulary does not appear in it. But the
-# cluster block is just links, and it was skipping locales too — leaving 3,536
+# cluster block is just links, and it was skipping locales too: leaving 3,536
 # of 3,640 dated pages (97.1 %) with no internal links at all, while the
 # English median read 16. Relevance is still ranked on the English tag graph;
 # only the presentation is localised.

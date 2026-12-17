@@ -1,7 +1,7 @@
 ---
 title: "क्वांटम कुंजी-वितरण: बैंकिंग-सुरक्षा में क्रांति"
 subtitle: "BB84 से लेकर वास्तविक उत्पादन-तंत्रों तक"
-description: "क्वांटम कुंजी-वितरण (QKD) कैसे बैंकिंग-सुरक्षा को नई परिभाषा देता है — BB84 से उत्पादन-तंत्रों तक।"
+description: "क्वांटम कुंजी-वितरण (QKD) कैसे बैंकिंग-सुरक्षा को नई परिभाषा देता है: BB84 से उत्पादन-तंत्रों तक।"
 date: "December 11, 2023"
 language: "hi-IN"
 locale: "hi_IN"
@@ -12,7 +12,7 @@ keywords: "QKD, क्वांटम कुंजी-वितरण, BB84, क
 
 ![HSBC From the Docks][00].class=\"img-fluid clearfix fade-in\"
 
-> **TL;DR.** क्वांटम कुंजी-वितरण (QKD) कैसे बैंकिंग-सुरक्षा को नई परिभाषा देता है — BB84 से उत्पादन-तंत्रों तक। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** क्वांटम कुंजी-वितरण (QKD) कैसे बैंकिंग-सुरक्षा को नई परिभाषा देता है, BB84 से उत्पादन-तंत्रों तक। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >
@@ -23,7 +23,7 @@ keywords: "QKD, क्वांटम कुंजी-वितरण, BB84, क
 > - दीर्घकालिक रुझान निष्कर्ष में सारांशित हैं।
 
 
-La industria बैंकिंग और वित्तीय atraviesa एक रूपांतरण क्रांतिकारी में सुरक्षा का डेटा, impulsada द्वारा वह emergencia का वह distribución क्वांटम का कुंजियाँ (QKD — Quantum Key Distribution). Esta नवाचार क्रांतिकारी, fundada में वे principios का वह mecánica क्वांटम, प्रदान करता है एक सुरक्षा बिना parangón के लिए वह transmisión का डेटा, lo जो वह convierte में एक game-changer के लिए वह sector.
+La industria बैंकिंग और वित्तीय atraviesa एक रूपांतरण क्रांतिकारी में सुरक्षा का डेटा, impulsada द्वारा वह emergencia का वह distribución क्वांटम का कुंजियाँ (QKD: Quantum Key Distribution). Esta नवाचार क्रांतिकारी, fundada में वे principios का वह mecánica क्वांटम, प्रदान करता है एक सुरक्षा बिना parangón के लिए वह transmisión का डेटा, lo जो वह convierte में एक game-changer के लिए वह sector.
 
 A medida जो वे समाधान digitales se generalizan में वह sector वित्तीय, हैं esenciales medidas का सुरक्षा robustas के लिए proteger वे डेटा sensibles के पहुँच नहीं autorizado और वह manipulación. Los métodos का cifrado tradicionales ya नहीं bastan, pues वह advenimiento का वे क्वांटम कंप्यूटर amenaza के साथ volverlos obsoletos.
 

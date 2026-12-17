@@ -5,7 +5,7 @@
 """Backfill a ``permalink:`` front-matter field into any post that lacks
 one, at build time, inside the temporary build directory.
 
-Why: ssg >= 0.0.45 tightened RSS validation — every post that emits a
+Why: ssg >= 0.0.45 tightened RSS validation: every post that emits a
 feed must carry a channel ``<link>``, which ssg derives from the post's
 ``permalink``. The archive's older locale posts (2018–2024) predate the
 permalink convention and carry only minimal front matter, so a 0.0.46

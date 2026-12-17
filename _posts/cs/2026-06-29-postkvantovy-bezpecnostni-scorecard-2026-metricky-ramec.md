@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstraktní digitální zasedací stůl rozpouštějící se do kvantových mřížek — vizualizace strategického řízení nutného k migraci jádra bankovní infrastruktury na FIPS 203 a 204"
+banner_alt: "Abstraktní digitální zasedací stůl rozpouštějící se do kvantových mřížek: vizualizace strategického řízení nutného k migraci jádra bankovní infrastruktury na FIPS 203 a 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -106,7 +106,7 @@ Regulátoři dnes očekávají, že banky první třídy postoupí dál než k p
 
 Následující metriky poskytují standardizovaný rámec, podle něhož mohou představenstva vyhodnocovat kvantovou připravenost a kryptografické zdraví v rámci celého korporátního a investičního bankovnictví (CIB).
 
-### Tabulka 1: PQC scorecard — metriky a tolerance
+### Tabulka 1: PQC scorecard, metriky a tolerance
 
 | Metrika | Matematický vzorec | Tolerance schválené představenstvem | Riziko při překročení tolerance |
 | ---- | ---- | ---- | ---- |
@@ -161,11 +161,11 @@ graph TD
 
 ## Závěr
 
-Kryptografický majetek banky první třídy už není záležitostí CISO. Je to fiduciární infrastruktura. NIST FIPS 203 a 204 stanovují algoritmy; článek 5 DORA vymezuje plochu odpovědnosti; SM&CR ji připíná na konkrétního vedoucího pracovníka. Výše uvedený scorecard — úplnost inventáře, expozice HNDL, pokrok migrace, krypto-agilita — dává představenstvu čtyři čísla, která potřebuje k řízení tohoto majetku, aniž by muselo číst kryptografický kód.
+Kryptografický majetek banky první třídy už není záležitostí CISO. Je to fiduciární infrastruktura. NIST FIPS 203 a 204 stanovují algoritmy; článek 5 DORA vymezuje plochu odpovědnosti; SM&CR ji připíná na konkrétního vedoucího pracovníka. Výše uvedený scorecard (úplnost inventáře, expozice HNDL, pokrok migrace, krypto-agilita) dává představenstvu čtyři čísla, která potřebuje k řízení tohoto majetku, aniž by muselo číst kryptografický kód.
 
 Číslem, na kterém záleží nejvíc, je expozice HNDL. Každý záznam zašifrovaný zastaralým algoritmem, který dnes leží v archivu velkoobchodních plateb, bude čitelný v den, kdy bude dodán první kryptograficky relevantní kvantový počítač. Odpočet je tichý a asymetrický: obránci mohou jednat pouze s daty, která drží, protivníci mohou jednat s daty, která už exfiltrovali před lety. Třicetiletá korporátní dluhopisová smlouva zašifrovaná RSA-2048 v roce 2024 je smlouva, která ztratí záruku důvěrnosti v den, kdy CRQC zahájí provoz.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) a jeho protějšky mění tuto úlohu z víceletého přepisu platformy na konfigurační změnu. Úkolem představenstva není psát kód. Úkolem představenstva je požadovat, aby Crypto-Agility Readiness Index — podíl jádrových aplikací za abstrahovaným kryptografickým rozhraním — překročil 85 % do dvanácti měsíců, a číst čtvrtletní scorecard.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) a jeho protějšky mění tuto úlohu z víceletého přepisu platformy na konfigurační změnu. Úkolem představenstva není psát kód. Úkolem představenstva je požadovat, aby Crypto-Agility Readiness Index, podíl jádrových aplikací za abstrahovaným kryptografickým rozhraním, překročil 85 % do dvanácti měsíců, a číst čtvrtletní scorecard.
 
 <aside class="author-card" aria-label="O autorovi"><img alt="Portrét Sebastiena Rousseaua" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior bankovní technolog píšící o aplikované AI, migraci na ISO 20022, postkvantové kryptografii pro finanční služby a o strukturální proměně velkoobchodních plateb.</span><span class="author-credentials">Více než 20 let zkušeností ve společnostech HSBC Commercial & Investment Bank, PayPal, Barclays a Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Naposledy revidováno <time datetime="2026-06-29">2026-06-29</time>.</p>

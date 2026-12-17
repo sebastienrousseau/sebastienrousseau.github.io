@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoinuri 2026, depozite tokenizate, depozite bancare, GENIUS Act, JPM Coin, tokenuri de depozit, rezerve stablecoin, finanțare bancară, bani digitali"
 language: "ro"
-excerpt: "Stablecoinurile și depozitele tokenizate converg pe decontare programabilă, dar diverg pe bilanț, drept, lichiditate și modele de încredere. Întrebarea strategică pentru bănci în 2026 este disciplina de proiectare — ce model de bani susține ce flux client — și cum se apără franciza depozitelor, rolul de decontare și marca reglementată în fața emitenților privați."
+excerpt: "Stablecoinurile și depozitele tokenizate converg pe decontare programabilă, dar diverg pe bilanț, drept, lichiditate și modele de încredere. Întrebarea strategică pentru bănci în 2026 este disciplina de proiectare, ce model de bani susține ce flux client, și cum se apără franciza depozitelor, rolul de decontare și marca reglementată în fața emitenților privați."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "ro_RO"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Strategia 2026 stablecoinuri versus depozite tokenizate — finanțare bancară, efecte de rezervă, tokenuri de depozit, decontare programabilă și ce trebuie să apere băncile."
+item_description: "Strategia 2026 stablecoinuri versus depozite tokenizate: finanțare bancară, efecte de rezervă, tokenuri de depozit, decontare programabilă și ce trebuie să apere băncile."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Strategia 2026 stablecoinuri versus depozite tokenizate — finanțare bancară, efecte de rezervă, tokenuri de depozit, decontare programabilă și ce trebuie să apere băncile."
+twitter_description: "Strategia 2026 stablecoinuri versus depozite tokenizate: finanțare bancară, efecte de rezervă, tokenuri de depozit, decontare programabilă și ce trebuie să apere băncile."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Stablecoinurile și depozitele tokenizate oferă amândouă decontare programabilă în 2026, însă stau pe bilanțuri diferite, presupun creanțe juridice diferite, profile de lichiditate diferite și modele de încredere diferite. Băncile se află într-un punct de cotitură în care franciza depozitelor, rolul de decontare și marca reglementată sunt simultan sub presiune din partea emitenților privați și a alternativelor binecuvântate de reglementator. Poziția defendabilă nu este „construiește una și ignor-o pe cealaltă”, ci disciplina de proiectare: o arhitectură clară a modelului de bani care precizează ce tip de token susține ce flux client, ce controale rulează la viteza fluxului și ce dovezi se produc înainte ca reglementatorii să le ceară.</p>
 <p class="post-lead-heading"><strong>Concluzii-cheie</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Cele două active nu reprezintă același tip de bani.</strong> Stablecoinurile sunt datorii ale emitentului susținute de rezerve; depozitele tokenizate sunt datorii directe de bancă comercială — creanțe diferite, perimetre de reglementare diferite, moduri de eșec diferite.</li>
-  <li><strong>Modelul defendabil este hibrid prin proiectare.</strong> Băncile au nevoie de amândouă — stablecoinurile pentru interoperabilitate externă și acoperire 24×7, depozitele tokenizate pentru a menține franciza depozitelor în bilanț și lichiditatea intraday programabilă.</li>
-  <li><strong>Modelul de control trebuie să fie în timp real.</strong> Deciziile AML, de sancțiuni, de lichiditate, de decontare și de risc operațional trebuie să ruleze la viteza banilor programabili — nu retrospectiv, pe fișiere batch.</li>
+  <li><strong>Cele două active nu reprezintă același tip de bani.</strong> Stablecoinurile sunt datorii ale emitentului susținute de rezerve; depozitele tokenizate sunt datorii directe de bancă comercială: creanțe diferite, perimetre de reglementare diferite, moduri de eșec diferite.</li>
+  <li><strong>Modelul defendabil este hibrid prin proiectare.</strong> Băncile au nevoie de amândouă: stablecoinurile pentru interoperabilitate externă și acoperire 24×7, depozitele tokenizate pentru a menține franciza depozitelor în bilanț și lichiditatea intraday programabilă.</li>
+  <li><strong>Modelul de control trebuie să fie în timp real.</strong> Deciziile AML, de sancțiuni, de lichiditate, de decontare și de risc operațional trebuie să ruleze la viteza banilor programabili: nu retrospectiv, pe fișiere batch.</li>
   <li><strong>Calitatea datelor devine avantaj comercial.</strong> Contextul structurat al tranzacției, semnalele de identitate, jurnalele de audit și îmbogățirea ISO 20022 sunt substratul pentru care corporațiile vor plăti o primă.</li>
-  <li><strong>Fragmentarea este inamicul.</strong> Pilot izolat pentru fiecare tip de monedă / reglementator / piață creează următorul deceniu de risc operațional — câștigă doar un singur strat de orchestrare cu economie măsurabilă.</li>
+  <li><strong>Fragmentarea este inamicul.</strong> Pilot izolat pentru fiecare tip de monedă / reglementator / piață creează următorul deceniu de risc operațional: câștigă doar un singur strat de orchestrare cu economie măsurabilă.</li>
 </ul>
 </aside>
 <!-- lead-end -->

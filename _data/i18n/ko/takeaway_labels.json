@@ -1,5 +1,5 @@
 {
-  "_comment": "Korean takeaway-aside labels — DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
+  "_comment": "Korean takeaway-aside labels: DRAFT pending native review. Key set MUST stay in sync with _data/i18n/en/takeaway_labels.json; CI gate test_i18n_takeaway_labels.py enforces parity.",
   "Idea": "아이디어",
   "Impact": "영향",
   "Incentives": "인센티브",

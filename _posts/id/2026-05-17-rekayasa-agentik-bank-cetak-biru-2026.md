@@ -122,31 +122,31 @@ Berdampingan dengan AI Act:
 | Suitable for banking? | No, for production | Yes, with governance | Yes, with mature governance |
 | Capability ceiling | Bounded by single-shot prompting | Bounded by spec quality | Bounded by orchestration quality |
 
-*Sumber: Sintesis komentar Karpathy (2026), [analisis Augment Code SDD ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"), [analisis CGI Spec-Driven Development ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development — CGI"), dan literatur akademik tentang vulnerability rate code-generation LLM (Pearce et al., Yan et al., Fu et al., 2023-2025).*
+*Sumber: Sintesis komentar Karpathy (2026), [analisis Augment Code SDD ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"), [analisis CGI Spec-Driven Development ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development: CGI"), dan literatur akademik tentang vulnerability rate code-generation LLM (Pearce et al., Yan et al., Fu et al., 2023-2025).*
 
 ## Membangun Bank Agentik: Tampilan Arsitektur
 
 Posisi strategis di balik workflow ini perlu dimiliki eksplisit oleh C-suite. Agentic engineering dalam perbankan bukan inisiatif produktivitas developer. Ia kapabilitas institusional yang menyentuh customer journeys end-to-end, seluruh transaction lifecycle, serta substrat kriptografis dan audit yang mendasari keduanya. Empat layer kapabilitas ini layak mendapat perhatian eksekutif langsung:
 
-> **Layer 4 — Agent Control Plane**
+> **Layer 4: Agent Control Plane**
 > Governance, audit, kill switches, behavioural anomaly detection, human override. Konfigurasi oversight HITL dan HOTL per kelas agent.
 >
-> **Layer 3 — Agentic Workflows**
+> **Layer 3: Agentic Workflows**
 > Customer journeys, internal operations, development pipeline. Spec-driven secara default untuk alur high-risk.
 >
-> **Layer 2 — Data & Model Layer**
+> **Layer 2: Data & Model Layer**
 > AIBOM (AI Bill of Materials), model registry, retrieval substrate, prompt-template version control, fine-tune lineage.
 >
-> **Layer 1 — Quantum-Safe Foundation**
+> **Layer 1: Quantum-Safe Foundation**
 > ML-KEM, ML-DSA, hybrid PKI, crypto-agility. Substrat tempat klaim integrity semua layer lebih tinggi bergantung.
 
-**Layer 1 — Quantum-Safe Foundation.** Setiap layer di atas mengasumsikan integritas substrat kriptografis. Dengan roadmap G7, rencana tiga fase NCSC, dan BIS Project Leap semuanya tersedia publik, ini bukan lagi concern niche. Agentic systems yang audit trail-nya ditandatangani dengan ECDSA klasik, atau key-establishment-nya bergantung pada RSA atau ECDH, akan melihat klaim integrity-nya kedaluwarsa bersama kriptografinya.
+**Layer 1: Quantum-Safe Foundation.** Setiap layer di atas mengasumsikan integritas substrat kriptografis. Dengan roadmap G7, rencana tiga fase NCSC, dan BIS Project Leap semuanya tersedia publik, ini bukan lagi concern niche. Agentic systems yang audit trail-nya ditandatangani dengan ECDSA klasik, atau key-establishment-nya bergantung pada RSA atau ECDH, akan melihat klaim integrity-nya kedaluwarsa bersama kriptografinya.
 
-**Layer 2 — Data and Model Layer.** Di sinilah AI Bill of Materials (AIBOM) hidup. Analog dengan Cryptographic Bill of Materials dalam perencanaan migrasi post-quantum, AIBOM adalah inventaris setiap model, dataset, prompt template, retrieval index, fine-tune, dan third-party AI dependency yang dioperasikan institusi. Ini artefak yang secara efektif diminta EU AI Act Article 49, inventaris yang kini diminta pemeriksaan SR 11-7, dan fondasi governance yang kredibel.
+**Layer 2: Data and Model Layer.** Di sinilah AI Bill of Materials (AIBOM) hidup. Analog dengan Cryptographic Bill of Materials dalam perencanaan migrasi post-quantum, AIBOM adalah inventaris setiap model, dataset, prompt template, retrieval index, fine-tune, dan third-party AI dependency yang dioperasikan institusi. Ini artefak yang secara efektif diminta EU AI Act Article 49, inventaris yang kini diminta pemeriksaan SR 11-7, dan fondasi governance yang kredibel.
 
-**Layer 3 — Agentic Workflows.** Inilah layer yang saat ini dibangun kebanyakan institusi, sering tanpa perhatian cukup pada layer 1, 2, dan 4. Workflow berkisar dari internal, code generation, regulatory document drafting, customer-service triage, hingga customer-facing, relationship-manager copilots, onboarding, KYC orchestration, transaction monitoring, FX optimisation, hingga fully autonomous pada treasury operations dan beberapa fungsi trading/risk-management jika toleransi regulator memungkinkan. Disiplin strategisnya adalah memperlakukannya sebagai systems engineering, bukan application development.
+**Layer 3: Agentic Workflows.** Inilah layer yang saat ini dibangun kebanyakan institusi, sering tanpa perhatian cukup pada layer 1, 2, dan 4. Workflow berkisar dari internal, code generation, regulatory document drafting, customer-service triage, hingga customer-facing, relationship-manager copilots, onboarding, KYC orchestration, transaction monitoring, FX optimisation, hingga fully autonomous pada treasury operations dan beberapa fungsi trading/risk-management jika toleransi regulator memungkinkan. Disiplin strategisnya adalah memperlakukannya sebagai systems engineering, bukan application development.
 
-**Layer 4 — Agent Control Plane.** Inilah yang Deloitte [karakterisasi sebagai "agent control room" ⧉](https://neurons-lab.com/article/agentic-ai-in-financial-services-2026/ "Agentic AI in Financial Services: A Research Roundup for 2026"): real-time auditing, action logging, behavioural anomaly detection, kill switches, dan human override infrastructure yang mengelilingi setiap agent di produksi. Kerugian Step Finance bukan kegagalan AI secara teknis. Itu kegagalan control-plane: agents memiliki izin yang tidak seharusnya dimiliki, dan anomaly perilaku yang seharusnya memicu halt tidak muncul.
+**Layer 4: Agent Control Plane.** Inilah yang Deloitte [karakterisasi sebagai "agent control room" ⧉](https://neurons-lab.com/article/agentic-ai-in-financial-services-2026/ "Agentic AI in Financial Services: A Research Roundup for 2026"): real-time auditing, action logging, behavioural anomaly detection, kill switches, dan human override infrastructure yang mengelilingi setiap agent di produksi. Kerugian Step Finance bukan kegagalan AI secara teknis. Itu kegagalan control-plane: agents memiliki izin yang tidak seharusnya dimiliki, dan anomaly perilaku yang seharusnya memicu halt tidak muncul.
 
 Perbandingan relevan untuk C-suite bukan "apakah kita memakai AI lebih banyak dari kompetitor?" Melainkan apakah institusi memiliki keempat layer, atau satu layer lebih diam-diam didelegasikan ke vendor tanpa kemampuan kontraktual memenuhi dokumentasi Article 13 EU AI Act. Posisi terakhir terlihat baik-baik saja sampai regulator membuka pertanyaan.
 
@@ -200,17 +200,17 @@ Bagi engineer dan researcher yang membaca ini, disiplin kerja yang penting adala
 
 Bagi executive sponsor yang menjalankan program agentic-engineering antara sekarang dan tanggal enforcement EU AI Act, pekerjaan memadat menjadi urutan dua belas minggu. Rencana ini bukan exhaustive; ini minimum yang seharusnya diharapkan dewan dari program kredibel sebelum 2 August 2026.
 
-**Minggu 1-2 — Hasilkan AIBOM.** Bangun inventaris terpusat atas setiap AI system, model, dataset, prompt template, retrieval index, fine-tune, dan third-party AI dependency di produksi atau pengembangan. Petakan setiap entry ke klasifikasi EU AI Act Annex III. Deliverable-nya adalah single source of truth yang dapat ditanya CRO, CCO, CISO, dan CTO.
+**Minggu 1-2: Hasilkan AIBOM.** Bangun inventaris terpusat atas setiap AI system, model, dataset, prompt template, retrieval index, fine-tune, dan third-party AI dependency di produksi atau pengembangan. Petakan setiap entry ke klasifikasi EU AI Act Annex III. Deliverable-nya adalah single source of truth yang dapat ditanya CRO, CCO, CISO, dan CTO.
 
-**Minggu 3-4 — Klasifikasikan oversight model per sistem.** Untuk setiap high-risk dan consequential agent, dokumentasikan eksplisit apakah model oversight-nya HITL atau HOTL, rationale, escalation pathway, dan named human accountable di bawah SM&CR UK atau rezim nasional ekuivalen. Jika jawabannya belum jelas, default ke HITL sampai analisis selesai.
+**Minggu 3-4: Klasifikasikan oversight model per sistem.** Untuk setiap high-risk dan consequential agent, dokumentasikan eksplisit apakah model oversight-nya HITL atau HOTL, rationale, escalation pathway, dan named human accountable di bawah SM&CR UK atau rezim nasional ekuivalen. Jika jawabannya belum jelas, default ke HITL sampai analisis selesai.
 
-**Minggu 5-6 — Bangun atau perkeras Agent Control Plane.** Real-time action logging, behavioural anomaly detection, kill-switch, dan override pathways harus operasional pada setiap production agent. Jika control plane belum ada untuk sebuah sistem, sistem itu masuk restricted-deployment status sampai ada.
+**Minggu 5-6: Bangun atau perkeras Agent Control Plane.** Real-time action logging, behavioural anomaly detection, kill-switch, dan override pathways harus operasional pada setiap production agent. Jika control plane belum ada untuk sebuah sistem, sistem itu masuk restricted-deployment status sampai ada.
 
-**Minggu 7-8 — Review kontrak vendor.** Legal dan procurement menelusuri setiap kontrak AI vendor aktif untuk Article 13 documentation rights, model-change notification, incident reporting, audit rights, dan sub-processor disclosure. Output-nya daftar bertingkat: compliant, remediation required, replacement required. Keputusan replacement harus mulai sekarang agar punya peluang selesai tahun ini.
+**Minggu 7-8: Review kontrak vendor.** Legal dan procurement menelusuri setiap kontrak AI vendor aktif untuk Article 13 documentation rights, model-change notification, incident reporting, audit rights, dan sub-processor disclosure. Output-nya daftar bertingkat: compliant, remediation required, replacement required. Keputusan replacement harus mulai sekarang agar punya peluang selesai tahun ini.
 
-**Minggu 9-10 — Dry-run conformity assessment.** Untuk setiap high-risk system di bawah Annex III, selesaikan workflow conformity-assessment seolah notified body datang minggu berikutnya. Ini akan memunculkan gap yang terlihat minor di atas kertas tetapi berat secara operasional saat diperiksa.
+**Minggu 9-10: Dry-run conformity assessment.** Untuk setiap high-risk system di bawah Annex III, selesaikan workflow conformity-assessment seolah notified body datang minggu berikutnya. Ini akan memunculkan gap yang terlihat minor di atas kertas tetapi berat secara operasional saat diperiksa.
 
-**Minggu 11-12 — Pre-cutover validation dan board sign-off.** Review final atas AIBOM, klasifikasi HITL/HOTL, evidence control-plane, status remediasi vendor, dan output conformity-assessment. Named senior-manager accountability dikonfirmasi. Board minute posisi. Notifikasi regulator jika framework mengharuskan pre-notification.
+**Minggu 11-12: Pre-cutover validation dan board sign-off.** Review final atas AIBOM, klasifikasi HITL/HOTL, evidence control-plane, status remediasi vendor, dan output conformity-assessment. Named senior-manager accountability dikonfirmasi. Board minute posisi. Notifikasi regulator jika framework mengharuskan pre-notification.
 
 Institusi yang menyelesaikan urutan dua belas minggu ini belum menyelesaikan agentic engineering. Mereka telah menetapkan lantai yang dibutuhkan program kredibel. Institusi yang belum mulai saat artikel ini terbit bukan unik lalai; mereka mayoritas. Pertanyaan yang perlu dijawab setiap CCO, CRO, dan CTO dalam dua minggu berikutnya adalah apakah firm bertindak pada Mei atau panik pada Juli.
 
@@ -259,7 +259,7 @@ Tiga hal, berurutan. Pertama, hasilkan AI Bill of Materials, inventaris lengkap 
 - Sebastien Rousseau, (2026). [Quantum Thresholds Are Moving Again](https://sebastienrousseau.com/2026-04-11-quantum-thresholds-are-moving-again/index.html "Quantum Thresholds Are Moving Again").
 - Sebastien Rousseau, (2023). [CRYSTALS-Kyber: The Safeguarding Algorithm in a Quantum Age](https://sebastienrousseau.com/2023-11-19-crystals-kyber-the-safeguarding-algorithm-in-a-quantum-age/index.html "CRYSTALS-Kyber").
 - Mansurova, M. (2026). [From Vibe Coding to Spec-Driven Development ⧉](https://towardsdatascience.com/from-vibe-coding-to-spec-driven-development/ "From Vibe Coding to Spec-Driven Development"). Towards Data Science.
-- CGI, (2026). [Spec-driven development: From vibe coding to intent engineering ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development — CGI"). CGI.
+- CGI, (2026). [Spec-driven development: From vibe coding to intent engineering ⧉](https://www.cgi.com/en/blog/artificial-intelligence/spec-driven-development "Spec-driven development: CGI"). CGI.
 - Augment Code, (2026). [What Is Spec-Driven Development? A Complete Guide ⧉](https://www.augmentcode.com/guides/what-is-spec-driven-development "What Is Spec-Driven Development"). Augment Code.
 - Deloitte, (2026). [Managing the new wave of risks from AI agents in banking ⧉](https://www.deloitte.com/us/en/insights/industry/financial-services/agentic-ai-risks-banking.html "Managing the new wave of risks from AI agents in banking"). Deloitte Center for Financial Services.
 - Anthropic, (2025). [Detecting and countering misuse of AI: August 2025 ⧉](https://www.anthropic.com/news/detecting-countering-misuse-aug-2025 "Detecting and countering misuse of AI: August 2025"). Anthropic.

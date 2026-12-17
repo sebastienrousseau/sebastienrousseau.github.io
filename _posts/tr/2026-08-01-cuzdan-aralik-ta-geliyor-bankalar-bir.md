@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Cüzdan Aralık'ta Geliyor. Bankalar Bir Yıl Sonra Kabul Edecek.
 
-**On yıldır oturum açmanın sahibi bankalar oldu.** Kurum kimlik belgesini ihraç etti, kimlik doğrulamayı işletti, denetim izini tuttu ve "doğrulanmış" ifadesinin ne anlama geldiğine karar verdi. Avrupa Dijital Kimlik Tüzüğü bu düzeni, hiç doğrudan söylemeden sona erdiriyor. Her Üye Devletten Aralık 2026'ya kadar vatandaşlarına bir cüzdan sunmasını istiyor ve bankalardan — çıkarım yoluyla değil, sektör adıyla anılarak — Aralık 2027'ye kadar bu cüzdanı güçlü kullanıcı kimlik doğrulaması için kabul etmesini istiyor. Bu iki tarih arasında, kimlik belgesinin var olduğu, müşterilerin onu taşıdığı ve yükümlülüğün henüz ısırmadığı bir yıl duruyor. Çoğu kurum o yılı bir rahatlama payı sayıyor. Oysa inşa penceresi orası.
+**On yıldır oturum açmanın sahibi bankalar oldu.** Kurum kimlik belgesini ihraç etti, kimlik doğrulamayı işletti, denetim izini tuttu ve "doğrulanmış" ifadesinin ne anlama geldiğine karar verdi. Avrupa Dijital Kimlik Tüzüğü bu düzeni, hiç doğrudan söylemeden sona erdiriyor. Her Üye Devletten Aralık 2026'ya kadar vatandaşlarına bir cüzdan sunmasını istiyor ve bankalardan (çıkarım yoluyla değil, sektör adıyla anılarak) Aralık 2027'ye kadar bu cüzdanı güçlü kullanıcı kimlik doğrulaması için kabul etmesini istiyor. Bu iki tarih arasında, kimlik belgesinin var olduğu, müşterilerin onu taşıdığı ve yükümlülüğün henüz ısırmadığı bir yıl duruyor. Çoğu kurum o yılı bir rahatlama payı sayıyor. Oysa inşa penceresi orası.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 eIDAS'ı yeniden yazdı. İki tarih önemli: <strong>24 Aralık 2026</strong>'ya kadar her Üye Devlet en az bir European Digital Identity Wallet sağlamak zorunda ve <strong>24 Aralık 2027</strong>'ye kadar listelenen sektörlerdeki büyük ve orta ölçekli dayanan taraflar — bankacılık ve finansal hizmetler de aralarında — kullanıcı talep ettiğinde cüzdanı güçlü kullanıcı kimlik doğrulaması için kabul etmek zorunda. Bankanın rolü kimlik belgesi ihraç eden kurumdan kayıtlı dayanan tarafa dönüşüyor ve kayıt teknik değil hukuki bir önkoşul. Mühendislik sıradan. Yönetişim, sorumluluk ve kimlik ispatı sonuçları değil.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Regulation (EU) 2024/1183 eIDAS'ı yeniden yazdı. İki tarih önemli: <strong>24 Aralık 2026</strong>'ya kadar her Üye Devlet en az bir European Digital Identity Wallet sağlamak zorunda ve <strong>24 Aralık 2027</strong>'ye kadar listelenen sektörlerdeki büyük ve orta ölçekli dayanan taraflar, bankacılık ve finansal hizmetler de aralarında, kullanıcı talep ettiğinde cüzdanı güçlü kullanıcı kimlik doğrulaması için kabul etmek zorunda. Bankanın rolü kimlik belgesi ihraç eden kurumdan kayıtlı dayanan tarafa dönüşüyor ve kayıt teknik değil hukuki bir önkoşul. Mühendislik sıradan. Yönetişim, sorumluluk ve kimlik ispatı sonuçları değil.</p>
 <p class="post-lead-heading"><strong>Öne çıkanlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Kabul, kullanıcının şartlarıyla gerçekleşir.</strong> Yükümlülük kullanıcının gönüllü talebiyle tetikleniyor. Banka hangi müşterisinin cüzdan sunabileceğine karar veremez; yalnızca müşteri sunduğunda hazır olup olmadığına karar verir.</li>
@@ -106,7 +106,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 >
 > - **Bu, 2026 dosyasının çoğunun aksine, kesinleşmiş hukuk.** Regulation (EU) 2024/1183 yürürlükte. Tarihler üçlü müzakerede beklemiyor, metnin içinde sabit. Bu da onu güvenle planlanabilecek az sayıdaki programdan biri yapıyor.
 > - **Banka bir dayanan tarafa dönüşüyor.** Bu, kayıt yükümlülüğü iliştirilmiş, tanımlı bir hukuki rol. Bir bankanın kamusal bir kayıt kurumuna, müşterilerinden neyi istemeyi amaçladığını resmen beyan etmek zorunda olduğu ilk kimlik rejimi.
-> - **Kabul etmek, kimlik doğrulama stratejisi değildir.** Yükümlülük, kullanıcı bir cüzdan sunduğunda o sunumu kabul etmektir. Bankanın ortaya çıkan güvenceyle ne yapacağı — ve bunu kendi risk modeliyle nasıl bağdaştıracağı — bankaya bırakılmıştır.
+> - **Kabul etmek, kimlik doğrulama stratejisi değildir.** Yükümlülük, kullanıcı bir cüzdan sunduğunda o sunumu kabul etmektir. Bankanın ortaya çıkan güvenceyle ne yapacağı, ve bunu kendi risk modeliyle nasıl bağdaştıracağı, bankaya bırakılmıştır.
 > - **Zor kısım, kimlik belgesi doğrulandıktan sonra olanlardır.** Kriptografik olarak geçerli bir sunum, hamilin devletin söylediği kişi olduğunu söyler. Hesabı 2014'te açan kişi olup olmadığını söylemez.
 
 ## İki Tarih, Bir Boşluk
@@ -117,17 +117,17 @@ Regulation (EU) 2024/1183, özgün eIDAS Tüzüğü'nü, yani Regulation (EU) No
 
 Birincisi Üye Devletlere düşüyor. **24 Aralık 2026**'ya kadar her biri, vatandaşlarına ve yerleşiklerine en az bir European Digital Identity Wallet sunmak zorunda. Bu bir arz yükümlülüğü: cüzdanı devlet ya da onun görevlendirdiği bir taraf sağlıyor ve gerçek kişilerden ücret alınmıyor.
 
-İkincisi dayanan taraflara düşüyor. **24 Aralık 2027**'ye kadar, Article 5f uyarınca, kimlik tespiti için hukuken veya sözleşmeyle güçlü kullanıcı kimlik doğrulaması kullanmak zorunda olan ve listelenen sektörlerden birinde — bankacılık ve finansal hizmetler de bunların arasında — faaliyet gösteren büyük ve orta ölçekli dayanan taraflar, kullanıcı gönüllü olarak kullanmak istediğinde cüzdanı kabul etmek zorunda.
+İkincisi dayanan taraflara düşüyor. **24 Aralık 2027**'ye kadar, Article 5f uyarınca, kimlik tespiti için hukuken veya sözleşmeyle güçlü kullanıcı kimlik doğrulaması kullanmak zorunda olan ve listelenen sektörlerden birinde, bankacılık ve finansal hizmetler de bunların arasında, faaliyet gösteren büyük ve orta ölçekli dayanan taraflar, kullanıcı gönüllü olarak kullanmak istediğinde cüzdanı kabul etmek zorunda.
 
 Aralarında on iki ay var ve sıra önemli. Önce kimlik belgesi geliyor. Onu kabul etme yükümlülüğü bir yıl sonra geliyor.
 
-Gördüğüm program planlarının çoğu 2027 tarihine demir atıyor; bu, bir uyum son tarihinin makul bir okuması, gerçek riskin ise kötü bir okuması. Aralık 2026'dan itibaren bir bankanın müşterileri, bankanın henüz tüketemediği, devlet ihraçlı bir dijital kimlik belgesi taşıyabilecek. Tüketebilen rakipler bunu kullanacak — günlerle değil saniyelerle ölçülen müşteri kabul süreçleri ve belge yüklemeyi tümüyle atlayan yeniden kimlik doğrulama yolculukları için. Son tarih 2027. Rekabet riski 2026'da başlıyor.
+Gördüğüm program planlarının çoğu 2027 tarihine demir atıyor; bu, bir uyum son tarihinin makul bir okuması, gerçek riskin ise kötü bir okuması. Aralık 2026'dan itibaren bir bankanın müşterileri, bankanın henüz tüketemediği, devlet ihraçlı bir dijital kimlik belgesi taşıyabilecek. Tüketebilen rakipler bunu kullanacak: günlerle değil saniyelerle ölçülen müşteri kabul süreçleri ve belge yüklemeyi tümüyle atlayan yeniden kimlik doğrulama yolculukları için. Son tarih 2027. Rekabet riski 2026'da başlıyor.
 
 ## Dayanan Taraf Bir Hukuki Roldür, Entegrasyon Deseni Değil
 
 Teknik okumalarda en sık atlanan hüküm bu ve hazırlık süresi en uzun olan da bu.
 
-Article 5b uyarınca, European Digital Identity Wallet'lara dayanmayı amaçlayan bir taraf, yerleşik olduğu Üye Devlette kayıt olmak zorunda. Kayıt, bir geliştirici portalına üye olmak değildir. Kurumu tanımlar, yerleşim Üye Devletini ve kayıt numarasını tespit eder ve — kritik biçimde — dayanan tarafın talep edeceği öznitelikler dâhil olmak üzere amaçlanan kullanımı kapsar.
+Article 5b uyarınca, European Digital Identity Wallet'lara dayanmayı amaçlayan bir taraf, yerleşik olduğu Üye Devlette kayıt olmak zorunda. Kayıt, bir geliştirici portalına üye olmak değildir. Kurumu tanımlar, yerleşim Üye Devletini ve kayıt numarasını tespit eder ve, kritik biçimde, dayanan tarafın talep edeceği öznitelikler dâhil olmak üzere amaçlanan kullanımı kapsar.
 
 Bundan üç sonuç çıkıyor ve hiçbiri mühendislik sorunu değil.
 
@@ -135,7 +135,7 @@ Bundan üç sonuç çıkıyor ve hiçbiri mühendislik sorunu değil.
 
 **Ürün değişiklikleri bir kayıt bağımlılığı kazanıyor.** Kayıtlı kapsamın dışında bir özniteliğe ihtiyaç duyan yeni bir yolculuk, bir sprint maddesi değildir. İdari geri dönüş süresi her Üye Devlette ne çıkarsa çıksın, aynı gün değildir.
 
-**Çok yargı alanlı bankalar birden fazla yerde kayıt olur.** Birkaç Üye Devlette yerleşik bir kurum, birkaç kayıt kurumuyla muhatap olur. Cüzdan sınır ötesi çalışacak biçimde tasarlandı — bir Alman cüzdanı Fransız bir dayanan tarafla çalışır — ama kayıt yükümlülüğü yerleşime bağlanıyor ve bunun kaç ayrı görüşme demek olduğunu grup yapısı belirliyor.
+**Çok yargı alanlı bankalar birden fazla yerde kayıt olur.** Birkaç Üye Devlette yerleşik bir kurum, birkaç kayıt kurumuyla muhatap olur. Cüzdan sınır ötesi çalışacak biçimde tasarlandı, bir Alman cüzdanı Fransız bir dayanan tarafla çalışır, ama kayıt yükümlülüğü yerleşime bağlanıyor ve bunun kaç ayrı görüşme demek olduğunu grup yapısı belirliyor.
 
 ### Tablo 1: Bankanın öncesi ve sonrasındaki konumu
 
@@ -166,7 +166,7 @@ Bir cüzdan sunumu, bir öznitelik kümesinin güvenilir bir otorite tarafından
 
 Bu kişinin hesabı açan müşteri olduğunu söylemez.
 
-Müşteri kabul süreci için bu ayrım pek önemli değil — cüzdan ideale yakın ve şu anda bir belge taraması, canlılık kontrolü ve manuel inceleme gerektiren kimlik ispatı tek bir sunuma iniyor. Mevcut müşteri portföyü içinse fazlasıyla önemli. Devlet ihraçlı bir dijital kimliği, o zamandan beri süresi dolmuş bir pasaportla ve değişmiş olabilecek bir isim altında 2014'te açılmış bir hesaba bağlamak bir kayıt eşleştirme problemidir. Bu, açık finans ve müşteri verisi programlarının sürekli yeniden keşfettiği aynı varlık eşleştirme işidir ve gelen kimlik belgesi kriptografik olarak mükemmel diye kolaylaşmaz.
+Müşteri kabul süreci için bu ayrım pek önemli değil: cüzdan ideale yakın ve şu anda bir belge taraması, canlılık kontrolü ve manuel inceleme gerektiren kimlik ispatı tek bir sunuma iniyor. Mevcut müşteri portföyü içinse fazlasıyla önemli. Devlet ihraçlı bir dijital kimliği, o zamandan beri süresi dolmuş bir pasaportla ve değişmiş olabilecek bir isim altında 2014'te açılmış bir hesaba bağlamak bir kayıt eşleştirme problemidir. Bu, açık finans ve müşteri verisi programlarının sürekli yeniden keşfettiği aynı varlık eşleştirme işidir ve gelen kimlik belgesi kriptografik olarak mükemmel diye kolaylaşmaz.
 
 Cüzdan entegrasyonunu bir kanal projesi sayan kurumlar, çalışan bir sunum akışı inşa edecek ve ardından asıl ilginç arızanın kendi müşteri ana kayıtlarına karşı eşleşme oranı olduğunu keşfedecek. O işin hazırlık süresi uzun ve hiçbir uygulama tasarrufuna bağımlılığı yok. Şimdi başlayabilir.
 
@@ -176,7 +176,7 @@ Cüzdan entegrasyonunu bir kanal projesi sayan kurumlar, çalışan bir sunum ak
 |---|---|---|
 | Her yerleşim Üye Devletinde dayanan taraf kaydı | Kayıt kurumu faal olmalı | Beyan edeceğiniz öznitelik kapsamına karar verin |
 | Sunum doğrulaması, güven listesi ve iptal yönetimi | Uçtan uca test için evet | Protokol seçimi ve servis tasarımı |
-| Doğrulanmış kimliği mevcut bir müşteri kaydına bağlama | Hayır | Evet — en uzun kalem bu |
+| Doğrulanmış kimliği mevcut bir müşteri kaydına bağlama | Hayır | Evet: en uzun kalem bu |
 | Cüzdan kabulünü SCA yükümlülükleriyle bağdaştırma | Hayır | Evet |
 | İhraç etmediğiniz bir kimlik belgesi için sorumluluk, olay ve uyuşmazlık yönetimi | Hayır | Evet |
 | Mevcut yolculukların öznitelik minimizasyonu incelemesi | Hayır | Evet |
@@ -199,7 +199,7 @@ Bankalar açık bankacılık döneminde, zorunlu kılınan bir arayüzün nadire
 ## Sıkça Sorulan Sorular
 
 **Bir banka cüzdanı tam olarak ne zaman kabul etmek zorunda?**  
-Hukuken veya sözleşmeyle güçlü kullanıcı kimlik doğrulaması kullanmak zorunda olan ve listelenen bir sektörde — bankacılık ve finansal hizmetler dâhil — faaliyet gösteren büyük ve orta ölçekli dayanan taraflar için 24 Aralık 2027'ye kadar. Üye Devletlerin en az bir cüzdanı erişilebilir kılmasına ilişkin ayrı yükümlülük bir yıl önce, 24 Aralık 2026'da işliyor.
+Hukuken veya sözleşmeyle güçlü kullanıcı kimlik doğrulaması kullanmak zorunda olan ve listelenen bir sektörde, bankacılık ve finansal hizmetler dâhil, faaliyet gösteren büyük ve orta ölçekli dayanan taraflar için 24 Aralık 2027'ye kadar. Üye Devletlerin en az bir cüzdanı erişilebilir kılmasına ilişkin ayrı yükümlülük bir yıl önce, 24 Aralık 2026'da işliyor.
 
 **Bu kesinleşti mi, tarihler kayabilir mi?**  
 Regulation (EU) 2024/1183 yürürlükte ve tarihler müzakere edilen bir öneride değil, kabul edilmiş metnin içinde. Bu da onu bankaların şu anda planladığı işlerin çoğundan maddi olarak daha sağlam kılıyor ve bu dosyanın erken çalışmayı ödüllendirmesinin nedenlerinden biri.

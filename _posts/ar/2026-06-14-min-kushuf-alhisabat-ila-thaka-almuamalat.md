@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "مساحة عمل مكتب مالي حديث ليلاً — ترمز إلى ذكاء المعاملات الموحّد الذي يبنيه BankStatementParser من CAMT وPAIN.001 وMT940 وOFX وCSV وملفات PDF الممسوحة ضوئياً"
+banner_alt: "مساحة عمل مكتب مالي حديث ليلاً: ترمز إلى ذكاء المعاملات الموحّد الذي يبنيه BankStatementParser من CAMT وPAIN.001 وMT940 وOFX وCSV وملفات PDF الممسوحة ضوئياً"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser وذكاء المعاملات للخزينة 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser عُدّة Python مفتوحة المصدر تحوّل CAMT وPAIN.001 وMT940 وOFX/QFX وCSV وملفات PDF الممسوحة إلى نموذج معاملات موحّد قابل لتدقيق الخزينة — محلِّلات حتمية، وخيار احتياطي LLM، وOCR، والتحقق من الرصيد، والمراجعة."
+excerpt: "BankStatementParser عُدّة Python مفتوحة المصدر تحوّل CAMT وPAIN.001 وMT940 وOFX/QFX وCSV وملفات PDF الممسوحة إلى نموذج معاملات موحّد قابل لتدقيق الخزينة: محلِّلات حتمية، وخيار احتياطي LLM، وOCR، والتحقق من الرصيد، والمراجعة."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="ملخص المقال">
 
-**الخلاصة.** كشوف الحسابات المصرفية أدلَّة تشغيلية — لكنها تَرِد بصيغ CAMT وPAIN.001 وMT940 وOFX/QFX وCSV وPDF أصلي وPDF ممسوح ضوئياً، ولكلٍّ منها خصوصياتها. BankStatementParser عُدّة Python مفتوحة المصدر تُجمِّعها في نموذج معاملات واحد قابل للتدقيق: محلِّلات ISO 20022 حتمية، وخيار احتياطي LLM لملفات PDF المضطربة، وOCR للنسخ الممسوحة، والتحقق من الرصيد، والتصنيف، ووضع مراجعة تفاعلية يمكن للخزينة استعماله فعلاً.
+**الخلاصة.** كشوف الحسابات المصرفية أدلَّة تشغيلية: لكنها تَرِد بصيغ CAMT وPAIN.001 وMT940 وOFX/QFX وCSV وPDF أصلي وPDF ممسوح ضوئياً، ولكلٍّ منها خصوصياتها. BankStatementParser عُدّة Python مفتوحة المصدر تُجمِّعها في نموذج معاملات واحد قابل للتدقيق: محلِّلات ISO 20022 حتمية، وخيار احتياطي LLM لملفات PDF المضطربة، وOCR للنسخ الممسوحة، والتحقق من الرصيد، والتصنيف، ووضع مراجعة تفاعلية يمكن للخزينة استعماله فعلاً.
 
 **أبرز النقاط:**
 
 - **نموذج المعاملات الموحّد هو المنتج.** التحليل وسيلة؛ التسوية والتنبؤ والتدقيق هي الغايات.
 - **الحتمية أولاً، الذكاء الاصطناعي ثانياً.** الصيغ المُهيكَلة تُحلَّل تحليلاً حتمياً؛ ملفات PDF المضطربة وحدها تصل إلى الخيار الاحتياطي LLM/OCR.
-- **التحقق من الرصيد هو بوابة الثقة.** الافتتاحي + مجموع الحركات = الختامي — وإلا رُفِض الملف بدلاً من استيراده بصمت.
+- **التحقق من الرصيد هو بوابة الثقة.** الافتتاحي + مجموع الحركات = الختامي: وإلا رُفِض الملف بدلاً من استيراده بصمت.
 - **التصنيف سير عمل لا نموذج.** القواعد والاقتراحات والمراجعة البشرية تتفوق على التصنيف المعتم من الطرف إلى الطرف.
 - **المصدر المفتوح هو سجل التدقيق.** يمكن للخزينة وإدارة المخاطر تفحُّص كل قاعدة تحليل، وكل خيار احتياطي، وكل موجِّه (prompt).
 

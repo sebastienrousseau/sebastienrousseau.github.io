@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "stablecoins 2026, depósitos tokenizados, depósitos bancarios, GENIUS Act, JPM Coin, tokens de depósito, reservas de stablecoins, financiación bancaria, dinero digital"
 language: "es"
-excerpt: "Stablecoins y depósitos tokenizados convergen en liquidación programable, pero divergen en balance, claim legal, liquidez y modelo de confianza. La pregunta estratégica de 2026 para la banca es disciplina de diseño — qué modelo de dinero soporta cada flujo de cliente — y cómo defender la franquicia de depósitos, el rol de liquidación y la marca regulada frente a la competencia de emisores privados."
+excerpt: "Stablecoins y depósitos tokenizados convergen en liquidación programable, pero divergen en balance, claim legal, liquidez y modelo de confianza. La pregunta estratégica de 2026 para la banca es disciplina de diseño, qué modelo de dinero soporta cada flujo de cliente, y cómo defender la franquicia de depósitos, el rol de liquidación y la marca regulada frente a la competencia de emisores privados."
 last_reviewed: "2026-05-26"
 layout: "report"
 locale: "es_ES"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-de
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Estrategia 2026 stablecoins frente a depósitos tokenizados — financiación bancaria, efecto reservas, tokens de depósito, liquidación programable y qué debe defender la banca."
+item_description: "Estrategia 2026 stablecoins frente a depósitos tokenizados: financiación bancaria, efecto reservas, tokens de depósito, liquidación programable y qué debe defender la banca."
 item_guid: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/rss.xml"
 item_pub_date: "Tue, 26 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Estrategia 2026 stablecoins frente a depósitos tokenizados — financiación bancaria, efecto reservas, tokens de depósito, liquidación programable y qué debe defender la banca."
+twitter_description: "Estrategia 2026 stablecoins frente a depósitos tokenizados: financiación bancaria, efecto reservas, tokens de depósito, liquidación programable y qué debe defender la banca."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-tldr"><strong>TL;DR.</strong> Stablecoins y depósitos tokenizados ofrecen liquidación programable en 2026, pero se asientan sobre balances distintos, claims legales distintos, perfiles de liquidez distintos y modelos de confianza distintos. La banca atraviesa un punto de inflexión: la franquicia de depósitos, el rol de liquidación y la marca regulada quedan simultáneamente bajo presión de emisores privados y de alternativas bendecidas por el regulador. La posición defendible no es «construir una e ignorar la otra», sino disciplina de diseño: una arquitectura clara de modelos de dinero que determine qué tipo de token soporta qué flujo de cliente, qué controles se ejecutan a velocidad de flujo y qué evidencia se produce antes de que el regulador la pida.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Los dos activos no son el mismo dinero.</strong> Las stablecoins son pasivos del emisor respaldados por reservas; los depósitos tokenizados son pasivos directos de banco comercial — claims distintos, perímetros regulatorios distintos, modos de fallo distintos.</li>
-  <li><strong>El modelo defendible es híbrido por diseño.</strong> La banca necesita ambos — stablecoins para interoperabilidad externa y alcance 24×7, depósitos tokenizados para mantener la franquicia de depósitos en balance y la liquidez intradía programable.</li>
-  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de AML, sanciones, liquidez, liquidación y riesgo operativo deben ejecutarse a la velocidad del dinero programable — no a posteriori contra ficheros batch.</li>
+  <li><strong>Los dos activos no son el mismo dinero.</strong> Las stablecoins son pasivos del emisor respaldados por reservas; los depósitos tokenizados son pasivos directos de banco comercial: claims distintos, perímetros regulatorios distintos, modos de fallo distintos.</li>
+  <li><strong>El modelo defendible es híbrido por diseño.</strong> La banca necesita ambos: stablecoins para interoperabilidad externa y alcance 24×7, depósitos tokenizados para mantener la franquicia de depósitos en balance y la liquidez intradía programable.</li>
+  <li><strong>El modelo de control debe ser en tiempo real.</strong> Las decisiones de AML, sanciones, liquidez, liquidación y riesgo operativo deben ejecutarse a la velocidad del dinero programable: no a posteriori contra ficheros batch.</li>
   <li><strong>La calidad del dato se convierte en ventaja comercial.</strong> Contexto estructurado de transacción, señales de identidad, registros de auditoría y enriquecimiento ISO 20022 son el sustrato por el que los corporates pagarán prima.</li>
-  <li><strong>La fragmentación es el enemigo.</strong> Pilotos aislados por tipo de dinero / regulador / mercado crean la próxima década de riesgo operativo — solo gana una capa de orquestación con economía medible.</li>
+  <li><strong>La fragmentación es el enemigo.</strong> Pilotos aislados por tipo de dinero / regulador / mercado crean la próxima década de riesgo operativo: solo gana una capa de orquestación con economía medible.</li>
 </ul>
 </aside>
 <!-- lead-end -->

@@ -6,7 +6,7 @@
 Each test imports the module and invokes its ``main()`` function against
 the actual built ``public/`` tree. The scripts are idempotent on the
 post-build state (they're re-run in CI on every push), so calling them
-from pytest doesn't mutate anything that matters — but it does light up
+from pytest doesn't mutate anything that matters: but it does light up
 all the code paths for coverage measurement.
 
 Scripts with network side-effects (audit_links, fetch_github_stats),
@@ -30,7 +30,7 @@ PUBLIC = ROOT / "public"
 
 SKIP_IF_NO_BUILD = pytest.mark.skipif(
     not PUBLIC.is_dir() or not (PUBLIC / "index.html").is_file(),
-    reason="public/ not built — run ./build.sh first",
+    reason="public/ not built: run ./build.sh first",
 )
 
 
@@ -55,12 +55,12 @@ def _import_fresh(modname: str):
 
 
 # ---------------------------------------------------------------------------
-# Builder / generator CLI scripts — import only.
+# Builder / generator CLI scripts: import only.
 #
 # These scripts mutate the on-disk build state (public/, _data/, _posts/).
 # Running their ``main()`` from pytest can re-order side-effects relative
 # to ``./build.sh`` and leave the tree in a broken intermediate state, so
-# we limit ourselves to importing each module — that's enough to cover
+# we limit ourselves to importing each module: that's enough to cover
 # the top-level code paths (constants, regex compilation, helper
 # definitions) and verifies the script will load when ``build.sh`` does
 # invoke it. Their full behavioural correctness is gated by the
@@ -90,7 +90,7 @@ BUILDER_MODULES = (
 def test_builder_module_imports_cleanly(modname: str):
     """Importing each builder triggers module-level code execution.
     Top-level config dicts, regex pre-compiles, helper definitions, and
-    constant tables all run — that's where most of the surface area for
+    constant tables all run: that's where most of the surface area for
     static bugs (typos, bad imports, broken regexes) lives.
 
     The full behavioural test for these scripts is ``./build.sh`` in CI."""
@@ -100,7 +100,7 @@ def test_builder_module_imports_cleanly(modname: str):
 
 
 # Subset that's genuinely safe to call main() on against the existing
-# build — they're read-only or idempotent.
+# build: they're read-only or idempotent.
 SAFE_TO_CALL_MAIN = (
     "validate_jsonld",
     "jsonld_diff",
@@ -120,7 +120,7 @@ def test_read_only_cli_main_runs(modname: str):
 
 
 # ---------------------------------------------------------------------------
-# Validators — every scripts/test_*.py is itself a build-time gate. Run
+# Validators: every scripts/test_*.py is itself a build-time gate. Run
 # each one via main() so its line/branch coverage is captured.
 # ---------------------------------------------------------------------------
 
@@ -154,7 +154,7 @@ def test_build_validator_passes(modname: str):
 
 
 # ---------------------------------------------------------------------------
-# Network-side-effect scripts — skipped unless explicitly enabled.
+# Network-side-effect scripts: skipped unless explicitly enabled.
 # ---------------------------------------------------------------------------
 
 
@@ -179,7 +179,7 @@ def test_audit_links_main_runs():
 
 
 # ---------------------------------------------------------------------------
-# topic_link — library module used by build_topics.py, not a CLI itself.
+# topic_link: library module used by build_topics.py, not a CLI itself.
 # Re-import to bump its coverage past 80%.
 # ---------------------------------------------------------------------------
 

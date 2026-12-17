@@ -8,10 +8,10 @@
 # silently nor rot.
 #
 # Adding a line is a deliberate, reviewable act. The bar for doing so is a
-# refactor that cannot be made without risking correctness — not "this one
+# refactor that cannot be made without risking correctness: not "this one
 # is awkward to split".
 #
-# History — every entry below was cleared, and each refactor was proven
+# History: every entry below was cleared, and each refactor was proven
 # equivalent by differential-testing the new implementation against the old
 # one over real corpus data before its line was deleted:
 #

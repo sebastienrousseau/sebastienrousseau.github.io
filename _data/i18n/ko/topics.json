@@ -1,5 +1,5 @@
 {
-  "_comment": "Korean topic-cluster titles + ledes — DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
+  "_comment": "Korean topic-cluster titles + ledes: DRAFT pending native review. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "포스트 양자 암호",
     "lede": "격자 기반 암호, NIST PQC 표준, 양자 내성 결제, 그리고 「Harvest Now, Decrypt Later」 위협. 금융 서비스 보안 팀을 위한 연구 노트, 오픈소스 라이브러리, 이행 가이드."

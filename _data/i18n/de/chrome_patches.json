@@ -1,21 +1,21 @@
 {
-  "_comment": "German chrome patches — DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to every translated page after build_chrome_patches() runs. Mirrors the inline portion of CHROME_PATCHES in build_translations.py (not the auto-generated portion from strings.json).",
+  "_comment": "German chrome patches: DRAFT pending native-speaker review. Each entry is a [regex_pattern, replacement_string] pair applied to every translated page after build_chrome_patches() runs. Mirrors the inline portion of CHROME_PATCHES in build_translations.py (not the auto-generated portion from strings.json).",
   "patches": [
     [
       "aria-label=\"Newsletter signup\"",
       "aria-label=\"Newsletter-Anmeldung\""
     ],
     [
-      "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — Forschungsnotizen zu Zahlungsverkehr, KI und Post-Quanten-Kryptografie. Kein Spam."
+      "Banking On Quantum: research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
+      "Banking On Quantum: Forschungsnotizen zu Zahlungsverkehr, KI und Post-Quanten-Kryptografie. Kein Spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
       "placeholder=\"sie@bank.com\""
     ],
     [
-      "value=\"Newsletter signup — sebastienrousseau\\.com\"",
-      "value=\"Newsletter-Anmeldung — sebastienrousseau.com\""
+      "value=\"Newsletter signup · sebastienrousseau\\.com\"",
+      "value=\"Newsletter-Anmeldung · sebastienrousseau.com\""
     ],
     [
       ">Subscribe</button>",

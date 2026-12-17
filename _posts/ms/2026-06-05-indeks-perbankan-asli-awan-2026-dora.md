@@ -13,16 +13,16 @@ keywords: "perbankan asli awan 2026, bank DORA, risiko penumpuan awan, kejuruter
 
 ## Indeks Perbankan Asli Awan pada 2026: DORA, Kejuruteraan Platform, Awan Berdaulat, dan Daya Tahan Operasi
 
-Perbankan asli awan pada 2026 berada dalam fasa audit DORA. [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA — Digital Operational Resilience Act") telah berkuat kuasa sejak 17 Januari 2025. Rejim penetapan penyedia pihak ketiga kritikal (CTPP) di bawah Artikel 28-44 telah dibuka sepanjang 2025-2026, dengan AWS, Microsoft (Azure), Google (GCP), dan Salesforce di dalam atau berhampiran perimeter penetapan. Pihak Berkuasa Penyeliaan Eropah (EBA, EIOPA, ESMA) menerbitkan RTS dan ITS muktamad mengenai [Daftar Maklumat ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") pada 2024. Pasukan Penyeliaan Perbankan ECB mempunyai program eksplisit mengenai kesediaan gangguan awan dan ujian penembusan berpandukan ancaman dalam [keutamaan penyeliaan 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28"). Persoalan institusi bukanlah sama ada perlu menyelaraskan strategi awan dengan DORA — itu sudah pun ditetapkan — tetapi sama ada primitif kejuruteraan platform institusi menghasilkan bukti pada kelajuan saluran paip penggunaan dan bukannya dalam bentuk PDF yang dihimpunkan seminggu sebelum peperiksaan.
+Perbankan asli awan pada 2026 berada dalam fasa audit DORA. [Regulation (EU) 2022/2554 ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA: Digital Operational Resilience Act") telah berkuat kuasa sejak 17 Januari 2025. Rejim penetapan penyedia pihak ketiga kritikal (CTPP) di bawah Artikel 28-44 telah dibuka sepanjang 2025-2026, dengan AWS, Microsoft (Azure), Google (GCP), dan Salesforce di dalam atau berhampiran perimeter penetapan. Pihak Berkuasa Penyeliaan Eropah (EBA, EIOPA, ESMA) menerbitkan RTS dan ITS muktamad mengenai [Daftar Maklumat ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS on Register of Information") pada 2024. Pasukan Penyeliaan Perbankan ECB mempunyai program eksplisit mengenai kesediaan gangguan awan dan ujian penembusan berpandukan ancaman dalam [keutamaan penyeliaan 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28"). Persoalan institusi bukanlah sama ada perlu menyelaraskan strategi awan dengan DORA, itu sudah pun ditetapkan, tetapi sama ada primitif kejuruteraan platform institusi menghasilkan bukti pada kelajuan saluran paip penggunaan dan bukannya dalam bentuk PDF yang dihimpunkan seminggu sebelum peperiksaan.
 
 ---
 
 > **Ringkasan Eksekutif / Iktibar Utama**
 >
 > - **Daya tahan awan DORA dalam penguatkuasaan aktif sejak 17 Januari 2025.** Artikel 6, 8, 18, 26 dan 28-44 semuanya berkuat kuasa. Penemuan penyeliaan daripada gelombang peperiksaan pertama tiba pada S4 2025. Bingkai "persediaan" sudah dua kitaran ketinggalan zaman.
-> - **Rejim penetapan CTPP sedang dibuka.** AWS, Microsoft, Google, Salesforce — di dalam atau berhampiran. Penetapan memberikan ESA hak pengawasan langsung termasuk permintaan maklumat, pemeriksaan di tapak, dan cadangan penyeliaan.
+> - **Rejim penetapan CTPP sedang dibuka.** AWS, Microsoft, Google, Salesforce: di dalam atau berhampiran. Penetapan memberikan ESA hak pengawasan langsung termasuk permintaan maklumat, pemeriksaan di tapak, dan cadangan penyeliaan.
 > - **Kejuruteraan platform ialah hasil serahan.** Jalan tersedia Kubernetes (EKS / AKS / GKE / OpenShift), portal pembangun gaya Backstage, GitOps (ArgoCD atau Flux), Open Policy Agent pada kemasukan, OpenTelemetry hujung ke hujung. Lima primitif yang dinamakan; apa-apa yang hilang ialah penemuan.
-> - **Awan berdaulat ialah kejuruteraan, bukan penjenamaan.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud — setiap satu menangani satu dimensi khusus Schrems II + Artikel 28 DORA; tiada satu pun jawapan siap pakai.
+> - **Awan berdaulat ialah kejuruteraan, bukan penjenamaan.** AWS European Sovereign Cloud, Microsoft EU Data Boundary, Bleu (Capgemini + Orange + Microsoft), Thales / S3NS, Oracle EU Sovereign Cloud: setiap satu menangani satu dimensi khusus Schrems II + Artikel 28 DORA; tiada satu pun jawapan siap pakai.
 > - **Bukti keluar yang diuji diperlukan.** Perenggan 81 dan 113-117 EBA/GL/2019/02. Latihan meja setiap suku tahun tidak mencukupi; penyelia menjangkakan ujian pelaksanaan keluar hujung ke hujung setiap tahun bagi setiap fungsi kritikal atau penting.
 > - **RTO / RPO daripada inventori CIF.** Peringkat 1: 2j / 15min. Peringkat 2: 4j / 1j. Peringkat 3: 24j / 4j. Diperoleh daripada analisis kesan perniagaan, bukan kapasiti pasukan platform.
 >
@@ -32,7 +32,7 @@ Perbankan asli awan pada 2026 berada dalam fasa audit DORA. [Regulation (EU) 202
 
 Tiga sebab mengapa bingkai "persediaan" adalah salah pada 2026.
 
-**Pertama, garis masa.** DORA diterbitkan pada Disember 2022. Tempoh permohonan 24 bulan berakhir pada 17 Januari 2025. RTS dan ITS muktamad ESA — termasuk ITS mengenai Daftar Maklumat yang digunakan untuk penetapan CTPP — diterbitkan sepanjang 2024. Gelombang pertama peperiksaan penyeliaan berjalan sepanjang 2025; penemuan mengenai kelengkapan rangka kerja pengurusan risiko ICT Artikel 6 dan penyesuaian daftar Artikel 8 tiba pada S4 2025 di beberapa institusi peringkat 1.
+**Pertama, garis masa.** DORA diterbitkan pada Disember 2022. Tempoh permohonan 24 bulan berakhir pada 17 Januari 2025. RTS dan ITS muktamad ESA, termasuk ITS mengenai Daftar Maklumat yang digunakan untuk penetapan CTPP, diterbitkan sepanjang 2024. Gelombang pertama peperiksaan penyeliaan berjalan sepanjang 2025; penemuan mengenai kelengkapan rangka kerja pengurusan risiko ICT Artikel 6 dan penyesuaian daftar Artikel 8 tiba pada S4 2025 di beberapa institusi peringkat 1.
 
 **Kedua, rejim penetapan CTPP.** Artikel 31 menetapkan kriteria untuk penetapan sebagai penyedia pihak ketiga kritikal: kesan sistemik sekiranya berlaku kegagalan, kekritikalan perkhidmatan yang disediakan, skala dan kerumitan perkhidmatan, kebolehgantian. ESA menyelenggara daftar dan menerbitkan keputusan penetapan. AWS, Microsoft (Azure), Google (GCP), dan Salesforce berada di dalam atau berhampiran perimeter penetapan, bergantung pada bahagian pasaran perkhidmatan kewangan mengikut negara anggota. Penetapan memberikan pengawas utama (salah satu ESA, yang diperuntukkan bagi setiap penyedia) kuasa pengawasan langsung: permintaan maklumat di bawah Artikel 37, pemeriksaan di tapak di bawah Artikel 38, cadangan di bawah Artikel 35, dan rejim pendedahan awam di bawah Artikel 41. Bank yang diselia terhadap CTPP tersebut tertakluk kepada jangkaan penyeliaan sepadan mengenai cara mereka menguruskan kebergantungan yang ditetapkan itu.
 
@@ -56,11 +56,11 @@ Bingkai untuk 2026 bukanlah "DORA akan tiba"; ia adalah "penemuan peperiksaan DO
 | Isyarat | Maksudnya bagi Bank | Sumber |
 |---|---|---|
 | **DORA dalam penguatkuasaan aktif sejak 17 Jan 2025** | Penemuan penyeliaan gelombang pertama tiba S4 2025; penemuan gelombang kedua dijangka sepanjang H2 2026 | [EUR-Lex ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA") |
-| **Penetapan CTPP dibuka sepanjang 2025-2026** | AWS, Microsoft, Google, Salesforce di dalam atau berhampiran perimeter; penetapan memberikan ESA hak pengawasan langsung | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight") |
+| **Penetapan CTPP dibuka sepanjang 2025-2026** | AWS, Microsoft, Google, Salesforce di dalam atau berhampiran perimeter; penetapan memberikan ESA hak pengawasan langsung | [EBA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight") |
 | **Keutamaan penyeliaan ECB 2026-28 menamakan gangguan awan secara eksplisit** | Senario penyeliaan yang dimodelkan menguji keupayaan menyerap gangguan CTPP yang ditetapkan berpanjangan | [ECB Banking Supervision ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Supervisory priorities 2026-28") |
 | **TIBER-EU diselaraskan dengan Artikel 26 DORA** | Skop TLPT meliputi fungsi kritikal / penting termasuk perkhidmatan dihoskan awan | [ECB TIBER-EU ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU") |
-| **Garis panduan penyumberan luar EBA (EBA/GL/2019/02) berkait dengan Artikel 28 DORA** | Kehadiran substantif (¶64), penilaian kebolehgantian (¶81), strategi keluar (¶113-117) — perenggan yang sebenarnya diuji oleh penyelia | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
-| **Draf Skim Perkhidmatan Awan EU (EUCS) semakin maju** | Skim pensijilan awan berdaulat masa depan di bawah Akta Keselamatan Siber EU; draf diterbitkan ENISA | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS — Cybersecurity Scheme for Cloud Services") |
+| **Garis panduan penyumberan luar EBA (EBA/GL/2019/02) berkait dengan Artikel 28 DORA** | Kehadiran substantif (¶64), penilaian kebolehgantian (¶81), strategi keluar (¶113-117): perenggan yang sebenarnya diuji oleh penyelia | [EBA ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines") |
+| **Draf Skim Perkhidmatan Awan EU (EUCS) semakin maju** | Skim pensijilan awan berdaulat masa depan di bawah Akta Keselamatan Siber EU; draf diterbitkan ENISA | [ENISA EUCS ⧉](https://www.enisa.europa.eu/publications/eucs-cloud-service-scheme "EUCS: Cybersecurity Scheme for Cloud Services") |
 
 ## Kejuruteraan Platform: Lima Primitif yang Dinamakan
 
@@ -68,15 +68,15 @@ Kematangan asli awan pada 2026 dikurangkan kepada lima primitif kejuruteraan yan
 
 ### 1. Jalan Tersedia Berasaskan Kubernetes
 
-Setiap CIF berjalan pada platform Kubernetes terurus — EKS, AKS, GKE, atau OpenShift pada CTPP yang ditetapkan, atau alternatif yang diurus oleh vendor. Pasukan platform mengendalikan satu corak kluster emas dengan penyimpangan terkawal: nod daripada imej asas yang didokumentasikan; pengasingan ruang-nama-setiap-pasukan; profil pod-security-standards-restricted; dasar rangkaian; suntikan jejaring perkhidmatan (Istio atau Linkerd) untuk pengesahan dan kebolehcerapan antara perkhidmatan. Perkhidmatan baharu menyertai jalan tersedia melalui aliran kerja penerapan bertemplat yang menghasilkan entri daftar Artikel 8 sebagai artifak penggunaan.
+Setiap CIF berjalan pada platform Kubernetes terurus: EKS, AKS, GKE, atau OpenShift pada CTPP yang ditetapkan, atau alternatif yang diurus oleh vendor. Pasukan platform mengendalikan satu corak kluster emas dengan penyimpangan terkawal: nod daripada imej asas yang didokumentasikan; pengasingan ruang-nama-setiap-pasukan; profil pod-security-standards-restricted; dasar rangkaian; suntikan jejaring perkhidmatan (Istio atau Linkerd) untuk pengesahan dan kebolehcerapan antara perkhidmatan. Perkhidmatan baharu menyertai jalan tersedia melalui aliran kerja penerapan bertemplat yang menghasilkan entri daftar Artikel 8 sebagai artifak penggunaan.
 
 ### 2. Portal Pembangun Gaya Backstage
 
-Portal pembangun berpusat — [Backstage ⧉](https://backstage.io/ "Backstage developer portal") sumber terbuka Spotify ialah pelaksanaan rujukan, dengan pelbagai alternatif perusahaan — menyediakan sistem rekod bagi apa yang berjalan di mana. Katalog menyenaraikan setiap perkhidmatan, pemilik, kebergantungan, klasifikasi kekritikalan, buku panduan, giliran siap sedia. Portal berkait dengan daftar Artikel 8: setiap entri katalog dipetakan kepada entri daftar; entri tanpa rujukan daftar mencetuskan kegagalan CI; entri daftar tanpa kehadiran katalog mencetuskan amaran yang mendahului penyelia.
+Portal pembangun berpusat: [Backstage ⧉](https://backstage.io/ "Backstage developer portal") sumber terbuka Spotify ialah pelaksanaan rujukan, dengan pelbagai alternatif perusahaan: menyediakan sistem rekod bagi apa yang berjalan di mana. Katalog menyenaraikan setiap perkhidmatan, pemilik, kebergantungan, klasifikasi kekritikalan, buku panduan, giliran siap sedia. Portal berkait dengan daftar Artikel 8: setiap entri katalog dipetakan kepada entri daftar; entri tanpa rujukan daftar mencetuskan kegagalan CI; entri daftar tanpa kehadiran katalog mencetuskan amaran yang mendahului penyelia.
 
 ### 3. Penggunaan GitOps melalui ArgoCD atau Flux
 
-Penggunaan pengeluaran berjalan melalui pengawal GitOps — ArgoCD atau Flux ialah piawaian pengeluaran pada 2026 — yang menyesuaikan keadaan deklaratif berversi Git kepada kluster yang berjalan. `kubectl apply` manual dilumpuhkan; satu-satunya laluan ke pengeluaran ialah permintaan tarik yang telah digabungkan. Repositori Git ialah jejak audit; penyelia yang meminta "tunjukkan konfigurasi perkhidmatan X pada tarikh Y" mendapat tag Git, bukan tangkapan skrin.
+Penggunaan pengeluaran berjalan melalui pengawal GitOps, ArgoCD atau Flux ialah piawaian pengeluaran pada 2026, yang menyesuaikan keadaan deklaratif berversi Git kepada kluster yang berjalan. `kubectl apply` manual dilumpuhkan; satu-satunya laluan ke pengeluaran ialah permintaan tarik yang telah digabungkan. Repositori Git ialah jejak audit; penyelia yang meminta "tunjukkan konfigurasi perkhidmatan X pada tarikh Y" mendapat tag Git, bukan tangkapan skrin.
 
 ### 4. Open Policy Agent pada Kemasukan
 
@@ -84,7 +84,7 @@ Open Policy Agent (OPA) duduk dalam rantaian kemasukan kluster menguatkuasakan d
 
 ### 5. OpenTelemetry Hujung ke Hujung
 
-Setiap perkhidmatan memancarkan jejak, metrik, dan log OpenTelemetry. Pasukan platform mengendalikan saluran paip kebolehcerapan berpusat — biasanya Tempo atau Jaeger untuk jejak, Prometheus untuk metrik, Loki atau OpenSearch untuk log — yang menzahirkan kesihatan CIF hujung ke hujung, pemetaan kebergantungan, dan input klasifikasi insiden. Tetingkap klasifikasi 4 jam Artikel 18 bermula dengan pengesanan; saluran paip OTel memendekkan laluan dari pengesanan ke klasifikasi kepada carian yang boleh disoal, bukan mesyuarat triaj.
+Setiap perkhidmatan memancarkan jejak, metrik, dan log OpenTelemetry. Pasukan platform mengendalikan saluran paip kebolehcerapan berpusat (biasanya Tempo atau Jaeger untuk jejak, Prometheus untuk metrik, Loki atau OpenSearch untuk log) yang menzahirkan kesihatan CIF hujung ke hujung, pemetaan kebergantungan, dan input klasifikasi insiden. Tetingkap klasifikasi 4 jam Artikel 18 bermula dengan pengesanan; saluran paip OTel memendekkan laluan dari pengesanan ke klasifikasi kepada carian yang boleh disoal, bukan mesyuarat triaj.
 
 ## Awan Berdaulat sebagai Kejuruteraan, Bukan Penjenamaan
 
@@ -129,21 +129,21 @@ Setiap fungsi kritikal atau penting dipetakan kepada klasifikasi peringkat yang 
 | **Peringkat 3 (penting)** | Pelaporan dan penyerahan kawal selia, pangkalan pengetahuan menghadap pelanggan, platform kerjasama dalaman | 24 jam | 4 jam |
 | **Peringkat 4 (bukan kritikal)** | Sistem HR dalaman, perkakas pemasaran, pelaporan bukan menghadap pelanggan | 72 jam | 24 jam |
 
-Angka-angka ini adalah ilustratif — BIA institusi menghasilkan angkanya sendiri. Hasil serahan kejuruteraan platform ialah keupayaan yang diuji regresi untuk memenuhi sasaran yang diperoleh daripada BIA, dibuktikan melalui ujian DR automatik setiap perkhidmatan dan disahkan melalui ujian pelaksanaan keluar tahunan untuk CIF yang bergantung pada CTPP.
+Angka-angka ini adalah ilustratif: BIA institusi menghasilkan angkanya sendiri. Hasil serahan kejuruteraan platform ialah keupayaan yang diuji regresi untuk memenuhi sasaran yang diperoleh daripada BIA, dibuktikan melalui ujian DR automatik setiap perkhidmatan dan disahkan melalui ujian pelaksanaan keluar tahunan untuk CIF yang bergantung pada CTPP.
 
 ## Apa Maksudnya mengikut Jenis Bank
 
 ### Bank Penting Sistemik Global
 
-Masalah sukar ialah skala merentas lini perniagaan: beribu-ribu perkhidmatan, beratus-ratus CIF, pelbagai pendedahan CTPP yang ditetapkan merentas produk, bidang kuasa dan profil daya tahan. Pelaburan ialah keupayaan kejuruteraan platform berpusat — jalan tersedia Kubernetes, portal Backstage, GitOps, OPA, OTel — yang menghasilkan penyesuaian daftar Artikel 8, peta penumpuan CTPP, dan keupayaan pelaksanaan keluar CIF demi CIF tanpa pembinaan tersuai setiap lini perniagaan.
+Masalah sukar ialah skala merentas lini perniagaan: beribu-ribu perkhidmatan, beratus-ratus CIF, pelbagai pendedahan CTPP yang ditetapkan merentas produk, bidang kuasa dan profil daya tahan. Pelaburan ialah keupayaan kejuruteraan platform berpusat (jalan tersedia Kubernetes, portal Backstage, GitOps, OPA, OTel) yang menghasilkan penyesuaian daftar Artikel 8, peta penumpuan CTPP, dan keupayaan pelaksanaan keluar CIF demi CIF tanpa pembinaan tersuai setiap lini perniagaan.
 
 ### Bank Universal dan Bersaiz Sederhana
 
-Pelaburan kejuruteraan platform wajar pada peringkat ini tetapi skopnya terhad: pilih dua atau tiga CIF berkekritikalan tertinggi, bina corak jalan tersedia di sekitarnya, terima bahawa estet warisan diteruskan pada kawalan sedia ada untuk jangka sederhana. Kedudukan penyeliaan lebih penting daripada keluasan platform — keupayaan untuk membuktikan integriti daftar Artikel 8 DORA dan keluar yang diuji untuk tiga CIF teratas meliputi kebimbangan utama penyelia.
+Pelaburan kejuruteraan platform wajar pada peringkat ini tetapi skopnya terhad: pilih dua atau tiga CIF berkekritikalan tertinggi, bina corak jalan tersedia di sekitarnya, terima bahawa estet warisan diteruskan pada kawalan sedia ada untuk jangka sederhana. Kedudukan penyeliaan lebih penting daripada keluasan platform: keupayaan untuk membuktikan integriti daftar Artikel 8 DORA dan keluar yang diuji untuk tiga CIF teratas meliputi kebimbangan utama penyelia.
 
 ### Bank Serantau dan Lebih Kecil
 
-Pemilihan vendor berbanding pembinaan dalaman. Pilih vendor platform perbankan yang seni bina asli-Kubernetesnya didokumentasikan, yang integrasi daftar Artikel 8nya terbina dalam, dan yang komitmen kandungan kontraktual Artikel 28 DORAnya jelas. Keupayaan kejuruteraan dalaman adalah di sekitar konfigurasi, pemantauan, dan tindak balas insiden — bukan pembinaan platform.
+Pemilihan vendor berbanding pembinaan dalaman. Pilih vendor platform perbankan yang seni bina asli-Kubernetesnya didokumentasikan, yang integrasi daftar Artikel 8nya terbina dalam, dan yang komitmen kandungan kontraktual Artikel 28 DORAnya jelas. Keupayaan kejuruteraan dalaman adalah di sekitar konfigurasi, pemantauan, dan tindak balas insiden: bukan pembinaan platform.
 
 ### Fintech, PSP, dan Penyedia SaaS yang Melayani Bank
 
@@ -151,7 +151,7 @@ Persoalan produk bagi vendor yang menjual kepada bank EU pada 2026 ialah sama ad
 
 ## Kesimpulan
 
-Daya tahan awan DORA berada dalam fasa audit. Keputusan kejuruteraan platform yang dibuat sepanjang 2024-2025 adalah perkara yang diteliti oleh kitaran penyeliaan 2026. Institusi yang kelihatan boleh dipercayai oleh ECB dan EBA pada 2026-2028 ialah yang menjalankan jalan tersedia Kubernetes dengan portal gaya Backstage dan penggunaan GitOps di bawah kemasukan Open Policy Agent dengan OpenTelemetry hujung ke hujung — menghasilkan bukti daftar Artikel 8 sebagai artifak penggunaan dan bukti pelaksanaan keluar yang diuji sebagai kitaran tahunan, bukan tindak balas permintaan penyeliaan.
+Daya tahan awan DORA berada dalam fasa audit. Keputusan kejuruteraan platform yang dibuat sepanjang 2024-2025 adalah perkara yang diteliti oleh kitaran penyeliaan 2026. Institusi yang kelihatan boleh dipercayai oleh ECB dan EBA pada 2026-2028 ialah yang menjalankan jalan tersedia Kubernetes dengan portal gaya Backstage dan penggunaan GitOps di bawah kemasukan Open Policy Agent dengan OpenTelemetry hujung ke hujung: menghasilkan bukti daftar Artikel 8 sebagai artifak penggunaan dan bukti pelaksanaan keluar yang diuji sebagai kitaran tahunan, bukan tindak balas permintaan penyeliaan.
 
 Institusi yang tidak membuat pelaburan tersebut akan mengetahui sama ada pasukan pematuhan barisan kedua mereka boleh menyerap pusingan pertama penemuan penyeliaan sebelum pusingan kedua tiba.
 
@@ -177,13 +177,13 @@ Lima primitif kejuruteraan platform yang berkait: jalan tersedia Kubernetes (klu
 
 **Berapa kerap pelaksanaan keluar perlu diuji?**
 
-Ujian pelaksanaan keluar hujung ke hujung tahunan setiap CIF yang bergantung pada CTPP yang ditetapkan. Latihan meja dan semakan dokumen tidak mencukupi. Ujian mesti menghasilkan masa-untuk-pulih, bukti kebolehalihan data, kesetaraan fungsi, dan bukti kos — diukur berbanding sasaran RTO dan RPO yang diperoleh daripada BIA.
+Ujian pelaksanaan keluar hujung ke hujung tahunan setiap CIF yang bergantung pada CTPP yang ditetapkan. Latihan meja dan semakan dokumen tidak mencukupi. Ujian mesti menghasilkan masa-untuk-pulih, bukti kebolehalihan data, kesetaraan fungsi, dan bukti kos: diukur berbanding sasaran RTO dan RPO yang diperoleh daripada BIA.
 
 ## Rujukan
 
-- European Union, (2022). [Regulation (EU) 2022/2554 — Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
-- European Banking Authority, (2019). [EBA/GL/2019/02 — Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
-- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA — DORA direct supervision and oversight").
+- European Union, (2022). [Regulation (EU) 2022/2554: Digital Operational Resilience Act (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "DORA").
+- European Banking Authority, (2019). [EBA/GL/2019/02: Guidelines on outsourcing arrangements ⧉](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements "EBA Outsourcing Guidelines").
+- European Banking Authority, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "EBA: DORA direct supervision and oversight").
 - European Supervisory Authorities, (2024). [Final Report on the ITS on the Register of Information under DORA ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "ESAs ITS").
 - ECB Banking Supervision, (2025). [Supervisory priorities 2026-28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "ECB priorities 2026-28").
 - European Central Bank, (2024). [TIBER-EU framework ⧉](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html "TIBER-EU").

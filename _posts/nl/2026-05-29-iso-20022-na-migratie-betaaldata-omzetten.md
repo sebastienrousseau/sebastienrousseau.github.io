@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ISO 20022 2026, gestructureerd adres, CBPR+, betaaldata-producten, doel-codes betalingen, corporate treasury, reconciliatie, sanctiescreening, fraudedetectie, pacs.008, pain.001, SWIFT gpi, SEPA Instant, FedNow"
 language: "nl"
-excerpt: "ISO 20022 na migratie is geen projectafsluiting — het is de start van een productkans op data. Gestructureerde adressen, doel-codes, factuurdetails en rijke statusgebeurtenissen worden reconciliatie-, fraude-, liquiditeits- en compliance-producten. De vraag voor 2026 is ontwerpdiscipline: welke betaaldata draagt welke klantworkflow, geprijsd voor welke corporate."
+excerpt: "ISO 20022 na migratie is geen projectafsluiting: het is de start van een productkans op data. Gestructureerde adressen, doel-codes, factuurdetails en rijke statusgebeurtenissen worden reconciliatie-, fraude-, liquiditeits- en compliance-producten. De vraag voor 2026 is ontwerpdiscipline: welke betaaldata draagt welke klantworkflow, geprijsd voor welke corporate."
 last_reviewed: "2026-05-29"
 layout: "report"
 locale: "nl_NL"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Het ISO 20022-productblauwdruk voor 2026 — gestructureerde adressen, doel-codes, verrijkte overschrijvingsinformatie, reconciliatie, sanctiescreening, payment repair en treasury-analyse."
+item_description: "Het ISO 20022-productblauwdruk voor 2026: gestructureerde adressen, doel-codes, verrijkte overschrijvingsinformatie, reconciliatie, sanctiescreening, payment repair en treasury-analyse."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Het ISO 20022-productblauwdruk voor 2026 — gestructureerde adressen, doel-codes, verrijkte overschrijvingsinformatie, reconciliatie, sanctiescreening, payment repair en treasury-analyse."
+twitter_description: "Het ISO 20022-productblauwdruk voor 2026: gestructureerde adressen, doel-codes, verrijkte overschrijvingsinformatie, reconciliatie, sanctiescreening, payment repair en treasury-analyse."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 na migratie is geen projectafsluiting — het is de start van een productkans op data. Gestructureerde adressen, doel-codes, factuurdetails, onderzoeksberichten en rijke statusgebeurtenissen worden reconciliatie-, fraude-, liquiditeits-, compliance- en analyseproducten waarvoor corporates een premie zullen betalen. De strategische vraag voor de Raad van Bestuur in 2026 is ontwerpdiscipline: welk betaaldata-product draagt welke klantworkflow, welke controles draaien op workflow-snelheid, en hoe wordt de orkestratie geprijsd. Banken die ISO 20022 behandelen als een voltooide migratie verliezen het datadividend; banken die het behandelen als een productplatform laten het opbouwen.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> ISO 20022 na migratie is geen projectafsluiting: het is de start van een productkans op data. Gestructureerde adressen, doel-codes, factuurdetails, onderzoeksberichten en rijke statusgebeurtenissen worden reconciliatie-, fraude-, liquiditeits-, compliance- en analyseproducten waarvoor corporates een premie zullen betalen. De strategische vraag voor de Raad van Bestuur in 2026 is ontwerpdiscipline: welk betaaldata-product draagt welke klantworkflow, welke controles draaien op workflow-snelheid, en hoe wordt de orkestratie geprijsd. Banken die ISO 20022 behandelen als een voltooide migratie verliezen het datadividend; banken die het behandelen als een productplatform laten het opbouwen.</p>
 <p class="post-lead-heading"><strong>Belangrijkste inzichten</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Het datadividend is reëel.</strong> Gestructureerde adressen + doel-codes + overschrijvingsinformatie + rijke statusgebeurtenissen vormen commerciële substraat, niet slechts compliance-velden.</li>
-  <li><strong>Product boven migratie.</strong> Zodra 20022 in productie draait, verschuift de vraag van "zijn we gemigreerd" naar "welke dataproducten hebben we gebouwd" — reconciliatie, fraudesignalen, liquiditeitsprognoses, compliance-bewijs.</li>
-  <li><strong>Realtime is de hefboom.</strong> 20022-data levert alleen waarde wanneer deze op workflow-snelheid in besluitvorming vloeit — batchrapportages verspillen de investering in gestructureerde data.</li>
+  <li><strong>Product boven migratie.</strong> Zodra 20022 in productie draait, verschuift de vraag van "zijn we gemigreerd" naar "welke dataproducten hebben we gebouwd": reconciliatie, fraudesignalen, liquiditeitsprognoses, compliance-bewijs.</li>
+  <li><strong>Realtime is de hefboom.</strong> 20022-data levert alleen waarde wanneer deze op workflow-snelheid in besluitvorming vloeit: batchrapportages verspillen de investering in gestructureerde data.</li>
   <li><strong>De premie zit in orkestratie.</strong> Banken die 20022-verrijkte data door één orkestratielaag routeren, prijzen banken die een CSV leveren uit de markt.</li>
   <li><strong>Fragmentatie is de vijand.</strong> Silo's per rail of per product verliezen de cross-rail-intelligentie die 20022 juist mogelijk moest maken.</li>
 </ul>

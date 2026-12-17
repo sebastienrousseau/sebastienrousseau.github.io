@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026년 은행 회복탄력성 지수의 시각적 키로 사용된 추상 건축 사진 — AI 위험, 클라우드 집중, 양자내성 보안, 결제 연속성, 핵심 제3자 종속성을 단일 운영 회복탄력성 스코어보드로 통합"
+banner_alt: "2026년 은행 회복탄력성 지수의 시각적 키로 사용된 추상 건축 사진: AI 위험, 클라우드 집중, 양자내성 보안, 결제 연속성, 핵심 제3자 종속성을 단일 운영 회복탄력성 스코어보드로 통합"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "은행 회복탄력성 지수 2026: AI·클라우드·양자·결제
 short_name: "sebastienrousseau"
 subtitle: "운영 회복탄력성은 이제 AI 시스템, 클라우드 플랫폼, 암호학적 종속성, 결제 레일, 제3자 공급자를 아우릅니다. 은행은 통합 지수가 필요합니다."
 tags: "은행 회복탄력성, DORA, AI 위험, 클라우드 집중, 양자 위험, 결제 회복탄력성"
-excerpt: "2026년 은행 회복탄력성 지수 — AI 위험, 클라우드 집중, 양자내성 마이그레이션, 결제 연속성, 핵심 제3자 종속성을 이사회와 감독기관이 함께 읽을 수 있는 단일 운영 회복탄력성 스코어보드로 통합합니다."
+excerpt: "2026년 은행 회복탄력성 지수: AI 위험, 클라우드 집중, 양자내성 마이그레이션, 결제 연속성, 핵심 제3자 종속성을 이사회와 감독기관이 함께 읽을 수 있는 단일 운영 회복탄력성 스코어보드로 통합합니다."
 theme-color: "0, 83, 191"
 title: "2026년 은행 회복탄력성 지수: AI·클라우드·양자·결제·제3자 위험"
 url: "https://sebastienrousseau.com/ko/2026-06-08-2026nyeon-eunhaeng-hoeboktanryeokseong-jisu-ai-keulraudeu"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
-<p class="post-lead-tldr"><strong>요약.</strong> 2026년 은행 회복탄력성 지수 — AI 위험, 클라우드 집중, 양자내성 마이그레이션, 결제 연속성, 핵심 제3자 종속성을 다섯 개의 분리된 컴플라이언스 사일로가 아닌 하나의 척도로 함께 측정합니다.</p>
+<p class="post-lead-tldr"><strong>요약.</strong> 2026년 은행 회복탄력성 지수: AI 위험, 클라우드 집중, 양자내성 마이그레이션, 결제 연속성, 핵심 제3자 종속성을 다섯 개의 분리된 컴플라이언스 사일로가 아닌 하나의 척도로 함께 측정합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>회복탄력성은 더 이상 영역별 과제가 아닙니다.</strong> AI, 클라우드, 암호, 결제, 제3자는 하나의 상호의존적 장애 표면을 형성합니다. 지수는 부분이 아닌 시스템 전체를 측정합니다.</li>

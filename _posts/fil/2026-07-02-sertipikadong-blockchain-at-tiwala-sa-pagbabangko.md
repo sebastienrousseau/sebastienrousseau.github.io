@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Isang abstraktong sala-sala ng distributed ledger na nagkikristal tungo sa isang sertipikadong gulugod ng awdit — binibisualisa ang paglipat mula sa retrospektibong mga awdit na batay sa entidad tungo sa tuloy-tuloy at kriptograpikong masusuring katiyakan ng blockchain para sa wholesale banking"
+banner_alt: "Isang abstraktong sala-sala ng distributed ledger na nagkikristal tungo sa isang sertipikadong gulugod ng awdit: binibisualisa ang paglipat mula sa retrospektibong mga awdit na batay sa entidad tungo sa tuloy-tuloy at kriptograpikong masusuring katiyakan ng blockchain para sa wholesale banking"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Mula sa ebidensya tungo sa katotohanan: mga sertipikadong blockchain at tiwala sa pagbabangko"
 short_name: "sebastienrousseau"
-subtitle: "Bakit ang masesertipikahang katiyakan ng ledger — hindi lamang ang hindi pagbabago — ang tutukoy sa tiwala ng institusyon sa 2026: pagmamarka sa pamamahala, integridad ng konsenso, kriptograpiya, smart contract, at obserbabilidad laban sa DORA, ISO/IEC TC 307, at PFMI ng CPMI-IOSCO."
+subtitle: "Bakit ang masesertipikahang katiyakan ng ledger, hindi lamang ang hindi pagbabago, ang tutukoy sa tiwala ng institusyon sa 2026: pagmamarka sa pamamahala, integridad ng konsenso, kriptograpiya, smart contract, at obserbabilidad laban sa DORA, ISO/IEC TC 307, at PFMI ng CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Mula sa ebidensya tungo sa katotohanan: bakit tutukuyin ng mga sertipikadong blockchain ang susunod na panahon ng tiwala sa pagbabangko"
@@ -156,7 +156,7 @@ Upang mabigyang-daan ang senior na pamamahala na suriin at sertipikahan ang kani
 | **Pag-usad ng ISO/IEC TC 307** | Paglipat mula sa ISO/TR na mga teknikal na ulat tungo sa pormal na mga skema ng sertipikasyon | Nagtatatag ng unang na-istandardisang balangkas para sa pagsertipika ng mga makina ng distributed ledger | **ISO/IEC JTC 1 / SC 44** (Mga teknolohiya ng distributed ledger) |
 | **Yugto ng prototype ng Proyektong Agorá** | Mahigit 40 partisipanteng komersyal na bangko; pagsubok ng pinag-isang ledger para sa mga na-token na deposito | Inilipat ang cross-border na clearing mula sa mensahe (SWIFT) tungo sa atomikong na-token na settlement | **Innovation Hub ng Bank for International Settlements (BIS)** |
 | **Third-party na awdit ng DORA Artikulo 30** | 100% ng mga tagapagbigay ng node at host ng imprastraktura na na-awdit laban sa mga pamantayan sa seguridad | Inaalis ang "mga anino na validator node"; nag-uutos ng buong transparency ng supply chain | **Mga Awtoridad ng Superbisyon ng Europa (ESA)** |
-| **ISO/IEC 42001 (pamamahala ng AI)** | Mga log ng modelo at pagsasanay ng AI na ginawang hindi mababago sa kriptograpikong paraan sa chain | Ginagamit ang blockchain bilang hindi mababagong rehistro ng ebidensya ("gulugod ng awdit") para sa machine learning | **ISO/IEC 42001:2023** (Teknolohiya ng impormasyon — Artipisyal na katalinuhan) |
+| **ISO/IEC 42001 (pamamahala ng AI)** | Mga log ng modelo at pagsasanay ng AI na ginawang hindi mababago sa kriptograpikong paraan sa chain | Ginagamit ang blockchain bilang hindi mababagong rehistro ng ebidensya ("gulugod ng awdit") para sa machine learning | **ISO/IEC 42001:2023** (Teknolohiya ng impormasyon, Artipisyal na katalinuhan) |
 | **Kasapatan ng kapital ng Basel III** | Pagbawas ng mga buffer ng kapital para sa panganib na pang-operasyon batay sa naidokumentong pagbawas ng pagiging komplikado | Ang na-istandardisang mga balangkas ng panganib na pang-operasyon ay direktang kinikilala ang na-verify na katatagan ng ledger | **Komiteng Basel sa Superbisyon ng Bangko (BCBS)** |
 
 ## 05. Ang "gulugod ng awdit" ng AI: probabilistikong katalinuhan sa determinsitikong imprastraktura
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ Ang kritikal na landas ng transaksyonal na pagkakasunod-sunod na ito ay nanganga
 
 Upang matagumpay na malampasan ang paglipat mula sa tiwala ng organisasyon tungo sa tiwala ng imprastraktura, ang mga ehekutibo ng bangko at mga senior na manedyer ay dapat agad na isakatuparan ang apat na pangunahing direktiba:
 
-1. **Iutos ang mga awdit ng ledger sa pamamahala ng panganib ng negosyo (ERM)**: ipatupad ang isang patakaran na walang platform ng distributed ledger — pribado, publiko, o konsorsyo — ang maaaring i-deploy para sa mga kritikal o mahalagang tungkulin (CIF) nang hindi na-awdit laban sa limang-layer na **arkitektura ng Indeks ng mga Sertipikadong Blockchain** (minimum na CMM Antas 3).  
+1. **Iutos ang mga awdit ng ledger sa pamamahala ng panganib ng negosyo (ERM)**: ipatupad ang isang patakaran na walang platform ng distributed ledger (pribado, publiko, o konsorsyo) ang maaaring i-deploy para sa mga kritikal o mahalagang tungkulin (CIF) nang hindi na-awdit laban sa limang-layer na **arkitektura ng Indeks ng mga Sertipikadong Blockchain** (minimum na CMM Antas 3).  
 2. **Isama ang mga blockchain bilang gulugod ng ebidensya ng AI na ISO 42001**: atasan ang Chief Risk Officer at ang punong Arkitekto ng AI na isama ang lahat ng mataas na epektong mga modelo ng machine learning sa isang sertipikadong blockchain, na lumilikha ng isang rehistro ng awdit na lumalaban sa pakikialam ng mga bersyon ng modelo, timbang, input, at desisyon.  
 3. **Awditin ang supply chain ng validator node (DORA Artikulo 30)**: atasan ang dibisyon ng pagbili na awditin ang lahat ng third-party na entidad na nagho-host ng mga validator node o namamahala ng cloud hosting para sa mga network ng DLT, na nag-uutos ng parehong mga pamantayan ng cybersecurity at katatagan ng operasyon na inilapat sa mga internal na cloud node ng bangko.  
 4. **Ihanay ang mga arkitektura ng ledger sa CPMI-IOSCO at BCBS 239**: atasan ang koponan ng inhinyeriya ng platform na ihanay ang telemetry ng output ng ledger nang direkta sa mga kinakailangan ng pag-uulat ng datos ng **BCBS 239**, at tiyakin na ang mga parametro ng konsenso at finality ng settlement ay mahigpit na sumusunod sa **Mga Prinsipyo 8 at 9 ng CPMI-IOSCO**.
@@ -230,8 +230,8 @@ Sa karamihan ng mga hurisdiksyon, ang mga purong walang-pahintulot na publikong 
 
 * Komiteng Basel sa Superbisyon ng Bangko (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Makukuha sa: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures at Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Makukuha sa: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* European Banking Authority (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Makukuha sa: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* European Banking Authority (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Makukuha sa: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * European Parliament at Council of the European Union, 2022. *Regulasyon (EU) 2022/2554 sa digital operational resilience para sa sektor pinansyal (DORA)*. Brussels: Opisyal na Journal ng European Union. Makukuha sa: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. Makukuha sa: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Technical Committee ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. Makukuha sa: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: International Organization for Standardization. Makukuha sa: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Technical Committee ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: International Organization for Standardization. Makukuha sa: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Makukuha sa: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

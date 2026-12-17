@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Lysande rackstapel i ett datacenter på natten — symboliserar den inspekterbara, agentstyrda edge med öppen källkod som CloudCDN är byggd på"
+banner_alt: "Lysande rackstapel i ett datacenter på natten: symboliserar den inspekterbara, agentstyrda edge med öppen källkod som CloudCDN är byggd på"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN gör CDN till ett kryptografiskt säkert, agentstyrbart edge-kontrollplan — zero-trust MCP-gateway, Durable Objects, SLSA Level 3 och DORA-bevis."
+description: "CloudCDN gör CDN till ett kryptografiskt säkert, agentstyrbart edge-kontrollplan: zero-trust MCP-gateway, Durable Objects, SLSA Level 3 och DORA-bevis."
 format-detection: "telephone=no"
 hreflang: "sv"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN gör CDN till ett kryptografiskt säkert, agentstyrbart edge-kontrollplan — zero-trust MCP-gateway, Durable Objects, SLSA Level 3 och DORA-bevis."
+item_description: "CloudCDN gör CDN till ett kryptografiskt säkert, agentstyrbart edge-kontrollplan: zero-trust MCP-gateway, Durable Objects, SLSA Level 3 och DORA-bevis."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN gör CDN till ett kryptografiskt säkert, agentstyrbart edge-kontrollplan — zero-trust MCP-gateway, Durable Objects, SLSA Level 3 och DORA-bevis."
+twitter_description: "CloudCDN gör CDN till ett kryptografiskt säkert, agentstyrbart edge-kontrollplan: zero-trust MCP-gateway, Durable Objects, SLSA Level 3 och DORA-bevis."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotyp för Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: AI-inbyggd edge-ritning med öppen källkod"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN är en ritning med öppen källkod för AI-inbyggd edge — en zero-trust MCP-gateway med 42 verktyg, atomär frekvensbegränsning via Durable Objects, WebAuthn-passkeys, signerade URL:er, SLSA Level 3-proveniens och 3 185 tester vid 100 % täckning, mappade mot DORA, BCBS 239 och Basel III."
+excerpt: "CloudCDN är en ritning med öppen källkod för AI-inbyggd edge: en zero-trust MCP-gateway med 42 verktyg, atomär frekvensbegränsning via Durable Objects, WebAuthn-passkeys, signerade URL:er, SLSA Level 3-proveniens och 3 185 tester vid 100 % täckning, mappade mot DORA, BCBS 239 och Basel III."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -108,11 +108,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Företagsteknik 2026 definieras av konvergensen mellan globalt distribuerad serverlös exekvering och agentbaserad AI. Standard-CDN:er — byggda för statisk filcachning och grundläggande trafikstyrning — är strukturellt föråldrade i en era av aktiv dataorkestrering i realtid. CloudCDN är en ritning med öppen källkod som omvandlar edge till ett aktivt kontrollplan: serverlösa runtimes, tillståndsbärande samordning genom Cloudflare Durable Objects och en zero-trust-gateway för Model Context Protocol (MCP) som låter autonoma AI-agenter driva webbinfrastruktur inom avgränsade, kryptografiskt säkrade operativa ramar.</p>
+<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Företagsteknik 2026 definieras av konvergensen mellan globalt distribuerad serverlös exekvering och agentbaserad AI. Standard-CDN:er, byggda för statisk filcachning och grundläggande trafikstyrning, är strukturellt föråldrade i en era av aktiv dataorkestrering i realtid. CloudCDN är en ritning med öppen källkod som omvandlar edge till ett aktivt kontrollplan: serverlösa runtimes, tillståndsbärande samordning genom Cloudflare Durable Objects och en zero-trust-gateway för Model Context Protocol (MCP) som låter autonoma AI-agenter driva webbinfrastruktur inom avgränsade, kryptografiskt säkrade operativa ramar.</p>
 <p class="post-lead-heading"><strong>Viktiga slutsatser</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Från statisk cache till avgränsat kontrollplan.</strong> CloudCDN flyttar den operativa gränsen till edge och omvandlar CDN-noder till aktiva policygrindar som exekverar beslut om säkerhet, routing och åtkomstkontroll på under en millisekund.</li>
-  <li><strong>Tillståndsbärande edge-samordning.</strong> Cloudflare Durable Objects tillämpar atomär frekvensbegränsning och tillståndssamordning i realtid globalt — inga distribuerade race conditions, inget systemiskt kvotmissbruk mellan edge-regioner.</li>
+  <li><strong>Tillståndsbärande edge-samordning.</strong> Cloudflare Durable Objects tillämpar atomär frekvensbegränsning och tillståndssamordning i realtid globalt: inga distribuerade race conditions, inget systemiskt kvotmissbruk mellan edge-regioner.</li>
   <li><strong>Säker agentbaserad infrastrukturhantering via MCP.</strong> En zero-trust-gateway exponerar 42 specialiserade MCP-verktyg och låter AI-agenter inspektera, konfigurera och driva infrastruktur under kryptografiskt signerade ramar.</li>
   <li><strong>Säkerhet i leveranskedjan som en pipeline-leverans.</strong> SLSA Level 3-byggproveniens via Sigstore/Cosign och 3 185 enhetstester vid 100 % täckning i varje release.</li>
   <li><strong>Bevis på styrelsenivå, inte instrumentpaneler.</strong> Edge-telemetri mappas direkt mot styrelseansvar enligt DORA artikel 5, riskrapportering enligt BCBS 239 och Basel III:s kapitalregler för operativ risk.</li>
@@ -133,7 +133,7 @@ Den referenspunkt med öppen källkod som ligger till grund för denna artikel �
 > - **Durable Objects gör frekvensbegränsningen atomär.** Globalt konsekvent kvottillämpning i realtid stänger det race condition-fönster som eventuellt konsistenta begränsare lämnar öppet för angripare och felfungerande agenter.
 > - **Agenter driver infrastruktur genom 42 avgränsade MCP-verktyg.** Varje anrop valideras mot WebAuthn-passkeys, signerade nyttolaster och OPA-policy innan något exekveras.
 > - **Leveranskedjan är en del av produkten.** SLSA Level 3-proveniens via Sigstore/Cosign länkar kryptografiskt varje release till dess granskade källkod.
-> - **Telemetri är efterlevnadsbevis.** Edge-operationer mappas mot DORA artikel 5, BCBS 239 och Basel III:s kapital för operativ risk — direkt, inte genom rapportering i efterhand.
+> - **Telemetri är efterlevnadsbevis.** Edge-operationer mappas mot DORA artikel 5, BCBS 239 och Basel III:s kapital för operativ risk, direkt, inte genom rapportering i efterhand.
 >
 ---
 
@@ -141,11 +141,11 @@ Den referenspunkt med öppen källkod som ligger till grund för denna artikel �
 
 Företags-IT 2026 har gått från statisk infrastrukturprovisionering till händelsedriven dataorkestrering i realtid. Två marknadskrafter driver skiftet.
 
-Den första är spridningen av agentbaserad AI. Autonoma modeller och programvaruagenter utför nu komplexa operativa uppgifter — automatiserad hotbekämpning, routingbeslut, reskontrabalansering i realtid. De använder inte instrumentpaneler. De anropar verktyg.
+Den första är spridningen av agentbaserad AI. Autonoma modeller och programvaruagenter utför nu komplexa operativa uppgifter: automatiserad hotbekämpning, routingbeslut, reskontrabalansering i realtid. De använder inte instrumentpaneler. De anropar verktyg.
 
 Den andra är den aktiva tillämpningen av [förordningen om digital operativ motståndskraft (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Förordning (EU) 2022/2554 om digital operativ motståndskraft för finanssektorn"). Bankinstitut kan inte längre förlita sig på ogenomskinliga, proprietära tredjeparts-CDN:er. Tillsynsmyndigheterna kräver fullständig insyn i programvarans leveranskedja, verifierbar exitförmåga och oföränderliga kryptografiska granskningsspår.
 
-Centraliserade serverarkitekturer medför latensstraff som realtidsorkestrering inte kan absorbera. Proprietära CDN:er fungerar som svarta lådor som exponerar institut för kompromettering av leveranskedjan som de varken kan se eller bevisa. CloudCDN stänger det gapet med en transparent zero-trust-ritning med öppen källkod som gör edge till ett aktivt kontrollplan. För teknikchefer flyttar den samtalet från kostnaden för efterlevnad till avkastningen på resiliens — Return on Resilience: kapital som bevaras genom automatiserade, granskningsklara operativa pipelines.
+Centraliserade serverarkitekturer medför latensstraff som realtidsorkestrering inte kan absorbera. Proprietära CDN:er fungerar som svarta lådor som exponerar institut för kompromettering av leveranskedjan som de varken kan se eller bevisa. CloudCDN stänger det gapet med en transparent zero-trust-ritning med öppen källkod som gör edge till ett aktivt kontrollplan. För teknikchefer flyttar den samtalet från kostnaden för efterlevnad till avkastningen på resiliens: Return on Resilience: kapital som bevaras genom automatiserade, granskningsklara operativa pipelines.
 
 ## Arkitekturperspektivet
 
@@ -215,28 +215,28 @@ För informationssäkerhetschefer utgör ogenomskinliga proprietära CDN:er en a
 
 CloudCDN ersätter den asymmetrin med en fullt granskningsbar förtroendemodell med öppen källkod, byggd på tre mekanismer:
 
-1. **Matematisk byggproveniens.** Under SLSA Level 3 länkas varje release kryptografiskt till sitt GitHub-repo med öppen källkod. En CISO kan verifiera — matematiskt, inte kontraktuellt — att binären som körs på Cloudflares globala edge-noder innehåller exakt den granskade källkoden.
+1. **Matematisk byggproveniens.** Under SLSA Level 3 länkas varje release kryptografiskt till sitt GitHub-repo med öppen källkod. En CISO kan verifiera (matematiskt, inte kontraktuellt) att binären som körs på Cloudflares globala edge-noder innehåller exakt den granskade källkoden.
 2. **Kontinuerliga, offentliga säkerhetsgranskningar.** Kodbasen utsätts för automatiserade skanningar, offentlig sårbarhetsrapportering och peer-granskade kodrevisioner. Obskuritet är inte en kontroll; granskning är det.
-3. **Ingen leverantörsinlåsning (DORA artikel 28).** DORA kräver att banker kan bevisa en tydlig, testad exitstrategi från kritiska tredjepartsleverantörer. Eftersom CloudCDN är öppen källkod och byggd på serverlösa standardprimitiver kan institut migrera edge-konfigurationer från Cloudflare till andra serverlösa runtimes eller privata Kubernetes-kluster — och bevisa den förmågan för tillsynsmyndigheten.
+3. **Ingen leverantörsinlåsning (DORA artikel 28).** DORA kräver att banker kan bevisa en tydlig, testad exitstrategi från kritiska tredjepartsleverantörer. Eftersom CloudCDN är öppen källkod och byggd på serverlösa standardprimitiver kan institut migrera edge-konfigurationer från Cloudflare till andra serverlösa runtimes eller privata Kubernetes-kluster: och bevisa den förmågan för tillsynsmyndigheten.
 
 ## Mönstret för bankklassad edge
 
 CloudCDN är konstruerad för att möta den globala finanssektorns efterlevnadsstandarder och mappar tekniska edge-operationer direkt mot de ramverk som tillsynsmyndigheterna faktiskt granskar:
 
 - **Modellriskhantering ([amerikanska Feds SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Tillsynsvägledning om modellriskhantering") / brittiska PRA:s SS1/23).** Autonoma modeller som utför operativa uppgifter omfattas av modellriskstyrning. CloudCDN:s MCP-gateway behandlar agentverktyg som kvantitativa modeller: strikta policyramar, loggning i realtid och obligatoriska human-in-the-loop-ingripanden för åtgärder med hög påverkan.
-- **BCBS 239 (aggregering av riskdata).** Genom att fånga, tagga och strukturera transaktionsdata vid edge genereras operativa mätvärden i realtid — i linje med BCBS 239:s krav på dataintegritet, aktualitet och regulatorisk spårbarhet.
+- **BCBS 239 (aggregering av riskdata).** Genom att fånga, tagga och strukturera transaktionsdata vid edge genereras operativa mätvärden i realtid: i linje med BCBS 239:s krav på dataintegritet, aktualitet och regulatorisk spårbarhet.
 - **DORA artikel 5 (styrelseansvar).** Styrelsen bär det yttersta personliga ansvaret för operativ motståndskraft. CloudCDN omvandlar edge-telemetri till kvantifierade, verifierbara bevis som icke-tekniska styrelseledamöter kan ta med sig in i en granskning med personligt ansvar.
-- **Basel III:s kapital för operativ risk.** Banker håller regulatoriskt kapital mot operativ risk. Automatiserad DR-failover och SLSA Level 3-proveniens sänker institutets operativa riskprofil — och bevarar kapital på balansräkningen, inte bara tillfredsställer en revision.
+- **Basel III:s kapital för operativ risk.** Banker håller regulatoriskt kapital mot operativ risk. Automatiserad DR-failover och SLSA Level 3-proveniens sänker institutets operativa riskprofil: och bevarar kapital på balansräkningen, inte bara tillfredsställer en revision.
 
 ## Vad detta innebär per banktyp
 
 ### Globalt systemviktiga banker (G-SIB:er)
 
-G-SIB:er hanterar enorma transaktionsvolymer över flera jurisdiktioner. Prioriteten är att ersätta fragmenterade äldre perimeterkontroller med ett enda, enhetligt edge-plan. Genom att driftsätta CloudCDN-mönstret kan en G-SIB standardisera säkerhetspolicyer, API-gateways och agentstyrning globalt — och generera DORA-kompatibla bevispipelines som en biprodukt av driften i stället för en kvartalsvis kraftsamling.
+G-SIB:er hanterar enorma transaktionsvolymer över flera jurisdiktioner. Prioriteten är att ersätta fragmenterade äldre perimeterkontroller med ett enda, enhetligt edge-plan. Genom att driftsätta CloudCDN-mönstret kan en G-SIB standardisera säkerhetspolicyer, API-gateways och agentstyrning globalt: och generera DORA-kompatibla bevispipelines som en biprodukt av driften i stället för en kvartalsvis kraftsamling.
 
 ### Transaktions- och företagsbanker
 
-För transaktionsbanker är den kundnära produkten ett paket av exekveringshastighet, säkerhet och datatransparens. CloudCDN-mönstret låter dessa banker exponera säkra API-instrumentpaneler och realtidstjänster för likviditetsspårning för företagens treasurers — en resilient edge-position som försvarar företagsinlåning.
+För transaktionsbanker är den kundnära produkten ett paket av exekveringshastighet, säkerhet och datatransparens. CloudCDN-mönstret låter dessa banker exponera säkra API-instrumentpaneler och realtidstjänster för likviditetsspårning för företagens treasurers: en resilient edge-position som försvarar företagsinlåning.
 
 ### Regionala och mindre banker
 
@@ -248,7 +248,7 @@ Operativ motståndskraft är inte längre ett osynligt IT-mätvärde i backoffic
 
 Färdplanen för seniora teknikledare är kort:
 
-1. **Gör bevis till en produkt.** Budgetera för automatiserade, självdokumenterande pipelines vid edge — bevis som genereras av driften, inte sammanställs för revisorn.
+1. **Gör bevis till en produkt.** Budgetera för automatiserade, självdokumenterande pipelines vid edge: bevis som genereras av driften, inte sammanställs för revisorn.
 2. **Gå över till tillståndsbärande edge-kontroll.** Flytta frekvensbegränsning, WAF och identitetsverifiering från centraliserade servrar till atomära edge-primitiver.
 3. **Etablera kryptografiska agentramar.** Tillämpa zero-trust MCP-gateways med passkey- och OPA-validering för varje automatiserat verktygsanrop.
 4. **Kräv byggrevisioner med öppen källkod.** Gör SLSA Level 3-byggproveniens till ett villkor för driftsättning, inte en ambition.
@@ -265,11 +265,11 @@ Traditionella distribuerade frekvensbegränsare bygger på eventuell konsistens,
 
 **Vad gör CloudCDN AI-inbyggt?**
 
-Dess MCP-styrda operationer och agentmedvetna kontrollmodell. Infrastrukturen drivs genom 42 styrda verktyg med kryptografisk identitet och policyramar — designad för autonoma arbetsflöden, inte enbart mänskliga instrumentpaneler.
+Dess MCP-styrda operationer och agentmedvetna kontrollmodell. Infrastrukturen drivs genom 42 styrda verktyg med kryptografisk identitet och policyramar: designad för autonoma arbetsflöden, inte enbart mänskliga instrumentpaneler.
 
 **Ökar öppen källkod risken för zero-day-attacker?**
 
-Nej. Proprietära CDN:er med sluten källkod förlitar sig på säkerhet genom obskuritet. CloudCDN:s kodbas utsätts kontinuerligt för automatiserad testning, offentlig peer-granskning och SLSA Level 3-validering — en verifierbart högre förtroendetröskel.
+Nej. Proprietära CDN:er med sluten källkod förlitar sig på säkerhet genom obskuritet. CloudCDN:s kodbas utsätts kontinuerligt för automatiserad testning, offentlig peer-granskning och SLSA Level 3-validering, en verifierbart högre förtroendetröskel.
 
 ## Referenser
 

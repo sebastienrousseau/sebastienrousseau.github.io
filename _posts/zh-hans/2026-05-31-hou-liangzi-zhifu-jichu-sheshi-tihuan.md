@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "密钥材料漂入深蓝海水——象征针对支付报文的现收割后解密(HNDL)截获;其 RSA 与 ECC 信封将无法在具备密码分析能力的量子计算机面前存活"
+banner_alt: "密钥材料漂入深蓝海水：象征针对支付报文的现收割后解密(HNDL)截获;其 RSA 与 ECC 信封将无法在具备密码分析能力的量子计算机面前存活"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "后量子密码学, PQC 支付, 密码敏捷性, 现收割后解密, HNDL, NIST 后量子标准, ML-KEM, ML-DSA, FIPS 203, FIPS 204, 支付通道迁移, ISO 20022 PQC, SWIFT MT 替换, HSM, PKI 崩塌, 运营韧性, Quantum Computing Cybersecurity Preparedness Act"
 language: "zh-hans"
-excerpt: "现收割后解密把今天受 TLS 保护的支付报文,变成明天被解密后的暴露。ML-KEM 与 ML-DSA 比传统通道当年适配的 RSA 与 ECC 密钥大一个数量级——改造会触发分片、延迟与 HSM 耗尽。2026 年的架构决定,是在监管时钟走完之前打补丁,还是替换。"
+excerpt: "现收割后解密把今天受 TLS 保护的支付报文,变成明天被解密后的暴露。ML-KEM 与 ML-DSA 比传统通道当年适配的 RSA 与 ECC 密钥大一个数量级：改造会触发分片、延迟与 HSM 耗尽。2026 年的架构决定,是在监管时钟走完之前打补丁,还是替换。"
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "zh_CN"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>承载 SWIFT MT 与 ISO 20022 支付的密码学信封,当年是按 RSA-2048 与 ECC 的尺寸设计的。NIST 标准化的后量子算法——ML-KEM(FIPS 203)与 ML-DSA(FIPS 204)——所产生的公钥与签名,体积可达原来的二十倍。把这些载荷塞回传统通道,会引发数据包分片、HSM 耗尽,以及运营团队无法吸收的延迟尾部。现收割后解密(HNDL)取消了等待的选项。2026 年站得住脚的架构选择,是在密码敏捷的通道上替换,而不是打补丁。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>承载 SWIFT MT 与 ISO 20022 支付的密码学信封,当年是按 RSA-2048 与 ECC 的尺寸设计的。NIST 标准化的后量子算法（ML-KEM(FIPS 203)与 ML-DSA(FIPS 204)）所产生的公钥与签名,体积可达原来的二十倍。把这些载荷塞回传统通道,会引发数据包分片、HSM 耗尽,以及运营团队无法吸收的延迟尾部。现收割后解密(HNDL)取消了等待的选项。2026 年站得住脚的架构选择,是在密码敏捷的通道上替换,而不是打补丁。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL 是 2026 年的损失,不是 2035 年的风险。</strong>今天被截获的加密支付流量,会在具备密码分析能力的量子计算机(CRQC)抵达当天被解密——监管时钟早已开始走动。</li>
+  <li><strong>HNDL 是 2026 年的损失,不是 2035 年的风险。</strong>今天被截获的加密支付流量,会在具备密码分析能力的量子计算机(CRQC)抵达当天被解密：监管时钟早已开始走动。</li>
   <li><strong>体积问题打断传统通道。</strong>ML-KEM-768 公钥 1,184 字节;ML-DSA-65 签名 3,309 字节。SWIFT MT 与许多 ISO 20022 实现,从来不是按这个尺寸设计的。</li>
-  <li><strong>改造的有效期以月计,而不是以年计。</strong>把 RSA 从在产通道里替掉,是为替换计划争取时间——它本身不是替换。</li>
+  <li><strong>改造的有效期以月计,而不是以年计。</strong>把 RSA 从在产通道里替掉,是为替换计划争取时间：它本身不是替换。</li>
   <li><strong>密码敏捷性是唯一持久的设计属性。</strong>算法选择必须是配置参数,而不是承重假设。</li>
-  <li><strong>PKI 崩塌是系统性失效模式。</strong>当证书颁发机构的签名算法被攻破,其下所有证书都不再构成证据——这就是要管理的机构层敞口。</li>
+  <li><strong>PKI 崩塌是系统性失效模式。</strong>当证书颁发机构的签名算法被攻破,其下所有证书都不再构成证据：这就是要管理的机构层敞口。</li>
 </ul>
 <p class="post-lead-related"><strong>延伸阅读:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">2026 年量子密码学重置:PQC 标准、QKD 保障,以及银行无法再延迟的迁移工作</a>、<a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">保障账簿:企业金融后量子迁移的董事会级指南</a>、<a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">2026 年最佳云基础设施架构:面向金融服务的 AI 原生、多云、量子感知方案</a>。</p>
 </aside>
 <!-- lead-end -->
 
-今天在生产中对每一笔批发支付进行认证的密码学原语——RSA、ECDSA、ECDH——都有到期日。美国 [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") 在 2022 年底把这个到期日写进了联邦采购法。[BIS 工作论文 No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") 把同一个到期日放进了央行的监管视野。[NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") 与 [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") 已在 2024 年 8 月发布了替代算法。
+今天在生产中对每一笔批发支付进行认证的密码学原语（RSA、ECDSA、ECDH）都有到期日。美国 [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") 在 2022 年底把这个到期日写进了联邦采购法。[BIS 工作论文 No. 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") 把同一个到期日放进了央行的监管视野。[NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") 与 [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") 已在 2024 年 8 月发布了替代算法。
 
 支付基础设施还没消化这意味着什么。
 
@@ -123,9 +123,9 @@ site_software: "Static Site Generator, Rust"
 
 ## 现收割后解密:取消等待选项的威胁模型
 
-HNDL 颠倒了通常的密码学时间线。常规风险评估问的是威胁何时落地。HNDL 问的是今天截获的数据何时对对手有用。对支付报文而言——收款人身份、账号、结构化汇款数据、制裁筛查载荷、行内结算指令——敏感窗口以年到几十年计。这类流量大多此刻已经在某个地方被录下。
+HNDL 颠倒了通常的密码学时间线。常规风险评估问的是威胁何时落地。HNDL 问的是今天截获的数据何时对对手有用。对支付报文而言（收款人身份、账号、结构化汇款数据、制裁筛查载荷、行内结算指令）敏感窗口以年到几十年计。这类流量大多此刻已经在某个地方被录下。
 
-[NSA 的 CNSA 2.0 时间表 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") 给国家安全系统的过渡截止设在 2035 年。金融监管者走得更快——[PRA 关于运营韧性的预期 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") 已把密码敏捷性视为第三方集中度风险。2026 年的预期是,重要支付通道在韧性自评中公布其 PQC 迁移计划。
+[NSA 的 CNSA 2.0 时间表 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") 给国家安全系统的过渡截止设在 2035 年。金融监管者走得更快：[PRA 关于运营韧性的预期 ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") 已把密码敏捷性视为第三方集中度风险。2026 年的预期是,重要支付通道在韧性自评中公布其 PQC 迁移计划。
 
 HNDL 对手今天并不需要 CRQC。对手需要的是:
 
@@ -154,7 +154,7 @@ HNDL 对手今天并不需要 CRQC。对手需要的是:
 - **HSM吞吐量。**已部署 HSM 队列上 ML-DSA 单次签名比 ECDSA 慢 3–10 倍,而这些硬件的密钥/秒预算在日终批处理窗口已经吃紧。
 - **证书链体积。**四级 CA 层级以 ML-DSA 签名重发后,体积从约 6 KB 涨到约 60 KB。到通道的每一次 TLS 握手都要付这笔代价。
 
-改造路径是分别处置这些约束——这边加大缓冲,那边换更快的 HSM,中间盒上加分片容忍。这是一座站得住脚的六个月桥梁,但不是一种架构。
+改造路径是分别处置这些约束：这边加大缓冲,那边换更快的 HSM,中间盒上加分片容忍。这是一座站得住脚的六个月桥梁,但不是一种架构。
 
 ## 改造对替换:定义整个项目的决定
 
@@ -167,7 +167,7 @@ HNDL 对手今天并不需要 CRQC。对手需要的是:
 - 更大的 MT 缓冲,以及在支付 VPN 上更严的 MTU 策略。
 - 在厂商支持 PQC 原语处升级 HSM 固件;不支持处则整体更换 HSM。
 
-这些工作可以做。它不解决底层问题:SWIFT MT 与许多 ISO 20022 实现把密码学信封编码进了一种把算法钉死的报文格式。下一次算法过渡——而且一定会有,无论是 ML-KEM 最终显示出弱点,还是新标准取代它——同一次迁移会在同一条通道上再跑一遍。
+这些工作可以做。它不解决底层问题:SWIFT MT 与许多 ISO 20022 实现把密码学信封编码进了一种把算法钉死的报文格式。下一次算法过渡（而且一定会有,无论是 ML-KEM 最终显示出弱点,还是新标准取代它）同一次迁移会在同一条通道上再跑一遍。
 
 替换意味着接受这样一个事实:密码学层不是报文格式的属性。它是报文格式调用的一个可分离信封服务的属性。具体而言:
 
@@ -198,7 +198,7 @@ PQC 迁移真正要紧的基础设施层次,不是"数据、控制、经济"这�
 
 ### 全球性银行
 
-全球性银行运营着最大的已部署 HSM 队列、最长的证书链,以及对手方之间最复杂的网络路径。主导风险不是算法选择——而是在数百个内部服务和数十个外部对手方之间同时切换算法的协调成本。
+全球性银行运营着最大的已部署 HSM 队列、最长的证书链,以及对手方之间最复杂的网络路径。主导风险不是算法选择：而是在数百个内部服务和数十个外部对手方之间同时切换算法的协调成本。
 
 指令是:把具备 PQC 能力的 CA、密码敏捷的传输边界,以及算法参数化的签名服务,作为 2026 年的工作来投入,先于任何单一通道的改造完成。改造此后就变成一个已知框架内的常规生产变更。没有这个框架,每一次通道改造都会重新打开同一套架构争论。
 
@@ -206,17 +206,17 @@ PQC 迁移真正要紧的基础设施层次,不是"数据、控制、经济"这�
 
 区域性银行的算法面更小,但专业人手按比例也更少。主导风险是 HSM 厂商把银行锁定在自己尚未承诺支持的算法上。
 
-指令是:从 2026 年起,把 PQC 支持——具体说是 ML-KEM 与 ML-DSA,以及经过测试的固件升级路径——写进每一份 HSM 合同续约。没有这一条款的银行,会按厂商的时间表(而不是自己的时间表)被迫硬件更换。
+指令是:从 2026 年起,把 PQC 支持（具体说是 ML-KEM 与 ML-DSA,以及经过测试的固件升级路径）写进每一份 HSM 合同续约。没有这一条款的银行,会按厂商的时间表(而不是自己的时间表)被迫硬件更换。
 
 ### 金融科技与 PSP
 
 支付服务商与金融科技通常坐在银行对手方与商户或终端用户系统之间。其密码学敞口在两侧的 API 边界。
 
-指令是:把混合 TLS 接口——传统加 ML-KEM——发布在面向银行那一侧,作为 2026 年商务对话的入场券。带着已经演示过 PQC 互操作性的金融科技,会在集成周期中赢过尚未起步者。
+指令是:把混合 TLS 接口（传统加 ML-KEM）发布在面向银行那一侧,作为 2026 年商务对话的入场券。带着已经演示过 PQC 互操作性的金融科技,会在集成周期中赢过尚未起步者。
 
 ### 企业财资主管
 
-财资主管不直接运营密码学基础设施。他们消费它——每一个银行 API、每一次安全文件传输、每一份签名确认,都依赖银行的 PKI。
+财资主管不直接运营密码学基础设施。他们消费它：每一个银行 API、每一次安全文件传输、每一份签名确认,都依赖银行的 PKI。
 
 指令是:在 2026 年的每一份银行 RFP 里加三个问题:银行今天在面客 TLS 上用的是哪些 PQC 算法、对 ML-DSA 签名的支付确认有何计划、在 RSA 被弃用之后如何保住历史签名记录的可验证性。无法回答这些问题的银行,正在透露其底层工程准备度的信号。
 
@@ -250,17 +250,17 @@ SLH-DSA(SPHINCS+ 的标准化版本)是基于哈希的,因此只依赖哈希函�
 
 **最该先投入的、杠杆最高的一件事是什么?**
 
-一座具备 PQC 能力、纳入现有 PKI、能够在不打断生产信任的前提下签发双算法证书(RSA 加 ML-DSA)的次级证书颁发机构。它确立了轮换原语。其他工作——传输升级、HSM 分区规划、报文信封变更——都可以围绕它排程。
+一座具备 PQC 能力、纳入现有 PKI、能够在不打断生产信任的前提下签发双算法证书(RSA 加 ML-DSA)的次级证书颁发机构。它确立了轮换原语。其他工作（传输升级、HSM 分区规划、报文信封变更）都可以围绕它排程。
 
 ## 参考资料
 
-- Congress.gov,(2022)。[H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act")。
-- NIST,(2024)。[FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203")。
-- NIST,(2024)。[FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204")。
-- NIST,(2024)。[FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205")。
+- Congress.gov,(2022)。[H.R. 7535：Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act")。
+- NIST,(2024)。[FIPS 203：Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203")。
+- NIST,(2024)。[FIPS 204：Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204")。
+- NIST,(2024)。[FIPS 205：Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205")。
 - NSA,(2022)。[Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0")。
-- BIS,(2024)。[Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208")。
-- Bank of England(PRA),(2024)。[SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21")。
+- BIS,(2024)。[Working Paper No. 1208：Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208")。
+- Bank of England(PRA),(2024)。[SS1/21：Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21")。
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="关于作者"><img alt="Sebastien Rousseau 肖像" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">资深银行技术专家,撰写关于应用型人工智能、ISO 20022 迁移、金融服务后量子密码学,以及批发支付结构性转型的文章。</span><span class="author-credentials">在 HSBC 商业与投资银行、PayPal、Barclays、Shazam、AKQA、Virgin 集团积累二十余年经验。<a href="/about/index.html">完整简介</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ SLH-DSA(SPHINCS+ 的标准化版本)是基于哈希的,因此只依赖哈希函�
 <h2 id="related-heading" class="related-heading">延伸阅读</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="2026 年量子密码学重置:PQC 标准、QKD 保障,以及银行无法再延迟的迁移工作" tabindex="-1"><img alt="2026 年量子安全密码学迁移图:展示 NIST PQC 标准、混合协议工作、QKD 保障、密码敏捷性,以及银行数据风险分层" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">2026 年量子密码学重置:PQC 标准、QKD 保障,以及银行无法再延迟的迁移工作</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="保障账簿:企业金融后量子迁移的董事会级指南" tabindex="-1"><img alt="后量子密码学迁移路线图示意图——企业银行基础设施从 RSA 过渡到 ML-KEM 与 ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">保障账簿:企业金融后量子迁移的董事会级指南</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026 年最佳云基础设施架构:面向金融服务的 AI 原生、多云、量子感知方案" tabindex="-1"><img alt="2026 年六支柱云架构示意图——AI 原生、多云、无服务器、边缘、DevSecOps,以及可持续设计" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026 年最佳云基础设施架构:面向金融服务的 AI 原生、多云、量子感知方案</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="保障账簿:企业金融后量子迁移的董事会级指南" tabindex="-1"><img alt="后量子密码学迁移路线图示意图：企业银行基础设施从 RSA 过渡到 ML-KEM 与 ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">保障账簿:企业金融后量子迁移的董事会级指南</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="2026 年最佳云基础设施架构:面向金融服务的 AI 原生、多云、量子感知方案" tabindex="-1"><img alt="2026 年六支柱云架构示意图：AI 原生、多云、无服务器、边缘、DevSecOps,以及可持续设计" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026 年最佳云基础设施架构:面向金融服务的 AI 原生、多云、量子感知方案</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

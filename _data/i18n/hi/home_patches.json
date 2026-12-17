@@ -1,5 +1,5 @@
 {
-  "_comment": "Hindi (hi) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Hindi (hi) home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,8 +138,8 @@
       ">क्वांटम-सुरक्षित क्रिप्टोग्राफी, ISO 20022 माइग्रेशन और थोक भुगतानों के भविष्य पर हाल का शोध और लेखन।<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>GENIUS Act के तहत स्टेबलकॉइन उपज नहीं दे सकते। BlackRock की BRSRV और BSTBL फ़ाइलिंग्स विकल्प दिखाती हैं — एक टोकनाइज़्ड मनी-मार्केट फ़ंड जो विनियमित स्टेबलकॉइन के साथ-साथ चलता है और एक अनुपालक, समानांतर रेल के माध्यम से उपज प्रदान करता है।</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>GENIUS Act के तहत स्टेबलकॉइन उपज नहीं दे सकते। BlackRock की BRSRV और BSTBL फ़ाइलिंग्स विकल्प दिखाती हैं: एक टोकनाइज़्ड मनी-मार्केट फ़ंड जो विनियमित स्टेबलकॉइन के साथ-साथ चलता है और एक अनुपालक, समानांतर रेल के माध्यम से उपज प्रदान करता है।</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",

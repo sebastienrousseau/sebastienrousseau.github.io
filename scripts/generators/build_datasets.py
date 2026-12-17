@@ -5,7 +5,7 @@
 """Publish the index and scorecard articles as machine-readable datasets.
 
 Eleven articles are named as an Index or a Scorecard and carry the scoring
-framework that earns the name — layers, readiness metrics, weights. All of it
+framework that earns the name: layers, readiness metrics, weights. All of it
 lived in HTML tables only, so the thing that makes the article citable was
 invisible to anything that does not read prose. The pages already emit
 BlogPosting, TechArticle, FAQPage and BreadcrumbList; what was missing was
@@ -20,9 +20,9 @@ table 8) and would have invented a dataset for the 2026-06-27 article, which
 has no index table at all.
 
 Writes, for each declared article:
-  public/data/<slug>.json  — rows as objects, plus the index metadata
-  public/data/<slug>.csv   — the same rows, flat
-  _data/datasets.json      — manifest the postbuild Dataset pass reads
+  public/data/<slug>.json: rows as objects, plus the index metadata
+  public/data/<slug>.csv: the same rows, flat
+  _data/datasets.json: manifest the postbuild Dataset pass reads
 
 The frameworks are qualitative, so the rows become ``variableMeasured``
 (what the index measures) rather than a ranked ItemList: representing a

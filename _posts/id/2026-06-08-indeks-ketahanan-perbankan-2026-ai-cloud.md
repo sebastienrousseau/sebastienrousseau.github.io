@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Foto arsitektur abstrak sebagai kunci visual Indeks Ketahanan Perbankan 2026 — menggabungkan risiko AI, konsentrasi cloud, keamanan tahan-kuantum, kontinuitas pembayaran, dan ketergantungan pihak ketiga kritis ke dalam satu papan skor ketahanan operasional"
+banner_alt: "Foto arsitektur abstrak sebagai kunci visual Indeks Ketahanan Perbankan 2026: menggabungkan risiko AI, konsentrasi cloud, keamanan tahan-kuantum, kontinuitas pembayaran, dan ketergantungan pihak ketiga kritis ke dalam satu papan skor ketahanan operasional"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Indeks Ketahanan Perbankan 2026: AI, Cloud, Kuantum"
 short_name: "sebastienrousseau"
 subtitle: "Ketahanan operasional kini mencakup sistem AI, platform cloud, ketergantungan kriptografi, rail pembayaran, dan penyedia pihak ketiga; bank butuh indeks gabungan."
 tags: "ketahanan perbankan, DORA, risiko AI, konsentrasi cloud, risiko kuantum, ketahanan pembayaran"
-excerpt: "Indeks ketahanan perbankan 2026 — menggabungkan risiko AI, konsentrasi cloud, migrasi tahan-kuantum, kontinuitas pembayaran, dan ketergantungan pihak ketiga kritis ke dalam satu papan skor ketahanan operasional yang dapat dibaca dewan direksi dan otoritas pengawas."
+excerpt: "Indeks ketahanan perbankan 2026: menggabungkan risiko AI, konsentrasi cloud, migrasi tahan-kuantum, kontinuitas pembayaran, dan ketergantungan pihak ketiga kritis ke dalam satu papan skor ketahanan operasional yang dapat dibaca dewan direksi dan otoritas pengawas."
 theme-color: "0, 83, 191"
 title: "Indeks Ketahanan Perbankan 2026: AI, Cloud, Kuantum, Pembayaran, dan Risiko Konsentrasi Pihak Ketiga"
 url: "https://sebastienrousseau.com/id/2026-06-08-indeks-ketahanan-perbankan-2026-ai-cloud"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>Ringkasan.</strong> Indeks ketahanan perbankan 2026 — risiko AI, konsentrasi cloud, migrasi tahan-kuantum, kontinuitas pembayaran, dan ketergantungan pihak ketiga kritis diukur bersama, bukan sebagai lima silo kepatuhan yang terpisah.</p>
+<p class="post-lead-tldr"><strong>Ringkasan.</strong> Indeks ketahanan perbankan 2026: risiko AI, konsentrasi cloud, migrasi tahan-kuantum, kontinuitas pembayaran, dan ketergantungan pihak ketiga kritis diukur bersama, bukan sebagai lima silo kepatuhan yang terpisah.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Ketahanan tidak lagi per-domain.</strong> AI, cloud, kriptografi, pembayaran, dan pihak ketiga membentuk satu permukaan kegagalan yang saling bergantung — indeks mengukur sistem, bukan bagian-bagiannya.</li>
+  <li><strong>Ketahanan tidak lagi per-domain.</strong> AI, cloud, kriptografi, pembayaran, dan pihak ketiga membentuk satu permukaan kegagalan yang saling bergantung: indeks mengukur sistem, bukan bagian-bagiannya.</li>
   <li><strong>Dewan direksi membutuhkan satu papan skor.</strong> RTO, RPO, bukti pemulihan, kemutakhiran uji rencana keluar, dan metrik konsentrasi digabungkan menjadi satu pembacaan yang dapat diselesaikan komite audit dalam satu sesi.</li>
-  <li><strong>DORA adalah kerangka regulasi yang mengikat.</strong> Registri ICT, rencana keluar, TLPT, dan batas konsentrasi pihak ketiga mendefinisikan apa arti "siap" di Uni Eropa — dan otoritas pengawas kini meminta bukti, bukan narasi.</li>
+  <li><strong>DORA adalah kerangka regulasi yang mengikat.</strong> Registri ICT, rencana keluar, TLPT, dan batas konsentrasi pihak ketiga mendefinisikan apa arti "siap" di Uni Eropa: dan otoritas pengawas kini meminta bukti, bukan narasi.</li>
   <li><strong>Migrasi tahan-kuantum adalah metrik ketahanan operasional, bukan metrik keamanan.</strong> Data berumur panjang yang terekspos hari ini akan gagal uji ketahanan di masa depan.</li>
   <li><strong>Konsentrasi pihak ketiga kini bersifat sistemik.</strong> Ketergantungan pada satu hyperscaler, satu PSP, atau satu penyedia LLM memetakan titik kegagalan tunggal pada papan skor ketahanan.</li>
 </ul>

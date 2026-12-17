@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ajansal ödemeler 2026, yapay zeka ajan ödemeleri, Mastercard Agent Pay, Rabobank yapay zeka ödemesi, AP2, A2A, x402, MCP, makine ödeme protokolü, ödeme onayı, Regulation E, EFTA, ödeme sorumluluğu, doğrulanabilir niyet, tokenleştirme, geçiş anahtarları, bankacılık UX, yapay zeka ticareti"
 language: "tr"
-excerpt: "Ajansal ödemeler 2026'da kavramdan canlı işleme geçti — Mastercard ve Rabobank, Agent Pay üzerinden bir Hollanda yapay zeka ajan ödemesini gerçekleştirdi, AP2 tarzı kriptografik mandalar belirginleşiyor ve HM Treasury ödeme hizmetleri düzenlemesinin uyarlanması gerektiğini söylüyor. Bankacılık mimarisi sorusu onay, kimlik, sorumluluk ve mutabakat öncesi kanıttır."
+excerpt: "Ajansal ödemeler 2026'da kavramdan canlı işleme geçti: Mastercard ve Rabobank, Agent Pay üzerinden bir Hollanda yapay zeka ajan ödemesini gerçekleştirdi, AP2 tarzı kriptografik mandalar belirginleşiyor ve HM Treasury ödeme hizmetleri düzenlemesinin uyarlanması gerektiğini söylüyor. Bankacılık mimarisi sorusu onay, kimlik, sorumluluk ve mutabakat öncesi kanıttır."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "tr_TR"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Bankacılıkta Ajansal Ödemeler 2026: Onay ve Sorumluluk"
 short_name: "sebastienrousseau"
-subtitle: "Ajansal ödemeler, ödeme UX'ini insanın tıkladığı işlemden; devredilmiş, sınırlandırılmış ve denetlenebilir yapay zeka yürütmesine taşıyor — bankaları onay, kimlik doğrulama, itiraz yönetimi ve sorumluluğu yeniden tasarlamaya zorluyor."
+subtitle: "Ajansal ödemeler, ödeme UX'ini insanın tıkladığı işlemden; devredilmiş, sınırlandırılmış ve denetlenebilir yapay zeka yürütmesine taşıyor: bankaları onay, kimlik doğrulama, itiraz yönetimi ve sorumluluğu yeniden tasarlamaya zorluyor."
 tags: "ajansal ödemeler, AI ödemeler, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, doğrulanabilir niyet, onay, sorumluluk, Regulation E, EFTA, tokenizasyon, geçiş anahtarları, ödeme UX, bankacılık inovasyonu, ISO 20022, DORA, kuantum sonrası kriptografi, kuantum bilişim, AI, stablecoinler, tokenleştirilmiş mevduat, sınır ötesi ödemeler"
 theme-color: "0, 83, 191"
 title: "Bankacılıkta Ajansal Ödemeler: Onay, Sorumluluk ve 2026 Ödeme UX'i"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 ajansal ödeme planı — onay mandaları, doğrulanabilir niyet, sorumluluk, kart tokeni güvenliği, yapay zeka ödeme protokolleri ve tıkla-öde'den devredilmiş yürütmeye bankacılık UX değişimi."
+item_description: "2026 ajansal ödeme planı: onay mandaları, doğrulanabilir niyet, sorumluluk, kart tokeni güvenliği, yapay zeka ödeme protokolleri ve tıkla-öde'den devredilmiş yürütmeye bankacılık UX değişimi."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 ajansal ödeme planı — onay mandaları, doğrulanabilir niyet, sorumluluk, kart tokeni güvenliği, yapay zeka ödeme protokolleri ve tıkla-öde'den devredilmiş yürütmeye bankacılık UX değişimi."
+twitter_description: "2026 ajansal ödeme planı: onay mandaları, doğrulanabilir niyet, sorumluluk, kart tokeni güvenliği, yapay zeka ödeme protokolleri ve tıkla-öde'den devredilmiş yürütmeye bankacılık UX değişimi."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau'nun Logosu"
 twitter_site: "@wwdseb"
@@ -92,10 +92,10 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>İlk pazar sinyalleri canlıda.</strong> Mastercard + Rabobank Hollanda'da bir yapay zeka ajan ödemesini tamamladı; ajanın kart verilerine doğrudan erişimi engellendi ve tüketici onayı yürütmeden önce kayıt altına alındı.</li>
-  <li><strong>Onay, çekirdek bankacılık ilkesine dönüşüyor.</strong> Kimlik bilgileri, tokenler ve hesap erişim izinleri artık niyeti kanıtlamıyor — AP2 tarzı kriptografik mandalar, kapsamlandırılmış talimatı ve nihai onayı denetlenebilir kanıt olarak kayıt altına alıyor.</li>
+  <li><strong>Onay, çekirdek bankacılık ilkesine dönüşüyor.</strong> Kimlik bilgileri, tokenler ve hesap erişim izinleri artık niyeti kanıtlamıyor: AP2 tarzı kriptografik mandalar, kapsamlandırılmış talimatı ve nihai onayı denetlenebilir kanıt olarak kayıt altına alıyor.</li>
   <li><strong>Sorumluluk (liability) çözülmedi.</strong> Mevcut EFTA / Regulation E / Birleşik Krallık ödeme mevzuatı insan karar vericiyi varsayar; bir ajana hesap erişimi vermenin fiili yetki teşkil edip etmediği sorusu hâlâ açıktır.</li>
-  <li><strong>Birleşik Krallık politikası hareket halinde.</strong> HM Treasury, yapay zeka ajanlarının tüketici ve işletmeler adına ödeme yürütmesinin güvenli benimsenmesini sağlayacak istişareyi başlatacak — ajansal ödemeler yapay zeka kum havuzuna değil, ana akım ödeme düzenlemesine giriyor.</li>
-  <li><strong>Yeni UX devredilmiştir, tıkla-öde değildir.</strong> Ajandan işyerine müzakere, sınırlandırılmış yetki, tokenleştirilmiş kimlik bilgileri, geçiş anahtarları, harcama limitleri ve para hareket etmeden önce üretilen itiraz kanıtı — ajan kimliğini ve manda kapsamını doğrulayamayan banka, ödemenin mutabakata bağlanmasına izin vermemelidir.</li>
+  <li><strong>Birleşik Krallık politikası hareket halinde.</strong> HM Treasury, yapay zeka ajanlarının tüketici ve işletmeler adına ödeme yürütmesinin güvenli benimsenmesini sağlayacak istişareyi başlatacak: ajansal ödemeler yapay zeka kum havuzuna değil, ana akım ödeme düzenlemesine giriyor.</li>
+  <li><strong>Yeni UX devredilmiştir, tıkla-öde değildir.</strong> Ajandan işyerine müzakere, sınırlandırılmış yetki, tokenleştirilmiş kimlik bilgileri, geçiş anahtarları, harcama limitleri ve para hareket etmeden önce üretilen itiraz kanıtı: ajan kimliğini ve manda kapsamını doğrulayamayan banka, ödemenin mutabakata bağlanmasına izin vermemelidir.</li>
 </ul>
 </aside>
 <!-- lead-end -->

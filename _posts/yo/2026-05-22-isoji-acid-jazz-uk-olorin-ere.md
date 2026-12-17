@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 22, 2026"
-description: "Ìsọjí acid jazz UK ní 2026: Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival — groove àti ìmọ̀ orin padà."
+description: "Ìsọjí acid jazz UK ní 2026: Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, groove àti ìmọ̀ orin padà."
 format-detection: "telephone=no"
 hreflang: "yo"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "UK acid jazz 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, ìsọjí jazz UK, jazz funk, soul jazz, àwọn ere orin jazz London"
 language: "yo"
-excerpt: "Ìsọjí acid jazz UK ní 2026 kì í ṣe ìrántí ìgbàanì — ó jẹ́ ẹ̀dá alààyè tí Acid Jazz Records, àwọn olórin ìpele àkọ́kọ́, àwọn àjọ̀dún jazz-funk, àti àwọn músíṣẹ̀ bọ́ọ̀rọ̀ tí groove ń darí wọn ń ṣiṣẹ́ papọ̀ lọ́kan ṣoṣo."
+excerpt: "Ìsọjí acid jazz UK ní 2026 kì í ṣe ìrántí ìgbàanì: ó jẹ́ ẹ̀dá alààyè tí Acid Jazz Records, àwọn olórin ìpele àkọ́kọ́, àwọn àjọ̀dún jazz-funk, àti àwọn músíṣẹ̀ bọ́ọ̀rọ̀ tí groove ń darí wọn ń ṣiṣẹ́ papọ̀ lọ́kan ṣoṣo."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "yo_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ìsọjí acid jazz UK ní 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, àti jazz UK tí groove ń darí rẹ̀."
+item_description: "Ìsọjí acid jazz UK ní 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, àti jazz UK tí groove ń darí rẹ̀."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ìsọjí acid jazz UK ní 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, àti jazz UK tí groove ń darí rẹ̀."
+twitter_description: "Ìsọjí acid jazz UK ní 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival, àti jazz UK tí groove ń darí rẹ̀."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Àkópọ̀ àpilẹ̀kọ">
-<p class="post-lead-tldr"><strong>Ìsọnísókí.</strong> Ìsọjí acid jazz UK ní 2026 kì í ṣe ìrántí ìgbàanì — ó jẹ́ ẹ̀dá alààyè tí Acid Jazz Records, àwọn olórin ìpele àkọ́kọ́, àwọn àjọ̀dún jazz-funk, àti àwọn músíṣẹ̀ bọ́ọ̀rọ̀ tí groove ń darí wọn ń ṣiṣẹ́ papọ̀ lọ́kan ṣoṣo.</p>
+<p class="post-lead-tldr"><strong>Ìsọnísókí.</strong> Ìsọjí acid jazz UK ní 2026 kì í ṣe ìrántí ìgbàanì: ó jẹ́ ẹ̀dá alààyè tí Acid Jazz Records, àwọn olórin ìpele àkọ́kọ́, àwọn àjọ̀dún jazz-funk, àti àwọn músíṣẹ̀ bọ́ọ̀rọ̀ tí groove ń darí wọn ń ṣiṣẹ́ papọ̀ lọ́kan ṣoṣo.</p>
 <p class="post-lead-heading"><strong>Àwọn kókó pàtàkì</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Label.</strong> Àkójọpọ̀ Bandcamp 2026 ti Acid Jazz Records ní Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine, àti Mama Terra.</li>
@@ -107,7 +107,7 @@ site_software: "Static Site Generator, Rust"
 > **Àkọpọ̀ Ìparapọ̀ / Àwọn Kókó Pàtàkì**
 >
 > - **Acid Jazz Records ṣì jẹ́ àkànṣe ìgbékalẹ̀ ìsọmọlórí aṣàlẹ̀.** Àkójọpọ̀ 2026 rẹ̀ ní Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine, àti Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... Àkójọpọ̀ Tuntun Látọ̀dọ̀ Acid Jazz")).
-> - **Bangs & Talbot mú èdè ìpilẹ̀ label náà padà sínú àṣà ìtẹ̀jáde.** Presto Music fi *Smokin' Aces* ti Bangs & Talbot hàn gẹ́gẹ́ bí ìtẹ̀jáde Acid Jazz ní 23 Oṣù Ṣẹ́nu 2026, tí ó mú olùṣáájú acid jazz Chris Bangs àti ọ̀gbọ́n-kọ̀ Mick Talbot padà papọ̀ pẹ̀lú groove, funk, soul, àti àwọn ohun fúsọ̀n àgbáyé ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀ — 2nd January 2026")).
+> - **Bangs & Talbot mú èdè ìpilẹ̀ label náà padà sínú àṣà ìtẹ̀jáde.** Presto Music fi *Smokin' Aces* ti Bangs & Talbot hàn gẹ́gẹ́ bí ìtẹ̀jáde Acid Jazz ní 23 Oṣù Ṣẹ́nu 2026, tí ó mú olùṣáájú acid jazz Chris Bangs àti ọ̀gbọ́n-kọ̀ Mick Talbot padà papọ̀ pẹ̀lú groove, funk, soul, àti àwọn ohun fúsọ̀n àgbáyé ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀: 2nd January 2026")).
 > - **The Brand New Heavies àti Galliano ti padà wọlé sí àwọn olùgbọ́ UK.** The Glasshouse fi The Brand New Heavies pẹ̀lú àwọn àlejò pàtàkì Galliano hàn ní Sage One ní 18 March 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies ní The Glasshouse")).
 > - **The James Taylor Quartet ṣì jẹ́ àkànṣe ẹ̀rọ Hammond tí ó wà láàyè.** Songkick fi JTQ hàn ní Ronnie Scott's ní 30 May 2026 ó sì sọ pé ẹgbẹ́ náà jẹ́ àárín jazz acid funky àti ìpadàbọ̀ Hammond B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet ní Ronnie Scott's Jazz Club")).
 > - **Ètò àjọ̀dún ń mú jazz-funk àti soul ṣọ̀nà nínú ojú gbogbo ènìyàn.** Mostly Jazz Funk & Soul Festival ń ṣiṣẹ́ 10–12 Oṣù Èbìbí 2026 ní Moseley Park pẹ̀lú àwọn olórin bíi Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls, àti Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -131,7 +131,7 @@ Ipa label náà kì í ṣe titọ́jú ìtàn nìkan. Ó pèsè ìtẹ̀síwáj
 
 ### 2. Bangs & Talbot Ṣe Ẹ̀rí Fún Ìgbéṣẹ̀ Studio
 
-Presto Music fojúhàn *Smokin' Aces* ti Bangs & Talbot gẹ́gẹ́ bí ìtẹ̀jáde Acid Jazz 23 Oṣù Ṣẹ́nu 2026, tí ó sọ pé ó jẹ́ ìpadàpọ̀ Chris Bangs àti Mick Talbot pẹ̀lú groove, funk, soul, àti àwọn àwọ̀ fúsọ̀n látọ̀dọ̀ Yúróòpù, Áfríkà, Éṣíà, àti Amẹ́ríkà ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀ — 2nd January 2026")).
+Presto Music fojúhàn *Smokin' Aces* ti Bangs & Talbot gẹ́gẹ́ bí ìtẹ̀jáde Acid Jazz 23 Oṣù Ṣẹ́nu 2026, tí ó sọ pé ó jẹ́ ìpadàpọ̀ Chris Bangs àti Mick Talbot pẹ̀lú groove, funk, soul, àti àwọn àwọ̀ fúsọ̀n látọ̀dọ̀ Yúróòpù, Áfríkà, Éṣíà, àti Amẹ́ríkà ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀: 2nd January 2026")).
 
 Ìyí ṣe pàtàkì nítorí pé ìsọjí acid jazz nílò àwọn ohun-ìmọ̀ studio tuntun, kì í ṣe àwọn ìrìn ọjọ-ìbí nìkan. Ìtẹ̀jáde bíi *Smokin' Aces* sọ fún olùgbọ́ pé ohun náà ṣì lè jẹ́ àkópo, àtọ, àbúmọ̀, àti ṣèítúwọsí ní báyìí.
 
@@ -163,7 +163,7 @@ Iwájú Galliano ṣe pàtàkì nítorí pé ẹgbẹ́ náà dúró fún acid j
 
 ### Bangs & Talbot
 
-Chris Bangs àti Mick Talbot gbé ìbátan jínjìn. *Smokin' Aces* ṣe pàtàkì nítorí pé ó fi acid jazz hàn gẹ́gẹ́ bí èdè àkópo àti ìmúṣẹ tí ó ṣì lè gba àwọn ipa àgbáyé ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀ — 2nd January 2026")).
+Chris Bangs àti Mick Talbot gbé ìbátan jínjìn. *Smokin' Aces* ṣe pàtàkì nítorí pé ó fi acid jazz hàn gẹ́gẹ́ bí èdè àkópo àti ìmúṣẹ tí ó ṣì lè gba àwọn ipa àgbáyé ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀: 2nd January 2026")).
 
 ### Mama Terra àti Àyíká Label Tuntun
 
@@ -224,7 +224,7 @@ The Brand New Heavies pẹ̀lú Galliano ní The Glasshouse àti The James Taylo
 ## Àwọn Ìtọ́kasí
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Upcoming Jazz Releases — 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀").
+- Presto Music, (2026). [Upcoming Jazz Releases: 2nd January 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Àwọn Ìtẹ̀jáde Jazz Tí Ó Ń Bọ̀").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet at Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ ní Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

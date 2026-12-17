@@ -146,7 +146,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="https://news.bankingoncloudnative.com/" title="Banking On Cloud Native on Medium" aria-label="Banking On Cloud Native on Medium" rel="noopener">
-<img alt="Glass and steel atrium of a corporate-investment-banking trading floor — symbolising the open-source, cloud-native CIB stack now anchored around FINOS, the Linux Foundation and Rust libraries" src="https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Glass and steel atrium of a corporate-investment-banking trading floor: symbolising the open-source, cloud-native CIB stack now anchored around FINOS, the Linux Foundation and Rust libraries" src="https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Medium publication</span>
@@ -704,49 +704,49 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-07-08-global-corporate-standard-iso-20022-swift-2026/index.html" title="From Messages to Map: Building a Global Corporate Standard on ISO 20022 and Swift" aria-label="From Messages to Map: Building a Global Corporate Standard on ISO 20022 and Swift">
-<img alt="Interlinked glowing blocks forming a chain across a dark field — harmonised ISO 20022 messages resolving into a connected network, evoking the missing global map that turns structured payment data into a usable corporate standard" src="https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Interlinked glowing blocks forming a chain across a dark field: harmonised ISO 20022 messages resolving into a connected network, evoking the missing global map that turns structured payment data into a usable corporate standard" src="https://cloudcdn.pro/stocks/images/shubham-dhage-yKzECK-O9-k.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Iso 20022 · Swift · Cbpr+</span>
 <h3><a href="/2026-07-08-global-corporate-standard-iso-20022-swift-2026/index.html" title="From Messages to Map: Building a Global Corporate Standard on ISO 20022 and Swift">From Messages to Map: Building a Global Corporate Standard on ISO 20022 and Swift</a></h3>
 <p class="newsroom-meta"><time datetime="2026-07-08">July 8, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The industry finally has a global language for payments. It still does not have a global map for corporates to act on it. ISO 20022 and Swift's CBPR+ harmonised what a payment must say, not how a corporate uses it — the missing interface and behaviour layers, and how banks can build a global corporate standard on the r</p>
+<p class="newsroom-excerpt">The industry finally has a global language for payments. It still does not have a global map for corporates to act on it. ISO 20022 and Swift's CBPR+ harmonised what a payment must say, not how a corporate uses it: the missing interface and behaviour layers, and how banks can build a global corporate standard on the r</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-07-07-corporate-banking-api-standard-agentic-mcp-2026/index.html" title="From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era" aria-label="From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era">
-<img alt="Interlinked glowing blocks forming a chain across a dark field — connected ledger and network nodes, evoking the common, machine-readable API surface corporate banking rails still lack in the agentic era" src="https://cloudcdn.pro/stocks/images/block-chain-3055701.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Interlinked glowing blocks forming a chain across a dark field: connected ledger and network nodes, evoking the common, machine-readable API surface corporate banking rails still lack in the agentic era" src="https://cloudcdn.pro/stocks/images/block-chain-3055701.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Corporate Banking Apis · Iso 20022 · Model Context Protocol</span>
 <h3><a href="/2026-07-07-corporate-banking-api-standard-agentic-mcp-2026/index.html" title="From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era">From Fragmentation to Fault Line: Corporate Banking's Missing API Standard in the Agentic Era</a></h3>
 <p class="newsroom-meta"><time datetime="2026-07-07">July 7, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Retail banking got its API standard a decade ago. Corporate banking never did — and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has stopped being a nuisance and become a fault line. A concrete failure mode, the strategic choice it forces, and what a corpora</p>
+<p class="newsroom-excerpt">Retail banking got its API standard a decade ago. Corporate banking never did: and now that AI agents and the Model Context Protocol have turned integration into a runtime decision, the gap has stopped being a nuisance and become a fault line. A concrete failure mode, the strategic choice it forces, and what a corpora</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-07-03-emerging-technology-risk-horizon-banks-2026/index.html" title="Reading the Emerging-Technology Risk Horizon for Banks in 2026" aria-label="Reading the Emerging-Technology Risk Horizon for Banks in 2026">
-<img alt="Abstract horizon of converging signal lines — AI, synthetic media, and programmable-money rails resolving over a banking skyline, evoking a supervisory scan of emerging-technology risk for financial services in 2026" src="https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract horizon of converging signal lines: AI, synthetic media, and programmable-money rails resolving over a banking skyline, evoking a supervisory scan of emerging-technology risk for financial services in 2026" src="https://cloudcdn.pro/stocks/images/adam-jicha-LM6pMVwlIiI.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Emerging Technology · Horizon Scanning · Fca</span>
 <h3><a href="/2026-07-03-emerging-technology-risk-horizon-banks-2026/index.html" title="Reading the Emerging-Technology Risk Horizon for Banks in 2026">Reading the Emerging-Technology Risk Horizon for Banks in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-07-03">July 3, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Regulators have started scanning the horizon out loud. Reading the 2026 emerging-technology landscape for banks across three converging vectors — personalised AI intelligence, synthetic financial crime, and programmable finance — and a framework for turning weak signals into supervisory action before harm scales.</p>
+<p class="newsroom-excerpt">Regulators have started scanning the horizon out loud. Reading the 2026 emerging-technology landscape for banks across three converging vectors (personalised AI intelligence, synthetic financial crime, and programmable finance) and a framework for turning weak signals into supervisory action before harm scales.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-07-02-certified-blockchains-banking-trust-tc307-assurance-2026/index.html" title="From Evidence to Truth: Why Certified Blockchains Will Define the Next Era of Banking Trust" aria-label="From Evidence to Truth: Why Certified Blockchains Will Define the Next Era of Banking Trust">
-<img alt="Abstract distributed-ledger lattice resolving into a certified audit spine — visualising the shift from retrospective entity audits to continuous, cryptographically-verifiable blockchain assurance for wholesale banking" src="https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract distributed-ledger lattice resolving into a certified audit spine: visualising the shift from retrospective entity audits to continuous, cryptographically-verifiable blockchain assurance for wholesale banking" src="https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Certified Blockchain · Distributed Ledger · Iso/Iec Tc 307</span>
 <h3><a href="/2026-07-02-certified-blockchains-banking-trust-tc307-assurance-2026/index.html" title="From Evidence to Truth: Why Certified Blockchains Will Define the Next Era of Banking Trust">From Evidence to Truth: Why Certified Blockchains Will Define the Next Era of Banking Trust</a></h3>
 <p class="newsroom-meta"><time datetime="2026-07-02">July 2, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Immutability is not institutional trust. The 2026 Certified Blockchain Index scores ledger governance, consensus integrity, cryptography, smart-contract assurance and audit observability on a 0–5 CMM, mapped to DORA, CPMI-IOSCO PFMI, ISO/IEC TC 307 and Basel III — turning engineering metrics into board-auditable financ</p>
+<p class="newsroom-excerpt">Immutability is not institutional trust. The 2026 Certified Blockchain Index scores ledger governance, consensus integrity, cryptography, smart-contract assurance and audit observability on a 0–5 CMM, mapped to DORA, CPMI-IOSCO PFMI, ISO/IEC TC 307 and Basel III: turning engineering metrics into board-auditable financ</p>
 </div>
 </article>
 
@@ -764,7 +764,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-29-post-quantum-security-scorecard-board-level-fiduciary-agility-2026/index.html" title="The 2026 Post-Quantum Security Scorecard: A Board-Level Metric Framework" aria-label="The 2026 Post-Quantum Security Scorecard: A Board-Level Metric Framework">
-<img alt="Abstract digital boardroom table dissolving into quantum lattices — visualising the strategic governance required to migrate core banking infrastructure to FIPS 203 and 204" src="https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract digital boardroom table dissolving into quantum lattices: visualising the strategic governance required to migrate core banking infrastructure to FIPS 203 and 204" src="https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Post-Quantum Cryptography · Cryptography · Banking</span>
@@ -776,31 +776,31 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-28-open-source-finos-cloud-native-cib-stack-2026/index.html" title="Open Source, FINOS and the Cloud-Native CIB Stack" aria-label="Open Source, FINOS and the Cloud-Native CIB Stack">
-<img alt="Glass and steel atrium of a corporate-investment-banking trading floor — symbolising the open-source, cloud-native CIB stack now anchored around FINOS, the Linux Foundation and Rust libraries" src="https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Glass and steel atrium of a corporate-investment-banking trading floor: symbolising the open-source, cloud-native CIB stack now anchored around FINOS, the Linux Foundation and Rust libraries" src="https://cloudcdn.pro/stocks/images/joe-taylor-T3o-XtCfe6U.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Open Source Banking · Finos · Linux Foundation</span>
 <h3><a href="/2026-06-28-open-source-finos-cloud-native-cib-stack-2026/index.html" title="Open Source, FINOS and the Cloud-Native CIB Stack">Open Source, FINOS and the Cloud-Native CIB Stack</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-28">June 28, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Morgan Stanley, JPMorgan and Citi are doubling down on FINOS and the Linux Foundation. A Rust-and-zero-dependency stack — noyalib, http-handle, hsh, KyberLib — shows what the cloud-native CIB stack looks like in 2026 under PSD3, FiDA and DORA.</p>
+<p class="newsroom-excerpt">Morgan Stanley, JPMorgan and Citi are doubling down on FINOS and the Linux Foundation. A Rust-and-zero-dependency stack (noyalib, http-handle, hsh, KyberLib) shows what the cloud-native CIB stack looks like in 2026 under PSD3, FiDA and DORA.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-27-agentic-treasury-co-pilots-autonomous-treasury-production-2026/index.html" title="Agentic Treasury 2026: From Autonomous Treasury Index to Production-Grade Co-Pilots" aria-label="Agentic Treasury 2026: From Autonomous Treasury Index to Production-Grade Co-Pilots">
-<img alt="Trading-floor light over a modern bank atrium — symbolising agentic treasury co-pilots rebalancing intraday liquidity inside policy bands, under SR 11-7 and EU AI Act controls" src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Trading-floor light over a modern bank atrium: symbolising agentic treasury co-pilots rebalancing intraday liquidity inside policy bands, under SR 11-7 and EU AI Act controls" src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-ai-7.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Agentic Ai · Treasury Co-Pilots · Autonomous Treasury</span>
 <h3><a href="/2026-06-27-agentic-treasury-co-pilots-autonomous-treasury-production-2026/index.html" title="Agentic Treasury 2026: From Autonomous Treasury Index to Production-Grade Co-Pilots">Agentic Treasury 2026: From Autonomous Treasury Index to Production-Grade Co-Pilots</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-27">June 27, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Agentic treasury co-pilots are moving from controlled pilots into production in 2026. The pattern is consistent across CIB treasuries: agents read ISO 20022 cash data, call bounded tools, and rebalance liquidity inside policy bands — with SR 11-7, DORA, and EU AI Act controls wrapped around them.</p>
+<p class="newsroom-excerpt">Agentic treasury co-pilots are moving from controlled pilots into production in 2026. The pattern is consistent across CIB treasuries: agents read ISO 20022 cash data, call bounded tools, and rebalance liquidity inside policy bands, with SR 11-7, DORA, and EU AI Act controls wrapped around them.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-26-post-quantum-banking-resilience-index-eo-14409-fiduciary-crypto-agility-2026/index.html" title="The Post-Quantum Banking Resilience Index in 2026: EO 14409, Global Deadlines, and Fiduciary Cryptographic Agility" aria-label="The Post-Quantum Banking Resilience Index in 2026: EO 14409, Global Deadlines, and Fiduciary Cryptographic Agility">
-<img alt="Abstract quantum-blue light field — symbolising the post-quantum banking resilience index and the migration of financial cryptography to ML-KEM, ML-DSA and SLH-DSA" src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA-1920.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract quantum-blue light field: symbolising the post-quantum banking resilience index and the migration of financial cryptography to ML-KEM, ML-DSA and SLH-DSA" src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA-1920.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Post-Quantum Cryptography · Eo 14409 · Anssi</span>
@@ -812,43 +812,43 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-26-always-on-cib-cyber-recovery-fallback-rails-quantum-safe-treasury-2026/index.html" title="Always-On CIB: Cyber Recovery, Fallback Rails and Quantum-Safe Treasury" aria-label="Always-On CIB: Cyber Recovery, Fallback Rails and Quantum-Safe Treasury">
-<img alt="Steel suspension bridge cables under storm light — symbolising redundant fallback rails, cyber recovery and quantum-safe treasury keeping a corporate and investment bank always on under DORA" src="https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Steel suspension bridge cables under storm light: symbolising redundant fallback rails, cyber recovery and quantum-safe treasury keeping a corporate and investment bank always on under DORA" src="https://cloudcdn.pro/stocks/images/roman-synkevych-vXInUOv1n84.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Cyber Recovery · Fallback Rails · Operational Resilience</span>
 <h3><a href="/2026-06-26-always-on-cib-cyber-recovery-fallback-rails-quantum-safe-treasury-2026/index.html" title="Always-On CIB: Cyber Recovery, Fallback Rails and Quantum-Safe Treasury">Always-On CIB: Cyber Recovery, Fallback Rails and Quantum-Safe Treasury</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-26">June 26, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Corporate and investment banks now treat cyber recovery, ISO 20022 fallback rails across RTGS, instant and tokenised networks, and quantum-safe treasury controls as one always-on operating model — the board-grade response to DORA Articles 5 and 6, FHE, QKD and PQC primitives, and ICT third-party concentration risk.</p>
+<p class="newsroom-excerpt">Corporate and investment banks now treat cyber recovery, ISO 20022 fallback rails across RTGS, instant and tokenised networks, and quantum-safe treasury controls as one always-on operating model: the board-grade response to DORA Articles 5 and 6, FHE, QKD and PQC primitives, and ICT third-party concentration risk.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-25-quantum-dawn-cib-kyberlib-quantum-resilient-payments-stack-2026/index.html" title="Quantum Dawn for CIB: From KyberLib to a Quantum-Resilient Payments Stack" aria-label="Quantum Dawn for CIB: From KyberLib to a Quantum-Resilient Payments Stack">
-<img alt="Aerial view of a global financial district at dawn — symbolising the post-quantum dawn for corporate and investment banking and the transition from KyberLib to an enterprise-wide quantum-resilient payments stack" src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Aerial view of a global financial district at dawn: symbolising the post-quantum dawn for corporate and investment banking and the transition from KyberLib to an enterprise-wide quantum-resilient payments stack" src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-3.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Post-Quantum Cryptography · Kyberlib · Ml-Kem</span>
 <h3><a href="/2026-06-25-quantum-dawn-cib-kyberlib-quantum-resilient-payments-stack-2026/index.html" title="Quantum Dawn for CIB: From KyberLib to a Quantum-Resilient Payments Stack">Quantum Dawn for CIB: From KyberLib to a Quantum-Resilient Payments Stack</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-25">June 25, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">BIS Quantum Dawn and the G7 January 2026 PQC roadmap have moved post-quantum cryptography from research to board agenda. This piece extends KyberLib from a toolkit into an enterprise CIB transition programme — covering high-value rails, trade finance, custody, and the disclosures regulators are now asking for.</p>
+<p class="newsroom-excerpt">BIS Quantum Dawn and the G7 January 2026 PQC roadmap have moved post-quantum cryptography from research to board agenda. This piece extends KyberLib from a toolkit into an enterprise CIB transition programme: covering high-value rails, trade finance, custody, and the disclosures regulators are now asking for.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-25-global-payments-outlook-agentic-invisible-real-time-2026/index.html" title="The 2026 Global Payments Outlook: Operating Model, Risk, and Revenue in an Agentic, Invisible, Real-Time World" aria-label="The 2026 Global Payments Outlook: Operating Model, Risk, and Revenue in an Agentic, Invisible, Real-Time World">
-<img alt="Aerial dawn view of a major financial centre at the edge of land and sea — symbolising the convergence of agentic commerce, invisible payments, and real-time treasury infrastructure in the 2026 global payments cycle" src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Aerial dawn view of a major financial centre at the edge of land and sea: symbolising the convergence of agentic commerce, invisible payments, and real-time treasury infrastructure in the 2026 global payments cycle" src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q-1920.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Global Payments Outlook · Agentic Commerce · Mcp</span>
 <h3><a href="/2026-06-25-global-payments-outlook-agentic-invisible-real-time-2026/index.html" title="The 2026 Global Payments Outlook: Operating Model, Risk, and Revenue in an Agentic, Invisible, Real-Time World">The 2026 Global Payments Outlook: Operating Model, Risk, and Revenue in an Agentic, Invisible, Real-Time World</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-25">June 25, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The 2026 global payments cycle is defined by three converging forces — agentic commerce, invisible embedded payments, and real-time execution — sitting on top of a tokenised unified ledger under Project Agorá and a hard November 2026 SWIFT structured-address cut-over. This piece synthesises the J.P. Morgan, Global Paym</p>
+<p class="newsroom-excerpt">The 2026 global payments cycle is defined by three converging forces (agentic commerce, invisible embedded payments, and real-time execution) sitting on top of a tokenised unified ledger under Project Agorá and a hard November 2026 SWIFT structured-address cut-over. This piece synthesises the J.P. Morgan, Global Paym</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-24-cross-border-iso-20022-open-finance-tokenised-deposits-treasury-2026/index.html" title="Cross-Border 2026: ISO 20022, Open Finance and Tokenised Deposits in Corporate Treasury" aria-label="Cross-Border 2026: ISO 20022, Open Finance and Tokenised Deposits in Corporate Treasury">
-<img alt="Container ship at a deepwater port at dawn — symbolising the multi-rail, cross-border movement of corporate value across ISO 20022, open finance, and tokenised-deposit settlement networks in 2026" src="https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Container ship at a deepwater port at dawn: symbolising the multi-rail, cross-border movement of corporate value across ISO 20022, open finance, and tokenised-deposit settlement networks in 2026" src="https://cloudcdn.pro/stocks/images/viktor-forgacs-KxVRDiFdTVo.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Cross-Border Payments · Iso 20022 · Open Finance</span>
@@ -860,7 +860,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/index.html" title="From Pain.001 to Programmable Liquidity: ISO 20022 as the Autonomic Nervous System of Treasury in 2026" aria-label="From Pain.001 to Programmable Liquidity: ISO 20022 as the Autonomic Nervous System of Treasury in 2026">
-<img alt="Steel arteries of a modern clearing centre at dawn — symbolising ISO 20022 pain.001 and pacs.008 as the autonomic nervous system carrying programmable liquidity across global treasury, SWIFT MX, and CBPR+ rails" src="https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Steel arteries of a modern clearing centre at dawn: symbolising ISO 20022 pain.001 and pacs.008 as the autonomic nervous system carrying programmable liquidity across global treasury, SWIFT MX, and CBPR+ rails" src="https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Iso 20022 · Pain.001 · Pacs.008</span>
@@ -872,7 +872,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026/index.html" title="Securing Password Management in Enterprise Banking: Multi-Algorithm Hashing and Upgrades with hsh" aria-label="Securing Password Management in Enterprise Banking: Multi-Algorithm Hashing and Upgrades with hsh">
-<img alt="Close-up of a developer terminal scrolling Rust compiler output — the visible discipline of a memory-safe, audit-able cryptographic substrate beneath an enterprise banking authentication estate" src="https://cloudcdn.pro/stocks/images/rustlogs.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Close-up of a developer terminal scrolling Rust compiler output: the visible discipline of a memory-safe, audit-able cryptographic substrate beneath an enterprise banking authentication estate" src="https://cloudcdn.pro/stocks/images/rustlogs.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Hsh · Rust · Banking</span>
@@ -890,13 +890,13 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">2026 Banking Architecture · Operational Resilience · Dora</span>
 <h3><a href="/2026-06-21-banking-architecture-whitepaper/index.html" title="2026 Banking Architecture: A Framework for Operational Resilience">2026 Banking Architecture: A Framework for Operational Resilience</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-21">June 21, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">A three-pillar framework for Tier-1 CIB and corporate treasury — cryptographic stewardship, ISO 20022 as the autonomic data substrate, and rail-agnostic orchestration — designed for DORA-grade operational resilience.</p>
+<p class="newsroom-excerpt">A three-pillar framework for Tier-1 CIB and corporate treasury (cryptographic stewardship, ISO 20022 as the autonomic data substrate, and rail-agnostic orchestration) designed for DORA-grade operational resilience.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026/index.html" title="http-handle: High-Performance, Zero-Dependency Edge Ingress for Banking in 2026" aria-label="http-handle: High-Performance, Zero-Dependency Edge Ingress for Banking in 2026">
-<img alt="Abstract circuit-board cityscape at night — visualising the banking edge where kernel-level zero-copy transfers, mTLS handshakes, and JWT validation converge in a single statically linked binary" src="https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract circuit-board cityscape at night: visualising the banking edge where kernel-level zero-copy transfers, mTLS handshakes, and JWT validation converge in a single statically linked binary" src="https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Http-Handle · Rust · Banking</span>
@@ -908,7 +908,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026/index.html" title="Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026" aria-label="Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026">
-<img alt="Architectural geometry under structured light — symbolising HTML Generator's role as a compile-gated Markdown-to-HTML pipeline for accessible, SEO-ready, sandboxed publishing infrastructure" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Architectural geometry under structured light: symbolising HTML Generator's role as a compile-gated Markdown-to-HTML pipeline for accessible, SEO-ready, sandboxed publishing infrastructure" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Html-Generator · Rust · Markdown</span>
@@ -920,19 +920,19 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/index.html" title="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026" aria-label="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026">
-<img alt="Architectural geometry under dramatic light — symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration" src="https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Architectural geometry under dramatic light: symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration" src="https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Safer Rust Yaml Parser · Noyalib · Yaml 1.2</span>
 <h3><a href="/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/index.html" title="Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026">Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-18">June 18, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">NoyaLib is a safer Rust YAML stack — zero unsafe blocks, 406/406 YAML 1.2 spec compliance, lossless Concrete Syntax Tree, JSON-Schema (Draft 2020-12) validation, and MCP/WASM bindings — engineered for AI agents, Kubernetes, CI/CD, and the configuration control plane behind financial infrastructure.</p>
+<p class="newsroom-excerpt">NoyaLib is a safer Rust YAML stack: zero unsafe blocks, 406/406 YAML 1.2 spec compliance, lossless Concrete Syntax Tree, JSON-Schema (Draft 2020-12) validation, and MCP/WASM bindings: engineered for AI agents, Kubernetes, CI/CD, and the configuration control plane behind financial infrastructure.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-17-economist-commercialising-quantum-summit-2026/index.html" title="From Qubits to Profits: Strategic Takeaways from the Economist's 5th Annual Commercialising Quantum Global 2026 Summit" aria-label="From Qubits to Profits: Strategic Takeaways from the Economist's 5th Annual Commercialising Quantum Global 2026 Summit">
-<img alt="Stage view from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit in London — symbolising quantum technology's transition from physics research to enterprise-ready workflows" src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Stage view from the Economist Impact 5th Annual Commercialising Quantum Global 2026 summit in London: symbolising quantum technology's transition from physics research to enterprise-ready workflows" src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Quantum · Post-Quantum Cryptography · Nist Ml-Kem</span>
@@ -944,109 +944,109 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/index.html" title="AI-Aware Dotfiles in 2026: Building a Secure, Reproducible Developer Workstation for MCP, SLSA, and Multi-Shell Parity" aria-label="AI-Aware Dotfiles in 2026: Building a Secure, Reproducible Developer Workstation for MCP, SLSA, and Multi-Shell Parity">
-<img alt="Developer workstation in low light — symbolising AI-aware, reproducible, secure dotfiles for MCP servers, SLSA signing, age/SOPS secrets, and multi-shell parity" src="https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Developer workstation in low light: symbolising AI-aware, reproducible, secure dotfiles for MCP servers, SLSA signing, age/SOPS secrets, and multi-shell parity" src="https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Dotfiles · Developer Tools · Mcp</span>
 <h3><a href="/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/index.html" title="AI-Aware Dotfiles in 2026: Building a Secure, Reproducible Developer Workstation for MCP, SLSA, and Multi-Shell Parity">AI-Aware Dotfiles in 2026: Building a Secure, Reproducible Developer Workstation for MCP, SLSA, and Multi-Shell Parity</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-16">June 16, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">AI-aware dotfiles in 2026 treat the developer workstation as supply-chain infrastructure — declarative chezmoi-managed configuration with MCP awareness, SLSA-signed releases, age/SOPS secrets, sub-second startup, and macOS/Linux/WSL parity.</p>
+<p class="newsroom-excerpt">AI-aware dotfiles in 2026 treat the developer workstation as supply-chain infrastructure: declarative chezmoi-managed configuration with MCP awareness, SLSA-signed releases, age/SOPS secrets, sub-second startup, and macOS/Linux/WSL parity.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026/index.html" title="Building pacs.008 Automation for the ISO 20022 Interbank Era in 2026" aria-label="Building pacs.008 Automation for the ISO 20022 Interbank Era in 2026">
-<img alt="Office worker with voice assistant and laptop — symbolising the structured, machine-readable interbank payment messages that pacs.008 automation makes programmable" src="https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Office worker with voice assistant and laptop: symbolising the structured, machine-readable interbank payment messages that pacs.008 automation makes programmable" src="https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Pacs.008 · Iso 20022 · Interbank Payments</span>
 <h3><a href="/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026/index.html" title="Building pacs.008 Automation for the ISO 20022 Interbank Era in 2026">Building pacs.008 Automation for the ISO 20022 Interbank Era in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-15">June 15, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">pacs008 is an open-source Python toolkit that makes ISO 20022 FI-to-FI customer credit transfer messages programmable — structured addresses, validation, routing, compliance hooks, and the SWIFT November 2026 deadline baked in as defaults.</p>
+<p class="newsroom-excerpt">pacs008 is an open-source Python toolkit that makes ISO 20022 FI-to-FI customer credit transfer messages programmable: structured addresses, validation, routing, compliance hooks, and the SWIFT November 2026 deadline baked in as defaults.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026/index.html" title="From Bank Statements to Unified Transaction Intelligence: Building an Open-Source Parser for Treasury Teams" aria-label="From Bank Statements to Unified Transaction Intelligence: Building an Open-Source Parser for Treasury Teams">
-<img alt="Modern finance office workspace at night — symbolising the unified transaction intelligence that BankStatementParser builds from CAMT, PAIN.001, MT940, OFX, CSV, and scanned PDFs" src="https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Modern finance office workspace at night: symbolising the unified transaction intelligence that BankStatementParser builds from CAMT, PAIN.001, MT940, OFX, CSV, and scanned PDFs" src="https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Bankstatementparser · Treasury · Bank Statements</span>
 <h3><a href="/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026/index.html" title="From Bank Statements to Unified Transaction Intelligence: Building an Open-Source Parser for Treasury Teams">From Bank Statements to Unified Transaction Intelligence: Building an Open-Source Parser for Treasury Teams</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-14">June 14, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">BankStatementParser is an open-source Python toolkit that turns CAMT, PAIN.001, MT940, OFX/QFX, CSV, and scanned PDFs into a unified transaction model treasury can audit — deterministic parsers, LLM fallback, OCR, balance verification, and review.</p>
+<p class="newsroom-excerpt">BankStatementParser is an open-source Python toolkit that turns CAMT, PAIN.001, MT940, OFX/QFX, CSV, and scanned PDFs into a unified transaction model treasury can audit: deterministic parsers, LLM fallback, OCR, balance verification, and review.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/index.html" title="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code">
-<img alt="Aerial view of the City of London at dusk — symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Aerial view of the City of London at dusk: symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Kyberlib · Post-Quantum Cryptography · Quantum-Safe Banking</span>
 <h3><a href="/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/index.html" title="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-12">June 12, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">KyberLib turns the post-quantum banking migration from policy paper into inspectable Rust — FIPS 203 ML-KEM key encapsulation, hybrid classical-plus-quantum handshakes, no_std compilation for HSMs, crypto-agile abstraction boundaries, and the DORA Article 5 governance evidence boards now need.</p>
+<p class="newsroom-excerpt">KyberLib turns the post-quantum banking migration from policy paper into inspectable Rust: FIPS 203 ML-KEM key encapsulation, hybrid classical-plus-quantum handshakes, no_std compilation for HSMs, crypto-agile abstraction boundaries, and the DORA Article 5 governance evidence boards now need.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/index.html" title="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026" aria-label="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026">
-<img alt="Glowing data-centre rack stack at night — symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on" src="https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Glowing data-centre rack stack at night: symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on" src="https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Cloudcdn · Open Source · Cdn</span>
 <h3><a href="/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/index.html" title="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-11">June 11, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">CloudCDN is an open-source blueprint for the AI-native edge — a zero-trust MCP gateway with 42 tools, atomic Durable Objects rate limiting, WebAuthn passkeys, signed URLs, SLSA Level 3 provenance, and 3,185 tests at 100% coverage, mapped to DORA, BCBS 239, and Basel III.</p>
+<p class="newsroom-excerpt">CloudCDN is an open-source blueprint for the AI-native edge: a zero-trust MCP gateway with 42 tools, atomic Durable Objects rate limiting, WebAuthn passkeys, signed URLs, SLSA Level 3 provenance, and 3,185 tests at 100% coverage, mapped to DORA, BCBS 239, and Basel III.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026/index.html" title="The Banking Resilience Index in 2026: AI, Cloud, Quantum, Payments, and Third-Party Concentration Risk" aria-label="The Banking Resilience Index in 2026: AI, Cloud, Quantum, Payments, and Third-Party Concentration Risk">
-<img alt="Abstract architectural photograph used as the visual key for the 2026 Banking Resilience Index — combining AI risk, cloud concentration, quantum-safe security, payment continuity, and critical third-party dependency into one operational-resilience scoreboard" src="https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract architectural photograph used as the visual key for the 2026 Banking Resilience Index: combining AI risk, cloud concentration, quantum-safe security, payment continuity, and critical third-party dependency into one operational-resilience scoreboard" src="https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Banking Resilience · Dora · Ai Risk</span>
 <h3><a href="/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026/index.html" title="The Banking Resilience Index in 2026: AI, Cloud, Quantum, Payments, and Third-Party Concentration Risk">The Banking Resilience Index in 2026: AI, Cloud, Quantum, Payments, and Third-Party Concentration Risk</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-08">June 8, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">A 2026 banking resilience index — combining AI risk, cloud concentration, quantum-safe migration, payment continuity, and critical third-party dependency into one operational-resilience scoreboard the board and supervisor can both read.</p>
+<p class="newsroom-excerpt">A 2026 banking resilience index: combining AI risk, cloud concentration, quantum-safe migration, payment continuity, and critical third-party dependency into one operational-resilience scoreboard the board and supervisor can both read.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/index.html" title="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control" aria-label="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control">
-<img alt="Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index — measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control" src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Abstract architectural photograph used as the visual key for the 2026 Autonomous Treasury Index: measuring agentic treasury workflows, programmable liquidity, tokenised deposits, real-time payments, and automated cash control" src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Treasury · Agentic Ai · Programmable Liquidity</span>
 <h3><a href="/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/index.html" title="The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control">The Autonomous Treasury Index in 2026: Agentic Treasury, Programmable Liquidity, Tokenised Deposits, and Real-Time Cash Control</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-07">June 7, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">A 2026 autonomous treasury readiness index — measuring agentic treasury workflows, programmable liquidity coverage, tokenised deposit integration, real-time payment orchestration, and automated cash control as one operating-model fabric.</p>
+<p class="newsroom-excerpt">A 2026 autonomous treasury readiness index: measuring agentic treasury workflows, programmable liquidity coverage, tokenised deposit integration, real-time payment orchestration, and automated cash control as one operating-model fabric.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026/index.html" title="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement" aria-label="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement">
-<img alt="Visual register for the wholesale-payments shift in 2026 — messaging migration giving way to programmable settlement across ISO 20022, tokenised deposits, real-time rails, and cross-border atomicity." src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Visual register for the wholesale-payments shift in 2026: messaging migration giving way to programmable settlement across ISO 20022, tokenised deposits, real-time rails, and cross-border atomicity." src="https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Wholesale Payments · Iso 20022 · Tokenised Deposits</span>
 <h3><a href="/2026-06-06-wholesale-payments-index-iso20022-tokenised-deposits-cross-border-2026/index.html" title="The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement">The Wholesale Payments Index in 2026: ISO 20022, Tokenised Deposits, Real-Time Rails, and Cross-Border Settlement</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-06">June 6, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">An index framework for measuring wholesale-payments readiness in 2026: ISO 20022 structured-address compliance ahead of SWIFT's November 2026 milestone, tokenised-deposit settlement, BIS Project Agorá cross-border atomicity, real-time rail orchestration, and liquidity efficiency. Four percentages — structured-data comp</p>
+<p class="newsroom-excerpt">An index framework for measuring wholesale-payments readiness in 2026: ISO 20022 structured-address compliance ahead of SWIFT's November 2026 milestone, tokenised-deposit settlement, BIS Project Agorá cross-border atomicity, real-time rail orchestration, and liquidity efficiency. Four percentages: structured-data comp</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026/index.html" title="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience" aria-label="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience">
-<img alt="Circuit-board pattern resolving into a cityscape skyline — the visual register chosen for cloud-native banking: platform-engineering primitives stitched into the bank's operational fabric." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Circuit-board pattern resolving into a cityscape skyline: the visual register chosen for cloud-native banking: platform-engineering primitives stitched into the bank's operational fabric." src="https://cloudcdn.pro/stocks/images/quang-nguyen-vinh-2649403-1920.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Cloud Native Banking · Dora · Platform Engineering</span>
 <h3><a href="/2026-06-05-cloud-native-banking-index-dora-resilience-platform-engineering-2026/index.html" title="The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience">The Cloud Native Banking Index in 2026: DORA, Platform Engineering, Sovereign Cloud, and Operational Resilience</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-05">June 5, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">An engineering blueprint for cloud-native banking in DORA audit phase. Five platform-engineering primitives — Kubernetes paved roads, Backstage portal, GitOps via ArgoCD, Open Policy Agent admission, OpenTelemetry end-to-end — produce Article 8 register evidence at the speed of the pipeline. Tested exit-execution annua</p>
+<p class="newsroom-excerpt">An engineering blueprint for cloud-native banking in DORA audit phase. Five platform-engineering primitives (Kubernetes paved roads, Backstage portal, GitOps via ArgoCD, Open Policy Agent admission, OpenTelemetry end-to-end) produce Article 8 register evidence at the speed of the pipeline. Tested exit-execution annua</p>
 </div>
 </article>
 
@@ -1070,43 +1070,43 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Agentic Ai · Banking Ai · Ai Governance</span>
 <h3><a href="/2026-06-03-agentic-ai-index-banks-autonomy-governance-auditability-2026/index.html" title="The Agentic AI Index for Banks in 2026: Measuring Autonomy, Governance, Auditability, and Business Impact">The Agentic AI Index for Banks in 2026: Measuring Autonomy, Governance, Auditability, and Business Impact</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-03">June 3, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">An engineering blueprint for agentic AI in tier-1 banks: classify by permissions not intelligence, treat every production agent as an SR 11-7 / SS1/23 model from day one, and build the five-component control plane — OAuth-scoped service accounts, deterministic semantic routing, OPA policy gates, immutable WORM audit lo</p>
+<p class="newsroom-excerpt">An engineering blueprint for agentic AI in tier-1 banks: classify by permissions not intelligence, treat every production agent as an SR 11-7 / SS1/23 model from day one, and build the five-component control plane, OAuth-scoped service accounts, deterministic semantic routing, OPA policy gates, immutable WORM audit lo</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026/index.html" title="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments" aria-label="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments">
-<img alt="An editorial aerial composition by Miguel Sousa suggesting interlocking systems — the visual register chosen for a board-level dashboard view of the 2026 Banking Infrastructure Index" src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="An editorial aerial composition by Miguel Sousa suggesting interlocking systems: the visual register chosen for a board-level dashboard view of the 2026 Banking Infrastructure Index" src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Banking Infrastructure · Agentic Ai · Quantum Cryptography</span>
 <h3><a href="/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026/index.html" title="The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments">The 2026 Banking Infrastructure Index: Measuring Readiness for Agentic AI, Quantum-Safe Security, Cloud Native Resilience, and Wholesale Payments</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-02">June 2, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Banking infrastructure in 2026 has reached the point where it needs an index, not another trend list. A Stanford AI Index-inspired framework for measuring bank readiness across agentic AI, quantum-safe security, cloud-native resilience, and wholesale payments — measured as one operating model.</p>
+<p class="newsroom-excerpt">Banking infrastructure in 2026 has reached the point where it needs an index, not another trend list. A Stanford AI Index-inspired framework for measuring bank readiness across agentic AI, quantum-safe security, cloud-native resilience, and wholesale payments: measured as one operating model.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026/index.html" title="The Multi-Rail Bank in 2026: Cards, A2A, Stablecoins, RTP, FedNow, and Open Banking in One Strategy" aria-label="The Multi-Rail Bank in 2026: Cards, A2A, Stablecoins, RTP, FedNow, and Open Banking in One Strategy">
-<img alt="Long-exposure photograph of intersecting light trails at a major rail interchange at night — visual key for the multi-rail bank piece: cards, A2A, RTP, FedNow, ACH, stablecoins, Open Banking APIs, ISO 20022, and the orchestration engine that routes between them" src="https://cloudcdn.pro/stocks/images/joe-gardner-4xv3lqnanYc.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Long-exposure photograph of intersecting light trails at a major rail interchange at night: visual key for the multi-rail bank piece: cards, A2A, RTP, FedNow, ACH, stablecoins, Open Banking APIs, ISO 20022, and the orchestration engine that routes between them" src="https://cloudcdn.pro/stocks/images/joe-gardner-4xv3lqnanYc.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Payments · Fednow · Rtp</span>
 <h3><a href="/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026/index.html" title="The Multi-Rail Bank in 2026: Cards, A2A, Stablecoins, RTP, FedNow, and Open Banking in One Strategy">The Multi-Rail Bank in 2026: Cards, A2A, Stablecoins, RTP, FedNow, and Open Banking in One Strategy</a></h3>
 <p class="newsroom-meta"><time datetime="2026-06-01">June 1, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">FedNow demands pre-funded 24/7 liquidity. ACH is cheap but T+1. USDC clears atomically but needs wallet infrastructure. The 2026 multi-rail bank routes each payment by cost, finality, and liquidity cost — driven by an orchestration engine that reads ISO 20022 pacs.008 and decides.</p>
+<p class="newsroom-excerpt">FedNow demands pre-funded 24/7 liquidity. ACH is cheap but T+1. USDC clears atomically but needs wallet infrastructure. The 2026 multi-rail bank routes each payment by cost, finality, and liquidity cost: driven by an orchestration engine that reads ISO 20022 pacs.008 and decides.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026/index.html" title="Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails" aria-label="Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails">
-<img alt="Cryptographic key material drifting into deep blue water — symbolising harvest-now-decrypt-later capture of payment messages whose RSA and ECC envelopes will not survive a cryptanalytically relevant quantum computer" src="https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Cryptographic key material drifting into deep blue water: symbolising harvest-now-decrypt-later capture of payment messages whose RSA and ECC envelopes will not survive a cryptanalytically relevant quantum computer" src="https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Post-Quantum Cryptography · Crypto-Agility · Hndl</span>
 <h3><a href="/2026-05-31-post-quantum-payments-infrastructure-replace-rather-than-retrofit-2026/index.html" title="Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails">Post-Quantum Payments Infrastructure: Why Banks May Replace Rather Than Retrofit Legacy Rails</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-31">May 31, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Harvest-now-decrypt-later turns today's TLS-protected payment messages into tomorrow's decrypted exposure. ML-KEM and ML-DSA are an order of magnitude larger than the RSA and ECC keys legacy rails were sized for — retrofit triggers fragmentation, latency, and HSM exhaustion. The 2026 architectural decision is whether t</p>
+<p class="newsroom-excerpt">Harvest-now-decrypt-later turns today's TLS-protected payment messages into tomorrow's decrypted exposure. ML-KEM and ML-DSA are an order of magnitude larger than the RSA and ECC keys legacy rails were sized for: retrofit triggers fragmentation, latency, and HSM exhaustion. The 2026 architectural decision is whether t</p>
 </div>
 </article>
 
@@ -1118,7 +1118,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Digital Securities Sandbox · Tokenised Gilts · Atomic Dvp</span>
 <h3><a href="/2026-05-30-uk-wholesale-digital-markets-tokenised-gilts-settlement-2026/index.html" title="Wholesale Digital Markets in the UK: Tokenised Gilts, Settlement, and the New Champion Role">Wholesale Digital Markets in the UK: Tokenised Gilts, Settlement, and the New Champion Role</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-30">May 30, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The UK Wholesale Digital Markets Champion role makes tokenised gilts, DLT-based settlement, and digital wholesale finance a national competitiveness project. The 2026 strategic question for banks is design discipline — which tokenised assets sit on which platform, how settlement risk is evidenced, and how to defend the</p>
+<p class="newsroom-excerpt">The UK Wholesale Digital Markets Champion role makes tokenised gilts, DLT-based settlement, and digital wholesale finance a national competitiveness project. The 2026 strategic question for banks is design discipline: which tokenised assets sit on which platform, how settlement risk is evidenced, and how to defend the</p>
 </div>
 </article>
 
@@ -1130,7 +1130,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Iso 20022 · Structured Address · Cbpr+</span>
 <h3><a href="/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/index.html" title="ISO 20022 After Migration: Turning Payment Data into Banking Products in 2026">ISO 20022 After Migration: Turning Payment Data into Banking Products in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-29">May 29, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">ISO 20022 after migration is not a project closeout — it's the start of a data-product opportunity. Structured addresses, purpose codes, invoice details, and rich status events become reconciliation, fraud, liquidity, and compliance products. The 2026 question is design discipline: which payment data carries which clie</p>
+<p class="newsroom-excerpt">ISO 20022 after migration is not a project closeout: it's the start of a data-product opportunity. Structured addresses, purpose codes, invoice details, and rich status events become reconciliation, fraud, liquidity, and compliance products. The 2026 question is design discipline: which payment data carries which clie</p>
 </div>
 </article>
 
@@ -1142,7 +1142,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Dora · Eu Ai Act · Data Sovereignty</span>
 <h3><a href="/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/index.html" title="DORA, the EU AI Act, and Data Sovereignty: The 2026 Compliance Stack for Banks">DORA, the EU AI Act, and Data Sovereignty: The 2026 Compliance Stack for Banks</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-28">May 28, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">DORA, the EU AI Act, GDPR, cloud concentration risk, and data sovereignty converge into one 2026 compliance stack for banks. The strategic question is design discipline — running compliance, AI governance, ICT-resilience evidence, and sovereign-data choices as one architecture, not five parallel programmes.</p>
+<p class="newsroom-excerpt">DORA, the EU AI Act, GDPR, cloud concentration risk, and data sovereignty converge into one 2026 compliance stack for banks. The strategic question is design discipline: running compliance, AI governance, ICT-resilience evidence, and sovereign-data choices as one architecture, not five parallel programmes.</p>
 </div>
 </article>
 
@@ -1166,7 +1166,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Ai Payments · Fraud Prevention · Routing</span>
 <h3><a href="/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026/index.html" title="AI as the Operating System of Payments: Fraud, Routing, Resilience, and Compliance in 2026">AI as the Operating System of Payments: Fraud, Routing, Resilience, and Compliance in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-27">May 27, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The 2026 AI operating system for payments wires fraud, routing, resilience, and compliance into a single workflow-speed decisioning layer. The strategic question for banks is design discipline — which AI controls run real time on which workflow — not which point tool to pilot.</p>
+<p class="newsroom-excerpt">The 2026 AI operating system for payments wires fraud, routing, resilience, and compliance into a single workflow-speed decisioning layer. The strategic question for banks is design discipline, which AI controls run real time on which workflow, not which point tool to pilot.</p>
 </div>
 </article>
 
@@ -1178,7 +1178,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Stablecoins · Tokenised Deposits · Bank Strategy</span>
 <h3><a href="/2026-05-26-stablecoins-vs-tokenised-deposits-bank-strategy-2026/index.html" title="Stablecoins vs Tokenised Deposits in 2026: What Banks Actually Need to Defend">Stablecoins vs Tokenised Deposits in 2026: What Banks Actually Need to Defend</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-26">May 26, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Stablecoins and tokenised deposits converge around programmable settlement but diverge on balance-sheet, legal, liquidity, and trust models. The 2026 strategic question for banks is design discipline — which money model carries which client workflow — and how to defend deposit franchise, settlement role, and regulated </p>
+<p class="newsroom-excerpt">Stablecoins and tokenised deposits converge around programmable settlement but diverge on balance-sheet, legal, liquidity, and trust models. The 2026 strategic question for banks is design discipline, which money model carries which client workflow, and how to defend deposit franchise, settlement role, and regulated </p>
 </div>
 </article>
 
@@ -1190,7 +1190,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Magnifica Humanitas · Pope Leo Xiv · Ai Ethics</span>
 <h3><a href="/2026-05-26-magnifica-humanitas-ai-quantum-message-of-hope/index.html" title="Magnifica Humanitas: An AI-Industry Reading of the First Papal Encyclical on Artificial Intelligence">Magnifica Humanitas: An AI-Industry Reading of the First Papal Encyclical on Artificial Intelligence</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-26">May 26, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">On 25 May 2026, Pope Leo XIV released Magnifica Humanitas — the first papal encyclical on artificial intelligence. Read from inside the technology industry, not as doctrine but as an ethical framework, it echoes every moral anxiety that accompanied the train, the automobile, nuclear power, and the internet, and lands o</p>
+<p class="newsroom-excerpt">On 25 May 2026, Pope Leo XIV released Magnifica Humanitas: the first papal encyclical on artificial intelligence. Read from inside the technology industry, not as doctrine but as an ethical framework, it echoes every moral anxiety that accompanied the train, the automobile, nuclear power, and the internet, and lands o</p>
 </div>
 </article>
 
@@ -1202,7 +1202,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Programmable Liquidity · Ai Treasury · Tokenised Deposits</span>
 <h3><a href="/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/index.html" title="Programmable Liquidity in 2026: AI, Tokenised Deposits, and Real-Time Treasury Orchestration">Programmable Liquidity in 2026: AI, Tokenised Deposits, and Real-Time Treasury Orchestration</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-25">May 25, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Programmable liquidity in 2026 connects AI forecasting, tokenised deposits, real-time rails, virtual accounts, stablecoins, and TMS into one orchestration layer for working capital. The strategic question for banks is design discipline: which data, rails, controls, liabilities, and client workflows belong together — an</p>
+<p class="newsroom-excerpt">Programmable liquidity in 2026 connects AI forecasting, tokenised deposits, real-time rails, virtual accounts, stablecoins, and TMS into one orchestration layer for working capital. The strategic question for banks is design discipline: which data, rails, controls, liabilities, and client workflows belong together, an</p>
 </div>
 </article>
 
@@ -1214,7 +1214,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Uk Payments · Payments Forward Plan · Stablecoins</span>
 <h3><a href="/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026/index.html" title="The UK Payments Forward Plan in 2026: Stablecoins, Open Banking, Tokenised Deposits, and Agentic Payments">The UK Payments Forward Plan in 2026: Stablecoins, Open Banking, Tokenised Deposits, and Agentic Payments</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-24">May 24, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The UK Payments Forward Plan and April 2026 policy package set out a single framework for traditional payments, stablecoins, tokenised deposits, open banking, and agentic payments. The strategic question for banks is design discipline: which data, rails, controls, liabilities, and client workflows belong together — and</p>
+<p class="newsroom-excerpt">The UK Payments Forward Plan and April 2026 policy package set out a single framework for traditional payments, stablecoins, tokenised deposits, open banking, and agentic payments. The strategic question for banks is design discipline: which data, rails, controls, liabilities, and client workflows belong together, and</p>
 </div>
 </article>
 
@@ -1226,7 +1226,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Agentic Payments · Ai Payments · Mastercard Agent Pay</span>
 <h3><a href="/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/index.html" title="Agentic Payments in Banking: Consent, Liability, and the New Payment UX in 2026">Agentic Payments in Banking: Consent, Liability, and the New Payment UX in 2026</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-23">May 23, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Agentic payments crossed from concept to live transaction in 2026 — Mastercard and Rabobank executed a Netherlands AI-agent payment via Agent Pay, AP2-style cryptographic mandates are emerging, and HM Treasury says payment-services regulation must adapt. The banking architecture question is consent, identity, liability</p>
+<p class="newsroom-excerpt">Agentic payments crossed from concept to live transaction in 2026: Mastercard and Rabobank executed a Netherlands AI-agent payment via Agent Pay, AP2-style cryptographic mandates are emerging, and HM Treasury says payment-services regulation must adapt. The banking architecture question is consent, identity, liability</p>
 </div>
 </article>
 
@@ -1238,7 +1238,7 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Acid Jazz · Uk Jazz · Acid Jazz Records</span>
 <h3><a href="/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/index.html" title="The Renewal of Acid Jazz in the UK: 2026 Artists, Concerts, Albums, and the Return of Groove-Led Live Culture">The Renewal of Acid Jazz in the UK: 2026 Artists, Concerts, Albums, and the Return of Groove-Led Live Culture</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-22">May 22, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">The UK acid jazz renewal in 2026 spans label releases, live dates by first-wave acts, and festival programming — Acid Jazz Records, Bangs & Talbot, The Brand New Heavies, Galliano, James Taylor Quartet, and Mostly Jazz Funk & Soul Festival are all active at once.</p>
+<p class="newsroom-excerpt">The UK acid jazz renewal in 2026 spans label releases, live dates by first-wave acts, and festival programming: Acid Jazz Records, Bangs & Talbot, The Brand New Heavies, Galliano, James Taylor Quartet, and Mostly Jazz Funk & Soul Festival are all active at once.</p>
 </div>
 </article>
 
@@ -1274,25 +1274,25 @@ site_software: "Static Site Generator, Rust"
 <span class="newsroom-eyebrow">Payments · ISO 20022 · Cross-Border</span>
 <h3><a href="/2026-05-19-global-wholesale-payments-economics-2026/index.html" title="Global Wholesale Payments in 2026: ISO 20022, RTGS Renewal, and the Economics of Interoperability">Global Wholesale Payments in 2026: ISO 20022, RTGS Renewal, and the Economics of Interoperability</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-19">May 19, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Wholesale payments in 2026 are part of macroeconomic resilience: ISO 20022 harmonisation, RTGS renewal and extended operating hours, non-bank access, interlinking, and DLT settlement pilots are converging around the cost of moving global liquidity — and the G20 cross-border targets are still off-track for 2027.</p>
+<p class="newsroom-excerpt">Wholesale payments in 2026 are part of macroeconomic resilience: ISO 20022 harmonisation, RTGS renewal and extended operating hours, non-bank access, interlinking, and DLT settlement pilots are converging around the cost of moving global liquidity, and the G20 cross-border targets are still off-track for 2027.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf/index.html" title="Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded" aria-label="Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded">
-<img alt="BlackRock tokenised money market fund architecture diagram — BRSRV OnChain Shares and BSTBL ERC-20 share class with GENIUS Act reserve flows" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="BlackRock tokenised money market fund architecture diagram: BRSRV OnChain Shares and BSTBL ERC-20 share class with GENIUS Act reserve flows" src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Payments · Stablecoins · Regulation</span>
 <h3><a href="/2026-05-15-blackrock-brsrv-bstbl-genius-act-tokenised-mmf/index.html" title="Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded">Stablecoin Yield by Another Name: BlackRock's BRSRV and BSTBL Filings Decoded</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-15">May 15, 2026</time> · Sebastien Rousseau</p>
-<p class="newsroom-excerpt">Stablecoins cannot pay yield under the GENIUS Act. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail.</p>
+<p class="newsroom-excerpt">Stablecoins cannot pay yield under the GENIUS Act. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail.</p>
 </div>
 </article>
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/index.html" title="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance" aria-label="Securing the Ledger: A Board-Level Guide to Post-Quantum Migration for Corporate Finance">
-<img alt="Post-quantum cryptography migration roadmap diagram — corporate banking infrastructure transitioning from RSA to ML-KEM and ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="Post-quantum cryptography migration roadmap diagram: corporate banking infrastructure transitioning from RSA to ML-KEM and ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Post-Quantum · Treasury · Governance</span>
@@ -1304,7 +1304,7 @@ site_software: "Static Site Generator, Rust"
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-05-12-iso-20022-pacs008-structured-address-deadline/index.html" title="The November 2026 pacs.008 Structured-Address Deadline: A Six-Month View" aria-label="The November 2026 pacs.008 Structured-Address Deadline: A Six-Month View">
-<img alt="ISO 20022 pacs.008 structured address diagram — cross-border payment message fields with TwnNm and Ctry highlighted" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
+<img alt="ISO 20022 pacs.008 structured address diagram: cross-border payment message fields with TwnNm and Ctry highlighted" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">ISO 20022 · Payments · CBPR+</span>

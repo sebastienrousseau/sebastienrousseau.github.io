@@ -262,12 +262,12 @@ Naplnění `DepGraph` a napojení přepínače `--incremental`. Inkrementální 
 
 ## Reference
 
-- [Cloudflare, *lol-html: streamovaný HTML přepisovač s nízkou výstupní latencí*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streamovaný HTML přepisovač") ⧉. [Streamovaný HTML přepisovač bez kopírování navržený k nahrazení křehké manipulace s řetězci ve fázi 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — doporučení WCAG 2.2") ⧉. [Kritéria úspěchu úrovně AA vynucená bránou přístupnosti při kompilaci.]
-- [Evropská unie, *Nařízení (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — akt o digitální provozní odolnosti") ⧉. [Články o řízení rizik ICT a odolnosti, na které se bezpečnostní postoj mapuje.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — specifikace v1.0") ⧉. [Rámec proveniences sestavení, na který cílí ověřitelná atestace úrovně Level 3 ve verzi 1.0.]
-- [Armin Ronacher, *Šablonovací engine MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimální engine Jinja2 pro Rust") ⧉. [Engine s malým počtem závislostí, který nahradil Teru a prořezal tranzitivní strom.]
-- [CycloneDX, *Specifikace Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — specifikace SBOM v1.5") ⧉. [Formát SBOM emitovaný při každém sestavení pro audit dodavatelského řetězce.]
-- [Evropská unie, *Směrnice (EU) 2019/882 (evropský akt o přístupnosti)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — evropský akt o přístupnosti") ⧉. [Povinnost přístupnosti, kterou má brána WCAG při sestavení splňovat.]
+- [Cloudflare, *lol-html: streamovaný HTML přepisovač s nízkou výstupní latencí*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streamovaný HTML přepisovač") ⧉. [Streamovaný HTML přepisovač bez kopírování navržený k nahrazení křehké manipulace s řetězci ve fázi 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: doporučení WCAG 2.2") ⧉. [Kritéria úspěchu úrovně AA vynucená bránou přístupnosti při kompilaci.]
+- [Evropská unie, *Nařízení (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: akt o digitální provozní odolnosti") ⧉. [Články o řízení rizik ICT a odolnosti, na které se bezpečnostní postoj mapuje.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: specifikace v1.0") ⧉. [Rámec proveniences sestavení, na který cílí ověřitelná atestace úrovně Level 3 ve verzi 1.0.]
+- [Armin Ronacher, *Šablonovací engine MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimální engine Jinja2 pro Rust") ⧉. [Engine s malým počtem závislostí, který nahradil Teru a prořezal tranzitivní strom.]
+- [CycloneDX, *Specifikace Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: specifikace SBOM v1.5") ⧉. [Formát SBOM emitovaný při každém sestavení pro audit dodavatelského řetězce.]
+- [Evropská unie, *Směrnice (EU) 2019/882 (evropský akt o přístupnosti)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: evropský akt o přístupnosti") ⧉. [Povinnost přístupnosti, kterou má brána WCAG při sestavení splňovat.]
 
 *Naposledy revidováno v červenci 2026. Původní analýza vychází z inspekce kódové báze `static-site-generator` ve verzi 0.0.41; zdroje jsou citovány, nikoli reprodukovány. Čísla verzí a stav funkcí se rychle mění, před opětovnou publikací ověřte proti repozitáři. Licencováno pod CC-BY-4.0.*

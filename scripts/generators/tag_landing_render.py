@@ -5,7 +5,7 @@
 cards, related tags, JSON-LD, hreflang rewriting, and locale card localisation.
 
 Split from build_tag_landings (Phase 4.1). Imports shared frontmatter constants
-from listing_common, and stdlib only —
+from listing_common, and stdlib only:
 build_tag_landings imports the render entry points + shared constants back
 (one-directional, no cycle).
 """
@@ -50,9 +50,9 @@ PILLAR_DECKS: dict[str, str] = {
     "ai": "Generative AI, agentic systems, governance, and the LLM tooling that lands in banking workflows.",
     "payments": "Rails, settlement, tokenisation, treasury programmability, and the economics of moving money.",
     "infra": "Post-quantum cryptography, cloud-native banking, platform engineering, and the engineering stack that runs the rail.",
-    "policy": "DORA, EU AI Act, NIST standards, third-party risk — the supervisory pressure shaping technology decisions.",
-    "open-source": "OSS in regulated banking — supply-chain trust, Rust, MCP, the projects banks rely on and ship.",
-    "leadership": "CTO / CIO concerns — strategic technology decisions, organisational design, original analysis.",
+    "policy": "DORA, EU AI Act, NIST standards, third-party risk: the supervisory pressure shaping technology decisions.",
+    "open-source": "OSS in regulated banking: supply-chain trust, Rust, MCP, the projects banks rely on and ship.",
+    "leadership": "CTO / CIO concerns: strategic technology decisions, organisational design, original analysis.",
     "culture": "Music, creativity, education and the social side of technology, outside the banking stack.",
 }
 # Derived from the slug registry rather than hand-maintained. The literal
@@ -171,11 +171,11 @@ def _render_related_tags(
 ) -> str:
     """Render the top-N co-occurring canonical tags as chip links.
 
-    Filters out canonicals whose post count is below ``_LANDING_THRESHOLD``
-    — those don't have a landing page, so linking to them would 404 and
+    Filters out canonicals whose post count is below ``_LANDING_THRESHOLD``:
+    those don't have a landing page, so linking to them would 404 and
     fail the strict-internal link audit."""
     # `most_common()` breaks ties by INSERTION order, and the counter is built
-    # by iterating a set — whose order Python randomises per process. Tied
+    # by iterating a set: whose order Python randomises per process. Tied
     # co-occurrence counts are the common case, so the chips came out in a
     # different order on every build and the page was not reproducible.
     # Sorting by (-count, slug) is a total order over distinct slugs, so the
@@ -226,7 +226,7 @@ def _render_jsonld(
                 "@type": "CollectionPage",
                 "@id": url,
                 "url": url,
-                "name": f"{entry['name']} — Articles",
+                "name": f"{entry['name']}: Articles",
                 "description": entry["description"].strip(),
                 "isPartOf": {
                     "@type": "WebSite",
@@ -279,7 +279,7 @@ def _append_slug_to_hreflang(html: str, slug: str) -> str:
     """Rewrite every ``<link rel="alternate" hreflang="…" href="…/">`` so
     the URL points at the per-tag landing for ``slug`` rather than the
     cover. The cover template's hreflang chain ends every locale URL
-    with the cover path (``/tags/``, ``/fr/etiquettes/``, …) — we just
+    with the cover path (``/tags/``, ``/fr/etiquettes/``, …): we just
     append ``<slug>/`` to keep the chain reciprocal across the locale
     forks of each canonical tag."""
     return _HREFLANG_LINK_RE.sub(rf'\g<1>\g<2>/{slug}/"', html)
@@ -300,7 +300,7 @@ def _render_landing_html(
     re-pointed at the per-tag landing of each locale so reciprocity
     holds across the 28-locale chain."""
     url = f"{_BASE_URL}/tags/{slug}/"
-    title = f"{entry['name']} — Articles by topic"
+    title = f"{entry['name']}: Articles by topic"
     desc = entry["description"].strip()
     body = _render_landing_body(slug, entry, posts_for_tag, cooccur, taxonomy, posts)
     out = template
@@ -384,9 +384,9 @@ def _render_category_tag_item(
     """One ``<li>`` for the category page's tag list.
 
     Tags below the landing threshold are listed (with count + deck) but
-    not linked — their ``/tags/<slug>/`` page is not emitted, so a link
+    not linked: their ``/tags/<slug>/`` page is not emitted, so a link
     would 404 and fail audit_links --strict-internal."""
-    meta = f' <span class="meta">— {n} article{"s" if n != 1 else ""}</span>'
+    meta = f' <span class="meta">{n} article{"s" if n != 1 else ""}</span>'
     head = f"<strong>{_esc(entry['name'])}</strong>{meta}"
     if n >= _LANDING_THRESHOLD:
         head = f'<a href="/tags/{slug}/">{head}</a>'
@@ -417,7 +417,7 @@ def _render_category_body(
     taxonomy: dict,
     posts: dict[str, list[tuple[str, str, str, str, list[str], str, str]]],
 ) -> str:
-    """Render the body of a /categories/<pillar>/ landing — a hero
+    """Render the body of a /categories/<pillar>/ landing: a hero
     with the pillar deck, the canonical tags belonging to the pillar
     (each linked to /tags/<slug>/ when landing-eligible, with article
     count), and a "recent across this pillar" card list."""
@@ -482,7 +482,7 @@ def _render_category_html(
     posts: dict[str, list[tuple[str, str, str, str, list[str], str, str]]],
 ) -> str:
     url = f"{_BASE_URL}/categories/{pillar}/"
-    title = f"{PILLAR_LABELS[pillar]} — Editorial pillar"
+    title = f"{PILLAR_LABELS[pillar]}: Editorial pillar"
     desc = PILLAR_DECKS[pillar]
     out = template
     out = _TITLE_RE.sub(f"<title>{_esc(title)}</title>", out, count=1)

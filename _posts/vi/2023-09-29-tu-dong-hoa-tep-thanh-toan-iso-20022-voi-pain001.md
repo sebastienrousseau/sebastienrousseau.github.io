@@ -1,7 +1,7 @@
 ---
 title: 'Tự động hoá tạo tệp thanh toán tuân thủ ISO 20022 với pain001'
 subtitle: 'Một thư viện Python cho chuyển đổi thanh toán toàn cầu'
-description: 'pain001 — thư viện Python tự động hoá việc tạo tệp thanh toán ISO 20022 pain.001 từ CSV hoặc SQLite, hỗ trợ chuyển đổi MT/MX trên SWIFT, SEPA và các sơ đồ lớn.'
+description: 'pain001: thư viện Python tự động hoá việc tạo tệp thanh toán ISO 20022 pain.001 từ CSV hoặc SQLite, hỗ trợ chuyển đổi MT/MX trên SWIFT, SEPA và các sơ đồ lớn.'
 date: 'September 29, 2023'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -85,4 +85,4 @@ Mã nguồn có sẵn trên [GitHub ⧉](https://github.com/sebastienrousseau/pa
 
 ## Kết luận
 
-`pain001` giảm rào cản gia nhập cho việc tuân thủ ISO 20022. Bằng cách đóng gói sự phức tạp của tiêu chuẩn vào một thư viện đơn giản, nó cho phép các đội phát triển tập trung vào logic kinh doanh thay vì cấu trúc XML — đặc biệt quan trọng khi thời hạn CBPR+ đang đến gần.
+`pain001` giảm rào cản gia nhập cho việc tuân thủ ISO 20022. Bằng cách đóng gói sự phức tạp của tiêu chuẩn vào một thư viện đơn giản, nó cho phép các đội phát triển tập trung vào logic kinh doanh thay vì cấu trúc XML: đặc biệt quan trọng khi thời hạn CBPR+ đang đến gần.

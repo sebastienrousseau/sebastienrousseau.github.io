@@ -1,5 +1,5 @@
-title: "pain001 — ISO 20022 決済ファイルの自動化"
-banner_alt: "夕暮れの航空都市景観 — グローバルなクリアリング・ネットワーク全体における ISO 20022 構造化決済ファイル自動化を象徴"
+title: "pain001：ISO 20022 決済ファイルの自動化"
+banner_alt: "夕暮れの航空都市景観：グローバルなクリアリング・ネットワーク全体における ISO 20022 構造化決済ファイル自動化を象徴"
 sector: "オープンソース・企業トレジャリー・ISO 20022"
 role: "作者およびメンテナー"
 status: "本番稼働中、継続メンテナンス"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   「EPAA Quantum-Safe Payments ホワイトペーパー (2025 年 9 月) にて引用。
-  初日からオープンソースで監査済み — ERP とクリアリング・ネットワークの
+  初日からオープンソースで監査済み：ERP とクリアリング・ネットワークの
   間に独自仕様のトランスレーターを介在させません。」
 
 problem: >
@@ -30,7 +30,7 @@ what_i_built: >
   CSV / SQLite / Parquet から検証済みの ISO 20022 pain.001 (顧客信用振替
   開始) メッセージを生成する、オープンソースの Python ライブラリです。
   事前 XSD 検証、IBAN / BIC チェックサム、PII マスキング、完全な XSD
-  スキーマ適合 — これらすべてを、既存の ERP およびトレジャリー・
+  スキーマ適合：これらすべてを、既存の ERP およびトレジャリー・
   パイプラインに組み込める Python ワークフローの中で提供します。
 
 rigour:
@@ -41,7 +41,7 @@ rigour:
   - metric: "提供バリデーター"
     value: "IBAN チェックディジット、BIC、LEI チェックサム (ISO 7064 Modulo 97-10)"
   - metric: "ライセンス"
-    value: "Apache-2.0 / MIT — 自由に利用、フォーク、監査が可能"
+    value: "Apache-2.0 / MIT：自由に利用、フォーク、監査が可能"
 
 validation:
   - "EPAA Quantum-Safe Payments ホワイトペーパー (2025 年 9 月) にて引用"

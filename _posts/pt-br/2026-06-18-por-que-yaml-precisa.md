@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Geometria arquitetônica sob iluminação dramática — simbolizando o papel da NoyaLib como parser YAML em Rust seguro e estrutural sob CI, Kubernetes, MCP e a configuração de serviços financeiros"
+banner_alt: "Geometria arquitetônica sob iluminação dramática: simbolizando o papel da NoyaLib como parser YAML em Rust seguro e estrutural sob CI, Kubernetes, MCP e a configuração de serviços financeiros"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Parser YAML em Rust seguro para AI, MCP e finanças"
 short_name: "sebastienrousseau"
-subtitle: "Um stack YAML em Rust mais seguro — NoyaLib — transforma YAML 1.2 de marcação de conveniência em plano de controle de configuração criptograficamente seguro, em conformidade com a especificação, para agentes de AI, MCP, Kubernetes e infraestrutura de serviços financeiros."
+subtitle: "Um stack YAML em Rust mais seguro, NoyaLib, transforma YAML 1.2 de marcação de conveniência em plano de controle de configuração criptograficamente seguro, em conformidade com a especificação, para agentes de AI, MCP, Kubernetes e infraestrutura de serviços financeiros."
 tags: "parser YAML seguro em Rust, NoyaLib, YAML 1.2, Rust zero unsafe, JSON Schema, MCP, WebAssembly, Kubernetes, DORA, BCBS 239, Basel III, infraestrutura financeira, segurança da cadeia de suprimentos"
 theme-color: "0, 83, 191"
 title: "Por que YAML precisa de um stack em Rust mais seguro para AI, MCP e infraestrutura financeira em 2026"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Parser YAML em Rust seguro para AI, MCP e finanças"
 twitter_url: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026"
 
-excerpt: "NoyaLib é um stack YAML em Rust mais seguro — zero blocos unsafe, conformidade 406/406 com YAML 1.2, Concrete Syntax Tree lossless, validação JSON Schema (Draft 2020-12) e bindings MCP/WASM — engenheirado para agentes de AI, Kubernetes, CI/CD e o plano de controle de configuração por trás da infraestrutura financeira."
+excerpt: "NoyaLib é um stack YAML em Rust mais seguro: zero blocos unsafe, conformidade 406/406 com YAML 1.2, Concrete Syntax Tree lossless, validação JSON Schema (Draft 2020-12) e bindings MCP/WASM: engenheirado para agentes de AI, Kubernetes, CI/CD e o plano de controle de configuração por trás da infraestrutura financeira."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -103,20 +103,20 @@ site_software: "Static Site Generator, Rust"
 
 # Por que YAML precisa de um stack em Rust mais seguro para AI, MCP e infraestrutura financeira em 2026
 
-Um stack YAML em Rust mais seguro importa porque o YAML hoje carrega pipelines CI/CD, manifestos Kubernetes, regras do [Open Policy Agent](https://www.openpolicyagent.org/) e registros de ferramentas do Model Context Protocol (MCP) — e uma única leitura ambígua pode quebrar um sistema de compensação, configurar incorretamente um security group ou entregar a um agente de AI local as permissões erradas. A [NoyaLib](https://github.com/sebastienrousseau/noyalib) é um ecossistema puro em Rust, com zero unsafe, de parsing e validação [YAML 1.2](https://yaml.org/spec/1.2.2/) engenheirado para tornar essa infraestrutura segura por padrão.
+Um stack YAML em Rust mais seguro importa porque o YAML hoje carrega pipelines CI/CD, manifestos Kubernetes, regras do [Open Policy Agent](https://www.openpolicyagent.org/) e registros de ferramentas do Model Context Protocol (MCP): e uma única leitura ambígua pode quebrar um sistema de compensação, configurar incorretamente um security group ou entregar a um agente de AI local as permissões erradas. A [NoyaLib](https://github.com/sebastienrousseau/noyalib) é um ecossistema puro em Rust, com zero unsafe, de parsing e validação [YAML 1.2](https://yaml.org/spec/1.2.2/) engenheirado para tornar essa infraestrutura segura por padrão.
 
 ## Resposta rápida
 
-**O que é a NoyaLib em uma frase?** A NoyaLib é um ecossistema de parsing e validação YAML 1.2 puro em Rust, open-source, com zero código `unsafe`, conformidade de 100% com o conjunto oficial de 406 testes do YAML, Concrete Syntax Tree lossless e validação [JSON Schema](https://json-schema.org/) em tempo real — engenheirado para tornar segura por padrão a configuração de agentes de AI, MCP, Kubernetes e infraestrutura financeira.
+**O que é a NoyaLib em uma frase?** A NoyaLib é um ecossistema de parsing e validação YAML 1.2 puro em Rust, open-source, com zero código `unsafe`, conformidade de 100% com o conjunto oficial de 406 testes do YAML, Concrete Syntax Tree lossless e validação [JSON Schema](https://json-schema.org/) em tempo real: engenheirado para tornar segura por padrão a configuração de agentes de AI, MCP, Kubernetes e infraestrutura financeira.
 
 ## Sumário executivo
 
-YAML parece humilde até que uma leitura ambígua ou violação de schema derrube um sistema de compensação de produção que move bilhões. Em 2026, YAML é o padrão de fato para pipelines [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifestos [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), regras do [Open Policy Agent](https://www.openpolicyagent.org/) e registros de ferramentas do Model Context Protocol (MCP). Parsers legados opacos — com vulnerabilidades de memória e parsing destrutivo — são um risco de segurança inaceitável. A NoyaLib é um ecossistema YAML 1.2 puro em Rust, com zero unsafe: conformidade de 100% nos 406 testes oficiais, Concrete Syntax Tree (CST) lossless que preserva comentários e espaçamento, e validação JSON Schema embutida. O resultado é o YAML recolocado como plano de controle de configuração auditável, seguro e acessível por agentes.
+YAML parece humilde até que uma leitura ambígua ou violação de schema derrube um sistema de compensação de produção que move bilhões. Em 2026, YAML é o padrão de fato para pipelines [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), manifestos [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), regras do [Open Policy Agent](https://www.openpolicyagent.org/) e registros de ferramentas do Model Context Protocol (MCP). Parsers legados opacos, com vulnerabilidades de memória e parsing destrutivo, são um risco de segurança inaceitável. A NoyaLib é um ecossistema YAML 1.2 puro em Rust, com zero unsafe: conformidade de 100% nos 406 testes oficiais, Concrete Syntax Tree (CST) lossless que preserva comentários e espaçamento, e validação JSON Schema embutida. O resultado é o YAML recolocado como plano de controle de configuração auditável, seguro e acessível por agentes.
 
 ## Conclusões-chave
 
 - **Configuração é código de produção.** Um único arquivo YAML mal-formado pode configurar incorretamente security groups cloud-native ou permissões de agentes de AI. A NoyaLib trata YAML como infraestrutura crítica.
-- **Design zero unsafe.** Construída inteiramente em Rust seguro, com zero blocos `unsafe`, a NoyaLib elimina vulnerabilidades de memória — buffer overflows, RCE — nas camadas centrais de parsing.
+- **Design zero unsafe.** Construída inteiramente em Rust seguro, com zero blocos `unsafe`, a NoyaLib elimina vulnerabilidades de memória (buffer overflows, RCE) nas camadas centrais de parsing.
 - **Conformidade absoluta 406/406.** Valida matematicamente as estruturas de configuração, eliminando discrepâncias de parsing e desvios estruturais entre staging e produção.
 - **Concrete Syntax Tree lossless.** Diferentemente de parsers legados que descartam comentários e formatação, a NoyaLib preserva espaçamento e anotações, viabilizando refatoração automatizada segura, com round-trip, por agentes de AI.
 - **Valor fiduciário em nível de conselho.** Conecta a integridade de configuração ao [DORA Artigo 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) e às métricas de capital de risco operacional do [Basel III](https://www.bis.org/bcbs/publ/d424.htm), protegendo diretamente a alta gestão de responsabilidade pessoal.
@@ -129,12 +129,12 @@ Em junho de 2026, as infraestruturas corporativas de TI estão altamente distrib
 
 YAML virou, silenciosamente, a linguagem de configuração estrutural de todo o stack de engenharia de software. Ele carrega os fluxos de integração contínua (CI) que compilam artefatos de produção, os manifestos [Kubernetes](https://kubernetes.io/docs/concepts/overview/) que orquestram clusters cloud-native globais e os schemas de servidor do [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) que dão aos agentes de AI locais permissão para executar operações no host.
 
-Parsers YAML legados — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — carregam dois riscos estruturais:
+Parsers YAML legados: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): carregam dois riscos estruturais:
 
-1. **Vulnerabilidades de coerção de tipo (o "problema Noruega").** Parsers legados coagem com frequência strings não-aspeadas (o código do país `NO` vira booleano `false`, `yes`/`no` idem) — veja a [tag booleana YAML 1.1 vs 1.2](https://yaml.org/type/bool.html) — provocando falhas críticas de sistema ou configurações incorretas silenciosas de segurança.
+1. **Vulnerabilidades de coerção de tipo (o "problema Noruega").** Parsers legados coagem com frequência strings não-aspeadas (o código do país `NO` vira booleano `false`, `yes`/`no` idem): veja a [tag booleana YAML 1.1 vs 1.2](https://yaml.org/type/bool.html): provocando falhas críticas de sistema ou configurações incorretas silenciosas de segurança.
 2. **Exploits de segurança de memória.** Parsers opacos escritos em C/C++ sofrem com exploits de memory leak e buffer overflow, que podem levar à execução remota de código (RCE) em servidores de build centrais.
 
-A [NoyaLib](https://github.com/sebastienrousseau/noyalib) resolve esses desafios. É um ecossistema YAML 1.2 puro em Rust, com zero unsafe, de parsing e validação. Ao alcançar conformidade absoluta 406/406 e impor validação JSON Schema estrita diretamente no parse, a NoyaLib entrega alto **Return on Resilience (RoR)** — evitando downtime induzido por configuração e protegendo cadeias de suprimentos de software em nível financeiro.
+A [NoyaLib](https://github.com/sebastienrousseau/noyalib) resolve esses desafios. É um ecossistema YAML 1.2 puro em Rust, com zero unsafe, de parsing e validação. Ao alcançar conformidade absoluta 406/406 e impor validação JSON Schema estrita diretamente no parse, a NoyaLib entrega alto **Return on Resilience (RoR)**: evitando downtime induzido por configuração e protegendo cadeias de suprimentos de software em nível financeiro.
 
 ## 02. A lente de arquitetura NoyaLib 2026
 
@@ -166,12 +166,12 @@ Para manter segurança absoluta em todo o parque de desenvolvimento e operaçõe
 
 ## 04. A falácia do parsing opaco de configuração
 
-Uma vulnerabilidade importante em operações cloud-native é o *parsing opaco* — usar parsers que descartam metadados estruturais (comentários, whitespace, ordenação de documento) ou coagem tipos silenciosamente durante a compilação. Esse comportamento introduz dois riscos severos de segurança:
+Uma vulnerabilidade importante em operações cloud-native é o *parsing opaco*: usar parsers que descartam metadados estruturais (comentários, whitespace, ordenação de documento) ou coagem tipos silenciosamente durante a compilação. Esse comportamento introduz dois riscos severos de segurança:
 
 1. **Refatoração destrutiva.** Quando um assistente de codificação por AI ou uma ferramenta de refatoração automatizada atualiza um manifesto de deployment, parsers tradicionais descartam comentários e formatação do desenvolvedor, destruindo o contexto necessário para revisões humanas e forense pós-incidente.
 2. **Discrepâncias de parsing.** Se um ambiente de staging usa um parser baseado em Python e a produção roda um parser em C, pequenas diferenças na conformidade com a especificação YAML 1.2 podem fazer um manifesto válido em staging falhar ou se comportar diferente em produção, criando vulnerabilidades de segurança ocultas.
 
-A **Concrete Syntax Tree (CST) lossless** da NoyaLib resolve isso. Ela preserva cada espaço, comentário e linha de documento durante o loop parse-e-serializa. Assistentes automatizados de AI conseguem editar, refatorar e commitar arquivos de configuração preservando 100% das anotações escritas por humanos — uma trilha de auditoria absoluta.
+A **Concrete Syntax Tree (CST) lossless** da NoyaLib resolve isso. Ela preserva cada espaço, comentário e linha de documento durante o loop parse-e-serializa. Assistentes automatizados de AI conseguem editar, refatorar e commitar arquivos de configuração preservando 100% das anotações escritas por humanos: uma trilha de auditoria absoluta.
 
 ## 05. Projetando um pipeline de configuração de AI limitado
 
@@ -212,11 +212,11 @@ Segurança de configuração e integridade da cadeia de suprimentos de software 
 
 ### Bancos globalmente sistêmicos (G-SIBs)
 
-Os G-SIBs gerenciam milhares de microsserviços e pipelines de deployment em múltiplas jurisdições. Seu principal desafio é manter consistência de configuração e impedir drift de segurança em parques cloud-native enormes. Padronizar em um stack YAML em Rust mais seguro como a NoyaLib garante que todos os manifestos Kubernetes, pipelines CI/CD e políticas de segurança sejam parseados e validados sob um framework uniforme e memory-safe — eliminando o risco de configurações "snowflake" não auditadas.
+Os G-SIBs gerenciam milhares de microsserviços e pipelines de deployment em múltiplas jurisdições. Seu principal desafio é manter consistência de configuração e impedir drift de segurança em parques cloud-native enormes. Padronizar em um stack YAML em Rust mais seguro como a NoyaLib garante que todos os manifestos Kubernetes, pipelines CI/CD e políticas de segurança sejam parseados e validados sob um framework uniforme e memory-safe: eliminando o risco de configurações "snowflake" não auditadas.
 
 ### Bancos de transação e corporate
 
-Bancos de transação operam gateways de pagamento sensíveis e infraestruturas de compensação atacadista. Provar a segurança absoluta do código e configuração implantados nesses ambientes de produção é demanda regulatória inegociável. Integrar a NoyaLib garante que a cadeia de suprimentos de software seja totalmente auditada, lossless e protegida contra vulnerabilidades de parsing — um controle que mapeia diretamente para o DORA Artigo 6 e a seção 6 do [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/).
+Bancos de transação operam gateways de pagamento sensíveis e infraestruturas de compensação atacadista. Provar a segurança absoluta do código e configuração implantados nesses ambientes de produção é demanda regulatória inegociável. Integrar a NoyaLib garante que a cadeia de suprimentos de software seja totalmente auditada, lossless e protegida contra vulnerabilidades de parsing: um controle que mapeia diretamente para o DORA Artigo 6 e a seção 6 do [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/).
 
 ### Bancos regionais e menores
 
@@ -236,16 +236,16 @@ Para proteger a cadeia de suprimentos de software e blindar endpoints contra vul
 ## 09. Perguntas frequentes
 
 **O que é a NoyaLib e por que é usada para parsing YAML?**
-A NoyaLib é um parser YAML 1.2 open-source, puro em Rust e com zero unsafe. Ela atinge conformidade de 100% na suite oficial de 406 testes, impõe validação [JSON Schema](https://json-schema.org/) estrita durante o parsing e expõe bindings WASM e [MCP](https://modelcontextprotocol.io/) — tornando-se um stack YAML em Rust mais seguro para agentes de AI, Kubernetes e infraestrutura financeira.
+A NoyaLib é um parser YAML 1.2 open-source, puro em Rust e com zero unsafe. Ela atinge conformidade de 100% na suite oficial de 406 testes, impõe validação [JSON Schema](https://json-schema.org/) estrita durante o parsing e expõe bindings WASM e [MCP](https://modelcontextprotocol.io/): tornando-se um stack YAML em Rust mais seguro para agentes de AI, Kubernetes e infraestrutura financeira.
 
 **Por que o design zero unsafe importa para o parsing de configuração?**
-Vulnerabilidades de segurança de memória — buffer overflows, use-after-free — em parsers legados escritos em C/C++ podem levar à execução remota de código em servidores de build centrais. O design puro em Rust da NoyaLib com [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) elimina matematicamente essas vulnerabilidades em tempo de compilação.
+Vulnerabilidades de segurança de memória (buffer overflows, use-after-free) em parsers legados escritos em C/C++ podem levar à execução remota de código em servidores de build centrais. O design puro em Rust da NoyaLib com [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) elimina matematicamente essas vulnerabilidades em tempo de compilação.
 
 **O que é uma Concrete Syntax Tree (CST) lossless e por que isso importa?**
-Parsers tradicionais descartam comentários e formatação, tornando destrutivas as edições automatizadas por agentes de AI. A Concrete Syntax Tree lossless da NoyaLib preserva cada comentário, espaço e linha de documento — para que assistentes de AI possam editar e refatorar arquivos de configuração com segurança, mantendo intactos o contexto do desenvolvedor, a forense pós-incidente e a trilha de auditoria.
+Parsers tradicionais descartam comentários e formatação, tornando destrutivas as edições automatizadas por agentes de AI. A Concrete Syntax Tree lossless da NoyaLib preserva cada comentário, espaço e linha de documento: para que assistentes de AI possam editar e refatorar arquivos de configuração com segurança, mantendo intactos o contexto do desenvolvedor, a forense pós-incidente e a trilha de auditoria.
 
 **Como a NoyaLib mapeia para DORA, BCBS 239 e Basel III?**
-O DORA Artigo 5 coloca a responsabilidade pelo risco ICT no conselho; o BCBS 239 exige controles de qualidade de dados no reporte de risco; o Basel III taxa capital de risco operacional. A NoyaLib fornece a camada de parse memory-safe e validada por schema que essas regulações exigem para configuração como código — tornando o mapeamento regulatório direto e menor o encargo de capital de risco operacional.
+O DORA Artigo 5 coloca a responsabilidade pelo risco ICT no conselho; o BCBS 239 exige controles de qualidade de dados no reporte de risco; o Basel III taxa capital de risco operacional. A NoyaLib fornece a camada de parse memory-safe e validada por schema que essas regulações exigem para configuração como código: tornando o mapeamento regulatório direto e menor o encargo de capital de risco operacional.
 
 ## 10. Referências
 

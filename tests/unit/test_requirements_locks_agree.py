@@ -4,7 +4,7 @@
 """Every pinned requirement must equal what its lock actually installs.
 
 CI installs with `pip install --require-hashes -r requirements-dev.lock`, so
-the lock — not the `.txt` — decides which versions run. Nothing checked that
+the lock: not the `.txt`: decides which versions run. Nothing checked that
 the two agreed, and all four dev pins had drifted:
 
     ruff           .txt 0.16.2              lock 0.15.9
@@ -14,7 +14,7 @@ the two agreed, and all four dev pins had drifted:
 
 Every Dependabot bump had been landing in the `.txt` without anyone running
 `scripts/security/lock-deps.sh`, so CI kept running the old versions while the
-file advertised the new ones — and Dependabot kept reopening the same PRs.
+file advertised the new ones: and Dependabot kept reopening the same PRs.
 A lint or type gate that claims to run ruff 0.16 while running 0.15 is worse
 than no claim at all.
 
@@ -30,7 +30,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 
-# `name==version` — exact pins only. Range specifiers (`>=4.2.0,<5`) are
+# `name==version`: exact pins only. Range specifiers (`>=4.2.0,<5`) are
 # handled separately: the lock resolves them, so there is no single version to
 # compare against, only a package that must be present.
 _EXACT = re.compile(r"^([A-Za-z0-9_.\-]+)==([^\s#;\\]+)", re.MULTILINE)
@@ -43,7 +43,7 @@ PAIRS = [
 
 
 def _canon(name: str) -> str:
-    """PEP 503 normalisation — `types-PyYAML` and `types_pyyaml` are one name."""
+    """PEP 503 normalisation: `types-PyYAML` and `types_pyyaml` are one name."""
     return re.sub(r"[-_.]+", "-", name).lower()
 
 
@@ -71,7 +71,7 @@ def test_every_exact_pin_matches_the_lock(src: str, lock: str) -> None:
         if locked.get(name) != want
     }
     assert not drift, (
-        f"{src} and {lock} disagree — CI installs the lock, so those versions "
+        f"{src} and {lock} disagree: CI installs the lock, so those versions "
         f"are what actually run. Regenerate with scripts/security/lock-deps.sh.\n"
         + "\n".join(
             f"  {n}: {src}={w} {lock}={g or 'ABSENT'}" for n, (w, g) in sorted(drift.items())
@@ -88,7 +88,7 @@ def test_every_declared_package_is_locked(src: str, lock: str) -> None:
         pytest.skip(f"{src} / {lock} not present")
 
     declared = _declared(src_path)
-    assert declared, f"{src} declares nothing — the parser or the file changed"
+    assert declared, f"{src} declares nothing: the parser or the file changed"
     missing = sorted(declared - set(_exact_pins(lock_path)))
     assert not missing, f"{src} declares packages absent from {lock}: {missing}"
 
@@ -103,6 +103,6 @@ def test_lock_is_hash_pinned(src: str, lock: str) -> None:
     pins = len(_EXACT.findall(body))
     assert pins, f"{lock} contains no pins"
     assert body.count("--hash=sha256:") >= pins, (
-        f"{lock} has {pins} pins but fewer hash lines — an unhashed entry "
+        f"{lock} has {pins} pins but fewer hash lines: an unhashed entry "
         "would be rejected by `pip install --require-hashes`"
     )

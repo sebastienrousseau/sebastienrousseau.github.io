@@ -26,28 +26,28 @@
           "value": 1,
           "min": 0,
           "max": 24,
-          "label": "L1 — Ad hoc",
+          "label": "L1: Ad hoc",
           "hint": "Certains composants sont présents mais ne sont pas documentés ; aucun rapport de test de la coupure d'urgence n'est disponible."
         },
         {
           "value": 2,
           "min": 25,
           "max": 49,
-          "label": "L2 — Documenté",
+          "label": "L2: Documenté",
           "hint": "Les cinq composants ont tous été répertoriés ; des lacunes ont été constatées au niveau de la mise en œuvre ; la coupure d'urgence n'a pas été testée."
         },
         {
           "value": 3,
           "min": 50,
           "max": 74,
-          "label": "L3 — Opérationnel",
+          "label": "L3: Opérationnel",
           "hint": "Les cinq sont opérationnels ; la coupure d'urgence est testée tous les trimestres ; les politiques OPA font l'objet d'un contrôle de version."
         },
         {
           "value": 4,
           "min": 75,
           "max": 100,
-          "label": "L4 — Preuves prêtes",
+          "label": "L4: Preuves prêtes",
           "hint": "Preuves signées en continu ; l'identité de chaque agent est conforme à l'article 12 de l'EU AI Act ; détection automatisée des dérives."
         }
       ]
@@ -64,28 +64,28 @@
           "value": 1,
           "min": 0,
           "max": 24,
-          "label": "L1 — Sensibilisation à la conformité",
+          "label": "L1: Sensibilisation à la conformité",
           "hint": "Obligations identifiées ; aucune preuve au niveau du flux de travail ; fiches de modèle manquantes."
         },
         {
           "value": 2,
           "min": 25,
           "max": 49,
-          "label": "L2 — Validation à un instant donné",
+          "label": "L2: Validation à un instant donné",
           "hint": "La validation préalable au déploiement a été effectuée ; aucune surveillance continue n'est prévue."
         },
         {
           "value": 3,
           "min": 50,
           "max": 74,
-          "label": "L3 — Données probantes continues",
+          "label": "L3: Données probantes continues",
           "hint": "Fiches de modèle par flux de travail ; suites d'évaluation hebdomadaires ; mise en service de la journalisation agentique conformément à l'article 12."
         },
         {
           "value": 4,
           "min": 75,
           "max": 100,
-          "label": "L4 — Prêt pour l'inspection",
+          "label": "L4: Prêt pour l'inspection",
           "hint": "Ensemble complet des données récupérables par flux de travail ; modèle actuel des trois lignes de défense ; cartographie MAS MGF."
         }
       ]
@@ -102,28 +102,28 @@
           "value": 1,
           "min": 0,
           "max": 24,
-          "label": "L1 — Non classés",
+          "label": "L1: Non classés",
           "hint": "Pas de taxonomie formelle ; les agents sont décrits de manière informelle ; aucune documentation relative aux niveaux."
         },
         {
           "value": 2,
           "min": 25,
           "max": 49,
-          "label": "L2 — Classés, non validés",
+          "label": "L2: Classés, non validés",
           "hint": "Étiquettes de niveau appliquées ; aucune validation : c'est le wrapper qui impose le niveau."
         },
         {
           "value": 3,
           "min": 50,
           "max": 74,
-          "label": "L3 — Classés et contrôlés",
+          "label": "L3: Classés et contrôlés",
           "hint": "Tous les flux de travail étiquetés L0 à L4 ; L5 interdit ; documents relatifs à l'audit trimestriel par niveau."
         },
         {
           "value": 4,
           "min": 75,
           "max": 100,
-          "label": "L4 — Preuves prêtes",
+          "label": "L4: Preuves prêtes",
           "hint": "Registre complet des couches ; surveillance continue de la dérive ; reconstruction à la demande."
         }
       ]
@@ -140,28 +140,28 @@
           "value": 1,
           "min": 0,
           "max": 24,
-          "label": "L1 — Rapports au niveau budgétaire",
+          "label": "L1: Rapports au niveau budgétaire",
           "hint": "Suivi des dépenses ; pas d'analyse de rentabilité par flux de travail."
         },
         {
           "value": 2,
           "min": 25,
           "max": 49,
-          "label": "L2 — Indicateurs agrégés",
+          "label": "L2: Indicateurs agrégés",
           "hint": "Indicateurs au niveau du programme ; le taux de révision n'est pas suivi par flux de travail."
         },
         {
           "value": 3,
           "min": 50,
           "max": 74,
-          "label": "L3 — Suivi au niveau du flux de travail",
+          "label": "L3: Suivi au niveau du flux de travail",
           "hint": "Suivi du coût par décision et du taux de révision par flux de travail."
         },
         {
           "value": 4,
           "min": 75,
           "max": 100,
-          "label": "L4 — Responsabilité économique totale",
+          "label": "L4: Responsabilité économique totale",
           "hint": "Les quatre indicateurs par flux de travail ; un taux de révision supérieur à 2 % déclenche un examen ; ces données sont communiquées au conseil d'administration."
         }
       ]
@@ -172,34 +172,34 @@
       "short": "Préparation",
       "weight": 0.1,
       "default": 0,
-      "desc": "L'institution dispose-t-elle des compétences, d'une gouvernance transversale, d'un système de reporting au niveau du conseil d'administration et d'une culture d'entreprise lui permettant de déployer et de pérenniser une IA agentique à grande échelle — et pas seulement de la tester dans le cadre d'un projet pilote ?",
+      "desc": "L'institution dispose-t-elle des compétences, d'une gouvernance transversale, d'un système de reporting au niveau du conseil d'administration et d'une culture d'entreprise lui permettant de déployer et de pérenniser une IA agentique à grande échelle: et pas seulement de la tester dans le cadre d'un projet pilote ?",
       "levels": [
         {
           "value": 1,
           "min": 0,
           "max": 24,
-          "label": "L1 — Sensibilisation",
+          "label": "L1: Sensibilisation",
           "hint": "Le conseil d'administration en est informé ; il n'existe pas de gouvernance spécifique aux agents ; il n'y a pas de directeur de l'IA."
         },
         {
           "value": 2,
           "min": 25,
           "max": 49,
-          "label": "L2 — Structure en formation",
+          "label": "L2: Structure en formation",
           "hint": "Mise en place d'une fonction de gouvernance de l'IA ; élaboration d'une politique de tolérance au risque."
         },
         {
           "value": 3,
           "min": 50,
           "max": 74,
-          "label": "L3 — Gouvernance opérationnelle",
+          "label": "L3: Gouvernance opérationnelle",
           "hint": "Tableau de bord trimestriel du conseil d'administration ; le groupe de référence MRM évalue plus de 20 agents par trimestre."
         },
         {
           "value": 4,
           "min": 75,
           "max": 100,
-          "label": "L4 — Avantage concurrentiel",
+          "label": "L4: Avantage concurrentiel",
           "hint": "Les données disponibles sont conformes aux bonnes pratiques 1 à 4 du FSB et à l'article 5 de DORA ; plus de 50 agents par trimestre."
         }
       ]
@@ -210,34 +210,34 @@
       "short": "Alignement",
       "weight": 0.15,
       "default": 0,
-      "desc": "Si le modèle opérationnel est conforme aux quatre principaux cadres réglementaires (États-Unis, Royaume-Uni, Union européenne, Asie-Pacifique) et aux recommandations du FSB — et si cette conformité est démontrée, et non simplement affirmée.",
+      "desc": "Si le modèle opérationnel est conforme aux quatre principaux cadres réglementaires (États-Unis, Royaume-Uni, Union européenne, Asie-Pacifique) et aux recommandations du FSB: et si cette conformité est démontrée, et non simplement affirmée.",
       "levels": [
         {
           "value": 1,
           "min": 0,
           "max": 24,
-          "label": "L1 — Inventaire juridictionnel",
+          "label": "L1: Inventaire juridictionnel",
           "hint": "Cadres identifiés par juridiction ; aucune mise en correspondance au niveau des processus."
         },
         {
           "value": 2,
           "min": 25,
           "max": 49,
-          "label": "L2 — Mise en correspondance des cadres",
+          "label": "L2: Mise en correspondance des cadres",
           "hint": "Chaque processus a été mis en correspondance avec les référentiels ; les lacunes ont été identifiées et des mesures correctives ont été proposées."
         },
         {
           "value": 3,
           "min": 50,
           "max": 74,
-          "label": "L3 — Conformité attestée",
+          "label": "L3: Conformité attestée",
           "hint": "Dossiers de preuves par flux de travail ; mise en correspondance avec les bonnes pratiques 5 à 10 du FSB."
         },
         {
           "value": 4,
           "min": 75,
           "max": 100,
-          "label": "L4 — Engagement proactif",
+          "label": "L4: Engagement proactif",
           "hint": "Participe aux consultations organisées par le FSB, l'OICV et les autorités nationales ; les données sont générées automatiquement."
         }
       ]

@@ -1,7 +1,7 @@
 ---
 title: 'RustLogs: thư viện ghi nhật ký nâng cao cho ứng dụng Rust'
 subtitle: 'Ghi nhật ký có cấu trúc, hiệu năng cao cho các hệ thống tài chính'
-description: 'RustLogs — thư viện ghi nhật ký Rust cho ứng dụng cấp doanh nghiệp với ghi nhật ký có cấu trúc, đa kênh và an toàn về thread.'
+description: 'RustLogs: thư viện ghi nhật ký Rust cho ứng dụng cấp doanh nghiệp với ghi nhật ký có cấu trúc, đa kênh và an toàn về thread.'
 date: 'March 8, 2024'
 language: 'vi-VN'
 locale: 'vi_VN'

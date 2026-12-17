@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Photographie architecturale abstraite servant de clé visuelle à l'indice de résilience bancaire 2026 — combinant risque IA, concentration cloud, sécurité résistante au quantique, continuité des paiements et dépendance aux tiers critiques dans un tableau de bord unique de résilience opérationnelle"
+banner_alt: "Photographie architecturale abstraite servant de clé visuelle à l'indice de résilience bancaire 2026 : combinant risque IA, concentration cloud, sécurité résistante au quantique, continuité des paiements et dépendance aux tiers critiques dans un tableau de bord unique de résilience opérationnelle"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "L'indice de résilience bancaire 2026"
 short_name: "sebastienrousseau"
 subtitle: "La résilience opérationnelle couvre désormais les systèmes IA, les plateformes cloud, les dépendances cryptographiques, les rails de paiement et les fournisseurs tiers ; les banques ont besoin d'un indice combiné."
 tags: "résilience bancaire, DORA, risque IA, concentration cloud, risque quantique, résilience des paiements"
-excerpt: "Un indice de résilience bancaire 2026 — combinant risque IA, concentration cloud, migration post-quantique, continuité des paiements et dépendance aux tiers critiques dans un tableau de bord unique de résilience opérationnelle lisible par le conseil et le superviseur."
+excerpt: "Un indice de résilience bancaire 2026 : combinant risque IA, concentration cloud, migration post-quantique, continuité des paiements et dépendance aux tiers critiques dans un tableau de bord unique de résilience opérationnelle lisible par le conseil et le superviseur."
 theme-color: "0, 83, 191"
 title: "L'indice de résilience bancaire en 2026 : IA, cloud, quantique, paiements et risque de concentration des tiers"
 url: "https://sebastienrousseau.com/fr/2026-06-08-banking-resilience-index-ai-cloud-quantique-paiements-third-party-risk-2026"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>En bref.</strong> Un indice de résilience bancaire 2026 — risque IA, concentration cloud, migration post-quantique, continuité des paiements et dépendance aux tiers critiques mesurés ensemble, et non comme cinq silos de conformité distincts.</p>
+<p class="post-lead-tldr"><strong>En bref.</strong> Un indice de résilience bancaire 2026 : risque IA, concentration cloud, migration post-quantique, continuité des paiements et dépendance aux tiers critiques mesurés ensemble, et non comme cinq silos de conformité distincts.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>La résilience n'est plus cloisonnée par domaine.</strong> IA, cloud, cryptographie, paiements et tiers forment une seule surface de défaillance interdépendante — l'indice mesure le système, pas les composants.</li>
+  <li><strong>La résilience n'est plus cloisonnée par domaine.</strong> IA, cloud, cryptographie, paiements et tiers forment une seule surface de défaillance interdépendante : l'indice mesure le système, pas les composants.</li>
   <li><strong>Le conseil a besoin d'un tableau de bord unique.</strong> RTO, RPO, preuves de reprise, récence des tests de plan de sortie et indicateurs de concentration regroupés en une lecture que le comité d'audit peut parcourir en une seule séance.</li>
-  <li><strong>DORA est le cadre réglementaire contraignant.</strong> Registre ICT, plans de sortie, TLPT et limites de concentration des tiers définissent ce que « prêt » signifie dans l'UE — et les superviseurs exigent désormais des preuves, plus des récits.</li>
+  <li><strong>DORA est le cadre réglementaire contraignant.</strong> Registre ICT, plans de sortie, TLPT et limites de concentration des tiers définissent ce que « prêt » signifie dans l'UE : et les superviseurs exigent désormais des preuves, plus des récits.</li>
   <li><strong>La migration post-quantique est un indicateur de résilience opérationnelle, pas de sécurité.</strong> Les données à durée de vie longue exposées aujourd'hui échouent au test de résilience de demain.</li>
   <li><strong>La concentration des tiers est devenue systémique.</strong> Les dépendances mono-hyperscaler, mono-PSP, mono-fournisseur LLM se traduisent en points de défaillance uniques sur le tableau de bord de résilience.</li>
 </ul>

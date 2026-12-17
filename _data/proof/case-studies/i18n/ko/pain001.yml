@@ -1,5 +1,5 @@
-title: "pain001 — ISO 20022 결제 파일 자동화"
-banner_alt: "황혼의 도시 항공 전경 — 글로벌 청산 네트워크 전반에 걸친 ISO 20022 기반 구조화 결제 파일 자동화를 상징"
+title: "pain001: ISO 20022 결제 파일 자동화"
+banner_alt: "황혼의 도시 항공 전경: 글로벌 청산 네트워크 전반에 걸친 ISO 20022 기반 구조화 결제 파일 자동화를 상징"
 sector: "오픈소스 · 기업 트레저리 · ISO 20022"
 role: "저자 및 메인테이너"
 status: "프로덕션, 적극적으로 유지 관리 중"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "EPAA 양자 안전 결제 백서에 인용됨 (2025년 9월). 오픈소스로 첫날부터
-  감사 가능합니다 — ERP와 청산 네트워크 사이에 독점 변환기가 끼어들지
+  감사 가능합니다: ERP와 청산 네트워크 사이에 독점 변환기가 끼어들지
   않습니다."
 
 problem: >
@@ -30,7 +30,7 @@ what_i_built: >
   CSV / SQLite / Parquet에서 검증된 ISO 20022 pain.001 (Customer Credit
   Transfer Initiation) 메시지를 생성하는 오픈소스 Python 라이브러리입니다.
   사전 XSD 검증, IBAN / BIC 체크섬, PII 마스킹, 그리고 완전한 XSD 스키마
-  준수 — 모두 기존 ERP 및 트레저리 파이프라인에 통합되는 Python
+  준수: 모두 기존 ERP 및 트레저리 파이프라인에 통합되는 Python
   워크플로우 내부에서 제공됩니다.
 
 rigour:
@@ -41,7 +41,7 @@ rigour:
   - metric: "제공되는 검증기"
     value: "IBAN 검사 숫자 + BIC + LEI 체크섬 (ISO 7064 Modulo 97-10)"
   - metric: "라이선스"
-    value: "Apache-2.0 / MIT — 자유롭게 사용, 포크, 감사 가능"
+    value: "Apache-2.0 / MIT: 자유롭게 사용, 포크, 감사 가능"
 
 validation:
   - "EPAA 양자 안전 결제 백서에 인용됨 (2025년 9월)"

@@ -1,5 +1,5 @@
 {
-  "_comment": "Czech static patches — DRAFT pending native review.",
+  "_comment": "Czech static patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Generativní AI, multimodální LLM, hlas a modely řeči — a jak přetvářejí bankovní operace, péči o zákazníka a produktové inženýrství u špičkových institucí.</p>"
+      "<p class=\"newsroom-excerpt\">Generativní AI, multimodální LLM, hlas a modely řeči: a jak přetvářejí bankovní operace, péči o zákazníka a produktové inženýrství u špičkových institucí.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,7 +162,7 @@
       ">Jak plně homomorfní šifrování mění zabezpečení dat v bankovnictví a finančních službách a chrání soukromí před hrozbami kvantové éry.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
       ">Analýza studie MM1 od společnosti Apple o multimodálních velkých jazykových modelech: architektura, strategie předtrénování a nově vznikající schopnosti.<"
     ],
     [
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Existují dvě souběžné linie. <strong>Oborové bílé knihy</strong>, vytvářené pro organizace jako Emerging Payments Association Asia (EPAA), zkoumají strukturální posuny v platební infrastruktuře — naposledy dopad kryptograficky významného kvantového počítání na velkoobchodní a okamžité zúčtovací koleje. <strong>Zprávy z aplikovaného výzkumu</strong> se zaměřují na konkrétní technické téma (například rozpoznávání řeči v reálném čase pomocí Whisper + Metal Performance Shaders na Apple Silicon) a vycházejí jako samostatně prodejné soubory PDF.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Existují dvě souběžné linie. <strong>Oborové bílé knihy</strong>, vytvářené pro organizace jako Emerging Payments Association Asia (EPAA), zkoumají strukturální posuny v platební infrastruktuře: naposledy dopad kryptograficky významného kvantového počítání na velkoobchodní a okamžité zúčtovací koleje. <strong>Zprávy z aplikovaného výzkumu</strong> se zaměřují na konkrétní technické téma (například rozpoznávání řeči v reálném čase pomocí Whisper + Metal Performance Shaders na Apple Silicon) a vycházejí jako samostatně prodejné soubory PDF.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ano — případ od případu a na výběrovém základě. Zadané zakázky zahrnují velkoobchodní platby, migraci na ISO 20022, postkvantovou kryptografii pro finanční služby a aplikovanou AI v bankovnictví. Účast na oborových konferencích, fórech centrálních bank a setkáních regulátorů se posuzuje individuálně. Použijte <a href=\"/cs/kontakt/\">kontaktní formulář</a> s uvedením tématu, publika a časového rámce.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ano: případ od případu a na výběrovém základě. Zadané zakázky zahrnují velkoobchodní platby, migraci na ISO 20022, postkvantovou kryptografii pro finanční služby a aplikovanou AI v bankovnictví. Účast na oborových konferencích, fórech centrálních bank a setkáních regulátorů se posuzuje individuálně. Použijte <a href=\"/cs/kontakt/\">kontaktní formulář</a> s uvedením tématu, publika a časového rámce.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Nové články a výzkumné poznámky se oznamují nejprve v <a href=\"/cs/rss.xml\">RSS kanálu</a> webu a v newsletteru <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, který pokrývá postkvantovou kryptografii, politiku centrálních bank a plán migrace hlavních platebních schémat. Žádný spam — jen to nové.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Nové články a výzkumné poznámky se oznamují nejprve v <a href=\"/cs/rss.xml\">RSS kanálu</a> webu a v newsletteru <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, který pokrývá postkvantovou kryptografii, politiku centrálních bank a plán migrace hlavních platebních schémat. Žádný spam: jen to nové.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ano, s obvyklou opatrností. Knihovny jsou nezávislá open-source díla, nikoli regulovaný produkt. Uplatněte své běžné postupy pro dodavatelský řetězec, bezpečnost a revizi závislostí — vendoring přes vaše interní zrcadlo, kontrolu SBOM, připnutí na Git SHA nebo kryptografický otisk — před jakýmkoli produkčním nasazením na platební infrastruktuře.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ano, s obvyklou opatrností. Knihovny jsou nezávislá open-source díla, nikoli regulovaný produkt. Uplatněte své běžné postupy pro dodavatelský řetězec, bezpečnost a revizi závislostí (vendoring přes vaše interní zrcadlo, kontrolu SBOM, připnutí na Git SHA nebo kryptografický otisk) před jakýmkoli produkčním nasazením na platební infrastruktuře.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

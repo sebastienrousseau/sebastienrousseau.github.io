@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Article renderer — one French page from English shell + French
+"""Article renderer: one French page from English shell + French
 frontmatter + body, plus the lead-aside / takeaway / author-card
 furniture that goes with it."""
 
@@ -46,7 +46,7 @@ from ._maps import (
 )
 
 
-# French author-card content (static — replaces the English author-card
+# French author-card content (static: replaces the English author-card
 # that post_enrich.py baked into the rendered shell). Synced with the
 # English version in scripts/post_enrich.py.
 def _french_author_card() -> str:
@@ -84,7 +84,7 @@ _RELATED_POSTS_ASIDE_RE = re.compile(
 
 # Compile to a single regex matched against the inner text of
 # ``<li><strong>LABEL.</strong>``. The trailing dot is preserved.
-# Built from the FR label keys at import — the EN key set is identical
+# Built from the FR label keys at import: the EN key set is identical
 # across languages; only the replacement values differ per language.
 _TAKEAWAY_LABEL_RE = re.compile(
     r"(<li><strong>)("
@@ -111,7 +111,7 @@ def _localise_post_lead(lead_html: str, description: str) -> str:
     """Patch the lead aside extracted from the EN shell:
     1. Replace the EN TL;DR with the FR description.
     2. Translate takeaway section labels (Idea / Impact / …).
-    3. Drop the EN ``Related reading:`` paragraph — the page has its own
+    3. Drop the EN ``Related reading:`` paragraph, the page has its own
        at the bottom in French already.
     """
     if not lead_html:
@@ -123,7 +123,7 @@ def _localise_post_lead(lead_html: str, description: str) -> str:
             count=1,
         )
     lead_html = _localise_takeaway_labels(lead_html)
-    # Strip the EN "Related reading:" line — it's English titles, and the
+    # Strip the EN "Related reading:" line, it's English titles, and the
     # related-posts grid at the bottom already covers it in French.
     lead_html = re.sub(
         r'<p class="post-lead-related">[\s\S]*?</p>',
@@ -146,7 +146,7 @@ def _extract_shell_blocks(shell_html: str) -> tuple[str, str]:
 
 def _lead_strings() -> tuple[str, str]:
     """(aria-label, heading) for the current language's lead aside,
-    sourced from ``strings.json`` — ``article.aria.summary`` and
+    sourced from ``strings.json``: ``article.aria.summary`` and
     ``article.keyTakeaways`` exist for every active locale (parity
     gate ``test_i18n_strings``). EN literals are the fallback so a
     missing key can never leak another locale's text."""
@@ -158,7 +158,7 @@ def _lead_strings() -> tuple[str, str]:
 
 def _french_lead_fallback(description: str) -> str:
     """Minimal lead aside used when the English shell doesn't ship one
-    (very short posts) — keeps the TL;DR row visually consistent."""
+    (very short posts): keeps the TL;DR row visually consistent."""
     if not description:
         return ""
     aria, _heading = _lead_strings()
@@ -275,7 +275,7 @@ def _derive_fr_takeaways(body_md: str, max_items: int = 4) -> list[tuple[str, st
 def _build_fr_lead(description: str, takeaways: list[tuple[str, str]]) -> str:
     """Build the post-lead aside fresh, in the current language, from
     the translated body. The aria-label and "Key takeaways" heading come
-    from the language's own ``strings.json`` — hardcoding the FR strings
+    from the language's own ``strings.json``: hardcoding the FR strings
     here is exactly how "Points clés" leaked into the other 33 locales."""
     aria, heading = _lead_strings()
     parts: list[str] = [
@@ -382,7 +382,7 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     """
     shell_src = st.PUBLIC / slug / "index.html"
     if not shell_src.is_file():
-        print(f"build_translations: skip {slug} — English shell missing at {shell_src}")
+        print(f"build_translations: skip {slug}, English shell missing at {shell_src}")
         return None
     shell = _strip_postbuild_furniture(shell_src.read_text(encoding="utf-8"))
     body_html = render_markdown(body_md)
@@ -391,7 +391,7 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     description = fm.get("description", "")
     keywords = fm.get("keywords", "")
     subtitle = fm.get("subtitle", description)
-    page_title = f"{title} — Sebastien Rousseau"
+    page_title = f"{title} · Sebastien Rousseau"
     slug_fr = st.fr_slug(slug)
     url_fr = f"{st.BASE}/{st.LANG_CODE}/{slug_fr}/"
 
@@ -427,7 +427,7 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     related_aside = rewrite_en_urls(related_aside)
     related_aside = rewrite_related_card_titles(related_aside)
     body_html = rewrite_en_urls(body_html)
-    # main body — built fresh in French (lead + body + author-card + reviewed + related).
+    # main body: built fresh in French (lead + body + author-card + reviewed + related).
     # body_md is passed so we can re-derive the takeaways from the FR H2s.
     fr_body = _french_body(body_html, description, lead_aside, related_aside, body_md=body_md)
 
@@ -436,21 +436,21 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
 
     shell = _MAIN_BODY_RE.sub(replace_main, shell, count=1)
 
-    # EN title/description substitutions FIRST — before chrome runs
+    # EN title/description substitutions FIRST: before chrome runs
     # localize_en_dates() which would otherwise break verbatim matches.
     shell = rewrite_en_titles_in_text(shell)
     shell = rewrite_en_descs_in_text(shell)
 
-    # Chrome translation — nav, footer, search palette, social labels, etc.
+    # Chrome translation: nav, footer, search palette, social labels, etc.
     shell = translate_chrome(shell)
 
     # Rewrite inline-link title="…" and aria-label="…" attributes on every
     # <a> pointing to a /fr/<slug>/ URL so hover-tooltips advertise the
-    # French title (visible link text is left alone — author choice).
+    # French title (visible link text is left alone: author choice).
     shell = rewrite_fr_link_titles(shell)
     shell = rewrite_newsroom_card_titles(shell)
 
-    # JSON-LD BlogPosting tweaks — parse + mutate + serialise so we can
+    # JSON-LD BlogPosting tweaks: parse + mutate + serialise so we can
     # cross nested objects (regex can't see past `}` inside the graph).
     banner = fm.get("banner", "")
     banner_alt = fm.get("banner_alt", "")
@@ -472,7 +472,7 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     # Breadcrumb final segment
     shell = _swap_breadcrumb(shell, slug_fr, title)
 
-    # Localised feed links — point French pages at the FR feed shadows.
+    # Localised feed links: point French pages at the FR feed shadows.
     shell = localize_feed_links(shell)
 
     return shell

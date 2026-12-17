@@ -1,5 +1,5 @@
-title: "BankStatementParser — inteligență unificată a tranzacțiilor pentru trezorerie"
-banner_alt: "Birou financiar modern pe timp de noapte — simbolizând inteligența unificată a tranzacțiilor în formatele de extras bancar CAMT, MT940, OFX și CSV"
+title: "BankStatementParser: inteligență unificată a tranzacțiilor pentru trezorerie"
+banner_alt: "Birou financiar modern pe timp de noapte: simbolizând inteligența unificată a tranzacțiilor în formatele de extras bancar CAMT, MT940, OFX și CSV"
 sector: "Open-source · Trezorerie corporativă · Agregarea datelor de risc"
 role: "Autor și mentenant"
 status: "În producție, întreținut activ"
@@ -17,7 +17,7 @@ outcome_highlights:
 pull_quote: >
   „Parsere CAMT / MT940 / PAIN validate la schemă, alternativă OCR pentru
   PDF-urile scanate, mapare deterministă a câmpurilor, dovezi de audit
-  la nivelul SR 11-7 — fiecare pas de transformare este înregistrat
+  la nivelul SR 11-7: fiecare pas de transformare este înregistrat
   și reproductibil.”
 
 problem: >
@@ -41,7 +41,7 @@ rigour:
   - metric: "Țintă de normalizare"
     value: "Schemă unică, unificată, de înregistrare a tranzacțiilor"
   - metric: "Pistă de audit"
-    value: "Proveniență pe câmp — formatul sursă și versiunea parserului înregistrate pentru fiecare rând"
+    value: "Proveniență pe câmp: formatul sursă și versiunea parserului înregistrate pentru fiecare rând"
   - metric: "Licență"
     value: "Apache-2.0 / MIT"
 

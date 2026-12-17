@@ -1,5 +1,5 @@
 {
-  "_comment": "Spanish slugs — DRAFT pending native review. EN → ES slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
+  "_comment": "Spanish slugs: DRAFT pending native review. EN → ES slug map. Single source of truth used by scripts/_lang_registry.py and scripts/build_translations.py. ASCII-only, hyphenated.",
   "static": {
     "about": "sobre-mi",
     "papers": "publicaciones",

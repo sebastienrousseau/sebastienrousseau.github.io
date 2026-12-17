@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "May 28, 2026"
-description: "DORA, EU AI Yasası, GDPR, bulut yoğunlaşma riski ve veri egemenliği 2026'da bankalar için tek bir uyum yığınında birleşiyor — yığın artık mimari bir disiplindir."
+description: "DORA, EU AI Yasası, GDPR, bulut yoğunlaşma riski ve veri egemenliği 2026'da bankalar için tek bir uyum yığınında birleşiyor: yığın artık mimari bir disiplindir."
 format-detection: "telephone=no"
 hreflang: "tr"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Yasası 2026, bankalar için veri egemenliği, operasyonel dayanıklılık, bulut yoğunlaşma riski, finansal hizmetler AI uyumu, yüksek riskli AI"
 language: "tr"
-excerpt: "DORA, EU AI Yasası, GDPR, bulut yoğunlaşma riski ve veri egemenliği 2026'da bankalar için tek bir uyum yığınında birleşiyor. Stratejik soru tasarım disiplinidir — uyumu, AI yönetişimini, BİT dayanıklılığı kanıtını ve egemen veri seçimlerini beş paralel program olarak değil, tek bir mimari olarak yürütmek."
+excerpt: "DORA, EU AI Yasası, GDPR, bulut yoğunlaşma riski ve veri egemenliği 2026'da bankalar için tek bir uyum yığınında birleşiyor. Stratejik soru tasarım disiplinidir: uyumu, AI yönetişimini, BİT dayanıklılığı kanıtını ve egemen veri seçimlerini beş paralel program olarak değil, tek bir mimari olarak yürütmek."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "tr_TR"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 banka uyum yığını — DORA dayanıklılığı, EU AI Yasası şeffaflığı, egemen veri kontrolü, AI günlükleri, bulut yoğunlaşması ve üçüncü taraf sağlayıcı kanıtı."
+item_description: "2026 banka uyum yığını: DORA dayanıklılığı, EU AI Yasası şeffaflığı, egemen veri kontrolü, AI günlükleri, bulut yoğunlaşması ve üçüncü taraf sağlayıcı kanıtı."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 banka uyum yığını — DORA dayanıklılığı, EU AI Yasası şeffaflığı, egemen veri kontrolü, AI günlükleri, bulut yoğunlaşması ve üçüncü taraf sağlayıcı kanıtı."
+twitter_description: "2026 banka uyum yığını: DORA dayanıklılığı, EU AI Yasası şeffaflığı, egemen veri kontrolü, AI günlükleri, bulut yoğunlaşması ve üçüncü taraf sağlayıcı kanıtı."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-<p class="post-lead-tldr"><strong>Özet.</strong> DORA, EU AI Yasası, GDPR, bulut yoğunlaşma riski ve veri egemenliği kuralları 2026'da bankalar için tek bir uyum yığınında birleşiyor. Stratejik soru "hangi çerçeve uygulanmalı" olmaktan çıkıp "hangi mimari beşini de orkestre eder" haline geldi — BİT dayanıklılığı kanıtını, AI risk sınıflandırmasını, hukuki dayanak kayıtlarını, üçüncü taraf yoğunlaşma limitlerini ve egemen veri seçimlerini denetçilerin denetleyebileceği tek bir işletim modelinde yürütmek. Beş paralel program önümüzdeki on yılın operasyonel riskini inşa eder; ölçülebilir kanıt üreten tek bir orkestrasyon katmanı kazanır.</p>
+<p class="post-lead-tldr"><strong>Özet.</strong> DORA, EU AI Yasası, GDPR, bulut yoğunlaşma riski ve veri egemenliği kuralları 2026'da bankalar için tek bir uyum yığınında birleşiyor. Stratejik soru "hangi çerçeve uygulanmalı" olmaktan çıkıp "hangi mimari beşini de orkestre eder" haline geldi: BİT dayanıklılığı kanıtını, AI risk sınıflandırmasını, hukuki dayanak kayıtlarını, üçüncü taraf yoğunlaşma limitlerini ve egemen veri seçimlerini denetçilerin denetleyebileceği tek bir işletim modelinde yürütmek. Beş paralel program önümüzdeki on yılın operasyonel riskini inşa eder; ölçülebilir kanıt üreten tek bir orkestrasyon katmanı kazanır.</p>
 <p class="post-lead-heading"><strong>Temel çıkarımlar</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Beş rejim tek bir mimari sorundur.</strong> DORA (BİT dayanıklılığı) + AI Yasası (model riski) + GDPR (veri) + bulut yoğunlaşması + egemenlik, aynı denetim sorusunun farklı açılarıdır: uçtan uca kontrolü kanıtlayabilir misiniz?</li>
-  <li><strong>Teslimat politika değil, kanıttır.</strong> Düzenleyiciler denetlenebilir çıktılar istiyor — risk sınıflandırmaları, olay günlükleri, model belgeleri, alt işleyici haritaları — bir denetimden önce panik içinde toplananlar değil, operasyonun yan ürünü olarak üretilenler.</li>
+  <li><strong>Teslimat politika değil, kanıttır.</strong> Düzenleyiciler denetlenebilir çıktılar istiyor (risk sınıflandırmaları, olay günlükleri, model belgeleri, alt işleyici haritaları) bir denetimden önce panik içinde toplananlar değil, operasyonun yan ürünü olarak üretilenler.</li>
   <li><strong>Egemenlik artık bir tasarım kısıtıdır.</strong> Veri ikametgâhı, çıkış stratejisi ve yetki alanı yönlendirme kararları 2026 platform mimarisine düşer, hukuki dipnotlara değil.</li>
-  <li><strong>AI yönetişimi gerçek zamanlıdır.</strong> AI Yasası yüksek riskli sınıflandırma, pazar sonrası izleme ve olay raporlama, iş akışı hızında kanıt gerektirir — toplu raporlar yetişemez.</li>
+  <li><strong>AI yönetişimi gerçek zamanlıdır.</strong> AI Yasası yüksek riskli sınıflandırma, pazar sonrası izleme ve olay raporlama, iş akışı hızında kanıt gerektirir: toplu raporlar yetişemez.</li>
   <li><strong>Parçalanma düşmandır.</strong> Beş uyum ekibi, beş araç, beş kanıt deposu = gelecekteki denetim başarısızlığı. Ölçülebilir ekonomi üreten tek bir orkestrasyon katmanı kazanır.</li>
 </ul>
 </aside>

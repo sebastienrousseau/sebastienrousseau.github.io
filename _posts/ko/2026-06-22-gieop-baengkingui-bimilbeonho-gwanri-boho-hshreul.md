@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Rust 컴파일러 출력을 스크롤하는 개발자 터미널 클로즈업 — 기업 뱅킹 인증 자산 아래에 자리한 메모리 안전하고 감사 가능한 암호 기반의 가시적 규율"
+banner_alt: "Rust 컴파일러 출력을 스크롤하는 개발자 터미널 클로즈업: 기업 뱅킹 인증 자산 아래에 자리한 메모리 안전하고 감사 가능한 암호 기반의 가시적 규율"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Rust 기반 뱅킹의 무중단 암호 수탁자 관리"
 short_name: "sebastienrousseau"
-subtitle: "순수 Rust 암호 프레임워크가 어떻게 은행의 레거시 비밀번호를 HSM 인터록과 함께 Argon2id로 매끄럽게 업그레이드하는가 — 그리고 그것이 DORA와 Basel III 준수에 의미하는 바."
+subtitle: "순수 Rust 암호 프레임워크가 어떻게 은행의 레거시 비밀번호를 HSM 인터록과 함께 Argon2id로 매끄럽게 업그레이드하는가: 그리고 그것이 DORA와 Basel III 준수에 의미하는 바."
 tags: "hsh, Rust, 뱅킹, 암호학, Argon2id, HSM, DORA, Basel-III, 보안, 오픈소스, 운영-회복탄력성"
 theme-color: "0, 83, 191"
 title: "기업 뱅킹의 비밀번호 관리 보호: hsh를 통한 다중 알고리즘 해싱과 업그레이드"
@@ -110,11 +110,11 @@ twitter_image_alt: "Black and White Portrait of Sebastien Rousseau"
 
 > **경영진 요약.** 2018년 위협 모델에 맞춰 구축된 뱅킹 인증은 2026년 규제 체제 아래에서 더 이상 적합하지 않습니다. GPU 가속 해독, ASIC 밀도, 그리고 다가오는 양자내성 지평이 PBKDF2와 초기 매개변수 scrypt의 안전 마진을 붕괴시켰으며, DORA 제5조는 그 부패를 이사회 책임의 부채로 전환시켰습니다. 오픈소스 순수 Rust 프레임워크인 hsh는 그 문제를 세 계층에서 병렬로 다룹니다. 유지보수 창 없이 매 성공적 로그인마다 저장된 자격 증명을 현재 Argon2id 매개변수로 재해싱하는 `verify_and_upgrade` 디스패처, 데이터베이스 단독 침해만으로는 해독 가능한 것을 만들지 못하게 하는 HSM 또는 KMS 인터록 페퍼링 계층, 그리고 C 기반 암호 라이브러리에 내재된 외부 함수 인터페이스 공격면을 제거하는 메모리 안전한 공급망입니다. 그 결과는 인증 자산을 업그레이드하기 위해 역사적으로 요구되었던 대량 재설정 프로그램 없이도 DORA, Basel III 운영 리스크 규율, SM&CR 고위 경영진 책임, 그리고 NIST IR 8547 양자내성 이전 지평을 충족시키는 기반입니다.
 
-대부분의 기업 뱅킹 인증은 여전히 2018년 위협 모델에 맞춰 굳어진 비밀번호 계층에 의존합니다. 이를 깨뜨리는 하드웨어는 그 자리에 머물러 있지 않습니다. GPU 농장이 확장되고 암호학적으로 유의미한 양자 컴퓨터 (CRQC)가 다가올수록, 레거시 해싱 — PBKDF2, 초기 scrypt — 은 공격자가 오프라인 해독 큐에 투입하는 매 시간마다 약화됩니다. 그 부패는 조용합니다. 운영 데이터베이스 어디에도 어제까지 강했던 해시가 더 이상 그렇지 않다고 알려 주는 신호는 없습니다.
+대부분의 기업 뱅킹 인증은 여전히 2018년 위협 모델에 맞춰 굳어진 비밀번호 계층에 의존합니다. 이를 깨뜨리는 하드웨어는 그 자리에 머물러 있지 않습니다. GPU 농장이 확장되고 암호학적으로 유의미한 양자 컴퓨터 (CRQC)가 다가올수록, 레거시 해싱 (PBKDF2, 초기 scrypt) 은 공격자가 오프라인 해독 큐에 투입하는 매 시간마다 약화됩니다. 그 부패는 조용합니다. 운영 데이터베이스 어디에도 어제까지 강했던 해시가 더 이상 그렇지 않다고 알려 주는 신호는 없습니다.
 
-[Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "규정 (EU) 2022/2554 — 디지털 운영 회복탄력성 법") 아래에서, 운영 환경에 회전되지 않은 레거시 암호 자산을 남겨두는 일은 더 이상 기술 부채가 아닙니다. 명시적인 규제 책임입니다.
+[Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "규정 (EU) 2022/2554: 디지털 운영 회복탄력성 법") 아래에서, 운영 환경에 회전되지 않은 레거시 암호 자산을 남겨두는 일은 더 이상 기술 부채가 아닙니다. 명시적인 규제 책임입니다.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — 순수 Rust 비밀번호 해싱 프레임워크")는 그 격차를 닫습니다. 순수 Rust 프레임워크로, 여러 해시 형식을 나란히 관리하고 활성 로그인 세션 도중 약한 자격 증명을 실시간으로 업그레이드합니다. 인증 인프라는 유지보수 창, 강제 재설정, 단 1초의 다운타임도 없이 2026년 회복탄력성 요구에 정렬됩니다.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: 순수 Rust 비밀번호 해싱 프레임워크")는 그 격차를 닫습니다. 순수 Rust 프레임워크로, 여러 해시 형식을 나란히 관리하고 활성 로그인 세션 도중 약한 자격 증명을 실시간으로 업그레이드합니다. 인증 인프라는 유지보수 창, 강제 재설정, 단 1초의 다운타임도 없이 2026년 회복탄력성 요구에 정렬됩니다.
 
 ## 01. 뱅킹의 암호 부패 문제
 
@@ -122,19 +122,19 @@ hsh 같은 프레임워크의 필요성을 이해하려면, 비밀번호 해시�
 
 **ASIC/GPU 가속 격차.** PBKDF2 같은 알고리즘은 CPU에 대해 연산적으로 비싸도록 설계되었습니다. 오늘날 공격자는 고도로 병렬화된 GPU를 사용해 오프라인 사전 공격을 실행합니다. 2018년에 생성된 레거시 해시는 2026년 공격자에 대해 훨씬 더 약합니다.
 
-**빅뱅 이전 리스크.** CISO가 PBKDF2에서 Argon2id 같은 메모리 하드 알고리즘으로 업그레이드하기로 결정해도, 해시를 역산해 다시 암호화할 수는 없습니다. 전통적인 해결책 — 수백만 사용자의 비밀번호 재설정 강제 — 은 대규모 고객 마찰과 운영 리스크를 야기합니다.
+**빅뱅 이전 리스크.** CISO가 PBKDF2에서 Argon2id 같은 메모리 하드 알고리즘으로 업그레이드하기로 결정해도, 해시를 역산해 다시 암호화할 수는 없습니다. 전통적인 해결책, 수백만 사용자의 비밀번호 재설정 강제, 은 대규모 고객 마찰과 운영 리스크를 야기합니다.
 
 **C 라이브러리 공급망.** 역사적으로 뱅킹 미들웨어는 해싱을 위해 `argonautica` 같은 라이브러리나 원시 C 바인딩에 의존해 왔습니다. 이 라이브러리들은 숨겨진 공급망 리스크를 안고 있습니다. 인증 모듈 내의 단일 메모리 버퍼 오버플로가 뱅킹 스택의 가장 높은 권한 계층에서 원격 코드 실행 (RCE)으로 이어질 수 있습니다.
 
-### 알고리즘 비교 — 하드웨어 저항성과 튜닝 표면
+### 알고리즘 비교: 하드웨어 저항성과 튜닝 표면
 
 이전 코퍼스에서 은행이 현실적으로 마주하는 세 알고리즘은 암호 프리미티브 선택보다는 하드웨어 압력 아래에서 어떻게 노후화되는가에서 더 큰 차이를 보입니다. 아래 표는 실무적 태세를 요약합니다.
 
 | Algorithm | 메모리 하드 | GPU / ASIC 저항성 | 튜닝 표면 | 2026 상태 |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | 아니오 | 낮음 — GPU에서 벡터화됨; 상용 하드웨어에서 추측당 1밀리초 미만. | 반복 횟수만. | 레거시. 이전 도중 검증 측 폴백으로만 허용. |
-| **scrypt** | 예 (보통) | 중간 — 메모리 비용이 단순 GPU 농장은 막지만, 대규모에서 ASIC로 상각 가능. | `N` (CPU/메모리), `r` (블록 크기), `p` (병렬성). | 신규 구축에서는 비권장. 이전 코퍼스에서는 활성. |
-| **Argon2id** | 예 (높음) | 높음 — 메모리 및 시간 하드; 사이드 채널과 TMTO 공격에 저항. | 메모리 비용 (`m`), 시간 비용 (`t`), 병렬성 (`p`), 시크릿 (페퍼). | 권장 기본값. OWASP, NIST SP 800-63B-4 초안, FedRAMP. |
+| **PBKDF2** | 아니오 | 낮음: GPU에서 벡터화됨; 상용 하드웨어에서 추측당 1밀리초 미만. | 반복 횟수만. | 레거시. 이전 도중 검증 측 폴백으로만 허용. |
+| **scrypt** | 예 (보통) | 중간: 메모리 비용이 단순 GPU 농장은 막지만, 대규모에서 ASIC로 상각 가능. | `N` (CPU/메모리), `r` (블록 크기), `p` (병렬성). | 신규 구축에서는 비권장. 이전 코퍼스에서는 활성. |
+| **Argon2id** | 예 (높음) | 높음: 메모리 및 시간 하드; 사이드 채널과 TMTO 공격에 저항. | 메모리 비용 (`m`), 시간 비용 (`t`), 병렬성 (`p`), 시크릿 (페퍼). | 권장 기본값. OWASP, NIST SP 800-63B-4 초안, FedRAMP. |
 
 이전 계획에 대한 시사점은 좁습니다. PBKDF2는 *검증 측* 상태이지 *기록 측* 목적지가 아닙니다. PBKDF2 레코드에서의 모든 성공적 로그인은 그 길에 Argon2id 레코드를 생성해야 합니다.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### 구현 패턴 — `verify_and_upgrade` 디스패치
+### 구현 패턴: `verify_and_upgrade` 디스패치
 
 인증 서비스 내부의 통합 표면은 작습니다. 레거시 코드 경로는 폴백으로 남고, 새 코드 경로가 디스패처가 됩니다.
 
@@ -214,9 +214,9 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 - **상태 인식.** `verify_and_upgrade`는 PHC 문자열 접두어를 검사합니다. 알고리즘 마커가 레거시이면, 프레임워크는 구성된 Argon2id 정책에 대해 재해싱을 자동으로 트리거합니다. 호출 측 코드에는 분기가 없습니다.
 - **원자성.** 재해싱은 레거시 검증이 성공한 뒤에만, 동일한 인증 이벤트 안에서 일어납니다. 별도의 배치 작업도, 예약된 이전 창도, 되돌릴 파괴적 대량 이전도 없습니다.
-- **영속화.** `UpgradeResult::Upgraded` 변형은 새 PHC 문자열을 담습니다. 애플리케이션은 레거시 레코드에 대해 이미 존재하는 동일한 데이터 경로를 통해 그것을 영속화합니다 — 병렬 기록 표면도, 2단계 기록 프로토콜도 없습니다.
+- **영속화.** `UpgradeResult::Upgraded` 변형은 새 PHC 문자열을 담습니다. 애플리케이션은 레거시 레코드에 대해 이미 존재하는 동일한 데이터 경로를 통해 그것을 영속화합니다: 병렬 기록 표면도, 2단계 기록 프로토콜도 없습니다.
 
-**실패 모드.** 업그레이드 기록 도중 데이터베이스 기록이 실패하거나 KMS가 잠시 도달 불가능해지더라도, 세션은 레거시 해시에 대해 여전히 성공하고 레코드는 옛 알고리즘에 머뭅니다. 다음 성공적 로그인이 업그레이드를 재시도합니다. 절반만 이전된 상태도 사용자에게 보이는 실패도 없습니다 — 이전은 로그인 이벤트에 걸쳐 단조롭게 진행되며, 실패한 업그레이드의 레코드당 비용은 정확히 다음 로그인에서의 한 번의 추가 재시도입니다.
+**실패 모드.** 업그레이드 기록 도중 데이터베이스 기록이 실패하거나 KMS가 잠시 도달 불가능해지더라도, 세션은 레거시 해시에 대해 여전히 성공하고 레코드는 옛 알고리즘에 머뭅니다. 다음 성공적 로그인이 업그레이드를 재시도합니다. 절반만 이전된 상태도 사용자에게 보이는 실패도 없습니다: 이전은 로그인 이벤트에 걸쳐 단조롭게 진행되며, 실패한 업그레이드의 레코드당 비용은 정확히 다음 로그인에서의 한 번의 추가 재시도입니다.
 
 ## 04. HSM / KMS 인터록을 통한 페퍼링된 해시
 
@@ -224,7 +224,7 @@ async fn authenticate(user: UserRecord, password_attempt: &str) -> Result<bool, 
 
 hsh는 견고한 "페퍼링된" 보안 계층을 도입합니다. Hardware Security Module (HSM)이나 클라우드 네이티브 Key Management Service (KMS)와 통합함으로써, 최종 Argon2id 출력은 보안 하드웨어 경계를 결코 벗어나지 않는 고엔트로피 키로 암호학적으로 래핑됩니다. 사용자 데이터베이스가 유출되더라도, 공격자가 확보하는 것은 암호화된 블롭뿐입니다. 은행의 물리적으로 격리된 HSM 인프라까지 침해하지 않고는 비밀번호 해독을 시작할 수 없습니다.
 
-아래 아키텍처 다이어그램은 시크릿의 경로를 추적합니다. 페퍼는 결코 데이터베이스에 안착하지 않으며, 데이터베이스는 단독으로 조준 가능한 어떤 것도 보유하지 않습니다. 두 저장소는 독립적으로 실패할 수 있으며 — 시스템은 둘이 함께 실패할 때에만 기밀성을 잃습니다.
+아래 아키텍처 다이어그램은 시크릿의 경로를 추적합니다. 페퍼는 결코 데이터베이스에 안착하지 않으며, 데이터베이스는 단독으로 조준 가능한 어떤 것도 보유하지 않습니다. 두 저장소는 독립적으로 실패할 수 있으며: 시스템은 둘이 함께 실패할 때에만 기밀성을 잃습니다.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### 구현 패턴 — HSM 기반 페퍼링된 Argon2id
+### 구현 패턴: HSM 기반 페퍼링된 Argon2id
 
 페퍼는 구성 파일이 아니라 요청 시점에 HSM에서 조달됩니다. `Argon2::new_with_secret`은 문자열 연결이 아니라 알고리즘의 시크릿 매개변수를 통해 그것을 소비합니다.
 
@@ -303,7 +303,7 @@ async fn authenticate_with_hsm(
 이 라이브러리는 오픈소스이며 문서화되어 있고, RustCrypto 비밀번호 해싱 생태계를 뒷받침하는 동일한 `argon2` 크레이트를 통해 Argon2id를 실행합니다. 1티어 채택은 은행 자체의 실사 절차를 따릅니다. 독립적 코드 리뷰, 재현 가능한 빌드 증명, 종속성 트리 고정, HSM 벤더 통합 시험, 운영 리스크 승인입니다. hsh는 기반을 제공하며, 은행이 배포를 인증합니다.
 
 **`verify_and_upgrade`는 대량 이전 리스크를 어떻게 회피합니까?**
-검증자는 파싱 시점에 PHC 문자열을 검사하고, 레거시 알고리즘을 실행해 비밀번호를 검증한 뒤 — 저장된 알고리즘이나 매개변수 집합이 현재 기준 아래에 있으면 — 결속된 HSM 페퍼와 함께 Argon2id로 평문을 재해싱하고 새 PHC 문자열을 원자적으로 다시 기록합니다. 사용자는 정상 로그인을 경험합니다. 자산은 성공적 인증 한 건당 레코드 하나씩 강해집니다. 재설정 캠페인도, 유지보수 창도, 운영 리스크 사건도 없습니다.
+검증자는 파싱 시점에 PHC 문자열을 검사하고, 레거시 알고리즘을 실행해 비밀번호를 검증한 뒤, 저장된 알고리즘이나 매개변수 집합이 현재 기준 아래에 있으면, 결속된 HSM 페퍼와 함께 Argon2id로 평문을 재해싱하고 새 PHC 문자열을 원자적으로 다시 기록합니다. 사용자는 정상 로그인을 경험합니다. 자산은 성공적 인증 한 건당 레코드 하나씩 강해집니다. 재설정 캠페인도, 유지보수 창도, 운영 리스크 사건도 없습니다.
 
 **한 번도 로그인하지 않는 휴면 계정에는 무슨 일이 일어납니까?**
 인증되지 않는 레코드는 재해싱되지 않습니다. 은행은 두 가지 보완 정책으로 이를 처리합니다. 통제된 재설정 캠페인 아래에서 계정이 행정적으로 회전되는 문서화된 휴면 임계값 (보통 18~24개월)과, 정의된 코호트 (고가치, 고권한, 규제 대상)의 계정에 대해 예약된 유지보수 중 실행되는 합성 재해싱 실행입니다. 둘 다 라이브러리 동작이 아니라 정책이며, hsh는 디스패치 결정을 감사 텔레메트리에 기록하므로 운영 책임자가 적용 범위를 입증할 수 있습니다.
@@ -312,25 +312,25 @@ async fn authenticate_with_hsm(
 결제 메시지를 서명하고 KMS 기반 키를 회전시키는 동일한 HSM이 그 경로에 있습니다. 리스크는 은행의 기존 태세와 동일하며, hsh는 그것을 도입하기보다 상속합니다. 완화책은 표준입니다. HA HSM 쌍, 핫스페어 KMS 리전, 읽기 전용 모드로 회로 차단기 폴백을 갖춘 요청 범위 페퍼 조회, 그리고 HSM 가용 불가 상황에 대한 명시적 운영 런북입니다. 페퍼는 `argon2`의 시크릿 매개변수이며, 프로세스 내에서 소비되고 사용 후 메모리에서 폐기됩니다.
 
 **hsh는 양자내성 이전과 어떤 관계에 있습니까?**
-hsh는 비밀번호 및 시크릿 해싱 프레임워크이지, 키 캡슐화나 서명 프리미티브가 아닙니다. [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "양자내성 암호 표준으로의 전환")에 문서화된 PQC 전환은 키 수립 (ML-KEM, FIPS 203)과 서명 (ML-DSA, FIPS 204; SLH-DSA, FIPS 205)을 목표로 합니다. hsh가 다루는 해싱 계층은 대체로 그 이전과 직교합니다. 두 가지는 기반 수준에서 수렴합니다 — 둘 다 메모리 안전하고 감사 가능하며 재현 가능한 빌드의 암호 공급망을 원하며, 이는 정확히 hsh가 오늘 가능하게 하는 태세입니다.
+hsh는 비밀번호 및 시크릿 해싱 프레임워크이지, 키 캡슐화나 서명 프리미티브가 아닙니다. [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "양자내성 암호 표준으로의 전환")에 문서화된 PQC 전환은 키 수립 (ML-KEM, FIPS 203)과 서명 (ML-DSA, FIPS 204; SLH-DSA, FIPS 205)을 목표로 합니다. hsh가 다루는 해싱 계층은 대체로 그 이전과 직교합니다. 두 가지는 기반 수준에서 수렴합니다: 둘 다 메모리 안전하고 감사 가능하며 재현 가능한 빌드의 암호 공급망을 원하며, 이는 정확히 hsh가 오늘 가능하게 하는 태세입니다.
 
 ## 결론
 
-배포 후 잊는 비밀번호 해싱은 끝났습니다. DORA는 암호 수동성을 기술 부채에서 명시적 규제 책임으로 옮겼으며, 하드웨어 곡선은 해마다 가팔라집니다. hsh의 기여는 더 강한 알고리즘이 아닙니다 — Argon2id는 수년 전부터 사용 가능했습니다. 기여는 다운타임을 잡지 않고, 사용자 재설정을 강제하지 않으며, 은행의 인증 경로를 C 기반 FFI 심에 맡기지 않고 그것으로 이전할 수 있는 운영 기계 장치입니다.
+배포 후 잊는 비밀번호 해싱은 끝났습니다. DORA는 암호 수동성을 기술 부채에서 명시적 규제 책임으로 옮겼으며, 하드웨어 곡선은 해마다 가팔라집니다. hsh의 기여는 더 강한 알고리즘이 아닙니다: Argon2id는 수년 전부터 사용 가능했습니다. 기여는 다운타임을 잡지 않고, 사용자 재설정을 강제하지 않으며, 은행의 인증 경로를 C 기반 FFI 심에 맡기지 않고 그것으로 이전할 수 있는 운영 기계 장치입니다.
 
-[hsh 소스 코드](https://github.com/sebastienrousseau/hsh "hsh — 순수 Rust 비밀번호 해싱 프레임워크, MIT 및 Apache 2.0 듀얼 라이선스")는 MIT 및 Apache 2.0 듀얼 라이선스로 제공됩니다.
+[hsh 소스 코드](https://github.com/sebastienrousseau/hsh "hsh: 순수 Rust 비밀번호 해싱 프레임워크, MIT 및 Apache 2.0 듀얼 라이선스")는 MIT 및 Apache 2.0 듀얼 라이선스로 제공됩니다.
 
 ## 참고문헌
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Available at: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: A global regulatory framework for more resilient banks and banking systems")
 
-Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Available at: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Argon2 Memory-Hard Function for Password Hashing")
+Biryukov, A., Dinu, D., Khovratovich, D., and Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Available at: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Argon2 Memory-Hard Function for Password Hashing")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Available at: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Available at: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Available at: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Available at: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Available at: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transition to Post-Quantum Cryptography Standards")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Available at: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

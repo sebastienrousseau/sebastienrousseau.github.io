@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "伦敦举行的 Economist Impact 第五届 Commercialising Quantum Global 2026 峰会舞台视角——象征量子技术从物理研究迈向企业级生产工作流"
+banner_alt: "伦敦举行的 Economist Impact 第五届 Commercialising Quantum Global 2026 峰会舞台视角：象征量子技术从物理研究迈向企业级生产工作流"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Economist Impact 第五届 Commercialising Quantum Global 2026 峰会的董事会要点——13 亿美元资金潮、no-regrets 混合栈、后量子密码迁移的紧迫性、量子传感商业化，以及 HSBC 关于“等待即失分”的明确指令。"
+description: "Economist Impact 第五届 Commercialising Quantum Global 2026 峰会的董事会要点：13 亿美元资金潮、no-regrets 混合栈、后量子密码迁移的紧迫性、量子传感商业化，以及 HSBC 关于“等待即失分”的明确指令。"
 format-detection: "telephone=no"
 hreflang: "zh-hans"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Economist Impact 第五届 Commercialising Quantum Global 2026 峰会的董事会要点——13 亿美元资金潮、no-regrets 混合栈、后量子密码迁移的紧迫性、量子传感商业化，以及 HSBC 关于“等待即失分”的明确指令。"
+item_description: "Economist Impact 第五届 Commercialising Quantum Global 2026 峰会的董事会要点：13 亿美元资金潮、no-regrets 混合栈、后量子密码迁移的紧迫性、量子传感商业化，以及 HSBC 关于“等待即失分”的明确指令。"
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Economist Impact 第五届 Commercialising Quantum Global 2026 峰会的董事会要点——13 亿美元资金潮、no-regrets 混合栈、后量子密码迁移的紧迫性、量子传感商业化，以及 HSBC 关于“等待即失分”的明确指令。"
+twitter_description: "Economist Impact 第五届 Commercialising Quantum Global 2026 峰会的董事会要点：13 亿美元资金潮、no-regrets 混合栈、后量子密码迁移的紧迫性、量子传感商业化，以及 HSBC 关于“等待即失分”的明确指令。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau 标志"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Intallura 博士指出，金融机构常见的 "观望" 心态实为乌龙球，
 
 - **近期 ROI 是真实存在的。**在实测中，HSBC 的表现已优于当前运行于生产环境的模型，将量子工作与业务其他部分相连接，借助量子深化与部分最大客户的关系，并为 **HSBC Innovation Banking** 带来了可观的新业务。
 - **量子是一条陡峭的采纳曲线。**在高度受监管的机构内构建能力、制定战略、争取预算、执行实验循环，绝非短期工程。流程必须为该技术进行系统性测试与调适。
-- **量子是一种生态。**没有任何单一玩家可以独自抵达终点。HSBC 完成的每一篇研究论文、每一次 POC、每一项试点，都与某家量子供应商紧密协作完成——在部分情形下，合作还延伸至学术界、监管机构与政府部门。
+- **量子是一种生态。**没有任何单一玩家可以独自抵达终点。HSBC 完成的每一篇研究论文、每一次 POC、每一项试点，都与某家量子供应商紧密协作完成：在部分情形下，合作还延伸至学术界、监管机构与政府部门。
 
 **结语指令：** *"容错到来第一天你需要的能力，就是你现在要建的能力。"*
 
@@ -228,7 +228,7 @@ graph TD
 ## 07. 常见问题
 
 **什么是 "harvest now, decrypt later"（SNDL）？为何今天就重要？**
-SNDL 是指今日截获并存储加密数据，待密码学相关量子计算机出现后再行解密的做法。长生命周期的敏感数据集——知识产权、客户记录、政府通信——已经成为攻击目标。迁移到 NIST ML-KEM 是董事会无法推迟的受托决策。
+SNDL 是指今日截获并存储加密数据，待密码学相关量子计算机出现后再行解密的做法。长生命周期的敏感数据集（知识产权、客户记录、政府通信）已经成为攻击目标。迁移到 NIST ML-KEM 是董事会无法推迟的受托决策。
 
 **为何量子传感是首个商业浪潮，而非量子计算？**
 量子传感器以亚原子级精度测量物理常量，并不需要量子计算所依赖的容错硬件。量子时钟、重力仪与惯性传感器已在 GPS 独立导航、超稳定电网与深空通信等场景进入试点部署。

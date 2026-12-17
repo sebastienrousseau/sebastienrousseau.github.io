@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Váš termín pro vysoké riziko se posunul na prosinec 2027. Termín vašeho chatbota ne.
 
-**Před devíti dny nabyl omnibus k AI účinnosti a vrátil bankám šestnáct měsíců.** Vysoce rizikové povinnosti pro systémy z Přílohy III — ty, které pokrývají posuzování úvěruschopnosti a pojistnou tarifikaci, ustanovení, kolem nichž byl postaven každý bankovní program pro AI — se posunuly z dneška na 2. prosince 2027. Systémy zabudované do regulovaných výrobků podle Přílohy I přešly na 2. srpna 2028. To je skutečná úleva v nejdražší části spisu. Zároveň je to nejnebezpečnější druh dobré zprávy, protože odklad oznámený v jednom odstavci se čte jako odklad všeho. Article 50 se neposunul. Jeho povinnosti transparentnosti platí ode dneška a nedopadají na úvěrový stroj. Dopadají na chatbota v mobilní aplikaci, na dopis sepsaný AI a na syntetický hlas v kontaktním centru.
+**Před devíti dny nabyl omnibus k AI účinnosti a vrátil bankám šestnáct měsíců.** Vysoce rizikové povinnosti pro systémy z Přílohy III (ty, které pokrývají posuzování úvěruschopnosti a pojistnou tarifikaci, ustanovení, kolem nichž byl postaven každý bankovní program pro AI) se posunuly z dneška na 2. prosince 2027. Systémy zabudované do regulovaných výrobků podle Přílohy I přešly na 2. srpna 2028. To je skutečná úleva v nejdražší části spisu. Zároveň je to nejnebezpečnější druh dobré zprávy, protože odklad oznámený v jednom odstavci se čte jako odklad všeho. Article 50 se neposunul. Jeho povinnosti transparentnosti platí ode dneška a nedopadají na úvěrový stroj. Dopadají na chatbota v mobilní aplikaci, na dopis sepsaný AI a na syntetický hlas v kontaktním centru.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Úleva je skutečná a úzká.** Šestnáct měsíců u Přílohy III podstatně mění ekonomiku programu. Vztahuje se na klasifikační práce pro vysoké riziko, nikoli na transparentnost.
 > - **Dnešek je platné datum shody.** Article 50 platí od 2. srpna 2026. Text nepočítá s odkladnou lhůtou pro systémy uvedené na trh po omnibusové dohodě.
 > - **Přechodné ustanovení je užší, než zní.** Generativní systémy, které byly na trhu před omnibusovou dohodou, mají na povinnost strojově čitelného označení čas do 2. prosince 2026. Nová nasazení to nedědí.
-> - **Jde o problém kanálu s cedulkou modelového rizika.** Téměř každá dotčená plocha patří digitálu, marketingu nebo kontaktnímu centru — funkcím bez místa v řídicím výboru pro AI Act.
+> - **Jde o problém kanálu s cedulkou modelového rizika.** Téměř každá dotčená plocha patří digitálu, marketingu nebo kontaktnímu centru: funkcím bez místa v řídicím výboru pro AI Act.
 
 ## Co se posunulo a co ne
 
 Přesnost tu váží víc než obvykle, protože titulek a provozní text se rozcházejí.
 
-Samotný AI Act je Regulation (EU) 2024/1689. Zjednodušující balíček známý jako omnibus k AI byl navržen v listopadu 2025, politické dohody dosáhl v květnu 2026 a účinnosti nabyl 27. července 2026 — devět dní před datem, které nese tento článek.
+Samotný AI Act je Regulation (EU) 2024/1689. Zjednodušující balíček známý jako omnibus k AI byl navržen v listopadu 2025, politické dohody dosáhl v květnu 2026 a účinnosti nabyl 27. července 2026: devět dní před datem, které nese tento článek.
 
 Co odložil:
 
 - **Vysoce rizikové povinnosti Přílohy III** přecházejí na **2. prosince 2027**. Je to blok obsahující posuzování úvěruschopnosti a úvěrový scoring fyzických osob a posuzování rizik a tarifikaci v životním a zdravotním pojištění. Pro většinu bank to byl celý program.
-- **Vysoké riziko podle Přílohy I** — systémy zabudované jako bezpečnostní prvky do výrobků již pokrytých produktovou legislativou EU — přechází na **2. srpna 2028**.
+- **Vysoké riziko podle Přílohy I**, systémy zabudované jako bezpečnostní prvky do výrobků již pokrytých produktovou legislativou EU, přechází na **2. srpna 2028**.
 
 Co neodložil:
 
 - **Povinnosti transparentnosti podle Article 50** platí od **2. srpna 2026**.
 
-Vzdálenost mezi těmito dvěma fakty je celým předmětem tohoto textu. Banka, která strávila osmnáct měsíců budováním posuzování shody, technické dokumentace a registrační způsobilosti pro scoringový model, právě dostala šestnáct měsíců rezervy na tuto práci. Táž banka má velmi pravděpodobně klientského asistenta ve své mobilní aplikaci, který dnes nabyl právní povinnosti — spadá pod jiného ředitele, je financován z jiného rozpočtu a v plánu programu AI Act zcela chybí.
+Vzdálenost mezi těmito dvěma fakty je celým předmětem tohoto textu. Banka, která strávila osmnáct měsíců budováním posuzování shody, technické dokumentace a registrační způsobilosti pro scoringový model, právě dostala šestnáct měsíců rezervy na tuto práci. Táž banka má velmi pravděpodobně klientského asistenta ve své mobilní aplikaci, který dnes nabyl právní povinnosti: spadá pod jiného ředitele, je financován z jiného rozpočtu a v plánu programu AI Act zcela chybí.
 
 Režim selhání není vzdor. Je to organizační schéma.
 
@@ -138,7 +138,7 @@ Article 50 je krátký a vyplatí se být konkrétní v tom, co skutečně vyža
 
 **Rozpoznávání emocí a biometrická kategorizace.** Zavádějící subjekty musí informovat osoby vystavené systému. Analytika sentimentu v kontaktním centru je zřejmým kandidátem a bývá pořizována jako nástroj zajištění kvality, nikoli jako systém AI.
 
-**Deepfaky a texty veřejného zájmu.** Zavádějící subjekty, které generují nebo mění obraz, zvuk či video představující deepfake, to musí zveřejnit. I text zveřejněný za účelem informování veřejnosti ve věcech veřejného zájmu nese povinnost zveřejnění — a zasahuje do firemní komunikace a publikace výzkumu hlouběji, než většina bank předpokládala.
+**Deepfaky a texty veřejného zájmu.** Zavádějící subjekty, které generují nebo mění obraz, zvuk či video představující deepfake, to musí zveřejnit. I text zveřejněný za účelem informování veřejnosti ve věcech veřejného zájmu nese povinnost zveřejnění: a zasahuje do firemní komunikace a publikace výzkumu hlouběji, než většina bank předpokládala.
 
 ### Tabulka 1: Kam každá povinnost skutečně dopadá
 
@@ -148,7 +148,7 @@ Article 50 je krátký a vyplatí se být konkrétní v tom, co skutečně vyža
 | Strojově čitelné označení | Marketingový obsah, korespondence sepsaná AI | Marketing, provoz | Téměř nikdy |
 | Informace o rozpoznávání emocí | Analytika sentimentu v kontaktním centru | Klientský provoz | Ne |
 | Deepfaky a texty veřejného zájmu | Firemní komunikace, výzkum | Komunikace | Ne |
-| Shoda pro vysoké riziko (odložena) | Úvěrový scoring, pojistná tarifikace | Modelové riziko | Ano — a právě se posunula |
+| Shoda pro vysoké riziko (odložena) | Úvěrový scoring, pojistná tarifikace | Modelové riziko | Ano: a právě se posunula |
 
 Vzorec v pravém sloupci je tím zjištěním. Jediná dnes živá povinnost je ta, na kterou nikdo nemá vyčleněné lidi.
 
@@ -156,11 +156,11 @@ Vzorec v pravém sloupci je tím zjištěním. Jediná dnes živá povinnost je 
 
 Ze čtyř povinností je požadavek na označení tím, který představuje inženýrský program, a nikoli textovou úpravu.
 
-Viditelný popisek «vytvořeno pomocí AI» je rozumný krok a nesplňuje povinnost postavenou kolem strojové čitelnosti. Smyslem požadavku je, aby navazující systém — platforma, prohlížeč, ověřovací nástroj — dokázal určit původ, aniž by člověk četl stránku. Vodoznaky, vložená metadata, kryptografický původ a otisky jsou vesměs pojmenované techniky a v podmínkách, s nimiž se obsah reálně setkává, se chovají různě: překódování, ořez, snímek obrazovky, konverze formátu a průchod platformami třetích stran, které metadata zásadně odstraňují.
+Viditelný popisek «vytvořeno pomocí AI» je rozumný krok a nesplňuje povinnost postavenou kolem strojové čitelnosti. Smyslem požadavku je, aby navazující systém (platforma, prohlížeč, ověřovací nástroj) dokázal určit původ, aniž by člověk četl stránku. Vodoznaky, vložená metadata, kryptografický původ a otisky jsou vesměs pojmenované techniky a v podmínkách, s nimiž se obsah reálně setkává, se chovají různě: překódování, ořez, snímek obrazovky, konverze formátu a průchod platformami třetích stran, které metadata zásadně odstraňují.
 
 Z toho pro banku plynou tři otázky, a žádná z nich není právní.
 
-Které řetězce obsahu vůbec produkují syntetický výstup — včetně těch, jež vznikly mimo správu, jako korespondence s klienty sepsaná AI a generování marketingových obrázků. Která technika označení přežije distribuční cestu, kterou každý řetězec používá. A zda ji nástroje ve stacku podporují, protože povinnost označení je silná právě tak, jak silný je nejslabší systém v řetězci, který se aktiva dotkne po jeho vytvoření.
+Které řetězce obsahu vůbec produkují syntetický výstup: včetně těch, jež vznikly mimo správu, jako korespondence s klienty sepsaná AI a generování marketingových obrázků. Která technika označení přežije distribuční cestu, kterou každý řetězec používá. A zda ji nástroje ve stacku podporují, protože povinnost označení je silná právě tak, jak silný je nejslabší systém v řetězci, který se aktiva dotkne po jeho vytvoření.
 
 Existuje přechodné ustanovení, které je namístě číst pozorně, nikoli optimisticky. Generativní systémy, které byly na trhu před omnibusovou dohodou z května 2026, mají na splnění povinnosti strojově čitelného označení podle Article 50(2) čas do **2. prosince 2026**. Pro stávající nasazení je to skutečný oddech. Není to obecná odkladná lhůta a nevztahuje se na to, co banka postaví příští měsíc.
 
@@ -168,13 +168,13 @@ Existuje přechodné ustanovení, které je namístě číst pozorně, nikoli op
 
 Povinnosti se dělí podle role a právě na tomto dělení obvykle selhávají nákupní předpoklady.
 
-Zhruba řečeno, označení syntetického výstupu v okamžiku generování dopadá na **poskytovatele** — stranu, která systém vyvíjí a uvádí na trh. Sdělení dotčeným osobám dopadá zpravidla na **zavádějící subjekt** — banku, která systém používá pod vlastní autoritou. Banka, jež licencuje konverzačního asistenta, je zavádějícím subjektem. Může se stát i poskytovatelem, pokud na systém uvede své jméno nebo jej podstatně upraví — a přesně to se děje, když instituce zabalí základový model do asistenta pod vlastní značkou.
+Zhruba řečeno, označení syntetického výstupu v okamžiku generování dopadá na **poskytovatele**: stranu, která systém vyvíjí a uvádí na trh. Sdělení dotčeným osobám dopadá zpravidla na **zavádějící subjekt**: banku, která systém používá pod vlastní autoritou. Banka, jež licencuje konverzačního asistenta, je zavádějícím subjektem. Může se stát i poskytovatelem, pokud na systém uvede své jméno nebo jej podstatně upraví: a přesně to se děje, když instituce zabalí základový model do asistenta pod vlastní značkou.
 
 Plynou z toho dva důsledky.
 
 Potvrzení dodavatele nesnímá povinnost zavádějícího subjektu. «Naše platforma je v souladu s AI Act» je výrok o povinnostech dodavatele, nikoli o sdělení, které banka činí vlastním klientům ve vlastním rozhraní.
 
-A white-labelling může banku převést přes čáru. Čím důkladněji si instituce cizí systém přivlastní — jméno, tón, doladění —, tím pravděpodobněji nese povinnosti poskytovatele, které si nikdy nesjednala.
+A white-labelling může banku převést přes čáru. Čím důkladněji si instituce cizí systém přivlastní (jméno, tón, doladění), tím pravděpodobněji nese povinnosti poskytovatele, které si nikdy nesjednala.
 
 ### Tabulka 2: Co ustavit před dalším vydáním
 
@@ -199,7 +199,7 @@ Pět kroků, a ten první není právní posouzení.
 
 1. **Inventarizujte plochy, ne modely.** Zeptejte se každé klientské funkce, jaká AI se dotýká klienta. Registr AI Act sestavený modelovým rizikem neobsahuje ani generátor marketingových obrázků, ani asistenta pro psaní v kontaktním centru.
 2. **Klasifikujte poskytovatele proti zavádějícímu subjektu podle systému.** Dělejte to podle systému, ne podle dodavatele, protože tentýž dodavatel vás může zanechat v různých rolích podle toho, jak daleko jste to, co prodal, obrandovali a doladili.
-3. **Otestujte, zda vaše označení přežije.** Proveďte označený aktiv skutečnou distribuční cestou — CMS, e-mailovou platformou, sociálním kanálem — a zkontrolujte, zda je na konci signál původu stále přítomen. Většina metadat tuto cestu nepřežije.
+3. **Otestujte, zda vaše označení přežije.** Proveďte označený aktiv skutečnou distribuční cestou (CMS, e-mailovou platformou, sociálním kanálem) a zkontrolujte, zda je na konci signál původu stále přítomen. Většina metadat tuto cestu nepřežije.
 4. **Jmenujte vlastníka release gate.** Soulad s Article 50 je vlastností kanálu při každém vydání, nikoli jednorázovou certifikací. Bez jmenovaného schvalovatele se vrátí zpět při prvním vydání pod tlakem termínu.
 5. **Udržujte odložený program teplý.** Šestnáct měsíců není zrušení. Týmy rozpuštěné v srpnu 2026 se v roce 2027 znovu budují dráž a klasifikační práce určující, zda systém vůbec spadá pod Přílohu III, se nijak neusnadnila.
 
@@ -211,19 +211,19 @@ Regulatorní úleva bývá zřídka rovnoměrná a téměř nikdy ne způsobem, 
 Zčásti. Omnibus k AI, účinný od 27. července 2026, odložil vysoce rizikové povinnosti Přílohy III na 2. prosince 2027 a Přílohy I na 2. srpna 2028. Article 50 neodložil; jeho povinnosti transparentnosti platí od 2. srpna 2026.
 
 **Používáme jen chatbota od třetí strany. Spadáme do rozsahu?**  
-Téměř jistě ano, jako zavádějící subjekt. Povinnosti zavádějícího subjektu — včetně sdělení, že osoby komunikují se systémem AI — dopadají na banku provozující systém pod vlastní autoritou a nesnímá je prohlášení o shodě dodavatele. Pokud jste asistenta obrandovali jako vlastního nebo jej podstatně upravili, můžete nést i povinnosti poskytovatele.
+Téměř jistě ano, jako zavádějící subjekt. Povinnosti zavádějícího subjektu (včetně sdělení, že osoby komunikují se systémem AI) dopadají na banku provozující systém pod vlastní autoritou a nesnímá je prohlášení o shodě dodavatele. Pokud jste asistenta obrandovali jako vlastního nebo jej podstatně upravili, můžete nést i povinnosti poskytovatele.
 
 **Stačí viditelný štítek «vytvořeno AI»?**  
-Pro povinnost označení ne. Article 50(2) je postaven kolem strojově čitelného označení, aby navazující systémy zjistily syntetický původ bez lidského čtení — vodoznaky, metadata, kryptografické ukazatele původu, otisky. Viditelný popisek je dobrá praxe navíc, nikoli náhrada.
+Pro povinnost označení ne. Article 50(2) je postaven kolem strojově čitelného označení, aby navazující systémy zjistily syntetický původ bez lidského čtení: vodoznaky, metadata, kryptografické ukazatele původu, otisky. Viditelný popisek je dobrá praxe navíc, nikoli náhrada.
 
 **V čem spočívá přechodné ustanovení pro označování obsahu?**  
 Generativní systémy, které byly na trhu před omnibusovou dohodou z května 2026, mají na splnění požadavku strojově čitelného označení čas do 2. prosince 2026. Je specifické pro tuto skupinu; systém nasazený později dodatečný čas nedědí.
 
 **Máme odložený program pro vysoké riziko zabalit?**  
-Ne. Šestnáct měsíců úlevy je příležitostí odvést klasifikační práci pořádně, nikoli důvodem přestat. Určit, zda daný systém vůbec spadá pod Přílohu III, je částí, kterou instituce soustavně podceňují, a ta nebyla odložena v obtížnosti — pouze v termínu.
+Ne. Šestnáct měsíců úlevy je příležitostí odvést klasifikační práci pořádně, nikoli důvodem přestat. Určit, zda daný systém vůbec spadá pod Přílohu III, je částí, kterou instituce soustavně podceňují, a ta nebyla odložena v obtížnosti: pouze v termínu.
 
 **Kolik stojí chyba?**  
-Porušení Article 50 spadají do pásma se správními pokutami až do 15 milionů eur nebo 3 % celkového celosvětového ročního obratu, podle toho, co je vyšší. Postaveno vedle úsilí na nápravu — texty sdělení a řetězec označování obsahu — je právě tento poměr důvodem pohnout se v tomto čtvrtletí.
+Porušení Article 50 spadají do pásma se správními pokutami až do 15 milionů eur nebo 3 % celkového celosvětového ročního obratu, podle toho, co je vyšší. Postaveno vedle úsilí na nápravu, texty sdělení a řetězec označování obsahu, je právě tento poměr důvodem pohnout se v tomto čtvrtletí.
 
 ## Zdroje
 

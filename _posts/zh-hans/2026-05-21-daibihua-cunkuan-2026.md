@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-21-tokenised-deposits-banking-
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026年代币化存款现状更新——英国银行试点、Lloyds数字钱包、稳定币竞争、BIS政策关切及可编程商业银行货币。"
+item_description: "2026年代币化存款现状更新：英国银行试点、Lloyds数字钱包、稳定币竞争、BIS政策关切及可编程商业银行货币。"
 item_guid: "https://sebastienrousseau.com/2026-05-21-tokenised-deposits-banking-services-status-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-21-tokenised-deposits-banking-services-status-2026/rss.xml"
 item_pub_date: "Thu, 21 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026年代币化存款现状更新——英国银行试点、Lloyds数字钱包、稳定币竞争、BIS政策关切及可编程商业银行货币。"
+twitter_description: "2026年代币化存款现状更新：英国银行试点、Lloyds数字钱包、稳定币竞争、BIS政策关切及可编程商业银行货币。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -98,7 +98,7 @@ excerpt: "2026年的代币化存款服务正从研究阶段迈向银行试点和
   <li><strong>领先的银行项目。</strong>JPMorgan的JPM Coin在Kinexys上每日处理约20亿美元的批发结算，是最长的存款代币生产记录。HSBC拥有最完整的多轨堆栈：TDS覆盖HK、SG、UK、LU、US，支持USD/GBP/EUR/HKD/SGD；HSBC Orion支撑英国Digital Gilt Instrument（DIGIT）试点；HSBC Gold Token将已分配实物金条代币化；在Canton + Project Ensemble上试行跨网络原子结算；与Quantinuum合作实施PQC（HSBC）。</li>
   <li><strong>决定一切的设计选择。</strong>三种账本-法律模式占主导地位：代币*即*存款（最干净的原子结算，最难的正常运行时间）、代币*表征*传统存款（法律上更简单、对账负担、JPM Coin和HSBC TDS接近此类）、或代币作为传统轨道之上的*指令层*（可编程性主张最弱）。</li>
   <li><strong>收益率经济性与监管同样重要。</strong>代币化存款能否获得与基础存款相同的利息是一个司库级问题。保留存款经济性的设计可在现金管理中规模化；不付息的纯支付代币将把企业余额输给任何付息的竞争者。</li>
-  <li><strong>制约因素是互操作性与法律最终性。</strong>跨司法管辖区的法律冲突、DLT不可篡改性与法律可撤销性之间的不匹配，以及碎片化的平台（Corda、Canton、Besu、Orion、ERC-20与Canton-native代币格式）如今已成为制约因素——而非技术本身。</li>
+  <li><strong>制约因素是互操作性与法律最终性。</strong>跨司法管辖区的法律冲突、DLT不可篡改性与法律可撤销性之间的不匹配，以及碎片化的平台（Corda、Canton、Besu、Orion、ERC-20与Canton-native代币格式）如今已成为制约因素：而非技术本身。</li>
 </ul>
 <p class="post-lead-related"><strong>相关阅读：</strong><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">2026年最佳云基础设施架构：面向金融服务的AI原生、多云、量子感知蓝图</a>。</p>
 </aside>
@@ -106,7 +106,7 @@ excerpt: "2026年的代币化存款服务正从研究阶段迈向银行试点和
 
 代币化存款正在成为银行业对稳定币最重要的数字货币回应。它们在保留商业银行存款关系的同时，实现了可编程性、数字钱包、原子结算和代币化资产工作流。Lloyds Banking Group表示，英国数字资产正在2026年进入主流，并将代币化存款、数字金边债券和Great British Tokenised Deposits列为活跃的行业倡议（[Lloyds Banking Group](https://www.lloydsbankinggroup.com/insights/digital-assets-2026.html "Digital assets in 2026")）。
 
-本文聚焦于批发、机构与企业司库这一层级——也就是存款代币叙事中试点已上线、银行产品正在成形的部分。零售型代币化存款仍作为研究方向存在，并通过HSBC Gold Token的零售封装在运行，但2026年的拐点发生在交易银行领域，而非日常的消费支付。
+本文聚焦于批发、机构与企业司库这一层级：也就是存款代币叙事中试点已上线、银行产品正在成形的部分。零售型代币化存款仍作为研究方向存在，并通过HSBC Gold Token的零售封装在运行，但2026年的拐点发生在交易银行领域，而非日常的消费支付。
 
 ---
 
@@ -118,7 +118,7 @@ excerpt: "2026年的代币化存款服务正从研究阶段迈向银行试点和
 > - **领先的银行项目。** JPMorgan的JPM Coin在Kinexys上每日处理约20亿美元的批发结算，拥有最长的存款代币生产记录。HSBC拥有最完整的多轨堆栈：TDS覆盖HK、SG、UK、LU、US，支持USD/GBP/EUR/HKD/SGD；HSBC Orion支撑英国Digital Gilt Instrument（DIGIT）试点；HSBC Gold Token将已分配实物金条代币化；在Canton + Project Ensemble上试行跨网络原子结算；与Quantinuum合作实施PQC（[HSBC](https://www.business.hsbc.com/en-gb/products/tokenised-deposit-service "HSBC Tokenised Deposit Service")）。
 > - **决定一切的设计选择。** 三种账本-法律模式占主导地位：代币*即*存款（最干净的原子结算，最难的正常运行时间）、代币*表征*传统存款（法律上更简单、对账负担、JPM Coin和HSBC TDS接近此类）、或代币作为传统轨道之上的*指令层*（可编程性主张最弱）。
 > - **收益率经济性与监管同样重要。** 代币化存款能否获得与基础存款相同的利息是一个司库级问题。保留存款经济性的设计可在现金管理中规模化；不付息的纯支付代币将把企业余额输给任何付息的竞争者。
-> - **制约因素是互操作性与法律最终性。** 跨司法管辖区的法律冲突、DLT不可篡改性与法律可撤销性之间的不匹配，以及碎片化的平台（Corda、Canton、Besu、Orion、ERC-20与Canton-native代币格式）如今已成为制约因素——而非技术本身。
+> - **制约因素是互操作性与法律最终性。** 跨司法管辖区的法律冲突、DLT不可篡改性与法律可撤销性之间的不匹配，以及碎片化的平台（Corda、Canton、Besu、Orion、ERC-20与Canton-native代币格式）如今已成为制约因素：而非技术本身。
 >
 ---
 
@@ -134,7 +134,7 @@ excerpt: "2026年的代币化存款服务正从研究阶段迈向银行试点和
 
 Lloyds将Great British Tokenised Deposits定位为一项行业倡议，并给出三个具体的应用场景：个人间市场支付、再抵押贷款和数字资产结算（[Lloyds Banking Group](https://www.lloydsbankinggroup.com/insights/digital-assets-2026.html "Digital assets in 2026")）。这些场景作为早期试验是合理的，因为它们将资金流动与信任、时机和条件性结算相结合。
 
-英国多银行试点确实是多银行参与的。参与方名单——HSBC、NatWest、Lloyds、Barclays、Nationwide和Santander——涵盖了英国零售与商业存款余额的大部分，项目运行至2026年中期。这一点之所以重要，是因为没有银行间互操作性的代币化存款只是单一银行的产品功能；英国试点是全球少数几个真正测试跨银行场景的实活实验之一。
+英国多银行试点确实是多银行参与的。参与方名单（HSBC、NatWest、Lloyds、Barclays、Nationwide和Santander）涵盖了英国零售与商业存款余额的大部分，项目运行至2026年中期。这一点之所以重要，是因为没有银行间互操作性的代币化存款只是单一银行的产品功能；英国试点是全球少数几个真正测试跨银行场景的实活实验之一。
 
 市场支付检验欺诈减少和卖家信心。再抵押贷款检验多方流程自动化。数字资产结算检验代币化货币与代币化金融工具之间的"券款对付"。
 
@@ -162,11 +162,11 @@ BIS将Project Agorá定位为与中央银行和私营部门合作探索跨境支
 
 ### JPMorgan：JPM Coin、Onyx与Kinexys平台
 
-JPMorgan于2019年推出JPM Coin，比业内大多数机构公开使用"代币化存款"一词早四年。它运行于**Kinexys by J.P. Morgan (formerly Onyx)**——JPMorgan的许可制区块链平台——之上，结算批发企业客户流量，主要包括机构司库划转、日内流动性调度，以及越来越多的代币化回购。到2026年，Kinexys每日处理约20亿美元规模的批发交易，这使JPMorgan成为全球单一最大的存款代币结算运营方。
+JPMorgan于2019年推出JPM Coin，比业内大多数机构公开使用"代币化存款"一词早四年。它运行于**Kinexys by J.P. Morgan (formerly Onyx)**（JPMorgan的许可制区块链平台）之上，结算批发企业客户流量，主要包括机构司库划转、日内流动性调度，以及越来越多的代币化回购。到2026年，Kinexys每日处理约20亿美元规模的批发交易，这使JPMorgan成为全球单一最大的存款代币结算运营方。
 
-这段历史在两方面具有意义。其一，JPMorgan在对账、争议处理、日内流动性行为和故障模式等运营议题上拥有业内最长的生产记录——而其他银行仍处于设计阶段。其二，平台是多资产的：Kinexys已从存款代币扩展至代币化回购、外汇结算和抵押品流转，使JPMorgan能够在同一账本上提供券款对付，而非通过点对点集成。
+这段历史在两方面具有意义。其一，JPMorgan在对账、争议处理、日内流动性行为和故障模式等运营议题上拥有业内最长的生产记录：而其他银行仍处于设计阶段。其二，平台是多资产的：Kinexys已从存款代币扩展至代币化回购、外汇结算和抵押品流转，使JPMorgan能够在同一账本上提供券款对付，而非通过点对点集成。
 
-其反面是，JPM Coin从设计上就是封闭网络方案。它在JPMorgan的轨道上、在JPMorgan客户之间、在JPMorgan运营的链上完成结算。它既是业内单一银行代币化存款规模化的最强例证，也是BIS批评意见的最有力体现——没有互操作性，存款代币将沦为封闭花园而非批发基础设施。
+其反面是，JPM Coin从设计上就是封闭网络方案。它在JPMorgan的轨道上、在JPMorgan客户之间、在JPMorgan运营的链上完成结算。它既是业内单一银行代币化存款规模化的最强例证，也是BIS批评意见的最有力体现：没有互操作性，存款代币将沦为封闭花园而非批发基础设施。
 
 ### HSBC：从存款代币到代币化黄金的多轨堆栈
 
@@ -180,23 +180,23 @@ HSBC Tokenised Deposit Service按1:1比例将企业法币余额转换为数字�
 
 #### HSBC Orion与数字资本市场
 
-HSBC Orion是该行专有的机构级DLT平台，用于发行、结算和托管代币化证券。HM Treasury已指定HSBC Orion作为英国具有里程碑意义的Digital Gilt Instrument（DIGIT）试点的基础平台基础设施——这是英国代币化公共债务的主权级标杆案例。HSBC Orion还支持了香港特区政府和欧洲投资银行的大规模数字债券发行，包括绿色债券和主权债券分级。
+HSBC Orion是该行专有的机构级DLT平台，用于发行、结算和托管代币化证券。HM Treasury已指定HSBC Orion作为英国具有里程碑意义的Digital Gilt Instrument（DIGIT）试点的基础平台基础设施：这是英国代币化公共债务的主权级标杆案例。HSBC Orion还支持了香港特区政府和欧洲投资银行的大规模数字债券发行，包括绿色债券和主权债券分级。
 
 对代币化存款而言，这一点之所以重要，是因为在共享账本上实现券款对付（DVP）的前提条件是存款代币与代币化证券之间的结算对等。若没有机构级证券发行平台，存款代币便无对应可结算的对象。
 
 #### 实物资产代币化：HSBC Gold Token
 
-HSBC将同一锚定模型扩展至零售层级的实物资产。HSBC Gold Token允许HSBC HK移动应用用户购买实物黄金的部分所有权，并向英国机构客户提供准入。每枚代币均由存放于HSBC机构金库内的已分配实物金条100%支持——这与该行对存款代币所采用的监管与运营锚定模式完全一致。
+HSBC将同一锚定模型扩展至零售层级的实物资产。HSBC Gold Token允许HSBC HK移动应用用户购买实物黄金的部分所有权，并向英国机构客户提供准入。每枚代币均由存放于HSBC机构金库内的已分配实物金条100%支持：这与该行对存款代币所采用的监管与运营锚定模式完全一致。
 
 #### 网络互操作性与量子安全代币化
 
 HSBC已使用Canton Network和香港金融管理局（HKMA）的Project Ensemble，跨外部网络试行其代币化存款的原子结算。这正是BIS式批评针对单一银行代币所要求的互操作性环节：代币化存款只有在能够跨网络而非仅在单一银行内部结算时，才能成为批发基础设施。
 
-与此同时，HSBC与Quantinuum合作，在其代币化黄金账本上直接部署后量子加密安全——这是对"Store Now, Decrypt Later"（SNDL）攻击的防御性回应，此类攻击中，对手在当下收集加密账本数据，押注未来量子计算机将能解密。生产代币账本上的后量子加密尚未成为行业标准；HSBC是少数将其视为任何预期跨越PQC迁移期限的代币化平台基本要求的银行之一。
+与此同时，HSBC与Quantinuum合作，在其代币化黄金账本上直接部署后量子加密安全：这是对"Store Now, Decrypt Later"（SNDL）攻击的防御性回应，此类攻击中，对手在当下收集加密账本数据，押注未来量子计算机将能解密。生产代币账本上的后量子加密尚未成为行业标准；HSBC是少数将其视为任何预期跨越PQC迁移期限的代币化平台基本要求的银行之一。
 
 #### 受监管稳定币与存款代币并行
 
-HSBC并未完全忽视稳定币这一方向。该行已获得HKMA许可，试点用于点对点和投资交易结算的受监管稳定币——但这是对代币化存款核心的补充，而非替代。HSBC整个堆栈传递的战略信息是一致的：代币化存款是该行数字货币产品的锚点；受监管稳定币则将覆盖范围延伸至存款代币债权在结构上不便适用的场景。
+HSBC并未完全忽视稳定币这一方向。该行已获得HKMA许可，试点用于点对点和投资交易结算的受监管稳定币：但这是对代币化存款核心的补充，而非替代。HSBC整个堆栈传递的战略信息是一致的：代币化存款是该行数字货币产品的锚点；受监管稳定币则将覆盖范围延伸至存款代币债权在结构上不便适用的场景。
 
 ### 其他活跃项目
 
@@ -204,7 +204,7 @@ HSBC并未完全忽视稳定币这一方向。该行已获得HKMA许可，试点
 
 **Société Générale (SG-FORGE).** SG-FORGE在存款代币业务之外，发行了以欧元计价的数字债券和受监管的欧元稳定币EURCV，而EURCV是首个由全球系统重要性银行（G-SIB）发行、并在多条公链上运行的欧元稳定币。这一组合使Société Générale处于在欧洲银行监管之下同时运营代币化存款轨道与受监管稳定币轨道的不寻常位置，EURCV承担开放生态触达层的角色，而存款代币侧则覆盖受监管企业客户的边界。
 
-**Standard Chartered.** Standard Chartered通过Zodia Custody（其机构数字资产托管合资企业）以及自有的新加坡试点（包括参与MAS Project Guardian的代币化资产结算）在代币化存款与代币化实物资产领域保持活跃。其战略重心放在新兴市场走廊——亚洲—非洲—中东——并将代币化存款定位为替代代理行业务摩擦，而非单纯升级英国或美国国内的支付轨道。
+**Standard Chartered.** Standard Chartered通过Zodia Custody（其机构数字资产托管合资企业）以及自有的新加坡试点（包括参与MAS Project Guardian的代币化资产结算）在代币化存款与代币化实物资产领域保持活跃。其战略重心放在新兴市场走廊（亚洲）非洲（中东）并将代币化存款定位为替代代理行业务摩擦，而非单纯升级英国或美国国内的支付轨道。
 
 **Goldman Sachs (GS DAP).** GS DAP数字资产平台已发行机构数字债券（包括European Investment Bank的1亿欧元两年期数字债券）并支持回购与证券融资中的代币化抵押品流动性。GS DAP更接近一个代币化证券结算平台，而非企业司库提案；它既可与HSBC Orion在相似角色上形成对照，也表明数字资本市场端的堆栈正在比存款代币端更快地整合。
 
@@ -212,7 +212,7 @@ HSBC并未完全忽视稳定币这一方向。该行已获得HKMA许可，试点
 
 ## 代币化存款、稳定币与CBDC的比较
 
-三种工具在争夺同一角色——可编程的、结算级数字货币——但它们立足于根本不同的债权结构。债权的选择决定了其他一切：法律保护、审慎处理、资产结算的位置，以及持有人隐含信任的网络。下表将四个候选工具归纳为五个维度，下文的散文则展开每种工具实际胜出的场景。
+三种工具在争夺同一角色（可编程的、结算级数字货币）但它们立足于根本不同的债权结构。债权的选择决定了其他一切：法律保护、审慎处理、资产结算的位置，以及持有人隐含信任的网络。下表将四个候选工具归纳为五个维度，下文的散文则展开每种工具实际胜出的场景。
 
 | 工具 | 债权类型 | 最佳用途 | 2026年现状 | 主要风险 |
 |---|---|---|---|---|
@@ -223,7 +223,7 @@ HSBC并未完全忽视稳定币这一方向。该行已获得HKMA许可，试点
 
 ### 代币化存款胜出之处
 
-资产负债表内的商业银行货币享有稳定币尚需赢得的监管确定性。代币化存款承袭存款保险、审慎资本处理以及现行的AML/制裁管控。对企业司库而言，这意味着无需面对新的交易对手风险，也无需评估新的储备审计。它们还从企业既有的银行账户上链——无需交易所、无需储备发行方、无需新的托管方。BIS和FDIC都强调了这一点：当债权位于现行法律框架已经理解的位置时，货币单一性得以维系（[BIS](https://www.bis.org/speeches/sp260420.htm "Stablecoins: framing the debate")；[FDIC](https://www.fdic.gov/board/federal-register-notice-genius-act-requirements-and-standards-fdic-supervised-permitted "FDIC proposed rule")）。
+资产负债表内的商业银行货币享有稳定币尚需赢得的监管确定性。代币化存款承袭存款保险、审慎资本处理以及现行的AML/制裁管控。对企业司库而言，这意味着无需面对新的交易对手风险，也无需评估新的储备审计。它们还从企业既有的银行账户上链：无需交易所、无需储备发行方、无需新的托管方。BIS和FDIC都强调了这一点：当债权位于现行法律框架已经理解的位置时，货币单一性得以维系（[BIS](https://www.bis.org/speeches/sp260420.htm "Stablecoins: framing the debate")；[FDIC](https://www.fdic.gov/board/federal-register-notice-genius-act-requirements-and-standards-fdic-supervised-permitted "FDIC proposed rule")）。
 
 ### 稳定币仍然胜出之处
 
@@ -233,13 +233,13 @@ HSBC并未完全忽视稳定币这一方向。该行已获得HKMA许可，试点
 
 ### 账本与法律架构
 
-在实际部署中，有三种设计模式占主导地位。第一种是"代币*即*存款"——DLT账本本身就是记录系统，链上余额承载法律债权。这是原子结算最干净的模式，也最接近Project Agorá和统一账本提案所设想的形态，但它迫使银行将账本正常运行时间视为核心银行系统正常运行时间。第二种是"代币*表征*存款"——传统的核心银行账户仍为法律记录，代币是与之同步的镜像。JPM Coin和HSBC TDS更接近此种模式。它在法律上和运营上更简单，但需要持续对账，且由于具有法律约束力的一端位于账本之外，原子DvP变得更难实现。第三种是"代币作为指令层"——代币根本不代表存款，而是触发既有轨道（CHAPS、Fedwire、TARGET2）上的传统支付。这是最容易部署的，但对"实际可编程货币"的主张最弱；某些银行将其作为"代币化存款"发布时，实际上只是在SWIFT管道之上加了一个智能合约前端。
+在实际部署中，有三种设计模式占主导地位。第一种是"代币*即*存款"：DLT账本本身就是记录系统，链上余额承载法律债权。这是原子结算最干净的模式，也最接近Project Agorá和统一账本提案所设想的形态，但它迫使银行将账本正常运行时间视为核心银行系统正常运行时间。第二种是"代币*表征*存款"：传统的核心银行账户仍为法律记录，代币是与之同步的镜像。JPM Coin和HSBC TDS更接近此种模式。它在法律上和运营上更简单，但需要持续对账，且由于具有法律约束力的一端位于账本之外，原子DvP变得更难实现。第三种是"代币作为指令层"：代币根本不代表存款，而是触发既有轨道（CHAPS、Fedwire、TARGET2）上的传统支付。这是最容易部署的，但对"实际可编程货币"的主张最弱；某些银行将其作为"代币化存款"发布时，实际上只是在SWIFT管道之上加了一个智能合约前端。
 
 FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技术记录的存款负债，并将其与支付型稳定币区分开来（[FDIC](https://www.fdic.gov/board/federal-register-notice-genius-act-requirements-and-standards-fdic-supervised-permitted "FDIC proposed rule")）。第三种的监管处理更为严格，因为存款关系与代币始终不会汇合。
 
 #### 为何法律最终性是难题
 
-"法律最终性"是代币化存款路线图中出现最频繁但被解析最少的措辞。其下实际上有三件事。第一，法律冲突：当一家英国银行发行的代币化存款，通过位于新加坡运营的节点，与一份在卢森堡登记的代币化证券进行原子结算时，哪一司法管辖区的结算最终性制度管辖该笔交易？第二，DLT不可篡改性与法律可撤销权之间的不匹配：银行支付可因法院命令、制裁指定或操作失误而被撤销，但不可篡改账本则不能；这迫使必须设计一个"撤销层"，既须在法律上稳健，又不能破坏不可篡改性的叙事。第三，链上最终性本身的问题：一个被确认的区块是否构成法律意义上的结算，还是只有相应的链下会计分录才算？在这三点未在监管层面——而非仅在参与银行间双边——被解决之前，跨网络原子结算仍是试点而非基础设施。
+"法律最终性"是代币化存款路线图中出现最频繁但被解析最少的措辞。其下实际上有三件事。第一，法律冲突：当一家英国银行发行的代币化存款，通过位于新加坡运营的节点，与一份在卢森堡登记的代币化证券进行原子结算时，哪一司法管辖区的结算最终性制度管辖该笔交易？第二，DLT不可篡改性与法律可撤销权之间的不匹配：银行支付可因法院命令、制裁指定或操作失误而被撤销，但不可篡改账本则不能；这迫使必须设计一个"撤销层"，既须在法律上稳健，又不能破坏不可篡改性的叙事。第三，链上最终性本身的问题：一个被确认的区块是否构成法律意义上的结算，还是只有相应的链下会计分录才算？在这三点未在监管层面（而非仅在参与银行间双边）被解决之前，跨网络原子结算仍是试点而非基础设施。
 
 ### 钱包与身份管控
 
@@ -249,7 +249,7 @@ FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技
 
 ### 收益率与司库经济性
 
-收益率是高级司库最先提出的问题，也是大多数代币化存款新闻稿回避的问题。如果一家企业为等待结算环节，将5,000万美元在代币化存款钱包中停放48小时，那笔余额能否获得银行通常为隔夜存款支付的利率，还是无息？正在出现两种模式。一些银行将代币化存款在经济意义上视同基础存款——企业保留利率，银行将余额保留在账上，代币只是可编程性层。其他银行则将其视为不付息的交易浮动资金，因为假定资金正处于流动状态。第一种模式保留了既有的存款经济关系，是唯一能在现金管理层面规模化的设计。第二种本质上是一种闭环支付工具，余额将被任何采用第一种模式的竞争者拉走。这也正是"代币化存款对稳定币"不仅是监管问题、也是收益率经济问题的原因：在高利率环境下，不付息的支付代币相对于一笔付息的代币化存款，或一只与稳定币并行的收益型代币化货币市场基金，存在结构性劣势。
+收益率是高级司库最先提出的问题，也是大多数代币化存款新闻稿回避的问题。如果一家企业为等待结算环节，将5,000万美元在代币化存款钱包中停放48小时，那笔余额能否获得银行通常为隔夜存款支付的利率，还是无息？正在出现两种模式。一些银行将代币化存款在经济意义上视同基础存款：企业保留利率，银行将余额保留在账上，代币只是可编程性层。其他银行则将其视为不付息的交易浮动资金，因为假定资金正处于流动状态。第一种模式保留了既有的存款经济关系，是唯一能在现金管理层面规模化的设计。第二种本质上是一种闭环支付工具，余额将被任何采用第一种模式的竞争者拉走。这也正是"代币化存款对稳定币"不仅是监管问题、也是收益率经济问题的原因：在高利率环境下，不付息的支付代币相对于一笔付息的代币化存款，或一只与稳定币并行的收益型代币化货币市场基金，存在结构性劣势。
 
 ### 互操作性层
 
@@ -277,7 +277,7 @@ FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技
 
 ### 全球性银行
 
-全球性银行应将代币化存款视为交易银行基础设施。重点应放在企业钱包、跨境资金管理、数字资产结算、抵押品流动性以及为大客户提供的可编程管控。基准堆栈现已清晰可见：Kinexys式的生产规模（JPMorgan）、HSBC式的多轨广度、GS DAP式的证券结算整合，以及SG-FORGE式的存款代币+受监管稳定币双覆盖。今年的决策点在于：是否在竞争对手定义企业钱包用户体验之前，将多个内部DLT试验收敛到一个面向司库客户的统一代币化存款平台。**行动项：** 指定一位横跨交易银行、资本市场与数字资产部门并拥有权限的项目负责人——内部赞助的碎片化是这些堆栈最终只以试点形式出货而非作为产品交付的最常见原因。
+全球性银行应将代币化存款视为交易银行基础设施。重点应放在企业钱包、跨境资金管理、数字资产结算、抵押品流动性以及为大客户提供的可编程管控。基准堆栈现已清晰可见：Kinexys式的生产规模（JPMorgan）、HSBC式的多轨广度、GS DAP式的证券结算整合，以及SG-FORGE式的存款代币+受监管稳定币双覆盖。今年的决策点在于：是否在竞争对手定义企业钱包用户体验之前，将多个内部DLT试验收敛到一个面向司库客户的统一代币化存款平台。**行动项：** 指定一位横跨交易银行、资本市场与数字资产部门并拥有权限的项目负责人：内部赞助的碎片化是这些堆栈最终只以试点形式出货而非作为产品交付的最常见原因。
 
 ### 英国银行
 
@@ -285,15 +285,15 @@ FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技
 
 ### 中央银行与监管机构
 
-监管机构需要明确法律性质、存款保险处理、审慎资本、结算最终性、钱包托管、运营弹性，以及代币化存款如何与稳定币和CBDC交互。**行动项：** 就混合情形——以存款为支持的稳定币与银行发行的代币化存款在同一账本上运行——发布具体指引；因为这正是大多数银行正在收敛的结构，而现行监管文本读起来仿佛这两类资产从不会相遇。
+监管机构需要明确法律性质、存款保险处理、审慎资本、结算最终性、钱包托管、运营弹性，以及代币化存款如何与稳定币和CBDC交互。**行动项：** 就混合情形（以存款为支持的稳定币与银行发行的代币化存款在同一账本上运行）发布具体指引；因为这正是大多数银行正在收敛的结构，而现行监管文本读起来仿佛这两类资产从不会相遇。
 
 ### 企业
 
-企业不应等待通用网络。它们应开始梳理可编程银行货币能够减少欺诈、结算延迟、对账工作或被冻结流动性的应用场景。**行动项：** 选择一条具体的资金流并以可衡量的KPI开展试点——跨境流动性调拨、日内抵押品流动性、代币化金边债券的DVP是三个最具信号价值的候选——并以失败模式问题为视角进行充分埋点（智能合约暂停时会发生什么；在压力情景下代币化一端相对传统一端如何表现）。
+企业不应等待通用网络。它们应开始梳理可编程银行货币能够减少欺诈、结算延迟、对账工作或被冻结流动性的应用场景。**行动项：** 选择一条具体的资金流并以可衡量的KPI开展试点（跨境流动性调拨、日内抵押品流动性、代币化金边债券的DVP是三个最具信号价值的候选）并以失败模式问题为视角进行充分埋点（智能合约暂停时会发生什么；在压力情景下代币化一端相对传统一端如何表现）。
 
 ## 结论
 
-2026年的代币化存款所处的阶段，与十年前的实时支付如出一辙：价值显而易见、实施参差不齐，并受制于网络协同。试点已上线，领先的银行堆栈（JPMorgan的Kinexys、HSBC的TDS + Orion、英国多银行计划）在各自的边界内已具生产级水准，监管类别正在固化（FDIC、BIS、HKMA），技术堆栈已不再是制约。剩下的是互操作性、法律最终性和收益率经济性——这三个问题业界可以解决，但前提是银行将2026–2027年视为标准设定的窗口期。风险不是代币化存款无法面市，而是它们以十二个互不兼容的封闭花园的形式面市。
+2026年的代币化存款所处的阶段，与十年前的实时支付如出一辙：价值显而易见、实施参差不齐，并受制于网络协同。试点已上线，领先的银行堆栈（JPMorgan的Kinexys、HSBC的TDS + Orion、英国多银行计划）在各自的边界内已具生产级水准，监管类别正在固化（FDIC、BIS、HKMA），技术堆栈已不再是制约。剩下的是互操作性、法律最终性和收益率经济性：这三个问题业界可以解决，但前提是银行将2026–2027年视为标准设定的窗口期。风险不是代币化存款无法面市，而是它们以十二个互不兼容的封闭花园的形式面市。
 
 ## 常见问题
 
@@ -303,15 +303,15 @@ FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技
 
 **英国的主要应用场景是什么？**
 
-2026年中期的英国多银行试点（HSBC、Lloyds、NatWest、Barclays、Nationwide、Santander）聚焦三个实际场景：用于降低欺诈的个人间市场支付、用于再抵押贷款的多方工作流自动化，以及DVP（券款对付）数字资产结算——在UK Digital Gilt Instrument（DIGIT）试点中将代币化现金与代币化主权金边债券进行对应匹配（[Lloyds Banking Group](https://www.lloydsbankinggroup.com/insights/digital-assets-2026.html "Digital assets in 2026")）。
+2026年中期的英国多银行试点（HSBC、Lloyds、NatWest、Barclays、Nationwide、Santander）聚焦三个实际场景：用于降低欺诈的个人间市场支付、用于再抵押贷款的多方工作流自动化，以及DVP（券款对付）数字资产结算：在UK Digital Gilt Instrument（DIGIT）试点中将代币化现金与代币化主权金边债券进行对应匹配（[Lloyds Banking Group](https://www.lloydsbankinggroup.com/insights/digital-assets-2026.html "Digital assets in 2026")）。
 
 **代币化存款会取代稳定币吗？**
 
-不太可能；二者是服务于不同边界的互补工具。稳定币将继续在开放DeFi生态、加密原生流动性池以及法币波动剧烈市场下的零售跨境储蓄中占据主导。代币化存款将在受监管边界——企业司库现金管理、机构交易结算、大规模交易银行——胜出，因为这些场景中存款保险、审慎资本处理与既有AML管控至关重要。
+不太可能；二者是服务于不同边界的互补工具。稳定币将继续在开放DeFi生态、加密原生流动性池以及法币波动剧烈市场下的零售跨境储蓄中占据主导。代币化存款将在受监管边界（企业司库现金管理、机构交易结算、大规模交易银行）胜出，因为这些场景中存款保险、审慎资本处理与既有AML管控至关重要。
 
 **网络规模采纳的障碍是什么？**
 
-技术本身已具备。规模化受阻于三个非技术性摩擦点：**互操作性**（碎片化的DLT堆栈——Corda、Canton、Hyperledger Besu、HSBC Orion——目前各自为封闭花园）；**法律最终性**（关于法律冲突，以及如何调和DLT不可篡改性与银行在法院命令、制裁或操作失误下进行交易撤销之间的义务，缺乏全球性的监管协同）；以及**收益率经济性**（业界尚未就代币化企业钱包是否支付有竞争力的隔夜利率、还是表现为无息交易浮动资金达成共识）。
+技术本身已具备。规模化受阻于三个非技术性摩擦点：**互操作性**（碎片化的DLT堆栈（Corda、Canton、Hyperledger Besu、HSBC Orion）目前各自为封闭花园）；**法律最终性**（关于法律冲突，以及如何调和DLT不可篡改性与银行在法院命令、制裁或操作失误下进行交易撤销之间的义务，缺乏全球性的监管协同）；以及**收益率经济性**（业界尚未就代币化企业钱包是否支付有竞争力的隔夜利率、还是表现为无息交易浮动资金达成共识）。
 
 **哪家银行拥有最为成熟的代币化存款堆栈？**
 
@@ -323,7 +323,7 @@ FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技
 - HSBC, (2026). [HSBC Tokenised Deposit Service ⧉](https://www.business.hsbc.com/en-gb/products/tokenised-deposit-service "HSBC Tokenised Deposit Service").
 - JPMorgan, (2026). [Kinexys (formerly Onyx) digital assets platform ⧉](https://www.jpmorgan.com/kinexys "Kinexys by JPMorgan").
 - BIS, (2026). [Stablecoins: framing the debate ⧉](https://www.bis.org/speeches/sp260420.htm "Stablecoins: framing the debate").
-- Deutsche Bank flow, (2026). [Digital Money — a perspective on stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money").
+- Deutsche Bank flow, (2026). [Digital Money：a perspective on stablecoins, tokenised deposits and CBDCs ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money").
 - FDIC, (2026). [GENIUS Act requirements and standards proposed rule ⧉](https://www.fdic.gov/board/federal-register-notice-genius-act-requirements-and-standards-fdic-supervised-permitted "FDIC proposed rule").
 - Cambridge Centre for Alternative Finance, (2026). [Tokenised money: Use cases, interoperability and regulation ⧉](https://www.jbs.cam.ac.uk/wp-content/uploads/2026/02/2026-ccaf-tokenised-money-use-cases-interoperability-and-regulation.pdf "Tokenised money report").
 <!-- enrich-start -->
@@ -332,7 +332,7 @@ FDIC在2026年的拟议规则中明确将前两种认定为以分布式账本技
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">相关阅读</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services" tabindex="-1"><img alt="Six-pillar cloud architecture diagram for 2026：AI-native, multi-cloud, serverless, edge, DevSecOps, and sustainable design, with CloudCDN edge research overlay" src="https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">The Best Cloud Infrastructure Architecture in 2026: An AI-Native, Multi-Cloud, Quantum-Aware Blueprint for Financial Services</a></h3><p><time datetime="2026-05-16">2026-05-16</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

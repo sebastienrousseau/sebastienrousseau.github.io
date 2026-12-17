@@ -78,11 +78,11 @@ Mehrere Open-Source-LLMs haben aufgrund ihrer bahnbrechenden Fähigkeiten erhebl
 
 - [**GPT-J** ⧉][12]: Mit 6 Milliarden Parametern bietet [GPT-J ⧉][12] eine grössere Zugänglichkeit als grössere Modelle. [GPT-J ⧉][12] wird auf dem Pile-Datensatz trainiert und teilt seine Wurzeln mit der GPT-2-Architektur. Es versteht konversationelle Nuancen, liefert Erkenntnisse aus vielfältigen Quellen, passt Ton und Stil an und priorisiert die Generierung ethischer und verantwortungsvoller Inhalte.
 
-- [**OPT-175** ⧉B][13]: Mit der beispiellosen Grösse von 175 Milliarden Parametern steht [OPT-175B ⧉][13] als Koloss von Effizienz und Skalierung. Trainiert auf unlabelierten Textdaten, die überwiegend englische Sätze enthalten, nutzt [OPT-175B ⧉][13] die Transformer-Architektur, um Eingabetexte hierarchisch zu verarbeiten. Das Modell hat über verschiedene Aufgaben hinweg beeindruckende Leistungen gezeigt — Frage-Antwort, Zusammenfassung, Übersetzung.
+- [**OPT-175** ⧉B][13]: Mit der beispiellosen Grösse von 175 Milliarden Parametern steht [OPT-175B ⧉][13] als Koloss von Effizienz und Skalierung. Trainiert auf unlabelierten Textdaten, die überwiegend englische Sätze enthalten, nutzt [OPT-175B ⧉][13] die Transformer-Architektur, um Eingabetexte hierarchisch zu verarbeiten. Das Modell hat über verschiedene Aufgaben hinweg beeindruckende Leistungen gezeigt: Frage-Antwort, Zusammenfassung, Übersetzung.
 
-- [**LLMa 2** ⧉][14]: Mit 1,6 Milliarden Parametern zeigt [LLMa 2 ⧉][14] Vielseitigkeit und deckt ein breites Aufgabenspektrum ab — Frage-Antwort, Zusammenfassung, Übersetzung. Auf dem Pile-Datensatz trainiert und mit der Transformer-Architektur arbeitend, beweist [LLMa 2 ⧉][14] seine Anpassungsfähigkeit für verschiedenste Anwendungen.
+- [**LLMa 2** ⧉][14]: Mit 1,6 Milliarden Parametern zeigt [LLMa 2 ⧉][14] Vielseitigkeit und deckt ein breites Aufgabenspektrum ab, Frage-Antwort, Zusammenfassung, Übersetzung. Auf dem Pile-Datensatz trainiert und mit der Transformer-Architektur arbeitend, beweist [LLMa 2 ⧉][14] seine Anpassungsfähigkeit für verschiedenste Anwendungen.
 
-- [**Google Gemini LLM** ⧉][26]: Im Jahr 2023 vorgestellt, stellt [Google Gemini LLM ⧉][26] einen bedeutenden Schritt nach vorn im Bereich grosser Sprachmodelle dar. Als Nachfolger von [PaLM 2 ⧉][27] angekündigt, ist [Gemini LLM ⧉][26] dafür konzipiert, in verschiedenen Domänen herausragende Leistungen zu erbringen, darunter natürliches Sprachverständnis, das Erzeugen unterschiedlicher kreativer Textformate und die Anwendung von Wissen zur Problemlösung. Dank seiner Fähigkeit zur Verarbeitung multimodaler Daten birgt [Google Gemini LLM ⧉][26] grosses Potenzial für Anwendungen in Bereichen wie Computer Vision, wissenschaftlicher Forschung und im Gesundheitswesen. Das Modell ist derzeit in drei Grössen verfügbar: **Ultra**, **Pro** und **Nano** — abgestimmt auf unterschiedliche Rechenanforderungen.
+- [**Google Gemini LLM** ⧉][26]: Im Jahr 2023 vorgestellt, stellt [Google Gemini LLM ⧉][26] einen bedeutenden Schritt nach vorn im Bereich grosser Sprachmodelle dar. Als Nachfolger von [PaLM 2 ⧉][27] angekündigt, ist [Gemini LLM ⧉][26] dafür konzipiert, in verschiedenen Domänen herausragende Leistungen zu erbringen, darunter natürliches Sprachverständnis, das Erzeugen unterschiedlicher kreativer Textformate und die Anwendung von Wissen zur Problemlösung. Dank seiner Fähigkeit zur Verarbeitung multimodaler Daten birgt [Google Gemini LLM ⧉][26] grosses Potenzial für Anwendungen in Bereichen wie Computer Vision, wissenschaftlicher Forschung und im Gesundheitswesen. Das Modell ist derzeit in drei Grössen verfügbar: **Ultra**, **Pro** und **Nano**, abgestimmt auf unterschiedliche Rechenanforderungen.
 
 ### Die Open-Source-KI-Revolution: die Zukunft der KI gestalten
 
@@ -108,7 +108,7 @@ In den Vereinigten Staaten erliess Präsident Joe Biden eine [**Executive Order 
 
 Das Vereinigte Königreich war Gastgeber des allerersten [**AI Safety Summit** ⧉][16], der weltweit Regierungsvertreterinnen und -vertreter zusammenbrachte, um über die [**Risiken der KI und international koordiniertes Handeln** ⧉][17] zu diskutieren.
 
-Die [**Bletchley-Erklärung** ⧉][18] sah, dass sich 28 Länder zuzüglich der EU verpflichteten, gemeinsam an der Bewältigung der von KI ausgehenden Risiken zu arbeiten — beim ersten AI Safety Summit im Vereinigten Königreich.
+Die [**Bletchley-Erklärung** ⧉][18] sah, dass sich 28 Länder zuzüglich der EU verpflichteten, gemeinsam an der Bewältigung der von KI ausgehenden Risiken zu arbeiten: beim ersten AI Safety Summit im Vereinigten Königreich.
 
 Führende Köpfe und Wissenschaftlerinnen und Wissenschaftler am MIT haben eine Reihe politischer Kurzpapiere zur KI-Governance veröffentlicht, um politische Entscheidungsträger bei der Schaffung besserer Aufsicht zu unterstützen. [**A Framework for U.S. AI Governance: Creating a Safe and Thriving AI Sector** ⧉][20] schlägt vor, dass bestehende Regierungsstellen KI-Werkzeuge regulieren.
 
@@ -120,7 +120,7 @@ Diese Initiativen und Entwicklungen zeigen den wachsenden Bedarf an koordinierte
 
 ## Fazit
 
-Im Jahr 2023 wurden bedeutende Fortschritte in den Bereichen KI und Quantencomputing erzielt — besonders in der Bankenbranche. HSBCs wegweisender Einsatz von Quantenschutz für KI-gestütztes Trading markiert einen bedeutenden Meilenstein bei der Anwendung dieser Technologien im Bankensektor. Open-Source-Modelle haben die Reife der KI beschleunigt, während die White Papers des MIT zur KI-Governance einen Fahrplan für die Regulierung bieten. Diese Entwicklungen werden die Zukunft von KI und QC prägen — mit weitreichenden Auswirkungen auf Banking und Finanzwesen.
+Im Jahr 2023 wurden bedeutende Fortschritte in den Bereichen KI und Quantencomputing erzielt: besonders in der Bankenbranche. HSBCs wegweisender Einsatz von Quantenschutz für KI-gestütztes Trading markiert einen bedeutenden Meilenstein bei der Anwendung dieser Technologien im Bankensektor. Open-Source-Modelle haben die Reife der KI beschleunigt, während die White Papers des MIT zur KI-Governance einen Fahrplan für die Regulierung bieten. Diese Entwicklungen werden die Zukunft von KI und QC prägen: mit weitreichenden Auswirkungen auf Banking und Finanzwesen.
 
 ![divider][divider].class=\"m-10 w-100\"
 
@@ -134,7 +134,7 @@ Im Jahr 2023 wurden bedeutende Fortschritte in den Bereichen KI und Quantencompu
 
 *[**Abonnieren Sie Banking on Quantum noch heute und bleiben Sie in diesem sich rasch entwickelnden Feld stets einen Schritt voraus!** ⧉][25]*
 
-Vielen Dank nochmals für Ihre Zeit — ich freue mich darauf, von Ihnen zu hören!
+Vielen Dank nochmals für Ihre Zeit: ich freue mich darauf, von Ihnen zu hören!
 
 ![divider][divider].class=\"m-10 w-100\"
 

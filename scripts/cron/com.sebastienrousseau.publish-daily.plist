@@ -25,7 +25,7 @@
                        04:00 GMT = 04:00 UTC  → second fire, no-op (article already published)
 
         If you want a strict single firing at 03:00 UTC, swap to the
-        crontab variant — see scripts/cron/README.md.
+        crontab variant: see scripts/cron/README.md.
     -->
     <key>StartCalendarInterval</key>
     <array>

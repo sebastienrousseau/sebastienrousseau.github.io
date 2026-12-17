@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Imagine de pe scenă de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026 de la Londra — simbolizând tranziția tehnologiei cuantice de la cercetarea în fizică la fluxuri de lucru pregătite pentru întreprindere"
+banner_alt: "Imagine de pe scenă de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026 de la Londra: simbolizând tranziția tehnologiei cuantice de la cercetarea în fizică la fluxuri de lucru pregătite pentru întreprindere"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 17, 2026"
-description: "Concluziile pentru consiliul de administrație de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026 — val de finanțare de 1,3 miliarde dolari, stive hibride „fără regrete”, urgența migrării la criptografia post-cuantică, comercializarea senzorilor cuantici și directiva HSBC potrivit căreia așteptarea este o eroare forțată."
+description: "Concluziile pentru consiliul de administrație de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026: val de finanțare de 1,3 miliarde dolari, stive hibride „fără regrete”, urgența migrării la criptografia post-cuantică, comercializarea senzorilor cuantici și directiva HSBC potrivit căreia așteptarea este o eroare forțată."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-q
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Concluziile pentru consiliul de administrație de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026 — val de finanțare de 1,3 miliarde dolari, stive hibride „fără regrete”, urgența migrării la criptografia post-cuantică, comercializarea senzorilor cuantici și directiva HSBC potrivit căreia așteptarea este o eroare forțată."
+item_description: "Concluziile pentru consiliul de administrație de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026: val de finanțare de 1,3 miliarde dolari, stive hibride „fără regrete”, urgența migrării la criptografia post-cuantică, comercializarea senzorilor cuantici și directiva HSBC potrivit căreia așteptarea este o eroare forțată."
 item_guid: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-17-economist-commercialising-quantum-summit-2026/rss.xml"
 item_pub_date: "Wed, 17 Jun 2026 06:06:06 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Concluziile pentru consiliul de administrație de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026 — val de finanțare de 1,3 miliarde dolari, stive hibride „fără regrete”, urgența migrării la criptografia post-cuantică, comercializarea senzorilor cuantici și directiva HSBC potrivit căreia așteptarea este o eroare forțată."
+twitter_description: "Concluziile pentru consiliul de administrație de la summitul Economist Impact al 5-lea Commercialising Quantum Global 2026: val de finanțare de 1,3 miliarde dolari, stive hibride „fără regrete”, urgența migrării la criptografia post-cuantică, comercializarea senzorilor cuantici și directiva HSBC potrivit căreia așteptarea este o eroare forțată."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo al lui Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -189,7 +189,7 @@ Dr. Intallura a susținut că abordarea obișnuită de tip „așteaptă și vez
 
 - **ROI-ul pe termen scurt este real.** În testarea empirică, HSBC a depășit modelele care rulează în prezent în producție, a conectat activitatea cuantică la alte părți ale afacerii, a folosit cuanticul pentru a aprofunda relațiile cu unii dintre cei mai mari clienți ai săi și a atras un volum semnificativ de business nou către **HSBC Innovation Banking**.
 - **Cuanticul este o curbă abruptă de adopție.** Construirea capacității, stabilirea strategiei, asigurarea finanțării și derularea ciclurilor de experimente într-o organizație puternic reglementată nu este un demers de scurtă durată. Procesele trebuie testate sistematic și adaptate pentru această tehnologie.
-- **Cuanticul este un ecosistem.** Niciun jucător singur nu ajunge acolo de unul singur. Fiecare lucrare de cercetare, POC și pilot pe care HSBC le-a executat a fost realizat în strânsă colaborare cu un furnizor cuantic — iar în unele cazuri, colaborarea se extinde la mediul academic, autoritățile de reglementare și guvern.
+- **Cuanticul este un ecosistem.** Niciun jucător singur nu ajunge acolo de unul singur. Fiecare lucrare de cercetare, POC și pilot pe care HSBC le-a executat a fost realizat în strânsă colaborare cu un furnizor cuantic: iar în unele cazuri, colaborarea se extinde la mediul academic, autoritățile de reglementare și guvern.
 
 **Directivă de încheiere pentru consiliu:** *„Capacitatea de care veți avea nevoie în prima zi a toleranței la erori este capacitatea pe care o construiți acum."*
 
@@ -228,7 +228,7 @@ Pentru a traduce concluziile summitului Commercialising Quantum Global 2026 în 
 ## 07. Întrebări frecvente
 
 **Ce este „harvest now, decrypt later" (SNDL) și de ce contează astăzi?**
-SNDL este practica de interceptare și stocare a datelor criptate astăzi, cu intenția de a le decripta ulterior, odată ce computerele cuantice relevante criptografic devin disponibile. Seturile de date sensibile cu durată lungă de viață — proprietate intelectuală, înregistrări ale clienților, comunicări guvernamentale — sunt deja vizate. Migrarea la NIST ML-KEM este o decizie fiduciară pe care consiliul nu o poate amâna.
+SNDL este practica de interceptare și stocare a datelor criptate astăzi, cu intenția de a le decripta ulterior, odată ce computerele cuantice relevante criptografic devin disponibile. Seturile de date sensibile cu durată lungă de viață (proprietate intelectuală, înregistrări ale clienților, comunicări guvernamentale) sunt deja vizate. Migrarea la NIST ML-KEM este o decizie fiduciară pe care consiliul nu o poate amâna.
 
 **De ce senzorii cuantici reprezintă primul val comercial în loc de calculul cuantic?**
 Senzorii cuantici măsoară constante fizice cu precizie sub-atomică și nu necesită hardware-ul tolerant la erori cerut de calculul cuantic. Ceasurile cuantice, gravimetrele și senzorii inerțiali se află deja în pilotaj pentru navigare independentă de GPS, rețele energetice ultra-stabile și comunicații pentru spațiul cosmic profund.

@@ -2,7 +2,7 @@
 title: "Mabisang pangangasiwa ng petsa at oras gamit ang DateTime (DTT)"
 tags: "DateTime, DTT, Rust, date library, time library, timezone handling, chrono alternative, ISO 8601, time formatting, Sebastien Rousseau, ISO 20022, post-quantum cryptography, AI, open source"
 subtitle: "Isang aklatang Rust para sa pagsusuri, pagpapatunay, pagmamanipula, at pagpopormat ng datos ng petsa at oras, may matatag na suporta sa time zone."
-description: "Ang DateTime (DTT): isang aklatang Rust na bukas ang pinagmulan para sa pagsusuri, pagpapatunay, pagmamanipula, at pagpopormat ng petsa at oras — may matatag na suporta sa time zone para sa mga aplikasyong sensitibo sa oras."
+description: "Ang DateTime (DTT): isang aklatang Rust na bukas ang pinagmulan para sa pagsusuri, pagpapatunay, pagmamanipula, at pagpopormat ng petsa at oras, may matatag na suporta sa time zone para sa mga aplikasyong sensitibo sa oras."
 date: "Dec 04, 2023"
 language: "fil-PH"
 locale: "fil_PH"

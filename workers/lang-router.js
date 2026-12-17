@@ -2,22 +2,22 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Cloudflare Worker — locale cookie / query-param routing + edge security headers.
+ * Cloudflare Worker: locale cookie / query-param routing + edge security headers.
  *
  * Two responsibilities, both running on every request that hits the
  * apex domain (the Worker is wired to `sebastienrousseau.com/*` and
  * `www.sebastienrousseau.com/*` in the Cloudflare dashboard, sitting
  * in front of the GitHub Pages origin):
  *
- *   1. Locale routing — explicit only. Visitors land on the canonical
+ *   1. Locale routing: explicit only. Visitors land on the canonical
  *      EN site by default. The Worker redirects to `/<lang>/<path>` only
  *      when the visitor has actively opted in: either a `pref-lang=<lang>`
  *      cookie (set by clicking the in-page locale switcher) or a
  *      `?lang=<lang>` deep-link parameter. Accept-Language is no longer
- *      sniffed — too many bilingual readers were getting bounced off the
+ *      sniffed: too many bilingual readers were getting bounced off the
  *      canonical site they actually wanted.
  *
- *   2. Strict security headers on every response — most importantly
+ *   2. Strict security headers on every response: most importantly
  *      Content-Security-Policy. The header CSP mirrors the per-page
  *      <meta http-equiv="Content-Security-Policy"> that postbuild
  *      injects, minus the per-page sha256 script/style hashes (which
@@ -28,15 +28,15 @@
  *      Referrer-Policy and Permissions-Policy live in the header where
  *      they're effective.
  *
- * Sub-50ms target — no fetches beyond the origin pass-through, no KV,
+ * Sub-50ms target: no fetches beyond the origin pass-through, no KV,
  * no compute beyond header parsing and a Headers copy.
  *
- * Storage strategy — Cloudflare Free-tier policy:
+ * Storage strategy: Cloudflare Free-tier policy:
  *   - Active-language set ships baked-in (ACTIVE_LANGS_FALLBACK below) and
  *     optionally hydrates from the `ASSETS` binding (worker-assets/lang-
  *     registry.json, emitted by scripts/build_worker_assets.py).
  *   - Locale-redirect telemetry goes to Workers Analytics Engine via the
- *     `AE` binding when present. Never to KV — see banned anti-patterns in
+ *     `AE` binding when present. Never to KV: see banned anti-patterns in
  *     docs/adr/0001-kv-free-tier-policy.md.
  *
  * Deploy: Cloudflare dashboard → Workers & Pages → create application →
@@ -59,7 +59,7 @@
 // or fetch failure it falls back to this set so the Worker keeps routing
 // even when the binding is misconfigured. Hydrated once per isolate.
 export const ACTIVE_LANGS_FALLBACK = new Set(['de', 'es', 'fr', 'ja']);
-// Backwards-compatible export — tests and any external caller import this
+// Backwards-compatible export: tests and any external caller import this
 // name. Always equals the in-code fallback; the runtime lookup uses
 // `getActiveLangs(env)` to consult ASSETS first.
 export const ACTIVE_LANGS = ACTIVE_LANGS_FALLBACK;
@@ -92,7 +92,7 @@ export async function getActiveLangs(env) {
         }
       }
     } catch {
-      // Swallow — fall through to baked-in fallback.
+      // Swallow: fall through to baked-in fallback.
     }
   }
   _runtimeCache.activeLangs = ACTIVE_LANGS_FALLBACK;
@@ -100,7 +100,7 @@ export async function getActiveLangs(env) {
 }
 
 const COOKIE = 'pref-lang';
-// 30 days — long enough to be sticky, short enough to honour later changes.
+// 30 days: long enough to be sticky, short enough to honour later changes.
 const COOKIE_MAX_AGE = 60 * 60 * 24 * 30;
 
 // CSP directives, mirroring the per-page meta-CSP that postbuild injects.
@@ -116,7 +116,7 @@ export const CSP_DIRECTIVES = [
   "frame-ancestors 'none'",
   "upgrade-insecure-requests",
   // Header script-src must include 'unsafe-inline' and 'inline-speculation-rules'
-  // because the browser intersects header and meta CSPs — the strictest of the
+  // because the browser intersects header and meta CSPs: the strictest of the
   // two applies for any given directive. Stripping 'unsafe-inline' here did
   // close a security-scanner gap, but it also blocked the per-page inline
   // theme-bootstrap script, the speculation-rules block, and any mermaid
@@ -195,7 +195,7 @@ const FIXED_NAME_ICONS = new Set([
 /**
  * Return a clone of `response` with the strict security headers applied
  * on top of whatever the origin (or `Response.redirect`) produced. Any
- * pre-existing header with the same name is overwritten — the Worker
+ * pre-existing header with the same name is overwritten: the Worker
  * owns these.
  *
  * `extraHeaders` is an optional plain-object map merged in last; used by
@@ -274,14 +274,14 @@ export function getCookie(cookieHeader, name) {
 }
 
 /**
- * Reject paths that obviously aren't human page navigation — assets,
+ * Reject paths that obviously aren't human page navigation: assets,
  * feeds, API endpoints, well-known metadata. These are language-neutral
  * by design.
  */
 export function isPageNavigation(pathname) {
   if (pathname === '/' || pathname === '/index.html') return true;
   if (!isHtmlPagePath(pathname)) return false;
-  // Already inside a known language subtree — leave it alone.
+  // Already inside a known language subtree: leave it alone.
   // pathname always starts with '/' per URL spec, so split('/')[1] is a
   // string (possibly empty); no fallback needed.
   const firstSegment = pathname.split('/')[1];
@@ -289,7 +289,7 @@ export function isPageNavigation(pathname) {
   return true;
 }
 
-// WriteCoalescer Durable Object — re-exported so the COALESCER binding
+// WriteCoalescer Durable Object: re-exported so the COALESCER binding
 // declared in wrangler.toml resolves to this script. No caller wired yet;
 // the export is the contract the DO runtime needs to find the class.
 // See docs/adr/0001-kv-free-tier-policy.md §2.3.
@@ -299,7 +299,7 @@ export { WriteCoalescer } from './write-coalescer.js';
 // sibling module; lang-router checks them first so the Fediverse
 // endpoints take precedence over locale routing and CSP rewriting.
 import { tryActivityPub } from './activitypub.js';
-// MCP (Model Context Protocol) routes — read-only API exposing the
+// MCP (Model Context Protocol) routes: read-only API exposing the
 // editorial corpus to AI clients. Static manifest + JSONL feeds drive
 // every response; no KV, no D1, Edge-cache immutable.
 import { tryMCP } from './mcp.js';
@@ -362,10 +362,10 @@ async function passThrough(request, url, ctx) {
 
 /**
  * Emit a locale-redirect data point to Workers Analytics Engine if the
- * `AE` binding is wired. Fire-and-forget under `ctx.waitUntil()` — never
+ * `AE` binding is wired. Fire-and-forget under `ctx.waitUntil()`: never
  * blocks the response. No-op when env.AE or ctx.waitUntil is missing
  * (tests, local dev, unconfigured Worker). Per Free-tier policy this
- * REPLACES any KV-based pageview counter — see
+ * REPLACES any KV-based pageview counter: see
  * docs/adr/0001-kv-free-tier-policy.md.
  */
 export function recordRedirect(request, env, ctx, fromLang, toLang) {
@@ -379,7 +379,7 @@ export function recordRedirect(request, env, ctx, fromLang, toLang) {
       indexes: [String(toLang)],
     })));
   } catch {
-    // AE binding is mocked or wrong shape — swallow.
+    // AE binding is mocked or wrong shape: swallow.
   }
 }
 
@@ -389,12 +389,12 @@ async function tryApiRoutes(request, env, ctx) {
   // Retired /api/pdf/ route: 301 to the article, or 410 (edge-routes.js).
   const retired = await tryRetiredPdf(new URL(request.url), env);
   if (retired) return withApiSecurityHeaders(retired);
-  // ActivityPub handler — fields the four Fediverse endpoints before
+  // ActivityPub handler: fields the four Fediverse endpoints before
   // the locale + CSP path runs. Returns null when the request isn't
   // an AP route, in which case we fall through to the existing flow.
   const apResponse = await tryActivityPub(request);
   if (apResponse) return withApiSecurityHeaders(apResponse);
-  // MCP handler — fields /mcp/v1/list_resources / read_resource /
+  // MCP handler: fields /mcp/v1/list_resources / read_resource /
   // search. Locale routing doesn't apply (these are API endpoints).
   const mcpResponse = await tryMCP(request);
   if (mcpResponse) return withApiSecurityHeaders(mcpResponse);

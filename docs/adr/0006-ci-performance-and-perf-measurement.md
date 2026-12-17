@@ -13,7 +13,7 @@
 Phase 3 targets performance/speed. Two findings reframed the work:
 
 1. **Real-world performance is already excellent.** Lighthouse against the live
-   site (desktop) scores **0.97** — FCP 0.6 s, LCP 1.2 s, TBT 0 ms, CLS 0. The
+   site (desktop) scores **0.97**: FCP 0.6 s, LCP 1.2 s, TBT 0 ms, CLS 0. The
    Core Web Vitals are well inside budget.
 
 2. **The CI Lighthouse score (~0.76) is a measurement artifact, not a real
@@ -35,8 +35,8 @@ not fixing an already-fast site.
 
 **Parallelise static analysis.** Lint (ruff), type-check (mypy), naming, KV
 audit, complexity (radon), and duplication (jscpd) move out of the serial build
-job into a dedicated `static` job that runs concurrently. Source-only — no `ssg`
-or site build — so lint/type failures surface in ~2-3 min instead of ~18 min.
+job into a dedicated `static` job that runs concurrently. Source-only: no `ssg`
+or site build: so lint/type failures surface in ~2-3 min instead of ~18 min.
 
 **De-duplicate pre-build tests.** The build job ran `pytest` twice pre-build
 (once plain, once for the coverage gate); collapsed into one run with the
@@ -52,7 +52,7 @@ stays `warn` with this caveat recorded, rather than chasing a misleading number.
   critical path.
 - **+** Honest perf gating: enforce the metrics that matter and are measured
   accurately; don't gate on an artifact.
-- **−** The `static` job repeats Python/Node setup (~1 min) — paid in parallel,
+- **−** The `static` job repeats Python/Node setup (~1 min): paid in parallel,
   off the critical path.
 - **Follow-ups:** a representative (gzip + cache) Lighthouse server would let the
   category score be hard-gated; trimming `unused-css` (~16 KB) / `unused-js`

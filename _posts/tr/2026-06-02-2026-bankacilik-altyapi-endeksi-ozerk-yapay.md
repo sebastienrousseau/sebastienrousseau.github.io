@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Miguel Sousa tarafından birbirine kenetlenmiş sistemleri çağrıştıran editöryal bir hava kompozisyonu — 2026 Bankacılık Altyapı Endeksi'nin yönetim kurulu düzeyindeki gösterge paneli görünümü için seçilen görsel kayıt"
+banner_alt: "Miguel Sousa tarafından birbirine kenetlenmiş sistemleri çağrıştıran editöryal bir hava kompozisyonu: 2026 Bankacılık Altyapı Endeksi'nin yönetim kurulu düzeyindeki gösterge paneli görünümü için seçilen görsel kayıt"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "2026 Bankacılık Altyapı Endeksi"
 short_name: "sebastienrousseau"
-subtitle: "Bankaların altyapı hazırlığı için yıllık bir endekse ihtiyacı var: özerklik, kuantum-güvenli güvenlik, bulut dayanıklılığı, ödeme modernizasyonu ve ölçülebilir ekonomi — tek bir işletim modelinde."
+subtitle: "Bankaların altyapı hazırlığı için yıllık bir endekse ihtiyacı var: özerklik, kuantum-güvenli güvenlik, bulut dayanıklılığı, ödeme modernizasyonu ve ölçülebilir ekonomi, tek bir işletim modelinde."
 tags: "bankacılık altyapısı, ajansal yapay zekâ, kuantum kriptografi, cloud native bankacılık, toptan ödemeler, DORA, ISO 20022, tokenleştirilmiş mevduat, kuantum sonrası kriptografi, AI, platform mühendisliği, egemen bulut, sınır ötesi ödemeler, stablecoinler"
 theme-color: "0, 83, 191"
 title: "2026 Bankacılık Altyapı Endeksi: Özerk Yapay Zeka, Kuantum-Güvenli Güvenlik, Bulut-Yerel Dayanıklılık ve Toptan Ödemelerde Hazır Olma Ölçümü"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "2026'da bankacılık altyapısı, yeni bir trend listesine değil, bir endekse ihtiyaç duyduğu noktaya ulaştı. Banka hazırlığını özerk yapay zeka, kuantum-güvenli güvenlik, bulut-yerel dayanıklılık ve toptan ödemeler boyunca ölçen, Stanford AI Index esinli bir çerçeve — tek bir işletim modeli olarak ölçülmüş."
+excerpt: "2026'da bankacılık altyapısı, yeni bir trend listesine değil, bir endekse ihtiyaç duyduğu noktaya ulaştı. Banka hazırlığını özerk yapay zeka, kuantum-güvenli güvenlik, bulut-yerel dayanıklılık ve toptan ödemeler boyunca ölçen, Stanford AI Index esinli bir çerçeve: tek bir işletim modeli olarak ölçülmüş."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
-  <p class="post-lead-tldr"><strong>Bu yazı neyi ele alıyor:</strong> Banka hazırlığını, artık birlikte hareket eden 2026'nın dört altyapı alanı boyunca — özerk yapay zeka, post-kuantum kriptografi, bulut-yerel dayanıklılık ve toptan ödemeler — ölçmek için Stanford AI Index tarzı bir çerçeve; ve çerçeveyi bir işletim yetkinliğine dönüştüren yönetim kurulu düzeyindeki beş metrik.</p>
+  <p class="post-lead-tldr"><strong>Bu yazı neyi ele alıyor:</strong> Banka hazırlığını, artık birlikte hareket eden 2026'nın dört altyapı alanı boyunca (özerk yapay zeka, post-kuantum kriptografi, bulut-yerel dayanıklılık ve toptan ödemeler) ölçmek için Stanford AI Index tarzı bir çerçeve; ve çerçeveyi bir işletim yetkinliğine dönüştüren yönetim kurulu düzeyindeki beş metrik.</p>
   <p class="post-lead-takeaways"><strong>Bu yazıyı kim okumalı:</strong> Banka CTO'ları, Mühendislik Başkanları, Risk ve Dayanıklılık Direktörleri, Ödemeler Başkanları, Kriptografik Mühendislik Başkanları, teknoloji denetimine bakan yönetim kurulu üyeleri ve onları denetleyen düzenleyiciler (PRA, ECB, FCA, OCC).</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ site_software: "Static Site Generator, Rust"
 >
 ---
 
-![Tek bir işletim modeline karşı yan yana ölçülen dört hazır olma alanını — özerk yapay zeka, post-kuantum kriptografi, bulut-yerel dayanıklılık ve toptan ödemeler — gösteren 2026 Bankacılık Altyapı Endeksi'nin yönetim kurulu düzeyinde bir gösterge paneli](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Tek bir işletim modeline karşı yan yana ölçülen dört hazır olma alanını (özerk yapay zeka, post-kuantum kriptografi, bulut-yerel dayanıklılık ve toptan ödemeler) gösteren 2026 Bankacılık Altyapı Endeksi'nin yönetim kurulu düzeyinde bir gösterge paneli](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## 2026 Bu Endeksin Önem Kazandığı Yıl Neden
 
@@ -160,7 +160,7 @@ Yararlı bir yönetim kurulu skor kartı; teknoloji stratejisini bir girişim li
 2. **Kuantum Açığı Olan Varlık Maruziyeti:** NIST öncesi (FIPS 203/204/205 dışı) algoritmalar üzerinde çalışan kritik kriptografik anahtarların toplam sayısı.
 3. **Kritik İşlev Bulut Yoğunlaşması:** Düzenleyicilerce tanımlanan "kritik işlevlerin" tek bir dış bulut hizmet sağlayıcısı (CSP) tarafından barındırılan yüzdesi.
 4. **Yapılandırılmış Ödeme Verisi Hazırlığı:** Takasa girmeden önce katı ISO 20022 şemalarına karşı başarıyla doğrulanan giden toptan ödemelerin yüzdesi.
-5. **Ölçülebilir Ekonomik Değer:** İşlem başına birim maliyet — hesaplama, uyum ve istisna yönetimi dahil.
+5. **Ölçülebilir Ekonomik Değer:** İşlem başına birim maliyet, hesaplama, uyum ve istisna yönetimi dahil.
 
 Bu sayılar teknik ayrıntı değildir. Yönetim kurulu üyelerine teknoloji stratejisinin operasyonel bir yetkinliğe dönüşüp dönüşmediğini ya da kopuk girişimlerden oluşan bir portföy olarak kalıp kalmadığını söylerler.
 
@@ -202,7 +202,7 @@ Kritik iş akışlarıyla başlayın: kurumsal ödemeler, hazine, dolandırıcı
 
 **Endeks ne sıklıkla güncellenmeli?**
 
-Stratejik karşılaştırma için yıllık; hızla değişen metrikler için — özellikle yapay zeka dağıtımı, bulut yoğunlaşması ve ödeme verisi hazırlığı — üç ayda bir iç güncellemelerle.
+Stratejik karşılaştırma için yıllık; hızla değişen metrikler için (özellikle yapay zeka dağıtımı, bulut yoğunlaşması ve ödeme verisi hazırlığı) üç ayda bir iç güncellemelerle.
 
 ## Kaynaklar
 

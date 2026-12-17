@@ -1,6 +1,6 @@
 ---
 title: "Die Technologie hinter Blockchain verstehen"
-subtitle: "Eine Kryptowährung auf Ethereum aufbauen — Schritt für Schritt"
+subtitle: "Eine Kryptowährung auf Ethereum aufbauen: Schritt für Schritt"
 description: "Eine Kryptowährung auf der Ethereum-Blockchain entwickeln: ein umfassender Leitfaden zur Blockchain-Entwicklung, Tokenisierung und Implementierung einer Kryptowährung."
 date: "January 9, 2018"
 language: "de"
@@ -38,13 +38,13 @@ Um Ihre Kryptowährung zum Leben zu erwecken, müssen Sie Smart Contracts progra
 
 Einige zentrale Eigenschaften, die Smart Contracts ideal für Kryptowährungen machen, sind:
 
-- **Selbstausführend** — sie laufen ohne Beteiligung Dritter automatisch ab, sobald sie ausgelöst werden.
-- **Unveränderlichkeit** — einmal bereitgestellt, kann der Code nicht mehr geändert werden. Dies sorgt für Sicherheit.
-- **Autonomie** — es ist keine zentrale Instanz nötig, um Smart Contracts zu verwalten.
-- **Transparenz** — jeder kann die Logik eines Smart Contracts einsehen.
-- **Automatisierung** — Aktionen wie Mittelübertragungen lassen sich über den Vertragscode automatisieren.
-- **Sicherheit** — Mittel in einem Contract sind gesichert, bis die Freigabebedingungen erfüllt sind.
-- **Effizienz** — Smart Contracts schalten Intermediäre aus und machen Prozesse schneller und günstiger.
+- **Selbstausführend**: sie laufen ohne Beteiligung Dritter automatisch ab, sobald sie ausgelöst werden.
+- **Unveränderlichkeit**: einmal bereitgestellt, kann der Code nicht mehr geändert werden. Dies sorgt für Sicherheit.
+- **Autonomie**: es ist keine zentrale Instanz nötig, um Smart Contracts zu verwalten.
+- **Transparenz**: jeder kann die Logik eines Smart Contracts einsehen.
+- **Automatisierung**: Aktionen wie Mittelübertragungen lassen sich über den Vertragscode automatisieren.
+- **Sicherheit**: Mittel in einem Contract sind gesichert, bis die Freigabebedingungen erfüllt sind.
+- **Effizienz**: Smart Contracts schalten Intermediäre aus und machen Prozesse schneller und günstiger.
 
 Beispielcode für einen Contract in Solidity.
 
@@ -90,7 +90,7 @@ Folgen Sie diesen Schritten, um loszulegen:
 
 #### Go-Ethereum (Geth) herunterladen
 
-Beginnen Sie mit dem Download von [Go-Ethereum][00], auch als Geth bekannt — einem in Go geschriebenen Ethereum-Client. Geth ist der Command-Line-Interface-(CLI-)Ethereum-Client, der auf Windows-, Mac- und Linux-Plattformen läuft. Es handelt sich um ein vielseitiges Werkzeug, mit dem Sie minen, Smart Contracts erstellen und mit ihnen im Ethereum-Netzwerk interagieren können. Sie können Geth hier herunterladen.
+Beginnen Sie mit dem Download von [Go-Ethereum][00], auch als Geth bekannt: einem in Go geschriebenen Ethereum-Client. Geth ist der Command-Line-Interface-(CLI-)Ethereum-Client, der auf Windows-, Mac- und Linux-Plattformen läuft. Es handelt sich um ein vielseitiges Werkzeug, mit dem Sie minen, Smart Contracts erstellen und mit ihnen im Ethereum-Netzwerk interagieren können. Sie können Geth hier herunterladen.
 
 #### Ethereum installieren
 
@@ -128,7 +128,7 @@ Sie erwerben wertvolle Fähigkeiten, um Ihre Karriere in der Blockchain-Programm
 
 ## Fazit
 
-Im Bereich der Blockchain-Technologie wird Verständnis am besten durch praktische Umsetzung erreicht. Eine Kryptowährung auf der Ethereum-Plattform zu bauen, bietet eine einzigartige Gelegenheit, aus erster Hand Erfahrung mit den Möglichkeiten und Grenzen der Technologie zu sammeln. Dieser Leitfaden gibt Ihnen das Wissen und die Fähigkeiten an die Hand, um diese spannende Reise zu beginnen — und fördert Innovation und Entdeckergeist in der sich stetig weiterentwickelnden Welt der Blockchain- und Kryptowährungsentwicklung.
+Im Bereich der Blockchain-Technologie wird Verständnis am besten durch praktische Umsetzung erreicht. Eine Kryptowährung auf der Ethereum-Plattform zu bauen, bietet eine einzigartige Gelegenheit, aus erster Hand Erfahrung mit den Möglichkeiten und Grenzen der Technologie zu sammeln. Dieser Leitfaden gibt Ihnen das Wissen und die Fähigkeiten an die Hand, um diese spannende Reise zu beginnen: und fördert Innovation und Entdeckergeist in der sich stetig weiterentwickelnden Welt der Blockchain- und Kryptowährungsentwicklung.
 
 [00]: https://geth.ethereum.org/downloads/
 [01]: https://geth.ethereum.org/docs/getting-started/installing-geth

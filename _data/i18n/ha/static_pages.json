@@ -1,80 +1,80 @@
 {
   "suite": {
-    "title": "Kunshin manhajar AI na kamfani don banki da biyan kudi — Sebastien Rousseau",
+    "title": "Kunshin manhajar AI na kamfani don banki da biyan kudi · Sebastien Rousseau",
     "subtitle": "Kunshin manhajar AI na kamfani don banki da biyan kudi daga Sebastien Rousseau.",
     "description": "Kunshin manhajar AI na kamfani don banki da biyan kudi daga Sebastien Rousseau. Bincika ISO 20022 MCP Suite: ingantattun kayan aiki don wakilan AI a kan kayan aikinku.",
     "keywords": "manhajar banki ta AI, kunshin manhajar biyan kudi, ISO 20022 MCP, uwar garken MCP, wakilan AI na banki"
   },
   "research": {
-    "title": "Binciken ISO 20022, farar takardu da nazarin fasaha — Sebastien Rousseau",
+    "title": "Binciken ISO 20022, farar takardu da nazarin fasaha · Sebastien Rousseau",
     "subtitle": "Binciken ISO 20022, farar takardu da nazarin fasaha kan AI a banki, tsarin biyan kudi da kariyar sirri bayan kwamfutar quantum, daga Sebastien Rousseau.",
     "description": "Binciken ISO 20022, farar takardu da nazarin fasaha kan AI a banki, tsarin biyan kudi da kariyar sirri bayan kwamfutar quantum, daga Sebastien Rousseau.",
     "keywords": "binciken ISO 20022, farar takardu, nazarin fasaha, binciken AI na banki, kariyar sirri bayan quantum"
   },
   "library": {
-    "title": "Dakin karatu na masu haɓakawa: batutuwan banki, buɗaɗɗen tushe da jerin waƙoƙi — Sebastien Rousseau",
+    "title": "Dakin karatu na masu haɓakawa: batutuwan banki, buɗaɗɗen tushe da jerin waƙoƙi · Sebastien Rousseau",
     "subtitle": "Dakin karatu na masu haɓakawa na Sebastien Rousseau: zaɓaɓɓun batutuwan banki, ayyukan buɗaɗɗen tushe da jerin bidiyo kan AI na banki, biyan kuɗi na ISO 20022 da tsaron bayan-quantum.",
     "description": "Dakin karatu na masu haɓakawa na Sebastien Rousseau: zaɓaɓɓun batutuwan banki, ayyukan buɗaɗɗen tushe da jerin bidiyo kan AI na banki, biyan kuɗi na ISO 20022 da tsaron bayan-quantum.",
     "keywords": "dakin karatu na masu haɓakawa, batutuwan banki, jerin waƙoƙi, buɗaɗɗen tushe, ISO 20022"
   },
-  "_comment": "Hausa (ha) static-page metadata — DRAFT pending native review.",
+  "_comment": "Hausa (ha) static-page metadata: DRAFT pending native review.",
   "404": {
-    "title": "404 — Sebastien Rousseau",
+    "title": "404 · Sebastien Rousseau",
     "subtitle": "Ba a sami shafin ba.",
     "description": "Ba a iya samun shafin da aka nema ba.",
     "keywords": "404, ba a samu ba",
     "_draft": true
   },
   "about": {
-    "title": "Game da mu — Sebastien Rousseau",
+    "title": "Game da mu · Sebastien Rousseau",
     "subtitle": "Tsara makomar banki da ayyukan kuɗi ta hanyar haɗa AI, kiriftografi bayan kwantum da fasahar blockchain bisa dabara.",
     "description": "Sebastien Rousseau, babban shugaba a biyan kuɗi da ayyukan kuɗi: AI mai amfani, ƙaura zuwa ISO 20022, kiriftografi bayan kwantum da sauyin tsarin biyan kuɗi na manyan ma'amaloli.",
     "keywords": "Sebastien Rousseau, tarihin rayuwa, banki, biyan kuɗi, AI, ISO 20022, kiriftografi bayan kwantum, HSBC, PayPal, Barclays",
     "_draft": true
   },
   "accessibility": {
-    "title": "Samun dama — Sebastien Rousseau",
+    "title": "Samun dama · Sebastien Rousseau",
     "subtitle": "Mun himmatu ga samun dama ta dijital ga masu naƙasa.",
     "description": "Sanarwar samun dama: bin ka'idar WCAG 2.2 AA, ka'idojin haɗa kowa, ra'ayoyi da bayanan tuntuɓa don rahoton matsaloli.",
     "keywords": "samun dama, WCAG, bin ka'ida, haɗa kowa ta dijital, bincike",
     "_draft": true
   },
   "contact": {
-    "title": "Tuntube mu — Sebastien Rousseau",
+    "title": "Tuntube mu · Sebastien Rousseau",
     "subtitle": "Kana da tambaya ko kana buƙatar shawara? Tuntube mu.",
     "description": "Tuntuɓi Sebastien Rousseau don shawarwari kan sauyin biyan kuɗi, ƙaura zuwa ISO 20022 ko dabarun bayan kwantum.",
     "keywords": "tuntuɓa, shawarwari, biyan kuɗi, ISO 20022, kiriftografi bayan kwantum",
     "_draft": true
   },
   "made-with-static-site-generator": {
-    "title": "An yi da Static Site Generator — Sebastien Rousseau",
+    "title": "An yi da Static Site Generator · Sebastien Rousseau",
     "subtitle": "Gano Static Site Generator na sabon zamani.",
     "description": "An ƙirƙiri wannan gidan yanar gizon da Static Site Generator, injin gina shafukan tsaye mai sauri wanda aka gina da Rust.",
     "keywords": "Static Site Generator, injin gina shafukan tsaye, Rust, saurin aiki",
     "_draft": true
   },
   "offline": {
-    "title": "Babu haɗi — Sebastien Rousseau",
+    "title": "Babu haɗi · Sebastien Rousseau",
     "subtitle": "Duba haɗin yanar gizonka ka sake gwadawa.",
     "description": "Ba ka haɗe da yanar gizo ba. Da fatan za ka sake haɗawa don samun abun ciki.",
     "keywords": "babu haɗi, PWA",
     "_draft": true
   },
   "papers": {
-    "title": "Takardun bincike — Sebastien Rousseau",
+    "title": "Takardun bincike · Sebastien Rousseau",
     "subtitle": "Farar takardu na masana'antu da bincike mai amfani ga manyan shugabanni na fannin biyan kuɗi da tsaro.",
     "description": "Labarai, rahotanni da wallafe-wallafen Sebastien Rousseau kan AI, biyan kuɗi na ISO 20022 da kiriftografi bayan kwantum.",
     "keywords": "takardun bincike, wallafe-wallafe, rahotanni, bincike, ISO 20022, AI, kiriftografi bayan kwantum",
     "_draft": true
   },
   "playlists": {
-    "title": "Jerin waƙoƙi 39 domin mai da hankali da aiki mai zurfi — Sebastien Rousseau",
-    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house da bugun Yammacin Afirka — waƙoƙi sama da 1,700 a cikin jerin waƙoƙi 39, kyauta a Spotify da Apple Music.",
+    "title": "Jerin waƙoƙi 39 domin mai da hankali da aiki mai zurfi · Sebastien Rousseau",
+    "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house da bugun Yammacin Afirka: waƙoƙi sama da 1,700 a cikin jerin waƙoƙi 39, kyauta a Spotify da Apple Music.",
     "description": "Jerin waƙoƙi 39 da aka gina da hannu domin mai da hankali da aiki mai zurfi: neo soul, nu jazz, boom bap, French touch, deep house, lo-fi da afrobeat. Waƙoƙi sama da 1,700, kyauta a Spotify da Apple Music.",
     "keywords": "jerin waƙoƙin mai da hankali, kiɗan aiki mai zurfi, jerin waƙoƙin aiki, jerin waƙoƙin karatu, jerin neo soul, jerin nu jazz, jerin jazz funk, jerin boom bap, jerin jazz rap, jerin French touch, jerin deep house, lo-fi domin karatu, jerin afrobeat, jerin disco house, jerin downtempo, jerin trip-hop, jerin waƙoƙin Spotify, jerin waƙoƙin Apple Music, zaɓaɓɓun jerin waƙoƙi, kiɗa domin rubuta lamba"
   },
   "privacy": {
-    "title": "Manufar sirri — Sebastien Rousseau",
+    "title": "Manufar sirri · Sebastien Rousseau",
     "subtitle": "Sirrinka yana da muhimmanci.",
     "description": "Irin bayanan mutum da wannan shafi ke sarrafawa, dalili, wanda ke sarrafa su a madadinmu, tsawon lokacin da ake adana su, da haƙƙoƙinku ƙarƙashin UK GDPR, ciki har da shigar da ƙara ga ICO.",
     "keywords": "sanarwar sirri, UK GDPR, PECR, fom ɗin tuntuɓa, Formspree, reCAPTCHA, ƙididdiga marasa suna, cookies, ma'ajiyar gida, haƙƙoƙin bayanai, Information Commissioner's Office",
@@ -88,28 +88,28 @@
     "_draft": true
   },
   "tags": {
-    "title": "Tags — Sebastien Rousseau",
+    "title": "Tags · Sebastien Rousseau",
     "subtitle": "Bincika gidan yanar gizon bisa batu: AI, biyan kuɗi, kiriftografi bayan kwantum, buɗaɗɗen tushe.",
     "description": "Bincika labarai bisa tag: AI, ISO 20022, blockchain, kiriftografi bayan kwantum da sauransu.",
     "keywords": "tags, bincika bisa batu",
     "_draft": true
   },
   "terms": {
-    "title": "Sharuɗɗan amfani — Sebastien Rousseau",
+    "title": "Sharuɗɗan amfani · Sebastien Rousseau",
     "subtitle": "Sharuɗɗan amfani na gaba ɗaya na gidan yanar gizon.",
     "description": "Sharuɗɗan amfani na gaba ɗaya na sebastienrousseau.com: lasisin abun ciki, ƙuntatawa, alamun kasuwanci da hurumin shari'a.",
     "keywords": "sharuɗɗa, sanarwar shari'a, lasisi, haƙƙin mallaka",
     "_draft": true
   },
   "thanks": {
-    "title": "Godiya — Sebastien Rousseau",
+    "title": "Godiya · Sebastien Rousseau",
     "subtitle": "Mun gode da tuntuɓarka!",
     "description": "Mun gode da saƙonka. Zan amsa nan ba da daɗewa ba.",
     "keywords": "godiya",
     "_draft": true
   },
   "topics": {
-    "title": "Batutuwa — Sebastien Rousseau",
+    "title": "Batutuwa · Sebastien Rousseau",
     "subtitle": "Labarai kan AI, kiriftografi bayan kwantum, ISO 20022 da makomar biyan kuɗi.",
     "description": "Bincika nazarce-nazarce bisa jigo: AI mai amfani, biyan kuɗi na ISO 20022, kiriftografi bayan kwantum da sauyin biyan kuɗi na manyan ma'amaloli.",
     "keywords": "batutuwa, jigogi, AI, biyan kuɗi, ISO 20022, kiriftografi bayan kwantum",

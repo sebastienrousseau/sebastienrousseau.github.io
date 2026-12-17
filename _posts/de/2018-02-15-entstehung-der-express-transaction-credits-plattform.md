@@ -61,4 +61,4 @@ Durch den Einsatz des ERC223-Standards und das Angebot beispielloser Geschwindig
 
 Mit zunehmender Dynamik und Verbreitung der Plattform verspricht ihre Wirkung auf die Finanzlandschaft revolutionär zu werden: Grenzen werden überwunden und der Zugang zu wirtschaftlichen Chancen demokratisiert.
 
-Ob technikbegeistert, in der Finanzbranche tätig oder einfach neugierig auf die Zukunft der Finanzen — EXTC ist eine Plattform, die zur Erkundung und Mitwirkung einlädt.
+Ob technikbegeistert, in der Finanzbranche tätig oder einfach neugierig auf die Zukunft der Finanzen: EXTC ist eine Plattform, die zur Erkundung und Mitwirkung einlädt.

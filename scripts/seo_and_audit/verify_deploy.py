@@ -6,7 +6,7 @@
 
 Every gate in this repo runs against ``public/`` on a runner. Nothing checked
 the origin afterwards, so a defect introduced between "the build wrote the
-file" and "a browser can fetch it" was invisible — and one was, for months:
+file" and "a browser can fetch it" was invisible: and one was, for months:
 
 ``actions/upload-pages-artifact`` tars the directory with ``--exclude=.[^/]*``
 unless told otherwise, which silently dropped ``public/.well-known/`` from
@@ -19,7 +19,7 @@ This checks the classes of defect that only exist at the origin:
 
   * every path robots.txt and llms.txt advertise resolves (a site must not
     point crawlers at 404s);
-  * the home page carries a hand-authored ``<meta name="description">`` —
+  * the home page carries a hand-authored ``<meta name="description">``:
     it shipped without one, so Google composed its own snippet for every
     branded query, and the og:description was a scrape of the nav that ended
     mid-sentence on a comma;
@@ -47,7 +47,7 @@ TIMEOUT = 30
 
 # A post-deploy probe races the CDN. GitHub Pages answers 200 with the
 # PREVIOUS build for a short window after a deploy, so a single fetch can
-# assert against content that is already superseded — which is exactly how
+# assert against content that is already superseded: which is exactly how
 # this gate once reported `home page has no <meta name="description">` while
 # the live page carried a perfectly good one.
 #
@@ -69,8 +69,8 @@ REQUIRED_PATHS = (
 
 # The index and scorecard articles publish Dataset JSON-LD whose
 # distribution.contentUrl points at these files. A Dataset advertising a URL
-# that 404s is worse than publishing no Dataset at all — it is a broken
-# promise to the exact consumers the markup is for — and it is the same
+# that 404s is worse than publishing no Dataset at all: it is a broken
+# promise to the exact consumers the markup is for: and it is the same
 # present-in-the-build-missing-in-production failure this script was written
 # for. Derived from the manifest, so adding a dataset extends the check
 # without anyone remembering to.
@@ -230,7 +230,7 @@ def main(argv: list[str] | None = None) -> int:
             print(
                 f"verify_deploy: {len(problems)} problem(s) on attempt "
                 f"{attempt}/{attempts}; the origin may still be serving the "
-                f"previous build — retrying in {args.retry_delay}s",
+                f"previous build: retrying in {args.retry_delay}s",
                 file=sys.stderr,
             )
             time.sleep(args.retry_delay)
@@ -243,7 +243,7 @@ def main(argv: list[str] | None = None) -> int:
         for p in problems:
             print(f"  ::error::{p}", file=sys.stderr)
         return 1
-    print(f"verify_deploy: OK — {len(paths)} advertised paths resolve against {base}")
+    print(f"verify_deploy: OK, {len(paths)} advertised paths resolve against {base}")
     return 0
 
 

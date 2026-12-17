@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Redakcyjna kompozycja z lotu ptaka autorstwa Miguel Sousaego sugerująca splatające się systemy — rejestr wizualny dobrany do widoku tablicy zarządczej Indeksu Infrastruktury Bankowej 2026"
+banner_alt: "Redakcyjna kompozycja z lotu ptaka autorstwa Miguel Sousaego sugerująca splatające się systemy: rejestr wizualny dobrany do widoku tablicy zarządczej Indeksu Infrastruktury Bankowej 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 2, 2026"
-description: "Indeks Infrastruktury Bankowej 2026 inspirowany Stanford AI Index — pomiar gotowości w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i hurtowych płatności globalnych."
+description: "Indeks Infrastruktury Bankowej 2026 inspirowany Stanford AI Index: pomiar gotowości w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i hurtowych płatności globalnych."
 format-detection: "telephone=no"
 hreflang: "pl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-02-banking-infrastructure-inde
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Indeks Infrastruktury Bankowej 2026 inspirowany Stanford AI Index — pomiar gotowości w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i hurtowych płatności globalnych."
+item_description: "Indeks Infrastruktury Bankowej 2026 inspirowany Stanford AI Index: pomiar gotowości w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i hurtowych płatności globalnych."
 item_guid: "https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026/rss.xml"
 item_pub_date: "Tue, 02 Jun 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Indeks Infrastruktury Bankowej 2026 inspirowany Stanford AI Index — pomiar gotowości w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i hurtowych płatności globalnych."
+twitter_description: "Indeks Infrastruktury Bankowej 2026 inspirowany Stanford AI Index: pomiar gotowości w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i hurtowych płatności globalnych."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Infrastruktura bankowa w 2026 osiągnęła punkt, w którym potrzebuje indeksu, a nie kolejnej listy trendów. Ramy inspirowane Stanford AI Index do pomiaru gotowości banku w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i płatności hurtowych — mierzonych jako jeden model operacyjny."
+excerpt: "Infrastruktura bankowa w 2026 osiągnęła punkt, w którym potrzebuje indeksu, a nie kolejnej listy trendów. Ramy inspirowane Stanford AI Index do pomiaru gotowości banku w obszarach agentowego AI, bezpieczeństwa kwantowo-odpornego, odporności cloud-native i płatności hurtowych: mierzonych jako jeden model operacyjny."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-  <p class="post-lead-tldr"><strong>O czym jest ten artykuł:</strong> ramy w stylu Stanford AI Index do pomiaru gotowości banku w czterech obszarach infrastrukturalnych 2026, które dziś poruszają się razem — agentowe AI, kryptografia postkwantowa, odporność cloud-native i płatności hurtowe — wraz z pięcioma metrykami na poziomie zarządu, które przekształcają te ramy w zdolność operacyjną.</p>
+  <p class="post-lead-tldr"><strong>O czym jest ten artykuł:</strong> ramy w stylu Stanford AI Index do pomiaru gotowości banku w czterech obszarach infrastrukturalnych 2026, które dziś poruszają się razem (agentowe AI, kryptografia postkwantowa, odporność cloud-native i płatności hurtowe) wraz z pięcioma metrykami na poziomie zarządu, które przekształcają te ramy w zdolność operacyjną.</p>
   <p class="post-lead-takeaways"><strong>Dla kogo jest ten tekst:</strong> CTO banków, szefowie inżynierii, dyrektorzy ryzyka i odporności (CRO), szefowie płatności, szefowie inżynierii kryptograficznej, członkowie zarządów nadzorujący technologię oraz regulatorzy (PRA, EBC, FCA, OCC), którzy ich nadzorują.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Infrastruktura bankowa w 2026 osiągnęła punkt, w którym potrzebuje indeksu, 
 >
 ---
 
-![Tablica zarządcza Indeksu Infrastruktury Bankowej 2026 przedstawiająca cztery obszary gotowości — agentowe AI, kryptografia postkwantowa, odporność cloud-native i płatności hurtowe — mierzone obok siebie w jednym modelu operacyjnym](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Tablica zarządcza Indeksu Infrastruktury Bankowej 2026 przedstawiająca cztery obszary gotowości (agentowe AI, kryptografia postkwantowa, odporność cloud-native i płatności hurtowe) mierzone obok siebie w jednym modelu operacyjnym](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Dlaczego 2026 to rok, w którym ten indeks ma znaczenie
 
@@ -133,7 +133,7 @@ Praktyczne pytanie dla banku nie brzmi, czy każdy z tych obszarów jest ważny.
 | **OSWorld osiągnął 66,3% sukcesu** (benchmark dla agentów AI wykonujących realne zadania komputerowe) | Agenci stają się operacyjnie użyteczni, ale wciąż na tyle zawodni, że wymagają kontroli | [Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Rozdział o wydajności technicznej") |
 | **52% adopcji agentowego AI w usługach finansowych** | Agentowe AI nie jest już eksperymentem w sektorze | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Raport Global AI in Financial Services 2026") |
 | **FIPS 203, 204 i 205 są finalne** | Banki mają konkretne standardy PQC do wpisania w plany migracji | [NIST ⧉](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Pierwsze trzy sfinalizowane standardy szyfrowania postkwantowego") |
-| **Listopad 2026 usuwa adresy nieustrukturyzowane** | Jakość danych płatniczych staje się natychmiastowym terminem operacyjnym | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022 listopad 2026 — adresy ustrukturyzowane") |
+| **Listopad 2026 usuwa adresy nieustrukturyzowane** | Jakość danych płatniczych staje się natychmiastowym terminem operacyjnym | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022 listopad 2026: adresy ustrukturyzowane") |
 | **Project Agorá wchodzi w fazę prototypową** | Tokenizowane depozyty i hurtowy pieniądz banku centralnego stają się pytaniami projektowania infrastruktury | [BIS ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") |
 
 ## Model gotowości w czterech obszarach
@@ -144,7 +144,7 @@ Indeks powinien oceniać banki w czterech obszarach. Agentowe AI mierzy, czy sys
 
 Odporność cloud-native to obszar, który zamienia abstrakcyjny obowiązek DORA w dowód operacyjny: przenośność między dostawcami, obserwowalność każdej funkcji krytycznej, artefakty z testów wyjścia, które dowodzą, że bank faktycznie potrafi się przenieść, oraz kontrole koncentracji wytrzymujące awarię pojedynczego dostawcy bez kaskadowania w płatności, skarb czy kanały klienckie.
 
-[Insert Interactive Component: Cloud Native Resilience Simulator — demonstracja kaskadowych awarii i mechanizmów wyłączników]
+[Insert Interactive Component: Cloud Native Resilience Simulator, demonstracja kaskadowych awarii i mechanizmów wyłączników]
 
 > **Kluczowy wniosek:** odporność nie sprowadza się już do unikania przestojów; chodzi o udowodnienie regulatorom (na gruncie DORA), że awaria jest opanowana, a odzyskanie przewidywalne.
 
@@ -210,7 +210,7 @@ Raz w roku dla porównania strategicznego, z kwartalnymi odświeżeniami wewnęt
 - Stanford HAI, (2026). [Rozdział o wydajności technicznej ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Rozdział o wydajności technicznej").
 - Cambridge Centre for Alternative Finance, (2026). [Raport Global AI in Financial Services 2026 ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "Raport Global AI in Financial Services 2026").
 - NIST, (2026). [Pierwsze trzy sfinalizowane standardy szyfrowania postkwantowego ⧉](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Pierwsze trzy sfinalizowane standardy szyfrowania postkwantowego").
-- SWIFT, (2026). [Kamień milowy ISO 20022 listopad 2026 — adresy ustrukturyzowane ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022 listopad 2026 — adresy ustrukturyzowane").
+- SWIFT, (2026). [Kamień milowy ISO 20022 listopad 2026: adresy ustrukturyzowane ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "Kamień milowy ISO 20022 listopad 2026: adresy ustrukturyzowane").
 - BIS Innovation Hub, (2026). [Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá").
 - ECB Banking Supervision, (2026). [Priorytety nadzorcze 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Priorytety nadzorcze 2026–28").
 - European Banking Authority, (2026). [Rozporządzenie o cyfrowej odporności operacyjnej (DORA) ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "Rozporządzenie o cyfrowej odporności operacyjnej").

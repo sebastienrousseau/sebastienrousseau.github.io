@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Üretimde Verification of Payee: Yakın Eşleşmelerin, Toplu Dosyaların ve Fiyatlanmamış Sorumluluğun Dokuz Ayı
 
-**Alacaklı doğrulaması, bir yükümlülük hâline geldiği gün ürün olmaktan çıktı.** 9 Ekim 2025'ten bu yana euro bölgesindeki her üye devlette faaliyet gösteren her ödeme hizmeti sağlayıcısı, Regulation (EU) 2024/886 uyarınca kredi transferlerinde Verification of Payee hizmetini ücretsiz sunmak zorunda. Kontrolün kendisi zor değil: bir ismi hesapta kayıtlı isimle karşılaştır ve yanıtla. Zor çıkan, etrafındaki her şey oldu — beş saniyelik yanıt bütçesi, ne evet ne hayır olan bir orta yanıt, kontrol edilebilmek için parçalanması gereken kurumsal dosyalar ve hem yönetmeliğin hem şema kural kitabının çizmekten kaçındığı bir sorumluluk sınırı.
+**Alacaklı doğrulaması, bir yükümlülük hâline geldiği gün ürün olmaktan çıktı.** 9 Ekim 2025'ten bu yana euro bölgesindeki her üye devlette faaliyet gösteren her ödeme hizmeti sağlayıcısı, Regulation (EU) 2024/886 uyarınca kredi transferlerinde Verification of Payee hizmetini ücretsiz sunmak zorunda. Kontrolün kendisi zor değil: bir ismi hesapta kayıtlı isimle karşılaştır ve yanıtla. Zor çıkan, etrafındaki her şey oldu: beş saniyelik yanıt bütçesi, ne evet ne hayır olan bir orta yanıt, kontrol edilebilmek için parçalanması gereken kurumsal dosyalar ve hem yönetmeliğin hem şema kural kitabının çizmekten kaçındığı bir sorumluluk sınırı.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Makale özeti">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Bu bir özellik değil, altyapıdır.</strong> Regulation (EU) 2024/886'nın Article 5c hükmü hizmetin ücretsiz olmasını şart koşar ve kapsamdaki tüm SEPA kredi transferleri için geçerlidir, yalnızca anlık olanlar için değil. Satılacak bir premium katman yok.</li>
   <li><strong>Zor olan, orta yanıt.</strong> Eşleşme ve Eşleşme Yok operasyonel olarak basittir. "Yakın eşleşme" ödeyene bir muhakeme yükler ve o tek ekranın tasarımı, kontrolün işleyip işlemeyeceğini belirler.</li>
-  <li><strong>Toplu dosyalar modeli kırdı.</strong> Kurumsal bir dosya tek bir ödeme değildir. Her biri şemanın beş saniyelik tavanı içinde yanıtlanacak tekil taleplere parçalanmalıdır; yönetmelik bu yüzden tüketici olmayanlara hizmetten çıkma hakkı tanıyor — ve bu hak artık asıl kontrol noktası.</li>
+  <li><strong>Toplu dosyalar modeli kırdı.</strong> Kurumsal bir dosya tek bir ödeme değildir. Her biri şemanın beş saniyelik tavanı içinde yanıtlanacak tekil taleplere parçalanmalıdır; yönetmelik bu yüzden tüketici olmayanlara hizmetten çıkma hakkı tanıyor: ve bu hak artık asıl kontrol noktası.</li>
   <li><strong>Sorumluluk yeniden fiyatlanmadan yer değiştirdi.</strong> Kural kitabı yanıtları tanımlar, sonuçları değil. Uyaran banka ile devam eden ödeyen, bugün ne sözleşmenin ne yönetmeliğin net biçimde belirlediği bir sınır üzerinde tartışıyor.</li>
 </ul>
 <p class="post-lead-related"><strong>İlgili okumalar:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Bankacılıkta Ajan Tabanlı Ödemeler: Onay, Sorumluluk ve Yeni Ödeme Deneyimi</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">2026'da Çok Raylı Banka</a>.</p>
@@ -118,26 +118,26 @@ Hizmet **ödeyen için ücretsizdir**. Article 5c, premium bir doğrulama katman
 
 Hizmet **anlık ödemelerle sınırlı değildir**. Düzenleme Instant Payments Regulation içinde geldi, ancak doğrulama yükümlülüğü kapsamdaki kredi transferlerine genel olarak, standart SEPA kredi transferleri dâhil, bağlanıyor. Programını yalnızca SCT Inst ile sınırlayan kurumlar, planladıklarından belirgin biçimde daha büyük bir entegrasyon yüzeyiyle karşılaştı.
 
-Hizmet **zaman kutuludur**. European Payments Council şeması, talep eden PSP'nin yanıt alması için beş saniyelik bir tavan koyuyor; normal işleyişte hedef bunun epey altında. Bu rakam, bankanın kendi içinde pazarlık ettiği bir hizmet seviyesi hedefi değil. Bir şema şartıdır ve yukarı akıştaki her şey — ödeme başlatma deneyimi, kanal zaman aşımları, yeniden deneme politikası, dosya işleme — bunun içine sığmak zorunda.
+Hizmet **zaman kutuludur**. European Payments Council şeması, talep eden PSP'nin yanıt alması için beş saniyelik bir tavan koyuyor; normal işleyişte hedef bunun epey altında. Bu rakam, bankanın kendi içinde pazarlık ettiği bir hizmet seviyesi hedefi değil. Bir şema şartıdır ve yukarı akıştaki her şey (ödeme başlatma deneyimi, kanal zaman aşımları, yeniden deneme politikası, dosya işleme) bunun içine sığmak zorunda.
 
 Sonuç yapısaldır. Doğrulama, sabit gecikme bütçesi ve gelir kalemi olmayan ortak bir altyapı hâline geldi. Ödeme hesabı işletmenin maliyetidir.
 
 ## Şema Gerçekte Ne İstiyor
 
-EPC şeması mesaj alışverişini ve daha önemlisi yanıtın söz dağarcığını tanımlıyor. Talep eden PSP sorar; yanıt veren PSP — IBAN'ın arkasındaki hesabı tutan taraf — hesap sahibinin tam ismi yerine bir sınıflandırma ile karşılık verir.
+EPC şeması mesaj alışverişini ve daha önemlisi yanıtın söz dağarcığını tanımlıyor. Talep eden PSP sorar; yanıt veren PSP, IBAN'ın arkasındaki hesabı tutan taraf, hesap sahibinin tam ismi yerine bir sınıflandırma ile karşılık verir.
 
 ### Tablo 1: Yanıt türleri ve her birinin doğurduğu yükümlülük
 
 | Yanıt | Anlamı | Ödeyenin gördüğü | PSP'nin kanıtlayabilmesi gereken |
 | ---- | ---- | ---- | ---- |
 | **Eşleşme** | Verilen isim hesapta kayıtlı isme karşılık geliyor | Sürtünmesiz devam | Kontrolün yapıldığı ve yanıtın kayda geçtiği |
-| **Yakın eşleşme** | İsimler birbirine yakın ama birebir değil — kısaltma, ticari unvan, yer değiştirmiş öğeler | Bir uyarı ve şemanın tasarımında hesapta fiilen kayıtlı isim, böylece ödeyen karar verebilir | Gösterilen tam metin, zaman damgası ve ödeyenin sonraki tercihi |
+| **Yakın eşleşme** | İsimler birbirine yakın ama birebir değil: kısaltma, ticari unvan, yer değiştirmiş öğeler | Bir uyarı ve şemanın tasarımında hesapta fiilen kayıtlı isim, böylece ödeyen karar verebilir | Gösterilen tam metin, zaman damgası ve ödeyenin sonraki tercihi |
 | **Eşleşme yok** | İsim hesaba karşılık gelmiyor | Yetkilendirme öncesi açık bir uyarı | Uyarının içeriği ve varsa uyarıyı yok sayma işlemi |
 | **Doğrulama mümkün değil** | Süre içinde yanıt yok ya da yanıt veren taraf talebi karşılayamıyor | Kontrolün tamamlanamadığına dair nötr bir bildirim | Neden başarısız olduğu ve ödeyene bildirildiği |
 
-Çoğu programın eksik tasarladığı satır dördüncüsü. Zaman aşımı, yutulacak bir iç hata değildir. Zorunlu bildirimi olan bir şema sonucudur ve gerçekleşecektir — yanıt veren PSP olaylarında, RVM bozulmalarında ya da tavana yakın sıradan ağ değişkenliğinde.
+Çoğu programın eksik tasarladığı satır dördüncüsü. Zaman aşımı, yutulacak bir iç hata değildir. Zorunlu bildirimi olan bir şema sonucudur ve gerçekleşecektir: yanıt veren PSP olaylarında, RVM bozulmalarında ya da tavana yakın sıradan ağ değişkenliğinde.
 
-Birlikte çalışabilirlik **Routing and/or Verification Mechanisms** ile sağlanıyor. Bir PSP, SEPA'daki her kuruma ikili erişilebilirlik kurmak yerine karşı taraflara bir RVM üzerinden bağlanabilir ve RVM'ler EPC yeterlilik sürecini tamamlamak zorundadır. Mimari karar doğruydu — alternatifi inşa edilemez bir ağ örgüsü — ama düzenlenmiş bir ödeme hizmetinin yetkilendirme yoluna yoğunlaşmış bir üçüncü taraf sokuyor. Bunun yeri yalnızca tedarikçi dosyası değil, DORA bilgi kaydı ve yoğunlaşma riski analizidir.
+Birlikte çalışabilirlik **Routing and/or Verification Mechanisms** ile sağlanıyor. Bir PSP, SEPA'daki her kuruma ikili erişilebilirlik kurmak yerine karşı taraflara bir RVM üzerinden bağlanabilir ve RVM'ler EPC yeterlilik sürecini tamamlamak zorundadır. Mimari karar doğruydu, alternatifi inşa edilemez bir ağ örgüsü, ama düzenlenmiş bir ödeme hizmetinin yetkilendirme yoluna yoğunlaşmış bir üçüncü taraf sokuyor. Bunun yeri yalnızca tedarikçi dosyası değil, DORA bilgi kaydı ve yoğunlaşma riski analizidir.
 
 ## Asıl Sorun Yakın Eşleşmedir
 
@@ -153,13 +153,13 @@ Bu, tamamen gerçek ödemelerde istikrarlı bir yakın eşleşme akışı üreti
 
 **Uyarıyı yok saymayı iradi ve kayıtlı kılın.** Uyarıdan sonra ödeyenin verdiği karar, etkileşimin ürettiği en önemli belgedir. Zararı kimin üstleneceğini o belirler. Her zamanki aynı düğmeye basmanın örtük sonucu değil, gösterilen tam metinle birlikte kaydedilen açık bir eylem olmalıdır.
 
-**Sonra gerçekten önemli olanı ölçün.** Yükseltilen uyarı sayısını değil, yok sayılma oranını — ve bunların içinde sonradan kaç tanesinin itiraza konu olduğunu. Gerçek ödemelerde yüksek yok sayma oranı, eşleştirmenin fazla katı olduğunu gösterir. Yok sayılanlar arasında yüksek itiraz oranı, uyarının okunmadığını gösterir.
+**Sonra gerçekten önemli olanı ölçün.** Yükseltilen uyarı sayısını değil, yok sayılma oranını: ve bunların içinde sonradan kaç tanesinin itiraza konu olduğunu. Gerçek ödemelerde yüksek yok sayma oranı, eşleştirmenin fazla katı olduğunu gösterir. Yok sayılanlar arasında yüksek itiraz oranı, uyarının okunmadığını gösterir.
 
 ## Toplu Dosyalar Modeli Kırdı, Hizmetten Çıkma Kontrole Dönüştü
 
 Zor durum hiçbir zaman bireysel perakende ödemeler olmadı. Kurumsal ödeme dosyalarıydı.
 
-Kurumsal müşteri, yüzlerce veya binlerce kredi transferi içeren bir ödeme dosyası — genellikle bir `pain.001` — gönderir. Doğrulama dosyalar üzerinde çalışmaz. Alacaklılar üzerinde çalışır. Banka bu nedenle dosyayı parçalamak, satır başına talep açmak ve her biri aynı beş saniyelik tavana tabi yanıtları toplamak zorundadır; ancak ondan sonra dosya serbest bırakılabilir. Şemanın toplu hizmet sunumuna dair açıklamaları, bunun yönetmelik metninden anlaşılmaması nedeniyle var.
+Kurumsal müşteri, yüzlerce veya binlerce kredi transferi içeren bir ödeme dosyası: genellikle bir `pain.001`: gönderir. Doğrulama dosyalar üzerinde çalışmaz. Alacaklılar üzerinde çalışır. Banka bu nedenle dosyayı parçalamak, satır başına talep açmak ve her biri aynı beş saniyelik tavana tabi yanıtları toplamak zorundadır; ancak ondan sonra dosya serbest bırakılabilir. Şemanın toplu hizmet sunumuna dair açıklamaları, bunun yönetmelik metninden anlaşılmaması nedeniyle var.
 
 Yönetmelik bu baskıyı öngördü. Tüketici olmayan ödeme hizmeti kullanıcıları, birden çok ödeme emrini bir paket hâlinde gönderirken doğrulama hizmetinden çıkabilir ve yeniden dâhil olabilir. Bu tek hüküm bugün operasyonel yükün orantısız bir kısmını taşıyor ve bir kolaylık değil, bir kontrol olarak ele alınmayı hak ediyor.
 
@@ -179,7 +179,7 @@ Artık rutin hâle gelen sıralamayı düşünün. Banka bir yakın eşleşme uy
 
 Bu sonucu almak yerine biçimlendirmek isteyen kurumlar için üç şey doğuyor.
 
-**Savunma, kanıt kalitesidir.** "Bir uyarı gösterildi" değil; gösterilen tam metin, alınan yanıt türü, zaman damgası ve ödeyenin eylemi — itiraz süresi boyunca saklanan ve bir şikâyet uzmanının mühendislik talebi açmadan erişebildiği hâlde.
+**Savunma, kanıt kalitesidir.** "Bir uyarı gösterildi" değil; gösterilen tam metin, alınan yanıt türü, zaman damgası ve ödeyenin eylemi: itiraz süresi boyunca saklanan ve bir şikâyet uzmanının mühendislik talebi açmadan erişebildiği hâlde.
 
 **İkinci savunma, uyarı kalitesidir.** Yakın eşleşme uyarıları belirli ve okunabilir olan bir kurum, uyarıları genel geçer olan bir kurumdan belirgin biçimde daha güçlü konumdadır. Aynı yok sayma işlemi, aynı hakem önünde, ödeyene fiilen ne gösterildiğine göre farklı okunur.
 
@@ -196,7 +196,7 @@ Halihazırda canlıya geçmiş kurumlar için iş artık teslimat değil, konsol
 5. **Her toplu hizmetten çıkmayı yeniden teyit ettirin.** Sona erme tarihi koyun. Bir sahip atayın. Yenilemeyi, kararsızlığın değil kararın sonucu yapın.
 6. **Euro dışı dilim için hazırlanın.** Euro bölgesi dışındaki sağlayıcılar 2027'ye uzanan daha geç bir takvimle kapsama giriyor. Her iki tarafta faaliyet gösteren kurumlar iki değil, tek bir yetkinlik inşa etmeli.
 
-Yönetmelik, doğrulama yapılıp yapılmayacağı seçimini ortadan kaldırdı. Geriye tamamen ne kadar iyi yapıldığı sorusu kaldı — ve dolandırıcılığı azaltan bir uygulama ile yalnızca denetçiyi tatmin eden bir uygulama arasındaki fark üç yerde görülür: yakın eşleşme ekranı, toplu hizmetten çıkma kaydı ve bir yok sayma işleminin arkasındaki kanıt izi.
+Yönetmelik, doğrulama yapılıp yapılmayacağı seçimini ortadan kaldırdı. Geriye tamamen ne kadar iyi yapıldığı sorusu kaldı: ve dolandırıcılığı azaltan bir uygulama ile yalnızca denetçiyi tatmin eden bir uygulama arasındaki fark üç yerde görülür: yakın eşleşme ekranı, toplu hizmetten çıkma kaydı ve bir yok sayma işleminin arkasındaki kanıt izi.
 
 ## Sıkça Sorulan Sorular
 
@@ -204,7 +204,7 @@ Yönetmelik, doğrulama yapılıp yapılmayacağı seçimini ortadan kaldırdı.
 Hayır. Gereklilik Instant Payments Regulation aracılığıyla getirilmiş olsa da doğrulama yükümlülüğü kapsamdaki kredi transferlerine genel olarak bağlanıyor; standart SEPA kredi transferleri dâhil, yalnızca SCT Inst değil. Kapsamını yalnızca anlık ödemelerle sınırlayan programlar entegrasyon yüzeyini olduğundan küçük gördü.
 
 **Bir banka Verification of Payee için ücret alabilir mi?**  
-Article 5c ile zorunlu kılınan hizmet için ödeyenden alamaz — yönetmelik ücretsiz olmasını şart koşuyor. Yükümlülüğün ötesine geçen komşu hizmetler, örneğin kurumsal müşteriler için lehtar kaydında veya banka bilgisi değişikliğinde doğrulama, bu kısıtın dışında kalır ve ticari önermenin meşru biçimde bulunduğu yer orasıdır.
+Article 5c ile zorunlu kılınan hizmet için ödeyenden alamaz: yönetmelik ücretsiz olmasını şart koşuyor. Yükümlülüğün ötesine geçen komşu hizmetler, örneğin kurumsal müşteriler için lehtar kaydında veya banka bilgisi değişikliğinde doğrulama, bu kısıtın dışında kalır ve ticari önermenin meşru biçimde bulunduğu yer orasıdır.
 
 **Yanıt veren kurum zamanında yanıt vermezse ne olur?**  
 Şema, talep eden PSP'nin yanıt alması için azami beş saniye belirliyor. Zaman aşımı, "doğrulama mümkün değil" sonucunu üretir; bu, bastırılacak bir iç hata değil, ödeyene bildirilmesi gereken tanımlı bir sonuçtur. Her kurum, bu sonucun kanal bazında engelleyeceğine mi, uyaracağına mı yoksa devam ettireceğine mi karar vermek zorunda.
@@ -221,6 +221,6 @@ Otomatik olarak değil ve her yerde aynı biçimde değil. Yönetmelik hizmeti z
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Erişim adresi: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Brüksel: Directorate-General for Financial Stability, Financial Services and Capital Markets Union. Erişim adresi: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Brüksel: EPC. Erişim adresi: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Brüksel: EPC. Erişim adresi: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Brüksel: EPC. Erişim adresi: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Brüksel: EPC. Erişim adresi: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Brüksel: EPC. Erişim adresi: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

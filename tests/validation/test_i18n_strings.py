@@ -10,7 +10,7 @@ must carry the exact same key set with that language's translations.
 Missing key → build fails. Extra key → build fails (forces the lang
 to either add it to EN first, or remove it).
 
-Empty / null values are *allowed* — a translator may legitimately
+Empty / null values are *allowed*: a translator may legitimately
 need to leave a string blank if it has no native counterpart, but
 the key still has to exist so the build never panics on a missing
 lookup.
@@ -22,7 +22,7 @@ shape can't drift silently between languages.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -52,7 +52,7 @@ def check_language(code: str, reference_keys: set[str]) -> list[str]:
     problems.extend(f"[{code}] missing key: {key!r}" for key in sorted(missing))
     problems.extend(f"[{code}] extra key (not in EN reference): {key!r}" for key in sorted(extra))
 
-    # Empty values are allowed but flag null/None — Python loads "null"
+    # Empty values are allowed but flag null/None: Python loads "null"
     # as None and the build will then call `.format()` etc. on it.
     problems.extend(
         f'[{code}] key {key!r} has null value (use "" if intentional)'

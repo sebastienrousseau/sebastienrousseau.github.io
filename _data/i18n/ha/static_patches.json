@@ -1,5 +1,5 @@
 {
-  "_comment": "Hausa (ha) static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Hausa (ha) static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">AI mai ƙirƙira, LLM masu hanyoyi da yawa, murya da samfuran magana — da yadda suke sake tsara ayyukan banki, hidimar abokan ciniki da injiniyancin samfura a manyan cibiyoyi.</p>"
+      "<p class=\"newsroom-excerpt\">AI mai ƙirƙira, LLM masu hanyoyi da yawa, murya da samfuran magana: da yadda suke sake tsara ayyukan banki, hidimar abokan ciniki da injiniyancin samfura a manyan cibiyoyi.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Yadda cikakken ɓoye-bayanai na homomorphic ke kawo sauyi ga tsaron bayanai a banki da hidimomin kuɗi, yana kiyaye sirri gaban barazanar zamanin kwantam.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Nazarin takardar MM1 ta Apple kan manyan samfuran harshe masu hanyoyi da yawa — gine-gine, dabarun horo na farko da sabbin iyawa.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Nazarin takardar MM1 ta Apple kan manyan samfuran harshe masu hanyoyi da yawa: gine-gine, dabarun horo na farko da sabbin iyawa.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Wane irin bincike da wallafe-wallafe kuke fitarwa\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Akwai hanyoyi biyu da suke tafiya tare. <strong>Takardun farare na masana'antu</strong>, waɗanda ake yi wa ƙungiyoyi kamar Emerging Payments Association Asia (EPAA), suna nazarin sauye-sauyen tsari a kayan more rayuwa na biyan kuɗi — kwanan nan tasirin lissafin kwantam mai muhimmanci ga kiripitoggirafi kan hanyoyin sasantawa na manyan biyan kuɗi da na lokaci guda. <strong>Rahotannin bincike da aka yi amfani da su</strong> suna mai da hankali kan takamaiman batutuwan fasaha (misali: gane magana a lokaci guda da Whisper + Metal Performance Shaders a Apple Silicon) kuma ana fitar da su a matsayin PDF da ake sayan kowanne shi kaɗai.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Akwai hanyoyi biyu da suke tafiya tare. <strong>Takardun farare na masana'antu</strong>, waɗanda ake yi wa ƙungiyoyi kamar Emerging Payments Association Asia (EPAA), suna nazarin sauye-sauyen tsari a kayan more rayuwa na biyan kuɗi: kwanan nan tasirin lissafin kwantam mai muhimmanci ga kiripitoggirafi kan hanyoyin sasantawa na manyan biyan kuɗi da na lokaci guda. <strong>Rahotannin bincike da aka yi amfani da su</strong> suna mai da hankali kan takamaiman batutuwan fasaha (misali: gane magana a lokaci guda da Whisper + Metal Performance Shaders a Apple Silicon) kuma ana fitar da su a matsayin PDF da ake sayan kowanne shi kaɗai.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Lissafin kwantam yana barazana ga tushen kiripitoggirafi na hidimomin kuɗi. Biyan kuɗi — daga lokaci guda zuwa sasantawa tsakanin ƙasashe — yana dogara ne kan kariyar da lissafin kwantam zai ƙarasa mayar da wofi. Wannan takardar EPAA ta bayyana dalilin da ya sa masana'antar dole ta ɗauki mataki yanzu."
+      ">Lissafin kwantam yana barazana ga tushen kiripitoggirafi na hidimomin kuɗi. Biyan kuɗi, daga lokaci guda zuwa sasantawa tsakanin ƙasashe, yana dogara ne kan kariyar da lissafin kwantam zai ƙarasa mayar da wofi. Wannan takardar EPAA ta bayyana dalilin da ya sa masana'antar dole ta ɗauki mataki yanzu."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Zan iya ba da odar bincike ko gayyata zuwa taro\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ee — kowane hali a kansa, bisa zaɓi. Ayyukan oda suna kan manyan biyan kuɗi, ƙaurar ISO 20022, kiripitoggirafi bayan-kwantam ga hidimomin kuɗi da AI da aka yi amfani da shi a banki. Ana duba jawabai a taron masana'antu, dandalin bankunan tsakiya da teburin tattaunawa na masu tsara doka kowanne shi kaɗai. Yi amfani da <a href=\"/ha/tuntube-mu/\">fom ɗin tuntuɓa</a>, tare da bayyana batun, masu sauraro da jadawali.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ee: kowane hali a kansa, bisa zaɓi. Ayyukan oda suna kan manyan biyan kuɗi, ƙaurar ISO 20022, kiripitoggirafi bayan-kwantam ga hidimomin kuɗi da AI da aka yi amfani da shi a banki. Ana duba jawabai a taron masana'antu, dandalin bankunan tsakiya da teburin tattaunawa na masu tsara doka kowanne shi kaɗai. Yi amfani da <a href=\"/ha/tuntube-mu/\">fom ɗin tuntuɓa</a>, tare da bayyana batun, masu sauraro da jadawali.</p></section>"
     ],
     [
       "(<summary[^>]*>Ta yaya zan bi sabbin wallafe-wallafe\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Ana sanar da sabbin rubuce-rubuce da bayanan bincike da farko ta <a href=\"/ha/rss.xml\">RSS feed</a> na shafin da wasiƙar labarai ta <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, wadda ke rufe kiripitoggirafi bayan-kwantam, manufofin bankunan tsakiya da shirin ƙaura na manyan tsare-tsaren biyan kuɗi. Babu spam — sabbin abubuwa kaɗai.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Ana sanar da sabbin rubuce-rubuce da bayanan bincike da farko ta <a href=\"/ha/rss.xml\">RSS feed</a> na shafin da wasiƙar labarai ta <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, wadda ke rufe kiripitoggirafi bayan-kwantam, manufofin bankunan tsakiya da shirin ƙaura na manyan tsare-tsaren biyan kuɗi. Babu spam: sabbin abubuwa kaɗai.</p></section>"
     ],
     [
       "(<summary[^>]*>Ta yaya zan bi sabbin fitarwa\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

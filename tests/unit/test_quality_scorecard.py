@@ -3,8 +3,8 @@
 
 """The scorecard reports quality, so a wrong number here is worse than none.
 
-scripts/seo_and_audit/quality_scorecard.py had no test at all — 305 statements
-at 0% coverage — while producing the figures the project quotes about itself.
+scripts/seo_and_audit/quality_scorecard.py had no test at all: 305 statements
+at 0% coverage: while producing the figures the project quotes about itself.
 Its own header says "every figure below is measured, not asserted"; nothing
 checked that the measuring worked.
 
@@ -52,7 +52,7 @@ def test_boolean_scorer() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Metric / Category — the sentinel is the whole point
+# Metric / Category: the sentinel is the whole point
 # ---------------------------------------------------------------------------
 
 
@@ -399,7 +399,7 @@ def test_main_without_arguments_renders_and_succeeds(
 
 
 # ---------------------------------------------------------------------------
-# measure_* — each populates one category from the environment. Every external
+# measure_*: each populates one category from the environment. Every external
 # call is stubbed so these assert the mapping, not the tools.
 # ---------------------------------------------------------------------------
 
@@ -551,7 +551,7 @@ def test_measure_ops_timeout_ratio_is_unmeasured_on_unparseable_yaml(
 
 
 def test_measure_seo_and_ux_decline_without_pages() -> None:
-    """No build, no measurement — never a zero."""
+    """No build, no measurement: never a zero."""
     seo, ux = _by_key("seo"), _by_key("ux")
     qs.measure_seo(seo, [])
     qs.measure_ux(ux, [])
@@ -573,7 +573,7 @@ def test_collect_returns_every_rubric_category(monkeypatch: pytest.MonkeyPatch) 
 
 
 # ---------------------------------------------------------------------------
-# measure_seo / measure_ux / measure_security — the page-walking measurements.
+# measure_seo / measure_ux / measure_security: the page-walking measurements.
 #
 # These take a page list, so synthetic pages are enough; no build required.
 # Every subprocess is stubbed, including npm audit, so nothing shells out.
@@ -666,7 +666,7 @@ def test_measure_seo_declines_without_pages() -> None:
 def test_measure_ux_measures_compressed_not_raw_bytes(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    """Raw bytes are not a quantity any reader experiences — production
+    """Raw bytes are not a quantity any reader experiences: production
     serves gzip, and scoring uncompressed size is actively inverted."""
     import gzip
 

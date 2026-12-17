@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Termenul dumneavoastră pentru risc ridicat s-a mutat în decembrie 2027. Cel al chatbotului, nu.
 
-**Acum nouă zile omnibusul IA a intrat în vigoare și a redat băncilor șaisprezece luni.** Obligațiile pentru risc ridicat aferente sistemelor din Anexa III — cele care acoperă evaluarea bonității și tarifarea în asigurări, dispozițiile în jurul cărora a fost construit fiecare program bancar de IA — s-au mutat de astăzi în 2 decembrie 2027. Sistemele încorporate în produse reglementate conform Anexei I au trecut în 2 august 2028. Este o ușurare reală în partea cea mai costisitoare a dosarului. Este totodată cel mai periculos tip de veste bună, pentru că o amânare anunțată într-un paragraf se citește ca o amânare a tot. Article 50 nu s-a mutat. Obligațiile sale de transparență se aplică de astăzi și nu cad asupra motorului de creditare. Cad asupra chatbotului din aplicația mobilă, asupra scrisorii redactate de IA și asupra vocii sintetice din centrul de contact.
+**Acum nouă zile omnibusul IA a intrat în vigoare și a redat băncilor șaisprezece luni.** Obligațiile pentru risc ridicat aferente sistemelor din Anexa III (cele care acoperă evaluarea bonității și tarifarea în asigurări, dispozițiile în jurul cărora a fost construit fiecare program bancar de IA) s-au mutat de astăzi în 2 decembrie 2027. Sistemele încorporate în produse reglementate conform Anexei I au trecut în 2 august 2028. Este o ușurare reală în partea cea mai costisitoare a dosarului. Este totodată cel mai periculos tip de veste bună, pentru că o amânare anunțată într-un paragraf se citește ca o amânare a tot. Article 50 nu s-a mutat. Obligațiile sale de transparență se aplică de astăzi și nu cad asupra motorului de creditare. Cad asupra chatbotului din aplicația mobilă, asupra scrisorii redactate de IA și asupra vocii sintetice din centrul de contact.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -107,24 +107,24 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Ușurarea este reală și îngustă.** Șaisprezece luni la Anexa III schimbă substanțial economia programului. Se aplică lucrărilor de clasificare pentru risc ridicat, nu transparenței.
 > - **Astăzi este o dată de conformitate activă.** Article 50 se aplică din 2 august 2026. Textul nu prevede o perioadă de grație pentru sistemele introduse pe piață după acordul omnibus.
 > - **Dispoziția tranzitorie este mai îngustă decât pare.** Sistemele generative aflate deja pe piață înainte de acordul omnibus au termen până la 2 decembrie 2026 pentru obligația de marcare citibilă automat. Implementările noi nu moștenesc acest lucru.
-> - **Este o problemă de canal cu ecuson de risc de model.** Aproape fiecare suprafață afectată aparține zonei digitale, marketingului sau centrului de contact — funcții fără loc în comitetul de coordonare AI Act.
+> - **Este o problemă de canal cu ecuson de risc de model.** Aproape fiecare suprafață afectată aparține zonei digitale, marketingului sau centrului de contact: funcții fără loc în comitetul de coordonare AI Act.
 
 ## Ce s-a mutat și ce nu
 
 Precizia contează aici mai mult decât de obicei, pentru că titlul și textul operativ diverg.
 
-AI Act în sine este Regulation (EU) 2024/1689. Pachetul de simplificare cunoscut drept omnibusul IA a fost propus în noiembrie 2025, a ajuns la acord politic în mai 2026 și a intrat în vigoare la 27 iulie 2026 — cu nouă zile înainte de data pe care o poartă acest articol.
+AI Act în sine este Regulation (EU) 2024/1689. Pachetul de simplificare cunoscut drept omnibusul IA a fost propus în noiembrie 2025, a ajuns la acord politic în mai 2026 și a intrat în vigoare la 27 iulie 2026: cu nouă zile înainte de data pe care o poartă acest articol.
 
 Ce a amânat:
 
 - **Obligațiile pentru risc ridicat din Anexa III** trec la **2 decembrie 2027**. Este blocul care conține evaluarea bonității și scoringul de credit al persoanelor fizice, precum și evaluarea riscurilor și tarifarea în asigurările de viață și de sănătate. Pentru majoritatea băncilor, acesta era întregul program.
-- **Riscul ridicat din Anexa I** — sistemele încorporate ca elemente de siguranță în produse acoperite deja de legislația UE privind produsele — trece la **2 august 2028**.
+- **Riscul ridicat din Anexa I**, sistemele încorporate ca elemente de siguranță în produse acoperite deja de legislația UE privind produsele, trece la **2 august 2028**.
 
 Ce nu a amânat:
 
 - **Obligațiile de transparență din Article 50** se aplică din **2 august 2026**.
 
-Distanța dintre aceste două fapte este întregul subiect al acestui text. O bancă ce a petrecut optsprezece luni construind evaluarea conformității, documentația tehnică și capacitatea de înregistrare pentru un model de scoring tocmai a primit șaisprezece luni de răgaz pentru acea muncă. Aceeași bancă are foarte probabil un asistent orientat spre client în aplicația mobilă care astăzi a dobândit o obligație legală — se află în subordinea altui director, este finanțat din alt buget și lipsește cu totul din planul programului AI Act.
+Distanța dintre aceste două fapte este întregul subiect al acestui text. O bancă ce a petrecut optsprezece luni construind evaluarea conformității, documentația tehnică și capacitatea de înregistrare pentru un model de scoring tocmai a primit șaisprezece luni de răgaz pentru acea muncă. Aceeași bancă are foarte probabil un asistent orientat spre client în aplicația mobilă care astăzi a dobândit o obligație legală: se află în subordinea altui director, este finanțat din alt buget și lipsește cu totul din planul programului AI Act.
 
 Modul de eșec nu este nesupunerea. Este o organigramă.
 
@@ -138,7 +138,7 @@ Article 50 este scurt și merită să fim concreți cu privire la ce cere efecti
 
 **Recunoașterea emoțiilor și clasificarea biometrică.** Utilizatorii trebuie să informeze persoanele expuse sistemului. Analiza sentimentului în centrul de contact este candidatul evident și este adesea achiziționată ca instrument de asigurare a calității, nu ca sistem de IA.
 
-**Deepfake-uri și texte de interes public.** Utilizatorii care generează sau manipulează imagini, sunet ori video ce constituie un deepfake trebuie să dezvăluie acest lucru. Și textul publicat pentru a informa publicul în chestiuni de interes public poartă o obligație de dezvăluire — care atinge comunicarea corporativă și publicarea de cercetare mai profund decât au modelat majoritatea băncilor.
+**Deepfake-uri și texte de interes public.** Utilizatorii care generează sau manipulează imagini, sunet ori video ce constituie un deepfake trebuie să dezvăluie acest lucru. Și textul publicat pentru a informa publicul în chestiuni de interes public poartă o obligație de dezvăluire: care atinge comunicarea corporativă și publicarea de cercetare mai profund decât au modelat majoritatea băncilor.
 
 ### Tabelul 1: Unde cade efectiv fiecare obligație
 
@@ -148,7 +148,7 @@ Article 50 este scurt și merită să fim concreți cu privire la ce cere efecti
 | Marcare citibilă automat | Conținut de marketing, corespondență redactată de IA | Marketing, operațiuni | Aproape niciodată |
 | Informarea privind recunoașterea emoțiilor | Analiza sentimentului în centrul de contact | Operațiuni clienți | Nu |
 | Deepfake-uri și texte de interes public | Comunicare corporativă, cercetare | Comunicare | Nu |
-| Conformitate pentru risc ridicat (amânată) | Scoring de credit, tarifare asigurări | Risc de model | Da — și tocmai s-a mutat |
+| Conformitate pentru risc ridicat (amânată) | Scoring de credit, tarifare asigurări | Risc de model | Da: și tocmai s-a mutat |
 
 Tiparul din coloana din dreapta este concluzia. Singura obligație vie astăzi este cea pentru care nimeni nu are oameni alocați.
 
@@ -156,11 +156,11 @@ Tiparul din coloana din dreapta este concluzia. Singura obligație vie astăzi e
 
 Dintre cele patru obligații, cerința de marcare este cea care constituie un program de inginerie, nu o modificare de text.
 
-O mențiune vizibilă «generat cu IA» este un gest rezonabil și nu satisface o obligație construită în jurul lizibilității automate. Rostul cerinței este ca un sistem din aval — o platformă, un browser, un instrument de verificare — să poată stabili proveniența fără ca un om să citească pagina. Filigranarea, metadatele încorporate, proveniența criptografică și amprentele sunt toate tehnici numite și se comportă diferit în condițiile pe care conținutul le întâlnește cu adevărat: recodare, decupare, captură de ecran, conversie de format și trecere prin platforme terțe care elimină metadatele din principiu.
+O mențiune vizibilă «generat cu IA» este un gest rezonabil și nu satisface o obligație construită în jurul lizibilității automate. Rostul cerinței este ca un sistem din aval (o platformă, un browser, un instrument de verificare) să poată stabili proveniența fără ca un om să citească pagina. Filigranarea, metadatele încorporate, proveniența criptografică și amprentele sunt toate tehnici numite și se comportă diferit în condițiile pe care conținutul le întâlnește cu adevărat: recodare, decupare, captură de ecran, conversie de format și trecere prin platforme terțe care elimină metadatele din principiu.
 
 De aici, trei întrebări pentru o bancă, niciuna juridică.
 
-Care lanțuri de conținut produc în fapt rezultate sintetice — inclusiv cele apărute în afara guvernanței, precum corespondența cu clienții redactată de IA și generarea de imagini de marketing. Care tehnică de marcare supraviețuiește căii de distribuție folosite de fiecare lanț. Și dacă instrumentele din stivă o susțin, pentru că o obligație de marcare valorează cât cel mai slab sistem din lanț care atinge activul după crearea sa.
+Care lanțuri de conținut produc în fapt rezultate sintetice: inclusiv cele apărute în afara guvernanței, precum corespondența cu clienții redactată de IA și generarea de imagini de marketing. Care tehnică de marcare supraviețuiește căii de distribuție folosite de fiecare lanț. Și dacă instrumentele din stivă o susțin, pentru că o obligație de marcare valorează cât cel mai slab sistem din lanț care atinge activul după crearea sa.
 
 Există o dispoziție tranzitorie de citit atent, nu optimist. Sistemele generative aflate deja pe piață înainte de acordul omnibus din mai 2026 au termen până la **2 decembrie 2026** pentru a îndeplini obligația de marcare citibilă automat din Article 50(2). Pentru o implementare existentă este un răgaz autentic. Nu este o perioadă generală de grație și nu se extinde la ceea ce o bancă pune în funcțiune luna viitoare.
 
@@ -168,13 +168,13 @@ Există o dispoziție tranzitorie de citit atent, nu optimist. Sistemele generat
 
 Obligațiile se împart în funcție de rol, iar această împărțire este locul în care premisele de achiziție cedează de obicei.
 
-În linii mari, marcarea rezultatului sintetic în punctul de generare revine **furnizorului** — partea care dezvoltă sistemul și îl introduce pe piață. Dezvăluirea către persoanele afectate revine în general **utilizatorului** — banca ce folosește sistemul sub propria autoritate. O bancă ce licențiază un asistent conversațional este utilizator. Poate deveni și furnizor dacă își pune numele pe sistem sau îl modifică substanțial, exact ceea ce se întâmplă când o instituție împachetează un model de bază într-un asistent sub propriul brand.
+În linii mari, marcarea rezultatului sintetic în punctul de generare revine **furnizorului**: partea care dezvoltă sistemul și îl introduce pe piață. Dezvăluirea către persoanele afectate revine în general **utilizatorului**: banca ce folosește sistemul sub propria autoritate. O bancă ce licențiază un asistent conversațional este utilizator. Poate deveni și furnizor dacă își pune numele pe sistem sau îl modifică substanțial, exact ceea ce se întâmplă când o instituție împachetează un model de bază într-un asistent sub propriul brand.
 
 Rezultă două consecințe.
 
 O atestare a furnizorului nu stinge o obligație a utilizatorului. «Platforma noastră este conformă cu AI Act» este o afirmație despre obligațiile furnizorului, nu despre dezvăluirea făcută de bancă propriilor clienți în propria interfață.
 
-Iar marca albă poate trece banca peste linie. Cu cât o instituție își însușește mai temeinic un sistem terț — nume, ton, ajustare fină —, cu atât e mai probabil să poarte obligații de furnizor pe care nu le-a contractat niciodată.
+Iar marca albă poate trece banca peste linie. Cu cât o instituție își însușește mai temeinic un sistem terț (nume, ton, ajustare fină), cu atât e mai probabil să poarte obligații de furnizor pe care nu le-a contractat niciodată.
 
 ### Tabelul 2: Ce trebuie stabilit înainte de următoarea livrare
 
@@ -199,7 +199,7 @@ Cinci mișcări, iar prima nu este o analiză juridică.
 
 1. **Inventariați suprafețele, nu modelele.** Întrebați fiecare funcție orientată spre client ce IA atinge un client. Registrul AI Act construit de riscul de model nu va conține nici generatorul de imagini de marketing, nici asistentul de redactare din centrul de contact.
 2. **Clasificați furnizor față de utilizator pe fiecare sistem.** Faceți-o pe sistem, nu pe furnizor, pentru că același furnizor vă poate lăsa în roluri diferite în funcție de cât de departe ați dus brandingul și ajustarea a ceea ce v-a vândut.
-3. **Testați dacă marcarea supraviețuiește.** Treceți un activ marcat prin calea reală de distribuție — CMS, platformă de e-mail, canal social — și verificați dacă semnalul de proveniență mai este acolo la final. Majoritatea metadatelor nu supraviețuiesc acestui drum.
+3. **Testați dacă marcarea supraviețuiește.** Treceți un activ marcat prin calea reală de distribuție (CMS, platformă de e-mail, canal social) și verificați dacă semnalul de proveniență mai este acolo la final. Majoritatea metadatelor nu supraviețuiesc acestui drum.
 4. **Numiți un responsabil pentru poarta de livrare.** Conformitatea cu Article 50 este o proprietate per livrare a unui canal, nu o certificare unică. Fără un aprobator desemnat, va regresa la prima livrare făcută sub presiunea termenului.
 5. **Țineți cald programul amânat.** Șaisprezece luni nu înseamnă anulare. Echipele desființate în august 2026 se reconstruiesc mai scump în 2027, iar munca de clasificare care stabilește dacă un sistem intră în Anexa III nu a devenit deloc mai ușoară.
 
@@ -211,19 +211,19 @@ Ușurarea de reglementare este rareori uniformă și aproape niciodată uniform�
 Parțial. Omnibusul IA, în vigoare din 27 iulie 2026, a amânat obligațiile pentru risc ridicat din Anexa III până la 2 decembrie 2027 și pe cele din Anexa I până la 2 august 2028. Nu a amânat Article 50, ale cărui obligații de transparență se aplică din 2 august 2026.
 
 **Folosim doar un chatbot de la un terț. Intrăm în domeniul de aplicare?**  
-Aproape sigur da, în calitate de utilizator. Obligațiile utilizatorului — inclusiv informarea persoanelor că interacționează cu un sistem de IA — cad asupra băncii care exploatează sistemul sub propria autoritate și nu se sting prin declarația de conformitate a unui furnizor. Dacă ați pus brandul propriu pe asistent sau l-ați modificat substanțial, puteți purta și obligații de furnizor.
+Aproape sigur da, în calitate de utilizator. Obligațiile utilizatorului, inclusiv informarea persoanelor că interacționează cu un sistem de IA, cad asupra băncii care exploatează sistemul sub propria autoritate și nu se sting prin declarația de conformitate a unui furnizor. Dacă ați pus brandul propriu pe asistent sau l-ați modificat substanțial, puteți purta și obligații de furnizor.
 
 **Este suficientă o etichetă vizibilă «generat de IA»?**  
-Pentru obligația de marcare, nu. Article 50(2) este construit în jurul marcării citibile automat, pentru ca sistemele din aval să detecteze proveniența sintetică fără lectură umană — filigrane, metadate, indicatori criptografici de proveniență, amprente. O mențiune vizibilă este o bună practică adăugată deasupra, nu un substitut.
+Pentru obligația de marcare, nu. Article 50(2) este construit în jurul marcării citibile automat, pentru ca sistemele din aval să detecteze proveniența sintetică fără lectură umană: filigrane, metadate, indicatori criptografici de proveniență, amprente. O mențiune vizibilă este o bună practică adăugată deasupra, nu un substitut.
 
 **Care este dispoziția tranzitorie pentru marcarea conținutului?**  
 Sistemele generative aflate deja pe piață înainte de acordul omnibus din mai 2026 au termen până la 2 decembrie 2026 pentru a îndeplini cerința de marcare citibilă automat. Este specifică acelui grup; un sistem implementat ulterior nu moștenește timpul suplimentar.
 
 **Ar trebui să demontăm programul pentru risc ridicat, acum că s-a mutat?**  
-Nu. Șaisprezece luni de ușurare sunt o ocazie de a face temeinic munca de clasificare, nu un motiv de a opri. A stabili dacă un anumit sistem intră în Anexa III este partea pe care instituțiile o subestimează în mod constant, iar ea nu a fost amânată ca dificultate — ci doar ca termen.
+Nu. Șaisprezece luni de ușurare sunt o ocazie de a face temeinic munca de clasificare, nu un motiv de a opri. A stabili dacă un anumit sistem intră în Anexa III este partea pe care instituțiile o subestimează în mod constant, iar ea nu a fost amânată ca dificultate: ci doar ca termen.
 
 **Cât costă dacă greșim?**  
-Încălcările Article 50 se încadrează în pragul cu amenzi administrative de până la 15 milioane de euro sau 3 % din cifra de afaceri anuală mondială totală, oricare este mai mare. Raportat la efortul de remediere — texte de dezvăluire și un lanț de marcare a conținutului —, tocmai acest raport este motivul pentru a acționa în acest trimestru.
+Încălcările Article 50 se încadrează în pragul cu amenzi administrative de până la 15 milioane de euro sau 3 % din cifra de afaceri anuală mondială totală, oricare este mai mare. Raportat la efortul de remediere, texte de dezvăluire și un lanț de marcare a conținutului, tocmai acest raport este motivul pentru a acționa în acest trimestru.
 
 ## Referințe
 

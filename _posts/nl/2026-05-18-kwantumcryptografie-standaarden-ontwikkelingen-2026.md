@@ -6,13 +6,13 @@ date: "May 18, 2026"
 language: "nl-NL"
 locale: "nl_NL"
 banner: "https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp"
-banner_alt: "Migratiekaart voor kwantumveilige cryptografie voor 2026 — NIST PQC-standaarden, werk aan hybride protocollen, QKD-assurance, crypto-agility en risiconiveaus voor bankgegevens"
+banner_alt: "Migratiekaart voor kwantumveilige cryptografie voor 2026: NIST PQC-standaarden, werk aan hybride protocollen, QKD-assurance, crypto-agility en risiconiveaus voor bankgegevens"
 keywords: "kwantumcryptografie 2026, post-kwantumcryptografie, NIST FIPS 203, FIPS 204, FIPS 205, ML-KEM, ML-DSA, SLH-DSA, NCSC PQC, IETF TLS, IPsec, RFC 9794, hybride sleuteluitwisseling, QKD, ETSI QKD, ISO IEC 23837, crypto-agility, harvest now decrypt later, HNDL, cryptografie voor financiële dienstverlening, bankbeveiliging"
 tags: "kwantumcryptografie, post-kwantumcryptografie, PQC, NIST, FIPS 203, FIPS 204, FIPS 205, ML-KEM, ML-DSA, SLH-DSA, NCSC, IETF, TLS, IPsec, QKD, ETSI, crypto-agility, HNDL, bankbeveiliging"
 item_title: "De reset van kwantumcryptografie in 2026: PQC-standaarden, QKD-assurance en het migratiewerk dat banken niet langer kunnen uitstellen"
-item_description: "De reset van kwantumcryptografie 2026 — NIST PQC-standaarden, migratieadvies van de NCSC, protocolrijpheid van de IETF, QKD-assurance, crypto-agility en waar banken deze week prioriteit aan moeten geven."
+item_description: "De reset van kwantumcryptografie 2026: NIST PQC-standaarden, migratieadvies van de NCSC, protocolrijpheid van de IETF, QKD-assurance, crypto-agility en waar banken deze week prioriteit aan moeten geven."
 twitter_title: "Kwantumcryptografie 2026: PQC-standaarden en bankmigratie"
-twitter_description: "De reset van kwantumcryptografie 2026 — NIST PQC-standaarden, migratieadvies van de NCSC, protocolrijpheid van de IETF, QKD-assurance, crypto-agility en waar banken deze week prioriteit aan moeten geven."
+twitter_description: "De reset van kwantumcryptografie 2026: NIST PQC-standaarden, migratieadvies van de NCSC, protocolrijpheid van de IETF, QKD-assurance, crypto-agility en waar banken deze week prioriteit aan moeten geven."
 ---
 
 # De reset van kwantumcryptografie in 2026: PQC-standaarden, QKD-assurance en het migratiewerk dat banken niet langer kunnen uitstellen

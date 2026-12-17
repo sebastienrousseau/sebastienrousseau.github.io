@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Chunked pa11y shard runner — scripts/seo_and_audit/pa11y_run_shard.py."""
+"""Chunked pa11y shard runner: scripts/seo_and_audit/pa11y_run_shard.py."""
 
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ def test_empty_shard_writes_a_zero_report(tmp_path):
 
 
 def test_results_from_every_chunk_are_merged(tmp_path, monkeypatch):
-    """Chunking must not lose results — the point is the other chunks survive."""
+    """Chunking must not lose results: the point is the other chunks survive."""
     seen = []
 
     def fake(cfg, timeout_s):

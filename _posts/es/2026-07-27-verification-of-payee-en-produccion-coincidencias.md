@@ -118,13 +118,13 @@ Es **gratuita para el ordenante**. El Article 5c no deja espacio a un nivel prem
 
 **No se limita a los pagos inmediatos**. Aunque el instrumento llegó dentro del Reglamento de Pagos Inmediatos, el deber de verificación se aplica a las transferencias en el ámbito con carácter general, incluidas las transferencias SEPA ordinarias. Las entidades que acotaron su programa únicamente a SCT Inst se encontraron con una superficie de integración bastante mayor de la prevista.
 
-Está **acotada en el tiempo**. El esquema del European Payments Council fija un techo de cinco segundos para que el PSP solicitante obtenga respuesta, con un objetivo sustancialmente más rápido en operación normal. Esa cifra no es un objetivo de nivel de servicio que el banco negocie internamente. Es una condición del esquema, y todo lo que hay aguas arriba —la experiencia de iniciación del pago, los tiempos de espera del canal, la política de reintentos, el procesamiento de ficheros— tiene que caber dentro.
+Está **acotada en el tiempo**. El esquema del European Payments Council fija un techo de cinco segundos para que el PSP solicitante obtenga respuesta, con un objetivo sustancialmente más rápido en operación normal. Esa cifra no es un objetivo de nivel de servicio que el banco negocie internamente. Es una condición del esquema, y todo lo que hay aguas arriba (la experiencia de iniciación del pago, los tiempos de espera del canal, la política de reintentos, el procesamiento de ficheros) tiene que caber dentro.
 
 La consecuencia es estructural. La verificación se convirtió en un servicio compartido con un presupuesto de latencia fijo y sin línea de ingresos. Es un coste de operar una cuenta de pago.
 
 ## Qué exige realmente el esquema
 
-El esquema del EPC define el intercambio de mensajes y, sobre todo, el vocabulario de la respuesta. El PSP solicitante pregunta; el PSP que responde —el que mantiene la cuenta detrás del IBAN— contesta con una clasificación, no con el nombre completo del titular.
+El esquema del EPC define el intercambio de mensajes y, sobre todo, el vocabulario de la respuesta. El PSP solicitante pregunta; el PSP que responde, el que mantiene la cuenta detrás del IBAN, contesta con una clasificación, no con el nombre completo del titular.
 
 ### Tabla 1: Tipos de respuesta y a qué obliga cada uno
 
@@ -137,7 +137,7 @@ El esquema del EPC define el intercambio de mensajes y, sobre todo, el vocabular
 
 La cuarta fila es la que la mayoría de los programas diseñó a medias. Un tiempo de espera agotado no es un error interno que se traga el sistema. Es un resultado del esquema con una comunicación obligatoria, y se va a producir: durante incidentes del PSP que responde, degradaciones del RVM o simple variabilidad de red cerca del techo.
 
-La interoperabilidad se resuelve mediante los **Routing and/or Verification Mechanisms**. Un PSP puede conectarse con sus contrapartes a través de un RVM en lugar de construir alcanzabilidad bilateral con cada entidad de SEPA, y los RVM deben superar un proceso de cualificación del EPC. Fue la decisión arquitectónica correcta —la alternativa es una malla imposible de construir—, pero introduce un tercero concentrado en la ruta de autorización de un servicio de pago regulado. Eso pertenece al registro de información de DORA y al análisis de riesgo de concentración, no solo a una ficha de proveedor.
+La interoperabilidad se resuelve mediante los **Routing and/or Verification Mechanisms**. Un PSP puede conectarse con sus contrapartes a través de un RVM en lugar de construir alcanzabilidad bilateral con cada entidad de SEPA, y los RVM deben superar un proceso de cualificación del EPC. Fue la decisión arquitectónica correcta, la alternativa es una malla imposible de construir, pero introduce un tercero concentrado en la ruta de autorización de un servicio de pago regulado. Eso pertenece al registro de información de DORA y al análisis de riesgo de concentración, no solo a una ficha de proveedor.
 
 ## La coincidencia aproximada es todo el problema
 
@@ -159,7 +159,7 @@ Dos compromisos de diseño cambian el resultado de forma material.
 
 Los pagos individuales de particulares nunca fueron el caso difícil. Los ficheros de pagos corporativos sí.
 
-Un cliente corporativo envía un fichero de pagos —normalmente un `pain.001`— con cientos o miles de transferencias. La verificación no opera sobre ficheros. Opera sobre beneficiarios. El banco debe, por tanto, desmontar el fichero de remesas, lanzar una petición por línea y recoger las respuestas, cada una sujeta al mismo techo de cinco segundos, antes de poder liberar el fichero. Las aclaraciones del propio esquema sobre la prestación en remesas existen porque esto no se deducía del texto del reglamento.
+Un cliente corporativo envía un fichero de pagos: normalmente un `pain.001`: con cientos o miles de transferencias. La verificación no opera sobre ficheros. Opera sobre beneficiarios. El banco debe, por tanto, desmontar el fichero de remesas, lanzar una petición por línea y recoger las respuestas, cada una sujeta al mismo techo de cinco segundos, antes de poder liberar el fichero. Las aclaraciones del propio esquema sobre la prestación en remesas existen porque esto no se deducía del texto del reglamento.
 
 El reglamento anticipó la presión. Los usuarios de servicios de pago que no son consumidores pueden ejercer la exclusión voluntaria del servicio de verificación cuando envían varias órdenes de pago como paquete, y pueden volver a activarlo. Esa única disposición soporta hoy una parte desproporcionada de la carga operativa, y merece tratarse como un control, no como una comodidad.
 
@@ -221,6 +221,6 @@ Ni automáticamente ni de forma uniforme. El reglamento obliga a prestar el serv
 * Banco Central Europeo, 2026\. *Reglamento de Pagos Inmediatos*. Fráncfort del Meno: Banco Central Europeo. Disponible en: [Banco Central Europeo, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "Banco Central Europeo, 2026.").  
 * Comisión Europea, 2025\. *Aclaración de los requisitos del Reglamento de Pagos Inmediatos*. Bruselas: Dirección General de Estabilidad Financiera, Servicios Financieros y Unión de los Mercados de Capitales. Disponible en: [Comisión Europea, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "Comisión Europea, 2025.").  
 * European Payments Council, 2025\. *Esquema Verification of Payee*. Bruselas: EPC. Disponible en: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Rulebook del esquema Verification of Payee — preguntas frecuentes*. Bruselas: EPC. Disponible en: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Rulebook del esquema Verification of Payee: preguntas frecuentes*. Bruselas: EPC. Disponible en: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Aclaraciones sobre la prestación de servicios VOP para ficheros de remesas*. Bruselas: EPC. Disponible en: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms del esquema Verification of Payee*. Bruselas: EPC. Disponible en: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

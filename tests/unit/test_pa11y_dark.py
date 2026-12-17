@@ -4,7 +4,7 @@
 """Unit tests for the dark-mode pa11y sweep config.
 
 Covers the ``build_dark_config`` generation in ``pa11y_cache.py`` and
-the ``#dark`` marker round-trip in ``pa11y_retry_flakes.py`` — the two
+the ``#dark`` marker round-trip in ``pa11y_retry_flakes.py``: the two
 pieces that keep the dark shard sound: Chrome must launch with the
 prefers-color-scheme:dark flags, the theme assertion action must be
 attached to every dark URL, and a flake retry must never silently
@@ -64,7 +64,7 @@ def test_dark_config_drops_missing_pages(tmp_path: Path) -> None:
 
 
 def test_dark_config_does_not_disturb_light_fingerprint(tmp_path: Path) -> None:
-    """Adding the dark sweep must not move the light config hash — a
+    """Adding the dark sweep must not move the light config hash: a
     moved hash would force a full ~2,000-page re-sweep for nothing."""
     light = pc.build_pa11yci_config([], HIDE)
     assert pc.compute_config_hash(light) == pc.compute_config_hash(

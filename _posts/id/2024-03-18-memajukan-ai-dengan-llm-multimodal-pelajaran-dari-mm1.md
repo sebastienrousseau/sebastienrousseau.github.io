@@ -84,11 +84,11 @@ Kekuatan utamanya adalah kemampuan menghasilkan teks yang koheren dari input vis
 
 MM1 memberi dasar bagi model yang lebih mampu memahami dunia multimodal. Arah berikutnya adalah connector yang lebih adaptif, mekanisme attention yang lebih efisien, dan data yang lebih kaya untuk skenario nyata.
 
-> Mari menciptakan hari esok, bukan mencemaskan hari kemarin. — **Steve Jobs**
+> Mari menciptakan hari esok, bukan mencemaskan hari kemarin.: **Steve Jobs**
 
 Penerapan praktisnya luas: asisten berbasis layar, alat pembelajaran, analisis dokumen, desain kreatif, dan antarmuka mesin yang memahami teks serta gambar sekaligus. Namun semua itu membutuhkan evaluasi yang disiplin. Model multimodal lebih kuat, tetapi juga lebih sulit divalidasi.
 
-> Langkah besar berikutnya dalam AI adalah mesin yang memahami dunia di sekitarnya jauh lebih baik, termasuk bernalar tentang data yang belum pernah dilihat sebelumnya. — **Yann LeCun**
+> Langkah besar berikutnya dalam AI adalah mesin yang memahami dunia di sekitarnya jauh lebih baik, termasuk bernalar tentang data yang belum pernah dilihat sebelumnya.: **Yann LeCun**
 
 ![divider][divider].class=\"m-10 w-100\"
 

@@ -69,7 +69,7 @@ keynotes:
     audience: Fizetési architektek / Treasury-mérnökség vezetői
   - title: A nyílt forráskód mint pénzügyi infrastruktúra
     new: false
-    desc: Miért verik a nyílt referenciamegvalósítások a zárt fekete dobozokat, amint egy felügyelet látni akarja, hogyan működik valami — és hogyan keretezhető ez a beszállítói kockázat.
+    desc: Miért verik a nyílt referenciamegvalósítások a zárt fekete dobozokat, amint egy felügyelet látni akarja, hogyan működik valami, és hogyan keretezhető ez a beszállítói kockázat.
     outcome: beszállítói kockázati kerettel a nyílt forráskódhoz éles üzemben.
     audience: Mérnökségi vezetők / Beszerzés / Kockázat
   - title: 'Gyűjtsd most, fejtsd meg később: az igazgatósági érv a kvantumbiztos fizetésekre'
@@ -79,7 +79,7 @@ keynotes:
     audience: Igazgatóság / Ügyvezetői bizottság / Csoportszintű kockázati igazgató
   - title: 'Ügynöki MI a bankszakmában: a bemutatótól az auditálható folyamatig'
     new: true
-    desc: Az az ötelemű vezérlési sík, amely az önálló folyamatokat olyanná teszi, amit egy modellkockázati csapat jóvá tud hagyni — és amit a felügyeletek ezután kérni fognak.
+    desc: Az az ötelemű vezérlési sík, amely az önálló folyamatokat olyanná teszi, amit egy modellkockázati csapat jóvá tud hagyni, és amit a felügyeletek ezután kérni fognak.
     outcome: olyan vezérlési síkkal, amelyet az Önök modellkockázati csapata valóban jóváhagyhat.
     audience: CTO / MI-igazgató / Modellkockázat-kezelés
   custom:
@@ -149,7 +149,7 @@ faq:
   - q: Az intézményünkre szabja az előadást?
     a: Igen. Minden előadást újravágok az Önök architektúrájára, felügyeleteire és ütemtervére. Előtte beszélünk, és az előadás vonalát még a nap előtt látják.
   - q: Gyártósemleges, vagy ez egy termékajánlat?
-    a: Gyártósemleges. Nem árulok platformot, és nem azért állok színpadra, hogy egy szállítót népszerűsítsek. Ha említek egy eszközt, azért teszem, mert odaillik — és megmondom, ha az enyém.
+    a: Gyártósemleges. Nem árulok platformot, és nem azért állok színpadra, hogy egy szállítót népszerűsítsek. Ha említek egy eszközt, azért teszem, mert odaillik, és megmondom, ha az enyém.
   - q: Tud titoktartási megállapodás alatt vagy érzékeny témákról előadni?
     a: Igen. Gond nélkül dolgozom titoktartási megállapodás alatt, és bizalmas ügyekről is tudok tájékoztatni. Mondják meg, mi az, ami nem hagyhatja el a termet.
   - q: Utazik, és mennyi felkészülési időre van szüksége?

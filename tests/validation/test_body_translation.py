@@ -4,8 +4,8 @@
 
 """Localized static pages must not ship the English ``<main>`` body.
 
-``test_lang_no_leakage`` deliberately scopes to chrome — everything
-*outside* ``<main>`` — so that an article legitimately quoting English
+``test_lang_no_leakage`` deliberately scopes to chrome: everything
+*outside* ``<main>``: so that an article legitimately quoting English
 does not trip it. That carve-out is a blind spot: /playlists/ shipped its
 entire body in English on all 34 locales (39 cards, a featured band, five
 lane heads, a seven-question FAQ, a device aside) under a localized
@@ -22,8 +22,8 @@ What both bugs actually looked like is a *body that is still the English
 body*. So this gate measures that directly: the share of the English
 page's word 5-grams that reappear verbatim in the localized page's
 ``<main>``. A translated page scores near zero; an untranslated one
-scores 1.0. The measured distribution is sharply bimodal — 398 of 680
-pages below 0.10, 78 at 1.0 — so the threshold sits in a wide empty band
+scores 1.0. The measured distribution is sharply bimodal: 398 of 680
+pages below 0.10, 78 at 1.0: so the threshold sits in a wide empty band
 rather than being tuned.
 
 Some pages legitimately score in between: /topics/ and /tags/ are built
@@ -32,15 +32,15 @@ ratchet.
 
 Ratchet: each page's current worst-locale score is recorded as a
 baseline and the gate FAILS only if a page goes backwards. The remaining
-backlog prints every run — visible, not silently permanent. Same
+backlog prints every run: visible, not silently permanent. Same
 mechanism as the slug policy, the mypy tier and the complexity allowlist.
 ``--strict`` fails on the backlog too, for when it has been worked
 through.
 
 That backlog is now empty. /speaking/, /suite/, /articles/, /library/,
 /projects/, /topics/ and /case-studies/ all shipped an English ``<main>``
-when this gate was written — 1.000 on the worst locale for the first
-three — and all seven are now under 0.12, the worst page on the site
+when this gate was written: 1.000 on the worst locale for the first
+three: and all seven are now under 0.12, the worst page on the site
 being /tags/ at 0.427 against a 0.60 threshold. So ``--strict`` is on in
 build.sh and the Makefile, which is what turns "no page ships an English
 body" from an observation that happens to hold into an invariant.
@@ -86,7 +86,7 @@ MIN_NGRAMS = 20
 # on its own: pages built largely from article titles carry English that is
 # English by design, and their score creeps upward as English articles are
 # published. Measured over one build cycle with no work done on either
-# page, /tags/ moved +0.006 and /research/ +0.001 — against a flat 0.02
+# page, /tags/ moved +0.006 and /research/ +0.001: against a flat 0.02
 # that is a handful of cycles before a spurious failure.
 #
 # So the band scales with the recorded value. A page already at 0.4 is one
@@ -168,7 +168,7 @@ def main() -> int:
     args = ap.parse_args()
 
     if not PUBLIC.is_dir():
-        print("public/ not built — run ./build.sh first", file=sys.stderr)
+        print("public/ not built: run ./build.sh first", file=sys.stderr)
         return 0
 
     current = report()
@@ -198,7 +198,7 @@ def main() -> int:
             regressions.append(
                 f"  {slug}: worst-locale English share {worst:.3f} "
                 f"(baseline {recorded:.3f} +{tolerance(recorded):.3f}) "
-                f"— a localized <main> reverted to English"
+                f"a localized <main> reverted to English"
             )
         if worst >= THRESHOLD:
             backlog.append(
@@ -227,7 +227,7 @@ def main() -> int:
         return 1
 
     print(
-        f"body-translation: OK — no page regressed against baseline "
+        f"body-translation: OK, no page regressed against baseline "
         f"({len(current)} page(s) checked, {len(backlog)} still in backlog)"
     )
     return 0

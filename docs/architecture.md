@@ -80,54 +80,54 @@ postbuild pass over `public/`. The steps below are in execution order;
 `tests/unit/test_architecture_doc_current.py` fails if a
 `python3 scripts/...py` step is added to `build.sh` without an entry here.
 
-### Phase A — pre-compile (operates on the `_posts_build` copy + `_data/`)
+### Phase A: pre-compile (operates on the `_posts_build` copy + `_data/`)
 
-0. **`scripts/postbuild/drop_retired_locales.py`** — deletes `_posts_build/<code>/` for every language the registry marks `retired` (ADR-0015, amendment of 17 December 2026), so ssg never compiles them; their sources stay in `_posts/`. Refuses to run on `_posts` itself.
-1. **`scripts/postbuild/regen_slug_maps.py`** — rewrites `_data/i18n/<lang>/slugs.json` from the actual `_posts/<lang>/*.md` filenames (idempotent; keeps EN↔locale slug pairs in sync).
-2. **`scripts/postbuild/regen_homepage.py`** — rewrites the "From the desk" card grid in `index.md` from the most recent dated EN posts.
-3. **`scripts/postbuild/post_enrich.py`** — injects article furniture (lead aside, related-posts, review date) into the build copy. Requires `--dir` (ADR-0003; never mutates committed source by default).
+0. **`scripts/postbuild/drop_retired_locales.py`**: deletes `_posts_build/<code>/` for every language the registry marks `retired` (ADR-0015, amendment of 17 December 2026), so ssg never compiles them; their sources stay in `_posts/`. Refuses to run on `_posts` itself.
+1. **`scripts/postbuild/regen_slug_maps.py`**: rewrites `_data/i18n/<lang>/slugs.json` from the actual `_posts/<lang>/*.md` filenames (idempotent; keeps EN↔locale slug pairs in sync).
+2. **`scripts/postbuild/regen_homepage.py`**: rewrites the "From the desk" card grid in `index.md` from the most recent dated EN posts.
+3. **`scripts/postbuild/post_enrich.py`**: injects article furniture (lead aside, related-posts, review date) into the build copy. Requires `--dir` (ADR-0003; never mutates committed source by default).
    Then **`scripts/generators/build_about_profile.py`** renders the About page's leadership timeline and credentials from `_data/profile.yml` into the build copy, at the `<!-- profile:about -->` marker. Requires `--dir`, like `post_enrich.py`.
-4. **`scripts/generators/build_tags.py`** — builds the tag taxonomy and per-post tag badges/meta.
-5. **`scripts/postbuild/backfill_permalink.py`** — backfills a `permalink:` into any build-copy post that lacks one (older locale archive posts), derived from the post's locale dir + slug. ssg ≥ 0.0.45 derives the RSS channel `<link>` from `permalink` and aborts without it; source stays untouched (ADR-0002).
-6. **`scripts/postbuild/backfill_news_date.py`** — backfills `news_publication_date:` into any build-copy post that lacks one, derived from the post's own `date:`. ssg's news-sitemap generator falls back to the *current time* when the field is blank, stamping a build timestamp onto an article as its publication date (#433); only 141 of 3,640 dated posts declared it. Deterministic by construction — a function of the post's date, never of the clock — so the byte-identical rebuild gate still holds. An unparseable date leaves the post as found; source stays untouched (ADR-0003).
+4. **`scripts/generators/build_tags.py`**: builds the tag taxonomy and per-post tag badges/meta.
+5. **`scripts/postbuild/backfill_permalink.py`**: backfills a `permalink:` into any build-copy post that lacks one (older locale archive posts), derived from the post's locale dir + slug. ssg ≥ 0.0.45 derives the RSS channel `<link>` from `permalink` and aborts without it; source stays untouched (ADR-0002).
+6. **`scripts/postbuild/backfill_news_date.py`**: backfills `news_publication_date:` into any build-copy post that lacks one, derived from the post's own `date:`. ssg's news-sitemap generator falls back to the *current time* when the field is blank, stamping a build timestamp onto an article as its publication date (#433); only 141 of 3,640 dated posts declared it. Deterministic by construction (a function of the post's date, never of the clock) so the byte-identical rebuild gate still holds. An unparseable date leaves the post as found; source stays untouched (ADR-0003).
 
-### Phase B — `ssg` (Static Site Generator)
+### Phase B: `ssg` (Static Site Generator)
 
 The Rust tool reads the `_posts_build` markdown and `_layouts/` and writes the English pages to `public/`, choosing each layout from the frontmatter. It externalises inline CSS/JS to `/_csp/<hash>` files with placeholder integrity hashes that postbuild later replaces with real SHA-256 values.
 
-### Phase C — post-compile generators (operate on `public/`)
+### Phase C: post-compile generators (operate on `public/`)
 
-- **`scripts/postbuild/fix_escaped_ssg_html.py`** — repairs entity-escaped head metas and escaped enrich/lead body blobs that local ssg builds emit (renders as raw-markup prose otherwise). Head-bounded meta unescape with keep-first dedupe of the leaked meta names, plus whole-region unescape of each `&lt;div lang=`-marked blob, skipping `<pre>`/`<code>`. Runs first in Phase C so downstream generators fork a sane `/articles/` shell; idempotent and a no-op on CI, where ssg emits real tags.
-5. **`scripts/seo_and_audit/fetch_metrics.py`** — fetches live crates.io download + GitHub star/fork totals into `_data/proof/metrics.json`.
-6. **`scripts/generators/build_case_studies.py`** — renders the outcome-led case-study pages.
-7. **`scripts/generators/build_topics.py`** — topic-cluster pillar pages and the topic hub from the `TOPICS` taxonomy (per-locale clones generated downstream).
-8. **`scripts/generators/build_tag_landings.py`** — per-tag landing pages.
-9. **`scripts/generators/build_listings.py`** — the `/articles/` index and related listing pages, scanned from `_posts/`.
-10. **`scripts/generators/build_oembed.py`** — oEmbed JSON endpoints for each page.
-11. **`scripts/generators/build_translations/__main__.py`** — the localised page tree for every active language in the registry: swaps body text, chrome, UI strings, hreflang, and search indexes.
+- **`scripts/postbuild/fix_escaped_ssg_html.py`**: repairs entity-escaped head metas and escaped enrich/lead body blobs that local ssg builds emit (renders as raw-markup prose otherwise). Head-bounded meta unescape with keep-first dedupe of the leaked meta names, plus whole-region unescape of each `&lt;div lang=`-marked blob, skipping `<pre>`/`<code>`. Runs first in Phase C so downstream generators fork a sane `/articles/` shell; idempotent and a no-op on CI, where ssg emits real tags.
+5. **`scripts/seo_and_audit/fetch_metrics.py`**: fetches live crates.io download + GitHub star/fork totals into `_data/proof/metrics.json`.
+6. **`scripts/generators/build_case_studies.py`**: renders the outcome-led case-study pages.
+7. **`scripts/generators/build_topics.py`**: topic-cluster pillar pages and the topic hub from the `TOPICS` taxonomy (per-locale clones generated downstream).
+8. **`scripts/generators/build_tag_landings.py`**: per-tag landing pages.
+9. **`scripts/generators/build_listings.py`**: the `/articles/` index and related listing pages, scanned from `_posts/`.
+10. **`scripts/generators/build_oembed.py`**: oEmbed JSON endpoints for each page.
+11. **`scripts/generators/build_translations/__main__.py`**: the localised page tree for every active language in the registry: swaps body text, chrome, UI strings, hreflang, and search indexes.
 - **`scripts/postbuild/scope_root_search_index.py`** - keeps only English pages in the root `search-index.json`, the English shard of the search runtime. ssg indexes the locale pages too, which made the file 41 MiB (over the 25 MiB Workers static-asset limit) and listed every locale twice under "Search all languages"; each locale's own shard, written by `build_translations`, already covers it. Runs right after `build_translations`; idempotent. `tests/validation/test_search_indexes.py` fails the build if a locale entry returns or the file passes 25 MiB.
-12. **`scripts/generators/build_search_ui.py`** — per-locale `search-ui.json` UI microcopy for the client-side search runtime (ADR-0010), projected from `_data/i18n/<lang>/strings.json`.
-- **`scripts/generators/build_speaking.py`** — renders the `/speaking/` authority hub (bios, outcome-framed talk topics, invite CTA) from `_data/proof/speaking.yml`, reusing the `/articles/` shell. English-only; runs after `build_translations`, before `postbuild`.
-- **`scripts/generators/build_iso20022_mcp.py`** — renders the premium `/iso20022-mcp/` hub (the What-is-MCP explainer, the suite cards, quickstart FAQ, CTA) from an inline content dict, reusing the `/articles/` shell like `build_speaking`. English-only; runs after `build_speaking`.
-- **`scripts/generators/build_trust.py`** — renders the `/trust/` enterprise-governance page (provenance, licensing, single-maintainer governance, recognition) from `_data/proof/recognition.yml` + platform provenance facts, reusing the `/articles/` shell. English-only; same slot as `build_speaking.py`.
-- **`scripts/generators/build_changelog.py`** — generates the `/changelog` page (dated posts grouped by month), the homepage "what's new" strip, and a `/status` page + `status.json` build badge; deterministic (derived from committed post front-matter). No new JS/CSS; CSP-safe.
-13. **`scripts/generators/build_lang_feeds.py`** — RSS, Atom, news-sitemap, and JSON feeds per language.
-14. **`scripts/generators/build_agent_api.py`** — JSON endpoints exposing articles/topics for AI and search clients.
-15. **`scripts/generators/build_lead_magnets.py`** — compiles source files into PDF resources (checklists, etc.).
-16. **`scripts/generators/build_datasets.py`** — publishes the index and scorecard articles as machine-readable data. Each declares its index table in front-matter (`dataset_table`) rather than the table being inferred; the generator writes `public/data/<slug>.json` and `.csv` plus the `_data/datasets.json` manifest that the postbuild `Dataset` JSON-LD pass reads. Runs before `postbuild.py`.
-16. **`scripts/generators/build_news_sitemap.py`** — the Google News sitemap.
+12. **`scripts/generators/build_search_ui.py`**: per-locale `search-ui.json` UI microcopy for the client-side search runtime (ADR-0010), projected from `_data/i18n/<lang>/strings.json`.
+- **`scripts/generators/build_speaking.py`**: renders the `/speaking/` authority hub (bios, outcome-framed talk topics, invite CTA) from `_data/proof/speaking.yml`, reusing the `/articles/` shell. English-only; runs after `build_translations`, before `postbuild`.
+- **`scripts/generators/build_iso20022_mcp.py`**: renders the premium `/iso20022-mcp/` hub (the What-is-MCP explainer, the suite cards, quickstart FAQ, CTA) from an inline content dict, reusing the `/articles/` shell like `build_speaking`. English-only; runs after `build_speaking`.
+- **`scripts/generators/build_trust.py`**: renders the `/trust/` enterprise-governance page (provenance, licensing, single-maintainer governance, recognition) from `_data/proof/recognition.yml` + platform provenance facts, reusing the `/articles/` shell. English-only; same slot as `build_speaking.py`.
+- **`scripts/generators/build_changelog.py`**: generates the `/changelog` page (dated posts grouped by month), the homepage "what's new" strip, and a `/status` page + `status.json` build badge; deterministic (derived from committed post front-matter). No new JS/CSS; CSP-safe.
+13. **`scripts/generators/build_lang_feeds.py`**: RSS, Atom, news-sitemap, and JSON feeds per language.
+14. **`scripts/generators/build_agent_api.py`**: JSON endpoints exposing articles/topics for AI and search clients.
+15. **`scripts/generators/build_lead_magnets.py`**: compiles source files into PDF resources (checklists, etc.).
+16. **`scripts/generators/build_datasets.py`**: publishes the index and scorecard articles as machine-readable data. Each declares its index table in front-matter (`dataset_table`) rather than the table being inferred; the generator writes `public/data/<slug>.json` and `.csv` plus the `_data/datasets.json` manifest that the postbuild `Dataset` JSON-LD pass reads. Runs before `postbuild.py`.
+16. **`scripts/generators/build_news_sitemap.py`**: the Google News sitemap.
 
-### Phase D — postbuild + finalisation
+### Phase D: postbuild + finalisation
 
-- **`scripts/postbuild/mark_untranslated_english.py`** — gives `lang="en"` to English left untranslated in `<main>` of translated pages (WCAG 3.1.2): any text node of three or more words that appears verbatim on an English page. Runs after every locale generator and before `postbuild.py`; idempotent.
-17. **`scripts/postbuild/postbuild.py`** — the per-page optimisation pass: real SRI hashes, per-page CSP JSON-LD hashes, structured data, og/twitter tags, image width/height stamping, asset fingerprinting, breadcrumbs, and the rest of the page furniture.
+- **`scripts/postbuild/mark_untranslated_english.py`**: gives `lang="en"` to English left untranslated in `<main>` of translated pages (WCAG 3.1.2): any text node of three or more words that appears verbatim on an English page. Runs after every locale generator and before `postbuild.py`; idempotent.
+17. **`scripts/postbuild/postbuild.py`**: the per-page optimisation pass: real SRI hashes, per-page CSP JSON-LD hashes, structured data, og/twitter tags, image width/height stamping, asset fingerprinting, breadcrumbs, and the rest of the page furniture.
 - **`scripts/postbuild/sync_lab_chrome.py`** - copies the rendered site header, footer, shared stylesheets and fingerprinted scripts from the built homepage into the standalone labs, so their navigation cannot drift from the site. Each lab keeps its own restrictive CSP and script. Runs right after `postbuild.py`, which fingerprints the assets it copies; idempotent, and it fails the build if a lab output or a chrome region is missing.
-18. **`scripts/seo_and_audit/build_rag_corpus.py`** — the RAG/LLM corpus (`feed.jsonl`, per-tag JSONL, MCP resources).
-19. **`scripts/postbuild/prune_duplicate_sitemaps.py`** — deletes the per-directory `sitemap.xml` / `news-sitemap.xml` copies ssg writes into every output directory (~7,400 files, 17 MB, full of malformed double-slash URLs). They are crawlable: `/fr/news-sitemap.xml` was served in production as one of these stale copies. Keeps the root sitemap, the root news sitemap, and the per-locale news sitemaps `build_lang_feeds.py` writes deliberately. Runs after every sitemap writer; idempotent.
-20. **`scripts/postbuild/fix_lang_switcher.py`** — rewrites the language-switcher hrefs to per-locale targets.
+18. **`scripts/seo_and_audit/build_rag_corpus.py`**: the RAG/LLM corpus (`feed.jsonl`, per-tag JSONL, MCP resources).
+19. **`scripts/postbuild/prune_duplicate_sitemaps.py`**: deletes the per-directory `sitemap.xml` / `news-sitemap.xml` copies ssg writes into every output directory (~7,400 files, 17 MB, full of malformed double-slash URLs). They are crawlable: `/fr/news-sitemap.xml` was served in production as one of these stale copies. Keeps the root sitemap, the root news sitemap, and the per-locale news sitemaps `build_lang_feeds.py` writes deliberately. Runs after every sitemap writer; idempotent.
+20. **`scripts/postbuild/fix_lang_switcher.py`**: rewrites the language-switcher hrefs to per-locale targets.
 21. **`scripts/postbuild/finalize_seo.py`** - the last SEO pass: `noindex` and hreflang removal for the locales outside `_data/seo/locale-indexing.json` (`postbuild_lib/locale_indexing.py`), sitemap pruning, unique titles and descriptions among indexable pages (`postbuild_lib/unique_meta.py`), and real sitemap `<lastmod>` dates (`postbuild_lib/sitemap_lastmod.py`). Runs after `fix_lang_switcher.py`, which reads the hreflang links it strips; idempotent.
 22. **`scripts/build_worker_assets.py`** - writes `worker-assets/lang-registry.json` and `worker-assets/redirects.json` (every meta-refresh stub, old path to final path) for the lang-router Worker's `ASSETS` binding. The Worker serves the committed copy, so CI runs `scripts/seo_and_audit/check_redirect_map.py` after the build: the map regenerated from `public/` must match git `HEAD`, every target must render, no source may be a live page, there are no chains or loops, and every kept-locale entry in `_data/redirects/articles.json` is mapped or listed with its reason in `_data/redirects/map-exemptions.json`. The hourly `deploy-drift` workflow runs `scripts/seo_and_audit/check_live_redirects.py`, which samples 20 map entries on the live site and asserts each answers one 301; run it by hand after a Worker deploy.
-23. **`scripts/security/sigstore_sign.py`** — signs dated articles with Sigstore (best-effort; skipped when no signing config is present).
+23. **`scripts/security/sigstore_sign.py`**: signs dated articles with Sigstore (best-effort; skipped when no signing config is present).
 
 After these, `build.sh` runs the validation gate (`tests/validation/`) under `set -euo pipefail`, so any CSP/hreflang/i18n/RTL/sitemap/JSON-LD failure fails the build.
 

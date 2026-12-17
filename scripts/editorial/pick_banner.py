@@ -19,7 +19,7 @@ Usage:
     python3 scripts/pick_banner.py --check NAME             # verify NAME exists
                                                               and is unused
 
-Output (success): a single line, the image's CDN URL — e.g.
+Output (success): a single line, the image's CDN URL, e.g.
     https://cloudcdn.pro/stocks/images/NAME.webp
 
 The transform endpoint closed on 2026-06-23. Banners link the file itself;
@@ -30,7 +30,7 @@ Exit codes: 0 ok, 1 no candidate, 2 usage error.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -154,12 +154,12 @@ def pick(
     exclude: set[str] | None = None,
     rng: random.Random | None = None,
 ) -> str | None:
-    """Return one banner filename — keyword-biased if hints provided,
-    otherwise random — that is in `inv`, not in `used`, not in `exclude`."""
+    """Return one banner filename: keyword-biased if hints provided,
+    otherwise random: that is in `inv`, not in `used`, not in `exclude`."""
     candidates = [n for n in inv if n not in used and (not exclude or n not in exclude)]
     if not candidates:
         return None
-    rng = rng or random.Random()  # noqa: S311 — banner picker, not crypto
+    rng = rng or random.Random()  # noqa: S311, banner picker, not crypto
     return _hint_biased_pick(candidates, hints, rng) or rng.choice(candidates)
 
 
@@ -187,7 +187,7 @@ def banner_url(name: str) -> str:
 
 
 def _build_parser() -> argparse.ArgumentParser:
-    """CLI surface — see the module docstring for the contract."""
+    """CLI surface: see the module docstring for the contract."""
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
         "--hint",

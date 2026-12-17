@@ -1,11 +1,11 @@
-# Runbook — Rollback
+# Runbook: Rollback
 
 **When:** a change merged to `main` shipped a regression (broken page, bad
 content, failing gate that slipped through, wrong asset) and you need the
 live site back to a known-good state.
 
 **Who deploys:** `main`'s `build-audit` workflow builds `public/` fresh and
-deploys it via `actions/deploy-pages`. There is no separate deploy step —
+deploys it via `actions/deploy-pages`. There is no separate deploy step:
 **whatever is on `main` is what deploys.** So rollback = get `main` back to
 good, then let CI redeploy.
 
@@ -101,5 +101,5 @@ specific URLs). Claude/CI cannot and should not do this automatically.
 ## Acceptance
 
 `build-audit` green on the revert commit, live origin (cache-busted) serves
-the good version, and — if it was user-visible — the Cloudflare cache has
+the good version, and, if it was user-visible, the Cloudflare cache has
 been purged.

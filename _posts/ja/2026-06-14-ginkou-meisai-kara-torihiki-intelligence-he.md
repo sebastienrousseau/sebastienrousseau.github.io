@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "夜の近代的なファイナンスオフィス — CAMT、PAIN.001、MT940、OFX、CSV、スキャン PDF から BankStatementParser が構築する統一トランザクションインテリジェンスを象徴"
+banner_alt: "夜の近代的なファイナンスオフィス：CAMT、PAIN.001、MT940、OFX、CSV、スキャン PDF から BankStatementParser が構築する統一トランザクションインテリジェンスを象徴"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -113,7 +113,7 @@ site_software: "Static Site Generator, Rust"
 
 > **取締役会向けサマリー / 主要なポイント**
 >
-> - **BankStatementParser は財務領域への即時的な関連性をもちます。**トレジャリーチームが実際に受け取る雑多な形式 — CAMT、PAIN.001、CSV、OFX/QFX、MT940、デジタル PDF、スキャン PDF — を網羅します。
+> - **BankStatementParser は財務領域への即時的な関連性をもちます。**トレジャリーチームが実際に受け取る雑多な形式：CAMT、PAIN.001、CSV、OFX/QFX、MT940、デジタル PDF、スキャン PDF：を網羅します。
 > - **統一トランザクションモデルこそが製品です。**パースが重要なのは、照合、予測、分類、レビューを可能にするからです。
 > - **決定論的パースと AI フォールバックは共存できます。**構造化形式は決定論的にパースされるべきであり、雑多な PDF には OCR と LLM 支援抽出が必要となる場合があります。
 > - **残高検証は極めて重要です。**残高を確認できないパーサーは、下流の財務処理に静かなエラーを生み出します。
@@ -175,7 +175,7 @@ bankstatementparser は、このレンズを通して理解されるべきです
 
 ### コントリビューターへ
 
-機会は、実機関が確証を必要とする領域 — 文書化、サンプル、適合性テスト、CI 強化、脅威モデル、パフォーマンスプロファイル、アクセシビリティ確認、統合ガイド — でプロジェクトを強化することにあります。
+機会は、実機関が確証を必要とする領域（文書化、サンプル、適合性テスト、CI 強化、脅威モデル、パフォーマンスプロファイル、アクセシビリティ確認、統合ガイド）でプロジェクトを強化することにあります。
 
 ## 結論
 

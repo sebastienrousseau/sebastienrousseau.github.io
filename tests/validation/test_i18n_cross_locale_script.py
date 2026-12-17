@@ -14,12 +14,12 @@ shipped: five Filipino and four Hebrew static pages carried Arabic inside
 
 No gate could see it. ``test_lang_no_leakage`` looks for English words;
 ``test_body_translation`` measures the share of the ENGLISH body that
-survives, and Arabic text on a Filipino page scores zero there — it looks
+survives, and Arabic text on a Filipino page scores zero there: it looks
 perfectly translated, just into the wrong language.
 
 So this gate asks a different question: does any page contain a writing
 system that neither its own locale nor English uses? Scripts partition
-cleanly, which is what makes the check exact rather than heuristic — a
+cleanly, which is what makes the check exact rather than heuristic: a
 Devanagari run on a Swedish page is never a false positive.
 
 Latin-script pairs (Spanish inside Swedish) share an alphabet and cannot
@@ -33,7 +33,7 @@ so it stays visible rather than silently permanent. ``--strict`` fails on
 the backlog too, for when it has been worked through.
 
 The recorded backlog has one cause: 34 of the 105 files in ``_posts/fil/``
-are Arabic articles, front matter and body alike (~39,000 Arabic runs) —
+are Arabic articles, front matter and body alike (~39,000 Arabic runs):
 that directory was forked from ``_posts/ar/`` and never translated. The
 titles surface on the Filipino tag index and research listing, which is
 what the two baselined pages are.
@@ -83,8 +83,8 @@ _MARKERS: dict[str, tuple[re.Pattern[str], frozenset[str]]] = {
     "spanish": (re.compile(r"[¿¡]"), frozenset({"es"})),
 }
 
-# Runs shorter than this are single stray glyphs — a maths symbol, a
-# transliteration aid — not a sentence in the wrong language.
+# Runs shorter than this are single stray glyphs: a maths symbol, a
+# transliteration aid: not a sentence in the wrong language.
 MIN_RUN = 3
 
 _MAIN_RE = re.compile(r"<main\b[\s\S]*?</main\s*>", re.IGNORECASE)
@@ -156,7 +156,7 @@ def main() -> int:
     args = ap.parse_args()
 
     if not PUBLIC.is_dir():
-        print("public/ not built — run ./build.sh first", file=sys.stderr)
+        print("public/ not built: run ./build.sh first", file=sys.stderr)
         return 0
 
     found, checked = scan()
@@ -200,7 +200,7 @@ def main() -> int:
         return 1
 
     print(
-        f"cross-locale script: OK — no new page regressed "
+        f"cross-locale script: OK, no new page regressed "
         f"({checked} page(s) checked, {len(found)} in backlog)"
     )
     return 0

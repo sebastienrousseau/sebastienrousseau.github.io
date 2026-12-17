@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakt digitalt styrelsebord som löses upp i kvantgitter — visualiserar den strategiska styrningen som krävs för att migrera bankernas kärninfrastruktur till FIPS 203 och 204"
+banner_alt: "Abstrakt digitalt styrelsebord som löses upp i kvantgitter: visualiserar den strategiska styrningen som krävs för att migrera bankernas kärninfrastruktur till FIPS 203 och 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -91,7 +91,7 @@ webmaster: "contact@sebastienrousseau.com"
 <p class="post-lead-heading"><strong>Huvudpunkter</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>G20-samordning och hårda tidsfrister.</strong> Internationella tillsynsmyndigheter har satt slutet av 2020-talet som hård tidsfrist för kvantsäkra övergångar, vilket kräver att instituten visar kvantifierbara migrationsframsteg.</li>
-  <li><strong>Cryptographic Bill of Materials (CBOM).</strong> Analogt med en software BOM är CBOM ett levande, automatiserat inventarium över samtliga kryptografiska tillgångar — nödvändigt för att säkerställa insyn i hela leveranskedjan.</li>
+  <li><strong>Cryptographic Bill of Materials (CBOM).</strong> Analogt med en software BOM är CBOM ett levande, automatiserat inventarium över samtliga kryptografiska tillgångar: nödvändigt för att säkerställa insyn i hela leveranskedjan.</li>
   <li><strong>Harvest-Now-Decrypt-Later (HNDL)-exponering.</strong> Motståndare avlyssnar och lagrar redan idag krypterad högvärdig wholesale-betalningsdata; att mildra detta kräver omedelbar utrullning av hybrida PQC-arkitekturer.</li>
   <li><strong>Fiduciär styrning via kryptoagilitet.</strong> Kryptoagilitet är ett mätbart styrningsmått. Förmågan att byta kryptografiska primitiver utan att bygga om kärnsystemen (med bibliotek som KyberLib) är nu ett styrelseansvar under SM&CR.</li>
 </ul>
@@ -161,11 +161,11 @@ graph TD
 
 ## Slutsats
 
-Det kryptografiska beståndet i en Tier-1-bank är inte längre en CISO-fråga. Det är fiduciär infrastruktur. NIST FIPS 203 och 204 sätter algoritmerna; DORA artikel 5 sätter ansvarsytan; SM&CR fäster den vid en namngiven Senior Manager. Scorecardet ovan — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — ger styrelsen de fyra tal den behöver för att styra beståndet utan att läsa den kryptografiska koden.
+Det kryptografiska beståndet i en Tier-1-bank är inte längre en CISO-fråga. Det är fiduciär infrastruktur. NIST FIPS 203 och 204 sätter algoritmerna; DORA artikel 5 sätter ansvarsytan; SM&CR fäster den vid en namngiven Senior Manager. Scorecardet ovan (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) ger styrelsen de fyra tal den behöver för att styra beståndet utan att läsa den kryptografiska koden.
 
 Det tal som betyder mest är HNDL Exposure. Varje äldre krypterad post som idag ligger i ett wholesale-betalningsarkiv blir läsbar den dag den första kryptografiskt relevanta kvantdatorn levereras. Nedräkningen är tyst och asymmetrisk: försvarare kan bara agera på den data de håller, motståndare kan agera på data de redan exfiltrerade för flera år sedan. Ett 30-årigt företagsobligationsavtal krypterat med RSA-2048 år 2024 är ett avtal som förlorar sin konfidentialitetsgaranti den dag en CRQC går i drift.
 
-[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) och dess motsvarigheter förvandlar detta från en flerårig plattformsomskrivning till en konfigurationsändring. Styrelsens uppgift är inte att skriva koden. Styrelsens uppgift är att kräva att Crypto-Agility Readiness Index — andelen kärnapplikationer bakom ett abstraherat kryptografiskt gränssnitt — passerar 85 % inom tolv månader, och att läsa det kvartalsvisa scorecardet.
+[KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) och dess motsvarigheter förvandlar detta från en flerårig plattformsomskrivning till en konfigurationsändring. Styrelsens uppgift är inte att skriva koden. Styrelsens uppgift är att kräva att Crypto-Agility Readiness Index, andelen kärnapplikationer bakom ett abstraherat kryptografiskt gränssnitt, passerar 85 % inom tolv månader, och att läsa det kvartalsvisa scorecardet.
 
 <aside class="author-card" aria-label="Om författaren"><img alt="Porträtt av Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banktekniker som skriver om tillämpad AI, ISO 20022-migration, postkvantkryptografi för finansiella tjänster och den strukturella omvandlingen av wholesale-betalningar.</span><span class="author-credentials">20+ års erfarenhet från HSBC Commercial & Investment Bank, PayPal, Barclays och Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Senast granskad <time datetime="2026-06-29">2026-06-29</time>.</p>

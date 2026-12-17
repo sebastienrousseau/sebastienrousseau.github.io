@@ -104,16 +104,16 @@ def test_required_and_optional_flags_mirror_schema() -> None:
 
 def test_generated_block_has_no_em_dashes_or_inline_styles() -> None:
     block = _generated_block()
-    assert "—" not in block
+    assert "\u2014" not in block
     assert "style=" not in block
 
 
 def test_whole_page_has_no_em_dashes() -> None:
-    assert "—" not in PAGE_TEXT
+    assert "\u2014" not in PAGE_TEXT
 
 
 def test_render_normalises_em_dashes_from_captures() -> None:
-    assert ref._strip_em_dashes("a — b—c") == "a - b-c"
+    assert ref._strip_em_dashes("a \u2014 b\u2014c") == "a - b-c"
 
 
 # --- failure modes -------------------------------------------------------------

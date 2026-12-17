@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "새벽의 현대 청산 센터를 가로지르는 강철 동맥 — ISO 20022 pain.001과 pacs.008이 글로벌 트레저리, SWIFT MX, CBPR+ 레일에 걸쳐 프로그래머블 유동성을 실어 나르는 자율신경계 역할을 상징"
+banner_alt: "새벽의 현대 청산 센터를 가로지르는 강철 동맥: ISO 20022 pain.001과 pacs.008이 글로벌 트레저리, SWIFT MX, CBPR+ 레일에 걸쳐 프로그래머블 유동성을 실어 나르는 자율신경계 역할을 상징"
 banner_height: "1597"
 banner_width: "2396"
 banner: "https://cloudcdn.pro/stocks/images/markus-spiske-FXFz-sW0uwo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 23, 2026"
-description: "2026년 ISO 20022 pain.001과 pacs.008 — MX 네이티브 트레저리 API, 구조화 주소, 프로그래머블 유동성이 CIB 트레저리의 자율신경계를 어떻게 재구축하는가."
+description: "2026년 ISO 20022 pain.001과 pacs.008: MX 네이티브 트레저리 API, 구조화 주소, 프로그래머블 유동성이 CIB 트레저리의 자율신경계를 어떻게 재구축하는가."
 format-detection: "telephone=no"
 hreflang: "ko"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programma
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026년 ISO 20022 pain.001과 pacs.008 — MX 네이티브 트레저리 API, 구조화 주소, 프로그래머블 유동성이 CIB 트레저리의 자율신경계를 어떻게 재구축하는가."
+item_description: "2026년 ISO 20022 pain.001과 pacs.008: MX 네이티브 트레저리 API, 구조화 주소, 프로그래머블 유동성이 CIB 트레저리의 자율신경계를 어떻게 재구축하는가."
 item_guid: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026/rss.xml"
 item_pub_date: "Tue, 23 Jun 2026 07:07:07 +0000"
@@ -80,7 +80,7 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026년 ISO 20022 pain.001과 pacs.008 — MX 네이티브 트레저리 API, 구조화 주소, 프로그래머블 유동성이 CIB 트레저리의 자율신경계를 어떻게 재구축하는가."
+twitter_description: "2026년 ISO 20022 pain.001과 pacs.008: MX 네이티브 트레저리 API, 구조화 주소, 프로그래머블 유동성이 CIB 트레저리의 자율신경계를 어떻게 재구축하는가."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -109,7 +109,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>마감 기한은 현실입니다.</strong> SWIFT는 2026년 11월 22일에 크로스보더용 MT 표준을 폐지합니다. 공존 기간은 종료됩니다. 구조화 주소가 의무화됩니다.</li>
-  <li><strong>MX는 와이어 포맷이 아니라 데이터 기층입니다.</strong> pain.001과 pacs.008은 MT103이 결코 담을 수 없던 송금, 목적, 규제, 당사자 데이터를 실어 나릅니다 — 그리고 에이전트는 그 모든 필드를 필요로 합니다.</li>
+  <li><strong>MX는 와이어 포맷이 아니라 데이터 기층입니다.</strong> pain.001과 pacs.008은 MT103이 결코 담을 수 없던 송금, 목적, 규제, 당사자 데이터를 실어 나릅니다: 그리고 에이전트는 그 모든 필드를 필요로 합니다.</li>
   <li><strong>할증 모델이 지각생을 규율할 것입니다.</strong> 코레스폰던트 은행들은 이미 MT-to-MX 변환을 거래세처럼 가격에 반영하고 있습니다. 2026년 4분기에는 그 비용이 마진을 구조적으로 잠식하기 시작합니다.</li>
   <li><strong>트레저리 API는 ISO 우선이어야 합니다.</strong> 필요하다면 pain.001을 JSON으로 감싸십시오. 다만 스키마, 구조화 주소, 목적 코드는 처음부터 끝까지 정본으로 유지하십시오.</li>
 </ul>
@@ -117,17 +117,17 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-> **경영진 요약.** 2026년 11월 22일 SWIFT MT/MX 컷오버까지 다섯 달을 남겨둔 시점에서, ISO 20022는 이전 프로젝트의 단계를 벗어나 코퍼레이트·인베스트먼트 뱅킹 트레저리의 데이터 기층이 되었습니다. RedCompass Labs 준비 현황 조사에서 일정에 뒤처져 있다고 보고된 44%의 은행은 단순한 와이어 포맷 교체에 늦은 것이 아닙니다. 그들이 발신하거나 수신하는 모든 크로스보더 결제에 구조화된 목적 코드, 구조화된 `<PstlAdr>` 주소, CBPR+ 준수 송금 데이터를 실어 보내야 한다는, 이사회가 책임지는 의무에 늦은 것입니다. 이 글은 pain.001을 프로그래머블 유동성 스택의 박동으로 자리매김합니다 — 운영 환경에서 ISO 우선 정본 스키마, 파싱 단계 검증 진입, 그리고 pacs.008을 직접 소비하는 통제 평면이 어떤 모습인지, 그리고 11월 22일에 이를 여전히 변환 문제로 다루며 도착하는 은행이 어떤 규제적 대가를 치르게 되는지를 짚어냅니다.
+> **경영진 요약.** 2026년 11월 22일 SWIFT MT/MX 컷오버까지 다섯 달을 남겨둔 시점에서, ISO 20022는 이전 프로젝트의 단계를 벗어나 코퍼레이트·인베스트먼트 뱅킹 트레저리의 데이터 기층이 되었습니다. RedCompass Labs 준비 현황 조사에서 일정에 뒤처져 있다고 보고된 44%의 은행은 단순한 와이어 포맷 교체에 늦은 것이 아닙니다. 그들이 발신하거나 수신하는 모든 크로스보더 결제에 구조화된 목적 코드, 구조화된 `<PstlAdr>` 주소, CBPR+ 준수 송금 데이터를 실어 보내야 한다는, 이사회가 책임지는 의무에 늦은 것입니다. 이 글은 pain.001을 프로그래머블 유동성 스택의 박동으로 자리매김합니다: 운영 환경에서 ISO 우선 정본 스키마, 파싱 단계 검증 진입, 그리고 pacs.008을 직접 소비하는 통제 평면이 어떤 모습인지, 그리고 11월 22일에 이를 여전히 변환 문제로 다루며 도착하는 은행이 어떤 규제적 대가를 치르게 되는지를 짚어냅니다.
 
 2026년 6월, ISO 20022는 더 이상 이전(migration) 이야기가 아닙니다. 기층 자체입니다. 진지한 모든 코퍼레이트 및 인베스트먼트 뱅크는 이제 `pain.001`, `pacs.008`, `camt.053`을 가장자리에서 변환해야 할 와이어 포맷이 아니라, 트레저리의 기본 데이터 모델로 다룹니다. 그러나 [2026년 11월 22일 SWIFT MT/MX 컷오버](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: ISO 20022 deadlines in 2026 onwards")까지 다섯 달을 앞두고 [세계 은행의 절반 가까이가 일정에 뒤처져 있어](https://financialit.net/news/banking/nearly-half-banks-are-behind-iso-20022 "Financial IT: nearly half of banks behind ISO 20022"), 네트워크가 요구하는 구조화 데이터, 구조화 주소, CBPR+ 의무 사항을 충족하지 못하고 있습니다.
 
-그 숫자 — 가장 최근 산업 조사 기준 44% — 는 올해 크로스보더 결제에서 가장 중요한 단일 사실입니다. 기술 이야기가 아닙니다. 이사회 책임의 문제입니다. 11월 22일에 비구조화 주소 블록을 그대로 둔 채 MT103이나 pain.001 메시지를 발신하는 은행은 MX 전용 코레스폰던트로부터 차단되고, 나머지 은행으로부터는 할증료를 부과받으며, 머신 가독 가능한 목적·송금·규제 데이터에 의존하는 어떤 에이전틱 트레저리 엔진도 가동할 수 없게 됩니다.
+그 숫자, 가장 최근 산업 조사 기준 44%, 는 올해 크로스보더 결제에서 가장 중요한 단일 사실입니다. 기술 이야기가 아닙니다. 이사회 책임의 문제입니다. 11월 22일에 비구조화 주소 블록을 그대로 둔 채 MT103이나 pain.001 메시지를 발신하는 은행은 MX 전용 코레스폰던트로부터 차단되고, 나머지 은행으로부터는 할증료를 부과받으며, 머신 가독 가능한 목적·송금·규제 데이터에 의존하는 어떤 에이전틱 트레저리 엔진도 가동할 수 없게 됩니다.
 
-이 사이트의 2023년 글, [pain.001을 이용한 ISO 20022 준수 결제 파일 생성 자동화](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001)는 pain.001을 생성의 문제로 다뤘습니다. 2026년의 관점은 다릅니다. pain.001은 이제 프로그래머블 유동성 스택의 박동입니다 — [2026 자율 트레저리 지수](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026)가 CIB 트레저리의 자율신경계라 부르는 것입니다. 메시지는 신호입니다. 스키마는 배선입니다.
+이 사이트의 2023년 글, [pain.001을 이용한 ISO 20022 준수 결제 파일 생성 자동화](https://sebastienrousseau.com/2023-09-29-automating-iso-20022-compliant-payment-file-creation-with-pain001)는 pain.001을 생성의 문제로 다뤘습니다. 2026년의 관점은 다릅니다. pain.001은 이제 프로그래머블 유동성 스택의 박동입니다: [2026 자율 트레저리 지수](https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026)가 CIB 트레저리의 자율신경계라 부르는 것입니다. 메시지는 신호입니다. 스키마는 배선입니다.
 
 ## 01. 공존의 종료
 
-SWIFT의 MT/MX 공존 기간은 2026년 11월 22일에 종료됩니다. 그 날짜 이후 FIN MT 크로스보더 카테고리 — MT103, MT202, MT202COV, 그리고 관련 MT9xx 보고 메시지 — 는 크로스보더 용도에서 폐지됩니다. [Banking Vision의 "최종 장" 브리핑](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022 — the final chapter begins")이 이를 정확히 짚습니다. 또 한 번의 연장이 아닙니다. 네트워크의 변환 게이트웨이는 계속 가동되겠지만, 변환된 메시지를 송수신하는 은행은 그 권리에 대해 두 번 비용을 치르게 됩니다 — 한 번은 수수료로, 또 한 번은 잃어버린 데이터 충실도로.
+SWIFT의 MT/MX 공존 기간은 2026년 11월 22일에 종료됩니다. 그 날짜 이후 FIN MT 크로스보더 카테고리 (MT103, MT202, MT202COV, 그리고 관련 MT9xx 보고 메시지) 는 크로스보더 용도에서 폐지됩니다. [Banking Vision의 "최종 장" 브리핑](https://banking.vision/en/iso-20022-the-final-chapter-begins/ "Banking Vision: ISO 20022, the final chapter begins")이 이를 정확히 짚습니다. 또 한 번의 연장이 아닙니다. 네트워크의 변환 게이트웨이는 계속 가동되겠지만, 변환된 메시지를 송수신하는 은행은 그 권리에 대해 두 번 비용을 치르게 됩니다: 한 번은 수수료로, 또 한 번은 잃어버린 데이터 충실도로.
 
 구조적 문제는 데이터입니다. MT103은 70번 필드에 35자 비구조화 송금 정보를, 50K번 필드에 자유 텍스트 주소를 담습니다. pacs.008은 구조화된 채권자 참조가 포함된 `<RmtInf>`, 거리·우편번호·도시·국가 코드를 개별 요소로 담는 `<PstlAdr>`, 그리고 관할별 의무 사항을 위한 `<RgltryRptg>`를 담습니다. 2024년 CBPR+ 강화는 한때 "선택" 필드였던 것들을 "필수" 필드로 바꿔 놓았습니다. MT103으로 변환해 내리는 은행은 발신인 및 수취인 정보에 관한 [FATF 권고 16](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")을 충족하는 데 필요한 데이터를 잃게 됩니다.
 
@@ -135,7 +135,7 @@ SWIFT의 MT/MX 공존 기간은 2026년 11월 22일에 종료됩니다. 그 날�
 
 ## 02. 에이전트를 위한 데이터 기층으로서의 ISO
 
-2026년 트레저리의 흥미로운 작업은 스키마 위에 자리합니다. 프로그래머블 유동성 엔진, 일중 신용 최적화기, 에이전틱 트레저리 워크플로 모두 머신 가독, 스키마 검증된 결제 데이터에 의존합니다. 실무적으로 말하면, 에이전틱 트레저리는 구조화된 `<Purp>` 코드와 송금 데이터를 실시간 자금 수요에 대조 조정함으로써 일중 유동성 포지셔닝을 자동으로 최적화하며 — 사람의 개입 없이 현금을 이동시키거나, 신용 한도를 인출하거나, 실행을 보류합니다. MT103은 이를 공급할 수 없습니다. pacs.008은 가능합니다.
+2026년 트레저리의 흥미로운 작업은 스키마 위에 자리합니다. 프로그래머블 유동성 엔진, 일중 신용 최적화기, 에이전틱 트레저리 워크플로 모두 머신 가독, 스키마 검증된 결제 데이터에 의존합니다. 실무적으로 말하면, 에이전틱 트레저리는 구조화된 `<Purp>` 코드와 송금 데이터를 실시간 자금 수요에 대조 조정함으로써 일중 유동성 포지셔닝을 자동으로 최적화하며: 사람의 개입 없이 현금을 이동시키거나, 신용 한도를 인출하거나, 실행을 보류합니다. MT103은 이를 공급할 수 없습니다. pacs.008은 가능합니다.
 
 [크로스보더 결제용 ISO 20022 조화에 관한 BIS CPMI 보고서](https://www.bis.org/cpmi/publ/d230.pdf "BIS CPMI: harmonised ISO 20022 data requirements")는 정본 메시지·데이터 요건 세트를 2023년에 발표했습니다. 2026년 보충본은 같은 지점을 더 날카로운 어조로 짚습니다. 조화는 더 이상 권고가 아니라, 비용·속도·투명성·접근성에 관한 [G20 크로스보더 결제 로드맵](https://www.bis.org/cpmi/publ/d193.htm "BIS CPMI: G20 cross-border payments roadmap") 목표 달성의 전제 조건입니다. 구조화된 `<Purp>` 코드, 구조화 주소, 구조화 송금 정보가 없으면 에이전트는 추론할 대상이 없습니다. 그저 산문만 남을 뿐입니다.
 
@@ -145,11 +145,11 @@ MX를 걷어내면 에이전트는 눈을 잃습니다.
 
 ## 03. 네이티브 MX 아니면 이등 시민
 
-이번 분기 경제학을 새롭게 짜는 두 가지 운영상 현실이 있습니다. 첫째, 주요 코레스폰던트 은행들은 2026년 4분기부터 MT 전용 거래 상대방에 대한 할증 일정 — 일반적으로 변환 트래픽에 대한 메시지당 가산 수수료, 그리고 CBPR+ 구조화 주소 검증에 실패하는 메시지에 대한 거부 수수료 — 을 발표했습니다. 둘째, SWIFT FINplus 채널은 잘못된 형식의 pacs.008을 곧바로 거부하며, 신규 크로스보더 흐름에 대한 MT 대체 경로는 없습니다.
+이번 분기 경제학을 새롭게 짜는 두 가지 운영상 현실이 있습니다. 첫째, 주요 코레스폰던트 은행들은 2026년 4분기부터 MT 전용 거래 상대방에 대한 할증 일정 (일반적으로 변환 트래픽에 대한 메시지당 가산 수수료, 그리고 CBPR+ 구조화 주소 검증에 실패하는 메시지에 대한 거부 수수료) 을 발표했습니다. 둘째, SWIFT FINplus 채널은 잘못된 형식의 pacs.008을 곧바로 거부하며, 신규 크로스보더 흐름에 대한 MT 대체 경로는 없습니다.
 
 그 결과 지각생 행동의 비용이 프로젝트 초과 지출에서 마진의 반복적 잠식으로 바뀝니다. 월 200만 건의 크로스보더 결제를 처리하는 중견 트랜잭션 뱅크가 메시지당 단 몇 센트의 가산만 부담해도 연간 7자리 추가 비용을 직면합니다. 결제 실패에 따른 고객 경험 비용과, 변환세를 내는 은행이라는 평판 비용은 별개입니다.
 
-CBPR+ 검증 규칙 자체는 협상의 여지가 없습니다. `<Ctry>`와 `<StrtNm>`/`<TwnNm>`/`<PstCd>` 중 최소 하나가 채워진 구조화 `<PstlAdr>`. 발신인 또는 최종 채권자가 법인일 경우 `<OrgId>/<LEI>`에 LEI. ISO 4217 통화 코드. 타임존을 포함한 ISO 8601 날짜. 그 외 어떤 것이든 목적지 은행이 아니라 네트워크 게이트웨이에서 실패합니다 — 즉, 발신 은행이 거부 비용을 부담하고 고객은 결제 실패를 먼저 목격하게 됩니다.
+CBPR+ 검증 규칙 자체는 협상의 여지가 없습니다. `<Ctry>`와 `<StrtNm>`/`<TwnNm>`/`<PstCd>` 중 최소 하나가 채워진 구조화 `<PstlAdr>`. 발신인 또는 최종 채권자가 법인일 경우 `<OrgId>/<LEI>`에 LEI. ISO 4217 통화 코드. 타임존을 포함한 ISO 8601 날짜. 그 외 어떤 것이든 목적지 은행이 아니라 네트워크 게이트웨이에서 실패합니다: 즉, 발신 은행이 거부 비용을 부담하고 고객은 결제 실패를 먼저 목격하게 됩니다.
 
 연착륙은 없습니다.
 
@@ -226,25 +226,25 @@ FATF 권고 16과 CBPR+ 3단계 모두가 크로스보더 발신인·수취인 �
 
 2026년 11월 마감은 쉬운 부분입니다. 어려운 부분은 그 마감이 강제하는 일입니다. 시한에 맞춰 도착하면서도 여전히 pain.001을 변환 문제로 다루는 은행은, 앞으로 10년을 와이어에서 안쪽으로 트레저리 데이터 모델을 다시 짓는 데 쏟게 됩니다. ISO 우선 정본 스키마, 기본값으로서의 구조화 주소, 그리고 pacs.008을 직접 소비하는 프로그래머블 유동성 통제 평면을 갖춰 도착하는 은행은, DORA Article 5 이사회 책임, [Basel III](https://www.bis.org/bcbs/publ/d424.htm "Basel III: finalising post-crisis reforms") 운영 리스크 규율, 그리고 [SR 11-7](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Guidance on Model Risk Management") 모델 거버넌스 아래에서 에이전틱 트레저리를 운영하게 됩니다.
 
-자율신경계라는 표현은 장식이 아닙니다. 트레저리는 보이지 않는 유동성에 대해 추론할 수 없습니다. 에이전트는 파싱할 수 없는 데이터에 대해 행동할 수 없습니다. ISO 20022는 2026년 CIB 트레저리의 배선입니다 — 구조화된 메시지는 활동 전위이고, 스키마는 다음 사고 다음 날 아침 규제 당국이 요구할 감사 추적입니다.
+자율신경계라는 표현은 장식이 아닙니다. 트레저리는 보이지 않는 유동성에 대해 추론할 수 없습니다. 에이전트는 파싱할 수 없는 데이터에 대해 행동할 수 없습니다. ISO 20022는 2026년 CIB 트레저리의 배선입니다: 구조화된 메시지는 활동 전위이고, 스키마는 다음 사고 다음 날 아침 규제 당국이 요구할 감사 추적입니다.
 
 다섯 달. 우회로가 아니라 스키마를 구축하십시오.
 
 ## 참고문헌
 
-Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). 출처: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230 — Harmonised ISO 20022 data requirements")
+Bank for International Settlements, Committee on Payments and Market Infrastructures (2023). *Harmonised ISO 20022 data requirements for enhancing cross-border payments* (CPMI Papers No. 230). 출처: [https://www.bis.org/cpmi/publ/d230.htm](https://www.bis.org/cpmi/publ/d230.htm "BIS CPMI 230: Harmonised ISO 20022 data requirements")
 
 Basel Committee on Banking Supervision (2017). *Basel III: Finalising post-crisis reforms*. Bank for International Settlements. 출처: [https://www.bis.org/bcbs/publ/d424.htm](https://www.bis.org/bcbs/publ/d424.htm "Basel III: Finalising post-crisis reforms")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. 출처: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. 출처: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulation (EU) 2022/2554: DORA")
 
-Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism — Recommendation 16 on wire transfers*. 출처: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")
+Financial Action Task Force (2023). *International standards on combating money laundering and the financing of terrorism: Recommendation 16 on wire transfers*. 출처: [https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html "FATF Recommendations")
 
 Federal Reserve (2011). *SR 11-7 Guidance on Model Risk Management*. 출처: [https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "SR 11-7 Guidance on Model Risk Management")
 
-International Organization for Standardization (2022). *ISO 20022 Financial services — Universal financial industry message scheme*. 출처: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022 — Universal financial industry message scheme")
+International Organization for Standardization (2022). *ISO 20022 Financial services: Universal financial industry message scheme*. 출처: [https://www.iso20022.org](https://www.iso20022.org "ISO 20022: Universal financial industry message scheme")
 
-RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. 출처: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs — ISO 20022 deadlines in 2026 onwards")
+RedCompass Labs (2025). *What now? ISO 20022 deadlines in 2026 onwards*. 출처: [https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/](https://www.redcompasslabs.com/insights/what-now-iso-20022-deadlines-in-2026-onwards/ "RedCompass Labs: ISO 20022 deadlines in 2026 onwards")
 
 SWIFT (2024). *Cross-Border Payments and Reporting Plus (CBPR+) usage guidelines*. 출처: [https://www.swift.com/standards/iso-20022/iso-20022-programme](https://www.swift.com/standards/iso-20022/iso-20022-programme "SWIFT CBPR+ usage guidelines")
 

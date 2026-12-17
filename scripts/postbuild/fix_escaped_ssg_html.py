@@ -61,8 +61,8 @@ _META_NAME_RE = re.compile(r'name=["\']?([A-Za-z0-9_.:-]+)')
 
 # The escaped head run is always this fixed set. Only these names are
 # deduped (keep-first, matching the single copy CI produces) so
-# legitimately repeating metas — the light/dark theme-color pair,
-# og:*/twitter:* property metas — are never touched.
+# legitimately repeating metas: the light/dark theme-color pair,
+# og:*/twitter:* property metas, are never touched.
 _LEAKED_NAMES = frozenset(
     {
         "author",
@@ -81,7 +81,7 @@ def _repair_head(head: str) -> str:
     # The escaped run duplicates metas the head already carries for real
     # (sometimes byte-identical, sometimes with generic site-bio copy).
     # Keep the first tag per leaked name so the local head matches the
-    # single-copy shape CI produces — production keeps the page-specific
+    # single-copy shape CI produces: production keeps the page-specific
     # meta, which always precedes the revived generic one.
     seen: set[str] = set()
 
@@ -133,14 +133,14 @@ def _repair_body(body: str) -> str:
 
     The escaped blob was escaped exactly once by ssg, so a single
     ``html.unescape`` over the whole region restores the authored bytes
-    byte-for-byte — including text entities like the ``&quot;`` JSON inside
+    byte-for-byte: including text entities like the ``&quot;`` JSON inside
     the embedded JSON-LD script some enrich blocks carry (editorial,
     glossary). Tag-by-tag unescaping is NOT enough there: it revives the
     ``<script>`` shell while leaving the escaped JSON inside, producing a
     malformed JSON-LD block.
 
     Region bounds: from the ``&lt;div lang=`` marker to the next literal
-    ``<`` — the blob contains no real tags, so the first raw ``<`` is where
+    ``<``: the blob contains no real tags, so the first raw ``<`` is where
     normal markup resumes. Everything outside these regions (article prose
     quoting markup, <pre>/<code> samples) is untouched by construction.
     """

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Không gian làm việc của văn phòng tài chính hiện đại về đêm — biểu trưng cho trí tuệ giao dịch thống nhất mà BankStatementParser xây dựng từ CAMT, PAIN.001, MT940, OFX, CSV và PDF quét"
+banner_alt: "Không gian làm việc của văn phòng tài chính hiện đại về đêm: biểu trưng cho trí tuệ giao dịch thống nhất mà BankStatementParser xây dựng từ CAMT, PAIN.001, MT940, OFX, CSV và PDF quét"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -73,7 +73,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser và trí tuệ giao dịch kho bạc"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser là bộ công cụ Python mã nguồn mở biến CAMT, PAIN.001, MT940, OFX/QFX, CSV và PDF quét thành một mô hình giao dịch thống nhất mà kho bạc có thể kiểm toán — phân tích quyết định, dự phòng LLM, OCR, xác minh số dư và đánh giá tương tác."
+excerpt: "BankStatementParser là bộ công cụ Python mã nguồn mở biến CAMT, PAIN.001, MT940, OFX/QFX, CSV và PDF quét thành một mô hình giao dịch thống nhất mà kho bạc có thể kiểm toán: phân tích quyết định, dự phòng LLM, OCR, xác minh số dư và đánh giá tương tác."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -89,13 +89,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Tóm tắt bài viết">
 
-**Tóm lược.** Sao kê ngân hàng là bằng chứng vận hành — nhưng chúng đến dưới dạng CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF nguyên bản và PDF quét, mỗi loại với những đặc thù riêng. BankStatementParser là bộ công cụ Python mã nguồn mở thu gọn chúng vào một mô hình giao dịch thống nhất có thể kiểm toán: phân tích ISO 20022 quyết định, dự phòng LLM cho PDF lộn xộn, OCR cho bản quét, xác minh số dư, phân loại và một chế độ đánh giá tương tác mà kho bạc thực sự có thể sử dụng.
+**Tóm lược.** Sao kê ngân hàng là bằng chứng vận hành: nhưng chúng đến dưới dạng CAMT, PAIN.001, MT940, OFX/QFX, CSV, PDF nguyên bản và PDF quét, mỗi loại với những đặc thù riêng. BankStatementParser là bộ công cụ Python mã nguồn mở thu gọn chúng vào một mô hình giao dịch thống nhất có thể kiểm toán: phân tích ISO 20022 quyết định, dự phòng LLM cho PDF lộn xộn, OCR cho bản quét, xác minh số dư, phân loại và một chế độ đánh giá tương tác mà kho bạc thực sự có thể sử dụng.
 
 **Điểm chính:**
 
 - **Mô hình giao dịch thống nhất là sản phẩm.** Phân tích chỉ là phương tiện; đối chiếu, dự báo và kiểm toán mới là mục đích.
 - **Quyết định trước, AI sau.** Định dạng có cấu trúc được phân tích theo quy tắc quyết định; chỉ những PDF lộn xộn mới chạm tới dự phòng LLM/OCR.
-- **Xác minh số dư là cổng tin cậy.** Số dư đầu kỳ + tổng(biến động) = số dư cuối kỳ — nếu không, tệp bị từ chối chứ không được nhập âm thầm.
+- **Xác minh số dư là cổng tin cậy.** Số dư đầu kỳ + tổng(biến động) = số dư cuối kỳ: nếu không, tệp bị từ chối chứ không được nhập âm thầm.
 - **Phân loại là quy trình, không phải một mô hình.** Quy tắc, gợi ý và đánh giá của con người vượt trội phân loại đầu cuối mờ đục.
 - **Mã nguồn mở chính là dấu vết kiểm toán.** Kho bạc và rủi ro có thể soi xét từng quy tắc phân tích, từng dự phòng, từng lời nhắc.
 

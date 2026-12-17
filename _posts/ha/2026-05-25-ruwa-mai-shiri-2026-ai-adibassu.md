@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "ruwa-ruwa mai shiri 2026, tsarin ma'aikatar kuɗi, AI ma'aikatar kuɗi, adibassu da aka mai da su zuwa tokens, ruwa-ruwa na lokaci na ainihi, stablecoins ma'aikatar kuɗi, biyan kuɗi na hanyoyi da yawa, asusu na kwamfuta, banki na ma'amala, motsi na lamuni"
 language: "ha"
-excerpt: "Ruwa-ruwa mai shiri a 2026 yana haɗa hasashen AI, adibassu da aka mai da su zuwa tokens, hanyoyi na lokaci na ainihi, asusu na kwamfuta, stablecoins, da TMS zuwa tsari guda na babban birni mai aiki. Tambayar dabaru ga bankuna ita ce ladabin tsari: wane bayanai, hanyoyi, sarrafawa, alhakai, da ayyukan abokan ciniki sun haɗu — kuma yadda ake shaida tsarin ga abokan ciniki da masu kulawa."
+excerpt: "Ruwa-ruwa mai shiri a 2026 yana haɗa hasashen AI, adibassu da aka mai da su zuwa tokens, hanyoyi na lokaci na ainihi, asusu na kwamfuta, stablecoins, da TMS zuwa tsari guda na babban birni mai aiki. Tambayar dabaru ga bankuna ita ce ladabin tsari: wane bayanai, hanyoyi, sarrafawa, alhakai, da ayyukan abokan ciniki sun haɗu, kuma yadda ake shaida tsarin ga abokan ciniki da masu kulawa."
 last_reviewed: "2026-05-25"
 layout: "report"
 locale: "ha_NG"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-t
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Tsarin ruwa-ruwa mai shiri na 2026 — hasashen AI, ma'aikatar kuɗi ta lokaci na ainihi, motsi kuɗi a hanyoyi da yawa, adibassu tokenised, stablecoins, asusu na kwamfuta, da motsi na lamuni."
+item_description: "Tsarin ruwa-ruwa mai shiri na 2026: hasashen AI, ma'aikatar kuɗi ta lokaci na ainihi, motsi kuɗi a hanyoyi da yawa, adibassu tokenised, stablecoins, asusu na kwamfuta, da motsi na lamuni."
 item_guid: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-25-programmable-liquidity-ai-tokenised-deposits-real-time-treasury-2026/rss.xml"
 item_pub_date: "Mon, 25 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Tsarin ruwa-ruwa mai shiri na 2026 — hasashen AI, ma'aikatar kuɗi ta lokaci na ainihi, motsi kuɗi a hanyoyi da yawa, adibassu tokenised, stablecoins, asusu na kwamfuta, da motsi na lamuni."
+twitter_description: "Tsarin ruwa-ruwa mai shiri na 2026: hasashen AI, ma'aikatar kuɗi ta lokaci na ainihi, motsi kuɗi a hanyoyi da yawa, adibassu tokenised, stablecoins, asusu na kwamfuta, da motsi na lamuni."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>A taƙaice.</strong> Ruwa-ruwa mai shiri a 2026 yana ɗaure hasashen AI, adibassu da aka mai da su zuwa tokens, hanyoyin biyan kuɗi na lokaci na ainihi, asusu na kwamfuta, stablecoins, da treasury management systems zuwa tsari guda na babban birni mai aiki ga kamfanoni. Tambayar dabaru ga bankuna ta sauya daga "wane samfur za a ƙaddamar" zuwa "wane gine-gine za a tsara" — haɗa manufofi, samfur, bayanai, zaɓin hanya, sarrafa haɗari, da shaida zuwa tsarin aiki guda da masu kulawa za su iya bita kuma CFOs su yi amfani da shi. Bankin da zai iya ja, sarrafa, fasalta farashi, shaidawa, da bayyana kowane aikin ma'aikatar kuɗi zai zarce bankin da kawai ya karɓi wani kayan aiki.</p>
+<p class="post-lead-tldr"><strong>A taƙaice.</strong> Ruwa-ruwa mai shiri a 2026 yana ɗaure hasashen AI, adibassu da aka mai da su zuwa tokens, hanyoyin biyan kuɗi na lokaci na ainihi, asusu na kwamfuta, stablecoins, da treasury management systems zuwa tsari guda na babban birni mai aiki ga kamfanoni. Tambayar dabaru ga bankuna ta sauya daga "wane samfur za a ƙaddamar" zuwa "wane gine-gine za a tsara": haɗa manufofi, samfur, bayanai, zaɓin hanya, sarrafa haɗari, da shaida zuwa tsarin aiki guda da masu kulawa za su iya bita kuma CFOs su yi amfani da shi. Bankin da zai iya ja, sarrafa, fasalta farashi, shaidawa, da bayyana kowane aikin ma'aikatar kuɗi zai zarce bankin da kawai ya karɓi wani kayan aiki.</p>
 <p class="post-lead-heading"><strong>Mahimman batutuwa</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Tsarin ma'aikatar kuɗi dabaru ne, ba labari na samfur ba.</strong> Rahotannin Standard Chartered + J.P. Morgan + Oliver Wyman na 2026 sun haɗu kan hoton tsarin aiki guda.</li>
   <li><strong>Ka'idar tsari ita ce ruwa-ruwa mai ci gaba.</strong> Daidaiton da ke zaune, jinkirin sasantawa, FX float, da hawan ƙarshen rana su ne ƙwanƙwasa da aka tsara tsarin shiri ya kawar.</li>
-  <li><strong>Tsarin sarrafawa dole ne ya zama lokaci na ainihi.</strong> Yanke shawara kan ruwa-ruwa, zamba, bin doka, da haɗari na aiki dole ne su gudana cikin sauri na aikin — ba a baya da fayilolin batch ba.</li>
+  <li><strong>Tsarin sarrafawa dole ne ya zama lokaci na ainihi.</strong> Yanke shawara kan ruwa-ruwa, zamba, bin doka, da haɗari na aiki dole ne su gudana cikin sauri na aikin: ba a baya da fayilolin batch ba.</li>
   <li><strong>Ingancin bayanai ya zama fa'ida ta kasuwanci.</strong> Bayanan ISO 20022 da aka tsara, mahallin ma'amala, sigina na ainihi, da logs na bita su ne tushen da kamfanoni suke biya ƙarin kuɗi a kai.</li>
-  <li><strong>Rabe-raben yana kashe.</strong> Gwajin gwaji guda-guda ga kowace hanya / token / amfani da AI yana gina haɗarin aiki na shekaru goma masu zuwa — kawai tsari mai aunawa na tattalin arziki yana cin nasara.</li>
+  <li><strong>Rabe-raben yana kashe.</strong> Gwajin gwaji guda-guda ga kowace hanya / token / amfani da AI yana gina haɗarin aiki na shekaru goma masu zuwa: kawai tsari mai aunawa na tattalin arziki yana cin nasara.</li>
 </ul>
 </aside>
 <!-- lead-end -->

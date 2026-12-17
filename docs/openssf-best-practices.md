@@ -1,4 +1,4 @@
-# OpenSSF Best Practices badge — prepared answers
+# OpenSSF Best Practices badge: prepared answers
 
 The OpenSSF Scorecard check `CII-Best-Practices` scores 0 until this project
 is registered at <https://www.bestpractices.dev> and has earned a badge.
@@ -18,7 +18,7 @@ badge ID to `README.md`; Scorecard picks it up from the API on its next run.
 | Repository | <https://github.com/sebastienrousseau/sebastienrousseau.github.io> |
 | Description | Research and open-source tooling on applied AI, ISO 20022 payments and post-quantum cryptography for financial services, published as a statically generated multilingual site. |
 | Programming languages | Python, Rust, JavaScript |
-| CPE | not applicable — not distributed software |
+| CPE | not applicable: not distributed software |
 
 ## Basics
 
@@ -102,7 +102,7 @@ badge ID to `README.md`; Scorecard picks it up from the API on its next run.
 | `static_analysis_common_vulnerabilities` | Met | CodeQL |
 | `static_analysis_fixed` | Met | CodeQL findings block the merge through required conversation resolution |
 | `static_analysis_often` | Met | every push and pull request |
-| `dynamic_analysis` | Met | `.github/workflows/fuzz.yml` — atheris coverage-guided fuzzing of the front-matter parser and the slug deriver, on every pull request and nightly |
+| `dynamic_analysis` | Met | `.github/workflows/fuzz.yml`: atheris coverage-guided fuzzing of the front-matter parser and the slug deriver, on every pull request and nightly |
 | `dynamic_analysis_unsafe` | N/A | no memory-unsafe code in this repository |
 | `dynamic_analysis_enable_assertions` | Met | the fuzz targets assert their invariants |
 | `dynamic_analysis_fixed` | Met | a fuzz failure blocks the merge and uploads the crash reproducer |

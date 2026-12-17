@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Kayan maɓallin ɓoye-bayanai suna iyo cikin zurfin ruwan shuɗi — alama ce ta kama-yanzu-warware-gobe na saƙonnin biyan kuɗi waɗanda ambulan RSA da ECC ɗinsu ba za su tsira daga kwamfutar ƙididdiga mai dacewa da nazarin ɓoye-bayanai ba"
+banner_alt: "Kayan maɓallin ɓoye-bayanai suna iyo cikin zurfin ruwan shuɗi: alama ce ta kama-yanzu-warware-gobe na saƙonnin biyan kuɗi waɗanda ambulan RSA da ECC ɗinsu ba za su tsira daga kwamfutar ƙididdiga mai dacewa da nazarin ɓoye-bayanai ba"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/lan-pham-4qG2qqXi3tY.webp"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "cryptography bayan quantum, biyan PQC, saurin crypto, tara-yanzu-warware-baya, HNDL, ƙa'idodin bayan quantum na NIST, ML-KEM, ML-DSA, FIPS 203, FIPS 204, ƙaurar hanyar biya, ISO 20022 PQC, maye gurbin SWIFT MT, HSM, faɗuwar PKI, juriya na aiki, Quantum Computing Cybersecurity Preparedness Act"
 language: "ha"
-excerpt: "Tara-yanzu-warware-baya yana mai da saƙonnin biya na yau da TLS ke karewa zuwa fallasa da za a warware gobe. ML-KEM da ML-DSA sun ninka maɓallan RSA da ECC da tsofaffin hanyoyi ke ƙididdige su sau goma — daidaitawa tana haifar da tarwatsewa, jinkiri, da ƙarewar HSM. Yankin ginin 2026 shi ne ko a daidaita ko a maye gurbi kafin agogon tsari ya ƙare."
+excerpt: "Tara-yanzu-warware-baya yana mai da saƙonnin biya na yau da TLS ke karewa zuwa fallasa da za a warware gobe. ML-KEM da ML-DSA sun ninka maɓallan RSA da ECC da tsofaffin hanyoyi ke ƙididdige su sau goma: daidaitawa tana haifar da tarwatsewa, jinkiri, da ƙarewar HSM. Yankin ginin 2026 shi ne ko a daidaita ko a maye gurbi kafin agogon tsari ya ƙare."
 last_reviewed: "2026-05-31"
 layout: "report"
 locale: "ha_NG"
@@ -89,20 +89,20 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Ambulan cryptography da ke ɗauke da biyan SWIFT MT da ISO 20022 an tsara su ne ga RSA-2048 da ECC. Ƙa'idodin bayan quantum na NIST — ML-KEM (FIPS 203) da ML-DSA (FIPS 204) — suna samar da maɓallan jama'a da sa hannu har sau ashirin sun fi girma. Daidaita waɗannan kayan cikin tsofaffin hanyoyi yana haifar da tarwatsewar kunshe-kunshe, ƙarewar HSM, da wutsiyar jinkiri da ƙungiyoyin aiki ba za su iya jurewa ba. Tara-yanzu-warware-baya yana cire damar jiran. Zaɓin ginin da za a iya kāre shi a 2026 shi ne maye gurbi a kan hanyoyin saurin crypto, ba daidaitawa ba.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Ambulan cryptography da ke ɗauke da biyan SWIFT MT da ISO 20022 an tsara su ne ga RSA-2048 da ECC. Ƙa'idodin bayan quantum na NIST, ML-KEM (FIPS 203) da ML-DSA (FIPS 204), suna samar da maɓallan jama'a da sa hannu har sau ashirin sun fi girma. Daidaita waɗannan kayan cikin tsofaffin hanyoyi yana haifar da tarwatsewar kunshe-kunshe, ƙarewar HSM, da wutsiyar jinkiri da ƙungiyoyin aiki ba za su iya jurewa ba. Tara-yanzu-warware-baya yana cire damar jiran. Zaɓin ginin da za a iya kāre shi a 2026 shi ne maye gurbi a kan hanyoyin saurin crypto, ba daidaitawa ba.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan da za a tuna</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>HNDL asara ne na 2026, ba haɗari na 2035 ba.</strong> Zirga-zirgar biyan da aka ɓoye da aka kama yau za a warware ranar da kwamfutar quantum mai dacewa da nazarin cryptography ta zo — kuma agogon tsari ya riga ya fara.</li>
+  <li><strong>HNDL asara ne na 2026, ba haɗari na 2035 ba.</strong> Zirga-zirgar biyan da aka ɓoye da aka kama yau za a warware ranar da kwamfutar quantum mai dacewa da nazarin cryptography ta zo: kuma agogon tsari ya riga ya fara.</li>
   <li><strong>Matsalar girma tana karya tsofaffin hanyoyi.</strong> Maɓallan jama'a na ML-KEM-768 sune bytes 1,184; sa hannun ML-DSA-65 sune bytes 3,309. SWIFT MT da yawancin aiwatarwar ISO 20022 ba a taɓa tsara su don haka ba.</li>
-  <li><strong>Daidaitawa tana da rai na watanni, ba shekaru ba.</strong> Cire RSA daga hanyoyin da ke aiki yana sayar da lokaci ga shirin maye gurbi — ba shi ne maye gurbi ba.</li>
+  <li><strong>Daidaitawa tana da rai na watanni, ba shekaru ba.</strong> Cire RSA daga hanyoyin da ke aiki yana sayar da lokaci ga shirin maye gurbi: ba shi ne maye gurbi ba.</li>
   <li><strong>Saurin crypto shi ne kawai sifar zane mai dorewa.</strong> Zaɓin algorithm dole ya zama ma'aunin sanyi, ba zaton da ke ɗaukar nauyi ba.</li>
-  <li><strong>Faɗuwar PKI shi ne yanayin kasawa na tsari.</strong> Lokacin da algorithm na sa hannu na CA ya karye, kowace shaida da ke ƙarƙashinsa ta daina zama hujja — wannan ne fallasa ta cibiya da ya kamata a sarrafa.</li>
+  <li><strong>Faɗuwar PKI shi ne yanayin kasawa na tsari.</strong> Lokacin da algorithm na sa hannu na CA ya karye, kowace shaida da ke ƙarƙashinsa ta daina zama hujja: wannan ne fallasa ta cibiya da ya kamata a sarrafa.</li>
 </ul>
 <p class="post-lead-related"><strong>Karatun da ya shafi haka:</strong> <a href="/2026-05-18-quantum-cryptography-standards-developments-2026/">Sake Saiti na Cryptography na Quantum a 2026: Ƙa'idodin PQC, Tabbacin QKD, da Aikin Ƙaura da Bankuna Ba Za Su Iya Jinkirtawa Ba</a>, <a href="/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance/">Kāre Littafin: Jagora na Hukumar Gudanarwa kan Ƙaura Bayan Quantum ga Kuɗin Kamfani</a>, <a href="/2026-05-16-best-cloud-infrastructure-architecture-2026/">Mafi Kyawun Ginin Ababen More Rayuwa na Cloud a 2026: Tsari na AI-Native, Multi-Cloud, mai Sanin Quantum ga Sabis na Kuɗi</a>.</p>
 </aside>
 <!-- lead-end -->
 
-Abubuwan cryptography da ke tabbatar da kowane biyan kuɗi na jumla a samarwa yau — RSA, ECDSA, ECDH — suna da kwanan watan ƙarewa. [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") na Amurka ta rubuta wannan kwanan watan ƙarewa cikin dokar sayan tarayya a ƙarshen 2022. [Takardar Aiki ta BIS Mai Lamba 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") ta sanya wannan ƙarewa cikin tsarin kulawa ga bankunan tsakiya. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") da [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") sun buga abubuwan maye gurbi a Agusta 2024.
+Abubuwan cryptography da ke tabbatar da kowane biyan kuɗi na jumla a samarwa yau (RSA, ECDSA, ECDH) suna da kwanan watan ƙarewa. [Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "H.R. 7535") na Amurka ta rubuta wannan kwanan watan ƙarewa cikin dokar sayan tarayya a ƙarshen 2022. [Takardar Aiki ta BIS Mai Lamba 1208 ⧉](https://www.bis.org/publ/work1208.htm "Project Leap: Quantum-proofing the financial system") ta sanya wannan ƙarewa cikin tsarin kulawa ga bankunan tsakiya. [NIST FIPS 203 ⧉](https://csrc.nist.gov/pubs/fips/203/final "Module-Lattice-Based Key-Encapsulation Mechanism Standard") da [FIPS 204 ⧉](https://csrc.nist.gov/pubs/fips/204/final "Module-Lattice-Based Digital Signature Standard") sun buga abubuwan maye gurbi a Agusta 2024.
 
 Kayan biya ba su shanye ma'anar haka ba tukuna.
 
@@ -123,9 +123,9 @@ Wannan labari shi ne shari'ar injiniya ga maye gurbi kan daidaitawa. An rubuta s
 
 ## Tara Yanzu, Warware Baya: Tsarin Barazana da ke Cire Damar Jiran
 
-HNDL yana juyar da jadawalin cryptography na al'ada. Tantance haɗari na al'ada yana tambaya yaushe barazana take faruwa. HNDL yana tambaya yaushe bayanan da aka kama yau za su zama masu amfani ga maƙiyi. Ga saƙonnin biya — sunayen masu karɓa, lambobin asusu, bayanan tura kuɗi na tsari, kayan tantance takunkumi, umarnin kammala biyan cikin banki — tagar hassasin yana da shekaru zuwa shekaru goma. Yawancin wannan zirga-zirgar ana yin rikodi a wani wuri yanzu.
+HNDL yana juyar da jadawalin cryptography na al'ada. Tantance haɗari na al'ada yana tambaya yaushe barazana take faruwa. HNDL yana tambaya yaushe bayanan da aka kama yau za su zama masu amfani ga maƙiyi. Ga saƙonnin biya (sunayen masu karɓa, lambobin asusu, bayanan tura kuɗi na tsari, kayan tantance takunkumi, umarnin kammala biyan cikin banki) tagar hassasin yana da shekaru zuwa shekaru goma. Yawancin wannan zirga-zirgar ana yin rikodi a wani wuri yanzu.
 
-[Jadawalin CNSA 2.0 na NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") yana ba tsarin tsaron ƙasa lokaci har 2035 don kammala miƙa mulki. Masu sa ido na kuɗi suna tafiya kan jadawali masu sauri — [tsammanin PRA kan juriya na aiki ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") suna kallon saurin cryptography a matsayin haɗarin tarawar ɓangare na uku. Tsammanin a 2026 shi ne hanyoyin biya masu mahimmanci za su buga shirin ƙaurar PQC ɗinsu cikin shaidar kansu na juriya.
+[Jadawalin CNSA 2.0 na NSA ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "Commercial National Security Algorithm Suite 2.0") yana ba tsarin tsaron ƙasa lokaci har 2035 don kammala miƙa mulki. Masu sa ido na kuɗi suna tafiya kan jadawali masu sauri: [tsammanin PRA kan juriya na aiki ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21") suna kallon saurin cryptography a matsayin haɗarin tarawar ɓangare na uku. Tsammanin a 2026 shi ne hanyoyin biya masu mahimmanci za su buga shirin ƙaurar PQC ɗinsu cikin shaidar kansu na juriya.
 
 Maƙiyin HNDL ba ya buƙatar CRQC a yau. Maƙiyi yana buƙatar:
 
@@ -154,7 +154,7 @@ Waɗannan lambobi suna haɗawa kai tsaye da hanyoyin kasawa da ba a tsara tsofaf
 - **Ƙarfin HSM.** Sa hannun ML-DSA a kan rundunar HSM da aka shigar yana da hankali sau 3–10× sama da ECDSA a kowace aiki, a kan kayan aiki wanda kasafin kuɗin maɓalli-a-dakika ya riga ya yi zafi yayin tagar batch na ƙarshen rana.
 - **Nauyin sarkar shaida.** Matsayi na CA mai matakai huɗu wanda aka sake bayarwa da sa hannun ML-DSA yana girma daga kusan KB 6 zuwa kusan KB 60. Kowane handshake na TLS zuwa hanyar yana biyan haka.
 
-Hanyar daidaitawa ita ce sarrafa waɗannan ƙuntatawa daban-daban — buffers masu girma a nan, HSMs masu sauri a can, jurewar tarwatsewa a middleboxes. Wannan gada ce ta watanni shida da za a iya kāre. Ba gini ba ne.
+Hanyar daidaitawa ita ce sarrafa waɗannan ƙuntatawa daban-daban: buffers masu girma a nan, HSMs masu sauri a can, jurewar tarwatsewa a middleboxes. Wannan gada ce ta watanni shida da za a iya kāre. Ba gini ba ne.
 
 ## Daidaitawa kan Maye Gurbi: Yanke Shawara da ke Bayyana Shirin
 
@@ -167,7 +167,7 @@ Daidaitawa yana nufin:
 - Buffers na MT masu girma da manufar MTU mai tsaurara kan VPN na biyan kuɗi.
 - Sabuntawar firmware na HSM inda masu samarwa suka goyi bayan abubuwan PQC; cikakken maye gurbin HSM inda ba haka ba.
 
-Za a iya yin wannan aiki. Ba ya warware matsala ta ƙasa, wadda ita ce SWIFT MT da yawancin aiwatarwar ISO 20022 suna ɓoye ambulan cryptography cikin tsarin saƙo da ke ɗaure algorithm. Mika mulki na algorithm na gaba — kuma za a yi ɗaya, lokacin da ML-KEM ta nuna rauni daga ƙarshe ko sabon ƙa'ida ta maye gurbinta — yana gudanar da wannan ƙaurar a kan wadannan hanyoyin.
+Za a iya yin wannan aiki. Ba ya warware matsala ta ƙasa, wadda ita ce SWIFT MT da yawancin aiwatarwar ISO 20022 suna ɓoye ambulan cryptography cikin tsarin saƙo da ke ɗaure algorithm. Mika mulki na algorithm na gaba (kuma za a yi ɗaya, lokacin da ML-KEM ta nuna rauni daga ƙarshe ko sabon ƙa'ida ta maye gurbinta) yana gudanar da wannan ƙaurar a kan wadannan hanyoyin.
 
 Maye gurbi yana nufin amincewa cewa layin cryptography ba sifar tsarin saƙo ba ne. Sifar sabis na ambulan da za a iya raba shi wanda tsarin saƙo yake kira. A bayyane:
 
@@ -198,7 +198,7 @@ Bayanin fallasa ya bambanta da cibiya. Umarnan suna bambanta daidai.
 
 ### Bankuna na Duniya
 
-Bankuna na duniya suna gudanar da rundunonin HSM mafi girma da aka shigar, sarƙoƙin shaida mafi tsawo, da hanyoyin cibiyar sadarwa masu rikitarwa tsakanin abokan kasuwanci. Babban haɗari ba zaɓin algorithm ba ne — shi ne farashin daidaitawa na canza algorithms a cikin ɗaruruwan sabis na ciki da dozin na abokan kasuwanci na waje a lokaci ɗaya.
+Bankuna na duniya suna gudanar da rundunonin HSM mafi girma da aka shigar, sarƙoƙin shaida mafi tsawo, da hanyoyin cibiyar sadarwa masu rikitarwa tsakanin abokan kasuwanci. Babban haɗari ba zaɓin algorithm ba ne: shi ne farashin daidaitawa na canza algorithms a cikin ɗaruruwan sabis na ciki da dozin na abokan kasuwanci na waje a lokaci ɗaya.
 
 Umarni shi ne samar kuɗi ga CA mai iya PQC, iyakar jigila ta saurin crypto, da sabis na sa hannu da aka tsara algorithm a matsayin aikin 2026, kafin a daidaita kowace hanya guda. Daidaitawa sai ta zama canjin samarwa na yau da kullum cikin tsari da aka sani. Ba tare da tsarin ba, kowane daidaita hanya yana sake muhawara waɗannan yanke shawara na gini.
 
@@ -206,17 +206,17 @@ Umarni shi ne samar kuɗi ga CA mai iya PQC, iyakar jigila ta saurin crypto, da 
 
 Bankunan yanki suna da ƙarancin saman algorithm amma rage ma'aikatan ƙwararru. Babban haɗari shi ne ɗaurin mai samar HSM ga algorithms wanda mai samarwa bai yi alkawarin tallafa ba.
 
-Umarni shi ne rubuta tallafin PQC — musamman ML-KEM da ML-DSA, tare da hanyar haɓaka firmware da aka gwada — cikin kowane sabunta kwangilar HSM tun daga 2026 zuwa gaba. Bankunan da basu da wannan sashe suna gadon maye gurbin kayan aiki da aka tilasta a kan jadawalin mai samarwa, ba nasu ba.
+Umarni shi ne rubuta tallafin PQC (musamman ML-KEM da ML-DSA, tare da hanyar haɓaka firmware da aka gwada) cikin kowane sabunta kwangilar HSM tun daga 2026 zuwa gaba. Bankunan da basu da wannan sashe suna gadon maye gurbin kayan aiki da aka tilasta a kan jadawalin mai samarwa, ba nasu ba.
 
 ### Fintechs da PSPs
 
 Masu ba da sabis na biyan kuɗi da fintechs sukan zauna tsakanin abokin kasuwancin banki da tsarin ɗan kasuwa ko tsarin masu amfani na ƙarshe. Fallasarsu ta cryptography ita ce iyakar API a ɓangarorin biyu.
 
-Umarni shi ne buga mu'amalar TLS na cakuda — na al'ada tare da ML-KEM — a ɓangaren da ke fuskantar banki a matsayin ginshiƙai a tattaunawar kasuwanci ta 2026. Fintech ɗin da ke zuwa da haɗin kai na PQC da aka riga aka nuna yana cin nasarar haɗin kai akan fintech wanda bai fara ba tukuna.
+Umarni shi ne buga mu'amalar TLS na cakuda, na al'ada tare da ML-KEM, a ɓangaren da ke fuskantar banki a matsayin ginshiƙai a tattaunawar kasuwanci ta 2026. Fintech ɗin da ke zuwa da haɗin kai na PQC da aka riga aka nuna yana cin nasarar haɗin kai akan fintech wanda bai fara ba tukuna.
 
 ### Masu Baitulmali na Kamfani
 
-Masu baitulmali ba sa gudanar da kayan cryptography kai tsaye. Suna cinye su — kowane API na banki, kowane tura fayil mai aminci, kowace tabbatarwa da aka sa hannu sun dogara da PKI na banki.
+Masu baitulmali ba sa gudanar da kayan cryptography kai tsaye. Suna cinye su: kowane API na banki, kowane tura fayil mai aminci, kowace tabbatarwa da aka sa hannu sun dogara da PKI na banki.
 
 Umarni shi ne ƙara tambayoyi uku ga kowane RFP na banki a 2026: wace algorithms na PQC banki yake amfani da su yau a TLS da ke fuskantar abokin ciniki, menene shirin banki don tabbatarwar biyan kuɗi da aka sa hannu da ML-DSA, da yaya banki yake niyya ya kiyaye tabbatarwar tarihin rikodin da aka sa hannu da zarar RSA ya ƙare. Bankunan da ba za su iya amsa waɗannan tambayoyi ba suna nuna wani abu game da shirye-shiryen injiniya ta ƙasa.
 
@@ -250,17 +250,17 @@ Banki da ya jira yana gadon tagar ƙaura wadda hanya ke bugawa, wadda ta fi gaje
 
 **Menene abu guda mafi tasiri da za a samar kuɗi farko?**
 
-Hukumar shaida ƙasa mai iya PQC, da aka haɗa cikin PKI na yanzu, wadda za ta iya bayar da shaidu na algorithm biyu (RSA tare da ML-DSA) ba tare da rikitar da amincewar samarwa ba. Wannan yana kafa kayan juyawa. Sauran komai — haɓakar jigila, shirin rabe-raben HSM, canje-canjen ambulan-saƙo — za a iya tsara su kewaye da shi.
+Hukumar shaida ƙasa mai iya PQC, da aka haɗa cikin PKI na yanzu, wadda za ta iya bayar da shaidu na algorithm biyu (RSA tare da ML-DSA) ba tare da rikitar da amincewar samarwa ba. Wannan yana kafa kayan juyawa. Sauran komai (haɓakar jigila, shirin rabe-raben HSM, canje-canjen ambulan-saƙo) za a iya tsara su kewaye da shi.
 
 ## Bayanai
 
-- Congress.gov, (2022). [H.R. 7535 — Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
-- NIST, (2024). [FIPS 203 — Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
-- NIST, (2024). [FIPS 204 — Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
-- NIST, (2024). [FIPS 205 — Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
+- Congress.gov, (2022). [H.R. 7535: Quantum Computing Cybersecurity Preparedness Act ⧉](https://www.congress.gov/bill/117th-congress/house-bill/7535/text "Quantum Computing Cybersecurity Preparedness Act").
+- NIST, (2024). [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard ⧉](https://csrc.nist.gov/pubs/fips/203/final "FIPS 203").
+- NIST, (2024). [FIPS 204: Module-Lattice-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/204/final "FIPS 204").
+- NIST, (2024). [FIPS 205: Stateless Hash-Based Digital Signature Standard ⧉](https://csrc.nist.gov/pubs/fips/205/final "FIPS 205").
 - NSA, (2022). [Commercial National Security Algorithm Suite 2.0 ⧉](https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF "CNSA 2.0").
-- BIS, (2024). [Working Paper No. 1208 — Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
-- Bank of England (PRA), (2024). [SS1/21 — Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
+- BIS, (2024). [Working Paper No. 1208: Project Leap: Quantum-proofing the financial system ⧉](https://www.bis.org/publ/work1208.htm "BIS Working Paper 1208").
+- Bank of England (PRA), (2024). [SS1/21: Operational resilience: Impact tolerances for important business services ⧉](https://www.bankofengland.co.uk/prudential-regulation/publication/2021/march/operational-resilience-impact-tolerances-for-important-business-services-ss "PRA SS1/21").
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Game da marubucin"><img alt="Hoton Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Babban masanin fasahar banki yana rubutu kan amfani da AI, ƙaurar ISO 20022, cryptography bayan quantum ga sabis na kuɗi, da sauye-sauyen tsarin na biyan kuɗi na babba.</span><span class="author-credentials">Shekaru 20+ a HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Cikakken bayani</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
@@ -269,8 +269,8 @@ Hukumar shaida ƙasa mai iya PQC, da aka haɗa cikin PKI na yanzu, wadda za ta i
 <h2 id="related-heading" class="related-heading">Karatun da ya shafi haka</h2>
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026" class="related-media" aria-label="Sake Saiti na Cryptography na Quantum a 2026: Ƙa'idodin PQC, Tabbacin QKD, da Aikin Ƙaura da Bankuna Ba Za Su Iya Jinkirtawa Ba" tabindex="-1"><img alt="Taswirar ƙaurar cryptography mai aminci ga quantum na 2026 da ke nuna ƙa'idodin PQC na NIST, aikin yarjejeniyar cakuda, tabbacin QKD, saurin crypto, da matakan haɗari na bayanan banki" src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-18-quantum-cryptography-standards-developments-2026">Sake Saiti na Cryptography na Quantum a 2026: Ƙa'idodin PQC, Tabbacin QKD, da Aikin Ƙaura da Bankuna Ba Za Su Iya Jinkirtawa Ba</a></h3><p><time datetime="2026-05-18">2026-05-18</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Kāre Littafin: Jagora na Hukumar Gudanarwa kan Ƙaura Bayan Quantum ga Kuɗin Kamfani" tabindex="-1"><img alt="Zane na taswirar hanya na ƙaurar cryptography bayan quantum — kayan bankin kamfani da ke canzawa daga RSA zuwa ML-KEM da ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Kāre Littafin: Jagora na Hukumar Gudanarwa kan Ƙaura Bayan Quantum ga Kuɗin Kamfani</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Mafi Kyawun Ginin Ababen More Rayuwa na Cloud a 2026: Tsari na AI-Native, Multi-Cloud, mai Sanin Quantum ga Sabis na Kuɗi" tabindex="-1"><img alt="Zane na ginin cloud mai ginshiƙai shida na 2026 — AI-native, multi-cloud, serverless, edge, DevSecOps, da zane mai dorewa" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Mafi Kyawun Ginin Ababen More Rayuwa na Cloud a 2026: Tsari na AI-Native, Multi-Cloud, mai Sanin Quantum ga Sabis na Kuɗi</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance" class="related-media" aria-label="Kāre Littafin: Jagora na Hukumar Gudanarwa kan Ƙaura Bayan Quantum ga Kuɗin Kamfani" tabindex="-1"><img alt="Zane na taswirar hanya na ƙaurar cryptography bayan quantum, kayan bankin kamfani da ke canzawa daga RSA zuwa ML-KEM da ML-DSA" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-14-securing-the-ledger-post-quantum-migration-corporate-finance">Kāre Littafin: Jagora na Hukumar Gudanarwa kan Ƙaura Bayan Quantum ga Kuɗin Kamfani</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026" class="related-media" aria-label="Mafi Kyawun Ginin Ababen More Rayuwa na Cloud a 2026: Tsari na AI-Native, Multi-Cloud, mai Sanin Quantum ga Sabis na Kuɗi" tabindex="-1"><img alt="Zane na ginin cloud mai ginshiƙai shida na 2026, AI-native, multi-cloud, serverless, edge, DevSecOps, da zane mai dorewa" src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-16-best-cloud-infrastructure-architecture-2026">Mafi Kyawun Ginin Ababen More Rayuwa na Cloud a 2026: Tsari na AI-Native, Multi-Cloud, mai Sanin Quantum ga Sabis na Kuɗi</a></h3><p><time datetime="2026-05-14">2026-05-14</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

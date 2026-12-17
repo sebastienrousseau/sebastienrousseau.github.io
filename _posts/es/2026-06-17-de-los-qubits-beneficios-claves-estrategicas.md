@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Vista del escenario de la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact en Londres — simboliza la transición de la tecnología cuántica desde la investigación en física hacia workflows empresariales listos para producción"
+banner_alt: "Vista del escenario de la 5.ª Cumbre Anual Commercialising Quantum Global 2026 de Economist Impact en Londres: simboliza la transición de la tecnología cuántica desde la investigación en física hacia workflows empresariales listos para producción"
 banner_height: "1938"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp"
@@ -189,7 +189,7 @@ El Dr. Intallura argumentó que el enfoque habitual de «esperar y ver» entre l
 
 - **El ROI a corto plazo es real.** En pruebas empíricas, HSBC ha superado a los modelos que están actualmente en producción, ha conectado el trabajo cuántico con otras áreas del negocio, ha utilizado la cuántica para profundizar las relaciones con algunos de sus mayores clientes y ha atraído nuevo negocio significativo hacia **HSBC Innovation Banking**.
 - **La cuántica tiene una curva de adopción pronunciada.** Construir capacidad, fijar estrategia, asegurar financiación y ejecutar ciclos de experimentación dentro de una organización fuertemente regulada no es tarea corta. Los procesos deben probarse y adaptarse de forma sistemática a la tecnología.
-- **La cuántica es un ecosistema.** Ningún actor llega solo. Cada paper de investigación, POC y piloto que HSBC ha ejecutado se ha hecho en estrecha colaboración con un proveedor cuántico — y, en algunos casos, la colaboración se extiende a la academia, los reguladores y el Gobierno.
+- **La cuántica es un ecosistema.** Ningún actor llega solo. Cada paper de investigación, POC y piloto que HSBC ha ejecutado se ha hecho en estrecha colaboración con un proveedor cuántico: y, en algunos casos, la colaboración se extiende a la academia, los reguladores y el Gobierno.
 
 **Directriz de cierre para el consejo:** *«La capacidad que necesitarán el primer día de la tolerancia a fallos es la capacidad que construyan ahora».*
 
@@ -228,7 +228,7 @@ Para traducir las conclusiones de la cumbre Commercialising Quantum Global 2026 
 ## 07. Preguntas frecuentes
 
 **¿Qué es «harvest now, decrypt later» (SNDL) y por qué importa hoy?**
-SNDL es la práctica de interceptar y almacenar datos cifrados hoy con la intención de descifrarlos más adelante, cuando estén disponibles ordenadores cuánticos criptográficamente relevantes. Los conjuntos de datos sensibles de larga vida — propiedad intelectual, registros de clientes, comunicaciones gubernamentales — ya están en el punto de mira. Migrar a NIST ML-KEM es una decisión fiduciaria que el consejo no puede aplazar.
+SNDL es la práctica de interceptar y almacenar datos cifrados hoy con la intención de descifrarlos más adelante, cuando estén disponibles ordenadores cuánticos criptográficamente relevantes. Los conjuntos de datos sensibles de larga vida (propiedad intelectual, registros de clientes, comunicaciones gubernamentales) ya están en el punto de mira. Migrar a NIST ML-KEM es una decisión fiduciaria que el consejo no puede aplazar.
 
 **¿Por qué el sensado cuántico es la primera ola comercial, y no la computación?**
 Los sensores cuánticos miden constantes físicas con precisión subatómica y no requieren el hardware tolerante a fallos que sí necesita la computación cuántica. Los relojes cuánticos, los gravímetros y los sensores inerciales ya están en despliegue piloto para navegación independiente de GPS, redes eléctricas ultraestables y comunicaciones de espacio profundo.

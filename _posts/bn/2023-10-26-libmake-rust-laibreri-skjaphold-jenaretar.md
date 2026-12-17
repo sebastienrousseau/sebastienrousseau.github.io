@@ -10,7 +10,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Oct 26, 2023"
-description: "LibMake একটি Rust CLI tool যা এক command বা versioned TOML/YAML config file থেকে সম্পূর্ণ library scaffold তৈরি করে — Cargo.toml, doc template-সহ src/lib.rs, test ও benchmark harness এবং GitHub Actions CI।"
+description: "LibMake একটি Rust CLI tool যা এক command বা versioned TOML/YAML config file থেকে সম্পূর্ণ library scaffold তৈরি করে: Cargo.toml, doc template-সহ src/lib.rs, test ও benchmark harness এবং GitHub Actions CI।"
 format-detection: "telephone=no"
 hreflang: "bn"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -53,7 +53,7 @@ atom_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to
 category: "Open Source"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "LibMake একটি Rust CLI tool যা এক command বা versioned TOML/YAML config file থেকে সম্পূর্ণ library scaffold তৈরি করে — Cargo.toml, doc template-সহ src/lib.rs, test ও benchmark harness এবং GitHub Actions CI।"
+item_description: "LibMake একটি Rust CLI tool যা এক command বা versioned TOML/YAML config file থেকে সম্পূর্ণ library scaffold তৈরি করে: Cargo.toml, doc template-সহ src/lib.rs, test ও benchmark harness এবং GitHub Actions CI।"
 item_guid: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_link: "https://sebastienrousseau.com/2023-10-26-libmake-a-code-generator-to-reduce-repetitive-tasks-and-build-high-quality-rust-libraries/rss.xml"
 item_pub_date: "Thu, 26 Oct 2023 11:21:00 +0000"
@@ -88,7 +88,7 @@ site_last_updated: "2023-10-26"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "LibMake একটি open-source Rust CLI tool যা single command বা TOML/YAML config file থেকে সম্পূর্ণ library scaffold তৈরি করে — Cargo.toml, doc-commented src/lib.rs, integration test ও benchmark harness, এবং stable/beta/nightly Rust, clippy, rustfmt ও cargo-audit কভার করা GitHub Actions CI workflow সহ।"
+excerpt: "LibMake একটি open-source Rust CLI tool যা single command বা TOML/YAML config file থেকে সম্পূর্ণ library scaffold তৈরি করে: Cargo.toml, doc-commented src/lib.rs, integration test ও benchmark harness, এবং stable/beta/nightly Rust, clippy, rustfmt ও cargo-audit কভার করা GitHub Actions CI workflow সহ।"
 last_reviewed: "2026-05-24"
 ---
 
@@ -97,7 +97,7 @@ last_reviewed: "2026-05-24"
 <p class="post-lead-tldr"><strong>সংক্ষেপে.</strong> <a href="https://github.com/sebastienrousseau/libmake">LibMake</a> একটি open-source Rust CLI tool (<code>cargo install libmake</code>) যা CLI flag বা versioned config file (TOML, YAML, JSON বা CSV) থেকে production-ready library scaffold তৈরি করে। এক invocation-এ Cargo.toml, src/lib.rs, tests/, benches/ এবং GitHub Actions CI workflow-সহ সম্পূর্ণ project structure তৈরি হয়।</p>
 <p class="post-lead-heading"><strong>মূল বিষয়াবলি</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>শুধু Cargo.toml নয়, সম্পূর্ণ scaffold.</strong> LibMake pre-populated module doc comment ও <code>#![doc = include_str!("../README.md")]</code> সহ src/lib.rs, integration test file, Criterion benchmark harness, CONTRIBUTING.md এবং MIT/Apache-2.0 dual-licence file তৈরি করে — generation-এর পরপরই <code>cargo test</code> ও <code>cargo bench</code> চালানোর জন্য দরকারি সবকিছু।</li>
+  <li><strong>শুধু Cargo.toml নয়, সম্পূর্ণ scaffold.</strong> LibMake pre-populated module doc comment ও <code>#![doc = include_str!("../README.md")]</code> সহ src/lib.rs, integration test file, Criterion benchmark harness, CONTRIBUTING.md এবং MIT/Apache-2.0 dual-licence file তৈরি করে: generation-এর পরপরই <code>cargo test</code> ও <code>cargo bench</code> চালানোর জন্য দরকারি সবকিছু।</li>
   <li><strong>Config-file mode team-level template সক্ষম করে.</strong> repository-তে <code>libmake.toml</code> commit করলে scaffold generation reproducible হয়: প্রত্যেক developer <code>libmake --config libmake.toml</code> চালিয়ে একই structure পায়, shared mental checklist ছাড়াই convention enforce হয়।</li>
   <li><strong>GitHub Actions workflow পুরো Rust CI matrix কভার করে.</strong> generated workflow stable, beta ও nightly toolchain-এ test job, <code>-D warnings</code> সহ clippy linting, rustfmt format check এবং dependency vulnerability scanning-এর জন্য cargo-audit অন্তর্ভুক্ত করে।</li>
   <li><strong>Tera template user override করা যায়.</strong> LibMake internally Tera templating engine ব্যবহার করে; <code>--template</code> flag দিয়ে custom template directory দেওয়া যায়, তাই non-standard directory layout বা অতিরিক্ত file requirement থাকা team default output-এ আটকে থাকে না।</li>
@@ -214,7 +214,7 @@ nightly job-এ `continue-on-error: true` থাকে, তাই nightly regres
 
 ## Tera দিয়ে templating
 
-LibMake সব generated file render করতে [Tera](https://keats.github.io/tera/) template engine ব্যবহার করে — Rust-এর জন্য Jinja2-like syntax। প্রতিটি template context হিসেবে পুরো config struct পায়:
+LibMake সব generated file render করতে [Tera](https://keats.github.io/tera/) template engine ব্যবহার করে: Rust-এর জন্য Jinja2-like syntax। প্রতিটি template context হিসেবে পুরো config struct পায়:
 
 ```
 {{ name }}            → my_library
@@ -229,12 +229,12 @@ LibMake সব generated file render করতে [Tera](https://keats.github.io
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-custom directory-কে default template structure mirror করতে হবে (একই filename)। custom directory-তে থাকা যেকোনো file সংশ্লিষ্ট built-in template override করে; custom directory-তে না থাকা file built-in version-এ fallback করে। এতে partial override সম্ভব — যেমন default src/lib.rs ও Cargo.toml template রেখে শুধু CI workflow template বদলানো।
+custom directory-কে default template structure mirror করতে হবে (একই filename)। custom directory-তে থাকা যেকোনো file সংশ্লিষ্ট built-in template override করে; custom directory-তে না থাকা file built-in version-এ fallback করে। এতে partial override সম্ভব: যেমন default src/lib.rs ও Cargo.toml template রেখে শুধু CI workflow template বদলানো।
 
 ## প্রায়শই জিজ্ঞাসিত প্রশ্ন
 
 **LibMake কীভাবে `cargo new --lib` থেকে আলাদা?**
-`cargo new --lib` শুধু `Cargo.toml` এবং `src/lib.rs`-সহ একটি minimal project তৈরি করে (যেখানে একটি `#[cfg(test)]` block থাকে)। LibMake full structure তৈরি করে — integration tests, benchmarks, CI, CONTRIBUTING.md, dual-licence files এবং properly documented src/lib.rs — placeholder নয়, project-এর actual metadata দিয়ে configured।
+`cargo new --lib` শুধু `Cargo.toml` এবং `src/lib.rs`-সহ একটি minimal project তৈরি করে (যেখানে একটি `#[cfg(test)]` block থাকে)। LibMake full structure তৈরি করে: integration tests, benchmarks, CI, CONTRIBUTING.md, dual-licence files এবং properly documented src/lib.rs: placeholder নয়, project-এর actual metadata দিয়ে configured।
 
 **LibMake কি existing Cargo workspace-এর সঙ্গে ব্যবহার করা যায়?**
 LibMake standalone crate directory তৈরি করে। generated crate-কে existing workspace-এ যোগ করতে root `Cargo.toml`-এর workspace `members` array-তে output path যোগ করুন। LibMake existing workspace file modify করে না।
@@ -247,12 +247,12 @@ LibMake `--edition` ও `--rustversion`-এর জন্য যেকোনো s
 
 ## তথ্যসূত্র
 
-1. Rousseau, S. *LibMake — repetitive task কমিয়ে high-quality Rust library তৈরি করার code generator*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: repetitive task কমিয়ে high-quality Rust library তৈরি করার code generator*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — Jinja2 ও Django template দ্বারা অনুপ্রাণিত template engine*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: Jinja2 ও Django template দ্বারা অনুপ্রাণিত template engine*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="লেখক সম্পর্কে"><img alt="Sebastien Rousseau-এর প্রতিকৃতি" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">সিনিয়র ব্যাংকিং প্রযুক্তিবিদ; প্রয়োগকৃত AI, ISO 20022 মাইগ্রেশন, আর্থিক পরিষেবার জন্য পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি এবং wholesale payments-এর কাঠামোগত রূপান্তর নিয়ে লেখেন।</span><span class="author-credentials">HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA এবং Virgin Group জুড়ে ২০ বছরের বেশি অভিজ্ঞতা। <a href="/about/index.html">পূর্ণ প্রোফাইল</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

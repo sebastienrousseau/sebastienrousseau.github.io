@@ -73,7 +73,7 @@ twitter_image_alt: "Logo Sebastiena Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "FiDA: open finance to rynek, a nie API"
 twitter_url: "https://sebastienrousseau.com/2026-07-31-fida-open-finance-data-sharing-schemes-banks-2026"
-excerpt: "Pod PSD2 bank mógł zapewnić zgodność sam: endpoint, specyfikacja, koniec. FiDA nie zna drogi jednostronnej — zgodność biegnie przez system projektowany teraz."
+excerpt: "Pod PSD2 bank mógł zapewnić zgodność sam: endpoint, specyfikacja, koniec. FiDA nie zna drogi jednostronnej: zgodność biegnie przez system projektowany teraz."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -85,12 +85,12 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 kazała bankom zbudować API. FiDA każe im wejść na rynek.
 
-**W reżimie PSD2 bank mógł zapewnić zgodność samodzielnie.** Zbudować endpoint, opublikować specyfikację, osiągnąć wymagany poziom dostępności, koniec. Projekt rozporządzenia Komisji Europejskiej o dostępie do danych finansowych (Financial Data Access, FiDA) tę opcję usuwa. Zgodność biegnie przez system udostępniania danych finansowych — umowę ramową negocjowaną między posiadaczami danych, użytkownikami danych i przedstawicielami klientów — a żadna instytucja nie utworzy go sama. Praca techniczna to mniejsza połowa. Większa to negocjacje handlowe o zakres, standardy, odpowiedzialność i cenę. Toczą się teraz, podczas gdy większość banków czeka na tekst końcowy.
+**W reżimie PSD2 bank mógł zapewnić zgodność samodzielnie.** Zbudować endpoint, opublikować specyfikację, osiągnąć wymagany poziom dostępności, koniec. Projekt rozporządzenia Komisji Europejskiej o dostępie do danych finansowych (Financial Data Access, FiDA) tę opcję usuwa. Zgodność biegnie przez system udostępniania danych finansowych (umowę ramową negocjowaną między posiadaczami danych, użytkownikami danych i przedstawicielami klientów) a żadna instytucja nie utworzy go sama. Praca techniczna to mniejsza połowa. Większa to negocjacje handlowe o zakres, standardy, odpowiedzialność i cenę. Toczą się teraz, podczas gdy większość banków czeka na tekst końcowy.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA to nie PSD2 z dłuższą listą endpointów. Trzy różnice strukturalne zmieniają sens zgodności: dostępem rządzi system, do którego trzeba przystąpić, a nie interfejs, który buduje się samemu; posiadacze danych mogą żądać rozsądnego wynagrodzenia, więc dostęp staje się produktem z ceną, a nie darmowym obowiązkiem; a zakres sięga kredytów hipotecznych, oszczędności, inwestycji, emerytur i ubezpieczeń innych niż na życie — produktów, na których banki faktycznie zarabiają. Tekst wciąż jest w trilogu, ale systemy, które zdefiniują standardy, projektuje się już teraz, i to tam leży dźwignia.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA to nie PSD2 z dłuższą listą endpointów. Trzy różnice strukturalne zmieniają sens zgodności: dostępem rządzi system, do którego trzeba przystąpić, a nie interfejs, który buduje się samemu; posiadacze danych mogą żądać rozsądnego wynagrodzenia, więc dostęp staje się produktem z ceną, a nie darmowym obowiązkiem; a zakres sięga kredytów hipotecznych, oszczędności, inwestycji, emerytur i ubezpieczeń innych niż na życie: produktów, na których banki faktycznie zarabiają. Tekst wciąż jest w trilogu, ale systemy, które zdefiniują standardy, projektuje się już teraz, i to tam leży dźwignia.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Zgodności nie da się osiągnąć jednostronnie.</strong> System udostępniania danych finansowych to wielostronna umowa ramowa obejmująca standardy, wymogi interfejsu, podział odpowiedzialności i rozstrzyganie sporów. Członkostwo jest drogą do zgodności.</li>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Każda strategia oparta na FiDA musi zacząć się od uczciwego opisu tego, gdzie ten akt faktycznie jest.
 
-Komisja zaproponowała ją w **czerwcu 2023 roku**, obok pakietu płatniczego niosącego PSD3 i rozporządzenie o usługach płatniczych. Na początku 2025 roku przeciekły projekt programu prac Komisji sugerował, że FiDA może zostać wycofana — relacjonowano to wówczas jako odpowiedź na obawy o obciążenie unijnych instytucji finansowych. Końcowy program prac zachował ją wśród projektów oczekujących, a negocjacje trwały dalej. Przeszła przez rozmowy trójstronne (trilog), instytucje pracują nad porozumieniem politycznym, a obowiązki mają wchodzić etapami po przyjęciu aktu, w miarę powstawania systemów.
+Komisja zaproponowała ją w **czerwcu 2023 roku**, obok pakietu płatniczego niosącego PSD3 i rozporządzenie o usługach płatniczych. Na początku 2025 roku przeciekły projekt programu prac Komisji sugerował, że FiDA może zostać wycofana: relacjonowano to wówczas jako odpowiedź na obawy o obciążenie unijnych instytucji finansowych. Końcowy program prac zachował ją wśród projektów oczekujących, a negocjacje trwały dalej. Przeszła przez rozmowy trójstronne (trilog), instytucje pracują nad porozumieniem politycznym, a obowiązki mają wchodzić etapami po przyjęciu aktu, w miarę powstawania systemów.
 
 Z tej historii wynikają dwie rzeczy i ciągną w przeciwne strony.
 
 Projekt jest **politycznie odporny, ale nie politycznie bezpieczny**, więc program, który zakłada, że obecny tekst wyjdzie z negocjacji bez zmian, jest narażony. Zakres, harmonogram i mechanizm wynagrodzenia to dokładnie te przepisy, które w trilogu się przesuwają.
 
-Jednocześnie największe szanse przetrwania mają elementy **strukturalne** — zarządzanie oparte na systemach, panele zarządzania zgodami, wynagrodzenie co do zasady — bo to architektura projektu, a nie jego parametry. To także elementy o najdłuższym czasie budowy.
+Jednocześnie największe szanse przetrwania mają elementy **strukturalne** (zarządzanie oparte na systemach, panele zarządzania zgodami, wynagrodzenie co do zasady) bo to architektura projektu, a nie jego parametry. To także elementy o najdłuższym czasie budowy.
 
 Właściwa postawa to zatem ani „czekać na tekst końcowy", ani „budować pod obecny projekt". To budować zdolności, których wymaga każda prawdopodobna wersja, i być tam, gdzie decyduje się o parametrach.
 
@@ -179,7 +179,7 @@ Trzy zdolności decydują o czasie realizacji i żadna z nich nie zależy od tek
 
 **Normalizacja danych produktowych.** System zdefiniuje wspólne formaty. Jakiekolwiek się okażą, mapowanie starych danych produktowych do *dowolnego* standardu zewnętrznego jest tą samą pracą i jest największą pozycją w planie.
 
-**Stan zgód jako infrastruktura.** Panel to widok. Pod spodem musi leżeć trwały, audytowalny zapis tego, która zgoda została udzielona, przez kogo, na jakie dane, na jak długo i kiedy została wycofana — odpytywalny w czasie rzeczywistym przez każdy system obsługujący zapytanie. Instytucje, które budują panel przed rejestrem zgód, budują coś, co będą musiały zbudować drugi raz.
+**Stan zgód jako infrastruktura.** Panel to widok. Pod spodem musi leżeć trwały, audytowalny zapis tego, która zgoda została udzielona, przez kogo, na jakie dane, na jak długo i kiedy została wycofana: odpytywalny w czasie rzeczywistym przez każdy system obsługujący zapytanie. Instytucje, które budują panel przed rejestrem zgód, budują coś, co będą musiały zbudować drugi raz.
 
 ## Podręcznik operacyjny
 
@@ -188,7 +188,7 @@ Trzy zdolności decydują o czasie realizacji i żadna z nich nie zależy od tek
 3. **Zacznij scalanie tożsamości, zanim ustali się zakres.** Każda wersja FiDA wymaga wiedzy, że twój klient to jeden klient. Nic w tej sprawie nie zmieni się w trilogu.
 4. **Zbuduj rejestr zgód, a nie panel.** Widoczny artefakt to tydzień pracy front-endu. Zapis pod spodem to element rozciągnięty na dwa lata.
 5. **Zinwentaryzuj silosy uczciwie.** Ustal, które produkty objęte zakresem w ogóle nie potrafią dziś wytworzyć ustrukturyzowanych, aktualnych danych. Ta lista to prawdziwy plan programu.
-6. **Śledź zakres, a nie nagłówki.** Parametry, które najpewniej przesuną się w trilogu — które produkty, które dane, jaki harmonogram — to dokładnie te, które twój plan powinien wchłonąć bez przeprojektowania.
+6. **Śledź zakres, a nie nagłówki.** Parametry, które najpewniej przesuną się w trilogu (które produkty, które dane, jaki harmonogram) to dokładnie te, które twój plan powinien wchłonąć bez przeprojektowania.
 
 PSD2 nauczyła banki traktować otwarte dane jako koszt zgodności do zminimalizowania. Ten odruch to zły punkt wyjścia. Gdy dostęp ma cenę, zakres ustala się w negocjacjach, a całość obejmuje produkty, na których bank faktycznie zarabia, instytucje traktujące to jak rynek będą dyktować warunki tym, które traktują to jak ciężar.
 
@@ -207,7 +207,7 @@ Umową ramową między posiadaczami danych, użytkownikami danych oraz przedstaw
 Części, których wymaga każda wersja: scalanie tożsamości klienta w silosach produktowych, normalizację starych danych produktowych w stronę standardu zewnętrznego oraz trwały rejestr zgód pod panelem. Żadna z nich nie zależy od tego, jak ustali się zakres czy harmonogram, a wszystkie trzy mają długi czas realizacji.
 
 **Opierać się FiDA czy w nią wejść?**  
-Opieranie się projektowi, który przetrwał już próbę wycofania, to słabe wykorzystanie pozostałego okna. Produktywniejsze pytanie brzmi, czy twoja instytucja jest w segmentach, na których ci zależy, netto posiadaczem danych, czy netto użytkownikiem danych — bo to przesądza, czy chcesz metodyki wynagrodzenia wysokiej, czy niskiej, a ten spór rozstrzyga się w systemie, a nie w Brukseli.
+Opieranie się projektowi, który przetrwał już próbę wycofania, to słabe wykorzystanie pozostałego okna. Produktywniejsze pytanie brzmi, czy twoja instytucja jest w segmentach, na których ci zależy, netto posiadaczem danych, czy netto użytkownikiem danych: bo to przesądza, czy chcesz metodyki wynagrodzenia wysokiej, czy niskiej, a ten spór rozstrzyga się w systemie, a nie w Brukseli.
 
 ## Bibliografia
 

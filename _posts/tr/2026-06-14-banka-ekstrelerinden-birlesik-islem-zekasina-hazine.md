@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Gece modern bir finans ofis çalışma alanı — BankStatementParser'ın CAMT, pain.001, MT940, OFX, CSV ve taranmış PDF'lerden inşa ettiği birleşik işlem zekasını simgeliyor"
+banner_alt: "Gece modern bir finans ofis çalışma alanı: BankStatementParser'ın CAMT, pain.001, MT940, OFX, CSV ve taranmış PDF'lerden inşa ettiği birleşik işlem zekasını simgeliyor"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA.webp"
@@ -74,7 +74,7 @@ twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "BankStatementParser ve Hazine İçin İşlem Zekası"
 twitter_url: "https://sebastienrousseau.com/2026-06-14-bankstatementparser-transaction-intelligence-treasury-open-source-2026"
-excerpt: "BankStatementParser; CAMT, pain.001, MT940, OFX/QFX, CSV ve taranmış PDF'leri hazinenin denetleyebileceği birleşik bir işlem modeline dönüştüren açık kaynak Python araç setidir — deterministik parser'lar, LLM yedeği, OCR, bakiye doğrulaması ve inceleme."
+excerpt: "BankStatementParser; CAMT, pain.001, MT940, OFX/QFX, CSV ve taranmış PDF'leri hazinenin denetleyebileceği birleşik bir işlem modeline dönüştüren açık kaynak Python araç setidir: deterministik parser'lar, LLM yedeği, OCR, bakiye doğrulaması ve inceleme."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,13 +90,13 @@ site_software: "Static Site Generator, Rust"
 <!-- lead-start -->
 <aside class="lead" aria-label="Bir bakışta">
 
-**Özet.** Banka ekstreleri operasyonel kanıttır — ancak CAMT, pain.001, MT940, OFX/QFX, CSV, doğal PDF ve taranmış PDF olarak gelirler ve her birinin kendine özgü tuhaflıkları vardır. BankStatementParser, bunları denetlenebilir tek bir işlem modeline indirgeyen açık kaynak Python araç setidir: deterministik ISO 20022 parser'ları, dağınık PDF'ler için LLM yedeği, taramalar için OCR, bakiye doğrulaması, kategorizasyon ve hazinenin gerçekten kullanabileceği etkileşimli inceleme modu.
+**Özet.** Banka ekstreleri operasyonel kanıttır: ancak CAMT, pain.001, MT940, OFX/QFX, CSV, doğal PDF ve taranmış PDF olarak gelirler ve her birinin kendine özgü tuhaflıkları vardır. BankStatementParser, bunları denetlenebilir tek bir işlem modeline indirgeyen açık kaynak Python araç setidir: deterministik ISO 20022 parser'ları, dağınık PDF'ler için LLM yedeği, taramalar için OCR, bakiye doğrulaması, kategorizasyon ve hazinenin gerçekten kullanabileceği etkileşimli inceleme modu.
 
 **Temel çıkarımlar:**
 
 - **Birleşik işlem modeli ürünün kendisidir.** Parsing araçtır; mutabakat, tahminleme ve denetim amaçtır.
 - **Önce deterministik, sonra AI.** Yapılandırılmış formatlar deterministik olarak parse edilir; yalnızca dağınık PDF'ler LLM/OCR yedeğine ulaşır.
-- **Bakiye doğrulaması güven kapısıdır.** Açılış + sum(hareketler) = kapanış — aksi takdirde dosya reddedilir, sessizce içe aktarılmaz.
+- **Bakiye doğrulaması güven kapısıdır.** Açılış + sum(hareketler) = kapanış: aksi takdirde dosya reddedilir, sessizce içe aktarılmaz.
 - **Kategorizasyon bir model değil, bir iş akışıdır.** Kurallar, öneriler ve insan incelemesi, opak uçtan uca sınıflandırmayı geride bırakır.
 - **Açık kaynak denetim izidir.** Hazine ve risk her parsing kuralını, her yedeği, her prompt'u inceleyebilir.
 

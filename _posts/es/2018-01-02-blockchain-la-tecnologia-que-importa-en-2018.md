@@ -68,7 +68,7 @@ La versatilidad de la blockchain ha generado aplicaciones innovadoras en todos l
 
 ### Obstáculos persistentes para la adopción masiva
 
-Aunque transformadora, la blockchain presenta limitaciones —regulación, interoperabilidad, complejidad y escalabilidad— que frenan la adopción masiva.
+Aunque transformadora, la blockchain presenta limitaciones (regulación, interoperabilidad, complejidad y escalabilidad) que frenan la adopción masiva.
 
 La falta de claridad regulatoria entre jurisdicciones inhibe la inversión institucional. Resolver los desafíos relacionados con la privacidad y la gestión de datos es crucial. La seguridad de la red y el consumo energético también requieren atención a medida que la blockchain escala.
 
@@ -82,7 +82,7 @@ La blockchain parece dispuesta a continuar su crecimiento exponencial a medida q
 
 Se espera que la tecnología se extienda a través de los sectores económicos, con un fuerte crecimiento proyectado especialmente en finanzas, cadenas logísticas y sanidad. Pero una innovación responsable es esencial.
 
-Con vientos favorables —políticas de apoyo, soluciones de interoperabilidad y diseño centrado en el usuario— que superen las limitaciones actuales, la blockchain podría recablear profundamente la manera en que la sociedad registra, transfiere y distribuye el valor.
+Con vientos favorables (políticas de apoyo, soluciones de interoperabilidad y diseño centrado en el usuario) que superen las limitaciones actuales, la blockchain podría recablear profundamente la manera en que la sociedad registra, transfiere y distribuye el valor.
 
 ## Conclusión
 

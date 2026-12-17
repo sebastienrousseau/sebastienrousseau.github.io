@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Pracownik biurowy z asystentem głosowym i laptopem — symbol ustrukturyzowanych, czytelnych maszynowo komunikatów płatności międzybankowych, które automatyzacja pacs.008 czyni programowalnymi"
+banner_alt: "Pracownik biurowy z asystentem głosowym i laptopem: symbol ustrukturyzowanych, czytelnych maszynowo komunikatów płatności międzybankowych, które automatyzacja pacs.008 czyni programowalnymi"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/tyler-prahm-lmV3gJSAgbo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 15, 2026"
-description: "pacs008 to biblioteka Python open source automatyzująca generowanie i walidację komunikatów ISO 20022 pacs.008 FI-to-FI — adresy ustrukturyzowane, koperty BAH head.001, sumy kontrolne BIC/LEI/IBAN, śledzenie UETR przez OpenTelemetry — gotowa na cutover SWIFT listopad 2026."
+description: "pacs008 to biblioteka Python open source automatyzująca generowanie i walidację komunikatów ISO 20022 pacs.008 FI-to-FI: adresy ustrukturyzowane, koperty BAH head.001, sumy kontrolne BIC/LEI/IBAN, śledzenie UETR przez OpenTelemetry: gotowa na cutover SWIFT listopad 2026."
 format-detection: "telephone=no"
 hreflang: "pl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Automatyzacja pacs.008 dla ery ISO 20022"
 twitter_url: "https://sebastienrousseau.com/2026-06-15-pacs008-automation-iso-20022-interbank-payments-2026"
 
-excerpt: "pacs008 to zestaw narzędzi Python open source, który czyni komunikaty ISO 20022 FI-to-FI przelewu kredytowego klienta programowalnymi — adresy ustrukturyzowane, walidacja, routing, hooki zgodności i termin SWIFT z listopada 2026 wbudowane jako domyślne."
+excerpt: "pacs008 to zestaw narzędzi Python open source, który czyni komunikaty ISO 20022 FI-to-FI przelewu kredytowego klienta programowalnymi: adresy ustrukturyzowane, walidacja, routing, hooki zgodności i termin SWIFT z listopada 2026 wbudowane jako domyślne."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Pomost między danymi finansowymi z systemów legacy a ustrukturyzowanym komunikatem międzybankowym, zbudowany jako audytowalny pipeline Python z walidacją schematu.
 
-Otwartoźródłowym punktem odniesienia dla tego artykułu jest [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008 — biblioteka Python open source"). Repozytorium pozycjonowane jest jako biblioteka Python automatyzująca komunikaty XML ISO 20022 pacs.008 FI-to-FI przelewu kredytowego klienta.
+Otwartoźródłowym punktem odniesienia dla tego artykułu jest [pacs008 ⧉](https://github.com/sebastienrousseau/pacs008 "pacs008: biblioteka Python open source"). Repozytorium pozycjonowane jest jako biblioteka Python automatyzująca komunikaty XML ISO 20022 pacs.008 FI-to-FI przelewu kredytowego klienta.
 
 ## Dlaczego ten projekt open source ma znaczenie w 2026
 
@@ -147,7 +147,7 @@ je w domyśle w kodzie.
 środowisk płatniczych polega na wygenerowaniu komunikatu i dopiero potem jego
 sprawdzeniu, bo tak ukształtowany jest proces przeglądu: powstaje plik, ktoś go
 ogląda, wyjątki trafiają do kolejki. Taka kolejność gwarantuje, że wady zostaną
-znalezione w punkcie najmniejszej dźwigni — gdy praca nad złożeniem komunikatu
+znalezione w punkcie najmniejszej dźwigni: gdy praca nad złożeniem komunikatu
 jest już wykonana, a często gdy komunikat opuścił już instytucję. Walidacja
 najpierw oznacza, że niezgodny adres albo błędny IBAN staje się błędem builda, a
 nie odrzuceniem w sieci.
@@ -165,8 +165,8 @@ są kontraktem; wszystko inne to drugie źródło prawdy, które czeka, by mu
 zaprzeczyć.
 
 **Celuje w CI, a nie w krok przeglądu.** Walidator, o którego uruchomieniu ktoś
-musi pamiętać, to walidator, który przestaje być uruchamiany pod presją terminów
-— czyli dokładnie wtedy, gdy liczy się najbardziej.
+musi pamiętać, to walidator, który przestaje być uruchamiany pod presją terminów:
+czyli dokładnie wtedy, gdy liczy się najbardziej.
 
 To, czego biblioteka celowo nie robi, jest równie celowe. To zestaw narzędzi
 warstwy komunikatów. Nie zastępuje silnika płatności, systemu screeningu sankcji
@@ -209,7 +209,7 @@ Wykorzystując bibliotekę Python open source, instytucje uzyskują istotne korz
 
 ## Projektowanie ograniczonego pipeline'u międzybankowego
 
-Główną podatnością w rozliczeniach międzybankowych jest „niekontrolowane generowanie wsadowe” — wytwarzanie plików bez jasnej, ograniczonej pętli weryfikacji. pacs008 zaprojektowano tak, aby działał jako rdzeniowy silnik walidacji wewnątrz ściśle kontrolowanego, wieloetapowego pipeline'u transakcyjnego.
+Główną podatnością w rozliczeniach międzybankowych jest „niekontrolowane generowanie wsadowe”: wytwarzanie plików bez jasnej, ograniczonej pętli weryfikacji. pacs008 zaprojektowano tak, aby działał jako rdzeniowy silnik walidacji wewnątrz ściśle kontrolowanego, wieloetapowego pipeline'u transakcyjnego.
 
 Poniższy przepływ operacyjny pokazuje, jak surowe dane transakcyjne przechodzą przez pipeline pacs008, aby wygenerować kryptograficznie zabezpieczony, zgodny ze schematem plik pacs.008 opakowany w kopertę BAH:
 
@@ -304,7 +304,7 @@ pacs008 dostarczany jest z wbudowanymi walidatorami Bank Identifier Codes (BIC) 
 <div class="related-grid">
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026" class="related-media" aria-label="Globalne płatności wysokokwotowe w 2026: ISO 20022, odnowa RTGS i ekonomika interoperacyjności" tabindex="-1"><img alt="Mapa architektury globalnych płatności wysokokwotowych na 2026 pokazująca ISO 20022, odnowę RTGS, korytarze transgraniczne, okna płynnościowe i pilotaże rozliczenia DLT" src="https://cloudcdn.pro/stocks/images/meiying-ng-OrwkD-iWgqg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-19-global-wholesale-payments-economics-2026">Globalne płatności wysokokwotowe w 2026: ISO 20022, odnowa RTGS i ekonomika interoperacyjności</a></h3><p><time datetime="2026-05-19">2026-05-19</time></p></footer></article>
 <article class="related-card"><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026" class="related-media" aria-label="AI jako system operacyjny płatności: fraud, routing, odporność i zgodność w 2026" tabindex="-1"><img alt="Diagram systemu operacyjnego płatności AI pokazujący scoring fraudu, routing wielorailowy, prognozowanie płynności, dane ISO 20022, screening zgodności i naprawę wyjątków" src="https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-27-ai-operating-system-payments-fraud-routing-resilience-compliance-2026">AI jako system operacyjny płatności: fraud, routing, odporność i zgodność w 2026</a></h3><p><time datetime="2026-05-27">2026-05-27</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Termin adresu ustrukturyzowanego pacs.008 z listopada 2026: spojrzenie na sześć miesięcy" tabindex="-1"><img alt="Diagram adresu ustrukturyzowanego ISO 20022 pacs.008 — pola komunikatu płatności transgranicznej z wyróżnionymi TwnNm i Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Termin adresu ustrukturyzowanego pacs.008 z listopada 2026: spojrzenie na sześć miesięcy</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline" class="related-media" aria-label="Termin adresu ustrukturyzowanego pacs.008 z listopada 2026: spojrzenie na sześć miesięcy" tabindex="-1"><img alt="Diagram adresu ustrukturyzowanego ISO 20022 pacs.008: pola komunikatu płatności transgranicznej z wyróżnionymi TwnNm i Ctry" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-05-12-iso-20022-pacs008-structured-address-deadline">Termin adresu ustrukturyzowanego pacs.008 z listopada 2026: spojrzenie na sześć miesięcy</a></h3><p><time datetime="2026-05-12">2026-05-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

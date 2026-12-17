@@ -5,14 +5,14 @@
 
 Three passes strip hreflang before re-emitting it, and each had grown its
 own copy of the regex. Two used ``[^/]*/>``, which can never match a real
-tag — every ``https://`` href contains a slash — so the strip silently did
+tag, every ``https://`` href contains a slash, so the strip silently did
 nothing and the whole cluster was appended again on every run. One copy
 was fixed in place; ``postbuild_transforms`` kept the broken form, which
 is how topic and locale-home pages reached 435 hreflang links: twelve
 duplicate clusters, about 3.8 KB added per run, with no fixed point.
 
 The regex now lives in one place. These tests pin the property that
-actually matters — a stripper must match its own output — rather than the
+actually matters, a stripper must match its own output, rather than the
 spelling of the pattern.
 """
 

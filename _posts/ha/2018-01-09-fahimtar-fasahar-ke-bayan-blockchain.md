@@ -80,19 +80,19 @@ site_last_updated: "2023-07-05"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Blockchain wani append-only ledger ne da aka kare shi da cryptographic hash chains da distributed consensus — tsari wanda ke sa canza bayanan ya zama mai tsada a lissafi kuma ana iya duba shi daga kowa. Ethereum ya faɗaɗa wannan tushe da layer na programmable execution, ya mai da rikodin payments mai sauƙi zuwa platform don smart contracts, tokens, da decentralised finance."
+excerpt: "Blockchain wani append-only ledger ne da aka kare shi da cryptographic hash chains da distributed consensus: tsari wanda ke sa canza bayanan ya zama mai tsada a lissafi kuma ana iya duba shi daga kowa. Ethereum ya faɗaɗa wannan tushe da layer na programmable execution, ya mai da rikodin payments mai sauƙi zuwa platform don smart contracts, tokens, da decentralised finance."
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Blockchain wani rijistar rarraba ce wanda kowane rikodin (toshe) yana da alaƙa ta hanyar sirri da na baya. Canza kowane rikodin tarihi zai soke dukkan toshe na gaba — wata dukiya da ba ta tilasta ta hukuma ta tsakiya ba amma ta hanyar cibiyar sadarwar masu tabbatarwa masu zaman kansu da ke gudanar da ƙa'idodi iri ɗaya. Ethereum ya faɗaɗa wannan zane tare da wani ɓangare na aiwatarwa Turing-complete, yana mai da rijistar ta iya shirya kuma yana buɗe ƙofa ga smart contracts, tokens na dijital, da kuɗin da ba shi da tsakiya.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Blockchain wani rijistar rarraba ce wanda kowane rikodin (toshe) yana da alaƙa ta hanyar sirri da na baya. Canza kowane rikodin tarihi zai soke dukkan toshe na gaba: wata dukiya da ba ta tilasta ta hukuma ta tsakiya ba amma ta hanyar cibiyar sadarwar masu tabbatarwa masu zaman kansu da ke gudanar da ƙa'idodi iri ɗaya. Ethereum ya faɗaɗa wannan zane tare da wani ɓangare na aiwatarwa Turing-complete, yana mai da rijistar ta iya shirya kuma yana buɗe ƙofa ga smart contracts, tokens na dijital, da kuɗin da ba shi da tsakiya.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwa</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Matsalar da aka warware.</strong> Blockchain na Bitcoin ya magance matsalar kashe kuɗi biyu ba tare da ɓangare na uku da ake amincewa da shi ba ta hanyar sa tarihin ma'amala ya zama mai nuna ƙarancin mutunci kuma ana kiyaye shi tare. Mafita ta dogara ne akan shekaru 30 na aiki na baya a cikin ayyukan hash na sirri da tsarin rarraba.</li>
-  <li><strong>Yadda toshe ke haɗuwa tare.</strong> Kowane toshe yana ƙunshe da SHA-256 hash na kan toshe na baya. Canza toshe ɗaya yana karya dukkan hash na gaba, yana buƙatar mai hari ya sake duk proof-of-work na gaba — ba zai yiwu a ƙididdigewa bayan toshe kaɗan na farko a cikin sarkar da ta balaga ba.</li>
-  <li><strong>Ɓangare mai shirye-shiryen Ethereum.</strong> Ethereum ya ƙara Ethereum Virtual Machine (EVM), wani yanayin aiwatarwa mai ƙaddara wanda ke gudanar da Solidity bytecode a kowane cikakken node a lokaci guda. Smart contracts — lambar da aka tura zuwa sarkar — tana aiwatarwa ta hanyar atomic: ko sun cika gaba ɗaya ko sun koma, ba tare da jiha ta wani ɓangare ba.</li>
-  <li><strong>Daga rijistar zuwa dandali.</strong> ERC-20 token standard, da aka ayyana a cikin 2015, ya nuna yadda EVM zai iya karɓar fungible tokens ba tare da gyara kaidar tushe ba. An gina ɗaruruwan tokens na biyan kuɗi, stablecoins, da tokens na mulki a kansa tsakanin 2017 da 2020 — ciki har da EXTC token da aka bayyana a cikin labarun abokin tarayya a wannan shafin.</li>
+  <li><strong>Yadda toshe ke haɗuwa tare.</strong> Kowane toshe yana ƙunshe da SHA-256 hash na kan toshe na baya. Canza toshe ɗaya yana karya dukkan hash na gaba, yana buƙatar mai hari ya sake duk proof-of-work na gaba: ba zai yiwu a ƙididdigewa bayan toshe kaɗan na farko a cikin sarkar da ta balaga ba.</li>
+  <li><strong>Ɓangare mai shirye-shiryen Ethereum.</strong> Ethereum ya ƙara Ethereum Virtual Machine (EVM), wani yanayin aiwatarwa mai ƙaddara wanda ke gudanar da Solidity bytecode a kowane cikakken node a lokaci guda. Smart contracts, lambar da aka tura zuwa sarkar, tana aiwatarwa ta hanyar atomic: ko sun cika gaba ɗaya ko sun koma, ba tare da jiha ta wani ɓangare ba.</li>
+  <li><strong>Daga rijistar zuwa dandali.</strong> ERC-20 token standard, da aka ayyana a cikin 2015, ya nuna yadda EVM zai iya karɓar fungible tokens ba tare da gyara kaidar tushe ba. An gina ɗaruruwan tokens na biyan kuɗi, stablecoins, da tokens na mulki a kansa tsakanin 2017 da 2020: ciki har da EXTC token da aka bayyana a cikin labarun abokin tarayya a wannan shafin.</li>
 </ul>
 <p class="post-lead-related"><strong>Ƙarin karatu:</strong> <a href="https://sebastienrousseau.com/2018-01-24-the-erc-20-token-standard">ERC-20: Ethereum Token Interface da Ya Canza Duniya</a>, <a href="https://sebastienrousseau.com/2018-02-04-unveiling-a-new-cryptocurrency-and-offering-future-faster-payment-solution">Bayyana Sabuwar Cryptocurrency da Mafita Mai Sauri</a>, <a href="https://sebastienrousseau.com/2018-02-15-the-making-of-the-express-transaction-credits-platform">Ƙirƙirar Dandali na Express Transaction Credits</a>.</p>
 </aside>
@@ -104,21 +104,21 @@ last_reviewed: "2026-05-24"
 >
 > - **Matsala.** Kuɗin dijital yana buƙatar warware matsalar kashe kuɗi biyu: hana amfani da raka'a iri ɗaya sau biyu ba tare da wani gidan takar da ake amincewa da shi ba. Takarda fari ta Bitcoin ta 2008 ta warware wannan ta hanyar maye gurbin masu shiga tsakani da aka amince da su da shaidar sirri da yarjejeniyar rarraba ([Nakamoto, 2008](https://bitcoin.org/bitcoin.pdf "Bitcoin: A Peer-to-Peer Electronic Cash System")).
 > - **Tsarin bayanai.** Blockchain wata jerin haɗi ce ta toshe inda kowane kan toshe ya ƙunshi SHA-256 hash na kan da ya gabata. Sarkar hash tana sa tarihin ya zama mai ƙara kawai: canza kowane toshe na baya yana soke dukkan hash na gaba, yana tilasta mai hari ya sake duk proof-of-work na gaba.
-> - **Merkle trees.** Ana hash ma'amaloli a cikin toshe zuwa Merkle tree na binary. Root hash, da aka adana a cikin kan toshe, yana ba da damar tabbatarwa mai inganci na kowane ma'amali ɗaya ba tare da zazzage cikakken toshe ba — tushen abokan ciniki masu nauyi na SPV.
-> - **Faɗaɗa Ethereum.** Yellow Paper na Ethereum (2014) ya gabatar da EVM — ƙirar stack deterministic da ke gudana a kowane cikakken node. Smart contracts shine bytecode da aka tura zuwa sarkar; suna aiwatarwa iri ɗaya a duk nodes kuma suna sasantawa ta hanyar atomic, suna maye gurbin masu shiga tsakani da aka amince da su da lambar da ke tilasta kanta ([Wood, 2014](https://ethereum.github.io/yellowpaper/paper.pdf "Ethereum Yellow Paper")).
+> - **Merkle trees.** Ana hash ma'amaloli a cikin toshe zuwa Merkle tree na binary. Root hash, da aka adana a cikin kan toshe, yana ba da damar tabbatarwa mai inganci na kowane ma'amali ɗaya ba tare da zazzage cikakken toshe ba: tushen abokan ciniki masu nauyi na SPV.
+> - **Faɗaɗa Ethereum.** Yellow Paper na Ethereum (2014) ya gabatar da EVM: ƙirar stack deterministic da ke gudana a kowane cikakken node. Smart contracts shine bytecode da aka tura zuwa sarkar; suna aiwatarwa iri ɗaya a duk nodes kuma suna sasantawa ta hanyar atomic, suna maye gurbin masu shiga tsakani da aka amince da su da lambar da ke tilasta kanta ([Wood, 2014](https://ethereum.github.io/yellowpaper/paper.pdf "Ethereum Yellow Paper")).
 > - **Muhimmancin aiki.** Kowane dukiya da aka tokenize, stablecoin, da DeFi protocol da aka tura tun 2017 suna gudana a kan waɗannan tushe. Fahimtar sarkar hash SHA-256, Merkle tree, da ƙirar aiwatarwa EVM shine buƙatar farko don aiki tare da kowane tsarin da ke dogara da Ethereum.
 
 ---
 
 ## Matsalar da Blockchain Ya Warware
 
-Kafin Bitcoin, biyan kuɗi na dijital sun buƙaci maji shiga tsakani da aka amince da shi — banki, mai sarrafa biyan kuɗi, ko gidan takar — don hana kashe kuɗi biyu. Idan Alice ta aika fayil na dijital da ke wakiltar £10 zuwa Bob, babu komai a cikin fayil ɗin da ya hana ta aika kwafin iri ɗaya zuwa Carol. Mafita a kowane tsarin da ke akwai ita ce kiyaye rikodin tsakiya: rijistar banki ta ce an kashe kuɗin, don haka ba za a iya sake kashe shi ba.
+Kafin Bitcoin, biyan kuɗi na dijital sun buƙaci maji shiga tsakani da aka amince da shi (banki, mai sarrafa biyan kuɗi, ko gidan takar) don hana kashe kuɗi biyu. Idan Alice ta aika fayil na dijital da ke wakiltar £10 zuwa Bob, babu komai a cikin fayil ɗin da ya hana ta aika kwafin iri ɗaya zuwa Carol. Mafita a kowane tsarin da ke akwai ita ce kiyaye rikodin tsakiya: rijistar banki ta ce an kashe kuɗin, don haka ba za a iya sake kashe shi ba.
 
 Gudunmawar Bitcoin ita ce maye gurbin wannan rijistar da aka amince da ita da wacce ta rarraba wanda a cikin sa rikodin dukkan ma'amaloli ana sake shi a cikin nodes masu zaman kansu dubu-dubu. Rashin amincewa juna tsakanin nodes ya canza zuwa tsaro ta hanyar hanyoyin biyu:
 
 1. **Haɗin sirri.** Kowane toshe na ma'amaloli ya ƙunshi hash na toshe na baya. Aikin hash haɗi ne na ɗaya-ko'ina mai ƙaddara: ga kowane shigarwa, aikin yana samar da fita mai tsayi mai tsaye, kuma canza ko ɗaya bit na shigarwa yana samar da fita daban gaba ɗaya. Wannan yana nufin duk wata canjin toshe na tarihi yana soke dukkan toshe bayan sa.
 
-2. **Yarjejeniyar proof-of-work.** Ƙara sabon toshe yana buƙatar nemo ƙimar nonce wanda hash na toshe ya faɗi ƙasa da iyakar manufa — mai tsada a ƙididdige don samo, mai arha don tabbatarwa. Wannan yana sa sake rubuta tarihin ya kasance mai tsada gwargwadon zurfin toshe da ake canzawa, saboda mai hari dole ne ya sake duk proof-of-work daga wannan toshe zuwa ƙarshen sarkar.
+2. **Yarjejeniyar proof-of-work.** Ƙara sabon toshe yana buƙatar nemo ƙimar nonce wanda hash na toshe ya faɗi ƙasa da iyakar manufa: mai tsada a ƙididdige don samo, mai arha don tabbatarwa. Wannan yana sa sake rubuta tarihin ya kasance mai tsada gwargwadon zurfin toshe da ake canzawa, saboda mai hari dole ne ya sake duk proof-of-work daga wannan toshe zuwa ƙarshen sarkar.
 
 Haɗaɗɗen yana nufin cewa sarkar mafi tsayi da mafi yawan proof-of-work haɗe ita ce, ta hanyar gini, wacce masu shiga tsakani masu gaskiya da ke kashe albarkatu na gaske ke kiyaye ta.
 
@@ -139,25 +139,25 @@ Bitcoin yana amfani da SHA-256 sau biyu (SHA-256d) don ƙarin tsaro akan hare-ha
 
 ### Merkle Trees
 
-Merkle tree itace binary tree na hashes. Kowane node na ganye shine hash na ma'amali. Kowane node na ciki shine hash na 'ya'yansa biyu. Tushe — Merkle root — yana taƙaita dukkan ma'amaloli a cikin toshe a cikin ƙimar byte 32 ɗaya da aka adana a cikin kan toshe.
+Merkle tree itace binary tree na hashes. Kowane node na ganye shine hash na ma'amali. Kowane node na ciki shine hash na 'ya'yansa biyu. Tushe, Merkle root, yana taƙaita dukkan ma'amaloli a cikin toshe a cikin ƙimar byte 32 ɗaya da aka adana a cikin kan toshe.
 
-Sakamakon aiki: don tabbatar da cewa wani ma'amali na musamman ya haɗa a cikin toshe, kuna buƙatar hashes `log₂(n)` kawai, ba duk ma'amaloli `n` ba. Ga toshe tare da ma'amali 2,000, tabbatarwa tana buƙatar hashes 11 maimakon 2,000 — tushen Simplified Payment Verification (SPV) a cikin abokan ciniki masu nauyi.
+Sakamakon aiki: don tabbatar da cewa wani ma'amali na musamman ya haɗa a cikin toshe, kuna buƙatar hashes `log₂(n)` kawai, ba duk ma'amaloli `n` ba. Ga toshe tare da ma'amali 2,000, tabbatarwa tana buƙatar hashes 11 maimakon 2,000: tushen Simplified Payment Verification (SPV) a cikin abokan ciniki masu nauyi.
 
 ### Sa Hannun Dijital (ECDSA)
 
 Izinin ma'amali a cikin Bitcoin da Ethereum yana amfani da Elliptic Curve Digital Signature Algorithm (ECDSA) a kan layin secp256k1. Maɓallin sirri yana sa hannu a kan ma'amali; kowane node zai iya tabbatar da sa hannu ta amfani da maɓallin jama'a daidai ba tare da sanin maɓallin sirri ba. Wannan yana tabbatar da cewa mai riƙe maɓallin sirri kawai zai iya ba da izinin kashe kuɗi daga adireshi.
 
-Adireshin Ethereum shine ƙarshen bytes 20 na Keccak-256 hash na maɓallin jama'a — samo wanda ke sa adireshoshi su zama gajere da portable yayin da suke ɗaure ta sirri zuwa ma'aurarin maɓalli.
+Adireshin Ethereum shine ƙarshen bytes 20 na Keccak-256 hash na maɓallin jama'a: samo wanda ke sa adireshoshi su zama gajere da portable yayin da suke ɗaure ta sirri zuwa ma'aurarin maɓalli.
 
 ## Yadda Blockchain Bitcoin Ke Aiki
 
 Toshe Bitcoin ya ƙunshi sassa uku na ma'ana:
 
-**Kan toshe** — bytes 80 ciki har da: sigar ka'idar, hash na kan toshe na baya, Merkle root na ma'amaloli, lokacin Unix, manufar wahala ta yanzu, da nonce. Masu hakar ma'adinai suna maimaita nonce (kuma wani lokacin timestamp ko extra-nonce a cikin ma'amali na coinbase) har sai double-SHA-256 hash na kan ya faɗi ƙasa da manufar wahala.
+**Kan toshe**: bytes 80 ciki har da: sigar ka'idar, hash na kan toshe na baya, Merkle root na ma'amaloli, lokacin Unix, manufar wahala ta yanzu, da nonce. Masu hakar ma'adinai suna maimaita nonce (kuma wani lokacin timestamp ko extra-nonce a cikin ma'amali na coinbase) har sai double-SHA-256 hash na kan ya faɗi ƙasa da manufar wahala.
 
-**Jerin ma'amali** — saitin ma'amaloli na tsari da aka haɗa a cikin toshe. Ma'amali na coinbase (na farko) yana ba da kyautar toshe da kuɗin ma'amali ga adireshin mai hakar ma'adinai.
+**Jerin ma'amali**: saitin ma'amaloli na tsari da aka haɗa a cikin toshe. Ma'amali na coinbase (na farko) yana ba da kyautar toshe da kuɗin ma'amali ga adireshin mai hakar ma'adinai.
 
-**Sarkar** — haɗin kan-da-kan. Cumulative proof-of-work a cikin sarkar (jimla duka ayyukan da aka yi don samar da kowane toshe) yana ƙayyade wane rabuwar ke sarkar al'ada. Nodes koyaushe suna bin sarkar tare da mafi yawan aiki haɗe.
+**Sarkar**: haɗin kan-da-kan. Cumulative proof-of-work a cikin sarkar (jimla duka ayyukan da aka yi don samar da kowane toshe) yana ƙayyade wane rabuwar ke sarkar al'ada. Nodes koyaushe suna bin sarkar tare da mafi yawan aiki haɗe.
 
 Ana niyya lokacin toshe akan minti 10 don Bitcoin. Wahala tana daidaitawa kowace toshe 2,016 (kusan makonni biyu) don kiyaye wannan manufar yayin canjin jimlar hash rate na cibiyar sadarwa.
 
@@ -165,11 +165,11 @@ Ana niyya lokacin toshe akan minti 10 don Bitcoin. Wahala tana daidaitawa kowace
 
 Ethereum ya haɗa ƙirar ma'amali na Bitcoin daga "canja ƙima" zuwa "aiwatar da lambar." Manyan ƙarawa:
 
-**Ethereum Virtual Machine (EVM).** Inji mai ƙima mai ginin stack na kalma 256-bit wanda ke aiwatarwa ta ƙaddara a duk cikakkun nodes. Kowane opcode yana da ƙimar gas bayyananniya. Ana iyakance ƙididdiga ta iyakar gas na toshe, yana hana madaukai mara iyaka daga dakatar da cibiyar sadarwa. Duk nodes da ke aiwatar da bytecode iri ɗaya akan jiha iri ɗaya dole ne su samar da fita iri ɗaya — wannan yarjejeniya akan aiwatarwa ita ce abin da ke sa smart contracts su zama mara amana.
+**Ethereum Virtual Machine (EVM).** Inji mai ƙima mai ginin stack na kalma 256-bit wanda ke aiwatarwa ta ƙaddara a duk cikakkun nodes. Kowane opcode yana da ƙimar gas bayyananniya. Ana iyakance ƙididdiga ta iyakar gas na toshe, yana hana madaukai mara iyaka daga dakatar da cibiyar sadarwa. Duk nodes da ke aiwatar da bytecode iri ɗaya akan jiha iri ɗaya dole ne su samar da fita iri ɗaya: wannan yarjejeniya akan aiwatarwa ita ce abin da ke sa smart contracts su zama mara amana.
 
 **Asusun.** Ethereum yana da nau'ikan asusun biyu: Externally Owned Accounts (EOAs) da maɓallan sirri ke sarrafa su, da Contract Accounts waɗanda lambarsu aka adana a sarkar. Ma'amali da aka aika zuwa adireshin kwantireji yana kunna aiwatarwar bytecode na kwantireji.
 
-**Jiha.** Jihar duniya ta Ethereum wani taswirar adireshoshi ne zuwa jihohin asusun (nonce, ma'auni, ajiya, hash lambar). Tushen jiha — Merkle Patricia trie na dukkan jihohin asusun — ya haɗa cikin kowane kan toshe, yana ba da damar tabbatar da inganci na jiha ta kowane asusun a kowane tsayin toshe.
+**Jiha.** Jihar duniya ta Ethereum wani taswirar adireshoshi ne zuwa jihohin asusun (nonce, ma'auni, ajiya, hash lambar). Tushen jiha, Merkle Patricia trie na dukkan jihohin asusun, ya haɗa cikin kowane kan toshe, yana ba da damar tabbatar da inganci na jiha ta kowane asusun a kowane tsayin toshe.
 
 **Gas.** Masu amfani suna biyan gas (a ETH) don kowane aiki na EVM. Gas yana aiwatar da ayyuka biyu: yana biya masu hakar ma'adinai/masu tabbatarwa don ƙididdiga, kuma yana iyakance albarkatu da kowane ma'amali ɗaya zai iya cinye, yana hana hare-haren hana sabis ta hanyar ayyuka masu tsada.
 
@@ -212,17 +212,17 @@ contract MyToken {
 }
 ```
 
-Muhimman lura: `mapping(address => uint256)` shimfidar ajiyar EVM ce, ba tsarin bayanan a cikin ƙwaƙwalwa ba — karatu da rubutu suna yin ƙimar gas. `require` yana mayar da duk ma'amali a gazawa, yana dawo da gas da ba a yi amfani da shi ba. `event Transfer` yana fitar da log da masu tabbatarwa na waje ke amfani da shi don bin diddigin canje-canje ba tare da sake karanta jiha gaba ɗaya ba. `constructor` yana gudana sau ɗaya a lokacin tura; kiran sa baya suna zuwa ayyukan da aka ambata.
+Muhimman lura: `mapping(address => uint256)` shimfidar ajiyar EVM ce, ba tsarin bayanan a cikin ƙwaƙwalwa ba, karatu da rubutu suna yin ƙimar gas. `require` yana mayar da duk ma'amali a gazawa, yana dawo da gas da ba a yi amfani da shi ba. `event Transfer` yana fitar da log da masu tabbatarwa na waje ke amfani da shi don bin diddigin canje-canje ba tare da sake karanta jiha gaba ɗaya ba. `constructor` yana gudana sau ɗaya a lokacin tura; kiran sa baya suna zuwa ayyukan da aka ambata.
 
-ERC-20 standard ya tsara saɓon hoto na kowa don fungible tokens — `transfer`, `transferFrom`, `approve`, `allowance`, `balanceOf`, `totalSupply` — yana bawa duk token mai bin ERC-20 damar aiki tare da duk wata musayar ko jakar kuɗi mai sane da ERC-20 ba tare da haɗin kai na musamman ba.
+ERC-20 standard ya tsara saɓon hoto na kowa don fungible tokens (`transfer`, `transferFrom`, `approve`, `allowance`, `balanceOf`, `totalSupply`) yana bawa duk token mai bin ERC-20 damar aiki tare da duk wata musayar ko jakar kuɗi mai sane da ERC-20 ba tare da haɗin kai na musamman ba.
 
 ## Daga Rijistar zuwa Ababen More Kuɗi
 
-Tsarin blockchain da aka bayyana a nan — sarkunan hash, Merkle trees, EVM, da ERC-20 — sun zama tushen wani faɗaɗɗen saitin aikace-aikace na kuɗi tsakanin 2018 da 2026:
+Tsarin blockchain da aka bayyana a nan (sarkunan hash, Merkle trees, EVM, da ERC-20) sun zama tushen wani faɗaɗɗen saitin aikace-aikace na kuɗi tsakanin 2018 da 2026:
 
 **Kuɗin Rarraba (DeFi).** Ka'idodin lamuni (Compound, Aave), masu kasuwar atomatik (Uniswap), da masu tattara riba duk suna gudana a matsayin EVM smart contracts. Suna maye gurbin ayyukan takar, kiyayewa, da sasantawa na masu shiga tsakani na kuɗi na gargajiya da lambar da ke aiwatar da kanta da rijiyoyin ruwa a sarkar.
 
-**Dukiyoyi masu Token.** Bankunan tsakiya da bankunan kasuwanci suna gwajin ajiyar da aka tokenize, lamunin da aka tokenize, da asusun kasuwar kuɗi da aka tokenize a kan nau'ukan sarkunan da aka ba da izini na EVM-compatible. Injin ƙarƙashin — sauye-sauyen jiha da aka tabbata da hash, sasantawa ta atomic, ƙa'idodin canja ruwa masu shirye-shirye — zuriyar kai tsaye ne na gine-ginen Ethereum na 2014.
+**Dukiyoyi masu Token.** Bankunan tsakiya da bankunan kasuwanci suna gwajin ajiyar da aka tokenize, lamunin da aka tokenize, da asusun kasuwar kuɗi da aka tokenize a kan nau'ukan sarkunan da aka ba da izini na EVM-compatible. Injin ƙarƙashin (sauye-sauyen jiha da aka tabbata da hash, sasantawa ta atomic, ƙa'idodin canja ruwa masu shirye-shirye) zuriyar kai tsaye ne na gine-ginen Ethereum na 2014.
 
 **Kuɗin Dijital na Bankin Tsakiya.** Binciken CBDC na yaɗuwa na Bankin Ingila, shirin euro dijital na ECB, da Aikin Agorá duk suna bincika gine-ginen DLT da aka samo daga ko daidai da zane-zanen tushe a Bitcoin da Ethereum. Tsarin yarjejeniya da sarkar hash suna ci gaba da kasancewa masu dacewa ko da inda ƙirar izinin da tsarin mulki ya bambanta gaba ɗaya daga blockchain na jama'a.
 
@@ -232,7 +232,7 @@ Tafiya daga takarda fari ta Bitcoin ta 2008 zuwa kuɗin da aka tokenize na 2026 
 
 **Menene bambancin blockchain da database mai rarraba?**
 
-Cibiyar bayanai mai rarraba ta gargajiya tana sake kwafin bayanan a cikin nodes don samuwa da aiki, amma amana tana tsakiya — mai gudanarwa zai iya canza rikodi. Blockchain yana sa canza rikodi ya zama mai tsada a ƙididdigewa ta hanyar sarkar hash da yarjejeniya: canza kowane rikodin tarihi yana buƙatar sake duk proof-of-work ko proof-of-stake na gaba, da shawo kan cibiyar sadarwa ta yarda da raunin da aka canza. Dukiya mai bambantawa ita ce shaidar canjin da sirri da zane na ƙarfafawa ke aiwatar da ita maimakon ta hanyar sarrafa damar isa.
+Cibiyar bayanai mai rarraba ta gargajiya tana sake kwafin bayanan a cikin nodes don samuwa da aiki, amma amana tana tsakiya: mai gudanarwa zai iya canza rikodi. Blockchain yana sa canza rikodi ya zama mai tsada a ƙididdigewa ta hanyar sarkar hash da yarjejeniya: canza kowane rikodin tarihi yana buƙatar sake duk proof-of-work ko proof-of-stake na gaba, da shawo kan cibiyar sadarwa ta yarda da raunin da aka canza. Dukiya mai bambantawa ita ce shaidar canjin da sirri da zane na ƙarfafawa ke aiwatar da ita maimakon ta hanyar sarrafa damar isa.
 
 **Me ya sa Ethereum ke amfani da Keccak-256 maimakon SHA-256?**
 
@@ -244,7 +244,7 @@ Gas yana hana nau'ikan harin biyu. Na farko, yana hana hana sabis ta hanyar ayyu
 
 **Yadda proof-of-stake ke canza ƙirar tsaro idan aka kwatanta da proof-of-work?**
 
-A cikin proof-of-work, ana samar da tsaro ta hanyar kashe makamashi: kai hari a kan sarkar yana buƙatar sarrafa fiye da 50% na hash rate na cibiyar sadarwa, wanda ke nufin sarrafa fiye da 50% na kayan aikin jiki da ikon sa. A cikin proof-of-stake (da Ethereum ke amfani da shi tun Merge a 2022), ana samar da tsaro ta hanyar hannun jari na tattalin arziƙi: masu tabbatarwa suna kulle ETH a matsayin ta'aziyya, wanda za a yanke idan suka sa hannu a kan toshe masu rikici. Kai hari na 51% yana buƙatar samun da haɗarin fiye da 50% na duk ETH da aka ɗora — tsadar babban jari maimakon tsadar kayan aiki da makamashi. Ƙirar tsaro ta bambanta amma tana kwatankwacin lissafi a cikin sharuɗɗan tattalin arziƙi a ƙarƙashin tunanin cewa masu tabbatarwa masu hankali sun fi son kudin shiga na kuɗin biyan kuɗi maimakon lalata babban jari.
+A cikin proof-of-work, ana samar da tsaro ta hanyar kashe makamashi: kai hari a kan sarkar yana buƙatar sarrafa fiye da 50% na hash rate na cibiyar sadarwa, wanda ke nufin sarrafa fiye da 50% na kayan aikin jiki da ikon sa. A cikin proof-of-stake (da Ethereum ke amfani da shi tun Merge a 2022), ana samar da tsaro ta hanyar hannun jari na tattalin arziƙi: masu tabbatarwa suna kulle ETH a matsayin ta'aziyya, wanda za a yanke idan suka sa hannu a kan toshe masu rikici. Kai hari na 51% yana buƙatar samun da haɗarin fiye da 50% na duk ETH da aka ɗora: tsadar babban jari maimakon tsadar kayan aiki da makamashi. Ƙirar tsaro ta bambanta amma tana kwatankwacin lissafi a cikin sharuɗɗan tattalin arziƙi a ƙarƙashin tunanin cewa masu tabbatarwa masu hankali sun fi son kudin shiga na kuɗin biyan kuɗi maimakon lalata babban jari.
 
 ## Nassoshi
 

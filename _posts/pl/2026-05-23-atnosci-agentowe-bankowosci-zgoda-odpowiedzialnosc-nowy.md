@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "płatności agentowe 2026, płatności agentów AI, Mastercard Agent Pay, płatność AI Rabobank, AP2, A2A, x402, MCP, machine payments protocol, zgoda płatnicza, Regulation E, EFTA, odpowiedzialność płatnicza, weryfikowalna intencja, tokenizacja, klucze dostępu, UX bankowości, handel AI"
 language: "pl"
-excerpt: "Płatności agentowe przeszły w 2026 r. od koncepcji do realnej transakcji — Mastercard i Rabobank wykonały w Holandii płatność agenta AI przez Agent Pay, pojawiają się kryptograficzne mandaty w stylu AP2, a HM Treasury zapowiada dostosowanie regulacji usług płatniczych. Pytaniem architektonicznym banków pozostaje zgoda, tożsamość, odpowiedzialność i dowód przed rozliczeniem."
+excerpt: "Płatności agentowe przeszły w 2026 r. od koncepcji do realnej transakcji: Mastercard i Rabobank wykonały w Holandii płatność agenta AI przez Agent Pay, pojawiają się kryptograficzne mandaty w stylu AP2, a HM Treasury zapowiada dostosowanie regulacji usług płatniczych. Pytaniem architektonicznym banków pozostaje zgoda, tożsamość, odpowiedzialność i dowód przed rozliczeniem."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "pl_PL"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Płatności agentowe w bankowości 2026: zgoda i odpowiedzialność"
 short_name: "sebastienrousseau"
-subtitle: "Płatności agentowe zmieniają UX z kliknięcia użytkownika na delegowaną, ograniczoną i audytowalną egzekucję AI — wymuszając przeprojektowanie zgody, uwierzytelniania, sporów i odpowiedzialności."
+subtitle: "Płatności agentowe zmieniają UX z kliknięcia użytkownika na delegowaną, ograniczoną i audytowalną egzekucję AI: wymuszając przeprojektowanie zgody, uwierzytelniania, sporów i odpowiedzialności."
 tags: "płatności agentowe, AI w platnosciach, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, weryfikowalna intencja, zgoda, odpowiedzialność, Regulation E, EFTA, tokenizacja, klucze dostępu, UX płatności, innowacje bankowe, ISO 20022, DORA, kryptografia postkwantowa, obliczenia kwantowe, AI, stablecoiny, depozyty tokenizowane, płatności transgraniczne"
 theme-color: "0, 83, 191"
 title: "Płatności agentowe w bankowości: zgoda, odpowiedzialność i nowy UX 2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Plan płatności agentowych na 2026 r. — mandaty zgody, weryfikowalna intencja, odpowiedzialność, bezpieczeństwo tokenów kartowych, protokoły płatności AI i zmiana UX bankowego z click-to-pay na delegowaną egzekucję."
+item_description: "Plan płatności agentowych na 2026 r.: mandaty zgody, weryfikowalna intencja, odpowiedzialność, bezpieczeństwo tokenów kartowych, protokoły płatności AI i zmiana UX bankowego z click-to-pay na delegowaną egzekucję."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Plan płatności agentowych na 2026 r. — mandaty zgody, weryfikowalna intencja, odpowiedzialność, bezpieczeństwo tokenów kartowych, protokoły płatności AI i zmiana UX bankowego z click-to-pay na delegowaną egzekucję."
+twitter_description: "Plan płatności agentowych na 2026 r.: mandaty zgody, weryfikowalna intencja, odpowiedzialność, bezpieczeństwo tokenów kartowych, protokoły płatności AI i zmiana UX bankowego z click-to-pay na delegowaną egzekucję."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,14 +88,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Streszczenie artykułu">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Płatności agentowe (agentic payments) w 2026 r. przestały być koncepcją: Mastercard i Rabobank zrealizowały w Holandii transakcję na żywo, w której agent AI zainicjował płatność przez Mastercard Agent Pay bez kontaktu z danymi karty. Kryptograficzne mandaty w stylu AP2, x402, A2A, MCP oraz MPP wyłaniają się jako warstwa protokołu, podczas gdy EFTA, Regulation E i brytyjskie prawo usług płatniczych nie zostały jeszcze dostosowane do transakcji autonomicznych agentów. Banki potrzebują architektury zgoda + tożsamość + odpowiedzialność, która generuje dowód przed rozliczeniem — a nie retrospektywną obronę przed sporem.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Płatności agentowe (agentic payments) w 2026 r. przestały być koncepcją: Mastercard i Rabobank zrealizowały w Holandii transakcję na żywo, w której agent AI zainicjował płatność przez Mastercard Agent Pay bez kontaktu z danymi karty. Kryptograficzne mandaty w stylu AP2, x402, A2A, MCP oraz MPP wyłaniają się jako warstwa protokołu, podczas gdy EFTA, Regulation E i brytyjskie prawo usług płatniczych nie zostały jeszcze dostosowane do transakcji autonomicznych agentów. Banki potrzebują architektury zgoda + tożsamość + odpowiedzialność, która generuje dowód przed rozliczeniem: a nie retrospektywną obronę przed sporem.</p>
 <p class="post-lead-heading"><strong>Najważniejsze wnioski</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Pierwsze sygnały rynkowe są realne.</strong> Mastercard i Rabobank zakończyły w Holandii płatność agenta AI; agent nie miał bezpośredniego dostępu do danych karty, a zgoda konsumenta została zarejestrowana przed wykonaniem.</li>
-  <li><strong>Zgoda staje się podstawowym prymitywem bankowym.</strong> Dane uwierzytelniające, tokeny i uprawnienia do rachunku nie dowodzą już intencji — kryptograficzne mandaty w stylu AP2 rejestrują zakres instrukcji oraz finalne zatwierdzenie jako audytowalny dowód.</li>
+  <li><strong>Zgoda staje się podstawowym prymitywem bankowym.</strong> Dane uwierzytelniające, tokeny i uprawnienia do rachunku nie dowodzą już intencji: kryptograficzne mandaty w stylu AP2 rejestrują zakres instrukcji oraz finalne zatwierdzenie jako audytowalny dowód.</li>
   <li><strong>Odpowiedzialność pozostaje nierozstrzygnięta.</strong> Obowiązujące EFTA, Regulation E i brytyjskie prawo płatnicze zakładają decyzję człowieka; otwarte pozostaje pytanie, czy przyznanie agentowi dostępu do rachunku stanowi rzeczywiste umocowanie (actual authority).</li>
-  <li><strong>Polityka brytyjska jest w ruchu.</strong> HM Treasury przeprowadzi konsultacje w sprawie bezpiecznego wdrożenia agentów AI prowadzących płatności w imieniu konsumentów i przedsiębiorstw — płatności agentowe wchodzą do głównego nurtu regulacji płatniczych, a nie do piaskownicy AI.</li>
-  <li><strong>Nowy UX to delegacja, nie click-to-pay.</strong> Negocjacja agent–akceptant, ograniczone umocowanie, tokenizowane dane uwierzytelniające, klucze dostępu (passkeys), limity wydatków oraz dowód sporu generowany przed przepływem środków — bank, który nie potrafi zweryfikować tożsamości agenta i zakresu mandatu, nie powinien dopuścić do rozliczenia.</li>
+  <li><strong>Polityka brytyjska jest w ruchu.</strong> HM Treasury przeprowadzi konsultacje w sprawie bezpiecznego wdrożenia agentów AI prowadzących płatności w imieniu konsumentów i przedsiębiorstw: płatności agentowe wchodzą do głównego nurtu regulacji płatniczych, a nie do piaskownicy AI.</li>
+  <li><strong>Nowy UX to delegacja, nie click-to-pay.</strong> Negocjacja agent–akceptant, ograniczone umocowanie, tokenizowane dane uwierzytelniające, klucze dostępu (passkeys), limity wydatków oraz dowód sporu generowany przed przepływem środków: bank, który nie potrafi zweryfikować tożsamości agenta i zakresu mandatu, nie powinien dopuścić do rozliczenia.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -134,7 +134,7 @@ Płatność zainicjowana przez agenta AI wymaga modelu tożsamości silniejszego
 
 ### 3. Odpowiedzialność wymaga dowodu sprzed transakcji
 
-Fenwick zwraca uwagę na niepewność wokół EFTA i Regulation E, w tym czy przyznanie agentowi AI dostępu do rachunku stanowi rzeczywiste umocowanie i co dzieje się, gdy agent narusza instrukcje użytkownika ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")). Odpowiedź dla banków nie polega na czekaniu na sądy — polega na gromadzeniu dowodu przed rozliczeniem.
+Fenwick zwraca uwagę na niepewność wokół EFTA i Regulation E, w tym czy przyznanie agentowi AI dostępu do rachunku stanowi rzeczywiste umocowanie i co dzieje się, gdy agent narusza instrukcje użytkownika ([Fenwick](https://www.fenwick.com/insights/publications/is-2026-the-year-of-agentic-payments "Is 2026 the Year of Agentic Payments?")). Odpowiedź dla banków nie polega na czekaniu na sądy: polega na gromadzeniu dowodu przed rozliczeniem.
 
 ### 4. Kontrole nadużyć przesuwają się z uwierzytelnienia użytkownika na zachowanie agenta
 

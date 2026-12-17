@@ -1,5 +1,5 @@
 {
-  "_comment": "Hebrew (he) slug map. Hebrew is RTL — Latin slugs avoid mixed-script URL issues. Article slugs keep EN form (Hebrew transliteration in URLs is impractical). Static-page slugs are Latin transliterations.",
+  "_comment": "Hebrew (he) slug map. Hebrew is RTL: Latin slugs avoid mixed-script URL issues. Article slugs keep EN form (Hebrew transliteration in URLs is impractical). Static-page slugs are Latin transliterations.",
   "static": {
     "about": "aleynu",
     "articles": "ma-amarim",

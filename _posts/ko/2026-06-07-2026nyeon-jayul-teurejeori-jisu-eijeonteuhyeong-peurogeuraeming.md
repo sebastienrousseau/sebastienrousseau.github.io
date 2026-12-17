@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026년 자율 트레저리 지수의 비주얼 키로 사용된 추상 건축 사진 — 에이전트형 트레저리 워크플로우, 프로그래밍 가능한 유동성, 토큰화 예금, 실시간 결제, 자동화된 현금 통제를 측정합니다"
+banner_alt: "2026년 자율 트레저리 지수의 비주얼 키로 사용된 추상 건축 사진: 에이전트형 트레저리 워크플로우, 프로그래밍 가능한 유동성, 토큰화 예금, 실시간 결제, 자동화된 현금 통제를 측정합니다"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp"
@@ -38,7 +38,7 @@ seo_title: "2026년 자율 트레저리 지수"
 short_name: "sebastienrousseau"
 subtitle: "트레저리는 에이전트, 결제 레일, 토큰화 예금, 유동성 예측, 통제가 함께 작동해야 하는 실시간 운영 체계로 진화하고 있습니다."
 tags: "treasury, 에이전틱 AI, 프로그래머블 유동성, 토큰화 예금, cash management, 거액 결제, ISO 20022, DORA, 양자내성 암호, AI, 스테이블코인, 클라우드 네이티브 뱅킹, 국경 간 결제"
-excerpt: "2026년 자율 트레저리 준비도 지수 — 에이전트형 트레저리 워크플로우, 프로그래밍 가능한 유동성 커버리지, 토큰화 예금 통합, 실시간 결제 오케스트레이션, 자동화된 현금 통제를 하나의 운영 모델 패브릭으로 측정합니다."
+excerpt: "2026년 자율 트레저리 준비도 지수: 에이전트형 트레저리 워크플로우, 프로그래밍 가능한 유동성 커버리지, 토큰화 예금 통합, 실시간 결제 오케스트레이션, 자동화된 현금 통제를 하나의 운영 모델 패브릭으로 측정합니다."
 theme-color: "0, 83, 191"
 title: "2026년 자율 트레저리 지수: 에이전트형 트레저리, 프로그래밍 가능한 유동성, 토큰화 예금, 실시간 현금 통제"
 url: "https://sebastienrousseau.com/ko/2026-06-07-2026nyeon-jayul-teurejeori-jisu-eijeonteuhyeong-peurogeuraeming"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
-<p class="post-lead-tldr"><strong>요약.</strong> 2026년 자율 트레저리 지수 — 에이전트형 워크플로우, 프로그래밍 가능한 유동성 커버리지, 토큰화 예금 통합, 실시간 결제 오케스트레이션, 자동화된 현금 통제를 하나의 운영 모델 패브릭으로 측정합니다.</p>
+<p class="post-lead-tldr"><strong>요약.</strong> 2026년 자율 트레저리 지수: 에이전트형 워크플로우, 프로그래밍 가능한 유동성 커버리지, 토큰화 예금 통합, 실시간 결제 오케스트레이션, 자동화된 현금 통제를 하나의 운영 모델 패브릭으로 측정합니다.</p>
 <p class="post-lead-heading"><strong>핵심 시사점</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>트레저리는 실시간 운영 체계로 진화하고 있습니다.</strong> 정적 현금 예측과 배치 스윕은 더 이상 측정 단위가 아니며, 실시간 데이터 기반의 에이전트형 워크플로우가 그 자리를 대신합니다.</li>
@@ -138,7 +138,7 @@ site_software: "Static Site Generator, Rust"
 |---|---|---|
 | **금융 서비스 내 에이전트형 AI 도입률 52%** | 트레저리는 이제 거버넌스가 적용된 플랫폼을 통해 에이전트형 워크플로우를 흡수할 수 있음 | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 글로벌 금융 서비스 AI 보고서") |
 | **Project Agorá 조건부 결제** | 토큰화는 조건부 및 상시 결제 역량을 가능하게 할 수 있음 | [BIS ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") |
-| **Bank of England Digital Securities Sandbox** | DLT로 발행된 채권과 주식이 「증권·자금 동시결제(DvP)」 기반으로 결제됩니다 — 자산 레그와 현금 레그(도매 CBDC 또는 토큰화 상업은행 예금)가 동일한 원자적 거래 안에서 결제되어, 원금 거래상대방 리스크가 제거됩니다 | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
+| **Bank of England Digital Securities Sandbox** | DLT로 발행된 채권과 주식이 「증권·자금 동시결제(DvP)」 기반으로 결제됩니다: 자산 레그와 현금 레그(도매 CBDC 또는 토큰화 상업은행 예금)가 동일한 원자적 거래 안에서 결제되어, 원금 거래상대방 리스크가 제거됩니다 | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
 | **SWIFT 구조화 주소 마감 시한** | 트레저리 데이터는 원천에서 올바르게 캡처되어야 함 | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 2026년 11월 구조화 주소 마일스톤") |
 | **대형 금융기관이 AI 가치 측정에 어려움을 겪음** | 트레저리 자동화는 견고한 경제 지표가 필요함 | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 글로벌 금융 서비스 AI 보고서") |
 
@@ -157,18 +157,18 @@ sequenceDiagram
     participant Treasurer as 인간 트레저러
     participant Rails as 결제 레일
     Banks->>Agent: camt.052 일중 잔액 스트림
-    Agent->>Agent: 관찰 — 실시간 포지션 갱신
-    Agent->>Agent: 탐지 — 법인 X가 유동성 하한 위반
+    Agent->>Agent: 관찰, 실시간 포지션 갱신
+    Agent->>Agent: 탐지, 법인 X가 유동성 하한 위반
     Agent->>Forecast: 영업일 종가 전망 요청
     Forecast-->>Agent: 부족 확인 (USD 12.4m)
-    Agent->>Agent: 준비 — 위임 한도 내에서 pain.001 (레포 / 스윕) 초안 작성
+    Agent->>Agent: 준비, 위임 한도 내에서 pain.001 (레포 / 스윕) 초안 작성
     Agent->>Treasurer: 보안 승인 요청 전송 (준비된 페이로드 + 증거)
     Note over Treasurer: 하드웨어 바인딩 키 기반 암호학적 MFA
     Treasurer-->>Agent: 서명된 인가
     Agent->>Rails: 서명된 pain.001 제출
     Rails-->>Agent: pain.002 ACK + 확정성
     Banks->>Agent: camt.053 영업일 종가 명세서
-    Agent->>Agent: 증거 — 행위를 camt.053 기록에 결속
+    Agent->>Agent: 증거, 행위를 camt.053 기록에 결속
 ```
 
 경계 자체가 핵심입니다. 실제 자금을 이동시키는 모든 행위는 에이전트가 단독으로 충족할 수 없는 암호학적 게이트 뒤에 놓여 있습니다.

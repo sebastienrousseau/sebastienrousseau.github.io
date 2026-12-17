@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "暮色下的伦敦金融城鸟瞰图——象征银行必须把后量子迁移从 NIST 标准推进到可检查的密码学代码"
+banner_alt: "暮色下的伦敦金融城鸟瞰图：象征银行必须把后量子迁移从 NIST 标准推进到可检查的密码学代码"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "KyberLib 把后量子银行迁移变成可检查、内存安全的 Rust 代码——FIPS 203 ML-KEM、混合握手与加密敏捷边界。"
+description: "KyberLib 把后量子银行迁移变成可检查、内存安全的 Rust 代码：FIPS 203 ML-KEM、混合握手与加密敏捷边界。"
 format-detection: "telephone=no"
 hreflang: "zh-hans"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "KyberLib 把后量子银行迁移变成可检查、内存安全的 Rust 代码——FIPS 203 ML-KEM、混合握手与加密敏捷边界。"
+item_description: "KyberLib 把后量子银行迁移变成可检查、内存安全的 Rust 代码：FIPS 203 ML-KEM、混合握手与加密敏捷边界。"
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -67,13 +67,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "KyberLib 把后量子银行迁移变成可检查、内存安全的 Rust 代码——FIPS 203 ML-KEM、混合握手与加密敏捷边界。"
+twitter_description: "KyberLib 把后量子银行迁移变成可检查、内存安全的 Rust 代码：FIPS 203 ML-KEM、混合握手与加密敏捷边界。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau 标志"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib 与后量子银行迁移 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "KyberLib 把后量子银行迁移从政策文件变成可检查的 Rust 代码——FIPS 203 ML-KEM 密钥封装、经典加后量子混合握手、面向 HSM 的 no_std 编译、加密敏捷抽象边界，以及董事会在 DORA 第 5 条下所需的治理证据。"
+excerpt: "KyberLib 把后量子银行迁移从政策文件变成可检查的 Rust 代码：FIPS 203 ML-KEM 密钥封装、经典加后量子混合握手、面向 HSM 的 no_std 编译、加密敏捷抽象边界，以及董事会在 DORA 第 5 条下所需的治理证据。"
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -89,7 +89,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="文章摘要">
-<p class="post-lead-tldr"><strong>要点速览。</strong>2026 年的银行基础设施面临一项终点已知的系统性威胁：量子级算力将破解保护当前传输流量的 RSA 与 ECC 密钥交换。联邦标准与监管政策文件提升了认知，技术执行却依然各自为政。<a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> 是一份开源工程蓝图，把后量子叙事落到具体、内存安全的 Rust 代码上——在加密敏捷的抽象边界之后实现 NIST 标准化的 ML-KEM（FIPS 203），让机构能够在"现在收集、稍后解密"攻击触及其档案之前，完成传输安全与密钥封装的升级。</p>
+<p class="post-lead-tldr"><strong>要点速览。</strong>2026 年的银行基础设施面临一项终点已知的系统性威胁：量子级算力将破解保护当前传输流量的 RSA 与 ECC 密钥交换。联邦标准与监管政策文件提升了认知，技术执行却依然各自为政。<a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> 是一份开源工程蓝图，把后量子叙事落到具体、内存安全的 Rust 代码上：在加密敏捷的抽象边界之后实现 NIST 标准化的 ML-KEM（FIPS 203），让机构能够在"现在收集、稍后解密"攻击触及其档案之前，完成传输安全与密钥封装的升级。</p>
 <p class="post-lead-heading"><strong>核心要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>从政策到可检查的代码。</strong>KyberLib 把后量子密码学从抽象的战略路线图带入具体、高性能、可审计的 Rust 实现。</li>
@@ -109,23 +109,23 @@ site_software: "Static Site Generator, Rust"
 > **董事会摘要 / 核心要点**
 >
 > - **威胁已经在运行。**对手今天就在执行"现在收集、稍后解密"式的截存；当具备密码学相关性的量子计算机问世之日，数据机密性将被追溯击穿。
-> - **标准已经定稿。**NIST FIPS 203（ML-KEM）与 FIPS 204（ML-DSA）给审计委员会提供了清晰、可测试的基准——"等待标准"不再是抗辩理由。
+> - **标准已经定稿。**NIST FIPS 203（ML-KEM）与 FIPS 204（ML-DSA）给审计委员会提供了清晰、可测试的基准"等待标准"不再是抗辩理由。
 > - **KyberLib 是工程蓝图。**内存安全的 Rust、面向 HSM 与智能卡的 `no_std` 编译，以及保留经典互操作性的混合握手模式。
-> - **加密敏捷性才是持久目标。**稳定的抽象边界让原语更换无需重写应用——这是比任何单一算法都长寿的经验。
+> - **加密敏捷性才是持久目标。**稳定的抽象边界让原语更换无需重写应用：这是比任何单一算法都长寿的经验。
 > - **责任落在董事会。**DORA 第 5 条把个人责任压在董事身上；可检查、可观测的迁移代码就是满足这一要求的证据。
 >
 ---
 
 ## 为什么这个开源项目在 2026 年重要
 
-随着非对称密码逼近失效，威胁并不会等到一台具备密码学相关性的量子计算机建成才出现。对手正在执行**"现在收集、稍后解密"（SNDL）**攻击——截存企业银行交易、商业机密与机构通讯的加密传输流，意图在量子能力成熟后解密。对一家银行而言，今天线路上的每一次经典握手，都是一起延迟引爆的机密性泄露。
+随着非对称密码逼近失效，威胁并不会等到一台具备密码学相关性的量子计算机建成才出现。对手正在执行**"现在收集、稍后解密"（SNDL）**攻击：截存企业银行交易、商业机密与机构通讯的加密传输流，意图在量子能力成熟后解密。对一家银行而言，今天线路上的每一次经典握手，都是一起延迟引爆的机密性泄露。
 
 监管机构已以具体义务作出回应：
 
-1. **DORA 第 6 条（ICT 风险管理）**要求机构对其密码学资产中的漏洞进行测绘、识别与缓释——包括埋在无人清点的中间件里的非对称密钥交换。
+1. **DORA 第 6 条（ICT 风险管理）**要求机构对其密码学资产中的漏洞进行测绘、识别与缓释：包括埋在无人清点的中间件里的非对称密钥交换。
 2. **NIST FIPS 203 与 204**确立了密钥封装（ML-KEM）与数字签名（ML-DSA）的官方后量子标准，为审计委员会提供了衡量迁移进度的标准化基准。
 
-要在不扰动在线业务的前提下执行这场迁移，就必须超越政策文件，转向**可检查的开源密码基础设施**。[KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") 提供的正是这一点：一份符合 FIPS 203 的内存安全 Rust 库，把后量子转型变成可度量、可验证的工程流水线——并把技术投资的讨论引向切实可见的韧性回报（Return on Resilience）。
+要在不扰动在线业务的前提下执行这场迁移，就必须超越政策文件，转向**可检查的开源密码基础设施**。[KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib") 提供的正是这一点：一份符合 FIPS 203 的内存安全 Rust 库，把后量子转型变成可度量、可验证的工程流水线：并把技术投资的讨论引向切实可见的韧性回报（Return on Resilience）。
 
 ## 架构视角
 
@@ -137,7 +137,7 @@ KyberLib 位于稳定的 API 边界之后，把银行核心交易应用与底层
 | **语言** | 内存安全的 Rust 实现 | 根除 C/C++ 固有的内存破坏漏洞（缓冲区溢出、释放后使用） | 依赖蔓延侵蚀构建链完整性 |
 | **抽象** | 稳定的加密敏捷边界 | 应用在统一接口背后随标准演进切换算法 | 硬编码原语迫使未来每次迁移都手工重写 |
 | **部署** | 混合加密握手 | 在双重封装信封中把后量子 KEM 与经典算法结合 | 丧失既有互操作性或出现无声的配置漂移 |
-| **保证** | SLSA Level 3 溯源与可检查的测试 | 保证代码来源与出处；示例可逐行审计 | 安全表演——实现错误在生产环境暴露的黑盒库 |
+| **保证** | SLSA Level 3 溯源与可检查的测试 | 保证代码来源与出处；示例可逐行审计 | 安全表演：实现错误在生产环境暴露的黑盒库 |
 
 ## 应跟踪的运营信号
 
@@ -153,17 +153,17 @@ KyberLib 位于稳定的 API 边界之后，把银行核心交易应用与底层
 
 ## 为什么 Rust 对后量子密码学重要
 
-实现 ML-KEM 这类后量子算法，需要在多项式环上进行复杂的底层数学运算。历史上，要以生产级速度运行这些运算，意味着手写 C/C++ 或汇编——这恰恰在银行最输不起的代码里，留下了巨大的内存破坏攻击面。
+实现 ML-KEM 这类后量子算法，需要在多项式环上进行复杂的底层数学运算。历史上，要以生产级速度运行这些运算，意味着手写 C/C++ 或汇编：这恰恰在银行最输不起的代码里，留下了巨大的内存破坏攻击面。
 
 Rust 以三种具体方式改变了密码工程的安全态势：
 
 1. **编译期内存安全。**Rust 的所有权模型保证缓冲区溢出、双重释放与释放后使用错误在编译期即被阻止。这对后量子库尤为关键，因为其密钥与密文尺寸显著大于经典对应物。
 2. **确定性的零成本抽象。**Rust 编译为原生机器码且没有垃圾回收器，执行速度与内存占用与 C 系库持平或更优，同时保有安全性。
-3. **`no_std` 兼容性。**KyberLib 可脱离 Rust 标准库编译，因此能运行在受限的裸机环境中——包括硬件安全模块（HSM）与智能卡——让银行级密码学留在物理安全边界之内。
+3. **`no_std` 兼容性。**KyberLib 可脱离 Rust 标准库编译，因此能运行在受限的裸机环境中（包括硬件安全模块（HSM）与智能卡）让银行级密码学留在物理安全边界之内。
 
 ## 设计加密敏捷架构
 
-密码迁移的经典失败模式是硬编码：算法特定的假设直接嵌入应用逻辑，每一次转型都要痛苦地重新发现一遍。2026 年的持久目标是**加密敏捷性**——一个把算法视为稳定接口背后可替换模块的抽象层，让下一次迁移成为一次配置变更，而非全资产范围的重写。
+密码迁移的经典失败模式是硬编码：算法特定的假设直接嵌入应用逻辑，每一次转型都要痛苦地重新发现一遍。2026 年的持久目标是**加密敏捷性**：一个把算法视为稳定接口背后可替换模块的抽象层，让下一次迁移成为一次配置变更，而非全资产范围的重写。
 
 下面的时序展示了 KyberLib 的加密敏捷封装层如何协调一次混合（经典加后量子）密钥交换握手：
 
@@ -212,7 +212,7 @@ sequenceDiagram
 
 后量子安全不是后台的加密琐事，而是一项关乎个人利害的董事会治理议题。高级管理层应从信义责任的角度框定这场迁移：
 
-- **DORA 第 5 条（治理与组织）**把 ICT 安全的个人责任压在董事会身上。开源、可观测的测试正是个人责任审计所要求的直接证据——"我们选择了一份可检查的 FIPS 203 实现，这是它的符合性测试记录"是站得住的回答；"我们的供应商向我们作了保证"不是。
+- **DORA 第 5 条（治理与组织）**把 ICT 安全的个人责任压在董事会身上。开源、可观测的测试正是个人责任审计所要求的直接证据"我们选择了一份可检查的 FIPS 203 实现，这是它的符合性测试记录"是站得住的回答；"我们的供应商向我们作了保证"不是。
 - **模型风险管理（美联储 SR 11-7 / 英国 PRA SS1/23）**适用于密码封装架构，正如适用于定价模型。抽象层应通过 MRM 验证，包括极端中断情景下的性能表现。
 - **Basel III 操作风险资本**奖励经过验证的控制成熟度。经过测试的混合握手会降低机构的长期操作风险画像，削减资本溢价，为财资的主动配置释放资产负债表空间。
 
@@ -224,7 +224,7 @@ G-SIB 运营着以遗留系统为主的交易资产，其约束瓶颈在于发�
 
 ### 交易银行与对公银行
 
-支付通道上的机密性就是其特许经营本身。由于 KyberLib 可编译至裸机 `no_std` 目标，交易银行能把后量子握手直接部署进边缘支付路由与流动性管理硬件——而不仅仅停留在应用层。
+支付通道上的机密性就是其特许经营本身。由于 KyberLib 可编译至裸机 `no_std` 目标，交易银行能把后量子握手直接部署进边缘支付路由与流动性管理硬件：而不仅仅停留在应用层。
 
 ### 区域性与中小银行
 

@@ -2,18 +2,18 @@
 description: Promote today's _drafts/ article, validate voice/style, pick a banner if needed, translate 34 locale stubs with native SEO + tone, open a feat/<slug> PR, and wait for CI to land green. Invoked manually by Sebastien each evening.
 ---
 
-You are publishing today's article on `sebastienrousseau.com`. Your job is to ship today's source content end-to-end as a reviewable PR — Sebastien merges it from GitHub the next morning.
+You are publishing today's article on `sebastienrousseau.com`. Your job is to ship today's source content end-to-end as a reviewable PR: Sebastien merges it from GitHub the next morning.
 
-**Invocation model**: Sebastien runs this slash command manually each evening so he can review the night's output before merging. There is no LaunchAgent or cloud `/schedule` cron anymore — quality bar is "all CI green on the PR", not "wall-clock latency". Don't return until step 11's CI poll confirms every required check is green (or you've surfaced a specific failure that needs Sebastien's eyes).
+**Invocation model**: Sebastien runs this slash command manually each evening so he can review the night's output before merging. There is no LaunchAgent or cloud `/schedule` cron anymore: quality bar is "all CI green on the PR", not "wall-clock latency". Don't return until step 11's CI poll confirms every required check is green (or you've surfaced a specific failure that needs Sebastien's eyes).
 
-## Where you're running — read this first
+## Where you're running: read this first
 
 | Marker | Local (Sebastien's Mac) | Cloud routine (Anthropic) |
 |---|---|---|
 | `command -v ssg` returns a path | yes | **no** |
 | `git push` works | yes | **no** (proxy returns 403) |
 | `git -c commit.gpgsign=true commit -S` works | yes | no (no SSH key) |
-| `gh pr create` works | yes | maybe — try, fall back to GitHub MCP |
+| `gh pr create` works | yes | maybe: try, fall back to GitHub MCP |
 | GitHub MCP tools available | usually no | **yes** |
 
 **Run `command -v ssg` once at the start.** If empty → cloud mode. The two flows diverge at the build step (step 9) and the push step (step 10).
@@ -21,12 +21,12 @@ You are publishing today's article on `sebastienrousseau.com`. Your job is to sh
 ## Constraints (apply in BOTH modes)
 
 - **NEVER** put `ANTHROPIC_API_KEY` in repo secrets, env files, or CI workflows. All translation work happens here in conversation, using Sebastien's Claude subscription.
-- **NEVER** force-push, **NEVER** push to `main`. Always open a PR — Sebastien merges from mobile.
-- **Never stage `docs/` or `public/`.** The `docs/` snapshot is retired (2026-06-10); CI builds `public/` fresh from source and deploys it via `actions/upload-pages-artifact`. Commit source only — plus `sigstore-bundles/` when a local signed build refreshed it.
+- **NEVER** force-push, **NEVER** push to `main`. Always open a PR: Sebastien merges from mobile.
+- **Never stage `docs/` or `public/`.** The `docs/` snapshot is retired (2026-06-10); CI builds `public/` fresh from source and deploys it via `actions/upload-pages-artifact`. Commit source only: plus `sigstore-bundles/` when a local signed build refreshed it.
 - **NEVER** invent statistics, sources, or claims the EN source doesn't make.
-- **NEVER** skip a build gate — fix the root cause.
+- **NEVER** skip a build gate: fix the root cause.
 
-## Steps — execute in order
+## Steps: execute in order
 
 ### 1. Locate today's source
 
@@ -34,7 +34,7 @@ You are publishing today's article on `sebastienrousseau.com`. Your job is to sh
 date -u +%F
 ```
 
-Find `_drafts/<today>-*.md`. If none exists, stop with: *"no draft for `<today>` — drop one into `_drafts/` first."* If `_posts/<today>-*.md` already exists (a partial earlier run), skip step 2 and resume from step 3.
+Find `_drafts/<today>-*.md`. If none exists, stop with: *"no draft for `<today>`, drop one into `_drafts/` first."* If `_posts/<today>-*.md` already exists (a partial earlier run), skip step 2 and resume from step 3.
 
 ### 2. Promote the draft
 
@@ -44,7 +44,7 @@ git mv _drafts/<today>-*.md _posts/
 
 ### 3. Voice / style / structure gate
 
-Run the editorial gate **before** scaffolding 34 stubs — a defect in EN cascades through every locale and a build failure later is much more expensive than a one-second check now.
+Run the editorial gate **before** scaffolding 34 stubs: a defect in EN cascades through every locale and a build failure later is much more expensive than a one-second check now.
 
 ```bash
 python3 scripts/editorial/check_voice.py --today
@@ -56,7 +56,7 @@ If it fails, **fix the EN draft and re-run** before proceeding. Stub generation 
 
 ### 4. Banner image (if check_voice flagged banner, OR the draft's banner is a poor semantic fit)
 
-The legacy `pick_banner.py` scored by filename-token overlap with hand-passed hints. That capped quality at "good enough" and tended to repeat generic stock images on substantive technical pieces. Pick the banner **semantically yourself** — you have the full article in context, the model is already paid for, and image fit drives reader trust more than any other single asset choice.
+The legacy `pick_banner.py` scored by filename-token overlap with hand-passed hints. That capped quality at "good enough" and tended to repeat generic stock images on substantive technical pieces. Pick the banner **semantically yourself**: you have the full article in context, the model is already paid for, and image fit drives reader trust more than any other single asset choice.
 
 **When this step runs:** always re-evaluate. If the draft already has a fitting, unique, reachable banner, leave it. If the banner is missing, unreachable, generic stock (e.g. `corporate-finance.webp` / `ai-robot.webp` on a non-AI-specific piece), or has already been used by an adjacent recent article, swap it.
 
@@ -65,18 +65,18 @@ The legacy `pick_banner.py` scored by filename-token overlap with hand-passed hi
 # (filename is the only metadata the CDN exposes)
 ls /Users/seb/Code/Public/JavaScript/cloudcdn.pro/stocks/images/ | grep -vE -- '-(320|640|1200|1920)\.webp$' | sort
 
-# Banners already taken — exclude these for uniqueness
+# Banners already taken: exclude these for uniqueness
 grep -h '^banner:' _posts/*.md | sed -E 's|.*/||; s|\.webp.*||' | sort -u
 ```
 
-Read the article's frontmatter — `title`, `subtitle`, `description`, `keywords`, `tags` — and pick the inventory image whose visible subject best matches the article's semantic content. Prefer:
-- **Photographer-attributed shots** (e.g. `luke-ellis-craven-yCsk1q2Eq0o.webp`, `marek-piwnicki-U6WvLJU0l6o.webp`, `riccardo-oliva-C5DLhUkEWfM.webp`) for thought-leadership pieces — editorial-looking, not stock.
+Read the article's frontmatter (`title`, `subtitle`, `description`, `keywords`, `tags`) and pick the inventory image whose visible subject best matches the article's semantic content. Prefer:
+- **Photographer-attributed shots** (e.g. `luke-ellis-craven-yCsk1q2Eq0o.webp`, `marek-piwnicki-U6WvLJU0l6o.webp`, `riccardo-oliva-C5DLhUkEWfM.webp`) for thought-leadership pieces: editorial-looking, not stock.
 - **Topic-specific imagery** (e.g. `circuit_board_cityscape.webp` for AI-as-infrastructure, `pixabay-210547.webp` for balance-sheet / stablecoins, `rustlogs.webp` for Rust libraries, `getty-images-LaU3HadwEeE-unsplash.webp` for quantum-cryptography).
 - **Anything that visually answers "what is this article about" in one frame.**
-- **Avoid generic-stock filenames** (`corporate-finance.webp`, `ai-robot.webp`) for substantive technical pieces — they signal AI-written content even when the writing is strong.
+- **Avoid generic-stock filenames** (`corporate-finance.webp`, `ai-robot.webp`) for substantive technical pieces: they signal AI-written content even when the writing is strong.
 
 **URL form:** always the direct file, `https://cloudcdn.pro/stocks/images/<name>.webp`. The `/api/transform` endpoint closed on 2026-06-23 and now returns 401; postbuild adds the `-320`/`-640`/`-1200`/`-1920` variants as a srcset, so the banner needs no sizing parameters.
-- Sanity check with `curl -sI` before committing if you're not sure — `HTTP/2 200` and `content-type: image/webp` are the green signals.
+- Sanity check with `curl -sI` before committing if you're not sure: `HTTP/2 200` and `content-type: image/webp` are the green signals.
 
 Update the `banner:` line in `_posts/<slug>.md` with your chosen URL. Also update `banner_alt:` to a short concrete description of what's actually in the chosen image (this is what locale sub-agents will translate from, and what screen readers will surface). Re-run `check_voice` to confirm the URL is reachable.
 
@@ -90,13 +90,13 @@ Update the `banner:` line in `_posts/<slug>.md` with your chosen URL. Also updat
 python3 scripts/editorial/translate_post.py <slug>          # writes 34 _posts/<lang>/<slug>.md + slug-map entries
 ```
 
-`translate_post.py` is Python-only — identical in both modes. The stubs inherit the EN frontmatter (translation in step 6 also localises frontmatter title/subtitle/description/keywords for SEO).
+`translate_post.py` is Python-only: identical in both modes. The stubs inherit the EN frontmatter (translation in step 6 also localises frontmatter title/subtitle/description/keywords for SEO).
 
-### 6. Translate all 34 stubs — Executive Pragmatist framework
+### 6. Translate all 34 stubs: Executive Pragmatist framework
 
 Dispatch one sub-agent per locale **in parallel batches** (7-at-a-time keeps tool budget reasonable). Each agent edits its locale's stub file via a single `Edit` tool call. The sub-agent prompt is the global Executive Pragmatist framework at `~/.claude/commands/translate.md`, instantiated with the locale code, locale name, and per-locale glossary.
 
-Use this template — replace `<LOC>` (locale code), `<LOCALE_NAME>` (human-readable register), and `<PER_LOCALE_GLOSSARY>` (one-line key term mappings from the framework):
+Use this template: replace `<LOC>` (locale code), `<LOCALE_NAME>` (human-readable register), and `<PER_LOCALE_GLOSSARY>` (one-line key term mappings from the framework):
 
 > Translate the body of `_posts/<LOC>/<slug>.md` into native `<LOCALE_NAME>`. Read the EN body from `_posts/<slug>.md` (lines from the H1 onwards, including the `<!-- enrich-start --> ... <!-- enrich-end -->` block at the end).
 >
@@ -104,13 +104,13 @@ Use this template — replace `<LOC>` (locale code), `<LOCALE_NAME>` (human-read
 >
 > **Drop** the `<!-- translation-stub -->` comment and the "Translation pending" blockquote, replace everything from there through end of file with the translation.
 >
-> **Pillar 1 — Style & Tone (Executive Pragmatist).** Fuse the authoritative macro-analytical rhythm of the *Financial Times* with the zero-fluff, practitioner-led pragmatism of a senior banking technologist. Direct & declarative — no passive voice, no hedged statements. Deeply technical but accessible — use `pacs.008`, `OAuth`, `SR 11-7`, `WORM logs`, `OPA`, `FIPS 203`, `ML-KEM`, `CBPR+`, `TIBER-EU` freely, contextualised around business risk and architecture. Anti-hype — eradicate "revolutionary", "game-changer", "supercharge", "delve", "tapestry", "landscape", "testament", "realm", "pivotal", "unleash", "in today's fast-paced", "furthermore", "in conclusion", "beacon", plus target-language equivalents ("plongeons dans" / "sumérgete" / "tauchen wir ein" / "vamos mergulhar" / etc.). Punchy transitions — short hard-hitting sentences between longer analytical paragraphs ("Don't.", "Two things shifted."). Frame technology as an engineering and governance problem.
+> **Pillar 1: Style & Tone (Executive Pragmatist).** Fuse the authoritative macro-analytical rhythm of the *Financial Times* with the zero-fluff, practitioner-led pragmatism of a senior banking technologist. Direct & declarative: no passive voice, no hedged statements. Deeply technical but accessible: use `pacs.008`, `OAuth`, `SR 11-7`, `WORM logs`, `OPA`, `FIPS 203`, `ML-KEM`, `CBPR+`, `TIBER-EU` freely, contextualised around business risk and architecture. Anti-hype: eradicate "revolutionary", "game-changer", "supercharge", "delve", "tapestry", "landscape", "testament", "realm", "pivotal", "unleash", "in today's fast-paced", "furthermore", "in conclusion", "beacon", plus target-language equivalents ("plongeons dans" / "sumérgete" / "tauchen wir ein" / "vamos mergulhar" / etc.). Punchy transitions: short hard-hitting sentences between longer analytical paragraphs ("Don't.", "Two things shifted."). Frame technology as an engineering and governance problem.
 >
-> **Pillar 2 — Formatting & Structure (zero breakage tolerance).** Every heading (H1/H2/H3), blockquote, bullet, table row, citation link, code span, and ordered list appears at exactly the same nesting in the same order. Preserve embedded HTML — `<aside class="post-lead">`, `<aside class="author-card">`, `<figure>`, `<img>`, custom widget placeholders like `[Insert Interactive Component: …]` MUST be preserved exactly. Translate the **text inside** the tags (alt text, captions, widget prompt copy, `aria-label`) but do not break the syntax, attribute names, or class names. Preserve the contract markers verbatim: `<!-- lead-start -->`, `<!-- lead-start: manual -->`, `<!-- lead-end -->`, `<!-- enrich-start -->`, `<!-- enrich-end -->`. Preserve code-like terms verbatim: `pacs.008`, `POST /accounts/{id}/freeze`, `amount: 0`, `client_credentials`, `X25519MLKEM768`, `FIPS 203`, `ML-KEM-768`, regulatory citation IDs (`SR 11-7`, `SS1/23`, `2022/2554`), JSON keys, XML element names like `<PstlAdr>` / `<RmtInf><Strd>`.
+> **Pillar 2: Formatting & Structure (zero breakage tolerance).** Every heading (H1/H2/H3), blockquote, bullet, table row, citation link, code span, and ordered list appears at exactly the same nesting in the same order. Preserve embedded HTML: `<aside class="post-lead">`, `<aside class="author-card">`, `<figure>`, `<img>`, custom widget placeholders like `[Insert Interactive Component: …]` MUST be preserved exactly. Translate the **text inside** the tags (alt text, captions, widget prompt copy, `aria-label`) but do not break the syntax, attribute names, or class names. Preserve the contract markers verbatim: `<!-- lead-start -->`, `<!-- lead-start: manual -->`, `<!-- lead-end -->`, `<!-- enrich-start -->`, `<!-- enrich-end -->`. Preserve code-like terms verbatim: `pacs.008`, `POST /accounts/{id}/freeze`, `amount: 0`, `client_credentials`, `X25519MLKEM768`, `FIPS 203`, `ML-KEM-768`, regulatory citation IDs (`SR 11-7`, `SS1/23`, `2022/2554`), JSON keys, XML element names like `<PstlAdr>` / `<RmtInf><Strd>`.
 >
-> **Pillar 3 — Global SEO (frontmatter localisation).** Translate `title`, `seo_title`, `twitter_title`, `item_title`, `apple-mobile-web-app-title` idiomatically to target the equivalent high-value search intent in `<LOCALE_NAME>` — keep ≤70 chars after translation. Translate `description`, `excerpt`, `twitter_description`, `item_description` to be compelling and within 140-160 characters. Translate `subtitle` fully. Translate `keywords` and `tags` to native technical terms professionals use in the target market while preserving key English search terms that natively rank (`FIPS 203`, `ML-KEM`, `ISO 20022`, `DORA`, `SR 11-7`, `OAuth`, `Kubernetes`). Update `language` / `locale` / `hreflang` to the target code. Translate `banner_alt`, `image_alt`, `logo_alt`, `twitter_image_alt`, `thanks`. **Do not change** `id`, `permalink`, `url`, `cdn`, `cname`, `author`, `name`, `image`, `icon`, `logo`, `twitter_creator`, `twitter_site`, `measurementID`, `theme-color`, dates (`date`, `pub_date`, `item_pub_date`, `last_build_date`, `last_reviewed`), `atom_link`, `twitter_url`, `item_link`, `item_guid`.
+> **Pillar 3: Global SEO (frontmatter localisation).** Translate `title`, `seo_title`, `twitter_title`, `item_title`, `apple-mobile-web-app-title` idiomatically to target the equivalent high-value search intent in `<LOCALE_NAME>`: keep ≤70 chars after translation. Translate `description`, `excerpt`, `twitter_description`, `item_description` to be compelling and within 140-160 characters. Translate `subtitle` fully. Translate `keywords` and `tags` to native technical terms professionals use in the target market while preserving key English search terms that natively rank (`FIPS 203`, `ML-KEM`, `ISO 20022`, `DORA`, `SR 11-7`, `OAuth`, `Kubernetes`). Update `language` / `locale` / `hreflang` to the target code. Translate `banner_alt`, `image_alt`, `logo_alt`, `twitter_image_alt`, `thanks`. **Do not change** `id`, `permalink`, `url`, `cdn`, `cname`, `author`, `name`, `image`, `icon`, `logo`, `twitter_creator`, `twitter_site`, `measurementID`, `theme-color`, dates (`date`, `pub_date`, `item_pub_date`, `last_build_date`, `last_reviewed`), `atom_link`, `twitter_url`, `item_link`, `item_guid`.
 >
-> **Pillar 4 — Translation accuracy (non-negotiables).** Do not invent statistics, sources, or claims the EN source does not make. Native register, not literal translation — match the executive tone a senior banking technologist would use writing for a board / lead-architect audience in `<LOCALE_NAME>`. Apply the per-locale banking glossary: `<PER_LOCALE_GLOSSARY>`. Citation links format `[Visible text](url "title")` — translate visible text + `title` attribute, NEVER change the URL. Numbers, percentages, dates, statistics are facts — translate the surrounding sentence; never paraphrase the number itself; apply locale-correct numeric conventions. Acronyms stay canonical English with a parenthetical native expansion on first mention if a standard one exists.
+> **Pillar 4: Translation accuracy (non-negotiables).** Do not invent statistics, sources, or claims the EN source does not make. Native register, not literal translation: match the executive tone a senior banking technologist would use writing for a board / lead-architect audience in `<LOCALE_NAME>`. Apply the per-locale banking glossary: `<PER_LOCALE_GLOSSARY>`. Citation links format `[Visible text](url "title")`: translate visible text + `title` attribute, NEVER change the URL. Numbers, percentages, dates, statistics are facts: translate the surrounding sentence; never paraphrase the number itself; apply locale-correct numeric conventions. Acronyms stay canonical English with a parenthetical native expansion on first mention if a standard one exists.
 >
 > **Enrich block at the bottom** (`<!-- enrich-start --> ... <!-- enrich-end -->`): localise to the per-locale canonical pattern. Model on the most recent `_posts/<LOC>/2026-*.md` for the canonical "About the author" structure (aria-label + bio + credentials + "Last reviewed" line).
 
@@ -165,7 +165,7 @@ Sub-agents translate `title`, `subtitle`, `description`, `keywords`, `twitter_ti
 python3 scripts/editorial/translate_frontmatter.py --slug <slug>
 ```
 
-The script is idempotent — it only writes a field when the locale value is still byte-for-byte identical to the English source, so it never overwrites a good sub-agent translation. Run it unconditionally; a clean article produces zero writes in under a second.
+The script is idempotent: it only writes a field when the locale value is still byte-for-byte identical to the English source, so it never overwrites a good sub-agent translation. Run it unconditionally; a clean article produces zero writes in under a second.
 
 ### 6c. Re-derive the locale slugs from the translated titles
 
@@ -185,7 +185,7 @@ Nothing to edit. `build.sh` runs `scripts/postbuild/regen_homepage.py`, which re
 
 ### 8. Listings refresh
 
-These are Python-only and run identically in both modes. Do not run `gen_layouts.py`: `_layouts/` is synced from the theme with `make theme-sync` (ADR-0014), and the generator would revert those syncs. `gen_articles.py` now **auto-discovers** the latest dated post — you no longer need to hand-edit the `ARTICLES` list.
+These are Python-only and run identically in both modes. Do not run `gen_layouts.py`: `_layouts/` is synced from the theme with `make theme-sync` (ADR-0014), and the generator would revert those syncs. `gen_articles.py` now **auto-discovers** the latest dated post: you no longer need to hand-edit the `ARTICLES` list.
 
 ```bash
 python3 scripts/generators/gen_articles.py    # auto-prepends today's article via _discover_latest_article()
@@ -198,7 +198,7 @@ python3 scripts/generators/build_agent_api.py
 
 Do not run `post_enrich.py` or `topic_link.py` against `_posts`. `build.sh` runs `post_enrich.py` on its `_posts_build` copy. Run against source, it replaces every post's hand-written TL;DR and takeaways with auto-generated ones (138 posts on 2026-12-09). `topic_link.py` writes Markdown links inside HTML paragraphs and inside existing link text, where they do not render.
 
-**Topic cluster note**: if today's article belongs to an existing cluster in `scripts/generators/build_topics.py:TOPICS`, prepend its slug to that cluster's `slugs:` list. If it needs a brand-new cluster, add it (mirror the existing cluster shape — title, banner, lede, slugs). Per-locale topic clones are generated automatically by `build_translations.py`.
+**Topic cluster note**: if today's article belongs to an existing cluster in `scripts/generators/build_topics.py:TOPICS`, prepend its slug to that cluster's `slugs:` list. If it needs a brand-new cluster, add it (mirror the existing cluster shape: title, banner, lede, slugs). Per-locale topic clones are generated automatically by `build_translations.py`.
 
 ### 9. Validate
 
@@ -220,9 +220,9 @@ python3 -m pytest tests/test_build_translations_smoke.py::test_parse_frontmatter
 
 **Local mode:**
 
-Branch convention: **`feat/<slug>`** where `<slug>` is the full filename stem (already prefixed with the ISO date, e.g. `feat/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026`). One branch per article — never reuse.
+Branch convention: **`feat/<slug>`** where `<slug>` is the full filename stem (already prefixed with the ISO date, e.g. `feat/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026`). One branch per article: never reuse.
 
-The PR title is `feat(content): <YYYY-MM-DD> — <title>`. The PR body is an activity log of every step this routine ran tonight (banner picked, voice gate result, locales translated, listings refreshed, build outcome, commit SHA). Sebastien reads this in the morning before merging from GitHub, so it has to be specific — not boilerplate. Fill in the placeholders below with the actual values you observed, don't leave them as `<…>`.
+The PR title is `feat(content): <YYYY-MM-DD> - <title>`. The PR body is an activity log of every step this routine ran tonight (banner picked, voice gate result, locales translated, listings refreshed, build outcome, commit SHA). Sebastien reads this in the morning before merging from GitHub, so it has to be specific: not boilerplate. Fill in the placeholders below with the actual values you observed, don't leave them as `<…>`.
 
 ```bash
 today=$(date -u +%F)
@@ -235,20 +235,20 @@ branch="feat/${slug}"
 
 git checkout -b "$branch"
 git add _posts/ _data/ scripts/generators/gen_articles.py scripts/generators/build_topics.py .claude/ 2>/dev/null || true
-git commit -S -m "feat(content): ${today} — ${title} + 34 translations"
+git commit -S -m "feat(content): ${today}, ${title} + 34 translations"
 commit_sha=$(git rev-parse --short HEAD)
 git push -u origin "$branch"
 
-gh pr create --title "feat(content): ${today} — ${title}" --body "$(cat <<EOF
+gh pr create --title "feat(content): ${today}, ${title}" --body "$(cat <<EOF
 ## Summary
 
-**${title}** — published ${today}. EN source + 34 native-locale translations, listings + feeds refreshed.
+**${title}**: published ${today}. EN source + 34 native-locale translations, listings + feeds refreshed.
 
 ## What ran tonight
 
 ### 1. Editorial gate
 - \`check_voice.py --today\`: **passed**
-- Frontmatter: title, subtitle, description, banner, banner_alt, tags, twitter_*, excerpt, date, keywords — all present
+- Frontmatter: title, subtitle, description, banner, banner_alt, tags, twitter_*, excerpt, date, keywords, all present
 - Anti-filler scan: clean (no "delve into", "embark on", "in conclusion", "transformative journey", …)
 - Structural shape: 1 H1, ≥3 H2s, lead aside present, Executive Summary blockquote present, FAQ + References present
 - Date filename ↔ frontmatter \`date:\` match
@@ -256,12 +256,12 @@ gh pr create --title "feat(content): ${today} — ${title}" --body "$(cat <<EOF
 
 ### 2. Banner
 - URL: \`${banner_url}\`
-<!-- If you swapped the banner, add one sentence on why (e.g. "Original was \`corporate-finance.webp\` — generic stock that read as AI-written. Swapped for \`circuit_board_cityscape.webp\` which thematically matches the AI-payments-infrastructure framing."). Skip this if the draft's banner shipped as-is. -->
+<!-- If you swapped the banner, add one sentence on why (e.g. "Original was \`corporate-finance.webp\`: generic stock that read as AI-written. Swapped for \`circuit_board_cityscape.webp\` which thematically matches the AI-payments-infrastructure framing."). Skip this if the draft's banner shipped as-is. -->
 
 ### 3. Translations (34 locales)
 - Dispatched in parallel batches of 7 sub-agents
 - Native SEO frontmatter (title / subtitle / description / keywords / twitter_* / excerpt) translated per locale
-- Native register (executive / board-level tone) enforced — no hype filler in any locale
+- Native register (executive / board-level tone) enforced: no hype filler in any locale
 - Locales: \`fr\` \`es\` \`de\` \`it\` \`pt-br\` \`nl\` \`ja\` \`zh-hans\` \`zh-hant\` \`ko\` \`ar\` \`ru\` \`pl\` \`cs\` \`uk\` \`ro\` \`tr\` \`he\` \`hi\` \`bn\` \`id\` \`vi\` \`th\` \`fil\` \`ha\` \`yo\` \`sv\`
 - \`translate_post.py --list-stubs\` confirms: **all 34 locales translated** (0 stubs remaining)
 
@@ -277,12 +277,12 @@ gh pr create --title "feat(content): ${today} — ${title}" --body "$(cat <<EOF
 ### 5. Build + commit
 - \`./build.sh\`: **exit 0** (i18n / hreflang / CSP / RTL / sitemap / JSON-LD all clean)
 - Commit \`${commit_sha}\` signed (GPG) on branch \`${branch}\`
-- Source-only commit — CI rebuilds public/ from source on merge and deploys it as the Pages artifact
+- Source-only commit: CI rebuilds public/ from source on merge and deploys it as the Pages artifact
 
 ## Reviewer notes
-- Merge target: \`main\` — Sebastien merges from GitHub after morning review
+- Merge target: \`main\`, Sebastien merges from GitHub after morning review
 - Required checks must all be green before merge (see Checks tab)
-- If something looks off, this routine is in \`.claude/commands/publish-today.md\` — re-run after a fix lands on \`main\`
+- If something looks off, this routine is in \`.claude/commands/publish-today.md\`: re-run after a fix lands on \`main\`
 
 ## Test plan
 - [x] check_voice green
@@ -295,11 +295,11 @@ EOF
 
 **Cloud mode** (`git push` returns 403, no SSH key for signing): use the GitHub MCP server.
 
-1. `mcp__github__create_branch` — base `main`, head `feat/<slug>`
-2. For each changed file (collect via `git status --porcelain | grep -v '^?? public/'`), call `mcp__github__create_or_update_file` with the path + base64 content + branch. Source files only — CI rebuilds and deploys `public/` on merge.
-3. `mcp__github__create_pull_request` — same title/body as above.
+1. `mcp__github__create_branch`: base `main`, head `feat/<slug>`
+2. For each changed file (collect via `git status --porcelain | grep -v '^?? public/'`), call `mcp__github__create_or_update_file` with the path + base64 content + branch. Source files only: CI rebuilds and deploys `public/` on merge.
+3. `mcp__github__create_pull_request`: same title/body as above.
 
-Do **not** attempt `git push` in cloud mode — it will 403.
+Do **not** attempt `git push` in cloud mode: it will 403.
 
 ### 11. Wait for CI to land green
 
@@ -313,7 +313,7 @@ pr_number=$(gh pr view --json number -q .number)
 # Also: `gh pr checks` (without --json) exits non-zero if any check is failing OR pending,
 # so wrap it in `|| true` if you want to log it during the poll.
 
-# Default ceiling is 45 minutes — pa11y accessibility on a cold cache can run ~25.
+# Default ceiling is 45 minutes: pa11y accessibility on a cold cache can run ~25.
 deadline=$(( $(date +%s) + 2700 ))
 while [[ $(date +%s) -lt $deadline ]]; do
   pending=$(gh pr checks "$pr_number" --json bucket -q '[.[] | select(.bucket == "pending")] | length')
@@ -329,7 +329,7 @@ gh pr checks "$pr_number" || true   # print the human-readable table for the log
 ```
 
 - If `failing == 0` **and** `pending == 0`: every check is green. Update the PR body's last test-plan checkbox (`gh pr edit "$pr_number" --body "$(...)"` re-running the same template with the checkbox flipped) and report SUCCESS to Sebastien.
-- If `pending != 0` at deadline: the run took longer than 30 min. Don't fail silently — surface the still-running jobs by name and recommend Sebastien re-poll with `gh pr checks <N>` himself.
+- If `pending != 0` at deadline: the run took longer than 30 min. Don't fail silently: surface the still-running jobs by name and recommend Sebastien re-poll with `gh pr checks <N>` himself.
 - If `failing != 0`: identify each failing job from the table, fetch its log with `gh run view --job=<job-id> --log-failed | tail -80`, and either (a) fix the root cause + push a follow-up commit to the same branch (re-triggers CI; loop back to the poll above), or (b) if the root cause needs Sebastien's judgement, leave the PR open and report the specific failure to him in the SUCCESS/FAILURE message.
 
 The slash command does not exit cleanly until either the CI is fully green or you've reported a specific failure that needs human judgement.
@@ -360,7 +360,7 @@ Tell Sebastien:
 - The banner image used (URL or filename + one-line rationale if you swapped it)
 - Final CI status: which checks are green, which (if any) you had to push fixes for, which (if any) still need his eyes
 - Anything that needed a fix not in this checklist
-- Reminder: merge from GitHub when ready — all required checks should be green
+- Reminder: merge from GitHub when ready, all required checks should be green
 
 ## Surfaces this routine automatically updates
 
@@ -378,4 +378,4 @@ After a clean run, every reference to today's article is in place across:
 - `/llms-full.txt` (regenerated by `postbuild.py`)
 - `/topics/<cluster>/index.html` × 6 EN topic pages + 6 × 34 per-locale forks (if cluster updated)
 
-In **both modes**, a typical daily-article commit diff is ~37 source files (EN + 34 locales + listings). If `public/` or `docs/` files appear in the diff, back them out — neither is committed (the `docs/` snapshot was retired 2026-06-10; CI deploys `public/` as a Pages artifact).
+In **both modes**, a typical daily-article commit diff is ~37 source files (EN + 34 locales + listings). If `public/` or `docs/` files appear in the diff, back them out: neither is committed (the `docs/` snapshot was retired 2026-06-10; CI deploys `public/` as a Pages artifact).

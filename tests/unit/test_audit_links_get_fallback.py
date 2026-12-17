@@ -3,7 +3,7 @@
 
 """A 4xx from HEAD is a question, not an answer.
 
-Plenty of servers answer HEAD with 4xx and GET with 200 — csrc.nist.gov and
+Plenty of servers answer HEAD with 4xx and GET with 200: csrc.nist.gov and
 gleif.org both do. Reporting those as broken is how a link checker loses the
 reader's trust, and it hid the real dead links among false ones.
 """

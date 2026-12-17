@@ -204,7 +204,7 @@ def write_json_feed(public: Path, entries: list[Entry] | None = None) -> bool:
         items.append(item)
     feed = {
         "version": "https://jsonfeed.org/version/1.1",
-        "title": "Sebastien Rousseau — Articles",
+        "title": "Sebastien Rousseau · Articles",
         "home_page_url": f"{base}/",
         "feed_url": f"{base}/feed.json",
         "language": "en-GB",

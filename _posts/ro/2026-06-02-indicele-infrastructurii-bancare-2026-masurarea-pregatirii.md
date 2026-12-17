@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Compoziție aeriană editorială realizată de Miguel Sousa sugerând sisteme interconectate — registrul vizual ales pentru o perspectivă de tip tablou de bord, la nivel de consiliu, asupra Indicelui Infrastructurii Bancare 2026"
+banner_alt: "Compoziție aeriană editorială realizată de Miguel Sousa sugerând sisteme interconectate: registrul vizual ales pentru o perspectivă de tip tablou de bord, la nivel de consiliu, asupra Indicelui Infrastructurii Bancare 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Thanks for reading!"
-excerpt: "Infrastructura bancară din 2026 a ajuns în punctul în care are nevoie de un indice, nu de încă o listă de tendințe. Un cadru inspirat de AI Index Stanford pentru măsurarea pregătirii băncilor pe AI agentic, securitate post-cuantică, reziliență cloud-nativă și plăți de gros — măsurate ca un singur model de operare."
+excerpt: "Infrastructura bancară din 2026 a ajuns în punctul în care are nevoie de un indice, nu de încă o listă de tendințe. Un cadru inspirat de AI Index Stanford pentru măsurarea pregătirii băncilor pe AI agentic, securitate post-cuantică, reziliență cloud-nativă și plăți de gros: măsurate ca un singur model de operare."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-  <p class="post-lead-tldr"><strong>Despre ce este acest articol:</strong> un cadru de tip AI Index Stanford pentru măsurarea pregătirii băncilor pe cele patru domenii de infrastructură din 2026 care se mișcă acum împreună — AI agentic, criptografie post-cuantică, reziliență cloud-nativă și plăți de gros — plus cei cinci indicatori la nivel de consiliu care transformă cadrul într-o capacitate operațională.</p>
+  <p class="post-lead-tldr"><strong>Despre ce este acest articol:</strong> un cadru de tip AI Index Stanford pentru măsurarea pregătirii băncilor pe cele patru domenii de infrastructură din 2026 care se mișcă acum împreună (AI agentic, criptografie post-cuantică, reziliență cloud-nativă și plăți de gros) plus cei cinci indicatori la nivel de consiliu care transformă cadrul într-o capacitate operațională.</p>
   <p class="post-lead-takeaways"><strong>Cui i se adresează:</strong> CTO de bancă, șefi de inginerie, directori de risc și reziliență, șefi de plăți, șefi de inginerie criptografică, membri ai consiliului de administrație cu supraveghere tehnologică și autoritățile de reglementare (PRA, BCE, FCA, OCC) care îi supraveghează.</p>
 </aside>
 <!-- lead-end -->
@@ -108,7 +108,7 @@ Infrastructura bancară din 2026 a ajuns în punctul în care are nevoie de un i
 >
 ---
 
-![Un tablou de bord la nivel de consiliu al Indicelui Infrastructurii Bancare 2026 care arată patru domenii de pregătire — AI agentic, criptografie post-cuantică, reziliență cloud-nativă și plăți de gros — măsurate alăturat în raport cu un singur model de operare](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Un tablou de bord la nivel de consiliu al Indicelui Infrastructurii Bancare 2026 care arată patru domenii de pregătire (AI agentic, criptografie post-cuantică, reziliență cloud-nativă și plăți de gros) măsurate alăturat în raport cu un singur model de operare](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## De ce 2026 este anul în care acest indice contează
 

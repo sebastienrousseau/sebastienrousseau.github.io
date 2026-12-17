@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Er DORA-exitplan blev prissatt, inte planerad. I januari försvinner priset.
 
-**Om fem månader lagstiftas den faktura som gjorde molnexit otänkbar till noll, och med den försvinner den mest uthålliga ursäkten inom hantering av tredjepartsrisk.** DORA har krävt exitstrategier för IKT-tjänster som stöder kritiska eller viktiga funktioner ända sedan förordningen började tillämpas. De flesta banker skrev sådana. Betydligt färre kostnadsberäknade dem, och ännu färre övade dem, eftersom det ärliga svaret på frågan ”vad skulle det krävas för att lämna?” innehöll en utträdesfaktura som ingen ville lägga fram för en kostnadskommitté. Från den **12 januari 2027** avskaffar EU:s dataförordning avgifterna för byte av leverantör helt och hållet, inklusive datautträde. Det gör inte migreringen enkel. Det undanröjer det enda hindret som kunde beskrivas som oöverstigligt utan att någon behövde pröva om det var det — och när den kommersiella barriären är borta återstår en ingenjörsfråga som en tillsynsmyndighet har rätt att se besvarad.
+**Om fem månader lagstiftas den faktura som gjorde molnexit otänkbar till noll, och med den försvinner den mest uthålliga ursäkten inom hantering av tredjepartsrisk.** DORA har krävt exitstrategier för IKT-tjänster som stöder kritiska eller viktiga funktioner ända sedan förordningen började tillämpas. De flesta banker skrev sådana. Betydligt färre kostnadsberäknade dem, och ännu färre övade dem, eftersom det ärliga svaret på frågan ”vad skulle det krävas för att lämna?” innehöll en utträdesfaktura som ingen ville lägga fram för en kostnadskommitté. Från den **12 januari 2027** avskaffar EU:s dataförordning avgifterna för byte av leverantör helt och hållet, inklusive datautträde. Det gör inte migreringen enkel. Det undanröjer det enda hindret som kunde beskrivas som oöverstigligt utan att någon behövde pröva om det var det: och när den kommersiella barriären är borta återstår en ingenjörsfråga som en tillsynsmyndighet har rätt att se besvarad.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Gratis är inte detsamma som enkelt.</strong> Dataförordningen tar bort avgiften, inte omarkitekturen. Beroenden av hanterade tjänster blir inte flyttbara för att överföringen blev kostnadsfri.</li>
   <li><strong>”Tillräckligt testade” är formuleringen som biter.</strong> DORA bad om testade exitplaner, inte nedskrivna, och den kommersiella ursäkten för glappet dras tillbaka ett känt datum.</li>
   <li><strong>Avtalen är det närliggande arbetet.</strong> Villkor som utformats kring en avgiftsordning som upphör att existera behöver skrivas om före förnyelsecykeln, inte efter.</li>
-  <li><strong>Den obekväma frågan är koncentration.</strong> Om exit nu är billigt och ändå inte trovärdigt är skälet arkitektoniskt — och det är precis vad tillsynsmyndigheterna har frågat om.</li>
+  <li><strong>Den obekväma frågan är koncentration.</strong> Om exit nu är billigt och ändå inte trovärdigt är skälet arkitektoniskt: och det är precis vad tillsynsmyndigheterna har frågat om.</li>
 </ul>
 <p class="post-lead-related"><strong>Relaterad läsning:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA skonade er från NIS2. Den skonar er inte från CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Red team blev en övervakad leveranskedja: vad DORA:s TLPT-regim faktiskt kräver</a>.</p>
 </aside>
@@ -107,7 +107,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Ett datum, inte en färdriktning.** Avgifterna för byte upphör den 12 januari 2027. Den lagstadgade rätten att byta, och att få tekniskt bistånd med det, har gällt sedan den 12 september 2025.
 > - **Det är ursäkten som dras tillbaka, inte svårigheten.** Prissättningen av datautträde var aldrig det enda skälet till att exitplanerna förblev teoretiska. Det var skälet som inte krävde att någon erkände ett arkitektoniskt problem.
 > - **DORA bad redan om mer än ett dokument.** Artikel 28.8 kräver exitstrategier som är heltäckande, dokumenterade och tillräckligt testade, samt regelbundet översedda.
-> - **Tillsynsfrågan byter form.** Inte ”har ni en exitplan?” utan ”ni sa att kostnaden var begränsningen — den är borta, så visa oss övningen.”
+> - **Tillsynsfrågan byter form.** Inte ”har ni en exitplan?” utan ”ni sa att kostnaden var begränsningen: den är borta, så visa oss övningen.”
 
 ## Vad som faktiskt förändras den 12 januari 2027
 
@@ -117,7 +117,7 @@ Sedan den **12 september 2025** har kunder till databehandlingstjänster som omf
 
 Sedan förordningen trädde i kraft har en övergångsordning satt tak för vad leverantörer får ta betalt. Under det fönstret fick avgifterna för byte och datautträde inte överstiga de kostnader som leverantören faktiskt ådrog sig och som var direkt kopplade till det aktuella bytet. Ingen marginal, ingen strategisk prissättning.
 
-Från den **12 januari 2027** förbjuds avgifter för byte helt, enligt bestämmelsen om gradvis avveckling i artikel 29. Det inkluderar avgifter för datautträde — den prissättning per gigabyte som gjort merparten av arbetet med att få exitkalkyler att se oöverkomliga ut.
+Från den **12 januari 2027** förbjuds avgifter för byte helt, enligt bestämmelsen om gradvis avveckling i artikel 29. Det inkluderar avgifter för datautträde: den prissättning per gigabyte som gjort merparten av arbetet med att få exitkalkyler att se oöverkomliga ut.
 
 Tre konsekvenser följer omedelbart, och bara en av dem handlar om pengar.
 
@@ -141,11 +141,11 @@ Under ytan gjorde tre svårare begränsningar det verkliga arbetet, och ingen av
 
 | Hinder för exit | Borttaget den 12 januari 2027? |
 |---|---|
-| Avgifter för datautträde och byte | **Ja** — förbjudna helt |
-| Avtalsvillkor byggda kring dessa avgifter | Nej — de behöver omförhandlas |
-| Koppling till hanterade tjänster | Nej — omarkitektur, inte överföring |
+| Avgifter för datautträde och byte | **Ja**: förbjudna helt |
+| Avtalsvillkor byggda kring dessa avgifter | Nej: de behöver omförhandlas |
+| Koppling till hanterade tjänster | Nej: omarkitektur, inte överföring |
 | Datagravitation i analysmiljön | Nej |
-| Avsaknad av en övad övergång | Nej — det är arbetet |
+| Avsaknad av en övad övergång | Nej: det är arbetet |
 
 Den högra kolumnen är poängen. En rad förändras, och det är den rad som fått stå för alla de andra.
 
@@ -153,7 +153,7 @@ Den högra kolumnen är poängen. En rad förändras, och det är den rad som f�
 
 Den skyldighet som avtäcks här är inte ny, och den är mer krävande än den ofta behandlas som.
 
-Artikel 28.8 kräver att finansiella entiteter inför exitstrategier för IKT-tjänster som stöder kritiska eller viktiga funktioner. Strategierna måste ta hänsyn till leverantörens fallissemang, försämrad tjänstekvalitet, verksamhetsstörningar till följd av bristfällig leverans och väsentliga risker för tjänstens kontinuerliga tillhandahållande. Planerna måste vara heltäckande, dokumenterade och — formuleringen som betyder något — **tillräckligt testade och regelbundet översedda**.
+Artikel 28.8 kräver att finansiella entiteter inför exitstrategier för IKT-tjänster som stöder kritiska eller viktiga funktioner. Strategierna måste ta hänsyn till leverantörens fallissemang, försämrad tjänstekvalitet, verksamhetsstörningar till följd av bristfällig leverans och väsentliga risker för tjänstens kontinuerliga tillhandahållande. Planerna måste vara heltäckande, dokumenterade och, formuleringen som betyder något, **tillräckligt testade och regelbundet översedda**.
 
 ”Tillräckligt testade” var alltid den svåra bestämmelsen. Ett dokument som beskriver en migrering är inget bevis för att migreringen är möjlig inom ett acceptabelt tidsfönster. Tillsynsförväntningen tar sikte på förmågan, inte på artefakten.
 
@@ -182,7 +182,7 @@ Det ger ett avgränsat arbete med en naturlig tidsfrist: identifiera de berörda
 
 Det finns en obekväm möjlighet värd att sätta ord på, eftersom januaridatumet kommer att tvinga fram den.
 
-Om byte är gratis och exit ändå inte är trovärdigt, då var kostnaden aldrig den bindande begränsningen. Den bindande begränsningen var koncentration — en kritisk funktion placerad hos en leverantör som den i praktiken inte kan lämna, vilket är precis det tillstånd som DORA:s tredjepartsregim finns till för att blottlägga, och skälet till att kritiska IKT-tredjepartsleverantörer över huvud taget utses och står under tillsyn.
+Om byte är gratis och exit ändå inte är trovärdigt, då var kostnaden aldrig den bindande begränsningen. Den bindande begränsningen var koncentration: en kritisk funktion placerad hos en leverantör som den i praktiken inte kan lämna, vilket är precis det tillstånd som DORA:s tredjepartsregim finns till för att blottlägga, och skälet till att kritiska IKT-tredjepartsleverantörer över huvud taget utses och står under tillsyn.
 
 Det är inget argument för att ta hem arbetslaster. Molnet förblir rätt svar för det mesta som banker driver, och en illa genomförd exit är värre än ett välskött beroende. Det är ett argument för att veta vilken av de två situationerna ni befinner er i, och att kunna påvisa det. Institutet som kan säga ”vi testade en delvis exit av den här tjänsten, det tog elva veckor, här är vad som gick sönder” befinner sig i ett väsentligt annorlunda tillsynssamtal än det som producerar ett fyrtiosidigt dokument och en uppskattning.
 
@@ -192,13 +192,13 @@ Regleringen har tagit bort ursäkten. Den har inte tagit bort problemet, och det
 
 Fem steg, och det första är inte en avtalsgenomgång.
 
-1. **Välj en kritisk eller viktig funktion och kostnadsberäkna exiten ärligt — nu, till de gamla priserna.** Ni vill ha talet medan datautträde fortfarande har ett pris, eftersom det säger hur mycket av er tvekan som någonsin var ekonomisk. Ofta är svaret: mindre än alla antog.
+1. **Välj en kritisk eller viktig funktion och kostnadsberäkna exiten ärligt: nu, till de gamla priserna.** Ni vill ha talet medan datautträde fortfarande har ett pris, eftersom det säger hur mycket av er tvekan som någonsin var ekonomisk. Ofta är svaret: mindre än alla antog.
 2. **Öva en delvis exit.** Inte hela miljön. En tjänst, ett beroende, en återställning till en andra leverantör eller ett lokalt fotavtryck, med klockan igång. Resultatet är en varaktighet och en felförteckning, vilket är vad ”tillräckligt testad” efterfrågar.
 3. **Inventera de villkor som dör i januari.** Avgifter för byte, prissättning av datautträde, biståndsskyldigheter kalibrerade efter dem. Foga in korrigeringar i förnyelsecykeln i stället för att av tröghet låta overkställbara klausuler stå kvar.
 4. **Skilj överföring från omskrivning, per arbetslast.** Två kolumner. Vad som skulle kunna flyttas givet gratis datautträde, och vad som skulle behöva byggas om. Den andra kolumnen är er verkliga exithorisont, och det är talet styrelsen aldrig har fått.
 5. **Ge förmågan en ägare mellan testerna.** Exitberedskap är en egenskap hos den nuvarande arkitekturen, inte ett dokument med ett översynsdatum. Utan en namngiven ägare försämras den tyst med varje sprint som lägger till ett hanterat beroende.
 
-Regulatorisk lättnad kommer vanligtvis som något som tas bort. Denna tar bort ett tal som fått stå för ett argument. De institut som kommer att se sämst ut 2027 är inte de som fortfarande sitter hos en enda leverantör — det kommer de flesta att göra. Det är de som ägnat två år åt att berätta för tillsynsmyndigheter att kostnaden var hindret, och inte har något att säga i januari när den inte är det.
+Regulatorisk lättnad kommer vanligtvis som något som tas bort. Denna tar bort ett tal som fått stå för ett argument. De institut som kommer att se sämst ut 2027 är inte de som fortfarande sitter hos en enda leverantör: det kommer de flesta att göra. Det är de som ägnat två år åt att berätta för tillsynsmyndigheter att kostnaden var hindret, och inte har något att säga i januari när den inte är det.
 
 ## Vanliga frågor
 

@@ -192,9 +192,9 @@ CODEX_TOML = f'[mcp_servers.iso20022]\ncommand = "uvx"\nargs = [{UVX_ARGS}]'
 SCHEMAS_SRC = ROOT / "_data" / "mcp" / "tool_schemas.json"
 
 # Live-verified evidence data, committed next to the schema snapshot:
-# * hub_transcripts.json — prompt/result transcripts captured over stdio
+# * hub_transcripts.json: prompt/result transcripts captured over stdio
 #   JSON-RPC (the proof blocks render the excerpts verbatim);
-# * verified_metrics.json — measured timings and adoption figures, each
+# * verified_metrics.json: measured timings and adoption figures, each
 #   carrying its as-of date and collection method.
 # Same policy as the schema viewer: a missing file skips its section with
 # a stderr note instead of failing the build.
@@ -283,7 +283,7 @@ C: dict = {
             "system remains responsible for authorisation and sending."
         ),
     },
-    # What you can do — benefit-led, business.apple.com "Run / Grow" style.
+    # What you can do: benefit-led, business.apple.com "Run / Grow" style.
     "benefits": {
         "eyebrow": "WHAT YOU CAN DO",
         "headline": "Payment operations, from a sentence.",
@@ -1246,7 +1246,7 @@ def _read_as() -> str:
     """The "Read as…" audience selector, mirroring the homepage control
     (PR #338): ships [hidden] so a JS-off reader never sees an inert
     widget; main.js reveals it and re-orders the [data-audience] sections.
-    A lens, not a filter — nothing is ever removed."""
+    A lens, not a filter: nothing is ever removed."""
     buttons = "".join(
         f'<button type="button" class="read-as-btn" data-read="{val}" '
         f'aria-pressed="{"true" if val == "" else "false"}">{label}</button>'
@@ -1909,7 +1909,7 @@ def _lang_switcher_home(html: str) -> str:
     and scripts/postbuild/fix_lang_switcher.py rewires switcher items from a
     page's *own* hreflang links, returning early when there are none. Left
     alone, the switcher would keep the articles shell's misleading
-    ``/<lang>/articles-segment/`` links — so degrade it here to the locale
+    ``/<lang>/articles-segment/`` links: so degrade it here to the locale
     homepages (``/`` for EN).
     """
 
@@ -1935,7 +1935,7 @@ HERO_OG_SIZE = (1920, 1076)
 
 def _sub_required(html: str, pattern: str, rep: str, what: str, count: int = 1) -> str:
     """Targeted single-tag swap that fails the build if the anchor tag is
-    missing from the shell — a silent no-op ships the articles metadata."""
+    missing from the shell: a silent no-op ships the articles metadata."""
     out, n = re.subn(pattern, lambda m: rep, html, count=count)
     if n == 0:
         raise SystemExit(f"build_iso20022_mcp: _fix_metas anchor missing: {what}")
@@ -1959,7 +1959,7 @@ def _keep_first_tag(html: str, pattern: str) -> str:
     """Keep only the first tag matching ``pattern``, dropping later repeats
     even when their content differs. Used for viewport: the local shell can
     carry a second, entity-escaped viewport meta that _unescape_head_metas
-    revives — a page must ship exactly one."""
+    revives: a page must ship exactly one."""
     seen = False
 
     def repl(m: re.Match) -> str:
@@ -2062,7 +2062,7 @@ def _hub_jsonld() -> str:
 
 
 # The articles shell's page-level JSON-LD: a @graph of CollectionPage +
-# BreadcrumbList describing /articles/. Wrong for this page — swapped out
+# BreadcrumbList describing /articles/. Wrong for this page: swapped out
 # wholesale for the hub's WebPage graph.
 _COLLECTION_LD_RE = re.compile(
     r'<script type="application/ld\+json">\s*\{"@context":"https://schema\.org",'
@@ -2134,7 +2134,7 @@ def _fix_metas(html: str) -> str:
         count=1,
     )
 
-    # These aren't in every shell build — upsert so the page always has them.
+    # These aren't in every shell build: upsert so the page always has them.
     for pattern, tag, what in (
         (
             r'<meta name="keywords"[^>]*>',

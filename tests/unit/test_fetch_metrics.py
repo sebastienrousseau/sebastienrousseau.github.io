@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Unit coverage for fetch_metrics — Phase 1.3.
+"""Unit coverage for fetch_metrics: Phase 1.3.
 
 fetch_metrics.py takes the download, package and star figures from the GitHub
 profile's profile.json, so the homepage and the profile agree, and keeps the

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstrakte Architekturaufnahme als visueller Schlüssel für den Banking Resilience Index 2026 — KI-Risiko, Cloud-Konzentration, quantensichere Sicherheit, Zahlungs-Kontinuität und kritisches Drittparteienrisiko zu einem Scoreboard für operationelle Resilienz vereint"
+banner_alt: "Abstrakte Architekturaufnahme als visueller Schlüssel für den Banking Resilience Index 2026: KI-Risiko, Cloud-Konzentration, quantensichere Sicherheit, Zahlungs-Kontinuität und kritisches Drittparteienrisiko zu einem Scoreboard für operationelle Resilienz vereint"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -36,9 +36,9 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Banking Resilience Index 2026: KI, Cloud, Quanten, Zahlungen"
 short_name: "sebastienrousseau"
-subtitle: "Operationelle Resilienz umfasst 2026 KI-Systeme, Cloud-Plattformen, kryptografische Abhängigkeiten, Zahlungs-Rails und Drittanbieter — Banken brauchen einen kombinierten Index."
+subtitle: "Operationelle Resilienz umfasst 2026 KI-Systeme, Cloud-Plattformen, kryptografische Abhängigkeiten, Zahlungs-Rails und Drittanbieter: Banken brauchen einen kombinierten Index."
 tags: "Banking Resilience, DORA, KI-Risiko, Cloud-Konzentration, Quantenrisiko, Zahlungs-Resilienz"
-excerpt: "Ein Banking Resilience Index 2026 — KI-Risiko, Cloud-Konzentration, quantensichere Migration, Zahlungs-Kontinuität und kritisches Drittparteienrisiko zu einem Scoreboard für operationelle Resilienz vereint, das Vorstand und Aufsicht gleichermaßen lesen können."
+excerpt: "Ein Banking Resilience Index 2026: KI-Risiko, Cloud-Konzentration, quantensichere Migration, Zahlungs-Kontinuität und kritisches Drittparteienrisiko zu einem Scoreboard für operationelle Resilienz vereint, das Vorstand und Aufsicht gleichermaßen lesen können."
 theme-color: "0, 83, 191"
 title: "Banking Resilience Index 2026: KI, Cloud, Quanten, Zahlungen, Drittparteienrisiko"
 url: "https://sebastienrousseau.com/de/2026-06-08-banking-resilience-index-ai-cloud-quantum-zahlungsverkehr-third-party-risk-2026"
@@ -90,12 +90,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Ein Banking Resilience Index 2026 — KI-Risiko, Cloud-Konzentration, quantensichere Migration, Zahlungs-Kontinuität und kritisches Drittparteienrisiko gemeinsam gemessen, nicht in fünf getrennten Compliance-Silos.</p>
+<p class="post-lead-tldr"><strong>Kurzfassung.</strong> Ein Banking Resilience Index 2026: KI-Risiko, Cloud-Konzentration, quantensichere Migration, Zahlungs-Kontinuität und kritisches Drittparteienrisiko gemeinsam gemessen, nicht in fünf getrennten Compliance-Silos.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Resilienz ist nicht mehr pro Domäne zu denken.</strong> KI, Cloud, Kryptografie, Zahlungen und Dritte bilden eine zusammenhängende Ausfallfläche — der Index misst das System, nicht die Einzelteile.</li>
+  <li><strong>Resilienz ist nicht mehr pro Domäne zu denken.</strong> KI, Cloud, Kryptografie, Zahlungen und Dritte bilden eine zusammenhängende Ausfallfläche: der Index misst das System, nicht die Einzelteile.</li>
   <li><strong>Der Vorstand braucht ein einziges Scoreboard.</strong> RTOs, RPOs, Wiederherstellungsnachweise, Aktualität der Ausstiegstests und Konzentrationskennzahlen, gebündelt in einem Readout, das der Prüfungsausschuss in einer Sitzung lesen kann.</li>
-  <li><strong>DORA ist der verbindliche regulatorische Rahmen.</strong> IKT-Register, Ausstiegspläne, TLPT und Konzentrationsgrenzen bei Drittparteien definieren in der EU, was „bereit" bedeutet — und die Aufsicht verlangt heute Nachweise, keine Narrative.</li>
+  <li><strong>DORA ist der verbindliche regulatorische Rahmen.</strong> IKT-Register, Ausstiegspläne, TLPT und Konzentrationsgrenzen bei Drittparteien definieren in der EU, was „bereit" bedeutet: und die Aufsicht verlangt heute Nachweise, keine Narrative.</li>
   <li><strong>Quantensichere Migration ist eine Kennzahl der operationellen Resilienz, nicht der Sicherheit.</strong> Heute exponierte langlebige Daten bestehen den Resilienztest von morgen nicht.</li>
   <li><strong>Drittparteien-Konzentration ist heute systemisch.</strong> Abhängigkeiten von einem einzigen Hyperscaler, einem einzigen PSP oder einem einzigen LLM-Anbieter bilden auf dem Resilienz-Scoreboard Single-Points-of-Failure ab.</li>
 </ul>

@@ -23,9 +23,9 @@ banken, ondernemingen en financieelinstitute ongeveer um de Globus hebben ISO 20
 
 ### Pain001 is een Python-bibliotheek, de de Erstellung ISO-20022-conformer betaalberichten vereenvoudigd
 
-Aus de Bewusstsein voor de Komplexität van ISO 20022 heraus habe ich [**Pain001 ⧉**][00] ontwikkeld en veröffentlicht — een quelloffenes Toolset tot Erstellen, Überzetten en Validieren van Payment-Initiation- en Payment-Advice-berichten. Es entspricht de standaards High Value Payments Plus (HVPS+) en Cross-Border Payments and Reporting Plus (CBPR+).
+Aus de Bewusstsein voor de Komplexität van ISO 20022 heraus habe ich [**Pain001 ⧉**][00] ontwikkeld en veröffentlicht: een quelloffenes Toolset tot Erstellen, Überzetten en Validieren van Payment-Initiation- en Payment-Advice-berichten. Es entspricht de standaards High Value Payments Plus (HVPS+) en Cross-Border Payments and Reporting Plus (CBPR+).
 
-Pain001 maakt mogelijk de direkte Erstellung van berichten uit CSV-Dateien of SQLite-Datenbanken — het senkt de Verarbeitungskosten, steigert de efficiëntie en erhöht de nauwkeurigheid.
+Pain001 maakt mogelijk de direkte Erstellung van berichten uit CSV-Dateien of SQLite-Datenbanken: het senkt de Verarbeitungskosten, steigert de efficiëntie en erhöht de nauwkeurigheid.
 
 ## impact
 
@@ -46,18 +46,18 @@ Erleben Sie met Pain001 een tiefgrijpenden Wandel in uw betalingsautomatisierung
 Hier de Gründe, warum Sie **Pain001** voor uw Anforderungen aan de betalingsautomatisierung in Betracht ziehen zouden moeten:
 
 - **Einfach tot benutten:** Pain001 is een benutzerfreundliche bibliotheek, konzipiert voor ontwikkelaars zoals ook Nicht-ontwikkelaars. De intuitive Schnittstelle vereist minimale Programmierkenntnisse en biedt een reibungslose Erfahrung.
-- **open source-Zugänglichkeit**: Pain001 steht alle offen — als open source-bibliotheek. uw freie beschikbaarheid erlaubt es ondernemingen iedere grootte, van de voordelenn tot profitieren.
+- **open source-Zugänglichkeit**: Pain001 steht alle offen, als open source-bibliotheek. uw freie beschikbaarheid erlaubt es ondernemingen iedere grootte, van de voordelenn tot profitieren.
 - **Robuste beveiliging**: Pain001 schützt de Vertraulichkeit de Daten en biedt een sichere oplossing, doordat keine sensiblen Daten gespeichert worden.
-- **Anpassbarkeit**: Pain001 gibt ontwikkelaarsn de mogelijkheid, de Ausgabe anzupassen — passnauwkeurig op spezifische geschäftliche Anforderungen en Präferenzen abgestimmt — en verleiht uw Automatisierung so een persönliche Note.
+- **Anpassbarkeit**: Pain001 gibt ontwikkelaarsn de mogelijkheid, de Ausgabe anzupassen, passnauwkeurig op spezifische geschäftliche Anforderungen en Präferenzen abgestimmt, en verleiht uw Automatisierung so een persönliche Note.
 - **Skalierbare oplossing**: De Pain001-bibliotheek kan unterschiedliche Volumina aan betaalbestanden bewältigen en eignet sich daarmee voor ondernemingen verschillender grootten en Transaktionsvolumina.
 - **Zeiteffizienz**: Verabschieden Sie sich van manueller Dateneingabe. Pain001 automatisiert de Dateipasellung, spart wertvolle Zeit en steigert de productivität insgesamt.
 - **Nahtlose Integration**: Als Python-Paket fügt sich Pain001 mühelos in iedere Python-basierte toepassing en in bestaande Workflows een en macht de Übergang reibungslos.
-- **Grenzüberschreitende Kompatibilität**: Pain001 is op Vielseitigkeit ausgelegd en untpasützt zowel SEPA- als Nicht-SEPA-overboekingen — ideal voor ondernemingen, de in verschillenden landenn en Regionen tätig zijn.
+- **Grenzüberschreitende Kompatibilität**: Pain001 is op Vielseitigkeit ausgelegd en untpasützt zowel SEPA- als Nicht-SEPA-overboekingen, ideal voor ondernemingen, de in verschillenden landenn en Regionen tätig zijn.
 - **nauwkeurigheid en efficiëntie**: Durch de Bereitstellung präziser Daten minimiert Pain001 Fehler bij de Erstellung en Verarbeitung van betaalbestanden. Deze efficiëntiegewinn verändert uw betalingsautomatisierung gongeveerleggend.
 - **naleving met ISO-20022-standaards**: Pain001 gegarandeerd höchste Qualität, doordat alle betaalbestanden daraufhin gevalideerd worden, ob ze de ISO-20022-standaards erfüllen. Zijn gestandaardiseerdes Dateiformat vereenvoudigd de Erstellung ISO-20022-conformer Payment-Initiation-berichten.
 - **kostensenkung**: Pain001 senkt de kosten, doordat manuelle Eingaben en Dateigenrierung entfallen, Verarbeitungszeiten verkürzt en Fehler minimiert worden.
 
-[Begrüßen Sie de toekomst de betalingsautomatisierung ⧉][02] met Pain001 — een tool, het uw Art, betalingen tot managen, nieuw gestoudet.
+[Begrüßen Sie de toekomst de betalingsautomatisierung ⧉][02] met Pain001: een tool, het uw Art, betalingen tot managen, nieuw gestoudet.
 
 *Deze Artikel is ook op [Medium ⧉][03] verfügbar.*
 

@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Peisaj urban abstract pe o placă de circuit noaptea — vizualizând marginea bancară unde transferurile zero-copy la nivel de kernel, strângerile de mână mTLS și validarea JWT converg într-un singur binar legat static"
+banner_alt: "Peisaj urban abstract pe o placă de circuit noaptea: vizualizând marginea bancară unde transferurile zero-copy la nivel de kernel, strângerile de mână mTLS și validarea JWT converg într-un singur binar legat static"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/bit-cloud-GlqbGLCPnQ4.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 20, 2026"
-description: "http-handle este un binar Rust legat static care livrează 180.000 de cereri pe secundă la marginea bancară cu zero dependențe de runtime, validare integrată mTLS și JWT, HTTP/2 și HTTP/3 negociate prin ALPN și observabilitate OTLP — închizând lacunele de securitate și reziliență pe care Nginx și Envoy le lasă deschise."
+description: "http-handle este un binar Rust legat static care livrează 180.000 de cereri pe secundă la marginea bancară cu zero dependențe de runtime, validare integrată mTLS și JWT, HTTP/2 și HTTP/3 negociate prin ALPN și observabilitate OTLP: închizând lacunele de securitate și reziliență pe care Nginx și Envoy le lasă deschise."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "http-handle: Ingress Rust Fără Dependențe pentru Banking la 180k cereri/s"
 short_name: "sebastienrousseau"
-subtitle: "Cum un singur binar Rust legat static livrează 180.000 de cereri pe secundă cu mTLS, JWT și ALPN la marginea bancară — și ce înseamnă asta pentru conformitatea cu DORA și Basel III."
+subtitle: "Cum un singur binar Rust legat static livrează 180.000 de cereri pe secundă cu mTLS, JWT și ALPN la marginea bancară: și ce înseamnă asta pentru conformitatea cu DORA și Basel III."
 tags: "http-handle, Rust, banking, edge-ingress, mTLS, JWT, ALPN, HTTP3, DORA, Basel-III, zero-copy, sendfile, ARM64, zero-trust, OTLP, observability, open-source, infrastructure"
 theme-color: "0, 83, 191"
 title: "http-handle: Ingress Edge de Înaltă Performanță Fără Dependențe pentru Banking în 2026"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-20-http-handle-zero-dependency
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.40)"
-item_description: "http-handle este un binar Rust legat static care livrează 180.000 de cereri pe secundă la marginea bancară cu zero dependențe de runtime, validare integrată mTLS și JWT, HTTP/2 și HTTP/3 negociate prin ALPN și observabilitate OTLP — închizând lacunele de securitate și reziliență pe care Nginx și Envoy le lasă deschise."
+item_description: "http-handle este un binar Rust legat static care livrează 180.000 de cereri pe secundă la marginea bancară cu zero dependențe de runtime, validare integrată mTLS și JWT, HTTP/2 și HTTP/3 negociate prin ALPN și observabilitate OTLP: închizând lacunele de securitate și reziliență pe care Nginx și Envoy le lasă deschise."
 item_guid: "https://sebastienrousseau.com/2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-20-http-handle-zero-dependency-edge-ingress-banking-rust-2026/rss.xml"
 item_pub_date: "Sat, 20 Jun 2026 07:07:07 +0000"
@@ -103,7 +103,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> http-handle este un binar Rust open-source, legat static, care înlocuiește Nginx și Envoy la marginea bancară. Livrează 180.000 de cereri pe secundă pe noduri ARM64 prin transferuri zero-copy <code>sendfile(2)</code> Linux, aplică mTLS și validarea JWT la nivelul socket-ului de rețea înainte de a rula orice cod de aplicație, negociază automat HTTP/2 și HTTP/3 prin ALPN și emite metrici OpenTelemetry nativ — totul cu zero dependențe de runtime dincolo de <code>libc</code>.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> http-handle este un binar Rust open-source, legat static, care înlocuiește Nginx și Envoy la marginea bancară. Livrează 180.000 de cereri pe secundă pe noduri ARM64 prin transferuri zero-copy <code>sendfile(2)</code> Linux, aplică mTLS și validarea JWT la nivelul socket-ului de rețea înainte de a rula orice cod de aplicație, negociază automat HTTP/2 și HTTP/3 prin ALPN și emite metrici OpenTelemetry nativ: totul cu zero dependențe de runtime dincolo de <code>libc</code>.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Problema proxy-urilor grele.</strong> Nginx și Envoy poartă arbori de dependențe care extind suprafața CVE și complică ciclurile de remediere a riscului ICT DORA.</li>
@@ -115,24 +115,24 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Marginea bancară are o problemă de dependențe. Fiecare instanță Nginx sau Envoy care rutează traficul între un client și un serviciu bancar central poartă un arbore de dependențe: compilări OpenSSL, module Lua, biblioteci gRPC și straturi de container — fiecare un CVE potențial, fiecare necesitând un ciclu dedicat de patch-uri, fiecare adăugând variație de latență care complică măsurarea SLA. Sub [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj), acea complexitate este acum o răspundere regulatorie la fel de mult ca una operațională.
+Marginea bancară are o problemă de dependențe. Fiecare instanță Nginx sau Envoy care rutează traficul între un client și un serviciu bancar central poartă un arbore de dependențe: compilări OpenSSL, module Lua, biblioteci gRPC și straturi de container, fiecare un CVE potențial, fiecare necesitând un ciclu dedicat de patch-uri, fiecare adăugând variație de latență care complică măsurarea SLA. Sub [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj), acea complexitate este acum o răspundere regulatorie la fel de mult ca una operațională.
 
-[http-handle](https://github.com/sebastienrousseau/http-handle) adoptă o abordare diferită. Este un singur binar Rust legat static cu zero dependențe de runtime dincolo de `libc`. Livrează 180.000 de cereri pe secundă pe noduri ARM64, aplică TLS mutual și autentificarea JWT la nivelul stratului de socket de rețea și negociază automat HTTP/2 și HTTP/3 — totul într-un footprint de implementare sub 20 MB de RAM.
+[http-handle](https://github.com/sebastienrousseau/http-handle) adoptă o abordare diferită. Este un singur binar Rust legat static cu zero dependențe de runtime dincolo de `libc`. Livrează 180.000 de cereri pe secundă pe noduri ARM64, aplică TLS mutual și autentificarea JWT la nivelul stratului de socket de rețea și negociază automat HTTP/2 și HTTP/3: totul într-un footprint de implementare sub 20 MB de RAM.
 
 ## Răspuns rapid
 
-**Ce este http-handle într-o singură propoziție?** http-handle este un binar Rust open-source, legat static, care înlocuiește containerele proxy grele la marginea bancară, livrând 180.000 cereri/s pe ARM64 prin transferuri de kernel zero-copy `sendfile(2)` Linux, aplicând mTLS, JWT și RBAC la nivelul socket-ului înainte ca orice resursă de backend să fie atinsă și emițând metrici [OpenTelemetry](https://opentelemetry.io/) native — cu zero dependențe de bibliotecă de runtime dincolo de `libc`.
+**Ce este http-handle într-o singură propoziție?** http-handle este un binar Rust open-source, legat static, care înlocuiește containerele proxy grele la marginea bancară, livrând 180.000 cereri/s pe ARM64 prin transferuri de kernel zero-copy `sendfile(2)` Linux, aplicând mTLS, JWT și RBAC la nivelul socket-ului înainte ca orice resursă de backend să fie atinsă și emițând metrici [OpenTelemetry](https://opentelemetry.io/) native: cu zero dependențe de bibliotecă de runtime dincolo de `libc`.
 
 ## Rezumat executiv
 
 Băncile au folosit Nginx și Envoy la margine timp de un deceniu. Ambele sunt capabile; niciunul nu a fost proiectat pentru mediul regulatoriu din 2026. Imaginile de container încărcate cu dependențe generează cozi CVE pe care echipele de conformitate nu le pot elimina suficient de rapid, iar fiecare actualizare a versiunii de bibliotecă comportă risc de regresie. Articolele 5 și 6 din DORA cer ca riscul ICT să fie gestionat prin design, nu corectat după descoperire. Cadrele de risc operațional Basel III penalizează arhitecturile în care punctele de eșec se înmulțesc cu complexitatea sistemului.
 
-http-handle elimină problema dependențelor la sursă. Binarul este compilat o singură dată, static, fără cerințe de biblioteci externe la runtime. Suprafața de atac se micșorează la biblioteca standard Rust plus `libc`. Aplicarea securității — verificarea certificatelor mTLS, validarea claims-urilor JWT și controlul accesului bazat pe roluri — se execută la socket-ul de rețea înainte de orice alocare de backend, restrângând perimetrul Zero Trust la cea mai mică expresie posibilă. Performanța decurge din arhitectură: blocurile de cache mapate în memorie, pre-serializate, combinate cu transferurile de kernel `sendfile(2)` elimină complet datele din calea de copiere CPU-la-memorie, susținând 180.000 cereri/s pe hardware ARM64. Rezultatul este un strat de ingress care satisface cerințele de reziliență DORA, susține argumentele de reducere a riscului operațional Basel III și oferă liderilor IT seniori din cadrul SM&CR un lanț de responsabilitate verificabil, cu o singură componentă, pentru infrastructura de margine.
+http-handle elimină problema dependențelor la sursă. Binarul este compilat o singură dată, static, fără cerințe de biblioteci externe la runtime. Suprafața de atac se micșorează la biblioteca standard Rust plus `libc`. Aplicarea securității (verificarea certificatelor mTLS, validarea claims-urilor JWT și controlul accesului bazat pe roluri) se execută la socket-ul de rețea înainte de orice alocare de backend, restrângând perimetrul Zero Trust la cea mai mică expresie posibilă. Performanța decurge din arhitectură: blocurile de cache mapate în memorie, pre-serializate, combinate cu transferurile de kernel `sendfile(2)` elimină complet datele din calea de copiere CPU-la-memorie, susținând 180.000 cereri/s pe hardware ARM64. Rezultatul este un strat de ingress care satisface cerințele de reziliență DORA, susține argumentele de reducere a riscului operațional Basel III și oferă liderilor IT seniori din cadrul SM&CR un lanț de responsabilitate verificabil, cu o singură componentă, pentru infrastructura de margine.
 
 ## Concluzii principale
 
 - **Binare mai mici, cozi CVE mai mici.** Un singur binar legat static are un pachet de corectat, un release de validat și un artefact de auditat. Nginx cu un set standard de module este livrat cu mai mult de 30 de dependențe de biblioteci partajate; fiecare are propriul ciclu de viață al vulnerabilităților.
-- **Zero-copy nu este o optimizare — este o constrângere de design.** La 180.000 cereri/s, orice copie a datelor din spațiul utilizatorului introduce variație de latență măsurabilă. `sendfile(2)` transferă conținutul descriptorului de fișier la socket-ul de rețea complet în spațiul kernel. Combinat cu blocurile de cache de răspuns fixate de mmap, CPU-ul nu atinge niciodată calea de date pentru răspunsurile din cache.
+- **Zero-copy nu este o optimizare: este o constrângere de design.** La 180.000 cereri/s, orice copie a datelor din spațiul utilizatorului introduce variație de latență măsurabilă. `sendfile(2)` transferă conținutul descriptorului de fișier la socket-ul de rețea complet în spațiul kernel. Combinat cu blocurile de cache de răspuns fixate de mmap, CPU-ul nu atinge niciodată calea de date pentru răspunsurile din cache.
 - **Perimetrul de securitate aparține socket-ului.** Validarea JWT-urilor și a certificatelor mTLS în middleware-ul aplicației înseamnă că backend-ul a alocat deja fire și memorie înainte ca cererea să fie respinsă. Validarea la nivelul socket-ului asigură că cererile neautentificate nu consumă absolut nicio resursă de backend.
 - **OTLP elimină lacuna de observabilitate.** Integrarea nativă OpenTelemetry înseamnă că fiecare cerere, fiecare decizie de autentificare și fiecare negociere de protocol produce telemetrie structurată fără un agent sidecar. Dashboard-urile bancare existente ingerează trasele OTLP direct.
 
@@ -144,9 +144,9 @@ Nginx și Envoy au construit marginea internetului modern. Sunt configurabile, t
 
 Consecința practică este o decalaj între ceea ce băncile au nevoie și ceea ce livrează containerele proxy grele.
 
-**Suprafața de dependențe.** O implementare standard Envoy atrage OpenSSL, Abseil, Protobuf, gRPC, Lua și zeci de biblioteci secundare. Fiecare are un ciclu de viață CVE independent. Când National Vulnerability Database publică un advisory critic OpenSSL, fiecare instanță Envoy din patrimoniu devine un ceas de conformitate: evaluează, corectează, testează, reimplementează și recertifică — în fiecare mediu în care rulează binarul. Sub Articolul 6 din DORA, băncile trebuie să demonstreze că procesele de gestionare a riscului ICT sunt proporționale, documentate și verificabile. Un arbore de dependențe cu mai multe biblioteci face acea demonstrație costisitoare de menținut.
+**Suprafața de dependențe.** O implementare standard Envoy atrage OpenSSL, Abseil, Protobuf, gRPC, Lua și zeci de biblioteci secundare. Fiecare are un ciclu de viață CVE independent. Când National Vulnerability Database publică un advisory critic OpenSSL, fiecare instanță Envoy din patrimoniu devine un ceas de conformitate: evaluează, corectează, testează, reimplementează și recertifică, în fiecare mediu în care rulează binarul. Sub Articolul 6 din DORA, băncile trebuie să demonstreze că procesele de gestionare a riscului ICT sunt proporționale, documentate și verificabile. Un arbore de dependențe cu mai multe biblioteci face acea demonstrație costisitoare de menținut.
 
-**Overhead de memorie.** Un proces worker Nginx minim configurat consumă 40–80 MB de memorie rezidentă sub sarcină moderată. La scară — sute de noduri de ingress în sisteme de tranzacționare, API-uri de plăți și portaluri pentru clienți — acel overhead se acumulează într-un cost de infrastructură măsurabil fără un beneficiu de performanță corespunzător față de o alternativă cu un singur binar bine proiectată.
+**Overhead de memorie.** Un proces worker Nginx minim configurat consumă 40–80 MB de memorie rezidentă sub sarcină moderată. La scară (sute de noduri de ingress în sisteme de tranzacționare, API-uri de plăți și portaluri pentru clienți) acel overhead se acumulează într-un cost de infrastructură măsurabil fără un beneficiu de performanță corespunzător față de o alternativă cu un singur binar bine proiectată.
 
 **Viteza de patch-uri.** Lanțurile de aprovizionare cu imagini de container introduc un decalaj de mai multe zile între o publicare CVE și un patch validat care ajunge în producție. Imaginea de bază trebuie reconstruită, stratul de aplicație re-stratificat, matricea completă de teste re-executată și pipeline-ul de implementare re-executat. Pentru sistemele bancare critice care operează sub ferestrele de raportare a incidentelor DORA, acest ciclu este un risc structural.
 
@@ -174,39 +174,39 @@ Băncile care operează http-handle la margine trebuie să instrumenteze cinci s
 
 | Semnal | Benchmark | Referință regulatorie | Implementare tehnică |
 | ---- | ---- | ---- | ---- |
-| **Capacitate de procesare** | ≥ 180.000 cereri/s pe noduri ARM64 la P99 ≤ 1 ms overhead de proxy | Riscul operațional Basel III — reducerea complexității sistemului | `sendfile(2)` + blocuri de cache mmap pre-serializate; fără copiere de date în spațiul utilizatorului pentru cache hit-uri |
-| **Suprafața de atac** | Zero dependențe de biblioteci runtime; un artefact binar pe release | [Articolul 6 DORA](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) — gestionarea riscului ICT prin design | Compilare statică cu `cargo build --release --target aarch64-unknown-linux-musl` |
-| **Latența de autentificare** | Strângere de mână mTLS + validare JWT finalizate înainte de primul octet al răspunsului backend | [Articolul 5 DORA](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) — protecția securității ICT | Interceptare la nivelul socket-ului; evaluarea claims JWT în Rust adiacent kernel-ului înainte de rutarea backend |
+| **Capacitate de procesare** | ≥ 180.000 cereri/s pe noduri ARM64 la P99 ≤ 1 ms overhead de proxy | Riscul operațional Basel III: reducerea complexității sistemului | `sendfile(2)` + blocuri de cache mmap pre-serializate; fără copiere de date în spațiul utilizatorului pentru cache hit-uri |
+| **Suprafața de atac** | Zero dependențe de biblioteci runtime; un artefact binar pe release | [Articolul 6 DORA](https://eur-lex.europa.eu/eli/reg/2022/2554/oj): gestionarea riscului ICT prin design | Compilare statică cu `cargo build --release --target aarch64-unknown-linux-musl` |
+| **Latența de autentificare** | Strângere de mână mTLS + validare JWT finalizate înainte de primul octet al răspunsului backend | [Articolul 5 DORA](https://eur-lex.europa.eu/eli/reg/2022/2554/oj): protecția securității ICT | Interceptare la nivelul socket-ului; evaluarea claims JWT în Rust adiacent kernel-ului înainte de rutarea backend |
 | **Disponibilitatea certificatelor** | Reîncărcare la cald a certificatelor mTLS cu zero conexiuni abandonate în timpul rotației | Responsabilitatea managementului senior SM&CR pentru disponibilitatea marginii | Observator de certificate bazat pe inotify; schimb atomic de descriptor de fișier în timpul reîncărcării |
-| **Acoperirea observabilității** | 100% din cereri care produc span-uri OTLP cu rezultatul autentificării, versiunea protocolului și statusul cache-ului | Articolul 17 DORA — detectarea și raportarea incidentelor | Exportator OTLP nativ; fără sidecar necesar; transport gRPC sau HTTP/Protobuf configurabil |
+| **Acoperirea observabilității** | 100% din cereri care produc span-uri OTLP cu rezultatul autentificării, versiunea protocolului și statusul cache-ului | Articolul 17 DORA: detectarea și raportarea incidentelor | Exportator OTLP nativ; fără sidecar necesar; transport gRPC sau HTTP/Protobuf configurabil |
 
 ## 04. Motorul Zero-Copy: mmap și sendfile(2)
 
-Performanța rețelei în banking de înaltă frecvență — plăți în timp real, API-uri de date de piață, servicii de token de autentificare — este limitată de o singură constrângere mai mult decât orice altceva: costul mutării octeților din stocare la socket-ul de rețea.
+Performanța rețelei în banking de înaltă frecvență (plăți în timp real, API-uri de date de piață, servicii de token de autentificare) este limitată de o singură constrângere mai mult decât orice altceva: costul mutării octeților din stocare la socket-ul de rețea.
 
 Serverele HTTP convenționale citesc conținutul fișierului într-un buffer în spațiul utilizatorului, apoi scriu acel buffer la socket. Această secvență necesită două copii de memorie și două schimbări de context între spațiul utilizatorului și spațiul kernel pentru fiecare răspuns. La 180.000 de cereri pe secundă, overhead-ul acumulat este substanțial.
 
 http-handle elimină ambele copii.
 
-**Blocuri de cache mapate în memorie.** Când serviciul pornește, serializează conținutul răspunsului static în regiuni mapate în memorie folosind `mmap(2)`. Aceste regiuni sunt fixate în memoria cache a paginilor kernel-ului. Când sosește o cerere pentru o resursă din cache, răspunsul este deja mapat în memoria kernel-ului — fără citire de disc, fără alocare de buffer.
+**Blocuri de cache mapate în memorie.** Când serviciul pornește, serializează conținutul răspunsului static în regiuni mapate în memorie folosind `mmap(2)`. Aceste regiuni sunt fixate în memoria cache a paginilor kernel-ului. Când sosește o cerere pentru o resursă din cache, răspunsul este deja mapat în memoria kernel-ului: fără citire de disc, fără alocare de buffer.
 
-**Transfer de kernel `sendfile(2)`.** Apelul de sistem Linux `sendfile(2)` transferă datele direct dintr-un descriptor de fișier — sau o regiune mapată în memorie — la un descriptor de fișier socket de rețea, complet în kernel. Niciun octet nu intră în spațiul utilizatorului. Rolul CPU-ului se reduce la emiterea apelului de sistem și gestionarea evenimentului de finalizare. Pe noduri ARM64 cu această arhitectură, http-handle susține 180.000 cereri/s cu overhead de proxy sub milisecundă sub sarcină susținută.
+**Transfer de kernel `sendfile(2)`.** Apelul de sistem Linux `sendfile(2)` transferă datele direct dintr-un descriptor de fișier, sau o regiune mapată în memorie, la un descriptor de fișier socket de rețea, complet în kernel. Niciun octet nu intră în spațiul utilizatorului. Rolul CPU-ului se reduce la emiterea apelului de sistem și gestionarea evenimentului de finalizare. Pe noduri ARM64 cu această arhitectură, http-handle susține 180.000 cereri/s cu overhead de proxy sub milisecundă sub sarcină susținută.
 
 Pentru băncile care rulează reconcilieri lot de sfârșit de lună, raportare de lichiditate intraday sau trafic API de scoring al fraudei în timp real, consecința inginerească este directă: mai puține noduri ARM64 pe nivel de trafic, costuri de infrastructură mai mici și risc de reziliență DORA mai mic din cauza deficitelor de capacitate.
 
 ## 05. Planul de Politică de Acces mTLS și JWT
 
-În banking, autentificarea la margine nu este o funcționalitate — este o cerință regulatorie. DORA mandatează că controalele de securitate ICT sunt proporționale, documentate și verificabile. SM&CR plasează responsabilitatea personală pentru deciziile de securitate ale infrastructurii pe manageri seniori numiți. Întrebarea nu este dacă să autentifici la margine, ci la ce nivel.
+În banking, autentificarea la margine nu este o funcționalitate: este o cerință regulatorie. DORA mandatează că controalele de securitate ICT sunt proporționale, documentate și verificabile. SM&CR plasează responsabilitatea personală pentru deciziile de securitate ale infrastructurii pe manageri seniori numiți. Întrebarea nu este dacă să autentifici la margine, ci la ce nivel.
 
 http-handle aplică o politică Zero Trust în trei etape înainte ca orice resursă de backend să fie alocată.
 
 **Etapa 1: Verificarea certificatului client mTLS.** În timpul strângerii de mână TLS, http-handle solicită și validează certificatul client față de un magazin de încredere configurabil. Conexiunile fără un certificat valid se termină la strângerea de mână. Niciun fir de aplicație nu este creat, niciun pool de memorie nu este alocat. Backend-ul nu vede niciodată cererea.
 
-**Etapa 2: Validarea claims-urilor JWT.** Pentru conexiunile care trec de mTLS, http-handle extrage și validează JSON Web Token-ul din antetul `Authorization` la nivelul socket-ului. Verificarea semnăturii, verificările de expirare și validarea emitentului au loc înainte ca cererea să ajungă la stratul de rutare. Atacurile de confuzie a algoritmilor — unde un server acceptă un algoritm simetric când se așteaptă o cheie asimetrică — sunt blocate prin listarea explicită a algoritmilor permisi în configurație.
+**Etapa 2: Validarea claims-urilor JWT.** Pentru conexiunile care trec de mTLS, http-handle extrage și validează JSON Web Token-ul din antetul `Authorization` la nivelul socket-ului. Verificarea semnăturii, verificările de expirare și validarea emitentului au loc înainte ca cererea să ajungă la stratul de rutare. Atacurile de confuzie a algoritmilor, unde un server acceptă un algoritm simetric când se așteaptă o cheie asimetrică, sunt blocate prin listarea explicită a algoritmilor permisi în configurație.
 
 **Etapa 3: Evaluarea claims-urilor RBAC.** Claims-urile JWT validate se mapează la un tabel de roluri în memorie. Cererile cu permisiuni insuficiente primesc un răspuns 403 la planul de politică de acces. Serviciul backend nu este invocat niciodată pentru traficul neautorizat.
 
-Această secvențiere contează operațional. Sub modelul tradițional — unde autentificarea rulează în middleware-ul aplicației — un atacator poate epuiza pool-urile de fire de backend cu cereri neautentificate înainte ca o singură respingere să fie emisă. Autentificarea la nivelul socket-ului elimină complet acel vector de atac.
+Această secvențiere contează operațional. Sub modelul tradițional, unde autentificarea rulează în middleware-ul aplicației, un atacator poate epuiza pool-urile de fire de backend cu cereri neautentificate înainte ca o singură respingere să fie emisă. Autentificarea la nivelul socket-ului elimină complet acel vector de atac.
 
 ## 06. Rutarea ALPN și Lanțul de Fallback HTTP/3
 
@@ -218,7 +218,7 @@ http-handle folosește [Application-Layer Protocol Negotiation (ALPN)](https://w
 
 **HTTP/3 (QUIC)** se activează când rețeaua suportă UDP și clientul anunță `h3` în extensia sa ALPN. Multiplexarea independentă a fluxurilor și migrarea conexiunilor QUIC îl fac material mai bun pentru clienții de mobile banking pe rețele celulare aglomerate unde conexiunile TCP cad și se reconectează frecvent.
 
-**Fallback grațios.** Dacă negocierea ALPN eșuează — deoarece un proxy intermediar elimină extensia sau un client vechi o omite — http-handle revine la HTTP/1.1 menținând toți anteții de securitate, aplicarea mTLS și validarea JWT. Nicio proprietate de securitate nu se degradează în timpul fallback-ului de protocol.
+**Fallback grațios.** Dacă negocierea ALPN eșuează, deoarece un proxy intermediar elimină extensia sau un client vechi o omite, http-handle revine la HTTP/1.1 menținând toți anteții de securitate, aplicarea mTLS și validarea JWT. Nicio proprietate de securitate nu se degradează în timpul fallback-ului de protocol.
 
 ## 07. Ciclul de Viață al Cererii Zero-Copy
 
@@ -228,14 +228,14 @@ Diagrama următoare arată calea completă a cererii de la conexiunea clientului
 graph TD
     A[Client connection attempt] --> B{mTLS certificate verification}
     B -- Valid certificate --> C{JWT signature and claim validation}
-    B -- Missing or invalid certificate --> X[Connection terminated — no backend allocation]
+    B -- Missing or invalid certificate --> X[Connection terminated: no backend allocation]
     C -- Valid token, claims pass --> D{RBAC permission evaluation}
-    C -- Invalid or expired token --> Y[403 Forbidden — socket-layer rejection]
+    C -- Invalid or expired token --> Y[403 Forbidden: socket-layer rejection]
     D -- Permitted --> E{Pre-serialised mmap cache lookup}
-    D -- Denied --> Z[403 Forbidden — insufficient privileges]
+    D -- Denied --> Z[403 Forbidden: insufficient privileges]
     E -- Cache hit --> F[sendfile zero-copy kernel transfer]
     E -- Cache miss --> G[Origin service fetch and response relay]
-    F --> H[OTLP span emitted — cache hit, protocol, latency]
+    F --> H[OTLP span emitted: cache hit, protocol, latency]
     G --> H
     H --> I[Response delivered to client]
 ```
@@ -244,19 +244,19 @@ Calea critică pentru răspunsurile de cache hit traversează trei porți de sec
 
 ## 08. Alinierea Regulatorie: DORA, Basel III și SM&CR
 
-### Articolele 5 și 6 din DORA — Gestionarea riscului ICT și protecția
+### Articolele 5 și 6 din DORA: Gestionarea riscului ICT și protecția
 
 [Articolul 5 din DORA](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) cere entităților financiare să mențină cadre de gestionare a riscului ICT. Articolul 6 le cere să implementeze măsuri de protecție și prevenire proporționale cu profilul de risc al sistemelor lor ICT.
 
-Un singur binar legat static satisface ambele cerințe mai eficient decât o stivă de containere cu mai multe biblioteci. Suprafața de atac este cuantificabilă — un artefact, o dependență (`libc`), o suprafață CVE — iar măsurile de protecție sunt structurale, nu procedurale: aplicarea mTLS și JWT nu poate fi ocolită prin configurare greșită deoarece se execută la nivelul socket-ului înainte ca orice logică de aplicație configurabilă să ruleze.
+Un singur binar legat static satisface ambele cerințe mai eficient decât o stivă de containere cu mai multe biblioteci. Suprafața de atac este cuantificabilă (un artefact, o dependență (`libc`), o suprafață CVE) iar măsurile de protecție sunt structurale, nu procedurale: aplicarea mTLS și JWT nu poate fi ocolită prin configurare greșită deoarece se execută la nivelul socket-ului înainte ca orice logică de aplicație configurabilă să ruleze.
 
-### Basel III — Cerințe de capital pentru riscul operațional
+### Basel III: Cerințe de capital pentru riscul operațional
 
-[Cadrul de risc operațional Basel III](https://www.bis.org/bcbs/basel3.htm) leagă cerințele de capital regulatoriu de reducerea demonstrabilă a riscului. Băncile care pot documenta o scădere măsurabilă a complexității sistemului și a numărului de puncte de eșec ICT au un argument cuantificabil pentru reducerea alocării capitalului pentru riscul operațional. Înlocuirea unui patrimoniu de proxy multi-container cu noduri de ingress cu binar unic este exact tipul de reducere a complexității care susține acest argument — cu condiția ca echipa de inginerie să poată produce documentația de atestare.
+[Cadrul de risc operațional Basel III](https://www.bis.org/bcbs/basel3.htm) leagă cerințele de capital regulatoriu de reducerea demonstrabilă a riscului. Băncile care pot documenta o scădere măsurabilă a complexității sistemului și a numărului de puncte de eșec ICT au un argument cuantificabil pentru reducerea alocării capitalului pentru riscul operațional. Înlocuirea unui patrimoniu de proxy multi-container cu noduri de ingress cu binar unic este exact tipul de reducere a complexității care susține acest argument: cu condiția ca echipa de inginerie să poată produce documentația de atestare.
 
-Artefactele de release auditabile ale http-handle — build-uri reproductibile, manifeste de dependențe compatibile SBOM și jurnale operaționale bazate pe OTLP — susțin lanțul de documentare pe care discuțiile de capital Basel III îl necesită.
+Artefactele de release auditabile ale http-handle (build-uri reproductibile, manifeste de dependențe compatibile SBOM și jurnale operaționale bazate pe OTLP) susțin lanțul de documentare pe care discuțiile de capital Basel III îl necesită.
 
-### SM&CR — Responsabilitatea managerului senior
+### SM&CR: Responsabilitatea managerului senior
 
 [Senior Managers and Certification Regime (SM&CR)](https://www.fca.org.uk/firms/senior-managers-certification-regime) plasează răspunderea personală pe managerii seniori numiți pentru postura de securitate ICT a sistemelor aflate în responsabilitatea lor. Un ingress cu binar unic care reîncarcă la cald certificatele fără întreruperea serviciului, produce jurnale de audit structurate prin OTLP și are un artefact versioned per implementare oferă managerului senior numit un lanț de securitate verificabil și documentabil. O stivă de containere cu mai multe biblioteci nu oferă asta.
 
@@ -264,7 +264,7 @@ Artefactele de release auditabile ale http-handle — build-uri reproductibile, 
 
 ### Consiliul de administrație și directorii executivi
 
-Optimizarea capitalului regulatoriu în cadrul cadrelor de risc operațional Basel III depinde de reducerea demonstrabilă a complexității. Înlocuirea Nginx sau Envoy cu un singur binar legat static reduce numărul de puncte de eșec ICT într-un mod auditabil și prezentabil regulatorilor prudenți. Suprafața CVE redusă susține și renegocierea primelor de asigurare cibernetică — asigurătorii calculează prețul pe baza metricilor demonstrabile ale suprafeței de atac, iar un binar de ingress cu o singură dependență este un punct de date concret.
+Optimizarea capitalului regulatoriu în cadrul cadrelor de risc operațional Basel III depinde de reducerea demonstrabilă a complexității. Înlocuirea Nginx sau Envoy cu un singur binar legat static reduce numărul de puncte de eșec ICT într-un mod auditabil și prezentabil regulatorilor prudenți. Suprafața CVE redusă susține și renegocierea primelor de asigurare cibernetică: asigurătorii calculează prețul pe baza metricilor demonstrabile ale suprafeței de atac, iar un binar de ingress cu o singură dependență este un punct de date concret.
 
 ### Directori de securitate a informațiilor și directori de risc
 
@@ -272,28 +272,28 @@ Conformitatea DORA cere ca măsurile de protecție ICT să fie proporționale ș
 
 ### Inginerie și management IT
 
-180.000 cereri/s pe un nod ARM64 standard schimbă conversația despre dimensionarea infrastructurii pentru API-urile de plăți și serviciile de autentificare. Integrarea OTLP nativă elimină nevoia de exportatori Prometheus, agenți sidecar sau expeditori de jurnale personalizați. Modelul de implementare Kubernetes este un pod standard — sub 20 MB de RAM, fără permisiuni de container privilegiat, fără acces la rețeaua gazdă. Reîncărcarea la cald a certificatelor funcționează fără overhead-ul de repornire graduală Kubernetes.
+180.000 cereri/s pe un nod ARM64 standard schimbă conversația despre dimensionarea infrastructurii pentru API-urile de plăți și serviciile de autentificare. Integrarea OTLP nativă elimină nevoia de exportatori Prometheus, agenți sidecar sau expeditori de jurnale personalizați. Modelul de implementare Kubernetes este un pod standard: sub 20 MB de RAM, fără permisiuni de container privilegiat, fără acces la rețeaua gazdă. Reîncărcarea la cald a certificatelor funcționează fără overhead-ul de repornire graduală Kubernetes.
 
 ## Întrebări frecvente
 
 **Cum gestionează http-handle rotația certificatelor sub sarcină?**
-Binarul monitorizează căile fișierelor de certificate folosind un observator inotify. Când sunt detectate noi fișiere de certificate și chei, efectuează un schimb atomic al contextului TLS activ — conexiunile existente se finalizează folosind certificatul anterior, în timp ce conexiunile noi folosesc imediat certificatul rotat. Nicio conexiune nu este abandonată. Nicio fereastră de serviciu nu este necesară.
+Binarul monitorizează căile fișierelor de certificate folosind un observator inotify. Când sunt detectate noi fișiere de certificate și chei, efectuează un schimb atomic al contextului TLS activ: conexiunile existente se finalizează folosind certificatul anterior, în timp ce conexiunile noi folosesc imediat certificatul rotat. Nicio conexiune nu este abandonată. Nicio fereastră de serviciu nu este necesară.
 
 **Poate http-handle să ruleze în interiorul unui cluster Kubernetes ca controler de ingress?**
 Da. Binarul rulează ca un pod independent cu o adnotare de serviciu de ingress standard. Cerințele de resurse sunt sub 20 MB de RAM la capacitate maximă, fără permisiuni de container privilegiat și fără cerință de acces la rețeaua gazdă. Poate rula și ca sidecar în rețele de servicii unde aplicarea mTLS la nivelul sidecar este preferată față de autentificarea centralizată a gateway-ului.
 
 **Care este contribuția de latență măsurabilă a proxy-ului în sine?**
-Pentru răspunsurile de cache hit, overhead-ul proxy-ului — de la acceptarea socket-ului până la finalizarea `sendfile(2)` — este sub milisecundă pe hardware ARM64. Pentru răspunsurile de cache miss care necesită preluare upstream, overhead-ul este aceeași cifră sub milisecundă plus timpul de răspuns al originii. Proxy-ul în sine nu adaugă latență de coadă deoarece autentificarea are loc sincron la nivelul socket-ului fără alocare de pool de fire înainte de finalizarea validării credențialelor.
+Pentru răspunsurile de cache hit, overhead-ul proxy-ului, de la acceptarea socket-ului până la finalizarea `sendfile(2)`, este sub milisecundă pe hardware ARM64. Pentru răspunsurile de cache miss care necesită preluare upstream, overhead-ul este aceeași cifră sub milisecundă plus timpul de răspuns al originii. Proxy-ul în sine nu adaugă latență de coadă deoarece autentificarea are loc sincron la nivelul socket-ului fără alocare de pool de fire înainte de finalizarea validării credențialelor.
 
 **Cum se potrivește http-handle într-o arhitectură Zero Trust alături de un gateway API existent?**
-http-handle operează la limita stratului OSI 4/7: aplică mTLS la nivelul transportului și validează JWT-urile la nivelul aplicației înainte de rutarea la serviciile upstream. Poate fi plasat în fața unui gateway API complet — absorbind traficul neautentificat înainte de a ajunge la stratul de procesare mai costisitor al gateway-ului — sau poate înlocui complet gateway-ul pentru serviciile ale căror politici de acces sunt complet exprimabile în claims-uri JWT.
+http-handle operează la limita stratului OSI 4/7: aplică mTLS la nivelul transportului și validează JWT-urile la nivelul aplicației înainte de rutarea la serviciile upstream. Poate fi plasat în fața unui gateway API complet, absorbind traficul neautentificat înainte de a ajunge la stratul de procesare mai costisitor al gateway-ului, sau poate înlocui complet gateway-ul pentru serviciile ale căror politici de acces sunt complet exprimabile în claims-uri JWT.
 
 **Este ieșirea binară reproductibilă în scopuri de audit al lanțului de aprovizionare?**
 Da. Build-ul este reproductibil cu o versiune de lanț de instrumente Rust fixată și `Cargo.lock` blocat. Generarea SBOM prin `cargo cyclonedx` produce un bill of materials conform CycloneDX pentru fiecare release. Ambele artefacte pot fi publicate în lanțul de instrumente intern de analiză a compoziției software al băncii și satisfac cerințele de documentare a riscului lanțului de aprovizionare DORA.
 
 ## Concluzie
 
-Marginea bancară nu are nevoie de mai multe funcționalități — are nevoie de mai puține componente, fiecare făcând mai puțin și făcând asta verificabil. http-handle reduce stratul de ingress la minimul său ireductibil: un singur binar Rust care aplică autentificarea la socket, transferă datele fără să le copieze și raportează tot ceea ce face în telemetrie structurată. Pentru băncile care navighează termenele de conformitate DORA, recenziile de optimizare a capitalului Basel III și cerințele de responsabilitate SM&CR, acea simplitate nu este o preferință inginerească — este un argument regulatoriu.
+Marginea bancară nu are nevoie de mai multe funcționalități: are nevoie de mai puține componente, fiecare făcând mai puțin și făcând asta verificabil. http-handle reduce stratul de ingress la minimul său ireductibil: un singur binar Rust care aplică autentificarea la socket, transferă datele fără să le copieze și raportează tot ceea ce face în telemetrie structurată. Pentru băncile care navighează termenele de conformitate DORA, recenziile de optimizare a capitalului Basel III și cerințele de responsabilitate SM&CR, acea simplitate nu este o preferință inginerească: este un argument regulatoriu.
 
 [Codul sursă al http-handle](https://github.com/sebastienrousseau/http-handle) este disponibil sub licența dublă MIT și Apache 2.0.
 

@@ -1,7 +1,7 @@
 ---
 # Front Matter (YAML)
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Close-up terminal pengembang yang menampilkan output kompiler Rust — disiplin yang terlihat dari substrat kriptografi aman-memori dan dapat-diaudit di bawah estat autentikasi perbankan enterprise"
+banner_alt: "Close-up terminal pengembang yang menampilkan output kompiler Rust: disiplin yang terlihat dari substrat kriptografi aman-memori dan dapat-diaudit di bawah estat autentikasi perbankan enterprise"
 banner_height: "1596"
 banner_width: "2848"
 banner: "https://cloudcdn.pro/stocks/images/rustlogs.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "hsh: Stewardship Kriptografi Tanpa Downtime di Rust untuk Bank"
 short_name: "sebastienrousseau"
-subtitle: "Bagaimana kerangka kriptografi Rust murni memungkinkan bank meningkatkan kata sandi warisan ke Argon2id dengan interlock HSM secara mulus — dan apa artinya bagi kepatuhan DORA dan Basel III."
+subtitle: "Bagaimana kerangka kriptografi Rust murni memungkinkan bank meningkatkan kata sandi warisan ke Argon2id dengan interlock HSM secara mulus: dan apa artinya bagi kepatuhan DORA dan Basel III."
 tags: "hsh, Rust, perbankan, kriptografi, Argon2id, HSM, DORA, Basel-III, keamanan, sumber-terbuka, ketahanan-operasional"
 theme-color: "0, 83, 191"
 title: "Mengamankan Manajemen Kata Sandi di Perbankan Enterprise: Hashing Multi-Algoritma dan Peningkatan dengan hsh"
@@ -108,13 +108,13 @@ twitter_image_alt: "Potret Hitam Putih Sebastien Rousseau"
 </aside>
 <!-- lead-end -->
 
-> **Ringkasan eksekutif.** Autentikasi perbankan yang dibangun terhadap model ancaman 2018 sudah tidak memadai di bawah rezim regulasi 2026. Cracking yang dipercepat GPU, densitas ASIC, dan cakrawala pasca-kuantum yang mendekat telah meruntuhkan margin keamanan PBKDF2 dan scrypt parameter awal; Pasal 5 DORA telah mengubah peluruhan itu menjadi liabilitas yang dapat dipertanggungjawabkan oleh dewan. hsh, kerangka Rust murni sumber terbuka, menangani masalah ini di tiga lapisan secara paralel: dispatcher `verify_and_upgrade` yang me-rehash kredensial tersimpan ke parameter Argon2id saat ini pada setiap login berhasil tanpa jendela pemeliharaan; lapisan peppering yang ter-interlock dengan HSM atau KMS yang membuat pelanggaran basis data saja tidak menghasilkan apa pun yang dapat dipecahkan; dan rantai pasok aman-memori yang menghilangkan permukaan serangan foreign-function-interface yang melekat pada pustaka kriptografi yang didukung C. Hasilnya adalah substrat yang memenuhi DORA, disiplin risiko operasional Basel III, akuntabilitas manajer senior SM&CR, dan cakrawala migrasi pasca-kuantum NIST IR 8547 — tanpa program reset massal yang secara historis dibutuhkan untuk meningkatkan estat autentikasi.
+> **Ringkasan eksekutif.** Autentikasi perbankan yang dibangun terhadap model ancaman 2018 sudah tidak memadai di bawah rezim regulasi 2026. Cracking yang dipercepat GPU, densitas ASIC, dan cakrawala pasca-kuantum yang mendekat telah meruntuhkan margin keamanan PBKDF2 dan scrypt parameter awal; Pasal 5 DORA telah mengubah peluruhan itu menjadi liabilitas yang dapat dipertanggungjawabkan oleh dewan. hsh, kerangka Rust murni sumber terbuka, menangani masalah ini di tiga lapisan secara paralel: dispatcher `verify_and_upgrade` yang me-rehash kredensial tersimpan ke parameter Argon2id saat ini pada setiap login berhasil tanpa jendela pemeliharaan; lapisan peppering yang ter-interlock dengan HSM atau KMS yang membuat pelanggaran basis data saja tidak menghasilkan apa pun yang dapat dipecahkan; dan rantai pasok aman-memori yang menghilangkan permukaan serangan foreign-function-interface yang melekat pada pustaka kriptografi yang didukung C. Hasilnya adalah substrat yang memenuhi DORA, disiplin risiko operasional Basel III, akuntabilitas manajer senior SM&CR, dan cakrawala migrasi pasca-kuantum NIST IR 8547: tanpa program reset massal yang secara historis dibutuhkan untuk meningkatkan estat autentikasi.
 
-Sebagian besar autentikasi perbankan enterprise masih bersandar pada lapisan kata sandi yang dikeraskan terhadap model ancaman 2018. Perangkat keras yang memecahkannya telah maju jauh. Seiring skala ladang GPU dan mendekatnya cryptographically relevant quantum computers (CRQCs), hashing warisan — PBKDF2, scrypt awal — meluruh pada setiap jam komputasi yang dihabiskan penyerang pada antrean crack offline. Peluruhan itu senyap: tidak ada di basis data produksi yang memberi tahu Anda bahwa hash yang kuat kemarin sudah tidak lagi kuat hari ini.
+Sebagian besar autentikasi perbankan enterprise masih bersandar pada lapisan kata sandi yang dikeraskan terhadap model ancaman 2018. Perangkat keras yang memecahkannya telah maju jauh. Seiring skala ladang GPU dan mendekatnya cryptographically relevant quantum computers (CRQCs), hashing warisan (PBKDF2, scrypt awal) meluruh pada setiap jam komputasi yang dihabiskan penyerang pada antrean crack offline. Peluruhan itu senyap: tidak ada di basis data produksi yang memberi tahu Anda bahwa hash yang kuat kemarin sudah tidak lagi kuat hari ini.
 
-Di bawah [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulasi (EU) 2022/2554 — Digital Operational Resilience Act"), membiarkan aset kriptografi warisan yang tidak dirotasi di produksi bukan lagi utang teknis. Itu adalah liabilitas regulasi yang disebut secara eksplisit.
+Di bawah [Digital Operational Resilience Act (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulasi (EU) 2022/2554: Digital Operational Resilience Act"), membiarkan aset kriptografi warisan yang tidak dirotasi di produksi bukan lagi utang teknis. Itu adalah liabilitas regulasi yang disebut secara eksplisit.
 
-[hsh](https://github.com/sebastienrousseau/hsh "hsh — kerangka hashing kata sandi Rust murni") menutup celah itu. Sebagai kerangka Rust murni, ia mengelola beberapa format hash secara berdampingan dan meningkatkan kredensial lemah secara in-flight selama sesi login aktif. Infrastruktur autentikasi diselaraskan dengan mandat ketahanan 2026 tanpa jendela pemeliharaan, tanpa reset paksa, dan tanpa satu detik pun downtime.
+[hsh](https://github.com/sebastienrousseau/hsh "hsh: kerangka hashing kata sandi Rust murni") menutup celah itu. Sebagai kerangka Rust murni, ia mengelola beberapa format hash secara berdampingan dan meningkatkan kredensial lemah secara in-flight selama sesi login aktif. Infrastruktur autentikasi diselaraskan dengan mandat ketahanan 2026 tanpa jendela pemeliharaan, tanpa reset paksa, dan tanpa satu detik pun downtime.
 
 ## 01. Masalah Kebusukan Kriptografi di Perbankan
 
@@ -122,19 +122,19 @@ Untuk memahami perlunya kerangka seperti hsh, seseorang harus memahami siklus hi
 
 **Celah akselerasi ASIC/GPU.** Algoritma seperti PBKDF2 dirancang agar mahal secara komputasi untuk CPU. Saat ini, penyerang menggunakan GPU yang sangat terparalelisasi untuk mengeksekusi serangan kamus offline. Hash warisan yang dibuat pada 2018 jauh lebih lemah terhadap musuh pada 2026.
 
-**Risiko migrasi big-bang.** Ketika CISO memutuskan untuk meningkatkan dari PBKDF2 ke algoritma memory-hard seperti Argon2id, mereka tidak dapat membalikkan hash untuk mengenkripsi ulang. Solusi tradisional — memaksa reset kata sandi jutaan pengguna — menyebabkan friksi pelanggan dan risiko operasional yang masif.
+**Risiko migrasi big-bang.** Ketika CISO memutuskan untuk meningkatkan dari PBKDF2 ke algoritma memory-hard seperti Argon2id, mereka tidak dapat membalikkan hash untuk mengenkripsi ulang. Solusi tradisional, memaksa reset kata sandi jutaan pengguna, menyebabkan friksi pelanggan dan risiko operasional yang masif.
 
 **Rantai pasok pustaka C.** Secara historis, middleware perbankan mengandalkan pustaka seperti `argonautica` atau binding C mentah untuk hashing. Pustaka ini membawa risiko rantai pasok tersembunyi: satu buffer overflow memori di modul autentikasi dapat menyebabkan remote code execution (RCE) di lapisan paling berhak dari tumpukan perbankan.
 
-### Perbandingan algoritma — resistensi perangkat keras dan permukaan penyetelan
+### Perbandingan algoritma: resistensi perangkat keras dan permukaan penyetelan
 
 Tiga algoritma yang realistis ditemui bank dalam korpus migrasi berbeda lebih sedikit dalam pilihan primitif kriptografi dan lebih banyak dalam cara mereka menua di bawah tekanan perangkat keras. Tabel di bawah merangkum postur praktisnya.
 
 | Algorithm | Memory-hard | GPU / ASIC resistance | Tuning surface | 2026 status |
 | ---- | ---- | ---- | ---- | ---- |
-| **PBKDF2** | Tidak | Rendah — tervektorisasi pada GPU; sub-milidetik per tebakan pada perangkat keras komoditas. | Hanya jumlah iterasi. | Warisan. Dapat diterima hanya sebagai fallback sisi-verifikasi selama migrasi. |
-| **scrypt** | Ya (sedang) | Sedang — biaya memori mengalahkan ladang GPU sederhana; dapat di-ASIC-amortisasi pada skala besar. | `N` (CPU/memori), `r` (ukuran blok), `p` (paralelisme). | Tidak disarankan untuk greenfield. Aktif di korpus migrasi. |
-| **Argon2id** | Ya (tinggi) | Tinggi — memory-hard dan time-hard; menahan serangan side-channel dan TMTO. | Biaya memori (`m`), biaya waktu (`t`), paralelisme (`p`), rahasia (pepper). | Default yang direkomendasikan. OWASP, draf NIST SP 800-63B-4, FedRAMP. |
+| **PBKDF2** | Tidak | Rendah: tervektorisasi pada GPU; sub-milidetik per tebakan pada perangkat keras komoditas. | Hanya jumlah iterasi. | Warisan. Dapat diterima hanya sebagai fallback sisi-verifikasi selama migrasi. |
+| **scrypt** | Ya (sedang) | Sedang: biaya memori mengalahkan ladang GPU sederhana; dapat di-ASIC-amortisasi pada skala besar. | `N` (CPU/memori), `r` (ukuran blok), `p` (paralelisme). | Tidak disarankan untuk greenfield. Aktif di korpus migrasi. |
+| **Argon2id** | Ya (tinggi) | Tinggi: memory-hard dan time-hard; menahan serangan side-channel dan TMTO. | Biaya memori (`m`), biaya waktu (`t`), paralelisme (`p`), rahasia (pepper). | Default yang direkomendasikan. OWASP, draf NIST SP 800-63B-4, FedRAMP. |
 
 Kesimpulan untuk rencana migrasi sempit: PBKDF2 adalah keadaan *sisi-verifikasi*, bukan tujuan *sisi-tulis*. Setiap login berhasil pada catatan PBKDF2 harus menghasilkan catatan Argon2id pada jalan keluarnya.
 
@@ -185,7 +185,7 @@ sequenceDiagram
     Frontend-->>User: Login successful
 ```
 
-### Pola implementasi — dispatch `verify_and_upgrade`
+### Pola implementasi: dispatch `verify_and_upgrade`
 
 Permukaan integrasi di dalam layanan autentikasi kecil. Jalur kode warisan tetap sebagai fallback; jalur kode baru adalah dispatcher.
 
@@ -214,9 +214,9 @@ Tiga properti penting:
 
 - **Kesadaran-keadaan.** `verify_and_upgrade` memeriksa prefix string PHC. Jika penanda algoritma adalah warisan, kerangka memicu re-hash secara otomatis terhadap kebijakan Argon2id yang dikonfigurasi. Tidak ada percabangan di kode pemanggil.
 - **Atomisitas.** Re-hashing terjadi hanya setelah verifikasi warisan berhasil, di dalam peristiwa autentikasi yang sama. Tidak ada pekerjaan batch terpisah, tidak ada jendela migrasi terjadwal, dan tidak ada migrasi massal destruktif untuk di-rollback.
-- **Persistensi.** Varian `UpgradeResult::Upgraded` membawa string PHC baru. Aplikasi mempersistensikannya melalui jalur data yang sama yang sudah ada untuk catatan warisan — tidak ada permukaan tulis paralel, tidak ada protokol tulis dua-fase.
+- **Persistensi.** Varian `UpgradeResult::Upgraded` membawa string PHC baru. Aplikasi mempersistensikannya melalui jalur data yang sama yang sudah ada untuk catatan warisan: tidak ada permukaan tulis paralel, tidak ada protokol tulis dua-fase.
 
-**Mode kegagalan.** Jika tulisan basis data gagal atau KMS sesaat tidak dapat dijangkau saat tulisan peningkatan, sesi tetap berhasil terhadap hash warisan dan catatan tetap pada algoritma lama. Login berhasil berikutnya mencoba kembali peningkatan tersebut. Tidak ada keadaan setengah-termigrasi dan tidak ada kegagalan yang terlihat oleh pengguna — migrasi monoton lintas peristiwa login, dan biaya per-catatan dari peningkatan yang gagal tepat satu percobaan tambahan pada login berikutnya.
+**Mode kegagalan.** Jika tulisan basis data gagal atau KMS sesaat tidak dapat dijangkau saat tulisan peningkatan, sesi tetap berhasil terhadap hash warisan dan catatan tetap pada algoritma lama. Login berhasil berikutnya mencoba kembali peningkatan tersebut. Tidak ada keadaan setengah-termigrasi dan tidak ada kegagalan yang terlihat oleh pengguna: migrasi monoton lintas peristiwa login, dan biaya per-catatan dari peningkatan yang gagal tepat satu percobaan tambahan pada login berikutnya.
 
 ## 04. Hash Ber-Pepper melalui Interlock HSM / KMS
 
@@ -224,7 +224,7 @@ Hashing kata sandi standar melindungi dari kebocoran basis data langsung, tetapi
 
 hsh memperkenalkan lapisan keamanan "ber-pepper" yang kokoh. Dengan mengintegrasikan Hardware Security Module (HSM) atau Key Management Service (KMS) cloud-native, output Argon2id akhir dibungkus secara kriptografis dengan kunci ber-entropi tinggi yang tidak pernah meninggalkan batas perangkat keras yang aman. Jika basis data pengguna diekfiltrasi, penyerang hanya memiliki blob terenkripsi. Mereka tidak dapat mulai memecahkan kata sandi tanpa juga menembus infrastruktur HSM bank yang terisolasi secara fisik.
 
-Diagram arsitektur di bawah ini menelusuri jalur rahasia. Pepper tidak pernah mendarat di basis data; basis data tidak pernah menyimpan apa pun yang dapat dialamatkan sendiri. Kedua penyimpanan dapat gagal secara independen — sistem hanya kehilangan kerahasiaan jika keduanya gagal bersamaan.
+Diagram arsitektur di bawah ini menelusuri jalur rahasia. Pepper tidak pernah mendarat di basis data; basis data tidak pernah menyimpan apa pun yang dapat dialamatkan sendiri. Kedua penyimpanan dapat gagal secara independen: sistem hanya kehilangan kerahasiaan jika keduanya gagal bersamaan.
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +242,7 @@ sequenceDiagram
     Note over DB,HSM: DB breach alone yields<br/>nothing crackable
 ```
 
-### Pola implementasi — Argon2id ber-pepper yang didukung HSM
+### Pola implementasi: Argon2id ber-pepper yang didukung HSM
 
 Pepper bersumber dari HSM pada waktu permintaan, bukan dari file konfigurasi. `Argon2::new_with_secret` mengonsumsinya melalui parameter rahasia algoritma, bukan melalui konkatenasi string.
 
@@ -289,7 +289,7 @@ Tiga konsekuensi yang selaras dengan DORA muncul dari bentuk ini:
 
 - **Rotasi kunci sebagai masalah manajemen-kunci.** Pepper hidup di balik batas HSM/KMS, bukan di basis data. Rotasi menjadi perubahan manajemen-kunci, bukan kampanye re-hashing di seluruh estat pengguna. Hash baru mengikat ke versi pepper saat ini; hash lama diverifikasi di bawah versi yang terikat hingga mereka meningkat secara alami.
 - **Pemisahan tugas.** Identitas layanan yang membaca pepper harus dapat diaudit dan berhak-sekecil-mungkin. Eksfiltrasi basis data penuh tanpa grant HSM yang bersesuaian tidak menghasilkan apa pun yang dapat dipecahkan. Kompromi grant HSM tanpa basis data tidak menghasilkan apa pun yang dapat ditujukan. Radius ledakan dari kegagalan tunggal mana pun terbatas.
-- **Menghindari bug length extension dan konkat.** Menggunakan parameter rahasia Argon2 alih-alih konkatenasi string menghilangkan seluruh kelas jebakan kriptografi — length-extension, konkatenasi UTF-8 yang salah-ketik, bug urutan salt/pepper — dari permukaan implementasi.
+- **Menghindari bug length extension dan konkat.** Menggunakan parameter rahasia Argon2 alih-alih konkatenasi string menghilangkan seluruh kelas jebakan kriptografi (length-extension, konkatenasi UTF-8 yang salah-ketik, bug urutan salt/pepper) dari permukaan implementasi.
 
 ## 05. Penyelarasan Regulasi: DORA, Basel III, dan SM&CR
 
@@ -303,7 +303,7 @@ Tiga konsekuensi yang selaras dengan DORA muncul dari bentuk ini:
 Pustaka ini sumber terbuka, terdokumentasi, dan menjalankan Argon2id melalui crate `argon2` yang sama yang mendasari ekosistem hashing kata sandi RustCrypto. Adopsi tier-1 mengikuti due-diligence bank itu sendiri: tinjauan kode independen, atestasi build yang dapat direproduksi, penyematan pohon dependensi, pengujian integrasi vendor HSM, dan sign-off Risiko Operasional. hsh menyediakan substrat; bank mensertifikasi penyebaran.
 
 **Bagaimana `verify_and_upgrade` menghindari risiko migrasi massal?**
-Verifier memeriksa string PHC pada waktu parse, menjalankan algoritma warisan untuk memvalidasi kata sandi, dan — jika algoritma atau set parameter yang tersimpan berada di bawah batas saat ini — me-rehash plaintext di bawah Argon2id dengan pepper HSM yang terikat dan menulis kembali string PHC baru secara atomik. Pengguna mengalami login normal. Estat menguat sebanyak satu catatan per autentikasi berhasil. Tidak ada kampanye reset, tidak ada jendela pemeliharaan, tidak ada peristiwa risiko operasional.
+Verifier memeriksa string PHC pada waktu parse, menjalankan algoritma warisan untuk memvalidasi kata sandi, dan, jika algoritma atau set parameter yang tersimpan berada di bawah batas saat ini, me-rehash plaintext di bawah Argon2id dengan pepper HSM yang terikat dan menulis kembali string PHC baru secara atomik. Pengguna mengalami login normal. Estat menguat sebanyak satu catatan per autentikasi berhasil. Tidak ada kampanye reset, tidak ada jendela pemeliharaan, tidak ada peristiwa risiko operasional.
 
 **Apa yang terjadi pada akun dorman yang tidak pernah login?**
 Catatan yang tidak pernah berautentikasi tidak pernah di-rehash. Bank menangani ini dengan dua kebijakan komplementer: ambang dormansi yang terdokumentasi (sering 18–24 bulan) setelahnya akun dirotasi secara administratif di bawah kampanye reset terkontrol, dan run re-hash sintetis selama pemeliharaan terjadwal untuk akun dalam kohort yang ditentukan (bernilai tinggi, hak istimewa tinggi, teregulasi). Keduanya adalah kebijakan, bukan perilaku pustaka; hsh mencatat keputusan dispatch dalam telemetri audit sehingga pemilik operasional dapat membuktikan cakupan.
@@ -312,25 +312,25 @@ Catatan yang tidak pernah berautentikasi tidak pernah di-rehash. Bank menangani 
 HSM yang sama yang menandatangani pesan pembayaran dan merotasi kunci yang didukung KMS berada di jalur tersebut. Risikonya identik dengan postur bank yang ada; hsh mewarisinya alih-alih memperkenalkannya. Mitigasinya standar: pasangan HSM HA, region KMS hot-spare, pengambilan pepper berlingkup-permintaan dengan fall-back circuit-breaker ke mode hanya-baca, dan runbook operasional eksplisit untuk ketidaktersediaan HSM. Pepper adalah parameter rahasia `argon2`, dikonsumsi di-proses dan dilepaskan dari memori setelah digunakan.
 
 **Di mana hsh berada relatif terhadap migrasi pasca-kuantum?**
-hsh adalah kerangka hashing kata sandi-dan-rahasia, bukan primitif key-encapsulation atau tanda tangan. Transisi PQC yang didokumentasikan dalam [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transisi ke Standar Kriptografi Pasca-Kuantum") menargetkan pembentukan kunci (ML-KEM, FIPS 203) dan tanda tangan (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Lapisan hashing yang dicakup hsh sebagian besar ortogonal terhadap migrasi tersebut. Keduanya bertemu di tingkat substrat — keduanya menginginkan rantai pasok kriptografi yang aman-memori, dapat-diaudit, dan dapat-direproduksi — yang persis postur yang dimungkinkan hsh saat ini.
+hsh adalah kerangka hashing kata sandi-dan-rahasia, bukan primitif key-encapsulation atau tanda tangan. Transisi PQC yang didokumentasikan dalam [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd "Transisi ke Standar Kriptografi Pasca-Kuantum") menargetkan pembentukan kunci (ML-KEM, FIPS 203) dan tanda tangan (ML-DSA, FIPS 204; SLH-DSA, FIPS 205). Lapisan hashing yang dicakup hsh sebagian besar ortogonal terhadap migrasi tersebut. Keduanya bertemu di tingkat substrat (keduanya menginginkan rantai pasok kriptografi yang aman-memori, dapat-diaudit, dan dapat-direproduksi) yang persis postur yang dimungkinkan hsh saat ini.
 
 ## Kesimpulan
 
-Hashing kata sandi deploy-and-forget sudah usai. DORA telah memindahkan kepasifan kriptografi dari utang teknis menjadi liabilitas regulasi yang disebut secara eksplisit, dan kurva perangkat keras menjadi semakin curam setiap tahun. Kontribusi hsh bukanlah algoritma yang lebih kuat — Argon2id telah tersedia bertahun-tahun. Kontribusinya adalah mesin operasional untuk bermigrasi ke sana tanpa menjadwalkan downtime, tanpa memaksa reset pengguna, dan tanpa mempercayakan jalur autentikasi bank kepada shim FFI berbasis C.
+Hashing kata sandi deploy-and-forget sudah usai. DORA telah memindahkan kepasifan kriptografi dari utang teknis menjadi liabilitas regulasi yang disebut secara eksplisit, dan kurva perangkat keras menjadi semakin curam setiap tahun. Kontribusi hsh bukanlah algoritma yang lebih kuat: Argon2id telah tersedia bertahun-tahun. Kontribusinya adalah mesin operasional untuk bermigrasi ke sana tanpa menjadwalkan downtime, tanpa memaksa reset pengguna, dan tanpa mempercayakan jalur autentikasi bank kepada shim FFI berbasis C.
 
-[Kode sumber hsh](https://github.com/sebastienrousseau/hsh "hsh — kerangka hashing kata sandi Rust murni, lisensi ganda MIT dan Apache 2.0") tersedia di bawah lisensi ganda MIT dan Apache 2.0.
+[Kode sumber hsh](https://github.com/sebastienrousseau/hsh "hsh: kerangka hashing kata sandi Rust murni, lisensi ganda MIT dan Apache 2.0") tersedia di bawah lisensi ganda MIT dan Apache 2.0.
 
 ## Referensi
 
 Basel Committee on Banking Supervision (2011). *Basel III: A global regulatory framework for more resilient banks and banking systems*. Bank for International Settlements. Tersedia di: [https://www.bis.org/publ/bcbs189.htm](https://www.bis.org/publ/bcbs189.htm "Basel III: Kerangka regulasi global untuk bank dan sistem perbankan yang lebih tangguh")
 
-Biryukov, A., Dinu, D., Khovratovich, D., dan Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Tersedia di: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106 — Fungsi Memory-Hard Argon2 untuk Hashing Kata Sandi")
+Biryukov, A., Dinu, D., Khovratovich, D., dan Josefsson, S. (2021). *RFC 9106: Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications*. Internet Engineering Task Force. Tersedia di: [https://datatracker.ietf.org/doc/html/rfc9106](https://datatracker.ietf.org/doc/html/rfc9106 "RFC 9106: Fungsi Memory-Hard Argon2 untuk Hashing Kata Sandi")
 
-European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Tersedia di: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulasi (EU) 2022/2554 — DORA")
+European Parliament and Council (2022). *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Tersedia di: [https://eur-lex.europa.eu/eli/reg/2022/2554/oj](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "Regulasi (EU) 2022/2554: DORA")
 
 Financial Conduct Authority (2015). *Senior Managers and Certification Regime (SM&CR)*. Tersedia di: [https://www.fca.org.uk/firms/senior-managers-certification-regime](https://www.fca.org.uk/firms/senior-managers-certification-regime "Senior Managers and Certification Regime")
 
-National Institute of Standards and Technology (2024). *Initial Public Draft — Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Tersedia di: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547 — Transisi ke Standar Kriptografi Pasca-Kuantum")
+National Institute of Standards and Technology (2024). *Initial Public Draft: Transition to Post-Quantum Cryptography Standards (NIST IR 8547)*. Tersedia di: [https://csrc.nist.gov/pubs/ir/8547/ipd](https://csrc.nist.gov/pubs/ir/8547/ipd "NIST IR 8547: Transisi ke Standar Kriptografi Pasca-Kuantum")
 
 OWASP Foundation (2024). *Password Storage Cheat Sheet*. Tersedia di: [https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html "OWASP Password Storage Cheat Sheet")
 

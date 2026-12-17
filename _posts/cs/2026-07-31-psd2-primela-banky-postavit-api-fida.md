@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA není PSD2 s více endpointy. Členství v systému, zpoplatněný přístup a širší rozsah mění otevřené finance v trh, kam banky musí vstoupit — a podmínky se píší teď."
+twitter_description: "FiDA není PSD2 s více endpointy. Členství v systému, zpoplatněný přístup a širší rozsah mění otevřené finance v trh, kam banky musí vstoupit: a podmínky se píší teď."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
@@ -85,18 +85,18 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 přiměla banky postavit API. FiDA je nutí vstoupit na trh.
 
-**Podle PSD2 mohla banka splnit povinnost sama.** Postavit endpoint, zveřejnit specifikaci, dosáhnout cílové dostupnosti, hotovo. Návrh Evropské komise o přístupu k finančním datům tuto možnost ruší. Soulad vede přes systém sdílení finančních dat — rámcovou dohodu vyjednanou mezi držiteli dat, uživateli dat a zástupci klientů — a žádná instituce jej nemůže ustavit sama. Technická práce je ta menší polovina. Ta větší je obchodní vyjednávání o rozsahu, standardech, odpovědnosti a ceně, a probíhá právě teď, zatímco většina bank čeká na finální text.
+**Podle PSD2 mohla banka splnit povinnost sama.** Postavit endpoint, zveřejnit specifikaci, dosáhnout cílové dostupnosti, hotovo. Návrh Evropské komise o přístupu k finančním datům tuto možnost ruší. Soulad vede přes systém sdílení finančních dat (rámcovou dohodu vyjednanou mezi držiteli dat, uživateli dat a zástupci klientů) a žádná instituce jej nemůže ustavit sama. Technická práce je ta menší polovina. Ta větší je obchodní vyjednávání o rozsahu, standardech, odpovědnosti a ceně, a probíhá právě teď, zatímco většina bank čeká na finální text.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA není PSD2 s více endpointy. Tři strukturální zlomy mění význam souladu: přístup řídí systém, do kterého musíte vstoupit, nikoli rozhraní, které postavíte sami; držitelé dat mohou požadovat přiměřenou odměnu, takže z přístupu se stává zpoplatněný produkt místo bezplatné povinnosti; a rozsah sahá na hypotéky, spoření, investice, penze a neživotní pojištění — tedy na produkty, na kterých banky skutečně vydělávají. Text je stále v trialogu, ale systémy, které standardy nastaví, se navrhují už teď, a právě tam leží páka.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> FiDA není PSD2 s více endpointy. Tři strukturální zlomy mění význam souladu: přístup řídí systém, do kterého musíte vstoupit, nikoli rozhraní, které postavíte sami; držitelé dat mohou požadovat přiměřenou odměnu, takže z přístupu se stává zpoplatněný produkt místo bezplatné povinnosti; a rozsah sahá na hypotéky, spoření, investice, penze a neživotní pojištění: tedy na produkty, na kterých banky skutečně vydělávají. Text je stále v trialogu, ale systémy, které standardy nastaví, se navrhují už teď, a právě tam leží páka.</p>
 <p class="post-lead-heading"><strong>Hlavní body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Soulad nelze splnit jednostranně.</strong> Systém sdílení finančních dat je vícestranná rámcová dohoda o standardech, požadavcích na rozhraní, rozdělení odpovědnosti a řešení sporů. Cestou k souladu je členství.</li>
   <li><strong>Přístup k datům dostává cenu.</strong> Na rozdíl od bezplatného přístupu k platebním účtům podle PSD2 návrh umožňuje držitelům dat přiměřenou odměnu vázanou na náklady na zpřístupnění dat. To je cenotvorná schopnost, kterou většina bank nemá.</li>
-  <li><strong>Rozsah sahá na ziskové produkty.</strong> Hypotéky, úvěry, spoření, investice, kryptoaktiva, penze a neživotní pojištění — nejen běžný účet.</li>
-  <li><strong>Text není konečný, a právě o to jde.</strong> FiDA byla na začátku roku 2025 téměř vyřazena a přežila. Zůstává v trialogu a pravidla systémů se souběžně píší — a píše je ten, kdo se dostaví.</li>
+  <li><strong>Rozsah sahá na ziskové produkty.</strong> Hypotéky, úvěry, spoření, investice, kryptoaktiva, penze a neživotní pojištění: nejen běžný účet.</li>
+  <li><strong>Text není konečný, a právě o to jde.</strong> FiDA byla na začátku roku 2025 téměř vyřazena a přežila. Zůstává v trialogu a pravidla systémů se souběžně píší: a píše je ten, kdo se dostaví.</li>
 </ul>
 <p class="post-lead-related"><strong>Související čtení:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Britský plán rozvoje plateb v roce 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 po migraci: jak z platebních dat udělat bankovní produkty</a>.</p>
 </aside>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Každá strategie postavená na FiDA musí začít poctivým popisem toho, kde se spis skutečně nachází.
 
-Komise jej navrhla v **červnu 2023** společně s platebním balíčkem, který nese PSD3 a nařízení o platebních službách. Na začátku roku 2025 uniklý návrh pracovního programu Komise naznačil, že by FiDA mohla být stažena — tehdy to bylo popisováno jako reakce na obavy ze zátěže pro finanční instituce v EU. Finální pracovní program jej ponechal mezi projednávanými návrhy a jednání pokračovalo. Prošel trialogem a instituce směřují k politické dohodě, přičemž povinnosti mají nabíhat postupně po přijetí, jak budou systémy vznikat.
+Komise jej navrhla v **červnu 2023** společně s platebním balíčkem, který nese PSD3 a nařízení o platebních službách. Na začátku roku 2025 uniklý návrh pracovního programu Komise naznačil, že by FiDA mohla být stažena: tehdy to bylo popisováno jako reakce na obavy ze zátěže pro finanční instituce v EU. Finální pracovní program jej ponechal mezi projednávanými návrhy a jednání pokračovalo. Prošel trialogem a instituce směřují k politické dohodě, přičemž povinnosti mají nabíhat postupně po přijetí, jak budou systémy vznikat.
 
 Z této historie plynou dvě věci a táhnou opačným směrem.
 
 Návrh je **politicky přežitelný, ale ne politicky bezpečný**, takže program, který předpokládá, že současný text vyjde beze změn, je vystaven riziku. Rozsah, načasování a mechanismus odměny jsou přesně ta ustanovení, která se v trialogu hýbou.
 
-Zároveň nejpravděpodobněji přežijí **strukturální** části — správa založená na systémech, panely správy souhlasů, odměna v principu — protože tvoří architekturu návrhu, nikoli jeho parametry. Právě ty mají také nejdelší dobu realizace.
+Zároveň nejpravděpodobněji přežijí **strukturální** části (správa založená na systémech, panely správy souhlasů, odměna v principu) protože tvoří architekturu návrhu, nikoli jeho parametry. Právě ty mají také nejdelší dobu realizace.
 
 Správný postoj tedy není ani „počkat na finální text", ani „stavět podle současného návrhu". Je jím vybudovat schopnosti, které vyžaduje každá pravděpodobná verze, a být tam, kde se rozhoduje o parametrech.
 
@@ -154,7 +154,7 @@ Tohle je jednoznačně nejhůř obsazená část průměrného programu FiDA. In
 
 PSD2 uložila bankám poskytovat přístup k platebním účtům zdarma. Návrh FiDA zaujímá jiný postoj: držitelé dat mohou od uživatelů dat požadovat **přiměřenou odměnu** navázanou na náklady na zpřístupnění dat, podle metodiky, která je objektivní, transparentní a nediskriminační.
 
-Tato jediná změna převádí povinnost v cosi bližší regulované produktové řadě — a vyžaduje schopnost, kterou většina bank nikdy nepotřebovala.
+Tato jediná změna převádí povinnost v cosi bližší regulované produktové řadě: a vyžaduje schopnost, kterou většina bank nikdy nepotřebovala.
 
 ### Tabulka 2: Na co musí obhajitelná pozice k odměně odpovědět
 
@@ -179,16 +179,16 @@ Nejdelší dobu realizace nesou tři schopnosti a žádná z nich nezávisí na 
 
 **Normalizace produktových dat.** Systém definuje společné formáty. Ať dopadnou jakkoli, práce s mapováním legacy produktových dat na *jakýkoli* externí standard je tatáž práce a je největší položkou v plánu.
 
-**Stav souhlasů jako infrastruktura.** Panel je pohled. Pod ním musí ležet trvalý auditovatelný záznam o tom, jaký souhlas byl udělen, kým, nad jakými daty, na jak dlouho a kdy byl odvolán — dotazovatelný v reálném čase každým systémem, který obsluhuje požadavek. Instituce, které postaví panel dřív než evidenci souhlasů, staví to, co budou muset stavět znovu.
+**Stav souhlasů jako infrastruktura.** Panel je pohled. Pod ním musí ležet trvalý auditovatelný záznam o tom, jaký souhlas byl udělen, kým, nad jakými daty, na jak dlouho a kdy byl odvolán: dotazovatelný v reálném čase každým systémem, který obsluhuje požadavek. Instituce, které postaví panel dřív než evidenci souhlasů, staví to, co budou muset stavět znovu.
 
 ## Provozní playbook
 
-1. **Posaďte někoho k jednání o systému.** Ne architekta — obchodního vyjednavače s mandátem k odpovědnosti a cenotvorbě. To je dostupný krok s největší pákou a zároveň ten nejčastěji odkládaný.
+1. **Posaďte někoho k jednání o systému.** Ne architekta: obchodního vyjednavače s mandátem k odpovědnosti a cenotvorbě. To je dostupný krok s největší pákou a zároveň ten nejčastěji odkládaný.
 2. **Vyčíslete náklady na poskytování dat už teď.** Postavte alokační model, dokud je to interní otázka. Metodika odměny vymyšlená pod tlakem vyjednávání pod drobnohledem neobstojí.
 3. **Začněte se sjednocením identity dřív, než se ustálí rozsah.** Každá verze FiDA vyžaduje vědět, že váš klient je jeden klient. Na tom trialog nic nezmění.
 4. **Stavte evidenci souhlasů, ne panel.** Viditelný artefakt je týden práce na frontendu. Záznam pod ním je ta část, které se doběh táhne dva roky.
 5. **Zinventarizujte sila poctivě.** Určete, které produkty v rozsahu dnes vůbec nedokážou vydat strukturovaná aktuální data. Ten seznam je skutečný plán programu.
-6. **Sledujte rozsah, ne titulky.** Parametry, které se v trialogu nejspíš pohnou — které produkty, která data, jaké načasování — jsou přesně ty, jež by váš plán měl vstřebat bez přepracování návrhu.
+6. **Sledujte rozsah, ne titulky.** Parametry, které se v trialogu nejspíš pohnou (které produkty, která data, jaké načasování) jsou přesně ty, jež by váš plán měl vstřebat bez přepracování návrhu.
 
 PSD2 naučila banky brát otevřená data jako náklad souladu, který se má minimalizovat. Tady je ten instinkt špatným výchozím bodem. Když je přístup zpoplatněný, jeho rozsah se vyjednává a týká se produktů, na kterých banka skutečně vydělává, budou instituce, které to berou jako trh, určovat podmínky těm, které to berou jako zátěž.
 
@@ -207,7 +207,7 @@ Rámcová dohoda mezi držiteli dat, uživateli dat a zástupci klientů či spo
 Části, které potřebuje každá verze: sjednocení identity klienta napříč produktovými sily, normalizaci legacy produktových dat směrem k externímu standardu a trvalou evidenci souhlasů pod panelem. Žádná z nich nezávisí na tom, jak dopadne rozsah nebo načasování, a všechny tři mají dlouhou dobu realizace.
 
 **Máme se FiDA bránit, nebo ji přijmout?**  
-Bránit se návrhu, který už jeden pokus o stažení přežil, je špatné využití zbývajícího okna. Produktivnější otázka zní, zda je vaše instituce v segmentech, na kterých vám záleží, čistým držitelem dat, nebo čistým uživatelem dat — to totiž určuje, zda chcete metodiku odměny nastavenou vysoko, nebo nízko, a tenhle spor se rozhoduje v systému, ne v Bruselu.
+Bránit se návrhu, který už jeden pokus o stažení přežil, je špatné využití zbývajícího okna. Produktivnější otázka zní, zda je vaše instituce v segmentech, na kterých vám záleží, čistým držitelem dat, nebo čistým uživatelem dat: to totiž určuje, zda chcete metodiku odměny nastavenou vysoko, nebo nízko, a tenhle spor se rozhoduje v systému, ne v Bruselu.
 
 ## Reference
 

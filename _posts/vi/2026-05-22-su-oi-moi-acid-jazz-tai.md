@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "acid jazz Anh 2026, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott's, Bangs and Talbot, Chris Bangs, Mick Talbot, Smokin Aces, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, phục hưng jazz Anh, jazz funk, soul jazz, concert jazz London"
 language: "vi"
-excerpt: "Làn sóng phục hưng acid jazz tại Anh năm 2026 không phải là hoài niệm — đây là một hệ sinh thái sống động, nơi Acid Jazz Records, các nghệ sĩ thế hệ đầu, lễ hội jazz-funk và những nhạc sĩ groove trẻ tuổi cùng hoạt động song song."
+excerpt: "Làn sóng phục hưng acid jazz tại Anh năm 2026 không phải là hoài niệm: đây là một hệ sinh thái sống động, nơi Acid Jazz Records, các nghệ sĩ thế hệ đầu, lễ hội jazz-funk và những nhạc sĩ groove trẻ tuổi cùng hoạt động song song."
 last_reviewed: "2026-05-22"
 layout: "report"
 locale: "vi_VN"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artist
 category: "Music"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Sự đổi mới acid jazz Anh năm 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival và jazz Anh theo hướng groove."
+item_description: "Sự đổi mới acid jazz Anh năm 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival và jazz Anh theo hướng groove."
 item_guid: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-22-uk-acid-jazz-renewal-artists-concerts-albums-2026/rss.xml"
 item_pub_date: "Fri, 22 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Sự đổi mới acid jazz Anh năm 2026 — Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival và jazz Anh theo hướng groove."
+twitter_description: "Sự đổi mới acid jazz Anh năm 2026: Acid Jazz Records, Bangs & Talbot, Brand New Heavies, Galliano, James Taylor Quartet, Mostly Jazz Funk & Soul Festival và jazz Anh theo hướng groove."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo của Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Tóm tắt bài viết">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Làn sóng phục hưng acid jazz tại Anh năm 2026 không phải là hoài niệm — đây là một hệ sinh thái sống động, nơi Acid Jazz Records, các nghệ sĩ thế hệ đầu, lễ hội jazz-funk và những nhạc sĩ groove trẻ tuổi cùng hoạt động song song.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Làn sóng phục hưng acid jazz tại Anh năm 2026 không phải là hoài niệm: đây là một hệ sinh thái sống động, nơi Acid Jazz Records, các nghệ sĩ thế hệ đầu, lễ hội jazz-funk và những nhạc sĩ groove trẻ tuổi cùng hoạt động song song.</p>
 <p class="post-lead-heading"><strong>Những điểm cốt lõi</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Hãng đĩa.</strong> Tuyển tập Bandcamp năm 2026 của Acid Jazz Records bao gồm Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine và Mama Terra.</li>
@@ -107,7 +107,7 @@ Sự đổi mới acid jazz tại Anh năm 2026 không phải là mảnh ghép h
 > **Tóm Tắt / Những Điểm Cốt Lõi**
 >
 > - **Acid Jazz Records vẫn là điểm neo văn hóa tích cực.** Tuyển tập năm 2026 bao gồm Matt Berry, Kevin Fingier, The Brand New Heavies, Billy Valentine và Mama Terra ([Acid Jazz Records / Bandcamp](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired... Bộ Sưu Tập Mới Từ Acid Jazz")).
-> - **Bangs & Talbot đưa ngôn ngữ gốc của hãng trở lại văn hóa phát hành.** Presto Music liệt kê *Smokin' Aces* của Bangs & Talbot là bản phát hành Acid Jazz ngày 23 tháng 1 năm 2026, tái hợp tiên phong acid jazz Chris Bangs và tay keyboard Mick Talbot qua groove, funk, soul và âm thanh fusion toàn cầu ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra — 2 Tháng 1 Năm 2026")).
+> - **Bangs & Talbot đưa ngôn ngữ gốc của hãng trở lại văn hóa phát hành.** Presto Music liệt kê *Smokin' Aces* của Bangs & Talbot là bản phát hành Acid Jazz ngày 23 tháng 1 năm 2026, tái hợp tiên phong acid jazz Chris Bangs và tay keyboard Mick Talbot qua groove, funk, soul và âm thanh fusion toàn cầu ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra: 2 Tháng 1 Năm 2026")).
 > - **The Brand New Heavies và Galliano đã trở lại trước khán giả Anh.** The Glasshouse thông báo The Brand New Heavies cùng khách mời đặc biệt Galliano tại Sage One ngày 18 tháng 3 năm 2026 ([The Glasshouse](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies tại The Glasshouse")).
 > - **The James Taylor Quartet vẫn là điểm tham chiếu biểu diễn được vận hành bởi Hammond.** Songkick liệt kê JTQ tại Ronnie Scott's ngày 30 tháng 5 năm 2026 và mô tả ban nhạc là trung tâm của funky acid jazz cùng sự phục hưng của đàn organ Hammond B3 ([Songkick](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "The James Taylor Quartet tại Ronnie Scott's")).
 > - **Lập trình lễ hội đang giữ jazz-funk và soul trong không gian công cộng.** Mostly Jazz Funk & Soul Festival diễn ra 10–12 tháng 7 năm 2026 tại Moseley Park với các nghệ sĩ gồm Soul II Soul, Cymande, Jordan Rakei, Jalen Ngonda, Thee Sacred Souls và Sampa The Great ([Mostly Jazz Funk & Soul Festival](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival 2026")).
@@ -131,7 +131,7 @@ Vai trò của hãng không chỉ đơn thuần là lưu trữ. Nó tạo ra s�
 
 ### 2. Bangs & Talbot Trình Bày Luận Điểm Phòng Thu
 
-Presto Music nhấn mạnh *Smokin' Aces* của Bangs & Talbot là bản phát hành Acid Jazz ngày 23 tháng 1 năm 2026, mô tả đây là sự tái hợp của Chris Bangs và Mick Talbot qua những gam màu groove, funk, soul và fusion từ châu Âu, châu Phi, châu Á và châu Mỹ ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra — 2 Tháng 1 Năm 2026")).
+Presto Music nhấn mạnh *Smokin' Aces* của Bangs & Talbot là bản phát hành Acid Jazz ngày 23 tháng 1 năm 2026, mô tả đây là sự tái hợp của Chris Bangs và Mick Talbot qua những gam màu groove, funk, soul và fusion từ châu Âu, châu Phi, châu Á và châu Mỹ ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra: 2 Tháng 1 Năm 2026")).
 
 Điều này có ý nghĩa bởi sự đổi mới acid jazz cần những tác phẩm phòng thu mới, không chỉ là những chuyến lưu diễn kỷ niệm. Một bản phát hành như *Smokin' Aces* nói với khán giả rằng âm thanh này vẫn có thể được sáng tác, phối khí, thu âm và tuyển chọn ngay lúc này.
 
@@ -163,7 +163,7 @@ Ngôn ngữ đàn organ Hammond của JTQ vẫn là một trong những âm than
 
 ### Bangs & Talbot
 
-Chris Bangs và Mick Talbot mang trong họ dòng huyết thống sâu xa. *Smokin' Aces* quan trọng vì nó định hình acid jazz như một ngôn ngữ sáng tác và sản xuất vẫn có khả năng hấp thụ những ảnh hưởng quốc tế ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra — 2 Tháng 1 Năm 2026")).
+Chris Bangs và Mick Talbot mang trong họ dòng huyết thống sâu xa. *Smokin' Aces* quan trọng vì nó định hình acid jazz như một ngôn ngữ sáng tác và sản xuất vẫn có khả năng hấp thụ những ảnh hưởng quốc tế ([Presto Music](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra: 2 Tháng 1 Năm 2026")).
 
 ### Mama Terra Và Quỹ Đạo Hãng Mới Hơn
 
@@ -224,7 +224,7 @@ The Brand New Heavies với Galliano tại The Glasshouse và The James Taylor Q
 ## Tài Liệu Tham Khảo
 
 - Acid Jazz Records, (2026). [Totally Wired... A New Collection From Acid Jazz ⧉](https://acidjazz.bandcamp.com/album/totally-wired-a-new-collection-from-acid-jazz "Totally Wired").
-- Presto Music, (2026). [Các Bản Phát Hành Jazz Sắp Ra — 2 Tháng 1 Năm 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra").
+- Presto Music, (2026). [Các Bản Phát Hành Jazz Sắp Ra: 2 Tháng 1 Năm 2026 ⧉](https://www.prestomusic.com/jazz/articles/6907--new-release-roundup-upcoming-jazz-releases-2nd-january-2026 "Các Bản Phát Hành Jazz Sắp Ra").
 - The Glasshouse, (2026). [The Brand New Heavies ⧉](https://theglasshouseicm.org/whats-on/the-brand-new-heavies-2026/ "The Brand New Heavies").
 - Songkick, (2026). [The James Taylor Quartet tại Ronnie Scott's Jazz Club ⧉](https://www.songkick.com/concerts/43032586-james-taylor-quartet-at-ronnie-scotts-jazz-club "JTQ tại Ronnie Scott's").
 - Mostly Jazz Funk & Soul Festival, (2026). [Mostly Jazz Funk & Soul Festival 2026 ⧉](https://mostlyjazz.co.uk "Mostly Jazz Funk & Soul Festival").

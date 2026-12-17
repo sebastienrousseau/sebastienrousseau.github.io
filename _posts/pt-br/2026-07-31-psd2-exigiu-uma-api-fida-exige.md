@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "O FiDA não é a PSD2 com mais endpoints. Adesão a esquemas, acesso precificado e escopo maior fazem do open finance um mercado obrigatório — e os termos estão sendo escritos agora."
+twitter_description: "O FiDA não é a PSD2 com mais endpoints. Adesão a esquemas, acesso precificado e escopo maior fazem do open finance um mercado obrigatório: e os termos estão sendo escritos agora."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logotipo de Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # A PSD2 exigiu uma API. O FiDA exige entrar num mercado.
 
-**Sob a PSD2, um banco podia cumprir a norma sozinho.** Construir o endpoint, publicar a especificação, atingir a meta de disponibilidade, pronto. A proposta de Acesso a Dados Financeiros da Comissão Europeia elimina essa opção. A conformidade passa por um Esquema de Compartilhamento de Dados Financeiros — um acordo-quadro negociado entre detentores dos dados, usuários de dados e representantes dos clientes — e nenhuma instituição consegue constituir um esquema sozinha. O trabalho técnico é a metade menor. A metade maior é uma negociação comercial sobre escopo, padrões, responsabilidade e preço, e ela está acontecendo agora, enquanto a maioria dos bancos espera o texto final.
+**Sob a PSD2, um banco podia cumprir a norma sozinho.** Construir o endpoint, publicar a especificação, atingir a meta de disponibilidade, pronto. A proposta de Acesso a Dados Financeiros da Comissão Europeia elimina essa opção. A conformidade passa por um Esquema de Compartilhamento de Dados Financeiros (um acordo-quadro negociado entre detentores dos dados, usuários de dados e representantes dos clientes) e nenhuma instituição consegue constituir um esquema sozinha. O trabalho técnico é a metade menor. A metade maior é uma negociação comercial sobre escopo, padrões, responsabilidade e preço, e ela está acontecendo agora, enquanto a maioria dos bancos espera o texto final.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Resumo do artigo">
-<p class="post-lead-tldr"><strong>Resumo.</strong> O FiDA não é a PSD2 com mais endpoints. Três rupturas estruturais mudam o significado de conformidade: o acesso é governado por um esquema ao qual você precisa aderir, e não por uma interface que você constrói sozinho; os detentores dos dados podem pleitear remuneração razoável, de modo que o acesso vira um produto precificado e não um dever gratuito; e o escopo alcança crédito imobiliário, poupança, investimentos, previdência e seguros não vida — os produtos com os quais os bancos realmente ganham dinheiro. O texto ainda está em trílogo, mas os esquemas que definirão os padrões estão sendo desenhados agora, e é aí que está a alavancagem.</p>
+<p class="post-lead-tldr"><strong>Resumo.</strong> O FiDA não é a PSD2 com mais endpoints. Três rupturas estruturais mudam o significado de conformidade: o acesso é governado por um esquema ao qual você precisa aderir, e não por uma interface que você constrói sozinho; os detentores dos dados podem pleitear remuneração razoável, de modo que o acesso vira um produto precificado e não um dever gratuito; e o escopo alcança crédito imobiliário, poupança, investimentos, previdência e seguros não vida: os produtos com os quais os bancos realmente ganham dinheiro. O texto ainda está em trílogo, mas os esquemas que definirão os padrões estão sendo desenhados agora, e é aí que está a alavancagem.</p>
 <p class="post-lead-heading"><strong>Pontos principais</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Não dá para cumprir a norma unilateralmente.</strong> Um Esquema de Compartilhamento de Dados Financeiros é um acordo-quadro multilateral que cobre padrões, requisitos de interface, alocação de responsabilidade e resolução de disputas. A adesão é a rota de conformidade.</li>
   <li><strong>O acesso a dados passa a ter preço.</strong> Diferentemente do acesso gratuito a contas de pagamento da PSD2, a proposta permite aos detentores dos dados uma remuneração razoável vinculada ao custo de disponibilizar os dados. Essa é uma capacidade de precificação que a maioria dos bancos não tem.</li>
-  <li><strong>O escopo alcança os produtos rentáveis.</strong> Crédito imobiliário, empréstimos, poupança, investimentos, criptoativos, previdência e seguros não vida — não apenas a conta corrente.</li>
+  <li><strong>O escopo alcança os produtos rentáveis.</strong> Crédito imobiliário, empréstimos, poupança, investimentos, criptoativos, previdência e seguros não vida: não apenas a conta corrente.</li>
   <li><strong>O texto não é final, e é justamente esse o ponto.</strong> O FiDA quase foi retirado no início de 2025 e sobreviveu. Segue em trílogo, e os regulamentos dos esquemas estão sendo redigidos em paralelo por quem aparecer.</li>
 </ul>
 <p class="post-lead-related"><strong>Leitura relacionada:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">O plano de pagamentos do Reino Unido em 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 depois da migração: transformar dados de pagamento em produtos bancários</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Qualquer estratégia construída sobre o FiDA precisa começar com uma declaração honesta sobre onde o processo de fato está.
 
-A Comissão o propôs em **junho de 2023**, ao lado do pacote de pagamentos que traz a PSD3 e o Regulamento de Serviços de Pagamento. No início de 2025, um rascunho vazado do programa de trabalho da Comissão sugeriu que o FiDA poderia ser retirado — reportado na época como resposta a preocupações com a carga imposta às instituições financeiras da UE. O programa de trabalho final o manteve entre as propostas pendentes, e a negociação continuou. Passou pelo trílogo e as instituições trabalham rumo a um acordo político, com obrigações que devem entrar em vigor de forma faseada após a adoção, à medida que os esquemas forem constituídos.
+A Comissão o propôs em **junho de 2023**, ao lado do pacote de pagamentos que traz a PSD3 e o Regulamento de Serviços de Pagamento. No início de 2025, um rascunho vazado do programa de trabalho da Comissão sugeriu que o FiDA poderia ser retirado: reportado na época como resposta a preocupações com a carga imposta às instituições financeiras da UE. O programa de trabalho final o manteve entre as propostas pendentes, e a negociação continuou. Passou pelo trílogo e as instituições trabalham rumo a um acordo político, com obrigações que devem entrar em vigor de forma faseada após a adoção, à medida que os esquemas forem constituídos.
 
 Duas coisas decorrem dessa história, e elas puxam em direções opostas.
 
 A proposta é **politicamente sobrevivente, mas não politicamente segura**, então um programa que assume que o texto atual sairá inalterado está exposto. Escopo, prazos e o mecanismo de remuneração são precisamente as disposições que se mexem em trílogo.
 
-Ao mesmo tempo, as partes com maior probabilidade de sobreviver são as **estruturais** — governança baseada em esquemas, painéis de permissões, remuneração em princípio — porque são a arquitetura da proposta, e não seus parâmetros. Essas também são as partes com o maior prazo de construção.
+Ao mesmo tempo, as partes com maior probabilidade de sobreviver são as **estruturais** (governança baseada em esquemas, painéis de permissões, remuneração em princípio) porque são a arquitetura da proposta, e não seus parâmetros. Essas também são as partes com o maior prazo de construção.
 
 A postura correta, portanto, não é nem "esperar o texto final" nem "construir para o rascunho atual". É construir as capacidades que toda versão plausível exige e estar presente onde os parâmetros são decididos.
 
@@ -154,7 +154,7 @@ Essa é a parte mais mal dimensionada do programa FiDA médio. As instituições
 
 A PSD2 obrigou os bancos a dar de graça o acesso a contas de pagamento. A proposta do FiDA assume outra posição: os detentores dos dados podem pleitear **remuneração razoável** dos usuários de dados, atrelada ao custo de disponibilizar os dados, segundo uma metodologia objetiva, transparente e não discriminatória.
 
-Essa única mudança converte uma obrigação em algo mais próximo de uma linha de produto regulada — e exige uma capacidade de que a maioria dos bancos nunca precisou.
+Essa única mudança converte uma obrigação em algo mais próximo de uma linha de produto regulada: e exige uma capacidade de que a maioria dos bancos nunca precisou.
 
 ### Tabela 2: o que uma posição defensável de remuneração precisa responder
 
@@ -179,16 +179,16 @@ Três capacidades carregam o prazo de construção, e nenhuma delas depende do t
 
 **Normalização dos dados de produto.** Um esquema definirá formatos comuns. Quaisquer que sejam, o trabalho de mapear dados legados de produto para *qualquer* padrão externo é o mesmo trabalho, e é o maior item do plano.
 
-**Estado de permissão como infraestrutura.** Um painel é uma visão. Abaixo dele precisa existir um registro durável e auditável de qual permissão foi concedida, por quem, sobre quais dados, por quanto tempo e quando foi revogada — consultável em tempo real por todo sistema que atende uma solicitação. Instituições que constroem o painel antes do livro-razão de permissões constroem aquilo que terão de reconstruir.
+**Estado de permissão como infraestrutura.** Um painel é uma visão. Abaixo dele precisa existir um registro durável e auditável de qual permissão foi concedida, por quem, sobre quais dados, por quanto tempo e quando foi revogada: consultável em tempo real por todo sistema que atende uma solicitação. Instituições que constroem o painel antes do livro-razão de permissões constroem aquilo que terão de reconstruir.
 
 ## O manual de execução
 
-1. **Coloque alguém na conversa do esquema.** Não um arquiteto — um negociador comercial com mandato sobre responsabilidade e preço. Essa é a ação de maior alavancagem disponível e a mais frequentemente adiada.
+1. **Coloque alguém na conversa do esquema.** Não um arquiteto: um negociador comercial com mandato sobre responsabilidade e preço. Essa é a ação de maior alavancagem disponível e a mais frequentemente adiada.
 2. **Custeie a provisão de dados agora.** Construa o modelo de atribuição enquanto a questão é interna. Uma metodologia de remuneração inventada sob pressão de negociação não resistirá ao escrutínio.
 3. **Comece a resolução de identidade antes de o escopo ser definido.** Toda versão do FiDA exige saber que o seu cliente é um cliente só. Nada disso muda no trílogo.
 4. **Construa o livro-razão de permissões, não o painel.** O artefato visível é uma semana de front-end. O registro por baixo dele é a parte com cauda de dois anos.
 5. **Faça o inventário honesto dos silos.** Identifique quais produtos no escopo hoje não conseguem produzir dados estruturados e atuais. Essa lista é o verdadeiro plano do programa.
-6. **Acompanhe o escopo, não as manchetes.** Os parâmetros com maior chance de se mover no trílogo — quais produtos, quais dados, que prazos — são exatamente os que o seu plano deve absorver sem redesenho.
+6. **Acompanhe o escopo, não as manchetes.** Os parâmetros com maior chance de se mover no trílogo (quais produtos, quais dados, que prazos) são exatamente os que o seu plano deve absorver sem redesenho.
 
 A PSD2 ensinou os bancos a tratar dados abertos como um custo de conformidade a minimizar. Esse instinto é o ponto de partida errado aqui. Quando o acesso é precificado, delimitado por negociação e cobre os produtos com os quais o banco de fato ganha dinheiro, as instituições que o tratarem como mercado ditarão os termos para as que o tratarem como fardo.
 
@@ -207,7 +207,7 @@ Um acordo-quadro entre detentores dos dados, usuários de dados e representantes
 As partes de que toda versão precisa: resolução de identidade do cliente entre silos de produto, normalização de dados legados de produto rumo a um padrão externo e um livro-razão durável de permissões por baixo do painel. Nenhuma delas depende de como escopo ou prazos se acomodarem, e todas as três têm prazos longos.
 
 **Devemos resistir ao FiDA ou abraçá-lo?**  
-Resistir a uma proposta que já sobreviveu a uma tentativa de retirada é mau uso da janela restante. A pergunta mais produtiva é se a sua instituição é detentora líquida ou usuária líquida de dados nos segmentos que lhe interessam — porque isso determina se você quer a metodologia de remuneração alta ou baixa, e essa discussão se resolve no esquema, não em Bruxelas.
+Resistir a uma proposta que já sobreviveu a uma tentativa de retirada é mau uso da janela restante. A pergunta mais produtiva é se a sua instituição é detentora líquida ou usuária líquida de dados nos segmentos que lhe interessam: porque isso determina se você quer a metodologia de remuneração alta ou baixa, e essa discussão se resolve no esquema, não em Bruxelas.
 
 ## Referências
 

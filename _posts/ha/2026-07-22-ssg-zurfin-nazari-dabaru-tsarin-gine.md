@@ -262,12 +262,12 @@ Cika `DepGraph` da haɗa `--incremental` flag. Incremental rebuilds shi ne gibin
 
 ## Nassoshi
 
-- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — streaming HTML rewriter") ⧉. [streaming, zero-copy HTML rewriter da aka gabatar don maye gurbin sarrafa string mara ƙarfi a mataki na 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — WCAG 2.2 Recommendation") ⧉. [Ma'aunin nasara na Level AA da accessibility gate na lokacin compile ke tilastawa.]
-- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Digital Operational Resilience Act") ⧉. [Labaran sarrafa haɗarin ICT da juriya da matsayin tsaro ke da alaƙa da su.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — v1.0 specification") ⧉. [Tsarin build-provenance da aka nufa don Level 3 attestation da za a iya tabbatarwa a 1.0.]
-- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja — minimal Jinja2 engine for Rust") ⧉. [Injin mai ƙarancin dependency da ya maye gurbin Tera kuma ya rage transitive tree.]
-- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — SBOM specification v1.5") ⧉. [Tsarin SBOM da ake fitarwa a kowane build don binciken supply-chain.]
-- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — European Accessibility Act") ⧉. [Wajibcin accessibility da WCAG gate na lokacin build aka ƙera don cikawa.]
+- [Cloudflare, *lol-html: Low-Output-Latency streaming HTML rewriter*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: streaming HTML rewriter") ⧉. [streaming, zero-copy HTML rewriter da aka gabatar don maye gurbin sarrafa string mara ƙarfi a mataki na 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: WCAG 2.2 Recommendation") ⧉. [Ma'aunin nasara na Level AA da accessibility gate na lokacin compile ke tilastawa.]
+- [European Union, *Regulation (EU) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Digital Operational Resilience Act") ⧉. [Labaran sarrafa haɗarin ICT da juriya da matsayin tsaro ke da alaƙa da su.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: v1.0 specification") ⧉. [Tsarin build-provenance da aka nufa don Level 3 attestation da za a iya tabbatarwa a 1.0.]
+- [Armin Ronacher, *MiniJinja template engine*](https://github.com/mitsuhiko/minijinja "MiniJinja: minimal Jinja2 engine for Rust") ⧉. [Injin mai ƙarancin dependency da ya maye gurbin Tera kuma ya rage transitive tree.]
+- [CycloneDX, *Software Bill of Materials specification v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: SBOM specification v1.5") ⧉. [Tsarin SBOM da ake fitarwa a kowane build don binciken supply-chain.]
+- [European Union, *Directive (EU) 2019/882 (European Accessibility Act)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: European Accessibility Act") ⧉. [Wajibcin accessibility da WCAG gate na lokacin build aka ƙera don cikawa.]
 
 *An sake dubawa a watan Yuli 2026. Nazarin asali ya dogara ne bisa dubawar codebase na `static-site-generator` a v0.0.41; an ambaci nassoshi, ba a sake buga su ba. Lambobin siga da matsayin fasaloli suna canzawa da sauri, tabbatar da su da repository kafin sake bugawa. An ba da lasisi a ƙarƙashin CC-BY-4.0.*

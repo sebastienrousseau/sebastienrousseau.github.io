@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Абстрактна ґратка розподіленого реєстру, що кристалізується в сертифікований аудиторський хребет — ілюструє перехід від ретроспективних аудитів на основі суб'єкта до безперервного, криптографічно перевірюваного забезпечення блокчейну для оптового банківництва"
+banner_alt: "Абстрактна ґратка розподіленого реєстру, що кристалізується в сертифікований аудиторський хребет: ілюструє перехід від ретроспективних аудитів на основі суб'єкта до безперервного, криптографічно перевірюваного забезпечення блокчейну для оптового банківництва"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Від доказу до істини: сертифіковані блокчейни та банківська довіра"
 short_name: "sebastienrousseau"
-subtitle: "Чому сертифіковане забезпечення реєстру — а не сама лише незмінність — визначить інституційну довіру у 2026 році: оцінювання врядування, цілісності консенсусу, криптографії, смарт-контрактів і спостережуваності за DORA, ISO/IEC TC 307 та PFMI CPMI-IOSCO."
+subtitle: "Чому сертифіковане забезпечення реєстру, а не сама лише незмінність, визначить інституційну довіру у 2026 році: оцінювання врядування, цілісності консенсусу, криптографії, смарт-контрактів і спостережуваності за DORA, ISO/IEC TC 307 та PFMI CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Від доказу до істини: чому сертифіковані блокчейни визначать наступну еру банківської довіри"
@@ -131,7 +131,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 * **Настанови (рамка)**: окреслюють найкращі практики, референсні цілі та архітектурні орієнтири (напр. ISO/IEC TC 307, рамки NIST).  
 * **Забезпечення (доказ)**: надає незалежні, безперервні та перевірювані третьою стороною докази того, що рамку впроваджено і вона працює за призначенням (напр. сертифікація ISO 27001, аудити SOC 2, регуляторні перевірки).
 
-Покладатися на несертифікований консенсус реєстру, водночас сертифікуючи хмарну інфраструктуру, — це критична регуляторна прогалина. «Незмінний» блокчейн не обов'язково є «інституційно довіреним». Незмінність гарантує лише те, що введені дані залишаються незміненими; вона не перевіряє, чи вузли-валідатори безпечні, чи протокол консенсусу стійкий до змови, чи логіка смарт-контрактів математично коректна, чи управління криптографічними ключами відповідає постквантовим мандатам.
+Покладатися на несертифікований консенсус реєстру, водночас сертифікуючи хмарну інфраструктуру, це критична регуляторна прогалина. «Незмінний» блокчейн не обов'язково є «інституційно довіреним». Незмінність гарантує лише те, що введені дані залишаються незміненими; вона не перевіряє, чи вузли-валідатори безпечні, чи протокол консенсусу стійкий до змови, чи логіка смарт-контрактів математично коректна, чи управління криптографічними ключами відповідає постквантовим мандатам.
 
 Щоб закрити цей розрив, Індекс сертифікованих блокчейнів 2026 формалізує ці вимоги у вимірювану модель зрілості спроможностей (CMM), зіставлену з глобальними банківськими регуляціями.
 
@@ -156,7 +156,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 | **Прогрес ISO/IEC TC 307** | Перехід від технічних звітів ISO/TR до формальних схем сертифікації | Встановлює першу нормалізовану рамку для сертифікації двигунів розподіленого реєстру | **ISO/IEC JTC 1 / SC 44** (Технології розподіленого реєстру) |
 | **Прототипна фаза Проєкту Agorá** | Понад 40 комерційних банків-учасників; тестування єдиного реєстру токенізованих депозитів | Переміщує транскордонний кліринг від обміну повідомленнями (SWIFT) до атомарного токенізованого розрахунку | **Інноваційний хаб Банку міжнародних розрахунків (BIS)** |
 | **Аудит третьої сторони DORA стаття 30** | 100 % постачальників вузлів та хостів інфраструктури аудитовано за критеріями безпеки | Усуває «тіньові вузли-валідатори»; вимагає повної прозорості ланцюга постачання | **Європейські наглядові органи (ESA)** |
-| **ISO/IEC 42001 (врядування ШІ)** | Логи моделей та навчання ШІ зроблено криптографічно незмінними в мережі | Використовує блокчейн як незмінний доказовий реєстр («аудиторський хребет») для машинного навчання | **ISO/IEC 42001:2023** (Інформаційні технології — Штучний інтелект) |
+| **ISO/IEC 42001 (врядування ШІ)** | Логи моделей та навчання ШІ зроблено криптографічно незмінними в мережі | Використовує блокчейн як незмінний доказовий реєстр («аудиторський хребет») для машинного навчання | **ISO/IEC 42001:2023** (Інформаційні технології, Штучний інтелект) |
 | **Достатність капіталу Basel III** | Зменшення буферів капіталу під операційний ризик на основі задокументованого зниження складності | Нормалізовані рамки операційного ризику безпосередньо зараховують перевірену стійкість реєстру | **Базельський комітет з банківського нагляду (BCBS)** |
 
 ## 05. «Аудиторський хребет» ШІ: ймовірнісний інтелект на детермінованій інфраструктурі
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 Щоб успішно пройти перехід від організаційної довіри до інфраструктурної, керівники та вище керівництво банків повинні негайно виконати чотири ключові директиви:
 
-1. **Зробити аудити реєстру обов'язковими в управлінні ризиками підприємства (ERM)**: запровадити політику, за якою жодна платформа розподіленого реєстру — приватна, публічна чи консорціумна — не може бути розгорнута для критичних або важливих функцій (CIF) без аудиту за п'ятирівневою **архітектурою Індексу сертифікованих блокчейнів** (щонайменше CMM Рівень 3).  
+1. **Зробити аудити реєстру обов'язковими в управлінні ризиками підприємства (ERM)**: запровадити політику, за якою жодна платформа розподіленого реєстру (приватна, публічна чи консорціумна) не може бути розгорнута для критичних або важливих функцій (CIF) без аудиту за п'ятирівневою **архітектурою Індексу сертифікованих блокчейнів** (щонайменше CMM Рівень 3).  
 2. **Інтегрувати блокчейни як доказовий хребет ШІ за ISO 42001**: доручити директору з ризиків та провідному архітекторові ШІ інтегрувати всі високовпливові моделі машинного навчання з сертифікованим блокчейном, створюючи стійкий до підробки аудиторський реєстр версій моделей, ваг, вхідних даних і рішень.  
 3. **Аудитувати ланцюг постачання вузлів-валідаторів (DORA стаття 30)**: вимагати, щоб відділ закупівель аудитував усіх третіх сторін, які хостять вузли-валідатори або керують хмарним хостингом для мереж DLT, дотримуючись тих самих стандартів кібербезпеки та операційної стійкості, що й для внутрішніх хмарних вузлів банку.  
 4. **Узгодити архітектури реєстру з CPMI-IOSCO та BCBS 239**: доручити команді платформної інженерії узгодити вихідну телеметрію реєстру безпосередньо з вимогами до звітності даних **BCBS 239** і забезпечити, щоб параметри консенсусу та остаточності розрахунку суворо відповідали **Принципам 8 і 9 CPMI-IOSCO**.
@@ -215,7 +215,7 @@ sequenceDiagram
 ## 08. Поширені запитання
 
 **Чи є ISO/IEC TC 307 стандартом сертифікації?**  
-Ні. ISO/IEC TC 307 — це технічний комітет, який встановлює термінологію, референсні архітектури та настанови безпеки. Хоча він визначає, «як виглядає досконалість» (настанови), галузь має операціоналізувати ці документи у формальні, аудитовані схеми сертифікації (забезпечення), щоб задовольнити банківських наглядовців.
+Ні. ISO/IEC TC 307: це технічний комітет, який встановлює термінологію, референсні архітектури та настанови безпеки. Хоча він визначає, «як виглядає досконалість» (настанови), галузь має операціоналізувати ці документи у формальні, аудитовані схеми сертифікації (забезпечення), щоб задовольнити банківських наглядовців.
 
 **Як сертифікований блокчейн підтримує відповідність DORA?**  
 Згідно зі статтею 5 DORA, ради банків несуть пряму особисту відповідальність за технологічну стійкість. Сертифікований блокчейн надає перевірюваний криптографічний доказ цілісності консенсусу, контролю ланцюга постачання валідаторів і безпеки смарт-контрактів, даючи членам ради задокументовувані «розумні кроки», потрібні для захисту від претензій щодо особистої відповідальності за SM&CR.
@@ -230,8 +230,8 @@ sequenceDiagram
 
 * Базельський комітет з банківського нагляду (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Базель: Банк міжнародних розрахунків. Доступно за: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures та Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Базель: Банк міжнародних розрахунків. Доступно за: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Європейський банківський орган (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Париж: EBA. Доступно за: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Європейський банківський орган (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Париж: EBA. Доступно за: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Європейський Парламент і Рада Європейського Союзу, 2022. *Регламент (ЄС) 2022/2554 про цифрову операційну стійкість фінансового сектору (DORA)*. Брюссель: Офіційний вісник Європейського Союзу. Доступно за: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Женева: Міжнародна організація зі стандартизації. Доступно за: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Технічний комітет ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Женева: Міжнародна організація зі стандартизації. Доступно за: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Женева: Міжнародна організація зі стандартизації. Доступно за: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Технічний комітет ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Женева: Міжнародна організація зі стандартизації. Доступно за: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Гейтерсберг: U.S. Department of Commerce. Доступно за: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

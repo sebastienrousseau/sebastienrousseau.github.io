@@ -19,10 +19,10 @@ keywords: "CRYSTALS-Kyber, post-kuantum, kriptografi, NIST, FIPS 203, KEM, kafes
 >
 > **Önemli Çıkarımlar**
 >
-> - **NIST FIPS 203 standardı** — genel amaçlı bir kuantum sonrası KEM olarak, yıllar süren açık bir yarışmanın ardından seçildi.
-> - **Kafes tabanlı** — güvenliği, kuantum bilgisayarlar için bile zor kabul edilen kafes problemlerine (Module-LWE) dayanır.
-> - **Pragmatik performans** — anahtar ve şifreli metin boyutları, TLS, SSH ve ödeme protokollerine entegrasyon için kabul edilebilir düzeydedir.
-> - **Benimseme yol haritası** — hâlihazırda deneysel TLS içinde dağıtımda; yakında ABD kamu kurumları ve finansal hizmetler için zorunlu hale gelecek.
+> - **NIST FIPS 203 standardı**: genel amaçlı bir kuantum sonrası KEM olarak, yıllar süren açık bir yarışmanın ardından seçildi.
+> - **Kafes tabanlı**: güvenliği, kuantum bilgisayarlar için bile zor kabul edilen kafes problemlerine (Module-LWE) dayanır.
+> - **Pragmatik performans**: anahtar ve şifreli metin boyutları, TLS, SSH ve ödeme protokollerine entegrasyon için kabul edilebilir düzeydedir.
+> - **Benimseme yol haritası**: hâlihazırda deneysel TLS içinde dağıtımda; yakında ABD kamu kurumları ve finansal hizmetler için zorunlu hale gelecek.
 
 ---
 

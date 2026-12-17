@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tanawin mula sa himpapawid ng City of London sa takipsilim — sumisimbolo sa post-quantum migration na dapat patakbuhin ng mga bangko mula sa mga pamantayan ng NIST patungo sa masusuring cryptographic code"
+banner_alt: "Tanawin mula sa himpapawid ng City of London sa takipsilim: sumisimbolo sa post-quantum migration na dapat patakbuhin ng mga bangko mula sa mga pamantayan ng NIST patungo sa masusuring cryptographic code"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 12, 2026"
-description: "Ginagawa ng KyberLib ang post-quantum migration ng bangko na masusuri at memory-safe na Rust — FIPS 203 ML-KEM, hybrid handshake, at crypto-agile na hangganan."
+description: "Ginagawa ng KyberLib ang post-quantum migration ng bangko na masusuri at memory-safe na Rust: FIPS 203 ML-KEM, hybrid handshake, at crypto-agile na hangganan."
 format-detection: "telephone=no"
 hreflang: "fil"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banki
 category: "Security"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ginagawa ng KyberLib ang post-quantum migration ng bangko na masusuri at memory-safe na Rust — FIPS 203 ML-KEM, hybrid handshake, at crypto-agile na hangganan."
+item_description: "Ginagawa ng KyberLib ang post-quantum migration ng bangko na masusuri at memory-safe na Rust: FIPS 203 ML-KEM, hybrid handshake, at crypto-agile na hangganan."
 item_guid: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026/rss.xml"
 item_pub_date: "Fri, 12 Jun 2026 06:06:06 +0000"
@@ -68,13 +68,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ginagawa ng KyberLib ang post-quantum migration ng bangko na masusuri at memory-safe na Rust — FIPS 203 ML-KEM, hybrid handshake, at crypto-agile na hangganan."
+twitter_description: "Ginagawa ng KyberLib ang post-quantum migration ng bangko na masusuri at memory-safe na Rust: FIPS 203 ML-KEM, hybrid handshake, at crypto-agile na hangganan."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "KyberLib at ang Post-Quantum Migration ng Bangko 2026"
 twitter_url: "https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026"
-excerpt: "Ginagawa ng KyberLib ang post-quantum migration ng bangko mula papel ng patakaran tungo sa masusuring Rust — FIPS 203 ML-KEM key encapsulation, hybrid classical-plus-quantum handshake, no_std compilation para sa mga HSM, crypto-agile na hangganan ng abstraction, at ang ebidensya ng DORA Article 5 na kailangan ngayon ng mga board."
+excerpt: "Ginagawa ng KyberLib ang post-quantum migration ng bangko mula papel ng patakaran tungo sa masusuring Rust: FIPS 203 ML-KEM key encapsulation, hybrid classical-plus-quantum handshake, no_std compilation para sa mga HSM, crypto-agile na hangganan ng abstraction, at ang ebidensya ng DORA Article 5 na kailangan ngayon ng mga board."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -90,11 +90,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Buod ng artikulo">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Humaharap ang imprastraktura ng pagbabangko sa 2026 sa isang sistemikong banta na may alam nang hangganan: babasagin ng quantum-scale na computation ang RSA at ECC key exchange na nagpoprotekta sa transit traffic ngayon. Itinaas ng mga pederal na pamantayan at mga supervisory policy paper ang kamalayan; nananatiling hiwa-hiwalay ang teknikal na pagpapatupad. Ang <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> ay isang open-source na blueprint ng inhinyeriya na naglilipat ng post-quantum na naratibo tungo sa konkreto at memory-safe na Rust code — ipinapatupad nito ang ML-KEM na pinamantayan ng NIST (FIPS 203) sa likod ng crypto-agile na mga hangganan ng abstraction, upang ma-upgrade ng mga institusyon ang transport security at key encapsulation bago umabot sa kanilang mga archive ang mga atakeng "Store Now, Decrypt Later".</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Humaharap ang imprastraktura ng pagbabangko sa 2026 sa isang sistemikong banta na may alam nang hangganan: babasagin ng quantum-scale na computation ang RSA at ECC key exchange na nagpoprotekta sa transit traffic ngayon. Itinaas ng mga pederal na pamantayan at mga supervisory policy paper ang kamalayan; nananatiling hiwa-hiwalay ang teknikal na pagpapatupad. Ang <a href="https://github.com/sebastienrousseau/kyberlib">KyberLib</a> ay isang open-source na blueprint ng inhinyeriya na naglilipat ng post-quantum na naratibo tungo sa konkreto at memory-safe na Rust code: ipinapatupad nito ang ML-KEM na pinamantayan ng NIST (FIPS 203) sa likod ng crypto-agile na mga hangganan ng abstraction, upang ma-upgrade ng mga institusyon ang transport security at key encapsulation bago umabot sa kanilang mga archive ang mga atakeng "Store Now, Decrypt Later".</p>
 <p class="post-lead-heading"><strong>Mga pangunahing tinik</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Mula patakaran tungo sa masusuring code.</strong> Inililipat ng KyberLib ang post-quantum cryptography mula sa mga abstract na estratehikong roadmap tungo sa konkreto, high-performance, at naia-audit na mga implementasyon sa Rust.</li>
-  <li><strong>Pinamantayang FIPS 203 ML-KEM execution.</strong> Ipinapatupad ng library ang ML-KEM — ang key-establishment algorithm na pinal sa ilalim ng NIST FIPS 203 — kaya nananatiling nakahanay ang conformance sa mga pandaigdigang inaasahan ng regulasyon.</li>
+  <li><strong>Pinamantayang FIPS 203 ML-KEM execution.</strong> Ipinapatupad ng library ang ML-KEM, ang key-establishment algorithm na pinal sa ilalim ng NIST FIPS 203, kaya nananatiling nakahanay ang conformance sa mga pandaigdigang inaasahan ng regulasyon.</li>
   <li><strong>Crypto-agility mula sa disenyo.</strong> Pinapayagan ng matatag na mga hangganan ng abstraction na palitan ng mga aplikasyon ng bangko ang mga cryptographic primitive nang walang magastos at madaling magkamaling muling pagsusulat ng aplikasyon.</li>
   <li><strong>Memory safety na hatid ng Rust.</strong> Binubura ng mga ownership rule sa compile time ang mga buffer overflow at memory leak na sumasalot sa mga legacy na C-based na cryptographic library, sa bilis ng zero-cost abstraction.</li>
   <li><strong>Pagbawas sa pananagutang fiduciary.</strong> Ang naoobserbahan at nasusubok na ebidensya ng migration ang nagbibigay sa mga direktor ng rekord ng "makatwirang hakbang" na hinihingi ng mga personal-accountability audit sa ilalim ng DORA Article 5.</li>
@@ -110,23 +110,23 @@ Hindi na isang ehersisyo sa pagpaplano ang post-quantum migration. Sa 2026, isa 
 > **Buod ng Ehekutibo / Mga Pangunahing Tinik**
 >
 > - **Operasyonal na ang banta.** Pinapatakbo na ng mga adversary ang pag-aaning "Store Now, Decrypt Later" ngayon; mabibigo nang paatras ang kumpidensyalidad ng datos sa araw na dumating ang isang cryptographically relevant na quantum computer.
-> - **Pinal na ang mga pamantayan.** Binibigyan ng NIST FIPS 203 (ML-KEM) at FIPS 204 (ML-DSA) ang mga audit committee ng malinaw at nasusubok na benchmark — wala nang depensang "naghihintay pa ng mga pamantayan".
+> - **Pinal na ang mga pamantayan.** Binibigyan ng NIST FIPS 203 (ML-KEM) at FIPS 204 (ML-DSA) ang mga audit committee ng malinaw at nasusubok na benchmark: wala nang depensang "naghihintay pa ng mga pamantayan".
 > - **Ang KyberLib ang blueprint ng inhinyeriya.** Memory-safe na Rust, `no_std` compilation para sa mga HSM at smart card, at mga pattern ng hybrid handshake na nagpapanatili ng classical na interoperability.
-> - **Crypto-agility ang matatagalang layunin.** Pinapayagan ng matatag na mga hangganan ng abstraction na magbago ang mga primitive nang walang muling pagsusulat ng aplikasyon — ang aral na mas matagal pa sa anumang iisang algorithm.
+> - **Crypto-agility ang matatagalang layunin.** Pinapayagan ng matatag na mga hangganan ng abstraction na magbago ang mga primitive nang walang muling pagsusulat ng aplikasyon: ang aral na mas matagal pa sa anumang iisang algorithm.
 > - **Mga board ang may pasan ng pananagutan.** Inilalagay ng DORA Article 5 ang personal na responsibilidad sa mga direktor; ang masusuri at naoobserbahang migration code ang ebidensyang tutugon dito.
 >
 ---
 
 ## Bakit Mahalaga ang Open-Source na Proyektong Ito sa 2026
 
-Habang papalapit sa pagiging obsolete ang asymmetric cryptography, hindi naghihintay ang banta na maitayo ang isang cryptographically relevant na quantum computer. Isinasagawa na ngayon ng mga adversary ang mga atakeng **"Store Now, Decrypt Later" (SNDL)** — inaani nila ang mga naka-encrypt na transit stream ng mga transaksyon ng corporate banking, mga trade secret, at mga komunikasyong institusyonal, na may layuning i-decrypt ang mga ito kapag huminog na ang kakayahang quantum. Para sa isang bangko, ang bawat classical na handshake sa wire ngayon ay paglabag sa kumpidensyalidad na may naantalang petsa ng pagsabog.
+Habang papalapit sa pagiging obsolete ang asymmetric cryptography, hindi naghihintay ang banta na maitayo ang isang cryptographically relevant na quantum computer. Isinasagawa na ngayon ng mga adversary ang mga atakeng **"Store Now, Decrypt Later" (SNDL)**: inaani nila ang mga naka-encrypt na transit stream ng mga transaksyon ng corporate banking, mga trade secret, at mga komunikasyong institusyonal, na may layuning i-decrypt ang mga ito kapag huminog na ang kakayahang quantum. Para sa isang bangko, ang bawat classical na handshake sa wire ngayon ay paglabag sa kumpidensyalidad na may naantalang petsa ng pagsabog.
 
 Tumugon ang mga regulator nang may konkretong mga obligasyon:
 
-1. Hinihingi ng **DORA Article 6 (pamamahala ng panganib sa ICT)** sa mga institusyon na i-map, tukuyin, at bawasan ang mga kahinaan sa kabuuan ng kanilang cryptographic estate — kabilang ang asymmetric key exchange na nakabaon sa middleware na walang nag-inventory.
+1. Hinihingi ng **DORA Article 6 (pamamahala ng panganib sa ICT)** sa mga institusyon na i-map, tukuyin, at bawasan ang mga kahinaan sa kabuuan ng kanilang cryptographic estate: kabilang ang asymmetric key exchange na nakabaon sa middleware na walang nag-inventory.
 2. Itinatakda ng **NIST FIPS 203 at 204** ang mga opisyal na post-quantum na pamantayan para sa key encapsulation (ML-KEM) at digital signature (ML-DSA), na nagbibigay sa mga audit committee ng pinamantayang benchmark kung saan sinusukat ang progreso ng migration.
 
-Ang pagpapatupad ng migration na ito nang hindi nagagambala ang live na operasyon ay nangangailangan ng paglampas sa mga policy paper tungo sa **masusuri at open-source na cryptographic na imprastraktura**. Iyon mismo ang hatid ng [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib"): isang memory-safe na Rust library na sumusunod sa FIPS 203 na ginagawang masusukat at nabe-verify na pipeline ng inhinyeriya ang post-quantum na transisyon — at inililipat ang usapan sa pamumuhunan sa teknolohiya tungo sa nahahawakang Return on Resilience.
+Ang pagpapatupad ng migration na ito nang hindi nagagambala ang live na operasyon ay nangangailangan ng paglampas sa mga policy paper tungo sa **masusuri at open-source na cryptographic na imprastraktura**. Iyon mismo ang hatid ng [KyberLib ⧉](https://github.com/sebastienrousseau/kyberlib "kyberlib"): isang memory-safe na Rust library na sumusunod sa FIPS 203 na ginagawang masusukat at nabe-verify na pipeline ng inhinyeriya ang post-quantum na transisyon, at inililipat ang usapan sa pamumuhunan sa teknolohiya tungo sa nahahawakang Return on Resilience.
 
 ## Lente ng Arkitektura
 
@@ -138,7 +138,7 @@ Nakaupo ang KyberLib sa likod ng matatag na mga hangganan ng API, na pinoprotekt
 | **Wika** | Memory-safe na implementasyon sa Rust | Inaalis ang mga memory-corruption na kahinaan (buffer overflow, use-after-free) na endemiko sa C/C++ | Lumalawak na dependency sprawl na sumisira sa integridad ng build chain |
 | **Abstraction** | Matatag na crypto-agile na mga hangganan | Nakakapagpalit ng algorithm ang mga aplikasyon sa likod ng iisang interface habang umuusad ang mga pamantayan | Mga hard-coded na primitive na pumipilit ng manu-manong muling pagsusulat sa bawat susunod na migration |
 | **Deployment** | Hybrid encryption handshake | Pinagsasama ang mga post-quantum KEM at classical na algorithm sa isang dual-wrapped na envelope | Pagkawala ng legacy interoperability o tahimik na configuration drift |
-| **Pagtitiyak** | SLSA Level 3 provenance at masusuring mga test | Ginagarantiyahan ang pinagmulan at provenance ng code; maaaring i-audit ang mga halimbawa nang linya por linya | Teatro ng seguridad — mga black-box na library na ang mga error sa implementasyon ay lumilitaw sa produksyon |
+| **Pagtitiyak** | SLSA Level 3 provenance at masusuring mga test | Ginagarantiyahan ang pinagmulan at provenance ng code; maaaring i-audit ang mga halimbawa nang linya por linya | Teatro ng seguridad: mga black-box na library na ang mga error sa implementasyon ay lumilitaw sa produksyon |
 
 ## Mga Senyas na Operasyonal na Dapat Subaybayan
 
@@ -154,17 +154,17 @@ Ang pagpapakita ng post-quantum compliance sa mga supervisory board at regulator
 
 ## Bakit Mahalaga ang Rust para sa Post-Quantum Cryptography
 
-Ang pagpapatupad ng mga post-quantum algorithm tulad ng ML-KEM ay nangangailangan ng kumplikado at low-level na mga operasyong matematikal sa mga polynomial ring. Sa kasaysayan, ang pagpapatakbo ng mga operasyong iyon sa bilis ng produksyon ay nangahulugan ng hand-written na C/C++ o assembly — malaking attack surface para sa memory corruption, sa mismong code na pinakahindi kayang magkamali ng isang bangko.
+Ang pagpapatupad ng mga post-quantum algorithm tulad ng ML-KEM ay nangangailangan ng kumplikado at low-level na mga operasyong matematikal sa mga polynomial ring. Sa kasaysayan, ang pagpapatakbo ng mga operasyong iyon sa bilis ng produksyon ay nangahulugan ng hand-written na C/C++ o assembly: malaking attack surface para sa memory corruption, sa mismong code na pinakahindi kayang magkamali ng isang bangko.
 
 Binabago ng Rust ang security posture ng cryptographic engineering sa tatlong konkretong paraan:
 
 1. **Memory safety sa compile time.** Ginagarantiyahan ng ownership model ng Rust na napipigilan sa compile time ang mga buffer overflow, double free, at use-after-free na error. Lalo itong mahalaga para sa mga post-quantum library, kung saan kapansin-pansing mas malaki ang mga key size at ciphertext kaysa sa mga classical na katapat ng mga ito.
 2. **Deterministiko at zero-cost na mga abstraction.** Nagko-compile ang Rust sa native machine code nang walang garbage collector, kaya ang bilis ng execution at memory footprint ay tumutugma o humihigit sa mga C-based na library habang napapanatili ang kaligtasan.
-3. **Pagiging compatible sa `no_std`.** Nagko-compile ang KyberLib nang walang standard library ng Rust, kaya tumatakbo ito sa mga limitado at bare-metal na kapaligiran — kabilang ang mga Hardware Security Module at smart card — at nananatili ang bank-grade na cryptography sa loob ng mga pisikal na hangganan ng seguridad.
+3. **Pagiging compatible sa `no_std`.** Nagko-compile ang KyberLib nang walang standard library ng Rust, kaya tumatakbo ito sa mga limitado at bare-metal na kapaligiran, kabilang ang mga Hardware Security Module at smart card, at nananatili ang bank-grade na cryptography sa loob ng mga pisikal na hangganan ng seguridad.
 
 ## Pagdidisenyo ng Crypto-Agile na Arkitektura
 
-Ang klasikong failure mode sa mga cryptographic migration ay ang hard-coding: mga palagay na partikular sa algorithm na nakabaon nang direkta sa lohika ng aplikasyon, na masakit na natutuklasan muli sa bawat transisyon. Ang matatagalang layunin para sa 2026 ay **crypto-agility** — isang abstraction layer na itinuturing na mga napapalitang module ang mga algorithm sa likod ng matatag na interface, upang ang susunod na migration ay maging pagbabago ng configuration sa halip na muling pagsusulat sa buong estate.
+Ang klasikong failure mode sa mga cryptographic migration ay ang hard-coding: mga palagay na partikular sa algorithm na nakabaon nang direkta sa lohika ng aplikasyon, na masakit na natutuklasan muli sa bawat transisyon. Ang matatagalang layunin para sa 2026 ay **crypto-agility**: isang abstraction layer na itinuturing na mga napapalitang module ang mga algorithm sa likod ng matatag na interface, upang ang susunod na migration ay maging pagbabago ng configuration sa halip na muling pagsusulat sa buong estate.
 
 Ipinapakita ng sequence sa ibaba kung paano kino-coordinate ng crypto-agile na wrapper ng KyberLib ang isang hybrid (classical kasama ang post-quantum) na key-exchange handshake:
 
@@ -213,7 +213,7 @@ Ang hybrid na envelope ang detalyeng mahalaga sa operasyon. Hangga't hindi pa na
 
 Ang post-quantum security ay hindi usapin ng back-office encryption; isa itong isyu ng pamamahala sa boardroom na may personal na taya. Dapat i-frame ng mga senior manager ang migration sa pamamagitan ng responsibilidad na fiduciary:
 
-- Inilalagay ng **DORA Article 5 (pamamahala at organisasyon)** ang personal na responsibilidad para sa seguridad ng ICT sa board of directors. Ang open-source at naoobserbahang mga test ang direktang ebidensyang hinihingi ng isang personal-liability audit — ang "pumili kami ng masusuring implementasyon ng FIPS 203 at narito ang mga conformance run nito" ay maipagtatanggol na sagot; ang "tiniyak sa amin ng aming vendor" ay hindi.
+- Inilalagay ng **DORA Article 5 (pamamahala at organisasyon)** ang personal na responsibilidad para sa seguridad ng ICT sa board of directors. Ang open-source at naoobserbahang mga test ang direktang ebidensyang hinihingi ng isang personal-liability audit: ang "pumili kami ng masusuring implementasyon ng FIPS 203 at narito ang mga conformance run nito" ay maipagtatanggol na sagot; ang "tiniyak sa amin ng aming vendor" ay hindi.
 - Ang **model risk management (US Fed SR 11-7 / UK PRA SS1/23)** ay umaabot sa mga arkitektura ng cryptographic wrapper gaya ng pag-abot nito sa mga pricing model. Dapat dumaan sa MRM validation ang mga abstraction layer, kabilang ang performance sa ilalim ng matitinding senaryo ng disruption.
 - Ginagantimpalaan ng **Basel III operational-risk capital** ang napatunayang kahustuhan ng kontrol. Pinabababa ng mga nasubok na hybrid handshake ang pangmatagalang operational risk profile ng institusyon, binabawasan ang capital premium at nagpapalaya ng kapasidad sa balance sheet para sa aktibong deployment ng treasury.
 
@@ -225,7 +225,7 @@ Pinapatakbo ng mga G-SIB ang mga transactional estate na mabigat sa legacy, kaya
 
 ### Mga Transaction at Corporate Bank
 
-Ang kumpidensyalidad sa mga payment rail ang mismong franchise. Dahil nagko-compile ang KyberLib sa mga bare-metal na `no_std` target, maaaring i-deploy ng mga transaction bank ang mga post-quantum handshake nang direkta sa loob ng hardware ng edge payment routing at liquidity management — hindi lamang sa application tier.
+Ang kumpidensyalidad sa mga payment rail ang mismong franchise. Dahil nagko-compile ang KyberLib sa mga bare-metal na `no_std` target, maaaring i-deploy ng mga transaction bank ang mga post-quantum handshake nang direkta sa loob ng hardware ng edge payment routing at liquidity management: hindi lamang sa application tier.
 
 ### Mga Rehiyonal at Mas Maliit na Bangko
 

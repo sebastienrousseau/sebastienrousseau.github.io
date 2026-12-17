@@ -1,11 +1,11 @@
 # Runtime dependencies for the build pipeline (scripts/*.py).
-# Keep this list minimal — every package here runs in CI and locally on
+# Keep this list minimal: every package here runs in CI and locally on
 # every build. Dev tooling (ruff, pytest) is pinned in CI workflows
 # directly so it doesn't drift with the build deps.
 #
 # Pinned with `==`, matching requirements.lock exactly. The lock is what
 # actually installs (uv pip compile --generate-hashes, then
-# --require-hashes in CI), so a `>=x,<y` range here was never exercised —
+# --require-hashes in CI), so a `>=x,<y` range here was never exercised:
 # it only described a resolution that never happened. Exact pins also
 # parse unambiguously: OpenSSF Scorecard's bundled osv-scanner cannot read
 # a compound `>=x,<y` specifier, falls back to treating the version as

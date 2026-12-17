@@ -4,7 +4,7 @@
 """The link auditor's resolution rules, and the Indic/Hangul romanisers.
 
 audit_links gates every internal link on the site. Four separate accuracy
-bugs were fixed in it recently — a dropped query string, share endpoints
+bugs were fixed in it recently: a dropped query string, share endpoints
 reported as broken, an InvalidURL that aborted the whole external pass, and
 HEAD-only checking against hosts that answer HEAD with 403. What none of
 those fixes had was a test, so the same class of over-reporting could return
@@ -59,7 +59,7 @@ def test_a_genuinely_missing_path_does_not_resolve(tmp_path: Path) -> None:
 
 
 def test_the_query_string_is_stripped_before_resolution(tmp_path: Path) -> None:
-    """A static file is found by path, not query — one of the four accuracy
+    """A static file is found by path, not query: one of the four accuracy
     bugs fixed here was reporting every ?-carrying link as broken."""
     (tmp_path / "search.html").write_text("x", encoding="utf-8")
     assert al.check_internal("/search?q=payments", tmp_path) is True
@@ -87,7 +87,7 @@ def test_host_of_a_bare_authority() -> None:
 
 
 def test_share_endpoints_are_recognised() -> None:
-    """An intent URL is a button, not a link to a page — probing it returns
+    """An intent URL is a button, not a link to a page: probing it returns
     a code that says nothing about the site."""
     for marker in list(al.SHARE_ENDPOINTS)[:3]:
         assert al.is_share_endpoint(f"https://{marker}whatever")
@@ -98,7 +98,7 @@ def test_an_ordinary_url_is_not_a_share_endpoint() -> None:
 
 
 # ---------------------------------------------------------------------------
-# External checking — every call stubbed, no socket opened
+# External checking: every call stubbed, no socket opened
 # ---------------------------------------------------------------------------
 
 
@@ -133,7 +133,7 @@ def test_a_5xx_from_head_is_not_retried(monkeypatch: pytest.MonkeyPatch) -> None
 
 def test_a_malformed_url_is_reported_not_raised(monkeypatch: pytest.MonkeyPatch) -> None:
     """http.client.InvalidURL derives from HTTPException, not OSError, so it
-    once escaped the handler and aborted the entire external pass — every
+    once escaped the handler and aborted the entire external pass: every
     link after it went unchecked, which is the opposite of an audit."""
     import http.client
 
@@ -192,7 +192,7 @@ def test_a_3xx_is_not_broken(monkeypatch: pytest.MonkeyPatch, capsys) -> None:
 
 
 # ---------------------------------------------------------------------------
-# Slug length — the defect coverage-guided fuzzing found
+# Slug length: the defect coverage-guided fuzzing found
 # ---------------------------------------------------------------------------
 
 
@@ -222,19 +222,19 @@ def test_an_ordinary_title_is_not_truncated() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Indic romanisation — the inherent-vowel rule
+# Indic romanisation: the inherent-vowel rule
 # ---------------------------------------------------------------------------
 
 
 def test_indic_romanise_appends_the_inherent_vowel() -> None:
     """A bare consonant carries an inherent 'a' unless a virama or matra
-    cancels it — dropping that turns 'prathama' into 'prthm'."""
+    cancels it: dropping that turns 'prathama' into 'prthm'."""
     out = indic_romanise("नम", "hi")
     assert "a" in out
 
 
 def test_a_medial_virama_suppresses_the_inherent_vowel() -> None:
-    """नमस्ते is "namaste", not "namasate" — the virama after स cancels the
+    """नमस्ते is "namaste", not "namasate": the virama after स cancels the
     schwa that a bare consonant would otherwise carry."""
     assert indic_romanise("नमस्ते", "hi") == "namaste"
     assert indic_romanise("नमसते", "hi") == "namasate"

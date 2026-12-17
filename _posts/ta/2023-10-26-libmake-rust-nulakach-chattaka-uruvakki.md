@@ -11,7 +11,7 @@ banner_alt: "பிரம்மாண்டமான வெள்ளைத் �
 keywords: "LibMake, Rust குறியீட்டு உருவாக்கி, cargo சட்டகம், Rust நூலகப் படிமம், Tera டெம்ப்ளேட்டிங், GitHub Actions Rust, cargo-audit, Rust API வழிகாட்டுதல்கள், boilerplate உருவாக்கி, Rust CI பணிப்பாய்வு"
 ---
 
-[**LibMake ⧉**][00] என்பது ஒரு திறந்த-மூல Rust CLI மற்றும் நூலகமாகும் — ஒரே அழைப்பிலிருந்து முழுமையான நூலகத் திட்டச் சட்டகத்தை உருவாக்குகிறது. இது `cargo new --lib` (இது குறைந்தபட்ச Cargo.toml மற்றும் src/lib.rs ஐ மட்டுமே உருவாக்குகிறது) மற்றும் உற்பத்திக்குத் தயாரான நூலக அமைப்பு (இதற்கு ஆவணக் குறிப்புகள், CI, சோதனை அமைப்புகள், அளவீட்டு அமைப்பு, CONTRIBUTING.md மற்றும் உரிமக் கோப்புகளைக் கைமுறையாகச் சேர்க்க வேண்டும்) ஆகியவற்றுக்கு இடையேயுள்ள இடைவெளியைக் குறிவைக்கிறது.
+[**LibMake ⧉**][00] என்பது ஒரு திறந்த-மூல Rust CLI மற்றும் நூலகமாகும்: ஒரே அழைப்பிலிருந்து முழுமையான நூலகத் திட்டச் சட்டகத்தை உருவாக்குகிறது. இது `cargo new --lib` (இது குறைந்தபட்ச Cargo.toml மற்றும் src/lib.rs ஐ மட்டுமே உருவாக்குகிறது) மற்றும் உற்பத்திக்குத் தயாரான நூலக அமைப்பு (இதற்கு ஆவணக் குறிப்புகள், CI, சோதனை அமைப்புகள், அளவீட்டு அமைப்பு, CONTRIBUTING.md மற்றும் உரிமக் கோப்புகளைக் கைமுறையாகச் சேர்க்க வேண்டும்) ஆகியவற்றுக்கு இடையேயுள்ள இடைவெளியைக் குறிவைக்கிறது.
 
 இந்தக் கட்டுரை LibMake என்ன உருவாக்குகிறது, கட்டமைப்புக்-கோப்பு மற்றும் CLI முறைகள் எவ்வாறு செயல்படுகின்றன, உருவாக்கப்பட்ட CI அமைப்பு, மற்றும் டெம்ப்ளேட்டிங் அமைப்பு ஆகியவற்றை விவரிக்கிறது.
 
@@ -94,7 +94,7 @@ my_library/
 
 உருவாக்கப்பட்ட `src/lib.rs` இல் ஒரு கிரேட்-நிலை ஆவணக் குறிப்பு, `#![deny(missing_docs)]`, README ஐ rustdoc இற்குள் இழுக்கும் `#![doc = include_str!("../README.md")]`, மற்றும் தொடர்புடைய ஆவணக் குறிப்புடன் கூடிய ஒரு stub பொது வகை ஆகியவை அடங்கும். இந்தத் தேர்வுகள், அனைத்துப் பொது உருப்படிகளுக்கும் ஆவணப்படுத்தல் இருக்க வேண்டும் என்ற Rust API வழிகாட்டுதல்களின் தேவையைப் பின்பற்றுகின்றன.
 
-உருவாக்கப்பட்ட `benches/lib_benchmarks.rs` [Criterion.rs](https://github.com/bheisler/criterion.rs) ஐப் பயன்படுத்துகிறது, மேலும் `criterion` ஐ ஒரு dev-dependency ஆகச் சேர்க்க வேண்டும் — இதை LibMake தானாகவே `Cargo.toml` இல் செருகுகிறது.
+உருவாக்கப்பட்ட `benches/lib_benchmarks.rs` [Criterion.rs](https://github.com/bheisler/criterion.rs) ஐப் பயன்படுத்துகிறது, மேலும் `criterion` ஐ ஒரு dev-dependency ஆகச் சேர்க்க வேண்டும்: இதை LibMake தானாகவே `Cargo.toml` இல் செருகுகிறது.
 
 ## GitHub Actions CI பணிப்பாய்வு
 
@@ -112,7 +112,7 @@ nightly பணியில் `continue-on-error: true` இருப்பதா
 
 ## Tera உடன் டெம்ப்ளேட்டிங்
 
-LibMake அனைத்து உருவாக்கப்பட்ட கோப்புகளையும் வழங்க [Tera](https://keats.github.io/tera/) டெம்ப்ளேட் இயந்திரத்தைப் பயன்படுத்துகிறது — இது Rust இற்கான Jinja2-போன்ற தொடரியல் ஆகும். ஒவ்வொரு டெம்ப்ளேட்டும் முழு கட்டமைப்பு struct ஐ சூழலாகப் பெறுகிறது:
+LibMake அனைத்து உருவாக்கப்பட்ட கோப்புகளையும் வழங்க [Tera](https://keats.github.io/tera/) டெம்ப்ளேட் இயந்திரத்தைப் பயன்படுத்துகிறது: இது Rust இற்கான Jinja2-போன்ற தொடரியல் ஆகும். ஒவ்வொரு டெம்ப்ளேட்டும் முழு கட்டமைப்பு struct ஐ சூழலாகப் பெறுகிறது:
 
 ```
 {{ name }}            → my_library
@@ -127,12 +127,12 @@ LibMake அனைத்து உருவாக்கப்பட்ட கோ�
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-தனிப்பயன் அடைவு இயல்புநிலை டெம்ப்ளேட் அமைப்பை (அதே கோப்புப் பெயர்கள்) பிரதிபலிக்க வேண்டும். தனிப்பயன் அடைவில் உள்ள எந்தக் கோப்பும் தொடர்புடைய உள்ளமைந்த டெம்ப்ளேட்டை மேலெழுதுகிறது; தனிப்பயன் அடைவில் இல்லாத கோப்புகள் உள்ளமைந்த பதிப்பிற்குப் பின்வாங்குகின்றன. இது பகுதி மேலெழுதல்களை அனுமதிக்கிறது — உதாரணமாக, இயல்புநிலை src/lib.rs மற்றும் Cargo.toml டெம்ப்ளேட்களை வைத்திருந்தபடியே CI பணிப்பாய்வு டெம்ப்ளேட்டை மட்டும் மாற்றுவது.
+தனிப்பயன் அடைவு இயல்புநிலை டெம்ப்ளேட் அமைப்பை (அதே கோப்புப் பெயர்கள்) பிரதிபலிக்க வேண்டும். தனிப்பயன் அடைவில் உள்ள எந்தக் கோப்பும் தொடர்புடைய உள்ளமைந்த டெம்ப்ளேட்டை மேலெழுதுகிறது; தனிப்பயன் அடைவில் இல்லாத கோப்புகள் உள்ளமைந்த பதிப்பிற்குப் பின்வாங்குகின்றன. இது பகுதி மேலெழுதல்களை அனுமதிக்கிறது: உதாரணமாக, இயல்புநிலை src/lib.rs மற்றும் Cargo.toml டெம்ப்ளேட்களை வைத்திருந்தபடியே CI பணிப்பாய்வு டெம்ப்ளேட்டை மட்டும் மாற்றுவது.
 
 ## அடிக்கடி கேட்கப்படும் கேள்விகள்
 
 **LibMake `cargo new --lib` இலிருந்து எவ்வாறு வேறுபடுகிறது?**
-`cargo new --lib` ஒரு குறைந்தபட்ச திட்டத்தை உருவாக்குகிறது — `Cargo.toml` மற்றும் `src/lib.rs` (ஒரே `#[cfg(test)]` தொகுதியைக் கொண்டது) மட்டுமே. LibMake முழு அமைப்பையும் உருவாக்குகிறது — ஒருங்கிணைப்புச் சோதனைகள், அளவீடுகள், CI, CONTRIBUTING.md, இரட்டை-உரிமக் கோப்புகள், மற்றும் சரியாக ஆவணப்படுத்தப்பட்ட src/lib.rs — இடம்பிடிப்பான்களுக்குப் பதிலாக திட்டத்தின் உண்மையான மேனிலைத் தரவுடன் கட்டமைக்கப்பட்டது.
+`cargo new --lib` ஒரு குறைந்தபட்ச திட்டத்தை உருவாக்குகிறது: `Cargo.toml` மற்றும் `src/lib.rs` (ஒரே `#[cfg(test)]` தொகுதியைக் கொண்டது) மட்டுமே. LibMake முழு அமைப்பையும் உருவாக்குகிறது: ஒருங்கிணைப்புச் சோதனைகள், அளவீடுகள், CI, CONTRIBUTING.md, இரட்டை-உரிமக் கோப்புகள், மற்றும் சரியாக ஆவணப்படுத்தப்பட்ட src/lib.rs: இடம்பிடிப்பான்களுக்குப் பதிலாக திட்டத்தின் உண்மையான மேனிலைத் தரவுடன் கட்டமைக்கப்பட்டது.
 
 **LibMake ஐ ஏற்கனவே உள்ள Cargo பணியிடத்துடன் பயன்படுத்த முடியுமா?**
 LibMake ஒரு தனித்த கிரேட் அடைவை உருவாக்குகிறது. உருவாக்கப்பட்ட கிரேட்டை ஏற்கனவே உள்ள பணியிடத்தில் சேர்க்க, மூல `Cargo.toml` இல் உள்ள பணியிட `members` அணிக்கு வெளியீட்டுப் பாதையைச் சேர்க்கவும். LibMake ஏற்கனவே உள்ள பணியிடக் கோப்புகளை மாற்றாது.
@@ -145,9 +145,9 @@ LibMake `--edition` மற்றும் `--rustversion` இற்கு எந
 
 ## குறிப்புகள்
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

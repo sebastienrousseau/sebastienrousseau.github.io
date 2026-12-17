@@ -13,7 +13,7 @@ Exit code is non-zero if --strict-internal is set and any internal link is broke
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "lib"))
@@ -49,7 +49,7 @@ HEAD_BLOCKED = {
     # Every failure recorded for these in the external audit was a 403:
     # they refuse a HEAD from a datacentre IP, which says nothing about
     # the link. Reporting them as broken put 60 false positives in front
-    # of ~34 real ones — EUR-Lex alone was 28.
+    # of ~34 real ones: EUR-Lex alone was 28.
     "analytics.google.com",
     "beincrypto.com",
     "eur-lex.europa.eu",
@@ -96,7 +96,7 @@ HEAD_BLOCKED = {
 }
 
 # Routes that the consolidated workers/lang-router.js handles at request
-# time (WS5+ scope) — no static asset exists for them in public/, so the
+# time (WS5+ scope): no static asset exists for them in public/, so the
 # strict-internal audit must not treat them as broken. They're served by
 # the Edge Worker; the WS5 PR adds the route handlers + a smoke test for
 # each. See ~/Drop/editorial-overhaul-plan.md §4 WS5/WS6.
@@ -107,7 +107,7 @@ WORKER_ROUTES: tuple[str, ...] = (
 
 
 # The query string is kept. It used to be discarded along with the fragment,
-# which is right for an internal link — the file on disk is found by path —
+# which is right for an internal link, the file on disk is found by path,
 # and wrong for an external one, where the query often *is* the resource.
 # Every EUR-Lex citation on the site is
 # /legal-content/EN/TXT/?uri=CELEX:32022R2554; stripping the query left a bare
@@ -158,7 +158,7 @@ def check_external(url: str) -> tuple[str, int | str]:
         try:
             return _fetch(url, "HEAD")
         except urllib.error.HTTPError as e:
-            # Plenty of servers answer HEAD with 4xx and GET with 200 —
+            # Plenty of servers answer HEAD with 4xx and GET with 200:
             # csrc.nist.gov and gleif.org both do. Reporting those as broken
             # is how a link checker loses the reader's trust, so a 4xx from
             # HEAD is a question, not an answer.
@@ -168,7 +168,7 @@ def check_external(url: str) -> tuple[str, int | str]:
     except urllib.error.HTTPError as e:
         return url, e.code
     # http.client.InvalidURL derives from HTTPException, not from OSError or
-    # ValueError, so a malformed URL — a space in a path, say — escaped this
+    # ValueError, so a malformed URL (a space in a path, say) escaped this
     # handler and aborted the whole audit on the first one it met. Every link
     # after it went unchecked, which is the opposite of what an audit is for.
     except (

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Abstraktní architektonická fotografie jako vizuální klíč k Indexu bankovní odolnosti 2026 — propojení AI rizika, koncentrace v cloudu, kvantově odolné bezpečnosti, kontinuity plateb a kritické závislosti na třetích stranách do jednoho ukazatele operační odolnosti"
+banner_alt: "Abstraktní architektonická fotografie jako vizuální klíč k Indexu bankovní odolnosti 2026: propojení AI rizika, koncentrace v cloudu, kvantově odolné bezpečnosti, kontinuity plateb a kritické závislosti na třetích stranách do jednoho ukazatele operační odolnosti"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alexander-isreb-1797383.webp"
@@ -38,7 +38,7 @@ seo_title: "Index bankovní odolnosti 2026"
 short_name: "sebastienrousseau"
 subtitle: "Operační odolnost dnes zahrnuje systémy AI, cloudové platformy, kryptografické závislosti, platební raily a třetí strany; banky potřebují jeden kombinovaný index."
 tags: "bankovní odolnost, DORA, AI riziko, koncentrace v cloudu, kvantové riziko, odolnost plateb"
-excerpt: "Index bankovní odolnosti 2026 — AI riziko, riziko koncentrace v cloudu, migrace na kvantově odolnou kryptografii, kontinuita plateb a kritická závislost na třetích stranách shrnuté do jediného ukazatele operační odolnosti, který představenstvo i dohledový orgán dokážou přečíst najednou."
+excerpt: "Index bankovní odolnosti 2026: AI riziko, riziko koncentrace v cloudu, migrace na kvantově odolnou kryptografii, kontinuita plateb a kritická závislost na třetích stranách shrnuté do jediného ukazatele operační odolnosti, který představenstvo i dohledový orgán dokážou přečíst najednou."
 theme-color: "0, 83, 191"
 title: "Index bankovní odolnosti 2026: AI, cloud, kvantová bezpečnost, platby a riziko koncentrace třetích stran"
 url: "https://sebastienrousseau.com/cs/2026-06-08-index-bankovni-odolnosti-2026-ai-cloud"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Index bankovní odolnosti 2026 — AI riziko, riziko koncentrace v cloudu, migrace na kvantově odolnou kryptografii, kontinuita plateb a kritická závislost na třetích stranách měřené společně, nikoli jako pět oddělených compliance sil.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Index bankovní odolnosti 2026: AI riziko, riziko koncentrace v cloudu, migrace na kvantově odolnou kryptografii, kontinuita plateb a kritická závislost na třetích stranách měřené společně, nikoli jako pět oddělených compliance sil.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
-  <li><strong>Odolnost už není doménově ohraničená.</strong> AI, cloud, kryptografie, platby a třetí strany tvoří jednu vzájemně závislou plochu selhání — index měří systém, nikoli jeho části.</li>
+  <li><strong>Odolnost už není doménově ohraničená.</strong> AI, cloud, kryptografie, platby a třetí strany tvoří jednu vzájemně závislou plochu selhání: index měří systém, nikoli jeho části.</li>
   <li><strong>Představenstvo potřebuje jeden přehled.</strong> RTO, RPO, důkazy o obnově, aktuálnost exit testů a metriky koncentrace shrnuté do jednoho výstupu, který výbor pro audit přečte na jedno posezení.</li>
-  <li><strong>DORA je závazný regulatorní rámec.</strong> ICT registr, exit plány, TLPT a limity koncentrace třetích stran definují, co v EU znamená „připravený" — a dohledové orgány nyní žádají důkazy, nikoli vyprávění.</li>
+  <li><strong>DORA je závazný regulatorní rámec.</strong> ICT registr, exit plány, TLPT a limity koncentrace třetích stran definují, co v EU znamená „připravený": a dohledové orgány nyní žádají důkazy, nikoli vyprávění.</li>
   <li><strong>Migrace na kvantově odolnou kryptografii je metrikou operační odolnosti, nikoli metrikou bezpečnosti.</strong> Dlouhodobá data vystavená dnes neprojdou testem odolnosti zítřka.</li>
   <li><strong>Koncentrace třetích stran je nyní systémová.</strong> Závislosti na jediném hyperscaleru, jediném PSP nebo jediném poskytovateli LLM se v ukazateli odolnosti mapují jako jednotlivé body selhání.</li>
 </ul>

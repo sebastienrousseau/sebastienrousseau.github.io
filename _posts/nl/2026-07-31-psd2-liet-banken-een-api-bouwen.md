@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 liet banken een API bouwen. FiDA laat ze een markt betreden.
 
-**Onder PSD2 kon een bank op eigen kracht voldoen.** Endpoint bouwen, specificatie publiceren, beschikbaarheidsnorm halen, klaar. Het voorstel Financial Data Access van de Europese Commissie schrapt die optie. Naleving loopt via een regeling voor het delen van financiële gegevens (Financial Data Sharing Scheme, FDSS) — een raamovereenkomst waarover datahouders, datagebruikers en klantvertegenwoordigers onderhandelen — en geen enkele instelling kan er alleen een oprichten. Het technische werk is de kleinste helft. De grootste helft is een commerciële onderhandeling over reikwijdte, standaarden, aansprakelijkheid en prijs, en die loopt nu, terwijl de meeste banken op een definitieve tekst wachten.
+**Onder PSD2 kon een bank op eigen kracht voldoen.** Endpoint bouwen, specificatie publiceren, beschikbaarheidsnorm halen, klaar. Het voorstel Financial Data Access van de Europese Commissie schrapt die optie. Naleving loopt via een regeling voor het delen van financiële gegevens (Financial Data Sharing Scheme, FDSS) (een raamovereenkomst waarover datahouders, datagebruikers en klantvertegenwoordigers onderhandelen) en geen enkele instelling kan er alleen een oprichten. Het technische werk is de kleinste helft. De grootste helft is een commerciële onderhandeling over reikwijdte, standaarden, aansprakelijkheid en prijs, en die loopt nu, terwijl de meeste banken op een definitieve tekst wachten.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>Kort samengevat.</strong> FiDA is geen PSD2 met meer endpoints. Drie structurele breuken veranderen wat naleving betekent: toegang wordt bestuurd door een regeling waar u lid van moet worden in plaats van door een interface die u alleen bouwt; datahouders mogen een redelijke vergoeding vragen, waardoor toegang een geprijsd product wordt in plaats van een gratis plicht; en de reikwijdte omvat hypotheken, spaargeld, beleggingen, pensioenen en schadeverzekeringen — de producten waar banken daadwerkelijk aan verdienen. De tekst zit nog in de trialoog, maar de regelingen die de standaarden gaan bepalen worden nu ontworpen, en daar ligt de invloed.</p>
+<p class="post-lead-tldr"><strong>Kort samengevat.</strong> FiDA is geen PSD2 met meer endpoints. Drie structurele breuken veranderen wat naleving betekent: toegang wordt bestuurd door een regeling waar u lid van moet worden in plaats van door een interface die u alleen bouwt; datahouders mogen een redelijke vergoeding vragen, waardoor toegang een geprijsd product wordt in plaats van een gratis plicht; en de reikwijdte omvat hypotheken, spaargeld, beleggingen, pensioenen en schadeverzekeringen: de producten waar banken daadwerkelijk aan verdienen. De tekst zit nog in de trialoog, maar de regelingen die de standaarden gaan bepalen worden nu ontworpen, en daar ligt de invloed.</p>
 <p class="post-lead-heading"><strong>Belangrijkste conclusies</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>U kunt niet unilateraal voldoen.</strong> Een regeling voor het delen van financiële gegevens is een raamovereenkomst tussen meerdere partijen over standaarden, interface-eisen, aansprakelijkheidsverdeling en geschillenbeslechting. Lidmaatschap is de route naar naleving.</li>
   <li><strong>Datatoegang krijgt een prijs.</strong> Anders dan de gratis toegang tot betaalrekeningen onder PSD2 staat het voorstel datahouders een redelijke vergoeding toe die gekoppeld is aan de kosten van het beschikbaar stellen van gegevens. Dat is een prijsstellingscapaciteit die de meeste banken niet hebben.</li>
-  <li><strong>De reikwijdte raakt de winstgevende producten.</strong> Hypotheken, leningen, spaargeld, beleggingen, cryptoactiva, pensioenen en schadeverzekeringen — niet alleen de betaalrekening.</li>
+  <li><strong>De reikwijdte raakt de winstgevende producten.</strong> Hypotheken, leningen, spaargeld, beleggingen, cryptoactiva, pensioenen en schadeverzekeringen: niet alleen de betaalrekening.</li>
   <li><strong>De tekst is niet definitief, en dat is precies het punt.</strong> FiDA werd begin 2025 bijna geschrapt en overleefde. Het dossier zit nog in de trialoog, en de rulebooks van de regelingen worden parallel opgesteld door wie er komt opdagen.</li>
 </ul>
 <p class="post-lead-related"><strong>Verwant leesvoer:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Het Britse Payments Forward Plan in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 na de migratie: betaalgegevens omzetten in bankproducten</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Elke strategie die op FiDA rust, moet beginnen met een eerlijke vaststelling van waar het dossier werkelijk staat.
 
-De Commissie stelde het voor in **juni 2023**, naast het betalingspakket dat PSD3 en de betaaldienstenverordening bevat. Begin 2025 suggereerde een uitgelekt concept van het werkprogramma van de Commissie dat FiDA mogelijk zou worden ingetrokken — destijds gerapporteerd als antwoord op zorgen over de lasten voor financiële instellingen in de EU. Het definitieve werkprogramma hield het bij de aanhangige voorstellen, en de onderhandelingen gingen door. Het dossier heeft de trialoog doorlopen en de instellingen werken toe naar politiek akkoord, waarbij de verplichtingen naar verwachting na aanneming gefaseerd ingaan naarmate regelingen worden opgericht.
+De Commissie stelde het voor in **juni 2023**, naast het betalingspakket dat PSD3 en de betaaldienstenverordening bevat. Begin 2025 suggereerde een uitgelekt concept van het werkprogramma van de Commissie dat FiDA mogelijk zou worden ingetrokken: destijds gerapporteerd als antwoord op zorgen over de lasten voor financiële instellingen in de EU. Het definitieve werkprogramma hield het bij de aanhangige voorstellen, en de onderhandelingen gingen door. Het dossier heeft de trialoog doorlopen en de instellingen werken toe naar politiek akkoord, waarbij de verplichtingen naar verwachting na aanneming gefaseerd ingaan naarmate regelingen worden opgericht.
 
 Uit die geschiedenis volgen twee dingen, en ze trekken in tegengestelde richting.
 
 Het voorstel is **politiek levensvatbaar maar niet politiek veilig**, dus een programma dat ervan uitgaat dat de huidige tekst ongewijzigd tevoorschijn komt, loopt risico. Reikwijdte, timing en het vergoedingsmechanisme zijn precies de bepalingen die in de trialoog bewegen.
 
-Tegelijk zijn de onderdelen die het meest waarschijnlijk overleven de **structurele** — governance via regelingen, toestemmingsdashboards, vergoeding in beginsel — omdat ze de architectuur van het voorstel vormen en niet de parameters. Dat zijn ook de onderdelen met de langste doorlooptijd in de bouw.
+Tegelijk zijn de onderdelen die het meest waarschijnlijk overleven de **structurele** (governance via regelingen, toestemmingsdashboards, vergoeding in beginsel) omdat ze de architectuur van het voorstel vormen en niet de parameters. Dat zijn ook de onderdelen met de langste doorlooptijd in de bouw.
 
 De juiste houding is dus niet "wachten op de definitieve tekst" en evenmin "bouwen naar het huidige concept". Ze is: de capaciteiten bouwen die elke plausibele versie vereist, en aanwezig zijn waar de parameters worden bepaald.
 
@@ -154,7 +154,7 @@ Dit is het meest onderbezette onderdeel van het gemiddelde FiDA-programma. Inste
 
 PSD2 verplichtte banken toegang tot betaalrekeningen weg te geven. Het FiDA-voorstel neemt een ander standpunt in: datahouders mogen een **redelijke vergoeding** vragen aan datagebruikers, gekoppeld aan de kosten van het beschikbaar stellen van de gegevens, op basis van een methodologie die objectief, transparant en niet-discriminerend is.
 
-Die ene wijziging maakt van een verplichting iets dat dichter bij een gereguleerde productlijn ligt — en ze vereist een capaciteit die de meeste banken nooit nodig hebben gehad.
+Die ene wijziging maakt van een verplichting iets dat dichter bij een gereguleerde productlijn ligt: en ze vereist een capaciteit die de meeste banken nooit nodig hebben gehad.
 
 ### Tabel 2: wat een verdedigbaar vergoedingsstandpunt moet beantwoorden
 
@@ -179,16 +179,16 @@ Drie capaciteiten dragen de doorlooptijd, en geen ervan hangt af van de definiti
 
 **Normalisatie van productgegevens.** Een regeling zal gemeenschappelijke formaten definiëren. Wat die ook worden, het werk om legacy-productgegevens naar *welke* externe standaard dan ook te mappen is hetzelfde werk, en het is de grootste post in het plan.
 
-**Toestemmingsstatus als infrastructuur.** Een dashboard is een weergave. Daaronder moet een duurzaam, controleerbaar register liggen van welke toestemming is verleend, door wie, over welke gegevens, voor hoe lang, en wanneer ze is ingetrokken — realtime bevraagbaar door elk systeem dat een verzoek bedient. Instellingen die het dashboard bouwen vóór het toestemmingsregister, bouwen het ding dat ze opnieuw zullen moeten bouwen.
+**Toestemmingsstatus als infrastructuur.** Een dashboard is een weergave. Daaronder moet een duurzaam, controleerbaar register liggen van welke toestemming is verleend, door wie, over welke gegevens, voor hoe lang, en wanneer ze is ingetrokken: realtime bevraagbaar door elk systeem dat een verzoek bedient. Instellingen die het dashboard bouwen vóór het toestemmingsregister, bouwen het ding dat ze opnieuw zullen moeten bouwen.
 
 ## Het operationele draaiboek
 
-1. **Zet iemand in het gesprek over de regeling.** Geen architect — een commerciële onderhandelaar met een mandaat over aansprakelijkheid en prijsstelling. Dit is de actie met de meeste hefboomwerking en degene die het vaakst wordt uitgesteld.
+1. **Zet iemand in het gesprek over de regeling.** Geen architect: een commerciële onderhandelaar met een mandaat over aansprakelijkheid en prijsstelling. Dit is de actie met de meeste hefboomwerking en degene die het vaakst wordt uitgesteld.
 2. **Bereken de kostprijs van dataverstrekking nu.** Bouw het toerekeningsmodel terwijl het nog een interne vraag is. Een vergoedingsmethodologie die onder onderhandelingsdruk wordt bedacht, doorstaat geen toetsing.
 3. **Begin met identiteitsresolutie voordat de reikwijdte vaststaat.** Elke versie van FiDA vereist dat u weet dat uw klant één klant is. Daaraan verandert de trialoog niets.
 4. **Bouw het toestemmingsregister, niet het dashboard.** Het zichtbare artefact is een week frontendwerk. Het register eronder is het deel met een staart van twee jaar.
 5. **Inventariseer de silo's eerlijk.** Stel vast welke producten binnen de reikwijdte nu helemaal geen gestructureerde, actuele gegevens kunnen leveren. Die lijst is het echte programmaplan.
-6. **Volg de reikwijdte, niet de koppen.** De parameters die in de trialoog het meest waarschijnlijk bewegen — welke producten, welke gegevens, welke timing — zijn precies de parameters die uw plan zonder herontwerp moet kunnen opvangen.
+6. **Volg de reikwijdte, niet de koppen.** De parameters die in de trialoog het meest waarschijnlijk bewegen (welke producten, welke gegevens, welke timing) zijn precies de parameters die uw plan zonder herontwerp moet kunnen opvangen.
 
 PSD2 leerde banken open data te behandelen als een nalevingskost die geminimaliseerd moet worden. Dat instinct is hier het verkeerde uitgangspunt. Wanneer toegang geprijsd is, via onderhandeling wordt afgebakend en de producten omvat waar een bank werkelijk aan verdient, bepalen de instellingen die het als een markt behandelen de voorwaarden voor de instellingen die het als een last zien.
 
@@ -207,7 +207,7 @@ Een raamovereenkomst tussen datahouders, datagebruikers en vertegenwoordigers va
 De onderdelen die elke versie nodig heeft: identiteitsresolutie van klanten over productsilo's heen, normalisatie van legacy-productgegevens richting een externe standaard, en een duurzaam toestemmingsregister onder het dashboard. Geen daarvan hangt af van hoe reikwijdte of timing uitpakken, en alle drie hebben lange doorlooptijden.
 
 **Moeten we ons tegen FiDA verzetten of erin meegaan?**  
-Verzet tegen een voorstel dat al een intrekkingspoging heeft overleefd, is een slecht gebruik van het resterende venster. De productievere vraag is of uw instelling in de segmenten waar het u om gaat netto datahouder of netto datagebruiker is — want dat bepaalt of u de vergoedingsmethodologie hoog of laag wilt hebben, en dat argument wordt beslecht in de regeling, niet in Brussel.
+Verzet tegen een voorstel dat al een intrekkingspoging heeft overleefd, is een slecht gebruik van het resterende venster. De productievere vraag is of uw instelling in de segmenten waar het u om gaat netto datahouder of netto datagebruiker is: want dat bepaalt of u de vergoedingsmethodologie hoog of laag wilt hebben, en dat argument wordt beslecht in de regeling, niet in Brussel.
 
 ## Referenties
 

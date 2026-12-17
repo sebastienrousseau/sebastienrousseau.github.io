@@ -1,5 +1,5 @@
-title: "KyberLib — produktionsreifes ML-KEM in Rust"
-banner_alt: "Quantensicherer kryptografischer Schlüsselaustausch — Sinnbild für die FIPS-203-/ML-KEM-Migration im Bankwesen"
+title: "KyberLib: produktionsreifes ML-KEM in Rust"
+banner_alt: "Quantensicherer kryptografischer Schlüsselaustausch: Sinnbild für die FIPS-203-/ML-KEM-Migration im Bankwesen"
 sector: "Open Source · Bankwesen · Standards"
 role: "Autor und Maintainer"
 status: "Produktiv im Einsatz, aktiv gepflegt"
@@ -11,8 +11,8 @@ outcome_highlights:
   - label: "Quantensicherer Messenger QGram (Quantum2pi)"
 
 pull_quote: >
-  „Bewertet durch das Qtonic Quantum Lab — ein unabhängiges Register für
-  Post-Quanten-Kryptografie — und eingesetzt von QGram (Quantum2pi) für
+  „Bewertet durch das Qtonic Quantum Lab: ein unabhängiges Register für
+  Post-Quanten-Kryptografie: und eingesetzt von QGram (Quantum2pi) für
   Ende-zu-Ende-verschlüsseltes Messaging. Beides ohne Umweg über mich
   verifizierbar."
 
@@ -20,7 +20,7 @@ problem: >
   Banken stehen vor dem SWIFT-Cutover für strukturierte Adressen am
   14. November 2026 und vor dem längeren NIST-Migrationsfenster für
   Post-Quanten-Kryptografie. Bestehende PQC-Implementierungen kommen als
-  Policy-Papier, Laborcode oder proprietäre HSM-Blackbox — keine davon
+  Policy-Papier, Laborcode oder proprietäre HSM-Blackbox: keine davon
   kann ein Payments-Architekt lesen, testen oder signieren.
 
 what_i_built: >
@@ -37,7 +37,7 @@ rigour:
   - metric: "Hybrider Handshake"
     value: "Klassisches TLS und ML-KEM-768 im X25519MLKEM768-Modus"
   - metric: "Kompilierung"
-    value: "no_std — einbettbar in HSMs, sichere Enklaven und Embedded-Targets"
+    value: "no_std: einbettbar in HSMs, sichere Enklaven und Embedded-Targets"
   - metric: "Krypto-Agilität"
     value: "Abstraktionsgrenzen erlauben Algorithmuswechsel ohne API-Änderung"
   - metric: "Lizenz"
@@ -47,5 +47,5 @@ validation:
   - "Zitiert im EPAA-Whitepaper Quantum-Safe Payments (September 2025)"
   - "Behandelt im Artikel vom 12.06.2026: KyberLib und die Post-Quanten-Migration im Bankwesen"
   - "Abgestimmt auf den NIST-Publikationsstrang FIPS 203 / 204 / 205"
-  - "Bewertet durch das Qtonic Quantum Lab — unabhängiges Bewertungsregister für Post-Quanten-Kryptografie, rund 182 PQC-Bibliotheken geprüft (Top 44 %, kein Pay-for-Inclusion durch Anbieter)"
-  - "Eingesetzt von QGram (Quantum2pi) — einem quantensicheren, Ende-zu-Ende-verschlüsselten Peer-to-Peer-Messenger, der KyberLib zur Nachrichtenverschlüsselung nutzt (verifizierbar unter f6s.com/software/qgram)"
+  - "Bewertet durch das Qtonic Quantum Lab: unabhängiges Bewertungsregister für Post-Quanten-Kryptografie, rund 182 PQC-Bibliotheken geprüft (Top 44 %, kein Pay-for-Inclusion durch Anbieter)"
+  - "Eingesetzt von QGram (Quantum2pi): einem quantensicheren, Ende-zu-Ende-verschlüsselten Peer-to-Peer-Messenger, der KyberLib zur Nachrichtenverschlüsselung nutzt (verifizierbar unter f6s.com/software/qgram)"

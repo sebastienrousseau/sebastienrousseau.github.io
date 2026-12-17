@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financ
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Het cloud-native bankblauwdruk voor 2026 — Kubernetes, DORA-toezicht, VM/containerconvergentie, soevereine cloud, operationele weerbaarheid en dataportabiliteit."
+item_description: "Het cloud-native bankblauwdruk voor 2026: Kubernetes, DORA-toezicht, VM/containerconvergentie, soevereine cloud, operationele weerbaarheid en dataportabiliteit."
 item_guid: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-20-cloud-native-banking-financial-institutions-2026/rss.xml"
 item_pub_date: "Wed, 20 May 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Het cloud-native bankblauwdruk voor 2026 — Kubernetes, DORA-toezicht, VM/containerconvergentie, soevereine cloud, operationele weerbaarheid en dataportabiliteit."
+twitter_description: "Het cloud-native bankblauwdruk voor 2026: Kubernetes, DORA-toezicht, VM/containerconvergentie, soevereine cloud, operationele weerbaarheid en dataportabiliteit."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -111,7 +111,7 @@ Daarmee verschuift de bewijslast. Een bank kan niet langer beweren dat een cloud
 
 ### 1. Kubernetes als operationele laag
 
-Kubernetes biedt banken deployment-automatisering, elasticiteit, beleidsafdwinging, containerorkestratie en een gemeenschappelijke abstractie over private cloud, public cloud en soevereine omgevingen. Voor nieuwe workloads — vooral AI-gedreven fraudedetectie, realtime personalisatie, liquiditeitsanalyse en toezichtsrapportage — is dit de natuurlijke control plane geworden ([Red Hat](https://www.redhat.com/en/resources/bridge-legacy-vms-banking-overview "De kloof tussen legacy-VM's en cloud-native bankieren overbruggen")).
+Kubernetes biedt banken deployment-automatisering, elasticiteit, beleidsafdwinging, containerorkestratie en een gemeenschappelijke abstractie over private cloud, public cloud en soevereine omgevingen. Voor nieuwe workloads (vooral AI-gedreven fraudedetectie, realtime personalisatie, liquiditeitsanalyse en toezichtsrapportage) is dit de natuurlijke control plane geworden ([Red Hat](https://www.redhat.com/en/resources/bridge-legacy-vms-banking-overview "De kloof tussen legacy-VM's en cloud-native bankieren overbruggen")).
 
 De fout is om Kubernetes als bestemming te zien. Voor banken is het de substraatlaag onder een beheerst ontwikkelaarsplatform.
 

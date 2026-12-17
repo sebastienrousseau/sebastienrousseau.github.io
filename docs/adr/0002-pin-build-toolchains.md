@@ -4,7 +4,7 @@
 **Author:** Sebastien Rousseau
 **Status:** Accepted
 **Date:** 2026-06-26
-**Supersedes:** —
+**Supersedes:**,
 **Related:** [Improvement Plan 2026](../audits/improvement-plan-2026.md) Phase 0.3
 
 ---
@@ -14,16 +14,16 @@
 The CI workflows installed build toolchains at **floating versions**, so two runs
 of the same commit could use different binaries:
 
-- `cargo install ssg --locked` — no `--version`, installs whatever is latest on
+- `cargo install ssg --locked`: no `--version`, installs whatever is latest on
   crates.io. The repo has shipped incompatible `ssg` upgrades before (history
   shows bumps to `0.0.40`), and `mise.toml` itself notes the version should be
   pinned "when reproducibility matters."
-- `ruff==0.15.*`, `pa11y-ci@^4`, `@lhci/cli@0.14.x` — floating patch/minor.
+- `ruff==0.15.*`, `pa11y-ci@^4`, `@lhci/cli@0.14.x`: floating patch/minor.
 - `wasm-pack` installed via `curl … | sh` (always latest).
 - Node pinned to `24` in `mise.toml` but `22` in CI.
 
 Floating toolchains break **reproducibility** (Phase 2/3 goal of byte-identical
-builds) and cause silent behaviour drift — e.g. an `ssg` Markdown/metadata change
+builds) and cause silent behaviour drift: e.g. an `ssg` Markdown/metadata change
 can alter output mid-PR with no code change.
 
 ## Decision
@@ -42,7 +42,7 @@ Pin every build toolchain to an exact version, bump deliberately:
 | Node | `22` across `mise.toml` and all workflows |
 
 Each pin equals the version CI already resolved at the time of this ADR, so
-adopting them is behaviour-neutral — it only locks the floor.
+adopting them is behaviour-neutral: it only locks the floor.
 
 ## Bump procedure
 
@@ -60,12 +60,12 @@ adopting them is behaviour-neutral — it only locks the floor.
 
 ## History
 
-- **2026-07-03 — `ssg` `0.0.44` → `0.0.46`.** 0.0.46 tightened RSS validation:
+- **2026-07-03: `ssg` `0.0.44` → `0.0.46`.** 0.0.46 tightened RSS validation:
   it derives the channel `<link>` from each post's `permalink` and aborts with
   `channel.link is missing` when absent. ~963 older locale posts (2018–2024)
   predate the permalink convention, so the bump required a build-time
   `permalink` backfill (`scripts/postbuild/backfill_permalink.py`, run on the
-  `_posts_build` copy — committed source is untouched) rather than editing the
+  `_posts_build` copy: committed source is untouched) rather than editing the
   archive. The residual `structured_data: title` and `news_sitemap: day`
   messages are non-fatal warnings (present on 0.0.44 too) and do not block the
   build. Bumped across all five workflows + `Makefile` + `mise.toml` + `README`.

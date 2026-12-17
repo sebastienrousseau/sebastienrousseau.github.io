@@ -84,7 +84,7 @@ keywords: "بلاک‌چین گواهی‌شده، دفترکل توزیع‌ش�
 | **پیشرفت ISO/IEC TC 307** | گذار از گزارش‌های فنی ISO/TR به طرح‌های گواهیِ رسمی | نخستین چارچوب استانداردشده برای گواهیِ موتورهای دفترکل توزیع‌شده را تثبیت می‌کند | **ISO/IEC JTC 1 / SC 44** (فناوری‌های دفترکل توزیع‌شده) |
 | **فاز نمونه‌اولیهٔ پروژه Agorá** | بیش از ۴۰ بانک تجاری مشارکت‌کننده؛ آزمایش دفترکل یکپارچهٔ سپرده‌های توکنی‌شده | انتقال پایاپای فرامرزی از پیام‌رسانی (SWIFT) به تسویهٔ اتمیکِ توکنی‌شده | **مرکز نوآوری بانک تسویه بین‌المللی (BIS)** |
 | **ممیزی شخص ثالثِ DORA Article 30** | ممیزیِ ۱۰۰٪ ارائه‌دهندگان گره و میزبانان زیرساخت در برابر معیارهای امنیتی | «گره‌های اعتبارسنجِ سایه» را حذف می‌کند؛ شفافیت کامل زنجیره تأمین را الزامی می‌کند | **مقامات نظارتی اروپا (ESA)** |
-| **ISO/IEC 42001 (حاکمیت هوش مصنوعی)** | تغییرناپذیرسازیِ رمزنگارانهٔ مدل هوش مصنوعی و گزارش‌های آموزش روی زنجیره | بلاک‌چین را به‌عنوان دفترکل مدارک تغییرناپذیر («ستون فقرات ممیزی») برای یادگیری ماشین به‌کار می‌گیرد | **ISO/IEC 42001:2023** (فناوری اطلاعات — هوش مصنوعی) |
+| **ISO/IEC 42001 (حاکمیت هوش مصنوعی)** | تغییرناپذیرسازیِ رمزنگارانهٔ مدل هوش مصنوعی و گزارش‌های آموزش روی زنجیره | بلاک‌چین را به‌عنوان دفترکل مدارک تغییرناپذیر («ستون فقرات ممیزی») برای یادگیری ماشین به‌کار می‌گیرد | **ISO/IEC 42001:2023** (فناوری اطلاعات، هوش مصنوعی) |
 | **کفایت سرمایه Basel III** | کاهش بافرهای سرمایهٔ ریسک عملیاتی بر پایهٔ کاهش پیچیدگیِ مستند | چارچوب‌های استانداردشدهٔ ریسک عملیاتی به‌طور مستقیم به تاب‌آوریِ راستی‌آزمایی‌شدهٔ دفترکل اعتبار می‌دهند | **کمیته بازل در نظارت بانکی (BCBS)** |
 
 ## ۰۵. «ستون فقرات ممیزی» هوش مصنوعی: هوشِ احتمالاتی روی زیرساخت معین
@@ -114,17 +114,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1، Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2، Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3، Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4، Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -135,7 +135,7 @@ sequenceDiagram
 
 برای پیمودن موفقیت‌آمیز گذار از اعتماد سازمانی به اعتماد زیرساختی، مدیران اجرایی و مدیران ارشد بانک باید بی‌درنگ چهار دستورالعمل کلیدی را اجرا کنند:
 
-1. **الزام ممیزی دفترکل در مدیریت ریسک سازمانی (ERM)**: سیاستی را اعمال کنید که بر اساس آن هیچ سکوی دفترکل توزیع‌شده‌ای — چه خصوصی، عمومی یا مبتنی بر کنسرسیوم — نباید برای کارکردهای بحرانی یا مهم (CIF‌ها) مستقر شود مگر آنکه در برابر **معماری شاخص بلاک‌چین گواهی‌شده** پنج‌لایه‌ای ممیزی شده باشد (حداقل CMM سطح ۳).
+1. **الزام ممیزی دفترکل در مدیریت ریسک سازمانی (ERM)**: سیاستی را اعمال کنید که بر اساس آن هیچ سکوی دفترکل توزیع‌شده‌ای، چه خصوصی، عمومی یا مبتنی بر کنسرسیوم، نباید برای کارکردهای بحرانی یا مهم (CIF‌ها) مستقر شود مگر آنکه در برابر **معماری شاخص بلاک‌چین گواهی‌شده** پنج‌لایه‌ای ممیزی شده باشد (حداقل CMM سطح ۳).
 2. **یکپارچه‌سازی بلاک‌چین‌ها به‌عنوان ستون فقرات مدارکِ هوش مصنوعیِ ISO 42001**: به مدیر ارشد ریسک و معمار ارشد هوش مصنوعی دستور دهید تمام مدل‌های یادگیری ماشینِ پرتأثیر را با یک بلاک‌چین گواهی‌شده یکپارچه کنند و یک دفترکل ممیزیِ دستکاری‌آشکار از نسخه‌های مدل، وزن‌ها، ورودی‌ها و تصمیم‌ها بسازند.
 3. **ممیزی زنجیره تأمین گره‌های اعتبارسنج (DORA Article 30)**: از بخش تدارکات بخواهید تمام نهادهای شخص ثالث که میزبانِ گره‌های اعتبارسنج هستند یا میزبانی ابری برای شبکه‌های DLT را مدیریت می‌کنند ممیزی کند و سازگاری با همان استانداردهای امنیت سایبری و تاب‌آوری عملیاتی را که برای گره‌های ابری داخلی بانک اعمال می‌شود، الزامی سازد.
 4. **همسوسازی معماری‌های دفترکل با CPMI-IOSCO و BCBS 239**: به تیم مهندسی سکو دستور دهید تله‌متری خروجی دفترکل را مستقیماً با الزامات گزارش‌دهی داده‌ای **BCBS 239** همسو کند و اطمینان یابد که پارامترهای اجماع و نهایی‌شدن تسویه به‌طور دقیق با **CPMI-IOSCO Principles 8 و 9** سازگارند.
@@ -158,8 +158,8 @@ sequenceDiagram
 
 * Basel Committee on Banking Supervision (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Bank for International Settlements. Available at: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures and Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Bank for International Settlements. Available at: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* European Banking Authority (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Available at: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* European Banking Authority (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Available at: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * European Parliament and Council of the European Union, 2022. *Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)*. Brussels: Official Journal of the European Union. Available at: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023، Information technology، Artificial intelligence، Management system*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* ISO/IEC Technical Committee 307, 2020. *ISO/IEC 22739:2020، Blockchain and distributed ledger technologies، Vocabulary*. Geneva: International Organization for Standardization. Available at: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Available at: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""The /speaking/ page generator — the largest untested file in the tree.
+"""The /speaking/ page generator: the largest untested file in the tree.
 
 scripts/generators/build_speaking.py had 295 uncovered statements. It renders
 a public page section by section from front matter, so the properties that
@@ -96,7 +96,7 @@ def test_arrow_is_hidden_from_screen_readers() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Empty-input contract — an absent section renders nothing at all
+# Empty-input contract: an absent section renders nothing at all
 # ---------------------------------------------------------------------------
 
 
@@ -120,7 +120,7 @@ def test_employers_renders_each_name_escaped() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Stats — the KPI guard
+# Stats: the KPI guard
 # ---------------------------------------------------------------------------
 
 
@@ -292,7 +292,7 @@ def test_every_remaining_section_renders_nothing_when_its_data_is_absent(name, c
     """Each call is written out rather than guessed from the signature.
 
     A first version caught TypeError and retried with an extra argument,
-    which fed "/contact/" to _biography as its BODY HTML — the section then
+    which fed "/contact/" to _biography as its BODY HTML: the section then
     rendered, and the test failed for a reason that had nothing to do with
     the contract it was checking.
     """
@@ -308,7 +308,7 @@ def test_biography_renders_nothing_without_body_html() -> None:
 
 
 # ---------------------------------------------------------------------------
-# Head patching — every mutation verifies it matched, and fails the build if
+# Head patching: every mutation verifies it matched, and fails the build if
 # not. These guards exist because the shell is a fork of the articles hub: if
 # that markup changes, the page would otherwise ship with the articles hub's
 # title and social copy and nothing would say so.
@@ -328,9 +328,9 @@ _SHELL_HEAD = (
 
 
 def test_patch_head_rewrites_title_and_social_copy() -> None:
-    out = bs._patch_head(_SHELL_HEAD, "Speaking", "Speaking — SEO", "A description")
+    out = bs._patch_head(_SHELL_HEAD, "Speaking", "Speaking: SEO", "A description")
     assert "<title>Speaking</title>" in out
-    assert 'content="Speaking — SEO"' in out
+    assert 'content="Speaking: SEO"' in out
     assert "A description" in out
     assert "<body>b</body>" in out, "the body must be returned untouched"
 
@@ -375,7 +375,7 @@ def test_patch_head_replaces_the_stale_web_app_title() -> None:
 
 
 def test_patch_head_tolerates_an_absent_web_app_title() -> None:
-    """Absence means nothing stale to fix — not a reason to fail the build."""
+    """Absence means nothing stale to fix: not a reason to fail the build."""
     shell = _SHELL_HEAD.replace('<meta name="apple-mobile-web-app-title" content="Articles">', "")
     assert bs._patch_head(shell, "T", "S", "D")
 
@@ -392,7 +392,7 @@ def test_patch_head_leaves_exactly_one_description_and_viewport() -> None:
 
 
 def test_patch_head_keeps_one_theme_color_per_media_condition() -> None:
-    """The light/dark pair is one set, not a duplicate — collapsing it to a
+    """The light/dark pair is one set, not a duplicate: collapsing it to a
     single tag would break the dark-mode colour."""
     shell = _SHELL_HEAD.replace(
         "</head>",
@@ -426,3 +426,14 @@ def test_no_committed_talk_claims_delivered() -> None:
     html = bs._keynotes(data, "#")
     assert html.count("Available to book") + html.count("New for 2026") == len(talks)
     assert "Delivered" not in html
+
+
+def test_meta_description_keeps_a_short_text_whole() -> None:
+    assert bs._meta_description("  Short   text.  ") == "Short text."
+
+
+def test_meta_description_cuts_a_long_text_at_a_word() -> None:
+    text = "word " * 60
+    out = bs._meta_description(text, limit=23)
+    assert out == "word word word word"
+    assert bs._meta_description("x" * 30 + ", tail", limit=31) == "x" * 30

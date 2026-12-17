@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Verification of Payee în producție: nouă luni de potriviri aproximative, fișiere în masă și răspundere nefacturată
 
-**Verificarea beneficiarului a încetat să fie un produs în ziua în care a devenit o obligație.** De la 9 octombrie 2025, fiecare prestator de servicii de plată dintr-un stat membru al zonei euro trebuie să ofere Verification of Payee pentru transferurile credit, gratuit, conform Regulation (EU) 2024/886. Verificarea în sine nu este dificilă: compari un nume cu numele deținut pe cont și răspunzi. Dificil s-a dovedit tot ce o înconjoară — un buget de răspuns de cinci secunde, un răspuns intermediar care nu este nici da, nici nu, fișiere corporative care trebuie desfăcute înainte de a putea fi verificate și o graniță a răspunderii pe care nici regulamentul, nici rulebook-ul schemei nu o trasează.
+**Verificarea beneficiarului a încetat să fie un produs în ziua în care a devenit o obligație.** De la 9 octombrie 2025, fiecare prestator de servicii de plată dintr-un stat membru al zonei euro trebuie să ofere Verification of Payee pentru transferurile credit, gratuit, conform Regulation (EU) 2024/886. Verificarea în sine nu este dificilă: compari un nume cu numele deținut pe cont și răspunzi. Dificil s-a dovedit tot ce o înconjoară: un buget de răspuns de cinci secunde, un răspuns intermediar care nu este nici da, nici nu, fișiere corporative care trebuie desfăcute înainte de a putea fi verificate și o graniță a răspunderii pe care nici regulamentul, nici rulebook-ul schemei nu o trasează.
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Este o utilitate, nu o funcționalitate.</strong> Article 5c din Regulation (EU) 2024/886 impune serviciul gratuit și se aplică tuturor transferurilor credit SEPA din domeniul de aplicare, nu doar celor instant. Nu există un nivel premium de vândut.</li>
   <li><strong>Răspunsul intermediar este cel greu.</strong> Potrivire și Fără potrivire sunt simple operațional. „Potrivirea aproximativă” îi pasează plătitorului o decizie de judecată, iar designul acelui singur ecran hotărăște dacă controlul funcționează sau este dezvățat.</li>
-  <li><strong>Fișierele în masă au rupt modelul.</strong> Un fișier corporativ nu este o singură plată. Trebuie desfăcut în cereri individuale, fiecare cu răspuns în plafonul de cinci secunde al schemei — de aceea regulamentul acordă neconsumatorilor o renunțare la serviciu, și de aceea acea renunțare este acum adevăratul punct de control.</li>
+  <li><strong>Fișierele în masă au rupt modelul.</strong> Un fișier corporativ nu este o singură plată. Trebuie desfăcut în cereri individuale, fiecare cu răspuns în plafonul de cinci secunde al schemei: de aceea regulamentul acordă neconsumatorilor o renunțare la serviciu, și de aceea acea renunțare este acum adevăratul punct de control.</li>
   <li><strong>Răspunderea s-a mutat fără să fie reevaluată.</strong> Rulebook-ul definește răspunsuri, nu consecințe. O bancă ce a avertizat și un plătitor care a continuat se ceartă acum pe o graniță pe care nici contractul, nici regulamentul nu o enunță precis.</li>
 </ul>
 <p class="post-lead-related"><strong>Lecturi conexe:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Plăți agentice în sectorul bancar: consimțământ, răspundere și noul UX de plată</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">Banca multi-rail în 2026</a>.</p>
@@ -118,26 +118,26 @@ Este **gratuită pentru plătitor**. Article 5c nu lasă loc pentru un nivel pre
 
 Nu este **limitată la plățile instant**. Deși instrumentul a sosit în interiorul Regulamentului privind plățile instant, obligația de verificare se atașează transferurilor credit din domeniul de aplicare în general, inclusiv transferurilor credit SEPA standard. Instituțiile care și-au dimensionat programul doar pentru SCT Inst au descoperit o suprafață de integrare semnificativ mai mare decât cea planificată.
 
-Este **încadrată în timp**. Schema European Payments Council fixează un plafon de cinci secunde pentru ca PSP-ul solicitant să obțină un răspuns, cu o țintă substanțial mai rapidă în operare normală. Cifra nu este un obiectiv de nivel de serviciu pe care banca îl negociază intern. Este un termen al schemei, iar tot ce se află în amonte — UX-ul de inițiere a plății, timeout-urile de canal, politica de reîncercare, procesarea fișierelor — trebuie să încapă în el.
+Este **încadrată în timp**. Schema European Payments Council fixează un plafon de cinci secunde pentru ca PSP-ul solicitant să obțină un răspuns, cu o țintă substanțial mai rapidă în operare normală. Cifra nu este un obiectiv de nivel de serviciu pe care banca îl negociază intern. Este un termen al schemei, iar tot ce se află în amonte (UX-ul de inițiere a plății, timeout-urile de canal, politica de reîncercare, procesarea fișierelor) trebuie să încapă în el.
 
 Consecința este structurală. Verificarea a devenit o utilitate comună, cu un buget de latență fix și fără linie de venit. Este un cost al operării unui cont de plăți.
 
 ## Ce cere schema în realitate
 
-Schema EPC definește schimbul de mesaje și, esențial, vocabularul răspunsului. PSP-ul solicitant întreabă; PSP-ul care răspunde — cel care deține contul din spatele IBAN — răspunde cu o clasificare, nu cu numele complet al titularului de cont.
+Schema EPC definește schimbul de mesaje și, esențial, vocabularul răspunsului. PSP-ul solicitant întreabă; PSP-ul care răspunde, cel care deține contul din spatele IBAN, răspunde cu o clasificare, nu cu numele complet al titularului de cont.
 
 ### Tabelul 1: Tipuri de răspuns și ce obligă fiecare
 
 | Răspuns | Ce înseamnă | Ce vede plătitorul | Ce trebuie să poată dovedi PSP-ul |
 | ---- | ---- | ---- | ---- |
 | **Potrivire** | Numele furnizat corespunde numelui deținut pe cont | Continuă fără fricțiune | Că verificarea a fost efectuată și răspunsul înregistrat |
-| **Potrivire aproximativă** | Numele corespund îndeaproape, dar nu exact — abreviere, nume comercial, elemente inversate | Un avertisment și, în designul schemei, numele efectiv deținut, astfel încât plătitorul să poată decide | Șirul exact afișat, marca temporală și alegerea ulterioară a plătitorului |
+| **Potrivire aproximativă** | Numele corespund îndeaproape, dar nu exact: abreviere, nume comercial, elemente inversate | Un avertisment și, în designul schemei, numele efectiv deținut, astfel încât plătitorul să poată decide | Șirul exact afișat, marca temporală și alegerea ulterioară a plătitorului |
 | **Fără potrivire** | Numele nu corespunde contului | Un avertisment explicit înainte de autorizare | Conținutul avertismentului și ignorarea avertismentului, dacă a avut loc |
 | **Verificare imposibilă** | Niciun răspuns în fereastră sau partea care răspunde nu poate deservi cererea | O declarație neutră că verificarea nu a putut fi finalizată | De ce a eșuat și că plătitorul a fost informat |
 
-Al patrulea rând este cel pe care majoritatea programelor l-au subproiectat. Un timeout nu este o eroare internă de înghițit. Este un rezultat al schemei, cu o informare obligatorie, și se va produce — în timpul incidentelor la PSP-ul care răspunde, la degradarea RVM sau la simpla variație de rețea în apropierea plafonului.
+Al patrulea rând este cel pe care majoritatea programelor l-au subproiectat. Un timeout nu este o eroare internă de înghițit. Este un rezultat al schemei, cu o informare obligatorie, și se va produce: în timpul incidentelor la PSP-ul care răspunde, la degradarea RVM sau la simpla variație de rețea în apropierea plafonului.
 
-Interoperabilitatea este asigurată prin **mecanisme de rutare și/sau verificare**. Un PSP se poate conecta la contrapărți printr-un RVM în loc să construiască accesibilitate bilaterală către fiecare instituție din SEPA, iar RVM-urile trebuie să parcurgă un proces de calificare EPC. Aceasta a fost decizia de arhitectură corectă — alternativa este o rețea imposibil de construit — dar introduce un terț concentrat în calea de autorizare a unui serviciu de plată reglementat. Locul acestui fapt este în registrul de informații DORA și în analiza riscului de concentrare, nu doar într-un dosar de furnizor.
+Interoperabilitatea este asigurată prin **mecanisme de rutare și/sau verificare**. Un PSP se poate conecta la contrapărți printr-un RVM în loc să construiască accesibilitate bilaterală către fiecare instituție din SEPA, iar RVM-urile trebuie să parcurgă un proces de calificare EPC. Aceasta a fost decizia de arhitectură corectă, alternativa este o rețea imposibil de construit, dar introduce un terț concentrat în calea de autorizare a unui serviciu de plată reglementat. Locul acestui fapt este în registrul de informații DORA și în analiza riscului de concentrare, nu doar într-un dosar de furnizor.
 
 ## Potrivirea aproximativă este toată problema
 
@@ -153,19 +153,19 @@ Două angajamente de design schimbă semnificativ rezultatul.
 
 **Fă ignorarea avertismentului deliberată și înregistrată.** Decizia plătitorului după un avertisment este cel mai important artefact pe care îl produce interacțiunea. Ea stabilește cine suportă pierderea. Trebuie să fie un act explicit, capturat împreună cu șirul exact afișat, nu o consecință implicită a apăsării aceluiași buton ca întotdeauna.
 
-**Apoi măsoară ceea ce contează cu adevărat.** Nu numărul de avertismente ridicate, ci proporția celor ignorate — și, dintre acestea, câte au fost ulterior contestate. O rată mare de ignorare pe plăți autentice înseamnă că potrivirea este prea strictă. O rată mare de contestații între ignorări înseamnă că avertismentul nu este citit.
+**Apoi măsoară ceea ce contează cu adevărat.** Nu numărul de avertismente ridicate, ci proporția celor ignorate: și, dintre acestea, câte au fost ulterior contestate. O rată mare de ignorare pe plăți autentice înseamnă că potrivirea este prea strictă. O rată mare de contestații între ignorări înseamnă că avertismentul nu este citit.
 
 ## Fișierele în masă au rupt modelul, iar renunțarea la serviciu a devenit controlul
 
 Plățile individuale de retail nu au fost niciodată cazul greu. Fișierele corporative de plăți au fost.
 
-Un client corporativ depune un fișier de plăți — de obicei un `pain.001` — care conține sute sau mii de transferuri credit. Verificarea nu operează pe fișiere. Operează pe beneficiari. Banca trebuie deci să desfacă fișierul, să ridice o cerere pe linie și să colecteze răspunsurile, fiecare supus aceluiași plafon de cinci secunde, înainte ca fișierul să poată fi eliberat. Clarificările schemei privind furnizarea pe fișiere în masă există tocmai pentru că acest lucru nu era evident din textul regulamentului.
+Un client corporativ depune un fișier de plăți: de obicei un `pain.001`: care conține sute sau mii de transferuri credit. Verificarea nu operează pe fișiere. Operează pe beneficiari. Banca trebuie deci să desfacă fișierul, să ridice o cerere pe linie și să colecteze răspunsurile, fiecare supus aceluiași plafon de cinci secunde, înainte ca fișierul să poată fi eliberat. Clarificările schemei privind furnizarea pe fișiere în masă există tocmai pentru că acest lucru nu era evident din textul regulamentului.
 
 Regulamentul a anticipat presiunea. Utilizatorii de servicii de plată care nu sunt consumatori pot renunța la serviciul de verificare atunci când depun mai multe ordine de plată ca pachet și pot reveni asupra renunțării. Acea singură prevedere poartă acum o parte disproporționată din sarcina operațională și merită tratată ca un control, nu ca o comoditate.
 
 Pentru echipele de corporate banking decurg două consecințe.
 
-Renunțarea la serviciu este o **decizie de risc luată o dată și moștenită de mii de ori**. Un trezorier care renunță la verificare pentru depunerea în masă a eliminat un control antifraudă din fiecare plată din fiecare fișier viitor, până când decizia este reexaminată. Ar trebui să aibă cadența de revizuire a unei modificări de mandat, cu un titular numit, o expirare și o reatestare periodică — nu o bifă pusă la înrolare și nemaivăzută niciodată.
+Renunțarea la serviciu este o **decizie de risc luată o dată și moștenită de mii de ori**. Un trezorier care renunță la verificare pentru depunerea în masă a eliminat un control antifraudă din fiecare plată din fiecare fișier viitor, până când decizia este reexaminată. Ar trebui să aibă cadența de revizuire a unei modificări de mandat, cu un titular numit, o expirare și o reatestare periodică: nu o bifă pusă la înrolare și nemaivăzută niciodată.
 
 **Răspunsul mai bun este în amonte.** Verificarea la depunerea fișierului este punctul greșit din ciclul de viață: beneficiarul a fost adăugat în ERP sau în sistemul de trezorerie cu săptămâni înainte, iar acolo își face un număr de cont substituit paguba. Rularea verificării la înrolarea beneficiarului și la orice modificare ulterioară a coordonatelor bancare mută controlul în momentul modificării, scoate complet presiunea de latență din rularea plăților și produce un volum mult mai mic de verificări pentru o decizie cu valoare mult mai mare. Băncile care oferă verificarea la nivel de beneficiar ca serviciu permanent clienților corporativi rezolvă problema reală; băncile care verifică doar la depunere rezolvă termenul limită.
 
@@ -175,7 +175,7 @@ Schema definește răspunsuri. Nu definește consecințe. În acel gol se vor a�
 
 Ia în calcul secvența devenită curentă. O bancă ridică un avertisment de potrivire aproximativă. Plătitorul continuă. Banii ajung la un fraudator. Banca și-a îndeplinit obligația cu precizie și o poate dovedi. Plătitorul spune că avertismentul a fost ambiguu și că nu i s-a spus ce era de fapt în neregulă.
 
-Ambele poziții sunt sustenabile, și tocmai asta e problema. Regulamentul impune serviciul și, atunci când un PSP nu îl furnizează, prevede consecințe pentru pierderea rezultată. Nu tranșează cazul în care serviciul a funcționat, avertismentul a fost afișat, iar omul a decis greșit. Implementările naționale, deciziile ombudsmanilor și — în timp — jurisprudența îl vor tranșa neuniform de la un stat membru la altul.
+Ambele poziții sunt sustenabile, și tocmai asta e problema. Regulamentul impune serviciul și, atunci când un PSP nu îl furnizează, prevede consecințe pentru pierderea rezultată. Nu tranșează cazul în care serviciul a funcționat, avertismentul a fost afișat, iar omul a decis greșit. Implementările naționale, deciziile ombudsmanilor și, în timp, jurisprudența îl vor tranșa neuniform de la un stat membru la altul.
 
 Pentru instituțiile care preferă să modeleze acel rezultat decât să îl primească decurg trei lucruri.
 
@@ -196,7 +196,7 @@ Pentru instituțiile deja în producție, munca de acum este consolidare, nu liv
 5. **Reatestează fiecare renunțare pentru fișiere în masă.** Pune-i o expirare. Numește un titular. Fă din reînnoire o decizie, nu o absență de decizie.
 6. **Pregătește-te pentru tranșa din afara zonei euro.** Prestatorii din afara zonei euro intră în domeniul de aplicare pe un calendar ulterior care se întinde până în 2027. Instituțiile care operează în ambele ar trebui să construiască o singură capabilitate, nu două.
 
-Regulamentul a eliminat alegerea privind verificarea. Ce rămâne este în întregime o chestiune de cât de bine — iar diferența dintre o implementare care reduce frauda și una care doar mulțumește un auditor se vede în trei locuri: ecranul de potrivire aproximativă, registrul renunțărilor pentru fișiere în masă și traseul de probe din spatele unei ignorări.
+Regulamentul a eliminat alegerea privind verificarea. Ce rămâne este în întregime o chestiune de cât de bine: iar diferența dintre o implementare care reduce frauda și una care doar mulțumește un auditor se vede în trei locuri: ecranul de potrivire aproximativă, registrul renunțărilor pentru fișiere în masă și traseul de probe din spatele unei ignorări.
 
 ## Întrebări frecvente
 
@@ -204,7 +204,7 @@ Regulamentul a eliminat alegerea privind verificarea. Ce rămâne este în într
 Nu. Deși cerința a fost introdusă prin Regulamentul privind plățile instant, obligația de verificare se atașează transferurilor credit din domeniul de aplicare în general, inclusiv transferurilor credit SEPA standard, nu doar SCT Inst. Programele dimensionate exclusiv pentru plăți instant au subestimat suprafața de integrare.
 
 **Poate o bancă să taxeze Verification of Payee?**  
-Nu plătitorului, pentru serviciul cerut de Article 5c — regulamentul îl impune gratuit. Serviciile adiacente care depășesc obligația, cum ar fi verificarea beneficiarilor la înrolare sau la modificarea coordonatelor bancare pentru clienții corporativi, se află în afara acelei constrângeri și acolo există în mod legitim o propunere comercială.
+Nu plătitorului, pentru serviciul cerut de Article 5c: regulamentul îl impune gratuit. Serviciile adiacente care depășesc obligația, cum ar fi verificarea beneficiarilor la înrolare sau la modificarea coordonatelor bancare pentru clienții corporativi, se află în afara acelei constrângeri și acolo există în mod legitim o propunere comercială.
 
 **Ce se întâmplă dacă instituția care răspunde nu răspunde la timp?**  
 Schema fixează un maxim de cinci secunde pentru ca PSP-ul solicitant să obțină un răspuns. Un timeout produce un rezultat „verificare imposibilă”, care este un rezultat definit despre care plătitorul trebuie informat, nu o eroare internă de suprimat. Fiecare instituție trebuie să decidă, pe canal, dacă acel rezultat blochează, avertizează sau lasă să continue.
@@ -221,6 +221,6 @@ Nu automat și nu uniform. Regulamentul impune serviciul; nu rezolvă cazul în 
 * European Central Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: European Central Bank. Disponibil la: [European Central Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "European Central Bank, 2026.").  
 * European Commission, 2025\. *Clarification of requirements of the Instant Payments Regulation*. Bruxelles: Direcția Generală Stabilitate Financiară, Servicii Financiare și Uniunea Piețelor de Capital. Disponibil la: [European Commission, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "European Commission, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee scheme*. Bruxelles: EPC. Disponibil la: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee scheme rulebook — frequently asked questions*. Bruxelles: EPC. Disponibil la: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee scheme rulebook: frequently asked questions*. Bruxelles: EPC. Disponibil la: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Clarifications about the provision of VOP services for bulk files*. Bruxelles: EPC. Disponibil la: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms for the Verification of Payee scheme*. Bruxelles: EPC. Disponibil la: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

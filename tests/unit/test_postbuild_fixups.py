@@ -10,7 +10,7 @@ whole safety property, and nothing checked it.
 
 fix_lang_switcher rewrites the language menu's hrefs from the page's own
 hreflang links. Get it wrong and every locale switch on the site points at the
-wrong page — silently, since the links still resolve.
+wrong page: silently, since the links still resolve.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ import fix_escaped_ssg_html as esc
 import fix_lang_switcher as sw
 
 # ---------------------------------------------------------------------------
-# fix_escaped_ssg_html — head
+# fix_escaped_ssg_html: head
 # ---------------------------------------------------------------------------
 
 
@@ -44,7 +44,7 @@ def test_repair_head_keeps_the_first_of_a_leaked_duplicate() -> None:
 
 
 def test_repair_head_does_not_dedupe_legitimately_repeating_metas() -> None:
-    """theme-color appears twice on purpose — light and dark."""
+    """theme-color appears twice on purpose: light and dark."""
     head = (
         "<head>"
         '<meta name="theme-color" content="#fff" media="(prefers-color-scheme: light)">'
@@ -62,7 +62,7 @@ def test_repair_head_leaves_property_metas_alone() -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_escaped_ssg_html — body
+# fix_escaped_ssg_html: body
 # ---------------------------------------------------------------------------
 
 
@@ -108,7 +108,7 @@ def test_repair_body_fixes_outside_a_pre_but_not_inside_it() -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_escaped_ssg_html — whole document
+# fix_escaped_ssg_html: whole document
 # ---------------------------------------------------------------------------
 
 
@@ -138,7 +138,7 @@ def test_repair_is_idempotent() -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_lang_switcher — path extraction
+# fix_lang_switcher: path extraction
 # ---------------------------------------------------------------------------
 
 
@@ -160,7 +160,7 @@ def test_path_of_passes_through_a_relative_href() -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_lang_switcher — alternates
+# fix_lang_switcher: alternates
 # ---------------------------------------------------------------------------
 
 
@@ -187,7 +187,7 @@ def test_alternates_on_a_page_with_no_hreflang_links() -> None:
 
 
 # ---------------------------------------------------------------------------
-# fix_lang_switcher — rewrite
+# fix_lang_switcher: rewrite
 # ---------------------------------------------------------------------------
 
 

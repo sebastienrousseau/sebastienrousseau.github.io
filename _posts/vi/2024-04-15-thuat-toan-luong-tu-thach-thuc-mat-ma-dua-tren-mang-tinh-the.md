@@ -1,7 +1,7 @@
 ---
 title: 'Thuật toán lượng tử thách thức mật mã dựa trên mạng tinh thể'
 subtitle: 'Bài báo của Yilei Chen làm rung chuyển nền tảng PQC'
-description: 'Một thuật toán lượng tử mới giải quyết vấn đề Lattice-LWE — cơ sở của CRYSTALS-Kyber. Điều này có ý nghĩa gì cho mật mã hậu lượng tử?'
+description: 'Một thuật toán lượng tử mới giải quyết vấn đề Lattice-LWE: cơ sở của CRYSTALS-Kyber. Điều này có ý nghĩa gì cho mật mã hậu lượng tử?'
 date: 'April 15, 2024'
 language: 'vi-VN'
 locale: 'vi_VN'
@@ -12,7 +12,7 @@ keywords: 'mạng tinh thể, LWE, lượng tử, Yilei Chen, PQC, Kyber, mật 
 
 ![Mạng tinh thể bị tấn công](https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Bài báo của Yilei Chen công bố tháng 4 năm 2024 đề xuất một thuật toán lượng tử có thể giải Lattice-LWE — bài toán cơ sở cho CRYSTALS-Kyber và phần lớn mật mã hậu lượng tử. Nếu đúng, đây sẽ là một cú đánh nghiêm trọng cho NIST PQC.
+> **TL;DR.** Bài báo của Yilei Chen công bố tháng 4 năm 2024 đề xuất một thuật toán lượng tử có thể giải Lattice-LWE: bài toán cơ sở cho CRYSTALS-Kyber và phần lớn mật mã hậu lượng tử. Nếu đúng, đây sẽ là một cú đánh nghiêm trọng cho NIST PQC.
 >
 > **Điểm chính**
 >
@@ -77,10 +77,10 @@ Sự kiện Chen, dù đã rút lại, nhắc nhở rằng:
 Các ngân hàng đang chuyển sang PQC nên:
 
 1. **Theo dõi** các phát triển trong mã hoá lattice.
-2. **Xây dựng tính linh hoạt mật mã** vào hạ tầng — không hard-code Kyber.
+2. **Xây dựng tính linh hoạt mật mã** vào hạ tầng: không hard-code Kyber.
 3. **Xem xét các sơ đồ hybrid** kết hợp Kyber với một bộ thay thế.
 4. **Giám sát** các nghiên cứu trên các họ PQC khác.
 
 ## Kết luận
 
-Bài báo của Chen, dù đã được rút lại, là một cú gọi tỉnh táo. Mật mã hậu lượng tử không phải là một đích đến — đó là một hành trình. Các tổ chức phải xây dựng hệ thống linh hoạt cho phép cập nhật mật mã khi nghiên cứu phát triển.
+Bài báo của Chen, dù đã được rút lại, là một cú gọi tỉnh táo. Mật mã hậu lượng tử không phải là một đích đến: đó là một hành trình. Các tổ chức phải xây dựng hệ thống linh hoạt cho phép cập nhật mật mã khi nghiên cứu phát triển.

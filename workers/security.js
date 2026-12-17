@@ -18,16 +18,16 @@
  *     primarily for scraping; covers Tor exit ASNs and well-known
  *     headless-Chrome farms).
  *   - Accept Cloudflare's verified-bot signal (`cf.botManagement` is
- *     paid-only — Free gets only `cf.verifiedBotCategory` populated for
+ *     paid-only: Free gets only `cf.verifiedBotCategory` populated for
  *     genuinely verified bots; treat absence as "not verified").
  *
- * All matching is lower-case substring or numeric equality — cheap and
+ * All matching is lower-case substring or numeric equality: cheap and
  * deterministic. No regex backtracking. Updated by hand; rolling cycle
  * via PR rather than per-request fetch.
  */
 
 // Lower-case substring tokens. A User-Agent header containing ANY of these
-// is rejected. Kept short on purpose — every entry adds CPU to every request.
+// is rejected. Kept short on purpose: every entry adds CPU to every request.
 export const UA_DENYLIST = Object.freeze([
   // AI scrapers
   'gptbot',
@@ -37,7 +37,7 @@ export const UA_DENYLIST = Object.freeze([
   'claude-web',
   'anthropic-ai',
   'perplexitybot',
-  'ccbot',           // Common Crawl — high-volume scraper
+  'ccbot',           // Common Crawl: high-volume scraper
   'meta-externalagent',
   'bytespider',      // ByteDance
   'diffbot',
@@ -77,7 +77,7 @@ export const ASN_DENYLIST = Object.freeze(new Set([
  * Return true if the request should be rejected before reaching a
  * KV-write path. Cheap O(N) where N = UA_DENYLIST length.
  *
- * @param {Request} request — Cloudflare Request with optional cf object.
+ * @param {Request} request: Cloudflare Request with optional cf object.
  * @returns {{ blocked: boolean, reason: string | null }}
  */
 export function classifyRequest(request) {

@@ -52,7 +52,7 @@ RustLogs は、リクエスト、トレース、スパンを通じてコンテ�
 
 ### OpenTelemetry 統合
 
-RustLogs は、OpenTelemetry のトレーシング、メトリクス、ログとシームレスに統合され、現代の観測可能性スタック —— Jaeger、Tempo、Grafana —— と一緒に動作します。
+RustLogs は、OpenTelemetry のトレーシング、メトリクス、ログとシームレスに統合され、現代の観測可能性スタック（Jaeger、Tempo、Grafana）と一緒に動作します。
 
 ## パフォーマンス
 

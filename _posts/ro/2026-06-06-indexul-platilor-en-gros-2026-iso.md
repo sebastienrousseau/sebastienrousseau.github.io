@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Registru vizual pentru schimbarea plăților en gros în 2026 — migrarea mesajelor lasă locul decontării programabile prin ISO 20022, depozite tokenizate, rețele în timp real și atomicitate transfrontalieră."
+banner_alt: "Registru vizual pentru schimbarea plăților en gros în 2026: migrarea mesajelor lasă locul decontării programabile prin ISO 20022, depozite tokenizate, rețele în timp real și atomicitate transfrontalieră."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Toate drepturile rezervate."
 date: "June 6, 2026"
 description: "Un index al pregătirii plăților en gros pentru 2026 care măsoară calitatea datelor ISO 20022, depozitele tokenizate, rețelele în timp real, decontarea transfrontalieră și eficiența lichidității."
-excerpt: "Un cadru-index pentru măsurarea pregătirii plăților en gros în 2026: conformitatea cu adresele structurate ISO 20022 înaintea pragului SWIFT din noiembrie 2026, decontarea în depozite tokenizate, atomicitatea transfrontalieră BIS Project Agorá, orchestrarea rețelelor în timp real și eficiența lichidității. Patru procente — completitudinea datelor structurate, optimalitatea rutării pe rețele, latența finalității decontării și acoperirea coridoarelor Agorá — transformă postura operațiunilor de plăți în dovezi pregătite pentru supraveghere."
+excerpt: "Un cadru-index pentru măsurarea pregătirii plăților en gros în 2026: conformitatea cu adresele structurate ISO 20022 înaintea pragului SWIFT din noiembrie 2026, decontarea în depozite tokenizate, atomicitatea transfrontalieră BIS Project Agorá, orchestrarea rețelelor în timp real și eficiența lichidității. Patru procente (completitudinea datelor structurate, optimalitatea rutării pe rețele, latența finalității decontării și acoperirea coridoarelor Agorá) transformă postura operațiunilor de plăți în dovezi pregătite pentru supraveghere."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Plățile en gros în 2026 se află la intersecția a două schimbări structurale: ISO 20022 forțează datele structurate de plăți în modelul operațional, iar depozitele tokenizate plus BIS Project Agorá împing decontarea transfrontalieră spre rețele atomice, programabile și non-stop. Întrebarea relevantă pentru o bancă în 2026 nu mai este „am migrat mesajele”, ci „sunt operațiunile noastre de plăți măsurabile, rutate și supraveghebile” — iar indexul descompune răspunsul în patru procente exacte: completitudinea datelor structurate, optimalitatea rutării pe rețele, latența finalității decontării și acoperirea coridoarelor Agorá.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Plățile en gros în 2026 se află la intersecția a două schimbări structurale: ISO 20022 forțează datele structurate de plăți în modelul operațional, iar depozitele tokenizate plus BIS Project Agorá împing decontarea transfrontalieră spre rețele atomice, programabile și non-stop. Întrebarea relevantă pentru o bancă în 2026 nu mai este „am migrat mesajele”, ci „sunt operațiunile noastre de plăți măsurabile, rutate și supraveghebile”: iar indexul descompune răspunsul în patru procente exacte: completitudinea datelor structurate, optimalitatea rutării pe rețele, latența finalității decontării și acoperirea coridoarelor Agorá.</p>
 <p class="post-lead-heading"><strong>Concluzii esențiale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Noiembrie 2026 este un termen ferm, nu o recomandare.</strong> SWIFT elimină suportul pentru adrese nestructurate în SR 2026; plățile fără localitate și țară în câmpurile desemnate nu mai trec prin compensare. Costul de reparare, rata de respingere și capacitatea operațională trec toate de la „metrică” la „postură vizibilă pentru supraveghetor”.</li>
   <li><strong>Depozitele tokenizate bat stablecoinii pentru segmentul reglementat en gros.</strong> Păstrează relația bancă-deponent și activul de decontare al băncii centrale, expunând în același timp programabilitatea. Stablecoinii păstrează un rol la periferie; depozitele tokenizate ancorează nucleul.</li>
   <li><strong>BIS Project Agorá este referința de coridor.</strong> Dacă produsul transfrontalier al unei bănci nu poate rula într-un coridor Agorá până în 2027, concurează pe o rețea pe care restul pieței o părăsește deja.</li>
-  <li><strong>Orchestrarea rețelelor în timp real este modelul operațional.</strong> Decizia multi-rețea din 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) nu este „care rețea” — este registrul de politici, profilul de lichiditate și motorul de rutare care alege rețeaua pentru fiecare plată.</li>
-  <li><strong>Măsurați sau veți fi măsurați.</strong> Patru procente — completitudinea datelor structurate, optimalitatea rutării pe rețele, latența finalității decontării, acoperirea coridoarelor Agorá — transformă postura de plăți în dovezi pregătite pentru supraveghere înaintea ferestrei de audit 2026/27.</li>
+  <li><strong>Orchestrarea rețelelor în timp real este modelul operațional.</strong> Decizia multi-rețea din 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) nu este „care rețea”: este registrul de politici, profilul de lichiditate și motorul de rutare care alege rețeaua pentru fiecare plată.</li>
+  <li><strong>Măsurați sau veți fi măsurați.</strong> Patru procente (completitudinea datelor structurate, optimalitatea rutării pe rețele, latența finalității decontării, acoperirea coridoarelor Agorá) transformă postura de plăți în dovezi pregătite pentru supraveghere înaintea ferestrei de audit 2026/27.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ Setul de semnale pentru 2026 nu este o agendă de cercetare. Este o listă de li
 
 | Semnal | Referință G20 / SWIFT / BIS | Implementare tehnică în platformă |
 |---|---|---|
-| **65% dintre mesajele de plată conțin încă adrese nestructurate** | [SWIFT SR 2026 — pragul adresei structurate, noiembrie 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Validare de schemă în middleware-ul de plăți înainte ca mesajul să ajungă la adaptorul SWIFTNet; parsare automată a adresei la intrarea din canalul corporate și din banca corespondentă. |
+| **65% dintre mesajele de plată conțin încă adrese nestructurate** | [SWIFT SR 2026: pragul adresei structurate, noiembrie 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 November 2026 structured address milestone") | Validare de schemă în middleware-ul de plăți înainte ca mesajul să ajungă la adaptorul SWIFTNet; parsare automată a adresei la intrarea din canalul corporate și din banca corespondentă. |
 | **Obiectiv FSB / G20: 75% dintre plățile transfrontaliere finalizate în maximum 1 oră până în 2027** | [Foaia de parcurs FSB pentru plăți transfrontaliere, faza de implementare 2026 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Porți de conversie FX în timp real cu ferestre de lichiditate pre-acordate; cârlige de confirmare T+0 în portalul clientului; motor de rutare care exclude orice coridor care nu poate respecta plicul de 1 oră. |
 | **Obiectiv FSB / G20: cost mediu al tranzacției transfrontaliere sub 1%, retail sub 3%** | [Obiective cantitative FSB / G20 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "FSB cross-border payments implementation phase") | Telemetrie de atribuire a costului pe fiecare coridor (spread FX, comision corespondent, cost de lifting); registru de politici de marjă care semnalează preț neconform înainte de cotare. |
 | **BIS Project Agorá intră în faza de prototip pe șapte bănci centrale + 41 de bănci comerciale** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Specificație de integrare a registrului unificat: nod de registru pentru depozite tokenizate + plan de decontare CBDC en gros + cârlige KYC/AML; pool-uri de lichiditate on-chain dimensionate la cota de coridor a băncii. |
-| **Cadrul „digital money” al Deutsche Bank se cristalizează în arhitectura de client** | [Deutsche Bank — Digital Money: stablecoinii, depozitele tokenizate și CBDC-urile ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | API de decontare agnostic față de portofel, care abstractizează selecția stablecoin / depozit tokenizat / CBDC pentru fiecare plată; condiții programabile evaluate față de registrul de politici al băncii, nu al clientului. |
+| **Cadrul „digital money” al Deutsche Bank se cristalizează în arhitectura de client** | [Deutsche Bank: Digital Money: stablecoinii, depozitele tokenizate și CBDC-urile ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digital Money: stablecoins, tokenised deposits and CBDCs") | API de decontare agnostic față de portofel, care abstractizează selecția stablecoin / depozit tokenizat / CBDC pentru fiecare plată; condiții programabile evaluate față de registrul de politici al băncii, nu al clientului. |
 
 ## Punctul de inflexiune al datelor de plăți
 
 ISO 20022 a trecut de la un proiect de format de mesagerie la un model operațional de calitate a datelor. Dacă datele despre beneficiar, debitor, creditor, agent, localitate, țară, scop și parte sunt slabe, banca va trăi respingeri, reparații, frecare cu sancțiunile, frustrarea clienților și analitică slabă.
 
-**SR 2026 transformă acest lucru într-un contract ferm, nu într-o recomandare.** SWIFT Standards Release 2026 (noiembrie 2026) impune regula adresei structurate la nivel de rețea — mesajele al căror element `<PstlAdr>` nu conține `<TwnNm>` și `<Ctry>` vor fi respinse la recepție de stiva de validare SWIFTNet, nu marcate pentru reparare. Coada de reparații încetează să mai fie o linie de cost back-office și devine un eveniment de eșec al decontării, cu întârziere vizibilă pentru client. Echipele de operațiuni care au tratat SR 2026 ca pe „o îndrumare mai strictă” lucrează după runbook-ul greșit.
+**SR 2026 transformă acest lucru într-un contract ferm, nu într-o recomandare.** SWIFT Standards Release 2026 (noiembrie 2026) impune regula adresei structurate la nivel de rețea: mesajele al căror element `<PstlAdr>` nu conține `<TwnNm>` și `<Ctry>` vor fi respinse la recepție de stiva de validare SWIFTNet, nu marcate pentru reparare. Coada de reparații încetează să mai fie o linie de cost back-office și devine un eveniment de eșec al decontării, cu întârziere vizibilă pentru client. Echipele de operațiuni care au tratat SR 2026 ca pe „o îndrumare mai strictă” lucrează după runbook-ul greșit.
 
 ### Conformitatea datelor structurate de plăți sub ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: Decontare PvP completă
 ```
 
-Decontarea este atomică prin construcție: ambele leg-uri fie se confirmă, fie revin împreună. Finalitatea decontării pe leg-ul CBDC en gros face transferul de depozit tokenizat al băncii comerciale eficace fără risc de corespondent. Registrul unificat este planul de coordonare, nu un sistem de plăți în sine — banca centrală tot emite activul de decontare, iar banca comercială tot înregistrează pasivul depozitului.
+Decontarea este atomică prin construcție: ambele leg-uri fie se confirmă, fie revin împreună. Finalitatea decontării pe leg-ul CBDC en gros face transferul de depozit tokenizat al băncii comerciale eficace fără risc de corespondent. Registrul unificat este planul de coordonare, nu un sistem de plăți în sine: banca centrală tot emite activul de decontare, iar banca comercială tot înregistrează pasivul depozitului.
 
 ## Noul produs de plăți en gros
 

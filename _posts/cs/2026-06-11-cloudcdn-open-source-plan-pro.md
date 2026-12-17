@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Svítící stojan datového centra v noci — symbol zkontrolovatelného, agentně řiditelného open source edge, na kterém CloudCDN staví"
+banner_alt: "Svítící stojan datového centra v noci: symbol zkontrolovatelného, agentně řiditelného open source edge, na kterém CloudCDN staví"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN mění CDN v kryptograficky zabezpečenou, agentně řiditelnou řídicí rovinu na edge — zero-trust MCP brána, Durable Objects, SLSA Level 3, důkazy pro DORA."
+description: "CloudCDN mění CDN v kryptograficky zabezpečenou, agentně řiditelnou řídicí rovinu na edge: zero-trust MCP brána, Durable Objects, SLSA Level 3, důkazy pro DORA."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN mění CDN v kryptograficky zabezpečenou, agentně řiditelnou řídicí rovinu na edge — zero-trust MCP brána, Durable Objects, SLSA Level 3, důkazy pro DORA."
+item_description: "CloudCDN mění CDN v kryptograficky zabezpečenou, agentně řiditelnou řídicí rovinu na edge: zero-trust MCP brána, Durable Objects, SLSA Level 3, důkazy pro DORA."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN mění CDN v kryptograficky zabezpečenou, agentně řiditelnou řídicí rovinu na edge — zero-trust MCP brána, Durable Objects, SLSA Level 3, důkazy pro DORA."
+twitter_description: "CloudCDN mění CDN v kryptograficky zabezpečenou, agentně řiditelnou řídicí rovinu na edge: zero-trust MCP brána, Durable Objects, SLSA Level 3, důkazy pro DORA."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Open source plán AI-nativního edge"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
 
-excerpt: "CloudCDN je open source blueprint pro AI-nativní edge — zero-trust MCP brána se 42 nástroji, atomické omezování rychlosti přes Durable Objects, WebAuthn passkeys, podepsané URL, provenience SLSA Level 3 a 3 185 testů při 100% pokrytí, mapováno na DORA, BCBS 239 a Basel III."
+excerpt: "CloudCDN je open source blueprint pro AI-nativní edge: zero-trust MCP brána se 42 nástroji, atomické omezování rychlosti přes Durable Objects, WebAuthn passkeys, podepsané URL, provenience SLSA Level 3 a 3 185 testů při 100% pokrytí, mapováno na DORA, BCBS 239 a Basel III."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -108,11 +108,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Podnikové technologie v roce 2026 definuje souběh globálně distribuovaného serverless vykonávání a agentní AI. Standardní CDN — postavené pro cache statických souborů a základní směrování provozu — jsou v éře aktivní orchestrace dat v reálném čase strukturálně zastaralé. CloudCDN je open source blueprint, který přetváří edge v aktivní řídicí rovinu: serverless runtimy, stavovou koordinaci přes Cloudflare Durable Objects a zero-trust bránu Model Context Protocol (MCP), která autonomním AI agentům umožňuje provozovat webovou infrastrukturu uvnitř ohraničených, kryptograficky zabezpečených provozních mantinelů.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Podnikové technologie v roce 2026 definuje souběh globálně distribuovaného serverless vykonávání a agentní AI. Standardní CDN, postavené pro cache statických souborů a základní směrování provozu, jsou v éře aktivní orchestrace dat v reálném čase strukturálně zastaralé. CloudCDN je open source blueprint, který přetváří edge v aktivní řídicí rovinu: serverless runtimy, stavovou koordinaci přes Cloudflare Durable Objects a zero-trust bránu Model Context Protocol (MCP), která autonomním AI agentům umožňuje provozovat webovou infrastrukturu uvnitř ohraničených, kryptograficky zabezpečených provozních mantinelů.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ze statické cache na ohraničenou řídicí rovinu.</strong> CloudCDN přesouvá provozní hranici na edge a mění uzly CDN v aktivní politické brány, které vykonávají submilisekundová rozhodnutí o bezpečnosti, směrování a řízení přístupu.</li>
-  <li><strong>Stavová koordinace na edge.</strong> Cloudflare Durable Objects vynucují atomické omezování rychlosti a koordinaci stavu v reálném čase globálně — žádné distribuované race conditions, žádné systémové zneužívání kvót napříč edge regiony.</li>
+  <li><strong>Stavová koordinace na edge.</strong> Cloudflare Durable Objects vynucují atomické omezování rychlosti a koordinaci stavu v reálném čase globálně: žádné distribuované race conditions, žádné systémové zneužívání kvót napříč edge regiony.</li>
   <li><strong>Bezpečná agentní správa infrastruktury přes MCP.</strong> Zero-trust brána vystavuje 42 specializovaných nástrojů MCP a umožňuje AI agentům inspekci, konfiguraci a provoz infrastruktury pod kryptograficky podepsanými mezemi.</li>
   <li><strong>Bezpečnost dodavatelského řetězce jako výstup pipeline.</strong> Provenience buildů SLSA Level 3 přes Sigstore/Cosign a 3 185 unit testů při 100% pokrytí v každém release.</li>
   <li><strong>Důkazy pro představenstvo, ne dashboardy.</strong> Telemetrie z edge se mapuje přímo na odpovědnost představenstva podle článku 5 DORA, rizikový reporting BCBS 239 a kapitálová pravidla operačního rizika Basel III.</li>
@@ -133,7 +133,7 @@ Open source referencí tohoto článku je [cloudcdn.pro ⧉](https://github.com/
 > - **Durable Objects dělají omezování rychlosti atomickým.** Globálně konzistentní vynucování kvót v reálném čase zavírá okno race condition, které eventuálně konzistentní limitery nechávají otevřené útočníkům a vadným agentům.
 > - **Agenti provozují infrastrukturu přes 42 ohraničených nástrojů MCP.** Každé volání je před vykonáním čehokoli validováno proti WebAuthn passkeys, podepsaným payloadům a politice OPA.
 > - **Dodavatelský řetězec je součástí produktu.** Provenience SLSA Level 3 přes Sigstore/Cosign kryptograficky váže každý release na jeho auditovaný zdrojový kód.
-> - **Telemetrie je důkaz compliance.** Operace na edge se mapují na článek 5 DORA, BCBS 239 a kapitál operačního rizika Basel III — přímo, nikoli přes dodatečný reporting.
+> - **Telemetrie je důkaz compliance.** Operace na edge se mapují na článek 5 DORA, BCBS 239 a kapitál operačního rizika Basel III: přímo, nikoli přes dodatečný reporting.
 >
 ---
 
@@ -141,7 +141,7 @@ Open source referencí tohoto článku je [cloudcdn.pro ⧉](https://github.com/
 
 Podnikové IT se v roce 2026 posunulo od statického provisioningu infrastruktury k event-driven orchestraci dat v reálném čase. Posun pohánějí dvě tržní síly.
 
-První je rozmach agentní AI. Autonomní modely a softwaroví agenti dnes vykonávají komplexní provozní úlohy — automatizovanou mitigaci hrozeb, směrovací rozhodnutí, vyrovnávání účetních knih v reálném čase. Nepoužívají dashboardy. Volají nástroje.
+První je rozmach agentní AI. Autonomní modely a softwaroví agenti dnes vykonávají komplexní provozní úlohy: automatizovanou mitigaci hrozeb, směrovací rozhodnutí, vyrovnávání účetních knih v reálném čase. Nepoužívají dashboardy. Volají nástroje.
 
 Druhou je aktivní vymáhání [nařízení o digitální provozní odolnosti (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Nařízení (EU) 2022/2554 o digitální provozní odolnosti finančního sektoru"). Bankovní instituce se už nemohou spoléhat na neprůhledné, proprietární CDN třetích stran. Regulátoři požadují úplnou viditelnost do softwarového dodavatelského řetězce, ověřitelnou schopnost exitu a nezměnitelné kryptografické auditní stopy.
 
@@ -215,28 +215,28 @@ Pro ředitele informační bezpečnosti představují neprůhledné proprietárn
 
 CloudCDN tuto asymetrii nahrazuje plně auditovatelným, open source modelem důvěry postaveným na třech mechanismech:
 
-1. **Matematická provenience buildů.** Podle SLSA Level 3 je každý release kryptograficky vázán na svůj open source repozitář na GitHubu. CISO může ověřit — matematicky, ne smluvně — že binárka běžící na globálních edge uzlech Cloudflare obsahuje přesně auditovaný zdrojový kód.
+1. **Matematická provenience buildů.** Podle SLSA Level 3 je každý release kryptograficky vázán na svůj open source repozitář na GitHubu. CISO může ověřit (matematicky, ne smluvně) že binárka běžící na globálních edge uzlech Cloudflare obsahuje přesně auditovaný zdrojový kód.
 2. **Průběžné, veřejné bezpečnostní audity.** Codebase prochází automatizovanými skeny, veřejným hlášením zranitelností a peer-reviewed audity kódu. Obskurita není kontrola; review ano.
-3. **Žádný vendor lock-in (DORA, článek 28).** DORA vyžaduje, aby banky prokázaly jasnou, otestovanou exit strategii od kritických poskytovatelů třetích stran. Protože CloudCDN je open source a staví na standardních serverless primitivech, instituce mohou migrovat edge konfigurace z Cloudflare na jiné serverless runtimy nebo privátní Kubernetes clustery — a tuto schopnost doložit regulátorovi.
+3. **Žádný vendor lock-in (DORA, článek 28).** DORA vyžaduje, aby banky prokázaly jasnou, otestovanou exit strategii od kritických poskytovatelů třetích stran. Protože CloudCDN je open source a staví na standardních serverless primitivech, instituce mohou migrovat edge konfigurace z Cloudflare na jiné serverless runtimy nebo privátní Kubernetes clustery: a tuto schopnost doložit regulátorovi.
 
 ## Vzor edge v bankovní kvalitě
 
 CloudCDN je navržen tak, aby splňoval compliance standardy globálního finančního sektoru, a mapuje technické operace na edge přímo na rámce, které dohledové orgány skutečně zkoumají:
 
 - **Řízení modelového rizika ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Dohledové pokyny k řízení modelového rizika") / UK PRA SS1/23).** Autonomní modely vykonávající provozní úlohy spadají pod governance modelového rizika. MCP brána CloudCDN zachází s agentními nástroji jako s kvantitativními modely: přísné politické meze, logování v reálném čase a povinné lidské schválení (human-in-the-loop) u akcí s vysokým dopadem.
-- **BCBS 239 (agregace rizikových dat).** Zachycením, otagováním a strukturováním transakčních dat na edge vznikají provozní metriky v reálném čase — v souladu s požadavky BCBS 239 na integritu dat, včasnost a regulatorní dohledatelnost.
+- **BCBS 239 (agregace rizikových dat).** Zachycením, otagováním a strukturováním transakčních dat na edge vznikají provozní metriky v reálném čase: v souladu s požadavky BCBS 239 na integritu dat, včasnost a regulatorní dohledatelnost.
 - **DORA, článek 5 (odpovědnost představenstva).** Představenstvo nese konečnou osobní odpovědnost za provozní odolnost. CloudCDN překládá telemetrii z edge do kvantifikovaných, ověřitelných důkazů, které netechničtí členové představenstva mohou přinést k auditu osobní odpovědnosti.
-- **Kapitál operačního rizika Basel III.** Banky drží regulatorní kapitál proti operačnímu riziku. Automatizovaný DR failover a provenience SLSA Level 3 snižují profil operačního rizika instituce — uchovávají kapitál na rozvaze, nejen uspokojují audit.
+- **Kapitál operačního rizika Basel III.** Banky drží regulatorní kapitál proti operačnímu riziku. Automatizovaný DR failover a provenience SLSA Level 3 snižují profil operačního rizika instituce: uchovávají kapitál na rozvaze, nejen uspokojují audit.
 
 ## Co to znamená podle typu banky
 
 ### Globální systémově významné banky (G-SIB)
 
-G-SIB zpracovávají masivní objemy transakcí napříč více jurisdikcemi. Prioritou je nahradit fragmentované legacy perimetrické kontroly jedinou, jednotnou edge rovinou. Nasazením vzoru CloudCDN může G-SIB globálně standardizovat bezpečnostní politiky, API brány a agentní governance — a generovat důkazní pipelines v souladu s DORA jako vedlejší produkt provozu, nikoli jako čtvrtletní shon.
+G-SIB zpracovávají masivní objemy transakcí napříč více jurisdikcemi. Prioritou je nahradit fragmentované legacy perimetrické kontroly jedinou, jednotnou edge rovinou. Nasazením vzoru CloudCDN může G-SIB globálně standardizovat bezpečnostní politiky, API brány a agentní governance: a generovat důkazní pipelines v souladu s DORA jako vedlejší produkt provozu, nikoli jako čtvrtletní shon.
 
 ### Transakční a korporátní banky
 
-Pro transakční banky je klientský produkt balíkem rychlosti vykonání, bezpečnosti a transparentnosti dat. Vzor CloudCDN těmto bankám umožňuje vystavit korporátním treasurerům bezpečné API dashboardy a sledování hotovosti v reálném čase — odolnou edge pozici, která brání podnikové vklady.
+Pro transakční banky je klientský produkt balíkem rychlosti vykonání, bezpečnosti a transparentnosti dat. Vzor CloudCDN těmto bankám umožňuje vystavit korporátním treasurerům bezpečné API dashboardy a sledování hotovosti v reálném čase: odolnou edge pozici, která brání podnikové vklady.
 
 ### Regionální a menší banky
 
@@ -248,7 +248,7 @@ Provozní odolnost už není neviditelná back-office IT metrika; je to priorita
 
 Roadmapa pro seniorní technologické lídry je krátká:
 
-1. **Nařiďte důkazy jako produkt.** Rozpočtujte automatizované, samodokumentující pipelines na edge — důkazy generované provozem, ne sestavované pro auditora.
+1. **Nařiďte důkazy jako produkt.** Rozpočtujte automatizované, samodokumentující pipelines na edge: důkazy generované provozem, ne sestavované pro auditora.
 2. **Přejděte na stavové řízení na edge.** Přesuňte omezování rychlosti, WAF a ověřování identity z centralizovaných serverů na atomické edge primitivy.
 3. **Zaveďte kryptografické agentní meze.** Vynucujte zero-trust MCP brány s validací passkey a OPA pro každé automatizované volání nástroje.
 4. **Vyžadujte open source audity buildů.** Udělejte z provenience buildů SLSA Level 3 podmínku nasazení, ne aspiraci.
@@ -265,11 +265,11 @@ Tradiční distribuované limitery spoléhají na eventuální konzistenci, kter
 
 **Co dělá CloudCDN AI-nativním?**
 
-Operace řízené přes MCP a model kontroly počítající s agenty. Infrastruktura se provozuje přes 42 řízených nástrojů s kryptografickou identitou a politickými mezemi — navrženo pro autonomní workflow, nejen pro lidské dashboardy.
+Operace řízené přes MCP a model kontroly počítající s agenty. Infrastruktura se provozuje přes 42 řízených nástrojů s kryptografickou identitou a politickými mezemi: navrženo pro autonomní workflow, nejen pro lidské dashboardy.
 
 **Zvyšuje open source kód riziko zero-day exploitů?**
 
-Ne. Proprietární, closed-source CDN spoléhají na bezpečnost skrze obskuritu. Codebase CloudCDN je průběžně podrobován automatizovanému testování, veřejnému peer review a validaci SLSA Level 3 — ověřitelně vyššímu prahu důvěry.
+Ne. Proprietární, closed-source CDN spoléhají na bezpečnost skrze obskuritu. Codebase CloudCDN je průběžně podrobován automatizovanému testování, veřejnému peer review a validaci SLSA Level 3: ověřitelně vyššímu prahu důvěry.
 
 ## Reference
 

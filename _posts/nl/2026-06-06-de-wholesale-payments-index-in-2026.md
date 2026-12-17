@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Visueel register voor de verschuiving in grootschalig betalingsverkeer in 2026 — berichtenmigratie maakt plaats voor programmeerbare afwikkeling over ISO 20022, getokeniseerde deposito's, real-time rails en grensoverschrijdende atomiciteit."
+banner_alt: "Visueel register voor de verschuiving in grootschalig betalingsverkeer in 2026: berichtenmigratie maakt plaats voor programmeerbare afwikkeling over ISO 20022, getokeniseerde deposito's, real-time rails en grensoverschrijdende atomiciteit."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miquel-parera-NsXLehhHx1Q.webp"
@@ -10,7 +10,7 @@ cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 6, 2026"
 description: "Een index voor 2026 voor grootschalig betalingsverkeer, die ISO 20022-datakwaliteit, getokeniseerde deposito's, real-time rails, grensoverschrijdende afwikkeling en liquiditeitsefficiëntie meet."
-excerpt: "Een indexkader voor het meten van gereedheid in grootschalig betalingsverkeer in 2026: ISO 20022-conformiteit voor gestructureerde adressen vóór de mijlpaal van SWIFT in november 2026, afwikkeling met getokeniseerde deposito's, grensoverschrijdende atomiciteit via BIS Project Agorá, orkestratie van real-time rails en liquiditeitsefficiëntie. Vier percentages — volledigheid van gestructureerde data, optimaliteit van railroutering, vertraging tot afwikkelingsfinaliteit en dekking van Agorá-corridors — vertalen de houding van betalingsoperaties naar bewijs dat klaar is voor de toezichthouder."
+excerpt: "Een indexkader voor het meten van gereedheid in grootschalig betalingsverkeer in 2026: ISO 20022-conformiteit voor gestructureerde adressen vóór de mijlpaal van SWIFT in november 2026, afwikkeling met getokeniseerde deposito's, grensoverschrijdende atomiciteit via BIS Project Agorá, orkestratie van real-time rails en liquiditeitsefficiëntie. Vier percentages (volledigheid van gestructureerde data, optimaliteit van railroutering, vertraging tot afwikkelingsfinaliteit en dekking van Agorá-corridors) vertalen de houding van betalingsoperaties naar bewijs dat klaar is voor de toezichthouder."
 format-detection: "telephone=no"
 hreflang: "nl"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -86,14 +86,14 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Samenvatting van het artikel">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Grootschalig betalingsverkeer zit in 2026 op het snijpunt van twee structurele verschuivingen: ISO 20022 dwingt gestructureerde betalingsdata in het operating model, en getokeniseerde deposito's plus BIS Project Agorá verschuiven grensoverschrijdende afwikkeling naar atomische, programmeerbare en altijd-aan rails. De vraag van 2026 voor een bank is niet langer "hebben we de berichten gemigreerd", maar "zijn onze betalingsoperaties meetbaar, gerouteerd en toezichtsklaar" — en de index splitst dat in vier exacte percentages: volledigheid van gestructureerde data, optimaliteit van railroutering, vertraging tot afwikkelingsfinaliteit en dekking van Agorá-corridors.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Grootschalig betalingsverkeer zit in 2026 op het snijpunt van twee structurele verschuivingen: ISO 20022 dwingt gestructureerde betalingsdata in het operating model, en getokeniseerde deposito's plus BIS Project Agorá verschuiven grensoverschrijdende afwikkeling naar atomische, programmeerbare en altijd-aan rails. De vraag van 2026 voor een bank is niet langer "hebben we de berichten gemigreerd", maar "zijn onze betalingsoperaties meetbaar, gerouteerd en toezichtsklaar": en de index splitst dat in vier exacte percentages: volledigheid van gestructureerde data, optimaliteit van railroutering, vertraging tot afwikkelingsfinaliteit en dekking van Agorá-corridors.</p>
 <p class="post-lead-heading"><strong>Belangrijkste conclusies</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>November 2026 is een harde deadline, geen richtlijn.</strong> SWIFT schrapt de ondersteuning voor ongestructureerde adressen in SR 2026; betalingen zonder plaats en land in de aangewezen velden worden niet meer verwerkt. Reparatiekosten, weigeringspercentage en operationele capaciteit verschuiven van "metriek" naar "houding die zichtbaar is voor de toezichthouder".</li>
   <li><strong>Getokeniseerde deposito's verslaan stablecoins voor gereguleerd grootschalig verkeer.</strong> Ze behouden de relatie tussen bank en depositohouder en de centralebankafwikkeling, en stellen tegelijk programmeerbaarheid open. Stablecoins houden een rol aan de randen; getokeniseerde deposito's verankeren de kern.</li>
   <li><strong>BIS Project Agorá is de corridor-referentie.</strong> Als een grensoverschrijdend product van een bank in 2027 niet binnen een Agorá-corridor kan draaien, concurreert het op een rail die de rest van de markt al verlaat.</li>
-  <li><strong>Orkestratie van real-time rails is het operating model.</strong> De multi-rail-keuze van 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) gaat niet over "welke rail" — het is het policy register, het liquiditeitsprofiel en de routing-engine die per betaling de rail kiezen.</li>
-  <li><strong>Meten of gemeten worden.</strong> Vier percentages — volledigheid van gestructureerde data, optimaliteit van railroutering, vertraging tot afwikkelingsfinaliteit, dekking van Agorá-corridors — vertalen de betalingshouding naar toezichtsklaar bewijs vóór het auditvenster van 2026/27.</li>
+  <li><strong>Orkestratie van real-time rails is het operating model.</strong> De multi-rail-keuze van 2026 (FedNow / RTP / TIPS / SEPA Inst / on-chain) gaat niet over "welke rail": het is het policy register, het liquiditeitsprofiel en de routing-engine die per betaling de rail kiezen.</li>
+  <li><strong>Meten of gemeten worden.</strong> Vier percentages (volledigheid van gestructureerde data, optimaliteit van railroutering, vertraging tot afwikkelingsfinaliteit, dekking van Agorá-corridors) vertalen de betalingshouding naar toezichtsklaar bewijs vóór het auditvenster van 2026/27.</li>
 </ul>
 </aside>
 <!-- lead-end -->
@@ -136,17 +136,17 @@ De signalenset van 2026 is geen onderzoeksagenda. Het is een opleverlijst waarop
 
 | Signaal | G20- / SWIFT- / BIS-referentie | Technische platformimplementatie |
 |---|---|---|
-| **65% van de betaalberichten bevat nog ongestructureerde adressen** | [SWIFT SR 2026 — mijlpaal gestructureerd adres, nov. 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022-mijlpaal november 2026 gestructureerd adres") | Schemavalidatie in de betaal-middleware vóór het bericht de SWIFTNet-adapter raakt; geautomatiseerde adresontleding bij ingress vanuit corporate-kanalen en correspondentbanken. |
+| **65% van de betaalberichten bevat nog ongestructureerde adressen** | [SWIFT SR 2026: mijlpaal gestructureerd adres, nov. 2026 ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022-mijlpaal november 2026 gestructureerd adres") | Schemavalidatie in de betaal-middleware vóór het bericht de SWIFTNet-adapter raakt; geautomatiseerde adresontleding bij ingress vanuit corporate-kanalen en correspondentbanken. |
 | **FSB G20-doel: 75% van de grensoverschrijdende betalingen binnen 1 uur afgerond in 2027** | [FSB-stappenplan grensoverschrijdende betalingen, implementatiefase 2026 ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "Implementatiefase grensoverschrijdende betalingen") | Real-time FX-conversiegateways met vooraf overeengekomen liquiditeitsvensters; T+0-bevestigingshaken in het klantportaal; routing-engine voor rails die elke corridor uitsluit die de 1 uur-envelop niet haalt. |
 | **FSB G20-doel: gemiddelde kosten grensoverschrijdende transactie onder 1%, retail onder 3%** | [Kwantitatieve FSB G20-doelen ⧉](https://www.fsb.org/2026/03/fsb-kicks-off-new-implementation-phase-to-enhance-cross-border-payments-through-public-private-partnership/ "Implementatiefase grensoverschrijdende betalingen") | Telemetrie voor kostenattributie per corridor (FX-spread, correspondent-fee, lifting cost); registry voor margebeleid dat niet-conforme prijsstelling vóór de quote zichtbaar maakt. |
 | **BIS Project Agorá in prototypefase met zeven centrale banken en 41 commerciële banken** | [BIS Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") | Integratiespec voor de unified ledger: node voor het grootboek van getokeniseerde deposito's + afwikkelingsvlak voor wholesale-CBDC + KYC/AML-haken; on-chain liquiditeitspools die zijn gedimensioneerd op het corridoraandeel van de bank. |
-| **Kader "digitaal geld" van Deutsche Bank krijgt vorm in klantarchitectuur** | [Deutsche Bank — Digital Money: stablecoins, getokeniseerde deposito's en CBDC's ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digitaal geld: stablecoins, getokeniseerde deposito's en CBDC's") | Wallet-agnostische afwikkel-API die per betaling de keuze tussen stablecoin, getokeniseerd deposito en CBDC abstraheert; programmeerbare voorwaarden worden getoetst aan het policy register van de bank, niet aan dat van de klant. |
+| **Kader "digitaal geld" van Deutsche Bank krijgt vorm in klantarchitectuur** | [Deutsche Bank: Digital Money: stablecoins, getokeniseerde deposito's en CBDC's ⧉](https://flow.db.com/publications/flow-white-papers-and-guides/digital-money-a-perspective-on-stablecoins-tokenised-deposits-and-cbdcs "Digitaal geld: stablecoins, getokeniseerde deposito's en CBDC's") | Wallet-agnostische afwikkel-API die per betaling de keuze tussen stablecoin, getokeniseerd deposito en CBDC abstraheert; programmeerbare voorwaarden worden getoetst aan het policy register van de bank, niet aan dat van de klant. |
 
 ## Het kantelpunt in betalingsdata
 
 ISO 20022 is verschoven van een berichtenformaatproject naar een operating model voor datakwaliteit. Als de gegevens over begunstigde, debiteur, crediteur, agent, plaats, land, doel en partij zwak zijn, dan krijgt de bank weigeringen, reparaties, sanctiefrictie, klantfrustratie en zwakke analytics.
 
-**SR 2026 maakt hier een hard contract van, geen advies.** SWIFT Standards Release 2026 (november 2026) handhaaft de regel voor gestructureerd adres op netwerkniveau — berichten waarvan het `<PstlAdr>`-element geen `<TwnNm>` en `<Ctry>` bevat, worden bij ontvangst door de SWIFTNet-validatiestack geweigerd, niet gemarkeerd voor reparatie. De reparatiewachtrij is geen back-office-kostenpost meer, maar een afwikkelingsfalen met klantzichtbare vertraging. Operationele teams die SR 2026 als "strakkere richtlijn" behandelen, werken met het verkeerde draaiboek.
+**SR 2026 maakt hier een hard contract van, geen advies.** SWIFT Standards Release 2026 (november 2026) handhaaft de regel voor gestructureerd adres op netwerkniveau: berichten waarvan het `<PstlAdr>`-element geen `<TwnNm>` en `<Ctry>` bevat, worden bij ontvangst door de SWIFTNet-validatiestack geweigerd, niet gemarkeerd voor reparatie. De reparatiewachtrij is geen back-office-kostenpost meer, maar een afwikkelingsfalen met klantzichtbare vertraging. Operationele teams die SR 2026 als "strakkere richtlijn" behandelen, werken met het verkeerde draaiboek.
 
 ### Compliance van gestructureerde betalingsdata onder ISO 20022
 
@@ -188,7 +188,7 @@ sequenceDiagram
     UL->>CB_B: PvP-afwikkeling voltooid
 ```
 
-De afwikkeling is per constructie atomisch: beide benen committen of beide benen draaien terug. Afwikkelingsfinaliteit op het wholesale-CBDC-been maakt de overdracht van het getokeniseerde commerciëlebankdeposito effectief zonder correspondent-risico. De unified ledger is het coördinatievlak, geen zelfstandig betaalsysteem — de centrale bank blijft het afwikkelingsactief uitgeven en de commerciële bank blijft de depositoverplichting boeken.
+De afwikkeling is per constructie atomisch: beide benen committen of beide benen draaien terug. Afwikkelingsfinaliteit op het wholesale-CBDC-been maakt de overdracht van het getokeniseerde commerciëlebankdeposito effectief zonder correspondent-risico. De unified ledger is het coördinatievlak, geen zelfstandig betaalsysteem: de centrale bank blijft het afwikkelingsactief uitgeven en de commerciële bank blijft de depositoverplichting boeken.
 
 ## Het nieuwe wholesale betaalproduct
 

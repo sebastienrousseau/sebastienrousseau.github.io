@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Campo de luz azul cuántico abstracto — símbolo del índice de resiliencia bancaria post-cuántica y de la migración de la criptografía financiera a ML-KEM, ML-DSA y SLH-DSA"
+banner_alt: "Campo de luz azul cuántico abstracto: símbolo del índice de resiliencia bancaria post-cuántica y de la migración de la criptografía financiera a ML-KEM, ML-DSA y SLH-DSA"
 banner_height: "1187"
 banner_width: "1920"
 banner: "https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA-1920.webp"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Resumen del artículo">
-<p class="post-lead-tldr"><strong>En resumen.</strong> La migración a la criptografía post-cuántica (PQC) ha cruzado su punto de no retorno. Con la Executive Order 14409 estadounidense firmada el 22 de junio de 2026 y la ANSSI francesa fijando una fecha límite firme en 2030 —el cese de la certificación de productos no PQC en 2027—, la agilidad criptográfica ya no es una aspiración técnica. Es un mandato regulatorio. Este índice traduce ese mandato en un baremo 0–5 listo para el consejo, repartido en cinco capas auditables.</p>
+<p class="post-lead-tldr"><strong>En resumen.</strong> La migración a la criptografía post-cuántica (PQC) ha cruzado su punto de no retorno. Con la Executive Order 14409 estadounidense firmada el 22 de junio de 2026 y la ANSSI francesa fijando una fecha límite firme en 2030, el cese de la certificación de productos no PQC en 2027, la agilidad criptográfica ya no es una aspiración técnica. Es un mandato regulatorio. Este índice traduce ese mandato en un baremo 0–5 listo para el consejo, repartido en cinco capas auditables.</p>
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>La EO 14409 fija fechas límite vinculantes.</strong> Los sistemas federales deben migrar al cifrado PQC antes del 31 de diciembre de 2030 y a la autenticación antes del 31 de diciembre de 2031; los contratistas federales deben cumplir las normas FIPS del NIST antes de finales de 2030.</li>
@@ -100,13 +100,13 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-> **Resumen ejecutivo.** La migración de la criptografía bancaria a primitivas post-cuánticas ha dejado de ser una diapositiva de hoja de ruta para convertirse en una obligación con fecha. Dos instrumentos hicieron el trabajo. La [Executive Order 14409](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "Casa Blanca — memorandos de la Oficina de Gestión y Presupuesto que rigen la migración post-cuántica federal"), firmada el 22 de junio de 2026, pone fechas firmes a la migración federal y de contratistas en EE. UU. La [ANSSI](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "ANSSI — postura sobre la transición a la criptografía post-cuántica") cierra la ventana de certificación europea desde 2027. Ninguno deja al consejo la opción de tratar la PQC como una partida de investigación. Este artículo convierte esa presión en un índice medible: cinco capas, cada una puntuada 0–5, ponderadas en un único compuesto que el consejo puede seguir trimestralmente y defender ante un supervisor.
+> **Resumen ejecutivo.** La migración de la criptografía bancaria a primitivas post-cuánticas ha dejado de ser una diapositiva de hoja de ruta para convertirse en una obligación con fecha. Dos instrumentos hicieron el trabajo. La [Executive Order 14409](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "Casa Blanca: memorandos de la Oficina de Gestión y Presupuesto que rigen la migración post-cuántica federal"), firmada el 22 de junio de 2026, pone fechas firmes a la migración federal y de contratistas en EE. UU. La [ANSSI](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "ANSSI: postura sobre la transición a la criptografía post-cuántica") cierra la ventana de certificación europea desde 2027. Ninguno deja al consejo la opción de tratar la PQC como una partida de investigación. Este artículo convierte esa presión en un índice medible: cinco capas, cada una puntuada 0–5, ponderadas en un único compuesto que el consejo puede seguir trimestralmente y defender ante un supervisor.
 
-Hace un año un banco podía nombrar [FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203 — Estándar de mecanismo de encapsulamiento de claves basado en retículos modulares") en una revisión de seguridad y llamar a eso una estrategia cuántica. La EO 14409 y ANSSI cambiaron la pregunta de *qué algoritmo* a *qué canales, antes de qué fecha, firmado por quién*. El índice que sigue es el instrumento que responde a ello, diseñado para poner las primitivas técnicas, la responsabilidad fiduciaria y el riesgo de balance en la misma página.
+Hace un año un banco podía nombrar [FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Estándar de mecanismo de encapsulamiento de claves basado en retículos modulares") en una revisión de seguridad y llamar a eso una estrategia cuántica. La EO 14409 y ANSSI cambiaron la pregunta de *qué algoritmo* a *qué canales, antes de qué fecha, firmado por quién*. El índice que sigue es el instrumento que responde a ello, diseñado para poner las primitivas técnicas, la responsabilidad fiduciaria y el riesgo de balance en la misma página.
 
 ## 01. La amenaza cuántica a la integridad del libro mayor global
 
-Los ordenadores cuánticos amenazan el fundamento matemático de la seguridad digital moderna. RSA y ECC —los algoritmos que protegen las transacciones bancarias— se apoyan en problemas que el algoritmo de Shor colapsa en segundos en cuanto llega suficiente escala cuántica. La exposición del sistema financiero no es uniforme; se concentra donde las colas de confidencialidad son más largas y donde las instrucciones firmadas viven más tiempo.
+Los ordenadores cuánticos amenazan el fundamento matemático de la seguridad digital moderna. RSA y ECC, los algoritmos que protegen las transacciones bancarias, se apoyan en problemas que el algoritmo de Shor colapsa en segundos en cuanto llega suficiente escala cuántica. La exposición del sistema financiero no es uniforme; se concentra donde las colas de confidencialidad son más largas y donde las instrucciones firmadas viven más tiempo.
 
 - **SWIFT y compensación interbancaria.** La interceptación de sesión y el fallo de no repudio son los riesgos agudos. Una instrucción de liquidación falsificada o reproducible es un evento de balance, no un incidente de registro.
 - **Registros de depositaría.** Unos mecanismos de firma comprometidos podrían permitir inyecciones no autorizadas en el libro mayor: el fallo de integridad que sostiene toda conciliación posterior.
@@ -134,9 +134,9 @@ La ponderación es deliberada. El inventario domina con un 30% porque toda otra 
 
 | Norma | Primitiva | Función principal |
 | --- | --- | --- |
-| **ML-KEM ([FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203 — Estándar de mecanismo de encapsulamiento de claves basado en retículos modulares"))** | KEM basado en retículos | Seguridad de transporte (TLS 1.3) |
-| **ML-DSA ([FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204 — Estándar de firma digital basado en retículos modulares"))** | Firma basada en retículos | Firma de identidad y transacciones |
-| **SLH-DSA ([FIPS 205](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205 — Estándar de firma digital sin estado basado en hash"))** | Firma hash sin estado | Certificados raíz a largo plazo |
+| **ML-KEM ([FIPS 203](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf "FIPS 203: Estándar de mecanismo de encapsulamiento de claves basado en retículos modulares"))** | KEM basado en retículos | Seguridad de transporte (TLS 1.3) |
+| **ML-DSA ([FIPS 204](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf "FIPS 204: Estándar de firma digital basado en retículos modulares"))** | Firma basada en retículos | Firma de identidad y transacciones |
+| **SLH-DSA ([FIPS 205](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf "FIPS 205: Estándar de firma digital sin estado basado en hash"))** | Firma hash sin estado | Certificados raíz a largo plazo |
 
 Estas tres [normas PQC del NIST](https://csrc.nist.gov/projects/post-quantum-cryptography "Programa de Criptografía Post-Cuántica del NIST") son la columna vertebral de todo plan de migración creíble en 2026. El par de retículos soporta el transporte y la firma del día a día; la construcción conservadora basada en hash de SLH-DSA se gana su lugar en la raíz de confianza, donde una sola sorpresa criptoanalítica es lo menos tolerable.
 
@@ -161,7 +161,7 @@ El híbrido es la decisión correcta. No es gratis. Un handshake híbrido de TLS
 
 ## 05. Deber fiduciario y suficiencia de capital
 
-Bajo el [Artículo 5 de DORA](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Reglamento (UE) 2022/2554 — Ley de Resiliencia Operativa Digital, Artículo 5 sobre el marco de gestión de riesgos de las TIC"), el consejo asume una responsabilidad directa e indelegable sobre la gestión del riesgo de las TIC. Los "pasos razonables" exigen un plan de migración documentado y auditable, no una intención. Mantener una infraestructura sin inventariar y cifrada de forma clásica es un riesgo operativo no mitigado, y los supervisores pueden trasladarlo directamente al marco de capital por riesgo operativo de [Basel III](https://www.bis.org/bcbs/basel3.htm "Basel III — marco regulatorio internacional para bancos") como un multiplicador más alto.
+Bajo el [Artículo 5 de DORA](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Reglamento (UE) 2022/2554: Ley de Resiliencia Operativa Digital, Artículo 5 sobre el marco de gestión de riesgos de las TIC"), el consejo asume una responsabilidad directa e indelegable sobre la gestión del riesgo de las TIC. Los "pasos razonables" exigen un plan de migración documentado y auditable, no una intención. Mantener una infraestructura sin inventariar y cifrada de forma clásica es un riesgo operativo no mitigado, y los supervisores pueden trasladarlo directamente al marco de capital por riesgo operativo de [Basel III](https://www.bis.org/bcbs/basel3.htm "Basel III: marco regulatorio internacional para bancos") como un multiplicador más alto.
 
 Eso convierte el índice en un instrumento de gobernanza, no solo de ingeniería. La puntuación compuesta es el artefacto que un consejero independiente sénior puede interrogar: ¿el inventario criptográfico está completo o muestreado?; ¿el plan de migración tiene fecha contra un horizonte CRQC de cinco años?; ¿los instrumentos firmados de largo plazo están cubiertos hoy por un esquema de doble firma?; ¿y de quién es el nombre que figura junto al programa en la declaración de responsabilidades? Un banco que pueda responder a esas cuatro preguntas con una sola puntuación trimestral ha convertido un mandato regulatorio en un riesgo gestionado.
 
@@ -169,12 +169,12 @@ Eso convierte el índice en un instrumento de gobernanza, no solo de ingeniería
 
 Cada capa del índice se puntúa contra la misma escala de madurez, de modo que el compuesto es comparable entre capas y entre trimestres.
 
-- **0 — No conforme.** Sin inventario; sistemas vulnerables a lo cuántico sin supervisar.
-- **1 — Inicial.** Descubrimiento manual en marcha.
-- **2 — Fundacional.** Inventario automatizado (SBOM/CBOM) en producción.
-- **3 — Avanzado.** Pilotos PQC híbridos fuera de producción.
-- **4 — Gestionado.** PQC híbrido en producción para el tráfico externo.
-- **5 — Optimizado.** Integración completa; pruebas automatizadas; reporte continuo alineado con DORA.
+- **0: No conforme.** Sin inventario; sistemas vulnerables a lo cuántico sin supervisar.
+- **1: Inicial.** Descubrimiento manual en marcha.
+- **2: Fundacional.** Inventario automatizado (SBOM/CBOM) en producción.
+- **3: Avanzado.** Pilotos PQC híbridos fuera de producción.
+- **4: Gestionado.** PQC híbrido en producción para el tráfico externo.
+- **5: Optimizado.** Integración completa; pruebas automatizadas; reporte continuo alineado con DORA.
 
 ## Conclusión
 
@@ -197,17 +197,17 @@ SNDL es la práctica de interceptar y archivar tráfico cifrado hoy para descifr
 Puntúe cada una de las cinco capas 0–5 contra la rúbrica del anexo, multiplique por el peso de la capa (Inventario 30%, Transporte 25%, Firmas 20%, Agilidad criptográfica 15%, Regulatorio 10%) y sume. El resultado es una única cifra trimestral que se asigna directamente al reporte de DORA y a los cuadros de mando de riesgo operativo de Basel III.
 
 **¿Adoptar criptografía híbrida crea su propio riesgo?**
-El patrón híbrido acotado reduce el riesgo algorítmico —el canal sobrevive si se rompe cualquiera de las dos patas—, pero añade una sobrecarga medible: handshakes más grandes, firmas más grandes, CPU por transacción aproximadamente duplicada. En los canales de compensación sensibles a la latencia esto debe modelarse en la planificación de capacidad y nombrarse en el SLA, no descubrirse durante una revisión de incidente.
+El patrón híbrido acotado reduce el riesgo algorítmico, el canal sobrevive si se rompe cualquiera de las dos patas, pero añade una sobrecarga medible: handshakes más grandes, firmas más grandes, CPU por transacción aproximadamente duplicada. En los canales de compensación sensibles a la latencia esto debe modelarse en la planificación de capacidad y nombrarse en el SLA, no descubrirse durante una revisión de incidente.
 
 ## Referencias
 
-- [Executive Order 14409 — migración post-cuántica federal (memorandos de la OMB)](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "Casa Blanca — memorandos de la Oficina de Gestión y Presupuesto que rigen la migración a la criptografía post-cuántica federal")
-- [ANSSI — postura sobre la transición a la criptografía post-cuántica](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "Posición de ANSSI sobre la transición a la criptografía post-cuántica y los calendarios de certificación")
-- [NIST — las primeras tres normas finalizadas de cifrado post-cuántico](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "El NIST publica las primeras tres normas finalizadas de cifrado post-cuántico (FIPS 203, 204, 205)")
-- [Programa de Criptografía Post-Cuántica del NIST](https://csrc.nist.gov/projects/post-quantum-cryptography "Centro de Recursos de Seguridad Informática del NIST — proyecto de Criptografía Post-Cuántica")
-- [Artículo 5 de DORA — Reglamento (UE) 2022/2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Ley de Resiliencia Operativa Digital, Artículo 5 sobre el marco de gestión de riesgos de las TIC y la rendición de cuentas del consejo")
-- [Basel III — marco regulatorio internacional para bancos](https://www.bis.org/bcbs/basel3.htm "Banco de Pagos Internacionales — marco de capital por riesgo operativo de Basel III")
-- [BIS Project Leap — blindaje cuántico del sistema financiero](https://www.bis.org/about/bisih/topics/cyber_security/leap.htm "BIS Innovation Hub — Project Leap, blindaje cuántico de los sistemas de pago de bancos centrales e interbancarios")
+- [Executive Order 14409: migración post-cuántica federal (memorandos de la OMB)](https://www.whitehouse.gov/omb/information-for-agencies/memoranda/ "Casa Blanca: memorandos de la Oficina de Gestión y Presupuesto que rigen la migración a la criptografía post-cuántica federal")
+- [ANSSI: postura sobre la transición a la criptografía post-cuántica](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition "Posición de ANSSI sobre la transición a la criptografía post-cuántica y los calendarios de certificación")
+- [NIST: las primeras tres normas finalizadas de cifrado post-cuántico](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "El NIST publica las primeras tres normas finalizadas de cifrado post-cuántico (FIPS 203, 204, 205)")
+- [Programa de Criptografía Post-Cuántica del NIST](https://csrc.nist.gov/projects/post-quantum-cryptography "Centro de Recursos de Seguridad Informática del NIST: proyecto de Criptografía Post-Cuántica")
+- [Artículo 5 de DORA: Reglamento (UE) 2022/2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Ley de Resiliencia Operativa Digital, Artículo 5 sobre el marco de gestión de riesgos de las TIC y la rendición de cuentas del consejo")
+- [Basel III: marco regulatorio internacional para bancos](https://www.bis.org/bcbs/basel3.htm "Banco de Pagos Internacionales: marco de capital por riesgo operativo de Basel III")
+- [BIS Project Leap: blindaje cuántico del sistema financiero](https://www.bis.org/about/bisih/topics/cyber_security/leap.htm "BIS Innovation Hub: Project Leap, blindaje cuántico de los sistemas de pago de bancos centrales e interbancarios")
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="Sobre el autor"><img alt="Retrato de Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Tecnólogo bancario sénior que escribe sobre IA aplicada, migración ISO 20022, criptografía post-cuántica para servicios financieros y la transformación estructural de los pagos mayoristas.</span><span class="author-credentials">Más de 20 años en HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Perfil completo</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

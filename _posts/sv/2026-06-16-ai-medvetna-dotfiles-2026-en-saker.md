@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Utvecklararbetsstation i svag belysning — symboliserar AI-medvetna, reproducerbara och säkra dotfiles för MCP-servrar, SLSA-signering, age/SOPS-hemligheter och paritet mellan flera shell"
+banner_alt: "Utvecklararbetsstation i svag belysning: symboliserar AI-medvetna, reproducerbara och säkra dotfiles för MCP-servrar, SLSA-signering, age/SOPS-hemligheter och paritet mellan flera shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI-medvetna dotfiles är ett säkert, reproducerbart arbetsstationsmönster för MCP-eran — deklarativ konfiguration via Chezmoi, SOPS/age-hemligheter, SLSA Level 3-proveniens, multi-shell-paritet och avgränsade sandlådegränser för lokala AI-agenter."
+description: "AI-medvetna dotfiles är ett säkert, reproducerbart arbetsstationsmönster för MCP-eran: deklarativ konfiguration via Chezmoi, SOPS/age-hemligheter, SLSA Level 3-proveniens, multi-shell-paritet och avgränsade sandlådegränser för lokala AI-agenter."
 format-detection: "telephone=no"
 hreflang: "sv"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "AI-medvetna dotfiles för en säker utvecklararbetsstation"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "AI-medvetna dotfiles 2026 behandlar utvecklararbetsstationen som leveranskedjeinfrastruktur — deklarativ chezmoi-hanterad konfiguration med MCP-medvetenhet, SLSA-signerade utgåvor, age/SOPS-hemligheter, sekundsnabb uppstart och paritet mellan macOS, Linux och WSL."
+excerpt: "AI-medvetna dotfiles 2026 behandlar utvecklararbetsstationen som leveranskedjeinfrastruktur: deklarativ chezmoi-hanterad konfiguration med MCP-medvetenhet, SLSA-signerade utgåvor, age/SOPS-hemligheter, sekundsnabb uppstart och paritet mellan macOS, Linux och WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelsammanfattning">
-<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Utvecklararbetsstationen är inte längre bara en slutpunkt; den är en aktiv deltagare i programvarans leveranskedja och ett direkt gränssnitt mot det lokala AI-kontrollplanet. Terminalbaserade AI-assistenter och <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-servrar kör lokala shell-kommandon, inspekterar repon och läser känsliga konfigurationsfiler direkt. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseaus Dotfiles</a> är ett deklarativt ramverk med öppen källkod som bygger säkra, reproducerbara arbetsstationer på macOS, Linux och Windows Subsystem for Linux (WSL) — och integrerar <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> och SLSA Level 3-byggproveniens för minnessäker isolering av hemligheter och avgränsade exekveringsvägar för lokala AI-modeller.</p>
+<p class="post-lead-tldr"><strong>Sammanfattning.</strong> Utvecklararbetsstationen är inte längre bara en slutpunkt; den är en aktiv deltagare i programvarans leveranskedja och ett direkt gränssnitt mot det lokala AI-kontrollplanet. Terminalbaserade AI-assistenter och <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a>-servrar kör lokala shell-kommandon, inspekterar repon och läser känsliga konfigurationsfiler direkt. <a href="https://github.com/sebastienrousseau/dotfiles">Sebastien Rousseaus Dotfiles</a> är ett deklarativt ramverk med öppen källkod som bygger säkra, reproducerbara arbetsstationer på macOS, Linux och Windows Subsystem for Linux (WSL): och integrerar <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> och SLSA Level 3-byggproveniens för minnessäker isolering av hemligheter och avgränsade exekveringsvägar för lokala AI-modeller.</p>
 <p class="post-lead-heading"><strong>Viktiga slutsatser</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Arbetsstationer är leveranskedjeinfrastruktur.</strong> Konfigurationer av utvecklarmiljöer måste behandlas med samma deklarativa stringens som driftsättning av produktionsservrar, för att eliminera manuell konfigurationsdrift.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Broar klyftan mellan deklarativ arbetsstationskonfiguration och säkra leveranskedjor för programvara i en tid av lokala AI-modeller och agentiska utvecklarverktyg.
 
-Den öppna referenspunkten för denna artikel är [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — deklarativ arbetsstationskonfiguration"). Repot positioneras som: deklarativa dotfiles för macOS, Linux och WSL, med multi-shell-paritet, sekundsnabb uppstart, SLSA-signerade utgåvor och AI/MCP-medveten konfiguration.
+Den öppna referenspunkten för denna artikel är [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: deklarativ arbetsstationskonfiguration"). Repot positioneras som: deklarativa dotfiles för macOS, Linux och WSL, med multi-shell-paritet, sekundsnabb uppstart, SLSA-signerade utgåvor och AI/MCP-medveten konfiguration.
 
 ## Varför detta projekt med öppen källkod är viktigt 2026
 
@@ -135,13 +135,13 @@ Säkerhetsbilden för utvecklingsmiljön har skiftat radikalt med uppkomsten av 
 
 Saknar utvecklarens lokala miljö strikta gränser kan dessa autonoma AI-verktyg oavsiktligt läsa känsliga personuppgifter, läcka molninloggningsuppgifter till publika LLM-API:er, eller exekvera skadliga paket under automatiserade byggen.
 
-Under Digital Operational Resilience Act (DORA) och NIST Cybersecurity Framework (CSF) 2.0 är finansinstitut juridiskt skyldiga att verifiera proveniens och säkerhetsintegritet för varje enhet som ges åtkomst till programvarans leveranskedja. "Snöflingelaptops" — manuellt konfigurerade, oreviderade, drivande konfigurationer — uppfyller inte längre globala banknormer.
+Under Digital Operational Resilience Act (DORA) och NIST Cybersecurity Framework (CSF) 2.0 är finansinstitut juridiskt skyldiga att verifiera proveniens och säkerhetsintegritet för varje enhet som ges åtkomst till programvarans leveranskedja. "Snöflingelaptops" (manuellt konfigurerade, oreviderade, drivande konfigurationer) uppfyller inte längre globala banknormer.
 
 [Sebastien Rousseaus Dotfiles](https://github.com/sebastienrousseau/dotfiles) löser detta problem. Det är ett öppet, deklarativt ramverk för arbetsstationshantering som etablerar säkra, reproducerbara utvecklararbetsstationer. Genom att tvinga fram en standardiserad, granskningsbar konfigurationsbaslinje levererar projektet hög Return on Resilience (RoR), kapar onboarding-tiden för utvecklare från veckor till timmar och skyddar känsliga finansiella leveranskedjor från slutpunktssårbarheter.
 
 ## Arkitekturperspektivet för den AI-medvetna arbetsstationen 2026
 
-Dotfiles-ramverket fungerar som en säker, deklarativ miljöhanterare — där alla lokala shells, verktyg och hemligheter hanteras, granskas och isoleras systematiskt:
+Dotfiles-ramverket fungerar som en säker, deklarativ miljöhanterare: där alla lokala shells, verktyg och hemligheter hanteras, granskas och isoleras systematiskt:
 
 | Lager | Designbeslut | Varför det spelar roll | Risk vid felhantering |
 |---|---|---|---|
@@ -165,7 +165,7 @@ För att upprätthålla absolut säkerhet i utvecklarbeståndet måste Chief Inf
 
 ## Varför deklarativ konfiguration är kärnan i arbetsstationssäkerhet
 
-Traditionella sätt att sätta upp utvecklararbetsstationer är mycket manuella och resulterar i "snöflingelaptops" — miljöer där konfigurationer driver över tid när utvecklare installerar egna verktyg, justerar variabler och modifierar lokala skript. Denna drift skapar flera kritiska sårbarheter:
+Traditionella sätt att sätta upp utvecklararbetsstationer är mycket manuella och resulterar i "snöflingelaptops": miljöer där konfigurationer driver över tid när utvecklare installerar egna verktyg, justerar variabler och modifierar lokala skript. Denna drift skapar flera kritiska sårbarheter:
 
 1. **Ospårade skuggkonfigurationer.** Drivande laptops kör ofta föråldrade, sårbara programpaket eller lokala skript som kringgår företagets säkerhetsverktyg.
 2. **Hemlighetsläckage.** Utvecklare hårdkodar ofta API-nycklar, GitHub-tokens eller AWS-inloggningsuppgifter direkt i klartextskript eller shell-profiler, vilket gör dem mycket sårbara för stöld.
@@ -250,7 +250,7 @@ MCP är en öppen standard som låter AI-modeller säkert exekvera lokala verkty
 
 **Vilka shells stöder ramverket?**
 
-Bash, Zsh, Fish, Nushell och PowerShell — med paritet mellan macOS, Linux och WSL så att kommandobeteendet förblir identiskt oavsett vilken terminal utvecklaren öppnar.
+Bash, Zsh, Fish, Nushell och PowerShell: med paritet mellan macOS, Linux och WSL så att kommandobeteendet förblir identiskt oavsett vilken terminal utvecklaren öppnar.
 
 ## Referenser
 

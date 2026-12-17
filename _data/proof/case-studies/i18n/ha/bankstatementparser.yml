@@ -1,5 +1,5 @@
-title: "BankStatementParser — haɗaɗɗiyar fahimtar mu'amaloli ga ma'aikatar kuɗi"
-banner_alt: "Ofishin kuɗi na zamani da dare — alama ce ta haɗaɗɗiyar fahimtar mu'amaloli a tsakanin tsarurrukan bayanan banki na CAMT, MT940, OFX, da CSV"
+title: "BankStatementParser: haɗaɗɗiyar fahimtar mu'amaloli ga ma'aikatar kuɗi"
+banner_alt: "Ofishin kuɗi na zamani da dare: alama ce ta haɗaɗɗiyar fahimtar mu'amaloli a tsakanin tsarurrukan bayanan banki na CAMT, MT940, OFX, da CSV"
 sector: "Buɗaɗɗen tushe · Ma'aikatar kuɗi ta kamfani · Tara bayanan haɗari"
 role: "Marubuci kuma mai kula"
 status: "Yana aiki cikin samarwa, ana kula da shi a kullum"
@@ -17,7 +17,7 @@ outcome_highlights:
 pull_quote: >
   "Parsers na CAMT / MT940 / PAIN da aka tabbatar da tsarin, OCR a matsayin
   madadin don PDF da aka sikanin, taswirar fili mai tabbaci, shaidar bincike
-  mai matsayin SR 11-7 — kowane mataki na canji an yi rajistarsa kuma yana
+  mai matsayin SR 11-7: kowane mataki na canji an yi rajistarsa kuma yana
   iya sake faruwa."
 
 problem: >
@@ -41,7 +41,7 @@ rigour:
   - metric: "Manufar daidaitawa"
     value: "Tsari guda ɗaya da aka haɗa na bayanan mu'amala"
   - metric: "Hanyar bincike"
-    value: "Asalin kowane fili — an yi rajistar tsarin tushe da nau'in parser kowane layi"
+    value: "Asalin kowane fili: an yi rajistar tsarin tushe da nau'in parser kowane layi"
   - metric: "Lasisi"
     value: "Apache-2.0 / MIT"
 

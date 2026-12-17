@@ -26,7 +26,7 @@ from ._fm import parse_frontmatter
 
 # The locale prefix is *absorbed* rather than merely tolerated. The origin
 # group is optional and the pattern is unanchored, so on a URL that already
-# carries one — "…com/ar/2026-05-26-slug" — the origin matched empty at the
+# carries one, "…com/ar/2026-05-26-slug", the origin matched empty at the
 # position after "/ar", the slug matched, and repl re-added "/ar/", emitting
 # "/ar/ar/…". 103 links across the site 404'd because of it, invisible to the
 # internal link audit because an absolute self-link is classified as external.
@@ -146,12 +146,12 @@ def _ensure_fr_description_map() -> dict[str, str]:
 #
 # That left two leaks on every locale homepage card:
 #
-#   1. ``<p class="newsroom-excerpt">`` — comes from the EN article's
+#   1. ``<p class="newsroom-excerpt">``: comes from the EN article's
 #      ``excerpt:`` frontmatter, which is a different field from
 #      ``description:`` and so never gets swapped. Token patches half-
 #      translate it (e.g. "The UK Payments Forward Plan and avril 2026
 #      policy package set out a single framework…").
-#   2. ``<span class="newsroom-eyebrow">`` — derived from the EN
+#   2. ``<span class="newsroom-eyebrow">``: derived from the EN
 #      ``tags:`` field and rendered as smart-cased English.
 #
 # These two maps + ``_smart_title_for_eyebrow`` close the gap by
@@ -288,7 +288,7 @@ def _smart_title_for_eyebrow(token: str) -> str:
     if "-" in token:
         return " ".join(_smart_title_for_eyebrow(sub) for sub in token.split("-") if sub)
     if any(c.isupper() for c in token[1:]):
-        # Mixed-case (e.g. "FedNow") — trust the source.
+        # Mixed-case (e.g. "FedNow"): trust the source.
         return token
     return token.title()
 
@@ -496,7 +496,7 @@ def rewrite_fr_link_titles(html: str) -> str:
 
 _NEWSROOM_CARD_RE = re.compile(
     # Tolerate both ``class="newsroom-card"`` and the minified
-    # ``class=newsroom-card`` forms — the HTML minifier strips quotes
+    # ``class=newsroom-card`` forms: the HTML minifier strips quotes
     # off attributes whose values lack whitespace/special chars.
     r'(<article\s[^>]*class\s*=\s*(?:"newsroom-card[^"]*"|newsroom-card[^\s>]*)[^>]*>)([\s\S]*?)(</article>)',
 )
@@ -506,7 +506,7 @@ def rewrite_newsroom_card_titles(html: str) -> str:
     """On locale listing pages (papers, projects, tags, topics, homepage, …)
     the ``newsroom-card`` markup is forked from the EN shell. Each card
     carries EN content for the title, excerpt and eyebrow which would
-    otherwise leak through token-level patches only — see the comment
+    otherwise leak through token-level patches only: see the comment
     on ``_build_fr_excerpt_map`` for the leak this closes.
 
     For each card whose href identifies the article, look up:
@@ -515,8 +515,8 @@ def rewrite_newsroom_card_titles(html: str) -> str:
       - locale excerpt     (frontmatter ``excerpt:``)      → <p class="newsroom-excerpt">
       - locale eyebrow     (first 3 ``tags:`` smart-cased) → <span class="newsroom-eyebrow">
 
-    A missing locale field leaves the corresponding EN value in place
-    — partial localisation is still an improvement over none."""
+    A missing locale field leaves the corresponding EN value in place:
+    partial localisation is still an improvement over none."""
     fr_titles = _ensure_fr_title_map()
     fr_descs = _ensure_fr_description_map()
     fr_excerpts = _ensure_fr_excerpt_map()
@@ -525,7 +525,7 @@ def rewrite_newsroom_card_titles(html: str) -> str:
     def patch(m: re.Match[str]) -> str:
         open_tag, inner, close_tag = m.group(1), m.group(2), m.group(3)
         # Match the article href in both quoted and unquoted-attribute
-        # forms — the HTML minifier strips quotes off attribute values
+        # forms: the HTML minifier strips quotes off attribute values
         # that don't need them (no whitespace, no special chars).
         slug_m = re.search(
             r'href\s*=\s*(?:"(?:https?://sebastienrousseau\.com)?/'
@@ -581,7 +581,7 @@ def rewrite_newsroom_card_titles(html: str) -> str:
             )
 
         if fr_excerpt:
-            # <p class="newsroom-excerpt">…</p> — tolerate the minified
+            # <p class="newsroom-excerpt">…</p>: tolerate the minified
             # output's unquoted class attribute (``class=newsroom-excerpt``).
             inner = re.sub(
                 r'(<p\s[^>]*class\s*=\s*(?:"newsroom-excerpt"|newsroom-excerpt)[^>]*>)[^<]*(</p>)',
@@ -591,7 +591,7 @@ def rewrite_newsroom_card_titles(html: str) -> str:
             )
 
         if fr_eyebrow:
-            # <span class="newsroom-eyebrow">…</span> — same minifier
+            # <span class="newsroom-eyebrow">…</span>: same minifier
             # consideration as above.
             inner = re.sub(
                 r'(<span\s[^>]*class\s*=\s*(?:"newsroom-eyebrow"|newsroom-eyebrow)[^>]*>)[^<]*(</span>)',

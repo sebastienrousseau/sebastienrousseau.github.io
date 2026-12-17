@@ -1,5 +1,5 @@
 {
-  "_comment": "Arabic static-page chrome patches — DRAFT pending native review.",
+  "_comment": "Arabic static-page chrome patches: DRAFT pending native review.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">الذكاء الاصطناعي التوليدي، نماذج LLM متعددة الوسائط، نماذج الصوت والكلام — وكيفية إعادة تشكيلها للعمليات المصرفية وخدمة العملاء وهندسة المنتجات في المؤسسات من الدرجة الأولى.</p>"
+      "<p class=\"newsroom-excerpt\">الذكاء الاصطناعي التوليدي، نماذج LLM متعددة الوسائط، نماذج الصوت والكلام: وكيفية إعادة تشكيلها للعمليات المصرفية وخدمة العملاء وهندسة المنتجات في المؤسسات من الدرجة الأولى.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">كيف يُحدث التشفير المتماثل بالكامل (FHE) ثورة في أمن البيانات في الخدمات المصرفية والمالية، مع الحفاظ على الخصوصية في مواجهة تهديدات العصر الكمي.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">تحليل لورقة Apple MM1 حول النماذج اللغوية الكبيرة متعددة الوسائط — البنية، استراتيجيات التدريب المسبق، والقدرات الناشئة.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">تحليل لورقة Apple MM1 حول النماذج اللغوية الكبيرة متعددة الوسائط: البنية، استراتيجيات التدريب المسبق، والقدرات الناشئة.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Quels types de recherches et publications publiez-vous \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>يتعايش محوران. <strong>الأوراق البيضاء للقطاع</strong>، التي تُنتج لمؤسسات مثل Emerging Payments Association Asia (EPAA)، تدرس التحولات الهيكلية في بنى المدفوعات — مؤخرًا، أثر الحوسبة الكمية ذات الأهمية التشفيرية على قضبان التسوية بالجملة والفورية. أما <strong>تقارير البحث التطبيقي</strong> فتستهدف مواضيع تقنية محددة (مثلًا: التعرف على الكلام في الوقت الفعلي عبر Whisper + Metal Performance Shaders على Apple Silicon)، وتُنشر بصيغة ملفات PDF قابلة للشراء فرديًا.</p></section>"
+      "\\1<section class=\"qa-a\"><p>يتعايش محوران. <strong>الأوراق البيضاء للقطاع</strong>، التي تُنتج لمؤسسات مثل Emerging Payments Association Asia (EPAA)، تدرس التحولات الهيكلية في بنى المدفوعات: مؤخرًا، أثر الحوسبة الكمية ذات الأهمية التشفيرية على قضبان التسوية بالجملة والفورية. أما <strong>تقارير البحث التطبيقي</strong> فتستهدف مواضيع تقنية محددة (مثلًا: التعرف على الكلام في الوقت الفعلي عبر Whisper + Metal Performance Shaders على Apple Silicon)، وتُنشر بصيغة ملفات PDF قابلة للشراء فرديًا.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">تُهدد الحوسبة الكمية الأسس التشفيرية للخدمات المالية. تعتمد المدفوعات — من الزمن الفعلي إلى التسوية العابرة للحدود — على وسائل حماية ستجعلها الحوسبة الكمية متقادمة في النهاية. تشرح هذه الورقة البيضاء من EPAA لماذا ينبغي على القطاع التحرك الآن."
+      ">تُهدد الحوسبة الكمية الأسس التشفيرية للخدمات المالية. تعتمد المدفوعات، من الزمن الفعلي إلى التسوية العابرة للحدود، على وسائل حماية ستجعلها الحوسبة الكمية متقادمة في النهاية. تشرح هذه الورقة البيضاء من EPAA لماذا ينبغي على القطاع التحرك الآن."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Puis-je commander une étude ou inviter à une conférence \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>نعم — حسب الحالة، وعلى أساس الانتقاء. تشمل المهام المُكلّف بها المدفوعات بالجملة، هجرة ISO 20022، التشفير ما بعد الكمي للخدمات المالية، والذكاء الاصطناعي التطبيقي في الخدمات المصرفية. تُدرس المشاركات في مؤتمرات القطاع ومنتديات البنوك المركزية وحلقات الجهات التنظيمية حسب الحالة. استخدم <a href=\"/ar/ittisal/\">نموذج التواصل</a> مع تحديد الموضوع والجمهور والجدول الزمني.</p></section>"
+      "\\1<section class=\"qa-a\"><p>نعم: حسب الحالة، وعلى أساس الانتقاء. تشمل المهام المُكلّف بها المدفوعات بالجملة، هجرة ISO 20022، التشفير ما بعد الكمي للخدمات المالية، والذكاء الاصطناعي التطبيقي في الخدمات المصرفية. تُدرس المشاركات في مؤتمرات القطاع ومنتديات البنوك المركزية وحلقات الجهات التنظيمية حسب الحالة. استخدم <a href=\"/ar/ittisal/\">نموذج التواصل</a> مع تحديد الموضوع والجمهور والجدول الزمني.</p></section>"
     ],
     [
       "(<summary[^>]*>Comment suivre les nouvelles publications \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>يُعلن عن المقالات والملاحظات البحثية الجديدة أولًا عبر <a href=\"/ar/rss.xml\">خلاصة RSS</a> الخاصة بالموقع ونشرة <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>، التي تغطي التشفير ما بعد الكمي وسياسات البنوك المركزية وخارطة طريق هجرة مخططات المدفوعات الرئيسية. لا رسائل مزعجة — فقط ما هو جديد.</p></section>"
+      "\\1<section class=\"qa-a\"><p>يُعلن عن المقالات والملاحظات البحثية الجديدة أولًا عبر <a href=\"/ar/rss.xml\">خلاصة RSS</a> الخاصة بالموقع ونشرة <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>، التي تغطي التشفير ما بعد الكمي وسياسات البنوك المركزية وخارطة طريق هجرة مخططات المدفوعات الرئيسية. لا رسائل مزعجة: فقط ما هو جديد.</p></section>"
     ],
     [
       "(<summary[^>]*>Sous quelle licence ces projets sont-ils publiés \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
@@ -263,7 +263,7 @@
     ],
     [
       "(<summary[^>]*>Puis-je utiliser ces bibliothèques dans un environnement bancaire régulé \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>نعم، مع الاحتياطات المعتادة. المكتبات أعمال مفتوحة المصدر مستقلة، وليست منتجًا خاضعًا للتنظيم. طبّق عملياتك المعتادة لسلسلة التوريد والأمن ومراجعة التبعيات — vendoring عبر مرآتك الداخلية، فحص SBOM، تثبيت Git SHA أو بصمة تشفيرية — قبل أي نشر إنتاجي على بنية المدفوعات التحتية.</p></section>"
+      "\\1<section class=\"qa-a\"><p>نعم، مع الاحتياطات المعتادة. المكتبات أعمال مفتوحة المصدر مستقلة، وليست منتجًا خاضعًا للتنظيم. طبّق عملياتك المعتادة لسلسلة التوريد والأمن ومراجعة التبعيات، vendoring عبر مرآتك الداخلية، فحص SBOM، تثبيت Git SHA أو بصمة تشفيرية، قبل أي نشر إنتاجي على بنية المدفوعات التحتية.</p></section>"
     ],
     [
       "(<summary[^>]*>Proposez-vous du support commercial ou du conseil \\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

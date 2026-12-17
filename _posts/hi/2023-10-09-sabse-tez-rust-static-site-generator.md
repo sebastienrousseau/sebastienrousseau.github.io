@@ -12,7 +12,7 @@ keywords: "Static Site Generator, Rust, स्टैटिक साइट, SSG,
 
 ![Rust लोगो के साथ कोड-संपादक की स्क्रीन](https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Static Site Generator एक Rust-आधारित स्टैटिक-साइट जनरेटर है जो उच्च-निष्पादन, कम-स्मृति और सुरक्षा को प्राथमिकता देता है। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** Static Site Generator एक Rust-आधारित स्टैटिक-साइट जनरेटर है जो उच्च-निष्पादन, कम-स्मृति और सुरक्षा को प्राथमिकता देता है। (DRAFT: मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

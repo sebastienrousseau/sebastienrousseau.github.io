@@ -1,7 +1,7 @@
 ---
 title: "Express Transaction Credits प्लेटफ़ॉर्म का निर्माण"
 subtitle: "तीव्र-भुगतान-प्रोटोकॉल को रेखाचित्र से उत्पादन तक ले जाना"
-description: "Express Transaction Credits प्लेटफ़ॉर्म का निर्माण — डिज़ाइन से लेकर उत्पादन तक की तकनीकी यात्रा।"
+description: "Express Transaction Credits प्लेटफ़ॉर्म का निर्माण: डिज़ाइन से लेकर उत्पादन तक की तकनीकी यात्रा।"
 date: "February 15, 2018"
 language: "hi-IN"
 locale: "hi_IN"
@@ -12,7 +12,7 @@ keywords: "Express Transaction Credits, ETC, blockchain, टोकन, smart con
 
 ![Grandes columnas blancas](https://cloudcdn.pro/stocks/images/rawpixel-com-369782.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** Express Transaction Credits प्लेटफ़ॉर्म का निर्माण — डिज़ाइन से लेकर उत्पादन तक की तकनीकी यात्रा। (DRAFT — मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
+> **TL;DR.** Express Transaction Credits प्लेटफ़ॉर्म का निर्माण, डिज़ाइन से लेकर उत्पादन तक की तकनीकी यात्रा। (DRAFT, मशीन-सहायता प्राप्त हिंदी अनुवाद; देशी समीक्षा लंबित।)
 >
 > **मुख्य निष्कर्ष**
 >

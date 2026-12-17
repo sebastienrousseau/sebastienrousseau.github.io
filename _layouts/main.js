@@ -156,11 +156,11 @@ window.serviceWorkerSetup = new ServiceWorkerSetup();
  * On-site search bootstrap (DX plan Phase 2, ADR-0010).
  *
  * The search runtime (/search.js + /search.css) is LAZY-LOADED on first
- * invocation only — Cmd/Ctrl-K, a click on the in-nav .ap-search button, or
- * landing on the /search page — so it adds 0 to initial LCP everywhere else.
+ * invocation only: Cmd/Ctrl-K, a click on the in-nav .ap-search button, or
+ * landing on the /search page: so it adds 0 to initial LCP everywhere else.
  * Both assets are same-origin (script-src/style-src 'self'); no inline handlers,
  * no CSP change. With JS off, the nav button is inert and /search shows its
- * static fallback — progressive enhancement preserved.
+ * static fallback: progressive enhancement preserved.
  */
 (function () {
     var loading = null;
@@ -226,7 +226,7 @@ window.serviceWorkerSetup = new ServiceWorkerSetup();
 })();
 
 /**
- * Listing filter — `/articles/` page <select>s update data-filter-*
+ * Listing filter: `/articles/` page <select>s update data-filter-*
  * attributes on the .tag-landing-list container. CSS in the layout
  * uses attribute selectors to hide non-matching cards. Empty value
  * means "show all". Updates a counter + empty-state marker so screen
@@ -238,12 +238,12 @@ document.addEventListener("change", function (event) {
     var which = target.getAttribute("data-filter-target");
     if (!which) return;
     // Navigate-mode selects (e.g. Year on the paged listing) jump to a
-    // dedicated archive URL instead of mutating filter attributes —
+    // dedicated archive URL instead of mutating filter attributes:
     // see _render_filter_form() for why.
     if (target.getAttribute("data-filter-mode") === "navigate") {
         // Both the base path and the option value are DOM-sourced, so both are
-        // validated against strict allow-lists before they reach location.href
-        // — a crafted attribute or option value can never inject a URL
+        // validated against strict allow-lists before they reach location.href:
+        // a crafted attribute or option value can never inject a URL
         // (js/xss-through-dom). Either failing its check falls back to the
         // safe default listing.
         var base = target.getAttribute("data-navigate-base") || "/articles";
@@ -302,7 +302,7 @@ document.addEventListener("click", function (event) {
 });
 
 /**
- * Copy-to-clipboard handler — single delegate for every [data-copy]
+ * Copy-to-clipboard handler: single delegate for every [data-copy]
  * button inside the cite popover (BibTeX / RIS / Vancouver / Chicago /
  * APA) and the reuse / republish panel. The target is the CSS selector
  * in data-copy, typically "#cite-bibtex" or "#reuse-attribution". On
@@ -331,7 +331,7 @@ document.addEventListener("click", function (event) {
 });
 
 /**
- * Per-card "Copy link" — every .card-share-rail emits a
+ * Per-card "Copy link": every .card-share-rail emits a
  * <button data-copy-link="https://…/<slug>/"> so readers can paste the
  * canonical URL anywhere. Same Clipboard API + textarea fallback as the
  * cite popover handler above. data-copied="1" flips for 2s so CSS can
@@ -540,7 +540,7 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Reading progress bar — sticky 2px line at the top of the viewport that
+ * Reading progress bar: sticky 2px line at the top of the viewport that
  * fills as the user scrolls through the article body. Renders only on
  * pages with substantive <main.content>; nav/listing pages opt out.
  */
@@ -582,7 +582,7 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Language selector — wires up the .ap-lang button + flag-grid menu in
+ * Language selector: wires up the .ap-lang button + flag-grid menu in
  * the nav.
  *   - Reflects the current language on the toggle (globe + code).
  *   - Marks the current language item with aria-current="true".
@@ -607,9 +607,9 @@ function fallbackCopy(text, done) {
             a.setAttribute("aria-current", "true");
             a.classList.add("active");
         }
-        // Per-page hreflang override (live links only — placeholders
+        // Per-page hreflang override (live links only: placeholders
         // are <span> with no href and aria-disabled, skipped here).
-        // Extract just the pathname so the link is origin-relative —
+        // Extract just the pathname so the link is origin-relative:
         // a localhost click shouldn't navigate to prod.
         if (a.tagName !== "A") return;
         var alt = document.querySelector(
@@ -623,7 +623,7 @@ function fallbackCopy(text, done) {
             a.setAttribute("href", alt.getAttribute("href"));
         }
     });
-    // Visible label + aria-label come from the SSR + chrome patches —
+    // Visible label + aria-label come from the SSR + chrome patches:
     // JS leaves them alone.
 
     function setOpen(open) {
@@ -657,7 +657,7 @@ function fallbackCopy(text, done) {
  * newsletter widget submits as GET to /contact/?email=…&subject=newsletter
  * &message=…, so on arrival we pull those values into the matching
  * form fields and focus the Name field (the only one not pre-filled).
- * The contact form's own reCAPTCHA flow then takes over from there —
+ * The contact form's own reCAPTCHA flow then takes over from there:
  * no AJAX shenanigans, no formspree interstitial, no tracker-blocker
  * conflicts. Acts only on the contact page (or any page hosting the
  * full ap-form contact form); silently no-ops elsewhere.
@@ -735,7 +735,7 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Mermaid renderer — lazy-loads the Mermaid library from jsdelivr only
+ * Mermaid renderer: lazy-loads the Mermaid library from jsdelivr only
  * when the page actually contains <pre class="mermaid"> blocks. Pages
  * without Mermaid pay no JS / no network cost; pages with Mermaid widen
  * their meta-CSP to allow the import via the postbuild patch.
@@ -808,12 +808,12 @@ function fallbackCopy(text, done) {
         // Inject dynamic CSS overrides using variables so SVGs update cleanly on theme toggles
         var style = document.createElement("style");
         style.textContent = [
-            // Container — the layout's generic `main.content pre` rule paints
+            // Container: the layout's generic `main.content pre` rule paints
             // a grey card background + padding meant for code blocks. Override
             // for Mermaid so the SVG sits flush on the page background, and
             // widen to the banner / page max width so the diagram is legible.
             // Match the site's existing wide-content pattern (used by tables
-            // and .article-banner) — max-width: var(--max-wide) with auto
+            // and .article-banner): max-width: var(--max-wide) with auto
             // margins. The site's <main> doesn't actually constrain to a
             // narrow column for everything; only paragraphs have max-width:65ch.
             // pre.mermaid as block-level can therefore go to the full
@@ -1072,14 +1072,14 @@ window.__srEmitTrack = emitTrack;
  * so a JS-off reader gets the full page in document order and no
  * inert widget. On load we reveal it, then re-order the tagged sections
  * so the ones tagged for the chosen audience (boards / engineers /
- * regulators) lead — nothing is ever removed, so it's a lens, not a
+ * regulators) lead: nothing is ever removed, so it's a lens, not a
  * destructive filter.
  *
  * The preference is cookie-free: `?read=<audience>` in the URL (a
  * shareable, bookmarkable permalink) plus `localStorage`. URL wins on
  * load so a shared link always reflects its author's lens. Reorders
  * announce via a polite `role="status"` live region. No inline handlers
- * or styles — CSP-hash-clean, same-origin script only.
+ * or styles: CSP-hash-clean, same-origin script only.
  */
 (function () {
     var root = document.querySelector(".read-as");
@@ -1093,7 +1093,7 @@ window.__srEmitTrack = emitTrack;
         document.querySelector(".iso20022-mcp-page");
     if (!home) return;
 
-    // Only these three lenses are honoured — everything else (including a
+    // Only these three lenses are honoured: everything else (including a
     // crafted ?for= or ?read= value) falls back to the authored "Everyone"
     // order, so a hostile query string can never drive the DOM.
     var ALLOWED = ["boards", "engineers", "regulators"];
@@ -1234,14 +1234,14 @@ window.__srEmitTrack = emitTrack;
             try {
                 if (aud) localStorage.setItem(STORE_KEY, aud);
                 else localStorage.removeItem(STORE_KEY);
-            } catch (e) { /* private mode — non-fatal */ }
+            } catch (e) { /* private mode: non-fatal */ }
             try {
                 var url = new URL(window.location.href);
                 url.searchParams.delete("read");
                 if (aud) url.searchParams.set("for", aud);
                 else url.searchParams.delete("for");
                 window.history.replaceState(null, "", url.toString());
-            } catch (e2) { /* older engine — non-fatal */ }
+            } catch (e2) { /* older engine: non-fatal */ }
             emitTrack("read_as_select", { lens: aud || "everyone" });
         }
     }
@@ -1277,7 +1277,7 @@ window.__srEmitTrack = emitTrack;
     try {
         var sp = new URL(window.location.href).searchParams;
         initial = sp.get("for") || sp.get("read") || "";
-    } catch (e) { /* no URL support — stays "" */ }
+    } catch (e) { /* no URL support: stays "" */ }
     if (!initial) {
         try { initial = localStorage.getItem(STORE_KEY) || ""; } catch (e3) {}
     }
@@ -1287,7 +1287,7 @@ window.__srEmitTrack = emitTrack;
 })();
 
 // ---------------------------------------------------------------------------
-// Primary-nav submenu disclosure — drives the per-item .ap-sub-toggle
+// Primary-nav submenu disclosure: drives the per-item .ap-sub-toggle
 // buttons (About / Library / Research / Suite Overview). Progressive
 // enhancement on top of the CSS-only fallback:
 //   - With JS off, html has no .has-js class, so the stylesheet's
@@ -1354,7 +1354,7 @@ window.__srEmitTrack = emitTrack;
 })();
 
 // ---------------------------------------------------------------------------
-// Mobile nav toggle — expose disclosure state to assistive technology.
+// Mobile nav toggle: expose disclosure state to assistive technology.
 // The menu itself is a CSS `:has(.ap-toggle:checked)` disclosure that works
 // with JavaScript disabled; this pass only mirrors the checkbox state into
 // `aria-expanded` (valid on role=checkbox per WAI-ARIA 1.2) and wires

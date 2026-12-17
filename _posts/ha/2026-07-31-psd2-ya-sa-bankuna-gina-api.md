@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "FiDA ba PSD2 ba ne mai ƙarin endpoints. Zama memba a scheme, samun data mai farashi da faɗin scope za su mai da open finance kasuwa da bankuna dole su shiga — kuma ana rubuta sharuɗɗan yanzu."
+twitter_description: "FiDA ba PSD2 ba ne mai ƙarin endpoints. Zama memba a scheme, samun data mai farashi da faɗin scope za su mai da open finance kasuwa da bankuna dole su shiga: kuma ana rubuta sharuɗɗan yanzu."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Tambarin Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -85,17 +85,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # PSD2 Ya Sa Bankuna Gina API. FiDA Zai Sa Su Shiga Kasuwa.
 
-**A ƙarƙashin PSD2, banki na iya bin ƙa'ida shi kaɗai.** Gina endpoint, buga ƙayyadaddun bayanai, cimma matakin samuwa, an gama. Shawarar Financial Data Access ta Hukumar Turai za ta cire wannan zaɓi. Bin ƙa'ida zai bi ta wani financial data sharing scheme — yarjejeniyar tsari da ake yin shawarwari a kanta tsakanin data holders, data users da wakilan abokan ciniki — kuma babu wata cibiya da za ta iya kafa ɗaya ita kaɗai. Aikin fasaha shi ne ƙaramin ɓangare. Babban ɓangaren shi ne shawarwarin kasuwanci a kan scope, ƙa'idoji, liability da farashi, kuma yana gudana a yanzu, yayin da yawancin bankuna ke jiran rubutu na ƙarshe.
+**A ƙarƙashin PSD2, banki na iya bin ƙa'ida shi kaɗai.** Gina endpoint, buga ƙayyadaddun bayanai, cimma matakin samuwa, an gama. Shawarar Financial Data Access ta Hukumar Turai za ta cire wannan zaɓi. Bin ƙa'ida zai bi ta wani financial data sharing scheme (yarjejeniyar tsari da ake yin shawarwari a kanta tsakanin data holders, data users da wakilan abokan ciniki) kuma babu wata cibiya da za ta iya kafa ɗaya ita kaɗai. Aikin fasaha shi ne ƙaramin ɓangare. Babban ɓangaren shi ne shawarwarin kasuwanci a kan scope, ƙa'idoji, liability da farashi, kuma yana gudana a yanzu, yayin da yawancin bankuna ke jiran rubutu na ƙarshe.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>Taƙaitawa.</strong> FiDA ba PSD2 ba ne mai ƙarin endpoints. Manyan sauye-sauye uku na tsari sun canza ma'anar bin ƙa'ida: scheme ɗin da dole ka shiga ne zai jagoranci samun data, ba interface da ka gina kai kaɗai ba; data holders za su iya neman compensation mai ma'ana, don haka samun data ya zama samfuri mai farashi maimakon wajibi kyauta; kuma scope ɗin ya kai jinginar gida, ajiya, zuba jari, fansho da non-life insurance — samfuran da bankuna ke samun riba a kansu da gaske. Rubutun na nan a trilogue, amma ana ƙera scheme ɗin da za su ayyana ƙa'idojin a yanzu, kuma a nan ne ƙarfin tasiri yake.</p>
+<p class="post-lead-tldr"><strong>Taƙaitawa.</strong> FiDA ba PSD2 ba ne mai ƙarin endpoints. Manyan sauye-sauye uku na tsari sun canza ma'anar bin ƙa'ida: scheme ɗin da dole ka shiga ne zai jagoranci samun data, ba interface da ka gina kai kaɗai ba; data holders za su iya neman compensation mai ma'ana, don haka samun data ya zama samfuri mai farashi maimakon wajibi kyauta; kuma scope ɗin ya kai jinginar gida, ajiya, zuba jari, fansho da non-life insurance: samfuran da bankuna ke samun riba a kansu da gaske. Rubutun na nan a trilogue, amma ana ƙera scheme ɗin da za su ayyana ƙa'idojin a yanzu, kuma a nan ne ƙarfin tasiri yake.</p>
 <p class="post-lead-heading"><strong>Muhimman abubuwan da za a koya</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Ba za ka iya bin ƙa'ida kai kaɗai ba.</strong> Financial data sharing scheme yarjejeniyar tsari ce ta ɓangarori da yawa da ta ƙunshi ƙa'idoji, buƙatun interface, liability allocation da dispute resolution. Zama memba ita ce hanyar bin ƙa'ida.</li>
   <li><strong>Samun data zai samu farashi.</strong> Ba kamar samun bayanan asusun biya kyauta na PSD2 ba, shawarar za ta ba data holders damar neman compensation mai ma'ana da aka danganta da kuɗin samar da data. Wannan ƙarfin tsara farashi ne da yawancin bankuna ba su da shi.</li>
-  <li><strong>Scope ɗin ya kai samfuran da ke da riba.</strong> Jinginar gida, rance, ajiya, zuba jari, crypto-assets, fansho da non-life insurance — ba asusun ajiya na yau da kullum kaɗai ba.</li>
+  <li><strong>Scope ɗin ya kai samfuran da ke da riba.</strong> Jinginar gida, rance, ajiya, zuba jari, crypto-assets, fansho da non-life insurance: ba asusun ajiya na yau da kullum kaɗai ba.</li>
   <li><strong>Rubutun bai ƙare ba, kuma a nan ne ma'anar take.</strong> An kusa yar da FiDA a farkon 2025 amma ya tsira. Yana nan a trilogue, kuma ana rubuta littattafan ƙa'idojin scheme a lokaci guda daga wanda ya halarta.</li>
 </ul>
 <p class="post-lead-related"><strong>Karatu masu alaƙa:</strong> <a href="https://sebastienrousseau.com/2026-05-24-uk-payments-forward-plan-stablecoins-open-banking-tokenised-payments-2026">Shirin Gaba na Biyan Kuɗi na Burtaniya a 2026</a>, <a href="https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026">ISO 20022 Bayan Ƙaura: Mai da Bayanan Biya Samfuran Banki</a>.</p>
@@ -113,13 +113,13 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 Duk dabarar da aka gina a kan FiDA dole ta fara da faɗin gaskiya a kan inda fayil ɗin yake a zahiri.
 
-Hukumar ta gabatar da shi a **Yuni 2023**, tare da payments package ɗin da ke ɗauke da PSD3 da Payment Services Regulation. A farkon 2025 wani daftarin shirin aiki na Hukumar da aka yaɗa ya nuna cewa mai yiwuwa a janye FiDA — an ruwaito a lokacin a matsayin martani ga damuwa game da nauyin da ke kan cibiyoyin kuɗi na EU. Shirin aiki na ƙarshe ya riƙe shi cikin shawarwarin da ke jiran yanke shawara, kuma tattaunawa ta ci gaba. Ya wuce ta trilogue kuma cibiyoyin suna aiki don cimma matsaya ta siyasa, ana sa ran wajibai za su fara aiki mataki-mataki bayan an amince da shi yayin da ake kafa scheme.
+Hukumar ta gabatar da shi a **Yuni 2023**, tare da payments package ɗin da ke ɗauke da PSD3 da Payment Services Regulation. A farkon 2025 wani daftarin shirin aiki na Hukumar da aka yaɗa ya nuna cewa mai yiwuwa a janye FiDA: an ruwaito a lokacin a matsayin martani ga damuwa game da nauyin da ke kan cibiyoyin kuɗi na EU. Shirin aiki na ƙarshe ya riƙe shi cikin shawarwarin da ke jiran yanke shawara, kuma tattaunawa ta ci gaba. Ya wuce ta trilogue kuma cibiyoyin suna aiki don cimma matsaya ta siyasa, ana sa ran wajibai za su fara aiki mataki-mataki bayan an amince da shi yayin da ake kafa scheme.
 
 Abubuwa biyu sun biyo bayan wannan tarihi, kuma suna ja zuwa hanyoyi masu adawa.
 
 Shawarar **za ta iya tsira a siyasance amma ba ta da tsaro a siyasance**, don haka shirin da ya ɗauka cewa rubutun yanzu zai fito ba tare da canji ba yana cikin haɗari. Scope, lokaci da tsarin compensation su ne ainihin abubuwan da ke motsawa a trilogue.
 
-A lokaci guda, ɓangarorin da suka fi yiwuwar tsira su ne na **tsari** — mulki bisa scheme, permission dashboards, compensation a ka'ida — domin su ne gine-ginen shawarar ba ma'aunanta ba. Su ne kuma ɓangarorin da suka fi ɗaukar lokaci wajen ginawa.
+A lokaci guda, ɓangarorin da suka fi yiwuwar tsira su ne na **tsari** (mulki bisa scheme, permission dashboards, compensation a ka'ida) domin su ne gine-ginen shawarar ba ma'aunanta ba. Su ne kuma ɓangarorin da suka fi ɗaukar lokaci wajen ginawa.
 
 Saboda haka matsayin da ya dace ba "jira rubutu na ƙarshe" ba ne, ba kuma "gina bisa daftarin yanzu" ba. Shi ne gina ƙarfin da kowane sigar da za ta yiwu ke buƙata, da kuma kasancewa a inda ake yanke ma'aunanta.
 
@@ -154,7 +154,7 @@ Wannan shi ne ɓangaren da ya fi rashin albarkatu a matsakaicin shirin FiDA. Cib
 
 PSD2 ya wajabta wa bankuna ba da damar shiga asusun biya kyauta. Shawarar FiDA ta ɗauki matsayi daban: data holders za su iya neman **compensation mai ma'ana** daga data users, wanda aka danganta da kuɗin samar da data, bisa hanyar da ke da manufa, gaskiya da rashin nuna bambanci.
 
-Wannan canji ɗaya zai mai da wajibi ya zama abin da ya fi kama da layin samfuri mai ƙa'ida — kuma yana buƙatar ƙarfin da yawancin bankuna ba su taɓa buƙata ba.
+Wannan canji ɗaya zai mai da wajibi ya zama abin da ya fi kama da layin samfuri mai ƙa'ida: kuma yana buƙatar ƙarfin da yawancin bankuna ba su taɓa buƙata ba.
 
 ### Tebur 2: Abin da matsayin compensation mai kariya dole ya amsa
 
@@ -179,16 +179,16 @@ Bayanan asusun biya sun riga sun kasance a tsari, sun riga sun kasance na ainihi
 
 **Daidaita bayanan samfuri.** Scheme za ta ayyana tsare-tsare gama gari. Ko me suka zama, aikin danganta bayanan samfuri na tsohon tsari zuwa *kowace* ƙa'ida ta waje aiki ɗaya ne, kuma shi ne abu mafi girma a cikin shirin.
 
-**Matsayin izini a matsayin abin more rayuwa.** Dashboard hangen nesa ne. A ƙarƙashinsa dole ya kasance rikodi mai dorewa, mai bin diddigi, na wane izini aka bayar, wa ya bayar, a kan wace data, na tsawon lokaci nawa, da lokacin da aka janye shi — wanda kowane tsarin da ke amsa buƙata zai iya tambaya a ainihin lokaci. Cibiyoyin da suka gina dashboard kafin permission ledger sun gina abin da za su sake ginawa.
+**Matsayin izini a matsayin abin more rayuwa.** Dashboard hangen nesa ne. A ƙarƙashinsa dole ya kasance rikodi mai dorewa, mai bin diddigi, na wane izini aka bayar, wa ya bayar, a kan wace data, na tsawon lokaci nawa, da lokacin da aka janye shi: wanda kowane tsarin da ke amsa buƙata zai iya tambaya a ainihin lokaci. Cibiyoyin da suka gina dashboard kafin permission ledger sun gina abin da za su sake ginawa.
 
 ## Jagorar Aiki
 
-1. **Sanya wani a cikin tattaunawar scheme.** Ba injiniyan gine-gine ba — mai shawarwarin kasuwanci mai iko a kan liability da tsara farashi. Wannan ita ce hanyar da ta fi tasiri kuma ita ce aka fi jinkirtawa.
+1. **Sanya wani a cikin tattaunawar scheme.** Ba injiniyan gine-gine ba: mai shawarwarin kasuwanci mai iko a kan liability da tsara farashi. Wannan ita ce hanyar da ta fi tasiri kuma ita ce aka fi jinkirtawa.
 2. **Yi lissafin kuɗin samar da data yanzu.** Gina samfurin danganta kuɗi yayin da har yanzu tambaya ce ta cikin gida. Hanyar compensation da aka ƙirƙira a ƙarƙashin matsin shawarwari ba za ta tsira daga bincike ba.
 3. **Fara entity resolution kafin a kammala scope.** Kowace sigar FiDA na buƙatar sanin cewa abokin cinikinka abokin ciniki ɗaya ne. Babu abin da zai canza a kan hakan a trilogue.
 4. **Gina permission ledger, ba dashboard ba.** Abin da ake gani aikin gaba ne na mako ɗaya. Rikodin da ke ƙarƙashinsa shi ne ɓangaren da ke da wutsiyar shekaru biyu.
 5. **Yi lissafin silos ɗin da gaskiya.** Gano waɗanne samfuran da ke cikin scope ba za su iya samar da data mai tsari da na yanzu ko kaɗan ba. Wannan jeri shi ne ainihin shirin aikin.
-6. **Bi diddigin scope, ba kanun labarai ba.** Ma'aunan da suka fi yiwuwar motsawa a trilogue — waɗanne samfura, wace data, wane lokaci — su ne ainihin waɗanda shirinka ya kamata ya iya sha ba tare da sake ƙira ba.
+6. **Bi diddigin scope, ba kanun labarai ba.** Ma'aunan da suka fi yiwuwar motsawa a trilogue (waɗanne samfura, wace data, wane lokaci) su ne ainihin waɗanda shirinka ya kamata ya iya sha ba tare da sake ƙira ba.
 
 PSD2 ya koya wa bankuna su ɗauki buɗaɗɗen data a matsayin kuɗin bin ƙa'ida da za a rage. Wannan hankali shi ne mafarin da bai dace ba a nan. Idan samun data yana da farashi, an ƙayyade shi ta shawarwari, kuma ya rufe samfuran da banki ke samun riba a kansu da gaske, cibiyoyin da suka ɗauke shi a matsayin kasuwa za su kafa sharuɗɗa ga waɗanda suka ɗauke shi a matsayin nauyi.
 
@@ -207,7 +207,7 @@ Yarjejeniyar tsari tsakanin data holders, data users da wakilan abokan ciniki ko
 Ɓangarorin da kowace siga ke buƙata: entity resolution na abokin ciniki a tsakanin product silos, daidaita bayanan samfuri na tsohon tsari zuwa ƙa'ida ta waje, da permission ledger mai dorewa a ƙarƙashin dashboard. Babu ɗayansu da ya dogara da yadda scope ko lokaci zai kammala, kuma dukkan uku suna da dogon lokacin shiri.
 
 **Ya kamata mu yi tsayayya da FiDA ko mu rungume shi?**  
-Yin tsayayya da shawarar da ta riga ta tsira daga ƙoƙarin janyewa amfani ne mara kyau na sauran taga lokacin. Tambaya mafi amfani ita ce ko cibiyarka data holder ce a matsayin ƙarshe ko data user a matsayin ƙarshe a sassan da ka damu da su — domin hakan ne ke ƙayyade ko kana son hanyar compensation ta kasance mai tsada ko mai rahusa, kuma ana sasanta wannan gardama a cikin scheme, ba a Brussels ba.
+Yin tsayayya da shawarar da ta riga ta tsira daga ƙoƙarin janyewa amfani ne mara kyau na sauran taga lokacin. Tambaya mafi amfani ita ce ko cibiyarka data holder ce a matsayin ƙarshe ko data user a matsayin ƙarshe a sassan da ka damu da su: domin hakan ne ke ƙayyade ko kana son hanyar compensation ta kasance mai tsada ko mai rahusa, kuma ana sasanta wannan gardama a cikin scheme, ba a Brussels ba.
 
 ## Manazarta
 

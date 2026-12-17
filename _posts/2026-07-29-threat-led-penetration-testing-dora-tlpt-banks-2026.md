@@ -113,7 +113,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Designation, not self-assessment.</strong> Competent authorities identify which entities must perform TLPT, on systemic importance, size and ICT risk profile. Microenterprises are out. You do not opt in, and you cannot quietly opt out.</li>
   <li><strong>The supplier market is the constraint.</strong> Article 27 sets accreditation or formal code-of-conduct requirements, an independent assurance report, and professional indemnity cover including misconduct and negligence. That is a small pool, and every designated entity in the Union is on the same three-year clock.</li>
-  <li><strong>Internal red teams cannot carry the programme.</strong> They are permitted for up to two of every three tests, subject to supervisory approval and conflict-of-interest control — and the threat intelligence must come from outside the institution regardless.</li>
+  <li><strong>Internal red teams cannot carry the programme.</strong> They are permitted for up to two of every three tests, subject to supervisory approval and conflict-of-interest control: and the threat intelligence must come from outside the institution regardless.</li>
   <li><strong>Your outsourced critical functions are in scope.</strong> Where a critical or important function depends on an ICT third-party provider, that provider can be pulled into the test. The contract has to permit it before the scoping conversation, not after.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-06-08-banking-resilience-index-ai-cloud-quantum-payments-third-party-risk-2026">The Banking Resilience Index in 2026</a>, <a href="https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026">DORA, the EU AI Act, and Data Sovereignty</a>.</p>
@@ -123,9 +123,9 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > **Executive Summary**
 >
 > - **The regime is now specified, not sketched.** Commission Delegated Regulation (EU) 2025/1190, published in the Official Journal on 18 June 2025, supplements DORA Article 26 with regulatory technical standards covering scope, methodology, results, the use of internal testers, and supervisory cooperation including mutual recognition across Member States.
-> - **TIBER-EU is the substrate.** The regime is built on the European framework for threat intelligence-based ethical red-teaming, so institutions with TIBER experience are not starting from zero — but TIBER participation was voluntary and this is not.
+> - **TIBER-EU is the substrate.** The regime is built on the European framework for threat intelligence-based ethical red-teaming, so institutions with TIBER experience are not starting from zero: but TIBER participation was voluntary and this is not.
 > - **Three years is the floor, not the plan.** Designated entities test at least every three years across critical functions, and a competent authority may raise or lower that frequency on the entity's risk profile.
-> - **Testing is only half the deliverable.** A TLPT produces supervisory evidence. The artefacts — scoping rationale, threat intelligence, attack narrative, remediation and retest — are the output that matters, and they need to be built during the exercise rather than assembled afterwards.
+> - **Testing is only half the deliverable.** A TLPT produces supervisory evidence. The artefacts (scoping rationale, threat intelligence, attack narrative, remediation and retest) are the output that matters, and they need to be built during the exercise rather than assembled afterwards.
 
 ## What Actually Changes When a Test Becomes a TLPT
 
@@ -176,9 +176,9 @@ Institutions that treat tester procurement as a routine sourcing exercise schedu
 
 Banks with mature offensive capability reasonably ask whether the internal team can absorb this. Partly.
 
-Internal testers are permitted, subject to supervisory approval, adequate resourcing, and conflict-of-interest management — but with two hard limits. External testers must be contracted every three tests, so an internal team can cover at most two cycles in three. And the threat-intelligence provider must be external to the institution **in every test**, including the ones the internal team executes.
+Internal testers are permitted, subject to supervisory approval, adequate resourcing, and conflict-of-interest management: but with two hard limits. External testers must be contracted every three tests, so an internal team can cover at most two cycles in three. And the threat-intelligence provider must be external to the institution **in every test**, including the ones the internal team executes.
 
-That second rule is the more interesting one, because it is not really about capability. An internal intelligence function knows which conclusions would be inconvenient. Requiring the intelligence to come from outside is a structural defence against a red team that quietly tests what the organisation is already comfortable being tested on — the failure mode that makes an exercise reassuring rather than informative.
+That second rule is the more interesting one, because it is not really about capability. An internal intelligence function knows which conclusions would be inconvenient. Requiring the intelligence to come from outside is a structural defence against a red team that quietly tests what the organisation is already comfortable being tested on: the failure mode that makes an exercise reassuring rather than informative.
 
 The practical planning consequence: build the internal capability for the cycles it can serve, but treat external intelligence as a permanent line item rather than a periodic one.
 
@@ -190,7 +190,7 @@ For a wholesale bank, that is not a footnote. Critical functions in payments, cu
 
 1. **Does the contract permit it?** Right-to-test clauses written for conventional assessment often do not contemplate an intelligence-led red team operating against production without the provider's operations staff being forewarned.
 2. **Who carries the risk if the test causes an incident?** Between the bank, the tester and the provider, this needs to be settled in writing before scoping, not negotiated under time pressure once a test window is booked.
-3. **Can the provider serve everyone at once?** A concentrated provider serving many designated entities faces the same synchronised demand the tester market does — and it has no obligation to prioritise you.
+3. **Can the provider serve everyone at once?** A concentrated provider serving many designated entities faces the same synchronised demand the tester market does: and it has no obligation to prioritise you.
 
 The clause work has a longer lead time than the test. It belongs in the renewal template now, for the same reason and on the same logic as any other supervisory right of access.
 
@@ -209,7 +209,7 @@ Three commitments make the difference between an exercise that produces evidence
 ## The Operating Playbook
 
 1. **Establish whether you expect designation, and plan as if you are.** The procurement lead time is long enough that waiting for formal notification is the expensive option.
-2. **Put tester procurement on a three-year forward plan, not a project schedule.** Qualify a panel against the Article 27 conditions — accreditation or code adherence, assurance report, indemnity cover — well before a window is needed.
+2. **Put tester procurement on a three-year forward plan, not a project schedule.** Qualify a panel against the Article 27 conditions (accreditation or code adherence, assurance report, indemnity cover) well before a window is needed.
 3. **Contract external threat intelligence as a standing arrangement.** It is required in every cycle regardless of who executes the test, so it is not a variable cost.
 4. **Fix the third-party clauses this quarter.** Right to test, participation obligations, incident-risk allocation. This has the longest lead time of anything here and it is not an engineering task.
 5. **Raise detection telemetry fidelity ahead of the first exercise.** The evidence package is only as good as what was recorded while the red team was operating.
@@ -220,7 +220,7 @@ The institutions that will handle this comfortably are not the ones with the mos
 ## Frequently Asked Questions
 
 **Is every DORA-regulated entity required to perform TLPT?**  
-No. Competent authorities identify the entities required to carry it out, based on systemic importance, size and ICT risk profile, and microenterprises are excluded. Entities that are not designated remain subject to DORA's general digital operational resilience testing requirements — the expectation does not disappear, only the formal regime does.
+No. Competent authorities identify the entities required to carry it out, based on systemic importance, size and ICT risk profile, and microenterprises are excluded. Entities that are not designated remain subject to DORA's general digital operational resilience testing requirements: the expectation does not disappear, only the formal regime does.
 
 **How often must a designated entity test?**  
 At least every three years, covering critical or important functions. A competent authority may require a higher or lower frequency depending on the entity's risk profile and operational circumstances.
@@ -229,7 +229,7 @@ At least every three years, covering critical or important functions. A competen
 For up to two of every three tests, subject to supervisory approval, adequate resourcing and conflict-of-interest management; external testers must be contracted every third test. Separately, and in every cycle, the threat-intelligence provider must be external to the institution.
 
 **Do our outsourced providers have to take part?**  
-They can be required to. Where a critical or important function depends on an ICT third-party provider, that provider's systems may fall within the scope of the test and the provider may be required to participate — which is why the right to test and the allocation of incident risk need to be settled contractually in advance.
+They can be required to. Where a critical or important function depends on an ICT third-party provider, that provider's systems may fall within the scope of the test and the provider may be required to participate: which is why the right to test and the allocation of incident risk need to be settled contractually in advance.
 
 **We already run TIBER-EU exercises. Are we compliant?**  
 You are well positioned, because the regime is built on the same framework, but the two are not equivalent. TIBER participation was voluntary; the DORA obligation is supervised, carries a mandated cadence, and comes with the specific tester conditions and cross-border recognition arrangements set out in the regulatory technical standards.

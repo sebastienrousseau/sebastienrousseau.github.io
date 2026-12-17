@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "상호 연결된 시스템을 암시하는 Miguel Sousa의 에디토리얼 항공 구성 — 2026 뱅킹 인프라 인덱스의 이사회 대시보드 뷰를 위해 선택된 시각적 표현"
+banner_alt: "상호 연결된 시스템을 암시하는 Miguel Sousa의 에디토리얼 항공 구성: 2026 뱅킹 인프라 인덱스의 이사회 대시보드 뷰를 위해 선택된 시각적 표현"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="기사 요약">
-  <p class="post-lead-tldr"><strong>이 글의 주제:</strong> 이제 함께 움직이는 2026년 네 가지 인프라 영역 — 에이전트 AI, 양자내성 암호, 클라우드 네이티브 회복력, 도매 결제 — 전반의 은행 준비도를 측정하는 Stanford AI Index 방식의 프레임워크와, 이 프레임워크를 운영 역량으로 전환하는 다섯 가지 이사회 지표를 다룹니다.</p>
+  <p class="post-lead-tldr"><strong>이 글의 주제:</strong> 이제 함께 움직이는 2026년 네 가지 인프라 영역 (에이전트 AI, 양자내성 암호, 클라우드 네이티브 회복력, 도매 결제) 전반의 은행 준비도를 측정하는 Stanford AI Index 방식의 프레임워크와, 이 프레임워크를 운영 역량으로 전환하는 다섯 가지 이사회 지표를 다룹니다.</p>
   <p class="post-lead-takeaways"><strong>읽어야 할 대상:</strong> 은행 CTO, 엔지니어링 책임자, 최고 리스크·회복력 책임자, 결제 책임자, 암호 엔지니어링 책임자, 기술 감독 권한을 가진 이사회 임원, 그리고 이들을 감독하는 규제 당국(PRA, ECB, FCA, OCC)입니다.</p>
 </aside>
 <!-- lead-end -->
@@ -144,7 +144,7 @@ Stanford AI Index가 유용한 이유는 빠르게 변화하는 기술 분야를
 
 클라우드 네이티브 회복력은 추상적인 DORA 의무를 운영적 증거로 전환하는 영역입니다. 공급자 간 이식성, 모든 핵심 기능 전반의 관측 가능성, 은행이 실제로 이동할 수 있음을 입증하는 출구 테스트 산출물, 그리고 단일 공급자 중단이 결제·트레저리·고객 채널로 연쇄되지 않도록 견디는 집중 리스크 통제가 그 내용입니다.
 
-[인터랙티브 컴포넌트 삽입: 클라우드 네이티브 회복력 시뮬레이터 — 연쇄 장애와 서킷 브레이커 메커니즘 시연]
+[인터랙티브 컴포넌트 삽입: 클라우드 네이티브 회복력 시뮬레이터, 연쇄 장애와 서킷 브레이커 메커니즘 시연]
 
 > **핵심 통찰:** 회복력은 더 이상 단순히 다운타임을 피하는 문제가 아닙니다. DORA 아래에서 장애가 봉쇄되고 복구가 예측 가능함을 규제 당국에 입증하는 문제입니다.
 

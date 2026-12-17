@@ -3,14 +3,14 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 /**
- * Tests for workers/activitypub.js — pure-logic + integrated route dispatch.
+ * Tests for workers/activitypub.js: pure-logic + integrated route dispatch.
  *
  * Run from repo root:
  *   node --test --experimental-test-coverage \
  *        --test-coverage-functions=100 --test-coverage-lines=100 \
  *        --test-coverage-branches=100 workers/test_activitypub.mjs
  *
- * No Cloudflare runtime is required — Node 18+'s native Response, Headers,
+ * No Cloudflare runtime is required: Node 18+'s native Response, Headers,
  * URL globals are sufficient. The outbox tests inject a fake fetchOrigin
  * so we don't touch the real CDN.
  */
@@ -257,12 +257,12 @@ test('tryActivityPub: inbox POST', async () => {
 
 
 // ---------------------------------------------------------------------------
-// audit-2026-06-10 — 503 short-circuit while PUBLIC_KEY_PEM is the placeholder
+// audit-2026-06-10: 503 short-circuit while PUBLIC_KEY_PEM is the placeholder
 // ---------------------------------------------------------------------------
 
 test('HAS_REAL_KEY is false while PUBLIC_KEY_PEM contains the placeholder', () => {
   // Regression guard: once a real key replaces the placeholder PEM, this
-  // assertion flips to .ok(HAS_REAL_KEY) — at which point delete this test
+  // assertion flips to .ok(HAS_REAL_KEY): at which point delete this test
   // and rely on the dispatch-path tests below.
   assert.equal(HAS_REAL_KEY, false);
 });

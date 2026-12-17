@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "2026 年自律トレジャリー指数のビジュアルキーとして用いる抽象的な建築写真 — エージェント型トレジャリーのワークフロー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動化されたキャッシュ管理を測定する"
+banner_alt: "2026 年自律トレジャリー指数のビジュアルキーとして用いる抽象的な建築写真：エージェント型トレジャリーのワークフロー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動化されたキャッシュ管理を測定する"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 7, 2026"
-description: "2026 年の自律トレジャリー準備態勢を測定する指数 — エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動キャッシュ管理を統合的に評価します。"
+description: "2026 年の自律トレジャリー準備態勢を測定する指数：エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動キャッシュ管理を統合的に評価します。"
 format-detection: "telephone=no"
 hreflang: "ja"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -38,7 +38,7 @@ seo_title: "自律トレジャリー指数 2026:プログラマブル流動性"
 short_name: "sebastienrousseau"
 subtitle: "トレジャリーは、エージェント、決済レール、トークン化預金、流動性予測、統制が一体で動くリアルタイムなオペレーティングシステムへと進化しています。"
 tags: "treasury, エージェント型AI, プログラマブル流動性, トークン化預金, cash management, ホールセール決済, ISO 20022, DORA, ポスト量子暗号, AI, ステーブルコイン, クラウドネイティブバンキング, 国境を越えた決済"
-excerpt: "2026 年の自律トレジャリー準備態勢を示す指数 — エージェント型トレジャリーのワークフロー、プログラマブル流動性のカバレッジ、トークン化預金の統合、リアルタイム決済のオーケストレーション、自動キャッシュ管理を、ひとつのオペレーティングモデルとして測定します。"
+excerpt: "2026 年の自律トレジャリー準備態勢を示す指数：エージェント型トレジャリーのワークフロー、プログラマブル流動性のカバレッジ、トークン化預金の統合、リアルタイム決済のオーケストレーション、自動キャッシュ管理を、ひとつのオペレーティングモデルとして測定します。"
 theme-color: "0, 83, 191"
 title: "2026 年の自律トレジャリー指数:エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイムキャッシュ管理"
 url: "https://sebastienrousseau.com/ja/2026-06-07-jiritsu-treasury-shisuu-2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年の自律トレジャリー準備態勢を測定する指数 — エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動キャッシュ管理を統合的に評価します。"
+item_description: "2026 年の自律トレジャリー準備態勢を測定する指数：エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動キャッシュ管理を統合的に評価します。"
 item_guid: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-07-autonomous-treasury-index-programmable-liquidity-tokenised-deposits-2026/rss.xml"
 item_pub_date: "Sun, 07 Jun 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年の自律トレジャリー準備態勢を測定する指数 — エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動キャッシュ管理を統合的に評価します。"
+twitter_description: "2026 年の自律トレジャリー準備態勢を測定する指数：エージェント型トレジャリー、プログラマブル流動性、トークン化預金、リアルタイム決済、自動キャッシュ管理を統合的に評価します。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,7 +88,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="記事の要約">
-<p class="post-lead-tldr"><strong>要点。</strong>2026 年の自律トレジャリー指数 — エージェント型ワークフロー、プログラマブル流動性のカバレッジ、トークン化預金の統合、リアルタイム決済のオーケストレーション、自動キャッシュ管理を、ひとつのオペレーティングモデルとして測定します。</p>
+<p class="post-lead-tldr"><strong>要点。</strong>2026 年の自律トレジャリー指数：エージェント型ワークフロー、プログラマブル流動性のカバレッジ、トークン化預金の統合、リアルタイム決済のオーケストレーション、自動キャッシュ管理を、ひとつのオペレーティングモデルとして測定します。</p>
 <p class="post-lead-heading"><strong>主要なポイント</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>トレジャリーはリアルタイムなオペレーティングシステムへ進化しています。</strong>静的な資金繰り予測やバッチ処理によるスイープはもはや測定の単位ではなく、リアルタイムデータ上で動くエージェント型ワークフローがその役割を担います。</li>
@@ -138,7 +138,7 @@ Stanford AI Index が有用であるのは、急速に進化するテクノロ�
 |---|---|---|
 | **金融サービスにおける 52% のエージェント型 AI 導入** | トレジャリーはガバナンスされたプラットフォーム経由でエージェント型ワークフローを取り込めるようになりました | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 年金融サービスにおけるグローバル AI レポート") |
 | **Project Agorá の条件付き決済** | トークン化は条件付きかつ常時稼働の決済機能を可能にする可能性があります | [BIS ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") |
-| **Bank of England Digital Securities Sandbox** | DLT で発行された債券および株式は、DvP(証券・資金同時受渡)基準で決済されます — 資産レッグと資金レッグ(ホールセール CBDC またはトークン化された商業銀行預金)が同一のアトミック・トランザクション内で決済されるため、元本カウンターパーティ・リスクが排除されます | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
+| **Bank of England Digital Securities Sandbox** | DLT で発行された債券および株式は、DvP(証券・資金同時受渡)基準で決済されます：資産レッグと資金レッグ(ホールセール CBDC またはトークン化された商業銀行預金)が同一のアトミック・トランザクション内で決済されるため、元本カウンターパーティ・リスクが排除されます | [Bank of England ⧉](https://www.bankofengland.co.uk/financial-stability/digital-securities-sandbox "Digital Securities Sandbox") |
 | **SWIFT の構造化住所の期限** | トレジャリーデータはソースの段階で正しく取得される必要があります | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 2026 年 11 月の構造化住所マイルストーン") |
 | **大手金融機関は AI 価値の測定に苦戦** | トレジャリーの自動化には堅固な経済指標が必要です | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 年金融サービスにおけるグローバル AI レポート") |
 
@@ -157,33 +157,33 @@ sequenceDiagram
     participant Treasurer as 人間のトレジャラー
     participant Rails as 決済レール
     Banks->>Agent: camt.052 日中残高ストリーム
-    Agent->>Agent: Observe — リアルタイム・ポジションを更新
-    Agent->>Agent: Detect — エンティティ X が流動性フロアを抵触
+    Agent->>Agent: Observe：リアルタイム・ポジションを更新
+    Agent->>Agent: Detect：エンティティ X が流動性フロアを抵触
     Agent->>Forecast: 当日終了時点の予測を要求
     Forecast-->>Agent: 資金不足を確認 (USD 12.4m)
-    Agent->>Agent: Prepare — pain.001 を起草 (レポ / スイープ)マンデート・リミット内
+    Agent->>Agent: Prepare：pain.001 を起草 (レポ / スイープ)マンデート・リミット内
     Agent->>Treasurer: セキュアな承認要求を送信 (準備済みペイロード + エビデンス)
     Note over Treasurer: ハードウェアバインドされた鍵による 暗号 MFA
     Treasurer-->>Agent: 署名済み認可
     Agent->>Rails: 署名済み pain.001 を送信
     Rails-->>Agent: pain.002 ACK + ファイナリティ
     Banks->>Agent: camt.053 当日終了ステートメント
-    Agent->>Agent: エビデンス — アクションを camt.053 レコードに紐付け
+    Agent->>Agent: エビデンス：アクションを camt.053 レコードに紐付け
 ```
 
-境界線こそが要点です — 実際の資金を動かすすべてのアクションは、エージェント単独では満たすことのできない暗号学的ゲートの背後に置かれます。
+境界線こそが要点です：実際の資金を動かすすべてのアクションは、エージェント単独では満たすことのできない暗号学的ゲートの背後に置かれます。
 
 ## プログラマブル流動性
 
 プログラマブル流動性とは、条件下で価値を移動させる能力です。たとえば、しきい値が抵触した場合、担保が適格である場合、カウンターパーティがスクリーニングを通過した場合、決済ファイナリティが得られている場合、または日中流動性バッファが過小である場合などです。トークン化預金とホールセール決済プラットフォームにより、こうしたパターンの実装がより現実的になります。
 
-プログラマブルであることは、標準を外れることを意味しません。実行経路は `pain.001` — ISO 20022 の Customer Credit Transfer Initiation — です。エージェントが準備したアクションは、完全な形の `pain.001` ペイロードであり、企業 ERP が利用するのと同じチャネルを通じて銀行へルーティングされ、同じスキーマに対してバリデーションされ、同じ不正検知および制裁スクリーニングのエンジンによりスコアリングされ、同じ `pain.002` ステータス・レポート上で承認されます。条件付与のレイヤー(しきい値、担保適格性、ファイナリティの可用性、バッファ・フロア)はメッセージの上位に位置します — それは `pain.001` を「送信するか否か」をゲートするものであり、メッセージの「形そのもの」を決定するものではありません。条件を表現するために独自ペイロードを発明するトレジャリー・プラットフォームは、銀行が消費可能な経路から外れ、バイラテラル統合の領域へと押し戻されることになります。
+プログラマブルであることは、標準を外れることを意味しません。実行経路は `pain.001`（ISO 20022 の Customer Credit Transfer Initiation）です。エージェントが準備したアクションは、完全な形の `pain.001` ペイロードであり、企業 ERP が利用するのと同じチャネルを通じて銀行へルーティングされ、同じスキーマに対してバリデーションされ、同じ不正検知および制裁スクリーニングのエンジンによりスコアリングされ、同じ `pain.002` ステータス・レポート上で承認されます。条件付与のレイヤー(しきい値、担保適格性、ファイナリティの可用性、バッファ・フロア)はメッセージの上位に位置します：それは `pain.001` を「送信するか否か」をゲートするものであり、メッセージの「形そのもの」を決定するものではありません。条件を表現するために独自ペイロードを発明するトレジャリー・プラットフォームは、銀行が消費可能な経路から外れ、バイラテラル統合の領域へと押し戻されることになります。
 
 ## トレジャリー・コントロールルーム
 
 オペレーティングモデルはコントロールルームのような構成であるべきです。すなわち、ポジション、予測、決済ステータス、リミット使用率、例外、承認、エビデンスを単一のインターフェースに集約する形です。指数においては、メール、スプレッドシート、銀行ポータル、断絶したダッシュボードをチームが手作業で繋ぎ合わせる必要があるトレジャリー・スタックは減点されるべきです。
 
-そのインターフェースの背後にあるデータ・プレーンは、ISO 20022 のキャッシュマネジメントです。日中ポジションは `camt.052` — Bank-to-Customer Account Report — であり、銀行が公表する頻度(ティア 1 の GTB プロバイダーであれば分単位、ロングテール側ではサイクル終了時)で、すべてのキャッシュマネジメント銀行からエージェントの観察レイヤーへとストリームされます。当日終了の照合は `camt.053` — Bank-to-Customer Statement — であり、翌朝、エージェントの予測がそれを基準として評価される監査可能な記録となります。PDF ステートメントを読み込む、または銀行ポータルをスクリーン・スクレイピングするトレジャリー・プラットフォームは、本指数のレベル4を満たすことはできません。予測ループが実行可能なタイミングで閉じるためには、日中テレメトリが構造化された `camt.052` として到着する必要があります。
+そのインターフェースの背後にあるデータ・プレーンは、ISO 20022 のキャッシュマネジメントです。日中ポジションは `camt.052`（Bank-to-Customer Account Report）であり、銀行が公表する頻度(ティア 1 の GTB プロバイダーであれば分単位、ロングテール側ではサイクル終了時)で、すべてのキャッシュマネジメント銀行からエージェントの観察レイヤーへとストリームされます。当日終了の照合は `camt.053`（Bank-to-Customer Statement）であり、翌朝、エージェントの予測がそれを基準として評価される監査可能な記録となります。PDF ステートメントを読み込む、または銀行ポータルをスクリーン・スクレイピングするトレジャリー・プラットフォームは、本指数のレベル4を満たすことはできません。予測ループが実行可能なタイミングで閉じるためには、日中テレメトリが構造化された `camt.052` として到着する必要があります。
 
 ## 銀行タイプ別の意味
 

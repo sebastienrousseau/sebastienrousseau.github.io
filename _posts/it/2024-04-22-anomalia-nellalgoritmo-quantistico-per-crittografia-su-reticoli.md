@@ -16,10 +16,10 @@ keywords: "quantistico, LWE, Yilei Chen, bug, Kyber, PQC, peer review"
 >
 > **Punti chiave**
 >
-> - **Errore identificato** — peer review ha individuato un difetto nell'algoritmo originale.
-> - **Reticoli in sicurezza** — Kyber e altri schemi NIST restano sicuri allo stato attuale.
-> - **Lezione di processo** — la PQC richiede verifica continua e diversificazione algoritmica.
-> - **Strategia ibrida** — combinare PQC con crittografia tradizionale resta best practice.
+> - **Errore identificato**: peer review ha individuato un difetto nell'algoritmo originale.
+> - **Reticoli in sicurezza**: Kyber e altri schemi NIST restano sicuri allo stato attuale.
+> - **Lezione di processo**: la PQC richiede verifica continua e diversificazione algoritmica.
+> - **Strategia ibrida**: combinare PQC con crittografia tradizionale resta best practice.
 
 ---
 

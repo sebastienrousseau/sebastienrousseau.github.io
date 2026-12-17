@@ -1,7 +1,7 @@
 slug: kyberlib
-title: "KyberLib — 以 Rust 打造的生產級 ML-KEM"
+title: "KyberLib：以 Rust 打造的生產級 ML-KEM"
 banner: "https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash.webp"
-banner_alt: "抗量子密碼金鑰交換——象徵銀行業 FIPS 203 ML-KEM 的遷移之路"
+banner_alt: "抗量子密碼金鑰交換：象徵銀行業 FIPS 203 ML-KEM 的遷移之路"
 category: "Post-quantum cryptography"
 category_slug: "post-quantum-cryptography"
 kicker: "FIPS 203 · ML-KEM · BANKING MIGRATION"
@@ -23,14 +23,14 @@ outcome_highlights:
     label: "QGram（Quantum2pi）抗量子訊息應用程式"
 
 pull_quote: >
-  「經 Qtonic Quantum Lab——獨立的抗量子密碼登錄處——評估，
+  「經 Qtonic Quantum Lab（獨立的抗量子密碼登錄處）評估，
   並由 QGram（Quantum2pi）端對端加密訊息應用程式採用。兩
   項驗證均可於本人之外獨立查證。」
 
 problem: >
   銀行業正面臨 2026 年 11 月 14 日 SWIFT 結構化地址切換期
   限，以及更長的 NIST 抗量子遷移窗口。現有 PQC 實作多以
-  政策論文、實驗室程式或專有 HSM 黑盒形式發布——三者均
+  政策論文、實驗室程式或專有 HSM 黑盒形式發布：三者均
   不便支付架構師閱讀、測試或簽章。
 
 what_i_built: >
@@ -46,7 +46,7 @@ rigour:
   - metric: "混合握手支援"
     value: "傳統 TLS 加 ML-KEM-768 X25519MLKEM768 模式"
   - metric: "編譯"
-    value: "no_std——可內嵌於 HSM、安全 enclave 及嵌入式裝置"
+    value: "no_std：可內嵌於 HSM、安全 enclave 及嵌入式裝置"
   - metric: "加密敏捷性"
     value: "抽象邊界使演算法替換不影響 API"
   - metric: "授權條款"
@@ -56,8 +56,8 @@ validation:
   - "獲 EPAA《抗量子支付》白皮書引用（2025 年 9 月）"
   - "獲選為 2026-06-12 專文題材：《KyberLib 與抗量子銀行業遷移》"
   - "對齊 NIST FIPS 203 / 204 / 205 發行軌道"
-  - "經 Qtonic Quantum Lab 評估——獨立的抗量子密碼評估登錄處，已評估約 182 套 PQC 函式庫（前 44%，廠商不得付費收錄）"
-  - "由 QGram（Quantum2pi）採用——一款使用 KyberLib 進行訊息加密的抗量子端對端加密 P2P 訊息應用程式（可於 f6s.com/software/qgram 查證）"
+  - "經 Qtonic Quantum Lab 評估：獨立的抗量子密碼評估登錄處，已評估約 182 套 PQC 函式庫（前 44%，廠商不得付費收錄）"
+  - "由 QGram（Quantum2pi）採用：一款使用 KyberLib 進行訊息加密的抗量子端對端加密 P2P 訊息應用程式（可於 f6s.com/software/qgram 查證）"
 
 standards:
   - "FIPS 203 (ML-KEM)"

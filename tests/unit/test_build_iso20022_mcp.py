@@ -9,9 +9,9 @@ Cover the three failure classes a review found there:
 
 * the full swap pipeline against a minimal fake shell (hub metadata in,
   articles CollectionPage / hreflang / share-icon metadata out);
-* anti-silent-no-op behaviour — a shell missing an anchor must abort the
+* anti-silent-no-op behaviour: a shell missing an anchor must abort the
   build (SystemExit) instead of shipping /articles metadata;
-* replacement-template injection — body/title text containing ``\\g<0>`` or
+* replacement-template injection: body/title text containing ``\\g<0>`` or
   lone backslashes must land verbatim, never be re-interpreted by re.sub.
 
 Standalone run: ``python3 tests/unit/test_build_iso20022_mcp.py``
@@ -475,7 +475,7 @@ def test_body_ships_no_inline_styles_or_em_dashes() -> None:
     out = _run_build(_fake_shell())
     body = out.split("<body", 1)[1]
     assert "style=" not in body  # strict CSP: zero inline styles
-    assert "—" not in body  # no em dashes anywhere in rendered copy
+    assert "\u2014" not in body  # no em dashes anywhere in rendered copy
 
 
 # --- benchmark sections: audience lens / board / regulators / receipts -------
@@ -724,7 +724,7 @@ def test_missing_og_title_exits_nonzero() -> None:
 
 def test_swap_into_shell_body_with_backslashes_lands_verbatim() -> None:
     body = r'<div class="x">literal \g<0> then \1 and a lone backslash \ end</div>'
-    # \w and a trailing lone backslash are invalid re replacement templates —
+    # \w and a trailing lone backslash are invalid re replacement templates:
     # they must pass through untouched (title is HTML-escaped, not re-parsed).
     title = "Title \\with backslashes \\"
     out = cs._swap_into_shell(_fake_shell(), body, title, "Desc", "https://example.com/x/")

@@ -10,14 +10,14 @@ this package:
   1. Parses YAML frontmatter (title, description, banner, dates, …).
   2. Renders the markdown body to HTML via markdown-it-py.
   3. Loads the rendered English page at ``public/{slug}/index.html`` and
-     uses it as a shell — same nav, footer, head meta, CSS — so the
+     uses it as a shell (same nav, footer, head meta, CSS) so the
      French version inherits every layout fix automatically.
   4. Swaps the English body for the French body and patches every
      language-bearing attribute (html lang, meta description, og:*,
      canonical, JSON-LD inLanguage / headline / description).
   5. Writes ``public/fr/{slug}/index.html``.
 
-Also emits ``public/fr/index.html`` — the French home page.
+Also emits ``public/fr/index.html``: the French home page.
 
 Hreflang reciprocity (English ↔ French) is wired in postbuild.py so
 the link tags survive subsequent rebuilds.
@@ -28,19 +28,19 @@ the same SRI / CSP / sitemap pipeline as the English originals).
 
 Package layout (was a single 2,500-line module):
 
-  _state.py   — per-language mutable globals + ``bind_lang()``
-  _fm.py      — frontmatter re-export + markdown renderer
-  _chrome.py  — head/meta/JSON-LD/breadcrumb chrome rewriting
-  _maps.py    — EN→FR title/description/excerpt/eyebrow/url maps
-  _article.py — per-article renderer (lead, takeaways, author card)
-  _pages.py   — articles hub, home, static mirrors, topic sub-pages
-  _search.py  — per-language search index
-  _run.py     — per-language driver + ``main()``
+  _state.py: per-language mutable globals + ``bind_lang()``
+  _fm.py: frontmatter re-export + markdown renderer
+  _chrome.py: head/meta/JSON-LD/breadcrumb chrome rewriting
+  _maps.py: EN→FR title/description/excerpt/eyebrow/url maps
+  _article.py: per-article renderer (lead, takeaways, author card)
+  _pages.py: articles hub, home, static mirrors, topic sub-pages
+  _search.py: per-language search index
+  _run.py: per-language driver + ``main()``
 """
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "lib"))
@@ -84,7 +84,7 @@ from ._state import (
     fr_slug,
 )
 
-# Legacy private name — the monolith called this ``_bind_lang``.
+# Legacy private name: the monolith called this ``_bind_lang``.
 _bind_lang = bind_lang
 
 __all__ = [

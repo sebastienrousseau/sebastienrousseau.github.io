@@ -88,19 +88,19 @@ site_last_updated: "2024-01-29"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
 site_software: "Static Site Generator, Rust"
-excerpt: "Audio Analyser একটি ওপেন-সোর্স Python টুল যা Azure Cognitive Services speech-to-text, Text Analytics NLP এবং Translator-কে একটি CherryPy ওয়েব অ্যাপ্লিকেশনে একত্রিত করে — অডিও রেকর্ডিংকে কাঠামোবদ্ধ ট্রান্সক্রিপ্ট, সেন্টিমেন্ট স্কোর এবং বহুভাষিক অনুবাদে রূপান্তরিত করে, Azure SDK-এর বাইরে ক্লাউড নির্ভরতা ছাড়াই।"
+excerpt: "Audio Analyser একটি ওপেন-সোর্স Python টুল যা Azure Cognitive Services speech-to-text, Text Analytics NLP এবং Translator-কে একটি CherryPy ওয়েব অ্যাপ্লিকেশনে একত্রিত করে: অডিও রেকর্ডিংকে কাঠামোবদ্ধ ট্রান্সক্রিপ্ট, সেন্টিমেন্ট স্কোর এবং বহুভাষিক অনুবাদে রূপান্তরিত করে, Azure SDK-এর বাইরে ক্লাউড নির্ভরতা ছাড়াই।"
 last_reviewed: "2026-05-24"
 ---
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="নিবন্ধের সারসংক্ষেপ">
-<p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> Audio Analyser একটি ওপেন-সোর্স Python অ্যাপ্লিকেশন যা Azure Cognitive Services — ব্যাচ স্পিচ-টু-টেক্সট, Text Analytics NLP এবং Translator — কে একটি হালকা CherryPy ওয়েব ইন্টারফেসের মাধ্যমে একত্রিত করে, WAV, MP3, OGG বা FLAC ফরম্যাটের অডিও ফাইল থেকে কাঠামোগত ট্রান্সক্রিপ্ট, সেন্টিমেন্ট স্কোর এবং অনুবাদ তৈরি করে।</p>
+<p class="post-lead-tldr"><strong>সংক্ষেপে।</strong> Audio Analyser একটি ওপেন-সোর্স Python অ্যাপ্লিকেশন যা Azure Cognitive Services (ব্যাচ স্পিচ-টু-টেক্সট, Text Analytics NLP এবং Translator) কে একটি হালকা CherryPy ওয়েব ইন্টারফেসের মাধ্যমে একত্রিত করে, WAV, MP3, OGG বা FLAC ফরম্যাটের অডিও ফাইল থেকে কাঠামোগত ট্রান্সক্রিপ্ট, সেন্টিমেন্ট স্কোর এবং অনুবাদ তৈরি করে।</p>
 <p class="post-lead-heading"><strong>মূল বিষয়সমূহ</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>নিউরাল ASR ইঞ্জিন।</strong> Azure Batch Transcription API একটি হাইব্রিড CTC/attention অ্যাকোস্টিক মডেল ব্যবহার করে যা সম্প্রচার বক্তৃতায় 6%-এর নিচে ওয়ার্ড এরর রেট অর্জন করে এবং একটি JSON ফ্ল্যাগের মাধ্যমে diarisation (স্পিকার লেবেলিং) সমর্থন করে।</li>
   <li><strong>একক-কল NLP।</strong> Azure Text Analytics API একটি HTTP রিকোয়েস্টে মূল বাক্যাংশ, নামিত সত্তা, সেন্টিমেন্ট স্কোর (পজিটিভ / নেগেটিভ / নিউট্রাল / মিক্সড, প্রতি লেবেলে কনফিডেন্স সহ) এবং ভাষা সনাক্তকরণ ফেরত দেয়।</li>
-  <li><strong>হালকা হোস্ট।</strong> CherryPy-এর ~3 MB ফুটপ্রিন্ট একটি Python প্রক্রিয়ায় ফাইল আপলোড, অ্যাসিঙ্ক্রোনাস ট্রান্সক্রিপশন পোলিং এবং টেমপ্লেট রেন্ডারিং পরিচালনা করে — কন্টেইনার অর্কেস্ট্রেশনের প্রয়োজন নেই।</li>
-  <li><strong>১৩৫ ভাষায় অনুবাদ।</strong> Azure Translator Neural Machine Translation ১৩৫টি ভাষা ও উপভাষা কভার করে, ট্রান্সক্রিপশনের পরে স্বয়ংক্রিয় ভাষা সনাক্তকরণের সাথে প্রয়োগ — কোনো সোর্স-ভাষা ফ্ল্যাগের প্রয়োজন নেই।</li>
+  <li><strong>হালকা হোস্ট।</strong> CherryPy-এর ~3 MB ফুটপ্রিন্ট একটি Python প্রক্রিয়ায় ফাইল আপলোড, অ্যাসিঙ্ক্রোনাস ট্রান্সক্রিপশন পোলিং এবং টেমপ্লেট রেন্ডারিং পরিচালনা করে: কন্টেইনার অর্কেস্ট্রেশনের প্রয়োজন নেই।</li>
+  <li><strong>১৩৫ ভাষায় অনুবাদ।</strong> Azure Translator Neural Machine Translation ১৩৫টি ভাষা ও উপভাষা কভার করে, ট্রান্সক্রিপশনের পরে স্বয়ংক্রিয় ভাষা সনাক্তকরণের সাথে প্রয়োগ: কোনো সোর্স-ভাষা ফ্ল্যাগের প্রয়োজন নেই।</li>
 </ul>
 <p class="post-lead-related"><strong>সংশ্লিষ্ট পাঠ:</strong> <a href="https://sebastienrousseau.com/2024-02-08-revolutionising-advertising-how-ai-shapes-the-future/">Generative AI in Advertising: Amazon Rufus & Meta</a>, <a href="https://sebastienrousseau.com/2024-02-13-eus-ai-act-shaping-the-future-of-global-ai-regulation/">EU's AI Act: Pioneering Ethical AI Regulation Worldwide</a>, <a href="https://sebastienrousseau.com/2024-01-23-advancements-in-ai-prompt-engineering/">AI Prompt Engineering 2024: Techniques That Work</a>.</p>
 </aside>
@@ -108,9 +108,9 @@ last_reviewed: "2026-05-24"
 
 > **নির্বাহী সারসংক্ষেপ / মূল বিষয়সমূহ**
 >
-> - **Azure Batch Transcription API** ২.৫ ঘণ্টা পর্যন্ত অডিও ফাইল (WAV/MP3/OGG/FLAC) গ্রহণ করে, সেগুলো অ্যাসিঙ্ক্রোনাসভাবে প্রক্রিয়া করে এবং প্রতি বাক্যাংশে `nBest` প্রার্থী, কনফিডেন্স স্কোর, ইনভার্স-টেক্সট-নর্মালাইজড (ITN) আউটপুট এবং ঐচ্ছিক স্পিকার diarisation সহ `recognizedPhrases` JSON অ্যারে ফেরত দেয় — স্ট্রিমিং সংযোগ প্রয়োজন নেই (Microsoft Azure, 2024)।
+> - **Azure Batch Transcription API** ২.৫ ঘণ্টা পর্যন্ত অডিও ফাইল (WAV/MP3/OGG/FLAC) গ্রহণ করে, সেগুলো অ্যাসিঙ্ক্রোনাসভাবে প্রক্রিয়া করে এবং প্রতি বাক্যাংশে `nBest` প্রার্থী, কনফিডেন্স স্কোর, ইনভার্স-টেক্সট-নর্মালাইজড (ITN) আউটপুট এবং ঐচ্ছিক স্পিকার diarisation সহ `recognizedPhrases` JSON অ্যারে ফেরত দেয়: স্ট্রিমিং সংযোগ প্রয়োজন নেই (Microsoft Azure, 2024)।
 > - **Microsoft-এর নিউরাল অ্যাকোস্টিক মডেল** Switchboard কথোপকথন বেঞ্চমার্কে আগের হিডেন মার্কোভ মডেল (HMM) বেসলাইনের তুলনায় ওয়ার্ড এরর রেট প্রায় ৫০% হ্রাস করেছে, সেই ডেটাসেটে ~৫.১% WER-এ পেশাদার মানব ট্রান্সক্রাইবারের সাথে সমতা অর্জন করেছে (Xiong et al., Microsoft Research, ২০১৬/২০২১ আপডেট)।
-> - **Azure Text Analytics** (এখন Azure AI Language-এর অংশ) কী বাক্যাংশ নিষ্কাশন, নামিত সত্তা স্বীকৃতি (NER), ওপিনিয়ন মাইনিং সহ সেন্টিমেন্ট বিশ্লেষণ এবং ভাষা সনাক্তকরণের মাধ্যমে ট্রান্সক্রিপ্ট টেক্সট প্রক্রিয়া করে — Python SDK ব্যবহার করে একটি `analyze_sentiment` বা `begin_analyze_actions` কলে।
+> - **Azure Text Analytics** (এখন Azure AI Language-এর অংশ) কী বাক্যাংশ নিষ্কাশন, নামিত সত্তা স্বীকৃতি (NER), ওপিনিয়ন মাইনিং সহ সেন্টিমেন্ট বিশ্লেষণ এবং ভাষা সনাক্তকরণের মাধ্যমে ট্রান্সক্রিপ্ট টেক্সট প্রক্রিয়া করে: Python SDK ব্যবহার করে একটি `analyze_sentiment` বা `begin_analyze_actions` কলে।
 > - **CherryPy** ওয়েব লেয়ার প্রদান করে: URL রাউটিং, মাল্টিপার্ট আপলোড হ্যান্ডলিং, সেশন ম্যানেজমেন্ট এবং Jinja2 টেমপ্লেট রেন্ডারিং একটি ন্যূনতম Python প্রক্রিয়ায় যা অর্কেস্ট্রেশন ওভারহেড ছাড়াই একটি কম-খরচের VM-এ চালাতে পারে।
 > - **Azure Translator NMT** স্বয়ংক্রিয়ভাবে সোর্স ভাষা সনাক্ত করে এবং ১৩৫টি টার্গেট ভাষার যেকোনো একটিতে ট্রান্সক্রিপ্ট অনুবাদ করে, একই পাইপলাইন রানে মূল এবং অনুবাদিত উভয় টেক্সটে ডাউনস্ট্রিম NLP বিশ্লেষণ সক্ষম করে।
 
@@ -122,11 +122,11 @@ last_reviewed: "2026-05-24"
 
 পাইপলাইনের পাঁচটি পৃথক স্তর রয়েছে:
 
-1. **আপলোড** — ব্যবহারকারী CherryPy ওয়েব ইন্টারফেসের মাধ্যমে একটি অডিও ফাইল সাবমিট করেন। CherryPy ফাইলটি একটি অস্থায়ী ডিরেক্টরিতে সংরক্ষণ করে এবং একটি জব ID ফেরত দেয়।
-2. **ট্রান্সক্রিপশন** — Audio Analyser Azure Batch Transcription REST API-তে ফাইলটি সাবমিট করে। ব্যাচ ট্রান্সক্রিপশন অ্যাসিঙ্ক্রোনাস হওয়ায়, অ্যাপ্লিকেশন বিরতিতে জব স্ট্যাটাস এন্ডপয়েন্ট পোল করে এবং এগিয়ে যাওয়ার আগে `Succeeded` অবস্থার জন্য অপেক্ষা করে।
-3. **NLP** — কী বাক্যাংশ নিষ্কাশন, NER, সেন্টিমেন্ট বিশ্লেষণ এবং ভাষা সনাক্তকরণের জন্য কাঁচা ট্রান্সক্রিপ্ট টেক্সট Azure AI Language-এ পাঠানো হয়।
-4. **অনুবাদ** (ঐচ্ছিক) — যদি একটি টার্গেট ভাষা নির্দিষ্ট করা হয়, ট্রান্সক্রিপ্ট Azure Translator-এ পাঠানো হয় এবং অনুবাদিত টেক্সটে NLP বিশ্লেষণ পুনরায় চালানো হয়।
-5. **আউটপুট** — ফলাফল নির্বাচিত আউটপুট ফরম্যাটে (JSON, TXT বা SQLite) লেখা হয় এবং CherryPy ওয়েব UI-তে রেন্ডার করা হয়।
+1. **আপলোড**: ব্যবহারকারী CherryPy ওয়েব ইন্টারফেসের মাধ্যমে একটি অডিও ফাইল সাবমিট করেন। CherryPy ফাইলটি একটি অস্থায়ী ডিরেক্টরিতে সংরক্ষণ করে এবং একটি জব ID ফেরত দেয়।
+2. **ট্রান্সক্রিপশন**: Audio Analyser Azure Batch Transcription REST API-তে ফাইলটি সাবমিট করে। ব্যাচ ট্রান্সক্রিপশন অ্যাসিঙ্ক্রোনাস হওয়ায়, অ্যাপ্লিকেশন বিরতিতে জব স্ট্যাটাস এন্ডপয়েন্ট পোল করে এবং এগিয়ে যাওয়ার আগে `Succeeded` অবস্থার জন্য অপেক্ষা করে।
+3. **NLP**: কী বাক্যাংশ নিষ্কাশন, NER, সেন্টিমেন্ট বিশ্লেষণ এবং ভাষা সনাক্তকরণের জন্য কাঁচা ট্রান্সক্রিপ্ট টেক্সট Azure AI Language-এ পাঠানো হয়।
+4. **অনুবাদ** (ঐচ্ছিক): যদি একটি টার্গেট ভাষা নির্দিষ্ট করা হয়, ট্রান্সক্রিপ্ট Azure Translator-এ পাঠানো হয় এবং অনুবাদিত টেক্সটে NLP বিশ্লেষণ পুনরায় চালানো হয়।
+5. **আউটপুট**: ফলাফল নির্বাচিত আউটপুট ফরম্যাটে (JSON, TXT বা SQLite) লেখা হয় এবং CherryPy ওয়েব UI-তে রেন্ডার করা হয়।
 
 Python স্ট্যান্ডার্ড লাইব্রেরির বাইরে একমাত্র রানটাইম নির্ভরতা হল: `azure-cognitiveservices-speech`, `azure-ai-textanalytics`, `azure-ai-translation-text` এবং `cherrypy`। সমস্ত Azure ক্রেডেনশিয়াল পরিবেশ ভেরিয়েবল থেকে পড়া হয়।
 
@@ -152,11 +152,11 @@ Azure Speech service ব্যাচ ট্রান্সক্রিপশন 
 
 রেসপন্সে `recognizedPhrases` অ্যারে প্রতিটি স্বীকৃত উচ্চারণের জন্য একটি অবজেক্ট ধারণ করে। প্রতিটি এন্ট্রিতে রয়েছে:
 
-- `nBest[0].confidence` — 0 এবং 1-এর মধ্যে ফ্লোট
-- `nBest[0].lexical` — যেভাবে বলা হয়েছিল সেভাবে কাঁচা শব্দ
-- `nBest[0].itn` — ইনভার্স-টেক্সট-নর্মালাইজড ফর্ম (সংখ্যা, তারিখ, মুদ্রা বিস্তারিত)
-- `nBest[0].display` — বিরাম চিহ্ন সহ পড়ার জন্য ফরম্যাট করা
-- `speaker` — diarisation সক্ষম হলে ইন্টিজার স্পিকার ID
+- `nBest[0].confidence`: 0 এবং 1-এর মধ্যে ফ্লোট
+- `nBest[0].lexical`: যেভাবে বলা হয়েছিল সেভাবে কাঁচা শব্দ
+- `nBest[0].itn`: ইনভার্স-টেক্সট-নর্মালাইজড ফর্ম (সংখ্যা, তারিখ, মুদ্রা বিস্তারিত)
+- `nBest[0].display`: বিরাম চিহ্ন সহ পড়ার জন্য ফরম্যাট করা
+- `speaker`: diarisation সক্ষম হলে ইন্টিজার স্পিকার ID
 
 ডোমেন-নির্দিষ্ট শব্দভান্ডারের জন্য **Custom Speech** ফাইন-টিউনিং পাওয়া যায়। একটি উচ্চারণ শব্দকোষ বা অভিযোজন কর্পাস (ডোমেনের প্রতিনিধিত্বকারী টেক্সট বাক্যের একটি সেট) আপলোড করা ভাষা মডেল সামঞ্জস্য করে এবং আর্থিক পরিভাষা বা চিকিৎসা জার্গনের মতো বিশেষায়িত সামগ্রীতে WER উল্লেখযোগ্যভাবে হ্রাস করতে পারে।
 
@@ -217,7 +217,7 @@ detected_language = response.json()[0]["detectedLanguage"]["language"]
 
 অনুবাদের পরে, Audio Analyser ঐচ্ছিকভাবে অনুবাদিত টেক্সটে Text Analytics NLP পাস পুনরায় চালায় যাতে কী বাক্যাংশ এবং সেন্টিমেন্ট আউটপুট সোর্স এবং টার্গেট উভয় ভাষায় পাওয়া যায়।
 
-আউটপুট ফরম্যাট নির্বাচন (JSON, TXT, SQLite) স্টার্টআপে সেট করা হয়। SQLite আউটপুট প্রতিটি বিশ্লেষণ সেশনকে জব ID, টাইমস্ট্যাম্প, সোর্স ভাষা, ট্রান্সক্রিপ্ট, অনুবাদিত ট্রান্সক্রিপ্ট, সেন্টিমেন্ট স্কোর এবং JSON blob হিসেবে কী বাক্যাংশের জন্য কলাম সহ একটি সারি হিসেবে সংরক্ষণ করে — সেশনে SQL কোয়েরি সক্ষম করে।
+আউটপুট ফরম্যাট নির্বাচন (JSON, TXT, SQLite) স্টার্টআপে সেট করা হয়। SQLite আউটপুট প্রতিটি বিশ্লেষণ সেশনকে জব ID, টাইমস্ট্যাম্প, সোর্স ভাষা, ট্রান্সক্রিপ্ট, অনুবাদিত ট্রান্সক্রিপ্ট, সেন্টিমেন্ট স্কোর এবং JSON blob হিসেবে কী বাক্যাংশের জন্য কলাম সহ একটি সারি হিসেবে সংরক্ষণ করে: সেশনে SQL কোয়েরি সক্ষম করে।
 
 ## CherryPy ওয়েব লেয়ার হিসেবে
 
@@ -261,12 +261,12 @@ Azure Batch Transcription API ২.৫ ঘণ্টা পর্যন্ত WAV,
 
 ## তথ্যসূত্র
 
-1. Microsoft. *Batch transcription overview — Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
+1. Microsoft. *Batch transcription overview: Azure AI services*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription>
 2. Xiong, W. et al. "Achieving Human Parity in Conversational Speech Recognition." *Microsoft Research Technical Report*, 2016; updated 2021. <https://arxiv.org/abs/1610.05256>
 3. Microsoft. *What is Azure AI Language?* Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview>
-4. Microsoft. *Azure AI Translator — Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
+4. Microsoft. *Azure AI Translator: Supported languages*. Microsoft Learn, 2024. <https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support>
 
-[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser — Azure-সমর্থিত বাক্ বিশ্লেষণ সরঞ্জাম"
+[00]: https://github.com/sebastienrousseau/audioanalyser.github.io "Audio Analyser: Azure-সমর্থিত বাক্ বিশ্লেষণ সরঞ্জাম"
 
 <!-- enrich-start -->
 <aside class="author-card" aria-label="লেখক সম্পর্কে"><img alt="Portrait of Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Senior banking technologist writing on applied AI, ISO 20022 migration, post-quantum cryptography for financial services, and the structural transformation of wholesale payments.</span><span class="author-credentials">20+ years across HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Full profile</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>

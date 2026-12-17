@@ -16,10 +16,10 @@ keywords: "IA, calcolo quantistico, banking, 2023, bilancio, fintech, regolament
 >
 > **Punti chiave**
 >
-> - **Anno degli LLM** — adozione di massa di GPT-4, Gemini e Claude in casi d'uso bancari interni.
-> - **Investimenti quantistici** — IBM, Google, Microsoft e governi accelerano il roadmap hardware.
-> - **Regolamentazione in formazione** — UE AI Act e linee guida prudenziali in arrivo.
-> - **Migrazione PQC** — i primi piani di transizione crittografica vengono pianificati nelle istituzioni di primo livello.
+> - **Anno degli LLM**: adozione di massa di GPT-4, Gemini e Claude in casi d'uso bancari interni.
+> - **Investimenti quantistici**: IBM, Google, Microsoft e governi accelerano il roadmap hardware.
+> - **Regolamentazione in formazione**: UE AI Act e linee guida prudenziali in arrivo.
+> - **Migrazione PQC**: i primi piani di transizione crittografica vengono pianificati nelle istituzioni di primo livello.
 
 ---
 

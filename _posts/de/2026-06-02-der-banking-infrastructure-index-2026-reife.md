@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Eine redaktionelle Luftaufnahme von Miguel Sousa, die ineinandergreifende Systeme andeutet — das Bildregister einer Vorstands-Dashboard-Ansicht für den Banking Infrastructure Index 2026"
+banner_alt: "Eine redaktionelle Luftaufnahme von Miguel Sousa, die ineinandergreifende Systeme andeutet: das Bildregister einer Vorstands-Dashboard-Ansicht für den Banking Infrastructure Index 2026"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. Alle Rechte vorbehalten."
 date: "Jun 2, 2026"
-description: "Ein vom Stanford AI Index inspirierter Banking Infrastructure Index 2026 — er misst die Bereitschaft von Banken in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und globalem Wholesale-Zahlungsverkehr."
+description: "Ein vom Stanford AI Index inspirierter Banking Infrastructure Index 2026: er misst die Bereitschaft von Banken in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und globalem Wholesale-Zahlungsverkehr."
 format-detection: "telephone=no"
 hreflang: "de"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-02-banking-infrastructure-inde
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Ein vom Stanford AI Index inspirierter Banking Infrastructure Index 2026 — er misst die Bereitschaft von Banken in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und globalem Wholesale-Zahlungsverkehr."
+item_description: "Ein vom Stanford AI Index inspirierter Banking Infrastructure Index 2026: er misst die Bereitschaft von Banken in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und globalem Wholesale-Zahlungsverkehr."
 item_guid: "https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-02-banking-infrastructure-index-agentic-ai-quantum-cloud-wholesale-payments-2026/rss.xml"
 item_pub_date: "Tue, 02 Jun 2026 06:06:06 +0000"
@@ -67,7 +67,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Ein vom Stanford AI Index inspirierter Banking Infrastructure Index 2026 — er misst die Bereitschaft von Banken in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und globalem Wholesale-Zahlungsverkehr."
+twitter_description: "Ein vom Stanford AI Index inspirierter Banking Infrastructure Index 2026: er misst die Bereitschaft von Banken in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und globalem Wholesale-Zahlungsverkehr."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo von Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -77,7 +77,7 @@ author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
 thanks: "Vielen Dank fürs Lesen!"
-excerpt: "Bankinfrastruktur ist 2026 an dem Punkt angekommen, an dem sie einen Index braucht — keine weitere Trendliste. Ein vom Stanford AI Index inspirierter Rahmen zur Messung der Bankenreife in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und Wholesale-Zahlungsverkehr — gemessen als ein Betriebsmodell."
+excerpt: "Bankinfrastruktur ist 2026 an dem Punkt angekommen, an dem sie einen Index braucht: keine weitere Trendliste. Ein vom Stanford AI Index inspirierter Rahmen zur Messung der Bankenreife in agentischer KI, quantensicherer Sicherheit, cloud-nativer Resilienz und Wholesale-Zahlungsverkehr: gemessen als ein Betriebsmodell."
 site_last_updated: "2026-06-02"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
@@ -88,18 +88,18 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-  <p class="post-lead-tldr"><strong>Worum es in diesem Artikel geht:</strong> Ein Rahmen im Stil des Stanford AI Index zur Messung der Bankenreife über die vier Infrastrukturdomänen 2026, die sich nun gemeinsam bewegen — agentische KI, Post-Quanten-Kryptografie (PQC), cloud-native Resilienz und Wholesale-Zahlungsverkehr — plus die fünf Kennzahlen auf Vorstandsebene, die aus dem Rahmen eine operative Fähigkeit machen.</p>
+  <p class="post-lead-tldr"><strong>Worum es in diesem Artikel geht:</strong> Ein Rahmen im Stil des Stanford AI Index zur Messung der Bankenreife über die vier Infrastrukturdomänen 2026, die sich nun gemeinsam bewegen (agentische KI, Post-Quanten-Kryptografie (PQC), cloud-native Resilienz und Wholesale-Zahlungsverkehr) plus die fünf Kennzahlen auf Vorstandsebene, die aus dem Rahmen eine operative Fähigkeit machen.</p>
   <p class="post-lead-takeaways"><strong>Für wen dieser Artikel geschrieben ist:</strong> Bank-CTOs, Leiter Engineering, Chief Risk and Resilience Officers, Leiter Zahlungsverkehr, Leiter Cryptographic Engineering, Aufsichtsräte und Vorstandsmitglieder mit Technologieverantwortung sowie die Aufsichtsbehörden (BaFin, EZB, FCA, PRA, OCC), die sie beaufsichtigen.</p>
 </aside>
 <!-- lead-end -->
 
-Bankinfrastruktur ist 2026 an dem Punkt angekommen, an dem sie einen Index braucht — keine weitere Trendliste. Die vier Domänen, die am meisten zählen, sind agentische KI, quantensichere Kryptografie, cloud-native Resilienz und globaler Wholesale-Zahlungsverkehr. Zusammen entscheiden sie darüber, ob eine Bank sicher automatisieren, langlebige Daten schützen, operative Störungen aushalten und Werte über alte wie neue Rails mit belastbarer Governance bewegen kann.
+Bankinfrastruktur ist 2026 an dem Punkt angekommen, an dem sie einen Index braucht: keine weitere Trendliste. Die vier Domänen, die am meisten zählen, sind agentische KI, quantensichere Kryptografie, cloud-native Resilienz und globaler Wholesale-Zahlungsverkehr. Zusammen entscheiden sie darüber, ob eine Bank sicher automatisieren, langlebige Daten schützen, operative Störungen aushalten und Werte über alte wie neue Rails mit belastbarer Governance bewegen kann.
 
 ---
 
 > **Executive Summary / Kernaussagen**
 >
-> - **Die Index-Logik zählt.** Stanford HAI vermisst KI über Forschung, Performance, Verantwortung, Ökonomie, Politik und öffentliche Wahrnehmung; Banken brauchen denselben messbaren Ansatz für Infrastruktur — nicht isolierte Transformationsprogramme.
+> - **Die Index-Logik zählt.** Stanford HAI vermisst KI über Forschung, Performance, Verantwortung, Ökonomie, Politik und öffentliche Wahrnehmung; Banken brauchen denselben messbaren Ansatz für Infrastruktur: nicht isolierte Transformationsprogramme.
 > - **Agentische KI ist in der Bankrealität angekommen.** Das Cambridge CCAF meldet 52 % aktive agentische KI-Adoption unter den befragten Finanzdienstleistern, davon 23 % in den Phasen Skalierung oder Transformation.
 > - **Quantensichere Sicherheit ist nicht mehr theoretisch.** NIST hat FIPS 203, FIPS 204 und FIPS 205 finalisiert und damit benannte Standards für Key Encapsulation und digitale Signaturen geschaffen.
 > - **Cloud-nativ ist heute eine Resilienzpflicht.** Die EZB-Prioritäten 2026–28 nennen explizit operationelle Resilienz, ICT-Drittparteienrisiko (Informations- und Kommunikationstechnologie), Vorbereitung auf Cloud-Provider-Störungen und Threat-Led Penetration Testing.
@@ -108,7 +108,7 @@ Bankinfrastruktur ist 2026 an dem Punkt angekommen, an dem sie einen Index brauc
 >
 ---
 
-![Ein Vorstands-Dashboard des Banking Infrastructure Index 2026 mit vier Reifedomänen — agentische KI, Post-Quanten-Kryptografie, cloud-native Resilienz und Wholesale-Zahlungsverkehr — nebeneinander gegen ein einziges Betriebsmodell vermessen](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
+![Ein Vorstands-Dashboard des Banking Infrastructure Index 2026 mit vier Reifedomänen (agentische KI, Post-Quanten-Kryptografie, cloud-native Resilienz und Wholesale-Zahlungsverkehr) nebeneinander gegen ein einziges Betriebsmodell vermessen](https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM.webp)
 
 ## Warum 2026 das Jahr ist, in dem dieser Index zählt
 
@@ -133,7 +133,7 @@ Die praktische Frage für eine Bank lautet nicht, ob jede Domäne wichtig ist. S
 | **OSWorld-Erfolgsrate bei 66,3 %** (ein Benchmark für KI-Agenten, die reale Computeraufgaben ausführen) | Agenten werden operativ nützlich, bleiben aber unzuverlässig genug, um Kontrollen zu erfordern | [Stanford HAI ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Kapitel zu technischer Performance") |
 | **52 % agentische KI-Adoption in Finanzdienstleistungen** | Agentische KI ist im Sektor nicht mehr experimentell | [Cambridge CCAF ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 Global AI in Financial Services Report") |
 | **FIPS 203, 204 und 205 sind final** | Banken haben konkrete PQC-Standards, die sie in Migrationspläne überführen können | [NIST ⧉](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Die ersten drei finalisierten Post-Quanten-Verschlüsselungsstandards") |
-| **November 2026 schafft unstrukturierte Adressen ab** | Die Qualität von Zahlungsdaten wird zur unmittelbaren operativen Frist | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 Meilenstein November 2026 — strukturierte Adressen") |
+| **November 2026 schafft unstrukturierte Adressen ab** | Die Qualität von Zahlungsdaten wird zur unmittelbaren operativen Frist | [SWIFT ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 Meilenstein November 2026: strukturierte Adressen") |
 | **Project Agorá geht in die Prototypphase** | Tokenisierte Einlagen und Wholesale-Zentralbankgeld werden zu Fragen des Infrastrukturentwurfs | [BIZ ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá") |
 
 ## Das Reifemodell mit vier Domänen
@@ -154,7 +154,7 @@ Die zentrale Lehre aus dem AI Index lautet, dass Fähigkeit und Zuverlässigkeit
 
 ## Die Scorecard für den Vorstand
 
-Eine brauchbare Scorecard für den Vorstand sollte fünf konkrete Kennzahlen verfolgen — und damit die Technologie-Strategie von einer Initiativenliste in eine operative Fähigkeit überführen:
+Eine brauchbare Scorecard für den Vorstand sollte fünf konkrete Kennzahlen verfolgen: und damit die Technologie-Strategie von einer Initiativenliste in eine operative Fähigkeit überführen:
 
 1. **Abdeckung autonomer Arbeitsabläufe.** Der Anteil der Tier-1-Geschäftsprozesse, der von begrenzten KI-Agenten ohne menschliches Eingreifen ausgeführt wird.
 2. **Quantenanfällige Asset-Exposition.** Die Gesamtzahl kritischer kryptografischer Schlüssel, die auf Pre-NIST-Algorithmen (nicht-FIPS 203/204/205) laufen.
@@ -202,7 +202,7 @@ Mit kritischen Arbeitsabläufen anfangen: Firmenkundenzahlungen, Treasury, Betru
 
 **Wie oft sollte der Index aktualisiert werden?**
 
-Jährlich für den strategischen Vergleich, mit quartalsweisen internen Updates für die Kennzahlen, die sich schnell ändern — insbesondere KI-Deployment, Cloud-Konzentration und Reife der Zahlungsdaten.
+Jährlich für den strategischen Vergleich, mit quartalsweisen internen Updates für die Kennzahlen, die sich schnell ändern: insbesondere KI-Deployment, Cloud-Konzentration und Reife der Zahlungsdaten.
 
 ## Quellen
 
@@ -210,7 +210,7 @@ Jährlich für den strategischen Vergleich, mit quartalsweisen internen Updates 
 - Stanford HAI, (2026). [Kapitel zu technischer Performance ⧉](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance "Kapitel zu technischer Performance").
 - Cambridge Centre for Alternative Finance, (2026). [2026 Global AI in Financial Services Report ⧉](https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report/ "2026 Global AI in Financial Services Report").
 - NIST, (2026). [Die ersten drei finalisierten Post-Quanten-Verschlüsselungsstandards ⧉](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards "Die ersten drei finalisierten Post-Quanten-Verschlüsselungsstandards").
-- SWIFT, (2026). [ISO 20022 Meilenstein November 2026 — strukturierte Adressen ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 Meilenstein November 2026 — strukturierte Adressen").
+- SWIFT, (2026). [ISO 20022 Meilenstein November 2026: strukturierte Adressen ⧉](https://www.swift.com/news-events/news/iso-20022-milestone-november-2026-unstructured-addresses-be-removed "ISO 20022 Meilenstein November 2026: strukturierte Adressen").
 - BIS Innovation Hub, (2026). [Project Agorá ⧉](https://www.bis.org/about/bisih/topics/fmis/agora.htm "Project Agorá").
 - EZB-Bankenaufsicht, (2026). [Aufsichtsprioritäten 2026–28 ⧉](https://www.bankingsupervision.europa.eu/framework/priorities/html/ssm.supervisory_priorities202511.en.html "Aufsichtsprioritäten 2026–28").
 - Europäische Bankenaufsichtsbehörde, (2026). [Digital Operational Resilience Act ⧉](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act "Digital Operational Resilience Act").

@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Tarin firam ɗin cibiyar bayanai mai haskakawa da daddare — alama ce ta gefe mai bincike, mai sarrafa wakili, mai buɗaɗɗen tushe wanda aka gina CloudCDN a kansa"
+banner_alt: "Tarin firam ɗin cibiyar bayanai mai haskakawa da daddare: alama ce ta gefe mai bincike, mai sarrafa wakili, mai buɗaɗɗen tushe wanda aka gina CloudCDN a kansa"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp"
@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 11, 2026"
-description: "CloudCDN yana mai da CDN zuwa matakin sarrafawa na gefe mai tsaro — ƙofar MCP ta zero-trust, Durable Objects, SLSA Level 3, da shaidar DORA ga bankuna."
+description: "CloudCDN yana mai da CDN zuwa matakin sarrafawa na gefe mai tsaro: ƙofar MCP ta zero-trust, Durable Objects, SLSA Level 3, da shaidar DORA ga bankuna."
 format-detection: "telephone=no"
 hreflang: "ha"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -46,7 +46,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-bluepr
 category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "CloudCDN yana mai da CDN zuwa matakin sarrafawa na gefe mai tsaro — ƙofar MCP ta zero-trust, Durable Objects, SLSA Level 3, da shaidar DORA ga bankuna."
+item_description: "CloudCDN yana mai da CDN zuwa matakin sarrafawa na gefe mai tsaro: ƙofar MCP ta zero-trust, Durable Objects, SLSA Level 3, da shaidar DORA ga bankuna."
 item_guid: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026/rss.xml"
 item_pub_date: "Thu, 11 Jun 2026 06:06:06 +0000"
@@ -67,13 +67,13 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "CloudCDN yana mai da CDN zuwa matakin sarrafawa na gefe mai tsaro — ƙofar MCP ta zero-trust, Durable Objects, SLSA Level 3, da shaidar DORA ga bankuna."
+twitter_description: "CloudCDN yana mai da CDN zuwa matakin sarrafawa na gefe mai tsaro: ƙofar MCP ta zero-trust, Durable Objects, SLSA Level 3, da shaidar DORA ga bankuna."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "CloudCDN: Tsarin Buɗaɗɗen Tushe na Gefe na AI-na Asali"
 twitter_url: "https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026"
-excerpt: "CloudCDN tsari ne na buɗaɗɗen tushe ga gefe na AI-na asali — kayan aikin MCP 42, Durable Objects, WebAuthn, signed URLs, SLSA Level 3, da gwaje-gwaje 3,185."
+excerpt: "CloudCDN tsari ne na buɗaɗɗen tushe ga gefe na AI-na asali: kayan aikin MCP 42, Durable Objects, WebAuthn, signed URLs, SLSA Level 3, da gwaje-gwaje 3,185."
 author_website: "https://sebastienrousseau.com"
 author_twitter: "@wwdseb"
 author_location: "London, UK"
@@ -91,11 +91,11 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start: manual -->
 <aside class="post-lead" aria-label="Taƙaitaccen labari">
-<p class="post-lead-tldr"><strong>TL;DR.</strong> Fasahar kamfanoni a 2026 tana bayyana ta haɗuwar aiwatarwar serverless da aka rarraba a duniya da kuma AI mai wakilci. CDNs na yau da kullum — da aka gina don adana fayiloli na tsaye da tafiyar da zirga-zirga na asali — sun tsufa a tsarin gini a zamanin daidaita bayanai mai aiki na ainihin lokaci. CloudCDN tsari ne na buɗaɗɗen tushe wanda ke mai da gefe zuwa matakin sarrafawa mai aiki: lokutan gudana na serverless, daidaita yanayi mai tarihi ta Cloudflare Durable Objects, da ƙofar Model Context Protocol (MCP) ta zero-trust wadda ke barin wakilan AI masu cin gashin kansu su sarrafa ababen more rayuwa na yanar gizo cikin iyakokin aiki masu ƙayyadewa da aka tsare ta hanyar cryptography.</p>
+<p class="post-lead-tldr"><strong>TL;DR.</strong> Fasahar kamfanoni a 2026 tana bayyana ta haɗuwar aiwatarwar serverless da aka rarraba a duniya da kuma AI mai wakilci. CDNs na yau da kullum, da aka gina don adana fayiloli na tsaye da tafiyar da zirga-zirga na asali, sun tsufa a tsarin gini a zamanin daidaita bayanai mai aiki na ainihin lokaci. CloudCDN tsari ne na buɗaɗɗen tushe wanda ke mai da gefe zuwa matakin sarrafawa mai aiki: lokutan gudana na serverless, daidaita yanayi mai tarihi ta Cloudflare Durable Objects, da ƙofar Model Context Protocol (MCP) ta zero-trust wadda ke barin wakilan AI masu cin gashin kansu su sarrafa ababen more rayuwa na yanar gizo cikin iyakokin aiki masu ƙayyadewa da aka tsare ta hanyar cryptography.</p>
 <p class="post-lead-heading"><strong>Manyan abubuwan ɗauka</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Daga cache na tsaye zuwa matakin sarrafawa mai iyaka.</strong> CloudCDN yana matsar da iyakar aiki zuwa gefe, yana mai da nodes na CDN zuwa ƙofofin manufa masu aiki waɗanda ke aiwatar da yanke shawara na tsaro, tafiyarwa, da sarrafa shiga cikin ƙasa da millisecond.</li>
-  <li><strong>Daidaita gefe mai tarihi.</strong> Cloudflare Durable Objects suna tilasta iyakancewar adadi ta atomic da daidaita yanayi a ainihin lokaci a duniya — babu yanayin tsere da aka rarraba, babu cin zarafin rabo na tsari a fadin yankunan gefe.</li>
+  <li><strong>Daidaita gefe mai tarihi.</strong> Cloudflare Durable Objects suna tilasta iyakancewar adadi ta atomic da daidaita yanayi a ainihin lokaci a duniya: babu yanayin tsere da aka rarraba, babu cin zarafin rabo na tsari a fadin yankunan gefe.</li>
   <li><strong>Sarrafa ababen more rayuwa mai aminci ta wakilai ta hanyar MCP.</strong> Ƙofar zero-trust tana fallasa kayan aikin MCP na musamman 42, tana barin wakilan AI su bincika, saita, da sarrafa ababen more rayuwa ƙarƙashin iyakokin da aka sa wa hannu ta cryptography.</li>
   <li><strong>Tsaron sarkar samarwa a matsayin abin bayarwa na pipeline.</strong> Shaidar asalin gini ta SLSA Level 3 ta Sigstore/Cosign da gwaje-gwajen unit 3,185 a 100% murfi a kowane saki.</li>
   <li><strong>Shaida ta matakin hukumar gudanarwa, ba dashboards ba.</strong> Telemetry na gefe yana taswira kai tsaye zuwa lissafin hukumar gudanarwa na DORA Mataki na 5, rahoton haɗari na BCBS 239, da ka'idojin jarin haɗarin aiki na Basel III.</li>
@@ -104,7 +104,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-Muhawarar CDN ta ƙare. Gefe ba cache ba ne kuma; shi ne matakin sarrafawa ga software na AI-na asali. Yayin da wakilai ke kiran kayan aiki, motsa bayanai, goge caches, neman signed URLs, da daidaita hanyoyin aiki, tsohon samfurin dashboards masu duhu da matakan sarrafawa na mallaka ya daina zama matsala kawai — ya zama haɗarin dokoki. CloudCDN yana jayayya don wani samfuri daban: dandalin gefe mai buɗewa, mai bincike, mai sarrafa wakili wanda ke ɗaukar tsaro, isar da hannu, aiki, da ikon bincike a matsayin ƙa'idoji da za a tilasta maimakon alkawuran mai siyarwa.
+Muhawarar CDN ta ƙare. Gefe ba cache ba ne kuma; shi ne matakin sarrafawa ga software na AI-na asali. Yayin da wakilai ke kiran kayan aiki, motsa bayanai, goge caches, neman signed URLs, da daidaita hanyoyin aiki, tsohon samfurin dashboards masu duhu da matakan sarrafawa na mallaka ya daina zama matsala kawai: ya zama haɗarin dokoki. CloudCDN yana jayayya don wani samfuri daban: dandalin gefe mai buɗewa, mai bincike, mai sarrafa wakili wanda ke ɗaukar tsaro, isar da hannu, aiki, da ikon bincike a matsayin ƙa'idoji da za a tilasta maimakon alkawuran mai siyarwa.
 
 Ma'aunin buɗaɗɗen tushe na wannan labarin shi ne [cloudcdn.pro ⧉](https://github.com/sebastienrousseau/cloudcdn.pro "cloudcdn.pro"). Ma'ajiyar CDN ce ta masu yawan haya, ta AI-na asali wadda za a iya karanta ta daga ƙarshe zuwa ƙarshe kuma a tura ta da kanta: TTFB na ƙasa da 100ms a fadin Cloudflare PoPs, sarrafa MCP, iyakancewar adadi ta Durable Objects, isar da hannu na WCAG-AA, signed URLs, passkeys, SLSA Level 3, da gwaje-gwaje 3,185 a 100% murfi.
 
@@ -116,7 +116,7 @@ Ma'aunin buɗaɗɗen tushe na wannan labarin shi ne [cloudcdn.pro ⧉](https://g
 > - **Durable Objects suna sa iyakancewar adadi ta zama atomic.** Tilasta rabo a ainihin lokaci, mai daidaito a duniya yana rufe tagar yanayin tsere da masu iyakancewa na eventual consistency ke barwa a buɗe ga maharan da wakilai masu lalacewa.
 > - **Wakilai suna sarrafa ababen more rayuwa ta kayan aikin MCP 42 masu iyaka.** Ana tabbatar da kowane kira da WebAuthn passkeys, payloads da aka sa wa hannu, da manufar OPA kafin kome ya aiwatu.
 > - **Sarkar samarwa ɓangare ne na samfurin.** Shaidar asali ta SLSA Level 3 ta Sigstore/Cosign tana haɗa kowane saki da tushensa da aka bincika ta hanyar cryptography.
-> - **Telemetry shaidar bin doka ce.** Ayyukan gefe suna taswira zuwa DORA Mataki na 5, BCBS 239, da jarin haɗarin aiki na Basel III — kai tsaye, ba ta rahoto na baya-bayan-aiki ba.
+> - **Telemetry shaidar bin doka ce.** Ayyukan gefe suna taswira zuwa DORA Mataki na 5, BCBS 239, da jarin haɗarin aiki na Basel III: kai tsaye, ba ta rahoto na baya-bayan-aiki ba.
 >
 ---
 
@@ -124,7 +124,7 @@ Ma'aunin buɗaɗɗen tushe na wannan labarin shi ne [cloudcdn.pro ⧉](https://g
 
 IT na kamfanoni a 2026 ya matsa daga samar da ababen more rayuwa na tsaye zuwa daidaita bayanai na ainihin lokaci da abubuwan da ke faruwa ke jagoranta. Ƙarfin kasuwa biyu ne ke tafiyar da wannan sauyi.
 
-Na farko shi ne yaɗuwar AI mai wakilci. Models masu cin gashin kansu da wakilan software yanzu suna aiwatar da ayyukan aiki masu sarƙaƙiya — rage barazana ta atomatik, yanke shawarar tafiyarwa, daidaita ledger a ainihin lokaci. Ba sa amfani da dashboards. Suna kiran kayan aiki.
+Na farko shi ne yaɗuwar AI mai wakilci. Models masu cin gashin kansu da wakilan software yanzu suna aiwatar da ayyukan aiki masu sarƙaƙiya: rage barazana ta atomatik, yanke shawarar tafiyarwa, daidaita ledger a ainihin lokaci. Ba sa amfani da dashboards. Suna kiran kayan aiki.
 
 Na biyu shi ne tilastawa mai aiki ta [Dokar Juriyar Aiki ta Dijital (DORA) ⧉](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554 "Dokar (EU) 2022/2554 kan juriyar aiki ta dijital ga ɓangaren kuɗi"). Cibiyoyin banki ba za su iya dogaro kuma da CDNs na ɓangare na uku masu duhu, na mallaka ba. Masu kula da dokoki suna buƙatar cikakken gani cikin sarkar samar da software, ikon fita da za a iya tabbatarwa, da hanyoyin binciken cryptography da ba za a iya canzawa ba.
 
@@ -198,28 +198,28 @@ Ga Manyan Jami'an Tsaron Bayanai (CISOs), CDNs na mallaka masu duhu suna gabatar
 
 CloudCDN yana maye gurbin wannan rashin daidaito da samfurin amincewa na buɗaɗɗen tushe mai cikakken ikon bincike, da aka gina a kan hanyoyi uku:
 
-1. **Shaidar asalin gini ta lissafi.** Ƙarƙashin SLSA Level 3, kowane saki an haɗa shi ta cryptography da ma'ajiyar GitHub ɗinsa ta buɗaɗɗen tushe. CISO na iya tabbatarwa — ta lissafi, ba ta kwangila ba — cewa binary ɗin da ke gudana a kan nodes na gefe na duniya na Cloudflare ya ƙunshi daidai code ɗin tushen da aka bincika.
+1. **Shaidar asalin gini ta lissafi.** Ƙarƙashin SLSA Level 3, kowane saki an haɗa shi ta cryptography da ma'ajiyar GitHub ɗinsa ta buɗaɗɗen tushe. CISO na iya tabbatarwa (ta lissafi, ba ta kwangila ba) cewa binary ɗin da ke gudana a kan nodes na gefe na duniya na Cloudflare ya ƙunshi daidai code ɗin tushen da aka bincika.
 2. **Binciken tsaro na ci gaba, na fili.** Ana sanya codebase ɗin a ƙarƙashin scans na atomatik, bayyana raunin tsaro a fili, da binciken code da takwarori ke dubawa. Duhu ba sarrafawa ba ne; dubawa ce.
-3. **Babu kulle ga mai siyarwa (DORA Mataki na 28).** DORA tana buƙatar bankuna su tabbatar da dabarar fita bayyananne, da aka gwada, daga masu samar da sabis na ɓangare na uku masu muhimmanci. Saboda CloudCDN buɗaɗɗen tushe ne kuma an gina shi a kan kayan asali na serverless na yau da kullum, cibiyoyi za su iya ƙaura da saitunan gefe daga Cloudflare zuwa wasu lokutan gudana na serverless ko clusters na Kubernetes masu zaman kansu — kuma su shaida wannan ikon ga mai kula da dokoki.
+3. **Babu kulle ga mai siyarwa (DORA Mataki na 28).** DORA tana buƙatar bankuna su tabbatar da dabarar fita bayyananne, da aka gwada, daga masu samar da sabis na ɓangare na uku masu muhimmanci. Saboda CloudCDN buɗaɗɗen tushe ne kuma an gina shi a kan kayan asali na serverless na yau da kullum, cibiyoyi za su iya ƙaura da saitunan gefe daga Cloudflare zuwa wasu lokutan gudana na serverless ko clusters na Kubernetes masu zaman kansu: kuma su shaida wannan ikon ga mai kula da dokoki.
 
 ## Tsarin Gefe na Matakin Banki
 
 An ƙera CloudCDN don cika ma'aunin bin doka na ɓangaren kuɗi na duniya, yana taswira ayyukan fasaha na gefe kai tsaye zuwa tsarukan da masu kula da dokoki ke bincika a zahiri:
 
 - **Gudanar da haɗarin model ([US Fed SR 11-7 ⧉](https://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm "Jagorar Kulawa kan Gudanar da Haɗarin Model") / UK PRA SS1/23).** Models masu cin gashin kansu da ke aiwatar da ayyukan aiki suna faɗawa ƙarƙashin gudanar da haɗarin model. Ƙofar MCP ta CloudCDN tana ɗaukar kayan aikin wakilci a matsayin models na ƙididdiga: iyakokin manufa masu tsauri, log a ainihin lokaci, da tilas mutum-cikin-da'ira don ayyuka masu babban tasiri.
-- **BCBS 239 (tara bayanan haɗari).** Ta hanyar kamawa, yiwa alama, da tsara bayanan ciniki a gefe, ana samar da ma'aunin aiki a ainihin lokaci — daidai da buƙatun BCBS 239 na amincin bayanai, dacewar lokaci, da binciken dokoki.
+- **BCBS 239 (tara bayanan haɗari).** Ta hanyar kamawa, yiwa alama, da tsara bayanan ciniki a gefe, ana samar da ma'aunin aiki a ainihin lokaci: daidai da buƙatun BCBS 239 na amincin bayanai, dacewar lokaci, da binciken dokoki.
 - **DORA Mataki na 5 (lissafin hukumar gudanarwa).** Hukumar gudanarwa ce ke ɗaukar babban nauyin kai na ƙarshe kan juriyar aiki. CloudCDN yana mai da telemetry na gefe zuwa shaida da aka ƙididdige, da za a iya tabbatarwa wadda daraktoci marasa fasaha za su iya ɗauka zuwa binciken nauyin kai.
-- **Jarin haɗarin aiki na Basel III.** Bankuna suna riƙe jarin dokoki kan haɗarin aiki. Failover na DR na atomatik da shaidar asali ta SLSA Level 3 suna rage bayanin haɗarin aiki na cibiyar — suna kiyaye jari a kan balance sheet, ba kawai gamsar da bincike ba.
+- **Jarin haɗarin aiki na Basel III.** Bankuna suna riƙe jarin dokoki kan haɗarin aiki. Failover na DR na atomatik da shaidar asali ta SLSA Level 3 suna rage bayanin haɗarin aiki na cibiyar: suna kiyaye jari a kan balance sheet, ba kawai gamsar da bincike ba.
 
 ## Abin da Wannan Ke Nufi Bisa Nau'in Banki
 
 ### Bankunan Duniya Masu Muhimmanci ga Tsari (G-SIBs)
 
-G-SIBs suna gudanar da manyan adadin ciniki a fadin hukunce-hukunce da yawa. Fifikon shi ne maye gurbin sarrafa kewaye na gado da aka rarrabu da matakin gefe ɗaya, haɗaɗɗe. Tura tsarin CloudCDN yana barin G-SIB ya daidaita manufofin tsaro, ƙofofin API, da gudanarwar wakilci a duniya — kuma ya samar da pipelines na shaida masu bin DORA a matsayin sakamakon aiki maimakon gaggawar kowane kwata.
+G-SIBs suna gudanar da manyan adadin ciniki a fadin hukunce-hukunce da yawa. Fifikon shi ne maye gurbin sarrafa kewaye na gado da aka rarrabu da matakin gefe ɗaya, haɗaɗɗe. Tura tsarin CloudCDN yana barin G-SIB ya daidaita manufofin tsaro, ƙofofin API, da gudanarwar wakilci a duniya: kuma ya samar da pipelines na shaida masu bin DORA a matsayin sakamakon aiki maimakon gaggawar kowane kwata.
 
 ### Bankunan Ciniki da na Kamfanoni
 
-Ga bankunan ciniki, samfurin da abokan ciniki ke gani ƙunshin saurin aiwatarwa, tsaro, da gaskiyar bayanai ne. Tsarin CloudCDN yana barin waɗannan bankuna su fallasa dashboards na API masu tsaro da sabis na bin diddigin kuɗi a ainihin lokaci ga ma'aji na kamfanoni — matsayin gefe mai juriya da ke kare ajiyar kamfanoni.
+Ga bankunan ciniki, samfurin da abokan ciniki ke gani ƙunshin saurin aiwatarwa, tsaro, da gaskiyar bayanai ne. Tsarin CloudCDN yana barin waɗannan bankuna su fallasa dashboards na API masu tsaro da sabis na bin diddigin kuɗi a ainihin lokaci ga ma'aji na kamfanoni: matsayin gefe mai juriya da ke kare ajiyar kamfanoni.
 
 ### Bankunan Yanki da Ƙanana
 
@@ -231,7 +231,7 @@ Juriyar aiki ba ta zama kuma ma'aunin IT na bayan gida da ba a gani ba; fifikon 
 
 Taswirar hanya ga manyan shugabannin fasaha gajeriya ce:
 
-1. **Umurci shaida a matsayin samfuri.** Ware kasafi don pipelines na atomatik, masu rubuta kansu a gefe — shaidar da aiki ke samarwa, ba wadda aka tattara wa mai bincike ba.
+1. **Umurci shaida a matsayin samfuri.** Ware kasafi don pipelines na atomatik, masu rubuta kansu a gefe: shaidar da aiki ke samarwa, ba wadda aka tattara wa mai bincike ba.
 2. **Matsa zuwa sarrafa gefe mai tarihi.** Ɗauke iyakancewar adadi, WAF, da tabbatar da ainihi daga sabar da aka tsakaita zuwa kayan asali na gefe na atomic.
 3. **Kafa iyakokin wakilci na cryptography.** Tilasta ƙofofin MCP na zero-trust tare da tabbatarwa ta passkey da OPA ga kowane kiran kayan aiki na atomatik.
 4. **Buƙaci binciken gini na buɗaɗɗen tushe.** Mai da shaidar asalin gini ta SLSA Level 3 sharaɗin turawa, ba buri ba.
@@ -248,11 +248,11 @@ Masu iyakance adadi da aka rarraba na al'ada suna dogaro da eventual consistency
 
 **Mene ne ke sa CloudCDN ya zama na AI-na asali?**
 
-Ayyukansa da MCP ke sarrafawa da samfurin sarrafawa mai sanin wakili. Ana sarrafa ababen more rayuwa ta kayan aiki 42 masu gudanarwa tare da ainihin cryptography da iyakokin manufa — an ƙera shi don hanyoyin aiki masu cin gashin kansu, ba kawai dashboards na mutum ba.
+Ayyukansa da MCP ke sarrafawa da samfurin sarrafawa mai sanin wakili. Ana sarrafa ababen more rayuwa ta kayan aiki 42 masu gudanarwa tare da ainihin cryptography da iyakokin manufa: an ƙera shi don hanyoyin aiki masu cin gashin kansu, ba kawai dashboards na mutum ba.
 
 **Shin code na buɗaɗɗen tushe yana ƙara haɗarin amfani da zero-day?**
 
-A'a. CDNs na mallaka, na rufaffen tushe suna dogaro da tsaro ta hanyar duhu. Codebase na CloudCDN ana sanya shi ci gaba a ƙarƙashin gwaji na atomatik, dubawar takwarori a fili, da tabbatarwa ta SLSA Level 3 — matakin amincewa mafi girma da za a iya tabbatarwa.
+A'a. CDNs na mallaka, na rufaffen tushe suna dogaro da tsaro ta hanyar duhu. Codebase na CloudCDN ana sanya shi ci gaba a ƙarƙashin gwaji na atomatik, dubawar takwarori a fili, da tabbatarwa ta SLSA Level 3: matakin amincewa mafi girma da za a iya tabbatarwa.
 
 ## Bayanai
 

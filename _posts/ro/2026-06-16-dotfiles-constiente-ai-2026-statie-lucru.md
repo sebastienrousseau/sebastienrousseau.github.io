@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Stație de lucru pentru dezvoltator în lumină slabă — simbolizând dotfiles conștiente de AI, reproductibile și sigure pentru servere MCP, semnare SLSA, secrete age/SOPS și paritate multi-shell"
+banner_alt: "Stație de lucru pentru dezvoltator în lumină slabă: simbolizând dotfiles conștiente de AI, reproductibile și sigure pentru servere MCP, semnare SLSA, secrete age/SOPS și paritate multi-shell"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "Dotfiles conștiente de AI sunt un model de stație de lucru sigură și reproductibilă pentru era MCP — configurație declarativă cu Chezmoi, secrete SOPS/age, proveniență SLSA Nivel 3, paritate multi-shell și limite de sandbox pentru agenții AI locali."
+description: "Dotfiles conștiente de AI sunt un model de stație de lucru sigură și reproductibilă pentru era MCP: configurație declarativă cu Chezmoi, secrete SOPS/age, proveniență SLSA Nivel 3, paritate multi-shell și limite de sandbox pentru agenții AI locali."
 format-detection: "telephone=no"
 hreflang: "ro"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -87,7 +87,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Dotfiles conștiente de AI pentru o stație de lucru sigură"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "Dotfiles conștiente de AI în 2026 tratează stația de lucru pentru dezvoltator ca infrastructură de lanț de aprovizionare — configurație declarativă gestionată cu chezmoi, conștientizare MCP, lansări semnate SLSA, secrete age/SOPS, pornire sub o secundă și paritate macOS/Linux/WSL."
+excerpt: "Dotfiles conștiente de AI în 2026 tratează stația de lucru pentru dezvoltator ca infrastructură de lanț de aprovizionare: configurație declarativă gestionată cu chezmoi, conștientizare MCP, lansări semnate SLSA, secrete age/SOPS, pornire sub o secundă și paritate macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Rezumatul articolului">
-<p class="post-lead-tldr"><strong>Pe scurt.</strong> Stația de lucru pentru dezvoltator nu mai este un simplu endpoint; este un participant activ în lanțul de aprovizionare software și o interfață directă către planul de control AI local. Asistenții AI bazați pe terminal și serverele <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> execută comenzi shell locale, inspectează depozite și citesc fișiere de configurație sensibile direct. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles al lui Sebastien Rousseau</a> este un cadru declarativ, open-source, care construiește stații de lucru sigure și reproductibile pe macOS, Linux și Windows Subsystem for Linux (WSL) — integrând <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> și proveniența SLSA Nivel 3 pentru izolarea secretelor în memorie sigură și căi de execuție delimitate pentru modelele AI locale.</p>
+<p class="post-lead-tldr"><strong>Pe scurt.</strong> Stația de lucru pentru dezvoltator nu mai este un simplu endpoint; este un participant activ în lanțul de aprovizionare software și o interfață directă către planul de control AI local. Asistenții AI bazați pe terminal și serverele <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> execută comenzi shell locale, inspectează depozite și citesc fișiere de configurație sensibile direct. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles al lui Sebastien Rousseau</a> este un cadru declarativ, open-source, care construiește stații de lucru sigure și reproductibile pe macOS, Linux și Windows Subsystem for Linux (WSL): integrând <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> și proveniența SLSA Nivel 3 pentru izolarea secretelor în memorie sigură și căi de execuție delimitate pentru modelele AI locale.</p>
 <p class="post-lead-heading"><strong>Concluzii principale</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Stațiile de lucru sunt infrastructură de lanț de aprovizionare.</strong> Configurațiile mediului de dezvoltare trebuie tratate cu aceeași rigoare declarativă ca implementările pe servere de producție, eliminând derivarea manuală a configurației.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Punte între configurația declarativă a stației de lucru și lanțurile de aprovizionare software sigure într-o epocă a modelelor AI locale și a instrumentelor agentice pentru dezvoltatori.
 
-Reperul open-source pentru acest articol este [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — configurație declarativă a stației de lucru"). Depozitul este poziționat astfel: dotfiles declarative pentru macOS, Linux și WSL, oferind paritate multi-shell, pornire sub o secundă, lansări semnate SLSA și configurație conștientă de AI/MCP.
+Reperul open-source pentru acest articol este [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: configurație declarativă a stației de lucru"). Depozitul este poziționat astfel: dotfiles declarative pentru macOS, Linux și WSL, oferind paritate multi-shell, pornire sub o secundă, lansări semnate SLSA și configurație conștientă de AI/MCP.
 
 ## De ce contează acest proiect open-source în 2026
 
@@ -135,13 +135,13 @@ Securitatea mediului de dezvoltare s-a schimbat radical odată cu apariția asis
 
 Dacă mediul local al dezvoltatorului nu are limite stricte, aceste instrumente AI autonome pot citi neintenționat date personale sensibile, pot scurge credențiale cloud către API-uri LLM publice sau pot executa pachete malițioase în timpul build-urilor automate.
 
-În baza Digital Operational Resilience Act (DORA) și a NIST Cybersecurity Framework (CSF) 2.0, instituțiile financiare sunt obligate legal să verifice proveniența și integritatea de securitate a fiecărui dispozitiv care accesează lanțul de aprovizionare software. „Laptopurile unicat" — configurate manual, neauditate, cu derivă continuă — nu mai sunt conforme cu standardele bancare globale.
+În baza Digital Operational Resilience Act (DORA) și a NIST Cybersecurity Framework (CSF) 2.0, instituțiile financiare sunt obligate legal să verifice proveniența și integritatea de securitate a fiecărui dispozitiv care accesează lanțul de aprovizionare software. „Laptopurile unicat" (configurate manual, neauditate, cu derivă continuă) nu mai sunt conforme cu standardele bancare globale.
 
 [Dotfiles al lui Sebastien Rousseau](https://github.com/sebastienrousseau/dotfiles) rezolvă această problemă. Este un cadru open-source, declarativ, de gestionare a stației de lucru, care stabilește stații de lucru sigure și reproductibile pentru dezvoltatori. Prin impunerea unei configurații de referință standardizate și auditabile, proiectul oferă un Return on Resilience (RoR) ridicat, reducând timpul de integrare al dezvoltatorilor de la săptămâni la ore și protejând lanțurile de aprovizionare financiare sensibile de vulnerabilitățile endpoint-urilor.
 
 ## Lentila arhitecturii stației de lucru conștiente de AI în 2026
 
-Cadrul dotfiles funcționează ca un manager declarativ de mediu sigur — toate shell-urile locale, instrumentele și secretele sunt gestionate sistematic, auditate și izolate:
+Cadrul dotfiles funcționează ca un manager declarativ de mediu sigur: toate shell-urile locale, instrumentele și secretele sunt gestionate sistematic, auditate și izolate:
 
 | Strat | Decizie de proiectare | De ce contează | Risc dacă este gestionat greșit |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Pentru a menține o securitate absolută în întregul parc de dezvoltare, Chief
 
 ## De ce configurația declarativă este nucleul securității stației de lucru
 
-Abordările tradiționale ale configurării stației de lucru pentru dezvoltatori sunt foarte manuale și produc „laptopuri unicat" — medii în care configurațiile derivează în timp pe măsură ce dezvoltatorii instalează instrumente personalizate, ajustează variabile și modifică scripturi locale. Această derivă creează mai multe vulnerabilități critice:
+Abordările tradiționale ale configurării stației de lucru pentru dezvoltatori sunt foarte manuale și produc „laptopuri unicat": medii în care configurațiile derivează în timp pe măsură ce dezvoltatorii instalează instrumente personalizate, ajustează variabile și modifică scripturi locale. Această derivă creează mai multe vulnerabilități critice:
 
 1. **Configurații umbră neurmărite.** Laptopurile cu derivă rulează adesea pachete software învechite și vulnerabile sau scripturi locale care ocolesc instrumentele de securitate corporative.
 2. **Scurgere de secrete.** Dezvoltatorii hardcodează frecvent chei API, token-uri GitHub sau credențiale AWS direct în scripturi text-clar sau în profilurile shell, expunându-le foarte ușor la furt.
@@ -250,7 +250,7 @@ MCP este un standard deschis care permite modelelor AI să execute în siguranț
 
 **Ce shell-uri suportă cadrul?**
 
-Bash, Zsh, Fish, Nushell și PowerShell — cu paritate pe macOS, Linux și WSL, astfel încât comportamentul comenzilor să rămână identic indiferent de terminalul pe care îl deschide un dezvoltator.
+Bash, Zsh, Fish, Nushell și PowerShell: cu paritate pe macOS, Linux și WSL, astfel încât comportamentul comenzilor să rămână identic indiferent de terminalul pe care îl deschide un dezvoltator.
 
 ## Referințe
 

@@ -1,5 +1,5 @@
 {
-  "_comment": "Topic-cluster titles + ledes for the German edition. DRAFT — pending native-speaker review (see _data/i18n/de/MANIFEST.md). Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
+  "_comment": "Topic-cluster titles + ledes for the German edition. DRAFT: pending native-speaker review (see _data/i18n/de/MANIFEST.md). Five topic clusters, identical slugs to EN (topic slugs are language-independent).",
   "post-quantum-cryptography": {
     "title": "Post-Quanten-Kryptographie",
     "lede": "Gitterbasierte Kryptografie, NIST-PQC-Standards, quantensichere Zahlungen und die „Jetzt sammeln, später entschlüsseln“-Bedrohung. Forschungsnotizen, Open-Source-Bibliotheken und Migrations-Playbooks für Sicherheitsteams im Finanzdienstleistungssektor."
@@ -10,7 +10,7 @@
   },
   "applied-ai-banking": {
     "title": "Angewandte KI im Banking",
-    "lede": "Generative KI, multimodale LLMs, Sprach- und Stimmmodelle — und wie sie Bankoperationen, Kundenservice und Produkt-Engineering bei Tier-1-Instituten neu gestalten."
+    "lede": "Generative KI, multimodale LLMs, Sprach- und Stimmmodelle: und wie sie Bankoperationen, Kundenservice und Produkt-Engineering bei Tier-1-Instituten neu gestalten."
   },
   "rust-open-source": {
     "title": "Open Source und Entwicklerwerkzeuge",

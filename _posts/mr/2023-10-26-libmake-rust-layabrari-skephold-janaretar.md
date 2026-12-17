@@ -112,7 +112,7 @@ nightly जॉबमध्ये `continue-on-error: true` असल्यान
 
 ## Tera सह टेम्पलेटिंग
 
-LibMake सर्व तयार होणाऱ्या फाइल्स रेंडर करण्यासाठी [Tera](https://keats.github.io/tera/) टेम्पलेट इंजिन — Rust साठी Jinja2-सदृश वाक्यरचना — वापरते. प्रत्येक टेम्पलेटला संदर्भ म्हणून संपूर्ण कॉन्फिग struct मिळते:
+LibMake सर्व तयार होणाऱ्या फाइल्स रेंडर करण्यासाठी [Tera](https://keats.github.io/tera/) टेम्पलेट इंजिन, Rust साठी Jinja2-सदृश वाक्यरचना, वापरते. प्रत्येक टेम्पलेटला संदर्भ म्हणून संपूर्ण कॉन्फिग struct मिळते:
 
 ```
 {{ name }}            → my_library
@@ -127,12 +127,12 @@ LibMake सर्व तयार होणाऱ्या फाइल्स �
 libmake --config libmake.toml --template ./my_templates/
 ```
 
-कस्टम डिरेक्टरीने डीफॉल्ट टेम्पलेट रचनेचे (समान फाइलनावांचे) प्रतिबिंब असणे आवश्यक आहे. कस्टम डिरेक्टरीत असलेली कोणतीही फाइल संबंधित अंगभूत टेम्पलेटला ओव्हरराइड करते; कस्टम डिरेक्टरीत नसलेल्या फाइल्स अंगभूत आवृत्तीकडे परत जातात. यामुळे आंशिक ओव्हरराइड शक्य होतात — उदाहरणार्थ, केवळ CI वर्कफ्लो टेम्पलेट बदलताना डीफॉल्ट src/lib.rs आणि Cargo.toml टेम्पलेट कायम ठेवणे.
+कस्टम डिरेक्टरीने डीफॉल्ट टेम्पलेट रचनेचे (समान फाइलनावांचे) प्रतिबिंब असणे आवश्यक आहे. कस्टम डिरेक्टरीत असलेली कोणतीही फाइल संबंधित अंगभूत टेम्पलेटला ओव्हरराइड करते; कस्टम डिरेक्टरीत नसलेल्या फाइल्स अंगभूत आवृत्तीकडे परत जातात. यामुळे आंशिक ओव्हरराइड शक्य होतात: उदाहरणार्थ, केवळ CI वर्कफ्लो टेम्पलेट बदलताना डीफॉल्ट src/lib.rs आणि Cargo.toml टेम्पलेट कायम ठेवणे.
 
 ## वारंवार विचारले जाणारे प्रश्न
 
 **LibMake हे `cargo new --lib` पेक्षा कसे वेगळे आहे?**
-`cargo new --lib` केवळ `Cargo.toml` आणि `src/lib.rs` (ज्यात एकच `#[cfg(test)]` ब्लॉक असतो) असलेला किमान प्रकल्प तयार करते. LibMake संपूर्ण रचना तयार करते — एकात्मिक चाचण्या, बेंचमार्क, CI, CONTRIBUTING.md, दुहेरी-परवाना फाइल्स, आणि योग्यरीत्या दस्तऐवजीकृत src/lib.rs — प्लेसहोल्डरऐवजी प्रकल्पाच्या प्रत्यक्ष मेटाडेटासह कॉन्फिगर केलेली.
+`cargo new --lib` केवळ `Cargo.toml` आणि `src/lib.rs` (ज्यात एकच `#[cfg(test)]` ब्लॉक असतो) असलेला किमान प्रकल्प तयार करते. LibMake संपूर्ण रचना तयार करते: एकात्मिक चाचण्या, बेंचमार्क, CI, CONTRIBUTING.md, दुहेरी-परवाना फाइल्स, आणि योग्यरीत्या दस्तऐवजीकृत src/lib.rs: प्लेसहोल्डरऐवजी प्रकल्पाच्या प्रत्यक्ष मेटाडेटासह कॉन्फिगर केलेली.
 
 **LibMake विद्यमान Cargo workspace सोबत वापरता येते का?**
 LibMake एक स्वतंत्र क्रेट डिरेक्टरी तयार करते. तयार झालेल्या क्रेटला विद्यमान workspace मध्ये जोडण्यासाठी, आउटपुट पथ मूळ `Cargo.toml` मधील workspace `members` अ‍ॅरेमध्ये जोडा. LibMake विद्यमान workspace फाइल्समध्ये बदल करत नाही.
@@ -145,9 +145,9 @@ LibMake `--edition` आणि `--rustversion` साठी कोणतीही
 
 ## संदर्भ
 
-1. Rousseau, S. *LibMake — A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+1. Rousseau, S. *LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
 2. The Rust Programming Language. *Rust API Guidelines*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
 3. The Cargo Book. *Package Layout*. The Rust Programming Language, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
-4. Keats, V. et al. *Tera — A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
+4. Keats, V. et al. *Tera: A template engine inspired by Jinja2 and Django templates*. GitHub, 2023. https://keats.github.io/tera/
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake — Rust library scaffold generator"
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

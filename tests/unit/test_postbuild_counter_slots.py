@@ -4,7 +4,7 @@
 """Every counter name used in postbuild must exist in `__slots__`.
 
 `_PostbuildCounters` declares `__slots__`, so assigning a name that is not
-declared raises `AttributeError` — and the counters are bumped per page,
+declared raises `AttributeError`: and the counters are bumped per page,
 deep inside `_process_page`. A missing declaration therefore does not fail
 fast: the build runs, every single page raises, and the error surfaces
 6,856 times as
@@ -14,7 +14,7 @@ fast: the build runs, every single page raises, and the error surfaces
 
 That happened. It reached CI because the pre-build unit gate cannot run the
 postbuild smoke suite (it needs a built `public/`), so nothing exercised the
-new pass until `./build.sh` itself ran — 13 minutes into the job.
+new pass until `./build.sh` itself ran: 13 minutes into the job.
 
 This test needs neither a build nor an import of the page pipeline: it reads
 the counter names out of the source and checks them against the declared
@@ -33,7 +33,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "postbuild"))
 
 import postbuild
 
-# `_bump(pass_fn, html, ctr, "counter_name")` — the last string literal.
+# `_bump(pass_fn, html, ctr, "counter_name")`: the last string literal.
 _BUMP_NAME = re.compile(r"_bump\([^()]*?\"([a-z0-9_]+)\"\s*\)")
 
 
@@ -43,7 +43,7 @@ def _counter_names_in_source() -> set[str]:
 
 def test_every_bumped_counter_is_declared() -> None:
     used = _counter_names_in_source()
-    assert used, "no _bump() counter names found — the regex or the file changed"
+    assert used, "no _bump() counter names found: the regex or the file changed"
 
     declared = set(postbuild._PostbuildCounters.__slots__)
     undeclared = sorted(used - declared)
@@ -56,7 +56,7 @@ def test_every_bumped_counter_is_declared() -> None:
 
 def test_counters_start_at_zero() -> None:
     """`__init__` zeroes every slot, so a newly declared counter needs no
-    other wiring — and a slot that somehow escapes initialisation would
+    other wiring: and a slot that somehow escapes initialisation would
     raise here rather than on the first bump."""
     ctr = postbuild._PostbuildCounters()
     for name in postbuild._PostbuildCounters.__slots__:

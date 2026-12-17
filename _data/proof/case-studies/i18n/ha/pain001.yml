@@ -1,5 +1,5 @@
-title: "pain001 — sarrafa fayilolin biyan kuɗi na ISO 20022 ta atomatik"
-banner_alt: "Hangen birni daga sama da dare — alama ce ta sarrafa fayilolin biyan kuɗi mai tsari a ƙarƙashin ISO 20022 a tsakanin hanyoyin tsabtacewa na duniya"
+title: "pain001: sarrafa fayilolin biyan kuɗi na ISO 20022 ta atomatik"
+banner_alt: "Hangen birni daga sama da dare: alama ce ta sarrafa fayilolin biyan kuɗi mai tsari a ƙarƙashin ISO 20022 a tsakanin hanyoyin tsabtacewa na duniya"
 sector: "Buɗaɗɗen tushe · Ma'aikatar kuɗi ta kamfani · ISO 20022"
 role: "Marubuci kuma mai kula"
 status: "Yana aiki cikin samarwa, ana kula da shi a kullum"
@@ -16,7 +16,7 @@ outcome_highlights:
 
 pull_quote: >
   "An ambato shi a takardar fararen takarda ta EPAA Quantum-Safe Payments
-  (Satumba 2025). Buɗaɗɗen tushe, an bincika tun rana ta farko — babu mai
+  (Satumba 2025). Buɗaɗɗen tushe, an bincika tun rana ta farko: babu mai
   fassara mai mallaka tsakanin ERP ɗinka da hanyar sadarwa ta tsabtacewa."
 
 problem: >
@@ -30,7 +30,7 @@ what_i_built: >
   Ɗakin karatu na Python na buɗaɗɗen tushe wanda ke samar da saƙonnin
   pain.001 (Fara Canja Wurin Bashi na Abokin Ciniki) na ISO 20022 da aka
   tabbatar daga CSV / SQLite / Parquet. Tabbatarwar XSD kafin tashi,
-  cak na IBAN / BIC, ɓoye PII, da cikakkiyar daidaitawa da tsarin XSD —
+  cak na IBAN / BIC, ɓoye PII, da cikakkiyar daidaitawa da tsarin XSD:
   duk a cikin tafarkin Python wanda ke shiga cikin tafarkin ERP da
   ma'aikatar kuɗi da ke akwai.
 
@@ -42,7 +42,7 @@ rigour:
   - metric: "Masu tabbatarwa da aka kawo"
     value: "Cak na lambar IBAN + BIC + LEI (ISO 7064 Modulo 97-10)"
   - metric: "Lasisi"
-    value: "Apache-2.0 / MIT — kyauta don amfani, fork, da bincike"
+    value: "Apache-2.0 / MIT: kyauta don amfani, fork, da bincike"
 
 validation:
   - "An ambato shi a takardar fararen takarda ta EPAA Quantum-Safe Payments (Satumba 2025)"

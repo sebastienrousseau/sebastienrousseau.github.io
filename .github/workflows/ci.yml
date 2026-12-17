@@ -12,7 +12,7 @@ on:
           Visual regression: skip the pixel compare and upload freshly
           runner-rendered screenshots as the `visual-baselines-refresh`
           artifact. Download it and commit the PNGs to
-          .github/ci-tools/visual/baseline/ in a PR — baselines are
+          .github/ci-tools/visual/baseline/ in a PR, baselines are
           NEVER auto-pushed.
         type: boolean
         required: false
@@ -44,7 +44,7 @@ env:
 
 jobs:
   # =========================================================================
-  # Stage 0 — fast, source-only static analysis. Runs in PARALLEL with the
+  # Stage 0, fast, source-only static analysis. Runs in PARALLEL with the
   # build so lint / type / complexity failures surface in ~2-3 min instead of
   # ~18 min into the build. No ssg / site build needed. improvement-plan 3.2.
   # =========================================================================
@@ -121,7 +121,7 @@ jobs:
         # Covers ALL of scripts/, not the four directories it used to. The
         # narrow scope left editorial/, security/ and seo_and_audit/ ungated
         # while the README described complexity as a CI gate without
-        # qualification — and the ungated set held the worst function in the
+        # qualification, and the ungated set held the worst function in the
         # repo (translate_frontmatter._process_article at D/25), in the
         # translation pipeline that rewrites content across 27 locales with
         # the least test coverage behind it.
@@ -184,7 +184,7 @@ jobs:
           fi
 
   # =========================================================================
-  # Stage 1 — build the site, run the build-dependent checks, then partition
+  # Stage 1, build the site, run the build-dependent checks, then partition
   # the pa11y URL set into the shard configs the matrix consumes next.
   # =========================================================================
   build:
@@ -307,7 +307,7 @@ jobs:
           restore-keys: |
             pa11y-cache-v1-${{ runner.os }}-
 
-      - name: Pre — partition pages against cache
+      - name: Pre, partition pages against cache
         id: partition
         run: |
           python3 scripts/seo_and_audit/pa11y_cache.py pre \
@@ -339,11 +339,11 @@ jobs:
           include-hidden-files: true
 
   # =========================================================================
-  # Stage 2 — fan out pa11y across 7 parallel runners. Shards 1-6 each take
+  # Stage 2, fan out pa11y across 7 parallel runners. Shards 1-6 each take
   # 1/6 of the delta URLs in the default (light) rendering; the `dark` shard
   # re-audits the fixed representative subset from .pa11yci.dark with the
   # site's dark theme forced via pa11y actions (click .theme-toggle, wait
-  # for html[data-theme="dark"]) — see the Dark-mode sweep block in
+  # for html[data-theme="dark"]), see the Dark-mode sweep block in
   # scripts/seo_and_audit/pa11y_cache.py. ~7 URLs, ~2 min: it runs in
   # parallel with the light shards, so the 40-min wall time is unchanged.
   # Skipped entirely (dark included) when the partition step reported a
@@ -359,7 +359,7 @@ jobs:
     runs-on: ubuntu-latest
     # Backstop only. The run step bounds and retries each pa11y attempt
     # itself (35m x 2), so this ceiling exists purely to stop a hang
-    # outside pa11y-ci — in checkout, npm ci or the fixture server —
+    # outside pa11y-ci (in checkout, npm ci or the fixture server)
     # from stalling the deploy indefinitely. It must sit above two full
     # attempts or the retry can never complete.
     timeout-minutes: 80
@@ -420,7 +420,7 @@ jobs:
 
       - name: Filter .pa11yci to shard ${{ matrix.shard }}
         if: needs.build.outputs.pa11y-needed == 'true'
-        # Light shards: round-robin partition — URL i goes to shard
+        # Light shards: round-robin partition, URL i goes to shard
         # (i % 6) + 1. Stable across runs so cache + manifest stay
         # coherent; balanced because URLs are sorted by relpath and
         # locale/article counts are even. Dark shard: the pre-built
@@ -458,7 +458,7 @@ jobs:
           #
           # Bounding the whole shard (35m, retried once) turned one stuck URL
           # into 70 minutes of CI, no results for any other URL in the shard,
-          # and no clue which URL was to blame — 3 of the 15 runs before this
+          # and no clue which URL was to blame, 3 of the 15 runs before this
           # change, and one hang on 2026-07-30 kept three merges off
           # production. The runner below bounds each chunk instead: a wedge
           # costs one chunk, names its URLs, and every other chunk still
@@ -491,13 +491,13 @@ jobs:
           retention-days: 1
 
   # =========================================================================
-  # Stage 1b — reproducibility. build.sh writes INTO public/ rather than
+  # Stage 1b, reproducibility. build.sh writes INTO public/ rather than
   # replacing it, so for a long time every local build layered onto the last
   # and public/ became an archaeological record: 7,172 stale /tags/ pages
-  # from a superseded scheme (all titled "— My SSG Site"), a 13,940-URL
+  # from a superseded scheme (all titled "My SSG Site"), a 13,940-URL
   # sitemap against production's 6,816, a 32.5 MB search index against
   # production's 806 KB. CI never saw it, because a CI checkout starts empty
-  # — which is exactly why it went unnoticed for months while `make verify`
+  # which is exactly why it went unnoticed for months while `make verify`
   # and `make serve` measured a tree neither CI nor production ever had.
   #
   # build.sh now cleans public/ first. This job proves it stayed clean: two
@@ -557,15 +557,15 @@ jobs:
         # Keep the committed metrics snapshot for both builds. Every figure
         # in _data/proof/metrics.json is fetched live (pypistats, crates.io,
         # the GitHub API), so the two builds saw different numbers whenever a
-        # counter moved in between — github_stars and github_forks render in
+        # counter moved in between, github_stars and github_forks render in
         # `plain` format, so one star was enough. That rewrote the KPI on /,
         # /about/, /projects/ and /speaking/ plus all 34 locale forks, and
         # search-index.json with them. This job exists to catch a build pass
         # that is not idempotent; without this it measured the network.
         env:
           SKIP_METRICS_FETCH: '1'
-          # Pages with no `last_reviewed` in frontmatter — the category,
-          # topic, case-study and speaking listings — stamp today's date.
+          # Pages with no `last_reviewed` in frontmatter, the category,
+          # topic, case-study and speaking listings, stamp today's date.
           # Two builds that straddle midnight UTC therefore disagree, and
           # this job failed exactly once that way (run 33281416595, built
           # 23:37:39Z to 00:09:41Z) after passing on the same commit hours
@@ -586,21 +586,21 @@ jobs:
                 --exclude='feed.json' \
                 --exclude='feed.jsonl' \
                 public.first public > /tmp/repro.diff 2>&1; then
-            echo "::error::rebuild is not byte-identical — a build pass is not idempotent"
+            echo "::error::rebuild is not byte-identical, a build pass is not idempotent"
             head -50 /tmp/repro.diff
             exit 1
           fi
           echo "rebuild is byte-identical"
 
   # =========================================================================
-  # Stage 2b — visual regression. Screenshots six key pages (home, hub,
+  # Stage 2b, visual regression. Screenshots six key pages (home, hub,
   # docs, trust, papers→research, speaking) at 1440px in forced-light
   # rendering via .github/ci-tools/visual/visual.mjs (puppeteer-core over
   # the runner's system Chrome; hash-pinned npm ci) and pixelmatch-compares
   # them against the committed baselines, failing above a 1% changed-pixel
   # ratio per page. Hermetic: all non-local requests are blocked, so CDN
   # availability can never flip the verdict. Runs in parallel with the
-  # pa11y shards — ~4 min, no wall-time impact.
+  # pa11y shards, ~4 min, no wall-time impact.
   #
   # Baseline maintenance: baselines are renderer-specific (font
   # rasterisation differs between macOS and the Linux runner). If this job
@@ -612,13 +612,13 @@ jobs:
   # a reviewed PR. Baselines are never pushed automatically.
   # =========================================================================
   # =========================================================================
-  # Stage 2a-bis — checkpoint the pa11y hash cache even when a shard
+  # Stage 2a-bis, checkpoint the pa11y hash cache even when a shard
   # failed.
   #
   # finalise saves the cache, but only runs when every shard is green, so
   # one hung shard used to discard the audit work of all the others. The
   # next run then re-swept the whole delta, took longer, and was likelier
-  # to hang again — a single transient hang on 2026-07-30 compounded into
+  # to hang again, a single transient hang on 2026-07-30 compounded into
   # three merges never reaching production.
   #
   # This job breaks that loop. It runs whenever pa11y did not succeed and
@@ -763,7 +763,7 @@ jobs:
           retention-days: 7
 
   # =========================================================================
-  # Stage 3 — merge pa11y shard results, run Lighthouse, update the cache,
+  # Stage 3, merge pa11y shard results, run Lighthouse, update the cache,
   # and deploy on main. Runs even if the matrix was skipped (full cache
   # hit) so Lighthouse + deploy still happen.
   # =========================================================================
@@ -867,7 +867,7 @@ jobs:
               raise SystemExit("pa11y errors remain after merge")
           PY
 
-      - name: Post — update pa11y cache for next run
+      - name: Post, update pa11y cache for next run
         if: needs.pa11y.result == 'success' && needs.build.outputs.pa11y-needed == 'true'
         run: |
           python3 scripts/seo_and_audit/pa11y_cache.py post \
@@ -988,7 +988,7 @@ jobs:
         # Runs against the Pages origin, not the Cloudflare hostname: the
         # edge caches HTML, so checking the public hostname immediately after
         # a deploy tests the previous release. --skip-csp for the same
-        # reason — the security headers are Cloudflare Transform Rules and
+        # reason, the security headers are Cloudflare Transform Rules and
         # are not present on the origin.
         if: github.ref == 'refs/heads/main'
         run: |

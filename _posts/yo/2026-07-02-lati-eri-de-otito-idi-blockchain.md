@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Àwọ̀n ìwé-àkọsílẹ̀ pínpín aláìlẹ́ye tí ó ń di ẹ̀yìn ìdúró àyẹ̀wò tí a fọwọ́sí — ó ń ṣàfihàn ìyípadà láti àwọn àyẹ̀wò ẹ̀yìn-ọ̀nà tí ó dá lórí ilé-iṣẹ́ sí ìdánilójú blockchain tí ó ń tẹ̀síwájú tí a lè fọwọ́sí lọ́nà ìṣírò fún ìfowópamọ́ oníṣòwò-nlá"
+banner_alt: "Àwọ̀n ìwé-àkọsílẹ̀ pínpín aláìlẹ́ye tí ó ń di ẹ̀yìn ìdúró àyẹ̀wò tí a fọwọ́sí: ó ń ṣàfihàn ìyípadà láti àwọn àyẹ̀wò ẹ̀yìn-ọ̀nà tí ó dá lórí ilé-iṣẹ́ sí ìdánilójú blockchain tí ó ń tẹ̀síwájú tí a lè fọwọ́sí lọ́nà ìṣírò fún ìfowópamọ́ oníṣòwò-nlá"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Láti ẹ̀rí dé òtítọ́: àwọn blockchain tí a fọwọ́sí àti ìgbẹ́kẹ̀lé ìfowópamọ́"
 short_name: "sebastienrousseau"
-subtitle: "Ìdí tí ìdánilójú ìwé-àkọsílẹ̀ tí a lè fọwọ́sí — kì í ṣe àìlèyípadà nìkan — yóò fi ṣàlàyé ìgbẹ́kẹ̀lé ilé-iṣẹ́ ní 2026: fífi ààmì sí ìṣàkóso, ìdúróṣinṣin ìfohùnṣọ̀kan, ìṣírò, àwọn àdéhùn ọlọ́gbọ́n, àti agbára-àkíyèsí ní ìlòdì sí DORA, ISO/IEC TC 307, àti PFMI ti CPMI-IOSCO."
+subtitle: "Ìdí tí ìdánilójú ìwé-àkọsílẹ̀ tí a lè fọwọ́sí, kì í ṣe àìlèyípadà nìkan, yóò fi ṣàlàyé ìgbẹ́kẹ̀lé ilé-iṣẹ́ ní 2026: fífi ààmì sí ìṣàkóso, ìdúróṣinṣin ìfohùnṣọ̀kan, ìṣírò, àwọn àdéhùn ọlọ́gbọ́n, àti agbára-àkíyèsí ní ìlòdì sí DORA, ISO/IEC TC 307, àti PFMI ti CPMI-IOSCO."
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "Láti ẹ̀rí dé òtítọ́: ìdí tí àwọn blockchain tí a ti fọwọ́sí yóò fi ṣàlàyé sáà tuntun ti ìgbẹ́kẹ̀lé ìfowópamọ́"
@@ -156,7 +156,7 @@ Láti jẹ́ kí àwọn olórí àgbà lè ṣàyẹ̀wò kí wọ́n sì fọw
 | **Ìtẹ̀síwájú ISO/IEC TC 307** | Ìyípadà láti àwọn ìròyìn ìmọ̀-ẹ̀rọ ISO/TR sí àwọn ètò ìwé-ẹ̀rí tòótọ́ | Ó ń gbé ìlànà tí a ṣe déédé àkọ́kọ́ kalẹ̀ láti fọwọ́sí àwọn ẹ̀rọ ìwé-àkọsílẹ̀ pínpín | **ISO/IEC JTC 1 / SC 44** (Àwọn ìmọ̀-ẹ̀rọ ìwé-àkọsílẹ̀ pínpín) |
 | **Ìpele àpẹẹrẹ Iṣẹ́ Agorá** | Àwọn báńkì oníṣòwò tí ó lé ní 40 tí ó kópa; ìdánwò ìwé-àkọsílẹ̀ ìṣọ̀kan fún àwọn ìfipamọ́ àmì-àpẹẹrẹ | Ó ń kó ìsédédé àgbélébùú-ààlà láti fífìránṣẹ́ (SWIFT) sí ìsédédé àmì-àpẹẹrẹ oníparapọ̀ | **Ibùdó Ìmúdàgbà ti Báńkì fún Ìsédédé Àgbáyé (BIS)** |
 | **Àyẹ̀wò ẹlẹ́ẹ̀kẹta DORA Abala 30** | 100% àwọn olùpèsè ẹ̀nu-ọ̀nà àti àwọn olùgbàlejò ìpìlẹ̀-iṣẹ́ tí a ṣàyẹ̀wò ní ìlòdì sí àwọn àmì ààbò | Ó ń mú "àwọn ẹ̀nu-ọ̀nà olùfọwọ́sí òjìji" kúrò; ó ń fipá mú kíkedere ẹ̀wọ̀n ìpèsè ní kíkún | **Àwọn Aláṣẹ Ìbójútó Yúróòpù (ESA)** |
-| **ISO/IEC 42001 (ìṣàkóso AI)** | Àwọn àkọsílẹ̀ àwòṣe àti ìdálẹ́kọ̀ọ́ AI tí a ṣe àìlèyípadà lọ́nà ìṣírò lórí ẹ̀wọ̀n | Ó ń lo blockchain gẹ́gẹ́ bí ìforúkọsílẹ̀ ẹ̀rí àìlèyípadà ("ẹ̀yìn ìdúró àyẹ̀wò") fún ẹ̀kọ́ ẹ̀rọ | **ISO/IEC 42001:2023** (Ìmọ̀-ẹ̀rọ ìsọfúnni — Òye àtọwọ́dá) |
+| **ISO/IEC 42001 (ìṣàkóso AI)** | Àwọn àkọsílẹ̀ àwòṣe àti ìdálẹ́kọ̀ọ́ AI tí a ṣe àìlèyípadà lọ́nà ìṣírò lórí ẹ̀wọ̀n | Ó ń lo blockchain gẹ́gẹ́ bí ìforúkọsílẹ̀ ẹ̀rí àìlèyípadà ("ẹ̀yìn ìdúró àyẹ̀wò") fún ẹ̀kọ́ ẹ̀rọ | **ISO/IEC 42001:2023** (Ìmọ̀-ẹ̀rọ ìsọfúnni, Òye àtọwọ́dá) |
 | **Ìtó olú-owó Basel III** | Ìdínkù àwọn àpò-ìfipamọ́ olú-owó ewu iṣẹ́ tí ó dá lórí ìdínkù ìdíjú tí a kọsílẹ̀ | Àwọn ìlànà ewu iṣẹ́ tí a ṣe déédé ń gba ìdúróṣinṣin ìwé-àkọsílẹ̀ tí a fọwọ́sí sí àpọ̀ tààrà | **Ìgbìmọ̀ Basel lórí Ìbójútó Báńkì (BCBS)** |
 
 ## 05. "Ẹ̀yìn ìdúró àyẹ̀wò" ti AI: òye oníṣeéṣe lórí ìpìlẹ̀-iṣẹ́ tí ó dájú
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1, Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2, Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3, Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4, Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 Láti rìn ìrìn-àjò ìyípadà láti ìgbẹ́kẹ̀lé ètò sí ìgbẹ́kẹ̀lé ìpìlẹ̀-iṣẹ́ lọ́nà àṣeyọrí, àwọn alóyè báńkì àti àwọn olórí àgbà gbọdọ̀ ṣe àwọn àṣẹ pàtàkì mẹ́rin lẹ́sẹ̀kẹsẹ̀:
 
-1. **Fipá mú àwọn àyẹ̀wò ìwé-àkọsílẹ̀ nínú ìṣàkóso ewu ilé-iṣẹ́ (ERM)**: fipá mú ìlànà pé kò sí pẹpẹ ìwé-àkọsílẹ̀ pínpín kan — ti aládàáni, ti gbogbo-ènìyàn, tàbí ti ẹgbẹ́ — tí a lè ṣàmúlò fún àwọn iṣẹ́ pàtàkì tàbí kókó (CIF) láìsí kí a ṣàyẹ̀wò rẹ̀ ní ìlòdì sí **ìṣètò-ilé Àtọ́ka Blockchain tí a Fọwọ́sí** onípele-márùn-ún (ó kéré jùlọ CMM Ìpele 3).  
+1. **Fipá mú àwọn àyẹ̀wò ìwé-àkọsílẹ̀ nínú ìṣàkóso ewu ilé-iṣẹ́ (ERM)**: fipá mú ìlànà pé kò sí pẹpẹ ìwé-àkọsílẹ̀ pínpín kan (ti aládàáni, ti gbogbo-ènìyàn, tàbí ti ẹgbẹ́) tí a lè ṣàmúlò fún àwọn iṣẹ́ pàtàkì tàbí kókó (CIF) láìsí kí a ṣàyẹ̀wò rẹ̀ ní ìlòdì sí **ìṣètò-ilé Àtọ́ka Blockchain tí a Fọwọ́sí** onípele-márùn-ún (ó kéré jùlọ CMM Ìpele 3).  
 2. **So àwọn blockchain pọ̀ gẹ́gẹ́ bí ẹ̀yìn ìdúró ẹ̀rí AI ti ISO 42001**: darí Alóyè Àgbà Ewu àti Ọ̀gá Ayàwòrán AI láti so gbogbo àwọn àwòṣe ẹ̀kọ́ ẹ̀rọ oní-ipa-gíga pọ̀ mọ́ blockchain tí a fọwọ́sí, ó ń dá ìforúkọsílẹ̀ àyẹ̀wò tí ó kojú àyídà ti àwọn ẹ̀yà àwòṣe, ìwọ̀n, ìwọlé, àti ìpinnu.  
 3. **Ṣàyẹ̀wò ẹ̀wọ̀n ìpèsè ẹ̀nu-ọ̀nà olùfọwọ́sí (DORA Abala 30)**: béèrè pé kí ẹ̀ka ìrà ṣàyẹ̀wò gbogbo àwọn ilé-iṣẹ́ ẹlẹ́ẹ̀kẹta tí ó ń gbàlejò àwọn ẹ̀nu-ọ̀nà olùfọwọ́sí tàbí tí ó ń ṣàkóso ìgbàlejò àwọsánmà fún àwọn nẹ́tíwọ́ọ̀kì DLT, ó ń fipá mú àwọn àmì ààbò-ayélujára àti ìdúróṣinṣin iṣẹ́ kan-náà tí a lò fún àwọn ẹ̀nu-ọ̀nà àwọsánmà inú báńkì.  
 4. **Mú àwọn ìṣètò-ilé ìwé-àkọsílẹ̀ bá CPMI-IOSCO àti BCBS 239 mu**: darí ẹgbẹ́ iṣẹ́-ẹ̀rọ pẹpẹ láti mú telemetry ìtújáde ìwé-àkọsílẹ̀ bá àwọn ìbéèrè ìròyìn dátà **BCBS 239** mu tààrà, kí a sì rí i dájú pé àwọn àbùdá ìfohùnṣọ̀kan àti ìparí ìsédédé bá **Àwọn Ìlànà 8 àti 9 ti CPMI-IOSCO** mu ní kíkún.
@@ -230,8 +230,8 @@ Ní ọ̀pọ̀ àwọn agbègbè-òfin, àwọn blockchain ti gbogbo-ènìyàn 
 
 * Ìgbìmọ̀ Basel lórí Ìbójútó Báńkì (BCBS), 2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. Basel: Báńkì fún Ìsédédé Àgbáyé. Ó wà ní: [https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf).  
 * Committee on Payments and Market Infrastructures àti Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO), 2012. *Principles for financial market infrastructures*. Basel: Báńkì fún Ìsédédé Àgbáyé. Ó wà ní: [https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm).  
-* Aláṣẹ Báńkì Yúróòpù (EBA), 2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. Paris: EBA. Ó wà ní: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
+* Aláṣẹ Báńkì Yúróòpù (EBA), 2019. *EBA/GL/2019/02: Guidelines on outsourcing arrangements*. Paris: EBA. Ó wà ní: [https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements).  
 * Ilé-ìgbìmọ̀ Aṣòfin Yúróòpù àti Ìgbìmọ̀ ti Ìṣọ̀kan Yúróòpù, 2022. *Ìlànà (EU) 2022/2554 lórí ìdúróṣinṣin iṣẹ́ oní-dígítà fún ẹ̀ka ìnáwó (DORA)*. Brussels: Ìwé-ìròyìn Aṣòfin ti Ìṣọ̀kan Yúróòpù. Ó wà ní: [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554).  
-* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. Geneva: Àjọ Àgbáyé fún Ìṣedéédé. Ó wà ní: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
-* Ìgbìmọ̀ Ìmọ̀-ẹ̀rọ ISO/IEC 307, 2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. Geneva: Àjọ Àgbáyé fún Ìṣedéédé. Ó wà ní: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
+* ISO/IEC JTC 1/SC 42, 2023. *ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system*. Geneva: Àjọ Àgbáyé fún Ìṣedéédé. Ó wà ní: [https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html).  
+* Ìgbìmọ̀ Ìmọ̀-ẹ̀rọ ISO/IEC 307, 2020. *ISO/IEC 22739:2020, Blockchain and distributed ledger technologies, Vocabulary*. Geneva: Àjọ Àgbáyé fún Ìṣedéédé. Ó wà ní: [https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html).  
 * National Institute of Standards and Technology (NIST), 2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. Gaithersburg: U.S. Department of Commerce. Ó wà ní: [https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards).

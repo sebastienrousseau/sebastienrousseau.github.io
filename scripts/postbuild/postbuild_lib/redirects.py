@@ -72,7 +72,7 @@ REDIRECTS: dict[str, str] = {"papers": "research", "library": "topics"}
 # Article URLs that were published and no longer render. Unlike the static
 # pairs above, there is no source page left to convert: the build simply
 # stops emitting the old path, so the URL 404s. Each entry is materialised
-# from its target instead — see apply_article_redirects.
+# from its target instead: see apply_article_redirects.
 ARTICLE_REDIRECTS = Path(__file__).resolve().parents[3] / "_data" / "redirects" / "articles.json"
 
 _META_REFRESH_RE = re.compile(r'<meta\s+http-equiv="refresh"[^>]*>', re.IGNORECASE)
@@ -197,8 +197,8 @@ def apply_article_redirects(public: Path = PUBLIC) -> int:
     The page is a copy of its target rather than a hand-rolled stub: nine
     validation gates walk every page in ``public/`` and only two exempt
     redirect pages, so a minimal stub would have to satisfy the other
-    seven on its own. Copying inherits the furniture they check —
-    ``inLanguage``, meta description, CSP hashes, WCAG landmarks — and
+    seven on its own. Copying inherits the furniture they check:
+    ``inLanguage``, meta description, CSP hashes, WCAG landmarks: and
     ``_convert_page`` then applies the redirect semantics on top.
 
     The copied JSON-LD keeps the target's ``url``/``@id``, which is what

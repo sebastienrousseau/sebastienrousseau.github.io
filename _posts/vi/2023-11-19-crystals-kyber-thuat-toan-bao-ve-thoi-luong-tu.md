@@ -16,7 +16,7 @@ keywords: 'CRYSTALS-Kyber, NIST, FIPS 203, hậu lượng tử, mật mã, KEM, 
 >
 > **Điểm chính**
 >
-> - **Ý tưởng.** Dựa trên bài toán Module-LWE — khó cả với máy tính lượng tử.
+> - **Ý tưởng.** Dựa trên bài toán Module-LWE: khó cả với máy tính lượng tử.
 > - **Đổi mới.** Nhanh, kích thước khoá hợp lý (1.184 byte cho Kyber-768).
 > - **Tác động.** Thay thế cho RSA/ECDH trong TLS, SSH, VPN, các giao thức thanh toán.
 > - **Lộ trình.** Đã được Cloudflare, Google, Apple áp dụng vào năm 2023-2024.
@@ -31,7 +31,7 @@ Thuật toán Shor có thể phá vỡ RSA và ECDH trên một máy tính lư�
 
 ### Bài toán cơ sở: Module-LWE
 
-CRYSTALS-Kyber dựa trên bài toán Module Learning With Errors (Module-LWE). Tóm lược: cho một ma trận `A` và một vector `b = As + e` (với `e` là nhiễu nhỏ), khôi phục `s` được tin là khó — cho cả máy tính cổ điển và lượng tử.
+CRYSTALS-Kyber dựa trên bài toán Module Learning With Errors (Module-LWE). Tóm lược: cho một ma trận `A` và một vector `b = As + e` (với `e` là nhiễu nhỏ), khôi phục `s` được tin là khó, cho cả máy tính cổ điển và lượng tử.
 
 ### KEM (Cơ chế đóng gói khoá)
 
@@ -61,8 +61,8 @@ Một KEM cho phép hai bên thoả thuận về một khoá đối xứng dùng
 
 ### Hậu lượng tử trong thanh toán
 
-Các hệ thống thanh toán bán buôn (SWIFT, các sơ đồ thanh toán quốc gia) đang đánh giá việc tích hợp Kyber. Mối đe doạ "thu thập ngay, giải mã sau" — kẻ tấn công lưu trữ lưu lượng được mã hoá ngày nay để giải mã trong tương lai bằng máy tính lượng tử — khiến việc chuyển đổi sớm trở thành ưu tiên.
+Các hệ thống thanh toán bán buôn (SWIFT, các sơ đồ thanh toán quốc gia) đang đánh giá việc tích hợp Kyber. Mối đe doạ "thu thập ngay, giải mã sau", kẻ tấn công lưu trữ lưu lượng được mã hoá ngày nay để giải mã trong tương lai bằng máy tính lượng tử, khiến việc chuyển đổi sớm trở thành ưu tiên.
 
 ## Kết luận
 
-CRYSTALS-Kyber không phải là tương lai xa của mật mã — nó là hiện tại. Các tổ chức xử lý dữ liệu nhạy cảm với thời gian sống dài (hồ sơ y tế, hợp đồng tài chính, bí mật quốc gia) phải lên kế hoạch chuyển đổi ngay bây giờ. Tiêu chuẩn đã có; câu hỏi là tốc độ triển khai.
+CRYSTALS-Kyber không phải là tương lai xa của mật mã: nó là hiện tại. Các tổ chức xử lý dữ liệu nhạy cảm với thời gian sống dài (hồ sơ y tế, hợp đồng tài chính, bí mật quốc gia) phải lên kế hoạch chuyển đổi ngay bây giờ. Tiêu chuẩn đã có; câu hỏi là tốc độ triển khai.

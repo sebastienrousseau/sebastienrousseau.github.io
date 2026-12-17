@@ -1,5 +1,5 @@
 {
-  "_comment": "DRAFT home-page chrome patches — DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
+  "_comment": "DRAFT home-page chrome patches: DRAFT pending native review. (auto-derived from AR template; DRAFT, needs native review)",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -87,7 +87,7 @@
     ],
     [
       "Quantum computing threatens the cryptographic foundations of financial services\\.\\s*Payments, from real-time to cross-border settlement, rely on protections that quantum computing will eventually render obsolete\\.",
-      "המחשוב הקוונטי מאיים על היסודות הקריפטוגרפיים של השירותים הפיננסיים. התשלומים — מזמן אמת ועד סליקה חוצת גבולות — נשענים על אמצעי הגנה שהמחשוב הקוונטי יהפוך בסופו של דבר למיושנים."
+      "המחשוב הקוונטי מאיים על היסודות הקריפטוגרפיים של השירותים הפיננסיים. התשלומים, מזמן אמת ועד סליקה חוצת גבולות, נשענים על אמצעי הגנה שהמחשוב הקוונטי יהפוך בסופו של דבר למיושנים."
     ],
     [
       ">Quantum-Safe Payments white paper · September 2025 · Read the paper<",
@@ -138,8 +138,8 @@
       ">מחקר וכתיבה אחרונים על קריפטוגרפיה עמידת-קוונטים, הגירה ל-ISO 20022, ועתיד תשלומי הסיטונאות.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
-      "<p class=newsroom-excerpt>מטבעות יציבים אינם רשאים לשלם תשואה תחת חוק GENIUS. הגשות ה-BRSRV וה-BSTBL של BlackRock חושפות את הדרך לעקוף זאת — קרן כספית מתומכנת הפועלת לצד מטבע יציב מפוקח כדי לספק תשואה דרך ערוץ סמוך העומד בדרישות.</p>"
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>מטבעות יציבים אינם רשאים לשלם תשואה תחת חוק GENIUS. הגשות ה-BRSRV וה-BSTBL של BlackRock חושפות את הדרך לעקוף זאת: קרן כספית מתומכנת הפועלת לצד מטבע יציב מפוקח כדי לספק תשואה דרך ערוץ סמוך העומד בדרישות.</p>"
     ],
     [
       "<p class=newsroom-excerpt>Quantum risk has moved from research curiosity to active regulatory mandate\\. With the G7 roadmap published in January 2026 and BIS Project Leap proving feasibility in live payment systems, the board-level question is no longer whether to migrate\\.</p>",

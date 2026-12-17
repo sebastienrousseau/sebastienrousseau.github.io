@@ -5,7 +5,7 @@
 #   1. Find _drafts/<today>-*.md, git mv it to _posts/.
 #   2. Scaffold 27 locale stubs + slug-map entries.
 #   3. Refresh every gen_*.py listing.
-#   4. Full ./build.sh — all i18n + CSP gates pass against stubs.
+#   4. Full ./build.sh: all i18n + CSP gates pass against stubs.
 #   5. STOP. The actual translation work is done IN Claude Code by
 #      reading each stub and rewriting its body in-conversation, using
 #      your existing Claude subscription. The slash command at
@@ -25,7 +25,7 @@ if [[ -z "$DRAFT" ]]; then
   # to the scaffold + build step against the existing _posts entry.
   EXISTING=$(find _posts -maxdepth 1 -type f -name "${TODAY}-*.md" | head -1 || true)
   if [[ -z "$EXISTING" ]]; then
-    echo "publish_daily: no _drafts/${TODAY}-*.md and no _posts/${TODAY}-*.md — nothing to publish"
+    echo "publish_daily: no _drafts/${TODAY}-*.md and no _posts/${TODAY}-*.md: nothing to publish"
     exit 0
   fi
   SLUG=$(basename "$EXISTING" .md)
@@ -36,12 +36,12 @@ else
   git mv "$DRAFT" "_posts/$SLUG.md"
 fi
 
-# 2. Scaffold 27 locale stubs + slug-map. Idempotent — re-running
+# 2. Scaffold 27 locale stubs + slug-map. Idempotent: re-running
 #    leaves real translations (those without the stub marker) alone.
 python3 scripts/editorial/translate_post.py "$SLUG"
 
 # 3. Refresh generators so listing pages pick up the new post.
-#    gen_articles auto-discovers the latest dated post in _posts/ — no
+#    gen_articles auto-discovers the latest dated post in _posts/: no
 #    manual ARTICLES[0] edit needed any more.
 # _layouts/ comes from the theme (make theme-sync, ADR-0014); never gen_layouts.py.
 python3 scripts/generators/gen_articles.py
@@ -56,7 +56,7 @@ python3 scripts/generators/build_agent_api.py
 # 4. Full build with all i18n + CSP gates.
 ./build.sh
 
-# 5. Stage source changes — never public/, CI rebuilds it.
+# 5. Stage source changes: never public/, CI rebuilds it.
 git add _posts/ _data/i18n/ _drafts/ scripts/generators/gen_articles.py scripts/generators/build_topics.py 2>/dev/null || true
 
 echo

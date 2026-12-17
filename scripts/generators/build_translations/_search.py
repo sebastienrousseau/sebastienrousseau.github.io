@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Search index (per-language) — walks the rendered language tree and
+"""Search index (per-language): walks the rendered language tree and
 builds the entries consumed by the Static Site Generator search palette."""
 
 from __future__ import annotations
@@ -33,7 +33,7 @@ def _extract_visible_text(html: str) -> str:
 
 
 def _extract_headings(html: str) -> list[str]:
-    """Pull h1-h6 text from <main>. Required by the search widget — every
+    """Pull h1-h6 text from <main>. Required by the search widget: every
     entry must have a `headings` array or the runtime trips a TypeError."""
     m = _MAIN_TAG_RE.search(html)
     body = m.group(0) if m else html
@@ -58,7 +58,7 @@ def _build_fr_search_index() -> list[dict[str, object]]:
         title_m = _TITLE_TAG_RE.search(html)
         title = _html.unescape(title_m.group(1).strip()) if title_m else url
         text = _extract_visible_text(html)
-        # Trim — the EN index keeps ~2KB per entry. Match that.
+        # Trim: the EN index keeps ~2KB per entry. Match that.
         if len(text) > 2200:
             text = text[:2200]
         entries.append(

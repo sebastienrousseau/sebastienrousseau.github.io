@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "抽象的分散式帳本晶格結晶為一條認證的稽核脊柱——視覺化批發銀行業務從基於實體的追溯式稽核向持續、可加密驗證的區塊鏈保證的過渡"
+banner_alt: "抽象的分散式帳本晶格結晶為一條認證的稽核脊柱：視覺化批發銀行業務從基於實體的追溯式稽核向持續、可加密驗證的區塊鏈保證的過渡"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk.webp"
@@ -36,7 +36,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "從證據到真相：認證區塊鏈與銀行信任"
 short_name: "sebastienrousseau"
-subtitle: "為何可認證的帳本保證——而非僅憑不可變性——將定義2026年的機構信任：依據DORA、ISO/IEC TC 307與CPMI-IOSCO PFMI對治理、共識完整性、加密、智慧合約與可觀測性進行評分。"
+subtitle: "為何可認證的帳本保證（而非僅憑不可變性）將定義2026年的機構信任：依據DORA、ISO/IEC TC 307與CPMI-IOSCO PFMI對治理、共識完整性、加密、智慧合約與可觀測性進行評分。"
 tags: "agentic AI, AI governance, banking, autonomy tiers, model risk, SR 11-7, EU AI Act, FSB, IOSCO, MAS, IMDA, control plane, audit log, DORA, McKinsey, Stanford AI Index"
 theme-color: "0, 83, 191"
 title: "從證據到真相：為何認證區塊鏈將定義銀行信任的下一個時代"
@@ -156,7 +156,7 @@ ISO/IEC技術委員會TC 307已為分散式帳本技術確立了標準化基礎�
 | **ISO/IEC TC 307進展** | 從ISO/TR技術報告轉向正式認證方案 | 確立首個用於認證分散式帳本引擎的標準化框架 | **ISO/IEC JTC 1 / SC 44**（分散式帳本技術） |
 | **Agorá專案原型階段** | 40餘家參與商業銀行；代幣化存款的統一帳本測試 | 將跨境清算從訊息傳遞（SWIFT）轉向原子化代幣化結算 | **國際清算銀行（BIS）創新中心** |
 | **DORA第30條第三方稽核** | 100%的節點供應商與基礎設施主機依據安全標準接受稽核 | 消除「影子驗證節點」；強制要求供應鏈完全透明 | **歐洲監理當局（ESA）** |
-| **ISO/IEC 42001（AI治理）** | 將AI模型與訓練日誌在鏈上加密固化為不可變 | 將區塊鏈用作機器學習的不可變證據登記冊（「稽核脊柱」） | **ISO/IEC 42001:2023**（資訊技術 — 人工智慧） |
+| **ISO/IEC 42001（AI治理）** | 將AI模型與訓練日誌在鏈上加密固化為不可變 | 將區塊鏈用作機器學習的不可變證據登記冊（「稽核脊柱」） | **ISO/IEC 42001:2023**（資訊技術：人工智慧） |
 | **Basel III資本適足率** | 基於已記錄的複雜性降低而削減營運風險資本緩衝 | 標準化的營運風險框架直接認可經驗證的帳本韌性 | **巴塞爾銀行監理委員會（BCBS）** |
 
 ## 05. AI的「稽核脊柱」：決定性基礎設施上的機率性智慧
@@ -186,17 +186,17 @@ sequenceDiagram
     participant Engine as Consensus Engine (BFT)
     participant Auditor as Regulator / Auditor Node
     participant Telemetry as OpenTelemetry Pipeline
-    Note over Client,Node: Phase 1 — Cryptographic ingress & identity
+    Note over Client,Node: Phase 1：Cryptographic ingress & identity
     Client->>Node: Submit transaction (signed with HSM-backed key)
     Node->>Node: Validate signature against TC 307 decentralised identity
-    Note over Node,Contract: Phase 2 — Formally verified execution
+    Note over Node,Contract: Phase 2：Formally verified execution
     Node->>Contract: Invoke transaction logic
     Contract->>Contract: Execute within formally verified parameters (CMM Level 5)
-    Note over Contract,Engine: Phase 3 — Deterministic consensus finality
+    Note over Contract,Engine: Phase 3：Deterministic consensus finality
     Contract->>Engine: Commit state change
     Engine->>Engine: Resolve Byzantine Fault Tolerance (BFT) consensus
     Engine->>Engine: Commit block to ledger spine
-    Note over Engine,Telemetry: Phase 4 — Observability & compliance emission
+    Note over Engine,Telemetry: Phase 4：Observability & compliance emission
     Engine-->>Auditor: Sync block state (real-time read-only auditor node)
     Engine-->>Telemetry: Emit OpenTelemetry traces (latency, state, validation status)
     Telemetry->>Telemetry: Record evidence to DORA Article 8 Register of Information
@@ -207,7 +207,7 @@ sequenceDiagram
 
 為成功駕馭從組織信任向基礎設施信任的過渡，銀行高階主管與高階管理者應立即執行四項關鍵指令：
 
-1. **在企業風險管理（ERM）中強制帳本稽核**：執行一項政策，規定任何分散式帳本平台——無論私有、公有或聯盟——未依據五層**認證區塊鏈指數架構**（最低CMM 3級）接受稽核，均不得部署於關鍵或重要職能（CIF）。  
+1. **在企業風險管理（ERM）中強制帳本稽核**：執行一項政策，規定任何分散式帳本平台（無論私有、公有或聯盟）未依據五層**認證區塊鏈指數架構**（最低CMM 3級）接受稽核，均不得部署於關鍵或重要職能（CIF）。  
 2. **將區塊鏈整合為ISO 42001的AI證據脊柱**：指示財務長首席風險官與首席AI架構師，將所有高影響機器學習模型與認證區塊鏈整合，建立一個關於模型版本、權重、輸入與決策的防竄改稽核登記冊。  
 3. **稽核驗證節點供應鏈（DORA第30條）**：要求採購部門稽核所有託管驗證節點或為DLT網路管理雲端託管的第三方實體，並強制施行與銀行內部雲端節點相同的網路安全與營運韌性標準。  
 4. **使帳本架構與CPMI-IOSCO與BCBS 239保持一致**：指示平台工程團隊使帳本輸出遙測直接與**BCBS 239**資料報告要求保持一致，並確保共識與結算最終性參數嚴格符合**CPMI-IOSCO原則8與9**。
@@ -230,8 +230,8 @@ sequenceDiagram
 
 * 巴塞爾銀行監理委員會（BCBS），2013. *Principles for effective risk data aggregation and reporting (BCBS 239)*. 巴塞爾：國際清算銀行。可存取：[https://www.bis.org/publ/bcbs239.pdf](https://www.bis.org/publ/bcbs239.pdf)。  
 * Committee on Payments and Market Infrastructures 與 Technical Committee of the International Organization of Securities Commissions (CPMI-IOSCO)，2012. *Principles for financial market infrastructures*. 巴塞爾：國際清算銀行。可存取：[https://www.bis.org/cpmi/publ/d101.htm](https://www.bis.org/cpmi/publ/d101.htm)。  
-* 歐洲銀行管理局（EBA），2019. *EBA/GL/2019/02 — Guidelines on outsourcing arrangements*. 巴黎：EBA。可存取：[https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements)。  
+* 歐洲銀行管理局（EBA），2019. *EBA/GL/2019/02：Guidelines on outsourcing arrangements*. 巴黎：EBA。可存取：[https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-outsourcing-arrangements)。  
 * 歐洲議會與歐盟理事會，2022. *關於金融部門數位營運韌性的條例（EU）2022/2554（DORA）*. 布魯塞爾：歐盟官方公報。可存取：[https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554)。  
-* ISO/IEC JTC 1/SC 42，2023. *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. 日內瓦：國際標準化組織。可存取：[https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)。  
-* 技術委員會 ISO/IEC 307，2020. *ISO/IEC 22739:2020 — Blockchain and distributed ledger technologies — Vocabulary*. 日內瓦：國際標準化組織。可存取：[https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html)。  
+* ISO/IEC JTC 1/SC 42，2023. *ISO/IEC 42001:2023（Information technology）Artificial intelligence：Management system*. 日內瓦：國際標準化組織。可存取：[https://www.iso.org/standard/81230.html](https://www.iso.org/standard/81230.html)。  
+* 技術委員會 ISO/IEC 307，2020. *ISO/IEC 22739:2020（Blockchain and distributed ledger technologies）Vocabulary*. 日內瓦：國際標準化組織。可存取：[https://www.iso.org/standard/73771.html](https://www.iso.org/standard/73771.html)。  
 * National Institute of Standards and Technology (NIST)，2026. *First Three Finalized Post-Quantum Encryption Standards (FIPS 203, 204, and 205)*. 蓋瑟斯堡：U.S. Department of Commerce。可存取：[https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)。

@@ -1,5 +1,5 @@
 {
-  "_comment": "VI static-page chrome patches — extracted from build_translations.py for symmetry.",
+  "_comment": "VI static-page chrome patches: extracted from build_translations.py for symmetry.",
   "patches": [
     [
       "<a href=\"/\">Home</a> &middot; <span>Topics</span>",
@@ -51,7 +51,7 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">AI tạo sinh, LLM đa phương thức, giọng nói và mô hình lời nói — cùng cách chúng định hình lại vận hành ngân hàng, dịch vụ khách hàng và kỹ thuật sản phẩm tại các tổ chức hàng đầu.</p>"
+      "<p class=\"newsroom-excerpt\">AI tạo sinh, LLM đa phương thức, giọng nói và mô hình lời nói: cùng cách chúng định hình lại vận hành ngân hàng, dịch vụ khách hàng và kỹ thuật sản phẩm tại các tổ chức hàng đầu.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
@@ -162,8 +162,8 @@
       ">Cách mã hoá hoàn toàn đồng cấu cách mạng hoá bảo mật dữ liệu trong ngân hàng và dịch vụ tài chính, bảo vệ quyền riêng tư trước các mối đe doạ thời lượng tử.<"
     ],
     [
-      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Phân tích bài báo MM1 của Apple về các Mô hình Ngôn ngữ Lớn Đa phương thức — kiến trúc, chiến lược tiền huấn luyện và khả năng mới nổi.<"
+      ">An analysis of Apple's MM1 paper on Multimodal Large Language Models: architecture, pre-training strategies and emerging capabilities\\.<",
+      ">Phân tích bài báo MM1 của Apple về các Mô hình Ngôn ngữ Lớn Đa phương thức: kiến trúc, chiến lược tiền huấn luyện và khả năng mới nổi.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
@@ -187,7 +187,7 @@
     ],
     [
       "(<summary[^>]*>Bạn xuất bản loại nghiên cứu và bài báo nào\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Có hai mạch nội dung. <strong>Sách trắng ngành</strong>, được tạo ra cho các tổ chức như Emerging Payments Association Asia (EPAA), xem xét những chuyển đổi cấu trúc của hạ tầng thanh toán — gần đây là tác động của tính toán lượng tử liên quan đến mật mã đối với các đường ray quyết toán bán buôn và thời gian thực. <strong>Báo cáo nghiên cứu ứng dụng</strong> nhắm vào các chủ đề kỹ thuật cụ thể (ví dụ: nhận dạng giọng nói thời gian thực với Whisper + Metal Performance Shaders trên Apple Silicon) và được xuất bản dưới dạng PDF có thể mua riêng lẻ.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Có hai mạch nội dung. <strong>Sách trắng ngành</strong>, được tạo ra cho các tổ chức như Emerging Payments Association Asia (EPAA), xem xét những chuyển đổi cấu trúc của hạ tầng thanh toán: gần đây là tác động của tính toán lượng tử liên quan đến mật mã đối với các đường ray quyết toán bán buôn và thời gian thực. <strong>Báo cáo nghiên cứu ứng dụng</strong> nhắm vào các chủ đề kỹ thuật cụ thể (ví dụ: nhận dạng giọng nói thời gian thực với Whisper + Metal Performance Shaders trên Apple Silicon) và được xuất bản dưới dạng PDF có thể mua riêng lẻ.</p></section>"
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
@@ -203,7 +203,7 @@
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán — từ thời gian thực đến quyết toán xuyên biên giới — dựa vào các biện pháp bảo vệ mà tính toán lượng tử rốt cuộc sẽ làm lỗi thời. Sách trắng EPAA này nêu rõ vì sao ngành phải hành động ngay bây giờ."
+      ">Tính toán lượng tử đe doạ nền tảng mật mã của dịch vụ tài chính. Thanh toán, từ thời gian thực đến quyết toán xuyên biên giới, dựa vào các biện pháp bảo vệ mà tính toán lượng tử rốt cuộc sẽ làm lỗi thời. Sách trắng EPAA này nêu rõ vì sao ngành phải hành động ngay bây giờ."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -243,11 +243,11 @@
     ],
     [
       "(<summary[^>]*>Tôi có thể đặt một nghiên cứu hoặc mời diễn thuyết không\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Có — theo từng trường hợp, có chọn lọc. Các nhiệm vụ đặt hàng tập trung vào thanh toán bán buôn, chuyển đổi ISO 20022, mật mã hậu lượng tử cho dịch vụ tài chính và AI ứng dụng cho ngân hàng. Các bài phát biểu tại hội nghị ngành, diễn đàn ngân hàng trung ương và bàn tròn cơ quan quản lý được xem xét từng trường hợp. Sử dụng <a href=\"/vi/lien-he/\">biểu mẫu liên hệ</a> nêu rõ chủ đề, đối tượng và lịch trình.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Có: theo từng trường hợp, có chọn lọc. Các nhiệm vụ đặt hàng tập trung vào thanh toán bán buôn, chuyển đổi ISO 20022, mật mã hậu lượng tử cho dịch vụ tài chính và AI ứng dụng cho ngân hàng. Các bài phát biểu tại hội nghị ngành, diễn đàn ngân hàng trung ương và bàn tròn cơ quan quản lý được xem xét từng trường hợp. Sử dụng <a href=\"/vi/lien-he/\">biểu mẫu liên hệ</a> nêu rõ chủ đề, đối tượng và lịch trình.</p></section>"
     ],
     [
       "(<summary[^>]*>Làm thế nào để theo dõi các ấn phẩm mới\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",
-      "\\1<section class=\"qa-a\"><p>Các bài viết và ghi chú nghiên cứu mới được công bố ưu tiên qua <a href=\"/vi/rss.xml\">nguồn cấp RSS</a> của trang và bản tin <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, chuyên về mật mã hậu lượng tử, chính sách của ngân hàng trung ương và lộ trình chuyển đổi của các sơ đồ thanh toán lớn. Không spam — chỉ tin mới.</p></section>"
+      "\\1<section class=\"qa-a\"><p>Các bài viết và ghi chú nghiên cứu mới được công bố ưu tiên qua <a href=\"/vi/rss.xml\">nguồn cấp RSS</a> của trang và bản tin <a href=\"https://news.bankingonquantum.com\" rel=\"external noopener\">Banking On Quantum</a>, chuyên về mật mã hậu lượng tử, chính sách của ngân hàng trung ương và lộ trình chuyển đổi của các sơ đồ thanh toán lớn. Không spam: chỉ tin mới.</p></section>"
     ],
     [
       "(<summary[^>]*>Bạn có cung cấp hỗ trợ thương mại hoặc tư vấn không\\?</summary>)\\s*<section class=\"qa-a\">[\\s\\S]*?</section>",

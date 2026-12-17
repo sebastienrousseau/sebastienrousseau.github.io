@@ -9,7 +9,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Hak Cipta 2025 - 2026 - Sebastien Rousseau. Seluruh hak cipta dilindungi."
 date: "May 28, 2026"
-description: "DORA, EU AI Act, GDPR, risiko konsentrasi cloud, dan kedaulatan data berkonvergensi menjadi satu tumpukan kepatuhan 2026 bagi bank — orkestrasi bukti tunggal."
+description: "DORA, EU AI Act, GDPR, risiko konsentrasi cloud, dan kedaulatan data berkonvergensi menjadi satu tumpukan kepatuhan 2026 bagi bank: orkestrasi bukti tunggal."
 format-detection: "telephone=no"
 hreflang: "id"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "DORA 2026, EU AI Act 2026, kedaulatan data bank, ketahanan operasional, risiko konsentrasi cloud, kepatuhan AI jasa keuangan, AI risiko tinggi, ketahanan TIK, risiko pihak ketiga"
 language: "id"
-excerpt: "DORA, EU AI Act, GDPR, risiko konsentrasi cloud, dan kedaulatan data berkonvergensi menjadi satu tumpukan kepatuhan 2026 bagi bank. Pertanyaan strategis adalah disiplin desain — menjalankan kepatuhan, tata kelola AI, bukti ketahanan TIK, dan pilihan data berdaulat sebagai satu arsitektur, bukan lima program paralel."
+excerpt: "DORA, EU AI Act, GDPR, risiko konsentrasi cloud, dan kedaulatan data berkonvergensi menjadi satu tumpukan kepatuhan 2026 bagi bank. Pertanyaan strategis adalah disiplin desain: menjalankan kepatuhan, tata kelola AI, bukti ketahanan TIK, dan pilihan data berdaulat sebagai satu arsitektur, bukan lima program paralel."
 last_reviewed: "2026-05-28"
 layout: "report"
 locale: "id_ID"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignt
 category: "Kepatuhan"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Tumpukan kepatuhan bank 2026 — ketahanan DORA, transparansi EU AI Act, kontrol data berdaulat, log AI, konsentrasi cloud, dan bukti penyedia pihak ketiga."
+item_description: "Tumpukan kepatuhan bank 2026: ketahanan DORA, transparansi EU AI Act, kontrol data berdaulat, log AI, konsentrasi cloud, dan bukti penyedia pihak ketiga."
 item_guid: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-28-dora-ai-act-data-sovereignty-banking-compliance-stack-2026/rss.xml"
 item_pub_date: "Thu, 28 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Tumpukan kepatuhan bank 2026 — ketahanan DORA, transparansi EU AI Act, kontrol data berdaulat, log AI, konsentrasi cloud, dan bukti penyedia pihak ketiga."
+twitter_description: "Tumpukan kepatuhan bank 2026: ketahanan DORA, transparansi EU AI Act, kontrol data berdaulat, log AI, konsentrasi cloud, dan bukti penyedia pihak ketiga."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,13 +88,13 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Ringkasan artikel">
-<p class="post-lead-tldr"><strong>Ringkasan.</strong> DORA, EU AI Act, GDPR, risiko konsentrasi cloud, dan aturan kedaulatan data berkonvergensi pada 2026 menjadi satu tumpukan kepatuhan tunggal bagi bank. Pertanyaan strategis telah bergeser dari "kerangka mana yang akan diterapkan" menjadi "arsitektur mana yang mengorkestrasikan kelimanya" — menjalankan bukti ketahanan TIK, klasifikasi risiko AI, catatan dasar hukum, batas konsentrasi pihak ketiga, dan pilihan data berdaulat melalui satu model operasi yang dapat diaudit pengawas. Lima program paralel membangun risiko operasi dekade berikutnya; satu lapisan orkestrasi dengan bukti terukur yang menang.</p>
+<p class="post-lead-tldr"><strong>Ringkasan.</strong> DORA, EU AI Act, GDPR, risiko konsentrasi cloud, dan aturan kedaulatan data berkonvergensi pada 2026 menjadi satu tumpukan kepatuhan tunggal bagi bank. Pertanyaan strategis telah bergeser dari "kerangka mana yang akan diterapkan" menjadi "arsitektur mana yang mengorkestrasikan kelimanya": menjalankan bukti ketahanan TIK, klasifikasi risiko AI, catatan dasar hukum, batas konsentrasi pihak ketiga, dan pilihan data berdaulat melalui satu model operasi yang dapat diaudit pengawas. Lima program paralel membangun risiko operasi dekade berikutnya; satu lapisan orkestrasi dengan bukti terukur yang menang.</p>
 <p class="post-lead-heading"><strong>Poin utama</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Lima rezim adalah satu masalah arsitektur.</strong> DORA (ketahanan TIK) + UU AI (risiko model) + GDPR (data) + konsentrasi cloud + kedaulatan adalah sudut berbeda dari pertanyaan pengawas yang sama: dapatkah Anda membuktikan kontrol end-to-end?</li>
-  <li><strong>Bukti adalah hasil yang dikirim, bukan kebijakan.</strong> Regulator menginginkan artefak yang dapat diaudit — klasifikasi risiko, log insiden, dokumentasi model, peta sub-prosesor — yang dihasilkan sebagai produk sampingan operasi, bukan dirakit dalam kepanikan sebelum inspeksi.</li>
+  <li><strong>Bukti adalah hasil yang dikirim, bukan kebijakan.</strong> Regulator menginginkan artefak yang dapat diaudit (klasifikasi risiko, log insiden, dokumentasi model, peta sub-prosesor) yang dihasilkan sebagai produk sampingan operasi, bukan dirakit dalam kepanikan sebelum inspeksi.</li>
   <li><strong>Kedaulatan kini adalah kendala desain.</strong> Keputusan residensi data, strategi keluar, dan routing yurisdiksi menempati arsitektur platform 2026, bukan catatan kaki hukum.</li>
-  <li><strong>Tata kelola AI bersifat real-time.</strong> Klasifikasi risiko tinggi UU AI, pemantauan pasca-pasar, dan pelaporan insiden membutuhkan bukti berkecepatan alur kerja — laporan batch tidak dapat mengikuti.</li>
+  <li><strong>Tata kelola AI bersifat real-time.</strong> Klasifikasi risiko tinggi UU AI, pemantauan pasca-pasar, dan pelaporan insiden membutuhkan bukti berkecepatan alur kerja: laporan batch tidak dapat mengikuti.</li>
   <li><strong>Fragmentasi adalah musuh.</strong> Lima tim kepatuhan, lima alat, lima repositori bukti = kegagalan audit di masa depan. Satu lapisan orkestrasi dengan ekonomi terukur yang menang.</li>
 </ul>
 </aside>

@@ -1,5 +1,5 @@
 {
-  "_comment": "Japanese home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Japanese home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">量子安全暗号、ISO 20022 移行、ホールセール決済の未来に関する最新のリサーチと執筆。<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>GENIUS Act の下ではステーブルコインは利回りを支払えません。BlackRock の BRSRV および BSTBL の申請は迂回策を示しています。規制対象ステーブルコインと並行して稼働するトークン化マネー・マーケット・ファンドが、隣接する準拠レールを通じて利回りを提供します。</p>"
     ],
     [

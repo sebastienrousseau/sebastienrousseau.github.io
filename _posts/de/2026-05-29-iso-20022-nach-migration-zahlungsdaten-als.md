@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finanzen"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (Version 0.0.26)"
-item_description: "Die ISO-20022-Produkt-Blaupause für 2026 — strukturierte Adressen, Verwendungszweck-Codes, angereicherte Überweisungsinformationen, Abstimmung, Sanktions-Screening, Zahlungsreparatur und Treasury-Analytik."
+item_description: "Die ISO-20022-Produkt-Blaupause für 2026: strukturierte Adressen, Verwendungszweck-Codes, angereicherte Überweisungsinformationen, Abstimmung, Sanktions-Screening, Zahlungsreparatur und Treasury-Analytik."
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Die ISO-20022-Produkt-Blaupause für 2026 — strukturierte Adressen, Verwendungszweck-Codes, angereicherte Überweisungsinformationen, Abstimmung, Sanktions-Screening, Zahlungsreparatur und Treasury-Analytik."
+twitter_description: "Die ISO-20022-Produkt-Blaupause für 2026: strukturierte Adressen, Verwendungszweck-Codes, angereicherte Überweisungsinformationen, Abstimmung, Sanktions-Screening, Zahlungsreparatur und Treasury-Analytik."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo von Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -88,12 +88,12 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Artikelzusammenfassung">
-<p class="post-lead-tldr"><strong>Kurzfassung.</strong> ISO 20022 nach der Migration ist kein Projektabschluss — es ist der Beginn einer Chance für Zahlungs-Datenprodukte. Strukturierte Adressen, Verwendungszweck-Codes, Rechnungsdetails, Untersuchungs-Nachrichten und reiche Statusereignisse werden zu Produkten für Abstimmung, Betrugsabwehr, Liquidität, Compliance und Analytik, für die Firmenkunden einen Aufschlag zahlen. Die strategische Frage 2026 für Banken lautet Designdisziplin: Welches Zahlungs-Datenprodukt trägt welchen Kunden-Workflow, welche Kontrollen laufen in Workflow-Geschwindigkeit und wie wird die Orchestrierung bepreist. Banken, die ISO 20022 als abgeschlossene Migration behandeln, verlieren den Datenvorteil; Banken, die es als Produktplattform behandeln, vermehren ihn.</p>
+<p class="post-lead-tldr"><strong>Kurzfassung.</strong> ISO 20022 nach der Migration ist kein Projektabschluss: es ist der Beginn einer Chance für Zahlungs-Datenprodukte. Strukturierte Adressen, Verwendungszweck-Codes, Rechnungsdetails, Untersuchungs-Nachrichten und reiche Statusereignisse werden zu Produkten für Abstimmung, Betrugsabwehr, Liquidität, Compliance und Analytik, für die Firmenkunden einen Aufschlag zahlen. Die strategische Frage 2026 für Banken lautet Designdisziplin: Welches Zahlungs-Datenprodukt trägt welchen Kunden-Workflow, welche Kontrollen laufen in Workflow-Geschwindigkeit und wie wird die Orchestrierung bepreist. Banken, die ISO 20022 als abgeschlossene Migration behandeln, verlieren den Datenvorteil; Banken, die es als Produktplattform behandeln, vermehren ihn.</p>
 <p class="post-lead-heading"><strong>Kernaussagen</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Der Datenvorteil ist real.</strong> Strukturierte Adressen + Verwendungszweck-Codes + Überweisungsinformationen + reiche Statusereignisse sind kommerzielles Substrat, nicht nur Compliance-Felder.</li>
-  <li><strong>Produkt statt Migration.</strong> Sobald ISO 20022 läuft, verschiebt sich die Frage von „Haben wir migriert" zu „Welche Datenprodukte haben wir gebaut" — Abstimmung, Betrugssignale, Liquiditätsprognosen, Compliance-Nachweis.</li>
-  <li><strong>Echtzeit ist der Hebel.</strong> ISO-20022-Daten liefern nur dann Wert, wenn sie in Workflow-Geschwindigkeit in die Entscheidungsfindung fließen — Batch-Reports verschwenden die Investition in strukturierte Daten.</li>
+  <li><strong>Produkt statt Migration.</strong> Sobald ISO 20022 läuft, verschiebt sich die Frage von „Haben wir migriert" zu „Welche Datenprodukte haben wir gebaut": Abstimmung, Betrugssignale, Liquiditätsprognosen, Compliance-Nachweis.</li>
+  <li><strong>Echtzeit ist der Hebel.</strong> ISO-20022-Daten liefern nur dann Wert, wenn sie in Workflow-Geschwindigkeit in die Entscheidungsfindung fließen: Batch-Reports verschwenden die Investition in strukturierte Daten.</li>
   <li><strong>Die Prämie liegt in der Orchestrierung.</strong> Banken, die ISO-20022-angereicherte Daten durch eine Orchestrierungsebene leiten, setzen Preise oberhalb von Banken, die eine CSV ausliefern.</li>
   <li><strong>Fragmentierung ist der Feind.</strong> Silos pro Schiene oder pro Produkt verlieren die schienenübergreifende Intelligenz, die ISO 20022 ermöglichen sollte.</li>
 </ul>

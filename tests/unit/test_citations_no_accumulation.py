@@ -3,7 +3,7 @@
 
 """``inject_citations`` must set the citation array, not append another.
 
-Postbuild is re-run over an already-built tree — by the builder smoke
+Postbuild is re-run over an already-built tree: by the builder smoke
 tests, and by anyone re-running ./build.sh without wiping public/. The
 pass inserted ``,"citation":[…]`` before the ``"speakable"`` key with no
 check for one already being there, so every run added a copy. Measured on

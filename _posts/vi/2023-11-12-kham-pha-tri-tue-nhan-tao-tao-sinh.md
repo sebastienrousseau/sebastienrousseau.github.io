@@ -12,7 +12,7 @@ keywords: 'AI tạo sinh, GPT, LLM, diffusion, Stable Diffusion, DALL-E, Midjour
 
 ![AI tạo sinh](https://cloudcdn.pro/stocks/images/circuit_board_cityscape.webp).class=\"img-fluid clearfix\"
 
-> **TL;DR.** AI tạo sinh — các mô hình tạo ra văn bản, hình ảnh, mã và âm thanh — đã chuyển từ phòng thí nghiệm nghiên cứu sang các ứng dụng doanh nghiệp trong vòng 18 tháng. Bài viết này khảo sát các kiến trúc, mô hình và trường hợp sử dụng chính.
+> **TL;DR.** AI tạo sinh (các mô hình tạo ra văn bản, hình ảnh, mã và âm thanh) đã chuyển từ phòng thí nghiệm nghiên cứu sang các ứng dụng doanh nghiệp trong vòng 18 tháng. Bài viết này khảo sát các kiến trúc, mô hình và trường hợp sử dụng chính.
 >
 > **Điểm chính**
 >
@@ -45,7 +45,7 @@ Các mô hình autoencoder biến phân (VAE) và diffusion cũng tạo ra âm t
 
 - **Hỗ trợ khách hàng.** Chatbot trả lời các câu hỏi phức tạp.
 - **Sáng tạo nội dung.** Bản nháp marketing, tóm tắt tài liệu, dịch thuật.
-- **Tăng cường lập trình viên.** GitHub Copilot, Cursor — viết mã nhanh hơn.
+- **Tăng cường lập trình viên.** GitHub Copilot, Cursor: viết mã nhanh hơn.
 - **Tổng hợp dữ liệu.** Trích xuất hiểu biết từ kho dữ liệu phi cấu trúc.
 - **Tự động hoá quy trình.** Phân loại email, xử lý hợp đồng.
 
@@ -62,8 +62,8 @@ Các mô hình autoencoder biến phân (VAE) và diffusion cũng tạo ra âm t
 
 ### 2024 và xa hơn
 
-Đa phương thức (multimodal) — các mô hình xử lý đồng thời văn bản, hình ảnh, âm thanh, video — sẽ là làn sóng tiếp theo. Các mô hình nhỏ hơn chạy trên thiết bị, mã hoá đồng cấu cho suy luận riêng tư và các tác tử (agents) hành động trong môi trường thực sẽ định hình giai đoạn tiếp theo.
+Đa phương thức (multimodal) (các mô hình xử lý đồng thời văn bản, hình ảnh, âm thanh, video) sẽ là làn sóng tiếp theo. Các mô hình nhỏ hơn chạy trên thiết bị, mã hoá đồng cấu cho suy luận riêng tư và các tác tử (agents) hành động trong môi trường thực sẽ định hình giai đoạn tiếp theo.
 
 ## Kết luận
 
-AI tạo sinh không phải là công nghệ trưởng thành — nó là công nghệ đang trưởng thành nhanh. Các tổ chức không thử nghiệm nó hôm nay sẽ thấy mình tụt hậu xa trong 24 tháng. Câu hỏi không phải là liệu có nên áp dụng, mà là làm thế nào để áp dụng có trách nhiệm.
+AI tạo sinh không phải là công nghệ trưởng thành: nó là công nghệ đang trưởng thành nhanh. Các tổ chức không thử nghiệm nó hôm nay sẽ thấy mình tụt hậu xa trong 24 tháng. Câu hỏi không phải là liệu có nên áp dụng, mà là làm thế nào để áp dụng có trách nhiệm.

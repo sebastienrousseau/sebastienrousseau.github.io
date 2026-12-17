@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Feed validation — RSS, Atom and the Google News sitemap.
+"""Feed validation: RSS, Atom and the Google News sitemap.
 
 These run as a build gate over every published feed, in 35 languages. The
 gate's own predicates were untested: main() only ever sees a clean site, so a
@@ -9,7 +9,7 @@ check that had quietly stopped matching would report success exactly like one
 that works.
 
 The error/warning split is the design worth pinning. A duplicate <guid> is an
-ERROR because it breaks subscriber-state machinery — a reader that has seen
+ERROR because it breaks subscriber-state machinery: a reader that has seen
 that guid will skip the new item entirely. A duplicate <link> is only a
 WARNING, because it is suspicious rather than broken. Getting that boundary
 backwards would either fail builds over nothing or ship a feed that silently
@@ -60,7 +60,7 @@ def test_rss_channel_missing_a_required_field_is_an_error() -> None:
 
 
 def test_rss_short_channel_description_is_only_a_warning() -> None:
-    """A thin description is poor, not invalid — it must not fail a build."""
+    """A thin description is poor, not invalid: it must not fail a build."""
     root = ET.fromstring(
         "<rss><channel><title>T</title><link>https://x/</link>"
         "<description>short</description></channel></rss>"
@@ -83,7 +83,7 @@ def test_a_well_formed_rss_feed_is_clean() -> None:
 
 
 # ---------------------------------------------------------------------------
-# RSS items — required fields and uniqueness
+# RSS items: required fields and uniqueness
 # ---------------------------------------------------------------------------
 
 
@@ -118,7 +118,7 @@ def test_rss_item_url_taint_is_an_error() -> None:
 
 def test_a_non_permalink_guid_skips_the_url_checks() -> None:
     """An opaque identifier is not a URL, so URL-shaped SEO rules do not
-    apply to it — flagging those would be noise on a valid feed."""
+    apply to it: flagging those would be noise on a valid feed."""
     item = (
         "<item><title>T</title><link>https://sebastienrousseau.com/a/</link>"
         '<guid isPermaLink="false">http://not-a-url-really</guid></item>'
@@ -137,7 +137,7 @@ def test_a_permalink_guid_is_checked_as_a_url() -> None:
 
 
 # ---------------------------------------------------------------------------
-# RSS items — content quality, all warnings
+# RSS items: content quality, all warnings
 # ---------------------------------------------------------------------------
 
 
@@ -234,7 +234,7 @@ def test_atom_entry_id_taint_is_an_error() -> None:
 
 def test_an_empty_atom_id_is_not_treated_as_a_duplicate() -> None:
     """Two entries missing an id must not be reported as colliding with
-    each other — that would bury the real defect under a false one."""
+    each other: that would bury the real defect under a false one."""
     entry = (
         "<entry><title>T</title><updated>2026-05-11T06:06:06+00:00</updated>"
         "<summary>s</summary></entry>"

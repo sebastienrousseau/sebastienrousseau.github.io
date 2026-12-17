@@ -4,10 +4,10 @@
 // Golden-file + edge-case unit test for the index-scorecard scoring core.
 //
 // Two jobs:
-//   1. GOLDEN — assert that the pinned input->output cases in
+//   1. GOLDEN: assert that the pinned input->output cases in
 //      scoring.golden.json still hold against the real Agentic AI Index spec.
 //      A diff here is a reader-visible behaviour change and must be reviewed.
-//   2. COVERAGE — exercise every branch of scoring.js (the build gates this
+//   2. COVERAGE: exercise every branch of scoring.js (the build gates this
 //      file at 100% branch coverage on that module) with the URL-state codec
 //      round-trip and the malformed-input rejection paths.
 //

@@ -108,7 +108,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **A publicação agora é um perímetro de risco operacional.** Sob a DORA, a Lei Europeia de Acessibilidade e o GDPR, cada ativo voltado ao público é um ponto de entrada potencial para comprometimento da cadeia de suprimentos, desfiguração e exposição regulatória. Um modelo em tempo de compilação estreita esse perímetro ao rejeitar saídas não conformes antes que sejam publicadas.
 > - **Os diferenciais do motor são impostos pelo compilador, não aspirações documentadas.** `forbid(unsafe_code)` em todo o workspace, SRI SHA-256/384 verdadeiro, extração automática de CSP e um gate WCAG 2.2 AA em tempo de compilação transformam segurança e acessibilidade de auditorias posteriores em falhas de build inegociáveis.
 > - **A versão 0.0.41 tem uma lacuna entre documentação e código.** Minificação nativa, rebuilds incrementais via grafo de dependências e suporte a AVIF são descritos, mas não funcionam; o artigo aponta cada lacuna em relação à localização exata no código-fonte.
-> - **O caminho até a 1.0 é uma sequência, não uma lista de desejos.** Primeiro a robustez (0.0.42), depois a correção incremental (0.1.0) e, por fim, as capacidades corporativas — sandbox WASM, busca semântica local e proveniência SLSA verificável — que um comprador regulado exige (1.0.0).
+> - **O caminho até a 1.0 é uma sequência, não uma lista de desejos.** Primeiro a robustez (0.0.42), depois a correção incremental (0.1.0) e, por fim, as capacidades corporativas (sandbox WASM, busca semântica local e proveniência SLSA verificável) que um comprador regulado exige (1.0.0).
 
 ## Pontos Fortes Atuais
 
@@ -262,12 +262,12 @@ Preencher o `DepGraph` e conectar a flag `--incremental`. Os rebuilds incrementa
 
 ## Referências
 
-- [Cloudflare, *lol-html: reescritor de HTML em streaming de baixa latência de saída*](https://github.com/cloudflare/lol-html "Cloudflare lol-html — reescritor de HTML em streaming") ⧉. [O reescritor de HTML em streaming e zero-copy proposto para substituir a frágil manipulação de strings na fase 0.1.0.]
-- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C — Recomendação WCAG 2.2") ⧉. [Os critérios de sucesso de Nível AA impostos pelo gate de acessibilidade em tempo de compilação.]
-- [União Europeia, *Regulamento (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex — Lei de Resiliência Operacional Digital") ⧉. [Os artigos de gestão de risco e resiliência de TIC aos quais a postura de segurança corresponde.]
-- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA — especificação v1.0") ⧉. [O framework de proveniência de build almejado para atestação verificável de Nível 3 na 1.0.]
-- [Armin Ronacher, *Motor de templates MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja — motor Jinja2 mínimo para Rust") ⧉. [O motor leve em dependências que substituiu o Tera e enxugou a árvore transitiva.]
-- [CycloneDX, *Especificação de Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX — especificação de SBOM v1.5") ⧉. [O formato de SBOM emitido a cada build para auditoria da cadeia de suprimentos.]
-- [União Europeia, *Diretiva (UE) 2019/882 (Lei Europeia de Acessibilidade)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex — Lei Europeia de Acessibilidade") ⧉. [A obrigação de acessibilidade que o gate WCAG em tempo de compilação foi projetado para satisfazer.]
+- [Cloudflare, *lol-html: reescritor de HTML em streaming de baixa latência de saída*](https://github.com/cloudflare/lol-html "Cloudflare lol-html: reescritor de HTML em streaming") ⧉. [O reescritor de HTML em streaming e zero-copy proposto para substituir a frágil manipulação de strings na fase 0.1.0.]
+- [W3C, *Web Content Accessibility Guidelines (WCAG) 2.2*](https://www.w3.org/TR/WCAG22/ "W3C: Recomendação WCAG 2.2") ⧉. [Os critérios de sucesso de Nível AA impostos pelo gate de acessibilidade em tempo de compilação.]
+- [União Europeia, *Regulamento (UE) 2022/2554 (DORA)*](https://eur-lex.europa.eu/eli/reg/2022/2554/oj "EUR-Lex: Lei de Resiliência Operacional Digital") ⧉. [Os artigos de gestão de risco e resiliência de TIC aos quais a postura de segurança corresponde.]
+- [OpenSSF, *Supply-chain Levels for Software Artifacts (SLSA) v1.0*](https://slsa.dev/spec/v1.0/ "SLSA: especificação v1.0") ⧉. [O framework de proveniência de build almejado para atestação verificável de Nível 3 na 1.0.]
+- [Armin Ronacher, *Motor de templates MiniJinja*](https://github.com/mitsuhiko/minijinja "MiniJinja: motor Jinja2 mínimo para Rust") ⧉. [O motor leve em dependências que substituiu o Tera e enxugou a árvore transitiva.]
+- [CycloneDX, *Especificação de Software Bill of Materials v1.5*](https://cyclonedx.org/docs/1.5/ "CycloneDX: especificação de SBOM v1.5") ⧉. [O formato de SBOM emitido a cada build para auditoria da cadeia de suprimentos.]
+- [União Europeia, *Diretiva (UE) 2019/882 (Lei Europeia de Acessibilidade)*](https://eur-lex.europa.eu/eli/dir/2019/882/oj "EUR-Lex: Lei Europeia de Acessibilidade") ⧉. [A obrigação de acessibilidade que o gate WCAG em tempo de compilação foi projetado para satisfazer.]
 
 *Última revisão em julho de 2026. Análise original baseada na inspeção do código-fonte do `static-site-generator` na v0.0.41; as fontes são citadas, não reproduzidas. Números de versão e status de recursos mudam rapidamente; verifique no repositório antes de republicar. Licenciado sob CC-BY-4.0.*

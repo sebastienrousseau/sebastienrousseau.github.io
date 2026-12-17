@@ -1,6 +1,6 @@
 ---
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Mesa de conselho digital abstrata dissolvendo-se em reticulados quânticos — visualizando a governança estratégica necessária para migrar infraestrutura bancária central para FIPS 203 e 204"
+banner_alt: "Mesa de conselho digital abstrata dissolvendo-se em reticulados quânticos: visualizando a governança estratégica necessária para migrar infraestrutura bancária central para FIPS 203 e 204"
 banner_height: "1597"
 banner_width: "2130"
 banner: "https://cloudcdn.pro/stocks/images/vipul-jha-a4X1cdC1QAc.webp"
@@ -161,11 +161,11 @@ graph TD
 
 ## Conclusão
 
-O parque criptográfico de um banco Tier-1 não é mais assunto do CISO. É infraestrutura fiduciária. NIST FIPS 203 e 204 fixam os algoritmos; o Artigo 5 do DORA fixa a superfície de responsabilidade; o SM&CR a prende a um gestor sênior nomeado. O scorecard acima — Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility — entrega ao conselho os quatro números necessários para governar esse parque sem precisar ler o código criptográfico.
+O parque criptográfico de um banco Tier-1 não é mais assunto do CISO. É infraestrutura fiduciária. NIST FIPS 203 e 204 fixam os algoritmos; o Artigo 5 do DORA fixa a superfície de responsabilidade; o SM&CR a prende a um gestor sênior nomeado. O scorecard acima (Inventory Completeness, HNDL Exposure, Migration Progress, Crypto-Agility) entrega ao conselho os quatro números necessários para governar esse parque sem precisar ler o código criptográfico.
 
 O número que mais importa é o HNDL Exposure. Todo registro com criptografia legada que hoje está parado em um arquivo de pagamentos atacadistas será legível no dia em que o primeiro cryptographically relevant quantum computer for entregue. A contagem regressiva é silenciosa e assimétrica: defensores só conseguem agir sobre os dados que possuem, adversários conseguem agir sobre dados que já exfiltraram anos atrás. Um contrato de bond corporativo de 30 anos criptografado com RSA-2048 em 2024 é um contrato que perde sua garantia de confidencialidade no dia em que um CRQC entrar em operação.
 
-A [KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) e seus pares transformam isso de uma reescrita de plataforma de múltiplos anos em uma mudança de configuração. A função do conselho não é escrever o código. A função do conselho é exigir que o Crypto-Agility Readiness Index — a parcela de aplicações core por trás de uma interface criptográfica abstrata — atravesse os 85 % em doze meses, e ler o scorecard trimestral.
+A [KyberLib](https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026) e seus pares transformam isso de uma reescrita de plataforma de múltiplos anos em uma mudança de configuração. A função do conselho não é escrever o código. A função do conselho é exigir que o Crypto-Agility Readiness Index, a parcela de aplicações core por trás de uma interface criptográfica abstrata, atravesse os 85 % em doze meses, e ler o scorecard trimestral.
 
 <aside class="author-card" aria-label="Sobre o autor"><img alt="Retrato de Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Tecnólogo bancário sênior escrevendo sobre AI aplicada, migração para ISO 20022, criptografia pós-quântica para serviços financeiros e a transformação estrutural dos pagamentos atacadistas.</span><span class="author-credentials">20+ anos entre HSBC Commercial & Investment Bank, PayPal, Barclays, Shazam. <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
 <p class="post-reviewed">Última revisão <time datetime="2026-06-29">2026-06-29</time>.</p>

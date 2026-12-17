@@ -7,7 +7,7 @@ name: refresh-gh-stats
 
 on:
   schedule:
-    # 03:11 UTC daily — early enough to land in any same-day publish
+    # 03:11 UTC daily, early enough to land in any same-day publish
     # window, late enough that the GH API isn't congested.
     - cron: "11 3 * * *"
   workflow_dispatch:
@@ -52,13 +52,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if git diff --quiet _data/gh-stats.json; then
-            echo "no changes — skipping commit"
+            echo "no changes: skipping commit"
             exit 0
           fi
           # _data/gh-stats.json is a single auto-generated data file. The
           # previous PR-and-auto-merge dance was blocked by the
           # `required_approving_review_count: 1` branch protection on
-          # `main` — the bot can't approve its own PR, so the auto-merge
+          # `main`: the bot can't approve its own PR, so the auto-merge
           # would sit forever waiting for a human. Pushing the change
           # straight to main removes the friction and the audit trail is
           # the same (same author, same commit message, same SHA).
@@ -69,7 +69,7 @@ jobs:
           # Branch protection on main can block direct pushes even with
           # the workflow's `contents: write` token if the bot isn't on
           # the bypass allowlist. The data is auto-generated and a
-          # missed nightly refresh is non-fatal — log the rejection,
+          # missed nightly refresh is non-fatal: log the rejection,
           # don't fail the workflow.
           # When the push DOES land, the `[skip ci]` token in the commit
           # message keeps build / pages-deploy / schema-diff from re-
@@ -77,13 +77,13 @@ jobs:
           if git push origin HEAD:main 2>&1 | tee /tmp/push.log; then
             echo "✓ gh-stats refreshed on main"
           elif grep -qE "protected branch|Protected branch update failed|GH006" /tmp/push.log; then
-            echo "⚠ branch protection blocked the push — exiting clean."
+            echo "⚠ branch protection blocked the push: exiting clean."
             echo "  To unblock, add github-actions[bot] to the branch"
             echo "  protection allowlist OR re-add the PR + admin-merge"
             echo "  dance with a PAT that has 'Bypass branch protections'."
             exit 0
           else
-            echo "✗ push failed for an unexpected reason — failing the"
+            echo "✗ push failed for an unexpected reason: failing the"
             echo "  workflow so the cause can be investigated."
             exit 1
           fi

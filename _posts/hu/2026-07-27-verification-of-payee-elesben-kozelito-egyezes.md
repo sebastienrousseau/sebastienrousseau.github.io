@@ -94,7 +94,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 <ul class="post-lead-takeaways">
   <li><strong>Ez közmű, nem funkció.</strong> A Regulation (EU) 2024/886 Article 5c cikke díjmentesen írja elő a szolgáltatást, és a hatálya alá tartozó minden SEPA-átutalásra vonatkozik, nem csak az azonnaliakra. Nincs prémium csomag, amit el lehetne adni.</li>
   <li><strong>A középső válasz a nehéz.</strong> Az Egyezés és a Nincs egyezés működési szempontból egyszerű. A „közelítő egyezés” mérlegelést hárít a fizető félre, és annak az egyetlen képernyőnek a kialakítása dönti el, hogy a kontroll működik-e, vagy leszoktatják róla a felhasználót.</li>
-  <li><strong>A kötegelt állományok törték meg a modellt.</strong> Egy vállalati állomány nem egy fizetés. Egyedi kérésekre kell bontani, amelyek mindegyikét a séma öt másodperces plafonján belül kell megválaszolni. Ezért ad a rendelet a nem fogyasztóknak lehetőséget a szolgáltatásról való lemondásra — és ezért lett éppen ez a valódi kontrollpont.</li>
+  <li><strong>A kötegelt állományok törték meg a modellt.</strong> Egy vállalati állomány nem egy fizetés. Egyedi kérésekre kell bontani, amelyek mindegyikét a séma öt másodperces plafonján belül kell megválaszolni. Ezért ad a rendelet a nem fogyasztóknak lehetőséget a szolgáltatásról való lemondásra: és ezért lett éppen ez a valódi kontrollpont.</li>
   <li><strong>A felelősség elmozdult, de nem árazták újra.</strong> A szabálykönyv válaszokat definiál, nem következményeket. A figyelmeztetést kiadó bank és a tovább lépő fizető fél ma olyan határvonalról vitatkozik, amelyet sem szerződés, sem jogszabály nem mond ki pontosan.</li>
 </ul>
 <p class="post-lead-related"><strong>Kapcsolódó olvasmány:</strong> <a href="https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026">Ügynöki fizetések a bankszektorban: hozzájárulás, felelősség és az új fizetési UX</a>, <a href="https://sebastienrousseau.com/2026-06-01-multi-rail-bank-cards-a2a-stablecoins-rtp-fednow-open-banking-2026">A több sínen futó bank 2026-ban</a>.</p>
@@ -118,26 +118,26 @@ A kötelezettség három tulajdonsága számít a többinél jobban.
 
 **Nem korlátozódik az azonnali fizetésekre.** Bár az eszköz az azonnali fizetési rendelet keretében érkezett, az ellenőrzési kötelezettség általában a hatály alá tartozó átutalásokhoz tapad, beleértve a hagyományos SEPA-átutalásokat is. Azok az intézmények, amelyek programjukat kizárólag az SCT Inst köré szabták, a tervezettnél érdemben nagyobb integrációs felülettel szembesültek.
 
-**Időkorlátos.** A European Payments Council sémája öt másodperces plafont szab arra, hogy a kérő PSP választ kapjon, normál üzemben ennél lényegesen gyorsabb célértékkel. Ez a szám nem olyan szolgáltatásminőségi cél, amelyről a bank házon belül alkudozik. Sémafeltétel, és mindennek, ami előtte áll — a fizetésindítási UX-nek, a csatorna időtúllépéseinek, az újrapróbálkozási szabályoknak, az állományfeldolgozásnak — bele kell férnie.
+**Időkorlátos.** A European Payments Council sémája öt másodperces plafont szab arra, hogy a kérő PSP választ kapjon, normál üzemben ennél lényegesen gyorsabb célértékkel. Ez a szám nem olyan szolgáltatásminőségi cél, amelyről a bank házon belül alkudozik. Sémafeltétel, és mindennek, ami előtte áll (a fizetésindítási UX-nek, a csatorna időtúllépéseinek, az újrapróbálkozási szabályoknak, az állományfeldolgozásnak) bele kell férnie.
 
 A következmény strukturális. Az ellenőrzésből közös közmű lett, rögzített késleltetési kerettel és bevételi sor nélkül. A fizetési számla üzemeltetésének költsége.
 
 ## Mit követel meg valójában a séma
 
-Az EPC sémája definiálja az üzenetváltást és — ami döntő — a válasz szókészletét. A kérő PSP kérdez; a válaszoló PSP — amelyik az IBAN mögötti számlát vezeti — besorolással felel, nem a számlatulajdonos teljes nevével.
+Az EPC sémája definiálja az üzenetváltást és, ami döntő, a válasz szókészletét. A kérő PSP kérdez; a válaszoló PSP, amelyik az IBAN mögötti számlát vezeti, besorolással felel, nem a számlatulajdonos teljes nevével.
 
 ### 1. táblázat: Válaszfajták és az általuk keletkeztetett kötelezettség
 
 | Válasz | Mit jelent | Mit lát a fizető fél | Mit kell tudnia bizonyítani a PSP-nek |
 | ---- | ---- | ---- | ---- |
 | **Egyezés** | A megadott név megfelel a számlához nyilvántartott névnek | Súrlódás nélkül továbbléphet | Hogy az ellenőrzés megtörtént, és a választ rögzítették |
-| **Közelítő egyezés** | A nevek közel állnak egymáshoz, de nem pontosan egyeznek — rövidítés, kereskedelmi név, felcserélt elemek | Figyelmeztetés, és a séma kialakítása szerint a ténylegesen nyilvántartott név, hogy a fizető fél dönteni tudjon | A megjelenített pontos szöveg, az időbélyeg és a fizető fél ezt követő döntése |
+| **Közelítő egyezés** | A nevek közel állnak egymáshoz, de nem pontosan egyeznek: rövidítés, kereskedelmi név, felcserélt elemek | Figyelmeztetés, és a séma kialakítása szerint a ténylegesen nyilvántartott név, hogy a fizető fél dönteni tudjon | A megjelenített pontos szöveg, az időbélyeg és a fizető fél ezt követő döntése |
 | **Nincs egyezés** | A név nem felel meg a számlának | Kifejezett figyelmeztetés a jóváhagyás előtt | A figyelmeztetés tartalma és a felülbírálás, ha volt |
 | **Az ellenőrzés nem lehetséges** | Nincs válasz az időablakon belül, vagy a válaszoló fél nem tudja kiszolgálni a kérést | Semleges közlés arról, hogy az ellenőrzés nem volt elvégezhető | Miért hiúsult meg, és hogy a fizető felet tájékoztatták |
 
-A negyedik sort tervezte alul a legtöbb program. Az időtúllépés nem lenyelendő belső hiba. Sémakimenet kötelező tájékoztatással, és elő fog fordulni — a válaszoló PSP incidensei során, RVM-degradációkor vagy egyszerű, a plafon közelébe eső hálózati ingadozásnál.
+A negyedik sort tervezte alul a legtöbb program. Az időtúllépés nem lenyelendő belső hiba. Sémakimenet kötelező tájékoztatással, és elő fog fordulni: a válaszoló PSP incidensei során, RVM-degradációkor vagy egyszerű, a plafon közelébe eső hálózati ingadozásnál.
 
-Az interoperabilitást a **Routing and/or Verification Mechanisms** kezeli. Egy PSP RVM-en keresztül kapcsolódhat a partnerekhez ahelyett, hogy a SEPA minden intézményéhez kétoldalú elérhetőséget építene, és az RVM-eknek EPC-minősítési eljáráson kell átesniük. Ez volt a helyes architekturális döntés — az alternatíva egy megépíthetetlen háló —, de koncentrált harmadik felet emel egy szabályozott pénzforgalmi szolgáltatás jóváhagyási útvonalába. Ennek a DORA szerinti információnyilvántartásban és a koncentrációskockázat-elemzésben a helye, nem pusztán egy beszállítói dossziéban.
+Az interoperabilitást a **Routing and/or Verification Mechanisms** kezeli. Egy PSP RVM-en keresztül kapcsolódhat a partnerekhez ahelyett, hogy a SEPA minden intézményéhez kétoldalú elérhetőséget építene, és az RVM-eknek EPC-minősítési eljáráson kell átesniük. Ez volt a helyes architekturális döntés, az alternatíva egy megépíthetetlen háló, de koncentrált harmadik felet emel egy szabályozott pénzforgalmi szolgáltatás jóváhagyási útvonalába. Ennek a DORA szerinti információnyilvántartásban és a koncentrációskockázat-elemzésben a helye, nem pusztán egy beszállítói dossziéban.
 
 ## A közelítő egyezés maga a probléma
 
@@ -153,19 +153,19 @@ Két tervezési elköteleződés érdemben megváltoztatja a kimenetet.
 
 **A felülbírálás legyen tudatos és rögzített.** A fizető fél figyelmeztetés utáni döntése a legfontosabb bizonyíték, amit az interakció létrehoz. Ez dönti el, ki viseli a veszteséget. Kifejezett cselekvésnek kell lennie, a megjelenített pontos szöveggel együtt rögzítve, nem pedig a szokásos gomb megnyomásának hallgatólagos következményének.
 
-**Aztán mérje azt, ami valóban számít.** Nem a kiadott figyelmeztetések számát, hanem a felülbíráltak arányát — és azok közül azt, hányat vitattak később. A valós fizetéseken mért magas felülbírálási arány azt jelenti, hogy az egyeztetés túl szigorú. A felülbírálásokon belüli magas vitaarány azt jelenti, hogy a figyelmeztetést nem olvassák el.
+**Aztán mérje azt, ami valóban számít.** Nem a kiadott figyelmeztetések számát, hanem a felülbíráltak arányát: és azok közül azt, hányat vitattak később. A valós fizetéseken mért magas felülbírálási arány azt jelenti, hogy az egyeztetés túl szigorú. A felülbírálásokon belüli magas vitaarány azt jelenti, hogy a figyelmeztetést nem olvassák el.
 
 ## A kötegelt állományok törték meg a modellt, és a lemondás lett a kontroll
 
 A lakossági egyedi fizetések soha nem voltak a nehéz eset. A vállalati fizetési állományok igen.
 
-A vállalati ügyfél benyújt egy fizetési állományt — jellemzően egy `pain.001` üzenetet —, amely több száz vagy több ezer átutalást tartalmaz. Az ellenőrzés nem állományokon működik. Kedvezményezetteken működik. A banknak tehát szét kell bontania az állományt, soronként kérést kell indítania, és be kell gyűjtenie a válaszokat — mindegyiket ugyanazon öt másodperces plafon alatt —, mielőtt az állomány kiengedhető. A séma kötegelt kiszolgálásra vonatkozó pontosításai éppen azért léteznek, mert ez a rendelet szövegéből nem volt magától értetődő.
+A vállalati ügyfél benyújt egy fizetési állományt: jellemzően egy `pain.001` üzenetet, amely több száz vagy több ezer átutalást tartalmaz. Az ellenőrzés nem állományokon működik. Kedvezményezetteken működik. A banknak tehát szét kell bontania az állományt, soronként kérést kell indítania, és be kell gyűjtenie a válaszokat, mindegyiket ugyanazon öt másodperces plafon alatt, mielőtt az állomány kiengedhető. A séma kötegelt kiszolgálásra vonatkozó pontosításai éppen azért léteznek, mert ez a rendelet szövegéből nem volt magától értetődő.
 
 A rendelet számolt a nyomással. A nem fogyasztó pénzforgalmi szolgáltatást igénybe vevők lemondhatnak az ellenőrzési szolgáltatásról, amikor több fizetési megbízást csomagban nyújtanak be, és később vissza is kérhetik. Ez az egyetlen rendelkezés viszi ma a működési teher aránytalanul nagy részét, és megérdemli, hogy kontrollként kezeljék, ne kényelmi funkcióként.
 
 Két következmény adódik a vállalati banki csapatok számára.
 
-A lemondás olyan **kockázati döntés, amelyet egyszer hoznak meg, és több ezerszer örökölnek**. Az a treasurer, aki kötegelt benyújtásra lemond az ellenőrzésről, egy csalásmegelőzési kontrollt vett ki minden jövőbeli állomány minden egyes fizetéséből, amíg a döntést újra elő nem veszik. Olyan felülvizsgálati ritmust érdemel, mint egy meghatalmazás módosítása: nevesített felelőssel, lejárattal és időszakos újramegerősítéssel — nem pedig egy jelölőnégyzettel, amelyet az ügyfélbefogadáskor kipipálnak, és soha többé nem néznek meg.
+A lemondás olyan **kockázati döntés, amelyet egyszer hoznak meg, és több ezerszer örökölnek**. Az a treasurer, aki kötegelt benyújtásra lemond az ellenőrzésről, egy csalásmegelőzési kontrollt vett ki minden jövőbeli állomány minden egyes fizetéséből, amíg a döntést újra elő nem veszik. Olyan felülvizsgálati ritmust érdemel, mint egy meghatalmazás módosítása: nevesített felelőssel, lejárattal és időszakos újramegerősítéssel, nem pedig egy jelölőnégyzettel, amelyet az ügyfélbefogadáskor kipipálnak, és soha többé nem néznek meg.
 
 A **jobb válasz feljebb van a folyamatban**. Az állománybenyújtáskor végzett ellenőrzés rossz pont az életciklusban: a kedvezményezettet hetekkel korábban vették fel az ERP- vagy treasury-rendszerbe, és a kicserélt számlaszám ott fejti ki a hatását. Ha az ellenőrzés a kedvezményezett felvételekor és minden későbbi bankiadat-változáskor fut le, a kontroll a változás pillanatába kerül, a késleltetési nyomás teljesen lekerül a fizetési futásról, és jóval kevesebb ellenőrzés keletkezik, jóval nagyobb tétű döntés mellett. Azok a bankok, amelyek kedvezményezett-szintű ellenőrzést kínálnak állandó szolgáltatásként vállalati ügyfeleiknek, a valódi problémát oldják meg; amelyek csak benyújtáskor ellenőriznek, a határidőt teljesítik.
 
@@ -175,7 +175,7 @@ A séma válaszokat definiál. Következményeket nem. Ebben a résben fog ülni
 
 Nézzük a mára rutinszerű eseménysort. A bank közelítő egyezésre figyelmeztet. A fizető fél tovább lép. A pénz csalóhoz kerül. A bank pontosan teljesítette a kötelezettségét, és ezt bizonyítani is tudja. A fizető fél azt mondja, a figyelmeztetés kétértelmű volt, és nem közölték vele, mi is volt valójában a baj.
 
-Mindkét álláspont védhető, és épp ez a probléma. A rendelet előírja a szolgáltatást, és ahol egy PSP nem nyújtja, ott számol a keletkező veszteség következményeivel. Nem rendezi azt az esetet, amikor a szolgáltatás működött, a figyelmeztetés megjelent, és az ember rosszul döntött. A nemzeti végrehajtás, a pénzügyi békéltető testületek döntései és — idővel — a bírói gyakorlat fogja rendezni, tagállamonként egyenetlenül.
+Mindkét álláspont védhető, és épp ez a probléma. A rendelet előírja a szolgáltatást, és ahol egy PSP nem nyújtja, ott számol a keletkező veszteség következményeivel. Nem rendezi azt az esetet, amikor a szolgáltatás működött, a figyelmeztetés megjelent, és az ember rosszul döntött. A nemzeti végrehajtás, a pénzügyi békéltető testületek döntései és, idővel, a bírói gyakorlat fogja rendezni, tagállamonként egyenetlenül.
 
 Három dolog következik ebből azoknak az intézményeknek, amelyek inkább alakítanák ezt a kimenetet, mint elszenvednék.
 
@@ -191,12 +191,12 @@ A már élesben működő intézményeknél a munka most nem szállítás, hanem
 
 1. **Műszerezze fel a középső sávot.** A közelítő egyezések arányát, a felülbírálási arányt és a vitatott felülbírálások arányát havi idősorként jelentse, csatorna és ügyfél-szegmens szerinti bontásban. Ez a három szám mondja meg, működik-e a kontroll; az ellenőrzések darabszáma nem.
 2. **Kezelje az RVM-et kritikus harmadik félként.** A jóváhagyási útvonalon ül. Kilépési tervezés, helyettesíthetőségi elemzés és incidenskezelési integráció jár neki, ugyanolyan alapon, mint bármely más kritikus szolgáltatónak.
-3. **Tervezze meg tudatosan az időtúllépési ágat.** Döntse el és dokumentálja, hogy az „ellenőrzés nem lehetséges” kimenet blokkol, figyelmeztet vagy továbbenged — csatornánként és értékhatáronként. A hallgatásba való belecsúszás mulasztással hozott döntés.
+3. **Tervezze meg tudatosan az időtúllépési ágat.** Döntse el és dokumentálja, hogy az „ellenőrzés nem lehetséges” kimenet blokkol, figyelmeztet vagy továbbenged: csatornánként és értékhatáronként. A hallgatásba való belecsúszás mulasztással hozott döntés.
 4. **Vigye feljebb a vállalati ellenőrzést.** Kínálja állandó szolgáltatásként a kedvezményezett felvételekor és bankiadat-változáskor végzett ellenőrzést. Csökkenti a fizetési futás késleltetését, javítja a kontrollt, és valódi kereskedelmi ajánlat egy olyan szabályozásban, amely egyébként tiltja a díjszedést.
 5. **Erősítse meg újra minden kötegelt lemondás érvényét.** Tegyen rá lejáratot. Nevezzen meg felelőst. A megújítás legyen döntés, ne a döntés hiánya.
 6. **Készüljön az eurózónán kívüli szakaszra.** Az eurózónán kívüli szolgáltatók egy későbbi, 2027-be nyúló ütemterv szerint kerülnek hatály alá. Aki mindkét körben működik, egy képességet építsen, ne kettőt.
 
-A rendelet elvette a választást arról, hogy ellenőrizzünk-e. Ami marad, az teljes egészében a mennyire jól kérdése — és a csalást ténylegesen csökkentő bevezetés, illetve a pusztán az auditort kielégítő bevezetés közötti különbség három helyen látszik: a közelítő egyezés képernyőjén, a kötegelt lemondások nyilvántartásában és a felülbírálás mögötti bizonyítéknyomon.
+A rendelet elvette a választást arról, hogy ellenőrizzünk-e. Ami marad, az teljes egészében a mennyire jól kérdése: és a csalást ténylegesen csökkentő bevezetés, illetve a pusztán az auditort kielégítő bevezetés közötti különbség három helyen látszik: a közelítő egyezés képernyőjén, a kötegelt lemondások nyilvántartásában és a felülbírálás mögötti bizonyítéknyomon.
 
 ## Gyakran ismételt kérdések
 
@@ -204,7 +204,7 @@ A rendelet elvette a választást arról, hogy ellenőrizzünk-e. Ami marad, az 
 Nem. Bár a követelmény az azonnali fizetési rendeleten keresztül került be, az ellenőrzési kötelezettség általában a hatály alá tartozó átutalásokhoz tapad, beleértve a hagyományos SEPA-átutalásokat is, nem csak az SCT Inst-hez. A kizárólag azonnali fizetésekre szabott programok alábecsülték az integrációs felületet.
 
 **Kérhet-e a bank díjat a Verification of Payee szolgáltatásért?**  
-Az Article 5c cikk által előírt szolgáltatásért a fizető féltől nem — a rendelet díjmentességet ír elő. A kötelezettségen túlmutató, kapcsolódó szolgáltatások, például a kedvezményezettek ellenőrzése felvételkor vagy bankiadat-változáskor vállalati ügyfeleknél, kívül esnek ezen a korláton, és itt létezik jogszerűen kereskedelmi ajánlat.
+Az Article 5c cikk által előírt szolgáltatásért a fizető féltől nem: a rendelet díjmentességet ír elő. A kötelezettségen túlmutató, kapcsolódó szolgáltatások, például a kedvezményezettek ellenőrzése felvételkor vagy bankiadat-változáskor vállalati ügyfeleknél, kívül esnek ezen a korláton, és itt létezik jogszerűen kereskedelmi ajánlat.
 
 **Mi történik, ha a válaszoló intézmény nem válaszol időben?**  
 A séma legfeljebb öt másodpercet ír elő arra, hogy a kérő PSP választ kapjon. Az időtúllépés „az ellenőrzés nem lehetséges” kimenetet eredményez, ami definiált eredmény, amelyről a fizető felet tájékoztatni kell, nem pedig elnyomandó belső hiba. Minden intézménynek csatornánként el kell döntenie, hogy ez a kimenet blokkol, figyelmeztet vagy továbbenged.
@@ -221,6 +221,6 @@ Nem automatikusan és nem egységesen. A rendelet előírja a szolgáltatást; n
 * Európai Központi Bank, 2026\. *Instant Payments Regulation*. Frankfurt am Main: Európai Központi Bank. Elérhető: [Európai Központi Bank, 2026\.](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html "Európai Központi Bank, 2026.").  
 * Európai Bizottság, 2025\. *Az azonnali fizetési rendelet követelményeinek pontosítása*. Brüsszel: Pénzügyi Stabilitás, Pénzügyi Szolgáltatások és Tőkepiaci Unió Főigazgatósága. Elérhető: [Európai Bizottság, 2025\.](https://finance.ec.europa.eu/publications/clarification-requirements-instant-payments-regulation_en "Európai Bizottság, 2025.").  
 * European Payments Council, 2025\. *Verification of Payee séma*. Brüsszel: EPC. Elérhető: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee "European Payments Council, 2025.").  
-* European Payments Council, 2025\. *Verification of Payee séma szabálykönyve — gyakran ismételt kérdések*. Brüsszel: EPC. Elérhető: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
+* European Payments Council, 2025\. *Verification of Payee séma szabálykönyve: gyakran ismételt kérdések*. Brüsszel: EPC. Elérhető: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Pontosítások a VOP-szolgáltatások kötegelt állományokra történő nyújtásáról*. Brüsszel: EPC. Elérhető: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/faq/verification-payee-scheme/rulebook/clarifications-about-provision-vop-services-bulk-files "European Payments Council, 2025.").  
 * European Payments Council, 2025\. *Routing and/or Verification Mechanisms a Verification of Payee sémához*. Brüsszel: EPC. Elérhető: [European Payments Council, 2025\.](https://www.europeanpaymentscouncil.eu/what-we-do/other-schemes/verification-payee/routing-andor-verification-mechanisms-verification "European Payments Council, 2025.").

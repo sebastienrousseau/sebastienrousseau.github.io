@@ -1,5 +1,5 @@
 {
-  "_comment": "Yorùbá (yo) home-page chrome patches — DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
+  "_comment": "Yorùbá (yo) home-page chrome patches: DRAFT pending native review. Pairs of [regex, replacement] applied to the EN homepage shell.",
   "patches": [
     [
       ">Authored &amp; maintained<",
@@ -138,7 +138,7 @@
       ">Ìwádìí àti àwọn àkọsílẹ̀ tuntun lórí kírípító tí ó lè dènà kuántọ́mù, ìṣílọ sí ISO 20022 àti ọjọ́ iwájú ìsanwó ńlá.<"
     ],
     [
-      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround — a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
+      "<p class=newsroom-excerpt>Stablecoins cannot pay yield under the GENIUS Act\\. BlackRock's BRSRV and BSTBL filings show the workaround: a tokenised money-market fund running alongside a regulated stablecoin to deliver yield through an adjacent, compliant rail\\.</p>",
       "<p class=newsroom-excerpt>Stablecoin kò lè san èrè lábẹ́ GENIUS Act. Àwọn ìwé BRSRV àti BSTBL tí BlackRock fi sílẹ̀ fi ọ̀nà àbáyọ hàn: owó-ìdókòwò ọjà owó tí a sọ di token tí ń ṣiṣẹ́ lẹ́gbẹ̀ẹ́ stablecoin tí a ń ṣàkóso, láti mú èrè wá nípasẹ̀ ọ̀nà mìíràn tí ó bófin mu.</p>"
     ],
     [

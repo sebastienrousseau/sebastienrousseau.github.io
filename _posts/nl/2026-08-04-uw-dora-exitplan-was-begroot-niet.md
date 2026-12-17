@@ -85,7 +85,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Uw DORA-exitplan was begroot, niet gepland. De prijs verdwijnt in januari.
 
-**Over vijf maanden wordt de factuur die cloudexit ondenkbaar maakte bij wet op nul gezet, en daarmee verdwijnt het meest duurzame excuus in het beheer van derdenrisico.** DORA vereist exitstrategieën voor ICT-diensten die kritieke of belangrijke functies ondersteunen sinds de verordening van toepassing werd. De meeste banken schreven ze. Veel minder begrootten ze, en nog minder oefenden ze, want het eerlijke antwoord op "wat zou het kosten om te vertrekken?" bevatte een egress-rekening die niemand voor een kostencommissie wilde leggen. Vanaf **12 januari 2027** schaft de EU-dataverordening overstapkosten volledig af, data-egress inbegrepen. Dat maakt migratie niet gemakkelijk. Het verwijdert het ene obstakel dat onoverkomelijk genoemd kon worden zonder dat iemand hoefde te toetsen of het dat was — en zodra de commerciële barrière weg is, blijft er een technische vraag over waarop een toezichthouder antwoord mag verlangen.
+**Over vijf maanden wordt de factuur die cloudexit ondenkbaar maakte bij wet op nul gezet, en daarmee verdwijnt het meest duurzame excuus in het beheer van derdenrisico.** DORA vereist exitstrategieën voor ICT-diensten die kritieke of belangrijke functies ondersteunen sinds de verordening van toepassing werd. De meeste banken schreven ze. Veel minder begrootten ze, en nog minder oefenden ze, want het eerlijke antwoord op "wat zou het kosten om te vertrekken?" bevatte een egress-rekening die niemand voor een kostencommissie wilde leggen. Vanaf **12 januari 2027** schaft de EU-dataverordening overstapkosten volledig af, data-egress inbegrepen. Dat maakt migratie niet gemakkelijk. Het verwijdert het ene obstakel dat onoverkomelijk genoemd kon worden zonder dat iemand hoefde te toetsen of het dat was: en zodra de commerciële barrière weg is, blijft er een technische vraag over waarop een toezichthouder antwoord mag verlangen.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -96,7 +96,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Gratis is niet hetzelfde als eenvoudig.</strong> De verordening verwijdert de kosten, niet de herarchitectuur. Afhankelijkheden van managed services worden niet portabel omdat de overdracht gratis werd.</li>
   <li><strong>"Voldoende getest" is de formulering die bijt.</strong> DORA vroeg om geteste exitplannen, niet om geschreven, en het commerciële excuus voor dat gat wordt op een bekende datum ingetrokken.</li>
   <li><strong>De contracten zijn het werk op korte termijn.</strong> Bepalingen rond een tariefregime dat ophoudt te bestaan moeten vóór de verlengingscyclus worden herschreven, niet erna.</li>
-  <li><strong>De ongemakkelijke vraag is concentratie.</strong> Als exit nu goedkoop is en nog steeds niet geloofwaardig, ligt de reden in de architectuur — en dat is precies waar toezichthouders naar vragen.</li>
+  <li><strong>De ongemakkelijke vraag is concentratie.</strong> Als exit nu goedkoop is en nog steeds niet geloofwaardig, ligt de reden in de architectuur: en dat is precies waar toezichthouders naar vragen.</li>
 </ul>
 <p class="post-lead-related"><strong>Verwante lectuur:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA hield NIS2 van u weg. De CRA houdt het niet tegen.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">Het red team werd een onder toezicht staande toeleveringsketen: wat DORA's TLPT-regime werkelijk eist</a>.</p>
 </aside>
@@ -107,17 +107,17 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **Een datum, geen richting.** Overstapkosten eindigen op 12 januari 2027. Het wettelijke recht om over te stappen, en op technische bijstand daarbij, geldt sinds 12 september 2025.
 > - **Het excuus wordt ingetrokken, niet de moeilijkheid.** Egress-tarieven waren nooit de enige reden waarom exitplannen theoretisch bleven. Het was de reden die niemand dwong een architectuurprobleem toe te geven.
 > - **DORA vroeg al om meer dan een document.** Artikel 28, lid 8, vereist exitstrategieën die alomvattend, gedocumenteerd, voldoende getest en periodiek herzien zijn.
-> - **De toezichtvraag verandert van vorm.** Niet langer "heeft u een exitplan?" maar "u vertelde ons dat kosten de beperking waren — die zijn weg, laat de oefening zien."
+> - **De toezichtvraag verandert van vorm.** Niet langer "heeft u een exitplan?" maar "u vertelde ons dat kosten de beperking waren: die zijn weg, laat de oefening zien."
 
 ## Wat er op 12 januari 2027 werkelijk verandert
 
 De EU-dataverordening is Verordening (EU) 2023/2854. Haar overstapbepalingen zijn gefaseerd gekomen, en het loont die fasering precies te benoemen omdat de eindtoestand ongewoon onomwonden is.
 
-Sinds **12 september 2025** hebben klanten van betrokken gegevensverwerkingsdiensten een wettelijk recht om van aanbieder te wisselen, en aanbieders zijn technische medewerking verschuldigd zodat overdracht werkt — niet louter het in beginsel toestaan ervan.
+Sinds **12 september 2025** hebben klanten van betrokken gegevensverwerkingsdiensten een wettelijk recht om van aanbieder te wisselen, en aanbieders zijn technische medewerking verschuldigd zodat overdracht werkt: niet louter het in beginsel toestaan ervan.
 
 Sinds de inwerkingtreding heeft een overgangsregeling begrensd wat aanbieders in rekening mogen brengen. In dat venster mochten overstap- en egress-kosten de daadwerkelijk door de aanbieder gemaakte kosten die rechtstreeks samenhangen met de betrokken overstap niet overschrijden. Geen marge, geen strategische bepricing.
 
-Vanaf **12 januari 2027** zijn overstapkosten op grond van de bepaling over geleidelijke afschaffing in artikel 29 volledig verboden. Dat omvat kosten voor data-egress — de bepricing per gigabyte die het meeste werk deed om het doorrekenen van een exit prohibitief te laten lijken.
+Vanaf **12 januari 2027** zijn overstapkosten op grond van de bepaling over geleidelijke afschaffing in artikel 29 volledig verboden. Dat omvat kosten voor data-egress: de bepricing per gigabyte die het meeste werk deed om het doorrekenen van een exit prohibitief te laten lijken.
 
 Daaruit volgen onmiddellijk drie gevolgen, en slechts één gaat over geld.
 
@@ -141,11 +141,11 @@ Daaronder deden drie hardere beperkingen het echte werk, en geen ervan wordt doo
 
 | Obstakel voor exit | Weggenomen op 12 januari 2027? |
 |---|---|
-| Egress- en overstapkosten | **Ja** — volledig verboden |
-| Contractbepalingen rond die kosten | Nee — die moeten heronderhandeld worden |
-| Koppeling aan managed services | Nee — herarchitectuur, geen overdracht |
+| Egress- en overstapkosten | **Ja**: volledig verboden |
+| Contractbepalingen rond die kosten | Nee: die moeten heronderhandeld worden |
+| Koppeling aan managed services | Nee: herarchitectuur, geen overdracht |
 | Datazwaartekracht in het analytische landschap | Nee |
-| Ontbreken van een geoefende omschakeling | Nee — dat is het werk |
+| Ontbreken van een geoefende omschakeling | Nee: dat is het werk |
 
 De rechterkolom is het punt. Eén regel verandert, en het is de regel die voor alle andere in de plaats stond.
 
@@ -153,7 +153,7 @@ De rechterkolom is het punt. Eén regel verandert, en het is de regel die voor a
 
 De hier blootgelegde verplichting is niet nieuw, en zij is veeleisender dan zij doorgaans wordt behandeld.
 
-Artikel 28, lid 8, verplicht financiële entiteiten exitstrategieën op te stellen voor ICT-diensten die kritieke of belangrijke functies ondersteunen. Die strategieën moeten rekening houden met falen van de aanbieder, verslechtering van de dienstkwaliteit, bedrijfsverstoring door ontoereikende dienstverlening en materiële risico's voor de continue inzet van de dienst. De plannen moeten alomvattend en gedocumenteerd zijn en — de zinsnede die telt — **voldoende getest en periodiek herzien**.
+Artikel 28, lid 8, verplicht financiële entiteiten exitstrategieën op te stellen voor ICT-diensten die kritieke of belangrijke functies ondersteunen. Die strategieën moeten rekening houden met falen van de aanbieder, verslechtering van de dienstkwaliteit, bedrijfsverstoring door ontoereikende dienstverlening en materiële risico's voor de continue inzet van de dienst. De plannen moeten alomvattend en gedocumenteerd zijn en, de zinsnede die telt, **voldoende getest en periodiek herzien**.
 
 "Voldoende getest" was altijd de harde bepaling. Een document dat een migratie beschrijft is geen bewijs dat de migratie binnen een aanvaardbaar venster mogelijk is. De toezichtverwachting richt zich op het vermogen, niet op het artefact.
 
@@ -182,7 +182,7 @@ Dat levert een afgebakend stuk werk op met een natuurlijke deadline: de betrokke
 
 Er is een ongemakkelijke mogelijkheid die benoemd moet worden, want de januaridatum dwingt haar naar buiten.
 
-Als overstappen gratis is en exit nog steeds niet geloofwaardig, dan waren kosten nooit de bindende beperking. De bindende beperking was concentratie — een kritieke functie op een aanbieder die zij praktisch niet kan verlaten, precies de toestand die het derdenregime van DORA moet blootleggen, en de reden dat kritieke ICT-derdedienstverleners worden aangewezen en onder toezicht gesteld.
+Als overstappen gratis is en exit nog steeds niet geloofwaardig, dan waren kosten nooit de bindende beperking. De bindende beperking was concentratie: een kritieke functie op een aanbieder die zij praktisch niet kan verlaten, precies de toestand die het derdenregime van DORA moet blootleggen, en de reden dat kritieke ICT-derdedienstverleners worden aangewezen en onder toezicht gesteld.
 
 Dit is geen pleidooi om workloads terug te halen. Cloud blijft het juiste antwoord voor het meeste dat banken draaien, en een slecht uitgevoerde exit is erger dan een goed beheerde afhankelijkheid. Het is een pleidooi om te weten in welke van beide situaties u zit, en dat te kunnen aantonen. De instelling die kan zeggen "we hebben een gedeeltelijke exit van deze dienst getest, het duurde elf weken, dit ging stuk" voert een wezenlijk ander toezichtgesprek dan die welke een document van veertig pagina's en een schatting produceert.
 
@@ -192,13 +192,13 @@ De verordening heeft het excuus weggenomen. Het probleem heeft zij niet weggenom
 
 Vijf stappen, en de eerste is geen contractreview.
 
-1. **Kies één kritieke of belangrijke functie en begroot de exit eerlijk — nu, tegen de oude prijzen.** U wilt het getal zolang egress nog een prijs heeft, want het vertelt u hoeveel van uw terughoudendheid ooit financieel was. Vaak luidt het antwoord: minder dan iedereen aannam.
+1. **Kies één kritieke of belangrijke functie en begroot de exit eerlijk: nu, tegen de oude prijzen.** U wilt het getal zolang egress nog een prijs heeft, want het vertelt u hoeveel van uw terughoudendheid ooit financieel was. Vaak luidt het antwoord: minder dan iedereen aannam.
 2. **Oefen een gedeeltelijke exit.** Niet het hele landschap. Eén dienst, één afhankelijkheid, één herstel bij een tweede aanbieder of op eigen infrastructuur, met de klok lopend. De uitkomst is een doorlooptijd en een gebrekenlijst, en dat is wat "voldoende getest" vraagt.
 3. **Inventariseer de bepalingen die in januari sterven.** Overstapkosten, egress-tarieven, daarop afgestemde bijstandsverplichtingen. Verwerk correcties in de verlengingscyclus in plaats van onafdwingbare bepalingen uit traagheid van kracht te laten.
 4. **Scheid overdracht van herschrijven, per workload.** Twee kolommen. Wat zou kunnen verhuizen bij gratis egress, en wat herbouwd zou moeten worden. De tweede kolom is uw werkelijke exithorizon, en het getal dat de raad nooit heeft gekregen.
 5. **Wijs het vermogen tussen tests door een eigenaar toe.** Exitgereedheid is een eigenschap van de huidige architectuur, geen document met een herzieningsdatum. Zonder benoemde eigenaar verslechtert zij stilletjes met elke sprint die een managed afhankelijkheid toevoegt.
 
-Regulatoire verlichting komt meestal als iets dat wordt weggenomen. Deze neemt een getal weg dat voor een argument in de plaats stond. De instellingen die er in 2027 het slechtst voorstaan zijn niet die welke nog bij één aanbieder zitten — de meeste zullen dat zijn. Het zijn die welke twee jaar lang toezichthouders vertelden dat kosten het obstakel waren, en in januari niets te zeggen hebben wanneer dat niet meer zo is.
+Regulatoire verlichting komt meestal als iets dat wordt weggenomen. Deze neemt een getal weg dat voor een argument in de plaats stond. De instellingen die er in 2027 het slechtst voorstaan zijn niet die welke nog bij één aanbieder zitten: de meeste zullen dat zijn. Het zijn die welke twee jaar lang toezichthouders vertelden dat kosten het obstakel waren, en in januari niets te zeggen hebben wanneer dat niet meer zo is.
 
 ## Veelgestelde vragen
 

@@ -1,14 +1,14 @@
 // SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
-// PQC key-size estimator — vanilla ES module, no framework, no network.
+// PQC key-size estimator: vanilla ES module, no framework, no network.
 // Sources:
-//   FIPS 203 §4         — ML-KEM parameter sets
-//   FIPS 204 §4         — ML-DSA parameter sets
-//   NIST SP 800-57 Pt 1 — classical equivalent strengths
-//   RFC 8446 §4.2.8     — TLS 1.3 key-share record framing
+//   FIPS 203 §4: ML-KEM parameter sets
+//   FIPS 204 §4: ML-DSA parameter sets
+//   NIST SP 800-57 Pt 1: classical equivalent strengths
+//   RFC 8446 §4.2.8: TLS 1.3 key-share record framing
 //
-// Computation is a static lookup table — no math at runtime — because the
+// Computation is a static lookup table, no math at runtime, because the
 // FIPS parameter sets are fixed integers, not derived. Keeping them as a
 // declarative table is easier to audit against the spec than a calculator.
 
@@ -18,7 +18,7 @@ const CLASSICAL = {
   kem: [
     { id: "rsa-2048",   label: "RSA-2048 (PKCS#1)",         pk: 256,  cat: 1, note: "Below NIST Cat 1 by 2030; deprecated for new key agreement." },
     { id: "rsa-3072",   label: "RSA-3072 (PKCS#1)",         pk: 384,  cat: 1, note: "NIST Cat 1 equivalent." },
-    { id: "rsa-4096",   label: "RSA-4096 (PKCS#1)",         pk: 512,  cat: 2, note: "Between Cat 1 and Cat 3 — round up to Cat 3 for headroom." },
+    { id: "rsa-4096",   label: "RSA-4096 (PKCS#1)",         pk: 512,  cat: 2, note: "Between Cat 1 and Cat 3, round up to Cat 3 for headroom." },
     { id: "ecdh-p256",  label: "ECDH P-256 (secp256r1)",    pk: 65,   cat: 1, note: "NIST Cat 1. The TLS 1.3 default for most stacks today." },
     { id: "ecdh-p384",  label: "ECDH P-384 (secp384r1)",    pk: 97,   cat: 3, note: "NIST Cat 3. Common in TLS 1.3 high-assurance profiles." },
     { id: "ecdh-p521",  label: "ECDH P-521 (secp521r1)",    pk: 133,  cat: 5, note: "NIST Cat 5. Rare outside compliance contexts." },
@@ -77,7 +77,7 @@ function fmt(n) {
 }
 
 function pctDelta(pqc, classical) {
-  if (classical === 0) return "—";
+  if (classical === 0) return "-";
   const d = ((pqc - classical) / classical) * 100;
   const sign = d >= 0 ? "+" : "";
   return `${sign}${d.toFixed(0)}% vs classical`;
@@ -90,7 +90,7 @@ function calloutFor(use, pqc, classical) {
   if (pqcWire > TLS_HANDSHAKE_BUDGET / 2) {
     return {
       warn: true,
-      text: `Heads-up: combined PQC bytes (${fmt(pqcWire)}) exceed half the TLS record budget (${fmt(TLS_HANDSHAKE_BUDGET)}). ClientHello fragmentation across IP packets becomes likely — test for middlebox interop before deployment.`,
+      text: `Heads-up: combined PQC bytes (${fmt(pqcWire)}) exceed half the TLS record budget (${fmt(TLS_HANDSHAKE_BUDGET)}). ClientHello fragmentation across IP packets becomes likely: test for middlebox interop before deployment.`,
     };
   }
   if (pqcWire > classicalWire * 8) {
@@ -128,7 +128,7 @@ function render() {
     secretCell.textContent = fmt(pqc.ct);
   } else {
     row.querySelector("th").textContent = "Signature";
-    secretCell.textContent = `${fmt(pqc.sig)} — ${pctDelta(pqc.sig, classical.sig)}`;
+    secretCell.textContent = `${fmt(pqc.sig)}: ${pctDelta(pqc.sig, classical.sig)}`;
   }
 
   $("r-classical").textContent =

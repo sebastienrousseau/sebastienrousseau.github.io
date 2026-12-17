@@ -6,11 +6,11 @@
 
 `wcag-compliance.json` classifies each criterion as automated / runtime /
 manual / not-applicable. That classification describes **ssg's static
-analyser**, not this site's conformance — and treating it as a conformance
+analyser**, not this site's conformance: and treating it as a conformance
 score is a category error:
 
 * `runtime` criteria (1.4.3 contrast, 1.4.10 reflow, 1.4.11, 1.4.12, 2.4.11,
-  4.1.3) *are* verified here, by the Pa11y sweep — a real browser with
+  4.1.3) *are* verified here, by the Pa11y sweep: a real browser with
   axe-core, across 3,697 pages, in light **and** forced-dark rendering,
   currently at 0 issues. A static analyser cannot compute contrast; a browser
   can, and we run one.
@@ -105,7 +105,7 @@ def check_3_2_6_consistent_help(pages: list[Path], slugs: dict[str, str]) -> lis
 def main() -> int:
     pages = _pages()
     if not pages:
-        print("wcag-manual: no built pages — run ./build.sh first", file=sys.stderr)
+        print("wcag-manual: no built pages, run ./build.sh first", file=sys.stderr)
         return 1
 
     problems: list[str] = []
@@ -115,11 +115,11 @@ def main() -> int:
         problems.append(
             f"2.5.7 Dragging Movements: {len(drag)} file(s) introduce a drag "
             f"interaction, so the criterion now applies and needs a "
-            f"single-pointer alternative — e.g. {drag[0]}"
+            f"single-pointer alternative: e.g. {drag[0]}"
         )
     else:
         print(
-            f"  2.5.7 Dragging Movements   not applicable — 0 drag interactions in {len(pages)} pages + shipped JS"
+            f"  2.5.7 Dragging Movements   not applicable: 0 drag interactions in {len(pages)} pages + shipped JS"
         )
 
     slugs = _contact_slugs()
@@ -127,11 +127,11 @@ def main() -> int:
     if missing:
         problems.append(
             f"3.2.6 Consistent Help: {len(missing)} of {min(len(pages), SAMPLE)} "
-            f"sampled pages carry no help link — e.g. {missing[0]}"
+            f"sampled pages carry no help link: e.g. {missing[0]}"
         )
     else:
         print(
-            f"  3.2.6 Consistent Help      pass — footer help link on {min(len(pages), SAMPLE)}/{min(len(pages), SAMPLE)} sampled pages across {len(slugs)} locales"
+            f"  3.2.6 Consistent Help      pass: footer help link on {min(len(pages), SAMPLE)}/{min(len(pages), SAMPLE)} sampled pages across {len(slugs)} locales"
         )
 
     if problems:

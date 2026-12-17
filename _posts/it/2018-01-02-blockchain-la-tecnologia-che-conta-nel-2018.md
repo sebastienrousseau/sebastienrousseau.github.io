@@ -18,10 +18,10 @@ keywords: "blockchain, libro mastro distribuito, consenso, smart contract, Bitco
 >
 > **Punti chiave**
 >
-> - **Libro mastro distribuito** — i record sono replicati su migliaia di nodi, eliminando il single point of failure.
-> - **Consenso** — algoritmi come Proof-of-Work e Proof-of-Stake permettono alla rete di concordare sullo stato senza autorità centrale.
-> - **Smart contract** — codice eseguibile sulla catena che automatizza accordi e regole di business.
-> - **Applicazioni finanziarie** — pagamenti transfrontalieri, regolamento titoli, tokenizzazione e infrastruttura per la finanza decentralizzata.
+> - **Libro mastro distribuito**: i record sono replicati su migliaia di nodi, eliminando il single point of failure.
+> - **Consenso**: algoritmi come Proof-of-Work e Proof-of-Stake permettono alla rete di concordare sullo stato senza autorità centrale.
+> - **Smart contract**: codice eseguibile sulla catena che automatizza accordi e regole di business.
+> - **Applicazioni finanziarie**: pagamenti transfrontalieri, regolamento titoli, tokenizzazione e infrastruttura per la finanza decentralizzata.
 
 ---
 
@@ -81,7 +81,7 @@ La versatilidad della blockchain ha generato applicazioni innovadoras in tutti i
 
 ### Obstáculos persistentes per la adopción masiva
 
-Sebbene transformadora, la blockchain presenta limitaciones —regulación, interoperabilidad, complejidad e escalabilidad— che frenan la adopción masiva.
+Sebbene transformadora, la blockchain presenta limitaciones (regulación, interoperabilidad, complejidad e escalabilidad) che frenan la adopción masiva.
 
 La falta di claridad normativa tra jurisdicciones inhibe la inversión institucional. Resolver i sfide relacionados con la privacy e la gestión di dati è crucial. La sicurezza della rete e il consumo energético anche richiedono atención man mano che la blockchain escala.
 
@@ -95,7 +95,7 @@ La blockchain parece dispuesta a continuar il suo crecimiento exponencial man ma
 
 Se espera che la tecnologia se extienda attraverso i settori economici, con un fuerte crecimiento proyectado specialmente in finanzas, catene logísticas e sanidad. Ma una innovación responsable è esencial.
 
-Con vientos favorables —políticas di apoyo, soluzioni di interoperabilidad e diseño centrado in il utente— che superen le limitaciones actuales, la blockchain potrebbe recablear profundamente la manera in che la sociedad registra, transfiere e distribuye il valore.
+Con vientos favorables (políticas di apoyo, soluzioni di interoperabilidad e diseño centrado in il utente) che superen le limitaciones actuales, la blockchain potrebbe recablear profundamente la manera in che la sociedad registra, transfiere e distribuye il valore.
 
 ## Conclusione
 

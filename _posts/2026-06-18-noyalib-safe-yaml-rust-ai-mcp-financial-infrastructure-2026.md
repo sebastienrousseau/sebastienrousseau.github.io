@@ -4,7 +4,7 @@ topic_clusters: "rust-open-source, cybersecurity-secure-engineering"
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Architectural geometry under dramatic light — symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration"
+banner_alt: "Architectural geometry under dramatic light: symbolising NoyaLib's role as the load-bearing safe Rust YAML parser beneath CI, Kubernetes, MCP, and financial-services configuration"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -40,7 +40,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Safer Rust YAML Parser for AI, MCP & Finance"
 short_name: "sebastienrousseau"
-subtitle: "A safer Rust YAML stack — NoyaLib — turns YAML 1.2 from convenience markup into a cryptographically secure, spec-compliant configuration control plane for AI agents, MCP, Kubernetes, and financial-services infrastructure."
+subtitle: "A safer Rust YAML stack, NoyaLib, turns YAML 1.2 from convenience markup into a cryptographically secure, spec-compliant configuration control plane for AI agents, MCP, Kubernetes, and financial-services infrastructure."
 tags: "safer Rust YAML parser, NoyaLib, YAML 1.2, zero-unsafe Rust, JSON-Schema, MCP, WebAssembly, Kubernetes, DORA, BCBS 239, Basel III, financial infrastructure, supply chain security"
 theme-color: "0, 83, 191"
 title: "Why YAML Needs a Safer Rust Stack for AI, MCP, and Financial Infrastructure in 2026"
@@ -88,7 +88,7 @@ twitter_site: "@wwdseb"
 twitter_title: "Safer Rust YAML Parser for AI, MCP & Finance"
 twitter_url: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026"
 
-excerpt: "NoyaLib is a safer Rust YAML stack — zero unsafe blocks, 406/406 YAML 1.2 spec compliance, lossless Concrete Syntax Tree, JSON-Schema (Draft 2020-12) validation, and MCP/WASM bindings — engineered for AI agents, Kubernetes, CI/CD, and the configuration control plane behind financial infrastructure."
+excerpt: "NoyaLib is a safer Rust YAML stack: zero unsafe blocks, 406/406 YAML 1.2 spec compliance, lossless Concrete Syntax Tree, JSON-Schema (Draft 2020-12) validation, and MCP/WASM bindings: engineered for AI agents, Kubernetes, CI/CD, and the configuration control plane behind financial infrastructure."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -128,20 +128,20 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-A safer Rust YAML stack matters because YAML now carries CI/CD pipelines, Kubernetes manifests, [Open Policy Agent](https://www.openpolicyagent.org/) rules, and Model Context Protocol (MCP) tool registries — and a single ambiguous parse can break a clearing system, misconfigure a security group, or hand a local AI agent the wrong permissions. [NoyaLib](https://github.com/sebastienrousseau/noyalib) is a pure-Rust, zero-unsafe [YAML 1.2](https://yaml.org/spec/1.2.2/) parsing and validation ecosystem engineered to make that infrastructure safe by default.
+A safer Rust YAML stack matters because YAML now carries CI/CD pipelines, Kubernetes manifests, [Open Policy Agent](https://www.openpolicyagent.org/) rules, and Model Context Protocol (MCP) tool registries: and a single ambiguous parse can break a clearing system, misconfigure a security group, or hand a local AI agent the wrong permissions. [NoyaLib](https://github.com/sebastienrousseau/noyalib) is a pure-Rust, zero-unsafe [YAML 1.2](https://yaml.org/spec/1.2.2/) parsing and validation ecosystem engineered to make that infrastructure safe by default.
 
 ## Quick answer
 
-**What is NoyaLib in one sentence?** NoyaLib is an open-source, pure-Rust YAML 1.2 parser and validation ecosystem with zero `unsafe` code, 100 % spec compliance across the official 406-test YAML suite, a lossless Concrete Syntax Tree, and real-time [JSON Schema](https://json-schema.org/) validation — engineered to make AI-agent, MCP, Kubernetes, and financial-infrastructure configuration safe by default.
+**What is NoyaLib in one sentence?** NoyaLib is an open-source, pure-Rust YAML 1.2 parser and validation ecosystem with zero `unsafe` code, 100 % spec compliance across the official 406-test YAML suite, a lossless Concrete Syntax Tree, and real-time [JSON Schema](https://json-schema.org/) validation: engineered to make AI-agent, MCP, Kubernetes, and financial-infrastructure configuration safe by default.
 
 ## Executive summary
 
-YAML looks humble until an ambiguous parse or schema violation breaks a multi-billion-dollar production clearing system. In 2026, YAML is the de-facto standard for [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions) pipelines, [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/) manifests, [Open Policy Agent](https://www.openpolicyagent.org/) rules, and Model Context Protocol (MCP) tool registries. Opaque legacy parsers — with memory vulnerabilities and destructive parsing — are an unacceptable security risk. NoyaLib is a pure-Rust, zero-unsafe YAML 1.2 ecosystem: 100 % spec compliance across all 406 official suite tests, a lossless Concrete Syntax Tree (CST) that preserves comments and spacing, and built-in JSON-Schema validation. The result is YAML re-cast as an auditable, secure, and agent-accessible configuration control plane.
+YAML looks humble until an ambiguous parse or schema violation breaks a multi-billion-dollar production clearing system. In 2026, YAML is the de-facto standard for [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions) pipelines, [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/) manifests, [Open Policy Agent](https://www.openpolicyagent.org/) rules, and Model Context Protocol (MCP) tool registries. Opaque legacy parsers, with memory vulnerabilities and destructive parsing, are an unacceptable security risk. NoyaLib is a pure-Rust, zero-unsafe YAML 1.2 ecosystem: 100 % spec compliance across all 406 official suite tests, a lossless Concrete Syntax Tree (CST) that preserves comments and spacing, and built-in JSON-Schema validation. The result is YAML re-cast as an auditable, secure, and agent-accessible configuration control plane.
 
 ## Key takeaways
 
 - **Configuration is production code.** A single malformed YAML file can misconfigure cloud-native security groups or AI-agent permissions. NoyaLib treats YAML as critical infrastructure.
-- **Zero-unsafe design.** Built entirely in safe Rust with zero `unsafe` blocks, NoyaLib eliminates memory-safety vulnerabilities — buffer overflows, remote code execution — in core parsing layers.
+- **Zero-unsafe design.** Built entirely in safe Rust with zero `unsafe` blocks, NoyaLib eliminates memory-safety vulnerabilities (buffer overflows, remote code execution) in core parsing layers.
 - **Absolute 406/406 spec compliance.** Mathematically validates configuration structures, eliminating parsing discrepancies and structural drifts between staging and production environments.
 - **Lossless Concrete Syntax Tree.** Unlike legacy parsers that discard comments and formatting, NoyaLib preserves spacing and annotations, enabling secure, round-trip automated refactoring by AI agents.
 - **Board-level fiduciary value.** Links configuration integrity with [DORA Article 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) and [Basel III](https://www.bis.org/bcbs/publ/d424.htm) operational-risk capital metrics, directly shielding senior management from personal liability.
@@ -154,12 +154,12 @@ In June 2026, enterprise IT infrastructures are highly distributed and increasin
 
 YAML has quietly become the load-bearing configuration language for the entire software-engineering stack. It carries the continuous-integration (CI) workflows that compile production artefacts, the [Kubernetes](https://kubernetes.io/docs/concepts/overview/) manifests that orchestrate global cloud-native clusters, and the [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server schemas that grant local AI agents permission to execute local operations.
 
-Legacy YAML parsers — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — carry two structural risks:
+Legacy YAML parsers: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): carry two structural risks:
 
-1. **Type-coercion vulnerabilities (the "Norway problem").** Legacy parsers frequently coerce unquoted strings (the country code `NO` to a boolean `false`, `yes`/`no` likewise) — see the [YAML 1.1 vs 1.2 boolean tag](https://yaml.org/type/bool.html) — causing critical system failures or silent security misconfigurations.
+1. **Type-coercion vulnerabilities (the "Norway problem").** Legacy parsers frequently coerce unquoted strings (the country code `NO` to a boolean `false`, `yes`/`no` likewise): see the [YAML 1.1 vs 1.2 boolean tag](https://yaml.org/type/bool.html): causing critical system failures or silent security misconfigurations.
 2. **Memory-safety exploits.** Opaque parsers written in C/C++ suffer from memory-leak and buffer-overflow exploits, which can lead to remote code execution (RCE) on core build servers.
 
-[NoyaLib](https://github.com/sebastienrousseau/noyalib) resolves these challenges. It is a pure-Rust, zero-unsafe YAML 1.2 parsing and validation ecosystem. By achieving absolute 406/406 spec compliance and enforcing strict JSON-Schema validation directly during parse, NoyaLib delivers a high **Return on Resilience (RoR)** — preventing configuration-induced downtime and securing financial-grade software supply chains.
+[NoyaLib](https://github.com/sebastienrousseau/noyalib) resolves these challenges. It is a pure-Rust, zero-unsafe YAML 1.2 parsing and validation ecosystem. By achieving absolute 406/406 spec compliance and enforcing strict JSON-Schema validation directly during parse, NoyaLib delivers a high **Return on Resilience (RoR)**: preventing configuration-induced downtime and securing financial-grade software supply chains.
 
 ## 02. The NoyaLib 2026 Architecture Lens
 
@@ -191,12 +191,12 @@ To maintain absolute security across the development and operations estate, Chie
 
 ## 04. The Fallacy of Opaque Configuration Parsing
 
-A major vulnerability in cloud-native operations is *opaque parsing* — using parsers that discard structural metadata (comments, whitespace, document ordering) or silently coerce types during compilation. The behaviour introduces two severe security risks:
+A major vulnerability in cloud-native operations is *opaque parsing*: using parsers that discard structural metadata (comments, whitespace, document ordering) or silently coerce types during compilation. The behaviour introduces two severe security risks:
 
 1. **Destructive refactoring.** When an AI coding assistant or automated refactoring tool updates a deployment manifest, traditional parsers discard developer comments and formatting, destroying the context needed for human reviews and post-incident forensics.
 2. **Parsing discrepancies.** If a staging environment uses a Python-based parser and production runs a C-based parser, minor differences in YAML 1.2 spec compliance can cause a valid staging manifest to fail or behave differently in production, creating hidden security vulnerabilities.
 
-NoyaLib's **lossless Concrete Syntax Tree (CST)** solves this. It preserves every space, comment, and document line during the parse-and-serialise loop. Automated AI assistants can edit, refactor, and commit configuration files while preserving 100 % of human-written annotations — an absolute audit trail.
+NoyaLib's **lossless Concrete Syntax Tree (CST)** solves this. It preserves every space, comment, and document line during the parse-and-serialise loop. Automated AI assistants can edit, refactor, and commit configuration files while preserving 100 % of human-written annotations: an absolute audit trail.
 
 ## 05. Designing a Bounded AI Configuration Pipeline
 
@@ -237,11 +237,11 @@ Configuration security and software-supply-chain integrity are critical boardroo
 
 ### Global Systemically Important Banks (G-SIBs)
 
-G-SIBs manage thousands of microservices and deployment pipelines across multiple jurisdictions. Their primary challenge is maintaining configuration consistency and preventing security drift across massive cloud-native estates. Standardising on a safer Rust YAML stack like NoyaLib guarantees that all Kubernetes manifests, CI/CD pipelines, and security policies are parsed and validated under a uniform, memory-safe framework — eliminating the risk of un-audited "snowflake" configurations.
+G-SIBs manage thousands of microservices and deployment pipelines across multiple jurisdictions. Their primary challenge is maintaining configuration consistency and preventing security drift across massive cloud-native estates. Standardising on a safer Rust YAML stack like NoyaLib guarantees that all Kubernetes manifests, CI/CD pipelines, and security policies are parsed and validated under a uniform, memory-safe framework: eliminating the risk of un-audited "snowflake" configurations.
 
 ### Transaction and corporate banks
 
-Transaction banks operate sensitive payment gateways and wholesale clearing infrastructures. Proving the absolute security of the code and configuration deployed to these production environments is a non-negotiable regulatory demand. Integrating NoyaLib guarantees that the software supply chain is fully audited, lossless, and protected from parsing vulnerabilities — a control that maps cleanly to DORA Article 6 and [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) section 6.
+Transaction banks operate sensitive payment gateways and wholesale clearing infrastructures. Proving the absolute security of the code and configuration deployed to these production environments is a non-negotiable regulatory demand. Integrating NoyaLib guarantees that the software supply chain is fully audited, lossless, and protected from parsing vulnerabilities: a control that maps cleanly to DORA Article 6 and [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) section 6.
 
 ### Regional and smaller banks
 
@@ -261,16 +261,16 @@ To secure the software supply chain and protect endpoints from configuration vul
 ## 09. Frequently Asked Questions
 
 **What is NoyaLib and why is it used for YAML parsing?**
-NoyaLib is an open-source, pure-Rust, zero-unsafe YAML 1.2 parser. It achieves 100 % spec compliance across the official 406-test suite, enforces strict [JSON Schema](https://json-schema.org/) validation during parsing, and exposes WASM and [MCP](https://modelcontextprotocol.io/) bindings — making it a safer Rust YAML stack for AI agents, Kubernetes, and financial infrastructure.
+NoyaLib is an open-source, pure-Rust, zero-unsafe YAML 1.2 parser. It achieves 100 % spec compliance across the official 406-test suite, enforces strict [JSON Schema](https://json-schema.org/) validation during parsing, and exposes WASM and [MCP](https://modelcontextprotocol.io/) bindings: making it a safer Rust YAML stack for AI agents, Kubernetes, and financial infrastructure.
 
 **Why is zero-unsafe design important for configuration parsing?**
-Memory-safety vulnerabilities — buffer overflows, use-after-free — inside legacy parsers written in C/C++ can lead to remote code execution on core build servers. NoyaLib's pure-Rust design with [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) mathematically eliminates these vulnerabilities at compile time.
+Memory-safety vulnerabilities (buffer overflows, use-after-free) inside legacy parsers written in C/C++ can lead to remote code execution on core build servers. NoyaLib's pure-Rust design with [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) mathematically eliminates these vulnerabilities at compile time.
 
 **What is a lossless Concrete Syntax Tree (CST) and why does it matter?**
-Traditional parsers discard comments and formatting, making automated edits by AI agents destructive. NoyaLib's lossless Concrete Syntax Tree preserves every comment, space, and document line — so AI assistants can safely edit and refactor configuration files while keeping the developer context, post-incident forensics, and audit trail intact.
+Traditional parsers discard comments and formatting, making automated edits by AI agents destructive. NoyaLib's lossless Concrete Syntax Tree preserves every comment, space, and document line: so AI assistants can safely edit and refactor configuration files while keeping the developer context, post-incident forensics, and audit trail intact.
 
 **How does NoyaLib map to DORA, BCBS 239, and Basel III?**
-DORA Article 5 puts ICT-risk accountability on the board; BCBS 239 demands data-quality controls on risk reporting; Basel III taxes operational-risk capital. NoyaLib supplies the schema-validated, memory-safe parse layer those regulations require for configuration as code — making the regulatory mapping straightforward and the operational-risk capital charge smaller.
+DORA Article 5 puts ICT-risk accountability on the board; BCBS 239 demands data-quality controls on risk reporting; Basel III taxes operational-risk capital. NoyaLib supplies the schema-validated, memory-safe parse layer those regulations require for configuration as code: making the regulatory mapping straightforward and the operational-risk capital charge smaller.
 
 ## 10. References
 
@@ -288,9 +288,9 @@ DORA Article 5 puts ICT-risk accountability on the board; BCBS 239 demands data-
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026" class="related-media" aria-label="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026" tabindex="-1"><img alt="Glowing data-centre rack stack at night — symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on" src="https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a></h3><p><time datetime="2026-06-11">2026-06-11</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026" class="related-media" aria-label="Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026" tabindex="-1"><img alt="Architectural geometry under structured light — symbolising HTML Generator's role as a compile-gated Markdown-to-HTML pipeline for accessible, SEO-ready, sandboxed publishing infrastructure" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026">Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026</a></h3><p><time datetime="2026-06-20">2026-06-20</time></p></footer></article>
-<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026" class="related-media" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" tabindex="-1"><img alt="Aerial view of the City of London at dusk — symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3><p><time datetime="2026-06-12">2026-06-12</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026" class="related-media" aria-label="CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026" tabindex="-1"><img alt="Glowing data-centre rack stack at night, symbolising the inspectable, agent-controllable, open-source edge that CloudCDN is built on" src="https://cloudcdn.pro/stocks/images/alis-po-IdVNRv-5wJo.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-11-cloudcdn-open-source-blueprint-ai-native-edge-2026">CloudCDN: An Open-Source Blueprint for the AI-Native Edge in 2026</a></h3><p><time datetime="2026-06-11">2026-06-11</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026" class="related-media" aria-label="Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026" tabindex="-1"><img alt="Architectural geometry under structured light: symbolising HTML Generator's role as a compile-gated Markdown-to-HTML pipeline for accessible, SEO-ready, sandboxed publishing infrastructure" src="https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-1200.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-20-html-generator-accessible-seo-structured-markdown-rust-2026">Turning Markdown into Accessible, SEO-Ready, Structured HTML with Rust in 2026</a></h3><p><time datetime="2026-06-20">2026-06-20</time></p></footer></article>
+<article class="related-card"><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026" class="related-media" aria-label="KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code" tabindex="-1"><img alt="Aerial view of the City of London at dusk, symbolising the post-quantum migration banks must run from NIST standards into inspectable cryptographic code" src="https://cloudcdn.pro/stocks/images/ben-o-bro-wpU4veNGnHg.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="https://sebastienrousseau.com/2026-06-12-kyberlib-post-quantum-banking-migration-standards-code-2026">KyberLib and the Post-Quantum Banking Migration in 2026: From Standards to Code</a></h3><p><time datetime="2026-06-12">2026-06-12</time></p></footer></article>
 </div>
 </aside>
 <!-- enrich-end -->

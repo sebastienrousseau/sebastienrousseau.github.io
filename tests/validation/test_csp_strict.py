@@ -2,7 +2,7 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""CSP regression test — keep the Content-Security-Policy tight.
+"""CSP regression test: keep the Content-Security-Policy tight.
 
 The policy is shipped via `<meta http-equiv="Content-Security-Policy">`
 in every layout. Past regressions: someone adds `'unsafe-inline'` to
@@ -12,7 +12,7 @@ image stops loading. This gate fails the build on those changes.
 Properties enforced (across every rendered page):
 1. `script-src` has no `'unsafe-inline'` or `'unsafe-eval'`.
 2. `style-src` has no `'unsafe-inline'` or `'unsafe-eval'`.
-3. `img-src` has no bare `https:` allow — origins must be enumerated.
+3. `img-src` has no bare `https:` allow, origins must be enumerated.
 4. `default-src 'self'` is the policy's default.
 5. `object-src 'none'` is present (no embedded plugins).
 6. `base-uri 'self'` is present (no <base> shenanigans).
@@ -24,7 +24,7 @@ Run from repo root: ``python3 tests/validation/test_csp_strict.py``.
 
 from __future__ import annotations
 
-import sys as _sys  # path bootstrap — scripts reorg (scripts/lib/ on sys.path)
+import sys as _sys  # path bootstrap: scripts reorg (scripts/lib/ on sys.path)
 from pathlib import Path as _Path
 
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2] / "scripts" / "lib"))
@@ -38,7 +38,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 
-# Two orderings of the meta tag's attributes — Static Site Generator's minifier emits
+# Two orderings of the meta tag's attributes: Static Site Generator's minifier emits
 # `content` either before or after `http-equiv` depending on page kind.
 _CSP_META_RE_HTTP_FIRST = re.compile(
     r'<meta\b[^>]*?http-equiv=["\']?Content-Security-Policy["\']?[^>]*?'
@@ -75,7 +75,7 @@ def _b64_sha256(data: bytes) -> str:
 
 def _parse_directives(policy: str) -> dict[str, list[str]]:
     """Parse a CSP string into ``{directive: [tokens…]}``. Whitespace
-    is tolerant — Cloudflare's minifier may strip multiple spaces."""
+    is tolerant: Cloudflare's minifier may strip multiple spaces."""
     out: dict[str, list[str]] = {}
     for clause in policy.split(";"):
         clause = clause.strip()
@@ -116,9 +116,9 @@ def check_policy(
         defects.append(f"{rel}: style-src contains 'unsafe-eval'")
     img = directives.get("img-src", [])
     if any(t == "https:" for t in img):
-        defects.append(f"{rel}: img-src has bare 'https:' — enumerate origins")
+        defects.append(f"{rel}: img-src has bare 'https:', enumerate origins")
     if "default-src" not in directives:
-        defects.append(f"{rel}: default-src missing — must be 'self'")
+        defects.append(f"{rel}: default-src missing, must be 'self'")
     elif "'self'" not in directives["default-src"]:
         defects.append(f"{rel}: default-src must include 'self'")
     if "object-src" not in directives or "'none'" not in directives["object-src"]:
@@ -130,7 +130,7 @@ def check_policy(
 
 def check_jsonld_hashes(policy: str, html: str, rel: str) -> list[str]:
     """Every inline JSON-LD body must have its sha256 covered by
-    script-src — otherwise the browser blocks the block and breaks
+    script-src: otherwise the browser blocks the block and breaks
     structured data. HTML comments are stripped first since the
     parser ignores `<script>` literals inside comments, and we
     mirror that behaviour to avoid false positives on the on-page
@@ -150,11 +150,11 @@ def check_jsonld_hashes(policy: str, html: str, rel: str) -> list[str]:
 
 def main() -> int:
     if not PUBLIC.is_dir():
-        print("error: public/ not built — run ./build.sh first", file=sys.stderr)
+        print("error: public/ not built, run ./build.sh first", file=sys.stderr)
         return 1
     pages = sorted(PUBLIC.rglob("index.html"))
     if not pages:
-        print("warn: no pages found — skipping CSP check", file=sys.stderr)
+        print("warn: no pages found, skipping CSP check", file=sys.stderr)
         return 0
     problems: list[str] = []
     for page in pages:

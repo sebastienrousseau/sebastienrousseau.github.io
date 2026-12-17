@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Hình học kiến trúc dưới ánh sáng kịch tính — biểu trưng cho vai trò chịu lực của NoyaLib như trình phân tích YAML Rust an toàn nằm bên dưới CI, Kubernetes, MCP và cấu hình dịch vụ tài chính"
+banner_alt: "Hình học kiến trúc dưới ánh sáng kịch tính: biểu trưng cho vai trò chịu lực của NoyaLib như trình phân tích YAML Rust an toàn nằm bên dưới CI, Kubernetes, MCP và cấu hình dịch vụ tài chính"
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/ken-cheung-KonWFWUaAuk.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 18, 2026"
-description: "NoyaLib — trình phân tích YAML 1.2 Rust zero-unsafe, 406/406 spec, JSON Schema, CST lossless và bindings MCP/WASM cho hạ tầng tài chính."
+description: "NoyaLib: trình phân tích YAML 1.2 Rust zero-unsafe, 406/406 spec, JSON Schema, CST lossless và bindings MCP/WASM cho hạ tầng tài chính."
 format-detection: "telephone=no"
 hreflang: "vi"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,7 +39,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Stack YAML Rust an toàn hơn cho AI, MCP & Tài chính"
 short_name: "sebastienrousseau"
-subtitle: "Một stack YAML Rust an toàn hơn — NoyaLib — biến YAML 1.2 từ markup tiện lợi thành mặt phẳng điều khiển cấu hình tuân thủ đặc tả, an toàn về mật mã cho tác nhân AI, MCP, Kubernetes và hạ tầng dịch vụ tài chính."
+subtitle: "Một stack YAML Rust an toàn hơn, NoyaLib, biến YAML 1.2 từ markup tiện lợi thành mặt phẳng điều khiển cấu hình tuân thủ đặc tả, an toàn về mật mã cho tác nhân AI, MCP, Kubernetes và hạ tầng dịch vụ tài chính."
 tags: "trình phân tích YAML Rust an toàn hơn, NoyaLib, YAML 1.2, Rust zero-unsafe, JSON Schema, MCP, WebAssembly, Kubernetes, DORA, BCBS 239, Basel III, hạ tầng tài chính, bảo mật chuỗi cung ứng"
 theme-color: "0, 83, 191"
 title: "Vì sao YAML cần một stack Rust an toàn hơn cho AI, MCP và hạ tầng tài chính trong năm 2026"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-m
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "NoyaLib — trình phân tích YAML 1.2 Rust zero-unsafe, 406/406 spec, JSON Schema, CST lossless và bindings MCP/WASM cho hạ tầng tài chính."
+item_description: "NoyaLib: trình phân tích YAML 1.2 Rust zero-unsafe, 406/406 spec, JSON Schema, CST lossless và bindings MCP/WASM cho hạ tầng tài chính."
 item_guid: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026/rss.xml"
 item_pub_date: "Thu, 18 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "NoyaLib — trình phân tích YAML 1.2 Rust zero-unsafe, 406/406 spec, JSON Schema, CST lossless và bindings MCP/WASM cho hạ tầng tài chính."
+twitter_description: "NoyaLib: trình phân tích YAML 1.2 Rust zero-unsafe, 406/406 spec, JSON Schema, CST lossless và bindings MCP/WASM cho hạ tầng tài chính."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo của Sebastien Rousseau"
 twitter_site: "@wwdseb"
 twitter_title: "Stack YAML Rust an toàn hơn cho AI, MCP & Tài chính"
 twitter_url: "https://sebastienrousseau.com/2026-06-18-noyalib-safe-yaml-rust-ai-mcp-financial-infrastructure-2026"
 
-excerpt: "NoyaLib là một stack YAML Rust an toàn hơn — không có khối unsafe, tuân thủ đặc tả YAML 1.2 đạt 406/406, Concrete Syntax Tree lossless, xác thực JSON Schema (Draft 2020-12) và bindings MCP/WASM — được thiết kế cho tác nhân AI, Kubernetes, CI/CD và mặt phẳng điều khiển cấu hình bên dưới hạ tầng tài chính."
+excerpt: "NoyaLib là một stack YAML Rust an toàn hơn: không có khối unsafe, tuân thủ đặc tả YAML 1.2 đạt 406/406, Concrete Syntax Tree lossless, xác thực JSON Schema (Draft 2020-12) và bindings MCP/WASM: được thiết kế cho tác nhân AI, Kubernetes, CI/CD và mặt phẳng điều khiển cấu hình bên dưới hạ tầng tài chính."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -103,20 +103,20 @@ site_software: "Static Site Generator, Rust"
 
 # Vì sao YAML cần một stack Rust an toàn hơn cho AI, MCP và hạ tầng tài chính trong năm 2026
 
-Một stack YAML Rust an toàn hơn quan trọng vì YAML hiện gánh các pipeline CI/CD, các manifest Kubernetes, các quy tắc [Open Policy Agent](https://www.openpolicyagent.org/) và các sổ đăng ký công cụ Model Context Protocol (MCP) — và chỉ một phân tích cú pháp mơ hồ có thể làm hỏng một hệ thống thanh toán bù trừ, cấu hình sai một security group hoặc cấp cho một tác nhân AI cục bộ quyền hạn sai. [NoyaLib](https://github.com/sebastienrousseau/noyalib) là một hệ sinh thái phân tích và xác thực [YAML 1.2](https://yaml.org/spec/1.2.2/) thuần Rust, zero-unsafe, được thiết kế để khiến hạ tầng đó an toàn theo mặc định.
+Một stack YAML Rust an toàn hơn quan trọng vì YAML hiện gánh các pipeline CI/CD, các manifest Kubernetes, các quy tắc [Open Policy Agent](https://www.openpolicyagent.org/) và các sổ đăng ký công cụ Model Context Protocol (MCP): và chỉ một phân tích cú pháp mơ hồ có thể làm hỏng một hệ thống thanh toán bù trừ, cấu hình sai một security group hoặc cấp cho một tác nhân AI cục bộ quyền hạn sai. [NoyaLib](https://github.com/sebastienrousseau/noyalib) là một hệ sinh thái phân tích và xác thực [YAML 1.2](https://yaml.org/spec/1.2.2/) thuần Rust, zero-unsafe, được thiết kế để khiến hạ tầng đó an toàn theo mặc định.
 
 ## Trả lời nhanh
 
-**NoyaLib là gì trong một câu?** NoyaLib là một hệ sinh thái phân tích và xác thực YAML 1.2 mã nguồn mở, thuần Rust, với mã `unsafe` bằng không, tuân thủ đặc tả 100% trên bộ kiểm thử chính thức 406 bài của YAML, một Concrete Syntax Tree lossless và xác thực [JSON Schema](https://json-schema.org/) thời gian thực — được thiết kế để khiến cấu hình tác nhân AI, MCP, Kubernetes và hạ tầng tài chính an toàn theo mặc định.
+**NoyaLib là gì trong một câu?** NoyaLib là một hệ sinh thái phân tích và xác thực YAML 1.2 mã nguồn mở, thuần Rust, với mã `unsafe` bằng không, tuân thủ đặc tả 100% trên bộ kiểm thử chính thức 406 bài của YAML, một Concrete Syntax Tree lossless và xác thực [JSON Schema](https://json-schema.org/) thời gian thực: được thiết kế để khiến cấu hình tác nhân AI, MCP, Kubernetes và hạ tầng tài chính an toàn theo mặc định.
 
 ## Tóm lược điều hành
 
-YAML trông khiêm tốn cho tới khi một phân tích cú pháp mơ hồ hoặc vi phạm schema làm hỏng một hệ thống thanh toán bù trừ sản xuất nhiều tỷ đô-la. Trong năm 2026, YAML là chuẩn de-facto cho các pipeline [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), các manifest [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), các quy tắc [Open Policy Agent](https://www.openpolicyagent.org/) và các sổ đăng ký công cụ Model Context Protocol (MCP). Các trình phân tích kế thừa mờ đục — với lỗ hổng bộ nhớ và phân tích phá huỷ — là một rủi ro bảo mật không thể chấp nhận. NoyaLib là một hệ sinh thái YAML 1.2 thuần Rust, zero-unsafe: tuân thủ đặc tả 100% trên cả 406 bài kiểm thử chính thức, một Concrete Syntax Tree (CST) lossless lưu giữ chú thích và khoảng trắng, và xác thực JSON Schema tích hợp sẵn. Kết quả là YAML được tái định hình thành một mặt phẳng điều khiển cấu hình kiểm toán được, an toàn và tác nhân có thể truy cập.
+YAML trông khiêm tốn cho tới khi một phân tích cú pháp mơ hồ hoặc vi phạm schema làm hỏng một hệ thống thanh toán bù trừ sản xuất nhiều tỷ đô-la. Trong năm 2026, YAML là chuẩn de-facto cho các pipeline [CI/CD](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions), các manifest [Kubernetes](https://kubernetes.io/docs/concepts/configuration/overview/), các quy tắc [Open Policy Agent](https://www.openpolicyagent.org/) và các sổ đăng ký công cụ Model Context Protocol (MCP). Các trình phân tích kế thừa mờ đục, với lỗ hổng bộ nhớ và phân tích phá huỷ, là một rủi ro bảo mật không thể chấp nhận. NoyaLib là một hệ sinh thái YAML 1.2 thuần Rust, zero-unsafe: tuân thủ đặc tả 100% trên cả 406 bài kiểm thử chính thức, một Concrete Syntax Tree (CST) lossless lưu giữ chú thích và khoảng trắng, và xác thực JSON Schema tích hợp sẵn. Kết quả là YAML được tái định hình thành một mặt phẳng điều khiển cấu hình kiểm toán được, an toàn và tác nhân có thể truy cập.
 
 ## Điểm chính
 
 - **Cấu hình là mã sản xuất.** Một file YAML sai định dạng duy nhất có thể cấu hình sai security group cloud-native hoặc quyền hạn tác nhân AI. NoyaLib coi YAML là hạ tầng trọng yếu.
-- **Thiết kế zero-unsafe.** Được xây dựng hoàn toàn trong Rust an toàn với mã `unsafe` bằng không, NoyaLib loại bỏ các lỗ hổng an toàn bộ nhớ — buffer overflow, thực thi mã từ xa — ở các lớp phân tích lõi.
+- **Thiết kế zero-unsafe.** Được xây dựng hoàn toàn trong Rust an toàn với mã `unsafe` bằng không, NoyaLib loại bỏ các lỗ hổng an toàn bộ nhớ (buffer overflow, thực thi mã từ xa) ở các lớp phân tích lõi.
 - **Tuân thủ đặc tả tuyệt đối 406/406.** Xác thực toán học các cấu trúc cấu hình, loại bỏ chênh lệch phân tích và trôi cấu trúc giữa môi trường staging và sản xuất.
 - **Concrete Syntax Tree lossless.** Khác các trình phân tích kế thừa loại bỏ chú thích và định dạng, NoyaLib bảo toàn khoảng trắng và chú thích, cho phép tái cấu trúc tự động vòng tròn an toàn bởi tác nhân AI.
 - **Giá trị fiduciary cấp hội đồng quản trị.** Kết nối tính toàn vẹn cấu hình với các chỉ số vốn rủi ro vận hành theo [DORA Điều 5](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R2554) và [Basel III](https://www.bis.org/bcbs/publ/d424.htm), trực tiếp che chắn ban lãnh đạo cấp cao khỏi trách nhiệm cá nhân.
@@ -129,12 +129,12 @@ Vào tháng 6 năm 2026, hạ tầng IT doanh nghiệp đã phân tán cao và n
 
 YAML đã âm thầm trở thành ngôn ngữ cấu hình chịu lực cho toàn bộ stack kỹ thuật phần mềm. Nó gánh các quy trình tích hợp liên tục (CI) biên dịch các artefact sản xuất, các manifest [Kubernetes](https://kubernetes.io/docs/concepts/overview/) điều phối các cụm cloud-native toàn cầu và các schema máy chủ [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) cấp quyền cho tác nhân AI cục bộ thực thi các thao tác cục bộ.
 
-Các trình phân tích YAML kế thừa — [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml) — mang hai rủi ro cấu trúc:
+Các trình phân tích YAML kế thừa: [PyYAML](https://pyyaml.org/), [yaml-cpp](https://github.com/jbeder/yaml-cpp), [libyaml](https://github.com/yaml/libyaml): mang hai rủi ro cấu trúc:
 
-1. **Lỗ hổng ép kiểu (vấn đề "Norway").** Các trình phân tích kế thừa thường ép các chuỗi không trích dẫn (mã quốc gia `NO` thành boolean `false`, `yes`/`no` cũng tương tự) — xem [thẻ boolean YAML 1.1 và 1.2](https://yaml.org/type/bool.html) — gây hỏng hệ thống trọng yếu hoặc cấu hình sai bảo mật âm thầm.
+1. **Lỗ hổng ép kiểu (vấn đề "Norway").** Các trình phân tích kế thừa thường ép các chuỗi không trích dẫn (mã quốc gia `NO` thành boolean `false`, `yes`/`no` cũng tương tự): xem [thẻ boolean YAML 1.1 và 1.2](https://yaml.org/type/bool.html): gây hỏng hệ thống trọng yếu hoặc cấu hình sai bảo mật âm thầm.
 2. **Khai thác an toàn bộ nhớ.** Các trình phân tích mờ đục viết bằng C/C++ chịu lỗ hổng rò bộ nhớ và buffer overflow, có thể dẫn tới thực thi mã từ xa (RCE) trên máy chủ build lõi.
 
-[NoyaLib](https://github.com/sebastienrousseau/noyalib) giải quyết các thách thức này. Nó là một hệ sinh thái phân tích và xác thực YAML 1.2 thuần Rust, zero-unsafe. Bằng cách đạt tuân thủ đặc tả tuyệt đối 406/406 và áp dụng xác thực JSON Schema nghiêm ngặt trực tiếp trong khi phân tích, NoyaLib mang lại **Lợi tức Khả năng chống chịu (RoR)** cao — ngăn ngừa thời gian chết do cấu hình và bảo mật chuỗi cung ứng phần mềm cấp tài chính.
+[NoyaLib](https://github.com/sebastienrousseau/noyalib) giải quyết các thách thức này. Nó là một hệ sinh thái phân tích và xác thực YAML 1.2 thuần Rust, zero-unsafe. Bằng cách đạt tuân thủ đặc tả tuyệt đối 406/406 và áp dụng xác thực JSON Schema nghiêm ngặt trực tiếp trong khi phân tích, NoyaLib mang lại **Lợi tức Khả năng chống chịu (RoR)** cao: ngăn ngừa thời gian chết do cấu hình và bảo mật chuỗi cung ứng phần mềm cấp tài chính.
 
 ## 02. Lăng kính kiến trúc NoyaLib 2026
 
@@ -166,12 +166,12 @@ Hệ sinh thái NoyaLib hoạt động như một trình phân tích cấu hình
 
 ## 04. Sự nguỵ biện của phân tích cấu hình mờ đục
 
-Một lỗ hổng lớn trong vận hành cloud-native là *phân tích mờ đục* — sử dụng các trình phân tích loại bỏ metadata cấu trúc (chú thích, khoảng trắng, thứ tự tài liệu) hoặc ép kiểu âm thầm khi biên dịch. Hành vi này đưa ra hai rủi ro bảo mật nghiêm trọng:
+Một lỗ hổng lớn trong vận hành cloud-native là *phân tích mờ đục*: sử dụng các trình phân tích loại bỏ metadata cấu trúc (chú thích, khoảng trắng, thứ tự tài liệu) hoặc ép kiểu âm thầm khi biên dịch. Hành vi này đưa ra hai rủi ro bảo mật nghiêm trọng:
 
 1. **Tái cấu trúc phá huỷ.** Khi một trợ lý mã hoá AI hoặc công cụ tái cấu trúc tự động cập nhật một manifest triển khai, các trình phân tích truyền thống loại bỏ chú thích và định dạng của nhà phát triển, phá huỷ bối cảnh cần cho các đợt rà soát thủ công và pháp y hậu sự cố.
 2. **Chênh lệch phân tích.** Nếu môi trường staging dùng trình phân tích nền Python và sản xuất chạy trình phân tích nền C, các khác biệt nhỏ trong tuân thủ đặc tả YAML 1.2 có thể khiến một manifest staging hợp lệ thất bại hoặc hành xử khác đi trong sản xuất, tạo ra các lỗ hổng bảo mật ẩn.
 
-**Concrete Syntax Tree (CST) lossless** của NoyaLib giải quyết điều này. Nó bảo toàn mọi khoảng trắng, chú thích và dòng tài liệu trong vòng phân tích-và-tuần tự hoá. Các trợ lý AI tự động có thể chỉnh sửa, tái cấu trúc và commit các file cấu hình trong khi vẫn giữ 100% chú thích do con người viết — một dấu vết kiểm toán tuyệt đối.
+**Concrete Syntax Tree (CST) lossless** của NoyaLib giải quyết điều này. Nó bảo toàn mọi khoảng trắng, chú thích và dòng tài liệu trong vòng phân tích-và-tuần tự hoá. Các trợ lý AI tự động có thể chỉnh sửa, tái cấu trúc và commit các file cấu hình trong khi vẫn giữ 100% chú thích do con người viết: một dấu vết kiểm toán tuyệt đối.
 
 ## 05. Thiết kế một pipeline cấu hình AI giới hạn
 
@@ -212,11 +212,11 @@ Bảo mật cấu hình và tính toàn vẹn chuỗi cung ứng phần mềm l�
 
 ### Ngân hàng quan trọng hệ thống toàn cầu (G-SIBs)
 
-G-SIBs quản lý hàng nghìn microservice và pipeline triển khai trên nhiều khu vực pháp lý. Thách thức chính của họ là duy trì tính nhất quán cấu hình và ngăn trôi bảo mật trên các hệ sinh thái cloud-native quy mô khổng lồ. Chuẩn hoá trên một stack YAML Rust an toàn hơn như NoyaLib bảo đảm rằng mọi manifest Kubernetes, pipeline CI/CD và chính sách bảo mật được phân tích và xác thực dưới một khuôn khổ thống nhất, an toàn bộ nhớ — loại bỏ rủi ro cấu hình "bông tuyết" chưa được kiểm toán.
+G-SIBs quản lý hàng nghìn microservice và pipeline triển khai trên nhiều khu vực pháp lý. Thách thức chính của họ là duy trì tính nhất quán cấu hình và ngăn trôi bảo mật trên các hệ sinh thái cloud-native quy mô khổng lồ. Chuẩn hoá trên một stack YAML Rust an toàn hơn như NoyaLib bảo đảm rằng mọi manifest Kubernetes, pipeline CI/CD và chính sách bảo mật được phân tích và xác thực dưới một khuôn khổ thống nhất, an toàn bộ nhớ: loại bỏ rủi ro cấu hình "bông tuyết" chưa được kiểm toán.
 
 ### Ngân hàng giao dịch và doanh nghiệp
 
-Ngân hàng giao dịch vận hành các cổng thanh toán nhạy cảm và hạ tầng thanh toán bù trừ bán buôn. Chứng minh bảo mật tuyệt đối của mã và cấu hình triển khai tới các môi trường sản xuất này là yêu cầu pháp lý không thể thương lượng. Tích hợp NoyaLib bảo đảm rằng chuỗi cung ứng phần mềm được kiểm toán đầy đủ, lossless và bảo vệ khỏi lỗ hổng phân tích — một kiểm soát ánh xạ gọn gàng tới DORA Điều 6 và [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) mục 6.
+Ngân hàng giao dịch vận hành các cổng thanh toán nhạy cảm và hạ tầng thanh toán bù trừ bán buôn. Chứng minh bảo mật tuyệt đối của mã và cấu hình triển khai tới các môi trường sản xuất này là yêu cầu pháp lý không thể thương lượng. Tích hợp NoyaLib bảo đảm rằng chuỗi cung ứng phần mềm được kiểm toán đầy đủ, lossless và bảo vệ khỏi lỗ hổng phân tích: một kiểm soát ánh xạ gọn gàng tới DORA Điều 6 và [PCI DSS v4.0](https://www.pcisecuritystandards.org/document_library/) mục 6.
 
 ### Ngân hàng khu vực và quy mô nhỏ
 
@@ -236,16 +236,16 @@ Cấu hình máy trạm nhà phát triển và hạ tầng cloud-native là các
 ## 09. Câu hỏi thường gặp
 
 **NoyaLib là gì và vì sao được dùng cho phân tích YAML?**
-NoyaLib là một trình phân tích YAML 1.2 mã nguồn mở, thuần Rust, zero-unsafe. Nó đạt tuân thủ đặc tả 100% trên bộ kiểm thử chính thức 406 bài, áp dụng xác thực [JSON Schema](https://json-schema.org/) nghiêm ngặt trong khi phân tích, và phơi bày bindings WASM và [MCP](https://modelcontextprotocol.io/) — biến nó thành một stack YAML Rust an toàn hơn cho tác nhân AI, Kubernetes và hạ tầng tài chính.
+NoyaLib là một trình phân tích YAML 1.2 mã nguồn mở, thuần Rust, zero-unsafe. Nó đạt tuân thủ đặc tả 100% trên bộ kiểm thử chính thức 406 bài, áp dụng xác thực [JSON Schema](https://json-schema.org/) nghiêm ngặt trong khi phân tích, và phơi bày bindings WASM và [MCP](https://modelcontextprotocol.io/): biến nó thành một stack YAML Rust an toàn hơn cho tác nhân AI, Kubernetes và hạ tầng tài chính.
 
 **Vì sao thiết kế zero-unsafe quan trọng cho phân tích cấu hình?**
-Các lỗ hổng an toàn bộ nhớ — buffer overflow, use-after-free — bên trong các trình phân tích kế thừa viết bằng C/C++ có thể dẫn tới thực thi mã từ xa trên máy chủ build lõi. Thiết kế thuần Rust của NoyaLib với [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) loại bỏ về mặt toán học các lỗ hổng này tại thời điểm biên dịch.
+Các lỗ hổng an toàn bộ nhớ (buffer overflow, use-after-free) bên trong các trình phân tích kế thừa viết bằng C/C++ có thể dẫn tới thực thi mã từ xa trên máy chủ build lõi. Thiết kế thuần Rust của NoyaLib với [`#![forbid(unsafe_code)]`](https://doc.rust-lang.org/reference/attributes/diagnostics.html#the-forbid-attribute) loại bỏ về mặt toán học các lỗ hổng này tại thời điểm biên dịch.
 
 **Concrete Syntax Tree (CST) lossless là gì và vì sao quan trọng?**
-Các trình phân tích truyền thống loại bỏ chú thích và định dạng, khiến các chỉnh sửa tự động của tác nhân AI mang tính phá huỷ. Concrete Syntax Tree lossless của NoyaLib bảo toàn mọi chú thích, khoảng trắng và dòng tài liệu — nên các trợ lý AI có thể chỉnh sửa và tái cấu trúc các file cấu hình an toàn trong khi giữ nguyên bối cảnh nhà phát triển, pháp y hậu sự cố và dấu vết kiểm toán.
+Các trình phân tích truyền thống loại bỏ chú thích và định dạng, khiến các chỉnh sửa tự động của tác nhân AI mang tính phá huỷ. Concrete Syntax Tree lossless của NoyaLib bảo toàn mọi chú thích, khoảng trắng và dòng tài liệu: nên các trợ lý AI có thể chỉnh sửa và tái cấu trúc các file cấu hình an toàn trong khi giữ nguyên bối cảnh nhà phát triển, pháp y hậu sự cố và dấu vết kiểm toán.
 
 **NoyaLib ánh xạ tới DORA, BCBS 239 và Basel III như thế nào?**
-DORA Điều 5 đặt trách nhiệm rủi ro ICT lên hội đồng quản trị; BCBS 239 yêu cầu các kiểm soát chất lượng dữ liệu cho báo cáo rủi ro; Basel III tính phí vốn rủi ro vận hành. NoyaLib cung cấp lớp phân tích an toàn bộ nhớ, đã xác thực schema mà các quy định đó đòi hỏi cho cấu hình dưới dạng mã — khiến việc ánh xạ pháp lý trở nên thẳng thắn và phí vốn rủi ro vận hành nhỏ hơn.
+DORA Điều 5 đặt trách nhiệm rủi ro ICT lên hội đồng quản trị; BCBS 239 yêu cầu các kiểm soát chất lượng dữ liệu cho báo cáo rủi ro; Basel III tính phí vốn rủi ro vận hành. NoyaLib cung cấp lớp phân tích an toàn bộ nhớ, đã xác thực schema mà các quy định đó đòi hỏi cho cấu hình dưới dạng mã: khiến việc ánh xạ pháp lý trở nên thẳng thắn và phí vốn rủi ro vận hành nhỏ hơn.
 
 ## 10. Tham khảo
 

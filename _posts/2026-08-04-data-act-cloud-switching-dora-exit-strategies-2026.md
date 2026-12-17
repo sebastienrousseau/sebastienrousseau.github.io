@@ -102,7 +102,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 
 # Your DORA Exit Plan Was Priced, Not Planned. The Price Disappears in January.
 
-**In five months the invoice that made cloud exit unthinkable is legislated to zero, and the most durable excuse in third-party risk management goes with it.** DORA has required exit strategies for ICT services supporting critical or important functions since it applied. Most banks wrote them. Far fewer costed them, and fewer still rehearsed them, because the honest answer to "what would it take to leave?" involved an egress bill nobody wanted to put in front of a cost committee. From **12 January 2027** the EU Data Act abolishes switching charges outright, data egress included. That does not make migration easy. It removes the one obstacle that could be described as insurmountable without anybody having to test whether it was — and once the commercial barrier is gone, what is left is an engineering question a supervisor is entitled to see answered.
+**In five months the invoice that made cloud exit unthinkable is legislated to zero, and the most durable excuse in third-party risk management goes with it.** DORA has required exit strategies for ICT services supporting critical or important functions since it applied. Most banks wrote them. Far fewer costed them, and fewer still rehearsed them, because the honest answer to "what would it take to leave?" involved an egress bill nobody wanted to put in front of a cost committee. From **12 January 2027** the EU Data Act abolishes switching charges outright, data egress included. That does not make migration easy. It removes the one obstacle that could be described as insurmountable without anybody having to test whether it was: and once the commercial barrier is gone, what is left is an engineering question a supervisor is entitled to see answered.
 
 <!-- lead-start -->
 <!-- lead-start: manual -->
@@ -113,7 +113,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
   <li><strong>Free is not the same as easy.</strong> The Data Act removes the charge, not the re-architecture. Managed-service dependencies do not become portable because the transfer became free.</li>
   <li><strong>"Sufficiently tested" is the phrase that bites.</strong> DORA asked for tested exit plans, not written ones, and the commercial excuse for the gap is being withdrawn on a known date.</li>
   <li><strong>Contracts are the near-term work.</strong> Terms drafted around a charging regime that ceases to exist need rewriting before the renewal cycle, not after.</li>
-  <li><strong>The uncomfortable question is concentration.</strong> If exit is now cheap and still not credible, the reason is architectural — and that is precisely what supervisors have been asking about.</li>
+  <li><strong>The uncomfortable question is concentration.</strong> If exit is now cheap and still not credible, the reason is architectural: and that is precisely what supervisors have been asking about.</li>
 </ul>
 <p class="post-lead-related"><strong>Related reading:</strong> <a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026">DORA Spared You From NIS2. It Will Not Spare You From the CRA.</a>, <a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026">The Red Team Became a Supervised Supply Chain: What DORA's TLPT Regime Actually Demands</a>.</p>
 </aside>
@@ -124,7 +124,7 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 > - **A date, not a direction of travel.** Switching charges end on 12 January 2027. The statutory right to switch, and to receive technical assistance in doing so, has been in force since 12 September 2025.
 > - **The excuse is being withdrawn, not the difficulty.** Egress pricing was never the only reason exit plans stayed theoretical. It was the reason that did not require anyone to admit an architectural problem.
 > - **DORA already asked for more than a document.** Article 28(8) requires exit strategies that are comprehensive, documented and sufficiently tested, and reviewed periodically.
-> - **The supervisory question changes shape.** Not "do you have an exit plan?" but "you told us cost was the constraint — it is gone, so show us the rehearsal."
+> - **The supervisory question changes shape.** Not "do you have an exit plan?" but "you told us cost was the constraint: it is gone, so show us the rehearsal."
 
 ## What Actually Changes on 12 January 2027
 
@@ -134,7 +134,7 @@ Since **12 September 2025**, customers of in-scope data processing services have
 
 Since the Act entered into force, a transitional regime has capped what providers may charge. During that window switching and egress charges could not exceed the costs the provider actually incurred and that were directly linked to the switching process concerned. No margin, no strategic pricing.
 
-From **12 January 2027**, under the gradual-withdrawal provision in Article 29, switching charges are prohibited outright. That includes charges for data egress — the per-gigabyte transfer pricing that has done most of the work in making exit modelling look prohibitive.
+From **12 January 2027**, under the gradual-withdrawal provision in Article 29, switching charges are prohibited outright. That includes charges for data egress: the per-gigabyte transfer pricing that has done most of the work in making exit modelling look prohibitive.
 
 Three consequences follow immediately, and only one of them is about money.
 
@@ -158,11 +158,11 @@ Underneath it, three harder constraints were doing the real work, and none of th
 
 | Obstacle to exit | Removed on 12 January 2027? |
 |---|---|
-| Egress and switching charges | **Yes** — prohibited outright |
-| Contractual terms built around those charges | No — they need renegotiating |
-| Managed-service coupling | No — re-architecture, not transfer |
+| Egress and switching charges | **Yes**: prohibited outright |
+| Contractual terms built around those charges | No: they need renegotiating |
+| Managed-service coupling | No: re-architecture, not transfer |
 | Data gravity in the analytical estate | No |
-| Absence of a rehearsed cutover | No — that is the work |
+| Absence of a rehearsed cutover | No: that is the work |
 
 The right-hand column is the point. One row changes, and it is the row that has been standing in for all the others.
 
@@ -170,7 +170,7 @@ The right-hand column is the point. One row changes, and it is the row that has 
 
 The obligation being unmasked here is not new, and it is more demanding than it is often treated as.
 
-Article 28(8) requires financial entities to put in place exit strategies for ICT services supporting critical or important functions. Those strategies must account for provider failure, deterioration in service quality, business disruption arising from inadequate provision, and material risks to continuous deployment of the service. The plans must be comprehensive, documented, and — the phrase that matters — **sufficiently tested and reviewed periodically**.
+Article 28(8) requires financial entities to put in place exit strategies for ICT services supporting critical or important functions. Those strategies must account for provider failure, deterioration in service quality, business disruption arising from inadequate provision, and material risks to continuous deployment of the service. The plans must be comprehensive, documented, and, the phrase that matters, **sufficiently tested and reviewed periodically**.
 
 "Sufficiently tested" was always the hard clause. A document describing a migration is not evidence that the migration is possible within a tolerable window. The supervisory expectation reads on the capability, not the artefact.
 
@@ -199,7 +199,7 @@ That produces a discrete piece of work with a natural deadline: identify the aff
 
 There is an uncomfortable possibility worth naming, because the January date will force it into the open.
 
-If switching is free and exit is still not credible, then cost was never the binding constraint. The binding constraint was concentration — a critical function sitting on a provider it cannot practically leave, which is the precise condition DORA's third-party regime exists to surface, and the reason critical ICT third-party providers are designated and overseen at all.
+If switching is free and exit is still not credible, then cost was never the binding constraint. The binding constraint was concentration: a critical function sitting on a provider it cannot practically leave, which is the precise condition DORA's third-party regime exists to surface, and the reason critical ICT third-party providers are designated and overseen at all.
 
 That is not an argument for repatriating workloads. Cloud remains the right answer for most of what banks run, and a badly executed exit is worse than a well-managed dependency. It is an argument for knowing which of the two situations you are in, and being able to demonstrate it. The institution that can say "we tested a partial exit of this service, it took eleven weeks, here is what broke" is in a materially different supervisory conversation from the one that produces a forty-page document and an estimate.
 
@@ -209,13 +209,13 @@ The regulation has removed the excuse. It has not removed the problem, and it wa
 
 Five moves, and the first is not a contract review.
 
-1. **Pick one critical or important function and cost the exit honestly — now, at the old prices.** You want the number while egress still has a price, because it tells you how much of your reluctance was ever financial. Frequently the answer is: less than everyone assumed.
+1. **Pick one critical or important function and cost the exit honestly: now, at the old prices.** You want the number while egress still has a price, because it tells you how much of your reluctance was ever financial. Frequently the answer is: less than everyone assumed.
 2. **Rehearse a partial exit.** Not the whole estate. One service, one dependency, one restore into a second provider or on-premise footprint, with the clock running. The output is a duration and a defect list, which is what "sufficiently tested" is asking for.
 3. **Inventory the terms that die in January.** Switching charges, egress pricing, assistance obligations calibrated to them. Fold corrections into the renewal cycle rather than leaving unenforceable clauses in force by inertia.
 4. **Separate transfer from rewrite, per workload.** Two columns. What could move given free egress, and what would have to be rebuilt. The second column is your real exit horizon, and it is the number the board has never been given.
 5. **Assign the capability an owner between tests.** Exit readiness is a property of the current architecture, not a document with a review date. Without a named owner it degrades quietly with every sprint that adds a managed dependency.
 
-Regulatory relief usually arrives as something removed. This one removes a number that has been standing in for an argument. The institutions that will look worst in 2027 are not the ones still on a single provider — most will be. They are the ones that spent two years telling supervisors cost was the obstacle, and have nothing to say in January when it isn't.
+Regulatory relief usually arrives as something removed. This one removes a number that has been standing in for an argument. The institutions that will look worst in 2027 are not the ones still on a single provider: most will be. They are the ones that spent two years telling supervisors cost was the obstacle, and have nothing to say in January when it isn't.
 
 ## Frequently Asked Questions
 

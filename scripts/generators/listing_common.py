@@ -74,7 +74,7 @@ def _post_pillars(text: str, taxonomy: dict, amap: dict[str, str]) -> list[str]:
         cat = taxonomy.get(canon, {}).get("category")
         if cat:
             pillars.add(cat)
-    # Stable order — same as the pillar nav.
+    # Stable order: same as the pillar nav.
     return [p for p in PILLAR_ORDER if p in pillars]
 
 
@@ -158,13 +158,13 @@ def _load_locale_article_slugs(lang: str) -> dict[str, str]:
 
 
 def _translate_chrome_for(lang: str, html: str) -> str:
-    """Apply build_translations.translate_chrome bound to ``lang`` —
+    """Apply build_translations.translate_chrome bound to ``lang``:
     translates nav, footer, search labels, aria attributes, language
     menu, dates. Body content (which we emit ourselves) is left alone.
     Raises ``RuntimeError`` if the package isn't importable so silent
     EN-chrome leaks don't ship."""
     # Ensure repo root is on sys.path even when this module is invoked
-    # as a script (`python3 scripts/generators/build_listings.py`) —
+    # as a script (`python3 scripts/generators/build_listings.py`):
     # otherwise the `scripts.generators...` package path won't resolve
     # and the import would have to fall back to untranslated chrome.
     import sys as _sys

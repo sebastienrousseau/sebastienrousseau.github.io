@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-p
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "2026 年版 ISO 20022 プロダクト青写真 — 構造化アドレス、目的コード、リッチ送金情報、照合、制裁スクリーニング、決済修復、トレジャリー分析。"
+item_description: "2026 年版 ISO 20022 プロダクト青写真：構造化アドレス、目的コード、リッチ送金情報、照合、制裁スクリーニング、決済修復、トレジャリー分析。"
 item_guid: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-29-iso-20022-after-migration-payment-data-banking-products-2026/rss.xml"
 item_pub_date: "Fri, 29 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "2026 年版 ISO 20022 プロダクト青写真 — 構造化アドレス、目的コード、リッチ送金情報、照合、制裁スクリーニング、決済修復、トレジャリー分析。"
+twitter_description: "2026 年版 ISO 20022 プロダクト青写真：構造化アドレス、目的コード、リッチ送金情報、照合、制裁スクリーニング、決済修復、トレジャリー分析。"
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Sebastien Rousseau のロゴ"
 twitter_site: "@wwdseb"
@@ -92,7 +92,7 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>主な要点</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>データ・ディビデンドは実在する。</strong>構造化アドレス、目的コード、送金情報、リッチなステータス・イベントは、単なるコンプライアンス項目ではなく商業的基盤です。</li>
-  <li><strong>移行ではなくプロダクト。</strong>ISO 20022 が稼働に入った瞬間、問いは「移行できたか」から「どのデータ・プロダクトを構築したか」へと移ります — 照合、不正シグナル、流動性予測、コンプライアンス・エビデンス。</li>
+  <li><strong>移行ではなくプロダクト。</strong>ISO 20022 が稼働に入った瞬間、問いは「移行できたか」から「どのデータ・プロダクトを構築したか」へと移ります：照合、不正シグナル、流動性予測、コンプライアンス・エビデンス。</li>
   <li><strong>リアルタイムが解放鍵。</strong>ISO 20022 のデータは、ワークフロー速度で意思決定に流れ込んで初めて価値を生みます。バッチ・レポートは構造化データへの投資を浪費します。</li>
   <li><strong>プレミアムはオーケストレーションに宿る。</strong>ISO 20022 で拡充されたデータを単一のオーケストレーション層に通す銀行は、CSV を送信するだけの銀行を価格で上回ります。</li>
   <li><strong>断片化が敵である。</strong>レール別・プロダクト別のサイロは、ISO 20022 が本来可能にするはずだったクロスレールの知見を取りこぼします。</li>
@@ -100,7 +100,7 @@ site_software: "Static Site Generator, Rust"
 </aside>
 <!-- lead-end -->
 
-ISO 20022 移行後は決済データ・プロダクトの好機です。構造化アドレス、目的コード、請求明細、調査メッセージ、より豊かな決済ステータス・イベントは、照合、不正、流動性、コンプライアンス、分析の各プロダクトに進化します。2026 年のシグナルは、決済データ・プロダクトがイノベーションの演出から銀行のオペレーティング・モデルへと移行したことです。そこでの決定的な問いは設計の規律 — どのデータ、レール、統制、責任、顧客ワークフローを束ねるかです([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"))。
+ISO 20022 移行後は決済データ・プロダクトの好機です。構造化アドレス、目的コード、請求明細、調査メッセージ、より豊かな決済ステータス・イベントは、照合、不正、流動性、コンプライアンス、分析の各プロダクトに進化します。2026 年のシグナルは、決済データ・プロダクトがイノベーションの演出から銀行のオペレーティング・モデルへと移行したことです。そこでの決定的な問いは設計の規律：どのデータ、レール、統制、責任、顧客ワークフローを束ねるかです([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"))。
 
 ---
 
@@ -119,13 +119,13 @@ ISO 20022 移行後は決済データ・プロダクトの好機です。構造�
 
 業界は採用期を抜けました。レールに参加する、メッセージを移行する、AI の PoC を実施する、トークン化のパイロットを発表するだけではもはや十分ではありません。2026 年に戦略的優位を生むのは、これらの能力を実際のワークフローに対してオーケストレーションし、そのワークフローがより安全、より速い、より安価、よりレジリエント、または顧客にとってより有用であることを実証することです。
 
-決済データ・プロダクトが取締役会の議題になった理由はそこにあります。同じ圧力が繰り返し現れます — よりリッチな決済データ、リアルタイム決済、トークン化マネー、AI による意思決定、オープン・バンキング、オペレーショナル・レジリエンス、クラウド集中、強化された規制エビデンス。個別に扱えばプログラム膨張を生み、ひとつのアーキテクチャとして扱えばオペレーティング・レバレッジを生みます([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration")、[Montran](https://www.montran.com/resources/44-of-banks-will-miss-the-next-iso-20022-deadline-and-compliance-isnt-the-real-risk/ "44% of Banks Will Miss the Next ISO 20022 Deadline"))。
+決済データ・プロダクトが取締役会の議題になった理由はそこにあります。同じ圧力が繰り返し現れます：よりリッチな決済データ、リアルタイム決済、トークン化マネー、AI による意思決定、オープン・バンキング、オペレーショナル・レジリエンス、クラウド集中、強化された規制エビデンス。個別に扱えばプログラム膨張を生み、ひとつのアーキテクチャとして扱えばオペレーティング・レバレッジを生みます([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration")、[Montran](https://www.montran.com/resources/44-of-banks-will-miss-the-next-iso-20022-deadline-and-compliance-isnt-the-real-risk/ "44% of Banks Will Miss the Next ISO 20022 Deadline"))。
 
 ## 2026 年アーキテクチャ・ベースライン
 
 ### 1. ワークフロー優先、技術は後
 
-銀行はまず摩擦から着手すべきです — 滞留する流動性、決済遅延、照合コスト、決済失敗、不正エクスポージャー、弱い監査可能性、貧弱な顧客体験。技術は、その摩擦を取り除く場合にのみ正当化されます([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"))。
+銀行はまず摩擦から着手すべきです：滞留する流動性、決済遅延、照合コスト、決済失敗、不正エクスポージャー、弱い監査可能性、貧弱な顧客体験。技術は、その摩擦を取り除く場合にのみ正当化されます([Kyriba](https://www.kyriba.com/blog/iso-20022-corporate-treasury-2026/ "ISO 20022 migration"))。
 
 ### 2. データを統制プレーンに
 
@@ -161,7 +161,7 @@ ISO 20022 移行後は決済データ・プロダクトの好機です。構造�
 
 ### 地域銀行
 
-地域銀行は、信頼、地元市場の知見、よりシンプルな統合が規模に勝るユースケース — トレジャリー可視化、不正防止、オープン・バンキング決済、規制対象デジタル・マネー・サービス — に集中すべきです。
+地域銀行は、信頼、地元市場の知見、よりシンプルな統合が規模に勝るユースケース（トレジャリー可視化、不正防止、オープン・バンキング決済、規制対象デジタル・マネー・サービス）に集中すべきです。
 
 ### フィンテックと PSP
 
@@ -169,7 +169,7 @@ ISO 20022 移行後は決済データ・プロダクトの好機です。構造�
 
 ### コーポレート・トレジャラー
 
-トレジャラーは測定可能な改善を要求すべきです — 決済修復の減少、流動性可視性の向上、よりリッチな照合データ、より速い決済、自動化された意思決定に対するより強い統制。
+トレジャラーは測定可能な改善を要求すべきです：決済修復の減少、流動性可視性の向上、よりリッチな照合データ、より速い決済、自動化された意思決定に対するより強い統制。
 
 ## 結論
 
@@ -183,7 +183,7 @@ ISO 20022 移行後とは、突き詰めればアーキテクチャの問いで�
 
 **最大の実装リスクは何か?**
 
-最大のリスクは断片化です — 別々のチームが、異なるデータ、統制、ガバナンス、経済性をもつ別々のパイロットを構築することです。
+最大のリスクは断片化です：別々のチームが、異なるデータ、統制、ガバナンス、経済性をもつ別々のパイロットを構築することです。
 
 **銀行は最初に何を構築すべきか?**
 

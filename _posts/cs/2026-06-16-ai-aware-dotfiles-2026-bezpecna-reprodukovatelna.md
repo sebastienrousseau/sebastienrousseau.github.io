@@ -3,7 +3,7 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Vývojářská pracovní stanice v tlumeném světle — symbolizuje AI-aware, reprodukovatelné a bezpečné dotfiles pro MCP servery, podepisování SLSA, tajné klíče age/SOPS a paritu více shellů"
+banner_alt: "Vývojářská pracovní stanice v tlumeném světle: symbolizuje AI-aware, reprodukovatelné a bezpečné dotfiles pro MCP servery, podepisování SLSA, tajné klíče age/SOPS a paritu více shellů"
 banner_height: "1597"
 banner_width: "2391"
 banner: "https://cloudcdn.pro/stocks/images/alexander-sinn-KgLtFCgfC28.webp"
@@ -12,7 +12,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2025 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "June 16, 2026"
-description: "AI-aware dotfiles jsou bezpečný a reprodukovatelný vzor pracovní stanice pro éru MCP — deklarativní konfigurace přes Chezmoi, tajné klíče SOPS/age, původ SLSA Level 3, parita více shellů a vymezené hranice sandboxu pro lokální AI agenty."
+description: "AI-aware dotfiles jsou bezpečný a reprodukovatelný vzor pracovní stanice pro éru MCP: deklarativní konfigurace přes Chezmoi, tajné klíče SOPS/age, původ SLSA Level 3, parita více shellů a vymezené hranice sandboxu pro lokální AI agenty."
 format-detection: "telephone=no"
 hreflang: "cs"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -51,7 +51,7 @@ atom_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-re
 category: "Technology"
 docs: https://validator.w3.org/feed/docs/rss2.html
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Pohled na deklarativní dotfiles pro bezpečnou a reprodukovatelnou vývojářskou pracovní stanici napříč macOS, Linux a WSL — s vědomím MCP, SLSA, age, SOPS a paritou více shellů."
+item_description: "Pohled na deklarativní dotfiles pro bezpečnou a reprodukovatelnou vývojářskou pracovní stanici napříč macOS, Linux a WSL: s vědomím MCP, SLSA, age, SOPS a paritou více shellů."
 item_guid: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026/rss.xml"
 item_pub_date: "Tue, 16 Jun 2026 06:06:06 +0000"
@@ -80,14 +80,14 @@ msapplication-navbutton-color: "0, 83, 191"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "Pohled na deklarativní dotfiles pro bezpečnou a reprodukovatelnou vývojářskou pracovní stanici napříč macOS, Linux a WSL — s vědomím MCP, SLSA, age, SOPS a paritou více shellů."
+twitter_description: "Pohled na deklarativní dotfiles pro bezpečnou a reprodukovatelnou vývojářskou pracovní stanici napříč macOS, Linux a WSL: s vědomím MCP, SLSA, age, SOPS a paritou více shellů."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo Sebastiena Rousseaua"
 twitter_site: "@wwdseb"
 twitter_title: "AI-aware dotfiles pro bezpečnou vývojářskou stanici"
 twitter_url: "https://sebastienrousseau.com/2026-06-16-ai-aware-dotfiles-secure-reproducible-workstation-2026"
 
-excerpt: "AI-aware dotfiles v roce 2026 chápou vývojářskou pracovní stanici jako infrastrukturu dodavatelského řetězce — deklarativní konfigurace spravovaná přes chezmoi s vědomím MCP, vydáními podepsanými SLSA, tajnými klíči age/SOPS, spuštěním pod sekundu a paritou macOS/Linux/WSL."
+excerpt: "AI-aware dotfiles v roce 2026 chápou vývojářskou pracovní stanici jako infrastrukturu dodavatelského řetězce: deklarativní konfigurace spravovaná přes chezmoi s vědomím MCP, vydáními podepsanými SLSA, tajnými klíči age/SOPS, spuštěním pod sekundu a paritou macOS/Linux/WSL."
 
 # Humans.txt - The Humans.txt front matter (YAML).
 author_website: "https://sebastienrousseau.com"
@@ -106,7 +106,7 @@ site_software: "Static Site Generator, Rust"
 
 <!-- lead-start -->
 <aside class="post-lead" aria-label="Shrnutí článku">
-<p class="post-lead-tldr"><strong>Stručně.</strong> Vývojářská pracovní stanice už není jen koncovým bodem; je aktivním účastníkem softwarového dodavatelského řetězce a přímým rozhraním lokální kontrolní roviny AI. Terminálové AI asistenty a servery <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> spouštějí lokální příkazy shellu, prohlížejí repozitáře a přímo čtou citlivé konfigurační soubory. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastiena Rousseaua</a> jsou deklarativní open-source framework, který staví bezpečné a reprodukovatelné pracovní stanice napříč macOS, Linux a Windows Subsystem for Linux (WSL) — s integrací <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> a původu SLSA Level 3 pro memory-safe izolaci tajných klíčů a vymezené cesty spouštění pro lokální AI modely.</p>
+<p class="post-lead-tldr"><strong>Stručně.</strong> Vývojářská pracovní stanice už není jen koncovým bodem; je aktivním účastníkem softwarového dodavatelského řetězce a přímým rozhraním lokální kontrolní roviny AI. Terminálové AI asistenty a servery <a href="https://modelcontextprotocol.io">Model Context Protocol (MCP)</a> spouštějí lokální příkazy shellu, prohlížejí repozitáře a přímo čtou citlivé konfigurační soubory. <a href="https://github.com/sebastienrousseau/dotfiles">Dotfiles Sebastiena Rousseaua</a> jsou deklarativní open-source framework, který staví bezpečné a reprodukovatelné pracovní stanice napříč macOS, Linux a Windows Subsystem for Linux (WSL): s integrací <a href="https://www.chezmoi.io/">Chezmoi</a>, <a href="https://github.com/getsops/sops">SOPS, age</a> a původu SLSA Level 3 pro memory-safe izolaci tajných klíčů a vymezené cesty spouštění pro lokální AI modely.</p>
 <p class="post-lead-heading"><strong>Klíčové body</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Pracovní stanice je infrastruktura dodavatelského řetězce.</strong> Konfigurace vývojářského prostředí musí být řízena se stejnou deklarativní přísností jako nasazení produkčních serverů, aby se eliminoval ruční konfigurační drift.</li>
@@ -121,7 +121,7 @@ site_software: "Static Site Generator, Rust"
 
 Most mezi deklarativní konfigurací pracovní stanice a bezpečným softwarovým dodavatelským řetězcem v době lokálních AI modelů a agentických vývojářských nástrojů.
 
-Open-source referenčním bodem tohoto článku jsou [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles — deklarativní konfigurace pracovní stanice"). Repozitář je vymezen jako: deklarativní dotfiles pro macOS, Linux a WSL, nabízející paritu více shellů, spuštění pod sekundu, vydání podepsaná SLSA a konfiguraci vědomou AI/MCP.
+Open-source referenčním bodem tohoto článku jsou [dotfiles ⧉](https://github.com/sebastienrousseau/dotfiles "dotfiles: deklarativní konfigurace pracovní stanice"). Repozitář je vymezen jako: deklarativní dotfiles pro macOS, Linux a WSL, nabízející paritu více shellů, spuštění pod sekundu, vydání podepsaná SLSA a konfiguraci vědomou AI/MCP.
 
 ## Proč tento open-source projekt v roce 2026 záleží
 
@@ -135,13 +135,13 @@ Bezpečnostní prostředí vývojového prostředí se radikálně proměnilo s 
 
 Pokud lokální prostředí vývojáře postrádá přísné hranice, mohou tyto autonomní AI nástroje nedopatřením přečíst citlivá osobní data, vynést cloudová pověření do veřejných LLM API nebo během automatizovaných buildů spustit škodlivé balíčky.
 
-Podle Digital Operational Resilience Act (DORA) a NIST Cybersecurity Framework (CSF) 2.0 jsou finanční instituce zákonně povinny ověřovat původ a bezpečnostní integritu každého zařízení, které přistupuje k softwarovému dodavatelskému řetězci. „Notebooky-sněhové vločky" — ručně konfigurované, neauditované, driftující konfigurace — už nejsou v souladu s globálními bankovními standardy.
+Podle Digital Operational Resilience Act (DORA) a NIST Cybersecurity Framework (CSF) 2.0 jsou finanční instituce zákonně povinny ověřovat původ a bezpečnostní integritu každého zařízení, které přistupuje k softwarovému dodavatelskému řetězci. „Notebooky-sněhové vločky" (ručně konfigurované, neauditované, driftující konfigurace) už nejsou v souladu s globálními bankovními standardy.
 
 [Dotfiles Sebastiena Rousseaua](https://github.com/sebastienrousseau/dotfiles) tento problém řeší. Jde o open-source deklarativní framework pro správu pracovních stanic, který buduje bezpečné a reprodukovatelné vývojářské prostředí. Vynucováním standardizované, auditovatelné konfigurační základny dodává projekt vysokou návratnost odolnosti (Return on Resilience, RoR), zkracuje onboarding vývojářů z týdnů na hodiny a chrání citlivé finanční dodavatelské řetězce před zranitelnostmi koncových bodů.
 
 ## Architektonická optika AI-aware pracovní stanice 2026
 
-Framework dotfiles funguje jako bezpečný deklarativní správce prostředí — všechny lokální shelly, nástroje a tajné klíče jsou systematicky spravovány, auditovány a izolovány:
+Framework dotfiles funguje jako bezpečný deklarativní správce prostředí: všechny lokální shelly, nástroje a tajné klíče jsou systematicky spravovány, auditovány a izolovány:
 
 | Vrstva | Designové rozhodnutí | Proč na tom záleží | Riziko při zanedbání |
 |---|---|---|---|
@@ -165,7 +165,7 @@ Pro udržení absolutní bezpečnosti napříč vývojovým prostředím musí C
 
 ## Proč je deklarativní konfigurace jádrem bezpečnosti pracovní stanice
 
-Tradiční přístupy k nastavení vývojářské pracovní stanice jsou silně manuální a vedou k „notebookům-sněhovým vločkám" — prostředím, kde konfigurace driftují, jak vývojáři instalují vlastní nástroje, upravují proměnné a mění lokální skripty. Tento drift vytváří několik kritických zranitelností:
+Tradiční přístupy k nastavení vývojářské pracovní stanice jsou silně manuální a vedou k „notebookům-sněhovým vločkám": prostředím, kde konfigurace driftují, jak vývojáři instalují vlastní nástroje, upravují proměnné a mění lokální skripty. Tento drift vytváří několik kritických zranitelností:
 
 1. **Nesledované stínové konfigurace.** Driftující notebooky často provozují zastaralé, zranitelné softwarové balíčky nebo lokální skripty, které obcházejí podnikové bezpečnostní nástroje.
 2. **Únik tajných klíčů.** Vývojáři často natvrdo zakódují API klíče, GitHub tokeny nebo AWS pověření přímo do plaintextových skriptů nebo profilů shellu, což z nich činí snadný cíl krádeže.
@@ -250,7 +250,7 @@ MCP je otevřený standard, který AI modelům umožňuje bezpečně spouštět 
 
 **Které shelly framework podporuje?**
 
-Bash, Zsh, Fish, Nushell a PowerShell — s paritou napříč macOS, Linux a WSL, takže chování příkazů zůstává identické bez ohledu na to, který terminál vývojář otevře.
+Bash, Zsh, Fish, Nushell a PowerShell: s paritou napříč macOS, Linux a WSL, takže chování příkazů zůstává identické bez ohledu na to, který terminál vývojář otevře.
 
 ## Reference
 

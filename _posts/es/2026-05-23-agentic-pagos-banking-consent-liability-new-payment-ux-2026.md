@@ -20,7 +20,7 @@ image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
 keywords: "pagos agénticos 2026, pagos con agentes de IA, Mastercard Agent Pay, Rabobank pago IA, AP2, A2A, x402, MCP, protocolo de pagos máquina, consentimiento de pago, Regulation E, EFTA, responsabilidad de pago, intención verificable, tokenisation, passkeys, UX bancaria, comercio IA, AI agent"
 language: "es"
-excerpt: "Los pagos agénticos pasaron del concepto a la transacción real en 2026 — Mastercard y Rabobank ejecutaron en Países Bajos un pago iniciado por un agente de IA mediante Agent Pay, los mandatos criptográficos estilo AP2 ya están emergiendo y HM Treasury afirma que la regulación de servicios de pago debe adaptarse. La cuestión de arquitectura bancaria es consentimiento, identidad, responsabilidad y evidencia pre-liquidación."
+excerpt: "Los pagos agénticos pasaron del concepto a la transacción real en 2026: Mastercard y Rabobank ejecutaron en Países Bajos un pago iniciado por un agente de IA mediante Agent Pay, los mandatos criptográficos estilo AP2 ya están emergiendo y HM Treasury afirma que la regulación de servicios de pago debe adaptarse. La cuestión de arquitectura bancaria es consentimiento, identidad, responsabilidad y evidencia pre-liquidación."
 last_reviewed: "2026-05-23"
 layout: "report"
 locale: "es_ES"
@@ -37,7 +37,7 @@ robots: "index, follow"
 schema: "FAQPage, Article"
 seo_title: "Pagos agénticos en banca 2026: consentimiento y responsabilidad"
 short_name: "sebastienrousseau"
-subtitle: "Los pagos agénticos transforman la UX de pago: del clic humano a la ejecución delegada, acotada y auditable por IA — obligando a los bancos a rediseñar consentimiento, autenticación, gestión de controversias y responsabilidad."
+subtitle: "Los pagos agénticos transforman la UX de pago: del clic humano a la ejecución delegada, acotada y auditable por IA, obligando a los bancos a rediseñar consentimiento, autenticación, gestión de controversias y responsabilidad."
 tags: "pagos agénticos, pagos con IA, Mastercard Agent Pay, Rabobank, AP2, A2A, x402, MCP, MPP, intención verificable, consentimiento, responsabilidad, Regulation E, EFTA, tokenización, claves de acceso, UX de pago, innovación bancaria"
 theme-color: "0, 83, 191"
 title: "Pagos agénticos en banca: consentimiento, responsabilidad y nueva UX en 2026"
@@ -47,7 +47,7 @@ atom_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-co
 category: "Finance"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "El blueprint de pagos agénticos para 2026 — mandatos de consentimiento, intención verificable, responsabilidad, seguridad de tokens de tarjeta, protocolos de pago IA y el giro de la UX bancaria del click-to-pay a la ejecución delegada."
+item_description: "El blueprint de pagos agénticos para 2026: mandatos de consentimiento, intención verificable, responsabilidad, seguridad de tokens de tarjeta, protocolos de pago IA y el giro de la UX bancaria del click-to-pay a la ejecución delegada."
 item_guid: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_link: "https://sebastienrousseau.com/2026-05-23-agentic-payments-banking-consent-liability-new-payment-ux-2026/rss.xml"
 item_pub_date: "Sat, 23 May 2026 06:06:06 +0000"
@@ -68,7 +68,7 @@ apple-touch-fullscreen: "yes"
 msapplication-navbutton-color: "0, 83, 191"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "El blueprint de pagos agénticos para 2026 — mandatos de consentimiento, intención verificable, responsabilidad, seguridad de tokens de tarjeta, protocolos de pago IA y el giro de la UX bancaria del click-to-pay a la ejecución delegada."
+twitter_description: "El blueprint de pagos agénticos para 2026: mandatos de consentimiento, intención verificable, responsabilidad, seguridad de tokens de tarjeta, protocolos de pago IA y el giro de la UX bancaria del click-to-pay a la ejecución delegada."
 twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
 twitter_image_alt: "Logo of Sebastien Rousseau"
 twitter_site: "@wwdseb"
@@ -92,10 +92,10 @@ site_software: "Static Site Generator, Rust"
 <p class="post-lead-heading"><strong>Conclusiones clave</strong></p>
 <ul class="post-lead-takeaways">
   <li><strong>Las primeras señales de mercado son reales.</strong> Mastercard + Rabobank completaron un pago con agente de IA (AI agent) en Países Bajos; el agente quedó impedido de acceder directamente a los datos de tarjeta y el consentimiento del consumidor se registró antes de la ejecución.</li>
-  <li><strong>El consentimiento se convierte en la primitiva bancaria central.</strong> Las credenciales, los tokens y los permisos de acceso a cuenta ya no prueban la intención — los mandatos criptográficos estilo AP2 registran la instrucción acotada y la aprobación final como evidencia auditable.</li>
+  <li><strong>El consentimiento se convierte en la primitiva bancaria central.</strong> Las credenciales, los tokens y los permisos de acceso a cuenta ya no prueban la intención: los mandatos criptográficos estilo AP2 registran la instrucción acotada y la aprobación final como evidencia auditable.</li>
   <li><strong>La responsabilidad está sin resolver.</strong> La EFTA (Electronic Fund Transfer Act), Regulation E y la normativa británica de pagos asumen un decisor humano; sigue abierta la cuestión de si conceder a un agente acceso a la cuenta constituye autoridad efectiva.</li>
-  <li><strong>La política británica avanza.</strong> HM Treasury abrirá consulta sobre la adopción segura de agentes de IA para realizar pagos en nombre de consumidores y empresas — los pagos agénticos entran en la regulación principal de pagos, no en el sandbox de IA.</li>
-  <li><strong>La nueva UX es delegada, no click-to-pay.</strong> Negociación agente-comercio, autoridad acotada, credenciales tokenizadas, claves de acceso (passkeys), límites de gasto y evidencia de controversia generada antes de mover dinero — el banco que no pueda verificar la identidad del agente y el alcance del mandato no debería permitir la liquidación.</li>
+  <li><strong>La política británica avanza.</strong> HM Treasury abrirá consulta sobre la adopción segura de agentes de IA para realizar pagos en nombre de consumidores y empresas: los pagos agénticos entran en la regulación principal de pagos, no en el sandbox de IA.</li>
+  <li><strong>La nueva UX es delegada, no click-to-pay.</strong> Negociación agente-comercio, autoridad acotada, credenciales tokenizadas, claves de acceso (passkeys), límites de gasto y evidencia de controversia generada antes de mover dinero: el banco que no pueda verificar la identidad del agente y el alcance del mandato no debería permitir la liquidación.</li>
 </ul>
 </aside>
 <!-- lead-end -->

@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
-// Index-scorecard scoring core — pure, DOM-free ES module.
+// Index-scorecard scoring core: pure, DOM-free ES module.
 //
 // This module is the single source of truth for how a reader's per-dimension
 // self-assessment collapses into a composite maturity score. It is imported
@@ -11,7 +11,7 @@
 //
 // Because the golden test pins the exact outputs of these functions, the
 // number a reader sees in the article and the number the test asserts are
-// computed by the same code — there is no second re-implementation to drift.
+// computed by the same code: there is no second re-implementation to drift.
 //
 // Design invariants (see docs/adr/0001-index-scorecard-architecture.md):
 //   - Composite is a weight-normalised average, NOT a raw weighted sum, so a
@@ -93,7 +93,7 @@ export function bandFor(spec, composite) {
 /**
  * Resolve which of a dimension's declared levels a raw score sits in, using
  * each level's [min,max] band (inclusive). Used to show the live maturity
- * label ("Level 3 — Operational") as the reader moves a control.
+ * label ("Level 3: Operational") as the reader moves a control.
  * @param {object} dimension  a single spec.dimensions[] entry
  * @param {number} value
  * @returns {object|null}
@@ -178,7 +178,7 @@ export function encodeState(spec, scores) {
 /**
  * Decode a URL token back to a validated scores array. Returns null if the
  * token is malformed, carries an unknown version, or does not carry exactly
- * one score per dimension — the caller then falls back to spec defaults.
+ * one score per dimension: the caller then falls back to spec defaults.
  * @param {object} spec
  * @param {string} token
  * @returns {Array<number>|null}
