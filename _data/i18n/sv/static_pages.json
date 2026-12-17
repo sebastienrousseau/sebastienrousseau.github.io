@@ -73,7 +73,7 @@
     "keywords": "integritetspolicy, UK GDPR, PECR, kontaktformulär, Formspree, reCAPTCHA, anonyma räkningar, cookies, lokal lagring, rättigheter, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Projekt — Sebastien Rousseau",
+    "title": "Öppen källkod för banker: ISO 20022- och postkvantbibliotek",
     "subtitle": "Öppen källkod i Python, Rust och JavaScript för finansens framtid.",
     "description": "Sebastien Rousseaus portfölj av bibliotek med öppen källkod för betalningar, gränsöverskridande avveckling och kvantsäker kryptografi.",
     "keywords": "öppen källkod, Python, Rust, betalningar, ISO 20022, postkvantkryptografi"

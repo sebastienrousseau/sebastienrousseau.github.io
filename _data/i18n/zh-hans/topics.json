@@ -16,9 +16,8 @@
     "description": "生成式人工智能、多模态大语言模型、语音与语音模型——以及它们如何重塑一流机构的银行运营、客户服务和产品工程。"
   },
   "rust-open-source": {
-    "title": "Rust 与开源",
-    "lede": "我编写和维护的开源 Rust 库：日志、代码生成、日期与时间、密码学原语、基于 Kyber 的 KEM，以及一个用 Rust 编写的静态站点生成器。",
-    "description": "我编写和维护的开源 Rust 库：日志、代码生成、日期与时间、密码学原语、基于 Kyber 的 KEM，以及一个用 Rust 编写的静态站点生成器。"
+    "title": "开源软件与开发工具",
+    "lede": "文章与分析：开源软件与开发工具。"
   },
   "blockchain-digital-assets": {
     "title": "区块链与数字资产",
@@ -77,15 +76,39 @@
     {
       "name": "开源与匠艺",
       "lede": "Rust 库、区块链原语，以及支撑它们的开源工程纪律。"
+    },
+    {
+      "name": "科学与文化",
+      "lede": "文章与分析：科学与文化。"
     }
   ],
-  "_hub_lede": "四大支柱、十四个主题集群、每一篇标注日期的文章。挑一条线索，沿着归档一路读下去。",
+  "_hub_lede": "挑一条线索，沿着归档一路读下去。",
   "_banner_word": "主题横幅",
   "_kpi": [
     "支柱",
     "主题集群",
-    "已收录文章"
+    "主题文章"
   ],
   "_article_count": "{n} 篇文章",
-  "_pillar_kicker": "支柱"
+  "_pillar_kicker": "支柱",
+  "open-finance-digital-identity": {
+    "title": "开放金融与数字身份",
+    "lede": "文章与分析：开放金融与数字身份。"
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "网络安全与安全工程",
+    "lede": "文章与分析：网络安全与安全工程。"
+  },
+  "quantum-computing-science": {
+    "title": "量子计算与科学",
+    "lede": "文章与分析：量子计算与科学。"
+  },
+  "physical-ai-robotics": {
+    "title": "物理人工智能与机器人",
+    "lede": "文章与分析：物理人工智能与机器人。"
+  },
+  "culture-society": {
+    "title": "文化与社会",
+    "lede": "文章与分析：文化与社会。"
+  }
 }

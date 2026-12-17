@@ -13,8 +13,8 @@
     "lede": "Generative KI, multimodale LLMs, Sprach- und Stimmmodelle — und wie sie Bankoperationen, Kundenservice und Produkt-Engineering bei Tier-1-Instituten neu gestalten."
   },
   "rust-open-source": {
-    "title": "Rust und Open Source",
-    "lede": "Open-Source-Rust-Bibliotheken, die ich pflege: Logging, Code-Generierung, Datum/Zeit, kryptografische Primitive, Kyber-basierter KEM und ein Rust-Static-Site-Generator."
+    "title": "Open Source und Entwicklerwerkzeuge",
+    "lede": "Artikel und Analysen: Open Source und Entwicklerwerkzeuge."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & digitale Vermögenswerte",
@@ -72,15 +72,39 @@
     {
       "name": "Open Source und Handwerk",
       "lede": "Rust-Bibliotheken, Blockchain-Primitive und die Open-Source-Ingenieursdisziplin dahinter."
+    },
+    {
+      "name": "Wissenschaft und Kultur",
+      "lede": "Artikel und Analysen: Wissenschaft und Kultur."
     }
   ],
-  "_hub_lede": "Vier Säulen, vierzehn Themencluster, jeder datierte Beitrag. Wählen Sie einen Faden und verfolgen Sie ihn durch das Archiv.",
+  "_hub_lede": "Wählen Sie einen Faden und verfolgen Sie ihn durch das Archiv.",
   "_banner_word": "Themenbanner",
   "_kpi": [
     "Säulen",
     "Themencluster",
-    "Indexierte Beiträge"
+    "Artikel in Themen"
   ],
   "_article_count": "{n} Artikel",
-  "_pillar_kicker": "SÄULE"
+  "_pillar_kicker": "SÄULE",
+  "open-finance-digital-identity": {
+    "title": "Open Finance und digitale Identität",
+    "lede": "Artikel und Analysen: Open Finance und digitale Identität."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cybersicherheit und sichere Entwicklung",
+    "lede": "Artikel und Analysen: Cybersicherheit und sichere Entwicklung."
+  },
+  "quantum-computing-science": {
+    "title": "Quantencomputing und Wissenschaft",
+    "lede": "Artikel und Analysen: Quantencomputing und Wissenschaft."
+  },
+  "physical-ai-robotics": {
+    "title": "Physische KI und Robotik",
+    "lede": "Artikel und Analysen: Physische KI und Robotik."
+  },
+  "culture-society": {
+    "title": "Kultur und Gesellschaft",
+    "lede": "Artikel und Analysen: Kultur und Gesellschaft."
+  }
 }

@@ -70,7 +70,7 @@
       "aria-label=\"Головна Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/uk/pro-mene/index.html\">Про мене</a></li>"
     ],
     [
@@ -123,7 +123,7 @@
     ],
     [
       "<a href=\"?/made-with-static-site-generator/index\\.html\"?>Made with Static Site Generator</a>",
-      "<a href=\"/uk/stvoreno-z-static-site-generator/index.html\">Conçu avec Static Site Generator</a>"
+      "<a href=\"/uk/stvoreno-z-static-site-generator/index.html\">Створено з Static Site Generator</a>"
     ],
     [
       "<a href=\"?/papers/index\\.html\"?>Papers</a>",
@@ -362,7 +362,7 @@
       "<li><a href=\"/uk/doslidzhennya/index.html\">Білі книги та звіти</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/uk/kejs-stadi/index.html\">Реальні кейс-стаді</a></li>"
     ],
     [

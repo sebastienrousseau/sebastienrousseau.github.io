@@ -73,7 +73,7 @@
     "keywords": "隐私声明, UK GDPR, PECR, 联系表单, Formspree, reCAPTCHA, 匿名计数, Cookie, 本地存储, 数据权利, Information Commissioner's Office"
   },
   "projects": {
-    "title": "项目 — Sebastien Rousseau",
+    "title": "面向银行的开源软件：ISO 20022 与后量子密码库",
     "subtitle": "面向金融未来的 Python、Rust 与 JavaScript 开源项目。",
     "description": "Sebastien Rousseau 维护的开源库组合，应用于支付、跨境结算与抗量子密码学。",
     "keywords": "开源项目, Python, Rust, 支付, ISO 20022, 后量子密码学"

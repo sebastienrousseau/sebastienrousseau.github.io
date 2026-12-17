@@ -1,6 +1,6 @@
 ---
 title: "Pembaharuan Acid Jazz di UK: Artis, Konsert, Album 2026, dan Kembalinya Budaya Persembahan Langsung Berteraskan Groove"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "Acid jazz di UK sedang membaharui diri melalui gabungan kumpulan legasi, keluaran Acid Jazz Records, festival jazz-funk, penonton soul-jazz, persembahan langsung berteraskan Hammond, dan pemuzik jazz UK yang lebih muda yang membawa groove kembali ke pusat adegan."
 description: "Pembaharuan acid jazz UK pada 2026 terlihat dalam keluaran Acid Jazz Records, Bangs & Talbot, Brand New Heavies bersama Galliano, James Taylor Quartet di Ronnie Scott’s, Mostly Jazz Funk & Soul Festival, dan selera baharu adegan jazz UK yang lebih luas terhadap groove, soul, funk serta kemahiran muzik lantai tarian."
 date: "May 22, 2026"

@@ -500,6 +500,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Artigos indexados</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Código aberto para bancos, instituições financeiras, grandes empresas e pequenas empresas.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Código aberto para</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bancos.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>instituições financeiras.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>grandes empresas.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>pequenas empresas.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Fale conosco</a> <a class=\"pill ghost\" href=\"#catalog\">Ver todos os produtos</a>"
     ]
   ]
 }

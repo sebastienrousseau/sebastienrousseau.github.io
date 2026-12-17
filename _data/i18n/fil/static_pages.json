@@ -73,7 +73,7 @@
     "keywords": "abiso sa privacy, UK GDPR, PECR, contact form, Formspree, reCAPTCHA, anonymous na bilang, cookies, local storage, mga karapatan sa data, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Mga Proyekto — Sebastien Rousseau",
+    "title": "Open source para sa mga bangko: ISO 20022 at post-quantum na library",
     "subtitle": "Mga open-source na proyekto sa Python, Rust at JavaScript para sa kinabukasan ng financial industry.",
     "description": "Mga open-source na Python at Rust library para sa payments, post-quantum cryptography at mga AI tool.",
     "keywords": "Python, Rust, open source, payments, post-quantum cryptography, AI"

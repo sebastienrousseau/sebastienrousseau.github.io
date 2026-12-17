@@ -70,7 +70,7 @@
       "aria-label=\"الصفحة الرئيسية لسيباستيان روسو\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ar/hawla/index.html\">حول</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ar/abhath/index.html\">الأوراق البيضاء والتقارير</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ar/dirasat-al-halat/index.html\">دراسات حالة واقعية</a></li>"
     ],
     [

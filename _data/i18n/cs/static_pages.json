@@ -73,7 +73,7 @@
     "keywords": "oznámení o ochraně osobních údajů, UK GDPR, PECR, kontaktní formulář, Formspree, reCAPTCHA, anonymní počty, cookies, local storage, práva subjektu údajů, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Projekty — Sebastien Rousseau",
+    "title": "Open source pro banky: ISO 20022 a postkvantové knihovny",
     "subtitle": "Open-source projekty v Pythonu, Rustu a JavaScriptu pro budoucnost financí.",
     "description": "Portfolio open-source knihoven, které Sebastien Rousseau udržuje pro platby, přeshraniční zúčtování a kvantově odolnou kryptografii.",
     "keywords": "open-source, projekty, Python, Rust, platby, ISO 20022, postkvantová kryptografie"

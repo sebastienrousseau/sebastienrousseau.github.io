@@ -70,7 +70,7 @@
       "aria-label=\"Beranda Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/id/tentang/index.html\">Tentang</a></li>"
     ],
     [
@@ -123,7 +123,7 @@
     ],
     [
       "<a href=\"?/made-with-static-site-generator/index\\.html\"?>Made with Static Site Generator</a>",
-      "<a href=\"/id/dibuat-dengan-static-site-generator/index.html\">Conçu avec Static Site Generator</a>"
+      "<a href=\"/id/dibuat-dengan-static-site-generator/index.html\">Dibuat dengan Static Site Generator</a>"
     ],
     [
       "<a href=\"?/papers/index\\.html\"?>Papers</a>",
@@ -362,7 +362,7 @@
       "<li><a href=\"/id/riset/index.html\">Whitepaper dan laporan</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/id/studi-kasus/index.html\">Studi kasus dunia nyata</a></li>"
     ],
     [

@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau ホーム\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ja/nitsuite/index.html\">私について</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ja/kenkyu/index.html\">ホワイトペーパーとレポート</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ja/jirei-kenkyu/index.html\">実際の事例研究</a></li>"
     ],
     [

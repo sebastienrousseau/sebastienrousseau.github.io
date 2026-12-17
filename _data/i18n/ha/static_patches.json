@@ -496,6 +496,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Makaloli da aka lissafa</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Buɗaɗɗen tushe don bankuna, cibiyoyin kuɗi, manyan kamfanoni da ƙananan sana'o'i.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Buɗaɗɗen tushe don</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bankuna.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>cibiyoyin kuɗi.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>manyan kamfanoni.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>ƙananan sana'o'i.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Tuntube mu</a> <a class=\"pill ghost\" href=\"#catalog\">Bincika duk kayayyaki</a>"
     ]
   ]
 }

@@ -571,6 +571,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Artikel terindeks</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Sumber terbuka untuk bank, institusi kewangan, perusahaan besar dan perniagaan kecil.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Sumber terbuka untuk</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bank.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>institusi kewangan.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>perusahaan besar.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>perniagaan kecil.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Hubungi kami</a> <a class=\"pill ghost\" href=\"#catalog\">Layari semua produk</a>"
     ]
   ]
 }

@@ -70,7 +70,7 @@
       "aria-label=\"Ilé Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/yo/nipa-wa/index.html\">About</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/yo/iwadi/index.html\">Àwọn ìwé funfun àti ìròyìn</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/yo/iwadi-apeere/index.html\">Ìwádìí àpẹẹrẹ gidi</a></li>"
     ],
     [

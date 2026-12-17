@@ -20,45 +20,45 @@
   "_comment": "Indonesian static_pages.json — DRAFT pending native-speaker review. Derived from FR template with translation substitution; URL slugs adjusted (/fr/ -> /id/ + ID slug map).",
   "about": {
     "title": "Tentang — Sebastien Rousseau",
-    "subtitle": "Façonner l'avenir de la banque et des services financiers par l'intégration strategis de l'intelligence artificielle, de la cryptographie post-quantique et de la technologie blockchain.",
+    "subtitle": "Membentuk masa depan perbankan dan layanan keuangan melalui integrasi strategis kecerdasan buatan, kriptografi pasca-kuantum, dan teknologi blockchain.",
     "description": "Sebastien Rousseau, pemimpin senior bidang pembayaran dan layanan keuangan: AI terapan, migrasi ISO 20022, kriptografi pasca-kuantum, transformasi struktural pembayaran wholesale.",
-    "keywords": "Sebastien Rousseau, biographie, banque, paiements, IA, ISO 20022, cryptographie post-quantique, HSBC, PayPal, Barclays"
+    "keywords": "Sebastien Rousseau, biografi, perbankan, pembayaran, AI, ISO 20022, kriptografi pasca-kuantum, HSBC, PayPal, Barclays"
   },
   "papers": {
     "title": "Makalah — Sebastien Rousseau",
-    "subtitle": "Livres blancs industriels et recherche appliquée pour les dirigeants seniors en paiements et sécurité.",
-    "description": "Artikel, rapports et publications de Sebastien Rousseau di l'IA, les paiements ISO 20022 et la cryptographie post-quantique.",
-    "keywords": "publications, articles, rapports, recherche, ISO 20022, IA, cryptographie post-quantique"
+    "subtitle": "Whitepaper industri dan riset terapan untuk para pemimpin senior di bidang pembayaran dan keamanan.",
+    "description": "Artikel, laporan, dan publikasi Sebastien Rousseau tentang AI, pembayaran ISO 20022, dan kriptografi pasca-kuantum.",
+    "keywords": "publikasi, artikel, laporan, riset, ISO 20022, AI, kriptografi pasca-kuantum"
   },
   "projects": {
-    "title": "Proyek — Sebastien Rousseau",
-    "subtitle": "Proyek open source en Python, Rust et JavaScript pour l'avenir de la finance.",
-    "description": "Portfolio de bibliothèques open source Meintenues par Sebastien Rousseau pour les paiements, le règlement transfrontalier et la cryptographie résistante au quantique.",
-    "keywords": "projets open source, Python, Rust, paiements, ISO 20022, cryptographie post-quantique"
+    "title": "Open source untuk bank: pustaka ISO 20022 dan pasca-kuantum",
+    "subtitle": "Proyek open source dalam Python, Rust, dan JavaScript untuk masa depan keuangan.",
+    "description": "Portofolio pustaka open source yang dikelola Sebastien Rousseau untuk pembayaran, penyelesaian lintas batas, dan kriptografi tahan-kuantum.",
+    "keywords": "proyek open source, Python, Rust, pembayaran, ISO 20022, kriptografi pasca-kuantum"
   },
   "topics": {
     "title": "Topik — Sebastien Rousseau",
-    "subtitle": "Artikel sur l'IA, la cryptographie post-quantique, ISO 20022 et l'avenir des paiements.",
-    "description": "Explorez les analyses par thématique : IA appliquée, paiements ISO 20022, cryptographie post-quantique, et transformation des paiements wholesale.",
-    "keywords": "sujets, thématiques, IA, paiements, ISO 20022, cryptographie post-quantique"
+    "subtitle": "Artikel tentang AI, kriptografi pasca-kuantum, ISO 20022, dan masa depan pembayaran.",
+    "description": "Jelajahi analisis berdasarkan tema: AI terapan, pembayaran ISO 20022, kriptografi pasca-kuantum, dan transformasi pembayaran grosir.",
+    "keywords": "topik, tema, AI, pembayaran, ISO 20022, kriptografi pasca-kuantum"
   },
   "tags": {
     "title": "Label — Sebastien Rousseau",
-    "subtitle": "Parcourez le site par thème : IA, paiements, cryptographie post-quantique, open source.",
-    "description": "Parcourez les articles par étiquette : IA, ISO 20022, blockchain, cryptographie post-quantique et bien plus.",
-    "keywords": "étiquettes, tags, navigation par sujet"
+    "subtitle": "Jelajahi situs berdasarkan tema: AI, pembayaran, kriptografi pasca-kuantum, open source.",
+    "description": "Jelajahi artikel berdasarkan label: AI, ISO 20022, blockchain, kriptografi pasca-kuantum, dan lainnya.",
+    "keywords": "label, tag, navigasi berdasarkan topik"
   },
   "contact": {
     "title": "Hubungi saya — Sebastien Rousseau",
-    "subtitle": "Une question ou un besoin de conseil ? Hubungi saya.",
-    "description": "Entrez en contact avec Sebastien Rousseau pour les conseils en transformation des paiements, la migration ISO 20022 ou la stratégie post-quantique.",
-    "keywords": "contact, conseil, paiements, ISO 20022, cryptographie post-quantique"
+    "subtitle": "Ada pertanyaan atau butuh saran? Hubungi saya.",
+    "description": "Hubungi Sebastien Rousseau untuk konsultasi transformasi pembayaran, migrasi ISO 20022, atau strategi pasca-kuantum.",
+    "keywords": "kontak, konsultasi, pembayaran, ISO 20022, kriptografi pasca-kuantum"
   },
   "accessibility": {
     "title": "Aksesibilitas — Sebastien Rousseau",
-    "subtitle": "Engagé pour l'accessibilité numérique des personnes en situation de handicap.",
-    "description": "Déclaration d'accessibilité : conformité WCAG 2.2 AA, principes inclusifs, retour d'expérience et coordonnées de signalement.",
-    "keywords": "accessibilité, WCAG, conformité, inclusion numérique, audit"
+    "subtitle": "Berkomitmen pada aksesibilitas digital bagi penyandang disabilitas.",
+    "description": "Pernyataan aksesibilitas: kesesuaian WCAG 2.2 AA, prinsip inklusif, masukan, dan informasi kontak untuk pelaporan.",
+    "keywords": "aksesibilitas, WCAG, kesesuaian, inklusi digital, audit"
   },
   "privacy": {
     "title": "Kebijakan privasi — Sebastien Rousseau",
@@ -68,14 +68,14 @@
   },
   "terms": {
     "title": "Syarat penggunaan — Sebastien Rousseau",
-    "subtitle": "Syarat générales d'utilisation du site.",
-    "description": "Syarat générales d'utilisation du site sebastienrousseau.com : licence du contenu, restrictions, marques et juridiction.",
-    "keywords": "conditions, mentions légales, licence, copyright"
+    "subtitle": "Syarat dan ketentuan umum penggunaan situs.",
+    "description": "Syarat dan ketentuan umum penggunaan situs sebastienrousseau.com: lisensi konten, batasan, merek dagang, dan yurisdiksi.",
+    "keywords": "syarat, ketentuan hukum, lisensi, hak cipta"
   },
   "made-with-static-site-generator": {
     "title": "Dibuat dengan Static Site Generator — Sebastien Rousseau",
-    "subtitle": "Découvrez comment utiliser le générateur de sites statiques de nouvelle génération.",
-    "description": "Ce site est conçu avec Static Site Generator, un générateur de sites statiques en Rust optimisé pour la performance et le SEO.",
+    "subtitle": "Pelajari cara menggunakan generator situs statis generasi baru.",
+    "description": "Situs ini dibangun dengan Static Site Generator, generator situs statis berbasis Rust yang dioptimalkan untuk performa dan SEO.",
     "keywords": "Static Site Generator, SSG, Rust, performance, SEO"
   },
   "playlists": {
@@ -86,20 +86,20 @@
   },
   "404": {
     "title": "Halaman tidak ditemukan — Sebastien Rousseau",
-    "subtitle": "Désolé, cette page est introuvable.",
-    "description": "La page demandée est introuvable. Retournez à l'beranda ou utilisez la recherche.",
-    "keywords": "404, page introuvable"
+    "subtitle": "Maaf, halaman ini tidak dapat ditemukan.",
+    "description": "Halaman yang diminta tidak ditemukan. Kembali ke beranda atau gunakan pencarian.",
+    "keywords": "404, halaman tidak ditemukan"
   },
   "offline": {
     "title": "Luring — Sebastien Rousseau",
-    "subtitle": "Vérifiez votre connexion et réessayez.",
-    "description": "Vous êtes hors ligne. Reconnectez-vous pour accéder au contenu.",
-    "keywords": "hors ligne, PWA"
+    "subtitle": "Periksa koneksi Anda dan coba lagi.",
+    "description": "Anda sedang luring. Sambungkan kembali untuk mengakses konten.",
+    "keywords": "luring, PWA"
   },
   "thanks": {
     "title": "Terima kasih — Sebastien Rousseau",
-    "subtitle": "Merci de m'avoir contacté !",
-    "description": "Merci de votre message. Je reviendrai vers vous très bientôt.",
-    "keywords": "merci"
+    "subtitle": "Terima kasih telah menghubungi saya!",
+    "description": "Terima kasih atas pesan Anda. Saya akan segera membalas.",
+    "keywords": "terima kasih"
   }
 }

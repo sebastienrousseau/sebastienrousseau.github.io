@@ -70,7 +70,7 @@
       "aria-label=\"Pagina principală Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ro/despre/index.html\">About</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ro/cercetare/index.html\">Whitepapere și rapoarte</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ro/studii-de-caz/index.html\">Studii de caz reale</a></li>"
     ],
     [

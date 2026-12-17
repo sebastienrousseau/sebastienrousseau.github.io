@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Informări lunare pentru arhitecți bancari seniori.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">Inteligență artificială, plăți și securitate cuantică, explicate clar.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Explorează bibliotecile ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Explorează bibliotecile ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Vezi primitivele post-cuantice"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Vezi instrumentele"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Răsfoiește jurnalul de modificări"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Securizăm viitorul sistemului bancar.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Senior Product Manager, plăți wholesale și API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Membru al grupului de lucru EPAA pentru securitate cuantică</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Londra · UTC/BST în timp real · Latice NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Plăți rezistente la atacuri cuantice.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">De la conștientizare la acțiune.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Pe Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Trei publicații, un singur birou.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Fiecare articol de aici este publicat și pe Medium, în publicația dedicată domeniului său, cu un link către original.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Publicație Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">IA agentică, riscul de model și guvernanța IA pentru bănci și plăți. Fiecare articol de acolo trimite la originalul de aici.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Criptografie post-cuantică, cripto-agilitate și plăți rezistente la atacuri cuantice. Fiecare articol de acolo trimite la originalul de aici.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Platforme cloud-native, reziliență DORA și infrastructură bancară open source. Fiecare articol de acolo trimite la originalul de aici.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Adresă de e-mail</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Expert în IA, servicii bancare și financiare · Senior Product Manager, plăți wholesale și API la HSBC Commercial &amp; Investment Bank · IA aplicată · ISO 20022 · Criptografie post-cuantică</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Londra, Regatul Unit</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Londra</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Due diligence pentru IA · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Întrerupe videoclipul\" data-label-play=\"Redă videoclipul\" hidden>Întrerupe videoclipul</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Continuarea sa din noiembrie 2026, <em>From Awareness to Action</em>, arată ce presupune pregătirea chiar acum: un director executiv responsabil, o primă evaluare limitată și un flux de plăți urmărit de la un capăt la altul.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Creator al <a href=\"\\g<1>\">\\g<2> de pachete open source</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Videoclip de \\g<1>, de pe \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Articole pe Medium: \\g<1></p>"
     ]
   ]
 }

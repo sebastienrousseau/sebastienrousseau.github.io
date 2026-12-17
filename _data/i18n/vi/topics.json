@@ -13,8 +13,8 @@
     "lede": "AI tạo sinh, LLM đa phương thức, giọng nói và mô hình lời nói — cùng cách chúng định hình lại vận hành ngân hàng, dịch vụ khách hàng và kỹ thuật sản phẩm tại các tổ chức hàng đầu."
   },
   "rust-open-source": {
-    "title": "Rust & Mã nguồn mở",
-    "lede": "Các thư viện Rust mã nguồn mở mà tôi viết và bảo trì: ghi nhật ký, sinh mã, ngày-giờ, nguyên thuỷ mật mã, KEM dựa trên Kyber và một bộ tạo trang tĩnh viết bằng Rust."
+    "title": "Mã nguồn mở và công cụ phát triển",
+    "lede": "Bài viết và phân tích: Mã nguồn mở và công cụ phát triển."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & Tài sản số",
@@ -72,15 +72,39 @@
     {
       "name": "Nguồn mở và tay nghề",
       "lede": "Thư viện Rust, các nguyên thủy blockchain, và kỷ luật kỹ thuật nguồn mở đứng sau chúng."
+    },
+    {
+      "name": "Khoa học và văn hóa",
+      "lede": "Bài viết và phân tích: Khoa học và văn hóa."
     }
   ],
-  "_hub_lede": "Bốn trụ cột, mười bốn cụm chủ đề, mọi bài viết có ngày tháng. Chọn một sợi chỉ và lần theo nó xuyên suốt kho lưu trữ.",
+  "_hub_lede": "Chọn một sợi chỉ và lần theo nó xuyên suốt kho lưu trữ.",
   "_banner_word": "biểu ngữ chủ đề",
   "_kpi": [
     "Trụ cột",
     "Cụm chủ đề",
-    "Bài viết đã lập chỉ mục"
+    "Bài viết theo chủ đề"
   ],
   "_article_count": "{n} bài viết",
-  "_pillar_kicker": "TRỤ CỘT"
+  "_pillar_kicker": "TRỤ CỘT",
+  "open-finance-digital-identity": {
+    "title": "Tài chính mở và danh tính số",
+    "lede": "Bài viết và phân tích: Tài chính mở và danh tính số."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "An ninh mạng và kỹ thuật bảo mật",
+    "lede": "Bài viết và phân tích: An ninh mạng và kỹ thuật bảo mật."
+  },
+  "quantum-computing-science": {
+    "title": "Điện toán lượng tử và khoa học",
+    "lede": "Bài viết và phân tích: Điện toán lượng tử và khoa học."
+  },
+  "physical-ai-robotics": {
+    "title": "AI vật lý và robot",
+    "lede": "Bài viết và phân tích: AI vật lý và robot."
+  },
+  "culture-society": {
+    "title": "Văn hóa và xã hội",
+    "lede": "Bài viết và phân tích: Văn hóa và xã hội."
+  }
 }

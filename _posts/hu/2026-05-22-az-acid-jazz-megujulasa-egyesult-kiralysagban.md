@@ -1,6 +1,6 @@
 ---
 title: "Az acid jazz megújulása az Egyesült Királyságban: 2026-os előadók, koncertek, albumok és a groove-vezérelt élő kultúra visszatérése"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "Az acid jazz megújul az Egyesült Királyságban, a legendás előadók, az Acid Jazz Records kiadványai, a jazz-funk fesztiválok, a soul-jazz közönség, a Hammond-vezérelt élő koncertek és a groove-ot a színtér középpontjába visszahozó fiatalabb brit jazzmuzsikusok keverékén keresztül."
 description: "Az acid jazz 2026-os brit megújulása látható az Acid Jazz Records kiadványaiban, a Bangs & Talbotnál, a Brand New Heaviesnál Gallianóval, a James Taylor Quartetnél a Ronnie Scott’sban, a Mostly Jazz Funk & Soul Festivalon, valamint a tágabb brit jazzszíntér megújult étvágyában a groove, a soul, a funk és a táncparketti muzsikálás iránt."
 date: "May 22, 2026"

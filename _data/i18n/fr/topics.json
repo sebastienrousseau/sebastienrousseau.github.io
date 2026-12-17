@@ -13,8 +13,8 @@
     "lede": "IA générative, LLM multimodaux, voix et modèles de parole — et comment ils redessinent les opérations bancaires, le service client et l'ingénierie produit dans les institutions de premier rang."
   },
   "rust-open-source": {
-    "title": "Rust et open source",
-    "lede": "Bibliothèques Rust open source que j'écris et maintiens : journalisation, génération de code, date-heure, primitives cryptographiques, KEM basé sur Kyber, et un générateur de sites statiques Rust."
+    "title": "Logiciels libres et outils de développement",
+    "lede": "Bibliothèques libres, infrastructures et outils de développement : cryptographie Rust, génération HTML accessible et postes de travail sécurisés."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & Actifs numériques",
@@ -72,15 +72,39 @@
     {
       "name": "Open source et artisanat",
       "lede": "Bibliothèques Rust, primitives blockchain, et la discipline d'ingénierie open source qui les sous-tend."
+    },
+    {
+      "name": "Sciences et culture",
+      "lede": "Articles et analyses : Sciences et culture."
     }
   ],
-  "_hub_lede": "Quatre piliers, quatorze grappes thématiques, chaque article daté. Choisissez un fil et suivez-le à travers les archives.",
+  "_hub_lede": "Choisissez un fil et suivez-le à travers les archives.",
   "_banner_word": "bannière du sujet",
   "_kpi": [
     "Piliers",
     "Grappes thématiques",
-    "Articles indexés"
+    "Articles dans les sujets"
   ],
   "_article_count": "{n} article(s)",
-  "_pillar_kicker": "PILIER"
+  "_pillar_kicker": "PILIER",
+  "open-finance-digital-identity": {
+    "title": "Finance ouverte et identité numérique",
+    "lede": "API bancaires, partage des données financières et portefeuilles numériques : analyses de FiDA, eIDAS et des choix proposés aux banques et à leurs clients."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cybersécurité et ingénierie sécurisée",
+    "lede": "Sécuriser les infrastructures financières et les logiciels : tests fondés sur les menaces, inventaires cryptographiques et outils de développement résilients."
+  },
+  "quantum-computing-science": {
+    "title": "Informatique quantique et sciences",
+    "lede": "Algorithmes quantiques et physique émergente, des expériences financières avec Qiskit aux horloges nucléaires et à l’holographie céleste."
+  },
+  "physical-ai-robotics": {
+    "title": "IA physique et robotique",
+    "lede": "Robotique, modèles ouverts et calcul en mémoire : analyses de l’automatisation industrielle et de ses effets sur le travail."
+  },
+  "culture-society": {
+    "title": "Culture et société",
+    "lede": "Créativité, éducation, musique et effets sociaux des technologies, de la photographie par IA à la scène acid jazz britannique."
+  }
 }

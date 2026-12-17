@@ -265,8 +265,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">సీనియర్ బ్యాంకింగ్ ఆర్కిటెక్ట్‌ల కోసం నెలవారీ బ్రీఫింగ్‌లు.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">ఏఐ, చెల్లింపులు మరియు క్వాంటం భద్రత, స్పష్టంగా.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -363,6 +363,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 లైబ్రరీలను అన్వేషించండి <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 లైబ్రరీలను అన్వేషించండి"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">పోస్ట్-క్వాంటం ప్రిమిటివ్‌లను చూడండి"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">టూలింగ్‌ను చూడండి"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">మార్పుల చిట్టాను చూడండి"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">బ్యాంకింగ్ భవిష్యత్తును సురక్షితం చేయడం.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">సీనియర్ ప్రొడక్ట్ మేనేజర్, హోల్‌సేల్ చెల్లింపులు &amp; API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA క్వాంటం-సురక్షిత వర్కింగ్ గ్రూప్ సభ్యుడు</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">లండన్ · లైవ్ UTC/BST · NIST FIPS 203 (ML-KEM) లాటిస్</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">క్వాంటం-సురక్షిత చెల్లింపులు.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">అవగాహన నుండి ఆచరణ వరకు.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Mediumలో</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">మూడు ప్రచురణలు, ఒకే డెస్క్.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">ఇక్కడి ప్రతి ఆర్టికల్ దాని రంగానికి చెందిన Medium ప్రచురణలో కూడా ప్రచురించబడుతుంది, అసలు ఆర్టికల్‌కు తిరిగి లింక్‌తో.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium ప్రచురణ</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">బ్యాంకులు మరియు చెల్లింపుల కోసం ఏజెంటిక్ AI, మోడల్ రిస్క్ మరియు AI గవర్నెన్స్. అక్కడి ప్రతి ఆర్టికల్ ఇక్కడి అసలు ఆర్టికల్‌కు తిరిగి లింక్ చేస్తుంది.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">పోస్ట్-క్వాంటం క్రిప్టోగ్రఫీ, క్రిప్టో-ఎజిలిటీ మరియు క్వాంటం-సురక్షిత చెల్లింపులు. అక్కడి ప్రతి ఆర్టికల్ ఇక్కడి అసలు ఆర్టికల్‌కు తిరిగి లింక్ చేస్తుంది.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">క్లౌడ్-నేటివ్ ప్లాట్‌ఫామ్‌లు, DORA స్థితిస్థాపకత మరియు ఓపెన్ సోర్స్ బ్యాంకింగ్ మౌలిక సదుపాయాలు. అక్కడి ప్రతి ఆర్టికల్ ఇక్కడి అసలు ఆర్టికల్‌కు తిరిగి లింక్ చేస్తుంది.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">ఈమెయిల్ చిరునామా</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">AI, బ్యాంకింగ్ &amp; ఆర్థిక సేవల నిపుణుడు · HSBC Commercial &amp; Investment Bankలో సీనియర్ ప్రొడక్ట్ మేనేజర్, హోల్‌సేల్ చెల్లింపులు &amp; API · అనువర్తిత AI · ISO 20022 · పోస్ట్-క్వాంటం క్రిప్టోగ్రఫీ</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">లండన్, యునైటెడ్ కింగ్‌డమ్</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · లండన్</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">AI డ్యూ డిలిజెన్స్ · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"వీడియోను పాజ్ చేయండి\" data-label-play=\"వీడియోను ప్లే చేయండి\" hidden>వీడియోను పాజ్ చేయండి</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">నవంబర్ 2026లో వచ్చిన దాని తదుపరి పత్రం, <em>From Awareness to Action</em>, సంసిద్ధతకు ఇప్పుడే ఏమి అవసరమో వివరిస్తుంది: జవాబుదారీగా ఉండే ఒక ఎగ్జిక్యూటివ్, పరిమిత ప్రాథమిక అంచనా, మరియు మొదటి నుండి చివరి వరకు ట్రేస్ చేసిన ఒక చెల్లింపు ప్రవాహం.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">\\g<2> ఓపెన్ సోర్స్ ప్యాకేజీల</a> సృష్టికర్త"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">\\g<2> నుండి \\g<1> రూపొందించిన వీడియో.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Mediumలో \\g<1> ఆర్టికల్‌లు</p>"
     ]
   ]
 }

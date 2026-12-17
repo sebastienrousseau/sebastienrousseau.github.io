@@ -73,7 +73,7 @@
     "keywords": "aviso de privacidade, UK GDPR, PECR, formulário de contato, Formspree, reCAPTCHA, contagens anônimas, cookies, armazenamento local, direitos sobre os dados, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Projetos — Sebastien Rousseau",
+    "title": "Código aberto para bancos: bibliotecas ISO 20022 e pós-quânticas",
     "subtitle": "Projetos de código aberto em Python, Rust e JavaScript para o futuro das finanças.",
     "description": "Portfólio de bibliotecas de código aberto que Sebastien Rousseau mantém para pagamentos, liquidação transfronteiriça e criptografia resistente ao quântico.",
     "keywords": "projetos de código aberto, Python, Rust, pagamentos, ISO 20022, criptografia pós-quântica"

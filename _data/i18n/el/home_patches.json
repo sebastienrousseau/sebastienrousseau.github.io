@@ -265,8 +265,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Μηνιαίες ενημερώσεις για ανώτερους αρχιτέκτονες τραπεζικών συστημάτων.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">Τεχνητή νοημοσύνη, πληρωμές και κβαντική ασφάλεια, με σαφήνεια.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -363,6 +363,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Εξερευνήστε τις βιβλιοθήκες ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Εξερευνήστε τις βιβλιοθήκες ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Δείτε τα μετακβαντικά κρυπτογραφικά δομικά στοιχεία"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Δείτε τα εργαλεία"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Περιηγηθείτε στο αρχείο αλλαγών"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Ασφαλίζοντας το μέλλον των τραπεζικών υπηρεσιών.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Senior Product Manager, Πληρωμές Χονδρικής και API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Μέλος της ομάδας εργασίας της EPAA για πληρωμές ανθεκτικές στο κβαντικό</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Λονδίνο · Ζωντανή ώρα UTC/BST · Πλέγμα NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Πληρωμές ανθεκτικές στο κβαντικό.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Από την επίγνωση στη δράση.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Στο Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Τρεις εκδόσεις, ένα γραφείο.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Κάθε άρθρο εδώ δημοσιεύεται επίσης στο Medium, στην έκδοση του αντίστοιχου πεδίου, με σύνδεσμο προς το πρωτότυπο.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Έκδοση στο Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Πρακτορική τεχνητή νοημοσύνη, κίνδυνος μοντέλων και διακυβέρνηση της τεχνητής νοημοσύνης για τράπεζες και πληρωμές. Κάθε άρθρο εκεί παραπέμπει στο πρωτότυπό του εδώ.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Μετακβαντική κρυπτογραφία, κρυπτογραφική ευελιξία και πληρωμές ανθεκτικές στο κβαντικό. Κάθε άρθρο εκεί παραπέμπει στο πρωτότυπό του εδώ.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Εγγενείς πλατφόρμες cloud, ανθεκτικότητα κατά DORA και τραπεζική υποδομή ανοιχτού κώδικα. Κάθε άρθρο εκεί παραπέμπει στο πρωτότυπό του εδώ.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Διεύθυνση email</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Ειδικός σε τεχνητή νοημοσύνη, τραπεζικές και χρηματοοικονομικές υπηρεσίες · Senior Product Manager, Πληρωμές Χονδρικής και API στην HSBC Commercial &amp; Investment Bank · Εφαρμοσμένη τεχνητή νοημοσύνη · ISO 20022 · Μετακβαντική κρυπτογραφία</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Λονδίνο, Ηνωμένο Βασίλειο</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Λονδίνο</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Due diligence τεχνητής νοημοσύνης · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Παύση βίντεο\" data-label-play=\"Αναπαραγωγή βίντεο\" hidden>Παύση βίντεο</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Η συνέχειά της τον Νοέμβριο του 2026, <em>From Awareness to Action</em>, ορίζει τι απαιτεί η ετοιμότητα ήδη από σήμερα: ένα υπεύθυνο ανώτερο στέλεχος, μια περιορισμένη αρχική αξιολόγηση και μία ροή πληρωμών που ιχνηλατείται από άκρο σε άκρο.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Δημιουργός <a href=\"\\g<1>\">\\g<2> πακέτων ανοιχτού κώδικα</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Βίντεο από \\g<1> στο \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> άρθρα στο Medium</p>"
     ]
   ]
 }

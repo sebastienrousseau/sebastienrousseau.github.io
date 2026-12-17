@@ -70,7 +70,7 @@
       "aria-label=\"Home ni Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/fil/tungkol-sa-akin/index.html\">Tungkol</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/fil/pananaliksik/index.html\">Mga whitepaper at ulat</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/fil/mga-case-study/index.html\">Mga case study mula sa totoong mundo</a></li>"
     ],
     [

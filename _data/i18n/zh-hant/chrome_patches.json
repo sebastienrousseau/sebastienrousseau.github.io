@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau 首頁\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/zh-hant/guanyu-tw/index.html\">關於</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/zh-hant/yanjiu-tw/index.html\">白皮書與報告</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/zh-hant/anli-yanjiu/index.html\">真實案例研究</a></li>"
     ],
     [

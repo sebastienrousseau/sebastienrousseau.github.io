@@ -69,7 +69,7 @@
       "aria-label=\"Sebastien Rousseau मुख्यपृष्ठ\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/mr/about/index.html\">विषयी</a></li>"
     ],
     [
@@ -361,7 +361,7 @@
       "<li><a href=\"/mr/research/index.html\">व्हाइटपेपर आणि अहवाल</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/mr/case-studies/index.html\">वास्तविक केस स्टडीज</a></li>"
     ],
     [

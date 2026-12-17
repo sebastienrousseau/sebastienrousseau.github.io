@@ -524,6 +524,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Проиндексированные статьи</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source для банков, финансовых организаций, крупного и малого бизнеса.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source для</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>банков.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>финансовых организаций.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>крупного бизнеса.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>малого бизнеса.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Связаться с нами</a> <a class=\"pill ghost\" href=\"#catalog\">Просмотреть все продукты</a>"
     ]
   ]
 }

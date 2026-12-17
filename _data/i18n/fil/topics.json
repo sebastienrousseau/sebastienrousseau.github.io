@@ -13,8 +13,8 @@
     "lede": "Generative AI, multimodal LLMs, at mga voice at speech model — at kung paano nito muling hinuhubog ang banking operations, customer service at product engineering sa mga Tier-1 na institusyon."
   },
   "rust-open-source": {
-    "title": "Rust at Open Source",
-    "lede": "Mga open-source na Rust library na pinananatili ko: logging, code generation, date and time, cryptographic primitives, Kyber-based KEM, at isang Rust-based static site generator."
+    "title": "Open source at mga tool ng developer",
+    "lede": "Mga artikulo at pagsusuri: Open source at mga tool ng developer."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain at Mga Digital Asset",
@@ -72,15 +72,39 @@
     {
       "name": "Open source at sining",
       "lede": "Mga aklatang Rust, mga primitibo ng blockchain, at ang disiplinang pang-inhinyeriya na open source sa likod nila."
+    },
+    {
+      "name": "Agham at kultura",
+      "lede": "Mga artikulo at pagsusuri: Agham at kultura."
     }
   ],
-  "_hub_lede": "Apat na haligi, labing-apat na kumpol ng paksa, bawat artikulong may petsa. Pumili ng isang hibla at sundan ito sa buong arkibo.",
+  "_hub_lede": "Pumili ng isang hibla at sundan ito sa buong arkibo.",
   "_banner_word": "banner ng paksa",
   "_kpi": [
     "Mga haligi",
     "Mga kumpol ng paksa",
-    "Mga naka-index na artikulo"
+    "Mga artikulo sa paksa"
   ],
   "_article_count": "{n} (na) artikulo",
-  "_pillar_kicker": "HALIGI"
+  "_pillar_kicker": "HALIGI",
+  "open-finance-digital-identity": {
+    "title": "Bukas na pananalapi at digital na identidad",
+    "lede": "Mga artikulo at pagsusuri: Bukas na pananalapi at digital na identidad."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Seguridad sa cyber at ligtas na engineering",
+    "lede": "Mga artikulo at pagsusuri: Seguridad sa cyber at ligtas na engineering."
+  },
+  "quantum-computing-science": {
+    "title": "Quantum computing at agham",
+    "lede": "Mga artikulo at pagsusuri: Quantum computing at agham."
+  },
+  "physical-ai-robotics": {
+    "title": "Pisikal na AI at robotics",
+    "lede": "Mga artikulo at pagsusuri: Pisikal na AI at robotics."
+  },
+  "culture-society": {
+    "title": "Kultura at lipunan",
+    "lede": "Mga artikulo at pagsusuri: Kultura at lipunan."
+  }
 }

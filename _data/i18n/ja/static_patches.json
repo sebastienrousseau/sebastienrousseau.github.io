@@ -492,6 +492,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">索引済み記事</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"銀行、金融機関、大企業、中小企業のためのオープンソース。\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">オープンソースを、</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>銀行に。</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>金融機関に。</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>大企業に。</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>中小企業に。</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">お問い合わせ</a> <a class=\"pill ghost\" href=\"#catalog\">すべての製品を見る</a>"
     ]
   ]
 }

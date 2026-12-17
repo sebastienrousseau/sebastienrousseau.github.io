@@ -492,6 +492,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Àwọn àpilẹ̀kọ tí a tò</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Orísun ṣíṣí fún àwọn ilé-ìfowópamọ́, àwọn ilé-iṣẹ́ ìṣúná, àwọn ilé-iṣẹ́ ńlá àti àwọn òwò kékeré.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Orísun ṣíṣí fún</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>àwọn ilé-ìfowópamọ́.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>àwọn ilé-iṣẹ́ ìṣúná.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>àwọn ilé-iṣẹ́ ńlá.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>àwọn òwò kékeré.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Bá wa sọ̀rọ̀</a> <a class=\"pill ghost\" href=\"#catalog\">Wo gbogbo àwọn ọjà</a>"
     ]
   ]
 }

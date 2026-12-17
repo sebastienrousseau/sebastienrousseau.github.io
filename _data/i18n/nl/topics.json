@@ -13,8 +13,8 @@
     "lede": "Generatieve AI, multimodale LLM's, taal- en spraakmodellen — en hoe ze bankoperaties, klantenservice en productontwikkeling bij Tier-1-instellingen opnieuw vormgeven."
   },
   "rust-open-source": {
-    "title": "Rust & open source",
-    "lede": "Open-source Rust-bibliotheken die ik onderhoud: logging, codegeneratie, datum/tijd, cryptografische primitieven, een op Kyber gebaseerd KEM en een statische sitegenerator in Rust."
+    "title": "Open source en ontwikkelaarstools",
+    "lede": "Artikelen en analyses: Open source en ontwikkelaarstools."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & digitale activa",
@@ -72,15 +72,39 @@
     {
       "name": "Opensource en vakmanschap",
       "lede": "Rust-bibliotheken, blockchain-primitieven en de opensource-engineeringdiscipline erachter."
+    },
+    {
+      "name": "Wetenschap en cultuur",
+      "lede": "Artikelen en analyses: Wetenschap en cultuur."
     }
   ],
-  "_hub_lede": "Vier pijlers, veertien themaclusters, elk gedateerd artikel. Kies een draad en volg die door het archief.",
+  "_hub_lede": "Kies een draad en volg die door het archief.",
   "_banner_word": "themabanner",
   "_kpi": [
     "Pijlers",
     "Themaclusters",
-    "Geïndexeerde artikelen"
+    "Artikelen in onderwerpen"
   ],
   "_article_count": "{n} artikel(en)",
-  "_pillar_kicker": "PIJLER"
+  "_pillar_kicker": "PIJLER",
+  "open-finance-digital-identity": {
+    "title": "Open finance en digitale identiteit",
+    "lede": "Artikelen en analyses: Open finance en digitale identiteit."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cyberbeveiliging en veilige ontwikkeling",
+    "lede": "Artikelen en analyses: Cyberbeveiliging en veilige ontwikkeling."
+  },
+  "quantum-computing-science": {
+    "title": "Quantumcomputing en wetenschap",
+    "lede": "Artikelen en analyses: Quantumcomputing en wetenschap."
+  },
+  "physical-ai-robotics": {
+    "title": "Fysieke AI en robotica",
+    "lede": "Artikelen en analyses: Fysieke AI en robotica."
+  },
+  "culture-society": {
+    "title": "Cultuur en samenleving",
+    "lede": "Artikelen en analyses: Cultuur en samenleving."
+  }
 }

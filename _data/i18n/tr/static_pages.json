@@ -73,7 +73,7 @@
     "keywords": "gizlilik bildirimi, UK GDPR, PECR, iletişim formu, Formspree, reCAPTCHA, anonim sayımlar, çerezler, yerel depolama, veri hakları, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Projeler — Sebastien Rousseau",
+    "title": "Bankalar için açık kaynak: ISO 20022 ve post-kuantum kütüphaneler",
     "subtitle": "Finansın geleceği için Python, Rust ve JavaScript'te açık kaynak projeler.",
     "description": "Sebastien Rousseau'nun ödemeler, sınır ötesi mutabakat ve kuantuma dayanıklı kriptografi için sürdürdüğü açık kaynak kütüphane portföyü.",
     "keywords": "açık kaynak projeler, Python, Rust, ödemeler, ISO 20022, post-kuantum kriptografi"

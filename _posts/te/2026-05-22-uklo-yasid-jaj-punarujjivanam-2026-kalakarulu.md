@@ -1,6 +1,6 @@
 ---
 title: "UKలో యాసిడ్ జాజ్ పునరుజ్జీవనం: 2026 కళాకారులు, కచేరీలు, ఆల్బమ్‌లు, మరియు గ్రూవ్-ఆధారిత లైవ్ సంస్కృతి తిరిగిరాక"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "UKలో యాసిడ్ జాజ్ లెగసీ కళాకారులు, Acid Jazz Records విడుదలలు, జాజ్-ఫంక్ ఫెస్టివల్‌లు, సోల్-జాజ్ ప్రేక్షకులు, Hammond-ఆధారిత లైవ్ ప్రదర్శనలు, మరియు గ్రూవ్‌ను తిరిగి దృశ్యం మధ్యలోకి తీసుకువస్తున్న యువ UK జాజ్ సంగీతకారుల మిశ్రమం ద్వారా పునరుజ్జీవనం చెందుతోంది."
 description: "2026లో UK యాసిడ్ జాజ్ పునరుజ్జీవనం Acid Jazz Records విడుదలలు, Bangs & Talbot, Galliano తో Brand New Heavies, Ronnie Scott’s వద్ద James Taylor Quartet, Mostly Jazz Funk & Soul Festival, మరియు గ్రూవ్, సోల్, ఫంక్ మరియు డ్యాన్స్-ఫ్లోర్ సంగీత నైపుణ్యం పట్ల విస్తృత UK జాజ్ దృశ్యం యొక్క నూతన ఆసక్తిలో స్పష్టంగా కనిపిస్తుంది."
 date: "May 22, 2026"

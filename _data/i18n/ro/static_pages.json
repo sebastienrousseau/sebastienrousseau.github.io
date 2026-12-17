@@ -81,7 +81,7 @@
     "_draft": true
   },
   "projects": {
-    "title": "Proiecte — Sebastien Rousseau",
+    "title": "Open source pentru bănci: biblioteci ISO 20022 și post-cuantice",
     "subtitle": "Proiecte open source în Python, Rust și JavaScript pentru viitorul finanțelor.",
     "description": "Portofoliu de biblioteci open source întreținute de Sebastien Rousseau pentru plăți, decontare transfrontalieră și criptografie rezistentă la atacuri cuantice.",
     "keywords": "proiecte open source, Python, Rust, plăți, ISO 20022, criptografie post-cuantică",

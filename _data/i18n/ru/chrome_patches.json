@@ -70,7 +70,7 @@
       "aria-label=\"Главная страница Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/ru/o-mne/index.html\">Обо мне</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/ru/issledovaniya/index.html\">Белые книги и отчёты</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/ru/kejs-stadi/index.html\">Реальные кейс-стади</a></li>"
     ],
     [

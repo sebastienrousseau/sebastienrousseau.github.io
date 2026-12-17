@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Briefings mensuels pour architectes bancaires seniors.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">IA, paiements et sécurité quantique, en clair.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Explorer les bibliothèques ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Explorer les bibliothèques ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Voir les primitives post-quantiques"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Voir les outils"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Parcourir le journal des modifications"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Sécuriser l'avenir de la banque.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Senior Product Manager, Paiements wholesale et API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Membre du groupe de travail Quantum-Safe de l'EPAA</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Londres · UTC/BST en direct · Réseau euclidien NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Paiements résistants au quantique.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">De la prise de conscience à l'action.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Sur Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Trois publications, un seul bureau.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Chaque article publié ici l'est aussi sur Medium, dans la publication consacrée à son domaine, avec un lien vers l'original.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Publication Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">IA agentique, risque de modèle et gouvernance de l'IA pour les banques et les paiements. Chaque article publié là-bas renvoie à son original ici.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Cryptographie post-quantique, crypto-agilité et paiements résistants au quantique. Chaque article publié là-bas renvoie à son original ici.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Plateformes cloud-native, résilience DORA et infrastructure bancaire open source. Chaque article publié là-bas renvoie à son original ici.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Adresse e-mail</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Expert en IA, banque et services financiers · Senior Product Manager, Paiements wholesale et API chez HSBC Commercial &amp; Investment Bank · IA appliquée · ISO 20022 · Cryptographie post-quantique</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Londres, Royaume-Uni</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Londres</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Due diligence IA · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Mettre la vidéo en pause\" data-label-play=\"Lire la vidéo\" hidden>Mettre la vidéo en pause</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Sa suite de novembre 2026, <em>From Awareness to Action</em>, précise ce que la préparation exige dès maintenant : un dirigeant responsable, une première évaluation circonscrite et un flux de paiement tracé de bout en bout.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Créateur de <a href=\"\\g<1>\">\\g<2> paquets open source</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Vidéo de \\g<1> sur \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> articles sur Medium</p>"
     ]
   ]
 }

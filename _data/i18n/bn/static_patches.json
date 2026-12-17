@@ -500,6 +500,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">সূচিভুক্ত লেখা</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"ব্যাংক, আর্থিক প্রতিষ্ঠান, বড় ব্যবসা ও ছোট ব্যবসার জন্য ওপেন সোর্স।\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">ওপেন সোর্স</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>ব্যাংকের জন্য।</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>আর্থিক প্রতিষ্ঠানের জন্য।</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>বড় ব্যবসার জন্য।</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>ছোট ব্যবসার জন্য।</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">আমাদের সঙ্গে কথা বলুন</a> <a class=\"pill ghost\" href=\"#catalog\">সব পণ্য ব্রাউজ করুন</a>"
     ]
   ]
 }

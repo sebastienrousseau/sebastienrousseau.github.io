@@ -13,8 +13,8 @@
     "lede": "AI mai samar da abu, manyan LLM masu yanayi da yawa, murya da samfuran magana — da yadda suke sake gyara ayyukan banki, kula da abokin ciniki da injiniyan samfur a manyan cibiyoyi."
   },
   "rust-open-source": {
-    "title": "Rust da Buɗaɗɗen Tushe",
-    "lede": "Ɗakunan karatu na Rust buɗaɗɗun tushe da na rubuta kuma nake kulawa: logging, samar da kod, kwanan wata da lokaci, mahimman kiriftografi, KEM bisa Kyber da injin tsararraki na shafin yanar gizo na Rust."
+    "title": "Buɗaɗɗen tushe da kayan masu haɓakawa",
+    "lede": "Makaloli da nazari: Buɗaɗɗen tushe da kayan masu haɓakawa."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain da Kayan Dijital",
@@ -72,15 +72,39 @@
     {
       "name": "Bude tushe da sana'a",
       "lede": "Dakunan karatu na Rust, tushen blockchain, da kuma horon injiniya na bude tushe da ke bayansu."
+    },
+    {
+      "name": "Kimiyya da al’adu",
+      "lede": "Makaloli da nazari: Kimiyya da al’adu."
     }
   ],
-  "_hub_lede": "Ginshikai hudu, kungiyoyin batu goma sha hudu, kowace makala mai kwanan wata. Zabi zare daya ka bi shi cikin dukkan tarihin.",
+  "_hub_lede": "Zabi zare daya ka bi shi cikin dukkan tarihin.",
   "_banner_word": "tutar batu",
   "_kpi": [
     "Ginshikai",
     "Kungiyoyin batu",
-    "Makaloli da aka lissafa"
+    "Makaloli a batutuwa"
   ],
   "_article_count": "Makaloli {n}",
-  "_pillar_kicker": "GINSHIKI"
+  "_pillar_kicker": "GINSHIKI",
+  "open-finance-digital-identity": {
+    "title": "Buɗaɗɗen kuɗi da shaidar dijital",
+    "lede": "Makaloli da nazari: Buɗaɗɗen kuɗi da shaidar dijital."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Tsaron yanar gizo da injiniya mai tsaro",
+    "lede": "Makaloli da nazari: Tsaron yanar gizo da injiniya mai tsaro."
+  },
+  "quantum-computing-science": {
+    "title": "Kwamfuta ta kuwantum da kimiyya",
+    "lede": "Makaloli da nazari: Kwamfuta ta kuwantum da kimiyya."
+  },
+  "physical-ai-robotics": {
+    "title": "AI na zahiri da na’urori masu sarrafa kansu",
+    "lede": "Makaloli da nazari: AI na zahiri da na’urori masu sarrafa kansu."
+  },
+  "culture-society": {
+    "title": "Al’adu da al’umma",
+    "lede": "Makaloli da nazari: Al’adu da al’umma."
+  }
 }

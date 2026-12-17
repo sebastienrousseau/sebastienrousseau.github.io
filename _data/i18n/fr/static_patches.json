@@ -516,6 +516,34 @@
     [
       "<p class=\"newsroom-kicker\">PILLAR</p>",
       "<p class=\"newsroom-kicker\">PILIER</p>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source pour les banques, les institutions financières, les grandes entreprises et les PME.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source pour</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>les banques.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>les institutions financières.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>les grandes entreprises.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>les PME.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Nous contacter</a> <a class=\"pill ghost\" href=\"#catalog\">Parcourir tous les produits</a>"
     ]
   ]
 }

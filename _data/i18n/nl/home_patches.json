@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Maandelijkse briefings voor senior bankarchitecten.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, betalingen en kwantumveiligheid, helder uitgelegd.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Verken de ISO 20022-bibliotheken <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Verken de ISO 20022-bibliotheken"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Bekijk de post-kwantumprimitieven"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Bekijk de tooling"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Blader door het wijzigingslogboek"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">De toekomst van het bankwezen beveiligen.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Senior productmanager, wholesale-betalingen &amp; API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Lid van de EPAA-werkgroep Kwantumveiligheid</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Londen · UTC/BST live · Rooster van NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Kwantumveilige betalingen.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Van bewustzijn naar actie.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Op Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Drie publicaties, één bureau.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Elk artikel hier verschijnt ook op Medium, in de publicatie voor het betreffende vakgebied, met een link naar het origineel.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium-publicatie</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Agentische AI, modelrisico en AI-governance voor banken en betalingsverkeer. Elk artikel daar verwijst terug naar het origineel hier.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Post-kwantumcryptografie, crypto-agility en kwantumveilige betalingen. Elk artikel daar verwijst terug naar het origineel hier.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Cloud-native platforms, DORA-weerbaarheid en open-source bankinfrastructuur. Elk artikel daar verwijst terug naar het origineel hier.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">E-mailadres</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Expert in AI, bankwezen en financiële dienstverlening · Senior productmanager, wholesale-betalingen &amp; API bij HSBC Commercial &amp; Investment Bank · Toegepaste AI · ISO 20022 · Post-kwantumcryptografie</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Londen, Verenigd Koninkrijk</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Londen</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">AI-due diligence · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Video pauzeren\" data-label-play=\"Video afspelen\" hidden>Video pauzeren</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Het vervolg van november 2026, <em>From Awareness to Action</em>, zet uiteen wat paraatheid nu vraagt: een verantwoordelijke bestuurder, een afgebakende eerste beoordeling en één betaalstroom die van begin tot eind wordt gevolgd.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Maker van <a href=\"\\g<1>\">\\g<2> open-sourcepakketten</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Video door \\g<1> via \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> artikelen op Medium</p>"
     ]
   ]
 }

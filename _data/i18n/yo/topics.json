@@ -13,8 +13,8 @@
     "lede": "AI tó ń ṣẹ̀dá, LLM olómùlọ́pọ̀, ohùn àti àwọn àpẹrẹ ọ̀rọ̀ — àti bí wọ́n ṣe ń tún àwọn ètò báńkì, ìránṣẹ́ oníbàárà àti ìmọ̀ ẹ̀rọ ọjà ṣe ní àwọn ilé-iṣẹ́ olórí."
   },
   "rust-open-source": {
-    "title": "Rust àti Orisun-ìṣí",
-    "lede": "Àwọn ilé-ìkàwé Rust orisun-ìṣí tí mo kọ tí mo sì ń bójú tó: gígbasilẹ̀, ìṣẹ̀dá kóòdù, ọjọ́ àti àkókò, àwọn ohun pàtàkì kírípító, KEM tó dá lórí Kyber àti àkànṣe ojú-òpó alaiṣiṣẹ́ Rust."
+    "title": "Kóòdù ṣíṣí àti àwọn irinṣẹ́ olùgbéejáde",
+    "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: Kóòdù ṣíṣí àti àwọn irinṣẹ́ olùgbéejáde."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain àti Ohun-ìní oníńọ́mbà",
@@ -72,15 +72,39 @@
     {
       "name": "Orísun ṣíṣí àti iṣẹ́ ọwọ́",
       "lede": "Àwọn ilé ìkàwé Rust, àwọn ìpìlẹ̀ blockchain, àti ìlànà iṣẹ́ ẹ̀rọ orísun ṣíṣí tí ó wà lẹ́yìn wọn."
+    },
+    {
+      "name": "Ìmọ̀ sáyẹ́ǹsì àti àṣà",
+      "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: Ìmọ̀ sáyẹ́ǹsì àti àṣà."
     }
   ],
-  "_hub_lede": "Ọwọ̀n mẹ́rin, ìdìpọ̀ kókó mẹ́rìnlá, gbogbo àpilẹ̀kọ tí ó ní ọjọ́. Yan okùn kan kí o sì tẹ̀lé e káàkiri ilé ìpamọ́.",
+  "_hub_lede": "Yan okùn kan kí o sì tẹ̀lé e káàkiri ilé ìpamọ́.",
   "_banner_word": "àsíá kókó",
   "_kpi": [
     "Ọwọ̀n",
     "Ìdìpọ̀ kókó",
-    "Àwọn àpilẹ̀kọ tí a tò"
+    "Àwọn àpilẹ̀kọ nínú àwọn kókó"
   ],
   "_article_count": "Àpilẹ̀kọ {n}",
-  "_pillar_kicker": "ỌWỌ̀N"
+  "_pillar_kicker": "ỌWỌ̀N",
+  "open-finance-digital-identity": {
+    "title": "Ìnáwó ṣíṣí àti ìdánimọ̀ onínọmbà",
+    "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: Ìnáwó ṣíṣí àti ìdánimọ̀ onínọmbà."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Ààbò ayélujára àti ìmọ̀ iṣẹ́ tí ó ní ààbò",
+    "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: Ààbò ayélujára àti ìmọ̀ iṣẹ́ tí ó ní ààbò."
+  },
+  "quantum-computing-science": {
+    "title": "Kọ̀ǹpútà kuọ́ńtù àti ìmọ̀ sáyẹ́ǹsì",
+    "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: Kọ̀ǹpútà kuọ́ńtù àti ìmọ̀ sáyẹ́ǹsì."
+  },
+  "physical-ai-robotics": {
+    "title": "AI ti ara àti iṣẹ́ roboti",
+    "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: AI ti ara àti iṣẹ́ roboti."
+  },
+  "culture-society": {
+    "title": "Àṣà àti àwùjọ",
+    "lede": "Àwọn àpilẹ̀kọ àti ìtúpalẹ̀: Àṣà àti àwùjọ."
+  }
 }

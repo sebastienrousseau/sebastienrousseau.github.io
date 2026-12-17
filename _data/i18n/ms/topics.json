@@ -13,8 +13,8 @@
     "lede": "AI generatif, LLM multimodal, suara dan model pertuturan, serta cara ia membentuk semula operasi perbankan, khidmat pelanggan dan kejuruteraan produk dalam institusi peringkat tertinggi."
   },
   "rust-open-source": {
-    "title": "Rust & Sumber Terbuka",
-    "lede": "Pustaka Rust sumber terbuka yang saya tulis dan selenggara: pengelogan, penjanaan kod, tarikh-masa, primitif kriptografi, KEM berasaskan Kyber, dan penjana laman statik Rust."
+    "title": "Sumber terbuka dan alat pembangun",
+    "lede": "Artikel dan analisis: Sumber terbuka dan alat pembangun."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain & Aset Digital",
@@ -72,15 +72,39 @@
     {
       "name": "Sumber terbuka dan kraf",
       "lede": "Pustaka Rust, primitif rantaian blok, dan disiplin kejuruteraan sumber terbuka di sebaliknya."
+    },
+    {
+      "name": "Sains dan budaya",
+      "lede": "Artikel dan analisis: Sains dan budaya."
     }
   ],
-  "_hub_lede": "Empat tonggak, empat belas gugusan topik, setiap artikel bertarikh. Pilih satu benang dan ikutinya menyusuri arkib.",
+  "_hub_lede": "Pilih satu benang dan ikutinya menyusuri arkib.",
   "_banner_word": "sepanduk topik",
   "_kpi": [
     "Tonggak",
     "Gugusan topik",
-    "Artikel terindeks"
+    "Artikel dalam topik"
   ],
   "_article_count": "{n} artikel",
-  "_pillar_kicker": "TONGGAK"
+  "_pillar_kicker": "TONGGAK",
+  "open-finance-digital-identity": {
+    "title": "Kewangan terbuka dan identiti digital",
+    "lede": "Artikel dan analisis: Kewangan terbuka dan identiti digital."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Keselamatan siber dan kejuruteraan selamat",
+    "lede": "Artikel dan analisis: Keselamatan siber dan kejuruteraan selamat."
+  },
+  "quantum-computing-science": {
+    "title": "Pengkomputeran kuantum dan sains",
+    "lede": "Artikel dan analisis: Pengkomputeran kuantum dan sains."
+  },
+  "physical-ai-robotics": {
+    "title": "AI fizikal dan robotik",
+    "lede": "Artikel dan analisis: AI fizikal dan robotik."
+  },
+  "culture-society": {
+    "title": "Budaya dan masyarakat",
+    "lede": "Artikel dan analisis: Budaya dan masyarakat."
+  }
 }

@@ -265,8 +265,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Taklimat bulanan untuk arkitek perbankan kanan.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, pembayaran dan keselamatan kuantum, dijelaskan dengan jelas.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -363,6 +363,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">Terokai pustaka ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">Terokai pustaka ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Lihat primitif pasca-kuantum"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Lihat peralatan"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Layari log perubahan"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Menjamin masa depan perbankan.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Pengurus Produk Kanan, Pembayaran Borong &amp; API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">Ahli Kumpulan Kerja Rintang Kuantum EPAA</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">London · UTC/BST masa nyata · Kekisi NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Pembayaran rintang kuantum.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Daripada kesedaran kepada tindakan.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Di Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Tiga penerbitan, satu meja tulis.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Setiap artikel di sini turut diterbitkan di Medium dalam penerbitan bagi bidangnya, dengan pautan kembali kepada artikel asal.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Penerbitan Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">AI agentik, risiko model dan tadbir urus AI untuk bank dan pembayaran. Setiap artikel di sana memaut kembali kepada versi asalnya di sini.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Kriptografi pasca-kuantum, ketangkasan kripto dan pembayaran rintang kuantum. Setiap artikel di sana memaut kembali kepada versi asalnya di sini.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Platform asli awan, daya tahan DORA dan infrastruktur perbankan sumber terbuka. Setiap artikel di sana memaut kembali kepada versi asalnya di sini.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">Alamat e-mel</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Pakar AI, Perbankan &amp; Perkhidmatan Kewangan · Pengurus Produk Kanan, Pembayaran Borong &amp; API di HSBC Commercial &amp; Investment Bank · AI Gunaan · ISO 20022 · Kriptografi Pasca-Kuantum</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">London, United Kingdom</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · London</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Usaha Wajar AI · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Jeda video\" data-label-play=\"Main video\" hidden>Jeda video</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Susulannya pada November 2026, <em>From Awareness to Action</em>, menggariskan apa yang diperlukan untuk kesediaan sekarang: seorang eksekutif yang bertanggungjawab, penilaian awal yang terhad dan satu aliran pembayaran yang dikesan dari hujung ke hujung.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "Pencipta <a href=\"\\g<1>\">\\g<2> pakej sumber terbuka</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">Video oleh \\g<1> daripada \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> artikel di Medium</p>"
     ]
   ]
 }

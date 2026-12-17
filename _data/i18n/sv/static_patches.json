@@ -43,23 +43,23 @@
     ],
     [
       "<p class=\"newsroom-excerpt\">Lattice-based cryptography, NIST PQC standards, quantum-safe payments,[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Criptografía basada en retículos, estándares NIST PQC, pagos resistentes al cuántico y la amenaza «cosechar ahora, descifrar después». Notas de investigación, bibliotecas de código abierto y manuales de migración para los equipos de seguridad de los servicios financieros.</p>"
+      "<p class=\"newsroom-excerpt\">Gitterbaserad kryptografi, NIST:s PQC-standarder, kvantsäkra betalningar och hotet ”skörda nu, dekryptera senare”. Forskningsanteckningar, bibliotek med öppen källkod och migreringshandböcker för säkerhetsteam inom finansiella tjänster.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Cross-border message migration, structured-address compliance,[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Migración de los mensajes transfronterizos, cumplimiento de direcciones estructuradas, SEPA Instant, SWIFT gpi y los raíles de pagos mayoristas que lo sostienen todo. Herramientas, manuales y calendario regulatorio.</p>"
+      "<p class=\"newsroom-excerpt\">Migrering av gränsöverskridande meddelanden, efterlevnad av krav på strukturerade adresser, SEPA Instant, SWIFT gpi och betalningsrälsen för grossistledet som bär upp alltihop. Verktyg, handböcker och den regulatoriska tidsplanen.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Generative AI, multimodal LLMs, voice, and speech models[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">IA generativa, LLM multimodales, voz y modelos de habla — y cómo están rediseñando las operaciones bancarias, la atención al cliente y la ingeniería de producto en las instituciones de primer nivel.</p>"
+      "<p class=\"newsroom-excerpt\">Generativ AI, multimodala LLM:er, röst- och talmodeller, och hur de omformar bankverksamhet, kundservice och produktutveckling hos storbanker.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Open-source Rust libraries I author and maintain:[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Bibliotecas Rust öppen källkod que escribo y mantengo: registro, generación de código, fecha y hora, primitivas criptográficas, KEM basado en Kyber y un generador de sitios estáticos en Rust.</p>"
+      "<p class=\"newsroom-excerpt\">Rust-bibliotek med öppen källkod som jag skriver och underhåller: loggning, kodgenerering, datum och tid, kryptografiska primitiver, Kyber-baserad KEM och en statisk sajtgenerator i Rust.</p>"
     ],
     [
       "<p class=\"newsroom-excerpt\">Bitcoin, blockchain fundamentals, ERC-20 tokens, stablecoins,[^<]+</p>",
-      "<p class=\"newsroom-excerpt\">Bitcoin, fundamentos de blockchain, tokens ERC-20, stablecoins y el marco regulatorio en torno a los raíles de pagos respaldados por activos digitales.</p>"
+      "<p class=\"newsroom-excerpt\">Bitcoin, grunderna i blockkedjor, ERC-20-token, stablecoins och det regulatoriska ramverket kring betalningsräls som backas av digitala tillgångar.</p>"
     ],
     [
       "(\\d+) article\\(s\\)</p>",
@@ -123,7 +123,7 @@
     ],
     [
       "title=\"Buy the publication on PayPal\"",
-      "title=\"Köp la publicación en PayPal\""
+      "title=\"Köp publikationen på PayPal\""
     ],
     [
       ">Read the article</a>",
@@ -143,43 +143,43 @@
     ],
     [
       ">A system for real-time speech-to-text transcription that leverages OpenAI Whisper and Metal Performance Shaders GPU acceleration on macOS to achieve sub-second latency at 8-12x real-time on M1 Max\\.<",
-      ">Un sistema de transcripción de voz a texto en tiempo real que utiliza OpenAI Whisper y la aceleración GPU Metal Performance Shaders en macOS para lograr una latencia inferior al segundo, 8-12× el tiempo real en M1 Max.<"
+      ">Ett system för tal-till-text-transkribering i realtid som använder OpenAI Whisper och GPU-acceleration med Metal Performance Shaders på macOS för att nå en latens under en sekund, 8-12× realtid på M1 Max.<"
     ],
     [
       ">A new paper suggests Shor\\'s algorithm could run on as few as 10,000 qubits\\. The threshold for cryptographically relevant quantum computing is dropping fast\\.<",
-      ">Un nuevo artículo sugiere que el algoritmo de Shor podría ejecutarse con tan solo 10 000 qubits. El umbral de la computación cuántica criptográficamente relevante está bajando rápidamente.<"
+      ">En ny artikel tyder på att Shors algoritm skulle kunna köras på så få som 10 000 qubitar. Tröskeln för kryptografiskt relevanta kvantdatorer sjunker snabbt.<"
     ],
     [
       ">A bug in Yilei Chen's quantum algorithm for solving LWE has been found, temporarily securing lattice-based cryptography and highlighting the need for ongoing research\\.<",
-      ">Se ha descubierto un fallo en el algoritmo cuántico de Yilei Chen para resolver LWE, asegurando temporalmente la criptografía basada en retículos y destacando la necesidad de investigación continuada.<"
+      ">En bugg har hittats i Yilei Chens kvantalgoritm för att lösa LWE, vilket tills vidare tryggar gitterbaserad kryptografi och understryker behovet av fortsatt forskning.<"
     ],
     [
       ">New quantum algorithm solves a key cryptographic problem, urging accelerated research into quantum-safe security\\.<",
-      ">Un nuevo algoritmo cuántico resuelve un problema criptográfico clave, urgiendo a acelerar la investigación en seguridad resistente al cuántico.<"
+      ">En ny kvantalgoritm löser ett centralt kryptografiskt problem och understryker behovet av att påskynda forskningen om kvantsäker säkerhet.<"
     ],
     [
       ">How Fully Homomorphic Encryption revolutionises data security in banking and financial services, preserving privacy against quantum-era threats\\.<",
-      ">Cómo el cifrado totalmente homomórfico revoluciona la seguridad de los datos en la banca y los servicios financieros, preservando la privacidad frente a las amenazas de la era cuántica.<"
+      ">Hur fullständigt homomorf kryptering revolutionerar datasäkerheten inom bank och finansiella tjänster och skyddar integriteten mot hoten i kvantåldern.<"
     ],
     [
       ">An analysis of Apple's MM1 paper on Multimodal Large Language Models — architecture, pre-training strategies and emerging capabilities\\.<",
-      ">Un análisis del artículo MM1 de Apple sobre grandes modelos de lenguaje multimodales — arquitectura, estrategias de preentrenamiento y capacidades emergentes.<"
+      ">En analys av Apples MM1-artikel om multimodala stora språkmodeller: arkitektur, förträningsstrategier och framväxande förmågor.<"
     ],
     [
       ">How IBM Qiskit and the Quantum Fourier Transform reshape credit ratio analysis in finance, offering unprecedented accuracy and speed\\.<",
-      ">Cómo IBM Qiskit y la transformada cuántica de Fourier rediseñan el análisis de ratios de crédito en finanzas, ofreciendo una precisión y velocidad sin precedentes.<"
+      ">Hur IBM Qiskit och kvant-Fouriertransformen omformar analysen av kreditnyckeltal inom finans, med oöverträffad precision och hastighet.<"
     ],
     [
       ">The transformative role of AI inside quantum algorithms for finance, focusing on their mathematical structure and banking applications\\.<",
-      ">El papel transformador de la IA dentro de los algoritmos cuánticos en finanzas, centrándose en su estructura matemática y aplicaciones bancarias.<"
+      ">AI:s transformerande roll i kvantalgoritmer för finans, med fokus på deras matematiska struktur och tillämpningar inom bank.<"
     ],
     [
       ">As quantum computers threaten traditional encryption, Quantum Key Distribution \\(QKD\\) emerges as a structural answer for financial-grade security\\.<",
-      ">A medida que los ordenadores cuánticos amenazan el cifrado tradicional, la distribución cuántica de claves (QKD) emerge como una respuesta estructural para la seguridad de grado financiero.<"
+      ">När kvantdatorer hotar traditionell kryptering framträder kvantnyckeldistribution (QKD) som ett strukturellt svar för säkerhet på finansiell nivå.<"
     ],
     [
       ">How CRYSTALS-Kyber, the NIST-selected quantum-resistant key-encapsulation mechanism, is reshaping cryptography for the quantum era\\.<",
-      ">Cómo CRYSTALS-Kyber, el mecanismo de encapsulación de claves resistente al cuántico seleccionado por el NIST, está rediseñando la criptografía para la era cuántica.<"
+      ">Hur CRYSTALS-Kyber, den kvantresistenta mekanism för nyckelinkapsling som NIST har valt ut, omformar kryptografin för kvantåldern.<"
     ],
     [
       ">What kind of research and papers do you publish\\?</summary>",
@@ -191,19 +191,19 @@
     ],
     [
       ">Quantum-Safe Payments: Why the Payments Industry Must Act Now<",
-      ">Betalningar resistentes al cuántico: por qué el sector debe actuar ya<"
+      ">Kvantsäkra betalningar: varför betalningsbranschen måste agera nu<"
     ],
     [
       ">Accelerating Real-Time Speech Recognition with OpenAI Whisper and Metal Performance Shaders on macOS<",
-      ">Acelerar el reconocimiento de voz en tiempo real con OpenAI Whisper y Metal Performance Shaders en macOS<"
+      ">Snabbare taligenkänning i realtid med OpenAI Whisper och Metal Performance Shaders på macOS<"
     ],
     [
       ">Recent research and analysis<",
-      ">Investigaciones y análisis recientes<"
+      ">Senaste forskning och analyser<"
     ],
     [
       ">Quantum computing threatens the cryptographic foundations[^<]+",
-      ">La computación cuántica amenaza los cimientos criptográficos de los servicios financieros. Los pagos — desde el tiempo real hasta la liquidación transfronteriza — dependen de protecciones que la computación cuántica acabará dejando obsoletas. Este libro blanco de la EPAA expone por qué el sector debe actuar ya."
+      ">Kvantdatorer hotar den kryptografiska grunden för finansiella tjänster. Betalningar, från realtid till gränsöverskridande avveckling, vilar på skydd som kvantdatorer till slut kommer att göra föråldrade. Den här vitboken från EPAA förklarar varför branschen måste agera nu."
     ],
     [
       ">Questions\\?\\s*<span class=\"qa-headline-soft\">Answers\\.</span>",
@@ -275,7 +275,7 @@
     ],
     [
       "Made with Static Site Generator: Rust-Powered SSG",
-      "Gjord med Static Site Generator: SSG impulsado por Rust"
+      "Gjord med Static Site Generator: Rust-driven SSG"
     ],
     [
       "Static Site Generator is a Rust-based static site generator built for performance, accessibility and SEO\\. Lightning-fast builds with first-class JSON-LD\\.",
@@ -287,7 +287,7 @@
     ],
     [
       "Browse Sebastien Rousseau's site by topic and tag: AI, payments, ISO 20022, post-quantum cryptography, Rust open source, and more\\.",
-      "Navegue por el sitio de Sebastien Rousseau por tema y etiqueta: IA, pagos, ISO 20022, criptografía postcuántica, Rust öppen källkod y más."
+      "Bläddra på Sebastien Rousseaus webbplats efter ämne och tagg: AI, betalningar, ISO 20022, postkvantkryptografi, Rust öppen källkod och mycket mer."
     ],
     [
       "This statement explains the accessibility of our website, what we are doing to address it, and how to contact us about web accessibility\\.",
@@ -516,6 +516,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Indexerade artiklar</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Öppen källkod för banker, finansinstitut, storföretag och småföretag.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Öppen källkod för</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>banker.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>finansinstitut.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>storföretag.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>småföretag.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Kontakta oss</a> <a class=\"pill ghost\" href=\"#catalog\">Visa alla produkter</a>"
     ]
   ]
 }

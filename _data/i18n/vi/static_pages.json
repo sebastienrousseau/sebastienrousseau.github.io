@@ -31,7 +31,7 @@
     "keywords": "công trình, bài viết, báo cáo, nghiên cứu, ISO 20022, AI, mật mã hậu lượng tử"
   },
   "projects": {
-    "title": "Dự án — Sebastien Rousseau",
+    "title": "Mã nguồn mở cho ngân hàng: thư viện ISO 20022 và hậu lượng tử",
     "subtitle": "Các dự án mã nguồn mở bằng Python, Rust và JavaScript cho tương lai của tài chính.",
     "description": "Danh mục thư viện mã nguồn mở do Sebastien Rousseau duy trì cho thanh toán, quyết toán xuyên biên giới và mật mã kháng lượng tử.",
     "keywords": "dự án mã nguồn mở, Python, Rust, thanh toán, ISO 20022, mật mã hậu lượng tử"

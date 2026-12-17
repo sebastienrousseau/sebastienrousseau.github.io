@@ -492,6 +492,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">색인된 글</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"은행, 금융기관, 대기업, 중소기업을 위한 오픈소스.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">오픈소스를,</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>은행에.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>금융기관에.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>대기업에.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>중소기업에.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">문의하기</a> <a class=\"pill ghost\" href=\"#catalog\">모든 제품 보기</a>"
     ]
   ]
 }

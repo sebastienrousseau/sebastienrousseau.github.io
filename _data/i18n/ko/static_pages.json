@@ -73,7 +73,7 @@
     "keywords": "개인정보 고지, UK GDPR, PECR, 문의 양식, Formspree, reCAPTCHA, 익명 집계, 쿠키, 로컬 스토리지, 정보주체의 권리, Information Commissioner's Office"
   },
   "projects": {
-    "title": "프로젝트 — Sebastien Rousseau",
+    "title": "은행을 위한 오픈소스: ISO 20022 및 포스트 양자 암호 라이브러리",
     "subtitle": "금융의 미래를 위한 Python, Rust, JavaScript 오픈소스 프로젝트.",
     "description": "결제, 국경 간 결제, 양자 내성 암호를 위하여 Sebastien Rousseau가 유지 관리하는 오픈소스 라이브러리 포트폴리오.",
     "keywords": "오픈소스 프로젝트, Python, Rust, 결제, ISO 20022, 포스트 양자 암호"

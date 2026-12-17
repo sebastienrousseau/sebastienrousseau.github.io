@@ -516,6 +516,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">المقالات المفهرسة</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"برمجيات مفتوحة المصدر للبنوك والمؤسسات المالية والشركات الكبرى والشركات الصغيرة.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">برمجيات مفتوحة المصدر</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>للبنوك.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>للمؤسسات المالية.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>للشركات الكبرى.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>للشركات الصغيرة.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">تواصل معنا</a> <a class=\"pill ghost\" href=\"#catalog\">تصفّح جميع المنتجات</a>"
     ]
   ]
 }

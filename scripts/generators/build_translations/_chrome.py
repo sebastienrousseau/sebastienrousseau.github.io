@@ -163,9 +163,7 @@ def rewrite_static_links(html: str) -> str:
         if en_slug not in st.STATIC_SLUG_FR:
             return m.group(0)  # not translated in this language: keep the EN page
         fr_slug_str = st.STATIC_SLUG_FR[en_slug]
-        tail = m.group(4) or "/"
-        if not tail.startswith("/"):  # defensive: group(4) always starts with "/"
-            tail = "/" + tail  # pragma: no cover
+        tail = m.group(4) or "/"  # group(4) is absent or starts with "/"
         return f'{m.group(1)}"/{st.LANG_CODE}/{fr_slug_str}{tail}"'
 
     def repl_legacy_fr(m: re.Match[str]) -> str:
@@ -173,9 +171,7 @@ def rewrite_static_links(html: str) -> str:
         fr_slug_str = st.STATIC_SLUG_FR.get(en_slug, en_slug)
         if fr_slug_str == en_slug:
             return m.group(0)  # nothing to change
-        tail = m.group(4) or "/"
-        if not tail.startswith("/"):  # defensive: group(4) always starts with "/"
-            tail = "/" + tail  # pragma: no cover
+        tail = m.group(4) or "/"  # group(4) is absent or starts with "/"
         return f'{m.group(1)}"/{st.LANG_CODE}/{fr_slug_str}{tail}"'
 
     def repl_topic_sub(m: re.Match[str]) -> str:

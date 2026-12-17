@@ -496,6 +496,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">अनुक्रमित लेख</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"बैंकों, वित्तीय संस्थानों, बड़े उद्यमों और छोटे व्यवसायों के लिए ओपन-सोर्स।\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">ओपन-सोर्स</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>बैंकों के लिए।</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>वित्तीय संस्थानों के लिए।</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>बड़े उद्यमों के लिए।</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>छोटे व्यवसायों के लिए।</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">हमसे बात करें</a> <a class=\"pill ghost\" href=\"#catalog\">सभी उत्पाद देखें</a>"
     ]
   ]
 }

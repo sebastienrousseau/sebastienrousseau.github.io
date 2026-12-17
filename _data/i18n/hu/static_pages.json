@@ -31,7 +31,7 @@
     "keywords": "publikációk, cikkek, jelentések, kutatás, ISO 20022, MI, posztkvantum kriptográfia"
   },
   "projects": {
-    "title": "Projektek - Sebastien Rousseau",
+    "title": "Nyílt forráskód bankoknak: ISO 20022 és posztkvantum könyvtárak",
     "subtitle": "Nyílt forráskódú projektek Pythonban, Rustban és JavaScriptben a pénzügyek jövőjéért.",
     "description": "Sebastien Rousseau által karbantartott nyílt forráskódú programkönyvtárak portfóliója a fizetésekhez, a határon átnyúló elszámoláshoz és a kvantumbiztos kriptográfiához.",
     "keywords": "nyílt forráskódú projektek, Python, Rust, fizetések, ISO 20022, posztkvantum kriptográfia"

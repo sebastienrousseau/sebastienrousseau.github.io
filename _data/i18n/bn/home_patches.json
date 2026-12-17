@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">সিনিয়র ব্যাংকিং আর্কিটেক্টদের জন্য মাসিক ব্রিফিং।</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">এআই, পেমেন্ট ও কোয়ান্টাম নিরাপত্তা, সহজ ভাষায়।</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 লাইব্রেরিগুলো দেখুন <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 লাইব্রেরিগুলো দেখুন"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">পোস্ট-কোয়ান্টাম প্রিমিটিভগুলো দেখুন"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">টুলিং দেখুন"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">পরিবর্তনের লগ দেখুন"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">ব্যাংকিংয়ের ভবিষ্যৎ সুরক্ষিত করা।</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">সিনিয়র প্রোডাক্ট ম্যানেজার, হোলসেল পেমেন্টস ও API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA কোয়ান্টাম-নিরাপদ ওয়ার্কিং গ্রুপের সদস্য</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">লন্ডন · লাইভ UTC/BST · NIST FIPS 203 (ML-KEM) ল্যাটিস</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">কোয়ান্টাম-নিরাপদ পেমেন্ট।</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">সচেতনতা থেকে পদক্ষেপে।</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Medium-এ</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">তিনটি প্রকাশনা, একটি ডেস্ক।</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">এখানকার প্রতিটি নিবন্ধ Medium-এও সংশ্লিষ্ট ক্ষেত্রের প্রকাশনায় প্রকাশিত হয়, মূল লেখার লিংকসহ।</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium প্রকাশনা</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">ব্যাংক ও পেমেন্টের জন্য এজেন্টিক এআই, মডেল ঝুঁকি ও এআই গভর্ন্যান্স। সেখানকার প্রতিটি লেখায় এখানকার মূল লেখার লিংক রয়েছে।</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি, ক্রিপ্টো-অ্যাজিলিটি ও কোয়ান্টাম-নিরাপদ পেমেন্ট। সেখানকার প্রতিটি লেখায় এখানকার মূল লেখার লিংক রয়েছে।</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">ক্লাউড-নেটিভ প্ল্যাটফর্ম, DORA রেজিলিয়েন্স ও ওপেন-সোর্স ব্যাংকিং অবকাঠামো। সেখানকার প্রতিটি লেখায় এখানকার মূল লেখার লিংক রয়েছে।</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">ইমেল ঠিকানা</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">এআই, ব্যাংকিং ও আর্থিক সেবা বিশেষজ্ঞ · HSBC Commercial &amp; Investment Bank-এ সিনিয়র প্রোডাক্ট ম্যানেজার, হোলসেল পেমেন্টস ও API · ফলিত এআই · ISO 20022 · পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">লন্ডন, যুক্তরাজ্য</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · লন্ডন</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">এআই ডিউ ডিলিজেন্স · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"ভিডিও থামান\" data-label-play=\"ভিডিও চালান\" hidden>ভিডিও থামান</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">এর নভেম্বর 2026-এর পরবর্তী প্রকাশনা, <em>From Awareness to Action</em>, এখনই প্রস্তুতির জন্য কী প্রয়োজন তা তুলে ধরে: একজন জবাবদিহিমূলক নির্বাহী, একটি সীমিত প্রাথমিক মূল্যায়ন এবং শুরু থেকে শেষ পর্যন্ত চিহ্নিত একটি পেমেন্ট প্রবাহ।</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">\\g<2>টি ওপেন-সোর্স প্যাকেজের</a> স্রষ্টা"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">\\g<2> থেকে \\g<1>-এর ভিডিও।</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Medium-এ \\g<1>টি নিবন্ধ</p>"
     ]
   ]
 }

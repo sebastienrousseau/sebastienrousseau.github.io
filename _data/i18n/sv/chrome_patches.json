@@ -7,7 +7,7 @@
     ],
     [
       "Banking On Quantum — research notes on payments, AI (?:&amp;|&) post-quantum crypto\\. No spam\\.",
-      "Banking On Quantum — notas de investigación sobre pagos, IA y criptografía postcuántica. Sin spam."
+      "Banking On Quantum — forskningsanteckningar om betalningar, AI och postkvantkryptografi. Ingen spam."
     ],
     [
       "placeholder=\"?you@bank\\.com\"?",
@@ -70,7 +70,7 @@
       "aria-label=\"Sebastien Rousseau startsida\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/sv/om-mig/index.html\">Om mig</a></li>"
     ],
     [
@@ -111,7 +111,7 @@
     ],
     [
       "<h2 class=\"?ap-foot-title\"?>Work</h2>",
-      "<h2 class=\"ap-foot-title\">Actividad</h2>"
+      "<h2 class=\"ap-foot-title\">Arbete</h2>"
     ],
     [
       "<h2 class=\"?ap-foot-title\"?>Reach</h2>",
@@ -151,19 +151,19 @@
     ],
     [
       "aria-label=\"Social links\"",
-      "aria-label=\"Enlaces sociales\""
+      "aria-label=\"Sociala länkar\""
     ],
     [
       "aria-label=\"Sebastien Rousseau on ",
-      "aria-label=\"Sebastien Rousseau en "
+      "aria-label=\"Sebastien Rousseau på "
     ],
     [
       "alt=\"Sebastien Rousseau on ",
-      "alt=\"Sebastien Rousseau en "
+      "alt=\"Sebastien Rousseau på "
     ],
     [
       "alt=\"Black and White Portrait of Sebastien Rousseau\"",
-      "alt=\"Retrato en blanco y negro de Sebastien Rousseau\""
+      "alt=\"Svartvitt porträtt av Sebastien Rousseau\""
     ],
     [
       "© Copyright 2007 - 2026 - Sebastien Rousseau\\. All rights reserved\\.",
@@ -362,7 +362,7 @@
       "<li><a href=\"/sv/forskning/index.html\">Whitepaper och rapporter</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/sv/fallstudier/index.html\">Verkliga fallstudier</a></li>"
     ],
     [

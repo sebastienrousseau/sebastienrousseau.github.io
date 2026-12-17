@@ -496,6 +496,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Bài viết đã lập chỉ mục</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Mã nguồn mở cho ngân hàng, tổ chức tài chính, doanh nghiệp lớn và doanh nghiệp nhỏ.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Mã nguồn mở cho</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>ngân hàng.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>tổ chức tài chính.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>doanh nghiệp lớn.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>doanh nghiệp nhỏ.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Liên hệ với chúng tôi</a> <a class=\"pill ghost\" href=\"#catalog\">Xem tất cả sản phẩm</a>"
     ]
   ]
 }

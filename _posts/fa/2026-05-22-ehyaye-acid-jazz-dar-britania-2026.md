@@ -1,6 +1,6 @@
 ---
 title: "احیای اسید جاز در بریتانیا: هنرمندان، کنسرت‌ها و آلبوم‌های ۲۰۲۶ و بازگشت فرهنگ اجرای زنده گروو-محور"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "اسید جاز در بریتانیا از طریق آمیزه‌ای از هنرمندان میراثی، انتشارات Acid Jazz Records، جشنواره‌های جاز-فانک، مخاطبان سول-جاز، اجراهای زنده هاموند-محور و نوازندگان جوان‌تر جاز بریتانیا که گروو را دوباره به مرکز صحنه بازمی‌گردانند، در حال احیا است."
 description: "احیای اسید جاز بریتانیا در سال ۲۰۲۶ در انتشارات Acid Jazz Records، در Bangs & Talbot، در Brand New Heavies به همراه Galliano، در اجرای James Taylor Quartet در Ronnie Scott’s، در جشنواره Mostly Jazz Funk & Soul و در اشتیاق تازه‌شده صحنه گسترده‌تر جاز بریتانیا به گروو، سول، فانک و نوازندگی رقص‌محور دیده می‌شود."
 date: "May 22, 2026"

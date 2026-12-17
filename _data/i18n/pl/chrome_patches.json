@@ -70,7 +70,7 @@
       "aria-label=\"Strona główna Sebastiena Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/pl/o-mnie/index.html\">O mnie</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/pl/badania/index.html\">Whitepapery i raporty</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/pl/studia-przypadkow/index.html\">Studia przypadków z praktyki</a></li>"
     ],
     [

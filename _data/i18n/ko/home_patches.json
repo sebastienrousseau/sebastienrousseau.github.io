@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">시니어 뱅킹 아키텍트를 위한 월간 브리핑.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">AI, 결제, 양자 보안을 명확하게.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 라이브러리 살펴보기 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 라이브러리 살펴보기"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">포스트 양자 프리미티브 보기"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">도구 보기"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">변경 이력 보기"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">은행의 미래를 보호하다.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">시니어 프로덕트 매니저, 도매 결제 및 API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA 양자 안전 워킹그룹 멤버</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">런던 · 실시간 UTC/BST · NIST FIPS 203(ML-KEM) 격자</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">양자 안전 결제.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">인식에서 행동으로.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Medium에서</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">세 개의 간행물, 하나의 데스크.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">이곳의 모든 기사는 분야별 Medium 간행물에도 게재되며, 원문으로 연결되는 링크가 함께 실립니다.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium 간행물</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">은행과 결제를 위한 에이전트 AI, 모델 리스크, AI 거버넌스. 그곳의 모든 글은 이곳의 원문으로 연결됩니다.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">포스트 양자 암호, 암호 민첩성, 양자 안전 결제. 그곳의 모든 글은 이곳의 원문으로 연결됩니다.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">클라우드 네이티브 플랫폼, DORA 복원력, 오픈소스 뱅킹 인프라. 그곳의 모든 글은 이곳의 원문으로 연결됩니다.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">이메일 주소</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">AI·은행·금융 서비스 전문가 · HSBC Commercial &amp; Investment Bank 도매 결제 및 API 담당 시니어 프로덕트 매니저 · 응용 AI · ISO 20022 · 포스트 양자 암호</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">영국 런던</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · 런던</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">AI 실사 · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"동영상 일시 정지\" data-label-play=\"동영상 재생\" hidden>동영상 일시 정지</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">2026년 11월에 발표된 후속 백서 <em>From Awareness to Action</em>는 지금 대비에 필요한 것을 제시합니다. 책임 있는 임원, 범위를 한정한 1차 평가, 그리고 처음부터 끝까지 추적한 하나의 결제 흐름입니다.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">오픈소스 패키지 \\g<2>개</a> 제작자"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">\\g<2>에 게시된 \\g<1>의 동영상.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Medium 기사 \\g<1>편</p>"
     ]
   ]
 }

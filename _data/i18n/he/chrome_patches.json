@@ -70,7 +70,7 @@
       "aria-label=\"דף הבית של Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
       "<li><a href=\"/he/aleynu/index.html\">אודות</a></li>"
     ],
     [
@@ -362,7 +362,7 @@
       "<li><a href=\"/he/mechkar/index.html\">ניירות עמדה ודוחות</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
       "<li><a href=\"/he/mikrey-vohan/index.html\">מקרי בוחן מהעולם האמיתי</a></li>"
     ],
     [

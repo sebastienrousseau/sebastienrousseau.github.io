@@ -508,6 +508,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Articole indexate</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source pentru bănci, instituții financiare, companii mari și afaceri mici.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source pentru</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bănci.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>instituții financiare.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>companii mari.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>afaceri mici.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Contactați-ne</a> <a class=\"pill ghost\" href=\"#catalog\">Explorează toate produsele</a>"
     ]
   ]
 }

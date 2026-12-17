@@ -73,7 +73,7 @@
     "keywords": "informacja o prywatności, UK GDPR, PECR, formularz kontaktowy, Formspree, reCAPTCHA, anonimowe zliczenia, pliki cookie, pamięć lokalna, prawa, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Projekty — Sebastien Rousseau",
+    "title": "Open source dla banków: biblioteki ISO 20022 i postkwantowe",
     "subtitle": "Projekty open source w Pythonie, Rust i JavaScript dla przyszłości finansów.",
     "description": "Portfolio bibliotek open source utrzymywanych przez Sebastiena Rousseau dla płatności, rozliczeń transgranicznych i kryptografii odpornej na kwanty.",
     "keywords": "projekty open source, Python, Rust, płatności, ISO 20022, kryptografia postkwantowa"

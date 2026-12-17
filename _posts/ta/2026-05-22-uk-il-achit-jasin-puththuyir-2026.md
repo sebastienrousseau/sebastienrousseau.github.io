@@ -1,6 +1,6 @@
 ---
 title: "UK-இல் அசிட் ஜாஸின் புத்துயிர்: 2026 கலைஞர்கள், இசை நிகழ்ச்சிகள், ஆல்பங்கள், மற்றும் க்ரூவ்-வழிநடத்தும் நேரடி பண்பாட்டின் மறுவருகை"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "UK-இல் அசிட் ஜாஸ் மரபுக் கலைஞர்கள், Acid Jazz Records வெளியீடுகள், ஜாஸ்-ஃபங்க் திருவிழாக்கள், சோல்-ஜாஸ் பார்வையாளர்கள், ஹாமண்ட்-இயங்கும் நேரடி நிகழ்ச்சிகள் மற்றும் க்ரூவை மீண்டும் காட்சியின் மையத்திற்குக் கொண்டுவரும் இளைய UK ஜாஸ் இசைக்கலைஞர்களின் கலவை மூலம் புத்துயிர் பெறுகிறது."
 description: "2026 ஆம் ஆண்டில் UK அசிட் ஜாஸ் புத்துயிர் Acid Jazz Records வெளியீடுகள், Bangs & Talbot, Galliano உடன் Brand New Heavies, Ronnie Scott’s-இல் James Taylor Quartet, Mostly Jazz Funk & Soul Festival, மேலும் க்ரூவ், சோல், ஃபங்க் மற்றும் நடன-தள இசைத்திறனுக்கான UK ஜாஸ் காட்சியின் புதுப்பிக்கப்பட்ட ஆர்வத்தில் தெளிவாகத் தெரிகிறது."
 date: "May 22, 2026"

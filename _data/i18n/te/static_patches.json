@@ -571,6 +571,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">సూచీకరించిన వ్యాసాలు</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"బ్యాంకులు, ఆర్థిక సంస్థలు, పెద్ద సంస్థలు, చిన్న వ్యాపారాల కోసం ఓపెన్ సోర్స్.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">ఓపెన్ సోర్స్</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>బ్యాంకుల కోసం.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>ఆర్థిక సంస్థల కోసం.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>పెద్ద సంస్థల కోసం.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>చిన్న వ్యాపారాల కోసం.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">మమ్మల్ని సంప్రదించండి</a> <a class=\"pill ghost\" href=\"#catalog\">అన్ని ఉత్పత్తులను విహరించండి</a>"
     ]
   ]
 }

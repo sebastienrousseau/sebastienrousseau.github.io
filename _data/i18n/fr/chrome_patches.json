@@ -70,8 +70,8 @@
       "aria-label=\"Accueil de Sebastien Rousseau\""
     ],
     [
-      "<li><a href=\"?/about/index\\.html\"?>(?:About|Full profile)</a></li>",
-      "<li><a href=\"/fr/a-propos/index.html\">À propos</a></li>"
+      "<li><a href=\"?/about/index\\.html(?:#main)?\"?>(?:About|Full profile|Biography)</a></li>",
+      "<li><a href=\"/fr/a-propos/index.html\">Biographie</a></li>"
     ],
     [
       "<li><a href=\"?/papers/index\\.html\"?>Papers</a></li>",
@@ -362,8 +362,8 @@
       "<li><a href=\"/fr/recherche/index.html\">Livres blancs et rapports</a></li>"
     ],
     [
-      "<li><a href=\"?/case-studies/index\\.html\"?>Real-World Case Studies</a></li>",
-      "<li><a href=\"/fr/etudes-de-cas/index.html\">Études de cas réels</a></li>"
+      "<li><a href=\"?/case-studies/index\\.html\"?>(?:Real-World )?Case Studies</a></li>",
+      "<li><a href=\"/fr/etudes-de-cas/index.html\">Études de cas</a></li>"
     ],
     [
       "aria-label=\"Share on X\"",

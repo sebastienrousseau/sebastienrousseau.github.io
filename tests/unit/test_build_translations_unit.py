@@ -215,6 +215,17 @@ def test_translate_chrome_applies_patches_and_links():
     assert "19 mai 2026" in out
 
 
+def test_concise_submenu_labels_translate_with_or_without_main_fragment():
+    html = (
+        '<li><a href="/about/index.html">Biography</a></li>'
+        '<li><a href="/about/index.html#main">Biography</a></li>'
+        '<li><a href="/case-studies/index.html">Case Studies</a></li>'
+    )
+    out = _chrome.translate_chrome(html)
+    assert out.count(">Biographie</a>") == 2
+    assert ">Études de cas</a>" in out
+
+
 def test_rewrite_static_links_variants():
     html = (
         '<a href="/privacy/">p</a> '
@@ -625,10 +636,15 @@ HOME_SHELL = (
 
 
 def test_render_home_patches_website_and_webpage_jsonld(monkeypatch, tmp_path):
-    (tmp_path / "index.html").write_text(HOME_SHELL)
+    shell = HOME_SHELL.replace(
+        "<main></main>",
+        '<main><img class="feat-bg" src="/photo.webp" alt="London at dusk"></main>',
+    )
+    (tmp_path / "index.html").write_text(shell)
     monkeypatch.setattr(st, "PUBLIC", tmp_path)
     out = bt.render_home()
     assert out is not None
+    assert '<img class="feat-bg" src="/photo.webp" alt="">' in out
     assert '"url":"https://sebastienrousseau.com/fr/"' in out
     assert out.count('"inLanguage":"fr"') == 2
     # render_home no longer emits its own hreflang block: the canonical
@@ -834,3 +850,64 @@ def test_static_link_to_a_page_this_language_lacks_stays_english(monkeypatch):
     out = _chrome.rewrite_static_links('<a href="/glossary/">g</a> <a href="/about/">a</a>')
     assert 'href="/glossary/"' in out
     assert f'href="/fr/{st.STATIC_SLUG_FR["about"]}/"' in out
+
+
+def test_topics_hub_uses_current_translated_taxonomy():
+    import build_topics
+
+    _, hub = build_topics.render_hub(
+        '<html><main><div class="wrap report-wrap">OLD</div></main></html>'
+    )
+    out = _pages._localise_topics_hub(hub)
+    assert "Finance ouverte et identité numérique" in out
+    assert "Sciences et culture" in out
+    assert "Articles dans les sujets" in out
+    assert "Four pillars" not in out
+    assert 'href="/topics/open-finance-digital-identity/index.html"' in out
+
+
+def test_topic_subpage_breadcrumb_uses_bound_language():
+    st.bind_lang("de")
+    shell = (
+        "<html><head><title>Old</title></head><body>"
+        '<nav aria-label="Breadcrumb" class="topic-breadcrumb">old</nav>'
+        '<h1>Old</h1><p class="topic-lede">Old</p></body></html>'
+    )
+    out = _pages._render_topic_subpage_fr("physical-ai-robotics", shell)
+    assert "Startseite" in out
+    assert st.I18N_FR["Topics"] in out
+    assert "Accueil" not in out
+    assert "Sujets" not in out
+
+
+def test_all_locales_have_labels_for_current_topic_taxonomy():
+    import _lang_registry
+    import build_topics
+
+    for language in _lang_registry.LANGUAGES:
+        if language.code == "en":
+            continue
+        cfg = _lang_registry.load_topics(language.code)
+        assert set(build_topics.TOPICS) <= set(cfg), language.code
+        assert len(cfg["_pillars"]) == len(build_topics.PILLARS), language.code
+        assert all(cfg[slug]["title"] and cfg[slug]["lede"] for slug in build_topics.TOPICS)
+
+
+def test_offer_link_labels_translate_in_every_locale():
+    import _lang_registry
+
+    source = (
+        '<span class="link-label">Explore the ISO 20022 libraries</span>'
+        '<span class="link-label">See the post-quantum primitives</span>'
+        '<span class="link-label">View the tooling</span>'
+    )
+    for language in _lang_registry.LANGUAGES:
+        if language.code == "en":
+            continue
+        st.bind_lang(language.code)
+        result = source
+        for pattern, replacement in st._HOME_FR_COMPILED:
+            result = pattern.sub(replacement, result)
+        assert "Explore the ISO 20022 libraries" not in result, language.code
+        assert "See the post-quantum primitives" not in result, language.code
+        assert "View the tooling" not in result, language.code

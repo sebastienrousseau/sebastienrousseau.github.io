@@ -516,6 +516,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Mga naka-index na artikulo</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source para sa mga bangko, mga institusyong pinansyal, malalaking negosyo, at maliliit na negosyo.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source para sa</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>mga bangko.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>mga institusyong pinansyal.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>malalaking negosyo.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>maliliit na negosyo.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Makipag-ugnayan sa amin</a> <a class=\"pill ghost\" href=\"#catalog\">I-browse ang lahat ng produkto</a>"
     ]
   ]
 }

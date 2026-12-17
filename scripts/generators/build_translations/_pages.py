@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import html as _html
 import re
+from typing import Any
 
 from . import _state as st
 from ._chrome import (
@@ -51,6 +52,15 @@ def render_home() -> str | None:  # noqa: C901 — orchestrates the FR home fork
     if not shell_src.is_file():
         return None
     shell = shell_src.read_text(encoding="utf-8")
+
+    # The background is decorative on localized homes. Avoid presenting
+    # the English-only image description as translated interface content.
+    shell = re.sub(
+        r'(<img\b(?=[^>]*\bclass="[^"]*\bfeat-bg\b[^"]*")[^>]*\balt=")[^"]*(")',
+        r"\1\2",
+        shell,
+        count=1,
+    )
 
     # Per-locale home <title> + meta description, natively phrased. Faithful
     # to the EN home title "Sebastien Rousseau: AI, Payments & Quantum
@@ -516,6 +526,83 @@ def _patch_static_node(node: dict, title: str, description: str, url_fr: str) ->
     return False
 
 
+def _localise_topics_hub(shell: str) -> str:
+    """Keep the translated hub in sync with the English topic catalogue."""
+    cfg = st.TOPIC_FR_LABELS
+    lede = _html.escape(str(cfg["_hub_lede"]))
+    shell = re.sub(
+        r'(<p class="topic-lede">)[^<]*(</p>)',
+        lambda m: m.group(1) + lede + m.group(2),
+        shell,
+        count=1,
+    )
+
+    def card(match: re.Match[str]) -> str:
+        block = match.group(0)
+        link = re.search(r'href="[^"#]+/([^/]+)/index\.html"', block)
+        topic = cfg.get(link.group(1)) if link else None
+        if not isinstance(topic, dict) or "title" not in topic:
+            return block
+        title = _html.escape(topic["title"], quote=True)
+        intro = _html.escape(topic["lede"])
+        block = re.sub(
+            r"(<h3><a [^>]*>)[^<]*(</a></h3>)",
+            lambda m: m.group(1) + title + m.group(2),
+            block,
+            count=1,
+        )
+        block = re.sub(
+            r'(<p class="newsroom-excerpt">)[^<]*(</p>)',
+            lambda m: m.group(1) + intro + m.group(2),
+            block,
+            count=1,
+        )
+        block = re.sub(
+            r'(aria-label=")[^"]*(")', lambda m: m.group(1) + title + m.group(2), block, count=1
+        )
+        return block
+
+    shell = re.sub(r'<article class="newsroom-card">.*?</article>', card, shell, flags=re.S)
+    # The hub keys hold lists, which the registry's declared value type
+    # (one dict per topic) does not describe.
+    hub: dict[str, Any] = cfg
+    pillar_items: list[dict[str, str]] = hub["_pillars"]
+    kpi_labels: list[str] = hub["_kpi"]
+    pillars = iter(pillar_items)
+
+    def pillar(match: re.Match[str]) -> str:
+        item = next(pillars)
+        block = match.group(0)
+        block = re.sub(
+            r"(<h2>)[^<]*(</h2>)",
+            lambda m: m.group(1) + _html.escape(item["name"]) + m.group(2),
+            block,
+            count=1,
+        )
+        return re.sub(
+            r'(<p class="topic-pillar-lede">)[^<]*(</p>)',
+            lambda m: m.group(1) + _html.escape(item["lede"]) + m.group(2),
+            block,
+            count=1,
+        )
+
+    shell = re.sub(r'<section class="topic-pillar".*?</header>', pillar, shell, flags=re.S)
+    names = iter(pillar_items)
+    shell = re.sub(
+        r'(<a class="topic-chip"[^>]*>)[^<]*(</a>)',
+        lambda m: m.group(1) + _html.escape(next(names)["name"]) + m.group(2),
+        shell,
+    )
+    labels = iter(kpi_labels)
+    shell = re.sub(
+        r'(<span class="kpi-cell-label">)[^<]*(</span>)',
+        lambda m: m.group(1) + _html.escape(next(labels)) + m.group(2),
+        shell,
+        count=3,
+    )
+    return shell
+
+
 def render_static_translation(slug: str) -> str | None:
     """Fork the rendered EN page at ``public/{slug}/index.html``,
     translate chrome + body text, patch meta tags, swap canonical/og to
@@ -559,6 +646,8 @@ def render_static_translation(slug: str) -> str | None:
     shell = translate_chrome(shell)
     for pat, repl in st._STATIC_BODY_COMPILED:
         shell = pat.sub(repl, shell)
+    if slug == "topics":
+        shell = _localise_topics_hub(shell)
 
     # Rewrite article-card titles + tooltips on listing pages
     # (papers, projects, tags, topic hub, …) to the FR title.
@@ -639,7 +728,7 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901 
     )
     title = cfg["title"]
     lede = cfg["lede"]
-    page_title = f"{title} — Sebastien Rousseau"
+    page_title = f"{title} | Sebastien Rousseau"
     topics_slug_lang = st.STATIC_SLUG_FR.get("topics", "topics")
     url_fr = f"{st.BASE}/{st.LANG_CODE}/{topics_slug_lang}/{topic_slug}/"
 
@@ -677,38 +766,12 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901 
     # Breadcrumb in body: "Home · Topics · Title" → "Accueil · Sujets · Titre"
     shell = re.sub(
         r'<nav aria-label="Breadcrumb" class="topic-breadcrumb">[\s\S]*?</nav>',
-        f'<nav aria-label="Fil d\'Ariane" class="topic-breadcrumb">'
-        f'<a href="/{st.LANG_CODE}/">Accueil</a> &middot; '
-        f'<a href="/{st.LANG_CODE}/{st.STATIC_SLUG_FR.get("topics", "topics")}/index.html">Sujets</a> &middot; '
+        f'<nav aria-label="{_html.escape(st.I18N_FR.get("Breadcrumb", "Breadcrumb"), quote=True)}" class="topic-breadcrumb">'
+        f'<a href="/{st.LANG_CODE}/">{_html.escape(st.I18N_FR.get("Home", "Home"))}</a> &middot; '
+        f'<a href="/{st.LANG_CODE}/{st.STATIC_SLUG_FR.get("topics", "topics")}/index.html">{_html.escape(st.I18N_FR.get("Topics", "Topics"))}</a> &middot; '
         f"<span>{_html.escape(title)}</span></nav>",
         shell,
         count=1,
-    )
-    # Topics-page lede on the hub
-    shell = re.sub(
-        r"Curated topic clusters[^<]+",
-        "Clusters de sujets curated — choisissez un fil et suivez-le à travers l'archive.",
-        shell,
-    )
-    shell = re.sub(
-        r"PILLARS",
-        "PILIERS",
-        shell,
-    )
-    shell = re.sub(
-        r">Topics</h1>",
-        ">Sujets</h1>",
-        shell,
-    )
-    shell = re.sub(
-        r"PILLAR · TOPIC",
-        "PILIER · SUJET",
-        shell,
-    )
-    shell = re.sub(
-        r"(\d+) article\(s\)",
-        r"\1 article(s)",
-        shell,
     )
 
     # Patch JSON-LD breadcrumb + URLs to point to /fr/topics/.
@@ -735,10 +798,10 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901 
                 pos = item.get("position")
                 if pos == 1:
                     item["name"] = st.I18N_FR.get("Home", "Home")
-                    item["item"] = f"{st.BASE}/"
+                    item["item"] = f"{st.BASE}/{st.LANG_CODE}/"
                     local = True
                 elif pos == 2:
-                    item["name"] = "Sujets"
+                    item["name"] = st.I18N_FR.get("Topics", "Topics")
                     item["item"] = (
                         f"{st.BASE}/{st.LANG_CODE}/{st.STATIC_SLUG_FR.get('topics', 'topics')}/"
                     )

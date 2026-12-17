@@ -73,7 +73,7 @@
     "keywords": "уведомление о конфиденциальности, UK GDPR, PECR, форма обратной связи, Formspree, reCAPTCHA, анонимные подсчеты, cookie, локальное хранилище, права на данные, Information Commissioner's Office"
   },
   "projects": {
-    "title": "Проекты — Sebastien Rousseau",
+    "title": "Open source для банков: ISO 20022 и постквантовые библиотеки",
     "subtitle": "Open-source проекты на Python, Rust и JavaScript для будущего финансов.",
     "description": "Портфолио open-source библиотек, поддерживаемых Sebastien Rousseau для платежей, трансграничных расчётов и квантово-устойчивой криптографии.",
     "keywords": "open-source проекты, Python, Rust, платежи, ISO 20022, постквантовая криптография"

@@ -31,7 +31,7 @@
     "keywords": "publications, articles, rapports, recherche, ISO 20022, IA, cryptographie post-quantique"
   },
   "projects": {
-    "title": "Projets — Sebastien Rousseau",
+    "title": "Open source pour les banques : bibliothèques ISO 20022 et post-quantiques",
     "subtitle": "Projets open source en Python, Rust et JavaScript pour l'avenir de la finance.",
     "description": "Portfolio de bibliothèques open source maintenues par Sebastien Rousseau pour les paiements, le règlement transfrontalier et la cryptographie résistante au quantique.",
     "keywords": "projets open source, Python, Rust, paiements, ISO 20022, cryptographie post-quantique"

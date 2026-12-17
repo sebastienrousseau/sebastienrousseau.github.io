@@ -13,8 +13,8 @@
     "lede": "Generativ AI, multimodala LLM, röst- och talmodeller — och hur de ritar om bankverksamhet, kundtjänst och produktteknik i förstaklassens institutioner."
   },
   "rust-open-source": {
-    "title": "Rust och öppen källkod",
-    "lede": "Rust-bibliotek med öppen källkod som jag skriver och underhåller: loggning, kodgenerering, datum och tid, kryptografiska primitiver, Kyber-baserad KEM och en statisk sajtgenerator i Rust."
+    "title": "Öppen källkod och utvecklarverktyg",
+    "lede": "Artiklar och analyser: Öppen källkod och utvecklarverktyg."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain och digitala tillgångar",
@@ -72,15 +72,39 @@
     {
       "name": "Öppen källkod och hantverk",
       "lede": "Rust-bibliotek, blockkedjeprimitiver och den öppna ingenjörsdisciplin som ligger bakom dem."
+    },
+    {
+      "name": "Vetenskap och kultur",
+      "lede": "Artiklar och analyser: Vetenskap och kultur."
     }
   ],
-  "_hub_lede": "Fyra pelare, fjorton ämnesgrupper, varje daterad artikel. Välj en tråd och följ den genom arkivet.",
+  "_hub_lede": "Välj en tråd och följ den genom arkivet.",
   "_banner_word": "ämnesbanderoll",
   "_kpi": [
     "Pelare",
     "Ämnesgrupper",
-    "Indexerade artiklar"
+    "Artiklar i ämnen"
   ],
   "_article_count": "{n} artiklar",
-  "_pillar_kicker": "PELARE"
+  "_pillar_kicker": "PELARE",
+  "open-finance-digital-identity": {
+    "title": "Öppen finans och digital identitet",
+    "lede": "Artiklar och analyser: Öppen finans och digital identitet."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cybersäkerhet och säker utveckling",
+    "lede": "Artiklar och analyser: Cybersäkerhet och säker utveckling."
+  },
+  "quantum-computing-science": {
+    "title": "Kvantdatorer och vetenskap",
+    "lede": "Artiklar och analyser: Kvantdatorer och vetenskap."
+  },
+  "physical-ai-robotics": {
+    "title": "Fysisk AI och robotik",
+    "lede": "Artiklar och analyser: Fysisk AI och robotik."
+  },
+  "culture-society": {
+    "title": "Kultur och samhälle",
+    "lede": "Artiklar och analyser: Kultur och samhälle."
+  }
 }

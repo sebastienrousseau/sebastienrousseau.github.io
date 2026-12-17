@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">Kıdemli bankacılık mimarları için aylık brifingler.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">Yapay zekâ, ödemeler ve kuantum güvenliği, açıkça.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">ISO 20022 kütüphanelerini keşfet <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">ISO 20022 kütüphanelerini keşfet"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">Post-kuantum primitiflerini gör"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">Araçları gör"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">Değişiklik günlüğüne göz at"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">Bankacılığın geleceğini güvence altına almak.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">Kıdemli Ürün Müdürü, Toptan Ödemeler ve API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">EPAA Kuantum Güvenli Çalışma Grubu üyesi</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">Londra · Canlı UTC/BST · NIST FIPS 203 (ML-KEM) kafesi</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">Kuantum güvenli ödemeler.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">Farkındalıktan eyleme.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">Medium'da</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">Üç yayın, tek masa.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">Buradaki her makale, kendi alanına ait Medium yayınında da yayımlanır ve orijinaline geri bağlantı verir.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">Medium yayını</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Bankalar ve ödemeler için ajansal yapay zeka, model riski ve yapay zeka yönetişimi. Oradaki her yazı, buradaki orijinaline bağlantı verir.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Post-kuantum kriptografi, kripto çevikliği ve kuantum güvenli ödemeler. Oradaki her yazı, buradaki orijinaline bağlantı verir.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">Bulut tabanlı platformlar, DORA dayanıklılığı ve açık kaynak bankacılık altyapısı. Oradaki her yazı, buradaki orijinaline bağlantı verir.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">E-posta adresi</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">Yapay Zeka, Bankacılık ve Finansal Hizmetler Uzmanı · HSBC Commercial &amp; Investment Bank'ta Kıdemli Ürün Müdürü, Toptan Ödemeler ve API · Uygulamalı Yapay Zeka · ISO 20022 · Post-Kuantum Kriptografi</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">Londra, Birleşik Krallık</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · Londra</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">Yapay Zeka Durum Tespiti · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"Videoyu duraklat\" data-label-play=\"Videoyu oynat\" hidden>Videoyu duraklat</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">Kasım 2026'da yayımlanan devam çalışması <em>From Awareness to Action</em>, hazırlığın şimdiden neyi gerektirdiğini ortaya koyuyor: hesap verebilir bir üst yönetici, sınırlı bir ilk değerlendirme ve uçtan uca izlenen tek bir ödeme akışı.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "<a href=\"\\g<1>\">\\g<2> açık kaynak paketin</a> yaratıcısı"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">\\g<2> üzerinden \\g<1> tarafından hazırlanan video.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· Medium'da \\g<1> makale</p>"
     ]
   ]
 }

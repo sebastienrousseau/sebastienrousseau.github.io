@@ -571,6 +571,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Indexelt cikkek</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Nyílt forráskód bankoknak, pénzügyi intézményeknek, nagyvállalatoknak és kisvállalkozásoknak.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Nyílt forráskód</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>bankoknak.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>pénzügyi intézményeknek.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>nagyvállalatoknak.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>kisvállalkozásoknak.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Lépjen velünk kapcsolatba</a> <a class=\"pill ghost\" href=\"#catalog\">Összes termék böngészése</a>"
     ]
   ]
 }

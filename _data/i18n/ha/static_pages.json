@@ -81,7 +81,7 @@
     "_draft": true
   },
   "projects": {
-    "title": "Ayyuka — Sebastien Rousseau",
+    "title": "Buɗaɗɗen tushe don bankuna: ɗakunan karatu na ISO 20022 da bayan kwantum",
     "subtitle": "Ayyukan buɗaɗɗen tushe cikin Python, Rust da JavaScript don makomar harkar kuɗi.",
     "description": "Tarin ɗakunan karatu na buɗaɗɗen tushe da Sebastien Rousseau ke kulawa don biyan kuɗi, daidaita ma'amaloli tsakanin ƙasashe da kiriftografi mai jure kwantum.",
     "keywords": "ayyukan buɗaɗɗen tushe, Python, Rust, biyan kuɗi, ISO 20022, kiriftografi bayan kwantum",

@@ -13,8 +13,8 @@
     "lede": "IA generativa, LLMs multimodais, voz e modelos de fala — e como estão redesenhando as operações bancárias, o atendimento ao cliente e a engenharia de produto nas instituições de primeira linha."
   },
   "rust-open-source": {
-    "title": "Rust e código aberto",
-    "lede": "Bibliotecas Rust de código aberto que escrevo e mantenho: logs, geração de código, data e hora, primitivas criptográficas, KEM baseado em Kyber e um gerador de sites estáticos em Rust."
+    "title": "Código aberto e ferramentas de desenvolvimento",
+    "lede": "Artigos e análises: Código aberto e ferramentas de desenvolvimento."
   },
   "blockchain-digital-assets": {
     "title": "Blockchain e ativos digitais",
@@ -72,15 +72,39 @@
     {
       "name": "Código aberto e ofício",
       "lede": "Bibliotecas Rust, primitivas de blockchain e a disciplina de engenharia de código aberto por trás delas."
+    },
+    {
+      "name": "Ciência e cultura",
+      "lede": "Artigos e análises: Ciência e cultura."
     }
   ],
-  "_hub_lede": "Quatro pilares, quatorze grupos temáticos, cada artigo datado. Escolha um fio e siga-o pelo arquivo.",
+  "_hub_lede": "Escolha um fio e siga-o pelo arquivo.",
   "_banner_word": "banner do tema",
   "_kpi": [
     "Pilares",
     "Grupos temáticos",
-    "Artigos indexados"
+    "Artigos nos tópicos"
   ],
   "_article_count": "{n} artigo(s)",
-  "_pillar_kicker": "PILAR"
+  "_pillar_kicker": "PILAR",
+  "open-finance-digital-identity": {
+    "title": "Finanças abertas e identidade digital",
+    "lede": "Artigos e análises: Finanças abertas e identidade digital."
+  },
+  "cybersecurity-secure-engineering": {
+    "title": "Cibersegurança e engenharia segura",
+    "lede": "Artigos e análises: Cibersegurança e engenharia segura."
+  },
+  "quantum-computing-science": {
+    "title": "Computação quântica e ciência",
+    "lede": "Artigos e análises: Computação quântica e ciência."
+  },
+  "physical-ai-robotics": {
+    "title": "IA física e robótica",
+    "lede": "Artigos e análises: IA física e robótica."
+  },
+  "culture-society": {
+    "title": "Cultura e sociedade",
+    "lede": "Artigos e análises: Cultura e sociedade."
+  }
 }

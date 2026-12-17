@@ -508,6 +508,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">Geïndexeerde artikelen</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"Open source voor banken, financiële instellingen, grote ondernemingen en het mkb.\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">Open source voor</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>banken.</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>financiële instellingen.</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>grote ondernemingen.</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>het mkb.</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">Neem contact met ons op</a> <a class=\"pill ghost\" href=\"#catalog\">Alle producten bekijken</a>"
     ]
   ]
 }

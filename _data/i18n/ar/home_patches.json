@@ -266,8 +266,8 @@
       ">Newsletter · Banking On Quantum</p>"
     ],
     [
-      ">Monthly briefings for senior banking architects\\.</h2>",
-      ">إحاطات شهرية لكبار مهندسي البنى المصرفية.</h2>"
+      ">AI, payments and quantum security, made clear\\.</h2>",
+      ">الذكاء الاصطناعي والمدفوعات والأمن الكمي، ببساطة.</h2>"
     ],
     [
       ">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails\\. No spam, unsubscribe in one click\\.</p>",
@@ -364,6 +364,114 @@
     [
       ">Explore the ISO 20022 libraries <span",
       ">استكشف مكتبات ISO 20022 <span"
+    ],
+    [
+      ">Explore the ISO 20022 libraries(?=</span>)",
+      ">استكشف مكتبات ISO 20022"
+    ],
+    [
+      ">See the post-quantum primitives(?=</span>)",
+      ">اطّلع على الأوليات التشفيرية ما بعد الكمّية"
+    ],
+    [
+      ">View the tooling(?=</span>)",
+      ">اطّلع على الأدوات"
+    ],
+    [
+      ">Browse the changelog(?=</span>)",
+      ">تصفّح سجل التغييرات"
+    ],
+    [
+      ">Securing\\ the\\ future\\ of\\ banking\\.</h1>",
+      ">تأمين مستقبل الصيرفة.</h1>"
+    ],
+    [
+      ">Senior\\ Product\\ Manager,\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ ·\\ HSBC</a>",
+      ">مدير منتجات أول، مدفوعات الجملة وواجهات API · HSBC</a>"
+    ],
+    [
+      ">EPAA\\ Quantum\\-Safe\\ Working\\ Group\\ member</a>",
+      ">عضو مجموعة عمل EPAA للمدفوعات المقاومة للحوسبة الكمومية</a>"
+    ],
+    [
+      ">London\\ ·\\ Live\\ UTC/BST\\ ·\\ NIST\\ FIPS\\ 203\\ \\(ML\\-KEM\\)\\ lattice</p>",
+      ">لندن · توقيت UTC/BST مباشر · شبكية NIST FIPS 203 (ML-KEM)</p>"
+    ],
+    [
+      ">Quantum\\-safe\\ payments\\.</h3>",
+      ">مدفوعات مقاومة للحوسبة الكمومية.</h3>"
+    ],
+    [
+      ">From\\ awareness\\ to\\ action\\.</h3>",
+      ">من الوعي إلى العمل.</h3>"
+    ],
+    [
+      ">On\\ Medium</p>",
+      ">على Medium</p>"
+    ],
+    [
+      ">Three\\ publications,\\ one\\ desk\\.</h2>",
+      ">ثلاث منشورات، ومكتب واحد.</h2>"
+    ],
+    [
+      ">Every\\ article\\ here\\ is\\ also\\ published\\ on\\ Medium\\ in\\ the\\ publication\\ for\\ its\\ field,\\ with\\ a\\ link\\ back\\ to\\ the\\ original\\.</p>",
+      ">يُنشر كل مقال هنا أيضًا على Medium ضمن المنشور المخصّص لمجاله، مع رابط يعود إلى النسخة الأصلية.</p>"
+    ],
+    [
+      ">Medium\\ publication</span>",
+      ">منشور على Medium</span>"
+    ],
+    [
+      ">Agentic\\ AI,\\ model\\ risk\\ and\\ AI\\ governance\\ for\\ banks\\ and\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">الذكاء الاصطناعي الوكيل ومخاطر النماذج وحوكمة الذكاء الاصطناعي للبنوك والمدفوعات. كل مقال هناك يحيل إلى نسخته الأصلية هنا.</p>"
+    ],
+    [
+      ">Post\\-quantum\\ cryptography,\\ crypto\\-agility\\ and\\ quantum\\-safe\\ payments\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">التشفير ما بعد الكمي، والمرونة التشفيرية، والمدفوعات المقاومة للحوسبة الكمومية. كل مقال هناك يحيل إلى نسخته الأصلية هنا.</p>"
+    ],
+    [
+      ">Cloud\\-native\\ platforms,\\ DORA\\ resilience\\ and\\ open\\-source\\ banking\\ infrastructure\\.\\ Every\\ story\\ there\\ links\\ back\\ to\\ its\\ original\\ here\\.</p>",
+      ">المنصات السحابية الأصلية، والمرونة التشغيلية وفق DORA، والبنية التحتية المصرفية مفتوحة المصدر. كل مقال هناك يحيل إلى نسخته الأصلية هنا.</p>"
+    ],
+    [
+      ">Email\\ address</label>",
+      ">البريد الإلكتروني</label>"
+    ],
+    [
+      ">AI,\\ Banking\\ &(?:amp;)?\\ Financial\\ Services\\ Expert\\ ·\\ Senior\\ Product\\ Manager\\ –\\ Wholesale\\ Payments\\ &(?:amp;)?\\ API\\ at\\ HSBC\\ Commercial\\ &(?:amp;)?\\ Investment\\ Bank\\ ·\\ Applied\\ AI\\ ·\\ ISO\\ 20022\\ ·\\ Post\\-Quantum\\ Cryptography</p>",
+      ">خبير في الذكاء الاصطناعي والخدمات المصرفية والمالية · مدير منتجات أول لمدفوعات الجملة وواجهات API في HSBC Commercial &amp; Investment Bank · الذكاء الاصطناعي التطبيقي · ISO 20022 · التشفير ما بعد الكمي</p>"
+    ],
+    [
+      ">London,\\ UK</p>",
+      ">لندن، المملكة المتحدة</p>"
+    ],
+    [
+      ">Sebastien Rousseau · London</p>",
+      ">Sebastien Rousseau · لندن</p>"
+    ],
+    [
+      ">AI Due Diligence · ",
+      ">العناية الواجبة في الذكاء الاصطناعي · "
+    ],
+    [
+      "data-label-pause=\"Pause video\" data-label-play=\"Play video\" hidden>Pause video</button>",
+      "data-label-pause=\"إيقاف الفيديو مؤقتًا\" data-label-play=\"تشغيل الفيديو\" hidden>إيقاف الفيديو مؤقتًا</button>"
+    ],
+    [
+      ">[^<]*<em>From Awareness to Action</em>, sets out what readiness requires now:[^<]*</p>",
+      ">تحدّد ورقتها اللاحقة الصادرة في نوفمبر 2026، <em>From Awareness to Action</em>، ما تتطلّبه الجاهزية الآن: مسؤول تنفيذي خاضع للمساءلة، وتقييم أوّلي محدود النطاق، وتدفّق مدفوعات واحد يُتتبَّع من البداية إلى النهاية.</p>"
+    ],
+    [
+      "Creator of <a href=\"([^\"]*)\">(<span class=\"kpi-inline\"[^>]*>[^<]*</span>) open-source packages</a>",
+      "مُنشئ <a href=\"\\g<1>\">\\g<2> حزمة برمجية مفتوحة المصدر</a>"
+    ],
+    [
+      ">Video by (<a [^>]*>doktorkleinmusic</a>) from (<a [^>]*>Pixabay</a>)\\.</p>",
+      ">فيديو من إعداد \\g<1> عبر \\g<2>.</p>"
+    ],
+    [
+      "· (\\d+) articles on Medium</p>",
+      "· \\g<1> مقالًا على Medium</p>"
     ]
   ]
 }

@@ -73,7 +73,7 @@
     "keywords": "プライバシー通知, UK GDPR, PECR, お問い合わせフォーム, Formspree, reCAPTCHA, 匿名の集計, Cookie, ローカルストレージ, データに関する権利, Information Commissioner's Office"
   },
   "projects": {
-    "title": "プロジェクト — Sebastien Rousseau",
+    "title": "銀行向けオープンソース：ISO 20022・ポスト量子暗号ライブラリ",
     "subtitle": "金融の未来のための Python、Rust、JavaScript のオープンソースプロジェクト。",
     "description": "決済、国際送金、量子耐性暗号のために Sebastien Rousseau が維持するオープンソースライブラリのポートフォリオ。",
     "keywords": "オープンソースプロジェクト, Python, Rust, 決済, ISO 20022, ポスト量子暗号"

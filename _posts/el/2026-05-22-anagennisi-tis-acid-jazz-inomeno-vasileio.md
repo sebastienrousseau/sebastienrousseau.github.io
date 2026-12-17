@@ -1,6 +1,6 @@
 ---
 title: "Η Αναγέννηση της Acid Jazz στο Ηνωμένο Βασίλειο: Καλλιτέχνες, Συναυλίες, Άλμπουμ του 2026 και η Επιστροφή της Ζωντανής Κουλτούρας με Επίκεντρο το Groove"
-tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz, ISO 20022, post-quantum cryptography, AI, DORA, tokenised deposits, platform engineering, sovereign cloud, cloud native banking, cross-border payments, stablecoins"
+tags: "acid jazz, UK jazz, Acid Jazz Records, Brand New Heavies, Galliano, James Taylor Quartet, Ronnie Scott’s, Bangs and Talbot, Chris Bangs, Mick Talbot, Mostly Jazz Funk Soul Festival, Cymande, Soul II Soul, Jordan Rakei, jazz funk, soul jazz"
 subtitle: "Η acid jazz στο Ηνωμένο Βασίλειο ανανεώνεται μέσα από ένα μείγμα ιστορικών σχημάτων, κυκλοφοριών της Acid Jazz Records, φεστιβάλ jazz-funk, κοινού της soul-jazz, ζωντανών εμφανίσεων με επίκεντρο το Hammond και νεότερων Βρετανών μουσικών της jazz που επαναφέρουν το groove στο κέντρο της σκηνής."
 description: "Η αναγέννηση της acid jazz στο Ηνωμένο Βασίλειο το 2026 είναι ορατή στις κυκλοφορίες της Acid Jazz Records, στους Bangs & Talbot, στους Brand New Heavies με τους Galliano, στο James Taylor Quartet στο Ronnie Scott’s, στο Mostly Jazz Funk & Soul Festival και στην ανανεωμένη όρεξη της ευρύτερης βρετανικής σκηνής jazz για groove, soul, funk και μουσικότητα της πίστας."
 date: "May 22, 2026"

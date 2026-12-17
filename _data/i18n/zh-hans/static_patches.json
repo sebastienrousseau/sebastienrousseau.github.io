@@ -492,6 +492,34 @@
     [
       "<span class=\"kpi-cell-label\">Articles indexed</span>",
       "<span class=\"kpi-cell-label\">已收录文章</span>"
+    ],
+    [
+      "aria-label=\"Open source for banks, financial institutions, enterprise and small business\\.\"",
+      "aria-label=\"面向银行、金融机构、大型企业和小微企业的开源。\""
+    ],
+    [
+      "<span class=\"rotating-title-lead\">Open source for</span>",
+      "<span class=\"rotating-title-lead\">开源，服务于</span>"
+    ],
+    [
+      "</svg></span>banks\\.</span>",
+      "</svg></span>银行。</span>"
+    ],
+    [
+      "</svg></span>financial institutions\\.</span>",
+      "</svg></span>金融机构。</span>"
+    ],
+    [
+      "</svg></span>enterprise\\.</span>",
+      "</svg></span>大型企业。</span>"
+    ],
+    [
+      "</svg></span>small business\\.</span>",
+      "</svg></span>小微企业。</span>"
+    ],
+    [
+      ">Talk to us</a> <a class=\"pill ghost\" href=\"#catalog\">Browse all products</a>",
+      ">联系我们</a> <a class=\"pill ghost\" href=\"#catalog\">浏览所有产品</a>"
     ]
   ]
 }
