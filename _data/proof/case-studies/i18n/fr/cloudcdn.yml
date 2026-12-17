@@ -54,3 +54,9 @@ rigour:
 validation:
   - "Présenté dans l'article du 2026-06-11 : CloudCDN — An Open-Source Blueprint for the AI-Native Edge"
   - "Cartographié sur l'article 5 de DORA, BCBS 239 et le risque opérationnel Bâle III"
+
+standards:
+  - "SLSA niveau 3"
+  - "WebAuthn (FIDO2)"
+  - "DORA, article 5"
+  - "BCBS 239"

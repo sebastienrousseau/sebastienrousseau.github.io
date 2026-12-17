@@ -55,3 +55,8 @@ validation:
   - "Alignée sur la trajectoire de publication NIST FIPS 203 / 204 / 205"
   - "Évaluée par Qtonic Quantum Lab — registre indépendant d'évaluation de cryptographie post-quantique, environ 182 bibliothèques PQC évaluées (top 44 %, aucun paiement fournisseur pour inclusion)"
   - "Adoptée par QGram (Quantum2pi) — messagerie pair-à-pair post-quantique chiffrée de bout en bout qui utilise KyberLib pour le chiffrement des messages (vérifiable sur f6s.com/software/qgram)"
+
+standards:
+  - "FIPS 203 (ML-KEM)"
+  - "NIST SP 1800-38"
+  - "DORA, article 5"
