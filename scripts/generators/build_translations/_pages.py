@@ -37,6 +37,7 @@ from ._maps import (
 )
 from ._playlists import localize_playlists_page
 from ._projects import localize_projects_page
+from ._tags_hub import localise_tags_hub
 
 # ---------------------------------------------------------------------------
 # Hub: /fr/articles/
@@ -466,7 +467,7 @@ def _retitle_app_title(shell: str, cfg: dict[str, str]) -> str:
 
 
 def _localise_generated_bodies(shell: str, slug: str) -> str:
-    """Swap the generated body copy of /playlists/ and /projects/."""
+    """Swap the generated body copy of /playlists/, /projects/ and /tags/."""
     # /playlists/ carries 39 generated cards, a featured band, five lane
     # heads, a 7-question FAQ and a device aside — far more body copy
     # than the chrome pass or a curated body can cover. Swap it from the
@@ -485,6 +486,11 @@ def _localise_generated_bodies(shell: str, slug: str) -> str:
         shell, problems = localize_projects_page(shell, st.LANG_CODE)
         for problem in problems:
             print(f"build_translations: projects[{st.LANG_CODE}] — {problem}")
+
+    # /tags/ is generated from the taxonomy: swap its names, descriptions
+    # and counts from the locale's tags.json (see _tags_hub.py).
+    if slug == "tags":
+        shell = localise_tags_hub(shell, st.LANG_CODE)
 
     return shell
 
