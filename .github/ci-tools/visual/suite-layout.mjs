@@ -10,7 +10,7 @@ const browser = await puppeteer.launch({
 const errors = [];
 try {
   for (const scheme of ['light', 'dark']) {
-    for (const path of ['/suite/', '/fr/suite/', '/ar/huzma/']) {
+    for (const path of ['/suite/', '/fr/suite/', '/ja/suito/']) {
       for (const width of [320, 390, 768, 1440, 3840]) {
         const page = await browser.newPage();
         try {

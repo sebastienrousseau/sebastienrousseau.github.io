@@ -711,7 +711,7 @@ jobs:
           node .github/ci-tools/visual/hub-states.mjs http://127.0.0.1:8200
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200
           node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /fr/
-          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /ar/
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /ja/
           node .github/ci-tools/visual/design-system.mjs \
             --base http://127.0.0.1:8200
           node .github/ci-tools/visual/design-system.mjs \
