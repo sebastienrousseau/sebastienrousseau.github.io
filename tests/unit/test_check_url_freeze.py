@@ -101,3 +101,55 @@ def test_a_deleted_slug_map_fails(repo: Path) -> None:
     (repo / "_data/i18n/fr/slugs.json").unlink()
     _commit(repo)
     assert len(cuf.changed_slugs("base")) == 2
+
+
+def _two_articles(repo: Path, pairs: dict[str, str]) -> None:
+    _write(
+        repo,
+        "_data/i18n/fr/slugs.json",
+        json.dumps({"articles": pairs, "static": {"about": "a-propos"}}),
+    )
+
+
+def test_swapped_slug_values_are_a_pairing_fix_not_a_move(repo: Path, capsys) -> None:
+    _two_articles(repo, {"2026-01-01-a": "2026-01-01-a-fr", "2026-01-01-b": "2026-01-01-b-fr"})
+    _commit(repo)
+    _git(repo, "tag", "two")
+    _two_articles(repo, {"2026-01-01-a": "2026-01-01-b-fr", "2026-01-01-b": "2026-01-01-a-fr"})
+    _commit(repo)
+    assert cuf.changed_slugs("two") == []
+    assert len(cuf.repaired_slugs("two")) == 2
+    assert cuf.main(["--base", "two"]) == 0
+    assert "pairing changed, no URL moved" in capsys.readouterr().out
+
+
+def test_a_swap_that_also_moves_a_url_fails(repo: Path) -> None:
+    _two_articles(repo, {"2026-01-01-a": "2026-01-01-a-fr", "2026-01-01-b": "2026-01-01-b-fr"})
+    _commit(repo)
+    _git(repo, "tag", "two")
+    _two_articles(repo, {"2026-01-01-a": "2026-01-01-b-fr", "2026-01-01-b": "2026-01-01-c-fr"})
+    _commit(repo)
+    assert len(cuf.changed_slugs("two")) == 2
+    assert cuf.repaired_slugs("two") == []
+    assert cuf.main(["--base", "two"]) == 1
+
+
+def test_non_markdown_files_and_non_string_slug_entries_are_ignored(repo: Path) -> None:
+    _write(repo, "_posts/notes.txt", "x")
+    _write(
+        repo,
+        "_data/i18n/fr/slugs.json",
+        json.dumps(
+            {
+                "_comment": "not a section",
+                "articles": {"2026-01-01-a": "2026-01-01-a-fr", "n": 1},
+                "static": {"about": "a-propos"},
+            }
+        ),
+    )
+    _commit(repo)
+    _git(repo, "tag", "extra")
+    (repo / "_posts/notes.txt").unlink()
+    _commit(repo)
+    assert cuf.moved_posts("extra") == []
+    assert cuf.changed_slugs("extra") == []
