@@ -364,7 +364,9 @@ def inject_mermaid(html: str) -> str:
     """Convert ```mermaid fenced blocks into <pre class="mermaid"> containers
     so main.js can lazy-load the Mermaid library and render them. Also
     widens the meta-CSP script-src to allow the cdn.jsdelivr.net import,
-    but only on pages that actually contain a Mermaid block."""
+    but only on pages that actually contain a Mermaid block. style-src
+    stays strict: main.js restores Mermaid's styles through CSSOM, which
+    style-src does not govern."""
     if "language-mermaid" not in html:
         return html
 
@@ -395,38 +397,6 @@ def inject_mermaid(html: str) -> str:
                 new_policy = re.sub(
                     r"(script-src)(\s+)",
                     r"\1 https://cdn.jsdelivr.net\2",
-                    new_policy,
-                    count=1,
-                )
-            # Widen style-src so Mermaid can set inline styles on the SVG it
-            # generates (arrowhead fills, sequence-number colors, message-line
-            # strokes are all set via element.style.X). Without 'unsafe-inline'
-            # in style-src for these pages, those assignments are silently
-            # blocked by CSP and the diagram renders with browser default fill
-            # (black filled paths = teardrop blobs).
-            #
-            # CSP3 spec gotcha: 'unsafe-inline' is IGNORED if any hash or nonce
-            # is also present in the same source list. So we strip the existing
-            # 'sha256-…' tokens from the style-src clause when we add
-            # 'unsafe-inline', otherwise the browser silently drops it.
-            if "'unsafe-inline'" not in new_policy:
-                # Match the whole style-src clause (up to the next ; or end of value)
-                def widen_style_src(m: re.Match[str]) -> str:
-                    clause = m.group(0)
-                    # Drop any 'sha256-…' or 'sha384-…' / 'sha512-…' hashes
-                    clause = re.sub(r"\s*'sha(?:256|384|512)-[A-Za-z0-9+/=]+'", "", clause)
-                    # Insert 'unsafe-inline' right after the directive name
-                    clause = re.sub(
-                        r"^(style-src)(\s+)",
-                        r"\1 'unsafe-inline'\2",
-                        clause,
-                        count=1,
-                    )
-                    return clause
-
-                new_policy = re.sub(
-                    r"style-src[^;]*",
-                    widen_style_src,
                     new_policy,
                     count=1,
                 )
