@@ -363,8 +363,13 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
           const hero = hubHero.getBoundingClientRect();
           const nav = document.querySelector('.ap-nav .wrap');
           const content = hubSelector.querySelector('.read-as-inner');
-          if (nav && hero.top - nav.getBoundingClientRect().bottom > 48) {
-            errs.push({ kind: 'hub-hero-gap', selector: '.spk-hero', detail: `space below navigation=${(hero.top - nav.getBoundingClientRect().bottom).toFixed(1)}px` });
+          // The breadcrumb trail, when the page has one, is the last thing
+          // above the hero; the gap is measured from it, not from the menu.
+          const crumbs = document.querySelector('nav.crumbs');
+          const above = crumbs && isVisible(crumbs) ? crumbs : nav;
+          const gap = above ? hero.top - above.getBoundingClientRect().bottom : 0;
+          if (above && gap > 48) {
+            errs.push({ kind: 'hub-hero-gap', selector: '.spk-hero', detail: `space below ${above === nav ? 'navigation' : 'breadcrumb'}=${gap.toFixed(1)}px` });
           }
           if (Math.abs(band.left) > 2 || Math.abs(band.right - cw) > 2 || Math.abs(band.top - hero.bottom) > 2) {
             errs.push({ kind: 'hub-selector-band', selector: '.iso20022-mcp-page .read-as', detail: `band=${band.left.toFixed(1)}–${band.right.toFixed(1)}, gap=${(band.top - hero.bottom).toFixed(1)}px` });
