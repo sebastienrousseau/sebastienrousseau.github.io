@@ -150,7 +150,7 @@ coverage report \
 coverage report --fail-under=94
 ```
 
-CI runs the unit suite once, after `./build.sh`, so the smoke suites that need `public/` execute. Both gates read that run's coverage: `postbuild_lib` and `build_translations` at 100 %, and all of `scripts/` at 94 % or more.
+CI runs the unit suite once, after `./build.sh`, so the smoke suites that need `public/` execute. Both gates read that run's coverage: `postbuild_lib` and `build_translations` at 100 %, and all of `scripts/` at 100 % too, with no `# pragma: no cover` (the only exclusion is the `if __name__ == "__main__":` line, configured in `pyproject.toml`).
 
 ### `ruff check scripts/ tests/`
 

@@ -145,18 +145,20 @@ jobs:
             --silent
 
   # =========================================================================
-  # The layouts come from the theme (ADR-0014). Flatten the theme at a
-  # pinned commit and fail when the committed _layouts/ differ from it, so
-  # a layout change made here without a theme change (or the reverse) is
-  # caught in review instead of being reverted by the next theme-sync.
-  # Bump THEME_SHA in the same pull request as the theme commit it names.
+  # The layouts come from the theme (ADR-0014), but since ssg-themes 8aaf093
+  # the profile theme is anonymous: every site value is a front-matter
+  # placeholder this site does not set yet. Until the site supplies those
+  # keys, _layouts/ is maintained here and theme-sync must refuse rather
+  # than overwrite the branding. This job proves that: it syncs from the
+  # pinned theme, expects the refusal, and fails if _layouts/ changed.
+  # When the migration lands, this returns to a strict drift check.
   # =========================================================================
   layouts-theme:
-    name: Layouts match the theme
+    name: Theme sync cannot clobber the layouts
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "cee0f05e08769b78c86980288eb82d49be1546ed"
+      THEME_SHA: "ce18034d93805b9bb7b6ab52c0d2135aaa91928a"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -170,11 +172,14 @@ jobs:
           path: .theme
           persist-credentials: false
 
-      - name: Flatten the theme and diff _layouts/
+      - name: Sync from the theme and require the guard to hold
         run: |
-          make theme-sync THEME_DIR=.theme/themes/sebastienrousseau
+          if make theme-sync THEME_DIR=.theme/themes/profile; then
+            echo "::error::theme-sync no longer refuses. If the site now supplies the theme's keys, restore the strict drift check here."
+            exit 1
+          fi
           if ! git diff --exit-code -- _layouts; then
-            echo "::error::_layouts/ differs from the theme at ${THEME_SHA}. Make the change in themes/sebastienrousseau/ (ssg-themes.github.io), then run make theme-sync and bump THEME_SHA."
+            echo "::error::theme-sync changed _layouts/ while refusing."
             exit 1
           fi
 
@@ -270,25 +275,16 @@ jobs:
             --include='scripts/postbuild/postbuild_lib/*,scripts/generators/build_translations/*' \
             --fail-under=100
 
-      - name: Whole-tree coverage ratchet (scripts/ >= 94 %)
+      - name: Whole-tree coverage gate (scripts/ 100 %)
         # Measured on the post-build run above. A pre-build run skips every
-        # SKIP_IF_NO_BUILD smoke test — 70 of them — so it measured 74 % while
-        # the real figure with the build present is 88 %. Gating the pre-build
-        # number would have ratcheted the weaker signal and let post-build
-        # coverage rot unnoticed.
+        # SKIP_IF_NO_BUILD smoke test, so only this run can hold the floor.
         #
-        # Separate from the 100 % gate above: that one holds two packages
-        # perfect, this one stops the rest of scripts/ sliding back. A
-        # ratchet, not a target — raise the floor when the number rises,
-        # never lower it to make a change fit.
-        #
-        # 88 -> 94. Measured at 95 % over the full post-build suite; the floor
-        # sits one point under so an unrelated change does not fail on
-        # rounding. Do not read the gap as room to spend: the remaining 680
-        # statements are mostly network and subprocess orchestration, and the
-        # last few points would cost more in fixture machinery than they
-        # return in caught defects.
-        run: coverage report --fail-under=94
+        # 94 -> 100 (v0.0.84). The last 806 statements, mostly network,
+        # subprocess and LLM orchestration, are now exercised against
+        # mocks and fixture trees, so every line in scripts/ runs under a
+        # test that asserts its behaviour. Never lower this to make a change
+        # fit: test the new code, or delete it if nothing can reach it.
+        run: coverage report --fail-under=100
 
       - name: Internal-link audit
         run: python3 scripts/seo_and_audit/audit_links.py --base-dir public --strict-internal
@@ -702,10 +698,29 @@ jobs:
           python3 -m http.server 8200 --directory public --bind 127.0.0.1 &
           sleep 2
 
-      - name: Run rendered design-system gate (alignment, scale, reflow)
+      - name: Check layout, typography and responsive controls
         run: |
+          node .github/ci-tools/visual/reader-structure.mjs public
+          node .github/ci-tools/visual/finale-contrast.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/topic-images.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/suite-layout.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/column-width.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/reader-view.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/read-as-order.mjs
+          node .github/ci-tools/visual/hub-keyboard.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/hub-states.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /fr/
+          node .github/ci-tools/visual/offer-cards.mjs http://127.0.0.1:8200 /ar/
           node .github/ci-tools/visual/design-system.mjs \
             --base http://127.0.0.1:8200
+          node .github/ci-tools/visual/design-system.mjs \
+            --base http://127.0.0.1:8200 --paths / --height 650
+          node .github/ci-tools/visual/design-system.mjs \
+            --base http://127.0.0.1:8200 --paths / --height 1547
+          node .github/ci-tools/visual/design-system.mjs \
+            --base http://127.0.0.1:8200 --all --all-spacing \
+            --widths 320,768,1440,3840 --concurrency 4
 
       - name: Screenshot key pages
         run: |
