@@ -167,7 +167,7 @@ Nachrüstung bedeutet:
 - Größere MT-Puffer und straffere MTU-Richtlinien in Zahlungs-VPNs.
 - HSM-Firmware-Updates, wo Anbieter PQC-Primitive unterstützen; vollständiger HSM-Ersatz, wo sie es nicht tun.
 
-Diese Arbeit ist machbar. Sie behebt das zugrundeliegende Problem nicht, nämlich dass SWIFT MT und viele Implementierungen von ISO 20022 die kryptografische Hülle in einem Nachrichtenformat kodieren, das den Algorithmus festnagelt. Der nächste Algorithmenwechsel — und es wird einen geben, wenn ML-KEM irgendwann Schwäche zeigt oder ein neuer Standard ihn ablöst — führt dieselbe Migration erneut auf denselben Rails durch.
+Diese Arbeit ist machbar. Sie behebt das zugrundeliegende Problem nicht, nämlich dass SWIFT MT und viele Implementierungen von ISO 20022 die kryptografische Hülle in einem Nachrichtenformat kodieren, das den Algorithmus festnagelt. Der nächste Algorithmenwechsel (und es wird einen geben, wenn ML-KEM irgendwann Schwäche zeigt oder ein neuer Standard ihn ablöst) führt dieselbe Migration erneut auf denselben Rails durch.
 
 Ersatz bedeutet, anzuerkennen, dass die kryptografische Schicht keine Eigenschaft des Nachrichtenformats ist. Sie ist Eigenschaft eines separierbaren Hüllendienstes, den das Nachrichtenformat aufruft. Konkret:
 
