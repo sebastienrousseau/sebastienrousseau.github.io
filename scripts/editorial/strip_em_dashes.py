@@ -4,6 +4,8 @@
 
 """Replace every em dash (U+2014) with the punctuation the house style uses.
 
+The horizontal bar (U+2015), the dash Japanese writes, is treated the same.
+
 The writing standard forbids the em dash; it asks for commas, colons or
 parentheses. Which one depends on the dash's role, so each dash is read in
 context:
@@ -37,7 +39,10 @@ from pathlib import Path
 
 import yaml
 
-DASH_RE = re.compile(r"[ \t]*(?:\u2014\u2014|\u2014|&(?:mdash|#8212|#x2014);)[ \t]*")
+# U+2015 (horizontal bar) is the dash Japanese writes, usually doubled.
+DASH_RE = re.compile(
+    r"[ \t]*(?:[\u2014\u2015]{1,2}|&(?:mdash|horbar|#8212|#8213|#x2014|#x2015);)[ \t]*"
+)
 _BRAND_END_RE = re.compile(r"Sebastien Rousseau[ \t]*$")
 _LEADER_RE = re.compile(r"[ \t]*(?://+|\*+|--|;+)?[ \t]*")
 _OPEN_TAG_RE = re.compile(r"<[A-Za-z][^<>]*>$")
@@ -53,7 +58,7 @@ _ARABIC_COMMA = {"ar", "fa", "ur"}
 # table row, a data key or a quoted string.
 _BREAK_RE = re.compile(r"[ \t]*(?:$|[-*+>#|\"']|\d+\.|[\w.-]+[ \t]*:(?:\s|$))")
 _COMMENT_RE = re.compile(r"[ \t]*(?://|#|\*(?!/)|--)[ \t]*\w")
-_JSON_ESCAPE_RE = re.compile(r"\\u2014", re.IGNORECASE)
+_JSON_ESCAPE_RE = re.compile(r"\\u201[45]", re.IGNORECASE)
 _FENCE_RE = re.compile(r"^([ \t]*)(`{3,}|~{3,}).*?^\1\2[ \t]*$", re.M | re.S)
 _STRING_EDGE_RE = re.compile(r'"\s*[,:]\s*"')
 _KEY_RE = re.compile(

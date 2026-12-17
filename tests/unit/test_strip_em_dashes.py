@@ -129,6 +129,18 @@ def test_chinese_and_japanese_use_full_width_marks() -> None:
     assert fix("CloudCDN ~ AI", "zh-hant") == "CloudCDN：AI"
 
 
+def test_japanese_horizontal_bar_counts_as_a_dash() -> None:
+    """Japanese writes the dash as U+2015, usually doubled; house style
+    bans it as it bans U+2014."""
+    bar = chr(0x2015)
+    entities = "&" + "#8213; &" + "horbar;"
+    assert sed.count(f"a{bar}b {bar}{bar} c {entities}") == 4
+    assert sed.count_in(Path("x.json"), '"a\\u2015b"') == 1
+    aside = f"領域{bar}{bar}預金、パイロット{bar}{bar}に焦点"
+    assert sed.replace_dashes(aside, "ja") == "領域（預金、パイロット）に焦点"
+    assert sed.replace_dashes(f"アップデート{bar}UK銀行", "ja") == "アップデート：UK銀行"
+
+
 # -- dashes with a plain job --------------------------------------------------------
 
 

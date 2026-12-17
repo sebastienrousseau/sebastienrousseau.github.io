@@ -1,7 +1,8 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""House style: no em dash (U+2014), in the repository or on the site.
+"""House style: no em dash (U+2014), in the repository or on the site,
+and no horizontal bar (U+2015), the dash Japanese writes.
 
 The one exception is a Sigstore bundle: its Rekor checkpoint is a signed
 note, whose format puts the character before each signature line, and
