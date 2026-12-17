@@ -28,6 +28,9 @@ Checks (in order):
      citation links (`[text](]` patterns).
   6. Date sanity — frontmatter `date:` matches the YYYY-MM-DD in
      the filename, and filename date is today's UTC date.
+  7. Diagram: at least one Mermaid diagram (WEBSITE-STANDARD.md
+     section 4), a fenced ``mermaid`` block with a type and at least
+     two statements.
 
 Usage:
     python3 scripts/check_voice.py _posts/2026-05-20-*.md
@@ -206,6 +209,20 @@ def check_structure(body: str, *, lang: str = "en") -> list[str]:
     return defects
 
 
+_MERMAID_RE = re.compile(r"^```mermaid[ \t]*\n(.*?)^```[ \t]*$", re.MULTILINE | re.DOTALL)
+
+
+def check_diagram(body: str) -> list[str]:
+    """Every article carries a Mermaid diagram that supports its argument
+    (WEBSITE-STANDARD.md section 4). A block counts when it holds a diagram
+    type and at least two statements; an empty or stub block does not."""
+    for match in _MERMAID_RE.finditer(body):
+        lines = [ln for ln in match.group(1).splitlines() if ln.strip()]
+        if len([ln for ln in lines if not ln.strip().startswith("%%")]) >= 3:
+            return []
+    return ["diagram: no Mermaid diagram (a ```mermaid block with a type and two statements)"]
+
+
 def check_markdown_discipline(body: str) -> list[str]:
     defects: list[str] = []
     h1_count = len(re.findall(r"^# ", body, re.MULTILINE))
@@ -307,6 +324,7 @@ def check_article(
     lang = (fm.get("hreflang") or fm.get("language") or fm.get("locale") or "en")[:2].lower()
     defects.extend(check_structure(body, lang=lang))
     defects.extend(check_markdown_discipline(body))
+    defects.extend(check_diagram(body))
     if not skip_date:
         defects.extend(check_date_consistency(path, fm))
     if check_links and not skip_network:

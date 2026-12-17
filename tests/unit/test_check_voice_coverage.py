@@ -19,7 +19,9 @@ _CITE = '[source](https://example.com/a "Title")'
 _BODY = (
     "<!-- lead-start -->\n"
     "> **Executive Summary** the summary.\n\n"
-    "## One\ntext\n\n## Two\ntext\n\n"
+    "## One\ntext\n\n"
+    "```mermaid\nsequenceDiagram\n    A->>B: request\n    B-->>A: reply\n```\n\n"
+    "## Two\ntext\n\n"
     "## Frequently Asked Questions\n\n**A question?**\n\n"
     f"## References\n\n{_CITE}\n"
 )

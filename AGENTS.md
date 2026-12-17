@@ -58,6 +58,9 @@ An agent MUST NOT start new feature, content, or enhancement work on a repositor
    - Commits generated with agent assistance carry attribution in git trailers: `Assisted-by: <agent>:<model> [<tools>]`.
 9. **Zero em dashes**:
    - NEVER use the em dash character (`—`) anywhere in commit messages, pull requests, documentation, or release notes. Use commas, colons, parentheses, or spaced hyphens.
+10. **A diagram in every article**:
+   - Every article dated 2026-12-17 or later carries at least one Mermaid diagram that supports its argument (WEBSITE-STANDARD.md section 4): a fenced `mermaid` block beside the section it illustrates, with its labels translated in every locale. The prose still states what the diagram shows.
+   - `scripts/editorial/check_voice.py` fails an article without one before publishing, and `tests/unit/test_article_diagrams.py` fails the build on any locale missing it. Check the rendered diagram in light and dark mode: no clipped or overflowing label.
 
 ---
 
