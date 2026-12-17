@@ -32,44 +32,13 @@ from pathlib import Path
 
 BASE_URL = "https://sebastienrousseau.com"
 
-# The 34 active translation locales (dirs under _posts/). Kept in sync with
-# _lang_registry.py; a directory not in this set is treated as EN content.
-LOCALES = {
-    "ar",
-    "bn",
-    "cs",
-    "de",
-    "el",
-    "es",
-    "fa",
-    "fil",
-    "fr",
-    "ha",
-    "he",
-    "hi",
-    "hu",
-    "id",
-    "it",
-    "ja",
-    "ko",
-    "mr",
-    "ms",
-    "nl",
-    "pl",
-    "pt-br",
-    "ro",
-    "ru",
-    "sv",
-    "ta",
-    "te",
-    "th",
-    "tr",
-    "uk",
-    "vi",
-    "yo",
-    "zh-hans",
-    "zh-hant",
-}
+# Locale directories under _posts/, from the registry: every language but
+# English, retired ones included, so a stray retired dir is never mistaken
+# for English content. A directory not in this set is treated as EN.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
+import _lang_registry
+
+LOCALES = frozenset(lang.code for lang in _lang_registry.LANGUAGES if lang.code != "en")
 
 
 def _has_frontmatter(text: str) -> bool:

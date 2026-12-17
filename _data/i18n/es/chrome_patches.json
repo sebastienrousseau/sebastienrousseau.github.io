@@ -275,7 +275,7 @@
     ],
     [
       "<a href=\"/articles/index\\.html\">Read latest research</a>",
-      "<a href=\"/articles/index.html\">Leer las investigaciones recientes</a>"
+      "<a href=\"/es/articulos/index.html\">Leer las investigaciones recientes</a>"
     ],
     [
       "<a href=\"/contact/index\\.html\">Get in touch</a>",
@@ -342,8 +342,8 @@
       "<li><a href=\"/es/speaking/index.html\">Conferencias públicas</a></li>"
     ],
     [
-      "<a href=\"?/library/index\\.html\"?>(?:Library|Insights)</a>",
-      "<a href=\"/es/biblioteca/index.html\">Biblioteca</a>"
+      "<a href=\"?/articles/index\\.html\"?>Insights</a>",
+      "<a href=\"/es/articulos/index.html\">Análisis</a>"
     ],
     [
       "<li><a href=\"?/topics/index\\.html\"?>Browse by Topic</a></li>",

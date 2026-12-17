@@ -46,8 +46,11 @@ def is_indexed(code: str) -> bool:
 
 
 def noindex_codes() -> tuple[str, ...]:
-    """Active locales that are published but kept out of the index."""
-    return tuple(lang.code for lang in _lr.active() if not is_indexed(lang.code))
+    """Locales kept out of the index: active ones the policy does not list,
+    then the retired ones, which are not built at all. A link to either
+    never belongs in a sitemap or an hreflang cluster."""
+    published = tuple(lang.code for lang in _lr.active() if not is_indexed(lang.code))
+    return published + tuple(lang.code for lang in _lr.retired())
 
 
 def noindex_hreflangs() -> frozenset[str]:

@@ -275,7 +275,7 @@
     ],
     [
       "<a href=\"/articles/index\\.html\">Read latest research</a>",
-      "<a href=\"/articles/index.html\">最新のリサーチを読む</a>"
+      "<a href=\"/ja/kiji/index.html\">最新のリサーチを読む</a>"
     ],
     [
       "<a href=\"/contact/index\\.html\">Get in touch</a>",
@@ -342,8 +342,8 @@
       "<li><a href=\"/ja/speaking/index.html\">講演活動</a></li>"
     ],
     [
-      "<a href=\"?/library/index\\.html\"?>(?:Library|Insights)</a>",
-      "<a href=\"/ja/raiburari/index.html\">ライブラリ</a>"
+      "<a href=\"?/articles/index\\.html\"?>Insights</a>",
+      "<a href=\"/ja/kiji/index.html\">インサイト</a>"
     ],
     [
       "<li><a href=\"?/topics/index\\.html\"?>Browse by Topic</a></li>",

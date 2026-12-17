@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 import { safeDecodePath } from './crawl-redirects.js';
+import { RETIRED_LANGS } from './retired-locales.js';
 
 /**
  * Edge routing helpers for the lang-router Worker: which paths are HTML
@@ -216,7 +217,8 @@ function pdfArticlePath(lang, slug, locales) {
 export async function tryRetiredPdf(url, env) {
   if (!url.pathname.startsWith(PDF_PREFIX)) return null;
   const m = PDF_RE.exec(url.pathname);
-  if (!m) return pdfGone();
+  // No PDF, and no page under a retired locale (ADR-0015, 17 Dec 2026).
+  if (!m || RETIRED_LANGS.has(m[1])) return pdfGone();
   const locales = await getArticleLocales(env);
   const target = new URL(url);
   target.pathname = pdfArticlePath(m[1], m[2], locales);

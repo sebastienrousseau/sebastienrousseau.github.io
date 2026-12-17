@@ -16,8 +16,8 @@ import handler, { _resetActiveLangsCache, _resetRedirectMapCache } from './lang-
 
 const SLUGS = {
   'slugs/fr.json': { version: 1, slugs: { about: 'a-propos', research: 'recherche', '2026-01-02-an-article': '2026-01-02-un-article' } },
-  'slugs/nl.json': { version: 1, slugs: { about: 'over', research: 'onderzoek' } },
-  'slugs/zh-hant.json': { version: 1, slugs: { about: 'guanyu' } },
+  'slugs/de.json': { version: 1, slugs: { about: 'uber-mich', research: 'forschung' } },
+  'slugs/ja.json': { version: 1, slugs: { about: 'nitsuite' } },
 };
 
 function assets(files) {
@@ -61,9 +61,9 @@ test('pref-lang=fr on /about/ redirects to the French page /fr/a-propos/', async
   assert.equal(new URL(res.headers.get('Location')).pathname, '/fr/a-propos/');
 });
 
-test('pref-lang=nl on /research/ redirects to /nl/onderzoek/', async () => {
-  const res = await call('/research/', { cookie: 'pref-lang=nl' });
-  assert.equal(new URL(res.headers.get('Location')).pathname, '/nl/onderzoek/');
+test('pref-lang=de on /research/ redirects to /de/forschung/', async () => {
+  const res = await call('/research/', { cookie: 'pref-lang=de' });
+  assert.equal(new URL(res.headers.get('Location')).pathname, '/de/forschung/');
 });
 
 test('an article is mapped to its translated slug, keeping the rest of the path', async () => {
@@ -71,21 +71,21 @@ test('an article is mapped to its translated slug, keeping the rest of the path'
   assert.equal(new URL(res.headers.get('Location')).pathname, '/fr/2026-01-02-un-article/');
 });
 
-test('?lang=nl maps the slug, sets the cookie and drops the parameter', async () => {
-  const res = await call('/about/?lang=nl&x=1');
+test('?lang=de maps the slug, sets the cookie and drops the parameter', async () => {
+  const res = await call('/about/?lang=de&x=1');
   const loc = new URL(res.headers.get('Location'));
-  assert.equal(loc.pathname, '/nl/over/');
+  assert.equal(loc.pathname, '/de/uber-mich/');
   assert.equal(loc.search, '?x=1');
-  assert.match(res.headers.get('Set-Cookie'), /^pref-lang=nl; /);
+  assert.match(res.headers.get('Set-Cookie'), /^pref-lang=de; /);
 });
 
 test('the home page redirects to the locale root', async () => {
-  const res = await call('/', { cookie: 'pref-lang=nl' });
-  assert.equal(new URL(res.headers.get('Location')).pathname, '/nl/');
+  const res = await call('/', { cookie: 'pref-lang=de' });
+  assert.equal(new URL(res.headers.get('Location')).pathname, '/de/');
 });
 
 test('a page the locale does not have serves the English page, no redirect', async () => {
-  const res = await call('/glossary/', { cookie: 'pref-lang=nl' });
+  const res = await call('/glossary/', { cookie: 'pref-lang=de' });
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('Location'), null);
 });
@@ -113,10 +113,10 @@ for (const raw of HOSTILE) {
   }
 }
 
-test('mixed case is normalised: ?lang=ZH-Hant redirects to /zh-hant/ and sets zh-hant', async () => {
-  const res = await call('/about/?lang=ZH-Hant');
-  assert.equal(new URL(res.headers.get('Location')).pathname, '/zh-hant/guanyu/');
-  assert.match(res.headers.get('Set-Cookie'), /^pref-lang=zh-hant; /);
+test('mixed case is normalised: ?lang=JA redirects to /ja/ and sets ja', async () => {
+  const res = await call('/about/?lang=JA');
+  assert.equal(new URL(res.headers.get('Location')).pathname, '/ja/nitsuite/');
+  assert.match(res.headers.get('Set-Cookie'), /^pref-lang=ja; /);
 });
 
 test('pref-lang=en serves English even with ?lang=fr', async () => {
@@ -206,4 +206,32 @@ test('an origin 503 logs a server_error line', async () => {
   globalThis.fetch = async () => new Response('down', { status: 503, headers: { 'content-type': 'text/html' } });
   await call('/nope/');
   assert.equal(JSON.parse(logged.at(-1)).event, 'server_error');
+});
+
+// ADR-0015, amendment of 17 December 2026: thirty locales are retired.
+test('a retired locale answers 410 Gone, noindex, without touching origin', async () => {
+  let hits = 0;
+  globalThis.fetch = async () => { hits += 1; return new Response('x'); };
+  for (const path of ['/nl/', '/zh-hant/2026-01-02-x/', '/PT-BR/about/index.html', '/mr/rss.xml']) {
+    const res = await call(path);
+    assert.equal(res.status, 410, path);
+    assert.equal(res.headers.get('X-Robots-Tag'), 'noindex', path);
+    assert.ok(res.headers.get('Content-Security-Policy'), `${path} keeps the security headers`);
+  }
+  assert.equal(hits, 0);
+});
+
+test('a retired locale cookie or ?lang= is ignored: the English page is served', async () => {
+  for (const req of [{ path: '/about/', cookie: 'pref-lang=nl' }, { path: '/about/?lang=ko' }]) {
+    const res = await call(req.path, { cookie: req.cookie });
+    assert.equal(res.status, 200, req.path);
+    assert.equal(res.headers.get('Location'), null);
+  }
+});
+
+test('a kept locale and a lookalike first segment are not gone', async () => {
+  for (const path of ['/fr/', '/ja/about/', '/nlp-notes/', '/arch/']) {
+    const res = await call(path);
+    assert.notEqual(res.status, 410, path);
+  }
 });

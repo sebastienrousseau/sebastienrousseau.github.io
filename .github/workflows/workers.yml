@@ -41,3 +41,10 @@ jobs:
             --test-coverage-functions=100 --test-coverage-lines=100 \
             --test-coverage-branches=100 \
             workers/test_clock.mjs workers/test_profile_clock.mjs workers/test_events.mjs
+      - name: Retired-locale 410 at 100% coverage
+        run: |
+          node --test --experimental-test-coverage \
+            --test-coverage-include='workers/retired-locales.js' \
+            --test-coverage-functions=100 --test-coverage-lines=100 \
+            --test-coverage-branches=100 \
+            workers/test_locale_routing.mjs

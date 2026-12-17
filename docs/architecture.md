@@ -82,6 +82,7 @@ postbuild pass over `public/`. The steps below are in execution order;
 
 ### Phase A — pre-compile (operates on the `_posts_build` copy + `_data/`)
 
+0. **`scripts/postbuild/drop_retired_locales.py`** — deletes `_posts_build/<code>/` for every language the registry marks `retired` (ADR-0015, amendment of 17 December 2026), so ssg never compiles them; their sources stay in `_posts/`. Refuses to run on `_posts` itself.
 1. **`scripts/postbuild/regen_slug_maps.py`** — rewrites `_data/i18n/<lang>/slugs.json` from the actual `_posts/<lang>/*.md` filenames (idempotent; keeps EN↔locale slug pairs in sync).
 2. **`scripts/postbuild/regen_homepage.py`** — rewrites the "From the desk" card grid in `index.md` from the most recent dated EN posts.
 3. **`scripts/postbuild/post_enrich.py`** — injects article furniture (lead aside, related-posts, review date) into the build copy. Requires `--dir` (ADR-0003; never mutates committed source by default).

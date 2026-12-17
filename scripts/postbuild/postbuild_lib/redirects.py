@@ -67,7 +67,7 @@ from postbuild_lib.article_furniture import BASE_URL, PUBLIC
 
 # EN slug pairs: source page -> canonical target. Locale forks are derived
 # from the per-locale slug maps at run time.
-REDIRECTS: dict[str, str] = {"papers": "research"}
+REDIRECTS: dict[str, str] = {"papers": "research", "library": "topics"}
 
 # Article URLs that were published and no longer render. Unlike the static
 # pairs above, there is no source page left to convert: the build simply

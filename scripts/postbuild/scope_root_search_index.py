@@ -36,8 +36,8 @@ INDEX = Path("public/search-index.json")
 
 
 def locale_prefixes() -> frozenset[str]:
-    """First path segments that mark a non-English page."""
-    return frozenset(lang.code for lang in _lang_registry.active() if lang.code != "en")
+    """First path segments that mark a non-English page, retired or not."""
+    return frozenset(lang.code for lang in _lang_registry.LANGUAGES if lang.code != "en")
 
 
 def is_english(url: str, prefixes: frozenset[str]) -> bool:

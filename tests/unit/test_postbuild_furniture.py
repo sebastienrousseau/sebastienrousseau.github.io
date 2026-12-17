@@ -1965,29 +1965,36 @@ def test_inject_lang_switcher_localises_lead_per_locale():
     assert ">Français<" not in out
 
 
-def test_inject_lang_switcher_emits_rtl_for_arabic():
+def test_render_lang_switch_item_emits_rtl_for_a_right_to_left_language():
+    # No published language is right-to-left today (Arabic, Hebrew and
+    # Persian were retired on 17 December 2026), but the item renderer
+    # keeps the base direction for when one is restored.
+    out = hf._render_lang_switch_item("ar", "/ar/x-ar/")
+    assert 'dir="rtl"' in out
+    assert 'hreflang="ar-SA"' in out
+    assert 'dir="rtl"' not in hf._render_lang_switch_item("fr", "/fr/x/")
+
+
+def test_inject_lang_switcher_never_offers_a_retired_language():
     real_alternates = hf._alternates_for_en_slug
     real_resolve = hf._resolve_en_slug
 
     hf._alternates_for_en_slug = lambda en_slug, t: [
         ("en", "https://sebastienrousseau.com/x/"),
         ("ar", "https://sebastienrousseau.com/ar/x-ar/"),
+        ("fr", "https://sebastienrousseau.com/fr/x-fr/"),
     ]
     hf._resolve_en_slug = lambda slug, lang: "x"
     try:
         out = hf.inject_lang_switcher(
-            _LANGSWITCH_BLOGPOST_HTML,
-            "x",
-            "en",
-            {"ar": {"x-ar"}},
+            _LANGSWITCH_BLOGPOST_HTML, "x", "en", {"ar": {"x-ar"}, "fr": {"x-fr"}}
         )
     finally:
         hf._alternates_for_en_slug = real_alternates
         hf._resolve_en_slug = real_resolve
 
-    # Arabic link must carry dir="rtl" so screen readers + browsers
-    # render the script in the correct base direction.
-    assert 'dir="rtl"' in out
+    assert 'href="/fr/x-fr/"' in out
+    assert "/ar/" not in out
 
 
 def test_inject_lang_switcher_skips_non_blogposting():

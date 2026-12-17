@@ -100,42 +100,8 @@ _OG_URL_RE = re.compile(r'<meta property="og:url" content="[^"]*"', re.IGNORECAS
 _INLANG_RE = re.compile(r'"inLanguage":\s*"(?:en|en-GB|en-US)"')
 _HREFLANG_ARTICLE_RE = re.compile(r'href="/(\d{4}-\d{2}-\d{2}-[^/"]+)/"')
 
-LOCALES_NON_EN = (
-    "ar",
-    "bn",
-    "cs",
-    "de",
-    "el",
-    "es",
-    "fa",
-    "fil",
-    "fr",
-    "ha",
-    "he",
-    "hi",
-    "hu",
-    "id",
-    "it",
-    "ja",
-    "ko",
-    "mr",
-    "ms",
-    "nl",
-    "pl",
-    "pt-br",
-    "ro",
-    "ru",
-    "sv",
-    "ta",
-    "te",
-    "th",
-    "tr",
-    "uk",
-    "vi",
-    "yo",
-    "zh-hans",
-    "zh-hant",
-)
+# Published translations only (ADR-0015, amendment of 17 December 2026).
+LOCALES_NON_EN = tuple(sorted(lang.code for lang in _lang_registry.active() if lang.code != "en"))
 
 
 def _esc(s: str) -> str:

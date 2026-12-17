@@ -319,13 +319,11 @@ def test_resolve_en_slug_returns_none_for_unknown_slug():
     assert _resolve_en_slug("totally-unknown-slug", "fr") is None
 
 
-def test_all_active_non_en_langs_includes_fr_de_ar():
+def test_all_active_non_en_langs_are_the_four_kept_locales():
     from postbuild_lib.article_furniture import _all_active_non_en_langs
 
-    codes = _all_active_non_en_langs()
-    assert "fr" in codes
-    assert "de" in codes
-    assert "ar" in codes
+    # ADR-0015, amendment of 17 December 2026: Arabic and 29 others retired.
+    assert sorted(_all_active_non_en_langs()) == ["de", "es", "fr", "ja"]
 
 
 # ---------------------------------------------------------------------------

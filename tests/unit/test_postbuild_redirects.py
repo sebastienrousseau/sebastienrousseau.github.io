@@ -86,6 +86,28 @@ def test_locale_fork_redirects_to_locale_target(tmp_path):
     assert "hreflang=" not in html
 
 
+@pytest.mark.parametrize(
+    ("rel", "target"),
+    [
+        ("library", "/topics/"),
+        ("fr/bibliotheque", "/fr/sujets/"),
+        ("de/bibliothek", "/de/themen/"),
+        ("es/biblioteca", "/es/temas/"),
+        ("ja/raiburari", "/ja/toppikku/"),
+    ],
+)
+def test_library_moves_to_topics_in_every_published_language(tmp_path, rel, target):
+    # The library hub duplicated the topic hubs; it moved on 17 December 2026.
+    page = tmp_path / "public" / rel / "index.html"
+    page.parent.mkdir(parents=True)
+    page.write_text(_page(f"{_BASE}/{rel}/"))
+    (tmp_path / "public" / "sitemap.xml").write_text("<urlset></urlset>")
+    assert apply_redirect_pages(tmp_path / "public")[0] == 1
+    html = page.read_text()
+    assert f'content="0; url={_BASE}{target}"' in html
+    assert f'<link rel="canonical" href="{_BASE}{target}" />' in html
+
+
 def test_sitemap_purged_but_target_kept(tmp_path):
     public = _make_tree(tmp_path)
     _converted, purged = apply_redirect_pages(public)

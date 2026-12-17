@@ -143,6 +143,7 @@ def test_apply_locale_indexing_on_a_tree(tmp_path: Path) -> None:
         (tmp_path / rel).write_text(head, encoding="utf-8")
     # English only (12 Dec 2026): the en page loses its 3 noindex
     # alternates; fr and ar are noindex with all 5 alternates removed.
+    # Arabic is retired (17 Dec 2026), and a stray page is still caught.
     assert lx.apply_locale_indexing(tmp_path) == (2, 3 + 5 + 5)
     assert "noindex" in (tmp_path / "ar/a/index.html").read_text()
     assert "noindex" in (tmp_path / "fr/a/index.html").read_text()

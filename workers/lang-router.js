@@ -58,11 +58,7 @@
 // `worker-assets/lang-registry.json` via the ASSETS binding first; on miss
 // or fetch failure it falls back to this set so the Worker keeps routing
 // even when the binding is misconfigured. Hydrated once per isolate.
-export const ACTIVE_LANGS_FALLBACK = new Set([
-  'ar', 'bn', 'cs', 'de', 'el', 'es', 'fa', 'fil', 'fr', 'ha', 'he', 'hi',
-  'hu', 'id', 'it', 'ja', 'ko', 'mr', 'ms', 'nl', 'pl', 'pt-br', 'ro', 'ru',
-  'sv', 'ta', 'te', 'th', 'tr', 'uk', 'vi', 'yo', 'zh-hans', 'zh-hant',
-]);
+export const ACTIVE_LANGS_FALLBACK = new Set(['de', 'es', 'fr', 'ja']);
 // Backwards-compatible export — tests and any external caller import this
 // name. Always equals the in-code fallback; the runtime lookup uses
 // `getActiveLangs(env)` to consult ASSETS first.
@@ -343,6 +339,7 @@ import {
   getStaticSlugs,
 } from './edge-routes.js';
 import { tryCrawlRedirect } from './crawl-redirects.js';
+import { tryRetiredLocale } from './retired-locales.js';
 import { sanitiseLang, localisedPath, logEvent, eventFor, eventLang } from './locale.js';
 import { withLiveFigures } from './live-kpi.js';
 export {
@@ -456,6 +453,9 @@ async function route(request, env, ctx) {
   const url = new URL(request.url);
   const apiResponse = await tryApiRoutes(request, env, ctx);
   if (apiResponse) return apiResponse;
+  // A retired locale answers 410 Gone, ahead of every redirect.
+  const gone = tryRetiredLocale(url);
+  if (gone) return withSecurityHeaders(gone, request);
   const permanent = await tryPermanentRedirects(request, env, url);
   if (permanent) return permanent;
 

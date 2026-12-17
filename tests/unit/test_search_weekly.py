@@ -197,7 +197,9 @@ def test_default_end_leaves_room_for_late_data() -> None:
 def test_default_codes_and_kept_come_from_the_registry_and_policy() -> None:
     codes, kept = sw.locale_sets(None, None)
     assert "en" in kept and kept <= codes
-    assert "nl" in codes and "nl" not in kept
+    # French is active but, until its review lands, not indexed.
+    assert "fr" in codes and "fr" not in kept
+    assert "nl" not in codes  # retired 17 December 2026
 
 
 def test_format_helpers() -> None:

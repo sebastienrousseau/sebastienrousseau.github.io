@@ -171,7 +171,7 @@ test('isPageNavigation: API + well-known + CSP-internal paths excluded', () => {
 
 test('isPageNavigation: already-inside-lang subtree excluded', () => {
   assert.equal(isPageNavigation('/fr/'), false);
-  assert.equal(isPageNavigation('/zh-hans/about/index.html'), false);
+  assert.equal(isPageNavigation('/ja/about/index.html'), false);
   assert.equal(isPageNavigation('/FR/something'), false, 'lang segment is case-insensitive');
 });
 
@@ -236,11 +236,9 @@ test('ACTIVE_LANGS entries are lowercase', () => {
   }
 });
 
-test('ACTIVE_LANGS includes the 27 site languages', () => {
-  // Spot-check a few that have unusual fold rules.
-  for (const l of ['fr', 'pt-br', 'zh-hans', 'zh-hant', 'fil', 'uk', 'yo']) {
-    assert.ok(ACTIVE_LANGS.has(l), `expected ${l} in ACTIVE_LANGS`);
-  }
+test('ACTIVE_LANGS is the four kept translations', () => {
+  // ADR-0015, amendment of 17 December 2026: the other thirty are retired.
+  assert.deepEqual([...ACTIVE_LANGS].sort(), ['de', 'es', 'fr', 'ja']);
 });
 
 test('ACTIVE_LANGS_FALLBACK is the same Set as ACTIVE_LANGS', () => {
@@ -255,7 +253,8 @@ test('getActiveLangs: no env → fallback set', async () => {
   _resetActiveLangsCache();
   const set = await getActiveLangs(undefined);
   assert.ok(set.has('fr'));
-  assert.ok(set.has('zh-hans'));
+  assert.ok(set.has('ja'));
+  assert.ok(!set.has('zh-hans'), 'retired');
 });
 
 test('getActiveLangs: env without ASSETS → fallback set', async () => {
@@ -729,10 +728,10 @@ test('handler: ?lang=fr redirects, sets cookie, drops ?lang param', async () => 
   assert.ok(cookies.some(c => c.includes('SameSite=Lax')));
 });
 
-test('handler: ?lang=ZH-HANS (case mixed) normalises + redirects', async () => {
-  const req = makeRequest('https://sebastienrousseau.com/?lang=ZH-HANS');
+test('handler: ?lang=JA (case mixed) normalises + redirects', async () => {
+  const req = makeRequest('https://sebastienrousseau.com/?lang=JA');
   const res = await callHandler(req);
-  assert.equal(res.headers.get('location'), 'https://sebastienrousseau.com/zh-hans/');
+  assert.equal(res.headers.get('location'), 'https://sebastienrousseau.com/ja/');
 });
 
 test('handler: ?lang=xx (inactive) falls through to canonical site', async () => {
@@ -899,15 +898,15 @@ test('handler: /actor delegates to ActivityPub handler, skips locale + CSP path'
 // Doubled locale prefix (/<lang>/<lang>/...) → 301 to the second locale.
 // ---------------------------------------------------------------------------
 
-test('tryDoubledLocaleRedirect: /nl/th/<slug>/ → /th/<slug>/', () => {
-  const res = tryDoubledLocaleRedirect(new URL('https://x.example/nl/th/2026-06-07-slug/'));
+test('tryDoubledLocaleRedirect: /de/es/<slug>/ → /es/<slug>/', () => {
+  const res = tryDoubledLocaleRedirect(new URL('https://x.example/de/es/2026-06-07-slug/'));
   assert.equal(res.status, 301);
-  assert.equal(new URL(res.headers.get('location')).pathname, '/th/2026-06-07-slug/');
+  assert.equal(new URL(res.headers.get('location')).pathname, '/es/2026-06-07-slug/');
 });
 
 test('tryDoubledLocaleRedirect: adds the missing trailing slash in one hop', () => {
-  const res = tryDoubledLocaleRedirect(new URL('https://x.example/zh-hant/zh-hant/2026-05-27-slug'));
-  assert.equal(new URL(res.headers.get('location')).pathname, '/zh-hant/2026-05-27-slug/');
+  const res = tryDoubledLocaleRedirect(new URL('https://x.example/ja/ja/2026-05-27-slug'));
+  assert.equal(new URL(res.headers.get('location')).pathname, '/ja/2026-05-27-slug/');
 });
 
 test('tryDoubledLocaleRedirect: keeps file paths and bare doubled roots', () => {
@@ -918,16 +917,18 @@ test('tryDoubledLocaleRedirect: keeps file paths and bare doubled roots', () => 
 });
 
 test('tryDoubledLocaleRedirect: leaves single-locale and non-locale paths alone', () => {
-  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/nl/2026-06-07-slug/')), null);
-  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/nl/tags/')), null);
-  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/about/th/')), null);
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/de/2026-06-07-slug/')), null);
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/de/tags/')), null);
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/about/es/')), null);
+  // A retired code is not a locale prefix any more.
+  assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/nl/th/2026-06-07-slug/')), null);
   assert.equal(tryDoubledLocaleRedirect(new URL('https://x.example/')), null);
 });
 
 test('handler 301s a doubled locale path before locale routing', async () => {
-  const res = await callHandler(new Request('https://sebastienrousseau.com/nl/hi/2026-06-07-slug/'));
+  const res = await callHandler(new Request('https://sebastienrousseau.com/es/de/2026-06-07-slug/'));
   assert.equal(res.status, 301);
-  assert.equal(new URL(res.headers.get('location')).pathname, '/hi/2026-06-07-slug/');
+  assert.equal(new URL(res.headers.get('location')).pathname, '/de/2026-06-07-slug/');
 });
 
 // ---------------------------------------------------------------------------
@@ -981,9 +982,9 @@ test('handler: renamed URL is a 301, not a 302, even with a locale preference', 
 // that article was renamed again (the Arabic slug), the stripped path is
 // itself a key in redirects.json, and answering it alone made two hops:
 // shokunin -> stripped -> renamed. deploy-drift's live check caught it.
-const SHOKUNIN_AR = '/ar/2023-10-09-shokunin-the-fastest-rust-based-static-site-generator/';
-const STRIPPED_AR = '/ar/2023-10-09-the-fastest-rust-based-static-site-generator/';
-const RENAMED_AR = '/ar/2023-10-09-asra-muwallid-lilmawaqi-alsakina-rust/';
+const SHOKUNIN_AR = '/de/2023-10-09-shokunin-the-fastest-rust-based-static-site-generator/';
+const STRIPPED_AR = '/de/2023-10-09-the-fastest-rust-based-static-site-generator/';
+const RENAMED_AR = '/de/2023-10-09-asra-muwallid-lilmawaqi-alsakina-rust/';
 
 function shokuninEnv() {
   return {
@@ -998,9 +999,9 @@ function shokuninEnv() {
 // A doubled-locale path whose corrected form was renamed (a Thai article
 // that took a Thai slug) answered /nl/th/<en-slug>/ -> /th/<en-slug>/ ->
 // /th/<th-slug>/: two hops (F53). It must be one 301 to the final URL.
-const DOUBLED_TH = '/nl/th/2026-06-07-autonomous-treasury-index/';
-const STRIPPED_TH = '/th/2026-06-07-autonomous-treasury-index/';
-const RENAMED_TH = '/th/2026-06-07-dachani-khlang-attanomat/';
+const DOUBLED_TH = '/fr/es/2026-06-07-autonomous-treasury-index/';
+const STRIPPED_TH = '/es/2026-06-07-autonomous-treasury-index/';
+const RENAMED_TH = '/es/2026-06-07-dachani-khlang-attanomat/';
 
 function doubledEnv() {
   return {

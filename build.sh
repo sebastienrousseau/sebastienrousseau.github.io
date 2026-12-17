@@ -126,6 +126,10 @@ cp -R _posts _posts_build
 # source is untouched).
 find _posts_build -name 'README.md' -delete
 
+# Retired locales (ADR-0015, amendment of 17 December 2026) keep their
+# sources under _posts/<code>/ but are not built; the Worker answers 410.
+python3 scripts/postbuild/drop_retired_locales.py --dir _posts_build
+
 # Run homepage rotation and post-enrichment on the temporary directory
 python3 scripts/postbuild/regen_slug_maps.py
 python3 scripts/postbuild/regen_homepage.py --dir _posts_build
@@ -608,6 +612,7 @@ if command -v node >/dev/null 2>&1; then
     --test-coverage-include='workers/live-kpi.js' \
     --test-coverage-include='workers/clock.js' \
     --test-coverage-include='workers/locale.js' \
+    --test-coverage-include='workers/retired-locales.js' \
     workers/test_lang_router.mjs workers/test_edge_routes.mjs \
     workers/test_edge_redirects.mjs \
     workers/test_crawl_redirects.mjs workers/test_live_kpi.mjs \

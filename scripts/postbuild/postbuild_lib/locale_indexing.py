@@ -111,7 +111,9 @@ def strip_hreflang(html: str, *, drop_all: bool, dropped: tuple[str, ...]) -> tu
 def apply_locale_indexing(public: Path) -> tuple[int, int]:
     """Apply the policy to every HTML page. Returns (noindexed, hreflang links removed)."""
     dropped = _li.noindex_codes()
-    codes = frozenset(lang.code for lang in _lr.active())
+    # Every registry code, retired ones included, so a stray retired page
+    # is recognised as non-English and kept out of the index.
+    codes = frozenset(lang.code for lang in _lr.LANGUAGES)
     noindexed = removed = 0
     for page in sorted(public.rglob("*.html")):
         html = page.read_text(encoding="utf-8")
