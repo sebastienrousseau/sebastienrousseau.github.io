@@ -2,7 +2,7 @@
 
 /* TEAM */
   Author: Sebastien Rousseau
-  Contact: sebastian.rousseau [at] gmail.com
+  Contact: contact@sebastienrousseau.com
   Twitter / X: @wwdseb
   GitHub: @sebastienrousseau
   From: London, United Kingdom
