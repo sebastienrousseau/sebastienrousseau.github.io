@@ -3888,6 +3888,9 @@ a > .link-arrow, a > [aria-hidden="true"] { display: inline-block; text-decorati
 }
 
 .profile-home-story .feat-card-visual:has(#paper) .feat-card-overlay { z-index: 2; }
+/* White overlay text needs a dark base: it shows while the image or video
+   loads or if it fails, and contrast checkers score the text against it. */
+.profile-home-story .feat-card-visual:has(> .feat-card-overlay) { background-color: rgb(0, 0, 0); }
 
 /* Preserve full navigation labels without wrapping or growing the header. */
 .ap-nav .wrap { --max: var(--max-wide); max-width: var(--max); }
