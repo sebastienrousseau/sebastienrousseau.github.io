@@ -1,0 +1,269 @@
+{
+  "slug": "agentic-ai-index-banks-2026",
+  "version": 1,
+  "title": "Indice de l'IA agentique pour les banques",
+  "subtitle": "Évaluez votre établissement selon les six critères de préparation.",
+  "source_url": "https://sebastienrousseau.com/2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026",
+  "article_slugs": [
+    "2026-07-01-agentic-ai-index-banks-measuring-autonomy-2026"
+  ],
+  "scale": {
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "round": 0
+  },
+  "dimensions": [
+    {
+      "id": "governance",
+      "label": "Architecture de gouvernance",
+      "short": "Gouvernance",
+      "weight": 0.25,
+      "default": 0,
+      "desc": "Si le plan de contrôle de l'agent à cinq composants (identité, garde-fous, politique en tant que code, journal d'audit WORM, coupure d'urgence) a été mis au point et est opérationnel en production.",
+      "levels": [
+        {
+          "value": 1,
+          "min": 0,
+          "max": 24,
+          "label": "L1 — Ad hoc",
+          "hint": "Certains composants sont présents mais ne sont pas documentés ; aucun rapport de test de la coupure d'urgence n'est disponible."
+        },
+        {
+          "value": 2,
+          "min": 25,
+          "max": 49,
+          "label": "L2 — Documenté",
+          "hint": "Les cinq composants ont tous été répertoriés ; des lacunes ont été constatées au niveau de la mise en œuvre ; la coupure d'urgence n'a pas été testée."
+        },
+        {
+          "value": 3,
+          "min": 50,
+          "max": 74,
+          "label": "L3 — Opérationnel",
+          "hint": "Les cinq sont opérationnels ; la coupure d'urgence est testée tous les trimestres ; les politiques OPA font l'objet d'un contrôle de version."
+        },
+        {
+          "value": 4,
+          "min": 75,
+          "max": 100,
+          "label": "L4 — Preuves prêtes",
+          "hint": "Preuves signées en continu ; l'identité de chaque agent est conforme à l'article 12 de l'EU AI Act ; détection automatisée des dérives."
+        }
+      ]
+    },
+    {
+      "id": "regulatory",
+      "label": "Exhaustivité des preuves réglementaires",
+      "short": "Preuves régl.",
+      "weight": 0.2,
+      "default": 0,
+      "desc": "S'il est possible de produire, sur demande, un dossier complet de données réglementaires, par flux de travail, conforme à SR 11-7, SS1/23, à l'EU AI Act, à DORA, aux directives du FSB et aux cadres réglementaires nationaux.",
+      "levels": [
+        {
+          "value": 1,
+          "min": 0,
+          "max": 24,
+          "label": "L1 — Sensibilisation à la conformité",
+          "hint": "Obligations identifiées ; aucune preuve au niveau du flux de travail ; fiches de modèle manquantes."
+        },
+        {
+          "value": 2,
+          "min": 25,
+          "max": 49,
+          "label": "L2 — Validation à un instant donné",
+          "hint": "La validation préalable au déploiement a été effectuée ; aucune surveillance continue n'est prévue."
+        },
+        {
+          "value": 3,
+          "min": 50,
+          "max": 74,
+          "label": "L3 — Données probantes continues",
+          "hint": "Fiches de modèle par flux de travail ; suites d'évaluation hebdomadaires ; mise en service de la journalisation agentique conformément à l'article 12."
+        },
+        {
+          "value": 4,
+          "min": 75,
+          "max": 100,
+          "label": "L4 — Prêt pour l'inspection",
+          "hint": "Ensemble complet des données récupérables par flux de travail ; modèle actuel des trois lignes de défense ; cartographie MAS MGF."
+        }
+      ]
+    },
+    {
+      "id": "autonomy",
+      "label": "Niveaux d'autonomie couverts",
+      "short": "Autonomie",
+      "weight": 0.15,
+      "default": 0,
+      "desc": "Si chaque flux de travail agentique est classé selon une échelle d'autonomie définie, et si aucun flux de travail ne fonctionne au-delà du niveau qui lui est autorisé, sauf exception documentée.",
+      "levels": [
+        {
+          "value": 1,
+          "min": 0,
+          "max": 24,
+          "label": "L1 — Non classés",
+          "hint": "Pas de taxonomie formelle ; les agents sont décrits de manière informelle ; aucune documentation relative aux niveaux."
+        },
+        {
+          "value": 2,
+          "min": 25,
+          "max": 49,
+          "label": "L2 — Classés, non validés",
+          "hint": "Étiquettes de niveau appliquées ; aucune validation : c'est le wrapper qui impose le niveau."
+        },
+        {
+          "value": 3,
+          "min": 50,
+          "max": 74,
+          "label": "L3 — Classés et contrôlés",
+          "hint": "Tous les flux de travail étiquetés L0 à L4 ; L5 interdit ; documents relatifs à l'audit trimestriel par niveau."
+        },
+        {
+          "value": 4,
+          "min": 75,
+          "max": 100,
+          "label": "L4 — Preuves prêtes",
+          "hint": "Registre complet des couches ; surveillance continue de la dérive ; reconstruction à la demande."
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "label": "Responsabilité économique",
+      "short": "Économie",
+      "weight": 0.15,
+      "default": 0,
+      "desc": "Si le rendement de l'IA agentique est mesuré à l'aide d'indicateurs économiques unitaires au niveau du flux de travail (coût par décision, taux d'annulation, interventions manuelles évitées, exhaustivité de la traçabilité d'audit) plutôt qu'à l'aide d'indicateurs au niveau du programme.",
+      "levels": [
+        {
+          "value": 1,
+          "min": 0,
+          "max": 24,
+          "label": "L1 — Rapports au niveau budgétaire",
+          "hint": "Suivi des dépenses ; pas d'analyse de rentabilité par flux de travail."
+        },
+        {
+          "value": 2,
+          "min": 25,
+          "max": 49,
+          "label": "L2 — Indicateurs agrégés",
+          "hint": "Indicateurs au niveau du programme ; le taux de révision n'est pas suivi par flux de travail."
+        },
+        {
+          "value": 3,
+          "min": 50,
+          "max": 74,
+          "label": "L3 — Suivi au niveau du flux de travail",
+          "hint": "Suivi du coût par décision et du taux de révision par flux de travail."
+        },
+        {
+          "value": 4,
+          "min": 75,
+          "max": 100,
+          "label": "L4 — Responsabilité économique totale",
+          "hint": "Les quatre indicateurs par flux de travail ; un taux de révision supérieur à 2 % déclenche un examen ; ces données sont communiquées au conseil d'administration."
+        }
+      ]
+    },
+    {
+      "id": "readiness",
+      "label": "Préparation organisationnelle",
+      "short": "Préparation",
+      "weight": 0.1,
+      "default": 0,
+      "desc": "L'institution dispose-t-elle des compétences, d'une gouvernance transversale, d'un système de reporting au niveau du conseil d'administration et d'une culture d'entreprise lui permettant de déployer et de pérenniser une IA agentique à grande échelle — et pas seulement de la tester dans le cadre d'un projet pilote ?",
+      "levels": [
+        {
+          "value": 1,
+          "min": 0,
+          "max": 24,
+          "label": "L1 — Sensibilisation",
+          "hint": "Le conseil d'administration en est informé ; il n'existe pas de gouvernance spécifique aux agents ; il n'y a pas de directeur de l'IA."
+        },
+        {
+          "value": 2,
+          "min": 25,
+          "max": 49,
+          "label": "L2 — Structure en formation",
+          "hint": "Mise en place d'une fonction de gouvernance de l'IA ; élaboration d'une politique de tolérance au risque."
+        },
+        {
+          "value": 3,
+          "min": 50,
+          "max": 74,
+          "label": "L3 — Gouvernance opérationnelle",
+          "hint": "Tableau de bord trimestriel du conseil d'administration ; le groupe de référence MRM évalue plus de 20 agents par trimestre."
+        },
+        {
+          "value": 4,
+          "min": 75,
+          "max": 100,
+          "label": "L4 — Avantage concurrentiel",
+          "hint": "Les données disponibles sont conformes aux bonnes pratiques 1 à 4 du FSB et à l'article 5 de DORA ; plus de 50 agents par trimestre."
+        }
+      ]
+    },
+    {
+      "id": "alignment",
+      "label": "Harmonisation réglementaire mondiale",
+      "short": "Alignement",
+      "weight": 0.15,
+      "default": 0,
+      "desc": "Si le modèle opérationnel est conforme aux quatre principaux cadres réglementaires (États-Unis, Royaume-Uni, Union européenne, Asie-Pacifique) et aux recommandations du FSB — et si cette conformité est démontrée, et non simplement affirmée.",
+      "levels": [
+        {
+          "value": 1,
+          "min": 0,
+          "max": 24,
+          "label": "L1 — Inventaire juridictionnel",
+          "hint": "Cadres identifiés par juridiction ; aucune mise en correspondance au niveau des processus."
+        },
+        {
+          "value": 2,
+          "min": 25,
+          "max": 49,
+          "label": "L2 — Mise en correspondance des cadres",
+          "hint": "Chaque processus a été mis en correspondance avec les référentiels ; les lacunes ont été identifiées et des mesures correctives ont été proposées."
+        },
+        {
+          "value": 3,
+          "min": 50,
+          "max": 74,
+          "label": "L3 — Conformité attestée",
+          "hint": "Dossiers de preuves par flux de travail ; mise en correspondance avec les bonnes pratiques 5 à 10 du FSB."
+        },
+        {
+          "value": 4,
+          "min": 75,
+          "max": 100,
+          "label": "L4 — Engagement proactif",
+          "hint": "Participe aux consultations organisées par le FSB, l'OICV et les autorités nationales ; les données sont générées automatiquement."
+        }
+      ]
+    }
+  ],
+  "bands": [
+    {
+      "id": "at-risk",
+      "min": 0,
+      "max": 49,
+      "label": "Posture indéfendable",
+      "desc": "En dessous de 50 : l'établissement ne peut pas justifier sa position actuelle en matière d'IA agentique face à un inspecteur chargé de l'application de la norme SR 11-7, lors d'un contrôle sur site de la PRA ou dans le cadre d'une évaluation de conformité à l'EU AI Act."
+    },
+    {
+      "id": "developing",
+      "min": 50,
+      "max": 74,
+      "label": "Contrôles en place, pas encore continus",
+      "desc": "50–74 : des mesures de contrôle existent, mais elles ne sont pas encore systématiques ni suffisamment étayées par des données probantes."
+    },
+    {
+      "id": "evidence-ready",
+      "min": 75,
+      "max": 100,
+      "label": "La gouvernance comme atout concurrentiel",
+      "desc": "75–100 : la gouvernance est un atout concurrentiel, et non un coût lié à la mise en conformité."
+    }
+  ]
+}

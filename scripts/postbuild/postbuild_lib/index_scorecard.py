@@ -69,15 +69,21 @@ def _page_lang(html: str) -> str:
     return m.group(1).lower() if m else "en"
 
 
-def _load_spec(slug: str) -> dict | None:
-    """Parse ``_data/indices/<slug>.json``; return ``None`` if missing/invalid."""
-    path = INDICES_DIR / f"{slug}.json"
-    if not path.is_file():
-        return None
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (ValueError, OSError):
-        return None
+def _load_spec(slug: str, lang: str = "en") -> dict | None:
+    """Parse the spec for ``lang`` (``_data/indices/<lang>/<slug>.json``),
+    else the English ``_data/indices/<slug>.json``; ``None`` if neither is
+    readable. A translated spec carries the same ids, weights and ranges;
+    only its labels and descriptions are in the page's language."""
+    base = lang.split("-")[0]
+    candidates = [INDICES_DIR / base / f"{slug}.json"] if base != "en" else []
+    for path in [*candidates, INDICES_DIR / f"{slug}.json"]:
+        if not path.is_file():
+            continue
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
+    return None
 
 
 def _load_strings(lang: str) -> dict[str, str]:
@@ -153,7 +159,7 @@ def inject_index_scorecard(html: str) -> str:
         di = _DATA_INDEX_RE.search(match.group(0))
         if not di:
             return match.group(0)
-        spec = _load_spec(di.group(1))
+        spec = _load_spec(di.group(1), lang)
         if spec is None:
             return match.group(0)
         strings = _load_strings(lang)

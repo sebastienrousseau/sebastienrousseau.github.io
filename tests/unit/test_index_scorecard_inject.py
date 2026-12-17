@@ -12,6 +12,7 @@ spec/strings resolution with locale fallback, SRI stamping, and the
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 import postbuild_assets
 import pytest
@@ -190,3 +191,48 @@ def test_data_island_escapes_script_breakout(data_dirs):
     island = out.split('class="index-scorecard-data">', 1)[1].split("</script>", 1)[0]
     assert "</script>" not in island
     assert "\\u003c/script\\u003e" in island
+
+
+def _island(out: str) -> dict:
+    island = out.split('class="index-scorecard-data">', 1)[1].split("</script>", 1)[0]
+    return json.loads(
+        island.replace("\\u003c", "<").replace("\\u003e", ">").replace("\\u0026", "&")
+    )
+
+
+def test_a_translated_spec_is_used_for_its_language(data_dirs):
+    (data_dirs["indices"] / "fr").mkdir()
+    french = {**SPEC, "dimensions": [{**SPEC["dimensions"][0], "label": "Axe A"}]}
+    (data_dirs["indices"] / "fr" / f"{SLUG}.json").write_text(json.dumps(french), "utf-8")
+    fr = _island(isc.inject_index_scorecard(_page(MARKER, "fr-FR")))
+    assert fr["spec"]["dimensions"][0]["label"] == "Axe A"
+    # A language without its own spec falls back to the English one.
+    de = _island(isc.inject_index_scorecard(_page(MARKER, "de")))
+    assert de["spec"]["dimensions"][0]["label"] == "A"
+
+
+def test_an_unreadable_translated_spec_falls_back_to_english(data_dirs):
+    (data_dirs["indices"] / "fr").mkdir()
+    (data_dirs["indices"] / "fr" / f"{SLUG}.json").write_text("{ not json", "utf-8")
+    assert isc._load_spec(SLUG, "fr")["dimensions"][0]["label"] == "A"
+
+
+_PROSE_KEYS = {"title", "subtitle", "label", "short", "desc", "hint"}
+
+
+def _numbers(node):
+    """The spec with every translatable string blanked: what scoring depends on."""
+    if isinstance(node, dict):
+        return {k: "" if k in _PROSE_KEYS else _numbers(v) for k, v in node.items()}
+    if isinstance(node, list):
+        return [_numbers(v) for v in node]
+    return node
+
+
+def test_translated_specs_score_exactly_like_the_english_one():
+    indices = Path(__file__).resolve().parents[2] / "_data" / "indices"
+    translated = sorted(indices.glob("*/*.json"))
+    assert translated, "expected at least one translated spec"
+    for path in translated:
+        english = json.loads((indices / path.name).read_text("utf-8"))
+        assert _numbers(json.loads(path.read_text("utf-8"))) == _numbers(english), path
