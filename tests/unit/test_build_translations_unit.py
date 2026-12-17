@@ -1055,10 +1055,7 @@ def test_french_body_drops_a_legacy_lead_aside():
     # Some translated sources still carry the old hand-written
     # <aside class="lead"> summary; the page builds its own post-lead, so
     # keeping the old one shows the summary twice.
-    body = (
-        '<aside class="lead" aria-label="En bref"><p>Ancien résumé.</p></aside>'
-        "<p>Corps.</p>"
-    )
+    body = '<aside class="lead" aria-label="En bref"><p>Ancien résumé.</p></aside><p>Corps.</p>'
     out = _article._french_body(body, "Description.", "", "", body_md="")
     assert "Ancien résumé" not in out
     assert "<p>Corps.</p>" in out
