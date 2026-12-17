@@ -1406,6 +1406,10 @@
   },
   "v3": {
     "en": {
+      "Story details": "Story details",
+      "Share on Facebook": "Share on Facebook",
+      "Share by email": "Share by email",
+      "Read more": "Read more",
       "Next": "Next",
       "Get in touch": "Get in touch",
       "CTA headline": "Want this kind of evidence in your bank?",
@@ -1438,6 +1442,10 @@
       "No fabrication": "Ověřitelné — bez fabrikace"
     },
     "de": {
+      "Story details": "Details zur Fallstudie",
+      "Share on Facebook": "Auf Facebook teilen",
+      "Share by email": "Per E-Mail teilen",
+      "Read more": "Weiterlesen",
       "Next": "Weiter",
       "Get in touch": "Kontakt aufnehmen",
       "CTA headline": "Möchten Sie diese Art von Nachweisen in Ihrer Bank?",
@@ -1454,6 +1462,10 @@
       "No fabrication": "Επαληθεύσιμο, χωρίς κατασκευασμένα στοιχεία"
     },
     "es": {
+      "Story details": "Detalles del caso de estudio",
+      "Share on Facebook": "Compartir en Facebook",
+      "Share by email": "Compartir por correo electrónico",
+      "Read more": "Más información",
       "Next": "Siguiente",
       "Get in touch": "Contactar",
       "CTA headline": "¿Quieres este tipo de evidencia en tu banco?",
@@ -1478,6 +1490,10 @@
       "No fabrication": "Napapatunayan — walang gawa-gawa"
     },
     "fr": {
+      "Story details": "Détails de l'étude de cas",
+      "Share on Facebook": "Partager sur Facebook",
+      "Share by email": "Partager par e-mail",
+      "Read more": "Pour en savoir plus",
       "Next": "Suivant",
       "Get in touch": "Me contacter",
       "CTA headline": "Vous voulez ce type de preuves dans votre banque ?",
@@ -1534,6 +1550,10 @@
       "No fabrication": "Verificabile — senza invenzioni"
     },
     "ja": {
+      "Story details": "事例の詳細",
+      "Share on Facebook": "Facebook で共有",
+      "Share by email": "メールで共有",
+      "Read more": "続きを読む",
       "Next": "次へ",
       "Get in touch": "お問い合わせ",
       "CTA headline": "このような証拠を貴行で実現しませんか？",

@@ -83,6 +83,7 @@ _CANONICAL_RE = re.compile(r'<link rel="canonical" href="[^"]*"', re.IGNORECASE)
 _OG_TITLE_RE = re.compile(r'(<meta property="og:title" content=")[^"]*(")', re.IGNORECASE)
 _OG_DESC_RE = re.compile(r'(<meta property="og:description" content=")[^"]*(")', re.IGNORECASE)
 _OG_URL_RE = re.compile(r'(<meta property="og:url" content=")[^"]*(")', re.IGNORECASE)
+_TW_TITLE_RE = re.compile(r'(<meta name="twitter:title" content=")[^"]*(")', re.IGNORECASE)
 _OG_LOCALE_RE = re.compile(r'(<meta\s+property="og:locale"\s+content=")[^"]*(")', re.IGNORECASE)
 _MAIN_WRAP_RE = re.compile(
     r'(<main\b[^>]*>\s*)<div class="wrap[^"]*">[\s\S]*?</div>(\s*</main>)',
@@ -256,6 +257,8 @@ def _swap_into_shell(shell: str, body: str, title: str, desc: str, url: str) -> 
     out = _sub_verified(
         _OG_DESC_RE, lambda m: m.group(1) + esc_desc + m.group(2), out, "og:description"
     )
+    # Conditional like the ap-hero strip below: not every shell carries it.
+    out = _TW_TITLE_RE.sub(lambda m: m.group(1) + esc_title + m.group(2), out, count=1)
     out = _sub_verified(_OG_URL_RE, lambda m: m.group(1) + esc_url + m.group(2), out, "og:url")
     # The ap-hero block is a conditional strip, not an anchor: only some
     # homepage-style shells carry it (the articles shell does not), so its

@@ -1,4 +1,6 @@
 title: "KyberLib — ML-KEM de qualité production en Rust"
+category: "Cryptographie post-quantique"
+kicker: "FIPS 203 · ML-KEM · MIGRATION BANCAIRE"
 banner_alt: "Échange de clés cryptographiques résistant au quantique — symbolisant la migration ML-KEM FIPS 203 dans la banque"
 sector: "Open source · Banque · Standards"
 role: "Auteur et mainteneur"

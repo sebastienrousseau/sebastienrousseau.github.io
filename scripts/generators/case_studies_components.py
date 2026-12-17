@@ -35,6 +35,23 @@ def _esc(s: str) -> str:
     return _html.escape(str(s or ""), quote=True)
 
 
+_FM_TITLE_RE = re.compile(r'^title:\s*"((?:[^"\\]|\\.)*)"\s*$', re.MULTILINE)
+
+
+def _related_article_title(slug: str, lang: str, article_slug_map: dict[str, str]) -> str:
+    """The translated article's own title on a locale page, else a label
+    derived from the English slug."""
+    local = ROOT / "_posts" / lang / f"{article_slug_map.get(slug, '')}.md"
+    m = (
+        _FM_TITLE_RE.search(local.read_text(encoding="utf-8"))
+        if lang != "en" and local.is_file()
+        else None
+    )
+    if m:
+        return json.loads(f'"{m.group(1)}"')
+    return re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug).replace("-", " ").capitalize()
+
+
 def _related_article_href(slug: str, lang: str, article_slug_map: dict[str, str]) -> str:
     target_slug = article_slug_map.get(slug, slug) if lang != "en" else slug
     return f"/{slug}/" if lang == "en" else f"/{lang}/{target_slug}/"
@@ -204,8 +221,7 @@ def _render_related_articles_section(
     items = []
     for slug in slugs:
         href = _related_article_href(slug, lang, article_slug_map)
-        # Strip date prefix for display; keep underscores → spaces fallback.
-        display = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug).replace("-", " ").capitalize()
+        display = _related_article_title(slug, lang, article_slug_map)
         items.append(f'<li><a href="{href}">{_esc(display)}</a></li>')
     return (
         '<section class="cs-related-articles">'
@@ -369,11 +385,11 @@ def _render_share_block(study: dict, lbl: dict[str, str], lang: str) -> str:
     full_url = f"{_BASE_URL}{_study_url(lang, '', study['slug'])}"
     enc_url = _up.quote(full_url, safe="")
     enc_title = _up.quote(study.get("title", study["slug"]), safe="")
-    enc_mail_body = _up.quote(f"Read more: {full_url}", safe="")
+    enc_mail_body = _up.quote(f"{lbl.get('Read more', 'Read more')}: {full_url}", safe="")
     return (
         '<div class="cs-side-section cs-side-share-block">'
         f'<p class="cs-side-heading">{_esc(lbl["Share"])}</p>'
-        '<nav class="share-rail" aria-label="Share">'
+        f'<nav class="share-rail" aria-label="{_esc(lbl["Share"])}">'
         "<ul>"
         f'<li><a href="https://twitter.com/intent/tweet?url={enc_url}&amp;text={enc_title}" '
         f'rel="noopener noreferrer" target="_blank" '
@@ -383,10 +399,12 @@ def _render_share_block(study: dict, lbl: dict[str, str], lang: str) -> str:
         f'aria-label="{_esc(lbl["Share on LinkedIn"])}">{_SHARE_SVG["li"]}</a></li>'
         f'<li><a href="https://www.facebook.com/sharer/sharer.php?u={enc_url}" '
         f'rel="noopener noreferrer" target="_blank" '
-        f'aria-label="Share on Facebook">{_SHARE_SVG["fb"]}</a></li>'
+        f'aria-label="{_esc(lbl.get("Share on Facebook", "Share on Facebook"))}">'
+        f"{_SHARE_SVG['fb']}</a></li>"
         f'<li><a href="mailto:?subject={enc_title}&amp;body={enc_mail_body}" '
         f'rel="noopener noreferrer" '
-        f'aria-label="Share by email">{_SHARE_SVG["mail"]}</a></li>'
+        f'aria-label="{_esc(lbl.get("Share by email", "Share by email"))}">'
+        f"{_SHARE_SVG['mail']}</a></li>"
         "</ul></nav>"
         "</div>"
     )
@@ -404,7 +422,7 @@ def _render_side_panel(study: dict, lbl: dict[str, str], lang: str) -> str:
             f"<ul>{pills}</ul></div>"
         )
     return (
-        '<aside class="cs-side" aria-label="Story details">'
+        f'<aside class="cs-side" aria-label="{_esc(lbl.get("Story details", "Story details"))}">'
         + _render_side_meta(study, lbl)
         + standards_block
         + _render_side_links(study.get("links", {}) or {}, lbl)
@@ -463,7 +481,7 @@ def _render_inline_related_articles(
     items: list[str] = []
     for slug in slugs:
         href = _related_article_href(slug, lang, article_slug_map)
-        display = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", slug).replace("-", " ").capitalize()
+        display = _related_article_title(slug, lang, article_slug_map)
         items.append(f'<li><a href="{href}">{_esc(display)}</a></li>')
     return f'<ul class="cs-side-links cs-related-rows" role="list">{"".join(items)}</ul>'
 

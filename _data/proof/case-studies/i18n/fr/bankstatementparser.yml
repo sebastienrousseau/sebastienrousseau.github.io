@@ -1,4 +1,6 @@
 title: "BankStatementParser — intelligence unifiée des transactions pour la trésorerie"
+category: "Paiements"
+kicker: "CAMT · MT940 · OFX · TRÉSORERIE"
 banner_alt: "Salle de marchés moderne de nuit — symbolisant l'intelligence unifiée des transactions à travers les formats de relevés bancaires CAMT, MT940, OFX et CSV"
 sector: "Open source · Trésorerie d'entreprise · Agrégation des données de risque"
 role: "Auteur et mainteneur"

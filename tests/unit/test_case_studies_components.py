@@ -273,6 +273,48 @@ def test_related_articles_strip_the_date_prefix_from_the_link_text_only() -> Non
     assert 'href="/2026-01-01-a-good-post/"' in out, "the href must keep the date"
 
 
+def test_related_articles_use_the_translated_title_on_locale_pages(
+    tmp_path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    post = tmp_path / "_posts" / "fr" / "2026-01-01-un-bon-article.md"
+    post.parent.mkdir(parents=True)
+    post.write_text('---\ntitle: "Un \\"bon\\" article"\n---\n', encoding="utf-8")
+    monkeypatch.setattr(csc, "ROOT", tmp_path)
+    amap = {"2026-01-01-a-good-post": "2026-01-01-un-bon-article"}
+    slugs = ["2026-01-01-a-good-post", "2026-01-02-untranslated"]
+    for out in (
+        csc._render_related_articles_section(slugs, LBL, "fr", amap),
+        csc._render_inline_related_articles(slugs, LBL, "fr", amap),
+    ):
+        assert '<a href="/fr/2026-01-01-un-bon-article/">Un &quot;bon&quot; article</a>' in out
+        assert ">Untranslated</a>" in out
+
+
+def test_share_rail_and_side_panel_take_their_labels_from_the_locale() -> None:
+    lbl = {
+        **LBL,
+        "Share": "Partager",
+        "Share on Facebook": "Partager sur Facebook",
+        "Share by email": "Partager par e-mail",
+        "Read more": "Pour en savoir plus",
+        "Story details": "Détails",
+    }
+    out = csc._render_side_panel({"slug": "x", "title": "T"}, lbl, "fr")
+    assert '<aside class="cs-side" aria-label="Détails">' in out
+    assert 'aria-label="Partager"' in out
+    assert 'aria-label="Partager sur Facebook"' in out
+    assert 'aria-label="Partager par e-mail"' in out
+    assert "Pour%20en%20savoir%20plus" in out
+    for english in (
+        '"Share"',
+        "Share on Facebook",
+        "Share by email",
+        "Read%20more",
+        "Story details",
+    ):
+        assert english not in out
+
+
 # ---------------------------------------------------------------------------
 # Stage numbering and JSON-LD
 # ---------------------------------------------------------------------------
