@@ -12,6 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **Titles fit in 70 characters and descriptions in 70 to 160** on every indexed English and French page (plan F36): the title element now reads `seo_title` (`backfill_seo_title.py` copies `title` when a post has none), the French builder does the same, and 202 titles and 223 descriptions were rewritten by hand in front matter and `_data/i18n/fr/`. `check_unique_titles.py` now fails the build on any title over 70 characters or description outside 70 to 160, the site-name suffix included.
+- **One article entity per article** (plan F54): every dated article declared itself twice (BlogPosting plus TechArticle or ScholarlyArticle, and NewsArticle on fresh posts). Only the BlogPosting remains, with `@id` `<canonical>#article`; a translation links to the English article with `translationOfWork`, and the English article lists its translations in the indexed locales with `workTranslation`. `validate_jsonld.py` fails a page with two article entities.
+- **No page carries `<meta name="keywords">`** (plan F19): Google ignores it, and the home page's still named "blockchain technology". `finalize_seo` removes the tag ssg writes from front matter, the ISO 20022 MCP page and the French pages stop writing their own, and `tests/validation/test_no_meta_keywords.py` fails the build if one returns. Front-matter `keywords` still drive tags, topics, feeds and JSON-LD.
+
 ## [0.0.84] - 2026-12-17
 
 ### Added
@@ -32,9 +38,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- **Titles fit in 70 characters and descriptions in 70 to 160** on every indexed English and French page (plan F36): the title element now reads `seo_title` (`backfill_seo_title.py` copies `title` when a post has none), the French builder does the same, and 202 titles and 223 descriptions were rewritten by hand in front matter and `_data/i18n/fr/`. `check_unique_titles.py` now fails the build on any title over 70 characters or description outside 70 to 160, the site-name suffix included.
-- **One article entity per article** (plan F54): every dated article declared itself twice (BlogPosting plus TechArticle or ScholarlyArticle, and NewsArticle on fresh posts). Only the BlogPosting remains, with `@id` `<canonical>#article`; a translation links to the English article with `translationOfWork`, and the English article lists its translations in the indexed locales with `workTranslation`. `validate_jsonld.py` fails a page with two article entities.
-- **No page carries `<meta name="keywords">`** (plan F19): Google ignores it, and the home page's still named "blockchain technology". `finalize_seo` removes the tag ssg writes from front matter, the ISO 20022 MCP page and the French pages stop writing their own, and `tests/validation/test_no_meta_keywords.py` fails the build if one returns. Front-matter `keywords` still drive tags, topics, feeds and JSON-LD.
 - **The header menu has four sections**: Topics, Insights, Open source and About, plus "Get in touch". Topics lists the seven pillars, Playlists and All topics; Insights lists Articles, Research, Case studies, Talks, Checklists and Newsletter; Open source features the ISO 20022 MCP server with its Docs and API, then Payments, Post-quantum, Developer platform, Trust and All projects; About lists Biography, Glossary and Contact. One table (`scripts/lib/_site_nav.py`) drives the menu, the footer and the translations (`_data/i18n/<lang>/nav.json`); `scripts/generators/sync_site_chrome.py` writes it into all 12 layouts and a test fails on drift. The French, German, Spanish and Japanese menus link to the locale's own pages, pillar pages included.
 - **The footer mirrors the menu** in four columns, with a social row (X, LinkedIn, Medium, YouTube, RSS) above the unchanged legal row.
 - **Breadcrumbs follow the menu**: Home > Insights > Research, Home > Insights > Articles > title, Home > Topics > pillar, Home > Open source > Payments, Home > About > Glossary. The JSON-LD `BreadcrumbList` carries the section level in the page's language, with the section pointing at the locale hub, and the visible trail is drawn from it on every page three or more levels deep. Pages that carried two lists, or a wrong one (Trust under Articles, pillars under a "Tags Index"), now carry one.
