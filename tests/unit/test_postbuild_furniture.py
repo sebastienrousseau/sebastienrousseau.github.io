@@ -1124,12 +1124,10 @@ def test_inject_mermaid_converts_fenced_block():
     assert "cdn.jsdelivr.net" in out
 
 
-def test_inject_mermaid_widens_style_src_and_strips_hashes():
-    """The style-src widening branch:
-    - Adds 'unsafe-inline' so Mermaid's inline styles aren't CSP-blocked.
-    - Strips any existing sha256 hashes (CSP3: hashes silently disable
-      'unsafe-inline' if both are present in the same source list).
-    """
+def test_inject_mermaid_keeps_style_src_strict():
+    """Only script-src widens, for the jsDelivr import. style-src keeps its
+    hashes and never gains 'unsafe-inline': main.js restores Mermaid's
+    styles through CSSOM, which style-src does not govern."""
     from postbuild_lib.content_blocks import inject_mermaid
 
     html = (
@@ -1142,9 +1140,8 @@ def test_inject_mermaid_widens_style_src_and_strips_hashes():
         "</code></pre>"
     )
     out = inject_mermaid(html)
-    assert "'unsafe-inline'" in out
-    # The placeholder sha256 hash must be stripped to make unsafe-inline take effect.
-    assert "sha256-47DEQpj8HBSa" not in out
+    assert "'unsafe-inline'" not in out
+    assert "sha256-47DEQpj8HBSa" in out
     # script-src still widened by the original branch.
     assert "cdn.jsdelivr.net" in out
     # Raw `>` chars in mermaid block (not re-encoded as &gt;).
@@ -1152,19 +1149,17 @@ def test_inject_mermaid_widens_style_src_and_strips_hashes():
 
 
 def test_inject_mermaid_no_re_widen_when_already_widened():
-    """Idempotent: if the CSP already has cdn.jsdelivr.net AND
-    'unsafe-inline', the patch leaves it alone."""
+    """Idempotent: a CSP that already allows cdn.jsdelivr.net is left alone."""
     from postbuild_lib.content_blocks import inject_mermaid
 
     html = (
         '<meta http-equiv="Content-Security-Policy" '
         "content=\"script-src 'self' https://cdn.jsdelivr.net; "
-        "style-src 'unsafe-inline' 'self'\">"
+        "style-src 'self'\">"
         '<pre><code class="language-mermaid">graph TD; X--&gt;Y</code></pre>'
     )
     out = inject_mermaid(html)
-    # No duplicate insertions.
-    assert out.count("'unsafe-inline'") == 1
+    assert "style-src 'self'\"" in out
     assert out.count("cdn.jsdelivr.net") == 1
 
 
