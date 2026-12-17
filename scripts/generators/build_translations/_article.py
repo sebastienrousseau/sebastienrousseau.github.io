@@ -391,6 +391,9 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     keywords = fm.get("keywords", "")
     subtitle = fm.get("subtitle", description)
     page_title = f"{title} — Sebastien Rousseau"
+    # A declared seo_title is the whole <title>, as on the English page
+    # (the layouts read {{seo_title}}); the site name counts toward its length.
+    page_title = fm.get("seo_title") or page_title
     slug_fr = st.fr_slug(slug)
     url_fr = f"{st.BASE}/{st.LANG_CODE}/{slug_fr}/"
 

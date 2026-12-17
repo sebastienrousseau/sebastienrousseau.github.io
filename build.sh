@@ -144,6 +144,10 @@ python3 scripts/generators/build_tags.py --dir _posts_build
 # ssg >=0.0.45 derives the RSS channel <link> from permalink and aborts if
 # it is missing; source stays untouched (build-copy only). See ADR-0002.
 python3 scripts/postbuild/backfill_permalink.py --dir _posts_build
+# Give every post a seo_title (a copy of title when it declares none): the
+# layouts' <title> reads {{seo_title}}, so a post's shorter search title
+# reaches the <title> element and not only og:title (plan F36).
+python3 scripts/postbuild/backfill_seo_title.py --dir _posts_build
 # Backfill news_publication_date from each post's own date. ssg's news-sitemap
 # generator falls back to the CURRENT TIME when the field is blank, which
 # stamps a build timestamp onto an article as its publication date (#433).

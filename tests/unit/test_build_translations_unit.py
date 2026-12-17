@@ -13,6 +13,7 @@ state rebinding contract.
 
 from __future__ import annotations
 
+import re
 import sys
 from pathlib import Path
 
@@ -424,6 +425,31 @@ def test_render_one_lang_missing_posts_dir(monkeypatch, capsys):
 def test_render_translation_returns_none_without_en_shell():
     fm = {"title": "T", "description": "D", "date": "May 19, 2026"}
     assert _article.render_translation("9999-01-01-no-such-article", fm, "Body.") is None
+
+
+def _render_with_shell(tmp_path, monkeypatch, fm):
+    shell = tmp_path / "2026-01-01-slug" / "index.html"
+    shell.parent.mkdir()
+    shell.write_text(
+        '<html lang="en-GB"><head><title>EN</title>'
+        '<meta property="og:title" content="EN"></head>'
+        "<body><main>x</main></body></html>",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(st, "PUBLIC", tmp_path)
+    st.bind_lang("fr")
+    html = _article.render_translation("2026-01-01-slug", fm, "Corps.")
+    return re.search(r"<title>(.*?)</title>", html).group(1)
+
+
+def test_render_translation_title_prefers_seo_title(tmp_path, monkeypatch):
+    fm = {"title": "Un long titre", "seo_title": "Titre court", "description": "D"}
+    assert _render_with_shell(tmp_path, monkeypatch, fm) == "Titre court"
+
+
+def test_render_translation_title_falls_back_to_title_and_site(tmp_path, monkeypatch):
+    fm = {"title": "Un titre", "description": "D"}
+    assert _render_with_shell(tmp_path, monkeypatch, fm).startswith("Un titre ")
 
 
 def test_render_one_lang_legacy_en_stem_and_unrenderable_post(tmp_path, monkeypatch):
