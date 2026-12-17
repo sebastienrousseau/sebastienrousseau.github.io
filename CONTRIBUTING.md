@@ -49,9 +49,11 @@ is never mutated by a normal build.
 > Several files are **generated**, and running a generator directly against
 > `_posts/` mutates committed source:
 >
-> - `_layouts/*.html` are synced from the theme repository with
->   `make theme-sync` (ADR-0014): edit the theme, not the outputs, and
->   never run `gen_layouts.py`, which would revert the sync.
+> - `_layouts/*.html` normally come from the theme repository through
+>   `make theme-sync` (ADR-0014). Until the site sets the anonymous
+>   theme's front-matter keys, the sync refuses and `_layouts/` is edited
+>   here (ADR-0014, amendment of 16 December 2026). Never run
+>   `gen_layouts.py`.
 > - `_posts/{articles,projects}.md` are generated listings.
 > - `make regenerate` runs generators against `_posts/` directly and is
 >   **unsafe** for exactly this reason. Prefer `./build.sh`.

@@ -35,8 +35,9 @@ serve: ## Build and serve public/ on http://127.0.0.1:8000
 
 # Refresh _layouts/ from the theme (ADR-0014). THEME_DIR points at a checkout
 # of ssg-themes.github.io; the flattened files are committed here so a build
-# never needs that checkout.
-THEME_DIR ?= ../ssg-themes.github.io/themes/sebastienrousseau
+# never needs that checkout. theme_sync.py refuses, and writes nothing, while
+# the anonymous profile theme needs front-matter keys this site does not set.
+THEME_DIR ?= ../ssg-themes.github.io/themes/profile
 clock-sync: ## Refresh the stopped fallback copies of the profile's hero clock
 	@for mode in light dark; do \
 	  curl -q -fsSL -o "assets/clock/clock-$$mode.svg" \
@@ -45,8 +46,7 @@ clock-sync: ## Refresh the stopped fallback copies of the profile's hero clock
 	@git --no-pager diff --stat -- assets/clock
 
 theme-sync: ## Synchronize _layouts/ from theme repository
-	@test -d "$(THEME_DIR)/_layouts" || { echo "theme not found at $(THEME_DIR) (set THEME_DIR)"; exit 1; }
-	@python3 "$(THEME_DIR)/tools/flatten.py" --site "$(THEME_DIR)/_layouts" _layouts
+	@python3 scripts/dev/theme_sync.py --theme "$(THEME_DIR)"
 	@git --no-pager diff --stat -- _layouts
 
 # Re-emit generator output (articles, projects) then rebuild. _layouts/
