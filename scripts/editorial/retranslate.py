@@ -27,7 +27,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
 
+import _lang_registry
 import review_translations as rt
 from deepl import client as dc
 from deepl import segments
@@ -36,9 +38,19 @@ from translation_review import markdown
 ROOT = rt.ROOT
 _FRONT_RE = re.compile(r"\A---\s*\n.*?\n---\s*\n", re.DOTALL)
 _LEAD_RE = re.compile(r"<!-- lead-start(?::[^>]*)? -->.*?<!-- lead-end -->", re.DOTALL)
+_ENRICH_RE = re.compile(r"<!-- enrich-start -->.*?<!-- enrich-end -->", re.DOTALL)
 # House typography per locale, applied to DeepL's text (never to code,
 # which is restored afterwards): the French corpus uses straight quotes.
 TYPOGRAPHY = {"fr": str.maketrans({"\u2019": "'"})}
+# A hand-written English lead is part of the body, so it is translated and
+# replaces the translation's own lead (see ``post_enrich.LEAD_MANUAL_MARKER``).
+MANUAL_LEAD = "<!-- lead-start: manual -->"
+# Article furniture whose accessible name DeepL cannot see (an attribute):
+# set from the locale's labels.json, as tests/validation/test_i18n_labels.py
+# requires.
+_FURNITURE_RE = re.compile(
+    r'(<aside class="(?:post-lead|author-card)" aria-label=")(Article summary|About the author)"'
+)
 
 
 @dataclass
@@ -47,6 +59,7 @@ class Job:
     target: Path
     doc: segments.Document
     head: str
+    tail: str = ""
 
     @property
     def chars(self) -> int:
@@ -62,17 +75,32 @@ def plan(lang: str, slugs: list[str], root: Path = ROOT) -> list[Job]:
             raise SystemExit(f"no {lang} translation file for {slug}")
         en_file, tr_file = by_slug[slug]
         _, body = markdown.front_matter(en_file.read_text("utf-8"))
-        jobs.append(Job(slug, tr_file, segments.split(markdown.content(body)), _head(tr_file)))
+        body = markdown.content(body)
+        head = _head(tr_file, keep_lead=MANUAL_LEAD not in body)
+        jobs.append(Job(slug, tr_file, segments.split(body), head, _tail(tr_file)))
     return jobs
 
 
-def _head(tr_file: Path) -> str:
-    """The translated file's front matter and summary block, kept as they are."""
+def _head(tr_file: Path, *, keep_lead: bool = True) -> str:
+    """The translated file's front matter, and its summary block unless the
+    English body brings its own."""
     text = tr_file.read_text("utf-8")
     front = _FRONT_RE.match(text)
     head = front.group(0) if front else ""
-    lead = _LEAD_RE.search(text)
+    lead = _LEAD_RE.search(text) if keep_lead else None
     return head + ("\n" + lead.group(0) + "\n" if lead else "")
+
+
+def _tail(tr_file: Path) -> str:
+    """The translation's own closing furniture (author card, review date)."""
+    enrich = _ENRICH_RE.search(tr_file.read_text("utf-8"))
+    return "\n" + enrich.group(0) + "\n" if enrich else ""
+
+
+def localise_furniture(text: str, lang: str) -> str:
+    """Give the summary and author asides their locale's accessible names."""
+    labels = _lang_registry.load_labels(lang)
+    return _FURNITURE_RE.sub(lambda m: f'{m[1]}{labels.get(m[2], m[2])}"', text)
 
 
 def translate(job: Job, api: dc.Client, lang: str, glossary: str) -> tuple[str, int]:
@@ -90,8 +118,8 @@ def translate(job: Job, api: dc.Client, lang: str, glossary: str) -> tuple[str, 
         return api.translate([unit.xml], lang, html=False, glossary=glossary)[0].translate(table)
 
     failed: list[segments.Unit] = []
-    body = segments.join(job.doc, texts, retry, failed)
-    return job.head + "\n" + body.strip() + "\n", len(failed)
+    body = localise_furniture(segments.join(job.doc, texts, retry, failed), lang)
+    return job.head + "\n" + body.strip() + "\n" + job.tail, len(failed)
 
 
 def _budget(jobs: list[Job], api: dc.Client, cap: int) -> None:

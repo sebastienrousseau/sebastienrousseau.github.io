@@ -191,3 +191,44 @@ def test_main_builds_a_real_client_when_none_is_given(site, monkeypatch):
     argv = ["--lang", "fr", "--slug", "2026-01-01-payments", "--root", str(site)]
     assert retranslate.main(argv) == 0
     assert made == ["k:fx"]
+
+
+MANUAL_LEAD = """<!-- lead-start: manual -->
+<aside class="post-lead" aria-label="Article summary">
+<p>The current summary.</p>
+</aside>
+<!-- lead-end -->"""
+
+
+def test_a_hand_written_english_lead_replaces_the_translation_s_lead(site):
+    en = site / "_posts" / "2026-01-01-payments.md"
+    en.write_text(EN_POST.replace("## Why it matters", MANUAL_LEAD + "\n\n## Why it matters"))
+    [job] = retranslate.plan("fr", ["2026-01-01-payments"], site)
+    assert "Résumé en français." not in job.head
+    assert job.doc.units[0].kind == "html"
+    text, _ = retranslate.translate(job, FakeApi(), "fr", "")
+    assert text.count("lead-start") == 1
+    assert '<aside class="post-lead" aria-label="Résumé de l\'article">' in text
+
+
+def test_furniture_labels_follow_the_locale():
+    html = (
+        '<aside class="post-lead" aria-label="Article summary"></aside>'
+        '<aside class="author-card" aria-label="About the author"></aside>'
+        '<a aria-label="Article summary">kept</a>'
+    )
+    assert retranslate.localise_furniture(html, "fr") == (
+        '<aside class="post-lead" aria-label="Résumé de l\'article"></aside>'
+        '<aside class="author-card" aria-label="À propos de l\'auteur"></aside>'
+        '<a aria-label="Article summary">kept</a>'
+    )
+
+
+def test_the_translation_s_closing_furniture_is_kept(site):
+    fr = site / "_posts" / "fr" / "2026-01-01-paiements.md"
+    card = '<!-- enrich-start -->\n<p class="post-reviewed">Revu.</p>\n<!-- enrich-end -->'
+    fr.write_text(FR_POST + "\n" + card + "\n", "utf-8")
+    [job] = retranslate.plan("fr", ["2026-01-01-payments"], site)
+    text, _ = retranslate.translate(job, FakeApi(), "fr", "")
+    assert text.endswith("\n\n" + card + "\n")
+    assert text.count("enrich-start") == 1
