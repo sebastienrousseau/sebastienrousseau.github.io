@@ -18,6 +18,7 @@ shape they produce.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import postbuild as pb
@@ -630,11 +631,10 @@ def test_apply_seo_passes_fires_social_and_og_counters(fake_public: Path):
     assert ctr.social_patched >= 1
 
 
-_DATED_TECH_TRIGGER_HTML = (
+_DATED_TRIGGER_HTML = (
     '<!doctype html><html lang="en-GB"><head>'
     "<title>Quantum Migration Guide</title>"
     '<meta name="description" content="x">'
-    # <meta name=keywords> is what inject_tech_article reads.
     '<meta name="keywords" content="post-quantum cryptography, CRYSTALS-Kyber, Python, Rust">'
     '<link rel="canonical" href="https://sebastienrousseau.com/2026-05-19-trigger/">'
     '<meta property="og:image" content="https://example.com/og.webp">'
@@ -656,16 +656,18 @@ _DATED_TECH_TRIGGER_HTML = (
 )
 
 
-def test_apply_seo_passes_fires_techarticle_on_dated_article(fake_public: Path):
-    """inject_tech_article fires for every dated /YYYY-MM-DD-*/ page.
-    Type is TechArticle by default, ScholarlyArticle when the rendered
-    body cites enough authority-domain sources. Drives L705."""
+def test_apply_seo_passes_keeps_one_article_entity(fake_public: Path):
+    """A dated article keeps its BlogPosting as its only article entity:
+    no TechArticle, ScholarlyArticle or NewsArticle sibling (plan F54)."""
+    import jsonld_articles
+
     page = fake_public / "2026-05-19-trigger" / "index.html"
     page.parent.mkdir()
-    page.write_text(_DATED_TECH_TRIGGER_HTML, encoding="utf-8")
-    ctr = pb._PostbuildCounters()
-    pb._apply_seo_passes(_DATED_TECH_TRIGGER_HTML, page, ctr)
-    assert ctr.techarticle_patched >= 1
+    page.write_text(_DATED_TRIGGER_HTML, encoding="utf-8")
+    out = pb._apply_seo_passes(_DATED_TRIGGER_HTML, page, pb._PostbuildCounters())
+    blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S)
+    assert blocks
+    assert jsonld_articles.article_entity_errors(blocks) == []
 
 
 def test_apply_seo_passes_fires_about_counter(fake_public: Path):
@@ -673,9 +675,9 @@ def test_apply_seo_passes_fires_about_counter(fake_public: Path):
     ENTITY_AUTHORITY. Drives L701."""
     page = fake_public / "trigger" / "index.html"
     page.parent.mkdir()
-    page.write_text(_DATED_TECH_TRIGGER_HTML, encoding="utf-8")
+    page.write_text(_DATED_TRIGGER_HTML, encoding="utf-8")
     ctr = pb._PostbuildCounters()
-    pb._apply_seo_passes(_DATED_TECH_TRIGGER_HTML, page, ctr)
+    pb._apply_seo_passes(_DATED_TRIGGER_HTML, page, ctr)
     # "post-quantum cryptography" is in ENTITY_AUTHORITY, so inject_about
     # should produce a fragment and the counter should tick.
     assert ctr.about_patched >= 1

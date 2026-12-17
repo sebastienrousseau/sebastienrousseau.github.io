@@ -59,28 +59,14 @@ def _marking(tag: str):
     return _inject
 
 
-def test_schema_subtype_pass_counts_a_news_article(monkeypatch) -> None:
-    monkeypatch.setattr(pb, "inject_tech_article", lambda page, html: html)
-    monkeypatch.setattr(pb, "inject_news_article", _marking("news"))
-    monkeypatch.setattr(pb, "inject_dataset", lambda page, html: html)
-    monkeypatch.setattr(pb, "inject_software_source_code", lambda page, html: html)
-    ctr = pb._PostbuildCounters()
-    out = pb._apply_schema_subtype_passes("<body></body>", Path("x/index.html"), ctr)
-    assert out == "<body><!--news--></body>"
-    assert ctr.newsarticle_patched == 1
-    assert ctr.techarticle_patched == ctr.dataset_patched == 0
-
-
 def test_schema_subtype_pass_counts_a_dataset(monkeypatch) -> None:
-    monkeypatch.setattr(pb, "inject_tech_article", lambda page, html: html)
-    monkeypatch.setattr(pb, "inject_news_article", lambda page, html: html)
     monkeypatch.setattr(pb, "inject_dataset", _marking("dataset"))
     monkeypatch.setattr(pb, "inject_software_source_code", lambda page, html: html)
     ctr = pb._PostbuildCounters()
     out = pb._apply_schema_subtype_passes("<body></body>", Path("x/index.html"), ctr)
     assert out == "<body><!--dataset--></body>"
     assert ctr.dataset_patched == 1
-    assert ctr.techarticle_patched == ctr.newsarticle_patched == 0
+    assert ctr.softwaresourcecode_patched == 0
 
 
 def test_internal_link_pass_counts_a_contextual_link(monkeypatch) -> None:

@@ -22,7 +22,7 @@ The static site generator compiles these sources into HTML pages, and the postbu
 - Hreflang alternates: each page links to its siblings in the indexed languages
 - Sitemap files: the tool writes sitemap entries for all rendered pages
 - Feeds: the build creates RSS, Atom, and JSON feeds for each language
-- Schema blocks: we add BlogPosting, TechArticle, and Person schemas
+- Schema blocks: we add BlogPosting and Person schemas
 - Listings: the generator updates the article and project cards
 - Homepage: we manually update the recent posts grid
 

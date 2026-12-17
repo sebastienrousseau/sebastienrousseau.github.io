@@ -1,60 +1,43 @@
 # SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-"""Additional Schema.org JSON-LD passes — TechArticle / ScholarlyArticle
-+ SoftwareSourceCode.
+"""Additional Schema.org JSON-LD passes: SoftwareSourceCode, article
+identity, FAQPage and Dataset.
 
-The site already emits BlogPosting for every dated article and an ItemList
-for /articles/, /papers/, /projects/. This module layers two more types:
+Every dated article carries exactly one article entity, the BlogPosting
+its layout writes (plan F54, WP-I7). This module used to add a
+TechArticle or ScholarlyArticle sibling to every post, and a NewsArticle
+to posts under 48 hours old, so one page declared the same article two
+or three times. Those passes are gone: nothing read the extra types (the
+news sitemap is built from front matter), and ``validate_jsonld`` now
+fails a page with more than one article entity.
 
-* :func:`inject_tech_article` — adds a richer Article subtype block on
-  every dated post. The type is chosen at runtime:
-
-  - **ScholarlyArticle** when the article cites at least
-    :data:`SCHOLARLY_CITATION_THRESHOLD` distinct primary-source
-    authorities (NIST, ISO, BIS, IETF, …). Carries the citation array
-    natively so AI engines walking the JSON-LD see a peer-reviewable
-    document graph.
-  - **TechArticle** otherwise. Carries ``programmingLanguage`` and
-    ``dependencies`` when the keyword set names them.
-
-  Both inherit from ``Article`` and AI Overview / Google Search pick
-  the more specific subtype when present. The existing BlogPosting
-  block remains untouched so the postbuild gates (``article_furniture``,
-  ``seo``, ``build_translations``) keep matching their substrings.
-
-* :func:`inject_software_source_code` — for /projects/index.html only,
+* :func:`inject_software_source_code`: for /projects/index.html only,
   replaces the plain ListItem entries (already injected by
   postbuild.inject_itemlist) with ``SoftwareSourceCode``-typed items
   carrying ``programmingLanguage``, ``codeRepository``, and
-  ``applicationCategory``. Parses the rendered card markup —
-  no separate source-of-truth maintenance.
+  ``applicationCategory``. Parses the rendered card markup, so there is
+  no separate source of truth to maintain.
 
-Both functions are pure ``(html) -> html``. Insertion happens before
+The passes are pure ``(html) -> html``. Insertion happens before
 ``</body>`` so the existing CSP-hash pass in postbuild captures the
 new blocks.
 """
 
 from __future__ import annotations
 
-import datetime as _dt
 import html as _html
 import json as _json
 import re
 from pathlib import Path
 
-from _build_clock import build_now
 from postbuild_lib.blogposting import drop_css_dimensions
 
 PUBLIC = Path("public")
 SITE = "https://sebastienrousseau.com"
 
 
-# ---------------------------------------------------------------------------
-# TechArticle — adds a richer Article subtype on technical posts.
-# ---------------------------------------------------------------------------
-
-# Map keyword tokens (lowercased) → programming language label.
+# Programming-language labels for the project cards' eyebrow text.
 _LANG_TOKENS: dict[str, str] = {
     "rust": "Rust",
     "python": "Python",
@@ -66,336 +49,16 @@ _LANG_TOKENS: dict[str, str] = {
     "solidity": "Solidity",
 }
 
-# Keyword tokens → domain dependency label that goes into
-# TechArticle.dependencies (a free-text list per schema.org).
-_DEP_TOKENS: dict[str, str] = {
-    "iso 20022": "ISO 20022",
-    "pain.001": "ISO 20022 pain.001",
-    "pacs.008": "ISO 20022 pacs.008",
-    "post-quantum": "Post-Quantum Cryptography",
-    "post quantum": "Post-Quantum Cryptography",
-    "pqc": "Post-Quantum Cryptography",
-    "crystals-kyber": "CRYSTALS-Kyber (NIST FIPS 203)",
-    "kyber": "CRYSTALS-Kyber",
-    "nist": "NIST",
-    "fips 203": "NIST FIPS 203",
-    "swift gpi": "SWIFT gpi",
-    "sepa": "SEPA Instant Payments",
-    "blockchain": "Blockchain",
-    "ethereum": "Ethereum",
-    "erc-20": "ERC-20",
-    "stablecoin": "Stablecoin",
-}
-
-_keywords_meta_re = re.compile(
-    r'<meta\s+name=["\']keywords["\']\s+content=["\']([^"\']+)["\']',
-    re.IGNORECASE,
-)
-_title_re = re.compile(r"<title>([^<]+)</title>", re.IGNORECASE)
 _canonical_re = re.compile(
     r'<link\s+rel=["\']canonical["\']\s+href=["\']([^"\']+)["\']',
     re.IGNORECASE,
 )
 _html_lang_re = re.compile(r'<html\b[^>]*\blang=["\']?([a-zA-Z-]+)', re.IGNORECASE)
-_dated_stem_re = re.compile(r"^\d{4}-\d{2}-\d{2}-")
-
-
-def _parse_keywords(html: str) -> list[str]:
-    m = _keywords_meta_re.search(html)
-    if not m:
-        return []
-    raw = _html.unescape(m.group(1))
-    return [k.strip() for k in raw.split(",") if k.strip()]
-
-
-def _detect_languages(keywords_lower: str) -> list[str]:
-    seen: list[str] = []
-    for token, label in _LANG_TOKENS.items():
-        if (
-            re.search(rf"(?<![A-Za-z]){re.escape(token)}(?![A-Za-z])", keywords_lower)
-            and label not in seen
-        ):
-            seen.append(label)
-    return seen
-
-
-def _detect_dependencies(keywords_lower: str) -> list[str]:
-    seen: list[str] = []
-    for token, label in _DEP_TOKENS.items():
-        if token in keywords_lower and label not in seen:
-            seen.append(label)
-    return seen
-
-
-def _is_dated_article(page: Path) -> bool:
-    """Dated post pages live at ``public/YYYY-MM-DD-slug/index.html`` for
-    English; localized copies live at ``public/<lang>/YYYY-MM-DD-slug/``.
-    We accept both — the URL we report comes from <link rel="canonical">.
-    """
-    parts = page.relative_to(PUBLIC).parts
-    if not parts or parts[-1] != "index.html":
-        return False
-    parent = parts[-2] if len(parts) >= 2 else ""
-    return bool(_dated_stem_re.match(parent))
 
 
 def _page_lang(html: str) -> str:
     m = _html_lang_re.search(html)
     return m.group(1) if m else "en-GB"
-
-
-# A page with at least this many distinct primary-source citations
-# (NIST / ISO / BIS / IETF / …) earns the ScholarlyArticle subtype.
-# Below the threshold we still emit TechArticle. Six is the heuristic
-# used by the BIS Working Paper style sheet — fewer than six and the
-# piece reads as commentary; six or more and it reads as research.
-SCHOLARLY_CITATION_THRESHOLD = 6
-
-# Google News Top Stories carousel admits articles published within
-# the last 48 hours. Above this cutoff a NewsArticle block has no
-# practical effect — the article is still discoverable via TechArticle
-# / ScholarlyArticle / BlogPosting, but the carousel slot has passed.
-NEWS_FRESHNESS_HOURS = 48
-
-
-_blogposting_dates_re = re.compile(
-    r'"datePublished":"([^"]+)"[^"]*"dateModified":"([^"]+)"',
-)
-_blogposting_image_re = re.compile(
-    r'"@type":"BlogPosting"[\s\S]*?' r'"image":\{[^{}]*?"url":"([^"]+)"',
-)
-_blogposting_section_re = re.compile(
-    r'"@type":"BlogPosting"[\s\S]*?"articleSection":"([^"]+)"',
-)
-
-
-def _parse_iso_date(s: str) -> _dt.datetime | None:
-    """Liberal ISO 8601 parser. Accepts ``YYYY-MM-DD``, full timestamps
-    with ``+HH:MM`` offsets, and the ``Z`` shorthand. Returns a
-    timezone-aware datetime or None."""
-    s = s.strip().replace("Z", "+00:00")
-    for fmt in (
-        "%Y-%m-%dT%H:%M:%S%z",
-        "%Y-%m-%dT%H:%M:%S.%f%z",
-        "%Y-%m-%dT%H:%M%z",
-        "%Y-%m-%d",
-    ):
-        try:
-            dt = _dt.datetime.strptime(s, fmt)
-        except ValueError:
-            continue
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=_dt.UTC)
-        return dt
-    return None
-
-
-def _is_fresh_for_news(
-    date_pub: str,
-    now: _dt.datetime,
-) -> bool:
-    """True iff ``date_pub`` is within :data:`NEWS_FRESHNESS_HOURS` of ``now``.
-
-    Posts older than the window stay indexed via TechArticle /
-    ScholarlyArticle / BlogPosting; we just stop emitting the NewsArticle
-    carousel signal because Google News won't slot it anyway."""
-    parsed = _parse_iso_date(date_pub)
-    if parsed is None:
-        return False
-    delta = now - parsed
-    return _dt.timedelta(0) <= delta <= _dt.timedelta(hours=NEWS_FRESHNESS_HOURS)
-
-
-def _tech_payload(
-    languages: list[str],
-    dependencies: list[str],
-) -> dict[str, object]:
-    """TechArticle-specific developer hints."""
-    payload: dict[str, object] = {"proficiencyLevel": "Expert"}
-    if languages:
-        payload["programmingLanguage"] = languages if len(languages) > 1 else languages[0]
-    if dependencies:
-        payload["dependencies"] = dependencies
-    return payload
-
-
-def _detect_kw_signals(html: str) -> tuple[list[str], list[str], list[str]]:
-    """Return (keywords, languages, dependencies) for the page."""
-    keywords = _parse_keywords(html)
-    if not keywords:
-        return [], [], []
-    kw_lower = ", ".join(keywords).lower()
-    return keywords, _detect_languages(kw_lower), _detect_dependencies(kw_lower)
-
-
-def _tech_article_graph(
-    html: str,
-    page: Path,
-) -> dict[str, object] | None:
-    """Build the richer Article-subtype JSON-LD payload for a dated post.
-
-    Returns ``None`` only when the page is missing the structural anchors
-    we need (title, canonical URL). For every other dated post the
-    function returns:
-
-    * ``ScholarlyArticle`` when the rendered body cites
-      ``SCHOLARLY_CITATION_THRESHOLD`` or more distinct authority-domain
-      URLs (the same set ``inject_citations`` writes into BlogPosting).
-      The citation array is duplicated into the new block so AI engines
-      and academic-graph crawlers walking just the ScholarlyArticle node
-      still see the full provenance chain.
-    * ``TechArticle`` otherwise — with ``programmingLanguage`` and
-      ``dependencies`` populated when the keyword set names them.
-    """
-    title_m = _title_re.search(html)
-    canon_m = _canonical_re.search(html)
-    if not title_m or not canon_m:
-        return None
-
-    # Late import to avoid a circular at module load — article_furniture
-    # already imports from postbuild_lib.seo, so going the other way
-    # via top-level import would close the loop.
-    from postbuild_lib.blogposting import inherited_fields
-    from postbuild_lib.citations import _extract_citations
-
-    citations = _extract_citations(html)
-    is_scholarly = len(citations) >= SCHOLARLY_CITATION_THRESHOLD
-    keywords, languages, dependencies = _detect_kw_signals(html)
-
-    headline = _html.unescape(title_m.group(1)).split(" — ")[0].strip()
-    url = _html.unescape(canon_m.group(1))
-    graph: dict[str, object] = {
-        "@context": "https://schema.org",
-        "@type": "ScholarlyArticle" if is_scholarly else "TechArticle",
-        "headline": headline,
-        "url": url,
-        "inLanguage": _page_lang(html),
-        "isAccessibleForFree": True,
-        "author": {"@id": "https://sebastienrousseau.com/#person"},
-        "publisher": {"@id": "https://sebastienrousseau.com/#organization"},
-        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-        **inherited_fields(html),
-    }
-    if keywords:
-        graph["keywords"] = ", ".join(keywords)
-    if is_scholarly:
-        graph["citation"] = citations
-    else:
-        graph.update(_tech_payload(languages, dependencies))
-    return graph
-
-
-def inject_tech_article(page: Path, html: str) -> str:
-    """Add a TechArticle (or ScholarlyArticle, when citation-heavy)
-    JSON-LD block to every dated post page. Idempotent — skipped if a
-    TechArticle or ScholarlyArticle block already exists on the page,
-    or if the page isn't a dated post."""
-    if not _is_dated_article(page):
-        return html
-    if re.search(r'"@type":\s?"(?:Tech|Scholarly)Article"', html):
-        return html
-    graph = _tech_article_graph(html, page)
-    if graph is None:
-        return html
-    payload = _json.dumps(graph, separators=(",", ":"), ensure_ascii=False)
-    block = f'<script type="application/ld+json">{payload}</script>'
-    return re.sub(r"(?i)</body>", block + "</body>", html, count=1)
-
-
-# ---------------------------------------------------------------------------
-# NewsArticle — Google News Top Stories carousel signal for fresh posts.
-# ---------------------------------------------------------------------------
-
-
-def _news_article_graph(
-    html: str,
-    page: Path,
-    now: _dt.datetime,
-) -> dict[str, object] | None:
-    """Build the NewsArticle JSON-LD payload, or return None when the
-    page isn't a fresh dated post.
-
-    Reads the canonical URL, headline, datePublished + dateModified,
-    keywords, articleSection, and banner image URL from the existing
-    BlogPosting graph the SSG already emits, then re-shapes them into
-    a Google-News-spec-compliant NewsArticle node with author /
-    publisher refs pointing at the identity graph #person and
-    #organization @ids.
-    """
-    canon_m = _canonical_re.search(html)
-    title_m = _title_re.search(html)
-    dates_m = _blogposting_dates_re.search(html)
-    if not canon_m or not title_m or not dates_m:
-        return None
-    date_pub, date_mod = dates_m.group(1), dates_m.group(2)
-    if not _is_fresh_for_news(date_pub, now):
-        return None
-
-    headline = _html.unescape(title_m.group(1)).split(" — ")[0].strip()
-    url = _html.unescape(canon_m.group(1))
-    graph: dict[str, object] = {
-        "@context": "https://schema.org",
-        "@type": "NewsArticle",
-        "headline": headline,
-        "url": url,
-        "datePublished": date_pub,
-        "dateModified": date_mod,
-        "inLanguage": _page_lang(html),
-        "isAccessibleForFree": True,
-        "author": [{"@id": "https://sebastienrousseau.com/#person"}],
-        "publisher": {"@id": "https://sebastienrousseau.com/#organization"},
-        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-        "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-                ".post-lead",
-                ".post-lead-tldr",
-                ".post-lead-takeaways",
-            ],
-        },
-    }
-    image_m = _blogposting_image_re.search(html)
-    if image_m:
-        graph["image"] = [_html.unescape(image_m.group(1))]
-    section_m = _blogposting_section_re.search(html)
-    if section_m:
-        graph["articleSection"] = _html.unescape(section_m.group(1))
-    keywords, *_ = _detect_kw_signals(html)
-    if keywords:
-        graph["keywords"] = ", ".join(keywords)
-    return graph
-
-
-def inject_news_article(
-    page: Path,
-    html: str,
-    now: _dt.datetime | None = None,
-) -> str:
-    """Add a NewsArticle JSON-LD block to dated post pages published
-    within the Google News Top Stories carousel window.
-
-    Skipped when:
-      - the page isn't a dated post,
-      - the article is older than :data:`NEWS_FRESHNESS_HOURS`,
-      - a NewsArticle block already exists on the page (idempotent),
-      - the page lacks a canonical URL, title, or BlogPosting graph
-        (no source to project from).
-
-    ``now`` defaults to the wall-clock time; tests pass a fixed value
-    so the freshness check is deterministic.
-    """
-    if not _is_dated_article(page):
-        return html
-    if '"@type":"NewsArticle"' in html or '"@type": "NewsArticle"' in html:
-        return html
-    if now is None:
-        now = build_now()
-    graph = _news_article_graph(html, page, now)
-    if graph is None:
-        return html
-    payload = _json.dumps(graph, separators=(",", ":"), ensure_ascii=False)
-    block = f'<script type="application/ld+json">{payload}</script>'
-    return re.sub(r"(?i)</body>", block + "</body>", html, count=1)
 
 
 # ---------------------------------------------------------------------------

@@ -25,7 +25,6 @@ graph TB
 
  subgraph ARTICLES["Dated articles"]
  BP[BlogPosting]
- TA[TechArticle<br/>if technical keyword]
  HT[HowTo<br/>if step-by-step]
  ABOUT[about / mentions]
  end
@@ -50,7 +49,6 @@ We emit specific schemas depending on whether a page is an article, a project li
 |---|---|---|
 | `Person` | 1850 | `build_agent_api.py` and JSON-LD |
 | `BlogPosting` | 1232 | Article header details |
-| `TechArticle` | 613 | `schemas.py` postbuild function |
 | `SoftwareSourceCode` | 26 | `schemas.py` postbuild function |
 | `HowTo` | 16 | `seo.py` postbuild function |
 | `ItemList` | 3 | `postbuild.py` postbuild function |
@@ -78,11 +76,11 @@ Standard article tags describe the headlines, dates, author references, language
 The postbuild tool adds Wikidata links for entities that the article covers or mentions in the text.
 It also extracts external links from the body to populate the citation fields automatically.
 
-### `TechArticle`
-
-We emit technical article schemas when the keywords name a language or code domain.
-The build tool checks keywords against a list of known tech terms like Rust and WebAssembly.
-This richer type makes coding posts stand out in search results.
+The BlogPosting is the only article entity on the page.
+The build used to add a TechArticle, ScholarlyArticle or NewsArticle copy of the same article, and `validate_jsonld.py` now fails a page that carries two.
+Its `@id` is the canonical URL plus `#article`.
+A translation points at the English article with `translationOfWork`.
+The English article lists its translations in the indexed locales with `workTranslation`, read from `_data/seo/locale-indexing.json`.
 
 ### `SoftwareSourceCode`
 
@@ -130,10 +128,10 @@ We run automated scripts in the build pipeline to check that all schemas carry t
 The checking tool scans the pages to confirm that titles, dates, author links, and tag grids exist.
 It also blocks local host links and development stubs from reaching the production feeds.
 
-## Why TechArticle and SoftwareSourceCode were added
+## Why SoftwareSourceCode was added
 
-We added richer schema types to improve search visibility and help artificial intelligence agents cite our content.
+We added this richer schema type to improve search visibility and help artificial intelligence agents cite our content.
 
 First, search engines prefer content that carries rich structured data.
-Second, these types qualify the pages for enhanced snippets in search results.
+Second, the type qualifies the project pages for enhanced snippets in search results.
 Adding these blocks helps tools verify that our pages contain original technical details.

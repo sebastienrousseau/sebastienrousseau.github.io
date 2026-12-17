@@ -164,7 +164,7 @@ flowchart LR
  PB --> AF[article_furniture<br/>tag badges,<br/>meta bar, author<br/>card, prev/next]
  PB --> GH[github_stats<br/>repo star/fork<br/>pills injection]
  PB --> OUT[output<br/>llms.txt,<br/>sitemap splice,<br/>XML feed fix]
- PB --> SC[schemas<br/>TechArticle,<br/>SoftwareSourceCode]
+ PB --> SC[schemas<br/>SoftwareSourceCode,<br/>FAQPage, Dataset]
  PB --> SEO[seo<br/>og:image, HowTo,<br/>about/mentions,<br/>image w/h]
  ```
 
@@ -173,7 +173,7 @@ flowchart LR
 | `article_furniture.py` | 470 | 100% | Tag badges, article meta bar, anchor links + ToC, citations graph, sources list, prev/next nav, hreflang, sigstore attestation, mermaid blocks. |
 | `github_stats.py` | 130 | 100% | Inject star/fork/license/last-commit pills onto project cards. |
 | `output.py` | 392 | 100% | `llms.txt`, `llms-full.txt`, sitemap splice, RSS/Atom/news-sitemap URL repair, JSON Feed write, robots.txt. |
-| `schemas.py` | 168 | 100% | TechArticle JSON-LD on technical posts; SoftwareSourceCode JSON-LD on /projects/. |
+| `schemas.py` | 168 | 100% | SoftwareSourceCode JSON-LD on /projects/; FAQPage, Dataset and article identity. |
 | `seo.py` | 209 | 100% | `og:image` repair, HowTo schema, `about`/`mentions` Wikidata cross-links, image w/h stamping, `og:url`/`og:locale`/`og:site_name` completion, word count injection. |
 
 The main script uses these modules to enhance the pages.
