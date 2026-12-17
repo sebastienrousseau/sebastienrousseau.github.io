@@ -292,7 +292,7 @@ def _links(doc: Doc, m: re.Match[str]) -> bool:
     """True when the next word joins on (``which``, ``and``, ``plus``):
     a colon there would read wrong, a comma reads right."""
     word = _WORD_RE.match(doc.text, m.end())
-    return bool(word) and word.group(0).lower() in _LINKS.get(doc.lang, set())
+    return word is not None and word.group(0).lower() in _LINKS.get(doc.lang, set())
 
 
 def _single(doc: Doc, m: re.Match[str], space: str) -> str:

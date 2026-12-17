@@ -92,7 +92,7 @@ class _Protector:
     def atom(self, m: re.Match[str]) -> str:
         return f"{_ATOM}{self._store('x', m.group(0))}{_ATOM}"
 
-    def wrap(self, kind: str):
+    def wrap(self, kind: str) -> Callable[[re.Match[str]], str]:
         def repl(m: re.Match[str]) -> str:
             key = self._store(kind, *m.groups()[1:])
             return f"{_OPEN}{kind}{_MID}{key}{_MID}{m.group(1)}{_CLOSE}"
