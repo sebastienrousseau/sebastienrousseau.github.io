@@ -136,6 +136,23 @@ def test_process_page_counts_switcher_beacon_and_asset_dedupe(
     assert "/_csp/b.css" not in out
 
 
+def test_process_page_normalises_a_weak_listing_policy(fake_public: Path) -> None:
+    """ssg's own listing pages ship style-src 'unsafe-inline'; the page pass
+    swaps in the site policy and counts it."""
+    page = fake_public / "tags" / "index.html"
+    page.parent.mkdir()
+    strict = "script-src 'self' 'inline-speculation-rules';"
+    weak = _page("tags").replace(strict, strict + " style-src 'self' 'unsafe-inline';")
+    assert weak != _page("tags")
+    page.write_text(weak, encoding="utf-8")
+    ctx = pb._PostbuildContext([page])
+
+    pb._process_page(page, ctx)
+
+    assert ctx.counters.csp_normalised == 1
+    assert "'unsafe-inline'" not in page.read_text(encoding="utf-8")
+
+
 def test_sweep_duplicate_assets_removes_dupes(fake_public: Path, capsys) -> None:
     csp = fake_public / "_csp"
     csp.mkdir()
