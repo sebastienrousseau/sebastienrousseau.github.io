@@ -819,6 +819,14 @@ def _render_topic_subpage_fr(topic_slug: str, shell: str) -> str:  # noqa: C901 
         return local
 
     shell = _patch_jsonld_scripts(shell, patch_node)
+    heading = _html.escape(
+        str(st.TOPIC_FR_LABELS.get("_articles_heading", "Articles in this topic"))
+    )
+    shell = shell.replace(
+        '<h2 class="visually-hidden">Articles in this topic</h2>',
+        f'<h2 class="visually-hidden">{heading}</h2>',
+        1,
+    )
 
     # EN title/description substitutions FIRST — before chrome runs
     # localize_en_dates() which would otherwise break verbatim matches.

@@ -154,7 +154,7 @@ def _ensure_fr_description_map() -> dict[str, str]:
 #   2. ``<span class="newsroom-eyebrow">`` — derived from the EN
 #      ``tags:`` field and rendered as smart-cased English.
 #
-# These two maps + ``_smart_title_for_eyebrow`` close the gap by
+# These two maps + ``_eyebrow_from_locale_tags`` close the gap by
 # pulling the locale article's own ``excerpt:`` and ``tags:`` from
 # ``_posts/<lang>/*.md`` and substituting them into the card markup at
 # build time.
@@ -280,26 +280,21 @@ _EYEBROW_ACRONYMS = {
 }
 
 
-def _smart_title_for_eyebrow(token: str) -> str:
-    """Title-case a single word but preserve known acronyms in their
-    canonical casing. ``.title()`` would butcher ``UK`` into ``Uk``."""
-    if token.upper() in _EYEBROW_ACRONYMS:
-        return token.upper()
-    if "-" in token:
-        return " ".join(_smart_title_for_eyebrow(sub) for sub in token.split("-") if sub)
-    if any(c.isupper() for c in token[1:]):
-        # Mixed-case (e.g. "FedNow") — trust the source.
-        return token
-    return token.title()
+def _eyebrow_word(word: str) -> str:
+    """A known acronym in its canonical casing, any other word as written."""
+    return word.upper() if word.upper() in _EYEBROW_ACRONYMS else word
 
 
 def _eyebrow_from_locale_tags(tags: str) -> str:
     """First three comma-separated tags from the locale article's
-    ``tags:`` frontmatter field, smart-cased per ``_EYEBROW_ACRONYMS``,
-    joined with ' · '. Mirrors ``regen_homepage.py``'s eyebrow rule so
-    EN and locale homepages stay visually consistent."""
+    ``tags:`` frontmatter field, joined with ' · '. Each tag keeps the
+    translator's casing and hyphens ("cryptographie post-quantique"), with
+    its first letter capitalised and known acronyms (``_EYEBROW_ACRONYMS``)
+    upper-cased. English title case ("Cryptographie Post Quantique") is
+    not French, German or Spanish usage."""
     parts = [t.strip() for t in tags.split(",") if t.strip()][:3]
-    return " · ".join(" ".join(_smart_title_for_eyebrow(w) for w in p.split()) for p in parts)
+    cased = (" ".join(_eyebrow_word(w) for w in p.split()) for p in parts)
+    return " · ".join(p[:1].upper() + p[1:] for p in cased)
 
 
 def _build_fr_eyebrow_map() -> dict[str, str]:

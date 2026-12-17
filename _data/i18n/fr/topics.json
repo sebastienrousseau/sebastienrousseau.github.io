@@ -2,80 +2,80 @@
   "_comment": "Topic-cluster titles + ledes per language. Topic slugs are language-independent; only the displayed name and lede change. EN equivalents live in scripts/build_topics.py (TOPICS dict).",
   "post-quantum-cryptography": {
     "title": "Cryptographie post-quantique",
-    "lede": "Cryptographie sur réseaux euclidiens, normes NIST PQC, paiements résistants au quantique et menace « récolter maintenant, déchiffrer plus tard ». Notes de recherche, bibliothèques open source et playbooks de migration pour les équipes sécurité des services financiers."
+    "lede": "Cryptographie sur réseaux euclidiens, normes NIST PQC, paiements résistants au quantique et menace « récolter maintenant, déchiffrer plus tard ». Notes de recherche, bibliothèques open source et guides de migration pour les équipes sécurité des services financiers."
   },
   "iso-20022-payments": {
-    "title": "ISO 20022 & Paiements",
-    "lede": "Migration des messages transfrontaliers, conformité d'adresse structurée, SEPA Instant, SWIFT gpi et les rails de paiement wholesale qui portent l'ensemble. Outils, playbooks et calendrier réglementaire."
+    "title": "ISO 20022 et paiements",
+    "lede": "Migration des messages transfrontaliers, conformité des adresses structurées, SEPA Instant, SWIFT gpi et infrastructures de paiement de gros qui portent l'ensemble. Outils, guides pratiques et calendrier réglementaire."
   },
   "applied-ai-banking": {
     "title": "IA appliquée à la banque",
-    "lede": "IA générative, LLM multimodaux, voix et modèles de parole — et comment ils redessinent les opérations bancaires, le service client et l'ingénierie produit dans les institutions de premier rang."
+    "lede": "IA générative, LLM multimodaux, modèles vocaux et de reconnaissance de la parole : comment ils redessinent les opérations bancaires, le service client et l'ingénierie produit dans les établissements de premier rang."
   },
   "rust-open-source": {
     "title": "Logiciels libres et outils de développement",
     "lede": "Bibliothèques libres, infrastructures et outils de développement : cryptographie Rust, génération HTML accessible et postes de travail sécurisés."
   },
   "blockchain-digital-assets": {
-    "title": "Blockchain & Actifs numériques",
-    "lede": "Blockchain et actifs numériques : tokenisation, ERC-20, stablecoins, infrastructure cryptomonnaies, et le cadre réglementaire qui les façonne."
+    "title": "Blockchain et actifs numériques",
+    "lede": "Blockchain et actifs numériques : tokenisation, ERC-20, stablecoins, infrastructures des cryptoactifs et cadre réglementaire qui les façonne."
   },
   "cloud-native-banking": {
     "title": "Banque cloud-native",
-    "lede": "Ingénierie de plateforme fondée sur Kubernetes pour les établissements régulés : résilience opérationnelle éprouvée selon DORA, convergence des machines virtuelles et des conteneurs, cloud souverain, stratégie de sortie, et l'architecture qui permet aux banques de livrer des services critiques sous supervision."
+    "lede": "Ingénierie de plateforme fondée sur Kubernetes pour les établissements régulés : résilience opérationnelle éprouvée au regard de DORA, convergence des machines virtuelles et des conteneurs, cloud souverain, stratégie de sortie et architecture qui permet aux banques d'exploiter des services critiques sous supervision."
   },
   "agentic-ai-banking": {
     "title": "IA agentique dans la banque",
-    "lede": "Plans de contrôle des agents, routage sémantique déterministe, points de contrôle de politique OPA, journaux d'audit WORM immuables, et le prisme du risque de modèle SR 11-7 / SS1/23 qui transforme les flux autonomes en preuves recevables par le superviseur."
+    "lede": "Plans de contrôle des agents, routage sémantique déterministe, points de contrôle de politique OPA, journaux d'audit WORM immuables et prisme du risque de modèle SR 11-7 / SS1/23 qui transforme les flux autonomes en preuves recevables par le superviseur."
   },
   "treasury-automation": {
     "title": "Automatisation de la trésorerie",
-    "lede": "Liquidité programmable, trésorerie autonome, moteurs de paiement ISO 20022, et les boîtes à outils open source qui transforment CAMT / pacs.008 / MT940 / pain.001 en une intelligence transactionnelle auditable et présentable au conseil pour les équipes de trésorerie d'entreprise."
+    "lede": "Liquidité programmable, trésorerie autonome, moteurs de paiement ISO 20022 et boîtes à outils open source qui transforment CAMT / pacs.008 / MT940 / pain.001 en une intelligence transactionnelle auditable, présentable au conseil d'administration, pour les équipes de trésorerie d'entreprise."
   },
   "operational-resilience-dora": {
     "title": "Résilience opérationnelle et DORA",
-    "lede": "Responsabilité du conseil au titre de l'article 5 de DORA, agrégation des données de risque BCBS 239, risque de concentration sur les tiers, tests de sortie, et les contrôles d'ingénierie qui font passer la résilience opérationnelle d'un projet de conformité à un tableau de bord prêt pour le superviseur."
+    "lede": "Responsabilité du conseil au titre de l'article 5 de DORA, agrégation des données de risque BCBS 239, risque de concentration sur les tiers, tests de sortie et contrôles d'ingénierie qui font passer la résilience opérationnelle d'un projet de conformité à un tableau de bord prêt pour le superviseur."
   },
   "stablecoins-tokenisation": {
     "title": "Stablecoins et tokenisation",
-    "lede": "Dépôts tokenisés, fonds monétaires, expérimentations de MNBC de gros, BRSRV/BSTBL de BlackRock, le GENIUS Act, et les choix d'ingénierie qui font fonctionner la monnaie programmable à l'intérieur de bilans régulés."
+    "lede": "Dépôts tokenisés, fonds monétaires, expérimentations de MNBC de gros, BRSRV/BSTBL de BlackRock, GENIUS Act et choix d'ingénierie qui font fonctionner la monnaie programmable au sein de bilans régulés."
   },
   "generative-ai-llms": {
     "title": "IA générative et grands modèles de langage",
-    "lede": "Modèles de fondation, grands modèles multimodaux (Gemini, Gemma, Mistral, MM1), ingénierie des invites, et les publications open source qui déterminent ce que les banques peuvent construire à l'intérieur de leur propre périmètre de données."
+    "lede": "Modèles de fondation, grands modèles multimodaux (Gemini, Gemma, Mistral, MM1), ingénierie des invites et publications open source qui déterminent ce que les banques peuvent construire dans leur propre périmètre de données."
   },
   "voice-speech-ai": {
     "title": "IA vocale et reconnaissance de la parole",
-    "lede": "Clonage vocal, reconnaissance de la parole en temps réel (Whisper), assistants vocaux pour dirigeants, et la pile d'intelligence audio qui redessine l'expérience client de la banque privée."
+    "lede": "Clonage vocal, reconnaissance de la parole en temps réel (Whisper), assistants vocaux pour dirigeants et pile d'intelligence audio qui redessine l'expérience client de la banque privée."
   },
   "ai-governance-regulation": {
     "title": "Gouvernance et réglementation de l'IA",
-    "lede": "Conformité au règlement européen sur l'IA, risque de modèle SR 11-7, responsabilité au niveau du conseil, auditabilité des flux autonomes, et le cadre réglementaire de l'IA au sein des banques de premier rang."
+    "lede": "Conformité au règlement européen sur l'IA, risque de modèle SR 11-7, responsabilité du conseil d'administration, auditabilité des flux autonomes et cadre réglementaire de l'IA au sein des banques de premier rang."
   },
   "wholesale-payments-rails": {
     "title": "Infrastructures de paiement de gros",
-    "lede": "Stratégie multi-rails couvrant les cartes, les virements de compte à compte, le RTP, FedNow, l'open banking et les corridors en stablecoins. Économie des paiements de gros, caractère définitif du règlement, et le modèle d'atomicité transfrontalière du projet Agorá de la BRI."
+    "lede": "Stratégie multi-rails couvrant les cartes, les virements de compte à compte, le RTP, FedNow, l'open banking et les corridors en stablecoins. Économie des paiements de gros, caractère définitif du règlement et modèle d'atomicité transfrontalière du projet Agorá de la BRI."
   },
   "_pillars": [
     {
       "name": "Cryptographie et résilience",
-      "lede": "Migration post-quantique, résilience opérationnelle au niveau DORA, et le cadre de gouvernance de l'IA dans les services financiers."
+      "lede": "Migration post-quantique, résilience opérationnelle au niveau DORA et cadre de gouvernance de l'IA dans les services financiers."
     },
     {
       "name": "Paiements et monnaie",
-      "lede": "Migration ISO 20022, règlement de gros, stablecoins, dépôts tokenisés, et la fonction de trésorerie d'entreprise qui les entoure."
+      "lede": "Migration ISO 20022, règlement de gros, stablecoins, dépôts tokenisés et fonction de trésorerie d'entreprise qui les entoure."
     },
     {
       "name": "IA et cloud",
-      "lede": "IA appliquée, systèmes agentiques, modèles génératifs, IA vocale, et les plateformes bancaires cloud-native qui les hébergent."
+      "lede": "IA appliquée, systèmes agentiques, modèles génératifs, IA vocale et plateformes bancaires cloud-native qui les hébergent."
     },
     {
       "name": "Open source et artisanat",
-      "lede": "Bibliothèques Rust, primitives blockchain, et la discipline d'ingénierie open source qui les sous-tend."
+      "lede": "Bibliothèques Rust, primitives blockchain et discipline d'ingénierie open source qui les sous-tend."
     },
     {
       "name": "Sciences et culture",
-      "lede": "Articles et analyses : Sciences et culture."
+      "lede": "Recherche quantique, IA physique, créativité et idées qui façonnent la société."
     }
   ],
   "_hub_lede": "Choisissez un fil et suivez-le à travers les archives.",
@@ -87,6 +87,7 @@
   ],
   "_article_count": "{n} article(s)",
   "_pillar_kicker": "PILIER",
+  "_articles_heading": "Articles de ce sujet",
   "open-finance-digital-identity": {
     "title": "Finance ouverte et identité numérique",
     "lede": "API bancaires, partage des données financières et portefeuilles numériques : analyses de FiDA, eIDAS et des choix proposés aux banques et à leurs clients."

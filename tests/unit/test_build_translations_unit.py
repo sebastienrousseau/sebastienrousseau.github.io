@@ -358,10 +358,12 @@ def test_eyebrow_from_locale_tags_prefers_first_tag():
     assert _maps._eyebrow_from_locale_tags("") == ""
 
 
-def test_smart_title_for_eyebrow_acronyms_and_words():
-    assert _maps._smart_title_for_eyebrow("iso") == "ISO"
-    assert _maps._smart_title_for_eyebrow("payments") == "Payments"
-    assert _maps._smart_title_for_eyebrow("post-quantum") == "Post Quantum"
+def test_eyebrow_keeps_the_translators_casing():
+    out = _maps._eyebrow_from_locale_tags(
+        "cryptographie post-quantique, nist ML-KEM, iso 20022, ignored fourth"
+    )
+    assert out == "Cryptographie post-quantique · NIST ML-KEM · ISO 20022"
+    assert _maps._eyebrow_from_locale_tags("FedNow, uk") == "FedNow · UK"
 
 
 def test_title_and_description_maps_cache_per_language():

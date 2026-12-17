@@ -27,7 +27,7 @@
     ],
     [
       "aria-label=\"ISO 20022 &amp; Payments\"",
-      "aria-label=\"ISO 20022 &amp; Paiements\""
+      "aria-label=\"ISO 20022 et paiements\""
     ],
     [
       "aria-label=\"Applied AI in Banking\"",
@@ -39,7 +39,7 @@
     ],
     [
       "aria-label=\"Blockchain &amp; Digital Assets\"",
-      "aria-label=\"Blockchain &amp; Actifs numériques\""
+      "aria-label=\"Blockchain et actifs numériques\""
     ],
     [
       "<p class=\"newsroom-excerpt\">Lattice-based cryptography, NIST PQC standards, quantum-safe payments,[^<]+</p>",
@@ -62,8 +62,12 @@
       "<p class=\"newsroom-excerpt\">Bitcoin, fondamentaux de la blockchain, tokens ERC-20, stablecoins et le cadre réglementaire autour des rails de paiement adossés aux actifs numériques.</p>"
     ],
     [
+      ">1 article\\(s\\)</p>",
+      ">1 article</p>"
+    ],
+    [
       "(\\d+) article\\(s\\)</p>",
-      "\\1 article(s)</p>"
+      "\\1 articles</p>"
     ],
     [
       "INDUSTRY WHITE PAPER · EPAA",
@@ -311,7 +315,7 @@
     ],
     [
       "<h3><a href=\"[^\"]+/iso-20022-payments/[^\"]*\">ISO 20022 &amp; Payments</a></h3>",
-      "<h3><a href=\"/fr/sujets/iso-20022-payments/index.html\">ISO 20022 &amp; Paiements</a></h3>"
+      "<h3><a href=\"/fr/sujets/iso-20022-payments/index.html\">ISO 20022 et paiements</a></h3>"
     ],
     [
       "<h3><a href=\"[^\"]+/applied-ai-banking/[^\"]*\">Applied AI in Banking</a></h3>",
@@ -323,7 +327,7 @@
     ],
     [
       "<h3><a href=\"[^\"]+/blockchain-digital-assets/[^\"]*\">Blockchain &amp; Digital Assets</a></h3>",
-      "<h3><a href=\"/fr/sujets/blockchain-digital-assets/index.html\">Blockchain &amp; actifs numériques</a></h3>"
+      "<h3><a href=\"/fr/sujets/blockchain-digital-assets/index.html\">Blockchain et actifs numériques</a></h3>"
     ],
     [
       "<h1>Enterprise AI Banking (?:&amp;|&) Payment Software Suite</h1>",
@@ -548,6 +552,14 @@
     [
       "<p class=\"topic-glossary\">Unfamiliar term\\? The (<a [^>]*>)glossary(</a>) defines the payments, AI and cryptography terms used across the site\\.</p>",
       "<p class=\"topic-glossary\">Un terme vous échappe ? Le \\g<1>glossaire\\g<2> définit les termes de paiement, d'IA et de cryptographie employés sur le site.</p>"
+    ],
+    [
+      "aria-label=\"Jump to pillar\"",
+      "aria-label=\"Aller au pilier\""
+    ],
+    [
+      "aria-label=\"Topics at a glance\"",
+      "aria-label=\"Les sujets en un coup d'œil\""
     ]
   ]
 }
