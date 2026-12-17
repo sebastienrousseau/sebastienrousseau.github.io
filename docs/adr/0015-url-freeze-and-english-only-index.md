@@ -207,9 +207,11 @@ replaces decision 1 as amended on 12 December, and decision 5.
      become redirect pages to the matching Topics hub, as `/papers/`
      did to `/research/`, because the Insights menu now leads to
      articles and the library's topics live in Topics;
-   - the two articles of 25 June 2026 in the French, Spanish and
-     Japanese slug maps, which pointed at each other's translation. Each
-     slug now names the file that holds that article, as the titles
-     show, so hreflang and the language switcher reach the right page.
+   - the pairing of the two articles of 25 June 2026 in the French,
+     Spanish and Japanese slug maps, which pointed at each other's
+     translation. Each slug now names the file that holds that article,
+     as the titles show, so hreflang and the language switcher reach the
+     right page. No URL moves: both files keep their names, and
+     `check_url_freeze.py` reports a swap like this as a notice.
 
 Decisions 2, 3, 4 and 6 are unchanged.
