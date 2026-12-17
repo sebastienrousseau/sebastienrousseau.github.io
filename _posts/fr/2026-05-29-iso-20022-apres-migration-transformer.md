@@ -84,44 +84,10 @@ site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi T
 site_software: "Static Site Generator, Rust"
 ---
 
-
-<!-- lead-start -->
-<aside class="post-lead" aria-label="Résumé de l'article">
-<p class="post-lead-tldr"><strong>En bref.</strong> ISO 20022 après migration n'est pas une clôture de projet — c'est le début d'une opportunité de produit de données. Adresses structurées, codes d'objet, détails de facture, messages d'investigation et événements de statut enrichis deviennent des produits de rapprochement, fraude, liquidité, conformité et analytique que les entreprises paieront à prime. La question stratégique 2026 pour les banques relève de la discipline de conception : quel produit de données de paiement porte quel flux client, quels contrôles s'exécutent à la vitesse du flux et comment tarifer l'orchestration. Les banques qui traitent ISO 20022 comme une migration achevée perdent le dividende de données ; celles qui le traitent comme une plateforme produit le capitalisent.</p>
-<p class="post-lead-heading"><strong>Points clés</strong></p>
-<ul class="post-lead-takeaways">
-  <li><strong>Le dividende de données est réel.</strong> Adresses structurées + codes d'objet + information de remise + événements de statut enrichis sont un substrat commercial, et pas seulement des champs de conformité.</li>
-  <li><strong>Le produit prime sur la migration.</strong> Une fois ISO 20022 en vol, la question passe de « avons-nous migré ? » à « quels produits de données avons-nous bâtis ? » — rapprochement, signaux de fraude, prévisions de liquidité, preuves de conformité.</li>
-  <li><strong>Le temps réel ouvre la valeur.</strong> La donnée ISO 20022 ne livre sa valeur qu'en circulant à la vitesse du flux vers la décision — les rapports en batch gaspillent l'investissement de structuration.</li>
-  <li><strong>La prime est dans l'orchestration.</strong> Les banques qui font transiter la donnée enrichie ISO 20022 par une couche d'orchestration unique tarifient mieux que celles qui livrent un CSV.</li>
-  <li><strong>La fragmentation est l'ennemi.</strong> Les silos par rail ou par produit font perdre l'intelligence inter-rails que ISO 20022 a été conçu pour permettre.</li>
-</ul>
-</aside>
-<!-- lead-end -->
-
 # ISO 20022 après la migration : transformer les données de paiement en produits bancaires en 2026
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- lead-start: manual -->
-<aside class="post-lead" aria-label="Article summary">
+<aside class="post-lead" aria-label="Résumé de l'article">
 <p class="post-lead-tldr"><strong>En bref :</strong> la coexistence des formats SWIFT MT et MX pour les paiements transfrontaliers a pris fin le 22 novembre 2025. Le format CBPR+ est obligatoire ; le format de virement est le MX ISO 20022 pur. L'obligation d'utiliser l'adresse structurée pacs.008, prévue pour novembre 2026, est dans cinq mois. Les systèmes CHAPS, T2 / T2S et Fedwire ont tous achevé leur migration entre 2023 et 2025. Ce qui importe désormais, c'est de savoir si la banque traite le format MX en mode natif ou si elle conserve une couche de traduction qui élimine discrètement les données structurées, et si les produits de données s'appuyant sur les normes pacs.008 / pacs.009 / camt.054 permettent réellement de monétiser les virements structurés, les codes d'objet, les identifiants des parties et les messages d'enquête que ce format permet.</p>
 <p class="post-lead-heading"><strong>Points clés à retenir</strong></p>
 <ul class="post-lead-takeaways">
@@ -292,3 +258,8 @@ Oui. L'UETR se poursuit ; le gpi tracker lit directement les fichiers pacs.002, 
 - Banque centrale européenne, (2023). [Regroupement des services TARGET ⧉](https://www.ecb.europa.eu/paym/target/consolidation/html/index.en.html "T2 / T2S consolidation").
 - Réserve fédérale, (2025). [Mise en œuvre de la norme ISO 20022 par le service Fedwire Funds ⧉](https://www.frbservices.org/resources/financial-services/wires/iso-20022-implementation-center "Fedwire ISO 20022").
 - ISO, (2024). [Catalogue des messages ISO 20022 ⧉](https://www.iso20022.org/iso-20022-message-definitions "ISO 20022 message definitions").
+
+<!-- enrich-start -->
+<aside class="author-card" aria-label="À propos de l'auteur"><img alt="Portrait de Sebastien Rousseau" src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Sebastien Rousseau</a></strong><span class="author-card-bio">Technologue bancaire senior, écrivant sur l'IA appliquée, les infrastructures de paiement, la monnaie tokenisée, ISO 20022, la sécurité post-quantique, les services financiers cloud-native et les marchés numériques régulés.</span><span class="author-credentials">Plus de 20 ans à HSBC Commercial &amp; Investment Bank, PayPal, Barclays, Shazam, AKQA, Virgin Group. <a href="/about/index.html">Profil complet</a> &middot; <a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external noopener">LinkedIn</a> &middot; <a href="https://github.com/sebastienrousseau" rel="external noopener">GitHub</a></span></span></aside>
+<p class="post-reviewed">Dernière révision <time datetime="2026-05-29">2026-05-29</time>.</p>
+<!-- enrich-end -->
