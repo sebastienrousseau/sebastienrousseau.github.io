@@ -3,10 +3,10 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Turned off laptop computer on top of brown wooden table"
+banner_alt: "A receding row of pendant lamps along a dark window wall, the nearest one sharp and lit and each one behind it fading further into shadow."
 banner_height: "1597"
 banner_width: "2584"
-banner: "https://cloudcdn.pro/stocks/images/declan-sun-pYLuh6fRdhw.webp"
+banner: "https://cloudcdn.pro/stocks/images/robert-haverly-_kmr5wKVW7E.webp"
 cdn: "https://cloudcdn.pro/clients"
 changefreq: "weekly"
 charset: "UTF-8"
@@ -81,8 +81,8 @@ msapplication-navbutton-color: "0, 67, 165"
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
 twitter_description: "Articles, research, case studies, talks, checklists and the newsletter from Sebastien Rousseau, in one place."
-twitter_image: "https://cloudcdn.pro/stocks/images/declan-sun-pYLuh6fRdhw.webp"
-twitter_image_alt: "Turned off laptop computer on top of brown wooden table"
+twitter_image: "https://cloudcdn.pro/stocks/images/robert-haverly-_kmr5wKVW7E.webp"
+twitter_image_alt: "A receding row of pendant lamps along a dark window wall, the nearest one sharp and lit and each one behind it fading further into shadow."
 twitter_site: "@wwdseb"
 twitter_title: "Insights"
 twitter_url: "https://sebastienrousseau.com/insights"
@@ -105,6 +105,19 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">INSIGHTS</p><h2>Everything written, published and presented.</h2></header>
 
 <p class="cat-lede">Insights gathers the writing and the evidence behind this site: dated articles, white papers and reports, case studies of shipped work, talks, two working checklists and the newsletter. Pick a format below.</p>
+
+<div class="books-shelf">
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">FEATURED &middot; INDUSTRY WHITE PAPER</p>
+<h2 class="book-title"><a href="/research/index.html" title="All research">Quantum-Safe Payments: Why the Payments Industry Must Act Now</a></h2>
+<p class="book-meta">Written for the Emerging Payments Association Asia (EPAA).</p>
+<p class="book-meta book-meta-faint">English &middot; PDF &middot; 18.7 MB &middot; Free download</p>
+<p class="book-excerpt">Quantum computing threatens the cryptographic foundations of financial services. Payments, from real-time to cross-border settlement, rely on protections it will eventually make obsolete, and regulators already treat harvest-now-decrypt-later as a present risk. The paper sets out why the industry must act now: cryptographic inventories, PQC migration roadmaps aligned to NIST FIPS 203, 204 and 205, and crypto-agility in wholesale payment authentication.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf" rel="external noopener" title="Read the white paper (PDF)">Read the white paper</a> <a class="pill ghost no-chev" href="/research/index.html" title="All research">All research</a></p>
+</div>
+</article>
+</div>
 
 <div class="newsroom-grid newsroom-grid-tight">
 
