@@ -62,6 +62,42 @@ def test_an_aside_stops_at_a_sentence_end_or_a_long_stretch() -> None:
     assert fix(f"A ~ {'x' * 201} ~ c") == f"A: {'x' * 201}: c"
 
 
+def test_a_joining_word_takes_a_comma() -> None:
+    assert fix("error recovery ~ which discards it.") == "error recovery, which discards it."
+    assert fix("and more ~ plus buttons") == "and more, plus buttons"
+    assert fix("Une chose ~ et une autre.", "fr") == "Une chose, et une autre."
+    assert fix("Eine Sache ~ und mehr.", "de") == "Eine Sache, und mehr."
+    assert fix("Una cosa ~ y otra.", "es") == "Una cosa, y otra."
+    assert fix("It ends ~ 42 more.") == "It ends: 42 more."
+
+
+def test_an_aside_runs_across_a_wrapped_line() -> None:
+    text = "All six demos ~ the modal, the drawer, and all four\n  cards ~ did nothing."
+    assert fix(text) == "All six demos (the modal, the drawer, and all four\n  cards) did nothing."
+
+
+@pytest.mark.parametrize(
+    ("gap", "second"),
+    [
+        ("\n\n", ":"),
+        ("\n- item ", ":"),
+        ("\n# Heading ", ":"),
+        ("\n| cell ", ":"),
+        ("\nkey: value ", ","),  # an unquoted YAML value takes a comma
+        ('\n"quoted" ', ":"),
+        ("\n1. item ", ":"),
+    ],
+)
+def test_an_aside_stops_at_a_break(gap: str, second: str) -> None:
+    assert fix(f"a ~ b{gap}c ~ d") == f"a: b{gap}c{second} d"
+
+
+def test_in_code_only_a_comment_continues_an_aside() -> None:
+    assert fix("# one ~ here\n# goes on ~ then.", code=True) == "# one, here\n# goes on, then."
+    assert fix("# a ~ b\nx = 1  # c ~ d", code=True) == "# a: b\nx = 1  # c: d"
+    assert fix("// a ~ b\n//\n// c ~ d", code=True) == "// a: b\n//\n// c: d"
+
+
 def test_a_data_key_is_not_the_sentence_colon() -> None:
     assert fix('title: "A ~ B"') == 'title: "A: B"'
     assert fix('"a": "x ~ y", "b": "p ~ q"') == '"a": "x: y", "b": "p: q"'
@@ -69,6 +105,7 @@ def test_a_data_key_is_not_the_sentence_colon() -> None:
 
 def test_an_unquoted_yaml_value_gets_a_comma() -> None:
     assert fix("banner_alt: city ~ dusk") == "banner_alt: city, dusk"
+    assert fix("title: x ~ y\ndesc: p ~ q") == "title: x, y\ndesc: p, q"
 
 
 def test_french_spaces_its_colon() -> None:
@@ -105,7 +142,7 @@ def test_chinese_and_japanese_use_full_width_marks() -> None:
         ('title: "Thing ~"', 'title: "Thing"'),
         ("foo ~</p>", "foo</p>"),
         ("<cite>~ from the brief</cite>", "<cite>from the brief</cite>"),
-        ('the word "x" ~ then', 'the word "x": then'),
+        ('the word "x" ~ then', 'the word "x", then'),
         ("no <link> ~ kept", "no <link>: kept"),
         ("(~ aside)", "(aside)"),
         ("first, ~ then", "first, then"),
@@ -123,7 +160,8 @@ def test_dashes_whose_neighbours_decide(text: str, want: str) -> None:
         ("- ~ item", "- item"),
         ("## ~ Heading", "## Heading"),
         ("Lead.\n\n~ Author", "Lead.\n\nAuthor"),
-        ("a bank\n  ~ without loss", "a bank:\n  without loss"),
+        ("a bank\n  ~ without loss", "a bank,\n  without loss"),
+        ("a bank\n  ~ in full", "a bank:\n  in full"),
         ("x ~\n// next", "x:\n// next"),
         (
             "        // filter attributes\n        // ~ a crafted value",

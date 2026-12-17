@@ -49,16 +49,115 @@ _PUNCT = ",.;:!?\u3001\u3002\uff0c"
 _OPENERS = "([\"'\u201c\u00ab"
 _MARKERS_RE = re.compile(r"(?:^|\n)[ \t]*(?:(?:[>#*+-]+|\d+\.)[ \t]*)*$")
 _ARABIC_COMMA = {"ar", "fa", "ur"}
+# A line that starts something new: a blank line, a list, quote, heading or
+# table row, a data key or a quoted string.
+_BREAK_RE = re.compile(r"[ \t]*(?:$|[-*+>#|\"']|\d+\.|[\w.-]+[ \t]*:(?:\s|$))")
+_COMMENT_RE = re.compile(r"[ \t]*(?://|#|\*(?!/)|--)[ \t]*\w")
 _STRING_EDGE_RE = re.compile(r'"\s*[,:]\s*"')
 _KEY_RE = re.compile(
     r"""^[ \t]*(?:-[ \t]+)?["']?[a-z_][\w.-]*["']?[ \t]*:[ \t]|"[\w.-]+"[ \t]*:[ \t]*""", re.M
 )
-_PLAIN_YAML_RE = re.compile(r"^[ \t]*(?:-[ \t]+)?[a-z_][\w.-]*:[ \t]+[^\s\"'|>\[{]")
+_PLAIN_YAML_RE = re.compile(r"[ \t]*(?:-[ \t]+)?[a-z_][\w.-]*:[ \t]+[^\s\"'|>\[{]")
 _CODE_SUFFIXES = {".py", ".js", ".mjs", ".cjs", ".ts", ".sh", ".rs", ".css", ".styl"}
 _YAML_SUFFIXES = {".yml", ".yaml"}
 _LANG_RE = re.compile(r"(?:^|/)(?:_posts|i18n)/([a-z]{2}(?:-[a-z]+)?)/")
 _LINE_MARKS = {",", ":", "\u060c", ")", "\u00b7", "\uff1a", "\uff09", "\uff0c"}
 _CJK_LANGS = {"ja", "zh-hans", "zh-hant"}
+_WORD_RE = re.compile(r"[^\W\d_]+")
+# Words that join a clause on, after which a dash reads as a comma.
+_LINKS = {
+    "": {
+        "which",
+        "who",
+        "whose",
+        "where",
+        "when",
+        "while",
+        "and",
+        "but",
+        "or",
+        "nor",
+        "so",
+        "yet",
+        "not",
+        "with",
+        "without",
+        "including",
+        "plus",
+        "then",
+        "though",
+        "although",
+        "because",
+        "unless",
+        "until",
+        "as",
+        "if",
+    },
+    "fr": {
+        "qui",
+        "que",
+        "dont",
+        "o\u00f9",
+        "et",
+        "mais",
+        "ou",
+        "donc",
+        "car",
+        "ni",
+        "sans",
+        "avec",
+        "notamment",
+        "puis",
+        "pas",
+        "si",
+        "comme",
+        "lorsque",
+        "quand",
+        "tandis",
+    },
+    "de": {
+        "und",
+        "aber",
+        "oder",
+        "denn",
+        "doch",
+        "sondern",
+        "die",
+        "der",
+        "das",
+        "welche",
+        "welcher",
+        "ohne",
+        "mit",
+        "nicht",
+        "wenn",
+        "weil",
+        "als",
+        "sowie",
+    },
+    "es": {
+        "y",
+        "e",
+        "pero",
+        "o",
+        "u",
+        "que",
+        "cual",
+        "donde",
+        "cuando",
+        "sin",
+        "con",
+        "no",
+        "ni",
+        "si",
+        "como",
+        "aunque",
+        "porque",
+        "mientras",
+        "incluido",
+        "incluida",
+    },
+}
 
 
 @dataclass
@@ -97,12 +196,12 @@ def _neighbours(text: str, m: re.Match[str]) -> tuple[str, str]:
     return before[-1:] if before else "", after[:1]
 
 
-def _pairs(text: str, matches: list[re.Match[str]]) -> list[Role]:
+def _pairs(doc: Doc, matches: list[re.Match[str]]) -> list[Role]:
     roles = [Role("single") for _ in matches]
     i = 0
     while i + 1 < len(matches):
-        between = text[matches[i].end() : matches[i + 1].start()]
-        if _is_aside(between):
+        between = doc.text[matches[i].end() : matches[i + 1].start()]
+        if _is_aside(between, doc.code):
             paren = "," in between or "\uff0c" in between
             roles[i], roles[i + 1] = Role("open", paren), Role("close", paren)
             i += 2
@@ -111,11 +210,17 @@ def _pairs(text: str, matches: list[re.Match[str]]) -> list[Role]:
     return roles
 
 
-def _is_aside(between: str) -> bool:
+def _is_aside(between: str, code: bool = False) -> bool:
+    """True when the text between two dashes can be one aside: short, in
+    one sentence, and across no break. A wrapped line continues the
+    sentence; in code only a comment's next line does."""
     if not between.strip() or len(between) > 200:
         return False
-    if any(c in between for c in _TERMINATORS + "|"):
+    if any(c in between for c in _TERMINATORS.replace("\n", "") + "|"):
         return False
+    for line in between.split("\n")[1:]:
+        if not _COMMENT_RE.match(line) if code else _BREAK_RE.match(line):
+            return False
     return not _STRING_EDGE_RE.search(between)
 
 
@@ -166,9 +271,18 @@ def _cjk(role: Role) -> str:
     return {"open": "\uff08", "close": "\uff09"}.get(role.kind, "\uff1a")
 
 
+def _links(doc: Doc, m: re.Match[str]) -> bool:
+    """True when the next word joins on (``which``, ``and``, ``plus``):
+    a colon there would read wrong, a comma reads right."""
+    word = _WORD_RE.match(doc.text, m.end())
+    return bool(word) and word.group(0).lower() in _LINKS.get(doc.lang, set())
+
+
 def _single(doc: Doc, m: re.Match[str], space: str) -> str:
     text = doc.text
-    if not doc.colons or _sentence_has_colon(text, m.start()) or _plain_yaml(text, m.start()):
+    if not doc.colons or _links(doc, m) or _plain_yaml(text, m.start()):
+        return _comma(doc.lang) + space
+    if _sentence_has_colon(text, m.start()):
         return _comma(doc.lang) + space
     return (" :" if doc.lang == "fr" else ":") + space
 
@@ -245,7 +359,7 @@ def rewrite(doc: Doc) -> str:
     """``doc.text`` with every em dash replaced (see the module docstring)."""
     text = doc.text
     matches = [m for m in DASH_RE.finditer(text) if not (doc.code and code_literal(text, m))]
-    roles = _pairs(text, matches)
+    roles = _pairs(doc, matches)
     out, pos = [], 0
     for m, role in zip(matches, roles, strict=True):
         out.append(text[pos : m.start()])
