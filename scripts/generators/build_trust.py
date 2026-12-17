@@ -49,9 +49,8 @@ BASE_URL = "https://sebastienrousseau.com"
 URL = f"{BASE_URL}/trust/"
 
 DESC = (
-    "Provenance, licensing, and governance for Sebastien Rousseau's open-source "
-    "payments and post-quantum libraries: SBOM, SLSA attestation, Sigstore signing, "
-    "OpenSSF Scorecard, and Apache-2.0 / MIT licensing."
+    "Provenance, licensing and governance for Sebastien Rousseau's open-source "
+    "payments and post-quantum libraries: SBOM, SLSA, Sigstore and OpenSSF Scorecard."
 )
 
 # Flagship libraries positioned for regulated use — license is a fact

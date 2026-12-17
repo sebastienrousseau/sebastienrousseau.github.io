@@ -145,16 +145,15 @@ def write_archives(kit: Kit, posts: list[Post]) -> int:
     for key, pub in _medium.publications().items():
         shown = [by_slug[s] for s in _medium.slugs_by_publication()[key] if s in by_slug]
         desc = (
-            f"{pub['name']}, Sebastien Rousseau's Medium publication: {pub['summary']} "
-            f"The {len(shown)} articles it carries, each first published here."
+            f"{pub['summary']} The {len(shown)} {pub['name']} articles on Medium, "
+            "first published here."
         )
         _write(kit, pub["name"], desc, f"{pub['slug']}/", publication_body(kit, pub, shown, posts))
         written += 1
     shown = hub_posts(posts)
     desc = (
-        "Sebastien Rousseau's three Medium publications, Banking On AI, Banking On "
-        f"Quantum and Banking On Cloud Native: the {len(shown)} articles they carry, "
-        "each first published here."
+        "Sebastien Rousseau's Medium publications, Banking On AI, Banking On "
+        f"Quantum and Banking On Cloud Native: {len(shown)} articles, first published here."
     )
     _write(kit, HUB_NAME, desc, "", hub_body(kit, shown, posts))
     return written + 1

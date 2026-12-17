@@ -268,9 +268,9 @@ def _aud(html: str, section_id: str) -> str:
 C: dict = {
     "meta_title": "ISO 20022 MCP Suite: payment messages for AI agents",
     "meta_description": (
-        "The open ISO 20022 layer for AI agents. Nine vendor-neutral MCP "
-        "servers to generate and validate payment messages and reconcile "
-        "statements. Apache-2.0, on PyPI and the MCP registry."
+        "The open ISO 20022 layer for AI agents: nine MCP servers that "
+        "generate and validate payment messages and reconcile statements. "
+        "Apache-2.0, on PyPI."
     ),
     "hero": {
         "eyebrow": "OPEN SOURCE · APACHE-2.0 · ON PYPI + THE MCP REGISTRY",

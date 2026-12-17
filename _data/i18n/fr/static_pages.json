@@ -2,13 +2,13 @@
   "suite": {
     "title": "Suite logicielle d'IA d'entreprise pour la banque et les paiements",
     "subtitle": "La suite logicielle d'IA d'entreprise pour la banque et les paiements de Sebastien Rousseau.",
-    "description": "La suite logicielle d'IA d'entreprise pour la banque et les paiements de Sebastien Rousseau. Découvrez la suite ISO 20022 MCP : des outils validés qui permettent aux agents IA de créer, vérifier et expliquer des messages de paiement sur votre propre infrastructure.",
+    "description": "Suite logicielle d'IA pour la banque et les paiements : la suite ISO 20022 MCP aide les agents IA à créer, vérifier et expliquer des messages de paiement.",
     "keywords": "logiciel bancaire IA, suite logicielle de paiement, ISO 20022 MCP, serveur MCP, agents IA bancaires"
   },
   "research": {
     "title": "Recherche ISO 20022, livres blancs et analyses techniques",
     "subtitle": "Recherche ISO 20022, livres blancs industriels et analyses techniques sur l'IA bancaire, l'infrastructure de paiement et la cryptographie post-quantique, par Sebastien Rousseau.",
-    "description": "Recherche ISO 20022, livres blancs industriels et analyses techniques sur l'IA bancaire, l'infrastructure de paiement et la cryptographie post-quantique, par Sebastien Rousseau.",
+    "description": "Recherche ISO 20022, livres blancs et analyses techniques sur l'IA bancaire, l'infrastructure de paiement et la cryptographie post-quantique.",
     "keywords": "recherche ISO 20022, livres blancs, analyses techniques, recherche IA bancaire, cryptographie post-quantique"
   },
   "library": {
@@ -83,7 +83,7 @@
   "playlists": {
     "title": "39 playlists pour se concentrer : soul, jazz, hip-hop, house",
     "subtitle": "Neo soul, jazz funk, boom bap, French touch, deep house et rythmes ouest-africains — plus de 1 700 titres répartis sur 39 playlists, gratuits sur Spotify et Apple Music.",
-    "description": "39 playlists musicales composées avec soin pour la concentration et le travail en profondeur : neo soul, nu jazz, boom bap, French touch, deep house, lo-fi et afrobeat. Plus de 1 700 titres, gratuits sur Spotify et Apple Music.",
+    "description": "39 playlists composées avec soin pour se concentrer : neo soul, nu jazz, boom bap, French touch, deep house et afrobeat. Plus de 1 700 titres, gratuits.",
     "keywords": "playlists concentration, musique deep work, playlists de travail, playlists pour réviser, playlist neo soul, playlist nu jazz, playlist jazz funk, playlist boom bap, playlist jazz rap, playlist French touch, playlist deep house, lo-fi pour réviser, playlist afrobeat, playlist disco house, playlist downtempo, playlist trip-hop, playlists Spotify, playlists Apple Music, playlists sélectionnées, musique pour coder"
   },
   "404": {
@@ -186,7 +186,7 @@
   "resources-quantum-safe-readiness-checklist": {
     "title": "Préparation quantique des acteurs du paiement : liste de contrôle PDF",
     "subtitle": "20 étapes de la prise de conscience à l'action, d'après le livre blanc de l'EPAA de novembre 2026 sur la préparation quantique.",
-    "description": "PDF gratuit : 20 étapes de première évaluation de la préparation quantique, d'après le livre blanc de l'EPAA de novembre 2026. Nommez un responsable, tracez un flux.",
+    "description": "PDF gratuit : 20 étapes pour évaluer la préparation quantique, d'après le livre blanc de l'EPAA de novembre 2026. Nommez un responsable, tracez un flux.",
     "keywords": "paiements résistants au quantique, cryptographie post-quantique, inventaire cryptographique, EPAA, HKMA, MAS, liste de contrôle de préparation, paiements"
   },
   "insights": {

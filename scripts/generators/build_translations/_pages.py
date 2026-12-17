@@ -144,8 +144,8 @@ def render_home() -> str | None:  # noqa: C901 — orchestrates the FR home fork
         ),
         "fr": (
             "L'avenir de la banque par l'IA appliquée, les paiements et la sécurité "
-            "résistante au quantique. Recherche, bibliothèques open source et "
-            "conseil produit pour les services financiers."
+            "résistante au quantique. Recherche, bibliothèques libres et conseil "
+            "produit."
         ),
         "ha": (
             "Makomar harkokin banki ta hanyar AI mai amfani, hanyoyin biyan kuɗi "
