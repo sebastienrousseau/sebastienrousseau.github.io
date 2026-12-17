@@ -198,14 +198,16 @@ def test_inject_anchor_empty_slug_gets_section_fallback():
 
 
 def test_render_tag_badges_empty_returns_empty_string():
-    from postbuild_lib.article_furniture import LABELS_EN, _render_tag_badges
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_tag_badges
 
     assert _render_tag_badges([], LABELS_EN) == ""
 
 
 def test_render_tag_badges_en_links_to_per_tag_landings(monkeypatch):
     from postbuild_lib import article_furniture as af
-    from postbuild_lib.article_furniture import LABELS_EN, _render_tag_badges
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_tag_badges
 
     # WS3: tag chips now point at the new per-tag landing pages
     # (/tags/<slug>/) instead of the legacy /tags/index.html#h3-…
@@ -248,7 +250,8 @@ def test_render_tag_badges_omits_chip_when_no_landing(monkeypatch):
     <span> pills masquerade as interactive controls, so unlanded tokens
     are omitted altogether."""
     from postbuild_lib import article_furniture as af
-    from postbuild_lib.article_furniture import LABELS_EN, _render_tag_badges
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_tag_badges
 
     monkeypatch.setattr(af, "_has_landing", lambda slug, lang="en": False)
     out = _render_tag_badges(["KyberLib"], LABELS_EN, lang="en")
@@ -383,7 +386,8 @@ def test_has_landing_rejects_empty_slug(tmp_path, monkeypatch):
 
 
 def test_render_meta_bar_includes_author_and_dates():
-    from postbuild_lib.article_furniture import LABELS_EN, _render_meta_bar
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_meta_bar
 
     out = _render_meta_bar(
         date_pub="2026-05-12T08:00:00+01:00",
@@ -401,7 +405,8 @@ def test_render_meta_bar_includes_author_and_dates():
 def test_render_meta_bar_read_time_carries_no_aria_label():
     """aria-label is prohibited on a generic <span> (axe aria-prohibited-attr);
     the visible "N min read" already names it, so it must not be labelled."""
-    from postbuild_lib.article_furniture import LABELS_EN, _render_meta_bar
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_meta_bar
 
     out = _render_meta_bar(
         date_pub="2026-05-12T08:00:00+01:00",
@@ -415,7 +420,8 @@ def test_render_meta_bar_read_time_carries_no_aria_label():
 
 def test_render_meta_bar_suppresses_updated_when_same_day():
     """If date_mod is the same day as date_pub, the 'Updated' stamp is suppressed."""
-    from postbuild_lib.article_furniture import LABELS_EN, _render_meta_bar
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_meta_bar
 
     out = _render_meta_bar(
         date_pub="2026-05-12T08:00:00+01:00",
@@ -514,14 +520,16 @@ def test_inject_sigstore_idempotent():
 
 
 def test_labels_for_lang_returns_english_for_en():
-    from postbuild_lib.article_furniture import LABELS_EN, _labels_for_lang
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _labels_for_lang
 
     assert _labels_for_lang("en") == LABELS_EN
 
 
 def test_labels_for_lang_handles_unknown_lang_gracefully():
     """An unknown lang falls back to LABELS_EN (no exception)."""
-    from postbuild_lib.article_furniture import LABELS_EN, _labels_for_lang
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _labels_for_lang
 
     out = _labels_for_lang("zz")
     # Output is a *copy* with EN as base; if the lang has no labels file,
@@ -1311,7 +1319,8 @@ def test_detect_page_lang_uses_html_attr():
 
 def test_render_tag_badges_empty_returns_empty():
     """Already covered: pin the empty-input path explicitly."""
-    from postbuild_lib.article_furniture import LABELS_EN, _render_tag_badges
+    from postbuild_lib._i18n import LABELS_EN
+    from postbuild_lib.article_furniture import _render_tag_badges
 
     assert _render_tag_badges([], LABELS_EN) == ""
 

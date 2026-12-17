@@ -320,7 +320,7 @@ def test_resolve_en_slug_returns_none_for_unknown_slug():
 
 
 def test_all_active_non_en_langs_are_the_four_kept_locales():
-    from postbuild_lib.article_furniture import _all_active_non_en_langs
+    from postbuild_lib._i18n import _all_active_non_en_langs
 
     # ADR-0015, amendment of 17 December 2026: Arabic and 29 others retired.
     assert sorted(_all_active_non_en_langs()) == ["de", "es", "fr", "ja"]
@@ -507,7 +507,7 @@ def test_translated_slugs_legacy_returns_two_empty_sets_without_fr_dir(tmp_path,
 
 def test_slug_maps_for_known_lang_returns_four_maps():
     """``_slug_maps_for`` returns the four lookup tables for a registered lang."""
-    from postbuild_lib.article_furniture import _slug_maps_for
+    from postbuild_lib._i18n import _slug_maps_for
 
     out = _slug_maps_for("fr")
     assert set(out) == {
@@ -1463,7 +1463,7 @@ def test_splice_fr_urls_no_op_when_all_candidates_already_present(tmp_path, monk
     )
     locs.extend(f"<url><loc>https://sebastienrousseau.com/topics/{t}/</loc></url>" for t in topics)
     # Pre-fill the non-EN-lang URLs too so all candidates are present.
-    from postbuild_lib.article_furniture import _all_active_non_en_langs
+    from postbuild_lib._i18n import _all_active_non_en_langs
     from postbuild_lib.feeds import _lang_sitemap_urls, _splice_fr_urls
 
     # Build all candidate URLs explicitly + pre-populate the sitemap.

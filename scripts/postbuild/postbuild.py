@@ -168,18 +168,16 @@ _ASSET_STATS = setup_asset_state(PUBLIC)
 
 # SEO + Schema.org injection: moved to postbuild_lib.seo
 # Article UI furniture: moved to postbuild_lib.article_furniture
+from postbuild_lib._i18n import _all_active_non_en_langs, _labels, _slug_maps_for
 from postbuild_lib.analytics import beacon_token, inject_analytics_beacon
 from postbuild_lib.article_furniture import (
     AUTHOR_AVATAR,
     AUTHOR_NAME,
     AUTHOR_URL,
-    _all_active_non_en_langs,
     _detect_page_lang,
     _is_french,
-    _labels,
     _labels_for_lang,
     _slug_maps,
-    _slug_maps_for,
     inject_article_cta,
     inject_article_furniture,
     inject_deck,
