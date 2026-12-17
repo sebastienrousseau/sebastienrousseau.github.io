@@ -1136,7 +1136,13 @@ window.__srEmitTrack = emitTrack;
     for (var si = 1; si < sections.length; si++) {
         if (sections[si].parentNode !== container) return;
     }
-    var tailAnchor = sections[sections.length - 1].nextSibling;
+    // Preserve the positions of non-audience content (such as media bands)
+    // while changing only which audience section occupies each slot.
+    var slots = sections.map(function (sec) {
+        var marker = document.createComment("audience slot");
+        container.insertBefore(marker, sec);
+        return marker;
+    });
     var cards = Array.prototype.slice.call(
         home.querySelectorAll(".offer-card[data-audience-card]")
     );
@@ -1162,8 +1168,8 @@ window.__srEmitTrack = emitTrack;
                 rest.push(sec);
             }
         });
-        lead.concat(rest).concat(tail).forEach(function (sec) {
-            container.insertBefore(sec, tailAnchor);
+        lead.concat(rest).concat(tail).forEach(function (sec, index) {
+            container.insertBefore(sec, slots[index].nextSibling);
         });
     }
 
@@ -1498,3 +1504,195 @@ document.addEventListener("click", function (event) {
   btn.replaceWith(frame);
   frame.focus();
 });
+
+/* Card shelves (the latest stories on the profile page, the product shelves
+   on /projects/) stay native scrollable lists without JavaScript; this adds
+   previous/next buttons that step one card at a time. */
+(function () {
+    var language = (document.documentElement.lang || 'en').toLowerCase();
+    var french = language === 'fr' || language.indexOf('fr-') === 0;
+    var labels = french ? ['Élément précédent', 'Élément suivant'] : ['Previous item', 'Next item'];
+    function button(controls, track, index) {
+        var el = document.createElement('button');
+        el.type = 'button';
+        el.setAttribute('aria-label', labels[index]);
+        el.setAttribute('aria-controls', track.id);
+        var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('aria-hidden', 'true');
+        var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', index ? 'M9 5l7 7-7 7' : 'M15 5l-7 7 7 7');
+        svg.appendChild(path);
+        el.appendChild(svg);
+        controls.appendChild(el);
+        return el;
+    }
+    function position(track, cards) {
+        var box = track.getBoundingClientRect();
+        var style = getComputedStyle(track);
+        var rtl = style.direction === 'rtl';
+        var edge = rtl ? box.right - parseFloat(style.paddingRight) : box.left + parseFloat(style.paddingLeft);
+        var nearest = 0, distance = Infinity;
+        cards.forEach(function (card, index) {
+            var rect = card.getBoundingClientRect();
+            var delta = Math.abs((rtl ? rect.right : rect.left) - edge);
+            if (delta < distance) { distance = delta; nearest = index; }
+        });
+        return { index: nearest, edge: edge, rtl: rtl };
+    }
+    function carousel(track, id) {
+        var cards = Array.prototype.slice.call(track.children).filter(function (el) { return el.tagName === 'ARTICLE'; });
+        if (cards.length < 2) return;
+        var controls = document.createElement('div');
+        controls.className = 'profile-carousel-controls';
+        if (!french && language.indexOf('en') !== 0) controls.lang = 'en';
+        track.id = track.id || id;
+        track.setAttribute('tabindex', '0');
+        track.setAttribute('role', 'region');
+        var previous = button(controls, track, 0), next = button(controls, track, 1);
+        track.insertAdjacentElement('afterend', controls);
+        track.classList.add('profile-carousel-ready');
+        function update() {
+            var box = track.getBoundingClientRect();
+            var index = position(track, cards).index;
+            var last = cards[cards.length - 1].getBoundingClientRect();
+            var end = position(track, cards).rtl ? last.left >= box.left - 1 : last.right <= box.right + 1;
+            previous.setAttribute('aria-disabled', String(index === 0 && track.scrollLeft === 0));
+            next.setAttribute('aria-disabled', String(index === cards.length - 1 || end));
+            controls.hidden = index === 0 && track.scrollLeft === 0 && end;
+        }
+        function move(step) {
+            var state = position(track, cards);
+            var target = cards[Math.max(0, Math.min(cards.length - 1, state.index + step))].getBoundingClientRect();
+            var left = (state.rtl ? target.right : target.left) - state.edge;
+            var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            track.scrollBy({ left: left, behavior: reduced ? 'auto' : 'smooth' });
+        }
+        previous.addEventListener('click', function () { move(-1); });
+        next.addEventListener('click', function () { move(1); });
+        track.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update, { passive: true });
+        update();
+    }
+    var latest = document.querySelector('.profile-home-story section[aria-labelledby="latest"] .feat-latest-grid');
+    if (latest) {
+        if (document.getElementById('latest')) latest.setAttribute('aria-labelledby', 'latest');
+        carousel(latest, 'profile-latest-track');
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('.store .store-track'), function (track, index) {
+        carousel(track, 'store-track-' + (index + 1));
+    });
+})();
+
+// Enhance the research feature only when motion and bandwidth are appropriate.
+(function () {
+    function init() {
+        var frame = document.querySelector('[data-feature-video]');
+        if (!frame) return;
+        var button = frame.querySelector('.feature-video-control');
+        var wide = window.matchMedia('(min-width: 48em)');
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+        var video, visible = false, pausedByUser = false;
+        function eligible() {
+            return wide.matches && !reduced.matches && !(navigator.connection && navigator.connection.saveData);
+        }
+        function update() {
+            if (!eligible() || !visible || pausedByUser) {
+                if (video) {
+                    video.pause();
+                    if (!eligible()) video.classList.remove('is-playing');
+                }
+                if (button) button.hidden = !eligible() || !video;
+                return;
+            }
+            if (!video) {
+                video = document.createElement('video');
+                video.className = 'feature-video';
+                video.muted = true;
+                video.loop = true;
+                video.playsInline = true;
+                video.preload = 'none';
+                video.setAttribute('aria-hidden', 'true');
+                video.src = frame.dataset.featureVideo;
+                video.addEventListener('playing', function () {
+                    video.classList.add('is-playing');
+                    button.hidden = false;
+                    button.textContent = button.dataset.labelPause || 'Pause video';
+                });
+                video.addEventListener('error', function () {
+                    video.classList.remove('is-playing');
+                    button.hidden = true;
+                });
+                frame.insertBefore(video, frame.querySelector('.feat-card-overlay'));
+            }
+            var playing = video.play();
+            if (playing && playing.catch) playing.catch(function () { button.hidden = true; });
+        }
+        button.addEventListener('click', function () {
+            pausedByUser = !pausedByUser;
+            if (pausedByUser) {
+                video.pause();
+                button.textContent = button.dataset.labelPlay || 'Play video';
+            } else update();
+        });
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(function (entries) {
+                visible = entries[0].isIntersecting;
+                update();
+            }, { threshold: 0.05 }).observe(frame);
+        } else {
+            visible = true;
+            update();
+        }
+        [wide, reduced].forEach(function (query) {
+            if (query.addEventListener) query.addEventListener('change', update);
+            else if (query.addListener) query.addListener(update);
+        });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+})();
+(function () {
+  function init() {
+    var frame = document.querySelector('[data-feature-video]');
+    var reading = document.querySelector('.read-as');
+    if (!frame || !reading) return;
+    var content = frame.querySelector('.feat-card-overlay-content');
+    var section = frame.closest('section');
+    var desktop = matchMedia('(min-width: 60em)');
+    var pending = 0;
+    function measure() {
+      pending = 0;
+      if (!desktop.matches || reading.nextElementSibling !== section) {
+        frame.style.removeProperty('--feature-view-height');
+        return;
+      }
+      var top = 0;
+      for (var el = frame; el; el = el.offsetParent) top += el.offsetTop;
+      var rootSize = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+      var minimum = Math.max(15 * rootSize, Math.ceil(content.getBoundingClientRect().height));
+      var available = innerHeight - top;
+      var height = Math.max(minimum, Math.min(innerWidth * 9 / 16, available));
+      frame.style.setProperty('--feature-view-height', Math.floor(height) + 'px');
+    }
+    function schedule() {
+      if (!pending) pending = requestAnimationFrame(measure);
+    }
+    if ('ResizeObserver' in window) {
+      var observer = new ResizeObserver(schedule);
+      ['.home-intro', '.profile-home-sidebar', '.read-as']
+        .forEach(function (selector) {
+          var element = document.querySelector(selector);
+          if (element) observer.observe(element);
+        });
+    }
+    if ('MutationObserver' in window && reading.parentElement) {
+      new MutationObserver(schedule).observe(reading.parentElement, { childList: true });
+    }
+    addEventListener('resize', schedule, { passive: true });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
+    schedule();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

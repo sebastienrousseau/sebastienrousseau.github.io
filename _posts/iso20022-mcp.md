@@ -13,7 +13,7 @@ charset: "UTF-8"
 cname: "sebastienrousseau.com"
 copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
 date: "Jul 14, 2026"
-description: "The open ISO 20022 layer for AI agents. Nine vendor-neutral MCP servers to generate, validate, reconcile and settle bank payments from natural language. Apache-2.0, on PyPI and the MCP registry."
+description: "The open ISO 20022 layer for AI agents. Nine MCP servers generate and validate payment messages and reconcile statements. Apache-2.0, on PyPI and the MCP registry."
 format-detection: "telephone=no"
 hreflang: "en"
 icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
@@ -39,10 +39,10 @@ referrer: "no-referrer"
 revisit-after: "7 days"
 robots: "index, follow"
 short_name: "sebastienrousseau"
-subtitle: "Nine vendor-neutral MCP servers to generate, validate, reconcile and settle ISO 20022 payments from natural language. Runs anywhere, owned by no bank, installed in one line."
+subtitle: "Nine vendor-neutral MCP servers to generate and validate ISO 20022 messages and reconcile statements. Your payment system handles authorisation and sending."
 tags: "ISO 20022, Model Context Protocol, MCP, AI Agents, payments, pain.001, pacs.008, camt.053, acmt.001, Reconciliation, Exceptions and Investigations, AP2, x402, agentic payments, Fintech, open source"
 theme-color: "0, 67, 165"
-title: "ISO 20022 MCP Suite: let AI agents make bank payments"
+title: "ISO 20022 MCP Suite: payment messages for AI agents"
 url: "https://sebastienrousseau.com/iso20022-mcp"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 
@@ -55,7 +55,7 @@ item_description: "The open ISO 20022 layer for AI agents: nine MCP servers span
 item_guid: "https://sebastienrousseau.com/iso20022-mcp/rss.xml"
 item_link: "https://sebastienrousseau.com/iso20022-mcp/rss.xml"
 item_pub_date: "Tue, 14 Jul 2026 06:06:06 +0000"
-item_title: "ISO 20022 MCP Suite: let AI agents make bank payments"
+item_title: "ISO 20022 MCP Suite: payment messages for AI agents"
 last_build_date: "Tue, 14 Jul 2026 06:06:06 +0000"
 managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
 pub_date: "Tue, 14 Jul 2026 06:06:06 +0000"
@@ -80,11 +80,11 @@ msapplication-navbutton-color: "0, 67, 165"
 
 twitter_card: "summary_large_image"
 twitter_creator: "@wwdseb"
-twitter_description: "The open ISO 20022 layer for AI agents: nine MCP servers to generate, validate, reconcile and settle payments from natural language. Apache-2.0, on PyPI + the MCP registry."
+twitter_description: "The open ISO 20022 layer for AI agents: nine MCP servers to generate and validate payment messages and reconcile statements. Apache-2.0, on PyPI + the MCP registry."
 twitter_image: "https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-1920.webp"
 twitter_image_alt: "ISO 20022 MCP Suite"
 twitter_site: "@wwdseb"
-twitter_title: "ISO 20022 MCP Suite: let AI agents make bank payments"
+twitter_title: "ISO 20022 MCP Suite: payment messages for AI agents"
 twitter_url: "https://sebastienrousseau.com/iso20022-mcp"
 
 # Humans.txt - The Humans.txt front matter (YAML).
@@ -99,9 +99,9 @@ site_software: "Static Site Generator, Rust"
 
 ---
 
-## Let your AI agent make real bank payments.
+## Bring AI agents to ISO 20022 payments.
 
-Nine open MCP servers that turn plain language into validated ISO 20022 bank messages: initiate, settle, reconcile and resolve. Vendor-neutral, runs anywhere, installed in one line. Apache-2.0, live on PyPI and the official MCP registry, at 100% branch-test coverage.
+Nine open MCP servers help AI agents generate and validate ISO 20022 payment messages and reconcile statements. Your payment system remains responsible for authorisation and sending. Apache-2.0, live on PyPI and the MCP registry.
 
 ## What you can do
 

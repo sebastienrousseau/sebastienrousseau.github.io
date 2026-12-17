@@ -690,7 +690,8 @@ HERO_BANNER_INSERT_RE = re.compile(
 
 
 BODY_H1_RE = re.compile(
-    r'(<main\b[^>]*>\s*<div class="wrap[^"]*">[\s\S]*?' r"(?:</aside>\s*)*)<h1>([^<]+)</h1>\s*",
+    r'(<main\b[^>]*>\s*<div class="wrap[^"]*">[\s\S]*?'
+    r"(?:</aside>\s*)*)<h1\b[^>]*>[\s\S]*?</h1>\s*",
     re.IGNORECASE,
 )
 

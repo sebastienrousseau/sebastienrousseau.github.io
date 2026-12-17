@@ -41,10 +41,23 @@ def test_speculation_rules_hold_no_path_like_string():
     assert paths == []
 
 
+def _clauses(where: dict) -> list[dict]:
+    return where.get("and", [where])
+
+
 def test_speculation_rules_still_exclude_the_same_targets():
-    selector = _rules()["prerender"][0]["where"]["not"]["selector_matches"]
+    clauses = _clauses(_rules()["prerender"][0]["where"])
+    negated = [c["not"]["selector_matches"] for c in clauses if "not" in c]
+    assert len(negated) == 1, "prerender should carry exactly one exclusion clause"
+    selector = negated[0]
     for needle in ('"_csp/"', '".xml"', '".json"', '".txt"', '".pdf"', '"sw.js"', '"contact/"'):
         assert needle in selector, f"prerender no longer skips {needle}"
+
+
+def test_speculation_rules_prerender_only_same_origin_paths():
+    clauses = _clauses(_rules()["prerender"][0]["where"])
+    positive = [c["selector_matches"] for c in clauses if "selector_matches" in c]
+    assert positive == ['a[href^="/"]:not([href^="//"])']
 
 
 def test_speculation_rules_keep_moderate_eagerness():

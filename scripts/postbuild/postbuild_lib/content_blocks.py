@@ -443,7 +443,7 @@ def inject_mermaid(html: str) -> str:
 # ``href_matches`` URL patterns: Googlebot read patterns such as ``/*`` and
 # ``/contact/*`` in the inline JSON as links and reported each as a 404.
 # No string here starts with "/", so nothing in it looks like a URL.
-# Cross-site links are never prerendered, so no same-origin clause is needed.
+# Restrict candidates to root-relative links, excluding protocol-relative URLs.
 _PRERENDER_SKIP = ", ".join(
     (
         'a[href*=\\"_csp/\\"]',
@@ -458,7 +458,8 @@ _PRERENDER_SKIP = ", ".join(
 SPECULATION_RULES_BLOCK = (
     '<script type="speculationrules">'
     '{"prerender":[{'
-    f'"where":{{"not":{{"selector_matches":"{_PRERENDER_SKIP}"}}}},'
+    f'"where":{{"and":[{{"selector_matches":"a[href^=\\"/\\"]:not([href^=\\"//\\"])"}},'
+    f'{{"not":{{"selector_matches":"{_PRERENDER_SKIP}"}}}}]}},'
     '"eagerness":"moderate"'
     "}]}"
     "</script>"

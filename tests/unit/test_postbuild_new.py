@@ -899,3 +899,35 @@ def test_strip_skips_anchor_with_no_inner_text_match_form():
     html = '<a href="/x" title="alt"><img alt="alt"></a>'
     _out, n = pb.strip_redundant_link_titles(html)
     assert n == 0
+
+
+def test_preload_uses_same_responsive_candidates_as_image():
+    html = (
+        '<head><link rel="preload" as="image" href="/old.webp" '
+        'imagesrcset="/old.webp 192w" imagesizes="96px"></head>'
+        '<body><img src="/wide.webp" srcset="/small.webp 320w, /wide.webp 640w" '
+        'sizes="(max-width: 40em) 80px, 256px"></body>'
+    )
+    out, count = pb.inject_lcp_preload(html)
+    assert count == 1
+    assert 'imagesrcset="/small.webp 320w, /wide.webp 640w"' in out
+    assert 'imagesizes="(max-width: 40em) 80px, 256px"' in out
+    assert pb.inject_lcp_preload(out)[1] == 0
+
+
+def test_integrity_asset_url_changes_with_content_and_is_idempotent():
+    import base64
+    import hashlib
+
+    from postbuild_assets import _version_asset_url
+
+    def digest(content):
+        return "sha256-" + base64.b64encode(hashlib.sha256(content).digest()).decode()
+
+    tag = '<script src="/main.123.js?lang=en"></script>'
+    first = _version_asset_url(tag, digest(b"first"))
+    second = _version_asset_url(first, digest(b"second"))
+    assert first != second
+    assert "lang=en&amp;_asset=" in first
+    assert _version_asset_url(first, digest(b"first")) == first
+    assert second.count("_asset=") == 1

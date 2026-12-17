@@ -582,13 +582,25 @@ def setup_three_block() -> str:
         for i, a in enumerate(AREAS)
     ]
     return (
-        '<section class="setup-three" aria-labelledby="setup-three-heading">'
-        '<header class="setup-three-head">'
+        '<section class="setup-three store-shelf" aria-labelledby="setup-three-heading">'
+        '<header class="setup-three-head store-head">'
         '<p class="setup-three-kicker">BUILT FOR FINANCIAL SERVICES</p>'
         '<h2 id="setup-three-heading" class="setup-three-headline">Three areas of work. <span class="setup-three-headline-soft">Payments, security, and tooling.</span></h2>'
-        "</header>"
-        '<div class="areas-grid">' + "\n".join(cards) + "</div>"
-        "</section>"
+        "</header>\n"
+        + _track("areas-grid store-track store-track-feature", "setup-three-heading", cards)
+        + "</section>"
+    )
+
+
+def _track(classes: str, heading_id: str, cards: list[str]) -> str:
+    """A shelf of cards: a native horizontal scroller, keyboard-focusable and
+    named by its heading. main.js adds previous/next buttons; without
+    JavaScript it still scrolls by touch, trackpad and arrow keys. Multi-line
+    so SSG's custom-block parser passes the div through as raw HTML."""
+    return (
+        f'<div class="{classes}" role="region" tabindex="0" aria-labelledby="{heading_id}">\n\n'
+        + "\n\n".join(cards)
+        + "\n\n</div>\n"
     )
 
 
@@ -632,19 +644,26 @@ ANCHOR_MAP = {
 
 
 def section_block_anchored(cat: dict) -> str:
-    """Emit a centred section header (Apple Personal-Setup pattern) and a
-    uniform 3-up card grid for the catalogue."""
+    """One catalogue shelf: a left-aligned head (kicker, headline, lede) and
+    a scrolling track of product cards, in the pattern of a store page."""
     anchor = ANCHOR_MAP.get(cat["kicker"])
     id_attr = f' id="{anchor}"' if anchor else ""
+    heading_id = f"{anchor or 'cat'}-heading"
     head = (
-        f'<header class="cat-section-head"{id_attr}>'
+        f'<header class="cat-section-head store-head"{id_attr}>'
         f'<p class="cat-kicker">{cat["kicker"]}</p>'
-        f'<h2 class="cat-headline">{cat["title"]}</h2>'
+        f'<h2 id="{heading_id}" class="cat-headline">{cat["title"]}</h2>'
         + (f'<p class="cat-lede">{cat["lede"]}</p>' if cat.get("lede") else "")
         + "</header>"
     )
-    cards = "\n\n".join(card_block(i) for i in cat["items"])
-    return head + '\n\n<div class="newsroom-grid cat-grid">\n\n' + cards + "\n\n</div>"
+    cards = [card_block(i) for i in cat["items"]]
+    return (
+        f'<section class="store-shelf" aria-labelledby="{heading_id}">'
+        + head
+        + "\n\n"
+        + _track("newsroom-grid cat-grid store-track", heading_id, cards)
+        + "</section>"
+    )
 
 
 def main() -> None:
@@ -673,7 +692,9 @@ def main() -> None:
 
     body_parts = [
         # The hero (rotating animated title + CTAs) now lives in the project
-        # layout's ap-hero, so the body starts with the proof rail.
+        # layout's ap-hero, so the body starts with the proof rail. The
+        # "store" wrapper scopes the shelf design (design-system.css).
+        '<div class="store">',
         proof_rail_block(),
         setup_three_block(),
         '<section class="newsroom" id="catalog">',
@@ -682,6 +703,7 @@ def main() -> None:
     body_parts.append("</section>")
     body_parts.append(faq_block())
     body_parts.append(bottom_cta_block())
+    body_parts.append("</div>")
     body = "\n\n".join(body_parts) + "\n"
 
     src.write_text(head + "\n" + body)

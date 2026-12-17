@@ -83,6 +83,16 @@ _HEX_RE = re.compile(r"#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3,4})(?![0-
 # with a custom property name (``--foo: … #hex …;``) or is the
 # ``initial-value`` inside a CSS ``@property --foo { … }`` registration.
 _TOKEN_DECL_RE = re.compile(r"^\s*(?:--[\w-]+|initial-value)\s*:")
+_CSS_COMMENT_RE = re.compile(r"/\*.*?\*/", re.DOTALL)
+
+
+def _blank_comments(css: str) -> str:
+    """Replace each CSS comment with spaces of the same length.
+
+    A hex value quoted in a comment is not a style, and a ``;`` inside a
+    comment must not end the declaration scan in ``_is_token_definition``.
+    Offsets are kept, so match positions still index the original text."""
+    return _CSS_COMMENT_RE.sub(lambda m: " " * len(m.group(0)), css)
 
 
 def _is_token_definition(css: str, match_start: int) -> bool:
@@ -99,7 +109,7 @@ def collect_hex_literals(layout: Path) -> dict[str, int]:
     counts: dict[str, int] = {}
     text = layout.read_text(encoding="utf-8")
     for block in _STYLE_BLOCK_RE.finditer(text):
-        css = block.group(1)
+        css = _blank_comments(block.group(1))
         for m in _HEX_RE.finditer(css):
             if _is_token_definition(css, m.start()):
                 continue
@@ -129,6 +139,21 @@ _BASELINE_MARKER_END = "jscpd:ignore-end"
 
 def _load_baseline() -> dict[str, dict[str, int]]:
     return json.loads(BASELINE_PATH.read_text(encoding="utf-8"))["layouts"]
+
+
+def test_comments_do_not_hide_or_add_literals(tmp_path: Path) -> None:
+    layout = tmp_path / "page.html"
+    layout.write_text(
+        "<style>:root{\n"
+        "  /* 7.4:1 against #f3f7fb; check in context. */\n"
+        "  --paper-card:#f3f7fb;\n"
+        "  --ink:#111;        /* AAA; note */\n"
+        "  --bg:#0b1118;\n"
+        "}\n"
+        ".x{color:#abcdef}</style>",
+        encoding="utf-8",
+    )
+    assert collect_hex_literals(layout) == {"#abcdef": 1}
 
 
 def test_no_new_hex_literals_in_layout_styles() -> None:

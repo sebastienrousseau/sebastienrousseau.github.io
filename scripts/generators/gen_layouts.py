@@ -32,9 +32,9 @@ INDEX = _ds.strip((LAYOUTS / "index.html").read_text())
 
 
 _FOOTER_NEWSLETTER = """        <form class="ap-newsletter" action="/contact/" method="get" aria-label="Newsletter signup">
-          <label for="ap-newsletter-email" class="ap-newsletter-label">Monthly briefings on AI, ISO 20022, and quantum-safe payments, written for senior banking architects. No spam, unsubscribe in one click.</label>
+          <label for="ap-newsletter-email" class="ap-newsletter-label">Monthly insights on AI, ISO 20022 payments and quantum security. Unsubscribe anytime.</label>
           <div class="ap-newsletter-row">
-            <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />
+            <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
             <input type="hidden" name="subject" value="newsletter" />
             <input type="hidden" name="message" value="Please subscribe me to the Banking On Quantum newsletter." />
             <button type="submit">Subscribe</button>
@@ -70,16 +70,13 @@ SPEAKING_MCP_HUB_CSS = r"""      /* ============================================
          Standards identifiers (ISO 20022, FIPS 203, ...) set in mono.
          ============================================================ */
       .speaking-page{--spk-band:var(--paper-card);--spk-line:var(--rule);--spk-line-strong:var(--border);--spk-blue:var(--link-color);--spk-green:#005f33;--spk-serif:var(--type-display);--spk-sans:var(--type-body);--spk-mono:var(--type-mono);font-family:var(--spk-sans);color:var(--ink);line-height:1.65}
-      /* Dark surfaces need a light green: #005f33 is 2.31:1 on --card #161617. */
+      /* Dark surfaces need a lighter green for readable contrast. */
       [data-theme="dark"] .speaking-page{--spk-green:#6fd49a}
       @media (prefers-color-scheme: dark){html:not([data-theme="light"]) .speaking-page{--spk-green:#6fd49a}}
-      /* The warm dark band (--paper-card #1c1a17) lifts luminance above the
-         black --bg the global dark --ink-faint (#a0a0a8, 9.6:1 on #000) was
-         tuned for: on the band it is only 6.69:1 — below AAA 7:1 (d556b3f1
-         fixed the light-theme pair only). #a8a8b0 is 7.35:1 on the band and
-         7.66:1 on --card; the light pair (7.68:1 on the band) is untouched. */
-      [data-theme="dark"] .speaking-page .spk-band{--ink-faint:#a8a8b0}
-      @media (prefers-color-scheme: dark){html:not([data-theme="light"]) .speaking-page .spk-band{--ink-faint:#a8a8b0}}
+      /* Dark slate bands use a lighter muted ink: #aab2be has a
+         7.42:1 contrast ratio against the #19232f band. */
+      [data-theme="dark"] .speaking-page .spk-band{--ink-faint:#aab2be}
+      @media (prefers-color-scheme: dark){html:not([data-theme="light"]) .speaking-page .spk-band{--ink-faint:#aab2be}}
       .speaking-page .spk-wrap{max-width:var(--frame-wide);margin-inline:auto;padding-inline:var(--gutter)}
       .speaking-page section{padding-block:clamp(44px,6vw,82px)}
       .speaking-page .spk-band{background:var(--spk-band);border-block:1px solid var(--spk-line)}

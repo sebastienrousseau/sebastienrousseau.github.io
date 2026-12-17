@@ -13,9 +13,8 @@ shaped*; this one recomputes the digest from the actual file and fails on any
 makes the browser silently refuse to load the script/style.
 
 Properties enforced across every rendered page:
-1. Every tag carrying ``integrity="sha256-…"`` with a local ``src``/``href``
-   resolves to a file on disk.
-2. The integrity digest equals base64(sha256(file bytes)).
+1. Every supported SRI tag with a local ``src``/``href`` resolves to a file.
+2. At least one digest for the strongest specified algorithm matches the file.
 
 Run from repo root: ``python3 tests/validation/test_sri_integrity.py``.
 Exit 0 = clean, 1 = mismatches found.
@@ -37,7 +36,7 @@ PUBLIC = ROOT / "public"
 _TAG_RE = re.compile(r"<(?:script|link)\b[^>]*>", re.IGNORECASE)
 _URL_RE = re.compile(r'(?:src|href)=(["\'])(?P<url>[^"\']+)\1', re.IGNORECASE)
 _INTEGRITY_RE = re.compile(r'integrity=(["\'])(?P<val>[^"\']+)\1', re.IGNORECASE)
-_SHA256_RE = re.compile(r"sha256-([A-Za-z0-9+/=]+)")
+_SRI_RE = re.compile(r"\bsha(256|384|512)-([A-Za-z0-9+/=]+)")
 
 
 def _b64_sha256(data: bytes) -> str:
@@ -65,9 +64,9 @@ def find_sri_mismatches(public_dir: Path) -> list[str]:
             url = _URL_RE.search(tag)
             if not integ or not url:
                 continue
-            m = _SHA256_RE.search(integ.group("val"))
-            if not m:
-                continue  # non-sha256 algo — out of scope here
+            tokens = _SRI_RE.findall(integ.group("val"))
+            if not tokens:
+                continue  # no supported algorithm
             target = _resolve(url.group("url"), public_dir)
             if target is None:
                 continue  # external resource — SRI optional, can't verify locally
@@ -75,12 +74,13 @@ def find_sri_mismatches(public_dir: Path) -> list[str]:
             if not target.is_file():
                 defects.append(f"{rel}: integrity on missing asset {url.group('url')}")
                 continue
-            actual = _b64_sha256(target.read_bytes())
-            if actual != m.group(1):
-                defects.append(
-                    f"{rel}: SRI mismatch for {url.group('url')} "
-                    f"(attr sha256-{m.group(1)[:12]}… != file sha256-{actual[:12]}…)"
-                )
+            strongest = max(int(algorithm) for algorithm, _ in tokens)
+            actual = base64.b64encode(
+                hashlib.new(f"sha{strongest}", target.read_bytes()).digest()
+            ).decode("ascii")
+            allowed = {value for algorithm, value in tokens if int(algorithm) == strongest}
+            if actual not in allowed:
+                defects.append(f"{rel}: SRI mismatch for {url.group('url')} (sha{strongest})")
     return defects
 
 

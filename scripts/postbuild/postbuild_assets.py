@@ -110,6 +110,29 @@ _CROSSORIGIN_RE = re.compile(
 )
 
 
+def _version_asset_url(tag: str, digest: str) -> str:
+    """Give integrity-protected assets a cache key for their actual bytes."""
+    try:
+        raw = base64.b64decode(digest.split()[0].removeprefix("sha256-"), validate=True)
+    except (ValueError, IndexError):
+        return tag
+    if len(raw) != 32:
+        return tag
+    version = raw.hex()[:16]
+    url_re = re.compile(r"((?:src|href)=[\"'])(/[^\"']+)", re.I)
+
+    def patch(match: re.Match[str]) -> str:
+        url = match.group(2)
+        path, marker, fragment = url.partition("#")
+        if re.search(r"(?:[?&]|&amp;)_asset=", path):
+            path = re.sub(r"_asset=[^&]*", "_asset=" + version, path)
+        else:
+            path += ("&amp;" if "?" in path else "?") + "_asset=" + version
+        return match.group(1) + path + (marker + fragment if marker else "")
+
+    return url_re.sub(patch, tag, count=1)
+
+
 def fix_sri(html: str) -> str:
     """Stamp the right ``integrity="sha256-..."`` (and one
     ``crossorigin="anonymous"``) onto every ``<script>``/``<link>`` that
@@ -129,7 +152,8 @@ def fix_sri(html: str) -> str:
         # Strip any existing integrity (we'll re-stamp) and any existing
         # crossorigin (we'll re-add a single canonical one). Then split
         # off the closing `>` / `/>` so we can inject before it cleanly.
-        stripped = _SRI_ANY_RE.sub("", chunk)
+        stripped = _version_asset_url(chunk, digest)
+        stripped = _SRI_ANY_RE.sub("", stripped)
         stripped = _CROSSORIGIN_RE.sub("", stripped)
         close_m = _TAG_CLOSE_RE.search(stripped)
         if not close_m:
@@ -167,7 +191,7 @@ def _has_image_preload(html: str) -> bool:
     return False
 
 
-def _align_existing_preload(html: str, target_src: str) -> tuple[str, int]:
+def _align_existing_preload(html: str, target_src: str, image_tag: str = "") -> tuple[str, int]:
     """Rewrite any existing ``<link rel=preload as=image>`` href to
     ``target_src``. Avoids the 'preloaded but not used' warning that
     fires when the layout-emitted preload uses a different transform
@@ -177,15 +201,18 @@ def _align_existing_preload(html: str, target_src: str) -> tuple[str, int]:
     def patch(match: re.Match[str]) -> str:
         nonlocal n
         attrs = match.group(1)
-        href = _link_attr_href(attrs)
-        if href == target_src:
-            return match.group(0)  # already aligned
-        new_attrs, n_sub = _LINK_HREF_ANY_RE.subn(
-            f'href="{target_src}"',
-            attrs,
-            count=1,
-        )
+        new_attrs, n_sub = _LINK_HREF_ANY_RE.subn(f'href="{target_src}"', attrs, count=1)
         if n_sub == 0:
+            return match.group(0)
+        if image_tag:
+            for image_attr, preload_attr in (("srcset", "imagesrcset"), ("sizes", "imagesizes")):
+                value = re.search(rf"(?<![\w-]){image_attr}=[\"']([^\"']*)[\"']", image_tag, re.I)
+                new_attrs = re.sub(
+                    rf"\s+{preload_attr}=[\"'][^\"']*[\"']", "", new_attrs, flags=re.I
+                )
+                if value:
+                    new_attrs += f' {preload_attr}="{value.group(1)}"'
+        if new_attrs == attrs:
             return match.group(0)
         n += 1
         return f"<link{new_attrs}>"
@@ -239,9 +266,12 @@ def inject_lcp_preload(html: str) -> tuple[str, int]:
     src = img_m.group(1)
     if not src or src.startswith("data:"):
         return html, 0
+    end = html.find(">", img_m.start())
+    image_tag = html[img_m.start() : end + 1] if end >= 0 else ""
     if _has_image_preload(html):
-        return _align_existing_preload(html, src)
+        return _align_existing_preload(html, src, image_tag)
     preload = f'<link rel="preload" as="image" href="{src}" fetchpriority="high">'
+    preload, _ = _align_existing_preload(preload, src, image_tag)
     new = _HEAD_CLOSE_RE.sub(preload + "</head>", html, count=1)
     if new == html:
         return html, 0
@@ -836,7 +866,7 @@ def stamp_asset_fingerprints(html: str) -> tuple[str, int]:
 # ---------------------------------------------------------------------------
 
 _PAGES_TRAILING_NEWLINE = b"\n"
-_top_fp_re = re.compile(r"^[a-z\-_]+\.[a-f0-9]+\.js$", re.IGNORECASE)
+_top_fp_re = re.compile(r"^[a-z\-_]+\.[a-f0-9]+\.(?:js|css)$", re.IGNORECASE)
 
 
 def _minify_css(p: Path) -> tuple[int, int]:

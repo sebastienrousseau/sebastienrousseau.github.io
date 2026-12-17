@@ -268,19 +268,19 @@ def _aud(html: str, section_id: str) -> str:
 
 # --- Content (single source of copy) ----------------------------------------
 C: dict = {
-    "meta_title": "ISO 20022 MCP Suite: let AI agents make bank payments",
+    "meta_title": "ISO 20022 MCP Suite: payment messages for AI agents",
     "meta_description": (
         "The open ISO 20022 layer for AI agents. Nine vendor-neutral MCP "
-        "servers to generate, validate, reconcile and settle bank payments "
-        "from natural language. Apache-2.0, on PyPI and the MCP registry."
+        "servers to generate and validate payment messages and reconcile "
+        "statements. Apache-2.0, on PyPI and the MCP registry."
     ),
     "hero": {
         "eyebrow": "OPEN SOURCE · APACHE-2.0 · ON PYPI + THE MCP REGISTRY",
-        "headline": "Let your AI agent make real bank payments.",
+        "headline": "Bring AI agents to ISO 20022 payments.",
         "lede": (
-            "Nine open MCP servers that turn plain language into validated ISO "
-            "20022 bank messages: initiate, settle, reconcile and resolve. "
-            "Vendor-neutral, runs anywhere, installed in one line."
+            "Nine open MCP servers help AI agents generate and validate ISO "
+            "20022 payment messages and reconcile statements. Your payment "
+            "system remains responsible for authorisation and sending."
         ),
     },
     # What you can do — benefit-led, business.apple.com "Run / Grow" style.
@@ -1258,7 +1258,7 @@ def _read_as() -> str:
         )
     )
     return (
-        '<section class="read-as" data-announce="Now showing content for" '
+        '<section class="read-as" role="complementary" data-announce="Now showing content for" '
         'aria-labelledby="read-as-label" hidden>'
         '<div class="read-as-inner">'
         '<span class="read-as-label" id="read-as-label">Read as…</span>'
@@ -1783,8 +1783,8 @@ def _hub_finale() -> str:
         '<h2 id="hub-newsletter-heading" class="feat-headline center">Banking On Quantum</h2>'
         '<p class="feat-sub center">Research notes on ISO 20022, agentic payments and post-quantum banking. One email when a new paper or release ships.</p>'
         '<form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="POST" aria-label="Newsletter signup">'
-        '<label class="visually-hidden" for="ap-newsletter-email">Work email</label>'
-        '<input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />'
+        '<label class="visually-hidden" for="ap-newsletter-email">Email address</label>'
+        '<input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />'
         '<input type="hidden" name="_subject" value="Newsletter signup - sebastienrousseau.com" />'
         '<button type="submit" class="pill">Subscribe</button>'
         "</form></div></aside>"
@@ -1809,7 +1809,6 @@ def _render_body(d: dict) -> str:
         _aud(_board_and_free(d["board"], d["free"]), "mcp-board"),
         _aud(_cards(d["benefits"], "mcp-benefits", bullets=False), "mcp-benefits"),
         _aud(_simulator(), "mcp-simulator"),
-        _imgband("ocean-ng-L0xOtAnv94Y", cls="mcp-band-img-tall"),
         _aud(_evidence(d["capability"], d["proof"], d["adoption"], metrics), "mcp-capability"),
         _aud(_what(d["what"]), "mcp-what"),
         _aud(_arc_and_matrix(d["arc"], d["matrix"]), "mcp-arc"),
@@ -1857,7 +1856,7 @@ def _nav(shell: str) -> str:
         + '<ul id="sub-insights" class="ap-sub">'
         '<li><a href="/articles/index.html">Articles</a></li>'
         '<li><a href="/research/index.html">Whitepapers &amp; Reports</a></li>'
-        '<li><a href="/case-studies/index.html">Real-World Case Studies</a></li>'
+        '<li><a href="/case-studies/index.html">Case Studies</a></li>'
         '<li><a href="/topics/index.html">Browse by Topic</a></li>'
         "</ul></li>"
         '<li class="has-sub"><a href="/suite/index.html">Open source</a>'
@@ -1878,7 +1877,7 @@ def _nav(shell: str) -> str:
         '<li class="has-sub"><a href="/about/index.html">About</a>'
         + _toggle("about", "About")
         + '<ul id="sub-about" class="ap-sub">'
-        '<li><a href="/about/index.html#main">Full profile</a></li>'
+        '<li><a href="/about/index.html#main">Biography</a></li>'
         '<li><a href="/trust/index.html">Trust &amp; Compliance</a></li>'
         '<li><a href="/contact/index.html">Contact</a></li>'
         "</ul></li>"

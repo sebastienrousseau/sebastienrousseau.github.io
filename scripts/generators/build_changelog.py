@@ -518,7 +518,7 @@ def main() -> int:
         shell,
         body,
         title=f"{cl_title} — Sebastien Rousseau",
-        desc=cl_lede,
+        desc="Browse Sebastien Rousseau’s latest articles and publication history, grouped by month, on banking, payments, AI and security.",
         canonical=f"{BASE}/changelog/",
         jsonld=jsonld,
     )
@@ -538,7 +538,7 @@ def main() -> int:
         shell,
         st_body,
         title=f"{st_title} — Sebastien Rousseau",
-        desc="Build, deploy and uptime status for sebastienrousseau.com.",
+        desc="Check the publication, deployment and uptime information for sebastienrousseau.com, with links to the latest articles and issue tracker.",
         canonical=f"{BASE}/status/",
     )
     (PUBLIC / "status").mkdir(parents=True, exist_ok=True)

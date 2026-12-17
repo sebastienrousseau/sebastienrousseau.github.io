@@ -157,7 +157,7 @@ def test_full_build_nav_has_five_top_items_with_dropdowns() -> None:
     for href, label in (
         ("/articles/index.html", "Articles"),
         ("/research/index.html", "Whitepapers &amp; Reports"),
-        ("/case-studies/index.html", "Real-World Case Studies"),
+        ("/case-studies/index.html", "Case Studies"),
         ("/topics/index.html", "Browse by Topic"),
         ("/iso20022-mcp/index.html", "ISO 20022 MCP Suite"),
         ("/iso20022-mcp-docs/index.html", "Documentation"),
@@ -166,7 +166,7 @@ def test_full_build_nav_has_five_top_items_with_dropdowns() -> None:
         ("/projects/index.html", "Open Source Projects"),
         ("/speaking/index.html#spk-topics", "Public Speaking"),
         ("/playlists/index.html", "Playlists"),
-        ("/about/index.html#main", "Full profile"),
+        ("/about/index.html#main", "Biography"),
         ("/trust/index.html", "Trust &amp; Compliance"),
         ("/contact/index.html", "Contact"),
     ):
@@ -180,9 +180,21 @@ def test_full_build_nav_has_five_top_items_with_dropdowns() -> None:
         < nav.index(">Speaking</a>")
         < nav.index(">About</a>")
     )
-    # No baked active marker — postbuild's inject_nav_active marks the
-    # /iso20022-mcp/ sub-item on the final page.
+    # The postbuild pass marks the active sub-item on the final page.
     assert "aria-current" not in nav
+
+
+def test_shared_layout_navigation_uses_the_same_concise_labels() -> None:
+    layouts = list((_ROOT / "_layouts").glob("*.html"))
+    checked = 0
+    for path in layouts:
+        shell = path.read_text(encoding="utf-8")
+        if 'id="sub-insights"' not in shell:
+            continue
+        assert '<a href="/case-studies/index.html">Case Studies</a>' in shell, path
+        assert '<a href="/about/index.html">Biography</a>' in shell, path
+        checked += 1
+    assert checked > 0
 
 
 def test_full_build_replaces_collectionpage_jsonld() -> None:
@@ -224,8 +236,6 @@ def test_full_build_head_hygiene_and_copy() -> None:
     assert "`" not in body  # no literal backticks in rendered copy
     assert "Nine servers, one payment lifecycle." in out
     assert "Eight" not in out
-    # CLS guard: dimensions match the CSS aspect-ratio (16/9 tall band).
-    assert 'class="mcp-band-img-tall" width="1920" height="1080"' in out
     # Commands are <code>, arrows are hidden from AT, CTAs carry card names.
     assert '<code class="spk-mono">' in out
     assert '<span class="spk-arw" aria-hidden="true">' in out
@@ -440,11 +450,12 @@ def test_start_has_four_steps_with_human_loop() -> None:
     assert "final human approval and settlement" in sec
 
 
-def test_clock_band_uses_tall_crop() -> None:
+def test_hub_leads_with_useful_content_and_accurate_scope() -> None:
     out = _run_build(_fake_shell())
-    assert 'class="mcp-band-img-tall" width="1920" height="1080"' in out
-    assert "ocean-ng-L0xOtAnv94Y-1920.webp" in out
-    assert 'alt="" role="presentation"' in out
+    assert "Bring AI agents to ISO 20022 payments." in out
+    assert "responsible for authorisation and sending" in out
+    assert "ocean-ng-L0xOtAnv94Y-1920.webp" not in out
+    assert out.index('class="read-as"') < out.index('id="mcp-board"')
 
 
 def test_safety_section_has_four_cards_from_verified_copy() -> None:

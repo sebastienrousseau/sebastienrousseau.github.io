@@ -504,6 +504,7 @@ python3 scripts/generators/build_changelog.py
 # the later passes see the final HTML.
 python3 scripts/postbuild/mark_untranslated_english.py
 python3 scripts/postbuild/postbuild.py
+python3 scripts/postbuild/sync_lab_chrome.py
 python3 scripts/generators/build_agent_api.py
 # RAG-ready corpus export — JSONL one-object-per-article + per-tag
 # subsets. Consumed by Claude / ChatGPT / Perplexity / LangChain etc.
@@ -582,6 +583,8 @@ python3 tests/validation/test_url_integrity.py
 python3 tests/validation/test_wcag_manual_criteria.py
 python3 tests/validation/test_csp_strict.py
 python3 tests/validation/test_sri_integrity.py
+python3 tests/validation/test_shared_manifest.py
+python3 tests/validation/test_retired_contact.py
 python3 tests/validation/test_meta_description_clean.py
 python3 tests/validation/test_canonical_consistency.py
 python3 tests/validation/test_structured_data.py

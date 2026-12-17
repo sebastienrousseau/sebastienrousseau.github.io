@@ -15,11 +15,34 @@ visible page of the site. Nothing tested that.
 
 from __future__ import annotations
 
+import json
 import random
+import re
 from pathlib import Path
 
 import pick_banner as pb
 import regen_homepage as rh
+
+
+def test_newsletter_welcomes_a_broad_audience_in_every_locale() -> None:
+    root = Path(__file__).resolve().parents[2]
+    home = (root / "_posts/index.md").read_text(encoding="utf-8")
+    footer = (root / "scripts/generators/gen_layouts.py").read_text(encoding="utf-8")
+    assert "senior banking architects" not in home.lower()
+    assert "senior banking architects" not in footer.lower()
+    assert 'placeholder="you@bank.com"' not in home + footer
+    overlays = list((root / "_data/i18n").glob("*/home_patches.json"))
+    assert len(overlays) == 34
+    for overlay in overlays:
+        patches = json.loads(overlay.read_text(encoding="utf-8"))["patches"]
+        matching = [
+            (pattern, text) for pattern, text in patches if "AI, payments and quantum" in pattern
+        ]
+        assert len(matching) == 1, overlay
+        pattern, translated = matching[0]
+        assert re.search(pattern, home), overlay
+        assert translated != ">AI, payments and quantum security, made clear.</h2>", overlay
+
 
 # ---------------------------------------------------------------------------
 # pick_banner — inventory and usage
@@ -341,3 +364,67 @@ def test_is_pillar_post_ignores_spacing_and_case_in_tags() -> None:
     assert not rh._is_pillar_post(
         {"tags": "Bank of England, FCA, AI survey 2026", "banner": banner}
     )
+
+
+def test_homepage_gallery_collects_six_recent_pillar_posts(tmp_path: Path, monkeypatch) -> None:
+    """The gallery uses six cards in date order without losing pillar priority."""
+    for day in range(1, 9):
+        (tmp_path / f"2026-12-{day:02d}-story.md").write_text(
+            f'---\ntitle: "Story {day}"\ntags: "Banking"\nbanner: "https://cloudcdn.pro/stocks/images/example.webp"\n---\n',
+            encoding="utf-8",
+        )
+    (tmp_path / "2026-12-09-unrelated.md").write_text(
+        '---\ntitle: "Unrelated"\ntags: "Gardening"\n---\n', encoding="utf-8"
+    )
+    monkeypatch.setattr(rh, "POSTS", tmp_path)
+    rows = rh._collect_top_six()
+    assert [row[4]["title"] for row in rows] == [f"Story {day}" for day in range(8, 2, -1)]
+
+
+def test_render_card_escapes_quotes_in_html_attributes() -> None:
+    """Article metadata must not break out of image and link attributes."""
+    card = _card(title='A "quoted" title', banner_alt='Image "description"')
+    assert 'title="A &quot;quoted&quot; title"' in card
+    assert 'aria-label="A &quot;quoted&quot; title"' in card
+    assert 'alt="Image &quot;description&quot;"' in card
+
+
+def test_homepage_generator_preserves_keyboard_gallery_attributes(
+    tmp_path: Path, monkeypatch
+) -> None:
+    """Rotating articles must preserve the gallery's no-script keyboard access."""
+    import sys
+
+    (tmp_path / "2026-12-09-story.md").write_text(
+        '---\ntitle: "Story"\ntags: "Banking"\n---\n', encoding="utf-8"
+    )
+    index = tmp_path / "index.md"
+    opening = '<div class="newsroom-grid feat-latest-grid" tabindex="0" role="region" aria-labelledby="latest">'
+    index.write_text(opening + 'old card</div>\n<div class="feat-cta-row">', encoding="utf-8")
+    monkeypatch.setattr(rh, "POSTS", tmp_path)
+    monkeypatch.setattr(rh, "INDEX", index)
+    monkeypatch.setattr(sys, "argv", ["regen_homepage"])
+    assert rh.main() == 0
+    rendered = index.read_text(encoding="utf-8")
+    assert opening in rendered
+    assert "old card" not in rendered
+    assert "2026-12-09-story" in rendered
+
+
+def test_regen_homepage_keeps_extra_grid_classes(tmp_path, monkeypatch):
+    """A grid with an extra class (the Reader View hint) is still refreshed."""
+    import sys
+
+    (tmp_path / "2026-12-09-story.md").write_text(
+        '---\ntitle: "Story"\ntags: "Banking"\n---\n', encoding="utf-8"
+    )
+    index = tmp_path / "index.md"
+    opening = '<div class="newsroom-grid feat-latest-grid section-content" tabindex="0">'
+    index.write_text(opening + 'old card</div>\n<div class="feat-cta-row">', encoding="utf-8")
+    monkeypatch.setattr(rh, "POSTS", tmp_path)
+    monkeypatch.setattr(rh, "INDEX", index)
+    monkeypatch.setattr(sys, "argv", ["regen_homepage"])
+    assert rh.main() == 0
+    rendered = index.read_text(encoding="utf-8")
+    assert opening in rendered
+    assert "old card" not in rendered

@@ -3,10 +3,13 @@
 # Front Matter (YAML)
 
 author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Turned off laptop computer on top of brown wooden table"
+banner_alt: "A laptop on a table in a bright workspace."
 banner_height: "1597"
 banner_width: "2584"
 banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc.webp"
+banner_large: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-1920.webp"
+banner_small: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-640.webp"
+banner_medium: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-1200.webp"
 changefreq: "weekly"
 charset: "UTF-8"
 cdn: "https://cloudcdn.pro/clients"
@@ -22,6 +25,8 @@ image_alt: "Black and White Portrait of Sebastien Rousseau"
 image_height: "162"
 image_width: "162"
 image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
+portrait_small: "https://cloudcdn.pro/stocks/images/sebastienrousseau-320.webp"
+portrait_large: "https://cloudcdn.pro/stocks/images/sebastienrousseau-640.webp"
 keywords: "banking, financial services, artificial intelligence, post-quantum cryptography, payments, ISO 20022, transformation, innovation, technology, future, Sebastien Rousseau"
 last_reviewed: "2026-10-15"
 language: "en-GB"
@@ -34,10 +39,10 @@ logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau
 menu: "active"
 name: "Sebastien Rousseau"
 permalink: "https://sebastienrousseau.com"
-promo_banner_alt: "Turned off laptop computer on top of brown wooden table"
-promo_banner_height: "571"
-promo_banner_width: "1425"
-promo_banner: "https://cloudcdn.pro/stocks/images/modern-corporate-office-with-technological-displays.webp"
+promo_banner_alt: "Aerial view of the City of London and the Gherkin at dusk"
+promo_banner_height: "1597"
+promo_banner_width: "2584"
+promo_banner: "https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash.webp"
 promo_banner_title: "Planning an ISO 20022 or post-quantum migration?"
 promo_banner_url: "https://sebastienrousseau.com"
 rating: "general"
@@ -105,7 +110,7 @@ site_software: "Static Site Generator, Rust"
 
 ---
 
-<section class="read-as" data-announce="Now showing content for" aria-labelledby="read-as-label">
+<section class="read-as" role="complementary" data-announce="Now showing content for" aria-labelledby="read-as-label">
 <div class="read-as-inner">
 <div class="read-as-controls">
 <span class="read-as-label" id="read-as-label">Read as…</span>
@@ -121,15 +126,45 @@ site_software: "Static Site Generator, Rust"
 <p class="visually-hidden" data-read-status role="status" aria-live="polite"></p>
 </section>
 
+<section class="feat reveal" aria-labelledby="paper" data-audience="regulators">
+<article class="feat-card">
+<div class="feat-card-visual" data-feature-video="https://cloudcdn.pro/stocks/videos/doktorkleinmusic-circuit-1280.mp4">
+<img alt="Blue circuitry connects computer processors." src="https://cloudcdn.pro/stocks/images/doktorkleinmusic-circuit-1200.webp" srcset="https://cloudcdn.pro/stocks/images/doktorkleinmusic-circuit-320.webp 320w, https://cloudcdn.pro/stocks/images/doktorkleinmusic-circuit-640.webp 640w, https://cloudcdn.pro/stocks/images/doktorkleinmusic-circuit-1200.webp 1200w, https://cloudcdn.pro/stocks/images/doktorkleinmusic-circuit-1920.webp 1920w" sizes="100vw" loading="lazy" decoding="async" width="2560" height="1440" />
+<button class="feature-video-control" type="button" data-label-pause="Pause video" data-label-play="Play video" hidden>Pause video</button>
+<div class="feat-card-overlay">
+<div class="feat-card-overlay-content">
+<p class="feat-eyebrow">EPAA · September 2025 · November 2026</p>
+<h2 id="paper" class="feat-card-title">Why the payments industry must act now.</h2>
+</div>
+</div>
+</div>
+<p class="feature-video-credit">Video by <a href="https://pixabay.com/users/doktorkleinmusic-5871510/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=video&amp;utm_content=311619">doktorkleinmusic</a> from <a href="https://pixabay.com/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=video&amp;utm_content=311619">Pixabay</a>.</p>
+<div class="feat-card-body">
+<div class="feature-column">
+<p class="feature-kicker">White paper · September 2025 · 12-page PDF</p>
+<h3 class="feature-heading">Quantum-safe payments.</h3>
+<p class="feature-copy">Regulators are treating harvest-now-decrypt-later as a credible present risk. This paper, produced for the Emerging Payments Association Asia, sets out the structural threat and the case for coordinated action across wholesale payment rails.</p>
+<p class="feature-action"><a class="pill" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf" title="EPAA Quantum-Safe Payments White Paper (PDF)">Read the white paper (PDF)</a></p>
+</div>
+<div class="feature-column">
+<p class="feature-kicker">Follow-up · November 2026 · 13-page PDF</p>
+<h3 class="feature-heading">From awareness to action.</h3>
+<p class="feature-copy">Its November 2026 follow-up, <em>From Awareness to Action</em>, sets out what readiness requires now: an accountable executive, a limited first assessment and one payment flow traced end to end.</p>
+<p class="feature-action"><a class="pill" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/From-Awareness-to-Action-What-Quantum-Safe-Readiness-Requires-Now.pdf" title="EPAA From Awareness to Action White Paper (PDF)">Read From Awareness to Action (PDF)</a></p>
+</div>
+</div>
+</article>
+</section>
+
 <section class="feat offer reveal" aria-labelledby="what-i-build" data-audience="engineers">
 <div class="offer-grid">
-<figure class="offer-media offer-artefact" aria-label="Signed ISO 20022 and NIST FIPS 203 ML-KEM verification pipeline">
+<figure class="offer-media offer-artefact" aria-label="Example ISO 20022 and NIST FIPS 203 ML-KEM verification commands">
 <div class="artefact-chrome" aria-hidden="true">
 <span class="artefact-dots"><i></i><i></i><i></i></span>
 <span class="artefact-title">pacs.008.001.10 · ML-KEM-768 · Sigstore</span>
-<span class="artefact-badge">VERIFIED</span>
+<span class="artefact-badge">EXAMPLE</span>
 </div>
-<pre class="artefact-code" tabindex="0" role="region" aria-label="Verified CLI commands for pacs008, kyberlib, and Sigstore SBOM attestation"><code><span class="artefact-comment"># 1. Validate ISO 20022 pacs.008.001.10 (pip install pacs008)</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>pacs008 -t pacs.008.001.10 -m template.xml -s schema.xsd -d payments.csv --dry-run</span>&#10;<span class="artefact-ok">✓ Schema validation passed</span>&#10;<span class="artefact-ok">✓ Data validation passed (1 payment records)</span>&#10;&#10;<span class="artefact-comment"># 2. Verify NIST FIPS 203 ML-KEM-768 KEM (cargo add kyberlib)</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>cargo test -p kyberlib --test test_kem</span>&#10;<span class="artefact-ok">✓ test keypair_encap_decap ... ok</span>&#10;<span class="artefact-ok">✓ test result: ok. 9 passed; 0 failed; finished in 0.01s</span>&#10;&#10;<span class="artefact-comment"># 3. Verify live CycloneDX SBOM provenance (SLSA / Sigstore)</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>curl -sSLO https://sebastienrousseau.com/sbom.cdx.json &amp;&amp; gh attestation verify sbom.cdx.json --owner sebastienrousseau</span>&#10;<span class="artefact-ok">✓ Loaded 1 attestation from GitHub API (slsa.dev/provenance/v1)</span>&#10;<span class="artefact-ok">✓ Verification succeeded!</span></code></pre>
+<pre class="artefact-code" tabindex="0" role="region" aria-label="Example CLI commands and illustrative output for pacs008, kyberlib, and Sigstore SBOM attestation"><code><span class="artefact-comment"># 1. Validate ISO 20022 pacs.008.001.10 (pip install pacs008)</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>pacs008 -t pacs.008.001.10 -m template.xml -s schema.xsd -d payments.csv --dry-run</span>&#10;<span class="artefact-ok">✓ Schema validation passed</span>&#10;<span class="artefact-ok">✓ Data validation passed (1 payment record)</span>&#10;&#10;<span class="artefact-comment"># 2. Verify NIST FIPS 203 ML-KEM-768 KEM (cargo add kyberlib)</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>cargo test -p kyberlib --test test_kem</span>&#10;<span class="artefact-ok">✓ test keypair_encap_decap ... ok</span>&#10;<span class="artefact-ok">✓ test result: ok. 9 passed; 0 failed; finished in 0.01s</span>&#10;&#10;<span class="artefact-comment"># 3. Verify live CycloneDX SBOM provenance (SLSA / Sigstore)</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>curl -sSLO https://sebastienrousseau.com/sbom.cdx.json &amp;&amp; gh attestation verify sbom.cdx.json --owner sebastienrousseau</span>&#10;<span class="artefact-ok">✓ Loaded 1 attestation from GitHub API (slsa.dev/provenance/v1)</span>&#10;<span class="artefact-ok">✓ Verification succeeded!</span></code></pre>
 <figcaption class="artefact-foot">
 <span>ISO 20022 · SWIFT CBPR+</span>
 <span>NIST FIPS 203 (ML-KEM)</span>
@@ -139,24 +174,24 @@ site_software: "Static Site Generator, Rust"
 <div class="offer-panel">
 <p class="offer-eyebrow">What I build</p>
 <h2 id="what-i-build" class="offer-headline">Open-source foundations for wholesale finance.</h2>
-<div class="offer-cards">
+<div class="offer-cards section-content">
 <article class="offer-card" data-audience-card="boards engineers">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3m3 3-3 3"/><path d="M20 17H7l3-3m-3 3 3 3"/></svg>
 <h3>Payments</h3>
 <p>ISO 20022, end to end: pain.001, pacs.008, camt.053, and acmt.001. Adopt one library at a time.</p>
-<a class="offer-link" href="/projects-payments/index.html">Explore the ISO 20022 libraries <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/projects-payments/index.html"><span class="link-label">Explore the ISO 20022 libraries</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card" data-audience-card="boards engineers regulators">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4 3 7 7 8 4-1 7-4 7-8V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
 <h3>Security</h3>
 <p>Post-quantum primitives: ML-KEM (CRYSTALS-Kyber, NIST FIPS 203) and hashing, ready to pilot today.</p>
-<a class="offer-link" href="/projects-post-quantum/index.html">See the post-quantum primitives <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/projects-post-quantum/index.html"><span class="link-label">See the post-quantum primitives</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card" data-audience-card="engineers regulators">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
 <h3>Tooling</h3>
 <p>Audited Rust libraries and a code security scanner, signed and shipped with a software bill of materials.</p>
-<a class="offer-link" href="/projects-developer-platform/index.html">View the tooling <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/projects-developer-platform/index.html"><span class="link-label">View the tooling</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a>
 </article>
 </div>
 </div>
@@ -164,7 +199,7 @@ site_software: "Static Site Generator, Rust"
 </section>
 
 <section class="feat alt reveal" aria-labelledby="proof" data-audience="boards">
-<div class="wrap">
+<div class="wrap section-content">
 <p class="feat-eyebrow">Proof</p>
 <h2 id="proof" class="feat-headline center">By the numbers.</h2>
 <section class="proof-rail" aria-label="Open source by the numbers">
@@ -206,27 +241,14 @@ site_software: "Static Site Generator, Rust"
 </div>
 </section>
 
-<section class="feat reveal" aria-labelledby="paper" data-audience="regulators">
-<article class="feat-card">
-<div class="feat-card-media">
-<img alt="Isometric render of an illuminated processor, representing the cryptographic foundations of payments." src="https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash.webp" loading="lazy" decoding="async" width="800" height="800" />
-</div>
-<div class="feat-card-body">
-<p class="feat-eyebrow">EPAA · September 2025 · November 2026</p>
-<h2 id="paper" class="feat-card-title">Why the payments industry must act now.</h2>
-<p>Regulators are treating harvest-now-decrypt-later as a credible present risk. This paper, produced for the Emerging Payments Association Asia, sets out the structural threat and the case for coordinated action across wholesale payment rails.</p>
-<p>Its November 2026 follow-up, <em>From Awareness to Action</em>, sets out what readiness requires now: an accountable executive, a limited first assessment and one payment flow traced end to end.</p>
-<p><a class="pill" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf" title="EPAA Quantum-Safe Payments White Paper (PDF)">Read the white paper (PDF)</a> <a class="pill" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/From-Awareness-to-Action-What-Quantum-Safe-Readiness-Requires-Now.pdf" title="EPAA From Awareness to Action White Paper (PDF)">Read From Awareness to Action (PDF)</a></p>
-</div>
-</article>
-</section>
+
 
 <section class="feat reveal" aria-labelledby="latest" data-audience="boards engineers regulators">
-<div class="wrap">
+<div class="wrap section-content">
 <p class="feat-eyebrow">Latest</p>
 <h2 id="latest" class="feat-headline center">From the desk.</h2>
 
-<div class="newsroom-grid feat-latest-grid">
+<div class="newsroom-grid feat-latest-grid section-content" tabindex="0" role="region" aria-labelledby="latest">
 
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-11-21-third-party-ai-governance-uk-firms/index.html" title="Third-Party AI Is Now the Governance Problem for UK Financial Firms" aria-label="Third-Party AI Is Now the Governance Problem for UK Financial Firms">
@@ -306,18 +328,18 @@ site_software: "Static Site Generator, Rust"
 
 <div class="feat-cta-row">
 <a class="pill ghost" href="/articles/index.html">See all articles</a>
-<a class="feat-secondary-link" href="/changelog/index.html">Browse the changelog <span aria-hidden="true">&rsaquo;</span></a>
+<a class="feat-secondary-link" href="/changelog/index.html"><span class="link-label">Browse the changelog</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a>
 </div>
 </div>
 </section>
 
 <section class="feat reveal" aria-labelledby="publications" data-audience="boards engineers regulators">
-<div class="wrap">
+<div class="wrap section-content">
 <p class="feat-eyebrow">On Medium</p>
 <h2 id="publications" class="feat-headline center">Three publications, one desk.</h2>
 <p class="feat-sub center">Every article here is also published on Medium in the publication for its field, with a link back to the original.</p>
 
-<div class="newsroom-grid feat-latest-grid">
+<div class="newsroom-grid feat-latest-grid section-content">
 
 <!-- medium-publications:start -->
 <article class="newsroom-card">
@@ -364,12 +386,12 @@ site_software: "Static Site Generator, Rust"
 <section class="feat alt reveal newsletter-band" aria-labelledby="newsletter-h">
 <div class="wrap newsletter-band-inner">
 <p class="feat-eyebrow">Newsletter · Banking On Quantum</p>
-<h2 id="newsletter-h" class="feat-headline center">Monthly briefings for senior banking architects.</h2>
+<h2 id="newsletter-h" class="feat-headline center">AI, payments and quantum security, made clear.</h2>
 <p class="feat-sub center">Research notes on applied AI, ISO 20022 migration, and post-quantum cryptography across wholesale payment rails. No spam, unsubscribe in one click.</p>
 <form class="ap-newsletter" action="https://formspree.io/f/xkgwopbd" method="post" aria-label="Newsletter signup">
-<label for="home-newsletter-email" class="visually-hidden">Work email address</label>
+<label for="home-newsletter-email" class="visually-hidden">Email address</label>
 <div class="ap-newsletter-row">
-<input id="home-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@bank.com" />
+<input id="home-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" />
 <input type="hidden" name="_subject" value="New newsletter subscriber" />
 <input type="hidden" name="_resource" value="newsletter" />
 <button type="submit">Subscribe</button>

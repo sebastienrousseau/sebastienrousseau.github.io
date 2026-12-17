@@ -137,7 +137,7 @@ export const CSP_DIRECTIVES = [
   "img-src 'self' data: blob: https://cloudcdn.pro https://pacs008.com https://i.scdn.co https://img.shields.io",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
-  "media-src 'self' https://p.scdn.co https://*.scdn.co",
+  "media-src 'self' https://cloudcdn.pro https://p.scdn.co https://*.scdn.co",
 ];
 
 export function buildCspHeader() {

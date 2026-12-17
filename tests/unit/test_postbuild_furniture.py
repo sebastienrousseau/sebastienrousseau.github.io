@@ -1007,6 +1007,21 @@ def test_strip_duplicate_body_h1_removes_drifted_h1():
     assert "A different, longer body title" not in out
 
 
+def test_strip_duplicate_body_h1_handles_language_and_inline_markup():
+    from postbuild_lib.html_passes import strip_duplicate_body_h1
+
+    html = (
+        '<section class="ap-hero"><h1>Hero Title</h1></section>'
+        '<main><div class="wrap-article"><aside>Summary</aside>'
+        '<h1 lang="en">A <em>body</em> title</h1><p>Article text</p>'
+        "</div></main>"
+    )
+    out = strip_duplicate_body_h1(html)
+    assert "<h1>Hero Title</h1>" in out
+    assert '<h1 lang="en">' not in out
+    assert "<p>Article text</p>" in out
+
+
 def test_strip_duplicate_body_h1_no_op_without_hero():
     """Without an ap-hero H1 (static pages, listing pages) the function
     is a no-op."""

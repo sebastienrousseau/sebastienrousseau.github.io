@@ -243,7 +243,7 @@ def _nav_target_for_en_page(top: str) -> str:
     disclosure dropdown of sub-items. Because the sub-items are
     ordinary anchors inside the nav <ul>, the generic marking below
     covers them too: dated articles mark the top-level Articles link,
-    /case-studies/ marks the Research > Real-World Case Studies
+    /case-studies/ marks the Research > Case Studies
     sub-item, /speaking/ marks About > Public Speaking, /topics/ marks
     Library > Browse by Topic, /iso20022-mcp/ marks the Suite Overview
     > ISO 20022 MCP Suite sub-item, and so on. /research/ appears twice
