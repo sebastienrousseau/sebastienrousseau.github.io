@@ -21,13 +21,15 @@ older build rather than the file ``build_lang_feeds.py`` intends to write.
 so nothing downstream has to know they ever existed.
 
 Kept:
-  * ``public/sitemap.xml``                     — the one real sitemap
-  * ``public/news-sitemap.xml``                — the root news sitemap
-  * ``public/<lang>/news-sitemap.xml``         — per-locale, written by
-                                                 build_lang_feeds.py for every
-                                                 active non-English locale
+  * ``public/sitemap.xml``: the one real sitemap (made a sitemap index
+    later, by finalize_seo.py)
+  * ``public/news-sitemap.xml``: the root news sitemap
+  * ``public/<lang>/news-sitemap.xml``: per-locale, written by
+    build_lang_feeds.py for every active non-English locale
 
-Everything else matching those two names is deleted. Idempotent.
+Everything else matching those two names is deleted. Idempotent. The
+index's children (``public/sitemaps/<locale>-<kind>.xml``) have other
+names and are written after this pass, so it never sees them.
 """
 
 from __future__ import annotations

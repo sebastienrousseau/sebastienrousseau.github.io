@@ -36,6 +36,7 @@ from urllib.parse import unquote
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 import _lang_registry as _lr
 from postbuild_lib.hreflang import _resolve_en_slug
+from postbuild_lib.sitemap_index import urlset_files
 from postbuild_lib.unique_meta import is_listing
 
 SITE = "https://sebastienrousseau.com"
@@ -115,10 +116,11 @@ def _with_lastmod(block: str, date: str | None) -> str:
 
 
 def refresh_lastmod(public: Path, index: dict[str, str]) -> tuple[int, int]:
-    """Rewrite ``public/sitemap.xml`` lastmods. Returns (dated, undated)."""
-    sitemap = public / "sitemap.xml"
-    text = sitemap.read_text(encoding="utf-8")
-    blocks = _URL_BLOCK_RE.findall(text)
+    """Rewrite the lastmods of every main-sitemap file: the flat
+    ``public/sitemap.xml``, or the children of the sitemap index.
+    Returns (dated, undated)."""
+    files = {path: path.read_text(encoding="utf-8") for path in urlset_files(public)}
+    blocks = [b for text in files.values() for b in _URL_BLOCK_RE.findall(text)]
     paths = [p for b in blocks if (m := _LOC_RE.search(b)) and (p := url_path(m.group(1)))]
     dates = compute_lastmods(public, paths, index)
     counts = [0, 0]
@@ -130,5 +132,6 @@ def refresh_lastmod(public: Path, index: dict[str, str]) -> tuple[int, int]:
         counts[0 if date else 1] += 1
         return _with_lastmod(m.group(0), date)
 
-    sitemap.write_text(_URL_BLOCK_RE.sub(repl, text), encoding="utf-8")
+    for path, text in files.items():
+        path.write_text(_URL_BLOCK_RE.sub(repl, text), encoding="utf-8")
     return counts[0], counts[1]
