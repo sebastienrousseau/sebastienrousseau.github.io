@@ -68,6 +68,8 @@ _BASE_URL = "https://sebastienrousseau.com"
 _BANNER_ALT_FM_RE = re.compile(r'^banner_alt:\s*"?([^"\n]+?)"?\s*$', re.MULTILINE)
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
 import _lang_registry
+import _listing_copy
+import listing_locale_copy
 import listing_medium
 from _core import DATED_SLUG_RE as _DATED_SLUG_RE  # canonical dated-slug matcher
 from _svg_icons import (
@@ -411,10 +413,7 @@ def _render_page_html(
     all_years: list[str],
 ) -> str:
     page_label = f"Page {page} of {total_pages}"
-    desc = (
-        f"Articles by Sebastien Rousseau on AI, payments, post-quantum "
-        f"cryptography, and the technology of banking. {page_label}."
-    )
+    desc = f"{_listing_copy.DESCRIPTION} {page_label}."
     body = _render_listing_body(
         page, total_pages, page_posts, base_path, page_label, title, all_years
     )
@@ -449,7 +448,11 @@ def _localised_card(
         href = f"/{lang}/{locale_slug}/"
     else:
         href = f"/{lang}/{slug}/"
-    eyebrow = PILLAR_LABELS[pillars[0]] if pillars else "Editorial"
+    eyebrow = (
+        listing_locale_copy.pillar_label(lang, pillars[0], PILLAR_LABELS[pillars[0]])
+        if pillars
+        else "Editorial"
+    )
     return _render_card(
         title,
         iso_date,
@@ -549,7 +552,7 @@ def _translate_listing_body(lang: str, html: str) -> str:
 
     for key, en_label in en["pillars"].items():
         swap(f">{_esc(en_label)}</option>", f">{_esc(pillars.get(key, en_label))}</option>")
-    return html
+    return listing_locale_copy.localise(html, ui, u)
 
 
 def _write_locale_page(
@@ -649,15 +652,17 @@ def _render_year_body(
     n = len(posts_for_year)
     pillar_options = [(p, PILLAR_LABELS[p]) for p in PILLAR_ORDER]
     filter_form = _render_year_filter_form(pillar_options, all_years, year)
+    lc = _listing_copy
+    count = lc.YEAR_COUNT.format(count=n) if n != 1 else "1 article"
     return (
         f'<div class="wrap report-wrap">'
         f'<header class="tag-landing-hero">'
-        f'<p class="eyebrow"><a href="/articles/">&larr; All articles</a></p>'
-        f"<h1>Articles — {year}</h1>"
-        f'<p class="tag-landing-meta">{n} article{"s" if n != 1 else ""}</p>'
+        f'<p class="eyebrow"><a href="/articles/">&larr; {lc.ALL_ARTICLES}</a></p>'
+        f"<h1>{lc.YEAR_HEADING.format(year=year)}</h1>"
+        f'<p class="tag-landing-meta">{count}</p>'
         f"</header>"
         f"{filter_form}"
-        f'<section class="tag-landing-list" aria-label="Articles published in {year}">'
+        f'<section class="tag-landing-list" aria-label="{lc.YEAR_ARIA.format(year=year)}">'
         f"{cards}"
         f"</section>"
         f'<p class="listing-empty" role="status">No articles match the current filters.</p>'
@@ -674,12 +679,8 @@ def _write_year_archives(
     en_pages: list[tuple[str, str, list[tuple[str, str, str, str, list[str], str, str]]]] = []
     for year, year_posts in sorted(by_year.items(), reverse=True):
         canonical = f"{_BASE_URL}/articles/{year}/"
-        title = f"Articles — {year}"
-        desc = (
-            f"All articles published by Sebastien Rousseau in {year}. "
-            f"{len(year_posts)} articles on AI, payments, post-quantum "
-            f"cryptography, and the technology of banking."
-        )
+        title = _listing_copy.YEAR_HEADING.format(year=year)
+        desc = _listing_copy.YEAR_DESCRIPTION.format(year=year, count=len(year_posts))
         out = _swap_head(template, title, desc, canonical)
         out = _AP_HERO_BLOCK_RE.sub("", out, count=1)
         out = _MAIN_RE.sub(rf"\1{_render_year_body(year, year_posts, all_years)}\3", out, count=1)

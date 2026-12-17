@@ -49,6 +49,23 @@ EMPTY_STATE = "No articles match the current filters."
 PREVIOUS = "Previous"
 NEXT = "Next"
 
+# Meta description of the paged listing; the page label follows it.
+DESCRIPTION = (
+    "Articles by Sebastien Rousseau on AI, payments, post-quantum "
+    "cryptography, and the technology of banking."
+)
+
+# Year archives (/articles/<year>/): heading, back link, card count,
+# landmark label and meta description.
+YEAR_HEADING = "Articles \u2014 {year}"
+ALL_ARTICLES = "All articles"
+YEAR_COUNT = "{count} articles"
+YEAR_ARIA = "Articles published in {year}"
+YEAR_DESCRIPTION = (
+    "All articles published by Sebastien Rousseau in {year}. {count} articles "
+    "on AI, payments, post-quantum cryptography, and the technology of banking."
+)
+
 # The seven editorial pillars, in the order the category select lists them.
 # Keys match build_listings.PILLAR_ORDER.
 PILLARS: dict[str, str] = {
@@ -76,6 +93,12 @@ UI_KEYS: tuple[str, ...] = (
     "emptyState",
     "previous",
     "next",
+    "description",
+    "yearHeading",
+    "allArticles",
+    "yearCount",
+    "yearAria",
+    "yearDescription",
 )
 
 UI: dict[str, str] = {
@@ -92,9 +115,19 @@ UI: dict[str, str] = {
     "emptyState": EMPTY_STATE,
     "previous": PREVIOUS,
     "next": NEXT,
+    "description": DESCRIPTION,
+    "yearHeading": YEAR_HEADING,
+    "allArticles": ALL_ARTICLES,
+    "yearCount": YEAR_COUNT,
+    "yearAria": YEAR_ARIA,
+    "yearDescription": YEAR_DESCRIPTION,
 }
 
 # Placeholders each UI string must preserve when translated.
 REQUIRED_PLACEHOLDERS: dict[str, tuple[str, ...]] = {
     "pageLabel": ("{page}", "{total}"),
+    "yearHeading": ("{year}",),
+    "yearCount": ("{count}",),
+    "yearAria": ("{year}",),
+    "yearDescription": ("{year}", "{count}"),
 }
