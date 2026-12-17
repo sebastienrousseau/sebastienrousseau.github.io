@@ -506,6 +506,8 @@ python3 scripts/generators/build_changelog.py
 # also mislabelled translated bodies; this marks only the English parts. Runs
 # after every generator that writes locale pages and before postbuild, so
 # the later passes see the final HTML.
+# Card images on translated pages take their article's translated alt text.
+python3 scripts/postbuild/localise_banner_alts.py
 python3 scripts/postbuild/mark_untranslated_english.py
 python3 scripts/postbuild/postbuild.py
 python3 scripts/postbuild/sync_lab_chrome.py
