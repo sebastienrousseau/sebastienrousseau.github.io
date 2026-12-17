@@ -428,7 +428,7 @@ async function auditPageAtWidths(browser, base, baseHost, path, widths = WIDTHS,
               }
             }
             for (const highlight of simulator.shadowRoot.querySelectorAll('.mk[aria-label]:not([role])')) {
-              errs.push({ kind: 'hub-simulator-label', selector: 'iso20022-simulator .mk', detail: 'plain span has an unsupported accessible name' });
+              errs.push({ kind: 'hub-simulator-label', selector: `iso20022-simulator ${describeEl(highlight)}`, detail: 'plain span has an unsupported accessible name' });
             }
           }
         }

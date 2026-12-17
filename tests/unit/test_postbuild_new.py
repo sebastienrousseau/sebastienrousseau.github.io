@@ -916,10 +916,7 @@ def test_preload_uses_same_responsive_candidates_as_image():
 
 
 def test_integrity_asset_url_changes_with_content_and_is_idempotent():
-    import base64
-    import hashlib
-
-    from postbuild_assets import _version_asset_url
+    _version_asset_url = pa._version_asset_url
 
     def digest(content):
         return "sha256-" + base64.b64encode(hashlib.sha256(content).digest()).decode()
