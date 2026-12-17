@@ -99,7 +99,9 @@ ANGLICISMS = {
     "ja": (),
 }
 
-_NUMBER_RE = re.compile(r"\d+(?:[.,   ]\d{3})*(?:[.,]\d+)?")
+# A group of three digits ends a thousands group only if no digit follows:
+# "Q4 2025" is a quarter and a year, not 4 202 and 5.
+_NUMBER_RE = re.compile(r"\d+(?:[.,   ]\d{3}(?!\d))*(?:[.,]\d+)?")
 _MESSAGE_ID_RE = re.compile(r"\b[a-z]{4}\.\d{3}(?:\.\d{3}\.\d{2})?\b")
 _ISO_RE = re.compile(r"\bISO[\s ]?\d{3,5}(?:-\d+)?\b")
 _ACRONYM_RE = re.compile(r"\b[A-Z][A-Z0-9]{1,7}\+?(?![a-z])")

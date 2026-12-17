@@ -99,7 +99,7 @@ Der Digital Operational Resilience Act hat kryptografische Altlasten — konkret
 
 Der SWIFT-MT/MX-Cut-over im November 2026 macht MT103-basierte Übersetzungsstrategien obsolet. Banken, die weiterhin unstrukturierte Remittance- und Adressdaten versenden, zahlen Aufschläge auf jede Nachricht und verlieren den Zugang zu MX-only-Korrespondenten. **Die Studie von RedCompass Labs unter 200 Banken zur ISO-20022-Reife ergibt: 44 % der Befragten liegen nicht im Plan für den Cut-over.** Mit Beschaffung, Anbieterauswahl und Parallelbetrieb davor ist eine 12-monatige Laufbahn für die Unvorbereiteten bereits eine 3-monatige Lücke.
 
-Der Aufstieg multi-rail-fähiger Liquidität — SWIFT `CBPR+`, `PSD3` / `A2A` und tokenisierte Einlagen — hat die Wettbewerbsfrage verschoben: nicht mehr „welche Bank nutzen wir", sondern „welche Rail fährt diese Zahlung, und unter welcher Policy". Die Marge sitzt heute in der Orchestrierungsschicht, nicht in der Rail.
+Der Aufstieg multi-rail-fähiger Liquidität (SWIFT CBPR+, PSD3 / A2A und tokenisierte Einlagen) hat die Wettbewerbsfrage verschoben: nicht mehr „welche Bank nutzen wir", sondern „welche Rail fährt diese Zahlung, und unter welcher Policy". Die Marge sitzt heute in der Orchestrierungsschicht, nicht in der Rail.
 
 Dieses Whitepaper zeichnet eine Architektur-Roadmap für CIB- und Corporate-Treasury-Teams, um von technischer Altlast zu einem autonomen, rail-agnostischen Orchestrierungsmodell überzugehen.
 
@@ -109,9 +109,9 @@ Wir schlagen einen Drei-Säulen-Rahmen für die Modernisierung des Kernbanken-St
 
 ### Säule I — Kryptografische Stewardship
 
-**Das Fundament.** Im Zeitalter von DORA und GPU-beschleunigten Bedrohungen ist „Deploy-and-Forget"-Passwort-Hashing eine systemische Verbindlichkeit. Kryptografische Verrottung — stagnierende `Argon2id`-Parameter, ungepfefferte Hashes, lieferkettenexponiertes C-FFI — ist keine technische Schuldenposition mehr; es ist ein Prüfungsbefund, der nur darauf wartet, geschrieben zu werden.
+**Das Fundament.** Im Zeitalter von DORA und GPU-beschleunigten Bedrohungen ist „Deploy-and-Forget"-Passwort-Hashing eine systemische Verbindlichkeit. Kryptografische Verrottung (stagnierende Argon2id-Parameter, ungepfefferte Hashes, lieferkettenexponiertes C-FFI) ist keine technische Schuldenposition mehr; es ist ein Prüfungsbefund, der nur darauf wartet, geschrieben zu werden.
 
-**Die These.** Weg vom C-basierten FFI, hin zu Pure-Rust-Kryptografie-Frameworks mit Multi-Algorithmus-Dispatch, `HSM`-verriegeltem Peppering und `verify_and_upgrade`-Semantik, die bei jeder Anmeldung neu hasht, ohne dass Nutzer eine Ausfallzeit sehen.
+**Die These.** Weg vom C-basierten FFI, hin zu Pure-Rust-Kryptografie-Frameworks mit Multi-Algorithmus-Dispatch, HSM-verriegeltem Peppering und `verify_and_upgrade`-Semantik, die bei jeder Anmeldung neu hasht, ohne dass Nutzer eine Ausfallzeit sehen.
 
 **Kernlektüre.** [Passwortverwaltung in Enterprise-Banking absichern: Multi-Algorithmus-Hashing und Upgrades mit hsh](https://sebastienrousseau.com/2026-06-22-hsh-zero-downtime-cryptographic-stewardship-rust-banking-2026 "Passwortverwaltung in Enterprise-Banking absichern — hsh")
 
@@ -119,13 +119,13 @@ Wir schlagen einen Drei-Säulen-Rahmen für die Modernisierung des Kernbanken-St
 
 **Die Sprache.** Mit dem SWIFT-MT/MX-Cut-over im November 2026 ist ISO 20022 das nicht verhandelbare Datensubstrat. Es ist kein Migrationsprojekt; es ist die Verdrahtung für agentische Treasury. Ohne strukturierte `<Purp>`-Codes, strukturierte `<PstlAdr>`-Felder und strukturierte `<RmtInf>`-Remittance hat ein Treasury-Agent nichts, worüber er räsonieren könnte — nur Prosa.
 
-**Die These.** Ein ISO-first-kanonisches Schema über jeden API-Vertrag, jedes Validierungs-Gate und jeden nachgelagerten Konsumenten hinweg etablieren. Beim Parsen ablehnen, nicht erst beim Settlement. Schluss mit der Übersetzung von `MX` herunter auf `MT` am Edge — `MT` einmal auf `MX` hochübersetzen und das `MT` verwerfen.
+**Die These.** Ein ISO-first-kanonisches Schema über jeden API-Vertrag, jedes Validierungs-Gate und jeden nachgelagerten Konsumenten hinweg etablieren. Beim Parsen ablehnen, nicht erst beim Settlement. Schluss mit der Übersetzung von MX herunter auf MT am Edge: MT einmal auf MX hochübersetzen und das MT verwerfen.
 
 **Kernlektüre.** [Von Pain.001 zu programmierbarer Liquidität: ISO 20022 als autonomes Nervensystem der Treasury 2026](https://sebastienrousseau.com/2026-06-23-iso-20022-pain001-programmable-liquidity-autonomic-treasury-2026 "Von Pain.001 zu programmierbarer Liquidität — ISO 20022 im Jahr 2026")
 
 ### Säule III — Multi-Rail-Orchestrierung
 
-**Die Ausführung.** Treasury 2026 dreht sich nicht mehr darum, eine Bank auszuwählen — sondern eine Rail. SWIFT `CBPR+`, `PSD3` / `A2A` und tokenisierte Einlagen sind Commodity-Ausführungsorte. Der Erfolg liegt in der Orchestrierungsschicht, die sie bindet — und darin, diese Schicht außerhalb des Agenten zu halten, damit Modellrisiko, Audit-Protokoll und `DORA`-Rechenschaft durchsetzbar bleiben.
+**Die Ausführung.** Treasury 2026 dreht sich nicht mehr darum, eine Bank auszuwählen, sondern eine Rail. SWIFT CBPR+, PSD3 / A2A und tokenisierte Einlagen sind Commodity-Ausführungsorte. Der Erfolg liegt in der Orchestrierungsschicht, die sie bindet, und darin, diese Schicht außerhalb des Agenten zu halten, damit Modellrisiko, Audit-Protokoll und DORA-Rechenschaft durchsetzbar bleiben.
 
 **Die These.** Orchestrierung aus dem Modell herausnehmen und in eine Policy-as-Code-Engine verlagern, die Zahlungen anhand von Korridor, Ticketgröße, Settlement-Risiko und Counterparty-Beziehung routet — wobei der Agent nur innerhalb der Grenzen agiert, die die Policy definiert.
 
@@ -140,7 +140,7 @@ Wir schlagen einen Drei-Säulen-Rahmen für die Modernisierung des Kernbanken-St
 | SWIFT CBPR+ | ja | T+0–T+2 | €15 | Korrespondenz-Leg | — |
 | Tokenisierte Einlage | nein | n/a | n/a | Counterparty nicht im Netz | — |
 
-Der Agent sieht die Rail-Auswahl nie. Er erhält das Ergebnis — „SEPA CT gewählt, Audit-Protokoll beigefügt, Settlement T+1" — und führt das Gespräch fort. Audit, Modellrisiko und `DORA Article 5`-Rechenschaft verbleiben in der Policy-Schicht, wo sie prüfungsfest sind. Ändert man den Korridor auf GBP → SGD oder die Ticketgröße auf €40 K, wählt dieselbe Matrix `CBPR+` bzw. `SEPA CT Inst` aus — ohne jede Änderung am Agenten-Prompt.
+Der Agent sieht die Rail-Auswahl nie. Er erhält das Ergebnis („SEPA CT gewählt, Audit-Protokoll beigefügt, Settlement T+1") und führt das Gespräch fort. Audit, Modellrisiko und die Rechenschaftspflicht nach Artikel 5 DORA verbleiben in der Policy-Schicht, wo sie prüfungsfest sind. Ändert man den Korridor auf GBP → SGD oder die Ticketgröße auf €40 K, wählt dieselbe Matrix CBPR+ bzw. SEPA CT Inst aus, ohne jede Änderung am Agenten-Prompt.
 
 ## Architektur-Implementierungs-Roadmap
 
@@ -148,23 +148,23 @@ Drei aufeinanderfolgende Phasen. Jede für sich wertstiftend; zusammen ergeben s
 
 ### Phase 1 — Auditieren und absichern
 
-Kryptografische Verrottung mit speichersicheren Primitiven beheben, um DORA-Resilienzvorgaben zu erfüllen. Jeden Passwortspeicher, jedes KDF-Parameterset und jede Krypto-Bibliothek inventarisieren — einschließlich indirekter C-Abhängigkeiten hinter FFI-Schichten. Migration auf ein Pure-Rust-Kryptografie-Framework mit `verify_and_upgrade`-Dispatch, `HSM`-verriegeltem Peppering und prüfungstauglicher Schlüsselrotations-Telemetrie. Die Migration als `DORA Article 5`-relevante Vorstandsentscheidung dokumentieren.
+Kryptografische Verrottung mit speichersicheren Primitiven beheben, um DORA-Resilienzvorgaben zu erfüllen. Jeden Passwortspeicher, jedes KDF-Parameterset und jede Krypto-Bibliothek inventarisieren: einschließlich indirekter C-Abhängigkeiten hinter FFI-Schichten. Migration auf ein Pure-Rust-Kryptografie-Framework mit `verify_and_upgrade`-Dispatch, HSM-verriegeltem Peppering und prüfungstauglicher Schlüsselrotations-Telemetrie. Die Migration als Vorstandsentscheidung im Sinne von Artikel 5 DORA dokumentieren.
 
 ### Phase 2 — Standardisieren
 
-Interne API-Verträge mit kanonischen ISO-20022-Schemata abgleichen, um Datenintegrität von Ende zu Ende zu gewährleisten. Ein strengeres Nachrichtenprofil durchsetzen, als `CBPR+` verlangt. Beim Parsen ablehnen. `MT` einmal am Eingang auf `MX` hochübersetzen; niemals `MT` nachgelagert weiterführen. Sicherstellen, dass `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>` von Ende zu Ende `LEI`-Referenzen tragen, damit Sanktionsprüfung auditierbar wird statt heuristisch.
+Interne API-Verträge mit kanonischen ISO-20022-Schemata abgleichen, um Datenintegrität von Ende zu Ende zu gewährleisten. Ein strengeres Nachrichtenprofil durchsetzen, als CBPR+ verlangt. Beim Parsen ablehnen. MT einmal am Eingang auf MX hochübersetzen; niemals MT nachgelagert weiterführen. Sicherstellen, dass `<Dbtr>` / `<Cdtr>` / `<DbtrAgt>` / `<CdtrAgt>` von Ende zu Ende LEI-Referenzen tragen, damit Sanktionsprüfung auditierbar wird statt heuristisch.
 
 ### Phase 3 — Orchestrieren
 
-Eine rail-agnostische Steuerungsebene ausrollen, die SWIFT `CBPR+`, `A2A` / `PSD3` und tokenisierte Einlagen als Commodity-Ausführungsorte behandelt, geregelt durch Policy-as-Code. Kreditrisiko-Profile je Rail und je Korridor dokumentieren. Den Agenten an die Policy binden, nicht an die Rail. `SR 11-7`-Modellrisikogovernance und `DORA Article 5`-Rechenschaft in die Orchestrierungsschicht verdrahten, nicht in das Modell.
+Eine rail-agnostische Steuerungsebene ausrollen, die SWIFT CBPR+, A2A / PSD3 und tokenisierte Einlagen als Commodity-Ausführungsorte behandelt, geregelt durch Policy-as-Code. Kreditrisiko-Profile je Rail und je Korridor dokumentieren. Den Agenten an die Policy binden, nicht an die Rail. Die Modellrisiko-Governance nach SR 11-7 und die Rechenschaftspflicht nach Artikel 5 DORA in die Orchestrierungsschicht verdrahten, nicht in das Modell.
 
 ## Agentische Treasury — was die Architektur tatsächlich ermöglicht
 
 Die drei Säulen münden in ein operatives Muster: ein Treasury-Agent, der über Kontext räsonieren und Zahlungen ausführen kann — aber nur innerhalb der Grenzen, die die Architektur selbst durchsetzt.
 
-Säule I macht Credentials, Signaturschlüssel und `HSM`-verriegelte Geheimnisse verteidigungsfähig — Voraussetzung für jeden nicht-menschlichen Principal in der Zahlungskette. Säule II gibt dem Agenten etwas, worüber er räsonieren kann: strukturierte `<PstlAdr>`, `<Purp>`, `<RmtInf>` und `LEI`-verankerte Counterparty-Referenzen — keine unstrukturierte Remittance-Prosa, die ein LLM raten muss. Säule III zieht die Linie: Der Agent kann eine Zahlung anfordern; die Policy-as-Code-Engine entscheidet, welche Rail, welches Limit, welcher Hedging-Tail und welche Audit-Zuordnung gilt.
+Säule I macht Credentials, Signaturschlüssel und HSM-verriegelte Geheimnisse verteidigungsfähig: Voraussetzung für jeden nicht-menschlichen Principal in der Zahlungskette. Säule II gibt dem Agenten etwas, worüber er räsonieren kann: strukturierte `<PstlAdr>`, `<Purp>`, `<RmtInf>` und LEI-verankerte Counterparty-Referenzen, keine unstrukturierte Remittance-Prosa, die ein LLM raten muss. Säule III zieht die Linie: Der Agent kann eine Zahlung anfordern; die Policy-as-Code-Engine entscheidet, welche Rail, welches Limit, welcher Hedging-Tail und welche Audit-Zuordnung gilt.
 
-Diese Trennung ist keine UX-Entscheidung. Es ist die `SR 11-7`-Modellrisikogrenze und die `DORA Article 5`-Rechenschaftslinie, gezogen genau dort, wo Governance die Entscheidung tatsächlich inspizieren kann. Eine Bank, die das richtig macht, liefert Agenten aus, die die Modellrisikoprüfung am ersten Tag bestehen — weil die Befugnis des Agenten gescoped ist, die Policy versioniert ist und der Trace abspielbar ist. Eine Bank, die das nicht tut, liefert einen Agenten aus, der seine Rails selbst wählt, seine eigenen Limits setzt und sein eigenes Audit-Protokoll schreibt — und liefert ihn damit direkt in einen aufsichtlichen Befund.
+Diese Trennung ist keine UX-Entscheidung. Es ist die Modellrisikogrenze nach SR 11-7 und die Rechenschaftslinie nach Artikel 5 DORA, gezogen genau dort, wo Governance die Entscheidung tatsächlich inspizieren kann. Eine Bank, die das richtig macht, liefert Agenten aus, die die Modellrisikoprüfung am ersten Tag bestehen, weil die Befugnis des Agenten gescoped ist, die Policy versioniert ist und der Trace abspielbar ist. Eine Bank, die das nicht tut, liefert einen Agenten aus, der seine Rails selbst wählt, seine eigenen Limits setzt und sein eigenes Audit-Protokoll schreibt, und liefert ihn damit direkt in einen aufsichtlichen Befund.
 
 Die Diskussion 2027 wird nicht „setzen wir KI in der Treasury ein" lauten. Sie wird lauten: „Wo haben wir die Linie gezogen, wer hat die Policy unterzeichnet, und wie weisen wir das der Aufsicht nach?" Die Architektur oben ist diese Linie.
 
@@ -176,15 +176,15 @@ Die Diskussion 2027 wird nicht „setzen wir KI in der Treasury ein" lauten. Sie
 
 ## Architektur-Briefing — PDF herunterladen
 
-Dieses Rahmenwerk an interne Sicherheits-, Treasury- oder Architekturreview-Teams weitergeben? Die Berichte sind zu einem einzigen PDF-Briefing verdichtet — konzipiert für Architecture Review Boards (ARB), `DORA`-Compliance-Komitees und C-Level-Planungsrunden. Enthält empirische Anker (RedCompass-Labs-Studie unter 200 Banken zur Reife, McKinsey Global Payments Report), multi-jurisdiktionale regulatorische Kartierung (`DORA`, Fed `SR 21-14`, `OCC`, `MAS TRM`, `HKMA C-RAF`, `APRA CPS 230`), ein explizites Threat-Modell mit Post-Quanten-Migration nach NIST `FIPS 203/204/205`, Basel-LCR/NSFR/Intraday-Liquiditätsbehandlung tokenisierten Settlements, eine vergleichende Posture-Matrix gegenüber Vendor-Kernbankensystemen, API-first- und CBDC-rail-geführten Alternativen sowie ein Programm-Risikoregister mit 10 Einträgen. **Stand:** Juni 2026. **Format:** US-Letter, druckfertig, einspaltiges Arxiv-Preprint-Layout, 16 Seiten.
+Dieses Rahmenwerk an interne Sicherheits-, Treasury- oder Architekturreview-Teams weitergeben? Die Berichte sind zu einem einzigen PDF-Briefing verdichtet: konzipiert für Architecture Review Boards (ARB), DORA-Compliance-Komitees und C-Level-Planungsrunden. Enthält empirische Anker (RedCompass-Labs-Studie unter 200 Banken zur Reife, McKinsey Global Payments Report), multi-jurisdiktionale regulatorische Kartierung (DORA, Fed SR 21-14, OCC, MAS TRM, HKMA C-RAF, APRA CPS 230), ein explizites Threat-Modell mit Post-Quanten-Migration nach NIST FIPS 203/204/205, Basel-LCR/NSFR/Intraday-Liquiditätsbehandlung tokenisierten Settlements, eine vergleichende Posture-Matrix gegenüber Vendor-Kernbankensystemen, API-first- und CBDC-rail-geführten Alternativen sowie ein Programm-Risikoregister mit 10 Einträgen. **Stand:** Juni 2026. **Format:** US-Letter, druckfertig, einspaltiges Arxiv-Preprint-Layout, 16 Seiten.
 
 ### Drei Risiken aus dem Programm-Risikoregister
 
 Das 10 Einträge umfassende Programm-Risikoregister im PDF ist auf die expliziten Deltas kalibriert, die Vorstände gegenüber den Zyklen 2024 / 2025 markiert haben. Drei verdienen es, hier benannt zu werden:
 
-1. **Vendor-Konzentration im Policy-as-Code-Stack.** Die Orchestrierungsschicht ist der neue zentrale Hebelpunkt. Konzentration auf einen einzigen Anbieter für Policy-Ausdruck, Entscheidungs-Logging und Rail-Abstraktion erzeugt eine `DORA Article 28`-Exposition gegenüber einem kritischen IKT-Drittanbieter, die Risikoausschüsse inzwischen aktiv hinterfragen. Die Minderung ist eine Zwei-Anbieter-Strategie mit jährlich getesteter Policy-Portabilität — nicht der billigere Ein-Anbieter-Pfad.
-2. **Stiller Datenverlust beim MT-zu-MX-Übergang.** Banken, die `MT103` mit gekürzten Adress- oder Remittance-Daten ausgeben, werden sauber in `MX`-Kanäle aufgenommen — aber die strukturierten Felder bleiben leer. Die nachgelagerte Folge (fehlgeschlagene Sanktionsprüfung, verpasste AML-Trigger, Reconciliation-Brüche) tritt 30–90 Tage nach dem Cut-over zutage, deutlich nach der Change-Window-Forensik. Das Register quantifiziert die zu erwartenden Back-Book-Sanierungskosten pro €1 Mrd Zahlungsvolumen.
-3. **Handlungszurechnung des Agenten.** Wenn ein LLM-gestützter Treasury-Agent eine Zahlungskette auslöst, können drei Principals Eigentümerschaft beanspruchen — der Modellbesitzer, der Rail-Anbieter, der Policy-Autor. Ohne explizite Zurechnungsentscheidung, die in der Orchestrierungsschicht verankert ist, erbt die Bank alle drei Haftungen. Das Register definiert den Zurechnungsbaum und die `SR 11-7`-Beweiskette, die zu seiner Verteidigung erforderlich ist.
+1. **Vendor-Konzentration im Policy-as-Code-Stack.** Die Orchestrierungsschicht ist der neue zentrale Hebelpunkt. Konzentration auf einen einzigen Anbieter für Policy-Ausdruck, Entscheidungs-Logging und Rail-Abstraktion erzeugt eine Exposition gegenüber einem kritischen IKT-Drittanbieter nach Artikel 28 DORA, die Risikoausschüsse inzwischen aktiv hinterfragen. Die Minderung ist eine Zwei-Anbieter-Strategie mit jährlich getesteter Policy-Portabilität, nicht der billigere Ein-Anbieter-Pfad.
+2. **Stiller Datenverlust beim MT-zu-MX-Übergang.** Banken, die MT103 mit gekürzten Adress- oder Remittance-Daten ausgeben, werden sauber in MX-Kanäle aufgenommen, aber die strukturierten Felder bleiben leer. Die nachgelagerte Folge (fehlgeschlagene Sanktionsprüfung, verpasste AML-Trigger, Reconciliation-Brüche) tritt 30–90 Tage nach dem Cut-over zutage, deutlich nach der Change-Window-Forensik. Das Register quantifiziert die zu erwartenden Back-Book-Sanierungskosten pro €1 Mrd Zahlungsvolumen.
+3. **Handlungszurechnung des Agenten.** Wenn ein LLM-gestützter Treasury-Agent eine Zahlungskette auslöst, können drei Principals Eigentümerschaft beanspruchen: der Modellbesitzer, der Rail-Anbieter, der Policy-Autor. Ohne explizite Zurechnungsentscheidung, die in der Orchestrierungsschicht verankert ist, erbt die Bank alle drei Haftungen. Das Register definiert den Zurechnungsbaum und die SR 11-7-Beweiskette, die zu seiner Verteidigung erforderlich ist.
 
 <p class="cta-actions"><a class="pill primary no-chev" href="https://cloudcdn.pro/stocks/documents/2026-banking-architecture-whitepaper.pdf" rel="noopener" title="Whitepaper Banking-Architektur 2026 herunterladen (PDF)">PDF-Briefing herunterladen</a> <a class="pill ghost no-chev" href="/research" title="Alle veröffentlichten Whitepaper und Forschungsbeiträge ansehen">Alle Whitepaper</a></p>
 
@@ -200,22 +200,22 @@ Dieses Dokument liefert ein konsistentes Architektur-Rahmenwerk, das die systemi
 
 Die Branche navigiert durch drei sich überlagernde Drücke:
 
-1. **Regulatorische Verbindlichkeit.** `DORA` hat kryptografische Altlasten — konkret stagnierende, nicht rotierte Passwort-Hashes und lieferkettenexponierte C-Abhängigkeiten — zu einem kritischen aufsichtlichen Befund aufgewertet.
-2. **Strukturelle Datenverschiebungen.** Der SWIFT-MT/MX-Cut-over im November 2026 macht `MT103`-basierte Übersetzungsstrategien obsolet. Banken, die kein ISO-first-Datensubstrat einführen, droht eine materielle Margenerosion durch Korrespondenz-Aufschläge und Nachrichten-Zurückweisungskosten.
-3. **Orchestrierungskomplexität.** Der Aufstieg multi-rail-fähiger Liquidität — SWIFT `CBPR+`, `A2A` / Open Finance (`PSD3`) und tokenisierte Einlagen — hat die Wettbewerbsbelastung von „Zugang zu einer Rail" zu „Orchestrierung über Rails hinweg" verlagert.
+1. **Regulatorische Verbindlichkeit.** DORA hat kryptografische Altlasten (konkret stagnierende, nicht rotierte Passwort-Hashes und lieferkettenexponierte C-Abhängigkeiten) zu einem kritischen aufsichtlichen Befund aufgewertet.
+2. **Strukturelle Datenverschiebungen.** Der SWIFT-MT/MX-Cut-over im November 2026 macht MT103-basierte Übersetzungsstrategien obsolet. Banken, die kein ISO-first-Datensubstrat einführen, droht eine materielle Margenerosion durch Korrespondenz-Aufschläge und Nachrichten-Zurückweisungskosten.
+3. **Orchestrierungskomplexität.** Der Aufstieg multi-rail-fähiger Liquidität (SWIFT CBPR+, A2A / Open Finance (PSD3) und tokenisierte Einlagen) hat die Wettbewerbsbelastung von „Zugang zu einer Rail" zu „Orchestrierung über Rails hinweg" verlagert.
 
 ### Vorgeschlagene Resilienz-Trinität
 
 Eine modulare Modernisierungsstrategie auf drei Säulen.
 
-- **Säule I — Kryptografische Stewardship.** Weg von verwundbaren C-Legacy-Bibliotheken hin zu speichersicheren Pure-Rust-Implementierungen mit `HSM`-integriertem Peppering. Erfüllt `DORA`-Resilienzvorgaben und eliminiert eine dokumentierte Klasse von Lieferketten-Angriffsvektoren.
+- **Säule I: Kryptografische Stewardship.** Weg von verwundbaren C-Legacy-Bibliotheken hin zu speichersicheren Pure-Rust-Implementierungen mit HSM-integriertem Peppering. Erfüllt DORA-Resilienzvorgaben und eliminiert eine dokumentierte Klasse von Lieferketten-Angriffsvektoren.
 - **Säule II — Das ISO-20022-Datensubstrat.** Übergang von „Translation-at-the-Edge" zu einem ISO-first-kanonischen Datenmodell. Liefert die maschinenlesbaren Purpose-, Remittance- und Regulatory-Daten, die agentische Treasury-Engines benötigen.
 - **Säule III — Rail-agnostische Orchestrierung.** Eine Policy-as-Code-Orchestrierungsschicht etablieren, die die Ausführungs-Rail von der Zahlungslogik trennt. Minimiert die Kreditrisiko-Exposition und maximiert die Kapitaleffizienz über Korridore hinweg.
 
 ### Strategische Ziele 2026 / 2027
 
-- **Compliance.** Kryptografische Verrottung vollständig beheben, um den `DORA`-Standards 2026 bis Q4 2026 zu entsprechen.
-- **Operative Effizienz.** Über 95 % Auto-Reconciliation-Quote durch Durchsetzung strenger `CBPR+`-ISO-20022-Schemata an allen Corporate-API-Endpunkten erreichen.
+- **Compliance.** Kryptografische Verrottung vollständig beheben, um den DORA-Standards 2026 bis Q4 2026 zu entsprechen.
+- **Operative Effizienz.** Über 95 % Auto-Reconciliation-Quote durch Durchsetzung strenger CBPR+-ISO-20022-Schemata an allen Corporate-API-Endpunkten erreichen.
 - **Risikomanagement.** Kreditrisiko-Profile für jede Settlement-Rail und jeden Korridor dokumentieren, die die Treasury-Steuerungsebene nutzt.
 
 ### Fazit

@@ -10,81 +10,141 @@ banner_alt: "Grandes columnas blancas"
 keywords: "Rust, biblioteca, desarrollo, código, generador, boilerplate, buenas prácticas, calidad, fiable"
 ---
 
-![Giant white pillars](https://cloudcdn.pro/stocks/images/tarik-haiga-3637943.webp).class=\"img-fluid clearfix\"
 
-## Perspectiva
+[**LibMake ⧉**][00] es una CLI y una biblioteca de código abierto en Rust que genera una estructura completa para un proyecto de biblioteca con una sola ejecución. Su objetivo es cubrir la brecha existente entre `cargo new --lib` (que solo crea un archivo Cargo.toml mínimo y src/lib.rs) y una configuración de biblioteca lista para producción (que requiere añadir manualmente comentarios de documentación, integración continua, entornos de prueba, estructura de pruebas de rendimiento, el archivo CONTRIBUTING.md y los archivos de licencia).
 
-### Desafíos del desarrollo de bibliotecas Rust
+En este artículo se describe qué genera LibMake, cómo funcionan el modo de archivo de configuración y el modo de línea de comandos, la estructura de integración de continuidad (CI) generada y el sistema de plantillas.
 
-Desarrollar bibliotecas Rust puede ser una tarea difícil, en particular para los principiantes. Uno de los mayores desafíos consiste en poner en pie una estructura de proyecto eficiente y escribir todo el código boilerplate necesario. Esto puede ser costoso en tiempo y repetitivo, y desviar la atención de los aspectos más creativos y estratégicos del desarrollo.
+## Instalación y uso básico
 
-### Beneficios de utilizar un generador de código
+LibMake está disponible en [crates.io](https://crates.io/crates/libmake) y se instala mediante Cargo:
 
-Utilizar un generador de código puede racionalizar el proceso al automatizar la generación de boilerplate y otras tareas repetitivas. Esto puede ahorrar a los desarrolladores un tiempo y un esfuerzo significativos, liberándolos para concentrarse en los aspectos más importantes: diseño, implementación y pruebas.
+```bash
+cargo install libmake
+```
 
-## Idea
-
-### LibMake: un generador de código para bibliotecas Rust
-
-[LibMake ⧉][00] es una herramienta de generación de código concebida para ayudar a crear rápidamente bibliotecas Rust de alta calidad generando un conjunto de archivos modelados y prerrellenados. Esta herramienta de scaffolding boilerplate «opinionada» aspira a reducir significativamente el tiempo de desarrollo y minimizar las tareas repetitivas, permitiéndole concentrarse en su lógica de negocio al tiempo que impone estándares, buenas prácticas y coherencia, y proporciona guías de estilo para su biblioteca.
-
-LibMake es flexible y extensible, y puede utilizarse para crear bibliotecas de cualquier tamaño o complejidad. También admite diversas opciones de configuración, permitiendo a los desarrolladores adaptarlo a sus necesidades específicas.
-
-### Ejemplo de uso de LibMake
-
-Para utilizar LibMake, los desarrolladores deben simplemente ejecutar el siguiente comando:
+La llamada mínima a la CLI genera una biblioteca con nombre en el directorio actual:
 
 ```bash
 libmake \
-    --author "John Smith" \
-    --build "build.rs" \
-    --categories "['category 1', 'category 2', 'category 3']" \
-    --description "A Rust library for doing cool things" \
-    --documentation "https://docs.rs/my_library" \
-    --edition "2021" \
-    --email "john.smith@example.com" \
-    --homepage "https://my_library.rs" \
-    --keywords "['rust', 'library', 'cool']" \
-    --license "MIT" \
-    --name "my_library" \
-    --output "my_library" \
-    --readme "README.md" \
-    --repository "https://github.com/example/my_library" \
-    --rustversion "1.69.0" \
-    --version "0.1.0" \
-    --website "https://example.com/john-smith"
+  --author "Jane Smith" \
+  --email "jane@example.com" \
+  --name "my_library" \
+  --description "A Rust library for doing useful things" \
+  --version "0.1.0" \
+  --licence "MIT OR Apache-2.0" \
+  --repository "https://github.com/example/my_library" \
+  --rustversion "1.70.0" \
+  --edition "2021" \
+  --output "my_library"
 ```
 
-Esto creará un nuevo directorio para la biblioteca, y LibMake generará el código boilerplate necesario y la estructura de documentación. Los desarrolladores podrán entonces añadir su propio código a la biblioteca y comenzar a desarrollar.
+Otras etiquetas opcionales son `--categories`, `--keywords`, `--homepage`, `--documentation`, `--readme` y `--build`.
 
-## Impacto
+## Modo de archivo de configuración
 
-### Tiempo y esfuerzo de desarrollo reducidos
+Para su uso en equipo, todas las opciones de la CLI pueden especificarse en un archivo de configuración TOML:
 
-LibMake reduce el tiempo y el esfuerzo requeridos para desarrollar bibliotecas Rust automatizando la generación de código y otras tareas. Esto hace ganar tiempo a los desarrolladores. Pueden concentrarse en las partes importantes: diseño, implementación y pruebas.
+```toml
+# libmake.toml
 
-### Calidad y fiabilidad mejoradas
 
-LibMake puede asimismo ayudar a los desarrolladores a mejorar la calidad y fiabilidad de sus bibliotecas proporcionando plantillas predefinidas que siguen las buenas prácticas. Esto puede ayudar a reducir el número de errores y fallos en las bibliotecas, y hacerlas más robustas y fiables.
+author      = "Jane Smith"
+email       = "jane@example.com"
+name        = "my_library"
+description = "A Rust library for doing useful things"
+version     = "0.1.0"
+licence     = "MIT OR Apache-2.0"
+repository  = "https://github.com/example/my_library"
+rustversion = "1.70.0"
+edition     = "2021"
+output      = "my_library"
+categories  = ["algorithms", "data-structures"]
+keywords    = ["rust", "library"]
+```
 
-## Incentivos
+Se invoca como:
 
-### Imponer las buenas prácticas y generar el código inicial
+```bash
+libmake --config libmake.toml
+```
 
-LibMake puede ayudar a los desarrolladores a imponer las buenas prácticas proporcionando plantillas predefinidas que siguen esas prácticas. También puede generar código inicial para las funcionalidades comunes de biblioteca, lo que puede ahorrar un tiempo significativo.
+LibMake también admite los formatos de configuración JSON, YAML y CSV mediante los indicadores `--config-json`, `--config-yaml` y `--config-csv`, respectivamente. Al incorporar `libmake.toml` en la raíz del repositorio, se proporciona a todos los colaboradores una base de trabajo reproducible, y los cambios en la configuración de la plantilla quedan reflejados en las comparaciones de Git.
 
-LibMake ofrece las siguientes funcionalidades y beneficios:
+## Estructura del proyecto generada
 
-- Cree su biblioteca Rust fácilmente desde la línea de comandos o proporcionando un archivo de configuración en formato CSV, JSON, TOML o YAML.
-- Genere rápidamente nuevos proyectos de biblioteca con una estructura predefinida y código boilerplate que puede personalizar con su propia plantilla.
-- Genere un workflow GitHub Actions predefinido para ayudar a automatizar el desarrollo y las pruebas de su biblioteca.
-- Genere automáticamente funciones, métodos y macros básicos para empezar.
-- Imponga buenas prácticas y estándares mediante documentación de partida, suites de pruebas y benchmarks diseñados para ponerle en marcha rápidamente.
+Al ejecutar LibMake se genera la siguiente estructura:
 
-Con LibMake, puede generar fácilmente una nueva estructura de código Rust con todos los archivos, layouts, configuraciones de build, código, pruebas, benchmarks, documentación y mucho más, en cuestión de segundos.
+```
+my_library/
+├── .github/
+│   └── workflows/
+│       └── release.yml     # full CI matrix
+├── benches/
+│   └── lib_benchmarks.rs   # Criterion benchmark stub
+├── src/
+│   └── lib.rs              # doc-commented, deny(missing_docs)
+├── tests/
+│   └── lib_tests.rs        # integration test stub
+├── CONTRIBUTING.md
+├── Cargo.toml              # complete metadata
+├── LICENSE-APACHE
+├── LICENSE-MIT
+└── README.md
+```
 
-### Pruebe LibMake hoy
+La imagen generada `src/lib.rs` incluye un comentario de documentación a nivel de crate, `#![deny(missing_docs)]`, `#![doc = include_str!("../README.md")]` para incorporar el archivo README a rustdoc, y un tipo público de relleno con un comentario de documentación asociado. Estas decisiones se ajustan al requisito de las Directrices de la API de Rust de que todos los elementos públicos cuenten con documentación.
 
-Si es desarrollador, le animo a probar [LibMake ⧉][00] para ver cómo puede racionalizar su proceso de desarrollo. LibMake es gratuito y de código abierto, y está disponible para su descarga desde el [repositorio GitHub ⧉][00].
+La etiqueta `benches/lib_benchmarks.rs` generada utiliza [Criterion.rs](https://github.com/bheisler/criterion.rs) y requiere añadir `criterion` como dependencia de desarrollo, que LibMake inserta automáticamente en `Cargo.toml`.
 
-[00]: https://github.com/sebastienrousseau/libmake "LibMake: A code generator to reduce repetitive tasks and build high-quality Rust libraries"
+## Flujo de trabajo de CI de GitHub Actions
+
+El elemento `.github/workflows/release.yml` generado ejecuta cinco tareas en cada solicitud de envío y de extracción:
+
+| Empleo | Conjunto de herramientas | Qué comprueba |
+|---|---|---|
+| `test` | estable, beta, nightly (matrix) | `cargo test --all-features` |
+| `clippy` | estable | `cargo clippy -- -D warnings` |
+| `fmt` | estable | `cargo fmt --check` |
+| `audit` | estable | `cargo audit` (cargo-audit instalado en el trabajo) |
+| `doc` | estable | `cargo doc --no-deps` (da error si faltan documentos) |
+
+La tarea nocturna cuenta con `continue-on-error: true`, por lo que una prueba de regresión nocturna no bloquea las fusiones, aunque sí pone de manifiesto el fallo en la ejecución del flujo de trabajo.
+
+## Creación de plantillas con Tera
+
+LibMake utiliza el motor de plantillas [Tera](https://keats.github.io/tera/), una sintaxis similar a Jinja2 para Rust, para generar todos los archivos generados. Cada plantilla recibe la estructura de configuración completa como contexto:
+
+```
+{{ name }}            → my_library
+{{ author }}          → Jane Smith
+{{ edition }}         → 2021
+{{ description }}     → A Rust library for doing useful things
+```
+
+Los directorios de plantillas personalizadas son compatibles mediante el indicador `--template`:
+
+```bash
+libmake --config libmake.toml --template ./my_templates/
+```
+
+El directorio personalizado debe reflejar la estructura de la plantilla predeterminada (con los mismos nombres de archivo). Cualquier archivo presente en el directorio personalizado sustituye a la plantilla integrada correspondiente; los archivos que no se encuentren en el directorio personalizado se sustituyen por la versión integrada. Esto permite realizar sustituciones parciales; por ejemplo, sustituir únicamente la plantilla del flujo de trabajo de CI, al tiempo que se mantienen las plantillas predeterminadas src/lib.rs y Cargo.toml.
+
+## Preguntas frecuentes
+
+**¿En qué se diferencia LibMake de `cargo new --lib`?** `cargo new --lib` crea un proyecto mínimo que solo contiene `Cargo.toml` y `src/lib.rs` (que a su vez contiene un único bloque `#[cfg(test)]`). LibMake genera la estructura completa: pruebas de integración, pruebas de rendimiento, CI, CONTRIBUTING.md, archivos de doble licencia y un archivo src/lib.rs debidamente documentado: configurada con los metadatos reales del proyecto, en lugar de marcadores de posición.
+
+**¿Se puede utilizar LibMake con un espacio de trabajo de Cargo ya existente?** LibMake genera un directorio de crate independiente. Para añadir el crate generado a un espacio de trabajo ya existente, añada la ruta de salida a la matriz `members` del espacio de trabajo en la raíz `Cargo.toml`. LibMake no modifica los archivos existentes del espacio de trabajo.
+
+**¿Puedo actualizar las plantillas de andamiaje tras la generación inicial?** LibMake genera los archivos una sola vez; no realiza un seguimiento ni actualiza los proyectos generados anteriormente. Para adoptar las plantillas actualizadas, se recomienda volver a ejecutar LibMake en un directorio temporal y comparar el resultado con el crate existente, aplicando los cambios deseados de forma selectiva.
+
+**¿Qué ediciones de Rust y qué valores MSRV admite LibMake?** LibMake acepta cualquier cadena para `--edition` y `--rustversion`, y escribe los valores directamente en `Cargo.toml`. No comprueba si la edición o el valor MSRV especificados corresponden a una versión real de Rust, por lo que los usuarios que lo invocan son responsables de proporcionar los valores correctos.
+
+## Referencias
+
+1. Rousseau, S. *LibMake: un generador de código para reducir las tareas repetitivas y crear bibliotecas de Rust de alta calidad*. GitHub, 2023. https://github.com/sebastienrousseau/libmake
+2. El lenguaje de programación Rust. *Directrices de la API de Rust*. GitHub, 2023. https://rust-lang.github.io/api-guidelines/
+3. El libro «Cargo». *Estructura del paquete*. El lenguaje de programación Rust, 2023. https://doc.rust-lang.org/cargo/guide/project-layout.html
+4. Keats, V. y otros. *Tera: un motor de plantillas inspirado en Jinja2 y las plantillas de Django*. GitHub, 2023. https://keats.github.io/tera/
+
+[00]: https://github.com/sebastienrousseau/libmake "LibMake: Rust library scaffold generator"

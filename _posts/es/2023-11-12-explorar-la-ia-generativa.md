@@ -10,156 +10,106 @@ banner_alt: "Concepto de IA, renderizado 3D, imagen conceptual"
 keywords: "IA generativa, tecnología, futuro, impacto, ética, sinergias, innovación, creatividad, transformación, evolución"
 ---
 
-![AI, Artificial Intelligence concept,3d rendering,conceptual image](https://cloudcdn.pro/stocks/images/fabio-oyXis2kALVg.webp).class=\"img-fluid clearfix\"
 
-## Perspectiva
+![Visualización abstracta de una red neuronal en tonos azules y morados que representan el procesamiento de la inteligencia artificial](https://cloudcdn.pro/stocks/images/getty-images-aTWKwJllPOA.webp).class=\"img-fluid clearfix\"
 
-### Comprender la mecánica de la IA generativa
+> **Resumen ejecutivo / Puntos clave**
+>
+> - **La arquitectura que lo cambió todo.** El artículo sobre el modelo Transformer de 2017 introdujo la «autoatención»: un mecanismo que calcula los pesos de relevancia entre cada par de tokens de la entrada, sustituyendo el procesamiento secuencial de las RNN por operaciones matriciales que pueden realizarse en paralelo. Todos los modelos de lenguaje importantes en 2023 son variantes del Transformer ([Vaswani et al., 2017](https://arxiv.org/abs/1706.03762 "Attention Is All You Need")).
+> - **GPT-4 como referente de 2023.** Lanzado en marzo de 2023, GPT-4 obtuvo una puntuación en el percentil 90 en el examen de acceso al Colegio de Abogados de EE. UU., en el 99 en la parte verbal del GRE, y demostró capacidad de razonamiento en varios pasos a lo largo de documentos extensos. Estableció el punto de referencia de capacidad que los modelos posteriores se propusieron alcanzar o superar ([OpenAI, 2023](https://arxiv.org/abs/2303.08774 "GPT-4 Technical Report")).
+> - **Los modelos de peso abierto han democratizado el acceso.** Llama 2 de Meta (julio de 2023) y Mistral 7B de Mistral AI (septiembre de 2023) demostraron que los modelos con una capacidad comparable a la de GPT-3.5 podían ejecutarse en infraestructuras privadas, lo que permite cumplir los requisitos de residencia de datos de los sectores regulados.
+> - **Proyectos piloto en el sector de los servicios financieros en 2023. Entre** los despliegues a gran escala realizados a finales de 2023 se incluían la revisión de contratos legales (investigación «DocLLM» de JPMorgan), el seguimiento de los cambios normativos y las herramientas de productividad para desarrolladores. Goldman Sachs informó del uso interno de asistentes de programación basados en IA por parte de 10 000 desarrolladores.
+> - **Las alucinaciones suponen un obstáculo para la producción.** Los modelos de lenguaje grande (LLM) generan resultados que parecen plausibles, pero que son objetivamente incorrectos, con una frecuencia nada desdeñable. En los casos de uso regulados (decisiones crediticias, dictámenes de cumplimiento normativo, información facilitada a los clientes), las alucinaciones no son un defecto superficial, sino un riesgo normativo y de responsabilidad civil que requiere medidas de mitigación a nivel arquitectónico, como la generación aumentada por recuperación (RAG).
 
-#### Introducción a la IA generativa
+---
 
-La inteligencia artificial generativa es un campo puntero del aprendizaje automático que permite a los ordenadores producir contenido indistinguible del creado por humanos. Esta tecnología es un subconjunto de la IA que pasa de respuestas reactivas a la creación proactiva. Mientras que la IA le dice el tiempo, la IA generativa podría escribir un poema sobre un día lluvioso, utilizando metáforas y emociones que parecen humanas.
+## Cómo funciona la arquitectura Transformer
 
-La IA generativa consiste en predecir la secuencia siguiente en un patrón: palabras, píxeles, notas. Su potencia proviene de que aprende a partir de los datos para producir nuevas creaciones distintas de las demás.
+Todos los modelos de lenguaje importantes que se han implementado en 2023 (GPT-4, Claude 2, Llama 2, Mistral, Falcon) se basan en la arquitectura «transformer», presentada en el artículo de 2017 titulado «Attention Is All You Need». Comprender su mecanismo fundamental permite explicar tanto por qué funcionan estos modelos como en qué aspectos fallan.
 
-#### La ciencia detrás de la IA generativa
+**Tokens y representaciones.** El modelo comienza dividiendo el texto de entrada en tokens de subpalabras (normalmente mediante la codificación por pares de bytes). Cada token se asigna a un vector de alta dimensión (una representación) que codifica sus relaciones semánticas con otros tokens, aprendidas durante el preentrenamiento.
 
-Para comprender cómo funciona la IA generativa como ChatGPT, hay que sumergirse primero en las arquitecturas de redes neuronales que la impulsan. En la cima de estas arquitecturas se encuentra el modelo Transformer, un tipo de red neuronal particularmente adaptado a la manipulación de datos secuenciales. A diferencia de sus predecesores, el Transformer no trata los datos en orden, permitiéndole mirar simultáneamente todas las partes de los datos. Esto es lo que se llama el mecanismo de atención, que permite al modelo ponderar la importancia de las distintas partes de la entrada para predecir una salida.
+**Autoatención.** Para cada token, el modelo calcula tres vectores: una consulta (lo que busca este token), una clave (lo que ofrece este token) y un valor (lo que aporta este token). Las puntuaciones de atención se calculan tomando el producto escalar de cada «Query» con todas las «Keys», aplicando la función softmax para generar pesos y sumando los «Values» ponderados por dichas puntuaciones. Esto significa que cada token presta atención a todos los demás tokens de la ventana de contexto de forma simultánea; este es el mecanismo que confiere a los transformadores su capacidad para gestionar dependencias de largo alcance.
 
-El entrenamiento de estos modelos consiste en proporcionarles un enorme corpus de texto. Durante el entrenamiento, el modelo predice lo que viene a continuación en una frase y recibe retroalimentación. Con el tiempo, ajusta sus parámetros internos para mejorar su precisión. El aprendizaje no supervisado no requiere datos etiquetados, permitiendo al modelo aprender desde cualquier texto.
+**Atención multicabezal.** Varios cabezales de atención funcionan en paralelo, y cada uno de ellos aprende diferentes tipos de relaciones (sintácticas, semánticas y posicionales). Sus resultados se concatenan y se proyectan linealmente.
 
-#### Diferenciación frente a otros sistemas de IA
+**Capas de propagación hacia adelante.** Tras la atención, cada posición pasa por dos transformaciones lineales con una activación no lineal. Esta capa realiza cálculos por token de forma independiente, captando las transformaciones de las características locales.
 
-Cabe preguntarse en qué se diferencia fundamentalmente la IA generativa de los sistemas expertos del pasado. Los sistemas de IA tradicionales se apoyan en un conjunto de reglas elaboradas por humanos. Son deterministas, predecibles y se limitan a los escenarios para los que están programados. La IA generativa, en cambio, es probabilística y puede gestionar la incertidumbre y la ambigüedad de una manera que imita los procesos de pensamiento humanos.
+**Escala.** Se estima que GPT-4 cuenta con más de un billón de parámetros (dato no confirmado por OpenAI). Llama 2 70B utiliza 70 000 millones. Mistral 7B utiliza 7 000 millones, con atención a consultas agrupadas y atención de ventana deslizante para mejorar la eficiencia. Los modelos de mayor tamaño suelen mostrar un mejor razonamiento «zero-shot» y «few-shot», es decir, las capacidades emergentes que los hacen útiles para tareas para las que no han sido entrenados explícitamente.
 
-Mientras que los sistemas expertos pueden decir si una frase es gramaticalmente correcta, la IA generativa puede escribir un artículo lleno de creatividad y matiz. Este giro, de los sistemas basados en reglas a los modelos que generan contenido nuevo, ha abierto posibilidades que antes pertenecían a la ciencia ficción.
+## El panorama de los modelos de 2023
 
-## Idea
+El año 2023 trajo consigo más lanzamientos de modelos importantes que cualquier otro año anterior:
 
-### La evolución y los avances de la IA generativa
+**GPT-4 (OpenAI, marzo de 2023).** Multimodal (entrada de texto e imagen), ventana de contexto de hasta 128 000 tokens en la variante posterior GPT-4 Turbo, gran capacidad de razonamiento en varios pasos. Ha establecido el punto de referencia para tareas en ámbitos profesionales.
 
-#### Perspectiva histórica
+**Claude 2 (Anthropic, julio de 2023).** Ventana de contexto de 100 000 tokens (la más amplia en el momento de su lanzamiento), con un excelente rendimiento en tareas relacionadas con documentos extensos, como la revisión de contratos y el análisis normativo. Entrenamiento de IA constitucional para reducir los resultados perjudiciales.
 
-El viaje de la IA generativa comenzó con modelos simples que apenas podían producir frases coherentes. Inicialmente, estos modelos se apoyaban en reglas y árboles de decisión, lo que los volvía rígidos y limitados a los conocimientos explícitamente codificados. Sin embargo, el advenimiento del aprendizaje automático y, más recientemente, del deep learning, ha traído un cambio de paradigma.
+**Llama 2 (Meta, julio de 2023).** Lanzamiento con peso abierto en variantes de 7 000 millones, 13 000 millones, 34 000 millones y 70 000 millones de parámetros. Se permite el uso comercial. Se habilitó la implementación local para sectores regulados. Dio lugar a cientos de variantes optimizadas (Code Llama, Vicuna, WizardLM).
 
-La evolución histórica de la IA generativa puede trazarse desde la IA simbólica primitiva hasta las redes neuronales actuales. Cada etapa nos ha acercado al objetivo de crear máquinas capaces de comprender realmente y generar contenido de calidad humana.
+**Mistral 7B (Mistral AI, septiembre de 2023). Con** 7 000 millones de parámetros, supera a Llama 2 13B en la mayoría de las pruebas comparativas. La atención por consultas agrupadas y la atención por ventana deslizante reducen el coste de la inferencia. Se trata del primer modelo de vanguardia europeo de importancia, lo cual resulta relevante en el contexto del RGPD y de la Ley de IA de la UE.
 
-#### Modelos recientes
+**Falcon 180B (TII, septiembre de 2023).** Modelo de peso abierto con 180 000 millones de parámetros, entrenado con 3,5 billones de tokens de datos de RefinedWeb. Demostró que los modelos de peso abierto pueden alcanzar una escala similar a la de GPT-4.
 
-Hoy, GPT-4 y los modelos más recientes han elevado el listón de lo que la IA generativa puede lograr. Estos modelos pueden escribir ensayos como humanos, producir código informático complejo y más.
+## Dónde se implantó por primera vez la IA generativa en el sector de los servicios financieros
 
-Estos avances resultan tanto de innovaciones arquitectónicas como del aumento exponencial de la cantidad de datos y de la potencia de cálculo disponibles. Los modelos Transformer son revolucionarios porque capturan el contexto de la entrada.
+A finales de 2023, las entidades financieras habían pasado de la fase de experimentación interna a programas piloto estructurados en varios casos de uso distintos:
 
-#### Comparación con las tecnologías anteriores
+**Productividad de los desarrolladores.** Las herramientas de generación de código (GitHub Copilot, Amazon CodeWhisperer y modelos ajustados internamente) se convirtieron en la categoría más ampliamente implantada. Goldman Sachs informó de que 10 000 desarrolladores tenían acceso a la asistencia de IA para la programación. Morgan Stanley implementó GPT-4 a nivel interno para ayudar a los asesores financieros a recuperar información de una base de conocimientos compuesta por 100 000 documentos.
 
-El contraste entre la IA generativa y sus predecesoras es nítido. Allí donde los modelos más antiguos batallaban con la ambigüedad y el contexto, la IA generativa moderna se alimenta de ellos. La robustez de estos modelos viene no solo de su arquitectura sino también de sus metodologías de entrenamiento. Se entrenan sobre conjuntos de datos de temas y estilos diversos, permitiéndoles generar un contenido a la vez preciso y variado.
+**Tramitación de documentos jurídicos y normativos.** La extracción de cláusulas contractuales, el seguimiento de los cambios normativos y la evaluación del cumplimiento normativo fueron los proyectos piloto de mayor valor. La investigación de JPMorgan sobre DocLLM demostró que los modelos de lenguaje sensibles al formato de los documentos superaban a los modelos de lenguaje grande (LLM) genéricos en tareas de comprensión de documentos financieros.
 
-## Impacto
+**Mejora del servicio de atención al cliente.** Los bancos han implantado asistentes basados en modelos de lenguaje grande (LLM) para atender las consultas de primera línea de los clientes, con derivación a personal humano en caso de que se requiera asesoramiento regulado. Limitaciones clave: el modelo no puede ofrecer asesoramiento regulado, no debe inventarse condiciones de los productos y debe ser auditable.
 
-### Las implicaciones amplias de la IA generativa
+**Generación de informes sobre KYC y AML.** El resumen de patrones de transacciones complejos y perfiles de clientes para su revisión por parte de los analistas, en sustitución de lo que hasta entonces había sido un trabajo de redacción manual, se reveló como un caso de uso fiable con menor riesgo de «alucinaciones», ya que el modelo resume los datos facilitados en lugar de generar afirmaciones novedosas.
 
-#### Influencia en diversos sectores
+## Los riesgos que puso de manifiesto la producción
 
-La IA generativa no es solo una curiosidad académica; es una fuerza transformadora a través de múltiples industrias. En los sectores creativos —música, literatura— la IA ha comenzado a difuminar la frontera entre creatividad humana y máquina.
+El paso del entorno de prueba al de producción en el sector de los servicios financieros puso de manifiesto una serie de riesgos que exigían respuestas a nivel arquitectónico:
 
-La IA también ha mejorado el servicio al cliente en las empresas, dando respuestas humanas a las preguntas de los clientes. En sanidad, los modelos generativos sirven para predecir las estructuras moleculares.
+**Alucinaciones.** Los modelos de lenguaje grande (LLM) generan resultados incorrectos que parecen fiables a un ritmo que varía según el tipo de tarea y el modelo. En tareas de recuperación de datos objetivos, incluso GPT-4 presenta alucinaciones a un ritmo inaceptable para dictámenes de cumplimiento normativo o información crediticia. La principal medida de mitigación es la generación aumentada por recuperación (RAG): basar el resultado del modelo en documentos recuperados y verificables, en lugar de basarse únicamente en el conocimiento paramétrico.
 
-La IA generativa puede utilizarse para toda clase de tareas: creación de contenido, traducción, desarrollo de juegos y más.
+**Inyección de comandos.** Las entradas maliciosas incrustadas en documentos o mensajes de los usuarios pueden alterar el comportamiento del modelo. En el sector de los servicios financieros, donde los modelos de lenguaje a gran escala (LLM) procesan documentos no fiables (contratos, correos electrónicos, documentos enviados por los clientes), la inyección de comandos constituye un riesgo de seguridad real en entornos de producción, y no uno meramente teórico.
 
-#### Consideraciones éticas y sociales
+**Fuga de datos.** Los modelos ajustados o entrenados con datos confidenciales pueden reproducir dichos datos en los resultados, lo que supone un riesgo significativo para la información de identificación personal (PII), las posiciones bursátiles y la información de los clientes. Los controles arquitectónicos (implementación privada, gestión de datos en contexto y filtrado de resultados) son obligatorios, no opcionales.
 
-Con el auge de la IA generativa, las consideraciones éticas están en primer plano. El potencial de deepfakes, desinformación y reemplazo de empleos tradicionalmente humanos son preocupaciones reales que la sociedad debe abordar. También está la cuestión de la propiedad y los derechos de autor cuando el contenido es generado por IA.
+**Procedencia y auditabilidad de los modelos.** Las autoridades reguladoras esperan que las entidades financieras expliquen las decisiones automatizadas. Un modelo de lenguaje grande (LLM) que genere una evaluación crediticia sin un rastro de razonamiento auditable incumple los requisitos de explicabilidad establecidos en el artículo 22 del RGPD, en las disposiciones sobre IA de alto riesgo de la Ley de IA de la UE y en las directrices vigentes de la FCA sobre el riesgo de los modelos.
 
-El impacto social de la IA generativa se extiende más allá de estas preocupaciones. También hay un potencial de cambio: programas educativos personalizados que se adaptan al estilo de aprendizaje de cada estudiante, IA capaz de superar las barreras lingüísticas.
+**Conocimientos obsoletos.** Los modelos de lenguaje grande (LLM) tienen límites en su entrenamiento. Un modelo entrenado con datos hasta principios de 2023 desconoce los cambios normativos, las decisiones sobre tipos de interés o los acontecimientos del mercado posteriores a esa fecha, lo que supone una limitación significativa para los casos de uso relacionados con el cumplimiento normativo en tiempo real o los análisis de mercado que no cuenten con RAG o con recuperación de información en tiempo real.
 
-#### Perspectiva a largo plazo
+## Requisitos de gobernanza previos a la implementación
 
-En el horizonte, el impacto a largo plazo de la IA generativa depende de la forma en que elijamos integrarla en nuestras vidas y controlar su desarrollo. El potencial de esta tecnología para beneficiar a la humanidad es enorme, pero exige una gestión y una regulación cuidadosas.
+Los profesionales del sector de los servicios financieros que operaban en 2023 no esperaron a que se alcanzara la certeza normativa para poner en marcha estas medidas, pero las instituciones más destacadas adoptaron marcos de gestión del riesgo de modelos (MRM) adaptados a las directrices SR 11-7 y SS3/18:
 
-Los futuros avances de la IA generativa podrían conducir a interacciones más personalizadas y atractivas con la tecnología, creando experiencias adaptadas a las preferencias y necesidades individuales. Sin embargo, este futuro está condicionado por nuestra capacidad para navegar los desafíos éticos y desarrollar la IA de manera responsable y controlada.
+**Inventario y documentación de los modelos.** Los modelos de lenguaje a gran escala (LLM) implementados para funciones empresariales requieren documentación sobre la procedencia de los datos de entrenamiento, la metodología de ajuste fino, los modos de fallo conocidos y el rendimiento en conjuntos de validación específicos del ámbito.
 
-## Incentivos
+**Puntos de control con intervención humana.** En el caso de los resultados sujetos a regulación (decisiones crediticias, dictámenes de cumplimiento, información facilitada a los clientes), la revisión humana siguió siendo obligatoria en 2023. Se aplicó la automatización a la redacción y la síntesis; la aprobación final siguió correspondiendo a una persona.
 
-### Las fuerzas motrices detrás del desarrollo de la IA generativa
+**Riesgo asociado al proveedor.** El uso de una API de modelos de terceros (OpenAI, Anthropic, Google) conlleva un riesgo de concentración de proveedores, un riesgo de residencia de datos y un riesgo de modificación de los modelos (los proveedores pueden actualizar los modelos sin previo aviso). Los acuerdos empresariales y las implementaciones privadas mitigan parcialmente estos riesgos.
 
-#### Incentivos económicos
+**Participación de los organismos reguladores.** La FCA, la PRA, el BCE y la FINRA publicaron documentos o pronunciaron discursos sobre la gobernanza de la IA en 2023. El mensaje fue unánime: los marcos existentes en materia de riesgo de modelos son aplicables a la IA, y las empresas deben actuar de forma proactiva a la hora de documentar su enfoque de gobernanza antes de que se publiquen directrices oficiales.
 
-El desarrollo de la IA generativa está impulsado en gran parte por los incentivos económicos. Las empresas siempre buscan formas de mejorar la eficiencia y reducir los costes, y la IA ofrece ambas. Con su capacidad para automatizar tareas complejas y generar soluciones creativas, la IA generativa puede producir importantes ahorros de coste e impulsos de productividad.
+## Preguntas frecuentes
 
-El contenido generado por IA puede adaptarse a distintos públicos en marketing, desarrollo de software y más. Esto puede reducir el tiempo y el coste de comercialización de nuevo software.
+**¿Cuál es la diferencia entre un modelo de lenguaje a gran escala y un modelo base?**
 
-#### Innovación y competencia
+Un modelo de lenguaje a gran escala (LLM) es un modelo entrenado con datos de texto a gran escala para predecir y generar lenguaje. Un modelo base es un término más amplio que se refiere a cualquier modelo grande preentrenado que pueda adaptarse (mediante ajuste fino o indicaciones) a múltiples tareas posteriores, incluidos los LLM, pero también los modelos de visión, los modelos de código y los modelos multimodales. GPT-4 es tanto un LLM como un modelo base. DALL-E 3 es un modelo base, pero no un LLM. En la práctica, ambos términos suelen utilizarse indistintamente cuando se hace referencia a sistemas de generación de texto.
 
-El campo de la IA generativa también es impulsado por el deseo de innovar y ganar ventaja competitiva. A medida que la tecnología IA se convierte en un diferenciador crucial, las empresas invierten masivamente en I+D. Esta dinámica competitiva estimula mejoras continuas de las capacidades de IA, conduciendo a sistemas más avanzados y capaces.
+**¿Qué es la generación asistida por recuperación y por qué es importante para los servicios financieros?**
 
-La carrera por la supremacía en IA no se juega solo entre empresas sino también entre naciones, que ven el liderazgo en tecnología IA como una ventaja estratégica.
+RAG combina un modelo de lenguaje con un sistema de recuperación: en lugar de basarse únicamente en el conocimiento paramétrico del modelo (lo que ha aprendido durante el entrenamiento), RAG recupera documentos relevantes en el momento de la inferencia y los proporciona como contexto. Esto reduce significativamente las «alucinaciones» en tareas basadas en hechos, ya que el modelo sintetiza el texto proporcionado en lugar de recordar hechos aprendidos. En el ámbito de los servicios financieros, RAG permite casos de uso como el seguimiento de los cambios normativos (siempre recupera las normas vigentes) y la revisión de contratos (basa el modelo en el texto real del contrato), que serían demasiado propensos a las «alucinaciones» con un enfoque de generación pura.
 
-#### Beneficios sociales
+**¿Cómo deberían abordar las entidades financieras la Ley de IA de la UE en lo que respecta a la implantación de la IA generativa en 2023?**
 
-Más allá de las ventajas económicas y competitivas, existen poderosos incentivos sociales que motivan el desarrollo de la IA generativa. Esta tecnología tiene el potencial de abordar algunos de los desafíos más apremiantes a los que se enfrenta el mundo hoy: desde el cambio climático hasta la salud.
+La Ley de IA de la UE aún se encontraba en proceso legislativo en 2023 (aprobada por el Parlamento Europeo en marzo de 2024 y que entró en vigor en agosto de 2024). No obstante, las instituciones con operaciones en la UE o con clientes de la UE ya estaban evaluando sus proyectos en curso. Los sistemas de IA de alto riesgo en la calificación crediticia, las decisiones de contratación y las infraestructuras críticas requieren evaluaciones de conformidad, mecanismos de supervisión humana y registros de auditoría. Los modelos de IA de uso general (GPAI), que incluyen modelos base como el GPT-4, tienen su propio nivel de requisitos en materia de transparencia y riesgo sistémico. Las empresas que comenzaron los trabajos de documentación y gobernanza en 2023 se encontraban en una mejor posición para cumplir los plazos de aplicación.
 
-La IA generativa podría, por ejemplo, modelizar los sistemas climáticos para anticipar los cambios y ofrecer soluciones, o ayudar al descubrimiento de medicamentos prediciendo las interacciones entre moléculas.
+**¿Cuál es la diferencia práctica entre el ajuste fino y la ingeniería de prompts en las implementaciones de modelos de lenguaje grandes (LLM) para empresas?**
 
-## Conclusión
+El ajuste fino modifica los pesos del modelo mediante un entrenamiento continuado con datos específicos del dominio; de este modo, se le enseñan al modelo nuevos conocimientos y patrones de comportamiento. Requiere datos de entrenamiento etiquetados, recursos informáticos y un mantenimiento continuo a medida que se actualizan los modelos base. La ingeniería de prompts (que incluye ejemplos «few-shot» y prompts del sistema) configura el comportamiento en el momento de la inferencia sin modificar los pesos: es más rápida de implementar y actualizar, pero está limitada por lo que el modelo base ya conoce. Para la mayoría de las implementaciones en el sector de los servicios financieros en 2023, la combinación de RAG y la ingeniería de prompts fue el punto de partida preferido; el ajuste fino se reservó para los casos en los que el modelo necesitaba aprender terminología propia o adoptar formatos de salida estrictos.
 
-### Abrazar el futuro de la IA generativa
+## Referencias
 
-En el umbral de una nueva era tecnológica, la IA generativa se alza como un faro de innovación, imitando el ingenio de la mente. Desde sus humildes comienzos hasta los algoritmos sofisticados actuales, la IA generativa ha trascendido su rol de herramienta.
-
-Los cambios que la IA generativa aporta a lo que las máquinas pueden hacer y a cómo las utilizamos tienen un gran impacto en sectores como la tecnología y el derecho. Las ondas de este impacto se extienden más allá de las ganancias económicas y las ventajas competitivas; alcanzan al tejido mismo del avance social y de las consideraciones éticas.
-
-Los incentivos que motivan el desarrollo de la IA generativa dibujan el cuadro de un futuro lleno de potencial. Pero con un gran poder viene el imperativo de una administración responsable. A medida que aprovechamos esta tecnología para resolver problemas complejos e inspirar una creatividad sin precedentes, también debemos navegar los paisajes morales que desvela.
-
-La IA generativa sostiene un espejo frente a nuestra conciencia colectiva, retándonos a reflexionar sobre el tipo de futuro que deseamos crear. No se trata solo de lo que la IA puede hacer por nosotros, sino de lo que aspiramos a lograr con la IA como compañera. En esta alianza reside el potencial de una sinergia que podría elevar a la humanidad a nuevas cumbres.
-
-Avancemos: abracemos la IA generativa con una perspectiva equilibrada, aprovechando sus capacidades con prudencia y clarividencia. Al hacerlo, podemos garantizar que esta tecnología notable sirva como piedra angular de un mañana inclusivo, progresista e iluminado.
-
-### Navegar la vanguardia: últimos avances en IA generativa
-
-El campo de la IA generativa evoluciona constantemente, con nuevos avances emergiendo a un ritmo rápido. He aquí algunos de los últimos hitos que configuran el futuro de esta tecnología transformadora:
-
-#### 1. GPT-4 y más allá: liberar la potencia de los grandes modelos de lenguaje
-
-El desarrollo de los grandes modelos de lenguaje (LLM) ha sido un motor principal de la innovación en IA generativa. GPT-4, la última iteración del LLM revolucionario de OpenAI, ha demostrado capacidades notables: generación de texto de calidad humana, traducción de idiomas y escritura de contenido creativo. Otros LLM, como Meena y LaMDA de Google AI, también empujan los límites de lo posible con la IA generativa.
-
-#### 2. Generative Adversarial Networks (GANs): refinar creatividad y realismo
-
-Las GAN se han convertido en una herramienta poderosa para generar contenido realista y creativo. Estos modelos están compuestos por dos redes neuronales que se enfrentan, resultando en la creación de imágenes, vídeos y audio cada vez más sofisticados. Las GAN se han utilizado para generar arte, diseñar moda e incluso crear deepfakes.
-
-#### 3. Autoencoders y modelos de difusión: desvelar patrones y estructuras ocultos
-
-Los autoencoders y los modelos de difusión son dos técnicas emergentes que están ganando terreno en IA generativa. Los autoencoders aprenden a comprimir y reconstruir los datos, permitiéndoles identificar patrones y estructuras subyacentes. Los modelos de difusión, por su parte, parten de una representación ruidosa de los datos y la refinan progresivamente para producir una salida de alta calidad.
-
-#### 4. IA generativa multimodal: salvar el abismo entre los sentidos
-
-La IA generativa multimodal aspira a salvar el abismo entre los distintos sentidos: vista, sonido, texto. Esta tecnología tiene el potencial de crear experiencias inmersivas que desdibujan las fronteras entre los mundos digital y físico. Por ejemplo, modelos generativos multimodales podrían generar música que se corresponda con una imagen específica o crear un entorno virtual que responda a comandos en lenguaje natural.
-
-#### 5. IA explicable: desentrañar la caja negra
-
-A medida que los modelos de IA generativa se vuelven cada vez más complejos, existe una necesidad creciente de técnicas de IA explicable (XAI). La XAI ayuda a explicar cómo estos modelos toman sus decisiones, proporcionando transparencia y rendición de cuentas. Esto es crucial para construir confianza en la IA generativa y garantizar que se utilice de manera responsable y ética.
-
-Estos avances no representan más que una panorámica del paisaje en constante evolución de la IA generativa. A medida que la investigación continúa y la potencia de cálculo aumenta, podemos esperar desarrollos aún más revolucionarios que configurarán aún más el futuro de esta tecnología transformadora.
-
-### La promesa de la IA de código abierto: alimentar la innovación y configurar un futuro más luminoso
-
-El movimiento de la IA de código abierto ha experimentado un enorme crecimiento en los últimos años. Numerosos proyectos e iniciativas aprovechan las tecnologías IA de vanguardia, antaño disponibles solo para las grandes empresas e instituciones de investigación. Ahora, cualquiera puede acceder a este campo y contribuir a él.
-
-Este movimiento ha sido una fuerza motriz detrás de los notables progresos en IA generativa, bajando las barreras de acceso y alimentando la colaboración entre investigadores y desarrolladores. Esta sinergia les ha permitido emprender proyectos revolucionarios, creando herramientas y frameworks potentes que están redefiniendo el futuro de la tecnología IA generativa.
-
-El desarrollo de los grandes modelos de lenguaje, como GPT-3 y LaMDA, testimonia la potencia de la IA de código abierto. Estos modelos han demostrado capacidades excepcionales para generar texto de calidad humana, traducir idiomas y dar forma a un contenido creativo diverso. Su disponibilidad ha alimentado la innovación en diversos campos: desde la escritura creativa y el marketing hasta la educación y la sanidad.
-
-La IA de código abierto también desempeña un papel pivote en el avance de otras tecnologías de IA, entre ellas el procesamiento del lenguaje natural (NLP), la visión por ordenador y la robótica. Estos avances anuncian un futuro en el que la IA es más accesible, adaptable e integrada de manera fluida en nuestras vidas cotidianas.
-
-El futuro prometedor de la IA de código abierto depende de su capacidad para favorecer la colaboración, la transparencia y la innovación acelerada. Al compartir abiertamente conocimientos y recursos, investigadores y desarrolladores pueden unir sus esfuerzos para afrontar desafíos complejos y hacer progresar el campo de la IA. La IA de código abierto aporta transparencia y facilita la revisión pública y las consideraciones éticas, garantizando el uso responsable de esta tecnología en beneficio de la sociedad.
-
-A medida que la IA de código abierto continúa evolucionando, tiene el potencial de revolucionar las industrias y transformar nuestro mundo. La IA de código abierto es clave para un futuro en el que la tecnología ayude a la humanidad y beneficie a todos. Esto viene de la educación y la sanidad personalizadas, de la expresión creativa y del descubrimiento científico.
-
-![divider][divider].class=\"m-10 w-100\"
-
-En conclusión, espero que este artículo haya despertado su interés por el apasionante mundo de la IA generativa. Si desea sumergirse más profundamente en esta tecnología transformadora o tiene preguntas, no dude en contactarme en [LinkedIn ⧉][LinkedIn] o a través de la [página de contacto][contact].
-
-Gracias de nuevo por su tiempo, espero tener noticias suyas.
-
-[contact]: /contact/index.html "Contact"
-[divider]: https://cloudcdn.pro/clients/common/images/elements/divider.svg "Divider"
-[linkedin]: https://www.linkedin.com/in/sebastienrousseau/ "Sebastien Rousseau on LinkedIn"
+- Vaswani, A., y otros, (2017). [Attention Is All You Need ⧉](https://arxiv.org/abs/1706.03762 "Attention Is All You Need").
+- OpenAI, (2023). [Informe técnico sobre GPT-4 ⧉](https://arxiv.org/abs/2303.08774 "GPT-4 Technical Report").
+- Touvron, H., y otros, Meta AI, (2023). [Llama 2: modelos de chat de base abierta y ajustados ⧉](https://arxiv.org/abs/2307.09288 "Llama 2").
+- Jiang, A., y otros, Mistral AI, (2023). [Mistral 7B ⧉](https://arxiv.org/abs/2310.06825 "Mistral 7B").

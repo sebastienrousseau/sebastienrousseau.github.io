@@ -426,3 +426,10 @@ def test_no_committed_talk_claims_delivered() -> None:
     html = bs._keynotes(data, "#")
     assert html.count("Available to book") + html.count("New for 2026") == len(talks)
     assert "Delivered" not in html
+
+
+def test_meta_description_trims_a_long_text_at_a_word_boundary() -> None:
+    # Covered directly, not by whichever profile text happens to be long.
+    assert bs._meta_description("Short text.") == "Short text."
+    assert bs._meta_description("alpha beta, gamma delta", limit=13) == "alpha beta"
+    assert bs._meta_description("abcdefghij", limit=4) == "abcd"

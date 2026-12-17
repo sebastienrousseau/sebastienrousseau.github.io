@@ -213,7 +213,7 @@ Die strategische Position ist **Cloud Consumer mit Controlled-Hybrid-Aspiratione
 
 ### FinTechs, PSPs und krypto-nahe Institute
 
-Die strategische Position ist **Open-Source Native, Multi-Cloud-bewusst**. Der Wettbewerbsvorteil eines FinTechs liegt in der Engineering- und Produktorganisation, nicht in der Beschaffungsfunktion. Das Muster, das funktioniert hat – bei Stripe, Plaid, Wise, Revolut, Adyen und den glaubwürdigen Challenger-Banken – ist engineering-getrieben, open-source-first, mit bewusster Cloud-Portabilitäts­investition und einer starken internen Plattformdisziplin. Für Institute, deren Zahlungsinfrastruktur die SWIFT-CBPR+-Frist im November 2026 berührt, ist die Open-Source-native Haltung zudem der natürlichste Mechanismus, ISO-20022-Validierungsdisziplin in CI/CD-Pipelines einzubetten.
+Die strategische Position ist **Open-Source Native, Multi-Cloud-bewusst**. Der Wettbewerbsvorteil eines FinTechs liegt in der Engineering- und Produktorganisation, nicht in der Beschaffungsfunktion. Das Muster, das funktioniert hat – bei Stripe, Plaid, Wise, Revolut, Adyen und den glaubwürdigen Challenger-Banken – ist engineering-getrieben, open-source-first, mit bewusster Cloud-Portabilitäts­investition und einer starken internen Plattformdisziplin. Für Institute, deren Zahlungsinfrastruktur die SWIFT-CBPR+-Frist im November 2026 berührt, ist die Open-Source-native Haltung zudem der natürlichste Mechanismus, die Validierungsdisziplin von ISO 20022 in CI/CD-Pipelines einzubetten.
 
 ### Ingenieure und Forschende
 

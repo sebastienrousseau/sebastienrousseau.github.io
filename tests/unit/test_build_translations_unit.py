@@ -485,6 +485,15 @@ def test_collect_paragraph_breaks_on_a_list_item():
     assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
 
 
+def test_collect_paragraph_breaks_on_a_heading_or_a_list_after_text():
+    # A heading or a list item right after text ends the paragraph; one
+    # before any text is skipped. Do not rely on a post happening to do so.
+    lines = ["## Titre", "Première phrase.", "## Suite"]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+    lines = ["- point", "Première phrase.", "- autre point"]
+    assert _article._collect_paragraph(lines, 0) == ["Première phrase."]
+
+
 def test_french_body_uses_shell_lead_when_no_takeaways():
     out = _article._french_body("<p>corps</p>", "desc", "<aside>EN LEAD</aside>", "", body_md="")
     assert "EN LEAD" in out

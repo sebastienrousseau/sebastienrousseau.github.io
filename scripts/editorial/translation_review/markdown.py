@@ -30,6 +30,9 @@ _IMAGE_RE = re.compile(r"!\[[^\]]*\]\(|<img\b")
 # that starts at the divider image.
 _ENRICH_RE = re.compile(r"<!-- (enrich|lead)-start -->.*?<!-- \1-end -->", re.DOTALL)
 _SIGNOFF_RE = re.compile(r"^!\[divider\]\(.*\Z", re.MULTILINE | re.DOTALL)
+# The review date: English keeps it after the text, a translation inside its
+# enrich block (the build requires that), so it is never compared.
+_REVIEWED_RE = re.compile(r'<p class="post-reviewed">.*?</p>', re.DOTALL)
 _REF_DEF_RE = re.compile(r"^\[([^\]]+)\]:\s*(\S+)", re.MULTILINE)
 _REF_USE_RE = re.compile(r"\]\[([^\]]+)\]")
 _REF_DEF_LINE_RE = re.compile(r"^\s*\[[^\]]+\]:.*$", re.MULTILINE)
@@ -112,7 +115,7 @@ def _prose(body: str) -> str:
 def parse(text: str) -> Post:
     """Parse a post's text into its comparable parts."""
     front, raw = front_matter(text)
-    body = content(raw)
+    body = _REVIEWED_RE.sub("", content(raw))
     without_code = _FENCE_RE.sub(" ", body)
     return Post(
         front=front,
