@@ -32,7 +32,6 @@ _HERO_RE = re.compile(
 )
 _TITLE_RE = re.compile(r"<title>[^<]*</title>", re.IGNORECASE)
 _DESC_META_RE = re.compile(r'(<meta\s+name="description"\s+content=")[^"]*(")', re.IGNORECASE)
-_KW_META_RE = re.compile(r'(<meta\s+name="keywords"\s+content=")[^"]*(")', re.IGNORECASE)
 _HTML_LANG_RE = re.compile(r'(<html\b[^>]*\blang=)"?[^"\s>]*"?', re.IGNORECASE)
 _HTML_DIR_RE = re.compile(r'(<html\b[^>]*?)\s+dir="[^"]*"', re.IGNORECASE)
 _HTML_OPEN_RE = re.compile(r"(<html\b[^>]*?)(>)", re.IGNORECASE)

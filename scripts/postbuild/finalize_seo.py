@@ -21,6 +21,8 @@ writer, so nothing later re-adds what it removes. Order inside the pass:
 4. ``indexability.prune_sitemaps``: drops every ``<loc>`` that is now
    noindex (the whole of each of those locales, and the thin listings).
 5. ``sitemap_lastmod``: the real modification date of each remaining URL.
+6. ``meta_keywords``: removes ``<meta name="keywords">`` from every page
+   (ssg writes it from front matter; search engines ignore it).
 
 Idempotent: a second run changes nothing.
 """
@@ -37,6 +39,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "postbuild"))
 import _lang_registry as _lr
 from postbuild_lib.indexability import is_indexable, prune_sitemaps
 from postbuild_lib.locale_indexing import apply_locale_indexing, page_locale
+from postbuild_lib.meta_keywords import strip_tree
 from postbuild_lib.sitemap_lastmod import refresh_lastmod
 from postbuild_lib.thin_listings import apply_thin_noindex
 from postbuild_lib.unique_meta import make_unique
@@ -66,10 +69,12 @@ def main(public: Path = PUBLIC) -> int:
     thin = apply_thin_noindex(public, frozenset(lang.code for lang in _lr.active()))
     pruned = prune_sitemaps(public)
     dated, undated = refresh_lastmod(public, build_comprehensive_lastmod_index())
+    keywords = strip_tree(public)
     print(
         f"finalize_seo: {noindexed} page(s) set noindex, {hreflang_removed} hreflang link(s) "
         f"removed, {thin} thin listing page(s) set noindex, {pruned} sitemap entrie(s) pruned, {rewritten} page(s) given unique "
-        f"title/description, lastmod on {dated} URL(s) ({undated} without a real date)"
+        f"title/description, lastmod on {dated} URL(s) ({undated} without a real date), "
+        f"meta keywords removed from {keywords} page(s)"
     )
     return 0
 

@@ -26,6 +26,7 @@ def _page(lang: str, title: str, canonical: str) -> str:
         f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8">'
         f"<title>{title}</title>"
         f'<meta name="description" content="{title} description text">'
+        '<meta name="keywords" content="blockchain technology">'
         f'<link rel="canonical" href="{canonical}">'
         f'<link rel="alternate" hreflang="en" href="{SITE}/">'
         f'<link rel="alternate" hreflang="de" href="{SITE}/de/">'
@@ -77,6 +78,9 @@ def test_main_noindexes_the_unindexed_locale(tmp_path: Path, monkeypatch, capsys
     assert "hreflang" not in de
     en = (public / "index.html").read_text(encoding="utf-8")
     assert "noindex" not in en
+    assert 'name="keywords"' not in en
+    assert 'name="keywords"' not in de
+    assert "meta keywords removed from 2 page(s)" in out
     sitemap = (public / "sitemap.xml").read_text(encoding="utf-8")
     assert f"<loc>{SITE}/</loc>" in sitemap
     assert f"{SITE}/de/" not in sitemap

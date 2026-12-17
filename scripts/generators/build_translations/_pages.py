@@ -14,7 +14,6 @@ from . import _state as st
 from ._chrome import (
     _CANONICAL_RE,
     _DESC_META_RE,
-    _KW_META_RE,
     _OG_DESC_RE,
     _OG_LOCALE_RE,
     _OG_TITLE_RE,
@@ -416,17 +415,14 @@ def _retitle_story_hero(shell: str, cfg: dict[str, str]) -> str:
 
 
 def _retitle_static_shell(shell: str, slug: str, cfg: dict[str, str], url_fr: str) -> str:
-    """Set lang, title, description, keywords, og/twitter tags, canonical,
+    """Set lang, title, description, og/twitter tags, canonical,
     hero subtitle and (on legal and utility pages) the hero H1."""
     title = cfg["title"]
     description = cfg["description"]
     subtitle = cfg.get("subtitle", description)
-    keywords = cfg.get("keywords", "")
     shell = _set_html_lang(shell)
     shell = _TITLE_RE.sub(f"<title>{_html.escape(title)}</title>", shell, count=1)
     shell = _DESC_META_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
-    if keywords:
-        shell = _KW_META_RE.sub(rf"\g<1>{_html.escape(keywords, quote=True)}\g<2>", shell, count=1)
     shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(title, quote=True)}\g<2>", shell, count=1)
     shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
     shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)

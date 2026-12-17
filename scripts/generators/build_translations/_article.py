@@ -18,7 +18,6 @@ from ._chrome import (
     _CANONICAL_RE,
     _DESC_META_RE,
     _HERO_RE,
-    _KW_META_RE,
     _MAIN_BODY_RE,
     _OG_DESC_RE,
     _OG_LOCALE_RE,
@@ -400,8 +399,6 @@ def render_translation(slug: str, fm: dict[str, str], body_md: str) -> str | Non
     # head meta
     shell = _TITLE_RE.sub(f"<title>{_html.escape(page_title)}</title>", shell, count=1)
     shell = _DESC_META_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
-    if keywords:
-        shell = _KW_META_RE.sub(rf"\g<1>{_html.escape(keywords, quote=True)}\g<2>", shell, count=1)
     shell = _OG_TITLE_RE.sub(rf"\g<1>{_html.escape(page_title, quote=True)}\g<2>", shell, count=1)
     shell = _OG_DESC_RE.sub(rf"\g<1>{_html.escape(description, quote=True)}\g<2>", shell, count=1)
     shell = _OG_URL_RE.sub(rf"\g<1>{url_fr}\g<2>", shell, count=1)

@@ -592,6 +592,8 @@ python3 tests/validation/test_sri_integrity.py
 python3 tests/validation/test_shared_manifest.py
 python3 tests/validation/test_retired_contact.py
 python3 tests/validation/test_meta_description_clean.py
+# No page carries <meta name="keywords"> (finalize_seo removes it; plan F19).
+python3 tests/validation/test_no_meta_keywords.py
 python3 tests/validation/test_canonical_consistency.py
 python3 tests/validation/test_structured_data.py
 # Author facts on every built page match _data/profile.yml.

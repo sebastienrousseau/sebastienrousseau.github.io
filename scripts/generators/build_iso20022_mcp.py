@@ -38,10 +38,6 @@ SHELL_SRC = PUBLIC / "articles" / "index.html"
 OUT = PUBLIC / "iso20022-mcp" / "index.html"
 URL = "https://sebastienrousseau.com/iso20022-mcp"
 GH = "https://github.com/sebastienrousseau/iso20022-mcp"
-KEYWORDS = (
-    "ISO 20022 MCP, Model Context Protocol, AI agent payments, pain.001, "
-    "pacs.008, camt.053, reconciliation, AP2, x402, agentic payments, fintech"
-)
 
 
 CDN = "https://cloudcdn.pro/stocks/images"
@@ -2097,11 +2093,6 @@ def _fix_metas(html: str) -> str:
 
     # These aren't in every shell build — upsert so the page always has them.
     for pattern, tag, what in (
-        (
-            r'<meta name="keywords"[^>]*>',
-            f'<meta name="keywords" content="{_esc(KEYWORDS)}">',
-            "meta keywords",
-        ),
         (
             r'<meta name="apple-mobile-web-app-title"[^>]*>',
             '<meta name="apple-mobile-web-app-title" content="ISO 20022 MCP">',
