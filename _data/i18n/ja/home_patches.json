@@ -472,6 +472,58 @@
     [
       "· (\\d+) articles on Medium</p>",
       "· Medium の記事 \\g<1> 本</p>"
+    ],
+    [
+      "alt=\"Blue circuitry connects computer processors\\.\"",
+      "alt=\"青い回路がコンピュータのプロセッサーをつないでいる。\""
+    ],
+    [
+      "<p class=\"feature-kicker\">Follow-up · ([^<]*?) · 13-page PDF</p>",
+      "<p class=\"feature-kicker\">続編 · \\1 · 13 ページの PDF</p>"
+    ],
+    [
+      "aria-label=\"Example ISO 20022 and NIST FIPS 203 ML-KEM verification commands\"",
+      "aria-label=\"ISO 20022 と NIST FIPS 203 ML-KEM の検証コマンド例\""
+    ],
+    [
+      "aria-label=\"Example CLI commands and illustrative output for pacs008, kyberlib, and Sigstore SBOM attestation\"",
+      "aria-label=\"pacs008、kyberlib、Sigstore SBOM 証明の CLI コマンドと出力例\""
+    ],
+    [
+      "aria-label=\"Open source by the numbers\"",
+      "aria-label=\"数字で見るオープンソース\""
+    ],
+    [
+      "aria-label=\"Organisations across my career\"",
+      "aria-label=\"これまでに在籍した組織\""
+    ],
+    [
+      "aria-label=\"Institutional credentials and standards\"",
+      "aria-label=\"所属機関と標準規格\""
+    ],
+    [
+      "(title|aria-label)=\"(Banking On (?:AI|Quantum|Cloud Native)) on Medium\"",
+      "\\1=\"Medium の \\2\""
+    ],
+    [
+      ">Build the Bank of Tomorrow\\. Intelligently\\. · ",
+      ">明日の銀行を、賢く築く。 · "
+    ],
+    [
+      ">Secure the Bank of Tomorrow\\. Quantum-Safe\\. · ",
+      ">明日の銀行を、耐量子で守る。 · "
+    ],
+    [
+      ">Scale the Bank of Tomorrow\\. Natively\\. · ",
+      ">明日の銀行を、ネイティブに拡張する。 · "
+    ],
+    [
+      "<button aria-label=\"subscribe\" type=\"submit\">",
+      "<button aria-label=\"購読する\" type=\"submit\">"
+    ],
+    [
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Sebastien Rousseau: AI, Banking &amp; Financial Services Expert\">",
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Sebastien Rousseau：AI・銀行・金融サービスの専門家\">"
     ]
   ]
 }

@@ -472,6 +472,58 @@
     [
       "· (\\d+) articles on Medium</p>",
       "· \\g<1> Artikel auf Medium</p>"
+    ],
+    [
+      "alt=\"Blue circuitry connects computer processors\\.\"",
+      "alt=\"Blaue Leiterbahnen verbinden Computerprozessoren.\""
+    ],
+    [
+      "<p class=\"feature-kicker\">Follow-up · ([^<]*?) · 13-page PDF</p>",
+      "<p class=\"feature-kicker\">Fortsetzung · \\1 · PDF, 13 Seiten</p>"
+    ],
+    [
+      "aria-label=\"Example ISO 20022 and NIST FIPS 203 ML-KEM verification commands\"",
+      "aria-label=\"Beispielbefehle zur Prüfung von ISO 20022 und NIST FIPS 203 ML-KEM\""
+    ],
+    [
+      "aria-label=\"Example CLI commands and illustrative output for pacs008, kyberlib, and Sigstore SBOM attestation\"",
+      "aria-label=\"Beispielhafte CLI-Befehle und Ausgaben für pacs008, kyberlib und die Sigstore-SBOM-Attestierung\""
+    ],
+    [
+      "aria-label=\"Open source by the numbers\"",
+      "aria-label=\"Open Source in Zahlen\""
+    ],
+    [
+      "aria-label=\"Organisations across my career\"",
+      "aria-label=\"Organisationen in meiner Laufbahn\""
+    ],
+    [
+      "aria-label=\"Institutional credentials and standards\"",
+      "aria-label=\"Institutionelle Referenzen und Standards\""
+    ],
+    [
+      "(title|aria-label)=\"(Banking On (?:AI|Quantum|Cloud Native)) on Medium\"",
+      "\\1=\"\\2 auf Medium\""
+    ],
+    [
+      ">Build the Bank of Tomorrow\\. Intelligently\\. · ",
+      ">Die Bank von morgen bauen. Intelligent. · "
+    ],
+    [
+      ">Secure the Bank of Tomorrow\\. Quantum-Safe\\. · ",
+      ">Die Bank von morgen absichern. Quantensicher. · "
+    ],
+    [
+      ">Scale the Bank of Tomorrow\\. Natively\\. · ",
+      ">Die Bank von morgen skalieren. Nativ. · "
+    ],
+    [
+      "<button aria-label=\"subscribe\" type=\"submit\">",
+      "<button aria-label=\"Abonnieren\" type=\"submit\">"
+    ],
+    [
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Sebastien Rousseau: AI, Banking &amp; Financial Services Expert\">",
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Sebastien Rousseau: Experte für KI, Banken und Finanzdienstleistungen\">"
     ]
   ]
 }

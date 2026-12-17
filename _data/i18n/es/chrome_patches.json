@@ -308,6 +308,10 @@
     [
       "title=\"Every dated article is signed with Sigstore\\. Verify the bytes match what was published\">Verify signatures</a>",
       "title=\"Cada artículo fechado está firmado con Sigstore. Compruebe que los bytes coinciden con lo publicado\">Verificar firmas</a>"
+    ],
+    [
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Discover How Technology Is Changing Banking and Finance\">",
+      "<meta name=\"apple-mobile-web-app-title\" content=\"Cómo la tecnología está transformando la banca y las finanzas\">"
     ]
   ]
 }
